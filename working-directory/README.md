@@ -36,6 +36,10 @@ Within a book's folder:
 
 Before writing, run `git branch --show-current` and confirm that the branch is the right one. The full scheme is in the [repository README](../README.md#branches).
 
+## Where analysts work
+
+Each analyst works in the cloud, in its own partial copy of the repository, which holds only its book's folder and the pass-wide material it needs. The analyst commits and pushes to its book's branch after every completed work item, because work that has not been pushed is lost when the cloud machine is discarded. The commands are in the [repository README](../README.md#where-the-analysts-work). The project director's laptop folder is updated only when the director pulls.
+
 ## Origin of the files
 
 [MANIFEST.md](MANIFEST.md) gives the original location and checksum of every file that was moved here on 22 December 2026.
