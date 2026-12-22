@@ -23,7 +23,9 @@ The site opens on the reading view.
 
 ## Working rules
 
-**Every action that any agent takes is permanent, important and impactful, and is taken with due gravity. No agent makes a temporary copy of anything in order to make a change: the change is made on a branch.** This rule governs all the rules below.
+**Every action that any agent takes is permanent, important and impactful, and is taken with due gravity. A change is made on a branch, in the files where it belongs. No agent creates an extra directory or a copy of the website to try or preview a change.** This rule governs all the rules below.
+
+Working in a clone of the repository, as the cloud analysts do, is the established workflow: the work is committed on its branch there and pushed to GitHub.
 
 ## Repository layout
 
