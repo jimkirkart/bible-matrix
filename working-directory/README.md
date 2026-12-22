@@ -10,6 +10,8 @@ Everything in this folder is visible to anyone who can read the repository. None
 
 Working in a clone of the repository, as the cloud analysts do, is the established workflow: the work is committed on its branch there and pushed to GitHub.
 
+**A preview is only ever a link.** Every `site/<change>` branch that is pushed to GitHub is published at `https://jimkirkart.github.io/bible-matrix/preview/<change>/`, and the project director is given that link and nothing else. A preview is never a copy, an extra folder or a separate page, and it never requires a change to a folder on the laptop. See [Previews](../README.md#previews).
+
 ## Where to write
 
 | Kind of work | Location |
@@ -40,7 +42,7 @@ Within a book's folder:
 - **Material that concerns the whole pass** (instructions, specification, facts) is committed on the pass branch itself, such as `pass3`.
 - **`main`** receives the pass branch when the pass is complete. Nothing is written on `main` directly.
 
-The laptop holds two working folders and no others: `holy-bible-matrix-content` for text and content, which includes everything in this folder, and `holy-bible-matrix-site` for website features and their preview. Never create another folder, worktree or copy of the repository or the website there, for any purpose. See [Two working folders](../README.md#two-working-folders).
+The laptop holds two working folders and no others: `holy-bible-matrix-content` for text and content, which includes everything in this folder, and `holy-bible-matrix-site` for website features. Never create another folder, worktree or copy of the repository or the website there, for any purpose. See [Two working folders](../README.md#two-working-folders).
 
 All work in the repository is permanent work, committed on its branch. By-products such as test downloads and build output never enter either laptop folder; agents keep them in the operating system's temporary directory. The [repository layout](../README.md#repository-layout) lists every item that may exist at the top level; nothing else may be added there.
 
@@ -48,7 +50,7 @@ Before writing, run `git branch --show-current` and confirm that the branch is t
 
 ## Where analysts work
 
-Each analyst works in the cloud, in its own partial copy of the repository, which holds only its book's folder and the pass-wide material it needs. The analyst commits and pushes to its book's branch after every completed work item, because work that has not been pushed is lost when the cloud machine is discarded. The commands are in the [repository README](../README.md#where-the-analysts-work). The project director's laptop folder is updated only when the director pulls.
+Each analyst works in the cloud, in its own partial copy of the repository, which holds only its book's folder and the pass-wide material it needs. The analyst commits and pushes to its book's branch after every completed work item, because work that has not been pushed is lost when the cloud machine is discarded. The commands are in the [repository README](../README.md#where-the-analysts-work). The laptop's `holy-bible-matrix-content` folder receives the merged work by `git pull`.
 
 ## Origin of the files
 

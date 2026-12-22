@@ -49,10 +49,14 @@ jobs:
           sparse-checkout: |
             data
             fonts
+            site
       - name: Collect main and the previews (website files only)
         run: |
           collect() { # branch, folder
             mkdir -p "$2"
+            if git cat-file -e "$1:site/index.html" 2> /dev/null; then # the website is in site/
+              git archive "$1:site" | tar -x -C "$2"; return
+            fi
             git archive "$1" -- ':(glob)*.html' ':(glob)*.js' data fonts | tar -x -C "$2"
           }
           collect origin/main _site

@@ -27,6 +27,8 @@ The site opens on the reading view.
 
 Working in a clone of the repository, as the cloud analysts do, is the established workflow: the work is committed on its branch there and pushed to GitHub.
 
+**A preview is only ever a link.** Every `site/<change>` branch that is pushed to GitHub is published at `https://jimkirkart.github.io/bible-matrix/preview/<change>/`, and the project director is given that link and nothing else. A preview is never a copy, an extra folder or a separate page, and it never requires a change to a folder on the laptop. See [Previews](#previews).
+
 ## Repository layout
 
 The table lists every item that may exist at the top level. Anything else there is a mistake and is removed by whoever finds it. A new top-level item is added only together with its row in this table.
@@ -44,7 +46,7 @@ The table lists every item that may exist at the top level. Anything else there 
 | `.nojekyll` | Tells GitHub Pages to publish the files exactly as they are |
 | `.git` | Git's own records; never edited by hand |
 
-All work in the repository is permanent work, committed on its branch. A preview is that branch itself, checked out in `holy-bible-matrix-site`, never a copy. By-products such as test downloads and build output never enter either laptop folder; agents keep them in the operating system's temporary directory, outside the repository. An agent never asks the project director whether to delete something that an agent created.
+All work in the repository is permanent work, committed on its branch. By-products such as test downloads and build output never enter either laptop folder; agents keep them in the operating system's temporary directory, outside the repository. An agent never asks the project director whether to delete something that an agent created.
 
 ## Branches
 
@@ -64,7 +66,7 @@ The laptop holds two working folders and no others. Both belong to this one repo
 
 | Folder | Used for | Branch checked out |
 |---|---|---|
-| `holy-bible-matrix-site` | Website features: changes to the pages and scripts, and their preview | One `site/<change>` branch at a time |
+| `holy-bible-matrix-site` | Website features: changes to the pages and scripts | One `site/<change>` branch at a time |
 | `holy-bible-matrix-content` | Text and content: the work of a pass and the notes in `working-directory/`; the analysts' finished work is pulled here | The pass branch, such as `pass3` |
 
 Never create another folder, worktree or copy of the website, inside these folders or beside them, for a preview, a test or any other purpose. A new change is a new branch, not a new folder.
@@ -75,7 +77,7 @@ Never create another folder, worktree or copy of the website, inside these folde
 git switch -c site/<change> main
 ```
 
-To preview a change, switch `holy-bible-matrix-site` to its branch (`git switch site/<change>`) and open `read.html` in that folder. No server and no copy is needed. Reload any tab that was already open. Only one website change can be checked out at a time, so a second one waits until the first has been committed.
+Commit the change and run `git push -u origin site/<change>`; the push publishes its preview. Only one website change can be checked out at a time, so a second one waits until the first has been committed.
 
 **Text and content.** `holy-bible-matrix-content` is a Git worktree: a second folder attached to the same repository, with its own branch checked out. It is created once, from `holy-bible-matrix-site`, while no pass branch is checked out there:
 
@@ -99,16 +101,23 @@ git switch -c pass3-john pass3
 
 If the book's branch already exists on GitHub, the last line is `git switch pass3-john`. `git sparse-checkout add <folder>` brings in any further folder that the work requires, such as another book. After every completed work item the analyst commits and runs `git push -u origin pass3-john`.
 
-The repository folder on the project director's laptop changes only when the director pulls: `git switch pass3`, then `git pull`.
+The laptop's `holy-bible-matrix-content` folder, which has the pass branch checked out, receives the merged work by `git pull`.
 
 ## Deployment and releases
 
 Each merge into `main` runs `.github/workflows/pages.yml`, which does two things:
 
-- It deploys the website to GitHub Pages.
+- It deploys the website to GitHub Pages, at https://jimkirkart.github.io/bible-matrix/.
 - It publishes a new numbered release (`v1`, `v2` and so on) with `holy-bible-matrix-site.zip`, a complete copy of the website that opens from disk without a server. Earlier releases are kept, so every version can be recovered.
 
-Neither the deployed website nor that zip contains `working-directory/`. A new kind of website file or folder must be added to the workflow's "Collect the files to publish" step.
+Neither the deployed website nor that zip contains `working-directory/`. A new kind of website file or folder must be added to the collecting step of both `pages.yml` and `deploy.yml`.
+
+### Previews
+
+Each push to a `site/<change>` branch runs `.github/workflows/deploy.yml`, which publishes `main` at the website's address and every unmerged `site/` branch at `preview/<change>/` beneath it. The branch `site/graph-phone-size`, for example, appears at `https://jimkirkart.github.io/bible-matrix/preview/graph-phone-size/` within a few minutes of the push. A preview is removed when its branch is merged into `main` or deleted on GitHub.
+
+- The name after `site/` uses only letters, digits, dots and hyphens.
+- GitHub Pages holds at most 1 GB and each preview takes about 130 MB, so about five changes can be previewed at once. A branch that does not fit is left out, with a warning in the workflow's run, and `main` is always published.
 
 ## How it is built
 
