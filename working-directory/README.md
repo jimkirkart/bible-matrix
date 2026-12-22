@@ -4,6 +4,10 @@ This folder is the log of all work on the project. Analysts, auditors and every 
 
 Everything in this folder is visible to anyone who can read the repository. None of it is built into the website, deployed, included in the released zip, or shown to users of the website.
 
+## The first rule
+
+**Every action that any agent takes is permanent, important and impactful, and is taken with due gravity. No agent makes a temporary copy of anything in order to make a change: the change is made on a branch.** This rule governs all the rules below.
+
 ## Where to write
 
 | Kind of work | Location |

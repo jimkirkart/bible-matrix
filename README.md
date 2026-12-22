@@ -21,6 +21,10 @@ The site opens on the reading view.
 | `kinds.html` | Glossary of passage forms and contents |
 | `idioms.html` | Appendix of idioms |
 
+## Working rules
+
+**Every action that any agent takes is permanent, important and impactful, and is taken with due gravity. No agent makes a temporary copy of anything in order to make a change: the change is made on a branch.** This rule governs all the rules below.
+
 ## Repository layout
 
 The table lists every item that may exist at the top level. Anything else there is a mistake and is removed by whoever finds it. A new top-level item is added only together with its row in this table.
