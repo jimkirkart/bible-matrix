@@ -36,7 +36,7 @@ The site opens on the reading view.
 |---|---|---|---|
 | `pass3` (one per pass) | `main` | The whole pass. Material that concerns the pass as a whole (instructions, specification, facts) is committed here directly. | `main`, when the pass is complete |
 | `pass3-john` (one per book in a pass) | `pass3` | The work on one book. The analyst writes only in that book's folder under `working-directory/source/`. | `pass3`, when the book is done |
-| `site/<change>`, such as `site/graph-phone-size` | `main` | One requested change to the website, made in the website folder (see "Two working folders") | `main`, when the change is accepted |
+| `site/<change>`, such as `site/graph-phone-size` | `main` | One requested change to the website, made in `holy-bible-matrix-site` | `main`, when the change is accepted |
 
 After a pass is merged, the next pass gets a new branch made from `main`. The names use a hyphen (`pass3-john`) because Git cannot hold both a branch `pass3` and a branch `pass3/john`.
 
@@ -46,24 +46,24 @@ The laptop holds two working folders and no others. Both belong to this one repo
 
 | Folder | Used for | Branch checked out |
 |---|---|---|
-| `holy-bible-matrix-site` | The content: the work of a pass and the notes in `working-directory/` | The pass branch, such as `pass3` |
-| `holy-bible-matrix-web` | The website: changes to the pages and scripts, and their preview | One `site/<change>` branch at a time |
+| `holy-bible-matrix-site` | Website features: changes to the pages and scripts, and their preview | One `site/<change>` branch at a time |
+| `holy-bible-matrix-content` | Text and content: the work of a pass and the notes in `working-directory/`; the analysts' finished work is pulled here | The pass branch, such as `pass3` |
 
 Never create another folder, worktree or copy of the website, inside these folders or beside them, for a preview, a test or any other purpose. A new change is a new branch, not a new folder.
 
-The website folder is a Git worktree: a second folder attached to the same repository, with its own branch checked out. It is created once, from the content folder:
-
-```
-git worktree add ../holy-bible-matrix-web -b site/<change> main
-```
-
-Every later change starts in the website folder, after the previous change has been committed:
+**Website features.** Each change starts in `holy-bible-matrix-site`, after the previous change has been committed:
 
 ```
 git switch -c site/<change> main
 ```
 
-To preview a change, switch the website folder to its branch (`git switch site/<change>`) and open `read.html` in that folder. No server and no copy is needed. Reload any tab that was already open. Only one website change can be checked out at a time, so a second one waits until the first has been committed.
+To preview a change, switch `holy-bible-matrix-site` to its branch (`git switch site/<change>`) and open `read.html` in that folder. No server and no copy is needed. Reload any tab that was already open. Only one website change can be checked out at a time, so a second one waits until the first has been committed.
+
+**Text and content.** `holy-bible-matrix-content` is a Git worktree: a second folder attached to the same repository, with its own branch checked out. It is created once, from `holy-bible-matrix-site`, while no pass branch is checked out there:
+
+```
+git worktree add ../holy-bible-matrix-content pass3
+```
 
 Commit after every completed work item. A commit is backed up only once it has been pushed to GitHub.
 
