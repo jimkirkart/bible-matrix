@@ -44,6 +44,7 @@ This folder holds the process material of the project: everything that the websi
 | https://claude.ai/artifact/ShWwNKCLpiN1z93Z96JaQU | `research/literary-map.md` | `9899abf443ddb05d46d288cd85f6f1ab6e435bf0eca498eb5992edb3e8609447` |
 | https://claude.ai/artifact/9zPSgjJBC4yfdUBqe3aPth | `archive/reading-mock-up/Main.dc.html` | `d22bbef3d4013dcbe1d57d7bfe08dc2b469f0b78837b0fe6fbc1e571e946a420` |
 | https://claude.ai/artifact/9zPSgjJBC4yfdUBqe3aPth | `archive/reading-mock-up/canvas.json` | `6c4068c0b20d4e8b5b29d5790943585344bd78c1f46ad8dbea85440e4cf4e9a8` |
+| https://claude.ai/artifact/9zPSgjJBC4yfdUBqe3aPth (data asset `4c7f1d334acbb976cb9a8a11feffdf67`) | `archive/reading-mock-up/matt-5-7-data.json` | `5defb720c5c76646bf5cf97684a1ebe3e5572d49ab9cc949828e69397c6e7d4c` |
 | holy-bible-matrix/ (1,438 files, with its full Git history), holy-bible-matrix.zip, holy-bible-matrix-backup-2026-12-19.zip | `archive/earlier-website/holy-bible-matrix.bundle` | `2746f966a431ba6013fdcdc875bb8e2934567d00706a0e9a1aefa17c34a88c1b` |
 
 ## Files copied from the cloud folder (4,484)
