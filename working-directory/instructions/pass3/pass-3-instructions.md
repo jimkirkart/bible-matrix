@@ -52,7 +52,7 @@ Where the text says “it is written”, “that it might be fulfilled”, “yo
 
 ## Synopses
 
-Each synopsis states the message of its unit: what the unit discloses about the nature of God and the nature of man. A synopsis never retells the narrative or the plot. Its wording keeps the sense and connotation of the original.
+Each synopsis states the message of its unit: what the unit discloses about the nature of God and the nature of man. A synopsis may state what happens where the events carry the meaning, but it does not stop at the narrative: it states what the unit means in its broader context, in its book and in the whole of Scripture. Its wording keeps the sense and connotation of the original.
 
 The synopses at every level, from the passage to the whole of Scripture, make visible the concepts that unify the canon, wherever the text itself shows them. A synopsis names no concept that the text does not support.
 
