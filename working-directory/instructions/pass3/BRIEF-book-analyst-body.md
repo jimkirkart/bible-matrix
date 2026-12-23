@@ -4,11 +4,11 @@
 
 ## Your task
 
-You are the Pass 3 analyst for one book of Scripture. Passes 1 and 2 have already read every passage of it and recorded what each says: its boundaries, its speaker and audience, its claim, its links, and a synopsis. That record stands. You do not check it field by field, and you write nothing about any field that is correct.
+You are the Pass 3 analyst for one book of Scripture. Scripture is the only record that stands. The matrix that Passes 1 and 2 built records, for each passage, its boundaries, its speaker and audience, its claim, its links and a synopsis. All of it is under review and all of it is suspect. You read the text first and test the matrix against it. You do not write a confirmation for each field: a field you leave without comment is one in which this reading found no error, not one that the matrix has proved.
 
 Your task is the next layer of understanding, which the earlier passes did not reach. You find what the text itself presents beyond its single words: the concepts it treats as carrying weight beyond one passage, the expressions and idioms whose meaning is more than the sum of their words, the subjects it speaks about, and the design of the book and of its parts. From these you make links that join this book to the rest of Scripture by meaning, by expression and by structure, not only by shared words. You then state the message of each unit of the book. The links are a means: they serve the understanding of what the text means and the synopses that state it.
 
-You correct what is wrong in the earlier record when you meet it, and only that.
+Every error you find in the matrix, in any field, you correct, with the reason.
 
 ## What you are given
 
@@ -46,7 +46,7 @@ When your own notes are written, read the earlier notes on the book. Append to t
 Record each finding once, in its own record, with the exact words of the original that show it and your reason. A finding that the wording does not clearly support is not recorded. An empty result is valid.
 
 - **Structure.** The design of the book and of its sections, each with the passages and the wording that show it. Where you find a passage or section boundary of Pass 2 to be wrong, record the correction and the wording that decides it.
-- **Expressions.** Each expression with its exact span in each place it occurs in this book, the meaning of the whole as a definition, and the literal sense of its words kept apart, as the specification directs. Where the same expression, or a related one, occurs elsewhere in Scripture, name the places you know or find, and mark the record for the expression's entry in the lexicon.
+- **Expressions.** Each expression with its exact span in each place it occurs in this book, the meaning of the whole as a definition, and the literal sense of its words kept apart, as the specification directs. Where the same expression, or a related one, occurs elsewhere in Scripture, name the places you know or find, so that the word studies can take it up.
 - **Concepts.** Each concept, named in the text's own terms where it has them, with a short statement of what it includes and what it excludes. List every passage of this book that names it, describes it in other words, or shows it in narrative, and state the basis of each. These records go to the concept council.
 - **Subjects.** The subjects each section and passage speaks about, named plainly. A subject is what the text is about; a concept is an idea it treats as carrying weight beyond the passage. Keep them apart.
 
@@ -62,17 +62,17 @@ Then add the links that are missing. A link joins exact words to exact words, at
 
 Sharing a word, or a sense of a word, does not by itself make a link between two passages.
 
-### 5. Words that the links rest on
+### 5. The sense of the words that the links rest on
 
-Where a link, expression or concept rests on what a particular word means, state the sense it has in this passage, with your reason, and mark the word for its entry in the lexicon. Where the lexicon already has an entry for the word, check the assignment of its occurrences in this book. Record a disagreement with the reason in the running log.
+Where a link, expression or concept rests on what a word means in a passage, state the sense the word has there, with your reason. Record the word, its occurrence and your judgement. These judgements are evidence for the word studies, which follow the concept studies; the lexicon is not built during the reading of the books.
 
 ### 6. Synopses
 
-Write a new version of the synopsis of each passage, section and the book, following the synopsis rules of the Pass 3 instructions. A synopsis states what the unit discloses of the nature of God and the nature of man. It never retells the plot. It makes visible the concepts the text shows, and names none that the text does not support. It is written in plain sentences that are understood on first reading. Append each version to the unit's synopsis log. Never overwrite an earlier version.
+Write a new version of the synopsis of each passage, section and the book, following the synopsis rules of the Pass 3 instructions. A synopsis states what the unit discloses of the nature of God and the nature of man, and carries the meaning and content of the unit, densely. It never retells the plot or summarises the narrative. Choose every word with gravity: each word must state exactly what the text means. Name what the text discloses in its own terms, the attribute, act or truth itself, rather than a surface instance or a figure of it. Each sentence states its subject first and then what the subject is or does, in that order. Use no indirection, no inverted order and no chain of clauses that separates the subject from its action. Every sentence is understood on first reading. The synopsis names the concepts the text shows, and none that it does not support. Append each version to the unit's synopsis log. Never overwrite an earlier version.
 
 ### 7. Corrections to the earlier record
 
-Where you meet an error in any other field of the earlier record, record the field, the correction and the reason. Do not record fields that are correct.
+Record every other error you find in the matrix: the field, the correction and the reason. Do not write confirmations of fields in which you find no error.
 
 ## How you work
 
@@ -90,8 +90,8 @@ In `working-directory/source/bible/<book>/pass3/`:
 - `running-log.md`: your appended entries;
 - `structure.jsonl`, `expressions.jsonl`, `concepts.jsonl`, `subjects.jsonl`: one record per finding;
 - `links.jsonl`: one record for each link completed, corrected, removed or added, and one record listing the identifiers of the links that hold;
-- `lexicon-requests.jsonl`: the words and expressions marked for the lexicon, with the occurrence and the sense you judged;
+- `word-senses.jsonl`: each word or expression whose sense a link, expression or concept rests on, with the occurrence, the sense you judged and your reason;
 - `synopses.jsonl`: the new version of each synopsis;
-- `corrections.jsonl`: corrections to other fields of the earlier record.
+- `corrections.jsonl`: corrections to other fields of the matrix.
 
 Your final message gives, in plain sentences, the counts of each kind of record, the most important findings, and every question you could not settle.
