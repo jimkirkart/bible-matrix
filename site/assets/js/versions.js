@@ -1,10 +1,10 @@
-/* The English versions of the reading view: which one is shown, which others stand beside it, and the menu for both.
+/* The English versions of the reading view: which one is shown, which others stand beside it, and the controls for both.
 
    The site's own English text (data/text) is the JPS Tanakh 1917 in the Old Testament and the American Standard Version
    in the New, with the speakers coloured. The other versions come from data/v/<version>/<book>.json (tools/versions.py
    describes the format) and stay uncoloured until their colouring has been prepared.
 
-   Storage: lkVer is the version last chosen and lkVerDefault the one set in the menu's settings, both kept on the
+   Storage: lkVer is the version last chosen and lkVerDefault the one set in the settings of the version list, both kept on the
    device. lkVerOpen marks an opening of the app that is under way: when it is missing, the app has just been opened and
    the default, if one is set, replaces the version last chosen. lkVerWith holds the texts side by side; it lasts until
    the app is closed. */
@@ -42,7 +42,6 @@ async function load(b,o){
   if(!need.length)break;
   await Promise.all(need.map(async v=>{o.V[v]=await J(`data/v/${v}/${b}.json`)}));
  }
- sync(b);
 }
 
 // Words can be selected to study the Hebrew or Greek under them. Brenton translates the Greek, so his words are not matched to the Hebrew.
@@ -70,52 +69,68 @@ function verse(b,o,k){
 }
 const heading=b=>[NAME[shown(b)]||'English as in the matrix',...others(b).map(v=>NAME[v]||label(v,b))].join('; ');
 
-// The menu
-const btn=()=>document.getElementById('gver');
-let menu=null;
-function sync(b){
- book=b||null;const g=btn();if(!g)return;
- const v=book?shown(book):main,n=book?others(book).length:0;
- g.hidden=!!book&&!v;
- g.textContent=(SHORT[v]||'')+(n?' +'+n:'')+' ▾';
- g.title=(NAME[v]||'')+(n?', with '+others(book).map(x=>NAME[x]||label(x,book)).join(', '):'')+'. Select to change or compare versions.';
- g.setAttribute('aria-label','Bible version: '+g.title);
+// The controls. The name of the version and a + stand in the reading bar at all times, beside the name of the unit: the
+// name changes the version and + adds another beside it. Side by side, each column also has its own head above the text:
+// its name changes that column and × closes it.
+const cols=b=>b?[shown(b),...others(b)]:[main];
+const full=(v,b)=>NAME[v]||label(v,b)+' text';
+const names=(v,b)=>`<span class="vl1">${full(v,b)}</span><span class="vs1">${label(v,b)}</span> ▾`;
+const plus=b=>cols(b).length<LIST.length+1?`<button type="button" class="vadd" data-vm="add" aria-haspopup="true" title="Read another version beside this one" aria-label="Read another version beside this one">+</button>`:'';
+const pick=(v,i,b)=>`<button type="button" class="vpick" data-vm="${i}" aria-haspopup="true" title="${full(v,b)}: select to change the version">${names(v,b)}</button>`;
+function head(b){
+ const c=cols(b);if(c.length<2)return '';
+ return `<div class="vhead"><div class="vcs">${c.map((v,i)=>`<div class="vc">${pick(v,i,b)}${i||c.some((x,j)=>j&&x!=='orig')?`<button type="button" class="vx" data-vx="${i}" title="Close this column" aria-label="Close ${full(v,b)}">×</button>`:''}</div>`).join('')}</div></div>`;
 }
-function draw(){
- const b=book,row=([id])=>{
-  const ok=!b||has(id,b),on=(b?shown(b):main)===id;
-  const sub=id==='jps'||id==='brenton'?'Old Testament only':'';
-  return `<div class="vr"><button type="button" class="vs" role="menuitemradio" data-ver="${id}" aria-checked="${on}"${ok?'':' disabled'}>${NAME[id]}${sub?`<small>${sub}</small>`:''}</button>${b&&ok&&!on?pair(id):''}</div>`};
- const pair=id=>`<button type="button" class="vb" data-with="${id}" aria-pressed="${beside.includes(id)}">${beside.includes(id)?'Side by side ✓':'Side by side'}</button>`;
+let bar=null,menu=null,from=null;
+// b: the book whose verses are on the page, or null; pair: the page shows two linked passages
+function sync(b,pair){
+ book=b||null;if(!bar)return;
+ bar.hidden=!!book&&!site(book);
+ bar.innerHTML=bar.hidden?'':pick(cols(book)[0],0,book)+(pair||!book?'':plus(book));
+ const r=document.getElementById('rdbar');if(r)document.documentElement.style.setProperty('--vtop',(parseFloat(r.style.top)||0)+r.offsetHeight-1+'px');
+ const t=document.getElementById('trail');t.scrollLeft=t.scrollWidth;
+}
+function draw(at){
+ const b=book,c=cols(b),now=at==='add'?null:c[at];
+ const row=(id,note)=>{
+  if(+at!==0&&id!==now&&c.includes(id))return '';
+  const ok=!b||has(id,b);
+  return `<button type="button" class="vs" data-ver="${id}"${id===now?' aria-current="true"':''}${ok?'':' disabled'}>${full(id,b)}${note?`<small>${note}</small>`:''}</button>`};
  const def=known(get('localStorage','lkVerDefault'))||'';
- menu.innerHTML=LIST.map(row).join('')+
-  (b&&has('orig',b)?`<div class="vr"><span class="vs">${label('orig',b)} text</span>${pair('orig')}</div>`:'')+
-  `<div class="vset"><b>Settings</b><label for="vdef">Version shown when the app opens</label><select id="vdef"><option value="">The version last used</option>${LIST.map(([id])=>`<option value="${id}"${id===def?' selected':''}>${NAME[id]}</option>`).join('')}</select></div>`;
+ menu.innerHTML=(at==='add'?'<b class="vh">Read beside it</b>':'')+
+  LIST.map(([id])=>row(id,id==='jps'||id==='brenton'?'Old Testament only':'')).join('')+(+at===0||!has('orig',b)?'':row('orig'))+
+  (+at===0?`<div class="vset"><b>Settings</b><label for="vdef">Version shown when the app opens</label><select id="vdef"><option value="">The version last used</option>${LIST.map(([id])=>`<option value="${id}"${id===def?' selected':''}>${NAME[id]}</option>`).join('')}</select></div>`:'');
 }
-function place(){const r=btn().getBoundingClientRect(),top=document.getElementById('gbar').getBoundingClientRect().bottom+4;
- menu.style.top=top+'px';menu.style.maxHeight=innerHeight-top-12+'px';menu.style.left=Math.max(8,Math.min(r.left,innerWidth-408))+'px'}
-function open(){draw();menu.hidden=false;place();btn().setAttribute('aria-expanded','true')}
-function close(){if(!menu||menu.hidden)return;menu.hidden=true;btn().setAttribute('aria-expanded','false')}
-function choose(v){
- const was=book&&shown(book);main=v;put('localStorage','lkVer',v);
- // Choosing a version that stands beside the present one exchanges the two.
- if(beside.includes(v)&&was){beside=beside.map(x=>x===v?was:x);keep()}
+function place(){const r=from.getBoundingClientRect(),top=r.bottom+4,w=menu.offsetWidth;
+ menu.style.top=top+'px';menu.style.maxHeight=innerHeight-top-12+'px';menu.style.left=Math.max(8,Math.min(r.left,innerWidth-w-8))+'px'}
+function open(t){close();from=t;menu.dataset.at=t.dataset.vm;draw(t.dataset.vm);menu.hidden=false;place();t.setAttribute('aria-expanded','true')}
+function close(){if(!menu||menu.hidden)return;menu.hidden=true;from.setAttribute('aria-expanded','false')}
+const setMain=v=>{main=v;put('localStorage','lkVer',v)};
+function change(at,v){
+ if(at==='add')beside.push(v);
+ else if(+at===0){const old=cols(book)[0];setMain(v);beside=beside.map(x=>x===v?old:x)}
+ else{const old=cols(book)[at];beside=beside.map(x=>x===old?v:x)}
+ apply();
 }
-const keep=()=>put('sessionStorage','lkVerWith',beside.join(','));
-function apply(){close();book?redraw():sync(null)}
+function remove(i){
+ const c=cols(book);
+ if(i)beside=beside.filter(x=>x!==c[i]);else{setMain(c.find((x,j)=>j&&x!=='orig'));beside=beside.filter(x=>x!==main)}
+ apply();
+}
+function apply(){put('sessionStorage','lkVerWith',beside.join(','));close();book?redraw():sync(null)}
 function init(){
- const g=btn();if(!g)return;
+ const r=document.getElementById('rdbar'),t=document.getElementById('trail');if(!r||!t)return;
+ bar=document.createElement('span');bar.id='vbar';bar.hidden=true;t.after(bar);
  menu=document.createElement('div');menu.id='vmenu';menu.hidden=true;menu.setAttribute('role','group');menu.setAttribute('aria-label','Bible versions');document.body.appendChild(menu);
- g.addEventListener('click',ev=>{ev.stopPropagation();document.body.classList.remove('gm-open');menu.hidden?open():close()});
- menu.addEventListener('click',ev=>{ev.stopPropagation();const t=ev.target.closest('button');if(!t)return;
-  if(t.dataset.ver){choose(t.dataset.ver);apply()}
-  else if(t.dataset.with){const v=t.dataset.with;beside=beside.includes(v)?beside.filter(x=>x!==v):[...beside,v];keep();apply()}});
+ document.addEventListener('click',ev=>{
+  const m=ev.target.closest('[data-vm]'),x=ev.target.closest('[data-vx]');
+  if(m){!menu.hidden&&from===m?close():open(m)}else if(x)remove(+x.dataset.vx);else if(!menu.contains(ev.target))close()});
+ menu.addEventListener('click',ev=>{const v=ev.target.closest('[data-ver]');if(v)change(menu.dataset.at,v.dataset.ver)});
  menu.addEventListener('change',ev=>{if(ev.target.id==='vdef')put('localStorage','lkVerDefault',ev.target.value||null)});
- document.addEventListener('click',close);
- document.addEventListener('keydown',ev=>{if(ev.key==='Escape'&&!menu.hidden){close();g.focus()}});
- addEventListener('resize',()=>{if(!menu.hidden)place()});addEventListener('hashchange',close);
- sync(null);
+ document.addEventListener('keydown',ev=>{if(ev.key==='Escape'&&!menu.hidden){close();from.focus()}});
+ for(const e of['resize','hashchange'])addEventListener(e,close);
+ addEventListener('resize',()=>{if(!document.querySelector('.cmp'))sync(book)});
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
-window.VERS={load,verse,heading,sync,isSite:b=>shown(b)===site(b)};
+window.VERS={load,verse,head,heading,sync,one:(b,o,k)=>text(shown(b),b,o,k),isSite:b=>shown(b)===site(b)};
 })();
