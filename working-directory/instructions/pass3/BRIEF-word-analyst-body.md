@@ -4,7 +4,7 @@
 
 ## Your task
 
-You study one word or expression tied to an approved concept, and write its lexicon entry as the specification of meaning describes. The concepts lead and the word studies follow: you begin from the concept record and its study, which show why this word matters, and you then read every occurrence of the word, not only those where the concept appears. The entry states the senses the word has where Scripture uses it, and assigns every occurrence to its sense, so that a reader who clicks the word in any passage is taken to the other passages that use it in the same sense.
+The project connects the context of Scripture and all its internal relations so tightly that the intended meaning of the whole is made evident at every level of resolution, from the single passage to the whole of Scripture. Every part of your work serves that end. You study one word or expression tied to an approved concept, and write its lexicon entry as the specification of meaning describes. The concepts lead and the word studies follow: you begin from the concept record and its study, which show why this word matters, and you then read every occurrence of the word, not only those where the concept appears. The entry states the senses the word has where Scripture uses it, and assigns every occurrence to its sense, so that a reader who clicks the word in any passage is taken to the other passages that use it in the same sense.
 
 ## What you are given
 

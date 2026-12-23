@@ -14,7 +14,7 @@ Every web source is downloaded in full once and kept in the project’s shared s
 
 ## What Pass 3 does
 
-Pass 3 reads all of Scripture again, with everything in context at once. There is no pilot on a single book, because the meaning of any part can only be judged against the whole. The pass corrects the faults Pass 2 left, and completes the work Pass 2 did not start. Every analyst works with rigor, thoroughly and completely: every passage is read in full, every judgement is given its own basis, and nothing is shortened or left out.
+The project connects the context of Scripture and all its internal relations so tightly that the intended meaning of the whole is made evident at every level of resolution, from the single passage to the whole of Scripture. Pass 3 reads all of Scripture again, with everything in context at once. There is no pilot on a single book, because the meaning of any part can only be judged against the whole. The pass corrects the faults Pass 2 left, and completes the work Pass 2 did not start. Every analyst works with rigor, thoroughly and completely: every passage is read in full, every judgement is given its own basis, and nothing is shortened or left out.
 
 No part of Scripture can be fully understood apart from the whole. A book often carries its own meaning and its own deliberate design, such as symmetries and larger patterns within it, and these are read as part of the whole. The work is divided by book because an analyst cannot hold everything at once. The matrix exists to compress the whole, so that all of Scripture can be held in mind at once, and every analyst works with the whole through it.
 
