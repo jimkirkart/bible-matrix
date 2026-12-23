@@ -51,6 +51,7 @@ body.rd .kid{grid-template-columns:1fr!important;gap:4px!important}
 body.rd h2{font-size:26px}body.rd h2 .ul{display:block;margin:4px 0 0}
 body.rd .syn{font-size:18px}
 #gbar{display:grid!important;grid-template-columns:44px minmax(0,1fr) 44px;gap:8px!important;align-items:stretch!important;padding:6px 10px!important}
+body.rd #gbar:has(#gver:not([hidden])){grid-template-columns:44px minmax(0,1fr) auto 44px}
 #gbar .gt{display:none!important}
 #gbar #gbk,#gbar #gmenu{box-sizing:border-box;width:44px!important;height:40px!important;min-width:0!important;margin:0!important;padding:0!important;display:flex!important;align-items:center;justify-content:center;border:1px solid var(--rule,var(--line,#ccc))!important;border-radius:8px!important;background:var(--bg,#fff)!important;color:#2b3a67!important;font:600 22px/1 "Source Sans 3",system-ui,sans-serif!important;white-space:nowrap;overflow:hidden}
 #gbar #gbk .gbt{display:none}
@@ -72,7 +73,7 @@ const ss=(k,v)=>{try{if(v===undefined)return sessionStorage.getItem(k);sessionSt
 function init(){
  const page=document.querySelector('aside.rail')?'mx':document.getElementById('zoomrows')?'rd':'';
  const bar=document.createElement('div');bar.id='gbar';
- bar.innerHTML=`<a class="gt" href="read.html">The Holy Bible matrix</a><button type="button" id="gbk" aria-label="Back to the previous view">←<span class="gbt"> Back</span></button><span id="gvw" role="group" aria-label="View this unit as"><a id="grd" href="read.html">Read</a><a id="ggr" href="graph.html">Graph</a><a id="gmx" href="index.html">Matrix</a></span><button type="button" id="gmenu" aria-label="Menu" aria-expanded="false">☰</button><span id="glinks"><a class="gl" id="gov" href="index.html#overview">Overview</a><a class="gl" id="gcf" href="formulas.html">Quotations and fulfilments</a><button type="button" id="gsb" aria-label="Search">Search</button></span>`;
+ bar.innerHTML=`<a class="gt" href="read.html">The Holy Bible matrix</a><button type="button" id="gbk" aria-label="Back to the previous view">←<span class="gbt"> Back</span></button><span id="gvw" role="group" aria-label="View this unit as"><a id="grd" href="read.html">Read</a><a id="ggr" href="graph.html">Graph</a><a id="gmx" href="index.html">Matrix</a></span>${page==='rd'?'<button type="button" id="gver" aria-haspopup="true" aria-expanded="false" hidden></button>':''}<button type="button" id="gmenu" aria-label="Menu" aria-expanded="false">☰</button><span id="glinks"><a class="gl" id="gov" href="index.html#overview">Overview</a><a class="gl" id="gcf" href="formulas.html">Quotations and fulfilments</a><button type="button" id="gsb" aria-label="Search">Search</button></span>`;
  document.body.insertBefore(bar,document.body.firstChild);
  {const mb=document.getElementById('gmenu');mb.onclick=ev=>{ev.stopPropagation();const o=document.body.classList.toggle('gm-open');mb.setAttribute('aria-expanded',o)};document.addEventListener('click',ev=>{if(!ev.target.closest('#gmenu'))document.body.classList.remove('gm-open')})}
  document.getElementById('gbk').onclick=()=>{if(window.lkBack)window.lkBack();else history.back()};
