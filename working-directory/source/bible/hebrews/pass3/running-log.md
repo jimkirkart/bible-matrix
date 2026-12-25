@@ -33,3 +33,9 @@ On most points my reading and the Pass 2 notes agree: the four large movements (
 12. **Rejected link Heb.12.18b → 1 Macc 13 (agreement).** The reason Pass 2 gives holds: a shared idiomatic pair in an unrelated scene.
 
 13. **Withdrawn link Heb.10.26b → Rom.12.19a (agreement).** Hebrews and Romans share the non-Septuagint form of Deut 32.35; that is a shared citation form, not a link between the two letters. The order of writing also overlaps (Hebrews AD 49-68; Romans AD 55-58), so no direction could be stated.
+
+14. **Three Pass 2 structure observations (confirmed as a second analyst).** The announcement of "merciful and faithful" in reverse order (2.17; 3.1-6; 4.14-5.10), the three lesser-to-greater warnings (2.2-3; 10.28-29; 12.25), and the frame of God's speaking (1.1-2; 12.25) are each shown by the wording at both ends; recorded as findings in structure.jsonl (ST04, ST10, ST11) with the reasons.
+
+15. **Heb.6.9a>L1 (distinction).** The link pointed from the earlier passage (6.12) to the later (ch. 11), against the rule that a link points from the later text to the earlier. It is replaced by two structural links that point back to 6.12: from 6.15 (Abraham, μακροθυμήσας ἐπέτυχεν τῆς ἐπαγγελίας) and from 11.33 (διὰ πίστεως ... ἐπέτυχον ἐπαγγελιῶν).
+
+16. **12.3 ἑαυτούς and 3.6 ὃς (note on the fixed edition).** The fixed edition reads the plural εἰς ἑαυτοὺς ἀντιλογίαν (12.3) and the relative ὃς οἶκός ἐσμεν ἡμεῖς (3.6). No sense of the plural at 12.3 is claimed (word-senses WS29); citation needed: a textual commentary (Metzger), not in the library.
