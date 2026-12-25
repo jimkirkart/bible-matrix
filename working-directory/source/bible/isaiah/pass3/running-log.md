@@ -90,3 +90,7 @@ word-senses.jsonl has 25 records (Isa.P3.WS01-WS25). Each covers a word or title
    - 49.13 renders נחם by ἠλέησεν.
    - 40.6 renders חַסְדּוֹ by δόξα.
    - 53.10 renders אָשָׁם by περὶ ἁμαρτίας.
+
+## 2026-12-25, Claude Opus 5.5 (session_01HfwHj4BumnbFN7CxF5Buta): step 4 addendum, "formula" retyped
+
+The Pass 3 instructions say that "formula" is not a link type and that every link of that type is to be retyped by reading. I had not applied this in the first version of links.jsonl. I have now added twelve corrected records for the held formula links. Ten become repetition: the headings 2.1 and 13.1 to 1.1, the four refrains of the outstretched hand to 5.25, 14.28 to 6.1, 21.16 to 16.14, 37.32 to 9.6, and 44.6 and 48.12 to 41.4. One becomes allusion: 13.19 to Deut 29.22. The completed record of 49.24a>L0 is also retyped allusion. Where my own new records had used "formula" I changed the type: 58.13a>L0 and L1 are repetition; 37.16 / 1 Sam 4.4 and 60.16 / Gen 49.24 are allusion. links.jsonl now has 208 records: hold 1 (427 held), removed 68, completed 55, corrected 30, added 54.
