@@ -88,3 +88,35 @@ Considered and rejected for now: Ps 34.15 / 1 Pet 3.11 "turn from evil and do go
 The only speaker is the elder. Gaius is expected to understand, from the report of the brothers and from what he already knows (οἶδας, 1.12), who Diotrephes is and what the elder's coming will mean. The letter assumes facts known to both and not told to us: the earlier writing to the church (1.9), the identity of the brothers, why Demetrius is named, whether Gaius belongs to Diotrephes's church. These are left open; nothing is supplied.
 
 The words "children" and "friends" show what the author means of the believers: they are a family under one father in the faith, and friends bound to one another.
+
+## The reference of facts
+
+3 John: AD 30-117, tradition. It overlaps 1 and 2 John, John, Matthew, Mark, Acts, Revelation and every other New Testament book in the table, and every Old Testament book is earlier. I checked the row against the text: 3 John gives no date, names no datable event and names no place. The range therefore rests on tradition, as the table says. The facts file says no signatures have been added. I may write only in this book's folder, so I record the verification here and do not sign the facts file.
+
+## Steps 2-7: what was recorded (pointer)
+
+- Step 2, running-log.md: entries 1-12, and after step 4 entries 13-14.
+- Step 3: structure.jsonl (7), expressions.jsonl (19), concepts.jsonl (12), subjects.jsonl (11).
+- Step 4: links.jsonl (13). One hold record covers one link (3John.1.13a>L0, with a direction note). 6 links are completed, 1 is corrected (3John.1.11a>L1), 2 links are added (1 Kgs 2.4 and 2 Kgs 20.3; 1 Thess 2.12) and 4 observations are added (Matt 10.40-41 and John 13.20; Mark 9.35 and 10.44; 1 John 5.6; Acts 5.41). No link was found false. Every span was checked against the compact texts (SBLGNT, WLC) with a script that compares wording only. The LXX spans were read in the Rahlfs CCAT copy.
+- Step 5: word-senses.jsonl (19).
+- Step 6: synopses.jsonl (13): 7 passages, 3 sections, the chapter, the book, and the book in the whole of Scripture.
+- Step 7: corrections.jsonl (5).
+
+Relations considered and not recorded (a blank is preferred): Ps 34.15 / 1 Pet 3.11 behind 3 John 11 (the matter is common and the verbs differ); Deut 19.15 behind the three witnesses of 3 John 12 (the wording does not show it); Num 12.8 and Jer 32.4 for 'mouth to mouth' (the idiom is the same but the matter is not, so they are kept in the expression record); John 10.3 for κατ’ ὄνομα and John 15.13-15 for the 'no greater ... than this' construction and for 'friends' (the matter differs, so they are kept in the expression and word-sense records); John 9.22-35 for expulsion from the assembly (expression record only; the matters are too far apart to call even an observation); 1 John 4.6 for the refusal of 'us' (3 John 11 does not speak of 'us', and the joining would be my inference).
+
+## Questions left open
+
+1. The order of writing of 1, 2 and 3 John, and of 3 John relative to John, Matthew, Mark, Acts and 1 Thessalonians. Citation needed. No source in the library index settles it.
+2. Whose name is meant by ὑπὲρ τοῦ ὀνόματος (1.7): God (1.6) or the Lord Jesus Christ. The text does not say.
+3. Whether τῇ ἀληθείᾳ in 1.8 is the truth as partner or the truth as the cause served.
+4. Whether ἐθνικοί (1.7) are outsiders in general or Gentiles by birth.
+5. Whether εὔχομαι (1.2) is prayer to God or a wish. Citation needed: the health-wish in letters of the period.
+6. καλῶς ποιήσεις as a formula of request (1.6), φιλοπρωτεύω (1.9), φλυαρέω (1.10), and the dative after συνεργός (1.8) in Greek of the period. Citation needed for each. No lexicon of the period is in the library.
+7. Whether Demetrius is the example of 'the good' (1.11-12), whether he carries the letter, and whether he is to be received.
+8. What the elder wrote to the church (1.9), and whether Gaius belongs to Diotrephes's church.
+9. Whether ὁ πρεσβύτερος names age or office, and who the elder is.
+10. The duplicate link records in two directions (3John.1.11a>L0 / 1John.3.4a>L1; 3John.1.12a>L0 / John.21.24a>L2; 3John.1.5a>L0 / 2John.1.9a>L1). They are for the recursive re-reading to merge.
+
+## Prayer at the close
+
+At the close of 3 John I prayed to the Father in the name of Jesus. I gave thanks for His word and for the work completed. I asked forgiveness for any error in it, and asked that what is recorded be kept true to His word, that anything wrongly recorded be found and corrected, and that His name be hallowed in it. I ended with thanksgiving.
