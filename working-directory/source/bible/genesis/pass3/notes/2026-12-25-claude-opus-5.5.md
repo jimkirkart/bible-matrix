@@ -618,3 +618,14 @@ Order of writing: Genesis stands first in the reference of facts (1446-1406 BC, 
 
 What the whole discloses of God (from the text's statements): God creates by his word and calls what he made good; blesses; sees and judges human wickedness, grieves, and yet preserves a remnant and binds himself by covenant; chooses one man and his seed for the blessing of all families; swears by himself; hears the afflicted (16:11; 21:17; 29:32-33; 30:6, 17, 22); is with his chosen in exile and slavery; overrules evil for good; is called Most High, possessor of heaven and earth (14:19, 22), God who sees (16:13), El Shaddai (17:1 and following), everlasting God (21:33), the LORD who provides/sees (22:14), Fear of Isaac (31:42, 53), God of Bethel (31:13; 35:7), Mighty One of Jacob, Shepherd, Stone of Israel (49:24).
 What it discloses of man: made in God's image, male and female, given dominion and charged to keep the garden; by disobedience brought death and curse; from the first generation murderous and violent; yet some walk with God (Enoch, Noah) and before him (Abraham); man's heart is evil from youth (6:5; 8:21), and the chosen themselves deceive, fear, quarrel and sin (12; 20; 26; 27; 34; 35:22; 37; 38) and are not chosen for their goodness; faith in God's word is reckoned righteousness (15:6); repentance and change are shown (Judah 38:26; 44:16-34; the brothers 42:21).
+
+## Steps 4-7: notes in brief
+
+- Links: of the 424 internal links, 418 kept (305 held as Pass 2 made them, the rest with spans or arguments supplied; 24 with type corrected) and 6 removed for resting on one shared word; 19 added. Every kept and added link has the exact words at both ends, checked against the edition.
+- Word-senses: 82 entries, 31 decided and 51 left open with their options. Where a source outside the library would settle a question, the entry says which source (citation needed) and makes no claim.
+- Synopses: 491 passages, 66 sections, 50 chapters and the book, written in my own words, each saying what the unit shows of God and of man.
+- Corrections: 15, each naming the field, the error, the correction and the reason.
+
+## Closing prayer
+
+At the close I prayed with thanks for the book's witness to God as Creator, judge and keeper of his word. I asked that what I have written here hold to the text and claim nothing it does not support. I asked that my errors be found and corrected by those who come after. And I asked that readers of these records be led to the God who meant evil for good, to keep many people alive.

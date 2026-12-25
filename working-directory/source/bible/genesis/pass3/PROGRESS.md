@@ -12,8 +12,8 @@ Reading helper (outside the repo, location only): /home/user/analysts/tools/genr
 - [x] 4. links.jsonl (existing links in which Genesis is the later text; added links)
 - [x] 5. word-senses.jsonl
 - [x] 6. synopses.jsonl
-- [ ] 7. corrections.jsonl
-- [ ] Closing prayer, final commit, push
+- [x] 7. corrections.jsonl
+- [x] Closing prayer, final commit, push
 
 ## Current position
-Steps 1-4 complete (48 structure, 67 expressions, 57 concepts, 558 subjects; links: 1 hold record listing 305, 394 completed, 24 corrected, 6 removed, 19 added). Step 5: 82 word-senses (31 decided, 51 undecided with options). Step 6: 608 synopses (491 passages, 66 sections, 50 chapters, book). Next: step 7, corrections.
+Steps 1-4 complete (48 structure, 67 expressions, 57 concepts, 558 subjects; links: 1 hold record listing 305, 394 completed, 24 corrected, 6 removed, 19 added). Step 5: 82 word-senses (31 decided, 51 undecided with options). Step 6: 608 synopses (491 passages, 66 sections, 50 chapters, book). Step 7: 15 corrections. Closing prayer recorded. All steps complete.
