@@ -15,4 +15,4 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md. Reading copy (Greek lines only,
 - [ ] Prayer at the close; final message
 
 ## Current position
-Step 1: chapters 1–6 read and noted (reading copy to line 378). Next: 7.1 (line 379).
+Step 1: chapters 1–9 read and noted (reading copy to line 581). Next: 10.1 (line 582).
