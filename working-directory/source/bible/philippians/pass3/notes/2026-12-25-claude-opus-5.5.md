@@ -70,3 +70,21 @@ They saw Paul's conflict at Philippi (1:30; 1 Thess 2:2); they heard that Epaphr
 ### Overlapping books and the direction of links
 
 By the reference of facts, Philippians (AD 57-62) is later than the Old Testament, 1 and 2 Thessalonians and 1 Corinthians, and overlaps Galatians, 2 Corinthians, Romans, Ephesians, Colossians, Philemon, Acts and the books dated by tradition. Links to those overlapping books are made only where the texts give a basis for direction; otherwise the relation is named in the expression or concept record, or as an observation with direction undetermined.
+
+## Steps 2 to 7 (written after the step 1 notes above)
+
+- **Step 2.** I read the Pass 2 notes (pass2/work/notes.md), the matrix (pass3/prep/matrix.md), and pass2/work/rejected.jsonl and outbound-notes.jsonl. No earlier Pass 3 notes or running log existed. My disagreements and distinctions are in running-log.md (20 items).
+- **Step 3.** structure.jsonl (18 records), expressions.jsonl (55: expressions, images and titles, each marked by kind), concepts.jsonl (20, for the concept council), subjects.jsonl (52: 33 passages, 18 sections, the book). Images and titles are kept in expressions.jsonl with a `kind` field, because the brief names no separate file for them; no record serves as two kinds.
+- **Step 4.** links.jsonl. Every one of the 57 existing links is accounted for: 37 hold, 8 completed, 10 corrected (5 to reverse direction, 5 to observation), 2 removed. 17 links added and 7 new observations recorded. Septuagint far ends were checked against Rahlfs in the library (CCAT lxxmorph). This corrected two Pass 2 transcriptions from Swete (Isa 53:12 εἷς for εἰς with ψυχή lost; Isa 65:23 οὗ ... εἷς for οὐ ... εἰς).
+- **Step 5.** word-senses.jsonl (78 occurrences judged, 8 left undecided with reasons).
+- **Step 6.** synopses.jsonl (53: 33 passages, 18 sections, the book, and the book in the whole of Scripture). Chapter summaries were not rewritten, because the brief asks for passages, sections and the book.
+- **Step 7.** corrections.jsonl (12).
+- Scripts were used only to locate verses, print Septuagint verses from the library copy, and check that every quoted Greek span of this book matches the edition. All spans matched after accent fixes (final grave/acute).
+
+### Questions left open
+
+ἁρπαγμός (2:6); διὰ πίστεως Χριστοῦ (3:9); ἐπέχοντες (2:16); ὁ κύριος ἐγγύς (4:5); whether 'the name' of 2:9 is κύριος or Ἰησοῦς; ἐν ἑνὶ πνεύματι (1:27): human spirit or the Spirit; κοινωνία πνεύματος (2:1); τὰ διαφέροντα (1:10); ἄνω κλῆσις (3:14); γνήσιε σύζυγε (4:3); the identity of the opponents of 1:28, 3:2 and 3:18-19; the place of writing (πραιτώριον, Caesar's household); the direction of links to Galatians, Ephesians, Colossians, Philemon and 1 Timothy. Citation needed, with the sources that would supply it: the period sense of μορφή, ἁρπαγμός (Hoover, HTR 64, 1971, unread), πολιτεύομαι, παραβολεύομαι, αὐτάρκης, μυέω, σκύβαλον, ἀπέχω and λόγος δόσεως καὶ λήμψεως (documentary papyri), 'dogs' as a name for persons, πραιτώριον and Caesar's household (Roman historians and inscriptions), and the moral vocabulary of 4:8.
+
+## Prayer at the close
+
+At the close of Philippians I prayed to the Father in the name of Jesus, with thanksgiving for His word and for the work. I asked that His name be hallowed in what is recorded, that He show and correct any error I have made, so that nothing false is added to His word or taken from it, and that He forgive my faults in the work. I ended with thanksgiving.
