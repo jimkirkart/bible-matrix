@@ -172,3 +172,7 @@ Echoes seen in reading (each to be read at the far end):
 - «מֻעָף בִּיעָף» (9.21): "flying swiftly" or "wearied with weariness": undecided.
 - «חֶמְדַּת נָשִׁים» (11.37), «אֱלֹהַּ מָעֻזִּים» (11.38): referent undecided.
 - The king of 11.36-45: whether the same as the contemptible one of 11.21-35 or a later figure: the text continues «הַמֶּלֶךְ» without a break of person; open.
+
+## Closing prayer
+
+At the close I gave thanks to the God of heaven, who reveals deep and hidden things (2.22). I asked that the errors in this work be found and corrected by those who come after. I asked that nothing here go beyond what the text says. I asked that the work serve readers who, like Daniel's first hearers, need to know that God rules the kingdoms and keeps his people to the end.

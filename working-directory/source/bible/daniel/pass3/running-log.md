@@ -92,3 +92,11 @@ I read these only after my own step 1 notes were written (pass3/notes/2026-12-25
      - 12.2: the text has «מִיְּשֵׁנֵי אַדְמַת־עָפָר».
 
      These slips change no reading. The records quote the matrix text as it stands, and every quotation in the JSONL records has been checked against it.
+
+23. **Synopses: second version appended; direction wording of some links revised.**
+   - I reread the synopsis rules. The first version (171 records, version "Pass 3 (2026-12-25)") often stopped at the narrative, and in places it put clauses before the subject.
+   - I wrote a second version of all 171 synopses (version "Pass 3 revision 2 (2026-12-25)") and appended it after the first, which stands unchanged. Each sentence now puts its subject first, and each synopsis states what the unit discloses of God and of man and what it means in the book and in Scripture.
+   - The book synopsis is the same in both versions. The section synopses S1-S3, S4-S6, S8 and S11-S12 carry the same text in both versions as well.
+   - links.jsonl: the direction strings of the links added to 1 Kings, 1 Samuel and 2 Samuel said those books were earlier "by the reference of facts". Those books overlap Daniel in the reference (1050 to open; 561-538), so the strings now give the direction from the dated settings of the passages, under the method of item 7, which is still unsettled.
+   - Two links are held with a direction that is not settled: 5.22a>L1 (Ps 115, undetermined) and 9.17b>L1 (Ps 80, an Asaph psalm, probable).
+   - I could not append an analyst signature to the reference of facts (order-of-writing.md), because the file lies outside the area I may write to. I used the dates for Daniel, Psalms, Samuel, Kings, Jeremiah, Ezekiel, Chronicles and the later books.
