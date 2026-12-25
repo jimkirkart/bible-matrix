@@ -565,4 +565,6 @@ Ch23 expressions: 'περὶ ἐλπίδος καὶ ἀναστάσεως νε�
 
 Ch24 expressions: 'εὑρόντες τὸν ἄνδρα τοῦτον' (Luke 23.2; 24.5); αἵρεσις (5.17; 15.5; 24.5, 14; 26.5; 28.22); ἡ ὁδός (24.14, 22); 'τοῖς κατὰ τὸν νόμον καὶ ... προφήταις γεγραμμένοις' (Luke 24.44; 24.14; 28.23); 'ἀνάστασιν ... δικαίων τε καὶ ἀδίκων' (Dan 12.2; Luke 14.14); 'ἀπολογοῦμαι' + ἡγεμών (Luke 21.12-14; 24.10); 'κρίμα τὸ μέλλον' (17.31; 24.25); 'χάριτα καταθέσθαι τοῖς Ἰουδαίοις' (24.27; 25.9). Concepts: the defence before governors and kings (Luke 21.12; 9.15); the Way as continuity with the fathers, law and prophets; the collection (Rom 15; 1 Cor 16; 24.17); rulers pleasing the Jews (12.3; 24.27; 25.9).
 
-Chapters 1-24 done in the loop (records written).
+Ch25 expressions: 'ἐνέδρα ... ἀνελεῖν' (23.16; 25.3); 'χάριν καταθέσθαι τοῖς Ἰουδαίοις' (24.27; 25.9); 'ἄξιον θανάτου πράσσω' (25.11, 25; 26.31); 'Καίσαρα ἐπικαλοῦμαι' (25.11, 12, 21; 26.32; 28.19); ζητήματα (18.15; 23.29; 25.19; 26.3); 'ὃν ἔφασκεν ... ζῆν' (Luke 24.23; 25.19); δεισιδαιμον- (17.22; 25.19); κύριος of Caesar (25.26). Concepts: Paul before kings and governors (9.15; Luke 21.12); Roman verdicts of innocence; the appeal as the means of the Lord's 'δεῖ' (23.11; 27.24); Herodian king hearing the accused (Luke 23.8).
+
+Chapters 1-25 done in the loop (records written).

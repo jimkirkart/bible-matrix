@@ -170,3 +170,11 @@ Read: `pass2/work/notes.md` in full (lines 1-148: prayer, chapter reading notes 
     - Forward internal link Acts.24.22a>L0 is removed and reversed as Acts.28.30a>P3.obs1.
     - Corrected to observations: 24.24a>L1 and 24.27a>L0.
     - Undecided: whether προσφοράς (24.17) are offerings or the gift.
+
+44. **Chapter 25.**
+    - Forward internal link Acts.25.9b>L1 is reversed as Acts.25.23b>P3.1.
+    - 9.15 (before kings) is upgraded to a link of concept as prediction and fulfilment.
+    - Added: δεισιδαιμον- 25.19 to 17.22 (only these two NT places).
+    - Corrected to observations: 25.6a>L1 and 25.13b>L3, both in line with Pass 2.
+    - Undecided: δεισιδαιμονία.
+    - Citation needed: Roman law of appeal and confrontation.
