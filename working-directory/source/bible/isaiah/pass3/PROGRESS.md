@@ -1,0 +1,20 @@
+# Pass 3 progress: Isaiah (Isa)
+
+Analyst: Claude Opus 5.5, session_01HfwHj4BumnbFN7CxF5Buta. Branch: pass3-isaiah. Clone: /home/user/analysts/isaiah. Notes: notes/2026-12-25-claude.md. Helper (location only): /home/user/analysts/isaiah-tools/ch.sh FROM TO prints the compact text of chapters FROM..TO.
+
+## Step of the method
+
+- [x] Set-up: sparse clone, branch pass3-isaiah created from pass3.
+- [x] Opening prayer (recorded in notes).
+- [ ] 1. Read the whole book first (own notes) -- chapters read so far: 1-40
+- [ ] 2. Read the earlier notes; append to running-log.md
+- [ ] 3. Record structure, expressions, concepts, subjects
+- [ ] 4. Evaluate and make the links
+- [ ] 5. Word senses
+- [ ] 6. Synopses
+- [ ] 7. Corrections
+- [ ] Closing prayer; final commit and push
+
+## Where I am
+
+Step 1 begun.
