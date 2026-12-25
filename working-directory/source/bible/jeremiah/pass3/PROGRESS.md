@@ -9,7 +9,7 @@ Branch: `pass3-jeremiah`. Clone: `/home/user/analysts/jeremiah`. Helpers (not in
 - [x] Step 1. Read the whole book in Hebrew; own notes (notes file, "Step 1"). Chapters read: 1-52 (complete).
 - [x] Step 2. Read earlier notes (pass2/work/notes.md); running-log.md.
 - [x] Step 3. structure, expressions, concepts (subjects written with synopses in step 6).
-- [ ] Step 4. links.jsonl.
+- [x] Step 4. links.jsonl (LK0 holds 85; completed 174, corrected 51, removed 8, added 68).
 - [ ] Step 5. word-senses.jsonl.
 - [ ] Step 6. synopses.jsonl and subjects.jsonl.
 - [ ] Step 7. corrections.jsonl.
@@ -17,4 +17,4 @@ Branch: `pass3-jeremiah`. Clone: `/home/user/analysts/jeremiah`. Helpers (not in
 
 ## Where I am
 
-Steps 1-3 complete (structure 23, expressions 23, concepts 17). Next: Step 4 (links).
+Steps 1-4 complete (structure 23, expressions 23, concepts 17, links 302 records). Next: Step 5 (word-senses).
