@@ -191,7 +191,7 @@ corrections.jsonl has 12 records. I read the full Pass 2 records of the 23 Joel 
 - Joel.4.15b addressee and key terms were carried over from Joel.4.13b (sickle, winepress, decision do not occur in 4.15-17);
 - Joel.2.18a speaker should name the narrator for 2.18-19a, as its own claim does;
 - Joel.4.18b divergence and ambiguity cite Swete ἐκζητήσω at 4.21; Rahlfs reads ἐκδικήσω;
-- five fields cite Swete where Rahlfs agrees in wording (1.15a flag, 2.1b flag, 2.21a ambiguity, 4.1a divergence, where Rahlfs has ἐπιστρέψω for the field's ἐπιστρέφω): the source is restated;
+- four fields cite Swete where Rahlfs agrees in wording or sense (1.15a flag, 2.1b flag, 2.21a ambiguity, 4.1a divergence, where Rahlfs has ἐπιστρέψω for the field's ἐπιστρέφω): the source is restated;
 - Joel.3.5a ambiguity leaves open the source of "as Yhwh has said"; the clause is Obad 17.
 Fields left without comment are ones in which this reading found no error. Not corrected but left open: whether 2.1-11 describes the locusts of 1.4 and 2.25 or a further host (Joel.2.25a ambiguity; I judge the locust host, on 2.11 חֵילוֹ and 2.25 חֵילִי הַגָּדוֹל, but the passage is cast as coming and the text does not say "these locusts"); רְדוּ in 4.13 (the word index takes ירד "go down"; the form fits רדה "tread" as well).
 
