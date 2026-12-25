@@ -12,9 +12,9 @@ Notes file: `pass3/notes/2026-12-25-claude-opus-5-5.md`. Tools (wording checks o
 - [x] Step 4. links.
 - [x] Step 5. word senses.
 - [x] Step 6. synopses.
-- [ ] Step 7. corrections.
-- [ ] Prayer at the close; final commit and push.
+- [x] Step 7. corrections.
+- [x] Prayer at the close (notes 5); final commit and push.
 
 ## Current step
 
-- Steps 2-6 done. synopses.jsonl: 18 passages, 7 sections, 3 chapters, book, book in the whole of Scripture (30). Step 7 next: corrections.
+- All steps done. Records: structure 28, expressions 50, concepts 26, subjects 26, links 49 (LK00 holds 37 existing links; LK01-LK48), word senses 38, synopses 30, corrections 11. Running log entries 1-19. Nothing left to do on this book; open questions are listed in running log entry 19 and in the records marked undecided or citation needed.
