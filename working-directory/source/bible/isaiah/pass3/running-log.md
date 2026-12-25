@@ -65,3 +65,28 @@ links.jsonl has 196 records: one hold record (Isa.P3.LK001, 439 links held as th
     - 65.21-22 / Deut 28.30, a curse reversed.
     - 65.25 / Gen 3.14, the serpent's dust.
     - 1.2 / Deut 32.1, heaven and earth as witnesses.
+
+## 2026-12-25, Claude Opus 5.5 (session_01HfwHj4BumnbFN7CxF5Buta): step 5, word senses
+
+word-senses.jsonl has 25 records (Isa.P3.WS01-WS25). Each covers a word or title on whose sense a link, expression or concept of this book rests. Every one was judged by reading; a script only located the occurrences. The Greek is compared from the Rahlfs (CCAT) copy and kept apart from the Hebrew.
+
+1. **Kept undecided:**
+   - יַזֶּה in 52.15: sprinkle, or startle (the Greek has θαυμάσονται).
+   - פְּקַח־קוֹחַ in 61.1: opening of eyes, or of a prison (the Greek has τυφλοῖς ἀνάβλεψιν).
+   - 63.9, Ketiv לא against Qere לו: "he was distressed", or "no envoy ... but he himself" (the Greek has οὐ πρέσβυς οὐδὲ ἄγγελος).
+2. **Sense judged, a further question left open:**
+   - עַלְמָה in 7.14: a young woman. Whether virginity is implied, and who she is, is left open.
+   - אָשָׁם in 53.10: the reparation offering. Who is the subject of תָּשִׂים is left open.
+   - כִּפְלַיִם in 40.2: double. What the double is measured against is left open.
+   - יִרְאֶה in 53.11: see. The verb has no object in the Hebrew, and the Greek supplies φῶς. The Qumran reading is "citation needed (a published edition of 1QIsa-a)"; the source library holds no copy I could find.
+   - אֵל גִּבּוֹר in 9.5 and 10.21: the sense is judged. How the name applies to the child is left open, and the Greek of 9.5 does not have the title.
+3. **Homonym.** גאל I (redeem) and גאל II (defile) stand side by side in 63.3-4. They are different words, and nothing may rest on their likeness.
+4. **Referent kept apart from sense, as the specification directs:**
+   - עֶבֶד: Israel where named; the identity in the servant passages is undecided. The Greek of 42.1 supplies Jacob and Israel, and the Hebrew does not.
+   - צֶמַח in 4.2: the referent is open. Jer 23.5 and Zech 3.8 are later and are not read back into Isaiah.
+   - מְשִׁיחוֹ in 45.1: Cyrus. This is a figurative use of anointing to an office.
+5. **Greek renderings worth noting for the word studies:**
+   - 56.1 renders צִדְקָתִי by τὸ ἔλεός μου.
+   - 49.13 renders נחם by ἠλέησεν.
+   - 40.6 renders חַסְדּוֹ by δόξα.
+   - 53.10 renders אָשָׁם by περὶ ἁμαρτίας.
