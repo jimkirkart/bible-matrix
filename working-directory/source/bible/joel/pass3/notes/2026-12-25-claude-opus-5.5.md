@@ -174,3 +174,11 @@ word-senses.jsonl has 46 records for 37 words or expressions; every span is veri
 Points worth keeping. The same word in two senses is part of the book's design in four places: חַיִל (army 2.11, 25; yield 2.22), רָעָה (calamity Yhwh relents of 2.13; the nations' wickedness 4.13), שׁוּב (the people turn to Yhwh 2.12; Yhwh turns 2.14), קָרָא (the people call on Yhwh's name; Yhwh calls the survivors, 3.5). The Greek of Rahlfs was checked for each Greek reading cited (1.8, 1.15, 2.3, 2.17, 2.20, 2.23, 3.5, 4.14, 4.21). Citation needed where the decision rests on a lexicon or apparatus not in the library: HALOT or unabridged BDB (מוֹרֶה, פָארוּר, חָרוּץ), BHQ (4.21).
 
 I first wrote 1 Kgs 20.40 as a noun "decision" and Prov 30.25-27 as calling locusts a people; on reading the verses I corrected both before committing (the verb חָרָצְתָּ; ants only).
+
+## Step 6. Synopses
+
+synopses.jsonl has 38 records, version pass3.1, each appended to its unit's log (log "append"): the book, 14 sections, 23 passages. The Pass 2 versions are not changed. Builder b_syn.py writes them and checks that every section and passage of the matrix has one.
+
+What the new versions do that the Pass 2 versions did not: they state that the army is Yhwh's own and that the plagues of Egypt are spoken of Yhwh's own land (2.1-11); they name the two grounds of the plea, Yhwh's mercy and his honour among the nations, with Moses' plea (2.12-17); they do not say that the people fasted, which the text does not narrate (2.18); they name the reversal of each lament of chapter 1 in 2.21-27 and 4.18; they name the citation of Obadiah 17 at 3.5 and the two-sided calling of 3.5; they name the turning of the summons, the vats and the day against the nations in 4.9-14; and they keep undecided what is undecided (the speaker of 1.6-7, הַמּוֹרֶה, the extent of "all flesh", the valley's name, the clause of 4.21, which the synopsis states only as far as all readings agree: Yhwh will not leave the blood unanswered).
+
+On checking the drafts against the text I corrected four statements before committing: 4.19 says the blood was shed "in their land", whose land is not said; 4.18 does not say the channels are fed by the spring; 2.3 has fire before the host, not the host as fire; and the speaker of 4.11b is not named.

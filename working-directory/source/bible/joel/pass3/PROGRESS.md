@@ -11,6 +11,6 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md
 - [x] 3. structure.jsonl (20 records: 19 structures, 1 holds), expressions.jsonl (62), concepts.jsonl (15), subjects.jsonl (38); builder scripts in joel-tools (b_structure.py, b_expr.py, b_concepts.py, b_subjects.py)
 - [x] 4. links.jsonl (68 records: 1 holds record of 35 links, 12 handed, 11 completed or corrected, 42 added or evaluated from the earlier end, 2 notes); builder b_links.py
 - [x] 5. word-senses.jsonl (46 records for 37 words, 14 undecided); builder b_ws.py
-- [ ] 6. synopses
+- [x] 6. synopses.jsonl (38: book, 14 sections, 23 passages; pass3.1 appended); builder b_syn.py
 - [ ] 7. corrections
 - [ ] Prayer at close; final report
