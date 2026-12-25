@@ -8,7 +8,7 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md
 - [x] Prayer at start (recorded in notes).
 - [x] Step 1: read whole book in Greek, notes written (2026-12-25).
 - [x] Step 2: Pass 2 notes read; 18 running-log entries appended (2026-12-25).
-- [ ] Step 3: structure, expressions, concepts, subjects records.
+- [x] Step 3: structure (31), expressions (38), concepts (28), subjects (163: 134 passages, 29 sections) written.
 - [ ] Step 4: links evaluated and added.
 - [ ] Step 5: word senses.
 - [ ] Step 6: synopses.
@@ -16,4 +16,4 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md
 - [ ] Prayer at close.
 
 ## Current position
-Step 2 complete. Next: step 3 (records) - first read matrix.md in chunks, writing evaluations to notes; then write jsonl files.
+Step 3 complete. Next: step 4 (links.jsonl). Working scripts kept outside the clone (/tmp/rec); if lost, write links from the plan in notes ('Step 4 plan').
