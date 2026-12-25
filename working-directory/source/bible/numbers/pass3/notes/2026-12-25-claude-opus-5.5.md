@@ -534,3 +534,7 @@ C22. The two ways of "good" (טוֹב): YHWH's good to Israel (10.29, 32; 14.7; 
 ### Where the text calls out other Scripture (explicitly or by wording) — the earlier texts on which Numbers builds
 
 Exod 25.22 (7.89); Exod 25.40 (8.4); Exod 40.17-38 (7.1; 9.15-23); Exod 12 (9.1-14, esp. 9.12 ← Exod 12.46; 33.3-4 ← Exod 12.12; 14.8); Exod 13.2, 12-15 (3.12-13; 8.16-18); Exod 32.10-14 (14.12-19); Exod 34.6-7 (14.18, explicit "as you have spoken"); Exod 29.38-42 (28.6, explicit "made at Mount Sinai"); Exod 30.12-16 (31.49-54); Exod 15.1 (21.17); Exod 1.12 (22.3); Exod 17.8-16 (24.20); Exod 29.29 (20.26-28); Lev 10.1-2 (3.4; 26.61; 16.35); Lev 10.3 (20.12-13); Lev 16 (29.11 "the sin offering of atonement"); Lev 21.10-12 (6.7); Lev 25.10 (36.4 jubilee); Lev 27.34 (36.13); Lev 18.28 (33.56); Gen 12.3; 27.29 (22.6; 24.9); Gen 49.9 (24.9); Gen 49.1, 10 (24.14, 17); Gen 13.16 (23.10); Gen 46 (26); Gen 6.4 (13.33 Nephilim); Gen 9.6 (35.33); Gen 12.1/24.4 (10.30 wording); Gen 18.23-25 (16.22, concept).
+
+## Step 2 (earlier notes read)
+
+Read the Pass 2 notes, the Pass 2 passage list and the New Testament Pass 3 link records into Numbers; Greek checked in Rahlfs (CCAT lxxmorph library copy) with a reading script (`numbers-tools/lxx.py`, betacode to Greek, outside the clone). Thirty entries written to `running-log.md`. The Pass 2 notes agree with mine in substance throughout; the main distinctions are the division at 25.19, the wording of 12.8, Ps 95.8's Massah, and the Greek now available in Rahlfs for 2 Tim 2.19.
