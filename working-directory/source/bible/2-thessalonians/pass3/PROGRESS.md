@@ -9,6 +9,6 @@ Helper (reading only): /home/user/tools-2thess/lxx.py prints a Rahlfs verse from
 - [x] Step 3: structure (15), expressions (52), concepts (20), subjects (28); record sources in /home/user/tools-2thess/rec/{st,ex,co,su}.py; spans checked by /home/user/tools-2thess/check.py
 - [x] Step 4: links.jsonl 36 records: 1 holds record (22 ids, direction and type addenda), 1 completed, 4 corrected, 3 removed (wrong direction; later books hold them), 11 added, 16 observations; source /home/user/tools-2thess/rec/lk.py; every span checked at both ends
 - [x] Step 5: word-senses.jsonl 28 records (judged 17, undecided or referent open 11); source /home/user/tools-2thess/rec/ws.py
-- [ ] Step 6: synopses.jsonl
+- [x] Step 6: synopses.jsonl 31 records (18 passages, 9 sections, 3 chapters, book), each with previous_version; open questions left open in the text; source /home/user/tools-2thess/rec/sy.py
 - [ ] Step 7: corrections.jsonl
 - [ ] Prayer at close; final report
