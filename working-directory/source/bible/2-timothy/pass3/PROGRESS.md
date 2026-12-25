@@ -13,8 +13,8 @@ Notes file: `pass3/notes/2026-12-25-pass3-analyst.md`.
 - [x] Step 4: links evaluated and added (links.jsonl, 60 records: 27 corrections or completions of existing links (14 corrected, 13 completed), 1 removal (merge), 1 mark (deuterocanon), 27 new links, 1 note of an unreadable far end, plus records for links that hold (41), inbound links (28) and the direction basis)
 - [x] Step 5: word senses (word-senses.jsonl, 34 records: 25 judged, 2 favoured, 7 open)
 - [x] Step 6: synopses (synopses.jsonl, 37 new versions: book, 8 sections, 28 passages; Pass 2 versions untouched)
-- [ ] Step 7: corrections
-- [ ] Prayer at the close; final commit and push
+- [x] Step 7: corrections (corrections.jsonl, 15 records)
+- [x] Prayer at the close (recorded in notes); final commit and push
 
 ## Resume notes
 
@@ -26,3 +26,4 @@ Notes file: `pass3/notes/2026-12-25-pass3-analyst.md`.
 - Step 4 done 2026-12-25. links.jsonl built by /tmp/2tim/build/links.py; spans checked by check.py (174 spans, 0 bad); far passage ids checked against matrix.md headings. Running log entries 18-20 added.
 - Step 5 done 2026-12-25. word-senses.jsonl built by /tmp/2tim/build/senses.py; 46 spans checked, 0 bad; every restsOn id resolves.
 - Step 6 done 2026-12-25. synopses.jsonl built by /tmp/2tim/build/synopses.py.
+- Step 7 done 2026-12-25; book complete. synopses.jsonl log notes corrected (Pass 2 section and book synopses exist in matrix.md).

@@ -186,3 +186,13 @@ Every existing outbound link (70) and every inbound link (28 records) was read a
 - Jude 17 refers to words spoken beforehand by the apostles. The direction is from Jude.
 - Acts 20.25 and 2 Tim 4.20. No event is narrated in both. The question of Paul's later travels is not a link.
 - Considered and not recorded as links: Isa 28.16 (θεμέλιος; the foundation stone, not God's foundation with a seal); Prov 2.6 (rejected by Pass 2; I agree); 2 Cor 4.7 (vessels of clay; a different point); 1 Thess 5.6 (νήφωμεν; a common exhortation); 2 Thess 2.8 (ἐπιφάνεια of the coming; kept for the word study); Gal 1.5, 6.18 and Phlm 25 (formulas, recorded in expressions only).
+
+## Steps 5 to 7
+
+- Step 5: word-senses.jsonl, 34 records. Seven senses are left open because the text does not decide them: παραθήκη μου (1.12), πνεῦμα (1.7), τὸ μαρτύριον τοῦ κυρίου (1.8), the two κύριος of 1.18, ζωγρέω with αὐτοῦ / ἐκείνου (2.26), τὴν πίστιν τετήρηκα (4.7), ὁ τῆς δικαιοσύνης στέφανος (4.8). Two are favoured, not settled: θεόπνευστος as predicate (3.16), and the lion's mouth as a figure (4.17).
+- Step 6: synopses.jsonl, 37 new versions (book, 8 sections, 28 passages), appended; no earlier version changed.
+- Step 7: corrections.jsonl, 15 records: the eight empty Pass 2 structure records, with the wording each should carry, taken where possible from the Pass 2 notes' list of internal relations; the basis of 2Tim.2.23a; its subject; the p2 synopsis of 2Tim.1.8b ('the Lord will guard', where the text says the one whom Paul has believed 'is able to guard'); the argument of 2Tim.2.8a>L0; the 'parallel' flag on 35 outbound links; the unverifiable Septuagint statement in the ambiguity of 2Tim.4.16a; the kind of 2Tim.3.1a.
+
+## Prayer at the close
+
+At the close of the book I prayed in thanks for the reading. I asked that whatever in these records is not true to the text be found and corrected, and that the records serve those who read the letter to know the Lord it speaks of.
