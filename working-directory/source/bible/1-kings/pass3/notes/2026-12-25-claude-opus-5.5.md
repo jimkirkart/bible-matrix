@@ -275,3 +275,14 @@ Elijah calls the people near; "וַיְרַפֵּא אֶת־מִזְבַּח י�
 **Subjects (plainly).** Succession; the oath to Bathsheba; executions; wisdom; judging; administration; building the house; the dedication; prayer; trade and wealth; the queen of Sheba; foreign wives; adversaries; the division; the calves; the man of God; Ahijah's oracle; Shishak's raid; the reigns of Abijam, Asa, Nadab, Baasha, Elah, Zimri, Omri, Ahab, Jehoshaphat, Ahaziah; Jericho rebuilt; the drought; the widow; Carmel; the rain; Horeb; Elisha's call; the Aramean wars; Naboth; Micaiah; Ahab's death.
 
 Step 1 completed before opening the matrix or any earlier note.
+
+## Steps 5-7 (summary of what was done; the records hold the detail)
+
+- Step 5: 28 word senses, each judged from the context and the usage of the same word elsewhere in Scripture before the abridged BDB library copy was opened; the BDB gloss is recorded as a comparison, never as the ground. Left open: אֲחֹרַנִּית (18.37), שִׂיג (18.27), the two members of עָצוּר וְעָזוּב, the image behind סְעִפִּים (18.21); recorded as questions of text, not of sense: וַיַּרְא (19.3; Rahlfs ἐφοβήθη) and the plural verbs of 11.33 (Rahlfs singular).
+- Step 6: 339 synopses (book, 43 sections, 22 chapters, 273 passages), each a first Pass 3 version appended after the Pass 2 text. Each sentence was checked to open with its subject. Where the text leaves a question open (8.12 source of "YHWH said"; 16.7 beside 15.29; 18.37; 22.38 beside 21.19) the synopsis says so and does not settle it.
+- Step 7: 6 corrections outside the links (one synopsis, four Pass 2 structures, one speaker field). Link errors are in links.jsonl.
+- Checked in passing: the Swete readings that other books' Pass 2 links cite for 3 Kgdms 17.10, 17.23, 18.12, 19.10 and 19.13 agree with the Rahlfs text in the library (CCAT). Swete itself is not in the library.
+
+## Prayer at the close
+
+At the close of the work I prayed to the Lord in the name of Jesus: I gave thanks for His word and for the faithfulness it shows, that He keeps every word He speaks; I asked forgiveness for any error in this work and that whatever is not true in it be found and corrected by those who come after; and I asked that what is true in it serve the understanding of His word and the glory of His name.
