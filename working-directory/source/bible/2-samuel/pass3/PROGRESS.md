@@ -10,7 +10,7 @@ This book is one of the four named under "Carried over from Pass 2": its Pass 2 
 - [x] Prayer at start (recorded in notes).
 - [x] Step 1: read whole book in Hebrew (pointed text), notes written (2026-12-25).
 - [x] Step 2: Pass 2 notes read; NT analysts' links into 2 Samuel read; 27 running-log entries appended.
-- [ ] Step 3: structure, expressions, concepts, subjects.
+- [x] Step 3: structure (40 records), expressions (43), concepts (17), subjects (141 passages, 15 sections, book).
 - [ ] Step 4: links evaluated, corrected, added.
 - [ ] Step 5: word senses.
 - [ ] Step 6: synopses.
@@ -18,4 +18,4 @@ This book is one of the four named under "Carried over from Pass 2": its Pass 2 
 - [ ] Prayer at close.
 
 ## Current position
-Step 3: reading the matrix (prep/matrix.md) and writing structure, expressions, concepts, subjects.
+Step 4: evaluating the links where 2 Samuel is the later text (links.jsonl).
