@@ -6,7 +6,7 @@ Notes file: notes/2026-12-25-pass3-2cor-claude.md
 ## Steps of the method
 - [x] Prayer at the start of the book (recorded in notes)
 - [x] 1. Read the whole book in Greek; own notes (done; summary at end of step-1 notes)
-- [ ] 2. Read earlier notes; append to running-log.md
+- [x] 2. Read earlier notes; append to running-log.md (16 entries)
 - [ ] 3. Record structure, expressions, concepts, subjects
 - [ ] 4. Evaluate and make links
 - [ ] 5. Word senses
