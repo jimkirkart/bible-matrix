@@ -16,4 +16,4 @@ Notes file: pass3/notes/2026-12-25-claude-opus-5.5.md
 - [ ] Prayer at the close; final commit and push
 
 ## Where I am
-Steps 1-2 complete; next: step 3 (records). Matrix full records extracted read-only to /tmp/1john-data/1john.json (from origin/pass3:data/nt.js). Helpers: /tmp/1john-tools/v.py (verse lookup), lxx.py (CCAT LXX lookup). Recreate if lost.
+Steps 1-2 complete. Step 3 in progress: structure.jsonl (24) and expressions.jsonl (48) written; concepts and subjects next. Far ends read for links (John, OT, LXX via CCAT) - notes on them go into links.jsonl at step 4. Builder scripts in /tmp/1john-tools/build_*.py (if lost, the jsonl files are the record). Matrix full records extracted read-only to /tmp/1john-data/1john.json (from origin/pass3:data/nt.js). Helpers: /tmp/1john-tools/v.py (verse lookup), lxx.py (CCAT LXX lookup). Recreate if lost.
