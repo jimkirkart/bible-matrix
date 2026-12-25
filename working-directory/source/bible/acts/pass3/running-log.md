@@ -178,3 +178,15 @@ Read: `pass2/work/notes.md` in full (lines 1-148: prayer, chapter reading notes 
     - Corrected to observations: 25.6a>L1 and 25.13b>L3, both in line with Pass 2.
     - Undecided: δεισιδαιμονία.
     - Citation needed: Roman law of appeal and confrontation.
+
+45. **Chapter 26.**
+    - LXX searches:
+      - "στῆθι ἐπὶ τοὺς πόδας" occurs only in Ezek 2.1, so it is upgraded to a link.
+      - "ἀνοῖξαι ὀφθαλμούς" occurs only in Isa 42.7, so it is upgraded to a link.
+      - Jer 1.5, 7-8 (rescue and sending in a relative clause) is upgraded to a link, against Pass 2's observation, with reasons given.
+      - Isa 49.6 "εἰς φῶς ἐθνῶν" becomes a link; Swete is replaced.
+    - Luke 2.32 becomes a link (expression).
+    - Added links: Luke 23.14-15 (governor and Herodian king) and 20.32 (ἐν τοῖς ἡγιασμένοις).
+    - Added observations: 12.15 (Μαίνῃ) and 5.30 (διαχειρίζομαι).
+    - Gal.1.21a>L1 is removed. Acts.26.19a>L3 is restated without the claim of "tension"; the chronology is citation needed.
+    - Undecided: ἐν ὀλίγῳ; πίστει τῇ εἰς ἐμέ.

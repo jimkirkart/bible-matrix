@@ -567,4 +567,6 @@ Ch24 expressions: 'εὑρόντες τὸν ἄνδρα τοῦτον' (Luke 23
 
 Ch25 expressions: 'ἐνέδρα ... ἀνελεῖν' (23.16; 25.3); 'χάριν καταθέσθαι τοῖς Ἰουδαίοις' (24.27; 25.9); 'ἄξιον θανάτου πράσσω' (25.11, 25; 26.31); 'Καίσαρα ἐπικαλοῦμαι' (25.11, 12, 21; 26.32; 28.19); ζητήματα (18.15; 23.29; 25.19; 26.3); 'ὃν ἔφασκεν ... ζῆν' (Luke 24.23; 25.19); δεισιδαιμον- (17.22; 25.19); κύριος of Caesar (25.26). Concepts: Paul before kings and governors (9.15; Luke 21.12); Roman verdicts of innocence; the appeal as the means of the Lord's 'δεῖ' (23.11; 27.24); Herodian king hearing the accused (Luke 23.8).
 
-Chapters 1-25 done in the loop (records written).
+Ch26 expressions: 'ἐπ’ ἐλπίδι τῆς εἰς τοὺς πατέρας ... ἐπαγγελίας' (13.32; 26.6); 'λατρεύ- νύκτα καὶ ἡμέραν' (Luke 2.37; 26.7); 'πρὸς κέντρα λακτίζειν' (proverb); 'στῆθι ἐπὶ τοὺς πόδας σου' (Ezek 2.1); 'ἀνοῖξαι ὀφθαλμούς' (Isa 42.7); 'ἐξαιρούμενός σε ... ἀποστέλλω σε' (Jer 1.7-8); 'ἀπὸ σκότους εἰς φῶς' (Isa 42.16); 'ἐν τοῖς ἡγιασμένοις' (20.32; 26.18); 'ἄξια τῆς μετανοίας' (Luke 3.8; 26.20); 'φῶς ... λαῷ καὶ ἔθνεσιν' (Isa 49.6; Luke 2.32; 13.47; 26.23); Μαίνῃ (12.15; 26.24); 'οὐδὲν ... ἄξιον θανάτου' (Luke 23.15; 26.31). Concepts: the prophetic call (Ezek 2; Jer 1; Isa 42); the servant's light to the nations; the hope of Israel = resurrection; the threefold verdict of innocence (Luke 23; Acts 23.29; 25.25; 26.31).
+
+Chapters 1-26 done in the loop (records written).
