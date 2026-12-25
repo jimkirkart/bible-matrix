@@ -539,4 +539,6 @@ Chapter 10. Expressions: 'φοβούμενος τὸν θεόν' / 'σεβόμε
 
 Chapter 11. Expressions: 'δέχομαι τὸν λόγον τοῦ θεοῦ' (8.14; 11.1); 'ἐμνήσθην τοῦ ῥήματος τοῦ κυρίου' (11.16; Luke 22:61; 24:8; Acts 20.35); 'σωθήσῃ σὺ καὶ ὁ οἶκός σου' (11.14; 16.31; compare 16.15, 34; 18.8); 'κωλῦσαι τὸν θεόν' (11.17; compare 5.39); 'χεὶρ κυρίου' for and against (11.21; 13.11; Luke 1:66); 'Χριστιανοί' (11.26; 26.28). Concepts: Cornelius told twice by the narrator and once in Peter's mouth (10; 11.4-17; 15.7-9) as with Saul's call (9; 22; 26), the two threefold accounts; the equal gift; repentance as God's gift to Israel and the Gentiles (5.31; 11.18); the Antioch church formed by unnamed believers.
 
-Chapters 1-11 done in the loop (records written).
+Ch12 expressions: 'ἐπιβάλλω τὰς χεῖρας' (12.1; 4.3; 5.18; 21.27; Luke 21.12); 'ἄγγελος κυρίου ἐπέστη' (12.7; Luke 2.9); 'ἀπέστειλεν τὸν ἄγγελον αὐτοῦ' (12.11; Dan Th 3.95; 6.23); πατάσσω twice in 12.7, 23; 'ὁ λόγος τοῦ θεοῦ ηὔξανεν καὶ ἐπληθύνετο' (6.7; 12.24; 19.20). Concepts: rulers acting to please the Jews (12.3; 24.27; 25.9); God's glory not given to man (12.23; 14.14-15); prayer answered and not believed (12.5, 12-16).
+
+Chapters 1-12 done in the loop (records written).

@@ -49,3 +49,13 @@ Read: `pass2/work/notes.md` in full (lines 1-148: prayer, chapter reading notes 
    - LXX Deut 29:17 "ῥίζα ἄνω φύουσα ἐν χολῇ καὶ πικρίᾳ" and Isa 58:6 "λῦε πάντα σύνδεσμον ἀδικίας". Pass 2's wording for both is confirmed.
 
 30. **Acts 1.1 "ὧν ἤρξατο ὁ Ἰησοῦς ποιεῖν τε καὶ διδάσκειν": a correction of my own step-1 note.** My notes read 'began' as framing Acts as what Jesus continues to do. On checking Luke's use of 'ἤρξατο' + infinitive (Luke 4:21; 7:24; 11:29; 12:1, where 'began' has little force), and the parallel span in Acts 1.22 ('ἀρξάμενος ἀπὸ ... ἕως'), that reading is not required by the word. The sense is recorded as undecided (word-senses.jsonl), and no synopsis rests on the 'continuation' reading. Pass 2 did not make the claim.
+
+31. **Chapter 12 decided at the far end.**
+    - Theodotion Dan 3.95 is the only LXX verse with "ἀπέστειλεν τὸν ἄγγελον αὐτοῦ καὶ ἐξείλατο", so 12.11a>L0 holds. Dan 6.23 (Th) is added as a link.
+    - "ἐξείλατο ... ἐκ χειρός" occurs in at least 13 LXX verses, so Exod 18.4 stays an observation.
+    - Exod 12.11 is the only LXX verse with girding and sandals, but the verb forms differ and the gesture is ordinary dress, so it stays an observation.
+    - 2 Kgs 19.35 is the only LXX verse with "ἄγγελος κυρίου ... ἐπάταξεν"; it holds, corrected (the angel struck the camp, not the king).
+    - "ἄνθρωπος καὶ οὐ θεός" occurs only in Ezek 28.2, 9; the link holds, with the reference corrected to 28.2.
+    - Dan 5.23 and Isa 14 are observations.
+    - 12.24b>L0 is removed as a duplicate of 12.25a>L0.
+    - 2 Macc 9.9 and Josephus are citation needed.
