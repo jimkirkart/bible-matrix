@@ -6,7 +6,7 @@ Reading helper (outside the repo, location only): /home/user/analysts/tools/genr
 
 ## Steps of the method
 - [x] Set-up; brief, Pass 3 instructions, specification of meaning, order of writing read. Opening prayer made (recorded in notes).
-- [ ] 1. Read whole book (text.md) first, notes written as read
+- [x] 1. Read whole book (text.md) first, notes written as read
 - [ ] 2. Read earlier notes (pass2/work/notes.md); running-log entries appended
 - [ ] 3. structure / expressions / concepts / subjects
 - [ ] 4. links.jsonl (existing links in which Genesis is the later text; added links)
@@ -16,4 +16,4 @@ Reading helper (outside the repo, location only): /home/user/analysts/tools/genr
 - [ ] Closing prayer, final commit, push
 
 ## Current position
-Step 1: notes written through Gen 27:46; next read Gen 28 onward.
+Step 1 complete (notes through Gen 50 and whole-book design). Next: Step 2, earlier notes and running log.
