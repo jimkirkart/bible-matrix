@@ -13,4 +13,4 @@ Notes file: notes/2026-12-25-claude-opus-5-5.md
 - [x] Step 5: word-senses.jsonl (32).
 - [x] Step 6: synopses.jsonl (32: 21 passages, 10 sections, book).
 - [x] Step 7: corrections.jsonl (13).
-- [ ] Closing prayer, final commit, push.
+- [x] Closing prayer (recorded in notes); final commit and push. BOOK COMPLETE.
