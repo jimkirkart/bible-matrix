@@ -55,3 +55,11 @@ Earlier notes read: `pass2/work/notes.md` (Pass 2, 2026-12-15/16) and the Pass 2
 24. **Mal 1.9 voice.** Agreement with Pass 2: open. I add that the verse ends with אָמַר יְהוָה צְבָאוֹת, so the whole verse stands within Yhwh's speech; the first-person plural וִיחָנֵנוּ is the people's (or the priests') voice cited within it.
 
 25. **Mal 2.16.** Agreement with Pass 2: open. I add the Greek of Rahlfs, ἐὰν μισήσας ἐξαποστείλῃς ("if, hating, you send away"), which agrees with the Swete reading Pass 2 reports and reads the clause of the man who sends his wife away, not of Yhwh.
+
+26. **Steps 3-7 (2026-12-25): where the records go beyond or against the earlier notes.** Each item below is recorded in the named file; this entry lists the disagreements and distinctions only.
+   - Retyped Pass 2 links: Mal.3.5a>L0 (back_reference → callback); Mal.3.1a>L3 (callback → allusion, Joel 2.11; the Pass 2 doubt is answered by Joel 3.4 at Mal 3.23); Mal.3.22a>L0 and L1 (callback / allusion → explicit reference: the text names the torah of Moses at Horeb); Mal.3.22a>L2 (repetition → shared expression, the words are rearranged); Mal.3.23a>L0 (repetition → callback); Mal.3.23a>L1 (repetition → quotation, unmarked: six identical words with Joel 3.4); Mal.1.11a>L0 (allusion → shared expression, Ps 113 has no heading and its date is not decided). The handed links Lev.19.11a>L1, Lev.22.21a>L1 and L3 are retyped from callback to allusion: Malachi does not name the law.
+   - Joel.4.18b>L7 is the matrix id of the inbound Joel link of entry 17. Recorded at this end, retyped from repetition to shared content: Joel 4.19 and Mal 1.3 share Edom, שְׁמָמָה and מִדְבָּר, not a repeated phrase.
+   - The Isa 30.18-27 cluster of entry 11 is recorded as an observation (Mal.3.19a>P3.obs4); the single link of entry 11 is Mal.2.17a>P3.1.
+   - Mal 2.10 / Jer 3.8 (Judah as subject of בגד) was first noted as unique to Jer 3 and Mal 2.11; the check found Jer 5.11 also (with the house of Israel). The link stands on the joining of the verb with sending a wife away, which Jer 3.8 and Malachi alone have.
+   - Correction added beyond the earlier list: the form criterion of Mal.1.2a quotes the objection with בַּמֶּה, but 1.2 reads בַּמָּה (corrections.jsonl).
+   - The Pass 2 synopses are kept; the Pass 3 versions are appended (synopses.jsonl, version pass3.1).

@@ -171,3 +171,25 @@ Yhwh means to show a people who doubt His love and His justice that both stand, 
 - 3.22-24 order differs in the Greek (Moses last).
 
 ## Step 1 complete (2026-12-25). Next: read earlier notes and the matrix.
+
+## Steps 2-7 (2026-12-25)
+
+- Step 2: earlier notes and the inbound Pass 3 records read; running log entries 1-25.
+- Step 3: structure (20 records), expressions (57: 35 expressions, 9 titles, 13 images), concepts (15), subjects (33). Every Hebrew span checked by script against the edition text.
+- Step 4: links (94 records). The holds record keeps nine Pass 2 links. Five links handed to this end by the Leviticus, Deuteronomy and Proverbs analysts are evaluated: four hold, Prov.22.22a>L0 is removed (one shared rare verb, קבע). New findings and observations are joined word to word at both ends.
+- Step 5: word senses (59), with thirteen left undecided and the sources that would settle them named (BHQ The Twelve Minor Prophets; HALOT or DCH), none of which is in the library.
+- Step 6: synopses (33), appended as version pass3.1.
+- Step 7: corrections (10); running log entry 26.
+
+### Questions left open
+
+- Whether מַלְאָכִי in 1.1 is a name or a title.
+- Whether 1.11 states a present fact or a future promise.
+- The sense of בִּרְכוֹתֵיכֶם (2.2), הַזֶּרַע and וְנָשָׂא אֶתְכֶם אֵלָיו (2.3), קֹדֶשׁ יְהוָה (2.11), עֵר וְעֹנֶה (2.12), 2.15 as a whole, and the subject of 2.16a.
+- Whether מַלְאַךְ הַבְּרִית is the Lord Himself or the messenger of 3.1a; whether the messenger of 3.1 is the Elijah of 3.23 (the arrangement presents him so; the text does not say it in words).
+- לֹא כְלִיתֶם (3.6), וְשַׁבְתֶּם (3.18), and הָאָרֶץ (3.24).
+- Direction with Ps 21, 103 and 2 Sam 23 (taken provisionally as earlier) and with Proverbs (taken as earlier): for the council.
+
+## Prayer at the close
+
+At the close of the book I prayed to the Lord in the name of Jesus, with thanksgiving for His word and for the work given: that what has been recorded be true to His word and that any error in it be found and corrected; that nothing be added to or taken from His word through this work; for forgiveness of what was done amiss; and that His name be hallowed and His will be done in the use made of this work.
