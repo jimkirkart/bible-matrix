@@ -341,3 +341,30 @@ Notes on each far passage, kept for every link that reaches it.
 ## Step 5 note: word searches for claims of rarity
 
 Word searches (locating only) over the New Testament compact texts and the CATSS Septuagint: δίψυχος only Jas 1.8, 4.8 (none in the LXX); ἀποκυέω in the NT only Jas 1.15, 1.18 (LXX only 4 Macc 15.17); σητόβρωτος only Jas 5.2 and Job 13.28; μοιχαλίς in the LXX at Prov 18.22a, 30.20, Hos 3.1, Mal 3.5, in the NT at Matt 12.39, 16.4, Mark 8.38, Rom 7.3, 2 Pet 2.14, Jas 4.4; καταδυναστεύω frequent in the LXX (Exodus, Deuteronomy, Amos, Hosea, Habakkuk, Zechariah, Jeremiah, Malachi, Wisdom); τροχός with γένεσις in no other verse. I corrected my own step 4 record on Mal 3.5, which had called καταδυναστεύω rare, and made the Job 13.28 and τροχὸς τῆς γενέσεως records exact.
+
+## Questions left open at the close (no claim is made either way in the records)
+
+1. Which James wrote the letter (1.1 names only «Ἰάκωβος ... δοῦλος»).
+2. Whether "the twelve tribes in the dispersion" (1.1) is meant literally or of the church.
+3. Whether the rich man of 1.10 is a brother.
+4. The subject of «ἐπηγγείλατο» (1.12; 2.5): God is the natural reading, but he is not named in 1.12.
+5. The construction of «τῆς δόξης» in 2.1.
+6. Which name is "called over" the brothers (2.7).
+7. The sense of «βασιλικόν» (2.8).
+8. How far the objector's words run in 2.18.
+9. Whether δικαιόω in 2.21-25 means "declared righteous" or "shown righteous".
+10. The sense of «ὁ κόσμος τῆς ἀδικίας» and «τὸν τροχὸν τῆς γενέσεως» (3.6). Citation needed: LSJ (in the library as Perseus XML), s.v. τροχός, γένεσις, κόσμος; not consulted.
+11. The source and sense of the scripture of 4.5, and whose spirit is meant.
+12. Whether «φονεύετε» (4.2) is literal.
+13. Who «τὸν δίκαιον» is (5.6) and whether «οὐκ ἀντιτάσσεται ὑμῖν» is a statement or a question.
+14. Whether "the Lord" of 5.7-9 is God or Jesus Christ.
+15. The sense of «τὸ τέλος κυρίου» (5.11): the end the Lord gave Job (as the held link reads it) or the Lord's purpose.
+16. Whose soul is saved and whose sins are covered in 5.20.
+17. Whether passages may begin mid-verse (boundary at 3.5).
+18. The span "three years and six months" (5.17) is not in 1 Kings; Luke 4.25 has the same span. No source for it is named by either text.
+19. The direction of links between James and the letters that overlap it (Romans, Galatians, Hebrews, 1 Peter, 2 Timothy), and the director's ruling on Gospel sayings set before the writing of James.
+20. The six canon–Apocrypha links, deferred to the reading of those books.
+
+## Prayer at the close
+
+At the close of the book I prayed that what I have recorded be true to the text and claim nothing it does not give; that where I have erred the auditors and the council may see it and correct it; that the records serve the understanding of God's word and not my own opinion; and in thanks for the reading.
