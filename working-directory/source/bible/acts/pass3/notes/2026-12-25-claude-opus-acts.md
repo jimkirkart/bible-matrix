@@ -551,4 +551,6 @@ Ch16 expressions: 'δοῦλοι τοῦ θεοῦ τοῦ ὑψίστου' (16.
 
 Ch17 expressions: 'κατὰ τὸ εἰωθός' (17.2; Luke 4.16); 'παθεῖν τὸν χριστὸν καὶ ἀναστῆναι ἐκ νεκρῶν' (17.3; Luke 24.46; cf. 26.23); 'κρίνειν τὴν οἰκουμένην ἐν δικαιοσύνῃ' (17.31; Ps 9.9; 96.13; 98.9); 'οὐκ ἐν χειροποιήτοις' (7.48; 17.24); 'εἰ ταῦτα οὕτως ἔχει' (7.1; 17.11). Concepts: ignorance (3.17; 13.27; 17.23, 30); the creator against idols (14.15-17; 17.24-29); the appointed judge (10.42; 17.31); Jesus as king against Caesar (17.7; Luke 23.2); the Scriptures examined (17.2, 11); the resurrection dividing hearers (17.32; 23.6-9; 26.8, 24).
 
-Chapters 1-17 done in the loop (records written).
+Ch18 expressions: 'τὸ αἷμα ὑμῶν ἐπὶ τὴν κεφαλὴν ὑμῶν· καθαρὸς ἐγώ' (18.6; cf. 20.26; Ezek 33.4); ἐκτινάσσω (13.51; 18.6); 'εἶναι τὸν χριστὸν Ἰησοῦν' (18.5, 28; cf. 9.22; 17.3); 'μὴ φοβοῦ ... ἐγώ εἰμι μετὰ σοῦ' (18.9-10; cf. 23.11; 27.24); 'τοῦ θεοῦ θέλοντος' (18.21); 'ζέων τῷ πνεύματι' (18.25; Rom 12.11). Concepts: Roman officials finding only questions of Jewish law (18.14-15; 23.29; 25.19); the turn to the Gentiles (13.46; 18.6; 28.28); Paul working with his hands (18.3; 20.34); Paul keeping vows (18.18; 21.23-26).
+
+Chapters 1-18 done in the loop (records written).

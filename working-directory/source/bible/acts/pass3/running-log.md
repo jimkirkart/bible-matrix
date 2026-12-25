@@ -106,3 +106,11 @@ Read: `pass2/work/notes.md` in full (lines 1-148: prayer, chapter reading notes 
     - Ps 95 LXX structure is recorded as an observation.
     - 1Thess.1.6b>L0, 1Thess.2.13b>L1 and 1Thess.3.1b>L0 are removed. 1 Thess 1.6, 9 is added as a link.
     - Undecided: δεισιδαίμων; καιροί; Areopagus as hill or council.
+
+37. **Chapter 18.**
+    - The blood formula is common (2 Sam 1.16 has the exact Greek form). Ezek 33 is kept as a link of concept: the watchman made clear, with 20.26-27.
+    - "Do not fear, I am with you" is common, so Jer 1.8 and Isa 43.5 are observations.
+    - Neh 5.13 is a gesture only; Num 6.18 is an observation.
+    - Added: Rom 12.11 "τῷ πνεύματι ζέοντες" (link; ζέω occurs only in these two NT places).
+    - Rom.16.3a>L2, 2Cor.1.18b>L0 and 1Thess.3.6a>L0 are removed and replaced.
+    - Undecided: who had the vow in 18.18; the referent of πνεῦμα in 18.25; διὰ τῆς χάριτος in 18.27; where Paul "went up" in 18.22.
