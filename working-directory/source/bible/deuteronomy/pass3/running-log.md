@@ -1,0 +1,39 @@
+# Deuteronomy: running log
+
+The book's one running log. Entries are only appended; none is changed or deleted.
+
+## 2026-12-25, Pass 3, Claude (Opus 5.5): disagreements with and distinctions from the earlier notes
+
+Earlier notes read: `pass2/work/notes.md` (Pass 2 analyst, 2026-12-15), its raw chunk notes `pass2/work/step1-draft.md`, `pass2/work/outbound-notes.jsonl` and `pass2/work/rejected.jsonl`. No Pass 3 notes and no running log existed before mine. My own notes (`pass3/notes/2026-12-25-claude.md`) were written in full, from the Hebrew of the whole book, before these were opened.
+
+My reading agrees with the Pass 2 notes on the large divisions marked by the narrator's headings (1.1-5; 4.44-49; 28.69; 33.1), on the frame of the code (12.1 / 26.16), on the list of retellings of Exodus and Numbers, and on most of the questions the Pass 2 analyst left open (Moses' exclusion, Aaron's death place, the Passover of 16.2, 7, the tithe, 15.4 / 15.11, 24.16 / 5.9, the opaque phrases). I log only where I disagree or draw a distinction.
+
+1. **Love and hatred as the motive of the exodus (distinction).** Pass 2 records 7.7-8 as the text's stated reason for election. I add that the book sets this reason against two false readings in the same terms: the people's "in YHWH's hatred of us (בְּשִׂנְאַת יְהוָה אֹתָנוּ) he brought us out" (1.27) and the nations' imagined "because he hated them (וּמִשִּׂנְאָתוֹ אוֹתָם) he brought them out" (9.28), answered by "because YHWH loved you (מֵאַהֲבַת יְהוָה אֶתְכֶם) ... YHWH brought you out" (7.8; also 4.37). The opposition is shown by the wording at all three places. Recorded in structure.jsonl and concepts.jsonl.
+
+2. **The heart wished, withheld and given (distinction).** Pass 2 links 10.16 to 30.6. I draw the line further: God's wish "Oh that they had such a heart" (מִי־יִתֵּן וְהָיָה לְבָבָם זֶה, 5.29), the statement "YHWH has not given you a heart to know ... until this day" (29.3), the command "circumcise the foreskin of your heart" (10.16) and the promise "YHWH your God will circumcise your heart" (30.6) form one thread of the book. The command is answered by the promise of God's own act. Recorded as a structure finding and a concept.
+
+3. **Ammonite and Moabite exclusion and 2.29 (agreement, with a distinction).** Pass 2 notes the tension between 23.5 ("they did not meet you with bread and water") and 2.29 (Moses' message to Sihon says the Moabites of Ar sold food). I agree that the text holds both. The distinction: 2.29 reports Moses' words to Sihon, while 23.5 is the law's stated reason; 2.9 forbids war with Moab without saying whether Moab sold food. I make no harmonisation.
+
+4. **The order of the code after the Ten Words (distinction; not a finding).** Pass 2 does not raise it. In reading 12-26 I perceived a partial correspondence between the order of the laws and the order of the Ten Words (worship 12-13; the holy name and people 14; sacred times 14.22-16.17; authorities 16.18-18.22; life 19-21.9; sexual purity 22.13-23.19; property 23.20-24.7; justice 24.8-25.4; the brother's house 25.5-19). The fit is loose (21.10-23 and 22.1-12 sit awkwardly). The wording does not demonstrate it, so it is recorded only as an observation in my notes, with "citation needed" for the scholarly proposal (S. A. Kaufman, "The Structure of the Deuteronomic Law", *Maarav* 1/2, 1978-79), which is not in the library.
+
+5. **Who is king in Jeshurun (33.5) (distinction).** Pass 2 lists "מֶלֶךְ" in 33.5 among the questions. I judge from the context (33.2-5: YHWH comes from Sinai; the torah given; the heads of the people gathered) that the reading which the text supports is YHWH as king, and I keep the alternative (Moses) open. No synopsis of mine names Moses king.
+
+6. **Gen 1.2 wording in 32.10-11 (agreement, with a caution).** Pass 2 lists "תֹהוּ, רחף" under echoes of Genesis. I agree that both words of Gen 1.2 occur (תֹהוּ 32.10; יְרַחֵף 32.11, the verb's only other piel occurrence being Gen 1.2), but the wording alone does not show that the song intends the creation image. I record it as an observation only, not as a link.
+
+7. **Job 2.7 and Deut 28.35 (addition).** Pass 2 does not list it. "An evil boil (שְׁחִין רָע) ... from the sole of the foot to the crown" is shared (Deut 28.35; Job 2.7). The reference of facts places Job (by tradition) in 1446-1406 BC, overlapping Deuteronomy, so the table does not fix the direction, and neither text names the other. I record it as a shared expression without direction (observation), and leave the direction open.
+
+8. **Ps 90.1 and Deut 33.27 (addition).** Ps 90 is headed "a prayer of Moses the man of God" (the title of Deut 33.1) and opens "you have been our dwelling place (מָעוֹן)", where Deut 33.27 has "the eternal God is a dwelling place (מְעֹנָה)". The link would be held at the Psalms end (Psalms is open-ended in the table; the superscription names Moses). I note it for the Psalms analyst; no record of mine is made at the Deuteronomy end.
+
+9. **Ps 135.14 and Deut 32.36 (agreement, direction stated).** Pass 2 writes "32:36 = Ps 135:14". The psalm quotes the line exactly. The psalm also recounts the defeat of Sihon and Og and the gift of their land (Ps 135.10-12), which presupposes the conquest; so the psalm is later in its own testimony and the link belongs at the Psalms end. Not mine to make.
+
+10. **Direction of links to Genesis-Numbers (agreement, with a stated basis).** Pass 2 says Deuteronomy is later than Genesis to Numbers "in its own narrative frame (it recalls them)". I agree for the retellings, which name the events as past (1.6-3.29; 9.7-10.11; 24.9; 25.17). For Deut 33.13-16 and Gen 49.25-26 (shared wording of Joseph's blessing) the reference of facts gives overlapping ranges; I state the direction from the narrated order: Jacob's blessing is spoken in Egypt, Moses' in Moab at the end of the wilderness years (33.1 "before his death"), so Moses' blessing is the later speech. I record that basis with the link.
+
+11. **Duplicate passage at 14.21 (correction, not in Pass 2 notes).** The matrix holds two passages, Deut.14.21a and Deut.14.21b, each with the range 14.21-14.21. One verse cannot be two passages of the same range. Recorded in structure.jsonl (boundary) and corrections.jsonl after checking the full records.
+
+12. **Gerizim and the Levites (27.12, 14) (addition).** Levi is named among the six tribes on Gerizim "to bless" (27.12), and "the Levites" speak the curses (27.14); and the blessings of Gerizim are never spoken in ch. 27. The text gives all three facts and does not explain them. Left open.
+
+13. **Relation kinds (distinction).** Pass 2 worked with its own definitions (repetition, callback, back-reference, parallel account) because it found no glossary. Pass 3 rules require each link to name its kind and justification and to retype "formula". I use the types the matrix already holds where they fit, and in every added or corrected link I state the justification in words (shared expression, shared concept, shared structure, quotation, explicit citation), so that the kind does not rest on a label alone.
+
+14. **"Not with our fathers" (5.3) (agreement).** Pass 2 says the present generation is identified with the Horeb assembly. I agree, and add that "fathers" may be the wilderness generation or the patriarchs; the wording does not settle which, and no record of mine decides it.
+
+15. **The prophet like Moses (18.15-18; 34.10) (agreement, with a distinction).** Pass 2 notes that the relation lies within the book. I add that the singular "a prophet ... like me" may be read of one prophet or of a line of prophets (18.20-22 speaks of prophets in general). 34.10 measures later prophets against Moses one by one and says none like him had arisen. I record both readings and decide neither; the synopses say only what the text says: the promise stands open at the book's end.
