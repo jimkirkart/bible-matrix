@@ -8,11 +8,11 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md
 - [x] 1. Read the whole book (Greek), notes written as read (notes file, sections "Step 1")
 - [x] 2. Read earlier notes (pass2/work/notes.md), running-log entries
 - [x] 3. Records: structure (23), expressions (39), concepts (25, 339 passage entries), subjects (23 sections, 163 passages, book)
-- [ ] 4. Links: evaluate existing, add missing
+- [x] 4. Links: all 492 outgoing links evaluated (hold 183, completed 132, corrected 176, removed 1; 3 forward internal links reversed); 30 added (links.jsonl)
 - [ ] 5. Word senses
 - [ ] 6. Synopses (passages, sections, book)
 - [ ] 7. Corrections
 - [ ] 8. Prayer at close, final commit
 
 ## Current position
-Step 4: links. 416 of 492 outgoing links evaluated (through Rev.21.1a>L1); continuing in order.
+Step 5: word senses (word-senses.jsonl).
