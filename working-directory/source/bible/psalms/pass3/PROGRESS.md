@@ -17,4 +17,4 @@ Analyst: Claude (Opus 5.5), session_01HfwHj4BumnbFN7CxF5Buta. Branch: pass3-psal
 
 ## Where I am
 
-Step 1 begun.
+Step 3 in progress. Subjects (and draft synopses, to be revised at step 6) are hand-written per unit in work/units-*.txt, one line per unit: `KIND UNIT | subjects ; ... | ref span ; ... | synopsis` (KIND P passage, S section, B book). Spans may be typed unpointed; /home/user/analysts/psalms-tools/fixspans.py restores the edition's exact pointed wording (check only) and reports spans not found; /home/user/analysts/psalms-tools/build_units.py check|write|synopses formats subjects.jsonl / synopses.jsonl. Units done: Pss 1-24 (work/units-001.txt). Next: Ps 25 onward, then sections S1-S7 and the book; then structure, expressions, concepts.
