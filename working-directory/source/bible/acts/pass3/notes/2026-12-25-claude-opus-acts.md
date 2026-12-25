@@ -541,4 +541,6 @@ Chapter 11. Expressions: 'δέχομαι τὸν λόγον τοῦ θεοῦ' (
 
 Ch12 expressions: 'ἐπιβάλλω τὰς χεῖρας' (12.1; 4.3; 5.18; 21.27; Luke 21.12); 'ἄγγελος κυρίου ἐπέστη' (12.7; Luke 2.9); 'ἀπέστειλεν τὸν ἄγγελον αὐτοῦ' (12.11; Dan Th 3.95; 6.23); πατάσσω twice in 12.7, 23; 'ὁ λόγος τοῦ θεοῦ ηὔξανεν καὶ ἐπληθύνετο' (6.7; 12.24; 19.20). Concepts: rulers acting to please the Jews (12.3; 24.27; 25.9); God's glory not given to man (12.23; 14.14-15); prayer answered and not believed (12.5, 12-16).
 
-Chapters 1-12 done in the loop (records written).
+Ch13 expressions: 'ἰδοὺ χεὶρ κυρίου' (13.11; Exod 9.3); 'τὰς ὁδοὺς κυρίου τὰς εὐθείας' (13.10; Hos 14.10); 'βραχίονι ὑψηλῷ' Exodus formula (13.17); 'πληρόω/τελειόω τὸν δρόμον' (13.25; 20.24); 'ἐκτινάσσω τὸν κονιορτόν' (13.51; Luke 9.5; cf. 18.6); ἀπωθέω (7.27, 39; 13.46). Concepts: synagogue first (13.5, 14; 14.1; 17.1-2, 10, 17; 18.4, 19; 19.8; 28.17); the turn to the Gentiles (13.46; 18.6; 28.28); the promise to the fathers fulfilled in the resurrection (13.32-33; 26.6-8); ignorance fulfilling Scripture (3.17; 13.27); 'the work' (13.2; 14.26; 15.38).
+
+Chapters 1-13 done in the loop (records written).

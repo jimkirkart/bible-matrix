@@ -59,3 +59,15 @@ Read: `pass2/work/notes.md` in full (lines 1-148: prayer, chapter reading notes 
     - Dan 5.23 and Isa 14 are observations.
     - 12.24b>L0 is removed as a duplicate of 12.25a>L0.
     - 2 Macc 9.9 and Josephus are citation needed.
+
+32. **Chapter 13 decided at the far end.**
+    - The LXX settles several of Pass 2's unverified quotations: Ps 88.21, 1 Sam 13.14, Ps 2.7, Isa 55.3, Ps 15.10, Hab 1.5 and Isa 49.6.
+    - "βραχίονι ὑψηλῷ" is the regular Greek rendering, so Acts follows the Greek formula and no single verse is singled out.
+    - LXX Deut 1.31 has ἐτροφοφόρησεν; which verb Acts has is undecided.
+    - "τὰ θελήματά μου" occurs only in Isa 44.28, so that link is upgraded.
+    - "ἰδοὺ χεὶρ κυρίου" occurs only in Exod 9.3 (added).
+    - 13.16b>L6 is corrected to an observation: no source in the library gives Saul forty years.
+    - John 1.27 becomes an observation without direction (overlapping book).
+    - Gal.2.15a>L2 is removed in favour of 13.38a>L1.
+    - Open: 13.20, the 450 years (punctuation and reading differ between editions; citation needed: an apparatus); ἰδίᾳ γενεᾷ; ὅσια; the reading at 13.18.
+    - Incoming links from 1 Corinthians and 2 Thessalonians: none (checked in their matrices).
