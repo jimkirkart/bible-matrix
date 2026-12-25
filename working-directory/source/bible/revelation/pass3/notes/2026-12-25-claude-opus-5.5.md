@@ -422,3 +422,40 @@ C25 Restoration of Eden.
 - ἀρνίον (all forms): 29 occurrences.
 - ἐν πνεύματι: 4 occurrences (1:10; 4:2; 17:3; 21:10). Confirms D2.
 - κατοικέω of the earth-dwellers: 3:10; 6:10; 8:13; 11:10 (twice); 13:8; 13:12 (τοὺς ἐν αὐτῇ κατοικοῦντας); 13:14 (twice); 17:2 (οἱ κατοικοῦντες τὴν γῆν); 17:8. Plus 2:13 (twice, of the church and of Satan) and 18:2 κατοικητήριον, which are not the designation. 14:6 uses τοὺς καθημένους ἐπὶ τῆς γῆς.
+
+## Steps 5-7 (2026-12-25)
+
+- Step 5, word senses: 34 records in word-senses.jsonl, 18 decided and 16 undecided. Each undecided record lists the open senses and puts the occurrence under every one of them. Two records mark a citation as needed: κυριακὴ ἡμέρα (1:10) needs early Christian uses of the phrase, from an edition of the Apostolic Fathers; ψῆφος λευκή (2:17) needs a source on the ancient uses of white stones. While checking, I found that three comparisons in the first draft (Ps 89:28, Isa 60:14 and Ezek 9:4) were Pass 2 links that this pass holds. I corrected the records before the commit to say so.
+- Step 6, synopses: 187 in synopses.jsonl (163 passages, 23 sections, the book). Each synopsis is appended to the synopsis log in running-log.md. A synopsis names a far text only where a link to it is held or is a finding in this pass. Wherever the text leaves a question open, the synopsis says so and does not answer it. A second version of Rev.15.2a was appended: ἐπί with the accusative at 15:2 is "on or beside".
+- Step 7, corrections: 17 records in corrections.jsonl. Three are wrong-way incoming links held by other books (Colossians, James, 1 Timothy) for their analysts to remove. Five are speaker or addressee fields (14:12; 16:15; 18:9-10; 18:15-17; 18:17-19). Five are claims (6:8 pestilence; 13:18 the genitive; 14:8 θυμός omitted; 15:2 ἐπί; 20:4 to whom judgment is given). One is the Pass 2 synopsis of 13:18 and one the chapter 6 summary. One states the pattern of target verses (157 of the 176 corrected link records give a different far-end verse). One is the fault in the Swete Wisdom file (Wis 15-19 numbered 16-20).
+
+## Questions left open at the close
+
+Each of these is left open because the text does not settle it. Where a source outside Scripture would bear on it, the source is named and marked "citation needed". No claim is made either way.
+
+1. Who the 144,000 are (7:4; 14:1), and whether they are the multitude of 7:9. The heard/seen pattern of 5:5-6 bears on it but does not settle it.
+2. Which city is "the great city" of 11:8, where their Lord was crucified, since the same name is used of Babylon.
+3. The number of 13:18: whether ἀριθμὸς ἀνθρώπου is "a human number" or "the number of a man", and whom it counts. Citation needed: sources on ancient reckoning of names by number, such as Irenaeus, Against Heresies 5.30.
+4. The rider of the white horse at 6:2.
+5. Whether "from the foundation of the world" at 13:8 goes with "written" or with "slain". 17:8 is evidence for "written" but does not settle it.
+6. Whether τηρήσω ἐκ at 3:10 means keeping out of the hour or keeping safe through it.
+7. Whose blood is on the rider's robe at 19:13.
+8. What the grain harvest of 14:14-16 means.
+9. The first part of the name Armageddon (16:16). Citation needed: a Hebrew lexicon on the name and on Megiddo.
+10. What the white stone of 2:17 stands for. Citation needed: sources on the custom.
+11. What κυριακὴ ἡμέρα means at 1:10. Citation needed: early Christian uses (Didache, Ignatius) from an edition.
+12. Who the twenty-four elders are (4:4).
+13. Why the tribe list of 7:5-8 has its order and leaves out Dan and Ephraim. Citation needed: early interpreters and commentaries.
+14. The dates of 2 Esdras, Tobit, Wisdom and 1 Enoch. They are not in the order-of-writing reference, so the direction of every link to them is marked "citation needed". Source needed: critical introductions to these books. The texts of 2 Esdras and 1 Enoch are not in the library, so those far ends are unread.
+15. Variant readings that change the sense: 15:3 (αἰώνων or ἐθνῶν), 21:3 (λαοί), 13:10 (ἀποκτανθῆναι or ἀποκτενεῖ) and 5:10 (βασιλεύουσιν or βασιλεύσουσιν).
+16. Whether the genitive Ἰησοῦ in ἡ μαρτυρία Ἰησοῦ (1:9; 12:17; 19:10; 20:4) and ἡ πίστις Ἰησοῦ (14:12) is subjective or objective.
+17. Exod 15:12 in the Swete LXX file is defective, so the link at 12:16 rests on the Hebrew and on the words that can be read.
+18. Who sits on the thrones of 20:4, and what kind of life the first resurrection is.
+19. Whether the thousand years of 20:2-7 are a counted span or a figure.
+20. Whether the angels of the seven churches are heavenly messengers or human ones (1:20).
+21. Who speaks at 22:18. At 22:20 the witness is the one who is coming soon.
+22. Whether θυμός at 14:8 and 18:3 means passion or wrath, and whether ἐπί at 10:11 means "about", "against" or "before".
+
+## Prayer at the close of the book
+
+At the close I prayed to the Father in the name of Jesus. I gave thanks for His word and for the reading of the Revelation of Jesus Christ. I asked that any error in this work be found and corrected, and that nothing in it add to or take from the words of the prophecy (22:18-19). I asked that the work serve the understanding of His word and the hallowing of His name, that His will be done, and for forgiveness of what was done wrongly. Amen.

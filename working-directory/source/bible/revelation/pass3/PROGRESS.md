@@ -12,7 +12,7 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md
 - [x] 5. Word senses: 34 records (18 decided, 16 undecided with open senses listed; 2 citation-needed) (word-senses.jsonl)
 - [x] 6. Synopses: 187 (163 passages, 23 sections, book) in synopses.jsonl; each appended to the synopsis log in running-log.md
 - [x] 7. Corrections: 17 records (corrections.jsonl): 3 wrong-way incoming links for other books, 5 speaker or addressee fields, 5 claims, 1 Pass 2 synopsis, 1 chapter summary, 1 pattern of target verses, 1 source-file fault (Swete Wisdom numbering)
-- [ ] 8. Prayer at close, final commit
+- [x] 8. Prayer at close (notes), questions left open listed (notes), final commit
 
 ## Current position
-Step 8: prayer at close, final commit, handback.
+Complete. All eight steps done; handback sent to the coordinator.
