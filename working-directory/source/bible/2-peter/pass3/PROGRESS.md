@@ -7,7 +7,7 @@ Notes file: `pass3/notes/2026-12-25-claude-opus-5-5.md`. Tools (wording checks o
 
 - [x] Prayer at the start (stated in notes 0).
 - [x] Step 1. Whole book read in Greek; notes 1.1-1.8 written before opening matrix or earlier notes.
-- [ ] Step 2. Earlier notes read; running log.
+- [x] Step 2. Earlier notes read; running log.
 - [ ] Step 3. structure, expressions, concepts, subjects.
 - [ ] Step 4. links.
 - [ ] Step 5. word senses.
@@ -17,4 +17,4 @@ Notes file: `pass3/notes/2026-12-25-claude-opus-5-5.md`. Tools (wording checks o
 
 ## Current step
 
-Step 2 next: read pass2/work/notes.md (and any other earlier notes), then the matrix.
+- Step 2 done (running-log.md entries 1-14). Step 3 next: structure, expressions, concepts, subjects.
