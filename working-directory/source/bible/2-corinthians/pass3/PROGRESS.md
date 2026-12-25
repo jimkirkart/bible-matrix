@@ -9,7 +9,7 @@ Notes file: notes/2026-12-25-pass3-2cor-claude.md
 - [x] 2. Read earlier notes; append to running-log.md (16 entries)
 - [x] 3. Record structure (18), expressions (101: 79 expressions, 10 titles, 12 images), concepts (29), subjects (68 passages + 19 sections + book)
 - [x] 4. Evaluate and make links: links.jsonl, 67 records (12 completed, 31 corrected, 23 added, 1 holds list of 34). All 77 matrix links accounted for. Running log entries 17-21 appended.
-- [ ] 5. Word senses
+- [x] 5. Word senses: word-senses.jsonl, 46 records (35 judged, 11 open or partly open); generator /home/user/analysts/tools-2cor/gen/ws_gen.py; spans checked
 - [ ] 6. Synopses
 - [ ] 7. Corrections
 - [ ] Prayer at the close
