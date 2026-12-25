@@ -331,3 +331,13 @@ No formula of citation ("as it is written") occurs in Job. The echoes I noted, w
 - With Exodus, Leviticus, Numbers, Deuteronomy, Joshua (overlap): 5:18 / Deut 32:39; 7:21 / Exod 34:7; 31:6 / Lev 19:36; 31:7 / Num 15:39; 33:24 / Exod 21:30; 30:12; 42:10 / Deut 30:3; 42:11 / Josh 24:32; 42:15 / Num 27. Direction not shown by the wording in any of these.
 - With Psalms (overlap; single psalms undated by the table): 7:17-18 / Ps 8:5; 12:21, 24 / Ps 107:40; 21:16-18 / Ps 1:1, 4. Direction not shown; observations only.
 - Later books where Job is the earlier text (not mine to link): Isa 41:20 (12:9); Prov 3:11-12 (5:17); Prov 8:22 (40:19); 1 Cor 3:19 (5:13); Rom 11:35 (41:3); and others for the analysts of those books.
+
+## Steps 6 and 7, and the close
+
+- Passage synopses (220) were written with the confirmations, term logs and subjects, passage by passage. Section (44, on the Pass 2 sections Job.S1-S44), chapter (42, written as units Job.ch.1-Job.ch.42 for the Pass 2 chapter keys), book (Job) and book-in-the-whole (Job.inWhole) synopses were then written, 88 in all, each with a subject list. Every synopsis is appended as a new version; no earlier version is changed.
+- The higher synopses keep the undecided points open: the speaker's stance in 24:18-24 and 27:13-23; no verdict on Elihu; 38:36 טֻחוֹת/שֶׂכְוִי; כְאָדָם at 31:33 (men or Adam); בְאֶחָד at 23:13; the object of אֶמְאַס and the sense of וְנִחַמְתִּי עַל at 42:6. Kimah and Kesil (38:31; 9:9) are left untranslated.
+- Step 7: the Pass 2 section, chapter and book lines were read against the text; no error was found in them. All corrections are in corrections.jsonl (13), all made at passage level. The last one: Pass 2 gives the Greek total at 42:16 as 240 years; Rahlfs reads DIAKO/SIA TESSARA/KONTA O)KTW/, 248.
+
+## Closing prayer
+
+At the close of Job I prayed, in secret and with few words, giving thanks to the Lord for his word and for the reading of Job. I asked that where this work has erred it be found and corrected and do no harm, that nothing false be taught by it, that those who use it be led to the truth of his word and not to my words, and that I be forgiven what was done amiss; I asked in the name of Jesus and gave thanks.
