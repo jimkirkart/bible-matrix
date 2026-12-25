@@ -252,3 +252,13 @@ How the far ends were read. For each Old Testament far end I read the verse rang
 - New Testament: 2 Cor 1:1-2; 11:30-33; 1 Cor 12:12-13; Rom 15:25-27; Acts 3:24-26.
 
 The removals by direction rest only on the order of writing; their substance is not judged false, except Gal.3.6a>L5, where both texts take the compound verb from Genesis.
+
+## Step 7 and close
+
+Corrections to other fields of the matrix are in `corrections.jsonl` (22 records): the addressee of 2.15-21, three claim fields that decided questions the text leaves open (2.6 parenthesis, 2.20, 3.4), one missing ambiguity (3.26), three purpose classes (3.19, 4.19, 5.17), one form criterion (3.19-20), the two senses of νόμος in 4.21, the Genesis places of "καὶ τῷ σπέρματί σου", and notes supplied for the eight Pass 2 structure entries that had none.
+
+Not done, and why: the reference of facts asks an analyst who uses a fact with fewer than ten signatures to verify it and sign it. I used the order of writing for every direction judgement. I did not verify its dates independently and did not sign, because the file lies outside the book's folder, where I may not write. The direction judgements rest on the table as it stands.
+
+### Closing prayer
+
+At the close of the book I prayed: in thanks to God for the gospel that Galatians defends, the grace of God in Christ who gave himself for our sins; that what I have recorded may be true to the words God gave, and that where I have erred the error may be seen and corrected by those who read after me; that the questions I have left open may stay open until the text itself settles them, and that I may not have closed any by my own preference; and for all who will read this letter through the matrix, that they may hear in it the freedom for which Christ set us free and the love that fulfils the law.
