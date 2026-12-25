@@ -57,3 +57,15 @@ This log is only appended to. Each entry gives the date, the analyst, and a disa
 26. **Matt 21.14 and 2 Sam 5.8 (agreement with the Matthew analyst).** The Matthew analyst downgraded the link to an observation. I agree. The Hebrew of 5.8 is obscure, and the Greek's εἰς οἶκον κυρίου ("the house of the Lord") is not the Hebrew's אֶל־הַבָּיִת ("the house"). The relation rests partly on the Greek reading.
 
 27. **Gal 4.14 and 2 Sam 19.28 (note).** The Galatians analyst cites "Swete 2 Kgdms 19:27" for ὡς ἄγγελος τοῦ θεοῦ. Swete is not in the library, so that reading cannot be checked. The Rahlfs copy in the library reads ὡς ἄγγελος τοῦ θεοῦ at 2 Kgdms 19.28 (19.27 in English numbering) and καθὼς ἄγγελος θεοῦ at 14.17, so the Galatians span is supported by the text that can be read. The expression כְּמַלְאַךְ הָאֱלֹהִים stands in the MT at 14.17, 14.20 and 19.28.
+
+## 2026-12-25, claude-opus-5.5 (Pass 3 book analyst, 2 Samuel): entries made during step 4 (links)
+
+28. **Links held at the 1 Samuel end that point to 2 Samuel (disagreement on direction).** The matrix shows links from 1Sam.11.12a (לֹא־יוּמַת אִישׁ בַּיּוֹם הַזֶּה / 2 Sam 19.23 הַיּוֹם יוּמַת אִישׁ בְּיִשְׂרָאֵל) and from 1Sam.15.12a (וְהִנֵּה מַצִּיב לוֹ יָד / 2 Sam 18.18) into this book. On the judgement recorded in 2Sam.P3.link.direction, 2 Samuel is the later text in every link with 1 Samuel, because 2 Samuel opens after the event that closes 1 Samuel and names 1 Samuel's events as past. These two links should therefore point from 2 Samuel to 1 Samuel. They are not mine to change; I did not add duplicates of them in `links.jsonl`. The wording at both ends is sound, and I agree with the links in substance.
+
+29. **2Sam.21.1b>L1 and Swete (distinction).** The earlier argument cited Swete for ἐκλεκτοὺς Κυρίου at 21.6. Swete is not in the library. The Rahlfs text in the library (13.2Sam.mlxx, 21.6) reads ἐκλεκτοὺς κυρίου, so the point is supported by the copy that can be read. The citation of Swete is replaced in the link record.
+
+30. **21.8 Michal / Merab (no claim).** The MT names Michal as the mother of Adriel's five sons; 1 Sam 18.19 names Merab as Adriel's wife. The library's Rahlfs text also reads Μιχολ at 21.8. No witness that reads Merab is in the library, so I make no claim either way. Citation needed: the apparatus of a critical edition of Samuel (BHS or BHQ) would show whether any Hebrew or Greek witness reads Merab.
+
+31. **2Sam.13.15b>L0 and 2Sam.14.12b>L1 (removed as duplicates).** Each joins the same two verses as another link (2Sam.13.6b>L2; 2Sam.14.12b>L0). 13.15b>L0 also places its near words (13.14) outside its own passage. Both are removed; nothing in either is false.
+
+32. **Links without near spans (method).** The Pass 2 link records give the far words only (in the note), and no near span. Under the brief, a link that is right in substance but lacks exact spans is completed. Every link kept has been completed with exact spans at both ends, checked against the compact texts. So the list of links that hold unchanged is empty.
