@@ -245,3 +245,11 @@ Every far end was read in the compact text of its book (SBLGNT or WLC/OSHB) and,
 ## Step 6: synopses
 
 67 new versions (47 passages, 19 sections, the book), each labelled "Pass 3 v1" and appended; the Pass 2 versions stay in the matrix. Where a word or construction was left undecided in step 5 (1:23 fullness, 5:18 ἐν πνεύματι, 6:2 πρώτη, 6:24 ἐν ἀφθαρσίᾳ, 4:15 ἀληθεύοντες, 1:12 we/you, 2:15 what is annulled), the synopsis states it without deciding. The Pass 2 section S2 synopsis is not followed in saying the first half commands nothing: 2:11 has μνημονεύετε. The 5:21/5:22 hinge is carried in Eph.5.18a, Eph.5.22a and S17.
+
+## Step 7: corrections
+
+17 records (Eph.P3.CR01-CR17): four wrong reference fields (Eph.2.11a>L0, Eph.1.11a>L1, Eph.5.1a>L1, Eph.6.14a>L3), one wrong target (Eph.6.14a>L1), link types and arguments (Eph.6.1a>L0, L1; Eph.4.7a>L0; Eph.4.26b>L0; Eph.5.1a>L0), an incomplete span (Eph.6.14a>L3), four cross-joined kind.basis fields (Eph.4.25b, 4.26b, 4.28b, 4.29b), a non-edition reading in Eph.6.5a purposes, the formFamily of Eph.5.11a, and the queued inbound direction notes for 2 Corinthians and Galatians.
+
+## Prayer at the close
+
+At the close I gave thanks to the Father in the name of Jesus for the text of this letter and for what it discloses of His purpose in Christ; I asked that what is wrong in this work be found and corrected by those who review it, that nothing here be taken for more than the text supports, and that the work serve the understanding of His word and not the analyst's opinion.
