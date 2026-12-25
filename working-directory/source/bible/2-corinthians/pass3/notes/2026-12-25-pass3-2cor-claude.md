@@ -250,3 +250,43 @@ Corrections to my reading notes from this check:
 - Eccl 12.14 LXX ἐὰν ἀγαθὸν καὶ ἐὰν πονηρόν: wording is not close enough to 5.10 εἴτε ἀγαθὸν εἴτε φαῦλον for a link; observation dropped to a note.
 - Ezek 20.41 LXX joins ἐν ὀσμῇ εὐωδίας προσδέξομαι ὑμᾶς with εἰσδέχεσθαι ὑμᾶς ἐκ τῶν χωρῶν: the same oracle (20.34) that 6.17 κἀγὼ εἰσδέξομαι ὑμᾶς takes up also has the fragrance of 2.14-16. Observation only; the text of 2 Cor does not join them.
 Confirmed as I had them: Gen 1.3; 3.1; 3.13; 33.11 (εὐλογίας = gift); 38.17 (ἀρραβῶνα); Exod 16.18; 31.18; 34.1, 29-35 (34.34 ἡνίκα δ' ἂν εἰσεπορεύετο ... περιῃρεῖτο τὸ κάλυμμα); Lev 4.24 (ἁμαρτία ἐστίν = it is a sin offering); Lev 19.19 (ἑτεροζύγῳ); Lev 26.12; Num 33.55 (σκόλοπες); Deut 15.10 (οὐ λυπηθήσῃ τῇ καρδίᾳ σου διδόντος σου); 16.17 (ἕκαστος κατὰ δύναμιν); 19.15; 25.3; 29.3 (ἕως τῆς ἡμέρας ταύτης); 1Kgdms 2.10 (the plus with Jer 9.22-23); 1Kgdms 16.7 (ἄνθρωπος ὄψεται εἰς πρόσωπον, ὁ δὲ θεὸς ὄψεται εἰς καρδίαν); 1Kgdms 25.27 (εὐλογίαν = gift); 2Kgdms 7.8 (κύριος παντοκράτωρ); 7.14; 15.21 (εἰς θάνατον καὶ ... εἰς ζωήν); Ps 31.2; 61.13; 111.9; 114.3, 8; 115.1; 117.17-18; 118.32 (ἐπλάτυνας τὴν καρδίαν μου); Prov 3.4; 21.22; 22.8; 22.8a; Isa 1.22; 9.1 (φῶς λάμψει ἐφ' ὑμᾶς); 25.8; 43.6, 18-19; 49.4, 8, 9, 13; 52.11; 55.10; 65.17; Jer 9.22-23; 38.31, 33; Ezek 11.19; 36.26-27; 37.27; 20.34; 28.24; Hos 10.12; Joel 2.11 (τίς ἔσται ἱκανὸς αὐτῇ); Zeph 3.20 (εἰσδέξωμαι ὑμᾶς); Lam 4.2 (ἀγγεῖα ὀστράκινα, ἔργα χειρῶν κεραμέως, of the precious sons of Zion); Exod 4.10 (οὐχ ἱκανός εἰμι).
+
+## Steps 4 to 7: record of the work
+
+Step 4 (links.jsonl). Every one of the 77 matrix links from 2 Corinthians was read at both ends. 34 hold as they stand (listed in one record). 12 were completed with spans and justification. 31 were corrected: the formulas καθὼς γέγραπται, κατὰ τὸ γεγραμμένον, λέγει γάρ and καθὼς εἶπεν ὁ θεός were retyped as explicit citations (4.13; 6.2; 6.16-18, five members; 8.15; 9.9); the Greek OT wording marked "unverified" in Pass 2 was checked against Rahlfs; the doubt on Hos 10.12 was removed (Rahlfs has γενήματα δικαιοσύνης ὑμῖν); two 'callback' links were retyped as allusions; Lev 19.19 was set to observation; the far end of 9.6 was narrowed to Prov 22.8; and 17 links were reversed in direction because 2 Corinthians is the earlier text (5 to Acts, 2 to 1 Timothy, 10 to Romans; Romans judged later from Rom 15.25-26 against 2 Cor 8-9). 23 links were added (Gen 1.3 and Isa 9.1 for 4.6; 1 Cor 15.54; Isa 25.8; 1 Sam 16.7; Ps 32.2; Ps 118.17-18; 2 Sam 7.8; Prov 22.8a; Deut 15.10; Prov 21.22; Jer 42.10 [49.10 LXX] twice and Jer 24.6; Gal 1.6; Gal 2.4; 2 Thess 3.8; 1 Thess 2.9; 1 Cor 1.8; 1 Thess 5.26; Joel 2.11; Exod 4.10; Deut 29.3), 7 of them as observations. Every span was checked by script against the compact texts and Rahlfs (location and wording only).
+Step 5 (word-senses.jsonl): 46 records; 11 leave the sense or a part of it open.
+Step 6 (synopses.jsonl): new synopses for the 68 passages, 19 sections and the book, appended as version pass3-v1.
+Step 7 (corrections.jsonl): 5 corrections to claims and synopses (2.14a, 4.13a, 6.1a, 6.3a, 11.30b). Errors in link fields are recorded in links.jsonl, not repeated here.
+
+## Questions left open by this reading (citation needed where a source would decide)
+
+- Which letter is the letter written in tears (2.4; 7.8), and who is the offender (2.5-11; 7.12). The text does not name them.
+- Who is included in "we" through the letter (Paul alone, or with Timothy and others).
+- Whether the "super-apostles" (11.5; 12.11) are the "false apostles" of 11.13.
+- 3.17 ὁ δὲ κύριος τὸ πνεῦμά ἐστιν: what the statement says of "the Lord".
+- 3.18 κατοπτρίζομαι: "beholding" (judged, tentative) or "reflecting" [citation needed: Greek lexicon entry, e.g. BDAG / LSJ].
+- 2.14 θριαμβεύω: Paul led as captive or as sharer [citation needed: Roman triumph custom, e.g. Plutarch, Aemilius Paullus 32-34; lexicon].
+- 5.21 ἁμαρτίαν ἐποίησεν: "sin" or "sin offering".
+- 5.3 the reading ἐνδυσάμενοι / ἐκδυσάμενοι (edition marks a variant).
+- 5.14 ἡ ἀγάπη τοῦ Χριστοῦ: Christ's love or love for Christ (judged in concepts as Christ's love, from 5.14b-15).
+- 5.16 κατὰ σάρκα: with the verb or with "Christ".
+- 5.17 καινὴ κτίσις: the person or the new order.
+- 6.1 Συνεργοῦντες: with whom.
+- 6.14-7.1: who the ἄπιστοι are.
+- 8.18 / 12.18: whether the same sending is meant.
+- 9.9: the subject of the citation of Ps 112.9 (111.9 LXX), God or the giver.
+- 9.15: what "his indescribable gift" names.
+- 10.7: indicative or imperative.
+- 11.31: what the oath vouches for.
+- 12.2-4: whether the third heaven and paradise are one place.
+- 12.7: what the thorn is.
+- 13.1: whether the two or three witnesses are the visits.
+- 13.11 παρακαλεῖσθε: "be comforted" or "heed the appeal".
+- 13.13 ἡ κοινωνία τοῦ ἁγίου πνεύματος: the sense of the genitive.
+- 4.13 and 12.18 πνεῦμα: the Spirit or a disposition.
+- The direction of links with Galatians, Ephesians, Philippians, Colossians, Philemon, James, 1 Peter, Luke and Hebrews: those books overlap 2 Corinthians in the reference of facts and the texts do not settle the order.
+- 13.1 / Deut 19.15: the reading of Swete (Pass 2 says στήσεται; Rahlfs has σταθήσεται) [citation needed: Swete, The Old Testament in Greek, Deut 19.15].
+
+## Prayer at the close
+
+At the close of the book I prayed to the Father in the name of Jesus, with thanksgiving for His word: that His name be hallowed and His will done in what was recorded; that whatever in this work is in error be found and corrected and not lead anyone astray; that the Lord guard His word from any alteration through this work; and for forgiveness of my errors and deliverance from evil.
