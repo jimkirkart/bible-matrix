@@ -150,6 +150,69 @@ Observations I do not intend to record as links unless the far reading demands i
 - **The king** never learns, in the text, who the people are until 7.3-6, and says of Haman's plan "who is he ... who has dared to do so?" (7.5), though he gave the ring (3.10). The author lets the reader see the king's ignorance.
 - **The first hearers** were Jews who kept Purim (9.27-28). The book gives the reason for the days and their name, and binds them on "their seed".
 
+## Step 2. Earlier notes read
+
+Read pass2/work/notes.md (2026-12-16) in full after step 1 was written. Disagreements and distinctions are entered in running-log.md (entries 1-14). No Pass 3 notes existed before these. Then read the New Testament analysts' links into Esther (Mark, Revelation): running-log entries 15-16.
+
 ## Far ends read (step 4)
 
-(Added below during step 4.)
+Each far passage was read once in its own book's compact text, with its context. Notes on each, kept for every link that reaches it:
+
+- **Gen 27.34** (Esau, on hearing that Jacob has taken the blessing): "וַיִּצְעַק צְעָקָה גְּדֹלָה וּמָרָה עַד־מְאֹד". Verb with cognate object, "great and bitter". The setting is a lost blessing; nothing else in Esth 4 matches.
+- **Gen 31.40** (Jacob to Laban): "וַתִּדַּד שְׁנָתִי מֵעֵינָי". Sleeplessness from hardship. Expression only.
+- **Gen 39.2-4, 21-23**: "וַיְהִי יְהוָה אֶת־יוֹסֵף", "וַיֵּט אֵלָיו חָסֶד וַיִּתֵּן חִנּוֹ בְּעֵינֵי שַׂר בֵּית־הַסֹּהַר". The Joseph account names the LORD as the one with Joseph and as giver of his favour. Esther "bears favour" (2.9, 2.15, 2.17, 5.2) and no giver is named.
+- **Gen 39.10**: "וַיְהִי כְּדַבְּרָהּ אֶל־יוֹסֵף יוֹם יוֹם וְלֹא־שָׁמַע אֵלֶיהָ". Confirms the Pass 2 link to Esth 3.4.
+- **Gen 40.1-23**: "אַחַר הַדְּבָרִים הָאֵלֶּה" (40.1); "וַיִּקְצֹף פַּרְעֹה עַל שְׁנֵי סָרִיסָיו" (40.2); "וְתָלָה אוֹתְךָ עַל־עֵץ" (40.19); "בַּיּוֹם הַשְּׁלִישִׁי ... וַיַּעַשׂ מִשְׁתֶּה לְכָל־עֲבָדָיו" (40.20); "וְלֹא־זָכַר שַׂר־הַמַּשְׁקִים אֶת־יוֹסֵף" (40.23). Bears on Esth 2.21-23 and 6.1-3.
+- **Gen 41.33-43**: "וְיַפְקֵד פְּקִדִים" (41.34); "וְיִקְבְּצוּ אֶת־כָּל־" (41.35); "וַיִּיטַב הַדָּבָר בְּעֵינֵי פַרְעֹה" (41.37); Pharaoh speaks of "רוּחַ אֱלֹהִים" in Joseph (41.38) and says "God has made known" (41.39); "אַתָּה תִּהְיֶה עַל־בֵּיתִי" (41.40); ring, clothing, gold chain (41.42); "וַיַּרְכֵּב ... בְּמִרְכֶּבֶת הַמִּשְׁנֶה ... וַיִּקְרְאוּ לְפָנָיו" (41.43). Confirms Esth 2.3-4, 3.10, 6.11, 8.2, 10.3. In Genesis the foreign king names God as the source of Joseph's wisdom; in Esther no one names God.
+- **Gen 43.14**: Jacob, sending Benjamin to the ruler of Egypt: "וְאֵל שַׁדַּי יִתֵּן לָכֶם רַחֲמִים לִפְנֵי הָאִישׁ ... וַאֲנִי כַּאֲשֶׁר שָׁכֹלְתִּי שָׁכָלְתִּי". He asks God for compassion before the ruler and resigns himself to loss. Esther (of Benjamin) goes to the king to seek his favour (4.8) and resigns herself: "וְכַאֲשֶׁר אָבַדְתִּי אָבָדְתִּי" (4.16). She asks the Jews to fast; the text names no one to whom the fast is directed.
+- **Gen 44.30-34**: Judah's plea for Benjamin before Joseph: "כִּי־אֵיךְ אֶעֱלֶה ... פֶּן אֶרְאֶה בָרָע אֲשֶׁר יִמְצָא אֶת־אָבִי" (44.34). Also 44.31 "בְּיָגוֹן שְׁאֹלָה". Confirms Esth 8.6.
+- **Gen 50.20**: "וְאַתֶּם חֲשַׁבְתֶּם עָלַי רָעָה אֱלֹהִים חֲשָׁבָהּ לְטֹבָה". The phrase "חשב רעה על" is common (also Zech 8.17). Esther has "מַחֲשַׁבְתּוֹ הָרָעָה אֲשֶׁר־חָשַׁב עַל־הַיְּהוּדִים" (9.25; 8.3). I make no link: the phrase is common, and the second half of Gen 50.20 (God planned it for good) has no counterpart in Esther's wording.
+- **Exod 1.9-10**: Pharaoh's speech against "עַם בְּנֵי יִשְׂרָאֵל". Not like Haman's speech in wording. No link.
+- **Exod 15.16**: "תִּפֹּל עֲלֵיהֶם אֵימָתָה וָפַחַד". Expression record only.
+- **Exod 17.14-16**: "כְּתֹב זֹאת זִכָּרוֹן בַּסֵּפֶר ... כִּי־מָחֹה אֶמְחֶה אֶת־זֵכֶר עֲמָלֵק ... מִדֹּר דֹּר". Pass 2 link to Esth 9.28 holds as an observation.
+- **Num 24.7**: "וְיָרֹם מֵאֲגַג מַלְכּוֹ". The only other Agag.
+- **Deut 12.10; 25.17-19**: rest from all enemies (hiphil נוח); in 25.19 the time to blot out the memory of Amalek. Pass 2 link to Esth 9.16 holds as observation.
+- **Deut 23.7**: "לֹא־תִדְרֹשׁ שְׁלֹמָם וְטֹבָתָם" (of Ammon and Moab). Esth 10.3 "דֹּרֵשׁ טוֹב לְעַמּוֹ" shares the verb and noun; the setting is unlike. No link.
+- **1 Sam 9.1-2**: "וַיְהִי־אִישׁ מבן־ימין וּשְׁמוֹ קִישׁ ... בֶּן־אִישׁ יְמִינִי". The introduction formula "אִישׁ ... וּשְׁמוֹ" and the gentilic match Esth 2.5.
+- **1 Sam 15**: 15.2-3 the LORD's charge concerning Amalek; 15.8-9 Saul takes Agag alive and spares him and the best of the spoil; 15.19 "וַתַּעַט אֶל־הַשָּׁלָל"; 15.21 the people took of the spoil; 15.28 "קָרַע יְהוָה אֶת־מַמְלְכוּת יִשְׂרָאֵל מֵעָלֶיךָ הַיּוֹם וּנְתָנָהּ לְרֵעֲךָ הַטּוֹב מִמֶּךָּ"; 15.32-33 Agag put to death. Bears on Esth 1.19, 3.1, 9.10, 9.15, 9.16.
+- **1 Sam 11.7**: "וַיִּפֹּל פַּחַד־יְהוָה עַל־הָעָם". Expression record only.
+- **1 Sam 23.17**: Jonathan to David, "וְאָנֹכִי אֶהְיֶה־לְּךָ לְמִשְׁנֶה". Expression record only.
+- **1 Sam 25.36**: Nabal at a feast "כְּמִשְׁתֵּה הַמֶּלֶךְ וְלֵב נָבָל טוֹב עָלָיו וְהוּא שִׁכֹּר". Expression record only.
+- **2 Sam 7.1**: rest from enemies. Expression record only.
+- **2 Sam 12.22**: David, fasting for the child: "צַמְתִּי וָאֶבְכֶּה כִּי אָמַרְתִּי מִי יוֹדֵעַ יחנני יְהוָה". Expression record only (fasting, weeping, "who knows").
+- **2 Sam 13.28**: "רְאוּ נָא כְּטוֹב לֵב־אַמְנוֹן בַּיַּיִן". At a feast; the merriment is the moment for the command that brings death. Bears on Esth 1.10.
+- **2 Sam 15.30**: David in flight "וְרֹאשׁ לוֹ חָפוּי ... וּבוֹכֶה". Mourning and shame. Bears on Esth 6.12.
+- **2 Sam 16.5**: "שִׁמְעִי בֶן־גֵּרָא" of Saul's family. The name Shimei in Esth 2.5 is shared; that the persons are the same is not shown. No link.
+- **1 Kgs 2.32-33**: "וְהֵשִׁיב יְהוָה אֶת־דָּמוֹ עַל־רֹאשׁוֹ ... וְשָׁבוּ דְמֵיהֶם בְּרֹאשׁ יוֹאָב". Expression record only.
+- **1 Kgs 14.29; 15.23; 16.27**: the closing formula "הֲלֹא־הֵם/הֵמָּה כְּתוּבִים עַל־סֵפֶר דִּבְרֵי הַיָּמִים לְמַלְכֵי ..."; 15.23 and 16.27 add "גְּבוּרָתוֹ" as Esth 10.2 does.
+- **2 Kgs 24.12-16**: the exile of Jehoiachin (named יְהוֹיָכִין in Kings). **2 Kgs 25.19**: "מֵרֹאֵי פְנֵי־הַמֶּלֶךְ". 
+- **Jer 24.1; 27.20; 28.4; 29.2**: Jeremiah names the king "יְכָנְיָהוּ / יְכוֹנְיָה / יְכָנְיָה". Esther's form "יְכָנְיָה" (2.6) is the form of Jeremiah (28.4; 29.2) and 1 Chr 3.16-17, not of Kings (word search for location only).
+- **Jer 14.3-4**: "בֹּשׁוּ ... וְחָפוּ רֹאשָׁם". Expression record only.
+- **Jer 29.7**: "וְדִרְשׁוּ אֶת־שְׁלוֹם הָעִיר". Expression record only.
+- **Jer 31.12-13**: "וְהָפַכְתִּי אֶבְלָם לְשָׂשׂוֹן וְנִחַמְתִּים וְשִׂמַּחְתִּים מִיגוֹנָם". The LORD speaks in the first person; he is the one who turns. Esther has the passive "נֶהְפַּךְ" (9.22) and names no agent.
+- **Isa 14.1; 56.3, 6**: see running-log entry 1. Isa 14.1 begins "כִּי יְרַחֵם יְהוָה אֶת־יַעֲקֹב".
+- **Isa 58.3-6**: "הֲכָזֶה יִהְיֶה צוֹם אֶבְחָרֵהוּ ... וְשַׂק וָאֵפֶר יַצִּיעַ". The LORD asks whether such a fast is the fast he chooses. Esther does not take up the question.
+- **Joel 2.12-14**: "שֻׁבוּ עָדַי ... וּבְצוֹם וּבְבְכִי וּבְמִסְפֵּד ... מִי יוֹדֵעַ יָשׁוּב וְנִחָם". Fasting, weeping, wailing, then "who knows", all in a call to return to the LORD.
+- **Jonah 3.5-10**: fast, sackcloth, the king leaving his throne for ashes; "וַיַּזְעֵק" (proclaimed); "אַל־יִטְעֲמוּ ... וּמַיִם אַל־יִשְׁתּוּ"; "מִי־יוֹדֵעַ יָשׁוּב וְנִחַם הָאֱלֹהִים ... וְלֹא נֹאבֵד"; God relents of "הָרָעָה". Bears on Esth 4.1-3, 4.14, 4.16.
+- **Zech 7.3-5; 8.16-23**: fasts of the exile (7.5 "כִּי־צַמְתֶּם וְסָפוֹד"); 8.16 "דַּבְּרוּ אֱמֶת אִישׁ אֶת־רֵעֵהוּ"; 8.17 "וְאִישׁ אֶת־רָעַת רֵעֵהוּ אַל־תַּחְשְׁבוּ"; 8.19 fasts to be "לְשָׂשׂוֹן וּלְשִׂמְחָה וּלְמֹעֲדִים טוֹבִים ... וְהָאֱמֶת וְהַשָּׁלוֹם אֱהָבוּ"; 8.22-23 "עַמִּים רַבִּים ... בִּכְנַף אִישׁ יְהוּדִי ... כִּי שָׁמַעְנוּ אֱלֹהִים עִמָּכֶם". Zechariah gives the reason as "God is with you"; Esther gives "the dread of the Jews had fallen on them" (8.17).
+- **Dan 1.8-9**: Daniel and the king's food and "יֵין מִשְׁתָּיו"; "וַיִּתֵּן הָאֱלֹהִים אֶת־דָּנִיֵּאל לְחֶסֶד וּלְרַחֲמִים לִפְנֵי שַׂר הַסָּרִיסִים". Bears on Esth 2.9.
+- **Dan 3.8, 12**: Chaldeans accuse the Jews; "לאלהיך לָא פָלְחִין וּלְצֶלֶם דַּהֲבָא ... לָא סָגְדִין". Bears on Esth 3.2-8.
+- **Dan 6.5-10, 13, 16, 19**: the officials can find no fault "לָהֵן ... בְּדָת אֱלָהֵהּ" (6.6); the law "כְּדָת־מָדַי וּפָרַס דִּי־לָא תֶעְדֵּא" (6.9, 13); "דִּי־כָל־אֱסָר ... לָא לְהַשְׁנָיָה" (6.16); the king "וְשִׁנְתֵּהּ נַדַּת עֲלוֹהִי" (6.19). Bears on Esth 1.19, 3.8, 6.1, 8.8.
+- **Dan 9.3**: "בְּצוֹם וְשַׂק וָאֵפֶר" with prayer. Expression record only.
+- **Ps 7.15-17**: "בּוֹר כָּרָה וַיַּחְפְּרֵהוּ וַיִּפֹּל בְּשַׁחַת יִפְעָל. יָשׁוּב עֲמָלוֹ בְרֹאשׁוֹ". The superscription names David (7.1).
+- **Ps 9.16-17**: the nations sink in the pit they made; "נוֹדַע יְהוָה מִשְׁפָּט עָשָׂה". Expression record only.
+- **Ps 30.12**: "הָפַכְתָּ מִסְפְּדִי לְמָחוֹל לִי פִּתַּחְתָּ שַׂקִּי". Expression record only.
+- **Ps 85.9**: "כִּי יְדַבֵּר שָׁלוֹם אֶל־עַמּוֹ". Expression record only.
+- **Ps 105.37-38**: "שָׂמַח מִצְרַיִם בְּצֵאתָם כִּי־נָפַל פַּחְדָּם עֲלֵיהֶם". The exodus.
+- **Prov 11.8; 16.33; 26.27**: 26.27 "כֹּרֶה־שַּׁחַת בָּהּ יִפֹּל"; 16.33 "בַּחֵיק יוּטַל אֶת־הַגּוֹרָל וּמֵיְהוָה כָּל־מִשְׁפָּטוֹ". Prov 16.33 bears on Esth 3.7 and 9.24 only by concept, and Esther does not say who decides the lot. I make no link to 16.33.
+- **Mal 3.16**: "וַיִּכָּתֵב סֵפֶר זִכָּרוֹן לְפָנָיו לְיִרְאֵי יְהוָה". See running-log entry 14.
+
+### Direction of links to books that overlap Esther in the reference of facts
+
+Esther (473 BC to an open end) overlaps Psalms, Judges, 1-2 Samuel, Ruth, Proverbs, Jeremiah, Lamentations, 1-2 Chronicles, Malachi, Ezra and Nehemiah. I judged each from the texts:
+- **1 Samuel, 2 Samuel**: earlier. They narrate nothing after David's reign. Esther names "the Agagite" (3.1) and "Kish, a Benjaminite" (2.5) without explanation; the names assume the hearers know Agag and Kish, who are known in Scripture from Num 24.7 and 1 Sam 9; 15.
+- **Jeremiah**: earlier for Jer 24 and Jer 31. Jer 30.2 has the LORD tell Jeremiah to write "all the words" in a book; the oracles belong to his ministry before and at the fall of Jerusalem. Esther narrates events of Ahasuerus's reign after the exile it names (2.6).
+- **Psalms**: Ps 7 earlier by its superscription ("לְדָוִד", 7.1). Ps 105 not decided: the psalm has no superscription; 1 Chr 16.8-22 sings 105.1-15, but not 105.38.
+- **Proverbs**: Prov 26 earlier: Prov 25.1 places chs. 25-29 as copied by the men of Hezekiah.
+- **Malachi**: not decided (see running-log entry 14).
+- **Chronicles, Nehemiah, Ezra**: no link is made from Esther to them. Expressions they share (1 Chr 12.33; Neh 2.5; Neh 8.10, 12) are named in the expression records only.

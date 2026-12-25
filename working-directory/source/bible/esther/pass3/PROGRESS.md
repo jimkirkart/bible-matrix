@@ -7,7 +7,7 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md
 - [x] Set-up: clone, branch pass3-esther, brief and instructions read (brief, body, pass-3-instructions, specification of meaning, order of writing).
 - [x] Prayer at start (recorded in notes).
 - [x] Step 1: read whole book in Hebrew, notes written (2026-12-25).
-- [ ] Step 2: read Pass 2 notes; running-log entries.
+- [x] Step 2: Pass 2 notes and NT links read; 16 running-log entries appended; far ends read and noted (2026-12-25).
 - [ ] Step 3: structure, expressions, concepts, subjects.
 - [ ] Step 4: links (read far ends; holds list; completed/corrected/removed/added).
 - [ ] Step 5: word-senses.
@@ -16,4 +16,4 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md
 - [ ] Prayer at close.
 
 ## Current position
-Step 1 done. Next: step 2 (pass2/work/notes.md, then matrix.md).
+Steps 1-2 done. Next: step 3 (structure, expressions, concepts, subjects).
