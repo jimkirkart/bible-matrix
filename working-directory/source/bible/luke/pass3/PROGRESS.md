@@ -7,7 +7,7 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md. Reading copy (Greek lines only,
 - [x] 0. Set-up; prayer at the start of the book (recorded in the notes)
 - [x] 1. Read the whole book in Greek, notes as I read (finished 2026-12-25; summary at the end of step 1 in the notes)
 - [x] 2. Read the earlier notes (pass2/work/notes.md); append disagreements to running-log.md (17 entries)
-- [ ] 3. Record structure, expressions, concepts, subjects
+- [x] 3. Record structure, expressions, concepts, subjects
 - [ ] 4. Evaluate the existing links (Luke as later text) and add missing links
 - [ ] 5. Word senses on which links, expressions and concepts rest
 - [ ] 6. Synopses (passages, sections, chapters, book)
@@ -15,9 +15,8 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md. Reading copy (Greek lines only,
 - [ ] Prayer at the close; final message
 
 ## Current position
-Step 3, recording chapter by chapter from my notes. Done: book-level structure; chapters 1–24 (structure, expressions, subjects, concept occurrences). Chunk files c01–c14 (scratch; c08–c14 copied to work/).
-Next: title records, then concepts.jsonl.
-At the end of step 3: build concepts.jsonl from work/concept-occ.jsonl (registry work/concepts-registry.json), and add title records.
+Step 3 finished: structure.jsonl, expressions.jsonl (expressions, images, titles), subjects.jsonl (all 262 passages, 46 sections, the book), concepts.jsonl (40 concepts built from work/concept-occ.jsonl by work/buildconcepts.py; definitions in work/concepts_def.py; completeness checked by work/concheck.py).
+Next: step 4, links. Read prep/matrix.md link by link (724 outgoing links), far ends in the other books' text.md; LXX wording via work/lxx.py.
 
 ## Method of work (for resumption)
 - Helpers: work/lk.py (location and span checking only) and work/writer.py; a scratch copy is in /home/user/analysts/luke-scratch/.
