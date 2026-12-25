@@ -8,7 +8,7 @@ Helper (location only): /home/user/phil-scripts/lxx.py prints a Rahlfs (CCAT bet
 - [x] Step 2: earlier notes (pass2/work/notes.md) and matrix read; running log entries.
 - [x] Step 3: structure, expressions, concepts, subjects.
 - [x] Step 4: links evaluated and added.
-- [ ] Step 5: word senses.
+- [x] Step 5: word senses.
 - [ ] Step 6: synopses.
 - [ ] Step 7: corrections.
 - [ ] Prayer at the close; final message.
