@@ -1,0 +1,16 @@
+# Pass 3 progress: 1 Thessalonians
+
+Analyst: claude-opus-5.5 (session_01HfwHj4BumnbFN7CxF5Buta). Branch: pass3-1-thessalonians. Started 2026-12-25.
+Notes file: notes/2026-12-25-claude-opus-5-5.md
+
+## Status
+- [x] Set-up: clone, branch, brief read in full (BRIEF-book-analyst.md, pass-3-instructions.md, specification-of-meaning-phase-1.md, order-of-writing table: 1Thess is #49, AD 50-51; overlaps James, Luke, 1 Peter, 1-3 John, Jude, Galatians, Hebrews, 2 Thess, 2 Peter).
+- [x] Opening prayer (recorded in notes).
+- [x] Step 1: read whole book (text.md) and wrote own notes (notes file, section "Step 1").
+- [ ] Step 2: read earlier notes (pass2/work/notes.md; no pass3 notes existed), append running-log.md.
+- [ ] Step 3: structure, expressions, concepts, subjects.
+- [ ] Step 4: links (evaluate existing, add missing).
+- [ ] Step 5: word senses.
+- [ ] Step 6: synopses.
+- [ ] Step 7: corrections.
+- [ ] Closing prayer, final commit, push.
