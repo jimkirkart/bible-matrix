@@ -450,3 +450,11 @@ Written to the record files. Points of method:
 - Corrections made while writing, to avoid false claims: the formula 'lay with his fathers' is not used of Jeroboam II as a murdered king (he was not murdered); the widow of 4.1 is not named in the text (no identification with Obadiah); רַב־שָׁקֵה has no article anywhere in the text.
 - Pass 2 structures: all hold except the 'inclusio' 1.2b/22.11a, recorded as a contrast (observation), ST18.
 - Six intra-book structural/repetition links in the matrix point forward; noted for step 4.
+
+## Step 4: links (links.jsonl)
+
+177 records: one `links_hold` (127 Pass 2 links held as they stand), 45 `completed` (the far span moved to the verse that holds the words; 10.32a>L0 set to observation because the ends share no words), 10 `corrected` (kind to explicit citation), 12 `removed` (six forward links inside 2 Kings, each replaced from the later end where the words are shared; six links to 2 Chronicles, a later book), 109 `added`. Every span was located by script in the compact texts and every quotation checked (qcheck, bad 0); the decision on each link is mine, from the words.
+
+Additions in groups: twenty parallel accounts with Isa 36-39 and one with Isa 7.1; four reverses of removed forward links; the Torah links of Josiah's reform (Deut 7.5, 9.21, 12.5, 17.3, 18.9, 23.18, 27.26, 30.10, 31.11; Lev 18.21); the wording of the sermon in ch. 17 (Lev 20.23, 26.15; Deut 1.32, 4.19, 9.29, 10.16; Judg 2.14; Exod 32.4, 32.21; Jer 2.5, 7.26; Ezek 33.11; Amos 7.17); Hezekiah (1 Sam 18.14, 4.4; Deut 4.35, 10.20, 33.28; Isa 7.3, 9.6, 31.1, 31.5); and single links elsewhere. Statuses: finding where the words are rare or exact; observation where they are common or partial.
+
+Not linked, with reason: 2.24 / Lev 26.22 (no shared word); 16.10 / Exod 25.9 (תַּבְנִית only); 21.7 / Deut 16.21; 4.6 / 1 Kgs 17.14; 14.9 / Judg 9 (fable, no shared run); 2.10 / Gen 5.24 (לקח only); 6.17 / Gen 21.19 and 6.31 / 1 Kgs 19.2 (common expressions); anything in Isa 40-66, Jer 39-44, Jer 52, Daniel, Lamentations (direction not settled).

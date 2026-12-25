@@ -10,7 +10,7 @@ Brief: `working-directory/instructions/pass3/BRIEF-book-analyst.md`.
 - [x] Step 1. Read the whole book in Hebrew (chs 1-25); own notes written (notes file, "Step 1", with design summary).
 - [x] Step 2. Earlier notes read; running-log.md entries.
 - [x] Step 3. structure (19), expressions (66), concepts (23), subjects (217: 194 passages, 22 sections, book), titles (22), images (18).
-- [ ] Step 4. links.jsonl.
+- [x] Step 4. links.jsonl (177 records: 1 hold of 127, 45 completed, 10 corrected, 12 removed, 109 added). Builder /tmp/p3w/lk.py + lk_add.py.
 - [ ] Step 5. word-senses.jsonl.
 - [ ] Step 6. synopses.jsonl.
 - [ ] Step 7. corrections.jsonl.
