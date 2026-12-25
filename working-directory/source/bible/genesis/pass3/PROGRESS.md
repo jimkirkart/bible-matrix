@@ -8,7 +8,7 @@ Reading helper (outside the repo, location only): /home/user/analysts/tools/genr
 - [x] Set-up; brief, Pass 3 instructions, specification of meaning, order of writing read. Opening prayer made (recorded in notes).
 - [x] 1. Read whole book (text.md) first, notes written as read
 - [x] 2. Read earlier notes (pass2/work/notes.md); running-log entries appended
-- [ ] 3. structure / expressions / concepts / subjects
+- [x] 3. structure / expressions / concepts / subjects
 - [ ] 4. links.jsonl (existing links in which Genesis is the later text; added links)
 - [ ] 5. word-senses.jsonl
 - [ ] 6. synopses.jsonl
@@ -16,4 +16,4 @@ Reading helper (outside the repo, location only): /home/user/analysts/tools/genr
 - [ ] Closing prayer, final commit, push
 
 ## Current position
-Steps 1-2 complete. Next: read the matrix (matrix.md) and begin step 3.
+Steps 1-3 complete (48 structure, 67 expressions, 57 concepts, 558 subjects). Next: step 4, links (424 existing internal links to evaluate).
