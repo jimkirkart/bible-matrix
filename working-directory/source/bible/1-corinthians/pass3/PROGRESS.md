@@ -6,7 +6,7 @@ Notes file: notes/2026-12-25-claude-opus-5-5.md
 ## Steps of the method
 - [x] Set-up: clone, branch, brief read in full (BRIEF-book-analyst.md, pass-3-instructions.md, specification-of-meaning-phase-1.md, order of writing table).
 - [x] Prayer at the start of the book (recorded in notes).
-- [ ] Step 1: read the whole book in Greek; own notes written as read.
+- [x] Step 1: read the whole book in Greek; own notes written as read (notes file, with synthesis).
 - [ ] Step 2: read earlier notes; append running-log entries.
 - [ ] Step 3: structure, expressions, concepts, subjects records.
 - [ ] Step 4: evaluate existing links; add missing links.
@@ -16,4 +16,4 @@ Notes file: notes/2026-12-25-claude-opus-5-5.md
 - [ ] Prayer at the close; final commit and push.
 
 ## Current position
-Step 1, starting at 1:1.
+Step 2: reading earlier notes.
