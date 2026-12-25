@@ -6,7 +6,7 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md
 
 ## Method steps
 - [x] Prayer at start (recorded in notes)
-- [ ] 1. Read the whole book (chunks by chapter; notes written per chunk). Last chapter read: 23.34 (notes written through 23.34)
+- [ ] 1. Read the whole book (chunks by chapter; notes written per chunk). Last chapter read: 26.5 (notes written through 26.5)
 - [ ] 2. Read earlier notes (pass2/work/notes.md), append running log
 - [ ] 3. structure / expressions / concepts / subjects
 - [ ] 4. links (evaluate existing, add missing)
