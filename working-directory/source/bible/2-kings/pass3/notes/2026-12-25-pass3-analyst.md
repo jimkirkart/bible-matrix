@@ -466,3 +466,9 @@ Not linked, with reason: 2.24 / Lev 26.22 (no shared word); 16.10 / Exod 25.9 (�
 ## Step 6: synopses (synopses.jsonl)
 
 242 records: 194 passages, 22 sections, 25 chapters, the book; all `append_to_log: true`. Each is my own wording from the Hebrew, subject first, in plain sentences, and closes with what the unit shows of YHWH and of men. Where the text leaves a matter open I say so in the synopsis and make no claim: 3.27 (whose wrath), 6.33 (whose words), 8.10 (ketiv and qere), 8.15 (who spread the cloth; the Pass 2 synopsis names Hazael, which the verse does not), 15.10 (קָבָל־עָם), 16.6 (Arameans or Edomites), 16.15 (לְבַקֵּר), 17.9 (וַיְחַפְּאוּ), 17.21 (who tore Israel from David's house), 19.24 (מָצוֹר), 20.4 (city or court), 22.20 against 23.29, 23.25 against 23.26, 25.3 (the month not named), 25.27-30 (what the release means).
+
+## Step 7: corrections (corrections.jsonl)
+
+13 records. Speaker fields: 1.13a, 7.1a, 20.16a, 14.8a, 5.17a (passages with more than one speaker, where Pass 2 named one), 18.26a (addressee of a narrator passage). Claims: 1.5a (בַּעַל שֵׂעָר allows a hairy man or a hair garment), 8.7a (only the qere given), 8.14a (Hazael named as killer where the verse names no one), 19.21a (מָצוֹר taken as Egypt), 16.10a (לְבַקֵּר given one sense). Structure: the Pass 2 inclusio 1.2b/22.11a. Links: the six 2 Chronicles links (direction).
+
+While checking the claims I found two errors of my own in the step 6 synopses and corrected them before this commit: 1.5a had said "hairy garment" (the text allows either reading), and 12.20a had named Joash's killer "Jozacar" where the text read here has יוֹזָבָד (Jozabad). The 8.14a synopsis was written from the verse and names no one.
