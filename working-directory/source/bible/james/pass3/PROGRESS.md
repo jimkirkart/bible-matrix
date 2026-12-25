@@ -8,7 +8,8 @@ Branch: `pass3-james`. Clone: `/home/user/analysts/james`.
 - [x] Opening prayer (stated in notes).
 - [x] Step 1. Read the whole book in Greek; own notes (notes file, section "Step 1").
 - [x] Step 2. Read earlier notes (pass2/work/notes.md; pass3/notes/ had none; no running log existed); append disagreements to running-log.md.
-- [ ] Step 3. (in progress; far-end reading for links runs alongside, step 4) Records: structure.jsonl, expressions.jsonl, concepts.jsonl, subjects.jsonl (+ titles.jsonl, images.jsonl: see note below).
+- [x] Step 3. Records written: structure.jsonl (11), expressions.jsonl (59), concepts.jsonl (24), subjects.jsonl (40: 29 passages, 10 sections, book), titles.jsonl (10), images.jsonl (21). Titles and images are kept in their own files (running log, item 10). Greek and Hebrew quotations in these files checked against the compact texts by script (quote check only).
+- Far-end reading for step 4 done and kept in the notes file ("Far ends read for step 4").
 - [ ] Step 4. Evaluate existing links (James as later text); add missing links; links.jsonl.
 - [ ] Step 5. word-senses.jsonl.
 - [ ] Step 6. synopses.jsonl (passages, sections, book).
