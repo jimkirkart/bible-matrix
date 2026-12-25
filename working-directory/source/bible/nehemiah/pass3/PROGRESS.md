@@ -8,7 +8,7 @@ Generators: `/home/user/analysts/nehemiah-tools/gen/` (records written by the an
 - [x] Step 1: reading notes
 - [x] Step 2: earlier notes read; running log (20 entries)
 - [x] Step 3: structure (20), expressions (72), concepts (17), subjects (137: book, 16 sections and subsections, 117 passages)
-- [ ] Step 4: links.jsonl
+- [x] Step 4: links.jsonl (193 records: direction basis, holds, inbound; 106 completed, 23 corrected, 13 turned to observations, 48 added)
 - [ ] Step 5: word-senses.jsonl
 - [ ] Step 6: synopses.jsonl
 - [ ] Step 7: corrections.jsonl
