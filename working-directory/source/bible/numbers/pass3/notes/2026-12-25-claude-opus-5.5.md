@@ -554,3 +554,20 @@ Twenty senses judged from context, then compared with the library BDB (an abridg
 ## Step 6 (synopses)
 
 A new version (Pass 3, v1) was written for the book, for all 33 sections and for all 267 passages, in my own words. Each says what the unit shows of YHWH and of the people, and each is set against the Pass 2 text, which is kept in the record as `previous_version`. `concepts_named` lists the concept records whose passages fall in the unit. The synopses do not go beyond the text: the meaning of הוֹקַע (25.4) is left open; whose father-in-law is meant in 10.29 is not stated; 31.16's 'by the word of Balaam' is reported as new information; and no total is given for the itinerary's stations.
+
+## Step 7 (corrections)
+
+corrections.jsonl holds 28 records against the matrix, all coming from Step 4. They are:
+
+- the 3.11a merge and removal;
+- five reversed directions (1 Chr 26.23; Deut 5.9, which the matrix cites as 5.7; 2 Chr 24.20; Ezek 39.15, which the matrix cites as 39.14; 1 Sam 15.6);
+- the retyping of 14.17a as explicit citation;
+- seven changes to observation and to type;
+- 'to' references moved to the verse where the wording stands;
+- the removal of the scribal explanation in Num.2.10a>L0 (citation needed: BHS/BHQ apparatus).
+
+The matrix makes no claim about Hobab (10.29) beyond the text, so no correction is made there.
+
+## Prayer at close
+
+I prayed in thanks for the book read whole. I asked that what is written here say no more than the text says. I asked that the errors that remain be found and corrected by those who come after. And I asked that the work serve those who read Numbers to know YHWH, who keeps his word.

@@ -10,5 +10,5 @@ Helpers (outside the clone, display/serialisation only): `/home/user/analysts/nu
 - [x] Step 4: links.jsonl (241: direction basis 1; 205 matrix links evaluated — completed 188, corrected 16, removed 1 (merged); 5 of the corrections reverse links to later books; 35 added)
 - [x] Step 5: word-senses.jsonl (20; 3 open: כְּבַלַּע, שְׁתֻם, יָרַט)
 - [x] Step 6: synopses.jsonl (301: book 1, sections 33, passages 267; v1, Pass 2 text kept as previous_version)
-- [ ] Step 7: corrections
-- [ ] Prayer at close; final report
+- [x] Step 7: corrections.jsonl (28: link corrections, five reversed directions, the Deuel/Reuel explanation removed)
+- [x] Prayer at close; final report
