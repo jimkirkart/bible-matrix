@@ -549,4 +549,6 @@ Ch15 expressions: 'ὅσα ὁ θεὸς ἐποίησεν μετ’ αὐτῶ�
 
 Ch16 expressions: 'δοῦλοι τοῦ θεοῦ τοῦ ὑψίστου' (16.17; Dan Th 3.93); παραβιάζομαι (Luke 24.29; Acts 16.15); 'διήνοιξεν τὴν καρδίαν/τὸν νοῦν' (16.14; Luke 24.45); 'σωθήσῃ σὺ καὶ ὁ οἶκός σου' (11.14; 16.31); ἐργασία (16.16, 19; 19.24-25); ἐξῆλθεν twice (16.18-19). Concepts: the Spirit directing the mission (16.6-10); household conversions (10; 16.15, 31-34; 18.8); Roman citizenship and innocence before Roman law (16.37-39; 22.25-29; 23.27); the 'we' (16.10-17; 20.5-21.18; 27.1-28.16); prison openings (5.19; 12.10; 16.26).
 
-Chapters 1-16 done in the loop (records written).
+Ch17 expressions: 'κατὰ τὸ εἰωθός' (17.2; Luke 4.16); 'παθεῖν τὸν χριστὸν καὶ ἀναστῆναι ἐκ νεκρῶν' (17.3; Luke 24.46; cf. 26.23); 'κρίνειν τὴν οἰκουμένην ἐν δικαιοσύνῃ' (17.31; Ps 9.9; 96.13; 98.9); 'οὐκ ἐν χειροποιήτοις' (7.48; 17.24); 'εἰ ταῦτα οὕτως ἔχει' (7.1; 17.11). Concepts: ignorance (3.17; 13.27; 17.23, 30); the creator against idols (14.15-17; 17.24-29); the appointed judge (10.42; 17.31); Jesus as king against Caesar (17.7; Luke 23.2); the Scriptures examined (17.2, 11); the resurrection dividing hearers (17.32; 23.6-9; 26.8, 24).
+
+Chapters 1-17 done in the loop (records written).

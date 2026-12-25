@@ -95,3 +95,14 @@ Read: `pass2/work/notes.md` in full (lines 1-148: prayer, chapter reading notes 
     - 2 Cor 11.25 (rods) is an observation, with its reference corrected.
     - 1Thess.2.1b>L0 and 2Cor.11.22b>L1 are removed.
     - The "we" is not named (citation needed).
+
+36. **Chapter 17.**
+    - The judging formula is word for word in the Greek in Ps 9.9, 95.13 and 97.9 (and only there).
+    - Isa 42.5 LXX "ὁ θεὸς ὁ ποιήσας ... διδοὺς πνοήν" is verified.
+    - Deut 32.8 CATSS reads "ὅρια".
+    - Isa 55.6 becomes an observation.
+    - The Wisdom link is removed, and Isa 40.18-19 is added in its place. Aratus is citation needed.
+    - "κατὰ τὸ εἰωθός" with the dative occurs only in Luke 4.16 and Acts 17.2 (added).
+    - Ps 95 LXX structure is recorded as an observation.
+    - 1Thess.1.6b>L0, 1Thess.2.13b>L1 and 1Thess.3.1b>L0 are removed. 1 Thess 1.6, 9 is added as a link.
+    - Undecided: δεισιδαίμων; καιροί; Areopagus as hill or council.
