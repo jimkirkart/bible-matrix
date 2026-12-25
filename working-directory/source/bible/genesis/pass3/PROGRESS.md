@@ -9,11 +9,11 @@ Reading helper (outside the repo, location only): /home/user/analysts/tools/genr
 - [x] 1. Read whole book (text.md) first, notes written as read
 - [x] 2. Read earlier notes (pass2/work/notes.md); running-log entries appended
 - [x] 3. structure / expressions / concepts / subjects
-- [ ] 4. links.jsonl (existing links in which Genesis is the later text; added links)
+- [x] 4. links.jsonl (existing links in which Genesis is the later text; added links)
 - [ ] 5. word-senses.jsonl
 - [ ] 6. synopses.jsonl
 - [ ] 7. corrections.jsonl
 - [ ] Closing prayer, final commit, push
 
 ## Current position
-Steps 1-3 complete (48 structure, 67 expressions, 57 concepts, 558 subjects). Next: step 4, links (424 existing internal links to evaluate).
+Steps 1-4 complete (48 structure, 67 expressions, 57 concepts, 558 subjects; links: 1 hold record listing 305, 394 completed, 24 corrected, 6 removed, 19 added). Next: step 5, word-senses.
