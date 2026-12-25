@@ -9,12 +9,12 @@ Branch: `pass3-song-of-songs`. Clone: `/home/user/analysts/song-of-songs`. Tools
 - [x] Step 1. Whole book read in Hebrew; own notes.
 - [x] Step 2. Earlier notes read; running-log.md items 1-14.
 - [x] Step 3. structure (16), expressions (21), concepts (9), titles (11), images (16). Subjects with Step 6.
-- [ ] Step 4. links.jsonl.
-- [ ] Step 5. word-senses.jsonl.
+- [x] Step 4. links.jsonl (17 records: 1 list of 26 links that hold; 1 removed; 7 corrected or completed; 8 added).
+- [x] Step 5. word-senses.jsonl (23).
 - [ ] Step 6. synopses.jsonl and subjects.jsonl.
 - [ ] Step 7. corrections.jsonl.
 - [ ] Closing prayer; final report.
 
 ## Where I am
 
-Step 3 committed. Next: Step 4 (34 outbound links in the matrix: 26 internal, 8 to other books; evaluate, then add).
+Steps 4 and 5 committed. Next: Step 6 (synopses for 32 passages, 7 sections, 8 chapters and the book; subjects for passages and sections), then Step 7.

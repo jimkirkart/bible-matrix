@@ -131,3 +131,17 @@ Read `pass2/work/notes.md`, `outbound-notes.jsonl`, `rejected.jsonl`; the full P
 - Subjects are written with the synopses (Step 6), one record per passage and section.
 
 Considered and not recorded as links (blank preferred to a false correlation): 4.11 «דְּבַשׁ וְחָלָב» and the land 'flowing with milk and honey' (no shared verb, order reversed, sweetness explains the pair); 1.9 Pharaoh's chariots and Exod 14-15 (the simile of a mare among chariots shares only the name); 5.15 and the tabernacle pillars (image record only, observation); 8.6 seal on the heart and Deut 6.6-8 or Exod 28.29 (different words for arm/hand; the seal on the heart is perceived only); 2.5 and Amnon in 2 Sam 13 (named under the expression only); 3.7 sixty mighty men and David's mighty men (shared common noun); 5.10 «צַח וְאָדוֹם» and David «אַדְמוֹנִי» (1 Sam 16.12; common).
+
+## Step 4. Links
+
+The matrix holds 34 links from this book: 26 within the Song and 8 to other books. Far ends read in context in the compact texts: Ps 45 (whole psalm); Prov 5.1-23; 6.20-35; 23.29-35; 31.10-31; Gen 2.4-3.24; 24.1-67; 26.15-22; 30.1-24; 35.16-20; Deut 4.15-24; 32.15-25; Exod 26.31-37; 32.25-29; Josh 2.12; Hos 14.2-10 (to judge direction only).
+
+- Hold (26): all internal repetitions; each has wording at both ends and a justification that holds.
+- Removed (1): Song.2.1a>L0 to Hos 14.5, by direction (Hosea is later; the relation is held at Hosea's end).
+- Corrected or completed (7): Ps 45 twice (observations, direction not settled; the sword idiom shown to be general by Exod 32.27); Prov 5.3 (shared clause, finding; verse corrected from 5.1); Prov 5.15-18 (shared image, finding); Prov 31.28 (observation); Gen 3.16 (finding of the shared rare word in the same relation; retyped from allusion; reversal an observation); Prov 6.30-35 (finding of shared wording and concept; retyped from allusion).
+- Added (8): Gen 30.14-16 mandrakes (finding); Gen 30.13 daughters call her happy (observation); Deut 32.21-22 jealousy, fire, Sheol (observation); Gen 24.67 brought into the mother's tent (observation); Gen 3.6 the woman, the desired tree and its fruit (observation); and three internal repetitions found on reading (1.2 / 8.1 kisses; 5.5 / 5.13 flowing myrrh; 5.13 / 6.2 beds of spice), each a finding.
+- Direction for the overlapping books (Psalms, Proverbs): not settled; the texts do not show which wording is earlier.
+
+## Step 5. Word senses
+
+23 records in `word-senses.jsonl`. Undecided and kept open: «שַׁלְהֶבֶתְ יָה» (divine name or intensive; the edition's form lacks the mappiq of «יָהּ», and the Greek has no name); «דִּגְלוֹ» (banner or look); «לִבַּבְתִּנִי» (privative or intensive); «נַפְשִׁי» in 6.12 (subject or object); «דּוֹדִים» in 5.1 (vocative or object). A distinction from the Genesis analyst on «תְּשׁוּקָה» is recorded at WS1 and in the running log.
