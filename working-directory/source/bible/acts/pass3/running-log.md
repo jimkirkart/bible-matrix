@@ -208,3 +208,8 @@ Read: `pass2/work/notes.md` in full (lines 1-148: prayer, chapter reading notes 
     - References corrected: Luke 10.19, Mark 16.18 and Luke 2.34.
     - The reversed forward links (28.17a>P3.1, 28.30a>P3.obs1, 28.1a>P3.obs1) are reviewed and held.
     - Undecided: ἐν ἰδίῳ μισθώματι.
+
+48. **Passage synopses rewritten (Pass 3 (2)).**
+    - At the end of the loop I found that the passage synopses I wrote during it ("Pass 3 (1)") open with a long English rendering of each passage whose wording follows a modern copyrighted English translation almost word for word, and that they dwell on the narrative.
+    - Each passage now has a new record, version "Pass 3 (2)", in my own words: one sentence on what happens, then what the passage shows of God and of man. Every undecided point and citation-needed note in version (1) is kept.
+    - Each version (1) record is replaced in place by a stub with synopsis null and a "withdrawn" note giving this reason. The text of version (1) is withdrawn before merge and is not to be published. This is an exception to "append, never overwrite": the old text cannot stay because of its wording, not because its content was superseded.

@@ -18,7 +18,7 @@ The book has 322 passages and 477 outgoing links. My step-1 notes are about 300 
 - Chapters 1-28
 
 ## Still to do after the loop
-- REWRITE OF PASSAGE SYNOPSES (found at the end of the loop): the passage synopses written in the loop ("Pass 3 (1)") open with a long English rendering of the passage whose wording follows a modern copyrighted English translation almost word for word, and they dwell on the narrative. Each passage gets a new version "Pass 3 (2)" in my own words, short, subject-first, stating what the unit shows of God and of man. The (1) records are withdrawn before merge (they cannot be published), and the withdrawal is logged in running-log.md. Done so far: none. Work chapter by chapter; after each, commit and record here.
+- REWRITE OF PASSAGE SYNOPSES (found at the end of the loop): the passage synopses written in the loop ("Pass 3 (1)") open with a long English rendering of the passage whose wording follows a modern copyrighted English translation almost word for word, and they dwell on the narrative. Each passage gets a new version "Pass 3 (2)" in my own words, short, subject-first, stating what the unit shows of God and of man. The (1) records are withdrawn before merge (they cannot be published), and the withdrawal is logged in running-log.md. Done so far: chapters 1-17. Work chapter by chapter; after each, commit and record here.
 - expressions.jsonl and concepts.jsonl (book-wide, from the working list)
 - subjects and synopses for the sections (Acts.S1-S7.5) and the book
 - the holds list in links.jsonl (one record)
