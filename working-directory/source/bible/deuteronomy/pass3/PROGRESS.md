@@ -6,7 +6,7 @@ Analyst: Claude (Opus 5.5), session_01HfwHj4BumnbFN7CxF5Buta. Branch: pass3-deut
 
 - [x] Set-up: sparse clone, branch pass3-deuteronomy created from pass3 and pushed.
 - [x] Opening prayer (recorded in notes).
-- [ ] 1. Read the whole book first (own notes) -- in progress; see "Where I am"
+- [x] 1. Read the whole book first (own notes)
 - [ ] 2. Read the earlier notes; append to running-log.md
 - [ ] 3. Record structure, expressions, concepts, subjects
 - [ ] 4. Evaluate and make the links
@@ -17,4 +17,4 @@ Analyst: Claude (Opus 5.5), session_01HfwHj4BumnbFN7CxF5Buta. Branch: pass3-deut
 
 ## Where I am
 
-Step 1: reading text.md in chunks of lines; reading heb.txt (Hebrew-only extract of text.md at /home/user/analysts/deut-scratch/heb.txt, 1249 lines). Notes written through 28.63; next: heb.txt line 1016 (28.64).
+Step 1: reading text.md in chunks of lines; reading heb.txt (Hebrew-only extract of text.md at /home/user/analysts/deut-scratch/heb.txt, 1249 lines). Step 1 reading complete (all 34 chapters); notes include design, concepts, expressions, titles. Next: step 2 (earlier notes).
