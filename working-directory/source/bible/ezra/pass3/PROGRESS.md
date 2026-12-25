@@ -8,7 +8,7 @@ Clone: /home/user/analysts/ezra (sparse), branch pass3-ezra. Notes file: notes/2
 - [x] Step 2: earlier notes (Pass 2) and NT analysts' Ezra mentions read; running-log entries appended.
 - [x] Step 3: structure (18), expressions (42), concepts (16), subjects (74 passages, 18 sections, book) records. Hebrew spans checked against the edition.
 - [x] Step 4: links evaluated: all 132 Pass 2 links (20 hold, 45 completed, 67 corrected, including 3 re-pointed to the Nehemiah end); 40 links added. Spans checked against the edition.
-- [ ] Step 5: word senses.
+- [x] Step 5: word senses (26 records; 4 undecided: 10.3, 10.8, 10.15, 10.44).
 - [ ] Step 6: synopses (passages, sections, book).
 - [ ] Step 7: corrections.
 - [ ] Prayer at the close; final report.
