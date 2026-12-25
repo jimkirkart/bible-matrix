@@ -8,7 +8,7 @@ Analyst: Claude (Opus 5.5), session_01HfwHj4BumnbFN7CxF5Buta. Branch: pass3-psal
 - [x] Opening prayer (recorded in notes).
 - [x] 1. Read the whole book first (own notes) -- psalms read so far: 1-150 (step 1 done)
 - [x] 2. Read the earlier notes; append to running-log.md
-- [ ] 3. Record structure, expressions, concepts, subjects
+- [x] 3. Record structure, expressions, concepts, subjects (structure 27, expressions 33, concepts 21, subjects 865)
 - [ ] 4. Evaluate and make the links
 - [ ] 5. Word senses
 - [ ] 6. Synopses
@@ -17,4 +17,5 @@ Analyst: Claude (Opus 5.5), session_01HfwHj4BumnbFN7CxF5Buta. Branch: pass3-psal
 
 ## Where I am
 
-Step 3 in progress. Subjects done for all 865 units (696 passages, 168 sections, the book): work/units-001..006.txt, formatted into subjects.jsonl by /home/user/analysts/psalms-tools/build_units.py write (completeness checked against prep/matrix.md). The same lines carry draft synopses, to be revised at step 6 and written by `build_units.py synopses`. Line format: `KIND UNIT | subjects ; ... | ref span ; ... | synopsis` (KIND P passage, S section, B book); spans may be typed unpointed, /home/user/analysts/psalms-tools/fixspans.py restores the pointed wording. Next in step 3: structure.jsonl, expressions.jsonl, concepts.jsonl (hand-written).
+Step 3 done. Hand-written sources: work/units-001..006.txt (subjects + draft synopses), work/structure.txt, work/expressions.txt, work/concepts.txt; formatted by /home/user/analysts/psalms-tools/build_units.py and build_records.py (formatting, span checking and passage lookup only). /home/user/analysts/psalms-tools/find.py locates consonantal strings across the OT compact texts (location only).
+Next: step 4, the links where Psalms is the later text (prep/matrix.md outbound lines).
