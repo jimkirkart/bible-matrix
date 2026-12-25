@@ -519,4 +519,6 @@ Concepts:
 - the Lord's choosing (ἐκλέγομαι): 1.2, 24 ...
 - the kingdom of God: 1.3, 6 ...
 - restoration (ἀποκαθιστάνω / ἀποκατάστασις): 1.6; 3.21.
-Chapter 1 done in the loop (records written).
+Ch. 2 expressions: "πίμπλημι πνεύματος ἁγίου" (2.4; 4.8, 31; 9.17; 13.9) with "πλήρης πνεύματος" (6.3, 5; 7.55; 11.24); "τέρατα καὶ σημεῖα" (2.19 added to Joel; 2.22, 43; 4.30; 5.12; 6.8; 7.36; 14.3; 15.12; OT Deut 34:11 LXX "σημείοις καὶ τέρασιν" etc.); "πᾶσα σάρξ" (2.17); "ἐπικαλεῖσθαι τὸ ὄνομα (κυρίου)" (2.21; 9.14, 21; 22.16); "ἐν ταῖς ἐσχάταις ἡμέραις" (2.17); "ὠδῖνες θανάτου" (2.24); "ἐκ καρποῦ τῆς ὀσφύος" (2.30); "πᾶς οἶκος Ἰσραήλ" (2.36; Ezek 37:11 LXX); "κατανύσσομαι τὴν καρδίαν" (2.37; LXX Ps 108:16 "κατανενυγμένον τῇ καρδίᾳ"); "ἡ δωρεὰ τοῦ ἁγίου πνεύματος" (2.38; 8.20; 10.45; 11.17); "γενεὰ σκολιά" (2.40); "ἡ κλάσις τοῦ ἄρτου / κλάω ἄρτον" (2.42, 46; 20.7, 11; 27.35); "τὰ μεγαλεῖα τοῦ θεοῦ" (2.11).
+Ch. 2 concepts: God's set plan (βουλή) carried out through the guilty acts of men (2.23; 4.28; 13.27-29; 20.27); the name of Jesus (2.21, 38; 3.6, 16; 4.7-12 ...); repentance and forgiveness of sins (2.38; 3.19; 5.31; 10.43; 13.38; 26.18); the gift of the Spirit / outpouring (2.17-18, 33, 38; 10.45); the last days; the shared life of the believers (2.42-47; 4.32-35); God attesting his messengers by signs and wonders; Jesus exalted at God's right hand (2.33-34; 5.31; 7.55-56).
+Chapters 1-2 done in the loop (records written).
