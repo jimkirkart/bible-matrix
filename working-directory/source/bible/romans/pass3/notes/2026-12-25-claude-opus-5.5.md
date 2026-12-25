@@ -376,3 +376,8 @@ The reference of facts gives no direction between Romans and these books. Every 
 
 ## Step 3 records written
 structure.jsonl (28), expressions.jsonl (66: 47 expressions, 1 title form, 18 images; images are kept in this file with record_kind "image" because the brief names no separate file for them), concepts.jsonl (33), subjects.jsonl (167). Every quoted Romans span was checked by script against the edition (wording only). Places named elsewhere in Scripture are marked either as read this session or as named for the word studies without their wording read.
+
+## Step 4 records written (links.jsonl)
+- 47 links added (31 to the Old Testament, 1 to the Apocrypha kept apart, 15 within Romans), 72 completed (mostly the Greek Old Testament read where Pass 2 marked "(unverified)"), 35 corrected (28 of them to mark the direction undetermined for books that overlap Romans in the order of writing), 3 removed (links to Acts and 2 Timothy, which are later), and 26 that hold as they stand.
+- Withdrawn: in my working notes I planned to correct the note of Rom.1.21a>L2 (Deut 4). On reading the full argument, Pass 2 already gives the shared words correctly (ὁμοίωμα, εἰκών, ἑρπετόν) and names Gen 1:24-26. The link holds, and I make no correction to it. The Gen 1 link is added separately.
+- Rom.11.1a>L3 and Rom.11.16a>L1 name far units (Ps.94.12a, Jer.11.15a) that hold the verses quoted (94:14, 11:16); the verse is given in the completion.
