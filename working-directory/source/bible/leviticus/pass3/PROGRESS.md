@@ -7,8 +7,8 @@ Leviticus is also a "Carried over from Pass 2" book: Pass 2 read it in about 16 
 
 - [x] Set-up: sparse clone at /home/user/analysts/leviticus, branch pass3-leviticus created from pass3.
 - [x] Opening prayer (recorded in notes).
-- [ ] 1. Read the whole book first (own notes), chapter by chapter
-- [ ] 2. Read the earlier notes; append to running-log.md
+- [x] 1. Read the whole book first (own notes), chapter by chapter
+- [x] 2. Read the earlier notes; append to running-log.md
 - [ ] 3. Record structure, expressions, concepts, subjects
 - [ ] 4. Evaluate and make the links
 - [ ] 5. Word senses
@@ -18,4 +18,4 @@ Leviticus is also a "Carried over from Pass 2" book: Pass 2 read it in about 16 
 
 ## Where I am
 
-Step 1: reading begins at chapter 1.
+Steps 1-2 done. Step 3-4: reading matrix.md (structures, then passages in order) and testing each field.
