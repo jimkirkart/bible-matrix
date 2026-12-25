@@ -7,7 +7,7 @@ Analyst: claude-opus-5.5-pass3-job. Branch: pass3-job. Date: 2026-12-25.
 - [x] Step 3: structure (14), expressions incl. titles, images, referents (30), concepts (16). Subjects are written per passage with the synopses.
 - [x] Step 4: links. 45 internal completed, 18 Torah/undated-Psalm completed, 1 removed, 46 corrected in direction (held at later end), 25 added, 85 hold.
 - [x] Step 5: word senses (38 records; 17 undecided with reasons).
-- [ ] Carried over + per passage: confirmations with own basis (`confirmations.jsonl`), term logs completed (`term-log.jsonl`), subjects, passage synopses and corrections, written passage by passage. Done through Job.26.5b (122 of 220 passages).
+- [ ] Carried over + per passage: confirmations with own basis (`confirmations.jsonl`), term logs completed (`term-log.jsonl`), subjects, passage synopses and corrections, written passage by passage. Done through Job.28.28a (131 of 220 passages).
 - [ ] Step 6: synopses (passages, sections, chapters, book).
 - [ ] Step 7: corrections.
 - [ ] Closing prayer; final report.
