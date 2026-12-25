@@ -151,3 +151,13 @@ Read: `pass2/work/notes.md` in full (lines 1-148: prayer, chapter reading notes 
     - John 18.22 reference corrected. Matthew and John links become no direction.
     - The Luke 21.12-15 apologies prediction is deferred to 24.10 and 26.1.
     - Undecided: δόξα 22.11; ἀκούω genitive/accusative; 23.5 "οὐκ ᾔδειν".
+
+42. **Chapter 23 (from 23.6).**
+    - First internal forward links met:
+      - Acts.23.6b>L3 (to 24.15) is removed; the relation stands as Acts.24.17a>L0.
+      - Acts.23.6b>L4 (to 28.20) is removed and reversed as Acts.28.17a>P3.1, to be reviewed at chapter 28.
+    - Added: 23.29 to 18.15 (ζητήματα of the law; also 25.19).
+    - Added: 1 Sam 14.24 oath (observation).
+    - Corrected to observations: 23.12a>L0, 23.25b>L2 (κράτιστος) and 23.34a>L0, all in line with Pass 2's own arguments.
+    - Phil 3.5 becomes no direction.
+    - Undecided: δεξιολάβος.
