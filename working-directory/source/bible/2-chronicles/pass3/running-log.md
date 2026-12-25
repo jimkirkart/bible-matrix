@@ -61,3 +61,9 @@ Read after my own step-1 notes (`notes/2026-12-25-claude.md`) were written: the 
 25. **Pass 2 structures "inclusio" 1.18a / 2.16a (finding) and 1.18a / 8.14a (observation).** The first is confirmed (ST19). The second is raised to a finding on the matter, purpose and completion of the one house, with the wording difference stated (ST20). Agreement on the first; on the second, the status is raised.
 
 26. **Citation formulas without a fixed text.** Recorded as open, citation needed (ST14), as entry 16 says. Pass 2 linked none of these to a single text, and I make no link.
+
+## Step 7: corrections (2026-12-25)
+
+27. **Pass 2 reference fields (entry 18 made more exact).** Entry 18 said that about 140 links had a ref verse different from the verse where a run of words from the note was found. That count came from a rough location check, and some of its hits were not the far wording. A stricter check uses only the far wording that the note itself quotes. By that check, 43 held links have a ref verse that does not contain the quoted words, while a nearby verse does. These are listed in 2Chr.P3.CR01. In the completed and corrected links the spans already give the exact verse. Notes that quote no far wording were not checked this way. Correction.
+
+28. **Pass 2 claims that leave out the matter of their passage.** 1.7b covers 1.7 only. 7.12b leaves out 7.13-16, including 7.14. 20.35b leaves out the prophecy and the wreck. 33.10b begins with 33.9, which belongs to the passage before it, and leaves out 33.11-13. The 1.7b addressee field names Solomon as his own addressee. Corrections 2Chr.P3.CR03-CR07. Disagreement.
