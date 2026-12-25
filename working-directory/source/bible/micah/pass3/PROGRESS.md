@@ -12,6 +12,6 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md
 - [x] 3. structure.jsonl (19: 9 Pass 2 structures completed or held, 9 added, 1 section added Mic.S3b1 7.7-20), expressions.jsonl (85: 61 expressions, 12 titles, 12 images; every span checked by script), concepts.jsonl (24), subjects.jsonl (39: book, 11 sections, 27 passages)
 - [x] 4. links.jsonl (69 records: 1 holds list of 20 Pass 2 links, 2 notes; 20 Pass 2 links completed or corrected, 3 removed, 43 added (2 of them handed from Job and Psalms); 48 findings, 15 observations; every span checked by script)
 - [x] 5. word-senses.jsonl (39 records; 6 left undecided or probable only: 3.5 נשׁך, 4.14 תִּתְגֹּדְדִי, 5.1 מוֹצָאֹתָיו, 5.2 יוֹלֵדָה, 5.4 זֶה, 6.8 הַצְנֵעַ; Greek readings checked in Rahlfs, CCAT lxxmorph)
-- [ ] 6. synopses
+- [x] 6. synopses.jsonl (39: book, 11 sections, 27 passages; version pass3.1, log append, own words)
 - [ ] 7. corrections
 - [ ] Prayer at close; final report
