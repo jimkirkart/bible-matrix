@@ -10,11 +10,11 @@ Branch: `pass3-proverbs`. Clone: `/home/user/analysts/proverbs`. Scratch (not in
 - [x] Step 2. Read earlier notes (pass2/work/notes.md; no pass3 notes or running log existed); running-log.md written (14 items).
 - [x] Step 3. structure (23), expressions (26), concepts (15), titles (9), images (19). Subjects are written with the synopses (step 6).
 - [x] Step 4. links.jsonl (350 existing outbound links: 242 internal, 108 to other books): 288 hold; 91 records (31 corrected, 29 added, 20 removed, 7 completed, 4 deferred).
-- [ ] Step 5. word-senses.jsonl.
+- [x] Step 5. word-senses.jsonl.
 - [x] Step 6. synopses.jsonl (656) and subjects.jsonl (624).
-- [ ] Step 7. corrections.jsonl.
+- [x] Step 7. corrections.jsonl.
 - [ ] Closing prayer; final report.
 
 ## Where I am
 
-Step 6 done: subjects (624: 593 passages + 31 sections) and synopses (656: 593 passages, 31 sections, 31 chapters, book). Prov.24.23a (empty duplicate) has none; see corrections. Next: step 5 word-senses, step 7 corrections, closing.
+Step 6 done: subjects (624: 593 passages + 31 sections) and synopses (656: 593 passages, 31 sections, 31 chapters, book). Prov.24.23a (empty duplicate) has none; see corrections. Step 5 done: 37 word-senses. Step 7 done: 27 corrections. Closing prayer recorded in notes. All steps complete.

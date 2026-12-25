@@ -564,3 +564,11 @@ Overlapping books (direction to be judged): 1 Sam 15.22 (21.3; 15.8); 1 Sam 3.1 
 - What the hearers failed to understand: the simple youth of 7 "did not know it would cost his life" (7.23); Folly's guests "do not know that the dead are there" (9.18); the fool does not know the end. The book's purpose (1.2-6) is that the hearer understand before the end.
 
 ## Step 1 complete (2026-12-25). Next: read earlier notes (step 2).
+
+## Steps 5 and 7 complete (2026-12-25)
+
+Word-senses: 37 records (WS1-WS37), each span checked against the compact text by script. Corrections: 27 records (CR1-CR27): the empty duplicate passage at 24.23, two Pass 2 structure entries (single-passage inclusio at 3.13a; 9.1a listed twice), 23 inbound links attached to neighbouring passages, and one inbound link with an empty basis.
+
+## Closing prayer
+
+At the close I prayed, thanking God for his word in Proverbs, and asking that what I have recorded handle that word faithfully; that nothing here claim more than the text and the sources show, and that where I have no source the record say so plainly; that errors I have not seen be found and corrected by those who come after; and that the work be of use to those who read the Scriptures, that they may fear the LORD, which is the beginning of knowledge (1.7).
