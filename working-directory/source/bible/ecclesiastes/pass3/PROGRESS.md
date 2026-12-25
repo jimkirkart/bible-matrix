@@ -8,11 +8,11 @@ Branch `pass3-ecclesiastes`. Clone `/home/user/analysts/ecclesiastes`. Helper sc
 - [x] Step 1. Whole book read in Hebrew; own notes written.
 - [x] Step 2. Earlier notes read; running-log.md (17 items).
 - [x] Step 3. structure (15), expressions (50), concepts (18); subjects written with step 6.
-- [ ] Step 4. links.jsonl.
+- [x] Step 4. links.jsonl: 57 existing outbound links evaluated (17 hold, 21 completed, 2 corrected, 17 removed: 13 by direction to later books, 4 of them also duplicates), 44 added (30 findings, 14 observations).
 - [ ] Step 5. word-senses.jsonl.
 - [ ] Step 6. synopses.jsonl, subjects.jsonl.
 - [ ] Step 7. corrections.jsonl.
 - [ ] Closing prayer; final report.
 
 ## Where I am
-Step 3 committed; next step 4 (links).
+Step 4 committed; next step 5 (word-senses).
