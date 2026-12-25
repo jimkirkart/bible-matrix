@@ -8,7 +8,7 @@ Analyst: Claude (Opus 5.5), session_01HfwHj4BumnbFN7CxF5Buta. Branch: pass3-exod
 - [x] Opening prayer (recorded in notes).
 - [x] 1. Read the whole book first (own notes): chapters 1-40 read in Hebrew; notes and synthesis written
 - [x] 2. Read the earlier notes; append to running-log.md (pass2/work/notes.md read in full; 14 entries)
-- [ ] 3. Record structure, expressions, concepts, subjects
+- [x] 3. Record structure, expressions, concepts, subjects (structure 28, expressions 40, concepts 26, subjects 458; all spans checked, 0 failed)
 - [ ] 4. Evaluate and make the links
 - [ ] 5. Word senses
 - [ ] 6. Synopses
@@ -17,4 +17,4 @@ Analyst: Claude (Opus 5.5), session_01HfwHj4BumnbFN7CxF5Buta. Branch: pass3-exod
 
 ## Where I am
 
-Steps 1-2 done. Next: step 3 (open prep/matrix.md for passage list; write structure, expressions, concepts, subjects).
+Steps 1-3 done. Synopsis drafts for all passages and sections are held in scratch (/home/user/scratch-exod/syn_draft.json) for step 6. Next: step 4 (evaluate the 217 outbound links in prep/matrix.md; add missing links).

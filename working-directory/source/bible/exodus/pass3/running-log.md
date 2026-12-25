@@ -33,3 +33,17 @@ The Pass 2 notes and my own (pass3/notes/2026-12-25-claude.md) agree on nearly e
 13. **400 and 430 years (agreement).** Pass 2 sets 12.40-41 (430) beside Gen 15.13 (400). I agree and leave the two numbers unharmonised. The text gives both and explains neither against the other. LXX and SP wording at 12.40 is a matter of text; Pass 2 noted it and I have not checked it (citation needed: Rahlfs Exod 12.40 in the CCAT copy; a critical edition of the Samaritan Pentateuch).
 
 14. **1 Kgs 19.9-13 (note for the record only).** Pass 2 calls the relation of 33.22 and 34.6 to 1 Kgs 19.9-13 "structural, strong" in its chapter notes and "structural observation" in its list. 1 Kings is later, so that link is not mine. I note the inconsistency so that whoever judges it sees both wordings.
+
+## Step 3 entries (2026-12-25, Claude Opus 5.5, session_01HfwHj4BumnbFN7CxF5Buta)
+
+15. **Correction to entry 4 (spelling).** Entry 4 gives Gen 14.22 as "הֲרִמֹתִי". The Genesis text reads "הֲרִימֹתִי יָדִי אֶל־יְהוָה". The judgement in entry 4 stands; only the quotation is corrected. Entry 4 is left as it was written.
+
+16. **Structure records written (structure.jsonl, 28 records).** Entry 11 is carried out as Exod.P3.ST19, and the seven speeches are recorded as a finding. The compliance formula כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה was counted by search: 16 occurrences (12.28, 12.50 and fourteen in 39.1-40.32; ST27). That is seven in chapter 39 and seven in chapter 40. A count is not a meaning, and I assign none beyond the text's own repetition.
+
+17. **Who wrote on the second tablets (34.28) (open; distinction).** 34.1 says YHWH will write on the tablets; 34.27 tells Moses to write "these words"; 34.28 says "and he wrote on the tablets the words of the covenant, the ten words" with no named subject. I leave the subject of 34.28 open. Supporting either reading needs a source I do not have (citation needed: a critical commentary on Exodus 34.28 and the Hebrew grammar of subject continuity).
+
+18. **The serving women of 38.8 (open).** The text says the basin was made from the mirrors of the women "who served at the entrance of the tent of meeting". The tent of 40.2 is not yet set up. The text does not say whether the tent of 33.7 is meant or who the women were. I make no claim (citation needed: a Hebrew lexicon such as BDB under צבא, and a critical commentary).
+
+19. **Unexecuted command (40.12-15).** The washing, clothing and anointing of Aaron and his sons commanded in 40.12-15 (and in 29.1-37) is not narrated as done within Exodus; 40.31-32 has Moses, Aaron and his sons washing at the basin. Whether 40.16 ("Moses did according to all") covers the ordination is not stated. This is recorded as an observation of what the text says and does not say. Where Leviticus takes it up is not mine to judge.
+
+20. **Subjects recorded (subjects.jsonl, 458 records).** Every passage (397) and every section (61) has a subject record, with spans from the edition. Subjects are kept apart from concepts. Where a word's sense is unsettled (הָאֱלֹהִים at 21.6, 22.7-8, 22.27; כֵּס יָהּ at 17.16; צִרְעָה at 23.28; the gemstones of 28.17-20; the spices of 30.23-24 and 30.34; תַּחַשׁ), the subject lists name the thing in the text's own word and do not identify it.
