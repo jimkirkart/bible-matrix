@@ -543,4 +543,6 @@ Ch12 expressions: 'ἐπιβάλλω τὰς χεῖρας' (12.1; 4.3; 5.18; 21
 
 Ch13 expressions: 'ἰδοὺ χεὶρ κυρίου' (13.11; Exod 9.3); 'τὰς ὁδοὺς κυρίου τὰς εὐθείας' (13.10; Hos 14.10); 'βραχίονι ὑψηλῷ' Exodus formula (13.17); 'πληρόω/τελειόω τὸν δρόμον' (13.25; 20.24); 'ἐκτινάσσω τὸν κονιορτόν' (13.51; Luke 9.5; cf. 18.6); ἀπωθέω (7.27, 39; 13.46). Concepts: synagogue first (13.5, 14; 14.1; 17.1-2, 10, 17; 18.4, 19; 19.8; 28.17); the turn to the Gentiles (13.46; 18.6; 28.28); the promise to the fathers fulfilled in the resurrection (13.32-33; 26.6-8); ignorance fulfilling Scripture (3.17; 13.27); 'the work' (13.2; 14.26; 15.38).
 
-Chapters 1-13 done in the loop (records written).
+Ch14 expressions: 'χωλὸς ἐκ κοιλίας μητρὸς αὐτοῦ' (3.2; 14.8); the creation formula (4.24; 14.15; Exod 20.11; Ps 146.6); 'ἐπιστρέφειν ἀπὸ ... ἐπὶ θεὸν ζῶντα' (14.15; 1 Thess 1.9; cf. 26.18); 'ὁ λόγος τῆς χάριτος' (14.3; 20.32); 'θύρα πίστεως' (14.27); 'ὅσα ἐποίησεν ὁ θεὸς μετ’ αὐτῶν' (14.27; 15.4; cf. 15.12; 21.19). Concepts: refusal of worship (10.26; 14.14-15; contrast 12.22-23); God's witness in creation (14.17; 17.24-27); afflictions necessary (14.22); the Peter-Paul parallel of healings (3; 14).
+
+Chapters 1-14 done in the loop (records written).

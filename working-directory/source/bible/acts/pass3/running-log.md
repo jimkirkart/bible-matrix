@@ -71,3 +71,10 @@ Read: `pass2/work/notes.md` in full (lines 1-148: prayer, chapter reading notes 
     - Gal.2.15a>L2 is removed in favour of 13.38a>L1.
     - Open: 13.20, the 450 years (punctuation and reading differ between editions; citation needed: an apparatus); ἰδίᾳ γενεᾷ; ὅσια; the reading at 13.18.
     - Incoming links from 1 Corinthians and 2 Thessalonians: none (checked in their matrices).
+
+33. **Chapter 14.**
+    - The full creation formula is found in the LXX only in Exod 20.11 and Ps 145.6; Exod 20.11 is word for word.
+    - Rain in season occurs in several places, so Jer 5.24 becomes an observation.
+    - 14.21a>L0 has its reference corrected to Luke 24.26.
+    - 2Cor.11.22b>L0 is removed. Acts 14.19 and 2 Cor 11.25 are recorded as an observation: one stoning each, but their identity is not stated.
+    - Added: 1 Thess 1.9 (link) and 14.19 → 7.58 (link).
