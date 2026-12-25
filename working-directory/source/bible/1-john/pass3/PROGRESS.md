@@ -12,8 +12,8 @@ Notes file: pass3/notes/2026-12-25-claude-opus-5.5.md
 - [x] Step 4: links (1 hold list of 29, 5 completed, 16 corrected, 9 added, 28 observations)
 - [x] Step 5: word senses (32)
 - [x] Step 6: synopses (30 passages, 12 sections, book, book in whole)
-- [ ] Step 7: corrections
-- [ ] Prayer at the close; final commit and push
+- [x] Step 7: corrections (9)
+- [x] Prayer at the close (recorded in notes); final commit and push
 
 ## Where I am
-Steps 1-6 complete. Step 7 (corrections) next. Builders in /tmp/1john-tools/build_*.py; checker check_far.py checks both ends of every span (compact texts and CCAT LXX).
+All steps complete (2026-12-25). Nothing pending in this folder. Unsettled questions are listed in the final report and in word-senses.jsonl (judgement "open") and links.jsonl ("citation needed").

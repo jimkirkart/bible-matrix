@@ -226,3 +226,17 @@ On direction between 1 John and the Gospel of John: 1 John presents its teaching
 ### Reference of facts used
 
 The order of writing: 1 John, AD 30-117, tradition; it overlaps every New Testament book except none (the table lists James, Luke, 1 Peter, 2 John, 3 John, Jude, Galatians, Hebrews, 1-2 Thessalonians, 2 Peter, 1-2 Corinthians, Romans, Ephesians, Philippians, Colossians, Philemon, Matthew, John, Mark, Acts, 1-2 Timothy, Titus and Revelation). Every Old Testament book precedes it. The facts file says no signatures have yet been added. I verified the row against the book's own authorship record (below, at step 2) but I may write only in this book's folder, so I record the verification here rather than sign the facts file.
+
+## Steps 3-7 (record of what was done)
+
+- Step 3: structure.jsonl (24 records), expressions.jsonl (48), concepts.jsonl (26), subjects.jsonl (43: the book, 12 sections, 30 passages).
+- Step 4: links.jsonl (59 records): one list of 29 links that hold; 5 completed (the links to 2 and 3 John, with the direction stated as unsettled); 16 corrected (11 with the wrong verse in the ref field; 15 retyped from allusion to observation because their own arguments conclude "Observation"); 9 links added; 28 new observations. No link was found false. Every span at both ends was checked against the compact texts (SBLGNT, WLC) and the CCAT LXX copy.
+- Step 5: word-senses.jsonl (32 records; 15 judged, 17 left open where the text does not decide).
+- Step 6: synopses.jsonl (44 records: 30 passages, 12 sections, the book, and the book in the whole of Scripture). The chapter synopses are not revised, because the chapters are not units of the book's design.
+- Step 7: corrections.jsonl (9 records).
+
+On the order of writing between 1 John and the Gospel of John, and among 1, 2 and 3 John, I make no claim: the texts and the reference of facts do not settle it, and the library index lists no source that does. The places are marked "citation needed" in links.jsonl.
+
+## Prayer at the close
+
+At the close of the book I prayed, in the name of Jesus and with thanksgiving, that God's name be hallowed in what was written; that whatever in these records is true to His word stand, and that whatever is in error be found and corrected by those who come after; that nothing in them add to or alter His word; and that the work serve the understanding of His word and not obscure it.
