@@ -10,7 +10,7 @@ Branch: `pass3-james`. Clone: `/home/user/analysts/james`.
 - [x] Step 2. Read earlier notes (pass2/work/notes.md; pass3/notes/ had none; no running log existed); append disagreements to running-log.md.
 - [x] Step 3. Records written: structure.jsonl (11), expressions.jsonl (59), concepts.jsonl (24), subjects.jsonl (40: 29 passages, 10 sections, book), titles.jsonl (10), images.jsonl (21). Titles and images are kept in their own files (running log, item 10). Greek and Hebrew quotations in these files checked against the compact texts by script (quote check only).
 - Far-end reading for step 4 done and kept in the notes file ("Far ends read for step 4").
-- [ ] Step 4. Evaluate existing links (James as later text); add missing links; links.jsonl.
+- [x] Step 4. links.jsonl (71 records): 1 list of 33 links that hold; 24 completed (6 with spans or status, 12 with the direction judged for Gospel far ends, 6 with direction undecided for letters); 9 corrected (6 retyped to explicit citation, 3 retyped); 1 removed (Jas.1.12a>L0, wrong direction to Revelation); 6 deferred (Apocrypha/Pseudepigrapha); 30 added. All 73 existing outbound links accounted for (checked by script). Quotations checked against the compact texts and the CATSS LXX.
 - [ ] Step 5. word-senses.jsonl.
 - [ ] Step 6. synopses.jsonl (passages, sections, book).
 - [ ] Step 7. corrections.jsonl.
