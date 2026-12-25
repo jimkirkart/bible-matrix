@@ -10,11 +10,11 @@ Branch: `pass3-nahum`. Clone: `/home/user/analysts/nahum`. Scratch (not in repo)
 - [x] Step 2. Earlier notes; running-log.md (16 items).
 - [x] Step 3. structure (16), expressions (35), concepts (16), subjects (23), titles (6), images (12).
 - [x] Step 4. links.jsonl: 7 existing outbound links (1 internal): 4 hold (Nah.P3.LK0), 1 corrected, 2 removed (Joel, Jeremiah: later books); 35 added (incl. Lev.26.9a>L2 handed from Leviticus, 5 internal); 24 findings, 15 observations.
-- [ ] Step 5. word-senses.jsonl.
-- [ ] Step 6. synopses.jsonl.
-- [ ] Step 7. corrections.jsonl.
-- [ ] Closing prayer; final report.
+- [x] Step 5. word-senses.jsonl (33).
+- [x] Step 6. synopses.jsonl (26: 15 passages, 7 sections incl. proposed S7, 3 chapters, book).
+- [x] Step 7. corrections.jsonl (11).
+- [x] Closing prayer (notes); final report.
 
 ## Where I am
 
-Steps 1-4 done. Next: step 5 word-senses, step 6 synopses (15 passages, sections S1-S6 and proposed S7, 3 chapters, book), step 7 corrections. Helper scripts that write the records are in /home/user/analysts/nahum-tools (st.py, ex.py, lk.py, co.py, su.py, ti.py; chk.py and chk2.py check quoted wording against the edition).
+All steps complete. Notes have a step 4 section (far ends read) and an addendum correcting my step 1 note on 2.6. Helper scripts that wrote the records are in /home/user/analysts/nahum-tools (st.py, ex.py, lk.py, co.py, su.py, ti.py, ws.py, sy.py, cr.py); chk.py and chk2.py check quoted wording against the edition. Open questions are listed in the running log (items 8, 11) and in the final report.

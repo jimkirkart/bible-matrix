@@ -159,3 +159,33 @@ Nineveh and its king; the character of Yahweh; his coming in storm; plotters aga
 - 3.19 «אֵין־כֵּהָה לְשִׁבְרֶךָ» — Jer 30.12 (later); Mic 1.9. Clapping over the fallen — Job 27.23; Lam 2.15 (later). Ending question — Jonah 4.11; Nineveh's רָעָה — Jonah 1.2.
 
 These are leads from reading. Each far end is read in its own context below (Step 4 notes) before any link is recorded.
+
+## Step 4. The far ends read (each read once, in its own context, from the compact texts)
+
+- Exod 15.6-7 (Song of the Sea): «תְּשַׁלַּח חֲרֹנְךָ יֹאכְלֵמוֹ כַּקַּשׁ» — the burning anger that devours Pharaoh's host like stubble. Used for 1.6, 1.10 (LK14).
+- Exod 20.5; 34.6-7; 34.14: the jealous God; the proclamation of the name. Nahum draws on Exod 34 twice in 1.2-3 (Nah.1.2b>L0 holds; LK4 added).
+- Lev 19.18 (no vengeance or grudge among the people); Lev 26.3-13 (covenant blessing: peace in the land, none to frighten, the sword not passing through, the yoke-bars broken at the exodus). Lev 26.13 was handed to this end by the Leviticus analyst (LK8); 26.6 added (LK9); 19.18 an observation (LK29).
+- Num 14.17-18 (Moses' plea quoting the formula with «יִגְדַּל־נָא כֹּחַ»): Nah.1.2b>L1 holds. Num 23.24; 24.9 (Israel as lion; observation LK28). Num 27.17 (sheep without a shepherd; LK15).
+- Deut 4.24; 5.9; 6.15 (אֵל קַנָּא); 27.15 (פֶסֶל וּמַסֵּכָה, a fixed pair, not linked); 32.21-22, 35, 41, 43 (jealousy, fire in his anger, vengeance to his adversaries; LK10); 1.10 (stars of heaven).
+- Josh 2.9-11 (Rahab: the dried sea, the melting of the land's inhabitants, melted hearts; LK5); 7.5 (melted heart; expression only); 24.19 (אֵל־קַנּוֹא; Nah.1.2b>L2 holds).
+- Gen 10.11-12 (Asshur builds Nineveh, «הִוא הָעִיר הַגְּדֹלָה»): the referent's first appearance; no link. Gen 15.5; 22.17 (stars; observation LK19). Gen 49.9 (Judah the lion; observation LK28). Gen 50.20 (planning evil; expression only).
+- Judg 5.4-5 and Ps 68.8-9 (the earth quakes at Yahweh's going out): theophany in common; not linked beyond Ps 18. Judg 17.3 (פֶּסֶל וּמַסֵּכָה).
+- 1 Sam 2.30 (honour and lightness: כבד / קלל): observation in ST12. 1 Sam 6.20 (who can stand before Yahweh): expression list. 1 Sam 26.8 (not strike twice): word-senses on 1.9.
+- Job 2.11; 42.11 (נוד with נחם, condolence): expression only. Job 27.21-23 (the wicked swept from his place, hands clapped over him; observation LK22).
+- Prov 14.29; 15.18; 29.22 («אֶרֶךְ אַפַּיִם» against «אִישׁ חֵמָה» / «בַעַל חֵמָה»); 17.18; 22.26 (striking hands in surety, another sense).
+- Ps 2 (plotting against Yahweh, bonds, wrath, refuge; Davidic by Acts 4.25; LK6 finding, LK7 observation). Ps 18 (David's: theophany for the one who takes refuge, against his enemies; LK11). Ps 24.1 («תֵּבֵל וְיֹשְׁבֵי בָהּ», set phrase). Ps 34.9 (David's: «כִּי־טוֹב יְהוָה ... יֶחֱסֶה־בּוֹ»; noted under EX8; not made a separate link because Ps 2.12 and Ps 18 carry the same pair with more of Nahum's context). Ps 37.39; 46.2 (refuge in distress; expression lists). Ps 47 (Korahite, undated; LK21 observation). Ps 75.9 (cup; image note). Ps 76 (Asaph, undated; dense cluster; LK20 observation). Ps 80.9-14 (vine; image note). Ps 94.1 (God of vengeances; not linked). Ps 97.1-5 (cloud, fire, lightning, mountains melt; theophany in common, undated; not linked). Ps 106.9 (rebuke of the Red Sea, «וַיֶּחֱרָב»): the closest wording to Nah 1.4, but Ps 106.47 «קַבְּצֵנוּ מִן־הַגּוֹיִם» places it after the dispersion, so the link would point from Ps 106 to Nahum; it is the Psalms end's, not recorded here. Ps 130.3 (who can stand).
+- Obad 11-18 (lots cast over Jerusalem; the day of distress; 'as you did it shall be done to you'; drinking; fire and stubble): LK13; the rest noted in LK13's justification.
+- Jonah 1.2; 3.4, 8-10; 4.2, 11 (Nineveh's evil; the king's 'who knows'; the formula with mercy; the closing question): LK16, LK17, ST14.
+- Amos 1.1-2; 6.8; 7.1; 8.7; 9.5, 13: LK18 (9.5), LK24 (1.2, observation); 6.8 and 9.13 have other senses of shared words and are not linked; 7.1 «גֹּבַי» is a shared word only.
+- Hos 1.1, 4; 2.4-12; 4.2; 9.10; 10.1, 14; 14.1: LK12 (Hos 2, finding, direction judged from Hos 1.4); LK38 (10.1, observation); 9.10 another sense of the first fig; 4.2, 10.14, 14.1 shared words of war and violence, not linked.
+- Mic 1.1, 3-4, 9; 3.10; 4.4; 5.3-5: LK23, LK30 (observations; direction not settled); ST15 (form of the opening theophany).
+- Isa 1.1; 8.7-8; 10.5-27; 14.24-25; 20.1-6; 28.4; 33.9; 37.9-38; 51.17-52.7: LK1 (corrected), LK25, LK26, LK27, LK31, LK32. All Isaiah relations are held with direction not settled, since the books overlap and neither text dates the other; Isaiah has not yet been read in Pass 3.
+- 2 Kgs 15.12, 37; 16.7-8 (read to judge the date: Judah under Assyria from Ahaz). Acts 4.25 (Ps 2 David's).
+
+## Addendum to step 1 (correction of my own note)
+
+In step 1 I wrote that the «אַדִּירָיו» of 2.6 are "most likely" the nobles of Nineveh's king. On reading again, the nearest antecedent of the suffix is the attacker of 2.2-4 («גִּבֹּרֵיהוּ», 2.4), and the shelter set up at the wall (2.6 «הַסֹּכֵךְ») fits besiegers. The text does not decide. I correct my note to "undecided" (word-senses Nah.P3.WS21; corrections Nah.P3.CR8). The earlier note stands above, unaltered.
+
+## Closing prayer
+
+At the close of Nahum I gave thanks to the Lord, in the name of Jesus, for the reading of this book; I asked forgiveness for any error in it, that what is wrong be found and corrected by those who check it, and that nothing recorded here alter or obscure his word; and I asked that his name be hallowed and his kingdom come, and that those who read these records be kept from evil.
