@@ -114,3 +114,10 @@ Read: `pass2/work/notes.md` in full (lines 1-148: prayer, chapter reading notes 
     - Added: Rom 12.11 "τῷ πνεύματι ζέοντες" (link; ζέω occurs only in these two NT places).
     - Rom.16.3a>L2, 2Cor.1.18b>L0 and 1Thess.3.6a>L0 are removed and replaced.
     - Undecided: who had the vow in 18.18; the referent of πνεῦμα in 18.25; διὰ τῆς χάριτος in 18.27; where Paul "went up" in 18.22.
+
+38. **Chapter 19.**
+    - Jer 16.20 LXX "οὔκ εἰσιν θεοί" of man-made gods (added as a link).
+    - Isa 40.17 "εἰς οὐθὲν ἐλογίσθησαν" is the only LXX occurrence of the phrase (added as a link).
+    - 1 Cor 16.9 becomes an observation.
+    - Rom.15.25a>L2 is removed.
+    - Undecided: 19.2 (whether the Spirit "is" or "has been given"); ἐν τῷ πνεύματι in 19.21; who Sceva was (citation needed).

@@ -553,4 +553,6 @@ Ch17 expressions: 'κατὰ τὸ εἰωθός' (17.2; Luke 4.16); 'παθε�
 
 Ch18 expressions: 'τὸ αἷμα ὑμῶν ἐπὶ τὴν κεφαλὴν ὑμῶν· καθαρὸς ἐγώ' (18.6; cf. 20.26; Ezek 33.4); ἐκτινάσσω (13.51; 18.6); 'εἶναι τὸν χριστὸν Ἰησοῦν' (18.5, 28; cf. 9.22; 17.3); 'μὴ φοβοῦ ... ἐγώ εἰμι μετὰ σοῦ' (18.9-10; cf. 23.11; 27.24); 'τοῦ θεοῦ θέλοντος' (18.21); 'ζέων τῷ πνεύματι' (18.25; Rom 12.11). Concepts: Roman officials finding only questions of Jewish law (18.14-15; 23.29; 25.19); the turn to the Gentiles (13.46; 18.6; 28.28); Paul working with his hands (18.3; 20.34); Paul keeping vows (18.18; 21.23-26).
 
-Chapters 1-18 done in the loop (records written).
+Ch19 expressions: 'βάπτισμα μετανοίας' (13.24; 19.4; Luke 3.3); laying on of hands and the Spirit (8.17; 19.6); 'ὁ λόγος ηὔξανεν' (6.7; 12.24; 19.20); 'δεῖ με καὶ Ῥώμην ἰδεῖν' (19.21; cf. 23.11; 27.24); 'οὐκ εἰσὶν θεοί' (19.26; Jer 16.20); 'εἰς οὐθὲν λογισθῆναι' (19.27; Isa 40.17); ἐργασία (16.16, 19; 19.24-25); 'Μεγάλη ἡ Ἄρτεμις'. Concepts: the four outpourings (2; 8; 10; 19); magic confronted (8; 13; 19); the name of Jesus not a formula (19.13-16); the resolve for Jerusalem (19.21; Luke 9.51); civic officials clearing the messengers (19.37).
+
+Chapters 1-19 done in the loop (records written).
