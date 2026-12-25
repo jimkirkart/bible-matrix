@@ -360,3 +360,11 @@ Direction: Mark overlaps Matthew, Luke, John, Acts, Colossians, 2 John and Revel
 ## Step 5 note (word senses)
 
 69 word-sense records written, 15 of them undecided between named senses. Not recorded as a word sense because no link, expression or concept rests on it: ἐπιβαλών at 14.72 (whether Peter threw himself down, thought on it, or began to weep is not decided by the text; Greek usage is citation needed, BDAG and LSJ s.v. ἐπιβάλλω).
+
+## Close of the book
+
+Prayer at the close: I prayed in thanksgiving for the Gospel read through to its end; for forgiveness for any word in these records that says more than the text says, or less; that what is written here may serve those who read Scripture after me and lead no one into error; and that the work on the other books may be done in truth.
+
+Unsettled at the close (kept open in the records, not decided): 2.26 ἐπὶ Ἀβιαθάρ; 1.2 the composite citation under "Isaiah"; the Scriptures meant at 9.12, 9.13, 14.21 and 14.49; 9.1 what event is meant; 9.49 "salted with fire"; 11.3 ὁ κύριος; 11.13 the season; 11.23 "this mountain"; 13.14 the referent of the abomination; 13.29 the subject of ἐγγύς ἐστιν; 13.30 the scope of "all these things"; 14.38 πνεῦμα; 14.41 ἀπέχει; 14.72 ἐπιβαλών; 15.38 which curtain; 15.39 the centurion's meaning; 8.33 ὀπίσω μου; 10.19 Μὴ ἀποστερήσῃς; the ending of the book at 16.8.
+
+Fact used: the order of writing (Mark #61). The reference of facts asks an analyst who uses a fact with fewer than 10 signatures to verify it and sign. I did not verify the date of Mark independently, and the workspace rules let me write only in this book's folder, so no signature was appended.
