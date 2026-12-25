@@ -10,14 +10,14 @@ Analyst: Claude (Opus 5.5), session_01HfwHj4BumnbFN7CxF5Buta. Branch: pass3-1-ch
 - [x] 2. Read the earlier notes; appended to running-log.md (incl. NT links into 1 Chr from all 27 NT branches)
 - [x] 3. structure.jsonl (18), expressions.jsonl (20), concepts.jsonl (14), subjects.jsonl (234: 213 passages, 20 sections, book)
 - [x] 4. links.jsonl (321 records: 1 hold listing 256 links, 256 completed, 25 corrected, 2 removed, 37 added)
-- [ ] 5. Word senses
-- [ ] 6. Synopses
-- [ ] 7. Corrections (with the Pass 2 shortfalls: pointed-text re-reading; term logs)
-- [ ] Closing prayer; final commit and push
+- [x] 5. word-senses.jsonl (20; most open, each with the source that would settle it)
+- [x] 6. synopses.jsonl (235: 213 passages, 20 sections, book, book in the whole of Scripture; subject-first)
+- [x] 7. corrections.jsonl (8) and term-logs.jsonl (213 records; 422 terms added)
+- [x] Closing prayer (recorded in notes); final commit and push
 
 ## Where I am
 
-Steps 1-4 done and pushed. Next: word-senses.jsonl, then synopses.jsonl (passage texts drafted in the session's working files), then corrections.jsonl and term-log completion.
+All steps done and pushed. The verification of the order-of-writing fact for 1 Chronicles is recorded in the notes, because this analyst may not write outside this folder.
 
 ## Method notes for resuming
 
