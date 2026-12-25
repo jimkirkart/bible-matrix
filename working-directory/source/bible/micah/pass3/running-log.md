@@ -49,3 +49,17 @@ Earlier notes read: `pass2/work/notes.md` (Pass 2, 2026-12-16). No earlier Pass 
 21. **The prophet's "my people" (1.9).** Distinction from Pass 2 section 3, which lists עַמִּי without speaker: in 1.9 עַמִּי is the prophet's own word (in his lament, first person אֶסְפְּדָה); elsewhere it is Yhwh's (2.8, 9; 3.3, 5; 6.3, 5, 16) or quoted (2.4). The prophet identifies himself with the people he accuses.
 
 22. **The Pass 2 questions left open that I also leave open**: 1.11, 1.14 (obscure lines); 1.15 אָבִי; 2.4 speaker; 2.8 opening; 4.14 תִּתְגֹּדְדִי; 5.2 who bears; 5.8 addressee; 6.9b; 6.10 הַאִשׁ; 7.11 יִרְחַק־חֹק; 7.12 who comes. On 4.14 I add one fact: Deut 14.1 forbids both "cutting yourselves" (לֹא תִתְגֹּדְדוּ) and baldness for the dead (קָרְחָה), and Micah uses both of Zion's mourning (4.14 תִּתְגֹּדְדִי; 1.16 קָרְחִי ... קָרְחָתֵךְ). That supports the sense "gash yourself" (a mourning rite) at 4.14, but it does not exclude a play on גְּדוּד (troop). Left undecided.
+
+## Step 4 (links), 2026-12-25
+
+23. **Pass 2 observations upgraded to findings.** Mic.1.2b>L1 (Deut 23.19, אֶתְנַן זוֹנָה, two places only), Mic.2.1a>L2 (Amos 7.17, a cluster of four elements with Mic.2.6a>L0), Mic.2.6a>L1 (Deut 12.9, the rest negated), Mic.3.9a>L0 (Deut 31.17), Mic.4.14a>L1 (1 Sam 17.12, with the limit that Micah does not name David), Mic.6.9a>L4 (Deut 25.13-14), Mic.7.11a>L1 (Ps 72.8, with the handed Ps 72.9), Mic.7.14a>L1 (Num 23.9), Mic.7.18a>L3 (Exod 15.4-5). Disagreement with Pass 2 in each case only in degree: Pass 2 saw the relation and did not settle it; I judge it shown by the wording at both ends.
+
+24. **Mic.6.6a>L1 (Hos 6.6).** Retyped from callback to shared structure with direction undetermined: a callback claims that Micah recalls Hosea, which the reference of facts does not let me decide.
+
+25. **Links kept as observations.** Mic.4.5a>L0 (Isa 2.5), Mic.7.7a>L2 (Isa 10.6), Mic.7.11a>L0 (Amos 9.11), and twelve added observations. In each, a relation is perceived but the wording at both ends does not show it beyond doubt.
+
+26. **Handed link Job.30.27a>L0.** Agreement with the Job analyst that it belongs at this end. Evaluated as a finding (Mic.1.8a>P3.1).
+
+27. **Micah 6.1-5 and Joshua 24.** Added (Mic.6.1a>P3.3). Joshua's covenant recital in Yhwh's first person has "I sent Moses and Aaron" and Balak king of Moab with Balaam son of Beor, as Micah's has, followed by the people's covenant choice. Not in Pass 2.
+
+28. **Micah 7.15-20 and the Song of the Sea.** Three points of the Song (Exod 15.11, 15.4-5, 15.14-16) stand in Micah 7.15-20 alongside the proclamation of Exod 34.6-10. Mic.7.14a>P3.3 added for the trembling of the nations.
