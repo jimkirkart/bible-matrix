@@ -1,0 +1,35 @@
+# Exodus: running log
+
+Entries are appended, never changed. Each entry names the earlier note it answers, says whether it is a disagreement or a distinction, and gives the reason. Earlier notes are left as they stand.
+
+## 2026-12-25, Pass 3 analyst (Claude Opus 5.5, session_01HfwHj4BumnbFN7CxF5Buta): step 2, after reading the Pass 2 notes (pass2/work/notes.md, all 249 lines)
+
+The Pass 2 notes and my own (pass3/notes/2026-12-25-claude.md) agree on nearly every division, speaker, repeated phrase and open question. The entries below are the places where I read differently, or where I draw a line the Pass 2 notes do not draw.
+
+1. **The song, 15.1-18 (distinction).** Pass 2 divides the song 15.1b-5; 15.6-10; 15.11-13; 15.14-17; 15.18. I read 15.11 as the centre standing alone (the question מִי־כָמֹכָה twice), with 15.12-17 as one movement from the sea to the land. Reason: 15.12 נָטִיתָ יְמִינְךָ picks up the "right hand" of 15.6 and turns from the sea (15.12 תִּבְלָעֵמוֹ אָרֶץ) to the way through the nations (15.13-17), and the stone similes (כְּמוֹ־אָבֶן 15.5; כַּעוֹפֶרֶת 15.10; כָּאָבֶן 15.16) close each movement, the last at 15.16. Both divisions are readings of the same text; neither is stated by the text. I record mine as a structure finding with its reasons and note that the Pass 2 division also has support (15.13 and 15.17 both end on YHWH's holy dwelling, נְוֵה קָדְשֶׁךָ; 15.17 מִקְּדָשׁ).
+
+2. **The blows in threes (distinction: something the Pass 2 notes do not record).** Pass 2 records each blow's frame and notes that the gnats come without warning. I record the further arrangement the text shows: in each group of three, the first blow is announced to Pharaoh at the water in the morning (7.15; 8.16; 9.13), the second is announced at the palace with בֹּא אֶל־פַּרְעֹה (7.26; 9.1; 10.1), and the third comes with no announcement (8.12; 9.8; 10.21); the tenth is announced apart (11.1). Reason: the wording at those verses. This is a pattern in the text, recorded as a structure finding; I make no claim about why it is arranged so beyond what the text says.
+
+3. **Hardening of the heart (distinction).** Pass 2 notes the verbs. I keep, as a separate record, the order in which the text names the subject: Pharaoh or his heart in the first five blows (7.13, 7.14, 7.22; 8.11, 8.15, 8.28; 9.7), YHWH from 9.12 (10.1, 10.20, 10.27; 11.10; 14.4, 14.8, 14.17), Pharaoh again at 9.34, with YHWH's announcement before it all (4.21; 7.3). I record both subjects as the text gives them and build no system on them.
+
+4. **6.8 נָשָׂאתִי אֶת־יָדִי (distinction).** Pass 2 relates 6.8 to Gen 22.16 and 26.3 (the oath). I agree that 6.8 names the oath. I add Gen 14.22 (Abram's raised hand) only as an observation of the gesture: the wording differs (הֲרִמֹתִי) and Abram, not God, swears there. No link on it.
+
+5. **Cherubim (distinction; to settle in step 4).** Pass 2 does not relate the cherubim of 25.18-22 and 26.31 to Gen 3.24. I listed Gen 3.24 as a candidate. Whether it holds is decided at step 4 on the wording at both ends; until then it is a candidate, not a finding.
+
+6. **Genesis echoes Pass 2 did not list (distinction).** My step 1 notes list candidates absent from the Pass 2 list: Gen 18.20-21 for 3.7-9; Gen 26.3 and 31.3 for 3.12; Gen 15.6 for 14.31; Gen 22.1 for 16.4 and 20.20; Gen 15.7 for 20.2; Gen 15.17 for 20.18; Gen 15.9-18 for 24.8; Gen 24.7 for 23.20; Gen 15.18 for 23.31; Gen 8.20-21 for 29.18; Gen 9.12-17 and 17.11 for 31.13-17; Gen 6.5-12 and 6.8 for chs 32-34; Gen 24.27 and 32.11 for 34.6. Each is tested at step 4 at both ends. Those that fail are recorded as observations or dropped, with the reason.
+
+7. **Septuagint checks (distinction of method).** Pass 2 asks for Swete at 34.34 and elsewhere. The Pass 3 brief says not to use Swete and to use the Rahlfs (CCAT) copy listed in the project sources index. Where I need the Greek I use that copy; where I have not read it, I say so.
+
+8. **34.28, who wrote (agreement, with one distinction).** Pass 2 records the subject of וַיִּכְתֹּב as unclear within Exodus and notes that Deut 10.4 names YHWH. I agree. Deuteronomy is the later text, so its answer is its own testimony. Inside Exodus I leave the subject open (34.1 YHWH; 34.27 Moses as the nearest subject).
+
+9. **9.29 לַיהוָה הָאָרֶץ (agreement).** Pass 2's last inbox check accepted the Psalms analyst's point that the wording stands only at Exod 9.29 and Ps 24.1. Psalm 24 is later in the order of writing, so the link is not mine to judge. In my notes 9.29 is a concept passage (YHWH's rule over all the earth, with 19.5).
+
+10. **32.27-29 and Gen 34.25; 49.5-7 (agreement).** Pass 2 accepted Deut 33.9 > Exod 32.29 (Levi's blessing), a later text, not mine. I add, as an observation only, that אִישׁ חַרְבּוֹ is shared with Gen 34.25. Two words are too few to show a relation, so I make no link.
+
+11. **The seven speeches 25.1-31.17 (agreement).** Pass 2 recorded the seven speech openings, with the seventh on the sabbath, as an observation. I counted them again (25.1; 30.11; 30.17; 30.22; 30.34; 31.1; 31.12) and record the count as a structure finding, since it is a count of the text's own formula. I do not assign it a meaning beyond the text: the seventh speech is about the seventh day.
+
+12. **The building order (agreement, with a distinction).** Pass 2 notes that the instructions begin with the ark and the making begins with the structure. I add that the instructions run from the ark outward and the making from the outer structure inward, and I keep only that description. No reason is stated in the text, and I give none.
+
+13. **400 and 430 years (agreement).** Pass 2 sets 12.40-41 (430) beside Gen 15.13 (400). I agree and leave the two numbers unharmonised. The text gives both and explains neither against the other. LXX and SP wording at 12.40 is a matter of text; Pass 2 noted it and I have not checked it (citation needed: Rahlfs Exod 12.40 in the CCAT copy; a critical edition of the Samaritan Pentateuch).
+
+14. **1 Kgs 19.9-13 (note for the record only).** Pass 2 calls the relation of 33.22 and 34.6 to 1 Kgs 19.9-13 "structural, strong" in its chapter notes and "structural observation" in its list. 1 Kings is later, so that link is not mine. I note the inconsistency so that whoever judges it sees both wordings.
