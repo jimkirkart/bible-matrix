@@ -223,3 +223,11 @@ Written to structure.jsonl (27 records: the 11 Pass 2 structures completed, one 
 ## Step 4. Links (recorded)
 
 links.jsonl: 157 records (one holds record covering 7 links; one note on direction; 155 link records: 116 completed, 4 retyped, 5 corrected, 1 removed, 29 added). Status of the link records: 131 findings, 23 observations, 1 removed. What reading the far ends showed: the book draws most on Jeremiah (the seventy years, the Branch, the shepherds, the former prophets' call), on Ezekiel (the measuring man, unwalled dwelling, the shepherds of ch. 34, the two sticks, the glory on the eastern mountain, the river), on Isaiah (choosing again, the joining of foreigners, the cup of reeling, the turned hand that refines), on Hosea and Amos (the brand from the fire; the names of the idols; \"I am no prophet\"), and on the Torah (the blood of the covenant, the false oath, the thirty shekels, the feast of booths, \"Holy to Yhwh\", the curses and blessings of Lev 26 and Deut 28). Several times Zechariah takes a judgment word and turns it (the line over Jerusalem; Yhwh's whistle; the curse among the nations; the sceptre departing), and Ezekiel's sign of the two sticks joined is reversed by the breaking of Union.
+
+## Steps 5-7 (recorded)
+
+word-senses.jsonl (29), synopses.jsonl (69), corrections.jsonl (35). Questions I could not settle from the texts in the library are named in those records with \"citation needed\" and the source that would settle them: the tiqqun at 2.12; Hebrew manuscripts at 5.6 and 12.10; the Syriac at 11.13 and 14.17; the proposal עָרֵי אֲרָם at 9.1; אֲדָמָה קִנְיָנִי at 13.5; the qere at 14.6; the missing words of the CCAT Greek at 13.1; and what the mourning of Hadad-rimmon was (12.11).
+
+## Prayer at close
+
+At the close of the work I prayed again. I gave thanks for the book and for the time to read it whole, and asked that what is wrong in these records be found and corrected by those who come after, that nothing I have written be put in place of the text, and that the work serve those who read Zechariah to know Yhwh, who returns to those who return to Him.
