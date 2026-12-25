@@ -78,3 +78,12 @@ Read: `pass2/work/notes.md` in full (lines 1-148: prayer, chapter reading notes 
     - 14.21a>L0 has its reference corrected to Luke 24.26.
     - 2Cor.11.22b>L0 is removed. Acts 14.19 and 2 Cor 11.25 are recorded as an observation: one stoning each, but their identity is not stated.
     - Added: 1 Thess 1.9 (link) and 14.19 → 7.58 (link).
+
+34. **Chapter 15.**
+    - Amos 9.12 in Acts follows the Greek, and 9.11 differs from it. Both are checked.
+    - Jer 12.15 and Isa 45.21 stay observations. CATSS reads "ἀπ' ἀρχῆς" (the Swete digital text was defective).
+    - Lev 17-18 stays an observation: πνικτός is not in the LXX, and Acts does not use προσήλυτος.
+    - Added: Exod 17.2 "τί πειράζετε κύριον" (link).
+    - Gal.2.1a>L0 and Gal.5.1a>L0 are removed. Gal 5.1 is replaced by an observation.
+    - Whether Gal 2 refers to the visit of Acts 15 or of Acts 11 is citation needed.
+    - Undecided: 15.21; the scope of πορνεία; the referent of σκηνὴ Δαυίδ.

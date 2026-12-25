@@ -545,4 +545,6 @@ Ch13 expressions: 'ἰδοὺ χεὶρ κυρίου' (13.11; Exod 9.3); 'τὰ�
 
 Ch14 expressions: 'χωλὸς ἐκ κοιλίας μητρὸς αὐτοῦ' (3.2; 14.8); the creation formula (4.24; 14.15; Exod 20.11; Ps 146.6); 'ἐπιστρέφειν ἀπὸ ... ἐπὶ θεὸν ζῶντα' (14.15; 1 Thess 1.9; cf. 26.18); 'ὁ λόγος τῆς χάριτος' (14.3; 20.32); 'θύρα πίστεως' (14.27); 'ὅσα ἐποίησεν ὁ θεὸς μετ’ αὐτῶν' (14.27; 15.4; cf. 15.12; 21.19). Concepts: refusal of worship (10.26; 14.14-15; contrast 12.22-23); God's witness in creation (14.17; 17.24-27); afflictions necessary (14.22); the Peter-Paul parallel of healings (3; 14).
 
-Chapters 1-14 done in the loop (records written).
+Ch15 expressions: 'ὅσα ὁ θεὸς ἐποίησεν μετ’ αὐτῶν' (14.27; 15.4, 12; 21.19); 'τί πειράζετε' (15.10; Exod 17.2; cf. 5.9); 'ἔδοξεν τῷ πνεύματι τῷ ἁγίῳ καὶ ἡμῖν' (15.28); 'παραδοθεὶς τῇ χάριτι' (14.26; 15.40). Concepts: the condition of salvation (15.1, 5, 11); God's witness by the Spirit (15.8; cf. 5.32); no distinction (10.34; 11.12; 15.9); a people from the nations (15.14); the four abstentions (15.20, 29; 21.25); restoration of David's house (15.16; cf. 1.6; 3.21).
+
+Chapters 1-15 done in the loop (records written).
