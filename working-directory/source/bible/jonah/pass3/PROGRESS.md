@@ -10,7 +10,7 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md
 - [x] 2. Read earlier notes (pass2/work/notes.md, rejected, outbound) and matrix and inbound Pass 3 links; running log (25 entries)
 - [x] 3. structure.jsonl (18: 1 holds record, 3 Pass 2 structures completed, 13 added, 1 boundary note), expressions.jsonl (68: 59 expressions, 7 titles, 2 images; spans checked by script), concepts.jsonl (14), subjects.jsonl (20: book, 6 sections, 13 passages)
 - [x] 4. links.jsonl (43 records: 1 direction note, 1 holds record for 12 Pass 2 links, 2 completed with direction not settled, 2 upgraded to findings, 7 removed for direction, 21 added findings, 9 added observations; all spans verified by script); running log item 26
-- [ ] 5. word-senses
+- [x] 5. word-senses.jsonl (47 records; 8 left undecided: רָעָה in 4.1 (moral sense also?), הֵיטֵב 4.4 and 4.9, נֶהְפָּכֶת 3.4 (second sense possible only), חַסְדָּם 2.9, הֵיכַל 2.5 and 2.8, לֵאלֹהִים 3.3, חֲרִישִׁית 4.8; citation needed on קִיקָיוֹן species)
 - [ ] 6. synopses
 - [ ] 7. corrections
 - [ ] Prayer at close; final report
