@@ -209,3 +209,15 @@ The account moves from emptiness to fullness through חסד. A household of Beth
 ## Step 2. Earlier notes (to be read after this point)
 
 (Entries in running-log.md.)
+
+## Steps 3-7 (summary of what was done; the records are the full statement)
+
+- Step 3: structure.jsonl (21), expressions.jsonl (55), concepts.jsonl (15), subjects.jsonl (41).
+- Step 4: links.jsonl (54). Far ends read in their own context before each link (list in the step 1 notes and running log). Overlapping books: direction recorded as undetermined; no dependence claimed. Removed: Ruth.3.1a>L1 (Ezek 16.9; washing and anointing is a customary sequence, 2 Sam 12.20). Downgraded: Ruth.4.5a>L1 (Gen 38.9). Thirteen relations perceived but not shown by the wording are recorded as observations for a second analyst (Gen 24, Gen 19, Gen 38.14, Exod 6.7, Exod 15.23, Job 1.21, Deut 28.33, Deut 32.11, Gen 2.24, Gen 23.18, Gen 30.3, Judg 21.25).
+- Step 5: word-senses.jsonl (38). Undecided, with the source that would settle each (none held): 2.20 antecedent of אֲשֶׁר; 1.13 מִכֶּם; 1.15 אֱלֹהֶיהָ; 3.9 אָמָה / שִׁפְחָה; 3.16 מִי־אַתְּ; 4.3 מָכְרָה; 4.5 ketiv/qere; 4.11 עֲשֵׂה־חַיִל; 2.7 the gleaning request and the end of the verse; 1.21 עָנָה בִי (edition and Greek recorded side by side); מַרְגְּלוֹת (no euphemism claimed); שַׁדַּי (meaning of the name not given by scripture).
+- Step 6: synopses.jsonl (41). The synopses do not decide what the word-senses leave undecided.
+- Step 7: corrections.jsonl (8).
+
+## Prayer at the close
+
+At the close of the book I prayed to the Lord, in the name of Jesus and with thanksgiving for His word and for the account of His kindness in Ruth: that whatever in this work is true be kept and used for His glory; that whatever is in error be found by the auditors and corrected, and that no error of mine pass into the reading of His word; for forgiveness of my faults and omissions in the work; that those who read these records be led to the text itself and not to my words; and that His will be done.
