@@ -169,3 +169,20 @@ Paul's imprisonment and approaching death; Timothy's family and ordination; Paul
 ### Speakers, author and hearers
 
 Paul speaks throughout. The faithful saying (2.11-13) is a saying he cites ("faithful is the word"), with "we" including himself and the hearers. The quoted seal (2.19) gives words of Scripture, applied by Paul. Timothy is addressed in the singular throughout, until the last word, "grace be with you" (μεθ' ὑμῶν, plural, 4.22), which shows that the letter was meant to be heard by others with Timothy. Paul means Timothy to come to him (4.9, 4.21), and until then to stand in Paul's place: to guard the deposit, to hand it on, to suffer, to preach. The hearers in Ephesus (implied by 1.18 and 4.12, but not stated as Timothy's location) would understand Hymenaeus, Alexander, Phygelus and Hermogenes as men they knew. The text does not say whether Timothy came.
+
+## Step 4: reading at the far ends
+
+Every existing outbound link (70) and every inbound link (28 records) was read at both ends in the compact texts of the fixed editions; the Old Testament far ends in the Hebrew (WLC). The judgements and their spans are in links.jsonl. Notes from the reading:
+
+- Num 16. The Hebrew of 16.5 is "בֹּקֶר וְיֹדַע יְהוָה אֶת־אֲשֶׁר־לוֹ": a hiphil future, "will make known". The Greek of 2 Tim 2.19 has an aorist "ἔγνω". Pass 2 says the Greek agrees with the Septuagint; I could not check that (no Septuagint in the library). The command of 16.26, "סוּרוּ נָא מֵעַל אָהֳלֵי הָאֲנָשִׁים הָרְשָׁעִים", is the second saying of the seal in particular form.
+- Exod 7-9. The magicians fail at 8.14 ("וְלֹא יָכֹלוּ"), confess "אֶצְבַּע אֱלֹהִים הִוא" (8.15) and cannot stand before Moses (9.11). Their folly "became plain" in this sequence (2 Tim 3.9).
+- Ps 22. 22.2, 22.22, 22.23, 22.28-29 give the course that 2 Tim 4.16-18 follows: forsaken; the lion's mouth; the name declared; the nations; the kingdom. Amos 3.12 has "מִפִּי הָאֲרִי" too, of a shepherd's rescue; that is a shared phrase only.
+- Ps 34.20 has both halves of 2 Tim 3.11-12. Ps 34.18 has the rescue alone.
+- 1 Cor 9. The soldier is in 9.7, not 9.6 as the Pass 2 ref has it. The farmer of 2 Tim 2.6 matches 9.7 (vineyard) and 9.10 (ploughman and thresher); the athlete matches 9.24-25.
+- 1 Cor 15. The abolition of death is 15.26 (not 15.25); ἀφθαρσία with the swallowing of death is 15.54.
+- Acts 14.21-22. The cities are named in the reverse order (Lystra, Iconium, Antioch) from 2 Tim 3.11 (Antioch, Iconium, Lystra). The teaching there is "διὰ πολλῶν θλίψεων δεῖ ἡμᾶς εἰσελθεῖν εἰς τὴν βασιλείαν τοῦ θεοῦ".
+- Acts 20.17-38 read in full. The shared elements are listed in the structural link 2Tim.P3.link.new.acts20.
+- Rom 16.25-27 is not in the matrix's compact text of Romans, which ends at 16.24. The planned link from 2 Tim 1.9-10 could not be read at the far end. It is recorded as unread; citation needed: the SBLGNT text of Rom 16.25-26.
+- Jude 17 refers to words spoken beforehand by the apostles. The direction is from Jude.
+- Acts 20.25 and 2 Tim 4.20. No event is narrated in both. The question of Paul's later travels is not a link.
+- Considered and not recorded as links: Isa 28.16 (θεμέλιος; the foundation stone, not God's foundation with a seal); Prov 2.6 (rejected by Pass 2; I agree); 2 Cor 4.7 (vessels of clay; a different point); 1 Thess 5.6 (νήφωμεν; a common exhortation); 2 Thess 2.8 (ἐπιφάνεια of the coming; kept for the word study); Gal 1.5, 6.18 and Phlm 25 (formulas, recorded in expressions only).
