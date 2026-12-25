@@ -16,4 +16,4 @@ Reading helper (outside the repo, location only): /home/user/analysts/tools/genr
 - [ ] Closing prayer, final commit, push
 
 ## Current position
-Step 1: reading begins at Gen 1:1.
+Step 1: notes written through Gen 27:46; next read Gen 28 onward.
