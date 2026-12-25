@@ -231,7 +231,7 @@ The order of writing: 1 John, AD 30-117, tradition; it overlaps every New Testam
 
 - Step 3: structure.jsonl (24 records), expressions.jsonl (48), concepts.jsonl (26), subjects.jsonl (43: the book, 12 sections, 30 passages).
 - Step 4: links.jsonl (59 records): one list of 29 links that hold; 5 completed (the links to 2 and 3 John, with the direction stated as unsettled); 16 corrected (11 with the wrong verse in the ref field; 15 retyped from allusion to observation because their own arguments conclude "Observation"); 9 links added; 28 new observations. No link was found false. Every span at both ends was checked against the compact texts (SBLGNT, WLC) and the CCAT LXX copy.
-- Step 5: word-senses.jsonl (32 records; 15 judged, 17 left open where the text does not decide).
+- Step 5: word-senses.jsonl (32 records; 20 judged, 12 left open where the text does not decide).
 - Step 6: synopses.jsonl (44 records: 30 passages, 12 sections, the book, and the book in the whole of Scripture). The chapter synopses are not revised, because the chapters are not units of the book's design.
 - Step 7: corrections.jsonl (9 records).
 
