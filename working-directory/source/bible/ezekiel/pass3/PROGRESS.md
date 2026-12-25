@@ -5,7 +5,7 @@ Branch `pass3-ezekiel`. Clone `/home/user/analysts/ezekiel`. Tools/scratch (not 
 
 ## Steps
 - [x] Opening prayer (in notes).
-- [ ] Step 1. Read whole book in Hebrew; notes. Chapters read: 1-39 (notes written to end of ch. 39)
+- [x] Step 1. Read whole book in Hebrew; notes (chs. 1-48 and synthesis).
 - [ ] Step 2. Earlier notes (pass2/work/notes.md); running-log.md.
 - [ ] Step 3. structure, expressions, concepts, (titles, images); subjects with step 6.
 - [ ] Step 4. links.jsonl.
@@ -15,4 +15,4 @@ Branch `pass3-ezekiel`. Clone `/home/user/analysts/ezekiel`. Tools/scratch (not 
 - [ ] Closing prayer; final report.
 
 ## Where I am
-Starting step 1.
+Step 1 done. Next: step 2 (read pass2/work/notes.md, write running-log.md).
