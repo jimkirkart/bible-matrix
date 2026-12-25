@@ -410,3 +410,14 @@ Speakers/hearers in 1–2: the hearers marvel (1.21, 63; 2.18, 33, 47) but do no
 
 ## Step 3 working note: the LXX in the library
 The sources library holds the CCAT morphological LXX (text of Rahlfs, Septuaginta) at sources/ccat.sas.upenn.edu/gopher/text/religion/biblical/lxxmorph/ (listed in INDEX.md, line 8). I wrote work/lxx.py to print verses from it in Unicode Greek, for location and wording only. LXX wording quoted in my step-1 notes was written from memory; from here on every LXX wording used in a link or expression record is checked against this text, and wording not checked is marked so. Verse numbers are those of the LXX (e.g. Ps 117.22 LXX = Ps 118.22 MT; Jer 38.31 LXX = Jer 31.31 MT). The Göttingen edition is still not in the library, so readings of particular manuscripts remain citation needed.
+
+## Steps 5 to 7 (2026-12-25, Claude Opus 5.5)
+
+- Step 5: word-senses.jsonl, 54 records. Senses left undecided, with all their options: ἐπισκοπή (19.44), ἀνατολή (1.78), κατάλυμα (2.7), δίκαιος (23.47), ἐντός (17.21), ἐπιούσιος (11.3). A lexicon of the period's Greek is needed for σινιάζω, ἐντός, ἐπιούσιος, κατάλυμα and ἔξοδος; none is in the library (marked "citation needed").
+- Step 6: synopses.jsonl, 333 records (262 passages, 46 sections, 24 chapters, the book). Each is appended as version 1 of Pass 3; the Pass 2 text is kept in the field appends_to. Where a synopsis rests on bracketed or marked text of the edition, it says so and marks the apparatus as citation needed.
+- Step 7: corrections.jsonl, 15 records: the tensions that Pass 2 asserted in S24, S31, S40, 16.16a and 22.47b, which the wording does not support; the sense of δίκαιος decided in the synopses of chapter 23, S38 and S42; the speaker of 7.29–30; and claims that state bracketed or marked words without the edition's marking (22.19a, 22.39b, 23.34a, 23.44a, 24.12a, 24.50a).
+- In checking unit identifiers I found that eight of my own structure records named passages wrongly (for example Luke.4.16a for Luke.4.16b). I corrected the identifiers in structure.jsonl; nothing else in those records changed.
+
+## Prayer at the close
+
+At the close of the work on Luke I prayed to the Father in the name of Jesus, with thanksgiving for the book and for the work given. I prayed that what has been recorded be true to the text and that any error in it be found and corrected by those who review it. I prayed that nothing recorded here would lead anyone from what God has said. I prayed that the work would serve those who read Scripture to know the certainty of the things they have been taught (1.4). I prayed that God's name be hallowed and his will be done in this work and in all who take it up.
