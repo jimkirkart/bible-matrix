@@ -11,6 +11,6 @@ Notes file: notes/2026-12-25-claude-opus-5-5.md
 - [x] Step 3: structure.jsonl (19), expressions.jsonl (56), concepts.jsonl (22), subjects.jsonl (32). Build scripts in /home/user/tools/build (outside repo; records are the hand-in).
 - [x] Step 4: links.jsonl (37 records: holds 4 ids; 1 completed; 2 corrected; 3 removed; 17 added; 13 observations).
 - [x] Step 5: word-senses.jsonl (32).
-- [ ] Step 6: synopses.
-- [ ] Step 7: corrections.
+- [x] Step 6: synopses.jsonl (32: 21 passages, 10 sections, book).
+- [x] Step 7: corrections.jsonl (13).
 - [ ] Closing prayer, final commit, push.
