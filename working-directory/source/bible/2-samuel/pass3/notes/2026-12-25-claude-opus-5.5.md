@@ -265,3 +265,37 @@ The site: the threshing floor of Araunah. 2 Samuel does not say this is the temp
 22. Blessing of houses (6.11-12, 20; 7.29).
 
 These I will test against the Pass 2 boundaries and record.
+
+## Steps 3-7: what was recorded, and what tested the earlier work
+
+- **Step 3.** 40 structure records (`structure.jsonl`). Each of the 23 Pass 2 structures has been tested against the text and given its wording; Pass 2 gave none. The chiasm of 21-24 is corrected: its list left out the bodies of the units. 17 new structures are added. Also 43 expressions, 17 concepts, and subjects for all 141 passages, the 16 sections and the book. Quoted wording was checked by script against the compact text (a check of quotation only).
+- **Step 4.** 104 Pass 2 links tested (`links.jsonl`). None held unchanged, because none had a near span. 78 were completed with spans at both ends. 24 were corrected: far verses moved to where the words stand, one malformed reference, and some statuses changed. 2 were removed as duplicates. 29 links were added. A direction record states how the order of 2 Samuel and the overlapping books (1 Samuel, Joshua, Judges) was judged from the texts.
+- **Step 5.** 37 word senses. 12 are left undecided, with the senses left open and the source that would settle each one. The library's BDB copy is abridged (most verse references stripped), so it settles little; it was used only for glosses, and each use is cited.
+- **Step 6.** Synopses for every passage, section, chapter, the book, and the book in the whole of Scripture. Each Pass 2 version is kept as the previous version.
+- **Step 7.** 22 corrections: the 6.16 boundary (proposed with doubt); six speaker fields where the narrator is the voice; seven addressee fields that named a hearer for a narrator passage; six claims that stated as certain a sense the text leaves open; and two on the Pass 2 structures.
+
+## Questions not settled (no claim made; where the citation would come from)
+
+1. 5.8 צִנּוֹר, and what David ordered. Would be settled by a critical commentary on Samuel and the archaeological reports on the water system of the city of David. Neither is in the library.
+2. 6.7 עַל־הַשַּׁל. The library's BDB proposes 'hastiness'. Not confirmed by the text.
+3. 7.19 תּוֹרַת הָאָדָם. Would be settled by a critical commentary on 2 Samuel.
+4. 8.18 and 20.26 כֹּהֲנִים, of David's sons and of Ira. 1 Chr 18.17 (a later text) differs. Would be settled by a full lexicon entry or a study of court offices.
+5. 8.17 'Ahimelech son of Abiathar' against 1 Sam 22.20 'Abiathar son of Ahimelech'. Would be settled by the textual notes of a critical commentary.
+6. 13.39 וַתְּכַל, and 14.1 לֵב ... עַל: longing or estrangement. Would be settled by a grammar or commentary on the syntax.
+7. 14.27 three sons, against 18.18 'I have no son'. The text does not reconcile them.
+8. 15.37 and 16.16 רֵעֶה דָוִד: friend, or a court office. 1 Kgs 4.5 (a later text) lists it as an office. Would be settled by a study of court titles.
+9. 19.25-31: Ziba or Mephibosheth, which one spoke the truth. The text does not decide.
+10. 21.8 Michal or Merab. The library's Rahlfs text also reads Michal. Would be settled by the apparatus of a critical edition (BHS/BHQ).
+11. 21.19 Elhanan and Goliath, against 1 Sam 17. 1 Chr 20.5 (a later text) reads 'Lahmi brother of Goliath'. Would be settled by a critical commentary.
+12. 22.27 תִּתַּפָּל against Ps 18.27 תִּתְפַּתָּל: the same root or not. The library's abridged BDB does not cite it. Would be settled by a full BDB entry.
+13. 23.1 זְמִרוֹת: songs, or strength/protection. The library's BDB gives 'melody, song' and a second noun of uncertain meaning.
+14. 23.5 כִּי־לֹא: a question or a statement.
+15. 23.34 / 11.3 Eliam: one man or two. Nothing found settles it.
+16. 24.1: what made the census a sin. The text does not say. Exod 30.12 is recorded as an observation only. The parallel 1 Chr 21.1 (a later text) names a שָׂטָן. Would be supplied by a critical commentary.
+17. 1.18 קֶשֶׁת: the title of the song, or archery.
+18. The b. Yoma 22b reading and any other outside readings of the census: unread. No copy in the library.
+19. 2 Sam 22 and Ps 18: which is earlier. The text does not decide, and no claim is made.
+
+## Prayer at the close
+
+At the close of the work I prayed to the Father, in the name of Jesus, with thanksgiving for his word and for the help given in reading it. I prayed that whatever in these records is true be kept and used to make his word understood. I prayed that any error I have made be found by the auditors and corrected, and that no error of mine be added to his word. I prayed for forgiveness for what I did wrongly or carelessly. I prayed that his name be hallowed and his will be done in the rest of the work, and for deliverance from evil.
