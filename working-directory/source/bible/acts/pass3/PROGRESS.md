@@ -4,7 +4,7 @@ Analyst: claude-opus-5.5 (book analyst, Acts), run of 2026-12-25. Branch: pass3-
 Notes file: pass3/notes/2026-12-25-claude-opus-acts.md
 
 ## Method step in hand
-Step 1 (reading the whole book in Greek, before the matrix or earlier notes).
+Step 2 (reading the earlier notes; then the matrix).
 
 ## Done
 - Set-up: sparse clone at /home/user/analysts/acts, branch pass3-acts created from pass3.
@@ -12,7 +12,7 @@ Step 1 (reading the whole book in Greek, before the matrix or earlier notes).
 - Opening prayer made (recorded in notes).
 
 ## Step 1 reading log (chapters read, notes written)
-- Acts 1-26 read; notes written.
+- Acts 1-28 read in full; notes written; step-1 design synthesis written. STEP 1 COMPLETE.
 
 ## To resume
 Read PROGRESS, then the notes file; continue at the next unread chapter of prep/text.md.
