@@ -8,8 +8,8 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md
 ## Method steps
 - [x] Prayer at start (recorded in notes)
 - [x] 1. Read the whole book in Hebrew, notes written 1.1-7.20 with whole-book notes
-- [ ] 2. Read earlier notes (pass2/work/notes.md) and matrix; running log
-- [ ] 3. structure, expressions, concepts, subjects
+- [x] 2. Read earlier notes (pass2/work/notes.md), the matrix and the other books' Pass 3 links touching Micah; running log appended (22 entries)
+- [x] 3. structure.jsonl (19: 9 Pass 2 structures completed or held, 9 added, 1 section added Mic.S3b1 7.7-20), expressions.jsonl (85: 60 expressions, 11 titles, 14 images; every span checked by script), concepts.jsonl (24), subjects.jsonl (39: book, 11 sections, 27 passages)
 - [ ] 4. links
 - [ ] 5. word-senses
 - [ ] 6. synopses
