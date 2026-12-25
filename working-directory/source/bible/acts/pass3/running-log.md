@@ -190,3 +190,12 @@ Read: `pass2/work/notes.md` in full (lines 1-148: prayer, chapter reading notes 
     - Added observations: 12.15 (Μαίνῃ) and 5.30 (διαχειρίζομαι).
     - Gal.1.21a>L1 is removed. Acts.26.19a>L3 is restated without the claim of "tension"; the chronology is citation needed.
     - Undecided: ἐν ὀλίγῳ; πίστει τῇ εἰς ἐμέ.
+
+46. **Chapter 27.**
+    - Jonah 1.4-6: "ἐκβολή" is found in its nautical sense only in Jonah 1.5 in the LXX. Four more words are shared, so it is upgraded to a link (expression); whether these were ordinary nautical terms is citation needed.
+    - Jonah 1.9 (the servant's confession aboard) and Ps 107.23-30 are observations.
+    - 1 Sam 14.45 (the hair idiom) is an observation.
+    - Forward internal link Acts.27.3a>L0 is reversed as Acts.28.1a>P3.obs1.
+    - Colossians becomes no direction.
+    - Corrected to observations: 27.14a>L0, 27.33a>L1, 27.35a>L2 and 27.42a>L1.
+    - Undecided: "the Fast" (Day of Atonement probable; citation needed); βοήθειαι; the further sense of the σῴζω words.

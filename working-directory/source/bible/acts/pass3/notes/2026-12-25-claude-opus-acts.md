@@ -569,4 +569,6 @@ Ch25 expressions: 'ἐνέδρα ... ἀνελεῖν' (23.16; 25.3); 'χάρι�
 
 Ch26 expressions: 'ἐπ’ ἐλπίδι τῆς εἰς τοὺς πατέρας ... ἐπαγγελίας' (13.32; 26.6); 'λατρεύ- νύκτα καὶ ἡμέραν' (Luke 2.37; 26.7); 'πρὸς κέντρα λακτίζειν' (proverb); 'στῆθι ἐπὶ τοὺς πόδας σου' (Ezek 2.1); 'ἀνοῖξαι ὀφθαλμούς' (Isa 42.7); 'ἐξαιρούμενός σε ... ἀποστέλλω σε' (Jer 1.7-8); 'ἀπὸ σκότους εἰς φῶς' (Isa 42.16); 'ἐν τοῖς ἡγιασμένοις' (20.32; 26.18); 'ἄξια τῆς μετανοίας' (Luke 3.8; 26.20); 'φῶς ... λαῷ καὶ ἔθνεσιν' (Isa 49.6; Luke 2.32; 13.47; 26.23); Μαίνῃ (12.15; 26.24); 'οὐδὲν ... ἄξιον θανάτου' (Luke 23.15; 26.31). Concepts: the prophetic call (Ezek 2; Jer 1; Isa 42); the servant's light to the nations; the hope of Israel = resurrection; the threefold verdict of innocence (Luke 23; Acts 23.29; 25.25; 26.31).
 
-Chapters 1-26 done in the loop (records written).
+Ch27 expressions: φιλανθρωπ- (27.3; 28.2); μόλις (27.7, 8, 16); 'ἐκβολὴν ἐποιοῦντο ... σκευήν ... ἐκούφιζον' (Jonah 1.5); 'οὗ εἰμι, ᾧ καὶ λατρεύω' (cf. Jonah 1.9); 'Μὴ φοβοῦ, Παῦλε' (18.9; 27.24); 'Καίσαρί σε δεῖ παραστῆναι' (23.11; 27.24); 'πιστεύω ... ὅτι οὕτως ἔσται' (Luke 1.45); 'θρὶξ ἀπὸ τῆς κεφαλῆς ἀπολεῖται' (Luke 21.18; 1 Sam 14.45); 'λαβὼν ἄρτον εὐχαρίστησεν ... κλάσας' (Luke 22.19; 24.30); σῴζω words (27.20, 31, 34, 43-44). Concepts: the storm and the servant of God aboard (Jonah 1); the Lord's 'must' carried through human means (27.24, 31); many preserved for one man's sake (27.24); Gentile kindness (27.3, 43; 28.2).
+
+Chapters 1-27 done in the loop (records written).
