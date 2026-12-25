@@ -13,8 +13,8 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md
 - [x] 4. links.jsonl (81 records; generator hosea-tools/build_links.py; all 106 Pass 2 outbound links accounted for)
 - [x] 5. word-senses.jsonl (45 records; generator hosea-tools/build_ws.py; Rahlfs readings cited checked with lxx.py)
 - [x] 6. synopses.jsonl (97: book, 18 sections, 78 passages; version pass3.1; generator hosea-tools/build_syn.py with syn_text.py, syn_text2.py)
-- [ ] 7. corrections
-- [ ] Prayer at close; final report
+- [x] 7. corrections.jsonl (46: 40 divergence = 24 Swete citations re-cited to Rahlfs, 8 where Rahlfs disagrees with the reported Swete Greek, 8 Brenton citations re-cited; 3 ambiguity; 1 speaker (11.10a); 2 claim (11.5a, 14.9a)). Generator hosea-tools/build_corr.py; Rahlfs converted from Beta code by hosea-tools/beta.py
+- [x] Prayer at close (recorded in notes); running-log entries 15-20 added; final report given to the caller
 
 ## Next
-Step 7 corrections (generator hosea-tools/build_corr.py) (97 units), corrections, closing prayer note, final report.
+All steps complete. Nothing remains for this run.

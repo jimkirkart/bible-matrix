@@ -198,3 +198,7 @@ Later Scripture that takes up Hosea (held at the later end): Matt 2.15 (11.1); M
 - Yhwh speaks most of the book in the first person; the prophet speaks in 3.1-3 (report), 9.14, 9.17 (אֱלֹהַי), 12.3-7 (Yhwh in the third person), 14.2-4 (call to return), 14.10 (epilogue). The people's words are quoted: 2.7, 9, 14 (the woman); 6.1-3; 8.2; 10.3, 8; 12.9; 13.2, 10; 14.3-4 (given words).
 - The hearers' failure is named as not knowing: 2.10 she did not know that I gave; 5.4 they do not know Yhwh; 7.9 he does not know (twice); 11.3 they did not know that I healed them. Their claim to know (8.2) is answered by 8.3. Their words of return (6.1-3) are answered by 6.4. Their reading of the prophet (9.7 the prophet is a fool) shows they took him as mad.
 - The author's purpose, stated at the end (14.10), is that the wise understand that Yhwh's ways are right.
+
+## Prayer at the close
+
+At the close of the work I prayed, giving thanks for the book and its witness to God's love that will not let his people go, asking that what I have recorded be true to the text and that every error in it be found and corrected by those who review it, and asking that the words of Hosea be understood by those who read the matrix, as its last verse calls the wise to understand.
