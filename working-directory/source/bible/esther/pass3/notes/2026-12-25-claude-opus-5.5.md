@@ -216,3 +216,6 @@ Esther (473 BC to an open end) overlaps Psalms, Judges, 1-2 Samuel, Ruth, Prover
 - **Proverbs**: Prov 26 earlier: Prov 25.1 places chs. 25-29 as copied by the men of Hezekiah.
 - **Malachi**: not decided (see running-log entry 14).
 - **Chronicles, Nehemiah, Ezra**: no link is made from Esther to them. Expressions they share (1 Chr 12.33; Neh 2.5; Neh 8.10, 12) are named in the expression records only.
+
+## Step 3 note (2026-12-25)
+Structure, expressions, concepts and subjects recorded. Checks made by script for location only: the verb נשׂא with חֵן or חֶסֶד as object stands only in Esther (2.9, 2.15, 2.17, 5.2); the construction כַּאֲשֶׁר + repeated first-person perfect stands only at Gen 43.14 and Esth 4.16; צוֹם, בְּכִי and מִסְפֵּד together stand only at Esth 4.3 and Joel 2.12; שַׂק וָאֵפֶר with יצע only at Esth 4.3 and Isa 58.5; the cry "גְּדֹלָה וּמָרָה" only at Gen 27.34 and Esth 4.1. These are locations; what they mean is argued in the records.
