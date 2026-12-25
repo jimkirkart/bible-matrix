@@ -17,4 +17,4 @@ Analyst: Claude (Opus 5.5), session_01HfwHj4BumnbFN7CxF5Buta. Branch: pass3-hebr
 
 ## Where I am
 
-Steps 1-2 finished. Next: step 3 (open matrix.md; record structure, expressions, concepts, subjects).
+Steps 1-2 finished. Matrix read. Step 4 evaluation of all 214 outgoing links done and saved in notes (section 'Step 4 working record'). Tools (location/wording checks only): /tmp/hebtools/lxx.py (Rahlfs LXX verse printer from the library copy), /tmp/hebtools/pid.py (verse -> passage id), /tmp/heb/heb.json (Hebrews full records from origin/pass3:data/nt.js). If /tmp is lost, recreate them from the notes. Next: write structure/expressions/concepts/subjects, links.jsonl (from the evaluation + new links), word-senses, synopses, corrections.
