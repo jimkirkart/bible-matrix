@@ -180,3 +180,7 @@ Order of writing used (reference of facts): Colossians AD 57-62. Strictly earlie
 - **1 Chr 23.31; 2 Chr 2.3; 8.13; 31.3; Neh 10.34.** The same three in the order sabbaths, new moons, appointed feasts.
 - **Deut 10.9; 12.12; 14.27, 29; 18.1; Num 18.20.** Levi has no חֵלֶק וְנַחֲלָה (Greek μερὶς καὶ κλῆρος / μερὶς οὐδὲ κλῆρος); the LORD is his inheritance. The pair names the allotted holding; every one of these places speaks of Levi's lack of it. Colossians uses the pair positively of the saints. I do not link: the far ends are about Levi's having no portion, and Colossians shows no reference to that.
 - **Ps 68.17 (LXX 67.17); Ps 89.27-28; Prov 2.3-6; Prov 8.22-23; Isa 45.3; Dan 2.8, 2.22, 2.28; Exod 6.6-8.** Read for the observations listed in step 1; each is recorded as an observation in links.jsonl with its basis.
+
+## Prayer at the close of the book
+
+At the close of the work on Colossians I prayed in thanks for the letter and the time to read it whole; I asked that where these records have made the text say more or less than it says, the error be seen and corrected by those who come after; that the questions left open stay open until they can be answered from evidence and not from guesswork; and that the work serve those who read it to hear the letter as it was written.
