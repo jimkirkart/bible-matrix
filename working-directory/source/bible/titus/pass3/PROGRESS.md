@@ -7,7 +7,7 @@ Branch: pass3-titus. Notes: notes/2026-12-25-claude.md.
 - [x] Step 2: earlier notes read; running log appended
 - [x] Step 3: structure (14), expressions (36), concepts (21), subjects (26)
 - [x] Step 4: links (24 hold, 5 removed, 30 added incl. 10 observations-with-status, 10 recorded observations, 1 inbound evaluation)
-- [ ] Step 5: word senses
+- [x] Step 5: word senses (32)
 - [ ] Step 6: synopses
 - [ ] Step 7: corrections
 - [ ] Prayer at close; final report
