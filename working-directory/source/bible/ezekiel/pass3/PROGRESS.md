@@ -11,8 +11,8 @@ Branch `pass3-ezekiel`. Clone `/home/user/analysts/ezekiel`. Tools/scratch (not 
 - [x] Step 4. links.jsonl (365 records + hold list: 247 completed, 58 corrected, 15 removed, 45 added).
 - [x] Step 5. word-senses.jsonl (47: 30 findings, 17 observations).
 - [x] Step 6. synopses.jsonl (369: 294 passages, 26 sections, 48 chapters, book), subjects.jsonl (294).
-- [ ] Step 7. corrections.jsonl.
-- [ ] Closing prayer; final report.
+- [x] Step 7. corrections.jsonl (6).
+- [x] Closing prayer (in notes); final report.
 
 ## Where I am
-Steps 1-6 done. Next: step 7 (corrections.jsonl).
+All steps done (1-7), closing prayer written. Book complete for Pass 3.
