@@ -4,7 +4,7 @@ Branch `pass3-judges`. Clone at `/home/user/analysts/judges`. Analyst: claude-op
 Helper copies (display only, outside the clone): `/home/user/analysts/judges-tools/heb.txt` (Hebrew lines of prep/text.md without the gloss lines).
 
 - [x] Set-up, prayer at start
-- [ ] Step 1: reading notes (whole book in Hebrew, before matrix)
+- [x] Step 1: reading notes (whole book in Hebrew, before matrix)
 - [ ] Step 2: earlier notes read; running log
 - [ ] Step 3: structure, expressions, concepts, subjects
 - [ ] Step 4: links.jsonl
