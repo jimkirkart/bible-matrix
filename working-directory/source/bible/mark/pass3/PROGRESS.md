@@ -6,7 +6,7 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md
 ## Method steps
 - [x] Set-up: clone, branch pass3-mark, brief and instructions read (brief, pass-3-instructions, specification of meaning, order of writing).
 - [x] Prayer at start (recorded in notes).
-- [ ] Step 1: read whole book in Greek, notes written. Progress: (chapter reached recorded below)
+- [x] Step 1: read whole book in Greek, notes written (2026-12-25).
 - [ ] Step 2: earlier notes read; running-log entries appended.
 - [ ] Step 3: structure, expressions, concepts, subjects records.
 - [ ] Step 4: links evaluated and added.
@@ -16,4 +16,4 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md
 - [ ] Prayer at close.
 
 ## Current position
-Step 1: chapters 1-9 read and noted; next 10.1 (line 448 of Greek-only file made by: grep -v "^   = " prep/text.md | grep -v "^$").
+Step 1 complete (whole book read, notes and synthesis written). Next: step 2, read pass2 notes and append running log.
