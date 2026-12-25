@@ -181,3 +181,34 @@ I found these by reading, and I check each in the far book before I make a link.
 - **Ezra** (7.27-9.15) speaks to God and to the priests. He speaks for the people, in the first person plural and including himself, though the text never says he married foreign women.
 - **Shecaniah** (10.2-4) confesses for the people and proposes the remedy. **The assembly** (10.12-14) consents.
 - **The first hearers** are the community of the return. They knew the prophets and the law. The book records for them that God kept His word through the kings, that the house and its worship were restored according to Moses and David, and that their own guilt threatened the remnant as the fathers' guilt had brought the exile.
+
+## Steps 3-7. Working notes (appended after the records were written)
+
+- **A correction to my own note in 1.7.** I wrote there that the narrator "sets their decrees under 'the decree of the God of Israel' (6.14)". That goes beyond the verse. 6.14 joins the two decrees with "and" and states no rank between them (running log entry 4). The relation is stated in 7.23, where the king orders that whatever is from the decree of the God of heaven be done. Structure Ezra.P3.structure.12, concept Ezra.P3.concept.03 and the synopses are written on that basis. The earlier note stands as written and is corrected here.
+- **Links.** I read every far end in its own context (the far verses are listed in the step-4 records, with their passages). Many Pass 2 links named the first verse of the far passage rather than the verse that holds the words. Each of these is completed with the verse that holds them. Pass 2 types that are not in use ('callback', 'structural', 'back_reference') are retyped. Every place where Ezra says "as it is written", "according to the law" or "which you commanded by your servants the prophets" is now an explicit citation linked to the words it fits (3.2-4; 6.18; 9.11-12; 10.3). Where the passage cited is not identified, the link is an observation.
+- **Direction.** Daniel, Isaiah, Jeremiah, Ezekiel, Haggai, Zechariah, the Law, Joshua and Kings are earlier than Ezra in the reference of facts. Nehemiah is judged later (running log entry 2). For Chronicles, the undated psalms and Proverbs, I follow running log entries 3 and 13. Psalms headed לְדָוִד and the Solomonic collection of Proverbs are judged earlier on their headings.
+- **Counts checked from the edition.** In 1.9-10 the items sum to 2,499, against the total of 5,400 in 1.11. In 2.3-60 the numbers sum to 29,818, against 42,360 in 2.64. I record the differences as the text's own and give no explanation (corrections Ezra.P3.correction.10-11).
+
+### Questions not settled (each recorded as open, with the source that would settle it)
+
+1. 10.3 בַּעֲצַת אֲדֹנָי: the Lord, or Ezra. Citation needed: a Masoretic note or critical apparatus (BHQ Ezra).
+2. 10.15 עָמְדוּ עַל־זֹאת: opposed, or set over. The Greek witnesses (2 Esd 10:15; 1 Esd 9:14) read the men as supporters, and the Hebrew is not settled.
+3. 10.44 וַיָּשִׂימוּ בָּנִים: sense and text. Citation needed: BHQ Ezra.
+4. 10.8 יָחֳרַם: devoted to the sanctuary, or forfeited.
+5. 1.9-11 and 2.64: the totals do not match the listed numbers. Citation needed: a study comparing Ezra 2, Neh 7 and 1 Esd 5.
+6. Sheshbazzar and Zerubbabel, and the founding (3.10; 5.16; Hag 2:18). Citation needed: a historical study of the Persian province of Judah.
+7. 6.14 Artaxerxes among the kings who decreed the completion of the house in Darius' sixth year. The text does not comment.
+8. 6.18 "as written in the book of Moses", for divisions that the books of Moses do not prescribe (compare 1 Chr 23-24). This is open.
+9. 9.11 "by your servants the prophets", for words drawn from the Law (Deut 7; 23; Lev 18) and one phrase found in Isa 1:19. Which writings Ezra means by "the prophets" is open.
+10. 6.22 "king of Assyria" for the Persian king. Citation needed: a study of Persian royal titulary.
+11. 4.14 the salt of the palace. Citation needed: a study of Persian-period Aramaic usage.
+12. 2.63 תִּרְשָׁתָא. Citation needed: a lexicon of Old Persian loanwords (for example HALOT).
+13. Jehiel: the father of Shecaniah (10.2) and a Jehiel of the house of Elam among the guilty (10.26). Whether they are the same man the text does not say.
+14. 5.4 אֲמַרְנָא ("we said"): the subject is unclear.
+15. 4.7 בִּשְׁלָם: a name, or "in peace".
+16. 8.5 and 8.10: family names absent in the Hebrew and present in the Greek. Citation needed: BHQ Ezra.
+17. The direction of every link between Ezra and Chronicles, apart from 3.10.
+
+## Prayer at the close
+
+At the close of the work I prayed to the Lord in the name of Jesus with thanksgiving for His word and for the work given. I asked forgiveness for any error I have made in it. I asked that what is true in it serve the understanding of His word and that what is false be found and corrected. I asked that His will be done in it and in all who use it.
