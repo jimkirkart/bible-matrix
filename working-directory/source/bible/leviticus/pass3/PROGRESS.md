@@ -9,13 +9,13 @@ Leviticus is also a "Carried over from Pass 2" book: Pass 2 read it in about 16 
 - [x] Opening prayer (recorded in notes).
 - [x] 1. Read the whole book first (own notes), chapter by chapter
 - [x] 2. Read the earlier notes; append to running-log.md
-- [ ] 3. Record structure, expressions, concepts, subjects
-- [ ] 4. Evaluate and make the links
+- [x] 3. Record structure (32), expressions (33), concepts (18), subjects (244: 217 passages, 25 sections, book, book in the whole)
+- [x] 4. Evaluate and make the links (links.jsonl)
 - [ ] 5. Word senses
-- [ ] 6. Synopses
+- [x] 6. Synopses (244, each with its Pass 2 version kept as previous_version; chapter synopses not rewritten, the brief asks for passage, section and book)
 - [ ] 7. Corrections
 - [ ] Closing prayer; final commit and push
 
 ## Where I am
 
-Steps 1-2 done. Step 3-4: reading matrix.md (structures, then passages in order) and testing each field.
+Steps 1-4 and 6 done. Next: step 5 (word senses), step 7 (corrections), one added link (Lev 6.11/6.20 to Exod 29.37/30.29), closing prayer.
