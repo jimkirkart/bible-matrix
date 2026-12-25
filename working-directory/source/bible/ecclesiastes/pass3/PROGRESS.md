@@ -6,7 +6,7 @@ Branch `pass3-ecclesiastes`. Clone `/home/user/analysts/ecclesiastes`. Helper sc
 ## Method steps
 - [x] Opening prayer (stated in notes).
 - [x] Step 1. Whole book read in Hebrew; own notes written.
-- [ ] Step 2. Earlier notes read; running-log.md.
+- [x] Step 2. Earlier notes read; running-log.md (17 items).
 - [ ] Step 3. structure, expressions, concepts (subjects with step 6).
 - [ ] Step 4. links.jsonl.
 - [ ] Step 5. word-senses.jsonl.
@@ -15,4 +15,4 @@ Branch `pass3-ecclesiastes`. Clone `/home/user/analysts/ecclesiastes`. Helper sc
 - [ ] Closing prayer; final report.
 
 ## Where I am
-Step 1 committed.
+Step 2 committed; next step 3.
