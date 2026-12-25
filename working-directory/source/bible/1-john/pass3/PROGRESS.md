@@ -7,7 +7,7 @@ Notes file: pass3/notes/2026-12-25-claude-opus-5.5.md
 - [x] Set-up (clone, branch)
 - [x] Prayer at the start (recorded in notes)
 - [x] Step 1: whole book read in Greek (prep/text.md, 1:1-5:21); reading notes written
-- [ ] Step 2: earlier notes read; running log appended
+- [x] Step 2: earlier notes read; running log appended
 - [ ] Step 3: structure, expressions, concepts, subjects
 - [ ] Step 4: links evaluated and added
 - [ ] Step 5: word senses
@@ -16,4 +16,4 @@ Notes file: pass3/notes/2026-12-25-claude-opus-5.5.md
 - [ ] Prayer at the close; final commit and push
 
 ## Where I am
-Step 1 complete; next: step 2.
+Steps 1-2 complete; next: step 3 (records). Matrix full records extracted read-only to /tmp/1john-data/1john.json (from origin/pass3:data/nt.js). Helpers: /tmp/1john-tools/v.py (verse lookup), lxx.py (CCAT LXX lookup). Recreate if lost.
