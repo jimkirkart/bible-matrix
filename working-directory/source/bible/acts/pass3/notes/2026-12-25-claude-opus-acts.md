@@ -555,4 +555,6 @@ Ch18 expressions: 'τὸ αἷμα ὑμῶν ἐπὶ τὴν κεφαλὴν �
 
 Ch19 expressions: 'βάπτισμα μετανοίας' (13.24; 19.4; Luke 3.3); laying on of hands and the Spirit (8.17; 19.6); 'ὁ λόγος ηὔξανεν' (6.7; 12.24; 19.20); 'δεῖ με καὶ Ῥώμην ἰδεῖν' (19.21; cf. 23.11; 27.24); 'οὐκ εἰσὶν θεοί' (19.26; Jer 16.20); 'εἰς οὐθὲν λογισθῆναι' (19.27; Isa 40.17); ἐργασία (16.16, 19; 19.24-25); 'Μεγάλη ἡ Ἄρτεμις'. Concepts: the four outpourings (2; 8; 10; 19); magic confronted (8; 13; 19); the name of Jesus not a formula (19.13-16); the resolve for Jerusalem (19.21; Luke 9.51); civic officials clearing the messengers (19.37).
 
-Chapters 1-19 done in the loop (records written).
+Ch20 expressions: 'τῇ μιᾷ τῶν σαββάτων' (20.7; Luke 24.1); 'κλάσαι ἄρτον' (2.42, 46; 20.7, 11; 27.35); 'τελειῶσαι τὸν δρόμον' (13.25; 20.24); 'καθαρός ... ἀπὸ τοῦ αἵματος' (18.6; 20.26; Ezek 33); 'ἣν περιεποιήσατο' (Isa 43.21); 'ἐπιπεσόντες ἐπὶ τὸν τράχηλον ... κατεφίλουν' (Gen 33.4; 45.14; 46.29; Luke 15.20); 'θεὶς τὰ γόνατα' (7.60; 9.40; 20.36; 21.5; Luke 22.41); 'ἐν τοῖς ἡγιασμένοις' (20.32; 26.18). Concepts: the farewell speech (1 Sam 12; Luke 22); the dead raised in an upper room (1 Kgs 17; 9.36-41; 20.9-12); the watchman (Ezek 33); shepherds and wolves (Ezek 34); Paul's journey to Jerusalem paralleling Jesus' (Luke 9.51; 18.31-33).
+
+Chapters 1-20 done in the loop (records written).

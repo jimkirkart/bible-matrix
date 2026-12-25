@@ -121,3 +121,15 @@ Read: `pass2/work/notes.md` in full (lines 1-148: prayer, chapter reading notes 
     - 1 Cor 16.9 becomes an observation.
     - Rom.15.25a>L2 is removed.
     - Undecided: 19.2 (whether the Spirit "is" or "has been given"); ἐν τῷ πνεύματι in 19.21; who Sceva was (citation needed).
+
+39. **Chapter 20.**
+    - LXX 1 Kgs 17.19-23 checked. The LXX of 17.21 reads "ἐνεφύσησεν"; Acts' "ἐπέπεσεν" stands nearer the MT and 2 Kgs 4.34.
+    - 1 Sam 12.3-5: the structural link holds.
+    - Isa 43.21 is the only LXX verse where God acquires his people with περιποιέω, so it is upgraded to link (expression).
+    - Ezek 33.8-9 is a link of concept, as in chapter 18. Num 16.15 is an observation.
+    - "Falling on the neck" is recorded as a formula: Gen 33.4; 45.14-15; 46.29.
+    - Removed: Sir.4.29 and 2Cor.2.12a>L0 (replaced by Acts.20.1a>P3.obs1).
+    - Corrected: 2 Tim 4.20 (not 4.19) and 2 Tim 4.7 references. Colossians, 2 Timothy and 1 Peter links become no direction.
+    - The 20.35 saying has no Gospel wording: a blank result.
+    - Undecided: "τοῦ ἰδίου" 20.28; κλάσαι ἄρτον; δεδεμένος τῷ πνεύματι.
+    - Fixed: the passage id in Acts.19.5a>P3.obs1 (now Acts.2.1a).
