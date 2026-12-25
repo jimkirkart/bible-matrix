@@ -1,0 +1,15 @@
+# Jude, Pass 3 progress
+
+Branch `pass3-jude`. Clone at `/home/user/analysts/jude`. Analyst: claude-opus-5.5. Notes: `notes/2026-12-25-claude-opus-5.5.md`.
+Helper (display only, outside the clone): `/home/user/analysts/jude-tools/lxx.py PATTERN ch:v ...` prints Rahlfs verses from the CCAT files.
+Sources added to the library: Charles 1912 (1 Enoch) and Charles 1897 (Assumption of Moses), both indexed.
+
+- [x] Set-up, prayer at start
+- [x] Step 1: reading notes
+- [ ] Step 2: earlier notes read; running log
+- [ ] Step 3: structure, expressions, concepts, subjects
+- [ ] Step 4: links (existing evaluated; missing added; 2 Timothy note taken up; Pseudepigrapha kept apart)
+- [ ] Step 5: word senses
+- [ ] Step 6: synopses
+- [ ] Step 7: corrections
+- [ ] Prayer at close; final report
