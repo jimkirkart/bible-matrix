@@ -152,3 +152,11 @@ Order of writing (facts table): Joel 697-642 BC (tradition). Earlier and not ove
 - 2.17 לִמְשָׁל־בָּם גּוֹיִם: "that nations rule over them" or "make a byword of them".
 - 4.21 וְנִקֵּיתִי דָּמָם לֹא־נִקֵּיתִי: "I will hold their blood innocent which I had not held innocent", or "shall I leave their blood unavenged? I will not", or "I will avenge their blood"; ketiv-qere and Greek to be checked.
 - 1.8 the addressee of the feminine imperative.
+
+## Step 2. Earlier notes read
+
+Read pass2/work/notes.md (whole), outbound-notes.jsonl, rejected.jsonl, the Pass 2 structures in units.json, and every Pass 3 link of other books that names Joel (Acts, Romans, Revelation, Matthew, Titus, 1 and 2 Corinthians, 2 Timothy, 2 Peter, 2 Thessalonians, Jude, James, Esther, Nehemiah, 1-2 Kings, 1 Chronicles, Psalms). The running log has 17 entries. Chief distinction: the reference of facts makes Obadiah, Jonah, Amos and Nahum earlier than Joel, and the many shared clauses with them are taken as Joel's use of them; Pass 2 had left them without direction. New relation found in this pass: Amos 4.6-11 (the refrain "yet you did not return to me" with the locust גָּזָם) behind Joel 2.12; Amos 7.1-6 (locust, fire, intercession, Yhwh relents) and Jonah 3.5-10 (fast, sackcloth, beasts, "who knows", relenting) as shared structures; Deut 4.29-31 and 30.2 (return to Yhwh with all the heart, for he is compassionate).
+
+## Step 3. The new layer
+
+structure.jsonl (19 structures and one holds record), expressions.jsonl (62: expressions, titles, images; every span checked against the compact edition text by script), concepts.jsonl (15), subjects.jsonl (38: book, 14 sections, 23 passages). No Pass 2 passage or section boundary was found wrong.
