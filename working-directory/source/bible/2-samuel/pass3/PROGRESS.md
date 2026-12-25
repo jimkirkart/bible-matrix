@@ -8,8 +8,8 @@ This book is one of the four named under "Carried over from Pass 2": its Pass 2 
 ## Method steps
 - [x] Set-up: clone, branch pass3-2-samuel, brief, Pass 3 instructions ("Carried over from Pass 2" read), specification of meaning read.
 - [x] Prayer at start (recorded in notes).
-- [ ] Step 1: read whole book in Hebrew, notes written.
-- [ ] Step 2: earlier notes read; running-log entries appended.
+- [x] Step 1: read whole book in Hebrew (pointed text), notes written (2026-12-25).
+- [x] Step 2: Pass 2 notes read; NT analysts' links into 2 Samuel read; 27 running-log entries appended.
 - [ ] Step 3: structure, expressions, concepts, subjects.
 - [ ] Step 4: links evaluated, corrected, added.
 - [ ] Step 5: word senses.
@@ -18,4 +18,4 @@ This book is one of the four named under "Carried over from Pass 2": its Pass 2 
 - [ ] Prayer at close.
 
 ## Current position
-Step 1, reading from 2Sam 1.1.
+Step 3: reading the matrix (prep/matrix.md) and writing structure, expressions, concepts, subjects.
