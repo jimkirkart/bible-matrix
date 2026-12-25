@@ -144,3 +144,7 @@ The speakers are the prophet (1.2-4, 12-17; 2.1; 3.2-19), Yhwh (1.5-11; 2.2-20, 
 - 3.13 the anointed.
 - 3.14 פְּרָזָו.
 - 3.16 the day of distress: of the invader's attack on Judah, or of its own coming up to punishment.
+
+## Prayer at the close
+
+At the close of the work I prayed, giving thanks to God for His word in Habakkuk, and asking that where I have misjudged what the prophet meant or how his first hearers understood him, the error may be found and corrected by those who come after, and that what is right in this work may serve those who read the Scriptures to know Him who is in His holy temple, and to live by steadfast faithfulness.
