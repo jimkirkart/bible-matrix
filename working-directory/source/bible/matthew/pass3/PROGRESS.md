@@ -7,7 +7,7 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md
 ## Method steps
 - [x] Prayer at start (recorded in notes)
 - [x] 1. Read the whole book in Greek, notes written 1.1-28.20 with whole-book summary (complete)
-- [ ] 2. Read earlier notes (pass2/work/notes.md), append running log
+- [x] 2. Read earlier notes (pass2/work/notes.md), append running log
 - [ ] 3. structure / expressions / concepts / subjects
 - [ ] 4. links (evaluate existing, add missing)
 - [ ] 5. word-senses
