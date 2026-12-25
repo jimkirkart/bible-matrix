@@ -8,7 +8,7 @@ Analyst: Claude (Opus 5.5), session_01HfwHj4BumnbFN7CxF5Buta. Branch: pass3-1-sa
 - [x] Opening prayer (recorded in notes).
 - [x] 1. Read the whole book first (own notes)
 - [x] 2. Read the earlier notes; append to running-log.md
-- [ ] 3. Record structure, expressions, concepts, subjects
+- [x] 3. Record structure, expressions, concepts, subjects
 - [ ] 4. Evaluate and make the links
 - [ ] 5. Word senses
 - [ ] 6. Synopses
@@ -17,4 +17,4 @@ Analyst: Claude (Opus 5.5), session_01HfwHj4BumnbFN7CxF5Buta. Branch: pass3-1-sa
 
 ## Where I am
 
-Steps 1-2 finished. running-log.md entries 1-14 appended. Next: step 3 (open matrix.md; record structure, expressions, concepts, subjects).
+Steps 1-3 finished. Records: structure.jsonl 23, expressions.jsonl 82, concepts.jsonl 28, subjects.jsonl 276 (252 passages + 24 sections). Every span checked against pass2/prep/edition/1Sam.tsv (script /tmp/tools/check.py, wording check only). Next: step 4 (links): 319 existing outbound links on 1 Samuel passages to evaluate (extracted list of ids from prep/matrix.md), then added links, NT links into 1 Samuel read and logged.
