@@ -5,7 +5,7 @@ Analyst: claude-opus-5.5. Branch: pass3-2-john. Clone: /home/user/analysts/2-joh
 - [x] Set-up (clone, branch)
 - [x] Prayer at start (recorded in notes)
 - [x] Step 1: own reading, notes written (notes/2026-12-25-claude-opus-5.5.md)
-- [ ] Step 2: earlier notes read; running-log entries
+- [x] Step 2: earlier notes read; running-log entries (16 items)
 - [ ] Step 3: structure, expressions, concepts, subjects
 - [ ] Step 4: links evaluated and added
 - [ ] Step 5: word senses
