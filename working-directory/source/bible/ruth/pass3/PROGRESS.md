@@ -8,7 +8,7 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md
 ## Method steps
 - [x] Prayer at start (recorded in notes)
 - [x] 1. Read the whole book in Hebrew, notes written 1.1-4.22 with whole-book notes
-- [ ] 2. Read earlier notes (pass2/work/notes.md), append running log
+- [x] 2. Read earlier notes (pass2/work/notes.md), running log appended (14 entries)
 - [ ] 3. structure, expressions, concepts, subjects
 - [ ] 4. links
 - [ ] 5. word-senses
