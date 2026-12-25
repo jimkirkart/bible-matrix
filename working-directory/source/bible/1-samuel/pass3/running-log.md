@@ -75,3 +75,11 @@ Records: `pass3/word-senses.jsonl` (22 records; 16 judged, 6 open). Every span w
 25. **A further textual point read in the Rahlfs copy (not decided).** At 15.29 the Greek has no divine title; where the MT has וְגַם נֵצַח יִשְׂרָאֵל it reads καὶ διαιρεθήσεται Ισραηλ εἰς δύο ("and Israel will be divided in two"). At 25.22 the Greek reads τῷ Δαυιδ where the MT has "to the enemies of David". At 28.16 the Greek reads μετὰ τοῦ πλησίον σου where the MT has עָרֶךָ. At 1.28 the Greek has κιχρῶ ("I lend"); I do not adopt "lend", because the Hebrew says the gift lasts all his days (1.11, 22, 28).
 
 26. **Two senses that differ within the book (distinction).** לֹא יָדַע אֶת־יְהוָה is said of Eli's sons (2.12) and of Samuel (3.7). The text marks two senses: contempt in the first (2.17), and in the second only that no revelation had yet come (3.7b). The forms of כבד in 2-6 have different senses in each place (honour, heavy, glory, hard), and I make no claim of wordplay between them.
+
+## 2026-12-25, Pass 3, Claude (Opus 5.5): step 6, synopses
+
+Records: `pass3/synopses.jsonl` (278 records: 252 passages, 24 sections, the book, and the book in the whole of Scripture). Each is a new version, "Pass 3 (2026-12-25)", appended after the Pass 2 version; no earlier version is changed. Each is written in my own words from the WLC.
+
+27. **What the synopses leave open (as the records do).** The synopses make no claim where the records leave a point open: the numbers of 13.1; the sense of נֵצַח יִשְׂרָאֵל (15.29) and of הָבָה תָמִים (14.41); the Greek readings at 14.18 and 17.4, noted as undecided; the relation of 17.55-58 to 16.18-23; and the sense of the place name Sela-hammahlekoth (23.28), which my subject record SU for 23.27a renders "the Rock of Divisions" (a correction to that record is in step 7). The synopsis of 22.16a says the sentence on Eli's house falls at Nob, and it also says the text gives no formula of fulfilment (entry 10).
+
+28. **Comparisons within the book stated in the synopses.** Each rests on shared wording recorded in the step 3 or step 4 records: 22.19 and 15.3 (the same list of the devoted); 22.7 and 8.14 (fields and vineyards given to servants); 12.3 and 8.11-17 (taking); 29.1 and 4.1 (Aphek, ST01); 31.11-13 and 11.1-11 (Jabesh, ST11); 19.24 and 10.12 (the proverb).
