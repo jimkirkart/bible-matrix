@@ -142,3 +142,22 @@ Later texts that take up Obadiah (held at their ends; noted here for how Scriptu
 ### 1.8 The occasion of vv.11-14 (an open question)
 
 The text does not name the event. The reference of facts dates the book by tradition to 796-767 BC (Seder Olam: under Amaziah). On that date the day of Jerusalem in vv.11-14 is an attack on Jerusalem before the early eighth century. Later texts tell of such attacks: in Jehoram's reign, Edom revolted (2 Kgs 8.20-22), and Philistines and Arabs carried off the wealth of the king's house (2 Chr 21.16-17). Amos 1.6, 9 tells of exiles handed over to Edom. The other reading, commonly held, is the fall of Jerusalem in 586 BC (Ps 137.7; Lam 4.21-22; Ezek 35.5, 10-15). It would conflict with the reference's date. I do not decide it. The synopses state what the text says (a day when strangers took Jerusalem's wealth and cast lots on it) and name no event. The project's date governs the direction of links, and I follow it. Citation needed for the history of the date: a critical commentary on Obadiah (for example Raabe, Anchor Bible 24D, or Niehaus in McComiskey, The Minor Prophets); none held in the library.
+
+## Steps 2-7 (after reading the matrix and the earlier notes)
+
+- Step 2: the disagreements and distinctions from Pass 2 are in `running-log.md` (17 entries).
+- Step 3: `structure.jsonl` has 14 records. Five Pass 2 structures are confirmed or completed, including the השׁיא observation, raised to a finding as second analyst. Eight are added, and one structural comparison with Exod 15 is held as an observation. The Pass 2 boundaries are confirmed. `expressions.jsonl` has 37 records: 29 expressions, 3 images and 2 titles, plus 3 of the first group recorded as fixed designations. Every span was checked against the edition by script. `concepts.jsonl` has 12 and `subjects.jsonl` 14 (book, chapter, 5 sections, 7 passages).
+- Step 4: `links.jsonl` has 47 records. All 25 Pass 2 links of the book were accounted for. 18 have Obadiah as the earlier text and are listed in one note record as held at the later end. Of the 7 evaluated here, 1 holds (Amos 9.2), 3 are completed (Gen 25.26; Num 20.14; Amos 1.11) and 3 are corrected (Ps 41.6 to 41.10; Amos 9.11 to 9.12; Deut 2.4 to 2.5, held as an observation). 38 are added: 24 findings and 14 observations. There are 2 note records (later-end links; direction between overlapping books).
+- Step 5: `word-senses.jsonl` has 40 records, 10 of them undecided, each with its options and, where a source would settle it, "citation needed".
+- Step 6: `synopses.jsonl` has 14 records (version pass3.1). The synopses leave the open readings open: the drinkers of 1.16 (written "you"), the syntax of 1.20, and the occasion of 1.11.
+- Step 7: `corrections.jsonl` has 11 records: the Greek divergences checked against Rahlfs, the 586 meta link, the wording "fell", Ps 22's position, and three subject fields.
+
+### Things noticed in the later reading, kept as notes only
+
+- אֵיד three times in 1.13 sounds like אֱדוֹם. The text does not mark a play on the name, and I record it as a possibility only.
+- סֶלַע (1.3) may play on Sela, an Edomite place that Amaziah took (2 Kgs 14.7, a later text). That would fit the tradition's date under Amaziah. The text does not mark it, so it is not recorded as a finding.
+- The book's last word is הַמְּלוּכָה. Its first divine name is אֲדֹנָי יְהוִה, "the Lord Yhwh", a title of mastery. The frame is Yhwh's rule from first to last (structure Obad.S3.8).
+
+## Prayer at the close
+
+At the close of the book I prayed to the Lord in secret, in the name of Jesus. I gave thanks for His word and for His help through the reading of Obadiah. I asked forgiveness for any error I have made in it, and asked that nothing I recorded add to His word, alter it or obscure it. I asked that the work serve the hallowing of His name and the coming of His kingdom.
