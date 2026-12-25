@@ -529,4 +529,6 @@ Chapter 5. Expressions: 'φόβος μέγας' (5.5, 11; compare 19.17); 'πε�
 
 Chapter 6. Expressions: 'ὁ λόγος τοῦ θεοῦ ηὔξανεν' (6.7; 12.24; 19.20); 'αὐξάνω + πληθύνω' (6.7; 7.17; 12.24; Exod 1:7 LXX; Gen 1:28 LXX); 'πλήρης πνεύματος (καὶ σοφίας / πίστεως / χάριτος)' (6.3, 5, 8; 7.55; 11.24); 'ἐπιτίθημι τὰς χεῖρας' (6.6; 8.17; 13.3; 19.6; 28.8); 'τὰ ἔθη (Μωϋσέως)' (6.14; 15.1; 21.21; 26.3; 28.17); 'ὑπακούω τῇ πίστει' (6.7). Concepts: two services (the tables and the word); the charge against the place and the law, answered in ch. 7. Pass 2 boundary 6.11-7.1 kept: 7.1 is the question that the charge leads to, and the speech begins at 7.2.
 
-Chapters 1-6 done in the loop (records written).
+Chapter 7. Expressions: 'ὁ θεὸς τῆς δόξης' (7.2) with 'δόξαν θεοῦ' (7.55), the speech's frame; 'οὐδὲ βῆμα ποδός' (7.5; Deut 2:5 LXX only); 'ὁ θεὸς ἦν μετ’ αὐτοῦ' (7.9; 10.38); 'σημεῖα καὶ τέρατα' (2.19, 22, 43; 4.30; 5.12; 6.8; 7.36; 14.3; 15.12; Deut 34:11 LXX); 'τὰ ἔργα τῶν χειρῶν' / 'χειροποίητος' (7.41, 48, 50; 17.24-25); 'ἐκ δεξιῶν τοῦ θεοῦ' (2.33-34; 5.31; 7.55-56); 'βρύχω τοὺς ὀδόντας' (7.54; Ps 37:12 LXX); 'φωνῇ μεγάλῃ' (7.57, 60). Concepts: God present outside the land and temple (7.2, 9, 30-34, 48-50); the deliverer rejected by his own (Joseph, Moses, the prophets, the Righteous One); the law honoured as living oracles and not kept by its hearers; idolatry as the worship of what men's hands made; the speech structured to answer the two charges (structure record 9).
+
+Chapters 1-7 done in the loop (records written).
