@@ -533,4 +533,6 @@ Chapter 7. Expressions: 'ὁ θεὸς τῆς δόξης' (7.2) with 'δόξα�
 
 Chapter 8. Expressions: 'Οἱ μὲν οὖν διασπαρέντες' (8.4; 11.19; structure record 8); 'δέχομαι τὸν λόγον τοῦ θεοῦ' (8.14; 11.1; 17.11); 'λέγων εἶναί τινα ἑαυτόν' (5.36; 8.9); 'μερὶς οὐδὲ κλῆρος' (8.21; Deut 12:12; 14:27 LXX); 'ἀρξάμενος ἀπό' with Scripture (8.35; Luke 24:27); 'τί κωλύει' / 'κωλῦσαι' / 'ἀκωλύτως' (8.36; 10.47; 11.17; 28.31); 'πνεῦμα κυρίου' carrying away (8.39; 1 Kgs 18:12; 2 Kgs 2:16 LXX). Concepts: persecution spreading the word; the gift of God not for sale; money and the ministry (1.18; 5.1-11; 8.18-24); magic overcome by the word (8.9-24; 13.6-12; 19.13-20); the order of baptism and the Spirit varies and is stated as narrative, not rule.
 
-Chapters 1-8 done in the loop (records written).
+Chapter 9. Expressions: 'ἡ ὁδός' as a name (9.2; 19.9, 23; 22.4; 24.14, 22); 'οἱ ἐπικαλούμενοι τὸ ὄνομα' (2.21; 9.14, 21; 22.16); 'οἱ ἅγιοι' (9.13, 32, 41; 26.10); 'Ἰδοὺ ἐγώ, κύριε' (9.10; compare 'הִנֵּנִי' in Gen 22:1; 1 Sam 3:4; Isa 6:8); the doubled name in a divine call (9.4; 22.7; 26.14); 'ὑπὲρ τοῦ ὀνόματος ... παθεῖν' (5.41; 9.16; 21.13); 'εἰσπορευόμενος καὶ ἐκπορευόμενος' (1.21; 9.28). Concepts: the risen Lord identified with his persecuted people (9.4-5); Saul's call and programme (9.15; compare 1.8); the persecutor become the persecuted; Saul taking Stephen's place against the Hellenists (6.9; 9.29). Differences with Gal 1 and 2 Cor 11 recorded in the link records.
+
+Chapters 1-9 done in the loop (records written).
