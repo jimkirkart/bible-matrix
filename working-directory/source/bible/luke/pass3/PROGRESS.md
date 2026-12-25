@@ -17,7 +17,7 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md. Reading copy (Greek lines only,
 ## Current position
 Step 4 finished: links.jsonl has 169 records (135 corrected, 18 removed, 9 completed, 6 added, one holds record: 360 hold; 202 hold with direction undetermined).
 Step 5 finished: word-senses.jsonl has 54 records (WS.0001-0054), written from /home/user/analysts/luke-scratch/lk05.py (copy in work/).
-Next: step 6, synopses (synopses.jsonl), in chunks lk06a.py ... (passages in book order, then sections, chapters, book). Record fields: unit, level, range, version "Pass 3, version 1", appends_to {version: "pass2", synopsis}, synopsis, concepts, log.
+Step 6 in progress: 262 passage synopses written (lk06a-e.py). Next: sections (46), chapters (24), book, in lk06f.py.
 Chunk files must not use the names SYN, SENSES, CORR, STRUCT, EXPR, SUBJ, COCC for anything but records (writer reads them).
 
 ## Method of work (for resumption)
