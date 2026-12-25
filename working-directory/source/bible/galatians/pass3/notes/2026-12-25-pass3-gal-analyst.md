@@ -217,3 +217,38 @@ The gospel, one and from God; revelation as its source; justification by faith a
 ### Subjects (first list from reading)
 
 Paul's apostleship and its source; the Galatians' desertion; the troublers; Paul's former life in Judaism; his call and early movements; the Jerusalem visits; Titus; the false brothers; the agreement with James, Cephas and John; the poor; the incident at Antioch; Jews and Gentiles at table; justification; the Galatians' reception of the Spirit; Abraham's faith; the curse of the law; the purpose and time of the law; baptism into Christ; the heir and the guardians; the elements of the world; the Galatians' former idolatry and their calendar; Paul's illness and their welcome; Hagar and Sarah, Ishmael and Isaac; Sinai and Jerusalem; circumcision; love of neighbour; the works of the flesh and the fruit of the Spirit; restoring the fallen; support of teachers; doing good; Paul's autograph; boasting in the flesh and in the cross; the marks of Jesus.
+
+## Step 4: notes on the far ends
+
+How the far ends were read. For each Old Testament far end I read the verse range given below in the Hebrew compact text with its word glosses, and the linked verses (not always the whole range) in Swete's Greek; for Daniel also Theodotion. For the New Testament far ends I read the range in the SBLGNT compact text. The notes serve every link that reaches each passage.
+
+- Isa 49:1-6. The Servant called from the womb (Greek "ἐκ κοιλίας μητρός μου ἐκάλεσεν"; Hebrew מִבֶּטֶן קְרָאָנִי), made a light of the nations (49:6), lamenting labour in vain (49:4 "Κενῶς ἐκοπίασα"; לְרִיק יָגַעְתִּי) and leaving his cause with God.
+- Jer 1:4-10. Known before forming, set apart before birth (הִקְדַּשְׁתִּיךָ; Greek ἡγίακα), a prophet to the nations, the Lord's words put in his mouth. No shared wording with Gal 1:15 beyond womb and nations.
+- Deut 10:16-19; Job 34:16-20. God who does not lift the face (Hebrew), the God who loves the sojourner; God who does not lift the faces of princes, since all are the work of his hands. Their Greek does not use λαμβάνω. Swete Lev 19:15, Ps 81:2 (Hebrew 82:2), Mal 1:9 and 2:9, and Sir (Swete 35:16) were read at the verse only, for the Greek idiom.
+- Ps 143:1-2. Plea not to enter into judgement, since no living one is righteous before God.
+- Gen 11:29-30; 12:1-3; 13:14-17; 15:4-6; 16:1-4, 15; 17:6-8; 18:17-19; 21:1-12; 22:15-18; 24:6-7. Sarai barren; the call and blessing of the clans of the earth (Swete 12:3 simple verb); land to Abram and his seed (13:15, "καὶ τῷ σπέρματί σου" in both Greek and Hebrew); the heir from his own body and Abram's faith reckoned as righteousness; Sarai's plan through her slave Hagar, "perhaps I shall be built up from her" (16:2); the covenant to Abraham and his seed after him (17:7-8; Hebrew has the conjunction in 17:8, Swete does not); the nations blessed in Abraham, whom the Lord has known (18:18-19); Isaac born "as he had spoken" (21:1-2), Ishmael mocking (21:9), Sarah's word (21:10), God's confirmation and "in Isaac shall your seed be named" (21:12); the oath after the binding, the nations blessed in the seed (22:18; compound verb in Swete); "to your seed I will give this land" (24:7; Greek has καί, Hebrew not).
+- Deut 21:22-23; 27:15-26; 29:18-20; 30:9-10; 11:26-28; 30:15-20. The hanged man as a curse of God; the twelve curses with the people's amen, the last on whoever does not carry out the words of this law; every oath "written in this book" and the oaths of the covenant "written in the book of this law"; the same phrase of the commandments in 30:10; blessing and curse, life and death, set before Israel, with the choice of life "you and your seed".
+- Hab 2:2-4; Lev 18:1-5; Lev 19:17-18; Deut 6:4-5. The vision for the appointed time and the righteous one living by his faithfulness (Greek "ἐκ πίστεώς μου"); the man who does the statutes lives by them; love of neighbour; the Lord one.
+- Deut 33:2. The Lord from Sinai "from myriads of holiness" (Hebrew), with obscure words after; Swete has "σὺν μυριάσιν ... ἄγγελοι μετ’ αὐτοῦ". The existing argument said the Hebrew names no angels; this is corrected in LK for Gal.3.19a>L3.
+- Exod 12:40-41. Hebrew 430 years in Egypt; Swete's Greek 435 years in Egypt and Canaan; Brenton's Greek 430.
+- Lev 26:9-13, 46; Deut 5:1-5. God's dwelling among Israel, the yoke's bars broken; the statutes and laws the Lord gave between himself and Israel at Sinai by the hand of Moses; Moses standing between the Lord and the people at Horeb.
+- Deut 14:1-2; Exod 4:21-23. "Sons you are to the Lord your God", a holy people chosen from all peoples; Israel the Lord's firstborn son, to be let go to serve him.
+- Jer 10:22-25; Ps 79:6; Jer 2:9-13; 16:19-21. Wrath on the nations that do not know God; nations changing gods that are not gods; nations coming from the ends of the earth confessing their fathers' falsehood, and gods that are not gods.
+- Amos 3:1-2. "You only have I known of all the clans of the earth; therefore I will visit your iniquities".
+- Gen 1:14-19. Lights for signs, appointed times, days and years.
+- 1 Sam 29:9 (Hebrew; the Greek lacks the phrase); 2 Sam 14:17, 20 (Swete); 2 Sam 19:25-28. "As an angel of God", of David as king and judge.
+- Job 14:1-6; 15:14; 25:4. Born of woman: short of days, not pure, not righteous before God.
+- Ps 87:1-7 (Swete 86). Zion's foundation; peoples of the nations counted as born there; Swete "Μήτηρ Σιων".
+- Isa 51:1-3; 54:1-10; 66:7-9. Look to Abraham and to Sarah who bore you; the barren one's children, her Maker her husband, the covenant of peace and the steadfast love that will not depart; Zion in labour bearing her children.
+- Isa 44:1-5; 32:15-18; Ezek 36:24-28. The Spirit poured on the seed with blessing, and the offspring calling themselves the Lord's; the Spirit from on high, justice and righteousness dwelling, peace as the work of righteousness; a new heart and spirit, God's Spirit within so that the people walk in his statutes.
+- Deut 23:1-3. The one cut off (Greek ἀποκεκομμένος) excluded from the assembly of the Lord.
+- Prov 22:7-9; Job 4:7-9; Hos 10:11-13; Prov 1:24-31. Sowing injustice and reaping trouble; sowers of mischief reaping it; sow for righteousness, reap by steadfast love (Greek "fruit of life"); those who spurned Wisdom's reproof (Greek: sneered at it) eating the fruit of their way.
+- Dan 12:1-3. Many who sleep in the dust awake, some to eternal life, some to reproach.
+- Jer 9:22-25 (Swete 9:23-26). Boasting only in understanding and knowing the Lord who does steadfast love, justice and righteousness; the Lord will visit every circumcised man in his foreskin, the nations uncircumcised and Israel uncircumcised in heart.
+- Isa 53:4-12; Isa 65:17-25. The Servant bearing the sins of many, handed over in the Greek (παραδίδωμι); new heavens and new earth, Jerusalem a joy, no labour in vain.
+- Ps 125:1-5; Ps 128:1-6. Both close with "peace upon Israel".
+- Esth 8:15-17. Many of the peoples of the land became Jews (Greek: were circumcised and judaized) for fear of the Jews.
+- Deut 28:53-57. In the siege the eye of the tender man is evil against his brother, wife and children (Greek βασκανεῖ τῷ ὀφθαλμῷ).
+- New Testament: 2 Cor 1:1-2; 11:30-33; 1 Cor 12:12-13; Rom 15:25-27; Acts 3:24-26.
+
+The removals by direction rest only on the order of writing; their substance is not judged false, except Gal.3.6a>L5, where both texts take the compound verb from Genesis.
