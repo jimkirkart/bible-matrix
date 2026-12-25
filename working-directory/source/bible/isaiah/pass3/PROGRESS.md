@@ -13,8 +13,8 @@ Analyst: Claude Opus 5.5, session_01HfwHj4BumnbFN7CxF5Buta. Branch: pass3-isaiah
 - [x] 5. Word senses (word-senses.jsonl 25 records)
 - [x] 6. Synopses (synopses.jsonl 353 records: 309 passages, 43 sections, book)
 - [x] 7. Corrections (corrections.jsonl 90 records: claim 80, keyTerms 4, form 3, speaker 3)
-- [ ] Closing prayer; final commit and push
+- [x] Closing prayer (recorded in notes); final commit and push
 
 ## Where I am
 
-Step 7 complete. Next: closing prayer and final commit.
+All steps complete. The closing prayer is recorded in the notes. The book is finished.
