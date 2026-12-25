@@ -14,4 +14,6 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md
 - [x] 5. word-senses.jsonl (39 records; 6 left undecided or probable only: 3.5 נשׁך, 4.14 תִּתְגֹּדְדִי, 5.1 מוֹצָאֹתָיו, 5.2 יוֹלֵדָה, 5.4 זֶה, 6.8 הַצְנֵעַ; Greek readings checked in Rahlfs, CCAT lxxmorph)
 - [x] 6. synopses.jsonl (39: book, 11 sections, 27 passages; version pass3.1, log append, own words)
 - [x] 7. corrections.jsonl (17: speaker fields of 11 passages, ambiguity fields of 4 units, 1 section added, 1 link retyped)
-- [ ] Prayer at close; final report
+- [x] Prayer at close (recorded in notes); closing record in notes; running log 28 entries
+
+Status: complete. All 27 passages, 11 sections and the book have subjects and synopses; all Pass 2 links of Micah are accounted for (20 held, 20 completed or corrected, 3 removed).

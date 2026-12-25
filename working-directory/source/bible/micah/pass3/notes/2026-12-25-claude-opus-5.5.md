@@ -246,3 +246,11 @@ Yhwh speaks in the first person in 1.6-7; 2.3-5 (with the taunt quoted), 2.7b-10
 - 5.2 יוֹלֵדָה: Zion in travail (4.9-10) or the mother of the ruler.
 - 6.9b, 7.11b: text and sense uncertain.
 - 7.12: who comes (the scattered of Israel or the nations).
+
+## Close of Pass 3 (2026-12-25)
+
+Prayer at close. I gave thanks for the book of Micah and for the work. I asked that any error in these records be found and corrected by the analysts who follow, that nothing I have written be taken for more than the text shows, and that the work serve those who read Micah to know the God who forgives sin and asks for justice, kindness and humility.
+
+Records handed in: structure.jsonl 19; expressions.jsonl 85 (61 expressions, 12 titles, 12 images); concepts.jsonl 24; subjects.jsonl 39; links.jsonl 69 (1 holds list of 20 Pass 2 links, 2 notes, 20 Pass 2 links completed or corrected, 3 removed, 43 added, two of them handed from the Job and Psalms ends); word-senses.jsonl 39; synopses.jsonl 39; corrections.jsonl 17. Running log: 28 entries. Every quoted Hebrew span in these files was checked against the edition text by script; the Greek readings cited were checked in Rahlfs (CCAT lxxmorph). No source was reached past a refusal or security check.
+
+Questions left open (also in running-log item 22 and word-senses.jsonl): 1.11, 1.14, 1.15 (obscure lines and אָבִי); 2.4 speaker; 2.8 opening; 2.12-13 speaker (read as Yhwh's promise); 3.5 נשׁך (probable 'having food to chew'); 4.14 תִּתְגֹּדְדִי; 5.1 מוֹצָאֹתָיו (citation needed: HALOT or DCH); 5.2 the one who bears; 5.4 זֶה (probable 'this one'); 5.8 addressee; 6.8 הַצְנֵעַ (citation needed: HALOT or DCH); 6.9b; 6.10 הַאִשׁ; 7.11 יִרְחַק־חֹק; 7.12 who comes; the direction of every link between Micah and a book of overlapping date.
