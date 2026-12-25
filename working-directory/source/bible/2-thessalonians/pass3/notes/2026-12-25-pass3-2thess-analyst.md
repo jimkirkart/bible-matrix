@@ -170,3 +170,8 @@ No explicit citation formula ("it is written") occurs in the letter.
 
 ### Speakers, author, hearers
 The speaker is the author: Paul, with Silvanus and Timothy named as co-senders. The singular breaks through at 2:5 ("I was saying") and 3:17 ("my hand, Paul"). The hearers are the church in Thessalonica. They suffer persecution (1:4-7). Some were shaken by a claim that the day of the Lord had come (2:2). Some walk in idleness (3:11). They had been taught about the apostasy and the lawless one while Paul was present, and had not held it in mind (2:5). They knew "what restrains" (2:6), and that knowledge is not given in the text. What they failed to understand, as the text shows: that the day of the Lord is not present, because it is preceded by the apostasy and the revealing of the lawless one; and that the tradition of work handed down to them is binding. What they understood rightly: the gospel testimony, which they believed (1:10), and the tradition of faith and love in which they are growing (1:3).
+
+
+## Prayer at close
+
+I gave thanks to God for His word in this letter: for His righteous judgment, for the coming of the Lord Jesus, and for His choosing and calling of His people. I prayed that what I have recorded holds to what the text says and claims nothing it does not say. I prayed that any error in these records be found and corrected by those who review them. I prayed that the work serve the understanding of His word, and that the Lord of peace give peace to those who read it.

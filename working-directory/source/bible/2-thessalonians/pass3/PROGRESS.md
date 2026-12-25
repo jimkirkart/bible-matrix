@@ -10,5 +10,5 @@ Helper (reading only): /home/user/tools-2thess/lxx.py prints a Rahlfs verse from
 - [x] Step 4: links.jsonl 36 records: 1 holds record (22 ids, direction and type addenda), 1 completed, 4 corrected, 3 removed (wrong direction; later books hold them), 11 added, 16 observations; source /home/user/tools-2thess/rec/lk.py; every span checked at both ends
 - [x] Step 5: word-senses.jsonl 28 records (judged 17, undecided or referent open 11); source /home/user/tools-2thess/rec/ws.py
 - [x] Step 6: synopses.jsonl 31 records (18 passages, 9 sections, 3 chapters, book), each with previous_version; open questions left open in the text; source /home/user/tools-2thess/rec/sy.py
-- [ ] Step 7: corrections.jsonl
-- [ ] Prayer at close; final report
+- [x] Step 7: corrections.jsonl 19 records (2 citation needed; 1 for the Philippians analyst); source /home/user/tools-2thess/rec/cr.py
+- [x] Prayer at close (recorded in notes); final report given to the coordinating thread
