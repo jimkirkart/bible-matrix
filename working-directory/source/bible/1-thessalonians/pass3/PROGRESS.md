@@ -8,7 +8,7 @@ Notes file: notes/2026-12-25-claude-opus-5-5.md
 - [x] Opening prayer (recorded in notes).
 - [x] Step 1: read whole book (text.md) and wrote own notes (notes file, section "Step 1").
 - [x] Step 2: read earlier notes (pass2/work/notes.md; no pass3 notes existed); running-log.md written (13 items); matrix and full records read; observations in notes "Step 2".
-- [ ] Step 3: structure, expressions, concepts, subjects.
+- [x] Step 3: structure.jsonl (19), expressions.jsonl (56), concepts.jsonl (22), subjects.jsonl (32). Build scripts in /home/user/tools/build (outside repo; records are the hand-in).
 - [ ] Step 4: links (evaluate existing, add missing).
 - [ ] Step 5: word senses.
 - [ ] Step 6: synopses.
