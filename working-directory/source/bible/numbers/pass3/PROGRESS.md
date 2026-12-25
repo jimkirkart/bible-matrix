@@ -7,7 +7,7 @@ Helpers (outside the clone, display/serialisation only): `/home/user/analysts/nu
 - [x] Step 1: reading notes (all 36 chapters; synthesis written)
 - [x] Step 2: earlier notes read; running-log.md written (30 entries)
 - [x] Step 3: structure (21), expressions (62), concepts (22), subjects (301: book, 33 sections, 267 passages)
-- [ ] Step 4: links
+- [x] Step 4: links.jsonl (241: direction basis 1; 205 matrix links evaluated — completed 188, corrected 16, removed 1 (merged); 5 of the corrections reverse links to later books; 35 added)
 - [ ] Step 5: word senses
 - [ ] Step 6: synopses
 - [ ] Step 7: corrections
