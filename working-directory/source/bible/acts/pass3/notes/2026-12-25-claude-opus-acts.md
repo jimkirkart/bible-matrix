@@ -535,4 +535,6 @@ Chapter 8. Expressions: 'Οἱ μὲν οὖν διασπαρέντες' (8.4; 1
 
 Chapter 9. Expressions: 'ἡ ὁδός' as a name (9.2; 19.9, 23; 22.4; 24.14, 22); 'οἱ ἐπικαλούμενοι τὸ ὄνομα' (2.21; 9.14, 21; 22.16); 'οἱ ἅγιοι' (9.13, 32, 41; 26.10); 'Ἰδοὺ ἐγώ, κύριε' (9.10; compare 'הִנֵּנִי' in Gen 22:1; 1 Sam 3:4; Isa 6:8); the doubled name in a divine call (9.4; 22.7; 26.14); 'ὑπὲρ τοῦ ὀνόματος ... παθεῖν' (5.41; 9.16; 21.13); 'εἰσπορευόμενος καὶ ἐκπορευόμενος' (1.21; 9.28). Concepts: the risen Lord identified with his persecuted people (9.4-5); Saul's call and programme (9.15; compare 1.8); the persecutor become the persecuted; Saul taking Stephen's place against the Hellenists (6.9; 9.29). Differences with Gal 1 and 2 Cor 11 recorded in the link records.
 
-Chapters 1-9 done in the loop (records written).
+Chapter 10. Expressions: 'φοβούμενος τὸν θεόν' / 'σεβόμενος' (10.2, 22, 35; 13.16, 26, 43, 50; 16.14; 17.4, 17; 18.7); 'κοινὸν καὶ ἀκάθαρτον' (10.14, 28; 11.8); 'καὶ ἐγὼ αὐτὸς ἄνθρωπός εἰμι' with 14.15 and against 12.22 (men given divine honour: 10.25-26; 12.22-23; 14.11-15; 28.6); 'ἀνοίξας τὸ στόμα' (8.35; 10.34); 'ἀρξάμενος ἀπὸ τῆς Γαλιλαίας' (10.37; Luke 23:5); 'κρεμάσαντες ἐπὶ ξύλου' (5.30; 10.39); 'κριτὴς ζώντων καὶ νεκρῶν' (10.42; 17.31). Concepts: God shows no partiality (10.34); the Gentiles' Pentecost, the equal gift (10.44-47; 11.15-17; 15.8); food distinction and separation from the nations (Lev 20:24-26) set aside by God's cleansing; the Spirit's initiative ahead of the apostle.
+
+Chapters 1-10 done in the loop (records written).
