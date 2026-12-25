@@ -15,10 +15,9 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md. Reading copy (Greek lines only,
 - [ ] Prayer at the close; final message
 
 ## Current position
-Step 4 in progress. All 724 existing links judged (work/holds.json "done" = 724): chunks lk01 (Acts, John, epistles, apocrypha), lk_syn (312 Matthew/Mark), lk02 (internal and OT, chapters 1-24). links.jsonl holds the corrected, completed and removed links (162 records); the links that hold are listed in holds.json ("holds", "holds_direction_undetermined") with notes ("hold_notes", mostly the Rahlfs LXX check of Pass 2's Greek wording).
-Next: group E missing links (candidates in the Step 4 method), then one holds record in links.jsonl built from holds.json, then step 5.
+Step 4 finished: links.jsonl has 169 records: 135 corrected, 18 removed, 9 completed, 6 added (missing links), and one holds record (360 hold; 202 hold with direction undetermined). 724 existing links judged in all.
+Next: step 5, word senses (word-senses.jsonl), for the words that links, expressions or concepts rest on.
 Chunk files must not use the names SYN, SENSES, CORR, STRUCT, EXPR, SUBJ, COCC for anything but records (writer reads them).
-Helpers added: work/chunk.py (runs writer, then records holds/done), work/lxxnotes.py and work/farnotes.py (wording checks of Greek and Hebrew quoted in Pass 2 notes).
 
 ## Method of work (for resumption)
 - Helpers: work/lk.py (location and span checking only) and work/writer.py; a scratch copy is in /home/user/analysts/luke-scratch/.
