@@ -1,0 +1,14 @@
+# Ezra Pass 3: progress
+
+Clone: /home/user/analysts/ezra (sparse), branch pass3-ezra. Notes file: notes/2026-12-25-pass3-analyst.md (the analyst's memory).
+
+- [x] Set-up: clone, branch pass3-ezra created from pass3.
+- [x] Prayer at the start (recorded in notes).
+- [x] Step 1: whole book read in Hebrew/Aramaic; notes written (sections 1.1-1.7).
+- [ ] Step 2: earlier notes read; running-log entries appended.
+- [ ] Step 3: structure, expressions, concepts, subjects records.
+- [ ] Step 4: links evaluated (later-end links of Ezra) and missing links added.
+- [ ] Step 5: word senses.
+- [ ] Step 6: synopses (passages, sections, book).
+- [ ] Step 7: corrections.
+- [ ] Prayer at the close; final report.
