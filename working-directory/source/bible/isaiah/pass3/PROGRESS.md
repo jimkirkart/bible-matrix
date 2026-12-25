@@ -7,7 +7,7 @@ Analyst: Claude Opus 5.5, session_01HfwHj4BumnbFN7CxF5Buta. Branch: pass3-isaiah
 - [x] Set-up: sparse clone, branch pass3-isaiah created from pass3.
 - [x] Opening prayer (recorded in notes).
 - [x] 1. Read the whole book first (own notes) -- chapters read so far: 1-66 (step 1 complete)
-- [ ] 2. Read the earlier notes; append to running-log.md
+- [x] 2. Read the earlier notes; append to running-log.md
 - [ ] 3. Record structure, expressions, concepts, subjects
 - [ ] 4. Evaluate and make the links
 - [ ] 5. Word senses
@@ -17,4 +17,4 @@ Analyst: Claude Opus 5.5, session_01HfwHj4BumnbFN7CxF5Buta. Branch: pass3-isaiah
 
 ## Where I am
 
-Step 1 complete. Next: step 2 (earlier notes, running log).
+Step 2 complete. Next: step 3 (structure, expressions, concepts, subjects).
