@@ -93,3 +93,5 @@ Records: `pass3/corrections.jsonl` (11 records). Every span was checked against 
 30. **Corrections to my own records in this pass (disclosed).** In subjects.jsonl, SU213 gave the place name of 23.28 a sense, "the Rock of Divisions"; it now gives the name, Sela-hammahlekoth, with its sense marked not settled (CR11). In synopses.jsonl, four of my step 6 synopses were corrected in the step 7 commit before any audit: 6.17a (the Hebrew of 6.18 has "the great Abel"), 13.1a (I had called both numbers defective; only the age is plainly lacking), 15.26a (I had named Saul as the one who seized the robe; the Hebrew does not say who it was, and the Greek names Saul), and 31.1a (I had given "badly wounded" as the sense of וַיָּחֶל). These are corrections to my own uncommitted-to-audit work in this pass. No earlier version by another analyst was changed.
 
 31. **Close.** All seven steps are done for all 252 passages, 24 sections and the book. The closing prayer is recorded in the notes.
+
+32. **Correction to entry 29.** Entry 29 says "Four Pass 2 synopses"; it lists five (20.9a, 6.17a, 2.30a, 14.2a, 31.7b), and the records CR05-CR09 are five.
