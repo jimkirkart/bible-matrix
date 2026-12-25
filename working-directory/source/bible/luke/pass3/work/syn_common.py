@@ -12,3 +12,10 @@ def U(unit,level,rng,prev,text,concepts=(),**kw):
        "appends_to":{"version":"Pass 2","synopsis":prev},"synopsis":text,
        "concepts":["Luke.P3.CO.%04d"%c for c in concepts],"log":LOG}
     d.update(kw); return d
+_UN=json.load(open('/home/user/analysts/luke-scratch/units.json',encoding='utf-8'))
+def SEC(sid,text,concepts=()):
+    s=_UN['sec'][sid]; return U(sid,"section",s['range'],s['p2'],text,concepts)
+def CH(n,text,concepts=()):
+    return U("Luke.ch%d"%n,"chapter","%d"%n,_UN['ch'][str(n)],text,concepts)
+def BOOK(text,concepts=()):
+    d=U("Luke","book","1.1-24.53",_UN['book'],text,concepts); d["appends_to"]["in_the_whole"]=_UN['whole']; return d

@@ -10,14 +10,15 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md. Reading copy (Greek lines only,
 - [x] 3. Record structure, expressions, concepts, subjects
 - [x] 4. Evaluate the existing links (Luke as later text) and add missing links
 - [x] 5. Word senses on which links, expressions and concepts rest
-- [ ] 6. Synopses (passages, sections, chapters, book)
+- [x] 6. Synopses (passages, sections, chapters, book)
 - [ ] 7. Corrections to other fields of the matrix
 - [ ] Prayer at the close; final message
 
 ## Current position
 Step 4 finished: links.jsonl has 169 records (135 corrected, 18 removed, 9 completed, 6 added, one holds record: 360 hold; 202 hold with direction undetermined).
 Step 5 finished: word-senses.jsonl has 54 records (WS.0001-0054), written from /home/user/analysts/luke-scratch/lk05.py (copy in work/).
-Step 6 in progress: 262 passage synopses written (lk06a-e.py). Next: sections (46), chapters (24), book, in lk06f.py.
+Step 6 finished: synopses.jsonl has 333 records (262 passages, 46 sections, 24 chapters, the book), from lk06a-f.py.
+Next: step 7, corrections.jsonl (lk07.py), then the closing prayer in the notes and the final report.
 Chunk files must not use the names SYN, SENSES, CORR, STRUCT, EXPR, SUBJ, COCC for anything but records (writer reads them).
 
 ## Method of work (for resumption)
