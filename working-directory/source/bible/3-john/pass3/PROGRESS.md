@@ -1,0 +1,13 @@
+# 3 John, Pass 3 progress (book analyst claude-opus-5.5)
+
+Branch: pass3-3-john. Clone: /home/user/analysts/3-john. Helper (location only): /home/user/scripts3j/lxx.sh prints a verse of the Rahlfs CCAT file.
+
+- [x] Set-up, prayer at start (recorded in notes)
+- [x] Step 1: own reading of the whole book, notes written
+- [ ] Step 2: earlier notes read; running-log entries
+- [ ] Step 3: structure, expressions, concepts, subjects
+- [ ] Step 4: links evaluated and added (incl. 1 John / John notes on direction)
+- [ ] Step 5: word senses
+- [ ] Step 6: synopses
+- [ ] Step 7: corrections
+- [ ] Prayer at close; final report
