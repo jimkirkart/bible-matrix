@@ -6,7 +6,7 @@ Clone: /home/user/analysts/ezra (sparse), branch pass3-ezra. Notes file: notes/2
 - [x] Prayer at the start (recorded in notes).
 - [x] Step 1: whole book read in Hebrew/Aramaic; notes written (sections 1.1-1.7).
 - [x] Step 2: earlier notes (Pass 2) and NT analysts' Ezra mentions read; running-log entries appended.
-- [ ] Step 3: structure, expressions, concepts, subjects records.
+- [x] Step 3: structure (18), expressions (42), concepts (16), subjects (74 passages, 18 sections, book) records. Hebrew spans checked against the edition.
 - [ ] Step 4: links evaluated (later-end links of Ezra) and missing links added.
 - [ ] Step 5: word senses.
 - [ ] Step 6: synopses (passages, sections, book).
