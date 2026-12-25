@@ -11,8 +11,8 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md
 - [x] 4. Links: all 492 outgoing links evaluated (hold 183, completed 132, corrected 176, removed 1; 3 forward internal links reversed); 30 added (links.jsonl)
 - [x] 5. Word senses: 34 records (18 decided, 16 undecided with open senses listed; 2 citation-needed) (word-senses.jsonl)
 - [x] 6. Synopses: 187 (163 passages, 23 sections, book) in synopses.jsonl; each appended to the synopsis log in running-log.md
-- [ ] 7. Corrections
+- [x] 7. Corrections: 17 records (corrections.jsonl): 3 wrong-way incoming links for other books, 5 speaker or addressee fields, 5 claims, 1 Pass 2 synopsis, 1 chapter summary, 1 pattern of target verses, 1 source-file fault (Swete Wisdom numbering)
 - [ ] 8. Prayer at close, final commit
 
 ## Current position
-Step 7: corrections (corrections.jsonl).
+Step 8: prayer at close, final commit, handback.
