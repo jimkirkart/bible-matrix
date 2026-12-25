@@ -441,23 +441,23 @@ A publisher's excerpt from InterVarsity Press is *The Authority of the Septuagin
 
 ## 7. Gaps closed without an answer
 
-Each gap below is closed, under the project director's standing rule that questions of source fact he cannot answer are recorded and closed, never put to him. None of them bears on the approved specification, which rests only on sources that were read.
+Each gap below is closed, under the project director's standing rule that questions of source fact he cannot answer are recorded and closed, never put to him. Where no source was available, no claim is made either way: the place is marked "citation needed", with the source that would supply the citation. None of them bears on the approved specification, which rests only on sources that were read.
 
 | Gap | Report | Status |
 |---|---|---|
-| The key to the SDBH definition symbols ►, ≈, ◄ | R1 (new) | Not in the open release; de Blois's 2013 chapter does not use the symbols. The MARBLE website was not consulted [186]. Closed 2026-12-25: no source available. |
-| The SDBH contextual meanings and glosses | R1 1.4; R2 R20 | The open release has only lexical meanings. Per-word contextual domains exist only in Macula's file, with code numbers that differ from the open release. Closed 2026-12-25: no source available. |
-| How the Greek Louw-Nida codes were assigned word by word | R1 1.12; R3 1.14 | The Greek dictionary's README credits SIL with the references; no document read states the method. Closed 2026-12-25: no source available. |
-| Whether two senses on one Hebrew word are alternatives or both intended | R1 R4; R3 R25 | No document read explains it. Closed 2026-12-25: no source available. |
-| Tov, "Three Dimensions of LXX Words" and "Greek Words and Hebrew Meanings" | R4 6.1 | Not consulted (copyrighted). Tov's 1976 article in the *Bulletin* was read instead. Closed 2026-12-25: copyrighted, unread. |
-| BDAG and DCH entries | R2 4; R4 6.2 | Not consulted (copyrighted). Danker's Concise Lexicon was read as the nearest substitute. Closed 2026-12-25: copyrighted, unread. |
-| NIDNTTE article structure | R4 6.3 | Not consulted (copyrighted). Closed 2026-12-25: copyrighted, unread. |
-| Lexham reverse-interlinear method; *Lexham Theological Wordbook* arrangement | R4 6.6 | The product page names the texts aligned but not the method. Closed 2026-12-25: no source available. |
-| HALOT and Vogt on Aramaic cognates | R4 6.7 | Not consulted (copyrighted). Closed 2026-12-25: copyrighted, unread. |
-| Barr, *The Semantics of Biblical Language* | R3; R4 6.8 | Not consulted (copyrighted). Closed 2026-12-25: copyrighted, unread. |
-| InterVarsity Press "How to Use This Dictionary"; Mettinger's method | R3 | Not consulted. Closed 2026-12-25: copyrighted, unread. |
-| United Bible Societies Handbooks; book-length studies of conceptual metaphor | R2 4 | Not consulted. Closed 2026-12-25: copyrighted, unread. |
-| The OpenText.org annotation guide | R4 6.5 | Not consulted; the data and READMEs were read. Closed 2026-12-25: no source available. |
+| The key to the SDBH definition symbols ►, ≈, ◄ | R1 (new) | Not in the open release; de Blois's 2013 chapter does not use the symbols. The MARBLE website was not consulted [186]. Citation needed: the website of the Semantic Dictionary of Biblical Hebrew (United Bible Societies). No claim is made either way. |
+| The SDBH contextual meanings and glosses | R1 1.4; R2 R20 | The open release has only lexical meanings. Per-word contextual domains exist only in Macula's file, with code numbers that differ from the open release. Citation needed: the full Semantic Dictionary of Biblical Hebrew (United Bible Societies). No claim is made either way. |
+| How the Greek Louw-Nida codes were assigned word by word | R1 1.12; R3 1.14 | The Greek dictionary's README credits SIL with the references; no document read states the method. Citation needed: SIL International's documentation of its reference list for the Greek dictionary. No claim is made either way. |
+| Whether two senses on one Hebrew word are alternatives or both intended | R1 R4; R3 R25 | No document read explains it. Citation needed: Clear Bible's documentation of the Hebrew sense field. No claim is made either way. |
+| Tov, "Three Dimensions of LXX Words" and "Greek Words and Hebrew Meanings" | R4 6.1 | Not consulted (copyrighted). Tov's 1976 article in the *Bulletin* was read instead. Citation needed: Tov's two articles themselves. No claim is made either way. |
+| BDAG and DCH entries | R2 4; R4 6.2 | Not consulted (copyrighted). Danker's Concise Lexicon was read as the nearest substitute. Citation needed: the printed lexicons themselves. No claim is made either way. |
+| NIDNTTE article structure | R4 6.3 | Not consulted (copyrighted). Citation needed: the dictionary itself. No claim is made either way. |
+| Lexham reverse-interlinear method; *Lexham Theological Wordbook* arrangement | R4 6.6 | The product page names the texts aligned but not the method. Citation needed: Lexham's own documentation of its method. No claim is made either way. |
+| HALOT and Vogt on Aramaic cognates | R4 6.7 | Not consulted (copyrighted). Citation needed: the two lexicons themselves. No claim is made either way. |
+| Barr, *The Semantics of Biblical Language* | R3; R4 6.8 | Not consulted (copyrighted). Citation needed: Barr's book itself. No claim is made either way. |
+| InterVarsity Press "How to Use This Dictionary"; Mettinger's method | R3 | Not consulted. Citation needed: the dictionary's introduction and Mettinger's book. No claim is made either way. |
+| United Bible Societies Handbooks; book-length studies of conceptual metaphor | R2 4 | Not consulted. Citation needed: the Handbooks and the metaphor studies themselves. No claim is made either way. |
+| The OpenText.org annotation guide | R4 6.5 | Not consulted; the data and READMEs were read. Citation needed: the OpenText.org annotation guide. No claim is made either way. |
 
 ---
 

@@ -10,7 +10,7 @@ The preamble of the Pass 2 briefs follows it unchanged: prayer at the start and 
 
 ## Web sources
 
-Every web source is downloaded in full once and kept in the project’s shared source library, so that any later analyst can consult it without fetching it again. The library is organised by the address of each source and has an index listing every address, its local copy, the date of download and the licence where stated. Before fetching any address, the analyst looks it up in the index. A source that is already in the library is read from its local copy and never fetched again. A new source is downloaded in full, added to the library and the index, and read from the local copy. A source that cannot be downloaded in full is recorded as unread, and nothing is said about it beyond what has been read.
+Every web source is downloaded in full once and kept in the project’s shared source library, so that any later analyst can consult it without fetching it again. The library is organised by the address of each source and has an index listing every address, its local copy, the date of download and the licence where stated. Before fetching any address, the analyst looks it up in the index. A source that is already in the library is read from its local copy and never fetched again. A new source is downloaded in full, added to the library and the index, and read from the local copy. A source that cannot be downloaded in full is recorded as unread, and nothing is said about it beyond what has been read. Where no source is available, no claim is made either way. The place is marked "citation needed", with the source that would supply the citation.
 
 ## What Pass 3 does
 

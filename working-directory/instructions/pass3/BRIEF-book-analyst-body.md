@@ -80,6 +80,7 @@ Record every other error you find in the matrix: the field, the correction and t
 - Write your records in a few large batches, not one small edit at a time.
 - Use scripts only to find where words occur, to check quoted wording against the edition, and to check that records are complete. Never use a script or text matching to find meaning, connections, concepts or patterns.
 - Every web source is used under the rule for web sources: look it up in the library index first, and read it from its local copy.
+- Where no source is available, no claim is made either way. The place is marked "citation needed", with the source that would supply the citation.
 - Pray at the start of the book and at its close, as the preamble directs, and state in your notes what you prayed for.
 
 ## What you hand in

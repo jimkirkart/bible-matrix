@@ -27,7 +27,7 @@ The project connects the context of Scripture and all its internal relations so 
 
 ## How you work
 
-Work on the pass branch, `pass3`, in `working-directory/lexicon/`. Write each entry in one file, and commit and push it when the entry is complete. Use scripts only to locate occurrences and to check that every occurrence has been assigned. Pray at the start and the close of the entry, as the preamble directs, and state in the entry's record what you prayed for.
+Work on the pass branch, `pass3`, in `working-directory/lexicon/`. Write each entry in one file, and commit and push it when the entry is complete. Use scripts only to locate occurrences and to check that every occurrence has been assigned. Where no source is available, no claim is made either way. The place is marked "citation needed", with the source that would supply the citation. Pray at the start and the close of the entry, as the preamble directs, and state in the entry's record what you prayed for.
 
 ## What you hand in
 
