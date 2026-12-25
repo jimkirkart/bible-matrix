@@ -11,7 +11,7 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md
 - [x] 2. Read earlier notes (pass2/work/notes.md, entries.jsonl) and the inbound Pass 3 records; running log appended (25 entries)
 - [x] 3. structure (20), expressions (57: 35 expressions, 9 titles, 13 images), concepts (15), subjects (33: book, 10 sections, 22 passages); all spans verified by script
 - [x] 4. links (93 records: 1 holds (9 links), 1 direction note, 1 corrected, 23 completed incl. 5 handed from Lev/Deut/Prov, 6 retyped, 1 downgraded, 1 removed (Prov.22.22a>L0), 27 added findings, 32 observations; all spans verified)
-- [ ] 5. word-senses
+- [x] 5. word-senses (59 records; undecided: מַלְאָכִי 1.1, מֻקְטָר מֻגָּשׁ 1.11, בִּרְכוֹתֵיכֶם 2.2, הַזֶּרַע 2.3, וְנָשָׂא אֵלָיו 2.3, קֹדֶשׁ 2.11, עֵר וְעֹנֶה 2.12, 2.15, 2.16, מַלְאַךְ הַבְּרִית 3.1, לֹא כְלִיתֶם 3.6, וְשַׁבְתֶּם 3.18, הָאָרֶץ 3.24)
 - [ ] 6. synopses
 - [ ] 7. corrections
 - [ ] Prayer at close; final report
