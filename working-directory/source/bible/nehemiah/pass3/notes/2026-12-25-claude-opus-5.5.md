@@ -205,3 +205,11 @@ The book speaks about: the state of Jerusalem and the survivors; Nehemiah's pray
 - Shemaiah's prophecy was understood by Nehemiah to be not from God (6.12 "וָאַכִּירָה").
 - The people at first understood the Law as a word of grief (8.9 weeping) and were taught that the day was for joy; when they understood (8.12) they rejoiced. On the 24th day the same Law led to confession (9.2-3).
 - In ch. 13 the people heard the Law (13.1-3) and separated; the priests and nobles who had made the pledge did not keep it (13.4-29); Nehemiah understood the evil (13.7).
+
+## Close (2026-12-25)
+
+Two corrections to the reading notes above, made after the records were checked against the wording:
+- "He did not know the city's name from Nehemiah's lips": the text shows only that Nehemiah does not name Jerusalem to the king (2.3, 5 "the city of my fathers' graves"). What the king knew is not stated.
+- "The nobles ... swore (5.12)": 5.12 reads "וָאֶקְרָא אֶת־הַכֹּהֲנִים וָאַשְׁבִּיעֵם". Whether "them" means the priests or the creditors is left open, as Pass 2 also leaves it.
+
+Prayer at the close. I prayed with thanksgiving for the words of Nehemiah and of the Levites' prayer. I prayed for forgiveness where my records have said more than the text says, or less. I asked that what is written here be true to the words as they stand, and that it serve those who will read and test it. I asked that the questions left open stay open honestly until sources settle them, and I prayed for the people who will continue the work.
