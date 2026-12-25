@@ -15,4 +15,4 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md
 - [ ] 8. Prayer at close, final commit
 
 ## Current position
-Step 4: links. 272 of 492 outgoing links evaluated (through Rev.16.3b>L1); continuing in order.
+Step 4: links. 416 of 492 outgoing links evaluated (through Rev.21.1a>L1); continuing in order.
