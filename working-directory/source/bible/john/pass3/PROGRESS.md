@@ -16,4 +16,4 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md
 - [ ] Closing prayer; final report.
 
 ## Step 1 reading position
-Chapters read: 1-16 (notes written)
+Chapters read: 1-19.16 (notes written)
