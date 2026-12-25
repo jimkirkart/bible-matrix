@@ -8,7 +8,7 @@ Analyst: Claude Opus 5.5, session_01HfwHj4BumnbFN7CxF5Buta. Branch: pass3-isaiah
 - [x] Opening prayer (recorded in notes).
 - [x] 1. Read the whole book first (own notes) -- chapters read so far: 1-66 (step 1 complete)
 - [x] 2. Read the earlier notes; append to running-log.md
-- [ ] 3. Record structure, expressions, concepts, subjects
+- [x] 3. Record structure, expressions, concepts, subjects (structure 28, expressions 32, concepts 31, subjects 353)
 - [ ] 4. Evaluate and make the links
 - [ ] 5. Word senses
 - [ ] 6. Synopses
@@ -17,4 +17,4 @@ Analyst: Claude Opus 5.5, session_01HfwHj4BumnbFN7CxF5Buta. Branch: pass3-isaiah
 
 ## Where I am
 
-Step 2 complete. Next: step 3 (structure, expressions, concepts, subjects).
+Step 3 complete. Next: step 4 (links).
