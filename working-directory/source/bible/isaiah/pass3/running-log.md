@@ -34,3 +34,34 @@ I read the Pass 2 notes (`pass2/work/notes.md`, Pass 2 analyst, 2026-12-15) afte
 18. **1 Pet 2.24 and Isa 53.5; Phil 2.10-11 and Isa 45.23.** The 1 Peter and Philippians analysts record an open dispute over type (quotation against "the Isaiah analyst's" allusion). That allusion judgment was made before Pass 3 at Isaiah's end; I make no record at the Isaiah end, because the links are held at the later ends. My own reading, for the dispute: at Isa 45.23 Rahlfs has ὅτι ἐμοὶ κάμψει πᾶν γόνυ καὶ ἐξομολογήσεται πᾶσα γλῶσσα τῷ θεῷ; Phil 2.10-11 keeps both clauses in order with moods changed. I agree with "quotation, unmarked" at both places.
 19. **Jonah's log (Isa 59.6).** The Jonah analyst leaves the relation of Isa 59.6 to the "violence in the palms" expression to me and records Job 16.17 as the earlier text with the expression. Isa 59.6 has וּפֹעַל חָמָס בְּכַפֵּיהֶם; Job 16.17 has עַל לֹא־חָמָס בְּכַפָּי; Jonah 3.8 has הֶחָמָס אֲשֶׁר בְּכַפֵּיהֶם. I record it as an expression (step 3), not a link: "violence in the palms" is an idiom used of three different subjects.
 20. **Links handed to Isaiah's end.** The Job analyst turned fourteen links around so that they run from Isaiah to Job, leaving their substance to me; the Proverbs analyst removed three links from the Proverbs end as belonging to Isaiah (Prov 6.17, 19.21, 21.18); the Deuteronomy analyst turned Deut.32.28a>L1 around (Isa 30.17 → Deut 32.30); the Psalms analyst removed four links from the Psalms end as running the wrong way (Ps 15, 51.13, 103.15-17, 105.1). Each is evaluated in step 4 and recorded in `links.jsonl`.
+
+## 2026-12-25, Claude Opus 5.5 (session_01HfwHj4BumnbFN7CxF5Buta): step 4, links
+
+links.jsonl has 196 records: one hold record (Isa.P3.LK001, 439 links held as they stand), 68 removed, 55 completed, 18 corrected and 54 added. Of the 54 added, 21 take up links handed to this end and 33 are new.
+
+1. **Direction removals.** I removed 64 links where Isaiah is the earlier text, because each belongs at the later end: Jeremiah 16, 2 Kings 22, Ezekiel 7, 1 Kings 4, Lamentations 4, Zechariah 3, Zephaniah 2, Joel 3, Habakkuk 1, and Ps 74 2. On the 2 Kings parallels of Isa 36-39 I agree with the 2 Kings analyst's holding (2Kgs.P3.LK68-87, LK106, LK108).
+2. **Ps 74, handed to the Psalms end.** Isa.63.15a>L1 (Ps 74.1) and Isa.64.7a>L5 (Ps 74.4) are removed here. Ps 74.7 laments the sanctuary set on fire, so the psalm is later than Isaiah. If the Psalms analyst judges the relations real, they belong at the Psalms end, pointing from Ps 74 to Isa 63.15-64.11.
+3. **Joel.** I judge Joel later than Isaiah and removed Isa.44.1a>L4, 52.1a>L5 and 66.18a>L5. The Joel analyst keeps these links at the Joel end with direction undetermined. We do not disagree about where they are held, only about whether the direction can be known. That stays an open question.
+4. **Habakkuk.** Isa.44.9a>L1 (Hab 2.18) is removed. The Habakkuk analyst holds Hab→Isa, and I agree.
+5. **Disagreement with the 1 Samuel analyst (1Sam.P3.LK032, direction open).** I hold Isa 44.9 / 1 Sam 12.21 (הַתֹּהוּ ... לֹא־יוֹעִילוּ) as later→earlier, because 1 Samuel presents Samuel's words as spoken before the kingdom. I also hold 44.6 / 1 Sam 2.2 and 54.1 / 1 Sam 2.5 the same way. Isa.P3.LK records the ref corrections (12.20→12.21, 2.1→2.2, 2.4→2.5).
+6. **Disagreement with the Psalms analyst (Ps 96, Ps.P3.LK088 "direction not settled").** For Isa 66.19 / Ps 96.3, 1 Chr 16.24 puts these words in the song David appointed when the ark came in (1 Chr 16.7). Accepting that record of the facts, the line is earlier than Isaiah, and I hold the link as later→earlier. Where Chronicles quotes no line (Ps 96.1 and the rest of Ps 98) I agree that the direction is open. I apply the same standard to Ps 105.1 (= 1 Chr 16.8), which I take as earlier, and to Ps 105.41, which I leave open.
+7. **Psalms parallels with Isaiah held at the Psalms end** (Ps 30.7, 96.1, 98.1, 102.24, 105.37, 107.10, 107.33, and Ps.P3.LK163 Ps 147.4 / Isa 40.26). I agree that these are parallels with no direction shown. They need no record at the Isaiah end.
+8. **Overlap books left open at this end.** These links stay at the Isaiah end, typed parallel, direction not settled: Hosea (24.1a>L0, 40.1a>L1, 43.8a>L2, 51.12a>L3, 65.1a>L12), Micah (24.13a>L2, 26.20a>L0, 57.1a>L0, and the new Isa 2.2-4 / Mic 4.1-3), and Pss 78, 80, 81, 85, 89, 106, 132, 147 and 105.41. The ruling is the same in each case: if one of these books is later dated by a text, the link moves to that end.
+9. **Wrong far verses.** In 58 links the far ref was the first verse of the far passage, or a verse near it, and not the verse that holds the quoted words. I found this with a script that checks quotations, then confirmed each by reading. Each is now completed or corrected with the right verse and with spans at both ends.
+10. **Within Isaiah.** I removed four links: 13.2a>L0, the wrong passage and a duplicate of 13.1a>L0; 56.9a>L2, a duplicate of L0; 59.1a>L2, a duplicate of L5, into which it is folded; and 63.19b>L0, where one root is shared and the images point opposite ways. I completed the six links that were empty.
+11. **Handed links evaluated.**
+    - Job, 14 links: 10 are recorded as links or observations; Job 13.13a>L0 is merged into Isa.50.4a>L2, and Job.22.26a>L0 into Isa.58.13a>L3. I made observations of Job 9.12 (מַה־תַּעֲשֶׂה, also Eccl 8.4), 18.19 (נין ונכד, also Gen 21.23), 22.14 (חוג), 27.18 (the booth) and 29.14 (clothed with righteousness, also Ps 132.9).
+    - Psalms, 4 links (Ps 15, 51.13, 103.15-17, 105.1): all are recorded as links.
+    - Proverbs, 3 links: 6.17-18 and 19.21 are links; 21.18 is an observation.
+    - Deut.32.28a>L1 agrees with Isa.30.15a>L0, which I corrected to Deut 32.30. Lev.11.29a>L0 and Lev.26.40a>L2 are already held, at Isa.66.15a>L3 and Isa.40.1a>L0.
+    - Amos 4.11 is held as a link: the same five words.
+    - Obadiah 3-4 is held as an observation.
+12. **New links worth noting.** The matrix had no link for these:
+    - Isa 2.2-4 / Mic 4.1-3, the same oracle.
+    - 58.14 / Deut 32.13, an unmarked quotation that keeps the spelling במותי.
+    - 34.11 / Gen 1.2 (תהו ובהו).
+    - 63.10-11 / Ps 51.13 (רוח קדשו; there are only three occurrences).
+    - 61.1 / Lev 25.10 (קרא דרור).
+    - 65.21-22 / Deut 28.30, a curse reversed.
+    - 65.25 / Gen 3.14, the serpent's dust.
+    - 1.2 / Deut 32.1, heaven and earth as witnesses.

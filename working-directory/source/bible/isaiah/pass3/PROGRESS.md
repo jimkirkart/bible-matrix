@@ -9,7 +9,7 @@ Analyst: Claude Opus 5.5, session_01HfwHj4BumnbFN7CxF5Buta. Branch: pass3-isaiah
 - [x] 1. Read the whole book first (own notes) -- chapters read so far: 1-66 (step 1 complete)
 - [x] 2. Read the earlier notes; append to running-log.md
 - [x] 3. Record structure, expressions, concepts, subjects (structure 28, expressions 32, concepts 31, subjects 353)
-- [ ] 4. Evaluate and make the links
+- [x] 4. Evaluate and make the links (links.jsonl 196 records: hold 1 (439 held), removed 68, completed 55, corrected 18, added 54)
 - [ ] 5. Word senses
 - [ ] 6. Synopses
 - [ ] 7. Corrections
@@ -17,4 +17,4 @@ Analyst: Claude Opus 5.5, session_01HfwHj4BumnbFN7CxF5Buta. Branch: pass3-isaiah
 
 ## Where I am
 
-Step 3 complete. Next: step 4 (links).
+Step 4 complete. Next: step 5 (word senses).
