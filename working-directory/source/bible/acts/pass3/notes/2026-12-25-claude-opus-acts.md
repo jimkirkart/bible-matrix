@@ -537,4 +537,6 @@ Chapter 9. Expressions: 'ἡ ὁδός' as a name (9.2; 19.9, 23; 22.4; 24.14, 2
 
 Chapter 10. Expressions: 'φοβούμενος τὸν θεόν' / 'σεβόμενος' (10.2, 22, 35; 13.16, 26, 43, 50; 16.14; 17.4, 17; 18.7); 'κοινὸν καὶ ἀκάθαρτον' (10.14, 28; 11.8); 'καὶ ἐγὼ αὐτὸς ἄνθρωπός εἰμι' with 14.15 and against 12.22 (men given divine honour: 10.25-26; 12.22-23; 14.11-15; 28.6); 'ἀνοίξας τὸ στόμα' (8.35; 10.34); 'ἀρξάμενος ἀπὸ τῆς Γαλιλαίας' (10.37; Luke 23:5); 'κρεμάσαντες ἐπὶ ξύλου' (5.30; 10.39); 'κριτὴς ζώντων καὶ νεκρῶν' (10.42; 17.31). Concepts: God shows no partiality (10.34); the Gentiles' Pentecost, the equal gift (10.44-47; 11.15-17; 15.8); food distinction and separation from the nations (Lev 20:24-26) set aside by God's cleansing; the Spirit's initiative ahead of the apostle.
 
-Chapters 1-10 done in the loop (records written).
+Chapter 11. Expressions: 'δέχομαι τὸν λόγον τοῦ θεοῦ' (8.14; 11.1); 'ἐμνήσθην τοῦ ῥήματος τοῦ κυρίου' (11.16; Luke 22:61; 24:8; Acts 20.35); 'σωθήσῃ σὺ καὶ ὁ οἶκός σου' (11.14; 16.31; compare 16.15, 34; 18.8); 'κωλῦσαι τὸν θεόν' (11.17; compare 5.39); 'χεὶρ κυρίου' for and against (11.21; 13.11; Luke 1:66); 'Χριστιανοί' (11.26; 26.28). Concepts: Cornelius told twice by the narrator and once in Peter's mouth (10; 11.4-17; 15.7-9) as with Saul's call (9; 22; 26), the two threefold accounts; the equal gift; repentance as God's gift to Israel and the Gentiles (5.31; 11.18); the Antioch church formed by unnamed believers.
+
+Chapters 1-11 done in the loop (records written).
