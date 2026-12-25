@@ -10,7 +10,7 @@ Notes file: notes/2026-12-25-claude-opus-5-5.md
 - [x] Step 2: read earlier notes (pass2/work/notes.md; no pass3 notes existed); running-log.md written (13 items); matrix and full records read; observations in notes "Step 2".
 - [x] Step 3: structure.jsonl (19), expressions.jsonl (56), concepts.jsonl (22), subjects.jsonl (32). Build scripts in /home/user/tools/build (outside repo; records are the hand-in).
 - [x] Step 4: links.jsonl (37 records: holds 4 ids; 1 completed; 2 corrected; 3 removed; 17 added; 13 observations).
-- [ ] Step 5: word senses.
+- [x] Step 5: word-senses.jsonl (32).
 - [ ] Step 6: synopses.
 - [ ] Step 7: corrections.
 - [ ] Closing prayer, final commit, push.
