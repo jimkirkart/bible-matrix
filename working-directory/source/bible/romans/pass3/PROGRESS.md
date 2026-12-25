@@ -9,10 +9,10 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md
 - [x] 2. Read earlier notes (pass2/work/notes.md); running-log entries appended (12 entries incl. 2 corrections)
 - [x] 3. structure (28) / expressions (66, of which 48 expressions/titles and 18 images) / concepts (33) / subjects (167: 139 passages, 27 sections, book)
 - [x] 4. links.jsonl: 135 existing links evaluated (26 hold, 72 completed, 35 corrected, 3 removed; some links have two records) and 47 added
-- [ ] 5. word-senses
+- [x] 5. word-senses.jsonl (53: 27 decided, 26 undecided with options)
 - [ ] 6. synopses
 - [ ] 7. corrections
 - [ ] Closing prayer, final commit, push
 
 ## Current position
-Step 5: word-senses.jsonl.
+Step 6: synopses.jsonl (139 passages, 27 sections, 16 chapters, book).
