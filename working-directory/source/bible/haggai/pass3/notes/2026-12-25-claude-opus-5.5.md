@@ -87,3 +87,7 @@ Titles: יְהוָה צְבָאוֹת; חַגַּי הַנָּבִיא; מַלְ
 - The old men understood the former house as greater, and the new one as nothing (2.3). Yhwh corrects their sight by His promise (2.6-9): the measure of the house's glory is what Yhwh will do, not what they see.
 - The priests understood the law of holiness and uncleanness (2.12-13), and answered rightly. They did not draw the application until Haggai drew it (2.14).
 - Zerubbabel is told what Yhwh will do "on that day" (2.23). The book does not record his response.
+
+## Prayer at the close
+
+At the close of Haggai I prayed to the Father in the name of Jesus. I gave thanks for His word through Haggai and for the help given through the work. I hallowed His name and asked that His kingdom come and His will be done. I asked forgiveness for every error, carelessness or presumption in the work, and asked that any error I have made be found and corrected by those who come after, so that nothing false is added to His word and nothing in it is altered. I asked to be kept from evil and from leading others into error, and that what has been recorded serve the right understanding of His word. I ended with thanksgiving.
