@@ -6,7 +6,7 @@ Helper (location only): /home/user/phil-scripts/lxx.py prints a Rahlfs (CCAT bet
 - [x] Set-up, brief read, prayer at the start recorded in notes.
 - [x] Step 1: whole book read in Greek; own notes written.
 - [x] Step 2: earlier notes (pass2/work/notes.md) and matrix read; running log entries.
-- [ ] Step 3: structure, expressions, concepts, subjects.
+- [x] Step 3: structure, expressions, concepts, subjects.
 - [ ] Step 4: links evaluated and added.
 - [ ] Step 5: word senses.
 - [ ] Step 6: synopses.
