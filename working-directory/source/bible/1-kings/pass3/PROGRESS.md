@@ -6,7 +6,7 @@ Helper (display only, outside the clone): `/home/user/analysts/1-kings-tools/heb
 - [x] Set-up, prayer at start
 - [x] Step 1: reading notes (all 22 chapters read; synthesis written)
 - [x] Step 2: earlier notes read (Pass 2 notes, matrix, NT Pass 3 links into 1 Kings); running-log.md written (22 entries)
-- [ ] Step 3: structure, expressions, concepts, subjects
+- [x] Step 3: structure.jsonl (36), expressions.jsonl (76), concepts.jsonl (22), subjects.jsonl (317: book, 43 sections, 273 passages). No Pass 2 passage or section boundary found wrong.
 - [ ] Step 4: links.jsonl
 - [ ] Step 5: word-senses.jsonl
 - [ ] Step 6: synopses.jsonl
