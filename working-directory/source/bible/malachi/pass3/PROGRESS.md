@@ -9,7 +9,7 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md
 - [x] Prayer at start (recorded in notes)
 - [x] 1. Read the whole book in Hebrew, notes written 1.1-3.24 with whole-book notes
 - [x] 2. Read earlier notes (pass2/work/notes.md, entries.jsonl) and the inbound Pass 3 records; running log appended (25 entries)
-- [ ] 3. structure, expressions, concepts, subjects
+- [x] 3. structure (20), expressions (57: 35 expressions, 9 titles, 13 images), concepts (15), subjects (33: book, 10 sections, 22 passages); all spans verified by script
 - [ ] 4. links
 - [ ] 5. word-senses
 - [ ] 6. synopses
