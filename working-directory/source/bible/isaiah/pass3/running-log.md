@@ -107,3 +107,15 @@ Where the text leaves a question open, the synopsis leaves it open too:
 - 45.15 is given as the nations' confession, the reading I take, with the speaker still recorded as open in step 2.
 - 48.16b is given as "the Lord YHWH has sent me, and his Spirit", without naming the speaker.
 - 66.21 is given as "some of them", meaning the gathered, without deciding between the nations and the brothers who are brought.
+
+## 2026-12-25, Claude Opus 5.5 (session_01HfwHj4BumnbFN7CxF5Buta): step 7, corrections
+
+corrections.jsonl has 90 records (Isa.P3.CR001-CR090). Each gives the field, the Pass 2 value, the correction, the reason, and the spans that decide it (all checked against the text). By field: claim 80, keyTerms 4, form 3, speaker 3. No confirmations are written.
+
+- Shared claims (13 records): Pass 2 gave one claim text to two or three neighbouring passages, each time a description of all of them together. This happens at 5.20/5.21/5.22, 13.1/13.2, 17.7/17.9, 19.18/19.19, 19.23/19.24 and 63.15/63.19b. Each passage now has its own claim.
+- Truncated claims (65 records): the claim covers only the opening verses and leaves out the content that the passage turns on. Examples are the Immanuel sign (7.14-17), the child and his names (9.5-6), the cornerstone (28.16), the light to the nations (49.6), YHWH's verdict on the servant (53.11-12), the sure mercies of David (55.3-5), the house of prayer for all peoples (56.7), and the new creation's long life and peace (65.20-25). The corrected claims keep the Pass 2 wording for the opening and add the rest.
+- A claim placed in the wrong passage (3 records): the claim of 59.15b describes the confession of 59.12-15a, and the claim of 59.21a describes 59.18-20. 59.9a, 59.15b and 59.21a are corrected together.
+- keyTerms (4 records): at 7.18a, 10.28a, 31.6a and 36.13a the field holds a correction note instead of lemmas. The notes were right about the words; lemmas from the passages are now given.
+- form (3 records): at 8.16a, 22.15a and 22.20a the field holds a bare word ("poetry", "sermon") instead of a label and criterion. Labels and criteria are now given.
+- speaker (3 records): 63.1a gets the name YHWH (63.3 and 63.5 match 59.16). 66.15a goes from an unnamed prophet to YHWH through Isaiah (נְאֻם־יְהוָה, 66.17). 66.10a gets the mediator Isaiah (66.12).
+- Not repeated here: the Pass 2 structure statuses (the 1/66 frame and the 34/35 panels, both raised from observation to finding) are already recorded in structure.jsonl (ST003, ST015). The wrong far verses and the direction errors in the links are already recorded in links.jsonl.
