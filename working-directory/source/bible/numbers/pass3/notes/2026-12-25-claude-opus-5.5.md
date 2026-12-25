@@ -550,3 +550,7 @@ All 205 matrix links with Numbers as the later text evaluated, each with exact s
 ## Step 5 (word senses)
 
 Twenty senses judged from context, then compared with the library BDB (an abridged copy: headword glosses, mostly without verse citations). נָשָׂא is split by construction and subject: taking the sum (1.2 etc.); bearing the penalty (5.31; 14.34; 30.16); carrying responsibility for the sanctuary (18.1, 23); forgiving with YHWH as subject (14.18-19); lifting the face in favour (6.26); taking up an oracle (23.7 etc.). בְּיָד רָמָה is given two records (15.30 defiance; 33.3 open triumph). Three are left open, because the context does not settle them and the library has no full lexicon: כְּבַלַּע (4.20), שְׁתֻם (24.3, 15; BDB marks it 'dub.'), and יָרַט (22.32). Citation needed for each: BDB full text or HALOT. 32.7 has the written form תנואון in the edition, and no claim is made about it.
+
+## Step 6 (synopses)
+
+A new version (Pass 3, v1) was written for the book, for all 33 sections and for all 267 passages, in my own words. Each says what the unit shows of YHWH and of the people, and each is set against the Pass 2 text, which is kept in the record as `previous_version`. `concepts_named` lists the concept records whose passages fall in the unit. The synopses do not go beyond the text: the meaning of הוֹקַע (25.4) is left open; whose father-in-law is meant in 10.29 is not stated; 31.16's 'by the word of Balaam' is reported as new information; and no total is given for the itinerary's stations.
