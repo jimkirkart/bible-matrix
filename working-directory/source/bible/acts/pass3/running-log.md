@@ -133,3 +133,13 @@ Read: `pass2/work/notes.md` in full (lines 1-148: prayer, chapter reading notes 
     - The 20.35 saying has no Gospel wording: a blank result.
     - Undecided: "τοῦ ἰδίου" 20.28; κλάσαι ἄρτον; δεδεμένος τῷ πνεύματι.
     - Fixed: the passage id in Acts.19.5a>P3.obs1 (now Acts.2.1a).
+
+40. **Chapter 21.**
+    - Jer 13.1 LXX has περίζωμα, not ζώνη, so it becomes an observation of form.
+    - "Τάδε λέγει" is recorded as a formula.
+    - References corrected: Rom 15.31 (not 15.30), 1 Cor 9.20 (not 9.19), and Acts 6.13-14 for Stephen's charge.
+    - Num 6.13-18 holds as a link (expression).
+    - "πρὸ τούτων τῶν ἡμερῶν" occurs only in Acts 5.36 and 21.38 in the NT; the link holds.
+    - 21.30 to 7.58 becomes an observation.
+    - Undecided: διὰ τοῦ πνεύματος 21.4; the Hebrew dialect.
+    - Citation needed: the Egyptian (Josephus).

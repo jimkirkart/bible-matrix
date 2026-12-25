@@ -557,4 +557,6 @@ Ch19 expressions: 'βάπτισμα μετανοίας' (13.24; 19.4; Luke 3.3);
 
 Ch20 expressions: 'τῇ μιᾷ τῶν σαββάτων' (20.7; Luke 24.1); 'κλάσαι ἄρτον' (2.42, 46; 20.7, 11; 27.35); 'τελειῶσαι τὸν δρόμον' (13.25; 20.24); 'καθαρός ... ἀπὸ τοῦ αἵματος' (18.6; 20.26; Ezek 33); 'ἣν περιεποιήσατο' (Isa 43.21); 'ἐπιπεσόντες ἐπὶ τὸν τράχηλον ... κατεφίλουν' (Gen 33.4; 45.14; 46.29; Luke 15.20); 'θεὶς τὰ γόνατα' (7.60; 9.40; 20.36; 21.5; Luke 22.41); 'ἐν τοῖς ἡγιασμένοις' (20.32; 26.18). Concepts: the farewell speech (1 Sam 12; Luke 22); the dead raised in an upper room (1 Kgs 17; 9.36-41; 20.9-12); the watchman (Ezek 33); shepherds and wolves (Ezek 34); Paul's journey to Jerusalem paralleling Jesus' (Luke 9.51; 18.31-33).
 
-Chapters 1-20 done in the loop (records written).
+Ch21 expressions: 'θέντες τὰ γόνατα' (20.36; 21.5); 'Τάδε λέγει' (formula; 21.11); 'παραδίδωμι εἰς χεῖρας' (Luke 9.44; 24.7; Acts 21.11; 28.17); 'ἑτοίμως ἔχω ... ἀποθανεῖν' (Luke 22.33); 'τὸ θέλημα γινέσθω' (Luke 22.42; 21.14); 'κατὰ τοῦ λαοῦ καὶ τοῦ νόμου καὶ τοῦ τόπου' (6.13; 21.28); 'Αἶρε αὐτόν' (Luke 23.18; 21.36; 22.22); 'πρὸ τούτων τῶν ἡμερῶν' (5.36; 21.38); 'γνῶναι τὸ ἀσφαλές' (21.34; 22.30; 25.26; Luke 1.4). Concepts: Paul's passion journey paralleling Jesus' (Luke 9.51-23); prophetic sign-acts; the Nazirite vow (Num 6; 18.18; 21.23-26); the false charge (6.13; 21.28); daughters prophesying (2.17; 21.9).
+
+Chapters 1-21 done in the loop (records written).
