@@ -11,9 +11,9 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md
 - [x] Step 3: structure (22), expressions (36), concepts (12), subjects (53 passages, 14 sections, book) (2026-12-25). Generators kept outside the repo; every quoted Esther span checked against the edition by script.
 - [x] Step 4: links.jsonl: holds list (39), completed 15, corrected 10 (8 Esther links + 2 Daniel links reversed to Esther's end), removed 0, added 17, direction record (2026-12-25). Every Esther and far span checked against the compact texts by script.
 - [x] Step 5: word-senses.jsonl, 20 records (12 decided, 8 undecided) (2026-12-25). Lexicons used for language only: BDB (Open Scriptures) and STEPBible TBESH.
-- [ ] Step 6: synopses (passages, sections, chapters?, book).
+- [x] Step 6: synopses.jsonl, 80 records: 53 passages, 15 sections (S0-S14), 10 chapters, the book, the book in the whole of Scripture; each with its Pass 2 version (2026-12-25).
 - [ ] Step 7: corrections.
 - [ ] Prayer at close.
 
 ## Current position
-Steps 1-5 done. Next: step 6 (synopses.jsonl: 53 passages, 14 sections, S0 book, 10 chapters, book in the whole).
+Steps 1-6 done. Next: step 7 (corrections.jsonl), then prayer at close and final report.
