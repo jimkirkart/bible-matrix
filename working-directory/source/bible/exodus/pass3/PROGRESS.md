@@ -12,9 +12,9 @@ Analyst: Claude (Opus 5.5), session_01HfwHj4BumnbFN7CxF5Buta. Branch: pass3-exod
 - [x] 4. Evaluate and make the links (217 evaluated: 203 hold, 10 completed, 3 corrected, 1 removed; 42 added; 12 observations; spans 172 checked, 0 failed)
 - [x] 5. Word senses (36 records: 21 judged, 15 open; spans 80 checked, 0 failed)
 - [x] 6. Synopses (460 records: 397 passages, 61 sections, book, book in the whole)
-- [ ] 7. Corrections
-- [ ] Closing prayer; final commit and push
+- [x] 7. Corrections (21 records; spans 47 checked, 0 failed)
+- [x] Closing prayer (recorded in notes); final commit and push
 
 ## Where I am
 
-Steps 1-6 done. Next: step 7 (corrections.jsonl).
+All steps done. Records: structure 28, expressions 40, concepts 26, subjects 458, links 69, word senses 36, synopses 460, corrections 21. Every span checked against the edition, 0 failed.
