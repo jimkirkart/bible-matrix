@@ -6,7 +6,7 @@ Helpers (outside the clone, display/serialisation only): `/home/user/analysts/nu
 - [x] Set-up, prayer at start
 - [x] Step 1: reading notes (all 36 chapters; synthesis written)
 - [x] Step 2: earlier notes read; running-log.md written (30 entries)
-- [ ] Step 3: structure, expressions, concepts, subjects
+- [x] Step 3: structure (21), expressions (62), concepts (22), subjects (301: book, 33 sections, 267 passages)
 - [ ] Step 4: links
 - [ ] Step 5: word senses
 - [ ] Step 6: synopses
