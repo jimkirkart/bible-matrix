@@ -8,15 +8,16 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md. Reading copy (Greek lines only,
 - [x] 1. Read the whole book in Greek, notes as I read (finished 2026-12-25; summary at the end of step 1 in the notes)
 - [x] 2. Read the earlier notes (pass2/work/notes.md); append disagreements to running-log.md (17 entries)
 - [x] 3. Record structure, expressions, concepts, subjects
-- [ ] 4. Evaluate the existing links (Luke as later text) and add missing links
-- [ ] 5. Word senses on which links, expressions and concepts rest
+- [x] 4. Evaluate the existing links (Luke as later text) and add missing links
+- [x] 5. Word senses on which links, expressions and concepts rest
 - [ ] 6. Synopses (passages, sections, chapters, book)
 - [ ] 7. Corrections to other fields of the matrix
 - [ ] Prayer at the close; final message
 
 ## Current position
-Step 4 finished: links.jsonl has 169 records: 135 corrected, 18 removed, 9 completed, 6 added (missing links), and one holds record (360 hold; 202 hold with direction undetermined). 724 existing links judged in all.
-Next: step 5, word senses (word-senses.jsonl), for the words that links, expressions or concepts rest on.
+Step 4 finished: links.jsonl has 169 records (135 corrected, 18 removed, 9 completed, 6 added, one holds record: 360 hold; 202 hold with direction undetermined).
+Step 5 finished: word-senses.jsonl has 54 records (WS.0001-0054), written from /home/user/analysts/luke-scratch/lk05.py (copy in work/).
+Next: step 6, synopses (synopses.jsonl), in chunks lk06a.py ... (passages in book order, then sections, chapters, book). Record fields: unit, level, range, version "Pass 3, version 1", appends_to {version: "pass2", synopsis}, synopsis, concepts, log.
 Chunk files must not use the names SYN, SENSES, CORR, STRUCT, EXPR, SUBJ, COCC for anything but records (writer reads them).
 
 ## Method of work (for resumption)
