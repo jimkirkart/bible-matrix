@@ -241,3 +241,7 @@ Every far end was read in the compact text of its book (SBLGNT or WLC/OSHB) and,
 ## Step 5: word senses
 
 39 records (Eph.P3.WS01-WS39), each with the occurrence(s), the word position in the verse (from the morphgnt copy of the SBLGNT, location only), the sense and the reason. Undecided and left open (never forced): κληρόω 1:11; περιποίησις 1:14; רָגַז Ps 4:5; πνεῦμα 1:17; πλήρωμα 1:23; σῶμα 2:16; αἰών 2:2; πρώτη 6:2; ἀληθεύω 4:15; referents of κατώτερα 4:9 and τῶν ἁγίων 2:19; οἰκονομία 3:9 judged with less certainty. Customs needing a source are marked "citation needed" (ἀρραβών, seals, adoption).
+
+## Step 6: synopses
+
+67 new versions (47 passages, 19 sections, the book), each labelled "Pass 3 v1" and appended; the Pass 2 versions stay in the matrix. Where a word or construction was left undecided in step 5 (1:23 fullness, 5:18 ἐν πνεύματι, 6:2 πρώτη, 6:24 ἐν ἀφθαρσίᾳ, 4:15 ἀληθεύοντες, 1:12 we/you, 2:15 what is annulled), the synopsis states it without deciding. The Pass 2 section S2 synopsis is not followed in saying the first half commands nothing: 2:11 has μνημονεύετε. The 5:21/5:22 hinge is carried in Eph.5.18a, Eph.5.22a and S17.
