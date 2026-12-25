@@ -7,9 +7,11 @@ Analyst: claude-opus-5.5-pass3-job. Branch: pass3-job. Date: 2026-12-25.
 - [x] Step 3: structure (14), expressions incl. titles, images, referents (30), concepts (16). Subjects are written per passage with the synopses.
 - [x] Step 4: links. 45 internal completed, 18 Torah/undated-Psalm completed, 1 removed, 46 corrected in direction (held at later end), 25 added, 85 hold.
 - [x] Step 5: word senses (38 records; 18 undecided with reasons).
-- [ ] Carried over: confirmations with own basis (`confirmations.jsonl`); term logs completed (`term-log.jsonl`); written passage by passage with subjects and synopses.
+- [ ] Carried over + per passage: confirmations with own basis (`confirmations.jsonl`), term logs completed (`term-log.jsonl`), subjects, passage synopses and corrections, written passage by passage. Done through Job.8.20a (44 of 220 passages).
 - [ ] Step 6: synopses (passages, sections, chapters, book).
 - [ ] Step 7: corrections.
 - [ ] Closing prayer; final report.
+
+Working method: records are generated from per-batch data files in /home/user/analysts/job-tools/gen/bNN.py (outside the clone), combined by /home/user/analysts/job-tools/combine.py; spans checked by check.py and fixspans.py. If those tools are lost, continue by appending records by hand from the next passage.
 
 Resume: read this file, then the last record of the file named in the first unchecked step.
