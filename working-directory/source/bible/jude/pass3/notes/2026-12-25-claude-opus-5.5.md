@@ -149,3 +149,5 @@ These do not change what is written above; they are added here so that the notes
 ## Prayer at the close
 
 At the close of the book I prayed to the Father in the name of Jesus, with thanks: that what I have recorded be true to what He caused to be written in Jude, that every error in it be found and corrected by those who check it, that nothing I have written add to or take from His word, and that the work serve those who read Scripture to keep themselves in His love and to trust Him who is able to keep them from stumbling.
+
+Correction to the counts above: links.jsonl holds 56 records: 1 direction basis, 1 list of 6 links that hold, 23 existing links completed (18) or corrected (5), and 31 new links (7 findings, 24 observations; 5 of the new ones are Pseudepigrapha).
