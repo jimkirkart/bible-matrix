@@ -145,3 +145,25 @@ The matrix holds 34 links from this book: 26 within the Song and 8 to other book
 ## Step 5. Word senses
 
 23 records in `word-senses.jsonl`. Undecided and kept open: «שַׁלְהֶבֶתְ יָה» (divine name or intensive; the edition's form lacks the mappiq of «יָהּ», and the Greek has no name); «דִּגְלוֹ» (banner or look); «לִבַּבְתִּנִי» (privative or intensive); «נַפְשִׁי» in 6.12 (subject or object); «דּוֹדִים» in 5.1 (vocative or object). A distinction from the Genesis analyst on «תְּשׁוּקָה» is recorded at WS1 and in the running log.
+
+## Step 6. Synopses and subjects
+
+`synopses.jsonl` (48): a new Pass 3 version for each of the 32 passages, 7 sections (S1-S6 with S3.1), 8 chapters and the book. Each is appended to the unit's log, and the Pass 2 version is kept. The synopses say what each unit shows of man: love's goodness, its mutuality, its exclusiveness, its own time, its seeking, its giving within marriage, and its strength as stated at 8.6-7. God is named only where the text may name him (8.6 «שַׁלְהֶבֶתְיָה», undecided), and the book synopsis says so. Where the text is obscure or the speaker unmarked (2.15, 6.11-12, 8.13), the synopsis says so and does not fill the gap.
+
+`subjects.jsonl` (39): one record for each passage and section, with the subjects named and one wording span from the edition. Every span was checked by script against the compact text, with points removed.
+
+## Step 7. Corrections
+
+`corrections.jsonl` (10):
+- The Pass 2 book frame is raised from observation to finding and widened (ST9).
+- The three inclusio records are completed with wording.
+- Three Swete readings (1.5, 8.4, 8.10) are unverifiable, and Rahlfs reads with the Masoretic text in each. They are marked citation needed (Swete is not in the library).
+- The 6.11-12 Greek readings are confirmed in Rahlfs, but the verse numbering differs from what Pass 2 reports.
+- The speaker of 8.11-12 is probably the woman (observation).
+- The Pass 2 chapter 6 synopsis wording on 6.12 is too firm.
+- The Pass 2 book "In the whole" is corrected: four relations to other books are now findings.
+- The Hosea link is removed from this end, and the verse is clarified as Hos 14.6 in Masoretic numbering.
+
+## Closing
+
+At the close of the book I prayed in thanks for the gift of the Song and of the love it shows. I asked that what was recorded be true to the text, that I be forgiven where I misread it, and that the council's readers be helped to weigh it rightly.
