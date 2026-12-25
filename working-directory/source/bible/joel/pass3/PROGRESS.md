@@ -12,5 +12,5 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md
 - [x] 4. links.jsonl (68 records: 1 holds record of 35 links, 12 handed, 11 completed or corrected, 42 added or evaluated from the earlier end, 2 notes); builder b_links.py
 - [x] 5. word-senses.jsonl (46 records for 37 words, 14 undecided); builder b_ws.py
 - [x] 6. synopses.jsonl (38: book, 14 sections, 23 passages; pass3.1 appended); builder b_syn.py
-- [ ] 7. corrections
-- [ ] Prayer at close; final report
+- [x] 7. corrections.jsonl (12 records); builder b_corr.py
+- [x] Prayer at close (recorded in notes); final report delivered to the launching session

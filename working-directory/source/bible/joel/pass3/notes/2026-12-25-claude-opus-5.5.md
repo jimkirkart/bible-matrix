@@ -182,3 +182,19 @@ synopses.jsonl has 38 records, version pass3.1, each appended to its unit's log 
 What the new versions do that the Pass 2 versions did not: they state that the army is Yhwh's own and that the plagues of Egypt are spoken of Yhwh's own land (2.1-11); they name the two grounds of the plea, Yhwh's mercy and his honour among the nations, with Moses' plea (2.12-17); they do not say that the people fasted, which the text does not narrate (2.18); they name the reversal of each lament of chapter 1 in 2.21-27 and 4.18; they name the citation of Obadiah 17 at 3.5 and the two-sided calling of 3.5; they name the turning of the summons, the vats and the day against the nations in 4.9-14; and they keep undecided what is undecided (the speaker of 1.6-7, הַמּוֹרֶה, the extent of "all flesh", the valley's name, the clause of 4.21, which the synopsis states only as far as all readings agree: Yhwh will not leave the blood unanswered).
 
 On checking the drafts against the text I corrected four statements before committing: 4.19 says the blood was shed "in their land", whose land is not said; 4.18 does not say the channels are fed by the spring; 2.3 has fire before the host, not the host as fire; and the speaker of 4.11b is not named.
+
+## Step 7. Corrections
+
+corrections.jsonl has 12 records. I read the full Pass 2 records of the 23 Joel passages (data/lp.js in the read-only matrix copy) for speaker, addressee, claim, ambiguity, divergence, flag and key terms, and the chapter synopses of the compact matrix. Errors found:
+- chapter 2 synopsis says the people fast and plead; the text does not narrate it;
+- chapter 1 synopsis names the land as addressee of 1.8, which the text leaves unnamed;
+- Joel.4.15b addressee and key terms were carried over from Joel.4.13b (sickle, winepress, decision do not occur in 4.15-17);
+- Joel.2.18a speaker should name the narrator for 2.18-19a, as its own claim does;
+- Joel.4.18b divergence and ambiguity cite Swete ἐκζητήσω at 4.21; Rahlfs reads ἐκδικήσω;
+- five fields cite Swete where Rahlfs agrees in wording (1.15a flag, 2.1b flag, 2.21a ambiguity, 4.1a divergence, where Rahlfs has ἐπιστρέψω for the field's ἐπιστρέφω): the source is restated;
+- Joel.3.5a ambiguity leaves open the source of "as Yhwh has said"; the clause is Obad 17.
+Fields left without comment are ones in which this reading found no error. Not corrected but left open: whether 2.1-11 describes the locusts of 1.4 and 2.25 or a further host (Joel.2.25a ambiguity; I judge the locust host, on 2.11 חֵילוֹ and 2.25 חֵילִי הַגָּדוֹל, but the passage is cast as coming and the text does not say "these locusts"); רְדוּ in 4.13 (the word index takes ירד "go down"; the form fits רדה "tread" as well).
+
+## Prayer at the close
+
+At the close of the book I prayed, in the name of Jesus, giving thanks to the Father for the book of Joel and for the work; I asked that whatever in these records is in error be found and corrected, that nothing I have written alter or add to His word, and that the work serve the understanding of what He has said.
