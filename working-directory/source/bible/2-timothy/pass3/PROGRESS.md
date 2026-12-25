@@ -1,0 +1,21 @@
+# 2 Timothy, Pass 3: progress
+
+Analyst: pass3 book analyst (Claude), run of 2026-12-25. Branch `pass3-2-timothy`. Clone at `/home/user/analysts/2-timothy`.
+Notes file: `pass3/notes/2026-12-25-pass3-analyst.md`.
+
+## Steps of the method
+
+- [x] Set-up: clone, branch created from pass3. Brief, Pass 3 instructions, specification of meaning and order of writing read.
+- [x] Prayer at the start of the book (recorded in notes).
+- [x] Step 1: read the whole book, own notes written
+- [ ] Step 2: earlier notes read; running log appended
+- [ ] Step 3: structure, expressions, concepts, subjects recorded
+- [ ] Step 4: links evaluated and added
+- [ ] Step 5: word senses
+- [ ] Step 6: synopses
+- [ ] Step 7: corrections
+- [ ] Prayer at the close; final commit and push
+
+## Resume notes
+
+(none yet)
