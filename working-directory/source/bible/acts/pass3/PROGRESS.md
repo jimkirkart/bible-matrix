@@ -15,7 +15,7 @@ Notes file: pass3/notes/2026-12-25-claude-opus-acts.md
 The book has 322 passages and 477 outgoing links. My step-1 notes are about 300 KB. Reading the notes and the matrix twice for each step would not fit the working memory of one session. So steps 3 (subjects, expressions, concepts), 4 (links), 5 (word senses), 6 (passage synopses) and 7 (corrections) are done together, one chapter at a time. Each chapter is read once in the matrix and once in my notes. Every record is appended to its own file, and the work is committed and pushed after each chapter. Expressions and concepts that span the book are gathered in the notes ("Pass 3 working list") and written at the end, with every occurrence found. The section and book subjects and synopses are written after the passages.
 
 ## Chapter loop (steps 3-7 per chapter): chapters finished
-- Chapters 1-2
+- Chapters 1-3
 
 ## Still to do after the loop
 - expressions.jsonl and concepts.jsonl (book-wide, from the working list)
@@ -25,3 +25,8 @@ The book has 322 passages and 477 outgoing links. My step-1 notes are about 300 
 
 ## To resume
 Read this file, then the last chapter's records (grep the passage ids in links.jsonl and subjects.jsonl). Continue with the next chapter: matrix.md section "### Acts.<ch>." and the notes section "### Acts <ch>". Helper (location only): /tmp/actsw/far.py "Book c.v-c.v; ..." prints the verses with their passage ids. If /tmp is gone, rewrite it.
+
+## Clean-up to do at the end (mechanical, by script)
+- links.jsonl: rename the key "from_" to "from" in every record.
+- links.jsonl: fill "passage" in "to" where only "ref" is given (location only, from the far book's text.md markers).
+- Validate every jsonl line parses.
