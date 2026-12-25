@@ -87,3 +87,11 @@ Read: `pass2/work/notes.md` in full (lines 1-148: prayer, chapter reading notes 
     - Gal.2.1a>L0 and Gal.5.1a>L0 are removed. Gal 5.1 is replaced by an observation.
     - Whether Gal 2 refers to the visit of Acts 15 or of Acts 11 is citation needed.
     - Undecided: 15.21; the scope of πορνεία; the referent of σκηνὴ Δαυίδ.
+
+35. **Chapter 16.**
+    - "δοῦλοι τοῦ θεοῦ τοῦ ὑψίστου" is found in the LXX only in Theodotion Dan 3.93, so it is upgraded to a link (expression).
+    - παραβιάζομαι occurs only in Luke 24.29 and Acts 16.15 (NT search).
+    - 2 Tim 1.5 becomes an observation without direction.
+    - 2 Cor 11.25 (rods) is an observation, with its reference corrected.
+    - 1Thess.2.1b>L0 and 2Cor.11.22b>L1 are removed.
+    - The "we" is not named (citation needed).

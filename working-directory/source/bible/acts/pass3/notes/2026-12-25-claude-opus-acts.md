@@ -547,4 +547,6 @@ Ch14 expressions: 'χωλὸς ἐκ κοιλίας μητρὸς αὐτοῦ' 
 
 Ch15 expressions: 'ὅσα ὁ θεὸς ἐποίησεν μετ’ αὐτῶν' (14.27; 15.4, 12; 21.19); 'τί πειράζετε' (15.10; Exod 17.2; cf. 5.9); 'ἔδοξεν τῷ πνεύματι τῷ ἁγίῳ καὶ ἡμῖν' (15.28); 'παραδοθεὶς τῇ χάριτι' (14.26; 15.40). Concepts: the condition of salvation (15.1, 5, 11); God's witness by the Spirit (15.8; cf. 5.32); no distinction (10.34; 11.12; 15.9); a people from the nations (15.14); the four abstentions (15.20, 29; 21.25); restoration of David's house (15.16; cf. 1.6; 3.21).
 
-Chapters 1-15 done in the loop (records written).
+Ch16 expressions: 'δοῦλοι τοῦ θεοῦ τοῦ ὑψίστου' (16.17; Dan Th 3.93); παραβιάζομαι (Luke 24.29; Acts 16.15); 'διήνοιξεν τὴν καρδίαν/τὸν νοῦν' (16.14; Luke 24.45); 'σωθήσῃ σὺ καὶ ὁ οἶκός σου' (11.14; 16.31); ἐργασία (16.16, 19; 19.24-25); ἐξῆλθεν twice (16.18-19). Concepts: the Spirit directing the mission (16.6-10); household conversions (10; 16.15, 31-34; 18.8); Roman citizenship and innocence before Roman law (16.37-39; 22.25-29; 23.27); the 'we' (16.10-17; 20.5-21.18; 27.1-28.16); prison openings (5.19; 12.10; 16.26).
+
+Chapters 1-16 done in the loop (records written).
