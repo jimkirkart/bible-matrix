@@ -219,3 +219,29 @@ Esther (473 BC to an open end) overlaps Psalms, Judges, 1-2 Samuel, Ruth, Prover
 
 ## Step 3 note (2026-12-25)
 Structure, expressions, concepts and subjects recorded. Checks made by script for location only: the verb נשׂא with חֵן or חֶסֶד as object stands only in Esther (2.9, 2.15, 2.17, 5.2); the construction כַּאֲשֶׁר + repeated first-person perfect stands only at Gen 43.14 and Esth 4.16; צוֹם, בְּכִי and מִסְפֵּד together stand only at Esth 4.3 and Joel 2.12; שַׂק וָאֵפֶר with יצע only at Esth 4.3 and Isa 58.5; the cry "גְּדֹלָה וּמָרָה" only at Gen 27.34 and Esth 4.1. These are locations; what they mean is argued in the records.
+
+## Steps 4-7 notes (2026-12-25)
+
+- **Links.** Of the 62 Pass 2 outgoing links, 39 hold, 15 are completed (spans or argument supplied), 8 are corrected, and none is removed. The two Pass 2 links from Daniel into Esther are reversed to Esther's end (Daniel is earlier). 17 links are added. The corrections are mostly of type: Pass 2 called several shared expressions "allusions" while its own arguments said no drawing was shown. I typed these "shared expression", which the wording demonstrates. Two links are raised to finding: Gen 43.14 (the unique construction in the same situation) and the hiphil of חרשׁ at 4.14 and 7.4 (its only two places in Esther).
+- **Word senses.** Twenty records: twelve decided and eight left open. The open ones are 7.4 הַצָּר; 8.17 מִתְיַהֲדִים; 7.8 לִכְבּוֹשׁ; 9.25 וּבְבֹאָהּ; 2.18 הֲנָחָה; 8.11 טַף וְנָשִׁים; 9.31 דִּבְרֵי הַצֹּמוֹת; and 4.14 "another place", which is decided only as "a source other than Esther". Lexicons were used only for the language: BDB (Open Scriptures) and STEPBible TBESH.
+- **Synopses.** None of the synopses names God as acting, because Esther does not. Where the text leaves the source of the turn unnamed, the synopsis says so. The Pass 2 synopsis of 3.7a ("it fell") goes beyond the Hebrew. It is marked in corrections and in the synopsis record.
+- **Corrections.** Twelve records: addressee fields (2.1a, 5.4a, 6.10a, 7.5a, 7.9a); claims that decide open questions (2.5a, 7.3a, 8.9b, 8.15a); the 3.7a synopsis; a missing subsection for 10.1-3; and the Pass 2 single-passage "inclusio" on 9.23b, which is returned because it gives no wording.
+- **Reference of facts.** The Esther record ("473 BC to open") has no signatures. Its scriptural basis is 3.7 (the twelfth year of Ahasuerus), 9.20 and 9.29-32, and I checked it against the text. The absolute year depends on which Persian king Ahasuerus was, and the text does not say. Citation needed: a historical chronology of the Persian kings, which is not in the library as read. I have not appended a signature, because this run may write only inside esther/pass3. The coordinator is told in the final report.
+
+## Questions not settled (with where an answer would come from)
+
+1. 2.6: whether "אֲשֶׁר הָגְלָה" refers to Mordecai or to Kish. The grammar allows both. Commentaries on the Hebrew of Esther would discuss it (citation needed; none read).
+2. 7.4: הַצָּר, "distress" or "adversary", and the sense of the whole clause with שֹׁוֶה and נֵזֶק.
+3. 7.8: לִכְבּוֹשׁ, sexual assault or overpowering.
+4. 8.11: whose "little ones and women" are meant.
+5. 8.17: מִתְיַהֲדִים, "became Jews" or "made themselves out to be Jews".
+6. 9.25: whether the feminine suffix of וּבְבֹאָהּ refers to Esther or to the matter.
+7. 9.24-26: whether these verses summarise Mordecai's letter or are the narrator's account. 9.31: which fasts are meant.
+8. 4.14: what "another place" is. The text does not say. Any identification needs an outside reading (citation needed: interpreters of Esther).
+9. Direction of the links with Ps 105, Malachi and Ps 85. Each overlaps Esther in the reference of facts, and the texts do not decide the direction.
+10. Whether 10.1-3 is a separate subsection (proposed as Esth.S15 in corrections).
+11. Whether the Mark analyst's Greek, which was cited from Swete, matches Swete. It matches Rahlfs (running log 17). Swete is not in the library.
+
+## Prayer at the close
+
+At the close I prayed to the Lord in the name of Jesus. I gave thanks for his word and for the book of Esther. I asked forgiveness for any error I have made in reading it or in recording it, and asked that whatever is false in this work be found and corrected. I asked that the work serve the understanding of his word and not obscure it. I asked for his kingdom and his will.
