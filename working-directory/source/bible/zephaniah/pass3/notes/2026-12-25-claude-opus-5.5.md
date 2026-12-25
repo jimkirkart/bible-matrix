@@ -209,3 +209,6 @@ Josiah's reign; idolatry in Jerusalem (Baal, host of heaven, Milcom); princes an
 ## Step 2. Earlier notes
 (See running-log.md for each disagreement and distinction.)
 
+
+## Prayer at the close
+Lord, you are righteous in the midst of your people and do no wrong. I thank you for the light of this word, which is morning by morning. Forgive what I have misread, and let what is true here serve those who seek you, the humble of the land. Amen.
