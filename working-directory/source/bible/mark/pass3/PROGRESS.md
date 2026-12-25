@@ -11,9 +11,9 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md
 - [x] Step 3: structure (31), expressions (38), concepts (28), subjects (163: 134 passages, 29 sections) written.
 - [x] Step 4: links.jsonl written: 1 holds list (323 links), 23 completed, 43 corrected, 12 removed, 49 added, 1 direction record. Running log entries 19-20 appended.
 - [x] Step 5: word-senses.jsonl written: 69 records (15 undecided).
-- [ ] Step 6: synopses.
+- [x] Step 6: synopses.jsonl written: 181 records (134 passages, 29 sections, 16 chapters, book, book in the whole of Scripture), each with the Pass 2 version it follows.
 - [ ] Step 7: corrections.
 - [ ] Prayer at close.
 
 ## Current position
-Step 5 complete. Next: step 6 (synopses.jsonl: 134 passages, 29 sections, 16 chapters, book). Scripts in /tmp/rec.
+Step 6 complete. Next: step 7 (corrections.jsonl), closing prayer, final report. Scripts in /tmp/rec.
