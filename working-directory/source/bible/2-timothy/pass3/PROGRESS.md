@@ -9,7 +9,7 @@ Notes file: `pass3/notes/2026-12-25-pass3-analyst.md`.
 - [x] Prayer at the start of the book (recorded in notes).
 - [x] Step 1: read the whole book, own notes written
 - [x] Step 2: earlier notes read; running log appended (17 entries)
-- [ ] Step 3: structure, expressions, concepts, subjects recorded
+- [x] Step 3: structure (26), expressions (46), concepts (24), subjects (37) recorded
 - [ ] Step 4: links evaluated and added
 - [ ] Step 5: word senses
 - [ ] Step 6: synopses
@@ -21,3 +21,4 @@ Notes file: `pass3/notes/2026-12-25-pass3-analyst.md`.
 (none yet)
 - Step 2 done 2026-12-25. Scratch copy of the 2Tim matrix records (read-only extract from /home/user/bible-matrix data/nt.js via git show) is at /tmp/2tim/2tim.json; regenerate with `git -C /home/user/bible-matrix show HEAD:data/nt.js` if lost. Verse lookup helper /tmp/2tim/v.sh (prints verse + gloss from other books' compact texts).
 - No Septuagint text is available (not in the source library; Pass 2 editions gone from the mount): every claim about Greek OT wording is marked citation needed.
+- Step 3 records are generated from build scripts kept in /tmp/2tim/build/*.py (content is the analyst's; scripts only serialise). If /tmp is lost, the jsonl files in pass3/ are the record; edit them directly.
