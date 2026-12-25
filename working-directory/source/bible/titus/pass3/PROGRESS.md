@@ -5,7 +5,7 @@ Branch: pass3-titus. Notes: notes/2026-12-25-claude.md.
 - [x] Set-up, prayer at start
 - [x] Step 1: whole book read; own notes written
 - [x] Step 2: earlier notes read; running log appended
-- [ ] Step 3: structure, expressions, concepts, subjects
+- [x] Step 3: structure (14), expressions (36), concepts (21), subjects (26)
 - [ ] Step 4: links evaluated and added
 - [ ] Step 5: word senses
 - [ ] Step 6: synopses
