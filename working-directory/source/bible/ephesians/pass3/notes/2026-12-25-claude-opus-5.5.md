@@ -224,3 +224,16 @@ Within the letter Scripture "speaks" (λέγει 4:8; 5:14), and Paul interprets
 6. τὸ μεσότοιχον τοῦ φραγμοῦ (2:14): whether a physical barrier is evoked; citation needed (Josephus; the temple warning inscription).
 7. Whether ἐν τοῖς ἐπουρανίοις is masculine or neuter in form cannot be told from the article; the sense "heavenly places/realms" is judged from 1:20 (Christ seated there) and 6:12 (powers there).
 8. The identity of "the prophets" in 2:20 and 3:5: New Testament prophets (paired with apostles, "now revealed to His holy apostles and prophets" 3:5; and the gifts of 4:11) or Old Testament prophets. 3:5 (ὡς νῦν ἀπεκαλύφθη) and 4:11 point to the prophets of the present; I judge that, and record it as a judgement.
+
+## Step 4: far-passage notes (links)
+
+Every far end was read in the compact text of its book (SBLGNT or WLC/OSHB) and, for the Old Testament, in Swete; every span was checked against those texts by script (location only; the Hebrew checks compare canonically ordered marks).
+
+- Old Testament far ends read: Ps 68:19 (Swete 67:19), Ps 4:5, Exod 20:12, Exod 29:18, Deut 5:16, 6:4, 10:17, 24:15, 2 Chr 19:7, Prov 23:31, Isa 11:2, 11:4, 26:19, 49:2, 52:7, 57:19, 59:17, 60:1, 63:10, Ezek 16:8-9, Song 4:7, Gen 1:27, Gen 45:5 (for λυπέω/עצב), Dan 2:19, 2:28 (Theodotion), 10:13, 10:20, Mal 3:17, Amos 5:13, Mic 5:4 (Swete 5:5), Ps 40:7 (Swete 39:7).
+- Earlier New Testament far ends read: 1 Cor 2:7-8, 6:16, 15:9-10; 1 Thess 4:3-7, 4:13, 5:4-8, 5:17-18; Rom 1:21, 1:24, 2:11, 3:24-25, 3:27, 5:1-2, 8:28-29, 12:1, 12:3, 12:5, 13:12, 13:14; 2 Cor 1:3, 1:22, 5:17-18, 5:20; Gal 2:20, 3:28, 4:4-5, 5:19, 5:21.
+- OCR misprints met in the Swete copy, recorded beside the quotations: Exod 20:12 ἴνα; Deut 24:15 αὐτῶ, κα; Isa 60:1 φωτίζον; Amos 5:13 τῶ.
+- πνεῦμα σοφίας in Swete (this form): Exod 35:31, Wis 7:7, Isa 11:2. So O13 stays an observation.
+- θώραξ with περικεφαλαία in the New Testament: only 1 Thess 5:8 and Eph 6:14/17.
+- Romans 16:25-27 is not in the project's copy (text ends at 16:24, bracketed). No claim made; unread.
+- The matrix records were re-read for the ref fields: Eph.1.11a>L1 ref 2Cor.1.21; Eph.5.1a>L1 ref Gal.2.19; Eph.6.14a>L0 ref Isa.11.5; Eph.4.4a>L0 is 1 Cor 8:4 (one God, one Lord).
+- Result: 29 links hold; 7 completed; 7 corrected; 32 direction open; 27 added; 14 observations; 1 not made (unread far end); 1 inbound direction note.
