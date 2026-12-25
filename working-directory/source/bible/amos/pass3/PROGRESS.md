@@ -11,7 +11,7 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md
 - [x] 2. Read earlier notes (pass2/work/notes.md), matrix, and all Pass 3 records on other branches naming Amos; running log appended (21 entries; commit 291e2ee)
 - [x] 3. structure (23), expressions (100: 82 expressions, 13 images, 5 titles; all spans checked by script), concepts (18), subjects (61: book, 14 sections, 46 passages). No Pass 2 boundary corrections found.
 - [x] 4. links (links.jsonl: 1 holds record for 31 Pass 2 links; 2 corrected, 1 completed, 6 reversed to the later end; 4 handed-in links evaluated and recorded from Amos; 39 further links added; 28 observations; 2 notes incl. direction). All spans checked by script.
-- [ ] 5. word-senses
+- [x] 5. word-senses (52 records; 23 marked unsettled; BDB abridged and Rahlfs cited where used; HALOT/DCH marked "citation needed")
 - [ ] 6. synopses
 - [ ] 7. corrections
 - [ ] Prayer at close; final report
