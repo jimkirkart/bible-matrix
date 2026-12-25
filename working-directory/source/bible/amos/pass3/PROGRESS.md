@@ -9,7 +9,7 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md
 - [x] Prayer at start (recorded in notes)
 - [x] 1. Read the whole book in Hebrew; notes written 1.1-9.15 with design, expressions, concepts, subjects, echoes (commit bcf77d5)
 - [x] 2. Read earlier notes (pass2/work/notes.md), matrix, and all Pass 3 records on other branches naming Amos; running log appended (21 entries; commit 291e2ee)
-- [ ] 3. structure, expressions, concepts, subjects
+- [x] 3. structure (23), expressions (100: 82 expressions, 13 images, 5 titles; all spans checked by script), concepts (18), subjects (61: book, 14 sections, 46 passages). No Pass 2 boundary corrections found.
 - [ ] 4. links
 - [ ] 5. word-senses
 - [ ] 6. synopses
