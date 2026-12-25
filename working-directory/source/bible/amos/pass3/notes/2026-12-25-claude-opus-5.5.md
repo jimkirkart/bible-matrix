@@ -229,3 +229,16 @@ Later than Amos (held at the later end; not mine): Hosea, Isaiah, Micah, Joel 4.
 - קֵץ with בוא (8.2): among the earlier books only Gen 6.13 (script search); later Ezek 7.2, 6.
 - רֹאשׁ with לַעֲנָה (6.12): the pair stands in Deut 29.17 among the earlier books; לַעֲנָה alone in Prov 5.4 (overlapping date).
 - שׁוּב עַד (4.6-11): among the earlier books Deut 4.30 and 30.2 only; then Isa 9.12 (later, וְהָעָם לֹא־שָׁב עַד־הַמַּכֵּהוּ, the same complaint), Isa 19.22; Joel 2.12 (שֻׁבוּ עָדַי); Lam 3.40. 
+
+## Steps 3-7 (same day)
+
+- Structure: 23 records (structure.jsonl). The Pass 2 records for the oracle panels, the refrain of 4.6-11, the hymns and the reversal 5.11 / 9.14 were completed; the concentric arrangement of 5.1-17 was tested and holds. No passage boundary needed correction.
+- Expressions: 100 records (82 expressions, 13 images, 5 titles), every occurrence checked by script against the compact text.
+- Concepts: 18 records. Subjects: 61 records (book, 14 sections, 46 passages).
+- Links: the 31 Pass 2 links that hold are listed in one holds record; Amos.2.6a>L0 and Amos.7.1a>L0 corrected (justification), Amos.2.9a>L1 completed (direction); six links reversed to the later end (Hosea, Joel twice, 2 Kings twice, Isaiah). The four links handed to Amos's end by the Deuteronomy, Leviticus and Job analysts were read and recorded as findings from Amos (Deut 24.12; Lev 20.3; Lev 26.5; Job 9.9); the duplicate Deut.28.20a>L2 noted. Thirty-nine further findings (among them Job 9.8 beside Job 9.9) and 28 observations added. Three links to 2 Samuel 7 carry "undetermined (overlapping dates)".
+- Word-senses: 52 records; 22 left unsettled. Synopses: 61 (pass3.1, appended). Corrections: 12.
+- The main finding of the reading: Amos speaks in the terms of the covenant sanctions of Leviticus 26 and Deuteronomy 28-30 at each stage (2.4; 4.6-11; 5.11; 5.21; 8.9; 9.4, 8) and closes with the restoration in the terms of Deut 30.3 and the blessing of Lev 26.5, reversing the futility curse (Deut 28.30 / Amos 5.11 / 9.14). The election of 3.2 is said in the words of the promise to Abraham (Gen 12.3; 18.19), and the oracle of the inescapable presence (9.2-4) reverses Ps 139.7-10.
+
+## Prayer at the close
+
+At the end of the work I prayed to the Lord, in the name of Jesus, with thanksgiving for His word in Amos and for what He showed of His justice and His faithfulness; asking forgiveness for every error in these records and that any error be found and corrected by those who check them; that nothing in this work lead anyone away from His word; and that His will be done in the use of it.
