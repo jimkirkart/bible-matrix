@@ -33,3 +33,7 @@ Earlier notes read: `pass2/work/notes.md` (Pass 2, 2026-12-16). No earlier Pass 
 13. **Greek readings.** The Pass 2 divergence fields cite "Swete". No Swete text is in the library now. I checked each Greek reading Pass 2 cites (2.7, 3.3, 3.14, 3.15, 3.16, 4.3, 4.4, 4.5, 4.8, 4.20-21) against the Rahlfs text (CCAT copy in the library); Rahlfs agrees with every one. No correction needed; the source should read Rahlfs (CCAT) where a reader checks it.
 
 14. **New Testament links into Ruth.** Matthew's Pass 3 analyst completed Matt.1.2b>L0 (Matt 1.3 Φαρὲς δὲ ἐγέννησεν τὸν Ἑσρώμ / Ruth 4.18 פֶּרֶץ הוֹלִיד אֶת־חֶצְרוֹן) and added Matt.1.2b>P3.47 (Matt 1.5 Βόες δὲ ἐγέννησεν τὸν Ἰωβὴδ ἐκ τῆς Ῥούθ / Ruth 4.13 וַיִּקַּח בֹּעַז אֶת־רוּת). I agree with both. Ruth 4.17 (וַתֵּלֶד בֵּן ... עוֹבֵד) is as apt a far end for Matt 1.5 as 4.13; no change proposed. No other New Testament Pass 3 branch records a link into Ruth (checked all 27).
+
+## 2026-12-25 · Pass 3 analyst (claude-opus-5.5) · correction to entry 13 above
+
+Entry 13 said that Rahlfs agrees with every Greek reading Pass 2 cites as "Swete". That is wrong at one point. At Ruth 3.16 Pass 2 says the Greek has ἡ δὲ εἶπεν αὐτῇ Θύγατερ "without the question מִי־אַתְּ". Rahlfs (CCAT copy) reads ἡ δὲ εἶπεν τίς εἶ θύγατερ: it has the question. I cannot check the Swete reading, since no Swete text is in the library (citation needed: Swete, The Old Testament in Greek, vol. 1, at Ruth 3.16). The other readings listed in entry 13 do agree with Rahlfs.
