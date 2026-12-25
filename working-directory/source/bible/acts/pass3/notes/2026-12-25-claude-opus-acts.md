@@ -527,4 +527,6 @@ Chapter 4. Expressions: 'λίθος ... εἰς κεφαλὴν γωνίας' (P
 
 Chapter 5. Expressions: 'φόβος μέγας' (5.5, 11; compare 19.17); 'πειράζω' with the Lord (5.9; 15.10; Exod 17:2; Deut 6:16); 'κρεμάσαντες ἐπὶ ξύλου' (5.30; 10.39; Deut 21:22); 'bring blood upon' (5.28; 18.6; 20.26; Matt 27:25 is from an overlapping book, an observation only); 'φοβέομαι τὸν λαόν' (5.26; Luke 20:19; 22:2); 'ὑπὲρ τοῦ ὀνόματος' (5.41; 9.16; 15.26; 21.13). Concepts: lying to the Spirit is lying to God (5.3-4); repentance as God's gift (5.31; 11.18); God's work cannot be overthrown (5.38-39); joy in suffering for the name (5.41).
 
-Chapters 1-5 done in the loop (records written).
+Chapter 6. Expressions: 'ὁ λόγος τοῦ θεοῦ ηὔξανεν' (6.7; 12.24; 19.20); 'αὐξάνω + πληθύνω' (6.7; 7.17; 12.24; Exod 1:7 LXX; Gen 1:28 LXX); 'πλήρης πνεύματος (καὶ σοφίας / πίστεως / χάριτος)' (6.3, 5, 8; 7.55; 11.24); 'ἐπιτίθημι τὰς χεῖρας' (6.6; 8.17; 13.3; 19.6; 28.8); 'τὰ ἔθη (Μωϋσέως)' (6.14; 15.1; 21.21; 26.3; 28.17); 'ὑπακούω τῇ πίστει' (6.7). Concepts: two services (the tables and the word); the charge against the place and the law, answered in ch. 7. Pass 2 boundary 6.11-7.1 kept: 7.1 is the question that the charge leads to, and the speech begins at 7.2.
+
+Chapters 1-6 done in the loop (records written).
