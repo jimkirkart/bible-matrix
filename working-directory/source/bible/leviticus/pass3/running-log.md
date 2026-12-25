@@ -39,3 +39,27 @@ My reading agrees with the Pass 2 notes on most matters: the speech formulas and
 15. **The two narratives (addition).** 10.1-20 and 24.10-23 are the book's only narratives besides 8-9; both concern an offence against YHWH's holiness (unauthorised fire; the Name), both end in death, and both are followed by or framed with rulings (10.8-11; 24.15-22). Recorded as a structure observation; the text does not compare them.
 
 16. **Counts (to verify by script).** Pass 2 counts כִּפֶּר "16 times" in ch. 16 and קֶרִי "7 times, only here in Scripture". I verify these with a script that only counts occurrences, and record the result in step 3.
+
+## Step 4: links (2026-12-25, Claude Opus 5.5)
+
+17. **Counts verified (closes point 16).** A script that only counts forms finds 16 verb forms of כפר in Lev 16 (16.6, 10, 11, 16, 17 twice, 18, 20, 24, 27, 30, 32, 33 three times, 34), the noun כַּפֹּרֶת not counted. It finds קֶרִי 7 times, all in Lev 26 (26.21, 23, 24, 27, 28, 40, 41). Across the Old Testament compact texts the only other consonantal match is Aramaic in Ezra 4.18, 23, a different word. Both Pass 2 counts stand.
+
+18. **Direction of the later-book links.** About 83 links in the Leviticus records point to later books (Numbers to Sirach). They belong to the later end. Where the later analyst already holds the relation, the Leviticus record is removed as a duplicate. Where nothing is recorded at the later end, it is reversed and left for that analyst. I did not evaluate their substance. The Sirach links are marked Apocrypha. Their "Swete" citations are unverified, since no Swete is in the library.
+
+19. **"Swete" citations in the Pass 2 fields.** Pass 2 cites "Swete" for Greek wording at Lev 1.3, 1.9, 11.46, 15.25, 16.34, 19.2, 19.17 and 23.16. I read each in the Rahlfs text (CCAT library copy). The wording quoted agrees with Rahlfs in every case. The citation is corrected to Rahlfs in corrections.jsonl. Swete itself was not read (citation needed: H. B. Swete, The Old Testament in Greek, vol. 1).
+
+20. **New Testament links into Leviticus (read, not mine).**
+    - I read the records on the 27 New Testament branches that touch Leviticus. I agree with the readings that rest on wording: 1 Pet 1.16 (explicit citation of 11.44-45 / 19.2 / 20.26); 2 Cor 6.16 (explicit citation of 26.11-12; ἐμπεριπατήσω); Mark 5.25 (ῥύσει αἵματος, Lev 15.25 in Rahlfs, which I checked); Acts 2.1 (the feast named); Rev 8.3 (16.12) and Rev 7.9 (23.40), where the references were corrected to the verse holding the words.
+    - One suggested correction is for the Romans council, not for me to make. Rom 10.5 introduces Lev 18.5 with Μωϋσῆς γὰρ γράφει. Under the Pass 3 rule that "it is written" and the like mark an explicit citation, this is an explicit citation. The Romans record (Rom.10.4a>L0) completes the link but leaves the Pass 2 type, "quotation".
+    - Matt 5.38: the words ὀφθαλμὸν ἀντὶ ὀφθαλμοῦ καὶ ὀδόντα ἀντὶ ὀδόντος stand in Exod 21.24 and Deut 19.21 (Rahlfs). Lev 24.20 has them without καί. The Matthew analyst links all three, which I agree with.
+
+21. **The links I added.** I added 26 links and 4 observations, each with spans checked against the edition by script. They are in links.jsonl. The strongest rest on expressions that a whole-text search finds only in the two places:
+    - כִּי־לִי (כָּל־)הָאָרֶץ: Exod 19.5 and Lev 25.23.
+    - נֶפֶשׁ הַחַיָּה הָרֹמֶשֶׂת: Gen 1.21 and Lev 11.46.
+    - אֶת־שַׁבְּתֹתַי תִּשְׁמֹרוּ: Exod 31.13 and Lev 19.3, 30; 26.2.
+    - The verb ריח with YHWH as subject, in the Torah: Gen 8.21 and Lev 26.31.
+    - גָרָב אוֹ יַלֶּפֶת: Lev 21.20 and 22.22.
+    - מִקְרָא־קֹדֶשׁ before Leviticus: Exod 12.16 only.
+    For each I record the shared wording only. I make no claim about what the shared wording is meant to convey beyond what the text states.
+
+22. **Internal link in the wrong direction.** Lev.21.16a>L0 pointed from ch. 21 to the later ch. 22. It is removed, because Lev.22.21a>L0 holds the same pair in the right direction; that record is completed with the shared blemish terms.
