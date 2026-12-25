@@ -15,8 +15,10 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md. Reading copy (Greek lines only,
 - [ ] Prayer at the close; final message
 
 ## Current position
-Step 3 finished: structure.jsonl, expressions.jsonl (expressions, images, titles), subjects.jsonl (all 262 passages, 46 sections, the book), concepts.jsonl (40 concepts built from work/concept-occ.jsonl by work/buildconcepts.py; definitions in work/concepts_def.py; completeness checked by work/concheck.py).
-Next: step 4, links. Read prep/matrix.md link by link (724 outgoing links), far ends in the other books' text.md; LXX wording via work/lxx.py.
+Step 4 in progress. Done: Acts, John, epistles, apocrypha (chunk lk01); all 312 Matthew/Mark links (chunk lk_syn: 197 hold with direction undetermined, 115 corrected or removed). work/holds.json lists every link judged ("done"), and which hold.
+Next: group B (197 internal Luke links) and group D (OT links), chapter by chapter with review.py (skips done ids); then group E missing links; then the holds record.
+Chunk files must not use the names SYN, SENSES, CORR, STRUCT, EXPR, SUBJ, COCC for anything but records (writer reads them).
+Helpers added: work/chunk.py (runs writer, then records holds/done), work/lxxnotes.py and work/farnotes.py (wording checks of Greek and Hebrew quoted in Pass 2 notes against Rahlfs and the far text.md: only 29 links have Greek runs not located in Rahlfs nearby, 22 NT/Hebrew false positives from concatenated runs).
 
 ## Method of work (for resumption)
 - Helpers: work/lk.py (location and span checking only) and work/writer.py; a scratch copy is in /home/user/analysts/luke-scratch/.
