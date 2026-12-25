@@ -11,6 +11,28 @@ def spans(obj):
         for v in obj.values(): yield from spans(v)
     elif isinstance(obj,list):
         for v in obj: yield from spans(v)
+import far as FAR, lxx as LXX, re as _re, unicodedata as _ud
+_LX={}
+def _st(x): return ''.join(c for c in _ud.normalize('NFD',x) if not _ud.combining(c)).lower().replace("'",'').replace('’','')
+def farcheck(obj):
+    if isinstance(obj,dict):
+        if 'far_ref' in obj and 'far_text' in obj:
+            fr,ft=obj['far_ref'],obj['far_text']
+            if fr.startswith('LXX '):
+                key=obj.get('lxx_file'); ref=fr[4:]
+                if key not in _LX: _LX[key]=LXX.load(key)
+                t=' '.join(_LX[key].get(ref,[]))
+                parts=[q for q in _re.split(r'\s*…\s*',ft) if q]
+                if not t or not all(_st(q) in _st(t) for q in parts): yield ('LXX',fr,ft)
+            else:
+                ab=fr.split('.')[0]; ref=fr.split('.',1)[1]
+                if ab in FAR.M:
+                    parts=[q for q in _re.split(r'\s*…\s*',ft) if q]
+                    t=FAR.load(ab)[0].get(ref)
+                    if t is None or not all(_st(q) in _st(FAR.norm(t)) for q in parts): yield ('FAR',fr,ft)
+        for v in obj.values(): yield from farcheck(v)
+    elif isinstance(obj,list):
+        for v in obj: yield from farcheck(v)
 def main(path):
     d=runpy.run_path(path)
     bad=[]
@@ -18,6 +40,8 @@ def main(path):
         for rec in d.get(name,[]):
             for r,g in spans(rec):
                 if r.count('.')==1 and r.replace('.','').isdigit() and not lk.check(r,g): bad.append((name,r,g))
+    for rec in d.get('LINKS',[]):
+        for b in farcheck(rec): bad.append(b)
     if bad:
         for b in bad: print('SPAN NOT FOUND',b)
         if '--force' not in sys.argv: sys.exit(1)
