@@ -7,7 +7,7 @@ Notes file: pass3/notes/2026-12-25-claude-opus-5.5.md. Helper scripts (location 
 - [x] Set-up: clone, branch, brief read in full (BRIEF-book-analyst.md, pass-3-instructions.md, specification-of-meaning-phase-1.md, order-of-writing.md "The order").
 - [x] Prayer at the start of the book (stated in notes).
 - [x] Step 1: read the whole book in Greek; own notes written.
-- [ ] Step 2: earlier notes read (pass2/work/notes.md); running-log entries appended.
+- [x] Step 2: earlier notes read (pass2/work/notes.md); running-log entries appended.
 - [ ] Step 3: structure, expressions, concepts, subjects records.
 - [ ] Step 4: links evaluated and added (links.jsonl).
 - [ ] Step 5: word senses (word-senses.jsonl).
@@ -16,4 +16,4 @@ Notes file: pass3/notes/2026-12-25-claude-opus-5.5.md. Helper scripts (location 
 - [ ] Prayer at the close; final report.
 
 ## Current position
-Step 2 next: read pass2/work/notes.md and write running-log.md.
+Step 3 next (matrix opened and read in full; full records extracted to /home/user/tools-eph/eph_records.json). Far ends being read with v.py / lxx.py; candidate link list is in the notes, section "Step 4 working list".
