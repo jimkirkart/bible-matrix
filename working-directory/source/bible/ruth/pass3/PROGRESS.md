@@ -11,7 +11,7 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md
 - [x] 2. Read earlier notes (pass2/work/notes.md), running log appended (14 entries)
 - [x] 3. structure.jsonl (21: all 6 Pass 2 structures completed or corrected, 14 added, 1 section added Ruth.S12 4.18-22), expressions.jsonl (55: 45 expressions, 6 titles, 4 images; every span checked by script), concepts.jsonl (15), subjects.jsonl (41: book, 12 sections, 28 passages)
 - [x] 4. links.jsonl (54 records): all 32 Pass 2 links evaluated: 11 held (one holds record), 12 completed, 5 retyped, 2 corrected (4.11a>L0 to Gen 29.31; 4.11a>L3 far end to Gen 38.8), 1 removed (3.1a>L1 Ezek 16.9), 1 downgraded to observation (4.5a>L1). 17 links added, 13 observations added, 2 note records (direction between overlapping books; Deut 23.4). Every span verified by script. Links to books of overlapping date carry direction "undetermined (overlapping dates)".
-- [ ] 5. word-senses
+- [x] 5. word-senses.jsonl (38 records): senses stated for the words the links, expressions and concepts rest on; 13 left undecided with the options and the source that would settle them (citation needed: BHQ Ruth, Bush WBC, Hubbard NICOT, HALOT, Joüon-Muraoka; none held)
 - [ ] 6. synopses
 - [ ] 7. corrections
 - [ ] Prayer at close; final report
