@@ -15,8 +15,8 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md. Reading copy (Greek lines only,
 - [ ] Prayer at the close; final message
 
 ## Current position
-Step 3, recording chapter by chapter from my notes. Done: book-level structure; chapters 1–19 (structure, expressions, subjects, concept occurrences). Chunk files c01–c09 (scratch; c08–c09 copied to work/).
-Next: 20–21 (310–337), 22 (338–365), 23–24 (366–398).
+Step 3, recording chapter by chapter from my notes. Done: book-level structure; chapters 1–21 (structure, expressions, subjects, concept occurrences). Chunk files c01–c10 (scratch; c08–c10 copied to work/).
+Next: 22 (338–365), 23–24 (366–398).
 At the end of step 3: build concepts.jsonl from work/concept-occ.jsonl (registry work/concepts-registry.json), and add title records.
 
 ## Method of work (for resumption)
