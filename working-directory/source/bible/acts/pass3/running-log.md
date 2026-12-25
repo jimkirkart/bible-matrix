@@ -161,3 +161,12 @@ Read: `pass2/work/notes.md` in full (lines 1-148: prayer, chapter reading notes 
     - Corrected to observations: 23.12a>L0, 23.25b>L2 (κράτιστος) and 23.34a>L0, all in line with Pass 2's own arguments.
     - Phil 3.5 becomes no direction.
     - Undecided: δεξιολάβος.
+
+43. **Chapter 24.**
+    - Dan 12.2: the Old Greek reads "ἀναστήσονται"; upgraded to a link of concept.
+    - Luke 14.14 reference corrected; it becomes an observation.
+    - Added: Luke 21.12-14 (defence before governors and kings) as a prediction-and-fulfilment link (expression).
+    - Added: 1 Cor 16.1-3 (collection) as an observation.
+    - Forward internal link Acts.24.22a>L0 is removed and reversed as Acts.28.30a>P3.obs1.
+    - Corrected to observations: 24.24a>L1 and 24.27a>L0.
+    - Undecided: whether προσφοράς (24.17) are offerings or the gift.

@@ -563,4 +563,6 @@ Ch22 expressions: 'Ἄνδρες ἀδελφοὶ καὶ πατέρες' (7.2; 
 
 Ch23 expressions: 'περὶ ἐλπίδος καὶ ἀναστάσεως νεκρῶν ... κρίνομαι' (23.6; 24.15, 21; 26.6-8; 28.20); 'ἀνάστασιν μὴ εἶναι' (Luke 20.27; 23.8); 'Οὐδὲν (κακὸν) εὑρίσκ- ἐν τῷ ἀνθρώπῳ τούτῳ' (Luke 23.4; 23.9); 'σε δεῖ καὶ εἰς Ῥώμην' (19.21; 23.11; 27.24); 'ἀναθέματι ἀνεθεματίσαμεν' (LXX idiom); 'ἄξιον θανάτου' with negative (Luke 23.15; 23.29; 25.11, 25; 26.31); ζητήματα τοῦ νόμου (18.15; 23.29; 25.19); κράτιστος (Luke 1.3; 23.26; 24.3; 26.25). Concepts: the Lord's night appearances to Paul (16.9; 18.9; 23.11; 27.23); Roman verdicts of innocence (18.14-15; 23.29; 25.25; 26.31-32); plots against Paul (9.23; 20.3; 23.12; 25.3).
 
-Chapters 1-23 done in the loop (records written).
+Ch24 expressions: 'εὑρόντες τὸν ἄνδρα τοῦτον' (Luke 23.2; 24.5); αἵρεσις (5.17; 15.5; 24.5, 14; 26.5; 28.22); ἡ ὁδός (24.14, 22); 'τοῖς κατὰ τὸν νόμον καὶ ... προφήταις γεγραμμένοις' (Luke 24.44; 24.14; 28.23); 'ἀνάστασιν ... δικαίων τε καὶ ἀδίκων' (Dan 12.2; Luke 14.14); 'ἀπολογοῦμαι' + ἡγεμών (Luke 21.12-14; 24.10); 'κρίμα τὸ μέλλον' (17.31; 24.25); 'χάριτα καταθέσθαι τοῖς Ἰουδαίοις' (24.27; 25.9). Concepts: the defence before governors and kings (Luke 21.12; 9.15); the Way as continuity with the fathers, law and prophets; the collection (Rom 15; 1 Cor 16; 24.17); rulers pleasing the Jews (12.3; 24.27; 25.9).
+
+Chapters 1-24 done in the loop (records written).
