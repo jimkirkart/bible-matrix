@@ -8,8 +8,8 @@ Analyst: Claude (Opus 5.5), session_01HfwHj4BumnbFN7CxF5Buta. Branch: pass3-2-ch
 - [x] Opening prayer (recorded in notes).
 - [x] 1. Read the whole book first (own notes): all 36 chapters read; notes written
 - [x] 2. Read the earlier notes; append to running-log.md (10 entries)
-- [ ] 3. Record structure, expressions, concepts, subjects
-- [ ] 4. Evaluate and make the links
+- [x] 3. Record structure, expressions, concepts, subjects: structure.jsonl 20, expressions.jsonl 15, concepts.jsonl 10, subjects.jsonl 303 (272 passages, 31 sections); running log 19-26
+- [x] 4. Evaluate and make the links: links.jsonl 288 records (LK001 hold list of 226; 186 completed, 49 corrected, 3 removed, 24 added); running log 11-18
 - [ ] 5. Word senses
 - [ ] 6. Synopses
 - [ ] 7. Corrections
@@ -17,4 +17,4 @@ Analyst: Claude (Opus 5.5), session_01HfwHj4BumnbFN7CxF5Buta. Branch: pass3-2-ch
 
 ## Where I am
 
-Steps 1-2 done. Next: step 3 (structure, expressions, concepts, subjects); first open matrix.md.
+Steps 1-4 done (step 4 was done before step 3, because the link reasons cite structure ids that step 3 then created with those ids). All spans checked against the edition and compact texts: 0 bad. Next: step 5 (word senses), then 6 and 7.

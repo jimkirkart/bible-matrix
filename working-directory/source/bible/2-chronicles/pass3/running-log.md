@@ -43,3 +43,21 @@ Read after my own step-1 notes (`notes/2026-12-25-claude.md`) were written: the 
 17. **NT branches, links into 2 Chronicles (read, not evaluated).** Matthew (28.20, downgraded to observation), Ephesians and Colossians (to 19.7: no partiality with YHWH), 1 Thessalonians (to 36.16: the prophets mocked, then wrath to the full), James (to 7.14) and Hebrews (11.35, downgraded) all agree with my reading of the near end in 2 Chronicles. Mark 13.8 to 15.6: the Mark analyst joins ἔθνος ἐπ᾽ ἔθνος to גּוֹי־בְּגוֹי. I note, for that analyst, that Mark's second member, βασιλεία ἐπὶ βασιλείαν, answers Isa 19.2 (עִיר בְּעִיר מַמְלָכָה בְּמַמְלָכָה), which also has "city against city" as 2 Chr 15.6 does. Addition offered, not a disagreement.
 
 18. **Pass 2 reference fields.** In about 140 links the verse in the "ref" field is the head of the far passage, not the verse where the cited words stand. For the links I completed or corrected, the spans give the exact verse. The rest are listed in corrections record 2Chr.P3.CR01.
+
+## Step 3: structure, expressions, concepts, subjects (2026-12-25)
+
+19. **Pass 2 structure "inclusio" 1.1a / 36.22a (observation).** Confirmed as a finding (2Chr.P3.ST01). The frame rests on three things together, not on the phrase alone: יְהוָה אֱלֹהָיו עִמּוֹ at the first and last verse, the building of the house near each end, and a foreign king naming YHWH near each end. The phrase also stands at 15.9 (of Asa) and Num 23.21, as Pass 2 notes. The direction against Ezra 1.1-3 is left open (ST17). Agreement, with the status raised.
+
+20. **Pass 2 structure "parallel panels" before a הָמוֹן (14.10a, 20.10a, 32.6a; observation).** Confirmed as a finding (ST09). I add Abijah's battle (13.8 וְאַתֶּם הָמוֹן רָב, with נִשְׁעֲנוּ at 13.18) and the other Jehoshaphat passages that use the word (20.2, 15). Hanani's recall at 16.8 uses חַיִל לָרֹב, not הָמוֹן; it is cited for the matter and the word is named so. Addition.
+
+21. **Pass 2 structure on 7.14 and its later uses (observation).** Confirmed as a finding (ST04). The later passages use the same verbs (כנע niphal, and רפא at 30.20), and 36.16 denies the healing of 7.14 in the same root (עַד־לְאֵין מַרְפֵּא). I add 36.14a to the passages. Agreement, with the status raised and one passage added.
+
+22. **Pass 2 structure on Josiah's death in Ahab's wording (observation).** Confirmed as a finding (ST13). The match is in three forms (הִתְחַפֵּשׂ; כִּי הָחֳלֵיתִי; the refusal to listen). I add חֲדַל־לְךָ (25.16 and 35.21). Agreement, with the status raised.
+
+23. **Pass 2 structure on reigns with a faithful phase and a turn (observation).** Confirmed as a finding (ST07), on the text's own time phrases and the shared וּכְחֶזְקָתוֹ (12.1; 26.16). Manasseh's reversed pattern is recorded separately (ST08). Agreement, with the status raised.
+
+24. **Pass 2 section S27 (32.1-32.23) and its summary.** The summary includes the king's "later pride and testing", which stand in 32.24-31. Either the range or the summary is wrong. 32.24 opens with a new time phrase (בַּיָּמִים הָהֵם), so I hold that the range is right and the summary goes beyond it. Recorded in ST16 and in the corrections. Disagreement.
+
+25. **Pass 2 structures "inclusio" 1.18a / 2.16a (finding) and 1.18a / 8.14a (observation).** The first is confirmed (ST19). The second is raised to a finding on the matter, purpose and completion of the one house, with the wording difference stated (ST20). Agreement on the first; on the second, the status is raised.
+
+26. **Citation formulas without a fixed text.** Recorded as open, citation needed (ST14), as entry 16 says. Pass 2 linked none of these to a single text, and I make no link.
