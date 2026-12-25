@@ -17,4 +17,4 @@ Analyst: Claude (Opus 5.5), session_01HfwHj4BumnbFN7CxF5Buta. Branch: pass3-deut
 
 ## Where I am
 
-Step 1: reading text.md in chunks of lines; reading heb.txt (Hebrew-only extract of text.md at /home/user/analysts/deut-scratch/heb.txt, 1249 lines). Notes written through 24.15; next: heb.txt line 846 (24.16).
+Step 1: reading text.md in chunks of lines; reading heb.txt (Hebrew-only extract of text.md at /home/user/analysts/deut-scratch/heb.txt, 1249 lines). Notes written through 28.63; next: heb.txt line 1016 (28.64).
