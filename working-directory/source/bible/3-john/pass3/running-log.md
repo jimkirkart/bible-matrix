@@ -30,3 +30,9 @@ Earlier notes read after my own notes were written: the Pass 2 notes (`pass2/wor
 
 12. **The authorship record's English rendering of 1.9.** Pass 2 noted that the authorship record renders 1.9 as "does not accept what we say", where the Greek οὐκ ἐπιδέχεται ἡμᾶς has persons as its object. I agree and add nothing. The record is outside this book's pass3 folder, so the correction stays as Pass 2 logged it.
 
+
+## 2026-12-25, Pass 3 book analyst (claude-opus-5.5), after step 4
+
+13. **"For the name" and Acts 5.41.** Pass 2 rejected the relation of 3 John 7 and Acts 5.41 as "usage only", because nothing shows that 3 John draws on Acts. I agree that nothing shows it. I distinguish: the absolute ὑπὲρ τοῦ ὀνόματος is exact at both places and is said of men who went out or suffered for the name. I record it as an observation (links.jsonl 3John.P3.LK13), so that the word study of the expression takes it up. The record states that Acts 5.40 ("the name of Jesus") must not decide whose name 3 John 7 means. 3 John leaves that open.
+
+14. **The usage notes of Pass 2 that became records.** Pass 2 listed, as usage only, προπέμπω, ἀξίως τοῦ θεοῦ, ἐθνικός, μιμέομαι and συνεργός. I turned ἀξίως τοῦ θεοῦ into a link of shared expression with 1 Thess 2.12 (3John.P3.LK09). Search of the compact New Testament texts finds the phrase only at these two places, and in both God's worth is the measure of conduct. The others are entered as word senses or in the "elsewhere" lists of the expressions, not as links.
