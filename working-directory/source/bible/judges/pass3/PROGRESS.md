@@ -7,7 +7,7 @@ Helper copies (display only, outside the clone): `/home/user/analysts/judges-too
 - [x] Step 1: reading notes (whole book in Hebrew, before matrix)
 - [x] Step 2: earlier notes read; running log (13 entries)
 - [x] Step 3: structure (24), expressions (49), concepts (25), subjects (282: book, 19 sections, 21 chapters, 241 passages)
-- [ ] Step 4: links.jsonl
+- [x] Step 4: links.jsonl (82 records: direction basis; 1 holds record listing 130 links; 17 complete and 4 correct; 59 added)
 - [ ] Step 5: word-senses.jsonl
 - [ ] Step 6: synopses.jsonl
 - [ ] Step 7: corrections.jsonl
