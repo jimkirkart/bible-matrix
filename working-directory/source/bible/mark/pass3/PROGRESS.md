@@ -16,4 +16,4 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md
 - [ ] Prayer at close.
 
 ## Current position
-Step 1: chapters 1-3 read and noted; next 4.1 (line 139 of grep -v "   = " text).
+Step 1: chapters 1-9 read and noted; next 10.1 (line 448 of Greek-only file made by: grep -v "^   = " prep/text.md | grep -v "^$").
