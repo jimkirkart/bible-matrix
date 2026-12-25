@@ -442,3 +442,11 @@ Read from `pass3/prep/text.md` (WLC with the TAHOT word-for-word line). I have n
 
 **Subjects:** listed per passage in subjects.jsonl.
 
+
+## Step 3. Structure, expressions, concepts, subjects, titles, images
+
+Written to the record files. Points of method:
+- Every Hebrew quotation in the records was checked by script against the compact texts (location only); patterns that failed were corrected from the verse read in full (ketiv forms: 4.16 אתי, 17.13 נביאו, 17.16 שנים, 21.12 שמעיו; Isa 42.24 למשוסה; Ezek 29.4 חחיים).
+- Corrections made while writing, to avoid false claims: the formula 'lay with his fathers' is not used of Jeroboam II as a murdered king (he was not murdered); the widow of 4.1 is not named in the text (no identification with Obadiah); רַב־שָׁקֵה has no article anywhere in the text.
+- Pass 2 structures: all hold except the 'inclusio' 1.2b/22.11a, recorded as a contrast (observation), ST18.
+- Six intra-book structural/repetition links in the matrix point forward; noted for step 4.
