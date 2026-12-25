@@ -7,10 +7,12 @@ Helper (display only, outside the clone): `/home/user/analysts/1-kings-tools/heb
 - [x] Step 1: reading notes (all 22 chapters read; synthesis written)
 - [x] Step 2: earlier notes read (Pass 2 notes, matrix, NT Pass 3 links into 1 Kings); running-log.md written (22 entries)
 - [x] Step 3: structure.jsonl (36), expressions.jsonl (76), concepts.jsonl (22), subjects.jsonl (317: book, 43 sections, 273 passages). No Pass 2 passage or section boundary found wrong.
-- [ ] Step 4: links.jsonl
+- [x] Step 4: links.jsonl (230 records: direction basis, hold list of 35, 124 completed, 52 corrected, 9 removed, 43 added; all 192 outbound links accounted for; 28 Pass 2 links from earlier books into 1 Kings reversed or removed; 0 span failures)
 - [ ] Step 5: word-senses.jsonl
 - [ ] Step 6: synopses.jsonl
 - [ ] Step 7: corrections.jsonl
 - [ ] Prayer at close; final report
 
 Helpers (outside the clone, display/locate only): `/home/user/analysts/1-kings-tools/parse_matrix.py` (matrix.md to matrix.json: passages, synopses, links), `/home/user/analysts/1-kings-tools/lxx.py CH:V ...` (prints Rahlfs 3 Kgdms verses from the CCAT library copy).
+
+Step 4 generator: `/home/user/analysts/1-kings-tools/gen/links*.py` (serialisation and span checks; `locate.py` lists where a note's words occur at both ends).
