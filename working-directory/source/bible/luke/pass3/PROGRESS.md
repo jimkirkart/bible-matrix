@@ -5,7 +5,7 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md. Reading copy (Greek lines only,
 
 ## Steps of the method
 - [x] 0. Set-up; prayer at the start of the book (recorded in the notes)
-- [ ] 1. Read the whole book in Greek, notes as I read
+- [x] 1. Read the whole book in Greek, notes as I read (finished 2026-12-25; summary at the end of step 1 in the notes)
 - [ ] 2. Read the earlier notes (pass2/work/notes.md); append disagreements to running-log.md
 - [ ] 3. Record structure, expressions, concepts, subjects
 - [ ] 4. Evaluate the existing links (Luke as later text) and add missing links
@@ -15,4 +15,4 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md. Reading copy (Greek lines only,
 - [ ] Prayer at the close; final message
 
 ## Current position
-Step 1: chapters 1–22 read and noted (reading copy to line 1281). Next: 23.1 (line 1282).
+Step 2: read pass2/work/notes.md and append disagreements to running-log.md.
