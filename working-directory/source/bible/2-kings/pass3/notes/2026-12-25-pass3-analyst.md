@@ -472,3 +472,21 @@ Not linked, with reason: 2.24 / Lev 26.22 (no shared word); 16.10 / Exod 25.9 (�
 13 records. Speaker fields: 1.13a, 7.1a, 20.16a, 14.8a, 5.17a (passages with more than one speaker, where Pass 2 named one), 18.26a (addressee of a narrator passage). Claims: 1.5a (בַּעַל שֵׂעָר allows a hairy man or a hair garment), 8.7a (only the qere given), 8.14a (Hazael named as killer where the verse names no one), 19.21a (מָצוֹר taken as Egypt), 16.10a (לְבַקֵּר given one sense). Structure: the Pass 2 inclusio 1.2b/22.11a. Links: the six 2 Chronicles links (direction).
 
 While checking the claims I found two errors of my own in the step 6 synopses and corrected them before this commit: 1.5a had said "hairy garment" (the text allows either reading), and 12.20a had named Joash's killer "Jozacar" where the text read here has יוֹזָבָד (Jozabad). The 8.14a synopsis was written from the verse and names no one.
+
+## Close
+
+Closing prayer: I thanked God for his word in this book and asked that what I have written say no more and no less than the text says, that my errors be found and corrected by those who come after, and that the work serve those who read his word.
+
+Questions not settled, each with where a citation would come from (none of these sources is in the library, so no claim is made either way):
+- Chronology: 1.17 against 3.1 and 8.16; 8.25 against 9.29; 15.30 against 15.33 and 17.1; Amaziah's fifteen years (14.17). Citation needed: a study of the regnal numbers of Kings (e.g. E. R. Thiele).
+- 3.19 against Deut 20.19 (the felling of good trees); 3.27 (whose wrath). Citation needed: a commentary on 2 Kgs 3.
+- 6.33 (who speaks). 8.10 (ketiv against qere). 8.11 (who is ashamed). 8.15 (who spread the cloth). Citation needed: a commentary on 2 Kgs 6-8; a text-critical commentary for 8.10.
+- 8.19 נִיר; 11.12 הָעֵדוּת; 14.26 עָצוּר וְעָזוּב; 15.10 קָבָל־עָם; 16.15 לְבַקֵּר; 17.9 וַיְחַפְּאוּ; 19.24 מָצוֹר; 23.7 הַקְּדֵשִׁים; 1.8 בַּעַל שֵׂעָר; 1.2 Baal-zebub. Citation needed: a Hebrew lexicon (HALOT or BDB) and a text-critical commentary.
+- 14.28 'to Judah in Israel'. Citation needed: a commentary on 2 Kgs 14.28.
+- 17.21 (who tore Israel from David's house); 17.33 against 17.34; 17.40 (who 'they' are). Citation needed: a commentary on 2 Kgs 17.
+- 18.4 (who named Nehushtan); 18.17 the Assyrian titles. Citation needed: a commentary; an Assyrian dictionary (e.g. the Chicago Assyrian Dictionary).
+- 22.20 'in peace' against 23.29; 23.25 against 23.26; the identity of the book found in the temple. Citation needed: a commentary on 2 Kgs 22-23; a history of the study of Deuteronomy.
+- 25.17 (capital of three cubits) against 1 Kgs 7.16 (five cubits). Citation needed: a commentary on 2 Kgs 25.17 or 1 Kgs 7.
+- 8.4 (Gehazi at court after 5.27). The text does not say; no claim.
+- Isa 36-39 and 2 Kgs 18-20: which text drew on which. Citation needed: a critical commentary on either.
+- Isa 40-66 direction against 2 Kings; Jer 39-44 and 52 direction. Citation needed: an introduction to Isaiah; to Jeremiah.

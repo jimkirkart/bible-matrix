@@ -14,7 +14,7 @@ Brief: `working-directory/instructions/pass3/BRIEF-book-analyst.md`.
 - [x] Step 5. word-senses.jsonl (43 records; builder /tmp/p3w/ws.py).
 - [x] Step 6. synopses.jsonl (242: 194 passages, 22 sections, 25 chapters, book; sources /tmp/p3w/syn1-6.txt).
 - [x] Step 7. corrections.jsonl (13 records; builder /tmp/p3w/cr.py).
-- [ ] Closing prayer; final report.
+- [x] Closing prayer (notes, "Close"); open questions listed with where citations would come from; final report delivered to the coordinator.
 
 ## Resume notes
 
