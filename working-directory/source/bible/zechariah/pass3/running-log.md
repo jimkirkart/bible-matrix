@@ -37,3 +37,11 @@ Earlier notes read: `pass2/work/notes.md` (Pass 2, 2026-12-16). No earlier Pass 
 15. **Matrix speaker fields of the vision reports.** Disagreement: Zech.5.1a gives the speaker as "god (YHWH)" and Zech.5.5b and Zech.4.11a as "other_being". Each passage is the prophet's first-person report (5.1 וָאָשׁוּב וָאֶשָּׂא עֵינַי; 5.9 וָאֶשָּׂא עֵינַי; 4.11 וָאַעַן וָאֹמַר), with the angel's and Yhwh's words reported inside it, as in Zech.2.1a, 2.5a and 6.1b, which Pass 2 gives as the prophet's. Corrected in corrections.jsonl.
 
 16. **The authorship record's word "rejection" for ch.11 (Pass 2's note).** Distinction: Pass 2 rightly tested it. I find the text does show rejection in its own terms: "their soul loathed me" (11.8 וְגַם־נַפְשָׁם בָּחֲלָה בִי) and the price "at which I was valued by them" (11.13). I use the text's words in the synopses ("loathed", "valued at thirty pieces of silver") rather than a summary word.
+
+## 2026-12-25 · Pass 3 analyst (claude-opus-5.5) · step 3 (structure, expressions, concepts, subjects)
+
+17. **Correction to my own entry 3 above, and to my notes §1.6 point 4.** The count of בַּיּוֹם הַהוּא in chapters 1-11 is five, not four: 2.15, 3.10, 9.16 (of a coming day), 6.10 (the day of the command to go to Josiah's house) and 11.11 (the day the staff was broken). I had missed 6.10. The count in 12.3-14.21 (17) stands. The structure record Zech.S3.19 gives the corrected count. The earlier entry is left as written.
+
+18. **Pass 2 structure 11 (the shepherd sayings).** Completed in Zech.S3.21 with Zech.11.1a added to its passages: 11.3 קוֹל יִלְלַת הָרֹעִים belongs to the sequence.
+
+19. **Pass 2 passage and section boundaries.** I found no boundary that the wording shows to be wrong. Two notes: (a) 4.10b answers 4.4 and is kept in Zech.4.8a (structure Zech.S3.9); (b) Zech.13.7a (13.7-9) belongs to the section Zech.S14 but to neither of its subsections (S15 12.1-13.6; S16 14.1-21). That is a choice of Pass 2 that the text allows (13.7-9 is a poem of its own, addressed to the sword), and I make no correction.

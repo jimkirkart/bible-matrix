@@ -215,3 +215,7 @@ These are leads from reading only. Each will be read at the far end before a lin
 12. 13.7 "my shepherd": the good or the worthless shepherd.
 13. 14.6 יקפאון (ketiv/qere).
 14. 14.21 כְנַעֲנִי: Canaanite or trader.
+
+## Step 3. The new layer (recorded)
+
+Written to structure.jsonl (27 records: the 11 Pass 2 structures completed, one of them raised from observation to finding; 13 added findings; 3 observations), expressions.jsonl (141: 117 expressions, 14 titles, 10 images), concepts.jsonl (24) and subjects.jsonl (69: book, 16 sections, 52 passages). Every Hebrew span and every quoted far-end wording in these files was checked against the compact edition texts by script (`rec.py`, `verified` flags all true). The occurrence lists of the frequent formulas (כֹּה אָמַר, נְאֻם, יְהוָה צְבָאוֹת, בַּיּוֹם הַהוּא, הַמַּלְאָךְ הַדֹּבֵר בִּי) were made by script as lists of places; their meaning was judged by reading. One correction to §1.6 point 4: "on that day" occurs five times in chs.1-11 (2.15; 3.10; 6.10; 9.16; 11.11), not four.
