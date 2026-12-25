@@ -15,4 +15,11 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md. Reading copy (Greek lines only,
 - [ ] Prayer at the close; final message
 
 ## Current position
-Step 3: record structure, expressions, concepts, subjects (from the notes; matrix.md read for passage ids and Pass 2 boundaries).
+Step 3, recording chapter by chapter from my notes. Done: book-level structure; chapters 1–2 (structure, expressions, subjects, concept occurrences).
+Next: chapters 3–4 (notes lines 70–111), then 5–6, 7–8, 9, 10–11, 12–13, 14–17, 18–19, 20–21, 22, 23–24.
+At the end of step 3: build concepts.jsonl from work/concept-occ.jsonl (registry work/concepts-registry.json), and add title records.
+
+## Method of work (for resumption)
+- Helpers: work/lk.py (location and span checking only) and work/writer.py; a scratch copy is in /home/user/analysts/luke-scratch/.
+- Each chunk is a python file of record lists (STRUCT, EXPR, SUBJ, COCC, LINKS, SENSES, SYN, CORR), kept in /home/user/analysts/luke-scratch/cNN.py. `python3 writer.py cNN.py` checks every Luke Greek span against the edition and appends with ids.
+- Concept occurrences are in work/concept-occ.jsonl (fields c, passage, ref, greek, basis, how).
