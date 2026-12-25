@@ -8,8 +8,8 @@ Notes file: `notes/2026-12-25-claude-opus-5.5.md`.
 |---|---|
 | 0. Prayer at the start of the book | done (recorded in notes) |
 | 1. Read the whole book, own notes | done |
-| 2. Read earlier notes, running log | in progress |
-| 3. Structure, expressions, concepts, subjects | not started |
+| 2. Read earlier notes, running log | done |
+| 3. Structure, expressions, concepts, subjects | in progress |
 | 4. Links: evaluate existing, add missing | not started |
 | 5. Word senses | not started |
 | 6. Synopses | not started |
