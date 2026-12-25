@@ -11,10 +11,10 @@ Branch: `pass3-proverbs`. Clone: `/home/user/analysts/proverbs`. Scratch (not in
 - [x] Step 3. structure (23), expressions (26), concepts (15), titles (9), images (19). Subjects are written with the synopses (step 6).
 - [x] Step 4. links.jsonl (350 existing outbound links: 242 internal, 108 to other books): 288 hold; 91 records (31 corrected, 29 added, 20 removed, 7 completed, 4 deferred).
 - [ ] Step 5. word-senses.jsonl.
-- [ ] Step 6. synopses.jsonl (594 passages, 31 sections, 31 chapters, book).
+- [x] Step 6. synopses.jsonl (656) and subjects.jsonl (624).
 - [ ] Step 7. corrections.jsonl.
 - [ ] Closing prayer; final report.
 
 ## Where I am
 
-Step 6 in progress: subjects + synopses written for passages of chs. 1-15 (227 passages). Generator data in /home/user/analysts/proverbs-tools/syn*.py (outside repo), built by build_syn.py. Next: chs. 16-31, then 31 sections, 31 chapters, book; then step 5 word-senses, step 7 corrections.
+Step 6 done: subjects (624: 593 passages + 31 sections) and synopses (656: 593 passages, 31 sections, 31 chapters, book). Prov.24.23a (empty duplicate) has none; see corrections. Next: step 5 word-senses, step 7 corrections, closing.
