@@ -8,10 +8,13 @@ Notes file: notes/2026-12-25-claude-opus-5.5.md
 ## Method steps
 - [x] Prayer at start (recorded in notes)
 - [x] 1. Read the whole book in Hebrew, notes written 1.1-14.10 with design, expressions, concepts, subjects, echoes
-- [ ] 2. Read earlier notes, running log
-- [ ] 3. structure, expressions, concepts, subjects
-- [ ] 4. links
+- [x] 2. Read earlier notes (Pass 2 notes, outbound-notes, rejected; other analysts' links into Hosea), running-log.md written
+- [x] 3. structure.jsonl (21: 10 Pass 2 evaluated as Hos.P2S.1-10, 11 added as Hos.P3S.1-11), expressions.jsonl (58), concepts.jsonl (19), subjects.jsonl (97: book, 18 sections, 78 passages). Generators: hosea-tools/build_structure.py, build_expr.py, build_concepts.py, build_subjects.py
+- [x] 4. links.jsonl (81 records; generator hosea-tools/build_links.py; all 106 Pass 2 outbound links accounted for)
 - [ ] 5. word-senses
 - [ ] 6. synopses
 - [ ] 7. corrections
 - [ ] Prayer at close; final report
+
+## Next
+Step 5 word-senses (generator hosea-tools/build_ws.py, to be written). Then synopses (97 units), corrections, closing prayer note, final report.
