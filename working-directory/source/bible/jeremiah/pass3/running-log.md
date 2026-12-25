@@ -61,3 +61,23 @@ All 318 links of Pass 2 in which Jeremiah stands as the later text have been rea
 ## 2026-12-25, Pass 3 book analyst (Jeremiah): step 6, synopses and subjects
 
 24. **Synopses written for every unit.** I wrote new versions for the book (and the book in the whole of Scripture), the 24 sections of the matrix, the 52 chapters and all 403 passages: 481 synopsis records, appended as version "pass3.1 (2026-12-25)" with log "append". Earlier versions are not touched. Subjects were written for the same 480 units. Where I depart from Pass 2 in substance: (a) at 23.33 I follow the reading 'you are the burden' (Rahlfs, item 22); (b) at 24.1-10 the choice of the exiles is stated as YHWH's gift of a heart, which is the centre of the passage, more than the judgment of those who stayed; (c) at 31.31-34 the new covenant's newness is stated from the text's own definition (not like the covenant, the torah on the heart, knowledge for all, forgiveness); (d) the book synopsis names man's deceitful heart (17.9) and God's gift of the heart (24.7; 31.33; 32.39) as the axis of the book's teaching on man; (e) Jer 52 is described as an appendix drawn from the record of Kings (item 13).
+
+## 2026-12-25, Pass 3 book analyst (Jeremiah): step 7, corrections; close
+
+25. **Step 7: corrections.jsonl (77 records).** Corrections to links are in links.jsonl (step 4) and are not repeated here. The rest fall into four groups.
+(a) Pass 2 claims about the Greek that Rahlfs contradicts (8 records):
+- 23.30-31 is present in the Greek; Pass 2 said it was absent.
+- 39.1 and 52.4 give the ninth year and the tenth month, as the Hebrew does; Pass 2 said the Greek has the ninth month.
+- At 48.1 the Greek has «Αμαθ καὶ ἡττήθη»; Pass 2 had «Ἁμὰθ καὶ Ἁγάθ».
+- At 51.27 the Greek names Ararat and the Ashkenazites, and reads «מִנִּי» as «παρ' ἐμοῦ».
+- Verse numbers corrected to Rahlfs: the cup list is 32.18-26; the date of the Elam oracle is at 25.20; the order at 10.9 is 10.4, 10.9, 10.5.
+
+(b) Readings Pass 2 left "reported, not checked" because of gaps in the Brenton file. I have now checked them in Rahlfs, and every one is confirmed (9 records): 30.22, 31.32, 31.35-37 (order), 36.26, 46.26, 48.40b-41, 48.45-47, 51.41, and 51.59, 64.
+
+(c) Notes that cited Swete, where the reading stands in Rahlfs (57 records, plus 1 for the ambiguity field of 44.15b). The source is replaced.
+
+(d) Jer.44.15b (3 records): the claim, the heb span and the topics. The unit runs to 44.19, but its record left out the vow to the queen of heaven, the people's argument from their plenty and their loss, and the women's word about their husbands.
+
+No other field is corrected. Every field without a correction is one in which this reading found no error; it is not a field the matrix has proved.
+
+26. **Closing prayer.** At the close I gave thanks for the word of YHWH given through Jeremiah, and for the new covenant promised in it. I asked that what has been written here bring in no error or change to His word. I asked that any error in it be found and corrected by those who come after, and that the work serve the understanding of His word and not replace it.

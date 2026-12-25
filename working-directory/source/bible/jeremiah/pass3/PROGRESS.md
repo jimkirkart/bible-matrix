@@ -12,9 +12,9 @@ Branch: `pass3-jeremiah`. Clone: `/home/user/analysts/jeremiah`. Helpers (not in
 - [x] Step 4. links.jsonl (LK0 holds 85; completed 174, corrected 51, removed 8, added 68).
 - [x] Step 5. word-senses.jsonl (27).
 - [x] Step 6. synopses.jsonl (481: book, book-in-whole, 24 sections, 52 chapters, 403 passages) and subjects.jsonl (480).
-- [ ] Step 7. corrections.jsonl.
-- [ ] Closing prayer; final report.
+- [x] Step 7. corrections.jsonl (77).
+- [x] Closing prayer (stated in notes and running-log item 26); final report.
 
 ## Where I am
 
-Steps 1-4 complete (structure 23, expressions 23, concepts 17, links 302 records, word-senses 27). Greek checked in Rahlfs (CCAT, local copy). Synopses and subjects done. Next: Step 7 (corrections).
+Steps 1-4 complete (structure 23, expressions 23, concepts 17, links 302 records, word-senses 27). Greek checked in Rahlfs (CCAT, local copy). Synopses and subjects done. Step 7 done (77 corrections). Book complete.
