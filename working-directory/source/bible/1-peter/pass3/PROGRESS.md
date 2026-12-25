@@ -8,8 +8,8 @@ Notes file: `pass3/notes/2026-12-25-claude-opus-5-5.md`. LXX lookup helper (word
 - [x] Prayer at the start (stated in notes).
 - [x] Step 1. Whole book read in Greek; notes 1.1-1.9 written before opening matrix or earlier notes.
 - [x] Step 2. Earlier notes read (pass2/work/notes.md, entries, rejected, outbound notes); running log entries 1-20 appended.
-- [x] Step 3. structure.jsonl (18), expressions.jsonl (37), concepts.jsonl (25), subjects.jsonl (41: book, 12 sections, 28 passages). Generators: /home/user/tools-1pet/gen/step3a-c.py (serialise hand-written records). Span checker: /home/user/tools-1pet/checkspans.py (all spans ok).
-- [ ] Step 4. Links evaluated and added.
+- [x] Step 3. structure.jsonl (18; ST19 added in step 4), expressions.jsonl (37; EX38 added in step 4), concepts.jsonl (25), subjects.jsonl (41: book, 12 sections, 28 passages). Generators: /home/user/tools-1pet/gen/step3a-c.py (serialise hand-written records). Span checker: /home/user/tools-1pet/checkspans.py (all spans ok).
+- [x] Step 4. links.jsonl (38 records): LK00 lists 29 links that hold; 13 existing links corrected, completed or removed (LK01-LK13); 3 lost Pass 2 links restored (LK14-LK16); 10 new links (LK17-LK26); 11 observations (LK27-LK37). Generator /home/user/tools-1pet/gen/step4.py; span checker /home/user/tools-1pet/chk4.py (SBLGNT, WLC, Rahlfs LXX: all ok). Swete not in library: its readings unverified (citation needed).
 - [ ] Step 5. Word senses.
 - [ ] Step 6. Synopses (28 passages, sections, book).
 - [ ] Step 7. Corrections.
@@ -17,6 +17,6 @@ Notes file: `pass3/notes/2026-12-25-claude-opus-5-5.md`. LXX lookup helper (word
 
 ## Current step
 
-Step 3 finished. Next: step 4 (links.jsonl): evaluate the 42 existing links, add the two lost Pass 2 links and the missing ones; read each far end in context. The full NT data is checked out read-only at data/ in the clone (sparse add --skip-checks); NEVER git add data/. Loader: /home/user/tools-1pet/load.py.
+Step 4 finished. Next: step 5 (word-senses.jsonl).
 
-Key facts found in step 2: matrix has 42 outgoing 1Pet links (listed in links.jsonl when written). Missing from matrix though Pass 2 kept them: 1Pet.2.21a -> Isa 53:5 (Isa.53.4a) and 1Pet.3.13a -> Isa 8:12 (Isa.8.11a). 1Pet.3.13a>L0 -> Matt.5.7 was a Pass 2 observation, wrongly entered as a link, and its verse is 5:10.
+Key facts: data/ in the clone is read-only (sparse add --skip-checks); NEVER git add data/. Matrix has 42 outgoing 1Pet links; two links Pass 2 kept are missing from the matrix (restored as LK14-LK16); 1Pet.3.13a>L0 (Matt.5.7) was a Pass 2 observation entered as a link, and the verse is 5:10 (LK11).
