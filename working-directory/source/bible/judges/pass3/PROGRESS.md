@@ -9,7 +9,7 @@ Helper copies (display only, outside the clone): `/home/user/analysts/judges-too
 - [x] Step 3: structure (24), expressions (49), concepts (25), subjects (282: book, 19 sections, 21 chapters, 241 passages)
 - [x] Step 4: links.jsonl (82 records: direction basis; 1 holds record listing 130 links; 17 complete and 4 correct; 59 added)
 - [x] Step 5: word-senses.jsonl (31; TBESH consulted after each judgement; Rahlfs A/B read for 5.2, 5.8, 19.2)
-- [ ] Step 6: synopses.jsonl
+- [x] Step 6: synopses.jsonl (282: book, 19 sections, 21 chapters, 241 passages; Pass 2 versions kept as previous_version)
 - [ ] Step 7: corrections.jsonl
 - [ ] Prayer at close; final report
 Helper: /home/user/analysts/judges-tools/lxx.py FILE ch:v (display Rahlfs from CCAT).
