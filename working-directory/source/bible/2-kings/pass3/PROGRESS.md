@@ -12,7 +12,7 @@ Brief: `working-directory/instructions/pass3/BRIEF-book-analyst.md`.
 - [x] Step 3. structure (19), expressions (66), concepts (23), subjects (217: 194 passages, 22 sections, book), titles (22), images (18).
 - [x] Step 4. links.jsonl (177 records: 1 hold of 127, 45 completed, 10 corrected, 12 removed, 109 added). Builder /tmp/p3w/lk.py + lk_add.py.
 - [x] Step 5. word-senses.jsonl (43 records; builder /tmp/p3w/ws.py).
-- [ ] Step 6. synopses.jsonl.
+- [x] Step 6. synopses.jsonl (242: 194 passages, 22 sections, 25 chapters, book; sources /tmp/p3w/syn1-6.txt).
 - [ ] Step 7. corrections.jsonl.
 - [ ] Closing prayer; final report.
 
