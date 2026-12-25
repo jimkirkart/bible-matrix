@@ -8,7 +8,7 @@ Branch: `pass3-jeremiah`. Clone: `/home/user/analysts/jeremiah`. Helpers (not in
 - [x] Opening prayer (stated in notes).
 - [x] Step 1. Read the whole book in Hebrew; own notes (notes file, "Step 1"). Chapters read: 1-52 (complete).
 - [x] Step 2. Read earlier notes (pass2/work/notes.md); running-log.md.
-- [ ] Step 3. structure, expressions, concepts (subjects written with synopses in step 6).
+- [x] Step 3. structure, expressions, concepts (subjects written with synopses in step 6).
 - [ ] Step 4. links.jsonl.
 - [ ] Step 5. word-senses.jsonl.
 - [ ] Step 6. synopses.jsonl and subjects.jsonl.
@@ -17,4 +17,4 @@ Branch: `pass3-jeremiah`. Clone: `/home/user/analysts/jeremiah`. Helpers (not in
 
 ## Where I am
 
-Steps 1-2 complete. Next: Step 3 (structure, expressions, concepts).
+Steps 1-3 complete (structure 23, expressions 23, concepts 17). Next: Step 4 (links).
