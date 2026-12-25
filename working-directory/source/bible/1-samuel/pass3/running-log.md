@@ -65,3 +65,13 @@ Records: `pass3/links.jsonl` (135 records: one hold record of 240 links; 52 remo
    - Luke 2.52 / 2.26 and Luke 1.46-55 / 2.1-10 are held at Luke; I agree that they are links pointing from Luke to 1 Samuel.
 
 23. **Textual points read in the Rahlfs copy (none decided).** 3.13: Greek κακολογοῦντες θεόν where the MT has מְקַלְלִים לָהֶם ("cursing for themselves"). 12.11: Greek Ιεροβααλ, Βαρακ, Ιεφθαε, Σαμουηλ where the MT has Bedan for Barak. 14.18: Greek τὸ εφουδ where the MT has the ark. 14.41: a long Greek plus (δὸς δήλους ... δὸς δὴ ὁσιότητα) where the MT has הָבָה תָמִים. 17.4: Greek "four cubits" where the MT has six. 10.27-11.1: the Greek has "about a month later" at 11.1. The longer text of 4QSam-a at 10.27 is not in the library; citation needed (the published DJD edition of 4QSam-a). I record the readings and decide none; every record in this pass reads the WLC.
+
+## 2026-12-25, Pass 3, Claude (Opus 5.5): step 5, word senses
+
+Records: `pass3/word-senses.jsonl` (22 records; 16 judged, 6 open). Every span was checked against the WLC edition.
+
+24. **Open senses, with where the answer would be found.** These six are left open and nothing is claimed: נֵצַח יִשְׂרָאֵל (15.29); חֶרְדַּת אֱלֹהִים (14.15); וַיָּמָת לִבּוֹ (25.37); הָבָה תָמִים (14.41); לְאֹיְבֵי דָוִד (25.22); עָרֶךָ (28.16). Citation needed for each: a full printed Hebrew lexicon (BDB or HALOT), a Hebrew grammar (Gesenius-Kautzsch), or a textual commentary on Samuel (S. R. Driver, Notes on the Hebrew Text of the Books of Samuel). None of these is in the library. The open BDB file in the library has no entry that cites 15.29, 14.15, 14.41 or 28.16; I checked.
+
+25. **A further textual point read in the Rahlfs copy (not decided).** At 15.29 the Greek has no divine title; where the MT has וְגַם נֵצַח יִשְׂרָאֵל it reads καὶ διαιρεθήσεται Ισραηλ εἰς δύο ("and Israel will be divided in two"). At 25.22 the Greek reads τῷ Δαυιδ where the MT has "to the enemies of David". At 28.16 the Greek reads μετὰ τοῦ πλησίον σου where the MT has עָרֶךָ. At 1.28 the Greek has κιχρῶ ("I lend"); I do not adopt "lend", because the Hebrew says the gift lasts all his days (1.11, 22, 28).
+
+26. **Two senses that differ within the book (distinction).** לֹא יָדַע אֶת־יְהוָה is said of Eli's sons (2.12) and of Samuel (3.7). The text marks two senses: contempt in the first (2.17), and in the second only that no revelation had yet come (3.7b). The forms of כבד in 2-6 have different senses in each place (honour, heavy, glory, hard), and I make no claim of wordplay between them.
