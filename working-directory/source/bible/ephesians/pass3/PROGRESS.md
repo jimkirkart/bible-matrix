@@ -1,0 +1,19 @@
+# Pass 3 progress: Ephesians (Eph)
+
+Analyst: claude-opus-5.5 (book analyst run of 2026-12-25). Branch: pass3-ephesians. Clone: /home/user/analysts/ephesians.
+Notes file: pass3/notes/2026-12-25-claude-opus-5.5.md. Helper scripts (location only, never meaning): /home/user/tools-eph/v.py (print a verse of any book's compact text with its passage id), /home/user/tools-eph/lxx.py (print a Swete LXX verse from working-directory/sources/texts/swete-pass2).
+
+## Method steps
+- [x] Set-up: clone, branch, brief read in full (BRIEF-book-analyst.md, pass-3-instructions.md, specification-of-meaning-phase-1.md, order-of-writing.md "The order").
+- [x] Prayer at the start of the book (stated in notes).
+- [x] Step 1: read the whole book in Greek; own notes written.
+- [ ] Step 2: earlier notes read (pass2/work/notes.md); running-log entries appended.
+- [ ] Step 3: structure, expressions, concepts, subjects records.
+- [ ] Step 4: links evaluated and added (links.jsonl).
+- [ ] Step 5: word senses (word-senses.jsonl).
+- [ ] Step 6: synopses (synopses.jsonl): passages, sections, book.
+- [ ] Step 7: corrections (corrections.jsonl).
+- [ ] Prayer at the close; final report.
+
+## Current position
+Step 2 next: read pass2/work/notes.md and write running-log.md.
