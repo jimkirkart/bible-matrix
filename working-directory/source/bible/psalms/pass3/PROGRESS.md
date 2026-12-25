@@ -10,12 +10,12 @@ Analyst: Claude (Opus 5.5), session_01HfwHj4BumnbFN7CxF5Buta. Branch: pass3-psal
 - [x] 2. Read the earlier notes; append to running-log.md
 - [x] 3. Record structure, expressions, concepts, subjects (structure 27, expressions 33, concepts 21, subjects 865)
 - [x] 4. Evaluate and make the links (335 Pass 2 links: hold 198, completed 6, corrected 82, removed 49; added 25)
-- [ ] 5. Word senses
+- [x] 5. Word senses (39)
 - [ ] 6. Synopses
 - [ ] 7. Corrections
 - [ ] Closing prayer; final commit and push
 
 ## Where I am
 
-Step 4 done: links.jsonl from work/links.txt via /home/user/analysts/psalms-tools/build_links.py (formatting and span checking only; every span checked in its verse and its passage). Running log sections E-I.
-Next: step 5, word senses (list in the notes and running log C and H).
+Steps 4 and 5 done: links.jsonl (work/links.txt, build_links.py) and word-senses.jsonl (work/word-senses.txt, build_ws.py). Greek read with /home/user/analysts/psalms-tools/lxx.py (Rahlfs, CCAT copy); BDB XML read with bdb.py / bdbw.py (location only).
+Next: step 6, synopses (revise work/units-*.txt, then build_units.py synopses).
