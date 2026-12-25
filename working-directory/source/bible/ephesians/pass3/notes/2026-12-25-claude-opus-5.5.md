@@ -237,3 +237,7 @@ Every far end was read in the compact text of its book (SBLGNT or WLC/OSHB) and,
 - Romans 16:25-27 is not in the project's copy (text ends at 16:24, bracketed). No claim made; unread.
 - The matrix records were re-read for the ref fields: Eph.1.11a>L1 ref 2Cor.1.21; Eph.5.1a>L1 ref Gal.2.19; Eph.6.14a>L0 ref Isa.11.5; Eph.4.4a>L0 is 1 Cor 8:4 (one God, one Lord).
 - Result: 29 links hold; 7 completed; 7 corrected; 32 direction open; 27 added; 14 observations; 1 not made (unread far end); 1 inbound direction note.
+
+## Step 5: word senses
+
+39 records (Eph.P3.WS01-WS39), each with the occurrence(s), the word position in the verse (from the morphgnt copy of the SBLGNT, location only), the sense and the reason. Undecided and left open (never forced): κληρόω 1:11; περιποίησις 1:14; רָגַז Ps 4:5; πνεῦμα 1:17; πλήρωμα 1:23; σῶμα 2:16; αἰών 2:2; πρώτη 6:2; ἀληθεύω 4:15; referents of κατώτερα 4:9 and τῶν ἁγίων 2:19; οἰκονομία 3:9 judged with less certainty. Customs needing a source are marked "citation needed" (ἀρραβών, seals, adoption).

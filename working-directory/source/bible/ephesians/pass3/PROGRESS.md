@@ -9,11 +9,11 @@ Notes file: pass3/notes/2026-12-25-claude-opus-5.5.md. Helper scripts (location 
 - [x] Step 1: read the whole book in Greek; own notes written.
 - [x] Step 2: earlier notes read (pass2/work/notes.md); running-log entries appended.
 - [x] Step 3: structure (15), expressions (60 + 6 images), concepts (23), subjects (47 passages + 19 sections). Generator: /home/user/tools-eph/gen/step3.py (spans checked against text.md).
-- [ ] Step 4: links evaluated and added (links.jsonl).
-- [ ] Step 5: word senses (word-senses.jsonl).
+- [x] Step 4: links evaluated and added (links.jsonl).
+- [x] Step 5: word senses (word-senses.jsonl).
 - [ ] Step 6: synopses (synopses.jsonl): passages, sections, book.
 - [ ] Step 7: corrections (corrections.jsonl).
 - [ ] Prayer at the close; final report.
 
 ## Current position
-Step 4 next: links. Far ends already read (notes); write /home/user/tools-eph/gen/step4.py producing links.jsonl.
+Step 6 next: synopses. Step 5 done: word-senses.jsonl 39 records (/home/user/tools-eph/gen/step5.py). Step 4 done: links.jsonl 90 records.
