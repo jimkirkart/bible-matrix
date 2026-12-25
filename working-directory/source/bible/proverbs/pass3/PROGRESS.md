@@ -7,7 +7,7 @@ Branch: `pass3-proverbs`. Clone: `/home/user/analysts/proverbs`. Scratch (not in
 
 - [x] Opening prayer (stated in notes).
 - [x] Step 1. Read the whole book in Hebrew; own notes (notes file, "Step 1").
-- [ ] Step 2. Read earlier notes; running log.
+- [x] Step 2. Read earlier notes (pass2/work/notes.md; no pass3 notes or running log existed); running-log.md written (14 items).
 - [ ] Step 3. structure, expressions, concepts, subjects (+ titles, images as in James).
 - [ ] Step 4. links.jsonl (350 existing outbound links: 242 internal, 108 to other books).
 - [ ] Step 5. word-senses.jsonl.
@@ -17,4 +17,4 @@ Branch: `pass3-proverbs`. Clone: `/home/user/analysts/proverbs`. Scratch (not in
 
 ## Where I am
 
-Step 1 done. Step 2 next.
+Steps 1-2 done. Step 3 next (read matrix.md in full first).
