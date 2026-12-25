@@ -10,11 +10,11 @@ Notes file: `pass3/notes/2026-12-25-claude-opus-5-5.md`. Tools (wording checks o
 - [x] Step 2. Earlier notes read; running log.
 - [x] Step 3. structure, expressions, concepts, subjects.
 - [x] Step 4. links.
-- [ ] Step 5. word senses.
+- [x] Step 5. word senses.
 - [ ] Step 6. synopses.
 - [ ] Step 7. corrections.
 - [ ] Prayer at the close; final commit and push.
 
 ## Current step
 
-- Steps 2-4 done. links.jsonl LK00-LK48. Step 5 next: word-senses.jsonl.
+- Steps 2-5 done. word-senses.jsonl WS01-WS38. Step 6 next: synopses.
