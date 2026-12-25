@@ -12,7 +12,7 @@ Branch: `pass3-james`. Clone: `/home/user/analysts/james`.
 - Far-end reading for step 4 done and kept in the notes file ("Far ends read for step 4").
 - [x] Step 4. links.jsonl (71 records): 1 list of 33 links that hold; 24 completed (6 with spans or status, 12 with the direction judged for Gospel far ends, 6 with direction undecided for letters); 9 corrected (6 retyped to explicit citation, 3 retyped); 1 removed (Jas.1.12a>L0, wrong direction to Revelation); 6 deferred (Apocrypha/Pseudepigrapha); 30 added. All 73 existing outbound links accounted for (checked by script). Quotations checked against the compact texts and the CATSS LXX.
 - [x] Step 5. word-senses.jsonl (38 records). Claims of rarity in expressions.jsonl and links.jsonl were checked by word search (NT compact texts; CATSS LXX) and corrected where needed (καταδυναστεύω is frequent in the LXX, not rare).
-- [ ] Step 6. synopses.jsonl (passages, sections, book).
+- [x] Step 6. synopses.jsonl (45 new versions: 29 passages, 10 sections, 5 chapters, book), each marked to be appended to the unit's log; no earlier version touched. Where a sense is open (3.6 τροχός, 4.5, 4.12 unnamed lawgiver, 2.1 τῆς δόξης, 3.17 ἀδιάκριτος) the synopsis states only what the text asserts.
 - [ ] Step 7. corrections.jsonl.
 - [ ] Closing prayer; final report.
 
