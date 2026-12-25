@@ -6,7 +6,7 @@ Branch: `pass3-jeremiah`. Clone: `/home/user/analysts/jeremiah`. Helpers (not in
 ## Method steps (brief: working-directory/instructions/pass3/BRIEF-book-analyst.md)
 
 - [x] Opening prayer (stated in notes).
-- [ ] Step 1. Read the whole book in Hebrew; own notes (notes file, "Step 1"). Chapters read: 1-48.
+- [x] Step 1. Read the whole book in Hebrew; own notes (notes file, "Step 1"). Chapters read: 1-52 (complete).
 - [ ] Step 2. Read earlier notes (pass2/work/notes.md); running-log.md.
 - [ ] Step 3. structure, expressions, concepts (subjects written with synopses in step 6).
 - [ ] Step 4. links.jsonl.
@@ -17,4 +17,4 @@ Branch: `pass3-jeremiah`. Clone: `/home/user/analysts/jeremiah`. Helpers (not in
 
 ## Where I am
 
-Step 1 in progress: notes written for chapters 1-48; next chapter 49.
+Step 1 complete. Next: Step 2 (earlier notes, running log).
