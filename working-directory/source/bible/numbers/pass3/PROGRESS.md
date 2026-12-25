@@ -4,7 +4,7 @@ Branch `pass3-numbers`. Clone at `/home/user/analysts/numbers`. Analyst: claude-
 Helpers (outside the clone, display/serialisation only): `/home/user/analysts/numbers-tools/` (heb.txt = Hebrew lines of prep/text.md without the gloss, for reading).
 
 - [x] Set-up, prayer at start
-- [ ] Step 1: reading notes (chapters done: 1-25; next 26 at heb.txt line 1080)
+- [x] Step 1: reading notes (all 36 chapters; synthesis written)
 - [ ] Step 2: earlier notes read; running log
 - [ ] Step 3: structure, expressions, concepts, subjects
 - [ ] Step 4: links
