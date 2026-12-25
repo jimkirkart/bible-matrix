@@ -10,11 +10,11 @@ Branch: `pass3-jeremiah`. Clone: `/home/user/analysts/jeremiah`. Helpers (not in
 - [x] Step 2. Read earlier notes (pass2/work/notes.md); running-log.md.
 - [x] Step 3. structure, expressions, concepts (subjects written with synopses in step 6).
 - [x] Step 4. links.jsonl (LK0 holds 85; completed 174, corrected 51, removed 8, added 68).
-- [ ] Step 5. word-senses.jsonl.
+- [x] Step 5. word-senses.jsonl (27).
 - [ ] Step 6. synopses.jsonl and subjects.jsonl.
 - [ ] Step 7. corrections.jsonl.
 - [ ] Closing prayer; final report.
 
 ## Where I am
 
-Steps 1-4 complete (structure 23, expressions 23, concepts 17, links 302 records). Next: Step 5 (word-senses).
+Steps 1-4 complete (structure 23, expressions 23, concepts 17, links 302 records, word-senses 27). Greek checked in Rahlfs (CCAT, local copy). Next: Step 6 (subjects and synopses).
