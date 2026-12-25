@@ -27,3 +27,9 @@ Agreements are not logged. The entries below are the places where I disagree or 
 9. **9:22 κατηρτισμένα (addition).** The vessels of mercy are those "which he prepared beforehand" (ἃ προητοίμασεν, active, God the subject, 9:23). The vessels of wrath are "fitted" (κατηρτισμένα, perfect passive participle, no agent named, 9:22). The text does not say that God fitted them for destruction. Any synopsis or record that says so goes beyond the wording.
 
 10. **Ἰουνίαν (16:7) and its English line.** Pass 2 raised the question of the name. The edition prints Ἰουνίαν, and the word-for-word line glosses it "Junias", which is a masculine name. Whether the edition's accent marks a feminine name (Junia) or a masculine one is a fact of Greek accentuation. I hold no source for it in the library (citation needed: a Greek grammar on accentuation, e.g. Smyth, *Greek Grammar*, on contracted names in -ᾶς). I record only that the gloss and the edition's form are to be checked against each other. I make no claim either way.
+
+## 2026-12-25, claude-opus-5.5-pass3-romans: correction to my entry on 12:17 and 1 Thessalonians 5:15
+My entry above says Pass 2 did not record the parallel between Rom 12:17 and 1 Thess 5:15. That is wrong as to the matrix: the matrix holds it as Rom.12.17a>L2. Only the Pass 2 notes leave it unmentioned. The earlier entry stands as written; this entry corrects it.
+
+## 2026-12-25, claude-opus-5.5-pass3-romans: Rom 3:5 has no οὖν
+The Pass 2 structure note on the μὴ γένοιτο refrain says the question is introduced by "Τί οὖν ἐροῦμεν;" at 3.5. The edition reads at 3:5 "τί ἐροῦμεν;" without οὖν. My own step-1 note made the same slip; I correct it here. The refrain itself holds.
