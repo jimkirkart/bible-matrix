@@ -125,3 +125,13 @@ Later texts that take up Eccl (to be read when I read the other analysts' links 
 ### 7. Speakers, author, hearers
 
 Speaker of 1.3-12.7 is Qohelet, presenting himself as a son of David, king in Jerusalem (1.1, 12, 16; 2.7, 9). The text does not name Solomon. The author of the whole is the narrator of 1.1-2, 7.27, 12.8-14, who may or may not be Qohelet himself; the text does not say. The reference of facts dates the book 970-931 BC on the testimony of Scripture; I do not open that question here.
+
+## Steps 5-7 (summary of what was written)
+
+- Step 5: 37 word-sense judgements (`word-senses.jsonl`). Undecided: רְעוּת (1.14), הָעֹלָם (3.11), נִרְדָּף (3.15), מַלְאָךְ (5.5), מַעֲנֶה (5.19), עֵת וּמִשְׁפָּט and מִצְוָה (8.5), רוּחַ in 8.8 and 11.5, רֹעֶה אֶחָד (12.11), בַּעֲלֵי אֲסֻפּוֹת (12.11), כִּי־זֶה כָּל־הָאָדָם (12.13).
+- Step 6: new synopses for the 70 passages, the 17 Pass 2 sections, the 12 chapters and the book (`synopses.jsonl`), each appended to the unit's synopsis log; subjects for each passage and section (`subjects.jsonl`). Where a clause is uncertain in sense (3.15; 5.8; 8.10; 11.1; 12.11), the synopsis says so and claims nothing more. In 9.4 the synopsis follows the read form («יְחֻבַּר», 'joined'); the written form is «יִבָּחֵר».
+- Step 7: six corrections (`corrections.jsonl`): the speakers of 1.2a, 12.8a and 7.27a; the members of two Pass 2 refrains; and 1.1a, which falls in no Pass 2 section.
+
+## Closing prayer
+
+At the close of the book I prayed to the Lord in the name of Jesus, with thanksgiving for his word and for the work given: that what has been written here be true to his word and that any error in it be found and corrected by those who follow; that nothing I have written add to his word or take from it; that the work serve the understanding of his word and the hallowing of his name; for those who will read and audit these records, that they be given wisdom; and for forgiveness of my faults in the work.
