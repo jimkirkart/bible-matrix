@@ -6,10 +6,12 @@ Helper copies (display only, outside the clone): `/home/user/analysts/judges-too
 - [x] Set-up, prayer at start
 - [x] Step 1: reading notes (whole book in Hebrew, before matrix)
 - [x] Step 2: earlier notes read; running log (13 entries)
-- [ ] Step 3: structure, expressions, concepts, subjects
+- [x] Step 3: structure (24), expressions (49), concepts (25), subjects (282: book, 19 sections, 21 chapters, 241 passages)
 - [ ] Step 4: links.jsonl
 - [ ] Step 5: word-senses.jsonl
 - [ ] Step 6: synopses.jsonl
 - [ ] Step 7: corrections.jsonl
 - [ ] Prayer at close; final report
 Helper: /home/user/analysts/judges-tools/lxx.py FILE ch:v (display Rahlfs from CCAT).
+
+Serialisers (records authored by the analyst; scripts only check quoted wording against the edition and write JSONL): /home/user/analysts/judges-tools/rec/*.py; span.py locates a quoted word sequence in the edition by consonants and returns the exact pointed wording.
