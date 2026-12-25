@@ -6,7 +6,7 @@ Sources added to the library: Charles 1912 (1 Enoch) and Charles 1897 (Assumptio
 
 - [x] Set-up, prayer at start
 - [x] Step 1: reading notes
-- [ ] Step 2: earlier notes read; running log
+- [x] Step 2: earlier notes read; running log (20 entries)
 - [ ] Step 3: structure, expressions, concepts, subjects
 - [ ] Step 4: links (existing evaluated; missing added; 2 Timothy note taken up; Pseudepigrapha kept apart)
 - [ ] Step 5: word senses
