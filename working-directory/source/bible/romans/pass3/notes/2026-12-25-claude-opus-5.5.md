@@ -381,3 +381,17 @@ structure.jsonl (28), expressions.jsonl (66: 47 expressions, 1 title form, 18 im
 - 47 links added (31 to the Old Testament, 1 to the Apocrypha kept apart, 15 within Romans), 72 completed (mostly the Greek Old Testament read where Pass 2 marked "(unverified)"), 35 corrected (28 of them to mark the direction undetermined for books that overlap Romans in the order of writing), 3 removed (links to Acts and 2 Timothy, which are later), and 26 that hold as they stand.
 - Withdrawn: in my working notes I planned to correct the note of Rom.1.21a>L2 (Deut 4). On reading the full argument, Pass 2 already gives the shared words correctly (ὁμοίωμα, εἰκών, ἑρπετόν) and names Gen 1:24-26. The link holds, and I make no correction to it. The Gen 1 link is added separately.
 - Rom.11.1a>L3 and Rom.11.16a>L1 name far units (Ps.94.12a, Jer.11.15a) that hold the verses quoted (94:14, 11:16); the verse is given in the completion.
+
+## Step 7 records written (corrections.jsonl)
+18 corrections: the missing text of 16:25-27 (citation needed), the gloss "Junias" at 16:7 (citation needed), two Pass 2 synopses that speak of "the frozen text", nine link arguments that still carry a stale sentence about a duplicate pair, the 3:5 wording, the basis of the 11:33 chiasm, two promotions from observation to finding, and a note for the keepers of the reference of facts on the order of Romans and 1-2 Corinthians.
+
+## Questions not settled (each marked in the records with the source that would settle it)
+- The text of 16:24-27 in the SBLGNT (SBLGNT, Holmes 2010).
+- The accent of Ἰουνίαν at 16:7 and the gloss "Junias" (a Greek lexicon such as BDAG; the SBLGNT apparatus).
+- Whether the Greek expansion of Ps 13:3 in Rahlfs came from Romans or stood before it (Göttingen Psalmi apparatus).
+- Greek witnesses of Hos 2:25 with ἀγαπάω (Göttingen Duodecim Prophetae apparatus).
+- The order of writing between Romans and 1-2 Corinthians, Galatians, Philippians, 1 Peter and Luke (reference of facts).
+- Senses left undecided because the wording does not settle them: πίστις Ἰησοῦ Χριστοῦ (3:22, 3:26), ἱλαστήριον (3:25), περὶ ἁμαρτίας (8:3), νόμος at 3:27, 7:21, 8:2, τέλος (10:4), ἐφ’ ᾧ (5:12, judged "because" without a cited grammar), ἐκ πίστεως εἰς πίστιν (1:17), ὑπακοὴ πίστεως (1:5), ὁρισθέντος and πνεῦμα ἁγιωσύνης (1:4), the reference of θεός in 9:5, love and hate in 9:13, πλήρωμα (11:12, 11:25), the extent of πᾶς Ἰσραήλ (11:26), λογική (12:1), coals of fire (12:20), ἐπίσημοι ἐν τοῖς ἀποστόλοις (16:7), the referent of the firstfruits and the root (11:16), the 'I' of Rom 7, προεχόμεθα (3:9), κύριος in 14:11.
+
+## Prayer at the close of the book
+At the close of the work on Romans I prayed to the Father in the name of Jesus, with thanksgiving for his word and for the gospel of his Son that this letter sets out: that his name be hallowed in what has been written here; that anything I have recorded wrongly be found and corrected by those who review it, and that no error of mine be taken as his word; that the records serve the understanding of his word and not replace it; that the questions left open be settled only by what his word and sound sources show; and for forgiveness for every fault in the work.
