@@ -36,7 +36,7 @@ EXPR=[
  "elsewhere":"Acts 1.17 κατηριθμημένος ἦν ἐν ἡμῖν.","reason":"The narrator stresses the closeness."},
 {"record_kind":"expression","expression":"Ἐπιθυμίᾳ ἐπεθύμησα","occurrences":[{"ref":"22.15","greek":"Ἐπιθυμίᾳ ἐπεθύμησα τοῦτο τὸ πάσχα φαγεῖν μεθ' ὑμῶν","sense":"I have longed earnestly"}],
  "meaning":"I have earnestly longed.","literal":"with desire I desired.","figure":"Hebraic cognate dative (intensive)","forms":"one occurrence.",
- "elsewhere":"Gen 31.30 has the same kind of doubled verb in Hebrew (נִכְסֹף נִכְסַפְתָּה, 'you longed greatly'), checked in the corpus text. The LXX wording there is not in the library; citation needed: Rahlfs, Septuaginta, Gen 31.30.","reason":"The cognate noun intensifies the verb."},
+ "elsewhere":"Gen 31.30 has the same kind of doubled verb in Hebrew (נִכְסֹף נִכְסַפְתָּה, 'you longed greatly'), checked in the corpus text. The LXX (Rahlfs, CCAT text in the library) reads ἐπιθυμίᾳ γὰρ ἐπεθύμησας at Gen 31.30: the same cognate dative with the same verb.","reason":"The cognate noun intensifies the verb."},
 {"record_kind":"expression","expression":"ἕως ὅτου πληρωθῇ ἐν τῇ βασιλείᾳ τοῦ θεοῦ","occurrences":[{"ref":"22.16","greek":"οὐ μὴ φάγω αὐτὸ ἕως ὅτου πληρωθῇ ἐν τῇ βασιλείᾳ τοῦ θεοῦ","sense":"until the Passover is fulfilled in the kingdom"},{"ref":"22.18","greek":"ἕως οὗ ἡ βασιλεία τοῦ θεοῦ ἔλθῃ","sense":"until the kingdom comes"}],
  "meaning":"The Passover points beyond itself to its fulfilment in God's kingdom; Jesus will not eat or drink it again until then.","literal":"until it is fulfilled in the kingdom of God.","forms":"22.16 (πληρωθῇ); 22.18 (ἔλθῃ).",
  "elsewhere":"Related within Luke: 13.29; 14.15; 22.30.","reason":"πληρόω of the Passover itself."},
