@@ -1,0 +1,17 @@
+# Pass 3 progress: Amos
+
+Analyst: claude-opus-5.5, session_01HfwHj4BumnbFN7CxF5Buta. Branch pass3-amos. Started 2026-12-25.
+Clone: /home/user/analysts/amos (sparse). Helper scripts (location and checking only) in /home/user/analysts/amos-tools (search.py, v.sh, common.py span checker, lxx.py converter of the CCAT Rahlfs file).
+
+Notes file: notes/2026-12-25-claude-opus-5.5.md
+
+## Method steps
+- [x] Prayer at start (recorded in notes)
+- [x] 1. Read the whole book in Hebrew; notes written 1.1-9.15 with design, expressions, concepts, subjects, echoes (commit bcf77d5)
+- [x] 2. Read earlier notes (pass2/work/notes.md), matrix, and all Pass 3 records on other branches naming Amos; running log appended (21 entries; commit 291e2ee)
+- [ ] 3. structure, expressions, concepts, subjects
+- [ ] 4. links
+- [ ] 5. word-senses
+- [ ] 6. synopses
+- [ ] 7. corrections
+- [ ] Prayer at close; final report
