@@ -1,0 +1,19 @@
+# Pass 3 Genesis: progress
+
+Analyst: claude-opus-5.5-pass3-genesis (session_01HfwHj4BumnbFN7CxF5Buta). Branch: pass3-genesis. Started 2026-12-25.
+Notes file: notes/2026-12-25-claude-opus-5.5.md
+Reading helper (outside the repo, location only): /home/user/analysts/tools/genrd.sh FROMCH TOCH [gloss]
+
+## Steps of the method
+- [x] Set-up; brief, Pass 3 instructions, specification of meaning, order of writing read. Opening prayer made (recorded in notes).
+- [ ] 1. Read whole book (text.md) first, notes written as read
+- [ ] 2. Read earlier notes (pass2/work/notes.md); running-log entries appended
+- [ ] 3. structure / expressions / concepts / subjects
+- [ ] 4. links.jsonl (existing links in which Genesis is the later text; added links)
+- [ ] 5. word-senses.jsonl
+- [ ] 6. synopses.jsonl
+- [ ] 7. corrections.jsonl
+- [ ] Closing prayer, final commit, push
+
+## Current position
+Step 1: reading begins at Gen 1:1.
