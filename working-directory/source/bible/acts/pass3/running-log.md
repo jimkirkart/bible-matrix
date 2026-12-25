@@ -143,3 +143,11 @@ Read: `pass2/work/notes.md` in full (lines 1-148: prayer, chapter reading notes 
     - 21.30 to 7.58 becomes an observation.
     - Undecided: διὰ τοῦ πνεύματος 21.4; the Hebrew dialect.
     - Citation needed: the Egyptian (Josephus).
+
+41. **Chapter 22 (to 23.5).**
+    - Gal.1.13a>L3 is removed; Acts.22.3a>L3 is completed with Gal 1.13-14. No claim is made about Gal 1.22.
+    - Added: the quotation of Exod 22.27 (Acts 23.5), missing from the matrix. Acts follows the LXX, with the singular.
+    - Corrected to observations: Isa 6 (structure); the 8.33 "αἴρω ἀπὸ τῆς γῆς" link; Ezek 13.10 (Swete replaced); 22.14 "God of our fathers"; 9.29-30.
+    - John 18.22 reference corrected. Matthew and John links become no direction.
+    - The Luke 21.12-15 apologies prediction is deferred to 24.10 and 26.1.
+    - Undecided: δόξα 22.11; ἀκούω genitive/accusative; 23.5 "οὐκ ᾔδειν".
