@@ -7,7 +7,7 @@ Notes file: `pass3/notes/2026-12-25-claude-opus-5-5.md`. LXX lookup helper (word
 
 - [x] Prayer at the start (stated in notes).
 - [x] Step 1. Whole book read in Greek; notes 1.1-1.9 written before opening matrix or earlier notes.
-- [ ] Step 2. Earlier notes read; running log entries appended.
+- [x] Step 2. Earlier notes read (pass2/work/notes.md, entries, rejected, outbound notes); running log entries 1-20 appended.
 - [ ] Step 3. structure / expressions / concepts / subjects records.
 - [ ] Step 4. Links evaluated and added.
 - [ ] Step 5. Word senses.
@@ -17,4 +17,6 @@ Notes file: `pass3/notes/2026-12-25-claude-opus-5-5.md`. LXX lookup helper (word
 
 ## Current step
 
-Step 1 finished. Next: step 2 (read pass2/work/notes.md and any pass3 notes; append to pass3/running-log.md).
+Step 2 finished. Next: step 3 (structure, expressions, concepts, subjects JSONL). The full NT data is checked out read-only at data/ in the clone (sparse add --skip-checks); NEVER git add data/. Loader: /home/user/tools-1pet/load.py.
+
+Key facts found in step 2: matrix has 42 outgoing 1Pet links (listed in links.jsonl when written). Missing from matrix though Pass 2 kept them: 1Pet.2.21a -> Isa 53:5 (Isa.53.4a) and 1Pet.3.13a -> Isa 8:12 (Isa.8.11a). 1Pet.3.13a>L0 -> Matt.5.7 was a Pass 2 observation, wrongly entered as a link, and its verse is 5:10.
