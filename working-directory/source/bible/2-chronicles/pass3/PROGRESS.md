@@ -6,7 +6,7 @@ Analyst: Claude (Opus 5.5), session_01HfwHj4BumnbFN7CxF5Buta. Branch: pass3-2-ch
 
 - [x] Set-up: sparse clone, branch pass3-2-chronicles created from pass3.
 - [x] Opening prayer (recorded in notes).
-- [ ] 1. Read the whole book first (own notes) -- chapters read: none yet
+- [x] 1. Read the whole book first (own notes): all 36 chapters read; notes written
 - [ ] 2. Read the earlier notes; append to running-log.md
 - [ ] 3. Record structure, expressions, concepts, subjects
 - [ ] 4. Evaluate and make the links
@@ -17,4 +17,4 @@ Analyst: Claude (Opus 5.5), session_01HfwHj4BumnbFN7CxF5Buta. Branch: pass3-2-ch
 
 ## Where I am
 
-Starting step 1.
+Step 1 done. Next: step 2 (read pass2/work/notes.md and any pass3 notes; append running-log.md).
