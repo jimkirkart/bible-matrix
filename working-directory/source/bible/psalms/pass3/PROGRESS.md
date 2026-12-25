@@ -12,11 +12,11 @@ Analyst: Claude (Opus 5.5), session_01HfwHj4BumnbFN7CxF5Buta. Branch: pass3-psal
 - [x] 4. Evaluate and make the links (335 Pass 2 links: hold 198, completed 6, corrected 82, removed 49; added 26, LK164 found in step 6)
 - [x] 5. Word senses (39)
 - [x] 6. Synopses (865; 750 drafts revised in work/synopses-*.txt)
-- [ ] 7. Corrections
-- [ ] Closing prayer; final commit and push
+- [x] 7. Corrections (8)
+- [x] Closing prayer (notes); final commit and push
 
 ## Where I am
 
 Steps 4 and 5 done: links.jsonl (work/links.txt, build_links.py) and word-senses.jsonl (work/word-senses.txt, build_ws.py). Greek read with /home/user/analysts/psalms-tools/lxx.py (Rahlfs, CCAT copy); BDB XML read with bdb.py / bdbw.py (location only).
 Step 6 done: synopses.jsonl (build_units.py synopses merges work/synopses-*.txt over the step-3 drafts).
-Next: step 7, corrections.jsonl.
+Step 7 done: corrections.jsonl (8). Closing prayer recorded in the notes. The book is complete.
