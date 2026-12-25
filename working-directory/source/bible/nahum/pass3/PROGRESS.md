@@ -7,7 +7,7 @@ Branch: `pass3-nahum`. Clone: `/home/user/analysts/nahum`. Scratch (not in repo)
 
 - [x] Opening prayer (stated in notes).
 - [x] Step 1. Read the whole book in Hebrew; own notes.
-- [ ] Step 2. Earlier notes; running-log.md.
+- [x] Step 2. Earlier notes; running-log.md (16 items).
 - [ ] Step 3. structure, expressions, concepts, subjects.
 - [ ] Step 4. links.jsonl.
 - [ ] Step 5. word-senses.jsonl.
@@ -17,4 +17,4 @@ Branch: `pass3-nahum`. Clone: `/home/user/analysts/nahum`. Scratch (not in repo)
 
 ## Where I am
 
-Step 1 done.
+Steps 1-2 done. Next: step 3 records (structure, expressions, concepts, subjects).
