@@ -5,7 +5,7 @@ Branch: pass3-3-john. Clone: /home/user/analysts/3-john. Helper (location only):
 - [x] Set-up, prayer at start (recorded in notes)
 - [x] Step 1: own reading of the whole book, notes written
 - [x] Step 2: earlier notes read; running-log entries (12)
-- [ ] Step 3: structure, expressions, concepts, subjects
+- [x] Step 3: structure (7), expressions (19), concepts (12), subjects (11); generator /home/user/scripts3j/step3.py (serialises my text only)
 - [ ] Step 4: links evaluated and added (incl. 1 John / John notes on direction)
 - [ ] Step 5: word senses
 - [ ] Step 6: synopses
