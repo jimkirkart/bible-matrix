@@ -70,3 +70,25 @@ I read these only after my own step 1 notes were written (pass3/notes/2026-12-25
    - «אַשְׁרֵי» with a participle of חכה: only Isa 30.18 and Dan 12.12;
    - «נְבִזְבָּה»: only Dan 2.6 and 5.17;
    - «מִהְיוֹת גּוֹי / מֵאָז הָיְתָה לְגוֹי»: Exod 9.24, Jer 31.36 and Dan 12.1. Jer 31.36 uses it of Israel's ceasing to be a nation, in another sense.
+
+## 2026-12-25. Pass 3 book analyst: step 7 (corrections) and quotation check
+
+21. **Corrections to the matrix.** These are recorded in corrections.jsonl (12 records):
+   - the claims for Dan.9.24a, 9.25a and 9.20a;
+   - the speaker fields of Dan.5.7a, 6.20a, 4.25a and 4.30a;
+   - the status and passages of five Pass 2 structure records;
+   - the Swete statement in the Pass 2 notes;
+   - the direction of the links to the later books.
+
+22. **Quotation slips in my own earlier writing (corrected here; the earlier text is left as written).** I checked every quotation by script against the matrix text, as a location aid only. The forms below differ from the text.
+   - Running log item 11 gives Ps 145.13 as «... וּמֶמְשַׁלְתְּךָ בְּכָל־דּוֹר וָדֹר». The text reads «מַלְכוּתְךָ מַלְכוּת כָּל־עֹלָמִים וּמֶמְשֶׁלְתְּךָ בְּכָל־דּוֹר וָדוֹר».
+   - Running log item 14 gives Dan 5.7 as «כָּל־אֱנָשׁ ...». The text reads «דִּי כָל־אֱנָשׁ דִּי־יִקְרֵה כְּתָבָה דְנָה».
+   - In my step 1 notes, several quotations give the qere or a normalised pointing where the matrix text has the ketiv or another form:
+     - 5.22: the text has «ואנתה בְּרֵהּ».
+     - 8.25: the text has «וּבְאֶפֶס יָד».
+     - 4.24: the text has «וחטיך בְּצִדְקָה פְרֻק».
+     - 5.6: the text has «זִיוֺהִי שְׁנוֹהִי».
+     - 9.18: the text has «מַפִּילִים תַּחֲנוּנֵינוּ לְפָנֶיךָ».
+     - 12.2: the text has «מִיְּשֵׁנֵי אַדְמַת־עָפָר».
+
+     These slips change no reading. The records quote the matrix text as it stands, and every quotation in the JSONL records has been checked against it.
