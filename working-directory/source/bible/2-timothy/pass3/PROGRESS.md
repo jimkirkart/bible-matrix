@@ -11,7 +11,7 @@ Notes file: `pass3/notes/2026-12-25-pass3-analyst.md`.
 - [x] Step 2: earlier notes read; running log appended (17 entries)
 - [x] Step 3: structure (26), expressions (46), concepts (24), subjects (37) recorded
 - [x] Step 4: links evaluated and added (links.jsonl, 60 records: 27 corrections or completions of existing links (14 corrected, 13 completed), 1 removal (merge), 1 mark (deuterocanon), 27 new links, 1 note of an unreadable far end, plus records for links that hold (41), inbound links (28) and the direction basis)
-- [ ] Step 5: word senses
+- [x] Step 5: word senses (word-senses.jsonl, 34 records: 24 judged, 2 favoured, 8 open)
 - [ ] Step 6: synopses
 - [ ] Step 7: corrections
 - [ ] Prayer at the close; final commit and push
@@ -24,3 +24,4 @@ Notes file: `pass3/notes/2026-12-25-pass3-analyst.md`.
 - Step 3 records are generated from build scripts kept in /tmp/2tim/build/*.py (content is the analyst's; scripts only serialise). If /tmp is lost, the jsonl files in pass3/ are the record; edit them directly.
 
 - Step 4 done 2026-12-25. links.jsonl built by /tmp/2tim/build/links.py; spans checked by check.py (174 spans, 0 bad); far passage ids checked against matrix.md headings. Running log entries 18-20 added.
+- Step 5 done 2026-12-25. word-senses.jsonl built by /tmp/2tim/build/senses.py; 46 spans checked, 0 bad; every restsOn id resolves.
