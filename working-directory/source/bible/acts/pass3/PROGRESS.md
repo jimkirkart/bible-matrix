@@ -17,17 +17,13 @@ The book has 322 passages and 477 outgoing links. My step-1 notes are about 300 
 ## Chapter loop (steps 3-7 per chapter): chapters finished
 - Chapters 1-28
 
-## Still to do after the loop
-- REWRITE OF PASSAGE SYNOPSES (found at the end of the loop): the passage synopses written in the loop ("Pass 3 (1)") open with a long English rendering of the passage whose wording follows a modern copyrighted English translation almost word for word, and they dwell on the narrative. Each passage gets a new version "Pass 3 (2)" in my own words, short, subject-first, stating what the unit shows of God and of man. The (1) records are withdrawn before merge (they cannot be published), and the withdrawal is logged in running-log.md. Done: all 322 passages, chapters 1-28. Work chapter by chapter; after each, commit and record here.
-- expressions.jsonl and concepts.jsonl (book-wide, from the working list)
-- subjects and synopses for the sections (Acts.S1-S7.5) and the book
-- the holds list in links.jsonl (one record)
-- closing prayer; final report
+## After the loop: done
+- Passage synopses rewritten as "Pass 3 (2)" for all 322 passages; the "Pass 3 (1)" passage texts withdrawn with stubs (running-log 48).
+- Section (34) and book synopses and subjects written.
+- expressions.jsonl (161) and concepts.jsonl (48) written.
+- Holds list compiled into links.jsonl (one record, 251 links); holds-working.txt deleted.
+- Clean-up of links.jsonl done (running-log 49); all jsonl files validate.
+- Closing prayer made (recorded in notes).
 
-## To resume
-Read this file, then the last chapter's records (grep the passage ids in links.jsonl and subjects.jsonl). Continue with the next chapter: matrix.md section "### Acts.<ch>." and the notes section "### Acts <ch>". Helper (location only): /tmp/actsw/far.py "Book c.v-c.v; ..." prints the verses with their passage ids. If /tmp is gone, rewrite it.
-
-## Clean-up to do at the end (mechanical, by script)
-- links.jsonl: rename the key "from_" to "from" in every record.
-- links.jsonl: fill "passage" in "to" where only "ref" is given (location only, from the far book's text.md markers).
-- Validate every jsonl line parses.
+## Status
+The book is finished. Nothing remains but the final report.

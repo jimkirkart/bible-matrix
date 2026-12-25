@@ -574,3 +574,7 @@ Ch27 expressions: φιλανθρωπ- (27.3; 28.2); μόλις (27.7, 8, 16); '�
 Ch28 expressions: φιλανθρωπία (27.3; 28.2); 'ἔπαθεν οὐδὲν κακόν' (Luke 10.19); 'λέγειν αὐτὸν εἶναι θεόν' (14.11; 28.6); 'συνεχόμενον πυρετοῖς' (Luke 4.38); 'καὶ οὕτως εἰς τὴν Ῥώμην ἤλθαμεν' (19.21; 23.11); 'ἔλαβε θάρσος' (23.11); 'παρεδόθην εἰς τὰς χεῖρας' (21.11; Luke 24.7); 'ἡ ἐλπὶς τοῦ Ἰσραήλ' (23.6; 26.6; 28.20); ἀντιλέγω (Luke 2.34; 28.22); 'ἀπὸ τοῦ νόμου Μωϋσέως καὶ τῶν προφητῶν' (Luke 24.27, 44; 26.22; 28.23); 'τὸ πνεῦμα τὸ ἅγιον ἐλάλησεν διά' (1.16; 4.25; 28.25); Isa 6.9-10; 'τὸ σωτήριον τοῦ θεοῦ' (Isa 40.5; Luke 2.30; 3.6; 28.28); 'μετὰ πάσης παρρησίας' (4.29; 28.31); ἀκωλύτως. Concepts: inclusio of Luke-Acts (Luke 2-4 / Acts 28); the third turning to the Gentiles; the kingdom of God framing the book (1.3; 28.31); the word unhindered.
 
 Chapters 1-28 done in the loop (records written).
+
+## Prayer at the close of the book
+
+At the close of Acts I prayed to the Father in the name of Jesus: I gave thanks for His word and for the work; I asked that whatever in these records is true serve the understanding of His word, and that every error I have made be found and corrected by those who check the work; and I asked that His name be hallowed and His will done.
