@@ -13,7 +13,7 @@ Branch: `pass3-proverbs`. Clone: `/home/user/analysts/proverbs`. Scratch (not in
 - [x] Step 5. word-senses.jsonl.
 - [x] Step 6. synopses.jsonl (656) and subjects.jsonl (624).
 - [x] Step 7. corrections.jsonl.
-- [ ] Closing prayer; final report.
+- [x] Closing prayer; final report.
 
 ## Where I am
 
