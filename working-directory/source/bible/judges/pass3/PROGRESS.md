@@ -11,7 +11,7 @@ Helper copies (display only, outside the clone): `/home/user/analysts/judges-too
 - [x] Step 5: word-senses.jsonl (31; TBESH consulted after each judgement; Rahlfs A/B read for 5.2, 5.8, 19.2)
 - [x] Step 6: synopses.jsonl (282: book, 19 sections, 21 chapters, 241 passages; Pass 2 versions kept as previous_version)
 - [x] Step 7: corrections.jsonl (12: 9.22b claim; 6.20a speaker; 18 string speakers; Swete mentions tested against Rahlfs B; 19.30 A plus; 18.30 A/B witnesses; 14.4a; 10.15a; 18.2a; 21.13a; 5.2a; 5.6b). Running log 14-16.
-- [ ] Prayer at close; final report
+- [x] Prayer at close (recorded in notes); final report delivered through SubagentHandback
 Helper: /home/user/analysts/judges-tools/lxx.py FILE ch:v (display Rahlfs from CCAT).
 
 Serialisers (records authored by the analyst; scripts only check quoted wording against the edition and write JSONL): /home/user/analysts/judges-tools/rec/*.py; span.py locates a quoted word sequence in the edition by consonants and returns the exact pointed wording.
