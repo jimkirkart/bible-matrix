@@ -6,7 +6,7 @@ Analyst: Claude (Opus 5.5), session_01HfwHj4BumnbFN7CxF5Buta. Branch: pass3-exod
 
 - [x] Set-up: sparse clone, branch pass3-exodus created from pass3.
 - [x] Opening prayer (recorded in notes).
-- [ ] 1. Read the whole book first (own notes) -- chapters read: none yet
+- [ ] 1. Read the whole book first (own notes) -- chapters read: 1-16 (notes written)
 - [ ] 2. Read the earlier notes; append to running-log.md
 - [ ] 3. Record structure, expressions, concepts, subjects
 - [ ] 4. Evaluate and make the links
