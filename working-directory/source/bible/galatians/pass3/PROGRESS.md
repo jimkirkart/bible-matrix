@@ -10,8 +10,8 @@ Analyst: pass3-gal-analyst (Claude), began 2026-12-25. Branch: pass3-galatians. 
 - [x] Step 2: earlier notes read (pass2/work/notes.md); 11 running-log entries appended.
 - [x] Step 3: structure.jsonl (31), expressions.jsonl (51), concepts.jsonl (27), subjects.jsonl (81: 54 passages, 26 sections, book).
 - [x] Step 4: links.jsonl (77 records: 1 list of 45 links that hold; 6 completed; 18 corrected; 16 removed, 10 as wrong-direction duplicates of inbound links, 5 wrong-direction carried to the later book, 1 false; 36 added, of which 1 is in the Apocrypha category). Far-end notes appended to the notes file (section "Step 4").
-- [x] Step 5: word-senses.jsonl (45 records; 13 undecided, others decided or judged with reasons; custom and period usage marked citation needed where they arise). links.jsonl ids prefixed Gal.P3.LK to match the other records.
-- [ ] Step 6: synopses (55 passages, sections, book).
+- [x] Step 5: word-senses.jsonl (45 records; 8 wholly undecided, 7 more with a part left open or an alternative not excluded, the rest decided, each with its reason; custom and period usage marked citation needed where they arise). links.jsonl ids prefixed Gal.P3.LK to match the other records.
+- [x] Step 6: synopses.jsonl (87: 54 passages, 26 sections, 6 chapters, book), each Pass 3 version 1, to be appended to the unit logs.
 - [ ] Step 7: corrections.
 - [ ] Closing prayer; final commit.
 
@@ -23,4 +23,5 @@ Analyst: pass3-gal-analyst (Claude), began 2026-12-25. Branch: pass3-galatians. 
 - Septuagint text used: /home/user/bible-matrix/working-directory/sources/texts/morphgnt-and-swete/swete (Swete, CC BY-SA 4.0), read-only.
 - Step 4 generator: /home/user/gal-tools/gen/links.py (serialises the judgements; every one of the 84 existing outbound links is accounted for exactly once, checked by script).
 - Step 5 generator: /home/user/gal-tools/gen/wordsenses.py.
-- Next: step 6 synopses (54 passages, 26 sections, book), step 7 corrections, closing prayer.
+- Step 6 generator: /home/user/gal-tools/gen/synopses.py.
+- Next: step 7 corrections, closing prayer.
