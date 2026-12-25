@@ -119,3 +119,28 @@ Philemon is dated AD 57-62 and overlaps in the table with every other New Testam
 ## Step 2. Earlier notes read
 
 After writing step 1, I read `pass2/work/notes.md` with its outbound notes and rejected candidates, the compact matrix (`pass3/prep/matrix.md`) and the full records of the eight passages (`data/nt.js`), and the Pass 3 records of Colossians, Ephesians, Philippians, 2 Corinthians and 2 Timothy where they speak of Philemon. My disagreements and distinctions are in `pass3/running-log.md`. The Pass 2 reading and mine agree on nearly every point of fact; the differences are in the links and in what the earlier record left as observations.
+
+## Step 4. Notes on the far passages read for the links
+
+Each far passage was read in its context in the compact text (SBLGNT for the New Testament; WLC/OSHB and the CCAT Rahlfs text for Leviticus, Exodus, Deuteronomy, Numbers, 2 Chronicles and 2 Maccabees). Every quoted span was checked against the edition by script (wording only).
+
+- **Col 1.1; 1.3-4; 3.22-4.1; 4.7-18.** The sister letter: same companions, Onesimus sent with Tychicus "who is one of you" (4.9), Archippus charged (4.17), the household code addressed to slaves and to masters who themselves have a Master (3.22-4.1). Colossians does not mention Philemon, Apphia, or any debt.
+- **Eph 1.15-16; 3.1; 4.1; 6.20.** The prisoner's self-designation and his appeal; "envoy in a chain" (6.20).
+- **Phil 1.7, 1.12-19, 1.25-26, 2.24, 2.25, 4.23.** Bonds that serve the gospel; the Philippians partakers of his bonds; deliverance through their prayer; hope to come again; Epaphroditus "brother, fellow worker and fellow soldier".
+- **1 Cor 4.14-17.** Paul as father through the gospel; Timothy his child; παρακαλῶ.
+- **1 Cor 7.17-24.** Slave and free in the Lord: each to remain in his calling; the slave a freedman of the Lord; "you were bought with a price; do not become slaves of men" (7.23).
+- **1 Cor 16.15-21.** Stephanas and others refresh Paul's spirit; the house assembly of Aquila and Prisca; the autograph greeting.
+- **2 Cor 1.8-11.** Deliverance from deadly peril; the χάρισμα through the prayers of many.
+- **2 Cor 2.3-9.** Paul wrote confident of them, and to test whether they were obedient in all things.
+- **2 Cor 7.13-16.** Titus's spirit refreshed; his σπλάγχνα toward them; their obedience.
+- **2 Cor 8.6-8; 9.6-7.** Not by command; the proof of love; the cheerful giver, not of compulsion.
+- **1 Thess 2.1-12.** Power to be a burden as apostles laid aside; gentle as a nurse with her children; as a father with his children (2.11).
+- **2 Thess 3.3-5; 3.17-18.** Confidence that they do and will do what is commanded; the autograph as the sign in every letter.
+- **Rom 14.1-3; 15.7.** Receive the weak; God has received him; receive one another as Christ received you.
+- **Rom 5.13.** ἐλλογεῖται of sin not reckoned where there is no law: the only other New Testament use of ἐλλογάω/-έω. The setting is different (sin and law); the shared verb alone makes no link.
+- **1 Pet 5.1-4.** Elders to shepherd not by compulsion but willingly.
+- **2 Tim 4.9-13.** Demas has deserted, Luke alone is with Paul, Mark is to be brought as εὔχρηστος for service. Read to judge the direction of Phlm.1.23a>L5.
+- **Lev 25.39-46; Exod 21.2-6; Deut 15.12-17** (Hebrew and Greek). The brother sold is not to serve as a slave; slaves of the nations held for ever; the Hebrew slave who stays for ever because he loves his master. Recorded as an observation only (Phlm.1.15a>P3O1).
+- **Num 15.3** (Greek): καθ’ ἑκούσιον of a freewill offering. For the word study of Phlm 1.14; no link.
+- **2 Chr 32.31** (Greek, Rahlfs): τοῖς πρεσβευταῖς, envoys from Babylon. **2 Macc 11.34** (Rahlfs): πρεσβῦται Ῥωμαίων, Roman envoys, in a letter's address. For πρεσβύτης (1.9).
+- Considered and not linked: Gen 43.9; 44.32-33 (Judah's surety for Benjamin: no shared words, only a likeness of act); Gen 45.5-8 and 50.20 (Joseph's separation for a purpose: no shared words, and Philemon names no agent); Deut 23.15-16 (the fugitive slave: the letter does not say Onesimus fled); Acts 15.37-39, 19.29, 27.2 (Mark and Aristarchus: relations of referents, held from the Colossians and Acts records); Phil 1.9 (love abounding ἐν ἐπιγνώσει: one shared phrase only); Phil 4.18 (ἀπέχω: one shared word); Col 4.3 (ἅμα καί: one shared adverb).
