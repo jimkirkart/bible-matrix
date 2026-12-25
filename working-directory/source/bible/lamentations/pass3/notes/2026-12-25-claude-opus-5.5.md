@@ -167,3 +167,14 @@ Subjects: the fall and sack of Jerusalem; exile; the temple, altar, feasts and s
 What the hearers understood or failed to understand. In the book's own account: the city did not "remember her end" (1.9); her prophets saw false visions and did not uncover her iniquity (2.14); the kings of the earth did not believe the enemy could enter (4.12); the people looked to a nation that could not save (4.17) and to the king's shadow (4.20); they gave the hand to Egypt and Assyria (5.6). The passers-by and enemies read the ruin as the end of Zion and quote her praises in scorn (2.15-16). The speakers come to understand that Yahweh did it (1.21 כִּי אַתָּה עָשִׂיתָ) and that he is righteous (1.18), and the man of ch. 3 understands that the same Lord's compassion has not ended (3.22).
 
 Questions left open by my reading (to be recorded as undecided): the sense of עָוֹן in 4.6 and 4.22 (guilt or its punishment); the force of אֲדֹנָי לֹא רָאָה in 3.36; the force of כִּי אִם in 5.22; the reading תָמְנוּ in 3.22; the identity of the man of ch. 3 (not given); the identity of נְזִירֶיהָ in 4.7 (consecrated ones or princes); the identity of the king in 4.20 (not named; the events fit Zedekiah, 2 Kgs 25.4-7); the reason for the ע/פ order (not given).
+
+## After the reading: what the later steps added to these notes (appended; nothing above is changed)
+
+- The reading "an unclean thing" at 1.8 is one of two open senses (running log 1; word-senses).
+- Ps 42.6 rather than 42.7 carries the span of the Ps 42 link; the order of thought is the same under the ketiv and the qere of 3.20 (word-senses).
+- Rahlfs differs from the Swete readings reported by Pass 2 at 2.1-2, 2.15, 4.16, 4.17-18 and 4.20 (corrections.jsonl). Rahlfs reads παροικίας μου at 2.22 and καταδολεσχήσει at 3.20, which give the alternative senses recorded in word-senses.
+- The Isa 47, Isa 51.17-23, Isa 63.7-64.11, Ps 89, Ps 35, Jer 14.17-22 and Deut 30.1-3 correspondences are recorded each as one structural link; 2.17 is linked to Deut 28.15 and to Lev 26.14-45 as the word "commanded from days of old".
+
+## Prayer at the close
+
+At the close of the work on Lamentations I prayed to the Lord, in the name of Jesus and with thanksgiving: in thanks for His word and for the grace to read it; that whatever in this work is true be kept and used for His glory, and whatever is in error be shown and corrected; for forgiveness of my faults and omissions in the work; that the records made here alter nothing of His word; and that those who grieve under His hand, as this book grieves, be brought to hope in His steadfast love that does not fail.
