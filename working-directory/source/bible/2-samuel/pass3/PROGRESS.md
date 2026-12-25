@@ -1,0 +1,21 @@
+# Pass 3 progress: 2 Samuel
+
+Analyst: claude-opus-5.5 (session_01HfwHj4BumnbFN7CxF5Buta). Branch: pass3-2-samuel. Started 2026-12-25.
+Notes file: notes/2026-12-25-claude-opus-5.5.md
+
+This book is one of the four named under "Carried over from Pass 2": its Pass 2 reading took about 16 minutes and is tested again in full.
+
+## Method steps
+- [x] Set-up: clone, branch pass3-2-samuel, brief, Pass 3 instructions ("Carried over from Pass 2" read), specification of meaning read.
+- [x] Prayer at start (recorded in notes).
+- [ ] Step 1: read whole book in Hebrew, notes written.
+- [ ] Step 2: earlier notes read; running-log entries appended.
+- [ ] Step 3: structure, expressions, concepts, subjects.
+- [ ] Step 4: links evaluated, corrected, added.
+- [ ] Step 5: word senses.
+- [ ] Step 6: synopses.
+- [ ] Step 7: corrections.
+- [ ] Prayer at close.
+
+## Current position
+Step 1, reading from 2Sam 1.1.
