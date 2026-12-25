@@ -8,7 +8,7 @@ Helper (display only, outside the clone): `/home/user/analysts/1-kings-tools/heb
 - [x] Step 2: earlier notes read (Pass 2 notes, matrix, NT Pass 3 links into 1 Kings); running-log.md written (22 entries)
 - [x] Step 3: structure.jsonl (36), expressions.jsonl (76), concepts.jsonl (22), subjects.jsonl (317: book, 43 sections, 273 passages). No Pass 2 passage or section boundary found wrong.
 - [x] Step 4: links.jsonl (230 records: direction basis, hold list of 35, 124 completed, 52 corrected, 9 removed, 43 added; all 192 outbound links accounted for; 28 Pass 2 links from earlier books into 1 Kings reversed or removed; 0 span failures)
-- [ ] Step 5: word-senses.jsonl
+- [x] Step 5: word-senses.jsonl (28 records: judged after reading the context, then compared with the abridged BDB library copy; open questions: אֲחֹרַנִּית 18.37, שִׂיג 18.27, members of עָצוּר וְעָזוּב, image of סְעִפִּים, וַיַּרְא 19.3 and the plurals of 11.33 as text questions; 0 span failures)
 - [ ] Step 6: synopses.jsonl
 - [ ] Step 7: corrections.jsonl
 - [ ] Prayer at close; final report
