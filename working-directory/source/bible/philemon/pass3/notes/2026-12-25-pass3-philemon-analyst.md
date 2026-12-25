@@ -144,3 +144,26 @@ Each far passage was read in its context in the compact text (SBLGNT for the New
 - **Num 15.3** (Greek): καθ’ ἑκούσιον of a freewill offering. For the word study of Phlm 1.14; no link.
 - **2 Chr 32.31** (Greek, Rahlfs): τοῖς πρεσβευταῖς, envoys from Babylon. **2 Macc 11.34** (Rahlfs): πρεσβῦται Ῥωμαίων, Roman envoys, in a letter's address. For πρεσβύτης (1.9).
 - Considered and not linked: Gen 43.9; 44.32-33 (Judah's surety for Benjamin: no shared words, only a likeness of act); Gen 45.5-8 and 50.20 (Joseph's separation for a purpose: no shared words, and Philemon names no agent); Deut 23.15-16 (the fugitive slave: the letter does not say Onesimus fled); Acts 15.37-39, 19.29, 27.2 (Mark and Aristarchus: relations of referents, held from the Colossians and Acts records); Phil 1.9 (love abounding ἐν ἐπιγνώσει: one shared phrase only); Phil 4.18 (ἀπέχω: one shared word); Col 4.3 (ἅμα καί: one shared adverb).
+
+## Steps 5-7
+
+Word senses (34 records), synopses (16 units, Pass 3 v1, appended; earlier versions untouched) and corrections (11 records) are written. Every matrix link of the book (18) has a record in links.jsonl.
+
+## Questions left open
+
+1. πρεσβύτης (1.9): "old man" or "envoy". Needs Swete's text of 2 Chr 32.31 and the commentaries Abbott-Smith cites (Lightfoot; ICC), none in the library.
+2. ἐχωρίσθη (1.15): passive "was separated" or middle "departed".
+3. ἡ κοινωνία τῆς πίστεώς σου and ἐν ἐπιγνώσει (1.6): which sharing, whose knowledge; variant markers at τοῦ ἐν ἡμῖν and Χριστόν, readings not consulted.
+4. πίστις in 1.5: trust toward the Lord only, or also faithfulness toward the saints (the order of the two pairs).
+5. αἰώνιον (1.15): permanently, or for ever beyond this life.
+6. Whose love in διὰ τὴν ἀγάπην (1.9).
+7. σου in κατ’ οἶκόν σου (1.2): Philemon or Archippus.
+8. ξενία (1.22): a guest room or hospitality.
+9. Why Philemon owes Paul himself (1.19): not stated; the link to 1.10 is an inference.
+10. Direction of every link to Romans, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians and 1 Peter: undetermined by the texts; kept as parallels for the council.
+11. Whether the words of account (1.15-1.20) reproduce the forms of documents of the period: citation needed (documentary papyri; Deissmann; Moulton and Milligan; not in the library). The same holds for the matrix's notes on Pliny and on papyrus IOU forms.
+12. Two observations wait for a second analyst: Lev 25.39-46 (Phlm.1.15a>P3O1) and Eph 6.20 (Phlm.1.8a>P3O1, dependent on question 1).
+
+## Prayer at the close
+
+At the close I gave thanks to the Father in the name of Jesus for this letter and for the reading of it, asked forgiveness for any error I have made in it, and asked that nothing recorded here alter or add to His word, and that whatever is wrong be found and corrected.
