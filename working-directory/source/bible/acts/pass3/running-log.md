@@ -199,3 +199,12 @@ Read: `pass2/work/notes.md` in full (lines 1-148: prayer, chapter reading notes 
     - Colossians becomes no direction.
     - Corrected to observations: 27.14a>L0, 27.33a>L1, 27.35a>L2 and 27.42a>L1.
     - Undecided: "the Fast" (Day of Atonement probable; citation needed); βοήθειαι; the further sense of the σῴζω words.
+
+47. **Chapter 28.**
+    - The Isa 6.9-10 quotation follows the CATSS LXX except for the opening and the missing "αὐτῶν" (as in Matt 13.15). Whether some LXX manuscripts lack it is citation needed.
+    - "τὸ σωτήριον τοῦ θεοῦ" occurs in 4 LXX verses; Isa 40.5 (quoted at Luke 3.6) is upgraded to a link. Ps 98.2-3 is an observation.
+    - Added links: 28.25 to 1.16 (the Spirit speaking through a prophet); 28.17 to Luke 24.7 (παραδίδωμι εἰς χεῖρας).
+    - 28.17a>L4 is upgraded to a link (ἔθη; λαός).
+    - References corrected: Luke 10.19, Mark 16.18 and Luke 2.34.
+    - The reversed forward links (28.17a>P3.1, 28.30a>P3.obs1, 28.1a>P3.obs1) are reviewed and held.
+    - Undecided: ἐν ἰδίῳ μισθώματι.

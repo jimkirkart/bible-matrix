@@ -571,4 +571,6 @@ Ch26 expressions: 'ἐπ’ ἐλπίδι τῆς εἰς τοὺς πατέρα
 
 Ch27 expressions: φιλανθρωπ- (27.3; 28.2); μόλις (27.7, 8, 16); 'ἐκβολὴν ἐποιοῦντο ... σκευήν ... ἐκούφιζον' (Jonah 1.5); 'οὗ εἰμι, ᾧ καὶ λατρεύω' (cf. Jonah 1.9); 'Μὴ φοβοῦ, Παῦλε' (18.9; 27.24); 'Καίσαρί σε δεῖ παραστῆναι' (23.11; 27.24); 'πιστεύω ... ὅτι οὕτως ἔσται' (Luke 1.45); 'θρὶξ ἀπὸ τῆς κεφαλῆς ἀπολεῖται' (Luke 21.18; 1 Sam 14.45); 'λαβὼν ἄρτον εὐχαρίστησεν ... κλάσας' (Luke 22.19; 24.30); σῴζω words (27.20, 31, 34, 43-44). Concepts: the storm and the servant of God aboard (Jonah 1); the Lord's 'must' carried through human means (27.24, 31); many preserved for one man's sake (27.24); Gentile kindness (27.3, 43; 28.2).
 
-Chapters 1-27 done in the loop (records written).
+Ch28 expressions: φιλανθρωπία (27.3; 28.2); 'ἔπαθεν οὐδὲν κακόν' (Luke 10.19); 'λέγειν αὐτὸν εἶναι θεόν' (14.11; 28.6); 'συνεχόμενον πυρετοῖς' (Luke 4.38); 'καὶ οὕτως εἰς τὴν Ῥώμην ἤλθαμεν' (19.21; 23.11); 'ἔλαβε θάρσος' (23.11); 'παρεδόθην εἰς τὰς χεῖρας' (21.11; Luke 24.7); 'ἡ ἐλπὶς τοῦ Ἰσραήλ' (23.6; 26.6; 28.20); ἀντιλέγω (Luke 2.34; 28.22); 'ἀπὸ τοῦ νόμου Μωϋσέως καὶ τῶν προφητῶν' (Luke 24.27, 44; 26.22; 28.23); 'τὸ πνεῦμα τὸ ἅγιον ἐλάλησεν διά' (1.16; 4.25; 28.25); Isa 6.9-10; 'τὸ σωτήριον τοῦ θεοῦ' (Isa 40.5; Luke 2.30; 3.6; 28.28); 'μετὰ πάσης παρρησίας' (4.29; 28.31); ἀκωλύτως. Concepts: inclusio of Luke-Acts (Luke 2-4 / Acts 28); the third turning to the Gentiles; the kingdom of God framing the book (1.3; 28.31); the word unhindered.
+
+Chapters 1-28 done in the loop (records written).
