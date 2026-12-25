@@ -11,10 +11,10 @@ Analyst: Claude Opus 5.5, session_01HfwHj4BumnbFN7CxF5Buta. Branch: pass3-isaiah
 - [x] 3. Record structure, expressions, concepts, subjects (structure 28, expressions 32, concepts 31, subjects 353)
 - [x] 4. Evaluate and make the links (links.jsonl 208 records: hold 1 (427 held), removed 68, completed 55, corrected 30, added 54; formula links retyped)
 - [x] 5. Word senses (word-senses.jsonl 25 records)
-- [ ] 6. Synopses
+- [x] 6. Synopses (synopses.jsonl 353 records: 309 passages, 43 sections, book)
 - [ ] 7. Corrections
 - [ ] Closing prayer; final commit and push
 
 ## Where I am
 
-Step 5 complete. Next: step 6 (synopses).
+Step 6 complete. Next: step 7 (corrections).
