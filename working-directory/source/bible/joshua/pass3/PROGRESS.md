@@ -7,7 +7,7 @@ Analyst: Claude (Opus 5.5), session_01HfwHj4BumnbFN7CxF5Buta. Branch: pass3-josh
 - [x] Set-up: sparse clone, branch pass3-joshua created from pass3.
 - [x] Opening prayer (recorded in notes).
 - [x] 1. Read the whole book first (own notes; all 24 chapters, WLC)
-- [ ] 2. Read the earlier notes; append to running-log.md
+- [x] 2. Read the earlier notes; append to running-log.md
 - [ ] 3. Record structure, expressions, concepts, subjects
 - [ ] 4. Evaluate and make the links
 - [ ] 5. Word senses
@@ -17,4 +17,4 @@ Analyst: Claude (Opus 5.5), session_01HfwHj4BumnbFN7CxF5Buta. Branch: pass3-josh
 
 ## Where I am
 
-Step 1 done. Next: read pass2/work/notes.md, outbound-notes.jsonl, rejected.jsonl; append running-log.md.
+Step 2 done (running-log entries 1-16). Next: step 3 records (structure, expressions, concepts, subjects); then step 4 links (matrix parsed into /tmp/tools/matrix.json by /tmp/tools/parse.py; verse lookup /tmp/tools/v.py; both are location tools only).
