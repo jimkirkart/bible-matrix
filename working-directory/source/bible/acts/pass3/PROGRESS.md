@@ -12,7 +12,7 @@ Step 1 (reading the whole book in Greek, before the matrix or earlier notes).
 - Opening prayer made (recorded in notes).
 
 ## Step 1 reading log (chapters read, notes written)
-- Acts 1-9 read; notes written.
+- Acts 1-16 read; notes written.
 
 ## To resume
 Read PROGRESS, then the notes file; continue at the next unread chapter of prep/text.md.
