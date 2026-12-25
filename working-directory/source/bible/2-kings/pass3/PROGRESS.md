@@ -7,7 +7,7 @@ Brief: `working-directory/instructions/pass3/BRIEF-book-analyst.md`.
 ## Method steps
 
 - [x] Opening prayer (stated in notes).
-- [ ] Step 1. Read the whole book in Hebrew; own notes (notes file, "Step 1"). Chapters read: none yet.
+- [x] Step 1. Read the whole book in Hebrew (chs 1-25); own notes written (notes file, "Step 1", with design summary).
 - [ ] Step 2. Earlier notes read; running-log.md entries.
 - [ ] Step 3. structure, expressions, concepts, subjects (and titles, images, as James did).
 - [ ] Step 4. links.jsonl.
