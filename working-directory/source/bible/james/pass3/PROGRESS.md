@@ -6,8 +6,8 @@ Branch: `pass3-james`. Clone: `/home/user/analysts/james`.
 ## Method steps (brief: working-directory/instructions/pass3/BRIEF-book-analyst.md)
 
 - [x] Opening prayer (stated in notes).
-- [ ] Step 1. Read the whole book in Greek; own notes. (in progress)
-- [ ] Step 2. Read earlier notes (pass2/work/notes.md; pass3/notes/ had none; no running log existed); append disagreements to running-log.md.
+- [x] Step 1. Read the whole book in Greek; own notes (notes file, section "Step 1").
+- [ ] Step 2. (in progress) Read earlier notes (pass2/work/notes.md; pass3/notes/ had none; no running log existed); append disagreements to running-log.md.
 - [ ] Step 3. Records: structure.jsonl, expressions.jsonl, concepts.jsonl, subjects.jsonl (+ titles.jsonl, images.jsonl: see note below).
 - [ ] Step 4. Evaluate existing links (James as later text); add missing links; links.jsonl.
 - [ ] Step 5. word-senses.jsonl.
