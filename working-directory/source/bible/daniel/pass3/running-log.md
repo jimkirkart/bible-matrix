@@ -49,3 +49,24 @@ I read these only after my own step 1 notes were written (pass3/notes/2026-12-25
    Both are recorded in corrections.jsonl.
 
 15. **The four kingdoms (agreement with Pass 2's restraint).** Pass 2 left the fourth kingdom unnamed. I agree that the book names Babylon (2.38), Media-Persia (8.20) and Greece (8.21), and does not name the fourth beast of ch. 7. I record both readings as open (Greece; or a kingdom after Greece) and do not decide.
+
+## 2026-12-25. Pass 3 book analyst: step 4 (links)
+
+16. **Summary.** Of the 233 links in the matrix (78 to other books, 155 within Daniel), 189 hold as they stand (links.jsonl, Dan.P3.LK0). Eleven are removed: ten for direction and one internal link that shares only one word. Nineteen are corrected and fourteen completed. I add sixty-seven: sixty-two to earlier books and five within the book.
+
+17. **Handovers to the analysts of other books.** These links are removed here because the far end is the later text, and they belong at that end. Ezekiel: Ezek 26.7 «מֶלֶךְ מְלָכִים» (from Dan 2.37); Ezek 28.3, Daniel named (from Dan 4.6). Jeremiah: Jer 27.6, the beasts given to Nebuchadnezzar (from Dan 2.38). 2 Chronicles: 2 Chr 36.20-22, the seventy years fulfilled at Cyrus's decree (from Dan 9.2). The analysts of Esther, Ezra and Nehemiah already hold their links at their own ends.
+
+18. **Considered and not added.** These were tested at both ends and not added, because the shared thought (trust and deliverance, or refining) is general and no wording particular to the pair is shared:
+   - Ps 37.40 with Dan 6.24 (trust and deliverance);
+   - Ps 22.5-6 with Dan 3.28 (the same);
+   - Ps 104.3 with Dan 7.13 (clouds as God's chariot; noted inside the Isa 19.1 link, direction undetermined);
+   - Ps 66.10 with Dan 11.35 and 12.10 (refining; direction undetermined, noted inside the Isa 48.10 link).
+
+19. **Direction where Psalms headings decide.** I follow the Proverbs analyst's practice (that book's running log, item 1). A psalm headed «לְדָוִד» or «לִשְׁלֹמֹה» is earlier than Daniel. A psalm without such a heading is left undetermined unless other Scripture assigns it: Ps 2 is assigned to David by Acts 4.25. Asaph psalms (Ps 74, 75) are probable but not settled. Ps 74 laments a burned sanctuary, so its direction is left undetermined.
+
+20. **Uniqueness claims checked by script (location only).** These were each located by a consonantal search of the matrix texts of the whole Old Testament:
+   - נגע with עַל־שְׂפָתַיִם: only Isa 6.7 and Dan 10.16;
+   - «הֶחָזוֹן ... לְיָמִים רַבִּים»: only Ezek 12.27 and Dan 8.26;
+   - «אַשְׁרֵי» with a participle of חכה: only Isa 30.18 and Dan 12.12;
+   - «נְבִזְבָּה»: only Dan 2.6 and 5.17;
+   - «מִהְיוֹת גּוֹי / מֵאָז הָיְתָה לְגוֹי»: Exod 9.24, Jer 31.36 and Dan 12.1. Jer 31.36 uses it of Israel's ceasing to be a nation, in another sense.
