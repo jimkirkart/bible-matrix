@@ -99,6 +99,31 @@ The letter has no quotation formula. Candidates I perceive, each to be read at i
 
 There is one speaker, the elder, who is also the author. The hearers are "the elect lady and her children", addressed through the shift of number as a plural company. What the hearers are presumed to know is shown by the articles and references to the past: they know the commandment "from the beginning" (5, 6); they know "the deceiver" and "the antichrist" as designations (7, articles); they know "this teaching" (10). The letter does not record their response. Nothing in it says what they understood or failed to understand, and I record nothing there.
 
+## Steps 2-7: notes kept while working
+
+### Far ends read (each once, in context), with what I kept from each
+
+- **1 John 1.4; 2.7-8; 2.18-27; 3.11-12; 3.23-24; 4.1-6; 4.21; 5.2-3; 5.12** (SBLGNT compact text). The existing links hold on the wording. 1 John 4.6 sets τὸ πνεῦμα τῆς ἀληθείας against τὸ πνεῦμα τῆς πλάνης, the same opposition of truth and deceit that 2 John has between 1-4 and 7. 1 John 2.18 shows the hearers had already heard that antichrist comes, so the article of ὁ ἀντίχριστος in 2 John 7 does not show which letter came first.
+- **3 John 1-15.** Same sender formula (1), same opening of joy at walking in truth (3-4), receiving the brothers who went out for the name (5-8), Diotrephes who does not receive (9-10, with τὰ ἔργα ... λόγοις πονηροῖς), same closing (13-14). 3 John 9 Ἔγραψά τι τῇ ἐκκλησίᾳ: the text does not identify that writing.
+- **John 7.16-17; 8.31-32; 10.17-18; 13.34-35; 14.15-24; 15.9-17; 16.24; 17.13.** John 10.18 has the expression of receiving a commandment from the Father; John 14.16-17 has the cluster with / for ever / remain / in you / truth; John 8.31-32 joins remaining in Jesus' word to knowing the truth.
+- **Mark 13.5-6, 9, 21-23; Matt 24.4-5, 11, 24; Luke 21.8.** βλέπετε with the reflexive only at Mark 13.9; deception and "many" with βλέπετε at Mark 13.5-6. Held as an observation.
+- **Matt 10.11-14, 40-42; Luke 10.5-12; Mark 9.41.** House, greeting, remaining, wage; receiving and not losing the wage. Held as observations.
+- **Deut 13.2-6** (WLC and Rahlfs). The one who comes and speaks to lead astray from the way the LORD commanded "to walk in it", with love of the LORD and his commandments. Held as an observation.
+- **Ruth 2.12** (WLC and Rahlfs): work and full wage. Observation.
+- **Num 12.8; Jer 32.4 (Greek 39.4); Jer 34.3 (Greek 41.3)**: the idiom "mouth to mouth". Usage evidence for the expression; no link.
+- **2 Kgs 20.3; 1 Kgs 2.4; Ps 86.11 (Greek 85.11); Isa 38.3; Tob 3.5 (outside the canon)**: walking in truth. Usage evidence for the expression; no link.
+- **1 Tim 1.2; 2 Tim 1.2; Jude 2**: the greeting triad. A shared formula; no link.
+- Abbott-Smith (library copy) read for χαίρω (χαίρειν λέγω, to give greeting), προάγω (to go on, advance: 2 John 9), κυρία, πλάνος, ἐκλεκτός, χάρτης, στόμα (σ. πρὸς σ., face to face). Used only for the language.
+
+### Decisions
+
+- Boundaries and sections of Pass 2 are kept; the doubt over 1.9 is answered by ταύτην τὴν διδαχήν (running-log 1).
+- The ὅτι of 1.7 is left open; the asyndeton of 1.8 favours its grounding 1.5-6 (running-log 2). The synopses say only that the danger is the reason the letter gives for its commands, which is true on either reading.
+- Three Pass 2 frames are confirmed as findings; the truth "refrain" is reclassed as a concentration of a key word.
+- Direction between the three letters, and between 2 John and John, Mark, Matthew and Luke: not settled by the texts; citation needed (running-log 13).
+- Undecided senses kept open: ἐν ἀληθείᾳ at 1.1 and 1.3; ἡ διδαχὴ τοῦ Χριστοῦ; the time of ἐρχόμενον; the referent of ἐκλεκτὴ κυρία; the antecedent of ἐν αὐτῇ (1.6), which the expression record and synopsis render as "in it".
+- All quoted spans in the records were checked by script against the compact texts (SBLGNT, WLC) and the CCAT Rahlfs copy: 231 spans, none missing.
+
 ## Prayer at the close
 
-(Entered at the end of the work.)
+At the close of 2 John I prayed to the Father in the name of Jesus, with thanksgiving for His word and for this letter's call to walk in truth and love: that His name be hallowed; that He forgive any error in the work and keep it from altering or misrepresenting His word; that what is left open be settled rightly by those who review it; and that He deliver from deception those who read it. I ended with thanksgiving.
