@@ -149,3 +149,7 @@ The prayer is a thanksgiving already looking back on rescue (perfects: קָרָ�
 - The Ninevites understood the five words as a sentence they might yet escape by turning (3.9). They did not presume (מִי יוֹדֵעַ).
 - God's meaning is given in His questions (4.4, 9, 10-11): Jonah's anger is not right; His pity on Nineveh is.
 - The author tells the story of an Israelite prophet sent to the capital of Assyria, the empire Israel feared, to show that YHWH's mercy, proclaimed to Israel at Sinai, reaches the Gentile city that turns, and to expose the prophet who resents it. The first audience (Israel in the 8th century or later) would hear Nineveh as the enemy's great city, and would hear Jonah's confession (4.2) as their own credo turned against them. The question of 4.11 is put to Jonah and, through the open ending, to them.
+
+## Prayer at close
+
+At the close of the work I prayed that the Lord would forgive whatever in this reading goes beyond what His word says; that the records would serve the understanding of His mercy and His truth, not my own judgement; and that those who read the book of Jonah would hear His question and answer it as He wills.
