@@ -499,3 +499,24 @@ Before beginning Acts I prayed to the Father in the name of Jesus: that His name
 10. Word-patterns through the book (found by reading, each verified by the occurrences I noted): "κωλύω ... ἀκωλύτως" (8.36; 10.47; 11.17; 16.6; 27.43; 28.31); "παρρησία" asked (4.29) and given at the end (28.31); "δεῖ" of God's plan; "the name"; "witness"; "the Way"; "ἐκχέω" of the Spirit (2.17-18, 33; 10.45).
 
 ## Step 1 notes complete (2026-12-25).
+
+## Pass 3 working list (gathered in the chapter loop, written out at the end)
+
+Expressions (to be written with every occurrence found by script, and the meaning judged by reading):
+- "εἰσῆλθεν καὶ ἐξῆλθεν ἐφ’ ἡμᾶς" (1.21); cf. 9.28 "εἰσπορευόμενος καὶ ἐκπορευόμενος"; OT יָצָא וּבוֹא (Num 27:17 LXX "ἐξελεύσεται ... εἰσελεύσεται"; Deut 31:2; 1 Sam 18:16) - to live and move about among.
+- "πορευθῆναι εἰς τὸν τόπον τὸν ἴδιον" (1.25).
+- "μισθὸς (τῆς) ἀδικίας" (1.18; 2 Pet 2:13, 15).
+- "ἡ ἐπαγγελία τοῦ πατρός" (1.4); "ἡ ἐπαγγελία τοῦ πνεύματος τοῦ ἁγίου" (2.33).
+- "βαπτίζεσθαι ἐν πνεύματι ἁγίῳ" (1.5; 11.16).
+- "ἕως ἐσχάτου τῆς γῆς" (1.8; 13.47).
+- "διὰ στόματος (Δαυίδ / τῶν προφητῶν)" (1.16; 3.18, 21; 4.25).
+- "ἐπὶ τὸ αὐτό" (1.15; 2.1, 44, 47; 4.26).
+Concepts:
+- witness (μάρτυς, μαρτυρέω, διαμαρτύρομαι): 1.8, 22 ...
+- the promise of the Father / the gift of the Spirit: 1.4-5 ...
+- what must be (δεῖ / ἔδει) by God's plan, tied to Scripture: 1.16, 21 ...
+- Scripture as the Holy Spirit speaking through the prophet: 1.16 ...
+- the Lord's choosing (ἐκλέγομαι): 1.2, 24 ...
+- the kingdom of God: 1.3, 6 ...
+- restoration (ἀποκαθιστάνω / ἀποκατάστασις): 1.6; 3.21.
+Chapter 1 done in the loop (records written).
