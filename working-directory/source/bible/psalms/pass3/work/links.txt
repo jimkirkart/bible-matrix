@@ -1,0 +1,976 @@
+# Step 4 decisions, hand-written. Built by psalms-tools/build_links.py (formatting and checking only).
+# Direction rule applied: a link points from the later text to the earlier. Dates from
+# working-directory/facts/order-of-writing.md; for each psalm, its own superscription
+# (73 "of David" headings, Ps 2 by Acts 4.25, Ps 95 by Heb 4.7, Ps 90 Moses, Pss 72 and 127 "of Solomon"),
+# and the dates fixed by content (Pss 74, 79, 137 after 586; Ps 126 at or after 538). All other psalms are undated.
+
+HOLDREASON Each listed link joins wording found at both ends (checked by script against the compact MT at both ends), with a justification that holds when the psalm and the far end are read in full, and its direction is supported. Direction bases: (a) the far end is in the Torah (Genesis to Deuteronomy, 1446-1406 BC) or Job (1446-1406 BC, tradition), and the psalm either retells as past what the Torah narrates, or is dated later by its heading, or names Zion, the king, the temple or later persons; (b) the far end narrates an event, and the psalm (by its heading or its own words) speaks of that event as past: David's flight from Absalom (Ps 3), the scenes of 1 Sam 19-24 in the Davidic headings, the loss of the ark (Ps 78.60-61), the battles of Judges (Ps 83, 106.40-46), Samuel's intercession (Ps 99.6), Phinehas (Ps 106.30-31); (c) the far end is a song or speech that Scripture dates to an occasion before the psalm: the Song of Deborah 'on that day' (Judg 5.1) for Ps 68 (David), Hannah's prayer (1 Sam 2.1) for Ps 113, Samuel's word to Saul (1 Sam 15) for Ps 40 (David), the oracle of Nathan to David (2 Sam 7.4-17) for Pss 2 (David), 18 and 89, which speak of the promise as already given; (d) internal links inside one psalm or between adjacent psalms that form one design (Pss 1-2, 9-10, 42-43, 103-104, the book doxologies 41.14, 72.18-19, 89.53, 106.48, 150), where the link records the reading order and claims no order of composition; (e) Ps 18 and 2 Sam 22 are one song in two copies: the links are typed 'parallel' and claim no direction (order-of-writing.md dates 2 Samuel 1050 BC to open, so the facts do not settle which copy is earlier); (f) Ps 108 joins the closing halves of Pss 57 (57.8-12) and 60 (60.7-14), each of which belongs in its own psalm to a fuller poem; that joining is the basis for reading Ps 108 as the later arrangement (my reading of the texts; no source states it); (g) Ps 126 (at or after 538 BC) to Ps 14 (David); Ps 79 (after 586) to Joel 2.17 (697-642 BC, tradition). The 'ref' fields of several Pass 2 links give the first verse of the far passage rather than the verse holding the wording (e.g. Job.12.17 for Job 12.21, Joel.2.15 for Joel 2.17, Deut.4.25 for Deut 4.28, Deut.11.18 for Deut 11.21, 1Sam.4.10 for 4.11, 1Sam.7.7 for 7.9, Exod.10.12 for 10.15); the 'to' passage ids are right in each case, so the links hold; the exact verses are given in the notes and in the running log.
+
+HOLD Ps.2.1a>L0 Ps.2.10a>L0 Ps.2.10a>L1 Ps.8.10a>L0 Ps.10.1a>L0 Ps.21.14a>L0 Ps.28.6a>L0 Ps.39.8a>L0 Ps.42.7a>L0 Ps.42.7a>L1 Ps.43.1a>L0 Ps.43.1a>L1 Ps.43.1a>L2 Ps.46.9a>L0 Ps.49.17a>L0 Ps.56.9a>L0 Ps.57.7a>L0 Ps.59.15a>L0 Ps.59.15a>L1 Ps.62.6a>L0 Ps.64.8a>L0 Ps.72.18a>L0 Ps.73.27a>L0 Ps.80.5a>L0 Ps.80.18a>L0 Ps.80.18a>L1 Ps.80.18a>L2 Ps.89.47a>L1 Ps.89.53a>L0 Ps.89.53a>L1 Ps.99.4a>L0 Ps.103.19a>L0 Ps.104.1a>L0 Ps.104.31a>L0 Ps.105.42a>L0 Ps.106.48a>L0 Ps.107.10a>L1 Ps.109.30a>L0 Ps.116.15a>L0 Ps.118.25a>L0 Ps.132.13a>L0 Ps.139.23a>L0 Ps.144.9a>L0 Ps.150.6a>L0
+note internal to one psalm, or between adjacent psalms of one design, or between book doxologies (basis d)
+
+HOLD Ps.108.2a>L0 Ps.108.7a>L1 Ps.108.11a>L0
+note basis f: Ps 108 joins 57.8-12 and 60.7-14
+
+HOLD Ps.18.1a>L0 Ps.18.2a>L0 Ps.18.5a>L0 Ps.18.17a>L0 Ps.18.26a>L0 Ps.18.26a>L1 Ps.18.38a>L0 Ps.18.38a>L1
+note basis e: the same song in Ps 18 and 2 Sam 22; typed parallel, no direction claimed
+
+HOLD Ps.2.7a>L0 Ps.18.47a>L1 Ps.89.20a>L0 Ps.89.20a>L2 Ps.89.20a>L3 Ps.89.29a>L1
+note basis c: the oracle to David (2 Sam 7.4-17), which these psalms treat as already spoken (89.20 'then you spoke in a vision'; 18.51 'to David and his seed for ever'; 2.7 the decree of sonship)
+
+HOLD Ps.3.1a>L0 Ps.34.1a>L0 Ps.56.1a>L0 Ps.57.1a>L0 Ps.57.1a>L1 Ps.59.1a>L0 Ps.142.1a>L0 Ps.142.1a>L1 Ps.89.20a>L1
+note basis b: the heading or the psalm names an event in David's life that 1-2 Samuel narrate; for 57.1 and 142.1 the heading says 'in the cave' without naming it, so both caves of 1 Sam 22.1 and 24.4 are kept; for 34.1 the heading names Abimelech where 1 Sam 21.11-16 names Achish king of Gath, while the act (וַיְשַׁנּוֹ אֶת־טַעְמוֹ) is the same: the difference of name is not explained by any source here (citation needed: a commentary on the Psalms headings, e.g. Delitzsch or Kirkpatrick, public domain)
+
+HOLD Ps.78.56a>L2 Ps.83.10a>L0 Ps.83.10a>L1 Ps.83.10a>L2 Ps.83.10a>L3 Ps.99.6a>L1 Ps.99.6a>L3 Ps.106.28a>L2 Ps.106.40a>L0 Ps.106.40a>L1
+note basis b: events narrated in 1 Samuel, Judges and Numbers spoken of as past; the exact far verses: 1 Sam 4.11 (ark taken), 1 Sam 7.9 (Samuel cried to YHWH), Num 25.11-13 (Phinehas)
+
+HOLD Ps.68.8a>L0 Ps.40.7a>L0 Ps.79.11a>L0 Ps.126.1a>L0
+note basis c or g: Judg 5.1 dates the Song of Deborah to the day of the victory, before David (Ps 68); Samuel's word to Saul (1 Sam 15.22) precedes David's reign (Ps 40); Joel 2.17 (the verse holding the wording, in Joel.2.15a) is dated 697-642 BC by tradition and Ps 79 is after 586 by 79.1; Ps 126 (at or after 538) is later than Ps 14 (David)
+
+HOLD Ps.4.7a>L0 Ps.15.1a>L1 Ps.15.1a>L2 Ps.16.5a>L0 Ps.17.6a>L0 Ps.17.15a>L0 Ps.29.10a>L0 Ps.31.15a>L0 Ps.33.6a>L0 Ps.39.13a>L0 Ps.50.7a>L0 Ps.50.16a>L0 Ps.51.9a>L0 Ps.60.8a>L0 Ps.66.5a>L0 Ps.67.2a>L0 Ps.68.2a>L0 Ps.68.33a>L0 Ps.69.23a>L0 Ps.72.15a>L0 Ps.72.15a>L1 Ps.72.18a>L1 Ps.77.14a>L0 Ps.77.14a>L1 Ps.77.17a>L0 Ps.78.1a>L0 Ps.78.5a>L0 Ps.78.12a>L0 Ps.78.12a>L1 Ps.78.21a>L0 Ps.78.40a>L0 Ps.78.40a>L1 Ps.78.52a>L0 Ps.78.52a>L1 Ps.78.56a>L1 Ps.80.2a>L0 Ps.81.7a>L0 Ps.81.7a>L1 Ps.81.7a>L2 Ps.81.7a>L3 Ps.86.8a>L0 Ps.86.14a>L0 Ps.89.6a>L0 Ps.89.29a>L0 Ps.90.3a>L0 Ps.92.13a>L0 Ps.95.7c>L1 Ps.95.7c>L2 Ps.99.6a>L0 Ps.99.6a>L2 Ps.103.6a>L0 Ps.103.6a>L1 Ps.103.15a>L0 Ps.104.19a>L0 Ps.104.27a>L0 Ps.105.7a>L0 Ps.105.7a>L1 Ps.105.7a>L2 Ps.105.12a>L0 Ps.105.16a>L0 Ps.105.16a>L1 Ps.105.16a>L2 Ps.105.16a>L3 Ps.105.23a>L0 Ps.105.23a>L1 Ps.105.26a>L0 Ps.105.26a>L2 Ps.105.26a>L3 Ps.105.26a>L4 Ps.105.37a>L0 Ps.105.37a>L1 Ps.105.37a>L2 Ps.106.6a>L1 Ps.106.6a>L2 Ps.106.6a>L3 Ps.106.6a>L4 Ps.106.13a>L0 Ps.106.16a>L0 Ps.106.16a>L1 Ps.106.19a>L0 Ps.106.19a>L1 Ps.106.24a>L0 Ps.106.24a>L2 Ps.106.28a>L0 Ps.106.28a>L1 Ps.106.28a>L3 Ps.106.32a>L0 Ps.106.34a>L0 Ps.106.34a>L1 Ps.106.34a>L2 Ps.106.34a>L3 Ps.107.39a>L3 Ps.110.4a>L0 Ps.111.1a>L0 Ps.114.7a>L0 Ps.115.4a>L0 Ps.118.10a>L0 Ps.132.6a>L0 Ps.135.1a>L3 Ps.135.8a>L0 Ps.135.8a>L1 Ps.135.8a>L2 Ps.135.13a>L0 Ps.135.13a>L1 Ps.136.1a>L0 Ps.136.4a>L0 Ps.136.10a>L0 Ps.136.10a>L1 Ps.136.17a>L1 Ps.136.17a>L2 Ps.145.8a>L0 Ps.146.5a>L0 Ps.146.10a>L0 Ps.97.1a>L2
+note basis a: the far end is in the Torah or Job; Ps 90 (Moses) to Gen 3.19 recalls the decree narrated as spoken at the beginning; for 136.10a>L0 the phrase בְּיָד חֲזָקָה וּבִזְרוֹעַ נְטוּיָה with the bringing out from Egypt also stands in Deut 4.34, 5.15, 7.19 and 11.2, so Deut 26.8 is one of several equal far ends (kept, not exclusive); 107.39a>L3: the wording is at Job 5.15-16, in the far passage Job.5.12a
+
+# ---------- completed: spans supplied ----------
+
+L completed Ps.18.8a>L0
+spans_ps Ps.18.16 וַיֵּרָאוּ אֲפִיקֵי מַיִם וַיִּגָּלוּ מוֹסְדוֹת תֵּבֵל ; Ps.18.14 וַיַּרְעֵם בַּשָּׁמַיִם יְהוָה
+spans_far 2Sam.22.16 וַיֵּרָאוּ אֲפִקֵי יָם יִגָּלוּ מֹסְדוֹת תֵּבֵל ; 2Sam.22.14 יַרְעֵם מִן־שָׁמַיִם יְהוָה
+correction note=spans added; parallel kept, no direction (basis e)
+reason The record named no wording at the 2 Samuel end. The two copies of the song agree here word for word apart from מַיִם / יָם and small differences of form; the theophany section 18.8-16 runs parallel to 2 Sam 22.8-16 throughout.
+
+L completed Ps.18.21a>L0
+spans_ps Ps.18.21 יִגְמְלֵנִי יְהוָה כְּצִדְקִי כְּבֹר יָדַי יָשִׁיב לִי ; Ps.18.25 וַיָּשֶׁב־יְהוָה לִי כְצִדְקִי
+spans_far 2Sam.22.21 יִגְמְלֵנִי יְהוָה כְּצִדְקָתִי כְּבֹר יָדַי יָשִׁיב לִי ; 2Sam.22.25 וַיָּשֶׁב יְהוָה לִי כְּצִדְקָתִי
+correction note=spans added; parallel kept, no direction (basis e)
+reason The record named no wording at the 2 Samuel end. 18.21 and 2 Sam 22.21 differ only in צִדְקִי / צִדְקָתִי; 18.25 and 2 Sam 22.25 differ in that word and in כְּבֹר יָדַי / כְּבֹרִי.
+
+L completed Ps.18.47a>L0
+spans_ps Ps.18.47 חַי־יְהוָה וּבָרוּךְ צוּרִי ; Ps.18.51 לְדָוִד וּלְזַרְעוֹ עַד־עוֹלָם
+spans_far 2Sam.22.47 חַי־יְהוָה וּבָרוּךְ צוּרִי ; 2Sam.22.51 לְדָוִד וּלְזַרְעוֹ עַד־עוֹלָם
+correction note=spans added; parallel kept, no direction (basis e)
+reason The record named no wording at the 2 Samuel end. The closing section 18.47-51 runs parallel to 2 Sam 22.47-51; the verses differ only in small matters of form (e.g. 18.47 lacks צוּר before יִשְׁעִי; 18.51 has the shorter spelling of the first word).
+
+L completed Ps.95.7c>L0
+spans_ps Ps.95.8 כִּמְרִיבָה כְּיוֹם מַסָּה בַּמִּדְבָּר ; Ps.95.9 אֲשֶׁר נִסּוּנִי אֲבוֹתֵיכֶם
+spans_far Exod.17.7 מַסָּה וּמְרִיבָה ; Exod.17.7 וְעַל נַסֹּתָם
+correction note=spans added at the Psalms end
+reason The record quoted the Exodus form of the names; the psalm has them in the reverse order and as separate words (כִּמְרִיבָה כְּיוֹם מַסָּה), with the verb of testing (נִסּוּנִי) that Exod 17.7 gives as the reason for the name Massah. The link holds; Ps 95 is David's by Heb 4.7, later than Exodus.
+
+L completed Ps.107.39a>L1
+spans_ps Ps.107.40 שֹׁפֵךְ בּוּז עַל־נְדִיבִים ; Ps.107.40 וַיַּתְעֵם בְּתֹהוּ לֹא־דָרֶךְ
+spans_far Job.12.21 שׁוֹפֵךְ בּוּז עַל־נְדִיבִים ; Job.12.24 וַיַּתְעֵם בְּתֹהוּ לֹא־דָרֶךְ
+correction ref=Job.12.21 and Job.12.24 (was Job.12.17, the first verse of the far passage); the clause of Job 12.24 is folded into this link, and Ps.107.39a>L2 is removed as its duplicate
+reason Both lines of Ps 107.40 stand word for word in one hymn of Job (12.21 and 12.24), within the same far passage Job.12.17b. The record's ref named Job 12.17, which does not hold the wording. Job is dated 1446-1406 BC (tradition); Ps 107 is undated, so the direction rests on Job's date being the earliest in the table.
+
+L completed Ps.113.7a>L0
+spans_ps Ps.113.7 מְקִימִי מֵעָפָר דָּל מֵאַשְׁפֹּת יָרִים אֶבְיוֹן ; Ps.113.8 לְהוֹשִׁיבִי עִם־נְדִיבִים
+spans_far 1Sam.2.8 מֵקִים מֵעָפָר דָּל מֵאַשְׁפֹּת יָרִים אֶבְיוֹן לְהוֹשִׁיב עִם־נְדִיבִים
+correction note=spans added at the Psalms end; direction basis stated
+reason The record quoted the Samuel form (מֵקִים, לְהוֹשִׁיב); the psalm has the forms with final -i (מְקִימִי, לְהוֹשִׁיבִי), and otherwise the words are the same. Direction: 1 Sam 2.1 sets the song on Hannah's lips at Shiloh, before Samuel's birth was complete in the story and before David; Ps 113 is undated, so the link is read from the psalm to the song on the basis of that testimony. Ps 113.9 (the barren woman made a joyful mother) matches the occasion of Hannah's song (1 Sam 1.2, 2.5 עַד־עֲקָרָה יָלְדָה שִׁבְעָה).
+
+# ---------- removed: direction wrong (psalm dated earlier than the far end) ----------
+
+L removed Ps.3.8a>L0
+spans_ps Ps.3.9 לַיהוָה הַיְשׁוּעָה
+spans_far Jonah.2.10 יְשׁוּעָתָה לַיהוָה
+correction note=any link from Jonah 2.10 to Ps 3.9 is for the Jonah analyst; no claim is made here that it holds
+reason Direction. Ps 3 is David's by its heading (1010-970 BC); Jonah is dated 793-753 BC. A link from Ps 3 to Jonah would point from the earlier text to the later. The shared words are also short and recur in other forms (cf. Ps 37.39 וּתְשׁוּעַת צַדִּיקִים מֵיְהוָה).
+
+L removed Ps.7.7a>L0
+spans_ps Ps.7.10 וּבֹחֵן לִבּוֹת וּכְלָיוֹת
+spans_far Jer.11.20 בֹּחֵן כְּלָיוֹת וָלֵב
+correction note=any link from Jer 11.20 (or 17.10, 20.12) to Ps 7.10 is for the Jeremiah analyst
+reason Direction. Ps 7 is David's by its heading; Jeremiah is dated 605 BC to open.
+
+L removed Ps.7.11a>L0
+spans_ps Ps.7.10 וּבֹחֵן לִבּוֹת וּכְלָיוֹת
+pascheck no
+spans_far Jer.11.20 בֹּחֵן כְּלָיוֹת וָלֵב
+reason Duplicate of Ps.7.7a>L0, and misplaced: the wording (7.10) lies in Ps.7.7a, not in Ps.7.11a (7.11-18). Also wrong in direction for the same reason as Ps.7.7a>L0.
+
+L removed Ps.15.1a>L0
+spans_ps Ps.15.1 מִי־יָגוּר בְּאָהֳלֶךָ
+spans_far Isa.33.14 מִי יָגוּר לָנוּ
+correction note=any link from Isa 33.14-16 to Ps 15 is for the Isaiah analyst
+reason Direction. Ps 15 is David's by its heading; Isaiah is dated 740-681 BC.
+
+L removed Ps.22.28a>L0
+spans_ps Ps.22.29 כִּי לַיהוָה הַמְּלוּכָה
+spans_far Obad.1.21 וְהָיְתָה לַיהוָה הַמְּלוּכָה
+correction note=any link from Obad 21 to Ps 22.29 is for the Obadiah analyst; the record's 'to' passage Obad.1.17b does not hold Obad 21, which lies in Obad.1.19a
+farpas Obad.1.19a
+reason Direction. Ps 22 is David's by its heading; Obadiah is dated 796-767 BC (tradition).
+
+L removed Ps.28.1a>L0
+spans_ps Ps.28.5 יֶהֶרְסֵם וְלֹא יִבְנֵם
+spans_far Jer.24.6 וּבְנִיתִים וְלֹא אֶהֱרֹס
+correction note=any link from Jeremiah to Ps 28.5 is for the Jeremiah analyst
+reason Direction. Ps 28 is David's by its heading; Jeremiah is dated 605 BC to open. The pair build / tear down is also frequent in Jeremiah (1.10, 18.7-9, 31.28, 42.10).
+
+L removed Ps.31.10a>L0
+spans_ps Ps.31.14 כִּי שָׁמַעְתִּי דִּבַּת רַבִּים מָגוֹר מִסָּבִיב
+spans_far Jer.20.10 כִּי שָׁמַעְתִּי דִּבַּת רַבִּים מָגוֹר מִסָּבִיב
+correction note=the words are identical; any link from Jer 20.10 to Ps 31.14 is for the Jeremiah analyst
+reason Direction. Ps 31 is David's by its heading; Jeremiah is dated 605 BC to open. The wording is identical, so a link exists, but it runs from Jeremiah to the psalm.
+
+L removed Ps.51.12a>L0
+spans_ps Ps.51.13 וְרוּחַ קָדְשְׁךָ
+spans_far Isa.63.10 אֶת־רוּחַ קָדְשׁוֹ
+correction note=any link from Isa 63.10-11 to Ps 51.13 is for the Isaiah analyst
+reason Direction. Ps 51 is David's by its heading (51.1-2); Isaiah is dated 740-681 BC.
+
+L removed Ps.103.15a>L1
+spans_ps Ps.103.15 אֱנוֹשׁ כֶּחָצִיר יָמָיו כְּצִיץ הַשָּׂדֶה
+spans_far Isa.40.6 כָּל־הַבָּשָׂר חָצִיר ; Isa.40.6 כְּצִיץ הַשָּׂדֶה
+correction note=any link from Isa 40.6-8 to Ps 103.15 is for the Isaiah analyst
+reason Direction. Ps 103 is David's by its heading; Isaiah is dated 740-681 BC.
+
+L removed Ps.72.8a>L0
+spans_ps Ps.72.8 וְיֵרְדְּ מִיָּם עַד־יָם וּמִנָּהָר עַד־אַפְסֵי־אָרֶץ
+spans_far Zech.9.10 וּמָשְׁלוֹ מִיָּם עַד־יָם וּמִנָּהָר עַד־אַפְסֵי־אָרֶץ
+correction note=any link from Zech 9.10 to Ps 72.8 is for the Zechariah analyst
+reason Direction. Ps 72 is headed לִשְׁלֹמֹה; by that heading it belongs to Solomon's time (970-931 BC). Zechariah is dated 520-518 BC. The wording is identical, so a link exists, but it runs from Zechariah to the psalm.
+
+L removed Ps.72.8a>L1
+spans_ps Ps.72.9 וְאֹיְבָיו עָפָר יְלַחֵכוּ
+spans_far Mic.7.17 יְלַחֲכוּ עָפָר כַּנָּחָשׁ
+correction note=the wording is at Mic 7.17 (the record's ref was Mic 7.14, the first verse of the far passage); any link from Micah to Ps 72.9 is for the Micah analyst
+reason Direction. Ps 72 (of Solomon) is earlier than Micah (750-686 BC). Licking the dust is also said of enemies in Isa 49.23.
+
+L removed Ps.105.1a>L0
+spans_ps Ps.105.1 הוֹדוּ לַיהוָה קִרְאוּ בִשְׁמוֹ הוֹדִיעוּ בָעַמִּים עֲלִילוֹתָיו
+spans_far Isa.12.4 הוֹדוּ לַיהוָה קִרְאוּ בִשְׁמוֹ הוֹדִיעוּ בָעַמִּים עֲלִילֹתָיו
+correction note=any link from Isa 12.4 to Ps 105.1 is for the Isaiah analyst
+reason Direction. 1 Chr 16.7-8 sets these words (Ps 105.1-15 = 1 Chr 16.8-22) in the song David gave to Asaph on the day the ark came to Jerusalem. On that testimony the line belongs to David's time and is earlier than Isaiah (740-681 BC), so a link from the psalm to Isaiah would point the wrong way.
+
+L removed Ps.100.4a>L0
+spans_ps Ps.100.5 כִּי־טוֹב יְהוָה לְעוֹלָם חַסְדּוֹ
+spans_far Jer.33.11 כִּי־טוֹב יְהוָה כִּי־לְעוֹלָם חַסְדּוֹ
+correction note=kept as expression Ps.P3.EX027; any link from Jer 33.11 to the psalm formula is for the Jeremiah analyst
+reason Direction and nature. Jer 33.11 gives these words as what will again be heard from 'those who say ... as they bring thanksgiving to the house of YHWH': Jeremiah quotes a song of the temple, so the formula is earlier than Jer 33.11, not drawn from it. 1 Chr 16.34 also sets the formula in David's day. The formula is recorded as an expression of the book.
+
+L removed Ps.136.1a>L1
+spans_ps Ps.136.1 הוֹדוּ לַיהוָה כִּי־טוֹב כִּי לְעוֹלָם חַסְדּוֹ
+spans_far Jer.33.11 כִּי־טוֹב יְהוָה כִּי־לְעוֹלָם חַסְדּוֹ
+correction note=kept as expression Ps.P3.EX027; the record's ref was Jer 33.10, the wording is at 33.11
+reason The same as Ps.100.4a>L0: Jer 33.11 quotes the temple formula; the link would point from the source to the text that quotes it.
+
+L removed Ps.118.10a>L1
+spans_ps Ps.118.14 עָזִּי וְזִמְרָת יָהּ וַיְהִי־לִי לִישׁוּעָה
+spans_far Isa.12.2 כִּי־עָזִּי וְזִמְרָת יָהּ יְהוָה וַיְהִי־לִי לִישׁוּעָה
+correction note=Ps.118.10a>L0 (to Exod 15.2) holds
+reason All the wording Ps 118.14 shares with Isa 12.2 is the wording of Exod 15.2, to which the psalm is already linked (Ps.118.10a>L0). Nothing else joins Ps 118 to Isa 12, and Ps 118 is undated, so neither the link nor its direction can be shown.
+
+L removed Ps.42.2a>L0
+spans_ps Ps.42.4 אַיֵּה אֱלֹהֶיךָ
+spans_far Mic.7.10 אַיּוֹ יְהוָה אֱלֹהָיִךְ
+correction note=the record's ref was Mic 7.7; the taunt is at Mic 7.10
+reason Not a link. The taunt 'where is your God' occurs in Ps 42.4, 42.11, 79.10, 115.2, Joel 2.17 and (with אַיּוֹ) Mic 7.10; no wording singles out Micah. Ps 42 is undated, so no direction can be shown either.
+
+L removed Ps.88.1a>L0
+spans_ps Ps.88.1 לְהֵימָן הָאֶזְרָחִי
+spans_far 1Kgs.5.11 וְהֵימָן
+correction note=question recorded in the running log
+reason Not shown. The heading and 1 Kgs 5.11 share a name. Whether the Heman of the heading is the man of 1 Kgs 5.11 is not settled by the texts: 1 Chr 2.6 names Ethan, Heman, Calcol and Dara as sons of Zerah, and 1 Chr 6.18 and 15.17-19 name a Levite singer Heman. 1 Kings is dated 561-538 BC and Ps 88 is undated, so the direction of a link from the heading to 1 Kings is not supported either. Citation needed for the identity: a commentary on the headings (e.g. Delitzsch, public domain).
+
+L removed Ps.89.1a>L0
+spans_ps Ps.89.1 לְאֵיתָן הָאֶזְרָחִי
+spans_far 1Kgs.5.11 מֵאֵיתָן הָאֶזְרָחִי
+correction note=question recorded in the running log
+reason Not shown, as for Ps.88.1a>L0: a shared name and gentilic; 1 Chr 2.6 and 1 Chr 6.29, 15.17-19 name men called Ethan in two lines; the identity is not settled from the texts, and 1 Kings (561-538 BC) is not shown to be earlier than the undated Ps 89. Citation needed for the identity.
+
+L removed Ps.90.1a>L0
+spans_ps Ps.90.1 לְמֹשֶׁה אִישׁ־הָאֱלֹהִים
+spans_far Deut.33.1 מֹשֶׁה אִישׁ הָאֱלֹהִים
+reason Not a link. The title 'Moses the man of God' names the same person in Deut 33.1, Josh 14.6, 1 Chr 23.14, 2 Chr 30.16 and Ezra 3.2 (located by script). Sharing the title does not show that the heading draws on Deut 33.1.
+
+# ---------- removed: duplicates and misplaced records ----------
+
+L removed Ps.67.2a>L1
+spans_ps Ps.67.2 אֱלֹהִים יְחָנֵּנוּ וִיבָרְכֵנוּ יָאֵר פָּנָיו אִתָּנוּ
+spans_far Num.6.24 יְבָרֶכְךָ יְהוָה
+reason Duplicate of Ps.67.2a>L0: the same psalm verse to the same far passage (the priestly blessing, Num.6.24a). Ps.67.2a>L0 holds.
+
+L removed Ps.86.8a>L1
+spans_ps Ps.86.8 אֵין־כָּמוֹךָ בָאֱלֹהִים
+spans_far Exod.15.11 מִי־כָמֹכָה בָּאֵלִם יְהוָה
+reason Duplicate of Ps.86.8a>L0 (same ends). Ps.86.8a>L0 holds.
+
+L removed Ps.96.7a>L1
+spans_ps Ps.96.7 הָבוּ לַיהוָה כָּבוֹד וָעֹז
+spans_far Ps.29.1 הָבוּ לַיהוָה כָּבוֹד וָעֹז
+reason Duplicate of Ps.96.7a>L0 (same ends, same note).
+
+L removed Ps.103.19a>L1
+spans_ps Ps.103.22 בָּרְכִי נַפְשִׁי אֶת־יְהוָה
+spans_far Ps.103.1 בָּרְכִי נַפְשִׁי אֶת־יְהוָה
+reason Duplicate of Ps.103.19a>L0 (same ends, same note).
+
+L removed Ps.106.16a>L2
+spans_ps Ps.106.17 תִּפְתַּח־אֶרֶץ וַתִּבְלַע דָּתָן
+spans_far Num.16.32 וַתִּפְתַּח הָאָרֶץ אֶת־פִּיהָ וַתִּבְלַע
+reason Duplicate of Ps.106.16a>L0: the same verse of the psalm to the same far passage, with the same wording. Ps.106.16a>L0 holds.
+
+L removed Ps.107.39a>L0
+spans_ps Ps.107.43 מִי־חָכָם
+pascheck no
+spans_far Hos.14.10 מִי חָכָם וְיָבֵן אֵלֶּה
+reason Misplaced duplicate: the wording is at 107.43, in Ps.107.43a, where Ps.107.43a>L0 records the same far end.
+
+L removed Ps.107.39a>L2
+spans_ps Ps.107.40 וַיַּתְעֵם בְּתֹהוּ לֹא־דָרֶךְ
+spans_far Job.12.24 וַיַּתְעֵם בְּתֹהוּ לֹא־דָרֶךְ
+reason Duplicate of Ps.107.39a>L1: the same psalm verse (107.40) to the same far passage (Job.12.17b). Its clause is folded into Ps.107.39a>L1. The record also named Job 12.22, which does not hold the wording (it is Job 12.24).
+
+L removed Ps.107.43a>L1
+spans_ps Ps.107.40 שֹׁפֵךְ בּוּז עַל־נְדִיבִים
+pascheck no
+spans_far Job.12.21 שׁוֹפֵךְ בּוּז עַל־נְדִיבִים
+reason Misplaced duplicate: the wording is at 107.40, in Ps.107.39a, where Ps.107.39a>L1 holds it.
+
+L removed Ps.107.43a>L2
+spans_ps Ps.107.40 וַיַּתְעֵם בְּתֹהוּ לֹא־דָרֶךְ
+pascheck no
+spans_far Job.12.24 וַיַּתְעֵם בְּתֹהוּ לֹא־דָרֶךְ
+reason Misplaced duplicate: the wording is at 107.40, in Ps.107.39a (see Ps.107.39a>L1).
+
+L removed Ps.107.43a>L3
+spans_ps Ps.107.42 וְכָל־עַוְלָה קָפְצָה פִּיהָ
+pascheck no
+spans_far Job.5.16 וְעֹלָתָה קָפְצָה פִּיהָ
+reason Misplaced duplicate: the wording is at 107.42, in Ps.107.39a, where Ps.107.39a>L3 holds it.
+
+L removed Ps.108.7a>L0
+spans_ps Ps.108.6 רוּמָה עַל־שָׁמַיִם אֱלֹהִים
+pascheck no
+spans_far Ps.57.12 רוּמָה עַל־שָׁמַיִם אֱלֹהִים
+reason Misplaced duplicate: the wording is at 108.6, in Ps.108.2a, and Ps.108.2a>L0 already joins 108.2-6 to the same far passage (Ps.57.7a).
+
+L removed Ps.114.7a>L1
+spans_ps Ps.114.8 חַלָּמִישׁ לְמַעְיְנוֹ־מָיִם
+spans_far Deut.8.15 מִצּוּר הַחַלָּמִישׁ
+reason Duplicate of Ps.114.7a>L0 (same ends). Ps.114.7a>L0 holds.
+
+L removed Ps.129.1a>L1
+spans_ps Ps.129.1 יֹאמַר־נָא יִשְׂרָאֵל
+spans_far Ps.124.1 יֹאמַר־נָא יִשְׂרָאֵל
+reason Duplicate of Ps.129.1a>L0 (same ends, same note).
+
+L removed Ps.132.10a>L0
+spans_ps Ps.132.8 קוּמָה יְהוָה
+pascheck no
+spans_far Num.10.35 קוּמָה יְהוָה
+reason Misplaced duplicate: the wording is at 132.8, in Ps.132.6a, where Ps.132.6a>L0 records the same far end. Ps.132.10a (132.10-12) has no wording from Num 10.35.
+
+L removed Ps.135.1a>L1
+spans_ps Ps.135.2 שֶׁעֹמְדִים בְּבֵית יְהוָה
+spans_far Ps.134.1 הָעֹמְדִים בְּבֵית־יְהוָה
+reason Duplicate of Ps.135.1a>L2 (same ends, same note).
+
+L removed Ps.139.23a>L1
+spans_ps Ps.139.23 חָקְרֵנִי אֵל וְדַע לְבָבִי
+spans_far Ps.139.1 חֲקַרְתַּנִי וַתֵּדָע
+reason Duplicate of Ps.139.23a>L0 (same ends, same note).
+
+# ---------- removed: shared element is common, not a link ----------
+
+L removed Ps.35.4a>L0
+spans_ps Ps.35.5 יִהְיוּ כְּמֹץ לִפְנֵי־רוּחַ
+spans_far Ps.1.4 כַּמֹּץ אֲשֶׁר־תִּדְּפֶנּוּ רוּחַ
+reason Not a link. Chaff before the wind as an image of the wicked is common (Job 21.18, Isa 17.13, 29.5, 41.15, Hos 13.3, Zeph 2.2; located by script); nothing singles out Ps 1. Ps 1 is undated, so the direction claimed (Ps 35 drawing on Ps 1) cannot be shown either.
+
+L removed Ps.36.6a>L0
+spans_ps Ps.36.8 בְּצֵל כְּנָפֶיךָ
+spans_far Ps.17.8 בְּצֵל כְּנָפֶיךָ
+correction kept_as=expression Ps.P3.EX010 (the shadow of your wings)
+reason Not a link: a recurring expression of the book (17.8, 36.8, 57.2, 63.8), recorded as an expression. Both psalms are David's, so no order between them can be shown.
+
+L removed Ps.37.30a>L0
+spans_ps Ps.37.30 פִּי־צַדִּיק יֶהְגֶּה חָכְמָה
+spans_far Ps.1.2 וּבְתוֹרָתוֹ יֶהְגֶּה
+reason Not a link. The verb הגה of speech or murmuring is common in the Psalms (35.28, 71.24, 115.7 and others); its objects differ here (wisdom; the torah). Ps 1 is undated.
+
+L removed Ps.38.22a>L0
+spans_ps Ps.38.23 חוּשָׁה לְעֶזְרָתִי
+spans_far Ps.22.20 לְעֶזְרָתִי חוּשָׁה
+reason Not a link. The plea 'hasten to my help', with 'do not be far', is a formula of the book (22.20, 38.22-23, 40.14, 70.2, 71.12); no wording singles out Ps 22, and both psalms are David's, so no order can be shown.
+
+L removed Ps.77.14a>L2
+spans_ps Ps.77.14 מִי־אֵל גָּדוֹל כֵּאלֹהִים
+spans_far Ps.71.19 אֱלֹהִים מִי כָמוֹךָ
+reason Not a link. The question of God's incomparability recurs (Exod 15.11, Deut 33.29, Ps 35.10, 71.19, 89.9 with מִי כָמוֹךָ; Ps 113.5 מִי כַּיהוָה); Ps 77.14 is already linked to its fuller source Exod 15.11 (Ps.77.14a>L0, with עֹשֵׂה פֶלֶא). The wording of 77.14 and 71.19 differs.
+
+L removed Ps.35.9a>L0
+spans_ps Ps.35.10 יְהוָה מִי כָמוֹךָ
+spans_far Exod.15.11 מִי־כָמֹכָה בָּאֵלִם יְהוָה
+reason Not shown. The two words מִי כָמוֹךָ alone occur also in Deut 33.29, 1 Sam 26.15, Ps 71.19 and 89.9 (located by script), and 'there is none like you' in 1 Kgs 8.23 and Ps 86.8; nothing else in Ps 35.10 (deliverance of the poor from the strong) is from Exod 15.
+
+L removed Ps.71.19a>L0
+spans_ps Ps.71.19 אֱלֹהִים מִי כָמוֹךָ
+spans_far Exod.15.11 מִי־כָמֹכָה
+reason Not shown, as for Ps.35.9a>L0: the two-word question alone; nothing else in 71.19 is from Exod 15.
+
+L removed Ps.102.19a>L1
+spans_ps Ps.102.19 לְדוֹר אַחֲרוֹן
+spans_far Ps.78.6 דּוֹר אַחֲרוֹן
+reason Not a link. דּוֹר אַחֲרוֹן 'a later generation' is also in Deut 29.21, Ps 48.14 and 78.4 (וְלַדּוֹר); a common phrase, and both psalms are undated.
+
+L removed Ps.107.1a>L0
+spans_ps Ps.107.1 הֹדוּ לַיהוָה כִּי־טוֹב כִּי לְעוֹלָם חַסְדּוֹ
+spans_far Ps.106.1 הוֹדוּ לַיהוָה כִּי־טוֹב כִּי לְעוֹלָם חַסְדּוֹ
+correction kept_as=expression Ps.P3.EX027 (his steadfast love endures for ever)
+reason Not a link: the formula opens 106, 107, 118 and 136 and closes 118; it is recorded as an expression of the book. No order between the undated psalms can be shown.
+
+L removed Ps.136.1a>L2
+spans_ps Ps.136.1 הוֹדוּ לַיהוָה כִּי־טוֹב כִּי לְעוֹלָם חַסְדּוֹ
+spans_far Ps.118.1 הוֹדוּ לַיהוָה כִּי־טוֹב כִּי לְעוֹלָם חַסְדּוֹ
+correction kept_as=expression Ps.P3.EX027
+reason As for Ps.107.1a>L0: a formula of the book, recorded as an expression.
+
+L removed Ps.144.9a>L1
+spans_ps Ps.144.9 שִׁיר חָדָשׁ
+spans_far Ps.33.3 שִׁיר חָדָשׁ
+correction kept_as=expression Ps.P3.EX014 (a new song)
+reason Not a link: 'a new song' is an expression of the book (33.3, 40.4, 96.1, 98.1, 144.9, 149.1) and of Isa 42.10; recorded as an expression.
+
+L removed Ps.149.1a>L0
+spans_ps Ps.149.1 שִׁירוּ לַיהוָה שִׁיר חָדָשׁ
+spans_far Ps.33.3 שִׁירוּ־לוֹ שִׁיר חָדָשׁ
+correction kept_as=expression Ps.P3.EX014
+reason As for Ps.144.9a>L1.
+
+L removed Ps.149.1a>L1
+spans_ps Ps.149.1 שִׁיר חָדָשׁ
+spans_far Ps.144.9 שִׁיר חָדָשׁ
+correction kept_as=expression Ps.P3.EX014
+reason As for Ps.144.9a>L1.
+
+L removed Ps.145.8a>L1
+spans_ps Ps.145.8 חַנּוּן וְרַחוּם יְהוָה
+spans_far Ps.111.4 חַנּוּן וְרַחוּם יְהוָה
+reason Not shown. The pair comes from YHWH's self-proclamation in Exod 34.6, to which Ps 145.8 is linked (Ps.145.8a>L0, near verbatim); the same order חַנּוּן וְרַחוּם stands also in Ps 112.4, Joel 2.13, Jonah 4.2, Neh 9.17, 31, 2 Chr 30.9. Nothing singles out Ps 111, which is undated.
+
+# ---------- corrected: direction not settled -> parallel ----------
+
+L corrected Ps.1.1a>L0
+spans_ps Ps.1.2 וּבְתוֹרָתוֹ יֶהְגֶּה יוֹמָם וָלָיְלָה ; Ps.1.3 יַצְלִיחַ
+spans_far Josh.1.8 וְהָגִיתָ בּוֹ יוֹמָם וָלַיְלָה ; Josh.1.8 תַּצְלִיחַ
+correction type=parallel ; was=repetition ; direction=not settled
+reason The shared wording (the torah murmured day and night, with prosperity from the root צלח) is real. Ps 1 has no heading and no date; Joshua is dated 1406-1003 BC. Neither text shows which is earlier, so the link is kept as a parallel without direction.
+
+L corrected Ps.1.1a>L1
+spans_ps Ps.1.3 כְּעֵץ שָׁתוּל עַל־פַּלְגֵי מָיִם ; Ps.1.3 וְעָלֵהוּ לֹא־יִבּוֹל
+spans_far Jer.17.8 כְּעֵץ שָׁתוּל עַל־מַיִם ; Jer.17.8 וְהָיָה עָלֵהוּ רַעֲנָן
+correction type=parallel ; was=repetition ; direction=not settled
+reason The tree planted by water, with its leaf and its fruit, is shared wording. Ps 1 is undated and Jeremiah is dated 605 BC to open; no text shows which is earlier.
+
+L corrected Ps.1.1a>L2
+spans_ps Ps.1.3 וְעָלֵהוּ לֹא־יִבּוֹל
+spans_far Ezek.47.12 לֹא־יִבּוֹל עָלֵהוּ
+correction type=parallel ; was=callback ; direction=not settled
+reason Shared wording (its leaf does not wither, with its fruit in its season / every month). Ps 1 is undated; Ezekiel 593-571 BC. Direction not shown.
+
+L corrected Ps.12.7a>L0
+spans_ps Ps.12.7 אִמֲרוֹת יְהוָה אֲמָרוֹת טְהֹרוֹת כֶּסֶף צָרוּף
+spans_far 2Sam.22.31 אִמְרַת יְהוָה צְרוּפָה
+correction type=parallel ; was=repetition ; direction=not settled
+reason Shared wording (the word of YHWH refined). Ps 12 is David's; the 2 Sam 22 song is also David's (2 Sam 22.1), and its copy Ps 18.31 is linked back to Ps 12 by Ps.18.26a>L2: the two records claimed opposite directions. No text shows which song is earlier; both are kept as parallels. Prov 30.5 has the same thought (כָּל־אִמְרַת אֱלוֹהַּ צְרוּפָה).
+
+L corrected Ps.18.26a>L2
+spans_ps Ps.18.31 אִמְרַת־יְהוָה צְרוּפָה
+spans_far Ps.12.7 אִמֲרוֹת יְהוָה
+correction type=parallel ; was=repetition ; direction=not settled
+reason As for Ps.12.7a>L0: both psalms are David's, and no text shows which is earlier.
+
+L corrected Ps.14.1a>L0
+spans_ps Ps.14.1 אָמַר נָבָל בְּלִבּוֹ אֵין אֱלֹהִים
+spans_far Ps.10.4 אֵין אֱלֹהִים
+correction type=parallel ; was=repetition ; direction=not settled
+reason The wicked man's denial 'there is no God' (10.4, with 'he said in his heart' at 10.6, 11, 13) and the fool's (14.1 = 53.2) are shared wording and thought. Ps 14 is David's; Ps 10 has no heading of its own (it is one poem with Ps 9, which is David's). No order can be shown.
+
+L corrected Ps.24.3a>L0
+spans_ps Ps.24.3 מִי־יַעֲלֶה בְהַר־יְהוָה
+spans_far Ps.15.1 מִי־יָגוּר בְּאָהֳלֶךָ מִי־יִשְׁכֹּן בְּהַר קָדְשֶׁךָ
+correction type=parallel ; was=repetition ; direction=not settled
+reason The entrance question and answer (structure record Ps.P3.ST023). Both psalms are David's; no order can be shown.
+
+L corrected Ps.30.7a>L0
+spans_ps Ps.30.10 הֲיוֹדְךָ עָפָר
+spans_far Ps.6.6 בִּשְׁאוֹל מִי יוֹדֶה־לָּךְ
+correction type=parallel ; was=callback ; direction=not settled
+reason No praise from the dead, with the verb ידה. Both psalms are David's; the thought also stands in 88.11-13, 115.17 and Isa 38.18. No order can be shown.
+
+L corrected Ps.31.20a>L0
+spans_ps Ps.31.22 בָּרוּךְ יְהוָה כִּי ; Ps.31.23 שָׁמַעְתָּ קוֹל תַּחֲנוּנַי
+spans_far Ps.28.6 בָּרוּךְ יְהוָה כִּי־שָׁמַע קוֹל תַּחֲנוּנָי
+correction type=parallel ; was=repetition ; direction=not settled
+reason Shared wording; both psalms are David's; no order can be shown.
+
+L corrected Ps.31.24a>L0
+spans_ps Ps.31.25 חִזְקוּ וְיַאֲמֵץ לְבַבְכֶם
+spans_far Ps.27.14 חֲזַק וְיַאֲמֵץ לִבֶּךָ
+correction type=parallel ; was=repetition ; direction=not settled
+reason Shared wording; both psalms are David's. The pair חזק / אמץ is also frequent in Deut 31 and Josh 1.
+
+L corrected Ps.36.1a>L0
+spans_ps Ps.36.1 לְעֶבֶד־יְהוָה לְדָוִד
+spans_far Ps.18.1 לְעֶבֶד יְהוָה לְדָוִד
+correction type=parallel ; was=repetition ; direction=not settled
+reason The heading 'of the servant of YHWH, of David' stands only in Pss 18 and 36 (located by script). Both are David's; no order can be shown.
+
+L corrected Ps.37.12a>L0
+spans_ps Ps.37.13 אֲדֹנָי יִשְׂחַק־לוֹ
+spans_far Ps.2.4 יִשְׂחָק אֲדֹנָי יִלְעַג־לָמוֹ
+correction type=parallel ; was=callback ; direction=not settled
+reason The Lord laughing at the wicked (also 59.9). Ps 2 is David's by Acts 4.25 and Ps 37 is David's; no order can be shown.
+
+L corrected Ps.37.27a>L0
+spans_ps Ps.37.27 סוּר מֵרָע וַעֲשֵׂה־טוֹב
+spans_far Ps.34.15 סוּר מֵרָע וַעֲשֵׂה־טוֹב
+correction type=parallel ; was=repetition ; direction=not settled
+reason Identical wording; both psalms are David's; no order can be shown.
+
+L corrected Ps.38.2a>L0
+spans_ps Ps.38.2 יְהוָה אַל־בְּקֶצְפְּךָ תוֹכִיחֵנִי וּבַחֲמָתְךָ תְיַסְּרֵנִי
+spans_far Ps.6.2 יְהוָה אַל־בְּאַפְּךָ תוֹכִיחֵנִי וְאַל־בַּחֲמָתְךָ תְיַסְּרֵנִי
+correction type=parallel ; was=repetition ; direction=not settled
+reason Near-identical opening (38.2 has בְּקֶצְפְּךָ for בְּאַפְּךָ and lacks the second אַל). Both psalms are David's; no order can be shown.
+
+L corrected Ps.40.14a>L0
+spans_ps Ps.40.15 יֵבֹשׁוּ וְיַחְפְּרוּ יַחַד מְבַקְשֵׁי נַפְשִׁי ; Ps.40.15 יִסֹּגוּ אָחוֹר
+spans_far Ps.35.4 יֵבֹשׁוּ וְיִכָּלְמוּ מְבַקְשֵׁי נַפְשִׁי יִסֹּגוּ אָחוֹר
+correction type=parallel ; was=repetition ; direction=not settled
+reason Shared wording (also 70.3, 71.13). Both psalms are David's; no order can be shown.
+
+L corrected Ps.53.2a>L0
+spans_ps Ps.53.2 אָמַר נָבָל בְּלִבּוֹ אֵין אֱלֹהִים
+spans_far Ps.14.1 אָמַר נָבָל בְּלִבּוֹ אֵין אֱלֹהִים
+correction type=parallel ; was=repetition ; direction=not settled
+reason Pss 14 and 53 are one psalm in two copies (structure record Ps.P3.ST006). Both are headed 'of David'; no text shows which copy is earlier.
+
+L corrected Ps.53.5a>L0
+spans_ps Ps.53.6 שָׁם פָּחֲדוּ־פַחַד
+spans_far Ps.14.5 שָׁם פָּחֲדוּ פָחַד
+correction type=parallel ; was=repetition ; direction=not settled
+reason As for Ps.53.2a>L0.
+
+L corrected Ps.53.7a>L0
+spans_ps Ps.53.7 מִי יִתֵּן מִצִּיּוֹן יְשֻׁעוֹת יִשְׂרָאֵל
+spans_far Ps.14.7 מִי יִתֵּן מִצִּיּוֹן יְשׁוּעַת יִשְׂרָאֵל
+correction type=parallel ; was=repetition ; direction=not settled
+reason As for Ps.53.2a>L0.
+
+L corrected Ps.59.7a>L0
+spans_ps Ps.59.9 וְאַתָּה יְהוָה תִּשְׂחַק־לָמוֹ תִּלְעַג לְכָל־גּוֹיִם
+spans_far Ps.2.4 יִשְׂחָק אֲדֹנָי יִלְעַג־לָמוֹ
+correction type=parallel ; was=callback ; direction=not settled
+reason Shared wording (שחק and לעג with לָמוֹ, and the nations: 2.1, 59.9). Both psalms are David's; no order can be shown.
+
+L corrected Ps.60.11a>L0
+spans_ps Ps.60.12 וְלֹא־תֵצֵא אֱלֹהִים בְּצִבְאוֹתֵינוּ
+spans_far Ps.44.10 וְלֹא־תֵצֵא בְּצִבְאוֹתֵינוּ
+correction type=parallel ; was=repetition ; direction=not settled
+reason Shared wording (also 108.12). Ps 60 is David's; Ps 44 (of the sons of Korah) is undated; no order can be shown.
+
+L corrected Ps.66.5a>L1
+spans_ps Ps.66.5 לְכוּ וּרְאוּ מִפְעֲלוֹת אֱלֹהִים
+spans_far Ps.46.9 לְכוּ־חֲזוּ מִפְעֲלוֹת יְהוָה
+correction type=parallel ; was=repetition ; direction=not settled
+reason Shared wording. Both psalms are undated.
+
+L corrected Ps.70.2a>L0
+spans_ps Ps.70.2 אֱלֹהִים לְהַצִּילֵנִי יְהוָה לְעֶזְרָתִי חוּשָׁה
+spans_far Ps.40.14 רְצֵה יְהוָה לְהַצִּילֵנִי יְהוָה לְעֶזְרָתִי חוּשָׁה
+correction type=parallel ; was=repetition ; direction=not settled
+reason Ps 70 is a second copy of Ps 40.14-18 (structure record Ps.P3.ST006). Both are headed 'of David'; no text shows which copy is earlier.
+
+L corrected Ps.70.5a>L0
+spans_ps Ps.70.5 יָשִׂישׂוּ וְיִשְׂמְחוּ בְּךָ כָּל־מְבַקְשֶׁיךָ
+spans_far Ps.40.17 יָשִׂישׂוּ וְיִשְׂמְחוּ בְּךָ כָּל־מְבַקְשֶׁיךָ
+correction type=parallel ; was=repetition ; direction=not settled
+reason As for Ps.70.2a>L0.
+
+L corrected Ps.71.1a>L0
+spans_ps Ps.71.1 בְּךָ־יְהוָה חָסִיתִי אַל־אֵבוֹשָׁה לְעוֹלָם
+spans_far Ps.31.2 בְּךָ יְהוָה חָסִיתִי אַל־אֵבוֹשָׁה לְעוֹלָם
+correction type=parallel ; was=repetition ; direction=not settled
+reason 71.1-3 and 31.2-4 share their wording. Ps 31 is David's; Ps 71 has no heading; no order can be shown.
+
+L corrected Ps.78.1a>L1
+spans_ps Ps.78.2 אֶפְתְּחָה בְמָשָׁל פִּי אַבִּיעָה חִידוֹת
+spans_far Ps.49.5 אֶפְתַּח בְּכִנּוֹר חִידָתִי
+correction type=parallel ; was=repetition ; direction=not settled
+reason The pair מָשָׁל / חִידָה with the verb פתח (49.5 also אַטֶּה לְמָשָׁל). Ps 78 (Asaph) and Ps 49 (sons of Korah) are undated. The pair מָשָׁל / חִידָה also stands in Prov 1.6 and Ezek 17.2.
+
+L corrected Ps.78.56a>L0
+spans_ps Ps.78.57 כְּקֶשֶׁת רְמִיָּה
+spans_far Hos.7.16 כְּקֶשֶׁת רְמִיָּה
+correction type=parallel ; was=repetition ; direction=not settled
+reason The phrase 'like a treacherous bow' stands only in these two places (located by script). Ps 78 (Asaph) reaches David (78.70-72) and is otherwise undated; Hosea is 760-686 BC. Nothing in either text shows which is earlier.
+
+L corrected Ps.79.5a>L0
+spans_ps Ps.79.6 שְׁפֹךְ חֲמָתְךָ אֶל־הַגּוֹיִם אֲשֶׁר לֹא־יְדָעוּךָ
+spans_far Jer.10.25 שְׁפֹךְ חֲמָתְךָ עַל־הַגּוֹיִם אֲשֶׁר לֹא־יְדָעוּךָ
+correction type=parallel ; was=repetition ; direction=not settled
+reason Near-identical (79.6-7 and Jer 10.25). Ps 79 is after 586 BC by 79.1; Jeremiah is dated 605 BC to open; the dates overlap and neither text shows which is earlier.
+
+L corrected Ps.81.12a>L0
+spans_ps Ps.81.13 בִּשְׁרִירוּת לִבָּם יֵלְכוּ בְּמוֹעֲצוֹתֵיהֶם
+spans_far Jer.7.24 וַיֵּלְכוּ בְּמֹעֵצוֹת בִּשְׁרִרוּת לִבָּם
+correction type=parallel ; was=callback ; direction=not settled
+reason Shared wording (walking in their counsels, in the stubbornness of their heart). Ps 81 (Asaph) is undated; Jeremiah 605 BC to open. שְׁרִרוּת לֵב also stands in Deut 29.18 and often in Jeremiah. Direction not shown.
+
+L corrected Ps.89.47a>L0
+spans_ps Ps.89.47 עַד־מָה יְהוָה ; Ps.89.47 תִּבְעַר כְּמוֹ־אֵשׁ
+spans_far Ps.79.5 עַד־מָה יְהוָה ; Ps.79.5 תִּבְעַר כְּמוֹ־אֵשׁ
+correction type=parallel ; was=repetition ; direction=not settled
+reason Shared wording. Ps 79 is after 586 BC; Ps 89 is undated. Neither text shows which is earlier.
+
+L corrected Ps.90.13a>L0
+spans_ps Ps.90.13 שׁוּבָה יְהוָה ; Ps.90.13 וְהִנָּחֵם עַל־עֲבָדֶיךָ
+spans_far Exod.32.12 שׁוּב מֵחֲרוֹן אַפֶּךָ וְהִנָּחֵם עַל־הָרָעָה לְעַמֶּךָ
+correction type=parallel ; was=callback ; direction=not settled
+reason Moses' plea 'turn ... and relent' at Sinai (Exod 32.12) and the prayer of Moses in Ps 90.13 share the two imperatives. Both are by Moses (1446-1406 BC); the plea at Sinai is narrated in the first year after the exodus, but the psalm's own time within Moses' life is not stated, so its order relative to the Exodus text is not shown.
+
+L corrected Ps.94.12a>L0
+spans_ps Ps.94.14 כִּי לֹא־יִטֹּשׁ יְהוָה עַמּוֹ
+spans_far 1Sam.12.22 כִּי לֹא־יִטֹּשׁ יְהוָה אֶת־עַמּוֹ
+correction type=parallel ; was=callback ; direction=not settled
+reason Near-identical wording. Ps 94 is undated, and 1 Samuel is dated 1050 BC to open; Samuel's speech is set at Saul's accession, but the psalm gives no time of its own, so its order relative to the speech is not shown.
+
+L corrected Ps.96.1a>L0
+spans_ps Ps.96.1 שִׁירוּ לַיהוָה שִׁיר חָדָשׁ
+spans_far Isa.42.10 שִׁירוּ לַיהוָה שִׁיר חָדָשׁ
+correction type=parallel ; was=repetition ; direction=not settled
+reason Shared wording. 1 Chr 16.23 sets the song of Ps 96 in David's day, but its line lacks the words שִׁיר חָדָשׁ, so that testimony does not date this line. 'A new song' is also an expression of the book (Ps.P3.EX014). Direction not shown.
+
+L corrected Ps.96.7a>L0
+spans_ps Ps.96.7 הָבוּ לַיהוָה כָּבוֹד וָעֹז
+spans_far Ps.29.1 הָבוּ לַיהוָה כָּבוֹד וָעֹז
+correction type=parallel ; was=repetition ; direction=not settled
+reason Identical wording. Ps 29 is David's; 1 Chr 16.28 sets Ps 96.7 in David's day. Both belong to David's time; no order can be shown.
+
+L corrected Ps.96.10a>L0
+spans_ps Ps.96.10 יְהוָה מָלָךְ אַף־תִּכּוֹן תֵּבֵל בַּל־תִּמּוֹט
+spans_far Ps.93.1 יְהוָה מָלָךְ ; Ps.93.1 אַף־תִּכּוֹן תֵּבֵל בַּל־תִּמּוֹט
+correction type=parallel ; was=repetition ; direction=not settled
+reason Identical wording. Ps 93 is undated; no order can be shown.
+
+L corrected Ps.97.1a>L0
+spans_ps Ps.97.2 צֶדֶק וּמִשְׁפָּט מְכוֹן כִּסְאוֹ
+spans_far Ps.89.15 צֶדֶק וּמִשְׁפָּט מְכוֹן כִּסְאֶךָ
+correction type=parallel ; was=repetition ; direction=not settled
+reason Identical apart from the suffix. Both psalms are undated.
+
+L corrected Ps.97.1a>L1
+spans_ps Ps.97.5 הָרִים כַּדּוֹנַג נָמַסּוּ
+spans_far Mic.1.4 וְנָמַסּוּ הֶהָרִים ; Mic.1.4 כַּדּוֹנַג
+correction type=parallel ; was=callback ; direction=not settled
+reason Mountains melting like wax. Ps 97 is undated; Micah 750-686 BC. Direction not shown. Wax melting is also an image in Ps 68.3 and 22.15.
+
+L corrected Ps.97.1a>L3
+spans_ps Ps.97.1 יְהוָה מָלָךְ
+spans_far Ps.93.1 יְהוָה מָלָךְ
+correction type=parallel ; was=repetition ; direction=not settled
+reason The acclamation of Pss 93, 96, 97, 99 (structure record Ps.P3.ST010). Both psalms are undated.
+
+L corrected Ps.97.7a>L0
+spans_ps Ps.97.9 עֶלְיוֹן עַל־כָּל־הָאָרֶץ
+spans_far Ps.83.19 עֶלְיוֹן עַל־כָּל־הָאָרֶץ
+correction type=parallel ; was=repetition ; direction=not settled
+reason Identical wording; both psalms are undated.
+
+L corrected Ps.97.7a>L1
+spans_ps Ps.97.8 וַתָּגֵלְנָה בְּנוֹת יְהוּדָה לְמַעַן מִשְׁפָּטֶיךָ
+spans_far Ps.48.12 תָּגֵלְנָה בְּנוֹת יְהוּדָה לְמַעַן מִשְׁפָּטֶיךָ
+correction type=parallel ; was=repetition ; direction=not settled
+reason Shared wording; both psalms are undated.
+
+L corrected Ps.98.1a>L0
+spans_ps Ps.98.3 רָאוּ כָל־אַפְסֵי־אָרֶץ אֵת יְשׁוּעַת אֱלֹהֵינוּ
+spans_far Isa.52.10 וְרָאוּ כָּל־אַפְסֵי־אָרֶץ אֵת יְשׁוּעַת אֱלֹהֵינוּ
+correction type=parallel ; was=repetition ; direction=not settled
+reason Near-identical wording (also 'his holy arm' 98.1 / Isa 52.10). Ps 98 is undated; Isaiah 740-681 BC. Direction not shown.
+
+L corrected Ps.98.1a>L1
+spans_ps Ps.98.1 שִׁירוּ לַיהוָה שִׁיר חָדָשׁ
+spans_far Ps.96.1 שִׁירוּ לַיהוָה שִׁיר חָדָשׁ
+correction type=parallel ; was=repetition ; direction=not settled
+reason Identical wording; 'a new song' is an expression of the book (Ps.P3.EX014). Both psalms lack a heading of author; no order can be shown.
+
+L corrected Ps.98.7a>L0
+spans_ps Ps.98.9 כִּי בָא לִשְׁפֹּט הָאָרֶץ יִשְׁפֹּט־תֵּבֵל בְּצֶדֶק
+spans_far Ps.96.13 כִּי בָא לִשְׁפֹּט הָאָרֶץ יִשְׁפֹּט־תֵּבֵל בְּצֶדֶק
+correction type=parallel ; was=repetition ; direction=not settled
+reason Identical wording. 1 Chr 16.33 sets the close of Ps 96 in David's day; Ps 98 is undated, and nothing shows it to be later or earlier.
+
+L corrected Ps.102.19a>L0
+spans_ps Ps.102.21 לִשְׁמֹעַ אֶנְקַת אָסִיר לְפַתֵּחַ בְּנֵי תְמוּתָה
+spans_far Ps.79.11 אֶנְקַת אָסִיר ; Ps.79.11 בְּנֵי תְמוּתָה
+correction type=parallel ; was=repetition ; direction=not settled
+reason The phrases 'the groaning of the prisoner' and 'sons of death' stand only in these two psalms (located by script). Ps 79 is after 586 BC; Ps 102 is undated. Direction not shown.
+
+L corrected Ps.102.24a>L0
+spans_ps Ps.102.27 כַּבֶּגֶד יִבְלוּ
+spans_far Isa.51.6 וְהָאָרֶץ כַּבֶּגֶד תִּבְלֶה
+correction type=parallel ; was=callback ; direction=not settled
+reason Heaven and earth wearing out like a garment. Ps 102 is undated; Isaiah 740-681 BC. Direction not shown.
+
+L corrected Ps.104.5a>L0
+spans_ps Ps.104.9 גְּבוּל־שַׂמְתָּ בַּל־יַעֲבֹרוּן
+spans_far Jer.5.22 אֲשֶׁר־שַׂמְתִּי חוֹל גְּבוּל לַיָּם ; Jer.5.22 וְלֹא יַעַבְרֶנְהוּ
+correction type=parallel ; was=callback ; direction=not settled
+reason The bound set for the sea which it shall not pass. Ps 104 is undated; Jeremiah 605 BC to open. The thought also stands in Job 38.8-11 and Prov 8.29. Direction not shown.
+
+L corrected Ps.105.26a>L1
+spans_ps Ps.105.36 וַיַּךְ כָּל־בְּכוֹר בְּאַרְצָם רֵאשִׁית לְכָל־אוֹנָם
+spans_far Ps.78.51 וַיַּךְ כָּל־בְּכוֹר בְּמִצְרָיִם רֵאשִׁית אוֹנִים
+correction type=parallel ; was=repetition ; direction=not settled
+reason Near-identical line. Pss 78 and 105 are undated (1 Chr 16 dates only 105.1-15); no order can be shown.
+
+L corrected Ps.105.37a>L3
+spans_ps Ps.105.41 פָּתַח צוּר וַיָּזוּבוּ מָיִם
+spans_far Ps.78.20 הִכָּה־צוּר וַיָּזוּבוּ מַיִם
+correction type=parallel ; was=repetition ; direction=not settled
+reason Shared wording (also Isa 48.21). Both psalms are undated in these verses.
+
+L corrected Ps.106.6a>L0
+spans_ps Ps.106.6 חָטָאנוּ עִם־אֲבוֹתֵינוּ הֶעֱוִינוּ הִרְשָׁעְנוּ
+spans_far 1Kgs.8.47 חָטָאנוּ וְהֶעֱוִינוּ רָשָׁעְנוּ
+correction type=parallel ; was=repetition ; direction=not settled
+reason The threefold confession. Solomon's prayer is set at the dedication of the temple, but 1 Kings is dated 561-538 BC, and Ps 106 is undated (1 Chr 16.34-36 dates only 106.1 and 106.47-48 to David's day); the same three verbs also stand in Dan 9.5. Direction not shown.
+
+L corrected Ps.106.19a>L2
+spans_ps Ps.106.23 עָמַד בַּפֶּרֶץ לְפָנָיו
+spans_far Ezek.22.30 וְעֹמֵד בַּפֶּרֶץ לְפָנַי
+correction type=parallel ; was=repetition ; direction=not settled
+reason Shared wording (standing in the breach before God). Ps 106 is undated in this verse; Ezekiel 593-571 BC. Direction not shown.
+
+L corrected Ps.106.24a>L1
+spans_ps Ps.106.26 וַיִּשָּׂא יָדוֹ לָהֶם ; Ps.106.27 וּלְזָרוֹתָם בָּאֲרָצוֹת
+spans_far Ezek.20.23 נָשָׂאתִי אֶת־יָדִי לָהֶם ; Ezek.20.23 וּלְזָרוֹת אוֹתָם בָּאֲרָצוֹת
+correction type=parallel ; was=repetition ; direction=not settled
+reason Shared wording (the raised hand of the oath and scattering among the lands). Ps 106 undated; Ezekiel 593-571 BC. Direction not shown.
+
+L corrected Ps.107.10a>L0
+spans_ps Ps.107.16 כִּי־שִׁבַּר דַּלְתוֹת נְחֹשֶׁת וּבְרִיחֵי בַרְזֶל גִּדֵּעַ
+spans_far Isa.45.2 דַּלְתוֹת נְחוּשָׁה אֲשַׁבֵּר וּבְרִיחֵי בַרְזֶל אֲגַדֵּעַ
+correction type=parallel ; was=repetition ; direction=not settled
+reason Near-identical wording. Ps 107 is undated; Isaiah 740-681 BC. Direction not shown.
+
+L corrected Ps.107.33a>L0
+spans_ps Ps.107.35 יָשֵׂם מִדְבָּר לַאֲגַם־מַיִם וְאֶרֶץ צִיָּה לְמֹצָאֵי מָיִם
+spans_far Isa.41.18 אָשִׂים מִדְבָּר לַאֲגַם־מַיִם וְאֶרֶץ צִיָּה לְמוֹצָאֵי מָיִם
+correction type=parallel ; was=repetition ; direction=not settled
+reason Near-identical wording. Ps 107 is undated; Isaiah 740-681 BC. Direction not shown.
+
+L corrected Ps.107.43a>L0
+spans_ps Ps.107.43 מִי־חָכָם וְיִשְׁמָר־אֵלֶּה
+spans_far Hos.14.10 מִי חָכָם וְיָבֵן אֵלֶּה
+correction type=parallel ; was=callback ; direction=not settled
+reason The closing wisdom question. Ps 107 is undated; Hosea 760-686 BC. Direction not shown.
+
+L corrected Ps.116.1a>L0
+spans_ps Ps.116.3 אֲפָפוּנִי חֶבְלֵי־מָוֶת
+spans_far Ps.18.5 אֲפָפוּנִי חֶבְלֵי־מָוֶת
+correction type=parallel ; was=repetition ; direction=not settled
+reason Identical wording (cords of death, expression Ps.P3.EX021). Ps 18 is David's; Ps 116 is undated. Direction not shown.
+
+L corrected Ps.118.1a>L0
+spans_ps Ps.118.2 יֹאמַר־נָא יִשְׂרָאֵל ; Ps.118.3 יֹאמְרוּ־נָא בֵית־אַהֲרֹן ; Ps.118.4 יֹאמְרוּ־נָא יִרְאֵי יְהוָה
+spans_far Ps.115.9 יִשְׂרָאֵל ; Ps.115.10 בֵּית אַהֲרֹן ; Ps.115.11 יִרְאֵי יְהוָה
+correction type=parallel ; was=repetition ; direction=not settled
+reason The triad Israel / house of Aaron / those who fear YHWH (also 135.19-20). Both psalms are undated.
+
+L corrected Ps.121.1a>L0
+spans_ps Ps.121.2 עֹשֵׂה שָׁמַיִם וָאָרֶץ
+spans_far Ps.115.15 עֹשֵׂה שָׁמַיִם וָאָרֶץ
+correction type=formula ; was=repetition ; direction=not settled
+reason The title 'maker of heaven and earth' is a formula (115.15, 121.2, 124.8, 134.3, 146.6). Both psalms are undated; no order can be shown.
+
+L corrected Ps.124.6a>L0
+spans_ps Ps.124.8 עֶזְרֵנוּ בְּשֵׁם יְהוָה עֹשֵׂה שָׁמַיִם וָאָרֶץ
+spans_far Ps.121.2 עֶזְרִי מֵעִם יְהוָה עֹשֵׂה שָׁמַיִם וָאָרֶץ
+correction type=formula ; was=repetition ; direction=not settled
+reason The formula with 'help'. Ps 124 is David's; Ps 121 is undated; no order can be shown.
+
+L corrected Ps.124.6a>L1
+spans_ps Ps.124.8 עֹשֵׂה שָׁמַיִם וָאָרֶץ
+spans_far Ps.115.15 עֹשֵׂה שָׁמַיִם וָאָרֶץ
+correction type=formula ; was=repetition ; direction=not settled
+reason As for Ps.124.6a>L0. The record's ref was Ps 115.12, the first verse of the far passage; the formula is at 115.15.
+
+L corrected Ps.124.1a>L0
+spans_ps Ps.124.1 יֹאמַר־נָא יִשְׂרָאֵל
+spans_far Ps.118.2 יֹאמַר־נָא יִשְׂרָאֵל
+correction type=formula ; was=repetition ; direction=not settled
+reason The call 'let Israel say' (118.2, 124.1, 129.1). Ps 124 is David's; Ps 118 is undated; no order can be shown.
+
+L corrected Ps.129.1a>L0
+spans_ps Ps.129.1 יֹאמַר־נָא יִשְׂרָאֵל
+spans_far Ps.124.1 יֹאמַר־נָא יִשְׂרָאֵל
+correction type=formula ; was=repetition ; direction=not settled
+reason As for Ps.124.1a>L0. Ps 129 is undated.
+
+L corrected Ps.128.5a>L0
+spans_ps Ps.128.6 שָׁלוֹם עַל־יִשְׂרָאֵל
+spans_far Ps.125.5 שָׁלוֹם עַל־יִשְׂרָאֵל
+correction type=formula ; was=repetition ; direction=not settled
+reason The closing blessing of two Songs of Ascents; both are undated.
+
+L corrected Ps.131.3a>L0
+spans_ps Ps.131.3 יַחֵל יִשְׂרָאֵל אֶל־יְהוָה
+spans_far Ps.130.7 יַחֵל יִשְׂרָאֵל אֶל־יְהוָה
+correction type=parallel ; was=repetition ; direction=not settled ; to=Ps.130.7a (was Ps.130.5a: 130.7 lies in Ps.130.7a)
+farpas Ps.130.7a
+reason Identical wording. The record's 'to' passage was wrong: 130.7 lies in Ps.130.7a, not Ps.130.5a. Ps 131 is David's; Ps 130 is undated; no order can be shown.
+
+L corrected Ps.132.11a>L0
+spans_ps Ps.132.11 נִשְׁבַּע־יְהוָה לְדָוִד ; Ps.132.11 לְכִסֵּא־לָךְ
+spans_far Ps.89.4 נִשְׁבַּעְתִּי לְדָוִד עַבְדִּי ; Ps.89.5 כִּסְאֲךָ
+correction type=parallel ; was=callback ; direction=not settled
+reason The oath to David with his throne and seed. Both psalms are undated, and both refer to the promise to David (2 Sam 7); no order between them can be shown.
+
+L corrected Ps.134.3a>L0
+spans_ps Ps.134.3 עֹשֵׂה שָׁמַיִם וָאָרֶץ
+spans_far Ps.115.15 עֹשֵׂה שָׁמַיִם וָאָרֶץ
+correction type=formula ; was=repetition ; direction=not settled
+reason As for Ps.121.1a>L0. The record's ref was Ps 115.12; the formula is at 115.15.
+
+L corrected Ps.134.3a>L1
+spans_ps Ps.134.3 עֹשֵׂה שָׁמַיִם וָאָרֶץ
+spans_far Ps.121.2 עֹשֵׂה שָׁמַיִם וָאָרֶץ
+correction type=formula ; was=repetition ; direction=not settled
+reason As for Ps.121.1a>L0.
+
+L corrected Ps.134.3a>L2
+spans_ps Ps.134.3 יְבָרֶכְךָ יְהוָה מִצִּיּוֹן
+spans_far Ps.128.5 יְבָרֶכְךָ יְהוָה מִצִּיּוֹן
+correction type=parallel ; was=repetition ; direction=not settled
+reason Identical wording; both psalms are undated.
+
+L corrected Ps.135.1a>L0
+spans_ps Ps.135.1 הַלְלוּ אֶת־שֵׁם יְהוָה הַלְלוּ עַבְדֵי יְהוָה
+spans_far Ps.113.1 הַלְלוּ עַבְדֵי יְהוָה הַלְלוּ אֶת־שֵׁם יְהוָה
+correction type=parallel ; was=repetition ; direction=not settled
+reason The same two calls in reverse order; both psalms are undated.
+
+L corrected Ps.135.1a>L2
+spans_ps Ps.135.2 שֶׁעֹמְדִים בְּבֵית יְהוָה
+spans_far Ps.134.1 עַבְדֵי יְהוָה הָעֹמְדִים בְּבֵית־יְהוָה
+correction type=parallel ; was=repetition ; direction=not settled
+reason Shared wording (servants of YHWH who stand in the house of YHWH); both psalms are undated.
+
+L corrected Ps.135.5a>L0
+spans_ps Ps.135.7 מַעֲלֶה נְשִׂאִים מִקְצֵה הָאָרֶץ בְּרָקִים לַמָּטָר עָשָׂה
+spans_far Jer.10.13 וַיַּעֲלֶה נְשִׂאִים מִקְצֵה ארץ בְּרָקִים לַמָּטָר עָשָׂה
+correction type=parallel ; was=repetition ; direction=not settled
+reason Near-identical wording (also Jer 51.16). Ps 135 is undated; Jeremiah 605 BC to open. Direction not shown.
+
+L corrected Ps.135.5a>L2
+spans_ps Ps.135.7 מִקְצֵה הָאָרֶץ בְּרָקִים לַמָּטָר עָשָׂה
+spans_far Jer.51.16 מִקְצֵה־אָרֶץ בְּרָקִים לַמָּטָר עָשָׂה
+correction type=parallel ; was=repetition ; direction=not settled
+reason As for Ps.135.5a>L0; the wording is at Jer 51.16 (the record's ref was 51.15).
+
+L corrected Ps.135.5a>L1
+spans_ps Ps.135.6 כֹּל אֲשֶׁר־חָפֵץ יְהוָה עָשָׂה
+spans_far Ps.115.3 כֹּל אֲשֶׁר־חָפֵץ עָשָׂה
+correction type=parallel ; was=repetition ; direction=not settled
+reason Shared wording; both psalms are undated.
+
+L corrected Ps.135.15a>L0
+spans_ps Ps.135.15 עֲצַבֵּי הַגּוֹיִם כֶּסֶף וְזָהָב מַעֲשֵׂה יְדֵי אָדָם
+spans_far Ps.115.4 עֲצַבֵּיהֶם כֶּסֶף וְזָהָב מַעֲשֵׂה יְדֵי אָדָם
+correction type=parallel ; was=repetition ; direction=not settled
+reason 135.15-18 and 115.4-8 are near identical (structure record Ps.P3.ST006); both psalms are undated.
+
+L corrected Ps.135.19a>L0
+spans_ps Ps.135.19 בֵּית יִשְׂרָאֵל ; Ps.135.19 בֵּית אַהֲרֹן ; Ps.135.20 יִרְאֵי יְהוָה
+spans_far Ps.115.9 יִשְׂרָאֵל ; Ps.115.10 בֵּית אַהֲרֹן ; Ps.115.11 יִרְאֵי יְהוָה
+correction type=parallel ; was=repetition ; direction=not settled
+reason The triad (with the house of Levi added in 135.20); both psalms undated.
+
+L corrected Ps.135.19a>L1
+spans_ps Ps.135.19 בֵּית יִשְׂרָאֵל ; Ps.135.20 יִרְאֵי יְהוָה
+spans_far Ps.118.2 יִשְׂרָאֵל ; Ps.118.4 יִרְאֵי יְהוָה
+correction type=parallel ; was=repetition ; direction=not settled
+reason As for Ps.135.19a>L0.
+
+L corrected Ps.136.17a>L0
+spans_ps Ps.136.19 לְסִיחוֹן מֶלֶךְ הָאֱמֹרִי ; Ps.136.20 וּלְעוֹג מֶלֶךְ הַבָּשָׁן ; Ps.136.21 וְנָתַן אַרְצָם לְנַחֲלָה
+spans_far Ps.135.11 לְסִיחוֹן מֶלֶךְ הָאֱמֹרִי ; Ps.135.11 וּלְעוֹג מֶלֶךְ הַבָּשָׁן ; Ps.135.12 וְנָתַן אַרְצָם נַחֲלָה
+correction type=parallel ; was=repetition ; direction=not settled
+reason Near-identical sequence. The record's ref was Ps 135.10, the first verse of the far passage. Both psalms are undated.
+
+L corrected Ps.144.3a>L0
+spans_ps Ps.144.3 יְהוָה מָה־אָדָם וַתֵּדָעֵהוּ בֶּן־אֱנוֹשׁ וַתְּחַשְּׁבֵהוּ
+spans_far Ps.8.5 מָה־אֱנוֹשׁ כִּי־תִזְכְּרֶנּוּ וּבֶן־אָדָם כִּי תִפְקְדֶנּוּ
+correction type=parallel ; was=repetition ; direction=not settled
+reason The question 'what is man' with its pair אָדָם / אֱנוֹשׁ (also Job 7.17). Both psalms are David's; the verbs differ. No order can be shown.
+
+L corrected Ps.144.5a>L0
+spans_ps Ps.144.5 יְהוָה הַט־שָׁמֶיךָ וְתֵרֵד
+spans_far Ps.18.10 וַיֵּט שָׁמַיִם וַיֵּרַד
+correction type=parallel ; was=repetition ; direction=not settled
+reason Shared wording; both psalms are David's; no order can be shown.
+
+L corrected Ps.144.5a>L1
+spans_ps Ps.144.6 בְּרוֹק בָּרָק וּתְפִיצֵם שְׁלַח חִצֶּיךָ וּתְהֻמֵּם
+spans_far Ps.18.15 וַיִּשְׁלַח חִצָּיו וַיְפִיצֵם וּבְרָקִים רָב וַיְהֻמֵּם
+correction type=parallel ; was=repetition ; direction=not settled
+reason Shared wording; both psalms are David's.
+
+L corrected Ps.144.5a>L2
+spans_ps Ps.144.7 שְׁלַח יָדֶיךָ מִמָּרוֹם ; Ps.144.7 מִמַּיִם רַבִּים
+spans_far Ps.18.17 יִשְׁלַח מִמָּרוֹם ; Ps.18.17 מִמַּיִם רַבִּים
+correction type=parallel ; was=repetition ; direction=not settled
+reason Shared wording; both psalms are David's.
+
+L corrected Ps.145.14a>L0
+spans_ps Ps.145.15 עֵינֵי־כֹל אֵלֶיךָ יְשַׂבֵּרוּ וְאַתָּה נוֹתֵן־לָהֶם אֶת־אָכְלָם בְּעִתּוֹ
+spans_far Ps.104.27 כֻּלָּם אֵלֶיךָ יְשַׂבֵּרוּן לָתֵת אָכְלָם בְּעִתּוֹ
+correction type=parallel ; was=repetition ; direction=not settled
+reason Near-identical wording. Ps 145 is David's; Ps 104 is undated; no order can be shown.
+
+L corrected Ps.146.3a>L0
+spans_ps Ps.146.3 אַל־תִּבְטְחוּ בִנְדִיבִים
+spans_far Ps.118.9 טוֹב לַחֲסוֹת בַּיהוָה מִבְּטֹחַ בִּנְדִיבִים
+correction type=parallel ; was=repetition ; direction=not settled
+reason Not trusting in nobles, with the root בטח. Both psalms are undated.
+
+L corrected Ps.112.4a>L0
+spans_ps Ps.112.4 חַנּוּן וְרַחוּם וְצַדִּיק
+spans_far Ps.111.4 חַנּוּן וְרַחוּם יְהוָה
+correction type=structural ; was=repetition
+reason Pss 111 and 112 are twin acrostics (structure record Ps.P3.ST012): words said of YHWH in 111 are said of the upright man in 112 (111.3 / 112.3 וְצִדְקָתוֹ עֹמֶדֶת לָעַד; 111.4 / 112.4). The link records the design of the pair in reading order, and claims no order of composition.
+
+# ---------- added ----------
+
+A parallel Ps.18.32a 2Sam.22.32a
+spans_ps Ps.18.32 כִּי מִי אֱלוֹהַּ מִבַּלְעֲדֵי יְהוָה וּמִי צוּר ; Ps.18.35 מְלַמֵּד יָדַי לַמִּלְחָמָה
+spans_far 2Sam.22.32 כִּי מִי־אֵל מִבַּלְעֲדֵי יְהוָה וּמִי צוּר ; 2Sam.22.35 מְלַמֵּד יָדַי לַמִּלְחָמָה
+justification Ps 18.32-37 runs parallel to 2 Sam 22.32-37, line by line, as the rest of the song does; this was the one passage of Ps 18 without a parallel record. Typed parallel: no direction is claimed (basis e of the hold record).
+direction not settled
+
+A callback Ps.8.6a Gen.1.26a
+spans_ps Ps.8.7 תַּמְשִׁילֵהוּ בְּמַעֲשֵׂי יָדֶיךָ ; Ps.8.8 בַּהֲמוֹת שָׂדָי ; Ps.8.9 צִפּוֹר שָׁמַיִם וּדְגֵי הַיָּם
+spans_far Gen.1.26 נַעֲשֶׂה אָדָם ; Gen.1.26 וְיִרְדּוּ בִדְגַת הַיָּם וּבְעוֹף הַשָּׁמַיִם וּבַבְּהֵמָה
+justification Man given rule over God's works, and the same three classes of creatures named (cattle / beasts of the field, birds of the heavens, fish of the sea), with the same human subject (8.5 אָדָם; Gen 1.26 אָדָם). The verb differs (משל in the psalm, רדה in Genesis) and the order of the list is reversed, so the link rests on the shared act and the shared list together, not on one word. Ps 8 is David's; Genesis is earlier.
+
+A back-reference Ps.51.1a 2Sam.12.1b
+spans_ps Ps.51.2 בְּבוֹא־אֵלָיו נָתָן הַנָּבִיא כַּאֲשֶׁר־בָּא אֶל־בַּת־שָׁבַע
+spans_far 2Sam.12.1 וַיִּשְׁלַח יְהוָה אֶת־נָתָן אֶל־דָּוִד וַיָּבֹא אֵלָיו
+justification The heading names the occasion: Nathan coming to David after David went in to Bathsheba. 2 Sam 12.1 narrates Nathan's coming with the same verb and object (וַיָּבֹא אֵלָיו); 2 Sam 11.4 narrates the act with Bathsheba. The heading speaks of the event as past (basis b).
+
+A back-reference Ps.52.1a 1Sam.22.9a
+spans_ps Ps.52.2 בְּבוֹא דּוֹאֵג הָאֲדֹמִי וַיַּגֵּד לְשָׁאוּל ; Ps.52.2 בָּא דָוִד אֶל־בֵּית אֲחִימֶלֶךְ
+spans_far 1Sam.22.9 וַיַּעַן דֹּאֵג הָאֲדֹמִי ; 1Sam.22.9 בָּא נֹבֶה אֶל
+justification The heading names Doeg the Edomite telling Saul that David had come to Ahimelech; 1 Sam 22.9 narrates Doeg's report to Saul that the son of Jesse came to Nob, to Ahimelech. The names (Doeg, the Edomite, Saul, Ahimelech) and the act agree (basis b).
+
+A back-reference Ps.54.1a 1Sam.23.19a
+spans_ps Ps.54.2 בְּבוֹא הַזִּיפִים וַיֹּאמְרוּ לְשָׁאוּל הֲלֹא דָוִד מִסְתַּתֵּר עִמָּנוּ
+spans_far 1Sam.23.19 וַיַּעֲלוּ זִפִים אֶל־שָׁאוּל ; 1Sam.23.19 הֲלוֹא דָוִד מִסְתַּתֵּר עִמָּנוּ
+justification The heading quotes the Ziphites' words to Saul, 'is not David hiding among us', which 1 Sam 23.19 has word for word (with the fuller spelling הֲלוֹא); 1 Sam 26.1 has the report again. Basis b.
+
+A back-reference Ps.60.1a 2Sam.8.1b
+spans_ps Ps.60.2 בְּהַצּוֹתוֹ אֶת אֲרַם נַהֲרַיִם וְאֶת־אֲרַם צוֹבָה
+spans_far 2Sam.8.3 וַיַּךְ דָּוִד אֶת־הֲדַדְעֶזֶר בֶּן־רְחֹב מֶלֶךְ צוֹבָה ; 2Sam.8.5 וַיַּךְ דָּוִד בַּאֲרָם
+justification The heading sets the psalm in David's war with Aram of Zobah; 2 Sam 8.3-6 narrates David's defeat of Hadadezer king of Zobah and of Aram. Aram Naharaim is not named in 2 Sam 8 (it is named with Zobah's allies in 1 Chr 19.6, a later text); the link rests on Zobah. Basis b.
+
+A back-reference Ps.60.1a 2Sam.8.7b
+spans_ps Ps.60.2 וַיַּךְ אֶת־אֱדוֹם בְּגֵיא־מֶלַח
+spans_far 2Sam.8.13 בְּגֵיא־מֶלַח שְׁמוֹנָה עָשָׂר אָלֶף ; 2Sam.8.14 וַיְהִי כָל־אֱדוֹם עֲבָדִים לְדָוִד
+justification The heading names the striking of Edom in the Valley of Salt; 2 Sam 8.13-14 narrates the battle in the Valley of Salt and Edom's subjection to David. The accounts differ: the heading has Joab and twelve thousand, 2 Sam 8.13 has David and eighteen thousand and reads אֲרָם (Aram) where 8.14 and the heading speak of Edom; 1 Chr 18.12 names Abishai and eighteen thousand of Edom. No source here explains the differences (citation needed: a commentary on the Psalms headings and on 2 Sam 8, e.g. Keil and Delitzsch, public domain). The place and the people struck are the basis of the link. Basis b.
+
+A callback Ps.74.1a Exod.15.14a
+spans_ps Ps.74.2 עֲדָתְךָ קָנִיתָ קֶּדֶם גָּאַלְתָּ שֵׁבֶט נַחֲלָתֶךָ
+spans_far Exod.15.16 עַם־זוּ קָנִיתָ
+justification God's people as the people he acquired (קָנִיתָ) and redeemed (גָּאַלְתָּ): the two verbs of the Song of the Sea (Exod 15.16 עַם־זוּ קָנִיתָ; 15.13 עַם־זוּ גָּאָלְתָּ), together in one verse of the psalm, which goes on to the mountain where God dwells (74.2 הַר־צִיּוֹן זֶה שָׁכַנְתָּ בּוֹ; Exod 15.17 הַר נַחֲלָתְךָ מָכוֹן לְשִׁבְתְּךָ). Ps 74 is after 586 BC by 74.3-8; Exodus is earlier.
+
+A callback Ps.75.7a 1Sam.2.6a
+spans_ps Ps.75.8 זֶה יַשְׁפִּיל וְזֶה יָרִים
+spans_far 1Sam.2.7 מַשְׁפִּיל אַף־מְרוֹמֵם
+justification God who brings low and lifts up (שׁפל hiphil with רום), with the horn of the wicked cut off and the horn of the righteous raised (75.5-6, 11; Hannah's song 1 Sam 2.1 רָמָה קַרְנִי, 2.10 וְיָרֵם קֶרֶן מְשִׁיחוֹ). The pair of verbs and the horn together join the two songs. Direction: 1 Sam 2.1 sets Hannah's song before David's time; Ps 75 is headed 'of Asaph', a name that 1 Chr 16.7 and 25.1 place in David's day at the earliest.
+
+A callback Ps.80.2a Gen.49.22b
+spans_ps Ps.80.2 רֹעֵה יִשְׂרָאֵל ; Ps.80.2 נֹהֵג כַּצֹּאן יוֹסֵף
+spans_far Gen.49.24 מִשָּׁם רֹעֶה אֶבֶן יִשְׂרָאֵל ; Gen.49.22 בֵּן פֹּרָת יוֹסֵף
+justification God is called the shepherd of Israel only here and in Jacob's blessing of Joseph (Gen 49.24, 'the shepherd, the stone of Israel'; located by script; Ezek 34.2 speaks of human 'shepherds of Israel'), and the psalm at once names Joseph as the flock (80.2) and Ephraim, Benjamin and Manasseh (80.3). The title with the tribe of the same blessing is the basis. Genesis is earlier; Ps 80 (Asaph) is undated but later than Genesis by the table.
+
+A parallel Ps.50.1a Josh.22.21b
+spans_ps Ps.50.1 אֵל אֱלֹהִים יְהוָה
+spans_far Josh.22.22 אֵל אֱלֹהִים יְהוָה
+justification The threefold name אֵל אֱלֹהִים יְהוָה stands only here and twice in Josh 22.22 (located by script), in both places of God who speaks or knows as witness and judge (Ps 50.1-7; Josh 22.22 'he knows'). Ps 50 (Asaph) is undated and Joshua is dated 1406-1003 BC; no text shows which is earlier, so no direction is claimed.
+direction not settled
+
+A callback Ps.100.1a Deut.28.45a
+spans_ps Ps.100.2 עִבְדוּ אֶת־יְהוָה בְּשִׂמְחָה
+spans_far Deut.28.47 לֹא־עָבַדְתָּ אֶת־יְהוָה אֱלֹהֶיךָ בְּשִׂמְחָה
+justification 'Serve YHWH with gladness' is the command whose neglect Deut 28.47 names as the cause of the curses; the phrase עבד אֶת־יְהוָה בְּשִׂמְחָה stands only in these two places (located by script). Deuteronomy is earlier.
+
+A callback Ps.103.1a Exod.15.22b
+spans_ps Ps.103.3 הָרֹפֵא לְכָל־תַּחֲלֻאָיְכִי
+spans_far Exod.15.26 כָּל־הַמַּחֲלָה ; Exod.15.26 כִּי אֲנִי יְהוָה רֹפְאֶךָ
+justification YHWH named as the healer (participle of רפא) of every disease (כָּל with a noun of the root חלה), as in YHWH's self-naming at Marah. Two roots and the title together; Exodus is earlier than Ps 103 (David).
+
+A back-reference Ps.114.3a Josh.3.14a
+spans_ps Ps.114.3 הַיַּרְדֵּן יִסֹּב לְאָחוֹר ; Ps.114.5 הַיַּרְדֵּן תִּסֹּב לְאָחוֹר
+spans_far Josh.3.16 וַיַּעַמְדוּ הַמַּיִם הַיֹּרְדִים מִלְמַעְלָה קָמוּ נֵד־אֶחָד
+justification The Jordan turned back is the stopping of the Jordan before the ark in Josh 3.14-17; the psalm speaks of it as past, with the going out from Egypt (114.1). Basis b (event narrated as past).
+
+A back-reference Ps.114.3a Exod.14.21a
+spans_ps Ps.114.3 הַיָּם רָאָה וַיָּנֹס ; Ps.114.5 מַה־לְּךָ הַיָּם כִּי תָנוּס
+spans_far Exod.14.21 וַיּוֹלֶךְ יְהוָה אֶת־הַיָּם
+justification The sea that fled is the sea driven back at the crossing (Exod 14.21-22), named with the going out from Egypt (114.1 בְּצֵאת יִשְׂרָאֵל מִמִּצְרָיִם). Basis b.
+
+A back-reference Ps.133.1a Lev.8.10a
+spans_ps Ps.133.2 כַּשֶּׁמֶן הַטּוֹב עַל־הָרֹאשׁ ; Ps.133.2 זְקַן־אַהֲרֹן
+spans_far Lev.8.12 וַיִּצֹק מִשֶּׁמֶן הַמִּשְׁחָה עַל רֹאשׁ אַהֲרֹן
+justification Oil on the head, and Aaron named: the anointing of Aaron narrated in Lev 8.12 (commanded in Exod 29.7). Oil, head and Aaron together are the basis. Leviticus is earlier than Ps 133 (David).
+
+A repetition Ps.135.5a Exod.18.10b
+spans_ps Ps.135.5 כִּי אֲנִי יָדַעְתִּי כִּי־גָדוֹל יְהוָה וַאֲדֹנֵינוּ מִכָּל־אֱלֹהִים
+spans_far Exod.18.11 עַתָּה יָדַעְתִּי כִּי־גָדוֹל יְהוָה מִכָּל־הָאֱלֹהִים
+justification 'I know that YHWH is great ... above all gods': Jethro's confession after hearing of the deliverance from Egypt, repeated in sequence (יָדַעְתִּי כִּי־גָדוֹל יְהוָה ... מִכָּל־[הָ]אֱלֹהִים), in a psalm that goes on to retell the same deliverance (135.8-9). Exodus is earlier.
+
+A callback Ps.139.13a Job.10.8a
+spans_ps Ps.139.13 תְּסֻכֵּנִי בְּבֶטֶן אִמִּי
+spans_far Job.10.11 וּבַעֲצָמוֹת וְגִידִים תְּסֹכְכֵנִי
+justification God weaving (סכך) the body before birth: the verb in this sense stands only here and in Job 10.11 (located by script; Prov 8.23 נִסַּכְתִּי is read as another root), in both places within a passage on God's hands shaping the speaker (Job 10.8-12; Ps 139.13-16). Job is earlier by the table (1446-1406 BC, tradition); Ps 139 is David's. The sense of the rare verb needs a lexicon (citation needed: BDB, public domain) for its word-sense record.
+
+A callback Ps.145.17a Deut.4.5b
+spans_ps Ps.145.18 קָרוֹב יְהוָה לְכָל־קֹרְאָיו
+spans_far Deut.4.7 אֱלֹהִים קְרֹבִים אֵלָיו כַּיהוָה אֱלֹהֵינוּ בְּכָל־קָרְאֵנוּ אֵלָיו
+justification YHWH near (קרוב) to all who call (קרא) on him, with כָּל: the root pair and the thought of Deut 4.7, which is said of Israel's God against the nations. Deuteronomy is earlier than Ps 145 (David).
+
+A callback Ps.146.3a Gen.3.17a
+spans_ps Ps.146.4 תֵּצֵא רוּחוֹ יָשֻׁב לְאַדְמָתוֹ
+spans_far Gen.3.19 עַד שׁוּבְךָ אֶל־הָאֲדָמָה
+justification Man returning (שׁוב) to the ground (אֲדָמָה) at death: the decree of Gen 3.19, also recalled in Ps 104.29 (Ps.104.27a>L0) and 90.3. Genesis is earlier.
+
+A callback Ps.146.5a Deut.10.17b
+spans_ps Ps.146.7 עֹשֶׂה מִשְׁפָּט לָעֲשׁוּקִים נֹתֵן לֶחֶם לָרְעֵבִים ; Ps.146.8 אֹהֵב צַדִּיקִים ; Ps.146.9 יְהוָה שֹׁמֵר אֶת־גֵּרִים יָתוֹם וְאַלְמָנָה
+spans_far Deut.10.18 עֹשֶׂה מִשְׁפַּט יָתוֹם וְאַלְמָנָה וְאֹהֵב גֵּר לָתֶת לוֹ לֶחֶם
+justification The same titles of YHWH in a run: 'doing justice' (עֹשֶׂה מִשְׁפָּט), the orphan and widow, the stranger, 'loving' (אֹהֵב) and 'giving bread' (לֶחֶם). Five shared elements within three verses. Deuteronomy is earlier.
+
+A callback Ps.147.7a Job.38.39a
+spans_ps Ps.147.9 נוֹתֵן לִבְהֵמָה לַחְמָהּ לִבְנֵי עֹרֵב אֲשֶׁר יִקְרָאוּ
+spans_far Job.38.41 מִי יָכִין לָעֹרֵב צֵידוֹ כִּי־ילדו אֶל־אֵל יְשַׁוֵּעוּ
+justification The young of the raven crying out and fed by God: the raven and its young, their cry, and God's provision of their food stand together only here and in YHWH's speech in Job 38.41. Job is earlier by the table (tradition); Ps 147 is undated.
+
+A callback Ps.147.15a Deut.4.5b
+spans_ps Ps.147.19 חֻקָּיו וּמִשְׁפָּטָיו לְיִשְׂרָאֵל ; Ps.147.20 לֹא עָשָׂה כֵן לְכָל־גּוֹי
+spans_far Deut.4.8 וּמִי גּוֹי גָּדוֹל אֲשֶׁר־לוֹ חֻקִּים וּמִשְׁפָּטִים צַדִּיקִם
+justification Israel alone among the nations (גּוֹי) given statutes and judgments (חֻקִּים וּמִשְׁפָּטִים): the thought and the word pair of Deut 4.8. Deuteronomy is earlier.
+
+A callback Ps.148.1a Gen.1.6a
+spans_ps Ps.148.4 וְהַמַּיִם אֲשֶׁר מֵעַל הַשָּׁמָיִם ; Ps.148.5 כִּי הוּא צִוָּה וְנִבְרָאוּ
+spans_far Gen.1.7 וּבֵין הַמַּיִם אֲשֶׁר מֵעַל לָרָקִיעַ
+justification 'The waters above the heavens': the waters above the firmament of Gen 1.7, the firmament being named 'heavens' in Gen 1.8, in a call to the created things that were made at God's command (148.5). Genesis is earlier.
+
+A parallel Ps.147.1a Isa.40.25a
+spans_ps Ps.147.4 מוֹנֶה מִסְפָּר לַכּוֹכָבִים לְכֻלָּם שֵׁמוֹת יִקְרָא
+spans_far Isa.40.26 הַמּוֹצִיא בְמִסְפָּר צְבָאָם לְכֻלָּם בְּשֵׁם יִקְרָא
+justification God numbering the stars and calling them all by name: מִסְפָּר, לְכֻלָּם, שֵׁם and יִקְרָא in the same order. Ps 147 is undated and Isaiah is dated 740-681 BC; no text shows which is earlier, so no direction is claimed.
+direction not settled

@@ -41,3 +41,37 @@ Pass 2 dates the Asaph psalms as a group with David's time in places. Asaph was 
 
 ### D. Things Pass 2 says the record will need, which I take up in step 4
 The Abimelech/Achish heading (34.1); the 12,000/18,000 and Joab/David/Abishai difference (60.1-2); the Ps 30 heading; Ps 95.7's split at הַיּוֹם; whether 149.9's "written judgment" is linked. I record the differences as the texts give them. I make no claim that either text is wrong.
+
+## Step 4: links where Psalms is the later text (Claude Opus 5.5, session_01HfwHj4BumnbFN7CxF5Buta, 2026-12-25)
+
+All 335 Pass 2 outbound links were decided (links.jsonl; hand-written decisions in work/links.txt, formatted and span-checked by psalms-tools/build_links.py). Result: 198 hold, 6 completed, 82 corrected, 49 removed; 25 added.
+
+### E. Direction
+- Removed because the psalm is dated earlier than the far end (each reverse link, if any, belongs to the far book's analyst; no claim is made here that it holds): 3.9 / Jonah 2.10; 7.10 / Jer 11.20 (two records); 15.1 / Isa 33.14; 22.29 / Obad 21; 28.5 / Jer 24.6; 31.14 / Jer 20.10 (identical wording); 51.13 / Isa 63.10; 103.15 / Isa 40.6; 72.8 / Zech 9.10 and 72.9 / Mic 7.17 (Ps 72 by its heading Solomon's); 105.1 / Isa 12.4 (1 Chr 16.7-8 sets the line in David's day); 100.5 and 136.1 / Jer 33.11 (Jer 33.11 quotes the temple formula as a song already sung).
+- Corrected to 'parallel, direction not settled' where the wording is real but no date settles the order: every undated psalm with a prophet or with Joshua, 1 Samuel or 1 Kings (1.2-3 with Josh 1.8, Jer 17.8, Ezek 47.12; 78.57 / Hos 7.16; 79.6 / Jer 10.25; 81.13 / Jer 7.24; 94.14 / 1 Sam 12.22; 96.1 / Isa 42.10; 97.5 / Mic 1.4; 98.3 / Isa 52.10; 102.27 / Isa 51.6; 104.9 / Jer 5.22; 106.6 / 1 Kgs 8.47; 106.23 / Ezek 22.30; 106.26-27 / Ezek 20.23; 107.16 / Isa 45.2; 107.35 / Isa 41.18; 107.43 / Hos 14.10; 135.7 / Jer 10.13, 51.16), and every pair of psalms where both are David's or one or both are undated (53/14, 70/40, 71/31, 144/18, 144/8 and the rest listed in links.jsonl). Formulas shared by several psalms (maker of heaven and earth; let Israel say; peace upon Israel) are typed 'formula' with no direction.
+- Pass 2 records 12.7a>L0 (Ps 12 to 2 Sam 22.31) and 18.26a>L2 (Ps 18.31 to Ps 12.7) claimed opposite directions for the same wording; both are now parallels.
+- Ps 90.13 / Exod 32.12: both by Moses; the psalm's place in Moses' life is not stated, so the order is not settled (parallel). 90.1 / Deut 33.1 removed: the title 'Moses the man of God' is also in Josh 14.6, 1 Chr 23.14, 2 Chr 30.16, Ezra 3.2.
+- Held on the testimony of a dated song or speech: Ps 68.8-9 / Judg 5.4 (Judg 5.1 'on that day'); Ps 113.7-8 / 1 Sam 2.8 (1 Sam 2.1, Hannah); Ps 40.7 / 1 Sam 15.22 (Samuel to Saul, before David reigned); Ps 79.10 / Joel 2.17 (Joel 697-642 BC by tradition, Ps 79 after 586).
+- Ps 108 / 57, 60: held as later arrangement on my reading that 108 joins the second halves of two fuller poems. No source states this; it is my judgement from the texts and is marked so in the hold record.
+
+### F. Removed as not links, and duplicates
+- Common elements, not links: chaff before the wind (35.5 / 1.4); shadow of your wings (36.8 / 17.8, kept as EX010); הגה (37.30 / 1.2); 'hasten to my help' (38.23 / 22.20); incomparability questions (35.10, 71.19 / Exod 15.11; 77.14 / 71.19); דּוֹר אַחֲרוֹן (102.19 / 78.6); 'his steadfast love endures for ever' (107.1 / 106.1; 136.1 / 118.1, kept as EX027); 'a new song' (144.9, 149.1 / 33.3, 144.9, kept as EX014); חַנּוּן וְרַחוּם (145.8 / 111.4); 'where is your God' (42.4 / Mic 7.10); 118.14 / Isa 12.2 (the shared wording is Exod 15.2, already linked).
+- Names only: 88.1 and 89.1 / 1 Kgs 5.11 (Heman, Ethan the Ezrahite). 1 Chr 2.6 and 1 Chr 6, 15.17-19 name men of these names in two lines; whether the heading means the man of 1 Kgs 5.11 is not settled. Citation needed: a commentary on the headings (e.g. Delitzsch, public domain).
+- Duplicates (same ends): 67.2a>L1, 86.8a>L1, 96.7a>L1, 103.19a>L1, 106.16a>L2, 107.39a>L2, 114.7a>L1, 129.1a>L1, 135.1a>L1, 139.23a>L1, 7.11a>L0. Misplaced (wording in another passage, already linked there): 107.39a>L0, 107.43a>L1-L3, 108.7a>L0, 132.10a>L0.
+- Wrong 'to' passage ids in Pass 2: 22.28a>L0 (Obad 21 lies in Obad.1.19a, not 1.17b; the link is removed anyway); 131.3a>L0 (130.7 lies in Ps.130.7a, not 130.5a; corrected).
+
+### G. Added (25)
+Headings: 51.2 / 2 Sam 12.1 (Nathan); 52.2 / 1 Sam 22.9 (Doeg); 54.2 / 1 Sam 23.19 (Ziphites, word for word); 60.2 / 2 Sam 8.3-5 (Zobah) and 8.13-14 (Valley of Salt). Torah and Job: 8.7-9 / Gen 1.26; 74.2 / Exod 15.13-17; 80.2 / Gen 49.22-24; 100.2 / Deut 28.47; 103.3 / Exod 15.26; 114.3, 5 / Exod 14.21 and Josh 3.16; 133.2 / Lev 8.12; 135.5 / Exod 18.11; 139.13 / Job 10.11; 145.18 / Deut 4.7; 146.4 / Gen 3.19; 146.7-9 / Deut 10.18; 147.9 / Job 38.41; 147.19-20 / Deut 4.8; 148.4 / Gen 1.7. Hannah: 75.8 / 1 Sam 2.7. Parallels without direction: 18.32-37 / 2 Sam 22.32-37; 50.1 / Josh 22.22 (אֵל אֱלֹהִים יְהוָה, only there); 147.4 / Isa 40.26.
+
+### H. Considered and not added (a blank is preferable to a false correlation)
+- 137.7 / Obad 11-14: Edom and 'the day of Jerusalem' are shared, but the psalm speaks of the event of 586, and Obadiah is dated 796-767 BC by tradition; that the psalm draws on Obadiah's text is not shown.
+- 137.8-9 / Isa 13.16, Jer 51.56: the verbs differ (נפץ / רטש); Jeremiah's date overlaps. Not added.
+- 63.1 'in the wilderness of Judah': fits 1 Sam 23-24 and 2 Sam 15.23-28 alike; the heading does not say which. Not added.
+- 7.1 'Cush the Benjaminite' and 30.1 'dedication of the house': no narrative names either; no link.
+- 149.9 מִשְׁפָּט כָּתוּב 'the judgment written': which writing is meant is not stated (Deut 32.41-43 shares only נקם). Left for step 5 (word sense), not linked. Citation needed for any identification.
+- 119.73 (ידיך עשוני ויכוננוני): the words are shared with both Deut 32.6 and Job 10.8 / 31.15; no single source is shown. 126.4 / Deut 30.3 (שׁוּב שְׁבוּת, a frequent idiom); 132.2, 5 / Gen 49.24 (the title אֲבִיר יַעֲקֹב alone); 132.13-14 / Deut 12.5, 9; 133.3 / Deut 28.8; 134.3 / Num 6.24; 145.3 / Job 5.9; 147.4 / Gen 15.5; 147.14 / Deut 32.14 (also Ps 81.17); 148.7 / Gen 1.21; 149.3 / Exod 15.20; 150.6 / Gen 2.7; 90.13 / Deut 32.36; 109.18 / Num 5.22: shared single words, idioms or images only. Not added.
+
+### I. Differences recorded, not explained (citation needed)
+- 34.1 names Abimelech; 1 Sam 21.11-16 names Achish king of Gath; the act וַיְשַׁנּוֹ אֶת־טַעְמוֹ is the same.
+- 60.2: Joab, Edom, 12,000; 2 Sam 8.13: David, 'Aram' (MT), 18,000; 1 Chr 18.12: Abishai, Edom, 18,000. Aram Naharaim is not named in 2 Sam 8.
+Source that would supply an explanation: a commentary on the Psalms headings and on 2 Sam 8 (e.g. Keil and Delitzsch, public domain). Not in the library list consulted; marked citation needed. No claim is made that either text is wrong.
