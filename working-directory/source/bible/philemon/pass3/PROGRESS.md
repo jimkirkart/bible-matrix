@@ -3,7 +3,7 @@
 - Branch: pass3-philemon. Clone: /home/user/analysts/philemon.
 - Step 1 (reading and notes): done.
 - Step 2 (earlier notes, running log): done.
-- Step 3 (structure, expressions, concepts, subjects): pending.
+- Step 3 (structure, expressions, concepts, subjects): done (generator scripts kept outside the repo in /tmp/phlmtools/gen; the jsonl files are the record).
 - Step 4 (links): pending.
 - Step 5 (word senses): pending.
 - Step 6 (synopses): pending.
