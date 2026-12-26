@@ -1,4 +1,4 @@
-/* Graph additions: verse text in place of synopses; selecting a linked verse shows it beside the current passage, full chapters, below the graph. */
+/* Graph additions: the text of each passage; selecting the text of a linked passage shows it beside the passage it is linked with, full chapters, below the graph. */
 (function () {
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   let MAP = null; const TXT = {};
@@ -15,7 +15,8 @@
   const label = id => { const m = id.match(/^(\w+)\.(\d+)\.(\d+)/); return m ? m[1] + ' ' + m[2] + ':' + m[3] : id; };
   const st = document.createElement('style');
   st.textContent = `.vtx{display:block;margin:2px 0 4px;cursor:pointer;border-radius:4px;padding:2px 4px}.vtx:hover{background:#e4e8f4}.vtx.on{background:#e4e8f4;outline:2px solid #2b3a67}
-  .vtx .n{font:600 11px 'Source Sans 3',sans-serif;color:#5d626b;vertical-align:super;padding-right:3px}.vtx::after{content:' ⇆ side by side';font:600 11px 'Source Sans 3',sans-serif;color:#2b3a67}
+  .vtxt{display:block;margin:2px 0 4px}#tip .vtxt{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:8;overflow:hidden}
+  .vtx .n,.vtxt .n{font:600 11px 'Source Sans 3',sans-serif;color:#5d626b;vertical-align:super;padding-right:3px}.vtx::after{content:' ⇆ side by side';font:600 11px 'Source Sans 3',sans-serif;color:#2b3a67}
   #cmpv{position:fixed;left:0;right:0;bottom:0;height:50vh;z-index:49;background:#fff;border-top:2px solid #2b3a67;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
   #cmpv>section{display:flex;flex-direction:column;min-height:0;border-right:1px solid #dcdde0}
   #cmpv header{display:flex;justify-content:space-between;gap:6px;padding:6px 10px;background:#f1f2f6;font:600 14px 'Source Sans 3',sans-serif}
@@ -38,15 +39,14 @@
     s.innerHTML = `<header><span>${esc(label(id))}</span><span><a href="read.html#P:${esc(id)}">Read by unit</a> · <a href="index.html#e-${esc(id.replace(/\./g, '-'))}">Matrix</a></span></header><div class="bd">${h || '<p>No text found.</p>'}</div>`;
     return s;
   }
-  async function openView(other) {
-    const m = location.hash.match(/^#e-(.+)$/); if (!m) return; const cur = m[1].replace(/-/g, '.');
+  async function openView(cur, other, from) {
     closeView(); const v = document.createElement('div'); v.id = 'cmpv'; document.body.appendChild(v); document.body.classList.add('cmpopen');
     v.innerHTML = '<button id="cmpx" aria-label="Close the side-by-side view">× Close side by side</button>';
     for (const [ix, id] of [cur, other].entries()) { const s = await column(id); s.querySelector('header').dataset.pg = ix ? '‹ swipe back to ' + label(cur) : 'swipe for ' + label(other) + ' ›'; v.appendChild(s); const hit = s.querySelector('.hit'); if (hit) s.querySelector('.bd').scrollTop = hit.offsetTop - 60; }
-    for (const x of document.querySelectorAll('.vtx')) x.classList.toggle('on', x.dataset.id === other);
+    for (const x of document.querySelectorAll('.vtx')) x.classList.toggle('on', x === from);
   }
   async function fill() {
-    for (const e of document.querySelectorAll('.vtx:not([data-done])')) {
+    for (const e of document.querySelectorAll('.vtx:not([data-done]),.vtxt:not([data-done])')) {
       e.dataset.done = 1; const id = e.dataset.id, b = id.split('.')[0], vs = await verses(id), T = await getTxt(b);
       if (vs.length) e.innerHTML = vs.map(k => `<span class="n">${esc(k.replace('.', ':'))}</span>${esc((T[k] || [])[1] || '')}`).join(' ');
     }
@@ -54,7 +54,7 @@
   let lastHash = location.hash;
   addEventListener('hashchange', () => { if (location.hash !== lastHash) { lastHash = location.hash; closeView(); } });
   document.addEventListener('click', ev => {
-    const x = ev.target.closest('.vtx'); if (x) { ev.preventDefault(); ev.stopPropagation(); openView(x.dataset.id); return; }
+    const x = ev.target.closest('.vtx'); if (x) { ev.preventDefault(); ev.stopPropagation(); openView(x.dataset.with, x.dataset.id, x); return; }
     if (ev.target.closest('#cmpx')) closeView();
   }, true);
   new MutationObserver(() => fill()).observe(document.documentElement, { childList: true, subtree: true });

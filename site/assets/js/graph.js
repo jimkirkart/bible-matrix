@@ -5,6 +5,10 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const hid=id=>'e-'+id.replace(/\./g,'-');
 let IX,G,NODE={},OUT={},IN={},CORP={},HID={},ORD={},nodes=[],edges=[],T={x:0,y:0,s:1},raf=0,alpha=0,DIR='both',TRAIL=[];
 const col=k=>`var(--c-${k})`,ref=n=>`${NM[n[1]]} ${n[4]}`,sref=n=>`${n[1]} ${n[4]}`;
+// The words of a passage, filled in by graph_p2.js once its book has loaded.
+const words=id=>`<span class="vtxt" data-id="${esc(id)}"></span>`;
+// The same words, to be selected to open the two passages side by side.
+const beside=(id,other)=>`<span class="vtx" data-id="${esc(id)}" data-with="${esc(other)}"></span>`;
 const vk=id=>{const n=NODE[id];return (ORD[n[1]]??999)*1e7+n[2]*1e4+(parseInt(n[4].split(':')[1])||0)};
 // ---------- overview (force layout)
 function sim(){if(RING)return;const W=$('stage').clientWidth,H=$('stage').clientHeight,cx=W/2,cy=H/2,n=nodes.length,k=Math.sqrt(W*H/Math.max(n,1))*.55;
@@ -141,30 +145,30 @@ function pair(x,y){mode('pair'); // x cites y
   const E=G.edges.filter(([a,b])=>NODE[a][1]===x&&NODE[b][1]===y);
   const Ls=[...new Set(E.map(e=>e[0]))].sort((a,b)=>vk(a)-vk(b)),Rs=[...new Set(E.map(e=>e[1]))].sort((a,b)=>vk(a)-vk(b));
   const cnt=(id,i)=>E.filter(e=>e[i]===id).length;
-  const mk=id=>{const n=NODE[id];return{key:id,label:sref(n),fill:col(CORP[n[1]]),aria:`${ref(n)}: ${n[5]}`,tip:`<b>${esc(ref(n))}</b><br>${esc(n[5])}<br><span style="color:var(--mute)">Select to open this passage with everything it cites and everything that cites it.</span>`,go:()=>nav(hid(id))}};
+  const mk=id=>{const n=NODE[id];return{key:id,label:sref(n),fill:col(CORP[n[1]]),aria:ref(n),tip:`<b>${esc(ref(n))}</b><br>${words(id)}<br><span style="color:var(--mute)">Select to open this passage with everything it cites and everything that cites it.</span>`,go:()=>nav(hid(id))}};
   const same=x===y;
   colView({left:Ls.map(mk),right:Rs.map(mk),lh:same?`${NM[x]}: citing passage`:`${NM[x]} (citing)`,rh:same?`${NM[y]}: passage cited`:`${NM[y]} (cited)`,rowH:26,links:E.map(([a,b,,p])=>({a,b,w:1.2,cls:p?'in par':'in'}))});
   const rev=!same&&((BOUT[y]||{})[x]||0);
-  const grp=Ls.map(a=>{const n=NODE[a];return `<div class="pair"><b><a href="index.html#${hid(a)}">${esc(ref(n))}</a></b> <span class="q">${esc(n[5])}</span><br>${E.filter(e=>e[0]===a).map(([,b,t,p])=>{const m=NODE[b];return `${p?'↔ parallel, no direction, with':'→ cites'} <a href="index.html#${hid(b)}">${esc(ref(m))}</a> <span class="q">(${esc(t)}) ${esc(m[5])}</span>`}).join('<br>')}</div>`}).join('');
-  $('side').innerHTML=`<h2>${same?`References within ${esc(NM[x])}`:`${esc(NM[x])} citing ${esc(NM[y])}`}</h2><p>${E.length} reference${E.length===1?'':'s'}. Each passage on the left cites the passage it is joined to on the right. Select a passage in the graph to follow its own references; the links below open the passage in the matrix.</p>
+  const grp=Ls.map(a=>{const n=NODE[a];return `<div class="pair"><b><a href="index.html#${hid(a)}">${esc(ref(n))}</a></b>${words(a)}${E.filter(e=>e[0]===a).map(([,b,t,p])=>{const m=NODE[b];return `${p?'↔ parallel, no direction, with':'→ cites'} <a href="index.html#${hid(b)}">${esc(ref(m))}</a> <span class="q">(${esc(t)})</span>${beside(b,a)}`}).join('')}</div>`}).join('');
+  $('side').innerHTML=`<h2>${same?`References within ${esc(NM[x])}`:`${esc(NM[x])} citing ${esc(NM[y])}`}</h2><p>${E.length} reference${E.length===1?'':'s'}. Each passage on the left cites the passage it is joined to on the right. Select a passage in the graph to follow its own references. Below, select the text of a cited passage to read it side by side with the passage that cites it; the references open the matrix.</p>
 <div class="acts">${same?'':`<button class="b" type="button" data-h="p-${y}-${x}">${esc(NM[y])} citing ${esc(NM[x])} (${rev})</button><button class="b" type="button" data-h="b-${x}">Open ${esc(NM[x])}</button><button class="b" type="button" data-h="b-${y}">Open ${esc(NM[y])}</button>`}</div>${grp}`}
 function unitView(b,inU,label){mode('pass');
   const S=new Set(G.nodes.filter(n=>n[1]===b&&inU(n)).map(n=>n[0]));const vkey=id=>vk(id);
   const insE=G.edges.filter(([a,c])=>S.has(c)&&!S.has(a)),outE=G.edges.filter(([a,c])=>S.has(a)&&!S.has(c)),wE=G.edges.filter(([a,c])=>S.has(a)&&S.has(c));
   const showI=DIR!=='out',showO=DIR!=='in';
   const L=[...new Set(insE.map(e=>e[0]))].sort((x,y)=>vkey(x)-vkey(y)),R=[...new Set(outE.map(e=>e[1]))].sort((x,y)=>vkey(x)-vkey(y));
-  const mk=o=>{const m=NODE[o];return{key:o,label:sref(m),fill:col(CORP[m[1]]),aria:`${ref(m)}: ${m[5]}`,tip:`<b>${esc(ref(m))}</b><br>${esc(m[5])}<br><span style="color:var(--mute)">Select to move to this passage.</span>`,go:()=>nav(hid(o))}};
+  const mk=o=>{const m=NODE[o];return{key:o,label:sref(m),fill:col(CORP[m[1]]),aria:ref(m),tip:`<b>${esc(ref(m))}</b><br>${words(o)}<br><span style="color:var(--mute)">Select to move to this passage.</span>`,go:()=>nav(hid(o))}};
   colView({left:showI?L.map(mk):[],right:showO?R.map(mk):[],lh:showI?`Cited by (${insE.length})`:'',rh:showO?`Cites (${outE.length})`:'',centre:{label,sub:wE.length?`${wE.length} reference${wE.length===1?'':'s'} within`:'',go:null},
     links:[...(showI?L.map(o=>({a:o,b:'C',w:1.2,cls:'in'})):[]),...(showO?R.map(o=>({a:'C',b:o,w:1.2,cls:'out'})):[])]});
-  const li=(E,i,j,verb)=>E.slice().sort((x,y)=>vkey(x[i])-vkey(y[i])).map(e=>{const m=NODE[e[i]],h=NODE[e[j]];return `<li><button type="button" data-h="${hid(e[i])}">${esc(ref(m))}</button> ${verb} <button type="button" data-h="${hid(e[j])}">${esc(ref(h))}</button> <span style="color:var(--mute)">(${esc(e[2])})</span><span class="vtx" data-id="${e[i]}">${esc(m[5])}</span></li>`}).join('')||'<li>None recorded.</li>';
+  const li=(E,i,j,verb)=>E.slice().sort((x,y)=>vkey(x[i])-vkey(y[i])).map(e=>{const m=NODE[e[i]],h=NODE[e[j]];return `<li><button type="button" data-h="${hid(e[i])}">${esc(ref(m))}</button> ${verb} <button type="button" data-h="${hid(e[j])}">${esc(ref(h))}</button> <span style="color:var(--mute)">(${esc(e[2])})</span>${beside(e[i],e[j])}</li>`}).join('')||'<li>None recorded.</li>';
   $('side').innerHTML=`<h2>${esc(label)}</h2><p>${S.size} passage${S.size===1?'':'s'} in this unit. Only references that cross its edge are drawn; ${wE.length} reference${wE.length===1?' stays':'s stay'} within it.</p>
 ${showI?`<h2 style="font-size:16px" class="dir-in">Cited by</h2><ul>${li(insE,0,1,'cites')}</ul>`:''}${showO?`<h2 style="font-size:16px;margin-top:12px" class="dir-out">Cites</h2><ul>${li(outE,1,0,'is cited by')}</ul>`:''}`}
 function passage(id){mode('pass');const n=NODE[id],ins=(IN[id]||[]).slice().sort((a,b)=>vk(a[0])-vk(b[0])),outs=(OUT[id]||[]).slice().sort((a,b)=>vk(a[0])-vk(b[0]));
-  const mk=([o,t],d)=>{const m=NODE[o];return{key:o,label:sref(m),fill:col(CORP[m[1]]),aria:`${ref(m)}: ${m[5]}`,tip:`<b>${esc(ref(m))}</b> (${esc(t)})<br>${esc(m[5])}<br><span style="color:var(--mute)">Select to move to this passage.</span>`,go:()=>nav(hid(o))}};
+  const mk=([o,t],d)=>{const m=NODE[o];return{key:o,label:sref(m),fill:col(CORP[m[1]]),aria:ref(m),tip:`<b>${esc(ref(m))}</b> (${esc(t)})<br>${words(o)}<br><span style="color:var(--mute)">Select to move to this passage.</span>`,go:()=>nav(hid(o))}};
   colView({left:ins.map(x=>mk(x,'in')),right:outs.map(x=>mk(x,'out')),lh:`Cited by (${ins.length})`,rh:`Cites (${outs.length})`,centre:{label:ref(n),sub:'Open in the matrix',go:()=>{goOut('index.html#'+hid(id))}},
     links:[...ins.map(([o,,p])=>({a:o,b:'C',w:1.2,cls:p?'in par':'in'})),...outs.map(([o,,p])=>({a:'C',b:o,w:1.2,cls:p?'out par':'out'}))]});
-  const li=(arr)=>arr.map(([o,t,p])=>{const m=NODE[o];return `<li><button type="button" data-h="${hid(o)}">${esc(ref(m))}</button> <span style="color:var(--mute)">(${esc(t)}${p?', parallel, no direction':''})</span><span class="vtx" data-id="${o}">${esc(m[5])}</span></li>`}).join('')||'<li>None recorded.</li>';
-  $('side').innerHTML=`<h2>${esc(ref(n))}</h2><p style="color:var(--ink)">${esc(n[5])}</p><div class="acts"><a class="btn" href="index.html#${hid(id)}">Open in the matrix</a><button class="b" type="button" data-h="b-${n[1]}">Open ${esc(NM[n[1]])}</button></div>
+  const li=(arr)=>arr.map(([o,t,p])=>{const m=NODE[o];return `<li><button type="button" data-h="${hid(o)}">${esc(ref(m))}</button> <span style="color:var(--mute)">(${esc(t)}${p?', parallel, no direction':''})</span>${beside(o,id)}</li>`}).join('')||'<li>None recorded.</li>';
+  $('side').innerHTML=`<h2>${esc(ref(n))}</h2><p style="color:var(--ink)">${words(id)}</p><div class="acts"><a class="btn" href="index.html#${hid(id)}">Open in the matrix</a><button class="b" type="button" data-h="b-${n[1]}">Open ${esc(NM[n[1]])}</button></div>
 <h2 style="font-size:16px" class="dir-in">Cited by</h2><ul>${li(ins)}</ul><h2 style="font-size:16px;margin-top:12px" class="dir-out">Cites</h2><ul>${li(outs)}</ul>`}
 // ---------- routing, trail, back
 function title(h){if(!h)return'Whole canon';let m;if(m=h.match(/^b-(.+)$/))return NM[m[1]];if(m=h.match(/^p-(.+?)-(.+)$/))return m[1]===m[2]?`Within ${NM[m[1]]}`:`${NM[m[1]]} citing ${NM[m[2]]}`;if(HID[h])return ref(NODE[HID[h]]);if(m=h.match(/^g-([^~]+)~/))return decodeURIComponent(m[1]);if(m=h.match(/^c-(.+)-(\d+)$/))return NM[m[1]]+' '+m[2];if(m=h.match(/^r-(.+)-(\d+)\.(\d+)-(\d+)\.(\d+)$/))return NM[m[1]]+' '+m[2]+':'+m[3]+'–'+m[4]+':'+m[5];if(m=h.match(/^c-(.+)-(\d+)$/))return (NM[m[1]]||m[1])+' '+m[2];return decodeURIComponent(h)}
