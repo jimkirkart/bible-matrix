@@ -122,3 +122,10 @@ body.rd #rdbar #trail{flex:0 1 auto}#rdbar #next{margin-left:auto}
 @media (max-width:760px){.vl1{display:none}.vs1{display:inline}
 .vl>.vcs{grid-auto-flow:row}.vt{display:block;font:600 11px/1.5 'Source Sans 3',sans-serif;color:var(--mute)}
 body.rd #rdbar #trail{flex:1 1 0}.vhead{padding-left:0!important;padding-right:0}.vhead .vcs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}.vhead .vc{flex:none;border:1px solid var(--line);border-radius:6px;padding-left:10px}.vhead .vpick{min-height:38px}.vhead .vx{min-height:38px;min-width:34px}#vbar .vadd{min-width:44px}}
+/* Side by side, the text grows smaller as versions are added; from three on, the page also uses the full width of the window. */
+.ft:has(>.vhead){--vfs:17px;--vgap:22px}.ft:has(>.vhead[data-n="3"]){--vfs:15.5px;--vgap:18px}.ft:has(>.vhead[data-n="4"]){--vfs:14.5px;--vgap:14px}.ft:has(>.vhead[data-n="5"]){--vfs:13.5px;--vgap:12px}
+#main .ft:has(>.vhead) .vl{font-size:var(--vfs);line-height:1.5}.ft .vcs{column-gap:var(--vgap)}.vl .vcs .he{font-size:1.18em;line-height:1.6}.vl .vcs .gr{font-size:1.1em;line-height:1.55}
+@media (min-width:761px){article:has(.vhead:is([data-n="3"],[data-n="4"],[data-n="5"])){max-width:none}.vhead:is([data-n="4"],[data-n="5"]) .vl1{display:none}.vhead:is([data-n="4"],[data-n="5"]) .vs1{display:inline}}
+@media (max-width:760px){.ft:has(>.vhead:is([data-n="4"],[data-n="5"])){--vfs:15px}}
+/* Five or more columns do not fit a narrow window, so the versions stand under one another there, as on a phone. */
+@media (min-width:761px) and (max-width:1150px){.ft:has(>.vhead[data-n="5"]){--vfs:15px}.ft:has(>.vhead[data-n="5"]) .vl>.vcs{grid-auto-flow:row;grid-auto-columns:auto}.ft:has(>.vhead[data-n="5"]) .vt{display:block;font:600 11px/1.5 'Source Sans 3',sans-serif;color:var(--mute)}}
