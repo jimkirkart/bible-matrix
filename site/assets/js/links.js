@@ -228,7 +228,7 @@ function draw(){const main=document.getElementById('main');if(!main||!ROWS.lengt
  h+=TOP;sv.innerHTML=h;GROW=-1;if(SCR)applyPX();
  ROWS.forEach((r,ri)=>{const v=XS&&XS.ri===ri&&wide?(XS.D==='in'?16:-16):0,tf=v?`translateX(${v}px)`:'';for(const el of r.els){if(!el.style.transition)el.style.transition='transform .28s cubic-bezier(.2,.7,.2,1)';if(el.style.transform!==tf)el.style.transform=tf}});
  for(const b of main.querySelectorAll('.lkbox'))b.remove();
- const bx=act>=0?act:XS?XS.ri:(SEL>=0&&hov===SEL?SEL:-1);if(bx>=0&&ROWS[bx]){const r=ROWS[bx],{t,h:rh}=geom(r);const b=document.createElement('div');b.className='lkbox'+(NOANIM?' still':'')+(XS&&XS.ri===bx?' fused':'');b.style.left=(G-4)+'px';b.style.right=(G-4)+'px';b.style.top=(t-4)+'px';b.style.height=(rh+8)+'px';b.innerHTML=`<a href="${esc(graphHref(r.u))}">Graph of ${esc(nm(r.u))} ›</a>${act>=0?'<button type="button" class="lkx" aria-label="Close the list">×</button>':''}`;main.append(b);
+ const bx=act>=0?act:XS?XS.ri:(SEL>=0&&hov===SEL?SEL:-1);BOX=bx;if(bx>=0&&ROWS[bx]){const r=ROWS[bx],{t,h:rh}=geom(r);const b=document.createElement('div');b.className='lkbox'+(NOANIM?' still':'')+(XS&&XS.ri===bx?' fused':'');b.style.left=(G-4)+'px';b.style.right=(G-4)+'px';b.style.top=(t-4)+'px';b.style.height=(rh+8)+'px';b.innerHTML=`<a href="${esc(graphHref(r.u))}">Graph of ${esc(nm(r.u))} ›</a>${act>=0?'<button type="button" class="lkx" aria-label="Close the list">×</button>':''}`;main.append(b);
   if(REGION&&act>=0){REGION.x0=0;REGION.x1=W;REGION.y0=Math.min(REGION.y0,t-24);REGION.y1=Math.max(REGION.y1,t+rh+8)}}}
 // Rest: faint lines. Hover a row: its first few nodes appear. Hover a side: its full list opens.
 // or the row's gutter to open the full list, which stays until it is closed (×, Esc or a click
@@ -240,16 +240,28 @@ function bandAt(p){const z=ZONES.find(z=>p.y>=z.y0&&p.y<=z.y1);return z?z.ri:-1}
 let BUSY=0;
 function leave(sel,fn){const x=document.querySelectorAll(sel);if(!x.length){fn();return}for(const e of x)e.classList.add('leave');BUSY=setTimeout(()=>{BUSY=0;fn()},170)}
 const XT='#lkg .xtra',XB='#lkg .xtra,.lkbox',ALL='#lkg .rowg.exp .lkn,#lkg .rowg.exp path.l,#lkg .rowg.exp .ah,#lkg .colh,.lkbox';
-document.addEventListener('pointermove',ev=>{if(ev.pointerType&&ev.pointerType!=='mouse')return;if(typeof OV!=='undefined'&&OV)return;if(G<100||!ROWS.length||PIN>=0||BUSY)return;const p=mainPt(ev);if(!p)return;
- const inX=XS&&XREG&&p.x>=XREG.x0-16&&p.x<=XREG.x1+16&&p.y>=XREG.y0-16&&p.y<=XREG.y1+16;
- const ri=(p.x>=0&&p.x<=p.W)?bandAt(p):-1,D=p.x<G?'in':p.x>p.W-G?'out':null;
- if(inX){clearTimeout(CLOSE);CLOSE=0;return}
- if(XS&&ri===XS.ri){clearTimeout(CLOSE);CLOSE=0;if(D&&D!==XS.D&&ROWS[ri][D].length)leave(XT,()=>{XS={ri,D};draw()});return}
- if(ri>=0){clearTimeout(CLOSE);CLOSE=0;const r=ROWS[ri];
-  if(XS&&XS.ri!==ri){leave(XB,()=>{XS=null;EXP=ri;GROW=ri;draw()});return}
-  if(ri===EXP&&D&&r[D].length){XS={ri,D};draw();return}
+// An open list is held while the pointer is on it, on its row or on its graph button, with a margin round each. On the way to
+// the button (inside the cone from where the pointer left to the button) other rows wait as well; anywhere else they answer at once.
+let PT=null,LAST=null,NEAR=1e9,DUE=0,BOX=-1;
+const within=(p,x0,y0,x1,y1,m)=>p.x>=x0-m&&p.x<=x1+m&&p.y>=y0-m&&p.y<=y1+m;
+function btnRect(){const a=document.querySelector('.lkbox a'),m=document.getElementById('main');if(!a||!m)return null;const r=a.getBoundingClientRect(),o=m.getBoundingClientRect();return{x0:r.left-o.left,y0:r.top-o.top,x1:r.right-o.left,y1:r.bottom-o.top}}
+function inCone(p,o,b){const m=14,C=[[b.x0-m,b.y0-m],[b.x1+m,b.y0-m],[b.x1+m,b.y1+m],[b.x0-m,b.y1+m]],sd=(u,v)=>(p.x-v[0])*(u[1]-v[1])-(u[0]-v[0])*(p.y-v[1]),O=[o.x,o.y];
+ return C.some((c,i)=>{const e=C[(i+1)%4],x=sd(O,c),y=sd(c,e),z=sd(e,O);return!((x<0||y<0||z<0)&&(x>0||y>0||z>0))})}
+const isOpen=()=>XS?XS.ri:BOX>=0&&EXP===BOX?BOX:-1;
+function held(p){const o=isOpen();if(o<0)return false;const b=btnRect();
+ return!!(XS&&XREG&&within(p,XREG.x0,XREG.y0,XREG.x1,XREG.y1,16)||b&&within(p,b.x0,b.y0,b.x1,b.y1,14)||p.x>=0&&p.x<=p.W&&bandAt(p)===o)}
+function calm(){clearTimeout(CLOSE);CLOSE=0;NEAR=1e9}
+function wait(ms){const t=performance.now()+ms;clearTimeout(CLOSE);DUE=t;CLOSE=setTimeout(()=>{CLOSE=0;NEAR=1e9;if(BUSY||PIN>=0||(EXP<0&&!XS))return;const p=PT&&mainPt(PT);if(p&&held(p))return;
+ const to=()=>{const q=PT&&mainPt(PT);return q&&q.x>=0&&q.x<=q.W?bandAt(q):-1};leave(to()>=0?XB:XS?XB:ALL,()=>{XS=null;EXP=GROW=to();draw()})},ms)}
+document.addEventListener('pointermove',ev=>{if(ev.pointerType&&ev.pointerType!=='mouse')return;PT={clientX:ev.clientX,clientY:ev.clientY};if(typeof OV!=='undefined'&&OV)return;if(G<100||!ROWS.length||PIN>=0||BUSY)return;const p=mainPt(ev);if(!p)return;
+ const ri=(p.x>=0&&p.x<=p.W)?bandAt(p):-1,D=p.x<G?'in':p.x>p.W-G?'out':null,o=isOpen();
+ if(held(p)){calm();LAST=p;if(ri!==o||!D||!ROWS[ri][D].length)return;if(!XS){XS={ri,D};draw()}else if(D!==XS.D&&!(XREG&&within(p,XREG.x0,XREG.y0,XREG.x1,XREG.y1,16)))leave(XT,()=>{XS={ri,D};draw()});return}
+ if(o>=0){const b=btnRect(),z=ZONES[o],edge=z&&p.y>=z.y0-14&&p.y<=z.y1+14,cone=b&&LAST&&inCone(p,LAST,b),way=edge||cone,ms=ri<0?350:way?300:60;
+  const d=b?Math.hypot(Math.max(b.x0-p.x,0,p.x-b.x1),Math.max(b.y0-p.y,0,p.y-b.y1)):0,closer=d<NEAR-1;if(closer)NEAR=d;
+  if(!CLOSE||(closer&&way)||DUE>performance.now()+ms)wait(ms);return}
+ if(ri>=0){calm();const r=ROWS[ri];if(ri===EXP&&D&&r[D].length){XS={ri,D};LAST=p;draw();return}
   if(ri!==EXP){EXP=ri;GROW=ri;draw()}return}
- if((EXP>=0||XS)&&!CLOSE)CLOSE=setTimeout(()=>{CLOSE=0;if(BUSY)return;leave(XS?XB:ALL,()=>{EXP=-1;XS=null;draw()})},350)},{passive:true});
+ if(EXP>=0&&!CLOSE)wait(350)},{passive:true});
 function applyPX(){const S=SCR,sv=document.getElementById('lkg');if(!S||!sv)return;
  for(const p of sv.querySelectorAll('.lkits path.l[data-y]')){const y=+p.dataset.y-PX;p.style.visibility=(y<S.ft-30||y>S.fb+30)?'hidden':'';p.setAttribute('d',S.isL?`M${S.dx+5},${y} C${S.m},${y} ${S.m},${S.ay} ${S.ex0},${S.ay}`:`M${S.ex0},${S.ay} C${S.m},${S.ay} ${S.m},${y} ${S.dx-6},${y}`)}
  for(const g of sv.querySelectorAll('.lkits .lkn[data-i],.lkits .ah[data-i]'))g.setAttribute('transform',`translate(0,${-PX})`);
