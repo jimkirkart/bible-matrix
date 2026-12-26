@@ -79,7 +79,7 @@ const plus=b=>cols(b).length<LIST.length+1?`<button type="button" class="vadd" d
 const pick=(v,i,b)=>`<button type="button" class="vpick" data-vm="${i}" aria-haspopup="true" title="${full(v,b)}: select to change the version">${names(v,b)}</button>`;
 function head(b){
  const c=cols(b);if(c.length<2)return '';
- return `<div class="vhead" data-n="${Math.min(c.length,5)}"><div class="vcs">${c.map((v,i)=>`<div class="vc">${pick(v,i,b)}${i||c.some((x,j)=>j&&x!=='orig')?`<button type="button" class="vx" data-vx="${i}" title="Close this column" aria-label="Close ${full(v,b)}">×</button>`:''}</div>`).join('')}</div></div>`;
+ return `<div class="vhead" data-n="${Math.min(c.length,5)}" data-c="${c.length}"><div class="vcs">${c.map((v,i)=>`<div class="vc">${pick(v,i,b)}${i||c.some((x,j)=>j&&x!=='orig')?`<button type="button" class="vx" data-vx="${i}" title="Close this column" aria-label="Close ${full(v,b)}">×</button>`:''}</div>`).join('')}</div></div>`;
 }
 let bar=null,menu=null,from=null;
 // b: the book whose verses are on the page, or null; pair: the page shows two linked passages
