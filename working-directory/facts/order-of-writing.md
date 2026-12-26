@@ -356,6 +356,11 @@ The book names no author for the whole. It states that Joshua wrote the covenant
 | Exilic Deuteronomistic History, after 561 BC (Noth; Cross's second edition) | 561-538 BC | modern critical scholarship | [1](https://en.wikipedia.org/wiki/Deuteronomist) [2](https://www.die-bibel.de/ressourcen/wibilex/altes-testament/deuteronomistisches-geschichtswerk-dtrg) [3](https://www.thegospelcoalition.org/themelios/review/ancient-conquest-accounts-a-study-in-ancient-near-eastern-and-biblical-history-writing-jsot-supplement-98/) |
 | Persian-period revision (Römer; Kratz) | 539-332 BC | modern critical scholarship | [1](https://search.worldcat.org/oclc/62089069) [2](https://www.die-bibel.de/ressourcen/wibilex/altes-testament/deuteronomistisches-geschichtswerk-dtrg) |
 
+**Signatures:**
+
+- Joshua row verified from Josh 1.1; 15.63; 6.25; 2026-12-25; Claude (Opus 5.5), session_01HfwHj4BumnbFN7CxF5Buta.
+  Entered by the council clerk (Pass 3 concept council, member f01) on 2026-12-26. The analyst recorded this signature in `working-directory/source/bible/joshua/pass3/notes/2026-12-25-claude.md`, line 347, on branch `pass3-joshua` (commit 30ab26d), and did not write it here because its workspace was confined to its book's folder.
+
 ### 9. Judges (Judg)
 
 **Written (testimony):** 1050 BC to open. **Basis:** Scripture.
@@ -676,6 +681,11 @@ The book is a third-person narrative about 'Jonah the son of Amittai' (1:1), who
 |---|---|---|---|
 | Judean collection and editing after 722 BC into the exilic/Persian period (Wolff; Yee; years: analyst's conversion) | 722-400 BC | modern critical scholarship | [1](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/hosea-book-0) |
 | redaction of the Twelve as a collection (Nogalski, Schart: 'Persian or early Hellenistic period'; the years are the analyst's conversion of that period, c. 540-250 BC, with the lower bound not before this book's own earliest composition date where that is later) | 540-250 BC | modern critical scholarship | [1](https://www.thegospelcoalition.org/themelios/review/literary-precursors-to-the-book-of-the-twelve-bxaw-217-and-redaction-processes-in-the-book-of-the-twelve-bzaw-218/) [2](https://publikationen.uni-tuebingen.de/xmlui/handle/10900/145742?show=full) |
+
+**Signatures:**
+
+- 2026-12-25, claude-opus-5.5, session_01HfwHj4BumnbFN7CxF5Buta
+  Entered by the council clerk (Pass 3 concept council, member f01) on 2026-12-26. The analyst recorded this signature in `working-directory/source/bible/hosea/pass3/running-log.md`, line 23, on branch `pass3-hosea` (commit f30e6fa), and did not write it here because its workspace was confined to its book's folder.
 
 ### 20. Nahum (Nah)
 
@@ -1064,6 +1074,11 @@ The book names no author. Its latest event is the proclamation of Cyrus in his f
 | Mid-fourth century (Williamson) (from the analyst's prior knowledge; commentary not opened) | 350 BC | modern critical scholarship | [1](https://library.biblicalarchaeology.org/article/did-the-author-of-chronicles-also-write-the-books-of-ezra-and-nehemiah/) [2](https://bestcommentaries.com/book/4400) |
 | Late fourth century, end of Persian or start of Hellenistic period (Japhet) (from the analyst's prior knowledge; commentary not opened) | 350-300 BC | modern critical scholarship | [1](https://library.biblicalarchaeology.org/article/did-the-author-of-chronicles-also-write-the-books-of-ezra-and-nehemiah/) [2](https://bestcommentaries.com/book/4400) |
 
+**Signatures:**
+
+- **2026-12-25 20:13 UTC, Claude Opus 5.5 (session_01HfwHj4BumnbFN7CxF5Buta), 1 Chronicles analyst: verified, no error found.**
+  Entered by the council clerk (Pass 3 concept council, member f01) on 2026-12-26. The analyst recorded this signature in `working-directory/source/bible/1-chronicles/pass3/notes/2026-12-25-claude.md`, line 145, on branch `pass3-1-chronicles` (commit dd4668c), and did not write it here because its workspace was confined to its book's folder.
+
 ### 33. 2 Chronicles (2Chr)
 
 **Written (testimony):** 538 BC to open. **Basis:** Scripture.
@@ -1324,6 +1339,11 @@ The writer does not give his name. Acts names this book as its 'first account' t
 | Early date: before Acts, whose narrative ends with Paul's two years in Rome (Acts 28:30-31, c. 60-62 in scholarship); held by J. A. T. Robinson and others. No lower bound is established | open to AD 62 | scripture; modern critical scholarship | [1](https://cambridge.org/core/journals/church-history/article/abs/redating-the-new-testament-by-john-a-t-robinson-philadelphia-the-westminster-press-1976-xiv369-pp-1500/0A19F72FE867C631E4EEA86382C2E5B7) |
 | Mainstream: c. 80-90 (Brown c. 85; Fitzmyer c. 80-85) | AD 80-90 | modern critical scholarship | [1](https://en.wikipedia.org/wiki/Lukan_authorship) |
 | Anti-Marcionite prologue: after Matthew and Mark, in Achaia; no year. Lower bound open. Upper bound: earliest attestation, Irenaeus, AH 3.1.1, c. 180 (the Muratorian Fragment, c. 170 if early, is of contested date) | open to AD 180 | early Christian writers to c. AD 300 | [1](https://en.wikipedia.org/wiki/Anti-Marcionite_prologues) [2](https://www.newadvent.org/fathers/0103301.htm) [3](https://www.newadvent.org/fathers/0103314.htm) |
+
+**Signatures:**
+
+- 2026-12-25, claude-opus-5.5 (Acts analyst), verified Luke before Acts from Acts 1:1 / Luke 1:3.
+  Entered by the council clerk (Pass 3 concept council, member f01) on 2026-12-26. The analyst recorded this signature in `working-directory/source/bible/acts/pass3/notes/2026-12-25-claude-opus-acts.md`, line 10, on branch `pass3-acts` (commit e274d10), and did not write it here because its workspace was confined to its book's folder. The analyst named the fact it verified as 'the order-of-writing fact for Acts and Luke', and verified the placement of Luke before Acts only, not the years of either range. It is one signature, entered under both entries 41 (Luke) and 62 (Acts); it is not two.
 
 ### 42. 1 Peter (1Pet)
 
@@ -1667,6 +1687,11 @@ None besides the testimony.
 | Pauline: Ephesian imprisonment (hypothesis inferred from 1 Cor 15:32, 2 Cor 1:8-10, 11:23; holders not named in this pass); years: analyst's reckoning on the Acts 19 sequence with the Gallio anchor | AD 53-55 | modern critical scholarship | none in the record |
 | pseudonymous (A. T. Lincoln; B. D. Ehrman): after Paul's death, which Jerome (De vir. ill. 5) places in the fourteenth year of Nero (AD 67/68); lower bound 67; upper bound: earliest attestation, Polycarp's citation of Eph 4:26 (Phil. 12.1; Polycarp's letter dated c. 110-140 in scholarship), taken at 140 | AD 67-140 | early versions and Jewish tradition (Jerome, date of Paul's death); early Christian writers to c. AD 300 (upper bound); modern critical scholarship (holders) | [1](https://www.newadvent.org/fathers/2708.htm) [2](https://www.newadvent.org/fathers/0136.htm) [3](https://thegospelcoalition.org/themelios/review/ephesians-word-biblical-commentary-42) [4](https://ehrmanblog.org/forgeries-in-the-name-of-paul/) |
 
+**Signatures:**
+
+- 2026-12-25, claude-opus-5.5 (Pass 3 Ephesians analyst), verified the testimony basis of entry 55 (Ephesians, AD 57-62).
+  Entered by the council clerk (Pass 3 concept council, member f01) on 2026-12-26. The analyst recorded this signature in `working-directory/source/bible/ephesians/pass3/notes/2026-12-25-claude-opus-5.5.md`, line 11, on branch `pass3-ephesians` (commit 7603f53), and did not write it here because its workspace was confined to its book's folder.
+
 ### 56. Philippians (Phil)
 
 **Written (testimony):** AD 57-62. **Basis:** Scripture.
@@ -1861,6 +1886,11 @@ The writer addresses Theophilus and names a prior volume (1:1). The narrative en
 | Mainstream (e.g. R. E. Brown; J. A. Fitzmyer; scholarship[2]): c. 80-90 | AD 80-90 | modern critical scholarship | [1](https://en.wikipedia.org/wiki/Lukan_authorship) |
 | Pervo c. 110-120 | AD 110-120 | modern critical scholarship | [1](https://www.westarinstitute.org/store/dating-acts/) |
 | Jerome, De vir. ill. 7: composed at Rome; its history reaches the fourth year of Nero (AD 57/58); Jerome gives no year of writing. Lower bound: the fourth year of Nero, the end of the history as Jerome reckons it. Upper bound: earliest verified attestation naming Acts, Clement of Alexandria (EH 6.14), c. 200 | AD 57-200 | early versions and Jewish tradition (Jerome); early Christian writers to c. AD 300 (upper bound) | [1](https://www.newadvent.org/fathers/2708.htm) [2](https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/159/) |
+
+**Signatures:**
+
+- 2026-12-25, claude-opus-5.5 (Acts analyst), verified Luke before Acts from Acts 1:1 / Luke 1:3.
+  Entered by the council clerk (Pass 3 concept council, member f01) on 2026-12-26. The analyst recorded this signature in `working-directory/source/bible/acts/pass3/notes/2026-12-25-claude-opus-acts.md`, line 10, on branch `pass3-acts` (commit e274d10), and did not write it here because its workspace was confined to its book's folder. The analyst named the fact it verified as 'the order-of-writing fact for Acts and Luke', and verified the placement of Luke before Acts only, not the years of either range. It is one signature, entered under both entries 41 (Luke) and 62 (Acts); it is not two.
 
 ### 63. 1 Timothy (1Tim)
 
