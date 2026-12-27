@@ -77,43 +77,84 @@ function init(){
  {const mb=document.getElementById('gmenu');mb.onclick=ev=>{ev.stopPropagation();const o=document.body.classList.toggle('gm-open');mb.setAttribute('aria-expanded',o)};document.addEventListener('click',ev=>{if(!ev.target.closest('#gmenu'))document.body.classList.remove('gm-open')})}
  document.getElementById('gbk').onclick=()=>{if(window.lkBack)window.lkBack();else history.back()};
 
- // Read by unit keeps the reader's place: the passage open in the matrix record, else the last unit read.
- const rd=document.getElementById('grd');
- const setRd=()=>{const h=window.lkPlace();rd.href='read.html'+(h&&h!=='all'?'#'+h:'#all')};
- rd.addEventListener('pointerdown',setRd);rd.addEventListener('focus',setRd);rd.addEventListener('click',setRd);
- if(document.getElementById('zoomrows')){const st=()=>rd.classList.toggle('soff',!(window.lkSum&&window.lkSum()));st();rd.title='Show or hide summaries';rd.addEventListener('click',e=>{e.preventDefault();e.stopImmediatePropagation();window.dispatchEvent(new Event('lkSumToggle'));setTimeout(st,0)},true)}
-
- // ONE function decides where the graph opens, on every page: the unit the reader is in, exactly.
- // Reading page: the unit shown (passage, section, chapter, book, collection, testament). Matrix page: the passage
- // record open, else the single book filtered. Book and chapter page: that book or chapter. Pages with no unit of
- // their own (word lists, quotations, idioms): the last unit read. Only All of Scripture opens the whole graph.
- window.lkPlace=()=>{const h=decodeURIComponent(location.hash.slice(1));const pg=location.pathname.split('/').pop()||'index.html';let m;
-  if(pg==='read.html')return h||'all';
-  if(pg==='index.html'){if(m=h.match(/^e-(.+)$/)){const id=m[1].replace(/-/g,'.'),lu=ss('lkUnit')||'';let k;if((k=lu.match(/^H:(.+)$/))&&id.startsWith(k[1]+'.'))return lu;if((k=lu.match(/^[BS]:([^.]+)/))&&id.startsWith(k[1]+'.'))return lu;return 'P:'+id}if(typeof gTarget==='function'){const t=gTarget();if(t.startsWith('e-'))return 'P:'+t.slice(2).replace(/-/g,'.');if(t.startsWith('b-'))return 'B:'+t.slice(2)}if((m=h.match(/^g:([^,]+)$/)))return 'B:'+m[1];if(h==='overview')return 'all'}
-  if(pg==='graph.html'){const last=ss('rdLast')||ls('rdLast')||'';if(m=h.match(/^e-(.+)$/))return 'P:'+m[1].replace(/-/g,'.');if(m=h.match(/^b-(.+)$/))return 'B:'+m[1];if(m=h.match(/^c-(.+)-(\d+)$/))return 'H:'+m[1]+'.'+m[2];if(m=h.match(/^p-(.+?)-/))return 'B:'+m[1];if(/^r-/.test(h)&&/^S:/.test(last))return last;if(/^g-/.test(h)&&/^[CT]:/.test(last))return last;return 'all'}
-  return ss('rdLast')||ls('rdLast')||'all'};
- window.lkGraphHref=place=>{place=place||window.lkPlace();if(place==='all')return 'graph.html';
-  if(typeof GHREF==='function'&&typeof fromHash==='function'){try{const u=fromHash(place);if(u.t==='cmp')return 'graph.html#e-'+u.a.replace(/\./g,'-');return GHREF(u)}catch(_){}}
-  let m;if(m=place.match(/^P:(.+)$/))return 'graph.html#e-'+m[1].replace(/\./g,'-');if(m=place.match(/^H:(.+)\.(\d+)$/))return 'graph.html#c-'+m[1]+'-'+m[2];if(m=place.match(/^B:(.+)$/))return 'graph.html#b-'+m[1];
+ // ONE POSITION IN THE TEXT. Read, Graph and Matrix are three views of the same unit: all of Scripture, a testament, a
+ // collection, a book, a chapter, a section or a passage. A place is written as the reading page's #hash (all, T:, C:,
+ // B:, H:, S:, P:, X:). placeOf() reads it from the address of any view and hrefOf() writes the address of a view for it.
+ const CORPS={torah:['Torah','Gen Exod Lev Num Deut'],fp:['Former Prophets','Josh Judg 1Sam 2Sam 1Kgs 2Kgs'],lp:['Latter Prophets','Isa Jer Ezek Hos Joel Amos Obad Jonah Mic Nah Hab Zeph Hag Zech Mal'],wr:['Writings','Ps Job Prov Ruth Song Eccl Lam Esth Dan Ezra Neh 1Chr 2Chr'],
+  gos:['Gospels and Acts','Matt Mark Luke John Acts'],paul:['Letters of Paul','Rom 1Cor 2Cor Gal Eph Phil Col 1Thess 2Thess 1Tim 2Tim Titus Phlm'],oth:['Hebrews and the general letters','Heb Jas 1Pet 2Pet 1John 2John 3John Jude'],rev:['Revelation','Rev'],
+  apoc:['Apocrypha','Tob Jdt EsthGk Wis Sir Bar EpJer PrAzar Sus Bel 1Macc 2Macc 1Esd PrMan Ps151 3Macc 4Macc 2Esd'],pseud:['Pseudepigrapha','1En Jub']};
+ const TESTS={ot:['Hebrew Scriptures (Old Testament)','torah fp lp wr'],nt:['New Testament','gos paul oth rev'],ap:['Apocrypha and Pseudepigrapha','apoc pseud']};
+ const booksOf=place=>{const k=place.slice(2),c=place[0]==='C'?[k]:TESTS[k]?TESTS[k][1].split(' '):[];return c.flatMap(x=>CORPS[x]?CORPS[x][1].split(' '):[])};
+ const GROUPS=[...Object.keys(TESTS).map(k=>'T:'+k),...Object.keys(CORPS).map(k=>'C:'+k)];
+ const groupOf=list=>{const key=[...list].sort().join();if(list.length===1)return 'B:'+list[0];return GROUPS.find(g=>booksOf(g).sort().join()===key)};
+ const pageOf=()=>location.pathname.split('/').pop()||'index.html';
+ // The address a switch opened stands for the place it came from, which may be finer or wider than the address can say:
+ // the matrix shows a chapter by the record of its first passage. lkAt keeps that place for each such address.
+ const at=()=>{try{return JSON.parse(ss('lkAt')||'{}')}catch(_){return{}}};
+ const setAt=(url,place)=>{const a=at();if(place)a[url]=place;else delete a[url];ss('lkAt',JSON.stringify(a))};window.lkSetAt=setAt;
+ const last=()=>ss('lkLast')||ls('lkLast')||'all';
+ const dot=x=>x.replace(/-/g,'.');
+ function placeOf(pg,h){h=decodeURIComponent(String(h||'').replace(/^#/,''));let m;
+  if(pg==='read.html')return h.split('~')[0]||'all';
+  if(pg==='index.html'){
+   if(m=h.match(/^e-(.+)$/))return 'P:'+dot(m[1]);
+   if(m=h.match(/^g:(.*)$/)){const l=m[1].split(',').filter(Boolean);return l.length?groupOf(l)||last():'all'}
+   return /^q:/.test(h)?last():'all'}
+  if(pg==='graph.html'){
+   if(m=h.match(/^e-(.+)$/))return 'P:'+dot(m[1]);
+   if(m=h.match(/^b-(.+)$/))return 'B:'+m[1];
+   if(m=h.match(/^c-(.+)-(\d+)$/))return 'H:'+m[1]+'.'+m[2];
+   if(m=h.match(/^r-(.+)-(\d+)\.\d+-\d+\.\d+$/))return 'H:'+m[1]+'.'+m[2];
+   if(m=h.match(/^p-(.+?)-(.+)$/)){const l=last();return l==='B:'+m[2]?l:'B:'+m[1]}
+   if(m=h.match(/^g-.*~(.+)$/))return groupOf(m[1].split(','))||'all';
+   return 'all'}
+  return last()}
+ window.lkPlace=()=>{const L=window.lkLayer,pg=pageOf();
+  // on the reading page the graph can lie open over the text; the reader is then where that graph is
+  if(L&&L.isOpen()&&L.hash()){const g='graph.html'+L.hash();if(g===window.lkGraphHref(location.hash.slice(1)))return placeOf(pg,location.hash);return at()[g]||placeOf('graph.html',L.hash())}
+  return at()[pg+location.hash]||placeOf(pg,location.hash)};
+ // A section's address in the graph and the matrix can be worked out only where its book is loaded, so the reading page keeps it.
+ const alt=place=>{try{const a=JSON.parse(ss('lkAlt')||'{}');return a.p===place?a:{}}catch(_){return{}}};
+ window.lkGraphHref=place=>{place=place||window.lkPlace();let m;
+  if(/^[TC]:/.test(place)){const n=(place[0]==='T'?TESTS:CORPS)[place.slice(2)];return n?'graph.html#g-'+encodeURIComponent(n[0])+'~'+booksOf(place).join(','):'graph.html'}
+  if(m=place.match(/^P:(.+)$/))return 'graph.html#e-'+m[1].replace(/\./g,'-');
+  if(m=place.match(/^H:(.+)\.(\d+)$/))return 'graph.html#c-'+m[1]+'-'+m[2];
+  if(m=place.match(/^B:(.+)$/))return 'graph.html#b-'+m[1];
   if(m=place.match(/^X:([^|]+)/))return 'graph.html#e-'+m[1].replace(/\./g,'-');
+  if(m=place.match(/^S:([^.]+)\./)){if(typeof GHREF==='function')try{return GHREF(fromHash(place))}catch(_){}return alt(place).g||'graph.html#b-'+m[1]}
   return 'graph.html'};
- {const sv=()=>{const pl=window.lkPlace();if(pl&&pl!=='all'){ss('rdLast',pl);ls('rdLast',pl)}};addEventListener('hashchange',sv);setTimeout(sv,0)}
- // Matrix view of the same unit: a passage opens its record; a chapter or section opens the record of its first
- // passage; a book or collection opens the matrix filtered to its books.
+ // A passage opens its record; a chapter or section opens the record of its first passage; a book, a collection or a
+ // testament opens the list of its passages; all of Scripture opens the whole list.
  window.lkMatrixHref=async place=>{place=place||window.lkPlace();let m;
+  if(place==='all')return 'index.html#g:';
+  if(/^[TC]:/.test(place))return 'index.html#g:'+booksOf(place).join(',');
   if(m=place.match(/^P:(.+)$/))return 'index.html#e-'+m[1].replace(/\./g,'-');
   if(m=place.match(/^X:([^|]+)/))return 'index.html#e-'+m[1].replace(/\./g,'-');
-  if(typeof fromHash==='function'&&typeof BK!=='undefined'){try{const u=fromHash(place);if((u.t==='ch'||u.t==='sec')&&BK[u.b]&&BK[u.b].T){const o=BK[u.b],[a,z]=span(u,o),p=o.es.find(x=>x._e>=a&&x._s<=z);if(p)return 'index.html#e-'+p.id.replace(/\./g,'-')}
-   if(u.t==='corp')return 'index.html#g:'+GB(u.k).join(',');if(u.t==='test')return 'index.html#g:'+TESTS.find(t=>t[0]===u.k)[2].flatMap(GB).join(',')}catch(_){}}
-  if(m=place.match(/^H:(.+)\.(\d+)$/)){const b=m[1],c=+m[2];
-   if(typeof NODE!=='undefined'&&typeof G!=='undefined'&&G&&G.nodes){const n=G.nodes.find(n=>n[1]===b&&n[2]===c);if(n)return 'index.html#e-'+n[0].replace(/\./g,'-')}
-   let M=typeof MAP!=='undefined'&&MAP?MAP:null;if(!M){try{M=await fetch('data/navmap.json').then(r=>r.json())}catch(_){}}const L=M&&M[b]&&M[b][String(c)];if(L&&L.length)return 'index.html#e-'+L[0][1].replace(/\./g,'-');return 'index.html#g:'+b}
+  if(typeof fromHash==='function'&&typeof BK!=='undefined'){try{const u=fromHash(place);if((u.t==='ch'||u.t==='sec')&&BK[u.b]&&BK[u.b].T){const o=BK[u.b],[a,z]=span(u,o),p=o.es.find(x=>x._e>=a&&x._s<=z);if(p)return 'index.html#e-'+p.id.replace(/\./g,'-')}}catch(_){}}
+  if(m=place.match(/^H:(.+)\.(\d+)$/)){let M=null;try{M=await fetch('data/navmap.json').then(r=>r.json())}catch(_){}
+   const L=M&&M[m[1]]&&M[m[1]][m[2]];return L&&L.length?'index.html#e-'+L[0][1].replace(/\./g,'-'):'index.html#g:'+m[1]}
   if(m=place.match(/^B:(.+)$/))return 'index.html#g:'+m[1];
-  if(m=place.match(/^S:([^.]+)\./))return 'index.html#g:'+m[1];
-  return 'index.html'};
- {const mx=document.getElementById('gmx');const go=async ev=>{ev.preventDefault();const pl=window.lkPlace();ss('lkUnit',pl);location.href=await window.lkMatrixHref(pl)};mx.addEventListener('click',go);
-  const pg=location.pathname.split('/').pop()||'index.html';const on=pg==='read.html'?'grd':pg==='graph.html'?'ggr':pg==='index.html'&&location.hash!=='#overview'?'gmx':'';if(on)document.getElementById(on).setAttribute('aria-current','page');}
- {const gg=document.getElementById('ggr');const setG=()=>{gg.href=window.lkGraphHref()};gg.addEventListener('pointerdown',setG);gg.addEventListener('focus',setG);gg.addEventListener('click',setG,true)}
+  if(m=place.match(/^S:([^.]+)\./))return alt(place).m||'index.html#g:'+m[1];
+  return 'index.html#g:'};
+ const VIEWS={grd:['read.html',async p=>'read.html#'+p],ggr:['graph.html',async p=>window.lkGraphHref(p)],gmx:['index.html',p=>window.lkMatrixHref(p)]};
+ async function switchTo(id){const place=window.lkPlace(),[pg,hrefOf]=VIEWS[id],href=await hrefOf(place);
+  if(place[0]==='S'&&pageOf()==='read.html')ss('lkAlt',JSON.stringify({p:place,g:window.lkGraphHref(place),m:await window.lkMatrixHref(place)}));
+  setAt(href,place);ss('lkLast',place);ls('lkLast',place);
+  if(pg!==pageOf()){location.href=href;return}
+  const L=window.lkLayer;if(L&&L.isOpen())L.hide();
+  if(location.hash!==href.slice(pg.length))location.hash=href.slice(pg.length)}
+ {const here=pageOf(),over=()=>window.lkLayer&&window.lkLayer.isOpen();
+  for(const id in VIEWS){const a=document.getElementById(id);
+   if(VIEWS[id][0]===here&&location.hash!=='#overview')a.setAttribute('aria-current','page');
+   // for a new tab the link itself has to be right
+   a.addEventListener('pointerdown',async()=>{a.href=await VIEWS[id][1](window.lkPlace())});
+   a.addEventListener('click',e=>{if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();
+    if(id==='grd'&&page==='rd'&&!over()){window.dispatchEvent(new Event('lkSumToggle'));shade();return}
+    if(VIEWS[id][0]===here&&!over()&&location.hash!=='#overview')return;
+    switchTo(id)})}}
+ const rd=document.getElementById('grd'),shade=()=>rd.classList.toggle('soff',!(window.lkSum&&window.lkSum()));
+ if(page==='rd'){rd.title='Show or hide summaries';setTimeout(shade,0)}
+ {const sv=()=>{if(window.name==='lkembed'||!['read.html','graph.html','index.html'].includes(pageOf()))return;const p=window.lkPlace();ss('lkLast',p);ls('lkLast',p)};addEventListener('hashchange',sv);window.lkSavePlace=sv;setTimeout(sv,0)}
  const sb=document.getElementById('gsb'),ovl=document.getElementById('gov');
  if(page==='mx'){
   document.body.classList.add('mx');
@@ -136,8 +177,7 @@ function init(){
   document.addEventListener('click',ev=>{if(!p.contains(ev.target)&&!i.value.trim())p.classList.remove('open')});
  }
  if(page==='rd'){
-  document.body.classList.add('rd');rd.setAttribute('aria-current','page');
-  const save=()=>{const h=location.hash.slice(1);if(h){ss('rdLast',h);ls('rdLast',h)}};save();addEventListener('hashchange',save);
+  document.body.classList.add('rd');
   // Unit bar: graph scoped to the unit. Each original-language window carries its own +/- toggle.
   const zr=document.querySelector('.zrow'),sp=zr&&zr.querySelector('span'),gl=document.getElementById('gl');
   const tr=document.getElementById('trail'),pv=document.getElementById('prev'),nx=document.getElementById('next'),zm=document.querySelector('.zoom');

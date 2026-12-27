@@ -52,6 +52,7 @@ body.rd header #gl{display:none!important}
 #lkg path.l{fill:none;stroke-width:1.3}
 #lkg .lkfuse{fill:none;stroke:#c3c9dc;stroke-width:1.2;stroke-linejoin:round}
 .lkbox.fused{border-color:transparent}
+.lkbox.hov{border-color:#c3c9dc}
 #lkg .lkframe{fill:var(--bg,#fff);stroke:none;filter:drop-shadow(0 2px 6px rgba(30,40,80,.12))}
 #lkg .lkbar{fill:#9aa3bf}
 #lkg .oth{opacity:.3;animation:lkdim .25s ease-out}@keyframes lkdim{from{opacity:1}to{opacity:.3}}
@@ -122,7 +123,7 @@ function nodesOf(u,D){const items=collect(u)[D];
  return ORDER().filter(b=>by[b]).map(b=>({key:b,label:bname(b),count:by[b],go:'B:'+b,fill:CC[(typeof CORP!=='undefined'&&CORP[b])]||'#777',book:true}))}
 function graphHref(u){if(window.lkGraphHref&&u&&u.h&&!u.vk)return window.lkGraphHref(u.h);if(typeof GHREF==='function')return GHREF(u);if(u.t==='pas')return 'graph.html#e-'+u.id.replace(/\./g,'-');if(u.t==='ch')return 'graph.html#c-'+u.b+'-'+u.c;if(u.b)return 'graph.html#b-'+u.b;return typeof GLINK==='function'?GLINK(u):'graph.html'}
 async function deco(){const main=document.getElementById('main');if(!main||typeof cur==='undefined'||!cur)return;
- const old=document.getElementById('lkg');if(old)old.remove();for(const b of main.querySelectorAll('.lkbox'))b.remove();ROWS=[];EXP=-1;SEL=-1;PIN=-1;XS=null;
+ const old=document.getElementById('lkg');if(old)old.remove();for(const b of main.querySelectorAll('.lkbox'))b.remove();ROWS=[];EXP=-1;SEL=-1;PIN=-1;XS=null;BOX=-1;
  if(cur.t==='cmp'){main.classList.remove('lkm');return}
  await lg();const u=cur;if(u.b)await loadBook(u.b);if(cur!==u)return;main.classList.add('lkm');
  const add=(ru,els)=>{const r={u:ru,els,in:nodesOf(ru,'in'),out:nodesOf(ru,'out')};if(r.in.length||r.out.length)ROWS.push(r)};
@@ -228,28 +229,43 @@ function draw(){const main=document.getElementById('main');if(!main||!ROWS.lengt
  h+=TOP;sv.innerHTML=h;GROW=-1;if(SCR)applyPX();
  ROWS.forEach((r,ri)=>{const v=XS&&XS.ri===ri&&wide?(XS.D==='in'?16:-16):0,tf=v?`translateX(${v}px)`:'';for(const el of r.els){if(!el.style.transition)el.style.transition='transform .28s cubic-bezier(.2,.7,.2,1)';if(el.style.transform!==tf)el.style.transform=tf}});
  for(const b of main.querySelectorAll('.lkbox'))b.remove();
- const bx=act>=0?act:XS?XS.ri:(SEL>=0&&hov===SEL?SEL:-1);if(bx>=0&&ROWS[bx]){const r=ROWS[bx],{t,h:rh}=geom(r);const b=document.createElement('div');b.className='lkbox'+(NOANIM?' still':'')+(XS&&XS.ri===bx?' fused':'');b.style.left=(G-4)+'px';b.style.right=(G-4)+'px';b.style.top=(t-4)+'px';b.style.height=(rh+8)+'px';b.innerHTML=`<a href="${esc(graphHref(r.u))}">Graph of ${esc(nm(r.u))} ›</a>${act>=0?'<button type="button" class="lkx" aria-label="Close the list">×</button>':''}`;main.append(b);
+ const bx=act>=0?act:XS?XS.ri:(hov>=0&&(wide||hov===SEL)?hov:-1),same=bx>=0&&bx===BOX;BOX=bx;if(bx>=0&&ROWS[bx]){const r=ROWS[bx],{t,h:rh}=geom(r);const b=document.createElement('div');b.className='lkbox'+(NOANIM||same?' still':'')+(XS&&XS.ri===bx?' fused':act<0&&bx!==SEL?' hov':'');b.style.left=(G-4)+'px';b.style.right=(G-4)+'px';b.style.top=(t-4)+'px';b.style.height=(rh+8)+'px';b.innerHTML=`<a href="${esc(graphHref(r.u))}">Graph of ${esc(nm(r.u))} ›</a>${act>=0?'<button type="button" class="lkx" aria-label="Close the list">×</button>':''}`;main.append(b);
+  if(act<0){const a=b.firstElementChild,up=barY()+4-a.getBoundingClientRect().top;if(up>0&&up<rh-10)a.style.top=(up-12)+'px'}
   if(REGION&&act>=0){REGION.x0=0;REGION.x1=W;REGION.y0=Math.min(REGION.y0,t-24);REGION.y1=Math.max(REGION.y1,t+rh+8)}}}
-// Rest: faint lines. Hover a row: its first few nodes appear. Hover a side: its full list opens.
+// Rest: faint lines. Hover a row: its outline, its graph button and its first few nodes appear. Hover a side: its full list opens.
 // or the row's gutter to open the full list, which stays until it is closed (×, Esc or a click
 // elsewhere). A short grace period covers small slips of the pointer.
 let PX=0,PXT=0,RAF=0,OFF=0,OFFK='',SCR=null,NOANIM=false,GROW=-1,ZONES=[],REGION=null,XREG=null,XS=null,CLOSE=0,PIN=-1;
-function mainPt(ev){const m=document.getElementById('main');if(!m)return null;const b=m.getBoundingClientRect();return{x:ev.clientX-b.left,y:ev.clientY-b.top,W:m.clientWidth}}
+function mainPt(ev){const m=document.getElementById('main');if(!m)return null;const b=m.getBoundingClientRect();return{x:ev.clientX-b.left,y:ev.clientY-b.top,W:m.clientWidth,bar:ev.clientY<barY()}}
 function inRegion(p){const R=REGION;if(!R)return false;const pad=24;return p.x>=R.x0-pad&&p.x<=R.x1+pad&&p.y>=R.y0-pad&&p.y<=R.y1+pad}
-function bandAt(p){const z=ZONES.find(z=>p.y>=z.y0&&p.y<=z.y1);return z?z.ri:-1}
+// the bars that stay at the top of the window: a row beneath them is out of sight and is not hovered
+function barY(){const b=document.getElementById('rdbar'),v=document.querySelector('.vhead');let y=b?b.getBoundingClientRect().bottom:0;if(v){const r=v.getBoundingClientRect();if(r.top<=y+2)y=Math.max(y,r.bottom)}return y}
+function bandAt(p){if(p.bar)return -1;const z=ZONES.find(z=>p.y>=z.y0&&p.y<=z.y1);return z?z.ri:-1}
 let BUSY=0;
 function leave(sel,fn){const x=document.querySelectorAll(sel);if(!x.length){fn();return}for(const e of x)e.classList.add('leave');BUSY=setTimeout(()=>{BUSY=0;fn()},170)}
 const XT='#lkg .xtra',XB='#lkg .xtra,.lkbox',ALL='#lkg .rowg.exp .lkn,#lkg .rowg.exp path.l,#lkg .rowg.exp .ah,#lkg .colh,.lkbox';
-document.addEventListener('pointermove',ev=>{if(ev.pointerType&&ev.pointerType!=='mouse')return;if(typeof OV!=='undefined'&&OV)return;if(G<100||!ROWS.length||PIN>=0||BUSY)return;const p=mainPt(ev);if(!p)return;
- const inX=XS&&XREG&&p.x>=XREG.x0-16&&p.x<=XREG.x1+16&&p.y>=XREG.y0-16&&p.y<=XREG.y1+16;
- const ri=(p.x>=0&&p.x<=p.W)?bandAt(p):-1,D=p.x<G?'in':p.x>p.W-G?'out':null;
- if(inX){clearTimeout(CLOSE);CLOSE=0;return}
- if(XS&&ri===XS.ri){clearTimeout(CLOSE);CLOSE=0;if(D&&D!==XS.D&&ROWS[ri][D].length)leave(XT,()=>{XS={ri,D};draw()});return}
- if(ri>=0){clearTimeout(CLOSE);CLOSE=0;const r=ROWS[ri];
-  if(XS&&XS.ri!==ri){leave(XB,()=>{XS=null;EXP=ri;GROW=ri;draw()});return}
-  if(ri===EXP&&D&&r[D].length){XS={ri,D};draw();return}
+// An open list is held while the pointer is on it, on its row or on its graph button (which shows as soon as the row is hovered), with a margin round each. On the way to
+// the button (inside the cone from where the pointer left to the button) other rows wait as well; anywhere else they answer at once.
+let PT=null,LAST=null,NEAR=1e9,DUE=0,BOX=-1;
+const within=(p,x0,y0,x1,y1,m)=>p.x>=x0-m&&p.x<=x1+m&&p.y>=y0-m&&p.y<=y1+m;
+function btnRect(){const a=document.querySelector('.lkbox a'),m=document.getElementById('main');if(!a||!m)return null;const r=a.getBoundingClientRect(),o=m.getBoundingClientRect();return{x0:r.left-o.left,y0:r.top-o.top,x1:r.right-o.left,y1:r.bottom-o.top}}
+function inCone(p,o,b){const m=14,C=[[b.x0-m,b.y0-m],[b.x1+m,b.y0-m],[b.x1+m,b.y1+m],[b.x0-m,b.y1+m]],sd=(u,v)=>(p.x-v[0])*(u[1]-v[1])-(u[0]-v[0])*(p.y-v[1]),O=[o.x,o.y];
+ return C.some((c,i)=>{const e=C[(i+1)%4],x=sd(O,c),y=sd(c,e),z=sd(e,O);return!((x<0||y<0||z<0)&&(x>0||y>0||z>0))})}
+const isOpen=()=>XS?XS.ri:BOX>=0&&EXP===BOX?BOX:-1;
+function held(p){const o=isOpen();if(o<0||p.bar)return false;const b=btnRect();
+ return!!(XS&&XREG&&within(p,XREG.x0,XREG.y0,XREG.x1,XREG.y1,16)||b&&within(p,b.x0,b.y0,b.x1,b.y1,14)||p.x>=0&&p.x<=p.W&&bandAt(p)===o)}
+function calm(){clearTimeout(CLOSE);CLOSE=0;NEAR=1e9}
+function wait(ms){const t=performance.now()+ms;clearTimeout(CLOSE);DUE=t;CLOSE=setTimeout(()=>{CLOSE=0;NEAR=1e9;if(BUSY||PIN>=0||(EXP<0&&!XS))return;const p=PT&&mainPt(PT);if(p&&held(p))return;
+ const to=()=>{const q=PT&&mainPt(PT);return q&&q.x>=0&&q.x<=q.W?bandAt(q):-1};const go=()=>{XS=null;EXP=GROW=to();draw()};if(!XS&&to()>=0)go();else leave(XS?XB:ALL,go)},ms)}
+document.addEventListener('pointermove',ev=>{if(ev.pointerType&&ev.pointerType!=='mouse')return;PT={clientX:ev.clientX,clientY:ev.clientY};if(typeof OV!=='undefined'&&OV)return;if(G<100||!ROWS.length||PIN>=0||BUSY)return;const p=mainPt(ev);if(!p)return;
+ const ri=(p.x>=0&&p.x<=p.W)?bandAt(p):-1,D=p.x<G?'in':p.x>p.W-G?'out':null,o=isOpen();
+ if(held(p)){calm();LAST=p;if(ri!==o||!D||!ROWS[ri][D].length)return;if(!XS){XS={ri,D};draw()}else if(D!==XS.D&&!(XREG&&within(p,XREG.x0,XREG.y0,XREG.x1,XREG.y1,16)))leave(XT,()=>{XS={ri,D};draw()});return}
+ if(o>=0){const b=btnRect(),z=ZONES[o],edge=z&&p.y>=z.y0-14&&p.y<=z.y1+14,cone=b&&LAST&&inCone(p,LAST,b),way=edge||cone,ms=ri<0?350:!XS?(way?150:0):way?300:60;
+  const d=b?Math.hypot(Math.max(b.x0-p.x,0,p.x-b.x1),Math.max(b.y0-p.y,0,p.y-b.y1)):0,closer=d<NEAR-1;if(closer)NEAR=d;
+  if(!CLOSE||(closer&&way)||DUE>performance.now()+ms){if(ms)wait(ms)}if(ms)return}
+ if(ri>=0){calm();const r=ROWS[ri];if(ri===EXP&&D&&r[D].length){XS={ri,D};LAST=p;draw();return}
   if(ri!==EXP){EXP=ri;GROW=ri;draw()}return}
- if((EXP>=0||XS)&&!CLOSE)CLOSE=setTimeout(()=>{CLOSE=0;if(BUSY)return;leave(XS?XB:ALL,()=>{EXP=-1;XS=null;draw()})},350)},{passive:true});
+ if(EXP>=0&&!CLOSE)wait(350)},{passive:true});
 function applyPX(){const S=SCR,sv=document.getElementById('lkg');if(!S||!sv)return;
  for(const p of sv.querySelectorAll('.lkits path.l[data-y]')){const y=+p.dataset.y-PX;p.style.visibility=(y<S.ft-30||y>S.fb+30)?'hidden':'';p.setAttribute('d',S.isL?`M${S.dx+5},${y} C${S.m},${y} ${S.m},${S.ay} ${S.ex0},${S.ay}`:`M${S.ex0},${S.ay} C${S.m},${S.ay} ${S.m},${y} ${S.dx-6},${y}`)}
  for(const g of sv.querySelectorAll('.lkits .lkn[data-i],.lkits .ah[data-i]'))g.setAttribute('transform',`translate(0,${-PX})`);
@@ -301,8 +317,8 @@ function ovBack(){if(window.lkBack)window.lkBack();else closeOv()}
 function foldOv(then){if(!OV)return then&&then();const{o,b,from}=OV;OV=null;o.classList.remove('ready');o.classList.add('fold');b.style.opacity=0;ovSet(o,from);setTimeout(()=>{o.remove();b.remove();then&&then()},350)}
 // Closing the layer (×, Esc, a click outside it) is itself a move: the text without the layer becomes the newest view.
 function closeOv(then){if(!OV)return;foldOv(then);if(!then&&window.lkNavPush)window.lkNavPush('')}
-window.lkLayer={isOpen:()=>!!OV,hide:()=>foldOv(),show:(g,gt)=>{if(OV){OV.skip=g;OV.o.querySelector('iframe').contentWindow.postMessage({lkgoto:g},'*')}else{openOv('graph.html'+g,gt||'Graph',null);OV.skip=g}}};
-addEventListener('message',ev=>{const d=ev.data||{};if(!OV)return;if(d.lkhash!=null){const h=d.lkhash||'#';OV.cur=h;if(OV.skip===h){OV.skip=null;return}if(window.lkNavPush)window.lkNavPush(h,OV.title);return}if(d.lkclose)closeOv();if(d.lkgo){let h=d.lkgo,m=h.match(/^index\.html#e-(.+)$/),g=h.match(/^index\.html#g:(.+)$/);const go=m?'P:'+m[1].replace(/-/g,'.'):g?'B:'+g[1]:null;
+window.lkLayer={isOpen:()=>!!OV,hash:()=>OV?OV.cur:'',hide:()=>foldOv(),show:(g,gt)=>{if(OV){OV.skip=g;OV.o.querySelector('iframe').contentWindow.postMessage({lkgoto:g},'*')}else{openOv('graph.html'+g,gt||'Graph',null);OV.skip=g}}};
+addEventListener('message',ev=>{const d=ev.data||{};if(!OV)return;if(d.lkhash!=null){const h=d.lkhash||'#';OV.cur=h;if(OV.skip===h){OV.skip=null;return}if(window.lkNavPush)window.lkNavPush(h,OV.title);return}if(d.lkclose)closeOv();if(d.lkgo){let h=d.lkgo,m=h.match(/^index\.html#e-(.+)$/),g=h.match(/^index\.html#g:(.+)$/);const go=m?'P:'+m[1].replace(/-/g,'.'):g&&!g[1].includes(',')?'B:'+g[1]:null;
  closeOv(()=>{if(go)location.hash=go;else location.href=h})}});
 addEventListener('keydown',ev=>{if(ev.key==='Escape'&&OV){ev.stopImmediatePropagation();closeOv()}},true);
 document.addEventListener('click',ev=>{const a=ev.target.closest&&ev.target.closest('#lkg .lkexp');if(!a)return;ev.preventDefault();ev.stopPropagation();const fr=document.querySelector('#lkg .lkframe');const r=fr?fr.getBoundingClientRect():null;const row=XS?ROWS[XS.ri]:PIN>=0?ROWS[PIN]:null;openOv(a.getAttribute('href'),'Graph of '+(row?nm(row.u):'this unit'),r)},true);

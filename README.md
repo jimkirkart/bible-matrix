@@ -152,6 +152,7 @@ python3 tools/gloss.py BUILD STRONGS_DIR                  # dictionary glosses f
 python3 tools/spk.py BUILD                                # speaker ribbons
 python3 tools/anchors.py BUILD                            # verse anchors of each cross-reference
 python3 tools/formulas.py BUILD                           # writes BUILD/formulas.html; copy it into site/
+python3 tools/versions.py SOURCES site/data BUILD         # other English versions; only when a version is added or corrected
 python3 tools/build.py BUILD                              # pack BUILD/data/*.json into site/data/*.js
 ```
 
@@ -166,6 +167,8 @@ python3 tools/build.py BUILD                              # pack BUILD/data/*.js
 | Greek of the Apocrypha | H. B. Swete, *The Old Testament in Greek*, via [nathans/lxx-swete](https://github.com/nathans/lxx-swete) | CC BY-SA 4.0 (OCR-derived digital text) |
 | English Old Testament | JPS Tanakh 1917, from the [eBible.org](https://ebible.org/) corpus | Public domain |
 | English New Testament | American Standard Version 1901 | Public domain |
+| Other English versions in the reading view | Berean Standard Bible ([engbsb](https://ebible.org/details.php?id=engbsb)), World English Bible ([eng-web](https://ebible.org/details.php?id=eng-web)), King James Version ([eng-kjv](https://ebible.org/details.php?id=eng-kjv)), American Standard Version Old Testament ([eng-asv](https://ebible.org/details.php?id=eng-asv)), Young's Literal Translation ([engylt](https://ebible.org/details.php?id=engylt)), Brenton's Septuagint in English ([eng-Brenton](https://ebible.org/details.php?id=eng-Brenton)), all from eBible.org | Public domain |
+| Verse numbers of the Septuagint | [STEPBible](https://github.com/STEPBible/STEPBible-Data) table of versification traditions (TVTMS), corrected against the wording | CC BY 4.0 |
 | English Apocrypha | King James Version 1611 Apocrypha; Updated Brenton ([eng-englxxup](https://ebible.org/study/content/texts/englxxup/about.html)) for Tobit, Greek Esther, 3 and 4 Maccabees and the Prayer of Manasseh | Public domain |
 | 1 Enoch and Jubilees | R. H. Charles, English translations, via [scrollmapper/bible_databases_deuterocanonical](https://github.com/scrollmapper/bible_databases_deuterocanonical) | Public domain |
 
