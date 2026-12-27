@@ -30,6 +30,7 @@ NT = dict(zip('Matt Mark Luke John Acts Rom 1Cor 2Cor Gal Eph Phil Col 1Thess 2T
               'MAT MRK LUK JHN ACT ROM 1CO 2CO GAL EPH PHP COL 1TH 2TH 1TI 2TI TIT PHM HEB JAS 1PE 2PE 1JN 2JN 3JN JUD REV'.split()))
 ONLY = {'brenton': OT, 'asv': OT}
 # Verses that the site's Greek text divides otherwise than English Bibles do.
+# (The verses of WHOLE are printed as verses of their own; see rest_of_asv.)
 SPLIT = {'2Cor.13.12': ['13.12', '13.13'], '2Cor.13.13': ['13.14'], 'Acts.19.40': ['19.40', '19.41'], 'Rom.16.24': ['16.24', '16.25', '16.26', '16.27']}
 # Lines that are not Scripture text: file headers, headings, introductions, parallel references, acrostic letters.
 SKIP = re.compile(r'\\(id|ide|h|toc\d|toca\d|mt\d?|mte\d?|ms\d?|mr|s\d?|sr|r|sp|qa|rem|ip|is\d?|im|ib|ili\d?|iot|io\d?|ie|imt\d?|cl|cp|cd|sts|usfm)\b')
@@ -93,6 +94,17 @@ def titles(rows, ver, vm):
     return out
 
 
+# Verses of the American Standard Version that the site's Greek text does not have. The site's own ASV column holds only
+# the verses of the Greek text, so these are kept in data/v/asv/<book>.json as {verse: text}, and the reading view adds them.
+WHOLE = {'John': lambda c, v: (c, v) == (7, 53) or c == 8 and v <= 11, 'Rom': lambda c, v: c == 16 and v >= 25}
+
+
+def rest_of_asv(books, build):
+    for b, wanted in WHOLE.items():
+        out = collections.OrderedDict((f'{c}.{v}', t) for c, v, t in books[NT[b]] if v.isdigit() and wanted(c, int(v)))
+        json.dump(out, open(f'{build}/data/v/asv/{b}.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
+
+
 def main():
     src, site, build = sys.argv[1:4]
     vm = read_js(f'{site}/versemap_ot.js')
@@ -103,6 +115,7 @@ def main():
             ez = books['EZR']; books['EZR'] = [r for r in ez if r[0] <= 10]; books['NEH'] = [[r[0] - 10, r[1], r[2]] for r in ez if r[0] > 10]
             books['EST'] = books['ESG']; books['DAN'] = books['DAG']
         os.makedirs(f'{build}/data/v/{ver}', exist_ok=True)
+        if ver == 'asv': rest_of_asv(books, build)
         for b, code in ONLY.get(ver, {**OT, **NT}).items():
             keys = list(read_js(f'{site}/text/{b}.js')); rows = books[code]
             if b == 'Ps': rows = titles(rows, ver, vm)

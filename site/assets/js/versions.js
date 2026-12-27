@@ -35,8 +35,21 @@ const shown=b=>has(main,b)?main:site(b);
 const others=b=>beside.filter(v=>v!==shown(b)&&has(v,b));
 const label=(v,b)=>v==='orig'?(isOT(b)?'Hebrew':'Greek'):SHORT[v]||'English';
 
+// John 7:53–8:11 and Romans 16:25–27 are in the English versions but not in the site's Greek text, which gives the site its
+// list of verses. They are shown in their place as verses of their own; o.X holds their text in the American Standard Version.
+const WHOLE=['John','Rom'];
+function added(b,o,k){
+ const r={before:[],after:[]};
+ for(const x in o.X||{}){const i=o.pos(x),ch=x.split('.')[0];if(o.keys[i].split('.')[0]===ch){if(o.keys[i]===k)r.after.push(x)}else if(o.keys[i+1]===k)r.before.push(x)}
+ const cell=(v,x)=>{if(v==='orig')return '<span class="vabs">This verse is not in the Greek text used here.</span>';if(v===site(b))return esc(o.X[x]);
+  const l=o.V[v][k],f=Array.isArray(l)&&l.find(q=>q[0]===x);return f?esc(f[1]):'<span class="vabs">This verse is not at this place in this version.</span>'};
+ const w=others(b),row=x=>`<div class="vl" data-k="${x}"><span class="vn">${esc(x.replace('.',':'))}</span>${w.length?`<div class="vcs">${[shown(b),...w].map(v=>`<div class="vc"><span class="vt">${label(v,b)}</span>${cell(v,x)}</div>`).join('')}</div>`:cell(shown(b),x)}</div>`;
+ return{before:r.before.map(row).join(''),after:r.after.map(row).join('')};
+}
+
 async function load(b,o){
  o.V=o.V||{};
+ if(WHOLE.includes(b)&&!o.X)o.X=await J(`data/v/asv/${b}.json`);
  for(;;){
   const need=[shown(b),...others(b)].filter(v=>v&&v!=='orig'&&v!==site(b)&&!o.V[v]);
   if(!need.length)break;
@@ -55,7 +68,8 @@ function words(v,b,o,k,t){
 function text(v,b,o,k){
  if(v==='orig')return `<span class="${isOT(b)?'he':'gr'}"${isOT(b)?' dir="rtl" style="display:block"':''}>${wordsHTML(b,o,k)}</span>`;
  if(v===site(b))return engHTML(b,o,k);
- const x=o.V[v][k],note=s=>`<span class="vabs">${s}</span>`;
+ let x=o.V[v][k];const note=s=>`<span class="vabs">${s}</span>`;
+ if(Array.isArray(x)&&o.X){x=x.filter(p=>!(p[0] in o.X));if(!x.length)x=undefined}
  if(x===undefined)return note('This verse is not in this version.');
  if(x===null)return note('In this version these words stand in the verse above.');
  if(x===0)return note('In this version these words stand in the verse below.');
@@ -132,5 +146,5 @@ function init(){
  addEventListener('resize',()=>{if(!document.querySelector('.cmp'))sync(book)});
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
-window.VERS={load,verse,head,heading,sync,one:(b,o,k)=>text(shown(b),b,o,k),isSite:b=>shown(b)===site(b)};
+window.VERS={load,added,verse,head,heading,sync,one:(b,o,k)=>text(shown(b),b,o,k),isSite:b=>shown(b)===site(b)};
 })();
