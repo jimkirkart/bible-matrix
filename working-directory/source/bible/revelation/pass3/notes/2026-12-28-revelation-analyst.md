@@ -207,3 +207,25 @@ Of the three Pass 1 audit findings in step 2, item 12:
 - The Gen 49.8 link at 7.4 is no longer in the matrix, because the matrix has no link from Rev.7.4a. The claim of 7.4a gives the tribes in the order of Rev 7.5-8, with Judah first, and that is correct.
 
 Every matter handed on is one the text leaves open: the third woe, the 144,000, the first resurrection, the great city, the two witnesses, the number of the beast, the seven spirits, and others.
+
+## Step 8. Concepts, compiled from a rereading of these notes
+
+I reread the notes from the opening through step 7 and compiled eighteen concepts (concepts.jsonl). Each concept lists the words the text itself uses for it, what it includes and excludes, the passages where it appears, the wording at those places (checked against SBLGNT), its ties to the other concepts, and the earlier Scripture whose words it takes up (checked against Rahlfs or the Hebrew prep text).
+
+Some candidates from the step 1 list were merged or dropped:
+
+- **Merged.**
+  - "Tribulation" is merged into endurance and keeping the word (CON04). The text joins θλῖψις and ὑπομονή at 1.9 and never treats tribulation apart from endurance.
+  - "Deception" is merged into true and false worship (CON08) and the counterfeit (CON09). In every place where πλανάω is used, the deception leads to worship of the beast or to war on the saints.
+  - "The reversal of Eden" is merged into the new creation (CON13) and life (CON14). The text names the tree of life and the ancient serpent, but it never speaks of Eden or of paradise restored, apart from τῷ παραδείσῳ τοῦ θεοῦ at 2.7.
+  - "The prophetic word" and "witness" are joined as CON16. The text joins them at 19.10.
+- **Dropped.**
+  - "The seven beatitudes as a structure" is dropped. The book has seven μακάριος sayings, but it does not count them, and I found nothing that orders the book by them.
+  - "The ὧδε sayings as a structure" is dropped as a concept. They are recorded as expressions where the hearer is called to understand (13.10, 18; 14.12; 17.9).
+  - "Babylon as Rome" was never taken up, because the text does not say it (Rev.P3.H12).
+  - "The 144,000 as the multitude" is not made a concept, because the text does not say it (Rev.P3.H07).
+- **Not separated.** "The wrath of the Lamb" (6.16) is not a separate concept. It stands within the just judgements of God (CON06), where the text puts it beside the wrath of the one on the throne.
+
+## Closing
+
+At the close of the book I prayed in thanksgiving for the word read, and asked that what was recorded keep to the author's meaning and that anything mistaken in it be corrected, in the name of Jesus.
