@@ -30,3 +30,7 @@ The earlier notes read: Pass 1 speakers (`pass1/speakers/Acts.json`) and audit (
 ## 2026-12-28, Philippians analyst (Pass 3 book analyst): entries queued on Acts
 
 Four entries queued in `queue.jsonl` (Acts.16.22a, Acts.17.1a, Acts.16.1a, Acts.23.6b). Four links held on Philippians pointed to Acts, which is later; they are removed from Philippians. Two are offered for the Acts analyst to hold from Acts as parallel accounts of the same events (Acts 16:22-24 with Phil 1:30; Acts 17:1 with Phil 4:16); two are notes only.
+
+## 2026-12-28, acts-analyst (Pass 3 book analyst), correction to the step 2 entries
+
+21. **Correction to entries 6, 7, 8 and 13.** Those entries say that Pass 2 did not record Ezekiel 28 in Acts 12.20-23, Achan (Josh 7.1) in Acts 5.1-11, Deuteronomy 15.4 in Acts 4.34, and Jonah 1 in Acts 27. That is wrong. Pass 2 recorded all four in the matrix: Acts.12.20a>L1 → Ezek.28.1 (allusion, citing Ezek 28.2), Acts.5.1a>L0 → Josh.7.1 (allusion), Acts.4.32a>L1 → Deut.15.4 (allusion), and Acts.27.18a>L0 → Jonah.1.4 (allusion). I wrote those entries after reading Pass 2's notes and before I had read the whole matrix. My judgment of each allusion stands, and so this is agreement with Pass 2, not an addition to it. In step 4 the four links are recorded as completed or corrected (the verse is given exactly: Ezek 28.2, Jonah 1.5), not as added. Entries 9 (Isa 35.6) and 10 (Zech 2.15) stand: the matrix has no link to either.

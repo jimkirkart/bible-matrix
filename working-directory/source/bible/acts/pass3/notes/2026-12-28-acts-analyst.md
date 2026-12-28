@@ -282,3 +282,17 @@ The author writes the second account to Theophilus (1.1). The first told what Je
 - 26.28: ἐν ὀλίγῳ.
 - 27.35: whether more than an ordinary meal is meant.
 - 13.33: ἀναστήσας = resurrection or "raising up" (context weighs for resurrection).
+
+## Step 3: the new layer
+
+Recorded in this step: 16 structures (structure.jsonl), 20 expressions (expressions.jsonl), 19 titles (titles.jsonl), 12 images (images.jsonl), 25 referents (referents.jsonl) and 9 readings (readings.jsonl). Every Greek span of Acts in these files was checked with a script against the SBLGNT text in prep/plain.md (critical signs left out of the spans); spans from other New Testament books were checked against their prep/plain.md; Greek Old Testament wording against the Rahlfs text of the CCAT files in the source library.
+
+Passage boundaries. I checked the boundaries of the passages that carry the structures. They hold. Acts.19.17a (19.17-20) carries the growth refrain in its last verse; Acts.12.24b (12.24) holds it alone, and 12.25 begins the next panel as Acts.12.25a. The joining of 22.30 to 23.1-5 in Acts.22.30b holds: 22.30 sets the scene of the council.
+
+Points decided in this step:
+- παῖς of Jesus (3.13, 26; 4.27, 30) is 'servant', from Isaiah's servant (3.13 takes up Isa 52.13 LXX), not 'child'; David is God's παῖς too (4.25).
+- The kingdom inclusio (1.3 / 28.31) is held as a structure of the book, not only as an observation.
+- The Lord's three δεῖ sayings about Rome mark the last panel; Rome is a stage reached, and the book does not say it is 'the end of the earth'.
+- The five Judases, three Ananiases, two Herods and Agrippa, two Jameses after 12.2, two Philips and three Johns are kept apart in referents.jsonl.
+
+Left open in this step (also in readings.jsonl): whether 13.33 ἀναστήσας means raising from the dead or raising up; how 15.21 grounds 15.20; how 21.4 agrees with 20.22 and 21.14; whether 20.25 is contradicted by 1 Tim 1.3, 2 Tim 4.20; the addressee of 1.24; why Jesus stands in 7.56.
