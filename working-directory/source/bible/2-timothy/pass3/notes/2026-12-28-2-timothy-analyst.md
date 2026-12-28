@@ -120,3 +120,9 @@ Explicit or near-explicit: 2:19a (Num 16:5 LXX); 2:19b (Num 16:26; Isa 26:13; Is
 ### What the hearers could understand
 
 Timothy knew the Scriptures from infancy (3:15) and Paul's sufferings in Lystra (3:11), and knew Onesiphorus' service in Ephesus (1:18 "βέλτιον σὺ γινώσκεις"). He could understand the allusion to Korah (2:19) and to the magicians of Egypt (3:8) from the Scriptures and from synagogue tradition (the names are not in Exodus). The plural "ὑμῶν" (4:22) shows the letter would be heard by the church with Timothy.
+
+## Step 2. Earlier notes
+
+Read: Pass 2 notes, brief, entries, outbound notes and rejected candidates; Pass 1 speakers and audit findings; the authorship record and its audit. My disagreements and distinctions are appended to `running-log.md` (19 entries, 2026-12-28). In summary: I set the direction of links with 1 Timothy, Titus, Philippians, Colossians and Philemon from the texts (2 Timothy is the later letter); I restore or establish links to Num 16:27, Ps 34 (33 LXX), Ps 62:13, 1 Cor 15, Rom 1:16, Rom 3:3, Rom 9:11-12 and Luke 12:9; I remove as links the relations that rest only on a shared expression or on the identity of a person, and record them as expressions and referents; I remove the relations that Pass 2 itself held as observations, keeping them as observations.
+
+Verification of places I relied on (CCAT Rahlfs, read in beta code from the library copy): Num 16:5, 16:21-27; Lev 24:16; Isa 26:13; 52:11; Ps 6:9; 7:12; 18:8; 21:2, 20-23, 28; 27:4; 33:5, 18-20; 61:13; Prov 2:6; 3:6; 11:5; 24:12; Exod 7:11-12, 22; 8:3, 14-15; 9:11; Deut 7:9; 32:4; 33:1; Joel 3:5; 2 Sam 7:12; 1 Chr 22:12-13; Dan 6:21-23, 28 (Theodotion and Old Greek); 1 Macc 2:60 and Sir 17:26 (writings of the period, for usage only). Targum Pseudo-Jonathan Exod 7:11 was downloaded to the library from Sefaria (Aramaic with Etheridge's 1862 translation) and read: it names the magicians "יֵנִיס וְיִמְבְּרֵיס".
