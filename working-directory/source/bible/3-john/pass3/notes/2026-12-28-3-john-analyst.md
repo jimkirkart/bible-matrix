@@ -152,3 +152,7 @@ Far ends read in their context before judging (compact texts): 2 John whole (1-1
 Judgements (links.jsonl): five links removed (the three formulas shared with 2 John; the structural correspondence with 2 John 7-11, kept as an observation; the formula of true testimony shared with John 21:24), two completed (the two lines of 3 John 11 with 1 John 3:6 and 3:10, kind "restates the same teaching", direction handed on), none added, four observations recorded. Queued: on 2 John (two entries), on 1 John (one), on John (one, answering the John analyst's entry on this book).
 
 Deut 19:15 (two or three witnesses) and 3 John 12 (three witnesses to Demetrius): the text does not use the law's words and does not speak of a judicial matter. Not recorded even as an observation; noted here only.
+
+## Step 5. Word senses
+
+Sixteen judgements in `word-senses.jsonl`; two left undecided (ἐν ἀληθείᾳ in 1.1; the dative with συνεργοί in 1.8). For the rare words I read the usage of the period where the library holds it: φιλοπρωτεύω and φλυαρέω in LSJ (letter phi, which I downloaded in full to the library and entered in its index, `grc.lsj.perseus-eng24.xml`, CC BY-SA 4.0); ἐπιδέχομαι, προπέμπω, εὐοδόομαι and φλύαρος in the Greek Old Testament and the Apocrypha (CCAT Rahlfs); ἀξίως τοῦ θεοῦ in Abbott-Smith's note on inscriptions. Plutarch's own Greek and the inscriptions were not read; the records say so and mark the citation needed.
