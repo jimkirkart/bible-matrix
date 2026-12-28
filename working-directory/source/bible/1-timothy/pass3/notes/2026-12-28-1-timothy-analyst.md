@@ -208,10 +208,21 @@ Points of judgement made at this step:
 
 ## Step 4. The links
 
-Every outgoing link of the matrix in which 1 Timothy is the later text was evaluated, with the far end read in its own context (compact texts of the far books; the CCAT Rahlfs Greek for the Old Testament). The record is in links.jsonl: 22 links hold (one list record), 17 completed, 9 corrected one by one, 10 Titus parallels corrected as a group (direction not shown), 13 removed (12 pointing the wrong way to 2 Timothy or Revelation; their relations are held from the 2 Timothy end, except the one queued), 9 retyped as observations, 13 added (8 to other books, 5 within the book).
+Every outgoing link of the matrix in which 1 Timothy is the later text was evaluated, with the far end read in its own context (compact texts of the far books; the CCAT Rahlfs Greek for the Old Testament). The record is in links.jsonl: 22 links hold (one list record), 17 completed, 8 corrected one by one, 10 Titus parallels corrected as a group (direction not shown), 13 removed (12 pointing the wrong way to 2 Timothy or Revelation; their relations are held from the 2 Timothy end, except the one queued), 9 retyped as observations, 13 added (8 to other books, 5 within the book).
 
 The links added to other books: Rom 3:29-30 (one God, therefore God of the nations); 2 Cor 6:16 (the church as dwelling of the living God); 1 Pet 3:18-22 (parallel confession: flesh / spirit, proclamation, angels, ascent); Rom 14:6, 14 (nothing unclean, eaten with thanksgiving); Col 2:21-23 (rules of abstinence answered); Deut 19:20 (the rest will hear and fear); Rom 2:24 (the name of God blasphemed, in the wording of Paul's citation); Prov 30:8 (τὰ αὐτάρκη, in the Greek only, certainty "possible").
 
 Queued on 2 Timothy (`2-timothy/queue.jsonl`): 2 Tim 4:1 → 1 Tim 5:21 (the formula of solemn charge), and 2 Tim 4:1, 8 → 1 Tim 6:13-14 (the charge before God and Christ toward the appearing).
 
 Relations I perceived but did not make links, because the wording does not demonstrate them: Ezek 18:23 with 2:4; Jer 29:7 with 2:1-2; Job 9:33 with 2:5; Mal 1:11 with 2:8; Num 27:18 and Deut 34:9 with 4:14; Lev 19:32 with 5:1; Exod 20:12 and Mark 7:10-12 with 5:3-4; Neh 9:6 and 1 Sam 2:6 with 6:13; John 1:18 with 6:16; Eccl 5:18 with 6:17; Dan 4:37 (Old Greek only) with 6:15. All are in readings.jsonl as observations.
+
+## Step 5. The sense of the words the links rest on
+
+word-senses.jsonl: 26 records. Period usage was read in the Greek of the CCAT Rahlfs text for every word that occurs there (searched by lemma with a scratch script, for location only, and each place read). The Apocrypha and Pseudepigrapha branch was fetched and its file list read: of the pseudepigrapha it holds only 1 Enoch and Jubilees, so no Sibylline Oracles or Pseudo-Phocylides were available. The library holds no Philo, no Ignatius, no papyri, and of LSJ only the letter β; every claim that would need them is marked "citation needed".
+
+Findings from period usage that bear on meaning:
+- 2 Macc 3:24 joins δυνάστης and ἐπιφάνεια of God's manifest intervention from heaven (ὁ τῶν πνευμάτων καὶ πάσης ἐξουσίας δυνάστης ἐπιφάνειαν μεγάλην ἐποίησεν). 1 Tim 6:14-15 joins the same pair. This shows how a Greek-speaking Jewish hearer would hear "the appearing which the only Sovereign will show": as God's own manifest act from heaven.
+- ζῳογονέω in the Greek Old Testament is "to keep alive" what would die (Exod 1:17-18; 1 Kgdms 2:6). 6:13 names God as the one who holds all things in life.
+- αὐθέντης (Wis 12:6, perpetrator, murderer) and αὐθεντία (3 Macc 2:29, authority, status) show the range of the family; the verb itself is not in the Greek Old Testament. 2:12 αὐθεντεῖν is left undecided between neutral and negative force.
+- πορισμός in Wis 13:19; 14:2 is material gain, and in 14:2 the desire for gain is a motive of idolatry. 1 Tim 6:5-6 takes the word of material gain and turns it.
+- εὐσέβεια in the Greek Old Testament stands beside or for the fear of the Lord (Prov 1:7; Isa 11:2).
