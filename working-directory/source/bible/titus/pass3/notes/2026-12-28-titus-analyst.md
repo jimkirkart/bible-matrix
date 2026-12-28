@@ -121,3 +121,12 @@ Checked against Rahlfs' LXX wording.
 5. 3:8, 3:14. The sense of καλῶν ἔργων προΐστασθαι.
 6. 1:12. Whether "their own prophet" grants the writer the standing of a prophet, or only uses the Cretans' own name for him. The phrase ἴδιος αὐτῶν (their own) points to the Cretans' title. Paul vouches for the truth of the testimony (1:13), not for the prophet.
 7. 3:12. Which Nicopolis is meant. The text does not say.
+
+## Step 2. The earlier notes
+
+I read the earlier notes after the step 1 notes were written: the Pass 1 speakers and audit, the authorship and audience record with its audit, and the Pass 2 brief, notes, review, units, outbound notes, rejected candidates and synopses. Then I read the compact matrix. Each disagreement and distinction is entered in `running-log.md`, 2026-12-28, items 1-16. In summary:
+
+- I agree with most of the Pass 2 reading. That includes the passage boundaries, the open questions on 2:13 and 3:5, and the observations on Numbers 23:19, Isaiah 52:5 and Matthew 19:28.
+- I disagree on Deuteronomy 26:18 (Rahlfs has περιούσιον), on Joel 3:1 (a link, not an observation), on Isaiah 29:13 (a probable link), on the single-stem link to 1 Timothy 1:6, and on the three formula-only links of πιστὸς ὁ λόγος.
+- I record as findings two structures that Pass 2 held as observations (the inclusio of 1:2/3:7, and the two grounds), and one new structure (elder against opponent).
+- I found that the project's edition of Romans lacks 16:25-27, and that the link to 1 Timothy 3:1-7 was lost from Titus.1.5b in the Pass 2 join.
