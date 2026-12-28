@@ -190,3 +190,45 @@ Later Scripture that takes up Galatians or speaks of its events (by the referenc
 8. The sense of ἐπάθετε in 3:4 (suffered or experienced).
 9. The identity of the "some from James" (2:12) and of οἱ ἐκ περιτομῆς there (Jewish believers of the circumcision party, or Jews generally).
 10. Which visits of Acts correspond to Galatians 1:18 and 2:1 (bears on the date; the reference of facts records both positions).
+
+## Step 2. The earlier notes and the running log
+
+The Pass 2 work notes, outbound notes and rejected list, the Pass 1 audit findings and the authorship record were read after the first reading. Sixteen points of disagreement or distinction with Pass 1 and Pass 2 are entered in `running-log.md`. The chief of them: Pass 2 cited Swete's text of the Greek Old Testament where the fixed edition is Rahlfs, and in four places the two differ in what matters to a link (Gen 12:3 compound verb; Gen 17:8 καί; Exod 12:40 the number of years; Deut 27:26 the tense of ἐμμένω and the article before ποιῆσαι).
+
+## Step 3. The new layer
+
+Structure (23), expressions (46 at step 3, one added at step 4), titles (20), images (21), referents (40) and readings (28) were written from the reading of the text. Every Greek Old Testament wording cited in them was checked against Rahlfs in the CCAT files of the source library; seven wrong citations in my own drafts were found by that check and corrected before writing (Zech 8:13 wording; Jer 49:18, Tob 7:12, Ps 77:50 and Hab 1:8 removed; Jer 28 renumbered to Rahlfs Jer 35; Isa 44:5 cited from the Hebrew, since Rahlfs lacks 'hand').
+
+## Step 4. Links
+
+All 84 outbound links of the Pass 2 matrix were evaluated. None holds as it stands, because no Pass 2 link states what the later author means by taking up the earlier words. The direction of each was judged by the reference of facts. Both datings recorded there (Hemer AD 49-50; Lightfoot AD 52-57) put Galatians before Romans, the prison letters, Acts, Mark, Matthew, John and the Pastorals. Its order against 1-2 Corinthians, 1-2 Thessalonians, James, Hebrews and the other overlapping books is not settled by the texts.
+
+Decisions, in summary:
+
+- 25 links were completed and 6 corrected, nearly all to the Old Testament, each with exact spans at both ends in SBLGNT, Rahlfs and WLC, a statement of which wording Galatians agrees with, and a justification. Where Galatians says γέγραπται, λέγει ἡ γραφή or names 'one word' of the law, the link is retyped as an explicit citation (3:8, 3:10, 3:13, 3:16, 4:22, 4:27, 4:30, 5:14). Gal 3:6 has only καθώς and stays a quotation.
+- Gal.3.15b>L2 was corrected: Gen 22:18 does not contain 'καὶ τῷ σπέρματί σου'; what Galatians takes up from it is the blessing of the nations in the seed (3:14, 16).
+- Gal.1.15a>L1 (Jer 1:5) was retyped as an observation: Jeremiah has neither ἀφορίζω nor καλέω, and the wording of Gal 1:15 is Isaiah's.
+- 53 links were removed. Twenty-two were wrong in direction, the later book being Acts, Romans, the prison letters or the Pastorals; most of these are already held at the later end. Four of them were missing at the Romans end and are queued there (Rom.1.16a, Rom.4.13a, Rom.8.14a, Rom.13.8a). The rest were removed because the later text does not take up Galatians (shared tradition, shared quotation of the same Old Testament text, shared figure), or because the shared wording is an expression, convention, referent or concept of the one author, recorded in its own record. A queue entry on Phil.4.21a asks the Philippians analyst to remove the closing-grace link as a convention; the Philemon analyst has already removed the same at Phlm.1.17a and Phlm.1.23a.
+- One link was added: Gal 4:24 'μία μὲν ἀπὸ ὄρους Σινᾶ' to the covenant ratified at Sinai, Exod 24:8 (read in Exod 24:3-8).
+- Considered and not made: Gal 3:19 'ἐν χειρὶ μεσίτου' to Lev 26:46 'ἐν χειρὶ Μωυσῆ'. The formula stands in 21 places in Rahlfs, so no one place is taken up; it is kept as expression Gal.P3.E023.
+
+Observations (not links), kept here for the link families and the concept studies:
+
+- Isa 49:4 'κενῶς ἐκοπίασα' and Isa 65:23 'οὐ κοπιάσουσιν εἰς κενόν' with Gal 2:2 and 4:11 (εἰς κενόν). Isa 49 is the passage Gal 1:15 takes up.
+- Gen 1:14 'εἰς καιροὺς καὶ εἰς ἡμέρας καὶ εἰς ἐνιαυτούς' with Gal 4:10 'ἡμέρας ... καὶ μῆνας καὶ καιροὺς καὶ ἐνιαυτούς'.
+- Deut 23:2 (the cut-off man excluded from the assembly) with Gal 5:12 ἀποκόψονται.
+- Jer 9:22-23 (boasting only in the Lord) with Gal 6:14.
+- Isa 65:17 and 43:18-19 (new things) with Gal 6:15. 2 Cor 5:17 is nearer to Isaiah's wording than Galatians is.
+- Deut 32:17, 21, Jer 2:11, 2 Chr 13:9 and Isa 37:19 (no-gods) with Gal 4:8.
+- Isa 53:6, 12 παρέδωκεν / παρεδόθη with Gal 1:4 and 2:20 (giving himself).
+- Isa 51:2 'Σαρραν τὴν ὠδίνουσαν ὑμᾶς' and Ps 86:5 'μήτηρ Σιων' with Gal 4:26-27.
+- Deut 13 and ἀνάθεμα for חֵרֶם with Gal 1:8-9.
+- Zech 8:13 'ἦτε ἐν κατάρᾳ ... ἔσεσθε ἐν εὐλογίᾳ' with Gal 3:13-14 (from curse to blessing among the nations).
+- Arabia in Gal 1:17 and 4:25.
+- Hos 10:12 (sowing to righteousness, reaping the fruit of life) with Gal 6:8.
+- Jer 1:5 with Gal 1:15 (womb, nations).
+- Acts 7:53 and Heb 2:2 with Gal 3:19 (the law through angels): a shared tradition.
+- Heb 12:18-24 with Gal 4:24-26 (Sinai and the heavenly Jerusalem).
+- 2 Cor 4:10 with Gal 6:17.
+
+Every quoted span in `links.jsonl` was checked against its edition with a script in my scratch folder, which only compares wording. Eleven spans of my draft failed that check and were corrected to the text before writing.
