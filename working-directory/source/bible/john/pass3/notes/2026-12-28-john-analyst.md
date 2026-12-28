@@ -460,3 +460,11 @@ Decisions worth recording:
 - Synoptic 'parallel account' links are kept where the words correspond; where the matrix paired words that do not correspond, the spans are corrected. Where the texts tell different events (Luke 7:38; Mark 1:11; Matt 18:18) the kind is changed or the relation reclassified. Whether parallel accounts are links in the Pass 3 sense is handed on.
 - The pair John.21.24a>L2 / 3John.1.12a runs in both directions; queued on 3 John.
 - Queued on Revelation: completion of Rev.1.7a>L0 (Zech 12:10 non-LXX form, as John 19:37); proposed links Rev 19:13 → John 1:1 (ὁ λόγος) and Rev 22:17 → John 7:37.
+
+## Step 5: word senses
+
+Thirty words or phrases are recorded in word-senses.jsonl where the sense matters to a reading or a link. Each sense is judged from the book's own use (predication, contrast in the same passage, other uses in the book); usage in writings of the period (Philo, Demosthenes and the like) is noted as an outside reading not read from the library, with a citation needed, and is not used to decide any sense.
+
+- Left undecided, with the reasons on each side: καταλαμβάνω at 1.5 (overcame / grasped); ἀγαπάω / φιλέω in 21.15-17 (leaning to variation of style, since 3.35 and 5.20 use both of the Father's love for the Son); ἐμβριμάομαι at 11.33, 38 (indignation / inward groaning); καθίζω at 19.13 (Pilate sat / seated Jesus).
+- Double senses the text itself plays on: ἄνωθεν (3.3, 7), πνεῦμα (3.8), ὑψόω (3.14; 12.32-33, where the narrator glosses it), τέλος / τετέλεσται (13.1; 19.28-30).
+- κόσμος is recorded with three uses separated by their contexts (the made order; mankind loved; the order opposed to God), not one sense.
