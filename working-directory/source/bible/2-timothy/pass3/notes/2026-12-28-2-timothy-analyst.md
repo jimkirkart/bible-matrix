@@ -151,3 +151,14 @@ The queue entries addressed to this book by the Philemon, 1 Timothy, Philippians
 Written: `word-senses.jsonl` (37 records, 9 left open). Lexical evidence was read from the library: Abbott-Smith (TEI clone) and CCAT Rahlfs. Usage in writings of the period: 1 Macc 2:60 (ἐκ στόματος λεόντων), 1 Macc 13:7 (ἀναζωπυρέω), 2 Macc 3:24; 12:22 (ἐπιφάνεια), 2 Macc 12:24 (γοητεία). Two claims are marked "citation needed": the period use of ἱερὰ γράμματα (a Greek text of Philo or Josephus would supply it), and the use of Γαλατία for Gaul together with the manuscript evidence at 4:10. I make no claim either way on those. Abbott-Smith cites ὀρθοτομέω at Prov 11:6, but the CCAT text has the verse at 11:5.
 
 The open senses are: παραθήκη μου (1:12), κύριος at 1:18 and 2:19, ἀπὸ τούτων (2:21), the pronouns of 2:26, θεόπνευστος (predicate or attributive), the scope of πᾶσα γραφή, the genitive in ὁ τῆς δικαιοσύνης στέφανος, and Γαλατία. Each is handed on.
+
+## Step 6. Synopses
+
+Written: `synopses.jsonl` (37 new versions: 28 passages, 8 sections and the book). Each is appended to the unit's log, and the Pass 2 versions stand. Decisions:
+
+- 1:8-12. The One whom Paul has trusted guards the deposit. I do not write "God guards" or "the Lord guards", because ᾧ πεπίστευκα does not say whether the Father or Christ is meant, and the content of the deposit is open (WS01).
+- 2:14. "Before the Lord", following the edition's κυρίου.
+- 2:26. The synopsis names the devil's snare and leaves the captor unnamed (WS20).
+- 3:16. The synopsis follows the predicate reading, which I judge the more natural one. The attributive reading is recorded in WS25 and handed on.
+- 4:9-13. Mark's earlier history (Acts 15:37-39) is named as context from the whole of Scripture. I removed a sentence that drew a general lesson ("the Lord restores men"), because the text does not state it.
+- I did not write chapter synopses, because the brief asks for passage, section and book. The Pass 2 chapter synopses and the one-sentence synopsis of the book in the whole stand for the synthesis.
