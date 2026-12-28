@@ -436,3 +436,13 @@ What the text itself shows:
 10. Remembering after the glorification, taught by the Spirit (2.22; 12.16; 14.26; 20.9): the book distinguishes what the disciples understood at the time and what they understood later. This is the text's own version of the distinction the brief asks for (first hearers / later disclosure).
 11. Fulfilment formulas: ἵνα ἡ γραφὴ πληρωθῇ (13.18; 17.12; 19.24, 36), ἵνα ὁ λόγος Ἠσαΐου ... πληρωθῇ (12.38), ἵνα πληρωθῇ ὁ λόγος ὁ ἐν τῷ νόμῳ (15.25), ἵνα τελειωθῇ ἡ γραφή (19.28); and the same formula of Jesus' own word (18.9, 32). Explicit citations of Scripture are concentrated in 12-19 (the hour); in 1-11 the citations are introduced with γέγραπται / καθώς εἶπεν (1.23; 2.17; 6.31, 45; 7.38, 42; 8.17; 10.34). The fulfilment formula appears first at 12.38 when the public ministry closes; from then on the narrative is shown as fulfilment.
 
+
+## Step 3: the new layer recorded
+
+Records written: structure.jsonl (26), expressions.jsonl (26), titles.jsonl (28), images.jsonl (20), referents.jsonl (52), readings.jsonl (28). Every span in the SBLGNT and WLC/OSHB was checked against the edition by script (wording only); LXX spans were checked by reading the CCAT text through the lookup script. Points decided in this step:
+
+- The edition reads Βηθεσδά at 5.2 (with a variant sign); the referent is recorded under that name.
+- 9.1-10.21 is one unit by the text's wording (9.40-10.1; 10.21), so the matrix grouping under S2.6 stands; no boundary correction.
+- No scheme of seven signs or seven sayings is recorded: the text counts two signs only, and numbers no sayings.
+- In 4.1 the edition reads Ἰησοῦς, not κύριος; not counted as a use of the title.
+- For passages of John taken up by 1 John and Revelation, the reference of facts gives overlapping dates; the direction is judged from the texts at the link stage.
