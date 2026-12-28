@@ -177,3 +177,20 @@ The movement:
 9. 1:4 οἰκονομίαν θεοῦ: God's stewardship/ordering, or "training".
 10. 6:5-6 πορισμός: gain in what sense.
 11. 1:20 and 5:15 Satan: the meaning of "handing over".
+
+## Step 2. The earlier notes
+
+Read after step 1 was written: the Pass 2 notes (`pass2/work/notes.md`), the Pass 2 rejected links and outbound notes, the Pass 1 audit findings, the authorship audit, and the Pass 1 speaker record. The compact matrix (`prep/matrix.md`) was opened at the same point.
+
+My first reading and the Pass 2 reading agree on the divisions of the book, the frame of the charge (1:3; 1:18; 6:20), the purpose statement at 3:15, the three trustworthy sayings, the two doxologies, the Decalogue order of 1:9-10, the citation of Deut 25:4 and the Luke 10:7 wording at 5:18, and most of the echoes. Pass 2 saw some things I had not: Titus 1:10 ματαιολόγοι with 1:6 ματαιολογίαν; Polycarp, Philippians 4 as early reception of 6:7, 10 (recorded by the authorship record).
+
+I disagree or draw distinctions in sixteen points, entered in `running-log.md`. The chief are: the Decalogue order of 1:9-10 is the Hebrew order and not that of the Greek of Exodus or Deuteronomy (checked in the library's CCAT Rahlfs text); the links pointing from 1 Timothy to 2 Timothy and Revelation run the wrong way; several links whose own arguments say the relation is not shown are observations, not links; and the Eccl 5 link is stronger than Pass 2 found, because the Greek of Qoh 5:9-18 joins the same four things as 1 Tim 6:6-10, 17.
+
+Checked in the CCAT Rahlfs text (scratch script, for wording only): Deut 19:15, 19:20, 25:4, 13:12, 17:6, 17:13, 21:21, 10:17, 24:7, 33:1, 34:9, 6:4, 5:16-20, 5:26; Exod 20:12-16, 21:15-17, 33:20; Lev 18:22, 19:32; Num 12:7, 27:18; Gen 1:28-29, 1:31, 2:7, 2:22, 3:13, 3:16, 9:1-3; Job 1:21, 9:33; Ps 48:17-18, 51:9, 61:11, 133:2, 140:2, 144:13; Prov 30:8-9; Qoh 5:9-18; Isa 52:5; Jer 36:7 (MT 29:7); Ezek 18:23, 33:11; Hos 2:1; Mal 1:11; 1 Kgdms 2:6; 2 Esdr 19:6 (Neh 9:6); Dan 4:37 (Old Greek).
+
+Findings from that check that change my first reading:
+- Dan 4:37 in the Old Greek reads θεὸς τῶν θεῶν καὶ κύριος τῶν κυρίων καὶ βασιλεὺς τῶν βασιλέων, a gentile king's confession of the God who "changes times and seasons" (ἀλλοιοῖ καιροὺς καὶ χρόνους) and removes and sets up kings. 1 Tim 6:15 joins "at its own times" (καιροῖς ἰδίοις) to "King of those who reign and Lord of those who rule". The Aramaic text (4:34) has מֶלֶךְ שְׁמַיָּא and lacks the double title; the relation rests on the Greek only.
+- Neh 9:6 in the Greek (2 Esdr 19:6) reads σὺ ζωοποιεῖς τὰ πάντα; 1 Kgdms 2:6 reads κύριος θανατοῖ καὶ ζωογονεῖ. 1 Tim 6:13 τοῦ ζῳογονοῦντος τὰ πάντα has the verb of the one and the object of the other. The edition marks a variant at ζῳογονοῦντος. Neither text is shown to be taken up: observation.
+- Prov 30:8 asks for neither riches nor poverty but τὰ δέοντα καὶ τὰ αὐτάρκη, and 30:9 gives the reason, lest being filled one deny. 1 Tim 6:6-9 sets godliness μετὰ αὐταρκείας against the will to be rich. The shared αὐταρκ- stem with the same refusal of riches is a likely allusion; recorded as an allusion with its uncertainty.
+- Deut 19:20 follows the two-or-three-witness law of 19:15 in the same chapter, and reads καὶ οἱ ἐπίλοιποι ἀκούσαντες φοβηθήσονται. 1 Tim 5:19-20 follows the same two steps: ἐπὶ δύο ἢ τριῶν μαρτύρων, then ἵνα καὶ οἱ λοιποὶ φόβον ἔχωσιν. A missing link.
+- Ps 133:2 (Greek) lifts the hands "to the holy place"; 1 Tim 2:8 lifts "holy hands" "in every place". The difference is the point of the verse, not a ground for a link.
