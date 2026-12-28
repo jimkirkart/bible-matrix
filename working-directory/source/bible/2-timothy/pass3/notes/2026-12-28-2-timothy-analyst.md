@@ -162,3 +162,9 @@ Written: `synopses.jsonl` (37 new versions: 28 passages, 8 sections and the book
 - 3:16. The synopsis follows the predicate reading, which I judge the more natural one. The attributive reading is recorded in WS25 and handed on.
 - 4:9-13. Mark's earlier history (Acts 15:37-39) is named as context from the whole of Scripture. I removed a sentence that drew a general lesson ("the Lord restores men"), because the text does not state it.
 - I did not write chapter synopses, because the brief asks for passage, section and book. The Pass 2 chapter synopses and the one-sentence synopsis of the book in the whole stand for the synthesis.
+
+## Step 7. Corrections and matters handed on
+
+Written: `corrections.jsonl` (10 records) and `handed-on.jsonl` (15 records). Reading the remaining fields of the 28 entries against the text, I found these errors besides those already in the running log. The gloss of 2Tim.2.23a repeats the gloss of 2Tim.2.22b. The claim of 2Tim.2.11a adds a "for" that the edition lacks at 2:13. The claim of 2Tim.3.16a says "all scripture", though its own gloss and ambiguity field leave "every" or "all" open. The Pass 2 synopsis of 1.15a has "chains" for the singular ἅλυσιν. The ambiguity fields of 1.8b and 2.23a are empty, although the Pass 2 notes left 1:12 and 2:26 open. The divergence field of 4.9b cites unnamed literature for Γαλλίαν. I wrote no confirmations of fields without error.
+
+The handed-on matters are the open senses (H01, H02, H04, H05, H06, H12, H13, H14), the order of writing with Acts, Matthew and Luke (H03, H09), the missing Rom 16:25-27 (H07), the inbound links that point from earlier books to this later one (H08), the identity of Alexander (H10), Isa 52:11 at 2:19 (H11), and the setting after Acts (H15).
