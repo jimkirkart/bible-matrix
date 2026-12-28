@@ -153,3 +153,16 @@ The far ends were read in their own contexts: Psalm 130 (LXX 129); Ezekiel 37:21
 No later book takes up Titus in a way that needs a link queued on it, so nothing is written to another book's queue. The incoming links that other books hold to Titus are dealt with in handed-on.jsonl.
 
 On direction: I judged Ephesians to precede Titus on the reference's own bases (custody, then release). That basis is recorded in each link so that it can be tested.
+
+## Step 5. The senses the records rest on
+
+word-senses.jsonl holds 30 records. Five are left undecided, with the reasons: προΐστημι at 3:8 and 3:14; πιστός at 1:6; the range of πάντα καθαρά at 1:15; and whether a rite is in view with λουτρόν at 3:5. The expression μιᾶς γυναικὸς ἀνήρ is undecided in expressions.jsonl.
+
+Writings of the same period were consulted in Greek (Rahlfs) for usage only:
+- 2 and 3 Maccabees for ἐπιφαίνω/ἐπιφάνεια: God's saving manifestation;
+- 2 and 3 Maccabees for φιλανθρωπία: a sovereign's benevolence πρὸς ἅπαντας ἀνθρώπους;
+- Wisdom 7:17 for ἀψευδής;
+- 4 Maccabees 1:31 for σωφροσύνη as mastery of desires;
+- Sirach 34:25 for λουτρόν as a purifying washing.
+
+None of these writings decides the meaning of Titus. Each record says what the writing shows about the language. Abbott-Smith was compared after the senses were judged from the passages.
