@@ -481,3 +481,24 @@ corrections.jsonl holds 6 corrections to fields outside the links (the link corr
 - The speaker field of narrated passages often names the chief speaker in the passage, not the narrator (29 passages). This is read as the matrix's convention, not an error, and is not corrected.
 
 handed-on.jsonl holds 23 matters, each with my position, its support and what would settle it.
+
+## Step 8: the notes reread, and the concepts compiled
+
+I reread these notes from the first reading to step 7, with the running log. concepts.jsonl holds 35 concepts. Each gives its name in the text's own terms, what it includes and excludes, the passages of the book with the wording (checked by script against the edition), how the author takes it up, the places elsewhere in Scripture, and its relations to the other concepts (contains, belongs to, related). Places elsewhere that are not links in links.jsonl are marked 'not a link'.
+
+Found on rereading and added to links.jsonl (three added records, appended): 15:25 Ἐμίσησάν με δωρεάν, a fulfilment citation of 'their law' that had no link in the matrix, now linked to Ps 69:5 and Ps 35:19 (LXX 68:5; 34:19 οἱ μισοῦντές με δωρεάν), with no choice made between them; and 8:17 'in your law it is written', now linked to Deut 19:15. links.jsonl now holds 313 records, with 21 added links.
+
+Ideas from my notes that I no longer judge to be concepts, and why:
+
+- A scheme of seven signs or seven 'I am' sayings: the text counts two signs (2.11; 4.54) and numbers no sayings. The count is the reader's.
+- A week of days in 1.19-2.1: the text counts days, but it does not make a week or draw a meaning from one.
+- A 'new exodus' or Moses typology as one governing idea: the book takes up the manna, the serpent, the law, the Passover and Moses' request to see God, each with its own wording, and these stand under concepts 13, 14, 19, 31 and 33 and in the links. The text does not join them into one idea.
+- The feasts as replaced by Jesus: the feasts order chapters 5-10 (structure record), and Jesus' words take up the water and light of Booths and the bread of Passover. The text does not state a replacement of the feasts, so this is structure, not a concept.
+- Misunderstanding and irony: a way the author writes (expressions and structure), not an idea of the book.
+- The bridegroom (3.29) and the sixth hour with thirst (4.6-7; 19.14, 28): recorded as an image and an observation. The text does not return to the first, and draws no meaning from the second.
+- The tent of 1.14 as the Shekinah or the tabernacle: kept as an observation within concept 35. The Greek wording with Exod 40:34 is not close enough for a link.
+- The 153 fish (21.11): no meaning is stated by the text.
+
+## Prayer at the close
+
+I prayed, with thanksgiving for the Gospel of John and in the name of Jesus, that the Father forgive what I have recorded in error, keep the record from adding to or taking from his word, and use this work so that those who read it may believe that Jesus is the Christ, the Son of God, and have life in his name.
