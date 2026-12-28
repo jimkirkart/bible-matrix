@@ -177,3 +177,16 @@ I recorded eight corrections in corrections.jsonl: the speaker of 1:1-2 (two sen
 I resolved the five far-end passage identifiers that my step 4 records had left to be confirmed, by reading the matrices of Isaiah, Leviticus and 1 Corinthians: Isa 65:23 is in Isa.65.17a, Lev 12:3 in Lev.12.1a, and 1 Cor 15:43, 15:49 and 15:51 in 1Cor.15.42a, 1Cor.15.45a and 1Cor.15.51a.
 
 I handed on thirteen matters in handed-on.jsonl. The weightiest is the order of writing: the reference of facts holds an Ephesian imprisonment as another position, and the Romans analyst holds that the reference does not fix the order of Romans and Philippians. Every link I completed from Philippians to Romans, 2 Corinthians and Galatians rests on my judgement that those letters were written while Paul was free and so earlier. I state it as a judgement with its reasons and hand it on (H-02, H-03). The signature on the Philippians fact is recorded in H-01 and not written into the facts file, since the brief confines my writing to the book's folder.
+
+## Step 8: the concepts compiled for the council
+
+I reread all of these notes, the running log and my records before compiling. concepts.jsonl holds twenty-six concepts, each with its terms, what it includes and excludes, every passage of the book with its wording, how the author takes it up, the places elsewhere in Scripture that take it up, and its relations to the others (contains, belongs to, related). Every quoted span was checked against the SBLGNT and the CCAT Rahlfs text (781 spans in all the files, no errors).
+
+Changes from my first list in step 1:
+- "The gospel as the object of the church's partnership, of Paul's defence and of the believers' conduct" is not kept as a concept of its own. The gospel is the thing shared and advanced, and the text returns to it as such; it is recorded within the partnership in the gospel (C.003), the advance of the gospel (C.004) and the life worthy of the gospel (C.016). A word that the letter uses often is not by that a concept.
+- "Unity, standing firm in one spirit" is kept under the text's own terms, "Standing firm in one spirit and one mind" (C.018), and recorded as belonging to the mind of Christ.
+- Added, because the reading of the whole showed that the text returns to them and connects them: the glory of God the Father as the end (C.008: 1:11, 2:11, 4:20, against 2:3 and 3:19); the advance of the gospel through suffering (C.004); knowing Christ (C.014: 1:9, 3:8, 3:10); the enemies of the cross (C.025: 1:28, 3:18-19); the word of life (C.026), which the letter states once and other Scripture takes up.
+- The book of life (C.024) is stated once in the letter and kept for the places elsewhere that take it up (Exod 32:32; Ps 68:29 LXX; Dan 12:1; Rev 3:5; 20:12).
+- No idea from an earlier analyst's notes is included that my own reading did not confirm.
+
+Closing prayer: I give thanks to God, who began the good work and will complete it, and I ask that what is true in this record serve the understanding of his word and that what is wrong in it be found and corrected.
