@@ -168,3 +168,25 @@ Direction between the two letters to Thessalonica (they overlap in the reference
 - Later Scripture that may take up 2 Thessalonians: 1 John 2:18 and 4:3 ("ἠκούσατε ὅτι ἀντίχριστος ἔρχεται"), Rev 13:13-14 and 19:20 (signs that deceive), and 2 Pet 3:15-17 (Paul's letters on the day of the Lord, "δυσνόητά τινα", "πλάνῃ", "ἀστήρικτοι"). None of them takes up the wording of 2 Thessalonians in a way the text demonstrates. 2 Peter overlaps 2 Thessalonians in the reference of facts. No reading record of later disclosure is made; the matters are handed on and queued as observations.
 - Luke 21:8-9 ("Βλέπετε μὴ πλανηθῆτε ... Ὁ καιρὸς ἤγγικεν ... δεῖ γὰρ ταῦτα γενέσθαι πρῶτον") overlaps 2 Thessalonians in date and has the false claim that the time has come, the warning against deception and "πρῶτον". The wording does not show that either text takes up the other. Handed on with Matthew 24 and Mark 13.
 - No passage or section boundary of the matrix requires correction by the wording. I tested each, and no record is written for boundaries found sound.
+
+## Steps 4-7
+
+Links, word senses, synopses, corrections and handed-on matters are in their files. Two checks were completed at step 8 that the step 1 notes left marked "to be checked". Num 6:26 LXX reads "καὶ δῴη σοι εἰρήνην". 2 Thess 3:16 shares only this verb and object, and Paul's own 1 Thess 5:23 is the nearer source of the form, so no link is made. Ps 147:4 LXX (147:15 MT) reads "ἕως τάχους δραμεῖται ὁ λόγος αὐτοῦ". This is one shared image with no shared context, so no link is made. Deut 13:2-3 ("σημεῖον ἢ τέρας"), 1 Kgs 22:22-23 ("πνεῦμα ψευδές", "ἀπατήσεις") and Isa 66:4 ("ἐκλέξομαι τὰ ἐμπαίγματα αὐτῶν") were read in Rahlfs for 2:9-11. None of them shares wording with 2:9-11 that would show Paul takes it up, so no link is made.
+
+## Step 8. Concepts compiled
+
+I reread all of these notes and the running log, and compiled 23 concepts in `concepts.jsonl`. The ideas I listed as candidates at step 1 and do not record as concepts are these:
+
+- Restraint until the appointed time (τὸ κατέχον / ὁ κατέχων, 2:6-7). The letter states it in one passage only. No other Scripture's wording is shown to take it up, and its referent is unknown (H-04). It is recorded as titles and referents, not as a concept.
+- The apostasy (ἡ ἀποστασία, 2:3). It is named once, as part of the coming of the man of lawlessness, and is included in concept 06 instead of standing alone.
+- The temple of God (2:4). It is named once and its referent is handed on (H-04). The idea is part of concept 07.
+- Rest (ἄνεσις, 1:7). It is named once, as one side of the repayment, and is included in concept 01.
+- Salvation (2:10, 2:13). It is included in concept 10, because the letter speaks of it only as the end of choosing and calling, or as what the perishing refused.
+- Comfort and hope (2:16-17). These are named once, joined to establishing, and are included in concept 15.
+- The working of Satan (2:9). It is included in concept 08, where the letter sets it against the working of delusion that God sends.
+- The two groups, saints/believers set against those who do not know God or are perishing. This is my own grouping across passages, so it is a theme, not a concept. The text's own terms are recorded as titles (title.15, title.16) and in concepts 01, 08 and 11.
+- The autograph as a sign (3:17). It is included in concept 16, because the letter ties it to the letter falsely ascribed to the apostles (2:2) and to the letter they actually sent (2:15, 3:14).
+
+## Prayer at the close
+
+I gave thanks to God for His word and prayed that He would forgive whatever I have recorded in error, keep what is true in this work in the name of Jesus Christ, and give the council and those who come after wisdom to correct it.
