@@ -121,6 +121,29 @@ The letter quotes no Scripture and names none. Places where I see a relation to 
 
 Philemon and the church in his house knew Onesimus, his departure, and the circumstances (the letter does not tell them, and does not tell us, how Onesimus came to be with Paul; "fugitive" is not a word of the text; ἐχωρίσθη "he was separated" is all the text says). They would hear the name-play (Ὀνήσιμος: useful) and the commercial terms of a written pledge. They knew Paul's relation to Philemon (19 σεαυτόν μοι προσοφείλεις). They could not know the outcome; nor can we from this letter. Col 4:9 (if read together) presents Onesimus as faithful and beloved brother and a messenger of Paul.
 
+
+## Steps 2-7: working notes
+
+- Step 2 (earlier notes): disagreements and distinctions entered in `running-log.md` (11 items). The main disagreement is with the earlier treatment of Paul's fixed formulas, titles, images and expressions as textual links.
+- Step 3: recorded in `structure.jsonl` (13), `expressions.jsonl` (18), `titles.jsonl` (13), `images.jsonl` (5), `referents.jsonl` (15), `readings.jsonl` (4). The letter quotes and names no Scripture; no passage of Philemon demonstrably takes up earlier Scripture, so no reading of the kind "what this book discloses of an earlier passage" is recorded. The readings concern letters of the same sending (Colossians) and the later 2 Timothy.
+- Step 4: far passages read in context: Col 1:1-8; 3:22-4:1; 4:7-18; Eph 1:15-16; 3:1; 4:1; 6:20-22; 1 Cor 4:14-17; 7:21-23; 16:17-21; 2 Cor 7:13-15; 8:8, 23; 9:4, 7; Gal 3:28; 5:6; 6:11, 18; Phil 1:5-7, 19; 2:24-25; 4:18, 21-23; 2 Thess 3:17-18; 1 Tim 6:1-2; 2 Tim 1:8; 2:21; 4:9-12; Rom 5:13; 14:1-3; 15:7; 16:5; Heb 13:22-25; Acts 15:37-39; 19:29; 20:4; 27:2; Matt 10:40; John 13:20; 1 Pet 5:2; and in the Greek Old Testament (CCAT Rahlfs) Lev 25:39-46; Exod 21:2-6; 22:2-3; Deut 15:12-18; 23:16-17; Gen 43:9; 44:32-33; 50:20. Deut 23:16-17 LXX (οὐ παραδώσεις παῖδα τῷ κυρίῳ αὐτοῦ) was tested against Phlm 1:12-14: the text of Philemon does not say Onesimus fled to Paul, and the wording shares nothing; no relation recorded. Links: 24 records (2 completed and kept, 1 completed and kept as an observation, 5 corrected, 1 completed name-link, 10 removed, 1 added, 4 new observations, 1 list of links that hold, which is empty). Queued on 7 other books (10 queue records).
+- Step 5: `word-senses.jsonl` (24). Notable period evidence: 2 Macc 11:34 πρεσβῦται Ῥωμαίων (envoys) for πρεσβύτης; Sir 8:13 and Prov 22:26-27 for ἀποτίνω as the surety's payment; Sir 30:2 for ὀνίνημι of a father's profit from a son; σπλάγχνα of parental love (Sir 30:7; 4 Macc 14:13; Wis 10:5). The Apocrypha were read in the Greek of the CCAT Rahlfs text in the library; the apocrypha-pseudepigrapha branch was not needed for these words.
+- Step 6: `synopses.jsonl` (16: 8 passages, 5 sections, 1 chapter, the book and the book in the whole).
+- Step 7: `corrections.jsonl` (9), `handed-on.jsonl` (13).
+- Check of quoted wording: every quoted span of the New Testament in my records was checked by script against the SBLGNT compact texts (324 spans; one accent error in word-senses corrected: ἀνάπαυσόν).
+- Reference of facts: I used the order of Philemon (AD 57-62) and of 2 Timothy (AD 62-68), Colossians and Ephesians (AD 57-62, overlapping). I verified the testimony quoted for Philemon against the text. I did not append a signature, since my brief confines my writing to the book folder; handed on (H-11).
+
+## Step 8: reread and compilation of concepts
+
+I reread these notes, the running log and every record before compiling. `concepts.jsonl` holds 20 concepts. Ideas from my first reading that I no longer judge to be concepts, with the reason:
+
+- "The church in the house" (1.2): the text names the assembly's place; neither this letter nor the others that name a house church develop the idea or connect its occurrences. Recorded as an expression (Phlm.P3.expr.02) and referent (Phlm.P3.ref.06).
+- "The saints": a designation of believers; the letter does not develop an idea of holiness. Recorded as a title (Phlm.P3.title.12).
+- "Obedience" as its own concept: in this letter it is part of the concept of entreaty for love's sake (Phlm.P3.concept.07); the obedience the letter speaks of is not developed apart from it.
+- "Identification and exchange" (1.12, 1.17-19): a feature of the design, recorded as structure (Phlm.P3.struct.06); its conceptual content is carried by "receiving one another", "the one sent is received as the sender" and "standing surety".
+- The register of accounts and the play on the name Onesimus: features of the design and the language, not ideas the authors take up; recorded as structure (struct.10, struct.11).
+- From the earlier notes: no further concept was proposed there beyond those I compiled; nothing from them was included without my own confirmation.
+
 ## Prayer at the close
 
-(written at the close of the work: see below)
+At the close of the book I gave thanks to God the Father, in the name of Jesus, for His word in this letter and for the love it shows, asked forgiveness for any error I have brought into the record, and asked that what is recorded stay true to what He has said and that the council and the audit correct whatever does not.
