@@ -180,3 +180,15 @@ An outside reading tested: the three of 2:16 as the three attractions of Gen 3:6
 Every existing link in which 1 John is the later text was evaluated (46 links). 29 hold as they stand; 12 completed (11 with spans and justification, one also corrected in kind: 3.11b>L0 Cain, now an explicit reference with Gen 4:4-5 added); 4 removed as links and kept as observations (Jer 33:8; Deut 30:11; John 19:34; John 14:14); 5 held for the council because their direction to 2 and 3 John is not shown. 8 links added: John 3:21; John 8:12; Lev 19:17-18; John 8:29; John 15:4-5, 10; Mark 12:29-31; John 14:15, 21; John 3:36. Quoted wording at the 1 John end and at the New Testament far ends was checked by script against the compact texts (no mismatch); the Rahlfs spans against the CCAT text (all found); the Hebrew spans word by word against the compact WLC texts (all found after Unicode normalisation).
 
 No later book was found to take up 1 John with a missing link whose direction the reference of facts establishes; nothing is queued on another book. The relations with 2 John, 3 John and Revelation are handed on (H-1Jn-02).
+
+## Step 5. Word senses
+
+Recorded: word-senses.jsonl (29). Senses were read from each word's places in 1 John and its uses in the Septuagint and the writings of the period named in step 3. Where 1 John's wording does not decide between senses (ἱλασμός; the genitive ἡ ἀγάπη τοῦ θεοῦ; σπέρμα; εἴδωλα; ἀντίχριστος), the record says so and the matter is handed on.
+
+## Step 6. Synopses
+
+Appended: synopses.jsonl (48: 30 passages, 12 sections, 5 chapters, the book). Each was written from the Greek and my notes, then compared with the Pass 2 synopsis. Where a Pass 2 synopsis resolves what the text leaves open, my synopsis keeps the text's openness, and the difference is recorded in corrections.jsonl. On rereading before step 7 I found that four of my own drafts named God as the giver of life in 5:16 or the Son as the keeper in 5:18, which the text does not say; I changed those drafts before appending, and the chapter 2 synopsis now ends where the chapter ends (2:29).
+
+## Step 7. Corrections and matters handed on
+
+corrections.jsonl (11): four status changes in the Pass 2 structures (3:4-10 panels, 1:6-2:1 triad, the 1:1-3/5:20 frame, the 4:1-6 frame), one addressee (4:13-16), notes on two claims (5:16; 2:5), three Pass 2 synopses (chapter 2; 5:18; 3:9) and the book synopsis. handed-on.jsonl (19): H-1Jn-01 to H-1Jn-19, each with my position, the support and what would settle it. The text-critical question at 2:20 (H-1Jn-19) and ἱλασμός (H-1Jn-17) were added at this step; H-1Jn-16 records that I verified but did not sign the fact for 1 John in the reference of facts.

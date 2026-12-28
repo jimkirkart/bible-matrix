@@ -35,3 +35,9 @@ Earlier notes read after my own step 1 notes were written: `pass2/work/notes.md`
 14. Agreement with Pass 2 on the outside readings of the opponents. The text does not name the teachers or their system (2.19, 2.22, 2.26, 4.1-3; 5.6). Pass 2 notes that the authorship record combines 4.2-3 with 2.22. I keep them as separate statements, as Pass 2 does, and I record no identification of the opponents beyond the text (handed-on.jsonl H-1Jn-03).
 
 15. Agreement with Pass 2 on 5.7-8. The SBLGNT text has no addition in heaven. The matrix records none. No correction.
+
+16. Disagreement with Pass 2 on four structure statuses (corrections 1John.P3.corr.1-4). Pass 2 held the 3:4-10 panels, the answer of 2:1 to 1:10, the 4:1-6 frame and the 1:1-3/5:20 frame as observations. As the second analyst I find each in the wording at both ends and record them as findings. For the 1:1-3/5:20 frame the finding rests on four elements together, not on ζωὴ αἰώνιος alone.
+
+17. Disagreement with Pass 2 on the 'we' of 4:14 (corrections 1John.P3.corr.5). The emphatic ἡμεῖς τεθεάμεθα καὶ μαρτυροῦμεν takes up 1:1-2 and is the witnesses only; the 'we' of 4:13 and 4:16 includes the readers.
+
+18. Disagreement with the Pass 2 synopses of 5:18 and of chapter 2 (corrections 1John.P3.corr.9, .8). 'Is kept so that' drops the keeper the text names; chapter 2 ends at 2:29, not at the appearing.
