@@ -253,3 +253,16 @@ These are the changes in substance from Pass 2:
 In the 1.5a synopsis I first wrote that the cities had been 'spared for Abraham's sake'. Jude does not say that, so I removed it. In 1.8b I changed 'rely on their dreams' to 'dreamers', so as not to settle in a synopsis what sense 7 leaves open. In the book's 'of man' I took out 'who bought him', which comes from 2 Pet 2:1 and not from Jude.
 
 I also corrected one sentence in structure.jsonl (struct.16). The finding there had said what its own observation field says the text does not state.
+
+## Step 7: corrections and matters handed on
+
+corrections.jsonl has 13 records:
+- the speaker field in all 11 passages (corr.1)
+- the section ranges and the withdrawal of S6 (corr.2-3)
+- two Pass 2 structure records: the 'parallel panels' note, and the status of the inclusio and of the prior-announcement record (corr.4-5)
+- two claims, 1.11a ἀντιλογία and 1.24a 'our' (corr.6-7)
+- six word-for-word glosses in the prep files (corr.8-13)
+
+Two of the gloss faults are the same fault in the prep tool that the James analyst found: glosses are dropped at variant markers. In 1:5 this drops «Ἰησοῦς», the very word at issue.
+
+handed-on.jsonl has 12 matters (H-Jude-01 to 12). I wrote nothing outside the Jude pass3 folder. No queue entry on another book was needed, because no book can be ordered after Jude by the facts.
