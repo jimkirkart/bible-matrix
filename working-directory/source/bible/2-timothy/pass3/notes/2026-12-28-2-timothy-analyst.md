@@ -126,3 +126,28 @@ Timothy knew the Scriptures from infancy (3:15) and Paul's sufferings in Lystra 
 Read: Pass 2 notes, brief, entries, outbound notes and rejected candidates; Pass 1 speakers and audit findings; the authorship record and its audit. My disagreements and distinctions are appended to `running-log.md` (19 entries, 2026-12-28). In summary: I set the direction of links with 1 Timothy, Titus, Philippians, Colossians and Philemon from the texts (2 Timothy is the later letter); I restore or establish links to Num 16:27, Ps 34 (33 LXX), Ps 62:13, 1 Cor 15, Rom 1:16, Rom 3:3, Rom 9:11-12 and Luke 12:9; I remove as links the relations that rest only on a shared expression or on the identity of a person, and record them as expressions and referents; I remove the relations that Pass 2 itself held as observations, keeping them as observations.
 
 Verification of places I relied on (CCAT Rahlfs, read in beta code from the library copy): Num 16:5, 16:21-27; Lev 24:16; Isa 26:13; 52:11; Ps 6:9; 7:12; 18:8; 21:2, 20-23, 28; 27:4; 33:5, 18-20; 61:13; Prov 2:6; 3:6; 11:5; 24:12; Exod 7:11-12, 22; 8:3, 14-15; 9:11; Deut 7:9; 32:4; 33:1; Joel 3:5; 2 Sam 7:12; 1 Chr 22:12-13; Dan 6:21-23, 28 (Theodotion and Old Greek); 1 Macc 2:60 and Sir 17:26 (writings of the period, for usage only). Targum Pseudo-Jonathan Exod 7:11 was downloaded to the library from Sefaria (Aramaic with Etheridge's 1862 translation) and read: it names the magicians "יֵנִיס וְיִמְבְּרֵיס".
+
+## Step 3. The new layer
+
+Written: `structure.jsonl` (22 records), `expressions.jsonl` (40), `titles.jsonl` (22), `images.jsonl` (18), `referents.jsonl` (38), `readings.jsonl` (13). Judgements made while writing them:
+
+- The passage boundaries of Pass 2 hold. I changed none. The units 3:10-13 and 3:14-17 are each recorded as one movement (S20) without moving a boundary.
+- The Pass 2 inclusio 4:9 / 4:21 is replaced (S21) by the frame of longing that runs from 1:4 ("ἐπιποθῶν σε ἰδεῖν") to 4:9 and 4:21, with the house of Onesiphorus at 1:16 and 4:19. Three patterns are kept only as observations (S16, S17, S22), because the repetition is plain but design is not shown.
+- Expressions are recorded as the author's fixed or recurring wording, with the sense in this book. A relation between books that rests only on a shared expression is recorded as an expression, not as a link (see step 4).
+- Referents: Alexander (R29) and Erastus (R31) are recorded as uncertain identifications. The text never states that the Alexander of 4:14 is the one of 1 Tim 1:20.
+- Readings keep three things apart: what Timothy and the church with him could understand, what 2 Timothy discloses of earlier Scripture, and what later Scripture discloses. Revelation does not take up the words of 2 Timothy (RD13, observation).
+- Accent and punctuation errors in four spans (T15, T22, I04, R29) were found by the span check before step 4 was committed, and corrected.
+
+## Step 4. Links
+
+Written: `links.jsonl` (90 records: one record of the links that hold, completed and corrected links, removed links, added links and observations). My criterion for links with letters of the same author (1 Timothy, Titus, Ephesians, Philippians, Colossians, Philemon): a link stands where the later letter renews the same charge, makes the same statement, or names the same person for the same matter. Where only an expression is shared, I record the expression. Where only a person is the same, I record a referent. Where Pass 2 itself held a relation as an observation, I keep it as an observation and do not count it as a link.
+
+Direction: 2 Timothy is later than 1 Timothy (1 Tim 3:14; 4:13 expect Paul to come), Titus (Titus 3:12 and 2 Tim 4:10, 12), Philippians (Phil 1:25; 2:24 expect release), Philemon (Phlm 22, 24), Colossians (Col 4:14) and Ephesians (Eph 6:19-20), because in 2 Tim 4:6-8 Paul expects death and no release. The direction with Acts and Matthew is not shown by the texts and is handed on (H03). Luke is probably earlier, because 1 Tim 5:18 cites the wording of Luke 10:7 under "ἡ γραφή" (handed on, H09).
+
+The queue entries addressed to this book by the Philemon, 1 Timothy, Philippians and Ephesians analysts are all answered in `links.jsonl`. No later book takes up the words of 2 Timothy, so I wrote no queue entries to later books.
+
+## Step 5. Word senses
+
+Written: `word-senses.jsonl` (37 records, 9 left open). Lexical evidence was read from the library: Abbott-Smith (TEI clone) and CCAT Rahlfs. Usage in writings of the period: 1 Macc 2:60 (ἐκ στόματος λεόντων), 1 Macc 13:7 (ἀναζωπυρέω), 2 Macc 3:24; 12:22 (ἐπιφάνεια), 2 Macc 12:24 (γοητεία). Two claims are marked "citation needed": the period use of ἱερὰ γράμματα (a Greek text of Philo or Josephus would supply it), and the use of Γαλατία for Gaul together with the manuscript evidence at 4:10. I make no claim either way on those. Abbott-Smith cites ὀρθοτομέω at Prov 11:6, but the CCAT text has the verse at 11:5.
+
+The open senses are: παραθήκη μου (1:12), κύριος at 1:18 and 2:19, ἀπὸ τούτων (2:21), the pronouns of 2:26, θεόπνευστος (predicate or attributive), the scope of πᾶσα γραφή, the genitive in ὁ τῆς δικαιοσύνης στέφανος, and Γαλατία. Each is handed on.
