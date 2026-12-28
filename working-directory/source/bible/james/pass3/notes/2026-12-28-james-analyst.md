@@ -125,3 +125,25 @@ Step 5. I wrote thirty word senses (word-senses.jsonl). Three stay undecided: �
 Step 6. I wrote forty-five synopses: twenty-nine passages, ten sections, five chapters and the book (synopses.jsonl). Each keeps its Pass 2 version as previous_version. Where a reading is handed on, the synopsis keeps to the sense common to the open readings and says so in a note.
 
 Step 7. I recorded twelve corrections (corrections.jsonl) and twenty matters handed on (handed-on.jsonl), and queued one correction on Revelation (revelation/queue.jsonl, Rev.2.10a>L0).
+
+## Step 8. Concepts compiled for the council
+
+I reread these notes, the running log and every record of this pass before compiling. concepts.jsonl holds thirty-nine concepts. Each gives its name in the text's terms, what it includes and excludes, every passage of the book with the wording and basis, how James takes it up, its connections, and the places elsewhere in Scripture that take it up. Containment is recorded both ways (contains / belongs_to). Two matters found in compiling were added to handed-on.jsonl (H-Jas-21, whether "friend of God" is part of what the scripture says; H-Jas-22, who "us" are in 1:18).
+
+Ideas from the first list that I left out as separate concepts, and why:
+- The exemplars (Abraham, Rahab, the prophets, Job, Elijah) are part of the design of the book (structure Jas.P3.struct.9), not an idea of their own. Each is recorded under the concept it illustrates.
+- Humility and repentance before God is not separate from "grace to the humble". The text joins the commands of 4:7-10 to the citation of 4:6 by οὖν.
+- Peace is recorded inside "the righteousness of God". James names peace with righteousness (3:18), and the other uses (2:16; 4:1) take their sense from that connection.
+- Care of orphans, widows and the needy is recorded as "pure religion", which is the text's own name for it (1:27).
+- Saving the soul from death is recorded inside "turning back the one who wanders". The text joins the two in 5:20 and in its frame with 1:21.
+- God the giver, good and unchanging, is named "the Father of lights and his good gifts", in the text's terms (1:17).
+- Those who love Him and the promise is named "the crown of life promised to those who love him" (1:12; 2:5).
+- Anger (1:19-20) is a single statement in James. It is recorded under "the tongue" and "the righteousness of God", where the text places it.
+- Teachers and their stricter judgement (3:1) is a single statement that the book does not take up again as an idea. It is recorded under "the tongue" and "judgement and mercy".
+- The righteous one of 5:6 is a single statement, and its referent is not settled (H-Jas-08). It is listed under "the righteousness of God" and not made a concept.
+- Joy in trial (1:2) is part of "testing of faith and endurance".
+- The farmer and the early and late rain (5:7) is an image (images.jsonl), not a concept.
+
+## Prayer at the close
+
+I prayed at the close of the book in thanksgiving to God, the Father of lights, for every good gift given in this work, asking forgiveness for every error in it, that what is true in it serve the understanding of His word, and that He keep it from leading anyone astray, in the name of Jesus.
