@@ -36,3 +36,15 @@ Pass 2 structures: all 26 hold. Two had kind "other" and are corrected to refrai
 Boundary disagreement with Pass 2: passage Matt.19.1a (19.1-19.2) lies across the boundary of sections Matt.S22 (18.1-19.1) and Matt.S23 (19.2-20.34). Proposed: let 19:1 stand alone, as 11:1 and 13:53 do. Handed on; the matrix is not changed.
 
 Disagreement with no earlier note, recorded for the council: the five-discourse formula does not settle whether the fifth speech begins at 23:1 or 24:1. Pass 2 keeps ch. 23 as its own section, which I leave.
+
+## 2026-12-28, step 4: links evaluated where Matthew is the later text (matthew-analyst)
+
+Outbound links read: 798 (354 parallel accounts, 260 internal, 184 to the Old Testament). The parallel accounts belong to the Synoptic relation, which the dating does not settle from Matthew's end. They are kept as they stand under one decision record and handed on (H-01).
+
+Results in links.jsonl (221 records): 74 hold records plus a holds list (71 OT links, 250 internal links); 113 corrected; 5 completed; 5 removed with reasons (2.7a>L0, 13.33a>L0, 13.44a>L0, 22.41a>L0, 24.42a>L1); 21 added (ids `<passage>>P3-L<n>`). One proposal from the 2 Thessalonians queue was considered and not added; it is handed on (H-02). The seven inbound links from Revelation were read from this end.
+
+Corrections to Pass 2 notes found in the course of this step: in Rahlfs, Hos 6:6 reads «καὶ οὐ θυσίαν», not «ἢ»; Rahlfs Isa 22:22 lacks the clause with the key; Rahlfs Zech 11:13 reads «χωνευτήριον». Many target verse numbers pointed to the first verse of a passage rather than the verse that holds the words; each was corrected to the verse with the words.
+
+Missing links added, among them Ps 37:11 at 5:5; Mal 3:1 with Exod 23:20 at 11:10; Ps 118:25-26 at 21:9; 1 Sam 21, Num 28:9 and Hos 6:6 at 12:3-7; Gen 37:20 at 21:38; Jer 12:7 at 23:38; Isa 13:10 at 24:29; Ps 22:8 at 27:39; Dan 6:18 at 27:66; Dan 10:6 at 28:3; Hag 1:13 at 28:20; Exod 4:20 at 2:21. No link is called an explicit citation unless the text says it cites.
+
+Queued: Revelation queue.jsonl, Rev.6.12a>L2, with the kind changed from "parallel account" to "allusion" (shared source Isa 34:4).
