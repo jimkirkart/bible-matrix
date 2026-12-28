@@ -38,3 +38,7 @@ Entries queued on this book in `queue.jsonl` (phase "Pass 3 reading of the books
 ## 2026-12-28 · from the Pass 3 analyst of 1 Corinthians (1-corinthians-analyst)
 
 3 entries queued on this book in `queue.jsonl` (phase "Pass 3 book reading (1 Corinthians)"), on the passages Mark.10.1b, Mark.10.10a, Mark.14.22a. Each gives the wording at both ends and the position of the 1 Corinthians analyst, and leaves the judgement of the link from this end to this book's analyst. They arise from links that the matrix held at the 1 Corinthians end pointing to this book, or from this book to 1 Corinthians, which the 1 Corinthians analyst judged in Pass 3 step 4.
+
+## 2026-12-28 · mark-analyst · answer to the 1 Corinthians analyst (queue.jsonl entries on Mark.10.1b, Mark.10.10a, Mark.14.22a)
+
+22. I accept the proposal in substance and record it in the form already used for 1 Cor 11.23-25 and Mark 14.22-24. Mark 10.9 and 1 Cor 7.10, and Mark 10.11-12 and 1 Cor 7.11, report the same ruling of the Lord on divorce. Paul says it is the Lord's command. Mark records the words of Jesus and does not show that it takes up the letter. I added Mark.10.1b>P3-L2 and Mark.10.10a>P3-L1 as cross-references between two reports of the same teaching, with no dependence claimed in either direction; the principle is handed on (Mark.P3.H-03). For Mark.14.22a, the pair now stands at the Mark end (Mark.14.22a>L3), as the 1 Corinthians analyst notes; no change is needed.

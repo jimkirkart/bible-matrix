@@ -194,7 +194,7 @@ I read every link in which Mark is the later text (401). I read the far end of e
 - 27 links were completed: spans were added where they were lacking, and the Greek span was added where Pass 2 called a link an observation but the wording shows it.
 - 12 were corrected: the kind, the target verse, or both.
 - 12 were removed and kept as observations.
-- 12 were added. The Job 9.8, 11 link behind 6.48 was found only when I read the far end of the Exod 33 link and asked where Mark's own words stand. It is the most important addition.
+- 14 were added (two of them in answer to the 1 Corinthians analyst's queue entries on 10.9 and 10.11-12). The Job 9.8, 11 link behind 6.48 was found only when I read the far end of the Exod 33 link and asked where Mark's own words stand. It is the most important addition.
 - No book is placed wholly after Mark in the reference of facts, so no correction was queued on another book.
 - Two sources were added to the library and read: Targum Jonathan on Isaiah 6.10 (Sefaria), and Josephus' Antiquities (Whiston, Gutenberg 2848). Each was entered in INDEX.md and read again after the entry was written.
 
