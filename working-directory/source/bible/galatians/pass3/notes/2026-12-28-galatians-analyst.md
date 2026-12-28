@@ -250,3 +250,20 @@ New versions were written for the 54 passages, the 26 sections, the 6 chapters a
 ### Correction to the step 4 notes (added after step 6)
 
 The step 4 notes above say that both datings in the reference of facts put Galatians before Romans and the prison letters. That is my inference, not the record's order. The reference of facts lists Galatians (AD 49-57) as overlapping with Romans (AD 55-58) and with Ephesians, Philippians, Colossians and Philemon (AD 57-62). The Romans analyst's running log pointed to the same kind of error in another book, and I read the record again. The links concerned stay removed at the Galatians end, because the relation is held at the other end, or is queued there, or is an expression of the one author. Their reasons in `links.jsonl` now state that the order is not given. A correcting entry is appended to the Romans queue. The queue entries that the earlier notes describe as written to `romans/pass3/` and `philippians/pass3/` were moved to the book-level `queue.jsonl` files that the other analysts use (`romans/queue.jsonl`, `philippians/queue.jsonl`). The Acts, Philemon and 2 Thessalonians analysts queued 12 entries on Galatians (`galatians/queue.jsonl`). I read them, and every change they ask for at the Galatians end is already made in `links.jsonl`.
+
+## Step 7. Corrections and matters handed on
+
+Thirty-two corrections to the earlier record are in `corrections.jsonl`:
+
+- seven in the word-for-word gloss of the prepared text. Six are gaps where a word carries a variant marker (1:8, 3:19, 4:9, 5:7, 6:10, and the two words at the end of 2:19). One is the misaligned line of 2:20.
+- eight Pass 2 structure records that had no note, and one that had only one passage.
+- eight link notes or link kinds, chiefly where Swete differs from Rahlfs. One of them corrects the Pass 1 audit's own wording of Deut 27:26.
+- four claims: διαθήκη in 3:15; the genitive in 2:20; the speaker of 2:19-20; ἀποκόψονται in 5:12.
+- four Pass 2 synopses.
+- one inbound anchor.
+
+Two corrections I had drafted were withdrawn on rereading. The claim of 1.10a ('win over men or God') and the claim of 3.23a ('until/for Christ') are defensible renderings, not errors.
+
+Nineteen matters are handed on in `handed-on.jsonl`. They include the five undecided senses; 3:20; the Israel of God; the end of the speech to Cephas; the people at Antioch; the correlation with Acts; the direction of links against the overlapping letters; the kind 'restatement by the same author'; James and Gen 15:6; the angels at Sinai; the scope of 'us'; 6:13; and the signature on the reference of facts, which I did not add because the brief does not permit me to write there.
+
+The readings file was corrected at the same time: two sentences said that Romans 'later' repeats Galatians, and the word was removed.
