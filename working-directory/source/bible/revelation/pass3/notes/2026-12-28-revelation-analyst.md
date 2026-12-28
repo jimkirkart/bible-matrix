@@ -190,3 +190,20 @@ I wrote eighteen word senses (word-senses.jsonl). In each I chose the sense the 
 ## Step 6. Synopses
 
 I wrote synopses for all 163 passages, the 23 sections and subsections of the matrix, and the book, which makes 187 records. The matrix has 23 sections, not 24 as I first counted. In each synopsis the subject comes first, the sentences are plain, and the synopsis names only what the passage says. Where the text names a figure without identifying it, the synopsis leaves it unnamed too. Examples are the rider of 6.2, the speaker of 11.3, the great city of 11.8, the seven kings of 17.9-10 and the nature of the thousand years. Where a passage repeats earlier Scripture closely, one sentence says so: Daniel at 1.12-16 and 10.5-6, Ezekiel at 10.8-11, Ps 2 at 11.15 and 12.5, and Jeremiah at 18.4. I kept to the SBLGNT text where the witnesses differ: λαοί at 21.3 and the present βασιλεύουσιν at 5.10.
+
+## Step 7. Corrections and matters handed on
+
+I wrote five corrections to the matrix fields and nineteen matters handed on.
+
+Corrections:
+- The Pass 2 synopsis of 21.3 read "their God", which SBLGNT does not have.
+- The synopsis of 11.3 named God as the speaker, whom the text does not name.
+- The synopsis of 5.10 had the future "will reign", where SBLGNT has the present.
+- Two notes gave wrong Septuagint verse numbers: Zech 2.14 and Dan 4.37 (Old Greek).
+
+Of the three Pass 1 audit findings in step 2, item 12:
+- The 21.3 finding is corrected.
+- The Ezek 1.26 note at 4.2 is answered in the link Rev.4.2b>L0, which now quotes Ezek 1.26 and 1.28 and does not claim a verb of sitting.
+- The Gen 49.8 link at 7.4 is no longer in the matrix, because the matrix has no link from Rev.7.4a. The claim of 7.4a gives the tribes in the order of Rev 7.5-8, with Judah first, and that is correct.
+
+Every matter handed on is one the text leaves open: the third woe, the 144,000, the first resurrection, the great city, the two witnesses, the number of the beast, the seven spirits, and others.
