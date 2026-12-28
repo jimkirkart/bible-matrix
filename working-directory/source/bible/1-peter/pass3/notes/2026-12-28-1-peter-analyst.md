@@ -251,3 +251,26 @@ Every sentence states its subject first. Where the text names God or Christ as t
 - 4:17 names Ezekiel 9.
 
 The open questions (3:19; 4:6; ἐπερώτημα; Babylon; the weaker vessel; εἰς ὃ καὶ ἐτέθησαν; the judge of 4:5) are kept in the notes of the records, not settled in the synopses.
+
+## Step 7: corrections and matters handed on
+
+I compared the live matrix (`site/data/nt.js`) field by field with the text, the audit and the Pass 2 record.
+
+The Pass 1 audit found several errors that had already been cleared before Pass 3, so no correction record was written for them:
+- the four "ranking" priorities, now null
+- the 3:1a claim, which now includes 3:6b
+- the 4:17a claim, which now keeps the question
+- the link from 1Pet.5.1a to Jas 1:12, which has been withdrawn
+
+corrections.jsonl has 13 records:
+- The Pass 2 synopsis of 4:17 still turns the question into an assertion.
+- The 3:18a claim states one sense of ἐπερώτημα as certain.
+- Two Pass 2 links never reached the live matrix.
+- Notes cite Swete instead of Rahlfs.
+- The Ps 110:1 link.
+- Four far-end references.
+- Two errors in my own log and one in a note to one of my synopses. These are corrected here because those files are append-only.
+
+handed-on.jsonl has 13 matters, H-1Pet-01 to 13.
+
+Speaker "apostle (Peter)" and the other fields I checked are right. Following the brief, no confirmations are written for them.
