@@ -317,3 +317,24 @@ Choices made in writing them:
 corrections.jsonl: 6 records. Five correct the speaker or addressee of a passage where Pass 2 named the wrong one (13.1a, 16.35b, 22.19a, 22.30b, 24.1b); one corrects a statement in the Pass 2 synopsis of 26.12a, which set 26.14 against 22.9 on whether the companions fell, though 22.9 says nothing of it. Corrections to links are in links.jsonl, and corrections to Pass 2's division and structure records are in structure.jsonl and the running log; they are not repeated here. Corrections to my own step 2 entries are in running-log entry 21.
 
 handed-on.jsonl: 23 matters I could not settle within the book, each with the records concerned, my position, its support and what would settle it. The weightiest for the council: the differing tellings of Saul's call (H-01); the text and sense of 20.28 (H-03); the Galatians identifications (H-10, H-11) and the Damascus watchers (H-12); the direction of links to books of overlapping date (H-14); whether the turn to the nations in 28.28 is final (H-18).
+
+## Step 8: the concepts for the council
+
+I reread these notes from step 1 onward, with the running log and the records of each step, before compiling. concepts.jsonl holds 31 concepts. Each gives its name in the text's own terms where it has them, what it includes and excludes, every passage of the book where it appears with the wording (checked against the edition), how the author takes it up, other Scripture that takes it up or that the book takes up, and where it contains another concept or belongs to a broader one. The broadest are the witness (01), the Spirit given (02), the name of Jesus (03), the kingdom of God (04), God's raising of Jesus (05) and his exaltation (06), God's plan (07), and the order 'to the Jew first, then to the nations' (10).
+
+A note on step 6: the concepts_named lists in synopses.jsonl use short forms; they correspond to these 31 concepts but are not all spelled as the concept names here.
+
+One matter was added to handed-on.jsonl in this step (Acts.P3.H-24, 19.2), carried from the uncertainties of step 1, which I had left out in step 7.
+
+Ideas left out, and why:
+- The parallels of Peter and Paul, of Jesus and his witnesses, the triple tellings, the 'we' passages and the kingdom inclusio are the design of the book, not ideas the author states; they are in structure.jsonl.
+- 'Rome as the end of the earth': the book does not say it (step 3), so it is not a concept.
+- 'The charge against the temple and the law' is not a concept of its own; what the book means by it is held in concept 13 (the Creator not confined to a house made with hands) and concept 17 (the innocence of the accused).
+- 'Magic overcome by the name' is held in concept 03, not as a concept of its own, because the book makes it the work of the name (19.13-17).
+- The four abstentions are held within concept 11; how 15.21 grounds them is handed on (H-04).
+- The breaking of bread on the ship (27.35) is excluded from concept 27; I do not judge it the same act (H-21).
+- The Deuteronomy 32 reading of the nations allotted to the sons of God (Heiser, tier 6) is not part of concept 13; the text of Acts does not state it (running log entry 16).
+
+## Prayer at the close
+
+I prayed, in the name of Jesus and with thanksgiving, that God forgive whatever in this work misreads His word, that nothing recorded here alter or add to what He has spoken in Acts, and that the work serve the making known of His Son, the risen Lord, whose word the book shows going on unhindered.
