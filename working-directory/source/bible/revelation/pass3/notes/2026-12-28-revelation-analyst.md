@@ -186,3 +186,7 @@ What I noticed in reading the links:
 ## Step 5. Word senses
 
 I wrote eighteen word senses (word-senses.jsonl). In each I chose the sense the text gives the word by how the book uses it elsewhere: νικάω by 3.21, 5.5-6 and 12.11; ἀριθμὸς ἀνθρώπου by μέτρον ἀνθρώπου in 21.17; πίστις Ἰησοῦ by 2.13; ἀρχή by 21.6 and 22.13. Where the text leaves the sense open, I record that and do not settle it: which day ἡ κυριακὴ ἡμέρα is, the reading of Ἁρμαγεδών as a Hebrew name, and whether the call "Come" at 22.17 is addressed to Jesus or to the hearer. Two senses agree with the Hebrew against the Greek: ἄψινθος (Jer 9.14; 23.15) and κατάθεμα (Zech 14.11).
+
+## Step 6. Synopses
+
+I wrote synopses for all 163 passages, the 23 sections and subsections of the matrix, and the book, which makes 187 records. The matrix has 23 sections, not 24 as I first counted. In each synopsis the subject comes first, the sentences are plain, and the synopsis names only what the passage says. Where the text names a figure without identifying it, the synopsis leaves it unnamed too. Examples are the rider of 6.2, the speaker of 11.3, the great city of 11.8, the seven kings of 17.9-10 and the nature of the thousand years. Where a passage repeats earlier Scripture closely, one sentence says so: Daniel at 1.12-16 and 10.5-6, Ezekiel at 10.8-11, Ps 2 at 11.15 and 12.5, and Jeremiah at 18.4. I kept to the SBLGNT text where the witnesses differ: λαοί at 21.3 and the present βασιλεύουσιν at 5.10.
