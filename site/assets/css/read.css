@@ -118,6 +118,7 @@ body.rd #rdbar #trail{flex:0 1 auto}#rdbar #next{margin-left:auto}
 .vl:has(>.vcs){display:flex;gap:4px;align-items:baseline}.vl:has(>.vcs)>.vn{flex:none;width:33px;vertical-align:baseline}
 #main:not(.tv) .vhead{padding-left:43px;padding-right:0}
 .vcs{flex:1;min-width:0;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px 22px}
+.vfn{font:.8em/1.5 'Source Sans 3',sans-serif;color:var(--mute)}
 .vc{min-width:0}.vt{display:none}
 @media (max-width:760px){.vl1{display:none}.vs1{display:inline}
 .vl>.vcs{grid-auto-flow:row}.vt{display:block;font:600 11px/1.5 'Source Sans 3',sans-serif;color:var(--mute)}

@@ -128,6 +128,34 @@ def own_verses(asv, jps, site):
     }
 
 
+def footnotes(src, build):
+    """BUILD/data/v/notes.json: {version: {book: {site verse: [[number, footnote]]}}}, the footnotes that stand for a verse
+    which the version leaves out of its text. The American Standard and World English versions print such a footnote at the
+    verse's own number, the Berean at the verse before it ("... include 21 But this kind ..."). The wording is the version's."""
+    out = {}
+    for ver in ('bsb', 'web', 'asv'):
+        folder = f'{src}/{VERSIONS[ver]}/usfm'
+        books = read_usfm(folder)
+        for f in sorted(os.listdir(folder)):
+            if not f.endswith('.usfm'): continue
+            s = open(os.path.join(folder, f), encoding='utf-8-sig').read(); code = re.match(r'\\id (\S+)', s)[1]
+            b = next((b for b, c in NT.items() if c == code), None)
+            if not b: continue
+            kjv = json.load(open(f'{build}/data/v/kjv/{b}.json', encoding='utf8'))
+            home = {n: k for k, x in kjv.items() if x for n in ([k] if isinstance(x, str) else [r[0] for r in x])}
+            text = {f'{c}.{v}' for c, v, _ in books[code]}
+            for part in re.split(r'\\c (?=\d)', s)[1:]:
+                c = int(re.match(r'\d+', part)[0])
+                for v, body in re.findall(r'\\v (\d+)\s(.*?)(?=\\v |\Z)', part, flags=re.S):
+                    for note in re.findall(r'\\f \S+ (.*?)\\f\*', body, flags=re.S):
+                        t = clean(re.sub(r'\\fr \S+\s*', '', note)); n = f'{c}.{v}'
+                        if n in text:
+                            n = f'{c}.{int(v) + 1}'
+                            if n in text or n not in home or not re.search(rf'\binclude.*?\b{int(v) + 1} ', t): continue
+                        out.setdefault(ver, {}).setdefault(b, {}).setdefault(home[n], []).append([n, t])
+    return out
+
+
 def main():
     src, site, build = sys.argv[1:4]
     vm = read_js(f'{site}/versemap_ot.js')
@@ -174,6 +202,7 @@ def main():
             json.dump(out, open(f'{build}/data/v/{ver}/{b}.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
     json.dump(own_verses(read_usfm(f'{src}/eng-asv/usfm'), read_usfm(f'{src}/engjps/usfm'), site),
               open(f'{build}/data/v/own.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
+    json.dump(footnotes(src, build), open(f'{build}/data/v/notes.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
     json.dump(report, open(f'{build}/versions-report.json', 'w', encoding='utf8'), ensure_ascii=False, indent=0)
     print(collections.Counter((r[0], r[3]) for r in report))
 

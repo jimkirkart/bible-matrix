@@ -36,7 +36,7 @@ const others=b=>beside.filter(v=>v!==shown(b)&&has(v,b));
 const label=(v,b)=>v==='orig'?(isOT(b)?'Hebrew':'Greek'):SHORT[v]||'English';
 
 async function load(b,o){
- o.V=o.V||{};if(!o.own)o.own=await J('data/v/own.json');
+ o.V=o.V||{};if(!o.own)[o.own,o.notes]=await Promise.all([J('data/v/own.json'),J('data/v/notes.json')]);
  for(;;){
   const need=[shown(b),...others(b)].filter(v=>v&&v!=='orig'&&v!==site(b)&&!o.V[v]);
   if(!need.length)break;
@@ -55,7 +55,12 @@ function words(v,b,o,k,t){
 // Verses that only some versions have. Their Greek is not in the site's text, so their words are not matched to it.
 const shares=(b,k,n)=>!isNT(b)||n===k||['2Cor.13.12','2Cor.13.13','Acts.19.40'].includes(b+'.'+k);
 // The verses of version v at the site's verse k, as [the version's own number, html]; none where the version has none.
+// Where the version leaves a verse out of its text and gives it in a footnote, the footnote stands at that number.
 function verses(v,b,o,k){
+ const out=text(v,b,o,k),f=(((o.notes||{})[v]||{})[b]||{})[k];
+ return f?[...out,...f.map(([n,t])=>[n,`<span class="vfn"><b>Footnote:</b> ${esc(t)}</span>`])].sort((x,y)=>order(x[0],y[0])):out;
+}
+function text(v,b,o,k){
  if(v==='orig')return[[k,`<span class="${isOT(b)?'he':'gr'}"${isOT(b)?' dir="rtl" style="display:block"':''}>${wordsHTML(b,o,k)}</span>`]];
  const out=[],add=(n,h)=>{const l=out[out.length-1];if(l&&(l[0]===n||/\.0$/.test(l[0]))){l[0]=n;l[1]+=' '+h}else out.push([n,h])};
  if(v===site(b)){const w=((o.own||{})[b]||{})[k];if(!w)return[[k,engHTML(b,o,k)]];
