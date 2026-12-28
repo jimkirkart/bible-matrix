@@ -165,3 +165,24 @@ I prayed at the start of the book that God's name be hallowed in this work, that
 - Later Scripture that takes up this book: 2 Thessalonians (2.1-2 περὶ τῆς παρουσίας ... καὶ ἡμῶν ἐπισυναγωγῆς ἐπ’ αὐτόν; 2.2 ὡς ὅτι ἐνέστηκεν ἡ ἡμέρα τοῦ κυρίου; 3.6-12 ἀτάκτως; 1.7 ἀπ’ οὐρανοῦ μετ’ ἀγγέλων; 1.9 ὄλεθρον αἰώνιον). 1 Cor 15.51-52 (the trumpet; the dead raised; we shall be changed) discloses more of 4.15-17. 2 Pet 3.10 (day of the Lord as a thief). Rev 3.3; 16.15 (as a thief). Eph 6.14-17 (armour). Rom 13.11-14 (night, day, armour of light, sober, not drunkenness). Rom 12.17 (evil for evil).
 
 ## Step 1 is complete. Below: step 2 onward.
+
+## Step 2. Earlier notes read
+
+Read after step 1: Pass 2 notes, entries, review, outbound notes, rejected candidates; Pass 1 speakers; authorship record (summary); compact matrix. Disagreements and distinctions are in `running-log.md` (entry of 2026-12-28, twelve points). Main ones: the five Acts links point the wrong way by the reference of facts; 4.9/Isa 54.13 judged a link (Pass 2: observation); 5.2-3/Isa 13.6-9 added; the section boundary at 5.22/5.23 corrected; 5.10 judged alive/dead.
+
+## Step 3. Records of the new layer
+
+Sources consulted for the far ends and for usage: CCAT Rahlfs (project library) through a location script in my scratch folder; the compact texts of the other books; R. H. Charles, The Greek Versions of the Testaments of the Twelve Patriarchs (1908), which the library lacked: downloaded in full from archive.org (public domain) and added to the library index on 2026-12-28. The project's apocrypha-pseudepigrapha branch holds no Testaments of the Twelve Patriarchs. No copy of the Qumran texts is in the library; "sons of light" at Qumran is marked citation needed.
+
+- structure.jsonl: 17 records. I tested every passage boundary of the matrix and found none the wording shows to be wrong; I record no confirmation record for them. The section boundary S6/S10 is corrected.
+- expressions.jsonl: 39 records.
+- titles.jsonl 18, images.jsonl 18, referents.jsonl 24.
+- readings.jsonl: 16 records.
+
+Findings made in step 3 that bear on later steps:
+- Isa 59.20 Rahlfs "ὁ ῥυόμενος" and 1.10 "τὸν ῥυόμενον": one shared participle; recorded as an observation in titles.jsonl, not a link.
+- "killing the prophets" occurs with the same wording at 3 Kgdms 19.10 and 2 Esd 19.26 (Neh 9.26) Rahlfs; so 2.15 does not take up one text, and no link is made. Recorded as a reading and, in step 8, as part of a concept.
+- 2 Macc 6.14 "πρὸς ἐκπλήρωσιν ἁμαρτιῶν" confirms the idiom of a measure of sins in Greek Jewish writing of the period.
+- ἐξηχέω: 3 Macc 3.2 of a report spreading.
+- ἄτακτος: 3 Macc 1.19 "δρόμον ἄτακτον".
+- ἀπάντησις: Judg 11.34 A; 1 Sam 13.10; 1 Macc 12.41 - going out to meet one who arrives. The "escort back" sense is not shown by these.
