@@ -124,3 +124,11 @@ No later book is shown to take up 2 John, so no link was queued for the recursiv
 ## Step 6. Synopses
 
 `synopses.jsonl`: 5 passages, 2 sections, the chapter and the book (9 records), each appended as the Pass 3 version; the Pass 2 versions stay in `pass2/work/synopses.json` and the compact matrix.
+
+Revision (appended): the synopses of 2John.1.1a and 2John.1.7a were revised once and the revisions appended to `synopses.jsonl` as "revision 2", with the reason in each; the first Pass 3 versions stay in the file. 1.1a had said "the truth that God has placed in them", which says more than τὴν μένουσαν ἐν ἡμῖν; 1.7a had spoken of "a man who follows the deceivers", where the text speaks only of the hearers' watching.
+
+## Step 7. Corrections and matters handed on
+
+`corrections.jsonl`, 6 records: the speaker type "apostle"; the chapter synopsis "until he comes"; the book synopsis "by refusing welcome"; the Pass 2 intent on the partitive ἐκ; the status of the ἐκλεκτ- frame; the missing notes of the structure records. Corrections of links are recorded once, in `links.jsonl`. Two draft records that confirmed fields without error (the variants of 1.8 and 1.12) were removed before writing, since the brief asks for no confirmations.
+
+`handed-on.jsonl`, 8 records (H-01 to H-08).
