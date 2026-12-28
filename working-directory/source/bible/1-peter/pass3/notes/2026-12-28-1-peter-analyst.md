@@ -196,3 +196,33 @@ Every link in the matrix from 1 Peter (41 links, `prep/matrix.md`) was read at b
 - **Queued on 2 Peter (1):** a proposal for the 2 Peter analyst to judge. 2 Pet 3:2 (the prophets and "your apostles") may refer back to 1 Pet 1:10-12, the prophets and those who preached to you.
 - **Not made, kept as observations:** see running log point 11.
 - **Wording check:** check.py found 341 spans and 13 inline quotations, and every one agrees with the editions.
+
+## Step 5: word senses
+
+word-senses.jsonl has 22 records. Each sense was judged from the wording in its context.
+
+**Rare words.** For these I consulted the Greek Old Testament (CCAT Rahlfs), Abbott-Smith and LSJ (Perseus):
+- ἐπερώτημα: in the Greek Old Testament only at Dan 4:17 Theodotion; Sir 33:3 has ἐρώτημα.
+- ἀλλοτριεπίσκοπος: not attested before 1 Peter.
+- λογικός
+- πύρωσις: Prov 27:21 (CCAT 34:21) and Amos 4:9.
+- ἀντίτυπος
+- ὑπογραμμός: 2 Macc 2:28. Abbott-Smith's reference "1 Pe 2:11" is a misprint for 2:21.
+- ἐγκομβόομαι: LSJ cites Apollodorus of Carystus 4.
+- ἀμάραντος: Wis 6:12.
+- ἐπισκοπή: Isa 10:3; Wis 3:7; Jer 6:15; Luke 19:44.
+- διασπορά: Deut 28:25; 30:4; Isa 49:6.
+
+**Senses left open or only favoured:**
+- ἐπερώτημα: "pledge" is slightly favoured over "appeal".
+- πνεύματα at 3:19: spirit-beings are favoured.
+- νεκροί at 4:6: believers who have since died are favoured.
+- κύριος at 2:13: most probably Christ.
+- συνεκλεκτή: most probably the church.
+- ἡμέρα ἐπισκοπῆς: most probably the final visitation.
+
+**Sources not in the library, marked citation needed:** Heiser, *The Unseen Realm*; Augustine, Letter 164; Selwyn; Dalton.
+
+**A word source excluded.** φυλακή is not the noun of 1 Enoch's Greek, which uses δεσμωτήριον at 10:13 and 21:10. Any relation of 3:19 to the Enoch tradition therefore has to rest on the matter, not on this word.
+
+**Erratum in the step 2 log.** Point 2 cites readings.jsonl 1Pet.P3.reading.9 for the Isaiah 8 finding. The record that states it is 1Pet.P3.reading.13. The log is append-only, so the correction is recorded in corrections.jsonl and appended to the log.

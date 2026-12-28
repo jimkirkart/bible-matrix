@@ -39,3 +39,9 @@ Earlier notes read after my own step 1 notes were written: `pass2/work/notes.md`
 16. **Distinction on the hearers.** The authorship record and Pass 2 infer that many hearers were former Gentiles. I agree from 1:14, 1:18, 2:10, 4:3-4. I add what the letter does with that: it gives the hearers Israel's names (chosen race, royal priesthood, holy nation, people for possession, the people of God, the dispersion) and calls the wives Sarah's children (3:6), while it sets the hearers over against "the Gentiles" (2:12; 4:3). The letter's own wording names a people of God formed from those who were not a people. I state that, and no more, in the synopses.
 
 17. **On the queue entry from the 1 Thessalonians analyst** (1Pet.3.8a>L3, far-end passage list). The correction of the far end to 1Thess.5.14b only is right as to the wording's place. The link itself is held without direction (point 12), so the corrected far end is recorded in the held link (links.jsonl).
+
+## 2026-12-28, 1-peter-analyst (Pass 3), steps 4-5: additions
+
+18. **Correction to point 2 above.** The readings record that states the Isaiah 8 finding is 1Pet.P3.reading.13, not reading.9. Reading.9 is Prov 24:21 at 2:17. Also recorded in corrections.jsonl.
+19. **Disagreement with the Isaiah analyst, kept open.** For 1 Pet 2:24 and Isa 53:5, I hold a quotation, with the rare noun and verb in the Greek order and only the person changed. The Isaiah analyst holds an allusion. Recorded in links.jsonl a1.
+20. **Agreement with the 2 Peter analyst.** 2Pet.1.1a>L0, from 2 Pet 1:2 to 1 Pet 1:2, is already completed in the right direction. My removal of 1Pet.1.1a>L0 therefore loses nothing. I queued one further proposal on 2 Peter: 2 Pet 3:2 to 1 Pet 1:10-12.
