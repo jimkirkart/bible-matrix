@@ -130,3 +130,15 @@ Who Demetrius is the text does not say beyond this: he is known to "all", and is
 Gaius and those with him know the elder, the travelling brothers, the church and Diotrephes, the earlier letter, and Demetrius. Every reference that the letter leaves to their knowledge is closed to us: who the elder is by name, where Gaius is, what the letter was, what Diotrephes's position was. The letter does not call Diotrephes a deceiver or an antichrist; it charges him with conduct, not with false teaching (contrast 2 John 7-11). I record no doctrinal error of Diotrephes, since the text states none.
 
 Later Scripture: by the reference of facts, 3 John (AD 30-117, tradition) overlaps nearly every book of the New Testament. No later book quotes or names 3 John that I know of. I find no passage of later Scripture that takes up 3 John.
+
+## Step 3. The new layer (recorded)
+
+Recorded in `structure.jsonl` (11), `expressions.jsonl` (22), `titles.jsonl` (8), `images.jsonl` (4), `referents.jsonl` (15), `readings.jsonl` (2). Checked against the Greek Old Testament (CCAT Rahlfs, in the library) and the Hebrew of the compact texts:
+
+- Correction to my step 1 note on "the Name": the absolute הַשֵּׁם is at Lev 24:11; Lev 24:16 has שֵׁם־יְהוָה and then שֵׁם without the article. The records give it so.
+- The idiom of walking in truth is confirmed in the Greek Old Testament: 4 Kgdms 20:3 περιεπάτησα ἐνώπιόν σου ἐν ἀληθείᾳ; 3 Kgdms 2:4 πορεύεσθαι ἐνώπιον ἐμοῦ ἐν ἀληθείᾳ; Ps 85:11 πορεύσομαι ἐν τῇ ἀληθείᾳ σου; Isa 38:3 μετὰ ἀληθείας. In every Old Testament place the walk is "before" God; in 2 and 3 John it is "in the truth" alone. 4 Kgdms 20:3 joins the walk in truth with doing "the good" (τὸ ἀγαθὸν ... ἐποίησα): an observation only, since 3 John does not take up Hezekiah's words.
+- "Mouth to mouth": the Greek of 3 John (στόμα πρὸς στόμα) agrees with LXX Jer 39:4, not with Num 12:8 (στόμα κατὰ στόμα).
+- ἐπιδέχομαι in 1 Maccabees is used of receiving envoys who bring letters (1 Macc 12:8 ἐπεδέξατο ὁ Ονιας τὸν ἄνδρα τὸν ἀπεσταλμένον ἐνδόξως καὶ ἔλαβεν τὰς ἐπιστολάς; 12:43; 14:23), and of accepting proposals or words (10:46): both senses fit 3 John 9-10, where the elder's letter and his brothers are refused together.
+- προπέμπω in the Greek Old Testament: 1 Esd 4:47 (letters to officials ἵνα προπέμψωσιν αὐτόν), 1 Macc 12:4 (letters to the places ὅπως προπέμπωσιν αὐτοὺς ... μετ’ εἰρήνης): sending on travellers, with letters asking it.
+- John 15:13 has the same construction as 3 John 4 (μείζονα ταύτης ἀγάπην οὐδεὶς ἔχει, ἵνα ...): recorded as an expression.
+- John 3:11 (ὃ ἑωράκαμεν μαρτυροῦμεν, καὶ τὴν μαρτυρίαν ἡμῶν οὐ λαμβάνετε) joins "our testimony" and the refusal to receive it, as 3 John 9-12 joins the refusal to receive "us" and "our testimony". Observation only; no link, since 3 John does not take up the words of Jesus to Nicodemus.
