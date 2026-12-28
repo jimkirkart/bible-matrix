@@ -232,3 +232,13 @@ Observations (not links), kept here for the link families and the concept studie
 - 2 Cor 4:10 with Gal 6:17.
 
 Every quoted span in `links.jsonl` was checked against its edition with a script in my scratch folder, which only compares wording. Eleven spans of my draft failed that check and were corrected to the text before writing.
+
+## Step 5. The sense of the words the links rest on
+
+Forty-two word senses are recorded in `word-senses.jsonl`. Five are left undecided because the text does not settle them: πίστις Χριστοῦ (2:16, 20; 3:22), ἐξ ἀκοῆς πίστεως (3:2, 5), ἐπάθετε (3:4), τὰ στοιχεῖα τοῦ κόσμου (4:3, 9) and πνεῦμα in 6:1. Two words carry two senses that the argument itself moves between: διαθήκη (a human will in 3:15; God's covenant in 3:17 and 4:24), and σάρξ, whose five senses are kept apart.
+
+For rare words and words that do not occur in the Greek Old Testament, Liddell-Scott-Jones was read. Eight letter files of the Perseus edition (alpha, delta, epsilon, iota, kappa, mu, pi, sigma; CC BY-SA 4.0) were downloaded in full to the source library and added to its index, and the index was read again after the pause. Only the beta file had been saved before. The entries read were these: ἀλληγορέω, ἀποκόπτω, βασκαίνω, διαθήκη, ἐκπτύω, ἐξαγοράζω, ἐπίτροπος, ἱστορέω, Ἰουδαῖος (for Ἰουδαϊκῶς), κανών, μεσίτης, μυκτηρίζω, παιδαγωγός, στίγμα, στοιχεῖον and συστοιχέω. LSJ has no separate entry for Ἰουδαΐζω or οἰκονόμος in these files, and for those words the Greek Old Testament was used.
+
+The following are marked "citation needed", because no source for them is in the library: Heiser and other critical scholars on the στοιχεῖα as spiritual powers; Philo on Hagar and Sarah; the Greek and Roman law of guardianship and of adoption; extra-biblical uses of προσανατίθημι, ὀρθοποδέω and στοιχέω. No web fetch other than the LSJ files was made, and no 403 or security check was met.
+
+A span in the expressions file, written at step 3 with a note inside it ("three times"), was replaced by the three exact spans of Gal 2:16.
