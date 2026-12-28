@@ -206,3 +206,22 @@ synopses.jsonl: 32 records (21 passages, 10 sections with the two corrected rang
 ## Step 7. Corrections and matters handed on
 
 corrections.jsonl: 11 records (speaker of 3.6a; the Pass 2 book synopsis, which gave the raising of the dead to Jesus; three Pass 2 structure records; the ranges of S6 and S10; the misplaced incoming links on 5.16b; the self-contradictory 4.3b>L0; two claims). handed-on.jsonl: 13 matters. The fact of the date of 1 Thessalonians was verified from the text; I did not write a signature into the facts file, because my assignment limits my writing to this folder and the queues and logs of other books; the matter is handed on.
+
+## Step 8. Concepts compiled for the council
+
+I reread all my notes and records before compiling. concepts.jsonl: 39 concepts, each with its terms, what it includes and excludes, every passage of the book with its wording, its connections, the other Scripture that takes it up, and where it contains or belongs to another concept. Six concepts are stated once in this book and recorded because other Scripture states the same idea: the measure of sins, the killing of the prophets, taught by God, the kingdom and glory of God, the faithfulness of God, not repaying evil for evil.
+
+Ideas from my step 1 list that I no longer judge to be concepts, and why:
+- "God as witness" (2.5, 10): an oath formula, recorded as an expression; the text does not develop an idea of God's witness beyond the formula. It is folded into "God tests the heart" only as wording.
+- "The apostles' defence of their integrity" (2.1-12): a summary of what one passage is about, a theme, not an idea the authors return to as such. Its parts are recorded under pleasing God, God tests the heart, labour not in vain and the family of God.
+- "Timothy's mission" (3.1-10): narrative, not a concept.
+- "Outsiders" (οἱ ἔξω, οἱ λοιποί): a referent and an expression, not an idea the text develops.
+- "The trumpet, clouds and archangel" (4.16-17): images of the parousia, recorded as images; they belong to the concept of the parousia and are not concepts of their own in this book.
+- "Prophecy in the church" (5.20): one mention; recorded within the concept of the Spirit given.
+- "The Lord as avenger" (4.6): recorded within the concept of wrath, not apart.
+- "The will of God" is kept as a concept because the text names it twice with the same formula (4.3; 5.18) and other Scripture returns to it.
+No idea from an earlier analyst's notes is included that my own reading did not confirm. Pass 2 recorded no concept list.
+
+## Prayer at the close
+
+I prayed at the close of the book, giving thanks to God for his word in this letter and for help in the work, asking forgiveness for any error I have made and that auditors find and correct it, and asking, in the name of Jesus, that the records serve the understanding of his word and add nothing to it.
