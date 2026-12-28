@@ -300,3 +300,14 @@ Left open in this step (also in readings.jsonl): whether 13.33 ἀναστήσα
 ## Step 5: word senses
 
 22 records in word-senses.jsonl. The senses that matter most for the reading of the book: ἐκκλησία in three uses (church; the civic assembly of Ephesus 19.32, 39, 40; Israel at Sinai 7.38); σῴζω in three (rescue at sea in 27-28, healing at 4.9 and 14.9, salvation); παῖς 'servant' of Jesus and David; ἀνίστημι of Jesus, with 3.26 and 13.33 left open; μάρτυς is still 'witness' at 22.20; ἐπίσκοπος names the task of the elders (20.17, 28); Ἑλληνιστής means Greek-speaking Jews at 6.1 and 9.29 but Gentiles at 11.20 by the contrast with 11.19. Left open: ἴδιος at 20.28; ἐν ὀλίγῳ at 26.28 (I judge 'with little' more probable). The Greek of the Septuagint and Maccabees cited for νοσφίζομαι, ἀρχηγός and ἐκκλησία was checked in the Rahlfs files of the library.
+
+## Step 6: synopses
+
+385 records in synopses.jsonl: 322 passages, 28 chapters, 34 sections (the seven panels and their subsections, as Pass 2 divided them; the division holds, see structure.jsonl) and the book. Each is a new version appended; the Pass 2 versions stay in pass2/work/synopses.json and prep/matrix.md. Each record names the concepts its synopsis shows, in the terms used later in concepts.jsonl.
+
+Choices made in writing them:
+- The passage synopses keep the narrative where the events carry the meaning, and state the meaning where the passage states it. Many short travel and transition passages (for example 20.13, 21.1, 27.4, 27.7, 28.11) name only the journey; I did not lay on them a meaning the passage does not give.
+- Where earlier Scripture is taken up by the wording (Josh 7.1 at 5.1-2; Jonah 1.5 at 27.18-19; Exod 18.4 and Dan 3 at 12.11), the synopsis names the allusion only where the link holds in links.jsonl.
+- Where Acts and another account differ (1.18 and Matthew 27; 9.7 and 22.9), the synopsis says the difference stands and does not harmonize it.
+- 20.28 is written 'the blood of his own', with the wording and the text recorded as unsettled (see word-senses.jsonl and readings.jsonl). 26.28 gives both renderings of ἐν ὀλίγῳ.
+- The section and book synopses state the nature of God (keeper of the promise, Creator, no respecter of persons, the one whose plan governs) and of man (resisting the Spirit as the fathers did; God's offspring, called to repent) only as far as the passages beneath them show it.
