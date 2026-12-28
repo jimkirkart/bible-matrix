@@ -28,3 +28,7 @@ Entry 4 above says that the reference of facts places Philippians later than Rom
 ## 2026-12-28, Acts analyst (Pass 3 book analyst): entries queued on this book
 
 2 entries queued in `queue.jsonl`. Each concerns a matrix link from this book to Acts. Acts is the later book (for Luke, by the testimony of Acts 1.1), so these links point from the earlier book to the later one. Each entry asks for the link to be removed here, and says where the relation is now held from Acts: as a link already in Acts, as a link added there in Pass 3, or not at all where no shared wording was found.
+
+## 2026-12-28, Galatians analyst (Pass 3 book analyst): entries queued on this book
+
+Five entries queued in `queue.jsonl`. Four ask the Romans analyst to consider a link at the Romans end where the Pass 2 matrix held it at the Galatians end: Rom 1:17 with Gal 3:11; Rom 4:14 with Gal 3:18; Rom 8:15 with Gal 4:5-6; Rom 13:8-9 with Gal 5:14. The fifth corrects the reason given in the first four. The reference of facts does not give the order of the two letters, which overlap. The Galatians analyst records the shared wording of the one author as expressions and does not record it as links (Galatians handed-on.jsonl). That position differs from the Romans practice of keeping such restatements as links, and both positions are kept for the link families.
