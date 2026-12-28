@@ -19,7 +19,9 @@ STEPBible's table of versification traditions (TVTMS, CC BY 4.0, https://github.
 with the wording of the King James, American Standard and World English versions and corrected where the wording differs.
 
 The JPS Tanakh 1917 and the American Standard New Testament are not built here: they are the English column of the
-site's own data (site/data/text), and the reading view shows them from there.
+site's own data (site/data/text), and the reading view shows them from there. That column holds the words of the same
+downloads (engjps and eng-asv) exactly as published, with no word changed or added; only the numbers of the verses are
+left out of it.
 """
 import collections, json, os, re, sys
 
@@ -31,8 +33,8 @@ NT = dict(zip('Matt Mark Luke John Acts Rom 1Cor 2Cor Gal Eph Phil Col 1Thess 2T
 ONLY = {'brenton': OT, 'asv': OT}
 # Verses that the site's Greek text divides otherwise than English Bibles do.
 SPLIT = {'2Cor.13.12': ['13.12', '13.13'], '2Cor.13.13': ['13.14'], 'Acts.19.40': ['19.40', '19.41'], 'Rom.16.24': ['16.24', '16.25', '16.26', '16.27']}
-# Lines that are not Scripture text: file headers, headings, introductions, parallel references, acrostic letters.
-SKIP = re.compile(r'\\(id|ide|h|toc\d|toca\d|mt\d?|mte\d?|ms\d?|mr|s\d?|sr|r|sp|qa|rem|ip|is\d?|im|ib|ili\d?|iot|io\d?|ie|imt\d?|cl|cp|cd|sts|usfm)\b')
+# Lines that are not Scripture text: file headers, headings, introductions, parallel references.
+SKIP = re.compile(r'\\(id|ide|h|toc\d|toca\d|mt\d?|mte\d?|ms\d?|mr|s\d?|sr|r|sp|rem|ip|is\d?|im|ib|ili\d?|iot|io\d?|ie|imt\d?|cl|cp|cd|sts|usfm)\b')
 
 
 def read_js(path):
@@ -44,7 +46,7 @@ def clean(t):
     t = re.sub(r'\\(f|x|fe|fig|ef)\b.*?\\\1\*', '', t, flags=re.S)
     t = re.sub(r'\\(vp|va|ca|rq)\b.*?\\\1\*', '', t, flags=re.S)
     t = re.sub(r'\\\+?w\s+([^|\\]*)(\|[^\\]*)?\\\+?w\*', r'\1', t)
-    t = re.sub(r'\\\+?(nd|sc)\s+(.*?)\\\+?\1\*', lambda m: m[2].upper() if m[1] == 'nd' else m[2], t, flags=re.S)
+    t = re.sub(r'\\\+?(nd|sc)\s+(.*?)\\\+?\1\*', lambda m: m[2], t, flags=re.S)
     t = re.sub(r'\\\+?[a-z]+\d?\*', '', t)
     t = re.sub(r'\\\+?[a-z]+\d?\s?', '', t)
     t = t.replace('¶', '').replace('~', ' ')
@@ -52,17 +54,19 @@ def clean(t):
 
 
 def read_usfm(folder):
-    """{book code: [[chapter, verse, text]]}; the title of a psalm is the verse 'title'."""
+    """{book code: [[chapter, verse, text]]}; the title of a psalm is the verse 'title'. The letters that head the parts of
+    Psalm 119, and words that stand before the first verse of a chapter, are joined to the verse that follows them."""
     out = {}
     for f in sorted(os.listdir(folder)):
         if not f.endswith('.usfm'): continue
-        code = None; ch = 0; rows = []; cur = None
+        code = None; ch = 0; rows = []; cur = None; before = ''
         for line in open(os.path.join(folder, f), encoding='utf-8-sig'):
             line = line.rstrip('\n')
             m = re.match(r'\\id (\S+)', line)
             if m: code = m[1]; continue
             m = re.match(r'\\c (\d+)', line)
             if m: ch = int(m[1]); cur = None; continue
+            if re.match(r'\\(qa|qc)\b|\\s\d? *\\tl\b', line) or ch == 119 and line.startswith('\\d '): before += ' ' + clean(line); cur = None; continue
             if SKIP.match(line): continue
             if re.match(r'\\d\b', line):
                 cur = [ch, 'title', line]; rows.append(cur)
@@ -70,9 +74,11 @@ def read_usfm(folder):
                 if '\\v ' not in line: continue
                 cur[2] = line.split('\\v ')[0]; line = '\\v ' + line.split('\\v ', 1)[1]
             parts = re.split(r'\\v (\S+)\s?', line)
-            if parts[0].strip() and cur is not None: cur[2] += ' ' + parts[0]
+            if parts[0].strip():
+                if cur is not None: cur[2] += ' ' + parts[0]
+                elif ch: before += ' ' + parts[0]
             for i in range(1, len(parts), 2):
-                cur = [ch, parts[i], parts[i + 1]]; rows.append(cur)
+                cur = [ch, parts[i], f'{before} {parts[i + 1]}']; rows.append(cur); before = ''
         if code: out.setdefault(code, []).extend([c, v, clean(t)] for c, v, t in rows if clean(t))
     return out
 
@@ -81,9 +87,7 @@ def titles(rows, ver, vm):
     """Where the Hebrew counts a psalm's title as part of verse 1, or the version prints the title in verse 1, so does the output."""
     out = []; hold = None
     for c, v, t in rows:
-        if c == 151: continue
         if v == 'title':
-            if c == 119: continue
             if f'Ps.{c}.1' in vm and vm[f'Ps.{c}.1'] == [f'{c}.title']: out.append([c, v, t])
             else: hold = t
             continue
@@ -107,24 +111,20 @@ def own_verses(asv, jps, site):
         s = t.index(words) if words else 0
         return [k, s, t.index(end) if end else len(t)]
     A = lambda code, c, vs: [[f'{c}.{v}', t] for x, v, t in asv[code] if x == c and v.isdigit() and int(v) in vs]
-    neh = lambda k, n, end=None: [[n, *at('Neh', k, None if n == '7.67' else T_after('Neh', k), end)]]
-    def T_after(b, k):
-        t = T.setdefault(b, read_js(f'{site}/text/{b}.js'))[k][1]; return t[t.index('] ') + 2:]
     whole = lambda b, n, k: [n, *at(b, k, None)]
-    john = '[The ASV verse'
     return {
         'John': {'7.52': [whole('John', '7.52', '7.52')] + A('JHN', 7, [53]), '8.12': A('JHN', 8, range(1, 12)) + [whole('John', '8.12', '8.12')]},
         'Acts': {'19.40': [['19.40', *at('Acts', '19.40', None, 'And when he had')], ['19.41', *at('Acts', '19.40', 'And when he had')]]},
         'Rom': {'16.24': A('ROM', 16, [25, 26, 27])},
         '2Cor': {'13.12': [['13.12', *at('2Cor', '13.12', None, 'All the saints')], ['13.13', *at('2Cor', '13.12', 'All the saints')]], '13.13': [whole('2Cor', '13.14', '13.13')]},
-        '1John': {'2.13': [['2.13', *at('1John', '2.13', None, john)], ['2.13', *at('1John', '2.14', 'I have written unto you, little', '[ASV 2:14]')]],
+        '1John': {'2.13': [['2.13', *at('1John', '2.13', None)], ['2.13', *at('1John', '2.14', 'I have written unto you, little', 'I have written unto you, fathers')]],
                   '2.14': [['2.14', *at('1John', '2.14', 'I have written unto you, fathers')]],
                   '5.6': [['5.6', *at('1John', '5.6', None, 'And it is the Spirit')]], '5.7': [['5.7', *at('1John', '5.6', 'And it is the Spirit')]],
                   '5.8': [whole('1John', '5.8', '5.7'), whole('1John', '5.8', '5.8')]},
         '3John': {'1.14': [whole('3John', '1.14', '1.14'), whole('3John', '1.14', '1.15')], '1.15': []},
         'Rev': {'12.18': [], '13.1': [whole('Rev', '13.1', '12.18'), whole('Rev', '13.1', '13.1')]},
-        'Neh': {'7.67': neh('7.67', '7.67', '[JPS 7:68') + [[f'{c}.{v}', t] for c, v, t in jps['NEH'] if (c, v) == (7, '68')],
-                **{f'7.{n}': neh(f'7.{n}', f'7.{n + 1}') for n in range(68, 73)}},
+        'Neh': {'7.67': [whole('Neh', '7.67', '7.67')] + [[f'{c}.{v}', t] for c, v, t in jps['NEH'] if (c, v) == (7, '68')],
+                **{f'7.{n}': [whole('Neh', f'7.{n + 1}', f'7.{n}')] for n in range(68, 73)}},
     }
 
 

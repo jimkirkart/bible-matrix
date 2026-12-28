@@ -58,9 +58,7 @@ function GHREF(u){if(u.t==='pas')return 'graph.html#e-'+u.id.replace(/\./g,'-');
 function go(u){location.hash=u.h}
 // rendering
 function wordsHTML(b,o,k){const ws=o.W[k];const cls=lang(b)==='he'?'he':'gr';if(!ws)return `<span class="${ENGONLY[b]?'':cls}">${esc((o.T[k]||[])[0]||'')}</span>`;return ws.map((w,i)=>`<button class="w" data-b="${b}" data-v="${k}" data-i="${i}">${esc(w[0])}</button>`).join(' ')}
-// The project's own notes on the digital text stand in brackets in the data; they are not part of the version and are not shown.
-const NOTE=/\s*\[(?:wording corrected;|The ASV |ASV \d|JPS \d)[^\]]*\]\s*/g;
-function engHTML(b,o,k,from=0,to){const t=(((o.T[k]||[])[1])||'').replace(NOTE,m=>' '.repeat(m.length)).slice(0,to);const sp=o.S[k]||[];const col=new Array(t.length).fill(null);for(const[s,e,ty]of sp)for(let i=s;i<e&&i<t.length;i++)col[i]=ty;
+function engHTML(b,o,k,from=0,to){const t=(((o.T[k]||[])[1])||'').slice(0,to);const sp=o.S[k]||[];const col=new Array(t.length).fill(null);for(const[s,e,ty]of sp)for(let i=s;i<e&&i<t.length;i++)col[i]=ty;
  let out='',i=0;const re=/([A-Za-zÀ-ɏ'’]+)([^\sA-Za-zÀ-ɏ'’]*)|[^A-Za-zÀ-ɏ'’]+/g;let m;re.lastIndex=from;while(m=re.exec(t)){const at=i=>{const c=col[i];return c&&SPC[c]?` style="color:var(${SPC[c]})"`:''};const st=at(m.index+(m[1]?Math.max(0,m[1].search(/[^'’]/)):0));
  if(m[1]&&o.W[k]){const pc=m[2]?`<span${st}>${esc(m[2])}</span>`:'';const bt=`<button class="w" data-eng="${b}|${k}"${st}>${esc(m[1])}</button>`;out+=pc?`<span style="white-space:nowrap">${bt}${pc}</span>`:bt}else out+=`<span${st}>${esc(m[0])}</span>`}return out}
 async function render(){const u=cur;if(u.t==='cmp')return renderCmp(u);$('zoomrows').hidden=false;let o=null;if(u.b){o=await loadBook(u.b);await VERS.load(u.b,o);if(u.t==='pas'&&!o.es.find(x=>x.id===u.id)){$('main').innerHTML='<p class="note">This passage is not in the current edition.</p>';return}}
