@@ -81,9 +81,8 @@ function init(){
  // collection, a book, a chapter, a section or a passage. A place is written as the reading page's #hash (all, T:, C:,
  // B:, H:, S:, P:, X:). placeOf() reads it from the address of any view and hrefOf() writes the address of a view for it.
  const CORPS={torah:['Torah','Gen Exod Lev Num Deut'],fp:['Former Prophets','Josh Judg 1Sam 2Sam 1Kgs 2Kgs'],lp:['Latter Prophets','Isa Jer Ezek Hos Joel Amos Obad Jonah Mic Nah Hab Zeph Hag Zech Mal'],wr:['Writings','Ps Job Prov Ruth Song Eccl Lam Esth Dan Ezra Neh 1Chr 2Chr'],
-  gos:['Gospels and Acts','Matt Mark Luke John Acts'],paul:['Letters of Paul','Rom 1Cor 2Cor Gal Eph Phil Col 1Thess 2Thess 1Tim 2Tim Titus Phlm'],oth:['Hebrews and the general letters','Heb Jas 1Pet 2Pet 1John 2John 3John Jude'],rev:['Revelation','Rev'],
-  apoc:['Apocrypha','Tob Jdt EsthGk Wis Sir Bar EpJer PrAzar Sus Bel 1Macc 2Macc 1Esd PrMan Ps151 3Macc 4Macc 2Esd'],pseud:['Pseudepigrapha','1En Jub']};
- const TESTS={ot:['Hebrew Scriptures (Old Testament)','torah fp lp wr'],nt:['New Testament','gos paul oth rev'],ap:['Apocrypha and Pseudepigrapha','apoc pseud']};
+  gos:['Gospels and Acts','Matt Mark Luke John Acts'],paul:['Letters of Paul','Rom 1Cor 2Cor Gal Eph Phil Col 1Thess 2Thess 1Tim 2Tim Titus Phlm'],oth:['Hebrews and the general letters','Heb Jas 1Pet 2Pet 1John 2John 3John Jude'],rev:['Revelation','Rev']};
+ const TESTS={ot:['Hebrew Scriptures (Old Testament)','torah fp lp wr'],nt:['New Testament','gos paul oth rev']};
  const booksOf=place=>{const k=place.slice(2),c=place[0]==='C'?[k]:TESTS[k]?TESTS[k][1].split(' '):[];return c.flatMap(x=>CORPS[x]?CORPS[x][1].split(' '):[])};
  const GROUPS=[...Object.keys(TESTS).map(k=>'T:'+k),...Object.keys(CORPS).map(k=>'C:'+k)];
  const groupOf=list=>{const key=[...list].sort().join();if(list.length===1)return 'B:'+list[0];return GROUPS.find(g=>booksOf(g).sort().join()===key)};
