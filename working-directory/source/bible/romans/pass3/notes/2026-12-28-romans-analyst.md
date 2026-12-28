@@ -124,3 +124,9 @@ Further checks of the Greek Old Testament made for the links (Rahlfs): Qoh 7:20 
 Recorded: 12 structure findings, 18 expressions, 12 titles, 12 images, 19 referents (some grouped, as noted in each record), 13 readings. Each quoted span was checked by script against the SBLGNT (and the SBLGNT apparatus for 16:25-27), Rahlfs (CCAT) or the WLC text in the prep files; the script judges nothing. CCAT writes Hos 2:25 Οὐλαῷμου as one word; I quote it as it stands there.
 
 I left out as structure findings: a chiastic scheme of the whole letter (no wording shows it), and a division of 5-8 by the "we" and "you" forms (the shifts do not coincide with the units). The ἐγώ of 7:7-25, the referent of 9:5 and the extent of πᾶς Ἰσραήλ are left undecided in the records and handed on.
+
+## Step 4. Links
+
+Of the 134 links in which Romans is the later text: 66 hold (one list record); 23 completed (mostly with the Rahlfs wording verified, and spans added); 26 corrected (3 in far end or kind, 16 retyped as restatements by the same author, 4 with direction undecided, 3 retyped as the same event or the same persons); 19 removed (7 kept as observations, 5 on direction or kind toward Acts, 2 Timothy and Philippians, 7 as shared formula, shared quotation or self-description). 25 links added, 22 of them to the Old Testament, most of them explicit citations the matrix lacked. 5 further relations are recorded as observations only. I queued 10 records on 2 Corinthians (direction), 2 on Ephesians and 1 on Colossians.
+
+The Philippians removals: I first wrote that the reference of facts places Philippians later; it does not (AD 57-62 against 55-58). The running log carries my correction; the removals rest on the kind of relation.
