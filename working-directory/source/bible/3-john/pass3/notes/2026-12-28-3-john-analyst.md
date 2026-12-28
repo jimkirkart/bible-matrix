@@ -156,3 +156,31 @@ Deut 19:15 (two or three witnesses) and 3 John 12 (three witnesses to Demetrius)
 ## Step 5. Word senses
 
 Sixteen judgements in `word-senses.jsonl`; two left undecided (ἐν ἀληθείᾳ in 1.1; the dative with συνεργοί in 1.8). For the rare words I read the usage of the period where the library holds it: φιλοπρωτεύω and φλυαρέω in LSJ (letter phi, which I downloaded in full to the library and entered in its index, `grc.lsj.perseus-eng24.xml`, CC BY-SA 4.0); ἐπιδέχομαι, προπέμπω, εὐοδόομαι and φλύαρος in the Greek Old Testament and the Apocrypha (CCAT Rahlfs); ἀξίως τοῦ θεοῦ in Abbott-Smith's note on inscriptions. Plutarch's own Greek and the inscriptions were not read; the records say so and mark the citation needed.
+
+## Step 6. Synopses
+
+Thirteen synopses written (seven passages, three sections, the chapter, the book, the book in the whole), and a second version of the synopsis of 3John.1.9a appended to correct two faults of the first (an ungrammatical clause, and an ambiguous "casts them out", which the text says of those who would receive the brothers, not of the brothers). The first version is kept in the log.
+
+## Step 7. Corrections and matters handed on
+
+Eight corrections (`corrections.jsonl`) and eleven matters handed on (`handed-on.jsonl`). Added in this step, after a further reading of 1 John 5:6 and John 15:26 for the witness of "the truth itself": reading 3John.P3.reading.03, which records what those passages disclose (the Spirit, who is the truth, testifies) apart from what Gaius could understand.
+
+## Step 8. Concepts compiled for the council
+
+I reread all my notes and records. Fourteen concepts are compiled in `concepts.jsonl`: the truth; witness and the true testimony; receiving and sending on those who go out for the Name; the Name; the deed shows whether one is of God and has known God; imitation of the good; love of the first place; walking in the truth; love among believers in truth, shown in deeds; fellow workers with the truth; joy over children walking in the truth; presence in person preferred to writing; the believers as one family; expulsion from the assembly. Their relations are recorded (walking in the truth, love in truth and fellow workers with the truth belong to the truth; fellow workers belongs also to receiving those sent; joy over children belongs to walking in the truth; imitation belongs to the concept of the deed; expulsion belongs to the love of the first place as its last work in this book).
+
+Ideas I noted in step 1 and no longer judge to be concepts of this book:
+- The prospering of the soul (1.2): stated once, and I find no other Scripture that takes up the idea in this form; it is recorded in the synopsis and the word sense of εὐοδόομαι, not as a concept.
+- Peace as greeting (1.15): the book uses only the greeting; it is recorded as an expression (3John.P3.expr.19). The concept of peace in Scripture is wider than anything this book develops.
+- Going out for the Name (1.7) as a concept apart: it is contained in "receiving and sending on those who go out for the Name" and in "the Name"; a separate record would divide one idea.
+- Good and evil as two ways: contained in the concept of the deed and in imitation; not developed apart.
+- Faithful work (πιστὸν ποιεῖς, 1.5): stated once; contained in receiving those sent and in love shown in deeds.
+- The church as the assembly before which witness is borne: the word ἐκκλησία occurs three times, but the book develops no idea of the church beyond the witness before it (concept of witness) and the expulsion from it (concept of expulsion). Left out as a concept of its own.
+
+From the earlier notes I took up no idea that my reading did not confirm.
+
+The direction of the relations to 1 John, 2 John and John remains open and is handed on (H-02). The principle that one writer's formulas are not textual links is handed on (H-01). The other questions are in `handed-on.jsonl`.
+
+## Prayer at the close
+
+At the close of 3 John I prayed to the Father, in the name of Jesus, giving thanks for His word and for the work completed, asking forgiveness for any error made in it, and asking that what is recorded here be kept true to His word, and that anything wrongly recorded be found and corrected.
