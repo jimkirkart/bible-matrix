@@ -168,3 +168,33 @@ Written: `synopses.jsonl` (37 new versions: 28 passages, 8 sections and the book
 Written: `corrections.jsonl` (10 records) and `handed-on.jsonl` (15 records). Reading the remaining fields of the 28 entries against the text, I found these errors besides those already in the running log. The gloss of 2Tim.2.23a repeats the gloss of 2Tim.2.22b. The claim of 2Tim.2.11a adds a "for" that the edition lacks at 2:13. The claim of 2Tim.3.16a says "all scripture", though its own gloss and ambiguity field leave "every" or "all" open. The Pass 2 synopsis of 1.15a has "chains" for the singular ἅλυσιν. The ambiguity fields of 1.8b and 2.23a are empty, although the Pass 2 notes left 1:12 and 2:26 open. The divergence field of 4.9b cites unnamed literature for Γαλλίαν. I wrote no confirmations of fields without error.
 
 The handed-on matters are the open senses (H01, H02, H04, H05, H06, H12, H13, H14), the order of writing with Acts, Matthew and Luke (H03, H09), the missing Rom 16:25-27 (H07), the inbound links that point from earlier books to this later one (H08), the identity of Alexander (H10), Isa 52:11 at 2:19 (H11), and the setting after Acts (H15).
+
+## Step 8. Concepts compiled for the council
+
+I reread these notes from step 1 onward, together with the records of steps 3 to 7, and compiled `concepts.jsonl` (34 concepts) from my understanding of the whole letter. Every passage span in it was checked against the edition, and every cross-reference between concepts was checked for completeness. From the Pass 2 notes I took only ideas that my own reading confirmed.
+
+Ideas I considered and left out as concepts, with the reason:
+
+- The soldier and the farmer (2:3-6). Each is a single image in one passage, recorded in `images.jsonl`. The athlete's crown is not dropped: the book takes it up again in 4:7-8 (CN20).
+- The gangrene (2:17) and the great house (2:20). These are images only. The vessels are carried in CN18 and CN32.
+- The frame of longing and coming (1:4; 4:9, 21). This is a design of the letter, recorded in `structure.jsonl`. The author does not take it up as an idea.
+- The chain of tradition (2:2) as a separate concept. It is contained in CN01 (the deposit guarded and handed on).
+- Godliness (εὐσέβεια, 3:5, 3:12; ἀσέβεια 2:16) as a separate concept. In this book the word serves the power of godliness that is denied (CN24), the persecution of those who live godly (CN04), and the progress of error into ungodliness (CN23). I found no use of it that stands apart from those.
+- The prayer "μὴ αὐτοῖς λογισθείη" (4:16). It is stated once. Its wording is that of God's reckoning of sin (Ps 31:2 LXX), and Acts 7:60 is only an observation. I record it as expression E33 and word sense WS34. I judged the tie to other Scripture too slight to make it a concept that the council needs from this book.
+- Youthful desires (2:22). This is said once and not taken up.
+- Grace as a separate concept. In this book grace is the ground of salvation and the strength of the servant, so it is recorded within CN05 and CN06.
+- Jannes and Jambres as a concept. They are the example of the opposition to the truth (CN16), and their names are recorded as referent R14.
+- The kind of letter (a last testament). This is an observation on genre, not an idea that the author takes up.
+
+## Close
+
+At the close of the book I prayed that what I have recorded say only what God has said in this letter, that every error in it be found and corrected, and that the council and those who follow receive the open questions honestly.
+
+Summary of the hand-in: structure 22, expressions 40, titles 22, images 18, referents 38, readings 13, links 90 (5 holding, the rest completed, corrected, removed, added or recorded as observations), word senses 37 (9 open), synopses 37 (28 passages, 8 sections, the book), corrections 10, handed on 15, concepts 34; the running log has 19 entries of mine. Main findings:
+
+- 2 Timothy is later than 1 Timothy, Titus, Philippians, Colossians, Philemon and Ephesians, so the links run from it.
+- The second inscription of 2:19 takes up Num 16:26-27 with the verb of 16:27.
+- Ps 34 (33 LXX) at 3:11 and Ps 62:13 at 4:14 are links.
+- The movement of Ps 22 (21 LXX) runs through 4:16-17, to the turning of the nations.
+- Rom 1:16, Rom 3:3, Rom 9:11-12 and Luke 12:9 are new links.
+- Relations that rest only on a shared expression or on a person's identity are recorded as expressions and referents, not as links.
