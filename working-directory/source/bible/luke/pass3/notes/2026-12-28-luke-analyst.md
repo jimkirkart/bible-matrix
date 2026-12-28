@@ -218,3 +218,23 @@ synopses.jsonl has 310 records: 262 passages, 46 sections, the book, and the one
 ## Step 7: corrections and matters handed on
 
 corrections.jsonl has 14 records: the boundary of 1:56 (two passages, two sections, and the claim of Luke.1.56a); the addressee and the Pass 2 synopsis of Luke.1.26a (the synopsis made God the subject of the angel's greeting); "persistence" for ἀναίδεια in Luke.11.5a; "his Father's things" for 2:49 in the passage, chapter and section synopses; the spelling of the kind back-reference; the speaker of 7:29-30 confirmed as a judgement; and the Pass 2 entry linking 1:52 to Sirach. I found two Pass 2 links to Sirach in the Pass 2 entries file that the compact matrix does not carry (1:52 → Sir 10:14; 1:17 → Sir 48:10); links.jsonl now has a "removed" record for each, so links.jsonl has 541 records (82 removed). handed-on.jsonl has 20 matters. I note that the Acts analyst's log entry here speaks of 11 entries queued in Luke's queue.jsonl; no such file was in the branch when I pulled, and all eleven links are removed in links.jsonl in any case.
+
+## Step 8: concepts
+
+I reread the whole of these notes (the reading of Luke 1-24, the design, and steps 3-7) and compiled concepts.jsonl: 52 records, Luke.P3.concept.01-52. Each record gives the name in the text's own terms, the words that express it with a provisional sense, what it includes and excludes, every passage of the book where I find it, each with the basis of the link (the passage names it, describes it in other words, or shows it in the account), how the author takes it up, the places elsewhere in Scripture with their wording, and the concepts it contains, belongs to and is related to. Every quoted span was checked by script against the edition for wording only (SBLGNT; Rahlfs CCAT for the Greek Old Testament); the check found my own slips, which I corrected from the edition, among them 23:42 ἐν τῇ βασιλείᾳ σου (not εἰς τὴν βασιλείαν), 19:38 without ὁ before βασιλεύς, and 24:36, where SBLGNT has no "Peace to you", so I took 24:36 out of the concept of peace. Where a concept's other end is in a book whose dates on the reference of facts overlap Luke's (AD 30-64), as with 1 Corinthians, Galatians, Romans, Colossians, 1 Thessalonians, 1 Timothy and James, no direction is fixed and the item is an observation, not a link.
+
+Ideas I considered and left out, and why:
+- Remembering (μνησθῆναι: God remembers his covenant, 1:54, 72; the disciples remember his words, 22:61; 24:6, 8; "remember me", 23:42; the remembrance of 22:19): a word shared by different ideas; the text does not join God's remembering to the disciples' remembering. The covenant part is in concept.11.
+- The Son of Man, Lord, Master (ἐπιστάτης) and King as such: titles, which the specification keeps apart from concepts (titles.jsonl). The ideas the text joins to them are in concepts 17, 19, 20, 21 and 36.
+- The journey to Jerusalem as a section of the book: structure (structure.jsonl). The idea the text names on it, his exodus and taking up, is concept.18.
+- The temple frame of the book (1:8-22 and 24:50-53): an observation of design. The idea the text names, God's house of prayer, is concept.31.
+- Women, Samaritans and outsiders as a group: my own grouping of passages; the text does not name it as one idea. The places where the text does join outsiders to God's salvation are under concept.42 (nations) and concept.05 (faith).
+- Light and darkness: the uses serve different ideas (the dawn of 1:78-79, the eye of 11:34-36, the hour of darkness of 22:53); kept within concepts 42 and 37.
+- The certainty (ἀσφάλεια) of the prologue: a single statement that the book does not take up again.
+- Obedience to the law in the birth narrative (2:22-24, 39) and at the burial (23:56): an observation of the frame; noted under the excludes of concept.16 and in the sabbath concept.
+
+## Prayer at the close
+
+I prayed giving thanks to the Lord for the reading of Luke, asking that He forgive whatever I have done amiss in it, correct by the council and the later passes any error I have brought in, keep His word from being altered by this work, and use it for the hallowing of His name, in the name of Jesus Christ.
+
+Step 8 completed: 2026-12-28.
