@@ -170,3 +170,15 @@ Written to `structure.jsonl` (19), `expressions.jsonl` (31), `titles.jsonl` (23)
 What the checking changed. (1) SBLGNT reads ὁ βασιλεὺς τῶν αἰώνων at 15.3, not τῶν ἐθνῶν as I had written in the first notes from memory of the other reading; the title record gives both and hands the reading on. (2) 10.6 has ὤμοσεν τῷ ζῶντι without ἐν, where Dan 12.7 Theod. has ἐν. (3) Rahlfs Jer 10.6-10 and Jer 51.45-48 (28.45-48) are absent; where Revelation agrees with those verses it agrees with the Hebrew. (4) Rahlfs Isa 22.22 has τὴν δόξαν Δαυιδ, not the key, so 3.7 follows the Hebrew. (5) Rahlfs Exod 19.6 has βασίλειον ἱεράτευμα; Revelation's βασιλείαν, ἱερεῖς is nearer the Hebrew.
 
 Early writers. To record what the referents need from tier 4, I saved to the library and read Irenaeus, Haer. 1.26 and 5.30, Eusebius, Hist. eccl. 3, and Justin, Dial. (New Advent, ANF/NPNF translations; index rows added and read again after ten seconds). They are recorded beside the referents and are not used to fix any sense. 2 Esdras was read on the branch apocrypha-pseudepigrapha. Other Jewish writings that use the name Babylon of Rome are not on the branch and were not read; I removed them from the record rather than cite them unread.
+
+## Step 4. The links
+
+I read every one of the 483 links in the matrix where Revelation is the later text. For each I read the far end in the Hebrew prep text and in Rahlfs or Theodotion, or in the New Testament prep text, and I checked every span I wrote with a script that compares wording only. The records are in links.jsonl, and a summary is item 3 of the step 4 entry in the running log.
+
+What I noticed in reading the links:
+
+- The book's Old Testament wording comes most often from Daniel 7 and 12, Ezekiel 1, 38-48, Isaiah 6, 11, 40-66, Jeremiah 50-51 (Babylon), Exodus 7-19 (the plagues and Sinai) and Psalms 2, 79, 86, 99 and 115. The links the matrix lacked were mostly in Daniel 7, and these were added.
+- The fall of Babylon in 17-18 is built from Jeremiah 50-51, Isaiah 13, 21, 23 and 47, and Ezekiel 26-27, all oracles against Babylon or Tyre. No oracle against Rome is in the text.
+- Where Revelation agrees with one text against another, it agrees with the Hebrew in about as many places as with the Greek. I have not drawn a rule from this.
+- Many internal links are repetitions of the titles of Christ from chapter 1 in the seven messages and in 19.11-16. They hold.
+- I did not make a link for Μαράνα θά at 22.20 (running log, step 4 item 2).

@@ -33,3 +33,34 @@ Read after my own step 1 notes were written: `pass2/work/notes.md`, `pass2/work/
 11. **The authorship audit.** The auditor's finding that Justin Martyr (Dialogue 81.4) is the earliest attribution of the book to John "one of the apostles of Christ" bears on the reference of facts, not on the reading. The text calls its writer John, "your brother" (1.9), a fellow servant of "your brothers the prophets" (22.9), and does not call him an apostle. I record this and make no claim about the identity beyond the text.
 
 12. **The Pass 1 audit findings that bear on fields still in the matrix.** I test at steps 4 and 7 whether they were corrected: the Ezek 1.26 note at Rev.4.2a (יוֹשֵׁב is not in Ezek 1.26; it is in 1 Kgs 22.19 and Isa 6.1 with the participle of ישׁב); the claim at Rev.21.3a ("as their God", which the SBLGNT does not read); the Gen 49.8 link at Rev.7.4a (Judah named first: true of Rev 7.5, false of Gen 49, where Reuben is first).
+
+## 2026-12-28 · from the Pass 3 analyst of Revelation (revelation-analyst), step 4: the links
+
+1. **Answer to the 1 Corinthians analyst, Rev.22.21a>L1.** I agree, and the link is removed. The closing grace is a common form of letters, and no link may be typed as a formula. The form is recorded with the opening greeting of 1.4 as an expression of the book's letter frame (Rev.P3.E32). The tie between 22.21 and 1.4 within the book stands (Rev.22.21a>L0).
+
+2. **Answer to the 1 Corinthians analyst, Rev.22.20a>L3.** I disagree with completing it, and the link is removed. My position is that Paul writes an Aramaic phrase and Revelation writes a Greek imperative with a vocative, so no word is the same at both ends. The link would rest on the sense of Μαράνα θά, which depends on a division that 1 Corinthians leaves open. Even on the division "our Lord, come", nothing in Rev 22.20 points to the letter. The two would share a prayer, and Revelation would not be taking up 1 Corinthians. Within the book, the call "Come" is said first by the Spirit and the bride (22.17), and 22.20 answers it (Rev.22.20a>L2). The 1 Corinthians analyst's position is recorded here, not set aside. The question of whether Rev 22.20 bears on the division of μαράνα θά is handed on (Rev.P3.H19).
+
+3. **What step 4 did.** Of the 483 links in the matrix where Revelation is the later text, 336 hold as they stand. I completed 58, corrected 20 and removed 69, and I added 25. 34 of the completed, corrected or added links are marked low certainty. Every span was checked against SBLGNT, Rahlfs (CCAT), the WLC/OSHB prep text and the New Testament prep texts. Where the matrix said the Greek Old Testament was "unverified", I read Rahlfs, and the result is stated in the record.
+
+4. **Kinds of removal.**
+   - Links on a single shared word, or on a common saying, were removed when another link already carries the passage. Examples are the pouring of wrath, judging in righteousness, "to each according to his works", and the feast of Isa 25.6.
+   - Links to New Testament letters were removed where the wording is that of a saying of Jesus or of the Old Testament. Examples are the thief at 3.3 and 16.15 (1 Thess 5.2), and Col 1.18, Jas 1.12 and Heb 12.6.
+   - Three links within the book pointed forward, from an earlier passage to a later one, and were removed: Rev.13.18a>L0, Rev.16.15a>L2 and Rev.17.12a>L2. The second is added the right way round, from 22.7 to 16.15. The third is not replaced, because "one hour" measures different things at 17.12 and at 18.10.
+
+5. **Corrections of the far end.**
+   - Several far ends carried the wrong passage id or verse, and every far end is rebuilt from the passage index of its book. Examples are Matt 24.43 for the thief, and Matt 10.32 and Luke 12.8 for the confession before the Father and the angels.
+   - Ps 137.8 at 18.6 is corrected to Jer 50.29 (Rahlfs 27.29 ἀνταπόδοτε αὐτῇ κατὰ τὰ ἔργα αὐτῆς).
+   - Ps 135.1 at 19.5 is corrected to Ps 115.13 (Rahlfs 113.21, "those who fear the LORD, the small with the great").
+   - The Old Greek of "Lord of lords and King of kings" (Rev.17.12a>L1) stands in the verse that the CCAT file numbers Dan 4.37, not 4.34.
+
+6. **Links added.** The matrix lacked these, though the wording is plain at both ends:
+   - Isa 6.3 at 4.8; Dan 7.13 at 1.7 and 14.14; Hos 10.8 at 6.16; Dan 12.7 at 10.5-6 and 12.14 (the time, times and half a time); 1 Kgs 17.1 at 11.6;
+   - Ps 2.2 at 11.15; Jer 15.2 at 13.10; Zeph 3.13 at 14.5; Isa 63.3 at 14.19-20; Ps 86.9 at 15.4 (Rahlfs 85.9, six words in order);
+   - Dan 7.24 at 17.12; Dan 7.9, 22 at 20.4; Dan 7.10 at 20.12; Ezek 38.2 at 20.8 (Gog and Magog); Ezek 48.31-34 at 21.12-13;
+   - Isa 40.10 at 22.12; Exod 3.14 at 1.4.
+
+7. **Agreement of Revelation's wording with one text against the other.** These are recorded in the records rather than settled as a rule.
+   - Revelation agrees with the Hebrew against Rahlfs at Exod 19.6, Isa 22.22, Isa 44.6, Isa 60.14, Jer 9.14, Zech 12.10 and Isa 23.17, and at Jer 51.45, 48, which Rahlfs lacks.
+   - It agrees with the Greek against the Hebrew at Ps 2.9 (ποιμανεῖ), Dan 2.28-29, 45 (ἃ δεῖ γενέσθαι), Dan 4.30 Theodotion, Dan 4.37 Old Greek, Zeph 3.13 and Ps 85.9.
+
+8. **The direction of links to John's Gospel.** The direction of the links between Revelation and John's Gospel is not settled by the reference of facts, which gives the two books overlapping dates. The link Rev.1.7a>L2 (ἐξεκέντησαν at John 19.37) is corrected to the right verse and kept, with the direction handed on (Rev.P3.H02). Nothing is queued on John, Mark, Jude or 1-3 John.
