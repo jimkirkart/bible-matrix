@@ -223,3 +223,26 @@ Other New Testament books (direction by the reference of facts):
 - Romans 5:10-11 and Colossians 1:20-22 take up reconciliation; Ephesians 1:13-14 the seal and pledge of the Spirit; Colossians 1:15 Christ as image of God; Romans 8:29 conformity to the image. These are possible later disclosures.
 - Acts 9:23-25 narrates the Damascus escape, attributing the plot to the Jews and the watch at the gates; 2 Corinthians 11:32 names the ethnarch of King Aretas. Two accounts of one event; not a quotation.
 
+
+## Steps 2-7: notes kept while working
+
+- Sources read for the far ends: Rahlfs (CCAT lxxmorph files in the library) for every Greek Old Testament wording quoted in my records; WLC (macula-hebrew TSV) for the Hebrew; SBLGNT (macula-greek TSV) for every other New Testament wording; Abbott-Smith (library clone) for word senses; Swete's Apocrypha from the branch apocrypha-pseudepigrapha (FETCH_HEAD) for 2 Maccabees, Wisdom and Sirach; Charles' Greek Testaments of the Twelve Patriarchs (library OCR) for Beliar. Scripts in /home/user/scratch/2-corinthians/ were used only to print verses and to check that every quoted span matches its edition (587 spans of 2 Corinthians and 90 far-end spans checked, none failing).
+- The queue entries of the Philemon, Romans and Acts analysts on this book (queue.jsonl) were all answered in links.jsonl by removing the link from this end. The Ephesians analyst's two entries (pass3/queue.jsonl) asked for the same removals, which I had made; my own two entries on Ephesians were answered by that analyst's step 4 in the same hours (handed-on 2Cor.HO16).
+- The library holds Rahlfs Psalm 118:32, which Pass 2 recorded as missing; and Rahlfs Leviticus 19:19 has ἑτεροζύγῳ, which a Pass 2 audit said could not be verified (corrections.jsonl 2Cor.CR5, CR6).
+- At 1:12 I first wrote that ἁπλότητι is a variant; the SBLGNT text has ἁγιότητι, and the matrix's divergence note already records the variant with its editions. I removed the occurrence from word-senses.jsonl rather than make a claim I had not checked in an apparatus myself.
+
+## Step 8. Rereading of all my notes, and the compilation of concepts
+
+I reread these notes from the beginning, the running log entries 1-19, and every record I wrote. From the understanding of the whole letter at this point I compiled 27 concepts in concepts.jsonl. Each concept of step 1.4 was tested against the text:
+
+- Kept, as stated or sharpened: comfort in affliction (CO1); the death-and-life pattern (CO2); power in weakness (CO3); the new covenant of the Spirit (CO4); God's promises Yes in Christ (CO8); the pledge and seal of the Spirit (CO9); reconciliation (CO10); Christ made sin, we God's righteousness (CO11); new creation (CO7); the church as God's temple (CO13); godly grief and repentance (CO14); grace and giving (CO15); boasting in the Lord (CO16); commendation by the Lord (CO17); authority for building up (CO18); Satan's deception (CO19); false apostles and another gospel (CO21); the church betrothed to Christ (CO22); the judgement seat of Christ (CO23).
+- Added in the course of the work, because the letter returns to them: the Lord is the Spirit (CO5, within CO4); glory beheld with unveiled face and the change into the image (CO6, within CO4); one died for all (CO12); the mind blinded and taken captive (CO20, within CO19); the tent and the building from God (CO24); κατὰ σάρκα against the power of God (CO25); testing and approval (CO26); the fear of the Lord (CO27).
+- Left out as concepts of their own:
+  - "Glory seen in the face, veiled and unveiled" is now CO6; the face (πρόσωπον) is a thread of words, not an idea by itself.
+  - "The day of salvation now (6:2)" is part of reconciliation (CO10); the text states it once, as the time of God's appeal, and does not return to it as a separate idea.
+  - "The church as the fruit and the letter of the ministry (3:2-3)" is part of commendation by the Lord (CO17), where the text uses it.
+  - "Fellowship (κοινωνία) in sufferings, in the gift, in the Spirit" is left out: the word serves four different ideas in the letter (sharing in sufferings and comfort, 1:7; partnership of light with darkness, 6:14; the gift, 8:4; 9:13; the fellowship of the Holy Spirit, 13:13), and no single idea of fellowship runs through them. Each use is kept within the concept it serves (CO1, CO13, CO15, CO5).
+
+## Prayer at the close
+
+I prayed at the close of this work item with thanksgiving to God for His word and for the work given, asking that He forgive whatever I have recorded wrongly, that nothing false stand in these records, and that His name be hallowed in their use, in the name of Jesus.
