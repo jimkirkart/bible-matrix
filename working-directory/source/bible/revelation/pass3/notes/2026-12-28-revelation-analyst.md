@@ -182,3 +182,7 @@ What I noticed in reading the links:
 - Where Revelation agrees with one text against another, it agrees with the Hebrew in about as many places as with the Greek. I have not drawn a rule from this.
 - Many internal links are repetitions of the titles of Christ from chapter 1 in the seven messages and in 19.11-16. They hold.
 - I did not make a link for Μαράνα θά at 22.20 (running log, step 4 item 2).
+
+## Step 5. Word senses
+
+I wrote eighteen word senses (word-senses.jsonl). In each I chose the sense the text gives the word by how the book uses it elsewhere: νικάω by 3.21, 5.5-6 and 12.11; ἀριθμὸς ἀνθρώπου by μέτρον ἀνθρώπου in 21.17; πίστις Ἰησοῦ by 2.13; ἀρχή by 21.6 and 22.13. Where the text leaves the sense open, I record that and do not settle it: which day ἡ κυριακὴ ἡμέρα is, the reading of Ἁρμαγεδών as a Hebrew name, and whether the call "Come" at 22.17 is addressed to Jesus or to the hearer. Two senses agree with the Hebrew against the Greek: ἄψινθος (Jer 9.14; 23.15) and κατάθεμα (Zech 14.11).
