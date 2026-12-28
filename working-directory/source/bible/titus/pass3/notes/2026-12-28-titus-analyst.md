@@ -187,3 +187,21 @@ corrections.jsonl holds 12 corrections to other fields. They concern:
 handed-on.jsonl holds 10 matters for the council: the direction of the links with 1 and 2 Timothy; 2:13; 3:5; the missing Romans 16:25-27; Deuteronomy 26:18 in Swete and Rahlfs; incoming links held by other books; the signature on the reference of facts; the undecided senses; the Cretan prophet; and the concept of God's own people with 1 Peter 2:9 and Malachi 3:17.
 
 I checked Malachi 3:17 in Rahlfs (εἰς περιποίησιν), and 1 Peter 2:9 in the SBLGNT (λαὸς εἰς περιποίησιν), before I named them.
+
+## Step 8. Concepts for the council
+
+I reread all my notes and records. concepts.jsonl holds 22 concepts. Each has its name in the text's own terms, what it includes and excludes, every passage of Titus with its basis, how the author takes it up, other Scripture, and its relations (contains / belongs to / related).
+
+Ideas from my step 1 list that I no longer judge to be concepts, and why:
+- "Grace that trains" (2:12 παιδεύουσα). Titus states it once, and I found no other Scripture that takes up grace as the one who trains. Deuteronomy 8:5 and Hebrews 12:5-11 speak of God's discipline, not of grace teaching. I keep it under the appearing of grace (concept 4) and as an image (Titus.image.10), not as a concept.
+- "The present age". This is a part of concept 4 (the time between the appearings), not a concept of its own in Titus.
+- "Knowledge of God professed and denied by works". This is contained in concept 11, with which the text joins it (1:14-16).
+- "Truth against lie". This is joined to concept 3, because the text sets God who does not lie against the liars.
+- "Heirs". This is contained in concept 2 (3:7), and related to concept 7 through the Spirit.
+- "Denial (ἀρνέομαι)". This is a structure of the letter (Titus.struct.9), not a concept.
+
+From the earlier notes, I included only what my own reading confirms. That covers the "Saviour" pairing, the good works, the hope of eternal life, the appearing, and the covenant title of 2:14, all of which Pass 2 also named. I added no Pass 1 topic labels. Pass 2 had judged several of them not to be nouns of the text.
+
+## Prayer at the close
+
+I gave thanks to God the Father, in the name of Jesus, for His word in Titus. I asked forgiveness for any error in this work. I asked that nothing recorded here add to His word or take from it, and that every fault be found and corrected.
