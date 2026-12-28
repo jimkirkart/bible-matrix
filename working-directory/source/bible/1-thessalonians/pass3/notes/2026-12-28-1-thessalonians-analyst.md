@@ -186,3 +186,11 @@ Findings made in step 3 that bear on later steps:
 - ἐξηχέω: 3 Macc 3.2 of a report spreading.
 - ἄτακτος: 3 Macc 1.19 "δρόμον ἄτακτον".
 - ἀπάντησις: Judg 11.34 A; 1 Sam 13.10; 1 Macc 12.41 - going out to meet one who arrives. The "escort back" sense is not shown by these.
+
+## Step 4. Links
+
+Existing links in which 1 Thessalonians is the later text: ten. One holds as it stands (1Thess.5.1b>L0, Isa 59.17). Four are completed with a justification (1Thess.2.13b>L0 Gen 15.16; 1Thess.3.11a>L0 Zech 14.5; 1Thess.4.3b>L0 Jer 10.25, which also contradicted itself; 1Thess.4.3b>L1 Ezek 37.14). Five are removed for direction (the parallel accounts to Acts), and the two that have no Acts-end record are queued on Acts. Two links are added: 5.2-3 → Isa 13.6-9, and 4.9 → Isa 54.13. Sixteen relations are recorded as observations, not links.
+
+Far ends read in context: Gen 15.12-21; Zech 14.1-9; Jer 10.19-25; Ezek 37.1-14; Isa 13.1-16; Isa 54.11-17; Isa 59.15-21; Acts 16.19-40; 17.1-16; 18.1-5; 2 Thess 1-3; 1 Cor 15.50-57; Rom 13.11-14; Eph 6.10-17; Luke 21.34-36; Matt 23.29-36; 24.29-44; 2 Pet 3.10; Rev 3.3; 16.15; Rom 12.17; 1 Pet 3.9; Jas 5.7-8; John 6.45; Acts 14.15-22; Acts 1.7.
+
+Queued on later books (their queue.jsonl): Acts 2, 2 Thessalonians 7, 1 Peter 1, Romans 1, 1 Corinthians 1, Revelation 2, Luke 1.
