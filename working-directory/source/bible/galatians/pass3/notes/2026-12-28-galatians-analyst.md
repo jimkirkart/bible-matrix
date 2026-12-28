@@ -289,4 +289,4 @@ Ideas from my first reading (1.4) that were merged or dropped, and why:
 
 ## Prayer at the close of the book
 
-At the close of the work on Galatians, prayer was made at 02:25 UTC. I prayed that what is recorded here may state truly what God has said in this letter, and that every error in it may be found and corrected.
+At the close of the work on Galatians, prayer was made at 01:55 UTC. I prayed that what is recorded here may state truly what God has said in this letter, and that every error in it may be found and corrected.
