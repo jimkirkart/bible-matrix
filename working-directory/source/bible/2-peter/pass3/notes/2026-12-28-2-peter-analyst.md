@@ -162,3 +162,28 @@ Before beginning I prayed that God's name be hallowed in this work, that He give
 9. Which letter of Paul "wrote to you" (3:15).
 10. Order of 2 Peter and Jude; of 2 Peter and John; and of 2 Peter and the Synoptic transfiguration accounts (reference of facts).
 11. Authorship: the book claims Simon Peter (1:1, 1:14, 1:16-18, 3:1). Record what the earlier notes say; the text's own claim is recorded as such.
+
+## Steps 4-7 (summary of what was done; the records hold the detail)
+
+- Step 4 (links.jsonl). Ten links hold as they stand. Twenty were completed with their spans and justification, of which seven were argued as observations in Pass 2 and are kept because the wording demonstrates the relation (Ps 2:6; 1 Pet 3:20; Deut 23:5; Isa 66:15-16; Ps 33:6-7; Ezek 33:11; Isa 34:4), and three were retyped (1 Thess 5:2 to allusion, its direction given by 2 Pet 3:15-16; Isa 65:17 and 66:22 to explicit citation by «κατὰ τὸ ἐπάγγελμα αὐτοῦ»). Fifteen are held pending direction and are not listed as holding: ten to Jude (H-2Pet-01) and five to the Synoptic Gospels (H-2Pet-02). Eight were removed and kept as observations. Six were added (Ps 2:7; Isa 42:1; Num 22:28; Gen 18:23-25; Gen 6:9; Isa 52:5). Twelve observations are recorded that are not links. I queued the removal of 1Pet.1.1a>L0 on 1 Peter, and on Jude a note about the links duplicated in both directions.
+- Later books. Revelation, the only book the reference of facts places after 2 Peter, has new heaven and new earth (Rev 21:1) and the thief (Rev 3:3; 16:15). Both take up Isaiah and the Lord's saying. Neither shows wording that is 2 Peter's own, so I queued no link on Revelation.
+- 2 Thessalonians queue observation: I agree that 2 Peter names no single letter; no link to 2 Thessalonians (links.jsonl obs.12; H-2Pet-07).
+- Step 5: 32 word-sense records. Dan 11:36 Theodotion was found in the CCAT file under the label 'DanTh', which corrects my step-3 note (corrections.jsonl corr.9).
+- Step 6: 30 synopses: 18 passages, 3 chapters, 7 sections, the book, and the one-sentence book synopsis. Every one was written for the existing unit ids. The proposed boundaries (2:10b; 3:8-10) are noted, not applied.
+- Step 7: 11 corrections; 16 matters handed on.
+
+## Step 8. Compiling the concepts
+
+I reread these notes from the beginning, the running log and my records. I compiled 30 concepts in concepts.jsonl. Where one concept contains another, the record says so: for example, the angels who sinned belong to 'God keeps the unrighteous for judgment and rescues the godly'; the beloved Son belongs to the apostles' witness; holy conduct while waiting belongs to the coming of the Lord.
+
+Ideas from the candidate list of step 1 that I no longer judge to be concepts in their own right:
+
+- 'The transfiguration as foretaste of the coming' is not compiled separately. The letter offers the transfiguration as evidence of the power and coming the apostles preached, which is the concept of the apostles' witness, together with the beloved Son it contains. A separate concept would be a summary of 1:16-18.
+- 'Freedom vs slavery' is compiled as 'freedom promised and slavery to corruption' within 'escape from the corruption in the world'. The letter speaks of no freedom given to the believers. Freedom is only the false teachers' promise, so the opposition is not between two goods.
+- 'Spotless / blameless before Him' is compiled within 'holy conduct while waiting'. Its contrast with 2:13 is recorded as structure (struct.13), not as a concept.
+- 'Death as departure (tent, exodus)' is kept, as 'the body as a tent put off at death'. The idea is stated once, and other Scripture has the same image (2 Cor 5:1-4; Isa 38:12).
+- No earlier analyst's notes proposed a concept that my own reading did not already contain. The Pass 2 notes' 'judgement and rescue' and 'prophets and apostles as one testimony' are confirmed and compiled.
+
+## Prayer at the close
+
+At the close I gave thanks to God and prayed that what has been recorded be true to His word, that its errors be found and corrected, and that the work serve the knowledge of our Lord and Saviour Jesus Christ, in His name.
