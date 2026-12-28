@@ -188,3 +188,9 @@ Read in Greek, verse by verse, before opening the matrix or earlier notes. Notes
 The movement of the whole is toward Jerusalem and the temple and from there outward (24:47 ἀρξάμενοι ἀπὸ Ἰερουσαλήμ), which Acts 1:8 continues. The book begins and ends in the temple with worship and joy (1:8-10; 2:10; 24:52-53). The "not understanding" thread (2:50; 9:45; 18:34) ends in the opening of the mind (24:45). The "today" thread (2:11; 4:21; 5:26; 19:5, 9; 23:43). The divine "must" (δεῖ: 2:49; 4:43; 9:22; 13:16, 33; 17:25; 19:5; 21:9; 22:7, 37; 24:7, 26, 44). The book is read in the light of its second volume: Acts 1:1 (τὸν μὲν πρῶτον λόγον ἐποιησάμην περὶ πάντων, ὦ Θεόφιλε) names this book "the first account" to the same Theophilus.
 
 Step 1 completed: 2026-12-28.
+
+## Step 3: the new layer
+
+Recorded in structure.jsonl (29), expressions.jsonl (72), titles.jsonl (26), images.jsonl (34), referents.jsonl (184, of which 75 are the names of the genealogy 3:23-38) and readings.jsonl (30). Every span of the original in these files was checked by script against the edition (SBLGNT; WLC for Hebrew; Rahlfs CCAT for the Greek Old Testament) for wording only. The script found my own slips of memory, which I corrected from the edition, among them: 24:47 reads μετάνοιαν καὶ ἄφεσιν ἁμαρτιῶν (not εἰς ἄφεσιν, as I wrote above under step 1 from memory); 24:3 reads οὐχ εὗρον τὸ σῶμα without τοῦ κυρίου Ἰησοῦ; 10:39 reads πρὸς τοὺς πόδας τοῦ Ἰησοῦ; 24:49 ἐξαποστέλλω. Rahlfs Deut 8:2 lacks "forty years", which the Hebrew has (8:4 Greek has it). Occurrence lists of names and titles were located by script (location only) and each place read.
+
+Boundary correction: 1:56 belongs to the visit (Luke.P3.struct.03).
