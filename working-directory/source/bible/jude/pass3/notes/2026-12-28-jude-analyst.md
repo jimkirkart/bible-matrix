@@ -238,3 +238,18 @@ I recorded 35 word senses in word-senses.jsonl. Each is decided from its context
 - ἄμωμος is the sacrificial word (sense 25). The dative in 1 is more likely 'for' Jesus Christ (sense 33). ἅπαξ in 5 depends on the text (sense 35).
 
 Dropped: I did not record a 'second death' sense for δὶς ἀποθανόντα, or an angelic sense for ἀστέρες, because the text does not state either.
+
+## Step 6: synopses
+
+I wrote new synopses for the 11 passages, the sections Jude.S1-S5, the chapter and the book, 19 records in synopses.jsonl. Each keeps its Pass 2 text as previous_version. Jude.S2 and Jude.S5 carry their corrected ranges (1.5-1.19 and 1.20-1.23) and their previous ranges. Jude.S6 is recorded as withdrawn, with no new synopsis, and its old synopsis stays in the log.
+
+These are the changes in substance from Pass 2:
+- The speaker is Jude, not an apostle.
+- Verse 5 keeps «Ἰησοῦς» as its subject.
+- Verse 14 keeps the prophetic aorist and quotes it.
+- 17-19 ends the proof instead of opening the exhortation.
+- Each synopsis states what the unit shows of God (he keeps and judges, he alone saves) and of man.
+
+In the 1.5a synopsis I first wrote that the cities had been 'spared for Abraham's sake'. Jude does not say that, so I removed it. In 1.8b I changed 'rely on their dreams' to 'dreamers', so as not to settle in a synopsis what sense 7 leaves open. In the book's 'of man' I took out 'who bought him', which comes from 2 Pet 2:1 and not from Jude.
+
+I also corrected one sentence in structure.jsonl (struct.16). The finding there had said what its own observation field says the text does not state.
