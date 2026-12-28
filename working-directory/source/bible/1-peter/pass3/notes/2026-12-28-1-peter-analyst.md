@@ -226,3 +226,28 @@ word-senses.jsonl has 22 records. Each sense was judged from the wording in its 
 **A word source excluded.** φυλακή is not the noun of 1 Enoch's Greek, which uses δεσμωτήριον at 10:13 and 21:10. Any relation of 3:19 to the Enoch tradition therefore has to rest on the matter, not on this word.
 
 **Erratum in the step 2 log.** Point 2 cites readings.jsonl 1Pet.P3.reading.9 for the Isaiah 8 finding. The record that states it is 1Pet.P3.reading.13. The log is append-only, so the correction is recorded in corrections.jsonl and appended to the log.
+
+## Step 6: synopses
+
+synopses.jsonl has 47 records, each "Pass 3, version 1" with the Pass 2 text as its previous_version:
+- 28 passages
+- 12 sections (S1-S6, with S3a-b, S4a-b and S5a-b)
+- 5 chapters
+- the book
+- the book in one sentence. Its previous version is the Pass 2 "In the whole" statement.
+
+Every sentence states its subject first. Where the text names God or Christ as the one who acts, the synopsis puts him first.
+
+**Changes of substance from Pass 2:**
+- 4:17-19 keeps the proverb's question, "where will the ungodly appear?". Pass 2 had turned it into an assertion.
+- 3:1-6 includes 3:6b.
+- 1:18 names the fulfilment of Isa 52:3.
+- 2:9-10 names the fulfilment of Hosea.
+- 2:13-17 states what Peter does with the pair in Prov 24:21.
+- 2:21-25 names the Shepherd of Ezekiel 34.
+- 3:13-17 and 2:6-8 name Christ as the LORD of Isaiah 8.
+- 3:18-22 names Psalm 110.
+- 4:12-16 names the Spirit of Isaiah 11:2.
+- 4:17 names Ezekiel 9.
+
+The open questions (3:19; 4:6; ἐπερώτημα; Babylon; the weaker vessel; εἰς ὃ καὶ ἐτέθησαν; the judge of 4:5) are kept in the notes of the records, not settled in the synopses.
