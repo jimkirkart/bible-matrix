@@ -170,3 +170,20 @@ None of these writings decides the meaning of Titus. Each record says what the w
 ## Step 6. Synopses
 
 synopses.jsonl holds 26 new versions: 17 passages, 8 sections and the book. The Pass 2 versions are kept where they stand (in the matrix and in pass2/work/synopses.json). Nothing was overwritten. Each synopsis names only concepts that the text of its unit shows. At 2:13 the synopses keep the wording "our great God and Saviour Jesus Christ", which leaves the question of one person or two as open as the Greek does.
+
+## Step 7. Corrections and matters handed on
+
+corrections.jsonl holds 12 corrections to other fields. They concern:
+- the object of ἐφανέρωσεν in 1:3, in the claim and the synopsis of Titus.1.1a;
+- the undecided πιστά in 1:6;
+- the quoted speaker of 1:12;
+- ἰδίοις in 2:5 and 2:9;
+- ἡμῶν and the covenant title in the claim of 2:13-14;
+- Deuteronomy 26:18 in the book's "In the whole";
+- the status of two Pass 2 structures;
+- the construction of 3:5 in the Pass 2 synopsis;
+- the name-only incoming links on Titus.3.12a.
+
+handed-on.jsonl holds 10 matters for the council: the direction of the links with 1 and 2 Timothy; 2:13; 3:5; the missing Romans 16:25-27; Deuteronomy 26:18 in Swete and Rahlfs; incoming links held by other books; the signature on the reference of facts; the undecided senses; the Cretan prophet; and the concept of God's own people with 1 Peter 2:9 and Malachi 3:17.
+
+I checked Malachi 3:17 in Rahlfs (εἰς περιποίησιν), and 1 Peter 2:9 in the SBLGNT (λαὸς εἰς περιποίησιν), before I named them.
