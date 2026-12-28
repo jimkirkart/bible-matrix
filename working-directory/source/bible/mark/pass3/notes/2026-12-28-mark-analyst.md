@@ -177,3 +177,55 @@ Unmarked but in the wording: 1.6 (2 Kgs 1.8); 1.11 (Ps 2.7; Isa 42.1; Gen 22.2 �
 - The discourse's "this generation" and the coming of the Son of Man (13.26, 30) are read by later Scripture: Rev 1.7 (Dan 7.13 with Zech 12.10). The question of fulfilment is recorded as open.
 
 ## Step 1 ends here. The matrix and earlier notes have not yet been opened.
+
+## Step 2. The earlier notes and the matrix
+
+I read the Pass 1 and Pass 2 notes, the authorship notes and the compact matrix after the first reading. I entered my disagreements and distinctions in the running log (entries 1-13). The main ones are these. Pass 2 calls four designs observations that the wording shows (the σχίζω frame, the two blind men, the way, the gospel frame of the prologue). Pass 2 leaves the watching discourse and the night of the passion unjoined. 12.7 and Gen 37.20 are missing. The 2 Thessalonians analyst queued an observation on Mark.13.5b; I answered it in running log entry 14.
+
+## Step 3. The new layer
+
+Recorded in structure.jsonl (35), expressions.jsonl (57), titles.jsonl (22), images.jsonl (36), referents.jsonl (84) and readings.jsonl (26). Every span was checked against the edition by script for wording only.
+
+## Step 4. The links
+
+I read every link in which Mark is the later text (401). I read the far end of each Old Testament link once in context, in the Hebrew and in the Greek (CCAT Rahlfs), and kept the notes in the link records. The decisions are in links.jsonl and in running log entries 14-21.
+- 57 links to the Old Testament, inside Mark, and to earlier letters hold as recorded.
+- 299 parallel accounts, plus three cross-Gospel repetitions, are kept as cross-references between accounts, without direction. This is one decision record, handed on as Mark.P3.H-01.
+- 27 links were completed: spans were added where they were lacking, and the Greek span was added where Pass 2 called a link an observation but the wording shows it.
+- 12 were corrected: the kind, the target verse, or both.
+- 12 were removed and kept as observations.
+- 12 were added. The Job 9.8, 11 link behind 6.48 was found only when I read the far end of the Exod 33 link and asked where Mark's own words stand. It is the most important addition.
+- No book is placed wholly after Mark in the reference of facts, so no correction was queued on another book.
+- Two sources were added to the library and read: Targum Jonathan on Isaiah 6.10 (Sefaria), and Josephus' Antiquities (Whiston, Gutenberg 2848). Each was entered in INDEX.md and read again after the entry was written.
+
+## Step 5. Word senses
+
+33 records in word-senses.jsonl. Five are undecided: ἀπέχει (14.41), ἐπιβαλών (14.72), the scope of ταῦτα πάντα (13.30), the subject of ἐγγύς ἐστιν (13.29), salted with fire (9.49) and the curtain (15.38). For the centurion's υἱὸς θεοῦ the sense is decided for the book and left open for the speaker. Abbott-Smith (local clone) was used for lexical evidence. It was weighed as tier 6 and tested against the wording.
+
+## Step 6. Synopses
+
+165 records: 134 passages, 29 sections (S10 and S11 with the corrected boundary), the book, and a one-sentence book synopsis. Each is appended as the Pass 3 version; the Pass 2 versions stay in the matrix. Mark.6.30a keeps one synopsis until the passage split proposed in corrections is made.
+
+## Step 7. Corrections and matters handed on
+
+18 corrections, in corrections.jsonl, and 22 matters handed on, in handed-on.jsonl.
+
+## Step 8. Concepts compiled for the council
+
+I reread all my notes and records. concepts.jsonl holds 55 concepts. Each idea from my first-reading list was tested against the whole book. These ideas were left out, or folded into another concept, for the reasons given:
+- **The wilderness** was dropped as a concept. It is the setting of the way of the Lord (1.3-4), of the testing (1.12-13) and of the feedings (6.31-35; 8.4). The text does not develop it as an idea of its own; it is carried by "the way of the Lord" and "the shepherd" and "the bread".
+- **The sea and Jesus' power over it** was folded into "the authority of Jesus" (authority over creation). Mark joins the sea to the question of who Jesus is (4.41), not to a separate idea.
+- **The vineyard and its tenants** was folded into "judgment" and "the rejected stone". It is stated once, and what Scripture takes up from it is the rejected stone and the killed son.
+- **Purity** is kept under the text's own terms as "clean and unclean".
+- **The stronger one who binds the strong** is contained in "Satan and the unclean spirits overcome".
+- **The beloved son** is contained in "the Son of God".
+- **The new and the old (2.21-22)** was dropped. The idea is stated once, and no later Scripture takes up its wording. The newness is perceived in "new teaching" (1.27) and "drink it new" (14.25), but the text does not join these.
+- **ἐγώ εἰμι** was not made a concept. Its sense in 6.50 is a word-sense question, and the fuller sense is handed on (Mark.P3.H-07).
+- **Rest (6.31)** and **angels** were dropped. Each appears without development.
+- **Gehenna** is contained in "judgment".
+- **Compassion** is kept, as belonging to "the shepherd".
+- **Added in step 8:** "the abomination of desolation and the great tribulation", "the bridegroom taken away", "the rejected stone" and "seated at the right hand of God". On rereading, each is an idea that the book states and that other Scripture takes up.
+
+## Prayer at the close
+
+At the close of the book I prayed for the following. That what I have recorded be true to the words God gave. That every place where I was unsure be held open and not forced. That the work serve those who read the matrix to know the Son whom the Father declared, and to follow him.
