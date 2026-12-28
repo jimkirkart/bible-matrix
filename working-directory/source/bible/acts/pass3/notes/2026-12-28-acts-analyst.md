@@ -311,3 +311,9 @@ Choices made in writing them:
 - Where Acts and another account differ (1.18 and Matthew 27; 9.7 and 22.9), the synopsis says the difference stands and does not harmonize it.
 - 20.28 is written 'the blood of his own', with the wording and the text recorded as unsettled (see word-senses.jsonl and readings.jsonl). 26.28 gives both renderings of ἐν ὀλίγῳ.
 - The section and book synopses state the nature of God (keeper of the promise, Creator, no respecter of persons, the one whose plan governs) and of man (resisting the Spirit as the fathers did; God's offspring, called to repent) only as far as the passages beneath them show it.
+
+## Step 7: corrections and matters handed on
+
+corrections.jsonl: 6 records. Five correct the speaker or addressee of a passage where Pass 2 named the wrong one (13.1a, 16.35b, 22.19a, 22.30b, 24.1b); one corrects a statement in the Pass 2 synopsis of 26.12a, which set 26.14 against 22.9 on whether the companions fell, though 22.9 says nothing of it. Corrections to links are in links.jsonl, and corrections to Pass 2's division and structure records are in structure.jsonl and the running log; they are not repeated here. Corrections to my own step 2 entries are in running-log entry 21.
+
+handed-on.jsonl: 23 matters I could not settle within the book, each with the records concerned, my position, its support and what would settle it. The weightiest for the council: the differing tellings of Saul's call (H-01); the text and sense of 20.28 (H-03); the Galatians identifications (H-10, H-11) and the Damascus watchers (H-12); the direction of links to books of overlapping date (H-14); whether the turn to the nations in 28.28 is final (H-18).
