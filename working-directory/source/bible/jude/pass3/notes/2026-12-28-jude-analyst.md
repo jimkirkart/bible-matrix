@@ -197,3 +197,12 @@ Sources read for step 2 and later steps, all from local copies (library index ch
 - R. H. Charles, The Assumption of Moses (1897), archive.org OCR text (library copy), pp. lxii-lxiii and 105-110: the Greek and Latin fragments on Michael and the body of Moses.
 - R. H. Charles, The Greek Versions of the Testaments of the Twelve Patriarchs (library copy, saved by the 1 Thessalonians analyst), T. Naphtali 3:4-5.
 - The project's Apocrypha and Pseudepigrapha branch (`git show FETCH_HEAD:site/data/text/1En.js`): 1 Enoch in English only.
+
+## Step 3. The new layer recorded
+
+Written: `structure.jsonl` (16 records: the letter frame; the thesis of 4 and its development; the five units of text and application in 5-19; the inclusio of the faith 3/20; the three verbs of prior announcement; the key words τηρέω and ἀσεβ-; the contrast of 'these' and 'you, beloved'; Zechariah 3 in two places (observation); the triads; the frame of love, keeping and mercy 1-2/21-23; the catalogue of examples compared with Sirach 16:7-10, 3 Maccabees 2:4-7 and Testament of Naphtali 3:4-5; the correction of the sections; the doxology answering the thesis; judgement left to the Lord, 9/14-15; walking, 11/16/18), `expressions.jsonl` (25), `titles.jsonl` (15), `images.jsonl` (14), `referents.jsonl` (24), `readings.jsonl` (10).
+
+Notes on judgements made in step 3:
+- The Greek of 1 En 12:4 (Charles, App. I) reads «οἵτινες ἀπολιπόντες τὸν οὐρανὸν τὸν ὑψηλόν, τὸ ἁγίασμα τῆς στάσεως τοῦ αἰῶνος, μετὰ τῶν γυναικῶν ἐμιάνθησαν». Jude's «ἀπολιπόντας τὸ ἴδιον οἰκητήριον» (6) and «σάρκα μὲν μιαίνουσιν» (8) share the verbs ἀπολείπω and μιαίνω with it. This is evidence of the language in which the angels' sin was told in the period. It is not a link to Scripture.
+- I did not make a link for any image that Scripture uses commonly (fruitless trees, uprooting, eternal fire), only for images whose combination of elements is particular to one passage and is applied to persons in both (Ezek 34:2; Prov 25:14; Isa 57:20).
+- For the doxology I recorded the near ideas of Ps 121:3 (the keeper of the foot) and Isa 43:11; 45:21 (God alone Saviour) as observations, not links: the wording is not taken up.
