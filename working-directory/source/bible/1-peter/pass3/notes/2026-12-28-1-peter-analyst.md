@@ -274,3 +274,36 @@ corrections.jsonl has 13 records:
 handed-on.jsonl has 13 matters, H-1Pet-01 to 13.
 
 Speaker "apostle (Peter)" and the other fields I checked are right. Following the brief, no confirmations are written for them.
+
+## Step 8: concepts compiled
+
+Before compiling, I reread all my notes and the records of steps 1-7: the design, the expressions, the titles, images and referents, the readings, the links, the word senses, the synopses and the handed-on matters. concepts.jsonl has 31 concepts. Each has:
+- the text's own terms
+- what the concept includes and excludes
+- its passages in the book, with exact spans checked against SBLGNT
+- how the author takes it up
+- its connections to the other concepts in this book. Every connection names a concept recorded in this file.
+- its relations to other Scripture: Rahlfs wording where it is quoted, and the direction of overlapping New Testament books handed on
+
+The concepts_named in synopses.jsonl use shorter forms of these names.
+
+**Ideas from the step 1 list that are not recorded as concepts of their own**, each with its reason:
+- *Salvation of souls* (1:9). It is named once as the end of faith. It is folded into "living hope and the inheritance kept in heaven" and "the revelation of Jesus Christ".
+- *Inheritance* is joined to hope, because the text joins them (1:3-4).
+- *Christ foreknown and manifested* (1:20). It is recorded under "the revelation of Jesus Christ" (φανερόω) and "redemption by the blood of Christ".
+- *Aliens and sojourners* is joined to election in a single concept, because the frame of the letter joins them (1:1; 5:13).
+- *Not returning evil* and *blessing inherited* are joined as "blessing for reviling".
+- *Christ's death, being made alive and proclamation* is joined with the exaltation in a single concept, because πορευθείς frames the unit.
+- *The judgement of the living and the dead* and *judgement begins at the house of God* are joined with "the end near", because 4:5-7 and 4:17 belong to one argument.
+- *The name of Christ / Christian* is joined with "the fiery trial", because 4:12-16 is one unit.
+- *The patience of God* (3:20). It occurs only once, and it is recorded inside "baptism as antitype of the flood" and "Christ exalted over the powers".
+- *Freedom as slaves of God* (2:16). It occurs only once, and it is recorded under subjection.
+- *Sober and watchful* (1:13; 4:7; 5:8). It is recorded under "the adversary the devil" and noted under "the end near".
+- *Conscience* (2:19; 3:16, 21). It is recorded as a word sense (sense.20), not as a concept: the text uses it only in support of other concepts.
+- *The hidden person of the heart* (3:4). It is recorded as an expression.
+- *Sarah's children* is recorded under "Israel's names given to the hearers".
+- *The elders' oversight* is recorded under "the shepherd and overseer of souls".
+
+## Prayer at the close
+
+At the close of the book I gave thanks for the letter and its testimony to the true grace of God. I prayed that nothing in this work would add to or take from His word. I prayed that the Holy Spirit would correct through the council whatever I have misread, and that the work would serve the hallowing of His name and the coming of His kingdom, in the name of Jesus.
