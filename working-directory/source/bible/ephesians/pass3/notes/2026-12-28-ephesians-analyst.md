@@ -163,3 +163,13 @@ To be tested at step 8: (a) God's purpose / will / good pleasure determined befo
 ### 1.5 What the hearers could understand
 
 The hearers are Gentiles (2.11; 3.1), taught Christ (4.20-21), who knew the Greek Scriptures well enough to hear the citation of Ps 68 and Gen 2:24 and the word "commandment" (6.2). The letter supposes they know the rite of circumcision and Israel's covenants (2.11-12). It supposes they know Paul only partly (εἴ γε ἠκούσατε τὴν οἰκονομίαν 3.2; εἴ γε αὐτὸν ἠκούσατε 4.21), which fits a letter to more than one church, or to a church that did not all know him; this bears on the textual question of 1.1 and is not decided here. They could understand the Isaian words "far" and "near" (2.17) as Isaiah's promise of peace, now said by Paul to be proclaimed by Christ to Gentiles and Jews. They could not, from Isaiah alone, have known that the "far" were Gentiles made fellow-citizens: the text says the mystery was not made known to earlier generations as it is now (3.5).
+
+## Step 2. Earlier notes (done)
+
+Read the Pass 1, authorship and Pass 2 records and the compact matrix after step 1. Twenty-one disagreements and distinctions are entered in `running-log.md` (2026-12-28). The chief ones: the Greek of Ps 67:19, Exod 20:12, Deut 5:16, Prov 23:31 and Gen 2:24 as Rahlfs has them differs from the Swete readings quoted by Pass 2; formula links are removed as links; links to Titus are removed for their direction; the Exodus 29:18 link becomes an expression; the Isa 57:17 link is corrected to 57:19.
+
+## Step 3. The new layer (done)
+
+Written: `structure.jsonl` (18), `expressions.jsonl` (53), `titles.jsonl` (21), `images.jsonl` (24), `referents.jsonl` (14), `readings.jsonl` (23). Every Greek Old Testament wording cited in them was checked against the CCAT text of Rahlfs in the library by a script that prints the verse (kept in `/home/user/scratch/ephesians/`, outside the repository); the script makes no judgement.
+
+No passage or section boundary of the matrix is found wrong. Two places were weighed and kept: 1.15-19 / 1.20-23 (the relative ἥν continues the sentence, but the turn to what God worked in Christ is the text's own), and 5.18-21 / 5.22-24 (5.21 is a hinge; recorded as structure).
