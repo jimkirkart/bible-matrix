@@ -100,3 +100,11 @@ The lady and her children are believers who "have known the truth" and have "hea
 ## Step 2. The earlier notes
 
 Read: all Pass 1 and Pass 2 records of the book and the authorship record (list in `running-log.md`). Disagreements and distinctions are appended to the running log (17 items). The chief ones: the relation of 2 John 5 to John 13.34 is a taking-up of Jesus' commandment, not a parallel without direction; 2 John 2 / John 14.16-17 is shown by the wording; the shared expression "joy made full" is an expression, not a link; the 1 John relations are restatements of the same teaching with direction not shown; the speaker type "apostle" and the chapter synopsis's "until he comes" are corrected. Added from the LXX and Apocrypha (CCAT Rahlfs): the idiom περιπατεῖν/πορεύεσθαι ἐν ἀληθείᾳ (4 Kgdms 20.3; 3 Kgdms 2.4; Ps 85.11; Isa 38.3; Prov 28.6; Tob 1.3; 3.5) and χαίρειν as spoken greeting (Tob S 5.10; letter openings in 1-2 Macc, 1 Esdr).
+
+## Step 3. The new layer
+
+Written: `structure.jsonl` (10 records), `expressions.jsonl` (21), `titles.jsonl` (10), `images.jsonl` (4), `referents.jsonl` (10), `readings.jsonl` (3).
+
+- Structure. The frame of the elect lady and the elect sister (raised to a finding); the singular/plural pattern of address; the weighting of the opening with ἀλήθεια; the order of the body (request grounded by the warning, joined by ὅτι); the mutual definition of love and commandment in 1.6; the contrast of abiding and "from the beginning" with going ahead; the Father and the Son named together (1.3, 1.9); the χαρ- repetition (observation, with Tobit S 5.10 as evidence that the greeting could be heard as "joy"); 1.9 as the hinge of the warning (no boundary correction); the "comings" of 1.7, 1.10, 1.12 (observation).
+- Two candidates were set aside after drafting: "ἐρωτάω ἵνα" as an expression (its meaning is the sum of its words), and two image records (the children of the lady, folded into the image of the lady and her children; the house, which is literal).
+- Readings: 2 John 5-6 with John 13.34, 15.12, 14.15; 2 John 2 with John 14.16-17; 2 John 10-11 with 3 John 5-10. I considered a reading of 2 John 7 with Jesus' warning in Mark 13 / Matthew 24 and set it aside, since the relation is an observation only.
