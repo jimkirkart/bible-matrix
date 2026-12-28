@@ -96,3 +96,7 @@ I record the identity of the "elect lady" and her "sister" as undecided. The plu
 ### What the hearers understood
 
 The lady and her children are believers who "have known the truth" and have "heard from the beginning" the love commandment; they understand "the elder" without his name, "the teaching" without its contents being spelled out, and "the deceiver and the antichrist" as terms they already know (1 John 2:18: ἠκούσατε ὅτι ἀντίχριστος ἔρχεται, if 1 John was known to them; the letter itself presupposes that the term needs no explanation). The letter does not tell them what the deceivers teach beyond the failure to confess Jesus Christ coming in flesh; it assumes they know.
+
+## Step 2. The earlier notes
+
+Read: all Pass 1 and Pass 2 records of the book and the authorship record (list in `running-log.md`). Disagreements and distinctions are appended to the running log (17 items). The chief ones: the relation of 2 John 5 to John 13.34 is a taking-up of Jesus' commandment, not a parallel without direction; 2 John 2 / John 14.16-17 is shown by the wording; the shared expression "joy made full" is an expression, not a link; the 1 John relations are restatements of the same teaching with direction not shown; the speaker type "apostle" and the chapter synopsis's "until he comes" are corrected. Added from the LXX and Apocrypha (CCAT Rahlfs): the idiom περιπατεῖν/πορεύεσθαι ἐν ἀληθείᾳ (4 Kgdms 20.3; 3 Kgdms 2.4; Ps 85.11; Isa 38.3; Prov 28.6; Tob 1.3; 3.5) and χαίρειν as spoken greeting (Tob S 5.10; letter openings in 1-2 Macc, 1 Esdr).
