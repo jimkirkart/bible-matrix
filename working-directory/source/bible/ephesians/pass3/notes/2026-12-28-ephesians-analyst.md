@@ -189,3 +189,9 @@ word-senses.jsonl holds 29 records. Senses that rest on outside witnesses of the
 ## Step 6 (done): synopses
 
 synopses.jsonl holds 73 new versions: 47 passages, 19 sections, 6 chapters and the book. Each is appended to its unit's log; the Pass 2 versions stay in the matrix. Choices: (1) the synopsis of 5.22-24 states the verb 'submit', which the Greek of 5.22 takes from 5.21, so that the wife's submission is read inside the submission of all to one another; (2) ἐν πνεύματι in 5.18 is rendered 'by the Spirit' (word-senses), where Pass 2 left the Greek standing; (3) 1.11 is rendered 'made God's own portion', with the alternative handed on; (4) 5.33 keeps 'fear', not 'respect'; (5) each passage synopsis states what the unit shows of God and of man, and names only concepts the wording shows.
+
+## Step 7 (done): corrections and matters handed on
+
+corrections.jsonl holds 10 records: three on the Pass 2 structures (the inclusio of 2.1-10 wrongly includes Eph.2.4a; the περιπατέω 'refrain' is a key word; the note on 1.19/6.10 does not name its words) and seven on claims (the person of the verbs in 1.3a, 1.7a, 3.20a, 4.14a, where Paul writes 'we' and 'us'; the citations of 4.8 and 5.31 named as Scripture; 'love with faith' in 6.23). Claims I found right I did not record. Corrections to links are in links.jsonl, not here.
+
+handed-on.jsonl holds 19 matters for the council: the signature on the reference of facts; the direction of links with Colossians, Philippians, Philemon and 1 Peter; the 'we' of 1.12; ἐκληρώθημεν; 1.23; 2.2; the prophets of 2.20; 3.18; 4.9; the source of 5.14; 5.26; 6.2; the land clause of 6.3; the evil day; ἔχθρα in 2.14; ἐν πνεύματι; the form of the citation in 4.8; Wisdom 5.17-20; ἀνακεφαλαιόω and κεφαλή.
