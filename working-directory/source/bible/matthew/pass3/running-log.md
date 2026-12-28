@@ -48,3 +48,13 @@ Corrections to Pass 2 notes found in the course of this step: in Rahlfs, Hos 6:6
 Missing links added, among them Ps 37:11 at 5:5; Mal 3:1 with Exod 23:20 at 11:10; Ps 118:25-26 at 21:9; 1 Sam 21, Num 28:9 and Hos 6:6 at 12:3-7; Gen 37:20 at 21:38; Jer 12:7 at 23:38; Isa 13:10 at 24:29; Ps 22:8 at 27:39; Dan 6:18 at 27:66; Dan 10:6 at 28:3; Hag 1:13 at 28:20; Exod 4:20 at 2:21. No link is called an explicit citation unless the text says it cites.
 
 Queued: Revelation queue.jsonl, Rev.6.12a>L2, with the kind changed from "parallel account" to "allusion" (shared source Isa 34:4).
+
+## 2026-12-28, step 5: word senses (matthew-analyst)
+
+word-senses.jsonl has 28 records. Each gives the occurrences in exact words, the sense judged, the reason from the book's own usage, and the records it rests on. Usage was checked in the library copies of Abbott-Smith, LSJ (letters epsilon and pi), Rahlfs (CCAT) and Whiston's Josephus. The Apocrypha and Pseudepigrapha were read only from the branch, as evidence of usage (Jdt, 2 Macc, Tob, Sir, Wis, 1 Macc, 1 Enoch).
+
+Settled in this step: ἀπάγχομαι is used in the Hebrew-canon books of the Greek Old Testament only at 2 Sam 17:23 (Ahithophel), with Tob 3:10 besides. That answers the step 4 question about link Matt.27.3a>L2 within the Greek Scriptures. παλιγγενεσία has its citation (LSJ; Josephus AJ 11.3.9), which expr.21 had marked as needed. The eye of 6:22-23 is read through the book's own ὀφθαλμὸς πονηρός at 20:15 and the Hebrew idiom of the good and evil eye (Deut 15:9; Prov 22:9; 28:22).
+
+Left open: ἐπιούσιος (derivation); βιάζεται (passive or middle); the referent of ταύτῃ τῇ πέτρᾳ; masculine or neuter τοῦ πονηροῦ in 6:13; whether πάντα τὰ ἔθνη includes Israel; the ἔθνος of 21:43; the least brothers; the prophetic word behind Ναζωραῖος; the date of the Parables of Enoch.
+
+Correction to my own step 3 record: Matt.P3.expr.03 sends the reader to reading.12 for 24:34, but the right record is reading.08. It is recorded in corrections.jsonl, and the earlier record is not overwritten.
