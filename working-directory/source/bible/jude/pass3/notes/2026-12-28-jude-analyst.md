@@ -224,3 +224,17 @@ Notes on the far passages, each read in its own context once:
 - Ezek 34:1-10 was read by Pass 2 at both ends and I reread it: the shepherds feed themselves and not the flock; the LORD will take the flock from their hand.
 
 No later book of Scripture takes up Jude in a way the reference of facts can order: every New Testament book overlaps Jude. Nothing is queued on another book.
+
+## Step 5: word senses
+
+I recorded 35 word senses in word-senses.jsonl. Each is decided from its context in Jude and checked against the LXX (CCAT Rahlfs, read verse by verse) and Abbott-Smith. These are the decisions that matter for the argument:
+- τηρέω has two senses, used in deliberate play: holding to (6a, 21) and holding in custody or reserve (1, 6b, 13). φυλάσσω (24) closes the series (sense 1).
+- πίστις in 3 and 20 is the content believed (sense 2). προγράφω is 'written of beforehand' (sense 3). ἀρχή is the angels' assigned rule (sense 4).
+- τούτοις in 7 refers back to the angels of 6 by gender (sense 5). The identity of the sin is still handed on.
+- ἐνυπνιαζόμενοι is claimed dreams as in Deut 13 and Jer 23. Isa 56:10 shows the other sense exists, so this is not certain (sense 7).
+- δόξαι are angels. κυριότης is unsettled (sense 8, H-Jude-06).
+- διακρινομένους in 22 is unsettled between 'doubting' and 'disputing' (sense 9, H-Jude-07).
+- σπιλάδες is more likely 'reefs', with 'stains' possible (sense 13). πνεῦμα in 19 is the Holy Spirit (sense 19). ἀγάπη θεοῦ in 21 is God's love (sense 20).
+- ἄμωμος is the sacrificial word (sense 25). The dative in 1 is more likely 'for' Jesus Christ (sense 33). ἅπαξ in 5 depends on the text (sense 35).
+
+Dropped: I did not record a 'second death' sense for δὶς ἀποθανόντα, or an angelic sense for ἀστέρες, because the text does not state either.
