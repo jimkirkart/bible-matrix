@@ -194,3 +194,20 @@ Appended: synopses.jsonl (48: 30 passages, 12 sections, 5 chapters, the book). E
 corrections.jsonl (11): four status changes in the Pass 2 structures (3:4-10 panels, 1:6-2:1 triad, the 1:1-3/5:20 frame, the 4:1-6 frame), one addressee (4:13-16), notes on two claims (5:16; 2:5), three Pass 2 synopses (chapter 2; 5:18; 3:9) and the book synopsis. handed-on.jsonl (19): H-1Jn-01 to H-1Jn-19, each with my position, the support and what would settle it. The text-critical question at 2:20 (H-1Jn-19) and ἱλασμός (H-1Jn-17) were added at this step; H-1Jn-16 records that I verified but did not sign the fact for 1 John in the reference of facts.
 
 Correction to the record of step 6, made after the step 7 commit. In preparing step 7 I changed four of my version 1 synopses in place, which the brief forbids. I restored the version 1 records exactly as committed in step 6 and appended the changed texts as version 2 records with the reason for each change (3:19-22; 5:16-17; chapter 2; the book). On rereading I appended version 2 also for 3:4-6, 3:7-10, section S5 and 5:18-20, because version 1 decided questions I have handed on ('go on sinning' for the present tense; the capital for the keeper of 5:18; 'He' for οὗτος in 5:20). synopses.jsonl now holds 56 records: 48 version 1 and 8 version 2.
+
+## Step 8. Concepts compiled for the council
+
+I reread these notes in full, the running log, and my records, before compiling. concepts.jsonl holds 30 concepts, each with its terms and senses, what it includes and excludes, every passage of the book where it appears with the basis (names, describes or shows) and the wording, its connections to other concepts and to other Scripture with the wording, and its containing or contained concepts. Every 1 John span was checked by script against the SBLGNT text (240 spans, no mismatch); quotations of John, Matthew and Mark against the compact texts, and of the Septuagint against CCAT Rahlfs.
+
+Three concepts are stated in one place only, and the places elsewhere that take them up are given: sin unto death (5:16-17), the day of judgment (4:17-18), the true God and the idols (5:20-21).
+
+Ideas of my first reading that I do not compile as concepts of their own, and why:
+- "Joy made complete" (1:4) is stated once, as the end of fellowship; I record it within fellowship (1John.P3.concept.4), not as a concept of the book.
+- "The two messages" (ἀγγελία, 1:5; 3:11) is a feature of design, recorded in structure.jsonl, not an idea.
+- Cain (3:12) is a referent and a pattern within love of the brother and its contrary (1John.P3.concept.7), not a concept by itself.
+- The three of 2:16 belong to the world (1John.P3.concept.15); the letter does not return to them.
+- Walking as He walked (2:6) and purifying oneself as He is pure (3:3) are recorded within keeping His commandments and within the hope of His appearing; neither is returned to.
+- "Having the Father and the Son" (2:23; 5:12) is recorded within confession (1John.P3.concept.19), since the letter makes it the outcome of confessing or denying the Son.
+- The manifestation of love (4:9) is recorded under both the manifestation of the Son and God is love, because the text joins them; I did not make it a third concept.
+
+Prayer at the close of the book: I gave thanks to the Father for His word and asked that what I have recorded be kept from error, that my mistakes be found and corrected by those who follow, and that the work serve to make His meaning plain, in the name of Jesus.
