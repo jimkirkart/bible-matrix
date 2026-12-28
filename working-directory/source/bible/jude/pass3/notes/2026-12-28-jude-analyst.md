@@ -206,3 +206,21 @@ Notes on judgements made in step 3:
 - The Greek of 1 En 12:4 (Charles, App. I) reads «οἵτινες ἀπολιπόντες τὸν οὐρανὸν τὸν ὑψηλόν, τὸ ἁγίασμα τῆς στάσεως τοῦ αἰῶνος, μετὰ τῶν γυναικῶν ἐμιάνθησαν». Jude's «ἀπολιπόντας τὸ ἴδιον οἰκητήριον» (6) and «σάρκα μὲν μιαίνουσιν» (8) share the verbs ἀπολείπω and μιαίνω with it. This is evidence of the language in which the angels' sin was told in the period. It is not a link to Scripture.
 - I did not make a link for any image that Scripture uses commonly (fruitless trees, uprooting, eternal fire), only for images whose combination of elements is particular to one passage and is applied to persons in both (Ezek 34:2; Prov 25:14; Isa 57:20).
 - For the doxology I recorded the near ideas of Ps 121:3 (the keeper of the foot) and Isa 43:11; 45:21 (God alone Saviour) as observations, not links: the wording is not taken up.
+
+## Step 4. Links evaluated and made
+
+Existing links in which Jude is the later text: 25. Of the 14 to the Old Testament, 11 hold, 2 are completed (Jude.1.5a>L1 Num 14:11-12; Jude.1.14b>L2 Deut 33:2) and 1 is corrected (Jude.1.8b>L2, Deut 34:5-6, retyped as callback). The 11 with 2 Peter are kept as parallels without direction (reference of facts: overlap; neither text names the other). None is removed.
+
+Added: 4 links (Jude 9 / Zech 3:1-2, restored; Jude 9 / Dan 10:13; Jude 12 / Prov 25:14; Jude 13 / Isa 57:20). Recorded as observations, not links: 15 (links.jsonl Jude.P3.obs.1-15).
+
+Notes on the far passages, each read in its own context once:
+- Zech 3:1-5 (WLC; Rahlfs). The vision of Joshua the high priest before the angel of the LORD, the satan at his right hand to accuse him. The LORD rebukes the satan, calls Joshua a brand plucked from the fire, and has his filthy garments removed, 'I have taken your iniquity from you'. The rebuke is the LORD's, spoken on behalf of the accused; the rescue from fire and the removal of defilement are the LORD's acts. Read once for Jude 9 and Jude 23.
+- Dan 10:12-14, 20-21; 12:1 (WLC; Theodotion). The heavenly messenger is opposed by the prince of the kingdom of Persia; Michael, one of the chief princes, comes to help; Michael is 'your prince'; at the time of the end Michael the great prince stands over the people.
+- Deut 33:2-5 (WLC; Rahlfs). Moses' blessing opens with the LORD coming from Sinai, shining from Seir, and coming from holy myriads, with a fiery law at His right hand. The coming is to give the law and to be king in Jeshurun. Jude's prophecy uses the language of this coming for the coming to judge.
+- Deut 34:5-6. Moses died by the word of the LORD; He buried him in the valley in Moab; no one knows his grave to this day.
+- Prov 25:14, within the proverbs of Hezekiah's men (25:1): clouds and wind and no rain, a man who boasts of a gift that is false.
+- Isa 57:14-21. The LORD revives the humble and contrite; the wicked are like the tossing sea that cannot rest, whose waters cast up mire and mud; 'there is no peace, says my God, for the wicked'.
+- Num 14:11-12 (in 14:1-35). The LORD's complaint that the people will not believe in Him despite all the signs, and His word to strike and destroy them (Rahlfs «ἀπολῶ»); the sentence of 14:26-35 that their bodies will fall in the wilderness, all who grumbled.
+- Ezek 34:1-10 was read by Pass 2 at both ends and I reread it: the shepherds feed themselves and not the flock; the LORD will take the flock from their hand.
+
+No later book of Scripture takes up Jude in a way the reference of facts can order: every New Testament book overlaps Jude. Nothing is queued on another book.
