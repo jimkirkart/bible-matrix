@@ -226,3 +226,7 @@ Findings from period usage that bear on meaning:
 - αὐθέντης (Wis 12:6, perpetrator, murderer) and αὐθεντία (3 Macc 2:29, authority, status) show the range of the family; the verb itself is not in the Greek Old Testament. 2:12 αὐθεντεῖν is left undecided between neutral and negative force.
 - πορισμός in Wis 13:19; 14:2 is material gain, and in 14:2 the desire for gain is a motive of idolatry. 1 Tim 6:5-6 takes the word of material gain and turns it.
 - εὐσέβεια in the Greek Old Testament stands beside or for the fear of the Lord (Prov 1:7; Isa 11:2).
+
+## Step 6. Synopses
+
+synopses.jsonl: 43 new versions (30 passages, 12 sections, the book), each with the Pass 2 version beside it as the previous entry of its log. The chapter synopses of the matrix are not units of the brief and were left as they are. Each synopsis states its subject first; where the text leaves a matter open (2:15), the synopsis says so rather than choose. The concepts each synopsis names are the concepts compiled at step 8.
