@@ -116,3 +116,11 @@ Far ends read in context: John 10:17-18; 12:49-50; 13:31-35; 14:15-17, 21, 23; 1
 Results (`links.jsonl`, 13 records): 8 links hold (the restatements shared with 1 John, direction not shown); 3 corrected (2John.1.4a>L4 and >L5 to John 13:34 and 15:12, retyped as taking up Jesus' commandment; 2John.1.9a>L1 to 3 John 1:5-8, retyped and completed); 2 removed (2John.1.12a>L0 and >L1, the shared expression "joy made full"); 1 added (2John.1.1a>P3-L1 to John 14:16-17); 6 observations recorded as not links (John 14:15, 21; John 10:18 and 12:49; Mark 13; Deut 13; Matt 10 / Luke 10; 1 Pet 5:13). Queued: on 1 John, the links held in both directions; on 3 John, the link held in both directions and the three formula links.
 
 No later book is shown to take up 2 John, so no link was queued for the recursive re-reading on a later passage. Revelation 2:2, 2:20, 2:24 (testing false apostles; tolerating a woman who teaches and leads astray; "this teaching") stand near 2 John 7-11 in thought, but the wording shares only common words and the order of writing overlaps (Revelation AD 81-96; 2 John AD 30-117); no link and no reading recorded.
+
+## Step 5. Word senses
+
+`word-senses.jsonl`, 23 records. Rare or idiomatic words checked against the writings of the period (Rahlfs LXX and Apocrypha, CCAT text in the library): περιπατεῖν / πορεύεσθαι ἐν ἀληθείᾳ (4 Kgdms 20:3; 3 Kgdms 2:4; Ps 85:11; Isa 38:3; Prov 28:6; Tob 1:3; 3:5), χαίρειν as spoken greeting (Tob S 5:10; letter openings in 1-2 Macc and 1 Esdr), μισθὸς πλήρης (Ruth 2:12), στόμα πρὸς/κατὰ στόμα (Num 12:8; Jer 39:4; 41:3 LXX). The library holds the Greek for these, so the evidence rests on the original-language wording. I did not open the apocrypha-pseudepigrapha branch: the Rahlfs text in the library gave the Greek of Tobit and Maccabees, which is what the usage needed. Undecided senses kept undecided: ἐν ἀληθείᾳ at 1.1; ἐν αὐτῇ (1.6); ἐρχόμενον (1.7); ἡ διδαχὴ τοῦ Χριστοῦ (1.9); οἰκία (1.10); πρεσβύτερος (1.1); what ὅτι (1.7) grounds.
+
+## Step 6. Synopses
+
+`synopses.jsonl`: 5 passages, 2 sections, the chapter and the book (9 records), each appended as the Pass 3 version; the Pass 2 versions stay in `pass2/work/synopses.json` and the compact matrix.
