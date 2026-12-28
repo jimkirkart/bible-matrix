@@ -134,3 +134,7 @@ The Philippians removals: I first wrote that the reference of facts places Phili
 ## Step 5. Senses the records rest on
 
 Twenty judgements of sense, nine of them left undecided with the reasons (δικαιοσύνη θεοῦ at 1:17; πίστις Ἰησοῦ Χριστοῦ; ἱλαστήριον; τέλος; περὶ ἁμαρτίας; coals of fire; ἐκ πίστεως εἰς πίστιν; πρῶτον; ἐπίσημοι). For usage I read Sirach 4:5, 19:17, 38:12 (δὸς τόπον), 4 Maccabees 17:22 (ἱλαστήριον) and Wis 15:7 (the potter) in Rahlfs (CCAT), which holds these books in Greek; they are evidence of usage only. I did not need the apocrypha-pseudepigrapha branch, since the Greek of these books is in the library. For the idiom of coals of fire I found no usage that settles it: citation needed. In links.jsonl the observation records now carry their own numbers (Rom.P3.obs.26-30), and the added link for 16:25-27 is Rom.16.25a>P3.25 on the proposed passage.
+
+## Step 6. Synopses
+
+New synopses for every passage of the matrix (139), for the proposed passage Rom.16.25a, for the 27 sections and for the book: 168 records in `synopses.jsonl`, appended as Pass 3 versions. Sections Rom.S25 and Rom.S27 are given the range to 16:27 so that they include the doxology. Where the text leaves a matter open (the ἐγώ of 7:7-25; the referent of 9:5; ἱλαστήριον; περὶ ἁμαρτίας; τέλος) the synopsis says so in a separate sentence and does not decide it. The 9:27 synopsis keeps the text's "the remnant will be saved" and does not add "only".
