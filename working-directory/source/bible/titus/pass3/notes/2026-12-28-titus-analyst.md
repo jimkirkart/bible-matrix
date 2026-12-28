@@ -138,3 +138,18 @@ Records written: structure.jsonl (11: ten findings and one observation), express
 - Structure. No passage or section boundary of the matrix is wrong in my reading. 2:15 and 3:8 stand as their own passages, as the hinges after the two grounds. The Pass 2 doubts about 1:10-16 and 2:1-10 are answered by the sections S4 and S6, which already gather those passages. I recorded the frame of the hope of eternal life, the three Saviour pairs, the two parallel grounds with their charges, the two appearings, the elder set against the opponent, truth against lie, the refrain of good works with its single antithesis, the σωφρ- correspondence between instruction and ground, the reversal of ἀρνέομαι, and subjection against insubordination. Purity against defilement (1:15 and 2:14) is held as an observation.
 - Readings. Every reading concerns Titus taking up earlier Scripture. I found no later book that takes up Titus in its wording. Only Revelation follows Titus without overlap in the reference of facts, and it does not take up Titus. So the field "what later Scripture discloses" is empty in each record. That is a valid result.
 - Sources consulted for language and culture only: Abbott-Smith (library clone), for προΐστημι, περιούσιος, φιλανθρωπία, ἐπιφάνεια, λουτρόν, παλιγγενεσία, αἱρετικός, φρεναπάτης, ἐπιστομίζω, ἀψευδής and πιστός. Clement of Alexandria, Stromata 1.14 (ANF, New Advent; downloaded and added to the library index), for the attribution of the Cretan line to Epimenides. Dodd's 1755 Hymns of Callimachus (archive.org OCR; downloaded and added to the index), for the line in Callimachus, Hymn to Zeus; its Greek OCR is unreadable, so citation of the Greek is needed. Rahlfs' LXX (CCAT) for every Greek Old Testament wording, including the Apocrypha (Wisdom, 2-3 and 4 Maccabees, Sirach) for usage.
+
+## Step 4. The links
+
+links.jsonl holds 36 records:
+- one record listing the 12 links that hold, all to 1 or 2 Timothy, with direction undecided;
+- 13 links completed: the far-end edition named as Rahlfs with its wording checked, the agreement of the wording with the Hebrew or the Greek recorded, the direction stated from the reference of facts, or the justification set on firmer wording;
+- 4 links removed: Titus.1.10a>L0, and Titus.3.8a>L1, L2 and L3;
+- 5 links added: 1 Timothy 3:2-4 (restored), Isaiah 29:13, Deuteronomy 26:18, Joel 3:1, and 1 Corinthians 6:9-11;
+- 13 observations, which are not links.
+
+The far ends were read in their own contexts: Psalm 130 (LXX 129); Ezekiel 37:21-28 and 36:24-28; Exodus 19:3-6; Deuteronomy 7:6-8, 14:1-2 and 26:16-19; Isaiah 29:13-14 and 52:3-6; Joel 3:1-2; Romans 2:17-24, 3:21-26, 13:1-7 and 14:13-23; 1 Corinthians 4:1-5 and 6:9-11; Galatians 1:3-5; Ephesians 2:1-10 and 5:25-27; 1 Timothy 1:3-7, 1:12-17, 2:5-7, 3:1-7, 4:6-16 and 6:1-2; 2 Timothy 1:8-12, 2:22-26 and 4:1-5.
+
+No later book takes up Titus in a way that needs a link queued on it, so nothing is written to another book's queue. The incoming links that other books hold to Titus are dealt with in handed-on.jsonl.
+
+On direction: I judged Ephesians to precede Titus on the reference's own bases (custody, then release). That basis is recorded in each link so that it can be tested.
