@@ -170,3 +170,5 @@ No idea from the earlier notes was included without my own reading confirming it
 ## Prayer at the close
 
 At the close of the book I prayed to the Father, in the name of Jesus, with thanksgiving for His word and for this letter, that His name be hallowed, that He forgive every error in this work and keep it from altering or misrepresenting His word, that what remains uncertain be settled rightly by those who review it, and for deliverance from evil.
+
+After step 8: on the 3 John analyst's queued request, link 2John.1.9a>L1 (to 3 John 1:5-8) was removed and kept as observation 2John.P3.obs.07; reason in running-log item 18.
