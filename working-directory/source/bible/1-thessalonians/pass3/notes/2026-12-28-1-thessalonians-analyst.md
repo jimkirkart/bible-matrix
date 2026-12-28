@@ -202,3 +202,7 @@ word-senses.jsonl: 35 records. Usage was read in the CCAT Septuagint and the Apo
 ## Step 6. Synopses
 
 synopses.jsonl: 32 records (21 passages, 10 sections with the two corrected ranges, 1 book), each marked "Pass 3 v1". The file is the synopsis log of this pass; the Pass 2 versions stand in pass2/work/synopses.json and are not changed. The one-sentence synopsis of the book is left to the synthesis, which writes it in the light of the whole.
+
+## Step 7. Corrections and matters handed on
+
+corrections.jsonl: 11 records (speaker of 3.6a; the Pass 2 book synopsis, which gave the raising of the dead to Jesus; three Pass 2 structure records; the ranges of S6 and S10; the misplaced incoming links on 5.16b; the self-contradictory 4.3b>L0; two claims). handed-on.jsonl: 13 matters. The fact of the date of 1 Thessalonians was verified from the text; I did not write a signature into the facts file, because my assignment limits my writing to this folder and the queues and logs of other books; the matter is handed on.
