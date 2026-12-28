@@ -142,3 +142,24 @@ New synopses for every passage of the matrix (139), for the proposed passage Rom
 ## Step 7. Corrections and matters handed on
 
 Thirteen corrections to other fields of the matrix (`corrections.jsonl`): the missing doxology and its passage, the chapter 16 summary and section ranges, Pass 2 synopses of 9.4a, 9.27a, 3.21b and the book, the speaker field of the passages of 7:7-25, a misspelt link kind, wrong far-end verses, the far end of 10:21, and the Pass 2 note on Isa 40:14. Eighteen matters handed on (`handed-on.jsonl`). On the reference of facts I did not sign the Romans entry: the brief confines my writing to the book's folder, and I hand the question on.
+
+## Step 8. Concepts compiled for the council
+
+I reread all my notes and compiled 24 concepts in `concepts.jsonl`. Ideas from the first list (1.4) that I left out, with the reason:
+
+- The olive tree and grafting; the stone of stumbling; the potter: images, recorded in `images.jsonl`; the ideas they carry are in concepts 12 and 13.
+- Boasting excluded; reckoning (λογίζομαι): parts of concept 2, not ideas of their own in this book.
+- Slavery and freedom: the image of 6:15-23 (images.jsonl); the idea is concept 8 with concept 5.
+- Creation's bondage and liberation; the redemption of the body: contained in concept 11.
+- Provoking to jealousy; preaching and hearing; the word of faith near; calling on the name of the Lord: parts of concepts 13 and 15.
+- The kingdom of God (14:17): named once in Romans and used there to rank righteousness, peace and joy above food. Romans does not develop it, so I give it no record of its own; other Scripture takes it up widely, and the council can take it up from there.
+- The collection for the saints: an event, recorded in links and referents, not an idea that the text returns to as such. The principle of 15:27 (the Gentiles owe material service for spiritual things) is stated once.
+- Satan crushed under the feet (16:20): stated once; the link to Gen 3:15 is an observation only.
+- Mercy and hardening: concept 12.
+- The priestly service of the gospel and the offering of the Gentiles: concept 15.
+
+Earlier analysts' ideas taken in only where my reading confirmed them: the Pass 2 refrain of the three "gave them over" (contained in structure Rom.P3.struct.06) and the unit closures "through Jesus Christ our Lord" (Rom.P3.struct.04).
+
+## Close
+
+At the close of the work on Romans I prayed in the name of Jesus, with thanksgiving, that God would forgive what I have done amiss, correct by others whatever I have recorded in error, and use what is true in this work to make his word plain and not to alter it.
