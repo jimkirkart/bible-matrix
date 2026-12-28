@@ -267,3 +267,26 @@ Two corrections I had drafted were withdrawn on rereading. The claim of 1.10a ('
 Nineteen matters are handed on in `handed-on.jsonl`. They include the five undecided senses; 3:20; the Israel of God; the end of the speech to Cephas; the people at Antioch; the correlation with Acts; the direction of links against the overlapping letters; the kind 'restatement by the same author'; James and Gen 15:6; the angels at Sinai; the scope of 'us'; 6:13; and the signature on the reference of facts, which I did not add because the brief does not permit me to write there.
 
 The readings file was corrected at the same time: two sentences said that Romans 'later' repeats Galatians, and the word was removed.
+
+## Step 8. Concepts compiled for the council
+
+I reread all my notes and every record file before compiling. Thirty-eight concepts are in `concepts.jsonl`. Each gives its terms in the text, what it includes and excludes, every place in the book with its exact words, how the author takes it up, other Scripture, and what it contains or belongs to.
+
+Ideas from my first reading (1.4) that were merged or dropped, and why:
+
+- The hope of righteousness is kept within justification (5:5 is its one place).
+- Inheritance of the kingdom of God is kept within inheritance, because 5:21 names the kingdom as what is inherited.
+- God as Father is kept within the sending of the Son and of the Spirit. In Galatians the Father is named as the one who raises, wills, sends and is addressed, and those acts belong to that concept.
+- The fullness of time is kept within the periods of God's dealing.
+- The present evil age and the world are kept with new creation, because the letter sets them against each other as its frame.
+- The law of Christ is kept as its own record, but it is marked as belonging to love, because 6:2 joins it to bearing burdens as 5:14 joins the law to love.
+- Dropped: Arabia (1:17; 4:25). It is a referent, and the text does not make it an idea.
+- Dropped: the στοιχ- words. Their likeness is an observation on wording, not an idea.
+- Dropped: the autograph (6:11). It is an epistolary convention.
+- Dropped: allegory as a method (4:24). The word is stated once, and the book does not teach it as an idea; the sense is recorded in the word senses.
+- Dropped: the eye illness. The text does not state it.
+- Added on rereading: zeal for the ancestral traditions (1:14). The word senses refer to it, and Num 25:11 and Phil 3:6 take up the idea.
+
+## Prayer at the close of the book
+
+At the close of the work on Galatians, prayer was made at 02:25 UTC. I prayed that what is recorded here may state truly what God has said in this letter, and that every error in it may be found and corrected.
