@@ -151,3 +151,13 @@ The speaker is Peter throughout, in the first person singular only at 2:11, 5:1,
 After the notes above were written I read the Pass 2 notes, the Pass 2 entries (with their uncertainties and observations), the Pass 2 review in outline, the outbound notes and rejected candidates, the Pass 1 audit, the authorship record and the book's queue. Each disagreement and distinction is appended to `running-log.md` (17 points). The most consequential: two Pass 2 links (Isa 53:5; Isa 8:12) never reached the live matrix; the frame of the letter is election in exile (ἐκλεκτοῖς ... διασπορᾶς / ἐν Βαβυλῶνι συνεκλεκτή), not the letter formula; and several links Pass 2 held as observations are demonstrated by their wording (Ps 110:1; Isa 11:2; Ezek 34:16; Ezek 9:6), while others not recorded at all are added (Isa 52:3; Gen 23:4; Ps 39:13; Prov 24:21; Prov 3:25).
 
 Tools for checking wording, kept outside the repository in /home/user/scratch/1-peter/: lxx.py (prints CCAT Rahlfs verses in Greek from the betacode files), txt.py (prints verses from site/data/text), pid.py (finds the matrix passage that holds a verse). They locate and print text only.
+
+## Step 3. The new layer recorded
+
+Written: structure.jsonl (20 records), expressions.jsonl (38), titles.jsonl (19), images.jsonl (26), referents.jsonl (33), readings.jsonl (22). Every 1 Peter span in these files was checked against the SBLGNT text of the matrix by a wording check (scratch check.py): no mismatches remain. Old Testament wording was read from CCAT Rahlfs and WLC in each place cited.
+
+Judgements made in this step that bear on later steps:
+- No passage or section boundary of the matrix is wrong (struct.20).
+- The frame of the letter is election in exile (struct.1); the three parts are marked by Ἀγαπητοί and the doxologies (struct.2).
+- 3:19-20 and 4:6 are left uncertain as to the spirits and the dead. I record what the wording favours: in 3:19 spirit-beings, and a going of the risen Christ (πορευθείς in 3:19 and 3:22); in 4:6 believers who heard the gospel and have died. The outside readings (1 Enoch as a writing of the period; Heiser; Augustine; the descent tradition) are recorded with their sources, and those not in the library are marked citation needed and unread.
+- 1 Enoch: only R. H. Charles 1912 (OCR, with the Greek of the Gizeh text in the appendix) and the project's English 1En.js are held. The Greek word for the prison of the watchers is δεσμωτήριον (10:13; 21:10), not φυλακή.
