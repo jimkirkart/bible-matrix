@@ -37,3 +37,7 @@ Earlier notes read after my own step 1 notes were written: pass2/work/notes.md, 
 15. **2:5-11 and 1 Corinthians 5:1-5.** Pass 2 noted that the text does not say whether the offender is the man of 1 Corinthians 5. I agree. 7:12 speaks of "τοῦ ἀδικήσαντος" and "τοῦ ἀδικηθέντος", a wrong done to a person, which 1 Corinthians 5:1 does not describe. The identification is an outside reading and is not recorded as a link.
 
 16. **The authorship record's partition hypotheses.** Pass 2 did not bring them to the reading. I agree. The wording joins 7:5 to 2:13 deliberately (ἄνεσις, Macedonia, Titus), and 6:13 / 7:2 join around 6:14-7:1 with the appeal to widen the heart (πλατύνθητε / Χωρήσατε). I record what the arrangement does as it stands (structure.jsonl).
+
+## 2026-12-28, Acts analyst (Pass 3 book analyst): entries queued on this book
+
+4 entries queued in `queue.jsonl`. Each concerns a matrix link from this book to Acts. Acts is the later book (for Luke, by the testimony of Acts 1.1), so these links point from the earlier book to the later one. Each entry asks for the link to be removed here, and says where the relation is now held from Acts: as a link already in Acts, as a link added there in Pass 3, or not at all where no shared wording was found.

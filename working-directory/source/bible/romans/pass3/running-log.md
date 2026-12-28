@@ -24,3 +24,7 @@ Earlier notes read: `pass2/work/notes.md`, `pass2/work/outbound-notes.jsonl`, `p
 ## 2026-12-28 · romans-analyst · step 4: correction of my own entry 4
 
 Entry 4 above says that the reference of facts places Philippians later than Romans. It does not: it gives Romans AD 55-58 and Philippians AD 57-62, which overlap. I therefore do not remove Rom.11.1a>L4 and Rom.16.17a>L1 on the ground of direction. I remove them on the ground of the kind of relation (Paul's self-description, as at 2 Cor 11:22; a shared word, κοιλία), and say so in `links.jsonl`. Acts (AD 62-64) and 2 Timothy are later than Romans without overlap, so the removals of Rom.15.25a>L2, Rom.16.3a>L1 and Rom.16.3a>L2 stand on direction. The order of Galatians, 1-2 Corinthians and Philippians relative to Romans is handed on.
+
+## 2026-12-28, Acts analyst (Pass 3 book analyst): entries queued on this book
+
+2 entries queued in `queue.jsonl`. Each concerns a matrix link from this book to Acts. Acts is the later book (for Luke, by the testimony of Acts 1.1), so these links point from the earlier book to the later one. Each entry asks for the link to be removed here, and says where the relation is now held from Acts: as a link already in Acts, as a link added there in Pass 3, or not at all where no shared wording was found.

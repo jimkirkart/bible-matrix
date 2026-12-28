@@ -31,3 +31,7 @@ The earlier notes read, after my own first reading was written (`pass3/notes/202
 12. **Luke 23:43 σήμερον.** Pass 2 does not discuss the punctuation. I record that the book's use of σήμερον with an announced act of salvation (2:11; 4:21; 19:5, 9) supports joining it to ἔσῃ.
 
 13. **Reference of facts, signatures.** The Pass 3 instructions direct an analyst who uses a fact with fewer than ten signatures to verify it and append a signature. I verified the Luke entry (AD 30-64, before Acts by Acts 1:1) and the rule that every Old Testament book precedes every New Testament book (Luke 24:44; Rom 3:2; 2 Tim 3:15), and found them right. My brief directs me to write only in Luke's folder, so I have not written in `facts/order-of-writing.json`. I record the verification here and hand on the signature (handed-on.jsonl).
+
+## 2026-12-28, Acts analyst (Pass 3 book analyst): entries queued on this book
+
+11 entries queued in `queue.jsonl`. Each concerns a matrix link from this book to Acts. Acts is the later book (for Luke, by the testimony of Acts 1.1), so these links point from the earlier book to the later one. Each entry asks for the link to be removed here, and says where the relation is now held from Acts: as a link already in Acts, as a link added there in Pass 3, or not at all where no shared wording was found.
