@@ -153,3 +153,9 @@ Fifty synopsis versions written in synopses.jsonl: 29 passages, 15 sections, 4 c
 Two statements were drafted and dropped before writing. (1) That the growth formula of 1:6, 10 echoes Gen 1:28: the Greek of Gen 1:28 has αὐξάνεσθε καὶ πληθύνεσθε, not καρποφορέω, and no record of this pass supports the echo. (2) That 1:12-14 presents God as 'the God of the Exodus': Exod 6:6 shares ῥύομαι and the redemption word, but shared words do not make a link and no link or reading of this pass rests on it. The synopsis states only what the allotment words support (Col.ws.3).
 
 The Pass 2 synopsis of 1:9-14 is close to the text and its one point of care is the change from 'you' (1:12) to 'us' (1:13), which the new version keeps.
+
+## Step 7: corrections and matters handed on
+
+Thirteen corrections written in corrections.jsonl (Col.corr.1-13): two structure records of the matrix (the inclusio 2:6 / 4:5, where ἐν εὐχαριστίᾳ is at 2:7 and 4:2; the thanksgiving refrain, which wrongly includes Col.3.12a); the Pass 2 synopsis of 1:9-14 ('them' for the text's 'us'); the addressee of Col.2.1b (Laodicea is spoken of, not addressed); three claims that decide senses the text leaves open (2:15, 2:18, 2:23); the incoming links typed 'formula' (2 Thess 3:17, wrong direction as well; Phlm 1:17; Phlm 1:1); the Philemon record on Luke and Demas misplaced on Col.4.15a; the name-only incoming links; and a note on 2:6-7 as the heading of Col.S4. Link corrections are in links.jsonl and are not repeated.
+
+Twelve matters handed on in handed-on.jsonl (Col.ho.1-12). In ws.16 the reference was changed from Col.ho.5 to Col.ho.10 before this step was committed, so that Col.ho.5 is the 2:11 question only and Col.ho.10 the 2:18 question.
