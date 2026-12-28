@@ -151,3 +151,20 @@ Referents: Paul, Silvanus, Timothy, the church of the Thessalonians, the churche
 - The hearers had been taught by Paul in person about the man of lawlessness and the restrainer (2:5-6, "οἴδατε"). They knew what the restrainer was; later readers do not have that oral teaching. Nothing in the text supplies it.
 - The hearers had 1 Thessalonians, which told them that the day of the Lord comes as a thief (1 Thess 5:2) and that those in Christ will be gathered to meet the Lord (1 Thess 4:17). 2 Thessalonians corrects a claim that the day had already come, by naming what must precede it.
 - Later Scripture: 1 John 2:18, 22; 4:3 speaks of "antichrist" coming and many antichrists already; Revelation 13 describes a beast given authority, worshipped, working great signs that deceive (13:13-14), and 19:15, 20-21 the sword of his mouth. These are to be checked against the wording before any reading record is made. John 17:12 (ὁ υἱὸς τῆς ἀπωλείας, of Judas) is later by the reference of facts and uses the same expression.
+
+## Step 2. Earlier notes
+
+Read after the notes above: pass2/work (notes, review, rejected, outbound notes, units), the Pass 1 audit and speakers, the authorship record and its audit, and the compact matrix. Every disagreement and distinction is in `running-log.md` (entries 1-15 of 2026-12-28).
+
+Direction between the two letters to Thessalonica (they overlap in the reference of facts, AD 50-51 and 50-52). I judge 2 Thessalonians the later from its own wording. 2:15 speaks of a letter by which the readers "were taught". 3:17 "ἐν πάσῃ ἐπιστολῇ" presupposes more than one letter. 3:10-12 recalls the command that 1 Thess 4:11 records as already given. 1 Thessalonians names no earlier letter. Every link between the two therefore points from 2 Thessalonians to 1 Thessalonians. I verified the fact independently in this way. The reference of facts asks the analyst to add a signature, but my brief confines my writing to this book's folder, so I did not write in `working-directory/facts/`. The verification is recorded here and handed on (handed-on.jsonl) so that the signature can be added by whoever may write there.
+
+## Step 3. The new layer: working notes
+
+- Greek Old Testament wording was checked in Rahlfs (CCAT lxxmorph in the source library) with a script kept in /home/user/scratch/2-thessalonians/ (location and quotation only). Hebrew was checked in the compact texts of the Old Testament books (WLC).
+- Rahlfs Ps 78:6 reads "τὰ μὴ γινώσκοντά σε", not Swete's "ἐπεγνωκότα". Either way the verb differs from Jer 10:25 "εἰδότα".
+- Isa 66:6 has "φωνὴ ἐκ ναοῦ" / "קוֹל מֵהֵיכָל". I note this and do not connect it to 2 Thess 2:4: the wording does not demonstrate a relation.
+- Ezek 28:9 "ἐνώπιον τῶν ἀναιρούντων σε" supports reading Ezek 28 with 2 Thess 2:4 and 2:8 together.
+- Psalms of Solomon 17:11 "ὁ ἄνομος" (the foreign conqueror) and 17:24, 35 (Isa 11:4 applied to the son of David) are recorded as usage and outside reading only.
+- Later Scripture that may take up 2 Thessalonians: 1 John 2:18 and 4:3 ("ἠκούσατε ὅτι ἀντίχριστος ἔρχεται"), Rev 13:13-14 and 19:20 (signs that deceive), and 2 Pet 3:15-17 (Paul's letters on the day of the Lord, "δυσνόητά τινα", "πλάνῃ", "ἀστήρικτοι"). None of them takes up the wording of 2 Thessalonians in a way the text demonstrates. 2 Peter overlaps 2 Thessalonians in the reference of facts. No reading record of later disclosure is made; the matters are handed on and queued as observations.
+- Luke 21:8-9 ("Βλέπετε μὴ πλανηθῆτε ... Ὁ καιρὸς ἤγγικεν ... δεῖ γὰρ ταῦτα γενέσθαι πρῶτον") overlaps 2 Thessalonians in date and has the false claim that the time has come, the warning against deception and "πρῶτον". The wording does not show that either text takes up the other. Handed on with Matthew 24 and Mark 13.
+- No passage or section boundary of the matrix requires correction by the wording. I tested each, and no record is written for boundaries found sound.
