@@ -205,3 +205,13 @@ Points of judgement made at this step:
 - The uncertain expressions are left open with their reasons: μιᾶς γυναικὸς ἀνήρ; κρίμα τοῦ διαβόλου; τὴν πρώτην πίστιν ἠθέτησαν; χεῖρας ἐπιτίθει (5:22); διπλῆ τιμή.
 - 1 Tim 2:14 and Rom 5:14 are recorded side by side (readings 1Tim.rd.11), not harmonized.
 - Revelation's use of the double title of 6:15 for the Lamb is a disclosure of later Scripture, recorded apart from what the first hearers understood.
+
+## Step 4. The links
+
+Every outgoing link of the matrix in which 1 Timothy is the later text was evaluated, with the far end read in its own context (compact texts of the far books; the CCAT Rahlfs Greek for the Old Testament). The record is in links.jsonl: 22 links hold (one list record), 17 completed, 9 corrected one by one, 10 Titus parallels corrected as a group (direction not shown), 13 removed (12 pointing the wrong way to 2 Timothy or Revelation; their relations are held from the 2 Timothy end, except the one queued), 9 retyped as observations, 13 added (8 to other books, 5 within the book).
+
+The links added to other books: Rom 3:29-30 (one God, therefore God of the nations); 2 Cor 6:16 (the church as dwelling of the living God); 1 Pet 3:18-22 (parallel confession: flesh / spirit, proclamation, angels, ascent); Rom 14:6, 14 (nothing unclean, eaten with thanksgiving); Col 2:21-23 (rules of abstinence answered); Deut 19:20 (the rest will hear and fear); Rom 2:24 (the name of God blasphemed, in the wording of Paul's citation); Prov 30:8 (τὰ αὐτάρκη, in the Greek only, certainty "possible").
+
+Queued on 2 Timothy (`2-timothy/queue.jsonl`): 2 Tim 4:1 → 1 Tim 5:21 (the formula of solemn charge), and 2 Tim 4:1, 8 → 1 Tim 6:13-14 (the charge before God and Christ toward the appearing).
+
+Relations I perceived but did not make links, because the wording does not demonstrate them: Ezek 18:23 with 2:4; Jer 29:7 with 2:1-2; Job 9:33 with 2:5; Mal 1:11 with 2:8; Num 27:18 and Deut 34:9 with 4:14; Lev 19:32 with 5:1; Exod 20:12 and Mark 7:10-12 with 5:3-4; Neh 9:6 and 1 Sam 2:6 with 6:13; John 1:18 with 6:16; Eccl 5:18 with 6:17; Dan 4:37 (Old Greek only) with 6:15. All are in readings.jsonl as observations.
