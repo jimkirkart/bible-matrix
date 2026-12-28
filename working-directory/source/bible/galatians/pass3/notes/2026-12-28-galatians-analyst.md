@@ -242,3 +242,7 @@ For rare words and words that do not occur in the Greek Old Testament, Liddell-S
 The following are marked "citation needed", because no source for them is in the library: Heiser and other critical scholars on the στοιχεῖα as spiritual powers; Philo on Hagar and Sarah; the Greek and Roman law of guardianship and of adoption; extra-biblical uses of προσανατίθημι, ὀρθοποδέω and στοιχέω. No web fetch other than the LSJ files was made, and no 403 or security check was met.
 
 A span in the expressions file, written at step 3 with a note inside it ("three times"), was replaced by the three exact spans of Gal 2:16.
+
+## Step 6. Synopses
+
+New versions were written for the 54 passages, the 26 sections, the 6 chapters and the book: 87 in all, in `synopses.jsonl`. The Pass 2 versions stand in the matrix and are not overwritten. Each new version names what the unit discloses of God and of man, and each sentence puts its subject before its verb. Where the text leaves a matter undecided, the synopsis says so rather than choosing: the faith of or in Christ (2:16), 'God is one' in 3:20, and the Israel of God (6:16). Chains of clauses in the Pass 2 versions were broken into separate sentences. The Pass 2 synopses of 1.13a and 6.11a stopped at narrative; the new versions state what the narrative discloses. The Pass 2 book synopsis is accurate, but it does not name the sending of the Son and of the Spirit (4:4-6), the curse borne by Christ (3:13), or the new creation (6:15); the new version names them.
