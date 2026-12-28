@@ -472,3 +472,12 @@ Thirty words or phrases are recorded in word-senses.jsonl where the sense matter
 ## Step 6: synopses
 
 synopses.jsonl holds 373 new versions: 297 passages, 53 sections and subsections, 21 chapters, the book, and the book as a part of the whole of Scripture. Each record names the earlier version it follows (pass2/work/synopses.json and prep/matrix.md); no earlier version is changed. The Pass 2 synopses were single sentences of chained clauses; the new versions are written in short sentences, each with its subject first, and a script checked that no sentence opens with a subordinate clause and none runs past forty words (a check of form only, not of meaning). Each synopsis names only the concepts its passage shows; where a reading is undecided (1.5, 7.38, 8.25, 11.33, 19.13, 21.15-17) the synopsis says so or keeps to the words, and the note points to the word-sense or handed-on record. The whole-of-Scripture synopsis names only links that hold in links.jsonl; for 1 John and Revelation it states shared language and leaves direction to the link records.
+
+## Step 7: corrections and matters handed on
+
+corrections.jsonl holds 6 corrections to fields outside the links (the link corrections stand in links.jsonl): my own first Pass 3 synopses of 1:32-34 and four units above it, which gave 'Son of God' where the edition reads ὁ ἐκλεκτὸς τοῦ θεοῦ (second versions appended to the log; the first versions kept); sixteen narrated passages with the addressee 'None'; the spelling back-reference for back_reference; two Pass 2 synopses that decided or added what the text does not say (1:5 'overcome'; 2:23 'only because of signs'); and the claim of 19:13, which decided the construal of ἐκάθισεν.
+
+- Dropped from the corrections: the Pass 2 synopsis of 7:37-38 ('from the believer'). It follows the edition's punctuation, so it is not an error; the question of the agent is handed on instead (H-03).
+- The speaker field of narrated passages often names the chief speaker in the passage, not the narrator (29 passages). This is read as the matrix's convention, not an error, and is not corrected.
+
+handed-on.jsonl holds 23 matters, each with my position, its support and what would settle it.
