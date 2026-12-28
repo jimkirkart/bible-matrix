@@ -36,7 +36,7 @@ const others=b=>beside.filter(v=>v!==shown(b)&&has(v,b));
 const label=(v,b)=>v==='orig'?(isOT(b)?'Hebrew':'Greek'):SHORT[v]||'English';
 
 async function load(b,o){
- o.V=o.V||{};
+ o.V=o.V||{};if(!o.own)[o.own,o.notes]=await Promise.all([J('data/v/own.json'),J('data/v/notes.json')]);
  for(;;){
   const need=[shown(b),...others(b)].filter(v=>v&&v!=='orig'&&v!==site(b)&&!o.V[v]);
   if(!need.length)break;
@@ -52,20 +52,40 @@ function words(v,b,o,k,t){
   const bt=`<button class="w" data-eng="${b}|${k}">${esc(w)}</button>`;
   return after?`<span style="white-space:nowrap">${bt}${esc(after)}</span>`:bt});
 }
-function text(v,b,o,k){
- if(v==='orig')return `<span class="${isOT(b)?'he':'gr'}"${isOT(b)?' dir="rtl" style="display:block"':''}>${wordsHTML(b,o,k)}</span>`;
- if(v===site(b))return engHTML(b,o,k);
- const x=o.V[v][k],note=s=>`<span class="vabs">${s}</span>`;
- if(x===undefined)return note('This verse is not in this version.');
- if(x===null)return note('In this version these words stand in the verse above.');
- if(x===0)return note('In this version these words stand in the verse below.');
- if(typeof x==='string')return words(v,b,o,k,x);
- return x.map(([n,t])=>`${n===k?'':`<span class="vo" title="The number of this verse in this version">${/\.0$/.test(n)?'title':esc(n.replace('.',':'))}</span>`}${words(v,b,o,k,t)}`).join(' ');
+// Verses that only some versions have. Their Greek is not in the site's text, so their words are not matched to it.
+const shares=(b,k,n)=>!isNT(b)||n===k||['2Cor.13.12','2Cor.13.13','Acts.19.40'].includes(b+'.'+k);
+// The verses of version v at the site's verse k, as [the version's own number, html]; none where the version has none.
+// Where the version leaves a verse out of its text and gives it in a footnote, the footnote stands at that number.
+function verses(v,b,o,k){
+ const out=text(v,b,o,k),f=(((o.notes||{})[v]||{})[b]||{})[k];
+ return f?[...out,...f.map(([n,t])=>[n,`<span class="vfn"><b>Footnote:</b> ${esc(t)}</span>`])].sort((x,y)=>order(x[0],y[0])):out;
 }
-function verse(b,o,k){
- const w=others(b),v=shown(b);
- if(!w.length)return text(v,b,o,k);
- return `<div class="vcs">${[v,...w].map(x=>`<div class="vc"><span class="vt">${label(x,b)}</span>${text(x,b,o,k)}</div>`).join('')}</div>`;
+function text(v,b,o,k){
+ if(v==='orig')return[[k,`<span class="${isOT(b)?'he':'gr'}"${isOT(b)?' dir="rtl" style="display:block"':''}>${wordsHTML(b,o,k)}</span>`]];
+ const out=[],add=(n,h)=>{const l=out[out.length-1];if(l&&(l[0]===n||/\.0$/.test(l[0]))){l[0]=n;l[1]+=' '+h}else out.push([n,h])};
+ if(v===site(b)){const w=((o.own||{})[b]||{})[k];if(!w)return[[k,engHTML(b,o,k)]];
+  for(const p of w)add(p[0],p.length===2?esc(p[1]):engHTML(b,o,p[1],p[2],p[3]));return out}
+ const x=o.V[v][k];if(!x)return out;
+ // a psalm's title (number 0) stands before verse 1 without a number
+ for(const[n,t]of typeof x==='string'?[[k,x]]:x)add(n,shares(b,k,n)?words(v,b,o,k,t):esc(t));
+ return out;
+}
+const num=n=>/\.0$/.test(n)?'':esc(n.replace('.',':'));
+const order=(a,b)=>{const[c,v]=a.split('.').map(Number),[d,w]=b.split('.').map(Number);return c-d||v-w};
+// The rows of the page at the site's verse k: [{n: the number shown, html, own: false for a verse that has no Greek here}].
+// One version gives its own verses. Side by side, each row holds the same verse of every version; where a version does not
+// have it, its column stays empty. The New Testament rows follow the English numbers, the Old Testament rows the Hebrew.
+function rows(b,o,k){
+ const main=shown(b),w=others(b),own=n=>!isNT(b)||shares(b,k,n);
+ if(!w.length)return verses(main,b,o,k).map(([n,html])=>({n:num(n),id:n,html,own:own(n)}));
+ const cols=[main,...w],P=cols.map(v=>verses(v,b,o,k));if(!P.some((p,i)=>p.length&&cols[i]!=='orig')&&!cols.includes('orig'))return[];
+ const cell=(v,ps,at)=>!ps.length?'<div class="vc none">&#8203;</div>':`<div class="vc"><span class="vt">${label(v,b)}</span>${ps.map(([n,h])=>(n===at||!num(n)?'':`<span class="vo" title="The number of this verse in this version">${num(n)}</span>`)+h).join(' ')}</div>`;
+ const row=(n,at)=>({n:num(n),id:n,own:own(n),html:`<div class="vcs">${cols.map((v,i)=>cell(v,at(i),n)).join('')}</div>`});
+ if(!isNT(b)){const m=P[0][0]||P.find(p=>p.length)[0];return[row(m[0],i=>P[i])]}
+ const ns=[...new Set(P.flatMap((p,i)=>cols[i]==='orig'?[]:p.map(x=>x[0])))].sort(order);if(!ns.length)ns.push(k);
+ const g=ns.includes(k)?k:ns.find(n=>shares(b,k,n));
+ if(cols.includes('orig')&&!g)ns.unshift(k);
+ return ns.map(n=>row(n,i=>cols[i]==='orig'?(n===(g||k)?P[i]:[]):P[i].filter(x=>x[0]===n)));
 }
 const heading=b=>[NAME[shown(b)]||'English as in the matrix',...others(b).map(v=>NAME[v]||label(v,b))].join('; ');
 
@@ -132,5 +152,5 @@ function init(){
  addEventListener('resize',()=>{if(!document.querySelector('.cmp'))sync(book)});
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
-window.VERS={load,verse,head,heading,sync,one:(b,o,k)=>text(shown(b),b,o,k),isSite:b=>shown(b)===site(b)};
+window.VERS={load,rows,head,heading,sync,one:(b,o,k)=>verses(shown(b),b,o,k).map(([n,html])=>({n:num(n),html})),isSite:b=>shown(b)===site(b)};
 })();
