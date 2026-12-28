@@ -162,3 +162,9 @@ The letter quotes no Scripture with a formula. It names one person of the Old Te
 - 5:16 "sin unto death": unspecified by the text.
 - 5:18 ὁ γεννηθεὶς ἐκ τοῦ θεοῦ τηρεῖ αὐτόν: the aorist participle designates the Son (contrast perfect ὁ γεγεννημένος of the believer); SBLGNT reads αὐτόν. Variant ἑαυτόν.
 - 5:20 οὗτός ἐστιν ὁ ἀληθινὸς θεός: does οὗτος refer to Jesus Christ (nearest) or to the Father (τὸν ἀληθινόν)?
+
+## Step 2. Earlier notes read
+
+Read after step 1: pass2/work/notes.md, pass2/work/review.jsonl (in outline), outbound-notes.jsonl, rejected.jsonl, pass1/audit/findings/1John-01.json, pass1/speakers/1John.json, and the compact matrix. My disagreements and distinctions are appended to running-log.md (items 1-15). The Pass 2 reader's list of echoes overlaps mine almost entirely; the differences are in judgement: which observations the wording raises to links (Lev 16.30, Jer 31.34, Deut 32.4, Deut 15.7, Matt 24.11) and in the direction of the links to 2 and 3 John, which I hold for the council.
+
+Far ends read for the links (CCAT Rahlfs unless noted; Hebrew from the compact texts, WLC): Lev 16.30; 19.14, 16-18; 25.9. Deut 6.5; 7.9; 15.7, 9, 11; 18.21-22; 19.15; 30.11, 16, 20; 32.4. Gen 4.4-8. Jer 24.7; 31(38).33-34; 33(40).8. Num 15.30-31; 18.22. Ps 16(17).15; 24(25).11; 31(32).5; 118(119).165; 129(130).4. Isa 40.8; 54.13. Zech 13.2. John 1.1, 9, 12, 14, 18, 29; 3.16, 19-21, 36; 4.42; 5.24, 34; 8.12, 17-18, 29, 44, 47; 10.11; 12.35; 13.34; 14.15-16, 21, 26; 15.4-5, 7, 10, 12-13, 18; 16.24, 33; 17.3, 15; 19.34; 20.31. Mark 12.29-31; 13.22. Matt 22.37; 24.11, 24.
