@@ -161,3 +161,38 @@ Judgements made in this step that bear on later steps:
 - The frame of the letter is election in exile (struct.1); the three parts are marked by Ἀγαπητοί and the doxologies (struct.2).
 - 3:19-20 and 4:6 are left uncertain as to the spirits and the dead. I record what the wording favours: in 3:19 spirit-beings, and a going of the risen Christ (πορευθείς in 3:19 and 3:22); in 4:6 believers who heard the gospel and have died. The outside readings (1 Enoch as a writing of the period; Heiser; Augustine; the descent tradition) are recorded with their sources, and those not in the library are marked citation needed and unread.
 - 1 Enoch: only R. H. Charles 1912 (OCR, with the Greek of the Gizeh text in the appendix) and the project's English 1En.js are held. The Greek word for the prison of the watchers is δεσμωτήριον (10:13; 21:10), not φυλακή.
+
+## Step 4: links evaluated and made
+
+Every link in the matrix from 1 Peter (41 links, `prep/matrix.md`) was read at both ends. The far end was read in its context in WLC and CCAT Rahlfs, or in SBLGNT. links.jsonl has 41 records:
+- **Holding (14):** listed in 1Pet.P3.links.hold. The matrix notes cite Swete's wording; Rahlfs agrees in each of these places.
+- **Kind corrected to explicit citation (3):** 1:16 (Lev 19:2 and 11:44), where the text says γέγραπται, and 2:6 (Isa 28:16), where it says περιέχει ἐν γραφῇ. The agreement at 2:6 is mixed: the opening is nearer the Hebrew.
+- **Completed (4):**
+  - Hos 2:25. Rahlfs ἐλεήσω agrees with Peter's verb; the note had Swete's ἀγαπάω.
+  - Hos 2:3. This is the Rahlfs and Hebrew verse number.
+  - Prov 10:12 and Prov 11:31. The far-end lists were reduced to the passage that holds the words.
+- **Restored (3):**
+  - Isa 53:5 at 2:24, as a quotation (a1). The kind is still disputed with the Isaiah analyst, who holds allusion.
+  - Isa 8:12-13 at 3:14-15, as a quotation (a2).
+  - Isa 53:6 at 2:25, as an allusion (a3). It is separated out because it joins other words.
+  - Pass 2 verified these merges, but they never reached `site/data/nt.js`.
+- **New allusions (9):**
+  - Isa 52:3 (1:18)
+  - Gen 23:4 and Ps 39:13 / Rahlfs 38:13 (2:11)
+  - Prov 24:21 (2:17)
+  - Ezek 34:16, 11 (2:25)
+  - Prov 3:25 (3:6)
+  - Ps 110:1 (3:22)
+  - Isa 11:2 (4:14)
+  - Ezek 9:6 (4:17)
+  - The reasons are in running log points 4-10.
+- **Held without direction and handed on (17):** links to James, Romans, Ephesians, Colossians, 1 Timothy, 1 Thessalonians, Matthew and Acts. In each, the shared wording is specific and is more than a common Old Testament source. None of these books names or quotes 1 Peter, and the reference of facts does not order them.
+  - Far ends corrected along the way: Jas 1:2 (not 1:3), 1Thess.5.14b only (as queued), and Matt 5:10 (not 5:7).
+  - Where the other analysts have already recorded these links, they also leave the direction undecided: Ephesians LK007, LK014 and LK026; Colossians; 1 Timothy; Acts.
+- **Removed (4):**
+  - Lev.20.25a. It duplicates the citation and is itself only an observation.
+  - The two links of the fixed phrase κρῖναι ζῶντας καὶ νεκρούς (2 Tim 4:1; Acts 10:42). The 2 Timothy analyst removed it from that end too. The phrase is recorded as expression 25.
+  - 1Pet.1.1a>L0 to 2 Peter. It points the wrong way. The 2 Peter analyst has already completed 2Pet.1.1a>L0 from 2 Pet 1:2 to 1 Pet 1:2, so no queue entry was needed for it.
+- **Queued on 2 Peter (1):** a proposal for the 2 Peter analyst to judge. 2 Pet 3:2 (the prophets and "your apostles") may refer back to 1 Pet 1:10-12, the prophets and those who preached to you.
+- **Not made, kept as observations:** see running log point 11.
+- **Wording check:** check.py found 341 spans and 13 inline quotations, and every one agrees with the editions.
