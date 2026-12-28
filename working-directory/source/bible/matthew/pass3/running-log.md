@@ -58,3 +58,7 @@ Settled in this step: ἀπάγχομαι is used in the Hebrew-canon books of t
 Left open: ἐπιούσιος (derivation); βιάζεται (passive or middle); the referent of ταύτῃ τῇ πέτρᾳ; masculine or neuter τοῦ πονηροῦ in 6:13; whether πάντα τὰ ἔθνη includes Israel; the ἔθνος of 21:43; the least brothers; the prophetic word behind Ναζωραῖος; the date of the Parables of Enoch.
 
 Correction to my own step 3 record: Matt.P3.expr.03 sends the reader to reading.12 for 24:34, but the right record is reading.08. It is recorded in corrections.jsonl, and the earlier record is not overwritten.
+
+## 2026-12-28, step 6: synopses (matthew-analyst)
+
+synopses.jsonl holds 338 new versions: 280 passages, 28 chapters, 28 sections, the book, and one short synopsis of the book read as a part of the whole of Scripture. The Pass 2 versions remain in prep/matrix.md and pass2/work, and none is overwritten. Each synopsis states what the unit discloses of God and of man, and names only concepts that the wording supports. Sentences were written subject first. A script located the sentences that opened with a clause or a fronted phrase, and each was rewritten by hand. Longer sayings are given in indirect speech or in my own rendering from the Greek, so that no modern translation's wording is reproduced. The synopses of S22 and S23 note the boundary question at 19:1-2 (struct.34).
