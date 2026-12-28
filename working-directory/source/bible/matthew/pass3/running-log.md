@@ -26,3 +26,13 @@ My first reading agrees with the Pass 2 notes in nearly every observation of the
 ## 2026-12-28 · from the Pass 3 analyst of 2 Thessalonians (2-thessalonians-analyst)
 
 Entries queued on this book in `queue.jsonl` (phase "Pass 3 reading of the books: 2 Thessalonians analyst"). They concern relations between this book and 2 Thessalonians that the 2 Thessalonians analyst could not record from that end, because this book is the later text in the reference of facts. Each entry gives the wording at both ends and the position of the 2 Thessalonians analyst. Each leaves the judgment of a link from this end to this book's analyst. The questions are also in 2 Thessalonians `pass3/handed-on.jsonl`.
+
+## 2026-12-28, step 3: the new layer recorded (matthew-analyst)
+
+Files written: structure.jsonl (37 records), expressions.jsonl (21), titles.jsonl (15), images.jsonl (21), referents.jsonl (30), readings.jsonl (16). Every Matthew span was checked against prep/plain.md, and every Hebrew (WLC) and Greek Old Testament (LXX, CCAT lxxmorph in the library) span against those texts, by a script kept outside the repository; the script compares wording only.
+
+Pass 2 structures: all 26 hold. Two had kind "other" and are corrected to refrain (12:6, 41, 42 "greater ... here"; 14:33 / 27:54 "Truly Son of God"). Three observations are raised to findings (1:23 / 28:20 with 18:20 added; 5:17 / 7:12; 24:42 / 25:13). The dream panels are completed with 2:12 and 2:22. Single-passage structures had no spans; spans are added.
+
+Boundary disagreement with Pass 2: passage Matt.19.1a (19.1-19.2) lies across the boundary of sections Matt.S22 (18.1-19.1) and Matt.S23 (19.2-20.34). Proposed: let 19:1 stand alone, as 11:1 and 13:53 do. Handed on; the matrix is not changed.
+
+Disagreement with no earlier note, recorded for the council: the five-discourse formula does not settle whether the fifth speech begins at 23:1 or 24:1. Pass 2 keeps ch. 23 as its own section, which I leave.
