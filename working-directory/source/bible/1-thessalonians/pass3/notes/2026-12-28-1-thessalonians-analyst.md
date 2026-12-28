@@ -198,3 +198,7 @@ Queued on later books (their queue.jsonl): Acts 2, 2 Thessalonians 7, 1 Peter 1,
 ## Step 5. Senses of the words the links, expressions and concepts rest on
 
 word-senses.jsonl: 35 records. Usage was read in the CCAT Septuagint and the Apocrypha it contains (2-3 Maccabees, Judith, Sirach), and in T. Levi 6.11 (Charles). Undecided and kept open: εἰς τέλος (2.16), βάρος (2.7), σαίνω (3.3; citation needed for a lexicon), σκεῦος/κτάομαι (4.4), ἅγιοι (3.13). Decided with reasons: παρουσία = arrival (3 Macc 3.17, a king's visit); ἄτακτος = disorderly (3 Macc 1.19); καθεύδω/γρηγορέω at 5.10 = dead/alive; περιποίησις = obtaining; εἶδος = kind; φθάνω has two senses in the letter (2.16 come upon; 4.15 precede).
+
+## Step 6. Synopses
+
+synopses.jsonl: 32 records (21 passages, 10 sections with the two corrected ranges, 1 book), each marked "Pass 3 v1". The file is the synopsis log of this pass; the Pass 2 versions stand in pass2/work/synopses.json and are not changed. The one-sentence synopsis of the book is left to the synthesis, which writes it in the light of the whole.
