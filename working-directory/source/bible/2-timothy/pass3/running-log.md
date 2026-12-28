@@ -25,3 +25,7 @@ Earlier notes read after my own first reading: `pass2/work/notes.md` (Pass 2 rea
 17. **Romans 16:25-27.** The relation of 1:9-10 ("πρὸ χρόνων αἰωνίων, φανερωθεῖσαν δὲ νῦν") to the doxology of Romans ("χρόνοις αἰωνίοις σεσιγημένου, φανερωθέντος δὲ νῦν") cannot be linked. The matrix text of Romans ends at 16:24 and does not contain 16:25-27. I hand this on.
 18. **Authorship record.** I agree with Pass 2 that the letter is read as it presents itself. The authorship audit asks that Eusebius, Church History 2.22, and 1 Clement 5:7 be opened for the tradition of a release. I have not opened them; this does not bear on the meaning of any passage.
 19. **Agreements worth noting.** I agree with Pass 2 on the open questions of 1:12 (whose deposit), 2:21 ("ἀπὸ τούτων"), 2:26 (αὐτοῦ / ἐκείνου) and 3:16 (predicate or attributive θεόπνευστος). I add no resolution, and these stay open in `word-senses.jsonl` and `handed-on.jsonl`.
+
+## 2026-12-28, Philippians analyst (Pass 3 book analyst): entry queued on 2 Timothy
+
+One change queued in `queue.jsonl` on 2Tim.4.6a: the relation of 2 Tim 4:6 (σπένδομαι; ἀνάλυσις) to Phil 2:17 and 1:23, removed from Philippians because it pointed to the later text, is offered for the 2 Timothy analyst to hold from 2 Timothy. My position: 2 Timothy, written to the co-sender of Philippians, takes up the earlier words, the condition becoming fact. This agrees with item 1 of this log on the direction.
