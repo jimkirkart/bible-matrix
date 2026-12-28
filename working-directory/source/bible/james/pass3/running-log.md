@@ -37,3 +37,10 @@ Earlier notes read after my own step 1 notes were written: `pass2/work/notes.md`
 15. Agreement with the Pass 1 audit (major issue on Jas.5.1a, the Hebrew of Deut 24.15): the matrix note now quotes Deut 24.15 correctly («וְלֹא־יִקְרָא עָלֶיךָ אֶל־יְהוָה», checked in the compact text of Deuteronomy). No further correction is needed.
 
 16. Agreement: the earlier reading of 2.21-24 left open the sense of δικαιόω and the relation to Paul. I state the sense James's own wording gives δικαιόω in 2.21-25 (word-senses.jsonl) and leave the relation to Romans and Galatians to the council.
+
+## 2026-12-28, james-analyst (Pass 3), step 7
+
+17. The speaker field of every passage reads "apostle (James)". The letter calls its author only δοῦλος (1:1) and never apostle. Corrected (corrections.jsonl, Jas.P3.corr.1).
+18. The Pass 2 "In the whole" statement of the book says James answers the question of Abraham's justification by works "in the affirmative", as if Romans posed it. The reference of facts makes the letters overlap, and the two do not ask the same question in the same terms. Corrected (Jas.P3.corr.5); handed on (H-Jas-03).
+19. Revelation's link Rev.2.10a>L0 to Jas 1:12 is named an allusion while its own argument calls it an observation. Queued on revelation/queue.jsonl for the Revelation analyst.
+20. The prep gloss lines drop glosses at 4:8, 4:9, 4:14, 5:14, 5:16 and 5:20, mostly where SBLGNT carries a variant marker. Recorded (Jas.P3.corr.7-12); no finding rests on the glosses.

@@ -117,3 +117,11 @@ U1. Whether ὁ πλούσιος (1:10) is a brother. U2. The sense of ἀπεί
 ## Step 2. Earlier notes read
 
 Read after the notes above were written: `pass2/work/notes.md`, `pass2/work/review.jsonl` (in outline), `pass1/audit/findings/Jas-01.json`. The Pass 2 reading agrees with mine on every passage boundary and on most uncertainties. My disagreements and distinctions are appended to `running-log.md` (entries 1-16 of 2026-12-28). The earlier notes add one uncertainty I had not listed: whether 2.1 is a question (SBLGNT prints «τῆς δόξης;») or a command; I take it up in the corrections and handed-on records.
+
+## Steps 5 to 7
+
+Step 5. I wrote thirty word senses (word-senses.jsonl). Three stay undecided: ἀπείραστος (1:13), the words of 4:5, and ἀντιτάσσεται (5:6). Period writings consulted from the library: the Greek Old Testament (CCAT Rahlfs), Sirach, Wisdom, 1 Maccabees, the Testaments of the Twelve Patriarchs (Charles 1908) and 1 Enoch (Charles 1912). Not in the library, and marked citation needed: the Shepherd of Hermas, 1 Clement, lexicons (BDAG, LSJ), and Russell's The Parousia.
+
+Step 6. I wrote forty-five synopses: twenty-nine passages, ten sections, five chapters and the book (synopses.jsonl). Each keeps its Pass 2 version as previous_version. Where a reading is handed on, the synopsis keeps to the sense common to the open readings and says so in a note.
+
+Step 7. I recorded twelve corrections (corrections.jsonl) and twenty matters handed on (handed-on.jsonl), and queued one correction on Revelation (revelation/queue.jsonl, Rev.2.10a>L0).
