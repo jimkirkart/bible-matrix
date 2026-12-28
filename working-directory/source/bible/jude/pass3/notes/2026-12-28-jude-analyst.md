@@ -186,3 +186,14 @@ What later Scripture discloses: the parallel in 2 Peter takes up the same exampl
 11. Whether «κύριος» (14) is understood by Jude as Jesus.
 12. «ἀποδιορίζοντες» (19): making distinctions/divisions in the church, or separating themselves.
 13. Which "apostles" spoke the words of 18 and whether they wrote them.
+
+## Step 2. Earlier notes read
+
+After the notes above were written I read the earlier notes on Jude (listed at the head of my entry in `running-log.md`). Every disagreement and distinction is appended there (19 points). The chief matters: the sections Jude.S2 and Jude.S5 (1.17-1.19 belongs to the proof); the lost link of 1.9 to Zech 3:2; the speaker field "apostle"; two new allusions to the Hebrew of Prov 25:14 and Isa 57:20; Michael and Daniel 10:13; and the parallels with 2 Peter, kept without direction.
+
+Sources read for step 2 and later steps, all from local copies (library index checked first):
+- Rahlfs, CCAT morphological text (`/mnt/project-files/sources/ccat.sas.upenn.edu/gopher/text/religion/biblical/lxxmorph/`), read in Greek letters through a script in my scratch folder that converts the beta code; the script makes no judgement of meaning.
+- R. H. Charles, The Book of Enoch (1912), archive.org OCR text (library copy, saved earlier by a Jude analyst run), Appendix I (Greek of 1 En 1:1-32), and notes at 1:9, 10:12, 18:15, 27:2.
+- R. H. Charles, The Assumption of Moses (1897), archive.org OCR text (library copy), pp. lxii-lxiii and 105-110: the Greek and Latin fragments on Michael and the body of Moses.
+- R. H. Charles, The Greek Versions of the Testaments of the Twelve Patriarchs (library copy, saved by the 1 Thessalonians analyst), T. Naphtali 3:4-5.
+- The project's Apocrypha and Pseudepigrapha branch (`git show FETCH_HEAD:site/data/text/1En.js`): 1 Enoch in English only.
