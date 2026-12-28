@@ -446,3 +446,17 @@ Records written: structure.jsonl (26), expressions.jsonl (26), titles.jsonl (28)
 - No scheme of seven signs or seven sayings is recorded: the text counts two signs only, and numbers no sayings.
 - In 4.1 the edition reads Ἰησοῦς, not κύριος; not counted as a use of the title.
 - For passages of John taken up by 1 John and Revelation, the reference of facts gives overlapping dates; the direction is judged from the texts at the link stage.
+
+## Step 4: the links evaluated
+
+All 473 outgoing links of the matrix were read with their far ends (OT far ends in the WLC/OSHB and in the CCAT Greek OT through the lookup script; NT far ends in the SBLGNT compact texts). links.jsonl holds: one list of 202 links that hold; 227 completed (115 of them intra-book or Synoptic links whose notes gave the words without placing them at each end, now given exact spans located by script and read; the rest with verified Greek OT wording, the form of agreement, or a fuller justification); 13 retyped (the 11 'formula' links and two others); 5 corrected (wrong target passage or wrong far-end wording); 4 removed; 22 reclassified as observations; 18 added; and 20 new observations.
+
+Decisions worth recording:
+
+- The three 'formula' links to Isa 43:10 (8.24, 8.28, 13.19) are allusions with verbatim Greek OT wording; the matrix note said the agreement was only in sense.
+- 8.58 is corrected from Exod 3:14 to Isa 43:10 and Ps 90:2 (LXX 89:2); Exod 3:14 is kept as an observation.
+- 5.46 (Moses wrote of me) and 8.56 (Abraham saw my day) name no passage; their single-passage links are removed and the questions handed on.
+- Ps 2.4a was the wrong target for 1.49 (the cited verse 2:7 is in Ps.2.7a); Matt.8.5a was the wrong target for 4.53 (8:13 is in Matt.8.10a); John.3.16a for 5.24 (3.18 is in John.3.18a). Isa 66:14 LXX reads ὄψεσθε, not ὄψεται as the matrix quoted.
+- Synoptic 'parallel account' links are kept where the words correspond; where the matrix paired words that do not correspond, the spans are corrected. Where the texts tell different events (Luke 7:38; Mark 1:11; Matt 18:18) the kind is changed or the relation reclassified. Whether parallel accounts are links in the Pass 3 sense is handed on.
+- The pair John.21.24a>L2 / 3John.1.12a runs in both directions; queued on 3 John.
+- Queued on Revelation: completion of Rev.1.7a>L0 (Zech 12:10 non-LXX form, as John 19:37); proposed links Rev 19:13 → John 1:1 (ὁ λόγος) and Rev 22:17 → John 7:37.
