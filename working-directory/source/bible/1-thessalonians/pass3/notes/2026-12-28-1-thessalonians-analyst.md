@@ -194,3 +194,7 @@ Existing links in which 1 Thessalonians is the later text: ten. One holds as it 
 Far ends read in context: Gen 15.12-21; Zech 14.1-9; Jer 10.19-25; Ezek 37.1-14; Isa 13.1-16; Isa 54.11-17; Isa 59.15-21; Acts 16.19-40; 17.1-16; 18.1-5; 2 Thess 1-3; 1 Cor 15.50-57; Rom 13.11-14; Eph 6.10-17; Luke 21.34-36; Matt 23.29-36; 24.29-44; 2 Pet 3.10; Rev 3.3; 16.15; Rom 12.17; 1 Pet 3.9; Jas 5.7-8; John 6.45; Acts 14.15-22; Acts 1.7.
 
 Queued on later books (their queue.jsonl): Acts 2, 2 Thessalonians 7, 1 Peter 1, Romans 1, 1 Corinthians 1, Revelation 2, Luke 1.
+
+## Step 5. Senses of the words the links, expressions and concepts rest on
+
+word-senses.jsonl: 35 records. Usage was read in the CCAT Septuagint and the Apocrypha it contains (2-3 Maccabees, Judith, Sirach), and in T. Levi 6.11 (Charles). Undecided and kept open: εἰς τέλος (2.16), βάρος (2.7), σαίνω (3.3; citation needed for a lexicon), σκεῦος/κτάομαι (4.4), ἅγιοι (3.13). Decided with reasons: παρουσία = arrival (3 Macc 3.17, a king's visit); ἄτακτος = disorderly (3 Macc 1.19); καθεύδω/γρηγορέω at 5.10 = dead/alive; περιποίησις = obtaining; εἶδος = kind; φθάνω has two senses in the letter (2.16 come upon; 4.15 precede).
