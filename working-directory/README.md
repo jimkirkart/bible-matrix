@@ -17,7 +17,6 @@ Working in a clone of the repository, as the cloud analysts do, is the establish
 | Kind of work | Location |
 |---|---|
 | Notes on a book of the Bible | `source/bible/<book>/`, for example `source/bible/genesis/` or `source/bible/1-samuel/` |
-| Notes on a book of the Apocrypha or Pseudepigrapha | `source/apocrypha/<book>/` or `source/pseudepigrapha/<book>/` |
 | Saved web sources | `sources/`, with a row for each address in `sources/INDEX.md` |
 | Research that covers more than one book | `research/` |
 | Settled facts, such as the order of writing | `facts/` |
