@@ -30,7 +30,6 @@ NT = dict(zip('Matt Mark Luke John Acts Rom 1Cor 2Cor Gal Eph Phil Col 1Thess 2T
               'MAT MRK LUK JHN ACT ROM 1CO 2CO GAL EPH PHP COL 1TH 2TH 1TI 2TI TIT PHM HEB JAS 1PE 2PE 1JN 2JN 3JN JUD REV'.split()))
 ONLY = {'brenton': OT, 'asv': OT}
 # Verses that the site's Greek text divides otherwise than English Bibles do.
-# (The verses of WHOLE are printed as verses of their own; see rest_of_asv.)
 SPLIT = {'2Cor.13.12': ['13.12', '13.13'], '2Cor.13.13': ['13.14'], 'Acts.19.40': ['19.40', '19.41'], 'Rom.16.24': ['16.24', '16.25', '16.26', '16.27']}
 # Lines that are not Scripture text: file headers, headings, introductions, parallel references, acrostic letters.
 SKIP = re.compile(r'\\(id|ide|h|toc\d|toca\d|mt\d?|mte\d?|ms\d?|mr|s\d?|sr|r|sp|qa|rem|ip|is\d?|im|ib|ili\d?|iot|io\d?|ie|imt\d?|cl|cp|cd|sts|usfm)\b')
@@ -94,15 +93,39 @@ def titles(rows, ver, vm):
     return out
 
 
-# Verses of the American Standard Version that the site's Greek text does not have. The site's own ASV column holds only
-# the verses of the Greek text, so these are kept in data/v/asv/<book>.json as {verse: text}, and the reading view adds them.
-WHOLE = {'John': lambda c, v: (c, v) == (7, 53) or c == 8 and v <= 11, 'Rom': lambda c, v: c == 16 and v >= 25}
+def own_verses(asv, jps, site):
+    """BUILD/data/v/own.json: where the site's own English column divides or lacks verses of its version.
 
-
-def rest_of_asv(books, build):
-    for b, wanted in WHOLE.items():
-        out = collections.OrderedDict((f'{c}.{v}', t) for c, v, t in books[NT[b]] if v.isdigit() and wanted(c, int(v)))
-        json.dump(out, open(f'{build}/data/v/asv/{b}.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
+    The column (American Standard New Testament, JPS Tanakh 1917) follows the verses of the Greek and Hebrew texts. This
+    gives, for each site verse that differs, the version's own verses: [number, site verse, start, end] is a piece of the
+    column's text, [number, text] is a verse that the column lacks, and an empty list means that the words stand elsewhere.
+    No wording is changed.
+    """
+    T = {}
+    def at(b, k, words, end=None):
+        t = T.setdefault(b, read_js(f'{site}/text/{b}.js'))[k][1]
+        s = t.index(words) if words else 0
+        return [k, s, t.index(end) if end else len(t)]
+    A = lambda code, c, vs: [[f'{c}.{v}', t] for x, v, t in asv[code] if x == c and v.isdigit() and int(v) in vs]
+    neh = lambda k, n, end=None: [[n, *at('Neh', k, None if n == '7.67' else T_after('Neh', k), end)]]
+    def T_after(b, k):
+        t = T.setdefault(b, read_js(f'{site}/text/{b}.js'))[k][1]; return t[t.index('] ') + 2:]
+    whole = lambda b, n, k: [n, *at(b, k, None)]
+    john = '[The ASV verse'
+    return {
+        'John': {'7.52': [whole('John', '7.52', '7.52')] + A('JHN', 7, [53]), '8.12': A('JHN', 8, range(1, 12)) + [whole('John', '8.12', '8.12')]},
+        'Acts': {'19.40': [['19.40', *at('Acts', '19.40', None, 'And when he had')], ['19.41', *at('Acts', '19.40', 'And when he had')]]},
+        'Rom': {'16.24': A('ROM', 16, [25, 26, 27])},
+        '2Cor': {'13.12': [['13.12', *at('2Cor', '13.12', None, 'All the saints')], ['13.13', *at('2Cor', '13.12', 'All the saints')]], '13.13': [whole('2Cor', '13.14', '13.13')]},
+        '1John': {'2.13': [['2.13', *at('1John', '2.13', None, john)], ['2.13', *at('1John', '2.14', 'I have written unto you, little', '[ASV 2:14]')]],
+                  '2.14': [['2.14', *at('1John', '2.14', 'I have written unto you, fathers')]],
+                  '5.6': [['5.6', *at('1John', '5.6', None, 'And it is the Spirit')]], '5.7': [['5.7', *at('1John', '5.6', 'And it is the Spirit')]],
+                  '5.8': [whole('1John', '5.8', '5.7'), whole('1John', '5.8', '5.8')]},
+        '3John': {'1.14': [whole('3John', '1.14', '1.14'), whole('3John', '1.14', '1.15')], '1.15': []},
+        'Rev': {'12.18': [], '13.1': [whole('Rev', '13.1', '12.18'), whole('Rev', '13.1', '13.1')]},
+        'Neh': {'7.67': neh('7.67', '7.67', '[JPS 7:68') + [[f'{c}.{v}', t] for c, v, t in jps['NEH'] if (c, v) == (7, '68')],
+                **{f'7.{n}': neh(f'7.{n}', f'7.{n + 1}') for n in range(68, 73)}},
+    }
 
 
 def main():
@@ -115,7 +138,6 @@ def main():
             ez = books['EZR']; books['EZR'] = [r for r in ez if r[0] <= 10]; books['NEH'] = [[r[0] - 10, r[1], r[2]] for r in ez if r[0] > 10]
             books['EST'] = books['ESG']; books['DAN'] = books['DAG']
         os.makedirs(f'{build}/data/v/{ver}', exist_ok=True)
-        if ver == 'asv': rest_of_asv(books, build)
         for b, code in ONLY.get(ver, {**OT, **NT}).items():
             keys = list(read_js(f'{site}/text/{b}.js')); rows = books[code]
             if b == 'Ps': rows = titles(rows, ver, vm)
@@ -150,6 +172,8 @@ def main():
                 g = got[k]
                 out[k] = g if not g else g[0][1] if len(g) == 1 and g[0][0] == k else [[r.replace('.title', '.0'), t] for r, t in g]
             json.dump(out, open(f'{build}/data/v/{ver}/{b}.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
+    json.dump(own_verses(read_usfm(f'{src}/eng-asv/usfm'), read_usfm(f'{src}/engjps/usfm'), site),
+              open(f'{build}/data/v/own.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
     json.dump(report, open(f'{build}/versions-report.json', 'w', encoding='utf8'), ensure_ascii=False, indent=0)
     print(collections.Counter((r[0], r[3]) for r in report))
 

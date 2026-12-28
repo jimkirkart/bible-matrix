@@ -35,21 +35,8 @@ const shown=b=>has(main,b)?main:site(b);
 const others=b=>beside.filter(v=>v!==shown(b)&&has(v,b));
 const label=(v,b)=>v==='orig'?(isOT(b)?'Hebrew':'Greek'):SHORT[v]||'English';
 
-// John 7:53–8:11 and Romans 16:25–27 are in the English versions but not in the site's Greek text, which gives the site its
-// list of verses. They are shown in their place as verses of their own; o.X holds their text in the American Standard Version.
-const WHOLE=['John','Rom'];
-function added(b,o,k){
- const r={before:[],after:[]};
- for(const x in o.X||{}){const i=o.pos(x),ch=x.split('.')[0];if(o.keys[i].split('.')[0]===ch){if(o.keys[i]===k)r.after.push(x)}else if(o.keys[i+1]===k)r.before.push(x)}
- const cell=(v,x)=>{if(v==='orig')return '<span class="vabs">This verse is not in the Greek text used here.</span>';if(v===site(b))return esc(o.X[x]);
-  const l=o.V[v][k],f=Array.isArray(l)&&l.find(q=>q[0]===x);return f?esc(f[1]):'<span class="vabs">This verse is not at this place in this version.</span>'};
- const w=others(b),row=x=>`<div class="vl" data-k="${x}"><span class="vn">${esc(x.replace('.',':'))}</span>${w.length?`<div class="vcs">${[shown(b),...w].map(v=>`<div class="vc"><span class="vt">${label(v,b)}</span>${cell(v,x)}</div>`).join('')}</div>`:cell(shown(b),x)}</div>`;
- return{before:r.before.map(row).join(''),after:r.after.map(row).join('')};
-}
-
 async function load(b,o){
- o.V=o.V||{};
- if(WHOLE.includes(b)&&!o.X)o.X=await J(`data/v/asv/${b}.json`);
+ o.V=o.V||{};if(!o.own)o.own=await J('data/v/own.json');
  for(;;){
   const need=[shown(b),...others(b)].filter(v=>v&&v!=='orig'&&v!==site(b)&&!o.V[v]);
   if(!need.length)break;
@@ -65,21 +52,35 @@ function words(v,b,o,k,t){
   const bt=`<button class="w" data-eng="${b}|${k}">${esc(w)}</button>`;
   return after?`<span style="white-space:nowrap">${bt}${esc(after)}</span>`:bt});
 }
-function text(v,b,o,k){
- if(v==='orig')return `<span class="${isOT(b)?'he':'gr'}"${isOT(b)?' dir="rtl" style="display:block"':''}>${wordsHTML(b,o,k)}</span>`;
- if(v===site(b))return engHTML(b,o,k);
- let x=o.V[v][k];const note=s=>`<span class="vabs">${s}</span>`;
- if(Array.isArray(x)&&o.X){x=x.filter(p=>!(p[0] in o.X));if(!x.length)x=undefined}
- if(x===undefined)return note('This verse is not in this version.');
- if(x===null)return note('In this version these words stand in the verse above.');
- if(x===0)return note('In this version these words stand in the verse below.');
- if(typeof x==='string')return words(v,b,o,k,x);
- return x.map(([n,t])=>`${n===k?'':`<span class="vo" title="The number of this verse in this version">${/\.0$/.test(n)?'title':esc(n.replace('.',':'))}</span>`}${words(v,b,o,k,t)}`).join(' ');
+// Verses that only some versions have. Their Greek is not in the site's text, so their words are not matched to it.
+const shares=(b,k,n)=>!isNT(b)||n===k||['2Cor.13.12','2Cor.13.13','Acts.19.40'].includes(b+'.'+k);
+// The verses of version v at the site's verse k, as [the version's own number, html]; none where the version has none.
+function verses(v,b,o,k){
+ if(v==='orig')return[[k,`<span class="${isOT(b)?'he':'gr'}"${isOT(b)?' dir="rtl" style="display:block"':''}>${wordsHTML(b,o,k)}</span>`]];
+ const out=[],add=(n,h)=>{const l=out[out.length-1];if(l&&(l[0]===n||/\.0$/.test(l[0]))){l[0]=n;l[1]+=' '+h}else out.push([n,h])};
+ if(v===site(b)){const w=((o.own||{})[b]||{})[k];if(!w)return[[k,engHTML(b,o,k)]];
+  for(const p of w)add(p[0],p.length===2?esc(p[1]):engHTML(b,o,p[1],p[2],p[3]));return out}
+ const x=o.V[v][k];if(!x)return out;
+ // a psalm's title (number 0) stands before verse 1 without a number
+ for(const[n,t]of typeof x==='string'?[[k,x]]:x)add(n,shares(b,k,n)?words(v,b,o,k,t):esc(t));
+ return out;
 }
-function verse(b,o,k){
- const w=others(b),v=shown(b);
- if(!w.length)return text(v,b,o,k);
- return `<div class="vcs">${[v,...w].map(x=>`<div class="vc"><span class="vt">${label(x,b)}</span>${text(x,b,o,k)}</div>`).join('')}</div>`;
+const num=n=>/\.0$/.test(n)?'':esc(n.replace('.',':'));
+const order=(a,b)=>{const[c,v]=a.split('.').map(Number),[d,w]=b.split('.').map(Number);return c-d||v-w};
+// The rows of the page at the site's verse k: [{n: the number shown, html, own: false for a verse that has no Greek here}].
+// One version gives its own verses. Side by side, each row holds the same verse of every version; where a version does not
+// have it, its column stays empty. The New Testament rows follow the English numbers, the Old Testament rows the Hebrew.
+function rows(b,o,k){
+ const main=shown(b),w=others(b),own=n=>!isNT(b)||shares(b,k,n);
+ if(!w.length)return verses(main,b,o,k).map(([n,html])=>({n:num(n),id:n,html,own:own(n)}));
+ const cols=[main,...w],P=cols.map(v=>verses(v,b,o,k));if(!P.some((p,i)=>p.length&&cols[i]!=='orig')&&!cols.includes('orig'))return[];
+ const cell=(v,ps,at)=>!ps.length?'<div class="vc none">&#8203;</div>':`<div class="vc"><span class="vt">${label(v,b)}</span>${ps.map(([n,h])=>(n===at||!num(n)?'':`<span class="vo" title="The number of this verse in this version">${num(n)}</span>`)+h).join(' ')}</div>`;
+ const row=(n,at)=>({n:num(n),id:n,own:own(n),html:`<div class="vcs">${cols.map((v,i)=>cell(v,at(i),n)).join('')}</div>`});
+ if(!isNT(b)){const m=P[0][0]||P.find(p=>p.length)[0];return[row(m[0],i=>P[i])]}
+ const ns=[...new Set(P.flatMap((p,i)=>cols[i]==='orig'?[]:p.map(x=>x[0])))].sort(order);if(!ns.length)ns.push(k);
+ const g=ns.includes(k)?k:ns.find(n=>shares(b,k,n));
+ if(cols.includes('orig')&&!g)ns.unshift(k);
+ return ns.map(n=>row(n,i=>cols[i]==='orig'?(n===(g||k)?P[i]:[]):P[i].filter(x=>x[0]===n)));
 }
 const heading=b=>[NAME[shown(b)]||'English as in the matrix',...others(b).map(v=>NAME[v]||label(v,b))].join('; ');
 
@@ -146,5 +147,5 @@ function init(){
  addEventListener('resize',()=>{if(!document.querySelector('.cmp'))sync(book)});
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
-window.VERS={load,added,verse,head,heading,sync,one:(b,o,k)=>text(shown(b),b,o,k),isSite:b=>shown(b)===site(b)};
+window.VERS={load,rows,head,heading,sync,one:(b,o,k)=>verses(shown(b),b,o,k).map(([n,html])=>({n:num(n),html})),isSite:b=>shown(b)===site(b)};
 })();

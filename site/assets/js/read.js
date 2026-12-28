@@ -58,8 +58,10 @@ function GHREF(u){if(u.t==='pas')return 'graph.html#e-'+u.id.replace(/\./g,'-');
 function go(u){location.hash=u.h}
 // rendering
 function wordsHTML(b,o,k){const ws=o.W[k];const cls=lang(b)==='he'?'he':'gr';if(!ws)return `<span class="${ENGONLY[b]?'':cls}">${esc((o.T[k]||[])[0]||'')}</span>`;return ws.map((w,i)=>`<button class="w" data-b="${b}" data-v="${k}" data-i="${i}">${esc(w[0])}</button>`).join(' ')}
-function engHTML(b,o,k){const t=((o.T[k]||[])[1])||'';const sp=o.S[k]||[];const col=new Array(t.length).fill(null);for(const[s,e,ty]of sp)for(let i=s;i<e&&i<t.length;i++)col[i]=ty;
- let out='',i=0;const re=/([A-Za-zÀ-ɏ'’]+)([^\sA-Za-zÀ-ɏ'’]*)|[^A-Za-zÀ-ɏ'’]+/g;let m;while(m=re.exec(t)){const at=i=>{const c=col[i];return c&&SPC[c]?` style="color:var(${SPC[c]})"`:''};const st=at(m.index+(m[1]?Math.max(0,m[1].search(/[^'’]/)):0));
+// The project's own notes on the digital text stand in brackets in the data; they are not part of the version and are not shown.
+const NOTE=/\s*\[(?:wording corrected;|The ASV |ASV \d|JPS \d)[^\]]*\]\s*/g;
+function engHTML(b,o,k,from=0,to){const t=(((o.T[k]||[])[1])||'').replace(NOTE,m=>' '.repeat(m.length)).slice(0,to);const sp=o.S[k]||[];const col=new Array(t.length).fill(null);for(const[s,e,ty]of sp)for(let i=s;i<e&&i<t.length;i++)col[i]=ty;
+ let out='',i=0;const re=/([A-Za-zÀ-ɏ'’]+)([^\sA-Za-zÀ-ɏ'’]*)|[^A-Za-zÀ-ɏ'’]+/g;let m;re.lastIndex=from;while(m=re.exec(t)){const at=i=>{const c=col[i];return c&&SPC[c]?` style="color:var(${SPC[c]})"`:''};const st=at(m.index+(m[1]?Math.max(0,m[1].search(/[^'’]/)):0));
  if(m[1]&&o.W[k]){const pc=m[2]?`<span${st}>${esc(m[2])}</span>`:'';const bt=`<button class="w" data-eng="${b}|${k}"${st}>${esc(m[1])}</button>`;out+=pc?`<span style="white-space:nowrap">${bt}${pc}</span>`:bt}else out+=`<span${st}>${esc(m[0])}</span>`}return out}
 async function render(){const u=cur;if(u.t==='cmp')return renderCmp(u);$('zoomrows').hidden=false;let o=null;if(u.b){o=await loadBook(u.b);await VERS.load(u.b,o);if(u.t==='pas'&&!o.es.find(x=>x.id===u.id)){$('main').innerHTML='<p class="note">This passage is not in the current edition.</p>';return}}
  if(u.t==='sec'&&!o.secs.find(x=>x.id===u.id)){$('main').innerHTML='<p class="note">This section is not in the current edition.</p>';return}
@@ -87,8 +89,11 @@ async function render(){const u=cur;if(u.t==='cmp')return renderCmp(u);$('zoomro
  if(u.t==='book'&&SM){const S=SYN[u.b]||{};if(S.bookInWhole)h+=`<dl><dt>Within the whole of Scripture</dt><dd>${esc(S.bookInWhole)}</dd></dl>`}
  if(rng){h+=`<div class="ft">`+(TV?'':`<h3>Full text (${esc(VERS.heading(u.b))})</h3>`)+VERS.head(u.b);
   const marks={};for(const p of o.es)if(p._s>=rng[0]&&p._s<=rng[1])(marks[p._s]=marks[p._s]||[]).push(p);
-  for(let i=rng[0];i<=rng[1];i++){const more=VERS.added(u.b,o,o.keys[i]);if(TV||i>rng[0])h+=more.before;if(u.t!=='pas'&&(!TV||SM)&&marks[i])for(const p of marks[i])h+=`<button class="pm" data-h="P:${esc(p.id)}"><b>${esc(lbl(u.b,o,p._s,p._e))}</b><span>${esc(p.p2&&p.p2.synopsis||p.claim)}</span></button>`;
-   const k=o.keys[i];const pv=o.es.find(x=>x._s<=i&&x._e>=i);h+=`<div class="vl go" data-k="${k}" data-mx="${esc((pv||{id:''}).id)}" title="Select the verse to open its passage in the matrix; select a word to study it"><a class="vn" title="Open this passage in the matrix" href="index.html#e-${esc((pv||{id:''}).id.replace(/\./g,'-'))}">${esc(k.replace('.',':'))}</a>${VERS.verse(u.b,o,k)}</div>`;if(TV||i<rng[1])h+=more.after}h+='</div>'}
+  for(let i=rng[0];i<=rng[1];i++){let hd='';if(u.t!=='pas'&&(!TV||SM)&&marks[i])for(const p of marks[i])hd+=`<button class="pm" data-h="P:${esc(p.id)}"><b>${esc(lbl(u.b,o,p._s,p._e))}</b><span>${esc(p.p2&&p.p2.synopsis||p.claim)}</span></button>`;
+   const k=o.keys[i],pv=o.es.find(x=>x._s<=i&&x._e>=i),id=(pv||{id:''}).id;
+   for(const r of VERS.rows(u.b,o,k)){
+    if(!r.own){if(!TV&&u.b==='John'&&(i===rng[0]||i===rng[1])&&/^(7\.53|8\.\d+)$/.test(r.id))continue;h+=`<div class="vl" data-k="${r.id in o.ki?k:r.id}"><span class="vn">${r.n}</span>${r.html}</div>`;continue}
+    h+=hd;hd='';h+=`<div class="vl go" data-k="${k}" data-mx="${esc(id)}" title="Select the verse to open its passage in the matrix; select a word to study it"><a class="vn" title="Open this passage in the matrix" href="index.html#e-${esc(id.replace(/\./g,'-'))}">${r.n}</a>${r.html}</div>`}h+=hd}h+='</div>'}
  if(e){const P=e.p2||{},I=P.intent||{};const IL={withinPassage:'Within the passage',towardFirstAudience:'Toward the first audience',withinWhole:'Within the whole of Scripture',statement:'Intent'};
   const inn=o.secs.filter(x=>x._s<=e._s&&x._e>=e._e).sort((a,b)=>a.depth-b.depth);
   h+=`<dl><dt>Claim</dt><dd>${esc(e.claim)}</dd>${Object.keys(I).filter(k=>I[k]).map(k=>`<dt>Intent: ${esc((IL[k]||k).toLowerCase())}</dt><dd>${esc(I[k])}</dd>`).join('')}
@@ -142,7 +147,7 @@ document.addEventListener('click',ev=>{const z=ev.target.closest&&ev.target.clos
 function allLinks(e){const out=[];for(const l of e.links||[])for(const t of l.to||[])out.push({id:t,dir:'cites',type:l.type,note:l.note,arg:l.argument});for(const l of e.inbound||[])out.push({id:l.from,dir:'cited by',type:l.type,note:l.note,arg:l.argument});return out}
 function linksHTML(e,sel){const A=allLinks(e);if(!A.length)return '<p class="note">This passage records no cross-references.</p>';
  return `<div class="kh" style="margin-top:18px">Cross-references (${A.length}): select one to read both passages side by side</div><div class="lk">${A.map(x=>`<button class="occ${x.id===sel?' sel':''}" data-cmp="X:${esc(e.id)}|${esc(x.id)}"><span class="tag">${esc(x.dir)}</span><span class="tag">${esc(x.type)}</span><b>${esc(x.id.replace(/^(\w+)\.(\d+)\.(\d+).*/,(m,b,c,v)=>bname(b)+' '+c+':'+v))}</b> · ${esc(x.note||'')}</button>`).join('')}</div>`}
-function passHTML(b,o,e){let ow='',en='';for(let i=e._s;i<=e._e;i++){const k=o.keys[i];ow+=`<span class="vn">${esc(k.replace('.',':'))}</span>${wordsHTML(b,o,k)} `;en+=`<div class="vl" data-k="${k}"><span class="vn">${esc(k.replace('.',':'))}</span>${VERS.one(b,o,k)}</div>`}
+function passHTML(b,o,e){let ow='',en='';for(let i=e._s;i<=e._e;i++){const k=o.keys[i];ow+=`<span class="vn">${esc(k.replace('.',':'))}</span>${wordsHTML(b,o,k)} `;for(const r of VERS.one(b,o,k))en+=`<div class="vl" data-k="${k}"><span class="vn">${r.n}</span>${r.html}</div>`}
  return `<h2 style="font-size:24px"><a href="#P:${esc(e.id)}" style="text-decoration:none">${esc(lbl(b,o,e._s,e._e))}</a></h2><p class="syn" style="font-size:16px">${esc(e.p2&&e.p2.synopsis||e.claim)}</p><div class="ft">${en}</div><div class="xw"><div class="${ENGONLY[b]?'':lang(b)==='he'?'he':'gr'}">${ow}</div></div><p><a class="btn" href="index.html#e-${esc(e.id.replace(/\./g,'-'))}">Matrix record</a></p>`}
 async function renderCmp(u){$('zoomrows').hidden=true;const ba=u.a.split('.')[0],bb=u.b.split('.')[0];const oa=await loadBook(ba),ob=await loadBook(bb);await VERS.load(ba,oa);await VERS.load(bb,ob);VERS.sync(ba,true);const ea=oa.es.find(x=>x.id===u.a),eb=ob.es.find(x=>x.id===u.b);
  $('trail').innerHTML=`<button class="crumb" data-h="P:${esc(u.a)}">← Back to ${esc(ea?lbl(ba,oa,ea._s,ea._e):u.a)}</button>`;
