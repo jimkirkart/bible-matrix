@@ -138,3 +138,20 @@ Read after the notes of step 1 were written and committed: the Pass 2 notes, rev
 The Pass 2 relation list agrees with mine in substance on Job 13:16, Isa 45:23 and Deut 32:5, and on the internal threads (2:6-11 into 3:7-21; 1:3-11 into 4:10-20; 1:27 into 3:20-4:3). The Pass 2 notes add one place I had not listed: 2 Cor 8:1-5 (the generosity of the churches of Macedonia), to be read with 4:10-20.
 
 Criterion adopted for links between letters of the same author (applied in step 4): a link holds when the two passages share distinctive wording for the same idea, so that one states more fully what the other says or develops it. A fixed formula shared by many letters is recorded as an expression. A single shared word is never a link.
+
+## Step 3. The new layer
+
+Written to `structure.jsonl` (13), `expressions.jsonl` (39), `titles.jsonl` (16), `images.jsonl` (18), `referents.jsonl` (20), `readings.jsonl` (19). Every Greek span in these files was checked by script against the SBLGNT (for the New Testament, from the compact texts) and against Rahlfs (CCAT) for the Greek Old Testament; the script only compares wording.
+
+- No passage or section boundary of the matrix is corrected. The matrix boundaries agree with my reading. I record that 3:1 and 4:1 are hinges (structure S013) and that the split 2:5-8 / 2:9-11 falls at the change of subject inside one Greek sentence (S011).
+- The three structures that Pass 2 left as observations awaiting a second analyst (2:6-11 with 3:7-21; 1:3-11 with 4:10-20; 1:27 with 3:20-4:3) are confirmed as findings. Four new findings: the thread of the day of Christ, the thread of the gospel and partnership, the frame of 1:12-26 by προκοπή, and the turn of 3:4-14 on διώκω.
+- The expressions include the author's formulas that were linked as "repetition" in the matrix (greeting, oath, Τὸ λοιπόν, the God of peace, the closing grace), now recorded with every place as expressions.
+- Readings: 9 of this book taking up earlier Scripture (Job 13:16; Isa 45:23; Isa 52-53; Deut 32:5; Dan 12:3; Isa 49:4; Ps 8:7; Lev 1; Gen 17 / Lev 12), 4 where later Scripture takes up this book or its events (Acts 16-17; Acts 23 and 28 on the setting; 2 Tim 4:6), and 6 observations kept apart.
+
+## Step 4. The links
+
+All 57 links of the matrix in which Philippians is the source are evaluated in `links.jsonl` (61 records). Three hold as they stand (Job 13:16, Isa 45:23, Deut 32:5). Twenty-nine are completed or corrected: the same-author links receive a direction from the reference of facts, judged from the texts where the ranges overlap (Romans, 2 Corinthians and Galatians are judged earlier because they were written while Paul was free, before the Jerusalem arrest; Philippians in imprisonment), and a justification that says what the later text means; the Isaiah 52-53 link is retyped from "structural" to allusion; Dan 12:3, Isa 49:4, Ps 8:7, Lev 1:9 and Gen 17:12 are completed; Rom 6:5 is completed as a link where the matrix had "not shown". Twenty are removed: twelve formula links and one designation (to expressions and titles), six that pointed to later books (Acts, 2 Timothy; queued there where they hold), and two whose shared wording is grammatical or bears only on a word's sense. Two are converted to observations (Exod 16:7; Ps 145:18). One (Eph 1:21) is completed but its direction is handed on. Six links are added: 1 Cor 15:43, 49, 51; 1 Thess 1:10; 1 Thess 2:19; 2 Cor 1:5, 7; Rom 15:16; Rom 10:9.
+
+Far passages read once, in context, for every link that reaches them: Job 13:13-19; Isa 45:18-25; Isa 49:1-6; Isa 52:13-53:12; Isa 65:23; Deut 32:1-6; Dan 12:1-3 (Old Greek and Theodotion); Ps 8:5-7; Lev 1:3-9; Lev 12:3; Gen 17:9-14; Rom 1:7-9; 2:17-29; 3:21-22; 6:3-5; 8:28-30; 10:1-9; 11:1; 12:1-2; 14:10-11; 15:16; 16:17-18; 1 Cor 4:14-17; 9:24; 10:23-11:1; 15:9, 25-28, 42-53; 2 Cor 1:3-7; 11:7-9, 22; 13:11; Gal 1:13-14; 2:2; 3:3, 5; 1 Thess 1:10; 2:2, 19-20; 3:5; 2 Thess 3:9; Eph 1:20-21; 5:2; 1 Tim 1:12; 2 Tim 4:6-8; Acts 16:1-3, 11-40; 17:1; 23:6, 35; 28:16, 30-31.
+
+Queued on later books: 2 Tim 4:6 (one entry), Acts (four entries), each with a line in that book's running log.
