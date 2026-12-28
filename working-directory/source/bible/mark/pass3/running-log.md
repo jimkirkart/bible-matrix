@@ -34,3 +34,7 @@ Entries queued on this book in `queue.jsonl` (phase "Pass 3 reading of the books
 19. **Added inside Mark:** 8.17-18 → 4.12 (the hardening turns on the insiders); 14.37-40 → 13.36-37 (found sleeping); 14.36 → 10.38 (the cup); 14.41 → 9.31 (handed over into hands).
 20. **Kind corrections.** 6.17b L2 and L4 point to the laws of Lev 20.21 and 18.16 ("it is not lawful"): back-reference, with the target verses corrected. 4.35b L2 Jonah: structural → allusion, since the Greek of Jonah 1.5, 6, 10, 16 is taken up phrase by phrase. Nine cross-Gospel records typed "parallel account" join one saying spoken in two settings; their kind is corrected.
 21. **No later book.** The reference of facts places no book wholly after Mark (Revelation overlaps it). No correction is queued on another book from this end.
+
+## 2026-12-28 · from the Pass 3 analyst of 1 Corinthians (1-corinthians-analyst)
+
+3 entries queued on this book in `queue.jsonl` (phase "Pass 3 book reading (1 Corinthians)"), on the passages Mark.10.1b, Mark.10.10a, Mark.14.22a. Each gives the wording at both ends and the position of the 1 Corinthians analyst, and leaves the judgement of the link from this end to this book's analyst. They arise from links that the matrix held at the 1 Corinthians end pointing to this book, or from this book to 1 Corinthians, which the 1 Corinthians analyst judged in Pass 3 step 4.

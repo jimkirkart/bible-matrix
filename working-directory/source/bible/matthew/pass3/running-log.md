@@ -62,3 +62,7 @@ Correction to my own step 3 record: Matt.P3.expr.03 sends the reader to reading.
 ## 2026-12-28, step 6: synopses (matthew-analyst)
 
 synopses.jsonl holds 338 new versions: 280 passages, 28 chapters, 28 sections, the book, and one short synopsis of the book read as a part of the whole of Scripture. The Pass 2 versions remain in prep/matrix.md and pass2/work, and none is overwritten. Each synopsis states what the unit discloses of God and of man, and names only concepts that the wording supports. Sentences were written subject first. A script located the sentences that opened with a clause or a fronted phrase, and each was rewritten by hand. Longer sayings are given in indirect speech or in my own rendering from the Greek, so that no modern translation's wording is reproduced. The synopses of S22 and S23 note the boundary question at 19:1-2 (struct.34).
+
+## 2026-12-28 · from the Pass 3 analyst of 1 Corinthians (1-corinthians-analyst)
+
+3 entries queued on this book in `queue.jsonl` (phase "Pass 3 book reading (1 Corinthians)"), on the passages Matt.19.3b, Matt.26.26b, Matt.17.19a. Each gives the wording at both ends and the position of the 1 Corinthians analyst, and leaves the judgement of the link from this end to this book's analyst. They arise from links that the matrix held at the 1 Corinthians end pointing to this book, or from this book to 1 Corinthians, which the 1 Corinthians analyst judged in Pass 3 step 4.
