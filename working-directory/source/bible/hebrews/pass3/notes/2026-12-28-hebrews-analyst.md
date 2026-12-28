@@ -155,3 +155,26 @@ New Testament texts that share matter with Hebrews (direction of writing to be j
 - In the cited psalms the first speakers (David; the psalmist of Ps 8, 40, 95, 102, 110) and the first hearers could understand the royal oracles as spoken to the king of David's line (Ps 2:7; 2 Sam 7:14; Ps 45; Ps 110). Hebrews discloses that they are spoken to the Son (1:5-13), and reads Ps 102 (addressed to the LORD as creator) as addressed to the Son (1:8 πρὸς δὲ τὸν υἱόν ... 1:10 καί, Σὺ κατ’ ἀρχάς, κύριε). Ps 8 was understood of man in general; Hebrews says we do not yet see all things subjected to man, but we see Jesus (2:8-9). Ps 95 was a warning to Israel in David's day by the example of the wilderness; Hebrews argues from its wording that its "today" and its rest were still open when David spoke and remain open now (4:7-9). Jer 31 promised a new covenant to the houses of Israel and Judah; Hebrews says that the promise itself shows the first covenant was not faultless and is old (8:7, 13), and that its forgiveness means there is no more offering for sin (10:18). Gen 14 records a priest-king; Ps 110:4 already took him up; Hebrews reads both. Hag 2:6 promised a shaking of heaven and earth before the glory of the latter house; Hebrews reads Ἔτι ἅπαξ as the final removal of the shaken things (12:27).
 - Later Scripture that takes up Hebrews: none in the canon quotes Hebrews by its words, as far as I know from my reading. Revelation shares images (the heavenly sanctuary, the ark, Rev 11:19; the Lamb's blood). Whether these are links depends on wording; I will test them at step 4.
 
+
+## Later notes from steps 4 to 7
+
+- **Step 4, Revelation 11:19.** I tested Rev 11:19 (ἡ κιβωτὸς τῆς διαθήκης αὐτοῦ ἐν τῷ ναῷ αὐτοῦ) against Heb 9:4. I made no link. The two texts share a phrase that both take from the Greek Old Testament (Exod 26:33; 31:7; Num 10:33 and elsewhere), and Revelation says nothing about the earthly tent that Hebrews describes. The only Revelation item I queued is the Prov 3:11-12 correction (Rev 3:19 and Heb 12:6).
+- **Step 4, anchor verses.** At first I planned to correct the anchor verse of the matrix links. Then I checked every link's target passage against the verse its note names. Each target passage contains that verse, so I made no anchor corrections.
+- **Step 7, reference of facts.** The reference of facts has no signature space that I may write in, since I write only in this book's pass3 folder. So I signed nothing there and handed the matter on instead (H-02).
+- **Step 8, my own correction of H-04.** While I compiled the concepts I found that the project's edition reads χωρὶς θεοῦ at Heb 2:9, with the variant mark on that word. Pass 2 notes and the Pass 1 audit say the same. My first version of H-04 named χάριτι θεοῦ as the edition's reading, which was wrong. I rewrote H-04 to state the edition's reading as the file gives it, and I left 2:9 out of the concept "the grace of God".
+
+## Step 8. Concepts compiled for the council
+
+I reread all my notes and records before compiling. concepts.jsonl holds 36 concepts, Heb.P3.C.001 to C.036. Each record gives every place in the book where the concept appears and the passage ids for those places. Only one concept is stated once (C.031, the devil's defeat, 2:14-15), and for it I give the other places in Scripture that take it up.
+
+Ideas from my first list that I left out as separate concepts, with my reasons:
+- **The leaders (13:7, 17, 24).** The book names them in one chapter only and builds no argument on them. No other Scripture takes them up as Hebrews describes them. They remain referents (ref.48, ref.49) and a handed-on matter (H-23).
+- **Strangers and sojourners (11:9, 13).** This is part of seeking the city God has prepared, and the text joins the two (11:13-16). So I placed it inside C.018.
+- **Copy and shadow.** These words name the earthly side of one contrast, and the text never uses them apart from that contrast. So I placed them inside C.010, the true tent.
+- **The word as judge (4:12-13) and the Spirit speaking in Scripture (3:7; 10:15).** These are aspects of God's speaking, and the text joins them to it (4:12 follows the exposition of Ps 95). So I placed them inside C.001. I also listed the word's judging in C.028.
+- **Sympathy (4:15; 5:2).** The text gives it as a quality of the high priest (2:17 ἐλεήμων; 4:15 συμπαθῆσαι). So I placed it inside C.005.
+- **The mountain of 12:18-24 as a concept.** The text uses it as one contrast. It belongs to drawing near (C.016) and the city (C.018), so I placed it there.
+
+## Prayer at the close
+
+At the close I prayed that the Lord would forgive any error in this work, keep what is true in it, and use it so that his word is understood as he spoke it.
