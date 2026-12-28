@@ -194,3 +194,14 @@ Findings from that check that change my first reading:
 - Prov 30:8 asks for neither riches nor poverty but τὰ δέοντα καὶ τὰ αὐτάρκη, and 30:9 gives the reason, lest being filled one deny. 1 Tim 6:6-9 sets godliness μετὰ αὐταρκείας against the will to be rich. The shared αὐταρκ- stem with the same refusal of riches is a likely allusion; recorded as an allusion with its uncertainty.
 - Deut 19:20 follows the two-or-three-witness law of 19:15 in the same chapter, and reads καὶ οἱ ἐπίλοιποι ἀκούσαντες φοβηθήσονται. 1 Tim 5:19-20 follows the same two steps: ἐπὶ δύο ἢ τριῶν μαρτύρων, then ἵνα καὶ οἱ λοιποὶ φόβον ἔχωσιν. A missing link.
 - Ps 133:2 (Greek) lifts the hands "to the holy place"; 1 Tim 2:8 lifts "holy hands" "in every place". The difference is the point of the verse, not a ground for a link.
+
+## Step 3. The new layer
+
+Recorded: structure.jsonl (13 records: 12 findings, 1 observation; no boundary of the matrix changed), expressions.jsonl (34), titles.jsonl (23), images.jsonl (18), referents.jsonl (24), readings.jsonl (39: 9 passages taken up by later Scripture, 13 passages taking up earlier Scripture, 17 observations that the wording does not demonstrate). Every Greek span of 1 Timothy in these files was checked against the frozen SBLGNT copy (`pass2/prep/edition/1Tim.tsv`) by a script kept outside the repository; two accent mismatches in anchors were corrected.
+
+Points of judgement made at this step:
+- The frame of the letter (1:3-7 / 6:3-5 / 6:20-21) and the matching doxologies are recorded as findings, not observations, because the wording repeats at both ends in five and six places. I claim no more for them than the repetition shows.
+- 3:15 οἶκος θεοῦ carries both "household" (required by 3:4-5, 12) and "house" (στῦλος, ἑδραίωμα). Both are recorded; neither is set aside.
+- The uncertain expressions are left open with their reasons: μιᾶς γυναικὸς ἀνήρ; κρίμα τοῦ διαβόλου; τὴν πρώτην πίστιν ἠθέτησαν; χεῖρας ἐπιτίθει (5:22); διπλῆ τιμή.
+- 1 Tim 2:14 and Rom 5:14 are recorded side by side (readings 1Tim.rd.11), not harmonized.
+- Revelation's use of the double title of 6:15 for the Lamb is a disclosure of later Scripture, recorded apart from what the first hearers understood.
