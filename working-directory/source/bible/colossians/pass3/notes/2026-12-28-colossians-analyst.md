@@ -145,3 +145,11 @@ Thirty-four records written in word-senses.jsonl (Col.ws.1-34). The sense of eac
 Left undecided, with the senses that remain open: ἅγιοι in 1:12 (believers or angels); the subject of εὐδόκησεν in 1:19; εἰς αὐτόν in 1:20; the afflictions of Christ in 1:24; the body of the flesh and the circumcision of Christ in 2:11; ἀπεκδυσάμενος and ἐν αὐτῷ in 2:15; στοιχεῖα in 2:8, 20; θέλων ἐν, θρησκεία τῶν ἀγγέλων and ἐμβατεύων in 2:18; πρὸς πλησμονὴν τῆς σαρκός in 2:23; σωματικῶς in 2:9 (bodily judged, 'in reality' open); ἐπὶ πᾶσιν in 3:14 ('over all' judged, 'above all' open); ὁ κύριος in 3:13.
 
 Judged with the text's own explanation: πρωτότοκος (rank, explained by 1:16 and 1:18 πρωτεύων); πλήρωμα (explained by 2:9 τῆς θεότητος); μυστήριον (explained by 1:26-27 and 2:2); σῶμα in 2:17 (opposite σκιά).
+
+## Step 6: synopses
+
+Fifty synopsis versions written in synopses.jsonl: 29 passages, 15 sections, 4 chapters, the book, and the book as a part of the whole of Scripture. The Pass 2 versions are kept where they stand (pass2/work/synopses.json, prep/matrix.md); nothing was overwritten. Every sentence was written subject first. Where a sense is undecided (1:12 the holy ones; 1:19 the subject of εὐδόκησεν; 1:20 εἰς αὐτόν; 1:24 the afflictions; 2:11 the body of the flesh; 2:15 the subject and ἐν αὐτῷ; 2:18; 2:23; 3:13 the Lord), the synopsis either reproduces the wording or states only what every open reading holds, and the note names the word-sense record.
+
+Two statements were drafted and dropped before writing. (1) That the growth formula of 1:6, 10 echoes Gen 1:28: the Greek of Gen 1:28 has αὐξάνεσθε καὶ πληθύνεσθε, not καρποφορέω, and no record of this pass supports the echo. (2) That 1:12-14 presents God as 'the God of the Exodus': Exod 6:6 shares ῥύομαι and the redemption word, but shared words do not make a link and no link or reading of this pass rests on it. The synopsis states only what the allotment words support (Col.ws.3).
+
+The Pass 2 synopsis of 1:9-14 is close to the text and its one point of care is the change from 'you' (1:12) to 'us' (1:13), which the new version keeps.
