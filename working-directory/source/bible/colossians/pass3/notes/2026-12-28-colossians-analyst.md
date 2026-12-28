@@ -137,3 +137,11 @@ Decisions taken in this step:
 Not made into links, and recorded as observations (in readings, expressions, images or word-senses): Isa 45:3 (two words, different subject); Ps 89:27 (one word); Prov 8:22-25 (possible background of 1:15-18; ἀρχή, ἔκτισεν, πρὸ πάντων are shared, but the text of Colossians reverses the relation, all things being created in him, and does not point to Proverbs); Exod 6:6 (1:13-14); Isa 11:2 (1:9); Gen 1:28 (1:6, 10); Deut 30:6, Deut 10:16, Rom 2:28-29 (2:11); Isa 43:25 (2:14); 2 Cor 2:14 (2:15); 2 Cor 4:16 (3:10 ἀνακαινόω); Rom 8:34 (3:1); Deut 7:6-8 (3:12); 1 Sam 12:24 (3:22-24); Deut 10:17, 2 Chr 19:7 (3:25); 1 Cor 5:3 (2:5); 1 Cor 16:9, 2 Cor 2:12 (4:3); Luke 22:53 (1:13; Luke overlaps Colossians and the direction cannot be judged).
 
 Queued on later books: Acts (3), Mark (2), 2 Timothy (1), Revelation (1).
+
+## Step 5: word senses
+
+Thirty-four records written in word-senses.jsonl (Col.ws.1-34). The sense of each word or expression was judged from its use in Colossians first, then from Paul's other letters, then from the Greek Old Testament in the library copy (CCAT Rahlfs), then from LSJ (library copy) for words not found in Scripture. Every Greek Old Testament passage cited was read in the library text before it was cited (Ps 88:28; Tob 5:3; 9:5; Wis 7:17; 19:18; 4 Macc 12:13; Dan 2:22, 28 Theodotion; Lev 16:29; 2 Macc 2:30; Josh 19:49, 51; Isa 43:25; Ps 50:3, 11; 4 Kgdms 20:3).
+
+Left undecided, with the senses that remain open: ἅγιοι in 1:12 (believers or angels); the subject of εὐδόκησεν in 1:19; εἰς αὐτόν in 1:20; the afflictions of Christ in 1:24; the body of the flesh and the circumcision of Christ in 2:11; ἀπεκδυσάμενος and ἐν αὐτῷ in 2:15; στοιχεῖα in 2:8, 20; θέλων ἐν, θρησκεία τῶν ἀγγέλων and ἐμβατεύων in 2:18; πρὸς πλησμονὴν τῆς σαρκός in 2:23; σωματικῶς in 2:9 (bodily judged, 'in reality' open); ἐπὶ πᾶσιν in 3:14 ('over all' judged, 'above all' open); ὁ κύριος in 3:13.
+
+Judged with the text's own explanation: πρωτότοκος (rank, explained by 1:16 and 1:18 πρωτεύων); πλήρωμα (explained by 2:9 τῆς θεότητος); μυστήριον (explained by 1:26-27 and 2:2); σῶμα in 2:17 (opposite σκιά).
