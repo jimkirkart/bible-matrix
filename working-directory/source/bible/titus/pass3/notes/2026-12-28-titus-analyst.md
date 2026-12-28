@@ -166,3 +166,7 @@ Writings of the same period were consulted in Greek (Rahlfs) for usage only:
 - Sirach 34:25 for λουτρόν as a purifying washing.
 
 None of these writings decides the meaning of Titus. Each record says what the writing shows about the language. Abbott-Smith was compared after the senses were judged from the passages.
+
+## Step 6. Synopses
+
+synopses.jsonl holds 26 new versions: 17 passages, 8 sections and the book. The Pass 2 versions are kept where they stand (in the matrix and in pass2/work/synopses.json). Nothing was overwritten. Each synopsis names only concepts that the text of its unit shows. At 2:13 the synopses keep the wording "our great God and Saviour Jesus Christ", which leaves the question of one person or two as open as the Greek does.
