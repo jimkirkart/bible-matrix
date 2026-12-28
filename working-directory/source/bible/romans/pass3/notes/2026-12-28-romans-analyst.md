@@ -138,3 +138,7 @@ Twenty judgements of sense, nine of them left undecided with the reasons (δικ
 ## Step 6. Synopses
 
 New synopses for every passage of the matrix (139), for the proposed passage Rom.16.25a, for the 27 sections and for the book: 168 records in `synopses.jsonl`, appended as Pass 3 versions. Sections Rom.S25 and Rom.S27 are given the range to 16:27 so that they include the doxology. Where the text leaves a matter open (the ἐγώ of 7:7-25; the referent of 9:5; ἱλαστήριον; περὶ ἁμαρτίας; τέλος) the synopsis says so in a separate sentence and does not decide it. The 9:27 synopsis keeps the text's "the remnant will be saved" and does not add "only".
+
+## Step 7. Corrections and matters handed on
+
+Thirteen corrections to other fields of the matrix (`corrections.jsonl`): the missing doxology and its passage, the chapter 16 summary and section ranges, Pass 2 synopses of 9.4a, 9.27a, 3.21b and the book, the speaker field of the passages of 7:7-25, a misspelt link kind, wrong far-end verses, the far end of 10:21, and the Pass 2 note on Isa 40:14. Eighteen matters handed on (`handed-on.jsonl`). On the reference of facts I did not sign the Romans entry: the brief confines my writing to the book's folder, and I hand the question on.
