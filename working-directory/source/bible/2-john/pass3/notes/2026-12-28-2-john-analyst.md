@@ -132,3 +132,41 @@ Revision (appended): the synopses of 2John.1.1a and 2John.1.7a were revised once
 `corrections.jsonl`, 6 records: the speaker type "apostle"; the chapter synopsis "until he comes"; the book synopsis "by refusing welcome"; the Pass 2 intent on the partitive ἐκ; the status of the ἐκλεκτ- frame; the missing notes of the structure records. Corrections of links are recorded once, in `links.jsonl`. Two draft records that confirmed fields without error (the variants of 1.8 and 1.12) were removed before writing, since the brief asks for no confirmations.
 
 `handed-on.jsonl`, 8 records (H-01 to H-08).
+
+Check of quoted wording (script, for wording only): every span with a reference in the book's records (260) was checked against the SBLGNT text of `prep/plain.md` of each book (WLC for Deuteronomy). One accent error was corrected in `referents.jsonl` (2 John 1:9 τὸν υἱὸν). One quotation in `handed-on.jsonl` H-05 was corrected against the SBLGNT text of John 16:13 (ἐν τῇ ἀληθείᾳ πάσῃ).
+
+## Step 8. Concepts compiled for the council
+
+I reread all of these notes, the running log and every record before compiling. `concepts.jsonl`, 15 concepts:
+
+1. The truth that believers know and that abides in them (contains 2; ground of 3).
+2. Walking in truth: conduct by the truth and the commandments.
+3. The commandment to love one another, given by Jesus, had from the beginning (contains 4).
+4. Love defined as walking according to the commandments.
+5. Abiding: the truth in believers, believers in the teaching.
+6. The confession of Jesus Christ coming in flesh.
+7. Deceivers and the antichrist; leading astray (includes watchfulness, βλέπετε ἑαυτούς).
+8. Having God: having the Father and the Son together.
+9. The teaching of the Christ, held and brought.
+10. Receiving a traveller is partnership in his work (with 3 John 5-10).
+11. Joy made full in fellowship.
+12. Grace, mercy and peace from God the Father and from Jesus Christ.
+13. Election: the chosen people of God.
+14. Labour and its full reward.
+15. What was heard from the beginning as the standard.
+
+Ideas left out, with the reason:
+- The "comings" of 1.7, 1.10, 1.12 (struct.10): a possible play on the verb, not shown by the wording; an observation, not an idea the author returns to.
+- The play on χαίρειν and joy (struct.08): kept inside concept 11 as an observation only; not a concept of its own.
+- Writing and speaking in person (paper and ink; mouth to mouth): a letter-writer's formula (expr.19, expr.20), not an idea the text develops.
+- The identity of the elect lady and her sister: a question of referent (H-04), not a concept.
+- "The elder" as a standing: a title (title.01); the letter does not develop an idea of eldership.
+- The house: the setting of concept 10, not a concept of its own.
+- "The Son of the Father" as a title: recorded as a title (title.06) and included in concept 8, not as a separate concept.
+- Watchfulness: included in concept 7, since in 2 John it is the response to the deceivers and is not developed apart from them.
+
+No idea from the earlier notes was included without my own reading confirming it. The Pass 2 notes name the same ideas in their reading (truth, love, the commandment from the beginning, the deceivers, having the Father and the Son, the teaching, the refusal of welcome, joy); each is confirmed by my reading.
+
+## Prayer at the close
+
+At the close of the book I prayed to the Father, in the name of Jesus, with thanksgiving for His word and for this letter, that His name be hallowed, that He forgive every error in this work and keep it from altering or misrepresenting His word, that what remains uncertain be settled rightly by those who review it, and for deliverance from evil.
