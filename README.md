@@ -57,21 +57,20 @@ All work in the repository is permanent work, committed on its branch. By-produc
 
 ## Branches
 
-`main` holds the current published version. No work is done directly on it. There are three kinds of branch:
+`main` holds the current published version. No work is done directly on it. There are two kinds of branch:
 
 | Branch | Made from | Used for | Merged into |
 |---|---|---|---|
-| `pass3` (one per pass) | `main` | The whole pass. Material that concerns the pass as a whole (instructions, specification, facts) is committed here directly. | `main`, when the pass is complete |
-| `pass3-john` (one per book in a pass) | `pass3` | The work on one book. The analyst writes only in that book's folder under `working-directory/source/`. | `pass3`, when the book is done |
+| `pass3` (one per pass) | `main` | All the work of the pass. Every book is a folder on this branch, and every analyst and council member commits here. | `main`, when the pass is complete |
 | `site/<change>`, such as `site/graph-phone-size` | `main` | One requested change to the website, made in `holy-bible-matrix-site` | `main`, when the change is accepted |
 
-GitHub holds only `main`, the content branches (the passes and their books) and the `site/` branches of current work:
+GitHub holds only `main`, the pass branches and the `site/` branches of current work:
 
 - **A `site/` branch is deleted immediately after it is merged into `main`, and its preview is removed with it.** The publishing workflow deletes it on GitHub; the local copy is deleted with `git branch -d site/<change>`.
-- **Content branches are never deleted.** Every pass branch and every book branch remains on GitHub after it is merged, as the history of the work.
+- **Content branches are never deleted.** Every pass branch remains on GitHub after it is merged, as the history of the work.
 - **No branch named `claude/…` may exist on GitHub.** Work that has been pushed under such a name is moved at once to a branch with its proper name, and the `claude/…` branch is deleted.
 
-After a pass is merged, the next pass gets a new branch made from `main`. The names use a hyphen (`pass3-john`) because Git cannot hold both a branch `pass3` and a branch `pass3/john`.
+After a pass is merged, the next pass gets a new branch made from `main`.
 
 ### Two working folders
 
@@ -102,17 +101,17 @@ Commit after every completed work item. A commit is backed up only once it has b
 
 ### Where the analysts work
 
-Analysts work in the cloud, each on a separate machine with its own partial copy of the repository. The copy holds only the analyst's book folder and the pass-wide material the analyst needs. Each analyst pushes to the branch of its book, so the work reaches GitHub without passing through any other copy. For example, the analyst of John starts with:
+Analysts work in the cloud, each on a separate machine with its own partial copy of the repository. The copy holds only the analyst's book folder and the pass-wide material the analyst needs. Each analyst pushes directly to `pass3`, so the work reaches GitHub without passing through any other copy. For example, the analyst of John starts with:
 
 ```
 git clone --filter=blob:none --no-checkout --branch pass3 https://github.com/jimkirkart/bible-matrix.git
 cd bible-matrix
 git sparse-checkout init --cone
 git sparse-checkout set working-directory/source/bible/john working-directory/instructions working-directory/facts working-directory/research
-git switch -c pass3-john pass3
+git switch pass3
 ```
 
-If the book's branch already exists on GitHub, the last line is `git switch pass3-john`. `git sparse-checkout add <folder>` brings in any further folder that the work requires, such as another book. After every completed work item the analyst commits and runs `git push -u origin pass3-john`.
+`git sparse-checkout add <folder>` brings in any further folder that the work requires, such as another book. After every completed work item the analyst commits, runs `git pull --rebase origin pass3` to take in the work others have pushed, and then runs `git push origin pass3`. An analyst writes in its own book's folder, and in another book's folder only by appending to that book's `queue.jsonl` and running log; where a pull conflicts in one of those files, every appended entry is kept.
 
 The laptop's `holy-bible-matrix-content` folder, which has the pass branch checked out, receives the merged work by `git pull`.
 
