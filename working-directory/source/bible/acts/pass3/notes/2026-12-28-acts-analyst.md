@@ -296,3 +296,7 @@ Points decided in this step:
 - The five Judases, three Ananiases, two Herods and Agrippa, two Jameses after 12.2, two Philips and three Johns are kept apart in referents.jsonl.
 
 Left open in this step (also in readings.jsonl): whether 13.33 ἀναστήσας means raising from the dead or raising up; how 15.21 grounds 15.20; how 21.4 agrees with 20.22 and 21.14; whether 20.25 is contradicted by 1 Tim 1.3, 2 Tim 4.20; the addressee of 1.24; why Jesus stands in 7.56.
+
+## Step 5: word senses
+
+22 records in word-senses.jsonl. The senses that matter most for the reading of the book: ἐκκλησία in three uses (church; the civic assembly of Ephesus 19.32, 39, 40; Israel at Sinai 7.38); σῴζω in three (rescue at sea in 27-28, healing at 4.9 and 14.9, salvation); παῖς 'servant' of Jesus and David; ἀνίστημι of Jesus, with 3.26 and 13.33 left open; μάρτυς is still 'witness' at 22.20; ἐπίσκοπος names the task of the elders (20.17, 28); Ἑλληνιστής means Greek-speaking Jews at 6.1 and 9.29 but Gentiles at 11.20 by the contrast with 11.19. Left open: ἴδιος at 20.28; ἐν ὀλίγῳ at 26.28 (I judge 'with little' more probable). The Greek of the Septuagint and Maccabees cited for νοσφίζομαι, ἀρχηγός and ἐκκλησία was checked in the Rahlfs files of the library.
