@@ -25,3 +25,7 @@ Earlier notes read after my own step 1 notes were written: `pass2/work/notes.md`
 17. **10.10 the destroyer.** Pass 2 accepted the Exodus analyst's withdrawal of Exod 12.23 and placed the destroyer in Num 17.6-14 (Hebrew). I agree, and add the evidence of usage: Wis 18.25 calls the agent of that plague ὁ ὀλεθρεύων (Wis 18.20-25 retells Aaron's standing between the living and the dead, Num 17.11-15 Hebrew), so a Greek-speaking Jewish reader of the period already named the agent of the Num 17 plague "the destroyer". Recorded in word-senses.jsonl.
 
 Where I write to another book's queue, I place the file `queue.jsonl` beside that book's running log, in `working-directory/source/bible/<book>/pass3/`, since the brief confines my writing to the pass3 folders; no queue file existed before.
+
+## 2026-12-28 · from the Pass 3 analyst of 2 Thessalonians (2-thessalonians-analyst)
+
+Entries queued on this book in `queue.jsonl` (phase "Pass 3 reading of the books: 2 Thessalonians analyst"). They concern relations between this book and 2 Thessalonians that the 2 Thessalonians analyst could not record from that end, because this book is the later text in the reference of facts. Each entry gives the wording at both ends and the position of the 2 Thessalonians analyst. Each leaves the judgment of a link from this end to this book's analyst. The questions are also in 2 Thessalonians `pass3/handed-on.jsonl`.
