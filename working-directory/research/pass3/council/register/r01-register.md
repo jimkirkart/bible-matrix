@@ -1735,3 +1735,75 @@ Micah records gathered into earlier entries: H-Mic-01 (r01-016), H-Mic-06 and H-
 - **Books and records.** Micah: H-Mic-10 (Mic.6.6a; Mic.P3.sense.1).
 - **Positions.** "Humbly" or "carefully, attentively". The early witnesses differ: the Targum reads "modest", the Greek "ready"; the Greek of Sirach renders related wording "with exactness" (16:25; 32:3); compare Prov 11:2. The analyst judged the manner of the walk to be without display, holding what both share.
 - **What would settle it.** The word study of «צנע». **Citation needed:** the Hebrew of Ben Sira and the Qumran occurrences, not in the library.
+
+---
+
+## Isaiah
+
+Isaiah records gathered into earlier entries: Isa.P3.H01 (r01-016), Isa.P3.H02 and Isa.P3.H06 (r01-234), Isa.P3.H11 (r01-116).
+
+### r01-253. The sign of Immanuel (Isa 7:14): a first fulfilment in Ahaz's day, and who the «עַלְמָה» is
+
+- **Books and records.** Isaiah: Isa.P3.H03 (Isa.P3.WS01, T06, R04, RD03). Related: r01-249 (the woman in labour of Mic 5:2, which the Micah analyst holds as an observation beside Isa 7:14).
+- **Positions.** The sign is given to the house of David; the son is the one to whom the land belongs (8:8 «אַרְצְךָ עִמָּנוּ אֵל») and the king of 9:5-6; Matthew reads it of Jesus' birth of the virgin (Matt 1:22-23). Whether there was also a child in Ahaz's day the text does not say: the timing (7:16 «כִּי בְּטֶרֶם יֵדַע הַנַּעַר») ties the sign to the fall of Aram and Ephraim, which suggests something the first hearers could see, and 8:4 uses the same words of Maher-shalal-hash-baz. Left open (the Isaiah analyst).
+- **What would settle it.** A council reading of 7:14-16 with 8:1-10 and 9:5-6, and the timeline of the concept study of the Davidic king.
+
+### r01-254. The identity of the servant of YHWH for the first hearers
+
+- **Books and records.** Isaiah: Isa.P3.H04 (Isa.P3.T07, R05, S06, RD13). Related, outside this set and not gathered (each concerns the kind of a New Testament link to Isa 52:13-53:12, not the servant's identity for the first hearers): H-1Pet-12 (1 Pet 2:24 and Isa 53:5); Mark.P3.H-06 (Isa 53 behind Mark 10:45 and 14:24); Phil.P3.H.010 (Phil 2:7 and the Hebrew of Isa 53:12); Rev.P3.H18 (the background of the Lamb); 1Cor.P3.H07 (r01-236).
+- **Positions.** The servant is Israel in 41:8-9; 42:19; 44:1-2, 21, and is called Israel in 49:3 («עַבְדִּי־אָתָּה יִשְׂרָאֵל»). Yet he has a mission to Israel (49:5-6 «לְשׁוֹבֵב יַעֲקֹב אֵלָיו»), suffers for "my people" (53:8 «מִפֶּשַׁע עַמִּי») and is innocent (53:9 «עַל לֹא־חָמָס עָשָׂה»), which Israel is not (42:24; 43:27). The book moves from the one servant to "the servants" (54:17; 65-66). The New Testament identifies the servant of 52:13-53:12 as Jesus (Acts 8:32-35). The analyst records these and decides no single identity for the first hearers.
+- **What would settle it.** The concept study of the servant, reading every servant passage in order and recording what the first hearers could know and what later Scripture discloses.
+
+### r01-255. The first-person speakers of Isa 40:6; 48:16b; 49:1-6; 50:4-9; 59:21; 61:1-3, 10; 62:1
+
+- **Books and records.** Isaiah: Isa.P3.H05 (Isa.P3.R10; C42; synopses of Isa.48.12a, Isa.59.21a, Isa.61.1a, Isa.62.1a). Related, outside this set and not gathered: Luke.P3.H-08 (why the reading at Nazareth stops before Isa 61:2b).
+- **Positions.** 49 and 50 are the servant speaking. 61:1-3 has the Spirit and anointing of the servant (42:1) and of the king (11:2), and Jesus says it is fulfilled in him (Luke 4:21); whether the prophet also speaks of himself is not settled. 48:16b («וְעַתָּה אֲדֹנָי יְהוִה שְׁלָחַנִי וְרוּחוֹ») and 62:1 («לְמַעַן צִיּוֹן לֹא אֶחֱשֶׁה») may be the prophet, the servant or YHWH (compare 42:14 and 65:6 «לֹא אֶחֱשֶׁה», YHWH).
+- **What would settle it.** A council reading of the speakers of chapters 40-66 together.
+
+### r01-256. Whether «צֶמַח יְהוָה» (Isa 4:2) is already a title of the king of David's line
+
+- **Books and records.** Isaiah: Isa.P3.H07 (Isa.P3.WS02, T09).
+- **Positions.** The plain sense, the growth YHWH gives, is judged, because of the parallel «וּפְרִי הָאָרֶץ»; the title sense is left open. Jer 23:5; 33:15; Zech 3:8; 6:12 use «צֶמַח» as a title, all later than Isaiah.
+- **What would settle it.** The word study of «צֶמַח» across the prophets, with the concept study of the Davidic king.
+
+### r01-257. The later reading of «הֵילֵל» (Isa 14:12) as Satan
+
+- **Books and records.** Isaiah: Isa.P3.H08 (Isa.P3.WS03, T11, RD08).
+- **Positions.** The text addresses the king of Babylon (14:4 «עַל־מֶלֶךְ בָּבֶל») and every line fits a man who dies (14:16 «הֲזֶה הָאִישׁ»; 14:19, his corpse). The reading of Satan is an outside reading, not adopted; Luke 10:18 uses different words. Whether the taunt uses a myth of a heavenly rebel as its image is a separate question, left open.
+- **What would settle it.** A council decision on whether the image of the fall from heaven has a referent beyond the king.
+
+### r01-258. Death in the new Jerusalem (Isa 65:20) and death swallowed up (25:8)
+
+- **Books and records.** Isaiah: Isa.P3.H09 (synopses of Isa.25.6a and Isa.65.17a; concepts of death swallowed up and of new creation). Related, outside this set and not gathered (a matter of the Greek text of 25:8): 1Cor.P3.H16 (Theodotion at Isa 25:8 and 1 Cor 15:54).
+- **Positions.** Both are kept as the text gives them: 65:20 («כִּי הַנַּעַר בֶּן־מֵאָה שָׁנָה יָמוּת») describes the new Jerusalem in terms of this life made long and full; 25:8 («בִּלַּע הַמָּוֶת לָנֶצַח») says death itself is removed. The book does not reconcile them. Rev 21:4 takes up 25:8 and 65:19.
+- **What would settle it.** The concept study of death swallowed up and of the new creation, with its timeline.
+
+### r01-259. The text of Isa 63:9a: ketiv «לֹא», qere «לוֹ»
+
+- **Books and records.** Isaiah: Isa.P3.H10 (Isa.P3.WS11, R17; synopsis of Isa.63.7a). Named at r01-003 (the messenger of YHWH) and r01-033 (the same ketiv and qere at Job 13:15).
+- **Positions.** Not settled. (1) Qere «לוֹ»: YHWH shares his people's distress («בְּכָל־צָרָתָם לוֹ צָר»), and the messenger of his presence is the saviour. (2) Ketiv «לֹא» with the Greek («οὐ πρέσβυς οὐδὲ ἄγγελος ἀλλ᾽ αὐτὸς κύριος ἔσωσεν αὐτούς»): YHWH's own presence is the saviour, not a messenger. Compare Exod 23:20-23; 33:14-15.
+- **What would settle it.** A text-critical study of 63:9 with the Qumran Isaiah scrolls and the versions; a council rule for ketiv and qere where the sense differs (r01-033). **Citation needed:** the Qumran Isaiah scrolls (1QIsaa) and the versions at 63:9; none is in the library.
+
+### r01-260. "The everlasting covenant" broken in Isa 24:5
+
+- **Books and records.** Isaiah: Isa.P3.H12 (Isa.P3.WS06; synopsis of Isa.24.4a).
+- **Positions.** (1) The covenant with Noah and every living creature (Gen 9:16 «בְּרִית עוֹלָם»), because the guilt falls on all the earth's inhabitants; compare 24:18 (windows of heaven, Gen 7:11), 26:21 (bloodshed, Gen 9:5-6), 54:9 (the analyst's judgement). (2) The Sinai covenant, because of "laws" and "statute" («עָבְרוּ תוֹרֹת חָלְפוּ חֹק»): recorded as the rival.
+- **What would settle it.** The concept study of the covenant.
+
+### r01-261. Which peg falls in Isa 22:25
+
+- **Books and records.** Isaiah: Isa.P3.H13 (synopses of Isa.22.25a and Isa.22.20a).
+- **Positions.** Not settled. (1) Eliakim himself: 22:23 uses the same words for him («וּתְקַעְתִּיו יָתֵד בְּמָקוֹם נֶאֱמָן»; 22:25 «תָּמוּשׁ הַיָּתֵד הַתְּקוּעָה בְּמָקוֹם נֶאֱמָן»), so the nearest reading is that even Eliakim gives way under the weight of his father's house (22:24). (2) Shebna, the peg once fixed (others).
+- **What would settle it.** A council reading of 22:15-25; Rev 3:7 takes up 22:22 of Christ, which bears on how the office is read.
+
+### r01-262. "The king in his beauty" (Isa 33:17)
+
+- **Books and records.** Isaiah: Isa.P3.H14 (Isa.P3.R12; synopsis of Isa.33.17a).
+- **Positions.** Not settled. (1) YHWH: 33:22 «יְהוָה מַלְכֵּנוּ»; 6:5 «הַמֶּלֶךְ יְהוָה צְבָאוֹת». (2) The promised king of David's line: 32:1 «הֵן לְצֶדֶק יִמְלָךְ־מֶלֶךְ».
+- **What would settle it.** The concept study of the Davidic king, with the title studies of «מֶלֶךְ» in Isaiah.
+
+### r01-263. Whom YHWH takes "also from them" as priests and Levites (Isa 66:21)
+
+- **Books and records.** Isaiah: Isa.P3.H15 (synopsis of Isa.66.18a).
+- **Positions.** Not settled. (1) The Israelites who are brought: the nearest antecedent is the brothers brought as an offering (66:20 «אֶת־כָּל־אֲחֵיכֶם מִכָּל־הַגּוֹיִם»). (2) The nations who are sent and bring: the movement of 66:18-21 is toward the nations, and 56:6-7 already gives foreigners a place at the altar.
+- **What would settle it.** The concept study of the nations coming to Zion.
