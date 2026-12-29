@@ -1017,3 +1017,206 @@ Pass 3 concept council, last stage: writing the one list (brief `instructions/pa
 9. **Open disagreements.**
    - g06 notes that the entry lies close to the persons of the book (referents); g06 kept it as a concept because the book takes up the idea of 1 Samuel 15 (the kingdom given to a better neighbour; the plunder) in its own wording.
 
+### U0500. Those who joined themselves to the Jews
+
+1. **Name.** "Many of the peoples of the land made themselves Jews" (mityahăḏîm); "all who joined themselves to them" (hannilwîm ʿălêhem).
+2. **Description.** Many of the peoples made themselves Jews for fear of the Jews, and the keeping of Purim is bound also on all who joined themselves to them (Esth 8:17; 9:27).
+3. **Original terms.** וְרַבִּים מֵעַמֵּי הָאָרֶץ מִתְיַהֲדִים, wᵉrabbîm mēʿammê hāʾāreṣ mityahăḏîm, "and many of the peoples of the land made themselves Jews" (8:17); וְעַל כָּל־הַנִּלְוִים עֲלֵיהֶם, wᵉʿal kol-hannilwîm ʿălêhem, "and on all who joined themselves to them" (9:27).
+4. **Includes and excludes.** Includes: the two statements, without further account. Excludes: any statement that they turned to the God of Israel, which the text does not make.
+5. **Belongs to.** None.
+6. **Contains.** None.
+7. **Books.** Esther.
+8. **Merged records.** Esth.P3.concept.10 (g06.85).
+9. **Open disagreements.**
+   - Kept open by g06 under g06.49: whether this is the same idea as the nations joining YHWH in Zechariah (g06.49, unit U0333). For: the same verb, nilwâ (Esth 9:27; Zech 2:15), of people of the nations joining. Against: in Esther they join the Jews and make themselves Jews for fear (Esth 8:17), and the text does not say that they turned to the God of Israel; in Zechariah they join YHWH and seek him. The Esther analyst records Zech 2:15 as an observation only. g06 kept them apart.
+   - The meaning of mityahăḏîm and the bearing of Zech 8:19-23 are handed on (H-Esth-04).
+
+### U0501. Favour at a foreign court
+
+1. **Name.** "She won favour and steadfast love before him" (wattiśśāʾ-ḥēn wāḥeseḏ lᵉp̄ānāyw, Esth 2:17).
+2. **Description.** Esther wins favour with Hegai, with all who see her and with the king, and Mordecai rises at the court in the words of Joseph's rise, a favour that the book narrates with no giver named (Esth 2:9, 15, 17; 5:2; 8:2).
+3. **Original terms.** נָשָׂא חֵן, nāśāʾ ḥēn, "win favour" (2:15; 5:2); נָשָׂא חֶסֶד, nāśāʾ ḥeseḏ, "win steadfast love" (2:9, 17); מָצָא חֵן, māṣāʾ ḥēn, "find favour" (5:8; 7:3; 8:5); וַיָּסַר הַמֶּלֶךְ אֶת־טַבַּעְתּוֹ, wayyāsar hammeleḵ ʾet-ṭabbaʿtô, "and the king took off his ring" (8:2; 3:10; compare Gen 41:42).
+4. **Includes and excludes.** Includes: Esther's favour (Esth 2:9, 15, 17; 5:2) and the rise of Mordecai at the court in the words of Joseph's rise (3:10; 6:10-11; 8:2, with Gen 41:42-43). Excludes: "if I have found favour" as a mere formula of court speech, except as it shows Esther's dependence on the king's favour.
+5. **Belongs to.** None.
+6. **Contains.** None.
+7. **Books.** Esther.
+8. **Merged records.** Esth.P3.concept.11 (g06.86).
+9. **Open disagreements.**
+   - Kept open by g06: whether this is a form of YHWH's turning of kings' hearts (g06.33, unit U0467). For: Ezra 7:28 and 9:9 speak of steadfast love (ḥeseḏ) extended "before the king" and "before the kings of Persia", as Esther wins ḥeseḏ "before him" (Esth 2:17); Gen 39:21 and Dan 1:9 make God the giver of such favour. Against: Esther names no giver, and the Esther analyst records Gen 39:21 and Dan 1:9 as observations only. g06 kept them apart.
+   - What the contacts with the Joseph narrative mean is handed on (H-Esth-02).
+
+### U0502. Honour and greatness given by the king
+
+1. **Name.** "What honour and greatness has been done for Mordecai?" (Esth 6:3).
+2. **Description.** The greatness the king displays at the opening of the book is at its close the greatness of the Jew he made great, through the honour asked for Mordecai and given him by Haman's hand (Esth 1:4; 3:1; 6:3-11; 10:2-3).
+3. **Original terms.** יְקָר, yᵉqār, "honour" (1:4, 20; 6:3, 6-11; 8:16); גְּדוּלָּה, gᵉḏûllâ, "greatness" (1:4; 6:3; 10:2); גִּדַּל, giddal, "make great" (3:1; 5:11; 10:2); אֲשֶׁר הַמֶּלֶךְ חָפֵץ בִּיקָרוֹ, ʾăšer hammeleḵ ḥāp̄ēṣ bîqārô, "whom the king delights to honour" (6:6-11).
+4. **Includes and excludes.** Includes: the king's own honour and greatness (Esth 1:4), the greatness he gives Haman (3:1; 5:11), the honour asked for Mordecai and given by Haman's hand (6:3-11), and Mordecai's greatness at the close (9:4; 10:2-3). Excludes: the idea of the exaltation of the humble and the humbling of the proud, which the Esther analyst dropped: the text does not call Mordecai humble, and the wording is of honour given by the king.
+5. **Belongs to.** None.
+6. **Contains.** None.
+7. **Books.** Esther.
+8. **Merged records.** Esth.P3.concept.12 (g06.87).
+9. **Open disagreements.**
+   - Brought by g06 for the director's eye: the record rests on a thread of wording within one book, and its standing as a concept needs judgement.
+
+### U0503. Keeping silent and speaking at such a time
+
+1. **Name.** "If you indeed keep silent at this time" (ʾim-haḥărēš taḥărîšî bāʿēt hazzōʾt, Esth 4:14).
+2. **Description.** Mordecai warns Esther against keeping silent at this time and asks whether she came to the kingdom for such a time, and Esther speaks before the king, saying she would have kept silent had they only been sold as slaves (Esth 4:14; 7:4).
+3. **Original terms.** הַחֲרֵשׁ תַּחֲרִישִׁי, haḥărēš taḥărîšî, "if you indeed keep silent" (4:14); הֶחֱרַשְׁתִּי, heḥĕraštî, "I would have kept silent" (7:4); לְעֵת כָּזֹאת, lᵉʿēṯ kāzōʾt, "for such a time as this" (4:14).
+4. **Includes and excludes.** Includes: the charge and its fulfilment in the same verb. Excludes: Esther's earlier silence about her people (Esth 2:10, 20), which is in g06.89 (unit U0504).
+5. **Belongs to.** None.
+6. **Contains.** None.
+7. **Books.** Esther.
+8. **Merged records.** Esth.P3.concept.13 (g06.88).
+9. **Open disagreements.**
+   - Brought by g06 for the director's eye: the record rests on two uses of one verb in one book, joined by the narrator (Esth 4:14; 7:4); g06 judged it an idea the book returns to and connects, but its standing as a concept needs judgement.
+   - The sense of Esth 7:4b is handed on (H-Esth-09).
+
+### U0504. Esther's people and kindred
+
+1. **Name.** "Her people and her kindred" (ʿammāh ûmôlaḏtāh).
+2. **Description.** Esther hides her people and kindred at Mordecai's command, is charged by him to plead for her people, and pleads before the king for her life and her people's, unable to see the destruction of her kindred (Esth 2:10, 20; 4:8; 7:3-4; 8:6).
+3. **Original terms.** עַמָּהּ, ʿammāh, "her people"; מוֹלַדְתָּהּ, môlaḏtāh, "her kindred" (2:10, 20); עַמִּי, ʿammî, "my people" (7:3-4; 8:6); מוֹלַדְתִּי, môlaḏtî, "my kindred" (8:6).
+4. **Includes and excludes.** Includes: the pair repeated from hiding (Esth 2:10, 20) to charge (4:8) to plea (7:3-4; 8:6). Excludes: the Jews as a whole, except as Esther names them as her own.
+5. **Belongs to.** None.
+6. **Contains.** None.
+7. **Books.** Esther.
+8. **Merged records.** Esth.P3.concept.14 (g06.89).
+9. **Open disagreements.**
+   - Brought by g06 for the director's eye: like g06.88 (unit U0503), the record rests on a thread of wording within one book, and its standing as a concept needs judgement.
+
+### U0505. The record written before the king
+
+1. **Name.** "It was written in the book of the chronicles before the king" (wayyikkāṯēḇ bᵉsēp̄er diḇrê hayyāmîm lip̄nê hammeleḵ, Esth 2:23).
+2. **Description.** Mordecai's service is written in the chronicles before the king, found and read on the sleepless night as the turning point of the book, and at the close Mordecai's greatness is written in the chronicles of the kings of Media and Persia (Esth 2:23; 6:1-2; 10:2).
+3. **Original terms.** וַיִּכָּתֵב בְּסֵפֶר דִּבְרֵי הַיָּמִים לִפְנֵי הַמֶּלֶךְ, "and it was written in the book of the chronicles before the king" (2:23); סֵפֶר הַזִּכְרֹנוֹת, sēp̄er hazzikrōnôṯ, "the book of records (memorials)" (6:1); וַיִּמָּצֵא כָתוּב, wayyimmāṣēʾ ḵāṯûḇ, "and it was found written" (6:2); הֲלוֹא־הֵם כְּתוּבִים עַל־סֵפֶר דִּבְרֵי הַיָּמִים, hălôʾ-hēm kᵉṯûḇîm ʿal-sēp̄er diḇrê hayyāmîm, "are they not written in the book of the chronicles?" (10:2).
+4. **Includes and excludes.** Includes: the record left unrewarded that becomes the turning point (Esth 6:1-3), and the close in the formula of the annals of Kings (10:2, with 1 Kgs 14:29). Excludes: the written decrees and letters; the record of Purim "written in the book" (Esth 9:32), which may or may not be the same book.
+5. **Belongs to.** None.
+6. **Contains.** None.
+7. **Books.** Esther.
+8. **Merged records.** Esth.P3.concept.15 (g06.90).
+9. **Open disagreements.**
+   - Kept open by g06: whether this and Malachi's book of remembrance (g06.102, unit U0513) speak of one idea. For: the wording is close, a deed written in a book of memorials "before" the one who will act on it, so that it is not forgotten (Esth 2:23; 6:1 sēp̄er hazzikrōnôṯ; Mal 3:16 wayyikkāṯēḇ sēp̄er zikkārôn lᵉp̄ānāyw), and both records lead to the honouring of those written. Against: Esther's book is the king's annal and its writing a court routine; Malachi's is written before YHWH for those who fear him; the Esther analyst records Mal 3:16 as an observation only. g06 kept them apart, since joining them would read the king of Persia as standing for YHWH, which the text of Esther does not say.
+
+### U0506. Faithfulness to covenant and its betrayal (bāḡaḏ)
+
+1. **Name.** "Why do we deal treacherously each against his brother, profaning the covenant of our fathers?" (Mal 2:10).
+2. **Description.** Those bound by covenant before YHWH, brother, YHWH and wife, are to keep faith with one another, and betrayal of one is profaning the covenant of the fathers and what is holy to YHWH (Mal 2:10-16).
+3. **Original terms.** בָּגַד, bāḡaḏ, "deal treacherously, betray" (2:10, 11, 14, 15, 16); נִבְגַּד אִישׁ בְּאָחִיו, niḇgaḏ ʾîš bᵉʾāḥîw, "we deal treacherously each against his brother" (2:10); לְחַלֵּל בְּרִית אֲבֹתֵינוּ, lᵉḥallēl bᵉrîṯ ʾăḇōtênû, "to profane the covenant of our fathers" (2:10); בָּגְדָה יְהוּדָה, bāḡᵉḏâ yᵉhûḏâ, "Judah has dealt treacherously" (2:11); כִּי חִלֵּל יְהוּדָה קֹדֶשׁ יְהוָה, kî ḥillēl yᵉhûḏâ qōḏeš YHWH, "for Judah has profaned the holy thing of YHWH" (2:11); וְלֹא תִבְגֹּדוּ, wᵉlōʾ ṯiḇgōḏû, "and do not deal treacherously" (2:16).
+4. **Includes and excludes.** Includes: the five uses of the verb that bind Mal 2:10-16; the covenant of Levi (2:4-8), the covenant of the fathers (2:10) and the covenant wife (2:14) as covenants of the one God; the marriage to the daughter of a foreign god (2:11); "the messenger of the covenant" who comes (3:1). Excludes: deceit in general; covenant as a human contract without YHWH.
+5. **Belongs to.** None.
+6. **Contains.** U0507 (g06.95. The covenant with Levi, and the priest as messenger of YHWH); U0508 (g06.96. Marriage as covenant, with YHWH as witness); both as g06.94 records them.
+7. **Books.** Malachi.
+8. **Merged records.** Mal.concept.7 (g06.94).
+9. **Open disagreements.**
+   - Kept open by g06: whether betrayal (bāḡaḏ) here and unfaithfulness (maʿal, g06.02, unit U0137) are one concept. For: Mal 2:11 and Ezra 9:2 describe the same act, the marriage of Judah with the peoples or the daughter of a foreign god, as the profaning of what is holy to YHWH (Mal 2:11 ḥillēl ... qōḏeš YHWH; Ezra 9:2 hiṯʿārᵉḇû zeraʿ haqqōḏeš ... bammaʿal hazzeh), so that the two words may name one breach. Against: bāḡaḏ in Malachi reaches the faith kept between brothers and between husband and wife (Mal 2:10, 14-16), which maʿal in g06's records does not, and different words make one concept only if the text shows one idea. g06 kept them apart. Mal.ho.3 (Malachi and Ezra-Nehemiah) bears on it.
+
+### U0507. The covenant with Levi, the covenant of the priesthood, and its purity
+
+1. **Name.** "My covenant with Levi" (bᵉrîṯî ʾeṯ-lēwî, Mal 2:4); "the covenant of the priesthood" (bᵉrîṯ hakkᵉhunnâ, Neh 13:29).
+2. **Description.** YHWH's covenant with the priestly tribe gave life and peace and required fear, so that the priest is to keep knowledge, give true instruction and serve as YHWH's messenger, and the priesthood is to be kept pure by descent, purification and separation, so that its corruption and defilement is the breach of the covenant of Levi and of the priesthood, which YHWH purifies so that it stands (Mal 2:4-9; 3:3; Neh 7:64; 12:30; 13:28-30).
+3. **Original terms.** בְּרִיתִי אֶת־לֵוִי, bᵉrîṯî ʾeṯ-lēwî, "my covenant with Levi" (Mal 2:4); בְּרִיתִי הָיְתָה אִתּוֹ הַחַיִּים וְהַשָּׁלוֹם, bᵉrîṯî hāyᵉṯâ ʾittô haḥayyîm wᵉhaššālôm, "my covenant was with him, life and peace" (2:5); תּוֹרַת אֱמֶת, tôraṯ ʾĕmeṯ, "true instruction" (2:6); כִּי מַלְאַךְ יְהוָה־צְבָאוֹת הוּא, kî malʾaḵ YHWH-ṣᵉḇāʾôṯ hûʾ, "for he is the messenger of YHWH of hosts" (2:7); שִׁחַתֶּם בְּרִית הַלֵּוִי, šiḥattem bᵉrîṯ hallēwî, "you have corrupted the covenant of Levi" (2:8); וְטִהַר אֶת־בְּנֵי־לֵוִי, wᵉṭihar ʾeṯ-bᵉnê-lēwî, "and he will purify the sons of Levi" (3:3); גָּאַל, gāʾal (II), "defile" (וַיְגֹאֲלוּ מִן־הַכְּהֻנָּה, "they were excluded as defiled from the priesthood", Neh 7:64; גָּאֳלֵי הַכְּהֻנָּה, "the defilements of the priesthood", 13:29); בְּרִית הַכְּהֻנָּה, bᵉrîṯ hakkᵉhunnâ, "the covenant of the priesthood" (13:29); טָהֵר, ṭāhēr, "be clean" (וַיִּטַּהֲרוּ, 12:30); מִשְׁמֶרֶת הַטָּהֳרָה, mišmereṯ haṭṭohŏrâ, "the charge of purification" (12:45).
+4. **Includes and excludes.** Includes: the command and curse sent so that the covenant may stand (Mal 2:4); the true priest of 2:5-7 as the measure of the priests' failure (2:8-9) and the goal of the refining (3:3); Levi's turning many from iniquity (2:6), taken up in Elijah's turning (3:24); the priest as messenger, which g06 notes belongs also to the line of messengers at g06.98 (unit U0510); purification of priests, people, gates and wall (Neh 12:30, 45; 13:9, 22, 30), and the covenant given to Phinehas (Num 25:13), which g07.E21 holds behind Neh 13:29. Excludes: priesthood as hereditary privilege without duty; instruction as the priest's own wisdom; the covenant as ended by the priests' failure; ritual cleanness alone; the purity of the people in general (g07.E19, unit U0061); the holy priesthood of 1 Pet 2:5, 9, a different referent kept in g07.E99 (unit U0583).
+5. **Belongs to.** U0506 (g06.94. Faithfulness to covenant and its betrayal), as g06.95 records it (the Malachi record). g07.E21 records no broader concept.
+6. **Contains.** None.
+7. **Books.** Malachi, Nehemiah.
+8. **Merged records.** Mal.concept.6 (g06.95); Neh.concept.22 (g07.E21).
+9. **Open disagreements.**
+   - Within the unit (writer's reading): g06.95 centres on the covenant with Levi as a covenant of life, peace, fear and true instruction, the priest as messenger, and YHWH's refining; g07.E21 centres on the purity of the priesthood by descent, purification and separation from marriage with enemies, and names the covenant of the priesthood at its breach (Neh 13:29). The members judged them one idea; whether the purity of the priesthood by descent and purification belongs to the one concept or is a narrower one is left open.
+   - The relation of Mal 2:4-9 to Neh 13:29 is handed on (Mal.ho.3).
+   - With U0026 (g01-027. The covenant of peace and of perpetual priesthood), for g06.95: g06 judged own broader (Num 25:12-13 הִנְנִי נֹתֵן לוֹ אֶת־בְּרִיתִי שָׁלוֹם ... בְּרִית כְּהֻנַּת עוֹלָם and Mal 2:5: the covenant of peace given to Levi, with fear; g06.95 also holds the priest's instruction, failure and refining; doubt: Malachi names Levi, not Phinehas, and whether the covenant with Levi is that of Num 25:12 or of Deut 33:8-11 is not decided; g01-027's centre is zeal, which Malachi does not name). g01 judged same idea (both are YHWH's covenant with the priestly line, a covenant of life and peace given for the priest's fear and zeal: Num 25:12-13; Mal 2:4-6 וְרַבִּים הֵשִׁיב מֵעָוֺן, as Phinehas turned back wrath, Num 25:11; doubt: Malachi names Levi, and Num 18:19, the covenant of salt, may also stand behind Mal 2:4).
+   - With U0026, for g07.E21: g07 judged own broader (Neh 13:29 וּבְרִית הַכְּהֻנָּה takes up Num 25:13, the covenant given to Phinehas for his zeal against a marriage with a foreign woman, 25:6-8; g07.E21 includes it beside purity by descent and purification; doubt: g01-027 is centred on Phinehas's zeal and atonement, which Nehemiah does not mention). g01 judged related but distinct (g07.E21 names a covenant of the priesthood as Num 25:13 does, but is the purity of the priesthood by descent and separation, g01-027 the covenant given to Phinehas).
+   - With U0081 (g01-082. The priesthood), for g07.E21: g07 judged own narrower (Lev 21:14-15 כִּי אִם־בְּתוּלָה מֵעַמָּיו יִקַּח אִשָּׁה וְלֹא־יְחַלֵּל זַרְעוֹ is the law of the priest's holy line and marriage that g01-082 compiles, and Neh 13:28 is its breach). g01 made no judgement of the pair.
+
+### U0508. Marriage as covenant, with YHWH as witness
+
+1. **Name.** "YHWH was witness between you and the wife of your youth ... she is your companion and the wife of your covenant" (Mal 2:14).
+2. **Description.** The bond between a man and the wife of his youth is a covenant made before YHWH, who is witness to it, and sending her away is betrayal and violence that makes the husband's offering unacceptable (Mal 2:13-16).
+3. **Original terms.** אֵשֶׁת נְעוּרֶיךָ, ʾēšeṯ nᵉʿûreḵā, "the wife of your youth"; וְאֵשֶׁת בְּרִיתֶךָ, wᵉʾēšeṯ bᵉrîṯeḵā, "and the wife of your covenant" (2:14); יְהוָה הֵעִיד, YHWH hēʿîḏ, "YHWH was witness" (2:14); שַׁלַּח, šallaḥ, "sending away, divorce" (2:16); וְכִסָּה חָמָס עַל־לְבוּשׁוֹ, wᵉḵissâ ḥāmās ʿal-lᵉḇûšô, "and covers his garment with violence" (2:16).
+4. **Includes and excludes.** Includes: the marriage charge set between the charge of marrying a foreign god's daughter (Mal 2:11) and the refusal of the offering (2:13), with Prov 2:17 and the divorce law (Deut 24:1-4) behind it. Excludes: marriage as a private arrangement; divorce as morally neutral.
+5. **Belongs to.** U0506 (g06.94. Faithfulness to covenant and its betrayal), as g06.96 records it (the Malachi record).
+6. **Contains.** None.
+7. **Books.** Malachi.
+8. **Merged records.** Mal.concept.8 (g06.96).
+9. **Open disagreements.**
+   - The text and sense of Mal 2:15-16 are handed on (Mal.ho.5).
+
+### U0509. The justice of God questioned and answered
+
+1. **Name.** "Where is the God of justice?" (ʾayyēh ʾĕlōhê hammišpāṭ, Mal 2:17).
+2. **Description.** The people charge YHWH with indifference to evil or with favour to evildoers, in words spoken against him, and YHWH answers that he is coming to judge, will be a swift witness against the wrongdoers, and will show the distinction between righteous and wicked on his day (Mal 2:17-3:5; 3:13-21).
+3. **Original terms.** הוֹגַעְתֶּם יְהוָה בְּדִבְרֵיכֶם, hôḡaʿtem YHWH bᵉḏiḇrêḵem, "you have wearied YHWH with your words" (2:17); כָּל־עֹשֵׂה רָע טוֹב בְּעֵינֵי יְהוָה, kol-ʿōśēh rāʿ ṭôḇ bᵉʿênê YHWH, "everyone who does evil is good in YHWH's eyes" (2:17); אַיֵּה אֱלֹהֵי הַמִּשְׁפָּט, ʾayyēh ʾĕlōhê hammišpāṭ, "where is the God of justice?" (2:17); וְקָרַבְתִּי אֲלֵיכֶם לַמִּשְׁפָּט, wᵉqāraḇtî ʾălêḵem lammišpāṭ, "and I will draw near to you for judgement" (3:5); חָזְקוּ עָלַי דִּבְרֵיכֶם, ḥāzᵉqû ʿālay diḇrêḵem, "your words have been hard against me" (3:13).
+4. **Includes and excludes.** Includes: the complaint made twice (Mal 2:17; 3:13-15) and answered twice, by the coming (3:1-5) and by the day (3:16-21), with the answer taking up the complaint's words ("evildoers", "serve God", "test"). Excludes: a defence of God by argument; God's justice as present prosperity.
+5. **Belongs to.** None.
+6. **Contains.** U0487 (g06.69. The distinction between righteous and wicked), as g06.97 records it (g06 wrote g06.69 in full under g06.66).
+7. **Books.** Malachi.
+8. **Merged records.** Mal.concept.9 (g06.97).
+9. **Open disagreements.**
+   - With U0087 (g01-088. The two ways, and the end of the wicked): g06 judged own narrower (Job 21:7; Ps 73:3, the scandal that the wicked prosper, resolved in their end; Mal 2:17 and 3:15 גַּם־נִבְנוּ עֹשֵׂי רִשְׁעָה גַּם בָּחֲנוּ אֱלֹהִים make that charge, answered by YHWH's coming and day; doubt: g06.69 stands in the same relation to g01-088, and in Malachi the charge is spoken against YHWH by the people, 3:13, not by a righteous sufferer). g01 judged related but distinct (Mal 3:14-15 is the complaint of Ps 73:3, 12-13, and both are answered by the end of the wicked, Mal 3:18-21; Ps 73:17-20, but g06.97 is God's justice questioned and answered, g01-088 the two ways).
+
+### U0510. The messenger sent before YHWH
+
+1. **Name.** "Behold, I send my messenger, and he will clear the way before me" (hinnî šōlēaḥ malʾāḵî ûp̄innâ-ḏereḵ lᵉp̄ānāy, Mal 3:1).
+2. **Description.** YHWH sends a messenger ahead of his own coming to prepare the way, and the book sets him in a line of messengers: the prophet, the priest as messenger, the messenger before YHWH, the messenger of the covenant and Elijah (Mal 1:1; 2:7; 3:1, 23).
+3. **Original terms.** הִנְנִי שֹׁלֵחַ מַלְאָכִי, hinnî šōlēaḥ malʾāḵî, "behold, I send my messenger" (3:1); וּפִנָּה־דֶרֶךְ לְפָנָי, ûp̄innâ-ḏereḵ lᵉp̄ānāy, "and he will clear the way before me" (3:1); מַלְאַךְ הַבְּרִית, malʾaḵ habbᵉrîṯ, "the messenger of the covenant" (3:1); הִנֵּה אָנֹכִי שֹׁלֵחַ לָכֶם אֵת אֵלִיָּה הַנָּבִיא, hinnēh ʾānōḵî šōlēaḥ lāḵem ʾēṯ ʾēliyyâ hannāḇîʾ, "behold, I am sending you Elijah the prophet" (3:23).
+4. **Includes and excludes.** Includes: the messenger sent before YHWH, in the words of Exod 23:20 and Isa 40:3, and the sending formula repeated for Elijah (Mal 3:23). Excludes: the messenger as an angel in the common sense (the text does not say so); the identification of the messengers with one another beyond what the text states.
+5. **Belongs to.** None.
+6. **Contains.** U0511 (g06.99. Elijah before the day; the turning of hearts), as g06.98 records it.
+7. **Books.** Malachi.
+8. **Merged records.** Mal.concept.10 (g06.98).
+9. **Open disagreements.**
+   - The identity of "my messenger", "the Lord" and "the messenger of the covenant" (Mal 3:1) and of Elijah (3:23), and the tension of John 1:21 with Matt 11:14 and 17:12, are handed on (Mal.ho.4); whether malʾāḵî in Mal 1:1 is a name or the title "my messenger" (Mal.ho.8).
+   - The line of messengers overlaps g06.36 (unit U0468), where the word by the hand of the prophet (Mal 1:1) is merged, and g06.95 (unit U0507), where the priest is called messenger; g06 kept this entry for the messenger sent before YHWH's coming.
+
+### U0511. Elijah before the day; the turning of hearts
+
+1. **Name.** "I am sending you Elijah the prophet before the coming of the great and fearful day of YHWH" (Mal 3:23).
+2. **Description.** YHWH will send Elijah the prophet before his great and fearful day to turn the hearts of fathers to sons and of sons to fathers, so that he need not come and strike the land with the ban (Mal 3:23-24).
+3. **Original terms.** אֵלִיָּה הַנָּבִיא, ʾēliyyâ hannāḇîʾ, "Elijah the prophet"; לִפְנֵי בּוֹא יוֹם יְהוָה, lip̄nê bôʾ yôm YHWH, "before the coming of the day of YHWH" (3:23); וְהֵשִׁיב לֵב־אָבוֹת עַל־בָּנִים וְלֵב בָּנִים עַל־אֲבוֹתָם, wᵉhēšîḇ lēḇ-ʾāḇôṯ ʿal-bānîm wᵉlēḇ bānîm ʿal-ʾăḇôṯām, "and he will turn the heart of fathers to sons and the heart of sons to their fathers" (3:24); פֶּן־אָבוֹא וְהִכֵּיתִי אֶת־הָאָרֶץ חֵרֶם, pen-ʾāḇôʾ wᵉhikkêṯî ʾeṯ-hāʾāreṣ ḥērem, "lest I come and strike the land with the ban" (3:24).
+4. **Includes and excludes.** Includes: Elijah repeating the sending formula of Mal 3:1, his turning recalling Carmel (1 Kgs 18:37) and Levi's turning many from iniquity (Mal 2:6), and mercy going before judgement. Excludes: Elijah as the Lord himself; the turning as family reconciliation only, apart from turning to YHWH. Sirach 48:10 is an outside reading, not Scripture, and g06 did not use it.
+5. **Belongs to.** U0510 (g06.98. The messenger sent before YHWH), as g06.99 records it (the Malachi record).
+6. **Contains.** None.
+7. **Books.** Malachi.
+8. **Merged records.** Mal.concept.22 (g06.99).
+9. **Open disagreements.**
+   - The identity of Elijah (Mal 3:23) and the tension of John 1:21 with Matt 11:14 and 17:12 are handed on (Mal.ho.4); see U0510.
+   - With U0860 (g11.075. Elijah who comes first, and the forerunner's fate): g06 judged same idea (Mark 9:11-12 δεῖ Ἠλίαν ἐλθεῖν πρῶτον ... ἀποκαθιστάνει πάντα, with John in Elijah's dress, 1:6, and Mal 3:23-24, LXX Mal 3:23 ὃς ἀποκαταστήσει καρδίαν πατρὸς πρὸς υἱόν, the verb of Mark 9:12: the same Elijah sent before, to restore; doubt: g11.075's centre is the claim that Elijah has come in John and suffered, g06.99's the promise before the day; whether the fulfilment belongs to the concept is later disclosure, for the director; g11.075 records John 1:21 against). g11 judged related but distinct (Mark answers the expectation Malachi gives, Mark 9:12-13 καὶ Ἠλίας ἐλήλυθεν, but g11.075 adds Elijah's suffering "as it is written" and the forerunner's death before the Son of Man, which Malachi does not have; doubt: if a promise and its stated fulfilment are taken as one concept, the relation would be same idea or own broader).
+
+### U0512. YHWH's unchangeableness
+
+1. **Name.** "For I YHWH have not changed, and you, sons of Jacob, are not consumed" (kî ʾănî YHWH lōʾ šānîṯî, Mal 3:6).
+2. **Description.** YHWH does not change in his purpose and love toward Jacob, and therefore Jacob's sons, unchanged in their sin since the days of their fathers, are not consumed (Mal 3:6-7).
+3. **Original terms.** כִּי אֲנִי יְהוָה לֹא שָׁנִיתִי, kî ʾănî YHWH lōʾ šānîṯî, "for I YHWH have not changed" (3:6); וְאַתֶּם בְּנֵי־יַעֲקֹב לֹא כְלִיתֶם, wᵉʾattem bᵉnê-yaʿăqōḇ lōʾ ḵᵉlîṯem, "and you, sons of Jacob, are not consumed" (3:6); לְמִימֵי אֲבֹתֵיכֶם סַרְתֶּם מֵחֻקַּי, lᵉmîmê ʾăḇōṯêḵem sartem mēḥuqqay, "from the days of your fathers you have turned aside from my statutes" (3:7).
+4. **Includes and excludes.** Includes: the statement at the hinge of the book, which answers "who can endure?" (Mal 3:2), recalls the love of 1:2 and grounds the call to return (3:7). Excludes: unchangeableness as indifference; a statement about God's being apart from his faithfulness to his people. Ezra's prayer, "would you not be angry with us until we were consumed?" (Ezra 9:14), lies near it (g06.39, unit U0469). The Malachi record grounds it in YHWH's love for Jacob (g06.15, unit U0127) and has it ground return (g06.09, unit U0161); g06 recorded these as relations, not as Belongs to or Contains.
+5. **Belongs to.** None.
+6. **Contains.** None.
+7. **Books.** Malachi.
+8. **Merged records.** Mal.concept.15 (g06.100).
+9. **Open disagreements.** None.
+
+### U0513. The book of remembrance
+
+1. **Name.** "A book of remembrance was written before him" (wayyikkāṯēḇ sēp̄er zikkārôn lᵉp̄ānāyw, Mal 3:16).
+2. **Description.** YHWH hears those who fear him and has a record written before him, so that they are not forgotten on his day (Mal 3:16-17).
+3. **Original terms.** סֵפֶר זִכָּרוֹן, sēp̄er zikkārôn, "book of remembrance"; וַיַּקְשֵׁב יְהוָה וַיִּשְׁמָע וַיִּכָּתֵב סֵפֶר זִכָּרוֹן לְפָנָיו, wayyaqšēḇ YHWH wayyišmāʿ wayyikkāṯēḇ sēp̄er zikkārôn lᵉp̄ānāyw, "and YHWH paid attention and heard, and a book of remembrance was written before him" (3:16).
+4. **Includes and excludes.** Includes: the record stated once, answering the complaint that serving God is futile (Mal 3:14). Excludes: a human archive; a record of deeds for merit.
+5. **Belongs to.** U0078 (g01-079. The fear of YHWH), as g06.102 records it under g06.101 (The fear of YHWH and the God-fearers), by the Malachi record. Agreed: U0396 (g04.74. The book of God's record), judged broader by g04 and narrower by g06 (Dan 12:1 כָּל־הַנִּמְצָא כָּתוּב בַּסֵּפֶר; Exod 32:32; Isa 4:3, with Mal 3:16-17: a book written before God of those who are his, so that they are spared on his day).
+6. **Contains.** None.
+7. **Books.** Malachi.
+8. **Merged records.** Mal.concept.20 (g06.102).
+9. **Open disagreements.**
+   - Whether this and Esther's record written before the king (g06.90, unit U0505) speak of one idea: kept open by g06; see U0505.
+
+### U0514. The law of God as the wisdom of God
+
+1. **Name.** "According to the wisdom of your God that is in your hand" (kᵉḥoḵmaṯ ʾĕlāhāḵ dî-ḇîḏāḵ, Ezra 7:25).
+2. **Description.** The law that Ezra holds is named in the king's letter the wisdom of his God and given standing as law in the province, and to know it and to teach it is Ezra's task (Ezra 7:10, 14, 25-26).
+3. **Original terms.** כְּחָכְמַת אֱלָהָךְ דִּי־בִידָךְ, kᵉḥoḵmaṯ ʾĕlāhāḵ dî-ḇîḏāḵ, "according to the wisdom of your God that is in your hand" (7:25, Aramaic); בְּדָת אֱלָהָךְ דִּי בִידָךְ, bᵉḏāṯ ʾĕlāhāḵ dî ḇîḏāḵ, "according to the law of your God that is in your hand" (7:14, Aramaic); לִדְרוֹשׁ אֶת־תּוֹרַת יְהוָה וְלַעֲשֹׂת וּלְלַמֵּד, liḏrôš ʾeṯ-tôraṯ YHWH wᵉlaʿăśōṯ ûlᵉlammēḏ, "to seek the Torah of YHWH and to do and to teach" (7:10).
+4. **Includes and excludes.** Includes: the king's letter calling the law in Ezra's hand first law (Ezra 7:14) and then wisdom (7:25), after the narrator has said that Ezra seeks it, does it and teaches it (7:10). Excludes: human wisdom or royal law as its source; the law as merely a national custom. The link to Deut 4:6 is marked possible by the Ezra analyst.
+5. **Belongs to.** U0140 (g02.E020. The book of the Torah: written, read, taught and kept), as g06.104 records it under g06.103 (Remember the Torah of Moses); the Ezra record relates it to worship according to what is written.
+6. **Contains.** None.
+7. **Books.** Ezra.
+8. **Merged records.** Ezra.concept.7 (g06.104).
+9. **Open disagreements.**
+   - With U0098 (g01-099. The torah of YHWH): g06 judged related but distinct (Ps 19:8 עֵדוּת יְהוָה נֶאֱמָנָה מַחְכִּימַת פֶּתִי, the torah that makes wise, and Ezra 7:25; but in the Psalm the torah makes the simple wise, in Ezra the law is called wisdom by a foreign king, and g01-099's centre is delight and meditation). g01 judged own broader (g01-099 holds the torah that makes wise, Ps 19:8; 119:98, and g06.104 is the law named the wisdom of God; doubt: Ezra's wording is the Persian king's, and g06 may judge it an outside naming, not a concept of its own).
+
