@@ -458,3 +458,115 @@ The questions below are those of the Open disagreements of the units U0644 to U0
 **Decision and reason.** One concept. 1 John states the very idea of U0675, in the verb and the form of John's Gospel: the Father sent the Son into the world, that we might live through him, as propitiation for our sins, as Saviour of the world (1 John 4:9-10, 14; John 3:17 «οὐ γὰρ ἀπέστειλεν ὁ θεὸς τὸν υἱὸν εἰς τὸν κόσμον ἵνα κρίνῃ τὸν κόσμον, ἀλλ’ ἵνα σωθῇ ὁ κόσμος δι’ αὐτοῦ»). That 1 John states it in the setting of God's love (4:9-10 «ἐν τούτῳ ἐφανερώθη ἡ ἀγάπη τοῦ θεοῦ») does not make it another concept: the sending is the act in which the love is shown, and the passage belongs to both concepts. The units in which the 1 John places now lie are about other things, and stay as they are.
 
 **Change to the list.** No units are merged. U0675's Includes field names 1 John 4:9-10, 14 as places of the concept, and its Books field adds 1 John. The relation of U0675 to U0598 is recorded as an overlap at 1 John 4:9-10.
+
+#### Question 32. U0676 (Persecution of those born according to the Spirit) and U0690 (The reproach of Christ, borne without the camp)
+
+**Question.** Whether persecution in Galatians and the reproach of Christ in Hebrews are one concept (U0676 (a); U0690).
+
+**Entries and records.** U0676 merges Gal.P3.K029 (g08.E106). U0690 merges Heb.P3.C.026 (g08.E128). No record joins them; g08 did not merge them.
+
+**Options and support.**
+- One concept. Both name suffering from others for siding with Christ, and both tie it to the cross: «τί ἔτι διώκομαι; ἄρα κατήργηται τὸ σκάνδαλον τοῦ σταυροῦ» (Gal 5:11); «ἵνα τῷ σταυρῷ τοῦ Χριστοῦ μὴ διώκωνται» (6:12); «ἐξερχώμεθα πρὸς αὐτὸν ἔξω τῆς παρεμβολῆς, τὸν ὀνειδισμὸν αὐτοῦ φέροντες» (Heb 13:13), after the cross whose shame Jesus despised (12:2).
+- Two concepts. Galatians names it with διώκω and frames it as the one born after the flesh persecuting the one born after the Spirit (4:29), and includes Paul as the former persecutor (1:13, 23); Hebrews names it with ὀνειδισμός and θλῖψις and frames it as sharing the shame of Christ, as Moses did, outside the camp (10:33; 11:26; 13:13) (g08.E106; g08.E128).
+
+**Decision and reason.** Two concepts. Each letter develops its own idea, with its own words and its own figure, and neither takes up the other. In Galatians persecution is a pattern of two births: as then the son of the flesh persecuted the son of the promise, so now (4:29); it is the cost of preaching the cross without circumcision (5:11; 6:12), and the letter's frame includes Paul's own former persecution of the church. In Hebrews the reproach is Christ's own shame, which Moses chose before the treasures of Egypt and which the hearers bore and are to bear by going out to him beyond the camp (11:26; 13:12-13). Both are forms of suffering for Christ, the broader concept to which the list relates each of them (U0561, by disputed relations decided elsewhere). That they share a broader concept does not make them one.
+
+**Change to the list.** None. The two units stay apart, and the question of U0676 (a) and of U0690 is closed.
+
+#### Question 33. U0677 (New creation (καινὴ κτίσις) in Christ) and U0686 (The world and the good things to come)
+
+**Question.** Whether the new creation in Galatians and the world to come in Hebrews are one concept (U0677 (a); U0686 (a)).
+
+**Entries and records.** U0677 merges Gal.P3.K030 (g08.E107), 2Cor.CO7 (g09.65) and Eph.P3.C019 (g10.E92). U0686 merges Heb.P3.C.027 (g08.E123). g08 kept them apart.
+
+**Options and support.**
+- One concept. Both set a present order that passes against what God brings, and both name the age: «ὅπως ἐξέληται ἡμᾶς ἐκ τοῦ αἰῶνος τοῦ ἐνεστῶτος πονηροῦ» (Gal 1:4); «δυνάμεις τε μέλλοντος αἰῶνος» (Heb 6:5) (g08.E107).
+- Two concepts. Galatians speaks of a new creation that already counts, «ἀλλὰ καινὴ κτίσις» (6:15), and of rescue from the present age; Hebrews of what is to come, «τὴν οἰκουμένην τὴν μέλλουσαν» (2:5), tasted now and not yet seen in full (g08.E107).
+
+**Decision and reason.** Two concepts. The new creation of Galatians, 2 Corinthians and Ephesians is what a person in Christ already is, set against circumcision and uncircumcision and against the old that has passed (Gal 6:15; 2 Cor 5:17). The world to come of Hebrews is a world subjected to the Son and not to angels, whose powers are tasted now and whose city is still sought (Heb 2:5; 6:5; 13:14). The two are related, each setting what God brings against what passes, but they are not described in the same terms, and neither letter takes the other's idea up. Gal 1:4 names the present evil age, and Heb 6:5 the age to come; those words show the frame that both share, not one concept.
+
+**Change to the list.** None.
+
+#### Question 34. U0677 (New creation (καινὴ κτίσις) in Christ) and U0745 (New heavens and a new earth; "Behold, I make all things new")
+
+**Question.** Whether the new creation of the person in Christ (2 Cor 5:17) and the new heavens and new earth, in which righteousness dwells (2 Pet 3:13; Rev 21:1, 5, from Isa 65:17; 66:22), are one concept (U0677 (b)).
+
+**Entries and records.** U0677 as above. U0745 merges 2Pet.P3.concept.26 (g09.45) and Rev.P3.CON13 (g12.E58). The 2 Corinthians record excludes a new physical world, and g09 did not merge them.
+
+**Options and support.**
+- One concept. 2 Cor 5:17 and Rev 21:4-5 take up the same words of Isaiah: «μὴ μνημονεύετε τὰ πρῶτα καὶ τὰ ἀρχαῖα μὴ συλλογίζεσθε· ἰδοὺ ποιῶ καινά» (Isa 43:18-19, CCAT); «τὰ ἀρχαῖα παρῆλθεν, ἰδοὺ γέγονεν καινά» (2 Cor 5:17); «τὰ πρῶτα ἀπῆλθαν ... Ἰδοὺ καινὰ ποιῶ πάντα» (Rev 21:4-5). The creation itself awaits its liberation with the children of God (Rom 8:19-21).
+- Two concepts. The 2 Corinthians record is of the person in Christ and excludes a new physical world; 2 Peter and Revelation speak of heavens and earth made new after the present ones pass away (2 Pet 3:10-13; Rev 21:1) (g09.65; g09.45).
+
+**Decision and reason.** Two concepts, related as two forms of one idea of God's making new. The shared wording is real: Paul and John both take up Isaiah's "the former things ... behold, I make new", and both set the old that has passed against the new. That shows that the two belong to one broader idea, God's making new what is old. But each is a concept the text develops in its own right, with its own object: the person in Christ, already a new creation, with circumcision and uncircumcision counting for nothing (Gal 6:15; 2 Cor 5:17; Eph 2:15; 4:24); and the heavens and the earth, made new at the end, in which righteousness dwells and death is no more (Isa 65:17; 66:22; 2 Pet 3:13; Rev 21:1-5). The text states no identity of the two, and Rom 8:19-21, which joins the creation's hope to the children of God, speaks of the creation's freedom, not of the person's new creation. As in question 1, a broader idea that joins two developed forms does not make them one.
+
+**Change to the list.** No units are merged. A relation is recorded between U0677 and U0745: related, both forms of God's making new, joined at the wording of Isa 43:18-19 in 2 Cor 5:17 and Rev 21:4-5. The same question recorded under U0745 ("whether they are one concept is kept open") is decided by this decision.
+
+#### Question 35. U0678 (Birth, and the formation of Christ in believers) and U0536 (Begotten of God)
+
+**Question.** Whether the birth of Galatians belongs with being begotten of God (U0536), under sonship to God (U0627) (U0678 (a)).
+
+**Entries and records.** U0678 merges Gal.P3.K036 (g08.E109). U0536 merges Jas.P3.concept.14 and 1Pet.P3.concept.2 (g07.E39), 1John.P3.concept.20 (g08.E43) and John.P3.concept.16 (g11.024). No record joins them.
+
+**Options and support.**
+- One concept. Both use γεννάω of a birth not by nature: «ὁ κατὰ σάρκα γεννηθεὶς ἐδίωκε τὸν κατὰ πνεῦμα» (Gal 4:29); «ὑμεῖς δέ, ἀδελφοί, κατὰ Ἰσαὰκ ἐπαγγελίας τέκνα ἐστέ» (4:28); «πᾶς ὁ πιστεύων ὅτι Ἰησοῦς ἐστιν ὁ χριστὸς ἐκ τοῦ θεοῦ γεγέννηται» (1 John 5:1) (g08.E109).
+- Two concepts. In Galatians the one in labour is the apostle (4:19) or the mother, the Jerusalem above (4:26-27); in 1 John it is God who begets (g08.E109).
+
+**Decision and reason.** Two concepts, which overlap at Gal 4:23, 28-29. In those verses Galatians speaks of the idea U0536 holds: believers are born, not according to the flesh, but according to the Spirit and through promise, as Isaac was. John states the same contrast in the same terms, «τὸ γεγεννημένον ἐκ τῆς σαρκὸς σάρξ ἐστιν, καὶ τὸ γεγεννημένον ἐκ τοῦ πνεύματος πνεῦμά ἐστιν» (John 3:6; with 1:13). But U0678 as a whole is not that concept. Its name and its centre are the apostle's labour until Christ is formed in the Galatians (4:19 «οὓς πάλιν ὠδίνω μέχρις οὗ μορφωθῇ Χριστὸς ἐν ὑμῖν»), and the barren woman's children and the mother above (4:26-27), which are not God's begetting. The one record cannot be shared between two units, so the decision is an overlap, not a division. Whether 4:19 belongs with the apostle's spiritual begetting (U0819) is the cross-unit question of another share, and is not decided here.
+
+**Change to the list.** No units are merged or divided. The relation of U0678 and U0536 is recorded as an overlap at Gal 4:23, 28-29, and Gal 4:29 is named in U0536's Includes field beside John 3:6.
+
+#### Question 36. U0682 (Perfection: being brought by God to the appointed end) and the love made complete in 1 John (within U0598 and U0593)
+
+**Question.** Whether the love of God made complete in 1 John (2:5; 4:12, 17-18), compiled inside U0598 and U0593, is the perfection of Hebrews (U0682).
+
+**Entries and records.** U0682 merges Heb.P3.C.008 (g08.E117). The 1 John uses are in 1John.P3.concept.6 (U0598) and 1John.P3.concept.7 (U0593). g08 did not merge them.
+
+**Options and support.**
+- One concept, on the same verb: «ἡ ἀγάπη τοῦ θεοῦ τετελείωται» (1 John 2:5); 4:12, 17; and «διὰ παθημάτων τελειῶσαι» (Heb 2:10); «μιᾷ γὰρ προσφορᾷ τετελείωκεν εἰς τὸ διηνεκὲς τοὺς ἁγιαζομένους» (10:14).
+- Two concepts. In 1 John it is love brought to completion in the believer; in Hebrews persons are brought by God to their appointed end (g08.E117).
+
+**Decision and reason.** Two concepts. The same verb does not make one concept, and here its subject and its sense differ. In Hebrews God perfects persons: the Son, through sufferings, so that he becomes the source of eternal salvation (2:10; 5:9; 7:28), and those who are sanctified, by the one offering (10:14), with the saints of old, who are not made perfect apart from us (11:40); the law and its sacrifices could not do it (7:19; 10:1). In 1 John the thing completed is love, the love of God reaching its end in the one who keeps his word and loves his brother, so that he has boldness in the day of judgement (2:5; 4:12, 17-18). Neither author takes up the other's idea.
+
+**Change to the list.** None.
+
+#### Question 37. U0688 (Holding fast the confession and the hope to the end) and U0626 (The confession of Jesus as the Christ, the Son of God, come in flesh, and its denial)
+
+**Question.** Whether holding fast the confession in Hebrews and the confession of Jesus in 1 and 2 John are one concept (U0688).
+
+**Entries and records.** U0688 merges Heb.P3.C.021 (g08.E125). U0626 merges 1John.P3.concept.19, 2John.P3.concept.06, 2John.P3.concept.08 and Jude.P3.concept.7 (g08.E41). g08 did not merge them.
+
+**Options and support.**
+- One concept. The root is shared (ὁμολογία, Heb 4:14; 10:23; ὁμολογέω, 1 John 2:23; 4:15), and continuance is named at both ends (2 John 9, abiding in the teaching; Jude 20-21). The content is the same: «Ἰησοῦν τὸν υἱὸν τοῦ θεοῦ, κρατῶμεν τῆς ὁμολογίας» (Heb 4:14); «ὃς ἐὰν ὁμολογήσῃ ὅτι Ἰησοῦς ἐστιν ὁ υἱὸς τοῦ θεοῦ» (1 John 4:15) (g08.E125).
+- Two concepts. Hebrews stresses continuance to the end (3:6, 14 «μέχρι τέλους βεβαίαν κατάσχωμεν»; 10:23 «ἀκλινῆ»), 1 John and 2 John the content and the act of confessing, set against denial (g08.E125).
+
+**Decision and reason.** Two concepts, which overlap in what is confessed. Hebrews confesses the same Jesus, the Son of God, that 1 John names (Heb 3:1; 4:14; 1 John 4:15), and both letters set their concept against leaving (Heb 3:12; 1 John 2:19). But each develops a different idea. Hebrews' concept is the holding fast: the confession, the hope, the boldness and the first confidence are to be held firm, without wavering, to the end, because the one who promised is faithful (3:6, 14; 4:14; 10:23). 1 John's concept is the confession itself as the mark of having the Father and the Son, against the denial of the antichrists (2:22-23; 4:2-3, 15). The holding fast is the subject of the one, the confessing of the other.
+
+**Change to the list.** No units are merged. The relation of U0688 and U0626 is recorded as related, the content of the confession being the same (Heb 3:1; 4:14; 1 John 4:15).
+
+#### Question 38. U0691 (Acceptable service of God: the sacrifices that please him) and U0606 (Christ's giving of himself for us)
+
+**Question.** Whether Christ's self-giving (U0606) belongs to the concept of acceptable service, or only shares its words (ὀσμὴ εὐωδίας, Eph 5:2; Phil 4:18) (U0691 (a)).
+
+**Entries and records.** U0691 merges Heb.P3.C.029 (g08.E129), Rom.P3.concept.18 and Phil.P3.C.020 (g10.E31). U0606 holds Eph.P3.C023 (g10.E23) with the other records of Christ's self-giving. g10 left the question open.
+
+**Options and support.**
+- One concept. The same words name both: Christ «παρέδωκεν ἑαυτὸν ὑπὲρ ἡμῶν προσφορὰν καὶ θυσίαν τῷ θεῷ εἰς ὀσμὴν εὐωδίας» (Eph 5:2); the Philippians' gift is «ὀσμὴν εὐωδίας, θυσίαν δεκτήν, εὐάρεστον τῷ θεῷ» (Phil 4:18).
+- Two concepts. Christ's self-giving is his one offering for sins, by which his people are sanctified (Heb 10:10, 14), which is U0606's concept; acceptable service is the offering God's people make, of their bodies, their praise, their doing good and sharing, their gifts (Rom 12:1; Phil 4:18; Heb 13:15-16).
+
+**Decision and reason.** Two concepts. Christ's self-giving is not one of the sacrifices that his people offer; it is the offering for sins once for all, through which they are sanctified and through which they themselves offer (Heb 10:10; 13:15 «δι’ αὐτοῦ οὖν ἀναφέρωμεν θυσίαν αἰνέσεως»; 1 Pet 2:5 «διὰ Ἰησοῦ Χριστοῦ»). The shared words of Eph 5:2 and Phil 4:18 are the text's own connection between the two, and Eph 5:1-2 states what it is: the believers' walk in love is patterned on Christ's self-giving, "as Christ also loved us". That is the relation of a pattern and a ground to what follows from it, not identity.
+
+**Change to the list.** No units are merged. The relation of U0691 to U0606 is recorded as related: U0691's sacrifices are offered through Christ and patterned on his self-giving (Eph 5:1-2; Heb 13:15; 1 Pet 2:5), at the shared words of Eph 5:2 and Phil 4:18.
+
+#### Question 39. U0692 (The angels as servants, below the Son) with U0635 (The angels who sinned, kept for judgment) and the angels of the law in Galatians (within U0663)
+
+**Question.** Whether the angels who did not keep their own domain (Jude 6, U0635), the angels through whom the law was given (Gal 3:19, inside U0663), and the angels of Hebrews 1-2 are one concept of the angels (U0692).
+
+**Entries and records.** U0692 merges Heb.P3.C.030 (g08.E130). U0635 merges Jude.P3.concept.10 (g08.E55) and 2Pet.P3.concept.22 (g09.2.3). Gal 3:19 is in Gal.P3.K008 (g08.E90, U0663). g08 did not merge them.
+
+**Options and support.**
+- One concept. Heb 2:2 and Gal 3:19 name the same mediation of the law: «ὁ δι’ ἀγγέλων λαληθεὶς λόγος» (Heb 2:2); «διαταγεὶς δι’ ἀγγέλων ἐν χειρὶ μεσίτου» (Gal 3:19) (g08.E130).
+- Two concepts. Jude names fallen angels kept in bonds for judgement (Jude 6), which Hebrews does not mention; Hebrews' concept is the angels as ministering spirits, below the Son (1:4-14; 2:5) (g08.E130).
+
+**Decision and reason.** Decided in two parts. The angels who sinned (U0635) are a concept apart from U0692: Jude and 2 Peter speak of angels who left their own dwelling and are kept for the judgement of the great day (Jude 6; 2 Pet 2:4), while Hebrews speaks of angels sent to serve those who will inherit salvation, below the Son to whom the world to come is subjected (1:14; 2:5). Nothing joins these two. The mediation of the law through angels is one idea at both ends: Hebrews and Galatians each name it to set the law below what God has given in Christ, Hebrews by the argument from the lesser word to the greater salvation (2:2-3), Galatians by the mediator set against the one God and the promise (3:19-20); Acts says the same in Stephen's speech (7:38, 53 «ἐλάβετε τὸν νόμον εἰς διαταγὰς ἀγγέλων»). That idea lies within U0692 (Heb 2:2) and within U0663 (Gal 3:19), and is an overlap of the two units. Gal 1:8 and 4:14, which name an angel in other settings, are not part of it.
+
+**Change to the list.** No units are merged. The relation of U0692 and U0663 is recorded as an overlap at Heb 2:2 and Gal 3:19-20, with Acts 7:38, 53 named in U0692's Includes field as a place no record compiles. No relation is recorded between U0692 and U0635 beyond their being both of angels.
