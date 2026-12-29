@@ -23,3 +23,12 @@ I read my own notes of step 1 first, then the Pass 2 notes (`pass2/work/notes.md
 11. The authorship record lists Tobit 2:6 as naming Amos and recalling 8:10. This is a reception of Amos in a writing of a later period, not Scripture; it is an outside reading of 8:10 (Tobit applies the turning of feasts to mourning to his own day). I note it here and make no link.
 12. The Pass 1 audit (finding on Amos.1.3a) objected to a "fulfillment" link to 2 Kgs 16:9 because Kings does not name the prophecy. Agreement. 2 Kgs 16:9 records the exile of Damascus «קִירָה», as Amos 1:5 said; the reading in light of later Scripture is recorded as narrative correspondence (readings.jsonl), not as a link from Amos.
 13. The reference of facts: as the Leviticus, James and Jude analysts did, I verify the Amos entry and record the verification in my notes and handed-on.jsonl rather than signing the facts file, which lies outside the book's folder.
+
+## Amos analyst, step 4: answers to the entries queued on Amos (2026-12-29)
+
+- Job analyst (amos/queue.jsonl), Amos 5:8 → Job 9:9: accepted. Recorded as Amos.P3.link.a9. Job 12:22 is kept as an observation only.
+- Proverbs analyst (amos/queue.jsonl; its running log says pass3/queue.jsonl, but the entry is at book level), Amos 8:5 → Prov 11:1: declined. «מֹאזְנֵי מִרְמָה» is a stock phrase (also Prov 20:23; Hos 12:8), and Amos's verse is tied to Deut 25:14, which is held in 8.4b>L1.
+- Leviticus analyst (amos/pass3/queue.jsonl), Amos 2:7 → Lev 20:3: accepted, with a correction. Lev 18:15 concerns a daughter-in-law and does not fit the case. Recorded as Amos.P3.link.a4.
+- Leviticus analyst, Amos 9:13 → Lev 26:5: accepted. Recorded as Amos.P3.link.a19.
+
+Entries queued by Amos on later books: Joel (1), Jeremiah (3), Isaiah (1). See links.jsonl for the removals that gave rise to them.

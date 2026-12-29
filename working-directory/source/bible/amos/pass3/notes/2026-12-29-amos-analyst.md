@@ -229,3 +229,20 @@ Records: structure 17, expressions 38, titles 10, images 23, referents 37, readi
 The finding of this step: the threat at 3:14, «כִּי בְּיוֹם פָּקְדִי פִשְׁעֵי־יִשְׂרָאֵל עָלָיו וּפָקַדְתִּי עַל־מִזְבְּחוֹת בֵּית־אֵל», takes up Exod 32:34, «וּבְיוֹם פָּקְדִי וּפָקַדְתִּי עֲלֵיהֶם חַטָּאתָם». That is YHWH's word after the golden calf, and it is turned here on the calf sanctuary of Bethel. I record it as a link in step 4.
 
 Two more: 2 Kgs 17:23 tells of the exile in Amos's own words (7:11, 17) and uses his designation «עֲבָדָיו הַנְּבִיאִים» (3:7). Zech 13:5 repeats «לֹא נָבִיא אָנֹכִי» (7:14).
+
+## Step 4 (links)
+
+links.jsonl has 31 records:
+- 1 record of links that hold: 33 links, with the four queue answers.
+- 6 removed: Hos 1:1, Joel 4:16, 2 Kgs 16:9, Isa 13:19, 2 Kgs 14:25, Joel 4:18. Each points to a later or overlapping book, and in the case of Hosea the relation is only a shared dating clause.
+- 1 corrected: 2.9a>L1 to Deut 29:4, retyped from repetition to allusion.
+- 23 added.
+
+The added links fall into three groups:
+- Covenant curses and the call to return. Lev 26:15, 25; Deut 4:30; Deut 29:22; Exod 23:6.
+- The story of Israel. Gen 12:3 and 28:14 (משפחות האדמה, the election). Exod 32:34 (the day of visiting, after the calf). Exod 19:17 (meeting God). Exod 12:12 (YHWH passing through). Deut 8:3 (bread and the word). Deut 6:15 (destroy from the face of the ground). Num 20 and 24:18 (Edom).
+- The promise to David. 2 Sam 7:8 (taken from behind the flock), 7:10 (planted, no more disturbed) and 7:12-13 (raise up, forever). Also Deut 29:27 (uprooted from their ground, reversed) and Deut 30:3 (restored fortunes).
+
+Two links are weak: Job 9:8 and Lev 26:5. Job 9:8-9 together point to a hymn source.
+
+Observations not made into links: Exod 22:12 (3:12); Deut 28:29 (8:9); Lev 26:33, 36-37 (9:4); Lev 26:44 (9:8); Deut 2:23 (9:7); Deut 28:10 (9:12); Gen 18:19 (3:2); Num 24:20 (6:1); Exod 23:13 (6:10); Gen 32:11 (7:2); Gen 7:11 (7:4); Gen 6:13 (8:2); Ps 89:36, 41 (4:2; 9:11); Ps 78:70-71 (7:15); Ps 139:7-10 (9:2-4); Job 12:22 (5:8); Prov 11:1 (8:5). The two Psalms links are left as observations because the reference of facts does not settle whether these psalms come before Amos; they are handed on.

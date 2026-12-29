@@ -28,3 +28,7 @@ Step 2: disagreements with and distinctions from the earlier notes (Pass 2 notes
 ## 2026-12-29, Pass 3 Hosea analyst (session_01HfwHj4BumnbFN7CxF5Buta)
 
 6 entries queued on this book in `queue.jsonl` (phase "Pass 3 book reading (Hosea)", ids Q-Hos-Jer-1 to Q-Hos-Jer-6), on the passages Jer.4.3a, Jer.7.1b, Jer.30.8a, Jer.22.28a, Jer.2.1a, Jer.48.37a. They concern places where this book shares wording with Hosea, which is earlier by the reference of facts: «נִירוּ לָכֶם נִיר» (Hos 10:12), the commandments as infinitives (Hos 4:2), «וְאֵת דָּוִד מַלְכָּם» (Hos 3:5), «כְּלִי אֵין חֵפֶץ בּוֹ» (Hos 8:8), and the bride's youth in the wilderness (Hos 2:17). Each gives the wording at both ends and the Hosea analyst's position, and leaves the judgement to this book's analyst. The relation of Jer 2:2 with Hos 2:17 was held by the matrix at the Hosea end and is removed there (hosea/pass3/links.jsonl, Hos.P3.link.r2). Found in Pass 3 step 4.
+
+## Entries queued by the Amos analyst (Pass 3, 2026-12-29)
+
+3 entries queued on this book in `queue.jsonl` (phase "Pass 3 book reading (Amos)"). Each gives the wording at both ends and the position of the Amos analyst, and leaves the judgement to this book's analyst. They concern places where this book takes up Amos and the matrix lacks the link, or where Amos removed a link that pointed from Amos to this later book. The Amos analyst's records are in `amos/pass3/links.jsonl`.

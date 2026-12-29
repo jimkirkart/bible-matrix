@@ -31,3 +31,8 @@ Earlier notes read after my own first reading (notes/2026-12-29-joel-analyst.md,
 ## Entries queued by the Zephaniah analyst (Pass 3, 2026-12-29)
 
 1 entry queued on this book in `pass3/queue.jsonl` (phase "Pass 3 book reading (Zephaniah)"). Each gives the wording at both ends and the position of the Zephaniah analyst, and leaves the judgement to this book's analyst. They concern places where this book takes up Zephaniah and the matrix lacks the link or holds it incompletely, or links that point from an earlier book to Zephaniah, the later one. The Zephaniah analyst's records are in `zephaniah/pass3/links.jsonl` (records of action "queued on the later book").
+
+
+## Entries queued by the Amos analyst (Pass 3, 2026-12-29)
+
+1 entry queued on this book in `queue.jsonl` (phase "Pass 3 book reading (Amos)"). Each gives the wording at both ends and the position of the Amos analyst, and leaves the judgement to this book's analyst. They concern places where this book takes up Amos and the matrix lacks the link, or where Amos removed a link that pointed from Amos to this later book. The Amos analyst's records are in `amos/pass3/links.jsonl`.
