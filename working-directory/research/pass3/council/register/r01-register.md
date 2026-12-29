@@ -1861,3 +1861,75 @@ Joel records gathered into earlier entries: H-Joel-01 (r01-016), H-Joel-02, H-Jo
 - **Books and records.** Joel: H-Joel-15 (links.jsonl observation, Deut 28:38, 51).
 - **Positions.** Joel names no sin and gives no cause beyond YHWH's sending (2:25); it calls to return (2:12-13), which implies estrangement. The relation to Deut 28 (locust 28:38; grain, wine and oil 28:51; compare 30:2-3) is recorded as an observation and should not be read in as a link.
 - **What would settle it.** The concept study of return and of the covenant blessing and curse.
+
+---
+
+## Habakkuk
+
+Habakkuk records gathered into earlier entries: H-Hab-01 (r01-016), H-Hab-07 (r01-234), H-Hab-08 (r01-054), H-Hab-15 (r01-107).
+
+### r01-272. The readings of the Qumran commentary on Habakkuk (1QpHab)
+
+- **Books and records.** Habakkuk: H-Hab-02 (Hab 1:5; 2:4-5; 2:15-16; Hab.P3.sense.1; Pass 2 note 8).
+- **Positions.** The edition is followed. 1QpHab is reported to read «הון» for «הַיַּיִן» (2:5) and «הרעל» for «וְהֵעָרֵל» (2:16), and to interpret 2:4; the Greek «διασαλεύθητι καὶ σείσθητι» at 2:16 agrees with a reading «הֵרָעֵל» "stagger". No claim is made from 1QpHab, which is unread.
+- **What would settle it.** An analyst with the text of 1QpHab, read under the rule for web sources. **Citation needed:** 1QpHab cols. II, VII-VIII, XI (Leon Levy Dead Sea Scrolls Digital Library or a critical edition); not in the library.
+
+### r01-273. «לֹא נָמוּת» (Hab 1:12) and the report of a scribes' correction
+
+- **Books and records.** Habakkuk: H-Hab-03 (Hab.1.12b).
+- **Positions.** The edition is followed, and the Greek «οὐ μὴ ἀποθάνωμεν» agrees; "we shall not die" fits the context, the prophet understanding the Chaldean as reproof, not annihilation. The rabbinic report that it corrects «לֹא תָמוּת» ("you do not die") is an outside reading.
+- **What would settle it.** **Citation needed:** a primary source for the list of tiqqune sopherim (for example Mekhilta on Exod 15:7) in the library.
+
+### r01-274. Hab 2:4: «בֶּאֱמוּנָתוֹ» against «ἐκ πίστεώς μου», and the New Testament forms
+
+- **Books and records.** Habakkuk: H-Hab-04 (Hab.P3.sense.1; Hab.P3.reading.3; Rom.1.16a>L0; Gal.3.11a>L0; Heb.10.32b links). Related: r01-276 (Num 14 and the sense of 2:4); r01-282 (the sense of «עֻפְּלָה»).
+- **Positions.** Hebrew: the righteous one's own steadfastness. Greek: YHWH's faithfulness, or "by faith in me". The New Testament forms are without pronoun (Rom 1:17; Gal 3:11) and with «μου» after «δίκαιος» (Heb 10:38). The concept council should keep both, since the steadfastness of the righteous and the faithfulness of God are both in the textual tradition of this verse (the analyst). No New Testament analyst's record in the hand-on files takes a position on it.
+- **What would settle it.** The word study of «אֱמוּנָה» / «πίστις» and the concept council.
+
+### r01-275. Hab 2:2 and Deut 27:8: link or observation
+
+- **Books and records.** Habakkuk: H-Hab-05 (Hab.2.2a>L0; Deut.27.1b>L2 in the Deuteronomy links).
+- **Positions.** (1) Link, probable (the Habakkuk analyst): the Piel of «באר» with writing on a surface occurs only in these two verses; the vision is to be written as the law was written, plain and lasting (Hab.P3.sense.6). (2) Observation: the Deuteronomy analyst's record Deut.27.1b>L2, as the Habakkuk analyst reports it; no Deuteronomy hand-on record raises it.
+- **What would settle it.** The standing council, if the Deuteronomy analyst maintains "observation".
+
+### r01-276. Numbers 14 as a text Habakkuk takes up
+
+- **Books and records.** Habakkuk: H-Hab-06 (Hab.P3.struct.11; Hab.2.4a>P3-L1; Hab.2.12a>P3-L5; Hab.P3.reading.14; Num.14.11a, Num.14.20a, Num.14.36a, Num.14.44a).
+- **Positions.** A new relation: probable for 2:14 / Num 14:21 (the clause of the glory filling the earth at both); possible for 2:4 / Num 14:44 and 14:38 (the root «עפל» only at Num 14:44 and Hab 2:4, by script; "how long ... not believe" and "lived" at both). If held, it bears on the concept of faith and on the sense of 2:4: the righteous who lives set against the presumptuous unbelief of Kadesh.
+- **What would settle it.** The concept council (faith and unbelief), and the word study of «עפל».
+
+### r01-277. YHWH's anointed in Hab 3:13
+
+- **Books and records.** Habakkuk: H-Hab-09 (Hab.P3.ref.8, sense.15, title.10).
+- **Positions.** (1) The anointed king of YHWH's people, probable (usage: 1 Sam 2:10; Ps 18:51; 20:7; 28:8). (2) The people as anointed: open (the parallel with «עַמֶּךָ»; the Greek plural «τοὺς χριστούς σου»).
+- **What would settle it.** The concept study of the anointed.
+
+### r01-278. The syntax of Hab 3:16b
+
+- **Books and records.** Habakkuk: H-Hab-10 (Hab.3.16b; Hab.P3.corr.5).
+- **Positions.** «אֲשֶׁר אָנוּחַ לְיוֹם צָרָה לַעֲלוֹת לְעַם יְגוּדֶנּוּ»: (1) the day comes up against the people that attacks us; (2) the invader comes up against the people to attack us. Both keep the prophet waiting quietly. The Greek reads «τοῦ ἀναβῆναι εἰς λαὸν παροικίας μου».
+- **What would settle it.** The word study of «נוח» and «גוד», and the council if a concept rests on it.
+
+### r01-279. Whether the wrong of Hab 1:2-4 is within Judah or the foreign oppressor's
+
+- **Books and records.** Habakkuk: H-Hab-11 (Hab.1.2a; Hab.P3.ref.6).
+- **Positions.** (1) Within Judah, with reason: YHWH's answer (1:5-11) is the raising of the Chaldean, which is judgement on Judah (1:12 «לְמִשְׁפָּט שַׂמְתּוֹ»), and the terms «תּוֹרָה» and «מִשְׁפָּט» (1:4) are Israel's own (the analyst). (2) Already the foreign oppressor's: recorded as open.
+- **What would settle it.** The concept council (YHWH raises a nation to judge his people).
+
+### r01-280. Pestilence and plague in Hab 3:5
+
+- **Books and records.** Habakkuk: H-Hab-12 (Hab.P3.image.12, ref.18, sense.14). Named at r01-025.
+- **Positions.** (1) Personified phenomena, subordinate to YHWH: the text gives no more than their walking before him and going out at his feet (the analyst; compare Deut 32:24; Ps 78:48-50). (2) Powers in YHWH's retinue known by these names in the neighbouring cultures (Reshef and Deber): the reading in the Deuteronomy 32 worldview (Michael S. Heiser) is an outside reading the project names, not read.
+- **What would settle it.** **Citation needed:** Heiser on Reshef and Deber in Hab 3:5 (not in the library), and the material evidence for Reshef (Ugaritic and Egyptian texts).
+
+### r01-281. Hab 2:3: the vision that comes, or the one who comes
+
+- **Books and records.** Habakkuk: H-Hab-13 (Hab.P3.reading.2, expr.12).
+- **Positions.** In the Hebrew the subject is the vision; Hebrews reads the Greek as a person, Christ (Heb 10:37). Kept apart as what the first hearers understood and what later Scripture discloses.
+- **What would settle it.** Nothing to settle (the analyst); recorded for the council's concept of waiting and the coming one.
+
+### r01-282. The senses of «יָרוּץ» (Hab 2:2) and «עֻפְּלָה» (2:4)
+
+- **Books and records.** Habakkuk: H-Hab-14 (Hab.P3.sense.7, 8). Related: r01-276.
+- **Positions.** Undecided; both senses of each are kept, as recorded in the word-senses.
+- **What would settle it.** The word studies.
