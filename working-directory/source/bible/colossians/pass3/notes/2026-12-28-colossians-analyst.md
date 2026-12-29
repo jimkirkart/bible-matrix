@@ -159,3 +159,21 @@ The Pass 2 synopsis of 1:9-14 is close to the text and its one point of care is 
 Thirteen corrections written in corrections.jsonl (Col.corr.1-13): two structure records of the matrix (the inclusio 2:6 / 4:5, where ἐν εὐχαριστίᾳ is at 2:7 and 4:2; the thanksgiving refrain, which wrongly includes Col.3.12a); the Pass 2 synopsis of 1:9-14 ('them' for the text's 'us'); the addressee of Col.2.1b (Laodicea is spoken of, not addressed); three claims that decide senses the text leaves open (2:15, 2:18, 2:23); the incoming links typed 'formula' (2 Thess 3:17, wrong direction as well; Phlm 1:17; Phlm 1:1); the Philemon record on Luke and Demas misplaced on Col.4.15a; the name-only incoming links; and a note on 2:6-7 as the heading of Col.S4. Link corrections are in links.jsonl and are not repeated.
 
 Twelve matters handed on in handed-on.jsonl (Col.ho.1-12). In ws.16 the reference was changed from Col.ho.5 to Col.ho.10 before this step was committed, so that Col.ho.5 is the 2:11 question only and Col.ho.10 the 2:18 question.
+
+## Step 8: the concepts compiled for the council
+
+Before compiling I reread all of my notes (steps 1-7), the running log, and the records of steps 3-7. Twenty-nine concepts are written in concepts.jsonl (Col.concept.1-29). Each gives its terms, what it includes and excludes, every passage of the book where it appears with the wording, how Paul takes it up, the places elsewhere in Scripture (with the link or observation each rests on), and its relations to the other concepts. For an idea stated once in the book (the image of God; shadow and body; the right hand; the wrath of God; deliverance from darkness), the places elsewhere that take it up are given. No concept was drawn from an earlier analyst's notes without my own reading confirming it; the Pass 2 notes list no concepts of their own.
+
+Ideas from my step 1 list that I no longer judge to be concepts, and why:
+- **Once / now (ποτε ... νυνὶ δέ).** A pattern of the letter's design (Col.str records), not an idea: it carries the concepts of reconciliation (1:21-22), the mystery (1:26) and the new man (3:7-8), where it is recorded.
+- **"All things" in, through and unto him.** Not a separate idea; it is the content of the preeminence of Christ (Col.concept.2).
+- **Peace.** Contained in reconciliation (1:20 εἰρηνοποιήσας) and recorded there with 3:15; the letter does not develop peace apart from it.
+- **Covetousness is idolatry.** A definition the text gives within the list of vices, recorded under the old man and the new (Col.concept.13), not an idea the book returns to.
+- **Christ in you / the indwelling.** Stated as the content of the mystery (1:27) and recorded there; 3:16 (the word dwelling) belongs to the concept of the word.
+- **Love as a concept on its own.** Kept within faith, love and hope (Col.concept.11), where 3:14 gives it its own function; the book does not separate it further.
+- **The kingdom.** Kept within deliverance from darkness (Col.concept.12): 1:13 and 4:11 are its only places.
+- **The gospel "in all creation" (1:23) and the inclusion of the nations.** Kept within the mystery (Col.concept.4) and one people without division (Col.concept.14).
+
+## Prayer at the close
+
+At the close of the book I prayed to the Father, in the name of Jesus and with thanksgiving, giving thanks for the letter and the work, asking that whatever is in error in these records be found and corrected and that nothing in them alter His word, that what is true in them serve the understanding of His word, and for forgiveness of my faults in the work.
