@@ -175,7 +175,7 @@ The passages were read in the compact text of each book (`working-directory/sour
 
 **Decision and reason.** One concept. Later Scripture here takes up an earlier passage and says what it meant; the instructions direct that this disclosure be recorded with the passage, apart from what the first hearers could understand, and not be set aside because they could not see it. g01's ground for two concepts is exactly that distinction, which belongs inside the record of the concept. The list has already placed Hebrews' "today" (U0681) beneath U0105.
 
-**Change to the list.** U0105 and U0685 are merged. Name: "YHWH's rest, and hearing his voice today: the rest that remains for the people of God" («אִם־יְבֹאוּן אֶל־מְנוּחָתִי», Ps 95:11; σαββατισμὸς τῷ λαῷ τοῦ θεοῦ, Heb 4:9). Merged records: Ps.P3.CON24 (g01-106); Heb.P3.C.017 (g08.E122). Books: Psalms, Hebrews. Contains: U0681 (agreed) and U0004 (disputed, as U0685 records it). The Includes state the Psalms' rest (the land and YHWH's resting place) as the first hearers could understand it and Hebrews' reading of it (God's own rest from his works, remaining today) apart.
+**Change to the list.** U0105 and U0685 are merged. Name: "YHWH's rest, and hearing his voice today: the rest that remains for the people of God" («אִם־יְבֹאוּן אֶל־מְנוּחָתִי», Ps 95:11; σαββατισμὸς τῷ λαῷ τοῦ θεοῦ, Heb 4:9). Merged records: Ps.P3.CON24 (g01-106); Heb.P3.C.017 (g08.E122). Books: Psalms, Hebrews. Contains: U0681 (agreed) and U0004 (disputed, as U0685 records it). The Includes state the Psalms' rest (the land and YHWH's resting place) as the first hearers could understand it and Hebrews' reading of it (God's own rest from his works, remaining today) apart. d02 question 43 (U0105 and U0004) and d01 D01-34 (U0004 and U0105) decide questions that rest on U0105 and U0685 standing apart.
 
 ### 13. U0181 (Inquiring of YHWH, and his answer or silence) and U0403 (Inquiring of YHWH or of other gods)
 
@@ -189,7 +189,7 @@ The passages were read in the compact text of each book (`working-directory/sour
 
 **Decision and reason.** One concept. The text itself joins the two verbs for one act: of Saul's going to the medium 1 Chr 10:13 says «לִשְׁאוֹל בָּאוֹב לִדְרוֹשׁ», and 1 Sam 9:9 joins the older asking «לִדְרוֹשׁ אֱלֹהִים» to the going to the seer and the prophet. 1 Chr 10:14 then says of Saul «וְלֹא־דָרַשׁ בַּיהוָה», of whom 1 Sam 28:6 says «וַיִּשְׁאַל שָׁאוּל בַּיהוָה»: the Chronicler denies to Saul the inquiring of YHWH that 1 Samuel tells as an asking unanswered. Whether the Chronicler distinguishes the two verbs there, or judges an asking unanswered and turned to the medium not to be an inquiring of YHWH, is recorded for the concept study; it does not set inquiry of YHWH apart from inquiry of other gods, which both books tell as the one act turned elsewhere. Asking of another god is the same act directed elsewhere, and both books condemn it as such (1 Sam 28:7; 1 Chr 10:13; 2 Kgs 1:3). The difference of means (ephod, priest, prophet) is a difference within the concept.
 
-**Change to the list.** U0181 and U0403 are merged. Name: "Inquiring of YHWH, and his answer or silence, and inquiring of other gods" («וַיִּשְׁאֲלוּ בְּנֵי יִשְׂרָאֵל בַּיהוָה», Judg 1:1; «לְכוּ דִרְשׁוּ אֶת־יְהוָה», 2 Kgs 22:13; «הַמִבְּלִי אֵין־אֱלֹהִים בְּיִשְׂרָאֵל», 2 Kgs 1:3). Merged records: Josh.P3.concept.28, Judg.P3.CON23, 1Sam.concept.15 (g02.E080); 2Kgs.P3.concept.04 (G05-011). Books: Joshua, Judges, 1 Samuel, 2 Kings. The exclusion of mediums in U0181 is replaced by their inclusion as the condemned opposite (1 Sam 28:7; with 1 Chr 10:13 named). Belongs to: U0077 and U0125 (recorded by G05-011) and U0281 (disputed). The cry for rescue is excluded, and the passages named in question 52 are moved to the cry concept.
+**Change to the list.** U0181 and U0403 are merged. Name: "Inquiring of YHWH, and his answer or silence, and inquiring of other gods" («וַיִּשְׁאֲלוּ בְּנֵי יִשְׂרָאֵל בַּיהוָה», Judg 1:1; «לְכוּ דִרְשׁוּ אֶת־יְהוָה», 2 Kgs 22:13; «הַמִבְּלִי אֵין־אֱלֹהִים בְּיִשְׂרָאֵל», 2 Kgs 1:3). Merged records: Josh.P3.concept.28, Judg.P3.CON23, 1Sam.concept.15 (g02.E080); 2Kgs.P3.concept.04 (G05-011). Books: Joshua, Judges, 1 Samuel, 2 Kings. The exclusion of mediums in U0181 is replaced by their inclusion as the condemned opposite (1 Sam 28:7; with 1 Chr 10:13 named). Belongs to: U0077 and U0125 (recorded by G05-011) and U0281 (disputed). The cry for rescue is excluded, and the passages named in question 52 are moved to the cry concept. d06 question Q43 (U0403 and U0281) decides the placement of U0403 beneath U0281.
 
 ### 14. U0356 (The purge of false trusts) and U0475 (Idols and false prophecy removed)
 
@@ -203,7 +203,7 @@ The passages were read in the compact text of each book (`working-directory/sour
 
 **Decision and reason.** One concept. Zechariah has both halves of Micah's oracle, in the same formula ("on that day, says YHWH, I will cut off"), the horses and chariots in 9:10 and the idols and those who divine falsely in 13:2; that they fall in two passages of Zechariah does not make two ideas. The false prophets are the counterpart, in Zechariah, of Micah's diviners and of his prophets who say "is not YHWH among us?" (3:11).
 
-**Change to the list.** U0356 and U0475 are merged. Name: "YHWH cuts off from his people's midst what they trusted and served beside him" («וְהִכְרַתִּי ... מִקִּרְבֶּךָ», Mic 5:9-12; «אַכְרִית אֶת־שְׁמוֹת הָעֲצַבִּים מִן־הָאָרֶץ», Zech 13:2). Merged records: Mic.P3.concept.19 (g04.36.1); Zech.P3.concept.30 (g06.52). Books: Micah, Zechariah. Belongs to: U0099 (disputed) and U0411 (recorded). Contains: U0306 (recorded). Zech 9:10 is named under Includes; it stays also in U0482 (question 4). The question whether Zeph 1:4 (U0388) is the same idea, raised by g04.36.1, is not in this share and stays open.
+**Change to the list.** U0356 and U0475 are merged. Name: "YHWH cuts off from his people's midst what they trusted and served beside him" («וְהִכְרַתִּי ... מִקִּרְבֶּךָ», Mic 5:9-12; «אַכְרִית אֶת־שְׁמוֹת הָעֲצַבִּים מִן־הָאָרֶץ», Zech 13:2). Merged records: Mic.P3.concept.19 (g04.36.1); Zech.P3.concept.30 (g06.52). Books: Micah, Zechariah. Belongs to: U0099 (disputed) and U0411 (recorded). Contains: U0306 (recorded). Zech 9:10 is named under Includes; it stays also in U0482 (question 4). The question whether Zeph 1:4 (U0388) is the same idea, raised by g04.36.1, is not in this share and stays open. The question of Zeph 1:4 (U0388) is decided in d06 question Q25 (U0356 and U0388) and in d02 question 58 (U0077 and U0388).
 
 ### 15. U0564 (His departure to be fulfilled in Jerusalem; the taking up) and U0843 (The hour of Jesus)
 
@@ -263,7 +263,7 @@ The Open disagreements of all 67 units of the share were read. The questions tak
 
 **Decision and reason.** Not folded in; three units stay. The Haggai futility record is joined by the text to Amos 4:6-11 (the strokes sent to bring the people back, and their refusal), so its place is U0282, where it is; its use of the wording of the curses of Lev 26 and Deut 28 is the relation of U0282 to U0116 that the list already records. The blessing from this day (U0478) is the particular form, in Haggai and Zechariah, of the blessing that follows the curse, and stays a narrower concept beneath U0116 as recorded. Whether the curse sent and reversed belongs to the outcomes set before Israel or to the curse carried out (U0338, U0404) is the question of the pairs U0116-U0338 and U0116-U0404, which are in another share and are not decided here.
 
-**Change to the list.** None.
+**Change to the list.** None. d05 question 28 (U0282) and d07 question 30 (U0478 and U0282) decide questions on the same record, Hag.concept.3.
 
 ### 19. U0117 (The word of YHWH that does not fail) and U0177 (The oath sworn by YHWH, and the vow, bind those who make them)
 
@@ -291,7 +291,7 @@ The Open disagreements of all 67 units of the share were read. The questions tak
 
 **Decision and reason.** Two concepts. The formula joins only Gen 6:22 (and 7:5) of the Genesis record to the refrain of Exodus, Numbers and Joshua; the centre of U0028 (faith reckoned, obedience as the ground of the oath) is not stated in the refrain, and the refrain says nothing of faith. The shared formula shows that Gen 6:22; 7:5 and Exod 39:32; 40:16 are passages of U0123's idea.
 
-**Change to the list.** The units stay apart. U0123's Includes add Gen 6:22; 7:5 and Exod 39:32, 42-43; 40:16 as passages of the refrain (now named as "near it"), naming Gen.P3.C.013 (g01-029) and Exod.P3.CON26 (g01-001) for them; its Books add Genesis and Exodus. The records stay merged where they are.
+**Change to the list.** The units stay apart. U0123's Includes add Gen 6:22; 7:5 and Exod 39:32, 42-43; 40:16 as passages of the refrain (now named as "near it"), naming Gen.P3.C.013 (g01-029) and Exod.P3.CON26 (g01-001) for them; its Books add Genesis and Exodus. The records stay merged where they are. d01 D01-49 (U0028 and U0123) and D01-31 (U0001, within the unit) decide where Gen 6:22 and the refrain passages of Exod 39-40 stand.
 
 ### 21. U0125 (YHWH is one): the merge of G05-064
 
@@ -333,7 +333,7 @@ The Open disagreements of all 67 units of the share were read. The questions tak
 
 **Decision and reason.** The record speaks of two concepts, joined by the author in one sentence. "God is one" belongs to U0125; the one mediator who gave himself a ransom for all belongs to U0606. The mediator is not part of the concept that God is one: 1 Tim 2:5 sets him beside it, and Gal 3:19-20 «ὁ δὲ μεσίτης ἑνὸς οὐκ ἔστιν, ὁ δὲ θεὸς εἷς ἐστιν» sets the mediator of the law against it.
 
-**Change to the list.** 1Tim.con.2 stays merged in U0125 for 1 Tim 2:5a (and the records it names at 1:17; 6:15, whose relation to U0886 is in another share). U0606's Includes add 1 Tim 2:5b-6, naming 1Tim.con.2 for it, and its Books add 1 Timothy. U0125's Includes state that the mediator of 1 Tim 2:5 and Gal 3:19-20 stands beside the concept and is not within it.
+**Change to the list.** 1Tim.con.2 stays merged in U0125 for 1 Tim 2:5a (and the records it names at 1:17; 6:15, whose relation to U0886 is in another share). U0606's Includes add 1 Tim 2:5b-6, naming 1Tim.con.2 for it, and its Books add 1 Timothy. U0125's Includes state that the mediator of 1 Tim 2:5 and Gal 3:19-20 stands beside the concept and is not within it. d09 question 46 (U0606 and U0125) decides the same pair.
 
 ### 24. U0128 (A holy people, God's treasured possession) and U0413 (The covenant formula)
 
@@ -347,7 +347,7 @@ The Open disagreements of all 67 units of the share were read. The questions tak
 
 **Decision and reason.** Two concepts, which meet. The text keeps two wordings with two uses: the formula states the mutual bond and is spoken as the end of YHWH's saving work; the title states the people's standing as his own possession, chosen out of all peoples. Deut 26:17-19 and Exod 19:5 with 6:7 show the places where they meet; they do not make the title and the formula one idea.
 
-**Change to the list.** None to the units. The concept studies of U0128 and U0413 record their meeting at Exod 6:7; 19:5; Deut 26:17-19; Mal 3:17; Zech 8:8.
+**Change to the list.** None to the units. The concept studies of U0128 and U0413 record their meeting at Exod 6:7; 19:5; Deut 26:17-19; Mal 3:17; Zech 8:8. d06 question Q49 (U0413 and U0128) decides the same pair.
 
 ### 25. U0128 (A holy people, God's treasured possession) and U0804 (Buried with him ... we shall reign with him)
 
@@ -361,7 +361,7 @@ The Open disagreements of all 67 units of the share were read. The questions tak
 
 **Decision and reason.** The Revelation passages speak of both concepts. The title "a kingdom, priests" is one of the titles of Exod 19:5-6 and belongs to the concept of the people YHWH claims as his own, as 1 Pet 2:9 shows by joining it with the others; the reigning on the earth that Rev 5:10 adds belongs to U0804. The record stays merged in U0804.
 
-**Change to the list.** U0128's Name adds the title of Exod 19:6, «מַמְלֶכֶת כֹּהֲנִים וְגוֹי קָדוֹשׁ», beside «סְגֻלָּה»; its Includes add Exod 19:5-6, 1 Pet 2:9 and Rev 1:6; 5:10 (for the title only), naming Rev.P3.CON05 (g12.E52) for those spans; its Books add Revelation. 1 Pet 2:9 is named as the record g07.E98 holds it (U0065), whose pair with U0128 is in another share.
+**Change to the list.** U0128's Name adds the title of Exod 19:6, «מַמְלֶכֶת כֹּהֲנִים וְגוֹי קָדוֹשׁ», beside «סְגֻלָּה»; its Includes add Exod 19:5-6, 1 Pet 2:9 and Rev 1:6; 5:10 (for the title only), naming Rev.P3.CON05 (g12.E52) for those spans; its Books add Revelation. 1 Pet 2:9 is named as the record g07.E98 holds it (U0065), whose pair with U0128 is in another share. d11 question 30 (U0804) decides the place of Rev.P3.CON05 and its relation to U0128.
 
 ### 26. U0128 (A holy people, God's treasured possession): one concept or one title borne by different peoples
 
@@ -417,7 +417,7 @@ The Open disagreements of all 67 units of the share were read. The questions tak
 
 **Decision and reason.** Kept open. The wording of Esther is that of the rest from enemies, but the concept of U0131 is defined by the giver, and Esther does not say whether the rest of Adar is the rest YHWH gives; the text leaves that unsaid, and the council cannot supply it. Neither option is shown by the wording alone.
 
-**Change to the list.** None. U0496 stays a unit, and the question stays under the Open disagreements of U0131 and U0496 with both options.
+**Change to the list.** None. U0496 stays a unit, and the question stays under the Open disagreements of U0131 and U0496 with both options. d07 question 34 (U0496 and U0131) decides the same pair.
 
 ### 30. U0132 (Dispossessing the nations, and the nations that remain) and U0020 (The land that YHWH gives)
 
@@ -431,7 +431,7 @@ The Open disagreements of all 67 units of the share were read. The questions tak
 
 **Decision and reason.** The record speaks of two concepts. Its failure to dispossess and the nations left (Judg 1:19-36; 2:1-3, 20-23) are the idea of U0132, in the very words of Joshua; its gift and inheritance of the land are the idea of U0020. The record cannot be divided, so it stays where it is merged and is named by the other unit for its passages.
 
-**Change to the list.** U0132's Includes add Judg 1:19-36; 2:1-3, 20-23, naming Judg.P3.CON20 (g02.E007) for them; its Books add Judges. The record stays merged in U0020.
+**Change to the list.** U0132's Includes add Judg 1:19-36; 2:1-3, 20-23, naming Judg.P3.CON20 (g02.E007) for them; its Books add Judges. The record stays merged in U0020. d01 D01-44 (U0020 and U0132) decides the same question.
 
 ### 31. U0137 (Breach of faith (maʿal) toward YHWH, and the guilt it brings on the whole people): guilt
 
@@ -459,7 +459,7 @@ The Open disagreements of all 67 units of the share were read. The questions tak
 
 **Decision and reason.** Two concepts, which meet at one deed. The two words name the marriages to foreign wives alike (Ezra 9-10; Mal 2:11), but the concepts are not one: Malachi's betrayal reaches to brother and wife, which maʿal in these records does not, and maʿal carries the guilt of the whole people and its offering, which Malachi does not state.
 
-**Change to the list.** None to the units. The concept studies of U0137 and U0506 record their meeting at Mal 2:11 with Ezra 9:1-2; 10:10.
+**Change to the list.** None to the units. The concept studies of U0137 and U0506 record their meeting at Mal 2:11 with Ezra 9:1-2; 10:10. d07 question 37 (U0506 and U0137) decides the same pair.
 
 ### 33. U0139 (Hearing YHWH's voice and doing his word, and rebellion against his mouth): the merge of G05-024
 
@@ -473,7 +473,7 @@ The Open disagreements of all 67 units of the share were read. The questions tak
 
 **Decision and reason.** One concept; the merge stands. Ezekiel defines the "house of rebellion" by its not hearing (12:2), and charges the prophet not to be rebellious "like the rebellious house" but to hear (2:8); the name is the act become the people's character, in the root that Deuteronomy and Kings use for the act.
 
-**Change to the list.** None.
+**Change to the list.** None. d01 D01-16 (U0139 and U0534) decides a question on the same unit and keeps its open disagreements.
 
 ### 34. U0140 (The book of the Torah of Moses): the merge of Malachi and Ezra
 
@@ -487,7 +487,7 @@ The Open disagreements of all 67 units of the share were read. The questions tak
 
 **Decision and reason.** One concept; the merge stands. Ezra 7:10 joins the doing and the teaching of the Torah of Moses in the very pair «חֹק וּמִשְׁפָּט» that Mal 3:22 gives, and both rest on Deuteronomy's "statutes and judgements" taught and done (Deut 4:5). Worship "as it is written" is one of the things the remembered and taught Torah orders.
 
-**Change to the list.** None.
+**Change to the list.** None. d01 D01-13 (U0098 and U0140) decides a question on the same unit and keeps the Malachi and Ezra merge of g06.103 open.
 
 ### 35. U0140 (The book of the Torah of Moses) and U0070 (Approach to the holy)
 
@@ -501,7 +501,7 @@ The Open disagreements of all 67 units of the share were read. The questions tak
 
 **Decision and reason.** Two concepts, as the units stand. The record's centre is the approach to the holy and its guard, which joins it to the Leviticus and Numbers records of U0070; doing it "as Moses commanded" is the relation of that concept to the Torah of Moses, which the list already records by placing U0070 beneath U0140.
 
-**Change to the list.** None to the units. U0140's Includes add 1 Chr 15:15; 16:40 as passages of doing "as it is written", naming 1Chr.concept.9 (g06.19) for them; the record stays merged in U0070.
+**Change to the list.** None to the units. U0140's Includes add 1 Chr 15:15; 16:40 as passages of doing "as it is written", naming 1Chr.concept.9 (g06.19) for them; the record stays merged in U0070. d02 question 52 (U0070 with U0140) decides the same pair, and d01 D01-13 (U0098 and U0140) merges U0140 with U0098.
 
 ### 36. U0150 (YHWH gives, or sells, into the hand) and U0020 (The land that YHWH gives)
 
@@ -627,7 +627,7 @@ The Open disagreements of all 67 units of the share were read. The questions tak
 
 **Decision and reason.** Two concepts, closely joined. The text names seeking and turning side by side as two acts of the one approach to YHWH (Deut 4:29-30; 2 Chr 7:14; Hos 5:15-6:1), so it does not treat them as one idea; their being joined in those passages is the relation the concept studies record. The contrary placements of U0281 and U0161 (each recorded as broader than the other) are not decided here.
 
-**Change to the list.** None.
+**Change to the list.** None. d04 question 46 (U0241, U0281 and U0161) and d05 question 23 (U0281 and U0161) decide the same pair.
 
 ### 45. U0161 (Turning (šûḇ)): YHWH's answering turning
 
@@ -655,7 +655,7 @@ The Open disagreements of all 67 units of the share were read. The questions tak
 
 **Decision and reason.** Two concepts. The law that James takes up (the withheld wage and the worker's cry to YHWH) is given for the hired worker "of your brothers or of your sojourners", so it is not the concept of the brother; and the concept of the brother is the prohibition of oppressing and enslaving the fellow Israelite, which James does not state. The cry heard by YHWH joins both to the concept of the cry of the afflicted (questions 8-9), which the concept studies record.
 
-**Change to the list.** None.
+**Change to the list.** None. d08 section "U0529 and U0170" decides the same pair.
 
 ### 47. U0171 (Raising up the name of the dead on his inheritance): the act in Ruth
 
@@ -725,7 +725,7 @@ The Open disagreements of all 67 units of the share were read. The questions tak
 
 **Decision and reason.** The second option. The text joins Solomon's foreigner to the Gibeonites in nearly the same words (from a far land, for the name of YHWH, having heard of him), so the idea is the foreigner who hears of YHWH's name and comes to him; the place given among the people is one form of it, told in Joshua and Ruth. The unit is not divided; its name and description are corrected. This decision bears on the pair U0178-U0283 (Gentiles who turn to YHWH), which is in another share and in which g02 used the giving of a place as its ground; the director should read the two together.
 
-**Change to the list.** U0178's Name: "Those of the nations who hear of YHWH's name and come to him, and those given a place among his people" («כִּי יִשְׁמְעוּן אֶת־שִׁמְךָ הַגָּדוֹל ... וּבָא», 1 Kgs 8:42; «בָּאוּ ... לְשֵׁם יְהוָה אֱלֹהֶיךָ כִּי־שָׁמַעְנוּ שָׁמְעוֹ», Josh 9:9; «עַמֵּךְ עַמִּי וֵאלֹהַיִךְ אֱלֹהָי», Ruth 1:16). Its Description states the coming for YHWH's name as the concept and the place given (Josh 6:25; 9:27; Ruth 1:16; 4:13) as one of its forms.
+**Change to the list.** U0178's Name: "Those of the nations who hear of YHWH's name and come to him, and those given a place among his people" («כִּי יִשְׁמְעוּן אֶת־שִׁמְךָ הַגָּדוֹל ... וּבָא», 1 Kgs 8:42; «בָּאוּ ... לְשֵׁם יְהוָה אֱלֹהֶיךָ כִּי־שָׁמַעְנוּ שָׁמְעוֹ», Josh 9:9; «עַמֵּךְ עַמִּי וֵאלֹהַיִךְ אֱלֹהָי», Ruth 1:16). Its Description states the coming for YHWH's name as the concept and the place given (Josh 6:25; 9:27; Ruth 1:16; 4:13) as one of its forms. d10 question 8 (U0178 and U0283) and d05 question 29 (U0283) decide questions on the same unit, and d10 gives the unit another name.
 
 ### 52. U0181 (Inquiring of YHWH, and his answer or silence) and U0186 (The cry to YHWH from distress, and his answer)
 
