@@ -119,3 +119,13 @@ Later Scripture taking up Nehemiah: John 6:31 ("he gave them bread from heaven t
 - The people weep at hearing the law (8:9): they understood it as a word against them. Nehemiah, Ezra and the Levites tell them the day is holy and the joy of YHWH is their strength: the law read on the holy day is first a cause of joy. Their joy at 8:12 comes "because they understood".
 - The Levites' prayer speaks for a people who know the whole earlier history (Torah, Joshua, Judges, the prophets); the prayer assumes the hearers recognise its wording.
 - Nehemiah's appeal to Solomon (13:26) assumes hearers who know 1 Kgs 3 and 11.
+
+## Step 3. The new layer (records written)
+
+Correction to my own notes above: in the list of ideas that may be concepts, the entry on reproach reads "4:? ;" by a slip; the places are 1:3; 2:17; 3:36; 5:9; 6:13 (and 6:16 for its reversal). Nothing else in step 1 is changed.
+
+Written: structure.jsonl (14), expressions.jsonl (58), titles.jsonl (22), images.jsonl (14), referents.jsonl (47), readings.jsonl (15). Every span was checked against the edition with a script that only compares wording (scratch folder, outside the repository).
+
+The Greek of 2 Esdras was read in the library (CCAT Rahlfs, `19.2Esdras.mlxx`) at the places where the Hebrew is in question: 14:17 (= Neh 4:17) has no equivalent of אִישׁ שִׁלְחוֹ הַמָּיִם; 19:6 (= 9:6) begins καὶ εἶπεν Εσδρας; 19:17 (= 9:17) reads ἐν Αἰγύπτῳ for בְּמִרְיָם and θεὸς ἐλεήμων for אֱלוֹהַּ סְלִיחוֹת; 18:8 (= 8:8) reads καὶ ἐδίδασκεν Εσδρας καὶ διέστελλεν ἐν ἐπιστήμῃ κυρίου for מְפֹרָשׁ וְשׂוֹם שֶׂכֶל; 18:10 (= 8:10) reads ὅτι ἐστὶν ἰσχὺς ὑμῶν without "the joy of YHWH"; 20:1 (= 10:1) renders אֲמָנָה by πίστιν and וּבְכָל־זֹאת by ἐν πᾶσι τούτοις; 15:13 (= 5:13) τὴν ἀναβολήν μου ἐξετίναξα; 19:15 (= 9:15) ἄρτον ἐξ οὐρανοῦ ἔδωκας αὐτοῖς.
+
+The boundary of 7:72 is corrected (Neh.str.11): 7:72b opens chapter 8.
