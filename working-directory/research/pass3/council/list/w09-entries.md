@@ -406,17 +406,17 @@ Writer w09, 2026-12-29. Last stage of the concept council's work: the one list o
 
 ### U0599. Keeping his commandments and his word
 
-1. **Name:** Keeping (τηρέω) his commandments and his word (τηρεῖν τὰς ἐντολὰς αὐτοῦ; τηρεῖν τὸν λόγον): love defined as walking according to them.
-2. **Description:** Whoever loves Jesus and God keeps his word and his commandments, as Jesus has kept his Father's commandments; keeping them is the sign of knowing him, of abiding in him and of loving God, for this is love, that we walk according to his commandments, which are not burdensome, and whoever keeps his word will never see death (1 John 2:3-5; 3:24; 5:3; 2 John 6; John 8:51; 14:15, 23; 15:10; 17:6).
-3. **Original terms:** ἐντολή *entolē*, "commandment"; τηρέω *tēreō*, "to keep, observe"; τηρεῖν τὸν λόγον *tērein ton logon*, "to keep the word"; τὰς ἐντολὰς τηρεῖν *tas entolas tērein*, "to keep the commandments"; περιπατεῖν κατὰ τὰς ἐντολάς *peripatein kata tas entolas*, "to walk according to the commandments"; αὕτη ἐστὶν ἡ ἀγάπη, ἵνα *hautē estin hē agapē, hina*, "this is love, that".
-4. **Includes and excludes:**
+1. **Name**: Keeping (τηρέω) his commandments and his word (τηρεῖν τὰς ἐντολὰς αὐτοῦ; τηρεῖν τὸν λόγον): love defined as walking according to them.
+2. **Description**: Whoever loves Jesus and God keeps his word and his commandments, as Jesus has kept his Father's commandments; keeping them is the sign of knowing him, of abiding in him and of loving God, for this is love, that we walk according to his commandments, which are not burdensome, and whoever keeps his word will never see death (1 John 2:3-5; 3:24; 5:3; 2 John 6; John 8:51; 14:15, 23; 15:10; 17:6).
+3. **Original terms**: ἐντολή *entolē*, "commandment"; τηρέω *tēreō*, "to keep, observe"; τηρεῖν τὸν λόγον *tērein ton logon*, "to keep the word"; τὰς ἐντολὰς τηρεῖν *tas entolas tērein*, "to keep the commandments"; περιπατεῖν κατὰ τὰς ἐντολάς *peripatein kata tas entolas*, "to walk according to the commandments"; αὕτη ἐστὶν ἡ ἀγάπη, ἵνα *hautē estin hē agapē, hina*, "this is love, that".
+4. **Includes and excludes**:
    - Includes: in the letters of John, keeping his commandments and his word, walking as he walked (1 John 2:6), doing what is pleasing before him (3:22), the one commandment to believe the name of his Son and love one another (3:23), and the definition of love as keeping or walking by the commandments (1 John 5:3; 2 John 6) (g08.E08); in John, keeping as the mark of love and discipleship, the promises attached, and Jesus' own keeping of the Father's word (g11.030).
    - Excludes: keeping as a ground of acceptance apart from the advocate and the ἱλασμός (1 John 2:1-2), love as feeling without obedience, and keeping in the sense of Jude's τηρέω (U0654 (Keeping and being kept (τηρέω))), which the Jude record excludes from commandments (g08.E08); keeping of the law of Moses (John 7:19) except as set beside his word (g11.030). Near it but outside it, as g11.030 records: keeping the commandment unstained in 1 Timothy (τηρῆσαί σε τὴν ἐντολήν, 6:14), recorded under U0885 (The charge committed and guarded; The deposit guarded and handed on).
-5. **Belongs to:** U0705 (Love (ἀγάπη); Love (ἀγάπη); Love) (g11.030 Belongs to g11.029 Love, by the analyst; g11.029 Contains g11.030).
-6. **Contains:** U0593 (Brotherly love; Love of one another (ἀγαπῶμεν ἀλλήλους); Love of one another (φιλαδελφία)) (g08.E08 Contains g08.E09; g08.E09 Belongs to g08.E08).
-7. **Books:** 1 John, 2 John, John. (g08.E08 also names 3 John, Galatians and Hebrews, through g08.E09, now U0593 (Brotherly love; Love of one another (ἀγαπῶμεν ἀλλήλους); Love of one another (φιλαδελφία)).)
-8. **Merged records:** 1John.P3.concept.8, 2John.P3.concept.04 (g08.E08); John.P3.concept.22 (g11.030).
-9. **Open disagreements:**
+5. **Belongs to**: U0705, Love (ἀγάπη) [recorded: g11.030].
+6. **Contains**: U0593, Love of one another: brotherly love [recorded: g08.E08].
+7. **Books**: 1 John, 2 John, John.
+8. **Merged records**: 1John.P3.concept.8, 2John.P3.concept.04 (g08.E08); John.P3.concept.22 (g11.030).
+9. **Open disagreements**:
    - (g08.E08) None on the merge of its two records: 2 John 6 (αὕτη ἐστὶν ἡ ἀγάπη, ἵνα περιπατῶμεν κατὰ τὰς ἐντολὰς αὐτοῦ) and 1 John 5:3 (αὕτη γάρ ἐστιν ἡ ἀγάπη τοῦ θεοῦ ἵνα τὰς ἐντολὰς αὐτοῦ τηρῶμεν) state one definition. The 2 John record placed it under the love commandment (2John.P3.concept.03, now in U0593 (Brotherly love; Love of one another (ἀγαπῶμεν ἀλλήλους); Love of one another (φιλαδελφία))); g08 placed it with keeping the commandments, which contains that commandment, so both relations stand.
    - (g11.030) None.
    - No disagreement of the joint stage touches this unit.
@@ -424,41 +424,41 @@ Writer w09, 2026-12-29. Last stage of the concept council's work: the one list o
 
 ### U0600. Bearing one another's burdens: the law of Christ
 
-1. **Name:** The law of Christ (ὁ νόμος τοῦ Χριστοῦ): bearing one another's burdens.
-2. **Description:** The spiritual are to restore one caught in a transgression in a spirit of gentleness and to bear one another's burdens, and so fulfil the law of Christ, doing good to all, especially to the household of faith (Gal 6:1-2, 6, 10).
-3. **Original terms:** ὁ νόμος τοῦ Χριστοῦ *ho nomos tou Christou*, "the law of Christ"; βαστάζω *bastazō*, "to bear"; τὰ βάρη *ta barē*, "burdens"; καταρτίζω *katartizō*, "to restore"; ἀναπληρόω *anaplēroō*, "to fulfil".
-4. **Includes and excludes:** Includes restoring the fallen, bearing burdens, sharing with the teacher (6:6), and doing good to all (6:10). Excludes bearing one's own load before God (6:5), and a new code replacing the law of Moses, which the letter does not state.
-5. **Belongs to:** U0067 ("You shall love your neighbour as yourself"; Love of neighbour as oneself, and love of enemies; and 2 other entries) (g08.E11 Belongs to g08.E10, love of the neighbour, in which the whole law is fulfilled; g08.E10 Contains g08.E11).
-6. **Contains:** None recorded.
-7. **Books:** Galatians.
-8. **Merged records:** Gal.P3.K037 (g08.E11).
-9. **Open disagreements:** None in the first-stage entry, and no disagreement of the joint stage touches this unit.
+1. **Name**: The law of Christ (ὁ νόμος τοῦ Χριστοῦ): bearing one another's burdens.
+2. **Description**: The spiritual are to restore one caught in a transgression in a spirit of gentleness and to bear one another's burdens, and so fulfil the law of Christ, doing good to all, especially to the household of faith (Gal 6:1-2, 6, 10).
+3. **Original terms**: ὁ νόμος τοῦ Χριστοῦ *ho nomos tou Christou*, "the law of Christ"; βαστάζω *bastazō*, "to bear"; τὰ βάρη *ta barē*, "burdens"; καταρτίζω *katartizō*, "to restore"; ἀναπληρόω *anaplēroō*, "to fulfil".
+4. **Includes and excludes**: Includes restoring the fallen, bearing burdens, sharing with the teacher (6:6), and doing good to all (6:10). Excludes bearing one's own load before God (6:5), and a new code replacing the law of Moses, which the letter does not state.
+5. **Belongs to**: U0067, "You shall love your neighbour as yourself" [recorded: g08.E11].
+6. **Contains**: None.
+7. **Books**: Galatians.
+8. **Merged records**: Gal.P3.K037 (g08.E11).
+9. **Open disagreements**: None in the first-stage entry, and no disagreement of the joint stage touches this unit.
 
 ### U0601. The tests by which we know
 
-1. **Name:** "By this we know" (ἐν τούτῳ γινώσκομεν).
-2. **Description:** The letter gives signs by which the hearers know that they know him, that they are in him, that they are of the truth, that he abides in them, that they have passed from death into life and that they have eternal life, and it was written that they may know it (1 John 2:3, 5; 3:14, 19, 24; 4:13; 5:13).
-3. **Original terms:** ἐν τούτῳ / ἐκ τούτου γινώσκομεν *en toutō / ek toutou ginōskomen*, "by this we know"; οἴδαμεν *oidamen*, "we know"; πείθειν τὴν καρδίαν *peithein tēn kardian*, "to assure the heart".
-4. **Includes and excludes:** Includes every sign the letter gives, and the assurance of the heart before God who is greater than the heart (3:19-20). Excludes assurance resting on a claim alone (ὁ λέγων).
-5. **Belongs to:** None recorded.
-6. **Contains:** None recorded.
-7. **Books:** 1 John.
-8. **Merged records:** 1John.P3.concept.10 (g08.E13).
-9. **Open disagreements:** None in the first-stage entry, and no disagreement of the joint stage touches this unit.
+1. **Name**: "Hereby we know" (ἐν τούτῳ γινώσκομεν; ASV).
+2. **Description**: The letter gives signs by which the hearers know that they know him, that they are in him, that they are of the truth, that he abides in them, that they have passed from death into life and that they have eternal life, and it was written that they may know it (1 John 2:3, 5; 3:14, 19, 24; 4:13; 5:13).
+3. **Original terms**: ἐν τούτῳ / ἐκ τούτου γινώσκομεν *en toutō / ek toutou ginōskomen*, "in this (hereby) we know"; οἴδαμεν *oidamen*, "we know"; πείθειν τὴν καρδίαν *peithein tēn kardian*, "to assure the heart".
+4. **Includes and excludes**: Includes every sign the letter gives, and the assurance of the heart before God who is greater than the heart (3:19-20). Excludes assurance resting on a claim alone (ὁ λέγων).
+5. **Belongs to**: None.
+6. **Contains**: None.
+7. **Books**: 1 John.
+8. **Merged records**: 1John.P3.concept.10 (g08.E13).
+9. **Open disagreements**: None in the first-stage entry, and no disagreement of the joint stage touches this unit.
 
 ### U0602. Abiding
 
-1. **Name:** Abiding (μένειν ἐν): the mutual abiding of God, the Son and the believer.
-2. **Description:** Believers abide in the Son and in the Father, in his word, in his love, in the light and in the teaching of the Christ, as branches in the vine, and God, his word, the anointing, the truth and what they heard from the beginning abide in them; whoever eats his flesh abides in him and he in him (John 1:32; 6:56; 8:31; 15:4-10; 1 John 2:24, 27; 3:24; 4:16; 2 John 2, 9).
-3. **Original terms:** μένω ἐν *menō en*, "to abide in, to remain in"; μείνατε ἐν ἐμοί *meinate en emoi*, "abide in me"; μένειν ἐν τῷ λόγῳ *menein en tō logō*, "to abide in the word".
-4. **Includes and excludes:**
+1. **Name**: Abiding (μένειν ἐν): the mutual abiding of God, the Son and the believer.
+2. **Description**: Believers abide in the Son and in the Father, in his word, in his love, in the light and in the teaching of the Christ, as branches in the vine, and God, his word, the anointing, the truth and what they heard from the beginning abide in them; whoever eats his flesh abides in him and he in him (John 1:32; 6:56; 8:31; 15:4-10; 1 John 2:24, 27; 3:24; 4:16; 2 John 2, 9).
+3. **Original terms**: μένω ἐν *menō en*, "to abide in, to remain in"; μείνατε ἐν ἐμοί *meinate en emoi*, "abide in me"; μένειν ἐν τῷ λόγῳ *menein en tō logō*, "to abide in the word".
+4. **Includes and excludes**:
    - Includes: in the letters of John, abiding in him, in the Son and the Father, in light and love; God abiding in us; the word, the anointing, his seed, eternal life and the truth abiding in believers; the abiding of believers in the teaching; and its contrary, going on ahead and not abiding (2 John 9) (g08.E14); in John, the mutual abiding of Jesus and the believer, abiding in his word and love, the Spirit remaining on Jesus, the Father abiding in the Son, and the wrath of God and sin remaining on the unbeliever (3:36; 9:41) (g11.033).
    - Excludes: abiding in death (1 John 3:14), remaining with the community in the plain sense (2:19), and remaining in a place (g08.E14); staying in a place (John 2:12; 4:40; 7:9) unless used as a figure (g11.033).
-5. **Belongs to:** None recorded.
-6. **Contains:** U0848 (The true vine) (g11.033 Contains g11.034 The true vine, by the analyst; g11.034 Belongs to g11.033).
-7. **Books:** 1 John, 2 John, John.
-8. **Merged records:** 1John.P3.concept.11, 2John.P3.concept.05 (g08.E14); John.P3.concept.25 (g11.033).
-9. **Open disagreements:**
+5. **Belongs to**: None.
+6. **Contains**: U0848, The true vine [recorded: g11.033].
+7. **Books**: 1 John, 2 John, John.
+8. **Merged records**: 1John.P3.concept.11, 2John.P3.concept.05 (g08.E14); John.P3.concept.25 (g11.033).
+9. **Open disagreements**:
    - (g08.E14) Whether abiding and union with Christ (U0667 (Union with Christ: in Christ, Christ in the believer, belonging to Christ; In Christ, in the Lord: the sphere of God's act and of the believer's relations)) are one concept. For one: both speak of the believer in Christ and Christ (or God) in the believer (1 John 3:24 ἐν αὐτῷ μένει καὶ αὐτὸς ἐν αὐτῷ; Gal 2:20 ζῇ δὲ ἐν ἐμοὶ Χριστός; 1 John 5:20 ἐσμὲν ... ἐν τῷ υἱῷ αὐτοῦ). For two: μένω names remaining and continuance, set against going ahead and leaving (2 John 9); Galatians names entry and incorporation (baptized into Christ, putting on Christ, one in Christ Jesus, 3:27-28) and never uses μένω so. Kept open.
    - (g08.E04, now U0596 (Fellowship (κοινωνία))) The 1 John record relates fellowship to abiding, and g08 keeps them apart.
    - (g11.033) None.
@@ -467,62 +467,64 @@ Writer w09, 2026-12-29. Last stage of the concept council's work: the one list o
 
 ### U0603. Sin: its confession, forgiveness and cleansing, slavery to sin and the sin that remains
 
-1. **Name:** Sin (ἁμαρτία): its confession, forgiveness and cleansing, slavery to sin, dying in sin and the sin that remains, and the begotten who does not sin.
-2. **Description:** Whoever says he has no sin deceives himself, but if we confess our sins God is faithful and righteous to forgive and to cleanse, and the blood of Jesus cleanses from all sin; sin is lawlessness and of the devil; the Lamb takes away the sin of the world and the Son was manifested to take away sins; whoever commits sin is a slave of sin, from which the Son frees; those who do not believe that "I am" die in their sins, and the sin of those who claim to see remains; whoever is begotten of God does not sin (1 John 1:7-10; 3:4-9; 5:18; John 1:29; 8:24, 34; 9:41; 16:9; 20:23).
-3. **Original terms:** ἁμαρτία / ἁμαρτάνω *hamartia / hamartanō*, "sin / to sin"; ἀνομία *anomia*, "lawlessness"; ἀδικία *adikia*, "unrighteousness"; ὁμολογέω τὰς ἁμαρτίας *homologeō tas hamartias*, "to confess sins"; ἀφίημι *aphiēmi*, "to forgive"; καθαρίζω *katharizō*, "to cleanse"; αἴρω *airō*, "to take away"; δοῦλος τῆς ἁμαρτίας *doulos tēs hamartias*, "slave of sin"; ἀποθανεῖσθε ἐν ταῖς ἁμαρτίαις ὑμῶν *apothaneisthe en tais hamartiais hymōn*, "you will die in your sins"; ἡ ἁμαρτία ὑμῶν μένει *hē hamartia hymōn menei*, "your sin remains".
-4. **Includes and excludes:**
+1. **Name**: Sin (ἁμαρτία): its confession, forgiveness and cleansing, slavery to sin, dying in sin and the sin that remains, and the begotten who does not sin.
+2. **Description**: Whoever says he has no sin deceives himself, but if we confess our sins God is faithful and righteous to forgive and to cleanse, and the blood of Jesus cleanses from all sin; sin is lawlessness and of the devil; the Lamb takes away the sin of the world and the Son was manifested to take away sins; whoever commits sin is a slave of sin, from which the Son frees; those who do not believe that "I am" die in their sins, and the sin of those who claim to see remains; whoever is begotten of God does not sin (1 John 1:7-10; 3:4-9; 5:18; John 1:29; 8:24, 34; 9:41; 16:9; 20:23).
+3. **Original terms**: ἁμαρτία / ἁμαρτάνω *hamartia / hamartanō*, "sin / to sin"; ἀνομία *anomia*, "lawlessness"; ἀδικία *adikia*, "unrighteousness"; ὁμολογέω τὰς ἁμαρτίας *homologeō tas hamartias*, "to confess sins"; ἀφίημι *aphiēmi*, "to forgive"; καθαρίζω *katharizō*, "to cleanse"; αἴρω *airō*, "to take away"; δοῦλος τῆς ἁμαρτίας *doulos tēs hamartias*, "slave of sin"; ἀποθανεῖσθε ἐν ταῖς ἁμαρτίαις ὑμῶν *apothaneisthe en tais hamartiais hymōn*, "you will die in your sins"; ἡ ἁμαρτία ὑμῶν μένει *hē hamartia hymōn menei*, "your sin remains".
+4. **Includes and excludes**:
    - Includes: in 1 John, the denial of sin as self-deception, confession and God's forgiveness and cleansing, sins forgiven for his name's sake (2:12), the writing "that you may not sin" (2:1), sin as lawlessness, the devil sinning from the beginning, the Son taking away sins, the abider and the begotten not sinning, and all unrighteousness as sin (5:17) (g08.E15); in John, sin taken away by the Lamb, slavery from which the Son frees, dying in sins without belief, sin made inexcusable by Jesus' words and works, the Spirit's conviction concerning sin, and the authority to forgive and retain sins (20:23) (g11.040).
    - Excludes: any resolution of 1 John 1:8-10 with 3:6-9 beyond the letter's own terms (handed on, H-1Jn-04) (g08.E15); the view that a particular suffering punishes a particular sin, which John 9:3 rejects (g11.040).
-5. **Belongs to:** None recorded.
-6. **Contains:** U0100 (Confession of sin and YHWH's forgiveness; Confession and forgiveness) (agreed in the joint stage between g08.E15 and g01-101: g08 judged "own is broader", the confession and forgiveness of 1 John 1:9 against Ps 32:5, and g01 judged g01-101 "own is narrower"; the pair g08.E15 and g02.E103 in the same unit is a disagreement, below); U0604 (Sin unto death and sin not unto death (ἁμαρτία πρὸς θάνατον)) (g08.E15 Contains g08.E16; g08.E16 Belongs to g08.E15); U0554 (Release and forgiveness of sins; Forgiveness of sins, remembered no more (ἄφεσις); Forgiveness of sins (ἄφεσις ἁμαρτιῶν): redemption through Christ's blood, and forgiving as forgiven) (g08.E15 Contains g08.E17 Forgiveness of sins, remembered no more; g08.E17 Belongs to g08.E15 and to g08.E118); U0605 (Cleansing of the conscience from sins (καθαρισμός)) (g08.E15 Contains g08.E18; g08.E18 Belongs to g08.E15).
-7. **Books:** 1 John, John. (g08.E15 also names Hebrews, through g08.E17 and g08.E18, now U0554 (Release and forgiveness of sins; Forgiveness of sins, remembered no more (ἄφεσις); Forgiveness of sins (ἄφεσις ἁμαρτιῶν): redemption through Christ's blood, and forgiving as forgiven) and U0605 (Cleansing of the conscience from sins (καθαρισμός)).)
-8. **Merged records:** 1John.P3.concept.12 (g08.E15); John.P3.concept.34 (g11.040).
-9. **Open disagreements:**
+5. **Belongs to**: None.
+6. **Contains**: U0100, Confession of sin and YHWH's forgiveness: "I will confess my transgressions to YHWH" [agreed]; U0604, Sin unto death and sin not unto death [recorded: g08.E15]; U0554, The forgiveness of sins (ἄφεσις ἁμαρτιῶν) [disputed: g08.E15]; U0605, Cleansing of the conscience from sins [recorded: g08.E15].
+7. **Books**: 1 John, John.
+8. **Merged records**: 1John.P3.concept.12 (g08.E15); John.P3.concept.34 (g11.040).
+9. **Open disagreements**:
    - (g08.E15) None on its record. The tension of 1 John 1:8-10 and 3:6-9 is a matter handed on (H-1Jn-04) and belongs to the dispute register.
    - (g11.040) The authority to forgive and retain sins (John 20:23) lies near the forgiveness of sins (U0853 (Repentance and the forgiveness of sins)); the records do not state containment either way.
    - (Joint stage) g08.E15 and g02.E103 Confession and forgiveness (U0100 (Confession of sin and YHWH's forgiveness; Confession and forgiveness)). g08 judged "own is broader": g02.E103 is the acknowledgement of sin to YHWH and his putting it away (2 Sam 12:13), the confession and forgiveness held in 1 John 1:9 within g08.E15; g08's doubt: g02.E103 adds that some consequences remain, which 1 John does not state. g02 judged "related but distinct": 1 John 1:9 «ἐὰν ὁμολογῶμεν τὰς ἁμαρτίας ἡμῶν, πιστός ἐστιν καὶ δίκαιος ἵνα ἀφῇ» is confession and forgiveness, as 2 Sam 12:13, but g08.E15 is sin as a whole, its cleansing by Jesus' blood and the begotten who does not sin; g02's doubt: later disclosure, and the confession-and-forgiveness part is the same idea.
+   - (Joint stage) g08.E15 and g07.E63 Release and forgiveness of sins (U0554 (The forgiveness of sins (ἄφεσις ἁμαρτιῶν))). g07 judged "related but distinct": 1 John 1:9 «ἵνα ἀφῇ ἡμῖν τὰς ἁμαρτίας» is forgiveness on confession, within g08.E15 (sin, confession, forgiveness, the begotten who does not sin); g07 recorded no doubt. g08: not judged. This judgement was made by one member in the joint stage and is recorded as judged by that member only.
+   - (Joint stage) g08.E15 and g10 E55 Forgiveness of sins (ἄφεσις ἁμαρτιῶν): redemption through Christ's blood, and forgiving as forgiven (U0554). g10 judged "related but distinct": both are God's forgiving of sins (1 John 1:9 ἐὰν ὁμολογῶμεν τὰς ἁμαρτίας ἡμῶν, πιστός ἐστιν καὶ δίκαιος ἵνα ἀφῇ ἡμῖν τὰς ἁμαρτίας; 2:12 ἀφέωνται ὑμῖν αἱ ἁμαρτίαι; against Matt 6:12; Eph 1:7), but g08.E15 is sin as a whole, its confession and cleansing and the begotten who does not sin, and forgiveness is one part; g10's doubt: the forgiveness part is the same idea as E55, and the joint list may split g08.E15. g08: not judged. This judgement was made by one member in the joint stage and is recorded as judged by that member only. These two judgements bear on the relation of U0554 to this unit, which g08.E15 records in its Contains field (and g08.E17 in its Belongs to field); the relation is therefore given as disputed in field 6.
 
 ### U0604. Sin unto death and sin not unto death
 
-1. **Name:** Sin unto death (ἁμαρτία πρὸς θάνατον) and sin not unto death.
-2. **Description:** There is sin unto death and sin not unto death, and for a brother sinning a sin not unto death one is to ask and God will give him life, but the writer does not say that one should ask concerning the sin unto death (1 John 5:16-17).
-3. **Original terms:** ἁμαρτία πρὸς θάνατον *hamartia pros thanaton*, "sin leading to death"; ἁμαρτία οὐ πρὸς θάνατον *hamartia ou pros thanaton*, "sin not leading to death"; αἰτέω / ἐρωτάω *aiteō / erōtaō*, "to ask".
-4. **Includes and excludes:** Includes the distinction, the prayer for the brother and its limit. Excludes any list of sins unto death; the text gives none (H-1Jn-10).
-5. **Belongs to:** U0603 (Sin, its confession, forgiveness and cleansing, and the begotten who does not sin (ἁμαρτία); Sin) (g08.E16 Belongs to g08.E15; g08.E15 Contains g08.E16).
-6. **Contains:** None recorded.
-7. **Books:** 1 John.
-8. **Merged records:** 1John.P3.concept.13 (g08.E16).
-9. **Open disagreements:**
+1. **Name**: Sin unto death (ἁμαρτία πρὸς θάνατον) and sin not unto death.
+2. **Description**: There is sin unto death and sin not unto death, and for a brother sinning a sin not unto death one is to ask and God will give him life, but the writer does not say that one should ask concerning the sin unto death (1 John 5:16-17).
+3. **Original terms**: ἁμαρτία πρὸς θάνατον *hamartia pros thanaton*, "sin leading to death"; ἁμαρτία οὐ πρὸς θάνατον *hamartia ou pros thanaton*, "sin not leading to death"; αἰτέω / ἐρωτάω *aiteō / erōtaō*, "to ask".
+4. **Includes and excludes**: Includes the distinction, the prayer for the brother and its limit. Excludes any list of sins unto death; the text gives none (H-1Jn-10).
+5. **Belongs to**: U0603, Sin: its confession, forgiveness and cleansing, slavery to sin and the sin that remains [recorded: g08.E16].
+6. **Contains**: None.
+7. **Books**: 1 John.
+8. **Merged records**: 1John.P3.concept.13 (g08.E16).
+9. **Open disagreements**:
    - (g08.E16) Whether this is a concept or a single statement. Against a concept: the record itself notes it is stated in one place, and its places elsewhere (Num 15:30-31; LXX Num 18:22 ἁμαρτίαν θανατηφόρον) are recorded as places, not links. For a concept: the letter returns within 5:16-17 to both terms and sets them within its account of sin and of life and death (3:14; 5:12, 16 δώσει αὐτῷ ζωήν). Kept by g08 as a narrower concept of sin, with the question open. (g08 notes, without making it a relation, that Heb 10:26 speaks of sinning wilfully after receiving the knowledge of the truth, for which no sacrifice remains; no record joins the two.)
    - No disagreement of the joint stage touches this unit.
 
 ### U0605. Cleansing of the conscience from sins
 
-1. **Name:** Purification of sins (καθαρισμὸς τῶν ἁμαρτιῶν): the cleansing of the conscience.
-2. **Description:** The Son made purification for sins, and the blood of Christ cleanses the conscience from dead works to serve the living God, which the gifts of the law and the blood of animals could not do (Heb 1:3; 9:9, 14; 10:2, 22).
-3. **Original terms:** καθαρισμός *katharismos*, "cleansing, purification"; καθαρίζω *katharizō*, "to cleanse"; συνείδησις *syneidēsis*, "conscience"; ῥαντίζω *rhantizō*, "to sprinkle".
-4. **Includes and excludes:** Includes the cleansing announced at 1:3, expounded at 9:9-14 and 10:1-4, and applied to drawing near with hearts sprinkled from an evil conscience (10:22). Excludes the cleansing of the flesh by the law's rites (9:13), which the text grants and sets below, and the cleansing of things (9:22-23), which is related.
-5. **Belongs to:** U0603 (Sin, its confession, forgiveness and cleansing, and the begotten who does not sin (ἁμαρτία); Sin) (g08.E18 Belongs to g08.E15; g08.E15 Contains g08.E18).
-6. **Contains:** None recorded.
-7. **Books:** Hebrews. (g08.E18 notes that 1 John 1:7, 9 name the cleansing by the blood of Jesus inside g08.E15, now U0603 (Sin, its confession, forgiveness and cleansing, and the begotten who does not sin (ἁμαρτία); Sin).)
-8. **Merged records:** Heb.P3.C.013 (g08.E18).
-9. **Open disagreements:**
+1. **Name**: Purification of sins (καθαρισμὸς τῶν ἁμαρτιῶν): the cleansing of the conscience.
+2. **Description**: The Son made purification for sins, and the blood of Christ cleanses the conscience from dead works to serve the living God, which the gifts of the law and the blood of animals could not do (Heb 1:3; 9:9, 14; 10:2, 22).
+3. **Original terms**: καθαρισμός *katharismos*, "cleansing, purification"; καθαρίζω *katharizō*, "to cleanse"; συνείδησις *syneidēsis*, "conscience"; ῥαντίζω *rhantizō*, "to sprinkle".
+4. **Includes and excludes**: Includes the cleansing announced at 1:3, expounded at 9:9-14 and 10:1-4, and applied to drawing near with hearts sprinkled from an evil conscience (10:22). Excludes the cleansing of the flesh by the law's rites (9:13), which the text grants and sets below, and the cleansing of things (9:22-23), which is related.
+5. **Belongs to**: U0603, Sin: its confession, forgiveness and cleansing, slavery to sin and the sin that remains [recorded: g08.E18].
+6. **Contains**: None.
+7. **Books**: Hebrews.
+8. **Merged records**: Heb.P3.C.013 (g08.E18).
+9. **Open disagreements**:
    - (g08.E18) None. g08 reads 1 John 1:7 (τὸ αἷμα Ἰησοῦ ... καθαρίζει ἡμᾶς ἀπὸ πάσης ἁμαρτίας) and Heb 9:14 (τὸ αἷμα τοῦ Χριστοῦ ... καθαριεῖ τὴν συνείδησιν ἡμῶν) as one idea, cleansing from sin by the blood of Christ, and records it as a narrower concept of U0603 (Sin, its confession, forgiveness and cleansing, and the begotten who does not sin (ἁμαρτία); Sin) rather than merged, because the 1 John record compiles it within sin as a whole.
    - (Joint stage) g08.E18 and G05-023 Cleansing and atonement (U0411 (Cleansing and atonement; Removal of iniquity and cleansing from sin)). g08 judged "same idea": Heb 10:22 ῥεραντισμένοι τὰς καρδίας ἀπὸ συνειδήσεως πονηρᾶς καὶ λελουσμένοι τὸ σῶμα ὕδατι καθαρῷ speaks in the words of Ezek 36:25 וְזָרַקְתִּי עֲלֵיכֶם מַיִם טְהוֹרִים וּטְהַרְתֶּם (Greek Old Testament ῥανῶ ἐφ’ ὑμᾶς ὕδωρ καθαρόν, the same verb of sprinkling and the same "clean water", CCAT Rahlfs), in the setting of the new covenant in both books (Ezek 36:26-27; Heb 10:16-17); both are God's cleansing of his people from sin in the restored relation; g08's doubt: the Hebrews record does not cite Ezekiel, Hebrews makes the blood of Christ the cleansing agent (9:14) and the conscience its object, while Ezekiel's object is uncleanness and idols. g05 judged "related but distinct": cleansing with sprinkling and pure water in both (Heb 10:22; Ezek 36:25, with the heart in 36:26); g05's doubt: Hebrews' cleansing is by Christ's blood and does not cite Ezekiel, and the likeness of wording is not a citation; near, not one.
 
 ### U0606. Christ's giving of himself for us and for our sins: the ransom, the blood of the covenant, redemption
 
-1. **Name:** "Who gave himself for our sins" (δόντος ἑαυτὸν ὑπὲρ τῶν ἁμαρτιῶν ἡμῶν): Christ's giving of himself, the ransom for many (λύτρον ἀντὶ πολλῶν), the blood of the covenant (τὸ αἷμά μου τῆς διαθήκης), and redemption by his self-giving.
-2. **Description:** Jesus Christ, in his love for us and for the church, gave himself, laid down his life and offered himself once to God as an offering and sacrifice for us and for our sins, the Son of Man giving his life as a ransom in place of many, his blood of the covenant poured out for many for the forgiveness of sins and given in the cup, so that he redeemed us from the curse of the law and from all lawlessness, rescued us from the present evil age, purified for himself a people of his own, and died for us so that we may live together with him and no longer for ourselves (Gal 1:4; 2:20; 3:13; 4:5; 1 John 2:2; 3:16; 4:10; Heb 7:27; 9:12, 14, 26; 10:10-12; 1 Thess 5:10; 2 Cor 5:14-15; Eph 5:2, 25; Matt 20:28; 26:28; Mark 10:45; 14:24; Titus 2:14).
-3. **Original terms:** δίδωμι ἑαυτόν / παραδίδωμι ἑαυτόν *didōmi heauton / paradidōmi heauton*, "to give / give up himself"; ἠγάπησεν ... καὶ παρέδωκεν ἑαυτόν *ēgapēsen ... kai paredōken heauton*, "he loved ... and gave himself up"; ἔδωκεν ἑαυτὸν ὑπὲρ ἡμῶν *edōken heauton hyper hēmōn*, "he gave himself for us"; τίθημι τὴν ψυχήν *tithēmi tēn psychēn*, "to lay down one's life"; προσφέρω / ἀναφέρω ἑαυτόν *prospherō / anapherō heauton*, "to offer himself"; ὑπὲρ ἡμῶν / ὑπὲρ τῶν ἁμαρτιῶν *hyper hēmōn / hyper tōn hamartiōn*, "for us / for sins"; περὶ τῶν ἁμαρτιῶν *peri tōn hamartiōn*, "concerning sins"; τοῦ ἀποθανόντος περὶ ἡμῶν *tou apothanontos peri hēmōn*, "who died for us"; εἷς ὑπὲρ πάντων ἀπέθανεν *heis hyper pantōn apethanen*, "one died for all"; ἵνα ... ἅμα σὺν αὐτῷ ζήσωμεν *hina ... hama syn autō zēsōmen*, "so that we may live together with him"; ἵνα οἱ ζῶντες μηκέτι ἑαυτοῖς ζῶσιν *hina hoi zōntes mēketi heautois zōsin*, "so that the living no longer live for themselves"; ἡ ἀγάπη τοῦ Χριστοῦ *hē agapē tou Christou*, "the love of Christ"; ἡ ὑπερβάλλουσα τῆς γνώσεως ἀγάπη τοῦ Χριστοῦ *hē hyperballousa tēs gnōseōs agapē tou Christou*, "the love of Christ that surpasses knowledge"; ἱλασμός *hilasmos*, "atoning sacrifice"; θυσία / προσφορά *thysia / prosphora*, "sacrifice / offering"; προσφορὰ καὶ θυσία *prosphora kai thysia*, "offering and sacrifice"; ὀσμὴ εὐωδίας *osmē euōdias*, "fragrant aroma"; ἐξαγοράζω *exagorazō*, "to redeem, buy out"; ἐξαιρέω *exaireō*, "to rescue"; ἐλευθερόω *eleutheroō*, "to set free"; γενόμενος ὑπὲρ ἡμῶν κατάρα *genomenos hyper hēmōn katara*, "having become a curse for us"; λυτρόω *lytroō*, "redeem"; ἀνομία *anomia*, "lawlessness"; λύτρον ἀντὶ πολλῶν *lytron anti pollōn*, "a ransom in place of many"; ἀντάλλαγμα τῆς ψυχῆς *antallagma tēs psychēs*, "an exchange for the life"; τὸ αἷμά μου τῆς διαθήκης (τὸ ἐκχυννόμενον ὑπὲρ / περὶ πολλῶν) *to haima mou tēs diathēkēs (to ekchynnomenon hyper / peri pollōn)*, "my blood of the covenant (poured out for many)"; διαθήκη *diathēkē*, "covenant".
-4. **Includes and excludes:**
+1. **Name**: "Who gave himself for our sins" (δόντος ἑαυτὸν ὑπὲρ τῶν ἁμαρτιῶν ἡμῶν): Christ's giving of himself, the ransom for many (λύτρον ἀντὶ πολλῶν), the blood of the covenant (τὸ αἷμά μου τῆς διαθήκης), and redemption by his self-giving.
+2. **Description**: Jesus Christ, in his love for us and for the church, gave himself, laid down his life and offered himself once to God as an offering and sacrifice for us and for our sins, the Son of Man giving his life as a ransom in place of many, his blood of the covenant poured out for many for the forgiveness of sins and given in the cup, so that he redeemed us from the curse of the law and from all lawlessness, rescued us from the present evil age, purified for himself a people of his own, and died for us that we should live together with him and no longer unto ourselves (Gal 1:4; 2:20; 3:13; 4:5; 1 John 2:2; 3:16; 4:10; Heb 7:27; 9:12, 14, 26; 10:10-12; 1 Thess 5:10; 2 Cor 5:14-15; Eph 5:2, 25; Matt 20:28; 26:28; Mark 10:45; 14:24; Titus 2:14).
+3. **Original terms**: δίδωμι ἑαυτόν / παραδίδωμι ἑαυτόν *didōmi heauton / paradidōmi heauton*, "to give / give up himself"; ἠγάπησεν ... καὶ παρέδωκεν ἑαυτόν *ēgapēsen ... kai paredōken heauton*, "he loved ... and gave himself up"; ἔδωκεν ἑαυτὸν ὑπὲρ ἡμῶν *edōken heauton hyper hēmōn*, "he gave himself for us"; τίθημι τὴν ψυχήν *tithēmi tēn psychēn*, "to lay down one's life"; προσφέρω / ἀναφέρω ἑαυτόν *prospherō / anapherō heauton*, "to offer himself"; ὑπὲρ ἡμῶν / ὑπὲρ τῶν ἁμαρτιῶν *hyper hēmōn / hyper tōn hamartiōn*, "for us / for sins"; περὶ τῶν ἁμαρτιῶν *peri tōn hamartiōn*, "concerning sins"; τοῦ ἀποθανόντος περὶ ἡμῶν *tou apothanontos peri hēmōn*, "who died for us"; εἷς ὑπὲρ πάντων ἀπέθανεν *heis hyper pantōn apethanen*, "one died for all"; ἵνα ... ἅμα σὺν αὐτῷ ζήσωμεν *hina ... hama syn autō zēsōmen*, "that ... we should live together with him" (KJV); ἵνα οἱ ζῶντες μηκέτι ἑαυτοῖς ζῶσιν *hina hoi zōntes mēketi heautois zōsin*, "that they that live should no longer live unto themselves" (ASV); ἡ ἀγάπη τοῦ Χριστοῦ *hē agapē tou Christou*, "the love of Christ"; ἡ ὑπερβάλλουσα τῆς γνώσεως ἀγάπη τοῦ Χριστοῦ *hē hyperballousa tēs gnōseōs agapē tou Christou*, "the love of Christ which passeth knowledge" (ASV); ἱλασμός *hilasmos*, "atoning sacrifice"; θυσία / προσφορά *thysia / prosphora*, "sacrifice / offering"; προσφορὰ καὶ θυσία *prosphora kai thysia*, "offering and sacrifice"; ὀσμὴ εὐωδίας *osmē euōdias*, "fragrant aroma"; ἐξαγοράζω *exagorazō*, "to redeem, buy out"; ἐξαιρέω *exaireō*, "to rescue"; ἐλευθερόω *eleutheroō*, "to set free"; γενόμενος ὑπὲρ ἡμῶν κατάρα *genomenos hyper hēmōn katara*, "having become a curse for us"; λυτρόω *lytroō*, "redeem"; ἀνομία *anomia*, "lawlessness"; λύτρον ἀντὶ πολλῶν *lytron anti pollōn*, "a ransom in place of many"; ἀντάλλαγμα τῆς ψυχῆς *antallagma tēs psychēs*, "an exchange for the life"; τὸ αἷμά μου τῆς διαθήκης (τὸ ἐκχυννόμενον ὑπὲρ / περὶ πολλῶν) *to haima mou tēs diathēkēs (to ekchynnomenon hyper / peri pollōn)*, "my blood of the covenant (poured out for many)"; διαθήκη *diathēkē*, "covenant".
+4. **Includes and excludes**:
    - Includes: the Son's self-giving and self-offering as the authors state it, for our sins and for us (Gal 1:4; 2:20; 3:13; 1 John 3:16), as ἱλασμός for sins (1 John 2:2; 4:10), by his own blood (Heb 9:12-14; 1 John 1:7), once for all (Heb 7:27; 9:26-28; 10:10-14), with its stated purposes: rescue from the present evil age (Gal 1:4), redemption from the curse (3:13), cleansing and sanctification (Heb 9:14; 10:10) (g08.E19); redemption from the curse and from under the law, with its purposes, the blessing and the Spirit (Gal 3:14) and adoption (4:5) (g08.E21); 1 Thess 2:15; 4:14; 5:10; 2 Cor 5:14-16; 8:9 (Christ became poor for them) (g09 17); Christ's love as the measure of the believers' walk in love and of husbands' love (Eph 5:2, 25) (g10 E23); the wording of Exod 24:8 and the Passover setting (Matt 26:2, 17-19) (g10 E56); the Son of Man's giving of his life as the price that frees many, and man's inability to give an exchange for his life (Mark 8:37) (g11.055); the cup at the supper as his blood, taking up Moses' words at the covenant rite (Exod 24:8) (g11.056); Christ's self-giving in death on behalf of "us" to set us free from all lawlessness, doing what Ps 130:8 says the LORD will do for Israel (with Ezek 37:23) (g12.E39).
    - Excludes: an atonement initiated by man toward God (1 John 4:10), self-redemption by works, and the sacrifices of the law, which the text sets below it (Heb 10:4, 11) (g08.E19, g08.E21); release by payment to another master (g08.E21); the death of believers, which g09 records as sleep, and the apostles' sharing in Jesus' dying (2 Cor 4:10-12), its consequence but a different idea (g09 17); a self-giving that God did not accept, and love as feeling without act (g10 E23); a worked-out account of how the ransom works, which Matthew states and does not explain (g10 E56); a payment named as made to anyone, since Mark does not say to whom (g11.055); the Sinai rite repeated, since the blood is "my blood" (g11.056); redemption from bodily slavery or political oppression unless the text joins it to iniquity (g12.E39).
-5. **Belongs to:** U0608 (Blood: of the sacrifices, of the covenant, and Christ's own blood (αἷμα)) (agreed in the joint stage: g11.056 judged "own is narrower" than g08.E22, Christ's blood of the covenant being one part of blood of the sacrifices, of the covenant and Christ's own, Heb 9:20 quoting Exod 24:8 against Mark 14:24, and g08 judged g08.E22 "own is broader"; but see Open disagreements, since g08.E22 itself Belongs to g08.E19, in this unit); U0705 (Love (ἀγάπη); Love (ἀγάπη); Love) (g10 E23 Belongs to E22 Love; E22 Contains E23); U0691 (Acceptable service of God and the sacrifices that please Him (λατρεύειν); Sacrifice acceptable to God offered in the life of the church) (g10 E23 Belongs to E31 Sacrifice acceptable to God; E31 names E23 under it); U0554 (Release and forgiveness of sins; Forgiveness of sins, remembered no more (ἄφεσις); Forgiveness of sins (ἄφεσις ἁμαρτιῶν): redemption through Christ's blood, and forgiving as forgiven) (g10 E56 Belongs to E55 Forgiveness of sins: redemption through Christ's blood; E55 Contains E56); U0906 (God our Saviour, and Christ Jesus our Saviour) (g12.E39 Belongs to E35, by Titus.concept.8 belongs to Titus.concept.1); U0913 (The slain Lamb who conquers) (g12.E39 Belongs to E53 The slain Lamb, as the g12 member proposes, not as a record states; see Open disagreements).
-6. **Contains:** U0607 (The advocate with the Father and the atoning sacrifice (παράκλητος, ἱλασμός)) (g08.E19 Contains g08.E20; g08.E20 Belongs to g08.E19); U0608 (Blood: of the sacrifices, of the covenant, and Christ's own blood (αἷμα)) (g08.E19 Contains g08.E22; g08.E22 Belongs to g08.E19; see Open disagreements); U0609 (Once for all, against repetition (ἐφάπαξ)) (g08.E19 Contains g08.E23; g08.E23 Belongs to g08.E19). (g08.E19 also Contains g08.E21, which is in this unit.)
-7. **Books:** 1 John, Galatians, Hebrews, 1 Thessalonians, 2 Corinthians, Ephesians, Matthew, Mark, Titus.
-8. **Merged records:** No record of its own (g08.E19, an entry admitted by g08 for the project director's review; the records that show it are 1John.P3.concept.14, Gal.P3.K010, Heb.P3.C.011 and Heb.P3.C.012, each merged into its own narrower entry, and 1John.P3.concept.6 and Gal.P3.K024 also name it); Gal.P3.K010 (g08.E21); 1Thess.P3.concept.22, 2Cor.CO12 (g09: 17); Eph.P3.C023 (g10: E23); Matt.P3.concept.23 (g10: E56); Mark.P3.concept.ransom (g11.055); Mark.P3.concept.covenant (g11.056); Titus.concept.8 (g12.E39).
-9. **Open disagreements:**
+5. **Belongs to**: U0608, Blood: of the sacrifices, of the covenant, and Christ's own blood [agreed]; U0705, Love (ἀγάπη) [recorded: g10 E23]; U0691, Acceptable service of God: the sacrifices that please him [recorded: g10 E23]; U0554, The forgiveness of sins (ἄφεσις ἁμαρτιῶν) [disputed: g10 E56]; U0906, God our Saviour, and Christ Jesus our Saviour [recorded: g12.E39]; U0913, The slain Lamb (τὸ ἀρνίον) who conquers [recorded: g12.E39].
+6. **Contains**: U0607, The advocate with the Father and the atoning sacrifice [recorded: g08.E19]; U0608, Blood: of the sacrifices, of the covenant, and Christ's own blood [disputed: g08.E19]; U0609, Once for all, against repetition [recorded: g08.E19].
+7. **Books**: Galatians, 1 Thessalonians, 2 Corinthians, Ephesians, Matthew, Mark, Titus.
+8. **Merged records**: No record of its own (g08.E19, an entry admitted by g08 for the project director's review; the records that show it are 1John.P3.concept.14, Gal.P3.K010, Heb.P3.C.011 and Heb.P3.C.012, each merged into its own narrower entry, and 1John.P3.concept.6 and Gal.P3.K024 also name it); Gal.P3.K010 (g08.E21); 1Thess.P3.concept.22, 2Cor.CO12 (g09: 17); Eph.P3.C023 (g10: E23); Matt.P3.concept.23 (g10: E56); Mark.P3.concept.ransom (g11.055); Mark.P3.concept.covenant (g11.056); Titus.concept.8 (g12.E39).
+9. **Open disagreements**:
    - (g08.E19) Whether the council should admit g08.E19 at all. For: three authors return to the same act in the same form, the reflexive ἑαυτόν with ὑπέρ or περί and sins (Gal 1:4; 2:20; Heb 7:27; 9:14; 1 John 2:2; 3:16; 4:10), and each record connects it to the others' terms (blood, sacrifice, redemption). Against: no book analyst compiled it, and each record names a different part (advocate and ἱλασμός, redemption, blood, once for all), which may be enough without a broader entry. For the project director's review. In the joint stage the members joined g08.E19 with entries that do rest on records of their own (Gal.P3.K010 and those of the other members), so this unit stands on those records whatever is decided about the admission of g08.E19; its Description is therefore not written as an admitted entry. Named for the project director's judgement.
    - (g08.E21) None on its record. Heb 9:12, 15 (αἰωνίαν λύτρωσιν; εἰς ἀπολύτρωσιν τῶν ... παραβάσεων) names redemption within U0608 (Blood: of the sacrifices, of the covenant, and Christ's own blood (αἷμα)) and U0408 (The new and everlasting covenant; The covenant: the first and the new (διαθήκη); The new covenant (καινὴ διαθήκη) of the Spirit, written on hearts); no Hebrews record compiles it as a concept of its own.
    - (g09 17) The reach of the merge. 1 Thess 5:10 and 2 Cor 5:15 have the same form, Christ's death for us with a ἵνα clause of living to or with him. Christ's death "for our sins" in 1 Cor 15:3 is in tradition (U0647 (What was heard from the beginning: the faith once delivered; Tradition (παράδοσις) received and handed on; The faith)) and the resurrection (U0377 (Death swallowed up, and the dead who awake from the dust; Resurrection of the dead and the risen Jesus; and 4 other entries)), and Christ our Passover (1 Cor 5:7, U0706 (Christ our Passover; the old leaven cleaned out)) and the reconciliation of 2 Cor 5:18-21 (U0765 (Reconciliation: God reconciling the world to himself in Christ; Reconciliation and peace with God through the cross)) are separate entries; how far this entry reaches was left to the joint merge.
@@ -535,83 +537,86 @@ Writer w09, 2026-12-29. Last stage of the concept council's work: the one list o
    - (Joint stage) g08.E19 and g07.E103 Christ as example and sin-bearer (U0587 (Christ as example and sin-bearer: the Servant of Isaiah 53)). g08 judged "same idea": both are Christ bearing sins once in his own person, the righteous for the unrighteous (1 Pet 2:24 τὰς ἁμαρτίας ἡμῶν αὐτὸς ἀνήνεγκεν ἐν τῷ σώματι αὐτοῦ; 3:18 Χριστὸς ἅπαξ περὶ ἁμαρτιῶν ἔπαθεν, δίκαιος ὑπὲρ ἀδίκων; Heb 9:28 ἅπαξ προσενεχθεὶς εἰς τὸ πολλῶν ἀνενεγκεῖν ἁμαρτίας; 7:27 ἐφάπαξ ἑαυτὸν ἀνενέγκας; 1 John 2:1-2 Ἰησοῦν Χριστὸν δίκαιον· καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν), with the same verb ἀναφέρω, the same ἅπαξ, the same περὶ ἁμαρτιῶν and the same δίκαιος; g08's doubt: g07.E103 holds also Christ as example (ὑπογραμμός, 2:21) and reads the passage through Isa 53, and if the example is part of the concept, g07.E103 is broader in that respect. g07: not judged.
    - (Joint stage) g08.E21 and g07.E66 Redemption: God's deliverance of his people, awaited and accomplished (U0366 (YHWH the Redeemer; Redemption: God's deliverance of his people, awaited and accomplished)). g08 judged "related but distinct": Gal 3:13; 4:5 ἐξαγοράζω is accomplished by Christ, while Luke 1:68 ἐποίησεν λύτρωσιν τῷ λαῷ αὐτοῦ; 2:38; 24:21 ὁ μέλλων λυτροῦσθαι τὸν Ἰσραήλ is God's redemption of Israel awaited and announced, which Luke does not state as the purchase by self-giving; g08's doubt: some may merge these as one concept of redemption. g07 judged "same idea": Gal 3:13 «Χριστὸς ἡμᾶς ἐξηγόρασεν ἐκ τῆς κατάρας τοῦ νόμου» and 4:5 are redemption by Christ's giving himself, as 1 Pet 1:18-19 (redeemed by precious blood); g07's doubt: Galatians uses ἐξαγοράζω and redemption from the law's curse, 1 Peter λυτρόω and redemption from futile conduct, and Luke's awaited redemption of Israel (24:21) is not in g08.E21.
    - (Joint stage) g10 E56 and g09 56 The Lord's supper: sharing in Christ's body and blood, and the new covenant (U0756 (The Lord's supper: sharing in Christ's body and blood, and the new covenant)). g10 judged "same idea": the cup of the supper as the covenant in Christ's blood (1 Cor 11:25 τοῦτο τὸ ποτήριον ἡ καινὴ διαθήκη ἐστὶν ἐν τῷ ἐμῷ αἵματι; 10:16; Matt 26:27-28); g10's doubt: 1 Corinthians names the covenant "new" (Jer 31:31) and the sharing in the body and blood, Matthew's text (SBLGNT) has no "new", and g09 56 is the whole of the Lord's supper, so E56 may be judged narrower. g09 judged "related but distinct": both are the cup as Jesus' blood of the covenant (1 Cor 11:25; Matt 26:28), but E56 is the blood of the covenant and the ransom for many, and g09 56 is the supper.
-   - (Joint stage) g10 E56 and g08.E22 (U0608 (Blood: of the sacrifices, of the covenant, and Christ's own blood (αἷμα))). g10 judged "related but distinct": both name Christ's blood the blood of the covenant, in the words of Exod 24:8 (Heb 9:20 τοῦτο τὸ αἷμα τῆς διαθήκης; 10:29; 13:20 ἐν αἵματι διαθήκης αἰωνίου; Matt 26:28), but g08.E22 is blood of the sacrifices, of the covenant and Christ's own, and E56 the ransom and the covenant blood; g10's doubt: the covenant blood part is the same idea. g08: not judged.
+   - (Joint stage) g10 E56 and g08.E22 (U0608 (Blood: of the sacrifices, of the covenant, and Christ's own blood (αἷμα))). g10 judged "related but distinct": both name Christ's blood the blood of the covenant, in the words of Exod 24:8 (Heb 9:20 τοῦτο τὸ αἷμα τῆς διαθήκης; 10:29; 13:20 ἐν αἵματι διαθήκης αἰωνίου; Matt 26:28), but g08.E22 is blood of the sacrifices, of the covenant and Christ's own, and E56 the ransom and the covenant blood; g10's doubt: the covenant blood part is the same idea. g08 judged "own is broader": the same words from the same Exodus source (Heb 9:20 Τοῦτο τὸ αἷμα τῆς διαθήκης ἧς ἐνετείλατο πρὸς ὑμᾶς ὁ θεός, Exod 24:8; 13:20 ἐν αἵματι διαθήκης αἰωνίου; 9:22 χωρὶς αἱματεκχυσίας οὐ γίνεται ἄφεσις; against Matt 26:28 τὸ αἷμά μου τῆς διαθήκης τὸ περὶ πολλῶν ἐκχυννόμενον εἰς ἄφεσιν ἁμαρτιῶν), and g08.E22 also holds the blood of the sacrifices under the law and Christ's entry by his own blood (Heb 9:12), so it is the wider; g08's doubt: E56 also holds the ransom (Matt 20:28), which falls in g08.E21 (in this unit).
    - (Joint stage) g11.055 and g01-076 A ransom (כֹּפֶר) for a life (U0075 (A ransom (כֹּפֶר) for a life)). g11 judged "related but distinct": the same idea of a price for a life (Exod 21:30 "וְנָתַן פִּדְיֹן נַפְשׁוֹ"; 30:12 "וְנָתְנוּ אִישׁ כֹּפֶר נַפְשׁוֹ"; Ps 49:8 "לֹא־יִתֵּן לֵאלֹהִים כָּפְרוֹ"; Mark 8:37; 10:45), but g01-076 is the ransom a man gives for his own life, g11.055 the ransom the Son of Man gives for many; g11's doubt: g01-076 was admitted for the director's review, and the director may form a concept of ransom of which both are forms, since Ps 49:8 and Mark 8:37 say the same thing. g01 judged "same idea": both are a price given in place of a forfeit life, which man cannot give (Mark 10:45 «δοῦναι τὴν ψυχὴν αὐτοῦ λύτρον ἀντὶ πολλῶν»; 8:37; Exod 21:30; 30:12 «כֹּפֶר נַפְשׁוֹ», Greek «λύτρα»; Ps 49:8-9); g01's doubt: in Mark the ransom is the Son of Man's own life given for many, and that he gives what no man can is later Scripture's disclosure; against g10 E56, also in this unit, g01 recorded "related but distinct", because that entry joins the ransom to the blood of the covenant.
    - Writer's note: the unit gathers, by the members' agreed judgements, several things the first-stage entries name apart: the self-giving for sins (g08.E19, g08.E21, g12.E39), death for us so that we live for him (g09 17), Christ's love as an offering (g10 E23), the ransom (g11.055, and g10 E56) and the blood of the covenant in the cup (g11.056, and g10 E56). The text joins the ransom and the covenant blood in one entry of Matthew (g10 E56) and both to "for many" (Matt 20:28; 26:28; Mark 10:45; 14:24). Whether the cup and the covenant blood (Mark 14:24) are this concept, or belong with the supper (U0756 (The Lord's supper: sharing in Christ's body and blood, and the new covenant)) and blood (U0608 (Blood: of the sacrifices, of the covenant, and Christ's own blood (αἷμα))), is the matter of three joint-stage disagreements above; the unit is not divided.
+   - (Joint stage) g12.E39 and g07.E66 Redemption: God's deliverance of his people, awaited and accomplished (U0366 (YHWH the Redeemer: redemption awaited and accomplished)). g07 judged "same idea": Titus 2:14 «ἵνα λυτρώσηται ἡμᾶς ἀπὸ πάσης ἀνομίας» uses the verb of 1 Pet 1:18 «ἐλυτρώθητε ἐκ τῆς ματαίας ὑμῶν ἀναστροφῆς»: redemption from a former way of life by Christ's self-giving; g07 recorded no doubt. g12: not judged. This judgement was made by one member in the joint stage and is recorded as judged by that member only.
+   - (Joint stage) g08.E21 and g10 E55 Forgiveness of sins (ἄφεσις ἁμαρτιῶν): redemption through Christ's blood, and forgiving as forgiven (U0554 (The forgiveness of sins (ἄφεσις ἁμαρτιῶν))). g10 judged "related but distinct": both are Christ's self-giving that frees from sins, by the same author (Gal 1:4 τοῦ δόντος ἑαυτὸν ὑπὲρ τῶν ἁμαρτιῶν ἡμῶν; 3:13 Χριστὸς ἡμᾶς ἐξηγόρασεν; against Eph 1:7 τὴν ἀπολύτρωσιν διὰ τοῦ αἵματος αὐτοῦ, τὴν ἄφεσιν τῶν παραπτωμάτων; Col 1:14), but g08.E21 is redemption and E55 forgiveness, which Ephesians and Colossians join to redemption in apposition; g10's doubt: redemption in g10's set is compiled under another entry, and the apposition in Eph 1:7 may lead the joint list to join the two. g08: not judged. This judgement was made by one member in the joint stage and is recorded as judged by that member only. It bears on the relation of U0554 to this unit, which g10 E56 records in its Belongs to field (and E55 in its Contains field); the relation is therefore given as disputed in field 5.
+   - Writer's note on fields 5 and 6: U0608 (Blood: of the sacrifices, of the covenant, and Christ's own blood) is named in both fields. It is in field 5 because both members agreed, on g11.056 with g08.E22, that U0608 is broader; it is in field 6 because g08.E19 records g08.E22 as contained, and the members judged the pair of g08.E22 with this unit otherwise (g08 "own is broader"; g11 "own is narrower"; g10 "related but distinct" for E56), so that field 6 gives it as disputed. U0913 (The slain Lamb (τὸ ἀρνίον) who conquers) is named in field 5 because g12.E39 records it in its own Belongs to field, as a relation the g12 member proposes and keeps open (above).
 
 ### U0607. The advocate with the Father and the atoning sacrifice
 
-1. **Name:** "We have an advocate with the Father, Jesus Christ the righteous" (παράκλητον ἔχομεν πρὸς τὸν πατέρα, Ἰησοῦν Χριστὸν δίκαιον); the atoning sacrifice (ἱλασμός).
-2. **Description:** If anyone sins we have an advocate with the Father, Jesus Christ the righteous, and he is the atoning sacrifice for our sins and for the whole world, whom God sent out of love, the Saviour of the world (1 John 2:1-2; 4:10, 14).
-3. **Original terms:** παράκλητος *paraklētos*, "advocate, one who speaks for another"; ἱλασμός *hilasmos*, "means of atonement" (propitiation or expiation undecided, H-1Jn-17); σωτὴρ τοῦ κόσμου *sōtēr tou kosmou*, "Saviour of the world".
-4. **Includes and excludes:** Includes the Son as advocate, as ἱλασμός for sins and the whole world, sent as ἱλασμός, his blood cleansing (1:7), his laying down his life (3:16), and his sending as Saviour of the world (4:14). Excludes an atonement initiated by man.
-5. **Belongs to:** U0606 (Christ's giving of Himself for sins; Redemption through Christ's self-giving (ἐξαγοράζω); and 6 other entries) (g08.E20 Belongs to g08.E19; g08.E19 Contains g08.E20).
-6. **Contains:** None recorded.
-7. **Books:** 1 John.
-8. **Merged records:** 1John.P3.concept.14 (g08.E20).
-9. **Open disagreements:**
+1. **Name**: "We have an advocate with the Father, Jesus Christ the righteous" (παράκλητον ἔχομεν πρὸς τὸν πατέρα, Ἰησοῦν Χριστὸν δίκαιον); the atoning sacrifice (ἱλασμός).
+2. **Description**: If anyone sins we have an advocate with the Father, Jesus Christ the righteous, and he is the atoning sacrifice for our sins and for the whole world, whom God sent out of love, the Saviour of the world (1 John 2:1-2; 4:10, 14).
+3. **Original terms**: παράκλητος *paraklētos*, "advocate, one who speaks for another"; ἱλασμός *hilasmos*, "means of atonement" (propitiation or expiation undecided, H-1Jn-17); σωτὴρ τοῦ κόσμου *sōtēr tou kosmou*, "Saviour of the world".
+4. **Includes and excludes**: Includes the Son as advocate, as ἱλασμός for sins and the whole world, sent as ἱλασμός, his blood cleansing (1:7), his laying down his life (3:16), and his sending as Saviour of the world (4:14). Excludes an atonement initiated by man.
+5. **Belongs to**: U0606, Christ's giving of himself for us and for our sins: the ransom, the blood of the covenant, redemption [recorded: g08.E20].
+6. **Contains**: None.
+7. **Books**: 1 John.
+8. **Merged records**: 1John.P3.concept.14 (g08.E20).
+9. **Open disagreements**:
    - (g08.E20) Whether this concept is one with the merciful high priest of Hebrews (U0097 (A priest for ever after the order of Melchizedek; The high priest after the order of Melchizedek, merciful and faithful (ἀρχιερεύς))). For one: Hebrews says the high priest was made like his brothers εἰς τὸ ἱλάσκεσθαι τὰς ἁμαρτίας τοῦ λαοῦ (2:17), and that he lives always to intercede for those who draw near (7:25), as the advocate speaks for the one who sins (1 John 2:1). For two: 1 John never names a priest or Melchizedek, and Hebrews never names an advocate; the expressions differ. Kept as separate entries with the question open. The sense of ἱλασμός is handed on (H-1Jn-17).
    - No disagreement of the joint stage touches this unit.
 
 ### U0608. Blood: of the sacrifices, of the covenant, and Christ's own blood
 
-1. **Name:** "Through his own blood" (διὰ τοῦ ἰδίου αἵματος); "the blood of the covenant" (τὸ αἷμα τῆς διαθήκης).
-2. **Description:** Without the shedding of blood there is no forgiveness, the blood of goats and bulls could not take away sins, and Christ entered once by his own blood, which cleanses the conscience, inaugurated the new covenant and sanctifies the people (Heb 9:12-14, 18-22; 10:4, 19; 13:12, 20).
-3. **Original terms:** αἷμα *haima*, "blood"; αἱματεκχυσία *haimatekchysia*, "shedding of blood"; αἷμα ῥαντισμοῦ *haima rhantismou*, "blood of sprinkling"; τὸ αἷμα τῆς διαθήκης *to haima tēs diathēkēs*, "the blood of the covenant".
-4. **Includes and excludes:** Includes blood as the means God appointed for cleansing, forgiveness, inauguration of covenant and entry, under the law and in Christ. Excludes blood as a mere sign of death without cultic meaning, and human blood shed in struggle (12:4).
-5. **Belongs to:** U0606 (Christ's giving of Himself for sins; Redemption through Christ's self-giving (ἐξαγοράζω); and 6 other entries) (g08.E22 Belongs to g08.E19; g08.E19 Contains g08.E22; see Open disagreements); U0408 (The new and everlasting covenant; The covenant: the first and the new (διαθήκη); The new covenant (καινὴ διαθήκη) of the Spirit, written on hearts) (g08.E22 Belongs to g08.E118 The covenant: the first and the new; g08.E118 Contains g08.E22, written under g08.E19).
-6. **Contains:** U0606 (Christ's giving of Himself for sins; Redemption through Christ's self-giving (ἐξαγοράζω); and 6 other entries) (agreed in the joint stage: g08 judged g08.E22 "own is broader" than g11.056 The blood of the covenant, Heb 9:20; 10:29; 13:20 against Mark 14:24, and g11 judged g11.056 "own is narrower").
-7. **Books:** Hebrews. (g08.E22 notes that 1 John 1:7; 5:6-8 name the blood of Jesus inside g08.E15, now U0603 (Sin, its confession, forgiveness and cleansing, and the begotten who does not sin (ἁμαρτία); Sin), and g08.E59, now U0578 (Witnesses of these things; The testimony of God concerning His Son (ἡ μαρτυρία τοῦ θεοῦ); Witness to Jesus, and the witnesses of his resurrection).)
-8. **Merged records:** Heb.P3.C.011 (g08.E22).
-9. **Open disagreements:**
+1. **Name**: "Through his own blood" (διὰ τοῦ ἰδίου αἵματος); "the blood of the covenant" (τὸ αἷμα τῆς διαθήκης).
+2. **Description**: Without the shedding of blood there is no forgiveness, the blood of goats and bulls could not take away sins, and Christ entered once by his own blood, which cleanses the conscience, inaugurated the new covenant and sanctifies the people (Heb 9:12-14, 18-22; 10:4, 19; 13:12, 20).
+3. **Original terms**: αἷμα *haima*, "blood"; αἱματεκχυσία *haimatekchysia*, "shedding of blood"; αἷμα ῥαντισμοῦ *haima rhantismou*, "blood of sprinkling"; τὸ αἷμα τῆς διαθήκης *to haima tēs diathēkēs*, "the blood of the covenant".
+4. **Includes and excludes**: Includes blood as the means God appointed for cleansing, forgiveness, inauguration of covenant and entry, under the law and in Christ. Excludes blood as a mere sign of death without cultic meaning, and human blood shed in struggle (12:4).
+5. **Belongs to**: U0606, Christ's giving of himself for us and for our sins: the ransom, the blood of the covenant, redemption [disputed: g08.E22]; U0408, The new and everlasting covenant [recorded: g08.E22].
+6. **Contains**: U0606, Christ's giving of himself for us and for our sins: the ransom, the blood of the covenant, redemption [agreed].
+7. **Books**: Hebrews.
+8. **Merged records**: Heb.P3.C.011 (g08.E22).
+9. **Open disagreements**:
    - (g08.E22) None. What "water and blood" are in 1 John 5:6-8 is handed on (H-1Jn-08).
    - (Relation recorded both ways) This unit is recorded as belonging to U0606 (Christ's giving of Himself for sins; Redemption through Christ's self-giving (ἐξαγοράζω); and 6 other entries) by g08.E22 itself, and as containing U0606 (Christ's giving of Himself for sins; Redemption through Christ's self-giving (ἐξαγοράζω); and 6 other entries) by the joint-stage agreement on g08.E22 with g11.056. Both are kept; see U0606 (Christ's giving of Himself for sins; Redemption through Christ's self-giving (ἐξαγοράζω); and 6 other entries).
-   - (Joint stage) g08.E22 and g10 E56 The blood of the covenant and the ransom for many (in U0606 (Christ's giving of Himself for sins; Redemption through Christ's self-giving (ἐξαγοράζω); and 6 other entries)). g10 judged "related but distinct": both name Christ's blood the blood of the covenant, in the words of Exod 24:8 (Heb 9:20 τοῦτο τὸ αἷμα τῆς διαθήκης; 10:29; 13:20 ἐν αἵματι διαθήκης αἰωνίου; Matt 26:28 τοῦτο γάρ ἐστιν τὸ αἷμά μου τῆς διαθήκης), but g08.E22 is blood of the sacrifices, of the covenant and Christ's own, and E56 the ransom and the covenant blood; g10's doubt: the covenant blood part is the same idea. g08: not judged.
+   - (Joint stage) g08.E22 and g10 E56 The blood of the covenant and the ransom for many (in U0606 (Christ's giving of Himself for sins; Redemption through Christ's self-giving (ἐξαγοράζω); and 6 other entries)). g10 judged "related but distinct": both name Christ's blood the blood of the covenant, in the words of Exod 24:8 (Heb 9:20 τοῦτο τὸ αἷμα τῆς διαθήκης; 10:29; 13:20 ἐν αἵματι διαθήκης αἰωνίου; Matt 26:28 τοῦτο γάρ ἐστιν τὸ αἷμά μου τῆς διαθήκης), but g08.E22 is blood of the sacrifices, of the covenant and Christ's own, and E56 the ransom and the covenant blood; g10's doubt: the covenant blood part is the same idea. g08 judged "own is broader": the same words from the same Exodus source (Heb 9:20, Exod 24:8; 13:20; 9:22 χωρὶς αἱματεκχυσίας οὐ γίνεται ἄφεσις; against Matt 26:28), and g08.E22 also holds the blood of the sacrifices under the law and Christ's entry by his own blood (Heb 9:12), so it is the wider; g08's doubt: E56 also holds the ransom (Matt 20:28), which falls in g08.E21.
 
 ### U0609. Once for all, against repetition
 
-1. **Name:** Once for all (ἐφάπαξ / ἅπαξ).
-2. **Description:** Christ offered himself once for all and entered once for all, so that his single offering and entry need and admit no repetition, against the daily and yearly offerings of the law (Heb 7:27; 9:12, 25-28; 10:10-14).
-3. **Original terms:** ἐφάπαξ *ephapax*, "once for all"; ἅπαξ *hapax*, "once"; μία θυσία / μία προσφορά *mia thysia / mia prosphora*, "one sacrifice / one offering"; καθ’ ἡμέραν *kath’ hēmeran*, "daily"; κατ’ ἐνιαυτόν *kat’ eniauton*, "yearly"; πολλάκις *pollakis*, "often".
-4. **Includes and excludes:** Includes the single offering and entry and the conclusion that no offering for sin remains (10:18). Excludes other once-for-all events (6:4; 12:26-27), which share the word.
-5. **Belongs to:** U0606 (Christ's giving of Himself for sins; Redemption through Christ's self-giving (ἐξαγοράζω); and 6 other entries) (g08.E23 Belongs to g08.E19; g08.E19 Contains g08.E23); U0097 (A priest for ever after the order of Melchizedek; The high priest after the order of Melchizedek, merciful and faithful (ἀρχιερεύς)) (g08.E23 Belongs to g08.E115 The high priest after the order of Melchizedek; g08.E115 Contains g08.E23, written under g08.E19).
-6. **Contains:** None recorded.
-7. **Books:** Hebrews.
-8. **Merged records:** Heb.P3.C.012 (g08.E23).
-9. **Open disagreements:**
+1. **Name**: Once for all (ἐφάπαξ / ἅπαξ).
+2. **Description**: Christ offered himself once for all and entered once for all, so that his single offering and entry need and admit no repetition, against the daily and yearly offerings of the law (Heb 7:27; 9:12, 25-28; 10:10-14).
+3. **Original terms**: ἐφάπαξ *ephapax*, "once for all"; ἅπαξ *hapax*, "once"; μία θυσία / μία προσφορά *mia thysia / mia prosphora*, "one sacrifice / one offering"; καθ’ ἡμέραν *kath’ hēmeran*, "daily"; κατ’ ἐνιαυτόν *kat’ eniauton*, "yearly"; πολλάκις *pollakis*, "often".
+4. **Includes and excludes**: Includes the single offering and entry and the conclusion that no offering for sin remains (10:18). Excludes other once-for-all events (6:4; 12:26-27), which share the word.
+5. **Belongs to**: U0606, Christ's giving of himself for us and for our sins: the ransom, the blood of the covenant, redemption [recorded: g08.E23]; U0097, A priest for ever after the order of Melchizedek [recorded: g08.E23].
+6. **Contains**: None.
+7. **Books**: Hebrews.
+8. **Merged records**: Heb.P3.C.012 (g08.E23).
+9. **Open disagreements**:
    - (g08.E23) None. Jude 3 (τῇ ἅπαξ παραδοθείσῃ ... πίστει) uses ἅπαξ of the faith delivered (within U0647 (What was heard from the beginning: the faith once delivered; Tradition (παράδοσις) received and handed on; The faith)); the Jude record does not connect it with this concept, and g08 does not.
    - No disagreement of the joint stage touches this unit.
 
 ### U0610. The world
 
-1. **Name:** The world (ὁ κόσμος): made through the Word, loved by God, and hostile to him.
-2. **Description:** The world was made through the Word and did not know him; God loved the world and sent and gave his Son, the atoning sacrifice for the whole world; yet the world and all that is in it is not to be loved, does not know God's children, hates Jesus and his own, passes away and lies in the evil one, and Jesus and the faith of his own overcome it (John 1:10; 3:16; 15:19; 16:33; 17:14; 1 John 2:2, 15-17; 3:1, 13; 4:9; 5:4, 19).
-3. **Original terms:** κόσμος *kosmos*, "world" (humankind as the object of God's love; the order of life opposed to God; the place of life; the made order); ἐκ τοῦ κόσμου *ek tou kosmou*, "of the world"; ὁ κόσμος οὗτος *ho kosmos houtos*, "this world"; παράγω *paragō*, "to pass away"; κεῖμαι ἐν τῷ πονηρῷ *keimai en tō ponērō*, "to lie in the evil one".
-4. **Includes and excludes:**
+1. **Name**: The world (ὁ κόσμος): made through the Word, loved by God, and hostile to him.
+2. **Description**: The world was made through the Word and did not know him; God loved the world and sent and gave his Son, the atoning sacrifice for the whole world; yet the world and all that is in it is not to be loved, does not know God's children, hates Jesus and his own, passes away and lies in the evil one, and Jesus and the faith of his own overcome it (John 1:10; 3:16; 15:19; 16:33; 17:14; 1 John 2:2, 15-17; 3:1, 13; 4:9; 5:4, 19).
+3. **Original terms**: κόσμος *kosmos*, "world" (humankind as the object of God's love; the order of life opposed to God; the place of life; the made order); ἐκ τοῦ κόσμου *ek tou kosmou*, "of the world"; ὁ κόσμος οὗτος *ho kosmos houtos*, "this world"; παράγω *paragō*, "to pass away"; κεῖμαι ἐν τῷ πονηρῷ *keimai en tō ponērō*, "to lie in the evil one".
+4. **Includes and excludes**:
    - Includes: in 1 John, the world as object of the sending and of the ἱλασμός, the world not to be loved with its desires, its passing, its not knowing and its hatred, the false prophets gone out into it and speaking from it, its being overcome, and its lying in the evil one (g08.E24); in John, three uses kept apart by context: the made order, mankind as object of God's love and salvation, and the order of men opposed to God (g11.023).
    - Excludes: the created order as evil in itself (g08.E24); the earth as a place unless one of the three uses is shown (g11.023).
-5. **Belongs to:** None recorded.
-6. **Contains:** U0537 (Friendship with the world) (agreed in the joint stage: g08.E24 and g11.023 each judged "own is broader" than g07.E43, and g07 judged g07.E43 "own is narrower" than both: friendship with the world, Jas 4:4, is love of the world as the order opposed to God, 1 John 2:15; John 15:19).
-7. **Books:** 1 John, John.
-8. **Merged records:** 1John.P3.concept.15 (g08.E24); John.P3.concept.15 (g11.023).
-9. **Open disagreements:**
+5. **Belongs to**: None.
+6. **Contains**: U0537, Friendship with the world [agreed].
+7. **Books**: 1 John, John.
+8. **Merged records**: 1John.P3.concept.15 (g08.E24); John.P3.concept.15 (g11.023).
+9. **Open disagreements**:
    - (g08.E24) None. Related, not merged by g08: the present evil age and the world crucified to Paul in Galatians (1:4; 6:14), within U0677 (New creation and the end of the present age and the world (καινὴ κτίσις); New creation: light out of darkness, the inner man renewed; New creation in Christ), which shares the opposition to the world but is compiled as the end of the present age and new creation.
    - (g11.023) None.
    - No disagreement of the joint stage touches this unit beyond the agreed relation to U0537 (Friendship with the world).
 
 ### U0611. The last hour, the last days, and the opponents foretold for them
 
-1. **Name:** "It is the last hour" (ἐσχάτη ὥρα ἐστίν); "in the last days" (ἐν ἐσχάταις ἡμέραις); "in the last time there will be mockers" (ἐπ’ ἐσχάτου χρόνου ἔσονται ἐμπαῖκται).
-2. **Description:** The hearers heard beforehand that antichrist is coming, that in the last time there would be mockers and that in the last days hard times would come, in which men love themselves rather than God and will not endure sound teaching; now many antichrists, deceivers and false prophets have gone out into the world, so that the hearers know it is the last hour, recognise the men of whom it was said, and turn away from them now (1 John 2:18-19; 4:1-3; 2 John 7; Jude 17-19; 2 Tim 3:1-5; 4:3).
-3. **Original terms:** ἐσχάτη ὥρα *eschatē hōra*, "last hour"; ἐπ’ ἐσχάτου χρόνου *ep’ eschatou chronou*, "in the last time"; ἐν ἐσχάταις ἡμέραις *en eschatais hēmerais*, "in the last days"; καιροὶ χαλεποί *kairoi chalepoi*, "hard times"; ἔσται καιρός *estai kairos*, "a time will come"; ἀντίχριστος *antichristos*, "antichrist"; ψευδοπροφήτης *pseudoprophētēs*, "false prophet"; πλάνος / πλανάω / πλάνη *planos / planaō / planē*, "deceiver / to lead astray / error"; ἐμπαίκτης *empaiktēs*, "mocker"; ἐξέρχομαι εἰς τὸν κόσμον *exerchomai eis ton kosmon*, "to go out into the world".
-4. **Includes and excludes:**
+1. **Name**: "It is the last hour" (ἐσχάτη ὥρα ἐστίν); "in the last days" (ἐν ἐσχάταις ἡμέραις); "In the last time there shall be mockers" (ἐπ’ ἐσχάτου χρόνου ἔσονται ἐμπαῖκται; ASV).
+2. **Description**: The hearers heard beforehand that antichrist is coming, that in the last time there would be mockers and that in the last days hard times would come, in which men love themselves rather than God and will not endure sound teaching; now many antichrists, deceivers and false prophets have gone out into the world, so that the hearers know it is the last hour, recognise the men of whom it was said, and turn away from them now (1 John 2:18-19; 4:1-3; 2 John 7; Jude 17-19; 2 Tim 3:1-5; 4:3).
+3. **Original terms**: ἐσχάτη ὥρα *eschatē hōra*, "last hour"; ἐπ’ ἐσχάτου χρόνου *ep’ eschatou chronou*, "in the last time"; ἐν ἐσχάταις ἡμέραις *en eschatais hēmerais*, "in the last days"; καιροὶ χαλεποί *kairoi chalepoi*, "hard times"; ἔσται καιρός *estai kairos*, "a time will come"; ἀντίχριστος *antichristos*, "antichrist"; ψευδοπροφήτης *pseudoprophētēs*, "false prophet"; πλάνος / πλανάω / πλάνη *planos / planaō / planē*, "deceiver / to lead astray / error"; ἐμπαίκτης *empaiktēs*, "mocker"; ἐξέρχομαι εἰς τὸν κόσμον *exerchomai eis ton kosmon*, "to go out into the world".
+4. **Includes and excludes**:
    - Includes: the last hour known by the many antichrists, the antichrist foretold and already in the world (1 John 4:3), the leavers who were not of us (2:19), the denial of the Father and the Son (2:22), those who lead astray, the false prophets and the spirit of error, the many deceivers who do not confess Jesus Christ coming in flesh, each called the deceiver and the antichrist (2 John 7), the watch the hearers must keep (2 John 8), and the apostles' word of the mockers in the last time applied to the men present (Jude 17-19) (g08.E25); the final period, foretold and already present for Timothy (with Isa 2:2 LXX; Acts 2:17; 1 Tim 4:1) (g12.E28).
-   - Excludes: any identification of the opponents beyond the text (H-1Jn-03), a single future figure as the referent of ὁ ἀντίχριστος in 2 John 7, and any date for the last time (g08.E25); a period wholly in the future, since Timothy is told to turn from these men now (2 Tim 3:5) (g12.E28). Near it, as g12.E28 records: "the time is near" (Rev 1:3; 22:10), and "the present age" (Titus 2:12), both within U0542 (The coming of the Lord: the day of the Son of Man, the revelation of Jesus Christ; The manifestation of the Son, past and to come (φανερόω); and 5 other entries).
-5. **Belongs to:** None recorded.
-6. **Contains:** U0612 (The ungodly (ἀσεβεῖς); False prophets, false teachers and false apostles) (g08.E25 Contains g08.E26; g08.E26 Belongs to g08.E25; see Open disagreements).
-7. **Books:** 1 John, 2 John, Jude, 2 Timothy.
-8. **Merged records:** 1John.P3.concept.16, 2John.P3.concept.07, Jude.P3.concept.21 (g08.E25); 2Tim.P3.CN26 (g12.E28).
-9. **Open disagreements:**
+   - Excludes: any identification of the opponents beyond the text (H-1Jn-03), a single future figure as the referent of ὁ ἀντίχριστος in 2 John 7, and any date for the last time (g08.E25); a period wholly in the future, since Timothy is told to turn from these men now (2 Tim 3:5) (g12.E28). Near it, as g12.E28 records: "the time is at hand" (Rev 1:3; 22:10, ASV), and "the present age" (Titus 2:12), both within U0542 (The coming of the Lord: the day of the Son of Man, the revelation of Jesus Christ; The manifestation of the Son, past and to come (φανερόω); and 5 other entries).
+5. **Belongs to**: None.
+6. **Contains**: U0612, The ungodly who have slipped in: false prophets, false teachers and false apostles [disputed: g08.E25].
+7. **Books**: 1 John, 2 John, Jude, 2 Timothy.
+8. **Merged records**: 1John.P3.concept.16, 2John.P3.concept.07, Jude.P3.concept.21 (g08.E25); 2Tim.P3.CN26 (g12.E28).
+9. **Open disagreements**:
    - (g08.E25 a) Whether Jude's mockers of the last time are this concept. For: both texts appeal to what the hearers heard beforehand (1 John 2:18 καθὼς ἠκούσατε; Jude 17-18 μνήσθητε ... ὅτι ἔλεγον ὑμῖν), both name the last time (ἐσχάτη ὥρα; ἐπ’ ἐσχάτου χρόνου), and both apply the word to men now present (καὶ νῦν ... γεγόνασιν; οὗτοί εἰσιν). Against: 1 John marks its opponents by denial of the Son and by going out from the community; Jude marks his by ungodly desires and by having slipped in (Jude 4, 18). g08 merged on the first ground and recorded the difference.
    - (g08.E25 b) The relation of the antichrist who is coming (singular, 1 John 2:18; 4:3) to the many antichrists, and to 2 Thess 2 and Rev 13, is handed on (H-1Jn-12).
    - (g08.E26, now U0612 (The ungodly (ἀσεβεῖς); False prophets, false teachers and false apostles)) Whether "the ungodly" of Jude is narrower than the opponents of the last hour, as g08 placed it, or a concept beside it. For narrower: Jude 18-19 applies the apostles' word of the last time to them (οὗτοί εἰσιν), and Jude 18 names their desires τῶν ἀσεβειῶν. For beside: Jude 4 grounds their condemnation in what was written of old (πάλαι προγεγραμμένοι), not in the last time. Kept open.
@@ -621,17 +626,17 @@ Writer w09, 2026-12-29. Last stage of the concept council's work: the one list o
 
 ### U0612. The ungodly who have slipped in: false prophets, false teachers and false apostles
 
-1. **Name:** The ungodly (ἀσεβεῖς) who have slipped in; false prophets, false teachers and false apostles (ψευδοπροφῆται, ψευδοδιδάσκαλοι, ψευδαπόστολοι).
-2. **Description:** Ungodly men have slipped in and arise among God's people as the false prophets arose in Israel, bringing a different message and destructive opinions, driven by greed and desire, disguised as servants of Christ; Enoch's prophecy and the apostles' word describe them, and the Lord will convict them of all their ungodly works and words, and their end will match their works (Jude 4, 15, 18-19; 2 Pet 2:1-3:3; 2 Cor 10:12-16; 11:4-5, 12-15).
-3. **Original terms:** ἀσεβής *asebēs*, "ungodly"; ἀσέβεια *asebeia*, "ungodliness"; ἀσεβέω *asebeō*, "to act ungodly"; οὗτοι / οὗτοί εἰσιν *houtoi / houtoi eisin*, "these / these are they"; παρεισδύω *pareisdyō*, "to slip in secretly"; ψευδοπροφῆται *pseudoprophētai*, "false prophets"; ψευδοδιδάσκαλοι *pseudodidaskaloi*, "false teachers"; ψευδαπόστολοι, ἐργάται δόλιοι *pseudapostoloi, ergatai dolioi*, "false apostles, deceitful workers"; ἄλλος Ἰησοῦς, πνεῦμα ἕτερον, εὐαγγέλιον ἕτερον *allos Iēsous, pneuma heteron, euangelion heteron*, "another Jesus, a different spirit, a different gospel"; αἱρέσεις ἀπωλείας *haireseis apōleias*, "destructive opinions"; ἐμπαῖκται *empaiktai*, "scoffers"; πλαστοὶ λόγοι *plastoi logoi*, "fabricated words".
-4. **Includes and excludes:**
+1. **Name**: The ungodly (ἀσεβεῖς) who have slipped in; false prophets, false teachers and false apostles (ψευδοπροφῆται, ψευδοδιδάσκαλοι, ψευδαπόστολοι).
+2. **Description**: Ungodly men have slipped in and arise among God's people as the false prophets arose in Israel, bringing a different message and destructive opinions, driven by greed and desire, disguised as servants of Christ; Enoch's prophecy and the apostles' word describe them, and the Lord will convict them of all their ungodly works and words, and their end will match their works (Jude 4, 15, 18-19; 2 Pet 2:1-3:3; 2 Cor 10:12-16; 11:4-5, 12-15).
+3. **Original terms**: ἀσεβής *asebēs*, "ungodly"; ἀσέβεια *asebeia*, "ungodliness"; ἀσεβέω *asebeō*, "to act ungodly"; οὗτοι / οὗτοί εἰσιν *houtoi / houtoi eisin*, "these / these are they"; παρεισδύω *pareisdyō*, "to slip in secretly"; ψευδοπροφῆται *pseudoprophētai*, "false prophets"; ψευδοδιδάσκαλοι *pseudodidaskaloi*, "false teachers"; ψευδαπόστολοι, ἐργάται δόλιοι *pseudapostoloi, ergatai dolioi*, "false apostles, deceitful workers"; ἄλλος Ἰησοῦς, πνεῦμα ἕτερον, εὐαγγέλιον ἕτερον *allos Iēsous, pneuma heteron, euangelion heteron*, "another Jesus, a different spirit, a different gospel"; αἱρέσεις ἀπωλείας *haireseis apōleias*, "destructive opinions"; ἐμπαῖκται *empaiktai*, "scoffers"; πλαστοὶ λόγοι *plastoi logoi*, "fabricated words".
+4. **Includes and excludes**:
    - Includes: in Jude, the men who slipped in, the series of "these" by which each witness is applied to them (8, 10, 12, 16, 19), and the narrower descriptions beneath (g08.E26); in 2 Peter and 2 Corinthians, 2 Pet 2:1-3:3; 3:16-17; 2 Cor 10:12-16; 11:4-5, 12-15, 20, 26, their greed (2 Pet 2:3, 14; 2 Cor 11:20) and their end by their works (2 Pet 2:3; 2 Cor 11:15) (g09 16.1).
    - Excludes: sinners in general apart from this group, and Jude's readers (g08.E26); the hearers themselves, who are established and warned (2 Pet 1:12; 3:17), and the identity of the "super-apostles" with the false apostles, which the text does not make (2Cor.HO6) (g09 16.1).
-5. **Belongs to:** U0611 (The last hour and the opponents foretold for it (ἐσχάτη ὥρα); The last days) (g08.E26 Belongs to g08.E25; g08.E25 Contains g08.E26); U0541 (The devil, the adversary: resisted and overthrown; The devil, the evil one (ὁ διάβολος, ὁ πονηρός); and 3 other entries) (g09 16.1 Belongs to Satan's work, by 2Cor.CO21 belongs_to CO19, 2 Cor 11:13-15 'οἱ διάκονοι αὐτοῦ', for the 2 Corinthians record only; g09 16 Contains 16.1).
-6. **Contains:** U0613 (Grace turned to licence), U0614 (Dreamers who defile the flesh, reject lordship and revile glorious ones), U0615 (Shepherds who feed themselves), U0616 (Promise without fruit), U0618 (Partiality for gain), U0634 (Judgment written of beforehand), U0637 (Darkness kept for ever) (agreed in the joint stage: g09 judged 16.1 "own is broader" than each of g08.E27, E28, E29, E30, E32, E53 and E57, and g08 judged each "own is narrower", on the parallel wording of 2 Pet 2 and Jude; g08.E26 also Contains g08.E27, E28, E29, E30 and E32, each with its Belongs to g08.E26); U0617 (Grumbling), U0619 (Natural men without the Spirit), U0620 (The way of Cain, the error of Balaam, the rebellion of Korah) (g08.E26 Contains g08.E31, E33 and E34, each with its Belongs to g08.E26); U0722 (Denying the Master who bought them), U0723 (The way of Balaam) (g09 16.1 Contains 16.1.1 Denying the Master who bought them and 16.1.2 The way of Balaam). (g08.E26 notes that Jude's denial of the only Master, Jude.P3.concept.7, which the Jude record also sets among their acts, is merged into g08.E41, now U0626 (The confession of Jesus as the Christ, the Son of God, come in flesh, and its denial (ὁμολογεῖν, ἀρνεῖσθαι)).)
-7. **Books:** Jude, 2 Peter, 2 Corinthians.
-8. **Merged records:** Jude.P3.concept.5 (g08.E26); 2Pet.P3.concept.16, 2Cor.CO21 (g09: 16.1).
-9. **Open disagreements:**
+5. **Belongs to**: U0611, The last hour, the last days, and the opponents foretold for them [disputed: g08.E26]; U0541, The devil, Satan, the adversary, and his rule against God's [recorded: g09 16.1].
+6. **Contains**: U0613, Grace turned to licence [agreed]; U0614, Dreamers who defile the flesh, reject lordship and revile glorious ones [agreed]; U0615, Shepherds who feed themselves [agreed]; U0616, Promise without fruit [agreed]; U0618, Partiality for gain [agreed]; U0634, Judgment written of beforehand [agreed]; U0637, Darkness kept for ever [agreed]; U0617, Grumbling [recorded: g08.E26]; U0619, Natural men without the Spirit [recorded: g08.E26]; U0620, The way of Cain, the error of Balaam, the gainsaying of Korah [recorded: g08.E26]; U0722, Denying the Master who bought them [recorded: g09 16.1]; U0723, The way of Balaam [recorded: g09 16.1]; U0894, Teaching for shameful gain [one member: g09 16.1].
+7. **Books**: Jude, 2 Peter, 2 Corinthians.
+8. **Merged records**: Jude.P3.concept.5 (g08.E26); 2Pet.P3.concept.16, 2Cor.CO21 (g09: 16.1).
+9. **Open disagreements**:
    - (g08.E26) Whether "the ungodly" of Jude is narrower than the opponents of the last hour (U0611 (The last hour and the opponents foretold for it (ἐσχάτη ὥρα); The last days)), as placed by g08, or a concept beside it. For narrower: Jude 18-19 applies the apostles' word of the last time to them (οὗτοί εἰσιν), and Jude 18 names their desires τῶν ἀσεβειῶν. For beside: Jude 4 grounds their condemnation in what was written of old (πάλαι προγεγραμμένοι), not in the last time. Kept open.
    - (g09 16.1) Merge across authors. g09 merged the 2 Peter and 2 Corinthians records because the passages describe one kind of men: teachers within the church who bring another message, profit from it and will be judged by their works. The 2 Peter record ties them to the false prophets of Israel; the 2 Corinthians record ties them to Satan's disguise. Whether the entry belongs under Satan's work (U0541 (The devil, the adversary: resisted and overthrown; The devil, the evil one (ὁ διάβολος, ὁ πονηρός); and 3 other entries)), as only the 2 Corinthians record says, is kept open. The shared wording of 2 Peter and Jude is held (H-2Pet-01).
    - (Joint stage) g09 16.1 and g08.E25 (U0611 (The last hour and the opponents foretold for it (ἐσχάτη ὥρα); The last days)): see U0611 (The last hour and the opponents foretold for it (ἐσχάτη ὥρα); The last days); g09 judged "related but distinct", g08 judged g08.E25 "own is broader".
@@ -640,88 +645,89 @@ Writer w09, 2026-12-29. Last stage of the concept council's work: the one list o
    - (Joint stage) g09 16.1 and g07.E15 False prophecy: the prophet God did not send (U0523 (False prophecy: the prophet God did not send)). g09 judged "same idea": both are false speakers for hire whom God did not send (2 Pet 2:3; 2 Cor 11:13; 'וְהִנֵּה לֹא־אֱלֹהִים שְׁלָחוֹ ... וְטוֹבִיָּה וְסַנְבַלַּט שְׂכָרוֹ', Neh 6:12); g09's doubt: g07.E15 rests on one episode (Neh 6:7-14) and may be judged too narrow, with g09 16.1 broader. g07 judged "related but distinct": 2 Pet 2:1 names the false prophets in Israel as the type of false teachers, driven by greed (2:3), as Shemaiah is hired (Neh 6:12), but g09 16.1 is false teachers within the church.
    - (Joint stage) g09 16.1 and g12.E06 Teaching for shameful gain (U0894 (Teaching for shameful gain)). g09 judged "own is broader": g12.E06 is teaching for shameful gain ('διδάσκοντες ἃ μὴ δεῖ αἰσχροῦ κέρδους χάριν', Titus 1:11), and greed is one mark of the false teachers (2 Pet 2:3); g09's doubt: g12.E06 also contains the overseer's freedom from greed (Titus 1:7), which g09 16.1 does not. g12: not judged.
    - Writer's note: g08.E26 is the one group of men in Jude; g09 16.1 includes the false apostles of 2 Corinthians, whom neither Jude nor 2 Peter names and whom the members of the joint stage note are not set in the last days. The unit stands on the agreed judgement that Jude's ungodly and 2 Peter's false teachers are one idea; whether the false apostles of 2 Cor 11 belong to it is kept open with g09 16.1's own disagreement.
+   - Writer's note on fields 5 and 6: g09 16.1 records its belonging to Satan's work (g09 16, now U0541) by 2Cor.CO21 belongs_to CO19 (2 Cor 11:13-15 'οἱ διάκονοι αὐτοῦ'), for the 2 Corinthians record only; the 2 Peter record names no broader concept and 2 Peter does not name Satan. g08.E26 notes that Jude's denial of the only Master (Jude.P3.concept.7), which the Jude record also sets among their acts, is merged into g08.E41, now U0626 (The confession of Jesus as the Christ, the Son of God, come in flesh, and its denial); that is a note on where a record is merged, not a relation of broader and narrower, and U0626 is not named in field 6.
 
 ### U0613. Grace turned to licence
 
-1. **Name:** "Turning the grace of our God into licence" (τὴν τοῦ θεοῦ ἡμῶν χάριτα μετατιθέντες εἰς ἀσέλγειαν).
-2. **Description:** The ungodly change the grace of our God into licence for indecency, as shown in their defiling of the flesh and their walking by their desires (Jude 4, 8, 16, 18).
-3. **Original terms:** χάρις *charis*, "grace"; μετατίθημι *metatithēmi*, "to change, transfer"; ἀσέλγεια *aselgeia*, "licentiousness"; σάρκα μιαίνειν *sarka miainein*, "to defile the flesh"; κατὰ τὰς ἐπιθυμίας πορεύεσθαι *kata tas epithymias poreuesthai*, "to walk by one's desires".
-4. **Includes and excludes:** Includes the act named in the thesis (Jude 4) and shown in the examples (7-8, 16, 18). Excludes a denial of grace as such: they turn it into something else.
-5. **Belongs to:** U0612 (The ungodly (ἀσεβεῖς); False prophets, false teachers and false apostles) (agreed in the joint stage: g08.E27 judged "own is narrower" than g09 16.1, and g09 judged 16.1 "own is broader", Jude 4 against 2 Pet 2:2, 18; also g08.E27 Belongs to g08.E26, and g08.E26 Contains g08.E27); U0594 (The grace of God; The grace of God (ἡ χάρις τοῦ θεοῦ); and 4 other entries) (g08.E27 Belongs to g08.E69 The grace of God; g08.E69 Contains g08.E27).
-6. **Contains:** None recorded.
-7. **Books:** Jude.
-8. **Merged records:** Jude.P3.concept.6 (g08.E27).
-9. **Open disagreements:**
+1. **Name**: "Turning the grace of our God into licence" (τὴν τοῦ θεοῦ ἡμῶν χάριτα μετατιθέντες εἰς ἀσέλγειαν).
+2. **Description**: The ungodly change the grace of our God into licence for indecency, as shown in their defiling of the flesh and their walking by their desires (Jude 4, 8, 16, 18).
+3. **Original terms**: χάρις *charis*, "grace"; μετατίθημι *metatithēmi*, "to change, transfer"; ἀσέλγεια *aselgeia*, "licentiousness"; σάρκα μιαίνειν *sarka miainein*, "to defile the flesh"; κατὰ τὰς ἐπιθυμίας πορεύεσθαι *kata tas epithymias poreuesthai*, "to walk by one's desires".
+4. **Includes and excludes**: Includes the act named in the thesis (Jude 4) and shown in the examples (7-8, 16, 18). Excludes a denial of grace as such: they turn it into something else.
+5. **Belongs to**: U0612, The ungodly who have slipped in: false prophets, false teachers and false apostles [agreed]; U0594, The grace of God [recorded: g08.E27].
+6. **Contains**: None.
+7. **Books**: Jude.
+8. **Merged records**: Jude.P3.concept.6 (g08.E27).
+9. **Open disagreements**:
    - (g08.E27) None. Related, not joined by any record: Gal 5:13 (μόνον μὴ τὴν ἐλευθερίαν εἰς ἀφορμὴν τῇ σαρκί), inside U0669 (Freedom and slavery (ἐλευθερία, δουλεία)), and ἀσέλγεια among the works of the flesh (Gal 5:19, U0624 (The fruit of the Spirit and the works of the flesh)).
    - No disagreement of the joint stage touches this unit beyond the agreed relation to U0612 (The ungodly (ἀσεβεῖς); False prophets, false teachers and false apostles).
 
 ### U0614. Dreamers who defile the flesh, reject lordship and revile glorious ones
 
-1. **Name:** "These dreamers" (οὗτοι ἐνυπνιαζόμενοι).
-2. **Description:** The dreamers defile the flesh, reject lordship and revile glorious ones, reviling what they do not know and being destroyed by what they know by instinct like unreasoning animals (Jude 8, 10).
-3. **Original terms:** ἐνυπνιάζομαι *enypniazomai*, "to dream"; μιαίνω *miainō*, "to defile"; κυριότης *kyriotēs*, "lordship"; ἀθετέω *atheteō*, "to reject"; δόξαι *doxai*, "glorious ones"; βλασφημέω *blasphēmeō*, "to revile"; φυσικῶς *physikōs*, "by instinct".
-4. **Includes and excludes:** Includes the first application to "these" (Jude 8) and its sequel (10). Excludes a settled sense of "dreaming" and of κυριότης (H-Jude-06).
-5. **Belongs to:** U0612 (The ungodly (ἀσεβεῖς); False prophets, false teachers and false apostles) (agreed in the joint stage: g08.E28 judged "own is narrower" than g09 16.1, and g09 judged 16.1 "own is broader", Jude 8, 10 against 2 Pet 2:10; also g08.E28 Belongs to g08.E26).
-6. **Contains:** None recorded.
-7. **Books:** Jude.
-8. **Merged records:** Jude.P3.concept.13 (g08.E28).
-9. **Open disagreements:**
+1. **Name**: "These dreamers" (οὗτοι ἐνυπνιαζόμενοι).
+2. **Description**: The dreamers defile the flesh, reject lordship and revile glorious ones, reviling what they do not know and being destroyed in "what they understand naturally, like the creatures without reason" (Jude 8, 10; ASV).
+3. **Original terms**: ἐνυπνιάζομαι *enypniazomai*, "to dream"; μιαίνω *miainō*, "to defile"; κυριότης *kyriotēs*, "lordship"; ἀθετέω *atheteō*, "to reject"; δόξαι *doxai*, "glorious ones"; βλασφημέω *blasphēmeō*, "to revile"; φυσικῶς *physikōs*, "by instinct".
+4. **Includes and excludes**: Includes the first application to "these" (Jude 8) and its sequel (10). Excludes a settled sense of "dreaming" and of κυριότης (H-Jude-06).
+5. **Belongs to**: U0612, The ungodly who have slipped in: false prophets, false teachers and false apostles [agreed].
+6. **Contains**: None.
+7. **Books**: Jude.
+8. **Merged records**: Jude.P3.concept.13 (g08.E28).
+9. **Open disagreements**:
    - (g08.E28) Whether κυριότης (Jude 8) is the Lord's lordship or a rank of angelic powers (H-Jude-06), on which its relation to the confession of Jesus and its denial (U0626 (The confession of Jesus as the Christ, the Son of God, come in flesh, and its denial (ὁμολογεῖν, ἀρνεῖσθαι))) depends.
    - No disagreement of the joint stage touches this unit beyond the agreed relation to U0612 (The ungodly (ἀσεβεῖς); False prophets, false teachers and false apostles).
 
 ### U0615. Shepherds who feed themselves
 
-1. **Name:** "Shepherding themselves without fear" (ἀφόβως ἑαυτοὺς ποιμαίνοντες).
-2. **Description:** At the love feasts the ungodly feast without fear, shepherding themselves, as the shepherds of Israel fed themselves (Jude 12; Ezek 34:2, 8).
-3. **Original terms:** ποιμαίνω ἑαυτούς *poimainō heautous*, "to shepherd oneself"; συνευωχέομαι *syneuōcheomai*, "to feast together"; σπιλάδες *spilades*, "hidden reefs or stains".
-4. **Includes and excludes:** Includes the charge that they take the shepherd's place and feed only themselves. Excludes the images of Jude 12b-13 (U0616 (Promise without fruit); U0637 (Darkness kept for ever)).
-5. **Belongs to:** U0428 (Shepherds false and true, and YHWH the shepherd of his flock; The shepherd and the flock) (agreed in the joint stage between g08.E29 and G05-063: g08 judged "own is narrower", Jude applying the false shepherds' mark of Ezek 34:2 to the ungodly, Greek μὴ βόσκουσιν ποιμένες ἑαυτούς, CCAT 58.Ezek, and g05 judged G05-063 "own is broader"; the pair g08.E29 and g06.63 in the same unit is a disagreement, below); U0612 (The ungodly (ἀσεβεῖς); False prophets, false teachers and false apostles) (agreed in the joint stage: g08.E29 judged "own is narrower" than g09 16.1, Jude 12 against 2 Pet 2:13, and g09 judged 16.1 "own is broader"; also g08.E29 Belongs to g08.E26).
-6. **Contains:** None recorded.
-7. **Books:** Jude.
-8. **Merged records:** Jude.P3.concept.15 (g08.E29).
-9. **Open disagreements:**
+1. **Name**: "Shepherding themselves without fear" (ἀφόβως ἑαυτοὺς ποιμαίνοντες).
+2. **Description**: At the love feasts the ungodly feast without fear, shepherding themselves, as the shepherds of Israel fed themselves (Jude 12; Ezek 34:2, 8).
+3. **Original terms**: ποιμαίνω ἑαυτούς *poimainō heautous*, "to shepherd oneself"; συνευωχέομαι *syneuōcheomai*, "to feast together"; σπιλάδες *spilades*, "hidden reefs or stains".
+4. **Includes and excludes**: Includes the charge that they take the shepherd's place and feed only themselves. Excludes the images of Jude 12b-13 (U0616 (Promise without fruit); U0637 (Darkness kept for ever)).
+5. **Belongs to**: U0428, The shepherd and the flock: the shepherds who fail, and the shepherd YHWH gives [agreed]; U0612, The ungodly who have slipped in: false prophets, false teachers and false apostles [agreed].
+6. **Contains**: None.
+7. **Books**: Jude.
+8. **Merged records**: Jude.P3.concept.15 (g08.E29).
+9. **Open disagreements**:
    - (g08.E29) None.
    - (Joint stage) g08.E29 and g06.63 The shepherd and the flock (U0428 (Shepherds false and true, and YHWH the shepherd of his flock; The shepherd and the flock)). g08 judged "related but distinct": failed shepherds in both (Jude 12 ἑαυτοὺς ποιμαίνοντες; Zech 11:4-17; 11:5 וְרֹעֵיהֶם לֹא יַחְמוֹל עֲלֵיהֶן), but g06.63's concept is the whole shepherd-flock relation. g06 judged g06.63 "own is broader": Zech 11:16, the shepherd who eats the flesh of the fat and does not seek or heal, stands within g06.63's failing shepherds; g06's doubt: Jude's shepherds are false teachers in the church, neither Jude nor g08.E29 names Zechariah, and the shared ground is Ezek 34.
 
 ### U0616. Promise without fruit
 
-1. **Name:** "Waterless clouds ... fruitless trees" (νεφέλαι ἄνυδροι ... δένδρα ... ἄκαρπα).
-2. **Description:** The ungodly are clouds without water carried by winds, autumn trees without fruit, twice dead and uprooted, and wild waves foaming up their shame: each looks like something and yields nothing, or only shame (Jude 12-13).
-3. **Original terms:** νεφέλαι ἄνυδροι *nephelai anydroi*, "waterless clouds"; ἄκαρπος *akarpos*, "fruitless"; δὶς ἀποθανόντα ἐκριζωθέντα *dis apothanonta ekrizōthenta*, "twice dead, uprooted"; ἐπαφρίζω *epaphrizō*, "to foam up".
-4. **Includes and excludes:** Includes the series of images from the regions of nature, taken up from Prov 25:14 and Isa 57:20 (links Jude.P3.link.a4, a5). Excludes the wandering stars (U0637 (Darkness kept for ever)).
-5. **Belongs to:** U0612 (The ungodly (ἀσεβεῖς); False prophets, false teachers and false apostles) (agreed in the joint stage: g08.E30 judged "own is narrower" than g09 16.1, Jude 12 against 2 Pet 2:17, the same image of waterless things driven by wind, and g09 judged 16.1 "own is broader"; also g08.E30 Belongs to g08.E26).
-6. **Contains:** None recorded.
-7. **Books:** Jude.
-8. **Merged records:** Jude.P3.concept.16 (g08.E30).
-9. **Open disagreements:**
+1. **Name**: "Clouds without water ... trees without fruit" (νεφέλαι ἄνυδροι ... δένδρα ... ἄκαρπα; ASV).
+2. **Description**: The ungodly are clouds without water carried by winds, autumn trees without fruit, twice dead and plucked up by the roots, and wild waves foaming up their shame: each looks like something and yields nothing, or only shame (Jude 12-13).
+3. **Original terms**: νεφέλαι ἄνυδροι *nephelai anydroi*, "clouds without water"; ἄκαρπος *akarpos*, "without fruit"; δὶς ἀποθανόντα ἐκριζωθέντα *dis apothanonta ekrizōthenta*, "twice dead, plucked up by the roots" (ASV); ἐπαφρίζω *epaphrizō*, "to foam up".
+4. **Includes and excludes**: Includes the series of images from the regions of nature, taken up from Prov 25:14 and Isa 57:20 (links Jude.P3.link.a4, a5). Excludes the wandering stars (U0637 (Darkness kept for ever)).
+5. **Belongs to**: U0612, The ungodly who have slipped in: false prophets, false teachers and false apostles [agreed].
+6. **Contains**: None.
+7. **Books**: Jude.
+8. **Merged records**: Jude.P3.concept.16 (g08.E30).
+9. **Open disagreements**:
    - (g08.E30) None. Related, not joined by any record: Heb 6:7-8 (land that bears thorns, near a curse, its end burning) and the fruit of the Spirit (U0624 (The fruit of the Spirit and the works of the flesh)).
    - No disagreement of the joint stage touches this unit beyond the agreed relation to U0612 (The ungodly (ἀσεβεῖς); False prophets, false teachers and false apostles).
 
 ### U0617. Grumbling
 
-1. **Name:** Grumblers, complainers of their lot (γογγυσταί, μεμψίμοιροι).
-2. **Description:** The ungodly are grumblers who complain of their lot, with the word of the wilderness murmuring that joins them to the generation of Jude 5 (Jude 16).
-3. **Original terms:** γογγυστής *gongystēs*, "grumbler"; μεμψίμοιρος *mempsimoiros*, "one who complains of his lot".
-4. **Includes and excludes:** Includes the charge of Jude 16 and its tie to the wilderness generation (5) and to Korah's speaking against (11). Excludes their arrogant speech and flattery (U0618 (Partiality for gain)).
-5. **Belongs to:** U0612 (The ungodly (ἀσεβεῖς); False prophets, false teachers and false apostles) (g08.E31 Belongs to g08.E26; g08.E26 Contains g08.E31).
-6. **Contains:** None recorded.
-7. **Books:** Jude.
-8. **Merged records:** Jude.P3.concept.19 (g08.E31).
-9. **Open disagreements:**
+1. **Name**: Grumblers, complainers of their lot (γογγυσταί, μεμψίμοιροι).
+2. **Description**: The ungodly are grumblers who complain of their lot, with the word of the wilderness murmuring that joins them to the generation of Jude 5 (Jude 16).
+3. **Original terms**: γογγυστής *gongystēs*, "grumbler"; μεμψίμοιρος *mempsimoiros*, "one who complains of his lot".
+4. **Includes and excludes**: Includes the charge of Jude 16 and its tie to the wilderness generation (5) and to Korah's speaking against (11). Excludes their arrogant speech and flattery (U0618 (Partiality for gain)).
+5. **Belongs to**: U0612, The ungodly who have slipped in: false prophets, false teachers and false apostles [recorded: g08.E31]; U0062, Murmuring, testing and rebellion: "a stiff-necked people", "not for your righteousness" [disputed: g08.E31].
+6. **Contains**: None.
+7. **Books**: Jude.
+8. **Merged records**: Jude.P3.concept.19 (g08.E31).
+9. **Open disagreements**:
    - (g08.E31) None.
    - (Joint stage) g08.E31 and g01-063 Murmuring, testing and rebellion in the wilderness, and Israel's history of rebellion (U0062 (Murmuring, testing and rebellion in the wilderness, and Israel's history of rebellion; Not for your righteousness: a stiff-necked and rebellious people)). g08 judged "own is narrower": Jude 16 οὗτοί εἰσιν γογγυσταί, μεμψίμοιροι, tied by g08.E31 to the generation of Jude 5 (τοὺς μὴ πιστεύσαντας ἀπώλεσεν) and to Korah (11); Israel's murmuring in the wilderness, Num 14:27 אֲשֶׁר הֵמָּה מַלִּינִים עָלָי, Greek ἃ αὐτοὶ γογγύζουσιν ἐναντίον ἐμοῦ ... τὴν γόγγυσιν (CCAT 05.Num), with Num 16; Jude's word is the Greek Old Testament's word for that murmuring, and g08.E31 is that one mark applied to the ungodly, held within the whole wilderness history; g08's doubt: the subjects differ (Israel in the wilderness; men in the church), and if the tie through Jude 5, 11 does not make them one idea, the relation is "related but distinct". g01 judged "related but distinct": Jude 16 «γογγυσταί» has the word of the wilderness murmuring (Exod 16:7-8 «תְלוּנֹתֵיכֶם», Greek «γογγυσμός»; Num 14:27), but g08.E31 is a mark of the ungodly of Jude's day.
 
 ### U0618. Partiality for gain
 
-1. **Name:** "Admiring faces for the sake of gain" (θαυμάζοντες πρόσωπα ὠφελείας χάριν).
-2. **Description:** The mouth of the ungodly speaks swollen things, and they show partiality to persons for the sake of advantage (Jude 16).
-3. **Original terms:** θαυμάζειν πρόσωπα *thaumazein prosōpa*, "to show partiality" (Greek Old Testament idiom); ὠφέλεια *ōpheleia*, "advantage, gain"; ὑπέρογκα *hyperonka*, "swollen, arrogant words".
-4. **Includes and excludes:** Includes the flattery for gain and its motive, which answers Balaam's pay (Jude 11). Excludes partiality in judgement in general.
-5. **Belongs to:** U0612 (The ungodly (ἀσεβεῖς); False prophets, false teachers and false apostles) (agreed in the joint stage: g08.E32 judged "own is narrower" than g09 16.1, Jude 16 against 2 Pet 2:18; 2:3, and g09 judged 16.1 "own is broader"; also g08.E32 Belongs to g08.E26).
-6. **Contains:** None recorded.
-7. **Books:** Jude.
-8. **Merged records:** Jude.P3.concept.20 (g08.E32).
-9. **Open disagreements:**
+1. **Name**: "Admiring faces for the sake of gain" (θαυμάζοντες πρόσωπα ὠφελείας χάριν).
+2. **Description**: The mouth of the ungodly speaks swollen things, and they show partiality to persons for the sake of advantage (Jude 16).
+3. **Original terms**: θαυμάζειν πρόσωπα *thaumazein prosōpa*, "to show partiality" (Greek Old Testament idiom); ὠφέλεια *ōpheleia*, "advantage, gain"; ὑπέρογκα *hyperonka*, "swollen, arrogant words".
+4. **Includes and excludes**: Includes the flattery for gain and its motive, which answers Balaam's pay (Jude 11). Excludes partiality in judgement in general.
+5. **Belongs to**: U0612, The ungodly who have slipped in: false prophets, false teachers and false apostles [agreed].
+6. **Contains**: None.
+7. **Books**: Jude.
+8. **Merged records**: Jude.P3.concept.20 (g08.E32).
+9. **Open disagreements**:
    - (g08.E32) None. Related by its opposite: God's impartiality (U0673 (The impartiality of God (πρόσωπον οὐ λαμβάνει); God shows no partiality: he cleanses Gentile hearts by faith); Gal 2:6 πρόσωπον θεὸς ἀνθρώπου οὐ λαμβάνει; Deut 10:17 Greek οὐ θαυμάζει πρόσωπον, cited by the Jude record as an observation).
    - No disagreement of the joint stage touches this unit beyond the agreed relation to U0612 (The ungodly (ἀσεβεῖς); False prophets, false teachers and false apostles).
 
