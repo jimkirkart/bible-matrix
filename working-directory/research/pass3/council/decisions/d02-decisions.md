@@ -624,7 +624,7 @@ The decisions are written under the brief `instructions/pass3/BRIEF-concept-coun
 
 **Decision and reason.** One concept. The text itself states that God's testing by events is a testing of the heart, to know what is in it (Deut 8:2; 13:4; Gen 22:12), joins the two verbs of testing in one prayer (Ps 26:2), and uses one image, gold and silver refined, for the testing of the heart and for the testing of a man or a people by what befalls them (Prov 17:3; Job 23:10; Ps 66:10). The concepts in which the analysts recorded these tests hold them in their own settings (Abraham's obedience, the wilderness, Job's discipline), and those are relations of U0106 to U0028, U0158 and U0089, each of which keeps its passages.
 
-**Change to the list.** Show in U0106 the passages of God's testing: Gen 22:1, 12 (from Gen.P3.C.013, in U0028); Exod 15:25; 16:4; 20:20 (from Exod.P3.CON12, in U0158 by decision 1); Deut 8:2, 16; 13:4 (from Deut.concept.20, in U0158); Job 23:10 (from Job.P3.concept.15, in U0089); and Ps 66:10, adding the books concerned to U0106's Books. Record the relations of U0106 to U0028, U0158 and U0089 as overlaps at those passages. Remove the bullet from g01-107 from U0106's Open disagreements.
+**Change to the list.** Show in U0106 the passages of God's testing: Gen 22:1, 12 (from Gen.P3.C.013, in U0028); Exod 15:25; 16:4; 20:20 (from Exod.P3.CON12, in U0158 by decision 1); Deut 8:2, 16; 13:4 (from Deut.concept.20, in U0158); and Job 23:10 (from Job.P3.concept.15, in U0089), adding the books concerned to U0106's Books. Record the relations of U0106 to U0028, U0158 and U0089 as overlaps at those passages. Remove the bullet from g01-107 from U0106's Open disagreements.
 
 ## 45. U0107 (with U0064): clean and unclean, holy and common
 
@@ -724,3 +724,47 @@ The decisions are written under the brief `instructions/pass3/BRIEF-concept-coun
 **Decision and reason.** Two concepts. Aaron's perpetual priesthood is an office of one house, given to minister at the altar; the people's priesthood of Exod 19:6 is the calling of the whole nation, named in one breath with its being YHWH's treasured possession and a holy nation, which is the idea of U0128; and later Scripture takes up that phrase with those names, «βασίλειον ἱεράτευμα, ἔθνος ἅγιον, λαὸς εἰς περιποίησιν» (1 Pet 2:9). Numbers 16 shows that the text does not let the one be claimed as the other.
 
 **Change to the list.** In U0081, take "a kingdom of priests" (Exod 19:6) out of the Name, Description and Includes; the name becomes "The priesthood: Aaron's perpetual priesthood". Show Exod.P3.CON28 in U0128 for Exod 19:5-6 (the record stays merged in U0081 for Aaron's priesthood), adding Exodus to U0128's Books; record the relation of U0081 to U0128 at Exod 19:6 and Num 16:3-10. Remove the bullet from U0081's Open disagreements.
+
+## 52. U0070 (with U0140): the ark approached "according to the ordinance" and worship "as it is written"
+
+**Question.** Whether the Chronicles record of the ark and the ordered approach (1Chr.concept.9, g06.19, merged in U0070) is one concept with the Ezra record of worship according to what is written (g06.103, in U0140); and, noted by the writer, whether 2 Sam 6 (g02.E078, in U0064) and its retelling in 1 Chr 13 (here) stand under one concept.
+
+**Entries and records.** U0070 and U0140 in the concept list; first-stage entries g06.19, g06.103, g01-071 and g02.E078; records 1Chr.concept.9 and the Ezra record merged in g06.103. Read in order of writing: Num 4:15 (the Kohathites carry and must not touch the holy things); 2 Sam 6:6-7; 1 Chr 13:9-10; 15:2, 12-15; 16:39-40; Ezra 3:2, 4; 6:18.
+
+**Options and support.**
+- One concept: both ground worship in what Moses commanded and what is written: «כַּאֲשֶׁר צִוָּה מֹשֶׁה כִּדְבַר יְהוָה» (1 Chr 15:15), «וּלְכָל־הַכָּתוּב בְּתוֹרַת יְהוָה» (16:40), «כַּכָּתוּב בְּתוֹרַת מֹשֶׁה» (Ezra 3:2), «כִּכְתָב סְפַר מֹשֶׁה» (Ezra 6:18). The member g06 records g06.103 in g06.19's Belongs to field on this wording.
+- Two concepts: the centre of the Chronicles record is the ark as the place of YHWH's holy presence, which breaks out against careless handling, and the Ezra record does not touch the ark. Member g06 kept it as its own entry.
+
+**Decision and reason.** Two concepts, related. The Chronicles account gives its own reason for the breach: «כִּי־לֹא דְרַשְׁנֻהוּ כַּמִּשְׁפָּט» (1 Chr 15:13), and the ordinance it names is that none but the Levites carry the ark (15:2), the guard of Num 4:15 against touching the holy things, which Uzza broke when he put out his hand to the ark (13:9-10). That is the guarded approach to YHWH's presence, the idea of U0070. The Ezra record's idea is that the whole of the restored worship, altar, feast and courses, is ordered by the book of Moses; the Chronicles record shares that wording at 15:15 and 16:40 but its subject is the danger and guard of the presence. The same phrase in both does not make the ideas one; the relation is real and the text states it.
+
+On the writer's note: 2 Sam 6 and 1 Chr 13 tell the same event, but each record names a different idea from it: the 2 Samuel record YHWH's holiness and presence with the ark, the Chronicles record the ordered approach (1 Chr 15:13 has no counterpart in 2 Sam 6). This is the relation of U0070 beneath U0064, which is a placement and not taken up here; each record stays where its idea is, as in decision 7.
+
+**Change to the list.** None to the merges. Record the relation of U0070 to U0140 as "related: the ordered approach is grounded in what Moses commanded (1 Chr 15:15; 16:40)". Remove the bullet from g06.19 from U0070's Open disagreements; the writer's note on 2 Sam 6 may be replaced by a note that the two accounts stand in U0064 and U0070, related, by this decision.
+
+## 53. U0115 (with U0366, U0009 and U0083): the kinsman-redeemer and YHWH the Redeemer
+
+**Question.** Whether the kinsman-redeemer of the law and of Ruth (U0115) is one concept with YHWH as Israel's redeemer (H-Ruth-13, handed on for the joint merge; the Isaiah, Luke and 1 Peter records are merged in U0366); and whether the redeemer of Job 19:25 (in U0009 and U0083) is the same concept.
+
+**Entries and records.** U0115, U0366, U0009 and U0083 in the concept list; first-stage entries g01-116 and g02.E105; records Lev.P3.concept.15 and Ruth.P3.concept.2, and the records of U0366. Read in order of writing: Exod 6:6; Lev 25:25, 48, 55; Ruth 2:20; 3:9; 4:4, 14; Job 19:25; Ps 19:15; Isa 41:14; 43:1; 44:6; 52:3; 54:5.
+
+**Options and support.**
+- One concept: the same word, «גֹּאֵל», names the near kinsman (Lev 25:25; Ruth 3:9) and YHWH (Isa 41:14; 54:5); the Leviticus law of release grounds itself in YHWH's redeeming Israel from Egypt (Lev 25:55, with Exod 6:6 «וְגָאַלְתִּי אֶתְכֶם»).
+- Two concepts: both units exclude the other. U0115 excludes YHWH named as redeemer, "which Ruth does not do" (g02.E105); U0366 excludes "redemption of property under the law, which Isaiah does not mention". No member has judged them the same.
+
+**Decision and reason.** Two concepts, related. The law's redeemer is the brother who is near, acting in the order of nearness and by a price reckoned in years (Lev 25:25, 48-52; Ruth 4:4), and the right can be ceded; Ruth blesses YHWH «אֲשֶׁר לֹא הִשְׁבִּית לָךְ גֹּאֵל» (4:14), YHWH giving the redeemer, not being named one. In Isaiah YHWH himself is the redeemer of his people, and the text marks the difference from the law's redemption: «חִנָּם נִמְכַּרְתֶּם וְלֹא בְכֶסֶף תִּגָּאֵלוּ» (Isa 52:3). The prophet takes the word of the kinsman's office for YHWH, which is a relation the text makes; the idea is not the same. Lev 25:55 grounds the jubilee in the exodus, whose redemption is held in U0055; it does not make the jubilee law one concept with YHWH's redemption. As to Job 19:25, «וַאֲנִי יָדַעְתִּי גֹּאֲלִי חָי» is Job's appeal to one who will stand for him, which is the idea of U0083; it shares the word, and no record joins it to the law of release. Who Job's redeemer is remains handed on (H-Job-04) and is not decided here.
+
+**Change to the list.** None to the merges. Record the relation of U0115 to U0366 as "related: the prophets name YHWH by the office of the kinsman (Isa 41:14; 52:3)", and of U0115 to U0083 as "shares the word goʾel (Job 19:25); not one concept". Remove both bullets from U0115's Open disagreements; H-Ruth-13 is answered by this decision, and H-Job-04 stays in the register.
+
+## 54. U0072 (with U0018): the sojourner of the law and the fathers' sojourning
+
+**Question.** Whether the fathers' sojourning (U0018, g01-018) is one concept with the sojourner of the law (U0072, g01-073). The question stands under U0018, which is in another share; U0072's entry refers to it, so it is taken up here, and the director will see whether the member holding U0018 also takes it up.
+
+**Entries and records.** U0018 and U0072 in the concept list; first-stage entries g01-018 and g01-073; records Exod.P3.CON19 and the Genesis record merged in g01-018. Read in order of writing: Gen 15:13; 17:8; 23:4; 47:9; Exod 22:20; 23:9; Lev 25:23; Deut 10:19; 1 Chr 29:15; Ps 39:13; and, as later Scripture, Heb 11:13.
+
+**Options and support.**
+- One concept (for, in g01-018): Gen 15:13 «כִּי־גֵר יִהְיֶה זַרְעֲךָ בְּאֶרֶץ לֹא לָהֶם» is the ground of Exod 22:20 and 23:9 «כִּי־גֵרִים הֱיִיתֶם בְּאֶרֶץ מִצְרָיִם»; Gen 23:4 «גֵּר־וְתוֹשָׁב אָנֹכִי» and Lev 25:23 «כִּי־גֵרִים וְתוֹשָׁבִים אַתֶּם עִמָּדִי» use the same pair.
+- Two concepts (against, in g01-018): the Genesis record joins sojourning to the grave and the hope of return, which the law of the sojourner does not take up.
+
+**Decision and reason.** Two concepts, related. The law's concept is Israel's duty toward the stranger who lives among them, not to wrong or oppress him and to love him (Exod 22:20; 23:9; Deut 10:19), and the ground it gives is Israel's own sojourning in Egypt, which Gen 15:13 foretold. The fathers' concept is their own standing as sojourners in the land promised to them, «אֶרֶץ מְגֻרֶיךָ» (Gen 17:8), owning only a grave in it (23:4), counting their days as days of sojourning (47:9), and confessed by later Israel of itself before God, «כִּי־גֵרִים אֲנַחְנוּ לְפָנֶיךָ וְתוֹשָׁבִים כְּכָל־אֲבֹתֵינוּ» (1 Chr 29:15; Ps 39:13). The one is a duty toward others, the other a confession of one's own condition before God; the text joins them by ground, and Lev 25:23, where YHWH calls Israel sojourners with him in his land, stands with the fathers' idea and not with the law of the stranger. Hebrews' reading of the fathers' confession (11:13) is later Scripture's disclosure and is recorded apart; it takes up the fathers' concept, not the law of the sojourner.
+
+**Change to the list.** None to the merges. Record the relation of U0072 to U0018 as "grounded in: the law's 'for you were sojourners in the land of Egypt' (Exod 22:20; 23:9) rests on Gen 15:13". Remove the bullet "See U0018 on the fathers' sojourning" from U0072's Open disagreements and the bullet from g01-018 on this question from U0018's.
