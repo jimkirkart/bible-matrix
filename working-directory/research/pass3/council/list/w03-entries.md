@@ -324,26 +324,29 @@ These entries are part of the one list of concepts. Each entry is one unit of th
 2. **Description**: YHWH and his servants set up witnesses that stand as evidence of Israel's commitment to YHWH and testify against Israel if it breaks it: heaven and earth, the Song, the book beside the ark, the altar of the eastern tribes, the people themselves, and the great stone that "heard all the words of YHWH".
 3. **Original terms**: ʿēḏ (עֵד, "witness"); ʿēḏâ (עֵדָה, "witness", of the stone, Josh 24:27); haʿîḏōṯî ḇāḵem hayyôm ʾeṯ-haššāmayim wəʾeṯ-hāʾāreṣ (הַעִידֹתִי בָכֶם הַיּוֹם אֶת־הַשָּׁמַיִם וְאֶת־הָאָרֶץ, "I call heaven and earth to witness against you today", Deut 4:26; 30:19); ʿēḏîm ʾattem bāḵem (עֵדִים אַתֶּם בָּכֶם, "you are witnesses against yourselves", Josh 24:22).
 4. **Includes and excludes**: Includes Deut 4:26; 30:19; 31:19, 21, 26, 28; 32:1; Josh 22:27-28, 34; 24:22, 27. Excludes witnesses in a human court (Deut 17:6; 19:15) and עֵדָה "congregation", a different sense.
-5. **Belongs to**: U0013 (Covenant), from g02.E016 (g02.E014).
-6. **Contains**: none recorded. It overlaps U0146 (Memorial and the children's question; g02.E029) at Josh 22:27-28.
-7. **Books**: Deuteronomy, Joshua.
+5. **Belongs to**: U0013 (Covenant) [recorded: g02.E016].
+6. **Contains**: None.
+7. **Books**: Deuteronomy, Joshua
 8. **Merged records**: Deut.concept.29, Josh.P3.concept.16 (g02.E016).
-9. **Open disagreements**: none recorded by g02.E016; the Joshua record says Josh 24:27 takes up Deut 31-32, which make the Song and the book a witness. The batch file gives no disagreement.
+9. **Open disagreements**:
+   - None recorded by g02.E016; the Joshua record says Josh 24:27 takes up Deut 31-32, which make the Song and the book a witness. The batch file gives no disagreement.
+   - Related, not placed: g02.E016 records that it overlaps U0146 (Memorial and the children's question; g02.E029) at Josh 22:27-28, and g02.E029 records the same overlap.
 
 ### U0137. Breach of faith (maʿal) toward YHWH, and the guilt it brings on the whole people
 
 1. **Name**: Breach of faith (מַעַל, maʿal; מָעַל מַעַל, māʿal maʿal); "when a land sins against me by committing a breach of faith" (Ezek 14:13); "this maʿal" (Ezra 9:2, 4).
 2. **Description**: Maʿal is a breach of faith toward YHWH, by taking or giving away what is his, entering where he has not permitted, mixing the holy seed with the peoples, breaking an oath sworn by him or turning to other gods, and it brings his anger and his hand on the whole congregation, the land and the people and not only on the one who sinned, in defeat, the curses and exile, and a guilt that rests on them until it is confessed and removed.
-3. **Original terms**: maʿal (מַעַל, "breach of faith, unfaithfulness"); māʿal maʿal (מָעַל מַעַל, "act unfaithfully", Josh 7:1; 22:16; Ezek 14:13; 15:8); wayyimʿal ba-YHWH (וַיִּמְעַל בַּיהוָה, "he acted unfaithfully against YHWH", 2 Chr 26:16); mâʿălû-ḇî (מָעֲלוּ־בִי, "they broke faith with me", Ezek 39:23); hoḡlû ... bəmaʿălām (הָגְלוּ ... בְּמַעֲלָם, "they were exiled ... for their unfaithfulness", 1 Chr 9:1); ʿāḇar ʾeṯ-bərîṯî (עָבַר אֶת־בְּרִיתִי, "transgress my covenant", Josh 7:11); māraḏ (מָרַד, "rebel", Josh 22:16, 19); qeṣep̄ ʿal kol-ʿăḏaṯ yiśrāʾēl (קֶצֶף עַל כָּל־עֲדַת יִשְׂרָאֵל, "wrath on all the congregation of Israel", Josh 22:20); ʾašmâ (אַשְׁמָה, "guilt, liability", Ezra 9:6, 7, 13, 15; 10:10, 19); ʿāwōn (עָוֹן, "iniquity", Ezra 9:6, 7, 13).
+3. **Original terms**: maʿal (מַעַל, "breach of faith, unfaithfulness"); māʿal maʿal (מָעַל מַעַל, "act unfaithfully", Josh 7:1; 22:16; Ezek 14:13; 15:8); wayyimʿal ba-YHWH (וַיִּמְעַל בַּיהוָה, "he acted unfaithfully against YHWH", 2 Chr 26:16); mâʿălû-ḇî (מָעֲלוּ־בִי, "they broke faith with me", Ezek 39:23); hoḡlû ... bəmaʿălām (הָגְלוּ ... בְּמַעֲלָם, "they were exiled ... for their unfaithfulness", 1 Chr 9:1); ʿāḇar ʾeṯ-bərîṯî (עָבַר אֶת־בְּרִיתִי, "transgress my covenant", Josh 7:11); māraḏ (מָרַד, "rebel", Josh 22:16, 19); wəʿal-kol-ʿăḏaṯ yiśrāʾēl hāyâ qāṣep̄ (וְעַל־כָּל־עֲדַת יִשְׂרָאֵל הָיָה קָצֶף, "and on all the congregation of Israel there was wrath", Josh 22:20); ʾašmâ (אַשְׁמָה, "guilt, liability", Ezra 9:6, 7, 13, 15; 10:10, 19); ʿāwōn (עָוֹן, "iniquity", Ezra 9:6, 7, 13).
 4. **Includes and excludes**: Includes Achan's taking of the devoted thing (Josh 7:1, 11, 15, 19; 1 Chr 2:7, Achar), the suspected rival altar and its averting (Josh 22:16-20, 31); the going after the gods of the peoples (1 Chr 5:25), Saul's unfaithfulness (1 Chr 10:13), Uzziah's entry into the temple (2 Chr 26:16), Ahaz's closing of the house (2 Chr 28:19-22; 29:6), the accumulated unfaithfulness that defiled the house (2 Chr 36:14), and the foreign wives of the returned people (Ezra 9:2, 4; 10:2, 10); the land's or people's treachery named as the cause of the curses (Ezek 14:13; 15:8), of the exile (Ezek 39:23; 1 Chr 5:26; 9:1; 2 Chr 36:14-20) and of the oath broken by the king (Ezek 17:20); and the liability before God that grows and calls for reparation by a guilt offering (Ezra 9:6-7; 10:19). Excludes sin against other people without the term, other words for sin without the sense of a broken trust, ordinary wrong against a neighbour, and mere offence against custom. The entries differ in one inclusion: g06.02 joins guilt (ʾašmâ) to maʿal, which g02.E017 and G05-019 do not treat; g02.E017 stresses the whole people's share, which the others hold in their passages (Ezra 9:6-7) without naming it.
-5. **Belongs to**: U0013 (Covenant), from g02.E017 (g02.E014; the record: "the breach is a transgression of it", Josh 7:11); U0404 (The covenant broken and its curses carried out), from G05-019; U0281 (seek YHWH and live; it holds g06.01, seeking YHWH and forsaking him), from g06.02, whose 2 Chronicles record places it there and whose 1 Chronicles record has seeking contain it as its opposite.
-6. **Contains**: none recorded.
-7. **Books**: Joshua, Ezekiel, 1 Chronicles, 2 Chronicles, Ezra.
+5. **Belongs to**: U0013 (Covenant) [recorded: g02.E017]; U0404 (The covenant broken and its curses carried out) [recorded: G05-019]; U0281 (seek YHWH and live; it holds g06.01, seeking YHWH and forsaking him) [recorded: g06.02].
+6. **Contains**: None.
+7. **Books**: Joshua, Ezekiel, 1 Chronicles, 2 Chronicles, Ezra
 8. **Merged records**: Josh.P3.concept.12 (g02.E017); Ezek.concept.13 (G05-019); 1Chr.concept.2, 2Chr.P3.concept.05, Ezra.concept.13 (g06.02).
 9. **Open disagreements**:
    - From g02.E017: Judg.P3.H08 (why YHWH let Israel fall twice before Benjamin) was handed on for "judgement on the whole people" and bears on the concept.
    - From g06.02: (a) whether guilt (ʾašmâ), which the Ezra record joins to maʿal (Ezra 9:2 with 9:6; the guilt offering of 10:19 in the terms of Lev 5:15), is a concept of its own, open for the merge with the Leviticus records. (b) Whether Malachi's betrayal (bāḡaḏ; U0506, Faithfulness to covenant and its betrayal; g06.94) names the same breach in another word.
    - The batch file gives no other disagreement. The writer notes that the three entries rest on the one term maʿal; the brief warns that one word does not make one concept, but here each entry defines the term as the breach of a trust toward YHWH that brings his act on the land or people, and Josh 22:20 and Ezra 9:6-7 say the same of the whole people, so one idea is shown.
+   - The grounds the first-stage entries give for their places: g02.E017, "the breach is a transgression of it" (Josh 7:11); g06.02, the 2 Chronicles record places it beneath seeking YHWH and the 1 Chronicles record has seeking contain it as its opposite.
 
 ### U0138. The covenant and kindness between Jonathan and David
 
@@ -351,14 +354,15 @@ These entries are part of the one list of concepts. Each entry is one unit of th
 2. **Description**: Jonathan and David made a covenant before YHWH, out of love, binding them to loyal kindness to each other and to their houses for ever, called the covenant of YHWH and the kindness of YHWH.
 3. **Original terms**: wayyiḵrōṯ yəhônāṯān wəḏāwiḏ bərîṯ (וַיִּכְרֹת יְהוֹנָתָן וְדָוִד בְּרִית, "Jonathan and David made a covenant", 1 Sam 18:3); biḇrîṯ YHWH (בִּבְרִית יְהוָה, 20:8); ḥeseḏ YHWH (חֶסֶד יְהוָה, 20:14); ʿaḏ-ʿôlām (עַד־עוֹלָם, "for ever", 20:15, 23, 42); YHWH yihyeh bênî ûḇênêḵā (יְהוָה יִהְיֶה בֵּינִי וּבֵינֶךָ, 20:42).
 4. **Includes and excludes**: Includes 1 Sam 18:3; 20:8, 14-17, 42; 23:18. Excludes a political alliance only, and Jonathan's yielding of the kingdom as a legal act. Its terms are kept in 2 Sam 9:1 and 21:7, where it is called «שְׁבֻעַת יְהוָה», "the oath of YHWH" (U0177; g02.E071).
-5. **Belongs to**: U0013 (Covenant), as a covenant made before YHWH (g02.E014); U0198 (חסד: loyal kindness within a bond; g02.E102); both from g02.E018.
-6. **Contains**: none recorded.
-7. **Books**: 1 Samuel.
+5. **Belongs to**: U0013 (Covenant) [recorded: g02.E018]; U0198 (חסד: loyal kindness within a bond) [recorded: g02.E018].
+6. **Contains**: None.
+7. **Books**: 1 Samuel
 8. **Merged records**: 1Sam.concept.14 (g02.E018).
 9. **Open disagreements**:
    - From g02.E018, as under g02.E014 (U0013): whether a covenant between men made before YHWH belongs to the covenant concept. The Joshua record includes the covenant with Gibeon (Josh 9:15) because the text makes it binding before YHWH; the Judges record excludes covenants between men.
    - With U0013, for g01-013 (Covenant): g02 judged g02.E018 narrower, since g01-013 includes the covenants of men sworn before God (Gen 21:27, 32; 26:28; 31:44, 49-50 «יִצֶף יְהוָה בֵּינִי וּבֵינֶךָ») as 1 Sam 20:42 «יְהוָה יִהְיֶה בֵּינִי וּבֵינֶךָ»; g02 doubted it, since those are treaties of peace and boundary and this covenant is made out of love and binds to חֶסֶד. g01 did not judge the pair.
-   - Judged by g04 only, and not in the writer's batch: g04 judged g04.01.1.1 (U0198, חסד: loyal kindness within a bond) broader, since g02 itself writes this covenant beneath g02.E102 (חסד), and 1 Sam 20:14-15 «וְלֹא־תַעֲשֶׂה עִמָּדִי חֶסֶד יְהוָה ... וְלֹא־תַכְרִת אֶת־חַסְדְּךָ מֵעִם בֵּיתִי» is kindness within a sworn bond, the idea of Mic 6:8; 7:20; it is narrower only as an instance. g02 did not judge the pair; its own Belongs to agrees with it.
+   - Judged by that member only (g04), and not in the writer's batch: g04 judged g04.01.1.1 (U0198, חסד: loyal kindness within a bond) broader, since g02 itself writes this covenant beneath g02.E102 (חסד), and 1 Sam 20:14-15 «וְלֹא־תַעֲשֶׂה עִמָּדִי חֶסֶד יְהוָה ... וְלֹא־תַכְרִת אֶת־חַסְדְּךָ מֵעִם בֵּיתִי» is kindness within a sworn bond, the idea of Mic 6:8; 7:20; it is narrower only as an instance. g02 did not judge the pair; its own Belongs to agrees with it.
+   - Related, not placed: g02.E018 records that its terms are kept in 2 Sam 9:1 and 21:7, where it is called «שְׁבֻעַת יְהוָה», "the oath of YHWH" (U0177, The oath sworn by YHWH, and the vow, bind those who make them; g02.E071).
 
 ### U0139. Hearing YHWH's voice and doing his word, and rebellion against his mouth
 
@@ -366,16 +370,18 @@ These entries are part of the one list of concepts. Each entry is one unit of th
 2. **Description**: YHWH's commandment and spoken word are Israel's life, so that Israel is to hear his voice and do it, neither adding to it nor taking from it, for the word is near, and the people, the king or the prophet who will not hear but rebels against YHWH's mouth is named rebellious and bears the consequence.
 3. **Original terms**: šāmaʿ bəqôl YHWH (שָׁמַע בְּקוֹל יְהוָה, "listen to the voice of YHWH"); haḥuqqîm wəhammišpāṭîm (הַחֻקִּים וְהַמִּשְׁפָּטִים, "the statutes and the judgements", Deut 4:1); kî lōʾ ʿal-hallehem ləḇaddô yiḥyeh hāʾāḏām (כִּי לֹא עַל־הַלֶּחֶם לְבַדּוֹ יִחְיֶה הָאָדָם, "man does not live by bread alone", Deut 8:3); kî-hûʾ ḥayyêḵem (Deut 32:47); lōʾ ṯōsip̄û (לֹא תֹסִפוּ, "you shall not add", Deut 4:2); šimʿû ḇəqôlî (Jer 7:23); lōʾ šāməʿû wəlōʾ hiṭṭû ʾeṯ-ʾāznām (לֹא שָׁמְעוּ וְלֹא הִטּוּ אֶת־אָזְנָם, "they did not hear nor incline their ear", Jer 7:24); haškēm wəḏabbēr (הַשְׁכֵּם וְדַבֵּר, "rising early and speaking", Jer 7:13, 25); biḏḇar YHWH (בִּדְבַר יְהוָה, "by the word of YHWH", 1 Kgs 13:1, 9; 20:35); mārîṯā pî YHWH (1 Kgs 13:21); lōʾ šāmaʿtā bəqôl YHWH (לֹא שָׁמַעְתָּ בְּקוֹל יְהוָה, 1 Kgs 20:36); bêṯ mərî (בֵּית מְרִי, Ezek 2:5-8; 12:25; 44:6).
 4. **Includes and excludes**: Includes Deut 4:1-2; 6:25; 8:3; 30:11-14; 32:47; hearing YHWH's voice set above sacrifice (Jer 6:20; 7:21-23); the Rechabites' obedience to their father set against Judah's refusal (Jer 35); acting "by the word of YHWH" and the death of the man of God who rebelled against it (1 Kgs 13); Elijah's doing "all these things at your word" (1 Kgs 18:36); the people called "a rebellious house", who will hear or refuse (Ezek 2:5-7; 3:9, 26-27; 12:2-3). Excludes bread or wealth as life (Deut 8:3, 17), the word as distant or hidden, and the prophets' warning to turn (U0161; G05-001), though the same refusal is named there. The entries differ in centre: g02.E019 is the word as life, heard and done; G05-024 is hearing set against rebellion, and its Ezekiel record names a people ("a rebellious house") where the others name an act.
-5. **Belongs to**: U0116 (Blessing and curse, life and death, set before Israel by YHWH's statutes), by agreed relation; U0013 (Covenant; G05-012) and U0117 (The word of YHWH that does not fail), from G05-024.
-6. **Contains**: U0142 (Listening to the voice of YHWH, better than sacrifice), by agreed relation and from g02.E019; U0140 (The book of the Torah of Moses), U0141 (The hidden things and the revealed) and U0123 (Doing all that YHWH commanded Moses), from g02.E019.
-7. **Books**: Deuteronomy, Jeremiah, Ezekiel, 1 Kings.
+5. **Belongs to**: U0116 (Blessing and curse, life and death, set before Israel by YHWH's statutes) [agreed]; U0013 (Covenant) [recorded: G05-024]; U0117 (The word of YHWH that does not fail) [recorded: G05-024].
+6. **Contains**: U0142 (Listening to the voice of YHWH, better than sacrifice) [agreed]; U0140 (The book of the Torah of Moses) [recorded: g02.E019]; U0141 (The hidden things and the revealed) [recorded: g02.E019]; U0123 (Doing all that YHWH commanded Moses) [recorded: g02.E019]; U0282 (returning to YHWH refused under the covenant strokes; it holds g04.65) [one member: G05-024].
+7. **Books**: Deuteronomy, Jeremiah, Ezekiel, 1 Kings
 8. **Merged records**: Deut.concept.8 (g02.E019); Jer.P3.concept.24, 1Kgs.P3.concept.22, Ezek.concept.9 (G05-024).
 9. **Open disagreements**:
    - From G05-024: g05 marks its own merge as the one most needing the director's judgement among its records, because Ezekiel's record names a people (bêṯ mərî) and the others an act; it joined them because 1 Kgs 13:21 «יַעַן כִּי מָרִיתָ פִּי יְהוָה» uses the root מרה of Ezekiel's בֵּית מְרִי, Lam 1:18 «כִּי פִיהוּ מָרִיתִי» has the same phrase, and Ezek 2:5 joins the name to the hearing.
    - With U0098 (The torah of YHWH; g07.E36): g02 judged the same idea (Neh 9:29 «אֲשֶׁר־יַעֲשֶׂה אָדָם וְחָיָה בָהֶם»; Jas 1:25; Deut 4:1; 30:15-20; 32:47), with the doubt that g07.E36 also holds the law as the standard of judgement and as one whole (Jas 2:10-12); g07 judged them related but distinct, since it judged g02.E019 the same idea as g07.E35 rather than E36.
    - With U0534 (Hearing the word of God with understanding and doing it; g07.E35): g07 judged the same idea (Deut 4:1 «שְׁמַע אֶל־הַחֻקִּים ... לַעֲשׂוֹת לְמַעַן תִּחְיוּ»; 30:14; Neh 8:14-17; Jas 1:22; Luke 8:21), with the doubt that g02.E019 makes the word Israel's life and g07.E35 includes understanding (Neh 8:8, 12); g02 judged them related but distinct: g07.E35 centres on hearing with understanding, reading and explanation, and the hearer who deceives himself.
    - With U0282 (returning to YHWH refused under the covenant strokes), for g04.65 (Refusal of correction): g05 judged G05-024 broader, the refusal to hear YHWH's voice and take correction being in the same words (Zeph 3:2 «לֹא שָׁמְעָה בְּקוֹל לֹא לָקְחָה מוּסָר»; Jer 7:28), with the doubt that g04.65 joins the refusal of discipline from YHWH's acts (Amos 4:6-11), which g05 holds in G05-001; g04 did not judge the pair.
-   - With U0468 (The prophets YHWH sends, and the response to his word by them; g06.36): g06 judged the same idea, one sending and one refusal seen from its two ends, in the same words (Jer 7:25-26 «הַשְׁכֵּם וְשָׁלֹחַ וְלֹא שָׁמְעוּ אֵלַי»; 2 Chr 36:15-16; Zech 1:4; 7:7, 12); g05 judged them related but distinct: the sending of the prophets is G05-032 in its entries, and G05-024 is the hearing of the word sent.
+   - With U0468 (The prophets YHWH sends, and the response to his word by them; g06.36): g06 judged the same idea, one sending and one refusal seen from its two ends, in the same words (Jer 7:25-26 «הַשְׁכֵּם וְשָׁלֹחַ וְלוֹא שָׁמְעוּ אֵלַי», which g06 gives in transliteration and g05 in this Hebrew form; 2 Chr 36:15-16; Zech 1:4; 7:7, 12); g05 judged them related but distinct: the sending of the prophets is G05-032 in its entries, and G05-024 is the hearing of the word sent.
+   - With U0140 (The book of the Torah of Moses), for g06.103 (Remember the Torah of Moses), judged by that member only: g06 judged g06.103 narrower than g02.E019, since g02.E019 holds hearing YHWH's voice and keeping his statutes and judgements as Israel's life (Deut 4:1-2) and contains g02.E020, and Mal 3:22 «חֻקִּים וּמִשְׁפָּטִים», in the words of Deut 4:1, 5, 14, is within it, with the doubt that g02.E019's centre is the spoken word heard and done as life and g06.103's the written Torah of Moses as it is written; g02 did not judge the pair. It agrees with g02.E019's own placement of g02.E020, in U0140, beneath it.
+   - G05-024 also records U0013 and U0117 in its own Belongs to field; the agreed place beneath U0116 rests on g02.E019 and g01-117.
 
 ### U0140. The book of the Torah of Moses: written, read, taught, kept and done as it is written
 
@@ -383,16 +389,17 @@ These entries are part of the one list of concepts. Each entry is one unit of th
 2. **Description**: The Torah YHWH commanded Moses at Horeb for all Israel is written by Moses in a book, copied by the king and on stones, read before all Israel, taught to the children, meditated day and night, found and enacted by Josiah, taught by the priest and the scribe, and kept without turning to right or left, so that kings are measured by it and the altar, the offerings, the feasts, the priests and the people's life are ordered "as it is written", until YHWH's day.
 3. **Original terms**: sēp̄er hattôrâ hazzeh (סֵפֶר הַתּוֹרָה הַזֶּה, Deut 29:20; 31:26; Josh 1:8); tôraṯ mōšeh (תּוֹרַת מֹשֶׁה, "the Torah of Moses", Josh 8:31-32; 23:6; 2 Kgs 23:25; Mal 3:22; Ezra 3:2; 7:6); sēp̄er tôraṯ-mōšeh (2 Kgs 14:6); sēp̄er hattôrâ (2 Kgs 22:8, 11); kakkāṯûḇ (כַּכָּתוּב, "as it is written", Josh 8:31; 1 Kgs 2:3; Ezra 3:2, 4); kiḵṯāḇ səp̄ar mōšeh (Aramaic כִּכְתָב סְפַר מֹשֶׁה, "according to the writing of the book of Moses", Ezra 6:18); wəšinnantām ləḇāneḵā (וְשִׁנַּנְתָּם לְבָנֶיךָ, "teach them diligently to your sons", Deut 6:7); mišnēh hattôrâ (מִשְׁנֵה הַתּוֹרָה, "a copy of the Torah", Deut 17:18); lōʾ-yāmûš ... mippîḵā (לֹא־יָמוּשׁ ... מִפִּיךָ, "shall not depart from your mouth", Josh 1:8); yāmîn ûśmōʾl (יָמִין וּשְׂמֹאול, "right or left", Deut 5:32; Josh 1:7; 23:6); kəḵol tôraṯ mōšeh (כְּכֹל תּוֹרַת מֹשֶׁה, 2 Kgs 23:25); ʾăšer ṣiwwîṯî ʾôṯô ḇəḥōrēḇ ʿal-kol-yiśrāʾēl ḥuqqîm ûmišpāṭîm (Mal 3:22); sōp̄ēr māhîr bəṯôraṯ mōšeh (סֹפֵר מָהִיר בְּתוֹרַת מֹשֶׁה, "a scribe skilled in the Torah of Moses", Ezra 7:6); wəḵattôrâ yēʿāśeh (וְכַתּוֹרָה יֵעָשֶׂה, "and let it be done according to the Torah", Ezra 10:3).
 4. **Includes and excludes**: Includes Deut 6:7; 17:18; 27:8; 31:9-13, 24-26; Josh 1:7-8; 8:31-35 (the commands of Deut 27 and 31 carried out, every word read to the assembly with the women, the little ones and the sojourner); Josh 22:5; 23:6; 24:26 (Joshua writes in the book); the written law by which kings are measured (1 Kgs 2:3; 2 Kgs 14:6; 21:8); the book found in the temple, read and enacted by Josiah (2 Kgs 22-23); the law commanded at Horeb, to be remembered until the day (Mal 3:22, in the words of Deut 4:10, 14 and Josh 1:7); the priest's true instruction and the priests' causing many to stumble by the Torah (Mal 2:6-9); the people's turning aside from the statutes since their fathers (Mal 3:7); worship "as it is written" at the return (Ezra 3:2-5), the priests and Levites set by the book of Moses (6:18), Ezra who seeks, does and teaches it (7:6, 10-11), and the remedy done "according to the Torah" (10:3). Excludes oral tradition beside the written word, a hidden Torah (Deut 29:28; U0141), the particular commands carried out "as YHWH commanded Moses" (U0123), the scroll of Jeremiah's words (U0117), a new law given by the prophets, Torah as priestly opinion, worship devised by the people, and custom without the written word.
-5. **Belongs to**: U0139 (Hearing YHWH's voice and doing his word, and rebellion against his mouth), from g02.E020; U0013 (Covenant; G05-012), from G05-028, whose 2 Kings record places it under 2Kgs.P3.concept.09. g06.103 names no broader concept.
-6. **Contains**: U0188 (The king under the Torah), from G05-028 (G05-029); g02.E020 records that the king's copy (Deut 17:18) is also held there (g02.E088). From g06.103: U0070 (Approach to the holy, its danger and its guard; it holds g06.19, the ark and the ordered approach to YHWH, which g06 wrote in full under g06.17, now U0040) and U0514 (The law of God as the wisdom of God; g06.104).
-7. **Books**: Deuteronomy, Joshua, 2 Kings, Malachi, Ezra.
+5. **Belongs to**: U0139 (Hearing YHWH's voice and doing his word, and rebellion against his mouth) [recorded: g02.E020]; U0013 (Covenant) [recorded: G05-028].
+6. **Contains**: U0188 (The king under the Torah) [recorded: G05-028]; U0070 (Approach to the holy, its danger and its guard; it holds g06.19, the ark and the ordered approach to YHWH) [recorded: g06.103]; U0514 (The law of God as the wisdom of God) [recorded: g06.103].
+7. **Books**: Deuteronomy, Joshua, 2 Kings, Malachi, Ezra
 8. **Merged records**: Deut.concept.37, Josh.P3.concept.8 (g02.E020); 2Kgs.P3.concept.10 (G05-028); Mal.concept.21, Ezra.concept.6 (g06.103).
 9. **Open disagreements**:
    - From g06.103: (a) g06 asks the director's judgement on its merge of Malachi and Ezra. For: both name the same Torah of Moses (Mal 3:22; Ezra 3:2; 7:6) as what YHWH commanded and what orders worship and life. Against: the Malachi record's concept is the call to remember the law and the priests' teaching of it, the Ezra record's the doing of worship "as it is written"; the second might be kept as narrower under the first. (b) Whether the 1 Chronicles ark record (g06.19, now in U0070) belongs here.
    - With U0098 (The torah of YHWH; g01-099), for G05-028: g01 judged the same idea, YHWH's torah given through Moses to be kept (2 Kgs 22:8, 11; 23:24-25; Ps 1:2; 78:5; 119), allowing that G05-028 may be judged narrower; g05 judged them related but distinct: g01-099 is the torah under its many names as the delight and life of the one who keeps it, G05-028 the written book of Moses as a standard in the history of the kings.
    - With U0098, for g06.103: g01 judged the same idea (Mal 3:22; Ezra 7:10 «לִדְרוֹשׁ אֶת־תּוֹרַת יְהוָה וְלַעֲשֹׂת וּלְלַמֵּד»; Ps 78:5; 119); g06 judged them related but distinct: g01-099 is the Psalms' instruction as delight and meditation, g06.103 the written Torah of Moses ordering worship.
-   - Judged by g01 only, and not in the writer's batch: g01 judged g01-099 (U0098) the same idea as g02.E020, since Ps 1:2 «וּבְתוֹרָתוֹ יֶהְגֶּה יוֹמָם וָלָיְלָה» and Josh 1:8 «וְהָגִיתָ בּוֹ יוֹמָם וָלַיְלָה» use the same verb and time phrase, and Ps 78:5 and Deut 6:7 both give the teaching of the children; g01 allowed that g02.E020 may be judged narrower (the book) than g01-099 (the instruction). g02 did not judge the pair.
+   - Judged by that member only (g01), and not in the writer's batch: g01 judged g01-099 (U0098) the same idea as g02.E020, since Ps 1:2 «וּבְתוֹרָתוֹ יֶהְגֶּה יוֹמָם וָלָיְלָה» and Josh 1:8 «וְהָגִיתָ בּוֹ יוֹמָם וָלַיְלָה» use the same verb and time phrase, and Ps 78:5 and Deut 6:7 both give the teaching of the children; g01 allowed that g02.E020 may be judged narrower (the book) than g01-099 (the instruction). g02 did not judge the pair.
    - With U0139 (Hearing YHWH's voice and doing his word), for g06.103: g06 judged g06.103 narrower, since Mal 3:22 «חֻקִּים וּמִשְׁפָּטִים» is in the words of Deut 4:1, 5, 14, with the doubt that U0139's centre is the spoken word heard and done; g02 did not judge the pair, but g02 itself places g02.E020, in this unit, beneath g02.E019.
+   - Placements recorded outside the fields: G05-028 notes that the 2 Kings record places it under 2Kgs.P3.concept.09; g06.103 names no broader concept; g02.E020 records that the king's copy (Deut 17:18) is also held in g02.E088 (U0188); g06.103 records that g06.19 is written in full under g06.17 (U0040, Zion, the place YHWH chose for his dwelling).
 
 ### U0141. The hidden things and the revealed
 
@@ -400,9 +407,9 @@ These entries are part of the one list of concepts. Each entry is one unit of th
 2. **Description**: What YHWH has not revealed belongs to him, and what he has revealed belongs to Israel and its children for ever, to do, for the commandment is not too hard nor far but near.
 3. **Original terms**: hannistārōṯ (הַנִּסְתָּרֹת, "the hidden things"); wəhanniḡlōṯ (וְהַנִּגְלֹת, "and the revealed things"); laʿăśôṯ ʾeṯ-kol-diḇrê hattôrâ hazzōʾṯ (לַעֲשׂוֹת אֶת־כָּל־דִּבְרֵי הַתּוֹרָה הַזֹּאת, "to do all the words of this Torah", Deut 29:28).
 4. **Includes and excludes**: Includes Deut 29:28, with 30:11-14, which says the commandment is not too hard nor far but near, "to do it". Excludes speculation into the hidden and neglect of the revealed.
-5. **Belongs to**: U0139 (Hearing YHWH's voice and doing his word), from g02.E021, whose record says it "concerns" the word.
-6. **Contains**: none recorded.
-7. **Books**: Deuteronomy.
+5. **Belongs to**: U0139 (Hearing YHWH's voice and doing his word) [recorded: g02.E021].
+6. **Contains**: None.
+7. **Books**: Deuteronomy
 8. **Merged records**: Deut.concept.46 (g02.E021).
 9. **Open disagreements**: From g02.E021: the record says the statement is made once; g02 kept it as a concept because Deut 30:11-14 takes up, in other words, the revealed commandment given to be done; whether that is enough for a concept, or whether Deut 29:28 is a single statement, is for the director. The batch file gives no other disagreement.
 
@@ -412,26 +419,29 @@ These entries are part of the one list of concepts. Each entry is one unit of th
 2. **Description**: What YHWH desires above burnt offerings is that his voice be heard and obeyed, and the king who rejects YHWH's word is rejected by YHWH from being king.
 3. **Original terms**: haḥēp̄eṣ la-YHWH bəʿōlôṯ ûzəḇāḥîm kišmōaʿ bəqôl YHWH (הַחֵפֶץ לַיהוָה בְּעֹלוֹת וּזְבָחִים כִּשְׁמֹעַ בְּקוֹל יְהוָה, "has YHWH delight in burnt offerings and sacrifices as in listening to the voice of YHWH?", 1 Sam 15:22); hinnēh šəmōaʿ mizzeḇaḥ ṭôḇ (15:22); māʾas (מָאַס, "reject", 15:23, 26); yaʿan māʾastā ʾeṯ-dəḇar YHWH wayyimʾāsəḵā mimmeleḵ (יַעַן מָאַסְתָּ אֶת־דְּבַר יְהוָה וַיִּמְאָסְךָ מִמֶּלֶךְ, "because you rejected the word of YHWH, he has rejected you from being king", 15:23).
 4. **Includes and excludes**: Includes 1 Sam 12:14-15 (the condition of people and king); 13:13; 15:19-24 (the king who listened to the people's voice); 28:18. Excludes a rejection of sacrifice as such (Samuel sacrifices, 7:9; 16:2-5) and listening to men in general (8:7).
-5. **Belongs to**: U0033 (Not sacrifice but thanksgiving, obedience and a broken spirit) and U0139 (Hearing YHWH's voice and doing his word), by agreed relation; U0139 also from g02.E023, the Deuteronomy record carrying the same phrase «שָׁמַע בְּקוֹל יְהוָה».
-6. **Contains**: U0143 (Amalek: its deed remembered, its memory blotted out, and the ban on it), from g02.E023.
-7. **Books**: 1 Samuel.
+5. **Belongs to**: U0033 (Not sacrifice but thanksgiving, obedience and a broken spirit) [agreed]; U0139 (Hearing YHWH's voice and doing his word) [agreed].
+6. **Contains**: U0143 (Amalek: its deed remembered, its memory blotted out, and the ban on it) [recorded: g02.E023].
+7. **Books**: 1 Samuel
 8. **Merged records**: 1Sam.concept.5 (g02.E023).
 9. **Open disagreements**:
    - None recorded by g02.E023.
    - With U0033, for g03's entry 27 (YHWH desires righteousness, justice and loyalty rather than sacrifice): g03 judged the same idea (1 Sam 15:22 and Hos 6:6 with the same verb חָפֵץ; Prov 21:3; 28:9), noting that g02.E023 adds the king rejected for rejecting YHWH's word; g02 judged g02.E023 narrower, the one case where what is preferred is listening to YHWH's voice.
    - With U0033, for g04.23 (What YHWH requires of man): g04 judged the same idea, what YHWH desires above burnt offerings with sacrifice not rejected as such (1 Sam 15:22; Mic 6:6-8), allowing that g02 may hold its entry to be about obedience and kingship; g02 judged them related but distinct: Mic 6:6-8 ranks justice, chesed and humble walking above offerings, and what is required differs.
+   - g02.E023 also records its place beneath U0139 in its own Belongs to field, the Deuteronomy record carrying the same phrase «שָׁמַע בְּקוֹל יְהוָה». The agreed place beneath U0033 rests on g01-034; g03 judged g03-sacrifice, also in U0033, the same idea as g02.E023, as stated above.
 
 ### U0143. Amalek: its deed remembered, its memory blotted out, and the ban on it
 
-1. **Name**: "Remember what Amalek did to you" (זָכוֹר אֵת אֲשֶׁר־עָשָׂה לְךָ עֲמָלֵק, Deut 25:17); the ban on Amalek (1 Sam 15:3).
+1. **Name**: "Remember what Amalek did unto thee" (זָכוֹר אֵת אֲשֶׁר־עָשָׂה לְךָ עֲמָלֵק, Deut 25:17); the ban on Amalek (1 Sam 15:3).
 2. **Description**: Israel is to remember Amalek's attack on the weak and weary on the way out of Egypt and to blot out its memory when YHWH gives rest, and YHWH later commands Saul to devote Amalek to destruction for that deed, which Saul does only in part.
-3. **Original terms**: zāḵôr ʾēṯ ʾăšer-ʿāśâ ləḵā ʿămālēq (Deut 25:17); timḥeh ʾeṯ-zēḵer ʿămālēq (תִּמְחֶה אֶת־זֵכֶר עֲמָלֵק, "you shall blot out the memory of Amalek", Deut 25:19); pāqaḏtî ʾēṯ ʾăšer-ʿāśâ ʿămālēq ləyiśrāʾēl (פָּקַדְתִּי אֵת אֲשֶׁר־עָשָׂה עֲמָלֵק לְיִשְׂרָאֵל, "I have attended to what Amalek did to Israel", 1 Sam 15:2); wəhaḥăramtem (וְהַחֲרַמְתֶּם, "and devote to destruction", 15:3).
+3. **Original terms**: zāḵôr ʾēṯ ʾăšer-ʿāśâ ləḵā ʿămālēq (Deut 25:17); timḥeh ʾeṯ-zēḵer ʿămālēq (תִּמְחֶה אֶת־זֵכֶר עֲמָלֵק, "you shall blot out the remembrance of Amalek", Deut 25:19); pāqaḏtî ʾēṯ ʾăšer-ʿāśâ ʿămālēq ləyiśrāʾēl (פָּקַדְתִּי אֵת אֲשֶׁר־עָשָׂה עֲמָלֵק לְיִשְׂרָאֵל, "I have attended to what Amalek did to Israel", 1 Sam 15:2); wəhaḥăramtem (וְהַחֲרַמְתֶּם, "and devote to destruction", 15:3).
 4. **Includes and excludes**: Includes Deut 25:17-19; 1 Sam 15:2-3, 9; 28:18; and, as the 1 Samuel record reads it, the ban carried out on Nob instead (22:19). Excludes hatred of a nation without cause, and the ban as a practice of war apart from YHWH's command.
-5. **Belongs to**: from g02.E024: U0142 (To listen is better than sacrifice; the 1 Samuel record makes it an instance of listening to YHWH's voice), U0145 (Remember, do not forget; the Deuteronomy record), U0165 (Devotion to destruction, חרם).
-6. **Contains**: none recorded.
-7. **Books**: Deuteronomy, 1 Samuel.
+5. **Belongs to**: U0142 (To listen is better than sacrifice) [recorded: g02.E024]; U0145 (Remember, do not forget) [recorded: g02.E024]; U0165 (Devotion to destruction, חרם) [recorded: g02.E024].
+6. **Contains**: None.
+7. **Books**: Deuteronomy, 1 Samuel
 8. **Merged records**: Deut.concept.44, 1Sam.concept.22 (g02.E024).
-9. **Open disagreements**: none recorded by g02.E024; 1 Sam 15:2 takes up Deut 25:17 («אֵת אֲשֶׁר־עָשָׂה ... עֲמָלֵק ... בַּדֶּרֶךְ ... מִמִּצְרָיִם»), as the 1 Samuel record's links show. The batch file gives no disagreement.
+9. **Open disagreements**:
+   - None recorded by g02.E024; 1 Sam 15:2 takes up Deut 25:17 («אֵת אֲשֶׁר־עָשָׂה ... עֲמָלֵק ... בַּדֶּרֶךְ ... מִמִּצְרָיִם»), as the 1 Samuel record's links show. The batch file gives no disagreement.
+   - The grounds g02.E024 gives for its places: the 1 Samuel record makes it an instance of listening to YHWH's voice (U0142); the Deuteronomy record makes it part of "remember, do not forget" (U0145).
 
 ### U0144. Accursed of God, hanged on a tree
 
@@ -439,9 +449,9 @@ These entries are part of the one list of concepts. Each entry is one unit of th
 2. **Description**: One put to death and hanged on a tree is under the curse of God and is buried the same day, so that the land is not defiled.
 3. **Original terms**: kî-qiləlaṯ ʾĕlōhîm tālûy (Deut 21:23); wəṯālîṯā ʾōṯô ʿal-ʿēṣ (וְתָלִיתָ אֹתוֹ עַל־עֵץ, "and you hang him on a tree", 21:22).
 4. **Includes and excludes**: Includes Deut 21:22-23. Excludes the hanging as the means of death.
-5. **Belongs to**: U0116 (Blessing and curse, life and death, set before Israel by YHWH's statutes), from g02.E026 (g02.E025).
-6. **Contains**: none recorded.
-7. **Books**: Deuteronomy.
+5. **Belongs to**: U0116 (Blessing and curse, life and death, set before Israel by YHWH's statutes) [recorded: g02.E026]; U0665 (Curse and blessing, κατάρα, εὐλογία) [disputed: g02.E026 and g08.E92].
+6. **Contains**: None.
+7. **Books**: Deuteronomy
 8. **Merged records**: Deut.concept.45 (g02.E026).
 9. **Open disagreements**:
    - None recorded by g02.E026; the record names Josh 10:26-27 (incoming) and Gal 3:13 (quotation) as the places where Scripture takes it up.
@@ -453,9 +463,9 @@ These entries are part of the one list of concepts. Each entry is one unit of th
 2. **Description**: Israel is to remember YHWH's deeds and its own past, and to beware lest, eating and satisfied in the land, its heart be lifted up and it forget YHWH instead of blessing him.
 3. **Original terms**: zāḵar (זָכַר, "remember", Deut 5:15; 8:2, 18; 9:7; 24:9; 25:17); pen-tiškaḥ (פֶּן־תִּשְׁכַּח, "lest you forget", Deut 6:12; 8:11, 14); wəʾāḵaltā wəśāḇāʿtā ûḇēraḵtā (Deut 8:10); wəšāḵaḥtā (וְשָׁכַחְתָּ, "and you forget", Deut 8:14); wayyišman yəšurûn (וַיִּשְׁמַן יְשֻׁרוּן, "Jeshurun grew fat", Deut 32:15); tiškaḥ ʾēl məḥōləleḵā (תִּשְׁכַּח אֵל מְחֹלְלֶךָ, "you forgot the God who bore you", Deut 32:18).
 4. **Includes and excludes**: Includes Deut 5:15; 8:2, 10-18; 9:7; 24:9; 25:17; 31:20; 32:15, 18. Excludes remembrance as recollection without obedience.
-5. **Belongs to**: none recorded.
-6. **Contains**: U0146 (Memorial and the children's question) and U0143 (Amalek: its deed remembered, its memory blotted out, and the ban on it, which g02 entered in full under g02.E023, now U0142), from g02.E028.
-7. **Books**: Deuteronomy.
+5. **Belongs to**: None.
+6. **Contains**: U0313 (forgetting YHWH after being filled) [disputed: g03-forgetting and g02.E028]; U0146 (Memorial and the children's question) [recorded: g02.E028]; U0143 (Amalek: its deed remembered, its memory blotted out, and the ban on it, which g02 entered in full under g02.E023, now U0142) [recorded: g02.E028].
+7. **Books**: Deuteronomy
 8. **Merged records**: Deut.concept.11 (g02.E028).
 9. **Open disagreements**:
    - From g02.E028: none; Israel's forgetting of YHWH in Judges (Judg 3:7 «וַיִּשְׁכְּחוּ אֶת־יְהוָה»; 8:34) is held in g02.E073 (U0077, Idolatry, and whoring after other gods) and g02.E070 (U0054, Knowing YHWH).
@@ -467,11 +477,13 @@ These entries are part of the one list of concepts. Each entry is one unit of th
 2. **Description**: Signs are set up so that later generations will ask and be told what YHWH did: the twelve stones from the Jordan, the heaps over Achan and the king of Ai, the altar of witness and the great stone at Shechem.
 3. **Original terms**: zikkārôn (זִכָּרוֹן, "memorial", Josh 4:7); ʾôṯ (אוֹת, "sign", 4:6); kî-yišʾālûn bənêḵem māḥār (4:6, 21); wəhôḏaʿtem ʾeṯ-bənêḵem (וְהוֹדַעְתֶּם אֶת־בְּנֵיכֶם, "and you shall let your children know", 4:22); ʿaḏ hayyôm hazzeh (עַד הַיּוֹם הַזֶּה, "to this day").
 4. **Includes and excludes**: Includes Josh 4:6-7, 21-24, in the form of the Passover question (Exod 12:26; 13:14; Deut 6:20); 22:24-28; 24:26. Excludes stones as building material, and "to this day" as a literary device where it does not mark a memorial.
-5. **Belongs to**: from g02.E029: U0145 (Remember, do not forget; «לְזִכָּרוֹן», Josh 4:7) and U0054 (Knowing YHWH; it holds g02.E070, knowing YHWH by his acts, the knowledge passed to the children, Josh 4:22-24).
-6. **Contains**: none recorded. It overlaps U0136 (Witnesses against Israel to the covenant; g02.E016).
-7. **Books**: Joshua.
+5. **Belongs to**: U0145 (Remember, do not forget) [recorded: g02.E029]; U0054 (Knowing YHWH; it holds g02.E070, knowing YHWH by his acts) [recorded: g02.E029].
+6. **Contains**: None.
+7. **Books**: Joshua
 8. **Merged records**: Josh.P3.concept.15 (g02.E029).
-9. **Open disagreements**: none recorded by g02.E029, and the batch file gives none.
+9. **Open disagreements**:
+   - None recorded by g02.E029, and the batch file gives none.
+   - The grounds g02.E029 gives for its places: «לְזִכָּרוֹן» (Josh 4:7) for U0145; the knowledge passed to the children (Josh 4:22-24) for U0054. Related, not placed: it overlaps U0136 (Witnesses against Israel to the covenant; g02.E016), as both g02 entries record.
 
 ### U0147. The crossing of the Jordan as the sea repeated
 
@@ -479,21 +491,23 @@ These entries are part of the one list of concepts. Each entry is one unit of th
 2. **Description**: YHWH dries the Jordan before the ark as he dried the sea, the waters standing in a heap, and the entry into the land is followed by circumcision, Passover and the end of the manna, so that the entry is told as a renewal of the exodus.
 3. **Original terms**: hôḇîš (הוֹבִישׁ, "dried up", Josh 2:10; 4:23); kaʾăšer ʿāśâ YHWH ʾĕlōhêḵem ləyam-sûp̄ (Josh 4:23); nēḏ ʾeḥāḏ (נֵד אֶחָד, "one heap", Josh 3:13, 16, the word of Exod 15:8); bayyabbāšâ (בַּיַּבָּשָׁה, "on dry ground", Josh 4:22).
 4. **Includes and excludes**: Includes Josh 2:10; 3:13-17; 4:23; 5:10-12, 15 (the holy ground of Exod 3:5); 24:5-7. Excludes other river crossings; the exodus recalled only by Rahab (2:10) is included as recall.
-5. **Belongs to**: U0055 (Redemption: bringing out of Egypt, the house of slaves), from g02.E031 (g02.E030; the Joshua record states the comparison with the exodus in 4:23).
-6. **Contains**: none recorded. The record names circumcision and Passover as contained in it; no record compiles them as concepts.
-7. **Books**: Joshua.
+5. **Belongs to**: U0055 (Redemption: bringing out of Egypt, the house of slaves) [recorded: g02.E031].
+6. **Contains**: None.
+7. **Books**: Joshua
 8. **Merged records**: Josh.P3.concept.17 (g02.E031).
-9. **Open disagreements**: none recorded by g02.E031; Josh.P3.handed.2 ("the reproach of Egypt", Josh 5:9) bears on it. The batch file gives no disagreement.
+9. **Open disagreements**:
+   - None recorded by g02.E031; Josh.P3.handed.2 ("the reproach of Egypt", Josh 5:9) bears on it. The batch file gives no disagreement.
+   - g02.E031 records that the Joshua record names circumcision and Passover as contained in it; no record compiles them as concepts, so no unit is named. Its ground for its place beneath U0055: the Joshua record states the comparison with the exodus in 4:23.
 
 ### U0148. YHWH fights for his people: the battle is YHWH's
 
-1. **Name**: "YHWH your God who goes before you, he will fight for you" (יְהוָה אֱלֹהֵיכֶם הַהֹלֵךְ לִפְנֵיכֶם הוּא יִלָּחֵם לָכֶם, Deut 1:30); "for the battle is YHWH's" (כִּי לַיהוָה הַמִּלְחָמָה, 1 Sam 17:47); "the battle is not yours but God's" (לֹא לָכֶם הַמִּלְחָמָה כִּי לֵאלֹהִים, 2 Chr 20:15); "our God will fight for us" (אֱלֹהֵינוּ יִלָּחֶם לָנוּ, Neh 4:14).
+1. **Name**: "YHWH your God who goes before you, he will fight for you" (יְהוָה אֱלֹהֵיכֶם הַהֹלֵךְ לִפְנֵיכֶם הוּא יִלָּחֵם לָכֶם, Deut 1:30); "for the battle is YHWH's" (כִּי לַיהוָה הַמִּלְחָמָה, 1 Sam 17:47); "the battle is not yours but God's" (לֹא לָכֶם הַמִּלְחָמָה כִּי לֵאלֹהִים, 2 Chr 20:15); "our God shall fight for us" (אֱלֹהֵינוּ יִלָּחֶם לָנוּ, Neh 4:14).
 2. **Description**: YHWH himself goes before his people and wages their wars, routing the enemy by his own means and giving the victory by many or by few and not by their sword or bow, so that they are not to fear but to stand and see his deliverance, and all the earth may know that there is a God in Israel.
 3. **Original terms**: YHWH ʾĕlōhêḵem hahōlēḵ lip̄nêḵem hûʾ yillāḥēm lāḵem (Deut 1:30; 3:22; 20:4); kî YHWH nilḥām ləyiśrāʾēl (כִּי יְהוָה נִלְחָם לְיִשְׂרָאֵל, "for YHWH fought for Israel", Josh 10:14, 42); lōʾ ḇəḥarbəḵā wəlōʾ ḇəqaštəḵā (לֹא בְחַרְבְּךָ וְלֹא בְקַשְׁתֶּךָ, "not by your sword or your bow", Josh 24:12); hălōʾ YHWH yāṣāʾ ləp̄āneḵā (הֲלֹא יְהוָה יָצָא לְפָנֶיךָ, "has not YHWH gone out before you?", Judg 4:14); wayyāhom YHWH (וַיָּהָם יְהוָה, "and YHWH routed", Josh 10:10; Judg 4:15; 1 Sam 7:10); kî la-YHWH hammilḥāmâ (1 Sam 17:47); lōʾ bəḥereḇ ûḇaḥănîṯ yəhôšîaʿ YHWH (לֹא בְּחֶרֶב וּבַחֲנִית יְהוֹשִׁיעַ יְהוָה, 1 Sam 17:47); wayyôšaʿ YHWH (וַיּוֹשַׁע יְהוָה, "and YHWH saved", 1 Sam 14:23); milḥămôṯ YHWH (מִלְחֲמוֹת יְהוָה, "the battles of YHWH", 1 Sam 18:17; 25:28); nilḥam YHWH ʿim ʾôyəḇê yiśrāʾēl (נִלְחַם יְהוָה עִם אוֹיְבֵי יִשְׂרָאֵל, 2 Chr 20:29); hiṯyaṣṣəḇû ʿimḏû ûrəʾû ʾeṯ-yəšûʿaṯ YHWH (הִתְיַצְּבוּ עִמְדוּ וּרְאוּ אֶת־יְשׁוּעַת יְהוָה, "take your stand, stand and see the deliverance of YHWH", 2 Chr 20:17); ləhillāḥēm milḥămōṯēnû (לְהִלָּחֵם מִלְחֲמֹתֵנוּ, "to fight our battles", 2 Chr 32:8); wayyišlaḥ YHWH malʾāḵ (וַיִּשְׁלַח יְהוָה מַלְאָךְ, "and YHWH sent an angel", 2 Chr 32:21); ʾĕlōhênû yillāḥem lānû (Neh 4:14); ʾal-tîrāʾ / ʾal-tîrəʾû (אַל־תִּירָא / אַל־תִּירְאוּ, "do not fear", Deut 20:1-3; Neh 4:8).
 4. **Includes and excludes**: Includes YHWH's going before Israel and the command not to fear grounded on it (Deut 1:29-33; 3:22; 20:1-4; 31:6-8); his fighting with confusion, hailstones, sun and moon and the hornet (Josh 10:10-14, 42; 23:3, 10, which reverses Deut 32:30; 24:12); his going out before Barak, the stars and the Kishon, the enemies' swords turned on each other, the curse on those who did not come "to the help of YHWH" (Judg 4:14-15; 5:4, 20-23; 7:22; 20:35); his thunder at Mizpah and his saving at Michmash and against Goliath (1 Sam 7:10; 14:6, 23; 17:45-47; 25:28); the withdrawal of his help from a presumptuous or unfaithful people (Deut 1:42; Josh 7:12); his striking of Jeroboam's army and of the Cushites (2 Chr 13:15; 14:11), the ambush and the enemies turned on one another (20:22-23), the angel sent against Assyria (32:21), and the fear of God on the kingdoms that hear of it (20:29); the assurance in Neh 4:8, 14, taken up from Exod 14:13-14. Excludes victory by Israel's numbers or arms; wars waged without YHWH's word (Dan's taking of Laish); victories gained by hired armies (2 Chr 25:6-10) or by alliance (16:2-4); the commander of YHWH's army (Josh 5:13-15), kept as a title (Josh.P3.handed.1); and passivity, since in Nehemiah the people guard and bear arms (Neh 4:10-17). The entries differ on one exclusion: g07.E07 excludes "holy war of conquest", while g02.E032 includes the wars of the conquest in Joshua; g06.06 stresses the people standing while YHWH fights, g07.E07 the people armed while God fights.
-5. **Belongs to**: U0122 (Holy war and devoting to destruction), by agreed relation; in part U0193 (YHWH brings low and raises up), from g02.E032, the 1 Samuel record placing "the battle is YHWH's" within "not by strength shall a man prevail" (1 Sam 2:9; 14:6; 17:47); U0453 (God's help to those who rely on him), from g06.06 (g06.05); U0455 (The hand of God on those who seek him, and his anger on those who forsake him), from g07.E07 (g07.E06).
-6. **Contains**: from g02.E032: U0149 (Strength and courage), U0150 (YHWH gives, or sells, into the hand) and U0152 (YHWH saves his people by the saviours he raises); from g06.06: U0321 (YHWH's coming, at which creation gives way; it holds g06.07, YHWH comes as warrior with his holy ones).
-7. **Books**: Deuteronomy, Joshua, Judges, 1 Samuel, 2 Chronicles, Nehemiah.
+5. **Belongs to**: U0122 (Holy war and devoting to destruction) [agreed]; U0193 (YHWH brings low and raises up), in part [recorded: g02.E032]; U0453 (God's help to those who rely on him) [recorded: g06.06]; U0455 (The hand of God on those who seek him, and his anger on those who forsake him) [recorded: g07.E07]; U0449 (Deliverance by YHWH) [disputed: g06.06 and G05-104].
+6. **Contains**: U0149 (Strength and courage) [recorded: g02.E032]; U0150 (YHWH gives, or sells, into the hand) [recorded: g02.E032]; U0152 (YHWH saves his people by the saviours he raises) [recorded: g02.E032]; U0321 (YHWH's coming, at which creation gives way; it holds g06.07, YHWH comes as warrior with his holy ones) [recorded: g06.06].
+7. **Books**: Deuteronomy, Joshua, Judges, 1 Samuel, 2 Chronicles, Nehemiah
 8. **Merged records**: Deut.concept.13, Josh.P3.concept.5, Judg.P3.CON17, 1Sam.concept.8 (g02.E032); 2Chr.P3.concept.13 (g06.06); Neh.concept.6 (g07.E07).
 9. **Open disagreements**:
    - From g02.E032: none between its four records, which take up Deut 1:30; 3:22; 20:4 (Joshua), Exod 14:14, 30 and Deut 20:4 (1 Samuel), and Exod 14:24 and Deut 33:2 (Judges).
@@ -502,22 +516,25 @@ These entries are part of the one list of concepts. Each entry is one unit of th
    - With U0122 (Holy war and devoting to destruction; g01-123), for g06.06: g01 judged g01-123 broader (Num 10:9; 21:3, 34 against 2 Chr 20:15, 17); g06 judged them related but distinct: g01-123 is holy war with the vow of devoting and vengeance on Midian, in which Israel fights at YHWH's command, g06.06 YHWH's own fighting while the people stand. The units' agreed relation rests on the pair g01-123 and g02.E032.
    - With U0449 (Deliverance by YHWH; G05-104): g05 judged the same idea, YHWH himself delivering his people who rely on him, the deliverance from Assyria being one event in both books (2 Kgs 19:34-35; 2 Chr 32:21; 20:17); g06 judged g06.06 narrower, since G05-104 includes deliverance through human saviours (2 Kgs 13:5; 14:27) and YHWH's fighting is one form of deliverance.
    - With U0453 (God's help to those who rely on him; g06.05), for g07.E07: g07 judged g07.E07 narrower, g06.05 containing YHWH's fighting for them (2 Chr 32:8 «לְעָזְרֵנוּ וּלְהִלָּחֵם מִלְחֲמֹתֵנוּ»); g06 did not judge the pair, though g06 itself places g06.06, in this unit, beneath g06.05.
-   - The writer's reading: the three entries name one idea in the same words (Deut 1:30 and Neh 4:14 «יִלָּחֶם לָנוּ»; 1 Sam 17:47 and 2 Chr 20:15 «לַיהוָה / לֵאלֹהִים הַמִּלְחָמָה»), and the unit stands; the differing exclusion of the wars of conquest is left open.
+   - The writer's reading: the three entries name one idea in the same words (Deut 1:30 «הוּא יִלָּחֵם לָכֶם» and Neh 4:14 «אֱלֹהֵינוּ יִלָּחֶם לָנוּ»; 1 Sam 17:47 «כִּי לַיהוָה הַמִּלְחָמָה» and 2 Chr 20:15 «כִּי לֹא לָכֶם הַמִּלְחָמָה כִּי לֵאלֹהִים»), and the unit stands; the differing exclusion of the wars of conquest is left open.
+   - With U0122 (Holy war and devoting to destruction; g01-123), for g07.E07, judged by that member only: g01 judged g01-123 broader than g07.E07, setting Neh 4:8, 14 «אַל־תִּירְאוּ ... אֱלֹהֵינוּ יִלָּחֶם לָנוּ» beside YHWH's war for Israel (Num 21:34 «אַל־תִּירָא אֹתוֹ»; Exod 14:14 near it), with the same doubt it gave for g02.E032; g07 did not judge the pair. The agreed place of the unit beneath U0122 rests on g02.E032.
+   - The ground g02.E032 gives for its place in part beneath U0193: the 1 Samuel record places "the battle is YHWH's" within "not by strength shall a man prevail" (1 Sam 2:9; 14:6; 17:47).
 
 ### U0149. The charge to be strong and courageous, and not to fear
 
-1. **Name**: "Be strong and courageous; do not fear" (חֲזַק וֶאֱמָץ ... אַל־תִּירָא, Josh 1:9); "be strong ... and work, for I am with you ... do not fear" (חֲזַק ... וַעֲשׂוּ כִּי־אֲנִי אִתְּכֶם ... אַל־תִּירָאוּ, Hag 2:4-5).
+1. **Name**: "Be strong and of a good courage, fear not" (חֲזַק וֶאֱמָץ ... אַל־תִּירָא, Josh 1:9); "be strong ... and work, for I am with you ... do not fear" (חֲזַק ... וַעֲשׂוּ כִּי־אֲנִי אִתְּכֶם ... אַל־תִּירָאוּ, Hag 2:4-5).
 2. **Description**: YHWH and his servants charge Joshua, the people, Solomon and those commissioned to rebuild the house to be firm and bold, to do the work and not to fear, on the ground of YHWH's word, gift and presence, and set against this the heart that melts.
 3. **Original terms**: ḥăzaq weʾĕmāṣ (חֲזַק וֶאֱמָץ, "be strong and courageous", Deut 31:7, 23; Josh 1:6, 7, 9, 18; 10:25; 1 Chr 22:13; 28:20); ʾal-tîrāʾ (אַל־תִּירָא, "do not fear"); ʾal-tēḥāṯ (אַל־תֵּחָת, "do not be dismayed", Josh 1:9); wayyimmas ləḇaḇ (וַיִּמַּס לְבַב, "and the heart melted", Josh 2:11; 5:1; 7:5); ḥăzaq ... waʿăśû (חֲזַק ... וַעֲשׂוּ, "be strong ... and work", Hag 2:4); ḥăzaq weʾĕmaṣ waʿăśēh ʾal-tîrāʾ (חֲזַק וֶאֱמַץ וַעֲשֵׂה אַל־תִּירָא, 1 Chr 28:20); teḥĕzaqnâ yəḏêḵem (תֶּחֱזַקְנָה יְדֵיכֶם, "let your hands be strong", Zech 8:9, 13); kî-ʾănî ʾittəḵem (כִּי־אֲנִי אִתְּכֶם, "for I am with you", Hag 2:4).
 4. **Includes and excludes**: Includes Josh 1:6, 7, 9, 18; 10:25; 11:6; 23:6 (firmness for keeping the book); the melted heart of the nations (2:9, 11; 5:1) and of Israel after Ai (7:5); the charge to Joshua in Deuteronomy (Deut 3:28; 31:6-8, 23); the threefold charge to Zerubbabel, Joshua and all the people of the land (Hag 2:4), grounded on YHWH's presence and joined to the covenant word of the exodus (2:5), in the form of the charge to Joshua and of David's charge to Solomon (1 Chr 22:13; 28:10, 20), and taken up in Zech 8:9, 13. Excludes bodily strength (Josh 14:11), YHWH's hardening of the heart (חזק Piel, Josh 11:20), and self-reliance, since the ground is "for I am with you".
-5. **Belongs to**: U0148 (YHWH fights for his people), from g02.E033 (do not fear, for YHWH fights for you, Josh 10:25); U0036 (God with his people: his presence going with them and in their midst), from g02.E033 (g02.E069, YHWH with his servant, the ground of the command in Josh 1:9) and from g06.27 (g06.26, YHWH with his people).
-6. **Contains**: none recorded.
-7. **Books**: Joshua, 1 Chronicles, Haggai (Deuteronomy through the records g02.E033 cites; g02's entry lists Joshua only).
+5. **Belongs to**: U0148 (YHWH fights for his people) [recorded: g02.E033]; U0036 (God with his people: his presence going with them and in their midst) [recorded: g02.E033, g06.27].
+6. **Contains**: None.
+7. **Books**: Joshua, Haggai
 8. **Merged records**: Josh.P3.concept.7 (g02.E033); Hag.concept.18 (g06.27).
 9. **Open disagreements**:
    - From g02.E033: none; the charge «חֲזַק וֶאֱמָץ» to Joshua is also in Deut.concept.43 (U0176, Moses the servant of YHWH, and Joshua his successor; g02.E068), as part of the succession.
    - From g06.27: none about the merge; the direction between 1 Chr 28:20 and Hag 2:4 is handed on (1Chr.handon.6; Hag.ho.2).
    - The batch file gives no disagreement. The writer notes that g06.27's entry names 1 Chr 22:13; 28:10, 20 within it but lists Haggai alone as its book, since its merged record is the Haggai record; the Books field above follows the entries' own lists and adds 1 Chronicles because g06.27 holds those passages; the director may prefer the books of the merged records only (Joshua, Haggai).
+   - The grounds the first-stage entries give for their places: g02.E033, do not fear, for YHWH fights for you (Josh 10:25), and YHWH with his servant, the ground of the command in Josh 1:9 (g02.E069); g06.27, YHWH with his people (g06.26, the Haggai record).
 
 ### U0150. YHWH gives, or sells, into the hand
 
@@ -525,21 +542,23 @@ These entries are part of the one list of concepts. Each entry is one unit of th
 2. **Description**: YHWH gives Israel's enemies into Israel's hand as his help, and sells Israel into its enemies' hand as his judgement, so that victory and defeat are both his act.
 3. **Original terms**: nāṯan bəyaḏ (נָתַן בְּיַד, "give into the hand", Judg 1:2, 4; 3:10, 28; 4:7, 14; 7:2-15; 11:21, 30, 32; 20:28); māḵar bəyaḏ (מָכַר בְּיַד, "sell into the hand", Judg 2:14; 3:8; 4:2, 9; 10:7); hisgîr (הִסְגִּיר, "deliver up", Judg 20:13).
 4. **Includes and excludes**: Includes Judg 1:2, 4; 2:14; 3:8, 10, 28; 4:2, 7, 9, 14; 6:1; 7:2-15; 10:7; 11:21, 30, 32; 20:28, 35; the claim of Dagon's worshippers to the same act (16:23-24). Excludes the hand as a bodily image except where YHWH gives into it.
-5. **Belongs to**: U0148 (YHWH fights for his people), from g02.E034, the Judges record making it part of YHWH's fighting for Israel.
-6. **Contains**: U0151 (The hand of a woman), from g02.E034.
-7. **Books**: Judges.
+5. **Belongs to**: U0148 (YHWH fights for his people) [recorded: g02.E034].
+6. **Contains**: U0151 (The hand of a woman) [recorded: g02.E034].
+7. **Books**: Judges
 8. **Merged records**: Judg.P3.CON04 (g02.E034).
-9. **Open disagreements**: From g02.E034: the Joshua record of the land (Josh.P3.concept.1, in g02.E007, now U0020, The land given and its inheritance by lot) counts the oracle "I have given it into your hand" (Josh 6:2; 10:8) as part of the gift of the land, "not a separate concept", while the Judges record makes the giving into the hand a concept of its own; both are kept. The batch file gives no other disagreement.
+9. **Open disagreements**:
+   - From g02.E034: the Joshua record of the land (Josh.P3.concept.1, in g02.E007, now U0020, The land given and its inheritance by lot) counts the oracle "I have given it into your hand" (Josh 6:2; 10:8) as part of the gift of the land, "not a separate concept", while the Judges record makes the giving into the hand a concept of its own; both are kept. The batch file gives no other disagreement.
+   - The ground g02.E034 gives for its place: the Judges record makes it part of YHWH's fighting for Israel.
 
 ### U0151. The hand of a woman
 
-1. **Name**: "YHWH will sell Sisera into the hand of a woman" (בְּיַד־אִשָּׁה יִמְכֹּר יְהוָה אֶת־סִיסְרָא, Judg 4:9).
+1. **Name**: "YHWH shall sell Sisera into the hand of a woman" (בְּיַד־אִשָּׁה יִמְכֹּר יְהוָה אֶת־סִיסְרָא, Judg 4:9).
 2. **Description**: YHWH humbles the proud by the hand of a woman: Sisera sold into a woman's hand and killed by Jael, Abimelech killed by a woman of Thebez, and Samson betrayed by women.
 3. **Original terms**: bəyaḏ-ʾiššâ (בְּיַד־אִשָּׁה, "into the hand of a woman", Judg 4:9); ʾiššâ hărāḡāṯhû (אִשָּׁה הֲרָגָתְהוּ, "a woman killed him", Judg 9:54).
 4. **Includes and excludes**: Includes Judg 4:9, 17-22; 5:24-27; 9:53-54; 14:15; 16:4-21. Excludes women as victims of men (the daughter, the concubine, the women of Jabesh and Shiloh).
-5. **Belongs to**: U0150 (YHWH gives, or sells, into the hand), from g02.E035.
-6. **Contains**: none recorded.
-7. **Books**: Judges.
+5. **Belongs to**: U0150 (YHWH gives, or sells, into the hand) [recorded: g02.E035].
+6. **Contains**: None.
+7. **Books**: Judges
 8. **Merged records**: Judg.P3.CON24 (g02.E035).
 9. **Open disagreements**: none recorded by g02.E035; 2 Sam 11:21 takes up Abimelech's death by a woman. The batch file gives no disagreement.
 
@@ -549,14 +568,14 @@ These entries are part of the one list of concepts. Each entry is one unit of th
 2. **Description**: YHWH raises or gives saviours who judge, is with them and saves his people by them from their enemies, by few or by one, acting under his kingship, and he refuses to save when Israel has chosen other gods, lest Israel boast that its own hand saved it.
 3. **Original terms**: wayyāqem YHWH šōp̄əṭîm wayyôšîʿûm (Judg 2:16); môšîaʿ (מוֹשִׁיעַ, "saviour, deliverer", Judg 3:9, 15; Obad 21, plural môšiʿîm); hôšîaʿ (הוֹשִׁיעַ, "save"); šāp̄aṭ (שָׁפַט, "judge", Judg 2:16-18; Obad 21); yāḏî hôšîʿâ lî (יָדִי הוֹשִׁיעָה לִּי, "my own hand saved me", Judg 7:2); lōʾ-ʾôsîp̄ ləhôšîaʿ (לֹא־אוֹסִיף לְהוֹשִׁיעַ, "I will no longer save", Judg 10:13).
 4. **Includes and excludes**: Includes Judg 2:16-18; 3:9, 15, 31; 6:14, 36; 7:2, 7; 10:1, 12-13; 13:5 (Samson "will begin to save"); 15:18; and Obad 21, with its pairing of saving and judging, which recalls the judges (Judg 2:16; 3:9) though Obadiah does not cite them (Obad.P3.L.obs06, an observation). Excludes human rescue unconnected with YHWH, self-appointed rulers, Israel's wish for a ruler to save it (Judg 8:22; U0187; g02.E087), and YHWH himself as saviour (U0288, deliverance from perishing belongs to YHWH; and Hos 13:4 «וּמוֹשִׁיעַ אַיִן בִּלְתִּי» in U0099, Refuge in YHWH).
-5. **Belongs to**: U0148 (YHWH fights for his people), from g02.E036; U0093 (YHWH reigns: the kingship of YHWH), from g03's entry 31.1 (g03-kingship).
-6. **Contains**: none recorded.
-7. **Books**: Judges, Obadiah.
+5. **Belongs to**: U0148 (YHWH fights for his people) [recorded: g02.E036]; U0093 (YHWH reigns: the kingship of YHWH) [recorded: g03-deliverers].
+6. **Contains**: None.
+7. **Books**: Judges, Obadiah
 8. **Merged records**: Judg.P3.CON05 (g02.E036); Obad.P3.CON10 (g03's entry 31.1).
 9. **Open disagreements**:
    - From g02.E036: none; 1 Sam 9:16 «וְהוֹשִׁיעַ אֶת־עַמִּי מִיַּד פְּלִשְׁתִּים» takes up the saving "from the hand of the Philistines" that Samson only began; the king as saviour is in U0187.
    - From g03's entry 31.1: none.
-   - Judged by g05 only, and not in the writer's batch: g05 judged G05-104 (U0449, Deliverance by YHWH) the same idea as g02.E036, since 2 Kgs 13:5 «וַיִּתֵּן יְהוָה לְיִשְׂרָאֵל מוֹשִׁיעַ» and 14:27 are in the words of Judg 2:16; 3:9, with the doubt that G05-104 also holds YHWH's direct deliverance of Jerusalem (2 Kgs 19), so that the council may judge it broader. g02 did not judge the pair.
+   - Judged by that member only (g05), and not in the writer's batch: g05 judged G05-104 (U0449, Deliverance by YHWH) the same idea as g02.E036, since 2 Kgs 13:5 «וַיִּתֵּן יְהוָה לְיִשְׂרָאֵל מוֹשִׁיעַ» and 14:27 are in the words of Judg 2:16; 3:9, with the doubt that G05-104 also holds YHWH's direct deliverance of Jerusalem (2 Kgs 19), so that the council may judge it broader. g02 did not judge the pair.
    - The writer's reading: the members agreed this pair, and it stands; but Obad 21 is one verse about saviours to come on Mount Zion, and the tie to the judges rests on the shared pairing of מוֹשִׁיעַ and שָׁפַט, which the Obadiah record itself keeps as an observation, not a link. Whether the text shows the authors returning to one idea here, or two uses of the same words, is for the director.
 
 ### U0153. The release in the seventh year
@@ -565,11 +584,14 @@ These entries are part of the one list of concepts. Each entry is one unit of th
 2. **Description**: At the end of every seven years the creditor releases his brother's debt in YHWH's release, and the year of release is the time of the public reading of the Torah.
 3. **Original terms**: šəmiṭṭâ (שְׁמִטָּה, "release", Deut 15:1-2, 9; 31:10); miqqēṣ šeḇaʿ-šānîm (מִקֵּץ שֶׁבַע־שָׁנִים, "at the end of seven years", Deut 15:1; 31:10); kî-qārāʾ šəmiṭṭâ la-YHWH (כִּי־קָרָא שְׁמִטָּה לַיהוָה, "for YHWH's release has been proclaimed", Deut 15:2).
 4. **Includes and excludes**: Includes Deut 15:1-3, 9; 31:10. Excludes the release of servants after six years (15:12) and the land's fallow year.
-5. **Belongs to**: U0092 (Provision for the poor and the brother who grows poor), from g02.E039 (g02.E038; the record: part of it).
-6. **Contains**: none recorded.
-7. **Books**: Deuteronomy.
+5. **Belongs to**: U0092 (Provision for the poor and the brother who grows poor) [recorded: g02.E039]; U0170 (The brother: the fellow Israelite, not to be oppressed or enslaved) [one member: g07.E11].
+6. **Contains**: None.
+7. **Books**: Deuteronomy
 8. **Merged records**: Deut.concept.41 (g02.E039).
-9. **Open disagreements**: none recorded by g02.E039, and the batch file gives none.
+9. **Open disagreements**:
+   - None recorded by g02.E039 within its book.
+   - With U0170 (The brother: the fellow Israelite, not to be oppressed or enslaved), for g07.E11 (The brother: no oppression or enslavement), judged by that member only: g07 judged g07.E11 broader than g02.E039, since Neh 10:32 «וְנִטֹּשׁ אֶת־הַשָּׁנָה הַשְּׁבִיעִית וּמַשָּׁא כָל־יָד» joins the fallow of Exod 23:11 «וּנְטַשְׁתָּהּ» with the release of the debt of Deut 15:2 «שָׁמוֹט כָּל־בַּעַל מַשֵּׁה יָדוֹ», and with Neh 5:10-11 this release is one part of g07.E11, with the doubt that g02.E039 also makes the year of release the time of the reading of the Torah (Deut 31:10), which g07.E11 does not include; g02 did not judge the pair.
+   - g02.E039 records its place beneath U0092 in its own Belongs to field (g02.E038; the record: part of it).
 
 ### U0154. The harvest left for the poor, the stranger and the widow
 
@@ -577,21 +599,23 @@ These entries are part of the one list of concepts. Each entry is one unit of th
 2. **Description**: The harvest law leaves gleanings for the poor, the stranger and the widow, and Ruth gleans under it while Boaz gives beyond what it requires.
 3. **Original terms**: lāqaṭ (לָקַט, "glean"); ʿāzaḇ (עָזַב, "leave", Ruth 2:16); haššibbŏlîm (הַשִּׁבֳּלִים, "the ears of grain", 2:2); hāʿŏmārîm (הָעֳמָרִים, "the sheaves", 2:7, 15); qāṣîr (קָצִיר, "harvest", 2:23).
 4. **Includes and excludes**: Includes Ruth 2:2-3, 7, 15-16, 23. Excludes hired labour and wages.
-5. **Belongs to**: U0092 (Provision for the poor and the brother who grows poor), by agreed relation and from g02.E040 (g02.E038, which names the gleanings and the forgotten sheaf for the sojourner, the fatherless and the widow, Deut 24:19-21).
-6. **Contains**: none recorded.
-7. **Books**: Ruth.
+5. **Belongs to**: U0092 (Provision for the poor and the brother who grows poor) [agreed].
+6. **Contains**: None.
+7. **Books**: Ruth
 8. **Merged records**: Ruth.P3.concept.13 (g02.E040).
-9. **Open disagreements**: From g02.E040: the Ruth record takes the law from Lev 19:9-10 and 23:22 by link and treats Deut 24:19 only as an observation; g02's placement under the Deuteronomy concept rests on Deut 24:19-21 being among the passages that Deut.concept.15 names. Whether Ruth's gleaning belongs to that concept or to a concept of the Leviticus law is left open. The batch file gives no other disagreement.
+9. **Open disagreements**:
+   - From g02.E040: the Ruth record takes the law from Lev 19:9-10 and 23:22 by link and treats Deut 24:19 only as an observation; g02's placement under the Deuteronomy concept rests on Deut 24:19-21 being among the passages that Deut.concept.15 names. Whether Ruth's gleaning belongs to that concept or to a concept of the Leviticus law is left open. The batch file gives no other disagreement.
+   - g02.E040 also records its place beneath U0092 in its own Belongs to field: g02.E038 names the gleanings and the forgotten sheaf for the sojourner, the fatherless and the widow (Deut 24:19-21).
 
 ### U0155. The heart before YHWH: circumcised or stubborn, whole or turned
 
-1. **Name**: The heart (לֵבָב / לֵב, lēḇāḇ / lēḇ); "circumcise the foreskin of your heart" (וּמַלְתֶּם אֵת עָרְלַת לְבַבְכֶם, Deut 10:16); "YHWH your God will circumcise your heart" (וּמָל יְהוָה אֱלֹהֶיךָ אֶת־לְבָבְךָ, Deut 30:6); "the heart is more deceitful than all things" (עָקֹב הַלֵּב מִכֹּל, Jer 17:9); "your heart whole with YHWH" (לְבַבְכֶם שָׁלֵם עִם יְהוָה, 1 Kgs 8:61).
+1. **Name**: The heart (לֵבָב / לֵב, lēḇāḇ / lēḇ); "circumcise the foreskin of your heart" (וּמַלְתֶּם אֵת עָרְלַת לְבַבְכֶם, Deut 10:16); "YHWH thy God will circumcise thine heart" (וּמָל יְהוָה אֱלֹהֶיךָ אֶת־לְבָבְךָ, Deut 30:6); "the heart is more deceitful than all things" (עָקֹב הַלֵּב מִכֹּל, Jer 17:9); "your heart whole with YHWH" (לְבַבְכֶם שָׁלֵם עִם יְהוָה, 1 Kgs 8:61).
 2. **Description**: The heart is the seat of love, knowledge and choice toward YHWH; Israel lacks the heart YHWH desires, its heart is stubborn, deceitful and turned after other gods or whole with him, YHWH tests it, he commands it to be circumcised, and he promises to give and circumcise a heart to know, fear and love him.
 3. **Original terms**: lēḇāḇ (לֵבָב, "heart"); ûmaltem ʾēṯ ʿorlaṯ ləḇaḇḵem (Deut 10:16); ûmāl YHWH ʾĕlōheḵā ʾeṯ-ləḇāḇəḵā (Deut 30:6); wəlōʾ-nāṯan YHWH lāḵem lēḇ lāḏaʿaṯ (וְלֹא־נָתַן יְהוָה לָכֶם לֵב לָדַעַת, "YHWH has not given you a heart to know", Deut 29:3); šərirûṯ libbām hārāʿ (שְׁרִרוּת לִבָּם הָרָע, "the stubbornness of their evil heart", Jer 7:24); ʿāqōḇ hallēḇ mikkōl (Jer 17:9); lēḇ sôrēr ûmôreh (לֵב סוֹרֵר וּמוֹרֶה, "a stubborn and rebellious heart", Jer 5:23); himmōlû la-YHWH wəhāsirû ʿorlôṯ ləḇaḇḵem (הִמֹּלוּ לַיהוָה וְהָסִרוּ עָרְלוֹת לְבַבְכֶם, Jer 4:4); bōḥēn lēḇ (בֹּחֵן לֵב, "who tests the heart", Jer 17:10); ləḇaḇḵem šālēm ʿim YHWH (1 Kgs 8:61); hiṭṭû ʾeṯ-ləḇāḇô ʾaḥărê ʾĕlōhîm ʾăḥērîm (הִטּוּ אֶת־לְבָבוֹ אַחֲרֵי אֱלֹהִים אֲחֵרִים, "they turned his heart after other gods", 1 Kgs 11:4); nāṭâ ləḇāḇô mēʿim YHWH (נָטָה לְבָבוֹ מֵעִם יְהוָה, "his heart turned from YHWH", 1 Kgs 11:9).
 4. **Includes and excludes**: Includes Deut 5:29; 6:5-6; 8:2; 10:16; 29:3; 30:6, 14; the heart as the seat of the people's turning from YHWH, its stubbornness and deceit (Jer 7:24; 17:1, 9); YHWH who tests the heart (Jer 17:10; 1 Kgs 8:39); the heart whole with YHWH or turned by foreign wives (1 Kgs 8:58-61; 11:2-9; 15:3, 14); the call to circumcise the heart and the promise of a heart given to know and fear him (Jer 4:4; 24:7; 32:39-40). Excludes the heart as feeling only, outward circumcision as such, the new heart and new spirit of Ezekiel (U0409; G05-021), and idols set up in the heart (U0399; G05-005). g02 keeps YHWH's looking on the heart (U0106; g02.E099) apart as YHWH's judgement of a man by the heart, while G05-031 includes YHWH's testing of the heart; the entries differ here.
-5. **Belongs to**: none recorded.
-6. **Contains**: U0409 (The new heart and new spirit) and U0451 (The whole and willing heart), by agreed relation; U0409 also from G05-031, which wrote G05-021 under G05-020 (U0408, The new and everlasting covenant).
-7. **Books**: Deuteronomy, Jeremiah, 1 Kings.
+5. **Belongs to**: None.
+6. **Contains**: U0409 (The new heart and new spirit) [agreed]; U0451 (The whole and willing heart) [agreed]; U0106 (YHWH sees all and tests the heart) [disputed: g01-107, g03-weighs and G05-031].
+7. **Books**: Deuteronomy, Jeremiah, 1 Kings
 8. **Merged records**: Deut.concept.18 (g02.E042); Jer.P3.concept.06, 1Kgs.P3.concept.11 (G05-031).
 9. **Open disagreements**:
    - From g02.E042: Deut.ho.16 (the order of Deut 30:2 and 30:6) bears on it; YHWH looks on the heart (U0106) is related but kept apart.
@@ -599,7 +623,8 @@ These entries are part of the one list of concepts. Each entry is one unit of th
    - With U0106 (YHWH sees all and tests the heart), for g01-107: g01 judged g01-107 narrower than G05-031, the heart in all its states including YHWH's testing (Jer 17:10 «חֹקֵר לֵב בֹּחֵן כְּלָיוֹת», the words of Ps 7:10; 1 Kgs 8:39); g05 judged them related but distinct: the testing is the same idea at both ends, but each entry holds it as one part of a different whole, and g05 records the overlap rather than a containment.
    - With U0106, for g03's entry 18 (YHWH weighs the heart): g03 judged its entry narrower, since Jer 17:10 joins testing to repayment as Prov 24:12 does; g05 judged them related but distinct, allowing that Jer 17:10 may be judged one idea with g03's entry.
    - With U0829 (The heart, καρδία, as the source of what defiles and of understanding), for g11.061 (The heart of man): g11 judged the same idea as G05-031 (Jer 17:9; Mark 7:21; 3:5; 12:30); g05 judged them related but distinct, as with g10's E112.
-   - Judged by g11 only, and not in the writer's batch: g11 judged g11.061 (U0829) the same idea as g02.E042, the heart as seat of thought, will and love before God (Deut 6:5; 10:16; Mark 3:5; 6:52; 12:30, quoting Deut 6:5), with the doubt that g02.E042 is defined also by the heart's circumcision by YHWH, which Mark does not have. g02 did not judge the pair.
+   - Judged by that member only (g11), and not in the writer's batch: g11 judged g11.061 (U0829) the same idea as g02.E042, the heart as seat of thought, will and love before God (Deut 6:5; 10:16; Mark 3:5; 6:52; 12:30, quoting Deut 6:5), with the doubt that g02.E042 is defined also by the heart's circumcision by YHWH, which Mark does not have. g02 did not judge the pair.
+   - G05-031 also records U0409 in its own Contains field, and writes it under G05-020 (U0408, The new and everlasting covenant). Related, not placed: G05-029 (U0188, The king under the Torah) names G05-031 as related.
 
 ### U0156. YHWH the Father of his people, who made, carried and disciplines his son
 
