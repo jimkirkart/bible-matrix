@@ -404,3 +404,11 @@ The book opens with the names of Jacob's sons and closes with the glory of YHWH 
 33. Creation taken up: 1.7; 20.11; 31.17; 39.32, 43; 40.33; the dry land in the sea (14.21-22, 29). 
 
 These are candidates; many are not yet tested against the specification (a concept is what the text returns to and connects). Step 8 decides.
+
+## Step 3. The new layer (recorded after reading the matrix's sections, structures and passage boundaries)
+
+I read the matrix's book, chapter and section synopses, its structure records and the list of passage boundaries, and then the records of each passage as I came to them. I found no passage boundary that the wording contradicts. The section list leaves 2.23-25 outside any subsection of S1; I record that as a correction (S17). I raise the Pass 2 observation of the seven speeches of 25-31 to a finding, with my reason (S11). Every quoted span in my records was checked against the edition (WLC/OSHB for the Hebrew, SBLGNT for the Greek) by a script in my scratch folder that only matches wording; Greek of the LXX is quoted from the CCAT text of Rahlfs in the library, converted from beta code by a script that changes only the letters.
+
+Records written: structure 20 (16 findings, 1 correction, 3 observations); expressions 35; titles 18; images 10; referents 26; readings 41.
+
+Things I decided not to record as images: the bush that burns and is not consumed (3.2-3) — the text records the sight and draws no meaning, so I supply none; the lampstand's tree form (25.31-36) — the text describes almonds, buds and branches but says nothing it stands for; the cherubim on the veil as an echo of Gen 3.24 — perceived, not shown by the wording. Each stays an observation in these notes.
