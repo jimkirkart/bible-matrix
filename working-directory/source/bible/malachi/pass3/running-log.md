@@ -29,3 +29,4 @@ Read after my own first reading (notes/2026-12-29-malachi-analyst.md, step 1): `
 19. **Sir 48:10 (Pass 2 notes §8 and §9).** Distinction, as the Luke analyst also drew it: Sirach is not Scripture and is never a link end. Its wording «ἐπιστρέψαι καρδίαν πατρὸς πρὸς υἱὸν καὶ καταστῆσαι φυλὰς Ιακωβ» (Rahlfs Sir 48:10) is an outside reading of Mal 3:23-24 and evidence that, before the New Testament, Elijah's coming was read as a turning of hearts and a restoring of Jacob's tribes (readings.jsonl Mal.rd.18).
 - 2026-12-29 malachi-analyst: step 5 done, word-senses.jsonl 21 records (15 judged, 2 judged with doubt, 4 undecided or partly undecided).
 - 2026-12-29 malachi-analyst: step 6 done, 37 synopsis versions appended (22 passages, 10 sections, 3 chapters, book, book in the whole).
+- 2026-12-29 malachi-analyst: step 7 done, corrections.jsonl 8, handed-on.jsonl 11. Entry 13 above: no queue entry was made on Joel; the Joel analyst had already removed the reversed link.

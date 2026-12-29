@@ -194,3 +194,11 @@ Nothing queued on another book at this step. I prepared an entry asking the Joel
 ## Step 6: synopses
 
 37 new versions appended to synopses.jsonl: 22 passages, 10 sections (S1-S7 of the matrix and the new S8 1:1, S9 1:2-5, S10 3:6-12), 3 chapters, the book, and the book in the whole of Scripture. Earlier versions are kept in pass2/work/synopses.json and prep/matrix.md. Changes in substance from Pass 2: 1:11 no longer asserts a present tense; 2:13-16 states both readings of 2:16; 3:1 does not decide whether the Lord and the messenger of the covenant are one; 1:1 does not decide name or title; each synopsis states what the unit discloses of God and of man.
+
+## Step 7: corrections and handed-on matters
+
+corrections.jsonl, 8 records: the missing sections (S8-S10 added); the claim of Mal.1.11a (present tense asserted); the claim of Mal.2.13a (the Masoretic reading of 2:16 stated as the text's); the claim of Mal.3.1a ('with the messenger of the covenant' makes two persons); the Pass 2 structures without wording; the link Mal.3.1a>L2 removed; the Rom 9:13 note marked unverified (now verified against Rahlfs: Paul drops καί and fronts the object); the direction of Joel.4.18b → Mal 1:3 (reversed; the Joel analyst had already removed the reversed copy). No other field was found in error; passage boundaries, speakers and addressees stand.
+
+handed-on.jsonl, 11 records: ho.1 signatures on the facts; ho.2 Ps 113 direction; ho.3 Ezra/Nehemiah/Esther; ho.4 the messenger, the Lord, the messenger of the covenant and Elijah (John 1:21); ho.5 the text of 2:15-16 (4QXIIa citation needed); ho.6 3:16 and 3:13-15; ho.7 1:11; ho.8 מלאכי name or title; ho.9 1 Pet 2:9 and Luke 1:78; ho.10 love/hate and Rom 9; ho.11 names of link kinds.
+
+Correction to my own running-log entry 13: I wrote that I would queue the removal of the reversed Joel link. I did not queue it, because the Joel analyst had already removed it (see step 4 above).
