@@ -255,3 +255,5 @@ Ideas I considered and left out, with the reason:
 - The earlier analysts' "substitution" as a separate concept: my reading confirms that iniquity is borne by another (10:17; 16:22), recorded under concept 10, but the text does not name substitution, so I have not made it a concept in those terms.
 
 At the close of the book I prayed, with thanksgiving, that the Lord would forgive what I have done amiss in this work, keep from it every error against his word, and use it, under the guidance of his Spirit and in the name of Jesus, to make his holiness and his mercy in atonement known.
+
+Correction to the list above: the line on "substitution" should not attribute the idea to the earlier analysts. It was an idea I considered myself; the reason for leaving it out stands as written.
