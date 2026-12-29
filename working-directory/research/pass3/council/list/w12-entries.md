@@ -1137,14 +1137,14 @@ How to read an entry:
 8. **Merged records**: 2Tim.P3.CN25 (g12 E27).
 9. **Open disagreements**: None recorded, in the first-stage entry or in the joint stage.
 
-### U0903. Desertion by men, and the Lord who stood by
+### U0903. All forsook me, but the Lord stood by me (πάντες με ἐγκατέλιπον ... ὁ δὲ κύριός μοι παρέστη)
 
 1. **Name**: All forsook me, but the Lord stood by me (πάντες με ἐγκατέλιπον ... ὁ δὲ κύριός μοι παρέστη).
 2. **Description**: All in Asia turned away from Paul, Demas forsook him, and at his first defence all forsook him, but Onesiphorus was not ashamed of his chain, Luke alone is with him, and the Lord stood by him and strengthened him (2 Tim 1:15-16; 4:10-11, 16-17).
 3. **Original terms**: ἀποστρέφομαι (apostrephomai, "turn away from", 1:15); ἐγκαταλείπω (enkataleipō, "forsake", 4:10, 16); παρίστημι (paristēmi, "stand by", 4:17); μόνος (monos, "alone", 4:11).
 4. **Includes and excludes**: Includes those who turned away from or forsook Paul, those who stayed faithful, and the Lord who stood by him when all forsook him, read with Ps 22 (LXX 21; by the book analyst's links). Excludes apostasy from the faith as such: the desertion named is of Paul.
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: 2 Timothy.
 8. **Merged records**: 2Tim.P3.CN28 (g12 E29).
 9. **Open disagreements**: None recorded, in the first-stage entry or in the joint stage.
@@ -1155,60 +1155,63 @@ How to read an entry:
 2. **Description**: The Lord rescued Paul out of all his persecutions and from the lion's mouth, and he will rescue him from every evil work and save him into his heavenly kingdom (2 Tim 3:11; 4:17-18).
 3. **Original terms**: ῥύομαι (rhyomai, "rescue"); ἐκ στόματος λέοντος (ek stomatos leontos, "from the lion's mouth", 4:17); σῴζω εἰς τὴν βασιλείαν (sōzō eis tēn basileian, "save into the kingdom", 4:18).
 4. **Includes and excludes**: Includes the Lord's rescue of Paul in the past and his coming rescue, which passes through death into the kingdom (with Ps 34:20 and 22:22 LXX). Excludes a promise of rescue from death itself: Paul expects death (2 Tim 4:6). Near it: Christ's keeping the church from the hour of trial (Rev 3:10), which the Revelation record sets with U0916.
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: 2 Timothy.
 8. **Merged records**: 2Tim.P3.CN29 (g12 E30).
 9. **Open disagreements**: None recorded, in the first-stage entry or in the joint stage.
-### U0905. Word-fights, empty talk and foolish disputes refused
+### U0905. Not to fight about words (μὴ λογομαχεῖν); profane empty talk and foolish disputes refused
 
 1. **Name**: Not to fight about words (μὴ λογομαχεῖν); profane empty talk and foolish disputes refused.
 2. **Description**: Timothy is to charge them not to fight about words, to shun profane empty talk and to refuse foolish and ignorant disputes, which breed quarrels, because the Lord's servant must not quarrel (2 Tim 2:14, 16, 23-24).
 3. **Original terms**: λογομαχέω (logomacheō, "fight about words", 2:14); βέβηλοι κενοφωνίαι (bebēloi kenophōniai, "profane empty talk", 2:16); μωραὶ καὶ ἀπαίδευτοι ζητήσεις (mōrai kai apaideutoi zētēseis, "foolish and ignorant disputes", 2:23); μάχη, μάχομαι (machē, machomai, "quarrel", 2:23-24); περιΐσταμαι (periistamai, "shun", 2:16); παραιτέομαι (paraiteomai, "refuse", 2:23).
 4. **Includes and excludes**: Includes fighting about words, profane empty talk and foolish disputes, which ruin hearers, advance in ungodliness and breed quarrels; the charge to refuse them; the Lord's servant who must not quarrel. Excludes teaching and correction, which the same passage commands (2 Tim 2:24-25). Near it: Titus 3:9, the same command in the same words, recorded in U0893.
-5. **Belongs to**: U0882 Sound teaching (agreed).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0882 Sound teaching and the other teaching [agreed].
+6. **Contains**: None.
 7. **Books**: 2 Timothy.
 8. **Merged records**: 2Tim.P3.CN34 (g12 E34).
 9. **Open disagreements**:
    - (a) From g12 E34: whether this concept and U0893 Warning and refusing those who teach falsely or divide are one; the support is given under U0893 (a).
 
-### U0906. God our Saviour, and Christ Jesus our Saviour
+### U0906. God our Saviour (ὁ σωτὴρ ἡμῶν θεός), and Christ Jesus our Saviour
 
 1. **Name**: God our Saviour (ὁ σωτὴρ ἡμῶν θεός), and Christ Jesus our Saviour.
 2. **Description**: God our Saviour saved us, and the same title is given to Christ Jesus our Saviour, through whom God poured out the Holy Spirit on us, in the one work of saving (Titus 1:3-4; 2:10, 13; 3:4-6).
 3. **Original terms**: σωτήρ (sōtēr, "Saviour"); ὁ σωτὴρ ἡμῶν θεός (ho sōtēr hēmōn theos, "God our Saviour", 1:3; 2:10; 3:4); Χριστὸς Ἰησοῦς ὁ σωτὴρ ἡμῶν (Christos Iēsous ho sōtēr hēmōn, "Christ Jesus our Saviour", 1:4; 3:6); σωτήριος (sōtērios, "bringing salvation", 2:11); σῴζω (sōzō, "save", 3:5); σωτηρία (sōtēria, "salvation").
-4. **Includes and excludes**: Includes God saving his people and Jesus Christ saving them, the title paired in each part of the letter (Titus.struct.2); the grace of God bringing salvation to all men (Titus 2:11). 2 Tim 1:10 also names "our Saviour Christ Jesus", within the record merged into g12 E36 (U0594). Excludes saving in the sense of rescue from bodily danger alone (recorded under U0904), and a saviour other than God and Christ.
-5. **Belongs to**: none recorded.
-6. **Contains**: U0594 The grace of God (g12 entry E35: E36 Saved not by works); U0908 New birth and renewal by the Holy Spirit poured out through Jesus Christ (g12 entry E35: E38); U0606 Christ's giving of Himself for sins (g12 entry E35: E39 Redemption from lawlessness).
-7. **Books**: Titus. (The first-stage entry names 2 Timothy also, through its narrower entry E36, now in U0594.)
+4. **Includes and excludes**: Includes God saving his people and Jesus Christ saving them, the title paired in each part of the letter (Titus.struct.2); the grace of God bringing salvation to all men (Titus 2:11). 2 Tim 1:10 also names "our Saviour Christ Jesus", within the record merged into g12 E36 (U0594); for that reason the first-stage entry g12 E35 names 2 Timothy among its books through E36, though no 2 Timothy record is merged in this unit. Excludes saving in the sense of rescue from bodily danger alone (recorded under U0904), and a saviour other than God and Christ.
+5. **Belongs to**: U0550 Salvation from God [disputed: g11.052 and g08.E133 with g12 E35].
+6. **Contains**: U0594 The grace of God [recorded: g12 E35; g12 E36]; U0908 New birth and renewal by the Holy Spirit poured out through Jesus Christ [recorded: g12 E35; g12 E38]; U0606 Christ's giving of Himself for sins [recorded: g12 E35; g12 E39].
+7. **Books**: Titus.
 8. **Merged records**: Titus.concept.1 (g12 E35).
 9. **Open disagreements**:
    - (a) From g12 E35: Titus 2:13, one person or two (Titus.handon.2).
    - (b) With U0550 Salvation from God, through its entry g11.052 Salvation, and God our Saviour. g12 judged them the same idea: the same author names God our Saviour who wills all men to be saved (1 Tim 2:3-4 τοῦ σωτῆρος ἡμῶν θεοῦ, ὃς πάντας ἀνθρώπους θέλει σωθῆναι; 1:1; 4:10 ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων; Titus 1:3; 2:10-11; 3:4); g12 noted that Titus gives the title also to Christ in each part (1:4; 2:13; 3:6) while 1 Timothy gives it to God alone, and that g11.052 merges Mark and Acts, which do not use the title of God. g11 judged its entry broader: g11.052 holds the same title (1 Tim 2:3; 1:1; 4:10) within salvation as a whole; g11 noted that g12 may judge the same idea since this unit also speaks of the one work of saving.
    - (c) With U0659 God the only Saviour, able to keep and to present blameless (g08.E85). g12 judged them the same idea: the same title of God (Jude 25 μόνῳ θεῷ σωτῆρι ἡμῶν διὰ Ἰησοῦ Χριστοῦ τοῦ κυρίου ἡμῶν; Titus 3:4-6 τοῦ σωτῆρος ἡμῶν θεοῦ ... διὰ Ἰησοῦ Χριστοῦ τοῦ σωτῆρος ἡμῶν); g12 noted that Jude does not name Christ Saviour and that g08.E85 is defined by God's power to keep and present blameless. g08 judged them related but distinct: the title is shared, but g08's concept is God's power to keep and present, to which the title is joined in the doxology; g08 noted that if the title is taken as the concept, its entry is narrower.
+   - (d) With U0550 Salvation from God, through its entry g08.E133. g08 judged them related but distinct: the giver of salvation in both (Heb 5:9 αἴτιος σωτηρίας αἰωνίου; 2:10; Titus 1:3-4; 2:13), but this unit is the title Saviour given to God and to Christ, which Hebrews does not use. g12 made no judgement of the pair. With (b), this is why the Belongs to field names U0550 as disputed.
 
-### U0907. Grace given before eternal times and manifested now
+### U0907. Grace given before eternal times (πρὸ χρόνων αἰωνίων) and manifested now
 
 1. **Name**: Grace given before eternal times (πρὸ χρόνων αἰωνίων) and manifested now.
 2. **Description**: God's grace was given us in Christ Jesus before eternal times and has now been made manifest through the appearing of our Saviour Christ Jesus (2 Tim 1:9-10).
 3. **Original terms**: πρὸ χρόνων αἰωνίων (pro chronōn aiōniōn, "before eternal times"); φανερόω (phaneroō, "make manifest"); νῦν (nyn, "now").
 4. **Includes and excludes**: Includes God's grace given before the ages and now made manifest by the appearing of Christ (with Eph 3:11). Excludes a grace that comes into being only at the appearing. Near it: Titus 1:2-3 states the same pattern of the promise of eternal life ("before eternal times ... manifested at its own time"), which the Titus records place in g12's E13, E11 and E18 (U0580, U0542, U0352); Rom 16:25-26, which the project's text of Romans lacks (2Tim.P3.H07; Titus.handon.4).
-5. **Belongs to**: U0594 The grace of God (g12 entry E37: E36 Saved not by works).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0594 The grace of God [disputed: g12 E37; g12 E36; g07.E110 and g11.053 with g12 E37].
+6. **Contains**: None.
 7. **Books**: 2 Timothy.
 8. **Merged records**: 2Tim.P3.CN06 (g12 E37).
 9. **Open disagreements**:
    - (a) With U0758 The mystery hidden from the ages and now made known (g10 E40). g12 judged them the same idea: the same author names God's purpose kept before the ages and now made manifest (2 Tim 1:9-10 πρὸ χρόνων αἰωνίων, φανερωθεῖσαν δὲ νῦν; Col 1:26 τὸ μυστήριον τὸ ἀποκεκρυμμένον ἀπὸ τῶν αἰώνων ... νῦν δὲ ἐφανερώθη; Titus 1:2-3); g12 noted that 2 Timothy names grace given and Colossians a mystery hidden, and that Rom 16:25-26, the closest wording, is lacking from the project's text of Romans (2Tim.P3.H07; Titus.handon.4). g10 recorded no judgement of the pair.
    - (b) With U0584, through its entry g10 E15 God's purpose by election, before the ages, carried out in Christ. g12 judged them related but distinct: the same author on God's own purpose before the ages, not from works (2 Tim 1:9 κατὰ ἰδίαν πρόθεσιν καὶ χάριν, τὴν δοθεῖσαν ἡμῖν ἐν Χριστῷ Ἰησοῦ πρὸ χρόνων αἰωνίων; Eph 1:4; 1:11; Rom 8:28), but E15 is election and this unit is grace given then and manifested now; g12 noted that if the two are judged one, this unit would be narrower. g10 judged them the same idea: God's purpose and grace given before the ages and now made manifest, in the same words (Eph 3:11 κατὰ πρόθεσιν τῶν αἰώνων ἣν ἐποίησεν ἐν τῷ Χριστῷ Ἰησοῦ; 1:4; Rom 8:28; 2 Tim 1:9-10), with g12 itself naming Eph 3:11; g10 noted that the "made manifest now" side is also its E40 (U0758), and that g12 may judge this unit nearer E40.
-### U0908. The washing of regeneration and renewal by the Holy Spirit, poured out through Jesus Christ
+   - (c) With U0594 The grace of God, through its entry g09 32 The grace (χάρις) of God and of the Lord Jesus Christ. g09 judged its entry broader: this unit is one statement of God's grace in Christ, with grace given in Christ Jesus at both ends (2 Tim 1:9 κατὰ ἰδίαν πρόθεσιν καὶ χάριν, τὴν δοθεῖσαν ἡμῖν ἐν Χριστῷ Ἰησοῦ πρὸ χρόνων αἰωνίων; 1 Cor 1:4 ἐπὶ τῇ χάριτι τοῦ θεοῦ τῇ δοθείσῃ ὑμῖν ἐν Χριστῷ Ἰησοῦ). g12 made no judgement of the pair. Judged by that member only. This judgement agrees with the relation g12 E37 records.
+   - (d) With U0594 The grace of God, through its entries g07.E110 and g11.053. g07 judged g07.E110 and g12 E37 related but distinct: 2 Tim 1:9-10 is near 1 Pet 1:10, 20, but this unit is grace given before the ages and g07.E110 grace in all its uses in 1 Peter. g11 judged g11.053 and g12 E37 related but distinct: the same grace, but this unit is defined by its giving before eternal times and its manifestation; g11 noted that it could be judged broader. g12 made no judgement of either pair. These are why the Belongs to field names U0594 as disputed though g12 E37 and g12 E36 record it.
+### U0908. The washing of regeneration (λουτρὸν παλιγγενεσίας) and renewing of the Holy Spirit, shed on us through Jesus Christ
 
-1. **Name**: The washing of regeneration (λουτρὸν παλιγγενεσίας) and renewal by the Holy Spirit, poured out through Jesus Christ.
-2. **Description**: God saved us through the washing of regeneration and renewal by the Holy Spirit, whom he poured out on us richly through Jesus Christ our Saviour (Titus 3:5-6).
-3. **Original terms**: λουτρὸν παλιγγενεσίας (loutron palingenesias, "washing of regeneration"); ἀνακαίνωσις πνεύματος ἁγίου (anakainōsis pneumatos hagiou, "renewal by the Holy Spirit"); ἐκχέω (ekcheō, "pour out"); πλουσίως (plousiōs, "richly").
+1. **Name**: The washing of regeneration (λουτρὸν παλιγγενεσίας) and renewing of the Holy Spirit, shed on us through Jesus Christ.
+2. **Description**: God saved us by the washing of regeneration and renewing of the Holy Spirit, which he shed on us abundantly through Jesus Christ our Saviour (Titus 3:5-6).
+3. **Original terms**: λουτρὸν παλιγγενεσίας (loutron palingenesias, "washing of regeneration"); ἀνακαίνωσις πνεύματος ἁγίου (anakainōsis pneumatos hagiou, "renewing of the Holy Spirit"); ἐκχέω (ekcheō, "pour out"); πλουσίως (plousiōs, "richly").
 4. **Includes and excludes**: Includes the Spirit as the means of salvation and the gift that leads to the inheritance; the outpouring of Joel 3:1 LXX taken up (by the book analyst's link). Excludes the renewal of the world (Matt 19:28), another sense of παλιγγενεσία; and any claim that the text names baptism. Near it: the Spirit who dwells in us (2 Tim 1:14, U0891).
-5. **Belongs to**: U0906 God our Saviour, and Christ Jesus our Saviour (g12 entry E38: E35).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0906 God our Saviour, and Christ Jesus our Saviour [recorded: g12 E38; g12 E35].
+6. **Contains**: None.
 7. **Books**: Titus.
 8. **Merged records**: Titus.concept.7 (g12 E38).
 9. **Open disagreements**:
@@ -1217,38 +1220,39 @@ How to read an entry:
    - (c) With U0536, through its entry g07.E39 Begotten by God through the word. g12 judged them related but distinct: God's begetting anew by his mercy (1 Pet 1:3 ὁ κατὰ τὸ πολὺ αὐτοῦ ἔλεος ἀναγεννήσας ἡμᾶς; Titus 3:5 κατὰ τὸ αὐτοῦ ἔλεος ἔσωσεν ἡμᾶς διὰ λουτροῦ παλιγγενεσίας), but 1 Peter names the word and the resurrection as the means, Titus the washing and the Spirit. g07 judged them the same idea: Titus 3:5 joins mercy and new birth, as 1 Pet 1:3; g07 noted the same difference of means.
    - Views (b) and (c) amount to the question whether this unit is one with U0536, belongs to it, or stands beside it.
 
-### U0909. Self-control (σώφρων and its kin)
+### U0909. Self-control (σώφρων and its kin: σωφρονέω, σωφρονίζω, σωφρόνως)
 
 1. **Name**: Self-control (σώφρων and its kin: σωφρονέω, σωφρονίζω, σωφρόνως).
 2. **Description**: Self-control is asked of the overseer, of older men, of young women and of younger men, and the grace of God trains all believers to live self-controlled in the present age (Titus 1:8; 2:2, 4-6, 12).
 3. **Original terms**: σώφρων (sōphrōn, "self-controlled, sober-minded"); σωφρονέω (sōphroneō, "be self-controlled", 2:6); σωφρονίζω (sōphronizō, "train in self-control", 2:4); σωφρόνως (sōphronōs, "with self-control", 2:12).
 4. **Includes and excludes**: Includes mastery of desires and sober judgement, asked in the instructions and trained by grace in the ground (Titus.struct.8). Excludes a self-control set against God's grace or achieved without it. Near it: the spirit of σωφρονισμός God gave (2 Tim 1:7), recorded under U0891.
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: U0736 Growth: supplying faith with virtue [one member: g09 36].
+6. **Contains**: None.
 7. **Books**: Titus.
 8. **Merged records**: Titus.concept.14 (g12 E44).
-9. **Open disagreements**: None recorded, in the first-stage entry or in the joint stage.
+9. **Open disagreements**:
+   - (a) With U0736 Growth: supplying faith with virtue (g09 36). g09 judged its entry broader: growth through a chain of virtues, of which self-control is one (Titus 2:12 σωφρόνως καὶ δικαίως καὶ εὐσεβῶς ζήσωμεν; 2 Pet 1:6 ἐν δὲ τῇ γνώσει τὴν ἐγκράτειαν); g09 noted that this unit's word is σωφροσύνη and its own ἐγκράτεια, so that if the words are held as two ideas the relation is "related but distinct". g12 made no judgement of the pair. Judged by that member only.
 
-### U0910. The elder, the overseer as God's steward
+### U0910. The elder (πρεσβύτερος), the overseer (ἐπίσκοπος) as God's steward (θεοῦ οἰκονόμος)
 
 1. **Name**: The elder (πρεσβύτερος), the overseer (ἐπίσκοπος) as God's steward (θεοῦ οἰκονόμος).
 2. **Description**: Titus is to appoint elders in every city, for the overseer must be blameless as God's steward, ruling his own household well and holding to the faithful word (Titus 1:5-9).
 3. **Original terms**: πρεσβύτεροι (presbyteroi, "elders", 1:5); ὁ ἐπίσκοπος (ho episkopos, "the overseer", 1:7); θεοῦ οἰκονόμος (theou oikonomos, "God's steward", 1:7); ἀνέγκλητος (anenklētos, "blameless", 1:6-7).
 4. **Includes and excludes**: Includes men appointed in each church to oversee it as stewards of God's household, with the qualifications that repeat 1 Tim 3:1-7 (by the book analyst's link), set against the opponent (Titus.struct.5). Excludes leadership resting on age alone (πρεσβύτας at Titus 2:2 is the plain sense of age). Near it: the faithful men who will teach others (2 Tim 2:2, U0885).
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: Titus.
 8. **Merged records**: Titus.concept.17 (g12 E47).
 9. **Open disagreements**: None recorded, in the first-stage entry or in the joint stage.
 
-### U0911. The kindness and love for man of God, as the pattern for gentleness toward all men
+### U0911. The kindness (χρηστότης) and love for man (φιλανθρωπία) of God our Saviour
 
 1. **Name**: The kindness (χρηστότης) and love for man (φιλανθρωπία) of God our Saviour.
-2. **Description**: The grace of God has appeared bringing salvation to all men, and the kindness and love for man of God our Saviour appeared, so that believers are to show all gentleness to all men (Titus 2:11; 3:2, 4).
+2. **Description**: The grace of God that brings salvation has appeared to all men, and the kindness and love for man of God our Saviour appeared, so that believers are to show all gentleness to all men (Titus 2:11; 3:2, 4).
 3. **Original terms**: χρηστότης (chrēstotēs, "kindness", 3:4); φιλανθρωπία (philanthrōpia, "love for mankind", 3:4); πρὸς πάντας ἀνθρώπους (pros pantas anthrōpous, "toward all men", 3:2); πᾶσιν ἀνθρώποις (pasin anthrōpois, "to all men", 2:11).
 4. **Includes and excludes**: Includes God's kindness to mankind when they were hateful, and the believers' gentleness to all men for the same reason (the γάρ of Titus 3:3); the Titus record notes that in the usage of the period φιλανθρωπία is a sovereign's benevolence. Excludes benevolence toward one's own group alone.
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: Titus.
 8. **Merged records**: Titus.concept.19 (g12 E49).
 9. **Open disagreements**: None recorded, in the first-stage entry or in the joint stage.
@@ -1258,8 +1262,8 @@ How to read an entry:
 2. **Description**: Christ Jesus, who will judge the living and the dead, will appear with his kingdom, those who endure will reign with him, and the Lord will save Paul into his heavenly kingdom (2 Tim 4:1, 18; 2:12).
 3. **Original terms**: ἡ βασιλεία αὐτοῦ (hē basileia autou, "his kingdom", 4:1); ἡ βασιλεία αὐτοῦ ἡ ἐπουράνιος (hē basileia autou hē epouranios, "his heavenly kingdom", 4:18); συμβασιλεύω (symbasileuō, "reign with", 2:12).
 4. **Includes and excludes**: Includes Christ's kingdom joined with his appearing; the reign of those who endure with him; the heavenly kingdom into which the Lord will save Paul (with Acts 14:22). Excludes earthly rule.
-5. **Belongs to**: U0093 YHWH reigns: the kingship of YHWH (g12 entry E51: E50 The throne and reign of God, as g12 proposed, because the Revelation record includes the kingdom of the world becoming "our Lord's and his Christ's", Rev 11:15).
-6. **Contains**: U0804 Union with Christ in his death, burial, resurrection and appearing (g12 entry E51: E52 Living and reigning with Christ).
+5. **Belongs to**: U0093 YHWH reigns: the kingship of YHWH [recorded: g12 E51; g12 E50]; U0548 The kingdom of God [disputed: g09 24 with g12 E51].
+6. **Contains**: U0804 Union with Christ in his death, burial, resurrection and appearing [recorded: g12 E51; g12 E52].
 7. **Books**: 2 Timothy.
 8. **Merged records**: 2Tim.P3.CN27 (g12 E51).
 9. **Open disagreements**:
@@ -1267,109 +1271,112 @@ How to read an entry:
    - (b) With U0548 The kingdom of God, through its entry g09 24 The kingdom of God and of Christ. g12 judged them the same idea: the kingdom of God and of Christ, eternal and heavenly, into which believers are brought and for which they suffer (2 Tim 4:18 σώσει εἰς τὴν βασιλείαν αὐτοῦ τὴν ἐπουράνιον; 4:1; 2 Pet 1:11; 1 Cor 15:24; 2 Thess 1:5); g12 noted that g09 24 joins the kingdom of God and of Christ in one entry, while this unit keeps open whether it is narrower than the reign of God. g09 judged its entry broader: the kingdom of God and of Christ contains the kingdom of Christ joined to his appearing, with entry into Christ's eternal or heavenly kingdom at both ends (2 Tim 4:18, 1; 2 Pet 1:11); g09 noted that if the kingdom of God and of Christ is held as one, the two are the same idea.
    - (c) With U0825 Transfer from the dominion of darkness into the kingdom of the Son (g10 E104). g12 judged them the same idea: the same author on the Lord's rescue into the kingdom of the Son (Col 1:13 ὃς ἐρρύσατο ἡμᾶς ἐκ τῆς ἐξουσίας τοῦ σκότους καὶ μετέστησεν εἰς τὴν βασιλείαν τοῦ υἱοῦ τῆς ἀγάπης αὐτοῦ; 2 Tim 4:18 ῥύσεταί με ὁ κύριος ... καὶ σώσει εἰς τὴν βασιλείαν αὐτοῦ τὴν ἐπουράνιον); g12 noted that Colossians speaks of the transfer as done (aorist) and 2 Timothy of the saving into it as to come (future). g10 recorded no judgement of the pair.
 
-### U0913. The slain Lamb (τὸ ἀρνίον) who conquers
+### U0913. The Lamb (τὸ ἀρνίον) standing as slain, who conquers
 
 1. **Name**: The Lamb (τὸ ἀρνίον) standing as slain, who conquers.
 2. **Description**: The Lamb standing as slain, who alone is worthy to open the scroll because he was slain and by his blood bought for God people from every tribe and tongue, conquers and shares the throne and the worship of God (Rev 5:6-10; 17:14; 22:1).
 3. **Original terms**: ἀρνίον (arnion, "lamb"); ὡς ἐσφαγμένον (hōs esphagmenon, "as slain", 5:6); σφάζω (sphazō, "slay"); ἀγοράζω (agorazō, "buy", 5:9); τὸ αἷμα τοῦ ἀρνίου (to haima tou arniou, "the blood of the Lamb", 7:14); νικάω (nikaō, "conquer", 17:14).
 4. **Includes and excludes**: Includes Christ as the Lamb standing as slain; his death as the price by which he bought a people for God; his conquest, which is his death and resurrection, and his victory over the kings; his sharing of the throne and of worship with God; the robes washed in his blood (Rev 7:14; 22:14). Excludes the lamb-like horns of the second beast (13:11), and Christ's other titles except where the text joins them to the Lamb (5:5-6).
-5. **Belongs to**: none recorded.
-6. **Contains**: U0606 Christ's giving of Himself for sins (g12 entry E53: E39 Redemption from lawlessness by Christ's self-giving, written in full by g12 under E35; proposed by g12 and kept open there).
+5. **Belongs to**: None.
+6. **Contains**: U0606 Christ's giving of Himself for sins [disputed: g12 E53; g12 E39; g08.E21 with g12 E53]; U0753 Bought with a price [one member: g09 53.1].
 7. **Books**: Revelation.
 8. **Merged records**: Rev.P3.CON02 (g12 E53).
 9. **Open disagreements**:
    - (a) From g12 E53: the background of the Lamb: Jer 11:19 (ἀρνίον), Isa 53:7 (ἀμνός) or the Passover of Exod 12 (Rev.P3.H18); the analyst chooses none.
    - (b) From g12 E53: the placing of g12 E39 (in U0606) beneath this unit was proposed by g12 and kept open in g12's E39.
-   - (c) This unit lies near U0865 The Lamb of God and the Passover (John's ἀμνός); no member judged the pair in the joint stage, and the words differ.
+   - (c) With U0865 The Lamb of God and the Passover (John's ἀμνός). g12 and g11 both judged g12.E53 and g11.083 related but distinct, and the words differ; the support of each is given under U0865 (d).
+   - (d) With U0753 Bought with a price (g09 53.1). g09 judged its entry narrower: this unit holds the Lamb's death as the price by which he bought a people for God, and g09 53.1 is that purchase and the belonging that follows, with ἀγοράζω of the purchase of people at both ends (1 Cor 6:19-20 ἠγοράσθητε γὰρ τιμῆς; Rev 5:9 ὅτι ἐσφάγης καὶ ἠγόρασας τῷ θεῷ ἐν τῷ αἵματί σου); g09 noted that its entry does not name the price and that, if the Lamb is kept apart, the purchase in this unit and g09 53.1 are the same idea. g12 made no judgement of the pair. Judged by that member only.
+   - (e) With U0606 Christ's giving of Himself for sins, through its entry g08.E21. g08 judged them related but distinct: the buying of a people by Christ's death stands in both (Gal 3:13 ἐξηγόρασεν; Rev 5:9 ἠγόρασας), but this unit is compiled on the slain Lamb who conquers and is worthy to open the scroll. g12 made no judgement of the pair. With (b), this is why the Contains field names U0606 as disputed though g12 E53 records it.
 
-### U0914. True and false worship (προσκυνέω): "Worship God"
+### U0914. True and false worship (προσκυνέω): "Worship God" (τῷ θεῷ προσκύνησον)
 
 1. **Name**: True and false worship (προσκυνέω): "Worship God" (τῷ θεῷ προσκύνησον).
 2. **Description**: Heaven and all creation worship God and the Lamb, while the earth worships the dragon, the beast and its image, demons and idols, and when John falls to worship the angel he is told, "Worship God" (Rev 4:10; 5:13-14; 13:4; 9:20; 19:10).
 3. **Original terms**: προσκυνέω (proskyneō, "worship, bow down"); τῷ θεῷ προσκύνησον (tō theō proskynēson, "worship God", 19:10; 22:9); ἡ εἰκὼν τοῦ θηρίου (hē eikōn tou thēriou, "the image of the beast"); τὰ εἴδωλα (ta eidōla, "the idols", 9:20).
 4. **Includes and excludes**: Includes worship given to God and the Lamb in heaven and by all creation; worship wrongly given to the dragon, the beast and its image (with Dan 3:5), to demons and idols, and by John to an angel; deception as the means of false worship (Rev 13:14). Excludes the bowing before the church (3:9), which the text does not present as worship of the church as God; and the seal and the mark as such (U0916).
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: Revelation.
 8. **Merged records**: Rev.P3.CON08 (g12 E54).
 9. **Open disagreements**:
-   - (a) This unit lies near U0832 The worship (προσκυνέω) of Jesus (Matthew), which also sets the worship due to God alone (Matt 4:10) beside worship given to Jesus; no member judged the pair in the joint stage.
-### U0915. The dragon and his beasts as counterfeit of God and the Lamb
+   - (a) With U0832 The worship (προσκυνέω) of Jesus (Matthew), which also sets the worship due to God alone (Matt 4:10) beside worship given to Jesus. g12 and g10 both judged g12.E54 and g10 E118 related but distinct. g12: worship is given to Jesus at both ends (Matt 2:11; 14:33; 28:17; Rev 5:8, 13-14), but E118 is the worship of Jesus on earth and g12.E54 holds it in heaven only as the Lamb's share in God's worship. g10: both set the worship due to God alone against false worship and give worship to the Lamb or to Jesus (Rev 19:10; 5:13-14; 13:4; Matt 4:9-10; 28:9, 17), but whether Matthew means the worship due to God is kept open in E118 itself.
+### U0915. The dragon (ὁ δράκων), the beast and the false prophet, counterfeit of God and the Lamb
 
 1. **Name**: The dragon (ὁ δράκων), the beast and the false prophet, counterfeit of God and the Lamb.
-2. **Description**: The great dragon, the ancient serpent called the Devil and Satan, the deceiver of the whole world, gives his power, throne and authority to the beast from the sea, which has a head as slain and healed and "was and is not", while the beast from the earth has horns like a lamb and speaks as a dragon (Rev 12:9; 13:2-3, 11; 17:8).
+2. **Description**: The great dragon, that old serpent, called the Devil and Satan, which deceives the whole world, gives his power, throne and authority to the beast from the sea, which has a head as slain and healed and "was and is not", while the beast from the earth has horns like a lamb and speaks as a dragon (Rev 12:9; 13:2-3, 11; 17:8).
 3. **Original terms**: ὁ δράκων (ho drakōn, "the dragon"); ὁ ὄφις ὁ ἀρχαῖος (ho ophis ho archaios, "the ancient serpent", 12:9); τὸ θηρίον (to thērion, "the beast"); ὁ ψευδοπροφήτης (ho pseudoprophētēs, "the false prophet"); ὡς ἐσφαγμένην (hōs esphagmenēn, "as slain", 13:3); ἦν καὶ οὐκ ἔστιν (ēn kai ouk estin, "was and is not", 17:8).
 4. **Includes and excludes**: Includes the dragon thrown down and at last cast into the lake of fire; the beast given the dragon's throne and authority, with a head as slain and healed; the beast from the earth, the false prophet; their war on the saints and their end (with Dan 7:24; Gen 3:1). Excludes Babylon, which the text treats as the city the beast carries and destroys (g12's E57, in U0345), though it is joined to them.
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: Revelation.
 8. **Merged records**: Rev.P3.CON09 (g12 E55).
 9. **Open disagreements**:
    - (a) From g12 E55: the number 666 (Rev.P3.H17); the analyst gives no name.
-   - (b) The dragon named "the Devil and Satan" (Rev 12:9) lies near U0541 The devil, the adversary: resisted and overthrown; no member judged the pair in the joint stage.
+   - (b) With U0541 The devil, the adversary: resisted and overthrown, whose entries name the dragon's other name, "the Devil and Satan" (Rev 12:9). g12, g07 and g08 judged the pairs related but distinct both ways: g12 E55 with g07.E49 (the adversary who seeks to devour and is cast down, 1 Pet 5:8; Luke 10:18; Rev 12:4, 9; g07 noted that a director could judge the fall from heaven one idea), and g12 E55 with g08.E61 (the same figure, the deceiver of the whole world, Rev 12:9; 1 John 3:8; 5:19, while g12 E55 is the counterfeit structure of dragon and beasts). g09, g10 and g11 judged g12.E55 related but distinct from their side (g09 16, Satan the deceiver who counterfeits God's work, 2 Cor 11:3, 14; g10 E53, the adversary's rule set against God's, Matt 25:41; Rev 20:10; g11.035, the same adversary named, John 12:31; 8:44), and g12 did not judge those pairs.
 
-### U0916. The seal and name of God against the mark of the beast
+### U0916. The seal of God (ἡ σφραγὶς τοῦ θεοῦ) and his name on the foreheads, against the mark (τὸ χάραγμα) of the beast
 
 1. **Name**: The seal of God (ἡ σφραγὶς τοῦ θεοῦ) and his name on the foreheads, against the mark (τὸ χάραγμα) of the beast.
 2. **Description**: God's servants are sealed on their foreheads before the harm and bear the names of the Lamb and his Father, while the beast causes all to receive a mark on the right hand or forehead, the name of the beast or the number of its name, without which none can buy or sell (Rev 7:3; 14:1; 13:16-17; 22:4).
 3. **Original terms**: ἡ σφραγὶς τοῦ θεοῦ (hē sphragis tou theou, "the seal of God", 9:4); ἐπὶ τῶν μετώπων (epi tōn metōpōn, "on the foreheads"); τὸ χάραγμα (to charagma, "the mark", 13:16); τὸ ὄνομα (to onoma, "the name").
 4. **Includes and excludes**: Includes the sealing of God's servants (with Ezek 9:4); the names on the 144,000 and on God's servants in the city; the beast's mark, name or number. The Revelation record sets God's keeping of his people from the hour of trial (Rev 3:10) with this concept. Excludes the seals of the scroll (5:1-8:1), a different use of σφραγίς. Near it: the seal on God's foundation, "The Lord knows those who are his" (2 Tim 2:19, U0898), which no record joins to this concept.
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: Revelation.
 8. **Merged records**: Rev.P3.CON10 (g12 E56).
 9. **Open disagreements**:
    - (a) From g12 E56: the 144,000 and the great multitude (Rev.P3.H07).
 
-### U0917. Life (ζωή): the tree, the water and the book of life, against the second death
+### U0917. Life (ζωή): the tree of life, the water of life and the book of life, against the second death
 
 1. **Name**: Life (ζωή): the tree of life, the water of life and the book of life, against the second death.
 2. **Description**: To the one who conquers God gives to eat of the tree of life and to the thirsty the water of life freely, and whoever is not found written in the book of life is cast into the lake of fire, which is the second death (Rev 2:7; 21:6; 20:14-15).
 3. **Original terms**: τὸ ξύλον τῆς ζωῆς (to xylon tēs zōēs, "the tree of life"); τὸ ὕδωρ τῆς ζωῆς (to hydōr tēs zōēs, "the water of life"); τὸ βιβλίον / ἡ βίβλος τῆς ζωῆς (to biblion / hē biblos tēs zōēs, "the book of life"); ὁ στέφανος τῆς ζωῆς (ho stephanos tēs zōēs, "the crown of life", 2:10); ὁ θάνατος ὁ δεύτερος (ho thanatos ho deuteros, "the second death").
 4. **Includes and excludes**: Includes the tree of life promised and given (undoing the exclusion of Gen 3:22); the water of life; the book of life in which names are written from the foundation of the world (with Dan 12:1); the crown of life; the first resurrection; the second death, the lake of fire, for those not written. Excludes life as mere survival in the plagues (Rev 9:6).
-5. **Belongs to**: U0745 New heavens and a new earth, in which righteousness dwells (g12 entry E60: E58).
-6. **Contains**: U0813 The book of life (agreed).
+5. **Belongs to**: U0745 New heavens and a new earth, in which righteousness dwells [recorded: g12 E60; g12 E58].
+6. **Contains**: U0813 The book of life [agreed]; U0836 Living water: the gift Jesus gives, which is the Spirit [disputed: g11.005 with g12 E60].
 7. **Books**: Revelation.
 8. **Merged records**: Rev.P3.CON14 (g12 E60).
 9. **Open disagreements**:
    - (a) From g12 E60 (set out in g12's E13): whether this is the same concept as g12's E13, the promise of life, and death made powerless, in 2 Timothy and Titus (now in U0580 This age and the age to come; eternal life inherited). For one: the crown of life for the one faithful to death (Rev 2:10); death no more (21:4) and death cast into the lake of fire (20:14), beside 2 Tim 1:10; "the one who conquers will inherit" (Rev 21:7), beside "heirs" (Titus 3:7). For two: the Revelation record gathers life in the images of the new creation and sets it against the second death, in terms neither letter uses, while the letters speak of life promised and hoped for; and the Revelation record places it within the new creation (U0745).
    - (b) From g12 E60: the first resurrection and the thousand years (Rev.P3.H08).
    - (c) With U0836 Living water: the gift Jesus gives, which is the Spirit (g11.005). g12 judged them related but distinct: the water of life given freely to the thirsty at both ends (John 7:37; 4:14; Rev 21:6; 22:17), but John names the water as the Spirit (7:39) and Revelation does not. g11 judged its entry narrower: the invitation and the image are the same at both ends, and this unit holds also the tree and the book of life, so it is the broader; g11 noted that in Rev 22:17 τὸ πνεῦμα καὶ ἡ νύμφη λέγουσιν· Ἔρχου, and that whether Revelation's water is the same gift is for the concept study.
-### U0918. The exodus as the pattern of judgement and deliverance: "the song of Moses"
+   - (d) With U0580 This age and the age to come; eternal life inherited, through its entry g11.004 Eternal life: life now and in the age to come. g11 judged them the same idea: Revelation's life is the life God gives at the end to the one who conquers (Rev 2:7; 21:6; 2:10), the life of g11.004 completed at the last day (John 6:40, 54) and the life to come (1 Tim 4:8), and John's image of the spring (4:14) stands in Rev 21:6 in the same words, πηγή, ὕδωρ, ζωή; g11 noted that this unit may be judged a narrower form of eternal life, and that Revelation does not use the expression ζωὴ αἰώνιος. g12 made no judgement of the pair. Judged by that member only.
+### U0918. The exodus as the pattern of judgement and deliverance: "the song of Moses" (ἡ ᾠδὴ Μωϋσέως)
 
 1. **Name**: The exodus as the pattern of judgement and deliverance: "the song of Moses" (ἡ ᾠδὴ Μωϋσέως).
 2. **Description**: The plagues of the trumpets and bowls follow the plagues of Egypt, those who conquered the beast sing the song of Moses the servant of God and the song of the Lamb, and the great city is spiritually called Sodom and Egypt (Rev 8:7-12; 16:2-13; 15:3; 11:8).
 3. **Original terms**: Αἴγυπτος (Aigyptos, "Egypt", 11:8); ἡ ᾠδὴ Μωϋσέως (hē ōdē Mōyseōs, "the song of Moses", 15:3); πληγαί (plēgai, "plagues"); αἱ δύο πτέρυγες τοῦ ἀετοῦ (hai dyo pteryges tou aetou, "the two wings of the eagle", 12:14); ἡ σκηνὴ τοῦ μαρτυρίου (hē skēnē tou martyriou, "the tent of witness", 15:5).
 4. **Includes and excludes**: Includes the plagues of Egypt in the trumpets and bowls (blood, hail, darkness, sores, frogs; Exod 7:20); the song by the sea; the eagle's wings (Exod 19:4); the kingdom of priests; the great city called Egypt; the tent of witness. The record states that it shapes the judgements (g12's E12, in U0217) and the kingdom of priests (g12's E52, in U0804). Excludes plagues that the text does not draw from Exodus, such as the locusts' king and the cavalry.
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: U0159 Exile and return [disputed: g04.26.1 with g12 E61].
 7. **Books**: Revelation.
 8. **Merged records**: Rev.P3.CON15 (g12 E61).
 9. **Open disagreements**:
    - (a) From g12 E61: the record states that the exodus shapes the judgements (U0217) and the kingdom of priests (U0804); g12 recorded these as relations of shaping, not of containment, and no Belongs to or Contains is recorded for them.
    - (b) With U0159 The exodus as the pattern of YHWH's redemption: the new exodus and the way (g04.26.1). g12 judged them related but distinct: the exodus recalled as the pattern of what God will do (Mic 7:15 כִּימֵי צֵאתְךָ מֵאֶרֶץ מִצְרָיִם אַרְאֶנּוּ נִפְלָאוֹת; Isa 11:15-16; Rev 15:3 ᾄδουσιν τὴν ᾠδὴν Μωϋσέως; 16:2-13), but g04.26.1 is the new exodus as redemption and return by a way in the wilderness, and this unit is the exodus shaping judgement on the oppressor and the song of the delivered; g12 noted that "pattern" is the analyst's word in both. g04 judged its entry narrower: the exodus as pattern, with its song, in both (Rev 15:3; Isa 11:16; 12:2 כִּי־עָזִּי וְזִמְרָת יָהּ יְהוָה וַיְהִי־לִי לִישׁוּעָה, the song of Exod 15:2 sung after the new going out); g04 noted that this unit holds the exodus as the pattern of judgement as well as deliverance, while g04.26.1 holds only the deliverance and the way, and Revelation does not take up Isaiah's highway.
 
-### U0919. The book as prophecy and the testimony of Jesus
+### U0919. "The words of the prophecy of this book" (οἱ λόγοι τῆς προφητείας τοῦ βιβλίου τούτου) and "the testimony of Jesus" (ἡ μαρτυρία Ἰησοῦ)
 
 1. **Name**: "The words of the prophecy of this book" (οἱ λόγοι τῆς προφητείας τοῦ βιβλίου τούτου) and "the testimony of Jesus" (ἡ μαρτυρία Ἰησοῦ).
 2. **Description**: The book is the words of prophecy that God gave through Jesus Christ and his angel to John, who testified to the word of God and the testimony of Jesus, to be read and kept and not sealed, added to or taken from, for the testimony of Jesus is the spirit of prophecy (Rev 1:1-3; 19:10; 22:10, 18-19).
 3. **Original terms**: ἡ προφητεία (hē prophēteia, "the prophecy"); ἡ μαρτυρία Ἰησοῦ (hē martyria Iēsou, "the testimony of Jesus", 1:2; 19:10); οἱ λόγοι πιστοὶ καὶ ἀληθινοί (hoi logoi pistoi kai alēthinoi, "the words are faithful and true", 22:6); μὴ σφραγίσῃς (mē sphragisēs, "do not seal", 22:10).
 4. **Includes and excludes**: Includes the book as words of prophecy, given by God through Christ and his angel and witnessed by John; the charge not to seal it, against Daniel's sealing (Dan 12:4), and not to add or take away (Deut 4:2); the testimony of Jesus as the spirit of prophecy; the prophets as God's servants; the two witnesses. Excludes false prophecy (Jezebel, the false prophet), recorded in U0915 and in g12's E22 (U0555). Near it: "the word of God" proclaimed and entrusted to the apostle (g12's E18, in U0352), and Scripture God-breathed (g12's E31, in U0559); no record joins them.
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: Revelation.
 8. **Merged records**: Rev.P3.CON16 (g12 E62).
 9. **Open disagreements**:
    - (a) From g12 E62: who the two witnesses are (Rev.P3.H13); the identity of John (Rev.P3.H15).
 
-### U0920. The name of God and of Christ: the first and the last, who is and who was and who is coming
+### U0920. "Who is and who was and who is coming" (ὁ ὢν καὶ ὁ ἦν καὶ ὁ ἐρχόμενος); "Alpha and Omega, the first and the last"
 
-1. **Name**: "Who is and who was and who is coming" (ὁ ὢν καὶ ὁ ἦν καὶ ὁ ἐρχόμενος); "the Alpha and the Omega, the first and the last".
+1. **Name**: "Who is and who was and who is coming" (ὁ ὢν καὶ ὁ ἦν καὶ ὁ ἐρχόμενος); "Alpha and Omega, the first and the last".
 2. **Description**: God is the one who is and who was and who is coming, the Alpha and the Omega, and Christ says of himself that he is the first and the last, the Alpha and the Omega, the beginning and the end (Rev 1:4, 8, 17; 22:13).
 3. **Original terms**: ὁ ὢν καὶ ὁ ἦν καὶ ὁ ἐρχόμενος (ho ōn kai ho ēn kai ho erchomenos, "who is and who was and who is coming", 1:4, 8); τὸ Ἄλφα καὶ τὸ Ὦ (to Alpha kai to Ō, "the Alpha and the Omega", 1:8; 22:13); ὁ πρῶτος καὶ ὁ ἔσχατος (ho prōtos kai ho eschatos, "the first and the last", 1:17; 22:13); ἡ ἀρχὴ καὶ τὸ τέλος (hē archē kai to telos, "the beginning and the end", 22:13).
 4. **Includes and excludes**: Includes the name of God from Exod 3:14 LXX extended through time; its shortening to "who is and who was" once his reign has come (Rev 11:17; 16:5); the titles of the first and the last (Isa 44:6), said both by God and by Christ. Excludes the many other titles of Christ in the messages, recorded in the Revelation titles records. Near it: the title Saviour given both to God and to Christ in Titus (U0906), another giving of one title to both; no record joins them.
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: Revelation.
 8. **Merged records**: Rev.P3.CON17 (g12 E63).
 9. **Open disagreements**: None recorded, in the first-stage entry or in the joint stage.
