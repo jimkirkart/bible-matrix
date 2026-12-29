@@ -143,3 +143,7 @@ Far passages read once for all links that reach them; my notes on each are in th
 ## Step 6. Synopses
 
 15 new versions appended in `synopses.jsonl`: 7 passages, 5 sections, the chapter, the book, and the one-sentence synopsis of the book in the light of the whole. Each records the Pass 2 version it follows. The synopses name the concepts compiled in step 8 by their identifiers.
+
+## Step 7. Corrections and matters handed on
+
+8 corrections in `corrections.jsonl` (speaker of Obad.1.1b; the claims of Obad.1.5b, 1.15a and 1.19a; the status of a matrix structure; two misnamed far verses; the book-in-the-whole synopsis). 13 matters handed on in `handed-on.jsonl`, chief among them the date of Obadiah and the direction of its relations with Jeremiah 49 and Joel (H01), the addressees of 1.16 (H02), the Amos direction (H03), the Psalm 22 link held at the wrong end (H04) and the unsigned fact (H09).
