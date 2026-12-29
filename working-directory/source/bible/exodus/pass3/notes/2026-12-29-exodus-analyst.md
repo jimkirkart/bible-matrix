@@ -418,3 +418,33 @@ Things I decided not to record as images: the bush that burns and is not consume
 I read both ends of all 217 outbound links of Exodus (176 within the book, 41 to Genesis). 181 hold as they stand. The 31 typed "formula" were each retyped by reading (completed); two of them also had the far verse wrong by one (8.5 for 8.6; 22.24 for 22.26). One was corrected (11.1a>L2, to Gen 12.17 and 12.20: plague and sending away). One was completed with a lower certainty (14.10a>L0: the people quote words not found in 5.21). Four were removed: 2.16a>L0 (a type-scene, now an observation, S21), 7.14a>L1 (a refrain already recorded as structure), 18.10b>L1 (a common form of blessing), 18.17b>L0 (two common words). I added 19 links found by reading, among them 20.11 and 31.17 to Gen 2.2-3; 3.12 to Gen 26.3 and 31.3 (אהיה עמך); 3.16 to Gen 50.24; 6.4 to Gen 17.8; 12.48 to Gen 17.10; 32.10 to Gen 12.2; 33.1 to Gen 50.24; 34.6-7 to 20.5-6; 40.34-35 to 24.15-16. The later books that take up Exodus 32 (1 Kgs 12.28; Neh 9.18; Ps 106) already link to it in their matrices, so I queued nothing on them.
 
 Direction to Genesis: the reference of facts gives both books the same years. I took Exodus as the later text because Exodus presents itself as the sequel (1.1-7; 13.19). Handed on as H01.
+
+## Steps 5-7 in brief
+
+Word senses: 22 records (WS01-WS22), each on a word that a link, expression or concept rests on. The lexicon consulted is STEPBible TBESH (CC BY, in the library); it is cited as evidence of the range of a word and never as what decides its sense. Synopses: 500 records, one for each of the 397 passages, 62 sections and subsections (with the proposed S1.5), 40 chapters and the book, appended as Pass 3. Corrections: 7. Handed on: 16.
+
+## Step 8. Concepts, the reread, and the ideas dropped
+
+I compiled 28 concepts (concepts.jsonl, CON01-CON28) from the 33 candidates of step 1. In compiling I merged five candidates into others and added two:
+- murmuring into testing (CON12), because the text joins them (16.4, 8; 17.2, 7);
+- believing into signs (CON08), because the signs are given "that they may believe" (4.5);
+- teaching the children into the Passover (CON11), because each passage that teaches the children (10.2 aside) explains the rite;
+- the messenger into the presence (CON13), because 33.2-3, 14-16 set them side by side; who the messenger is goes to the council (H08);
+- the pattern into the dwelling (CON23);
+- the land into the oath to the fathers (CON03);
+- added: God's provision in the wilderness (CON27), and the priesthood with the people as priests (CON28). Both were in my notes but not in the list of candidates.
+
+I reread the notes against the records. These ideas are dropped, each for the reason given:
+- The kingship of YHWH, as a concept of its own. The book states it once (15.18), and 17.16 only if כס is read as throne. Too little for a concept the book returns to. It is named inside CON10 and CON13 and in the synopses.
+- The twelve springs and seventy palms of Elim (15.27) as tribes and elders. The text draws nothing from the numbers.
+- The sound-play פרע / פרעה (32.25). The text does not mark it.
+- Eden's gold and onyx (Gen 2.11-12) in the stones of the ephod (25.7; 28.9, 20). The words are shared but the text gives no sign of it.
+- The stones of the breastpiece in Ezek 28.13. That belongs to the Ezekiel analyst, and the matrix of Ezekiel already links it.
+- "She saw that he was good" (2.2) as an echo of Gen 1. The phrase is common.
+- God's remembering his covenant (2.24; 6.5) as an echo of Gen 9.15. The covenant named in Exodus is with the fathers, not with Noah.
+- God's relenting (32.14) as an echo of Gen 6.6. The verb is shared, but there is nothing more; the matter is handed on (H07).
+- 34.24 לא יחמד against the tenth word (20.17). Only the verb is shared.
+- The fear of God of the midwives (1.17) as a callback of Gen 42.18. The phrase is common; the concept is recorded (CON25), not a link.
+- Jethro and Melchizedek; the well-scene. Both are recorded as observations (S21, S22) and not as links.
+
+At the close I prayed, giving thanks to God for his word and for the book of his name, his redemption and his dwelling. I asked that he forgive what in this work is mistaken, that nothing in it alter his word, and that he make it serve the knowledge of him in the name of Jesus.
