@@ -467,3 +467,26 @@ The final count for step 4 is 112 links that hold, 144 completed, 23 corrected, 
 For the rare words and the disputed ones I read the Rahlfs Greek (CCAT). That gives ἠπάτησας (20.7), ὑμεῖς ἐστε τὸ λῆμμα (23.33), ἐκκήρυκτον (22.30), ἀνατολή (23.5), ἄφεσις (34.8), ἀποστρέψω τὴν ἀποικίαν (30.3), ἠμέλησα (31.32), κατακυριεύσω (3.14), εἰς εὕρεμα (38.2) and τὸν Εὐφράτην (13.4). The Greek lacks the restoration of fortunes in 29.14. For the use of שׁוּב in the return from exile, I read Baruch 2.30-35 in the Greek, on the Apocrypha branch (read only, through `git show`).
 
 On פְּרָת the text does not decide between the Euphrates and Parah near Anathoth, so both are recorded. On בָּעַלְתִּי the Hebrew and the Greek are recorded side by side, and neither is harmonized to the other.
+
+## Step 6: synopses
+
+I wrote a new synopsis for each of the 403 passages, for 24 section units and for the whole book: 428 records in `synopses.jsonl` (Jer.P3.SYN.001-428). Each is appended as a new version, and the Pass 2 versions are not overwritten. Each synopsis gives the subject and what is said in plain sentences, and I chose each passage's concepts by reading it, not by matching words.
+
+The sections follow the structure records:
+- S1 1.1-3
+- S2 1.4-19
+- S3 2.1-6.30, with S3a and S3b
+- S4 7-10
+- S5 11-13
+- S6 14-17
+- S7 18-20
+- S8 21-24, with S8a and S8b
+- S9 25
+- S10 26-29
+- S11 30-33, with S11a and S11b
+- S12 34-35
+- S13 36-45, with S13a and S13b
+- S14 46-51, with S14a
+- S15 52
+
+I followed the Hebrew order of the chapters (H-09). Where a passage depends on a disputed reading (27.1, 33.14-26, 49.12), the synopsis gives the plain sense of the Masoretic Text, and the matter is set out in the readings or handed-on records.
