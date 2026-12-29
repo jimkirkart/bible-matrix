@@ -132,3 +132,7 @@ Every far end was read in its own context in the compact texts before the link w
 ## Step 5. Senses (2026-12-29)
 
 21 records in word-senses.jsonl. Nine are marked undecided (1:3 «מַכְשֵׁלוֹת», 1:5 «מַלְכָּם», 1:9 «הַדּוֹלֵג עַל־הַמִּפְתָּן», 2:1 «נִכְסָף», 3:1 «מֹרְאָה», 3:8 «לְעַד», 3:10 «עֲתָרַי בַּת־פוּצַי», 3:17 «יַחֲרִישׁ», 3:18, and «הָאָרֶץ» at 1:18 and 3:19), each with the readings that remain open. For the rare words (קשׁשׁ, נכסף, רזה, קפא) the only usage of the period the project holds is the Hebrew Bible itself and the Greek renderings of Zephaniah; the Hebrew of Ben Sira and the Qumran texts are not in the library, and I mark "citation needed" where they would bear. The outside reading of Dr. Michael S. Heiser on «כָּל־אֱלֹהֵי הָאָרֶץ» (2:11) under the Deuteronomy 32 worldview is named as an outside reading; no work of his is held in the library, so I make no claim about what he says of this verse (citation needed).
+
+## Step 6. Synopses (2026-12-29)
+
+New versions written for the 19 passages, the 12 sections and the book (synopses.jsonl, 32 records), each with the Pass 2 version beside it as the previous version. The synopses of Zeph.3.1a and Zeph.3.5a follow the corrected ranges (3.1-3.5; 3.6-3.7). The concept names in the records are those compiled in step 8. The chapter synopses of the matrix are not units of the brief and are not rewritten. The one-sentence synopsis of the book in the light of the whole belongs to the synthesis.
