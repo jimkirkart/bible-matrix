@@ -1,6 +1,6 @@
 # Decisions of the standing council, member d08: one concept or two
 
-[SUMMARY]
+Questions taken up: 84 (18 cross-unit, 66 within the units U0529-U0578). Decided one concept: 42, of which two are merges of units (U0515 into U0394; U0636 into U0443) and the rest confirm a unit or a merge of records as one. Decided two concepts: 41, of which one divides a record from its unit (Jas.P3.concept.14 out of U0536) and two take a feature out of a unit's Includes or passages (the first appearing from U0542; the glory to be revealed from U0568), and one sets a part of a unit as a narrower concept (the people's share in U0560). Kept open: 1 wholly (God's own inheritance, Eph 1:11, 14, 18, under U0547), and one part of a question decided otherwise (the conditional comings to the churches, Rev 2:5, 16; 3:3, under U0542).
 
 The decisions below are brought to the project director for approval. Nothing in the list has been changed. Each section is headed by the units concerned. The books are named in the order of writing of `facts/order-of-writing.json`. "Records" are the book analysts' concept records; "entries" are the members' first-stage entries in `members/gNN-entries.md`; the members' judgements are in `joint/gNN-relations.jsonl` and are quoted in the list under each unit's Open disagreements. Where a decision states a relation of broader and narrower that follows from it, the relation is stated so that the list may record it as decided; no relation outside the question is decided.
 
@@ -931,3 +931,111 @@ The Open disagreements of the fifty units U0529-U0578 were read in full in the l
 **Decision and reason.** One concept. Each strand stands in the other books: Matthew has the house of prayer in Luke's words (21:13), and John has "my Father's house" (2:16) as Luke has «ἐν τοῖς τοῦ πατρός μου» (2:49); Luke has the fall foretold (21:6), as the others have the temple judged. What surpasses or replaces it, «τοῦ ἱεροῦ μεῖζόν ἐστιν ὧδε» (Matt 12:6), «ἐγερῶ αὐτόν ... περὶ τοῦ ναοῦ τοῦ σώματος αὐτοῦ» (John 2:19-21), is said of the same temple. That Luke does not speak of replacement leaves a feature unnamed in one book; it does not make another idea. Whether the temple not made with hands in Mark is the body or the community is kept as stated (U0569 (d)(1)).
 
 **Change to the list.** None; the unit stays undivided.
+
+### U0571: the rejected deliverer and the prophets sent and killed
+
+**Question.** Whether g11.094, framed as the rejected deliverer (Joseph, Moses, Jesus) and the people resisting the Holy Spirit, is one concept with the prophets sent and killed of the other three entries.
+
+**Entries and records.** U0571 (g); g07.E84, g09.19, g10.E111, g11.094; Acts.P3.concept.12; Acts 7:35, 37, 51-52; Luke 11:47-51; 13:34.
+
+**Options and support.** One: the members agreed them as one, and Stephen joins both. Two: g11.094 includes deliverers who are not prophets (Joseph).
+
+**Decision and reason.** One concept. Stephen's speech names Moses both as the sent deliverer refused, «Τοῦτον τὸν Μωϋσῆν, ὃν ἠρνήσαντο ... τοῦτον ὁ θεὸς καὶ ἄρχοντα καὶ λυτρωτὴν ἀπέσταλκεν» (7:35), and as prophet (7:37), and ends with the same charge as Luke 11:47-51 and 13:34, «τίνα τῶν προφητῶν οὐκ ἐδίωξαν οἱ πατέρες ὑμῶν; καὶ ἀπέκτειναν τοὺς προκαταγγείλαντας» (7:52), with resisting the Spirit «ὡς οἱ πατέρες ὑμῶν καὶ ὑμεῖς» (7:51). The idea is one: God sends, his people refuse and kill the sent, the fathers and the sons alike. That Joseph is not called a prophet makes him one instance of the sent, not another concept.
+
+**Change to the list.** None; the unit stays undivided.
+
+### U0574 and U0869: the authority of Jesus and the name of Jesus
+
+**Question.** Whether the name of Jesus in Acts (g11.088, U0869) and his authority in Mark (g11.050, U0574) are one concept.
+
+**Entries and records.** U0574 (a); U0869; g11.050; g11.088; Mark 1:27; 11:28; Luke 10:17-19; Acts 3:16; 4:7-12.
+
+**Options and support.** One: the council's question to Jesus, «Ἐν ποίᾳ ἐξουσίᾳ ταῦτα ποιεῖς;» (Mark 11:28), is close in form to its question to the apostles, «Ἐν ποίᾳ δυνάμει ἢ ἐν ποίῳ ὀνόματι ἐποιήσατε τοῦτο ὑμεῖς;» (Acts 4:7). Two: the member did not merge them.
+
+**Decision and reason.** Two concepts, related. Jesus' authority is his own, by which he commands and is obeyed, «κατ' ἐξουσίαν καὶ τοῖς πνεύμασι τοῖς ἀκαθάρτοις ἐπιτάσσει» (Mark 1:27). The name is what others call on and believe in, «ἐπὶ τῇ πίστει τοῦ ὀνόματος αὐτοῦ ... ἐστερέωσεν τὸ ὄνομα αὐτοῦ» (Acts 3:16), in which alone is salvation (4:12). Luke 10:17-19 shows them side by side and not as one: the seventy say «τὰ δαιμόνια ὑποτάσσεται ἡμῖν ἐν τῷ ὀνόματί σου», and he answers «δέδωκα ὑμῖν τὴν ἐξουσίαν». The likeness of form in the council's questions marks the relation.
+
+**Change to the list.** None; the relation at Mark 11:28 / Acts 4:7 and Luke 10:17-19 may be recorded.
+
+### U0574: the risen Jesus' authority and his authority in the ministry
+
+**Question.** Whether Matthew's "all authority given" to the risen Jesus (28:18) is one concept with the authority of Jesus in his ministry held by the Luke and Mark entries, or lies apart, near U0590.
+
+**Entries and records.** U0574 (e); g07.E87, g10.E117, g11.050; Matt 9:6-8; 11:27; 28:18.
+
+**Options and support.** One: the same word and the same author. Two: 28:18 is authority given at the resurrection, and lies near Christ raised and seated above every power.
+
+**Decision and reason.** One concept. Matthew speaks of the authority in the ministry as given too, «ἐξουσίαν ἔχει ὁ υἱὸς τοῦ ἀνθρώπου ἐπὶ τῆς γῆς» and the crowds glorify God «τὸν δόντα ἐξουσίαν τοιαύτην» (9:6-8), and «Πάντα μοι παρεδόθη ὑπὸ τοῦ πατρός μου» (11:27). At 28:18 the same authority is named in its whole reach, «ἐδόθη μοι πᾶσα ἐξουσία ἐν οὐρανῷ καὶ ἐπὶ τῆς γῆς». The reach is enlarged; the idea is one. Its nearness to U0590 is a relation.
+
+**Change to the list.** None.
+
+### U0576, U0777 and U0758: hardening and the mystery in Paul
+
+**Question.** Whether the Pauline records of hardening (g10.E19, U0777) and of the mystery (g10.E40, U0758) take up the same idea as U0576 (hidden from them, and given to understand), as g10.E105 leaves to the joint merge.
+
+**Entries and records.** U0576 (b); g10.E105; U0777; U0758; Matt 13:11-15, 35; Rom 11:7-8, 25; Col 1:26.
+
+**Options and support.** One: Matthew and Romans use Isaiah's and Moses' words of eyes that do not see; Matthew and Colossians speak of things hidden from the foundation and now given. Two: U0576 is the division made by the parables between those given to know and the rest.
+
+**Decision and reason.** Two concepts each, related to U0576. Matthew divides persons at one time: «ὑμῖν δέδοται γνῶναι τὰ μυστήρια ... ἐκείνοις δὲ οὐ δέδοται» (13:11). Paul's hardening is a part of Israel hardened for a time with an end set, «πώρωσις ἀπὸ μέρους τῷ Ἰσραὴλ γέγονεν ἄχρι οὗ τὸ πλήρωμα τῶν ἐθνῶν εἰσέλθῃ» (Rom 11:25), though it is stated in the words also behind Matt 13:13 («ὀφθαλμοὺς τοῦ μὴ βλέπειν», Rom 11:8). Paul's mystery divides ages, «τὸ ἀποκεκρυμμένον ἀπὸ τῶν αἰώνων ... νῦν δὲ ἐφανερώθη τοῖς ἁγίοις αὐτοῦ» (Col 1:26), and is near Matt 13:35 («κεκρυμμένα ἀπὸ καταβολῆς»). The words meet; the ideas differ in what is divided.
+
+**Change to the list.** None; the relations of U0576 to U0777 (at Matt 13:13-15; Rom 11:8) and to U0758 (at Matt 13:35; Col 1:26) may be recorded.
+
+### U0576: whether the unit is one concept
+
+**Question.** Whether g07.E89 (the disciples' not understanding, resolved by the risen Jesus) and g10.E105 (the division the parables make) are one concept.
+
+**Entries and records.** U0576 (g); g07.E89; g10.E105; Matt 11:25; 13:11; Luke 8:10; 10:21; 18:34; 19:42; 24:45.
+
+**Options and support.** One: they meet at the revealing to infants and at Isaiah's word. Two: Luke's idea turns on the disciples' not understanding, Matthew's on the division by parables.
+
+**Decision and reason.** One concept. Luke holds the division of Matthew in the same words, «Ὑμῖν δέδοται γνῶναι τὰ μυστήρια ... τοῖς δὲ λοιποῖς ἐν παραβολαῖς, ἵνα βλέποντες μὴ βλέπωσιν» (8:10), and the revealing to infants «ἀπέκρυψας ταῦτα ἀπὸ σοφῶν ... καὶ ἀπεκάλυψας αὐτὰ νηπίοις» (10:21; Matt 11:25). With the same verb Luke speaks of the saying hidden from the disciples, «ἦν τὸ ῥῆμα τοῦτο κεκρυμμένον ἀπ' αὐτῶν» (18:34), and of the things of peace hidden from Jerusalem, «νῦν δὲ ἐκρύβη ἀπὸ ὀφθαλμῶν σου» (19:42), and of the mind opened at the last (24:45). Hiding and giving to understand is one idea in both books. Who hid (Luke.P3.H-10) is not decided.
+
+**Change to the list.** None; the unit stays undivided.
+
+### U0577 and U0672: Matthew's record and the one people
+
+**Question.** Whether g10.E46 (Matthew) should be merged into U0672 (g10.E42, one people of Jew and Gentile) rather than stand in U0577 beneath it.
+
+**Entries and records.** U0577 (a)(d); g10.E42; g10.E46; Matt.P3.concept.11; Matt 8:11; 15:24; 28:19; Rom 1:16; Eph 2:14.
+
+**Options and support.** Merge: Rom 1:16 states the same order, «Ἰουδαίῳ τε πρῶτον καὶ Ἕλληνι», and it is part of the Romans record of E42. Apart: Matthew's record is defined by the order of Jesus' own mission and the faith of Gentiles, and does not state the "no distinction" or "one new man".
+
+**Decision and reason.** Two concepts; E46 stays in U0577. Matthew speaks of an order of sending, «Οὐκ ἀπεστάλην εἰ μὴ εἰς τὰ πρόβατα τὰ ἀπολωλότα οἴκου Ἰσραήλ» (15:24), and then «μαθητεύσατε πάντα τὰ ἔθνη» (28:19). U0672 is the oneness of the two, «ὁ ποιήσας τὰ ἀμφότερα ἓν» (Eph 2:14), which Matthew does not state. Rom 1:16 is where the two meet. Whether U0577 stands beneath U0672 is a question of relation, recorded as disputed, and is not decided here.
+
+**Change to the list.** None.
+
+### U0577: Luke's record without "first"
+
+**Question.** Whether g07.E90 (Luke), which does not state the order "first", is one concept with g10.E46 and g11.070, which rest on it.
+
+**Entries and records.** U0577 (e); g07.E90; Luke.P3.concept.42; Luke 2:32; 13:29; 24:47; Acts 1:8; 13:46.
+
+**Options and support.** One: the faith of Gentiles and the preaching to all nations. Two: the order "first" on which the others rest is not named.
+
+**Decision and reason.** One concept. Luke states the order in his own words: the preaching «εἰς πάντα τὰ ἔθνη — ἀρξάμενοι ἀπὸ Ἰερουσαλήμ» (24:47), and Simeon's «φῶς εἰς ἀποκάλυψιν ἐθνῶν καὶ δόξαν λαοῦ σου Ἰσραήλ» (2:32). The same author says «ὑμῖν ἦν ἀναγκαῖον πρῶτον λαληθῆναι τὸν λόγον» in Acts 13:46. The word "first" is absent from the Gospel record; the idea is there.
+
+**Change to the list.** None.
+
+### U0578: whether the unit is one concept
+
+**Question.** Whether g08.E59 (God's own testimony concerning his Son) and g07.E91 (the disciples as eyewitnesses), joined through g11.009, are one concept.
+
+**Entries and records.** U0578 (g); g07.E91, g08.E59, g11.009; John 15:26-27; Acts 5:32; 1 John 1:2; 5:9.
+
+**Options and support.** One: g11.009 holds both, the Father, the Spirit and the disciples bearing witness. Two: the witness is God's in 1 John 5, men's in Luke.
+
+**Decision and reason.** One concept. The authors join the witnesses: «ἐκεῖνος μαρτυρήσει περὶ ἐμοῦ· καὶ ὑμεῖς δὲ μαρτυρεῖτε, ὅτι ἀπ' ἀρχῆς μετ' ἐμοῦ ἐστε» (John 15:26-27); «ἡμεῖς ἐσμεν μάρτυρες ... καὶ τὸ πνεῦμα τὸ ἅγιον» (Acts 5:32). 1 John itself holds both, the eyewitnesses' «ἑωράκαμεν καὶ μαρτυροῦμεν» (1:2) and «ἡ μαρτυρία τοῦ θεοῦ ... ὅτι μεμαρτύρηκεν περὶ τοῦ υἱοῦ αὐτοῦ» (5:9), which it calls greater than men's: the same act of witness to the Son, from different witnesses. What the water and the blood are (H-1Jn-08) is not decided.
+
+**Change to the list.** None; the unit stays undivided.
+
+### Open disagreements of the share not taken up
+
+The Open disagreements of U0529-U0578 not taken up above are not questions of one concept or two, or are already questions of the cross-unit list of all twelve shares (`one-or-two.json`). They are left as the list states them.
+
+- **Placement only** (where a concept stands, broader or narrower, or a relation tagged disputed, with no question whether two are one): U0530 (a), (f); U0531 (a), (b); U0541 (a), (e)(1), (h), (i); U0542 (a), (c), (l), (m), (n), (o); U0543 (b), (c); U0547 (a), (d), (g); U0548 (e), (h), (i); U0549; U0550 (e), (h), (k); U0553 (c); U0557 (h), (i), (k); U0558 (b); U0561 (g); U0573; U0576 (d).
+- **Referent or reading of a passage** (handed-on questions): U0546 (the righteous one of Jas 5:6), and the handed-on questions named within the units (for example H-1Pet-06, H-1Pet-13, 2Tim.P3.H04, Matt H-03, Matt H-10, Luke.P3.H-10, H-1Jn-08).
+- **Whether a passage belongs among a unit's passages**, with no second concept in question: U0530 (e); U0550 (i); U0554 (c); U0555 (c); U0567 (a); U0571 (c), (f); U0572 (b); U0575 (a); U0577 (c); U0578 (b).
+- **Whether a record is a concept at all**: U0566.
+- **Already settled in the list**: U0578 (a), whose record is already in the unit.
+- **No open disagreement of this kind**: U0535, U0537, U0538, U0539, U0540, U0545, U0570.
+- **Pairs in the cross-unit questions of all twelve shares**, decided by the member to whom they fall: U0530/U0230; U0534/U0139; U0536/U0908; U0542/U0268; U0543/U0235; U0544 with U0464, U0018, U0862, U0645; U0548 with U0093, U0389, U0912; U0550 with U0702, U0906; U0551 with U0028, U0830, U0704, U0099; U0552 with U0662, U0028; U0554/U0853; U0555 with U0853, U0161; U0557 with U0013, U0015, U0128, U0653; U0558/U0252; U0559/U0680; U0560/U0811; U0561 with U0102, U0563, U0811; U0564/U0843; U0565/U0712; U0571/U0468; U0576 with U0870, U0838, U0355; U0578/U0711.
