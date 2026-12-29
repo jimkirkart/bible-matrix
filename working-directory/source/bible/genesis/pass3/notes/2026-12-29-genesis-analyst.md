@@ -556,3 +556,27 @@ Genesis tells how God, who made the heavens and the earth by his word and made m
 - The angel of the LORD (16:7-13; 21:17; 22:11-18; 31:11-13; 48:16).
 
 These are candidates only. Many are words or themes; at step 8 I keep only those the text itself returns to and connects.
+
+## Later notes from steps 4 to 7
+
+- **Step 4, observations not made links.** I recorded these as observations, because the wording does not show them: 16:10 and 3:16 share only the emphatic הַרְבָּה אַרְבֶּה (Gen.16.10a>L0 removed); 19:30-35 and 9:20-24 share only wine and a father (Gen.19.30a>L0 removed); 46:4 (Joseph's hand on Jacob's eyes) and 50:1 (Joseph falling on his father's face) may be promise and act, but no word is shared (Gen.50.1a>L1 removed). Fixed formulas such as בְּעֶצֶם הַיּוֹם הַזֶּה, זָקֵן בָּא בַּיָּמִים, לֹא־יֵעָשֶׂה כֵן, כְּחוֹל הַיָּם and יִשְׁפֹּט יְהוָה בֵּינִי וּבֵינֶךָ do not by themselves make links.
+- **Step 4, links to later books.** Most of the later links I looked for were already in the matrix (Exod 2:3; 13:19; Josh 24:26; Ps 105; Hos 12; Ruth 4; Matt 18:22; Luke 1:37; John 1:51; Heb 11:12). I queued three: Num 24:9 (on Num.24.3b, two quotations of 49:9 and 27:29), Josh 24:23 (on Josh.24.21a, the command to put away the foreign gods), and the missing passage id at the far end of Deut.25.5b>L0. John 1:29 (the Lamb) and Gen 22:8 share no wording beyond the noun, and the Greek of 22:8 has προβατον, not αμνος, so I made no link. Acts 2 and Zeph 3:9 against Babel share no wording with Gen 11 and remain observations.
+- **Step 4, 2 Kgs 8:20 and 27:40.** The event answers Isaac's word to Esau, but the wording differs; handed on as H-13.
+- **Step 7, speakers.** Three speaker fields name God where the passage is Jacob's report (31:10-13) or narration containing God's speech (15:17-21; 31:22-24). I corrected these. The typing of the man at Peniel and of the one messenger at 19:17-22 depends on the relation of the messenger to God, so I handed it on with H-03 and made no correction.
+- **Step 7, reference of facts.** Genesis has no signature in the reference of facts. I write only in this book's pass3 folder, so I signed nothing and handed the matter on (H-16).
+
+## Step 8. Concepts compiled for the council
+
+I reread my notes and records before compiling. concepts.jsonl holds 31 concepts, Gen.P3.C.001 to C.031, each with every place in the book where it appears and the passage ids for those places. One concept is stated once (C.030, the seventh day), and for it I give the later Scripture that takes it up.
+
+Ideas from my first list that I left out as separate concepts, with my reasons:
+- **The God of the fathers.** The title is a way of naming God within the promise and God's presence, and it is recorded in titles.jsonl. I placed it inside C.009 and C.017.
+- **The visit of God and the going up.** The text joins God's visiting (21:1; 50:24-25) to the hope of return, so I placed it inside C.026.
+- **The 6:2 / 3:6 pattern of seeing and taking.** It is a link (Gen.P3.link.02), not a concept; the concept it belongs to is sin (C.006).
+- **Dreams.** The dreams are the means of God's revelation in 20, 28, 31, 37 and 40-41, and the text states only that their doubling means the thing is fixed by God (41:32). They are recorded as structure (Gen.P3.struct.12) and images, and placed within C.025, since Joseph reads them as God's purpose.
+- **Hospitality.** The hospitality of Abraham and Lot (18:1-8; 19:1-3) is told, but the text builds nothing further on it in Genesis. It is in the referents with Heb 13:2.
+- **Rest for Noah (5:29).** Lamech's hope uses נחם, not שׁבת, and is a word about the curse; I placed it in C.004.
+
+## Prayer at the close
+
+At the close I prayed with thanksgiving that God would forgive what is wrong in this work, keep what is true in it, and use it so that his word in Genesis is understood as he gave it.
