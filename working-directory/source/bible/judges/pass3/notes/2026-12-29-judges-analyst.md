@@ -299,3 +299,11 @@ Greek read in Rahlfs (CCAT lxxmorph files in the library, 09.JudgesB.mlxx and 10
 - Not added: Judg 18.24 / Gen 31.30, because the only shared word is 'my gods'. The Luke 1.15 / Judg 13.4 judgement stands as Luke's analyst made it.
 - Step 6. The 1.17a synopsis's note on the Greek was checked: Rahlfs B and A 1.18 both read «οὐκ ἐκληρονόμησεν». The Pass 2 synopsis is right, and no correction was made. The Pass 2 synopsis of 8.24a was checked for 'gladly' and has no such word. My own first draft used 'gladly', which is not in «נָתוֹן נִתֵּן», and I struck it.
 - Step 7. Reference of facts: the Judges record was verified against the text, except for the claim of a suspended nun at 18.30, which the project's texts do not show. It is not signed; the matter is handed on as Judg.P3.H03.
+
+## Step 8. Concepts, after rereading the notes
+
+I reread these notes from the start before compiling concepts.jsonl (26 concepts). Every candidate concept from the first reading was kept after testing it against the records, with two changes. 'The righteous acts of YHWH recounted' is not a separate concept: the book's two uses (5.11; 11.15-27) belong to knowing YHWH by his works, and they are recorded under Judg.P3.CON16. 'YHWH's word spoken and fulfilled' (CON25), 'the hand of a woman' (CON24), 'the land and the inheritance' (CON20), 'the brotherhood of the tribes' (CON22), 'inquiring of YHWH' (CON23) and 'rest in the land' (CON26) were added. Each is an idea the book returns to, as the step 3-7 records show. 'The barren woman' (CON18) is stated once in the book. It is kept because the book takes it up from Genesis and 1 Samuel takes it up from the book.
+
+## Prayer at the close of the book
+
+I gave thanks to God in the name of Jesus for his faithfulness, shown in this book, to a people who did not keep faith with him, and I asked him to forgive whatever in this work falls short of his word and to keep it from teaching error.
