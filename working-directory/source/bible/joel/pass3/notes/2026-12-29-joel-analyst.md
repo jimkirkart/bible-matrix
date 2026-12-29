@@ -140,3 +140,19 @@ Links checked at both ends against the edition texts by a script that compares w
 ## Step 7. Corrections and matters handed on
 
 22 corrections: the speakers and addressees of eight passages (1:5-7, 2:1-11, 2:12-14, 2:18-20, 4:9-12, 4:13-14, 4:15-17, 4:18-21), where the matrix gives one voice for a passage in which the prophet and YHWH alternate; the duplicate incoming link from Mark under Joel.4.15b; a pointing error in a link note; the far end of Joel.2.1b>L1; and the eleven Pass 2 structures, whose notes are all empty, two of them named 'parallel panels' where the second panel reverses the first. 15 matters handed on, among them the signature of the order-of-writing fact, the direction with Isaiah, Micah, Hosea and the Psalms, the army of 2:1-11, the textual cruxes, the direction of links to speeches reported in later books (1 Kgs 8:37), and the bearing of an outside, later dating of Joel on the removals for direction.
+
+## Step 8. The concepts compiled for the council
+
+I reread these notes from the first reading on. 19 concepts are written to concepts.jsonl: the day of YHWH; return to YHWH with the whole heart; YHWH gracious and compassionate, who relents over harm; YHWH's army that does His word; the produce of the land, YHWH's gift withheld and restored; the offering in YHWH's house; YHWH's zeal for His land and pity on His people; YHWH's people and inheritance before the nations; knowing YHWH in the midst of Israel, dwelling in Zion; the outpouring of YHWH's spirit on all flesh; calling on the name of YHWH and escape on Mount Zion; the restoring of the fortunes of Judah and Jerusalem; YHWH's judgement of the nations, their deed returned on their head; harvest and winepress of judgement; YHWH roaring from Zion, the refuge of His people; Zion holy and the land made abundant from YHWH's house; telling YHWH's acts to the generations; signs in heaven and on earth before the day; shame and its end. Each names the text's own words, what it includes and excludes, every place in the book with the wording, how the book takes it up, the places elsewhere in Scripture, and its relations to the others.
+
+Ideas from my first reading that I no longer judge to be concepts, and why:
+- 'The unprecedented act, as in Egypt' (1:2; 2:2) is not a separate idea: it is the way the book tells the plague, and it belongs to the telling of YHWH's acts and to YHWH's army.
+- 'YHWH's land' is not separate from YHWH's zeal for His land and from His people and inheritance; it is recorded within those two.
+- 'The northerner' is the name of YHWH's army as it is driven out; it is recorded within that concept.
+- 'Calling' (קרא) is a structure of the book (Joel.P3.struct.13) and a word sense (Joel.P3.sense.9), not an idea of its own apart from calling on YHWH's name.
+- 'The covenant curse' of Deut 28 is not stated by Joel; I hold it as an observation and hand it on (H-Joel-15), so it is not compiled as a concept of this book.
+- The time markers of the second half order the book; they are structure, not a concept.
+
+## Prayer at the close
+
+I prayed in thanksgiving for the word of YHWH given through Joel, asking forgiveness for every error in this work, that the Lord keep it from bringing any error into His word, and that He use it for the hallowing of His name, in the name of Jesus.

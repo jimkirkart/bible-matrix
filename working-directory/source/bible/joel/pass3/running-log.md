@@ -43,3 +43,7 @@ Earlier notes read after my own first reading (notes/2026-12-29-joel-analyst.md,
 - 24 links hold; 9 parallels are held without direction (Isaiah, Micah, Psalms, Hosea overlap Joel); 9 completed or corrected; 6 removed and kept as observations or expressions; 12 removed for direction; 11 added; 12 observations.
 - Queue entries written on Ezekiel (4), Zechariah (2), Jeremiah (1), Malachi (1), Psalms (1), Revelation (1), Mark (1), Matthew (1). Amos is not queued: its analyst has no links file yet, and the Amos 1:2 and 9:13 relations are now held at Joel's end; the reference of facts makes Amos earlier, so the Amos analyst will find its two links to Joel pointing the wrong way.
 - The dates cited for the later books were checked in facts/order-of-writing.json before writing (Jeremiah 605 BC onward; Malachi 458-430 BC; Hosea 760-686; Isaiah 740-681).
+
+## Steps 5-8 (2026-12-29, joel-analyst)
+
+- Step 5: 24 word-sense records. Targum Jonathan on Joel 1-4 downloaded from Sefaria (public domain Aramaic) into the library and indexed. Step 6: 42 synopses appended (23 passages, 14 sections, 4 chapters, book). Step 7: 22 corrections; 15 matters handed on. Step 8: 19 concepts compiled for the council. The book's reading is complete.
