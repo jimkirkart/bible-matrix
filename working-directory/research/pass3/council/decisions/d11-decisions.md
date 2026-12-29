@@ -174,3 +174,246 @@ I read, in the order of writing: 1 Cor 6:15; 10:16-17; 11:3; 12:12-27; Rom 12:4-
 
 **Change to the list.** Merge U0751 into U0795, named "The church, the body of Christ: ye are the body of Christ, and members in particular (ὑμεῖς δέ ἐστε σῶμα Χριστοῦ καὶ μέλη ἐκ μέρους); he is the head of the body (αὐτός ἐστιν ἡ κεφαλὴ τοῦ σώματος)". It merges records 1Cor.P3.CON07, Eph.P3.C014 and Col.concept.7. Its Books are 1 Corinthians, Ephesians and Colossians, in the order of writing. U0751's includes are added (1 Cor 6:15; 10:16-17; 11:29; 12:12-27), and so is its exclude (the individual's body as such, U0752, except where 6:15 makes it a member of Christ). The merged unit keeps U0795's recorded place beneath U0792. g10's observation that the head is named only in Ephesians and Colossians stays as a note within the entry. Where Rom.P3.concept.19 belongs is decided in section 23 (U0779).
 
+## 10. U0726, U0818: unceasing prayer for one another, with thanksgiving; giving thanks to God the Father
+
+**Question.** U0726, Open disagreements (from g10:E86), and U0818 (from g10:E94) ask whether thanksgiving is part of the concept of prayer for one another, or a concept of its own. g09:21 holds the two as one, and g10 kept them as two (E86, E94). One concept or two?
+
+**Entries and records.**
+- U0726 merges 1Thess.P3.concept.30 and 2Thess.P3.concept.22 (g09:21), and Phil.P3.C.023, Col.concept.27 and Phlm.P3.concept.18 (g10:E86). It is the apostles' unceasing prayer and thanksgiving for the church, and the church's persevering prayer for the apostles and for the course of the word, which God answers with his peace (1 Thess 1:2; 5:17-18, 25; Phil 4:6-7; Col 1:3, 9; 4:2-4, 12).
+- U0818 merges Col.concept.25 (g10:E94). It is thanks to God the Father as the constant accompaniment of prayer and of every act: «περισσεύοντες ἐν εὐχαριστίᾳ», «εὐχάριστοι γίνεσθε», and «πᾶν ὅ τι ἐὰν ποιῆτε ἐν λόγῳ ἢ ἐν ἔργῳ ... εὐχαριστοῦντες τῷ θεῷ πατρὶ δι’ αὐτοῦ» (Col 1:3, 12; 2:7; 3:15, 17; 4:2). The Colossians analyst compiled thanksgiving (Col.concept.25) and prayer (Col.concept.27) as two records, related to each other.
+
+I read: 1 Thess 1:2; 2:13; 3:9-10; 5:16-18, 25; Phil 1:3-4; 4:6; Col 1:3, 9, 12; 2:7; 3:15-17; 4:2-3, 12; Eph 5:20.
+
+**Options and support.** One concept (g09): Paul joins thanksgiving to unceasing prayer in one command (Col 4:2 «Τῇ προσευχῇ προσκαρτερεῖτε, γρηγοροῦντες ἐν αὐτῇ ἐν εὐχαριστίᾳ»; 1 Thess 5:17-18; Phil 4:6 «μετ’ εὐχαριστίας»). g09 records the doubt that if the list keeps thanksgiving apart, its thanksgiving is the same idea as E94. Two (g10, and the Colossians analyst): both are constant thanksgiving by the same author, but prayer for one another and thanksgiving are compiled apart. If the list joined them, the thanksgiving of g09:21 would be the same idea as E94.
+
+**Decision and reason.** *Two concepts.* Paul often joins the two, in the openings of his letters (1 Thess 1:2 «Εὐχαριστοῦμεν ... ἐπὶ τῶν προσευχῶν ἡμῶν»; Col 1:3; Phil 1:3-4) and in his commands (Col 4:2; Phil 4:6). But he also returns to thanksgiving as an idea of its own, without prayer and wider than it. The readers are to be «περισσεύοντες ἐν εὐχαριστίᾳ» (Col 2:7) and «εὐχάριστοι» (3:15). Every word and deed is to be done «εὐχαριστοῦντες τῷ θεῷ πατρί» (3:17). They give thanks «ἐν παντί» (1 Thess 5:18) and «πάντοτε ὑπὲρ πάντων» (Eph 5:20). They give thanks to the Father for having been made fit for the inheritance (Col 1:12). None of these is prayer for one another. In the same way, the centre of U0726 is something thanksgiving does not hold: requests made for others and for the course of the word (Col 4:3; 2 Thess 3:1), persevering and striving in prayer (Col 4:12), and God's answer with his peace (Phil 4:7). Each concept holds a part the other does not hold, so they are two. They overlap where Paul names thanks as the companion of prayer. g09's own doubt and g10's agree that the thanksgiving strand of g09:21 (1 Thess 5:18) is the idea of U0818. The reading therefore does not support g09's judgement that U0726 contains U0818. The relation is an overlap.
+
+**Change to the list.** No units are merged or divided. U0726 and U0818 stand. The relation tagged "[disputed: g09:21]" between them (U0726 Contains U0818; U0818 Belongs to U0726) should be recorded as an overlap, not as containment. The places where they meet are 1 Thess 1:2; 5:17-18; Phil 4:6; and Col 1:3; 4:2. 1 Thess 5:18 «ἐν παντὶ εὐχαριστεῖτε», now in U0726 through g09:21, is the idea of U0818. That is recorded for the concept study of U0818, which gathers the passages.
+
+## 11. U0728, U0713: the record "The faithfulness of the Lord, who establishes and guards" (2Thess.P3.concept.15)
+
+**Question.** U0728, Open disagreements (from g09:26), asks about 2Thess.P3.concept.15. Its name begins "The faithfulness of the Lord", and g09 merged it into U0728 (being established) and not into U0713 (the faithfulness of God). Does this record speak of the concept of U0728 or of U0713? If of both, the unit would hold two concepts.
+
+**Entries and records.**
+- 2Thess.P3.concept.15, "The faithfulness of the Lord, who establishes and guards". Its passages are 2 Thess 2:17 «παρακαλέσαι ὑμῶν τὰς καρδίας καὶ στηρίξαι ἐν παντὶ ἔργῳ καὶ λόγῳ ἀγαθῷ»; 3:3 «πιστὸς δέ ἐστιν ὁ κύριος, ὃς στηρίξει ὑμᾶς καὶ φυλάξει ἀπὸ τοῦ πονηροῦ»; and 3:5 «ὁ δὲ κύριος κατευθύναι ὑμῶν τὰς καρδίας». The analyst states that 3:3 takes up 1 Thess 5:24 in the same form, and that 2:17 and 3:5 take up 1 Thess 3:2, 11, 13. The record excludes the readers' own standing (2:15).
+- U0728 (1Thess.P3.concept.36, 2Thess.P3.concept.15, 2Pet.P3.concept.28): believers made firm by the apostles' ministry and by the Lord, so that they are not shaken.
+- U0713 (1Thess.P3.concept.37, 1Cor.P3.CON32, 2Cor.CO8, 2Tim.P3.CN14): «πιστὸς ὁ θεός»; he completes what he called his people to, and he abides faithful.
+
+I read: 1 Thess 3:2-3, 11-13; 5:23-24; 2 Thess 2:15-17; 3:3-5; 1 Cor 1:8-9; 10:13; 2 Tim 2:13.
+
+**Options and support.** The record belongs to U0728 (g09's merge): two of its three passages, and the act of 3:3 itself, are the Lord's establishing (στηρίζω), which takes up 1 Thess 3:2, 13. The record belongs to U0713: its name and 3:3 open with «πιστὸς ... ὁ κύριος», in the form of 1 Thess 5:24 «πιστὸς ὁ καλῶν ὑμᾶς, ὃς καὶ ποιήσει».
+
+**Decision and reason.** *The record speaks of the concept of U0728, and the unit holds one concept.* The act that the letter returns to is the Lord's establishing of the readers' hearts. It prays for this in 2:17 and promises it in 3:3, in the verb of 1 Thess 3:2, 13 (στηρίζω), and it adds guarding and directing (3:3, 5). The faithfulness is named once, at 3:3, as the ground of that act. The relative clause says what the faithful Lord will do: «ὃς στηρίξει ὑμᾶς καὶ φυλάξει». 1 Thess 5:24 has the same shape. There the faithful one is the one who calls and will do it (the blamelessness of 5:23), and that verse is what U0713 holds. 2 Thess 3:3 joins the two concepts at one point. The faithfulness of God (U0713) is the ground, and the Lord's establishing (U0728) is the act. That is a relation between two concepts. It does not give the record a second idea of its own, and it is no reason to move the record. g09's merge stands.
+
+**Change to the list.** None to the records. 2Thess.P3.concept.15 stays in U0728. The list should record a relation from U0728 to U0713, "grounded in", at 2 Thess 3:3 «πιστὸς δέ ἐστιν ὁ κύριος, ὃς στηρίξει» against 1 Thess 5:24 «πιστὸς ὁ καλῶν ὑμᾶς, ὃς καὶ ποιήσει», as the 2 Thessalonians analyst links them. The open item is closed.
+
+## 12. U0728: the merge of 2 Peter (στηρίζω, βέβαιος, ἀστήρικτος) with 1 and 2 Thessalonians
+
+**Question.** U0728, Open disagreements (from g09:26), asks whether the 2 Peter record (2Pet.P3.concept.28, "firmness and stability") speaks of the same concept as the Thessalonian records (1Thess.P3.concept.36; 2Thess.P3.concept.15), or whether the unit joins two ideas across authors.
+
+**Entries and records.**
+- 2Pet.P3.concept.28: believers «ἐστηριγμένους ἐν τῇ παρούσῃ ἀληθείᾳ» (1:12); the unstable souls whom the false teachers bait (2:14) and who twist the Scriptures (3:16); «ἵνα μὴ ... συναπαχθέντες ἐκπέσητε τοῦ ἰδίου στηριγμοῦ» (3:17); with the calling made firm (1:10) and the firmer prophetic word (1:19). The group frames the letter (1:12; 3:17).
+- 1Thess.P3.concept.36: Timothy sent «εἰς τὸ στηρίξαι ὑμᾶς ... τὸ μηδένα σαίνεσθαι» (3:2-3), and the Lord who establishes their hearts blameless at the coming (3:13). 2Thess.P3.concept.15 is as above.
+
+I read: 1 Thess 3:2-3, 8, 13; 2 Thess 2:15-17; 3:3; 2 Pet 1:10, 12-15, 19; 2:14; 3:16-17; and, for the reach of the verb, 1 Pet 5:10 and Luke 22:32 (observations in the records).
+
+**Options and support.** One concept (g09's merge): the same group of words, and in both believers are made firm so that they are not moved. Two concepts: different authors, and 2 Peter's record also holds βέβαιος of the calling and of the prophetic word.
+
+**Decision and reason.** *One concept.* The two authors speak of the same thing. Believers are made firm by the apostolic ministry so that they are not moved, while others are moved. Paul sends Timothy «εἰς τὸ στηρίξαι ὑμᾶς ... τὸ μηδένα σαίνεσθαι» (1 Thess 3:2-3). Peter reminds his readers «καίπερ ... ἐστηριγμένους ἐν τῇ παρούσῃ ἀληθείᾳ» (2 Pet 1:12), so that they do not, «συναπαχθέντες», «ἐκπέσητε τοῦ ἰδίου στηριγμοῦ» (3:17). The opposite is named at both ends: those shaken in affliction (1 Thess 3:3), and the ἀστήρικτοι who are baited and fall (2 Pet 2:14; 3:16). Paul names the Lord as the one who establishes (1 Thess 3:13; 2 Thess 3:3). Peter names the readers' firmness in the truth that the reminder keeps, and his letter's frame («ἐστηριγμένους», 1:12; «στηριγμοῦ», 3:17) shows that the idea is one his letter returns to. The difference of authors does not divide the idea, since the specification allows a concept to run through many books. One part of the 2 Peter record lies at the edge of the concept: «βεβαιότερον τὸν προφητικὸν λόγον» (1:19) is the firmness of the word, not of the believers. It stands in the record by its analyst's grouping of the words of firmness. It does not make the unit two concepts, and the concept study should test it.
+
+**Change to the list.** None. The unit stands as one concept. The open item is closed, and the note on 2 Pet 1:19 is kept for the concept study.
+
+## 13. U0731, U0764: the Lord glorified in his saints, and beholding the glory of the Lord with unveiled face
+
+**Question.** U0731 and U0764, Open disagreements (from g09:31 and g09:64.2), ask whether the two units are one concept, the believers' share in the Lord's glory.
+
+**Entries and records.**
+- U0731 (2Thess.P3.concept.11): «ὅταν ἔλθῃ ἐνδοξασθῆναι ἐν τοῖς ἁγίοις αὐτοῦ ... ἐν τῇ ἡμέρᾳ ἐκείνῃ» (2 Thess 1:10); «ὅπως ἐνδοξασθῇ τὸ ὄνομα τοῦ κυρίου ... ἐν ὑμῖν, καὶ ὑμεῖς ἐν αὐτῷ» (1:12); «εἰς περιποίησιν δόξης τοῦ κυρίου» (2:14).
+- U0764 (2Cor.CO6): «ἡμεῖς δὲ πάντες ἀνακεκαλυμμένῳ προσώπῳ τὴν δόξαν κυρίου κατοπτριζόμενοι τὴν αὐτὴν εἰκόνα μεταμορφούμεθα ἀπὸ δόξης εἰς δόξαν» (2 Cor 3:18), against the veiled glory of Moses (3:7-16), with God's glory in the face of Christ (4:6). It excludes the future weight of glory (4:17).
+
+I read: Exod 34:29-35; 2 Thess 1:9-12; 2:14; 2 Cor 3:7-18; 4:3-6, 17.
+
+**Options and support.** One concept: in 2 Thess 1:12 «καὶ ὑμεῖς ἐν αὐτῷ» and in 2 Cor 3:18 «μεταμορφούμεθα ἀπὸ δόξης εἰς δόξαν», believers share in the Lord's glory. Two concepts: the 2 Thessalonians record places the glory at the coming, and the 2 Corinthians record places it in the present and excludes the future glory of 4:17.
+
+**Decision and reason.** *Two concepts.* What each passage says of the glory differs. In 2 Thessalonians the Lord is glorified *in* his saints on the day of his coming. His glory is shown and marvelled at in those who believed, set against the punishment of those who do not know God (1:8-10), and his people are called to obtain that glory (2:14). In 2 Corinthians those who turn to the Lord behold his glory now with unveiled face, set against Moses' veil and Israel's veiled reading (3:13-16). By that beholding they are being changed into his image by the Spirit (3:17-18). The centre of 2 Cor 3:18 is the unveiled beholding and the changing, which 2 Thessalonians does not speak of. The centre of 2 Thess 1:10 is the Lord displayed in his people on the day, which 2 Cor 3 does not speak of, and the 2 Corinthians record leaves the future glory to another concept (U0696). The common ground, that believers share in the Lord's glory, is the summary that joins them. The specification says such a summary names a concept only where the authors take the idea up and connect it, and neither passage takes up the other. Both may belong to a broader concept of glory given to God's people, where the list relates them (U0845 for U0731, disputed; U0408 for U0764). That relation is not decided here.
+
+**Change to the list.** None. U0731 and U0764 stand as two concepts. The open items in both entries are closed as "two".
+
+## 14. U0733: "sharing in the divine nature" (2Pet.P3.concept.4) merged into the divine power and the promises
+
+**Question.** U0733, Open disagreements (from g09:34), records that 2Pet.P3.concept.4 ("sharing in the divine nature") was merged into U0733 and not written as an entry of its own, and keeps that open. Does the unit hold one concept, or two?
+
+**Entries and records.**
+- 2Pet.P3.concept.3, "divine power and the precious promises": God's power has given all things for life and godliness, and his promises are of the sharing in the divine nature, of the Lord's coming, and of new heavens and a new earth (2 Pet 1:3-4; 3:4, 9, 13).
+- 2Pet.P3.concept.4, "sharing in the divine nature": «ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως, ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς» (1:4). Its analyst writes "Stated once, as the purpose of the promises", names the promises as its means and the escape from corruption as its condition, and records its belongs-to as "divine power and the precious promises". The other Scripture it cites (Gen 1:26-27; 1 John 3:2; 2 Cor 3:18) is recorded as observation, with no wording.
+
+I read: 2 Pet 1:3-11; 2:12, 19-20; 3:4, 9, 13.
+
+**Options and support.** One concept: the sharing is the purpose of the promises within one sentence (διὰ τούτων). It is stated once, and the letter returns only to its opposite, φθορά. Two concepts: the book analyst compiled it as a record of its own.
+
+**Decision and reason.** *One concept, as merged.* The specification says that a single statement is not a concept, and becomes part of one only where the text takes the idea up elsewhere. 2 Peter states the sharing in the divine nature once (1:4), as the end for which the promises are given: «δι’ ὧν ... ἐπαγγέλματα δεδώρηται, ἵνα διὰ τούτων γένησθε». The record cites no other Scripture that takes up the words. What the letter returns to is the corruption from which believers escape (2:12, 19-20), which stands in U0734 and U0735. The book analyst himself places the record beneath the promises. The sharing is therefore a part of U0733, the end of the promises, and not a concept beside it. The record's relation to U0734 (escape from corruption, "its condition") is a relation of U0733 to U0734 through 1:4.
+
+**Change to the list.** None. 2Pet.P3.concept.4 stays merged in U0733, and the open item is closed. The relation of U0733 to U0734 at 1:4 («ἀποφυγόντες τῆς ... φθορᾶς») should be recorded as the book analyst states it.
+
+## 15. U0733, U0713: God's promises, and the faithfulness of God
+
+**Question.** U0733, Open disagreements (from g09:34), notes that God's promises in 2 Cor 1:20 and 7:1 are in U0713, the faithfulness of God, and keeps open "whether the promises are one concept with God's faithfulness". One concept or two?
+
+**Entries and records.**
+- U0733 (2Pet.P3.concept.3, 2Pet.P3.concept.4) is as above.
+- U0713 (1Thess.P3.concept.37, 1Cor.P3.CON32, 2Cor.CO8, 2Tim.P3.CN14): «πιστὸς ὁ θεός» (1 Cor 1:9; 10:13; 2 Cor 1:18); «πιστὸς ὁ καλῶν ὑμᾶς, ὃς καὶ ποιήσει» (1 Thess 5:24); «ὅσαι γὰρ ἐπαγγελίαι θεοῦ, ἐν αὐτῷ τὸ Ναί» (2 Cor 1:20); «ταύτας οὖν ἔχοντες τὰς ἐπαγγελίας» (7:1); «ἐκεῖνος πιστὸς μένει» (2 Tim 2:13).
+
+I read: 2 Pet 1:3-4; 3:4, 9, 13; 1 Thess 5:24; 1 Cor 1:9; 2 Cor 1:18-20; 6:16-7:1; 2 Tim 2:13.
+
+**Options and support.** One concept: God's promises are sure because he is faithful (2 Cor 1:18-20), and 2 Pet 3:9 «οὐ βραδύνει κύριος τῆς ἐπαγγελίας» says the Lord keeps his promise. Two concepts: U0733 is the promises given by God's power as gifts through which believers share the divine nature, and U0713 is God's faithfulness to complete his call and keep his word.
+
+**Decision and reason.** *Two concepts.* The two meet where the text says that God keeps what he promised. In 2 Cor 1:18-20 the faithful God makes every promise "Yes" in Christ, and in 2 Pet 3:9 the Lord is not slow about his promise. But each has a centre that the other does not hold. In 2 Peter the promises are gifts, given with all things for life and godliness by the divine power (1:3-4). Their content is the sharing in the divine nature, the coming and the new creation (1:4; 3:4, 13), and the letter's argument is about whether that content will come (3:4). Faithfulness is not named in 2 Peter. U0713 is God's faithfulness itself. He completes what he called his people to (1 Thess 5:24), keeps them in temptation (1 Cor 10:13), and abides faithful when men are faithless (2 Tim 2:13), and the promises are only one thing his faithfulness makes sure (2 Cor 1:20). The idea of the promises and the idea of the faithfulness of the one who promises are related and are not one. 2 Pet 3:9 and 2 Cor 1:20 are the place of their relation.
+
+**Change to the list.** None. U0733 and U0713 stand as two concepts, and the open item is closed. The relation of U0733 to U0713 should be recorded as an overlap, with the wording at both ends: 2 Pet 3:9 «οὐ βραδύνει κύριος τῆς ἐπαγγελίας» against 2 Cor 1:18, 20 «πιστὸς δὲ ὁ θεός ... ὅσαι γὰρ ἐπαγγελίαι θεοῦ, ἐν αὐτῷ τὸ Ναί».
+
+## 16. U0738, U0766 (with U0771): "the righteousness of God" in 2 Cor 5:21 and 2 Pet 1:1
+
+**Question.** U0738 and U0766, Open disagreements (from g09:38 and g09:66.1), ask whether the δικαιοσύνη θεοῦ of 2 Cor 5:21 (U0766) and «ἐν δικαιοσύνῃ τοῦ θεοῦ ἡμῶν» of 2 Pet 1:1 (in U0738) are one concept. g09 did not merge them. U0738's open item with U0771 (g10:E01), judged by g09 alone as broader, rests on the same verse.
+
+**Entries and records.**
+- U0738 (2Pet.P3.concept.9) is righteousness in 2 Peter: «τοῖς ἰσότιμον ἡμῖν λαχοῦσιν πίστιν ἐν δικαιοσύνῃ τοῦ θεοῦ ἡμῶν καὶ σωτῆρος» (1:1); Noah «δικαιοσύνης κήρυκα» (2:5); righteous Lot (2:7-8); «τὴν ὁδὸν τῆς δικαιοσύνης» (2:21); and the new heavens and earth «ἐν οἷς δικαιοσύνη κατοικεῖ» (3:13).
+- U0766 (2Cor.CO11): «τὸν μὴ γνόντα ἁμαρτίαν ὑπὲρ ἡμῶν ἁμαρτίαν ἐποίησεν, ἵνα ἡμεῖς γενώμεθα δικαιοσύνη θεοῦ ἐν αὐτῷ» (2 Cor 5:21), with the ministry of righteousness (3:9). It is placed beneath reconciliation (U0765).
+
+I read: 2 Pet 1:1; 2:5-8, 21; 3:13; 2 Cor 3:9; 5:18-21; Rom 3:21-26.
+
+**Options and support.** One concept: the same expression, δικαιοσύνη (τοῦ) θεοῦ, at both ends. Two concepts (g09): the 2 Peter record is a general record of righteousness and the 2 Corinthians record is of one exchange. g09 also doubts whether 2 Pet 1:1 means God's fairness in allotting faith of equal standing, rather than the righteousness that justifies.
+
+**Decision and reason.** *The units are two concepts. Whether 2 Pet 1:1 itself speaks of the righteousness of 2 Cor 5:21 is kept open.* As wholes the units speak of different things. U0766 is an exchange: God made the sinless one sin «ὑπὲρ ἡμῶν» so that believers become God's righteousness in him, within the word of reconciliation (5:19-21). U0738 is righteousness across 2 Peter: preached by Noah, the way known and abandoned, dwelling in the new creation. Its parts have nothing of an exchange, and 2 Corinthians has nothing of the way or of the new creation's righteousness. The same expression in two books does not by itself make one concept. The one point where they might meet is 2 Pet 1:1, and the text does not decide it. «ἰσότιμον ... λαχοῦσιν πίστιν» speaks of a faith allotted, of equal standing with the apostles', «ἐν δικαιοσύνῃ τοῦ θεοῦ ἡμῶν». Read with ἰσότιμον, the righteousness can be God's fairness, which gives the same faith to all. Read with the righteousness by which faith is received (Rom 3:21-22), it can be his saving righteousness. Both readings fit the words of the verse, and nothing else in the letter settles between them. That point is kept open with both readings, and the same holds for U0738's relation to U0771, which rests on this verse alone.
+
+**Change to the list.** None to the units. U0738 and U0766 stand as two concepts. The sense of «ἐν δικαιοσύνῃ τοῦ θεοῦ» in 2 Pet 1:1 stays under Open disagreements in U0738, with both readings and their support, for the word study of δικαιοσύνη, which assigns the sense. It also stays under the relation of U0738 to U0771 [one member: g09:38].
+
+## 17. U0739: the 2 Peter record "Jesus Christ our God and Saviour" with the one Lord of 1 Corinthians and the confession of Philippians
+
+**Question.** U0739, Open disagreements (from g09:39), says the 2 Peter record is built on titles (θεός, σωτήρ, κύριος, δεσπότης), and that the specification keeps a title apart from any concept associated with it. It keeps open whether the 2 Peter record speaks of the concept of the unit, or should go to the titles and leave the unit.
+
+**Entries and records.**
+- 2Pet.P3.concept.10, "Jesus Christ our God and Saviour". Its analyst writes that the title "Saviour" is given five times, always to Jesus Christ and always joined to God or Lord under one article (1:1, 11; 2:20; 3:2, 18). He also writes that "the doxology (3:18) gives Him the glory Scripture gives God", with Isa 45:21 Rahlfs «σωτὴρ οὐκ ἔστιν πάρεξ ἐμοῦ» as an observation.
+- 1Cor.P3.CON15: «ἀλλ’ ἡμῖν εἷς θεὸς ὁ πατήρ ... καὶ εἷς κύριος Ἰησοῦς Χριστός, δι’ οὗ τὰ πάντα» (1 Cor 8:6), from Deut 6:4, with calling on his name (1:2) and «Κύριος Ἰησοῦς» (12:3).
+- Phil.P3.C.007 (g10:E51): every tongue confesses that Jesus Christ is Lord, in the words Isa 45:23 gives to the one God (Phil 2:9-11).
+
+I read: Deut 6:4; Isa 45:21-23 (Rahlfs); 1 Cor 1:2; 8:4-6; 12:3; Phil 2:9-11; 2 Pet 1:1-2, 11; 2:1, 20; 3:2, 18.
+
+**Options and support.** The record stays (g09's merge): both state one idea, Jesus named with and as the one God of Israel. The record goes to the titles: it is built on titles, and a title is recorded apart.
+
+**Decision and reason.** *One concept. The 2 Peter record speaks of the concept of the unit and stays in it.* The specification keeps a title apart from the concepts associated with it, so that no set of ideas is attached to a title in advance. It does not forbid a concept that the text shows by how it uses titles. The 2 Peter record does not record the title σωτήρ as such; the titles of the letter are the matter of its own titles file. It records an idea the letter returns to. Jesus Christ is given, again and again, what Scripture gives the one God: the name "God and Saviour" and "Lord and Saviour" under one article, and the doxology «αὐτῷ ἡ δόξα καὶ νῦν καὶ εἰς ἡμέραν αἰῶνος» (3:18). Isaiah gives the name of the only Saviour to YHWH (45:21). That is the idea of 1 Cor 8:6, where the one Lord stands within the Shema beside the one God. It is also the idea of Phil 2:10-11, where the confession YHWH claims for himself in Isa 45:23 is made of Jesus. Isa 45:21-23 lies behind both Philippians and 2 Peter's "Saviour". The unit does not rest on whether 2 Pet 1:1 names one person (H-2Pet-08), because 1:11 and 3:18 carry the idea without it.
+
+**Change to the list.** None. 2Pet.P3.concept.10 stays in U0739, and the open item "concept or title" is closed. The handed-on matters H-2Pet-08 and 2Thess H-05 stay as they are.
+
+## 18. U0742: the way of the Lord in Mark and the Way in Acts
+
+**Question.** U0742, Open disagreements (from g11.058), asks whether the unit is one concept or two. In Mark the way is the Lord's path that Jesus walks, and in Acts the Way is the community's name and life. g11 merged them on the shared expression "the way of the Lord" and the setting of John's baptism (Acts 18:25), and kept open that they may be two concepts sharing a phrase.
+
+**Entries and records.**
+- Mark.P3.concept.way: «Ἑτοιμάσατε τὴν ὁδὸν κυρίου» (Mark 1:3, Isa 40:3), and the way Jesus walks to Jerusalem and to his death, with his followers «ἐν τῇ ὁδῷ» (8:27; 9:33-34; 10:32, 52). God's way is taught truly (12:14 «τὴν ὁδὸν τοῦ θεοῦ»).
+- Acts.P3.concept.18: «τῆς ὁδοῦ ὄντας» (Acts 9:2) and the Way as the community's name, life and teaching (19:9, 23; 22:4; 24:14, 22). It includes «κατηχημένος τὴν ὁδὸν τοῦ κυρίου» (18:25) and «ὁδὸν σωτηρίας» (16:17).
+- 2Pet.P3.concept.19 (g09:42): the way of truth and of righteousness (2 Pet 2:2, 15, 21). It was joined to the unit by agreement and is not in question here.
+
+I read: Isa 40:3-4; Mark 1:2-4; 8:27; 10:32, 52; 12:14; Luke 3:4-6; Acts 9:2; 13:10; 18:24-26; 19:9, 23; 22:4; 24:14, 22.
+
+**Options and support.** One concept (g11's merge): the expression "the way of the Lord" and the setting of John's baptism join Mark 1:3 and Acts 18:25. Two concepts: in Mark the way is the path the Lord himself walks, and in Acts it is the community's name and manner of life.
+
+**Decision and reason.** *One concept.* The author of Acts connects the community's Way to the way of the Lord that John prepared, and the connection is in the wording. Apollos «ἦν κατηχημένος τὴν ὁδὸν τοῦ κυρίου ... ἐπιστάμενος μόνον τὸ βάπτισμα Ἰωάννου» (Acts 18:25). Priscilla and Aquila then expound to him «τὴν ὁδὸν τοῦ θεοῦ» (18:26). That joins Isaiah's phrase, which the same author applies to John in Luke 3:4, to the teaching about Jesus. It also joins Mark's «τὴν ὁδὸν τοῦ θεοῦ ... διδάσκεις» (Mark 12:14) to the Way taught in Acts. Paul's charge to Elymas, «διαστρέφων τὰς ὁδοὺς κυρίου τὰς εὐθείας» (Acts 13:10), takes up Isaiah's «εὐθείας» of the way prepared (Isa 40:3; Luke 3:4). So the text connects the way of the Lord prepared by John, walked by Jesus to Jerusalem with those who follow him «ἐν τῇ ὁδῷ» (Mark 10:32, 52), and named in Acts as the life and teaching of those who follow him. It is one idea in its stages, not two ideas that happen to share a phrase. Plain roads are excluded at both ends, as both records do.
+
+**Change to the list.** None. The unit stands as one concept, and the open item is closed. The Acts analyst's loose placement beneath U0869 stays as stated in the entry.
+
+## 19. U0745, U0677: new heavens and a new earth, and the new creation in Christ
+
+**Question.** U0745, Open disagreements (from g09:45), says that the new creation of 2 Cor 5:17 (U0677) is of the person in Christ, and that its record excludes a new physical world. The two are not merged, and whether they are one concept is kept open.
+
+**Entries and records.**
+- U0745 (2Pet.P3.concept.26, Rev.P3.CON13): «καινοὺς δὲ οὐρανοὺς καὶ γῆν καινὴν κατὰ τὸ ἐπάγγελμα αὐτοῦ προσδοκῶμεν» (2 Pet 3:13), after the dissolving of the present world. «Καὶ εἶδον οὐρανὸν καινὸν καὶ γῆν καινήν ... τὰ πρῶτα ἀπῆλθαν ... Ἰδοὺ καινὰ ποιῶ πάντα» (Rev 21:1, 4-5). It is placed beneath U0353 (creation and new creation) [agreed].
+- U0677 (Gal.P3.K030, 2Cor.CO7, Eph.P3.C019): «καινὴ κτίσις» (Gal 6:15). «εἴ τις ἐν Χριστῷ, καινὴ κτίσις· τὰ ἀρχαῖα παρῆλθεν, ἰδοὺ γέγονεν καινά» (2 Cor 5:17). «κτισθέντες ἐν Χριστῷ Ἰησοῦ» (Eph 2:10). It excludes a new physical world (g09.65).
+
+I read, in the order of writing: Isa 43:18-19 (Rahlfs «μὴ μνημονεύετε τὰ πρῶτα καὶ τὰ ἀρχαῖα ... ἰδοὺ ποιῶ καινά»); 65:17 (Rahlfs «ἔσται γὰρ ὁ οὐρανὸς καινὸς καὶ ἡ γῆ καινή»); 66:22; Gal 6:15; 2 Cor 4:6, 16; 5:17; Eph 2:10, 15; 2 Pet 3:10-13; Rev 21:1-5.
+
+**Options and support.** One concept: God's making new, taken from Isaiah, at both ends. Two concepts (g09): the person in Christ now, against a new world after the dissolving of the present one.
+
+**Decision and reason.** *Two concepts.* The text joins the two at their source. Both take up Isaiah's word of the new thing. 2 Cor 5:17 «τὰ ἀρχαῖα παρῆλθεν, ἰδοὺ γέγονεν καινά» answers Isa 43:18-19 Rahlfs «τὰ ἀρχαῖα ... ἰδοὺ ποιῶ καινά». Rev 21:4-5 «τὰ πρῶτα ἀπῆλθαν ... Ἰδοὺ καινὰ ποιῶ πάντα» answers the same verses, and 2 Pet 3:13 and Rev 21:1 answer Isa 65:17. Both, then, are forms of Isaiah's new creation, which the list holds as U0353, and the texts connect them through it. But each form is developed in its own terms and has its own object and time. In Galatians, 2 Corinthians and Ephesians the one made new is the person in Christ, now: «εἴ τις ἐν Χριστῷ», the inner man renewed day by day (2 Cor 4:16), created in Christ Jesus for good works (Eph 2:10). In 2 Peter and Revelation it is the heavens and the earth, after the present world has been dissolved by fire (2 Pet 3:10-12) and the first heaven and earth have passed away (Rev 21:1), with the end of death, the curse, the sea and the night. Neither form says what the other says. The relation is two particular forms of one broader concept, which the specification keeps as distinct concepts with the relation recorded.
+
+**Change to the list.** None to the units. U0745 and U0677 stand as two concepts, and the open item is closed. The reading supports placing U0677, like U0745, beneath U0353. The wording at both ends is 2 Cor 5:17 against Isa 43:18-19 Rahlfs. The list should record that relation for the council's tagging; it is not yet tagged, because no member judged that pair.
+
+## 20. U0746, U0696: the putting off of my tent, and the tent and the building from God
+
+**Question.** U0746, Open disagreements (from g09:47), states two options and keeps both open. (a) U0746 is one concept with U0696, because both speak of the present body as a tent taken down at death. (b) It is an image (the specification's kind 5), shared by two authors, and not a concept, because 2 Peter states it once and says nothing of the dwelling from God.
+
+**Entries and records.**
+- U0746 (2Pet.P3.concept.30, "the body as a tent put off at death"): «ἐφ’ ὅσον εἰμὶ ἐν τούτῳ τῷ σκηνώματι» (2 Pet 1:13); «ταχινή ἐστιν ἡ ἀπόθεσις τοῦ σκηνώματός μου» (1:14); «μετὰ τὴν ἐμὴν ἔξοδον» (1:15). Its analyst writes "Stated once, as the occasion of the letter: the apostle writes because he will die". The other Scripture it cites (2 Cor 5:1-4; Isa 38:12 Rahlfs) is recorded as observation. The same analyst records the tent as an image, 2Pet.P3.image.1 ("stands for: the body, and death").
+- U0696 (2Cor.CO24): «ἐὰν ἡ ἐπίγειος ἡμῶν οἰκία τοῦ σκήνους καταλυθῇ, οἰκοδομὴν ἐκ θεοῦ ἔχομεν» (2 Cor 5:1); «οὐ θέλομεν ἐκδύσασθαι ἀλλ’ ἐπενδύσασθαι, ἵνα καταποθῇ τὸ θνητὸν ὑπὸ τῆς ζωῆς» (5:4). It excludes the putting off of the tent as 2 Pet 1:13-14 states it.
+
+I read: Isa 38:12 (Rahlfs «ὥσπερ ὁ καταλύων σκηνὴν πήξας»); 2 Cor 4:14-5:8; 2 Pet 1:12-15.
+
+**Options and support.** As stated in the question.
+
+**Decision and reason.** *Not one concept with U0696. The reading supports option (b).* The two passages share the image of the body as a tent, but they say different things with it. Paul's concept is the building from God that replaces the dismantled tent, and the longing *not* to be unclothed but to be clothed over, so that the mortal is swallowed up by life (5:1-4). He names the unclothing in order to refuse it as the wish. Peter names his death as exactly that: «ἡ ἀπόθεσις τοῦ σκηνώματός μου», his departure (ἔξοδος). He says it as the occasion for writing his reminder (1:13-15), and he says nothing of a building from God or of being clothed over. So the idea of U0696 is not in 2 Peter, and the entry of U0696 excludes 2 Peter's. Option (a) therefore fails. What the two share is the image: a tent standing for the body, and its being taken down standing for death. Isa 38:12 uses it too, with the verb of 2 Cor 5:1 (καταλύω). That is what the specification calls an image, recorded as a unit of its own and gathered across the passages that use it. The 2 Peter analyst has already recorded it as 2Pet.P3.image.1. Apart from the image, 2 Peter states Peter's approaching death once, and that is a single statement, not a concept.
+
+**Change to the list.** U0746 is not merged with U0696. U0696 stands. The reading supports taking 2Pet.P3.concept.30 out of the list of concepts and listing it apart, as a record that, read against the text, describes no concept. The reason to be given is that it states once, as the occasion of the letter, the image recorded as 2Pet.P3.image.1, which 2 Cor 5:1-4 and Isa 38:12 also use. The image entry gathers it in the phase of the word studies. This change needs the project director's approval. If it is not approved, U0746 stands as its own unit, not merged.
+
+## 21. U0750, U0757: the authority given for building up, and the right given up for others
+
+**Question.** U0750, Open disagreements (from g09:51.1), and U0757 ask whether apostolic authority (ἐξουσία) is a concept that joins 1 Cor 9 and 2 Cor 10:8; 13:10. That is, whether U0750 and the ἐξουσία strand of U0757 are one concept.
+
+**Entries and records.**
+- U0750 (from g09:51.1; 2 Corinthians): «περὶ τῆς ἐξουσίας ἡμῶν, ἧς ἔδωκεν ὁ κύριος εἰς οἰκοδομὴν καὶ οὐκ εἰς καθαίρεσιν ὑμῶν» (2 Cor 10:8); «ἵνα παρὼν μὴ ἀποτόμως χρήσωμαι κατὰ τὴν ἐξουσίαν ἣν ὁ κύριος ἔδωκέν μοι» (13:10). It is placed beneath U0749, building up, by the member.
+- U0757 (g09:57; 1 Corinthians): «Πάντα μοι ἔξεστιν» (6:12; 10:23), the right (ἐξουσία) given up for others, and conscience (8:9; 9:4-18; 10:23-33).
+
+I read: 1 Cor 6:12; 8:9; 9:4-6, 12, 15-18; 10:23-24; 2 Cor 10:8; 12:19; 13:10.
+
+**Options and support.** One concept: the apostle's ἐξουσία in both letters, used or not used for the church's good. The wording meets: 1 Cor 9:12 «οὐκ ἐχρησάμεθα τῇ ἐξουσίᾳ ταύτῃ» and 2 Cor 13:10 «μὴ ... χρήσωμαι κατὰ τὴν ἐξουσίαν». Two concepts: the word is the same, but what it names differs.
+
+**Decision and reason.** *Two concepts.* In 1 Cor 9 the ἐξουσία is a right to receive: to eat and drink at the church's cost, to take a believing wife along, and to be spared from working (9:4-6). Others share that right over the church (9:12). It is the same right Paul has just named as the Corinthians' own, «ἡ ἐξουσία ὑμῶν αὕτη» (8:9), and he gives it up so as to put no hindrance in the way of the gospel. That is the idea of U0757, the right given up for others. In 2 Corinthians the ἐξουσία is a power given by the Lord to act upon the church, which Paul could use severely when present (13:10). It is not a right to receive anything. The same word in the same author names two different things, and the specification says a word is not a concept. The use of each is governed by building up («οὐ πάντα οἰκοδομεῖ», 1 Cor 10:23; «εἰς οἰκοδομήν», 2 Cor 10:8; 13:10), but that is the concept of U0749, beneath which U0750 already stands. It is not a concept of apostolic authority that joins the two. The shared verb χράομαι is the ordinary verb for using a right or a power and does not show a take-up.
+
+**Change to the list.** None. U0750 and U0757 stand as two concepts, and the open item is closed.
+
+## 22. U0753, U0722: bought with a price, and denying the Master that bought them
+
+**Question.** U0753, Open disagreements (from g09:53.1), keeps open whether its record (1Cor.P3.CON34) and that of U0722 (2Pet.P3.concept.17) are one concept of the Lord's purchase. The same question stands at U0722 (a), which lies outside my share of units. I decide it here because it stands in the Open disagreements of U0753, and I note this so that the project director can set this decision beside any other given at U0722.
+
+**Entries and records.**
+- U0753 (1Cor.P3.CON34): «οὐκ ἐστὲ ἑαυτῶν, ἠγοράσθητε γὰρ τιμῆς· δοξάσατε δὴ τὸν θεὸν ἐν τῷ σώματι ὑμῶν» (1 Cor 6:19-20); «τιμῆς ἠγοράσθητε· μὴ γίνεσθε δοῦλοι ἀνθρώπων» (7:23), after «δοῦλός ἐστιν Χριστοῦ» (7:22).
+- U0722 (2Pet.P3.concept.17): «καὶ τὸν ἀγοράσαντα αὐτοὺς δεσπότην ἀρνούμενοι, ἐπάγοντες ἑαυτοῖς ταχινὴν ἀπώλειαν» (2 Pet 2:1), answered by the slavery words of 2:19. It stands beneath U0612 (the false teachers) [recorded] and U0626 (the confession of Jesus and its denial) [agreed].
+
+I read: 1 Cor 6:19-20; 7:22-23; 2 Pet 2:1, 19-20; Jude 4; Rev 5:9.
+
+**Options and support.** One concept: the purchase (ἀγοράζω) of people by the Lord, who are therefore his slaves and not their own, stands in both. Two concepts (g09): the 2 Peter record names the denial as its concept, and the denial is what Jude 4 takes up («τὸν μόνον δεσπότην ... ἀρνούμενοι»).
+
+**Decision and reason.** *Two concepts.* The purchase is one idea in both passages. The Lord has bought people, so they belong to him as slaves to an owner: «οὐκ ἐστὲ ἑαυτῶν», «δοῦλός ἐστιν Χριστοῦ» (1 Cor 6:19; 7:22), and «δεσπότην» (2 Pet 2:1). But in 2 Peter the purchase is the ground of the charge, and the charge is the idea the letter develops. Those whom the Master bought disown him, bring in destructive heresies and are mastered by corruption (2:1, 19-20), and Jude 4 takes the same denial up. The 2 Peter record is built on that denial, and the list rightly places it beneath the denial of Jesus (U0626). In 1 Corinthians the purchase grounds the opposite command: belong to God in the body, and do not become slaves of men. So the two records share a ground and speak of different concepts. U0722 is grounded in U0753's idea. It is not one concept with it.
+
+**Change to the list.** None. U0753 and U0722 stand, and the open item is closed in U0753. The list should record the relation of U0722 to U0753 as "grounded in", with the wording at both ends: 2 Pet 2:1 «τὸν ἀγοράσαντα αὐτοὺς δεσπότην» against 1 Cor 6:20; 7:23 «ἠγοράσθητε ... τιμῆς». If another member's decision on U0722 (a) differs, the two are for the project director to compare.
+
+## 23. U0755: "God brings to nothing" (καταργέω), and death the last enemy
+
+**Question.** U0755, Open disagreements (from g09:55), says the record is built on one verb. It asks whether the passing of the partial gifts (1 Cor 13:8-11) and of food and the stomach (6:13) belong to the same idea as the bringing to nothing of the rulers and of death (2:6; 15:24-26), or whether the record groups the uses of a word. That is, whether the unit holds one concept or more than one.
+
+**Entries and records.** U0755 merges one record, 1Cor.P3.CON12, "God brings to nothing (καταργέω), and death the last enemy". It includes «ἵνα τὰ ὄντα καταργήσῃ» (1:28); «τῶν ἀρχόντων τοῦ αἰῶνος τούτου τῶν καταργουμένων» (2:6); «ὁ δὲ θεὸς καὶ ταύτην καὶ ταῦτα καταργήσει» (6:13); «εἴτε δὲ προφητεῖαι, καταργηθήσονται ... τὸ ἐκ μέρους καταργηθήσεται» (13:8, 10); «ὅταν καταργήσῃ πᾶσαν ἀρχὴν καὶ πᾶσαν ἐξουσίαν ... ἔσχατος ἐχθρὸς καταργεῖται ὁ θάνατος» (15:24-26); and the death swallowed up of 15:54-57. Its analyst records a design point of the book: "the verb reaches its last object in 15:24-26".
+
+I read: 1 Cor 1:26-29; 2:6-8; 6:12-14; 7:31; 13:8-12; 15:24-28, 54-57; with Isa 25:8 and Hos 13:14.
+
+**Options and support.**
+- One concept. The book returns to the verb and builds it to its last object, death (the analyst's design point). Every object is a thing of the present age that God renders void at the end: the rulers «τοῦ αἰῶνος τούτου» (2:6), the stomach set against the body that will be raised (6:13-14), the partial set against «τὸ τέλειον» (13:10), and every rule and death at «τὸ τέλος» (15:24). This joins 7:31, «παράγει γὰρ τὸ σχῆμα τοῦ κόσμου τούτου».
+- More than one concept. The objects differ in kind. 2:6 and 15:24-26 are powers hostile to God, with death named «ἐχθρός». 13:8-10 are good gifts that cease because they are partial, and the verb there stands beside «παύσονται». 6:13 is the bodily order of food, set against the raised body. 1:28 is God's choosing the things that are not, to shame the things that are, now. On this reading, what joins them is the word καταργέω, used in more than one sense ("render powerless" and "be done away, cease").
+
+**Decision and reason.** *Kept open.* Both readings rest on the wording, and the text does not decide between them. For one idea: the repeated verb in one letter, its building to death, and the eschatological frame that 2:6, 6:13, 13:10 and 15:24 share. Against one idea: 13:8 pairs καταργηθήσονται with παύσονται of good things passing, and 15:26 names death an enemy. Love "never falls" against gifts that cease is a contrast of a different kind from the subjection of enemies under Christ's feet (15:25). Whether καταργέω carries one sense or two across these places is a question for the word study of καταργέω, which assigns each occurrence to a sense by reading. Its outcome bears directly on this question, so I do not decide it before that reading is done, and I do not resolve it by preference.
+
+**Change to the list.** None for now. The unit stands as it is, with both options stated under Open disagreements as above. The council should take the question up again when the word study of καταργέω is done. If that study finds two senses, the passages 1:28, 6:13 and 13:8-11 should be moved from this unit's Includes to the concepts that hold them (U0752 for 6:13-14; the gifts and love for 13:8-11; God's choosing of the weak for 1:28), and the unit kept as "The last enemy to be brought to nothing is death", with 2:6; 15:24-26, 54-57.
+
+## 24. U0756, U0408: the Lord's supper, and the new covenant
+
+**Question.** U0756, Open disagreements (from g09:56), notes that the new covenant of 1 Cor 11:25 and U0408 (the new and everlasting covenant) share the term καινὴ διαθήκη. g09 did not merge the records, because the 1 Corinthians record is of the supper. It keeps open whether the new covenant should be one entry that draws in 1 Cor 11:25.
+
+**Entries and records.**
+- U0756 (1Cor.P3.CON18): the cup and the bread as a sharing in the blood and body of Christ, which makes the many one body (10:16-17). «Τοῦτο τὸ ποτήριον ἡ καινὴ διαθήκη ἐστὶν ἐν τῷ ἐμῷ αἵματι» (11:25). The eating proclaims the Lord's death until he comes, and unworthy eating falls under judgement (11:26-32).
+- U0408 (Jer.P3.concept.04, Ezek.concept.20, Heb.P3.C.009, 2Cor.CO4): the new covenant promised in Jer 31:31-34, named everlasting (Jer 32:40; Ezek 37:26), taken up in Hebrews as inaugurated by Jesus' blood (Heb 8:6-13; 9:15-20) and in 2 Cor 3:6 «διακόνους καινῆς διαθήκης».
+
+I read, in the order of writing: Exod 24:8; Jer 31:31-34; Luke 22:20; 1 Cor 10:16-21; 11:23-32; 2 Cor 3:3-6; Heb 8:8-13; 9:15-20.
+
+**Options and support.** One entry for the new covenant, drawing in 1 Cor 11:25: the same term, «ἡ καινὴ διαθήκη», which is Jeremiah's «בְּרִית חֲדָשָׁה», joined to blood as in Heb 9:15-20. Two entries (g09): the 1 Corinthians record is the supper.
+
+**Decision and reason.** *Two concepts. 1 Cor 11:25 is a passage of both.* The covenant named over the cup is the new covenant of U0408. It is «καινὴ διαθήκη», the covenant Jeremiah promised (31:31), joined to blood as Exod 24:8 joins the first covenant to blood and as Hebrews joins the new covenant to Jesus' blood (9:15-20). That strand of U0756 is the idea of U0408. But U0756 is not the new covenant. Its centre is the supper. It is the sharing in Christ's blood and body that makes the many one body (10:16-17), set against the table of demons (10:21). It is the proclaiming of the Lord's death until he comes, and the judgement on unworthy eating. None of that is in U0408. A passage may show more than one concept, so 1 Cor 11:25 stands in both. This is a passage shared by two concepts, not two concepts that are one.
+
+**Change to the list.** None to the units. U0756 and U0408 stand, and the open item is closed. The list should record a relation between them, the supper and the new covenant in Christ's blood, at 1 Cor 11:25 against Jer 31:31. 1 Cor 11:25 (with Luke 22:20, whose words the edition marks as of doubtful text) should be named in U0408's Includes as a passage that names it, for the concept study of the new covenant.
+
