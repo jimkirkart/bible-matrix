@@ -562,176 +562,181 @@ Pass 3 concept council, last stage. Writer w11, 2026-12-29. The entries follow t
    - From g09:64.2 and g09:31: whether this entry and U0731 (The Lord glorified in his saints, and they in him) are one concept, the believers' share in the Lord's glory; the options are stated under U0731.
    - From g09:64.2: the sense of κατοπτριζόμενοι is handed on (2Cor.HO9).
 
-### U0765. Reconciliation: God reconciling the world to himself in Christ
+### U0765. Reconciliation (καταλλαγή): God reconciling the world to himself in Christ; reconciled to God through the death of his Son, having made peace through the blood of his cross
 
-1. **Name**: Reconciliation (καταλλαγή): God reconciling the world to himself in Christ; reconciled to God through the death of his Son, making peace by the blood of the cross.
-2. **Description**: God reconciled to himself, through Christ and the death of his Son on the cross, the world and those who were his enemies, Jew and Gentile in one body, and through him all things on earth and in heaven, not counting their trespasses and making peace by the blood of the cross, so that the justified have peace with God, and he gave the apostles the ministry and word of reconciliation, appealing through them, "be reconciled to God", in the present day of salvation (2 Cor 5:18-6:2; Rom 5:1, 10-11; 11:15; Eph 2:14-17; Col 1:20-22).
-3. **Original terms**: καταλλάσσω / καταλλαγή (katallassō / katallagē, "reconcile / reconciliation"); ἀποκαταλλάσσω (apokatallassō, "reconcile fully"); πρεσβεύομεν (presbeuomen, "we are ambassadors"); μὴ λογιζόμενος αὐτοῖς τὰ παραπτώματα (mē logizomenos autois ta paraptōmata, "not counting their trespasses against them"); ἰδοὺ νῦν ἡμέρα σωτηρίας (idou nyn hēmera sōtērias, "behold, now is the day of salvation"); εἰρήνη (eirēnē, "peace"); εἰρήνην ἔχομεν πρὸς τὸν θεόν (eirēnēn echomen pros ton theon, "we have peace with God"); εἰρηνοποιέω (eirēnopoieō, "make peace"); διὰ τοῦ αἵματος τοῦ σταυροῦ (dia tou haimatos tou staurou, "through the blood of the cross"); ἐχθροί (echthroi, "enemies"); ἀποκτείνας τὴν ἔχθραν (apokteinas tēn echthran, "having killed the enmity"); αὐτὸς γάρ ἐστιν ἡ εἰρήνη ἡμῶν (autos gar estin hē eirēnē hēmōn, "for he is our peace").
+1. **Name**: Reconciliation (καταλλαγή): God reconciling the world to himself in Christ; reconciled to God through the death of his Son, having made peace through the blood of his cross.
+2. **Description**: God reconciled to himself, through Christ and the death of his Son on the cross, the world and those who were his enemies, Jew and Gentile in one body, and through him all things on earth and in heaven, not imputing their trespasses, and having made peace through the blood of his cross, so that the justified have peace with God, and he gave the apostles the ministry and word of reconciliation, appealing through them, "be ye reconciled to God", in the present day of salvation (2 Cor 5:18-6:2; Rom 5:1, 10-11; 11:15; Eph 2:14-17; Col 1:20-22).
+3. **Original terms**: καταλλάσσω / καταλλαγή (katallassō / katallagē, "reconcile / reconciliation"); ἀποκαταλλάσσω (apokatallassō, "reconcile fully"); πρεσβεύομεν (presbeuomen, "we are ambassadors"); μὴ λογιζόμενος αὐτοῖς τὰ παραπτώματα (mē logizomenos autois ta paraptōmata, "not imputing their trespasses unto them"); ἰδοὺ νῦν ἡμέρα σωτηρίας (idou nyn hēmera sōtērias, "behold, now is the day of salvation"); εἰρήνη (eirēnē, "peace"); εἰρήνην ἔχομεν πρὸς τὸν θεόν (eirēnēn echomen pros ton theon, "we have peace with God"); εἰρηνοποιέω (eirēnopoieō, "make peace"); διὰ τοῦ αἵματος τοῦ σταυροῦ (dia tou haimatos tou staurou, "through the blood of the cross"); ἐχθροί (echthroi, "enemies"); ἀποκτείνας τὴν ἔχθραν (apokteinas tēn echthran, "having killed the enmity"); αὐτὸς γάρ ἐστιν ἡ εἰρήνη ἡμῶν (autos gar estin hē eirēnē hēmōn, "for he is our peace").
 4. **Includes and excludes**: Includes 2 Cor 5:18-6:2, with Isa 49:8 at 6:2; the reconciliation of the world (Rom 11:15); peace with God and peace between the peoples as one work (Eph 2:14-17); the gospel of peace (Eph 6:15); the peace of Christ ruling in the one body (Col 3:15); the God of peace with them (Rom 15:33; 16:20). Excludes God reconciled to man after his anger, which the text reverses; the reconciliation between Paul and the church (2 Cor 6:11-13; 7:2), an application; peace among men without God or made by human agreement; a reconciliation that depends on man's prior change; any lack in the reconciling work (Col 1:22). Peace as absence of conflict among men (Rom 12:18) is a related but separate use. Lies near the peace of God that guards hearts (Phil 4:7, in U0726).
-5. **Belongs to**: U0672 (Jew and Gentile one people: the two made one, no distinction; g10:E42), for the Ephesians record; U0792 (All things in Christ: his preeminence over all, and all things summed up in him; g10:E48), for the Colossians record; from the Belongs to field of g10:E43, which writes it under E48. g09:66 and the Romans record name none.
-6. **Contains**: U0766 (Christ made sin for us, so that we become the righteousness of God in him; g09:66.1), from the Contains field of g09:66.
+5. **Belongs to**: U0672 (Jew and Gentile one people: the two made one, no distinction; g10:E42) [recorded: g10:E43]; U0792 (All things in Christ: his preeminence over all, and all things summed up in him; g10:E48) [recorded: g10:E43].
+6. **Contains**: U0766 (Christ made sin for us, so that we become the righteousness of God in him; g09:66.1) [recorded: g09:66].
 7. **Books**: 2 Corinthians, Romans, Ephesians, Colossians.
 8. **Merged records**: 2Cor.CO10 (g09:66); Rom.P3.concept.24, Eph.P3.C013, Col.concept.5 (g10:E43).
 9. **Open disagreements**:
    - From g09:66: "τῷ ἀνδρὶ καταλλαγήτω" (1 Cor 7:11) is reconciliation between spouses and in no record of this concept.
    - From g10:E43: none on its merge, since all three records use καταλλάσσω or ἀποκαταλλάσσω of God reconciling enemies through Christ's death, and each names the others' letters; the two broader concepts come from different records (the Ephesians record places it under the two made one, the Colossians record under Christ's preeminence), and the Romans record names none.
+   - g10:E43 records E42 for the Ephesians record and E48 for the Colossians record, and g10 wrote it under E48; g09:66 and the Romans record name no broader concept.
 
-### U0766. Christ made sin for us, so that we become the righteousness of God in him
+### U0766. He hath made him to be sin for us, who knew no sin; that we might be made the righteousness of God in him (τὸν μὴ γνόντα ἁμαρτίαν ὑπὲρ ἡμῶν ἁμαρτίαν ἐποίησεν, ἵνα ἡμεῖς γενώμεθα δικαιοσύνη θεοῦ ἐν αὐτῷ)
 
-1. **Name**: Him who knew no sin he made sin for us, so that we might become the righteousness of God in him (τὸν μὴ γνόντα ἁμαρτίαν ὑπὲρ ἡμῶν ἁμαρτίαν ἐποίησεν, ἵνα ἡμεῖς γενώμεθα δικαιοσύνη θεοῦ ἐν αὐτῷ).
+1. **Name**: He hath made him to be sin for us, who knew no sin; that we might be made the righteousness of God in him (τὸν μὴ γνόντα ἁμαρτίαν ὑπὲρ ἡμῶν ἁμαρτίαν ἐποίησεν, ἵνα ἡμεῖς γενώμεθα δικαιοσύνη θεοῦ ἐν αὐτῷ).
 2. **Description**: God made the sinless Christ sin on our behalf, so that in him believers become God's righteousness, which the ministry of righteousness proclaims (2 Cor 3:9; 5:21).
 3. **Original terms**: τὸν μὴ γνόντα ἁμαρτίαν ὑπὲρ ἡμῶν ἁμαρτίαν ἐποίησεν (ton mē gnonta hamartian hyper hēmōn hamartian epoiēsen, "him who knew no sin he made sin for us"); δικαιοσύνη θεοῦ ἐν αὐτῷ (dikaiosynē theou en autō, "the righteousness of God in him"); ἡ διακονία τῆς δικαιοσύνης (hē diakonia tēs dikaiosynēs, "the ministry of righteousness").
 4. **Includes and excludes**: Includes 2 Cor 3:9; 5:21. Excludes a decision between "sin" and "sin offering" (2Cor.HO8), and righteousness as the giver's generosity (9:9-10).
-5. **Belongs to**: U0765 (Reconciliation: God reconciling the world to himself in Christ): 2Cor.CO11 belongs to CO10.
-6. **Contains**: None recorded.
+5. **Belongs to**: U0765 (Reconciliation: God reconciling the world to himself in Christ; g09:66 with g10:E43) [recorded: g09:66.1].
+6. **Contains**: None.
 7. **Books**: 2 Corinthians.
 8. **Merged records**: 2Cor.CO11 (g09:66.1).
 9. **Open disagreements**:
    - From g09:66.1 and g09:38: whether the δικαιοσύνη θεοῦ of 2 Cor 5:21 and of 2 Pet 1:1 are one concept; see U0738 (Righteousness).
 
-### U0767. Godly grief that works repentance
+### U0767. Grief according to God works repentance to salvation (ἡ γὰρ κατὰ θεὸν λύπη μετάνοιαν εἰς σωτηρίαν ἀμεταμέλητον ἐργάζεται)
 
 1. **Name**: Grief according to God works repentance to salvation (ἡ γὰρ κατὰ θεὸν λύπη μετάνοιαν εἰς σωτηρίαν ἀμεταμέλητον ἐργάζεται).
 2. **Description**: Grief caused by a rebuke and borne before God works repentance to salvation without regret, with earnestness and zeal, while the world's grief works death (2 Cor 2:1-7; 7:8-12; 12:21).
 3. **Original terms**: ἡ κατὰ θεὸν λύπη (hē kata theon lypē, "grief according to God"); μετάνοια (metanoia, "repentance"); ἡ τοῦ κόσμου λύπη (hē tou kosmou lypē, "the grief of the world"); ἀμεταμέλητος (ametamelētos, "without regret").
 4. **Includes and excludes**: Includes 2 Cor 2:1-7; 7:8-12; 12:21. Excludes grief as mere pain unless it leads to repentance, and the excessive grief that could swallow up the forgiven offender (2:7).
-5. **Belongs to**: None recorded.
-6. **Contains**: None recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: 2 Corinthians.
 8. **Merged records**: 2Cor.CO14 (g09:67).
 9. **Open disagreements**:
-   - From g09:67: repentance is also in 2 Pet 3:9 (U0744, The Lord's patience for repentance); whether repentance is a broader concept that joins them is kept open. (U0744 was agreed narrower than U0555, Repentance and turning; no relation of this entry to U0555 is recorded.) The identity of the offender and of the tearful letter is handed on (2Cor.HO5).
+   - From g09:67: repentance is also in 2 Pet 3:9 (U0744, The Lord's patience for repentance); whether repentance is a broader concept that joins them is kept open. (U0744 was agreed narrower than U0555, Repentance and turning.) With U0555: g09 and g07 both judged g09:67 and g07.E64 related but distinct: g07.E64 is repentance called for and turning to God, and g09:67 the grief that works it, within a church's discipline ("ἡ γὰρ κατὰ θεὸν λύπη μετάνοιαν εἰς σωτηρίαν ἀμεταμέλητον ἐργάζεται", 2 Cor 7:10; Luke 15:7). g09 also judged g09:67 and g12.E22 related but distinct, both being repentance as God's work in those rebuked (2 Cor 7:10; "μήποτε δώῃ αὐτοῖς ὁ θεὸς μετάνοιαν", 2 Tim 2:25), but g12.E22 is repentance called for, given and refused; g12 did not judge that pair. No member judged either pair as broader or narrower, and the units stay separate. The identity of the offender and of the tearful letter is handed on (2Cor.HO5).
 
-### U0768. Commendation by the Lord, not self-commendation
+### U0768. Not he that commendeth himself is approved, but whom the Lord commendeth (οὐ γὰρ ὁ ἑαυτὸν συνιστάνων, ἐκεῖνός ἐστιν δόκιμος, ἀλλὰ ὃν ὁ κύριος συνίστησιν)
 
-1. **Name**: Not the one who commends himself is approved, but the one whom the Lord commends (οὐ γὰρ ὁ ἑαυτὸν συνιστάνων, ἐκεῖνός ἐστιν δόκιμος, ἀλλὰ ὃν ὁ κύριος συνίστησιν).
+1. **Name**: Not he that commendeth himself is approved, but whom the Lord commendeth (οὐ γὰρ ὁ ἑαυτὸν συνιστάνων, ἐκεῖνός ἐστιν δόκιμος, ἀλλὰ ὃν ὁ κύριος συνίστησιν).
 2. **Description**: The apostles do not commend themselves by letters: the church is their letter written by the Spirit, they commend themselves only by the open statement of the truth and by enduring as God's servants, and the approved man is the one the Lord commends (2 Cor 3:1-3; 4:2; 6:4; 10:12, 18).
 3. **Original terms**: συνίστημι (synistēmi, "commend"); συστατικαὶ ἐπιστολαί (systatikai epistolai, "letters of commendation"); ἐπιστολὴ Χριστοῦ (epistolē Christou, "a letter of Christ"); ὃν ὁ κύριος συνίστησιν (hon ho kyrios synistēsin, "whom the Lord commends").
-4. **Includes and excludes**: Includes 2 Cor 3:1-3; 4:2; 5:12; 6:4; 10:12, 18; 12:11. Excludes letters of commendation as a social custom apart from the argument.
-5. **Belongs to**: None recorded. 2 Cor 10:18 joins it to approval ("δόκιμος").
-6. **Contains**: None recorded.
+4. **Includes and excludes**: Includes 2 Cor 3:1-3; 4:2; 5:12; 6:4; 10:12, 18; 12:11. Excludes letters of commendation as a social custom apart from the argument. 2 Cor 10:18 joins the idea to approval ("δόκιμος"), as the first-stage entry notes.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: 2 Corinthians.
 8. **Merged records**: 2Cor.CO17 (g09:68).
 9. **Open disagreements**:
    - From g09:68: whether it is narrower than U0721 (Testing and approval (δοκιμάζω, δόκιμος); g09:15), on 2 Cor 10:18, is kept open.
 
-### U0769. The church betrothed to Christ, and the jealousy of God
+### U0769. I have espoused you to one husband, that I may present you as a chaste virgin to Christ (ἡρμοσάμην γὰρ ὑμᾶς ἑνὶ ἀνδρὶ παρθένον ἁγνὴν παραστῆσαι τῷ Χριστῷ); the jealousy of God
 
-1. **Name**: I betrothed you to one husband, to present you as a pure virgin to Christ (ἡρμοσάμην γὰρ ὑμᾶς ἑνὶ ἀνδρὶ παρθένον ἁγνὴν παραστῆσαι τῷ Χριστῷ); the jealousy of God.
-2. **Description**: The apostle betrothed the church to one husband, Christ, to present her as a pure virgin, and is jealous for her with God's jealousy lest her mind be corrupted from devotion to Christ (2 Cor 11:2-3).
-3. **Original terms**: ζηλῶ ὑμᾶς θεοῦ ζήλῳ (zēlō hymas theou zēlō, "I am jealous for you with God's jealousy"); ἡρμοσάμην ὑμᾶς ἑνὶ ἀνδρί (hērmosamēn hymas heni andri, "I betrothed you to one husband"); παρθένος ἁγνή (parthenos hagnē, "pure virgin").
+1. **Name**: I have espoused you to one husband, that I may present you as a chaste virgin to Christ (ἡρμοσάμην γὰρ ὑμᾶς ἑνὶ ἀνδρὶ παρθένον ἁγνὴν παραστῆσαι τῷ Χριστῷ); the jealousy of God.
+2. **Description**: The apostle betrothed the church to one husband, Christ, to present her as a chaste virgin, and is jealous for her with God's jealousy lest her mind be corrupted from devotion to Christ (2 Cor 11:2-3).
+3. **Original terms**: ζηλῶ ὑμᾶς θεοῦ ζήλῳ (zēlō hymas theou zēlō, "I am jealous for you with God's jealousy"); ἡρμοσάμην ὑμᾶς ἑνὶ ἀνδρί (hērmosamēn hymas heni andri, "I have espoused you to one husband"); παρθένος ἁγνή (parthenos hagnē, "chaste virgin").
 4. **Includes and excludes**: Includes 2 Cor 11:2-3. Excludes marriage among believers.
-5. **Belongs to**: None recorded.
-6. **Contains**: None recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: 2 Corinthians.
 8. **Merged records**: 2Cor.CO22 (g09:69).
 9. **Open disagreements**:
    - From g09:69: stated once. The record rests on observations only (Hos 2:19-20; Isa 54:5; 62:5; Exod 20:5; Eph 5:25-27; Rev 19:7; 21:2) and links none; whether it stands as a concept depends on the merge with those books' records. The Lord provoked to jealousy (1 Cor 10:22, "παραζηλοῦμεν τὸν κύριον", within U0077, Idols and the living and true God; g09:9) is near it.
    - With U0789 (Marriage referred to Christ and the church; g10:E41): g09 judged related but distinct: both are the church presented to Christ as a bride, by the same author with the same verb παρίστημι ("παρθένον ἁγνὴν παραστῆσαι τῷ Χριστῷ", 2 Cor 11:2; "ἵνα παραστήσῃ αὐτὸς ἑαυτῷ ἔνδοξον τὴν ἐκκλησίαν", Eph 5:27, after 5:25), but E41 is the marriage of husband and wife referred to Christ and the church, and its own is the betrothal and God's jealousy for the church, without speaking of human marriage; its doubt: if the church as Christ's bride is taken as the centre of E41, they are one. g10 judged the same idea: the church as the bride of Christ presented to him pure, with the same verb and the same bridal relation by the same author (2 Cor 11:2; Eph 5:25-27); its doubt: E41 is centred on the marriage of husband and wife referred to Christ and the church (Eph 5:31-32, Gen 2:24) and g09:69 on the betrothal and God's jealousy, the husband-wife side of E41 being in g09:62 (U0761), so the pair may be judged related but distinct.
 
-### U0770. According to the flesh (κατὰ σάρκα), and by the power of God
+### U0770. According to the flesh (κατὰ σάρκα), set against the power of God: "walking in the flesh we do not war according to the flesh"
 
 1. **Name**: According to the flesh (κατὰ σάρκα), set against the power of God: "walking in the flesh we do not war according to the flesh".
 2. **Description**: Planning, knowing, walking, warring and boasting according to the flesh are set against God's grace, the Spirit and divine power, so that the apostles live in the flesh without warring according to it (2 Cor 1:12, 17; 5:16; 10:2-4; 11:18).
 3. **Original terms**: κατὰ σάρκα (kata sarka, "according to the flesh"); σοφία σαρκική (sophia sarkikē, "fleshly wisdom"); ἐν σαρκί (en sarki, "in the flesh"); σαρκικά (sarkika, "fleshly").
 4. **Includes and excludes**: Includes 2 Cor 1:12, 17; 5:16; 10:2-4; 11:18. Excludes σάρξ as the body that suffers (4:11; 7:5; 12:7).
-5. **Belongs to**: None recorded.
-6. **Contains**: None recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: 2 Corinthians.
 8. **Merged records**: 2Cor.CO25 (g09:70).
 9. **Open disagreements**:
    - From g09:70: "σαρκικοί ... κατὰ ἄνθρωπον περιπατεῖτε" (1 Cor 3:1-3) and "οὐ πολλοὶ σοφοὶ κατὰ σάρκα" (1 Cor 1:26) are within other 1 Corinthians records; whether one concept joins them is kept open.
 
-### U0771. The righteousness of God (δικαιοσύνη θεοῦ)
+### U0771. The righteousness of God (δικαιοσύνη θεοῦ) revealed in the gospel
 
 1. **Name**: The righteousness of God (δικαιοσύνη θεοῦ) revealed in the gospel.
 2. **Description**: God's own righteousness, revealed in the gospel and shown now in Christ's death, by which he is just and justifies the one who has faith (Rom 1:17; 3:21-26).
 3. **Original terms**: δικαιοσύνη θεοῦ (dikaiosynē theou, "righteousness of God"); ἀποκαλύπτεται (apokalyptetai, "is revealed"); πεφανέρωται (pephanerōtai, "has been made manifest"); δίκαιον καὶ δικαιοῦντα (dikaion kai dikaiounta, "just and justifying"); ἡ τοῦ θεοῦ δικαιοσύνη (hē tou theou dikaiosynē, Rom 10:3).
 4. **Includes and excludes**: Includes God's rightness as judge and keeper of his word, and the righteous standing he gives to those who believe. Excludes a righteousness of one's own (ἰδία δικαιοσύνη, Rom 10:3) and righteousness as civic virtue. Lies near but outside: the doing of what God requires in Matthew (U0823, Righteousness (δικαιοσύνη) and doing the will of the Father; g10:E100), which Matthew does not set in these terms.
-5. **Belongs to**: None recorded.
-6. **Contains**: U0662 (Righteousness by faith apart from works of law; g10:E02), from the Contains field of g10:E01.
+5. **Belongs to**: U0738 (Righteousness (δικαιοσύνη); g09:38) [one member: g09:38].
+6. **Contains**: U0662 (Righteousness by faith apart from works of law; g10:E02) [disputed: g10:E01].
 7. **Books**: Romans.
 8. **Merged records**: Rom.P3.concept.01 (g10:E01).
 9. **Open disagreements**:
    - From g10:E01: none within the entry; where Phil 3:9 (ἡ ἐκ θεοῦ δικαιοσύνη) is placed is stated under U0662 (Righteousness by faith apart from works of law; g10:E02).
    - With U0738 (Righteousness (δικαιοσύνη); g09:38): g09 judged its entry broader than E01, on δικαιοσύνη θεοῦ with πίστις at both ends (2 Pet 1:1; Rom 3:21-22), with the doubt that 2 Pet 1:1 may mean God's fairness in giving equal faith; g10 did not judge the pair. The support is given in full under U0738.
+   - With U0662 (Righteousness by faith apart from works of law; g10:E02), which the Contains field of g10:E01 records: U0662 also holds g08.E89 (Justification and righteousness before God). g08 judged g08.E89 and E01 related but distinct: g08.E89 is the justification of man ("εἰ γὰρ διὰ νόμου δικαιοσύνη", Gal 2:21), and E01 God's own righteousness by which he is just and justifies (Rom 1:17; 3:21-26); g10 did not judge that pair. Because a member judged an entry of U0662 otherwise than the record, the relation is written as disputed.
 
-### U0772. All under sin: sin that reigns and kills, and the dead in trespasses
+### U0772. All under sin (πάντες ὑφ’ ἁμαρτίαν): sin that reigns in death, and man dead in trespasses and sins
 
 1. **Name**: All under sin (πάντες ὑφ’ ἁμαρτίαν): sin that reigns in death, and man dead in trespasses and sins.
 2. **Description**: All men, Jew and Gentile, are under sin, which entered through one man and reigns in death, so that apart from God they are dead in trespasses and sins, walking by the flesh and subject to wrath (Rom 3:9, 23; 5:12, 21; Eph 2:1-3).
 3. **Original terms**: ὑφ’ ἁμαρτίαν (hyph’ hamartian, "under sin"); ἐβασίλευσεν ἡ ἁμαρτία (ebasileusen hē hamartia, "sin reigned"); τὰ ὀψώνια τῆς ἁμαρτίας θάνατος (ta opsōnia tēs hamartias thanatos, "the wages of sin is death"); νεκροὶ τοῖς παραπτώμασιν καὶ ταῖς ἁμαρτίαις (nekroi tois paraptōmasin kai tais hamartiais, "dead in trespasses and sins", Eph 2:1); τέκνα φύσει ὀργῆς (tekna physei orgēs, "children by nature of wrath"); ἀπηλλοτριωμένοι τῆς ζωῆς τοῦ θεοῦ (apēllotriōmenoi tēs zōēs tou theou, "alienated from the life of God", Eph 4:18); ἄθεοι ἐν τῷ κόσμῳ (atheoi en tō kosmō, "without God in the world").
 4. **Includes and excludes**: Includes sin that enslaves, dwells in the flesh, seizes the commandment and deceives (Rom 6-7); God shutting all up in disobedience to have mercy on all (Rom 11:32); the darkened mind and hardened heart of the Gentiles (Eph 4:17-19); "we all ... as the rest" (Eph 2:3). Excludes sin as a mere list of acts; the law as sin (Rom 7:7); a state man can leave by his own power. Lies near U0821 (Once and now; g10:E97), whose "once" is this state, and U0698 (Darkness and light; g10:E58).
-5. **Belongs to**: None recorded.
-6. **Contains**: U0754 (Adam and Christ: the first and the last Adam; g09:54 with g10:E08), from the Contains field of g10:E07.
+5. **Belongs to**: None.
+6. **Contains**: U0754 (Adam and Christ: the first and the last Adam; g09:54 with g10:E08) [disputed: g10:E07].
 7. **Books**: Romans, Ephesians.
 8. **Merged records**: Rom.P3.concept.05, Eph.P3.C008 (g10:E07).
 9. **Open disagreements**:
    - From g10:E07: none on its merge, since each record names the other's letter (Rom.05 names Eph 2:1-3; Eph.C008 names Rom 1:21-24; 5:12; 6:23).
    - With U0251 (man made upright, and no one righteous, "אֵין צַדִּיק בָּאָרֶץ אֲשֶׁר יַעֲשֶׂה־טּוֹב וְלֹא יֶחֱטָא"; g03 `g03-norighteous`): g10 judged related but distinct: Rom 3:10 ("Οὐκ ἔστιν δίκαιος οὐδὲ εἷς") opens Paul's chain of Scripture in words close to Eccl 7:20 (LXX "οὐκ ἔστιν δίκαιος ἐν τῇ γῇ"), and both state that no man is righteous, but `g03-norighteous` is Qohelet's observation of man made upright who sought many devices, while E07 is all under sin as a power that reigns in death through one man (Rom 5:12, 21) and the dead in trespasses (Eph 2:1); its doubt: Rom 3:10-12 is usually traced to Ps 14:1-3 ("אֵין עֹשֵׂה־טוֹב"), so the link of wording is uncertain, and if "none righteous" is held as a concept, E07 contains it. g03 judged the same idea: Rom 3:10 has the words of Eccl 7:20 LXX, Rom 3:12, 23 say all have sinned, and Rom 5:12 (sin entering through one man) answers Eccl 7:29 ("עָשָׂה הָאֱלֹהִים אֶת־הָאָדָם יָשָׁר"): all men under sin, though made upright; its doubt is the same about Ps 14:1-3, and that E07 adds the reign of death and man dead in trespasses, which Ecclesiastes does not state.
+   - With U0754 (Adam and Christ: the first and the last Adam; g09:54 with g10:E08): the Contains field of g10:E07 records E08; g09 judged g09:54 and E07 related but distinct, and g10 did not judge that pair. The support is given under U0754.
 
-### U0773. Adoption as sons (υἱοθεσία)
+### U0773. Adoption as sons (υἱοθεσία): children and heirs of God
 
 1. **Name**: Adoption as sons (υἱοθεσία): children and heirs of God.
-2. **Description**: God destined believers to be his sons through Jesus Christ, and by the Spirit of adoption they cry Abba, are children and heirs of God and fellow heirs with Christ, and wait for the adoption, the redemption of the body (Rom 8:15-23; Eph 1:5).
-3. **Original terms**: υἱοθεσία (huiothesia, "adoption as sons"); πνεῦμα υἱοθεσίας (pneuma huiothesias, "Spirit of adoption"); Αββα ὁ πατήρ (Abba ho patēr, "Abba, Father"); κληρονόμοι θεοῦ, συγκληρονόμοι Χριστοῦ (klēronomoi theou, synklēronomoi Christou, "heirs of God, fellow heirs with Christ"); προορίσας ἡμᾶς εἰς υἱοθεσίαν (proorisas hēmas eis huiothesian, "having destined us for adoption", Eph 1:5); υἱοὶ θεοῦ ζῶντος (huioi theou zōntos, "sons of the living God", Rom 9:26).
+2. **Description**: God destined believers to be his sons through Jesus Christ, and by the Spirit of adoption they cry Abba, are children and heirs of God and joint-heirs with Christ, and wait for the adoption, the redemption of the body (Rom 8:15-23; Eph 1:5).
+3. **Original terms**: υἱοθεσία (huiothesia, "adoption as sons"); πνεῦμα υἱοθεσίας (pneuma huiothesias, "Spirit of adoption"); Αββα ὁ πατήρ (Abba ho patēr, "Abba, Father"); κληρονόμοι θεοῦ, συγκληρονόμοι Χριστοῦ (klēronomoi theou, synklēronomoi Christou, "heirs of God, and joint-heirs with Christ"); προορίσας ἡμᾶς εἰς υἱοθεσίαν (proorisas hēmas eis huiothesian, "having destined us for adoption", Eph 1:5); υἱοὶ θεοῦ ζῶντος (huioi theou zōntos, "sons of the living God", Rom 9:26).
 4. **Includes and excludes**: Includes the believers as "beloved children" (Eph 5:1). Excludes natural descent and sonship earned. Israel's adoption (Rom 9:4) is a related use named among its privileges. Lies near but outside: the sonship of Jesus (U0565, The Son and the Father; g10:E109) and the "sons of God" of Matt 5:9, 45, which no record compiles.
-5. **Belongs to**: U0622 (The Holy Spirit given to God's people; the unit holding g10:E11 The Spirit of God given to and dwelling in believers), for the Romans record; U0584 (God's purpose by election, before the ages, carried out in Christ; g10:E15), for the Ephesians record; from the Belongs to field of g10:E12, which writes it under E15.
-6. **Contains**: None recorded.
+5. **Belongs to**: U0622 (The Holy Spirit given to God's people; the unit holding g10:E11 The Spirit of God given to and dwelling in believers) [recorded: g10:E12]; U0584 (God's purpose by election, before the ages, carried out in Christ; g10:E15) [recorded: g10:E12]; U0627 (Sonship to God (υἱοὶ θεοῦ, τέκνα θεοῦ); g08.E42) [disputed: g08.E42].
+6. **Contains**: None.
 7. **Books**: Romans, Ephesians.
 8. **Merged records**: Rom.P3.concept.10, Eph.P3.C002 (g10:E12).
 9. **Open disagreements**:
    - From g10:E12: none on its merge (the same word, υἱοθεσία; Eph.C002 names Rom 8:15, 23).
    - With U0627 (Sonship to God (υἱοὶ θεοῦ, τέκνα θεοῦ); g08.E42): g10 judged the same idea: adoption as sons through Christ, with the Spirit crying Abba, and heirship, in the same words (Rom 8:15-17; Eph 1:5; Gal 4:5-7 "ἵνα τὴν υἱοθεσίαν ἀπολάβωμεν ... κρᾶζον· Αββα ὁ πατήρ ... εἰ δὲ υἱός, καὶ κληρονόμος διὰ θεοῦ"); its doubt: g08.E42 joins sonship through faith (Gal 3:26) and the Johannine children of God, if it holds them, while E12 includes the adoption still awaited, the redemption of the body (Rom 8:23), which Galatians does not state. g08 judged its entry broader: the adoption half of its entry is word for word the other's concept (Gal 4:5-7; 3:26; Rom 8:15, 17; Eph 1:5), and its entry also holds being begotten of God (U0536, g08.E43) and the sons of Hebrews; its doubt: if begetting and adoption are judged two concepts, the Galatians part is the same idea as E12.
+   - g10:E12 records E11 for the Romans record and E15 for the Ephesians record, and g10 wrote it under E15.
 
-### U0774. The filling of the Spirit and the worship of the church
+### U0774. Be filled by the Spirit (πληροῦσθε ἐν πνεύματι): the worship of the church
 
 1. **Name**: Be filled by the Spirit (πληροῦσθε ἐν πνεύματι): the worship of the church.
 2. **Description**: The believers, filled by the Spirit in place of wine, speak to one another in psalms, hymns and spiritual songs, sing to the Lord with the heart, and give thanks always for all things to God the Father in the name of the Lord Jesus Christ (Eph 5:18-20).
 3. **Original terms**: πληροῦσθε ἐν πνεύματι (plērousthe en pneumati, "be filled by/with the Spirit"); μὴ μεθύσκεσθε οἴνῳ (mē methyskesthe oinō, "do not be drunk with wine"); ψαλμοῖς καὶ ὕμνοις καὶ ᾠδαῖς πνευματικαῖς (psalmois kai hymnois kai ōdais pneumatikais, "psalms, hymns and spiritual songs"); εὐχαριστοῦντες πάντοτε ὑπὲρ πάντων (eucharistountes pantote hyper pantōn, "giving thanks always for all things").
 4. **Includes and excludes**: Includes thanksgiving instead of foolish talk (Eph 5:4). Excludes drunkenness or ecstasy as its likeness, and worship as display. Lies near Col 3:16-17, which has the same songs and the same thanks in the name of the Lord Jesus (U0818, Thanksgiving; g10:E94).
-5. **Belongs to**: U0622 (The Holy Spirit given to God's people; the unit holding g10:E11); U0818 (Thanksgiving; g10:E94); from the Belongs to field of g10:E14.
-6. **Contains**: None recorded.
+5. **Belongs to**: U0622 (The Holy Spirit given to God's people; the unit holding g10:E11) [recorded: g10:E14]; U0818 (Thanksgiving; g10:E94) [recorded: g10:E14].
+6. **Contains**: None.
 7. **Books**: Ephesians.
 8. **Merged records**: Eph.P3.C032 (g10:E14).
 9. **Open disagreements**: None recorded.
 
-### U0775. Holy and blameless before God
+### U0775. Holy and without blame before him (ἁγίους καὶ ἀμώμους κατενώπιον αὐτοῦ): presented complete in Christ
 
-1. **Name**: Holy and blameless before him (ἁγίους καὶ ἀμώμους κατενώπιον αὐτοῦ): presented complete in Christ.
+1. **Name**: Holy and without blame before him (ἁγίους καὶ ἀμώμους κατενώπιον αὐτοῦ): presented complete in Christ.
 2. **Description**: God's purpose, in choosing his people and in reconciling them through Christ's death, is to present them holy, without blemish and beyond reproach before him, complete in Christ (Eph 1:4; 5:26-27; Col 1:22, 28; 4:12).
 3. **Original terms**: ἅγιος (hagios, "holy"); ἄμωμος (amōmos, "without blemish"); ἀνέγκλητος (anenklētos, "beyond reproach"); κατενώπιον αὐτοῦ (katenōpion autou, "before him"); παραστῆσαι (parastēsai, "to present"); τέλειος ἐν Χριστῷ (teleios en Christō, "complete in Christ"); τελειότης (teleiotēs, "completeness"); ἁγιάζω (hagiazō, "sanctify").
 4. **Includes and excludes**: Includes Christ sanctifying and cleansing the church to present it to himself holy and blameless (Eph 5:26-27); the saints, for whom immorality is not fitting (Eph 5:3); Paul's aim to present every man complete (Col 1:28); Epaphras's prayer that they stand complete (Col 4:12); love as the bond of completeness (Col 3:14). Excludes holiness or completeness reached by man's own effort, by ascetic discipline or by added rites and knowledge (Col 2:23), and holiness of place or rite alone. ἄμωμος is the word of the Greek Law for an unblemished offering (Lev 1:3; 22:21), as both records observe.
-5. **Belongs to**: U0584 (God's purpose by election, before the ages, carried out in Christ; g10:E15), for the Ephesians record, from the Belongs to field of g10:E16.
-6. **Contains**: U0776 (Children of God blameless in a crooked generation, shining as lights; g10:E17), from the Contains field of g10:E16 (see the disagreement kept open under U0776).
+5. **Belongs to**: U0584 (God's purpose by election, before the ages, carried out in Christ; g10:E15) [recorded: g10:E16].
+6. **Contains**: U0776 (Children of God blameless in a crooked generation, shining as lights; g10:E17) [recorded: g10:E16]; U0694 (Found blameless and holy at the Lord's coming; g09:1.1) [disputed: g09:1.1].
 7. **Books**: Ephesians, Colossians.
 8. **Merged records**: Eph.P3.C029, Col.concept.24 (g10:E16).
 9. **Open disagreements**:
    - From g10:E16: none on its merge: Eph 1:4 and Col 1:22 have the same pair of adjectives with κατενώπιον αὐτοῦ.
-   - With U0694 (Found blameless and holy at the Lord's coming; g09:1.1): g10 judged the same idea: God's people presented holy and blameless before him, by the same author in nearly the same words (Eph 1:4; Col 1:22; "ἀμέμπτους ἐν ἁγιωσύνῃ ἔμπροσθεν τοῦ θεοῦ", 1 Thess 3:13; 5:23; 2 Pet 3:14); its doubt: g09:1.1 places the state at the Lord's coming and E16 as God's purpose in choosing and reconciling, with its end at the presenting (Col 1:28; E17 at the day of Christ, Phil 1:10): the same idea seen from its ground and from its end. g09 judged its entry narrower: E16 is God's purpose to present his people holy and blameless, which its entry sets at the Lord's coming (1 Thess 3:13; Eph 1:4; Col 1:22; Eph 5:27), and E16 includes the choosing before the foundation of the world and Christ's present sanctifying of the church; its doubt: E16's records do not name the coming as the time of the presenting, and the two may be one idea seen from God's purpose and from its time, but it judges E16 the wider.
+   - With U0694 (Found blameless and holy at the Lord's coming; g09:1.1): g10 judged the same idea: God's people presented holy and without blame before him, by the same author in nearly the same words (Eph 1:4; Col 1:22; "ἀμέμπτους ἐν ἁγιωσύνῃ ἔμπροσθεν τοῦ θεοῦ", 1 Thess 3:13; 5:23; 2 Pet 3:14); its doubt: g09:1.1 places the state at the Lord's coming and E16 as God's purpose in choosing and reconciling, with its end at the presenting (Col 1:28; E17 at the day of Christ, Phil 1:10): the same idea seen from its ground and from its end. g09 judged its entry narrower: E16 is God's purpose to present his people holy and blameless, which its entry sets at the Lord's coming (1 Thess 3:13; Eph 1:4; Col 1:22; Eph 5:27), and E16 includes the choosing before the foundation of the world and Christ's present sanctifying of the church; its doubt: E16's records do not name the coming as the time of the presenting, and the two may be one idea seen from God's purpose and from its time, but it judges E16 the wider.
    - With U0659 (God the only Saviour, able to keep and to present blameless; g08.E85): g10 judged related but distinct: Jude 24 ("τῷ δὲ δυναμένῳ φυλάξαι ὑμᾶς ἀπταίστους καὶ στῆσαι κατενώπιον τῆς δόξης αὐτοῦ ἀμώμους") has E16's words for the same presenting before God, but g08.E85 is God the only Saviour, able to keep and present, of which the blameless presenting is one part; its doubt: that part is the same idea as E16. g08 judged the same idea: God's setting his people blameless (ἄμωμος) before him (κατενώπιον), as his own act (Jude 24; Col 1:22; Eph 1:4); its doubt: E16 places it in election and reconciliation, its own in God's power to guard to the end, joined to God as only Saviour.
 
-### U0776. Children of God blameless in a crooked generation, shining as lights
+### U0776. Children of God unblemished (ἄμωμα) in the midst of a generation crooked and perverted (τέκνα θεοῦ ἄμωμα μέσον γενεᾶς σκολιᾶς καὶ διεστραμμένης)
 
-1. **Name**: Children of God without blemish in the midst of a crooked and perverse generation (τέκνα θεοῦ ἄμωμα μέσον γενεᾶς σκολιᾶς καὶ διεστραμμένης).
-2. **Description**: The church is to be blameless and pure, God's children without blemish in the midst of a crooked generation, shining as lights in the world and holding the word of life, so as to be pure and blameless at the day of Christ (Phil 1:10; 2:15-16).
-3. **Original terms**: τέκνα θεοῦ ἄμωμα (tekna theou amōma, "children of God without blemish"); γενεὰ σκολιὰ καὶ διεστραμμένη (genea skolia kai diestrammenē, "crooked and perverse generation"); φαίνεσθε ὡς φωστῆρες ἐν κόσμῳ (phainesthe hōs phōstēres en kosmō, "you shine as lights in the world"); ἄμεμπτοι καὶ ἀκέραιοι (amemptoi kai akeraioi, "blameless and pure"); εἰλικρινεῖς καὶ ἀπρόσκοποι (eilikrineis kai aproskopoi, "sincere and without offence").
-4. **Includes and excludes**: Includes the reversal of Deut 32:5 (Israel called "blemished children, a crooked and perverse generation") and the taking up of Dan 12:3 (the wise shining as lights), as the book record states. Excludes withdrawal from the world, and blamelessness by the law's measure (Phil 3:6), which differs.
-5. **Belongs to**: U0775 (Holy and blameless before God; g10:E16), from the Belongs to field of g10:E17 (see Open disagreements).
-6. **Contains**: None recorded.
+1. **Name**: Children of God unblemished (ἄμωμα) in the midst of a generation crooked and perverted (τέκνα θεοῦ ἄμωμα μέσον γενεᾶς σκολιᾶς καὶ διεστραμμένης).
+2. **Description**: The church is to be blameless and pure, God's children unblemished in the midst of a crooked generation, shining as lights in the world and holding the word of life, so as to be pure and blameless at the day of Christ (Phil 1:10; 2:15-16).
+3. **Original terms**: τέκνα θεοῦ ἄμωμα (tekna theou amōma, "children of God unblemished"); γενεὰ σκολιὰ καὶ διεστραμμένη (genea skolia kai diestrammenē, "a generation crooked and perverted"); φαίνεσθε ὡς φωστῆρες ἐν κόσμῳ (phainesthe hōs phōstēres en kosmō, "ye shine as lights in the world"); ἄμεμπτοι καὶ ἀκέραιοι (amemptoi kai akeraioi, "blameless and pure"); εἰλικρινεῖς καὶ ἀπρόσκοποι (eilikrineis kai aproskopoi, "sincere and without offence").
+4. **Includes and excludes**: Includes the reversal of Deut 32:5 (Israel called "blemished children, a generation crooked and perverted") and the taking up of Dan 12:3 (the wise shining as lights), as the book record states. Excludes withdrawal from the world, and blamelessness by the law's measure (Phil 3:6), which differs.
+5. **Belongs to**: U0775 (Holy and blameless before God; g10:E16) [recorded: g10:E17].
+6. **Contains**: None.
 7. **Books**: Philippians.
 8. **Merged records**: Phil.P3.C.019 (g10:E17).
 9. **Open disagreements**:
    - From g10:E17: whether this is a narrower form of U0775 or a concept of its own beside it. For narrower: the same goal of being without blemish (ἄμωμος) before God at the end (Phil 1:10; 2:15; Eph 1:4; 5:27; Col 1:22). For its own concept: the Philippians record defines it by the reversal of Deut 32:5 and the lights of Dan 12:3, which the Ephesians and Colossians records do not take up, and it names no broader concept.
+   - With U0694 (Found blameless and holy at the Lord's coming; g09:1.1): g09 judged the same idea: both are the state of being blameless and pure in which the church is to be found at the day of the Lord Jesus, with ἄμεμπτος and ἄμωμος / ἀμώμητος joined to the day at both ends ("εἰς τὸ στηρίξαι ὑμῶν τὰς καρδίας ἀμέμπτους ἐν ἁγιωσύνῃ ... ἐν τῇ παρουσίᾳ τοῦ κυρίου ἡμῶν Ἰησοῦ", 1 Thess 3:13; 5:23; "σπουδάσατε ἄσπιλοι καὶ ἀμώμητοι αὐτῷ εὑρεθῆναι", 2 Pet 3:14; "ἵνα ἦτε εἰλικρινεῖς καὶ ἀπρόσκοποι εἰς ἡμέραν Χριστοῦ", Phil 1:10; "ἵνα γένησθε ἄμεμπτοι καὶ ἀκέραιοι, τέκνα θεοῦ ἄμωμα ... εἰς καύχημα ἐμοὶ εἰς ἡμέραν Χριστοῦ", 2:15-16); its doubt: the name and centre of E17 is the church's blamelessness in the midst of a crooked generation, shining as lights (Deut 32:5; Dan 12:3), a present witness in the world that g09:1.1 does not include, and if that witness is the concept the relation is related but distinct. g10 did not judge the pair. Judged by that member only.
 
-### U0777. Israel: God's word has not failed; remnant, hardening and salvation
+### U0777. Israel: God's word has not failed (οὐχ οἷον δὲ ὅτι ἐκπέπτωκεν ὁ λόγος τοῦ θεοῦ): remnant, hardening and salvation
 
-1. **Name**: Israel: God's word has not failed (οὐχ οἷον ὅτι ἐκπέπτωκεν ὁ λόγος τοῦ θεοῦ): remnant, hardening and salvation.
+1. **Name**: Israel: God's word has not failed (οὐχ οἷον δὲ ὅτι ἐκπέπτωκεν ὁ λόγος τοῦ θεοῦ): remnant, hardening and salvation.
 2. **Description**: God has not rejected his people: a remnant is chosen by grace, the rest are hardened for a time, their stumbling brings salvation to the nations, and all Israel will be saved after the fullness of the Gentiles has come in, for the sake of the fathers (Rom 9:6; 11:1-32).
 3. **Original terms**: λεῖμμα κατ’ ἐκλογὴν χάριτος (leimma kat’ eklogēn charitos, "a remnant according to the election of grace"); πώρωσις (pōrōsis, "hardening"); μὴ ἀπώσατο ὁ θεὸς τὸν λαὸν αὐτοῦ (mē apōsato ho theos ton laon autou, "God has not rejected his people"); πᾶς Ἰσραὴλ σωθήσεται (pas Israēl sōthēsetai, "all Israel will be saved"); τὸ πλήρωμα τῶν ἐθνῶν (to plērōma tōn ethnōn, "the fullness of the Gentiles").
 4. **Includes and excludes**: Includes the question raised at Rom 3:1-4 and closed by Christ as servant of the circumcision (15:8). Excludes the replacement of Israel by the Gentiles (11:18-24 forbids the Gentile's boast). Lies near U0576 (Hearing and understanding, against hardening; g10:E105), since Rom 11:8 and Matt 13:13-15 both speak of eyes that do not see and ears that do not hear; U0571 (The rejection of the prophets and the righteous blood coming on this generation; g10:E111), since Rom 11:3 also names the killing of the prophets from 1 Kgs 19:10; and U0758 (the mystery of 11:25).
-5. **Belongs to**: None recorded.
-6. **Contains**: None recorded.
+5. **Belongs to**: None.
+6. **Contains**: U0129 (YHWH will not forsake his people, for his great name's sake; g02.E005) [disputed: g02.E005]; U0355 (Hardening and its reversal; g04.35) [disputed: g04.35].
 7. **Books**: Romans.
 8. **Merged records**: Rom.P3.concept.13 (g10:E19).
 9. **Open disagreements**:
@@ -739,91 +744,92 @@ Pass 3 concept council, last stage. Writer w11, 2026-12-29. The entries follow t
    - With U0355 (Hardening and its reversal; g04.35): g10 judged related but distinct: Rom 11:8 quotes Isa 29:10 with Deut 29:3 for the hardening of the rest of Israel ("ἔδωκεν αὐτοῖς ὁ θεὸς πνεῦμα κατανύξεως"; "כִּי־נָסַךְ עֲלֵיכֶם יְהוָה רוּחַ תַּרְדֵּמָה"), which g04.35 holds with Isa 6:9-10 and the reversal when the blind see (35:5), but E19 is the whole of Paul's answer whether God's word has failed, of which the hardening is one part; its doubt: Rom 11:25 ("πώρωσις ἀπὸ μέρους ... ἄχρι οὗ") gives a limit to the hardening, as Isaiah gives its reversal, so hardening and its reversal may be held one concept with E19's hardening a form of it. g04 judged its entry narrower: Rom 11:7-8 and 11:25 are hardening for a time, then reversed, and E19 also holds the remnant and the nations' coming in; its doubt: E19's question is whether God's word has failed, the hardening being one part of its answer.
    - With U0129 (YHWH will not forsake his people, for his great name's sake; g02.E005): g10 judged related but distinct: Rom 11:1-2 answers its question in the words of 1 Sam 12:22 and Ps 94:14 ("μὴ ἀπώσατο ὁ θεὸς τὸν λαὸν αὐτοῦ"; "כִּי לֹא־יִטֹּשׁ יְהוָה אֶת־עַמּוֹ"; LXX "οὐκ ἀπώσεται κύριος τὸν λαὸν αὐτοῦ"), the verse g02.E005 is drawn from, but g02.E005 grounds it on his great name and his making them his people at the king's setting up, E19 on the election of grace and the irrevocable gifts and calling (Rom 11:29); its doubt: the common wording is strong, and E19 may be judged broader, the not-forsaking being its first statement. g02 judged its entry narrower: Rom 11:1-2 is the wording of 1 Sam 12:22 in the Greek, and E19 holds that God has not rejected his people with the remnant, hardening and salvation of Israel; its doubt: E19 is the broad question of Romans 9-11 and its own the promise itself, and the E19 record does not name 1 Sam 12:22 (Ps 94:14 has the same Greek), so the take-up is shown by the wording and its direction is for the concept study.
 
-### U0778. Shadow and body: the figures of the law and their reality in Christ
+### U0778. A shadow of things to come, but the body is Christ's (σκιὰ τῶν μελλόντων, τὸ δὲ σῶμα τοῦ Χριστοῦ)
 
 1. **Name**: A shadow of things to come, but the body is Christ's (σκιὰ τῶν μελλόντων, τὸ δὲ σῶμα τοῦ Χριστοῦ).
 2. **Description**: Food, drink, festival, new moon and sabbaths are a shadow of things to come, whose reality belongs to Christ, so that no one is to judge believers over them (Col 2:16-17).
 3. **Original terms**: σκιὰ τῶν μελλόντων (skia tōn mellontōn, "a shadow of things to come"); τὸ σῶμα τοῦ Χριστοῦ (to sōma tou Christou, "the body/reality is Christ's"); ἑορτή, νουμηνία, σάββατα (heortē, noumēnia, sabbata, "festival, new moon, sabbaths"); βρῶσις, πόσις (brōsis, posis, "eating, drinking").
 4. **Includes and excludes**: Includes the triad of appointed times of the Greek Old Testament (1 Chr 23:31; Ezek 45:17; Hos 2:13) and the consequence "let no one judge you". Excludes a charge that the law's calendar is human tradition (the letter calls it a shadow, and distinguishes it from U0817, Human tradition and decrees against Christ), and a claim that the figures were without meaning.
-5. **Belongs to**: U0663 (The law; g10:E20), from the Belongs to field of g10:E21 (see Open disagreements).
-6. **Contains**: None recorded.
+5. **Belongs to**: U0663 (The law; g10:E20) [disputed: g10:E21]; U0683 (The true tent and its copy and shadow (ἡ σκηνὴ ἡ ἀληθινή); g08.E119) [disputed: g08.E119].
+6. **Contains**: None.
 7. **Books**: Colossians.
 8. **Merged records**: Col.concept.16 (g10:E21).
 9. **Open disagreements**:
    - From g10:E21: whether this belongs to U0663 (the law). For: the feasts, new moons, sabbaths and food rules are the law's ordinances, and Rom 10:4 calls Christ the end of the law. Against: the Colossians record names no broader concept and relates it to Christ's preeminence (U0792, g10:E48) and to human tradition (U0817, g10:E93), not to the law as Romans treats it.
    - With U0683 (The true tent and its copy and shadow (ἡ σκηνὴ ἡ ἀληθινή); g08.E119): g10 judged the same idea: the ordinances of the law named a shadow of the things to come, whose reality is Christ's, with the same noun σκιά and the same genitive τῶν μελλόντων for the law's institutions (Col 2:17; "σκιὰν γὰρ ἔχων ὁ νόμος τῶν μελλόντων ἀγαθῶν", Heb 10:1; 8:5); its doubt: Colossians applies it to food, drink, festival, new moon and sabbath, Hebrews to the tent and the sacrifices, and Hebrews sets shadow against heavenly reality above, Colossians against the body of Christ: two applications of one idea, and E21 may be judged narrower than g08.E119. g08 judged its entry broader: the same image in nearly the same words, while its entry also holds the heavenly sanctuary and the earthly tent as its copy; its doubt: if Heb 10:1 and Col 2:17 are judged one idea and the tent another, its entry would be divided, but the Hebrews record keeps them together.
+   - With U0663 (The law), which the Belongs to field of g10:E21 records (E20): U0663 also holds g08.E90 (The law: its curse, its purpose, its period and its fulfilment). g08 judged g08.E90 and E21 related but distinct: the law's temporary function is in both, but g08.E90 is its custody and curse ("ὑπὸ νόμον ἐφρουρούμεθα", Gal 3:23-25) and E21 its figures (Col 2:16-17); g10 did not judge that pair. Because a member judged an entry of U0663 otherwise than the record, the relation is written as disputed.
 
-### U0779. Receiving one another as Christ received you
+### U0779. Receive one another (προσλαμβάνεσθε ἀλλήλους), as Christ also received you
 
 1. **Name**: Receive one another (προσλαμβάνεσθε ἀλλήλους), as Christ also received you.
 2. **Description**: Believers are to welcome one another into their fellowship, the strong and the weak without judging or despising, as Christ received them and as they would receive the one who sends (Rom 14:1; 15:7; Phlm 17).
 3. **Original terms**: προσλαμβάνομαι (proslambanomai, "receive, welcome"); προσλαμβάνεσθε ἀλλήλους, καθὼς καὶ ὁ Χριστὸς προσελάβετο ὑμᾶς (proslambanesthe allēlous, kathōs kai ho Christos proselabeto hymas, "receive one another as Christ received you", Rom 15:7); προσλαβοῦ αὐτὸν ὡς ἐμέ (proslabou auton hōs eme, "receive him as me", Phlm 17); ὁ ἀσθενῶν τῇ πίστει (ho asthenōn tē pistei, "the one weak in faith"); ἓν σῶμα ἐν Χριστῷ (hen sōma en Christō, "one body in Christ", Rom 12:5).
 4. **Includes and excludes**: Includes the many as one body in Christ with differing gifts (Rom 12:3-8), each living to the Lord (14:7-9), ending in one voice glorifying God (15:5-6); the request of Philemon, grounded on partnership (Phlm 17). Excludes uniformity of opinion (Rom 14:5), and hospitality to strangers in general (Phlm 22 ξενία, related).
-5. **Belongs to**: U0705 (Love (ἀγάπη); the unit holding g10:E22), for the Romans record, from the Belongs to field of g10:E24.
-6. **Contains**: U0780 (The one sent is received as the one who sends him; g10:E25), from the Contains field of g10:E24.
+5. **Belongs to**: U0705 (Love (ἀγάπη); the unit holding g10:E22) [recorded: g10:E24].
+6. **Contains**: U0780 (The one sent is received as the one who sends him; g10:E25) [recorded: g10:E24].
 7. **Books**: Romans, Philemon.
 8. **Merged records**: Rom.P3.concept.19, Phlm.P3.concept.09 (g10:E24).
 9. **Open disagreements**:
    - From g10:E24: whether Rom.P3.concept.19 belongs here or with U0795 (Christ the head and the church his body; g10:E54). For here: its analyst finds the instruction framed by προσλαμβάνεσθε (14:1; 15:7), and the Philemon record names Rom 14:1, 3 and 15:7. For U0795: the record opens with "the many are one body in Christ" (Rom 12:4-5), which is the body idea of Eph 1:22-23 and Col 1:18.
 
-### U0780. The one sent is received as the one who sends him
+### U0780. Receive him as me (προσλαβοῦ αὐτὸν ὡς ἐμέ): the one sent received as the sender
 
 1. **Name**: Receive him as me (προσλαβοῦ αὐτὸν ὡς ἐμέ): the one sent received as the sender.
 2. **Description**: Paul sends Onesimus as his own inner self and asks that he be received as Paul himself would be (Phlm 12, 17).
 3. **Original terms**: ἀνέπεμψα (anepempsa, "I sent back"); τὰ ἐμὰ σπλάγχνα (ta ema splanchna, "my own heart"); ὡς ἐμέ (hōs eme, "as me").
 4. **Includes and excludes**: Includes the sender's identification with the one he sends. Excludes formal agency or legal representation. Other Scripture states the idea in Jesus' words (Matt 10:40; John 13:20) and in Gal 4:14; the Philemon record claims no link to them.
-5. **Belongs to**: U0779 (Receiving one another as Christ received you; g10:E24), from the Belongs to field of g10:E25.
-6. **Contains**: None recorded.
+5. **Belongs to**: U0779 (Receiving one another as Christ received you; g10:E24) [recorded: g10:E25].
+6. **Contains**: None.
 7. **Books**: Philemon.
 8. **Merged records**: Phlm.P3.concept.10 (g10:E25).
 9. **Open disagreements**:
-   - From g10:E25: the Matthew records of g10's set do not compile Matt 10:40 ("whoever receives you receives me"); whether a Matthew concept takes it up is kept open.
+   - From g10:E25: the Matthew records of g10's set do not compile Matt 10:40 ("He that receiveth you receiveth me"); whether a Matthew concept takes it up is kept open.
 
-### U0781. Entreaty for love's sake rather than command
+### U0781. For love's sake I rather appeal (διὰ τὴν ἀγάπην μᾶλλον παρακαλῶ)
 
 1. **Name**: For love's sake I rather appeal (διὰ τὴν ἀγάπην μᾶλλον παρακαλῶ).
 2. **Description**: Paul, though he has boldness in Christ to command what is fitting, appeals to the hearer's love and will instead, confident that obedience will follow (Phlm 8-10, 21).
 3. **Original terms**: ἐπιτάσσειν (epitassein, "to command"); παρακαλῶ (parakalō, "I appeal, entreat"); διὰ τὴν ἀγάπην μᾶλλον (dia tēn agapēn mallon, "rather for love's sake"); ὑπακοή (hypakoē, "obedience").
 4. **Includes and excludes**: Includes the choice that shapes the letter (Paul names himself prisoner and asks consent). Excludes the abandonment of authority (Paul states he has it, v. 8, and expects obedience, v. 21).
-5. **Belongs to**: U0705 (Love (ἀγάπη); the unit holding g10:E22), from the Belongs to field of g10:E28.
-6. **Contains**: U0782 (The willing good, not by compulsion; g10:E29), from the Contains field of g10:E28.
+5. **Belongs to**: U0705 (Love (ἀγάπη); the unit holding g10:E22) [recorded: g10:E28].
+6. **Contains**: U0782 (The willing good, not by compulsion; g10:E29) [recorded: g10:E28].
 7. **Books**: Philemon.
 8. **Merged records**: Phlm.P3.concept.07 (g10:E28).
 9. **Open disagreements**: None recorded.
 
-### U0782. The willing good, not by compulsion
+### U0782. Not as by compulsion but of free will (μὴ ὡς κατὰ ἀνάγκην ... ἀλλὰ κατὰ ἑκούσιον)
 
 1. **Name**: Not as by compulsion but of free will (μὴ ὡς κατὰ ἀνάγκην ... ἀλλὰ κατὰ ἑκούσιον).
 2. **Description**: A good act or gift has its worth from being freely chosen, and so Paul will not secure it by compulsion (Phlm 14, 21).
 3. **Original terms**: κατὰ ἀνάγκην (kata anankēn, "by compulsion"); κατὰ ἑκούσιον (kata hekousion, "of free will"); τὸ ἀγαθόν σου (to agathon sou, "your good deed"); γνώμη (gnōmē, "consent").
 4. **Includes and excludes**: Includes the expectation that Philemon will do more than is asked. Excludes compelled obedience. Other Scripture states the idea (2 Cor 9:7; 1 Pet 5:2; the freewill offering, Num 15:3 Greek).
-5. **Belongs to**: U0781 (Entreaty for love's sake rather than command; g10:E28), from the Belongs to field of g10:E29.
-6. **Contains**: None recorded.
+5. **Belongs to**: U0781 (Entreaty for love's sake rather than command; g10:E28) [recorded: g10:E29].
+6. **Contains**: None.
 7. **Books**: Philemon.
 8. **Merged records**: Phlm.P3.concept.08 (g10:E29).
 9. **Open disagreements**:
-   - Writer's note: the idea is stated in 2 Cor 9:7 ("ἱλαρὸν γὰρ δότην ἀγαπᾷ ὁ θεός"), which stands in U0732 (God's grace moving the gift for the saints), whose first-stage entry excludes giving under compulsion (2 Cor 9:5, 7); no member judged a relation between the two, and none is recorded here.
+   - Writer's note: the idea is stated in 2 Cor 9:7 ("ἱλαρὸν γὰρ δότην ἀγαπᾷ ὁ θεός"), which stands in U0732 (God's grace moving the gift for the saints), whose first-stage entry excludes giving under compulsion (2 Cor 9:5, 7); g10 and g09 both judged g10:E29 and g09:32.1 related but distinct: both hold that a gift is good when freely chosen and not compelled, with ἀνάγκη at both ends ("ἵνα μὴ ὡς κατὰ ἀνάγκην τὸ ἀγαθόν σου ᾖ ἀλλὰ κατὰ ἑκούσιον", Phlm 14; "μὴ ἐκ λύπης ἢ ἐξ ἀνάγκης· ἱλαρὸν γὰρ δότην ἀγαπᾷ ὁ θεός", 2 Cor 9:7; "αὐθαίρετοι", 8:3), but g09:32.1 is God's grace moving the collection and making equality; each records the doubt that the part of g09:32.1 that holds 2 Cor 9:7 is the same idea as E29 and the rest is not. The units stay separate.
 
-### U0783. Refreshing the hearts of the saints
+### U0783. The hearts of the saints refreshed (τὰ σπλάγχνα τῶν ἁγίων ἀναπέπαυται)
 
 1. **Name**: The hearts of the saints refreshed (τὰ σπλάγχνα τῶν ἁγίων ἀναπέπαυται).
 2. **Description**: One believer's love and deeds bring relief and new strength to the inner selves of others (Phlm 7, 20).
 3. **Original terms**: σπλάγχνα (splanchna, "inner self, heart"); ἀναπαύω (anapauō, "refresh, give rest").
 4. **Includes and excludes**: Includes Philemon's past refreshing of the saints as the model of the favour Paul asks. Excludes physical rest and the sabbath rest. Other Scripture uses the same words (1 Cor 16:18; 2 Cor 7:13).
-5. **Belongs to**: U0705 (Love (ἀγάπη); the unit holding g10:E22), from the Belongs to field of g10:E30.
-6. **Contains**: None recorded.
+5. **Belongs to**: U0705 (Love (ἀγάπη); the unit holding g10:E22) [recorded: g10:E30].
+6. **Contains**: None.
 7. **Books**: Philemon.
 8. **Merged records**: Phlm.P3.concept.15 (g10:E30).
 9. **Open disagreements**: None recorded.
 
-### U0784. Governing authority appointed by God
+### U0784. There is no power but of God (οὐ γὰρ ἔστιν ἐξουσία εἰ μὴ ὑπὸ θεοῦ)
 
-1. **Name**: There is no authority except from God (οὐ γὰρ ἔστιν ἐξουσία εἰ μὴ ὑπὸ θεοῦ).
+1. **Name**: There is no power but of God (οὐ γὰρ ἔστιν ἐξουσία εἰ μὴ ὑπὸ θεοῦ).
 2. **Description**: Every governing authority is from God and is his servant to praise good and punish evil, and believers are subject to it for conscience' sake and render what is due (Rom 13:1-7).
 3. **Original terms**: ἐξουσίαι ὑπερέχουσαι (exousiai hyperechousai, "governing authorities"); ὑποτάσσεσθαι (hypotassesthai, "be subject"); θεοῦ διάκονος (theou diakonos, "God's servant"); συνείδησις (syneidēsis, "conscience").
 4. **Includes and excludes**: Includes rendering taxes, revenue, fear and honour. Excludes authority as independent of God, and obedience as the whole of the believer's duty (13:8 follows at once).
-5. **Belongs to**: None recorded.
-6. **Contains**: None recorded.
+5. **Belongs to**: U0586 (Subjection for the Lord's sake; g07.E102, g10:E62, g12.E45) [disputed: g07.E102, g12.E45].
+6. **Contains**: None.
 7. **Books**: Romans.
 8. **Merged records**: Rom.P3.concept.21 (g10:E33).
 9. **Open disagreements**:
