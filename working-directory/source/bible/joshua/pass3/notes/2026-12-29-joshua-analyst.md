@@ -162,3 +162,17 @@ Points learned while writing the layer:
 - «תִּקְוַת חוּט הַשָּׁנִי» (2:18, 21): «תִּקְוָה» 'cord' is a homonym of 'hope'. Hos 2:17 has «לְפֶתַח תִּקְוָה» for the valley of Achor. The sound is the same; there is nothing in Hosea to tie the valley to Rahab's cord, so it is not a link and not a reading.
 - «חָרַץ לָשׁוֹן» occurs only in 10:21 and Exod 11:7; the rare idiom shared is kept as a link (step 4).
 - 24:19 «לֹא־יִשָּׂא לְפִשְׁעֲכֶם» is word for word Exod 23:21, spoken there of the angel in whom the LORD's name is.
+
+## Step 4: the links
+
+All 184 links in which Joshua is the later text were read, with their far ends in WLC. Recorded in links.jsonl: 61 links that hold, listed by identifier; 106 completed (the argument gave only a reference or a kind, so a justification was written and the spans made exact, three of them also retyped into plain words); 6 corrected (far end re-pointed or re-anchored: 1.3b>L0 to Deut 31:8; 2.8a>L2 and L3 to Deut 3:6 and 2:34, whose verb «החרים» Rahab uses; 8.1a>L1 from the law of distant cities to the precedent of Sihon's cities, Deut 2:35; 4.21a>L0 and 14.6b>L3 re-anchored within their passages); 9 'formula' links retyped by reading; 2 removed (21.9b>L1 pointed from Joshua to 1 Chronicles, the wrong direction, and the right one already exists from 1Chr.6.46a; 24.29a>L0 rested on the age at death only). 23 links added, 10 of them explicit citations the matrix lacked (1:3, 1:5, 1:13-15, 8:31, 8:33 twice, 20:2-3, 21:2, 22:5; and the citation within the book at 22:20). 12 observations kept apart from links.
+
+Things the links showed:
+- Joshua cites Deuteronomy 11:22-25 at the opening (1:3-5) and again at the sending home of the eastern tribes (22:5): the promise at the start, the condition at the end of the first half of the story. Deut 11:17 is quoted at the very end of the farewell (23:16).
+- Ai is treated by the precedent of Sihon's cities (Deut 2:35; 3:7), not by the law of distant cities (Deut 20:14): the corrected link and the added one at 8:27.
+- Josh 23:10 turns the words of the Song of Moses (Deut 32:30) to Israel's side; the Song's warning stands behind the promise.
+- Several 'fulfilment' links are not fulfilment of prophecy but of command (compliance) or of promise; I name them in plain words: 'carrying out of a command', 'the word declared done', 'the promise declared kept', 'keeping of an oath'. The link family analysts reconcile the names.
+
+Queued on later books (queue.jsonl in each book's folder): Isaiah 2 (Isa 28:21 missing, with the alternative far end in David's battle at Gibeon; Isa.65.8a>L0 has no far end or note), Acts 3 (7:45 and 13:19 missing; 7:16 'Abraham' against Joshua and Genesis 'Jacob'), Psalms 3 (114:3, 44:4, 78:55 missing), Hosea 1 (6:7 'Adam' re-examined), Matthew 1 (Rahab of 1:5 as referent).
+
+The one entry queued on Joshua (from the 2 Samuel analyst: the mirror of 2Sam.1.17a>L0 on Josh.10.12a falls with that link's removal) needs nothing from me now; it is for the recursive re-reading.
