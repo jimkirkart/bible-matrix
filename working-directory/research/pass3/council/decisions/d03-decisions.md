@@ -2,7 +2,7 @@
 
 Standing council of Pass 3, member d03. Assignment: decide, before the concept studies begin, every disagreement in the approved list of concepts (`concept-list.md`) about whether records speak of one concept or of two, in the share given to d03, and bring each decision to the project director for approval. Nothing in the list is changed by this file; each "Change to the list" takes effect only when the project director approves it.
 
-SUMMARY_PLACEHOLDER
+Fifty-two questions are taken up: seventeen across units (the nineteen pairs of the nine groups of the share, questions 1 to 17) and thirty-five within the units U0116 to U0182 (questions 18 to 52). Of the fifty-two, twenty-six are decided as one concept (twelve across units, covering fourteen pairs, and fourteen within units); seventeen as two concepts (five across units and twelve within units); three by dividing a unit or a record's passages between units (questions 19, 27 and 41); four by leaving the record where it is and naming it in another unit for the passages concerned (questions 22, 25, 30 and 52); and two are kept open (questions 29 and 37).
 
 The passages were read in the compact text of each book (`working-directory/source/bible/<book>/pass3/prep/text.md`), in the original language, in the order of writing given by the reference of facts. The members' records and judgements are cited as the list and the joint relations files (`joint/gNN-relations.jsonl`) give them. Where a decision places a passage of one record under another unit, the record itself is not divided: it stays merged where it is, and the other unit names it for that passage, since a record cannot be divided by the council.
 
@@ -529,4 +529,214 @@ The Open disagreements of all 67 units of the share were read. The questions tak
 **Decision and reason.** Kept open. The pairing of saviours and judging under YHWH's kingship is in both books, but these are common words, Obadiah gives no sign that he takes up the judges, and the verb שׁפט may bear a different sense in Obad 21 than in Judg 2:16-18, which is for the word study. The text, as read, does not decide whether Obadiah returns to the idea of the judges.
 
 **Change to the list.** None. The question stays under U0152's Open disagreements with both options, and the sense of שׁפט in Obad 21 against Judg 2:16-18 is named for the word study.
+
+### 38. U0154 (The harvest left for the poor, the stranger and the widow): the Leviticus or the Deuteronomy law
+
+**Question.** g02.E040 leaves open whether Ruth's gleaning belongs to the concept of the Deuteronomy law (Deut 24:19-21), under which g02 placed it, or to a concept of the Leviticus law (Lev 19:9-10; 23:22), from which the Ruth record takes it by link.
+
+**Entries and records.** U0154 merges Ruth.P3.concept.13 (g02.E040) and stands beneath U0092 (agreed), which holds g01-093 (with the gleanings of Leviticus) and g02.E038 (Deut 24:19-21).
+
+**Options and support.**
+1. The Leviticus law: «וְלֶקֶט קְצִירְךָ לֹא תְלַקֵּט ... לֶעָנִי וְלַגֵּר תַּעֲזֹב אֹתָם» (Lev 19:9-10; 23:22), whose verbs Ruth uses, «וַאֲלַקֳטָה» (Ruth 2:2) and «וַעֲזַבְתֶּם וְלִקְּטָה» (2:16).
+2. The Deuteronomy law: «וְשָׁכַחְתָּ עֹמֶר בַּשָּׂדֶה ... לַגֵּר לַיָּתוֹם וְלָאַלְמָנָה יִהְיֶה» (Deut 24:19), whose sheaves stand in «גַּם בֵּין הָעֳמָרִים תְּלַקֵּט» (Ruth 2:15), and whose beneficiaries include the widow, which Ruth is.
+
+**Decision and reason.** One concept; the alternative is not between two concepts. The two laws state one idea, the part of the harvest left for those who have no land, in two forms, and Ruth's account uses the words of both (the gleaning and the leaving of Leviticus, the sheaves of Deuteronomy). Ruth's gleaning belongs to that one concept, which U0154 holds as narrower than U0092.
+
+**Change to the list.** U0154's Includes add Lev 19:9-10; 23:22 and Deut 24:19-21 as the law that Ruth's gleaning enacts, naming the records that hold them (g01-093 and g02.E038, in U0092); the open disagreement of g02.E040 is closed by this decision.
+
+### 39. U0156 (YHWH the Father of his people) and U0127 (YHWH's love and choice of his people, not for its merit)
+
+**Question.** g03's entry 60 asks whether the broader concept its Hosea record names, "YHWH's love for Israel" (Hos 3:1; 11:1, 4; 14:5), should be admitted by the council, gathering U0156, U0305 and U0279; the writer notes that U0127 may already hold the idea.
+
+**Entries and records.** U0156 merges Deut.concept.19 (g02.E043), Hos.P3.concept.6 (g03's entry 60) and Mal.concept.5 (g06.93). U0127 merges Deut.concept.3 (g02.E003) and Mal.concept.1 (g06.15).
+
+**Options and support.**
+1. Admit a new broader concept: Hosea returns to YHWH's love for Israel in several forms (the marriage, 3:1; the son called from Egypt, 11:1; the cords of love, 11:4; the free love of the return, 14:5).
+2. The idea is U0127: «כִּי נַעַר יִשְׂרָאֵל וָאֹהֲבֵהוּ וּמִמִּצְרַיִם קָרָאתִי לִבְנִי» (Hos 11:1) joins the love to the bringing out of Egypt as «כִּי מֵאַהֲבַת יְהוָה אֶתְכֶם ... הוֹצִיא יְהוָה אֶתְכֶם» (Deut 7:8); «אֹהֲבֵם נְדָבָה» (Hos 14:5) is love not for merit, as Deut 7:7; and Mal 1:2 «אָהַבְתִּי אֶתְכֶם» is in U0127. Hos 3:1 «כְּאַהֲבַת יְהוָה אֶת־בְּנֵי יִשְׂרָאֵל וְהֵם פֹּנִים אֶל־אֱלֹהִים אֲחֵרִים» is the same love held toward a people that turns away.
+
+**Decision and reason.** No new concept is admitted; the idea the Hosea record names is the concept of U0127. Hosea's love for Israel is grounded, as in Deuteronomy, on the bringing out of Egypt and given freely, not for merit. The father, marriage and compassion concepts (U0156, U0305, U0279) are each joined to that love in Hosea's words, and those joinings are relations, which the concept studies record.
+
+**Change to the list.** U0127's Includes add Hos 3:1; 11:1, 4; 14:5, naming Hos.P3.concept.6 (g03's entry 60) for those passages; its Books add Hosea. The record stays merged in U0156. The relations of U0127 to U0156, U0305 and U0279 are named under U0127 as relations recorded by the council, not as containments.
+
+### 40. U0157 (YHWH father to David's son) and U0156 (YHWH the Father of his people)
+
+**Question.** g02.E044 asks whether YHWH's fatherhood of the king's seed and his fatherhood of Israel are one concept or two; g02 placed the entry under both U0156 and U0025 and did not merge the records.
+
+**Entries and records.** U0157 merges 2Sam.concept.2 (g02.E044). U0156 as in question 39.
+
+**Options and support.**
+1. One concept: one relation, with the same words. «כַּאֲשֶׁר יְיַסֵּר אִישׁ אֶת־בְּנוֹ יְהוָה אֱלֹהֶיךָ מְיַסְּרֶךָּ» (Deut 8:5) and «אֲנִי אֶהְיֶה־לּוֹ לְאָב וְהוּא יִהְיֶה־לִּי לְבֵן אֲשֶׁר בְּהַעֲוֺתוֹ וְהֹכַחְתִּיו בְּשֵׁבֶט אֲנָשִׁים» (2 Sam 7:14); and «בְּנִי בְכֹרִי יִשְׂרָאֵל» (Exod 4:22) against «אַף־אָנִי בְּכוֹר אֶתְּנֵהוּ» (Ps 89:28), of the king.
+2. Two concepts: the king's sonship is one clause of the promise to David (2 Sam 7:12-16; 1 Chr 17:13; 22:10), given to one son of the line with the throne and the kindness not withdrawn; Israel's sonship is the people's, by YHWH's making and carrying (Deut 32:6; Hos 11:1).
+
+**Decision and reason.** Two concepts, the one narrower than the broader idea of YHWH's fatherhood. The text applies one relation, in shared words (the firstborn, the father's discipline of his son), to two bearers, and the bearer changes what is promised: to the king, the throne established and kindness not removed; to the people, their making and redemption. U0157 is therefore not one with U0156, but a narrower concept within the fatherhood that U0156 holds, as g02 placed it, and within the promise to David (U0025, agreed).
+
+**Change to the list.** U0157 stays a unit. Its place beneath U0156, recorded by g02.E044, is decided by the council and no longer open; its place beneath U0025 stays agreed.
+
+### 41. U0159 (Scattering among the nations and gathering home): g04.26.1
+
+**Question.** The writer of the list leaves to the director whether g04.26.1 (Mic.P3.concept.11; Isa.P3.CON17), joined to the unit by agreed merges, is one idea with the scattering-and-gathering entries or a broader concept holding the new exodus of the return as one of its forms.
+
+**Entries and records.** U0159 merges Deut.concept.21 (g02.E046), Mic.P3.concept.11 and Isa.P3.CON17 (g04.26.1), Jer.P3.concept.16 and Ezek.concept.21 (G05-052), Zech.P3.concept.7 (g06.48) and Neh.concept.2 (g07.E03). g04.26.1 is named "The exodus as the pattern of YHWH's redemption: the new exodus and the way".
+
+**Options and support.**
+1. One idea: the new exodus is the gathering from the nations: «וְאָסַף נִדְחֵי יִשְׂרָאֵל וּנְפֻצוֹת יְהוּדָה יְקַבֵּץ מֵאַרְבַּע כַּנְפוֹת הָאָרֶץ» (Isa 11:12) with «כַּאֲשֶׁר הָיְתָה לְיִשְׂרָאֵל בְּיוֹם עֲלֹתוֹ מֵאֶרֶץ מִצְרָיִם» (11:16), in the verbs of «וְקִבֶּצְךָ ... אֲשֶׁר הֱפִיצְךָ» (Deut 30:3) and «נִדַּחֲךָ ... יְקַבֶּצְךָ» (30:4), and Zech 10:10 gathers from Egypt and Assyria.
+2. A broader concept: g04.26.1's centre is the exodus as the pattern of YHWH's redemption, and it includes passages that are not a return from scattering: the exodus as the ground of YHWH's case, «כִּי הֶעֱלִתִיךָ מֵאֶרֶץ מִצְרַיִם וּמִבֵּית עֲבָדִים פְּדִיתִיךָ» (Mic 6:4); the sins cast into the depths of the sea (7:19); the cloud and fire over Zion (Isa 4:5); the plea that recalls the first exodus (63:11-12).
+
+**Decision and reason.** g04.26.1 is a different concept from the scattering and gathering, broader than it in one direction and overlapping it in the return. Its idea is the exodus taken as the pattern of YHWH's later redemption; the return from the nations told as a new exodus (Isa 11:11-16; 48:20-21; 52:11-12; Mic 7:15) is the part where the two concepts meet, while much of g04.26.1 is not a return at all. The scattering-and-gathering entries (g02.E046, G05-052, g06.48, g07.E03) show one idea, as the writer found, and stay together.
+
+**Change to the list.** U0159 is divided. The entry g04.26.1 (Mic.P3.concept.11; Isa.P3.CON17) is taken out of U0159 into a unit of its own: "The exodus as the pattern of YHWH's redemption: the new exodus and the way" («כִּימֵי צֵאתְךָ מֵאֶרֶץ מִצְרָיִם אַרְאֶנּוּ נִפְלָאוֹת», Mic 7:15; «כַּאֲשֶׁר הָיְתָה לְיִשְׂרָאֵל בְּיוֹם עֲלֹתוֹ מֵאֶרֶץ מִצְרָיִם», Isa 11:16), with the Name, Description, Original terms and Includes of g04.26.1, Books Micah and Isaiah, Belongs to g04.26 (YHWH's deeds of old) as g04.26.1 records it. U0159 keeps its other records; its Books lose Micah and Isaiah only if no other record of it holds them (none does). U0159's name keeps "the new exodus", which its other entries hold (Jer 16:14-15; 23:7-8; Ezek 20:34-36; Zech 10:10-11). The new unit and U0159 are recorded as overlapping at Isa 11:11-16; 48:20-21; 52:11-12; Mic 7:15. The judgements that members gave for g04.26.1 in the pairs of U0159 with U0275 and U0918 (in another share) pass with g04.26.1 to the new unit; the director should read this decision with the decision of the pair U0159-U0275.
+
+### 42. U0159 (Scattering among the nations and gathering home) and U0544 (The chosen in the dispersion)
+
+**Question.** g07.E03 asks whether the dispersion named at Jas 1:1 and 1 Pet 1:1 (Jas.P3.concept.35, 1Pet.P3.concept.1, g07.E52, U0544) takes up this concept; g07 kept them apart.
+
+**Entries and records.** U0159 as in question 41; U0544 merges Jas.P3.concept.35 and 1Pet.P3.concept.1 (g07.E52).
+
+**Options and support.**
+1. One concept: the letters name their hearers by the word of the curse and its reversal in the Greek of Deuteronomy (Deut 30:4, where the Hebrew has «אִם־יִהְיֶה נִדַּחֲךָ בִּקְצֵה הַשָּׁמָיִם מִשָּׁם יְקַבֶּצְךָ»), «ταῖς δώδεκα φυλαῖς ταῖς ἐν τῇ διασπορᾷ» (Jas 1:1), «ἐκλεκτοῖς παρεπιδήμοις διασπορᾶς» (1 Pet 1:1).
+2. Two concepts: neither letter calls the dispersion a judgement for unfaithfulness or speaks of a gathering; 1 Peter defines its hearers as sojourners and strangers (1:1, 17; 2:11), and who the addressees are is undecided (H-Jas-09; H-1Pet-06).
+
+**Decision and reason.** Two concepts, as g07 kept them. The letters use the word for their hearers' present condition among the nations and draw from it the life of sojourners, which is U0544's idea; they do not take up the scattering for unfaithfulness or the gathering home, which is U0159's. Whether the word itself carries an allusion to Deut 30:4 (and 28:25) in the Greek is a question for the word study of διασπορά and for the links, not a ground for one concept.
+
+**Change to the list.** None. The question of the allusion is named for the word study of διασπορά.
+
+### 43. U0161 (Turning (šûḇ)): Nineveh's turning and Israel's return
+
+**Question.** g03's entry 34 asks whether Nineveh's turning (Jonah.P3.concept.03) and Israel's return (Hos.P3.concept.5) are one concept, or two narrower concepts under a broader turning.
+
+**Entries and records.** U0161 merges 1Sam.concept.18 (g02.E048), Jonah.P3.concept.03 and Hos.P3.concept.5 (g03's entry 34), Joel.P3.concept.2 (g04.50), the four records of G05-001 and the three of g06.09.
+
+**Options and support.**
+1. One concept: the same verb and the same answering turning: «וְיָשֻׁבוּ אִישׁ מִדַּרְכּוֹ הָרָעָה ... מִי־יוֹדֵעַ יָשׁוּב וְנִחַם הָאֱלֹהִים» (Jonah 3:8-9), «כִּי שָׁב אַפִּי מִמֶּנּוּ» (Hos 14:5); and Jeremiah states one rule for any nation and for Judah: «וְשָׁב הַגּוֹי הַהוּא מֵרָעָתוֹ ... וְנִחַמְתִּי עַל־הָרָעָה» (Jer 18:8), then «שׁוּבוּ נָא אִישׁ מִדַּרְכּוֹ הָרָעָה» to the men of Judah (18:11), the words of Jonah 3:8.
+2. Two concepts: Nineveh's is a Gentile city's turning from its evil way; Israel's is the covenant people's return to its God (Deut 4:30; 30:2), and the Jonah record excludes Israel's own repentance.
+
+**Decision and reason.** One concept. Jer 18:7-11 states the turning of a nation from its evil and YHWH's relenting as one rule, and applies it to Judah in the words that Jonah uses of Nineveh; the text therefore treats the two as one idea. That Israel's return is to "YHWH your God" in the covenant, and Nineveh's is not, is a difference of the one who turns, recorded within the concept. Whether U0283 (Gentiles who turn to YHWH) is contained in this unit is a question of placement and is not decided here.
+
+**Change to the list.** None; the unit is not divided.
+
+### 44. U0161 (Turning (šûḇ)) and U0281 (Seeking YHWH)
+
+**Question.** g04.50 asks whether Zephaniah's seeking YHWH (Zeph.P3.concept.6, g04.64, now in U0281) is the same idea as the turning.
+
+**Entries and records.** U0161 as in question 43. U0281 merges Amos.P3.concept.12 (g03-seek), Zeph.P3.concept.6 (g04.64), 1Chr.concept.1, 2Chr.P3.concept.01 and Ezra.concept.8 (g06.01).
+
+**Options and support.**
+1. One concept: both are the people's turning to YHWH in a hope that gives no claim: «מִי יוֹדֵעַ» (Joel 2:14), «אוּלַי תִּסָּתְרוּ» (Zeph 2:3); and Deut 4:29-30 joins seeking and returning.
+2. Two concepts: the verbs differ, and the texts list seeking and turning as distinct acts in one series: «וּבִקַּשְׁתֶּם ... וּמָצָאתָ ... וְשַׁבְתָּ עַד־יְהוָה» (Deut 4:29-30); «וְיִכָּנְעוּ ... וְיִתְפַּלְלוּ וִיבַקְשׁוּ פָנַי וְיָשֻׁבוּ מִדַּרְכֵיהֶם הָרָעִים» (2 Chr 7:14); «וּבִקְשׁוּ פָנָי» and «לְכוּ וְנָשׁוּבָה אֶל־יְהוָה» (Hos 5:15; 6:1). Zephaniah names those who turn back from following YHWH and those who have not sought him side by side, «הַנְּסוֹגִים מֵאַחֲרֵי יְהוָה וַאֲשֶׁר לֹא־בִקְשׁוּ אֶת־יְהוָה» (1:6), with another verb for the turning away.
+
+**Decision and reason.** Two concepts, closely joined. The text names seeking and turning side by side as two acts of the one approach to YHWH (Deut 4:29-30; 2 Chr 7:14; Hos 5:15-6:1), so it does not treat them as one idea; their being joined in those passages is the relation the concept studies record. The contrary placements of U0281 and U0161 (each recorded as broader than the other) are not decided here.
+
+**Change to the list.** None.
+
+### 45. U0161 (Turning (šûḇ)): YHWH's answering turning
+
+**Question.** The writer of the list leaves open whether YHWH's answering turning is part of the concept.
+
+**Entries and records.** As in question 43; g06.09 joins Zech 1:3 and Mal 3:7 as the ground of its merge.
+
+**Options and support.**
+1. Part of the concept: the text states the two turnings in one saying, with one verb: «שׁוּבוּ אֵלַי ... וְאָשׁוּב אֲלֵיכֶם» (Zech 1:3), «שׁוּבוּ אֵלַי וְאָשׁוּבָה אֲלֵיכֶם» (Mal 3:7); «יָשׁוּב וְנִחַם הָאֱלֹהִים וְשָׁב מֵחֲרוֹן אַפּוֹ» (Jonah 3:9); «כִּי שָׁב אַפִּי מִמֶּנּוּ» (Hos 14:5); «אִם־תָּשׁוּבוּ אֵלָיו» with «וְלֹא־יָסִיר פָּנִים מִכֶּם» (2 Chr 30:9).
+2. Outside the concept: YHWH's answer is his relenting (U0185, נחם על הרעה) or his compassion, another concept.
+
+**Decision and reason.** Part of the concept. The text itself makes YHWH's turning the answer within the same sentence and with the same verb, so the two turnings are one reciprocal idea, as the unit's name states. YHWH's relenting of the evil (נחם) is joined to it in Jonah 3:9-10 and Jer 18:8 but is named by another verb and is said also where no people turns (Amos 7:3, 6); it stays a related concept (U0185).
+
+**Change to the list.** None; the unit's name and description stand.
+
+### 46. U0170 (The brother: the fellow Israelite, not to be oppressed or enslaved) and U0529 (The cry of the defrauded)
+
+**Question.** g07.E11 asks whether the cry of the defrauded labourers (Jas.P3.concept.10, g07.E29, U0529; Jas 5:4) and the oppression of the brothers by the rich (Jas 2:6) are the same concept; g07 kept them apart.
+
+**Entries and records.** U0170 merges Deut.concept.38 (g02.E061) and Neh.concept.9 (g07.E11). U0529 merges Jas.P3.concept.10 (g07.E29).
+
+**Options and support.**
+1. One concept: Neh 5:1 «וַתְּהִי צַעֲקַת הָעָם ... גְּדוֹלָה אֶל־אֲחֵיהֶם הַיְּהוּדִים», the cry against brothers of the same people, beside «ὁ μισθὸς ... κράζει, καὶ αἱ βοαὶ τῶν θερισάντων εἰς τὰ ὦτα Κυρίου Σαβαὼθ εἰσεληλύθασιν» (Jas 5:4) and «οἱ πλούσιοι καταδυναστεύουσιν ὑμῶν» (2:6).
+2. Two concepts: the texts rest on different laws: the brother not held in debt-slavery (Lev 25; Deut 15; Neh 5:5, 8), and the wage of the hired worker paid on its day, «לֹא־תַעֲשֹׁק שָׂכִיר עָנִי וְאֶבְיוֹן מֵאַחֶיךָ אוֹ מִגֵּרְךָ ... וְלֹא־יִקְרָא עָלֶיךָ אֶל־יְהוָה» (Deut 24:14-15), which covers the sojourner as well as the brother; James does not call the oppressors brothers, and neither text takes up the other.
+
+**Decision and reason.** Two concepts. The law that James takes up (the withheld wage and the worker's cry to YHWH) is given for the hired worker "of your brothers or of your sojourners", so it is not the concept of the brother; and the concept of the brother is the prohibition of oppressing and enslaving the fellow Israelite, which James does not state. The cry heard by YHWH joins both to the concept of the cry of the afflicted (questions 8-9), which the concept studies record.
+
+**Change to the list.** None.
+
+### 47. U0171 (Raising up the name of the dead on his inheritance): the act in Ruth
+
+**Question.** g02.E062 keeps open whether the act in Ruth is the brother's duty of Deut 25:5-10 or a distinct duty of the redeemer that takes up its intent.
+
+**Entries and records.** U0171 merges Deut.concept.42 and Ruth.P3.concept.3 (g02.E062).
+
+**Options and support.**
+1. The same duty: Ruth uses the words of the law: «לְהָקִים שֵׁם־הַמֵּת עַל־נַחֲלָתוֹ» (Ruth 4:5, 10) against «לְהָקִים לְאָחִיו שֵׁם בְּיִשְׂרָאֵל» (Deut 25:7) and «יָקוּם עַל־שֵׁם אָחִיו הַמֵּת וְלֹא־יִמָּחֶה שְׁמוֹ» (25:6); «וְלֹא־יִכָּרֵת שֵׁם־הַמֵּת מֵעִם אֶחָיו» (Ruth 4:10).
+2. A distinct duty: the one who acts is a redeemer (גֹּאֵל, Ruth 3:9, 12-13; 4:6), not a brother, and the act is joined to the redemption of the field (4:3-5).
+
+**Decision and reason.** One concept, whichever answer the law receives. The idea of the unit is the raising of the dead man's name on his inheritance, and Ruth names that idea in the words of Deut 25; whether Boaz acts under the brother's duty or under a redeemer's duty that takes up its intent is a question of who bears the duty, within the one concept, and is for the concept study with the handed-on matter H-Ruth-10.
+
+**Change to the list.** None; the question is kept within U0171 as a matter for the concept study, not as a division.
+
+### 48. U0177 (The oath sworn by YHWH, and the vow): the vow and the oath
+
+**Question.** g02.E071 asks whether the vow (נֶדֶר) and the oath (שְׁבוּעָה) are one concept: the Judges record joins them, the Joshua and 2 Samuel records speak of the oath only, and the text keeps the two words apart.
+
+**Entries and records.** U0177 merges Josh.P3.concept.18, Judg.P3.CON13 and 2Sam.concept.10 (g02.E071); Num.P3.C.009 for Num 30 is named by question 19.
+
+**Options and support.**
+1. One concept: the law states one rule for both: «אִישׁ כִּי־יִדֹּר נֶדֶר לַיהוָה אוֹ־הִשָּׁבַע שְׁבֻעָה לֶאְסֹר אִסָּר עַל־נַפְשׁוֹ לֹא יַחֵל דְּבָרוֹ» (Num 30:3); Jephthah's vow is kept as a word gone out of the mouth (Judg 11:35-36), and the oath to Gibeon binds "we cannot touch them" (Josh 9:19-20).
+2. Two concepts: the words differ; a vow is a promise to give to YHWH (Judg 11:30-31; Deut 23:22), an oath is a word sworn by YHWH to another (Josh 9:19; 2 Sam 21:7).
+
+**Decision and reason.** One concept. The text keeps two words for two acts, but Num 30:3 joins them under one rule, that a man's word given before YHWH binds him to do all that goes out of his mouth, and that rule is what the unit's records show in both kinds of word. The two acts are recorded as two forms within the one concept.
+
+**Change to the list.** None beyond question 19; the Description states the vow and the oath as two forms under the rule of Num 30:3.
+
+### 49. U0177 (The oath sworn by YHWH, and the vow): YHWH's own oath
+
+**Question.** g02.E071 records that the Joshua record includes YHWH's own oath as an oath that binds him (Josh 21:44), while the 2 Samuel record confines the concept to oaths made by men before YHWH.
+
+**Entries and records.** As in question 48.
+
+**Options and support.**
+1. Within the concept: «וַיָּנַח יְהוָה לָהֶם מִסָּבִיב כְּכֹל אֲשֶׁר־נִשְׁבַּע לַאֲבוֹתָם» (Josh 21:44), with «אֲשֶׁר נִשְׁבַּע לָתֵת לַאֲבוֹתָם» (21:43): YHWH keeps what he swore.
+2. Outside it: YHWH's oath to the fathers is the ground of the gift (U0014), and its keeping is the word that does not fail, «לֹא־נָפַל דָּבָר מִכֹּל הַדָּבָר הַטּוֹב» (Josh 21:45, U0117); the concept of U0177 is the binding of men by their own words before YHWH, whose breach brings his judgement (2 Sam 21:1-7).
+
+**Decision and reason.** Outside the concept. The text sets God's word apart from man's (Num 23:19); YHWH's keeping of his oath is told in Josh 21:43-45 as the fulfilment of his promise, which is U0014 and U0117, and nothing is said of his being bound under sanction as men are. U0177 already excludes YHWH's oath to the fathers; Josh 21:44 is that oath.
+
+**Change to the list.** U0177's Includes no longer name "YHWH's oath as an oath that binds (21:44)"; Josh 21:43-45 stays in U0117 and U0014 as recorded. Name, to remove the ambiguity of "sworn by YHWH": "The oath sworn by the name of YHWH and the vow made to him bind those who make them" («נִשְׁבַּעְנוּ לָהֶם בַּיהוָה», Josh 9:19; «פָּצִיתִי־פִי אֶל־יְהוָה וְלֹא אוּכַל לָשׁוּב», Judg 11:35; «לֹא יַחֵל דְּבָרוֹ», Num 30:3).
+
+### 50. U0178 (Those of the nations who hear of YHWH and come): Rahab and the Gibeonites, and Ruth
+
+**Question.** g02 marks its own merge (Josh.P3.concept.19; Ruth.P3.concept.10) as needing the director's judgement: Rahab and the Gibeonites come in under the ban, by fear and oath; Ruth comes from Moab by her own choice and oath; the different settings could be judged two concepts.
+
+**Entries and records.** U0178 merges Josh.P3.concept.19, Ruth.P3.concept.10 (g02.E072) and 1Kgs.P3.concept.10 (G05-067).
+
+**Options and support.**
+1. One concept: foreigners who hear of YHWH, confess him, bind themselves by oath and are given a place in Israel. «כִּי שָׁמַעְנוּ ... כִּי יְהוָה אֱלֹהֵיכֶם הוּא אֱלֹהִים בַּשָּׁמַיִם מִמַּעַל וְעַל־הָאָרֶץ מִתָּחַת» (Josh 2:10-11, the words of Deut 4:39) and «וַתֵּשֶׁב בְּקֶרֶב יִשְׂרָאֵל עַד הַיּוֹם הַזֶּה» (Josh 6:25); «בָּאוּ עֲבָדֶיךָ לְשֵׁם יְהוָה אֱלֹהֶיךָ כִּי־שָׁמַעְנוּ שָׁמְעוֹ» (9:9); «עַמֵּךְ עַמִּי וֵאלֹהַיִךְ אֱלֹהָי» (Ruth 1:16), «אֲשֶׁר־בָּאת לַחֲסוֹת תַּחַת־כְּנָפָיו» (2:12). Later Scripture names Rahab and Ruth together (Matt 1:5).
+2. Two concepts: those spared under the ban by fear and oath (Rahab; Gibeon made servants, Josh 9:27), and the one who chooses YHWH's people freely (Ruth).
+
+**Decision and reason.** One concept. In each account the foreigner hears of YHWH or confesses him, comes, and is bound by an oath and given a place; Rahab's confession and act are her own choice as Ruth's are, and the Gibeonites come "because of the name of YHWH your God" (Josh 9:9). The setting (the ban, or Moab) is a difference of circumstance within the one idea, and Matt 1:5 sets Rahab and Ruth together as later disclosure.
+
+**Change to the list.** None; the merge stands.
+
+### 51. U0178 (Those of the nations who hear of YHWH and come): "given a place among his people"
+
+**Question.** The writer of the list notes that G05-067's foreigners (Hiram, the queen of Sheba, the foreigner of 1 Kgs 8:41) are not given a place among the people, and leaves open whether "given a place among his people" belongs to the concept or only to its Joshua and Ruth form.
+
+**Entries and records.** As in question 50.
+
+**Options and support.**
+1. The giving of a place belongs to the concept, and G05-067 is a different concept (the foreigner who comes to the house to pray).
+2. The concept is the foreigner who hears of YHWH's name and comes, and the giving of a place is one of its forms: «וְגַם אֶל־הַנָּכְרִי אֲשֶׁר לֹא־מֵעַמְּךָ יִשְׂרָאֵל הוּא וּבָא מֵאֶרֶץ רְחוֹקָה לְמַעַן שְׁמֶךָ כִּי יִשְׁמְעוּן אֶת־שִׁמְךָ הַגָּדוֹל» (1 Kgs 8:41-42) is in the words of the Gibeonites, «מֵאֶרֶץ רְחוֹקָה מְאֹד בָּאוּ עֲבָדֶיךָ לְשֵׁם יְהוָה אֱלֹהֶיךָ כִּי־שָׁמַעְנוּ שָׁמְעוֹ» (Josh 9:9); the queen of Sheba hears «לְשֵׁם יְהוָה» (1 Kgs 10:1).
+
+**Decision and reason.** The second option. The text joins Solomon's foreigner to the Gibeonites in nearly the same words (from a far land, for the name of YHWH, having heard of him), so the idea is the foreigner who hears of YHWH's name and comes to him; the place given among the people is one form of it, told in Joshua and Ruth. The unit is not divided; its name and description are corrected. This decision bears on the pair U0178-U0283 (Gentiles who turn to YHWH), which is in another share and in which g02 used the giving of a place as its ground; the director should read the two together.
+
+**Change to the list.** U0178's Name: "Those of the nations who hear of YHWH's name and come to him, and those given a place among his people" («כִּי יִשְׁמְעוּן אֶת־שִׁמְךָ הַגָּדוֹל וּבָא», 1 Kgs 8:42; «בָּאוּ ... לְשֵׁם יְהוָה אֱלֹהֶיךָ כִּי־שָׁמַעְנוּ שָׁמְעוֹ», Josh 9:9; «עַמֵּךְ עַמִּי וֵאלֹהַיִךְ אֱלֹהָי», Ruth 1:16). Its Description states the coming for YHWH's name as the concept and the place given (Josh 6:25; 9:27; Ruth 1:16; 4:13) as one of its forms.
+
+### 52. U0181 (Inquiring of YHWH, and his answer or silence) and U0186 (The cry to YHWH from distress, and his answer)
+
+**Question.** g02.E080 keeps open whether answered prayer belongs to inquiry or to the cry: the Joshua record includes prayer that YHWH hears (Josh 10:14) and the 1 Samuel record Samuel's cry that YHWH answers (1 Sam 7:9), while the Judges record excludes the cry for rescue from inquiry as a different idea (U0186).
+
+**Entries and records.** U0181 merges Josh.P3.concept.28, Judg.P3.CON23 and 1Sam.concept.15 (g02.E080). U0186 merges Judg.P3.CON08 (g02.E086) and Jonah.P3.concept.10 (g03-crying); it is merged with U0044 and U0448 by question 8.
+
+**Options and support.**
+1. To inquiry: the Joshua and 1 Samuel records place them there, and YHWH "answers" in both (1 Sam 7:9 «וַיַּעֲנֵהוּ יְהוָה» as 28:6 «וְלֹא עָנָהוּ יְהוָה»).
+2. To the cry: «וַיִּזְעַק שְׁמוּאֵל אֶל־יְהוָה בְּעַד יִשְׂרָאֵל וַיַּעֲנֵהוּ יְהוָה» (1 Sam 7:9) is the verb of the cry of Judges, after the people's plea «אַל־תַּחֲרֵשׁ מִמֶּנּוּ מִזְּעֹק אֶל־יְהוָה אֱלֹהֵינוּ וְיֹשִׁעֵנוּ» (7:8); «לִשְׁמֹעַ יְהוָה בְּקוֹל אִישׁ כִּי יְהוָה נִלְחָם לְיִשְׂרָאֵל» (Josh 10:14) is YHWH's hearing of a man's voice in battle, not an asking for guidance; Joshua's lament before the ark (7:6-9) is a cry of distress.
+
+**Decision and reason.** These passages belong to the cry, not to inquiry. Inquiry is the asking of a word before acting (Judg 1:1; Josh 9:14; 1 Sam 23:2), and the merged unit of inquiry (question 13) is defined by that; the passages in question are cries for rescue or laments, in the verb of the cry (זעק) or with YHWH's hearing of a voice, which is the idea of the merged unit of the cry (questions 8-9). The answer that YHWH gives or withholds is common to both and does not make them one.
+
+**Change to the list.** The Includes of U0181 (merged with U0403 by question 13) no longer name Josh 7:6-10; 10:14 and 1 Sam 7:9. The Includes of the merged cry unit (question 8) add Josh 7:6-10; 10:14 and 1 Sam 7:8-9, naming Josh.P3.concept.28 and 1Sam.concept.15 (g02.E080) for those passages; its Books add Joshua and 1 Samuel. The records stay merged in U0181.
 
