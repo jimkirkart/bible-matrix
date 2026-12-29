@@ -110,3 +110,18 @@ Before beginning I prayed to the Lord in the name of Jesus, with thanksgiving, t
 - v.20 הַחֵל־הַזֶּה: obscure. Greek ἡ ἀρχὴ αὕτη ("this beginning"). "this host/army" (חַיִל) or "this rampart"; also "Sepharad" (Greek Εφραθα). Uncertain; left open.
 - v.21 מוֹשִׁעִים "deliverers" (hiphil participle, active); Greek ἄνδρες σεσῳσμένοι ἐξ ὄρους Σιων, "men who have been saved, from Mount Zion" (passive, and "from"). לִשְׁפֹּט Greek τοῦ ἐκδικῆσαι, "to avenge".
 - v.2 קָטֹן נְתַתִּיךָ: perfect, with הִנֵּה; the decree is spoken as done.
+
+## Step 2. Earlier notes
+
+Read after step 1; disagreements and distinctions are in `running-log.md` (16 entries). Primary sources added to the library for this book: Seder Olam Rabbah 20 (Hebrew) and Targum Jonathan on Obadiah 1 (Aramaic with an English translation), both from Sefaria. Also read: 1 Esdras 4:45 and Baruch 3:22-23 in the CCAT Rahlfs text (Apocrypha; usage and outside reading only).
+
+The reference of facts for Obadiah (796-767 BC, tradition). I verified what can be verified from the text: Obadiah gives no king, date or father (1.1), and the event of 1.11-14 is unnamed. I read the primary text of Seder Olam 20: it dates «this war» of the vision to the days of Amaziah. The reference reports this correctly in substance. I did not sign the facts file: my brief confines my writing to this book's folder, and the coordinator reports that the conflict in the instructions on signing will be corrected (Obad.P3.H09).
+
+## Step 3. The new layer
+
+- Structure: 10 records. The book's two movements (1.1-14; 1.15-21), the two mountains, the hinge of 1.15, the reversal in kind stated in 1.15 and built into the wording (seven pairs), the days, the order of losses, the eight prohibitions, the formulas, possession and kingship, and the comparison with Jer 49:7-22. No boundary is corrected.
+- Expressions: 27. Titles: 9. Images: 6. Referents: 21.
+- Readings: 12 (6 of passages taken up by later Scripture, 6 of earlier Scripture taken up by Obadiah).
+- New far ends read in their contexts for this step: Num 24:15-25 (Balaam's last oracles: Edom a possession, the survivor, the Kenite's nest); Lev 24:17-22; Gen 25:22-26 and 27:37-45; Num 20:14-21; Deut 2:1-8; 23:8-9; Deut 32:26-43; Ps 22:23-32; Ps 41:6-10; Exod 15:1-18; Prov 17:5; 24:17-18; Jer 49:7-22; 38:17-23; Joel 3:1-5; 4:1-21; Ezek 35:1-15; 36:5; Lam 4:21-22; Mic 7:7-10; Amos 1:6-12; 9:1-4, 11-12; Isa 14:12-15; 29:14; 37:30-32; Hab 2:9; Job 31:29; 39:27-28; Song 2:14; 2 Kgs 8:20-22; 14:7; Rev 11:15.
+- New relation found on reading Micah 7:8-10: the wording וּתְכַסֶּהָ בוּשָׁה stands only there and in Obad 1.10, beside «do not rejoice» (Mic 7:8; Obad 1.12) and «look on her» (Mic 7:10; Obad 1.12-13). Micah is later by the reference of facts; queued on Mic.7.7a for judgement.
+- The New Testament does not quote Obadiah. Its nearest contacts are through Joel 3:5 (Acts 2:21, 39; Rom 10:13), and Rev 11:15 (ἐγένετο ἡ βασιλεία ... τοῦ κυρίου), whose wording is as near to Ps 22:29 (Greek 21:29 τοῦ κυρίου ἡ βασιλεία) as to Obad 1.21 (Greek τῷ κυρίῳ ἡ βασιλεία). Handed on (Obad.P3.H05), not linked.
