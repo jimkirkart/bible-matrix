@@ -309,50 +309,50 @@ How to read an entry:
 2. **Description**: The hour is the time appointed for Jesus' passing to the Father through death and glorification: "not yet" through the public ministry, and "has come" from the coming of the Greeks (John 2:4; 7:30; 12:23, 27; 13:1; 17:1).
 3. **Original terms**: ἡ ὥρα μου / αὐτοῦ (hē hōra mou / autou, "my / his hour"); οὔπω ἥκει (oupō hēkei, "has not yet come", 2:4); ἐλήλυθεν ἡ ὥρα (elēlythen hē hōra, "the hour has come", 12:23; 17:1); ὁ καιρὸς ὁ ἐμός (ho kairos ho emos, "my time", 7:6).
 4. **Includes and excludes**: Includes the appointed hour that governs what men can do to him, the hour of glorification, the hour "coming and now is" (John 4:23; 5:25), and the hour of the disciples' trial (16:2, 32). Excludes the hour of the day (1:39; 4:6, 52-53; 19:14, 27) unless given a further sense.
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: John.
 8. **Merged records**: John.P3.concept.11 (g11 g11.019).
 9. **Open disagreements**:
    - (a) From g11 g11.019: Mark says in Gethsemane ἦλθεν ἡ ὥρα, ἰδοὺ παραδίδοται ὁ υἱὸς τοῦ ἀνθρώπου (Mark 14:41; also 14:35), which the John record names as the parallel account; the Mark analyst compiled no concept of the hour. Whether Mark's hour belongs here is open.
    - (b) With U0564 His departure (ἔξοδος) to be fulfilled in Jerusalem; the taking up (g07.E75). g11 judged them the same idea: the appointed time of Jesus' passing from this world to the Father through his death and exaltation (John 13:1 ἦλθεν αὐτοῦ ἡ ὥρα ἵνα μεταβῇ ἐκ τοῦ κόσμου τούτου πρὸς τὸν πατέρα; 12:23; Luke 9:51 ἐν τῷ συμπληροῦσθαι τὰς ἡμέρας τῆς ἀναλήμψεως αὐτοῦ; 9:31 τὴν ἔξοδον αὐτοῦ ἣν ἤμελλεν πληροῦν ἐν Ἰερουσαλήμ), each a governing goal through the ministry, reached in the passion, resurrection and going up; g11 noted that the words differ and that Luke's concept is framed by place where John's is framed by time, so that g07 may judge two concepts. g07 recorded no judgement of the pair.
 
-### U0844. Signs and wonders by which God attests Jesus
+### U0844. Signs (σημεῖα), and wonders and signs (τέρατα καὶ σημεῖα), done by God through Jesus and his servants
 
 1. **Name**: Signs (σημεῖα), and wonders and signs (τέρατα καὶ σημεῖα), done by God through Jesus and his servants.
 2. **Description**: Jesus does signs that reveal his glory and are written so that men may believe, and God attests Jesus and then the word of his grace by wonders and signs done through him and through the apostles (John 2:11; 20:30-31; Acts 2:22; 14:3).
 3. **Original terms**: σημεῖον, σημεῖα (sēmeion, sēmeia, "sign, signs"); τέρατα καὶ σημεῖα (terata kai sēmeia, "wonders and signs"); δυνάμεις (dynameis, "mighty works"); ἐφανέρωσεν τὴν δόξαν αὐτοῦ (ephanerōsen tēn doxan autou, "he manifested his glory", John 2:11); διὰ τῶν χειρῶν (dia tōn cheirōn, "through the hands", Acts 14:3).
 4. **Includes and excludes**: Includes, in John, the deeds the narrator calls signs, their purpose of revealing glory and bringing belief, the demand for signs, and belief from signs as a beginning; in Acts, the mighty works God does through Jesus, the apostles, Stephen, Paul and Barnabas, by the name of Jesus, as God's witness to the word of his grace, joined with Moses' signs and Joel's. The records are joined by the wording of God's presence with the doer: οὐδεὶς γὰρ δύναται ταῦτα τὰ σημεῖα ποιεῖν ἃ σὺ ποιεῖς, ἐὰν μὴ ᾖ ὁ θεὸς μετ’ αὐτοῦ (John 3:2); a man attested by God with mighty works, wonders and signs which God did through him (Acts 2:22); ὅτι ὁ θεὸς ἦν μετ’ αὐτοῦ (Acts 10:38). Excludes a counted scheme of seven signs, which John does not give; magic (Acts 8:9-11; 13:6-8; 19:19); and signs sought for gain or power (Acts 8:18-19).
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: John, Acts.
 8. **Merged records**: John.P3.concept.12 (g11 g11.020); Acts.P3.concept.29 (g11 g11.020).
 9. **Open disagreements**:
    - (a) From g11 g11.020: the John record includes "signs and wonders" (John 4:48) only as the book's critique of demanded spectacle, while the Acts record uses the same pair, from Deuteronomy, of God's own acts through his servants (Acts 2:22, 43; 14:3; 15:12). Whether this difference shows two concepts (the Johannine sign that reveals glory; the Lukan attestation by wonders and signs) or one concept seen from two sides is kept open. Mark's refusal of a sign to this generation (Mark 8:11-12) and the false signs of 13:22 are recorded under other Mark concepts and are not merged here.
    - (b) With U0059 Signs and wonders, and believing (g01-060). g11 judged them the same idea: signs given by God so that the people may believe, and unbelief after many signs (Exod 4:5 לְמַעַן יַאֲמִינוּ; 4:8-9; 14:31; Num 14:11 לֹא־יַאֲמִינוּ בִי בְּכֹל הָאֹתוֹת; John 20:30-31 ταῦτα δὲ γέγραπται ἵνα πιστεύητε; 12:37; Acts 2:22; 7:36 of Moses, ποιήσας τέρατα καὶ σημεῖα); g11 noted that John's sign also reveals glory (2:11), which Exodus does not state, and that the Acts half answers Exodus in the same pair (Deut 6:22; Acts 7:36). g01 judged them related but distinct: this unit is God's attesting of Jesus, within which Acts 7:36 names the signs of Exodus; g01 noted that a merge could be argued on "signs ... that you may believe".
 
-### U0845. Glory and glorification (δόξα, δοξάζω)
+### U0845. Glory and glorification (δόξα, δοξάζω): the Son glorified in his death and return to the Father
 
 1. **Name**: Glory and glorification (δόξα, δοξάζω): the Son glorified in his death and return to the Father.
 2. **Description**: The glory of the Word was seen in the flesh and shown in the signs, and in the hour the Father and the Son glorify each other through the Son's death, with the glory the Son had before the world (John 1:14; 12:23, 28; 13:31-32; 17:5, 22).
 3. **Original terms**: δόξα (doxa, "glory"); δοξάζω (doxazō, "glorify"); ἵνα δοξασθῇ ὁ υἱός (hina doxasthē ho huios, "that the Son may be glorified").
 4. **Includes and excludes**: Includes the glory seen in the flesh and in signs, the mutual glorification of Father and Son, the glory before the world, the glory given to the disciples, and glory from God set against glory from men. Excludes honour among men (John 5:41, 44; 12:43) except as contrast, and the expression "give glory to God" (9:24). Near it but outside it: U0875 Men taken for gods, and the glory that belongs to God alone (Acts); U0857 Honour and U0886 The only God, King of the ages (honour and glory to God in 1 Timothy).
-5. **Belongs to**: none recorded.
-6. **Contains**: U0846 The lifting up of the Son of Man: the cross as exaltation (g11 entry g11.021: g11.022, by the John analyst's record).
+5. **Belongs to**: None.
+6. **Contains**: U0846 The lifting up of the Son of Man: the cross as exaltation [recorded: g11.021; g11.022]; U0731 The Lord glorified in his saints, and they in him [disputed: g09 31 with g11.021].
 7. **Books**: John.
 8. **Merged records**: John.P3.concept.13 (g11 g11.021).
 9. **Open disagreements**:
    - (a) From g11 g11.021: Acts 3:13 says God "glorified his servant" (ἐδόξασεν τὸν παῖδα αὐτοῦ), from the Greek of Isa 52:13, which John 12:23, 32 also take up (ὑψωθήσεται καὶ δοξασθήσεται). The Acts analyst records it under the servant (U0868). Whether the glorification of the servant in Acts belongs to this concept is open.
    - (b) With U0731 The Lord glorified in his saints, and they in him (g09 31). g11 judged them related but distinct: g09 31 has the Lord ἐνδοξασθῆναι ἐν τοῖς ἁγίοις αὐτοῦ at his coming, and they in him (2 Thess 1:10, 12), and this unit includes δεδόξασμαι ἐν αὐτοῖς (John 17:10) and the glory given to the disciples (17:22), the same mutual glory of the Lord and his own; but g09 31 is placed at the coming and this unit in the hour of the cross and the return to the Father, so the time and ground differ. g09 judged its entry narrower: the Son glorified in those who are his, and they given glory, at both ends (2 Thess 1:10, 12; John 17:10, 22); g09 noted that if time is held to be the mark, the relation is "related but distinct".
 
-### U0846. The lifting up of the Son of Man: the cross as exaltation
+### U0846. The lifting up (ὑψόω) of the Son of Man
 
 1. **Name**: The lifting up (ὑψόω) of the Son of Man.
 2. **Description**: The Son of Man must be lifted up as Moses lifted up the serpent, and the narrator says this signified the death he was to die, by which he draws all to himself (John 3:14; 8:28; 12:32-34).
 3. **Original terms**: ὑψόω (hypsoō, "lift up, exalt"); ὑψωθῆναι δεῖ τὸν υἱὸν τοῦ ἀνθρώπου (hypsōthēnai dei ton huion tou anthrōpou, "the Son of Man must be lifted up", 3:14); ἐκ τῆς γῆς (ek tēs gēs, "from the earth", 12:32); σημαίνων ποίῳ θανάτῳ (sēmainōn poiō thanatō, "signifying by what death", 12:33).
 4. **Includes and excludes**: Includes the crucifixion as the lifting up that gives life, reveals ἐγώ εἰμι and draws all, with the double sense the narrator glosses. Excludes exaltation apart from the cross, and the ascent (ἀναβαίνω, John 3:13; 20:17).
-5. **Belongs to**: U0845 Glory and glorification (g11 entry g11.022: g11.021, by the John analyst's record); U0828 The Son of Man (g11 entry g11.022: g11.037, recorded by g11 because every saying lifts up τὸν υἱὸν τοῦ ἀνθρώπου, John 3:14; 8:28; 12:34; named there); U0864 The death of the Son on the cross (g11 entry g11.022: g11.082, recorded by g11 from σημαίνων ποίῳ θανάτῳ ἤμελλεν ἀποθνῄσκειν, 12:33; named there).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0845 Glory and glorification [recorded: g11.022; g11.021]; U0828 The Son of Man (ὁ υἱὸς τοῦ ἀνθρώπου): homeless, handed over, serving, coming in glory [recorded: g11.022; g11.037]; U0864 The death of the Son on the cross [recorded: g11.022; g11.082].
+6. **Contains**: None.
 7. **Books**: John.
 8. **Merged records**: John.P3.concept.14 (g11 g11.022).
 9. **Open disagreements**:
@@ -363,58 +363,58 @@ How to read an entry:
 2. **Description**: Jesus has compassion on the crowd because they were like sheep without a shepherd, and on the hungry crowd, and the father of the boy asks for it (Mark 6:34; 8:2; 9:22).
 3. **Original terms**: σπλαγχνίζομαι (splanchnizomai, "have compassion").
 4. **Includes and excludes**: Includes the three uses, which lead to teaching and to feeding. Excludes Mark 1:41, where the edition reads ὀργισθείς; the variant σπλαγχνισθείς is recorded by the analyst, not counted.
-5. **Belongs to**: U0522 The mercy of God, and mercy shown (agreed); U0588 The shepherd and overseer of souls (g11 entry g11.028: g11.027 The shepherd and the sheep, by the Mark analyst's record).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0522 The mercy of God, and mercy shown [agreed]; U0588 The shepherd and overseer of souls [recorded: g11.028; g11.027].
+6. **Contains**: None.
 7. **Books**: Mark.
 8. **Merged records**: Mark.P3.concept.compassion (g11 g11.028).
 9. **Open disagreements**: None recorded, in the first-stage entry or in the joint stage.
 
-### U0848. The true vine
+### U0848. The true vine (ἡ ἄμπελος ἡ ἀληθινή)
 
 1. **Name**: The true vine (ἡ ἄμπελος ἡ ἀληθινή).
 2. **Description**: Jesus is the true vine and the Father the vinedresser, and the branches bear fruit by abiding in him, while the branch that does not abide is thrown out and burned (John 15:1-6).
 3. **Original terms**: ἡ ἄμπελος ἡ ἀληθινή (hē ampelos hē alēthinē, "the true vine"); κλήματα (klēmata, "branches"); καρπὸν φέρειν (karpon pherein, "bear fruit"); ὁ γεωργός (ho geōrgos, "the vinedresser").
 4. **Includes and excludes**: Includes the vine, the vinedresser, the branches, pruning and removal, and the burning (John 15:6, linked to Ezek 15:4). Excludes the vine of Israel as such, which the text does not name.
-5. **Belongs to**: U0602 Abiding (μένειν ἐν) (g11 entry g11.034: g11.033, by the John analyst's record).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0602 Abiding (μένειν ἐν) [recorded: g11.034; g11.033].
+6. **Contains**: None.
 7. **Books**: John.
 8. **Merged records**: John.P3.concept.28 (g11 g11.034).
 9. **Open disagreements**: None recorded, in the first-stage entry or in the joint stage.
 
-### U0849. The mystery of the kingdom: the hidden made manifest
+### U0849. The mystery of the kingdom (τὸ μυστήριον τῆς βασιλείας τοῦ θεοῦ): the hidden made manifest
 
 1. **Name**: The mystery of the kingdom (τὸ μυστήριον τῆς βασιλείας τοῦ θεοῦ): the hidden made manifest.
 2. **Description**: God gives the mystery of the kingdom to those around Jesus while those outside receive parables, and what is hidden is hidden in order to be made manifest, with the silence about him kept until the Son of Man has risen (Mark 4:11, 22; 9:9; 16:7).
 3. **Original terms**: τὸ μυστήριον (to mystērion, "the mystery, secret"); κρυπτὸν ... φανερωθῇ (krypton ... phanerōthē, "hidden ... made manifest", 4:22); ἀπόκρυφον ... ἔλθῃ εἰς φανερόν (apokryphon ... elthē eis phaneron, "secret ... come into the open", 4:22).
 4. **Includes and excludes**: Includes the gift of the mystery, the purpose of hiding, the silence commands (Mark 1:34, 44; 3:12; 5:43; 7:36; 8:30; 9:9) with their limit at the rising, and the command to tell at the end (16:7). Excludes secrecy for its own sake.
-5. **Belongs to**: U0548 The kingdom of God (g11 entry g11.043: g11.042, by the Mark analyst's record).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0548 The kingdom of God [recorded: g11.043; g11.042]; U0576 Hidden from them: not understanding, and the opening of eyes and mind [disputed: g10 E105 with g11.043].
+6. **Contains**: None.
 7. **Books**: Mark.
 8. **Merged records**: Mark.P3.concept.mystery (g11 g11.043).
 9. **Open disagreements**:
    - (a) From g11 g11.043: whether this is one concept with U0842 The mystery of the faith and of godliness (1 Timothy) is kept open; the support on each side is given under U0842 (a).
    - (b) With U0576, through its entry g10 E105 Hearing and understanding, against hardening; revelation to infants. g11 judged them related but distinct: the same saying (Matt 13:11 ὑμῖν δέδοται γνῶναι τὰ μυστήρια τῆς βασιλείας; Mark 4:11 Ὑμῖν τὸ μυστήριον δέδοται τῆς βασιλείας τοῦ θεοῦ· ἐκείνοις δὲ τοῖς ἔξω ἐν παραβολαῖς), but E105 is defined by hearing against hardening, and this unit by the hidden being for manifestation and the silence until the rising; g11 noted that it could be judged narrower on Mark 4:11 alone. g10 judged its entry broader: E105 holds the same in the same words (Matt 13:11) with the hearing without understanding (13:13-15), the revelation to infants (11:25) and the fruitful hearing (13:23); g10 noted that this unit adds the hidden made manifest and the silence until the rising (Mark 4:22; 9:9), not in E105.
 
-### U0850. Jesus' word fulfilled as he said
+### U0850. Jesus' word fulfilled as he said (καθὼς εἶπεν)
 
 1. **Name**: Jesus' word fulfilled as he said (καθὼς εἶπεν).
 2. **Description**: Things happen as Jesus said they would, so that Peter remembers the word, and his words will not pass away (Mark 11:2-6; 13:31; 14:13-16, 27-30, 72; 16:7).
-3. **Original terms**: καθὼς εἶπεν (ὑμῖν) (kathōs eipen [hymin], "as he said [to you]"); ἀνεμνήσθη ... τὸ ῥῆμα (anemnēsthē ... to rhēma, "he remembered the word", 14:72); οἱ λόγοι μου οὐ μὴ παρελεύσονται (hoi logoi mou ou mē pareleusontai, "my words will not pass away", 13:31).
+3. **Original terms**: καθὼς εἶπεν (ὑμῖν) (kathōs eipen [hymin], "as he said [to you]"); ἀνεμνήσθη ... τὸ ῥῆμα (anemnēsthē ... to rhēma, "he remembered the word", 14:72); οἱ δὲ λόγοι μου οὐ μὴ παρελεύσονται (hoi de logoi mou ou mē pareleusontai, "my words will not pass away", 13:31).
 4. **Includes and excludes**: Includes the colt, the room, the betrayer at the table, the falling away, Peter's denial, the going before to Galilee, and the permanence of his words. Excludes the prophecies of Scripture (U0559 What the prophets wrote concerning the Christ, fulfilled) and the announcements of the passion as such.
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: Mark.
 8. **Merged records**: Mark.P3.concept.jesus-word (g11 g11.045).
 9. **Open disagreements**:
    - (a) From g11 g11.045: the John record of remembering after the glorification (U0870) includes the disciples' remembering Jesus' words (ἐμνήσθησαν ... ὅτι τοῦτο ἔλεγεν, John 2:22) as Peter remembers (ἀνεμνήσθη ... τὸ ῥῆμα, Mark 14:72), and John 13:19 speaks of Jesus telling before it happens. The Mark analyst names John 2:22; 13:19; 14:29 as later Scripture for this concept. Whether the two are one concept or two (the fulfilment of his word; later understanding) is kept open.
-### U0851. The unity and mutual indwelling of the Father and the Son
+### U0851. I and the Father are one (ἐγὼ καὶ ὁ πατὴρ ἕν ἐσμεν); the Father is in me and I in the Father
 
 1. **Name**: I and the Father are one (ἐγὼ καὶ ὁ πατὴρ ἕν ἐσμεν); the Father is in me and I in the Father.
 2. **Description**: Jesus says that he and the Father are one and that the Father is in him and he in the Father, and his hearers take it as making himself equal with God (John 5:18, 23; 10:30, 33, 38; 14:10; 17:10).
 3. **Original terms**: ἐγὼ καὶ ὁ πατὴρ ἕν ἐσμεν (egō kai ho patēr hen esmen, "I and the Father are one", 10:30); ἐν ἐμοὶ ὁ πατὴρ κἀγὼ ἐν τῷ πατρί (en emoi ho patēr kagō en tō patri, "the Father is in me and I in the Father", 10:38); ἴσον ἑαυτὸν ποιῶν τῷ θεῷ (ison heauton poiōn tō theō, "making himself equal to God", 5:18).
 4. **Includes and excludes**: Includes oneness, mutual indwelling, equal honour, the Father's love for the Son, and all that the Father has being the Son's. Excludes a merging of persons: the text keeps Father and Son distinct (John 1:1 πρὸς τὸν θεόν; the Son prays to the Father; 14:28).
-5. **Belongs to**: U0565 The Father and the Son: Jesus as Son of God (g11 entry g11.048: g11.046, recorded by g11 because the claim of John 10:30-38 is stated as Υἱὸς τοῦ θεοῦ εἰμι, 10:36).
-6. **Contains**: U0852 That they may be one (g11 entry g11.048: g11.049, by the John analyst's record).
+5. **Belongs to**: U0565 The Father and the Son: Jesus as Son of God [recorded: g11.048; g11.046].
+6. **Contains**: U0852 That they may be one [recorded: g11.048; g11.049].
 7. **Books**: John.
 8. **Merged records**: John.P3.concept.04 (g11 g11.048).
 9. **Open disagreements**:
@@ -428,22 +428,22 @@ How to read an entry:
 2. **Description**: Jesus prays that the disciples and those who believe through their word may be one as he and the Father are one, so that the world may believe, and his death gathers the scattered children of God into one (John 10:16; 11:52; 17:11, 21-23).
 3. **Original terms**: ἵνα ὦσιν ἕν (hina ōsin hen, "that they may be one"); εἰς ἕν (eis hen, "into one", 11:52); τετελειωμένοι εἰς ἕν (teteleiōmenoi eis hen, "perfected into one", 17:23).
 4. **Includes and excludes**: Includes the unity prayed for, kept in the Father's name, modelled on and abiding in the unity of Father and Son, and given as witness to the world; the gathering of the scattered into one. Excludes organisational unity, of which the text does not speak.
-5. **Belongs to**: U0851 The unity and mutual indwelling of the Father and the Son (g11 entry g11.049: g11.048, by the John analyst's record).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0851 The unity and mutual indwelling of the Father and the Son [recorded: g11.049; g11.048].
+6. **Contains**: None.
 7. **Books**: John.
 8. **Merged records**: John.P3.concept.26 (g11 g11.049).
 9. **Open disagreements**:
    - (a) From g11 g11.049: the record names the one flock (John 10:16) and the gathering (11:52), which the shepherd entry also includes (U0588 The shepherd and overseer of souls, through g11.027); the John analyst relates them without containment.
    - (b) With U0798 The unity of the church grounded in the oneness of God (g10 E64). g11 judged them the same idea: Eph 4:4-6 ἓν σῶμα καὶ ἓν πνεῦμα ... εἷς κύριος ... εἷς θεὸς καὶ πατὴρ πάντων and John 17:21 ἵνα πάντες ἓν ὦσιν, καθὼς σύ, πάτερ, ἐν ἐμοὶ κἀγὼ ἐν σοί both ground the believers' oneness in the oneness of God and both exclude a unity by organisation; g11 noted that Ephesians speaks of a unity to be kept and reached and John of a unity prayed for. g10 judged them related but distinct: in John the unity is prayed for and modelled on the Father and the Son (17:21; 11:52), in Ephesians it is given by the Spirit, kept by believers, and grounded in the series of "one" (4:3-6; 2:14-16 ὁ ποιήσας τὰ ἀμφότερα ἓν); g10 noted that the two may be one concept of the church's unity in God, with different grounds named.
 
-### U0853. Repentance and the forgiveness of sins
+### U0853. Repentance (μετάνοια) and the forgiveness of sins (ἄφεσις ἁμαρτιῶν)
 
 1. **Name**: Repentance (μετάνοια) and the forgiveness of sins (ἄφεσις ἁμαρτιῶν).
 2. **Description**: The call to turn to God from sins is joined to the forgiveness of sins, which God gives, which the Son of Man has authority to give on earth, and which is proclaimed through the name of Jesus to everyone who believes (Mark 1:4, 15; 2:5-10; 6:12; Acts 2:38; 3:19; 5:31; 10:43; 13:38; 17:30; 26:18-20).
 3. **Original terms**: μετάνοια (metanoia, "repentance"); μετανοέω (metanoeō, "repent"); ἐπιστρέφω (epistrephō, "turn"); ἄφεσις ἁμαρτιῶν (aphesis hamartiōn, "forgiveness of sins"); ἀφίημι (aphiēmi, "forgive"); βάπτισμα μετανοίας εἰς ἄφεσιν ἁμαρτιῶν (baptisma metanoias eis aphesin hamartiōn, "a baptism of repentance for the forgiveness of sins", Mark 1:4); μετανοήσατε ... εἰς ἄφεσιν τῶν ἁμαρτιῶν (metanoēsate ... eis aphesin tōn hamartiōn, "repent ... for the forgiveness of sins", Acts 2:38).
 4. **Includes and excludes**: Includes, in Mark, John's baptism of repentance for forgiveness, Jesus' call to repent and believe, the Twelve's preaching of repentance, Jesus' forgiving the paralytic and the question who can forgive but God alone, the sin against the Holy Spirit not forgiven, the forgiveness withheld from those who do not turn (Mark 4:12), and the Father's forgiveness of those who forgive (11:25); in Acts, the call to repent and turn, repentance as God's gift to Israel and to the Gentiles, forgiveness through the name of Jesus to all who believe, justification from what the law could not, and works worthy of repentance. The records are joined by the same phrase εἰς ἄφεσιν ἁμαρτιῶν after repentance and baptism (Mark 1:4; Acts 2:38). Excludes regret alone, penance or works as a price, the forgiveness of debts in money, and ἀφίημι in its other senses ("leave", "permit").
-5. **Belongs to**: none recorded.
-6. **Contains**: U0554 Release and forgiveness of sins (agreed).
+5. **Belongs to**: None.
+6. **Contains**: U0554 Release and forgiveness of sins [agreed]; U0555 Repentance and turning [disputed: g11.051 with g07.E64, g10 E108 and g12 E22].
 7. **Books**: Mark, Acts.
 8. **Merged records**: Mark.P3.concept.forgiveness (g11 g11.051); Mark.P3.concept.repentance (g11 g11.051); Acts.P3.concept.09 (g11 g11.051).
 9. **Open disagreements**:
@@ -455,42 +455,42 @@ How to read an entry:
    - (f) With U0555, through its entry g10 E108 Repentance (μετάνοια) and the fruit it bears. g11 judged its unit broader: E108 is the summons to repent because the kingdom has come near, with fruit worthy of repentance (Matt 3:2, 8; 4:17), which this unit holds (Mark 1:15; Acts 26:20 ἄξια τῆς μετανοίας ἔργα). g10 judged them related but distinct: both are the call to repent (Mark 1:15; Matt 4:17), but this unit joins repentance to the forgiveness of sins, and E108 to the fruit it bears; g10 noted that the repentance part is the same idea.
    - (g) With U0554, through its entry g10 E55 Forgiveness of sins: redemption through Christ's blood, and forgiving as forgiven. g11 judged its unit broader: E55 is forgiveness of sins (Col 1:14 τὴν ἀπολύτρωσιν, τὴν ἄφεσιν τῶν ἁμαρτιῶν; Matt 6:14), which this unit holds (Acts 10:43; 13:38; Mark 11:25); g11 noted that E55 joins forgiveness to redemption through Christ's blood, which this unit's records do not. g10 judged them the same idea: the forgiveness of sins that God gives and that the Son of Man has authority to give on earth, in the same account in the same words (Mark 2:5-10; Matt 9:2-6; Acts 2:38; 10:43; Eph 1:7); g10 noted that the repentance side is its E108.
    - (h) With U0555, through its entry g12.E22 Repentance called for, given by God, and refused. g11 judged its unit broader: 2 Tim 2:25 μήποτε δώῃ αὐτοῖς ὁ θεὸς μετάνοιαν is held here with Acts 5:31 τοῦ δοῦναι μετάνοιαν τῷ Ἰσραήλ and 11:18, and the call. g12 judged them the same idea: repentance given by God (2 Tim 2:25; Acts 5:31; 11:18) and the call to repent (Mark 1:15; Rev 2:5, 16; 3:3, 19); g12 noted that this unit joins repentance to the forgiveness of sins, which neither 2 Timothy nor Revelation names with it.
-   - (i) With U0161 Turning (shuv): turning away from YHWH and turning back to him (G05-001). g11 judged them related but distinct: Jer 3:22 שׁוּבוּ בָּנִים שׁוֹבָבִים אֶרְפָּה מְשׁוּבֹתֵיכֶם and Acts 3:19 εἰς τὸ ἐξαλειφθῆναι ὑμῶν τὰς ἁμαρτίας, the same turning with God's healing or wiping out answering it. g05 judged them the same idea: Jeremiah already joins the turning and the forgiving (Jer 36:3 לְמַעַן יָשׁוּבוּ אִישׁ מִדַּרְכּוֹ הָרָעָה וְסָלַחְתִּי לַעֲוֺנָם וּלְחַטָּאתָם), as Acts 3:19 and Mark 1:4; g05 noted that if repentance and forgiveness are two concepts, G05-001 answers the repentance half only.
+   - (i) With U0161 Turning (shuv): turning away from YHWH and turning back to him (G05-001). g11 judged them related but distinct: Jer 3:22 שׁוּבוּ בָּנִים שׁוֹבָבִים אֶרְפָּה מְשׁוּבֹתֵיכֶם and Acts 3:19 πρὸς τὸ ἐξαλειφθῆναι ὑμῶν τὰς ἁμαρτίας, the same turning with God's healing or wiping out answering it. g05 judged them the same idea: Jeremiah already joins the turning and the forgiving (Jer 36:3 לְמַעַן יָשׁוּבוּ אִישׁ מִדַּרְכּוֹ הָרָעָה וְסָלַחְתִּי לַעֲוֺנָם וּלְחַטָּאתָם), as Acts 3:19 and Mark 1:4; g05 noted that if repentance and forgiveness are two concepts, G05-001 answers the repentance half only.
    - Taken together, (d) to (h) are one question: whether this unit is one concept holding repentance (U0555) and forgiveness (U0554) together, or whether it divides between them.
-### U0854. Mercy to the first of sinners
+### U0854. I received mercy (ἠλεήθην): mercy to the first of sinners
 
 1. **Name**: I received mercy (ἠλεήθην): mercy to the first of sinners.
 2. **Description**: Paul, once a blasphemer, persecutor and insolent man, received mercy so that Christ Jesus might show in him first all his patience as a pattern for those who would believe in him for eternal life (1 Tim 1:13-16).
 3. **Original terms**: ἠλεήθην (ēleēthēn, "I received mercy"); πρῶτος (prōtos, "first, foremost"); ὑποτύπωσις (hypotypōsis, "pattern"); μακροθυμία (makrothymia, "patience").
 4. **Includes and excludes**: Includes Paul's former life, the mercy and grace, and his being a pattern; the letter takes it up when Timothy is to be a pattern (1 Tim 4:12) and when blasphemers are handed over to be taught (1:20). Excludes mercy as a general attribute apart from this pattern (1:2).
-5. **Belongs to**: U0550 Salvation from God (g11 entry g11.054: g11.052 Salvation, by the 1 Timothy analyst's record, under "God our Saviour").
-6. **Contains**: none recorded.
+5. **Belongs to**: U0550 Salvation from God [recorded: g11.054; g11.052].
+6. **Contains**: None.
 7. **Books**: 1 Timothy.
 8. **Merged records**: 1Tim.con.13 (g11 g11.054).
 9. **Open disagreements**: None recorded, in the first-stage entry or in the joint stage.
 
-### U0855. The commandment of God and the tradition of men
+### U0855. The commandment of God (ἡ ἐντολὴ τοῦ θεοῦ) and the tradition of men (ἡ παράδοσις τῶν ἀνθρώπων)
 
 1. **Name**: The commandment of God (ἡ ἐντολὴ τοῦ θεοῦ) and the tradition of men (ἡ παράδοσις τῶν ἀνθρώπων).
 2. **Description**: God's commandment given through Moses, and his purpose from the creation, stand above the tradition of the elders that sets it aside, and the commandments are named to the rich man and ranked first and second (Mark 7:8-13; 10:5-9, 19; 12:28-31).
 3. **Original terms**: ἡ ἐντολὴ τοῦ θεοῦ (hē entolē tou theou, "the commandment of God"); ἡ παράδοσις τῶν ἀνθρώπων (hē paradosis tōn anthrōpōn, "the tradition of men"); ὁ λόγος τοῦ θεοῦ (ho logos tou theou, "the word of God", 7:13); ἀκυροῦντες (akyrountes, "making void", 7:13).
 4. **Includes and excludes**: Includes the commandment set aside by the tradition, the commandments of Mark 10:19, the first and second commandments, and God's purpose from creation above the law's permission. Excludes human rules about washing (7:3-4) and Corban (7:11), excluded as tradition of men.
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: Mark.
 8. **Merged records**: Mark.P3.concept.commandment (g11 g11.063).
 9. **Open disagreements**:
    - (a) From g11 g11.063: the 1 Timothy concept of the law and its lawful use (U0883) sets the good law against would-be teachers of the law, and its vice list follows the commandments in the same order as Mark 10:19 (1Tim.ho.12). Whether the two speak of one idea (God's law rightly held against its teachers' misuse) is kept open; g11 did not merge them, because Mark's contrast is with human tradition and 1 Timothy's with unlawful use.
-   - (b) This unit lies near U0817 Human tradition and decrees against Christ, which holds g10 E93 (Col 2:22 taking up Isa 29:13, which Mark 7:6-7 also cites) and g12 E04 (the commandments of men, Titus 1:14); no member judged these pairs in the joint stage.
+   - (b) With U0817 Human tradition and decrees against Christ, which holds g10 E93 (Col 2:22 taking up Isa 29:13, which Mark 7:6-7 also cites) and g12 E04 (the commandments of men, Titus 1:14). Both pairs were judged related but distinct by both members. For g11.063 with g10 E93: g11 found the same contrast and the same text taken up (Mark 7:7-8; Col 2:22), with the tradition set against God's commandment in Mark and against Christ in Colossians; g10 found the same phrase and citation, with g11.063 centred on God's commandment and E93 on human teaching about food, days and handling. For g11.063 with g12 E04: g11 found the same "commandments of men" and the same gap between profession and deed (Mark 7:6-8; Titus 1:14, 16); g12 found Isa 29:13 taken up at both ends against rules of men, with g11.063 defined by the commandment of God that stands above the tradition.
 
 ### U0856. The cup (τὸ ποτήριον)
 
 1. **Name**: The cup (τὸ ποτήριον).
 2. **Description**: The cup is the suffering that the Father gives the Son to drink, which he asks to be taken from him, and the cup of the supper, which is his blood of the covenant (Mark 10:38-39; 14:23-24, 36).
-3. **Original terms**: τὸ ποτήριον (to potērion, "the cup"); δύνασθε πιεῖν τὸ ποτήριον ὃ ἐγὼ πίνω (dynasthe piein to potērion ho egō pinō, "can you drink the cup I drink", 10:38); παρένεγκε τὸ ποτήριον τοῦτο ἀπ’ ἐμοῦ (parenenke to potērion touto ap’ emou, "take this cup from me", 14:36).
+3. **Original terms**: τὸ ποτήριον (to potērion, "the cup"); δύνασθε πιεῖν τὸ ποτήριον ὃ ἐγὼ πίνω (dynasthe piein to potērion ho egō pinō, "can you drink the cup I drink", 10:38); παρένεγκε τὸ ποτήριον τοῦτο ἀπ’ ἐμοῦ (parenenke to potērion touto ap’ emou, "take away this cup from me", 14:36).
 4. **Includes and excludes**: Includes the cup of suffering and the cup of the supper. Excludes the ordinary cups of Mark 7:4 and the cup of water of 9:41.
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: Mark.
 8. **Merged records**: Mark.P3.concept.cup (g11 g11.066).
 9. **Open disagreements**:
@@ -502,62 +502,63 @@ How to read an entry:
 2. **Description**: Honour is due to God for ever, and within his household to true widows, to elders who rule well (double honour, with support) and to masters (1 Tim 1:17; 5:3, 17; 6:1, 16).
 3. **Original terms**: τιμή (timē, "honour"); τιμάω (timaō, "honour"); διπλῆ τιμή (diplē timē, "double honour", 5:17).
 4. **Includes and excludes**: Includes the honour of God in the doxologies and the ordered honour within the household, which includes material support (1 Tim 5:3-4, 17-18). Excludes honour sought for oneself.
-5. **Belongs to**: U0653 The believers as one family: brothers, children, friends (g11 entry g11.069: g11.068 The family and household of God, by the 1 Timothy analyst's record).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0653 The believers as one family: brothers, children, friends [recorded: g11.069; g11.068].
+6. **Contains**: None.
 7. **Books**: 1 Timothy.
 8. **Merged records**: 1Tim.con.22 (g11 g11.069).
 9. **Open disagreements**: None recorded, in the first-stage entry or in the joint stage. The honour of God in the doxologies (1 Tim 1:17; 6:16) lies also in U0886 The only God, King of the ages; the first-stage entry names no relation between them.
 
-### U0858. Clean and unclean
+### U0858. Clean and unclean (καθαρίζω, κοινόω, ἀκάθαρτος): "to the pure all things are pure" (πάντα καθαρὰ τοῖς καθαροῖς)
 
 1. **Name**: Clean and unclean (καθαρίζω, κοινόω, ἀκάθαρτος): "to the pure all things are pure" (πάντα καθαρὰ τοῖς καθαροῖς).
 2. **Description**: Nothing that enters a man from outside defiles him, but what comes out of the heart, so that Jesus declares all foods clean and cleanses the leper, and to the pure all things are pure while to the defiled and unbelieving nothing is pure, because their mind and conscience are defiled, and Christ purifies for himself a people (Mark 1:40-45; 7:14-23; Titus 1:15; 2:14).
 3. **Original terms**: καθαρίζω (katharizō, "cleanse, declare clean, purify"); καθαρός (katharos, "pure, clean"); κοινόω (koinoō, "defile, make common"); ἀκάθαρτος (akathartos, "unclean"); μιαίνω (miainō, "defile"); καθαρίζων πάντα τὰ βρώματα (katharizōn panta ta brōmata, "declaring all foods clean", Mark 7:19); πάντα καθαρὰ τοῖς καθαροῖς (panta kathara tois katharois, "to the pure all things are pure", Titus 1:15).
-4. **Includes and excludes**: Includes, in Mark, the cleansing of the leper by touch and will with the offering Moses commanded, the teaching on defilement from the heart, the declaring of all foods clean, and the unclean spirits named by their uncleanness; in Titus, that nothing is unclean in itself to those who are clean, that the defilement that matters is of mind and conscience, and that Christ cleanses a people for himself (with Rom 14:20; Ezek 37:23). Both set purity in the inner man against human rules: the tradition of men (Mark 7:8) and the commandments of men (Titus 1:14). Excludes the ritual rules of purity as the means of cleanness, and the woman's flow of blood as a matter of law, which Mark does not raise. Near it: cleansing oneself from dishonourable things (2 Tim 2:21, in U0898).
-5. **Belongs to**: none recorded.
-6. **Contains**: U0673 The impartiality of God (πρόσωπον οὐ λαμβάνει) (g11 entry g11.072: g11.071 God shows no partiality, recorded by g11, written under g11.070).
+4. **Includes and excludes**: Includes, in Mark, the cleansing of the leper by touch and will with the offering Moses commanded, the teaching on defilement from the heart, the declaring of all foods clean, and the unclean spirits named by their uncleanness; in Titus, that nothing is unclean in itself to those who are clean, that the defilement that matters is of mind and conscience, and that Christ cleanses a people for himself (with Rom 14:20; Ezek 37:23). In the joint stage both members judged that the two records set purity in the inner man against human rules: the tradition of men (Mark 7:8) and the commandments of men (Titus 1:14). Excludes the ritual rules of purity as the means of cleanness, and the woman's flow of blood as a matter of law, which Mark does not raise. Near it: cleansing oneself from dishonourable things (2 Tim 2:21, in U0898).
+5. **Belongs to**: None.
+6. **Contains**: U0673 The impartiality of God (πρόσωπον οὐ λαμβάνει) [disputed: g11.072; g11.071; g12 E42 with g11.071].
 7. **Books**: Mark, Titus.
 8. **Merged records**: Mark.P3.concept.clean (g11 g11.072); Titus.concept.12 (g12 E42).
 9. **Open disagreements**:
    - (a) From g11 g11.072: the Mark analyst names Acts 10:15 as later Scripture for this concept; the Acts analyst places Acts.P3.concept.11 under the nations only and excludes the food laws themselves from it. Whether the cleansing of persons in Acts belongs within "clean and unclean" (g11's placement, by which U0673 is contained here) or only beside it is kept open. 1 Tim 4:3-4 (foods God created, every creature good) lies in U0876 Answer from the creation and is not merged.
    - (b) From g12 E42: the sense of καθαρός and the scope of πάντα in Titus 1:15 are undecided (Titus.handon.8).
    - (c) Within the unit: both members judged the entries the same idea (purity lies in the inner man, not in what is eaten, set against human rules); both noted that Mark holds also the cleansing of the leper (Mark 1:40-45), which Titus does not.
-### U0859. The sabbath made for man
+   - (d) With U0673 The impartiality of God (πρόσωπον οὐ λαμβάνει), through its entry g11.071. g12 and g11 both judged g12.E42 and g11.071 related but distinct. g12: God cleanses hearts by faith and the unbelieving are defiled (Acts 15:9; 10:15; Titus 1:15), but g11.071 is defined by God's impartiality toward the Gentiles. g11: both put cleanness in persons whom God cleanses (Titus 1:15; Acts 10:15, 28; 15:9), Titus against those who make rules of purity, Acts about Gentiles; g11 noted that it could be judged the same idea. With (a), this is why the Contains field names U0673 as disputed though g11.072 records it.
+### U0859. The sabbath (τὸ σάββατον) made for man
 
 1. **Name**: The sabbath (τὸ σάββατον) made for man.
 2. **Description**: The sabbath was made for man and the Son of Man is lord of it, and it is lawful on the sabbath to do good and to save life (Mark 2:27-28; 3:4).
 3. **Original terms**: τὸ σάββατον (to sabbaton, "the sabbath"); τὸ σάββατον διὰ τὸν ἄνθρωπον ἐγένετο (to sabbaton dia ton anthrōpon egeneto, "the sabbath came to be for man", 2:27); κύριος ... τοῦ σαββάτου (kyrios ... tou sabbatou, "lord of the sabbath", 2:28).
 4. **Includes and excludes**: Includes the sabbath sayings, David and the bread of presentation, Jesus' teaching in the synagogue on the sabbath, and his burial before and rising after it. Excludes "the week" in μιᾷ τῶν σαββάτων (Mark 16:2, 9).
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: U0114 The Sabbath and the seventh [disputed: g07.E18 with g11.073].
+6. **Contains**: None.
 7. **Books**: Mark.
 8. **Merged records**: Mark.P3.concept.sabbath (g11 g11.073).
 9. **Open disagreements**:
    - (a) From g11 g11.073: the sabbath disputes of John 5 and 9 are not compiled as a John concept; whether they belong here was left to the joint merge.
    - (b) With U0114 The sabbath commanded by God, and its keeping (g07.E18). g11 judged them the same idea: the same sayings (Luke 6:9 εἰ ἔξεστιν τῷ σαββάτῳ ἀγαθοποιῆσαι ἢ κακοποιῆσαι, ψυχὴν σῶσαι ἢ ἀπολέσαι; Mark 3:4; 2:27), and g07.E18's guarding of the sabbath in Nehemiah lies within one concept. g07 judged its entry broader: the Luke half of g07.E18 is the same sayings (Mark 2:28 // Luke 6:5; Mark 3:4 // Luke 6:9), and g07.E18 also contains the sabbath of Sinai and Nehemiah's guarding of it; g07 noted that "the sabbath made for man" (Mark 2:27) is lacking in Luke.
 
-### U0860. Elijah who comes first, and the forerunner's fate
+### U0860. Elijah who comes first (Ἠλίας ἐλθὼν πρῶτον), and the forerunner's fate
 
 1. **Name**: Elijah who comes first (Ἠλίας ἐλθὼν πρῶτον), and the forerunner's fate.
 2. **Description**: John appears in Elijah's dress and prepares the way, and Jesus says that Elijah has come and suffered as it is written, as John is handed over and killed before the Son of Man (Mark 1:2-8, 14; 6:17-29; 9:11-13).
 3. **Original terms**: Ἠλίας ἐλθὼν πρῶτον (Ēlias elthōn prōton, "Elijah coming first", 9:12); Ἠλίας ἐλήλυθεν (Ēlias elēlythen, "Elijah has come", 9:13); ἀποκαθιστάνει πάντα (apokathistanei panta, "restores all things", 9:12).
 4. **Includes and excludes**: Includes John as Elijah, the scribes' teaching and Jesus' answer, Elijah on the mountain, people's thinking Jesus is Elijah, the bystanders at the cross, and John's death before Jesus'. Excludes a return of Elijah in person: the text says Elijah "has come" in John.
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: Mark.
 8. **Merged records**: Mark.P3.concept.elijah (g11 g11.075).
 9. **Open disagreements**:
    - (a) From g11 g11.075: John has the Baptist deny that he is Elijah (John 1:21), which the John analyst did not compile as a concept; the difference is recorded, not harmonised.
    - (b) With U0511 Elijah before the day; the turning of hearts (g06.99). g11 judged them related but distinct: Mal 3:23 הִנֵּה אָנֹכִי שֹׁלֵחַ לָכֶם אֵת אֵלִיָּה הַנָּבִיא לִפְנֵי בּוֹא יוֹם יְהוָה, to turn the hearts, is the expectation Mark answers (Mark 9:12-13 Ἠλίας μὲν ἐλθὼν πρῶτον ἀποκαθιστάνει πάντα ... καὶ Ἠλίας ἐλήλυθεν), but this unit adds Elijah's suffering "as it is written" and the forerunner's death before the Son of Man, which Malachi does not have; g11 noted that if a promise and its stated fulfilment are treated as one concept, this would be "same idea" or "own is broader". g06 judged them the same idea: the same Elijah sent before, to restore, with the LXX of Mal 3:23 (ὃς ἀποκαταστήσει καρδίαν πατρὸς πρὸς υἱόν) giving the verb of Mark 9:12; g06 noted that whether the fulfilment belongs to the concept is later disclosure, for the director.
 
-### U0861. Fear before the acts of God
+### U0861. Fear (φόβος) and amazement before the acts of God, and the fear of the Lord
 
 1. **Name**: Fear (φόβος) and amazement before the acts of God, and the fear of the Lord.
 2. **Description**: Great fear falls on those who see God act in power or judgement among them: the disciples when the sea obeys, the women at the tomb, all who heard of Ananias and Sapphira, and the church that walks in the fear of the Lord (Mark 4:41; 5:15, 33; 9:6; 16:8; Acts 2:43; 5:5, 11; 9:31; 19:17).
 3. **Original terms**: φοβέομαι (phobeomai, "fear"); φόβος μέγας (phobos megas, "great fear", Acts 5:5, 11); ἐφοβήθησαν φόβον μέγαν (ephobēthēsan phobon megan, "they feared a great fear", Mark 4:41); ἐκθαμβέομαι, ἐξίστημι (ekthambeomai, existēmi, "be amazed"); τρόμος καὶ ἔκστασις (tromos kai ekstasis, "trembling and astonishment", Mark 16:8); τῷ φόβῳ τοῦ κυρίου (tō phobō tou kyriou, "in the fear of the Lord", Acts 9:31); οἱ φοβούμενοι τὸν θεόν (hoi phoboumenoi ton theon, "those who fear God").
 4. **Includes and excludes**: Includes, in Mark, the fear of the disciples, of the crowd, of the woman, of the three on the mountain, on the way and at the tomb, and, as the same word, the fear of men (Herod; the leaders fearing the people); in Acts, the awe that comes on all when God acts in judgement or power, the church walking in the fear of the Lord, and God-fearers as those who have this fear. The records are joined by the same words, φόβον μέγαν (Mark 4:41) and φόβος μέγας (Acts 5:5, 11), after God's act among them. Excludes, in Mark, reverent fear commanded as a virtue (Mark sets fear against faith, 4:40; 5:36); in Acts, fear of men (16:38; 22:29) and the Lord's "do not fear".
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: Mark, Acts.
 8. **Merged records**: Mark.P3.concept.fear (g11 g11.076); Acts.P3.concept.28 (g11 g11.076).
 9. **Open disagreements**:
@@ -569,9 +570,9 @@ How to read an entry:
 1. **Name**: The elect (οἱ ἐκλεκτοί).
 2. **Description**: Those whom God has chosen, for whose sake God shortens the days of tribulation, whom false christs try to lead astray and the Son of Man's angels gather from the four winds, and for whose sake Paul endures everything, that they too may obtain the salvation that is in Christ Jesus (Mark 13:20, 22, 27; 2 Tim 2:10, 19).
 3. **Original terms**: οἱ ἐκλεκτοί (hoi eklektoi, "the elect, the chosen"); οὓς ἐξελέξατο (hous exelexato, "whom he chose", Mark 13:20); διὰ τοὺς ἐκλεκτούς (dia tous eklektous, "for the sake of the elect", Mark 13:20; 2 Tim 2:10); οἱ ὄντες αὐτοῦ (hoi ontes autou, "those who are his", 2 Tim 2:19).
-4. **Includes and excludes**: Includes the three uses in the Markan discourse; those whom God has chosen, for whose sake Paul endures, and those whom the Lord knows as his (with Rom 8:33; 9:11; Titus 1:1). The two records are joined by the same phrase διὰ τοὺς ἐκλεκτούς, joined to salvation, in tribulation. Excludes the Twelve chosen by Jesus (Mark 3:13), which uses another verb; and election as a ground for neglecting endurance, since Paul endures so that they "too may obtain" salvation (2 Tim 2:10). Near it: "called and chosen and faithful" with the Lamb (Rev 17:14), in no record here.
-5. **Belongs to**: U0128 A holy people, YHWH's treasured possession (g12 entry E41: E40 God's own people, because Titus.concept.9 includes God's elect, Titus 1:1, as part of God's own people, and the 2 Timothy record connects Titus 1:1).
-6. **Contains**: none recorded.
+4. **Includes and excludes**: Includes the three uses in the Markan discourse; those whom God has chosen, for whose sake Paul endures, and those whom the Lord knows as his (with Rom 8:33; 9:11; Titus 1:1). In the joint stage both members joined the two records by the same phrase διὰ τοὺς ἐκλεκτούς, joined to salvation, in tribulation. Excludes the Twelve chosen by Jesus (Mark 3:13), which uses another verb; and election as a ground for neglecting endurance, since Paul endures so that they "too may obtain" salvation (2 Tim 2:10). Near it: "called and chosen and faithful" with the Lamb (Rev 17:14), in no record here.
+5. **Belongs to**: U0128 A holy people, YHWH's treasured possession [recorded: g12 E41; g12 E40]; U0584 The calling of God [disputed: g09 8 with g11.077 and g12 E41].
+6. **Contains**: None.
 7. **Books**: Mark, 2 Timothy.
 8. **Merged records**: Mark.P3.concept.elect (g11 g11.077); 2Tim.P3.CN30 (g12 E41).
 9. **Open disagreements**:
@@ -579,6 +580,7 @@ How to read an entry:
    - (b) With U0584 God's choosing and calling (g09 8), through g11.077. g11 judged them related but distinct: g09 8 is God choosing his people in love and calling them (1 Thess 1:4), this unit the elect God chose (Mark 13:20). g09 judged its entry broader: God's choosing and calling contains the chosen, with the same verb of God's choosing at both ends (Mark 13:20 διὰ τοὺς ἐκλεκτοὺς οὓς ἐξελέξατο; 2 Thess 2:13 εἵλατο ὑμᾶς ὁ θεὸς ... εἰς σωτηρίαν), and the chosen are gathered at the coming (2 Thess 2:1).
    - (c) With U0544 The chosen in the dispersion: God's people as sojourners among the nations (g07.E52), through g12 E41. g12 judged them the same idea: those chosen by God (1 Pet 1:1-2 ἐκλεκτοῖς παρεπιδήμοις διασπορᾶς ... κατὰ πρόγνωσιν θεοῦ πατρός; 2 Tim 2:10, 19; Titus 1:1 κατὰ πίστιν ἐκλεκτῶν θεοῦ); g12 noted that g07.E52 is defined by the dispersion and sojourning, which 2 Timothy does not name. g07 judged them related but distinct: this unit is election, g07.E52 the chosen as sojourners; g07.E52 itself keeps open whether election is a concept apart.
    - (d) With U0645 Election: the chosen (ἐκλεκτός) (g08.E71), through g12 E41. g12 judged them related but distinct: the same adjective of believers (2 John 1, 13 ἐκλεκτῇ κυρίᾳ ... τῆς ἀδελφῆς σου τῆς ἐκλεκτῆς; 2 Tim 2:10), but g08.E71 is the address of the letter, and whether the "chosen lady" is a church or a person is open. g08 judged them the same idea: ἐκλεκτός of the church and its members (2 John 1, 13) and 2 Tim 2:10 διὰ τοὺς ἐκλεκτούς; Titus 1:1: the chosen as a name of God's people.
+   - (e) With U0584 The calling of God, through its entry g09 8 God's choosing and calling, from g12 E41. g09 judged its entry broader: God's choosing and calling contains the chosen (1 Thess 1:4 τὴν ἐκλογὴν ὑμῶν; 2 Pet 1:10; 2 Tim 2:10 διὰ τοῦτο πάντα ὑπομένω διὰ τοὺς ἐκλεκτούς, ἵνα καὶ αὐτοὶ σωτηρίας τύχωσιν), and both join the chosen to salvation (2 Thess 2:13); g09 noted that it could be judged the same idea. g12 made no judgement of the pair. Judged by that member only.
 ### U0863. Testing (πειράζω, πειρασμός)
 
 1. **Name**: Testing (πειράζω, πειρασμός).
