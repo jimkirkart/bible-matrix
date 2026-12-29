@@ -1095,3 +1095,56 @@ The other matters of Esther are gathered into R02-001 (H-Esth-06), R02-005 (H-Es
 - **Positions.** The syntax allows both. The account of the fighting names only men killed and says the Jews took no plunder; the text does not show that the permission concerning children and women was used (H-Esth-10).
 - **Support.** The Hebrew of 8:11, 3:13, 9:6-16.
 - **What would settle it.** Not settled by the text; the synopsis and claim should not decide it.
+
+## Malachi
+
+The other matters of Malachi are gathered into R02-001 (Mal.ho.1), R02-007 (Mal.ho.11), R02-018 (Mal.ho.2) and R02-090 (Mal.ho.3).
+
+### R02-128. "My messenger", "the Lord", "the messenger of the covenant" (Malachi 3:1) and Elijah (3:23), with John 1:21 and Matthew 11:14; 17:12
+
+- **Books and records.** Malachi Mal.ho.4 (titles; word-senses Mal.ws.8; structure Mal.str.5; readings Mal.rd.17; the incoming links of the Matthew, Mark, Luke and John analysts on Mal.3.1a, Mal.3.23a).
+- **The matter.** Within Malachi, the identity of the figures of 3:1 and 3:23 and their relation; in the Gospels, John the Baptist is identified with the messenger and with Elijah (Mark 1:2; Matt 11:10, 14; 17:12-13; Luke 1:17, 76; 7:27), while John 1:21 has John deny that he is Elijah.
+- **Positions.** Within Malachi: the messenger who clears the way is sent before YHWH; the Lord who comes to his temple is YHWH («הָאָדוֹן», "his temple", "before me"); whether the messenger of the covenant is the Lord himself or another figure is undecided; 3:23 names the forerunner Elijah with the same sending formula but does not say that he is the messenger of 3:1. The analyst's position on the Gospels: John is not Elijah in person (John 1:21) but the one who comes in Elijah's spirit and power (Luke 1:17), and so fulfils Mal 3:23 (Matt 11:14); the council should weigh it with the Gospel analysts (Mal.ho.4).
+- **Support.** Mal 3:1 «הִנְנִי שֹׁלֵחַ מַלְאָכִי»; 3:23 «הִנֵּה אָנֹכִי שֹׁלֵחַ לָכֶם אֵת אֵלִיָּה הַנָּבִיא»; Matt 11:14 «εἰ θέλετε δέξασθαι»; Luke 1:17 «ἐν πνεύματι καὶ δυνάμει Ἠλίου»; John 1:21 «Οὐκ εἰμί».
+- **What would settle it.** A council judgement on the concept "the messenger sent before YHWH", with the analysts of the Gospels.
+
+### R02-129. The text and sense of Malachi 2:15-16
+
+- **Books and records.** Malachi Mal.ho.5 (word-senses Mal.ws.7, Mal.ws.21; expressions; pass1/audit/findings/Mal-01.json, 4QXIIa; Deut 24:1-4, Mal.L.a11). Rule: R02-009.
+- **Positions.** Undecided between the Masoretic reading (YHWH hates sending away) and the Greek (if one hates and sends away); both condemn the sending away of the wife of youth. 2:15 «וְלֹא־אֶחָד עָשָׂה וּשְׁאָר רוּחַ לוֹ» is obscure, and no claim is made on its sense beyond the command that follows (Mal.ho.5).
+- **Support.** MT «כִּי־שָׂנֵא שַׁלַּח»; Rahlfs «ἀλλὰ ἐὰν μισήσας ἐξαποστείλῃς»; Deut 24:3 «וּשְׂנֵאָהּ ... וְשִׁלְּחָהּ».
+- **What would settle it.** Reading the edition of 4QXIIa, which the Pass 1 audit names (citation needed: DJD XV, not in the library index); a word study of שׂנא with שׁלח.
+
+### R02-130. Are the God-fearers of Malachi 3:16 the speakers of 3:13-15?
+
+- **Books and records.** Malachi Mal.ho.6 (referents; expressions Mal.exp.34).
+- **Positions.** The Hebrew «אָז נִדְבְּרוּ יִרְאֵי יְהוָה» more naturally marks a new and different speaking, and YHWH's answer in 3:16-18 treats the God-fearers as distinct from those who said that serving God is futile; the Greek «ταῦτα κατελάλησαν οἱ φοβούμενοι τὸν κύριον» makes them the speakers of 3:14-15. The Hebrew sense is held more probable but left open (Mal.ho.6).
+- **Support.** «אָז» with a new subject; 3:18 «בֵּין עֹבֵד אֱלֹהִים לַאֲשֶׁר לֹא עֲבָדוֹ».
+- **What would settle it.** A word study of נִדְבַּר and of אָז introducing speech; the Greek translator's reading weighed by a text critic.
+
+### R02-131. The time and meaning of Malachi 1:11, and its outside readings
+
+- **Books and records.** Malachi Mal.ho.7 (word-senses Mal.ws.5; readings Mal.rd.19; corrections Mal.corr.2).
+- **Positions.** Undecided between present and future. The verse states that YHWH's name is great among the nations and that his worship is not bound to the priests who despise it. The early Christian reading of 1:11 as the church's offering is an outside reading (Mal.ho.7).
+- **Support.** Hophal participles in nominal clauses; Rahlfs «δεδόξασται ... προσάγεται»; 1:14 «וּשְׁמִי נוֹרָא בַגּוֹיִם». The Didache 14 and Justin, Dialogue 41 (citation needed: editions not in the library index).
+- **What would settle it.** A council judgement with Zeph 3:9-10, Isa 19:19-21, Zech 14:16 and John 4:21-23 taken together.
+
+### R02-132. «מַלְאָכִי» in Malachi 1:1: the prophet's name, or the title "my messenger"
+
+- **Books and records.** Malachi Mal.ho.8 (word-senses Mal.ws.3; titles; referents Mal.ref.1; authorship/audit/Mal.json).
+- **Positions.** Undecided. The heading gives no father, place or date; the Greek renders a common noun («ἀγγέλου αὐτοῦ», Rahlfs); a name formed on מַלְאָךְ is possible (Mal.ho.8).
+- **Support.** 1:1 «בְּיַד מַלְאָכִי»; 3:1 «הִנְנִי שֹׁלֵחַ מַלְאָכִי». The Targum's identification of the prophet with Ezra is reported in secondary literature (citation needed: an edition of Targum Jonathan to the Prophets; not read).
+- **What would settle it.** The authorship record and a council decision; the reading of the Targum from an edition.
+
+### R02-133. Possible New Testament uptakes of Malachi not made links: 1 Peter 2:9 and Luke 1:78
+
+- **Books and records.** Malachi Mal.ho.9 (readings; the 1 Peter and Luke analysts).
+- **Positions.** Observations only. 1 Peter draws openly on Exod 19:6 and Isa 43:20-21, and its «εἰς περιποίησιν» shares a word with Mal 3:17 (Rahlfs); Luke 1:78 «ἀνατολή» shares one root with Mal 3:20 (Rahlfs «ἀνατελεῖ»); the shared wording is too slight to show that the later text takes up Malachi (Mal.ho.9).
+- **What would settle it.** The 1 Peter and Luke analysts' judgement of their own passages. (Neither analyst hands on a contrary position.)
+
+### R02-134. YHWH's love and hatred (Malachi 1:2-3) and Paul's reading in Romans 9:13
+
+- **Books and records.** Malachi Mal.ho.10 (word-senses Mal.ws.1; readings Mal.rd.2; the Romans analyst, Rom 9:10-13; Gen 25:23; 29:30-31).
+- **Positions.** Election and rejection shown in history, with both elements: the choice of Jacob and the lasting judgement on Edom. Paul reads the choice as made before the brothers were born or had done good or evil (Mal.ho.10).
+- **Support.** Mal 1:4 «וְהָעָם אֲשֶׁר־זָעַם יְהוָה עַד־עוֹלָם»; Gen 29:31 «כִּי־שְׂנוּאָה לֵאָה»; Rom 9:11 «μήπω γὰρ γεννηθέντων».
+- **What would settle it.** A council judgement on the concept of election, with the Romans and Genesis analysts.
