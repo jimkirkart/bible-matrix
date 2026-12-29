@@ -257,3 +257,14 @@ Later Scripture that I know takes up Zechariah:
 - expressions.jsonl (43), titles.jsonl (15), images.jsonl (29), referents.jsonl (21), readings.jsonl (10).
 - I checked every quoted span with a script against text.md and the CCAT Greek. The script found words only; every judgement was made by reading.
 - Approximate Julian dates and the Assyrian name of Hadrach are cited from knowledge and were not read in the library. The records say so.
+
+## Step 4: links
+
+- I read both ends of each of the 133 outgoing links in its own context, and each added far end the same way. Counts: 108 hold, 24 kept as observations, 1 removed, 7 added. Two queued proposals were not added and are kept as observations.
+- For links where the order of writing is open (Psalms, Lamentations, Chronicles, Jeremiah, and Haggai, which overlaps), I judged the direction by the book's own dates or headings where it has them. Where it has none, I left the relation as an observation and handed it on.
+- Rev 11:4 → Zech 4:14 is queued on Revelation.
+
+## Step 5: word senses
+
+- word-senses.jsonl (24). The obscure places are 1:8, 2:12 (twice), 4:14, 5:6, 6:13, 9:1, 11:7/11, 14:6. For each I record the Hebrew of the edition, the Rahlfs Greek as read in the CCAT file, and my judgement. Where a judgement is open I leave it open.
+- Matters cited from knowledge and not read in the library: the tiqqun sopherim tradition for 2:12; the Syriac at 3:2 and 11:13; the manuscript «אֵלָיו» at 12:10. The records say so.
