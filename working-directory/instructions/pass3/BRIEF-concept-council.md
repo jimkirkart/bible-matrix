@@ -112,7 +112,7 @@ Once the list is approved, the council decides every dispute that a later phase 
 
 ## How you work
 
-- Work in your own clone of the repository, and write only in the place your assignment names.
+- Work in your own clone of the repository, and write only in the place your assignment names, and in the reference of facts as the instructions direct under “Reference of facts”.
 - Keep a notes file, so that the work can be resumed exactly: what you have read, what you have decided and why, and what remains. Write there one sentence stating what you prayed for at the start and one at the close.
 - Do the whole of your assignment, every record, with full rigour; never shorten or sample.
 

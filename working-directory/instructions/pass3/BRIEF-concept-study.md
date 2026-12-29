@@ -79,7 +79,7 @@ You study one approved concept across the whole of Scripture, in the order of wr
 
 ## How you work
 
-Work in your own clone of the repository, and write only in the place your assignment names. Pray at the start and the close of the study, as the instructions at the head of this brief direct, and write one sentence in your notes stating what you prayed for. Do the whole study with full rigour; never shorten or sample.
+Work in your own clone of the repository, and write only in the place your assignment names, and in the reference of facts as the instructions direct under “Reference of facts”. Pray at the start and the close of the study, as the instructions at the head of this brief direct, and write one sentence in your notes stating what you prayed for. Do the whole study with full rigour; never shorten or sample.
 
 ## What you hand in
 

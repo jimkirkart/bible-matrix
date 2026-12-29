@@ -63,6 +63,7 @@ You reopen one book in one round of the recursive re-reading, as the Pass 3 inst
 - The changes queued on every passage of the book, each with its source and reason.
 - The book’s records from every phase, and its running log. The concept records, the lexicon entries and the link families that bear on the book; write in them every change you make that affects them, and in the queue.jsonl of any other book.
 - The compact text of the book and of every other book.
+- The reference of facts, which gives the order in which the books were written.
 - The lexicon entries for the words of the book.
 
 ## The method
@@ -75,7 +76,7 @@ You reopen one book in one round of the recursive re-reading, as the Pass 3 inst
 
 ## How you work
 
-Work in your own clone of the repository, and write only in the place your assignment names. Pray at the start and the close of the book, as the instructions at the head of this brief direct, and write one sentence in your notes stating what you prayed for.
+Work in your own clone of the repository, and write only in the place your assignment names, and in the reference of facts as the instructions direct under “Reference of facts”. Pray at the start and the close of the book, as the instructions at the head of this brief direct, and write one sentence in your notes stating what you prayed for.
 
 ## What you hand in
 

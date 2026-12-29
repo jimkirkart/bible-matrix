@@ -83,7 +83,7 @@ As the final step, reread all of your notes. From your understanding of the whol
 
 ## How you work
 
-- Work in your own clone of the repository, and write only in the book’s folder: `working-directory/source/bible/<book>/pass3/`. Write also in the queue.jsonl and the running log of another book where this brief directs. After each step of the method, pull the work others have pushed, and then push your own.
+- Work in your own clone of the repository, and write only in the book’s folder: `working-directory/source/bible/<book>/pass3/`. Write also in the queue.jsonl and the running log of another book where this brief directs. Write also in the reference of facts, as the instructions direct under “Reference of facts”. After each step of the method, pull the work others have pushed, and then push your own.
 - Use scripts only to find where words occur, to check quoted wording against the edition, and to check that records are complete. Never use a script or text matching to find meaning, connections, concepts or patterns.
 - Every web source is used under the rule for web sources: look it up in the library index first, and read it from its local copy. Where no source is available, make no claim either way: mark the place “citation needed” and name the source that would supply the citation.
 - Pray at the start of the book and at its close, as the instructions at the head of this brief direct, and write one sentence in your notes stating what you prayed for.
@@ -202,7 +202,7 @@ Once the list is approved, the council decides every dispute that a later phase 
 
 ## How you work
 
-- Work in your own clone of the repository, and write only in the place your assignment names.
+- Work in your own clone of the repository, and write only in the place your assignment names, and in the reference of facts as the instructions direct under “Reference of facts”.
 - Keep a notes file, so that the work can be resumed exactly: what you have read, what you have decided and why, and what remains. Write there one sentence stating what you prayed for at the start and one at the close.
 - Do the whole of your assignment, every record, with full rigour; never shorten or sample.
 
@@ -237,7 +237,7 @@ You study one approved concept across the whole of Scripture, in the order of wr
 
 ## How you work
 
-Work in your own clone of the repository, and write only in the place your assignment names. Pray at the start and the close of the study, as the instructions at the head of this brief direct, and write one sentence in your notes stating what you prayed for. Do the whole study with full rigour; never shorten or sample.
+Work in your own clone of the repository, and write only in the place your assignment names, and in the reference of facts as the instructions direct under “Reference of facts”. Pray at the start and the close of the study, as the instructions at the head of this brief direct, and write one sentence in your notes stating what you prayed for. Do the whole study with full rigour; never shorten or sample.
 
 ## What you hand in
 
@@ -254,6 +254,7 @@ You group the links of the matrix into the families that the concepts show, reco
 - Every link record of every book, with the wording at both ends and its justification.
 - The record of every concept study.
 - The compact text of every book.
+- The reference of facts, which gives the order in which the books were written.
 
 ## The method
 
@@ -265,7 +266,7 @@ You group the links of the matrix into the families that the concepts show, reco
 
 ## How you work
 
-Work in your own clone of the repository, and write only in the place your assignment names. Pray at the start and the close of the work, as the instructions at the head of this brief direct, and write one sentence in your notes stating what you prayed for.
+Work in your own clone of the repository, and write only in the place your assignment names, and in the reference of facts as the instructions direct under “Reference of facts”. Pray at the start and the close of the work, as the instructions at the head of this brief direct, and write one sentence in your notes stating what you prayed for.
 
 ## What you hand in
 
@@ -282,6 +283,7 @@ You reopen one book in one round of the recursive re-reading, as the Pass 3 inst
 - The changes queued on every passage of the book, each with its source and reason.
 - The book’s records from every phase, and its running log. The concept records, the lexicon entries and the link families that bear on the book; write in them every change you make that affects them, and in the queue.jsonl of any other book.
 - The compact text of the book and of every other book.
+- The reference of facts, which gives the order in which the books were written.
 - The lexicon entries for the words of the book.
 
 ## The method
@@ -294,7 +296,7 @@ You reopen one book in one round of the recursive re-reading, as the Pass 3 inst
 
 ## How you work
 
-Work in your own clone of the repository, and write only in the place your assignment names. Pray at the start and the close of the book, as the instructions at the head of this brief direct, and write one sentence in your notes stating what you prayed for.
+Work in your own clone of the repository, and write only in the place your assignment names, and in the reference of facts as the instructions direct under “Reference of facts”. Pray at the start and the close of the book, as the instructions at the head of this brief direct, and write one sentence in your notes stating what you prayed for.
 
 ## What you hand in
 

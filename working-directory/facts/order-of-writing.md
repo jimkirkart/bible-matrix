@@ -14,7 +14,7 @@ A link between two passages points from the later text to the earlier one, which
 2. Where Scripture fixes only the start of a range (for example the latest event a book narrates), the end is left open. The records sometimes close such an end at the earliest manuscript or writer that attests the book; that is a bound of attestation, not of testimony, and it is given in the notes, not in the range.
 3. Where Scripture names the author but gives no time (James, Peter, Jude, the letters of John, Revelation, the letters to Timothy and Titus), the years come from tradition, and the basis is marked as tradition.
 4. An open end overlaps every later year among the Old Testament books. Thirteen Old Testament books have a testimony with an open end (Psalms, Judges, 1 Samuel, 2 Samuel, Ruth, Proverbs, Jeremiah, Lamentations, 1 Chronicles, 2 Chronicles, Esther, Ezra, Nehemiah). Their ends are closed against the New Testament by the New Testament's own testimony: it refers to the Old Testament writings as Scripture already written and known ([Luke 24:44](https://www.biblegateway.com/passage/?search=Luke+24%3A44&version=NASB); [Romans 3:2](https://www.biblegateway.com/passage/?search=Romans+3%3A2&version=NASB); [2 Timothy 3:15](https://www.biblegateway.com/passage/?search=2+Timothy+3%3A15&version=NASB)). Every Old Testament book therefore precedes every New Testament book, and no pair across the Testaments overlaps.
-5. Signatures are added by analysts who verify a fact. None has been added yet.
+5. Signatures are added by analysts who verify a fact. They are kept in order-of-writing.json only.
 
 ## The order
 

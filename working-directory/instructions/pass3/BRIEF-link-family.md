@@ -63,6 +63,7 @@ You group the links of the matrix into the families that the concepts show, reco
 - Every link record of every book, with the wording at both ends and its justification.
 - The record of every concept study.
 - The compact text of every book.
+- The reference of facts, which gives the order in which the books were written.
 
 ## The method
 
@@ -74,7 +75,7 @@ You group the links of the matrix into the families that the concepts show, reco
 
 ## How you work
 
-Work in your own clone of the repository, and write only in the place your assignment names. Pray at the start and the close of the work, as the instructions at the head of this brief direct, and write one sentence in your notes stating what you prayed for.
+Work in your own clone of the repository, and write only in the place your assignment names, and in the reference of facts as the instructions direct under “Reference of facts”. Pray at the start and the close of the work, as the instructions at the head of this brief direct, and write one sentence in your notes stating what you prayed for.
 
 ## What you hand in
 

@@ -133,7 +133,7 @@ As the final step, reread all of your notes. From your understanding of the whol
 
 ## How you work
 
-- Work in your own clone of the repository, and write only in the book’s folder: `working-directory/source/bible/<book>/pass3/`. Write also in the queue.jsonl and the running log of another book where this brief directs. After each step of the method, pull the work others have pushed, and then push your own.
+- Work in your own clone of the repository, and write only in the book’s folder: `working-directory/source/bible/<book>/pass3/`. Write also in the queue.jsonl and the running log of another book where this brief directs. Write also in the reference of facts, as the instructions direct under “Reference of facts”. After each step of the method, pull the work others have pushed, and then push your own.
 - Use scripts only to find where words occur, to check quoted wording against the edition, and to check that records are complete. Never use a script or text matching to find meaning, connections, concepts or patterns.
 - Every web source is used under the rule for web sources: look it up in the library index first, and read it from its local copy. Where no source is available, make no claim either way: mark the place “citation needed” and name the source that would supply the citation.
 - Pray at the start of the book and at its close, as the instructions at the head of this brief direct, and write one sentence in your notes stating what you prayed for.
