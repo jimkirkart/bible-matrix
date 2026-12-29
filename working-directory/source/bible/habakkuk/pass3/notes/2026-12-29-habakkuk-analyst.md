@@ -194,3 +194,28 @@ Written to `synopses.jsonl`: 17 passages, 5 sections and the book (23). Each rec
 ## Step 7. Corrections and matters handed on
 
 Written to `corrections.jsonl` (8) and `handed-on.jsonl` (15). The corrections are to the speaker of the woes, the addressee of the prayer's third-person passages, two claims in 3:8-19 that resolved or misread the text (the suffix of «לַהֲפִיצֵנִי»; the uncertain syntax of 3:16b), the status of two Pass 2 structures, and an inbound link from Job in the wrong direction. I left out a record on «וַיְמֹדֶד» (3:6) because the Pass 2 claim already discloses both senses; a field without error gets no record.
+
+## Step 8. Concepts for the council
+
+Before compiling the concepts I reread all of this pass's notes, the running log and the records of steps 3 to 7. Written to `concepts.jsonl`: 22 concepts. Each one names the passages that carry it and the records that support it, and every quoted span was checked against the edition (0 errors).
+
+Ideas I did not make into concepts, and why:
+- "The city built with blood" (2:12) is folded into concept 5, violence and its return. On its own it is one woe and one parallel (Mic 3:10).
+- Wine, drunkenness and the shaming of the neighbour (2:5, 2:15-16) are images serving concepts 5 and 13. They are not a separate idea of the book.
+- The prophet's theodicy is folded into concept 14, the cry of the righteous: how long and why. The book never states it as a doctrine; it arrives as the cry and the answer.
+- The plundering of the nations (2:8) and the stone and beam crying out (2:11) belong to concept 5.
+- The Chaldean's net and fishing (1:14-17) are covered by concept 7, the strength that is made a god, and concept 21, the order of creation.
+
+Two names do not match. The synopses call concept 3 "the vision YHWH gives", while the concept record is named "the vision YHWH gives, fixed to its appointed time". The synopses also shorten concept 14 to "the cry of the righteous: how long". In both cases the concept record holds the full name.
+
+Corrections to the wording quoted in the step 1 section of these notes, found in a final check of the «…» quotations in free text (the earlier sections are left as written):
+- Judg 5:26 reads «מָחֲקָה רֹאשׁוֹ וּמָחֲצָה». The step 1 note on 3:13 has the conjunction on the wrong verb.
+- Deut 28:49 reads «גּוֹי מֵרָחוֹק» in the edition (plene). The step 1 note spells it defectively.
+- Deut 32:13 has the ketiv «במותי» in the edition. The step 1 note on 3:19 gives the qere vocalisation בָּמֳתֵי.
+- Hab 1:1 is «הַמַּשָׂא» in the edition, as the running log records. The step 1 notes quote it with the dagesh (הַמַּשָּׂא).
+- Mic 3:10: the step 1 note writes «וִירוּשָׁלַ‍ִם» with a joiner. The edition encodes it as «וִירוּשָׁלִַם». Only the encoding differs.
+- H-Hab-02 gives «σαλεύθητι» as if it were the Greek of 2:16. Rahlfs reads «διασαλεύθητι καὶ σείσθητι». The point of the record, that the Greek agrees with הֵרָעֵל "stagger", stands.
+
+Every Greek Old Testament quotation in the records and notes was checked against the CCAT Rahlfs files (Habakkuk, Sirach, Wisdom, Psalms of Solomon, 1 Maccabees). Every New Testament quotation was checked against SBLGNT. All of them match, apart from capitals at the start of sentences.
+
+Closing prayer: at the close of the book I prayed that what has been written here would be true to the text, that its mistakes would be found and corrected, and that the council and the readers would wait for the vision with the patience the book asks for.
