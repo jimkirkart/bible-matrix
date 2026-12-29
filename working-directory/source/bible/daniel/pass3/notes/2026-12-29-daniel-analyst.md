@@ -157,3 +157,22 @@ The image of four metals and clay; the stone that becomes a mountain; chaff of t
 14. Who «רַבִּים» of 12:2 are (many of the sleepers, or the many, all).
 15. The 1290 and 1335 days (12:11-12), and their relation to the three and a half times (7:25; 12:7) and the half week (9:27).
 16. Who the Daniel named in Ezek 14:14, 14:20 and 28:3 is (spelled דנאל), and whether it is this Daniel.
+
+## Step 8. Rereading of these notes; concepts
+
+I reread these notes from the start. Every uncertainty of step 1 (1-16) is now either settled in a record or handed on: 1 → H-Dan-01; 2 → H-Dan-02; 3 → H-Dan-03; 4 → H-Dan-04; 5 → H-Dan-05; 6 → H-Dan-06; 7 → Dan.P3.sense.2, H-Dan-07, and the correction of the claim at Dan.7.26a; 8 → Dan.P3.sense.15, Dan.P3.reading.1, H-Dan-08; 9 → H-Dan-09; 10 → Dan.P3.sense.20, H-Dan-10; 11 → H-Dan-12; 12 → H-Dan-13; 13 → H-Dan-14; 14 → Dan.P3.sense.13, H-Dan-15; 15 → H-Dan-16; 16 → H-Dan-17.
+
+The candidate expressions, titles and images of step 1 are all recorded in steps 3 and 5. The candidate Scripture contacts were each read at the far end in step 4; those that share wording are links, and the rest are observations in the records where they belong.
+
+Concepts compiled (concepts.jsonl, sixteen): the Most High rules; the everlasting kingdom; God reveals mysteries; pride humbled; faithfulness under foreign rule; deliverance of those who trust; idols; the sanctuary desolated and put right; the heavenly princes; the appointed end; confession and prayer heard; the covenant curse fulfilled; the wise; resurrection; the book; the arrogant ruler.
+
+Candidates of step 1 not kept as separate concepts, with the reason:
+
+- 'The limits of human understanding' (8:27; 12:8-10) is not a separate concept. The text treats it as part of God's revealing: the words are sealed, and understanding is given to the wise at the end. It is placed under 'God reveals mysteries' and recorded as a structure (Dan.P3.struct.21).
+- 'The temple vessels' is not separate from the sanctuary. The vessels of 1:2 and 5:2-3 are the first form of the profaning of God's house, and are placed under 'the sanctuary desolated and put right'.
+- 'Jeremiah's seventy years' is not separate from the covenant curse. Daniel reads the years as the time of the curse (9:2, 11-13), and the two are one concept.
+- Two concepts were added at this step that were not in the step 1 list: 'the book' (7:10; 10:21; 12:1), because the text names a written record three times in the visions, and 'the arrogant ruler', because the visions end in the same shape three times (Dan.P3.struct.12).
+
+## Prayer at the close of the book
+
+I prayed at the close of the book in thanksgiving for the work given, that any error in it be found and corrected, and that what has been written serve the reading of His word, in the name of Jesus.

@@ -69,3 +69,11 @@ I read the earlier notes after my own step 1 notes were written. They are: `pass
 26. **Corrections.** Seventeen corrections are proposed to Pass 2 records: eleven synopses or claims that go beyond their range or decide what the text leaves open, one section gap (2:46-49), two links carried over from the Pass 1 audit's major findings (Dan.7.13a>L2 and Dan.5.30b>L0), and two changes of structure status.
 
 27. **Handed on.** Twenty-one matters are handed on, among them the date of 1:1, Darius the Mede, the four kingdoms, the holy ones of the Most High, the son of man, the seventy sevens, the abomination, the king of 11:36-45, the 'many' of 12:2, the Daniel of Ezekiel, and the question of signing the reference of facts.
+
+## Step 8: concepts and close (2026-12-29)
+
+28. **Concepts.** Sixteen concepts are compiled, each with the text's own terms, the passages where it is named or narrated, and its connections. Three candidates of step 1 were folded into others; the reasons are in the notes.
+
+29. **Close.** All hand-in files are in pass3. The notes record the prayer at the close of the book.
+
+30. **Queue answered.** Two items stood on Daniel's queue. The Leviticus analyst's (remove Dan.9.24a>L1; add Dan 9:7 → Lev 26:40) is done (links.jsonl, removed record and Dan.P3.link.a1). The Ecclesiastes analyst's (retype or remove Dan.4.31a>L4) is done: L4 and L3 are removed and the question 'What have you done?' is recorded as an expression (Dan.P3.expr.22).
