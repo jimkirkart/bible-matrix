@@ -125,3 +125,13 @@ The reference of facts for Obadiah (796-767 BC, tradition). I verified what can 
 - New far ends read in their contexts for this step: Num 24:15-25 (Balaam's last oracles: Edom a possession, the survivor, the Kenite's nest); Lev 24:17-22; Gen 25:22-26 and 27:37-45; Num 20:14-21; Deut 2:1-8; 23:8-9; Deut 32:26-43; Ps 22:23-32; Ps 41:6-10; Exod 15:1-18; Prov 17:5; 24:17-18; Jer 49:7-22; 38:17-23; Joel 3:1-5; 4:1-21; Ezek 35:1-15; 36:5; Lam 4:21-22; Mic 7:7-10; Amos 1:6-12; 9:1-4, 11-12; Isa 14:12-15; 29:14; 37:30-32; Hab 2:9; Job 31:29; 39:27-28; Song 2:14; 2 Kgs 8:20-22; 14:7; Rev 11:15.
 - New relation found on reading Micah 7:8-10: the wording וּתְכַסֶּהָ בוּשָׁה stands only there and in Obad 1.10, beside «do not rejoice» (Mic 7:8; Obad 1.12) and «look on her» (Mic 7:10; Obad 1.12-13). Micah is later by the reference of facts; queued on Mic.7.7a for judgement.
 - The New Testament does not quote Obadiah. Its nearest contacts are through Joel 3:5 (Acts 2:21, 39; Rom 10:13), and Rev 11:15 (ἐγένετο ἡ βασιλεία ... τοῦ κυρίου), whose wording is as near to Ps 22:29 (Greek 21:29 τοῦ κυρίου ἡ βασιλεία) as to Obad 1.21 (Greek τῷ κυρίῳ ἡ βασιλεία). Handed on (Obad.P3.H05), not linked.
+
+## Step 4. Links
+
+Existing links in the matrix on the Obadiah passages: 27 (seven passages). Of these, 1 holds as it stands (Obad.1.10a>L3, Gen 25:26), 1 is completed (Num 20:14), 2 are corrected (Deut 2:5, whose far verse was misnamed 2:4; Amos 9:2, retyped with direction unsettled), and 21 are removed. Of the removed, 15 pointed from Obadiah to a later book (Jeremiah, Joel, Ezekiel, Lamentations, Isaiah, Micah, Nehemiah, Psalm 137); 6 of those were already held at the later end, 8 are queued on the later passage, and the rest were false or stock formulas. Two removed links concern Amos (overlapping range) and share only a word; one (Ps 41) was recorded as usage, not as a taking up.
+
+Added: 5 links (Ps 22:29; Num 24:18-19; Num 24:21; Lev 24:19; Gen 27:41). Observations recorded as not links: 7 (Deut 32:35; Deut 32:28-29; Deut 23:8; Exod 15; Prov 17:5 and 24:17; Judg 2:16 and 3:9; Isa 37:32).
+
+Queued on later books: Jeremiah 6 (Jer.49.14a, 49.9a, 49.7a, 49.12a, 49.22a, 38.21a), Joel 3 (Joel.3.5a, 4.4a, 4.15b), Micah 1 (Mic.7.7a), Isaiah 1 (Isa.14.12a, as an observation). An entry was appended to the running log of each.
+
+Far passages read once for all links that reach them; my notes on each are in the justification of the links and in readings RD01-RD12. The matrix's Jer 49:9-10 relation, which the Pass 2 outbound note says was merged on Obad.1.5b, is not in the compact matrix at either end; it is queued as a new link on Jer.49.9a.
