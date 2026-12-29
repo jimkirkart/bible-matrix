@@ -221,3 +221,11 @@ What the book discloses of God: YHWH is the creator who commands the forces of n
 - Expressions: «עַל־שְׁלֹשָׁה ... וְעַל־אַרְבָּעָה»; «לֹא אֲשִׁיבֶנּוּ»; «שִׁלַּח אֵשׁ בְּ»; «פָּקַד עַל»; «נִקְיוֹן שִׁנַּיִם»; «שׁוּב עַד»; «אוּד מֻצָּל»; «מַהְפֵּכַת ... סְדֹם וַעֲמֹרָה»; «הִכּוֹן לִקְרַאת»; «יוֹם יְהוָה»; «בַּיּוֹם הַהוּא»; «הִנֵּה יָמִים בָּאִים»; «עָבַר לְ»; «גְּאוֹן יַעֲקֹב»; «אֵבֶל יָחִיד»; «הָס»; «הִזְכִּיר בְּשֵׁם יְהוָה»; «נִשְׁבַּע בְּ»; «בֶן־נָבִיא»; «הִטִּיף עַל»; «אֲדָמָה טְמֵאָה»; «שׁוּב שְׁבוּת»; «נִקְרָא שֵׁם עַל»; «לָקַח כֹּפֶר»; «הִטָּה (מִשְׁפָּט/אֶבְיוֹנִים) בַּשַּׁעַר»; «מִשְׁפָּט וּצְדָקָה»; «עֲבָדָיו הַנְּבִיאִים»; «מֹאזְנֵי מִרְמָה»; «בְּרִית אַחִים»; «כִּימֵי עוֹלָם»; «מִיָּם עַד־יָם»; «שֶׁבֶר יוֹסֵף»; «הָלַךְ אַחֲרֵי»; «תְּהוֹם רַבָּה»; «גָּלֹה יִגְלֶה מֵעַל אַדְמָתוֹ».
 - Words whose sense must be judged: «אֲנָךְ» (7:7-8); «מֵעִיק» (2:13); «סִכּוּת», «כִּיּוּן» (5:26); «מִרְזַח» (6:7); «אַשְׁמַת שֹׁמְרוֹן» (8:14); «נְכֹחָה» (3:10); «בּוֹקֵר», «בּוֹלֵס» (7:14); «נֹקְדִים» (1:1); «יָדַע» (3:2); «סֻכָּה» (9:11); «יָרַשׁ» (9:12); «צְרוֹר» (9:9); «יִדֹּם» (5:13); «הַרְמוֹנָה» (4:3); «צַדִּיק» (2:6; 5:12).
 - NT takings-up: Acts 7:42-43 (Amos 5:25-27); Acts 15:16-17 (Amos 9:11-12); Rev 10:3-7 (Amos 3:7-8). Others to check from the matrix.
+
+## Step 3 (structure, expressions, titles, images, referents, readings)
+
+Records: structure 17, expressions 38, titles 10, images 23, referents 37, readings 16. All quoted wording has been checked by script against the compact texts (WLC for the Hebrew, SBLGNT for the Greek New Testament), with no mismatches. Rahlfs wording comes from the CCAT files and sits in separate "rahlfs" fields.
+
+The finding of this step: the threat at 3:14, «כִּי בְּיוֹם פָּקְדִי פִשְׁעֵי־יִשְׂרָאֵל עָלָיו וּפָקַדְתִּי עַל־מִזְבְּחוֹת בֵּית־אֵל», takes up Exod 32:34, «וּבְיוֹם פָּקְדִי וּפָקַדְתִּי עֲלֵיהֶם חַטָּאתָם». That is YHWH's word after the golden calf, and it is turned here on the calf sanctuary of Bethel. I record it as a link in step 4.
+
+Two more: 2 Kgs 17:23 tells of the exile in Amos's own words (7:11, 17) and uses his designation «עֲבָדָיו הַנְּבִיאִים» (3:7). Zech 13:5 repeats «לֹא נָבִיא אָנֹכִי» (7:14).
