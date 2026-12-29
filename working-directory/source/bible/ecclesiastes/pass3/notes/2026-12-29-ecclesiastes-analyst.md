@@ -187,3 +187,13 @@ Recorded: 18 structure findings, 22 expressions, 6 titles, 15 images, 13 referen
 - Ps 144:4 (headed «לְדָוִד») shares four words with 6:12; recorded as a link at step 4.
 - 7:29 and Gen 1-6: the wording «עָשָׂה הָאֱלֹהִים אֶת־הָאָדָם» is close to Gen 5:1 and 6:6, and «חִשְּׁבֹנוֹת» shares the root of «מַחְשְׁבֹת» in Gen 6:5. I judge that the wording does not demonstrate the taking up clearly enough for a link, and record an observation.
 - The identity of Qohelet with Solomon is recorded as implied, not named (Eccl.P3.ref.2).
+
+## Step 4. Links (notes)
+
+Every link in which Ecclesiastes is the later text was evaluated: 59 in the matrix (45 outbound to other books or to the book itself, counting each identifier). Results in links.jsonl: 18 internal links hold; 12 completed (spans and justification; several retyped, and four that the matrix had labelled 'observation' are judged links: 4:17 / 1 Sam 15:22; 6:3-5 / Job 3:16-17; 6:12 / Ps 144:4; 12:7 / Job 34:14-15); 27 removed and kept as observations, expressions or images; 5 added (12:7 / Gen 2:7; 5:5 / Num 15:25; and three internal: 6:6 / 3:20, 12:7 / 3:21, 6:2 / 5:18).
+
+The removals fall into four groups. (1) Links to books written later than Ecclesiastes (1 Kings, Jeremiah, Isaiah): a link from Ecclesiastes cannot point to them, and none of them takes up Ecclesiastes. (2) Links to Proverbs, which overlaps Ecclesiastes and where neither shows the direction; the Proverbs analyst reached the same judgement on the pairs he saw. (3) Links to Psalms without a Davidic heading (Ps 49, Korahite; Ps 104, none): relations held without direction. Psalms headed «לְדָוִד» (39, 58, 144, 14) are earlier; I kept as links only those whose wording demonstrates the relation (58:9; 144:4). (4) Shared idioms and images (folding the hands; the eye not satisfied; 'who will say to him, What are you doing?'; the bird in the snare), recorded under expressions and images.
+
+Queued on later books for the re-reading: Romans (3:10 with Eccl 7:20, probable; 2:16 with Eccl 12:14, possible), 2 Corinthians (5:10 with 12:14, possible), Matthew (6:7 with 5:1-2, possible), John (3:8 with 11:5, possible), Luke (12:19-20 with 8:15 and 2:18-19, possible), Daniel (4:32 > Eccl 8:4, retype or remove). 1 Tim 6:7 > Eccl 5:14 is already recorded by the 1 Timothy analyst and holds.
+
+Far passages read once in their context for these links: Gen 2:7; 3:17-19; 5:1-2; 6:5-6; Num 15:22-31; 15:37-41; Deut 4:1-2; 13:1-5; 23:22-24; 1 Sam 15:22-23; Job 1:20-22; 3:11-19; 9:11-12; 28:12-28; 34:10-15; Ps 14; 39; 49; 58; 104:27-30; 144:3-4; Prov 1:1; 5:1-6; 6:6-11; 7:21-23; 10:27; 16:26; 22:14, 17-21; 26:27; 27:20; 1 Kgs 5:9-14; 8:46; 10:6-7, 23; Jer 8:16-17; Isa 13:9-10; and the New Testament passages queued.
