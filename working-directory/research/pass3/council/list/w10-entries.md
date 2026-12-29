@@ -2,7 +2,7 @@
 
 Pass 3 concept council, last stage: writing the one list of concepts. Writer w10, 2026-12-29. These entries are part of the list brought to the project director; they are not yet approved.
 
-- Input: the 81 units of `batch-w10.json` (U0644 to U0724), which group 119 first-stage entries of members g08, g09, g10, g11 and g12.
+- Input: the 81 units of `batch-w10.json` (U0644 to U0724), which group 113 first-stage entries of members g08, g09, g10, g11 and g12.
 - Each entry merges the first-stage entries of its unit, read in full in `members/gNN-entries.md`. The grouping into units was made by script from the agreed judgements of the members (`joint/gNN-relations.jsonl`); this writer divided no unit and decided no disagreement.
 - Belongs to and Contains name units, by identifier and by the title of their first first-stage entry. They are taken from the agreed relations given in the batch file, and from the Belongs to and Contains fields of the first-stage entries, each mapped to its unit with `entry-to-unit.json`. A relation that only one first-stage entry records is marked with that entry's identifier in brackets.
 - Books are given in the order of writing of the reference of facts (`working-directory/facts/order-of-writing.json`).
@@ -986,4 +986,164 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 9. **Open disagreements**:
    - (a) Stated once in the five books of member g09. The record rests on Ps 2:7 and Isa 42:1 and on the Synoptic accounts (held, H-2Pet-02). The Son is named in 1 Thess 1:10, 1 Cor 1:9; 15:28 and 2 Cor 1:19 without a record; whether a broader concept of the Son of God is shown was left to the council (g09.7.2.1); the agreed relation to U0565 now gives one.
    - (b) g09.7.2.1 against g07.E76, the Father and the Son: Jesus as Son of God (U0565). g09 judged its own entry narrower: g07.E76 is the Father and the Son in Luke, including the voice from heaven (Luke 9:35 οὗτός ἐστιν ὁ υἱός μου ὁ ἐκλελεγμένος, αὐτοῦ ἀκούετε), and its own is the naming on the mountain (2 Pet 1:17); its doubt is that Luke has "the chosen" where 2 Peter and Matthew have "the beloved", the event being the same. g07 judged "same idea": 2 Pet 1:17 is the voice of the transfiguration (Luke 9:35) and the baptism (3:22); its doubt is that g09.7.2.1 is the naming on the mountain only, and g07 would accept "own is broader". The unit is in any case agreed narrower than U0565.
+
+### U0713. The faithfulness of God (πιστὸς ὁ θεός)
+
+1. **Name**: πιστὸς ὁ θεός, God is faithful (1 Cor 1:9; 10:13; 2 Cor 1:18); πιστὸς ὁ καλῶν ὑμᾶς, ὃς καὶ ποιήσει, faithful is he who calls you, who will also do it (1 Thess 5:24); ἐκεῖνος πιστὸς μένει, he remains faithful (2 Tim 2:13).
+2. **Description**: God is faithful: he completes what he called his people to, keeps them in temptation, and makes his word and his promises sure in Christ, and if we are unfaithful he remains faithful, for he cannot deny himself (1 Thess 5:24; 1 Cor 1:9; 10:13; 2 Cor 1:18-20; 2 Tim 2:11, 13).
+3. **Original terms**: πιστὸς ὁ καλῶν ὑμᾶς, ὃς καὶ ποιήσει (pistos ho kalōn hymas, hos kai poiēsei, "faithful is he who calls you, who will also do it"); πιστὸς ὁ θεός (pistos ho theos, "God is faithful"); ὅσαι ἐπαγγελίαι θεοῦ, ἐν αὐτῷ τὸ Ναί (hosai epangeliai theou, en autō to Nai, "as many as are God's promises, in him is the Yes", 2 Cor 1:20); πιστὸς μένει (pistos menei, "he remains faithful", 2 Tim 2:13); ἀρνήσασθαι ἑαυτὸν οὐ δύναται (arnēsasthai heauton ou dynatai, "he cannot deny himself"); ἀπιστέω (apisteō, "to be unfaithful"); πιστὸς ὁ λόγος (pistos ho logos, "the saying is faithful", 2 Tim 2:11).
+4. **Includes and excludes**: Includes 1 Thess 5:24; 1 Cor 1:9; 10:13; 2 Cor 1:18-20; the promises of 2 Cor 6:16-18 that the church has (7:1) (g09.8.1); Christ's faithfulness, which does not fail when men are unfaithful, and the reliability of the saying that states it, which the 2 Timothy record joins to Rom 3:3 (link 2Tim.2.11a>P3.L2), Deut 7:9 and Num 23:19 (g12.E17). Excludes the faithfulness required of men (1 Cor 4:2; πιστοῖς ἀνθρώποις, 2 Tim 2:2), and human plans and promises (2 Cor 1:15-17), which are the occasion. Near it: God who does not lie (Titus 1:2), merged by g12 into g12.E19 (U0640); Christ "the faithful witness" (Rev 1:5; 3:14), "Faithful and True" (19:11), and "these words are faithful and true" (21:5; 22:6), which no Revelation record compiles as a concept (g12.E17).
+5. **Belongs to**: U0584, God's choosing and calling (g09.8.1, from 1Thess.P3.concept.37 belongs_to 12; 1 Cor 1:9 πιστὸς ὁ θεὸς δι’ οὗ ἐκλήθητε).
+6. **Contains**: none recorded.
+7. **Books**: 1 Thessalonians, 1 Corinthians, 2 Corinthians, 2 Timothy.
+8. **Merged records**: 1Thess.P3.concept.37, 1Cor.P3.CON32, 2Cor.CO8 [g09.8.1]; 2Tim.P3.CN14 [g12.E17].
+9. **Open disagreements**:
+   - (a) Whether faithfulness is narrower than calling (U0584). For: 1 Thess 5:24 and 1 Cor 1:9 join God's faithfulness to his calling. Against: 1 Cor 10:13 joins it to temptation and 2 Cor 1:18-20 to God's word and promises, with no mention of calling; 2 Tim 2:13 joins it to Christ's not denying himself (g09.8.1; g12.E17). Kept open.
+   - (b) The 2 Thessalonians record "the faithfulness of the Lord, who establishes and guards" (2Thess.P3.concept.15) has the same form as 1 Thess 5:24 (πιστὸς δέ ἐστιν ὁ κύριος, ὃς στηρίξει, 2 Thess 3:3; link 2Thess.3.3a>P3-L1). Member g09 merged it into being established (U0728, g09.26) because two of its three passages (2:17; 3:5) and its analyst's account speak of establishing and directing hearts. Whether it belongs here instead is kept open (g09.8.1).
+   - (c) 2Cor.CO8 overlaps with God's power and his precious promises (U0733, g09.34, from 2Pet.P3.concept.3), which member g09 keeps apart: 2 Pet 3:9 οὐ βραδύνει κύριος τῆς ἐπαγγελίας also joins the Lord's faithfulness to the promise. Kept open (g09.8.1).
+   - (d) Whether the fourth line of the saying (2 Tim 2:13) is an assurance or the ground of a warning is handed on (2Tim.P3.H05); whether God who does not lie (Titus 1:2) belongs to this concept is kept open under U0640 (g12.E19) (g12.E17).
+
+### U0714. Counted worthy of the kingdom of God and of the calling
+
+1. **Name**: καταξιωθῆναι τῆς βασιλείας τοῦ θεοῦ, to be counted worthy of the kingdom of God (2 Thess 1:5); ἀξιώσῃ τῆς κλήσεως, may count worthy of the calling (2 Thess 1:11).
+2. **Description**: God counts his people worthy of the kingdom for which they suffer and of the calling with which he called them, as an act of his that the apostles pray for (2 Thess 1:5, 11; 1 Thess 2:12).
+3. **Original terms**: καταξιωθῆναι τῆς βασιλείας τοῦ θεοῦ (kataxiōthēnai tēs basileias tou theou, "to be counted worthy of the kingdom of God"); ἀξιώσῃ τῆς κλήσεως (axiōsē tēs klēseōs, "may count worthy of the calling").
+4. **Includes and excludes**: Includes 2 Thess 1:5, 11, taking up 1 Thess 2:12 ἀξίως τοῦ θεοῦ τοῦ καλοῦντος ὑμᾶς εἰς τὴν ἑαυτοῦ βασιλείαν καὶ δόξαν (links 2Thess.1.5b>P3-L5, 2Thess.1.11a>P3-L2). Excludes worth earned by merit (God is the subject), and the fitness of thanksgiving (1:3 καθὼς ἄξιόν ἐστιν).
+5. **Belongs to**: U0584, God's choosing and calling (g09.8.2, from 2Thess.P3.concept.09 belongs_to 10); U0548, the kingdom of God and of Christ (g09.8.2, a placement by member g09 on 2 Thess 1:5).
+6. **Contains**: none recorded.
+7. **Books**: 2 Thessalonians.
+8. **Merged records**: 2Thess.P3.concept.09 [g09.8.2].
+9. **Open disagreements**: None recorded.
+
+### U0715. God's comfort (παράκλησις) in affliction
+
+1. **Name**: ὁ θεὸς πάσης παρακλήσεως, the God of all comfort (2 Cor 1:3); ὁ παρακαλῶν τοὺς ταπεινούς, who comforts the lowly (2 Cor 7:6).
+2. **Description**: God, the God of all comfort, comforts his afflicted servants so that they can comfort others, and as the sufferings of Christ overflow to them so does comfort through Christ (2 Cor 1:3-7; 2:7; 7:4, 6-7, 13; 13:11).
+3. **Original terms**: παράκλησις, παρακαλέω (paraklēsis, parakaleō, "comfort, to comfort"); θεὸς πάσης παρακλήσεως (theos pasēs paraklēseōs, "God of all comfort"); ὁ παρακαλῶν τοὺς ταπεινούς (ho parakalōn tous tapeinous, "who comforts the lowly"); τὰ παθήματα τοῦ Χριστοῦ (ta pathēmata tou Christou, "the sufferings of Christ", 2 Cor 1:5).
+4. **Includes and excludes**: Includes 2 Cor 1:3-7; 2:7; 7:4, 6-7, 13; 13:11, with 7:6 taken up from Isa 49:13 (link 2Cor.7.5a>L1). Excludes appeal or exhortation, the other sense of παρακαλέω (2 Cor 5:20; 8:6; 10:1).
+5. **Belongs to**: U0561, affliction suffered for the word and the kingdom, and endurance (g09.10.1, a placement by member g09 on 2 Cor 1:4 ὁ παρακαλῶν ἡμᾶς ἐπὶ πάσῃ τῇ θλίψει ἡμῶν; 1 Thess 3:7; 2 Thess 2:16-17; the record names no broader concept).
+6. **Contains**: none recorded.
+7. **Books**: 2 Corinthians.
+8. **Merged records**: 2Cor.CO1 [g09.10.1].
+9. **Open disagreements**: g09.10.1 against g04.43, the comfort of Zion (U0368). g09 judged "same idea": both are God himself comforting his afflicted people (2 Cor 1:3; 7:6; Isa 49:13 כִּי־נִחַם יְהוָה עַמּוֹ וַעֲנִיָּו יְרַחֵם; 66:13 כֵּן אָנֹכִי אֲנַחֶמְכֶם), and 2 Cor 7:6 takes up Isa 49:13, whose Greek has God comforting τοὺς ταπεινούς of his people, with comfort and mercy (οἰκτιρμῶν / יְרַחֵם) joined at both ends; its doubt is that g04.43 is the comfort of Zion after judgement, with the ruins rebuilt, while its own is comfort in the affliction of God's servants, passed on to others and overflowing through Christ (2 Cor 1:4-5): the comforting God is one, the occasion differs. g04 judged "related but distinct": 2 Cor 1:3-4 and Isa 51:12 (אָנֹכִי אָנֹכִי הוּא מְנַחֶמְכֶם); 66:13 share God the comforter, but g09.10.1 is God's comfort of his afflicted servants so that they comfort others, g04.43 the comfort of Zion after judgement.
+
+### U0716. Imitation (μιμηταί): of God, of Christ and of the apostle
+
+1. **Name**: μιμηταί μου γίνεσθε, καθὼς κἀγὼ Χριστοῦ, be imitators of me, as I also am of Christ (1 Cor 11:1); γίνεσθε οὖν μιμηταὶ τοῦ θεοῦ, be imitators of God (Eph 5:1); Σὺ δὲ παρηκολούθησας, but you have followed closely (2 Tim 3:10).
+2. **Description**: Believers are to pattern their conduct on what God and Christ have done, forgiving as God forgave in Christ and loving as Christ loved, and to become imitators of the apostles, as the apostles are of the Lord, in receiving the word, in suffering and in their way of life, marking those who walk by the pattern given and so becoming a pattern for others, as Timothy has followed Paul's teaching, conduct, faith, endurance and sufferings and is to remain in what he learned (1 Thess 1:6-7; 2:14; 1 Cor 4:16-17; 11:1; Eph 4:32-5:2, 25; Phil 3:17; 4:9; 2 Tim 3:10-11, 14).
+3. **Original terms**: μιμηταί (mimētai, "imitators"); μιμεῖσθαι (mimeisthai, "to imitate"); μιμηταὶ τοῦ θεοῦ (mimētai tou theou, "imitators of God", Eph 5:1); συμμιμηταί μου (symmimētai mou, "fellow imitators of me", Phil 3:17); τύπος (typos, "pattern", 1 Thess 1:7; Phil 3:17); καθὼς κἀγὼ Χριστοῦ (kathōs kagō Christou, "as I also am of Christ"); καθὼς καὶ ὁ θεός / ὁ Χριστός (kathōs kai ho theos / ho Christos, "just as God / Christ also", Eph 4:32; 5:2); ἃ ... εἴδετε ἐν ἐμοί, ταῦτα πράσσετε (ha ... eidete en emoi, tauta prassete, "what you saw in me, do", Phil 4:9); παρακολουθέω (parakoloutheō, "to follow closely", 2 Tim 3:10); ὑποτύπωσις (hypotypōsis, "pattern", 2 Tim 1:13); ὧν παρ’ ἐμοῦ ἤκουσας (hōn par’ emou ēkousas, "which you heard from me").
+4. **Includes and excludes**: Includes 1 Thess 1:6-7; 2:14; 1 Cor 4:16-17; 11:1, and the pattern of 2 Thess 3:7-9, which member g09 records under walking in order (U0719) (g09.11); husbands loving as Christ the church (Eph 5:25, 29); practising what was learned, received, heard and seen in Paul (Phil 4:9) (g10.E61); Paul's appointment, suffering, endurance, persecutions, rescue, finished course and confidence, set beside each charge to Timothy as the pattern he has followed and is to follow (2 Tim 1:12; 2:10; 3:10; 4:6) (g12.E24). Excludes imitation of the nations' ways (1 Thess 4:5) and party loyalty to teachers (1 Cor 1:12) (g09.11); imitation of men as the final measure, or of Paul for his own sake; imitation of those who walk as enemies of the cross (Phil 3:18); a moral ideal apart from God's acts (g10.E61); imitation of any teacher other than Paul and Onesiphorus, the only examples 2 Timothy names (g12.E24). Near it: Titus set as a pattern of good works (Titus 2:7, τύπον), recorded in g12.E32 (U0897) (g12.E24).
+5. **Belongs to**: none recorded.
+6. **Contains**: U0900, Paul's death as an offering and a departure (g12.E24: g12.E25). (See Open disagreements for U0630.)
+7. **Books**: 1 Thessalonians, 1 Corinthians, Ephesians, Philippians, 2 Timothy.
+8. **Merged records**: 1Thess.P3.concept.15, 1Cor.P3.CON30 [g09.11]; Eph.P3.C022, Phil.P3.C.021 [g10.E61]; 2Tim.P3.CN21 [g12.E24].
+9. **Open disagreements**:
+   - (a) Whether imitation of God and Christ (Ephesians) and imitation of the apostle (Philippians, and with them 1 Thessalonians, 1 Corinthians and 2 Timothy) are one concept. For: the Philippians record shows that imitating Paul is imitating the mind of Christ (his account of himself in 3:4-14 repeats 2:6-11), and it names 1 Cor 11:1 and 1 Thess 1:6, where the text joins imitation of the apostle and of the Lord; the Ephesians record names them also. Against: the Ephesians record excludes "imitation of men as the measure", and Eph 5:1 names God as the one imitated. The two exclusions agree that no man is the final measure; whether that makes one concept is kept open (g10.E61).
+   - (b) A note of the writer, not a division of the unit: the 2 Timothy entry speaks of Timothy following closely (παρακολουθέω) Paul's teaching, conduct and sufferings as the pattern set before him, and does not use the word μιμέομαι; its exclusion limits the examples to Paul and Onesiphorus. The members agreed that it is one idea with imitation of the apostle.
+   - (c) g09.11 against g08.E48, imitation of the good (U0630). g09 judged its own entry narrower: g08.E48 is taking the good, as seen in persons, for one's pattern (3 John 11 μὴ μιμοῦ τὸ κακὸν ἀλλὰ τὸ ἀγαθόν; Demetrius, 3 John 12), and imitating the apostles as they imitate Christ (1 Cor 11:1) is one case of it, the verb family μιμέομαι being at both ends; its doubt is that g08 doubts whether E48 is a concept or a single statement, and if Heb 13:7 (μιμεῖσθε τὴν πίστιν) is joined to it the two may be one idea. g08 judged "same idea": the same verb group for taking others' conduct as one's pattern (3 John 11; 1 Thess 1:6; 2:14); its doubt is that the other limits it to imitating the apostles and the Lord, while its own object is the good seen in a man.
+   - (d) g10.E61 against g08.E48 (U0630). g08 judged "same idea": 3 John 11, after Diotrephes (9-10) and before Demetrius (12), and Eph 5:1; Phil 3:17 συμμιμηταί μου ... σκοπεῖτε τοὺς οὕτω περιπατοῦντας: conduct patterned on what is seen in others, with marking those who walk well and refusing the bad pattern; its doubt is that 3 John names the good, not God or the apostle, as the object, and whether 3 John 11 is a concept at all is open. g10 judged "related but distinct": the same verb family and conduct patterned on what is seen in others (3 John 11; Phil 3:17-18; Eph 5:1), but 3 John's object is the good as seen in persons, E61's God, Christ and the apostle; its doubt is that g08.E48's record names Heb 13:7; 6:12 as the same idea elsewhere.
+
+### U0717. Pleasing God, not men
+
+1. **Name**: οὐχ ὡς ἀνθρώποις ἀρέσκοντες ἀλλὰ θεῷ, not as pleasing men but God (1 Thess 2:4).
+2. **Description**: Living and speaking so as to please God rather than men is the apostles' aim and the conduct taught to the church (1 Thess 2:4, 15; 4:1).
+3. **Original terms**: ἀρέσκειν θεῷ (areskein theō, "to please God"); οὐχ ὡς ἀνθρώποις ἀρέσκοντες (ouch hōs anthrōpois areskontes, "not as pleasing men").
+4. **Includes and excludes**: Includes 1 Thess 2:4, 15; 4:1. Excludes pleasing men (denied, 2:4). Not in any record of this concept: the "pleasing" of 1 Cor 7:32-34 and 10:33 and 2 Cor 5:9.
+5. **Belongs to**: none recorded. 1 Thess 4:1 joins it to walking (περιπατεῖν καὶ ἀρέσκειν θεῷ; see U0718) (g09.12).
+6. **Contains**: none recorded.
+7. **Books**: 1 Thessalonians.
+8. **Merged records**: 1Thess.P3.concept.16 [g09.12].
+9. **Open disagreements**: None recorded.
+
+### U0718. Walking worthily: of God, of the calling and of the Lord
+
+1. **Name**: περιπατεῖν ὑμᾶς ἀξίως τοῦ θεοῦ, to walk worthily of God (1 Thess 2:12); ἀξίως περιπατῆσαι τῆς κλήσεως, to walk worthily of the calling (Eph 4:1).
+2. **Description**: The whole conduct of life, the walk, is to be measured by God who calls: it answers his calling, is worthy of the Lord and pleasing to him, and is seemly before those outside. It is walking in Christ as he was received, in the good works God prepared, in love, as light and wisely, and no longer as the Gentiles walk or as believers once walked in sins (1 Thess 2:12; 4:1, 12; Eph 2:2, 10; 4:1, 17; 5:2, 8, 15; Col 1:10; 2:6; 3:7; 4:5).
+3. **Original terms**: περιπατέω (peripateō, "to walk, to conduct one's life"); περιπατεῖν ἀξίως τοῦ θεοῦ (peripatein axiōs tou theou, "to walk worthily of God"); περιπατεῖν εὐσχημόνως (peripatein euschēmonōs, "to walk becomingly") (g09.13); ἀξίως τῆς κλήσεως (axiōs tēs klēseōs, "worthily of the calling", Eph 4:1); ἀξίως τοῦ κυρίου εἰς πᾶσαν ἀρεσκείαν (axiōs tou kyriou eis pasan areskeian, "worthily of the Lord, pleasing him in all", Col 1:10); ἐν αὐτῷ περιπατεῖτε (en autō peripateite, "walk in him", Col 2:6); κλῆσις (klēsis, "calling") (g10.E59).
+4. **Includes and excludes**: Includes 1 Thess 2:12; 4:1, 12 (g09.13); the walk that turns into standing in the armour (Eph 6:11-14); the walk in wisdom toward outsiders (Col 4:5); the idiom is that of the Hebrew הלך (hālak, "to walk") for conduct (Ephesians record) (g10.E59). Excludes physical or literal walking (g09.13; g10.E59); conduct as the ground of salvation, since Eph 2:8-10 puts the walk after salvation (g10.E59). Noted but in no record of this concept: the walk in Romans (6:4; 8:4; 13:13; 14:15), which member g10 notes under its E11, E22 and E32 (g10.E59).
+5. **Belongs to**: none recorded.
+6. **Contains**: U0719, walking in order: working with one's own hands (g09.13: g09.13.1); U0796, heavenly citizenship and the life worthy of the gospel (g10.E59: g10.E60).
+7. **Books**: 1 Thessalonians, Ephesians, Colossians.
+8. **Merged records**: 1Thess.P3.concept.17 [g09.13]; Eph.P3.C021, Col.concept.17 [g10.E59].
+9. **Open disagreements**: None recorded. Member g10 notes there is none on its own merge of Ephesians and Colossians (the same verb with ἀξίως). Pleasing God (U0717) is joined to this walk by 1 Thess 4:1 (περιπατεῖν καὶ ἀρέσκειν θεῷ), but no record places one under the other.
+
+### U0719. Walking in order: working with one's own hands and eating one's own bread
+
+1. **Name**: φιλοτιμεῖσθαι ἡσυχάζειν καὶ πράσσειν τὰ ἴδια καὶ ἐργάζεσθαι ταῖς χερσὶν ὑμῶν, to aspire to live quietly, to mind your own affairs and to work with your hands (1 Thess 4:11); εἴ τις οὐ θέλει ἐργάζεσθαι μηδὲ ἐσθιέτω, if anyone is not willing to work, let him not eat (2 Thess 3:10).
+2. **Description**: Believers are to live quietly, mind their own affairs and work with their own hands so as to burden no one, after the apostles' example, and the disorderly who will not work are to be admonished (1 Thess 2:9; 4:11-12; 5:14; 2 Thess 3:6-13).
+3. **Original terms**: ἐργάζεσθαι ταῖς χερσίν (ergazesthai tais chersin, "to work with the hands"); ἡσυχάζειν, μετὰ ἡσυχίας (hēsychazein, meta hēsychias, "to be quiet, with quietness"); ἄτακτοι, ἀτάκτως περιπατεῖν (ataktoi, ataktōs peripatein, "the disorderly, to walk in disorder"); μὴ ἐπιβαρῆσαί τινα (mē epibarēsai tina, "not to burden anyone"); τὸν ἑαυτῶν ἄρτον ἐσθίειν (ton heautōn arton esthiein, "to eat their own bread").
+4. **Includes and excludes**: Includes 1 Thess 2:9; 4:11-12; 5:14; 2 Thess 3:6-13, which takes it up in the same words (links 2Thess.3.6b>L0, L1, L2; 2Thess.3.11b>L0); the rule εἴ τις οὐ θέλει ἐργάζεσθαι μηδὲ ἐσθιέτω. Excludes work as the ground of standing with God; inability to work (the rule is for one who οὐ θέλει); the apostles' right to support, which they did not use (2 Thess 3:9; 1 Cor 9). The apostles' example here (2 Thess 3:7-9) is also named under imitation (U0716) (g09.11).
+5. **Belongs to**: U0718, walking worthily (placed there by member g09 on 1 Thess 4:11-12, ἐργάζεσθαι ... ἵνα περιπατῆτε εὐσχημόνως, and 2 Thess 3:6, 11, ἀτάκτως περιπατοῦντας; neither book record names a broader concept) (g09.13.1).
+6. **Contains**: U0720, withdrawal from a brother who walks in disorder (g09.13.1: g09.13.1.1).
+7. **Books**: 1 Thessalonians, 2 Thessalonians.
+8. **Merged records**: 1Thess.P3.concept.34, 2Thess.P3.concept.18 [g09.13.1].
+9. **Open disagreements**: None recorded. The placement under U0718 is the member's own and is not in either book record.
+
+### U0720. Withdrawal from a brother who walks in disorder, and admonition of him as a brother
+
+1. **Name**: στέλλεσθαι ὑμᾶς ἀπὸ παντὸς ἀδελφοῦ ἀτάκτως περιπατοῦντος, to keep away from every brother who walks in disorder (2 Thess 3:6); νουθετεῖτε ὡς ἀδελφόν, admonish him as a brother (3:15).
+2. **Description**: The church is to keep away from a brother who walks in disorder or does not obey the apostles' word, so that he is put to shame, and yet to admonish him as a brother and not count him an enemy (2 Thess 3:6, 14-15).
+3. **Original terms**: στέλλεσθαι ἀπό (stellesthai apo, "to keep away from"); σημειοῦσθαι (sēmeiousthai, "to take note of, to mark"); μὴ συναναμίγνυσθαι (mē synanamignysthai, "not to associate with"); νουθετεῖτε ὡς ἀδελφόν (noutheteite hōs adelphon, "admonish as a brother").
+4. **Includes and excludes**: Includes 2 Thess 3:6, 14-15. Excludes treatment of outsiders; expulsion as an enemy (3:15); God's judgement.
+5. **Belongs to**: U0719, walking in order (2Thess.P3.concept.19 belongs_to 18) (g09.13.1.1).
+6. **Contains**: none recorded.
+7. **Books**: 2 Thessalonians.
+8. **Merged records**: 2Thess.P3.concept.19 [g09.13.1.1].
+9. **Open disagreements**:
+   - (a) Whether 1 Cor 5:9-13, which uses the same verb μὴ συναναμίγνυσθαι within the Corinthian record of holiness, and 2 Thess 3:6-15 speak of one practice. Both book analysts handed this on (2Thess H-08; 1Cor.P3.H04). For one: the same verb and the same author. For two: 1 Cor 5:13 ἐξάρατε τὸν πονηρόν removes the man, while 2 Thess 3:15 μὴ ὡς ἐχθρὸν ἡγεῖσθε, ἀλλὰ νουθετεῖτε ὡς ἀδελφόν keeps him a brother. Kept open by member g09 (g09.13.1.1).
+
+### U0721. Testing and approval (δοκιμάζω, δόκιμος)
+
+1. **Name**: καθὼς δεδοκιμάσμεθα ὑπὸ τοῦ θεοῦ ... θεῷ τῷ δοκιμάζοντι τὰς καρδίας ἡμῶν, as we have been approved by God ... God who tests our hearts (1 Thess 2:4); ἐκεῖνός ἐστιν δόκιμος ... ὃν ὁ κύριος συνίστησιν, that one is approved whom the Lord commends (2 Cor 10:18).
+2. **Description**: God tests and approves his servants by their hearts. The genuineness of believers, of their love and obedience, and of all things is put to the proof, and the one approved is the one the Lord commends (1 Thess 2:4-5; 5:21; 2 Cor 2:9; 8:2, 8, 22; 9:13; 10:18; 13:3-7).
+3. **Original terms**: δοκιμάζω (dokimazō, "to test, to prove, to approve"); δοκιμή (dokimē, "proof, tested character"); δόκιμος / ἀδόκιμος (dokimos / adokimos, "approved / unapproved"); ὁ θεὸς ὁ δοκιμάζων τὰς καρδίας (ho theos ho dokimazōn tas kardias, "God who tests the hearts"); θεὸς μάρτυς (theos martys, "God is witness").
+4. **Includes and excludes**: Includes 1 Thess 2:4-5; 5:21; 2 Cor 2:9; 8:2, 8, 22; 9:13; 10:18; 13:3-7. 2 Cor 13:5 ἑαυτοὺς πειράζετε is included because it stands with δοκιμάζετε as self-examination. Excludes temptation by Satan (πειράζω, 1 Thess 3:5), which aims to destroy.
+5. **Belongs to**: none recorded. (See Open disagreements for U0106.)
+6. **Contains**: none recorded. (See Open disagreements for U0106.)
+7. **Books**: 1 Thessalonians, 2 Corinthians.
+8. **Merged records**: 1Thess.P3.concept.19, 2Cor.CO26 [g09.15].
+9. **Open disagreements**:
+   - (a) Whether the 1 Thessalonians and 2 Corinthians records are one concept. Both are built on one word group, and the same word does not by itself make one concept. Member g09 merges them because the passages share one idea, proof of genuineness with God's approval as its end: 1 Thess 2:4 δεδοκιμάσμεθα ὑπὸ τοῦ θεοῦ and 2 Cor 10:18 ἐκεῖνός ἐστιν δόκιμος ... ὃν ὁ κύριος συνίστησιν. It asks that the merge be tested (g09.15).
+   - (b) g09.15 against g01-107, YHWH sees all and tests the heart (U0106). Each member judged its own entry the broader. g09: g01-107 is YHWH testing the heart, and its own is testing and approval, of which God's testing of hearts is the first part. 1 Thess 2:4 θεῷ τῷ δοκιμάζοντι τὰς καρδίας ἡμῶν says in Greek what Ps 7:10 וּבֹחֵן לִבּוֹת וּכְלָיוֹת אֱלֹהִים צַדִּיק says of God (also Jer 11:20 בֹּחֵן כְּלָיוֹת וָלֵב). Its own also holds believers testing all things (1 Thess 5:21) and the proving of their love (2 Cor 8:8). Its doubt is that its records do not name the Psalm as the source, and the wording is the evidence. g01: 1 Thess 2:4 is YHWH testing the heart, Ps 7:10; 139:23; 17:3. Its doubt is that g09.15 also holds believers testing themselves and all things, and g01-107 holds God seeing all from heaven. Only God's testing of hearts is shared, and "related but distinct" is also defensible.
+   - (c) g09.15 against g03's entry 18, YHWH weighs the heart, וְתֹכֵן לִבּוֹת יְהוָה (U0106). g09 judged its own broader: its own contains God's testing of hearts, with בֹּחֵן לִבּוֹת (Prov 17:3 מַצְרֵף לַכֶּסֶף וְכוּר לַזָּהָב וּבֹחֵן לִבּוֹת יְהוָה) and δοκιμάζων καρδίας (1 Thess 2:4) at both ends. Its doubt is that g03's entry joins the testing to repayment and to man's claim to a clean heart, while its own joins it to approval and commendation (2 Cor 10:18). g03 judged "related but distinct": 1 Thess 2:4 is God testing hearts, as Prov 17:3, where the LXX ὥσπερ δοκιμάζεται ἐν καμίνῳ ἄργυρος καὶ χρυσός, οὕτως ἐκλεκταὶ καρδίαι παρὰ κυρίῳ uses the verb of 1 Thess 2:4 of the metal; but g09.15 is the testing and approval of servants and of all things, by God and by believers. Its doubt is that the part "God tests hearts" is the same idea.
+
+### U0722. Denying the Master who bought them
+
+1. **Name**: τὸν ἀγοράσαντα αὐτοὺς δεσπότην ἀρνούμενοι, denying the Master who bought them (2 Pet 2:1).
+2. **Description**: The false teachers disown the Master who bought them, as slaves bought by an owner disown him (2 Pet 2:1, answered by the slavery words of 2:19).
+3. **Original terms**: τὸν ἀγοράσαντα αὐτοὺς δεσπότην ἀρνούμενοι (ton agorasanta autous despotēn arnoumenoi, "denying the Master who bought them"); ἀγοράζω (agorazō, "to buy"); δεσπότης (despotēs, "master, owner"); ἀρνέομαι (arneomai, "to deny, to disown").
+4. **Includes and excludes**: Includes 2 Pet 2:1, answered by the slavery words of 2:19. Excludes denial under persecution.
+5. **Belongs to**: U0612, false prophets, false teachers and false apostles (2Pet.P3.concept.17 belongs_to 16) (g09.16.1.1); U0626, the confession of Jesus as the Christ and its denial (agreed).
+6. **Contains**: none recorded.
+7. **Books**: 2 Peter.
+8. **Merged records**: 2Pet.P3.concept.17 [g09.16.1.1].
+9. **Open disagreements**:
+   - (a) Whether this record should merge with "Bought with a price" (1Cor.P3.CON34: 1 Cor 6:20; 7:23; member g09's 53.1, U0753) under one concept of the Lord's purchase. The purchase (ἀγοράζω) is the idea of that record, and the denial is taken up in Jude 4 (held, H-2Pet-01). Member g09 leaves this to the joint merge and keeps them apart, because the 2 Peter record names the denial as its concept. No member judged the pair in the relations files (g09.16.1.1).
+
+### U0723. The way of Balaam
+
+1. **Name**: ἐξακολουθήσαντες τῇ ὁδῷ τοῦ Βαλαὰμ τοῦ Βοσόρ, ὃς μισθὸν ἀδικίας ἠγάπησεν, following the way of Balaam the son of Bosor, who loved the wage of unrighteousness (2 Pet 2:15).
+2. **Description**: The false teachers in their greed follow the road of the prophet who loved the wage of unrighteousness and was rebuked by a dumb beast (2 Pet 2:13, 15-16).
+3. **Original terms**: ἡ ὁδὸς τοῦ Βαλαάμ (hē hodos tou Balaam, "the way of Balaam"); μισθὸς ἀδικίας (misthos adikias, "the wage of unrighteousness"); παραφρονία (paraphronia, "madness").
+4. **Includes and excludes**: Includes 2 Pet 2:13, 15-16, with Num 22 and Deut 23:5 (links). Excludes Balaam's prophecies of blessing (Num 23-24).
+5. **Belongs to**: U0612, false prophets, false teachers and false apostles (2Pet.P3.concept.18 belongs_to 16) (g09.16.1.2); U0620, the way of Cain, the error of Balaam, the rebellion of Korah (agreed).
+6. **Contains**: none recorded.
+7. **Books**: 2 Peter.
+8. **Merged records**: 2Pet.P3.concept.18 [g09.16.1.2].
+9. **Open disagreements**: None recorded.
+
+### U0724. The mind (νόημα) hardened, blinded and corrupted, or taken captive to obey Christ
+
+1. **Name**: ἐπωρώθη τὰ νοήματα αὐτῶν, their minds were hardened (2 Cor 3:14); αἰχμαλωτίζοντες πᾶν νόημα εἰς τὴν ὑπακοὴν τοῦ Χριστοῦ, taking every thought captive to the obedience of Christ (10:5).
+2. **Description**: A contest for the mind runs through 2 Corinthians. Israel's minds were hardened at the reading of Moses, the god of this age blinds the minds of unbelievers, the church's minds are in danger of corruption, and every thought is taken captive to the obedience of Christ (2 Cor 2:11; 3:14; 4:4; 10:5; 11:3).
+3. **Original terms**: νόημα (noēma, "thought, mind, design"); ἐπωρώθη (epōrōthē, "was hardened"); ἐτύφλωσεν (etyphlōsen, "blinded"); φθαρῇ (phtharē, "be corrupted"); αἰχμαλωτίζοντες πᾶν νόημα εἰς τὴν ὑπακοὴν τοῦ Χριστοῦ (aichmalōtizontes pan noēma eis tēn hypakoēn tou Christou, "taking every thought captive to the obedience of Christ").
+4. **Includes and excludes**: Includes 2 Cor 2:11; 3:14; 4:4; 10:5; 11:3. Excludes νοῦς and the other words for the mind, which the letter does not use in these places.
+5. **Belongs to**: U0541, Satan's work against God's work and people (2Cor.CO20 belongs_to CO19) (g09.16.2). (See Open disagreements for U0838 and U0355.)
+6. **Contains**: none recorded. (See Open disagreements for U0838 and U0355.)
+7. **Books**: 2 Corinthians.
+8. **Merged records**: 2Cor.CO20 [g09.16.2].
+9. **Open disagreements**:
+   - (a) Whether this is one idea or only the record of a word. The record is built on one word, and five of its six New Testament uses are in this letter. Member g09 asks that it be tested against the specification of meaning ("A word is not a concept"). It admits the record because the author connects the uses: 4:4 Satan blinds the mind, 11:3 the mind is corrupted as Eve was deceived, and 10:5 every mind is taken captive to Christ (g09.16.2). The writer does not decide whether the text shows one idea, and keeps the question open.
+   - (b) g09.16.2 against g11.008, hardening: seeing without perceiving, hearing without understanding (U0838). g09 judged its own broader: g11.008 is hardening in Isaiah's words (Isa 6:10 הַשְׁמֵן לֵב־הָעָם הַזֶּה, as John and Mark take it up, John 12:40; Mark 4:12), and its own is the contest for the mind, of which Israel's hardening at the reading of Moses is one part (2 Cor 3:14 ἀλλὰ ἐπωρώθη τὰ νοήματα αὐτῶν; 4:4 ἐτύφλωσεν τὰ νοήματα τῶν ἀπίστων). Its doubt is that g11 judged them the same, and its own also holds the corruption of the church's minds (11:3) and thoughts taken captive to Christ (10:5). g11 judged "same idea": the same verbs of the same act on the mind and eyes (2 Cor 3:14; 4:4; John 12:40 Τετύφλωκεν αὐτῶν τοὺς ὀφθαλμοὺς καὶ ἐπώρωσεν αὐτῶν τὴν καρδίαν; Mark 6:52; 8:17 πεπωρωμένην ἔχετε τὴν καρδίαν). In both, Israel fails to see what God shows, and a turning removes it (2 Cor 3:16 ἡνίκα δὲ ἐὰν ἐπιστρέψῃ πρὸς κύριον; John 12:40 στραφῶσιν). Its doubt is that 16.2 is wider: it includes 11:3 and 10:5, and its own member asks whether it is a concept or the record of a word. The merge holds for 3:14 and 4:4, and the rest of 16.2 lies outside g11.008.
+   - (c) g09.16.2 against g04.35, hardening and its reversal (U0355). g09 judged its own broader: its own contains Israel's hardening and its removal when one turns to the Lord (2 Cor 3:14 ἐπωρώθη τὰ νοήματα αὐτῶν ... τὸ αὐτὸ κάλυμμα ... μένει; 3:16 ἡνίκα δὲ ἐὰν ἐπιστρέψῃ πρὸς κύριον, περιαιρεῖται τὸ κάλυμμα), with hardening and turning (ἐπιστρέψῃ / וָשָׁב, Isa 6:10) at both ends. Its doubt is that g04.35 holds hardening sent as judgement in the prophet's commission, while its own names the god of this age as the one who blinds (4:4); the cause differs, and its records do not take up Isa 6. g04 judged "related but distinct": 2 Cor 3:14, 16 and Isa 6:10; 29:10-12, the sealed book. Its doubt is that g09.16.2 is a contest for the mind through 2 Corinthians, including the god of this age blinding unbelievers (4:4) and every thought taken captive, while g04.35 is hardening sent by YHWH on his people; Israel's hardened mind at the reading of Moses is the shared part.
 
