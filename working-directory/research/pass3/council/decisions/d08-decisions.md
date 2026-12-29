@@ -231,3 +231,247 @@ The passages are read in the order of writing: Ezekiel (28:1-10; 29:3, 9; 31:10-
 **Decision and reason.** Two concepts; U0778 is narrower than U0683. Both members agree that the law's institutions as "a shadow of the things to come" is one idea in Heb 10:1 and Col 2:17, in the same words. They differ only on whether that idea is the whole of U0683, and the text of Hebrews shows that it is not: the shadow in Hebrews stands against the true tent in the heavens and Christ's entry into it (8:2, 5; 9:11, 23-24), and the law's shadow (10:1) is one part of that wider concept. Colossians has the shadow and the reality in Christ without the heavenly sanctuary.
 
 **Change to the list.** No units are merged. The relation of U0778 beneath U0683, now tagged disputed, is recorded as decided; U0778 keeps its other relation (to U0663) as it stands.
+
+## Part 2. Questions within the units of the share (U0529-U0578)
+
+The Open disagreements of the fifty units U0529-U0578 were read in full in the list. A question is taken up below where one of its options is that the unit, a part of it, or the unit and another unit speak of one concept rather than two, or two rather than one, and where the pair of units is not among the cross-unit questions of any of the twelve shares (`one-or-two.json`). The questions of the Open disagreements that are not of that kind are listed at the end of this part, with the reason each is not taken up.
+
+### U0529 and U0170
+
+**Question.** Whether the cry of the defrauded labourers (U0529; Jas 5:4), with the oppression of the brothers by the rich (Jas 2:6), is the same concept as the brother not to be oppressed or enslaved (U0170).
+
+**Entries and records.** U0529 merges Jas.P3.concept.10 (g07.E29); U0170 merges Deut.concept.38 (g02.E061) and Neh.concept.9 (g07.E11). The question is g07's own, kept open in both of its entries; it kept them apart.
+
+**Options and support.** One concept: Neh 5:1 «וַתְּהִי צַעֲקַת הָעָם וּנְשֵׁיהֶם גְּדוֹלָה אֶל־אֲחֵיהֶם הַיְּהוּדִים», a cry against rich members of the same people, beside Jas 5:4 (κράζει; αἱ βοαί) and 2:6 (καταδυναστεύουσιν). Two concepts: the texts rest on different laws (Lev 25 and Deut 15 against Lev 19:13 and Deut 24:14-15), James does not name the oppressors brothers (H-Jas-10), and neither text takes up the other.
+
+**Decision and reason.** Two concepts. The law that Jas 5:4 takes up is the law of the hired man's wages, and that law is not defined by brotherhood: Deut 24:14 forbids oppressing the hired man "of your brothers or of your sojourners" («מֵאַחֶיךָ אוֹ מִגֵּרְךָ»), and 24:15 says that he will cry against you to YHWH («וְלֹא־יִקְרָא עָלֶיךָ אֶל־יְהוָה»), which is the cry that enters the ears of the Lord of hosts in Jas 5:4 (with the words of Isa 5:9). U0170 is the brother of one flesh, between whom pledge, seizure of land and sale into slavery are forbidden (Neh 5:5, 7-8), and the cry of Neh 5:1 is made to Nehemiah, who hears it (5:6). The two share a cry of the poor against the rich and nothing in their wording or their law.
+
+**Change to the list.** None.
+
+### U0530: contentment
+
+**Question.** Whether contentment (αὐτάρκεια, 1 Tim 6:6), held in the 1 Timothy record of U0530, belongs within the concept of wealth as a rival master and treasure in heaven, or is a neighbouring concept.
+
+**Entries and records.** The 1 Timothy record is 1Tim.con.23, "riches and contentment" (g11.079), merged with Luke.P3.concept.25 (g07.E30), Matt.P3.concept.35 (g10.E74) and Mark.P3.concept.riches (g11.079). The question is g11's own.
+
+**Options and support.** Within: the record defines its concept as "the contrast between contentment with food and covering ... and the will to be rich, the love of money". A neighbouring concept: contentment is a disposition that the record also joins to godliness (6:6; U0737), and it is not named in the Gospel records.
+
+**Decision and reason.** Within the concept; one concept. In 1 Tim 6:6-10 contentment is the counterpart of the will to be rich within one argument: "godliness with contentment is great gain ... having food and covering, with these we shall be content; but those who will to be rich fall into temptation ... for the love of money is a root of all evils". Heb 13:5 joins the same two things in one command, «ἀφιλάργυρος ὁ τρόπος· ἀρκούμενοι τοῖς παροῦσιν». The text sets contentment as the opposite of the love of money, not as an idea apart. Its relation to godliness (6:6) is a relation of this concept to U0737 and is not changed.
+
+**Change to the list.** None; the Open disagreement may record that it is decided.
+
+### U0531: receiving the kingdom as a child
+
+**Question.** Whether the reception of the kingdom as a child (Luke 18:16-17; Mark 10:14-15) is part of the concept of greatness as service, or a neighbouring concept.
+
+**Entries and records.** U0531 merges Luke.P3.concept.03 (g07.E31) and Mark.P3.concept.service (g11.060). The Luke record holds Luke 18:16-17; the Mark record does not compile Mark 10:14-15. The question was noted by the writer of the entry.
+
+**Options and support.** Part of it: the Luke record holds both, and the child stands in both settings. A neighbouring concept: receiving the kingdom as a child is a condition of entry, not a rule of greatness, and the Mark record keeps it out.
+
+**Decision and reason.** Part of the concept; one concept. The Gospels place the child at both points and join them. In Mark 9:35-37 and Luke 9:46-48 Jesus sets a child in the midst at the dispute about who is greatest and says "the least among you all, he is great"; in Mark 10:14-15 and Luke 18:16-17 the kingdom is received as a child. Matthew states the two in one saying: "unless you turn and become as the children, you shall not enter the kingdom of heaven; whoever therefore humbles himself as this child, he is the greatest in the kingdom of heaven" (Matt 18:3-4). The entry by becoming as a child and the greatness of the least are one idea in the text. That the Mark record does not compile Mark 10:15 does not divide the concept; the concept study gathers the passage.
+
+**Change to the list.** None; the Open disagreement may record that it is decided.
+
+### U0532: James and 2 Peter on desire
+
+**Question.** Whether the James record (desire, sin and death) and the 2 Peter record (desire as the root of corruption) are one concept.
+
+**Entries and records.** U0532 merges Jas.P3.concept.11 (g07.E32) and 2Pet.P3.concept.29 (g09.46), agreed by both members. The writer noted the difference for the director and did not divide the unit.
+
+**Options and support.** One concept: ἐπιθυμία in both is the source from which sin and its end come. Two: James's sequence within the person, conceived and brought to birth (1:14-15), against 2 Peter's desire of the world and of the false teachers as the cause of corruption (φθορά).
+
+**Decision and reason.** One concept. Beyond the word, the two letters share the act and its pattern: in James each man is "drawn away and enticed" by his own desire (1:14 «ὑπὸ τῆς ἰδίας ἐπιθυμίας ἐξελκόμενος καὶ δελεαζόμενος»), and in 2 Peter the false teachers "entice by the desires of the flesh" (2:18 «δελεάζουσιν ἐν ἐπιθυμίαις σαρκός») and the scoffers walk "after their own desires" (3:3 «κατὰ τὰς ἰδίας ἐπιθυμίας»). In both the end of desire is ruin: death (Jas 1:15), corruption and bondage to it (2 Pet 1:4; 2:19). The figure of conception is James's own way of stating the one idea.
+
+**Change to the list.** None.
+
+### U0533 with U0520 and U0363
+
+**Question.** Whether the Father who gives good gifts (δόματα ἀγαθά) and the Holy Spirit to those who ask (Luke 11:13), now within U0520 (Prayer to God who hears and gives) and U0363 (the Spirit), is the same concept as the Father of lights and his good gifts (U0533).
+
+**Entries and records.** U0533 merges Jas.P3.concept.12 (g07.E33). The question is g07's own. U0520 already holds Jas 1:5-6 and Luke 11:1-13.
+
+**Options and support.** One concept: Jas 1:17 and Luke 11:13 both join the Father and his good gifts, and Jas 1:5 «αἰτείτω παρὰ τοῦ διδόντος θεοῦ ... καὶ δοθήσεται» stands beside Luke 11:9 «αἰτεῖτε, καὶ δοθήσεται». Two: no Luke record compiles the Father's giving apart, and James's concept is God as the unchanging source of all good, against the claim that he tempts (1:13, 17).
+
+**Decision and reason.** Two concepts, which overlap at Jas 1:5 and Luke 11:9-13. The asking and the giving belong to prayer, which U0520 holds in both books. U0533 is defined by what God is as giver: the Father of lights "with whom is no variation", from whom every good gift comes down, who tempts no one (Jas 1:13, 17), of many compassions (5:11). Luke 11:13 states that the Father gives to those who ask; it does not state his unchangeableness or set him against temptation. The overlap is recorded; neither concept contains the other.
+
+**Change to the list.** None. The relation is recorded as overlapping at Jas 1:5 and Luke 11:9-13.
+
+### U0534: Nehemiah and the hearing that does
+
+**Question.** Whether Nehemiah's concept (hearing, reading and understanding the law) is the same as the concept of James, Luke and Mark (hearing and doing).
+
+**Entries and records.** U0534 merges Neh.concept.10, Jas.P3.concept.15 and Luke.P3.concept.39 (g07.E35) and Mark.P3.concept.hearing (g11.062). The question is g07's own.
+
+**Options and support.** One: in Neh 8 each reading leads to doing (8:14-17), and Luke's record includes "hear Moses and the Prophets" (16:29-31). Two: Nehemiah's record centres on understanding through explanation (8:7-8), which Luke places in the opening of the mind (24:45; U0576).
+
+**Decision and reason.** One concept. Neh 8 is hearing that understands and does: the people hear and weep (8:9), rejoice "because they had understood the words" (8:12), and on the next day "found written in the law ... and they made booths ... according to what is written" (8:14-17). That is the sequence of the parable in Luke and Mark: the word heard, held fast and bearing fruit (Luke 8:15; Mark 4:20), and "those who hear the word of God and do it" (Luke 8:21; 11:28), and of James, "doers of the word and not hearers only" (Jas 1:22-25). Understanding by explanation is part of the hearing in Nehemiah, as it is in the parable's "hears the word and understands" (Matt 13:23); it does not make another concept.
+
+**Change to the list.** None.
+
+### U0534: the Mark record
+
+**Question.** Whether the Mark record, which names hearing and receiving that bears fruit and not doing, is one concept with the James and Luke records of hearing and doing.
+
+**Entries and records.** As above; the writer noted the difference for the director and did not divide.
+
+**Options and support.** One: the fruit of the word received stands where James and Luke have doing. Two: Mark does not name doing in their words.
+
+**Decision and reason.** One concept. Luke has both forms in one chapter, of one hearing: those who "hear the word, hold it fast and bear fruit with endurance" (8:15) and those who "hear the word of God and do it" (8:21). Mark 4:20 «ἀκούουσιν τὸν λόγον καὶ παραδέχονται καὶ καρποφοροῦσιν» is the first of these. The text itself treats fruit-bearing and doing as one outcome of hearing.
+
+**Change to the list.** None.
+
+### U0536: "firstfruits" (Jas 1:18b)
+
+**Question.** Whether "a kind of firstfruits of his creatures" (Jas 1:18b) is a concept of its own rather than part of the concept of being begotten of God.
+
+**Entries and records.** The record of James merged into U0536 is Jas.P3.concept.14, whose name is "firstfruits of his creatures" and whose only text term is «ἀπαρχήν τινα τῶν αὐτοῦ κτισμάτων». It defines its concept as "God's people, brought forth by the word, as the first part of his creation, belonging to him", excludes "the firstfruits offering as ritual", says "stated once in James; other Scripture takes it up", names Jer 2:3 (Israel holy to the LORD, the first of his harvest) and Rev 14:4, and relates itself to "the word of truth" (Jas.P3.concept.13) as that by which it is made. The begetting of Jas 1:18a is held in Jas.P3.concept.13. g07 merged the firstfruits record into its entry g07.E39 because Jas 1:18 states it as the purpose of the begetting (εἰς τὸ εἶναι ἡμᾶς), and kept the question open.
+
+**Options and support.** Part of this concept: the purpose clause joins the firstfruits to the begetting in one sentence. A concept of its own: the James analyst compiled it apart; its idea is God's people as the first part of his harvest belonging to him, Israel's name (Jer 2:3 «קֹדֶשׁ יִשְׂרָאֵל לַיהוָה רֵאשִׁית תְּבוּאָתֹה») taken up of the redeemed (Rev 14:4 «ἀπαρχὴ τῷ θεῷ καὶ τῷ ἀρνίῳ»).
+
+**Decision and reason.** A concept of its own; the record is divided from U0536. Read for what its analyst meant, Jas.P3.concept.14 is not a record of begetting: it compiles the firstfruits, and the begetting lies in another record of the same book. The idea of the firstfruits is different from the idea of birth from God: it is the first portion of the harvest, holy and belonging to God, and the text applies it to God's people in the prophets and in Revelation as well as in James. That Jas 1:18 joins the two as act and purpose is a relation between two concepts, which the list records.
+
+**Change to the list.** Jas.P3.concept.14 is taken out of U0536 and becomes a unit of its own, named "A kind of firstfruits of his creatures (ἀπαρχήν τινα τῶν αὐτοῦ κτισμάτων, Jas 1:18)", Books: James, with the fields of the record (Includes Jas 1:18b, with Jer 2:3 and Rev 14:4 named as other Scripture; Excludes the offering as ritual). It records two relations as related, not as broader or narrower: to U0536, as the purpose of the begetting (Jas 1:18), and, as lying near, to U0695 (Christ the firstfruits). U0536 keeps 1Pet.P3.concept.2 (g07.E39), 1John.P3.concept.20 (g08.E43) and John.P3.concept.16 (g11.024); its Books become 1 John, 1 Peter, John in the order of writing, and Jas 1:18a (begotten by the word of truth) is named among its passages from Jas.P3.concept.13, which stays where it is merged.
+
+### U0536 and U0627: begotten and adopted
+
+**Question.** Whether being begotten of God (U0536) and adoption (υἱοθεσία; U0627, Sonship to God, and U0773) are two forms of one concept of sonship, as g08 placed them, or two concepts with no broader concept joining them.
+
+**Entries and records.** The question is g08's own (g08.E43; g08.E42 a). U0627 merges Gal.P3.K016 (g08.E42); g08 recorded g08.E43 (now in U0536) beneath it. g11 judged g11.024 "related but distinct" from g08.E42, with the doubt that if the broader concept is accepted g11.024 is narrower than it.
+
+**Options and support.** One concept with forms: both name believers as God's children (1 John 3:1-2 τέκνα θεοῦ; Gal 3:26 υἱοὶ θεοῦ), both make the standing God's act, not nature (1 John 3:1; Gal 4:5-6), and Hebrews names the same sons (2:10; 12:5-8). Two concepts: begetting (γεννάω ἐκ τοῦ θεοῦ, his seed abiding, 1 John 3:9) and adoption (received through redemption, Gal 4:5) are different ideas of how one becomes God's child, and the records do not join them.
+
+**Decision and reason.** Begetting and adoption are two concepts, and both are narrower forms of one broader concept, the standing of believers as children and sons of God, as g08 placed them. The text names the one standing by the same words whichever way it reaches it: "children of God" by birth from God (John 1:12-13 «τέκνα θεοῦ γενέσθαι ... ἐκ θεοῦ ἐγεννήθησαν»; 1 John 3:1-2) and "children of God" by the Spirit of adoption (Rom 8:15-16 «πνεῦμα υἱοθεσίας ... ὅτι ἐσμὲν τέκνα θεοῦ»). Galatians itself joins the two forms in one argument: those who receive the adoption (4:5-7) are "children of promise according to Isaac" and "born according to the Spirit" (4:28-29 «τὸν κατὰ πνεῦμα [γεννηθέντα]»). The two ideas remain distinct, birth from God's seed and adoption through redemption, and each is a concept; their common standing is the broader one.
+
+**Change to the list.** No units are merged. The relation of U0536 beneath U0627, now tagged disputed, is recorded as decided, with U0627 read as the broader concept of the standing as sons and children of God. Whether U0627 and U0773 (adoption in Romans and Ephesians) are one concept is not in this share and is not decided here; if they are merged, the merged unit is the broader concept and the relation applies to it.
+
+### U0536: the means of the begetting
+
+**Question.** Whether the entries merged in U0536, which name different means (the word and the resurrection in 1 Peter; water and Spirit in John; the seed abiding in 1 John), are one concept.
+
+**Entries and records.** g07.E39, g08.E43 and g11.024 were agreed as one idea; the writer noted the difference for the director and did not divide.
+
+**Options and support.** One: God is the one who begets, and believers are his children. Two: the means differ, and the line toward Titus 3:5 is not settled by the members.
+
+**Decision and reason.** One concept. Each book names God's begetting of his people with the same verb and the same agent: «ἐκ θεοῦ ἐγεννήθησαν» (John 1:13), «ἐκ τοῦ θεοῦ γεγέννηται» (1 John 3:9), «ἀναγεννήσας ἡμᾶς» (1 Pet 1:3), «γεννηθῇ ἄνωθεν ... ἐξ ὕδατος καὶ πνεύματος» (John 3:3-5). 1 Peter's "imperishable seed" (σπορά, 1:23) and 1 John's "his seed abides" (σπέρμα, 3:9) name the same figure. The differences of means are differences within the one idea. Whether Titus 3:5 belongs (U0908) is a cross-unit question of another share and is not decided here.
+
+**Change to the list.** None beyond the division above.
+
+### U0541: the devil in Luke and in James and 1 Peter
+
+**Question.** Whether Luke's concept, which joins the devil's testing to his overthrow, is the same as the concept of James and 1 Peter, the devil resisted.
+
+**Entries and records.** U0541 merges, among others, Jas.P3.concept.29, Luke.P3.concept.37 and 1Pet.P3.concept.29 (g07.E49). The question is g07's own; it merged them.
+
+**Options and support.** One: Jas 4:7 and 1 Pet 5:8-9 command resistance to the same adversary, and Luke shows Jesus resisting him with Scripture; the 1 Peter record names Jas 4:7 as overlapping (H-1Pet-03). Two: Luke centres on the overthrow of Satan's power by the stronger one (11:20-22), which the letters do not state.
+
+**Decision and reason.** One concept. The adversary is the same and his work is the same in all three: he tests (Luke 4:13; 22:31), seeks to devour (1 Pet 5:8) and is resisted, and when he is resisted he departs (Luke 4:13 «ἀπέστη ἀπ’ αὐτοῦ»; Jas 4:7 «ἀντίστητε δὲ τῷ διαβόλῳ, καὶ φεύξεται ἀφ’ ὑμῶν»). His overthrow by the stronger one (Luke 10:18; 11:20-22) is a further part of the one concept, as the unit already holds from other books (John 12:31; 1 John 3:8).
+
+**Change to the list.** None.
+
+### U0541 and U0561: Luke's testing
+
+**Question.** Whether Luke's testing (πειρασμός, 4:13; 8:13; 22:28, 40), which the Luke record joins to the devil, belongs rather with the testing of faith (U0561).
+
+**Entries and records.** As above (g07.E49; Luke.P3.concept.37); U0561 holds g07.E71 (Jas.P3.concept.1; 1Pet.P3.concept.27). James distinguishes the testing of faith from temptation to evil (1:2-3, 12-14).
+
+**Options and support.** With U0561: the same noun, and Luke 8:13 is faith that falls away in the time of testing. With U0541: Luke's record joins testing to the devil (4:13; 22:31).
+
+**Decision and reason.** Two concepts, which overlap in Luke; nothing is moved. In Luke the testing is the devil's (4:1-13; 22:31 «ὁ Σατανᾶς ἐξῃτήσατο ὑμᾶς»), and in the same places it is a testing of faith: "I have prayed for you, that your faith fail not" (22:32), and those who "believe for a while and in time of testing fall away" (8:13), against those who bear fruit "with endurance" (8:15), the endurance that James says the testing of faith works (1:3). 1 Pet 5:8-9 likewise joins resisting the devil "firm in faith" to the sufferings of the brotherhood. The overlap is the text's own; the Luke record remains a record of the devil, and Luke 8:13-15 and 22:28-32 are passages that the concept study of U0561 may also gather.
+
+**Change to the list.** None. The relation of U0541 and U0561 is recorded as overlapping at Luke 8:12-15; 22:28-32 and 1 Pet 5:8-9.
+
+### U0541 and U0825: two dominions
+
+**Question.** Whether the transfer from the dominion of darkness into the kingdom of the Son (Col 1:13; g10.E104, U0825) is the same idea as Satan's kingdom against God's (Matt 12:26-28), within U0541.
+
+**Entries and records.** U0541 holds Matt.P3.concept.28 (g10.E53); U0825 holds g10.E104. The question is g10's own.
+
+**Options and support.** One: both set two dominions side by side. Two: Colossians does not name Satan.
+
+**Decision and reason.** Two concepts. Col 1:13 is an act of God on his people, rescue out of one authority and transfer into the Son's kingdom; Matt 12:26-28 is Satan's kingdom divided against itself and God's kingdom come upon it in the casting out of demons. The two meet in the idea of two dominions, and Luke-Acts names the authority of darkness and of Satan together (Luke 22:53; Acts 26:18), but no passage joins the transfer of Col 1:13 to the devil's kingdom in Matthew's words. The relation is recorded as related.
+
+**Change to the list.** None.
+
+### U0541: the demons and unclean spirits
+
+**Question.** Whether the unclean spirits, demons and deceiving spirits, which the Mark, 1 Timothy, James, Luke and Matthew records include and the John record excludes, belong within the concept of the devil or form a narrower or neighbouring concept.
+
+**Entries and records.** The question is g11's own (g11.035), and the writer records that g07.E49 and g10.E53 also include demons.
+
+**Options and support.** Within: the records include them. Narrower or neighbouring: the John record excludes demons from its concept.
+
+**Decision and reason.** Within the concept. The text joins the demons to Satan's rule in its own argument: the charge that Jesus casts out demons "by the ruler of the demons" is answered "how can Satan cast out Satan?" and "if Satan is divided against himself, how shall his kingdom stand?" (Mark 3:22-26; Matt 12:24-26; Luke 11:15-18), and the demons subject to the seventy are answered by "I saw Satan fall" (Luke 10:17-18). No record compiles the demons as a concept apart, so that no narrower unit can be formed from the records; the concept study may find one and bring it to the council.
+
+**Change to the list.** None.
+
+### U0542: the first appearing
+
+**Question.** Whether the first manifestation or appearing of the Son belongs to the concept of his coming.
+
+**Entries and records.** g08.E02 (1John.P3.concept.2) and g12.E11 (2Tim.P3.CN07; Titus.concept.4) include the appearing already past with the appearing to come; g07.E50 keeps it open for 1 Pet 1:20; g09.1 and g11.038 exclude it. The writer recorded the difference and did not divide.
+
+**Options and support.** Within: the same author uses the same verb or noun for both appearings (1 John 3:5, 8 with 2:28; 2 Tim 1:10 with 4:1, 8; Titus 2:11; 3:4 with 2:13). Outside: the coming is the event to come, and the first appearing is a different event, named in other records with other words (1 Tim 3:16; Gal 4:4).
+
+**Decision and reason.** Two concepts; the first appearing is not part of this concept. The authors who use one word for both appearings distinguish them in the same breath: Christ "has been manifested once at the end of the ages to put away sin ... and will appear a second time, without sin, to those who wait for him" (Heb 9:26, 28 «ἅπαξ ... πεφανέρωται ... ἐκ δευτέρου ... ὀφθήσεται»); he "was manifested in the last times for you" and grace is brought "at the revelation of Jesus Christ" (1 Pet 1:20, 13); grace "has now been manifested through the appearing of our Saviour" and Paul charges Timothy "by his appearing and his kingdom" to come (2 Tim 1:10; 4:1). The first appearing is to take away sins and destroy the works of the devil (1 John 3:5, 8); the second is to judge, to repay and to save those who wait (2 Tim 4:1, 8; Heb 9:28). The use of one word is the relation between the two concepts, which the list records; it does not make them one.
+
+**Change to the list.** U0542's Includes exclude the first appearing and name it as related; the passages of the first appearing in its records (1 John 3:5, 8; 4:2, 9; 2 Tim 1:10; Titus 2:11; 3:4; 1 Pet 1:20) are named as lying near U0675 (the sending of the Son) and U0907 (grace manifested), for their concept studies. The records stay merged in U0542 for the coming to come.
+
+### U0542: the three records of James, Luke and 1 Peter
+
+**Question.** Whether the records of James, Luke and 1 Peter speak of one coming.
+
+**Entries and records.** Jas.P3.concept.30, Luke.P3.concept.36 and 1Pet.P3.concept.4 (g07.E50). The question is g07's own.
+
+**Options and support.** One: each is the coming of the Lord to judge and to save, waited for in watchfulness and patience. Two: who "the Lord" is in Jas 5:7-8 is handed on (H-Jas-17), and the time of each is open.
+
+**Decision and reason.** One concept. The three use the same words of the one event: its nearness, "has drawn near" (Jas 5:8 «ἡ παρουσία τοῦ κυρίου ἤγγικεν»; 1 Pet 4:7 «πάντων δὲ τὸ τέλος ἤγγικεν»; Luke 21:28 «ἐγγίζει ἡ ἀπολύτρωσις»), its revealing (Luke 17:30 «ὁ υἱὸς τοῦ ἀνθρώπου ἀποκαλύπτεται»; 1 Pet 1:7, 13; 4:13 «ἐν τῇ ἀποκαλύψει τῆς δόξης αὐτοῦ»), and the judge at hand (Jas 5:9). Who the Lord of Jas 5:7-8 is, and when the coming is, are questions of referent and of time, handed on, and do not divide the concept.
+
+**Change to the list.** None.
+
+### U0542: the day of the Lord and the parousia in the letters
+
+**Question.** Whether the day of the Lord and the parousia, which the 1 Thessalonians and 2 Thessalonians records place in opposite relations of broader and narrower, are one concept in the letters.
+
+**Entries and records.** 1Thess.P3.concept.01 and .02, 2Thess.P3.concept.03 and .05, 2Pet.P3.concept.24 and 1Cor.P3.CON19, merged by g09 in g09.1. Whether the prophets' day of YHWH is broader is the cross-unit question U0268 and U0542, which is in another share.
+
+**Options and support.** One concept: all six records and their passages join the two names to one event. Two, one within the other: the 1 Thessalonians analyst makes the day broader, the 2 Thessalonians analyst the parousia.
+
+**Decision and reason.** One concept in the letters. Paul names the one event by both names in one sentence: "concerning the parousia of our Lord Jesus Christ and our gathering to him, that you be not shaken ... as that the day of the Lord is present" (2 Thess 2:1-2). 2 Peter does the same: the scoffers ask "where is the promise of his parousia?" (3:4), "the day of the Lord will come as a thief" (3:10), and believers wait for "the parousia of the day of God" (3:12). 1 Cor 1:7-8 joins "the revelation of our Lord" and "the day of our Lord". The analysts' opposite placements describe the same event from its person and from its time. Whether the prophets' day of YHWH is a broader concept is not decided here.
+
+**Change to the list.** None.
+
+### U0542: ἔρχομαι and ἐπιφάνεια
+
+**Question.** Whether the coming of the Son of Man (ἔρχομαι, Mark) and the appearing of the Lord Jesus Christ (ἐπιφάνεια, 1 Timothy) are one concept, as g11 merged them, or two.
+
+**Entries and records.** Mark.P3.concept.coming and 1Tim.con.24 (g11.038). The question is g11's own.
+
+**Options and support.** One: g11 merged them on the time God alone sets (Mark 13:32; 1 Tim 6:15; Acts 1:7, 11). Two: different words.
+
+**Decision and reason.** One concept. Beyond the time known to God alone (Mark 13:32; 1 Tim 6:15 «ἣν καιροῖς ἰδίοις δείξει»), the text joins the words: 2 Thess 2:8 speaks of "the appearing of his parousia" («τῇ ἐπιφανείᾳ τῆς παρουσίας αὐτοῦ»), and the Son of Man's coming with clouds is "the parousia of the Son of Man" (Mark 13:26; Matt 24:27, 30). The different words name the one coming.
+
+**Change to the list.** None.
+
+### U0542: the appearing (2 Timothy, Titus) and the coming in Revelation
+
+**Question.** Whether the appearing to come (g12.E11) and the coming of Christ in Revelation (g12.E64), which g12 kept as two first-stage entries and the joint stage grouped into this unit through other members' merges, are one concept.
+
+**Entries and records.** 2Tim.P3.CN07 and Titus.concept.4 (g12.E11); Rev.P3.CON18 (g12.E64). The question is g12's own.
+
+**Options and support.** One: 2 Tim 4:1, 8 joins the appearing to judgement and the Lord's repaying, as Rev 22:12 joins his coming to repaying each according to his work, and 2 Thess 2:8 joins ἐπιφάνεια and παρουσία. Two: g12.E11 includes an appearing already past, which E64 does not; E64 includes comings to the churches in judgement (Rev 2:5, 16; 3:3) and the nearness of the coming, which E11 does not; and the words differ.
+
+**Decision and reason.** One concept for the coming to judge and to repay; one part of g12.E64 is kept open within it. The appearing already past is outside the concept by the decision above, which removes the first reason for two. The coming of Rev 1:7; 3:11; 22:7, 12, 20 is the coming of 2 Tim 4:1, 8: the Lord who judges and gives to each, "the righteous judge" who "will give" the crown "in that day" (2 Tim 4:8), and "I come quickly, and my reward is with me, to give to each as his work is" (Rev 22:12). The comings to a church on condition that it does not repent (Rev 2:5 «εἰ δὲ μή, ἔρχομαί σοι»; 2:16) are not shown by the text to be the same coming: they are conditional and fall on one church; Rev 3:3 uses the image of the thief that the letters use of the final coming (1 Thess 5:2). Whether those comings are the final coming or a related use is kept open within the unit, for the concept study.
+
+**Change to the list.** None by division. The Open disagreement (j)(2) records that the two entries are one concept for the coming to judge and repay, and that the conditional comings to the churches (Rev 2:5, 16; 3:3) are kept open.
+
+### U0542: "the day" of Romans 13 and the day of Christ
+
+**Question.** Whether "the day" of Rom 13:12, set in a figure of night and day, is the day of Christ of Philippians, within g10.E32.
+
+**Entries and records.** Rom.P3.concept.20 and Phil.P3.C.002 (g10.E32). The question is g10's own.
+
+**Options and support.** One: both letters set the conduct of believers toward that day (Rom 13:13; Phil 1:10) and speak of its nearness (Rom 13:11-12; Phil 4:5, if that is meant). Two: Romans names it "the day" and ties it to salvation drawing nearer, and its record relates it to the day of judgement (2:16).
+
+**Decision and reason.** One concept. Paul uses in Rom 13:11-13 the figure that he uses in 1 Thess 5:2-8 of "the day of the Lord": night and day, sleep and waking, drunkenness put away, armour put on, walking as in the day («ἡ νὺξ προέκοψεν, ἡ δὲ ἡμέρα ἤγγικεν ... ἐνδυσώμεθα δὲ τὰ ὅπλα τοῦ φωτός. ὡς ἐν ἡμέρᾳ εὐσχημόνως περιπατήσωμεν, μὴ κώμοις καὶ μέθαις»; 1 Thess 5:5-8 «υἱοὶ ἡμέρας ... οἱ μεθυσκόμενοι ... ἐνδυσάμενοι θώρακα»). The same author's figure names the same day, the day of the Lord, which is the day of Christ of Phil 1:10. Whether Phil 4:5 speaks of the day remains undecided in its book record and is not decided here.
+
+**Change to the list.** None.
