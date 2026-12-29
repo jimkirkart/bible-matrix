@@ -475,3 +475,147 @@ The Open disagreements of the fifty units U0529-U0578 were read in full in the l
 **Decision and reason.** One concept. Paul uses in Rom 13:11-13 the figure that he uses in 1 Thess 5:2-8 of "the day of the Lord": night and day, sleep and waking, drunkenness put away, armour put on, walking as in the day («ἡ νὺξ προέκοψεν, ἡ δὲ ἡμέρα ἤγγικεν ... ἐνδυσώμεθα δὲ τὰ ὅπλα τοῦ φωτός. ὡς ἐν ἡμέρᾳ εὐσχημόνως περιπατήσωμεν, μὴ κώμοις καὶ μέθαις»; 1 Thess 5:5-8 «υἱοὶ ἡμέρας ... οἱ μεθυσκόμενοι ... ἐνδυσάμενοι θώρακα»). The same author's figure names the same day, the day of the Lord, which is the day of Christ of Phil 1:10. Whether Phil 4:5 speaks of the day remains undecided in its book record and is not decided here.
 
 **Change to the list.** None.
+
+### U0544: election taken apart from the sojourners
+
+**Question.** Whether U0544 holds the election of God's people as part of one concept with their sojourning among the nations, or whether election is a concept of its own to be taken out of this unit.
+
+**Entries and records.** U0544 (The chosen in the dispersion); its 1 Peter record (1 Pet 1:1-2; 2:9-11); U0584 (The calling of God ... according to election), which already holds election as a concept.
+
+**Options and support.** One: 1 Peter joins the two words in one address, «ἐκλεκτοῖς παρεπιδήμοις διασπορᾶς» (1:1), and again in 2:9-11, a chosen race who are sojourners and exiles. Two: election is God's act by foreknowledge (1:2) and stands in its own unit; sojourning is the condition of the people.
+
+**Decision and reason.** One concept as the unit now stands, with election held in its own unit as well. Peter speaks of one people under one address, chosen and sojourning, and the unit is defined by that people, not by the act of choosing. The act of choosing «κατὰ πρόγνωσιν θεοῦ πατρός» (1:2) is the concept of U0584 and its kin; U0544 is related to it and does not take its place.
+
+**Change to the list.** None. A relation, U0544 related to U0584 (election of the same people), may be recorded.
+
+### U0547: the living hope and the inheritance (1 Peter 1:3-4)
+
+**Question.** Whether the living hope to which believers are begotten and the inheritance kept in heaven are one concept in 1 Peter, or whether the hope belongs to U0595 apart from the inheritance.
+
+**Entries and records.** U0547; U0595 (Hope); the 1 Peter records of hope and inheritance; 1 Pet 1:3-4.
+
+**Options and support.** One: the two stand as twin goals of one begetting. Two: hope is a concept of its own (U0595), and the inheritance its object.
+
+**Decision and reason.** One, as far as 1 Pet 1:3-4 goes, and overlapping with U0595. The two phrases are set side by side under one verb, «ἀναγεννήσας ἡμᾶς εἰς ἐλπίδα ζῶσαν ... εἰς κληρονομίαν ἄφθαρτον», so that the hope is the hope of this inheritance kept «ἐν οὐρανοῖς εἰς ὑμᾶς». That joins them at this place without making hope as such the same concept as inheritance; U0595 keeps hope as its own concept.
+
+**Change to the list.** None. The overlap of U0547 and U0595 at 1 Pet 1:3-4 may be recorded.
+
+### U0547 and U0580: inheriting eternal life
+
+**Question.** Whether "inheriting eternal life" belongs to the concept of inheritance (U0547) or to eternal life (U0580), or whether the two units are one.
+
+**Entries and records.** U0547; U0580; Luke 10:25; 18:18; Titus 3:7.
+
+**Options and support.** One: the phrase joins the two words. Two: inheritance is the heir's portion by promise; eternal life is life in the age to come, also possessed now.
+
+**Decision and reason.** Two concepts, overlapping. Luke uses one phrase twice, «τί ποιήσας ζωὴν αἰώνιον κληρονομήσω» (10:25; 18:18), and Titus 3:7 says «κληρονόμοι γενηθῶμεν κατ' ἐλπίδα ζωῆς αἰωνίου». Life is there the thing inherited. But each concept stands elsewhere without the other: life possessed now (U0580) and inheritance of land, kingdom and salvation (U0547). The phrase is where they meet.
+
+**Change to the list.** None. The overlap at Luke 10:25; 18:18; Titus 3:7 may be recorded.
+
+### U0547: God's own inheritance (Ephesians 1:11, 14, 18)
+
+**Question.** Whether the inheritance that is God's in the saints (Eph 1:18), and the sense of «ἐκληρώθημεν» (1:11), belong within U0547 (the heirs' inheritance) or are a distinct concept of God's own portion.
+
+**Entries and records.** U0547; the Ephesians record; Eph 1:11, 14, 18; Col 1:12.
+
+**Options and support.** Within: 1:14 speaks of «τῆς κληρονομίας ἡμῶν», the believers' inheritance, of which the Spirit is the pledge. Distinct: 1:18 «τῆς κληρονομίας αὐτοῦ ἐν τοῖς ἁγίοις» may mean God's inheritance which is the saints (as Israel is the Lord's portion, Deut 32:9), and «ἐκληρώθημεν» may mean "we were made his portion" or "we obtained a portion".
+
+**Decision and reason.** Kept open. The genitive «αὐτοῦ» in 1:18 can be God's inheritance or the inheritance he gives, and «ἐκληρώθημεν» bears both senses; Col 1:12 («τὴν μερίδα τοῦ κλήρου τῶν ἁγίων») speaks of the saints' share and does not settle Ephesians. The text does not decide.
+
+**Change to the list.** None.
+
+### U0548: the kingdom in the letters and the kingdom in Matthew
+
+**Question.** Whether the kingdom of God in the letters (Rom 14:17; Eph 5:5; Col 4:11) is the same concept as the kingdom of God and of heaven in the Gospels, chiefly Matthew.
+
+**Entries and records.** U0548 and its merged records; Rom 14:17; Eph 5:5; Col 4:11; Matthew's records.
+
+**Options and support.** One: the same name, and the same matters (entering, inheriting, belonging). Two: the letters speak of it as present righteousness, peace and joy, and Matthew of a kingdom near and coming.
+
+**Decision and reason.** One concept. The letters use the Gospels' language of inheriting it (Eph 5:5 «κληρονομίαν ἐν τῇ βασιλείᾳ»; 1 Cor 6:9-10; Gal 5:21) and of what it is and is not (Rom 14:17 «οὐ γάρ ἐστιν ἡ βασιλεία τοῦ θεοῦ βρῶσις καὶ πόσις»), as Matthew speaks of those who will and will not enter. Present and coming aspects stand in both bodies of writing and do not make two concepts.
+
+**Change to the list.** None; the records stay where merged.
+
+### U0548: the kingdom of Christ and the kingdom of God
+
+**Question.** Whether the kingdom named as Christ's is one concept with the kingdom of God within U0548.
+
+**Entries and records.** U0548 (g09 entry 24); 1 Cor 15:24; Eph 5:5; Rev 11:15; Col 1:13.
+
+**Options and support.** One: Eph 5:5 names one kingdom «τοῦ Χριστοῦ καὶ θεοῦ», and Rev 11:15 «τοῦ κυρίου ἡμῶν καὶ τοῦ χριστοῦ αὐτοῦ». Two: 1 Cor 15:24 speaks of the Son handing the kingdom over to the Father, which marks a reign of Christ distinct in time.
+
+**Decision and reason.** One concept. Eph 5:5 binds both names under one article, and Rev 11:15 one kingdom of the Lord and his Christ. 1 Cor 15:24 speaks of the same kingdom handed over («παραδιδῷ τὴν βασιλείαν τῷ θεῷ καὶ πατρί»), not of another. Whether the kingdom of the Son as a stage is to stand as a narrower concept (U0912) belongs to another share and is not decided here.
+
+**Change to the list.** None.
+
+### U0550: salvation as present and as coming
+
+**Question.** Whether salvation now received and salvation at the end are one concept in U0550 or two.
+
+**Entries and records.** U0550; Heb 2:3; 9:28; Luke 13:23; 1 Pet 1:5, 9.
+
+**Options and support.** One: the same word for both, and both from God. Two: Heb 9:28 sets salvation at the second appearing, while 2:3 speaks of a salvation already spoken by the Lord.
+
+**Decision and reason.** One concept. Hebrews uses one word in both places, «τηλικαύτης ... σωτηρίας» (2:3) and «ἐκ δευτέρου ... εἰς σωτηρίαν» (9:28), and speaks of the same salvation, proclaimed and awaited. Luke 13:23 («εἰ ὀλίγοι οἱ σῳζόμενοι») asks of the same. The time aspects are features of one concept.
+
+**Change to the list.** None.
+
+### U0550: bodily saving and rescue
+
+**Question.** Whether the healing or rescue spoken of with σῴζω belongs within U0550.
+
+**Entries and records.** U0550; Luke 7:50; 8:48; Acts 4:9-12; 27:31.
+
+**Options and support.** Within: the same verb, and in some places the text joins healing with salvation. Outside: in other places σῴζω means only bodily safety.
+
+**Decision and reason.** Within where the text joins them, outside where it does not. Luke uses the same words to the forgiven woman (7:50) and to the healed woman (8:48), «ἡ πίστις σου σέσωκέν σε· πορεύου εἰς εἰρήνην»; and Peter passes in Acts 4:9-12 from the man who «σέσωσται» to «οὐκ ἔστιν ἐν ἄλλῳ οὐδενὶ ἡ σωτηρία». At Acts 27:31 «σωθῆναι» means safety from shipwreck, with nothing to join it to God's salvation; such places stand outside.
+
+**Change to the list.** None to the unit; Acts 27:31 and places like it are not to be counted among its passages.
+
+### U0550 and U0659: God the Saviour and God who keeps
+
+**Question.** Whether U0659 (God the only Saviour, able to keep and to present blameless) is one concept with U0550 (Salvation from God, and God our Saviour).
+
+**Entries and records.** U0550; U0659; Jude 3, 24-25.
+
+**Options and support.** One: both name God as Saviour, and Jude speaks of "our common salvation" (3) and of "the only God our Saviour" (25). Two: U0659 is defined by God's keeping and presenting, and by the doxology.
+
+**Decision and reason.** Two concepts, overlapping at Jude 3 and 25. U0659 is defined by the act of keeping from stumbling and presenting blameless (Jude 24), which Jude ascribes to the Saviour; U0550 is the wider concept of salvation. The title "Saviour" is shared, and the place is shared, but the idea of U0659 is narrower.
+
+**Change to the list.** None; U0659 beneath or related to U0550 may be recorded.
+
+### U0551: faith in James and in Luke
+
+**Question.** Whether the faith of James and the faith of Luke are one concept.
+
+**Entries and records.** U0551; Jas 2:14, 18; 5:15; Luke 5:20; 7:50.
+
+**Options and support.** One: both speak of a faith that saves and a faith that is seen. Two: James argues against a faith without works, and Luke speaks of the faith of those who come to Jesus.
+
+**Decision and reason.** One concept. James asks «μὴ δύναται ἡ πίστις σῶσαι αὐτόν» (2:14) and says «ἡ εὐχὴ τῆς πίστεως σώσει τὸν κάμνοντα» (5:15); Luke has «ἡ πίστις σου σέσωκέν σε» (7:50). In Luke 5:20 Jesus "sees their faith" in what they do, as James says «δείξω σοι ἐκ τῶν ἔργων μου τὴν πίστιν» (2:18). The same faith toward God is in view.
+
+**Change to the list.** None.
+
+### U0551: faith in James and in Galatians
+
+**Question.** Whether faith in James and faith in Galatians are one concept.
+
+**Entries and records.** U0551; Jas 2:14-26; Gal 2:16; 3:6; 5:6; the recorded dispute H-Jas-03.
+
+**Options and support.** One: both speak of believing God, both cite Gen 15:6 of Abraham. Two: James sets faith with works and Galatians faith apart from works of the law.
+
+**Decision and reason.** One concept. Both authors take up the same verse of Abraham, «ἐπίστευσεν ... τῷ θεῷ» (Jas 2:23; Gal 3:6), and both speak of believing God as the thing reckoned. What faith is joined to, works in James and «πίστις δι' ἀγάπης ἐνεργουμένη» in Gal 5:6, is a question of the concept's relations and of the dispute about justification, which stays recorded as it is.
+
+**Change to the list.** None; dispute H-Jas-03 stays as recorded.
+
+### U0551 and U0647: "the faith" held and departed from
+
+**Question.** Whether "the faith" as what is held, kept, contended for and departed from (U0647) belongs within U0551 (believing) or is a distinct concept.
+
+**Entries and records.** U0551; U0647 (The faith once delivered) and its open disagreement (c); g11 entry 014; 1 Tim 1:16, 19; 3:16; 4:1; Jude 3.
+
+**Options and support.** Within: 1 Timothy uses the same word of the act and of the thing held (1:19 «ἔχων πίστιν ... περὶ τὴν πίστιν ἐναυάγησαν»). Distinct: the article, and the verbs of handing over, holding and losing.
+
+**Decision and reason.** Two concepts, related. Jude 3 speaks of «τῇ ἅπαξ παραδοθείσῃ τοῖς ἁγίοις πίστει»: a thing handed over once to the saints, to be contended for. That is said of something received and passed on, not of the act of believing, which is each one's own. 1 Tim 1:19 sets the two side by side: holding faith, some made shipwreck «περὶ τὴν πίστιν». The same word serves both, but the authors speak of two things.
+
+**Change to the list.** None; U0647 stays its own unit, related to U0551.
