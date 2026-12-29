@@ -758,3 +758,95 @@ Deuteronomy records gathered into earlier entries: Deut.ho.1 (r01-016), Deut.ho.
 - **Books and records.** Deuteronomy: Deut.ho.26 (entries on Joshua, Judges, 1 Samuel, 2 Kings, Nehemiah, Psalms, Jeremiah, Ezekiel, Hosea, Malachi; links.jsonl, action "removed (points to a later book)"). Habakkuk: H-Hab-15 (entries on Jeremiah (5), Daniel (3), Lamentations (1), Acts (1)).
 - **Positions.** Each entry proposes a link from the later passage to the earlier book, with wording at both ends; the analyst's judgement is given in each entry, and the later analyst decides.
 - **What would settle it.** The analysts of the later books, in Pass 3 or in the recursive re-reading. Nothing is for the council unless an entry is disputed.
+
+---
+
+## Joshua
+
+Joshua records gathered into earlier entries: Josh.P3.handed.1 (r01-003), Josh.P3.handed.4 (r01-016), Josh.P3.handed.10 (r01-006).
+
+### r01-108. "The reproach of Egypt" rolled away at Gilgal (Josh 5:9)
+
+- **Books and records.** Joshua: Josh.P3.handed.2; synopsis Josh.5.2b; Josh.P3.corr.2. Gen 34:14; Exod 32:12; Num 14:13-16; Deut 9:28.
+- **Positions.** «חֶרְפַּת מִצְרַיִם» is (1) the reproach of uncircumcision, which 5:2-8 has just removed (Gen 34:14 calls the uncircumcised state «חֶרְפָּה»); or (2) the Egyptians' taunt that YHWH brought Israel out only to kill them in the wilderness (Exod 32:12; Num 14:13-16; Deut 9:28), removed now that the people are in the land. The synopsis is written without choosing; the word play on «גַּלּוֹתִי» and Gilgal is the narrator's.
+- **What would settle it.** The concept council on reproach and shame, and on circumcision.
+
+### r01-109. The first-person ketiv forms of Josh 5:1, 6 and the notice of 19:47, as they bear on the date or narrator of Joshua
+
+- **Books and records.** Joshua: Josh.P3.handed.3; reference of facts (date of Joshua). Judg 18:27-29. See r01-114 for the direction of 19:47 and Judg 18.
+- **Positions.** The ketiv «עברנו» (5:1, "until we crossed"; the qere «עָבְרָם» removes it) and «לָתֶת לָנוּ» (5:6) put the narrator among those who crossed. 19:47 tells briefly what Judg 18 tells at length; if it depends on Judges, the notice is later than the events of Judges. The analyst holds that neither settles the date by itself and has not built on them.
+- **What would settle it.** Whoever keeps the reference of facts, with the Judges analyst (on the direction of 19:47 and Judg 18); the council rule on ketiv and qere (r01-033).
+
+### r01-110. Places where the Greek (Rahlfs) differs from the Hebrew edition in Joshua, Judges and 1 Samuel, and how the matrix records them
+
+- **Books and records.** Joshua: Josh.P3.handed.5; Josh.P3.ref.24. Judges: Judg.P3.H15 (Judg.2.1b, Judg.2.4a, Judg.P3.S16); Judg.P3.H16 (Judg.1.17a, Judg.1.19a, Judg.3.3a). 1 Samuel: 1Sam.ho.13 (1Sam.ws.7, ws.17, ws.4; 1Sam.corr.8). Related and entered apart: r01-112 (the Bethlehem district of Josh 15:59a), r01-125 (Judg 18:30), r01-087 (Num 24:7), r01-241 (Nahum), r01-265 (Joel), r01-284 (Zephaniah).
+- **The places.** Joshua: Rahlfs reads Shiloh at 24:1 and 24:25 where the Hebrew has Shechem; at 6:18 «μήποτε ἐνθυμηθέντες», which points to a Hebrew «תחמדו» where the Hebrew has «תַּחֲרִימוּ»; it places Hebrew 8:30-35 after 9:2 (as 9:2a-f), with «δευτερονόμιον» for «מִשְׁנֵה תּוֹרַת מֹשֶׁה»; it has "twelve kings" at 24:12 for «שְׁנֵי מַלְכֵי הָאֱמֹרִי»; at 3:16 it names no Adam and reads Kariathiarim; it lacks 10:15 and 10:43; it calls Rahab «πόρνη» (2:1). Judges: Rahlfs B and A add to Bochim (2:1) «καὶ ἐπὶ Βαιθηλ καὶ ἐπὶ τὸν οἶκον Ισραηλ» (compare Gen 35:8, «אַלּוֹן בָּכוּת» below Bethel; Judg 20:26; 21:2); at 1:18 the Hebrew has Judah take Gaza, Ashkelon and Ekron and the Greek has it not take them (the tension with 1:19 and 3:3 is in the Hebrew itself). 1 Samuel: the Greek lacks «נֵצַח יִשְׂרָאֵל» at 15:29, differs at 3:13 (cursing God) and 10:12 ("his father"), and lacks 18:10-11; it lacks much of 17:12-31 and 17:55-18:5 (r01-134).
+- **Positions.** All three analysts follow the Hebrew edition and record the Greek as a witness to how the words were understood, without adopting it. The Judges analyst does not use the Bochim addition and reads the Hebrew at 1:18.
+- **What would settle it.** A council ruling on the use of the Greek where it differs from the edition (1 Samuel); a text-critical judgement at each place (Judges); and whoever is responsible for the text of the matrix, with the analysts of Acts, Hebrews and James, who cite Joshua in Greek (Joshua).
+
+### r01-111. The Reubenite cities of Josh 21:36-37
+
+- **Books and records.** Joshua: Josh.P3.handed.6; synopsis Josh.21.34a. 1 Chr 6:63-64 (Hebrew 6:78-79).
+- **Positions.** The verses stand in the edition used and are read as part of Merari's twelve towns, which the count of 21:40 needs. Many Masoretic manuscripts, and on report the Leningrad Codex itself, lack them or carry them in the margin; 1 Chr 6 has them.
+- **What would settle it.** A reading of the BHS or BHQ apparatus by whoever is responsible for the text of the matrix. **Citation needed:** the BHS or BHQ apparatus (not available to the analyst).
+
+### r01-112. The district of Bethlehem in the Greek of Josh 15:59a, and Mic 5:1
+
+- **Books and records.** Joshua: Josh.P3.handed.7; Josh.15.20b; Josh.P3.corr.10. Related: r01-248 (the sense of Mic 5:1).
+- **Positions.** Rahlfs has after 15:59 a further district of eleven towns, among them Bethlehem (Θεκω, Εφραθα, that is Βαιθλεεμ), which the Hebrew lacks; the Hebrew count of districts in Judah's hill country lacks one, and the Greek supplies it. The absence of Bethlehem from Judah's towns in the Hebrew bears on Mic 5:1 and on the place of Bethlehem in the book; the analyst has not built on it.
+- **What would settle it.** Whoever is responsible for the text of the matrix; the Micah analyst (who did not take it up in his handed-on records).
+
+### r01-113. "All the land" taken (Josh 10:40; 11:16, 23; 21:43-45) and "the land that remains" (13:1-7 and the notices of failure)
+
+- **Books and records.** Joshua: Josh.P3.handed.8; Josh.11.23, Josh.13.1, Josh.21.43, Josh.23.4-5; Josh.P3.corr.6. Exod 23:29-30; Deut 7:22; Judg 1-2. Related: r01-124 (Jerusalem in Judg 1:8, 21).
+- **Positions.** The book sets the statements side by side: 11:23 «וַיִּקַּח יְהוֹשֻׁעַ אֶת־כָּל־הָאָרֶץ» and 13:1 «וְהָאָרֶץ נִשְׁאֲרָה הַרְבֵּה־מְאֹד לְרִשְׁתָּהּ» (also 15:63; 16:10; 17:12-13; 18:3; 23:4-5, 12-13). Exod 23:29-30 and Deut 7:22 ("little by little") give one ground for both; 23:12-13 makes the remaining nations a test and a snare. Recorded, not harmonised.
+- **What would settle it.** The concept council on the gift of the land and on dispossession; the Judges analyst.
+
+### r01-114. The direction of the parallels between Joshua and Judges (and between Joshua 21 and 1 Chronicles 6)
+
+- **Books and records.** Joshua: Josh.P3.handed.9 (Josh 15:13-19 / Judg 1:10-15; 15:63 / Judg 1:21; 16:10 / Judg 1:29; 17:11-13 / Judg 1:27-28; 19:47 / Judg 18; 24:28-31 / Judg 2:6-9; Josh 21 / 1 Chr 6:39-66). Judges: Judg.P3.H06 (Judg.18.27a>L1, held; the capture of Laish/Leshem). Related: r01-109.
+- **Positions.** (1) Judges (and Chronicles) are later, and the links run from them to Joshua (the Joshua analyst; the Judges analyst takes Judges as later in general, 1:1; 2:6-9). (2) At Josh 19:47 Joshua may be the one that adds a note about a later event, and Judg 18 the earlier account (the Judges analyst, who holds the link as a parallel account): 19:47 is a short notice within the allotments, and Judges tells the event at length and sets it in the early days (18:30; 20:28). At 15:63 Judah cannot drive out the Jebusites where Judg 1:21 has Benjamin; the wording alone does not show which text depends on which. The Joshua analyst removed one duplicate link (21.9b>L1) that pointed from Joshua to 1 Chr 6.
+- **What would settle it.** A joint judgement of the Joshua and Judges analysts on whether Josh 19:47 takes up Judg 18; the link family, with the 1 Chronicles analyst.
+
+### r01-115. Whether the Rahab of Matt 1:5 is the Rahab of Joshua 2 and 6
+
+- **Books and records.** Joshua: Josh.P3.handed.11; matthew/queue.jsonl. Matt 1:5; Heb 11:31; Jas 2:25; Ruth 4:20-21; 1 Chr 2:11.
+- **Positions.** Matthew spells «Ῥαχάβ», while Heb 11:31 and Jas 2:25 spell «Ῥαάβ», the spelling of Rahlfs Joshua; no Old Testament text marries Rahab to Salmon. The analyst queued the link on Matthew as probable and leaves the identification to the Matthew analyst.
+- **What would settle it.** The Matthew analyst (not handed on by Matthew).
+
+### r01-116. "As at the valley in Gibeon" (Isa 28:21): Joshua's battle or David's
+
+- **Books and records.** Joshua: Josh.P3.handed.12; isaiah/queue.jsonl. Isaiah: Isa.P3.H11; links.jsonl Isa.28.14a>P3-L2.
+- **Positions.** Isa 28:21 «כְּהַר־פְּרָצִים ... כְּעֵמֶק בְּגִבְעוֹן». (1) David's victory over the Philistines: the same verse names «הַר־פְּרָצִים», which is David's battle (2 Sam 5:20), and 1 Chr 14:16 has David strike the Philistines "from Gibeon" (2 Sam 5:25 reads Geba). (2) Joshua's battle at Gibeon (Josh 10:10-14): the word "valley" and YHWH's own fighting. The Joshua analyst queued both far ends on Isaiah; the Isaiah analyst accepts the link to Josh 10:10 with the uncertainty recorded.
+- **What would settle it.** The link families for the battles of YHWH.
+
+### r01-117. Heb 13:5: Josh 1:5 or Deut 31:6, 8
+
+- **Books and records.** Joshua: Josh.P3.handed.13. Outside this set: Heb.P3.H.015 (the form of Heb 13:5). Deut 31:6, 8; Gen 28:15; 1 Chr 28:20.
+- **Positions.** The promise is given to Joshua in Josh 1:5 («לֹא אַרְפְּךָ וְלֹא אֶעֶזְבֶךָּ») and Deut 31:8, and to the people in Deut 31:6. Hebrews applies it to its readers in the second person singular, which fits Josh 1:5 and Deut 31:8 better (the Joshua analyst). The Greek of Heb 13:5 («οὐ μή σε ἀνῶ» ... «οὐ μή σε ἐγκαταλίπω») matches no Rahlfs text word for word; it combines the two verbs of Deut 31:6 in the first person, as in Gen 28:15 and the Hebrew of Josh 1:5, and Philo, De confusione linguarum 166, is reported to have the same form (the Hebrews analyst).
+- **What would settle it.** The Hebrews analyst and the link family. **Citation needed:** the Greek text of Philo, Conf. 166 (not in the library).
+
+### r01-118. Jabin king of Hazor (Judg 4) and the Jabin whom Joshua killed (Josh 11)
+
+- **Books and records.** Joshua: Josh.P3.handed.14. Judges: Judg.P3.H07; Judg.4.1a; Judg.P3.R14. Ps 83:10.
+- **Positions.** Joshua records the death of Jabin and the burning of Hazor (Josh 11:1, 10-11); Judg 4:2 has «יָבִין מֶלֶךְ־כְּנַעַן אֲשֶׁר מָלַךְ בְּחָצוֹר». Both analysts note that a second king of the same name or title, or a rebuilt city, would explain it, and that the text does not say so.
+- **What would settle it.** Historical sources outside Scripture, or the analysts' joint judgement. **Citation needed** (Judges record).
+
+### r01-119. Othniel or Kenaz the brother of Caleb (Josh 15:17)
+
+- **Books and records.** Joshua: Josh.P3.handed.15. Judg 1:13; 3:9; Josh 14:6.
+- **Positions.** «עָתְנִיאֵל בֶּן־קְנַז אֲחִי כָלֵב» allows either (1) Othniel or (2) Kenaz as Caleb's brother; Caleb is "the Kenizzite" (14:6). The analyst writes the text as it stands and does not decide.
+- **What would settle it.** The Judges analyst; the referent records of Caleb's family.
+
+### r01-120. Gen 48:22 "with my sword and my bow" and Josh 24:12 "not with your sword or your bow"
+
+- **Books and records.** Joshua: Josh.P3.handed.16. Gen 48:22; Josh 24:32; Ps 44:4.
+- **Positions.** The same pair of weapons appears with a negation («לֹא בְחַרְבְּךָ וְלֹא בְקַשְׁתֶּךָ»), and 24:32 buries Joseph at Shechem, the portion («שְׁכֶם») of Gen 48:22. The analyst holds it as possible and has not made it a link; Ps 44:4 says the same as 24:12 without the pair.
+- **What would settle it.** The link family.
+
+### r01-121. Links in earlier books that point to later books
+
+- **Books and records.** Joshua: Josh.P3.handed.17 (Deut.34.9a, Deut.2.24a, Deut.4.44b, Deut.3.12b, Deut.1.22a, Deut.4.37a, Lev.23.9a, all pointing to Joshua). Ruth: H-Ruth-06 (Lev.19.9a, Lev.25.25a (two), Deut.24.19a, pointing to Ruth). Obadiah: Obad.P3.H04 (Ps.22.28a>L0, which points from Psalm 22 to Obad 1:21). Outside this set, records of other books that name links held by books of this set: Neh.ho.2 (Lev.25.39a, Deut.28.45a, Deut.29.1b, Dan.9.3a, Dan.9.11b, Dan.9.15a to Nehemiah, and one false link, Obad.1.19a); H-Esth-03 (Dan.6.6a>L0, Dan.6.15a>L0 to Esther); 1Chr.handon.13 (Job.2.1a>L2 to 1 Chr 21:1). Outside this set, the same matter in other books: Titus.handon.6; 2Tim.P3.H08. Related and entered apart: r01-154 (H-Ruth-04: a Job link to Ruth that rests on a shared idiom) and r01-205 (Jonah and the inbound links of 1-2 Kings).
+- **Positions.** A link points from the later text to the earlier. Each of these links is held at the earlier end and points to a later book. The analysts of the later books hold that the relations, where they hold, stand at the later end (Ruth: Ruth.2.14b>L0, Ruth.4.3a>L0 completed, Deut 24:19 an observation; Nehemiah: completed or added; Obadiah: Obad.P3.L.new01), and that the links at the earlier end should be removed or reversed. Esther judges the Daniel links a shared custom (a law of Media and Persia not altered), not a link. 1 Chronicles judges the Job link an observation at most. None wrote to the earlier book's queue, because their briefs direct queue entries only to later books.
+- **What would settle it.** The analysts of the earlier books (Leviticus, Deuteronomy, Psalms, Job, Daniel, Obadiah), the link family, or the recursive re-reading. The Psalms analyst has finished, so the Obadiah analyst names the re-reading of Psalms.
+- **Changes requested.** Remove or reverse at the earlier end: Deut.34.9a, Deut.2.24a, Deut.4.44b, Deut.3.12b, Deut.1.22a, Deut.4.37a, Lev.23.9a (to Joshua); Lev.19.9a, Lev.25.25a (two links), Deut.24.19a (to Ruth); Ps.22.28a>L0 (to Obadiah); and, from the records outside this set, Lev.25.39a, Deut.28.45a, Deut.29.1b, Dan.9.3a, Dan.9.11b, Dan.9.15a, Obad.1.19a (to Nehemiah), Dan.6.6a>L0, Dan.6.15a>L0 (to Esther), Job.2.1a>L2 (to 1 Chronicles).
