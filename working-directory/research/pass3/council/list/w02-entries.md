@@ -704,12 +704,12 @@ These entries are written from the units in `batch-w02.json`, in the order of th
 
 ### U0102. Waiting and hoping for YHWH and for what he has spoken
 
-1. **Name**: "Wait for YHWH" (קַוֵּה אֶל־יְהוָה, Ps 27:14); "my soul waits, and in his word I hope" (קִוְּתָה נַפְשִׁי וְלִדְבָרוֹ הוֹחָלְתִּי, Ps 130:5); "blessed are all who wait for him" (אַשְׁרֵי כָּל־חוֹכֵי לוֹ, Isa 30:18); "if it delays, wait for it, for it will surely come" (אִם־יִתְמַהְמָהּ חַכֵּה־לוֹ כִּי־בֹא יָבֹא, Hab 2:3); "it is good that one should hope and wait in silence for the salvation of YHWH" (Lam 3:26).
+1. **Name**: "Wait for YHWH" (קַוֵּה אֶל־יְהוָה, Ps 27:14); "my soul doth wait, and in his word do I hope" (קִוְּתָה נַפְשִׁי וְלִדְבָרוֹ הוֹחָלְתִּי, Ps 130:5); "blessed are all they that wait for him" (אַשְׁרֵי כָּל־חוֹכֵי לוֹ, Isa 30:18); "though it tarry, wait for it; because it will surely come" (אִם־יִתְמַהְמָהּ חַכֵּה־לוֹ כִּי־בֹא יָבֹא, Hab 2:3); "it is good that a man should both hope and quietly wait for the salvation of YHWH" (Lam 3:26).
 2. **Description**: The patient, expectant reliance on YHWH and on the word he has given for a deliverance that has not yet come, held through the time when he hides his face and the fulfilment delays, in silence and without fretting, without forcing it and without giving it up, is the posture of the one who prays, of the prophet and of Israel, recovered by remembering YHWH's steadfast love, with the promise that those who wait for him will not be put to shame.
 3. **Original terms**: qiwwâ (קִוָּה, wait, hope, Ps 25:3, 5; 27:14; 37:9, 34; 40:2; 130:5; Lam 3:25; qōwê YHWH, those who wait for YHWH, Isa 40:31); yiḥēl / hôḥîl (יִחֵל / הוֹחִיל, hope, wait, Ps 31:25; 33:18, 22; 130:5, 7; 131:3; Lam 3:21, 24, 26); ḥikkâ (חִכָּה, wait: ḥôḵê lô, those who wait for him, Isa 30:18; ḥakkēh-lô, wait for it, Hab 2:3); dûmiyyâ (דּוּמִיָּה, silence, Ps 62:2); dûmām (דּוּמָם, in silence, Lam 3:26); dôm laYHWH wəhiṯḥôlēl lô (דּוֹם לַיהוָה וְהִתְחוֹלֵל לוֹ, be still before YHWH and wait for him, Ps 37:7); ʾal-tiṯḥar (אַל־תִּתְחַר, do not fret, Ps 37:1, 7-8); yaḥēl yiśrāʾēl ʾel-YHWH (יַחֵל יִשְׂרָאֵל אֶל־יְהוָה, O Israel, hope in YHWH, Ps 130:7; 131:3); waʾăṣappeh (וַאֲצַפֶּה, and I will watch, Hab 2:1); ʾānûaḥ (אָנוּחַ, I will rest, wait quietly, Hab 3:16); tôḥeleṯ (תּוֹחֶלֶת, hope, expectation, Lam 3:18); təšûʿaṯ YHWH (תְּשׁוּעַת יְהוָה, the salvation of YHWH, Lam 3:26); ḥelqî YHWH (חֶלְקִי יְהוָה, YHWH is my portion, Lam 3:24); tiqwâ (תִּקְוָה, hope, Lam 3:29); zōʾṯ ʾāšîḇ ʾel-libbî ʿal-kēn ʾôḥîl (זֹאת אָשִׁיב אֶל־לִבִּי עַל־כֵּן אוֹחִיל, this I bring back to my heart; therefore I hope, Lam 3:21).
 4. **Includes and excludes**: Includes Ps 25:3, 5, 21; 27:14; 31:25; 33:18-22; 37:7-9, 34; 38:16; 39:8; 40:2; 42:6, 12; 62:2, 6; 69:4; 71:5, 14; 119:43-166; 130:5-7; 131:3; 147:11; Isa 8:17; 25:9; 26:8; 30:18 (YHWH's own waiting to be gracious); 33:2; 40:31; 42:4; 49:23; 51:5; 64:3; Hab 2:1, 3; 3:16; Lam 3:18, 21-26, 29; 4:17 (the vain watching for a nation that could not save). Excludes hope in men or in wealth; taking refuge (U0099); waiting in the plain sense of delay; passive resignation; waiting for a human deliverer; waiting without a word received; YHWH's waiting for fruit from his vineyard (Isa 5:2-7); Jeremiah's "there is hope for your future" (Jer 31:17), held in U0274 as part of the restoration promised. Near it: Gen 49:18 «לִישׁוּעָתְךָ קִוִּיתִי יְהוָה», which no Genesis record compiles; Job 13:15 and 14:14 (in U0009 Sheol, and the hope of redemption from death).
-5. **Belongs to**: none recorded. g05 records G05-101 as related to U0418 YHWH's steadfast love that does not end (Lam 3:21-23 founds the hope on the steadfast love).
-6. **Contains**: U0362 The prophet as watchman (recorded by g04.37); U0447 Bearing YHWH's yoke in silence (recorded by G05-101).
+5. **Belongs to**: None.
+6. **Contains**: U0362 The prophet as watchman [recorded: g04.37, g04.37.1]; U0447 Bearing YHWH's yoke in silence [recorded: G05-101, G05-102].
 7. **Books**: Psalms, Isaiah, Habakkuk, Lamentations.
 8. **Merged records**: Ps.P3.CON20 [g01-103]; Isa.P3.CON11, Hab.P3.concept.2 [g04.37]; Lam.P3.CON09 [G05-101].
 9. **Open disagreements**:
@@ -717,6 +717,7 @@ These entries are written from the units in `batch-w02.json`, in the order of th
    - (from g01-103) Whether Job's hope (Job.P3.concept.10, תִּקְוָה, in U0009) is the same idea: the root is the same (Job 14:7, 19; 17:15), but the Job record defines its concept by hope after death.
    - (from g04.37) None on the merge of the Isaiah and Habakkuk records: the Habakkuk record names Isa 30:18 (the same verb חכה of waiting for YHWH) and Mic 7:7. Habakkuk's waiting is for a word received; Isaiah's record includes waiting for YHWH himself; g04 holds the two one posture toward one God.
    - (from G05-101) Ezek 37:11 «וְאָבְדָה תִקְוָתֵנוּ» and Lam 3:18 «אָבַד נִצְחִי וְתוֹחַלְתִּי» share the words of lost hope; the direction is not shown (Lam.P3.H10), as recorded under G05-053 (U0312 The dead made alive).
+   - (from G05-101) G05-101 names G05-042 (U0418 YHWH's steadfast love that does not end) as related, not as broader: Lam 3:21-23 founds the hope on the steadfast love.
 
 ### U0103. YHWH the shepherd of his people: "YHWH is my shepherd"
 
@@ -724,8 +725,8 @@ These entries are written from the units in `batch-w02.json`, in the order of th
 2. **Description**: YHWH leads, feeds, protects and carries his people and the one who prays, as a shepherd his flock, through Moses and Aaron and through David chosen from the sheepfolds, and Moses prays that YHWH appoint a man over the congregation who will go out and come in before them, and YHWH appoints Joshua by the laying on of hands.
 3. **Original terms**: rōʿeh (רֹעֶה, shepherd, Ps 23:1; 80:2; Num 27:17); nāḥîṯā ḵaṣṣōʾn ʿammeḵā bəyaḏ-mōšeh wəʾahărōn (נָחִיתָ כַצֹּאן עַמֶּךָ בְּיַד־מֹשֶׁה וְאַהֲרֹן, you led your people like a flock by the hand of Moses and Aaron, Ps 77:21); ʾăšer-yēṣēʾ lip̄nêhem waʾăšer yāḇōʾ lip̄nêhem (אֲשֶׁר־יֵצֵא לִפְנֵיהֶם וַאֲשֶׁר יָבֹא לִפְנֵיהֶם, who shall go out and come in before them, Num 27:17); wəsāmaḵtā ʾeṯ-yāḏəḵā ʿālāyw (וְסָמַכְתָּ אֶת־יָדְךָ עָלָיו, lay your hand on him, Num 27:18); ʾĕlōhê hārûḥōṯ ləḵol-bāśār (אֱלֹהֵי הָרוּחֹת לְכָל־בָּשָׂר, God of the spirits of all flesh, Num 27:16).
 4. **Includes and excludes**: Includes Ps 23; 28:9; 74:1; 77:21; 78:52-55, 70-72; 79:13; 80:2; 95:7; 100:3; Num 27:15-23. Excludes shepherd used of human rulers alone, except where YHWH shepherds through them. Near it: Gen 48:15 «הָאֱלֹהִים הָרֹעֶה אֹתִי» and 49:24 «מִשָּׁם רֹעֶה אֶבֶן יִשְׂרָאֵל», which no Genesis record compiles.
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: U0428 The shepherd and the flock: the shepherds who fail, and the shepherd YHWH gives [disputed: G05-063, g06.63; g01-104].
+6. **Contains**: U0189 The king as shepherd and leader of YHWH's people [disputed: g01-104; g02.E090]; U0329 Sheep scattered on the mountains with no one to gather them («נָפֹשׁוּ עַמְּךָ עַל־הֶהָרִים וְאֵין מְקַבֵּץ») [disputed: g04.16; g01-104]; U0342 YHWH King of Israel, shepherd of the gathered flock («מֶלֶךְ יִשְׂרָאֵל יְהוָה בְּקִרְבֵּךְ»; «רְעֵה עַמְּךָ בְשִׁבְטֶךָ») [disputed: g04.27; g01-104].
 7. **Books**: Psalms, Numbers.
 8. **Merged records**: Ps.P3.CON22, Num.P3.C.020 [g01-104].
 9. **Open disagreements**:
@@ -738,12 +739,12 @@ These entries are written from the units in `batch-w02.json`, in the order of th
 
 ### U0104. The stone rejected by the builders, set by YHWH at the head of the corner
 
-1. **Name**: "The stone the builders rejected has become the head of the corner" (אֶבֶן מָאֲסוּ הַבּוֹנִים הָיְתָה לְרֹאשׁ פִּנָּה, Ps 118:22); "the stone rejected by men but chosen and precious with God" (λίθος ... ὑπὸ ἀνθρώπων μὲν ἀποδεδοκιμασμένον παρὰ δὲ θεῷ ἐκλεκτὸν ἔντιμον, 1 Pet 2:4).
+1. **Name**: "The stone the builders rejected has become the head of the corner" (אֶבֶן מָאֲסוּ הַבּוֹנִים הָיְתָה לְרֹאשׁ פִּנָּה, Ps 118:22); "disallowed indeed of men, but chosen of God, and precious" (λίθος ... ὑπὸ ἀνθρώπων μὲν ἀποδεδοκιμασμένον παρὰ δὲ θεῷ ἐκλεκτὸν ἔντιμον, 1 Pet 2:4).
 2. **Description**: The one whom the builders rejected is set by YHWH in the chief place, a work marvellous in the eyes of those who see it, spoken in Psalms in the thanksgiving of one delivered from death at the gate of YHWH's house; 1 Peter reads it of Christ, the living stone rejected by men but chosen and precious with God, joining it to the stone laid in Zion (Isa 28:16) and the stone of stumbling (Isa 8:14), honour to those who believe and a stumbling to those who disobey the word.
 3. **Original terms**: ʾeḇen māʾăsû habbônîm (אֶבֶן מָאֲסוּ הַבּוֹנִים, Ps 118:22); rōʾš pinnâ (רֹאשׁ פִּנָּה, head of the corner); mēʾēt YHWH hāyətâ zōʾt hîʾ nip̄lāʾt bəʿênênû (מֵאֵת יְהוָה הָיְתָה זֹּאת הִיא נִפְלָאת בְּעֵינֵינוּ, 118:23); bārûḵ habbāʾ bəšēm YHWH (בָּרוּךְ הַבָּא בְּשֵׁם יְהוָה, 118:26); λίθος ζῶν (lithos zōn, living stone, 1 Pet 2:4); ἀκρογωνιαῖος (akrogōniaios, cornerstone, 2:6); κεφαλὴ γωνίας (kephalē gōnias, head of the corner, 2:7); λίθος προσκόμματος καὶ πέτρα σκανδάλου (lithos proskommatos kai petra skandalou, stone of stumbling and rock of offence, 2:8); ἀποδοκιμάζω (apodokimazō, reject); ἐκλεκτός (eklektos, chosen); ἔντιμος (entimos, precious).
 4. **Includes and excludes**: Includes Ps 118:17-27 and 1 Pet 2:4-8, with the three stone texts that 1 Peter joins (Isa 28:16; Ps 118:22; Isa 8:14; the stone of stumbling being the LORD of hosts in Isa 8:14). Excludes the building of the temple as such; the stone imagery of YHWH as rock; the hearers as living stones built into a spiritual house (g07.E99, U0583).
-5. **Belongs to**: U0560 The sufferings of the Christ and the glory after them (recorded by g07.E73: the rejection is the builders' verb of Ps 118:22, which the Luke record within g07.E70 joins to the passion, Luke 9:22; 17:25; 20:17; the 1 Peter record places it under no broader concept). g01 records g01-105 as connected to the sufferer answered (g01-083, U0082) and to the king (g01-097, U0096).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0560 The sufferings of the Christ and the glory after them [recorded: g07.E73, g07.E70].
+6. **Contains**: U0357 The stone in Zion [disputed: g04.36.2; g07.E73, g01-105]; U0872 The rejected stone made head of the corner [disputed: g11.095; g07.E73, g01-105].
 7. **Books**: Psalms, 1 Peter.
 8. **Merged records**: Ps.P3.CON23 [g01-105]; 1Pet.P3.concept.10 [g07.E73].
 9. **Open disagreements**:
@@ -755,12 +756,12 @@ These entries are written from the units in `batch-w02.json`, in the order of th
 
 ### U0105. YHWH's rest, and hearing his voice "today"
 
-1. **Name**: "Today, if you hear his voice, do not harden your hearts" (הַיּוֹם אִם־בְּקֹלוֹ תִשְׁמָעוּ אַל־תַּקְשׁוּ לְבַבְכֶם, Ps 95:7-8); "they shall not enter my rest" (אִם־יְבֹאוּן אֶל־מְנוּחָתִי, 95:11).
+1. **Name**: "To day if ye will hear his voice, harden not your heart" (הַיּוֹם אִם־בְּקֹלוֹ תִשְׁמָעוּ אַל־תַּקְשׁוּ לְבַבְכֶם, Ps 95:7-8); "they should not enter into my rest" (אִם־יְבֹאוּן אֶל־מְנוּחָתִי, 95:11).
 2. **Description**: YHWH swore in his anger that the rebellious generation would not enter his rest, and the hearers are summoned to hear his voice today and not harden their hearts as at Meribah and Massah, while Zion is YHWH's own resting place.
 3. **Original terms**: mənûḥâ (מְנוּחָה, rest, resting place, Ps 95:11; 132:8, 14); hayyôm (הַיּוֹם, today, 95:7); ʾal-taqšû ləḇaḇḵem kimrîḇâ kəyôm massâ (אַל־תַּקְשׁוּ לְבַבְכֶם כִּמְרִיבָה כְּיוֹם מַסָּה, 95:8); ʾăšer-nišbaʿtî ḇəʾappî (אֲשֶׁר־נִשְׁבַּעְתִּי בְאַפִּי, which I swore in my anger, 95:11); qûmâ YHWH limnûḥāṯekā (קוּמָה יְהוָה לִמְנוּחָתֶךָ, arise, YHWH, to your resting place, 132:8).
 4. **Includes and excludes**: Includes Ps 95:7-11; 132:8, 14. Excludes rest as mere quiet or sleep (Ps 4:9; 116:7).
-5. **Belongs to**: none recorded.
-6. **Contains**: U0681 'Today': the time in which God's voice is heard (g08.E112) (agreed).
+5. **Belongs to**: None.
+6. **Contains**: U0681 "Today": the time in which God's voice is heard (σήμερον) [agreed].
 7. **Books**: Psalms.
 8. **Merged records**: Ps.P3.CON24 [g01-106].
 9. **Open disagreements**:
@@ -770,30 +771,31 @@ These entries are written from the units in `batch-w02.json`, in the order of th
 
 ### U0106. YHWH sees, searches, tests and weighs the heart
 
-1. **Name**: "YHWH, you have searched me and known me" (יְהוָה חֲקַרְתַּנִי וַתֵּדָע, Ps 139:1); "the righteous God tests hearts and kidneys" (וּבֹחֵן לִבּוֹת וּכְלָיוֹת אֱלֹהִים צַדִּיק, Ps 7:10); "man looks on the eyes, but YHWH looks on the heart" (וַיהוָה יִרְאֶה לַלֵּבָב, 1 Sam 16:7); "YHWH weighs the hearts" (וְתֹכֵן לִבּוֹת יְהוָה, Prov 21:2).
+1. **Name**: "YHWH, thou hast searched me, and known me" (יְהוָה חֲקַרְתַּנִי וַתֵּדָע, Ps 139:1); "the righteous God tests hearts and kidneys" (וּבֹחֵן לִבּוֹת וּכְלָיוֹת אֱלֹהִים צַדִּיק, Ps 7:10); "man looks on the eyes, but YHWH looks on the heart" (וַיהוָה יִרְאֶה לַלֵּבָב, 1 Sam 16:7); "YHWH pondereth the hearts" (וְתֹכֵן לִבּוֹת יְהוָה, Prov 21:2).
 2. **Description**: YHWH looks from heaven on all men, knows the secrets of the heart and tests, searches and weighs the inner man, so that no place is hidden from his presence; he judges a man by his heart and not by his appearance or stature, and chooses for himself a man after his own heart; the man who judges himself pure in his own eyes is judged truly by YHWH and repaid by it; the one who prays asks to be tested, while the wicked deny that God sees.
 3. **Original terms**: bāḥan (בָּחַן, test, Ps 7:10; 11:4-5; 17:3; 26:2; 139:23; bōḥēn libbôṯ, who tests hearts, Prov 17:3); ḥāqar (חָקַר, search, Ps 44:22; 139:1, 23); ṣārap (צָרַף, refine, 17:3; 26:2); nissâ (נִסָּה, test, 26:2 נַסֵּנִי); miššāmayim hibbîṭ YHWH (מִשָּׁמַיִם הִבִּיט יְהוָה, from heaven YHWH looks, 33:13; 14:2); ʾānâ ʾēlēḵ mērûḥekā (אָנָה אֵלֵךְ מֵרוּחֶךָ, where shall I go from your spirit?, 139:7); lōʾ yirʾeh-yāh (לֹא יִרְאֶה־יָּהּ, Yah does not see, 94:7); wa-YHWH yirʾeh lallēḇāḇ (וַיהוָה יִרְאֶה לַלֵּבָב, but YHWH looks on the heart, 1 Sam 16:7); biqqēš YHWH lô ʾîš kilḇāḇô (בִּקֵּשׁ יְהוָה לוֹ אִישׁ כִּלְבָבוֹ, YHWH has sought for himself a man after his heart, 13:14); kaʾăšer bilḇāḇî ûḇənap̄šî yaʿăśeh (כַּאֲשֶׁר בִּלְבָבִי וּבְנַפְשִׁי יַעֲשֶׂה, who will do according to what is in my heart and soul, 2:35); tōḵēn libbôṯ, tōḵēn rûḥôṯ (תֹּכֵן לִבּוֹת, תֹּכֵן רוּחוֹת, who weighs hearts, spirits, Prov 16:2; 21:2; 24:12); ʿênê YHWH (עֵינֵי יְהוָה, the eyes of YHWH, 15:3); lēḇ (לֵב, heart).
 4. **Includes and excludes**: Includes Ps 7:10; 10:11; 11:4-5; 14:2; 17:3; 26:2; 33:13-15; 44:22; 66:10; 94:7-11; 139; 1 Sam 2:35; 9:2; 10:23; 13:14; 16:7, 12; 28:17; Prov 4:23 (the heart as the spring of life to be guarded); 15:3, 11; 16:2 (repeated at 21:2); 17:3; 20:9 (no one can say "I have made my heart clean"); 20:27 (the lamp of YHWH searching the inner man); 24:12 (the weighing joined to repayment). Excludes seeing as a bodily act of men; human discernment of the heart (Eli misjudges Hannah, Eliab is misjudged); a claim that David's heart was sinless; any man's claim to a clean heart (Prov 20:9); judgement by outward appearance. Near it: God's testing of Abraham (Gen 22:1, in U0028), of Israel (Exod 16:4; 20:20, in U0062) and Job's word (Job 23:10 «בְּחָנַנִי כַּזָּהָב», in U0089).
-5. **Belongs to**: none recorded. g02 relates g02.E099 to g02.E097 (U0194 YHWH chooses the least) and g02.E042 (U0155 The heart).
-6. **Contains**: U0251 Man made upright, and no one righteous (recorded by g03-weighs, placed by the council: the record contains "the confession that no heart is clean", Prov 20:9).
+5. **Belongs to**: U0155 The heart before YHWH: circumcised or stubborn, whole or turned [disputed: g01-107, g03 18; G05-031, g02.E099]; U0721 Testing and approval (δοκιμάζω, δόκιμος) [disputed: g09 15; g01-107, g03 18].
+6. **Contains**: U0251 Man made upright, and no one righteous [recorded: g03 18, g03 18.1]; U0721 Testing and approval (δοκιμάζω, δόκιμος) [disputed: g01-107; g09 15].
 7. **Books**: Psalms, 1 Samuel, Proverbs.
 8. **Merged records**: Ps.P3.CON26 [g01-107]; 1Sam.concept.6 [g02.E099]; Prov.P3.concept.9 [g03 18, g03-weighs].
 9. **Open disagreements**:
    - Relation of g01-107 to U0284 (g03-noflight No flight or escape from YHWH). g01 judged "related but distinct": Amos 9:2 «אִם־יַחְתְּרוּ בִשְׁאוֹל מִשָּׁם יָדִי תִקָּחֵם וְאִם־יַעֲלוּ הַשָּׁמַיִם מִשָּׁם אוֹרִידֵם» runs as Ps 139:7-8, but g01-107 is YHWH seeing and testing the heart and g03-noflight the futility of fleeing his presence or judgement; its doubt: Ps 139 joins both, and a reader may take them as one. g03 judged "same idea": Ps 139:7-10 and Amos 9:2-3; Jonah 1:3 «לִבְרֹחַ ... מִלִּפְנֵי יְהוָה», heaven, Sheol and sea, no place to flee from YHWH's presence, which is g01-107's "no place is hidden from his presence"; its doubt: in Ps 139 the impossibility is comfort, in Amos 9:2-4 judgement, and g01-107 is chiefly YHWH searching the heart.
    - Relation to U0155 (G05-031 The heart: turned or whole, stubborn, deceitful, and tested by YHWH). g01 judged g01-107 narrower: G05-031 is the heart in all its states and includes YHWH's testing of it, Jer 17:10 «אֲנִי יְהוָה חֹקֵר לֵב בֹּחֵן כְּלָיוֹת», the words of Ps 7:10; 1 Kgs 8:39. g03 judged g03-weighs narrower: Jer 17:10 «... וְלָתֵת לְאִישׁ כִּדְרָכָיו» joins testing to repayment exactly as Prov 24:12 «הֲלֹא־תֹכֵן לִבּוֹת הוּא־יָבִין ... וְהֵשִׁיב לְאָדָם כְּפָעֳלוֹ», and G05-031 also holds the heart turned, whole, stubborn and deceitful; its doubt: Jer 17:9 «מִי יֵדָעֶנּוּ» answers to Prov 20:9 «מִי־יֹאמַר זִכִּיתִי לִבִּי» (in g03-weighs and in U0251). g05 judged "related but distinct" from both: YHWH who tests the heart and inner parts is the same pair in Jer 17:10 and Ps 7:10, Prov 17:3, and YHWH alone knows the heart (1 Kgs 8:39); its doubt: the testing of the heart is the same idea at both ends, but g01-107 is YHWH's seeing all and G05-031 the heart, each holding the testing as one part; g05 records the overlap rather than a containment, and says the council may judge Jer 17:10 one idea with g03-weighs.
-   - Relation to U0721 (g09 15 Testing and approval, δοκιμάζω, δόκιμος). g01 judged g01-107 broader: 1 Thess 2:4 «θεῷ τῷ δοκιμάζοντι τὰς καρδίας ἡμῶν» is YHWH testing the heart, Ps 7:10; 139:23; 17:3; its doubt: g09 15 also holds believers testing themselves and all things, and g01-107 God seeing all from heaven, so that only God's testing of hearts is shared and "related but distinct" is also defensible. g03 judged g03-weighs "related but distinct": 1 Thess 2:4 is God testing hearts as Prov 17:3 (LXX uses the verb of 1 Thess 2:4 of the metal), while g09 15 is testing and approval of servants and of all things, by God and by believers; its doubt: the part "God tests hearts" is the same idea. g09 judged its own 15 broader than both: God's testing of hearts is its first part (בֹּחֵן לִבּוֹת and δοκιμάζων καρδίας at both ends; also Jer 11:20), and it also holds the testing by believers of all things (1 Thess 5:21) and the proving of their love (2 Cor 8:8); its doubts: its records do not name the Psalm as the source, the wording being the evidence; g03-weighs joins the testing to repayment and to man's claim to a clean heart, while 15 joins it to approval and commendation (2 Cor 10:18). The two members each judged their own entry broader, which cannot both hold.
+   - Relation to U0721 (g09 15 Testing and approval, δοκιμάζω, δόκιμος). g01 judged g01-107 broader: 1 Thess 2:4 «θεῷ τῷ δοκιμάζοντι τὰς καρδίας ἡμῶν» is YHWH testing the heart, Ps 7:10; 139:23; 17:3; its doubt: g09 15 also holds believers testing themselves and all things, and g01-107 God seeing all from heaven, so that only God's testing of hearts is shared and "related but distinct" is also defensible. g03 judged g03-weighs "related but distinct": 1 Thess 2:4 is God testing hearts as Prov 17:3 (LXX uses the verb of 1 Thess 2:4 of the metal), while g09 15 is testing and approval of servants and of all things, by God and by believers; its doubt: the part "God tests hearts" is the same idea. g09 judged its own 15 broader than both: God's testing of hearts is its first part (בֹּחֵן לִבּוֹת and δοκιμάζων καρδίας at both ends; also Jer 11:20), and it also holds the testing by believers of all things (1 Thess 5:21) and the proving of their love (2 Cor 8:8); its doubts: its records do not name the Psalm as the source, the wording being the evidence; g03-weighs joins the testing to repayment and to man's claim to a clean heart, while 15 joins it to approval and commendation (2 Cor 10:18). The two members each judged their own entry broader. Noted by the writer: the two judgements cannot both hold.
    - (from g01-107) Whether God's testing in Genesis, Exodus and Job (named above) belongs here. For: the same verbs, נִסָּה and בָּחַן, with God as subject. Against: the Psalms record defines its concept by God's seeing and knowing the heart; the testing of Abraham and Israel is a test by events, recorded in other concepts by their own analysts.
    - (from g02.E099) None; the sense of «כִּלְבָבוֹ» is in 1 Samuel's word-senses (1Sam.ws.3).
    - Noted by the writer: g02.E099 also holds YHWH's choosing of "a man after his own heart", a choice according to YHWH's will and purpose, which the Psalms and Proverbs entries do not have; the three were joined by agreement on YHWH's looking on the heart, and the unit is not divided, since 1 Sam 16:7 joins the looking on the heart to the choice.
+   - (from g02.E099) g02 relates g02.E099 to g02.E097 (U0194 YHWH chooses the least) and to g02.E042 (U0155 The heart), without placing it beneath either.
 
 ### U0107. Clean and unclean, holy and common, and distinguishing between them
 
-1. **Name**: "To distinguish between the holy and the common, and between the unclean and the clean" (וּלְהַבְדִּיל בֵּין הַקֹּדֶשׁ וּבֵין הַחֹל וּבֵין הַטָּמֵא וּבֵין הַטָּהוֹר, Lev 10:10); "they shall teach my people the difference between the holy and the common, and make them know the difference between the unclean and the clean" (Ezek 44:23).
+1. **Name**: "that ye may put difference between holy and unholy, and between unclean and clean" (וּלְהַבְדִּיל בֵּין הַקֹּדֶשׁ וּבֵין הַחֹל וּבֵין הַטָּמֵא וּבֵין הַטָּהוֹר, Lev 10:10); "they shall teach my people the difference between the holy and profane, and cause them to discern between the unclean and the clean" (Ezek 44:23).
 2. **Description**: The states of clean and unclean touch food, birth, skin disease, mildew, bodily discharges and the dead, spread by contact and are removed by set means and times; the priest distinguishes and teaches the difference between holy and common, unclean and clean, and uncleanness unremoved defiles YHWH's dwelling and brings death; in Ezekiel the priests who made no distinction profaned YHWH's holy things, and in the restored house a wall separates holy and common and the priests teach the distinction again.
 3. **Original terms**: ṭāmēʾ (טָמֵא, unclean); ṭāhôr (טָהוֹר, clean); ṭumʾâ (טֻמְאָה, uncleanness); ləhaḇdîl (לְהַבְדִּיל, to distinguish, Lev 10:10; 11:47; Ezek 42:20 ləhaḇdîl bên haqqōḏeš ləḥōl, to separate between the holy and the common); bên qōḏeš ləḥōl (בֵּין קֹדֶשׁ לְחֹל, between holy and common, Ezek 22:26; 44:23); bên-ṭāmēʾ ləṭāhôr (בֵּין־טָמֵא לְטָהוֹר, between unclean and clean); ḥillēl (חִלֵּל, profane); wəlōʾ yāmuṯû bəṭumʾāṯām bəṭammʾām ʾeṯ-miškānî (וְלֹא יָמֻתוּ בְּטֻמְאָתָם בְּטַמְּאָם אֶת־מִשְׁכָּנִי, that they not die in their uncleanness by defiling my dwelling, Lev 15:31).
 4. **Includes and excludes**: Includes Lev 5:2-3; 7:19-21; 10:10; 11-15; 17:15-16; 20:25; 22:4-8; Ezek 22:26 (the priests who made no distinction and profaned YHWH's holy things); 42:20 (the wall round the restored house); 44:23 (the priests' teaching). Excludes sin as such, for uncleanness is not itself sin in the text; the defilement of the land by forbidden acts (in U0111); YHWH sanctified before the nations (U0053).
-5. **Belongs to**: none recorded.
-6. **Contains**: U0489 Holiness and uncleanness, and how they pass (g06.72) (agreed); U0108 Impurity of death and its cleansing (recorded by g01-108); U0444 The defiled sanctuary and land (recorded by G05-095); U0445 The law of the house (recorded by G05-095); U0114 The sabbath, hallowed or profaned (recorded by G05-095 as written under G05-012, U0013, because Ezek 22:26 names the sabbaths in the same verse).
+5. **Belongs to**: U0064 Holiness: the holiness of YHWH, the Holy One, and "Holy to YHWH" [disputed: G05-095; g06.71].
+6. **Contains**: U0489 Holiness and uncleanness, and how they pass [agreed]; U0108 Impurity of death and its cleansing [recorded: g01-108, g01-109]; U0444 The defiled sanctuary and land [recorded: G05-095, G05-096]; U0445 The law of the house [recorded: G05-095, G05-097]; U0114 The sabbath: remembered and hallowed, a sign between YHWH and Israel, profaned or kept [recorded: G05-095, G05-026].
 7. **Books**: Leviticus, Ezekiel.
 8. **Merged records**: Lev.P3.concept.4 [g01-108]; Ezek.concept.12 [G05-095].
 9. **Open disagreements**:
@@ -801,6 +803,8 @@ These entries are written from the units in `batch-w02.json`, in the order of th
    - Relation of G05-095 to U0064 (g01-065 Holiness). g05 judged G05-095 narrower: the distinction between holy and common (Ezek 22:26; 42:20; 44:23) is the guarding of the boundary, a part of holiness, in which the dwelling is graded and priests, altar and vessels are made holy; no doubt of substance. g01 did not judge it.
    - (from g01-108) Whether it belongs to holiness (U0064): Lev 10:10 sets holy/common beside unclean/clean as two distinctions, and 11:44-45 grounds the food laws in "be holy". The Leviticus analyst keeps them apart.
    - Noted by the writer: g01-108 is centred on clean and unclean, G05-095 on holy and common, the two pairs that Lev 10:10 and Ezek 44:23 set side by side; the members joined them by agreement, and since both verses name both pairs as the priests' one task of distinguishing, the unit is not divided. The question whether the pair holy/common belongs rather to U0064 is the one g01-108 leaves open.
+   - The relation of G05-095 to U0064 set out above is judged by that member only (g05); g05 also judged G05-095 and g06.71 (Holy to YHWH, in U0064) "related but distinct": Ezek 42:20 «לְהַבְדִּיל בֵּין הַקֹּדֶשׁ לְחֹל» keeps holy and common apart by a wall, while Zech 14:20-21 has holiness extended at the last to every common thing; its doubt: "The two may be read as one idea in two moments; the texts point opposite ways." g06 did not judge that pair. The relation is disputed.
+   - (from G05-095) G05-095 records G05-026 (U0114) as contained, written under G05-012 (U0013), because Ezek 22:26 names the sabbaths in the same verse; G05-026 records G05-095 in its Belongs to field.
 
 ### U0108. Impurity of death and its cleansing
 
@@ -808,8 +812,8 @@ These entries are written from the units in `batch-w02.json`, in the order of th
 2. **Description**: Uncleanness from a dead body excludes from the camp and from the Passover, defiles the Nazirite and defiles YHWH's dwelling if not cleansed, and is removed by the ashes of the red heifer and the water of impurity, as also the warriors are purified after battle.
 3. **Original terms**: ṭāmēʾ lānāp̄eš (טָמֵא לָנָפֶשׁ, unclean by a corpse, Num 5:2; 9:6-10); hannōgēaʿ bəmēṯ (הַנֹּגֵעַ בְּמֵת, who touches a dead body, 19:11-13); pārâ ʾăḏummâ (פָּרָה אֲדֻמָּה, red heifer, 19:2); mê niddâ (מֵי נִדָּה, water of impurity, 19:9, 13, 20-21); ʾeṯ-miškan YHWH ṭimmēʾ (אֶת־מִשְׁכַּן יְהוָה טִמֵּא, he has defiled the dwelling of YHWH, 19:13).
 4. **Includes and excludes**: Includes Num 5:2-3; 6:6-12; 9:6-14; 19; 31:19-24. Excludes other uncleanness, except as related (U0107).
-5. **Belongs to**: U0107 Clean and unclean, holy and common, and distinguishing between them (recorded by g01-109: Lev.P3.concept.4 includes uncleanness from the dead, Lev 11:31-39; 21:1-4; 22:4).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0107 Clean and unclean, holy and common, and distinguishing between them [recorded: g01-109, g01-108].
+6. **Contains**: None.
 7. **Books**: Numbers.
 8. **Merged records**: Num.P3.C.016 [g01-109].
 9. **Open disagreements**: None recorded. The entry records none within its books, and the batch has no disagreement for this unit.
@@ -820,8 +824,8 @@ These entries are written from the units in `batch-w02.json`, in the order of th
 2. **Description**: Blood may not be eaten because the life of the flesh is in it and YHWH gave it on the altar to make atonement for lives, so the blood of game is poured out and covered with dust, and slaughter outside the tent is counted as bloodshed.
 3. **Original terms**: kî nep̄eš habbāśār baddām hiwʾ (כִּי נֶפֶשׁ הַבָּשָׂר בַּדָּם הִוא, Lev 17:11); waʾănî nəṯattîw lāḵem ʿal-hammizbēaḥ ləḵappēr ʿal-nap̄šōṯêḵem (וַאֲנִי נְתַתִּיו לָכֶם עַל־הַמִּזְבֵּחַ לְכַפֵּר עַל־נַפְשֹׁתֵיכֶם, and I have given it to you on the altar to make atonement for your lives, 17:11); dām yēḥāšēḇ (דָּם יֵחָשֵׁב, blood shall be reckoned, 17:4); wəḵissāhû beʿāp̄ār (וְכִסָּהוּ בֶּעָפָר, cover it with dust, 17:13).
 4. **Includes and excludes**: Includes Lev 3:17; 7:26-27; 17:3-14; 19:26. Excludes the manipulations of blood in the rites as such (U0074 Atonement); the shedding of human blood (U0012), except as it is the same life. Near it: Gen 9:4 «אַךְ־בָּשָׂר בְּנַפְשׁוֹ דָמוֹ לֹא תֹאכֵלוּ», which no Genesis record compiles; the Leviticus record cites it.
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: Leviticus.
 8. **Merged records**: Lev.P3.concept.6 [g01-110].
 9. **Open disagreements**:
@@ -829,12 +833,12 @@ These entries are written from the units in `batch-w02.json`, in the order of th
 
 ### U0110. Cutting off from the people
 
-1. **Name**: "That person shall be cut off from his people" (וְנִכְרְתָה הַנֶּפֶשׁ הַהִוא מֵעַמֶּיהָ, Lev 7:20); "I will cut him off" (וְהִכְרַתִּי אֹתוֹ, Lev 17:10; 20:3).
+1. **Name**: "that soul shall be cut off from his people" (וְנִכְרְתָה הַנֶּפֶשׁ הַהִוא מֵעַמֶּיהָ, Lev 7:20); "I will cut him off" (וְהִכְרַתִּי אֹתוֹ, Lev 17:10; 20:3).
 2. **Description**: A person is removed from his people by YHWH for eating holy things while unclean, eating fat or blood, sacrifice away from the tent, the forbidden unions, Molech, necromancy, or failing to afflict himself on the day of atonement.
 3. **Original terms**: wəniḵrəṯâ (וְנִכְרְתָה, shall be cut off, Lev 7:20-27; 17:4, 9, 14; 18:29; 19:8; 22:3; 23:29); wəhiḵrattî (וְהִכְרַתִּי, I will cut off, 17:10; 20:3, 5-6; 23:30).
 4. **Includes and excludes**: Includes the Leviticus places named. Excludes execution by the community (מוֹת יוּמָת), which the text names separately (Lev 20:2, 9-16). Near it: Num 9:13; 15:30-31 (in U0119 The high hand: sin in error and sin in defiance); Num 19:13, 20 (in U0108 Impurity of death and its cleansing).
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: Leviticus.
 8. **Merged records**: Lev.P3.concept.11 [g01-111].
 9. **Open disagreements**:
@@ -842,12 +846,12 @@ These entries are written from the units in `batch-w02.json`, in the order of th
 
 ### U0111. The land is YHWH's
 
-1. **Name**: "For the land is mine; for you are sojourners and settlers with me" (כִּי־לִי הָאָרֶץ כִּי־גֵרִים וְתוֹשָׁבִים אַתֶּם עִמָּדִי, Lev 25:23); "the land vomited out its inhabitants" (וַתָּקִא הָאָרֶץ אֶת־יֹשְׁבֶיהָ, Lev 18:25).
+1. **Name**: "For the land is mine; for you are sojourners and settlers with me" (כִּי־לִי הָאָרֶץ כִּי־גֵרִים וְתוֹשָׁבִים אַתֶּם עִמָּדִי, Lev 25:23); "the land vomiteth out her inhabitants" (וַתָּקִא הָאָרֶץ אֶת־יֹשְׁבֶיהָ, Lev 18:25).
 2. **Description**: YHWH owns the land of Canaan that he gives, so it may not be sold in perpetuity; it is defiled by the abominations of its peoples and vomits them out; it keeps sabbath years and jubilee; Israel are sojourners and settlers with YHWH in it; and in exile it enjoys its sabbaths.
 3. **Original terms**: kî-lî hāʾāreṣ (כִּי־לִי הָאָרֶץ, Lev 25:23); lōʾ timmāḵēr liṣmiṯuṯ (לֹא תִמָּכֵר לִצְמִתֻת, it shall not be sold in perpetuity, 25:23); wattiṭmāʾ hāʾāreṣ (וַתִּטְמָא הָאָרֶץ, the land was defiled, 18:25, 27); wattāqiʾ (וַתָּקִא, it vomited, 18:25, 28; 20:22); wəšāḇəṯâ hāʾāreṣ šabbāṯ laYHWH (וְשָׁבְתָה הָאָרֶץ שַׁבָּת לַיהוָה, the land shall keep a sabbath to YHWH, 25:2); tirṣeh hāʾāreṣ ʾeṯ-šabbəṯōṯêhā (תִּרְצֶה הָאָרֶץ אֶת־שַׁבְּתֹתֶיהָ, the land shall enjoy its sabbaths, 26:34, 43).
 4. **Includes and excludes**: Includes Lev 18:24-30; 20:22-24; 25:1-24; 26:34-35, 43. Excludes the land as a possession that can be sold in perpetuity.
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: Leviticus.
 8. **Merged records**: Lev.P3.concept.13 [g01-112].
 9. **Open disagreements**:
@@ -855,26 +859,27 @@ These entries are written from the units in `batch-w02.json`, in the order of th
 
 ### U0112. The appointed times of YHWH and his sabbaths
 
-1. **Name**: "The appointed times of YHWH, which you shall proclaim as holy convocations" (מוֹעֲדֵי יְהוָה אֲשֶׁר־תִּקְרְאוּ אֹתָם מִקְרָאֵי קֹדֶשׁ, Lev 23:2); "you shall keep my sabbaths" (אֶת־שַׁבְּתֹתַי תִּשְׁמֹרוּ, Lev 19:3, 30).
+1. **Name**: "The appointed times of YHWH, which ye shall proclaim to be holy convocations" (מוֹעֲדֵי יְהוָה אֲשֶׁר־תִּקְרְאוּ אֹתָם מִקְרָאֵי קֹדֶשׁ, Lev 23:2); "ye shall keep my sabbaths" (אֶת־שַׁבְּתֹתַי תִּשְׁמֹרוּ, Lev 19:3, 30).
 2. **Description**: The weekly sabbath and the yearly appointed times are proclaimed as holy convocations, the day of atonement is a sabbath of complete rest, the bread of the Presence is set out every sabbath, and Israel is to keep YHWH's sabbaths and revere his sanctuary.
 3. **Original terms**: môʿăḏê YHWH (מוֹעֲדֵי יְהוָה, the appointed times of YHWH, Lev 23:2, 4, 37, 44); miqrāʾ-qōḏeš (מִקְרָא־קֹדֶשׁ, holy convocation); šabbaṯ šabbāṯôn (שַׁבַּת שַׁבָּתוֹן, sabbath of complete rest, 16:31; 23:3, 32); ʾeṯ-šabbəṯōṯay tišmōrû (אֶת־שַׁבְּתֹתַי תִּשְׁמֹרוּ, 19:3, 30; 26:2).
 4. **Includes and excludes**: Includes Lev 16:29-31; 19:3, 30; 23; 24:8; 26:2. Excludes the sabbath of the land (U0111), except as it shares the name.
-5. **Belongs to**: none recorded.
-6. **Contains**: U0113 The Passover, its memorial and the teaching of the children (recorded by g01-113); U0114 The sabbath (recorded by g01-113; g07 also judged g07.E18 in U0114 narrower than g01-113, which g01 did not judge in the relations files; see U0114).
+5. **Belongs to**: None.
+6. **Contains**: U0113 The Passover, its memorial and the teaching of the children [recorded: g01-113, g01-114]; U0114 The sabbath: remembered and hallowed, a sign between YHWH and Israel, profaned or kept [disputed: g01-113, g01-115, g07.E18; G05-026].
 7. **Books**: Leviticus.
 8. **Merged records**: Lev.P3.concept.14 [g01-113].
 9. **Open disagreements**:
    - (from g01-113) Whether the Exodus records of the Passover (U0113) and the Sabbath (U0114) belong beneath this concept, or this concept beneath them. They are placed beneath it because Lev 23 sets the Sabbath (23:3) and the Passover (23:5) at the head of the appointed times; the Exodus records name the Passover as renewed "in the law" and the Sabbath as given with the manna and in the ten words, and neither names a broader concept. The broader concept comes later in the order of writing than its narrower ones.
    - The relation of g07.E18 (in U0114) to this unit, judged by g07 only; it is set out under U0114.
+   - The judgement of g05 on G05-026 (in U0114) and g01-113, "related but distinct", is also set out under U0114; the placement of U0114 beneath this unit is therefore disputed.
 
 ### U0113. The Passover, its memorial and the teaching of the children
 
-1. **Name**: "It is the Passover of YHWH" (פֶּסַח הוּא לַיהוָה, Exod 12:11); "this day shall be a memorial for you" (וְהָיָה הַיּוֹם הַזֶּה לָכֶם לְזִכָּרוֹן, 12:14); "when your children say to you" (כִּי־יֹאמְרוּ אֲלֵיכֶם בְּנֵיכֶם, 12:26).
+1. **Name**: "It is the Passover of YHWH" (פֶּסַח הוּא לַיהוָה, Exod 12:11); "this day shall be unto you for a memorial" (וְהָיָה הַיּוֹם הַזֶּה לָכֶם לְזִכָּרוֹן, 12:14); "when your children shall say unto you" (כִּי־יֹאמְרוּ אֲלֵיכֶם בְּנֵיכֶם, 12:26).
 2. **Description**: God gives a lamb for each house, its blood on the door, eaten in haste with unleavened bread; he passes over the houses under the blood; and the day is a memorial for ever, kept with seven days of unleavened bread, at which the children ask and the fathers tell what YHWH did.
 3. **Original terms**: pesaḥ (פֶּסַח, Passover, Exod 12:11, 27); ûp̄āsaḥtî ʿălēḵem (וּפָסַחְתִּי עֲלֵכֶם, I will pass over you, 12:13); śeh ləḇêṯ-ʾāḇōṯ (שֶׂה לְבֵית־אָבֹת, a lamb for a father's house, 12:3); maṣṣôṯ (מַצּוֹת, unleavened bread); zikkārôn (זִכָּרוֹן, memorial, 12:14; 13:9); wəhiggaḏtā ləḇinḵā (וְהִגַּדְתָּ לְבִנְךָ, you shall tell your son, 13:8).
 4. **Includes and excludes**: Includes Exod 12:1-28, 43-50; 13:3-10, 14-16; 23:15; 34:18, 25. Excludes the firstborn (U0057 The firstborn belong to YHWH); the blood of the covenant at Sinai (in U0013). Near it: Lev 23:5-8 (in U0112) and Num 9:1-14 (in U0108).
-5. **Belongs to**: U0112 The appointed times of YHWH and his sabbaths (recorded by g01-114).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0112 The appointed times of YHWH and his sabbaths [recorded: g01-114, g01-113].
+6. **Contains**: None.
 7. **Books**: Exodus.
 8. **Merged records**: Exod.P3.CON11 [g01-114].
 9. **Open disagreements**:
@@ -882,12 +887,12 @@ These entries are written from the units in `batch-w02.json`, in the order of th
 
 ### U0114. The sabbath: remembered and hallowed, a sign between YHWH and Israel, profaned or kept
 
-1. **Name**: "Remember the Sabbath day to keep it holy" (זָכוֹר אֶת־יוֹם הַשַּׁבָּת לְקַדְּשׁוֹ, Exod 20:8); "it is a sign between me and you" (כִּי אוֹת הִוא בֵּינִי וּבֵינֵיכֶם, Exod 31:13; Ezek 20:12); "is it lawful on the sabbath to do good?" (ἔξεστιν τῷ σαββάτῳ ἀγαθοποιῆσαι, Luke 6:9).
+1. **Name**: "Remember the Sabbath day to keep it holy" (זָכוֹר אֶת־יוֹם הַשַּׁבָּת לְקַדְּשׁוֹ, Exod 20:8); "it is a sign between me and you" (כִּי אוֹת הִוא בֵּינִי וּבֵינֵיכֶם, Exod 31:13; Ezek 20:12); "is it lawful on the sabbath days to do good?" (ἔξεστιν τῷ σαββάτῳ ἀγαθοποιῆσαι, Luke 6:9).
 2. **Description**: The seventh day is taught with the manna, commanded in the ten words on the ground of creation, given for the rest of ox, servant and sojourner, made the sign that YHWH sanctifies Israel and an everlasting covenant, kept even at ploughing and harvest, and set first in the work of the dwelling, and the seventh year releases the servant and the land; in Jeremiah and Ezekiel the sabbath is to be hallowed by carrying no burden through the gates and is the test of the people's keeping of the covenant, profaned in the wilderness and in Jerusalem and kept by the priests of the restored house; Nehemiah guards it against profanation by trade, and in Luke Jesus shows from what the law allows that the day is for doing good, saving life and loosing the bound.
 3. **Original terms**: šabbāṯ (שַׁבָּת, sabbath); zāḵôr ʾeṯ-yôm haššabbāṯ ləqaddəšô (זָכוֹר אֶת־יוֹם הַשַּׁבָּת לְקַדְּשׁוֹ, Exod 20:8); kî šēšeṯ-yāmîm ʿāśâ YHWH … wayyānaḥ bayyôm haššəḇîʿî (כִּי שֵׁשֶׁת־יָמִים עָשָׂה יְהוָה … וַיָּנַח בַּיּוֹם הַשְּׁבִיעִי, 20:11); ʾôṯ (אוֹת, sign, 31:13, 17; ləʾôṯ bênî ûḇênêhem, for a sign between me and them, Ezek 20:12); bərîṯ ʿôlām (בְּרִית עוֹלָם, everlasting covenant, Exod 31:16); šāḇaṯ wayyinnāp̄aš (שָׁבַת וַיִּנָּפַשׁ, he rested and was refreshed, 31:17); šəḇîʿiṯ (שְּׁבִיעִת, the seventh [year], 23:11); ləqaddēš ʾeṯ-yôm haššabbāṯ (לְקַדֵּשׁ אֶת־יוֹם הַשַּׁבָּת, to hallow the sabbath day, Jer 17:22, 24; Neh 13:22); ʾal-tiśʾû maśśāʾ (אַל־תִּשְׂאוּ מַשָּׂא, carry no burden, Jer 17:21); šabbəṯôṯay (שַׁבְּתוֹתַי, my sabbaths); ḥillēl (חִלֵּל, profane, Ezek 20:13, 16, 21, 24; 22:8, 26; Neh 13:17-18); šabbaṯ qoḏšəḵā (שַׁבַּת קָדְשְׁךָ, your holy sabbath, Neh 9:14); σάββατον (sabbaton, sabbath); κύριός ἐστιν τοῦ σαββάτου (kyrios estin tou sabbatou, lord of the sabbath, Luke 6:5); κατὰ τὴν ἐντολήν (kata tēn entolēn, according to the commandment, Luke 23:56).
 4. **Includes and excludes**: Includes Exod 16:22-30; 20:8-11; 21:2; 23:10-12; 31:12-17; 34:21; 35:1-3; Jer 17:19-27 (with the promise to the city and the threat of fire); Ezek 20; 22:8, 26; 44:24; Neh 9:14; 10:32; 13:15-22; Luke 6:1-11; 13:10-17; 14:1-6; 23:56. Excludes the holiness of other times (U0112, U0113); the sabbath as rest only or a custom of the community; the sabbath as a date only (Luke 4:16, 31). Lamentations' "YHWH caused feast and sabbath to be forgotten in Zion" (Lam 2:6) is held in U0431. The sabbath year of release is placed differently: g01-115 includes the seventh year of release (Exod 21:2; 23:10-11), while G05-026 excludes the sabbath year, holding it in U0407 Release (deror) proclaimed and betrayed (Jer 34:14); see Open disagreements.
-5. **Belongs to**: U0112 The appointed times of YHWH and his sabbaths (recorded by g01-115; g07 judged g07.E18 narrower than it, see below); U0013 The covenant (recorded by G05-026, under G05-012); U0107 Clean and unclean, holy and common (recorded by G05-026, under G05-095); U0524 The firm pledge under curse and oath to walk in God's law (recorded by g07.E18, as Neh.concept.19 records it; the Luke record places it under no broader concept).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0112 The appointed times of YHWH and his sabbaths [disputed: g01-115, g01-113, g07.E18; G05-026]; U0013 The covenant (בְּרִית): made by YHWH, kept by him, transgressed and renewed [recorded: G05-026, G05-012]; U0107 Clean and unclean, holy and common, and distinguishing between them [recorded: G05-026, G05-095]; U0524 The firm pledge under curse and oath to walk in God's law [recorded: g07.E18, g07.E16].
+6. **Contains**: U0859 The sabbath made for man [disputed: g07.E18; g01-115, G05-026, g11.073].
 7. **Books**: Exodus, Jeremiah, Ezekiel, Nehemiah, Luke.
 8. **Merged records**: Exod.P3.CON17 [g01-115]; Jer.P3.concept.26, Ezek.concept.45 [G05-026]; Neh.concept.19, Luke.P3.concept.48 [g07.E18].
 9. **Open disagreements**:
@@ -897,15 +902,16 @@ These entries are written from the units in `batch-w02.json`, in the order of th
    - (from g01-115) Whether the seventh year of release (Exod 21:2; 23:10-11) belongs here or with the jubilee and the land (g01-116, U0115; g01-112, U0111). G05-026 places the sabbath year outside this concept, in U0407.
    - (from g07.E18) Whether the Nehemiah and Luke records are one concept or two. For one: both rest on the commandment (Neh 9:14; 13:17-18; Luke 13:14-15; 14:5; 23:56) and both ask what keeping the day requires and forbids. For two: Nehemiah's concept is the sanctifying of the day against profanation, Luke's is that the day is for doing good and release (6:9; 13:16), and the same word in two books does not make one concept. The g07 member merged them as one concept with two developments and left it to the joint merge.
    - (from G05-026) None.
+   - Placement beneath U0112. g01-115 records g01-113 in its Belongs to field and g01-113 records g01-115 in its Contains field; the judgement of g07 above is judged by that member only. g05 judged G05-026 and g01-113 "related but distinct": "'My sabbaths' kept, beside the appointed times" (Lev 19:30; 26:2; Ezek 44:24), but "g01-113 is the calendar of appointed times and holy convocations; G05-026 is the sabbath as sign, hallowed or profaned"; g01 did not judge that pair. The relation is disputed.
 
 ### U0115. The kinsman-redeemer, redemption and release in the jubilee
 
-1. **Name**: "You shall proclaim release in the land" (וּקְרָאתֶם דְּרוֹר בָּאָרֶץ, Lev 25:10); "his nearest redeemer shall come and redeem" (וּבָא גֹאֲלוֹ הַקָּרֹב אֵלָיו וְגָאַל, Lev 25:25); "for you are a redeemer" (כִּי גֹאֵל אָתָּה, Ruth 3:9).
+1. **Name**: "You shall proclaim release in the land" (וּקְרָאתֶם דְּרוֹר בָּאָרֶץ, Lev 25:10); "his redeemer who is near to him shall come and redeem" (וּבָא גֹאֲלוֹ הַקָּרֹב אֵלָיו וְגָאַל, Lev 25:25); "for thou art a redeemer" (כִּי גֹאֵל אָתָּה, Ruth 3:9).
 2. **Description**: The next of kin has the right and duty to recover for the family what it has lost, a poor brother's land and person and, in Ruth, the widow, in the order of nearness, and the right can be ceded; in the fiftieth year, proclaimed on the day of atonement, land and persons are released, while what is vowed or tithed may be redeemed; and in Ruth the women bless YHWH for the redeemer he has not withheld.
 3. **Original terms**: gāʾal (גָּאַל, redeem); gəʾullâ (גְּאֻלָּה, redemption, right of redemption, Lev 25:24, 26, 29-32, 48; Ruth 4:6-7); gōʾēl (גֹּאֵל, redeemer, kinsman, Lev 25:25-26; Ruth 2:20; 3:9, 12; 4:14); qārôḇ (קָרוֹב, near kinsman, Lev 25:25; Ruth 2:20; 3:12); dərôr (דְּרוֹר, release, Lev 25:10); yôḇēl (יוֹבֵל, jubilee, 25:10-15, 28-54; 27:17-24); bəyôm hakkippurîm (בְּיוֹם הַכִּפֻּרִים, on the day of atonement, 25:9).
 4. **Includes and excludes**: Includes Lev 25:8-55; 27:13-33; Ruth 2:20; 3:9-13; 4:1-8 (taking the office from Lev 25:25 by link); 4:14-15, where the child is Naomi's redeemer. Excludes redemption by YHWH from Egypt as such (U0055), though the Leviticus laws ground themselves in it; the avenger of blood (Num 35, the גֹּאֵל הַדָּם, in U0174), which Ruth does not mention; YHWH named as redeemer, which Ruth does not do.
-5. **Belongs to**: none recorded.
-6. **Contains**: U0171 Raising up the name of the dead on his inheritance (recorded by g02.E105, entered in full under g02.E061, U0170 The brother).
+5. **Belongs to**: None.
+6. **Contains**: U0171 Raising up the name of the dead on his inheritance [recorded: g02.E105, g02.E062].
 7. **Books**: Leviticus, Ruth.
 8. **Merged records**: Lev.P3.concept.15 [g01-116]; Ruth.P3.concept.2 [g02.E105].
 9. **Open disagreements**:
