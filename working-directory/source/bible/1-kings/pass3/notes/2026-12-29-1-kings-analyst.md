@@ -279,3 +279,25 @@ The book was read in full from `prep/plain.md`, in Hebrew, before the matrix or 
 The Pass 1 speakers and audit records, the authorship record and the Pass 2 reading notes and outbound notes were read after the first reading was written. The disagreements and distinctions are appended to `running-log.md` (14 entries). The Pass 2 reader's notes agree with mine on almost every division, speaker, repeated word, fulfilment notice and Torah echo. My main distinctions concern the direction of writing for Isaiah, Micah and Jonah, the law of the king at 10.28, the Jericho wall at 20.29-30, twelve further links, and five inner-book designs.
 
 The reference of facts: I use the order of writing for 1 Kings (561-538 BC, Scripture) and for each book at the far end of a link. Its signature count is 0 (fewer than 10), so the rule asks me to verify the fact and append a signature. I verified the 1 Kings entry against the book's own testimony. The last event of the work, Jehoiachin's release in Evil-merodach's accession year (2 Kgs 25.27), gives the lower bound. The silence about Cyrus gives the upper bound, and the reference marks it as a bound from silence. I find the entry correct as stated. My brief limits my writing to the book's folder, so I have not appended a signature to `facts/order-of-writing.*`. The conflict between the two instructions is recorded here and in the final report.
+
+## Step 3. Structure, expressions, titles, images, referents and readings
+
+Recorded in structure.jsonl (31), expressions.jsonl (55), titles.jsonl (13), images.jsonl (17), referents.jsonl (15) and readings.jsonl (18). The main structural findings are these. The fulfilment notices ("according to the word of YHWH which he spoke") run through the book and tie each prophetic word to its event (struct.18; the Pass 2 refrain lacked 2.26a, 12.15a, 13.3a and 13.26a). The regnal frames measure Judah's kings by David and Israel's by Jeroboam. The seven cases of Solomon's prayer stand apart from the general petition of 8.28-30, which 8.52 takes up again (struct.10). The promise of 3.12-13 is fulfilled in 10.23. Solomon's "there is no adversary" (5.18) is reversed in 11.14. 16.19 belongs with 16.15-18 (struct.31). The readings keep what the first hearers could understand apart from what later Scripture discloses.
+
+## Step 4. Links
+
+Of the 192 links in the prepared matrix (the assignment gave 193; a count of the matrix gives 192), 62 hold, 119 are completed or corrected, and 11 are removed. I added 18. Removed links are stock idioms and regnal formulas with no shared wording beyond the formula (5.4a; 14.29a; 22.39a; 22.45a), duplicates, a wrong far end (8.9a>L1), and a parable form with no shared words (20.38a, kept as an observation). Where the text marks a citation ("as it is written", "as YHWH spoke"), the link is retyped as a citation, and fulfilment notices are retyped as fulfilments. Four links are queued on later books (2 Kgs 9.36; Matt 6.29; Luke 12.27; Mal 3.23). Inbound links from books earlier in the order of writing are not queued (handed-on H-01).
+
+## Step 5. Word-senses
+
+34 records. The senses on which links and concepts rest most are: חטא, the "breadth of heart" (רֹחַב לֵב), כון of the throne, גִּלּוּלִים, פסח "limp", דְּמָמָה, נִיר, עָצוּר וְעָזוּב, התמכר, עֶלְיוֹן (9.8), יָכִין and בֹּעַז, הֲסִבֹּתָ ... אֲחֹרַנִּית (18.37), וַיַּרְא (19.3), קָדֵשׁ and בָּמָה. Where no source was available I wrote "citation needed".
+
+## Step 6. Synopses
+
+New versions were written for 273 passages, 43 sections, 22 chapters and the book (339 records), and appended as new versions. Each sentence puts its subject first.
+
+## Step 7. Corrections and matters handed on
+
+corrections.jsonl holds 16 records: the 16.15a/16.19a boundary; ten speaker or addressee fields where a prophet speaks YHWH's word and the matrix names YHWH as speaker, or where YHWH addresses the prophet and the matrix names the hearer of the message (11.29a, 13.1a, 13.20a, 14.5a, 17.13a, 20.13a, 20.26a, 20.38a, 21.17a, 21.20a); claims that render הֶבֶל as "idols" or leave it out (16.25a, 16.11a); the terebinth of 13.14; the Pass 2 prayer refrain that counted 8.28a among the cases; and the link count. I checked that every link the Pass 2 entries verified is in the matrix, and that no withdrawn link remains; none is missing.
+
+handed-on.jsonl holds 25 matters (H-01 to H-25). I read the Greek of 3 Kingdoms in the library's local copy of Rahlfs' text (CCAT) at 8.53a, 12.1-3, 18.37, 19.3 and 22.28. The Greek lacks "hear, all peoples" at 22.28 (H-07). It reads "he feared" at 19.3 (H-24). It has no Jeroboam in the assembly at 12.3 (H-21). It sets the words of 8.12-13 after 8.53 and refers them to "the book of the song" (H-17).
