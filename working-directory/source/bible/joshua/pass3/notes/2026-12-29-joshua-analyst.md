@@ -186,3 +186,7 @@ Learned from Rahlfs (CCAT JoshB) while checking senses:
 - Rahlfs places MT 8:30-35 after 9:2 (as 9:2a-f), and calls the copy on the stones «τὸ δευτερονόμιον».
 - Rahlfs 24:12 has 'twelve kings of the Amorites' where MT has 'two kings'.
 - Rahlfs 3:16 has no town Adam (it reads «ἕως μέρους Καριαθιαριμ»).
+
+## Step 6: synopses
+
+synopses.jsonl: 158 passages, 22 sections and the book, each Pass 3 version 1 with the Pass 2 wording kept as previous_version. Josh.10.12a is written for 10:12-15 and Josh.10.15a for 10:16-19, the corrected ranges. The book synopsis carries the two fields 'of God' and 'of man'. I wrote the synopses from my own reading and notes; the Pass 2 lines were read only to record them as the earlier version.
