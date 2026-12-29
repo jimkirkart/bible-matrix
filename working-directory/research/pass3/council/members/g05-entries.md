@@ -7,7 +7,7 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 - **Books.** Jeremiah, Ezekiel, Lamentations, 1 Kings and 2 Kings, in the order of writing given by the reference of facts (`facts/order-of-writing.md`, numbers 27 to 31). Their `pass3/concepts.jsonl` files hold 155 records: Jeremiah 33, Ezekiel 46, Lamentations 23, 1 Kings 31, 2 Kings 22.
 - **Reading.** Every record was read in full, and every passage it cites was read in the Hebrew of the compact text of its book (`pass3/prep/text.md`, WLC). Where a merge rests on wording, the wording is quoted. No merge was made by a script; scripts were used only to list identifiers, to print cited verses and to check the accounting.
 - **Merging.** Records are merged into one entry only where the text shows one idea. Where two records name related ideas, each keeps its own entry and the relation is written under "Belongs to" or "Contains", or under "Includes and excludes".
-- **Identifiers.** Entries are numbered G05-001 onward in the order in which they are written. Heading depth shows the place in the tree: a top-level concept is a level-3 heading, a narrower concept a level-4 heading, and a concept narrower still a level-5 heading.
+- **Identifiers.** Entries are numbered G05-001 onward in the order in which they are written. Heading depth shows the place in the tree: a top-level concept is a level-3 heading, a narrower concept a level-4 heading, and each further step down one level more (level 5, level 6).
 - **Order.** Broad concepts come first and narrower ones beneath them. Top-level entries, and the narrower entries under one parent, are ordered by the earliest book in which the concept appears, counting the books of its narrower concepts. Where several begin in the same book, they follow the order of that book's records. A concept that belongs to several parents is written in full once, under the parent that comes first in this file, and is named by its identifier under the others.
 - **Books.** The field "Books" names the books of the records merged into the entry, in the order of writing. Books reached only through a narrower entry are not repeated there.
 - **Form of reference.** A record is named by its identifier as the book's `concepts.jsonl` gives it. Verses are given in the Hebrew numbering of the compact texts.
@@ -60,7 +60,7 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 3. **Original terms.** `azav, "forsake"; meqor mayim hayyim, "fountain of living waters"; halkhu ahare hahevel vayyehbalu, "they went after vanity and became vain" (Jer 2:5; 2 Kgs 17:15); hevel / havalim, "vanity, vanities"; hikh`is, "provoke to anger"; hikh`isuni bifsilehem behavle nekhar, "they provoked me with their images, with foreign vanities" (Jer 8:19); halakh ahare elohim aherim, "go after other gods"; heimir, "exchange" (Jer 2:11).
 4. **Includes and excludes.** Includes: the exchange of YHWH for gods that do not profit; going after other gods, the Baals, the queen of heaven; the provoking of YHWH to anger by these vanities and by the works of the people's hands (Jer 7:18-19; 25:6-7; 1 Kgs 14:9, 15; 16:13, 26; 22:54). Excludes: the particular forms named in the narrower entries; trust placed in falsehood (G05-030), though the two are joined in Jer 13:25.
 5. **Belongs to.** None.
-6. **Contains.** G05-005 (idols and abominations); G05-006 (the covenant as marriage: harlotry); G05-007 (the sin of Jeroboam); G05-008 (the high places); G05-009 (YHWH or Baal); G05-010 (inquiring of YHWH or of other gods); G05-011 (the jealousy of YHWH, and zeal).
+6. **Contains.** G05-005 (idols and abominations); G05-006 (the covenant as marriage: harlotry); G05-007 (the jealousy of YHWH, and zeal); G05-008 (the sin of Jeroboam); G05-009 (YHWH or Baal); G05-010 (the high places); G05-011 (inquiring of YHWH or of other gods).
 7. **Books.** Jeremiah, 1 Kings.
 8. **Merged records.** Jer.P3.concept.02; 1Kgs.P3.concept.15. Reason: Jeremiah joins in one verse the two halves that the records name apart, the vanities and the provoking: Jer 8:19 maddua` hikh`isuni bifsilehem behavle nekhar; and Jer 25:6 "do not go after other gods ... and do not provoke me with the work of your hands". 1 Kings names the same act with the same words, lehakh`is ... behavlehem (1 Kgs 16:13, 26). 2 Kgs 17:15 repeats Jer 2:5 word for word (Jer.P3.H-01).
 9. **Open disagreements.** None.
@@ -70,7 +70,7 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 1. **Name.** Idols and abominations: the idols in the heart and the abominations of the nations.
 2. **Description.** "Son of man, these men have set up their idols in their heart, and put the stumbling block of their iniquity before their faces" (Ezek 14:3).
 3. **Original terms.** gillulim, "idols"; to`evot, "abominations"; he`elu gillulehem `al libbam, "set up their idols in their heart"; keto`avot haggoyim asher horish YHWH, "according to the abominations of the nations whom YHWH drove out" (2 Kgs 16:3; 21:2); behuqqot haggoyim, "in the statutes of the nations" (2 Kgs 17:8).
-4. **Includes and excludes.** Includes: the idols and abominations in the temple and in the heart (Ezek 8; 14:1-11; 20:7-8); the doing of the abominations of the nations that YHWH drove out before Israel, by Ahaz and Manasseh and by Israel (2 Kgs 16:3; 17:8; 21:2, 11). Excludes: the defilement of the sanctuary and the land that these bring (G05-096), and the high places (G05-008).
+4. **Includes and excludes.** Includes: the idols and abominations in the temple and in the heart (Ezek 8; 14:1-11; 20:7-8); the doing of the abominations of the nations that YHWH drove out before Israel, by Ahaz and Manasseh and by Israel (2 Kgs 16:3; 17:8; 21:2, 11). Excludes: the defilement of the sanctuary and the land that these bring (G05-096), and the high places (G05-010).
 5. **Belongs to.** G05-004.
 6. **Contains.** None.
 7. **Books.** Ezekiel, 2 Kings.
@@ -89,55 +89,7 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 8. **Merged records.** Ezek.concept.14.
 9. **Open disagreements.** None.
 
-#### G05-007. The sin of Jeroboam, "which he sinned and which he made Israel sin"
-
-1. **Name.** The sin of Jeroboam, "which he sinned and which he made Israel sin".
-2. **Description.** "The sons of Israel walked in all the sins of Jeroboam which he did; they did not depart from them" (2 Kgs 17:22).
-3. **Original terms.** hatto'ot yarov`am ben-nevat asher hata va'asher heheti et-yisra'el, "the sins of Jeroboam son of Nebat, which he sinned and which he made Israel sin"; `egle hazzahav, "the golden calves"; hinneh eloheikha yisra'el, "behold your gods, Israel" (1 Kgs 12:28); vayhi haddavar hazzeh lehatta't, "this thing became a sin" (1 Kgs 12:30).
-4. **Includes and excludes.** Includes: the calves at Bethel and Dan, the priests from all the people and the feast devised of his own heart (1 Kgs 12:26-33); the formula by which every king of Israel is judged (1 Kgs 15:30 to 2 Kgs 15:28); the fall of Israel traced to it (2 Kgs 17:21-23); Josiah's breaking of the altar at Bethel (2 Kgs 23:15). Excludes: the sentence on Jeroboam's house (G05-038).
-5. **Belongs to.** G05-004.
-6. **Contains.** None.
-7. **Books.** 1 Kings, 2 Kings.
-8. **Merged records.** 1Kgs.P3.concept.13; 2Kgs.P3.concept.06. Reason: one formula, carried from one book into the next.
-9. **Open disagreements.** None.
-
-#### G05-008. The high places: worship outside the place YHWH chose
-
-1. **Name.** The high places: worship outside the place YHWH chose.
-2. **Description.** "Only the high places were not removed; the people still sacrificed and burned incense on the high places" (1 Kgs 22:44).
-3. **Original terms.** bamot, "high places"; raq habbamot lo-saru, "only the high places were not removed"; bet bamot, "house of high places" (1 Kgs 12:31); kohane habbamot, "priests of the high places".
-4. **Includes and excludes.** Includes: the people's sacrifice on the high places "because no house had yet been built for the name of YHWH" (1 Kgs 3:2); Solomon's high places for foreign gods (1 Kgs 11:7); Jeroboam's houses of high places; the reservation in the praise of good kings of Judah; their removal by Hezekiah and Josiah (2 Kgs 18:4, 22; 23:8, 13). Excludes: the high places of Topheth in Jeremiah (Jer 7:31), which the Jeremiah record holds within forsaking (G05-004).
-5. **Belongs to.** G05-004; G05-070 (the house called by YHWH's name).
-6. **Contains.** None.
-7. **Books.** 1 Kings, 2 Kings.
-8. **Merged records.** 1Kgs.P3.concept.28; 2Kgs.P3.concept.07. Reason: one word and one formula (raq habbamot lo-saru) in both books.
-9. **Open disagreements.** None.
-
-#### G05-009. YHWH or Baal: "If YHWH is God, go after him"
-
-1. **Name.** YHWH or Baal: "If YHWH is God, go after him".
-2. **Description.** "How long will you limp between two opinions? If YHWH is God, go after him; and if Baal, go after him" (1 Kgs 18:21).
-3. **Original terms.** im-YHWH ha'elohim lekhu aharav, "if YHWH is God, go after him"; ve'en qol ve'en `oneh, "there was no voice and no one answering" (1 Kgs 18:26); `avad et-habba`al, "serve Baal".
-4. **Includes and excludes.** Includes: the choice set before the people at Carmel, the silence of Baal and the fire of YHWH; Ahab's and Ahaziah's service of Baal (1 Kgs 16:31; 22:54). Excludes: the confession that follows, "YHWH, he is God" (G05-064), and the remnant who did not bow to Baal (G05-019).
-5. **Belongs to.** G05-004; G05-064 (YHWH alone is God).
-6. **Contains.** None.
-7. **Books.** 1 Kings.
-8. **Merged records.** 1Kgs.P3.concept.17.
-9. **Open disagreements.** None.
-
-#### G05-010. Inquiring of YHWH or of other gods
-
-1. **Name.** Inquiring of YHWH or of other gods.
-2. **Description.** "Is it because there is no God in Israel that you are going to inquire of Baal-zebub, the god of Ekron?" (2 Kgs 1:3).
-3. **Original terms.** darash, "inquire, seek"; lidrosh beva`al zevuv, "to inquire of Baal-zebub"; dirshu et-YHWH, "inquire of YHWH" (2 Kgs 22:13).
-4. **Includes and excludes.** Includes: Ahaziah's inquiry and its sentence (2 Kgs 1:2-17); the kings who seek a word of YHWH through a prophet (2 Kgs 3:11; 8:8; 22:13). Excludes: the inquiry YHWH refuses to those with idols in their heart (Ezek 14:3; 20:3), which is held in G05-005.
-5. **Belongs to.** G05-004; G05-064 (YHWH alone is God). The 2 Kings record places it under 2Kgs.P3.concept.02, now merged into G05-064.
-6. **Contains.** None.
-7. **Books.** 2 Kings.
-8. **Merged records.** 2Kgs.P3.concept.04.
-9. **Open disagreements.** None.
-
-#### G05-011. The jealousy of YHWH, and zeal for him
+#### G05-007. The jealousy of YHWH, and zeal for him
 
 1. **Name.** The jealousy of YHWH, and zeal for him.
 2. **Description.** "Now I will restore the fortunes of Jacob and have compassion on all the house of Israel, and I will be jealous for my holy name" (Ezek 39:25).
@@ -149,6 +101,54 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 8. **Merged records.** Ezek.concept.33; 2Kgs.P3.concept.17. Reason: 2 Kgs 19:31 qin'at YHWH, YHWH's zeal working the rescue of a remnant, is the same as Ezekiel's jealousy for his name in restoring (39:25). Jehu's "zeal for YHWH" is the human side of the same word; the 2 Kings record holds both passages together.
 9. **Open disagreements.** Whether Jehu's zeal is approved: 2 Kgs 10:30 has YHWH say that Jehu did well, and 10:31 that he did not walk in the law with all his heart, while Hos 1:4 visits "the blood of Jezreel" on his house (2 Kings H-04, recorded and not harmonised; to be settled with the Hosea analyst's reading). This entry does not decide it.
 
+#### G05-008. The sin of Jeroboam, "which he sinned and which he made Israel sin"
+
+1. **Name.** The sin of Jeroboam, "which he sinned and which he made Israel sin".
+2. **Description.** "The sons of Israel walked in all the sins of Jeroboam which he did; they did not depart from them" (2 Kgs 17:22).
+3. **Original terms.** hatto'ot yarov`am ben-nevat asher hata va'asher heheti et-yisra'el, "the sins of Jeroboam son of Nebat, which he sinned and which he made Israel sin"; `egle hazzahav, "the golden calves"; hinneh eloheikha yisra'el, "behold your gods, Israel" (1 Kgs 12:28); vayhi haddavar hazzeh lehatta't, "this thing became a sin" (1 Kgs 12:30).
+4. **Includes and excludes.** Includes: the calves at Bethel and Dan, the priests from all the people and the feast devised of his own heart (1 Kgs 12:26-33); the formula by which every king of Israel is judged (1 Kgs 15:30 to 2 Kgs 15:28); the fall of Israel traced to it (2 Kgs 17:21-23); Josiah's breaking of the altar at Bethel (2 Kgs 23:15). Excludes: the sentence on Jeroboam's house (G05-038).
+5. **Belongs to.** G05-004.
+6. **Contains.** None.
+7. **Books.** 1 Kings, 2 Kings.
+8. **Merged records.** 1Kgs.P3.concept.13; 2Kgs.P3.concept.06. Reason: one formula, carried from one book into the next.
+9. **Open disagreements.** None.
+
+#### G05-009. YHWH or Baal: "If YHWH is God, go after him"
+
+1. **Name.** YHWH or Baal: "If YHWH is God, go after him".
+2. **Description.** "How long will you limp between two opinions? If YHWH is God, go after him; and if Baal, go after him" (1 Kgs 18:21).
+3. **Original terms.** im-YHWH ha'elohim lekhu aharav, "if YHWH is God, go after him"; ve'en qol ve'en `oneh, "there was no voice and no one answering" (1 Kgs 18:26); `avad et-habba`al, "serve Baal".
+4. **Includes and excludes.** Includes: the choice set before the people at Carmel, the silence of Baal and the fire of YHWH; Ahab's and Ahaziah's service of Baal (1 Kgs 16:31; 22:54). Excludes: the confession that follows, "YHWH, he is God" (G05-064), and the remnant who did not bow to Baal (G05-017).
+5. **Belongs to.** G05-004; G05-064 (YHWH alone is God).
+6. **Contains.** None.
+7. **Books.** 1 Kings.
+8. **Merged records.** 1Kgs.P3.concept.17.
+9. **Open disagreements.** None.
+
+#### G05-010. The high places: worship outside the place YHWH chose
+
+1. **Name.** The high places: worship outside the place YHWH chose.
+2. **Description.** "Only the high places were not removed; the people still sacrificed and burned incense on the high places" (1 Kgs 22:44).
+3. **Original terms.** bamot, "high places"; raq habbamot lo-saru, "only the high places were not removed"; bet bamot, "house of high places" (1 Kgs 12:31); kohane habbamot, "priests of the high places".
+4. **Includes and excludes.** Includes: the people's sacrifice on the high places "because no house had yet been built for the name of YHWH" (1 Kgs 3:2); Solomon's high places for foreign gods (1 Kgs 11:7); Jeroboam's houses of high places; the reservation in the praise of good kings of Judah; their removal by Hezekiah and Josiah (2 Kgs 18:4, 22; 23:8, 13). Excludes: the high places of Topheth in Jeremiah (Jer 7:31), which the Jeremiah record holds within forsaking (G05-004).
+5. **Belongs to.** G05-004; G05-070 (the house called by YHWH's name).
+6. **Contains.** None.
+7. **Books.** 1 Kings, 2 Kings.
+8. **Merged records.** 1Kgs.P3.concept.28; 2Kgs.P3.concept.07. Reason: one word and one formula (raq habbamot lo-saru) in both books.
+9. **Open disagreements.** None.
+
+#### G05-011. Inquiring of YHWH or of other gods
+
+1. **Name.** Inquiring of YHWH or of other gods.
+2. **Description.** "Is it because there is no God in Israel that you are going to inquire of Baal-zebub, the god of Ekron?" (2 Kgs 1:3).
+3. **Original terms.** darash, "inquire, seek"; lidrosh beva`al zevuv, "to inquire of Baal-zebub"; dirshu et-YHWH, "inquire of YHWH" (2 Kgs 22:13).
+4. **Includes and excludes.** Includes: Ahaziah's inquiry and its sentence (2 Kgs 1:2-17); the kings who seek a word of YHWH through a prophet (2 Kgs 3:11; 8:8; 22:13). Excludes: the inquiry YHWH refuses to those with idols in their heart (Ezek 14:3; 20:3), which is held in G05-005.
+5. **Belongs to.** G05-004; G05-064 (YHWH alone is God). The 2 Kings record places it under 2Kgs.P3.concept.02, now merged into G05-064.
+6. **Contains.** None.
+7. **Books.** 2 Kings.
+8. **Merged records.** 2Kgs.P3.concept.04.
+9. **Open disagreements.** None.
+
 ### G05-012. The covenant
 
 1. **Name.** The covenant.
@@ -156,7 +156,7 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 3. **Original terms.** berit, "covenant"; karat berit, "cut a covenant"; sefer habberit, "the book of the covenant" (2 Kgs 23:2, 21); divre habberit hazzo't, "the words of this covenant" (Jer 11:3; 2 Kgs 23:3); beriti, "my covenant".
 4. **Includes and excludes.** Includes: the covenant made with the fathers at the exodus and its words (2 Kgs 17:15; 18:12; Jer 11:3-4); YHWH's regard for his covenant with Abraham, Isaac and Jacob (2 Kgs 13:23); covenants cut before YHWH by the king and people (2 Kgs 11:17; 23:3). Excludes: treaties between men (1 Kgs 5:26; 20:34), which the text does not set under YHWH's covenant.
 5. **Belongs to.** None.
-6. **Contains.** G05-013 (the covenant broken and its curses carried out); G05-020 (hearing YHWH's voice, and rebellion against his mouth); G05-021 (the covenant formula); G05-022 (the new and everlasting covenant); G05-026 (permanence pledged by the order of creation); G05-027 (the sabbath); G05-028 (the book of the law of Moses). Also G05-006 (the covenant as marriage), written under G05-004.
+6. **Contains.** G05-013 (the covenant broken and its curses carried out); G05-020 (the new and everlasting covenant); G05-024 (hearing YHWH's voice, and rebellion against his mouth); G05-025 (permanence pledged by the order of creation); G05-026 (the sabbath); G05-027 (the covenant formula); G05-028 (the book of the law of Moses). Also G05-006 (the covenant as marriage), written under G05-004.
 7. **Books.** 2 Kings.
 8. **Merged records.** 2Kgs.P3.concept.09.
 9. **Open disagreements.** None.
@@ -166,14 +166,62 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 1. **Name.** The covenant broken and its curses carried out.
 2. **Description.** "Cursed is the man who does not hear the words of this covenant" (Jer 11:3).
 3. **Original terms.** heferu et-beriti, "they broke my covenant" (Jer 11:10); arur ha'ish, "cursed is the man"; baherev uvara`av uvaddever, "by sword, famine and pestilence"; shover matteh-lehem, "breaking the staff of bread" (Ezek 4:16; 14:13); herev vera`av vehayyah ra`ah vadever, "sword, famine, evil beast and pestilence" (Ezek 14:21); `asah YHWH asher zamam, bitstsa` imrato asher tsivvah mime-qedem, "YHWH has done what he purposed, he has carried out his word which he commanded from days of old" (Lam 2:17).
-4. **Includes and excludes.** Includes: the covenant broken by the people and the curses written in it now sent (Jer 11:1-13; 34:18-20); the curses of Lev 26 and Deut 28 enacted in the siege, the famine, mothers eating their children and the scattering (Ezek 4:16-17; 5:10; 14:12-23; Lam 1:3, 5; 2:20; 4:10); Lamentations' word of old fulfilled in the fall. Excludes: the new covenant (G05-022).
+4. **Includes and excludes.** Includes: the covenant broken by the people and the curses written in it now sent (Jer 11:1-13; 34:18-20); the curses of Lev 26 and Deut 28 enacted in the siege, the famine, mothers eating their children and the scattering (Ezek 4:16-17; 5:10; 14:12-23; Lam 1:3, 5; 2:20; 4:10); Lamentations' word of old fulfilled in the fall. Excludes: the new covenant (G05-020).
 5. **Belongs to.** G05-012; G05-036 (the word of YHWH fulfilled).
-6. **Contains.** G05-014 (release betrayed); G05-015 (breach of faith); G05-016 (Babylon YHWH's servant); G05-018 (removal from YHWH's presence).
+6. **Contains.** G05-014 (Babylon YHWH's servant); G05-016 (removal from YHWH's presence); G05-018 (release betrayed); G05-019 (breach of faith).
 7. **Books.** Jeremiah, Ezekiel, Lamentations.
 8. **Merged records.** Jer.P3.concept.03; Ezek.concept.15; Lam.P3.CON03. Reason: the same triad of sword, famine and pestilence and the same curses of the Sinai covenant, named as carried out (Jer 24:10; Ezek 5:12; 14:21; Lam 2:20-22; 4:10). Lam 2:17 names the curse as YHWH's word "commanded from days of old", and so the entry also belongs to G05-036.
 9. **Open disagreements.** None.
 
-##### G05-014. Release (deror) proclaimed and betrayed
+##### G05-014. The enemy from the north: Babylon YHWH's servant, and the yoke that brings life
+
+1. **Name.** The enemy from the north: Babylon YHWH's servant, and the yoke that brings life.
+2. **Description.** "Bring your necks under the yoke of the king of Babylon, and serve him and his people, and live" (Jer 27:12).
+3. **Original terms.** mitstsafon tippatah hara`ah, "from the north the evil will break out" (Jer 1:14); nevukhadretstsar melekh-bavel `avdi, "Nebuchadrezzar king of Babylon, my servant" (Jer 25:9; 27:6); `ol, "yoke"; derekh hahayyim vederekh hammavet, "the way of life and the way of death" (Jer 21:8); vehayetah-lo nafsho leshalal, "his life will be his prize of war" (Jer 21:9; 38:2).
+4. **Includes and excludes.** Includes: the people from the north as YHWH's instrument; Babylon's dominion given by YHWH; the choice of life by surrender to the Chaldeans. Excludes: the later judgement of Babylon (G05-077); the yoke of Lam 1:14 and 3:27, which is YHWH's yoke borne by Zion (G05-102), though the word is the same.
+5. **Belongs to.** G05-013.
+6. **Contains.** G05-015 (seventy years).
+7. **Books.** Jeremiah.
+8. **Merged records.** Jer.P3.concept.12.
+9. **Open disagreements.** None.
+
+###### G05-015. Seventy years
+
+1. **Name.** Seventy years.
+2. **Description.** "When seventy years are completed for Babylon I will visit you, and I will establish on you my good word, to bring you back to this place" (Jer 29:10).
+3. **Original terms.** shiv`im shanah, "seventy years"; kimlo't shiv`im shanah, "when seventy years are completed" (Jer 25:12).
+4. **Includes and excludes.** Includes: the fixed term of Babylon's dominion and of the exile, after which Babylon is visited and Israel brought back (Jer 25:11-12; 29:10). Excludes: other numbers of years.
+5. **Belongs to.** G05-014; G05-036 (the word of YHWH fulfilled, as "my good word" established).
+6. **Contains.** None.
+7. **Books.** Jeremiah.
+8. **Merged records.** Jer.P3.concept.13.
+9. **Open disagreements.** None.
+
+##### G05-016. Removal from YHWH's presence: uprooting from the good land and exile
+
+1. **Name.** Removal from YHWH's presence: uprooting from the good land and exile.
+2. **Description.** "Until YHWH removed Israel from his presence, as he had spoken by all his servants the prophets; and Israel was exiled from its land to Assyria to this day" (2 Kgs 17:23).
+3. **Original terms.** hesir me`al panav, "remove from his presence"; hishlikh me`al panav, "cast from his presence" (2 Kgs 13:23; 17:20; 24:20); natash me`al ha'adamah hattovah, "uproot from the good land" (1 Kgs 14:15); hikhrit me`al pene ha'adamah, "cut off from the face of the land" (1 Kgs 9:7); vayyigel, "and he was exiled"; shevum shovehem, "their captors carry them captive" (1 Kgs 8:46).
+4. **Includes and excludes.** Includes: the threat of uprooting and captivity in Solomon's prayer and in YHWH's answer (1 Kgs 8:46; 9:6-7); Ahijah's word on Israel (1 Kgs 14:15); its fulfilment for Israel and then for Judah (2 Kgs 17:18-23; 23:27; 24:3, 20; 25:21); YHWH's withholding of it for a time for his covenant's sake (2 Kgs 13:23). Excludes: plucking up and planting as YHWH's two works over nations (G05-037), though Jeremiah's natash is the same verb as 1 Kgs 14:15.
+5. **Belongs to.** G05-013.
+6. **Contains.** G05-017 (the remnant).
+7. **Books.** 1 Kings, 2 Kings.
+8. **Merged records.** 1Kgs.P3.concept.08; 2Kgs.P3.concept.15. Reason: the threat in 1 Kgs 9:7 ("Israel ... and the house ... I will send away from my presence", me`al panai) is carried out in the same words in 2 Kgs 17:23 and 24:3, 20 (me`al panav). One idea, threatened and fulfilled.
+9. **Open disagreements.** None.
+
+###### G05-017. The remnant
+
+1. **Name.** The remnant.
+2. **Description.** "For out of Jerusalem will go a remnant, and survivors from Mount Zion; the zeal of YHWH will do this" (2 Kgs 19:31).
+3. **Original terms.** she'erit, "remnant"; peletah / pelitim, "survivors, escapees"; hish'arti beyisra'el shiv`at alafim, "I have left in Israel seven thousand" (1 Kgs 19:18); vehotarti, "I will leave over" (Ezek 6:8); hatte'enim hattovot, "the good figs" (Jer 24:5); nafsho leshalal, "his life as a prize of war" (Jer 45:5).
+4. **Includes and excludes.** Includes: the remnant YHWH leaves after judgement and gathers again (Jer 23:3; 31:7; Ezek 6:8-10; 14:22-23); the seven thousand who have not bowed to Baal, and the hundred prophets hidden by Obadiah (1 Kgs 18:4; 19:18); the remnant of Judah left in the land and the remnant cast off (2 Kgs 19:4, 30-31; 21:14; 25:22); in Jeremiah, the exiles as the good figs and the remnant in Egypt that will perish (Jer 24; 42:15-17; 44:14). Excludes: the restoration as a whole (G05-051), into which the remnant is gathered.
+5. **Belongs to.** G05-016; G05-051 (the restoration of fortunes).
+6. **Contains.** None.
+7. **Books.** Jeremiah, Ezekiel, 1 Kings, 2 Kings.
+8. **Merged records.** Jer.P3.concept.15; Ezek.concept.24; 1Kgs.P3.concept.18; 2Kgs.P3.concept.16. Reason: one word group (she'erit, peletah, the hiphil of sh'r and ytr) for the same idea, those whom YHWH leaves alive through the judgement.
+9. **Open disagreements.** Elijah says "I alone am left" (1 Kgs 19:10, 14) beside Obadiah's hundred prophets (18:4) and YHWH's seven thousand (19:18). The 1 Kings record holds the three together and the text does not harmonise them; no record hands this on as a dispute.
+
+##### G05-018. Release (deror) proclaimed and betrayed
 
 1. **Name.** Release (deror) proclaimed and betrayed.
 2. **Description.** "You have not listened to me to proclaim release, each to his brother and each to his neighbour; behold, I proclaim to you a release, says YHWH, to the sword, to the pestilence and to the famine" (Jer 34:17).
@@ -185,7 +233,7 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 8. **Merged records.** Jer.P3.concept.23.
 9. **Open disagreements.** None.
 
-##### G05-015. Breach of faith (ma`al)
+##### G05-019. Breach of faith (ma`al)
 
 1. **Name.** Breach of faith (ma`al).
 2. **Description.** "Son of man, when a land sins against me by committing a breach of faith, I will stretch out my hand against it and break its staff of bread" (Ezek 14:13).
@@ -197,55 +245,55 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 8. **Merged records.** Ezek.concept.13.
 9. **Open disagreements.** None.
 
-##### G05-016. The enemy from the north: Babylon YHWH's servant, and the yoke that brings life
+#### G05-020. The new and everlasting covenant
 
-1. **Name.** The enemy from the north: Babylon YHWH's servant, and the yoke that brings life.
-2. **Description.** "Bring your necks under the yoke of the king of Babylon, and serve him and his people, and live" (Jer 27:12).
-3. **Original terms.** mitstsafon tippatah hara`ah, "from the north the evil will break out" (Jer 1:14); nevukhadretstsar melekh-bavel `avdi, "Nebuchadrezzar king of Babylon, my servant" (Jer 25:9; 27:6); `ol, "yoke"; derekh hahayyim vederekh hammavet, "the way of life and the way of death" (Jer 21:8); vehayetah-lo nafsho leshalal, "his life will be his prize of war" (Jer 21:9; 38:2).
-4. **Includes and excludes.** Includes: the people from the north as YHWH's instrument; Babylon's dominion given by YHWH; the choice of life by surrender to the Chaldeans. Excludes: the later judgement of Babylon (G05-077); the yoke of Lam 1:14 and 3:27, which is YHWH's yoke borne by Zion (G05-102), though the word is the same.
-5. **Belongs to.** G05-013.
-6. **Contains.** G05-017 (seventy years).
-7. **Books.** Jeremiah.
-8. **Merged records.** Jer.P3.concept.12.
-9. **Open disagreements.** None.
+1. **Name.** The new and everlasting covenant.
+2. **Description.** "Behold, days are coming, declares YHWH, when I will cut with the house of Israel and the house of Judah a new covenant" (Jer 31:31).
+3. **Original terms.** berit hadashah, "new covenant"; natatti et-torati beqirbam ve`al-libbam ekhtavennah, "I will put my law within them and write it on their heart" (Jer 31:33); kullam yed`u oti, "they shall all know me"; eslah la`avonam, "I will forgive their iniquity" (Jer 31:34); berit `olam, "everlasting covenant" (Jer 32:40; 50:5; Ezek 16:60; 37:26); berit shalom, "covenant of peace" (Ezek 34:25; 37:26); lev ehad vederekh ehad, "one heart and one way" (Jer 32:39).
+4. **Includes and excludes.** Includes: the covenant YHWH will make after the exile, unlike the one broken at the exodus, with the law on the heart, knowledge of YHWH and forgiveness (Jer 31:31-34); the everlasting covenant in which YHWH will not turn from doing good and puts his fear in their heart (Jer 32:37-41); the covenant remembered from Jerusalem's youth and established for ever (Ezek 16:59-63); the covenant of peace with security in the land, David the prince, and the sanctuary in their midst for ever (Ezek 34:25-31; 37:24-28). Excludes: the Sinai covenant as broken (G05-013).
+5. **Belongs to.** G05-012.
+6. **Contains.** G05-021 (the new heart and new spirit); G05-022 (shame and self-loathing in restoration); G05-023 (cleansing and atonement). Also G05-027 (the covenant formula).
+7. **Books.** Jeremiah, Ezekiel.
+8. **Merged records.** Jer.P3.concept.04; Ezek.concept.20. Reason: both books name the same covenant berit `olam, made in the restoration after the exile, with the same gifts (a heart given, the formula of belonging, YHWH's lasting good): Jer 32:40 vekharatti lahem berit `olam ... ve'et-yir'ati etten bilvavam; Ezek 37:26 vekharatti lahem berit shalom berit `olam yihyeh ittam. Jeremiah's record already holds berit `olam (32:40; 50:5). For the director's judgement: Jeremiah calls it "new, not like the covenant" of the exodus (31:32), while Ezekiel says YHWH "remembers my covenant with you in the days of your youth" and establishes an everlasting one (16:60). The two do not contradict each other in the text, but the council should confirm that one concept is meant.
+9. **Open disagreements.** The promise to the Levites in Jer 33:18-22, named beside the covenant with David, and the change of priesthood in Heb 7:11-12 (Jer.P3.H-07); and Jer 33:14-26, which the Greek lacks (Jer.P3.H-08). Both are recorded in G05-025, where the passage belongs.
 
-###### G05-017. Seventy years
+##### G05-021. The new heart and new spirit
 
-1. **Name.** Seventy years.
-2. **Description.** "When seventy years are completed for Babylon I will visit you, and I will establish on you my good word, to bring you back to this place" (Jer 29:10).
-3. **Original terms.** shiv`im shanah, "seventy years"; kimlo't shiv`im shanah, "when seventy years are completed" (Jer 25:12).
-4. **Includes and excludes.** Includes: the fixed term of Babylon's dominion and of the exile, after which Babylon is visited and Israel brought back (Jer 25:11-12; 29:10). Excludes: other numbers of years.
-5. **Belongs to.** G05-016; G05-036 (the word of YHWH fulfilled, as "my good word" established).
+1. **Name.** The new heart and new spirit.
+2. **Description.** "I will give you a new heart, and a new spirit I will put within you; I will take away the heart of stone from your flesh and give you a heart of flesh" (Ezek 36:26).
+3. **Original terms.** lev hadash veruah hadashah, "a new heart and a new spirit"; lev ha'even, "the heart of stone"; lev basar, "a heart of flesh"; lev ehad, "one heart" (Ezek 11:19); `asu lakhem lev hadash, "make yourselves a new heart" (Ezek 18:31).
+4. **Includes and excludes.** Includes: the heart and spirit given by YHWH in the restoration (Ezek 11:19; 36:26), and the call to make a new heart (Ezek 18:31), which Ezekiel sets side by side. In Jeremiah the same gift is held within the heart record (Jer 24:7; 32:39, Jer.P3.concept.06). Excludes: YHWH's own spirit given within them (G05-098), which follows in 36:27.
+5. **Belongs to.** G05-020; G05-031 (the heart).
 6. **Contains.** None.
-7. **Books.** Jeremiah.
-8. **Merged records.** Jer.P3.concept.13.
+7. **Books.** Ezekiel.
+8. **Merged records.** Ezek.concept.16.
 9. **Open disagreements.** None.
 
-##### G05-018. Removal from YHWH's presence: uprooting from the good land and exile
+##### G05-022. Shame and self-loathing in restoration
 
-1. **Name.** Removal from YHWH's presence: uprooting from the good land and exile.
-2. **Description.** "Until YHWH removed Israel from his presence, as he had spoken by all his servants the prophets; and Israel was exiled from its land to Assyria to this day" (2 Kgs 17:23).
-3. **Original terms.** hesir me`al panav, "remove from his presence"; hishlikh me`al panav, "cast from his presence" (2 Kgs 13:23; 17:20; 24:20); natash me`al ha'adamah hattovah, "uproot from the good land" (1 Kgs 14:15); hikhrit me`al pene ha'adamah, "cut off from the face of the land" (1 Kgs 9:7); vayyigel, "and he was exiled"; shevum shovehem, "their captors carry them captive" (1 Kgs 8:46).
-4. **Includes and excludes.** Includes: the threat of uprooting and captivity in Solomon's prayer and in YHWH's answer (1 Kgs 8:46; 9:6-7); Ahijah's word on Israel (1 Kgs 14:15); its fulfilment for Israel and then for Judah (2 Kgs 17:18-23; 23:27; 24:3, 20; 25:21); YHWH's withholding of it for a time for his covenant's sake (2 Kgs 13:23). Excludes: plucking up and planting as YHWH's two works over nations (G05-037), though Jeremiah's natash is the same verb as 1 Kgs 14:15.
-5. **Belongs to.** G05-013.
-6. **Contains.** G05-019 (the remnant).
-7. **Books.** 1 Kings, 2 Kings.
-8. **Merged records.** 1Kgs.P3.concept.08; 2Kgs.P3.concept.15. Reason: the threat in 1 Kgs 9:7 ("Israel ... and the house ... I will send away from my presence", me`al panai) is carried out in the same words in 2 Kgs 17:23 and 24:3, 20 (me`al panav). One idea, threatened and fulfilled.
-9. **Open disagreements.** None.
-
-###### G05-019. The remnant
-
-1. **Name.** The remnant.
-2. **Description.** "For out of Jerusalem will go a remnant, and survivors from Mount Zion; the zeal of YHWH will do this" (2 Kgs 19:31).
-3. **Original terms.** she'erit, "remnant"; peletah / pelitim, "survivors, escapees"; hish'arti beyisra'el shiv`at alafim, "I have left in Israel seven thousand" (1 Kgs 19:18); vehotarti, "I will leave over" (Ezek 6:8); hatte'enim hattovot, "the good figs" (Jer 24:5); nafsho leshalal, "his life as a prize of war" (Jer 45:5).
-4. **Includes and excludes.** Includes: the remnant YHWH leaves after judgement and gathers again (Jer 23:3; 31:7; Ezek 6:8-10; 14:22-23); the seven thousand who have not bowed to Baal, and the hundred prophets hidden by Obadiah (1 Kgs 18:4; 19:18); the remnant of Judah left in the land and the remnant cast off (2 Kgs 19:4, 30-31; 21:14; 25:22); in Jeremiah, the exiles as the good figs and the remnant in Egypt that will perish (Jer 24; 42:15-17; 44:14). Excludes: the restoration as a whole (G05-051), into which the remnant is gathered.
-5. **Belongs to.** G05-018; G05-051 (the restoration of fortunes).
+1. **Name.** Shame and self-loathing in restoration.
+2. **Description.** "There you shall remember your ways and all your deeds by which you defiled yourselves, and you shall loathe yourselves for all the evils that you have done" (Ezek 20:43).
+3. **Original terms.** venaqottu bifnehem, "they shall loathe themselves" (Ezek 6:9; 20:43; 36:31); vezakhart ... venikhlamt, "you shall remember and be ashamed" (Ezek 16:61, 63); bosh, "be ashamed".
+4. **Includes and excludes.** Includes: the remembering and shame that follow YHWH's restoring and covenant-making, not precede them (Ezek 16:60-63; 36:31-32). Excludes: the shame of the defeated before enemies (G05-081).
+5. **Belongs to.** G05-020.
 6. **Contains.** None.
-7. **Books.** Jeremiah, Ezekiel, 1 Kings, 2 Kings.
-8. **Merged records.** Jer.P3.concept.15; Ezek.concept.24; 1Kgs.P3.concept.18; 2Kgs.P3.concept.16. Reason: one word group (she'erit, peletah, the hiphil of sh'r and ytr) for the same idea, those whom YHWH leaves alive through the judgement.
-9. **Open disagreements.** Elijah says "I alone am left" (1 Kgs 19:10, 14) beside Obadiah's hundred prophets (18:4) and YHWH's seven thousand (19:18). The 1 Kings record holds the three together and the text does not harmonise them; no record hands this on as a dispute.
+7. **Books.** Ezekiel.
+8. **Merged records.** Ezek.concept.34.
+9. **Open disagreements.** None.
 
-#### G05-020. Hearing YHWH's voice, and rebellion against his mouth
+##### G05-023. Cleansing and atonement
+
+1. **Name.** Cleansing and atonement.
+2. **Description.** "I will sprinkle clean water on you, and you shall be clean from all your uncleannesses, and from all your idols I will cleanse you" (Ezek 36:25).
+3. **Original terms.** zaraq mayim tehorim, "sprinkle clean water"; tihher, "cleanse"; kipper, "atone, make atonement" (Ezek 43:20, 26; 45:15, 17, 20); vekhapperu et-habbayit, "and you shall atone for the house" (Ezek 45:20); eslah, "I will forgive" (Jer 31:34, held in G05-020).
+4. **Includes and excludes.** Includes: YHWH's cleansing of the people from uncleanness and idols (Ezek 36:25, 33; 37:23); the atonement made for the altar and the house in the restored sanctuary (Ezek 43:18-27; 45:15-20). Excludes: forgiveness asked in prayer toward the house (G05-075), which is a related idea named in other words.
+5. **Belongs to.** G05-020; G05-097 (the law of the house).
+6. **Contains.** None.
+7. **Books.** Ezekiel.
+8. **Merged records.** Ezek.concept.38.
+9. **Open disagreements.** None.
+
+#### G05-024. Hearing YHWH's voice, and rebellion against his mouth
 
 1. **Name.** Hearing YHWH's voice, and rebellion against his mouth.
 2. **Description.** "This word I commanded them: Hear my voice, and I will be your God and you shall be my people; and walk in all the way that I command you, that it may be well with you" (Jer 7:23).
@@ -257,67 +305,7 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 8. **Merged records.** Jer.P3.concept.24; 1Kgs.P3.concept.22; Ezek.concept.9. Reason: the same pair of hearing the voice or word of YHWH and rebelling against it. 1 Kgs 13:21 ya`an ki marita pi YHWH uses the root mrh of Ezekiel's bet meri, and Lam 1:18 ki fihu mariti has the same phrase. Ezek 2:5 joins the name to the hearing: im-yishme`u ve'im-yehdalu ki bet meri hemmah. This merge most needs the director's judgement among those of this entry: Ezekiel's record names a people, the others an act.
 9. **Open disagreements.** None.
 
-#### G05-021. The covenant formula: "they shall be my people, and I will be their God"
-
-1. **Name.** The covenant formula: "they shall be my people, and I will be their God".
-2. **Description.** "You shall dwell in the land that I gave to your fathers, and you shall be my people, and I will be your God" (Ezek 36:28).
-3. **Original terms.** vehayu li le`am va'ani ehyeh lahem lelohim, "they shall be my people and I will be their God" (Ezek 11:20; 14:11; 36:28; 37:23, 27); in Jeremiah vehayiti lakhem lelohim ve'attem tihyu-li le`am (Jer 7:23; 11:4; 24:7; 30:22; 31:33; 32:38).
-4. **Includes and excludes.** Includes: the formula as the bond of the Sinai covenant (Jer 7:23; 11:4) and of the covenant restored (Ezek 36:28; 37:27; Jer 31:33). Excludes: other statements of belonging without the paired formula.
-5. **Belongs to.** G05-012; G05-022.
-6. **Contains.** None.
-7. **Books.** Ezekiel.
-8. **Merged records.** Ezek.concept.19. The Jeremiah occurrences are held within Jer.P3.concept.04 and Jer.P3.concept.24; they are named here and not merged, because those records name larger ideas.
-9. **Open disagreements.** None.
-
-#### G05-022. The new and everlasting covenant
-
-1. **Name.** The new and everlasting covenant.
-2. **Description.** "Behold, days are coming, declares YHWH, when I will cut with the house of Israel and the house of Judah a new covenant" (Jer 31:31).
-3. **Original terms.** berit hadashah, "new covenant"; natatti et-torati beqirbam ve`al-libbam ekhtavennah, "I will put my law within them and write it on their heart" (Jer 31:33); kullam yed`u oti, "they shall all know me"; eslah la`avonam, "I will forgive their iniquity" (Jer 31:34); berit `olam, "everlasting covenant" (Jer 32:40; 50:5; Ezek 16:60; 37:26); berit shalom, "covenant of peace" (Ezek 34:25; 37:26); lev ehad vederekh ehad, "one heart and one way" (Jer 32:39).
-4. **Includes and excludes.** Includes: the covenant YHWH will make after the exile, unlike the one broken at the exodus, with the law on the heart, knowledge of YHWH and forgiveness (Jer 31:31-34); the everlasting covenant in which YHWH will not turn from doing good and puts his fear in their heart (Jer 32:37-41); the covenant remembered from Jerusalem's youth and established for ever (Ezek 16:59-63); the covenant of peace with security in the land, David the prince, and the sanctuary in their midst for ever (Ezek 34:25-31; 37:24-28). Excludes: the Sinai covenant as broken (G05-013).
-5. **Belongs to.** G05-012.
-6. **Contains.** G05-023 (the new heart and new spirit); G05-024 (cleansing and atonement); G05-025 (shame and self-loathing in restoration). Also G05-021 (the covenant formula).
-7. **Books.** Jeremiah, Ezekiel.
-8. **Merged records.** Jer.P3.concept.04; Ezek.concept.20. Reason: both books name the same covenant berit `olam, made in the restoration after the exile, with the same gifts (a heart given, the formula of belonging, YHWH's lasting good): Jer 32:40 vekharatti lahem berit `olam ... ve'et-yir'ati etten bilvavam; Ezek 37:26 vekharatti lahem berit shalom berit `olam yihyeh ittam. Jeremiah's record already holds berit `olam (32:40; 50:5). For the director's judgement: Jeremiah calls it "new, not like the covenant" of the exodus (31:32), while Ezekiel says YHWH "remembers my covenant with you in the days of your youth" and establishes an everlasting one (16:60). The two do not contradict each other in the text, but the council should confirm that one concept is meant.
-9. **Open disagreements.** The promise to the Levites in Jer 33:18-22, named beside the covenant with David, and the change of priesthood in Heb 7:11-12 (Jer.P3.H-07); and Jer 33:14-26, which the Greek lacks (Jer.P3.H-08). Both are recorded in G05-026, where the passage belongs.
-
-##### G05-023. The new heart and new spirit
-
-1. **Name.** The new heart and new spirit.
-2. **Description.** "I will give you a new heart, and a new spirit I will put within you; I will take away the heart of stone from your flesh and give you a heart of flesh" (Ezek 36:26).
-3. **Original terms.** lev hadash veruah hadashah, "a new heart and a new spirit"; lev ha'even, "the heart of stone"; lev basar, "a heart of flesh"; lev ehad, "one heart" (Ezek 11:19); `asu lakhem lev hadash, "make yourselves a new heart" (Ezek 18:31).
-4. **Includes and excludes.** Includes: the heart and spirit given by YHWH in the restoration (Ezek 11:19; 36:26), and the call to make a new heart (Ezek 18:31), which Ezekiel sets side by side. In Jeremiah the same gift is held within the heart record (Jer 24:7; 32:39, Jer.P3.concept.06). Excludes: YHWH's own spirit given within them (G05-098), which follows in 36:27.
-5. **Belongs to.** G05-022; G05-031 (the heart).
-6. **Contains.** None.
-7. **Books.** Ezekiel.
-8. **Merged records.** Ezek.concept.16.
-9. **Open disagreements.** None.
-
-##### G05-024. Cleansing and atonement
-
-1. **Name.** Cleansing and atonement.
-2. **Description.** "I will sprinkle clean water on you, and you shall be clean from all your uncleannesses, and from all your idols I will cleanse you" (Ezek 36:25).
-3. **Original terms.** zaraq mayim tehorim, "sprinkle clean water"; tihher, "cleanse"; kipper, "atone, make atonement" (Ezek 43:20, 26; 45:15, 17, 20); vekhapperu et-habbayit, "and you shall atone for the house" (Ezek 45:20); eslah, "I will forgive" (Jer 31:34, held in G05-022).
-4. **Includes and excludes.** Includes: YHWH's cleansing of the people from uncleanness and idols (Ezek 36:25, 33; 37:23); the atonement made for the altar and the house in the restored sanctuary (Ezek 43:18-27; 45:15-20). Excludes: forgiveness asked in prayer toward the house (G05-075), which is a related idea named in other words.
-5. **Belongs to.** G05-022; G05-097 (the law of the house).
-6. **Contains.** None.
-7. **Books.** Ezekiel.
-8. **Merged records.** Ezek.concept.38.
-9. **Open disagreements.** None.
-
-##### G05-025. Shame and self-loathing in restoration
-
-1. **Name.** Shame and self-loathing in restoration.
-2. **Description.** "There you shall remember your ways and all your deeds by which you defiled yourselves, and you shall loathe yourselves for all the evils that you have done" (Ezek 20:43).
-3. **Original terms.** venaqottu bifnehem, "they shall loathe themselves" (Ezek 6:9; 20:43; 36:31); vezakhart ... venikhlamt, "you shall remember and be ashamed" (Ezek 16:61, 63); bosh, "be ashamed".
-4. **Includes and excludes.** Includes: the remembering and shame that follow YHWH's restoring and covenant-making, not precede them (Ezek 16:60-63; 36:31-32). Excludes: the shame of the defeated before enemies (G05-081).
-5. **Belongs to.** G05-022.
-6. **Contains.** None.
-7. **Books.** Ezekiel.
-8. **Merged records.** Ezek.concept.34.
-9. **Open disagreements.** None.
-
-#### G05-026. Permanence pledged by the order of creation: Israel, David and the Levites
+#### G05-025. Permanence pledged by the order of creation: Israel, David and the Levites
 
 1. **Name.** Permanence pledged by the order of creation: Israel, David and the Levites.
 2. **Description.** "If these ordinances depart from before me, declares YHWH, then the seed of Israel also shall cease from being a nation before me for ever" (Jer 31:36).
@@ -329,16 +317,28 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 8. **Merged records.** Jer.P3.concept.25.
 9. **Open disagreements.** (a) The Levites: Jeremiah states the promise to the Levites in the same form as the promise to David (33:21 gam-beriti tufar et-david `avdi ... ve'et-halviyyim hakkohanim), while Heb 7:12 speaks of the priesthood changed. The record holds both and says Jeremiah does not show how the promise is kept (Jer.P3.H-07). (b) The Greek: Rahlfs passes from 33:13 to 34:1 without 33:14-26; the analyst read the Hebrew and makes no claim on which edition is earlier (Jer.P3.H-08; citation needed: DJD 15 for 4QJer b, d). (c) 1 Kgs 2:4 has the throne promise with a condition (lo-yikkaret lekha ish me`al kisse' yisra'el), Jer 33:17 without one; Jer.P3.H-01 records the shared wording without deciding which book draws on the other. See G05-059.
 
-#### G05-027. The sabbath, hallowed or profaned: a sign between YHWH and Israel
+#### G05-026. The sabbath, hallowed or profaned: a sign between YHWH and Israel
 
 1. **Name.** The sabbath, hallowed or profaned: a sign between YHWH and Israel.
 2. **Description.** "I also gave them my sabbaths, to be a sign between me and them, that they might know that I am YHWH who sanctifies them" (Ezek 20:12).
 3. **Original terms.** yom hashshabbat, "the sabbath day"; leqaddesh et-yom hashshabbat, "to hallow the sabbath day" (Jer 17:22, 24); al-tis'u massa', "carry no burden" (Jer 17:21); shabbetotai, "my sabbaths"; le'ot beni uvenehem, "for a sign between me and them"; hillelu, "they profaned" (Ezek 20:13, 16, 21, 24; 22:8, 26).
-4. **Includes and excludes.** Includes: the sabbath to be hallowed by not carrying burdens through the gates, with the promise to the city and the threat of fire (Jer 17:19-27); the sabbaths given as a sign, profaned in the wilderness and in Jerusalem, and kept by the priests of the restored house (Ezek 20; 22:8, 26; 44:24). Lamentations' "YHWH caused feast and sabbath to be forgotten in Zion" (Lam 2:6) is held in G05-074. Excludes: the sabbath year, which is in G05-014 (Jer 34:14).
+4. **Includes and excludes.** Includes: the sabbath to be hallowed by not carrying burdens through the gates, with the promise to the city and the threat of fire (Jer 17:19-27); the sabbaths given as a sign, profaned in the wilderness and in Jerusalem, and kept by the priests of the restored house (Ezek 20; 22:8, 26; 44:24). Lamentations' "YHWH caused feast and sabbath to be forgotten in Zion" (Lam 2:6) is held in G05-074. Excludes: the sabbath year, which is in G05-018 (Jer 34:14).
 5. **Belongs to.** G05-012; G05-095 (holy and common).
 6. **Contains.** None.
 7. **Books.** Jeremiah, Ezekiel.
 8. **Merged records.** Jer.P3.concept.26; Ezek.concept.45. Reason: one idea in the same terms, the sabbath to be hallowed (qiddesh) and not profaned (hillel), as the test of the people's keeping of the covenant (Jer 17:22, 27; Ezek 20:12-13; 22:8).
+9. **Open disagreements.** None.
+
+#### G05-027. The covenant formula: "they shall be my people, and I will be their God"
+
+1. **Name.** The covenant formula: "they shall be my people, and I will be their God".
+2. **Description.** "You shall dwell in the land that I gave to your fathers, and you shall be my people, and I will be your God" (Ezek 36:28).
+3. **Original terms.** vehayu li le`am va'ani ehyeh lahem lelohim, "they shall be my people and I will be their God" (Ezek 11:20; 14:11; 36:28; 37:23, 27); in Jeremiah vehayiti lakhem lelohim ve'attem tihyu-li le`am (Jer 7:23; 11:4; 24:7; 30:22; 31:33; 32:38).
+4. **Includes and excludes.** Includes: the formula as the bond of the Sinai covenant (Jer 7:23; 11:4) and of the covenant restored (Ezek 36:28; 37:27; Jer 31:33). Excludes: other statements of belonging without the paired formula.
+5. **Belongs to.** G05-012; G05-020.
+6. **Contains.** None.
+7. **Books.** Ezekiel.
+8. **Merged records.** Ezek.concept.19. The Jeremiah occurrences are held within Jer.P3.concept.04 and Jer.P3.concept.24; they are named here and not merged, because those records name larger ideas.
 9. **Open disagreements.** None.
 
 #### G05-028. The book of the law of Moses
@@ -382,9 +382,9 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 1. **Name.** The heart: turned or whole, stubborn, deceitful, and tested by YHWH.
 2. **Description.** "The heart is more deceitful than all things, and incurable; who can know it?" (Jer 17:9).
 3. **Original terms.** sheirirut libbam hara`, "the stubbornness of their evil heart"; `aqov hallev mikkol, "the heart is deceitful above all"; lev sorer umoreh, "a stubborn and rebellious heart" (Jer 5:23); himmolu laYHWH vehasiru `orlot levavkhem, "circumcise yourselves to YHWH and remove the foreskins of your heart" (Jer 4:4); bohen lev, "who tests the heart" (Jer 17:10); levavkhem shalem `im YHWH, "your heart whole with YHWH" (1 Kgs 8:61); hittu et-levavo ahare elohim aherim, "they turned his heart after other gods" (1 Kgs 11:4); natah levavo me`im YHWH, "his heart turned from YHWH" (1 Kgs 11:9).
-4. **Includes and excludes.** Includes: the heart as the seat of the people's turning from YHWH, its stubbornness and deceit (Jer 7:24; 17:1, 9); YHWH who tests the heart (Jer 17:10; 1 Kgs 8:39); the heart whole with YHWH or turned by foreign wives (1 Kgs 8:58-61; 11:2-9; 15:3, 14); the call to circumcise the heart and the promise of a heart given to know and fear him (Jer 4:4; 24:7; 32:39-40). Excludes: the new heart and new spirit of Ezekiel, written as G05-023; idols set up in the heart (G05-005).
+4. **Includes and excludes.** Includes: the heart as the seat of the people's turning from YHWH, its stubbornness and deceit (Jer 7:24; 17:1, 9); YHWH who tests the heart (Jer 17:10; 1 Kgs 8:39); the heart whole with YHWH or turned by foreign wives (1 Kgs 8:58-61; 11:2-9; 15:3, 14); the call to circumcise the heart and the promise of a heart given to know and fear him (Jer 4:4; 24:7; 32:39-40). Excludes: the new heart and new spirit of Ezekiel, written as G05-021; idols set up in the heart (G05-005).
 5. **Belongs to.** None.
-6. **Contains.** G05-023 (the new heart and new spirit), written under G05-022.
+6. **Contains.** G05-021 (the new heart and new spirit), written under G05-020.
 7. **Books.** Jeremiah, 1 Kings.
 8. **Merged records.** Jer.P3.concept.06; 1Kgs.P3.concept.11. Reason: both records name the heart's standing toward YHWH: whole or turned (1 Kings), stubborn, uncircumcised or given anew (Jeremiah). Jer 32:39-40 "one heart ... that they may not turn from me" (levilti sur me`alai) and 1 Kgs 11:9 natah levavo me`im YHWH name one movement of the heart from or toward YHWH.
 9. **Open disagreements.** 1 Kgs 18:37 ve'attah hasibbota et-libbam ahorannit: whether YHWH has turned their heart back to himself, or turned it backward (away). The record leaves it open; ahorannit elsewhere means "backward" (Gen 9:23; 1 Sam 4:18; 2 Kgs 20:10), while the context of the prayer favours "back" to YHWH; the Greek is as open as the Hebrew (1Kgs.P3.H-09). To be settled by the word study of ahorannit and the hiphil of svv with lev.
@@ -430,7 +430,7 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 1. **Name.** The prophet as a sign (mofet).
 2. **Description.** "Ezekiel shall be a sign to you: according to all that he has done you shall do; when it comes, you shall know that I am the Lord YHWH" (Ezek 24:24).
 3. **Original terms.** mofet, "sign, portent"; ki-mofet netattikha leveit yisra'el, "for I have made you a sign to the house of Israel" (Ezek 12:6, 11).
-4. **Includes and excludes.** Includes: the prophet's acts and sufferings as a sign of what is coming on the people: the exile's baggage (Ezek 12:1-16), the death of his wife unmourned (Ezek 24:15-27). Excludes: the sign of the sabbath (G05-027).
+4. **Includes and excludes.** Includes: the prophet's acts and sufferings as a sign of what is coming on the people: the exile's baggage (Ezek 12:1-16), the death of his wife unmourned (Ezek 24:15-27). Excludes: the sign of the sabbath (G05-026).
 5. **Belongs to.** G05-032.
 6. **Contains.** None.
 7. **Books.** Ezekiel.
@@ -442,9 +442,9 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 1. **Name.** The word of YHWH: watched over, and fulfilled as he spoke.
 2. **Description.** "YHWH said to me, You have seen well, for I am watching over my word to perform it" (Jer 1:12).
 3. **Original terms.** shoqed ani `al-devari la`asoto, "I am watching over my word to do it"; devar-mi yaqum, "whose word will stand" (Jer 44:28); kidvar YHWH asher dibber, "according to the word of YHWH which he spoke" (1 Kgs 14:18; 2 Kgs 1:17); heqim et-devaro, "he established his word" (1 Kgs 8:20); lo-nafal davar ehad, "not one word has fallen" (1 Kgs 8:56); lo yippol middevar YHWH artsah, "nothing of the word of YHWH will fall to the ground" (2 Kgs 10:10); lo timmashekh `od, "it will not be delayed any more" (Ezek 12:25, 28); ani YHWH dibbarti ve`asiti, "I YHWH have spoken and I will do it" (Ezek 37:14); ketov lekha el-sefer, "write in a book" (Jer 30:2; 36:2).
-4. **Includes and excludes.** Includes: YHWH's word put in the prophet's mouth, watched over, written, burned and written again (Jer 1:9; 36); the word that stands against the word of men (Jer 44:28-29); the fulfilment noted "as YHWH spoke" through the history of the kings, from Eli's house to the fall of Jerusalem (1 Kgs 2:27; 15:29; 16:12, 34; 22:38; 2 Kgs 10:10; 23:16; 24:2, 13); the answer to the proverb "the days are long and every vision perishes" (Ezek 12:21-28). Excludes: obedience to the word (G05-020), and true and false prophecy (G05-032).
+4. **Includes and excludes.** Includes: YHWH's word put in the prophet's mouth, watched over, written, burned and written again (Jer 1:9; 36); the word that stands against the word of men (Jer 44:28-29); the fulfilment noted "as YHWH spoke" through the history of the kings, from Eli's house to the fall of Jerusalem (1 Kgs 2:27; 15:29; 16:12, 34; 22:38; 2 Kgs 10:10; 23:16; 24:2, 13); the answer to the proverb "the days are long and every vision perishes" (Ezek 12:21-28). Excludes: obedience to the word (G05-024), and true and false prophecy (G05-032).
 5. **Belongs to.** None.
-6. **Contains.** G05-037 (plucking up and planting); G05-038 (the sentence on a royal house); G05-039 (rest round about). Also G05-013 (the curses carried out), G05-017 (seventy years) and G05-020 (hearing the voice), written under G05-012; G05-001 for the prophets' warning; G05-060 (the kingdom torn).
+6. **Contains.** G05-037 (plucking up and planting); G05-038 (the sentence on a royal house); G05-039 (rest round about). Also G05-013 (the curses carried out), G05-015 (seventy years) and G05-024 (hearing the voice), written under G05-012. Related: G05-061 (the kingdom torn), brought about "to establish his word" (1 Kgs 12:15).
 7. **Books.** Jeremiah, Ezekiel, 1 Kings, 2 Kings.
 8. **Merged records.** Jer.P3.concept.08; Ezek.concept.32; 1Kgs.P3.concept.01; 2Kgs.P3.concept.01. Reason: one idea, the word spoken by YHWH that he himself brings to pass without fail. 1 Kgs 8:56 lo-nafal davar ehad and 2 Kgs 10:10 lo yippol ... artsah use the same picture; Ezek 12:25 "the word that I speak will be done" (ki ani YHWH adabber ... veye`aseh) and Jer 1:12 "to do it" (la`asoto) name the same doing. The 2 Kings record makes the prophets' warning (2Kgs.P3.concept.13) belong here; that record is merged into G05-001, which is named here as related.
 9. **Open disagreements.** Lam.P3.H09 asks for a rule for links to oracles that a later, overlapping book reports as spoken earlier (Lam 2:8, 17 and 2 Kgs 21:10-13, "the line of Samaria"). It bears on the links behind this entry, not on the entry itself.
@@ -454,7 +454,7 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 1. **Name.** Plucking up and planting: the two works of YHWH.
 2. **Description.** "See, I have appointed you this day over the nations and over the kingdoms, to pluck up and to break down, to destroy and to overthrow, to build and to plant" (Jer 1:10).
 3. **Original terms.** lintosh velintots ulha'avid velaharos livnot velintoa`, "to pluck up, break down, destroy, overthrow, build and plant"; uvenitim velo ehros untatim velo ettosh, "I will build them and not overthrow, plant them and not pluck up" (Jer 24:6; 42:10); shaqadti `alehem, "I watched over them" (Jer 31:28).
-4. **Includes and excludes.** Includes: the prophet's charge over nations; the rule that YHWH relents over a nation that turns, or over a nation that does evil (Jer 18:7-10); the promise to build and plant the exiles (Jer 24:6; 29:5; 31:28; 42:10); the word to Baruch, "what I have built I am breaking down" (Jer 45:4). Excludes: the uprooting of Israel from the land as a covenant curse (G05-018), though 1 Kgs 14:15 uses the same verb natash.
+4. **Includes and excludes.** Includes: the prophet's charge over nations; the rule that YHWH relents over a nation that turns, or over a nation that does evil (Jer 18:7-10); the promise to build and plant the exiles (Jer 24:6; 29:5; 31:28; 42:10); the word to Baruch, "what I have built I am breaking down" (Jer 45:4). Excludes: the uprooting of Israel from the land as a covenant curse (G05-016), though 1 Kgs 14:15 uses the same verb natash.
 5. **Belongs to.** G05-036 (Jer 31:28 joins it to YHWH's watching, shaqad, as in 1:12).
 6. **Contains.** None.
 7. **Books.** Jeremiah.
@@ -466,19 +466,19 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 1. **Name.** The sentence on a royal house.
 2. **Description.** "Therefore behold, I am bringing evil on the house of Jeroboam, and I will cut off from Jeroboam every male ... and I will burn away after the house of Jeroboam, as one burns away dung, until it is all gone" (1 Kgs 14:10).
 3. **Original terms.** hineni mevi' ra`ah el-bet, "I am bringing evil on the house of"; uvi`arti ahare vet, "I will burn away after the house of"; mashtin beqir, "every male"; hammet le... ba`ir yokhelu hakkelavim, "who dies of ... in the city the dogs will eat" (1 Kgs 14:11; 16:4; 21:24).
-4. **Includes and excludes.** Includes: the same sentence spoken on the houses of Jeroboam, Baasha and Ahab, and carried out "according to the word of YHWH" (1 Kgs 14:7-16; 15:29; 16:1-4, 12; 21:20-24). Excludes: the sin of Jeroboam (G05-007), which is its cause.
+4. **Includes and excludes.** Includes: the same sentence spoken on the houses of Jeroboam, Baasha and Ahab, and carried out "according to the word of YHWH" (1 Kgs 14:7-16; 15:29; 16:1-4, 12; 21:20-24). Excludes: the sin of Jeroboam (G05-008), which is its cause.
 5. **Belongs to.** G05-036.
 6. **Contains.** None.
 7. **Books.** 1 Kings.
 8. **Merged records.** 1Kgs.P3.concept.14.
-9. **Open disagreements.** Jehu, who carries out the sentence on Ahab's house in 2 Kings, is praised in 2 Kgs 10:30 and his house is visited for the blood of Jezreel in Hos 1:4 (2 Kings H-04). See G05-011.
+9. **Open disagreements.** Jehu, who carries out the sentence on Ahab's house in 2 Kings, is praised in 2 Kgs 10:30 and his house is visited for the blood of Jezreel in Hos 1:4 (2 Kings H-04). See G05-007.
 
 #### G05-039. Rest round about, and peace
 
 1. **Name.** Rest round about, and peace.
 2. **Description.** "Now YHWH my God has given me rest round about; there is no adversary and no evil occurrence" (1 Kgs 5:18).
 3. **Original terms.** heniah YHWH elohai li missaviv, "YHWH my God has given me rest round about"; en satan ve'en pega` ra`, "no adversary and no evil occurrence"; menuhah, "rest" (1 Kgs 8:56); veshalom hayah lo mikkol-`avarav, "and he had peace on all sides" (1 Kgs 5:4); ish tahat gafno vetahat te'enato, "each under his vine and under his fig tree" (1 Kgs 5:5).
-4. **Includes and excludes.** Includes: the rest given in Solomon's days as the fulfilment of YHWH's word by Moses (1 Kgs 8:56) and as the condition for building the house (1 Kgs 5:17-19); the peace on David's house (1 Kgs 2:33); its end when YHWH raised adversaries (1 Kgs 11:14, 23, held in G05-066). Excludes: the false "peace" of the prophets (G05-032); the covenant of peace (G05-022), a related promise named in other words.
+4. **Includes and excludes.** Includes: the rest given in Solomon's days as the fulfilment of YHWH's word by Moses (1 Kgs 8:56) and as the condition for building the house (1 Kgs 5:17-19); the peace on David's house (1 Kgs 2:33); its end when YHWH raised adversaries (1 Kgs 11:14, 23, held in G05-066). Excludes: the false "peace" of the prophets (G05-032); the covenant of peace (G05-020), a related promise named in other words.
 5. **Belongs to.** G05-036; G05-056 (the promise to David).
 6. **Contains.** None.
 7. **Books.** 1 Kings.
@@ -598,8 +598,8 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 1. **Name.** Rejected for ever? YHWH's rejection of his people and its limit.
 2. **Description.** "For the Lord will not cast off for ever" (Lam 3:31).
 3. **Original terms.** zanah, "cast off" (Lam 2:7; 3:17, 31); ma'as, "reject" (Lam 5:22); le`olam, "for ever"; lanetsah, "for ever" (Lam 5:20); shakhah, "forget"; `azav, "forsake" (Lam 5:20).
-4. **Includes and excludes.** Includes: the rejection named in the fall (Lam 2:7; 3:17, 45); the question whether it is for ever (Lam 5:20, 22); the answer that the Lord does not cast off for ever but has compassion (Lam 3:31-33). Excludes: the pledge by creation's order that Israel will not be rejected (G05-026), which answers the same question in other words: Jer 31:37 gam-ani em'as bekhol-zera` yisra'el.
-5. **Belongs to.** G05-045. Related to G05-026 and G05-018 (2 Kgs 17:20 vayyim'as YHWH bekhol-zera` yisra'el; 23:27).
+4. **Includes and excludes.** Includes: the rejection named in the fall (Lam 2:7; 3:17, 45); the question whether it is for ever (Lam 5:20, 22); the answer that the Lord does not cast off for ever but has compassion (Lam 3:31-33). Excludes: the pledge by creation's order that Israel will not be rejected (G05-025), which answers the same question in other words: Jer 31:37 gam-ani em'as bekhol-zera` yisra'el.
+5. **Belongs to.** G05-045. Related to G05-025 and G05-016 (2 Kgs 17:20 vayyim'as YHWH bekhol-zera` yisra'el; 23:27).
 6. **Contains.** None.
 7. **Books.** Lamentations.
 8. **Merged records.** Lam.P3.CON07.
@@ -622,9 +622,9 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 1. **Name.** The restoration of fortunes (shuv shevut) and the healing of the incurable wound.
 2. **Description.** "For I will bring up healing for you, and of your wounds I will heal you, declares YHWH, because they have called you an outcast: Zion, whom no one seeks" (Jer 30:17).
 3. **Original terms.** veshavti et-shevutkhem, "I will restore your fortunes" (Jer 29:14; 30:3); shuv shevut, "restore the fortunes"; arukhah, "healing, new flesh"; erpa'ekh, "I will heal you"; en merappe', "there is no healer"; yesh tiqvah le'aharitekh, "there is hope for your future" (Jer 31:17); ashiv et-shevut, of Moab, Ammon and Elam (Jer 48:47; 49:6, 39).
-4. **Includes and excludes.** Includes: the turning of the captivity and the rebuilding of the land, fields bought again (Jer 32:44; 33:6-11); the healing of a wound called incurable (Jer 30:12-17); the restoration of the fortunes of the nations (Jer 48:47; 49:39); Ezekiel's ashiv et-shevit ya`aqov (Ezek 39:25), held in G05-011. Excludes: turning to YHWH in repentance (G05-001), though Lam 2:14 joins the two (lehashiv shevutekh); the gathering itself (G05-052).
+4. **Includes and excludes.** Includes: the turning of the captivity and the rebuilding of the land, fields bought again (Jer 32:44; 33:6-11); the healing of a wound called incurable (Jer 30:12-17); the restoration of the fortunes of the nations (Jer 48:47; 49:39); Ezekiel's ashiv et-shevit ya`aqov (Ezek 39:25), held in G05-007. Excludes: turning to YHWH in repentance (G05-001), though Lam 2:14 joins the two (lehashiv shevutekh); the gathering itself (G05-052).
 5. **Belongs to.** None.
-6. **Contains.** G05-052 (the new exodus and the gathering); G05-053 (the dead made alive); G05-054 (the land of Israel). Also G05-019 (the remnant), written under G05-018.
+6. **Contains.** G05-052 (the new exodus and the gathering); G05-053 (the dead made alive); G05-054 (the land of Israel). Also G05-017 (the remnant), written under G05-016.
 7. **Books.** Jeremiah.
 8. **Merged records.** Jer.P3.concept.19.
 9. **Open disagreements.** None.
@@ -646,8 +646,8 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 1. **Name.** The dead made alive: the valley of dry bones.
 2. **Description.** "Behold, I will open your graves and bring you up from your graves, my people, and I will bring you into the land of Israel" (Ezek 37:12).
 3. **Original terms.** hatihyenah ha`atsamot ha'elleh, "can these bones live?" (Ezek 37:3); poteah et-qivroteikhem, "opening your graves"; venatatti ruhi vakhem vihyitem, "I will put my spirit in you and you shall live" (Ezek 37:14).
-4. **Includes and excludes.** Includes: the vision of the bones, the breath and the spirit, and its interpretation as the restoration of the whole house of Israel (Ezek 37:1-14). Excludes: the raising of individual dead in Kings (G05-067), a related idea in another setting; 2 Kgs 13:21, where a dead man touching Elisha's bones lives, is held there.
-5. **Belongs to.** G05-051; G05-067 (life and death in YHWH's hand).
+4. **Includes and excludes.** Includes: the vision of the bones, the breath and the spirit, and its interpretation as the restoration of the whole house of Israel (Ezek 37:1-14). Excludes: the raising of individual dead in Kings (G05-068), a related idea in another setting; 2 Kgs 13:21, where a dead man touching Elisha's bones lives, is held there.
+5. **Belongs to.** G05-051; G05-068 (life and death in YHWH's hand).
 6. **Contains.** None.
 7. **Books.** Ezekiel.
 8. **Merged records.** Ezek.concept.18. The record cites one passage (37:1-14). It is kept as a concept because the book takes it up in the spirit given (36:27; 39:29) and in the promise of life by the river (47:9), and because Kings narrates the dead made alive (1 Kgs 17:21-23; 2 Kgs 4:35; 13:21).
@@ -684,7 +684,7 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 3. **Original terms.** heqim YHWH et-devaro asher dibber, "YHWH has established his word that he spoke"; yeshev `al-kis'i, "he shall sit on my throne" (1 Kgs 1:13, 17, 30); kisse' david yihyeh nakhon, "the throne of David shall be established" (1 Kgs 2:45); hu'-yivneh habbayit lishmi, "he shall build the house for my name" (1 Kgs 5:19); `asah-li bayit, "he made me a house" (1 Kgs 2:24).
 4. **Includes and excludes.** Includes: the word to David (2 Sam 7) as it is quoted and fulfilled in Solomon's accession and building (1 Kgs 1:48; 2:24, 45; 5:19; 8:15-26; 9:5). Excludes: the condition attached to it (G05-059), set apart as its own entry; the lamp for David's sake (G05-060).
 5. **Belongs to.** None.
-6. **Contains.** G05-057 (the house of David and the David YHWH raises); G05-058 (YHWH's anointed and the fall of the kingdom); G05-059 (the condition); G05-060 ("for the sake of David my servant" and the lamp); G05-061 (the kingdom torn); G05-062 (David the measure of the kings). Also G05-026 (permanence pledged by creation), written under G05-012; G05-039 (rest), written under G05-036.
+6. **Contains.** G05-057 (the house of David and the David YHWH raises); G05-058 (YHWH's anointed and the fall of the kingdom); G05-059 (the condition); G05-060 ("for the sake of David my servant" and the lamp); G05-061 (the kingdom torn); G05-062 (David the measure of the kings). Also G05-025 (permanence pledged by creation), written under G05-012; G05-039 (rest), written under G05-036.
 7. **Books.** 1 Kings.
 8. **Merged records.** 1Kgs.P3.concept.02.
 9. **Open disagreements.** See G05-059 (the condition) and G05-057 (Coniah and the release of Jehoiachin).
@@ -723,7 +723,7 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 6. **Contains.** None.
 7. **Books.** 1 Kings.
 8. **Merged records.** 1Kgs.P3.concept.03.
-9. **Open disagreements.** 1 Kgs 2:4, 8:25 and 9:4-5 state the promise with "if", while 2 Sam 7:14-16 states the lasting kindness without condition. The 1 Kings record holds both and does not harmonise them; it notes that the throne in the condition is "the throne of Israel", that the ten tribes are torn away while a lamp remains for David's sake (11:36; 15:4), that Ps 132:12 has the condition in the same form and that Ps 89:31-38 joins chastening to an oath that does not fail (1Kgs.P3.H-03). Jer 33:17 states the throne promise without condition (G05-026). To be settled by the council reading 2 Sam 7, 1 Kgs 2:4, 8:25, 9:4-5, Ps 89, Ps 132 and Jer 33 together.
+9. **Open disagreements.** 1 Kgs 2:4, 8:25 and 9:4-5 state the promise with "if", while 2 Sam 7:14-16 states the lasting kindness without condition. The 1 Kings record holds both and does not harmonise them; it notes that the throne in the condition is "the throne of Israel", that the ten tribes are torn away while a lamp remains for David's sake (11:36; 15:4), that Ps 132:12 has the condition in the same form and that Ps 89:31-38 joins chastening to an oath that does not fail (1Kgs.P3.H-03). Jer 33:17 states the throne promise without condition (G05-025). To be settled by the council reading 2 Sam 7, 1 Kgs 2:4, 8:25, 9:4-5, Ps 89, Ps 132 and Jer 33 together.
 
 #### G05-060. "For the sake of David my servant", and the lamp in Jerusalem
 
@@ -743,7 +743,7 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 2. **Description.** "He said to Jeroboam, Take for yourself ten pieces, for thus says YHWH the God of Israel, Behold, I am tearing the kingdom from the hand of Solomon, and I will give you ten tribes" (1 Kgs 11:31).
 3. **Original terms.** qaroa` eqra` et-hammamlakhah me`alekha, "I will surely tear the kingdom from you" (1 Kgs 11:11); untattiha le`avdekha, "and give it to your servant"; qera`im, "pieces"; va'eqra` et-hammamlakhah mibbet david, "I tore the kingdom from the house of David" (1 Kgs 14:8).
 4. **Includes and excludes.** Includes: the sentence on Solomon, Ahijah's torn garment, the division of the kingdom brought about "from YHWH" (1 Kgs 11:11-13, 29-39; 12:15, 24; 14:8). Excludes: the one tribe left for David's sake (G05-060).
-5. **Belongs to.** G05-056; G05-036 (1 Kgs 12:15 lema`an haqim et-devaro).
+5. **Belongs to.** G05-056. Related to G05-036 (1 Kgs 12:15 lema`an haqim et-devaro).
 6. **Contains.** None.
 7. **Books.** 1 Kings.
 8. **Merged records.** 1Kgs.P3.concept.12.
@@ -754,7 +754,7 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 1. **Name.** David the measure of the kings: "as David his father".
 2. **Description.** "Because David did what was right in the eyes of YHWH and did not turn aside from anything that he commanded him all the days of his life, except in the matter of Uriah the Hittite" (1 Kgs 15:5).
 3. **Original terms.** ka'asher halakh david avikha, "as David your father walked" (1 Kgs 3:14; 9:4); kedavid aviv, "like David his father" (1 Kgs 11:4, 6; 15:11); vayya`as hayyashar be`ene YHWH, "he did what was right in the eyes of YHWH"; vayya`as hara` be`ene YHWH, "he did what was evil in the eyes of YHWH"; raq bidvar uriyyah hahitti, "except in the matter of Uriah the Hittite".
-4. **Includes and excludes.** Includes: the measure by which the kings of Judah, and Jeroboam as offered the same, are judged (1 Kgs 11:38; 14:8; 15:3, 11; 22:43); the exception named for David himself. Excludes: the sin of Jeroboam (G05-007), the opposite measure for the kings of Israel.
+4. **Includes and excludes.** Includes: the measure by which the kings of Judah, and Jeroboam as offered the same, are judged (1 Kgs 11:38; 14:8; 15:3, 11; 22:43); the exception named for David himself. Excludes: the sin of Jeroboam (G05-008), the opposite measure for the kings of Israel.
 5. **Belongs to.** G05-056.
 6. **Contains.** None.
 7. **Books.** 1 Kings.
@@ -780,10 +780,10 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 3. **Original terms.** ki YHWH hu' ha'elohim en `od, "that YHWH is God; there is no other" (1 Kgs 8:60); YHWH hu' ha'elohim, "YHWH, he is God" (1 Kgs 18:39); en-kamokha elohim, "there is no God like you" (1 Kgs 8:23); attah-hu' ha'elohim levaddekha, "you are God, you alone" (2 Kgs 19:15, 19); lo elohim hemmah ki im-ma`aseh yede-adam `ets va'even, "they were no gods but the work of men's hands, wood and stone" (2 Kgs 19:18); en elohim bekhol-ha'arets ki im-beyisra'el, "there is no God in all the earth but in Israel" (2 Kgs 5:15); `oseh erets bekhoho, "who made the earth by his power" (Jer 10:12); melekh haggoyim, "King of the nations" (Jer 10:7); elahayya di-shemayya ve'ar`a la `avadu, "the gods who did not make the heavens and the earth" (Jer 10:11, Aramaic); hevel hemmah, "they are vanity" (Jer 10:15).
 4. **Includes and excludes.** Includes: YHWH the true and living God, Maker and King, set against idols that are vanity (Jer 10:1-16; 27:5; 32:17); the confession that YHWH alone is God, made by Israel at Carmel, prayed by Solomon and Hezekiah, and made by Naaman (1 Kgs 8:23, 60; 18:39; 2 Kgs 5:15; 19:15-19); its purpose, that all the peoples of the earth may know it (1 Kgs 8:60; 2 Kgs 19:19). Excludes: knowing YHWH as a standing of the heart (G05-040); the recognition formula (G05-041), written under G05-040.
 5. **Belongs to.** None.
-6. **Contains.** G05-065 (YHWH King, enthroned); G05-066 (YHWH's ordering of events); G05-067 (life and death in YHWH's hand); G05-068 (the foreigner who hears of the name); G05-069 (the fear of YHWH). Also G05-009 (YHWH or Baal) and G05-010 (inquiring), written under G05-004; G05-041 (the recognition of YHWH), written under G05-040.
+6. **Contains.** G05-065 (YHWH King, enthroned); G05-066 (YHWH's ordering of events); G05-067 (the foreigner who hears of the name); G05-068 (life and death in YHWH's hand); G05-069 (the fear of YHWH). Also G05-009 (YHWH or Baal) and G05-011 (inquiring), written under G05-004; G05-041 (the recognition of YHWH), written under G05-040.
 7. **Books.** Jeremiah, 1 Kings, 2 Kings.
 8. **Merged records.** Jer.P3.concept.21; 1Kgs.P3.concept.09; 2Kgs.P3.concept.02. Reason: one confession in the same terms. Hezekiah's prayer joins all the parts of the Jeremiah record: YHWH alone God of all the kingdoms, Maker of heaven and earth, the gods "the work of men's hands, wood and stone" (2 Kgs 19:15-18; Jer 10:3-11). 2 Kgs 19:19 "that all the kingdoms of the earth may know that you, YHWH, are God alone" and 1 Kgs 8:60 "that all the peoples of the earth may know that YHWH is God; there is no other" are the same sentence. This merge needs the director's judgement because Jeremiah's record leans on creation and kingship, 1 Kings' on the confession and its knowing; the 2 Kings record joins them.
-9. **Open disagreements.** None. The 2 Kings record places 2Kgs.P3.concept.04 (inquiring) and 2Kgs.P3.concept.12 (the fear of YHWH) beneath 2Kgs.P3.concept.02; both relations are kept (G05-010, G05-069).
+9. **Open disagreements.** None. The 2 Kings record places 2Kgs.P3.concept.04 (inquiring) and 2Kgs.P3.concept.12 (the fear of YHWH) beneath 2Kgs.P3.concept.02; both relations are kept (G05-011, G05-069).
 
 #### G05-065. YHWH King, enthroned for ever with the host of heaven
 
@@ -809,19 +809,7 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 8. **Merged records.** Lam.P3.CON21; 1Kgs.P3.concept.25. Reason: both records name one idea, that what happens, including the evil, comes from YHWH's command. Lam 3:37 mi zeh amar vattehi adonai lo tsivvah is the general rule of which 1 Kgs 12:15 sibbah me`im YHWH and 22:20-23 are cases. The Lamentations record says the idea is stated once (3:37-38); it is kept as a concept because 1 Kings takes it up.
 9. **Open disagreements.** None. Ezek 14:9 (YHWH enticing the prophet, pitteti) shares the verb of 1 Kgs 22:20; the Ezekiel analyst holds it as an observation (Ezek.ho.17).
 
-#### G05-067. Life and death in YHWH's hand: he sustains his servant and gives life
-
-1. **Name.** Life and death in YHWH's hand: he sustains his servant and gives life.
-2. **Description.** "Am I God, to kill and to make alive, that this man sends to me to cure a man of his leprosy?" (2 Kgs 5:7).
-3. **Original terms.** lehamit ulehahayot, "to kill and to make alive"; vayhi, "and he lived" (2 Kgs 4:35; 13:21); hineni rofe' lakh, "behold, I am healing you" (2 Kgs 20:5); tsivviti ... lekhalkelkha, "I have commanded ... to sustain you" (1 Kgs 17:4, 9); kad haqqemah lo tikhlah, "the jar of flour shall not be spent" (1 Kgs 17:14, 16); tashov na nefesh-hayyeled hazzeh `al-qirbo, "let this child's life return into him" (1 Kgs 17:21); re'i hai benekh, "see, your son lives" (1 Kgs 17:23); qum ekhol, "arise, eat" (1 Kgs 19:5).
-4. **Includes and excludes.** Includes: YHWH's feeding of Elijah by ravens, the widow and the angel (1 Kgs 17:2-16; 19:5-8); the hiding of the prophets (1 Kgs 18:4); the raising of the widow's son and the Shunammite's son, and the dead man who touched Elisha's bones (1 Kgs 17:17-24; 2 Kgs 4:32-37; 13:21); death decreed (2 Kgs 1:16) and life added (2 Kgs 20:5-6); the king's confession that only God kills and makes alive (2 Kgs 5:7). Excludes: the valley of dry bones (G05-053), written under G05-051; deliverance from enemies (G05-104).
-5. **Belongs to.** G05-064 (2 Kgs 5:7 ha'elohim ani: only God does this).
-6. **Contains.** G05-053 (the dead made alive), written under G05-051.
-7. **Books.** 1 Kings, 2 Kings.
-8. **Merged records.** 1Kgs.P3.concept.30; 2Kgs.P3.concept.03. Reason: one idea carried through the stories of Elijah and Elisha: YHWH who keeps alive and makes alive. 1 Kgs 17:21-23 and 2 Kgs 4:34-35 tell the same act in the same form, and 2 Kgs 5:7 names it.
-9. **Open disagreements.** None.
-
-#### G05-068. The foreigner who hears of YHWH's name and comes
+#### G05-067. The foreigner who hears of YHWH's name and comes
 
 1. **Name.** The foreigner who hears of YHWH's name and comes.
 2. **Description.** "Also the foreigner, who is not of your people Israel, but comes from a far land for your name's sake" (1 Kgs 8:41).
@@ -831,6 +819,18 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 6. **Contains.** None.
 7. **Books.** 1 Kings.
 8. **Merged records.** 1Kgs.P3.concept.10.
+9. **Open disagreements.** None.
+
+#### G05-068. Life and death in YHWH's hand: he sustains his servant and gives life
+
+1. **Name.** Life and death in YHWH's hand: he sustains his servant and gives life.
+2. **Description.** "Am I God, to kill and to make alive, that this man sends to me to cure a man of his leprosy?" (2 Kgs 5:7).
+3. **Original terms.** lehamit ulehahayot, "to kill and to make alive"; vayhi, "and he lived" (2 Kgs 4:35; 13:21); hineni rofe' lakh, "behold, I am healing you" (2 Kgs 20:5); tsivviti ... lekhalkelkha, "I have commanded ... to sustain you" (1 Kgs 17:4, 9); kad haqqemah lo tikhlah, "the jar of flour shall not be spent" (1 Kgs 17:14, 16); tashov na nefesh-hayyeled hazzeh `al-qirbo, "let this child's life return into him" (1 Kgs 17:21); re'i hai benekh, "see, your son lives" (1 Kgs 17:23); qum ekhol, "arise, eat" (1 Kgs 19:5).
+4. **Includes and excludes.** Includes: YHWH's feeding of Elijah by ravens, the widow and the angel (1 Kgs 17:2-16; 19:5-8); the hiding of the prophets (1 Kgs 18:4); the raising of the widow's son and the Shunammite's son, and the dead man who touched Elisha's bones (1 Kgs 17:17-24; 2 Kgs 4:32-37; 13:21); death decreed (2 Kgs 1:16) and life added (2 Kgs 20:5-6); the king's confession that only God kills and makes alive (2 Kgs 5:7). Excludes: the valley of dry bones (G05-053), written under G05-051; deliverance from enemies (G05-104).
+5. **Belongs to.** G05-064 (2 Kgs 5:7 ha'elohim ani: only God does this).
+6. **Contains.** G05-053 (the dead made alive), written under G05-051.
+7. **Books.** 1 Kings, 2 Kings.
+8. **Merged records.** 1Kgs.P3.concept.30; 2Kgs.P3.concept.03. Reason: one idea carried through the stories of Elijah and Elisha: YHWH who keeps alive and makes alive. 1 Kgs 17:21-23 and 2 Kgs 4:34-35 tell the same act in the same form, and 2 Kgs 5:7 names it.
 9. **Open disagreements.** None.
 
 #### G05-069. The fear of YHWH
@@ -852,7 +852,7 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 3. **Original terms.** habbayit hazzeh asher niqra'-shemi `alav, "this house which is called by my name" (Jer 7:10, 11, 14, 30); ki-shimkha niqra' `al-habbayit hazzeh, "that your name is called on this house" (1 Kgs 8:43); bayit leshem YHWH, "a house for the name of YHWH" (1 Kgs 3:2; 5:17-19); yihyeh shemi sham, "my name shall be there" (1 Kgs 8:16, 29; 2 Kgs 23:27); lasum-shemi sham, "to put my name there" (1 Kgs 9:3; 11:36; 14:21; 2 Kgs 21:4, 7); hekhal YHWH, "the temple of YHWH" (Jer 7:4); mekomi asher beshilo, "my place which was in Shiloh" (Jer 7:12); kisse' khavod, "a glorious throne" (Jer 17:12).
 4. **Includes and excludes.** Includes: the house built for the name and the city chosen to put the name there (1 Kgs 5-9; 11:36; 14:21); the threat that YHWH will cast the house from his presence (1 Kgs 9:7); its defilement by Manasseh's altars and image "in the house of which YHWH said, In Jerusalem I will put my name" (2 Kgs 21:4, 7); its rejection (2 Kgs 23:27); the false trust in "the temple of YHWH" and the warning of Shiloh (Jer 7:1-15; 26:6, 9, 18); the burning of the house (Jer 52:13). Excludes: YHWH's own dwelling and presence, named in other words (G05-072).
 5. **Belongs to.** None.
-6. **Contains.** G05-071 (the glory of YHWH); G05-072 (YHWH's dwelling among his people); G05-074 (the sanctuary rejected); G05-075 (prayer toward this place). Also G05-008 (the high places), written under G05-004; G05-068 (the foreigner), written under G05-064.
+6. **Contains.** G05-071 (the glory of YHWH); G05-072 (YHWH's dwelling among his people); G05-074 (the sanctuary rejected); G05-075 (prayer toward this place). Also G05-010 (the high places), written under G05-004; G05-067 (the foreigner), written under G05-064.
 7. **Books.** Jeremiah, 1 Kings, 2 Kings.
 8. **Merged records.** Jer.P3.concept.22; 1Kgs.P3.concept.05; 2Kgs.P3.concept.20. Reason: one formula of the name and the house: Jer 7:10 habbayit hazzeh asher niqra'-shemi `alav and 1 Kgs 8:43 ki-shimkha niqra' `al-habbayit hazzeh; 1 Kgs 9:3 and 2 Kgs 21:4, 7 lasum shemi sham; 1 Kgs 8:29 and 2 Kgs 23:27 yihyeh shemi sham. The same house is promised, defiled and rejected.
 9. **Open disagreements.** None.
@@ -910,7 +910,7 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 1. **Name.** "Hear in heaven and forgive": prayer toward this place.
 2. **Description.** "Hear the plea of your servant and of your people Israel when they pray toward this place; hear in the place of your dwelling, in heaven, and when you hear, forgive" (1 Kgs 8:30).
 3. **Original terms.** veshama`ta hashshamayim vesalahta, "hear in heaven and forgive"; vehitpalelu elekha derekh, "and they pray to you toward" (1 Kgs 8:44, 48); veshavu elekha vehodu et-shemekha, "and they turn to you and confess your name" (1 Kgs 8:33, 35); shama`ti et-tefillatekha, "I have heard your prayer" (1 Kgs 9:3).
-4. **Includes and excludes.** Includes: the seven petitions of Solomon's prayer, for sin, defeat, drought, plague, the foreigner, war and captivity (1 Kgs 8:31-53), and YHWH's answer (9:3). Excludes: intercession forbidden (G05-033); forgiveness in the new covenant (G05-022).
+4. **Includes and excludes.** Includes: the seven petitions of Solomon's prayer, for sin, defeat, drought, plague, the foreigner, war and captivity (1 Kgs 8:31-53), and YHWH's answer (9:3). Excludes: intercession forbidden (G05-033); forgiveness in the new covenant (G05-020).
 5. **Belongs to.** G05-070. Related to G05-001 (turning, 8:33, 35, 47-48).
 6. **Contains.** None.
 7. **Books.** 1 Kings.
@@ -922,7 +922,7 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 1. **Name.** The judgement of the nations, and their restoration.
 2. **Description.** "The tumult has come to the end of the earth, for YHWH has a dispute with the nations; he is entering into judgement with all flesh; the wicked he gives to the sword, declares YHWH" (Jer 25:31).
 3. **Original terms.** navi' laggoyim, "a prophet to the nations" (Jer 1:5); `al-haggoyim, "concerning the nations" (Jer 46:1); riv laYHWH baggoyim, "YHWH has a dispute with the nations"; ashiv et-shevut, "I will restore the fortunes" (Jer 48:47; 49:6, 39); elekha goyim yavo'u me'afse-arets, "to you nations will come from the ends of the earth" (Jer 16:19); venivnu betokh `ammi, "they shall be built up in the midst of my people" (Jer 12:16).
-4. **Includes and excludes.** Includes: the oracles against the nations and their order (Jer 25; 46-51); the nations that will be blessed in YHWH (Jer 4:2), come to him (16:19), and be built up among his people if they learn his ways (12:14-17); the restoration of fortunes of Egypt, Moab, Ammon and Elam (Jer 46:26; 48:47; 49:6, 39). Excludes: the judgement of Judah by the nations (G05-016).
+4. **Includes and excludes.** Includes: the oracles against the nations and their order (Jer 25; 46-51); the nations that will be blessed in YHWH (Jer 4:2), come to him (16:19), and be built up among his people if they learn his ways (12:14-17); the restoration of fortunes of Egypt, Moab, Ammon and Elam (Jer 46:26; 48:47; 49:6, 39). Excludes: the judgement of Judah by the nations (G05-014).
 5. **Belongs to.** None.
 6. **Contains.** G05-077 (the fall of Babylon); G05-078 (pride brought low); G05-080 (recompense on the nations for their contempt of YHWH's people); G05-082 (the pit and the lower land); G05-083 (Gog). Also G05-046 (the cup), written under G05-045.
 7. **Books.** Jeremiah.
@@ -934,8 +934,8 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 1. **Name.** The fall of Babylon: YHWH's vengeance, and the call to flee from her.
 2. **Description.** "Raise a shout against her all around; she has given her hand; her bulwarks have fallen, her walls are thrown down; for this is the vengeance of YHWH: take vengeance on her; as she has done, do to her" (Jer 50:15).
 3. **Original terms.** nilkedah vavel, "Babylon is taken" (Jer 50:2); niqmat YHWH, "the vengeance of YHWH"; niqmat hekhalo, "the vengeance for his temple" (Jer 50:28; 51:11); nusu mittokh bavel, "flee from the midst of Babylon" (Jer 50:8; 51:6); tse'u mittokhah `ammi, "go out from her midst, my people" (Jer 51:45); kakhah tishqa` bavel velo-taqum, "thus shall Babylon sink and not rise" (Jer 51:64).
-4. **Includes and excludes.** Includes: the oracles against Babylon, the sinking scroll, and Israel's going out (Jer 50-51); Babylon repaid as she has done (Jer 50:15, 29; 51:6, 24). Excludes: Babylon as YHWH's servant (G05-016).
-5. **Belongs to.** G05-076. Related to G05-017 (Jer 25:12, Babylon visited after seventy years).
+4. **Includes and excludes.** Includes: the oracles against Babylon, the sinking scroll, and Israel's going out (Jer 50-51); Babylon repaid as she has done (Jer 50:15, 29; 51:6, 24). Excludes: Babylon as YHWH's servant (G05-014).
+5. **Belongs to.** G05-076. Related to G05-015 (Jer 25:12, Babylon visited after seventy years).
 6. **Contains.** None.
 7. **Books.** Jeremiah.
 8. **Merged records.** Jer.P3.concept.30.
@@ -1020,7 +1020,7 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 3. **Original terms.** mishpat utsedaqah, "justice and righteousness"; `oseh mishpat, "one who does justice" (Jer 5:1); dan din-`ani ve'evyon, "he judged the cause of the poor and needy" (Jer 22:16); dinu labboqer mishpat, "judge justly in the morning" (Jer 21:12); hatstsilu gazul miyyad `ashoq, "deliver the robbed from the hand of the oppressor" (Jer 22:3); hatstsaddiq, "the righteous man" (Ezek 18:5-9); la`asot mishpat utsedaqah, "to do justice and righteousness" (1 Kgs 10:9; Ezek 45:9); lehatsdiq tsaddiq, "to vindicate the righteous" (1 Kgs 8:32); ulam hammishpat, "the hall of judgement" (1 Kgs 7:7).
 4. **Includes and excludes.** Includes: justice and righteousness as YHWH's delight and his own doing (Jer 9:23); required of the king and the house of David (Jer 21:12; 22:3, 13-17; 23:5; 1 Kgs 10:9; Ezek 45:9); the righteous man of Ezekiel who does them (Ezek 18:5-9); the search for one who does justice (Jer 5:1); justice perverted in Naboth's trial (1 Kgs 21:8-19). Excludes: YHWH's own righteousness in judging (G05-091).
 5. **Belongs to.** None.
-6. **Contains.** G05-085 (innocent blood and violence); G05-087 (the wronged soul's advocate); G05-088 (wisdom given by God to judge). Also G05-014 (release), written under G05-013.
+6. **Contains.** G05-085 (innocent blood and violence); G05-087 (the wronged soul's advocate); G05-088 (wisdom given by God to judge). Also G05-018 (release), written under G05-013.
 7. **Books.** Jeremiah, Ezekiel, 1 Kings.
 8. **Merged records.** Jer.P3.concept.33; Ezek.concept.36; 1Kgs.P3.concept.20. Reason: the same pair, with the same verb, in all three: `asah mishpat utsedaqah (Jer 22:3, 15; 23:5; Ezek 18:5; 45:9; 1 Kgs 10:9).
 9. **Open disagreements.** None.
@@ -1104,9 +1104,9 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 3. **Original terms.** kidrakhayikh eshpetekh, "according to your ways I will judge you" (Ezek 7:3, 8; 24:14; 36:19); darkam berosham natatti, "I have returned their way on their head" (Ezek 9:10; 11:21; 22:31); lo yittakhen derekh adonai, "the way of the Lord is not right" (Ezek 18:25; 33:17, 20); het' / hata', "sin"; pesha` / pasha`, "transgression"; marah, "rebel"; `avon, "iniquity"; tsaddiq hu' YHWH, "YHWH is righteous" (Lam 1:18).
 4. **Includes and excludes.** Includes: judgement measured by the people's ways and deeds (Ezek 7:3-9; 16:43; 24:14; 36:19); the people's charge that YHWH's way is not right and the answer (Ezek 18:25-29; 33:17-20); Lamentations' confession that the fall came for the multitude of transgressions and that YHWH is righteous (Lam 1:5, 8, 14, 18, 20, 22; 3:39-42; 4:6, 13, 22; 5:16). Jeremiah's "to give to each according to his ways" (Jer 17:10) is held in G05-031. Excludes: YHWH's anger as such (G05-045); recompense on the enemies (G05-080).
 5. **Belongs to.** None.
-6. **Contains.** G05-092 (the soul who sins); G05-093 (the fathers' iniquity borne by the sons); G05-094 (Sodom). Also G05-086 (blood returned on the head), written under G05-085; G05-032 for the prophets and priests, whom the Lamentations record places here.
+6. **Contains.** G05-092 (the soul who sins); G05-093 (the fathers' iniquity borne by the sons); G05-094 (Sodom). Also G05-086 (blood returned on the head), written under G05-085.
 7. **Books.** Ezekiel, Lamentations.
-8. **Merged records.** Ezek.concept.5; Lam.P3.CON04. Reason: one idea, the judgement as the due of the people's own sin, with YHWH's justice in it affirmed. Ezekiel affirms it against the people's complaint (18:25 hadarki lo yittakhen, halo darkeikhem lo yittakhenu); Lamentations confesses it in the people's own mouth (1:18). For the director's judgement: Lamentations' record names sin as the cause and YHWH as righteous, Ezekiel's names the measure of the recompense; they are merged because each text holds both halves (Ezek 33:20 ish kidrakhav eshpot; Lam 1:22 ka'asher `olalta li `al kol-pesha`ai).
+8. **Merged records.** Ezek.concept.5; Lam.P3.CON04. The Lamentations record places Lam.P3.CON12 (the prophets and priests) beneath Lam.P3.CON04; that record is merged into G05-032, which comes earlier in this file, and is entered here as related, not as contained. Reason: one idea, the judgement as the due of the people's own sin, with YHWH's justice in it affirmed. Ezekiel affirms it against the people's complaint (18:25 hadarki lo yittakhen, halo darkeikhem lo yittakhenu); Lamentations confesses it in the people's own mouth (1:18). For the director's judgement: Lamentations' record names sin as the cause and YHWH as righteous, Ezekiel's names the measure of the recompense; they are merged because each text holds both halves (Ezek 33:20 ish kidrakhav eshpot; Lam 1:22 ka'asher `olalta li `al kol-pesha`ai).
 9. **Open disagreements.** None in this entry; see G05-092 and G05-093.
 
 #### G05-092. Each one's own way: the soul who sins shall die
@@ -1152,7 +1152,7 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 3. **Original terms.** ben qodesh lehol, "between holy and common"; ben-tame' letahor, "between unclean and clean"; lehavdil ben haqqodesh lehol, "to separate between the holy and the common" (Ezek 42:20); hillel, "profane".
 4. **Includes and excludes.** Includes: the priests who made no distinction and profaned YHWH's holy things (Ezek 22:26); the wall that separates holy and common round the restored house (Ezek 42:20); the priests' teaching of the distinction (Ezek 44:23). Excludes: YHWH sanctified before the nations (G05-090).
 5. **Belongs to.** None.
-6. **Contains.** G05-096 (the defiled sanctuary and land); G05-097 (the law of the house). Also G05-027 (the sabbath), written under G05-012 (Ezek 22:26 names the sabbaths in the same verse).
+6. **Contains.** G05-096 (the defiled sanctuary and land); G05-097 (the law of the house). Also G05-026 (the sabbath), written under G05-012 (Ezek 22:26 names the sabbaths in the same verse).
 7. **Books.** Ezekiel.
 8. **Merged records.** Ezek.concept.12.
 9. **Open disagreements.** None.
@@ -1176,7 +1176,7 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 3. **Original terms.** zo't torat habbayit, "this is the law of the house"; qodesh qodashim, "most holy"; huqqot habbayit vekhol-torotav, "the statutes of the house and all its laws" (Ezek 43:11; 44:5).
 4. **Includes and excludes.** Includes: the measures, ordinances and laws of the restored house, its altar, priests and offerings (Ezek 43:10-46:24), and the priests' teaching (Ezek 44:23-24). Excludes: the dimensions of Solomon's house (1 Kgs 6-7), which no record of these books names as a concept.
 5. **Belongs to.** G05-095.
-6. **Contains.** G05-024 (cleansing and atonement), written under G05-022.
+6. **Contains.** G05-023 (cleansing and atonement), written under G05-020.
 7. **Books.** Ezekiel.
 8. **Merged records.** Ezek.concept.39.
 9. **Open disagreements.** None.
@@ -1186,8 +1186,8 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 1. **Name.** The spirit of YHWH.
 2. **Description.** "And I will put my spirit within you, and cause you to walk in my statutes and keep my judgements and do them" (Ezek 36:27).
 3. **Original terms.** ruah, "spirit, wind, breath"; ruhi, "my spirit" (Ezek 36:27; 37:14; 39:29); ruah YHWH, "the spirit of YHWH" (Ezek 11:5; 37:1); vattissa'eni ruah, "and the spirit lifted me up" (Ezek 3:12, 14; 8:3; 11:1, 24; 43:5).
-4. **Includes and excludes.** Includes: the spirit that lifts and carries the prophet (Ezek 3:12-14; 8:3; 11:1, 24; 43:5); the spirit that falls on him to speak (Ezek 11:5); YHWH's spirit put within the people (Ezek 36:27; 37:14) and poured out on them (Ezek 39:29). Excludes: the new spirit given to the people (G05-023), which Ezekiel names as theirs ("a new spirit") beside "my spirit"; the spirit of Elijah resting on Elisha (2 Kgs 2:9-15), which no record of these books names as a concept.
-5. **Belongs to.** None. Related to G05-023 and G05-053.
+4. **Includes and excludes.** Includes: the spirit that lifts and carries the prophet (Ezek 3:12-14; 8:3; 11:1, 24; 43:5); the spirit that falls on him to speak (Ezek 11:5); YHWH's spirit put within the people (Ezek 36:27; 37:14) and poured out on them (Ezek 39:29). Excludes: the new spirit given to the people (G05-021), which Ezekiel names as theirs ("a new spirit") beside "my spirit"; the spirit of Elijah resting on Elisha (2 Kgs 2:9-15), which no record of these books names as a concept.
+5. **Belongs to.** None. Related to G05-021 and G05-053.
 6. **Contains.** None.
 7. **Books.** Ezekiel.
 8. **Merged records.** Ezek.concept.17.
@@ -1234,7 +1234,7 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 1. **Name.** Bearing YHWH's yoke in silence.
 2. **Description.** "It is good for a man that he bear the yoke in his youth" (Lam 3:27).
 3. **Original terms.** `ol, "yoke"; nasa', "bear"; yeshev badad veyiddom ki natal `alav, "let him sit alone and be silent, for he has laid it on him" (Lam 3:28); yitten lemakkehu lehi, "let him give his cheek to the one who strikes him" (Lam 3:30); nisqad `ol pesha`ai, "the yoke of my transgressions is bound" (Lam 1:14).
-4. **Includes and excludes.** Includes: the yoke of Zion's transgressions bound by YHWH's hand (Lam 1:14); the yoke borne in youth, in silence, with the mouth in the dust and the cheek given to the striker (Lam 3:27-30). Excludes: the yoke of the king of Babylon in Jeremiah (G05-016). The two are related: both are YHWH's judgement accepted, with life or hope beyond it (Jer 27:12 vihyu; Lam 3:29 ulay yesh tiqvah). They are not merged, because Jeremiah names a political submission commanded by a prophet and Lamentations a personal bearing taught as wisdom.
+4. **Includes and excludes.** Includes: the yoke of Zion's transgressions bound by YHWH's hand (Lam 1:14); the yoke borne in youth, in silence, with the mouth in the dust and the cheek given to the striker (Lam 3:27-30). Excludes: the yoke of the king of Babylon in Jeremiah (G05-014). The two are related: both are YHWH's judgement accepted, with life or hope beyond it (Jer 27:12 vihyu; Lam 3:29 ulay yesh tiqvah). They are not merged, because Jeremiah names a political submission commanded by a prophet and Lamentations a personal bearing taught as wisdom.
 5. **Belongs to.** G05-101 (the same dumam, Lam 3:26, 28).
 6. **Contains.** None.
 7. **Books.** Lamentations.
@@ -1252,3 +1252,46 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 7. **Books.** Lamentations.
 8. **Merged records.** Lam.P3.CON18.
 9. **Open disagreements.** None.
+
+### G05-104. Deliverance by YHWH
+
+1. **Name.** Deliverance by YHWH.
+2. **Description.** "But YHWH your God you shall fear, and he will deliver you from the hand of all your enemies" (2 Kgs 17:39).
+3. **Original terms.** hoshi`a, "save"; moshi`a, "saviour, deliverer" (2 Kgs 13:5); hitstsil, "deliver" (2 Kgs 17:39; 18:30; 20:6); hoshi`enu na, "save us, we pray" (2 Kgs 19:19); vegannoti el-ha`ir hazzo't lehoshi`ah, "I will defend this city to save it" (2 Kgs 19:34).
+4. **Includes and excludes.** Includes: the deliverer given to Israel under Aram (2 Kgs 13:5) and the saving by Jeroboam son of Joash (2 Kgs 14:27); the deliverance of Jerusalem from Assyria in answer to Hezekiah's prayer (2 Kgs 18:30-19:37; 20:6); the contrast of Ahaz, who asks the king of Assyria to save him (2 Kgs 16:7). Excludes: YHWH's compassion that moves the deliverance (G05-043), entered as related; the advocate of the wronged (G05-087), written under G05-084.
+5. **Belongs to.** None. Related to G05-043 (2 Kgs 13:4-5, 23) and G05-064 (2 Kgs 19:19).
+6. **Contains.** G05-105 (the heavenly host and opened eyes). Also G05-087, written under G05-084.
+7. **Books.** 2 Kings.
+8. **Merged records.** 2Kgs.P3.concept.22.
+9. **Open disagreements.** The input relations between 2Kgs.P3.concept.19 and 2Kgs.P3.concept.22 run both ways (each lists the other under "contains"); recorded under G05-043.
+
+#### G05-105. The heavenly host and opened eyes
+
+1. **Name.** The heavenly host and opened eyes.
+2. **Description.** "Elisha prayed and said, YHWH, open his eyes that he may see; and YHWH opened the eyes of the young man, and he saw, and behold, the mountain was full of horses and chariots of fire all around Elisha" (2 Kgs 6:17).
+3. **Original terms.** rekhev esh vesuse esh, "a chariot of fire and horses of fire" (2 Kgs 2:11); peqah-na et-`enav, "open his eyes" (2 Kgs 6:17); rabbim asher ittanu, "more are with us" (2 Kgs 6:16); rekhev yisra'el ufarashav, "the chariot of Israel and its horsemen" (2 Kgs 2:12; 13:14); qol rekhev qol sus, "the sound of chariots, the sound of horses" (2 Kgs 7:6).
+4. **Includes and excludes.** Includes: the chariot and horses of fire at Elijah's taking up (2 Kgs 2:11-12); the host around Elisha seen when the servant's eyes are opened (2 Kgs 6:15-17); the sound that put Aram to flight (2 Kgs 7:6); the prophet called "the chariot of Israel and its horsemen" (2 Kgs 2:12; 13:14). Excludes: the host of heaven before YHWH's throne (G05-065); the host of heaven worshipped as gods (2 Kgs 17:16; 21:3, 5), which the record does not hold.
+5. **Belongs to.** G05-104. Related to G05-065.
+6. **Contains.** None.
+7. **Books.** 2 Kings.
+8. **Merged records.** 2Kgs.P3.concept.14.
+9. **Open disagreements.** None.
+
+---
+
+## Records describing no concept
+
+None of the 155 input records was found to describe no concept. Every record names an idea that its book returns to and connects, in the book's own terms. The following records were weighed because their analysts or their passages mark them as resting on one statement or few passages; each is kept, for the reason given:
+
+- **Ezek.concept.26** (YHWH is there, 48:35). One passage, the city's name. Kept, and merged into G05-072, because it names the same idea as the promise "I will dwell in their midst for ever" (Ezek 37:26-28; 43:7) and as 1 Kgs 6:13.
+- **Ezek.concept.46** (YHWH as king over Israel, 20:33). One passage. Kept, and merged into G05-065, because Lamentations and 1 Kings take up YHWH's reign from his throne (Lam 5:19; 1 Kgs 22:19), and Ezekiel itself names "the place of my throne" (43:7).
+- **Ezek.concept.18** (the valley of dry bones, 37:1-14). One passage. Kept as G05-053, because Ezekiel takes up the spirit that makes alive (36:27; 37:14; 39:29) and Kings narrates the dead made alive.
+- **Ezek.concept.8** (the watchman). The record cites 3:17 only, but the charge is given twice (3:16-21; 33:1-9). Kept as G05-002.
+- **Lam.P3.CON15** (YHWH enthroned for ever, 5:19). Stated once. Kept, and merged into G05-065.
+- **Lam.P3.CON17** (the fathers' iniquity borne by the sons, 5:7). Stated once. Kept as G05-093, because Jeremiah and Ezekiel take up the same saying (Jer 31:29; Ezek 18:2) and Jer 32:18 the law behind it.
+- **Lam.P3.CON19** (Sodom, 4:6). One passage. Kept as G05-094, because Jeremiah and Ezekiel take up Sodom as the same measure (Jer 23:14; 49:18; 50:40; Ezek 16:46-56).
+- **Lam.P3.CON21** (YHWH sovereign over evil and good, 3:37-38). Stated once. Kept, and merged into G05-066, because 1 Kings takes it up (1 Kgs 12:15, 24; 22:20-23).
+- **Lam.P3.CON23** (the punishment completed, 4:22). Stated once. Kept as G05-050, because the book takes it up in 4:11 and Ezekiel names the same completion of anger (Ezek 5:13).
+- **1Kgs.P3.concept.27** (YHWH on his throne with the host of heaven, 22:19). One vision. Kept, and merged into G05-065.
+- **2Kgs.P3.concept.17** (zeal, two passages). Kept, and merged into G05-007 with Ezekiel's jealousy of YHWH.
+- **Jer.P3.concept.23** (release proclaimed and betrayed, 34:8-22). One episode. Kept as G05-018, because the chapter returns to it four times (34:8, 14, 15, 17) and joins it to the covenant cut and broken (34:13-18).
