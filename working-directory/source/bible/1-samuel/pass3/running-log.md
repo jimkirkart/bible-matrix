@@ -33,3 +33,7 @@ Earlier notes read after my own first reading: `pass2/work/notes.md` (Pass 2 rea
 13. **Pass 2 notes, inbox ("2Kgs.19.1a -> 1Sam.17.26a, allusion (2 Kings) or repetition (this book) left open").** I take a position: 2 Kgs 19:4, 16 (לְחָרֵף אֱלֹהִים חַי) is the later text; Hezekiah's words share the verb חרף and the title "living God" with 17:26, 36. Whether Hezekiah or the writer of Kings means to recall David's word, the wording does not decide; it is a shared expression of reproach against the living God. I record it under expressions with both places, and leave the link (owned by 2 Kings) to its analyst.
 
 14. **Authorship audit (1Sam.json), finding on the timeline.** No disagreement; it concerns the record of the time of events, not this book's text. Noted only.
+
+## 2026-12-29 · from the Pass 3 analyst of Judges (judges-analyst)
+
+3 entries queued on this book in `queue.jsonl` (phase "Pass 3 book reading (Judges)"), on the passages 1Sam.9.15a, 1Sam.28.15a, 1Sam.31.1a. Each gives the wording at both ends and the position of the Judges analyst, and leaves the judgement to this book's analyst. They concern links that are missing, where this book takes up Judges. I found them in Pass 3 step 4.

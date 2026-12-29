@@ -35,3 +35,7 @@ The earlier notes read, after my own first reading was written (`pass3/notes/202
 ## 2026-12-28, Acts analyst (Pass 3 book analyst): entries queued on this book
 
 11 entries queued in `queue.jsonl`. Each concerns a matrix link from this book to Acts. Acts is the later book (for Luke, by the testimony of Acts 1.1), so these links point from the earlier book to the later one. Each entry asks for the link to be removed here, and says where the relation is now held from Acts: as a link already in Acts, as a link added there in Pass 3, or not at all where no shared wording was found.
+
+## 2026-12-29 · from the Pass 3 analyst of Judges (judges-analyst)
+
+1 entry queued on this book in `queue.jsonl` (phase "Pass 3 book reading (Judges)"), on the passage Luke.1.39b. Each gives the wording at both ends and the position of the Judges analyst, and leaves the judgement to this book's analyst. They concern links that are missing, where this book takes up Judges. I found them in Pass 3 step 4.

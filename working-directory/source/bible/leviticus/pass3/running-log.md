@@ -19,3 +19,7 @@ I read the Pass 2 reading notes (`../pass2/work/notes.md`) in full, sampled the 
 11. **Pass 2 question 5 (the sense of «אָשָׁם» in 5:6-7).** I agree that «אֲשָׁמוֹ» there is the reparation due for guilt and not the guilt offering proper, since the animal brought is «לְחַטָּאת». Recorded in word-senses.jsonl.
 12. **Pass 2 "No 'as it is written' in Leviticus" and Neh 8:14 / 1 Pet 1:16 / Luke 2:24.** Agreed. These later texts introduce Leviticus with formulas of writing; the citations belong on the later books and are checked there by queue where the matrix lacks them.
 13. **The authorship record.** It names Moses as the attributed author and records no author within the book. I agree; the book's own testimony is that YHWH spoke and Moses relayed. I verified the reference of facts for Leviticus against this record and the verses it cites (notes, "Reference of facts used").
+
+## 2026-12-29 · from the Pass 3 analyst of Judges (judges-analyst)
+
+1 entry queued on this book in `queue.jsonl` (phase "Pass 3 book reading (Judges)"), on the passage Lev.26.40a. Each gives the wording at both ends and the position of the Judges analyst, and leaves the judgement to this book's analyst. They concern links that the matrix holds at this book pointing to Judges, the later book. I judged them in Pass 3 step 4 and recorded them from the Judges end. Each entry asks for the removal here and names the record that replaces it.

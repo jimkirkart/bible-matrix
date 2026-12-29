@@ -22,3 +22,7 @@ Earlier notes read: `pass2/work/notes.md` (Pass 2 analyst, 2026-12-16/17), `pass
 ## 2026-12-29, 2-samuel-analyst (correction to entry 1 above)
 
 13. **Correction of entry 1 of this log.** Entry 1 said the far end of the link 22.21 > 1Sam.26.21a should be the span in 26:23, as if the matrix had it wrong. Passage 1Sam.26.21a covers 1 Sam 26:21-25 and contains 26:23, so the far end recorded by Pass 2 is right. What stands from entry 1 is only this: the wording taken up lies in 26:23 (David's word), not 26:21 (Saul's confession), and the link record names 26:23 as its span. Entry 1 is left as written because the log is append-only.
+
+## 2026-12-29 · from the Pass 3 analyst of Judges (judges-analyst)
+
+1 entry queued on this book in `queue.jsonl` (phase "Pass 3 book reading (Judges)"), on the passage 2Sam.3.17a. Each gives the wording at both ends and the position of the Judges analyst, and leaves the judgement to this book's analyst. They concern links that are missing, where this book takes up Judges. I found them in Pass 3 step 4.

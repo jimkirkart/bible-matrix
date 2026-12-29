@@ -18,3 +18,7 @@ Earlier notes read after my own first reading was written (notes/2026-12-29-deut
 10. **The fact of the order of writing.** Pass 2 did not sign the reference of facts (none existed in its form). I verified the Deuteronomy row and record the verification in my notes and hand it on, because my brief confines my writing to this folder.
 11. **The narrator's vantage (34:6, 10).** I agree with Pass 2 that the narrator is not named. Distinction: the close of the book itself states that no prophet like Moses "arose again" at the narrator's time, which keeps 18:15-18 open within the book; I record the relation between 18:15-18 and 34:10 in readings.jsonl.
 12. **Mal 3:22 [4:4 Eng].** Pass 2 added it as a candidate. I record it as a later text that takes up the book's own terms («תורת משה עבדי» with «בחרב» and «חקים ומשפטים», Deut 4:5, 14; 5:1-2; 34:5), to be queued on Malachi if the link is missing there.
+
+## 2026-12-29 · from the Pass 3 analyst of Judges (judges-analyst)
+
+2 entries queued on this book in `queue.jsonl` (phase "Pass 3 book reading (Judges)"), on the passages Deut.32.36a, Deut.2.26a. Each gives the wording at both ends and the position of the Judges analyst, and leaves the judgement to this book's analyst. They concern links that the matrix holds at this book pointing to Judges, the later book. I judged them in Pass 3 step 4 and recorded them from the Judges end. Each entry asks for the removal here and names the record that replaces it.
