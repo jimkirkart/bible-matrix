@@ -241,3 +241,17 @@ synopses.jsonl holds a new version for each of the 217 passages, the 25 sections
 I surveyed every speaker and addressee field of the matrix against the speech frames. Five corrections are recorded (corrections.jsonl): the speech frame of 1:1-2 (corr.1); the narrator wrongly given Moses' addressees at 10:16 (corr.2); the claim at 16:34b that supplies "Aaron" as the subject of «וַיַּעַשׂ» (corr.3); the speech of Moses inside 10:4 (corr.4); and the far passage of two links to 19:31 (corr.5, also in links.jsonl k1-k2). The speaker of 7:35-36 I left as it stands and handed on (H-Lev-08). The Greek of 16:34 reads a future passive («ποιηθήσεται»), which I noted under H-Lev-13.
 
 Seventeen matters are handed on (handed-on.jsonl, H-Lev-01 to H-Lev-17), the first being the signing of the reference of facts, which I verified but did not sign because my brief limits my writing to this folder.
+
+## Step 8: concepts for the council
+
+I reread all of my notes, the running log entries and the records of steps 3-7 before compiling. Twenty-seven concepts are in concepts.jsonl. Concept 1 (be holy, for I am holy) contains concept 2 (YHWH who sanctifies); concept 4 (clean and unclean) contains the danger of uncleanness to the dwelling; concept 5 (atonement) contains the carrying away of iniquities in 16:21-22. Two concepts are stated in one place and are carried by the places elsewhere in Scripture that take them up: life for life (24:17-21) and, nearly so, reverence for parents and the aged (19:3, 32; 20:9).
+
+Ideas I considered and left out, with the reason:
+- "Perpetual statute" (חֻקַּת עוֹלָם): it is an expression of duration attached to many laws, not an idea the author develops; it stays in Lev.P3.expr.6 and the question it raises is handed on (H-Lev-07).
+- The eighth day: it is a feature of the book's design (Lev.P3.struct.25), not an idea the text states.
+- The leaning of the hand: the text prescribes the gesture but never says what it means; to make it a concept would add a meaning the text does not give (Lev.P3.struct.29).
+- Azazel as a concept: it is a referent whose identity is unsettled (H-Lev-03); what the text says of it belongs to concept 5.
+- Fire from YHWH, the glory, and the sevenfold discipline: each is part of a broader concept (8, 9 and 20) and the text does not develop them apart.
+- The earlier analysts' "substitution" as a separate concept: my reading confirms that iniquity is borne by another (10:17; 16:22), recorded under concept 10, but the text does not name substitution, so I have not made it a concept in those terms.
+
+At the close of the book I prayed, with thanksgiving, that the Lord would forgive what I have done amiss in this work, keep from it every error against his word, and use it, under the guidance of his Spirit and in the name of Jesus, to make his holiness and his mercy in atonement known.
