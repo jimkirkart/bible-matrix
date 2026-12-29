@@ -1504,3 +1504,74 @@ The other matters of Luke are gathered into R02-001 (Luke.P3.H-12), R02-011 (H-1
 - **Positions.** Luke's verb answers the devil's «προσκυνήσῃς» (4:7). Whether a Greek witness of Deuteronomy reads προσκυνήσεις is not known (Luke.P3.H-20).
 - **Support.** Luke 4:7-8; Rahlfs Deut 6:13.
 - **What would settle it.** A Septuagint apparatus, the Göttingen Deuteronomy (citation needed; not read).
+
+## 1 Peter
+
+The other matters of 1 Peter are gathered into R02-001 (H-1Pet-02), R02-003 (H-1Pet-03) and R02-004 (H-1Pet-04).
+
+### R02-184. The order of 1 Peter and 2 Peter, and whether 2 Peter 3:1-2 refers back to 1 Peter
+
+- **Books and records.** 1 Peter H-1Pet-01 (links r4: 1Pet.1.1a>L0 removed; 2Pet.1.1a>L0 completed), H-1Pet-13 (2-peter queue.jsonl, the 1 Peter analyst's entry); 2 Peter H-2Pet-05 (and 2Pet.P3.link.2).
+- **The matter.** The reference of facts gives 1 Peter AD 30-68 and 2 Peter AD 50-68, overlapping. 2 Pet 3:1 calls itself the second letter to the same hearers.
+- **Positions.**
+  1. 2 Peter is later than 1 Peter: 2 Pet 3:1 «Ταύτην ἤδη, ἀγαπητοί, δευτέραν ὑμῖν γράφω ἐπιστολήν» names itself the second letter, and the only other letter in Scripture from "Peter, apostle of Jesus Christ" is 1 Peter; the greeting link is completed in that direction (H-1Pet-01; H-2Pet-05 agrees, "by the testimony of Scripture").
+  2. Whether 2 Pet 3:2 refers back to 1 Pet 1:10-12 is possible, not demonstrated: both join the prophets and those who preached to "you", and 2 Pet 3:1 says that both letters remind the hearers (H-1Pet-13).
+- **What would settle it.** The council's confirmation that the text's own statement of sequence fixes the direction between the two letters, and a matching entry in the reference of facts (H-1Pet-01; H-2Pet-05); the 2 Peter analyst's judgement of the queued entry (H-1Pet-13).
+
+### R02-185. The spirits in prison (1 Peter 3:19), the angels who sinned (2 Peter 2:4; Jude 6) and the sons of God of Genesis 6:1-4
+
+- **Books and records.** 1 Peter H-1Pet-05 (word-senses sense.5-9; readings reading.14); Jude H-Jude-05 (Jude.P3.ref.11; Jude.P3.sense.4, sense.5; Jude.P3.obs.10; Jude.P3.reading.3); 2 Peter H-2Pet-09; Genesis Gen.P3.H.004; Numbers Num.P3.H.008.
+- **The matter.** Who the spirits in prison are, to whom Christ went and proclaimed (1 Pet 3:19), and who the dead are to whom the gospel was preached (4:6); what sin of the angels Jude 6 and 2 Pet 2:4 mean; and whether these texts refer to Gen 6:1-4.
+- **Positions.**
+  1. 1 Pet 3:19: spirit-beings who disobeyed in Noah's days are favoured over the human dead; what was proclaimed is unstated, and Christ's victory (3:22) fits it best. 4:6: those who heard the gospel while alive and have since died. The two places are kept apart (H-1Pet-05).
+  2. Jude says the angels did not keep their position and left their dwelling, and that the cities sinned "in the same way as these" by going after other flesh; the identification with the sons of God of Gen 6:2 is the reading of 1 Enoch 6-16 and T. Naphtali 3:5, consistent with Jude's wording but not established by it; no link to Gen 6 (H-Jude-05).
+  3. 2 Peter names no time or sin of the angels; the order angels, flood, Sodom is chronological in the other two members, which places the angels' sin before the flood and agrees with Gen 6:1-4, but the text does not say so; no link (H-2Pet-09).
+  4. Gen 6:1-4 has three proposed readings, heavenly beings, the line of Seth, and rulers; in Job 1:6; 2:1; 38:7 the phrase בְּנֵי הָאֱלֹהִים denotes heavenly beings (Gen.P3.H.004). The scouts' claim that the Anakim descend from the Nephilim (Num 13:33) is in a report the narrator calls evil (Num.P3.H.008).
+- **Support.** 1 Pet 3:19 the plural πνεύματα used absolutely, ψυχαί for humans at 3:20, πορευθείς at 3:19 and 3:22 framing the unit; 4:6 εὐηγγελίσθη νεκροῖς after "the living and the dead" (4:5); the gender of τούτοις (Jude 7); ἀπολείπω shared with 1 En 12:4 Greek (outside reading, Charles 1912).
+- **What would settle it.** A concept study of the spirit-powers and their judgement across Scripture (Gen 6; Ps 82; Isa 24:21-22; 2 Pet 2; Jude; Rev 20), with the Enoch tradition read as a writing of the period, and with the sources obtained: Heiser, Augustine (Letter 164), Selwyn and Dalton (citation needed: not in the library) (H-1Pet-05); the Genesis analyst on בְנֵי־הָאֱלֹהִים and the 2 Peter analyst on 2 Pet 2:4 (H-Jude-05); a reading of Gen 6:1-4, 1 Pet 3:19-20, Jude 6 and 2 Pet 2:4 together by the council (H-2Pet-09).
+
+### R02-186. Who the hearers of 1 Peter were
+
+- **Books and records.** 1 Peter H-1Pet-06 (1 Pet 1:1, 14, 18; 2:9-12; 4:3-4; authorship/1Pet.json; pass2 notes). Related: R02-157 (Jas 1:1).
+- **Positions.** Most were Gentiles by birth: they had a former life in ignorance, a futile way of life handed down from their fathers, and the Gentiles' practices; the letter gives them Israel's names and condition. Whether they were also legally πάροικοι cannot be shown (H-1Pet-06).
+- **Support.** 1:14, 18; 4:3 describe a pagan past; 2:10 cites Hosea's "not a people"; 2:12 and 4:3 set them over against "the Gentiles".
+- **What would settle it.** A concept study of the people of God and of Israel's names given to those in Christ; historical evidence on the churches of the five provinces, which the text does not give (citation needed).
+
+### R02-187. In what respect the wife is the "weaker vessel" (1 Peter 3:7)
+
+- **Books and records.** 1 Peter H-1Pet-07 (1Pet.3.7a, ambiguity field).
+- **Positions.** The text does not say. It sets ἀσθενεστέρῳ σκεύει beside συγκληρονόμοις χάριτος ζωῆς: she is weaker in one respect, and in the gift of life an equal heir; the comparison is made in order to require honour (H-1Pet-07).
+- **Support.** σκεῦος is used of the human body or person elsewhere (1 Thess 4:4 is disputed).
+- **What would settle it.** A word study of σκεῦος and ἀσθενής for persons in the New Testament and the period.
+
+### R02-188. The referent of Babylon (1 Peter 5:13)
+
+- **Books and records.** 1 Peter H-1Pet-08 (referents 1Pet.P3.ref.30; structure struct.1; Revelation 14:8; 17-18). Related: Revelation Rev.P3.H12.
+- **Positions.** Uncertain. The name is chosen for its meaning, the place of the exile of God's people, which matches διασπορά in 1:1. That Rome is meant is likely but not demonstrated by the wording; the Mesopotamian city is less likely (H-1Pet-08).
+- **Support.** The frame of 1:1 and 5:13; Revelation, a later book, describes Babylon as the great city on seven hills that reigns over the kings of the earth (Rev 17:9, 18).
+- **What would settle it.** The early witnesses, Papias as reported by Eusebius, Ecclesiastical History 2.15, obtained and read (citation needed: not in the library); the council's view of the figurative name across Revelation and 1 Peter.
+
+### R02-189. "To this they were also appointed" (1 Peter 2:8)
+
+- **Books and records.** 1 Peter H-1Pet-09 (1Pet.2.6a, ambiguity field).
+- **Positions.** Open. Grammatically ὅ most naturally takes up the stumbling of the disobedient; the text names no agent of ἐτέθησαν, but the passive with τίθημι echoes God's τίθημι in 2:6, which suggests God (H-1Pet-09).
+- **What would settle it.** A concept study of election and appointment in Scripture, including Rom 9:22-33, with the same stone texts.
+
+### R02-190. The referent of κύριος in 1 Peter 2:13 (διὰ τὸν κύριον)
+
+- **Books and records.** 1 Peter H-1Pet-10 (word-senses sense.19). Related: R02-164.
+- **Positions.** Most probably Christ; God the Father is possible (H-1Pet-10).
+- **Support.** Outside quotations 1 Peter uses κύριος of Jesus Christ (1:3); 2:15 names "the will of God" as the ground; 2:16 calls them θεοῦ δοῦλοι.
+- **What would settle it.** A concept study of the title Lord in the letters.
+
+### R02-191. The judge of the living and the dead (1 Peter 4:5)
+
+- **Books and records.** 1 Peter H-1Pet-11 (expressions expr.25; 1 Pet 1:17; 2:23; Acts 10:42; 2 Tim 4:1).
+- **Positions.** Open. 1 Peter names the Father as judge (1:17) and God as the one who judges justly (2:23); Acts 10:42 and 2 Tim 4:1 name Christ with the same phrase. In 1 Peter the phrase most probably refers to God, and that God judges through Christ is not excluded (H-1Pet-11).
+- **What would settle it.** A concept study of the judge of the living and the dead.
+
+### R02-192. The kind of the link from 1 Peter 2:24 to Isaiah 53:5
+
+- **Books and records.** 1 Peter H-1Pet-12 (1Pet.2.21a; links a1; the Pass 2 outbound note); Isaiah Isa.53.4a (the Isaiah analyst's record). Rule: R02-007.
+- **Positions.** (1) Quotation: the rare noun μώλωψ with ἰάομαι, in the Greek order, with only person and pronoun adapted (the 1 Peter analyst). (2) Allusion (the Isaiah analyst) (H-1Pet-12).
+- **What would settle it.** A second analyst's judgement or the council's, under the rule on adapted quotations.
