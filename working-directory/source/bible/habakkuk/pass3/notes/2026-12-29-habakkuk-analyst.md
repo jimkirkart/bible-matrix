@@ -180,3 +180,9 @@ The far passages read in their context for this step: Gen 1:26-28; 9:21-22; 49:2
 The finding I did not expect: Num 14. The root עפל, which makes 2:4 obscure, occurs as a verb elsewhere only at Num 14:44, in the chapter where YHWH asks 'how long will they not believe me', swears that his glory will fill the earth, and spares Joshua and Caleb, who 'lived'. Habakkuk has all four. I hold it as design (struct.11) and make the 2:14 link probable and the 2:4 link possible, because the obscure word cannot bear more.
 
 Queued at other books: Jeremiah (5), Daniel (3), Isaiah (1), Lamentations (1, new queue file), Acts (1).
+
+## Step 5. The sense of the words the links rest on
+
+Written to `word-senses.jsonl` (21). The judgement that matters most is אֱמוּנָה at 2:4: steadfastness, the righteous one's firm holding to YHWH and his word through the delay. I read the Jewish Greek usage of πίστις/πιστός in Sirach, 1 Maccabees, Wisdom and the Psalms of Solomon (Rahlfs, CCAT; Greek only in the project) before stating it. They show faithfulness proved in testing and waiting, said both of man and of God. They do not decide the passage. Two senses are left undecided: «יָרוּץ» (2:2) and «עֻפְּלָה» (2:4). The Qumran commentary on Habakkuk is not in the library and is unread; no claim is made from it.
+
+Correction to my step 4 note: the links completed or corrected number ten, not nine (Hab.2.4a>L0, Hab.2.12a>L0, Hab.2.12a>L3, Hab.2.18a>L0, Hab.3.3a>L0, Hab.3.8b>L0, Hab.3.8b>L1, Hab.3.16b>L0, Hab.3.16b>L1, Hab.3.16b>L2).
