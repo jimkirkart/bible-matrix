@@ -716,3 +716,94 @@ Ordered by the earliest book of my set that hands each matter on, in the order o
 - **Positions.** Identity left open: the same name, no other link in the text.
 - **What would settle it.** Nothing in Scripture settles it.
 
+## Ephesians
+
+### R03-064. Who are "we" in Eph 1:11-12 (τοὺς προηλπικότας ἐν τῷ Χριστῷ)
+
+- **Books and records.** Ephesians Eph.P3.HO003; Eph.1.11a; Eph.P3.WS005.
+- **Positions.** The turn to "you also" (1:13) and the ἡμεῖς / ὑμεῖς of 2:11-22 favour Jewish believers, Paul among them, who hoped in the Messiah before the Gentiles; but 2:3 "we all" includes both, and the "us" of 1:3-10 is everyone in Christ (1:12-13; 2:3; 2:11-18; 3:6).
+- **What would settle it.** The concept study of God's people (Israel and the Gentiles) in Paul, reading the person of the verbs across the letter.
+
+### R03-065. ἐκληρώθημεν (Eph 1:11)
+
+- **Books and records.** Ephesians Eph.P3.HO004; Eph.1.11a; Eph.P3.WS001.
+- **Positions.** The analyst favours "we were made God's portion" (Deut 32:9; Eph 1:14 περιποίησις; 1:18 "his inheritance in the saints"); the alternative "we obtained an inheritance" is supported by 1:14 "our inheritance" and Col 1:12.
+- **What would settle it.** The word study of κληρόω and κληρονομία, with the concept of God's own possession.
+- **Related.** R03-182 (a people for his own possession).
+
+### R03-066. The grammar of Eph 1:23 (τὸ πλήρωμα τοῦ τὰ πάντα ἐν πᾶσιν πληρουμένου)
+
+- **Books and records.** Ephesians Eph.P3.HO005; Eph.1.20a; Eph.P3.WS006.
+- **Positions.** The church is the fullness of Christ, who fills all in all (middle participle), filled by him rather than completing him; supported by 4:10 ἵνα πληρώσῃ τὰ πάντα and 3:19. Not settled by grammar alone (1:23; 3:19; 4:10, 13; Col 1:19; 2:9-10).
+- **What would settle it.** The word study of πλήρωμα and πληρόω in Paul.
+
+### R03-067. The prophets of Eph 2:20
+
+- **Books and records.** Ephesians Eph.P3.HO007; Eph.2.19a, Eph.3.1b, Eph.4.11a.
+- **Positions.** Prophets of the new covenant: the same pair "apostles and prophets" receives the revelation "now" (3:5) and is given by the ascended Christ (4:11); the order (apostles first) and the single article favour this. The prophets of Israel cannot be excluded on grammar alone.
+- **What would settle it.** The concept study of revelation through apostles and prophets.
+
+### R03-068. The object of the four dimensions (Eph 3:18)
+
+- **Books and records.** Ephesians Eph.P3.HO008; Eph.3.14b.
+- **Positions.** The text gives no object. The nearest is the next clause, "to know the love of Christ that surpasses knowledge"; the temple of 2:21-22 and God's wisdom (3:10) are other candidates. No record is made beyond the open question.
+- **What would settle it.** Nothing within Ephesians; possibly the concept study of the love of Christ.
+
+### R03-069. The descent of Eph 4:9 (κατέβη εἰς τὰ κατώτερα μέρη τῆς γῆς)
+
+- **Books and records.** Ephesians Eph.P3.HO009; Eph.4.7a; Eph.P3.WS016.
+- **Positions.** Undecided between the incarnation ("the lower parts, namely the earth") and a descent to the dead. The Greek psalms use the superlative of the grave and of the womb (Ps 62:10; 138:15); Rom 10:6-7 sets heaven against the abyss.
+- **What would settle it.** The concept study of Christ's descent and ascent across the New Testament.
+
+### R03-070. The washing (λουτρόν) of Eph 5:26 and Titus 3:5
+
+- **Books and records.** Ephesians Eph.P3.HO011 (Eph.5.25a; Eph.P3.WS027; it names Titus 3:5); Titus Titus.handon.3 (Titus.3.3a; Titus.expr.13; word-senses λουτρόν, παλιγγενεσία; it names Eph 5:26). The two records name each other.
+- **Positions.**
+  1. *Eph 5:26 (τῷ λουτρῷ τοῦ ὕδατος ἐν ῥήματι):* undecided. The washing may be baptism or the bride's washing (Ezek 16:9); the word may be the gospel (1:13) or the confession (Rom 10:8-9).
+  2. *Titus 3:5 (διὰ λουτροῦ παλιγγενεσίας καὶ ἀνακαινώσεως πνεύματος ἁγίου):* undecided on the construction and on whether a rite of water is in view. One διά governs two genitives joined by καί: either one washing (of both regeneration and renewal), or two means. λουτρόν is literally a bath. The text does not name water or baptism; Eph 5:26 has τοῦ ὕδατος.
+- **What would settle it.** The concept study of cleansing, washing and new birth (with the image of the bride), and the word studies of λουτρόν and παλιγγενεσία (with 1 Cor 6:11; John 3:5).
+
+### R03-071. ἐντολὴ πρώτη ἐν ἐπαγγελίᾳ (Eph 6:2)
+
+- **Books and records.** Ephesians Eph.P3.HO012; Eph.6.1a; Eph.P3.WS028.
+- **Positions.** Undecided between "the first commandment with a promise" (order in the Decalogue) and "a chief commandment, with a promise" (Rahlfs Exod 20:6, 12; Mark 12:28-29).
+- **What would settle it.** The word study of πρῶτος with ἐντολή.
+
+### R03-072. The land clause left out of the fifth commandment (Eph 6:3)
+
+- **Books and records.** Ephesians Eph.P3.HO013; Eph.6.1a; Eph.6.1a>L0, L1.
+- **Positions.** Paul cites to ἐπὶ τῆς γῆς and stops; the Greek of Exod 20:12 goes on τῆς ἀγαθῆς ἧς κύριος ὁ θεός σου δίδωσίν σοι, and Deut 5:16 similarly. Paul speaks to Gentile children far from the land. Whether the omission widens the promise to any land, or is only a shortening, the text does not say.
+- **What would settle it.** The concept study of the land and the promise in the New Testament.
+
+### R03-073. The evil day (Eph 6:13)
+
+- **Books and records.** Ephesians Eph.P3.HO014; Eph.6.10a.
+- **Positions.** With the article, a particular day of assault; but 5:16 "the days are evil" makes the present time evil as a whole. The text does not decide between a day of special trial and the present age.
+- **What would settle it.** The concept study of the evil day and the day of redemption (4:30).
+
+### R03-074. The construal of τὴν ἔχθραν (Eph 2:14-15)
+
+- **Books and records.** Ephesians Eph.P3.HO015; Eph.2.14a; Eph.P3.WS010.
+- **Positions.** Either in apposition to "the dividing wall", or object of καταργήσας with "the law of the commandments". Either way the enmity is what separated the two. The matrix claim already marks it open, and the analyst agrees.
+- **What would settle it.** Grammar alone will not settle it; the council may leave it open.
+
+### R03-075. ἐν πνεύματι (Eph 5:18; 2:22; 3:5; 6:18)
+
+- **Books and records.** Ephesians Eph.P3.HO016; Eph.5.18a; Eph.P3.WS019; the Pass 2 claim of Eph.5.18a.
+- **Positions.** *The analyst:* the Holy Spirit, by whom the believers are filled (1:13; 2:18; 3:16, 19; 4:4, 30; 5:18; 6:17-18). *The Pass 2 claim* leaves three readings open. The analyst records his judgement and does not change the claim, because the word study must decide.
+- **What would settle it.** The word study of πνεῦμα with ἐν and with πληρόω.
+
+### R03-076. Eph 4:8 (ἔδωκεν) and Ps 68:19 (Greek ἔλαβες; Hebrew לָקַחְתָּ)
+
+- **Books and records.** Ephesians Eph.P3.HO017 (Eph.4.7a>L0; running log item 1). Outside my set, the same matter from the earlier end: Psalms Ps.P3.H12 (Ps.P3.WS10; Ps.P3.RD09).
+- **Positions.**
+  1. *Ephesians:* an explicit citation (the text says διὸ λέγει), with the difference stated. The Targum's "you gave" is a lower-tier witness that shows the reading existed among Jews, not that Paul used it.
+  2. *Psalms:* recorded, not harmonised. The Hebrew and the LXX read "received"; Eph 4:8 reads "gave", a reading attested in Jewish reception (the Targum applies the verse to Moses giving the torah). The Targum is not in the library.
+- **What would settle it.** A council decision on citations whose form differs from every Scripture text. **Citation needed:** an edition of the Targum of Psalms and of the Syriac at 68:19 (named by Psalms; Ephesians cites the Targum without a library copy being named).
+
+### R03-077. Whether ἀνακεφαλαιώσασθαι (Eph 1:10) is to be heard with κεφαλή (1:22; 4:15; 5:23)
+
+- **Books and records.** Ephesians Eph.P3.HO019; Eph.1.7a; Eph.P3.WS002, WS014.
+- **Positions.** The sense is "to sum up, gather into one" (Rom 13:9). The letter's repeated naming of Christ as head makes a play on the word possible, but the text does not make it.
+- **What would settle it.** The word study of ἀνακεφαλαιόω; root history may not decide it (specification of meaning).
+
