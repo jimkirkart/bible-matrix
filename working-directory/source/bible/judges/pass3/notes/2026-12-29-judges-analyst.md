@@ -277,3 +277,18 @@ I read the Hebrew (WLC/OSHB) of the plain text, chapter by chapter, consulting t
 - The Nazirite (13.5-7, 14; 16.17).
 
 I have also noted the expressions, titles, images and referents above. End of step 1 notes.
+
+## Step 3. Structure, expressions, titles, images, referents, readings
+
+Written to structure.jsonl (17), expressions.jsonl (24), titles.jsonl (14), images.jsonl (16), referents.jsonl (35), readings.jsonl (20). Every quoted Hebrew span was checked, by a script that only compares wording, against the verse in prep/plain.md of the book named. For other books it used their pass3/prep/plain.md.
+
+Greek read in Rahlfs (CCAT lxxmorph files in the library, 09.JudgesB.mlxx and 10.JudgesA.mlxx, betacode read by the analyst):
+- 1.14: B «ἐπέσεισεν αὐτὴν Γοθονιηλ», A «ἐπέσεισεν αὐτὴν». The Greek has Othniel urge Achsah; the Hebrew «וַתְּסִיתֵהוּ» has her urge him. I read with the Hebrew.
+- 2.1: B and A add «καὶ ἐπὶ Βαιθηλ καὶ ἐπὶ τὸν οἶκον Ισραηλ» after Bochim; the Hebrew does not.
+- 5.24: B «εὐλογηθείη ἐν γυναιξὶν Ιαηλ», A «εὐλογηθείη ἐκ γυναικῶν». B is close to Luke 1.42 «Εὐλογημένη σὺ ἐν γυναιξίν».
+- 10.16: B «καὶ ὠλιγώθη ἡ ψυχὴ αὐτοῦ ἐν κόπῳ Ισραηλ», A «καὶ ὠλιγοψύχησεν ἐν τῷ κόπῳ Ισραηλ». Both render «וַתִּקְצַר נַפְשׁוֹ» by 'was shortened, grew faint'.
+- 11.40: B and A «θρηνεῖν» for «לְתַנּוֹת».
+- 13.18: B and A «θαυμαστόν» for «פֶלִאי».
+- 18.30: B «υἱὸς Μανασση», A «υἱοῦ Μωυσῆ». The project's Hebrew (prep/plain.md; pass2/prep/edition/Judg.tsv) and the macula-hebrew WLC file in the library (JDG 18:30!11) both have מְנַשֶּׁה with the nun on the line. Neither marks a suspended nun, so the question cannot be settled from the project's texts.
+- 19.2: B «ἐπορεύθη ἀπ' αὐτοῦ», A «ὠργίσθη αὐτῷ» (she was angry with him); the Hebrew has «וַתִּזְנֶה עָלָיו».
+- 20.16: B and A «ἀμφοτεροδέξιοι» for «אִטֵּר יַד־יְמִינוֹ».
