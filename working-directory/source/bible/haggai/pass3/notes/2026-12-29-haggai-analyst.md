@@ -135,3 +135,7 @@ Correction to the step 4 note above (appended, not overwritten): the seven remov
 ## Step 5. Senses
 
 `word-senses.jsonl`: 20 records, 3 of them undecided (כָּבוֹד in 2:3, 7, 9; יֻסַּד in 2:18; וָמָעְלָה). Writings of the same period consulted: Sir 49:11 and 17:22 (for חוֹתָם / σφραγίς) and 1 Esd 6:1-2 and 7:3 (for the setting), all from the Greek in the CCAT Rahlfs files of the library. The project holds only the Greek of Sirach, and I weigh it accordingly. No word in Haggai needed a writing outside the library.
+
+## Step 6. Synopses
+
+`synopses.jsonl`: 9 passages, 4 sections and the book (14). Each is a new version, and the earlier versions stay in the matrix and in `pass2/work/synopses.json`. The S3 synopsis keeps the Pass 2 caution on Ezra 3:10 but no longer says that the text 'dates the founding to this day', because the grammar of 2:18 leaves that open (Hag.ws.16).
