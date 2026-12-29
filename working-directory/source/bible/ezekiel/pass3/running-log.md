@@ -41,3 +41,9 @@ The earlier notes read: `authorship/Ezek.json` (Pass 1), `pass1/audit/findings/E
 
 1. synopses.jsonl holds a new synopsis for each of the 294 passages, the 24 sections of the matrix and the book: 319 records. The Pass 2 versions remain in prep/matrix.md and pass2.
 2. In a distinction from Pass 2, the synopses name YHWH's acting for his holy name as the ground of the restoration (20:9, 14, 22, 44; 36:22, 32; 39:25), and his spirit as its power (36:27; 37:14; 39:29). The book synopsis names the restoration as YHWH's free act, not as a reward of Israel's turning, while ch. 18 and 33 call each person to turn and live. The two stand together in the text (18:31 with 36:26); I record both and do not harmonise them.
+
+## Ezekiel analyst, Pass 3 step 7: corrections and matters handed on (2026-12-29)
+
+1. Correction to my own step-2 entry, item 9. I wrote that the preparation drops the word-for-word English at the ketiv/qere markers of this book. That is wrong for Ezekiel's prep/plain.md, which has not changed since it was prepared: the English line is present at those places. The defect in this book is different. The English renders the qere at a ketiv without saying so: at 32:32 it reads «terror/ my» for the ketiv «חתיתו», and at 42:16 «hundred<s>» for the ketiv «אמות». The defect is recorded in corrections.jsonl (Ezek.corr.4). No record of mine rests on the English line.
+2. Correction to my step-6 entry: the matrix has 26 sections, not 24, so synopses.jsonl holds 294 + 26 + 1 = 321 records. Every section has its synopsis.
+3. corrections.jsonl has 6 records and handed-on.jsonl has 22. The signature of the facts file is handed on (Ezek.ho.1); I verified the Ezekiel row, but I do not sign it.
