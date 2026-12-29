@@ -853,3 +853,65 @@ The other matters of 1 Chronicles are gathered into R02-001 (1Chr.handon.1), R02
 - **Positions.** Probable: four at the road, two at the parbar (1Chr.handon.14).
 - **Support.** The order of the words.
 - **What would settle it.** The accentuation, from an accented WLC text (citation needed).
+
+## 2 Chronicles
+
+The other matters of 2 Chronicles are gathered into R02-001 (2Chr.P3.handed.01), R02-004 (handed.02), R02-017 (handed.06), R02-018 (handed.13) and R02-066 (handed.11).
+
+### R02-096. 2 Chronicles 16:9 and Zechariah 4:10: the eyes of YHWH that run to and fro in all the earth
+
+- **Books and records.** 2 Chronicles 2Chr.P3.handed.03 (links 2Chr.16.7a>L0, held as written; image 2Chr.P3.image.02); Zechariah H-Zech-02 (Zech.4.8a; running log, step 2, entry 4). Rule: R02-002, R02-004.
+- **The matter.** The wording is the same (עֵינֵי יְהוָה / עֵינָיו with שוט and בְּכָל־הָאָרֶץ). 2 Chronicles (538 BC to open) overlaps Zechariah (520-518 BC). The words stand in Hanani's speech, set in Asa's reign.
+- **Positions.**
+  1. Open; the link is held as written (2Chr.P3.handed.03).
+  2. The wording is close enough for a link, but neither text marks the other; the speech belongs to Asa's reign, but the Chronicler's wording is his own and the book was composed after the return; no link from either end (H-Zech-02).
+- **Support.** Zech 4:10 «עֵינֵי יְהוָה הֵמָּה מְשׁוֹטְטִים בְּכָל־הָאָרֶץ»; 2 Chr 16:9 «כִּי יְהוָה עֵינָיו מְשֹׁטְטוֹת בְּכָל־הָאָרֶץ».
+- **What would settle it.** The Chronicles analysts and the link family on whether the Chronicler draws on Zechariah or on a source older than both (H-Zech-02); a decision on the dates (2Chr.P3.handed.03).
+
+### R02-097. 2 Chronicles 36:22-23 and Ezra 1:1-3
+
+- **Books and records.** 2 Chronicles 2Chr.P3.handed.04 (links 2Chr.36.22a>L0, L1, held; structure 2Chr.P3.struct.01; reading 2Chr.P3.reading.08); Ezra Ezra.ho.1 (in part).
+- **The matter.** Chronicles ends in the middle of Cyrus's decree, on «וְיָעַל», and Ezra continues it; Chronicles has «יְהוָה» where Ezra has «יְהִי», matching its own first verse.
+- **Positions.**
+  1. Open: either Chronicles took the decree from Ezra and shaped its last word, or Ezra continues Chronicles (2Chr.P3.handed.04).
+  2. Decided for this pair alone: 2 Chr 36:23 breaks off at «וְיָעַל», while Ezra 1:3 completes the sentence, so Chronicles closes on the opening of the account Ezra carries on; the link runs 2 Chr 36:22-23 → Ezra 1:1-3 (Ezra.ho.1).
+- **What would settle it.** The Ezra analyst's reading (2Chr.P3.handed.04); a decision on the authorship of the two books, which authorship/2Chr.json lists as unresolved.
+
+### R02-098. 2 Chronicles 36:6-7, 21 and Daniel 1:1-2; 9:2
+
+- **Books and records.** 2 Chronicles 2Chr.P3.handed.05 (links 2Chr.36.5a>L1, held; inbound Dan.9.1a; reading 2Chr.P3.reading.07). Related: Daniel H-Dan-01 (the third year of Jehoiakim in Dan 1:1).
+- **The matter.** Both report the vessels taken in Jehoiakim's reign, and both read Jeremiah's seventy years with «לְמַלֹּאות». Daniel (605-530 BC) overlaps 2 Chronicles.
+- **Positions.** Open (2Chr.P3.handed.05).
+- **What would settle it.** The Daniel analyst's reading and the dates.
+
+### R02-099. The numbers of 2 Chronicles 22:2 and 36:9
+
+- **Books and records.** 2 Chronicles 2Chr.P3.handed.07 (corrections 2Chr.P3.corr.07, 08; 2 Kgs 8:26; 24:8). Rule: R02-009.
+- **The matter.** The Masoretic Text of 22:2 makes Ahaziah forty-two years old at his accession, which conflicts with 21:20 within the book and with 2 Kgs 8:26 (twenty-two); 36:9 gives Jehoiachin eight years where 2 Kgs 24:8 has eighteen.
+- **Positions.** Read on the Masoretic Text, which at 22:2 is in conflict with itself (2Chr.P3.handed.07).
+- **What would settle it.** A textual apparatus (citation needed), and the project's decision on the base text where the Masoretic Text is in conflict with itself.
+
+### R02-100. The time of Elijah's letter (2 Chronicles 21:12)
+
+- **Books and records.** 2 Chronicles 2Chr.P3.handed.08 (referent 2Chr.P3.ref.13; 2 Kgs 2-3).
+- **Positions.** The book presents the letter in Jehoram's reign; 2 Kgs 3:11 names Elisha, not Elijah, in Jehoshaphat's days. Whether Elijah wrote before his departure or the letter came later is not stated (2Chr.P3.handed.08).
+- **What would settle it.** The Kings analyst's reading of 2 Kgs 2-3 and 8:16.
+
+### R02-101. High places removed and not removed (2 Chronicles 14:4 / 15:17; 17:6 / 20:33)
+
+- **Books and records.** 2 Chronicles 2Chr.P3.handed.09.
+- **Positions.** In each reign the text says both. 14:4 and 17:6 are read of Judah's cities, and 15:17 of Israel («מִיִּשְׂרָאֵל»); 20:33 is not resolved by the text (2Chr.P3.handed.09).
+- **What would settle it.** A reading of the whole sequence of reform notices in Kings and Chronicles.
+
+### R02-102. "A ruler in Israel" (2 Chronicles 7:18) and Micah 5:1
+
+- **Books and records.** 2 Chronicles 2Chr.P3.handed.10 (links 2Chr.7.17a>L2, removed).
+- **The matter.** Where 1 Kgs 9:5 has «לֹא־יִכָּרֵת לְךָ אִישׁ מֵעַל כִּסֵּא יִשְׂרָאֵל», 2 Chr 7:18 has «לֹא־יִכָּרֵת לְךָ אִישׁ מוֹשֵׁל בְּיִשְׂרָאֵל», with the phrase of Micah's promise (Mic 5:1).
+- **Positions.** Observation: Chronicles changes the wording of Kings to the phrase of Micah; whether the change is an echo is not shown (2Chr.P3.handed.10).
+- **What would settle it.** The Micah analyst's view and the use of the phrase elsewhere.
+
+### R02-103. Why the ark had to be set in the house (2 Chronicles 35:3)
+
+- **Books and records.** 2 Chronicles 2Chr.P3.handed.12 (referent 2Chr.P3.ref.07).
+- **Positions.** The ark was set in its place under Solomon (5:7); 35:3 orders it put in the house; the text does not say where it had been (2Chr.P3.handed.12).
+- **What would settle it.** Not settled by the text; any account from outside it is lower in the source hierarchy and may only illuminate.
