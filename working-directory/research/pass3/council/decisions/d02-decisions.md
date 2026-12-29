@@ -914,3 +914,129 @@ The two groups of `cross_unit_questions` in the share: nineteen pairs of units, 
 **Decision and reason.** Two concepts, overlapping in the title. The two doxologies of 1 Timothy give honour to God for what he is in himself: «ἀφθάρτῳ, ἀοράτῳ, μόνῳ θεῷ» (1:17), «ὁ μόνος ἔχων ἀθανασίαν, φῶς οἰκῶν ἀπρόσιτον, ὃν εἶδεν οὐδεὶς ἀνθρώπων οὐδὲ ἰδεῖν δύναται» (6:16). The kingship of the ages and "King of kings" (6:15) are part of that praise, and in those words the record says what U0093 says (Ps 10:16; Jer 10:10 «וּמֶלֶךְ עוֹלָם»); but the idea that holds the record together is the unseen, immortal, unapproachable God to whom honour belongs, which U0093 does not hold.
 
 **Change to the list.** None to the merges. Show 1Tim.con.12 in U0093 for 1 Tim 1:17a; 6:15 (the titles of kingship; the record stays merged in U0886), adding 1 Timothy to U0093's Books; record the relation as an overlap at those verses.
+
+## 65. U0094 and U0125: YHWH incomparable, above all gods and judge of the gods, and "YHWH alone is God"
+
+**Question.** Whether g01-095 (U0094) is one concept with g02.E001, g04.30, G05-064 and g11.064 (all merged in U0125). g01 judged all four "same idea" and asked each time that the question be kept open; g02, g04 and g05 judged "related but distinct"; g11 did not judge.
+
+**Entries and records.** U0094 and U0125; entries g01-095, g02.E001, g04.30, G05-064, g11.064; records Exod.P3.CON10, Ps.P3.CON15, Deut.concept.1, Isa.P3.CON03, Jer.P3.concept.21, 1Kgs.P3.concept.09, 2Kgs.P3.concept.02, Mark.P3.concept.one-god. Read in order of writing: Exod 9:14; 12:12; 15:11; 18:11; Deut 3:24; 4:34-35, 39; 32:39; 33:26; Ps 82:1, 6-8; 86:8-10; 89:6-9; 96:4-5; 97:7, 9; 2 Kgs 19:15, 18; Isa 46:9; Mark 12:29, 32.
+
+**Options and support.**
+- One concept (g01): no god is like YHWH, made known by his deeds: Exod 9:14 «בַּעֲבוּר תֵּדַע כִּי אֵין כָּמֹנִי בְּכָל־הָאָרֶץ» after the plagues, as Deut 4:35 «לָדַעַת כִּי יְהוָה הוּא הָאֱלֹהִים אֵין עוֹד מִלְבַדּוֹ» after the acts in Egypt (4:34); Ps 86:10 «אַתָּה אֱלֹהִים לְבַדֶּךָ»; 96:5; Isa 46:9. Doubt: g01-095 holds YHWH above the gods and judge of them, the gods spoken of as beings (Ps 82), which stops short of the denial that others exist.
+- Two concepts (g02): "the texts keep 'none like him among the gods' and 'none besides him' as different statements"; g02.E001 already holds incomparability (Deut 3:24; 33:26). (g04): g01-095 is YHWH incomparable among the gods, g04.30 that there is no god but YHWH; but "Ps 96:5 within g01-095 says what g04.30 says". (g05): the same.
+
+**Decision and reason.** One concept. The question is whether "none like him among the gods" and "none beside him" are two ideas, and the text of U0094's own records answers it by saying both in one breath: «אֵין־כָּמוֹךָ בָאֱלֹהִים ... אַתָּה אֱלֹהִים לְבַדֶּךָ» (Ps 86:8, 10); «נוֹרָא הוּא עַל־כָּל־אֱלֹהִים כִּי כָּל־אֱלֹהֵי הָעַמִּים אֱלִילִים» (96:4-5); and in one verse the worshippers of images are shamed who boast in «אֱלִילִים», and «הִשְׁתַּחֲווּ־לוֹ כָּל־אֱלֹהִים» (97:7). Isaiah does the same, «וְאֵין עוֹד אֱלֹהִים וְאֶפֶס כָּמוֹנִי» (Isa 46:9), and Exodus gives the plagues the purpose «כִּי אֵין כָּמֹנִי» in the terms of knowing that Deuteronomy uses for «אֵין עוֹד מִלְבַדּוֹ». The judging of the gods (Exod 12:12; Ps 82) serves that knowledge: they who were called gods die like men (82:6-7), as the gods that did not make heaven and earth perish (Jer 10:11) and the idols pass away (Isa 2:18-20), both of which U0125 already holds, with the trial of the gods (Isa 40-48) and incomparability (Deut 3:24; 33:26). That the Psalms speak of the gods as beings in an assembly is how the first hearers heard it, and is to be recorded within the entry; it does not make another idea. Decision 32, which kept the council of the sons of God (U0095) apart from U0094, is not changed by this: the council remains its own concept.
+
+**Change to the list.** Merge U0094 into U0125: Exod.P3.CON10 and Ps.P3.CON15 (g01-095) become merged records of U0125, adding Exodus and Psalms to its Books and "Who is like you among the gods, YHWH?" (Exod 15:11) and "God stands in the assembly of El" (Ps 82:1) to its Name, Description and Includes (YHWH greater than all gods, judging the gods of Egypt and the gods who rule unjustly over the nations). Show Zeph.P3.concept.5 in U0125 for Zeph 2:11 (decision 58). U0095 is then placed beneath U0125 where it was beneath U0094; U0094's recorded placement beneath U0093 lapses; U0077's exclusion of "the judgment on Egypt's gods (U0094)" points to U0125. U0094 is removed as a unit. Remove the bullets from g01-095 on these four pairs.
+
+## 66. U0125 and U0886: "YHWH alone is God" and the only God, King of the ages
+
+**Question.** Whether G05-064 (U0125) is one concept with g11.110 (U0886).
+
+**Entries and records.** U0125 and U0886; entries G05-064 and g11.110; records Jer.P3.concept.21, 2Kgs.P3.concept.02, 1Tim.con.12, and 1Tim.con.2 (g11.064, in U0125). Read: 2 Kgs 19:15; Jer 10:10; 1 Tim 1:17; 2:5; 6:15-16.
+
+**Options and support.**
+- One concept (g05): «וּמֶלֶךְ עוֹלָם» (Jer 10:10) and «לְבַדְּךָ» (2 Kgs 19:15) answer «τῷ δὲ βασιλεῖ τῶν αἰώνων ... μόνῳ θεῷ» (1 Tim 1:17). Doubt: g11.110 is a doxology centred on God's unseen, immortal majesty; the own is a confession against the idols.
+- Two: g11 did not judge this pair; against g01-094 it judged its concept to join kingship "to invisibility, immortality and sole deity".
+
+**Decision and reason.** Two concepts, overlapping in "only". As in decision 64, the idea that holds 1 Tim 1:17 and 6:15-16 together is praise of the unseen and immortal God dwelling in unapproachable light; "only God" and "only Potentate" stand in that praise, and in that word the record says what U0125 says, which 1 Timothy states as a confession elsewhere, «εἷς γὰρ θεός» (1 Tim 2:5, already in U0125). The doxologies do not set God against the gods or idols, which is the centre of G05-064.
+
+**Change to the list.** None to the merges. Record the relation of U0886 to U0125 as an overlap at «μόνῳ θεῷ» (1 Tim 1:17) and «μόνος δυνάστης» (6:15).
+
+## 67. U0388 and U0401: undivided allegiance, and "If YHWH is God, go after him"
+
+**Question.** Whether g04.63 (U0388, merged into U0077 by decision 58) is one concept with G05-009 (U0401, agreed beneath U0077).
+
+**Entries and records.** U0388 and U0401; entries g04.63 and G05-009; records Zeph.P3.concept.5 and 1Kgs.P3.concept.17. Read: 1 Kgs 16:31; 18:21, 24, 39; 22:54; Zeph 1:4-5.
+
+**Options and support.**
+- One concept (g04): Zeph 1:4-5 and 1 Kgs 18:21 «עַד־מָתַי אַתֶּם פֹּסְחִים עַל־שְׁתֵּי הַסְּעִפִּים», named in g04.63: the divided allegiance between YHWH and Baal, which YHWH does not allow. Doubt: G05-009 is framed as the choice at Carmel with the fire as its answer.
+- Two (g05): g04.63 is YHWH's claim to all worship and his cutting off of rivals; G05-009 is the people's choice at Carmel; "Near, not one."
+
+**Decision and reason.** Two concepts, the Carmel record standing as a particular form beneath U0077. With decision 58 the idea of g04.63 is in U0077, so the question is whether U0401 too is one concept with it. The Carmel narrative has its own centre, which the text states: the choice is to be settled by a sign, «וְהָיָה הָאֱלֹהִים אֲשֶׁר־יַעֲנֶה בָאֵשׁ הוּא הָאֱלֹהִים» (1 Kgs 18:24), and it is settled by Baal's silence and YHWH's fire. The limping between two opinions (18:21) is the divided allegiance of Zeph 1:5, which is why the agreed relation places U0401 beneath U0077; the contest by which it is decided is the particular form that makes U0401 a concept of its own.
+
+**Change to the list.** None to the merges beyond decision 58. U0401 stays beneath U0077 as agreed; record that U0401 and Zeph 1:4-5 meet at 1 Kgs 18:21.
+
+## 68. U0389 and U0473: the everlasting kingdom, and the shaking and the kingdom that cannot be shaken
+
+**Question.** Whether g04.67 (U0389) is one concept with g08.E131 (U0473: the final shaking and the kingdom that cannot be shaken, Hebrews with Haggai).
+
+**Entries and records.** U0389 and U0473; entries g04.67, g08.E131, g06.43; records Dan.P3.concept.2, Hag.concept.14, Heb.P3.C.032. Read in order of writing: Hag 2:6-7, 21-22; Dan 2:44; 7:18; Heb 12:26-28.
+
+**Options and support.**
+- One concept (g04): «βασιλείαν ἀσάλευτον παραλαμβάνοντες» (Heb 12:28) and «וִיקַבְּלוּן מַלְכוּתָא קַדִּישֵׁי עֶלְיוֹנִין» (Dan 7:18), whose Greek in both versions has the same verb, as g04 reports; «מַלְכוּ דִּי לְעָלְמִין לָא תִתְחַבַּל» (2:44) after the kingdoms that pass. Doubt: Hebrews does not cite Daniel, and E131's centre includes the shaking of heaven and earth.
+- Two (g08): a kingdom that cannot be destroyed or shaken, received by God's holy people, in both; but the other does not have the shaking, the own's first part; "the director may judge the kingdom part of the own one idea with the other".
+
+**Decision and reason.** Two concepts, overlapping at Heb 12:28. The unit U0473 is held together by the shaking: Haggai's «עוֹד אַחַת מְעַט הִיא וַאֲנִי מַרְעִישׁ אֶת־הַשָּׁמַיִם וְאֶת־הָאָרֶץ» (Hag 2:6) and its use in Heb 12:26-27, where what is shaken is removed «ἵνα μείνῃ τὰ μὴ σαλευόμενα». Daniel has no shaking of heaven and earth. The kingdom received at the close of the Hebrews passage is, by the verb of receiving and by its not passing, the kingdom God sets up and gives in Daniel (2:44; 7:18); Haggai's overturning of «כִּסֵּא מַמְלָכוֹת» (Hag 2:22) stands near Daniel's crushing of the kingdoms but is said within the shaking. The Greek verbal agreement rests on g04's report of the Greek Daniel, which this member has not read; the decision stands on the Hebrew and Aramaic and on Hebrews.
+
+**Change to the list.** None to the merges. Show Heb.P3.C.032 for Heb 12:28 in the unit that holds Daniel's kingdom set up and given (U0548 by decision 69; the record stays merged in U0473); record the relation of U0473 to that unit as an overlap at Heb 12:28.
+
+## 69. U0389 and U0548: the everlasting kingdom given to the holy ones, and the kingdom of God
+
+**Question.** Whether g04.67 (U0389, Daniel) is one concept with g09 24 (U0548). g09 judged "same idea"; g04 judged its own "narrower".
+
+**Entries and records.** U0389 and U0548; entries g04.67, g09 24, g07.E57, g10.E99, g11.042; records Dan.P3.concept.2, 1Thess.P3.concept.33, 2Pet.P3.concept.11, 1Cor.P3.CON21, Luke.P3.concept.01. Read in order of writing: Dan 2:44; 7:13-14, 18, 22, 27; Mark 1:15; 14:62; Matt 16:28; Luke 1:33; 12:32; 21:27, 31; 22:29; 1 Cor 6:9-10; 15:24; 1 Thess 2:12; 2 Pet 1:11.
+
+**Options and support.**
+- One concept (g09): both are God's everlasting kingdom, given to his holy ones (Dan 2:44; 7:18, 27; 2 Pet 1:11; 1 Thess 2:12). Doubt: g09's records do not take up Daniel; they are "joined here by the wording only".
+- The Daniel concept narrower (g04): Dan 7:18 «וְיַחְסְנוּן מַלְכוּתָא עַד־עָלְמָא», the holy ones possessing the kingdom for ever, is the inheriting g09 24 speaks of; doubt: g09 24 makes the kingdom Christ's, handed over to the Father at the end, while Daniel gives it to one like a son of man and to the holy ones.
+
+**Decision and reason.** One concept, with Daniel's own statement recorded apart. Neither member judged the two distinct; the question is whether Daniel's kingdom is a particular form or the same idea. By decision 62 the Daniel record, apart from the kings' confessions, is the kingdom God sets up at a time and gives to one like a son of man and to the people of the holy ones, who receive and possess it for ever. The kingdom of U0548 is that same idea: it is given (Luke 12:32; 22:29), received and inherited (1 Cor 6:9-10; 15:50), without end (Luke 1:33), and handed to the Father when every rule is abolished (1 Cor 15:24), as Daniel's crushes the other kingdoms (Dan 2:44). The wording is not the only join: the Gospels set the kingdom with Daniel's son of man coming with the clouds (Luke 21:27, 31; Matt 16:28; Mark 14:62 with Dan 7:13). Nothing in Daniel's description is absent from or opposed to the idea of U0548, so it is not a particular form within it but the idea as Daniel first states it. Daniel's first hearers heard of a kingdom to be set up in the days of the kings of the vision and given to one like a son of man and to the people of the holy ones; that it came near in Jesus, who calls himself the Son of Man, and is his kingdom, is later Scripture's disclosure and is to be recorded apart, as in decision 34.
+
+**Change to the list.** Merge U0389 into U0548: Dan.P3.concept.2 (g04.67) becomes a merged record of U0548 for Dan 2:44; 7:14, 18, 22, 27 (shown in U0093 for 3:33; 4:31; 6:27 by decision 62), adding Daniel to U0548's Books and a sentence to its Description recording what Daniel's first hearers could understand, apart from the New Testament's disclosure; add «מַלְכוּ דִּי לְעָלְמִין לָא תִתְחַבַּל» (Dan 2:44) to its Name. U0389 is removed as a unit; its placement beneath U0548 lapses. Of all the merges in this file this is the one that most needs the director's judgement, since it joins an Old Testament concept to the New Testament's name for it.
+
+## 70. U0548 and U0912: the kingdom of God and of Christ, and the kingdom of Christ
+
+**Question.** Whether g12.E51 (U0912, 2 Timothy) is one concept with g09 24 (U0548). g12 judged "same idea"; g09 judged its own "broader".
+
+**Entries and records.** U0548 and U0912; entries g09 24 and g12.E51; records 2Tim.P3.CN27, 2Pet.P3.concept.11, 1Cor.P3.CON21. Read: Luke 22:29-30; 1 Cor 15:24; 2 Thess 1:5; 2 Tim 2:12; 4:1, 18; 2 Pet 1:11.
+
+**Options and support.**
+- One concept (g12): the kingdom of God and of Christ, eternal and heavenly, into which believers are brought and for which they suffer (2 Tim 4:1, 18; 2 Pet 1:11; 1 Cor 15:24; 2 Thess 1:5). Doubt: g12.E51 keeps open whether Christ's kingdom is narrower than the reign of God (g12.E50, in U0093).
+- U0548 broader (g09): g12.E51 is the kingdom of Christ joined to his appearing, which its own contains; doubt: "If the joint list holds the kingdom of God and of Christ as one, these are 'same idea'."
+
+**Decision and reason.** One concept. U0548 already holds the kingdom of God and of Christ as one, by its own records: «τὴν αἰώνιον βασιλείαν τοῦ κυρίου ἡμῶν καὶ σωτῆρος Ἰησοῦ Χριστοῦ» (2 Pet 1:11), the kingdom the Father appointed to Jesus and Jesus to the apostles (Luke 22:29-30), and Christ handing over the kingdom to the Father (1 Cor 15:24). 2 Timothy says nothing of Christ's kingdom that is not said there: it is joined to his appearing and judgement (2 Tim 4:1), it is heavenly and entered by being saved into it, «σώσει εἰς τὴν βασιλείαν αὐτοῦ τὴν ἐπουράνιον» (4:18), and those who endure reign with him (2:12), as those counted worthy of the kingdom suffer for it (2 Thess 1:5). So g09's own condition for "same idea" is met. The recorded placement of U0912 beneath U0093 (g12's own Belongs to) is answered by decision 63, which keeps U0548 apart from U0093.
+
+**Change to the list.** Merge U0912 into U0548: 2Tim.P3.CN27 (g12.E51) becomes a merged record of U0548, adding 2 Timothy to its Books and 2 Tim 2:12; 4:1, 18 to its Includes. U0912 is removed as a unit; its placements beneath U0093 and U0548 lapse.
+
+## 71. U0670 and U0817: the elements of the world, and the tradition of men
+
+**Question.** Whether g08.E99 (U0670, Galatians) is one concept with g10 E93 (U0817, Colossians with Titus).
+
+**Entries and records.** U0670 and U0817; entries g08.E99, g10 E93, g12.E04; records Gal.P3.K031, Col.concept.10, Titus.concept.11. Read: Isa 29:13; Gal 4:3, 8-10; Col 2:8, 16, 20-22; Titus 1:14.
+
+**Options and support.**
+- One concept (g08): the same phrase and the same return to calendar rules, set against Christ: Gal 4:3, 9-10 and Col 2:8 «κατὰ τὴν παράδοσιν τῶν ἀνθρώπων, κατὰ τὰ στοιχεῖα τοῦ κόσμου καὶ οὐ κατὰ Χριστόν»; 2:16; 2:20. Doubt: g08.E99 hands on what the στοιχεῖα are, while E93 frames them as human tradition; Galatians holds the non-gods.
+- Two (g10): both warn against being ruled by the elements and the observance of days, by the same author; but g08.E99 includes the beings that are not gods. Doubt: "The other member may judge these one idea."
+
+**Decision and reason.** Two concepts, overlapping at Col 2:8, 16, 20. The two letters say the same thing of the elements: believers were enslaved under them or have died with Christ from them (Gal 4:3; Col 2:20), and to submit again to days, feasts, new moons and sabbaths is to go back to them (Gal 4:9-10; Col 2:16). In that, the Colossians record holds the idea of U0670. But the unit U0817 is held together by another idea, which Colossians and Titus share and Galatians does not name: teaching and rules of human origin, «κατὰ τὰ ἐντάλματα καὶ διδασκαλίας τῶν ἀνθρώπων» (Col 2:22, in the words of Isa 29:13), «ἐντολαῖς ἀνθρώπων» (Titus 1:14). Galatians does not call the elements a tradition of men. What the στοιχεῖα are remains handed on and is not decided here.
+
+**Change to the list.** None to the merges. Show Col.concept.10 in U0670 for Col 2:8, 16, 20 (the record stays merged in U0817), adding Colossians to U0670's Books; record the relation as an overlap at those verses.
+
+## 72. U0825 and U0912: transfer into the kingdom of the Son, and the kingdom of Christ
+
+**Question.** Whether g12.E51 (U0912, merged into U0548 by decision 70) is one concept with g10 E104 (U0825, Col 1:12-13).
+
+**Entries and records.** U0825 and U0912; entries g12.E51 and g10 E104; records 2Tim.P3.CN27 and Col.concept.12. Read: Acts 26:18; Col 1:12-13; 4:11; 2 Tim 4:18.
+
+**Options and support.**
+- One concept (g12): the same author on the Lord's rescue into the kingdom of the Son: «ὃς ἐρρύσατο ἡμᾶς ἐκ τῆς ἐξουσίας τοῦ σκότους καὶ μετέστησεν εἰς τὴν βασιλείαν τοῦ υἱοῦ» (Col 1:13) and «ῥύσεταί με ὁ κύριος ... καὶ σώσει εἰς τὴν βασιλείαν αὐτοῦ τὴν ἐπουράνιον» (2 Tim 4:18). Doubt: Colossians speaks of the transfer as done, 2 Timothy of the saving into it as to come.
+- Two: g10 did not judge this pair; U0825 excludes "a kingdom only future".
+
+**Decision and reason.** Two concepts, overlapping. The kingdom into which the Father has removed his people (Col 1:13b) and for which Paul's fellow workers labour (4:11) is the kingdom of U0548, with which U0912 is now one. But the idea that U0825 is named and held together by is the act of deliverance itself: out of «τῆς ἐξουσίας τοῦ σκότους», made fit «εἰς τὴν μερίδα τοῦ κλήρου τῶν ἁγίων ἐν τῷ φωτί» (1:12), a change of dominion from darkness to light which is done; 2 Tim 4:18 speaks of a rescue still to come from every evil work, and of the kingdom as heavenly, not of the dominion of darkness. The shared verb ῥύομαι joins two acts with one end; the acts are not one.
+
+**Change to the list.** None to the merges beyond decision 70. Show Col.concept.12 in U0548 for Col 1:13b; 4:11 (the record stays merged in U0825); record the relation of U0825 to U0548 as an overlap at those verses. The disputed placement of U0825 beneath U0548 is not taken up.
+
+## 73. U0798 and U0852: the unity of the Spirit, and "that they may be one"
+
+**Question.** Whether g11.049 (U0852, John) is one concept with g10 E64 (U0798, Ephesians). g11 judged "same idea"; g10 "related but distinct".
+
+**Entries and records.** U0798 and U0852; entries g10 E64 and g11.049; records Eph.P3.C027 and John.P3.concept.26. Read: John 10:16; 11:52; 17:11, 21-23; Eph 2:14-18; 4:3-6, 13.
+
+**Options and support.**
+- One concept (g11): both ground the believers' oneness in the oneness of God, «ἵνα πάντες ἓν ὦσιν, καθὼς σύ, πάτερ, ἐν ἐμοὶ κἀγὼ ἐν σοί» (John 17:21) and «ἓν σῶμα καὶ ἓν πνεῦμα ... εἷς θεὸς καὶ πατὴρ πάντων» (Eph 4:4-6), and both exclude a unity by organisation. Doubt: Ephesians speaks of a unity to be kept and reached, John of one prayed for.
+- Two (g10): in John the unity is prayed for and modelled on the Father and the Son; in Ephesians it is given by the Spirit, kept by believers, and grounded in the series of "one". Doubt: "The two may be one concept of the church's unity in God; the grounds named differ."
+
+**Decision and reason.** One concept. Both books speak of one thing, the oneness of those who believe, which God makes and which rests in God's own oneness. John has Christ's death gathering the scattered children of God «εἰς ἕν» (John 11:52) and the one flock (10:16), as Ephesians has Christ «ὁ ποιήσας τὰ ἀμφότερα ἓν» through the cross (Eph 2:14-16); John has the Father keeping them «ἵνα ὦσιν ἓν καθὼς ἡμεῖς» (John 17:11), as Ephesians has the unity of the Spirit kept «ἐν τῷ συνδέσμῳ τῆς εἰρήνης» (Eph 4:3); and both ground it in God, the Father and the Son one in John, one Spirit, one Lord, one God and Father in Ephesians. That the one book prays for it and the other exhorts to keep it is a difference of speech about the same unity; the different grounds named are the one God as each book names him.
+
+**Change to the list.** Merge U0852 into U0798: John.P3.concept.26 (g11.049) becomes a merged record of U0798, adding John to its Books, "That they may be one (ἵνα ὦσιν ἕν)" to its Name, and the gathering into one, the unity kept in the Father's name and given as witness to the world (John 10:16; 11:52; 17:11, 21-23) to its Description and Includes. The recorded relation of g11.049 to U0851 (I and the Father are one) becomes a relation of U0798 to U0851 ("grounded in, John 17:21-22"); U0852 is removed as a unit.
