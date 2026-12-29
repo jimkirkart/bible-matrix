@@ -53,3 +53,4 @@ The earlier notes read: `authorship/Ezek.json` (Pass 1), `pass1/audit/findings/E
 1. concepts.jsonl holds 46 concepts. Each gives its name in the text's terms where the text has them, what it includes and excludes, its passages with exact words, how the book takes it up, where else in Scripture it appears, and how it relates to the other concepts. The ideas left out are listed with reasons in the notes.
 2. Four more entries from the Isaiah analyst were appended to the queue after step 5. They are answered in links.jsonl (Ezek.P3.queue.answered.3), with four links added (Ezek.L.new.28-31): Isa 37:29 (the hooks), Isa 51:2 (Abraham was one), Isa 54:10 (the covenant of peace), and Isa 55:3 (the everlasting covenant with David).
 3. The closing prayer is recorded in the notes.
+4. Correction to item 2 above: the Isaiah analyst appended seven entries, not four. Three asked for links already made in step 4 (Ezek.L.new.8, 16, 17), and the other four are the links added.
