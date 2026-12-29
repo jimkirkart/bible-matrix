@@ -205,3 +205,9 @@ Far passages read once in their context for these links: Gen 2:7; 3:17-19; 5:1-2
 Left open, with both readings stated: 3:15 «נִרְדָּף» (the past sought again, or the persecuted); 2:25 «מִמֶּנִּי» against Greek «αὐτοῦ»; 8:10 forgotten against praised; 5:8; 12:13 «כָּל־הָאָדָם» (two compatible senses). Moderate: 3:11 «הָעֹלָם» (duration); 5:5 the messenger (the priest, from Num 15:25); 3:21 (interrogative); 8:8 «רוּחַ» (life-breath); 11:1; 11:5; 12:11 (God); 4:17b; 7:28 (read with 7:29, not as a rule about women). Low: 2:8 «שִׁדָּה וְשִׁדּוֹת»; 3:5 the stones.
 
 Later books cited only for usage (Hosea, Ezra, Malachi, 1 Kings, 2 Kings) are marked as later in the records; no link is made from them.
+
+## Step 6. Synopses (notes)
+
+88 records in synopses.jsonl: 70 passages, 15 sections and 2 subsections (S13, S14), and the book, each Pass 3 version 1 with the Pass 2 synopsis as previous_version. The chapter synopses and the book-in-the-whole sentence of Pass 2 are not rewritten (the brief names passages, sections and the book; the one-sentence synopsis in the light of the whole belongs to the synthesis).
+
+Changes of substance from Pass 2: 4.7a (the man does ask «וּלְמִי אֲנִי עָמֵל»); 2.24a states the ground of joy as God's free giving and notes the 2:25 variant; 3.14a marks 3:15b as uncertain; 3.18a keeps 3:21 as a question about sight, answered by 12:7; 7.27a reads 7:28 with 7:29; 8.9a keeps the MT 'forgotten' and notes the Greek; 9.11a renders «פֶּגַע» 'occurrence', not 'chance', to keep the outcome in God's hand (9:1); 12.11a names the one Shepherd; 12.13a gives both senses of «כָּל־הָאָדָם». The book synopsis keeps the Pass 2 statement that the book admits it does not yet see the judgment carried out, and adds the gift of the power to enjoy and the return of the spirit to God. The book never uses the name YHWH, and the synopses say 'God' throughout, as the text does.
