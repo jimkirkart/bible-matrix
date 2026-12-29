@@ -1834,3 +1834,109 @@ The other matters of Jude are gathered into R02-001 (H-Jude-04), R02-185 (H-Jude
 - **Books and records.** Jude H-Jude-12 (Jude.P3.sense.27). Rule: R02-010.
 - **Positions.** The analyst followed SBLGNT. With θεόν after δεσπότην in 4 (RP), "the only Master" would be God and Jesus Christ "our Lord" distinct; the reading in 15 (πάντας τοὺς ἀσεβεῖς / πᾶσαν ψυχήν) does not change the sense of judgement; 16 αὐτῶν / ἑαυτῶν (H-Jude-12).
 - **What would settle it.** A reading of the apparatus (citation needed).
+
+## Galatians
+
+The other matters of Galatians are gathered into R02-003 (Gal.P3.H010), R02-006 (Gal.P3.H011), R02-154 (Gal.P3.H012) and R02-001 (Gal.P3.H017).
+
+### R02-228. πίστις (Ἰησοῦ) Χριστοῦ: faith in Christ, or the faithfulness of Christ
+
+- **Books and records.** Galatians Gal.P3.H001 (Gal 2:16 twice, 2:20, 3:22; word-senses Gal.P3.W012; link Gal.3.21a>L0); Romans Rom.P3.handed.04 (Rom 3:22, 26; Gal 2:16, 20; 3:22; Phil 3:9; Rom.P3.expr.02, Rom.P3.sense.03).
+- **Positions.** Undecided at both ends. In Galatians the believing clauses that follow (2:16 "we believed into Christ Jesus"; 3:22 "to those who believe") favour faith in Christ; the genitive with a person elsewhere (Rom 3:3; 4:16) and the description of the Son in 2:20 leave the other reading open (Gal.P3.H001). The Romans analyst records it undecided (Rom.P3.handed.04).
+- **Support.** The Greek of the places named; no outside source decides it.
+- **What would settle it.** A word study of πίστις across all the places of the construction in Paul, with a decision on each place by reading (Gal.P3.H001; Rom.P3.handed.04).
+
+### R02-229. ἐξ ἀκοῆς πίστεως (Gal 3:2, 5): "hearing with faith" or "the message of faith"
+
+- **Books and records.** Galatians Gal.P3.H002 (expression Gal.P3.E020; word-senses Gal.P3.W014).
+- **Positions.** Undecided. Isa 53:1 Rahlfs ἀκοή is "message" (quoted in Rom 10:16-17); the contrast with works of law favours the act of hearing (Gal.P3.H002).
+- **What would settle it.** The word study of ἀκοή.
+
+### R02-230. The meaning of Gal 3:20, "the mediator is not of one, but God is one"
+
+- **Books and records.** Galatians Gal.P3.H003 (Gal 3:19-20; link Gal.3.19a>L0 to Deut 6:4; referent Gal.P3.R036).
+- **Positions.** The allusion to the Shema is clear. What the contrast argues is not settled: either the law, given through intermediaries, is set below the promise, given by God himself; or a mediator implies two parties and so a conditional arrangement, unlike the promise (Gal.P3.H003).
+- **What would settle it.** The concept study of the law and the promise; commentary of the critical tier may illuminate but not decide (none in the library, per the record).
+
+### R02-231. τὰ στοιχεῖα (τοῦ κόσμου): elementary principles, physical elements, or heavenly bodies and powers (Gal 4:3, 9; Col 2:8, 20; 2 Pet 3:10, 12)
+
+- **Books and records.** Galatians Gal.P3.H004 (word-senses Gal.P3.W026; structure Gal.P3.S010); Colossians Col.ho.3 (Col.ws.13; links Col.L.d2, Col.L.d3); 2 Peter H-2Pet-04 (2Pet.3.10a, 3.11a; 2Pet.P3.sense.21; 2Pet.3.11a>L2).
+- **Positions.**
+  1. Galatians: undecided among the three senses; the letter joins the elements to the service of "beings that by nature are not gods" and to the calendar (4:8-10), which favours the third, or the first joined to the calendar (Gal.P3.H004).
+  2. Colossians: undecided; the phrase stands with human tradition (2:8) and decrees (2:20-22), which favours principles of the world order, but the powers of 2:10, 15 keep the third sense open (Col.ho.3).
+  3. 2 Peter: open between physical elements and heavenly bodies; the heavenly bodies agree with the link to Isa 34:4 and with the word's place between heavens and earth (3:10, 12); "elementary principles" has no support there (H-2Pet-04).
+- **Support.** LSJ s.v. στοιχεῖον, which lists Gal 4:3 "so perh." under the heavenly bodies (Gal.P3.H004); Wis 7:17; 19:18; 4 Macc 12:13 for physical elements, read in the library's LXX (Gal.P3.H004; Col.ho.3). The reading as spiritual powers (Heiser and others; Testament of Solomon 8:2; 18:1) is not in the library: citation needed (Gal.P3.H004; Col.ho.3). Greek usage of the period for heavenly bodies: citation needed (H-2Pet-04).
+- **What would settle it.** The word study of στοιχεῖον, reading all three books' places, with the sources of the third sense obtained; the concept study of the powers. The three contexts may settle on different senses; the register does not assume one sense for all.
+
+### R02-232. Whom "the Israel of God" (Gal 6:16) names
+
+- **Books and records.** Galatians Gal.P3.H005 (title Gal.P3.T019; referent Gal.P3.R038).
+- **Positions.** Undecided among: the church of Jew and Gentile who walk by the rule of the new creation; Jewish believers within it; Israel to whom God will show mercy. The καί before ἐπὶ τὸν Ἰσραήλ can join a further group or explain the first (Gal.P3.H005).
+- **Support.** Gal 6:15-16; Ps 124:5 and 127:6 Rahlfs, the closing blessing for Israel.
+- **What would settle it.** The concept study of Israel and the people of God, read with Rom 9-11.
+
+### R02-233. Where Paul's words to Cephas end (Gal 2:14, 2:16 or 2:21)
+
+- **Books and records.** Galatians Gal.P3.H006 (matrix Gal.2.15a, 2.17a, 2.19a, speaker field; structure Gal.P3.S023).
+- **Positions.** Undecided. The first person plural of 2:15-17 continues the address to a fellow Jew; the first person singular of 2:18-21 may still address Cephas or turn to the Galatians; 3:1 names the Galatians again (Gal.P3.H006).
+- **What would settle it.** No further evidence is in the text; the record (speaker field) should carry both readings.
+
+### R02-234. ἐπάθετε (Gal 3:4): "suffered" or "experienced"
+
+- **Books and records.** Galatians Gal.P3.H007 (word-senses Gal.P3.W016).
+- **Positions.** Undecided. The letter records no persecution of the Galatians, but speaks of persecution in 4:29 and 6:12 (Gal.P3.H007).
+- **What would settle it.** The word study of πάσχω.
+
+### R02-235. Who "some from James" and "those of the circumcision" (Gal 2:12) were
+
+- **Books and records.** Galatians Gal.P3.H008 (referents Gal.P3.R017, R018; Acts 11:2; 15:1, 5, 24).
+- **Positions.** Undecided: whether they were sent by James or only came from his circle; whether "those of the circumcision" are the same men, Jewish believers of a circumcision party, or Jews in general. Acts 15:24 says some who went out from Jerusalem had no instruction from the apostles (Gal.P3.H008).
+- **What would settle it.** The Acts analyst's records and the concept study of the circumcision party.
+
+### R02-236. Paul's visits to Jerusalem in Galatians and in Acts, with the date and the addressees of Galatians
+
+- **Books and records.** Galatians Gal.P3.H009 (Gal 1:18; 2:1; 4:13; Acts 9:26-30; 11:30; 12:25; 15:1-29; 16:6; 18:23; reference of facts; authorship/Gal.json; Acts links Acts.9.26a>L0, Acts.15.1a>L0, Acts.26.19a>L3); Acts Acts.P3.H-10 (Acts.15.1a-15.30a; 11.27a; 12.25a; galatians queue.jsonl), Acts.P3.H-11 (Acts.26.19a). Related: R02-003 (the order of Paul's letters).
+- **The matter.** Which visit in Acts is Gal 2:1-10 (Acts 15:2-29 or 11:30 / 12:25); with it, the date (reference of facts: Galatians AD 49-57, Hemer 49-50, Lightfoot 52-57) and the addressees (north or south Galatia); the sense of τὸ πρότερον in 4:13 (the first of two visits, or "formerly"); and the differences between Gal 1:22 and Acts 26:20, and between Gal 1:17-19 and Acts 9:26-28.
+- **Positions.**
+  1. Undecided. The text gives intervals but no place or year; the reference of facts records both positions, and so does the analyst. The conflicts named are recorded, not harmonized (Gal.P3.H009).
+  2. Open. The issue and the persons agree best with Acts 15; the count of visits in Gal 1:18-2:1 agrees better with Acts 11:30. No parallel-account link between Acts 15 and Gal 2 is recorded for this reason; the links from Acts to Galatians stand on shared wording only (Acts.P3.H-10).
+  3. Acts 26:20 (preaching "throughout all the region of Judea") and Gal 1:22 ("unknown by face to the churches of Judea") say different things, perhaps of different times or audiences; the text does not reconcile them, and the analyst does not (Acts.P3.H-11).
+- **Support.** Gal 1:18; 1:22; 2:1-10; Acts 9:26-29; 11:30; 12:25; 15:2-29; 26:20 «πᾶσάν τε τὴν χώραν τῆς Ἰουδαίας».
+- **What would settle it.** A council decision on the correlation, which would also narrow the date in the reference of facts (Gal.P3.H009); the concept council with the Galatians and Acts analysts (Acts.P3.H-10, H-11).
+
+### R02-237. The law given through angels (Gal 3:19; Acts 7:53; Heb 2:2) and Deut 33:2 in the Greek
+
+- **Books and records.** Galatians Gal.P3.H013 (link Gal.3.19a>L3; removed Gal.3.19a>L1, L2; referent Gal.P3.R037; Acts.7.51a>P3-L2).
+- **Positions.** The three texts draw independently on one tradition; the nearest written ground is Deut 33:2 Rahlfs «ἄγγελοι μετ’ αὐτοῦ», which the Hebrew lacks (Gal.P3.H013).
+- **What would settle it.** A link family for the tradition; Jewish reception of the tradition (tier 5) would illuminate it (citation needed: no such source in the library, per the record).
+
+### R02-238. The scope of "us" in Gal 3:13-14 and 4:5
+
+- **Books and records.** Galatians Gal.P3.H014 (synopses Gal.3.13a, Gal.4.4a).
+- **Positions.** Undecided. "Those under the law" (4:5) and "the curse of the law" (3:13) point first to Israel; "that we might receive the promise of the Spirit" (3:14) and "we were enslaved under the elements" (4:3, said also of the Gentile Galatians in 4:8-9) widen it (Gal.P3.H014).
+- **What would settle it.** The concept study of redemption and of the law.
+
+### R02-239. οἱ περιτεμνόμενοι (Gal 6:13), and its variant
+
+- **Books and records.** Galatians Gal.P3.H015 (referent Gal.P3.R008). Rule: R02-010.
+- **Positions.** Undecided between "those who are circumcised" (the troublers, Jewish) and "those who are getting circumcised" (Gentile converts of the troublers' party). SBLGNT marks a variant at the word; the alternative usually reported is the perfect περιτετμημένοι (Gal.P3.H015).
+- **What would settle it.** The referent study of the troublers; the apparatus (citation needed: not in the prepared text).
+
+### R02-240. πνεῦμα in Gal 6:1: a human disposition or the Holy Spirit
+
+- **Books and records.** Galatians Gal.P3.H016 (word-senses Gal.P3.W042; expression Gal.P3.E039).
+- **Positions.** Undecided (Gal.P3.H016).
+- **Support.** Gal 6:1 «ἐν πνεύματι πραΰτητος»; 1 Cor 4:21 (cited by the record). The register notes, beyond the record, that πραΰτης is among the fruit of the Spirit in Gal 5:23.
+- **What would settle it.** The word study of πνεῦμα.
+
+### R02-241. Whether Paul's illness was of the eyes (Gal 4:13-15; 6:11)
+
+- **Books and records.** Galatians Gal.P3.H018 (expression Gal.P3.E031).
+- **Positions.** Not shown by the text. "You would have torn out your eyes and given them to me" is a figure of devotion; that the weakness was of the eyes is an inference, and the large letters of 6:11 do not establish it (Gal.P3.H018).
+- **What would settle it.** Nothing in the text; the record should not assert it.
+
+### R02-242. Ishmael's "persecution" of Isaac (Gal 4:29; Gen 21:9)
+
+- **Books and records.** Galatians Gal.P3.H019 (link Gal.4.28a>L1; Gen 21:9 Rahlfs παίζοντα, Hebrew מְצַחֵק).
+- **Positions.** Paul reads the episode as persecution; Genesis does not describe it so. The record keeps Paul's reading and does not explain it from later Jewish tradition without a source (Gal.P3.H019).
+- **What would settle it.** A source of the tier of Jewish reception in the library (citation needed).
