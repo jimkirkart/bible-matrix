@@ -87,11 +87,11 @@ How to read these entries:
 3. **Original terms**: zu khoḥo leʾlohō (this his strength is his god); yezabbeaḥ leḥermo (he sacrifices to his net); ʿuppelah (swollen, presumptuous, 2:4); gever yahir (a proud man, 2:5); lasum bammarom qinno (to set his nest on high, 2:9).
 4. **Includes and excludes**: Includes Hab 1:11, 16; 2:4-5, 9, with YHWH as the prophet's strength (3:19) as its opposite. Excludes idols of wood and stone as such, though the text joins them at 1:16, and ordinary strength.
 5. **Belongs to**: U0214 Pride brought low and humility given grace: YHWH alone exalted [recorded: g04.29.3].
-6. **Contains**: U0077 Other gods and idols: "thou shalt have no other gods before me"; forsaking YHWH for vanities; the true God and the idols [disputed: g04.29.3].
+6. **Contains**: None.
 7. **Books**: Habakkuk
 8. **Merged records**: Hab.P3.concept.7 (g04.29.3).
 9. **Open disagreements**: None recorded by the members.
-   1. Writer's note on Contains. g04.29.3 writes "none" in its Contains field, but records there that the Habakkuk record names its concept 8 (the dumb idol) as contained in this one; g04 merged that record with the idols of Nahum and Daniel (g04.30.1, now in U0077), which is wider than Habakkuk's conqueror, and records the two as overlapping at Hab 1:16; g04.30.1 records the same placement by the Habakkuk record. The book record's placement and the member's judgement of overlap differ, so U0077 is named under Contains as disputed.
+   1. Relation to U0077 (Other gods and idols: "thou shalt have no other gods before me"; forsaking YHWH for vanities; the true God and the idols). The Habakkuk record places its concept 8 (the dumb idol) within this one; g04.29.3 writes "none" in its Contains field and reports that placement there, and g04.30.1 reports it too. g04 merged that record with the idols of Nahum and Daniel into g04.30.1 (now in U0077), which is wider than Habakkuk's conqueror, and records the two entries as overlapping at Hab 1:16 without adopting the containment (g04.29.3 Contains; g04.30.1 Belongs to). No member judged the pair in the joint stage. So U0077 is not named under Contains; the relation is named here only and is not decided.
 
 ### U0348. The saying in the heart that denies YHWH
 

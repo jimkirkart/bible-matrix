@@ -674,13 +674,13 @@ How to read an entry:
 3. **Original terms**: τὸ ὄνομα Ἰησοῦ Χριστοῦ (to onoma Iēsou Christou, "the name of Jesus Christ"); ἐν τῷ ὀνόματι (en tō onomati, "in the name"); ἐπὶ τῷ ὀνόματι (epi tō onomati, "on / in the name"); ὑπὲρ τοῦ ὀνόματος (hyper tou onomatos, "for the name", 5:41); ἐπικαλέομαι τὸ ὄνομα (epikaleomai to onoma, "call on the name", 2:21; 22:16).
 4. **Includes and excludes**: Includes baptism, healing and salvation in the name, speaking and suffering for it, calling on it, and its misuse by the sons of Sceva; Joel's "the name of the Lord" (Acts 2:21) answered by the name of Jesus Christ (2:38; 22:16). Excludes the naming of persons and places, and the name of God in the Old Testament citations except where Acts applies "the Lord" of Joel to Jesus.
 5. **Belongs to**: None.
-6. **Contains**: U0650 The Name (τὸ ὄνομα) [agreed]; U0561 Suffering, affliction and the testing of faith, and endurance (ὑπομονή) [recorded: g11.088; g11.089]; U0742 The way (ἡ ὁδός): the way of the Lord, the way of truth and of righteousness, and the Way [disputed: g11.088; g11.058].
+6. **Contains**: U0650 The Name (τὸ ὄνομα) [agreed]; U0561 Suffering, affliction and the testing of faith, and endurance (ὑπομονή) [recorded: g11.088; g11.089].
 7. **Books**: Acts
 8. **Merged records**: Acts.P3.concept.03 (g11 g11.088).
 9. **Open disagreements**:
    - (a) From g11 g11.088: the council's question "by what authority" (Mark 11:28) and "in what name" (Acts 4:7), set out by g11 under g11.050 (U0574 The authority of Jesus).
    - (b) From g11 g11.088: John's believing "in his name" and asking "in my name" (John 1:12; 14:13; 20:31) are within other John records, and Mark 9:38-41 within the Mark records of Satan and the Christ; no other book analyst of g11's set compiled the name as a concept.
-   - (c) From g11 g11.088 and g11.058: the Acts analyst places Acts.P3.concept.18, the Way, beneath this concept "only loosely"; g11 does not adopt that placement (g11.058, Open disagreements (2)) and merged the Way into g11.058 (U0742 The way (ἡ ὁδός): the way of the Lord, the way of truth and of righteousness, and the Way). g11.088 records it in its Contains field as the Acts analyst's loose placement; g11.058 does not adopt it, so it is named in field 6 as disputed. No member judged the pair in the joint stage; the Acts analyst's placement is kept as that analyst's view and is not decided here.
+   - (c) From g11 g11.088 and g11.058: the Acts analyst places Acts.P3.concept.18, the Way, beneath this concept "only loosely"; g11 does not adopt that placement (g11.058, Open disagreements (2)) and merged the Way into g11.058 (U0742 The way (ἡ ὁδός): the way of the Lord, the way of truth and of righteousness, and the Way). g11.088 records it in its Contains field as the Acts analyst's loose placement; g11.058 does not adopt it, and no member judged the pair in the joint stage, so U0742 is not named in field 6: it is named here only and not decided. The Acts analyst's placement is kept as that analyst's view.
 
 ### U0870. Remembering and understanding after the glorification (ἐμνήσθησαν)
 
