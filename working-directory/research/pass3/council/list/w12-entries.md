@@ -474,7 +474,7 @@ How to read an entry:
 8. **Merged records**: Mark.P3.concept.commandment (g11 g11.063).
 9. **Open disagreements**:
    - (a) From g11 g11.063: the 1 Timothy concept of the law and its lawful use (U0883) sets the good law against would-be teachers of the law, and its vice list follows the commandments in the same order as Mark 10:19 (1Tim.ho.12). Whether the two speak of one idea (God's law rightly held against its teachers' misuse) is kept open; g11 did not merge them, because Mark's contrast is with human tradition and 1 Timothy's with unlawful use.
-   - (b) This unit lies near U0817 Human tradition and decrees against Christ (g10 E93, Col 2:22 taking up Isa 29:13, which Mark 7:6-7 also cites) and U0893 / U0882 (the commandments of men in Titus 1:14, in g12's E04); no member judged these pairs in the joint stage.
+   - (b) This unit lies near U0817 Human tradition and decrees against Christ, which holds g10 E93 (Col 2:22 taking up Isa 29:13, which Mark 7:6-7 also cites) and g12 E04 (the commandments of men, Titus 1:14); no member judged these pairs in the joint stage.
 
 ### U0856. The cup (τὸ ποτήριον)
 
@@ -842,7 +842,7 @@ How to read an entry:
 5. **Belongs to**: U0885 The charge committed and guarded; the deposit (g12 entry E03: E01, by 2Tim.P3.CN17: the sound words are the deposit, 2 Tim 1:13-14).
 6. **Contains**: U0905 Word-fights, empty talk and foolish disputes refused (agreed); U0883 The law and its lawful use (g11 entry g11.106: g11.107, by the 1 Timothy analyst's record); U0817 Human tradition and decrees against Christ (g12 entry E03: E04 Commandments of men, and God professed but denied in deed, by Titus.concept.10); U0893 Warning and refusing those who teach falsely or divide (g12 entry E03: E05, by Titus.concept.10); U0894 Teaching for shameful gain (g12 entry E03: E06, by Titus.concept.10).
 7. **Books**: 1 Timothy, 2 Timothy, Titus.
-8. **Merged records**: 1Tim.con.6 (g11 g11.106); 2Tim.P3.CN17 (g12 E03); Titus.concept.10 (g12 E03).
+8. **Merged records**: 1Tim.con.6 (g11 g11.106); 2Tim.P3.CN17 (g12 E03); Titus.concept.10 (g12 E03). The Merged records of g12 E03 also cite the image record Titus.image.1 (g12 E03) for the image of health that joins the records; it is cited, not merged.
 9. **Open disagreements**:
    - (a) From g11 g11.106: Mark's "teaching as doctrines the commandments of men" (Mark 7:7, within U0855 through g11.063), and Paul's warning to the Ephesian elders (Acts 20:29-30), which the 1 Timothy analyst records as an observation, lie near this; not merged.
    - (b) Within the unit: both members judged the entries the same idea; g12 noted that g11.106 names the opposite as ἑτεροδιδασκαλέω, a word the other two letters do not use, and that g12 placed the opposite (empty talk, word-fights) partly in its E34 (U0905), which the joint stage has agreed lies within this unit.
@@ -1229,4 +1229,125 @@ How to read an entry:
 6. **Contains**: none recorded.
 7. **Books**: Titus.
 8. **Merged records**: Titus.concept.19 (g12 E49).
+9. **Open disagreements**: None recorded, in the first-stage entry or in the joint stage.
+### U0912. The kingdom of Christ (ἡ βασιλεία αὐτοῦ)
+
+1. **Name**: The kingdom of Christ (ἡ βασιλεία αὐτοῦ).
+2. **Description**: Christ Jesus, who will judge the living and the dead, will appear with his kingdom, those who endure will reign with him, and the Lord will save Paul into his heavenly kingdom (2 Tim 4:1, 18; 2:12).
+3. **Original terms**: ἡ βασιλεία αὐτοῦ (hē basileia autou, "his kingdom", 4:1); ἡ βασιλεία αὐτοῦ ἡ ἐπουράνιος (hē basileia autou hē epouranios, "his heavenly kingdom", 4:18); συμβασιλεύω (symbasileuō, "reign with", 2:12).
+4. **Includes and excludes**: Includes Christ's kingdom joined with his appearing; the reign of those who endure with him; the heavenly kingdom into which the Lord will save Paul (with Acts 14:22). Excludes earthly rule.
+5. **Belongs to**: U0093 YHWH reigns: the kingship of YHWH (g12 entry E51: E50 The throne and reign of God, as g12 proposed, because the Revelation record includes the kingdom of the world becoming "our Lord's and his Christ's", Rev 11:15).
+6. **Contains**: U0804 Union with Christ in his death, burial, resurrection and appearing (g12 entry E51: E52 Living and reigning with Christ).
+7. **Books**: 2 Timothy.
+8. **Merged records**: 2Tim.P3.CN27 (g12 E51).
+9. **Open disagreements**:
+   - (a) From g12 E51: whether this concept is narrower than the reign of God (g12 E50, in U0093) or one concept with it. Narrower: the Revelation record is centred on God seated on the throne, and 2 Timothy speaks of Christ's kingdom to come at his appearing. One: Rev 11:15 and 12:10 name one kingdom of God and of his Christ, Rev 3:21 and 22:1, 3 set Christ on the Father's throne, and 2 Tim 4:1 charges Timothy "before God and Christ Jesus ... by his appearing and his kingdom".
+   - (b) With U0548 The kingdom of God, through its entry g09 24 The kingdom of God and of Christ. g12 judged them the same idea: the kingdom of God and of Christ, eternal and heavenly, into which believers are brought and for which they suffer (2 Tim 4:18 σώσει εἰς τὴν βασιλείαν αὐτοῦ τὴν ἐπουράνιον; 4:1; 2 Pet 1:11; 1 Cor 15:24; 2 Thess 1:5); g12 noted that g09 24 joins the kingdom of God and of Christ in one entry, while this unit keeps open whether it is narrower than the reign of God. g09 judged its entry broader: the kingdom of God and of Christ contains the kingdom of Christ joined to his appearing, with entry into Christ's eternal or heavenly kingdom at both ends (2 Tim 4:18, 1; 2 Pet 1:11); g09 noted that if the kingdom of God and of Christ is held as one, the two are the same idea.
+   - (c) With U0825 Transfer from the dominion of darkness into the kingdom of the Son (g10 E104). g12 judged them the same idea: the same author on the Lord's rescue into the kingdom of the Son (Col 1:13 ὃς ἐρρύσατο ἡμᾶς ἐκ τῆς ἐξουσίας τοῦ σκότους καὶ μετέστησεν εἰς τὴν βασιλείαν τοῦ υἱοῦ τῆς ἀγάπης αὐτοῦ; 2 Tim 4:18 ῥύσεταί με ὁ κύριος ... καὶ σώσει εἰς τὴν βασιλείαν αὐτοῦ τὴν ἐπουράνιον); g12 noted that Colossians speaks of the transfer as done (aorist) and 2 Timothy of the saving into it as to come (future). g10 recorded no judgement of the pair.
+
+### U0913. The slain Lamb (τὸ ἀρνίον) who conquers
+
+1. **Name**: The Lamb (τὸ ἀρνίον) standing as slain, who conquers.
+2. **Description**: The Lamb standing as slain, who alone is worthy to open the scroll because he was slain and by his blood bought for God people from every tribe and tongue, conquers and shares the throne and the worship of God (Rev 5:6-10; 17:14; 22:1).
+3. **Original terms**: ἀρνίον (arnion, "lamb"); ὡς ἐσφαγμένον (hōs esphagmenon, "as slain", 5:6); σφάζω (sphazō, "slay"); ἀγοράζω (agorazō, "buy", 5:9); τὸ αἷμα τοῦ ἀρνίου (to haima tou arniou, "the blood of the Lamb", 7:14); νικάω (nikaō, "conquer", 17:14).
+4. **Includes and excludes**: Includes Christ as the Lamb standing as slain; his death as the price by which he bought a people for God; his conquest, which is his death and resurrection, and his victory over the kings; his sharing of the throne and of worship with God; the robes washed in his blood (Rev 7:14; 22:14). Excludes the lamb-like horns of the second beast (13:11), and Christ's other titles except where the text joins them to the Lamb (5:5-6).
+5. **Belongs to**: none recorded.
+6. **Contains**: U0606 Christ's giving of Himself for sins (g12 entry E53: E39 Redemption from lawlessness by Christ's self-giving, written in full by g12 under E35; proposed by g12 and kept open there).
+7. **Books**: Revelation.
+8. **Merged records**: Rev.P3.CON02 (g12 E53).
+9. **Open disagreements**:
+   - (a) From g12 E53: the background of the Lamb: Jer 11:19 (ἀρνίον), Isa 53:7 (ἀμνός) or the Passover of Exod 12 (Rev.P3.H18); the analyst chooses none.
+   - (b) From g12 E53: the placing of g12 E39 (in U0606) beneath this unit was proposed by g12 and kept open in g12's E39.
+   - (c) This unit lies near U0865 The Lamb of God and the Passover (John's ἀμνός); no member judged the pair in the joint stage, and the words differ.
+
+### U0914. True and false worship (προσκυνέω): "Worship God"
+
+1. **Name**: True and false worship (προσκυνέω): "Worship God" (τῷ θεῷ προσκύνησον).
+2. **Description**: Heaven and all creation worship God and the Lamb, while the earth worships the dragon, the beast and its image, demons and idols, and when John falls to worship the angel he is told, "Worship God" (Rev 4:10; 5:13-14; 13:4; 9:20; 19:10).
+3. **Original terms**: προσκυνέω (proskyneō, "worship, bow down"); τῷ θεῷ προσκύνησον (tō theō proskynēson, "worship God", 19:10; 22:9); ἡ εἰκὼν τοῦ θηρίου (hē eikōn tou thēriou, "the image of the beast"); τὰ εἴδωλα (ta eidōla, "the idols", 9:20).
+4. **Includes and excludes**: Includes worship given to God and the Lamb in heaven and by all creation; worship wrongly given to the dragon, the beast and its image (with Dan 3:5), to demons and idols, and by John to an angel; deception as the means of false worship (Rev 13:14). Excludes the bowing before the church (3:9), which the text does not present as worship of the church as God; and the seal and the mark as such (U0916).
+5. **Belongs to**: none recorded.
+6. **Contains**: none recorded.
+7. **Books**: Revelation.
+8. **Merged records**: Rev.P3.CON08 (g12 E54).
+9. **Open disagreements**:
+   - (a) This unit lies near U0832 The worship (προσκυνέω) of Jesus (Matthew), which also sets the worship due to God alone (Matt 4:10) beside worship given to Jesus; no member judged the pair in the joint stage.
+### U0915. The dragon and his beasts as counterfeit of God and the Lamb
+
+1. **Name**: The dragon (ὁ δράκων), the beast and the false prophet, counterfeit of God and the Lamb.
+2. **Description**: The great dragon, the ancient serpent called the Devil and Satan, the deceiver of the whole world, gives his power, throne and authority to the beast from the sea, which has a head as slain and healed and "was and is not", while the beast from the earth has horns like a lamb and speaks as a dragon (Rev 12:9; 13:2-3, 11; 17:8).
+3. **Original terms**: ὁ δράκων (ho drakōn, "the dragon"); ὁ ὄφις ὁ ἀρχαῖος (ho ophis ho archaios, "the ancient serpent", 12:9); τὸ θηρίον (to thērion, "the beast"); ὁ ψευδοπροφήτης (ho pseudoprophētēs, "the false prophet"); ὡς ἐσφαγμένην (hōs esphagmenēn, "as slain", 13:3); ἦν καὶ οὐκ ἔστιν (ēn kai ouk estin, "was and is not", 17:8).
+4. **Includes and excludes**: Includes the dragon thrown down and at last cast into the lake of fire; the beast given the dragon's throne and authority, with a head as slain and healed; the beast from the earth, the false prophet; their war on the saints and their end (with Dan 7:24; Gen 3:1). Excludes Babylon, which the text treats as the city the beast carries and destroys (g12's E57, in U0345), though it is joined to them.
+5. **Belongs to**: none recorded.
+6. **Contains**: none recorded.
+7. **Books**: Revelation.
+8. **Merged records**: Rev.P3.CON09 (g12 E55).
+9. **Open disagreements**:
+   - (a) From g12 E55: the number 666 (Rev.P3.H17); the analyst gives no name.
+   - (b) The dragon named "the Devil and Satan" (Rev 12:9) lies near U0541 The devil, the adversary: resisted and overthrown; no member judged the pair in the joint stage.
+
+### U0916. The seal and name of God against the mark of the beast
+
+1. **Name**: The seal of God (ἡ σφραγὶς τοῦ θεοῦ) and his name on the foreheads, against the mark (τὸ χάραγμα) of the beast.
+2. **Description**: God's servants are sealed on their foreheads before the harm and bear the names of the Lamb and his Father, while the beast causes all to receive a mark on the right hand or forehead, the name of the beast or the number of its name, without which none can buy or sell (Rev 7:3; 14:1; 13:16-17; 22:4).
+3. **Original terms**: ἡ σφραγὶς τοῦ θεοῦ (hē sphragis tou theou, "the seal of God", 9:4); ἐπὶ τῶν μετώπων (epi tōn metōpōn, "on the foreheads"); τὸ χάραγμα (to charagma, "the mark", 13:16); τὸ ὄνομα (to onoma, "the name").
+4. **Includes and excludes**: Includes the sealing of God's servants (with Ezek 9:4); the names on the 144,000 and on God's servants in the city; the beast's mark, name or number. The Revelation record sets God's keeping of his people from the hour of trial (Rev 3:10) with this concept. Excludes the seals of the scroll (5:1-8:1), a different use of σφραγίς. Near it: the seal on God's foundation, "The Lord knows those who are his" (2 Tim 2:19, U0898), which no record joins to this concept.
+5. **Belongs to**: none recorded.
+6. **Contains**: none recorded.
+7. **Books**: Revelation.
+8. **Merged records**: Rev.P3.CON10 (g12 E56).
+9. **Open disagreements**:
+   - (a) From g12 E56: the 144,000 and the great multitude (Rev.P3.H07).
+
+### U0917. Life (ζωή): the tree, the water and the book of life, against the second death
+
+1. **Name**: Life (ζωή): the tree of life, the water of life and the book of life, against the second death.
+2. **Description**: To the one who conquers God gives to eat of the tree of life and to the thirsty the water of life freely, and whoever is not found written in the book of life is cast into the lake of fire, which is the second death (Rev 2:7; 21:6; 20:14-15).
+3. **Original terms**: τὸ ξύλον τῆς ζωῆς (to xylon tēs zōēs, "the tree of life"); τὸ ὕδωρ τῆς ζωῆς (to hydōr tēs zōēs, "the water of life"); τὸ βιβλίον / ἡ βίβλος τῆς ζωῆς (to biblion / hē biblos tēs zōēs, "the book of life"); ὁ στέφανος τῆς ζωῆς (ho stephanos tēs zōēs, "the crown of life", 2:10); ὁ θάνατος ὁ δεύτερος (ho thanatos ho deuteros, "the second death").
+4. **Includes and excludes**: Includes the tree of life promised and given (undoing the exclusion of Gen 3:22); the water of life; the book of life in which names are written from the foundation of the world (with Dan 12:1); the crown of life; the first resurrection; the second death, the lake of fire, for those not written. Excludes life as mere survival in the plagues (Rev 9:6).
+5. **Belongs to**: U0745 New heavens and a new earth, in which righteousness dwells (g12 entry E60: E58).
+6. **Contains**: U0813 The book of life (agreed).
+7. **Books**: Revelation.
+8. **Merged records**: Rev.P3.CON14 (g12 E60).
+9. **Open disagreements**:
+   - (a) From g12 E60 (set out in g12's E13): whether this is the same concept as g12's E13, the promise of life, and death made powerless, in 2 Timothy and Titus (now in U0580 This age and the age to come; eternal life inherited). For one: the crown of life for the one faithful to death (Rev 2:10); death no more (21:4) and death cast into the lake of fire (20:14), beside 2 Tim 1:10; "the one who conquers will inherit" (Rev 21:7), beside "heirs" (Titus 3:7). For two: the Revelation record gathers life in the images of the new creation and sets it against the second death, in terms neither letter uses, while the letters speak of life promised and hoped for; and the Revelation record places it within the new creation (U0745).
+   - (b) From g12 E60: the first resurrection and the thousand years (Rev.P3.H08).
+   - (c) With U0836 Living water: the gift Jesus gives, which is the Spirit (g11.005). g12 judged them related but distinct: the water of life given freely to the thirsty at both ends (John 7:37; 4:14; Rev 21:6; 22:17), but John names the water as the Spirit (7:39) and Revelation does not. g11 judged its entry narrower: the invitation and the image are the same at both ends, and this unit holds also the tree and the book of life, so it is the broader; g11 noted that in Rev 22:17 τὸ πνεῦμα καὶ ἡ νύμφη λέγουσιν· Ἔρχου, and that whether Revelation's water is the same gift is for the concept study.
+### U0918. The exodus as the pattern of judgement and deliverance: "the song of Moses"
+
+1. **Name**: The exodus as the pattern of judgement and deliverance: "the song of Moses" (ἡ ᾠδὴ Μωϋσέως).
+2. **Description**: The plagues of the trumpets and bowls follow the plagues of Egypt, those who conquered the beast sing the song of Moses the servant of God and the song of the Lamb, and the great city is spiritually called Sodom and Egypt (Rev 8:7-12; 16:2-13; 15:3; 11:8).
+3. **Original terms**: Αἴγυπτος (Aigyptos, "Egypt", 11:8); ἡ ᾠδὴ Μωϋσέως (hē ōdē Mōyseōs, "the song of Moses", 15:3); πληγαί (plēgai, "plagues"); αἱ δύο πτέρυγες τοῦ ἀετοῦ (hai dyo pteryges tou aetou, "the two wings of the eagle", 12:14); ἡ σκηνὴ τοῦ μαρτυρίου (hē skēnē tou martyriou, "the tent of witness", 15:5).
+4. **Includes and excludes**: Includes the plagues of Egypt in the trumpets and bowls (blood, hail, darkness, sores, frogs; Exod 7:20); the song by the sea; the eagle's wings (Exod 19:4); the kingdom of priests; the great city called Egypt; the tent of witness. The record states that it shapes the judgements (g12's E12, in U0217) and the kingdom of priests (g12's E52, in U0804). Excludes plagues that the text does not draw from Exodus, such as the locusts' king and the cavalry.
+5. **Belongs to**: none recorded.
+6. **Contains**: none recorded.
+7. **Books**: Revelation.
+8. **Merged records**: Rev.P3.CON15 (g12 E61).
+9. **Open disagreements**:
+   - (a) From g12 E61: the record states that the exodus shapes the judgements (U0217) and the kingdom of priests (U0804); g12 recorded these as relations of shaping, not of containment, and no Belongs to or Contains is recorded for them.
+   - (b) With U0159 The exodus as the pattern of YHWH's redemption: the new exodus and the way (g04.26.1). g12 judged them related but distinct: the exodus recalled as the pattern of what God will do (Mic 7:15 כִּימֵי צֵאתְךָ מֵאֶרֶץ מִצְרָיִם אַרְאֶנּוּ נִפְלָאוֹת; Isa 11:15-16; Rev 15:3 ᾄδουσιν τὴν ᾠδὴν Μωϋσέως; 16:2-13), but g04.26.1 is the new exodus as redemption and return by a way in the wilderness, and this unit is the exodus shaping judgement on the oppressor and the song of the delivered; g12 noted that "pattern" is the analyst's word in both. g04 judged its entry narrower: the exodus as pattern, with its song, in both (Rev 15:3; Isa 11:16; 12:2 כִּי־עָזִּי וְזִמְרָת יָהּ יְהוָה וַיְהִי־לִי לִישׁוּעָה, the song of Exod 15:2 sung after the new going out); g04 noted that this unit holds the exodus as the pattern of judgement as well as deliverance, while g04.26.1 holds only the deliverance and the way, and Revelation does not take up Isaiah's highway.
+
+### U0919. The book as prophecy and the testimony of Jesus
+
+1. **Name**: "The words of the prophecy of this book" (οἱ λόγοι τῆς προφητείας τοῦ βιβλίου τούτου) and "the testimony of Jesus" (ἡ μαρτυρία Ἰησοῦ).
+2. **Description**: The book is the words of prophecy that God gave through Jesus Christ and his angel to John, who testified to the word of God and the testimony of Jesus, to be read and kept and not sealed, added to or taken from, for the testimony of Jesus is the spirit of prophecy (Rev 1:1-3; 19:10; 22:10, 18-19).
+3. **Original terms**: ἡ προφητεία (hē prophēteia, "the prophecy"); ἡ μαρτυρία Ἰησοῦ (hē martyria Iēsou, "the testimony of Jesus", 1:2; 19:10); οἱ λόγοι πιστοὶ καὶ ἀληθινοί (hoi logoi pistoi kai alēthinoi, "the words are faithful and true", 22:6); μὴ σφραγίσῃς (mē sphragisēs, "do not seal", 22:10).
+4. **Includes and excludes**: Includes the book as words of prophecy, given by God through Christ and his angel and witnessed by John; the charge not to seal it, against Daniel's sealing (Dan 12:4), and not to add or take away (Deut 4:2); the testimony of Jesus as the spirit of prophecy; the prophets as God's servants; the two witnesses. Excludes false prophecy (Jezebel, the false prophet), recorded in U0915 and in g12's E22 (U0555). Near it: "the word of God" proclaimed and entrusted to the apostle (g12's E18, in U0352), and Scripture God-breathed (g12's E31, in U0559); no record joins them.
+5. **Belongs to**: none recorded.
+6. **Contains**: none recorded.
+7. **Books**: Revelation.
+8. **Merged records**: Rev.P3.CON16 (g12 E62).
+9. **Open disagreements**:
+   - (a) From g12 E62: who the two witnesses are (Rev.P3.H13); the identity of John (Rev.P3.H15).
+
+### U0920. The name of God and of Christ: the first and the last, who is and who was and who is coming
+
+1. **Name**: "Who is and who was and who is coming" (ὁ ὢν καὶ ὁ ἦν καὶ ὁ ἐρχόμενος); "the Alpha and the Omega, the first and the last".
+2. **Description**: God is the one who is and who was and who is coming, the Alpha and the Omega, and Christ says of himself that he is the first and the last, the Alpha and the Omega, the beginning and the end (Rev 1:4, 8, 17; 22:13).
+3. **Original terms**: ὁ ὢν καὶ ὁ ἦν καὶ ὁ ἐρχόμενος (ho ōn kai ho ēn kai ho erchomenos, "who is and who was and who is coming", 1:4, 8); τὸ Ἄλφα καὶ τὸ Ὦ (to Alpha kai to Ō, "the Alpha and the Omega", 1:8; 22:13); ὁ πρῶτος καὶ ὁ ἔσχατος (ho prōtos kai ho eschatos, "the first and the last", 1:17; 22:13); ἡ ἀρχὴ καὶ τὸ τέλος (hē archē kai to telos, "the beginning and the end", 22:13).
+4. **Includes and excludes**: Includes the name of God from Exod 3:14 LXX extended through time; its shortening to "who is and who was" once his reign has come (Rev 11:17; 16:5); the titles of the first and the last (Isa 44:6), said both by God and by Christ. Excludes the many other titles of Christ in the messages, recorded in the Revelation titles records. Near it: the title Saviour given both to God and to Christ in Titus (U0906), another giving of one title to both; no record joins them.
+5. **Belongs to**: none recorded.
+6. **Contains**: none recorded.
+7. **Books**: Revelation.
+8. **Merged records**: Rev.P3.CON17 (g12 E63).
 9. **Open disagreements**: None recorded, in the first-stage entry or in the joint stage.
