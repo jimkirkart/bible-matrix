@@ -49,3 +49,9 @@ Earlier notes read in full after my own first reading: `pass2/work/notes.md` (Pa
 20. **Romans 11:35.** No link from Romans to Job 41:3 exists in the matrix although Paul's words render Job 41:3 (in the Hebrew form; the Greek of Rahlfs differs). Queued to Romans.
 
 21. **1 Corinthians 3:19 and Job 42:7.** I keep the distinction from point 8: Paul cites Eliphaz's sentence as Scripture; the verdict of 42:7 is on what the friends said of God in their case against Job. Recorded as a reading (Job.P3.reading.3) and handed on.
+
+## Step 5 (2026-12-29, job-analyst)
+
+22. **Job 42:6.** The matrix states as settled that Job 'repents'. I find that אֶמְאַס has no object and that נִחַמְתִּי עַל has three attested senses with עַל (relent, be comforted, change one's mind about). The verse states a change in Job; which change the text alone does not decide. Recorded as a word-sense judgement (Job.P3.sense.19-20), corrected in the synopsis and the claim, and handed on.
+
+23. **Readings of the Greek.** Where the Greek of Rahlfs differs from the Hebrew (1:5; 2:9; 13:15; 17:3; 19:25-26; 31:33; 33:23-24; 42:6-8), I record the Greek as evidence of how the translator read the passage, not as the sense of the Hebrew.
