@@ -412,3 +412,13 @@ Three sources are not in the library, and each is marked "citation needed":
 - 5/6ḤevPs at 22.17.
 - The Targum at 68.19.
 - The Ugaritic rpum at 88.11.
+
+## Step 6: synopses
+
+I wrote 865 new synopses: one for each of the 696 passages, one for each of the 168 sections, and one for the book. The sections are the five books, the songs of ascents and the closing Hallel (S1-S7), one for each psalm (S8-S155), and the subsections of Pss 18, 22, 78, 89, 106 and 107 (S156-S168). Pass 2 treats Pss 9-10 and Pss 42-43 as one section each, and my reading agrees (structure records Ps.P3.S06 and S07), so there are 148 psalm sections, not 150.
+
+Each record carries the Pass 2 text as previous_version, so the log keeps every earlier version.
+
+At the heading passages the synopsis states only what the heading says. At passages taken up by later Scripture it states the first sense and then names the later text, keeping the two apart as the readings records do.
+
+Every sentence is meant to put its subject first. I checked the drafts for sentences that open with a fronted clause or phrase and rewrote 200 of them.
