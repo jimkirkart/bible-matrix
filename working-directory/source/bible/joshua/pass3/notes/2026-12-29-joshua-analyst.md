@@ -176,3 +176,13 @@ Things the links showed:
 Queued on later books (queue.jsonl in each book's folder): Isaiah 2 (Isa 28:21 missing, with the alternative far end in David's battle at Gibeon; Isa.65.8a>L0 has no far end or note), Acts 3 (7:45 and 13:19 missing; 7:16 'Abraham' against Joshua and Genesis 'Jacob'), Psalms 3 (114:3, 44:4, 78:55 missing), Hosea 1 (6:7 'Adam' re-examined), Matthew 1 (Rahab of 1:5 as referent).
 
 The one entry queued on Joshua (from the 2 Samuel analyst: the mirror of 2Sam.1.17a>L0 on Josh.10.12a falls with that link's removal) needs nothing from me now; it is for the recursive re-reading.
+
+## Step 5: the senses the links rest on
+
+word-senses.jsonl: 24 records. Rare words checked against BDB in the library (openscriptures BrownDriverBriggs.xml, which gives glosses only): נֵד 'heap of waters'; תִּקְוָה 'cord' as an entry apart from 'hope'; שֹׁטֵט 'scourge', Josh 23:13 only; קַנּוֹא = קַנָּא; צִרְעָה 'hornets'. No writing of the same cultures beyond Scripture and the Greek version was needed or available in the library for these words; I record that rather than fill the field.
+
+Learned from Rahlfs (CCAT JoshB) while checking senses:
+- Rahlfs 6:18 reads «μήποτε ἐνθυμηθέντες ὑμεῖς αὐτοὶ λάβητε», 'lest you desire and take', which points to a Hebrew «תַּחְמְדוּ» where MT has «תַּחֲרִימוּ». The MT is the edition; the Greek is handed on.
+- Rahlfs places MT 8:30-35 after 9:2 (as 9:2a-f), and calls the copy on the stones «τὸ δευτερονόμιον».
+- Rahlfs 24:12 has 'twelve kings of the Amorites' where MT has 'two kings'.
+- Rahlfs 3:16 has no town Adam (it reads «ἕως μέρους Καριαθιαριμ»).
