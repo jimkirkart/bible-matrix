@@ -63,3 +63,9 @@ I read the earlier notes after my own step 1 notes were written. They are: `pass
 24. **New versions.** A new version is written for all 138 passages, the 20 sections of Pass 2 and one proposed subsection (Dan.S4d, 2:46-49), the 12 chapters, and the book: 172 records in synopses.jsonl. Each keeps Pass 2's text as previous_version. Pass 2's versions stay in pass2/work/synopses.json and the matrix.
 
 25. **Changes of substance.** The synopsis of 4:1-3 no longer says the wise men fail (that is 4:4). The synopsis of 6:4-5 no longer uses 6:6. In 7:11 Daniel watches 'because of' the great words; the beast is not said to be killed because of them. In 7:27 the pronoun 'his' is kept as the text has it. In 8:23-25 the king 'destroys' the people of the holy ones (not 'corrupts'), and 'prince of princes' is not capitalised. In 9:24-27 the seven and sixty-two sevens are given without deciding the division, the subject of 'make strong' is left unnamed, and the abomination is not said to 'stand'. In 11:9 the king of the north returns to his land; the text does not say his campaign fails. In 12:4 'run to and fro' is held open.
+
+## Step 7: corrections and matters handed on (2026-12-29)
+
+26. **Corrections.** Seventeen corrections are proposed to Pass 2 records: eleven synopses or claims that go beyond their range or decide what the text leaves open, one section gap (2:46-49), two links carried over from the Pass 1 audit's major findings (Dan.7.13a>L2 and Dan.5.30b>L0), and two changes of structure status.
+
+27. **Handed on.** Twenty-one matters are handed on, among them the date of 1:1, Darius the Mede, the four kingdoms, the holy ones of the Most High, the son of man, the seventy sevens, the abomination, the king of 11:36-45, the 'many' of 12:2, the Daniel of Ezekiel, and the question of signing the reference of facts.
