@@ -146,7 +146,7 @@ The passages were read in the compact text of each book (`working-directory/sour
 
 **Decision and reason.** One concept. The narratives state the same idea that the rule states, in its own words (the counsel frustrated, הפר; the counsel that stands, קום), and Lam 3:37-38 confesses it as a rule; a concept is shown in an account as well as named in a saying. That 1 Kgs 12:15 adds the purpose "to establish his word" joins this concept to U0117, as the list already notes, but does not make a second concept of YHWH's ruling of men's choices.
 
-**Change to the list.** U0199 is merged into U0252, together with U0558 (question 11). Name: "YHWH's counsel that stands, and the plans of men" («וַעֲצַת יְהוָה הִיא תָקוּם», Prov 19:21; «עֲצָתִי תָקוּם», Isa 46:10; ἡ ὡρισμένη βουλὴ τοῦ θεοῦ, Acts 2:23). Merged records: 2Sam.concept.11 (g02.E104); Lam.P3.CON21, 1Kgs.P3.concept.25 (G05-066); Prov.P3.concept.10 (g03-plans); Isa.P3.CON04 (g04.31); Jas.P3.concept.37 (g07.E54); Luke.P3.concept.15 (g07.E68); Acts.P3.concept.07 (g11.090). Books: Proverbs, Isaiah, Lamentations, 2 Samuel, 1 Kings, James, Luke, Acts, in the order the reference gives. Contains: U0467, U0253, U0350, U0559 (disputed, as recorded), U0560, U0561. Belongs to: the placements the three units record (U0093, U0125, U0545), each with its tag.
+**Change to the list.** U0199 is merged into U0252, together with U0558 (question 11). Name: "YHWH's counsel that stands, and the plans of men" («וַעֲצַת יְהוָה הִיא תָקוּם», Prov 19:21; «עֲצָתִי תָקוּם», Isa 46:10; ἡ ὡρισμένη βουλὴ τοῦ θεοῦ, Acts 2:23). Merged records: 2Sam.concept.11 (g02.E104); Lam.P3.CON21, 1Kgs.P3.concept.25 (G05-066); Prov.P3.concept.10 (g03-plans); Isa.P3.CON04 (g04.31); Jas.P3.concept.37 (g07.E54); Luke.P3.concept.15 (g07.E68); Acts.P3.concept.07 (g11.090). Books: 2 Samuel, Proverbs, Isaiah, Lamentations, 1 Kings, James, Luke, Acts. Contains: U0467, U0253, U0350, U0559 (disputed, as recorded), U0560, U0561. Belongs to: the placements the three units record (U0093, U0125, U0545), each with its tag.
 
 ### 11. U0252 (Human plans and YHWH's counsel that stands) and U0558 (The plan of God and what must be)
 
@@ -245,4 +245,148 @@ The passages were read in the compact text of each book (`working-directory/sour
 **Decision and reason.** One concept. Col 1:15 and John 14:9 state one proposition in two vocabularies: the invisible God is seen in the Son. Colossians' ground in creation and John's naming of the Father by the Son's words and works are what each author says of that one idea. The renewal of man after the image (Col 3:10) is recorded by U0815 as a contained unit (U0816), and stays so, as a relation for the concept study.
 
 **Change to the list.** U0815 and U0834 are merged. Name: "The invisible God seen and made known in the Son" (ὅς ἐστιν εἰκὼν τοῦ θεοῦ τοῦ ἀοράτου, Col 1:15; ὁ ἑωρακὼς ἐμὲ ἑώρακεν τὸν πατέρα, John 14:9). Merged records: Col.concept.1 (g10 E90); John.P3.concept.02 (g11.002). Books: Colossians, John. Belongs to: U0833 (recorded by g11.002) and U0565 (disputed, as both units record). Contains: U0816 (recorded). The near passages each unit names (Rom 8:29; 1 Tim 6:16, U0886) stay named as near.
+
+## Part 2. Questions within units (U0116-U0182)
+
+The Open disagreements of all 67 units of the share were read. The questions taken up below are those in which a member, a first-stage entry or the writer of the list asks whether records of a unit, or a unit and another unit, speak of one concept or of two, and which no pair of `one-or-two.json` already covers. The questions of the share that are only of placement (both outcomes keep two units), of whether a single statement is a concept (U0121, U0141), of the sense of a word, or of the direction of a link are not taken up here; they are listed in the notes file with the reason.
+
+### 18. U0116 (Blessing and curse, life and death, set before Israel by YHWH's statutes), U0282 and U0478
+
+**Question.** g06.55 asks whether the Haggai records of the curse of futility (Hag.concept.3, g06.56, now in U0282) and of blessing from this day (Hag.concept.4, g06.58, U0478), which g06 placed beneath this entry and did not merge, should be folded into U0116.
+
+**Entries and records.** U0116 merges Lev.P3.concept.20 (g01-117), Deut.concept.9 (g02.E025), Zech.P3.concept.16 and Mal.concept.17 (g06.55). U0282 merges Amos.P3.concept.13 (g03-refused), Zeph.P3.concept.11 (g04.65) and Hag.concept.3 (g06.56). U0478 merges Hag.concept.4 (g06.58). g01 judged g01-117 broader than U0282 (for g03-refused and for g06.56); g03 judged g03-refused and g01-117 related but distinct; g06 did not judge its pair.
+
+**Options and support.**
+1. Fold them in: Haggai's futility is in the words of the curse set before Israel, «וְהָאָרֶץ כָּלְאָה יְבוּלָהּ» (Hag 1:10) against «וְלֹא־תִתֵּן אַרְצְכֶם אֶת־יְבוּלָהּ» (Lev 26:20), «זְרַעְתֶּם הַרְבֵּה וְהָבֵא מְעָט» (Hag 1:6) against «זֶרַע רַב תּוֹצִיא הַשָּׂדֶה וּמְעַט תֶּאֱסֹף» (Deut 28:38); the blessing "from this day" is its reversal (Hag 2:19), taken up in Zech 8:12-13 «וְהָאָרֶץ תִּתֵּן אֶת־יְבוּלָהּ ... וִהְיִיתֶם בְּרָכָה», which is already in U0116.
+2. Keep them apart: Hag 2:17 «הִכֵּיתִי אֶתְכֶם בַּשִּׁדָּפוֹן וּבַיֵּרָקוֹן ... וְאֵין־אֶתְכֶם אֵלַי» takes up Amos 4:9 «הִכֵּיתִי אֶתְכֶם בַּשִּׁדָּפוֹן וּבַיֵּרָקוֹן ... וְלֹא־שַׁבְתֶּם עָדַי» word for word: the strokes sent and the refusal to return, which is the idea of U0282; and the blessing from a named day is a particular promise.
+
+**Decision and reason.** Not folded in; three units stay. The Haggai futility record is joined by the text to Amos 4:6-11 (the strokes sent to bring the people back, and their refusal), so its place is U0282, where it is; its use of the wording of the curses of Lev 26 and Deut 28 is the relation of U0282 to U0116 that the list already records. The blessing from this day (U0478) is the particular form, in Haggai and Zechariah, of the blessing that follows the curse, and stays a narrower concept beneath U0116 as recorded. Whether the curse sent and reversed belongs to the outcomes set before Israel or to the curse carried out (U0338, U0404) is the question of the pairs U0116-U0338 and U0116-U0404, which are in another share and are not decided here.
+
+**Change to the list.** None.
+
+### 19. U0117 (The word of YHWH that does not fail) and U0177 (The oath sworn by YHWH, and the vow, bind those who make them)
+
+**Question.** g01-118 asks whether the vow of Num 30 belongs to the concept of YHWH's word that does not fail, or only bears on it by the verb חלל.
+
+**Entries and records.** U0117 merges Num.P3.C.009 (g01-118) with the records of g02.E074, G05-036 and g06.37; only g01-118 includes Num 30. U0177 merges Josh.P3.concept.18, Judg.P3.CON13 and 2Sam.concept.10 (g02.E071), and notes the Num 30 vow as near it.
+
+**Options and support.**
+1. Within U0117: a man must keep his word as God keeps his; «לֹא יַחֵל דְּבָרוֹ כְּכָל־הַיֹּצֵא מִפִּיו יַעֲשֶׂה» (Num 30:3) stands in the same book as «הַהוּא אָמַר וְלֹא יַעֲשֶׂה וְדִבֶּר וְלֹא יְקִימֶנָּה» (Num 23:19).
+2. Within U0177: Num 30:3 is the rule for the vow and the oath of a man made to YHWH, «אִישׁ כִּי־יִדֹּר נֶדֶר לַיהוָה אוֹ־הִשָּׁבַע שְׁבֻעָה לֶאְסֹר אִסָּר עַל־נַפְשׁוֹ», and Judg 11:35-36 takes it up in its own words, «פָּצִיתִי־פִי אֶל־יְהוָה וְלֹא אוּכַל לָשׁוּב» and «עֲשֵׂה לִי כַּאֲשֶׁר יָצָא מִפִּיךָ», with Deut 23:22-24 «מוֹצָא שְׂפָתֶיךָ תִּשְׁמֹר».
+
+**Decision and reason.** The vow of Num 30 belongs to U0177, not to U0117. Num 30 states what binds a man who vows or swears to YHWH; it does not speak of YHWH's word. Num 23:19 contrasts God with man, and does not make the man's vow a form of the word that does not fail. Judges takes up Num 30:3 for Jephthah's vow, which is in U0177.
+
+**Change to the list.** U0117's Includes no longer name Num 30:2-17, and the note on the vow in its Includes and excludes is removed. U0177's Includes add Num 30:2-17 and Deut 23:22-24 as named, and its Books add Numbers and Deuteronomy; U0177 names Num.P3.C.009 (g01-118) for Num 30, while the record stays merged in U0117 for its other passages (Num 11:23; 22-24).
+
+### 20. U0123 (Doing all that YHWH commanded Moses) and U0028 (Faith counted as righteousness, and obedience)
+
+**Question.** g01-124 asks whether the refrain of obedience is one concept with the obedience held in Gen.P3.C.013 (U0028).
+
+**Entries and records.** U0123 merges Num.P3.C.026 (g01-124) and Josh.P3.concept.9 (g02.E022). U0028 merges Gen.P3.C.013 (g01-029).
+
+**Options and support.**
+1. One concept: the identical formula, «וַיַּעַשׂ נֹחַ כְּכֹל אֲשֶׁר צִוָּה אֹתוֹ אֱלֹהִים כֵּן עָשָׂה» (Gen 6:22), «וַיַּעַשׂ מֹשֶׁה כְּכֹל אֲשֶׁר צִוָּה יְהוָה אֹתוֹ כֵּן עָשָׂה» (Exod 40:16), «כְּכֹל אֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה כֵּן עָשׂוּ» (Exod 39:32; Num 1:54).
+2. Two concepts: U0028's idea is Abraham's believing, reckoned as righteousness (Gen 15:6), and his obedience named as the reason of the oath (22:18; 26:5 «עֵקֶב אֲשֶׁר שָׁמַעְתָּ בְּקֹלִי»); U0123's is the narrator's refrain measuring the people's doing of what was commanded, which falls silent in the rebellions.
+
+**Decision and reason.** Two concepts. The formula joins only Gen 6:22 (and 7:5) of the Genesis record to the refrain of Exodus, Numbers and Joshua; the centre of U0028 (faith reckoned, obedience as the ground of the oath) is not stated in the refrain, and the refrain says nothing of faith. The shared formula shows that Gen 6:22; 7:5 and Exod 39:32; 40:16 are passages of U0123's idea.
+
+**Change to the list.** The units stay apart. U0123's Includes add Gen 6:22; 7:5 and Exod 39:32, 42-43; 40:16 as passages of the refrain (now named as "near it"), naming Gen.P3.C.013 (g01-029) and Exod.P3.CON26 (g01-001) for them; its Books add Genesis and Exodus. The records stay merged where they are.
+
+### 21. U0125 (YHWH is one): the merge of G05-064
+
+**Question.** g05 marks its merge of Jer.P3.concept.21, 1Kgs.P3.concept.09 and 2Kgs.P3.concept.02 (G05-064) as needing the director's judgement, because the Jeremiah record leans on creation and kingship and the 1 Kings record on the confession and its knowing.
+
+**Entries and records.** As named; G05-064 is one of six entries of U0125.
+
+**Options and support.**
+1. One concept: 2 Kgs 19:15-19 joins the two in one prayer: «אַתָּה־הוּא הָאֱלֹהִים לְבַדְּךָ לְכֹל מַמְלְכוֹת הָאָרֶץ אַתָּה עָשִׂיתָ אֶת־הַשָּׁמַיִם וְאֶת־הָאָרֶץ» (19:15), «כִּי לֹא אֱלֹהִים הֵמָּה כִּי אִם־מַעֲשֵׂה יְדֵי־אָדָם» (19:18), «וְיֵדְעוּ כָּל־מַמְלְכוֹת הָאָרֶץ כִּי אַתָּה יְהוָה אֱלֹהִים לְבַדֶּךָ» (19:19), in the sentence of 1 Kgs 8:60 «כִּי יְהוָה הוּא הָאֱלֹהִים אֵין עוֹד»; Jer 10:10-12 grounds «וַיהוָה אֱלֹהִים אֱמֶת» on the making of the earth against the gods who did not make it.
+2. Two concepts: YHWH as Maker and King (Jeremiah) and the confession that he alone is God (Kings).
+
+**Decision and reason.** One concept; the merge stands. In each of these books creation and kingship are given as the ground of the confession that YHWH alone is God, and 2 Kgs 19:15-19 holds both in one prayer. The Maker strand is also a concept of its own (U0001), whose relation to U0125 is the pair U0001-U0125 in another share.
+
+**Change to the list.** None.
+
+### 22. U0125 (YHWH is one) and U0039 (YHWH dwelling in the midst of his people)
+
+**Question.** g04.30 asks whether Joel's formula «וַאֲנִי יְהוָה אֱלֹהֵיכֶם וְאֵין עוֹד» (Joel 2:27), held in Joel.P3.concept.9 (g04.54, U0039), is this concept.
+
+**Entries and records.** Joel.P3.concept.9 (g04.54) in U0039; Isa.P3.CON03 (g04.30) in U0125.
+
+**Options and support.**
+1. This concept: Joel 2:27 uses the words of Deut 4:35, 39 «כִּי יְהוָה הוּא הָאֱלֹהִים ... אֵין עוֹד» and 1 Kgs 8:60.
+2. U0039: the verse's frame is the knowing of YHWH in Israel's midst, «וִידַעְתֶּם כִּי בְקֶרֶב יִשְׂרָאֵל אָנִי», and the Joel record's concept is his presence known by his acts.
+
+**Decision and reason.** The verse speaks of both concepts, and the record stays where it is. Joel 2:27 joins two statements in one sentence: that YHWH is in Israel's midst (U0039) and that he is YHWH their God and there is none else (U0125), the latter in the fixed words of Deut 4:35, 39. The record's own idea is the first; the second clause is a passage of U0125.
+
+**Change to the list.** U0125's Includes add Joel 2:27 («וַאֲנִי יְהוָה אֱלֹהֵיכֶם וְאֵין עוֹד»), naming Joel.P3.concept.9 (g04.54) for that clause, and its Books add Joel. The record stays merged in U0039.
+
+### 23. U0125 (YHWH is one) and U0606 (Christ's giving of himself: the ransom)
+
+**Question.** g11.064 asks whether the 1 Timothy record 1Tim.con.2 ("one God and one mediator") belongs rather with the ransom (U0606); and the writer leaves open whether the mediator of 1 Tim 2:5 and of Gal 3:20 belongs to this concept or only stands beside it.
+
+**Entries and records.** 1Tim.con.2 and Mark.P3.concept.one-god (g11.064), Gal.P3.K027 (g08.E105) in U0125; U0606 holds Mark.P3.concept.ransom (g11.055) and other records.
+
+**Options and support.**
+1. Within U0125: «εἷς γὰρ θεός» (1 Tim 2:5) is the confession of Deut 6:4, given with γάρ as the ground of God's will that all be saved (2:4).
+2. Within U0606: the same sentence goes on «εἷς καὶ μεσίτης θεοῦ καὶ ἀνθρώπων ἄνθρωπος Χριστὸς Ἰησοῦς, ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων» (2:5-6), which is the self-giving as ransom.
+
+**Decision and reason.** The record speaks of two concepts, joined by the author in one sentence. "God is one" belongs to U0125; the one mediator who gave himself a ransom for all belongs to U0606. The mediator is not part of the concept that God is one: 1 Tim 2:5 sets him beside it, and Gal 3:19-20 «ὁ δὲ μεσίτης ἑνὸς οὐκ ἔστιν, ὁ δὲ θεὸς εἷς ἐστιν» sets the mediator of the law against it.
+
+**Change to the list.** 1Tim.con.2 stays merged in U0125 for 1 Tim 2:5a (and the records it names at 1:17; 6:15, whose relation to U0886 is in another share). U0606's Includes add 1 Tim 2:5b-6, naming 1Tim.con.2 for it, and its Books add 1 Timothy. U0125's Includes state that the mediator of 1 Tim 2:5 and Gal 3:19-20 stands beside the concept and is not within it.
+
+### 24. U0128 (A holy people, God's treasured possession) and U0413 (The covenant formula)
+
+**Question.** g06.16 asks whether the treasured possession of Mal 3:17 is the same idea as the covenant formula of Zechariah (Zech.P3.concept.9, g06.50, in U0413).
+
+**Entries and records.** U0128 merges Deut.concept.6 (g02.E004), Mal.concept.18 (g06.16) and Titus.concept.9 (g12.E40). U0413 merges Ezek.concept.19 (G05-027) and Zech.P3.concept.9 (g06.50).
+
+**Options and support.**
+1. One concept: the same form «וְהָיוּ לִי» (Mal 3:17; Zech 8:8 «וְהָיוּ־לִי לְעָם»), of YHWH's claim on a people at his saving act; Deut 26:17-19 joins the people's half of the covenant to the title: «לִהְיוֹת לוֹ לְעַם סְגֻלָּה».
+2. Two concepts: the formula is paired and reciprocal, "they shall be my people, and I will be their God" (Ezek 36:28; Zech 8:8; 13:9), and Zechariah gives its first half to the nations (2:15); the title «סְגֻלָּה» names the people as YHWH's own out of all peoples (Exod 19:5; Deut 7:6; 14:2), and Malachi restricts it to those who fear him (3:16-17).
+
+**Decision and reason.** Two concepts, which meet. The text keeps two wordings with two uses: the formula states the mutual bond and is spoken as the end of YHWH's saving work; the title states the people's standing as his own possession, chosen out of all peoples. Deut 26:17-19 and Exod 19:5 with 6:7 show the places where they meet; they do not make the title and the formula one idea.
+
+**Change to the list.** None to the units. The concept studies of U0128 and U0413 record their meeting at Exod 6:7; 19:5; Deut 26:17-19; Mal 3:17; Zech 8:8.
+
+### 25. U0128 (A holy people, God's treasured possession) and U0804 (Buried with him ... we shall reign with him)
+
+**Question.** g12.E40 asks whether the title "a kingdom, priests" (Rev 1:6; 5:10, from Exod 19:6), merged in Rev.P3.CON05 (g12.E52, U0804), belongs to U0128.
+
+**Entries and records.** U0128 as in question 24. U0804 merges Rom.P3.concept.08, Eph.P3.C007, Col.concept.15 (g10 E71), 2Tim.P3.CN13 and Rev.P3.CON05 (g12.E52).
+
+**Options and support.**
+1. Within U0128: Exod 19:5-6 is one statement, «וִהְיִיתֶם לִי סְגֻלָּה ... וְאַתֶּם תִּהְיוּ־לִי מַמְלֶכֶת כֹּהֲנִים וְגוֹי קָדוֹשׁ»; 1 Pet 2:9 joins the titles «βασίλειον ἱεράτευμα, ἔθνος ἅγιον, λαὸς εἰς περιποίησιν»; Titus 2:14 and Rev 1:5-6; 5:9-10 both follow Christ's death for "us" with the Sinai title.
+2. Within U0804: the Revelation record joins the title to the reign of the redeemed, «καὶ βασιλεύουσιν ἐπὶ τῆς γῆς» (Rev 5:10), as 2 Tim 2:12 "we shall reign with him".
+
+**Decision and reason.** The Revelation passages speak of both concepts. The title "a kingdom, priests" is one of the titles of Exod 19:5-6 and belongs to the concept of the people YHWH claims as his own, as 1 Pet 2:9 shows by joining it with the others; the reigning on the earth that Rev 5:10 adds belongs to U0804. The record stays merged in U0804.
+
+**Change to the list.** U0128's Name adds the title of Exod 19:6, «מַמְלֶכֶת כֹּהֲנִים וְגוֹי קָדוֹשׁ», beside «סְגֻלָּה»; its Includes add Exod 19:5-6, 1 Pet 2:9 and Rev 1:6; 5:10 (for the title only), naming Rev.P3.CON05 (g12.E52) for those spans; its Books add Revelation. 1 Pet 2:9 is named as the record g07.E98 holds it (U0065), whose pair with U0128 is in another share.
+
+### 26. U0128 (A holy people, God's treasured possession): one concept or one title borne by different peoples
+
+**Question.** The writer of the list leaves open whether U0128 is one concept in three stages or one title borne by different bodies: all Israel (Deuteronomy), the God-fearers within Israel (Malachi), and the people purified by Christ (Titus).
+
+**Entries and records.** As in question 24.
+
+**Options and support.**
+1. One concept: one title of Exod 19:5 (סְגֻלָּה; λαὸς περιούσιος in the Greek of Exod 19:5) and one claim of God on a people as his own, which the later texts take up in the same words: «וְהָיוּ לִי ... סְגֻלָּה» (Mal 3:17); «καθαρίσῃ ἑαυτῷ λαὸν περιούσιον» (Titus 2:14); and 1 Pet 2:9-10 gives the names and cites Hos 2:25, «οἵ ποτε οὐ λαὸς νῦν δὲ λαὸς θεοῦ».
+2. Three concepts, or one title with three referents: the bearers differ, and the first hearers of Deuteronomy could not know the later bearers.
+
+**Decision and reason.** One concept. The later authors do not use the title of a different idea; they say who bears it, and 1 Pet 2:9-10 states the transfer in so many words. Who bears the title is the development of the one concept, which the concept study records in the order of writing, with what the first hearers of each book could understand kept apart from what later Scripture discloses. A title, as the specification directs, is also studied as a title, apart from the concept.
+
+**Change to the list.** None; the unit is not divided.
+
+### 27. U0130 (Inheritance: the land allotted by lot before YHWH) and U0337 (The inheritance: seized and lost, kept from the fathers, and the people as YHWH's inheritance)
+
+**Question.** g02 judged U0130 narrower than U0337; g05 judged them related but distinct and noted that its record holds two senses under one word; both members allow that the council may join them.
+
+**Entries and records.** U0130 merges Josh.P3.concept.2 (g02.E008). U0337 merges Mic.P3.concept.8 (g04.22) and 1Kgs.P3.concept.29 (G05-055).
+
+**Options and support.**
+1. One concept: the family and tribal inheritance in the land, allotted by lot before YHWH and held from the fathers. Micah's sentence on those who seize fields takes up the allotment: «לָכֵן לֹא־יִהְיֶה לְךָ מַשְׁלִיךְ חֶבֶל בְּגוֹרָל בִּקְהַל יְהוָה» (Mic 2:5) against «וַיַּשְׁלֵךְ לָהֶם יְהוֹשֻׁעַ גּוֹרָל בְּשִׁלֹה לִפְנֵי יְהוָה» (Josh 18:10); Naboth's «נַחֲלַת אֲבֹתַי» (1 Kgs 21:3) is the inheritance that Num 36:7 binds to the tribe of the fathers.
+2. Two concepts: U0337 also holds the people as YHWH's inheritance, «כִּי־עַמְּךָ וְנַחֲלָתְךָ הֵם אֲשֶׁר הוֹצֵאתָ מִמִּצְרַיִם» (1 Kgs 8:51, in the words of Deut 9:29), «צֹאן נַחֲלָתֶךָ» (Mic 7:14) and «לִשְׁאֵרִית נַחֲלָתוֹ» (7:18), which is not the allotment of land.
+
+**Decision and reason.** U0337 holds two concepts, and one of them is one concept with U0130. The family inheritance of land, allotted by lot, held from the fathers, coveted and seized, is one idea from Joshua to Micah and Kings (Mic 2:5 takes up Josh 18:10 in its own words). The people as YHWH's own inheritance is a different idea under the same word, which the text joins to the exodus (Deut 9:29; 1 Kgs 8:51), not to the lot.
+
+**Change to the list.** U0337 is divided. (a) Its strand of the land inheritance is merged with U0130: name "The inheritance (נַחֲלָה): the land allotted by lot before YHWH, held from the fathers, and seized" («וַיַּשְׁלֵךְ לָהֶם יְהוֹשֻׁעַ גּוֹרָל ... לִפְנֵי יְהוָה», Josh 18:10; «נַחֲלַת אֲבֹתַי», 1 Kgs 21:3); records Josh.P3.concept.2 (g02.E008), and Mic.P3.concept.8 (g04.22) and 1Kgs.P3.concept.29 (G05-055) for Mic 2:2-5, 10; 1 Kgs 8:36; 12:16; 21:3-4; Books Joshua, Micah, 1 Kings; Belongs to U0020 (agreed) and U0422 (disputed, as G05-055 records); Contains U0021. (b) U0337 keeps the strand of the people as YHWH's inheritance: name "The people as YHWH's inheritance" («כִּי־עַמְּךָ וְנַחֲלָתְךָ הֵם», 1 Kgs 8:51; «צֹאן נַחֲלָתֶךָ», Mic 7:14), with Mic 7:14, 18; 1 Kgs 8:51, 53 and the same two records named for those passages. Whether (b) is one concept with U0379 (YHWH's people and inheritance before the nations) is not in this share and is named for the director.
 
