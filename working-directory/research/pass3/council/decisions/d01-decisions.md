@@ -888,3 +888,143 @@ Each section is headed by the units concerned and gives the question, the entrie
 
 **Change to the list.** Merge U0458 into U0040. Zech.P3.concept.6 is added to U0040's merged records, and Zech 1:17; 2:16; 3:2 to its Includes as the renewed choice.
 
+### D01-64. U0043 and U0057: the firstborn and the birthright, and the firstborn belong to YHWH
+
+**Question.** Whether the firstborn and the birthright of Genesis (U0043, Gen.P3.C.019) and the firstborn that belong to YHWH (U0057, Exod.P3.CON05, Num.P3.C.003) are one concept.
+
+**Entries and records.** g01-044; g01-058.
+
+**Options and support.**
+1. One concept: Exod 4:22-23 «בְּנִי בְכֹרִי יִשְׂרָאֵל» sets one firstborn's right against another's, and Ps 89:28 «אַף־אָנִי בְּכוֹר אֶתְּנֵהוּ» speaks of firstborn rank given by God, as Jacob gives Ephraim rank in Gen 48.
+2. Two concepts: the Genesis record is the right of the firstborn among brothers (sold, claimed, set aside); the Exodus and Numbers records are YHWH's claim on every firstborn since he struck Egypt's, «קַדֶּשׁ־לִי כָל־בְּכוֹר» (Exod 13:2; Num 3:13), with its substitution and redemption.
+
+**Decision and reason.** Two concepts. The word is one, and the word alone does not make one concept. The authors of Exodus and Numbers develop YHWH's claim on the firstborn, grounded in the night in Egypt and answered by redemption and by the Levites in their stead; Genesis develops the birthright among brothers and God's setting it aside. Exod 4:22 calls Israel YHWH's firstborn and belongs to U0057; it borrows the firstborn's rank, which relates the two concepts, but it does not make the birthright and the claim one idea.
+
+**Change to the list.** None.
+
+### D01-65. U0044 and U0091: God sees the affliction and hears the cry, and the afflicted and needy whom YHWH hears
+
+**Question.** Whether U0091 (Job.P3.concept.19, Ps.P3.CON10) is the same concept as U0044 (Gen.P3.C.021, Exod.P3.CON20, Lam.P3.CON10).
+
+**Entries and records.** g01-045 (with G05-044); g01-092.
+
+**Options and support.**
+1. One concept: the same idea in the same words: «אֶת־עֳנִי עַמִּי ... וְאֶת־צַעֲקָתָם שָׁמַעְתִּי» (Exod 3:7) and «עֱנוּת עָנִי ... וּבְשַׁוְּעוֹ אֵלָיו שָׁמֵעַ» (Ps 22:25); «כִּי אִם־צָעֹק יִצְעַק אֵלַי שָׁמֹעַ אֶשְׁמַע צַעֲקָתוֹ» (Exod 22:22) and «וְצַעֲקַת עֲנִיִּים יִשְׁמָע» (Job 34:28).
+2. Two concepts: U0091 is defined by a class of persons (עָנִי וְאֶבְיוֹן, the poor, the orphan, the widow) and includes the duty of the king, the judges and Job toward them (Ps 72:2-4, 12-14; 82:3-4; Job 29:12-17); U0044 is defined by God's act toward his people's or his servant's affliction (Gen 16:11; 29:32; Exod 2:23-25; 3:7; Lam 1:9, 11; 5:1).
+
+**Decision and reason.** Two concepts, which overlap. God's seeing, hearing and remembering is an act that the text tells in the history of Israel and of the fathers' house; the afflicted and needy are a class whom YHWH defends and whom men are charged to defend. The law joins them in Exod 22:21-23, where YHWH hears the cry of the widow and the orphan, and that passage belongs to both. The duty laid on the king and the judges lies outside U0044, and the remembering of the covenant (Exod 2:24) lies outside U0091.
+
+**Change to the list.** None.
+
+### D01-66. U0045 with U0071 and U0083: intercession, Moses' mediation, and the one who stands for man before God
+
+**Question.** Whether Moses' mediation (U0071, g01-072, with g02.E059's intercession of Deut 9:18-29) and the one who stands for man before God (U0083, g01-084) belong to intercession (U0045); and, from g02.E077, whether the prophet's intercession is the same concept as Moses' intercession in Deut 9:18-29.
+
+**Entries and records.** U0045 merges g01-046 (Gen.P3.C.022, Job.P3.concept.16, Num.P3.C.006), g02.E077 (1Sam.concept.16) and G05-033 (Jer.P3.concept.20). U0071 merges Exod.P3.CON18, Num.P3.C.019 (g01-072) and Deut.concept.34 (g02.E059); U0083 is Job.P3.concept.6.
+
+**Options and support.**
+1. One concept: Moses' crying and pleading for the people (Exod 32:11-14, 30-32 «אוּלַי אֲכַפְּרָה בְּעַד חַטַּאתְכֶם»; Num 14:13-19; Deut 9:18-29) is intercession, and the texts join him to the prophets who intercede: «אִם־יַעֲמֹד מֹשֶׁה וּשְׁמוּאֵל לְפָנַי» (Jer 15:1); «לוּלֵי מֹשֶׁה בְחִירוֹ עָמַד בַּפֶּרֶץ לְפָנָיו» (Ps 106:23). Elihu's «מַלְאָךְ מֵלִיץ» pleads for a man (Job 33:23).
+2. Two or three concepts: U0071 is defined by Moses' unique office (servant, faithful in all YHWH's house, spoken to mouth to mouth, standing between YHWH and the people to receive and speak the word); U0083 by the arbiter, witness and redeemer Job lacks and longs for, against God himself (Job 9:33; 16:19; 19:25).
+
+**Decision and reason.** Three concepts, with Moses' intercession speaking of the concept of U0045. Jer 15:1 and Ps 106:23 join Moses' standing before YHWH for the people to Samuel's, so the passages of Moses' intercession are passages of U0045, and the prophet's intercession and Moses' are one idea. But U0071's idea is Moses' office as a whole, of which intercession is one part, and it is not the act of prayer for others as such. U0083's idea is the one who would stand between Job and God and decide, bear witness or redeem; that is not intercession by a servant of God for others, though Job 33:23 stands near it. The units stay apart.
+
+**Change to the list.** None. The concept study of U0045 is to gather Exod 32:11-14, 30-32; Num 14:13-19; Deut 9:18-29; Ps 106:23 and Jer 15:1 as passages of the concept, and to weigh Job 33:23.
+
+### D01-67. U0045 (within the unit): the prophet's intercession and intercession by any servant of God
+
+**Question.** Whether g02.E077 (the prophet's intercession, 1 Sam 7; 12), which g02 judged narrower than g01-046, is the same idea as the rest of the unit; g05 noted that Samuel counts ceasing to pray a sin while Jeremiah is commanded to cease.
+
+**Entries and records.** As in D01-66.
+
+**Options and support.**
+1. One idea: Gen 20:7 «כִּי־נָבִיא הוּא וְיִתְפַּלֵּל בַּעַדְךָ» already joins prophet and intercession; 1 Sam 12:23 «חָלִילָה לִּי מֵחֲטֹא לַיהוָה מֵחֲדֹל לְהִתְפַּלֵּל בַּעַדְכֶם»; Jer 7:16; 11:14; 14:11 forbid the same prayer, and Jer 15:1 names Samuel with Moses.
+2. Division: the prophet's office defines g02.E077; intercession forbidden (G05-033) is set against intercession answered (g01-046).
+
+**Decision and reason.** One idea, not divided. The text joins the prophet and the prayer for others from Genesis on, and Jeremiah's command to cease praying is the limit of the same practice, which presupposes it (Jer 15:1). The prophet's intercession is the concept in a prophet; it is not a second idea.
+
+**Change to the list.** None.
+
+### D01-68. U0051 and U0031: the name of YHWH and calling on the name of YHWH
+
+**Question.** Whether Gen.P3.C.015 (calling on the name of YHWH, Gen 4:26; 12:8; in U0031) belongs to the name of YHWH (U0051).
+
+**Entries and records.** g01-052 (U0051); g01-032 (U0031).
+
+**Options and support.**
+1. U0051: Gen 4:26 «אָז הוּחַל לִקְרֹא בְּשֵׁם יְהוָה» uses the name, and Exod 6:3 raises how the fathers knew it.
+2. U0031: the Genesis record defines its concept by men's worship directed to YHWH; Exod 6:3 is a matter of reading on which neither record decides.
+
+**Decision and reason.** Two concepts; the record stays in U0031. The calling on the name is an act of worship by men, which the texts return to as such (Gen 12:8; 13:4; 26:25; Joel 3:5; Zeph 3:9; and its later taking-up); the name of YHWH is the name itself, given, made known, borne and profaned. The act uses the name and the two are related; the question of Exod 6:3 is handed on and does not join them.
+
+**Change to the list.** None.
+
+### D01-69. U0051 and U0052: the name of YHWH and the name proclaimed (g03-nameyhwh and g03-name)
+
+**Question.** Whether g03-nameyhwh (U0051, Amos: the name profaned, declared and called over a people) and g03-name (U0052, Jonah 4:2, "gracious and compassionate") are one concept; g03 kept them apart and wrote that the joint merge may judge otherwise.
+
+**Entries and records.** g03-nameyhwh (Amos.P3.concept.16); g03-name (Jonah.P3.concept.01).
+
+**Options and support.**
+1. One concept: both are the name of YHWH in a sense; and Exod 34:5-6 calls the proclamation of YHWH's character a proclaiming of the name: «וַיִּקְרָא בְשֵׁם יְהוָה ... וַיִּקְרָא יְהוָה יְהוָה אֵל רַחוּם וְחַנּוּן».
+2. Two concepts: Jonah's record is the declaration of YHWH's character from Exod 34:6-7, and the word «שֵׁם» is not in Jonah 4:2; Amos' record is the name itself.
+
+**Decision and reason.** Two concepts, the second within the first, as the list already places U0052 beneath U0051. Exod 34:5-6 shows that the proclamation is a declaring of the name, so the two are related as a broader concept and a particular form that the text develops at length and in fixed words (Num 14:18; Ps 86:15; 103:8; 145:8; Joel 2:13; Jonah 4:2; Nah 1:3). The particular form is a concept of its own.
+
+**Change to the list.** None.
+
+### D01-70. U0051 (within the unit): one idea, or aspects of a wider concept of the name
+
+**Question.** Whether g01-052 (the name given at the bush and God's making himself known by it), g02.E058 (Israel's conduct toward the name) and g03-nameyhwh (its profaning and proclaiming) are one idea or aspects of a wider one; g03 judged g03-nameyhwh and g01-052 "related but distinct".
+
+**Entries and records.** U0051 merges g01-052 (Exod.P3.CON01), g02.E058 (Deut.concept.33) and g03-nameyhwh (Amos.P3.concept.16).
+
+**Options and support.**
+1. One idea: the name given «זֶה־שְּׁמִי לְעֹלָם וְזֶה זִכְרִי לְדֹר דֹּר» (Exod 3:15) is the name confessed in the formula «יְהוָה שְׁמוֹ» (Exod 15:3; Amos 4:13; 5:8; 9:6), called over the people (Deut 28:10 «כִּי שֵׁם יְהוָה נִקְרָא עָלֶיךָ»; Amos 9:12 «אֲשֶׁר־נִקְרָא שְׁמִי עֲלֵיהֶם») and profaned (Amos 2:7 «לְמַעַן חַלֵּל אֶת־שֵׁם קָדְשִׁי»).
+2. Aspects: the giving, the conduct toward it and the profaning and proclaiming are each centred differently.
+
+**Decision and reason.** One idea, not divided. The three books speak of one name, YHWH, and connect what each says of it in shared words: the formula of Exod 15:3 recurs in Amos' hymns, the name called over Israel in Deut 28:10 recurs in Amos 9:12. What each entry centres on is a part of the one concept (its giving, its bearing, its profaning, its declaring), and the narrower concepts that the text develops apart (the proclamation, U0052; the profaning and sanctifying of the holy name, U0053) already stand beneath it.
+
+**Change to the list.** None.
+
+### D01-71. U0052 (within the unit): the whole of Ps.P3.CON02, and the half of the proclamation that visits iniquity
+
+**Question.** Whether the whole of Ps.P3.CON02 belongs, since the record extends to every use of חֶסֶד for YHWH, including the refrain of Ps 136, which does not cite the proclamation; and whether the half of the proclamation that visits iniquity belongs with the half that shows mercy, since the Psalms (Ps 103:8-10) and Jonah take up the mercy alone and Nahum keeps the other half.
+
+**Entries and records.** U0052 merges g01-053 (Exod.P3.CON21, Ps.P3.CON02, Num.P3.C.007), g03-name (Jonah.P3.concept.01) and g04.01 (Nah.P3.concept.1, Joel.P3.concept.3).
+
+**Options and support.**
+1. The whole record, and both halves, belong: the record names Exod 34:6 as its ground (Ps 86:15 «אֵל־רַחוּם וְחַנּוּן אֶרֶךְ אַפַּיִם וְרַב־חֶסֶד וֶאֱמֶת»; 103:8); Exod 34:7 and Num 14:18-23 hold pardon and visiting in one act.
+2. Only the places that repeat the proclamation's words belong; and each half may be its own idea.
+
+**Decision and reason.** The record belongs and the unit is not divided; but the concept reaches only as far as the passages take up the proclamation. Ps 86:15; 103:8; 145:8 repeat it, and other psalms take up its members in its words; the refrain «כִּי לְעוֹלָם חַסְדּוֹ» (Ps 136) does not name the proclamation, and such passages belong to YHWH's ḥesed (U0198) unless the wording ties them to Exod 34:6-7. The two halves are one proclamation in Exod 34:6-7 and Num 14:18, and every later passage stands on it; a book that takes up one half uses the one proclamation, as Nah 1:3 keeps «וְנַקֵּה לֹא יְנַקֶּה» and Ps 103:10 answers the visiting; that is not a second idea.
+
+**Change to the list.** None. The concept study of U0052 is to limit the Psalms' passages to those that take up the proclamation, and to weigh the others with U0198.
+
+### D01-72. U0052 and U0315: the name proclaimed, and Micah's hymn of pardon
+
+**Question.** Whether Micah's hymn of pardon (U0315, g04.01.1, Mic.P3.concept.10) should be merged into the proclamation rather than written beneath it.
+
+**Entries and records.** g04 wrote g04.01.1 beneath g04.01 and kept the question open; g01 did not judge the pair.
+
+**Options and support.**
+1. Merge: Mic 7:18-20 is built from the proclamation's words: «נֹשֵׂא עָוֺן וְעֹבֵר עַל־פֶּשַׁע» (Exod 34:7 «נֹשֵׂא עָוֺן וָפֶשַׁע»), «לֹא־הֶחֱזִיק לָעַד אַפּוֹ» (with «אֶרֶךְ אַפַּיִם»), «כִּי־חָפֵץ חֶסֶד הוּא», «יְרַחֲמֵנוּ» (with «אֵל רַחוּם»), «תִּתֵּן אֱמֶת לְיַעֲקֹב חֶסֶד לְאַבְרָהָם» (with «וְרַב־חֶסֶד וֶאֱמֶת»), as Nah 1:3, Joel 2:13 and Jonah 4:2 take up other members, and those records are merged in U0052; the Micah record itself names Exod 34:6-7.
+2. Keep narrower: the record joins the pardon to the oath to the fathers (7:20) and to the remnant, which lie outside the proclamation, and its idea is one member, the bearing of iniquity.
+
+**Decision and reason.** One concept. Micah's hymn takes up not one member but most of the proclamation, in its words, and joins them as Joel and Jonah do; the records of Joel, Jonah and Nahum, which also join the proclamation to their own settings (the call to return, the city spared, the avenger), are already merged in U0052, and Micah's setting (the remnant, the oath to the fathers) is the same kind of setting. The oath to the fathers relates the merged concept to U0027 and U0014; it is not a second idea within it.
+
+**Change to the list.** Merge U0315 into U0052. Mic.P3.concept.10 is added to U0052's merged records and Micah to its books; U0315's narrower concept U0198 (recorded by g04.01.1) becomes a relation of U0052, tagged as recorded by g04.01.1.
+
+### D01-73. U0053 (within the unit): profaning and sanctifying the holy name in Leviticus and in Ezekiel
+
+**Question.** Whether g01-054 and G05-090 are one idea, g05 having noted that in Leviticus Israel is charged not to profane the name and YHWH is sanctified among Israel, while in Ezekiel YHWH sanctifies his own name before the nations by his acts.
+
+**Entries and records.** U0053 merges g01-054 (Lev.P3.concept.24) and G05-090 (Ezek.concept.4).
+
+**Options and support.**
+1. One idea: the same words at both ends: «וְלֹא תְחַלְּלוּ אֶת־שֵׁם קָדְשִׁי וְנִקְדַּשְׁתִּי בְּתוֹךְ בְּנֵי יִשְׂרָאֵל» (Lev 22:32) and «וְקִדַּשְׁתִּי אֶת־שְׁמִי הַגָּדוֹל הַמְחֻלָּל בַּגּוֹיִם אֲשֶׁר חִלַּלְתֶּם בְּתוֹכָם» (Ezek 36:23), with «שֵׁם קָדְשִׁי» profaned in both (Lev 20:3; Ezek 36:20-22).
+2. Two: the subject differs, Israel charged in Leviticus and YHWH acting in Ezekiel.
+
+**Decision and reason.** One idea, not divided. Ezekiel tells what Leviticus warns of: Israel profaned the holy name, now among the nations, and YHWH sanctifies it himself; Leviticus already has YHWH as the one who is sanctified (22:32 «וְנִקְדַּשְׁתִּי»). The change of subject is the course of the one idea from charge to breach to YHWH's own act, which the concept study records.
+
+**Change to the list.** None.
+
