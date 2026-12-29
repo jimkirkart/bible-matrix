@@ -1575,3 +1575,127 @@ The other matters of 1 Peter are gathered into R02-001 (H-1Pet-02), R02-003 (H-1
 - **Books and records.** 1 Peter H-1Pet-12 (1Pet.2.21a; links a1; the Pass 2 outbound note); Isaiah Isa.53.4a (the Isaiah analyst's record). Rule: R02-007.
 - **Positions.** (1) Quotation: the rare noun μώλωψ with ἰάομαι, in the Greek order, with only person and pronoun adapted (the 1 Peter analyst). (2) Allusion (the Isaiah analyst) (H-1Pet-12).
 - **What would settle it.** A second analyst's judgement or the council's, under the rule on adapted quotations.
+
+## 1 John
+
+The other matters of 1 John are gathered into R02-001 (H-1Jn-16) and R02-004 (H-1Jn-01).
+
+### R02-193. The order of the letters of John, and their relation to John's Gospel and Revelation
+
+- **Books and records.** 1 John H-1Jn-02 (1John.2.20a>L0, 2.24a>L0, 3.4a>L1, 3.23a>L2, 5.1b>L2; readings 1John.P3.reading.9, .17); 2 John H-01 (2John.1.4a>L0-L3, 1.7a>L0-L2, 1.9a>L0; 2John.1.9a>L1 to 3 John 1:5-8, removed and kept as observation 2John.P3.obs.07; the inbound records from 1 John and 3 John); 3 John H-02 (3John.1.11a>L0, L1 to 1 John 3:6, 3:10; John.21.24a>L2, queued on John); John H-22 (John 21:24 / 3 John 12). Rule: R02-003. Related: Revelation Rev.P3.H02.
+- **The matter.** The reference of facts gives 1, 2 and 3 John the same range (AD 30-117, tradition), John's Gospel AD 60-117 and Revelation AD 81-96, all overlapping. 2 John 5-7, 9 and 3 John 11 repeat 1 John's formulas; none cites another.
+- **Positions.**
+  1. The shared wording is real; the links are held for the council and no queue entry is made on 2 John, 3 John or Revelation (H-1Jn-02).
+  2. The links to 1 John hold as restatements of the same teaching, with the direction not shown; 2 John's unexplained ὁ ἀντίχριστος (1:7) does not show order, since 1 John 2:18 itself presupposes earlier teaching («καθὼς ἠκούσατε»). Several links are stored in both directions, and one copy of each pair should be removed by one convention (2 John H-01).
+  3. 3 John 11 states briefly what 1 John 3:4-10 argues at length; brevity does not show which is earlier; the links are kept with the direction open (3 John H-02).
+  4. John 21:24 and 3 John 12 share «οἴδαμεν / οἶδας ὅτι ἡ μαρτυρία ... ἀληθής ἐστιν»; the texts do not show which takes up the other (John H-22).
+- **What would settle it.** A decision of the council on the order of the Johannine letters, from their texts or from the reference of facts (H-1Jn-02); a ruling of the standing council or the link families on how links between books of one author with overlapping dates are directed, and on one convention for pairs stored in both directions (2 John H-01; 3 John H-02).
+
+### R02-194. Who the opponents of 1 John were
+
+- **Books and records.** 1 John H-1Jn-03 (1John.2.18a, 2.20a, 4.1b, 5.6b; referents 1John.P3.ref.8).
+- **Positions.** The text defines them only by what they deny or do not confess (2:22; 4:2-3; 5:6, "not by water only") and by their going out (2:19). Outside readings identify them with Cerinthus (Irenaeus, Against Heresies 1.26.1; 3.11.1) or with docetists. Tested against the wording, 5:6 and 2:22 are consistent with a separation of Jesus and the Christ, and 4:2 with a denial of the flesh, but the text names neither and supplies no system. No identification is recorded (H-1Jn-03).
+- **Support.** 2:19, 2:22-23, 2:26, 4:1-3, 5:6.
+- **What would settle it.** Nothing within the text; the outside readings are to be kept as outside readings. The Irenaeus passages were not read from the library (citation needed: Irenaeus, Against Heresies 1.26.1 and 3.11.1, in the library's copy of the New Advent translation if held).
+
+### R02-195. "Whoever says he has no sin deceives himself" (1 John 1:8-10) and "whoever is begotten of God does not sin and cannot sin" (3:6, 9; 5:18)
+
+- **Books and records.** 1 John H-1Jn-04 (1John.1.5b, 2.1a, 3.4a, 3.7b, 5.16a, 5.18a; word-senses 1John.P3.sense.10, .21).
+- **Positions.** The letter holds both, and its own terms set them in relation: the sin the begotten does not do is ποιεῖν τὴν ἁμαρτίαν, which 3:4 defines as ἀνομία and 3:8 makes the devil's continuing work (present tense); the acts of sin of 2:1 (aorist) and 5:16 are expected and provided for. Open: whether the present tense alone carries the distinction, or whether "sin" in 3:4-10 names the apostasy and lawlessness of the last hour (2:18) (H-1Jn-04).
+- **Support.** 1:8; 2:1 «ἐάν τις ἁμάρτῃ»; 3:4 «ἡ ἁμαρτία ἐστὶν ἡ ἀνομία»; 3:8; 3:9 «οὐ δύναται ἁμαρτάνειν»; 5:16; 5:18.
+- **What would settle it.** The concept study of sin, reading 1 John 3:4-10 with John 8:34-44 and 2 Thess 2:3-12; the word study of ἀνομία.
+
+### R02-196. Little children, fathers and young men (1 John 2:12-14)
+
+- **Books and records.** 1 John H-1Jn-05 (1John.2.12a; structure 1John.P3.struct.5; titles 1John.P3.title.19, .21).
+- **Positions.** Undecided between age groups and all the hearers under three aspects: τεκνία and παιδία address all the hearers elsewhere (2:1, 18, 28), and what is said to each group fits its name (H-1Jn-05).
+- **What would settle it.** The word study of τεκνίον and παιδίον in the Johannine writings.
+
+### R02-197. «ὁ λόγος τῆς ζωῆς» (1 John 1:1) and «τὸν ἀπ’ ἀρχῆς» (2:13-14)
+
+- **Books and records.** 1 John H-1Jn-06 (1John.1.1b, 2.12a; expressions 1John.P3.expr.2; titles 1John.P3.title.9).
+- **Positions.** Both open. The handling with hands and 1:2 (the life was with the Father) favour a person; περί favours a message. τὸν ἀπ’ ἀρχῆς is most likely the Son (1:1), but 2:14 names the Father in the neighbouring clause (H-1Jn-06).
+- **Support.** 1:1-2; 2:13-14; John 1:1-4.
+- **What would settle it.** The word study of λόγος in the Johannine writings.
+
+### R02-198. The syntax of 1 John 3:19-20
+
+- **Books and records.** 1 John H-1Jn-07 (1John.3.19a; expressions 1John.P3.expr.23).
+- **Positions.** Two constructions are possible: "we shall assure our heart, whenever it condemns us, that God is greater", or "because if our heart condemns us, (we know) that God is greater". The sense in both is assurance before God who knows all. Whether God's greater knowledge is a comfort or a warning is debated; the analyst judges it a comfort, from 3:21 and 3:19 (πείσομεν) (H-1Jn-07).
+- **What would settle it.** A grammatical study of ὅτι ἐάν in Koine (citation needed); the concept study of assurance.
+
+### R02-199. Water and blood (1 John 5:6-8)
+
+- **Books and records.** 1 John H-1Jn-08 (1John.5.6b; expressions 1John.P3.expr.29; readings 1John.P3.reading.23; the removal 1John.P3.link.r3).
+- **Positions.** Undecided. The text assumes the hearers know; "not with the water only" implies a denial of the blood. The readings the wording allows are the baptism and the death of Jesus, or the water and blood from his side (John 19:34-35); the present witness of 5:8 has also been read of baptism and the Lord's Supper (outside reading) (H-1Jn-08).
+- **Support.** 5:6 «ὁ ἐλθὼν δι’ ὕδατος καὶ αἵματος ... οὐκ ἐν τῷ ὕδατι μόνον»; 5:8; John 1:31-34; 19:34-35.
+- **What would settle it.** The concept study of testimony; the John analyst's record of 19:34-35.
+
+### R02-200. What "the idols" are (1 John 5:21)
+
+- **Books and records.** 1 John H-1Jn-09 (1John.5.21a; word-senses 1John.P3.sense.25; structure 1John.P3.struct.13).
+- **Positions.** Undecided between images of pagan worship and any false god, including a false Christ. The contrast with "the true God" (5:20) is the text's own; the letter mentions no pagan worship elsewhere (H-1Jn-09).
+- **What would settle it.** The concept study of the true God and idols across Scripture.
+
+### R02-201. "Sin unto death" (1 John 5:16-17)
+
+- **Books and records.** 1 John H-1Jn-10 (1John.5.16a; expressions 1John.P3.expr.31; readings 1John.P3.reading.24).
+- **Positions.** Not defined by the text. Possible readings: from the letter, the denial of the Son by those who went out (2:19, 22; 5:12); from the law, sin with a high hand (Num 15:30-31). None is adopted (H-1Jn-10).
+- **Support.** 5:16-17; 3:14; 5:12; Num 15:30-31; 18:22 Rahlfs «θανατηφόρον»; Jubilees 21:22; 33:18 (English only in the library).
+- **What would settle it.** The concept study of sin; the concept council.
+
+### R02-202. The referent of οὗτος in 1 John 5:20, "this is the true God and eternal life"
+
+- **Books and records.** 1 John H-1Jn-11 (1John.5.18a; titles 1John.P3.title.11).
+- **Positions.** Undecided. The nearest antecedent is Ἰησοῦ Χριστῷ, and "eternal life" is said of the Son in 1:2 and 5:11-12; τὸν ἀληθινόν is the Father, as in John 17:3 (H-1Jn-11).
+- **What would settle it.** The concept study of the deity of the Son and of the true God; the council.
+
+### R02-203. "Antichrist is coming" and "many antichrists have come" (1 John 2:18, 22; 4:3), and 2 Thessalonians 2:3-12 and Revelation 13
+
+- **Books and records.** 1 John H-1Jn-12 (1John.2.18a, 2.20a, 4.1b; titles 1John.P3.title.14; word-senses 1John.P3.sense.14); 2 Thessalonians H-07.
+- **Positions.**
+  1. The text holds the singular foretold figure and the many present ones together without explaining their relation; the spirit of the antichrist is already in the world (4:3). 2 Thessalonians (AD 50-52) is earlier only if 1 John is after it, which the reference does not settle; Revelation overlaps (H-1Jn-12).
+  2. None of the later texts takes up the wording of 2 Thessalonians in a way the text demonstrates; the ideas coincide (an opponent of God coming before the end, already at work; deceiving signs), and these are concepts for the council (2 Thessalonians H-07).
+- **Support.** 1 John 2:18 «καθὼς ἠκούσατε ὅτι ἀντίχριστος ἔρχεται, καὶ νῦν ἀντίχριστοι πολλοὶ γεγόνασιν»; 2:22; 4:3.
+- **What would settle it.** The concept study of the opponent of the last time, reading these passages in the order of writing.
+
+### R02-204. Who «ὁ γεννηθεὶς ἐκ τοῦ θεοῦ» is (1 John 5:18)
+
+- **Books and records.** 1 John H-1Jn-13 (1John.5.18a; titles 1John.P3.title.17; link 1John.5.18a>L1). Rule: R02-010.
+- **Positions.** Most likely the Son: the aorist participle against the perfect used of the believer, and SBLGNT «αὐτόν» (not ἑαυτόν) requires a keeper other than the one kept; the text does not name him (H-1Jn-13).
+- **Support.** 5:18 «πᾶς ὁ γεγεννημένος ... ὁ γεννηθεὶς ἐκ τοῦ θεοῦ τηρεῖ αὐτόν»; John 17:12, 15.
+- **What would settle it.** The textual question (αὐτόν / ἑαυτόν) and the concept study of begetting.
+
+### R02-205. What the "seed" of 1 John 3:9 is
+
+- **Books and records.** 1 John H-1Jn-14 (1John.3.7b; images 1John.P3.image.3; word-senses 1John.P3.sense.13). Related: R02-168.
+- **Positions.** Open: the life-principle of God (his Spirit, or his word) imparted in the begetting; the text does not say (H-1Jn-14).
+- **Support.** 3:9 «σπέρμα αὐτοῦ ἐν αὐτῷ μένει ... ὅτι ἐκ τοῦ θεοῦ γεγέννηται»; 2:14; 3:24; 1 Pet 1:23; Jas 1:18.
+- **What would settle it.** The concept study of begetting from God.
+
+### R02-206. The referent of αὐτός and "him" in 1 John (God or the Son)
+
+- **Books and records.** 1 John H-1Jn-15 (referents 1John.P3.ref.4, .5).
+- **Positions.** Many places are undecided (1:9-10; 2:3-6, 12, 25, 27-29; 3:2, 22-24; 5:14-15). Where the text joins them (2:24, "the Son and the Father") it does not separate them; ἐκεῖνος is consistently Jesus (2:6; 3:3, 5, 7, 16; 4:17) (H-1Jn-15).
+- **What would settle it.** The register of referents, read across the Johannine writings.
+
+### R02-207. ἱλασμός (1 John 2:2; 4:10): propitiation, expiation, or both
+
+- **Books and records.** 1 John H-1Jn-17 (word-senses 1John.P3.sense.1; titles 1John.P3.title.7).
+- **Positions.** 1 John's wording does not decide it; its uses in the Greek Old Testament include both elements; 4:10 makes it God's own act of love (H-1Jn-17).
+- **Support.** Lev 25:9; Num 5:8; Ps 129:4; Ezek 44:27; Dan Th 9:9; 2 Macc 3:33 (Rahlfs).
+- **What would settle it.** The word study of ἱλασμός and its cognates (ἱλάσκομαι, ἐξιλάσκομαι, ἱλαστήριον).
+
+### R02-208. Observations of 1 John left for a second analyst
+
+- **Books and records.** 1 John H-1Jn-18 (readings 1John.P3.reading.2, .5, .8, .11, .16, .25; word-senses 1John.P3.sense.22).
+- **The matter.** Lev 19:14 and Ps 118(119):165 with 1 John 2:10-11; Jer 24:7 and 38(31):33 with 5:20; Exod 19:10-11 with 3:2-3; Zech 13:2 with 4:1-6 and 5:21; Isa 40:6-8 with 2:17; Deut 18:21 with 4:1-2; Luke 24:39 with 1:1; John 8:42 with 5:20 (ἥκω).
+- **Positions.** Each is recorded with its wording; none is made a link, because the wording at the 1 John end shares only single words or a common construction (H-1Jn-18).
+- **What would settle it.** A second reading of each from both ends; the concept studies.
+
+### R02-209. The variant at 1 John 2:20 (πάντες or πάντα), on which the link to Jeremiah 31:34 partly rests
+
+- **Books and records.** 1 John H-1Jn-19 (1John.2.20a; link 1John.2.26a>L1). Rule: R02-010.
+- **Positions.** SBLGNT reads πάντες ("you all know"). With πάντα ("you know all things") the element "all know" of Jer 38:34 (Rahlfs) would rest on 2:27 alone; the link holds on its other three elements in either reading (H-1Jn-19).
+- **Support.** 2:20 SBLGNT «καὶ οἴδατε πάντες»; Jer 38:34 Rahlfs «πάντες εἰδήσουσίν με».
+- **What would settle it.** The project's text-critical record for 2:20.
