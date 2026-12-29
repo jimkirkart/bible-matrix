@@ -282,3 +282,179 @@ Job records gathered into earlier entries: H-Job-01 (r01-016), H-Job-07 (r01-017
 - **Books and records.** Job: H-Job-09; Job.S33; Job.32.2b, Job.33.23a; Job.P3.struct.12; Job.P3.title.13.
 - **Positions.** (1) Rebuked: the LORD's opening question «מִי זֶה מַחְשִׁיךְ עֵצָה בְמִלִּין בְּלִי־דָעַת» (38:2) follows Elihu's speech directly. (2) Approved or anticipating the LORD: Elihu's words on discipline and God's storm anticipate the LORD's, and 38:2 echoes Elihu's own charge against Job (34:35 «אִיּוֹב לֹא־בְדַעַת יְדַבֵּר»; 35:16), so it may be addressed to Job. (3) Unjudged: the verdict names Eliphaz and "your two friends" (42:7) and not Elihu. The analyst holds that the text leaves his standing unjudged and does not decide.
 - **What would settle it.** A council judgement on how a speech left unjudged by the LORD is weighed in the concepts it supports.
+
+---
+
+## Psalms
+
+Psalms record gathered into an earlier entry: Ps.P3.H02 (r01-016).
+
+### r01-036. «נַשְּׁקוּ־בַר» (Ps 2:12): "kiss the son", or the Greek "take hold of instruction"
+
+- **Books and records.** Psalms: Ps.P3.H01; word-senses.jsonl Ps.P3.WS01; titles.jsonl Ps.P3.T21; readings.jsonl Ps.P3.RD02.
+- **Positions.** (1) "Son" (the analyst's judgement). Support: "lest he be angry" and "in him" («אַשְׁרֵי כָּל־חוֹסֵי בוֹ») require a person, and the son of 2:7 «בְּנִי אַתָּה» is the nearest; Prov 31:2 shows «בַּר» in Hebrew verse. (2) "Take hold of instruction", the Greek «δράξασθε παιδείας» (and other renderings of «בַר» as "purity" or "purely" known from the versions, named in the settlement).
+- **What would settle it.** A study of the early versions and Jewish reception of 2:12 (Targum, Aquila, Symmachus, Jerome). **Citation needed:** none of these is in the library.
+
+### r01-037. How a heading with «לְ» is read: the Asaph psalms that describe the fall of the temple and the exile (74; 79; 80; 83)
+
+- **Books and records.** Psalms: Ps.P3.H03; titles.jsonl; referents.jsonl Ps.P3.R09; structure.jsonl Ps.P3.S24.
+- **Positions.** (1) "Of Asaph" names the guild of singers descended from David's Asaph (1 Chr 25:1-2; Ezra 2:41; 2 Chr 35:15; Ezra 3:10; Neh 11:22), not the man himself, where the content is of the sixth century (74:3-8, the sanctuary burned; 79:1, Jerusalem in ruins); this is the analyst's reading. (2) The heading names the author. (3) It names a collection or (4) a dedication. The choice bears on every heading of the book and on the direction of links (r01-054).
+- **What would settle it.** The council's decision on how a heading with «לְ» is to be read across the book (author, guild, collection or dedication).
+
+### r01-038. Abimelech in the heading of Ps 34, and Achish in 1 Sam 21:11-16
+
+- **Books and records.** Psalms: Ps.P3.H04; referents.jsonl Ps.P3.R17; links.jsonl Ps.34.1a>L0 (held). 1 Samuel: 1Sam.ho.11; 1Sam.21.14a (incoming Ps.34.1a); 1Sam.rd.13.
+- **Positions.** The heading uses the same event and the rare phrase «שִׁנָּה טַעַם» (Ps 34:1 «בְּשַׁנּוֹתוֹ אֶת־טַעְמוֹ לִפְנֵי אֲבִימֶלֶךְ»; 1 Sam 21:14 «וַיְשַׁנּוֹ אֶת־טַעְמוֹ»), and names Abimelech where 1 Samuel names Achish king of Gath. Both analysts record the difference without harmonising, and both note that Abimelech may be a royal title of the Philistine kings (Gen 20; 26), which the text does not say.
+- **What would settle it.** Evidence that the Philistine kings bore the name or title Abimelech. **Citation needed.**
+
+### r01-039. Psalm 18 and 2 Samuel 22: direction and differences
+
+- **Books and records.** Psalms: Ps.P3.H05; links.jsonl Ps.18.*>L* (parallel account, held); running-log.md entry 3. 2 Samuel: 2Sam.ho.2; 2 Samuel links (no link made); the Psalms incoming links on 2 Sam 22. Related: Jonah.P3.H-08 (Ps 18:5-7 and Jonah 2), entered at r01-210.
+- **Positions.** Both texts give one song with the same heading (2 Sam 22:1 = Ps 18:1, which adds «לַמְנַצֵּחַ לְעֶבֶד יְהוָה»); neither names the other, and the reference lets Psalms and 2 Samuel overlap. The Psalms analyst holds that neither copies the other and records the differences (18:5 «חֶבְלֵי־מָוֶת» against «מִשְׁבְּרֵי־מָוֶת»; 18:11 «וַיֵּדֶא» against «וַיֵּרָא»; 18:36) without harmonising; the Psalms matrix holds links from Ps 18 to 2 Sam 22. The 2 Samuel analyst makes no link from 2 Samuel and leaves the direction undecided.
+- **What would settle it.** A joint judgement of the Psalms and 2 Samuel analysts, or of the council, on whether the 2 Samuel text or the psalter text is the earlier form; failing that, a council ruling on the direction of parallel texts whose order the facts leave open.
+
+### r01-040. The divine council: who the «אֱלֹהִים» of Psalm 82 are, and the text of Deut 32:8
+
+- **Books and records.** Psalms: Ps.P3.H06; referents.jsonl Ps.P3.R07; word-senses.jsonl Ps.P3.WS13; links.jsonl Ps.82.8a>N1; readings.jsonl Ps.P3.RD11. Deuteronomy: Deut.ho.2; readings.jsonl; word-senses.jsonl Deut.ws.20. Outside this set: John H-04 (the "gods" of Ps 82:6 cited at John 10:34-36); 1Kgs.P3.H-25 (in part: the divine council in the Ugaritic texts beside 1 Kgs 22:19, not read). See also r01-020 (Exod 21:6; 22:7-8), r01-025 (the gods of the nations), r01-004 (the sons of God).
+- **The matter.** (a) Whether the «אֱלֹהִים» judged in Ps 82 («בַּעֲדַת־אֵל», 82:1; «בְּנֵי עֶלְיוֹן כֻּלְּכֶם», 82:6; «כְּאָדָם תְּמוּתוּן», 82:7) are heavenly beings or human judges. (b) The text of Deut 32:8: «לְמִסְפַּר בְּנֵי יִשְׂרָאֵל» (WLC), «κατὰ ἀριθμὸν ἀγγέλων θεοῦ» (Rahlfs), and «בני אלהים» reported for 4QDeutj.
+- **Positions.**
+  1. Heavenly beings, the gods to whom the nations were allotted (Deut 32:8-9 in the Qumran and Greek reading; Deut 4:19), judged for unjust rule and sentenced to die like man; this is the Psalms analyst's reading. Support: 82:1, 6-8 (82:8 «כִּי־אַתָּה תִנְחַל בְּכָל־הַגּוֹיִם»); 89:6-8; Rahlfs «θεῶν». Heiser's reading (tier 6) agrees and is recorded as illumination, not authority.
+  2. Human judges (or Israel at Sinai). Support: Jesus' argument in John 10:34-36, "those to whom the word of God came" (10:35), which the John analyst records as identifying them only so; the use of «אֱלֹהִים» for judges argued at Exod 21:6; 22:7-8 (r01-020). The Psalms analyst records John 10 beside reading 1 and holds that it does not settle the referent for the first hearers.
+  On Deut 32:8 the Deuteronomy analyst records the WLC and the Greek and decides neither; the relation of 32:8-9 to 4:19 and 29:25 (allotment) is left to the council.
+- **What would settle it.** The council's study of the divine council across Scripture (Deut 32; Job 1-2; 1 Kgs 22:19; Ps 29; 82; 89; Dan 7; 10), with Ps 82 read in its own context and the text of Deut 32:8 established. **Citation needed:** an edition of 4QDeutj (not in the library); M. S. Heiser's work (not in the library); the Ugaritic texts on the divine council (1 Kings record).
+
+### r01-041. The speaker of the curses of Ps 109:6-19
+
+- **Books and records.** Psalms: Ps.P3.H07; referents.jsonl Ps.P3.R13; word-senses.jsonl Ps.P3.WS15; readings.jsonl Ps.P3.RD21; synopses.jsonl Ps.109.6a.
+- **Positions.** (1) David curses his accuser. Support: Acts 1:16-20 cites 109:8 as said of Judas, which fits the reading that David speaks. (2) David quotes his accusers' curses against him. Support: the change from plural enemies (109:2-5) to a singular "him" (109:6-19), and 109:20 "this is the reward of my accusers from YHWH", 109:28 "let them curse, but you will bless". Unsettled.
+- **What would settle it.** A study of quotation markers in Hebrew poetry and of the use of the psalm in Acts 1; the council.
+
+### r01-042. The source of John 19:36: Ps 34:21 or the paschal law
+
+- **Books and records.** Psalms: Ps.P3.H08; synopses.jsonl Ps.34.20a; john/pass3.
+- **Positions.** (1) Ps 34:21 «שֹׁמֵר כָּל־עַצְמוֹתָיו אַחַת מֵהֵנָּה לֹא נִשְׁבָּרָה». Support: John's wording (συντριβήσεται, future passive, of the righteous man) is closest to Rahlfs Ps 33:21 «οὐ συντριβήσεται». (2) The paschal law, Exod 12:46 «וְעֶצֶם לֹא תִשְׁבְּרוּ־בוֹ»; Num 9:12. Support: the setting at the Passover joins it to the lamb. The Psalms analyst holds both in view.
+- **What would settle it.** The John analyst's evaluation of the link at the later end (the John analyst did not hand it on).
+
+### r01-043. The king addressed as «אֱלֹהִים» (Ps 45:7-8; Heb 1:8-9)
+
+- **Books and records.** Psalms: Ps.P3.H09; word-senses.jsonl Ps.P3.WS09; titles.jsonl Ps.P3.T24; readings.jsonl Ps.P3.RD08. Outside this set: Heb.P3.H.003 (the construal of Heb 1:8).
+- **Positions.** (1) Vocative, "your throne, O God, is for ever" (45:7 «כִּסְאֲךָ אֱלֹהִים עוֹלָם וָעֶד»). The Psalms analyst judges the vocative; the Hebrews analyst notes that the frame «πρὸς δὲ τὸν υἱόν» and the parallel «κύριε» of Heb 1:10, also addressed to the Son, favour it. (2) Nominative, "God is your throne for ever"; the grammar allows it in Hebrew and in Greek («ὁ θρόνος σου ὁ θεός»). The tension between a king called God and a God who anoints him («מְשָׁחֲךָ אֱלֹהִים אֱלֹהֶיךָ», 45:8) is the text's own and is recorded unresolved; Heb 1:8-9 discloses it of the Son.
+- **What would settle it.** A study of the nominative-for-vocative «ὁ θεός» in the Greek Psalms and of the address in Heb 1:10 (Hebrews); the concept study of the king as son of God and as God's representative (Ps 2:7; 89:27-28; 110:1; Isa 9:5) (Psalms).
+
+### r01-044. "Today" and "rest" (Ps 95:7-11) in Heb 3:7-4:11, and the verse division at 95:7
+
+- **Books and records.** Psalms: Ps.P3.H10; word-senses.jsonl Ps.P3.WS18; readings.jsonl Ps.P3.RD13; corrections.jsonl Ps.P3.C07; hebrews/pass3.
+- **Positions.** 95:7c ("today, if you hear his voice") begins the warning that YHWH speaks in 95:8-11 (the analyst's division). For the first hearers "my rest" is the land and YHWH's resting place (Deut 12:9; Ps 132:8, 14). Hebrews reads "today" as the time of hearing that remains open and "my rest" as God's sabbath rest (Gen 2:2), arguing that David spoke long after Joshua (Heb 4:7-8). The two are kept apart as first hearers and later disclosure.
+- **What would settle it.** The council's concept study of rest («מְנוּחָה»).
+
+### r01-045. The subject of Ps 110:5-7
+
+- **Books and records.** Psalms: Ps.P3.H11; referents.jsonl Ps.P3.R04; synopses.jsonl Ps.110.5a.
+- **Positions.** (1) YHWH. Support: "the Lord («אֲדֹנָי») at your right hand" (110:5) reverses the places of 110:1 «שֵׁב לִימִינִי», which suggests YHWH at the king's right hand. (2) The king at YHWH's right hand. Support: 110:7 ("he will drink from the brook on the way; therefore he will lift up his head") fits a human king better. Unsettled.
+- **What would settle it.** A study of the shifts of address in the royal psalms; the council.
+
+### r01-046. Ps 68:19 "you received gifts among men" and Eph 4:8 "he gave gifts to men"
+
+- **Books and records.** Psalms: Ps.P3.H12; word-senses.jsonl Ps.P3.WS10; readings.jsonl Ps.P3.RD09; ephesians/pass3. Outside this set: Eph.P3.HO017 (how to record the explicit citation).
+- **Positions.** The Hebrew «לָקַחְתָּ מַתָּנוֹת בָּאָדָם» and Rahlfs «ἔλαβες δόματα ἐν ἀνθρώπῳ» read "received"; Eph 4:8 reads «ἔδωκεν δόματα τοῖς ἀνθρώποις». Both analysts record the difference and do not harmonise. The "gave" reading is attested in Jewish reception: the Targum applies the verse to Moses giving the torah; the Ephesians analyst holds that this shows the reading existed among Jews, not that Paul used it. Ephesians records it as an explicit citation («διὸ λέγει») with the difference stated.
+- **What would settle it.** A council decision on citations whose form differs from every Scripture text (Ephesians); an edition of the Targum of Psalms and of the Syriac at 68:19 (Psalms). **Citation needed:** the Targum of Psalms and the Peshitta at 68:19 (the Ephesians record cites the Targum at Ps 68:19 among its support; the Psalms analyst reports that it is not in the library; whether the library holds it should be checked).
+
+### r01-047. Ps 40:7 "ears you have dug for me" and Heb 10:5 "a body you prepared for me"
+
+- **Books and records.** Psalms: Ps.P3.H13; word-senses.jsonl Ps.P3.WS11; readings.jsonl Ps.P3.RD06; hebrews/pass3. Outside this set: Heb.P3.H.016.
+- **Positions.** The Hebrew «אָזְנַיִם כָּרִיתָ לִּי» means the opened, obedient ear. Rahlfs prints «ὠτία δὲ κατηρτίσω μοι»; the great uncials (which Swete prints) read «σῶμα», as Hebrews does, and Hebrews builds 10:10 on the offering of the body. Whether Hebrews follows a Greek text that already read «σῶμα» or itself gives the reading is not settled by Hebrews. Recorded on both sides.
+- **What would settle it.** The apparatus of the Göttingen Psalms at Ps 39:7 LXX, and the link families. **Citation needed:** Göttingen Septuagint, Psalmi cum Odis (not in the library).
+
+### r01-048. Ps 102:24 «עִנָּה» and the Greek «ἀπεκρίθη», and Heb 1:10-12
+
+- **Books and records.** Psalms: Ps.P3.H14; word-senses.jsonl Ps.P3.WS12; readings.jsonl Ps.P3.RD20; hebrews/pass3.
+- **Positions.** The Hebrew sense is judged: "he humbled my strength" (102:24 «עִנָּה בַדֶּרֶךְ כחו», ketiv, «כֹּחִי» qere). The Greek construes «ἀπεκρίθη αὐτῷ ἐν ὁδῷ ἰσχύος αὐτοῦ», which makes 102:24-29 an answer spoken to the sufferer, addressed as "Lord" and as the creator; that would explain why Hebrews hears 102:26-28 as God speaking to the Son. Both recorded.
+- **What would settle it.** The Hebrews analyst's reading of the introductory «καί» in Heb 1:10, and the council.
+
+### r01-049. The house dedicated in the heading of Ps 30
+
+- **Books and records.** Psalms: Ps.P3.H15; synopses.jsonl Ps.30.1a; titles.jsonl.
+- **Positions.** The psalm speaks of a personal healing (30:3-4, 12) and gives no sign of the occasion. «חֲנֻכַּת הַבַּיִת» may refer to (1) David's house (2 Sam 5:11), (2) the site of the temple (1 Chr 21-22), or (3) a later use; later Jewish reception tied it to the rededication of the temple. Unsettled.
+- **What would settle it.** Evidence on the liturgical use of the heading. **Citation needed.**
+
+### r01-050. The holy ones and the majestic ones of Ps 16:2-4
+
+- **Books and records.** Psalms: Ps.P3.H16; referents.jsonl Ps.P3.R22.
+- **Positions.** (1) The faithful of Israel: "the holy ones in the land are the majestic ones in whom is all my delight" (16:3 «לִקְדוֹשִׁים אֲשֶׁר־בָּאָרֶץ הֵמָּה וְאַדִּירֵי כָּל־חֶפְצִי־בָם»). (2) Other gods: the parallel with "another" («אַחֵר», 16:4) whose offerings David refuses. The text is difficult; unsettled.
+- **What would settle it.** A study of the text of 16:2-3 in the versions and at Qumran. **Citation needed.**
+
+### r01-051. Ps 23:6 «וְשַׁבְתִּי»: "I will return" or "I will dwell"
+
+- **Books and records.** Psalms: Ps.P3.H17; synopses.jsonl Ps.23.5a.
+- **Positions.** The Masoretic pointing is followed ("I will return to dwell"); the Greek «κατοικεῖν» reads «וְיָשַׁבְתִּי», "I will dwell" (compare 27:4). Recorded; not decisive for any link.
+- **What would settle it.** Nothing is needed beyond the record; it is for the lexicon (word study of «שׁוב» and «ישׁב»).
+
+### r01-052. The missing nun line of Ps 145
+
+- **Books and records.** Psalms: Ps.P3.H18; synopses.jsonl Ps.145.10a; structure.jsonl Ps.P3.S15; running-log.md.
+- **Positions.** The Masoretic text lacks the line between 145:13 (mem) and 145:14 (samekh). The Greek (Rahlfs 144:13) and 11QPs(a) supply "faithful is God in his words and holy in all his works" («πιστὸς κύριος ἐν τοῖς λόγοις αὐτοῦ»). Recorded as a textual witness; the Masoretic text is not corrected.
+- **What would settle it.** An edition of 11QPs(a). **Citation needed** (not in the library).
+
+### r01-053. Psalms 96, 105 and 106 in 1 Chronicles 16, and the other psalms in Chronicles
+
+- **Books and records.** Psalms: Ps.P3.H19; links.jsonl Ps.96.1a>L0, Ps.105.1a>L0; running-log.md entry 2. Outside this set: 1Chr.handon.5 (the direction of the relations between 1 Chronicles and Psalms 96, 105, 106, 89, 132, 39 and the heading of 60); 2Chr.P3.handed.13 (the psalms in 2 Chronicles: 132; 106; 136).
+- **Positions.** 1 Chronicles takes up the psalms: 1 Chr 16:8-22 = Ps 105:1-15; 16:23-33 = Ps 96; 16:34-36 = Ps 106:1, 47-48; 2 Chr 6:41-42 quotes Ps 132:8-10. Both the Psalms and 1 Chronicles analysts take 1 Chronicles as the later text for 16:8-36 (1 Chronicles from 16:35-36), and the 1 Chronicles analyst also for Ps 132 (on 2 Chr 6:41-42) and Ps 39:13; no direction is asserted for Ps 89:34 and the heading of Ps 60. The Psalms analyst adds that the Chronicler's setting of the song at David's bringing of the ark is a witness to the date of the psalms but does not prove they were composed then, because Ps 106:47 is a prayer of the scattered. The 2 Chronicles analyst removed links to single psalms for the refrain, which the book credits to David's order (1 Chr 16:34, 41).
+- **What would settle it.** The council's judgement on the date of these psalms and of the Chronicler's sources (Psalms); a council rule for the Psalms, whose span overlaps every later Old Testament book (1 Chronicles); the Psalms analyst's dating of Ps 106, 132, 136 (2 Chronicles). See r01-054 for the general question.
+
+### r01-054. The direction of links between the psalms that have no dated heading and the books that overlap the Psalms
+
+- **Books and records.** Psalms: Ps.P3.H20 (Ps 1:3 with Jer 17:8 and Ezek 47:12; links Ps.1.1a>L1, L2); Ps.P3.H21 (Ps 79:6-7 with Jer 10:25; Ps.79.5a>L0); Ps.P3.H22 (Ps 96:1 and 98:3 with Isa 42:10 and 52:10; 97:5 with Mic 1:4; 104:9 with Jer 5:22; 105:1 with Isa 12:4; 106:23, 26-27 with Ezek 22:30 and 20:23; links Ps.96.1a>L0, Ps.97.1a>L1, Ps.98.1a>L0, Ps.104.5a>L0, Ps.105.1a>L0, Ps.106.19a>L2, Ps.106.24a>L1). 1 Samuel: 1Sam.ho.10 (1 Sam 2:8 with Ps 113:7-8; 1Sam.2.6a, incoming Ps.113.7a). Judges: Judg.P3.H13 (Ps 68:8-9 with Judg 5:4-5; Judg.5.4a, incoming Ps.68.8a). Ecclesiastes: H-Eccl-05 (Ps 49 with Eccl 2:16-18; 3:19; 5:14; 6:2; Eccl.P3.links.r3, r7, r10). Jonah: Jonah.P3.H-02 (Jonah 2 with Ps 42 and 120; links L.002, L.003); Jonah.P3.H-06 (Jonah 1:3, 10 with Ps 139:7-10; L.obs.07). Amos: H-Amos-02 (Amos 9:2-4 with Ps 139:7-10; Amos.9.1a, Ps.139.7a); H-Amos-03 (Ps 89:36, 41 with Amos 4:2; 9:11; Amos.4.1a, Amos.9.11a). Nahum: Nah.P3.handed.6 (Ps 76 with Nahum; Nah.P3.link.a5, Nah.P3.obs.7, Ps.76.1a, Ps.76.8a). Habakkuk: H-Hab-08 (Hab 3 with Ps 77; Hab.3.8b>L1, Hab.3.2a>P3-L1, Hab.P3.struct.8). Daniel: H-Dan-19 (Dan 9:17 with Ps 80:4; Dan.9.17b>L1). Outside this set, the same question from the other end: Jer.P3.H-14 (Jeremiah with Ps 1, 79, 115, 135); Ezek.ho.18 (Ezekiel with Ps 1:3; 106:23, 26-27); Lam.P3.H02 (Lamentations with Ps 33, 89, 102, 106); Mal.ho.2 (Mal 1:11 with Ps 113:3; Mal 1:14 with Ps 47:3); H-Zech-04 (Zech 13:9 with Ps 66:10); H-Zech-05 (Zech 14:9 with Ps 47:8); Ezra.ho.1 (in part: Ezra with Ps 106; 107). Related and entered apart: r01-053 (Ps 96, 105, 106 in 1 Chronicles), r01-039 (Ps 18 and 2 Sam 22), r01-174 (Prov 1:7; 9:10 with Ps 111:10, Prov 8:29 with Ps 104:9), r01-037 (the reading of headings with «לְ»).
+- **The matter.** The reference of facts gives the Psalms one range, from 1446 BC with an open end, so that the book overlaps every later Old Testament book. A link points from the later text to the earlier. For a psalm without a heading that dates it, the shared wording alone does not show which text is the source.
+- **Positions, by pair.**
+  - Ps 1:3 and Jer 17:8; Ezek 47:12. Unsettled (Psalms, Jeremiah, Ezekiel): Ps 1 has no heading; the links are kept with the direction recorded as unsettled (Psalms) or kept as observations (Jeremiah).
+  - Ps 79:6-7 and Jer 10:25. Unsettled: Ps 79 describes the fall of Jerusalem (79:1) and so is contemporary with Jeremiah or later (Psalms, Jeremiah); Jer 10:25 stands in a prayer that may itself take up the liturgy (Psalms).
+  - Ps 96, 97, 98, 104, 105, 106 and Isaiah, Micah, Jeremiah, Ezekiel. Unsettled; the YHWH-reigns psalms share a vocabulary with Isa 40-55, and which is the source cannot be shown from the texts (Psalms).
+  - 1 Sam 2:8 and Ps 113:7-8. Undecided; the Psalms link points to 1 Samuel, and the 1 Samuel analyst neither confirms nor removes it.
+  - Judg 5:4-5 and Ps 68:8-9. Ps 68 is the later text (Judges analyst): Judg 5:1 places the song "on that day" in the time of Deborah, and Ps 68 is headed «לְדָוִד».
+  - Ps 49 and Ecclesiastes. No direction can be shown (Ecclesiastes analyst): Ps 49 is headed «לִבְנֵי־קֹרַח», not Davidic; the shared themes are kept as observations and the links removed.
+  - Jonah 2 and Ps 42; 120. Jonah 2 is the later text (Jonah analyst): its prayer is built of lines found in the psalms, two of them headed «לְדָוִד» (Ps 31:7, 23; 69:2-3), and a prayer made of known lines is the borrower; Ps 42:8 is identical with Jonah 2:4.
+  - Ps 139:7-10 and Amos 9:2-4; Jonah 1:3. Observations only (Amos and Jonah analysts): Ps 139 is headed «לְדָוִד», which by the Amos analyst's own policy would make it earlier, but the reference does not date the psalm and the shared matter is a motif (heaven, Sheol, the far sea; Amos as threat, the psalm as comfort; Jonah shares only «ברח» with «פָּנִים»).
+  - Ps 89 and Amos 4:2; 9:11. Observation only (Amos): the oath by holiness (Ps 89:36; Amos 4:2) and the breached walls of David's house (Ps 89:41; Amos 9:11); if Ps 89 is earlier, Amos 9:11 answers its lament, but Ps 89, headed for Ethan and lamenting the fall of David's line, is of uncertain date (the Lamentations analyst also sets 89:39-52 after the fall).
+  - Ps 76 and Nahum. Nahum is the later text (Nahum analyst): the psalm, headed for Asaph, praises a deliverance already given; the Greek heading «πρὸς τὸν Ἀσσύριον» decides nothing.
+  - Hab 3 and Ps 77. Not decided (Habakkuk): the relation is certain, the direction not given by the reference or by «לְאָסָף».
+  - Dan 9:17 and Ps 80:4. The psalm is judged earlier (Daniel): Ps 80 is "of Asaph" and prays for Ephraim, Benjamin and Manasseh, which fits a time before the exile.
+  - Outside this set: Jeremiah keeps Ps 1, 115, 135 and 79 as observations; Lamentations keeps the parallels with Ps 33, 89, 102, 106 with direction unsettled; Malachi holds Ps 113:3 / Mal 1:11 as a shared expression without direction; Zechariah keeps Ps 66 and 47 as observations; Ezra holds Ps 106; 107 without direction (106:47; 107:2-3 allow a date in or after the exile).
+- **Two principles are proposed in the records and not agreed.** (1) A heading «לְדָוִד» (or for Solomon, Moses, Asaph) dates a psalm for the direction of links (Isaiah analyst, at r01-234; Daniel, Judges, Jonah; the Amos analyst asks for a ruling on it). (2) Content may date a psalm (fall of the temple, exile, gathering from the nations), and a psalm built of other psalms' lines is later (Psalms, Jonah, Lamentations, Ezra). Neither is in the reference of facts.
+- **What would settle it.** A psalm-by-psalm dating field, or a dated fact for each psalm concerned, in the reference of facts (Psalms, Jeremiah, Malachi, Ecclesiastes, Daniel, Zechariah); or a council ruling on whether a heading dates a psalm (Amos), on the reading of headings (r01-037), and on the YHWH-reigns collection and Isa 40-55 (Psalms); then the analysts at each end judge each pair.
+- **Changes requested.** Each link concerned to record its direction as unsettled until the ruling (Psalms, H22; done at the Psalms end).
+
+### r01-055. The heading of Ps 60, 2 Sam 8:13 and 1 Chr 18:12
+
+- **Books and records.** Psalms: Ps.P3.H23; links.jsonl Ps.60.1a>N1; running-log.md entry on 60.2. Outside this set: 1Chr.handon.9 (in part: 18:12 against 2 Sam 8:13 and the heading of Ps 60, among the differences of names and numbers between 1 Chronicles and its parallels). See also r01-136 (Goliath and Elhanan), the other item of 1Chr.handon.9 that concerns this set.
+- **Positions.** The heading has Joab and twelve thousand of Edom in the Valley of Salt (60:2); 2 Sam 8:13 has David and eighteen thousand of Aram (or Edom, reading ד for ר); 1 Chr 18:12 has Abishai and eighteen thousand of Edom; 1 Kgs 11:15-16 names Joab in Edom. Recorded, not harmonised, by both analysts.
+- **What would settle it.** The 2 Samuel and 1 Chronicles analysts' readings and the text of 2 Sam 8:13; the council's rule for recording differences in parallel accounts (1 Chronicles).
+
+### r01-056. Ps 22:17 «כָּאֲרִי», "like a lion", and the Greek «ὤρυξαν», "they dug"
+
+- **Books and records.** Psalms: Ps.P3.H24; word-senses.jsonl Ps.P3.WS05; readings.jsonl Ps.P3.RD05.
+- **Positions.** (1) The Masoretic «הִקִּיפוּנִי כָּאֲרִי יָדַי וְרַגְלָי», supported by the lion of 22:14 and 22:22; the line then lacks a verb. (2) The Greek «ὤρυξαν χεῖράς μου καὶ πόδας» supplies one; a Hebrew manuscript from Naḥal Ḥever (5/6ḤevPs) is reported to read a verb. Unsettled.
+- **What would settle it.** An edition of 5/6ḤevPs at this verse. **Citation needed** (not in the library).
+
+### r01-057. The source of John 15:25: Ps 35:19 or Ps 69:5
+
+- **Books and records.** Psalms: Ps.P3.H25; word-senses.jsonl Ps.P3.WS21; readings.jsonl Ps.P3.RD10.
+- **Positions.** Both psalms have «שֹׂנְאַי חִנָּם»; John 15:25 «ἐμίσησάν με δωρεάν». (1) Ps 69:5, the analyst's judgement, because John cites Ps 69 elsewhere (2:17; 19:28-29). (2) Ps 35:19.
+- **What would settle it.** The John analyst's evaluation at the later end (not handed on by John).
+
+### r01-058. The colophon of Ps 72:20 and the psalms headed for David in Books 3-5
+
+- **Books and records.** Psalms: Ps.P3.H26; structure.jsonl Ps.P3.S02; synopses.jsonl Ps.72.20a.
+- **Positions.** «כָּלּוּ תְפִלּוֹת דָּוִד בֶּן־יִשָׁי» closes an earlier collection of David's prayers taken into the book; the later psalms headed for David (86; 101; 103; 108-110; 122; 124; 131; 133; 138-145) came from other collections (the analyst's account). No other position is named in the record.
+- **What would settle it.** The council's account of the formation of the book. **Citation needed** (a study of the formation of the Psalter).
+
+### r01-059. The source of Heb 1:6: Deut 32:43 or Ps 97:7
+
+- **Books and records.** Psalms: Ps.P3.H27; synopses.jsonl Ps.97.7a; hebrews/pass3; deuteronomy/pass3/handed-on.jsonl. Outside this set: Heb.P3.H.013 (the text form of Heb 1:6).
+- **Positions.** Heb 1:6 «καὶ προσκυνησάτωσαν αὐτῷ πάντες ἄγγελοι θεοῦ». (1) Deut 32:43 in the longer Greek (and 4QDeut), the closer: the Psalms analyst; the Hebrews analyst finds the wording agrees with Odes 2:43 (with the article) and with two clauses of Rahlfs' Deut 32:43 combined, the Masoretic text having no counterpart, and does not decide between Deuteronomy and the Odes form of the Song. (2) Ps 97:7 (Rahlfs 96:7 «προσκυνήσατε αὐτῷ πάντες οἱ ἄγγελοι αὐτοῦ»; Hebrew «הִשְׁתַּחֲווּ־לוֹ כָּל־אֱלֹהִים»), which shares the thought. The Deuteronomy file of handed-on matters, which the Psalms record names, holds no matter on Heb 1:6; its Deut.ho.2 (r01-040) concerns 32:8 and notes the longer Greek text of 32:43 with «υἱοὶ θεοῦ» and «ἄγγελοι θεοῦ».
+- **What would settle it.** The link families, with the Qumran evidence for Deut 32:43. **Citation needed:** 4QDeut(q) (not in the library).
+
+### r01-060. "The judgement written" (Ps 149:9), and how the faithful execute it
+
+- **Books and records.** Psalms: Ps.P3.H28; synopses.jsonl Ps.149.5a; readings.jsonl Ps.P3.RD27.
+- **Positions.** «לַעֲשׂוֹת בָּהֶם מִשְׁפָּט כָּתוּב» may be (1) the torah's judgement on the nations of Canaan (Deut 7:1-2), or (2) prophetic decrees against the nations. Later Scripture gives the sword to the Word (Rev 19:11-21) and says the saints will judge the world (1 Cor 6:2). The text does not say that Israel wields the sword apart from God's judgement (Deut 32:41-43). Unsettled.
+- **What would settle it.** The council's concept study of the judgement of the nations.
