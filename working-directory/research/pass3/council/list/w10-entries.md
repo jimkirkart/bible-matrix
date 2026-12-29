@@ -18,9 +18,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: Grace and peace (in 2 John also mercy) given to the church from God the Father and from Jesus Christ, named together as their source, at the opening of a letter and, in Philemon, as the grace of the Lord Jesus Christ at its close (2 John 3; Phlm 3, 25).
 3. **Original terms**: χάρις (charis, "grace"); ἔλεος (eleos, "mercy", 2 John 3); εἰρήνη (eirēnē, "peace"); χάρις ὑμῖν καὶ εἰρήνη (charis hymin kai eirēnē, "grace to you and peace", Phlm 3); ἀπὸ θεοῦ πατρὸς ἡμῶν καὶ κυρίου Ἰησοῦ Χριστοῦ (apo theou patros hēmōn kai kyriou Iēsou Christou, "from God our Father and the Lord Jesus Christ", Phlm 3); παρὰ θεοῦ πατρός, καὶ παρὰ Ἰησοῦ Χριστοῦ τοῦ υἱοῦ τοῦ πατρός (para theou patros, kai para Iēsou Christou tou huiou tou patros, "from God the Father and from Jesus Christ the Son of the Father", 2 John 3); ἡ χάρις τοῦ κυρίου Ἰησοῦ Χριστοῦ (hē charis tou kyriou Iēsou Christou, "the grace of the Lord Jesus Christ", Phlm 25).
 4. **Includes and excludes**: Includes the gifts of God's favour and peace (and in 2 John mercy) from the Father and the Son named together, stated in 2 John as certain ("will be with us", ἔσται, in truth and love), and the opening and closing of Philemon over the whole church. Excludes grace as a human favour, a wish without content, and gifts from one source without the other. Lies near: the same formula opens Romans (1:7), Ephesians (1:2) and Philippians (1:2), and with the Father alone Colossians (1:2); no record of those books compiles it (g10.E10). g08.E70 names the greetings of other letters (Gal 1:3; Jude 2; 1-2 Tim) as its places elsewhere (g08.E70).
-5. **Belongs to**: U0594, the grace of God [agreed]; U0655, mercy received and shown [disputed: g08.E70, g12.E33]; U0800, God the Father [recorded: g10.E10].
-6. **Contains**: U0655, mercy received and shown [disputed: g08.E70, g12.E33].
-7. **Books**: 2 John, Philemon.
+5. **Belongs to**: U0594, The grace of God [agreed]; U0655, Mercy (ἔλεος): received from the Lord, awaited and shown [disputed: g08.E70, g12.E33]; U0800, God the Father (ὁ θεὸς καὶ πατήρ): the Father of our Lord Jesus Christ, out of whom every fatherhood is named [recorded: g10.E10].
+6. **Contains**: U0655, Mercy (ἔλεος): received from the Lord, awaited and shown [disputed: g08.E70, g12.E33].
+7. **Books**: 2 John, Philemon
 8. **Merged records**: 2John.P3.concept.12 [g08.E70]; Phlm.P3.concept.17 [g10.E10].
 9. **Open disagreements**:
    - (a) Whether this is a concept or a fixed greeting formula, which the specification of meaning records as an expression. Both first-stage entries keep this open. For a concept: the 2 John record gives it content (two sources named with two παρά, a future indicative, the setting in truth and love), and the Philemon record notes that the letter returns to it at its opening and close and that the joint naming of the Father and the Lord as one source is its content (g08.E70; g10.E10). For an expression only: it is stated once in 2 John, in the greeting, and its places elsewhere are the greetings of other letters (g08.E70); the Philemon record's own note says "the formula itself is an expression, not a link", and whether the authors return to the idea and connect its occurrences beyond the formula is not shown (g10.E10).
@@ -32,9 +32,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: The elder writes to the chosen lady and her children, and the children of her chosen sister greet her, so that the addressees and the sender's community are named by their standing as chosen (2 John 1, 13).
 3. **Original terms**: ἐκλεκτός (eklektos, "chosen"); ἐκλεκτῇ κυρίᾳ (eklektē kyria, "to the chosen lady", 2 John 1); τῆς ἀδελφῆς σου τῆς ἐκλεκτῆς (tēs adelphēs sou tēs eklektēs, "of your chosen sister", 2 John 13).
 4. **Includes and excludes**: Includes the standing of the addressees and of the sender's community as chosen. Excludes a doctrine of decree, of which the letter says nothing; the identity of the lady (handed on, H-04); and the called (κλητοῖς, Jude 1), which names the called, not the chosen (g08.E71).
-5. **Belongs to**: U0557, God's chosen people: holy, beloved, faithful [disputed: g10.E18, g08.E71]; U0584, God's choosing and calling [one member: g09.8].
+5. **Belongs to**: U0557, God's people by his mercy and promise, not by descent: Abraham's children and seed, and Israel's names given [disputed: g10.E18, g08.E71]; U0584, The calling of God: his choosing and calling, by his purpose according to election [disputed: g09.8, g08.E71].
 6. **Contains**: None.
-7. **Books**: 2 John.
+7. **Books**: 2 John
 8. **Merged records**: 2John.P3.concept.13 [g08.E71].
 9. **Open disagreements**:
    - (a) Whether 2 John develops this idea or only names a standing at its two ends. The record says it does not develop it, and admits it as a concept because other Scripture takes up the chosen people (1 Pet 1:1; 2:9; 5:13; Deut 7:6). Kept as the record states it (g08.E71).
@@ -42,6 +42,7 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
    - (c) g08.E71 against g12.E41, the elect (U0862). g08 judged "same idea": ἐκλεκτός of the church and its members, and 2 Tim 2:10 διὰ τοὺς ἐκλεκτούς, ἵνα καὶ αὐτοὶ σωτηρίας τύχωσιν; Titus 1:1, the chosen as a name of God's people. g12 judged "related but distinct": the same adjective of believers (2 John 1, 13; 2 Tim 2:10); its doubt is that whether the chosen lady is a church or a person is open, and g08.E71 is the address of the letter.
    - (d) g08.E71 against g10.E18, God's chosen people: holy, beloved, faithful (U0557). g10 judged its own entry broader: chosen ones of God, holy and beloved, faithful brothers (Col 1:2; 3:12 ἐκλεκτοὶ τοῦ θεοῦ), of which the community's standing as chosen in 2 John 1, 13 is a part; its doubt is that the other member may judge it the same idea. g08 judged "related but distinct": the chosen as a name in both, but Col 3:12 joins it with holy and beloved and with the transfer of Israel's names to Gentile believers, which 2 John does not mention; its doubt is that it could be judged the same idea, since 2 John gives too little to decide.
    - (e) g09.8, God's choosing and calling (U0584), against g08.E71. g09 judged its own entry broader: g08.E71 is the standing of the addressees as chosen (2 John 1), contained in the choosing of 1 Thess 1:4 τὴν ἐκλογὴν ὑμῶν; its doubt is that g08.E71 rests on two uses of an adjective in a greeting and excludes any doctrine of decree, as does its own entry. g08 did not judge the pair: judged by that member only.
+   - (f) g08.E71 against g10.E15, God's purpose by election, before the ages (U0584). g08 judged "related but distinct": 2 John 1, 13, and its entry excludes a doctrine of decree; the other is God's purpose by election before the foundation of the world (Eph 1:4 ἐξελέξατο ἡμᾶς ἐν αὐτῷ πρὸ καταβολῆς κόσμου), the purpose behind the name, its own the name only; g08 recorded no doubt. g10 did not judge the pair: judged by that member only. Because g08 judged this pair of the two units otherwise than g09's "own is broader" in (e), the relation to U0584 is given above as disputed.
 
 ### U0646. Labour that may be in vain, and its full reward
 
@@ -51,7 +52,7 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 4. **Includes and excludes**: Includes the labour spent among believers; the danger of losing its fruit; the full reward given to those who do not leave the truth (2 John 8); the apostle's fear that his running and labour were in vain, and the Galatians' running well and being hindered (Gal 2:2; 4:11; 5:7); the apostles' toil that the tempter may empty and that proves not empty (1 Thess 2:1, 9; 3:5). Excludes payment for work in the literal sense, doubt of God's faithfulness, idleness, and toil for one's own gain (g08.E72; g09.25).
 5. **Belongs to**: None.
 6. **Contains**: None.
-7. **Books**: 2 John, Galatians, 1 Thessalonians.
+7. **Books**: 2 John, Galatians, 1 Thessalonians
 8. **Merged records**: 2John.P3.concept.14, Gal.P3.K035 [g08.E72]; 1Thess.P3.concept.35 [g09.25].
 9. **Open disagreements**: No disagreement on the merges. The 2 John record itself names Gal 4:11 as the same fear elsewhere (g08.E72). The sense of ἐπάθετε in Gal 3:4 ("suffered" or "experienced") is handed on (Gal.P3.H007) (g08.E72). Places that no record compiles: the reward (μισθός, μισθαποδοσία) in Hebrews 10:35; 11:6, 26 (g08.E72); and κενός of grace, preaching, faith and labour in 1 Cor 15:10, 14, 58 and 2 Cor 6:1, where the 1 Corinthians record of the resurrection names "the κενός frame" (g09.25).
 
@@ -61,9 +62,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: What the believers received from the apostles at the first, handed on from the Lord, by word and by letter, as the faith once for all delivered to the saints, which they are to hold, keep, stand in, build on and contend for, by which a brother's walk is measured, and from which some go ahead, depart or make shipwreck (2 John 5-6, 9; Jude 3, 20; 2 Thess 2:15; 3:6; 1 Cor 11:2, 23; 15:1-3; 1 Tim 1:19; 4:1; 6:12, 21).
 3. **Original terms**: ἀπ’ ἀρχῆς (ap’ archēs, "from the beginning"); ἀκούω (akouō, "to hear"); παραδίδωμι / παραλαμβάνω (paradidōmi / paralambanō, "hand on / receive"); παράδοσις (paradosis, "tradition, what is handed on"); κρατεῖτε / κατέχετε τὰς παραδόσεις (krateite / katechete tas paradoseis, "hold the traditions", 2 Thess 2:15; 1 Cor 11:2); εἴτε διὰ λόγου εἴτε δι’ ἐπιστολῆς (eite dia logou eite di’ epistolēs, "whether by word or by letter", 2 Thess 2:15); ἅπαξ (hapax, "once for all"); ἐπαγωνίζομαι (epagōnizomai, "to contend for", Jude 3); ἐποικοδομέω (epoikodomeō, "to build up on", Jude 20); ὁ προάγων (ho proagōn, "the one who goes ahead", 2 John 9); ἡ πίστις (hē pistis, "the faith", with the article, 1 Tim); οἱ λόγοι τῆς πίστεως (hoi logoi tēs pisteōs, "the words of the faith", 1 Tim 4:6); τὸ μυστήριον τῆς πίστεως (to mystērion tēs pisteōs, "the mystery of the faith", 1 Tim 3:9); περὶ τὴν πίστιν ἐναυάγησαν / ἠστόχησαν (peri tēn pistin enauagēsan / ēstochēsan, "made shipwreck / missed the mark concerning the faith", 1 Tim 1:19; 6:21).
 4. **Includes and excludes**: Includes the message and commandment received at the first hearing as the standard (2 John 5-6) and the contrast with the one who goes ahead (2 John 9); the faith as content handed over once to God's holy people, contended for and built on (Jude 3, 20); the tradition the apostles received from the Lord and handed on, in person and by letter, including the Lord's supper and the gospel of Christ's death and resurrection, which the church holds and by which a brother's walk is measured (2 Thess 2:5, 15; 3:6, 14, 17; 1 Cor 11:2, 23; 15:1-3); the faith in which Timothy is a true child, its words and mystery, and the verbs of keeping and of failure (1 Tim 1:2, 19; 3:9; 4:1, 6; 5:8, 12; 6:10, 12, 21). Excludes the absolute beginning (1 John 1:1; John 1:1), which 2 John does not name; faith as the act of trusting (g08.E73) and faith as a single virtue in lists (1 Tim 1:14; 2:15; 4:12; 6:11) or as trustworthiness (1 Tim 1:12; 3:11) (g11.014); human traditions in general, and teaching not "from us" (2 Thess 2:2) (g09.7.1.1).
-5. **Belongs to**: U0710, obedience to the gospel and to the apostles' word [recorded: g09.7.1.1]; U0551, faith: believing, and unbelief [recorded: g11.014].
-6. **Contains**: U0648, the teaching of the Christ [recorded: g08.E73]; U0658, falling away from the living God and from the faith [recorded: g11.014]; U0842, the mystery of the faith and of godliness [recorded: g11.014]; U0841, the good confession [recorded: g11.014].
-7. **Books**: 2 John, Jude, 2 Thessalonians, 1 Corinthians, 1 Timothy.
+5. **Belongs to**: U0710, Obedience to the gospel and to the apostles' word [recorded: g09.7.1.1]; U0551, Faith (πίστις), believing (πιστεύω), and unbelief [recorded: g11.014].
+6. **Contains**: U0648, The teaching of the Christ (ἡ διδαχὴ τοῦ Χριστοῦ) [recorded: g08.E73]; U0658, Falling away: departure from the living God and from the faith, after knowing the way [recorded: g11.014]; U0842, The mystery (τὸ μυστήριον) of the faith, of godliness [recorded: g11.014]; U0841, The good confession (ἡ καλὴ ὁμολογία) [recorded: g11.014].
+7. **Books**: 2 John, Jude, 2 Thessalonians, 1 Corinthians, 1 Timothy
 8. **Merged records**: 2John.P3.concept.15, Jude.P3.concept.4 [g08.E73]; 2Thess.P3.concept.16, 1Cor.P3.CON28 [g09.7.1.1]; 1Tim.con.8 [g11.014].
 9. **Open disagreements**:
    - (a) Whether the merge of the 2 John and Jude records holds (g08.E73). For: the 2 John record names Jude 3 and Gal 1:6-9 as the same idea elsewhere, and both texts set what was received at the first against those who depart from it or slip in (2 John 9; Jude 4). Against: in 2 John "from the beginning" is bound to the commandment of love (5-6), while Jude's "faith delivered" is the content of the faith.
@@ -79,9 +80,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: Whoever goes ahead and does not abide in the teaching of the Christ does not have God, whoever abides in the teaching has the Father and the Son, and one who comes without this teaching is not to be received (2 John 9-10).
 3. **Original terms**: διδαχή (didachē, "teaching"); φέρω (pherō, "to bring"); μένω ἐν (menō en, "to abide in"); προάγω (proagō, "to go ahead").
 4. **Includes and excludes**: Includes the teaching abided in or left, brought or not brought, with the confession of 2 John 7 as its content. Excludes teaching in general and any other teaching.
-5. **Belongs to**: U0647, the faith once delivered: what was received from the beginning, handed on and held [recorded: g08.E74].
+5. **Belongs to**: U0647, The faith once delivered: what was received from the beginning, handed on and held [recorded: g08.E74].
 6. **Contains**: None.
-7. **Books**: 2 John.
+7. **Books**: 2 John
 8. **Merged records**: 2John.P3.concept.09 [g08.E74].
 9. **Open disagreements**:
    - (a) The genitive τοῦ Χριστοῦ, the teaching given by Christ or the teaching about him, is undecided (2 John H-07; ws.12) (g08.E74).
@@ -95,7 +96,7 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 4. **Includes and excludes**: Includes testimony borne about a person's walk and love by those who have seen it, by all, by the truth and by the elder; the attestation that the testimony is true; the commendation of a man by witness. Excludes witness in a court of law and testimony about doctrine. Lies near but outside: the testimony concerning the Son (U0578, g08.E59), related and not merged.
 5. **Belongs to**: None.
 6. **Contains**: None.
-7. **Books**: 3 John.
+7. **Books**: 3 John
 8. **Merged records**: 3John.P3.concept.02 [g08.E75].
 9. **Open disagreements**: Whether this is one concept with God's attestation of the elders in Hebrews 11 (ἐμαρτυρήθησαν, 11:2, 4-5, 39, inside g08.E40, now in U0551), which also names persons attested. No record joins them, and the member did not merge them; recorded for the council (g08.E75).
 
@@ -105,9 +106,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: The brothers went out for the sake of the Name, taking nothing from the Gentiles, and are therefore to be sent on worthily of God (3 John 7).
 3. **Original terms**: ὄνομα (onoma, "name"; the Name, standing for the person as made known).
 4. **Includes and excludes**: Includes going out on behalf of the Name. Excludes a person's own name (3 John 15) and any formula use of a name.
-5. **Belongs to**: U0869, the name of Jesus [agreed].
+5. **Belongs to**: U0869, The name of Jesus (τὸ ὄνομα Ἰησοῦ Χριστοῦ) [agreed].
 6. **Contains**: None.
-7. **Books**: 3 John.
+7. **Books**: 3 John
 8. **Merged records**: 3John.P3.concept.04 [g08.E76].
 9. **Open disagreements**:
    - (a) Whose name it is (3 John H-04) (g08.E76). The agreed relation to U0869 (the name of Jesus) bears on this matter but the 3 John record does not settle it.
@@ -118,10 +119,10 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 1. **Name**: ὁ φιλοπρωτεύων αὐτῶν Διοτρέφης, Diotrephes, who loveth to have the preeminence among them (3 John 9).
 2. **Description**: Diotrephes, who loves the first place among them, does not receive the elder, speaks against him with evil words, does not receive the brothers, hinders those who would and casts them out of the church (3 John 9-10).
 3. **Original terms**: φιλοπρωτεύω (philoprōteuō, "to love to be first"); ἐπιδέχομαι (epidechomai, "to receive"); φλυαρέω (phlyareō, "to talk nonsense against").
-4. **Includes and excludes**: Includes the desire to be first among believers and the works it yields in rising order. Excludes leadership as such and the elder's own authority. Related by its opposite: seeming to be something (Gal 2:6; 6:3), in U0545, boasting and seeming to be something (g08.E108).
+4. **Includes and excludes**: Includes the desire to be first among believers and the works it yields in rising order. Excludes leadership as such and the elder's own authority. Related by its opposite: seeming to be something (Gal 2:6; 6:3), in U0545, Boasting: in the Lord, in the cross and in weakness, against boasting in the flesh (g08.E108).
 5. **Belongs to**: None.
-6. **Contains**: U0652, expulsion from the assembly [recorded: g08.E77].
-7. **Books**: 3 John.
+6. **Contains**: U0652, Expulsion from the assembly [recorded: g08.E77].
+7. **Books**: 3 John
 8. **Merged records**: 3John.P3.concept.07 [g08.E77].
 9. **Open disagreements**: None recorded.
 
@@ -131,9 +132,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: Diotrephes casts out of the church those who would receive the brothers, the last and gravest of his works (3 John 10).
 3. **Original terms**: ἐκβάλλω (ekballō, "to cast out"); ἐκκλησία (ekklēsia, "assembly, church").
 4. **Includes and excludes**: Includes casting out of the assembly, here done wrongly. Excludes rightful discipline, which 3 John does not describe, and refusal of hospitality alone. Related, not merged: the casting out that Scripture commands in Gal 4:30 (Ἔκβαλε τὴν παιδίσκην, from Gen 21:10), inside g08.E46 (U0547) and g08.E97 (U0668).
-5. **Belongs to**: U0651, love of the first place [recorded: g08.E78].
+5. **Belongs to**: U0651, Love of the first place (φιλοπρωτεύω) [recorded: g08.E78].
 6. **Contains**: None.
-7. **Books**: 3 John.
+7. **Books**: 3 John
 8. **Merged records**: 3John.P3.concept.14 [g08.E78].
 9. **Open disagreements**: None recorded.
 
@@ -143,9 +144,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: Those who belong to the Lord and do the will of God are named and treated as one family, brothers, sisters, mothers, children and friends, with the claims of kinship on one another not by natural descent: Jesus names those who do the Father's will his brother, sister and mother, the apostles are to the church as nurse and father, and the church is God's household (3 John 3-5, 10, 15; 1 Thess 1:1, 4; 2:7, 11, 17; Phlm 7, 16, 20; Matt 12:46-50; 23:8; 28:10; Mark 3:31-35; 10:29-30; 1 Tim 3:15; 5:1-2).
 3. **Original terms**: ἀδελφός / ἀδελφή (adelphos / adelphē, "brother / sister"); ἀδελφέ (adelphe, "brother", vocative, Phlm 7, 20); τέκνον (teknon, "child", 3 John 4); φίλος (philos, "friend", 3 John 15); ἀγαπητός (agapētos, "beloved"); ἀδελφοὶ ἠγαπημένοι ὑπὸ θεοῦ (adelphoi ēgapēmenoi hypo theou, "brothers beloved by God", 1 Thess 1:4); ἐκκλησία ἐν θεῷ πατρί (ekklēsia en theō patri, "church in God the Father", 1 Thess 1:1); τροφός (trophos, "nurse", 1 Thess 2:7); ὡς πατὴρ τέκνα (hōs patēr tekna, "as a father his children", 1 Thess 2:11); ἀπορφανισθέντες (aporphanisthentes, "made orphans", 1 Thess 2:17); ἡ μήτηρ μου καὶ οἱ ἀδελφοί μου (hē mētēr mou kai hoi adelphoi mou, "my mother and my brothers", Matt 12:49); πάντες δὲ ὑμεῖς ἀδελφοί ἐστε (pantes de hymeis adelphoi este, "you are all brothers", Matt 23:8); ἀδελφός μου καὶ ἀδελφὴ καὶ μήτηρ (adelphos mou kai adelphē kai mētēr, "my brother and sister and mother", Mark 3:35); οἶκος θεοῦ (oikos theou, "household of God", 1 Tim 3:15); ἐκκλησία θεοῦ ζῶντος (ekklēsia theou zōntos, "church of the living God", 1 Tim 3:15); ἐν κυρίῳ (en kyriō, "in the Lord", Phlm 16).
 4. **Includes and excludes**: Includes the designation of believers by kinship and friendship and the duties drawn from it, the brothers who are strangers showing that the kinship does not rest on acquaintance (3 John 5); the apostles as nurse, father and bereaved kin (1 Thess 2:7, 11, 17); every believer named by kinship in Philemon and the appeal that turns on it (Phlm 7, 16, 20); the new family of those who do God's will, the hundredfold with persecutions, and the cost of broken families (Mark 3:31-35; 10:29-30; 13:12); the church as God's household, ordered like a household, its members treated as fathers, mothers, brothers and sisters (1 Tim 3:15; 5:1-2; 6:2). Excludes natural kinship as the ground; "brothers" as a title of office (g08.E79); rejection of natural family as such, since Matt 15:4-6 and 19:19 uphold honour of parents (g10.E103); the brotherhood of Israel by descent, except as a related idea (g10.E103); the temple building, and the household as an image only (1 Timothy argues from it, 3:5) (g11.068).
-5. **Belongs to**: U0823, righteousness and doing the will of the Father [recorded: g10.E103].
-6. **Contains**: U0791, brotherhood in the Lord across the bond of slavery [recorded: g10.E103]; U0857, honour [recorded: g11.068].
-7. **Books**: 3 John, 1 Thessalonians, Philemon, Matthew, Mark, 1 Timothy.
+5. **Belongs to**: U0823, Except your righteousness shall exceed the righteousness of the scribes (ἐὰν μὴ περισσεύσῃ ὑμῶν ἡ δικαιοσύνη); he that doeth the will of my Father (ὁ ποιῶν τὸ θέλημα τοῦ πατρός μου) [recorded: g10.E103].
+6. **Contains**: U0791, Not now as a servant, but above a servant, a brother beloved (οὐκέτι ὡς δοῦλον ἀλλὰ ὑπὲρ δοῦλον, ἀδελφὸν ἀγαπητόν) [recorded: g10.E103]; U0857, Honour (τιμή) [recorded: g11.068].
+7. **Books**: 3 John, 1 Thessalonians, Philemon, Matthew, Mark, 1 Timothy
 8. **Merged records**: 3John.P3.concept.13 [g08.E79]; 1Thess.P3.concept.39 [g09.28]; Phlm.P3.concept.04, Matt.P3.concept.30 [g10.E103]; Mark.P3.concept.family, 1Tim.con.3 [g11.068].
 9. **Open disagreements**:
    - (a) Whether 3 John's naming of believers is a concept or the titles only: the record rests on the titles 3John.P3.title.03-05 (g08.E79).
@@ -163,7 +164,7 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 4. **Includes and excludes**: Includes God's keeping of his people, the angels' failure to keep their position and God's keeping of them in custody, the darkness kept, the readers' keeping of themselves, and God's power to guard them; the readers' keeping stands between God's keeping at the start and at the end. Excludes keeping commandments or traditions (U0599, g08.E08), which Jude does not speak of. Related, not merged: God able to keep (U0659, g08.E85); the angels kept for judgement (U0635, g08.E55); darkness kept for ever (U0637, g08.E57).
 5. **Belongs to**: None.
 6. **Contains**: None.
-7. **Books**: Jude.
+7. **Books**: Jude
 8. **Merged records**: Jude.P3.concept.1 [g08.E80].
 9. **Open disagreements**: None recorded. 1 John 5:18 (ὁ γεννηθεὶς ἐκ τοῦ θεοῦ τηρεῖ αὐτόν) names a keeping of the begotten inside g08.E43 (U0536); no record joins the two (g08.E80).
 
@@ -173,9 +174,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: Mercy comes from God the Father and Christ Jesus our Lord and is wished to believers; they await the mercy of the Lord Jesus Christ to eternal life, it is prayed for Onesiphorus' household, and for him to find it on that day, and they must show mercy to some who waver and to others with fear (Jude 2, 21-23; 2 Tim 1:2, 16, 18).
 3. **Original terms**: ἔλεος (eleos, "mercy"); ἐλεάω (eleaō, "to show mercy", Jude 22-23); διακρίνομαι (diakrinomai, "to waver" or "to dispute", Jude 22, handed on H-Jude-07); προσδεχόμενοι τὸ ἔλεος τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ (prosdechomenoi to eleos tou kyriou hēmōn Iēsou Christou, "awaiting the mercy of our Lord Jesus Christ", Jude 21); εὑρεῖν ἔλεος παρὰ κυρίου ἐν ἐκείνῃ τῇ ἡμέρᾳ (heurein eleos para kyriou en ekeinē tē hēmera, "to find mercy from the Lord on that day", 2 Tim 1:18).
 4. **Includes and excludes**: Includes mercy received (Jude 2; the greeting of 2 Tim 1:2), awaited (Jude 21), prayed for the household of Onesiphorus and for him on that day (2 Tim 1:16, 18), and shown (Jude 22-23); the 2 Timothy record joins Ps 62:13 LXX, where the Lord's mercy stands with his repaying according to works. Excludes mercy to the ungodly as such, on whom Jude pronounces woe (11) (g08.E81); human pity (g12.E33). Near it: God saved us "according to his mercy" (Titus 3:5), merged by g12 into g12.E36 (U0594). Hebrews 4:16 (ἵνα λάβωμεν ἔλεος) and 2:17 (ἐλεήμων ... ἀρχιερεύς) name mercy inside g08.E115 (U0097) and g08.E121 (U0684); no Hebrews record compiles it (g08.E81). The Jude record also lists 2 John among its books through g08.E70, which is now in U0644 (g08.E81).
-5. **Belongs to**: U0522, the mercy of God, and mercy shown [disputed: g07.E12, g08.E81]; U0644, grace and peace (and mercy) from God the Father and from the Lord Jesus Christ [disputed: g08.E70, g12.E33].
-6. **Contains**: U0656, snatching from the fire [recorded: g08.E81]; U0657, hatred of the garment spotted by the flesh [recorded: g08.E81]; U0644, grace and peace (and mercy) from God the Father and from the Lord Jesus Christ [disputed: g08.E81, g12.E33, g08.E70].
-7. **Books**: Jude, 2 Timothy.
+5. **Belongs to**: U0522, The mercy of God, and mercy shown [disputed: g07.E12, g08.E81]; U0644, Grace and peace (and mercy) from God the Father and from the Lord Jesus Christ [disputed: g08.E70, g12.E33].
+6. **Contains**: U0656, Snatching from the fire [recorded: g08.E81]; U0657, Hatred of the garment spotted by the flesh [recorded: g08.E81]; U0644, Grace and peace (and mercy) from God the Father and from the Lord Jesus Christ [disputed: g08.E81, g12.E33, g08.E70].
+7. **Books**: Jude, 2 Timothy
 8. **Merged records**: Jude.P3.concept.3 [g08.E81]; 2Tim.P3.CN33 [g12.E33].
 9. **Open disagreements**:
    - (a) The sense of διακρινομένους (Jude 22) and whether Jude 22-23 names three groups or two are handed on (H-Jude-07; H-Jude-08) (g08.E81).
@@ -190,9 +191,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: The readers are to save some, snatching them out of the fire, as the LORD's brand was plucked from the fire (Jude 23; Zech 3:2).
 3. **Original terms**: σῴζω (sōzō, "to save"); ἁρπάζω (harpazō, "to snatch"); πῦρ (pyr, "fire").
 4. **Includes and excludes**: Includes the readers' saving act, its urgency, and the fire as the eternal fire of Jude 7. Excludes saving as God's own act (Jude 5, 25), which the readers' act serves.
-5. **Belongs to**: U0655, mercy received and shown [recorded: g08.E82].
+5. **Belongs to**: U0655, Mercy (ἔλεος): received from the Lord, awaited and shown [recorded: g08.E82].
 6. **Contains**: None.
-7. **Books**: Jude.
+7. **Books**: Jude
 8. **Merged records**: Jude.P3.concept.25 [g08.E82].
 9. **Open disagreements**: None recorded.
 
@@ -202,9 +203,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: Mercy is to be shown with fear, hating even the garment spotted by the flesh, the stain that answers the defiling of the flesh and stands against the blameless whom God presents (Jude 23; 8, 24).
 3. **Original terms**: μισέω (miseō, "to hate"); σπιλόω (spiloō, "to stain"); χιτών (chitōn, "tunic, garment"); ἐν φόβῳ (en phobō, "with fear").
 4. **Includes and excludes**: Includes the fear with which mercy is shown and the hatred of the stained garment. Excludes hatred of the persons shown mercy.
-5. **Belongs to**: U0655, mercy received and shown [recorded: g08.E83].
+5. **Belongs to**: U0655, Mercy (ἔλεος): received from the Lord, awaited and shown [recorded: g08.E83].
 6. **Contains**: None.
-7. **Books**: Jude.
+7. **Books**: Jude
 8. **Merged records**: Jude.P3.concept.26 [g08.E83].
 9. **Open disagreements**: Whether this is a concept. Its place elsewhere (Zech 3:3-4) is an observation only, not a link; within Jude the book returns to defilement and blamelessness (σάρκα μιαίνουσιν 8; σπιλάδες 12; ἀμώμους 24), which is the basis on which it is kept. Kept open (g08.E83).
 
@@ -214,9 +215,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: Those who have received God's word and gifts, have known the way of righteousness or have held the faith may turn away from it, by unbelief, wilful sin, neglect, refusal of him who speaks, other teaching, deceiving spirits or the love of money, and are worse off than before, with no renewal to repentance and no sacrifice for sins but judgement (Heb 2:1-3; 3:12-19; 6:4-8; 10:26-31, 39; 12:16-17, 25; 2 Pet 2:20-22; 1 Tim 1:6, 19; 4:1; 5:15; 6:10, 21).
 3. **Original terms**: ἀφίστημι ἀπό / ἀφίστημι τῆς πίστεως (aphistēmi apo / aphistēmi tēs pisteōs, "to fall away from / depart from the faith"); παραπίπτω (parapiptō, "to fall away", Heb 6:6); ἑκουσίως ἁμαρτάνειν (hekousiōs hamartanein, "to sin wilfully", Heb 10:26); ὑποστολὴ εἰς ἀπώλειαν (hypostolē eis apōleian, "shrinking back unto perdition", Heb 10:39); παραιτέομαι (paraiteomai, "to refuse", Heb 12:25); ἀμελέω (ameleō, "to neglect", Heb 2:3); ὑποστρέψαι (hypostrepsai, "to turn back", 2 Pet 2:21); ἐμπλακέντες (emplakentes, "entangled", 2 Pet 2:20); τὰ ἔσχατα χείρονα τῶν πρώτων (ta eschata cheirona tōn prōtōn, "the last things worse than the first", 2 Pet 2:20); ἐκτρέπω (ektrepō, "to turn aside"); ἀστοχέω (astocheō, "to miss the mark"); ναυαγέω (nauageō, "to make shipwreck"); ἀποπλανάω (apoplanaō, "to wander away", 1 Tim 6:10).
 4. **Includes and excludes**: Includes the turning away after receiving the word and gifts, the impossibility of renewal and the judgement it meets, and the five warnings of Hebrews that set the hearers beside an earlier generation by the argument from lesser to greater, the wilderness generation among them (Heb 3:16-19) (g08.E84); those who escaped the world's defilements through the knowledge of the Lord and are entangled and overcome again, like the dog returning to its vomit (2 Pet 2:20-22, with Prov 26:11) (g09.35.2); the departures named in 1 Timothy's present and as foretold "in later times" (4:1), with their causes: the other teaching, the thrusting away of conscience, deceiving spirits, Satan, the love of money (g11.015). Excludes sins of ignorance (Heb 5:2; 9:7), weakness with which the high priest sympathizes (4:15), and the dullness of 5:11, a step toward it but not yet falling away (6:9) (g08.E84); stumbling in the course of growth, which 2 Peter calls forgetting (1:9) (g09.35.2); unbelief that never held the faith (1 Tim 1:13 ἐν ἀπιστίᾳ) (g11.015). The Hebrews record also lists Jude among its books through g08.E54, which is now in U0063 (g08.E84).
-5. **Belongs to**: U0734, escape from the corruption that is in the world through desire [recorded: g09.35.2]; U0647, the faith once delivered: what was received from the beginning, handed on and held [recorded: g11.015].
-6. **Contains**: U0063, a people saved and then destroyed for unbelief [recorded: g08.E84].
-7. **Books**: Hebrews, 2 Peter, 1 Timothy.
+5. **Belongs to**: U0734, Escaping the corruption that is in the world through desire (ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς) [recorded: g09.35.2]; U0647, The faith once delivered: what was received from the beginning, handed on and held [recorded: g11.015].
+6. **Contains**: U0063, The oath, the forty years and the death of the unbelieving generation [recorded: g08.E84].
+7. **Books**: Hebrews, 2 Peter, 1 Timothy
 8. **Merged records**: Heb.P3.C.023 [g08.E84]; 2Pet.P3.concept.20 [g09.35.2]; 1Tim.con.9 [g11.015].
 9. **Open disagreements**:
    - (a) The meaning of Heb 6:4-6 is handed on (Heb.P3.H.005) (g08.E84).
@@ -232,7 +233,7 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 4. **Includes and excludes**: Includes God's power to guard and present blameless, God as the only Saviour through Jesus Christ, the ascription of glory, and the shared salvation (3) as his work. Excludes the readers' own keeping (21), which is U0654. Related, not merged: salvation in Hebrews (U0550, g08.E133) and God is one (U0125, g08.E105).
 5. **Belongs to**: None.
 6. **Contains**: None.
-7. **Books**: Jude.
+7. **Books**: Jude
 8. **Merged records**: Jude.P3.concept.27 [g08.E85].
 9. **Open disagreements**:
    - (a) Whether this is narrower than keeping and being kept (U0654). For: the Jude record calls it "God's keeping at the close". Against: it compiles it apart and gives it more than keeping (the only Saviour, the doxology). Kept apart (g08.E85).
@@ -246,9 +247,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: God disclosed Jesus Christ to Paul and revealed his Son in him as the source of his gospel, directed his journey by revelation, and revealed the coming faith at its time (Gal 1:12, 16; 2:2; 3:23).
 3. **Original terms**: ἀποκάλυψις (apokalypsis, "uncovering, revelation"); ἀποκαλύπτω (apokalyptō, "to reveal").
 4. **Includes and excludes**: Includes God's disclosing of Christ to and in Paul, the revelation that directed his going up, and the revealing of faith in history. Excludes human discovery, tradition received from men or teaching (1:12), and a vision without disclosed content. Related, not merged: the manifestation of the Son in 1 John (U0542, g08.E02) and God who speaks in Hebrews (U0680, g08.E111), which name God's making known by other verbs; no record joins them.
-5. **Belongs to**: U0352, the word of the Lord: the gospel [recorded: g08.E87].
+5. **Belongs to**: U0352, The word of YHWH, the word of God: the gospel [recorded: g08.E87].
 6. **Contains**: None.
-7. **Books**: Galatians.
+7. **Books**: Galatians
 8. **Merged records**: Gal.P3.K002 [g08.E87].
 9. **Open disagreements**: None recorded.
 
@@ -258,9 +259,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: Paul is an apostle sent not from men nor through man but through Jesus Christ and God the Father, set apart from his mother's womb and called by grace to preach the Son among the nations, as Peter was entrusted with the circumcised, and the grace God gave him makes him apostle, minister and steward to the nations, unto obedience of faith among them, to make known the mystery and the riches of Christ and to bring the word of God to fullness, in which service he is a slave of Christ, suffers and is bound for the Gentiles and for the church (Gal 1:1, 10, 15-17; 2:7-9; Rom 1:5; 15:15-21; Eph 3:1-13; 6:19-20; Col 1:23-29; 4:3).
 3. **Original terms**: ἀπόστολος (apostolos, "one sent, apostle"); ἀποστολή (apostolē, "apostleship"); ἀφορίζω (aphorizō, "to set apart", Gal 1:15); καλέω (kaleō, "to call"); Χριστοῦ δοῦλος (Christou doulos, "slave of Christ", Gal 1:10); εἰς ὑπακοὴν πίστεως ἐν πᾶσιν τοῖς ἔθνεσιν (eis hypakoēn pisteōs en pasin tois ethnesin, "unto obedience of faith among all the nations", Rom 1:5); διὰ τὴν χάριν τὴν δοθεῖσάν μοι (dia tēn charin tēn dotheisan moi, "because of the grace given to me", Rom 15:15); λειτουργὸς Χριστοῦ Ἰησοῦ εἰς τὰ ἔθνη (leitourgos Christou Iēsou eis ta ethnē, "minister of Christ Jesus to the nations", Rom 15:16); ἡ οἰκονομία τῆς χάριτος τοῦ θεοῦ τῆς δοθείσης μοι εἰς ὑμᾶς (hē oikonomia tēs charitos tou theou tēs dotheisēs moi eis hymas, "the stewardship of God's grace given to me for you", Eph 3:2); ἡ οἰκονομία τοῦ θεοῦ ἡ δοθεῖσά μοι εἰς ὑμᾶς (Col 1:25); διάκονος (diakonos, "minister, servant"); ὁ δέσμιος τοῦ Χριστοῦ Ἰησοῦ ὑπὲρ ὑμῶν τῶν ἐθνῶν (ho desmios tou Christou Iēsou hyper hymōn tōn ethnōn, "the prisoner of Christ Jesus for you Gentiles", Eph 3:1); ἀνταναπληρῶ τὰ ὑστερήματα τῶν θλίψεων τοῦ Χριστοῦ (antanaplērō ta hysterēmata tōn thlipseōn tou Christou, "I fill up that which is lacking of the afflictions of Christ", Col 1:24); πρεσβεύω ἐν ἁλύσει (presbeuō en halysei, "I am an ambassador in a chain", Eph 6:20).
 4. **Includes and excludes**: Includes the sending by Christ and the Father, the call from the womb, the commission to the nations parallel to Peter's, the grace given for it, and the standing as Christ's slave (g08.E88); Paul's priestly service offering the nations to God (Rom 15:16); preachers sent so that men may hear and believe (Rom 10:14-15); Paul as the least of the saints (Eph 3:8); his rejoicing in sufferings for the body (Col 1:24); his toil by Christ's power (Col 1:29); his asking for boldness (Eph 6:19-20) (g10.E44). Excludes an office conferred by churches or by the Jerusalem leaders, and the apostleship of others as the source of Paul's gospel (g08.E88); obedience as works of law (Rom 3:20); Paul's office as his own achievement or by his own strength; his sufferings as defeat (Eph 3:13); any lack in Christ's reconciling death (Col 1:22) (g10.E44). Related, not merged: Hebrews 3:1, which calls Jesus τὸν ἀπόστολον καὶ ἀρχιερέα τῆς ὁμολογίας ἡμῶν, inside g08.E115 (U0097); the sending of the Son (U0675, g08.E104); and the words spoken beforehand by the apostles (Jude 17, inside g08.E25, U0611) (g08.E88).
-5. **Belongs to**: U0672, Jew and Gentile one people in Christ [recorded: g10.E44].
-6. **Contains**: U0790, bonds for Christ and the gospel, and the gospel's advance through them [recorded: g10.E44].
-7. **Books**: Galatians, Romans, Ephesians, Colossians.
+5. **Belongs to**: U0672, Jew and Gentile one people in Christ: the two made one, no distinction [recorded: g10.E44].
+6. **Contains**: U0790, My bonds in Christ (οἱ δεσμοί μου ἐν Χριστῷ): imprisonment for Christ and the gospel, and the gospel's advance through it [recorded: g10.E44].
+7. **Books**: Galatians, Romans, Ephesians, Colossians
 8. **Merged records**: Gal.P3.K003 [g08.E88]; Rom.P3.concept.15, Eph.P3.C031, Col.concept.21 [g10.E44].
 9. **Open disagreements**: No disagreement on the merges within g10.E44: Eph 3:2 and Col 1:25 have the same wording, and Rom 15:15-16 the same "grace given to me" for the nations; Eph.C031 names Rom 1:5, 11:13 and 15:15-16 (g10.E44). The sense of Col 1:24 ("that which is lacking of the afflictions of Christ") is handed on (Col.ws.8, Col.ho.4) and not decided here (g10.E44).
 
@@ -270,9 +271,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: God declares righteous, and counts righteous, the one who believes, not by works of the law but through faith in Christ, as Abraham believed God and it was reckoned to him for righteousness, so that the righteousness is from God and rests on faith and not on one's own righteousness from the law, and by the Spirit from faith believers await the hope of righteousness (Gal 2:16; 3:6, 11, 24; 5:5; Rom 3:28; 4:5; Phil 3:9).
 3. **Original terms**: δικαιόω (dikaioō, "to justify, declare or count righteous"); δικαιοσύνη (dikaiosynē, "righteousness"); δίκαιος (dikaios, "righteous"); λογίζομαι εἰς δικαιοσύνην (logizomai eis dikaiosynēn, "to reckon for righteousness"); ἐλπὶς δικαιοσύνης (elpis dikaiosynēs, "hope of righteousness", Gal 5:5); χωρὶς ἔργων νόμου (chōris ergōn nomou, "apart from works of law", Rom 3:28); ἐκ πίστεως (ek pisteōs, "from faith"); ἡ ἐκ θεοῦ δικαιοσύνη ἐπὶ τῇ πίστει (hē ek theou dikaiosynē epi tē pistei, "the righteousness from God on the basis of faith", Phil 3:9); ἐμὴ δικαιοσύνη ἡ ἐκ νόμου (emē dikaiosynē hē ek nomou, "my own righteousness from the law", Phil 3:9); διὰ πίστεως Χριστοῦ (dia pisteōs Christou, "through faith of / in Christ", Gal 2:16; Rom 3:22; Phil 3:9).
 4. **Includes and excludes**: Includes God's declaring a person righteous before him; righteousness reckoned to faith, as to Abraham (Gal 3:6; Rom 4); the justification of Jew and Gentile alike; the hope of righteousness awaited (Gal 5:5) (g08.E89); the believer counted righteous by grace, boasting excluded (Rom 3:27); Paul's letting go of his own righteousness in the law to be found in Christ (Phil 3:6-9); the fruit of righteousness through Jesus Christ (Phil 1:11) (g10.E02). Excludes righteousness produced by doing the law, moral improvement as the ground of standing, and justification by the law, which Galatians denies (g08.E89); a faith without obedience (Rom 6:1-2; 1:5); justification by hearing the law without doing it (Rom 2:13, which states the standard of judgement); the law's righteousness as worthless in itself as a measure, since Paul was blameless by it (Phil 3:6) (g10.E02). Lies near: salvation by grace not from works (U0594, g10.E09), which Ephesians states with σῴζω, not δικαιόω (g10.E02); righteousness by faith named in Hebrews (11:7 τῆς κατὰ πίστιν δικαιοσύνης; 10:38), inside g08.E40 (U0551) (g08.E89).
-5. **Belongs to**: U0771, the righteousness of God [disputed: g10.E02, g08.E89]; U0551, faith: believing, and unbelief [disputed: g10.E02, g08.E40]; U0552, justified: declared righteous by God [disputed: g10.E02, g07.E61].
-6. **Contains**: U0028, faith counted as righteousness, and obedience [disputed: g10.E02, g01-029].
-7. **Books**: Galatians, Romans, Philippians.
+5. **Belongs to**: U0771, The righteousness of God (δικαιοσύνη θεοῦ) revealed in the gospel [disputed: g10.E02, g08.E89]; U0551, Faith (πίστις), believing (πιστεύω), and unbelief [disputed: g10.E02, g08.E40]; U0552, Justified: declared righteous by God [disputed: g10.E02, g07.E61].
+6. **Contains**: U0028, Faith counted as righteousness, and obedience [disputed: g10.E02, g01-029].
+7. **Books**: Galatians, Romans, Philippians
 8. **Merged records**: Gal.P3.K005 [g08.E89]; Rom.P3.concept.02, Phil.P3.C.011 [g10.E02].
 9. **Open disagreements**:
    - (a) The hope of righteousness (Gal 5:5), which the Galatians record names as a narrower concept it contains, is not compiled as a record; it is left inside this entry (g08.E89).
@@ -284,6 +285,8 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
    - (g) g10.E02 against g08.E40, faith (U0551). g10 judged its own entry narrower: g08.E40 is faith as a whole (believing God as Abraham did, the righteous living by faith, faith receiving the Spirit and the promise, working through love and enduring; Gal 3:6-14; 5:6; Heb 11:1, 6), and g10.E02 is one form of it (Rom 4:5 λογίζεται ἡ πίστις αὐτοῦ εἰς δικαιοσύνην); its doubt is that whether it is narrower than faith or than justification, or both, is a placement question. g08 judged "related but distinct": the other's concept is justification by faith, which is g08.E89 (in this unit), and faith itself is wider.
    - (h) g10.E02 against g01-029, faith counted as righteousness, and obedience (U0028). g10 judged its own entry broader: it contains Abraham's faith reckoned as righteousness (Rom 4:3, 9, 22, quoting LXX Gen 15:6 ἐπίστευσεν Αβραμ τῷ θεῷ καὶ ἐλογίσθη αὐτῷ εἰς δικαιοσύνην for וְהֶאֱמִן בַּיהוָה וַיַּחְשְׁבֶהָ לּוֹ צְדָקָה), and Rom 4:23-24 says the words were written also for us; what Abram's first hearers could understand is kept in g01-029, Romans' disclosure apart; its doubt is that g01-029 joins to the reckoning Abraham's obedience (Gen 22:16-18; 26:5 עֵקֶב אֲשֶׁר שָׁמַע אַבְרָהָם בְּקֹלִי), which Romans sets aside (4:2-6) and James takes up (2:21-23). g01 judged "related but distinct": Rom 4:3, 9, 22 quote Gen 15:6 within the righteousness counted apart from works of law, of which Abraham is the proof; its doubt is that g10 may judge g01-029 one strand of g10.E02.
    - (i) g08.E89 against g10.E01, the righteousness of God (U0771). g08 judged "related but distinct": Gal 2:21 εἰ γὰρ διὰ νόμου δικαιοσύνη; the other is God's own righteousness (Rom 1:17; 3:21-26), by which he is just and justifies, the own the justification of man. g10 did not judge the pair: judged by that member only. g10.E02's own Belongs to field places the Romans record beneath g10.E01 (U0771); the relation is therefore given above as disputed.
+   - (j) g10.E02 against g07.E60, faith that saves, shown in what it does (U0551). g07 judged "related but distinct": Rom 3:28 λογιζόμεθα γὰρ δικαιοῦσθαι πίστει ἄνθρωπον χωρὶς ἔργων νόμου and Jas 2:24 ὁρᾶτε ὅτι ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον use the same terms with opposed wording; g10.E02 is righteousness by faith apart from works of law, g07.E60 faith that saves shown in works; its doubt is that the relation between Rom 3:28 and Jas 2:24 is a disputed question to be kept open, not decided by the register. g10 did not judge the pair: judged by that member only. With (g), this is why U0551 is named in field 5 as disputed.
+   - (k) g08.E89 against g01-029, faith counted as righteousness, and obedience (U0028). Both members judged "related but distinct". g08: Gal 3:6 quotes Gen 15:6 (וַיַּחְשְׁבֶהָ לּוֹ צְדָקָה); the text is the same, but g01-029 joins faith and obedience in Genesis, which Galatians reads without the obedience (and James with it); g08 recorded no doubt. g01: Gal 3:6 quotes Gen 15:6 within justification by faith and not by works of the law; g08.E89 is justification before God, and Abraham's faith is its proof; its doubt is that g08 may judge g01-029 one strand of g08.E89. With (h), this is why U0028 is named in field 6 as disputed.
 
 ### U0663. The law (ὁ νόμος): its purpose, its period, its weakness and its fulfilment
 
@@ -292,8 +295,8 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 3. **Original terms**: νόμος (nomos, "law"); ὑπὸ νόμον (hypo nomon, "under law"); ἡ κατάρα τοῦ νόμου (hē katara tou nomou, "the curse of the law", Gal 3:13); παιδαγωγός (paidagōgos, "guardian, custodian", Gal 3:24); προσετέθη (prosetethē, "it was added", Gal 3:19); ὅλος ὁ νόμος (holos ho nomos, "the whole law", Gal 5:3); ἐπίγνωσις ἁμαρτίας (epignōsis hamartias, "knowledge of sin", Rom 3:20); νόμον ἱστάνομεν (nomon histanomen, "we establish the law", Rom 3:31); ὁ νόμος ἅγιος (ho nomos hagios, "the law is holy", Rom 7:12); τὸ ἀδύνατον τοῦ νόμου (to adynaton tou nomou, "what the law could not do", Rom 8:3); τέλος νόμου Χριστός (telos nomou Christos, "Christ is the end of the law", Rom 10:4); πλήρωμα νόμου ἡ ἀγάπη (plērōma nomou hē agapē, "love is the fulfilment of the law", Rom 13:10).
 4. **Includes and excludes**: Includes the law given at Sinai through angels by a mediator, its curse, its purpose and its time until the seed, its role as custodian, its inability to give life, being under it, the whole law fulfilled in love, and the law that itself tells of the two sons (Gal 4:21) (g08.E90); every stage at which Romans returns to the law and answers its misunderstanding with μὴ γένοιτο (g10.E20). Excludes the law as against God's promises (denied, Gal 3:21), the law as the ground of justification, and the law of Christ (Gal 6:2), which is related but distinct (g08.E90); the law as sin (Rom 7:7) and the law set aside (Rom 3:31) (g10.E20). Lies near: Matt 5:17-20, where Jesus comes not to undo the Law but to fulfil it (U0559, g10.E34; U0823, g10.E100); the abolishing of "the law of commandments in decrees" (Eph 2:15) in U0672 (g10.E42) (g10.E20).
 5. **Belongs to**: None.
-6. **Contains**: U0664, works of the law [recorded: g08.E90]; U0067, love of the neighbour as oneself [recorded: g08.E90]; U0778, shadow and body: the figures of the law and their reality in Christ [disputed: g10.E20, g08.E90]; U0883, the law and its lawful use [disputed: g11.107, g10.E20].
-7. **Books**: Galatians, Romans.
+6. **Contains**: U0664, Works of the law (ἔργα νόμου) [recorded: g08.E90]; U0067, "Thou shalt love thy neighbour as thyself" [recorded: g08.E90]; U0778, A shadow of things to come, but the body is Christ's (σκιὰ τῶν μελλόντων, τὸ δὲ σῶμα τοῦ Χριστοῦ) [disputed: g10.E20, g08.E90]; U0883, The law is good, if a man use it lawfully (καλὸς ὁ νόμος ἐάν τις αὐτῷ νομίμως χρῆται) [disputed: g11.107, g10.E20].
+7. **Books**: Galatians, Romans
 8. **Merged records**: Gal.P3.K008 [g08.E90]; Rom.P3.concept.16 [g10.E20].
 9. **Open disagreements**:
    - (a) The Galatians record names three narrower concepts: works of the law (now U0664), the curse of the law, and the law as custodian. The curse is compiled within curse and blessing (U0665, g08.E92) and the custodian within the periods of God's dealing (U0674, g08.E103); neither has a record of its own, and they are left inside those entries (g08.E90).
@@ -308,9 +311,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: No one is justified by works of the law, the Spirit is not received from them, and all who are of works of the law are under a curse (Gal 2:16; 3:2, 5, 10).
 3. **Original terms**: ἔργα νόμου (erga nomou, "works of the law"); ἐξ ἔργων νόμου (ex ergōn nomou, "from works of the law").
 4. **Includes and excludes**: Includes the doing of what the law of Moses requires taken as the ground of standing before God, chiefly circumcision, food and table separation and the calendar in the letter's setting, but covering the whole law (5:3). Excludes good works in general, which the letter commands (6:9-10), and the works of the flesh (5:19), a different idea (U0624, g08.E38). Related, not joined by any record: dead works (νεκρὰ ἔργα, Heb 6:1; 9:14), inside g08.E18 (U0605).
-5. **Belongs to**: U0663, the law (ὁ νόμος) [recorded: g08.E91].
+5. **Belongs to**: U0663, The law (ὁ νόμος): its purpose, its period, its weakness and its fulfilment [recorded: g08.E91].
 6. **Contains**: None.
-7. **Books**: Galatians.
+7. **Books**: Galatians
 8. **Merged records**: Gal.P3.K007 [g08.E91].
 9. **Open disagreements**: None recorded.
 
@@ -321,8 +324,8 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 3. **Original terms**: κατάρα (katara, "curse"); ἐπικατάρατος (epikataratos, "cursed", Gal 3:10, 13); ἀνάθεμα (anathema, "thing accursed", Gal 1:8-9); εὐλογία (eulogia, "blessing"); ἐνευλογέω (eneulogeō, "to bless in", Gal 3:8); εὐλογέω (eulogeō, "to bless").
 4. **Includes and excludes**: Includes God's curse pronounced by the law, the anathema on another gospel, Christ's becoming a curse, the blessing of Abraham coming to the nations, and the blessing given to those of faith. Excludes curse as magic (the bewitching of 3:1 is figurative) and blessing as material prosperity.
 5. **Belongs to**: None.
-6. **Contains**: U0017, the families of the earth blessed in the chosen, and the nations turning to YHWH [disputed: g08.E92, g01-017]; U0144, accursed of God, hanged on a tree [disputed: g02.E026, g08.E92].
-7. **Books**: Galatians.
+6. **Contains**: U0017, The families of the earth blessed in the chosen, and the nations turning to YHWH [disputed: g08.E92, g01-017]; U0144, Accursed of God, hanged on a tree [disputed: g02.E026, g08.E92].
+7. **Books**: Galatians
 8. **Merged records**: Gal.P3.K009 [g08.E92].
 9. **Open disagreements**:
    - (a) The record of the law (Gal.P3.K008, in U0663) names "the curse of the law" as a narrower concept of the law; this record compiles curse more broadly. The member keeps this as its own entry and records both relations; the curse of the law could belong both to U0663 and to this entry (g08.E92).
@@ -339,7 +342,7 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 4. **Includes and excludes**: Includes Christ crucified as the content of the preaching, the believer crucified with him, the flesh crucified, the world crucified, the offence of the cross and persecution for it, and boasting in it alone. Excludes the cross as a symbol detached from Christ's death, and suffering in general. Related: Christ's giving of himself for sins (U0606, g08.E19), of which the cross is the place in Gal 3:13.
 5. **Belongs to**: None.
 6. **Contains**: None.
-7. **Books**: Galatians.
+7. **Books**: Galatians
 8. **Merged records**: Gal.P3.K011 [g08.E93].
 9. **Open disagreements**:
    - (a) The record names "boasting in the cross" as a narrower concept; it is not compiled as a record and is placed inside g08.E108, boasting (U0545), which compiles 6:14 (g08.E93).
@@ -353,8 +356,8 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 3. **Original terms**: ἐν Χριστῷ (Ἰησοῦ) (en Christō Iēsou, "in Christ Jesus"); ἐν αὐτῷ (en autō, "in him"); ἐν ᾧ (en hō, "in whom"); ἐν κυρίῳ (en kyriō, "in the Lord"); Χριστὸς ἐν ἐμοί (Christos en emoi, "Christ in me", Gal 2:20); εἰς Χριστὸν ἐβαπτίσθητε (eis Christon ebaptisthēte, "you were baptized into Christ", Gal 3:27); Χριστὸν ἐνεδύσασθε (Christon enedysasthe, "you put on Christ", Gal 3:27); οἱ τοῦ Χριστοῦ (hoi tou Christou, "those of Christ", Gal 5:24); σὺν Χριστῷ and the συν- verbs (syn Christō, "with Christ", Eph 2:5-6).
 4. **Includes and excludes**: Includes Christ living in the believer; being in Christ as the sphere of justification, freedom, blessing and oneness; baptism into him and putting him on; belonging to him; and his being formed in believers (g08.E94); the frame of every act of God in Eph 1:3-14; "in the Lord" as the sphere of conduct in Eph 4-6; Paul's boldness, Onesimus's brotherhood, the benefit asked and Epaphras's captivity, each "in Christ" or "in the Lord" (Phlm) (g10.E70). Excludes imitation of Christ as an outward pattern only; absorption that removes the person ("the life I now live in the flesh", Gal 2:20) or mystical absorption without his distinct person; a merely instrumental "through Christ" that leaves believers outside him; the bare name Christ in other constructions.
 5. **Belongs to**: None.
-6. **Contains**: U0804, union with Christ in his death, burial, resurrection and appearing [disputed: g10.E70, g10.E71, g08.E94]; U0791, brotherhood in the Lord across the bond of slavery [recorded: g10.E70].
-7. **Books**: Galatians, Ephesians, Philemon.
+6. **Contains**: U0804, Buried with him, raised with him, made alive with him, seated with him (συνετάφημεν ... συνηγέρθητε ... συνεζωοποίησεν ... συνεκάθισεν); if we died with him we shall live with him, if we endure we shall reign with him [disputed: g10.E70, g10.E71, g08.E94]; U0791, Not now as a servant, but above a servant, a brother beloved (οὐκέτι ὡς δοῦλον ἀλλὰ ὑπὲρ δοῦλον, ἀδελφὸν ἀγαπητόν) [recorded: g10.E70].
+7. **Books**: Galatians, Ephesians, Philemon
 8. **Merged records**: Gal.P3.K012 [g08.E94]; Eph.P3.C034, Phlm.P3.concept.20 [g10.E70].
 9. **Open disagreements**:
    - (a) Whether "in Christ" is a concept or a phrase whose sense varies with its setting. Both the Ephesians and Philemon analysts compiled it as a concept that their letters return to; the specification of meaning warns that one word or phrase may serve several concepts or none, and the senses of ἐν with Χριστῷ / κυρίῳ will be assigned by the word studies. Kept as a concept on the analysts' grounds, with that question open (g10.E70).
@@ -367,9 +370,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: The two women are two covenants, one from Mount Sinai bearing children unto bondage, answering to the Jerusalem that now is, which is in bondage with her children, and the other the Jerusalem that is above, which is free, which is our mother, whose children are many as Isaiah says (Gal 4:24-27).
 3. **Original terms**: διαθήκη (diathēkē, "covenant"); ὄρος Σινᾶ (oros Sina, "Mount Sinai"); ἡ νῦν Ἰερουσαλήμ (hē nyn Ierousalēm, "the present Jerusalem"); ἡ ἄνω Ἰερουσαλήμ (hē anō Ierousalēm, "the Jerusalem above"); μήτηρ ἡμῶν (mētēr hēmōn, "our mother"); ἀλληγορέω (allēgoreō, "to speak otherwise, allegorically", Gal 4:24).
 4. **Includes and excludes**: Includes the covenant from Sinai bearing children unto bondage, its correspondence to the present Jerusalem, the free woman as the Jerusalem above, our mother, and her many children (Isa 54:1). Excludes a rejection of Sinai as God's covenant (Paul cites the law as Scripture) and a judgement on the earthly city's people beyond what 4:25 says.
-5. **Belongs to**: U0014, the promise to the fathers, and the promise and the inheritance [recorded: g08.E97]; U0408, the covenant: the first and the new [disputed: g08.E97, g09.64].
+5. **Belongs to**: U0014, The promise to the fathers: land, seed and blessing, given by covenant and sworn by oath [recorded: g08.E97]; U0408, The new and everlasting covenant [disputed: g08.E97, g09.64].
 6. **Contains**: None.
-7. **Books**: Galatians.
+7. **Books**: Galatians
 8. **Merged records**: Gal.P3.K028 [g08.E97].
 9. **Open disagreements**:
    - (a) Placement. The Galatians record places this under the promise; its content is also the first and the new covenant set side by side, which the Hebrews record compiles (g08.E118, U0408: the covenant made at the exodus and the new covenant; Heb 12:18-24, the mountain that can be touched and Mount Zion, the heavenly Jerusalem). Member g08 wrote it under the promise and named it under the covenant; both relations are kept (g08.E97).
@@ -383,8 +386,8 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 3. **Original terms**: ἐλευθερία (eleutheria, "freedom"); ἐλεύθερος (eleutheros, "free"); ἐλευθερόω (eleutheroō, "to set free"); δουλεία (douleia, "slavery"); δουλεύω / δουλόω (douleuō / douloō, "to serve as a slave / to enslave"); ζυγὸς δουλείας (zygos douleias, "yoke of bondage"); ἡ παιδίσκη (hē paidiskē, "the slave woman").
 4. **Includes and excludes**: Includes freedom in Christ, the former slavery under the elements and to non-gods, the minor heir like a slave, the slave woman and the free, the yoke, and freedom for serving in love. Excludes freedom as licence (5:13) and freedom from social slavery (3:28 speaks of standing in Christ). Related, not joined by any record: Heb 2:15 (ἀπαλλάξῃ ... ὅσοι φόβῳ θανάτου διὰ παντὸς τοῦ ζῆν ἔνοχοι ἦσαν δουλείας), inside g08.E62 (U0639); grace turned to licence (Jude 4; U0613, g08.E27); redemption (U0606, g08.E21).
 5. **Belongs to**: None.
-6. **Contains**: U0670, the elements of the world and the beings that are no gods [recorded: g08.E98].
-7. **Books**: Galatians.
+6. **Contains**: U0670, The elements of the world and the beings that are not gods [recorded: g08.E98].
+7. **Books**: Galatians
 8. **Merged records**: Gal.P3.K020 [g08.E98].
 9. **Open disagreements**: None recorded.
 
@@ -394,9 +397,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: The Gentiles formerly served beings that by nature are no gods, Jew and Gentile alike were enslaved under the elements of the world, and to observe days, months, seasons and years is to turn back to the weak and poor elements (Gal 4:3, 8-10).
 3. **Original terms**: στοιχεῖα (stoicheia, "elements", sense undecided); οἱ φύσει μὴ ὄντες θεοί (hoi physei mē ontes theoi, "those by nature not gods"); ἡμέραι, μῆνες, καιροί, ἐνιαυτοί (hēmerai, mēnes, kairoi, eniautoi, "days, months, seasons, years", Gal 4:10).
 4. **Includes and excludes**: Includes the former service to non-gods, enslavement under the elements, and return to them through calendar observance. Excludes a decision on what the στοιχεῖα are (handed on). Related, not merged: the idols of 1 John 5:21 (U0077, g08.E65). Heb 5:12 (τὰ στοιχεῖα τῆς ἀρχῆς τῶν λογίων τοῦ θεοῦ) uses the same word for the elementary principles of God's words, a different sense (g08.E99).
-5. **Belongs to**: U0669, freedom and slavery [recorded: g08.E99].
+5. **Belongs to**: U0669, Freedom and slavery (ἐλευθερία, δουλεία) [recorded: g08.E99].
 6. **Contains**: None.
-7. **Books**: Galatians.
+7. **Books**: Galatians
 8. **Merged records**: Gal.P3.K031 [g08.E99].
 9. **Open disagreements**:
    - (a) What the στοιχεῖα are is handed on by the Galatians analyst (g08.E99).
@@ -411,7 +414,7 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 4. **Includes and excludes**: Includes circumcision demanded and refused (Titus, 2:3), its binding to the whole law, its counting for nothing in Christ, "the circumcision" and "the uncircumcision" as names of Jews and Gentiles, and the troublers' motive (6:12-13). Excludes circumcision as wrong for Jews by birth (the letter does not say so) and circumcision as the ground of sonship to Abraham.
 5. **Belongs to**: None.
 6. **Contains**: None.
-7. **Books**: Galatians.
+7. **Books**: Galatians
 8. **Merged records**: Gal.P3.K021 [g08.E100].
 9. **Open disagreements**: None recorded.
 
@@ -421,17 +424,19 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: The gospel goes to the Jew first and to the Greek and to the nations and the circumcised from one God; there is no distinction in sin or in salvation, and the Gentiles, once far off and strangers from the covenants of the promise, are brought near by Christ's blood and made with Israel one new man, fellow heirs and fellow members of the body, so that in Christ there is neither Jew nor Greek, slave nor free, male and female, circumcision nor uncircumcision, but all are one and Christ is all and in all, and Jew and Gentile eat together as the truth of the gospel requires (Gal 2:9, 12-14; 3:8, 28; 6:10, 16; Rom 1:16; 3:22, 29; 10:12; 11:17-24; 15:9-12; Eph 2:11-22; 3:6; Col 3:11).
 3. **Original terms**: οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην (ouk eni Ioudaios oude Hellēn, "there is neither Jew nor Greek", Gal 3:28); οὐκ ἔνι Ἕλλην καὶ Ἰουδαῖος (ouk eni Hellēn kai Ioudaios, "there is not Greek and Jew", Col 3:11); εἷς ἐστε (heis este, "you are one"); τὰ ἔθνη (ta ethnē, "the nations"); ἰουδαΐζω (ioudaizō, "to live as a Jew", Gal 2:14); συνεσθίω (synesthiō, "to eat with", Gal 2:12); οἱ οἰκεῖοι τῆς πίστεως (hoi oikeioi tēs pisteōs, "the household of faith", Gal 6:10); Ἰουδαίῳ τε πρῶτον καὶ Ἕλληνι (Ioudaiō te prōton kai Hellēni, "to the Jew first and to the Greek", Rom 1:16); οὐ γάρ ἐστιν διαστολή (ou gar estin diastolē, "for there is no distinction"); τὰ ἀμφότερα ἕν (ta amphotera hen, "the two one"); μακράν / ἐγγύς (makran / engys, "far / near"); εἷς καινὸς ἄνθρωπος (heis kainos anthrōpos, "one new man", Eph 2:15); συμπολῖται τῶν ἁγίων (sympolitai tōn hagiōn, "fellow citizens with the saints", Eph 2:19); συγκληρονόμα καὶ σύσσωμα καὶ συμμέτοχα τῆς ἐπαγγελίας (synklēronoma kai syssōma kai symmetocha tēs epangelias, "fellow heirs, fellow members of the body, fellow sharers of the promise", Eph 3:6); τὸ μεσότοιχον τοῦ φραγμοῦ (to mesotoichon tou phragmou, "the dividing wall", Eph 2:14); τὰ πάντα καὶ ἐν πᾶσιν Χριστός (ta panta kai en pasin Christos, "Christ is all and in all", Col 3:11); προσαγωγή (prosagōgē, "access", Eph 2:18).
 4. **Includes and excludes**: Includes oneness in Christ across Jew and Greek, slave and free, male and female; the two missions from one God; table fellowship; Gentiles not compelled to live as Jews; the household of faith (g08.E101); God as God of Jews and nations (Rom 3:29); the nations grafted in and glorifying God with his people (Rom 11:17-24; 15:9-12); access of both in one Spirit to the Father (Eph 2:18); Jewish and Gentile fellow workers labouring together (Col 4:10-14); a slave called a faithful and beloved brother (Col 4:9) (g10.E42). Excludes removal of the created distinction of male and female (the claim is of standing), and the end of Israel as a people, which Galatians does not say ("the Israel of God", 6:16, is handed on) (g08.E101); a ranking of persons in God's favour (Rom 2:11; 10:12); the Gentiles made Jews by circumcision; Israel set aside (see U0777, g10.E19); a unity that forgets the distinction of far and near (Eph 2:11 "remember"); the abolition of the household orders (Col 3:18-4:1) or of distinct persons and callings (g10.E42).
-5. **Belongs to**: U0758, the mystery hidden from the ages and now made known [recorded: g10.E42].
-6. **Contains**: U0673, the impartiality of God [disputed: g08.E101, g10.E42, g11.071]; U0765, reconciliation and peace with God through the cross [recorded: g10.E42]; U0661, apostleship from God: the grace given to Paul for the nations [recorded: g10.E42]; U0577, to the Jew first, and to the nations [disputed: g10.E42, g11.070]; U0791, brotherhood in the Lord across the bond of slavery [disputed: g10.E42, g10.E47].
-7. **Books**: Galatians, Romans, Ephesians, Colossians.
+5. **Belongs to**: U0758, The mystery (μυστήριον) hidden from the ages and now made known [recorded: g10.E42].
+6. **Contains**: U0673, The impartiality of God (πρόσωπον οὐ λαμβάνει): no distinction, Gentile hearts cleansed by faith [disputed: g08.E101, g10.E42, g11.071]; U0765, Reconciliation (καταλλαγή): God reconciling the world to himself in Christ; reconciled to God through the death of his Son, having made peace through the blood of his cross [recorded: g10.E42]; U0661, Apostleship from God, not from men: the grace given to Paul for the nations [recorded: g10.E42]; U0577, Israel first, and light to all the nations [disputed: g10.E42, g11.070]; U0791, Not now as a servant, but above a servant, a brother beloved (οὐκέτι ὡς δοῦλον ἀλλὰ ὑπὲρ δοῦλον, ἀδελφὸν ἀγαπητόν) [disputed: g10.E42, g10.E47].
+7. **Books**: Galatians, Romans, Ephesians, Colossians
 8. **Merged records**: Gal.P3.K022 [g08.E101]; Rom.P3.concept.14, Eph.P3.C012, Col.concept.14 [g10.E42].
 9. **Open disagreements**:
    - (a) No disagreement on the merges within g10.E42: Eph.C012 names Rom 9:4, 11:17-24 and 15:8-12; Rom.14 names Eph 2:11-3:6; Col.14 names Eph 2:11-16 and Gal 3:28 (g10.E42).
    - (b) Whether this concept belongs to the mystery (U0758). For: the Ephesians and Colossians records show it (Eph 3:6 defines the mystery as the Gentiles being fellow heirs; Col 1:27). Against, for the Romans record: it relates the mystery only to Israel's hardening until the fullness of the Gentiles (11:25) and names no broader concept for the Jew and the Greek (g10.E42).
    - (c) Whether the believers as one family (U0653, g08.E79, 3 John) belong here: both name the believers as one household or kinship (Gal 6:10; 3 John 5, 15), but 3 John does not speak of Jew and Gentile. Not merged by member g08 (g08.E101).
-   - (d) g10.E42 against g11.071, God is no respecter of persons: he cleanses Gentile hearts by faith (U0673). g10 judged "same idea": God makes no distinction between Jew and Gentile, cleansing hearts by faith (Acts 15:9 οὐθὲν διέκρινεν μεταξὺ ἡμῶν τε καὶ αὐτῶν, τῇ πίστει καθαρίσας τὰς καρδίας αὐτῶν; 10:34-35), against Rom 3:22 οὐ γάρ ἐστιν διαστολή; 10:12; 3:30; its doubt is that g11.071 is centred on God's impartiality and cleansing in Acts 10-15, E42 on the two made one body. g11 judged "related but distinct": the same "no distinction", but E42 is the oneness of the two made one people, g11.071 God's cleansing and acceptance of the Gentiles by faith (Acts 15:9, 11); its doubt is that a reader could take them as one on the "no distinction" alone. Note: g08.E101, in this unit, records g08.E102, merged with g11.071 in U0673, as narrower (see Contains).
+   - (d) g10.E42 against g11.071, God shows no partiality: he cleanses Gentile hearts by faith (U0673). g10 judged "same idea": God makes no distinction between Jew and Gentile, cleansing hearts by faith (Acts 15:9 οὐθὲν διέκρινεν μεταξὺ ἡμῶν τε καὶ αὐτῶν, τῇ πίστει καθαρίσας τὰς καρδίας αὐτῶν; 10:34-35), against Rom 3:22 οὐ γάρ ἐστιν διαστολή; 10:12; 3:30; its doubt is that g11.071 is centred on God's impartiality and cleansing in Acts 10-15, E42 on the two made one body. g11 judged "related but distinct": the same "no distinction", but E42 is the oneness of the two made one people, g11.071 God's cleansing and acceptance of the Gentiles by faith (Acts 15:9, 11); its doubt is that a reader could take them as one on the "no distinction" alone. Note: g08.E101, in this unit, records g08.E102, merged with g11.071 in U0673, as narrower (see Contains).
    - (e) g10.E42 against g11.070, to the Jew first, and to the nations (U0577). g10 judged its own entry broader: E42 includes the order of the gospel "to the Jew first and to the Greek" (Rom 1:16; 2:9-10), which g11.070 is (Acts 3:26 ὑμῖν πρῶτον; 13:46; Mark 7:27 ἄφες πρῶτον χορτασθῆναι τὰ τέκνα), and in g10's file the Matthew form is E46, beneath E42; its doubt is that g11.070 is the same idea as E46, and whether it is narrower than E42 or beside it follows from where the list puts E46 (now in U0577 with g11.070). g11 judged "related but distinct": the order "first" is shared, but E42 is defined by the oneness of Jew and Gentile, g11.070 by the order and the turn to the Gentiles; its doubt is that the director may judge E42 broader.
    - (f) g10.E47, brotherhood in the Lord across the bond of slavery (U0791), against g08.E101. g10 judged "related but distinct": Gal 3:28 οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος ... πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ states that in Christ slave and free are one, and E47 is that oneness lived between a named slave and master as brothers (Phlm 16); its doubt is that the other member may judge E47 a narrower form of g08.E101. g08 did not judge the pair: judged by that member only. g10.E42's own Contains field records g10.E47 (U0791) beneath this concept; the relation is therefore given above as disputed.
+   - (g) g08.E101 against g11.070, to the Jew first, and to the nations (U0577). g08 judged "related but distinct": Gal 2:8-9 ὁ γὰρ ἐνεργήσας Πέτρῳ εἰς ἀποστολὴν τῆς περιτομῆς ἐνήργησεν καὶ ἐμοὶ εἰς τὰ ἔθνη ... ἵνα ἡμεῖς εἰς τὰ ἔθνη, αὐτοὶ δὲ εἰς τὴν περιτομήν, and 3:8, against Acts 13:46-47 Ὑμῖν ἦν ἀναγκαῖον πρῶτον λαληθῆναι τὸν λόγον ... Τέθεικά σε εἰς φῶς ἐθνῶν and Mark 13:10: both name the gospel going to the nations and to Israel, but g11.070 is the order "to the Jew first" and the turning to the nations, g08.E101 their oneness in Christ; g08 recorded no doubt. g11 did not judge the pair: judged by that member only.
+   - (h) g10.E42 against g07.E90, light to the nations: salvation for all flesh (U0577). g10 judged "related but distinct": g07.E90 is God's salvation reaching beyond Israel to all peoples, the child a light for revelation to the nations (Luke 2:32 φῶς εἰς ἀποκάλυψιν ἐθνῶν), and E42 the Gentiles brought near and made one with Israel (Eph 2:13); the reach to the nations is common, and E42's centre is the oneness of the two; its doubt is that Luke 2:32 joins the nations and Israel's glory (καὶ δόξαν λαοῦ σου Ἰσραήλ), close to E42's "Jew first and Greek". g07 did not judge the pair: judged by that member only. With (e) and (g), this is why U0577 is named in field 6 as disputed.
 
 ### U0673. The impartiality of God (πρόσωπον οὐ λαμβάνει): no distinction, Gentile hearts cleansed by faith
 
@@ -439,9 +444,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: God is no respecter of persons: the repute of the leaders gives them no added standing with him, he accepts in every nation whoever fears him, so that no person is to be called common or unclean, he made no distinction, cleansing Gentile hearts by faith, and saves Jew and Gentile alike through the grace of the Lord Jesus (Gal 2:6; Acts 10:15, 28, 34-35; 15:9, 11).
 3. **Original terms**: πρόσωπον λαμβάνειν (prosōpon lambanein, "to receive the face, show partiality", Gal 2:6); οὐκ ἔστιν προσωπολήμπτης ὁ θεός (ouk estin prosōpolēmptēs ho theos, "God is no respecter of persons", Acts 10:34); μηδένα κοινὸν ἢ ἀκάθαρτον λέγειν ἄνθρωπον (mēdena koinon ē akatharton legein anthrōpon, "to call no man common or unclean", Acts 10:28); ἃ ὁ θεὸς ἐκαθάρισεν σὺ μὴ κοίνου (ha ho theos ekatharisen sy mē koinou, "what God hath cleansed, make not thou common", Acts 10:15); τῇ πίστει καθαρίσας τὰς καρδίας αὐτῶν (tē pistei katharisas tas kardias autōn, "cleansing their hearts by faith", Acts 15:9).
 4. **Includes and excludes**: Includes God's not judging by outward standing, reputation or birth (g08.E102); God's acceptance of the God-fearer in every nation, the end of calling any person common or unclean, the cleansing of the heart by faith, salvation by grace without circumcision as its condition, and the four abstentions asked of Gentile believers (g11.071). Excludes indifference of God to persons, and a denial of the leaders' recognition, since Paul accepts their fellowship (g08.E102); the food laws themselves, which the vision uses and Acts does not abolish in words, and the circumcision of Timothy (Acts 16:3) (g11.071). Related by its opposite: partiality for gain (Jude 16; U0618, g08.E32).
-5. **Belongs to**: U0672, Jew and Gentile one people in Christ [disputed: g08.E102, g10.E42, g11.071]; U0577, to the Jew first, and to the nations [recorded: g11.071]; U0858, clean and unclean [disputed: g11.071, g12.E42]; U0167, justice without partiality [disputed: g02.E056, g08.E102].
+5. **Belongs to**: U0672, Jew and Gentile one people in Christ: the two made one, no distinction [disputed: g08.E102, g10.E42, g11.071]; U0577, Israel first, and light to all the nations [recorded: g11.071]; U0858, Clean and unclean (καθαρίζω, κοινόω, ἀκάθαρτος): "to the pure all things are pure" (πάντα καθαρὰ τοῖς καθαροῖς) [disputed: g11.071, g12.E42]; U0167, Justice without partiality [disputed: g02.E056, g08.E102, g11.071].
 6. **Contains**: None.
-7. **Books**: Galatians, Acts.
+7. **Books**: Galatians, Acts
 8. **Merged records**: Gal.P3.K023 [g08.E102]; Acts.P3.concept.11 [g11.071].
 9. **Open disagreements**:
    - (a) Whether Galatians' statement is a concept or a single statement. The record says it is stated once in Galatians and admits it as the ground of the one people (3:28) and the two missions (2:7-9), with Deut 10:17 as its source idiom; kept as the record places it (g08.E102).
@@ -449,6 +454,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
    - (c) g08.E102 against g02.E056, justice without partiality (U0167). g02 judged its own entry broader: Gal 2:6 is God's impartiality, Deut 10:17 (אֲשֶׁר לֹא־יִשָּׂא פָנִים וְלֹא יִקַּח שֹׁחַד), which its entry holds as the ground of the judges' impartiality. g08 judged "related but distinct": Gal 2:6 uses the idiom of Deut 10:17 (LXX ὅστις οὐ θαυμάζει πρόσωπον), but the other's concept is just judgement in Israel without partiality (Deut 1:17 לֹא תַכִּירוּ פָנִים בַּמִּשְׁפָּט), its own God's own impartiality.
    - (d) g11.071 against g10.E42 (U0672). g10 judged "same idea" and g11 "related but distinct"; the support of each is given under U0672 (d).
    - (e) g11.071 against g12.E42, clean and unclean: purity lies in the person whom God has cleansed (U0858). Both members judged "related but distinct". g11: Titus 1:15 πάντα καθαρὰ τοῖς καθαροῖς puts purity in the person God has cleansed, and Acts 10:15 Ἃ ὁ θεὸς ἐκαθάρισεν σὺ μὴ κοίνου is applied to persons (10:28) and to the heart cleansed by faith (15:9); both put cleanness in persons whom God cleanses, Titus against those who make rules of purity, Acts about Gentiles; its doubt is that the pair could be judged "same idea". g12: Acts 15:9 τῇ πίστει καθαρίσας τὰς καρδίας αὐτῶν; 10:15; Titus 1:15 τοῖς ... ἀπίστοις οὐδὲν καθαρόν; its doubt is that g11.071 is defined by God's impartiality toward the Gentiles. g11.071's own Belongs to field places it beneath g11.072 (U0858); the relation is therefore given above as disputed.
+   - (f) g08.E102 against g07.E40, partiality (U0167). Both members judged "related but distinct". g08: Gal 2:6 πρόσωπον θεὸς ἀνθρώπου οὐ λαμβάνει is of God, and Jas 2:1, 9 μὴ ἐν προσωπολημψίαις ἔχετε τὴν πίστιν ... εἰ δὲ προσωπολημπτεῖτε, ἁμαρτίαν ἐργάζεσθε is of men in the assembly, which g07.E40 holds with God's impartiality (Deut 10:17): the same idiom, but g07.E40 is the human sin and g08.E102 God's character; its doubt is that, since g07.E40 names God's impartiality as included, a reader may judge the two one concept. g07: Gal 2:6 is God's impartiality, which g07.E40 includes as ground (Deut 10:17); g08.E102 is God's, g07.E40 men's partiality as sin; g07 recorded no doubt.
+   - (g) g11.071 against g07.E40, partiality (U0167). g07 judged "related but distinct": Acts 10:34 οὐκ ἔστιν προσωπολήμπτης ὁ θεός is God's acceptance of every nation, and g07.E40 is human partiality to the rich; g07 recorded no doubt. g11 did not judge the pair: judged by that member only.
+   - (h) g11.071 against g02.E056, justice without partiality (U0167). Both members judged "related but distinct". g02: Acts 10:34 οὐκ ἔστιν προσωπολήμπτης ὁ θεός is Deut 10:17 in Greek wording, but g11.071 is God's acceptance of the nations by faith, not justice in judgement; g02 recorded no doubt. g11: g02.E056 is judging without regard of faces because YHWH himself לֹא־יִשָּׂא פָנִים וְלֹא יִקַּח שֹׁחַד (Deut 10:17), and g11.071 is Acts 10:34; God's impartiality is named in both, and g02.E056 is the duty of judges grounded in it; its doubt: "None material." With (c), (f) and (g), this is why U0167 is named in field 5 as disputed.
 
 ### U0674. The periods of God's dealing: before faith, under the law, the fullness of time
 
@@ -458,7 +466,7 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 4. **Includes and excludes**: Includes the promise first, the law added for a time, custody under it, the minority until the set time, the fullness of time and the sending, the "now" of sonship and freedom, and the "then" and "now" of Ishmael and Isaac. Excludes a cycle of ages and a progress of man toward God (the periods are God's appointments).
 5. **Belongs to**: None.
 6. **Contains**: None.
-7. **Books**: Galatians.
+7. **Books**: Galatians
 8. **Merged records**: Gal.P3.K025 [g08.E103].
 9. **Open disagreements**:
    - (a) The record names the law as custodian as a narrower concept; it has no record of its own and is left inside this entry and the law (U0663) (g08.E103).
@@ -470,9 +478,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: God the Father sent forth his Son into the world, born of a woman, born under the law, to redeem those under the law, and because they are sons sent the Spirit of his Son into their hearts; the Son does nothing of himself but does the will and speaks the words of the one who sent him, and as the Father sent him, he sends the disciples (Gal 1:1, 4, 16; 4:4-6; John 3:17; 4:34; 5:19; 6:38; 12:49; 20:21).
 3. **Original terms**: ἐξαποστέλλω (exapostellō, "to send forth", Gal 4:4, 6); ἀποστέλλω (apostellō, "to send", John 3:17); ὁ πέμψας με (ho pempsas me, "the one who sent me"); θεὸς πατήρ (theos patēr, "God the Father"); γενόμενον ἐκ γυναικός (genomenon ek gynaikos, "born of a woman"); γενόμενον ὑπὸ νόμον (genomenon hypo nomon, "born under law"); τὸ θέλημα τοῦ θεοῦ (to thelēma tou theou, "the will of God", Gal 1:4); τὸ θέλημα τοῦ πέμψαντός με (to thelēma tou pempsantos me, "the will of the one who sent me", John 6:38); ἀφ’ ἑαυτοῦ οὐδέν (aph’ heautou ouden, "nothing of himself", John 5:19).
 4. **Includes and excludes**: Includes the Father's sending of his Son and of the Spirit of his Son, the Son's birth of a woman and under the law, God's will in Christ's self-giving, and the Father to whom the Spirit cries (g08.E104); the Son's words, works, will and judgement as the Father's, his obedience to the Father's command, and the sending of the disciples as its extension (g11.047). Excludes a sending of the Son that is not God's own act, and the Son as a creature of the law (g08.E104); sending in the ordinary sense of a messenger (John 1:19; 7:32) unless set in this chain (g11.047).
-5. **Belongs to**: U0565, the Son of God: the Son and the Father [recorded: g11.047].
+5. **Belongs to**: U0565, The Son of God: the Father and the Son [recorded: g11.047].
 6. **Contains**: None.
-7. **Books**: Galatians, John.
+7. **Books**: Galatians, John
 8. **Merged records**: Gal.P3.K026 [g08.E104]; John.P3.concept.03 [g11.047].
 9. **Open disagreements**:
    - (a) Whether the sending of the Son in 1 John (4:9-10, 14 ἀπέσταλκεν τὸν υἱόν), compiled inside the manifestation of the Son (U0542, g08.E02) and the love of God (U0598, g08.E07), is this concept. For: both name the Father's sending of his Son with a purpose of life or redemption. Against: the 1 John records compile it under other heads (g08.E104).
@@ -484,14 +492,15 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: Paul once persecuted the church of God; as Ishmael persecuted Isaac so it is now; Paul is persecuted because he does not preach circumcision, and the troublers compel circumcision so as not to be persecuted for the cross of Christ (Gal 1:13, 23; 4:29; 5:11; 6:12, 17).
 3. **Original terms**: διώκω (diōkō, "to persecute"); πορθέω (portheō, "to ravage, destroy", Gal 1:13, 23).
 4. **Includes and excludes**: Includes Paul's former persecution, the pattern of Ishmael and Isaac and its repetition now, Paul's being persecuted, the troublers' avoidance of it, and the marks of Jesus (6:17). Excludes persecution as a sign of wrong, and suffering in general (3:4 is undecided).
-5. **Belongs to**: U0561, affliction suffered for the word, and endurance [disputed: g08.E106, g09.10, g12.E09].
+5. **Belongs to**: U0561, Suffering, affliction and the testing of faith, and endurance (ὑπομονή) [disputed: g08.E106, g09.10, g12.E09].
 6. **Contains**: None.
-7. **Books**: Galatians.
+7. **Books**: Galatians
 8. **Merged records**: Gal.P3.K029 [g08.E106].
 9. **Open disagreements**:
    - (a) Whether this is one concept with the reproach of Christ in Hebrews (U0690, g08.E128: the hearers' former public reproach and affliction, 10:32-34; Moses' choice, 11:25-26; going out to him without the camp, 13:13). For: both name suffering from others for siding with Christ. Against: Galatians names it with διώκω and Hebrews with ὀνειδισμός and θλῖψις, and no record joins them (g08.E106).
    - (b) g08.E106 against g12.E09, suffering for the gospel and enduring (U0561). g08 judged its own entry narrower: Gal 4:29 οὕτως καὶ νῦν; 5:11 τί ἔτι διώκομαι; 6:12, and 2 Tim 3:12 πάντες δὲ οἱ θέλοντες ζῆν εὐσεβῶς ἐν Χριστῷ Ἰησοῦ διωχθήσονται both say with the same verb that those who belong to Christ are persecuted as a standing pattern, and the other compiles suffering and endurance more widely; its doubt is that its own includes Paul as former persecutor (1:13, 23) and the troublers who avoid persecution (6:12), so that "narrower" holds only for the persecution of believers. g12 judged "related but distinct": both name persecution as the lot of those who belong to Christ (2 Tim 3:12; Gal 4:29; 5:11); its doubt is that g08.E106 includes Paul as persecutor and the troublers, and does not speak of endurance.
    - (c) g08.E106 against g09.10, affliction (θλῖψις) suffered for the word and the kingdom, and endurance (U0561). g08 judged its own entry narrower: Gal 4:29; 5:11 and 1 Thess 3:3-4 εἰς τοῦτο κείμεθα ... μέλλομεν θλίβεσθαι; 2:14, with διωγμοί among its terms (2 Thess 1:4): both name affliction from others suffered for the word as appointed and repeated, and Gal 4:29 and 1 Thess 2:14 both set a present persecution beside a like one before it; its doubt is that its own also holds Paul's former persecution and the other's θλῖψις is wider than διώκω. g09 judged "related but distinct": both are persecution of believers by their own people (1 Thess 2:14-15; Gal 4:29), but g08.E106 is persecution as the flesh against the Spirit, its own affliction for the word endured.
+   - (d) g08.E106 against g11.089, suffering for the name: through many afflictions into the kingdom (U0561). g08 judged "related but distinct": Gal 6:17 ἐγὼ γὰρ τὰ στίγματα τοῦ Ἰησοῦ ἐν τῷ σώματί μου βαστάζω; 5:11, against Acts 9:16 ὅσα δεῖ αὐτὸν ὑπὲρ τοῦ ὀνόματός μου παθεῖν and 14:22 διὰ πολλῶν θλίψεων δεῖ ἡμᾶς εἰσελθεῖν εἰς τὴν βασιλείαν τοῦ θεοῦ: both name suffering for Christ, but g11.089 is suffering for the name as a necessity leading into the kingdom, which Galatians does not say; g08 recorded no doubt. g11 did not judge the pair: judged by that member only. With (b) and (c), this is why U0561 is named in field 5 as disputed.
 
 ### U0677. New creation (καινὴ κτίσις) in Christ
 
@@ -499,9 +508,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: God, who created all things and spoke light out of darkness, creates his people anew in Christ Jesus, so that if any man is in Christ he is a new creature, the old things are passed away and they are become new, the inner man is renewed day by day, the two are created into one new man, and in Christ what counts is a new creation, Christ having rescued us from the evil age that is now present (Gal 1:4; 6:14-15; 2 Cor 4:6, 16; 5:17; Eph 2:10, 15; 4:24; with 3:9).
 3. **Original terms**: καινὴ κτίσις (kainē ktisis, "new creation"); ὁ αἰὼν ὁ ἐνεστὼς πονηρός (ho aiōn ho enestōs ponēros, "the evil age that is now present", Gal 1:4); κόσμος (kosmos, "world", Gal 6:14); τὰ ἀρχαῖα παρῆλθεν, ἰδοὺ γέγονεν καινά (ta archaia parēlthen, idou gegonen kaina, "the old things are passed away; behold, they are become new", 2 Cor 5:17); Ἐκ σκότους φῶς λάμψει (Ek skotous phōs lampsei, "light shall shine out of darkness", 2 Cor 4:6); ἀνακαινοῦται (anakainoutai, "is being renewed", 2 Cor 4:16); κτίζω (ktizō, "to create"); ποίημα (poiēma, "workmanship, what is made", Eph 2:10); κτισθέντες ἐν Χριστῷ Ἰησοῦ ἐπὶ ἔργοις ἀγαθοῖς (ktisthentes en Christō Iēsou epi ergois agathois, "created in Christ Jesus for good works", Eph 2:10).
 4. **Includes and excludes**: Includes the new creation, which alone counts (Gal 6:15); God's shining in believers' hearts as at creation, with Gen 1:2-3, Isa 9:1 and Isa 43:18-19 (2 Cor 4:6, 16; 5:17) (g09.65); the same verb κτίζω joining God's creation of all things and of his people (Eph 2:10, 15; 3:9) (g10.E92). The Galatians entry also includes rescue from the evil age that is now present, the world crucified, and the elements of the world (Gal 1:4; 4:3; 6:14) (g08.E107), which the other two entries do not state. Excludes a new creation or reform achieved by man (g08.E107; g10.E92); the destruction of the physical world, which Galatians does not state (g08.E107); a new physical world, and the heavenly dwelling, which is future (g09.65).
-5. **Belongs to**: U0816, the old man put off and the new man put on [disputed: g10.E92, g09.65, g10.E91].
+5. **Belongs to**: U0816, Put off the old man, put on the new man (ἀπεκδυσάμενοι τὸν παλαιὸν ἄνθρωπον ... ἐνδυσάμενοι τὸν νέον / τὸν καινὸν ἄνθρωπον), created according to God and renewed after the image of the Creator [disputed: g10.E92, g09.65, g10.E91].
 6. **Contains**: None.
-7. **Books**: Galatians, 2 Corinthians, Ephesians.
+7. **Books**: Galatians, 2 Corinthians, Ephesians
 8. **Merged records**: Gal.P3.K030 [g08.E107]; 2Cor.CO7 [g09.65]; Eph.P3.C019 [g10.E92].
 9. **Open disagreements**:
    - (a) Whether this is one concept with the world to come in Hebrews (U0686, g08.E123: the world to come, the powers of the age to come, the good things to come, the present heavens that wear out and are shaken). For: both set a present order that passes against what God brings, and both name the age (αἰών; Gal 1:4; Heb 6:5). Against: Galatians speaks of a new creation that already counts and of rescue from the present age, Hebrews of what is to come, tasted now and not yet seen in full; the records do not join them. Kept open; not merged (g08.E107).
@@ -517,7 +526,7 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 4. **Includes and excludes**: Includes the apostle's labour for the believers, birth according to the flesh and through promise, the barren one's many children, and the Jerusalem above as mother. Excludes physical birth as the ground of standing.
 5. **Belongs to**: None.
 6. **Contains**: None.
-7. **Books**: Galatians.
+7. **Books**: Galatians
 8. **Merged records**: Gal.P3.K036 [g08.E109].
 9. **Open disagreements**:
    - (a) Whether this belongs with being begotten of God (U0536, g08.E43, 1 John) under sonship to God (U0627, g08.E42). For: both use γεννάω of a birth not by nature (Gal 4:23, 29 κατὰ πνεῦμα; 1 John 5:1). Against: in Galatians the one in labour is the apostle or the mother Jerusalem, in 1 John it is God who begets. No record joins them; not merged (g08.E109).
@@ -531,7 +540,7 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 4. **Includes and excludes**: Includes the former zeal for the traditions of the fathers within Judaism that led to persecution. Excludes the courting of 4:17-18 (ζηλόω, a different sense) and zeal for good (4:18), which Paul approves.
 5. **Belongs to**: None.
 6. **Contains**: None.
-7. **Books**: Galatians.
+7. **Books**: Galatians
 8. **Merged records**: Gal.P3.K038 [g08.E110].
 9. **Open disagreements**:
    - (a) Whether this is a concept or a single statement. The record says it is stated once, as the life from which God called Paul, and admits it with the zeal of Phinehas as its pattern (g08.E110).
@@ -544,8 +553,8 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 3. **Original terms**: λαλέω (laleō, "to speak"); λέγει / εἴρηκεν / μαρτυρεῖ (legei / eirēken / martyrei, "he says / has said / testifies", of Scripture); ὁ λόγος τοῦ θεοῦ (ho logos tou theou, "the word of God", Heb 4:12); ἀκοή (akoē, "hearing, message heard", Heb 4:2); παραιτέομαι (paraiteomai, "to refuse", Heb 12:25).
 4. **Includes and excludes**: Includes God's speaking through the prophets, in the Son, in Scripture heard as the present speech of God, the Son or the Spirit, and from heaven; the hearing it requires; the judgement of the word on the hearer. Excludes speech of men that is not God's word, Scripture treated as a record of the past only, and hearing without obedience, which the text counts as not hearing (4:2). Related: the testimony of God concerning his Son (1 John 5:9-10; U0578, g08.E59); revelation (Galatians; U0660, g08.E87). The Hebrews record says this concept grounds falling away (U0658, g08.E84) and is joined to the Son (U0565, g08.E113).
 5. **Belongs to**: None.
-6. **Contains**: U0681, "today": the time in which God's voice is heard [recorded: g08.E111]; U0285, the word of YHWH to and by his prophets [disputed: g08.E111, g03-prophet]; U0559, Scripture: the prophetic word, spoken from God and written [disputed: g08.E111, g09.41].
-7. **Books**: Hebrews.
+6. **Contains**: U0681, "Today": the time in which God's voice is heard (σήμερον) [recorded: g08.E111]; U0285, The word of YHWH to and by his prophets («וַיְהִי דְּבַר־יְהוָה אֶל־יוֹנָה»; «אֲדֹנָי יְהוִה דִּבֶּר מִי לֹא יִנָּבֵא») [disputed: g08.E111, g03-prophet]; U0559, The Scriptures of the prophets: spoken from God, written for those to whom the good news comes, and fulfilled in the Christ [disputed: g08.E111, g09.41].
+7. **Books**: Hebrews
 8. **Merged records**: Heb.P3.C.001 [g08.E111].
 9. **Open disagreements**:
    - (a) g08.E111 against g09.41, Scripture: the prophetic word, spoken from God and written for those at the end (U0559). g09 judged "same idea": both are God speaking in the prophets, by the Spirit, so that Scripture is his word to the present hearers (2 Pet 1:21 ἐλάλησαν ἀπὸ θεοῦ ἄνθρωποι; 1:19; Heb 1:1; 3:7), λαλέω of God through the prophets, and heeding it now, at both ends; its doubt is that g08.E111 includes God speaking in the Son and from heaven, and if that is its centre its own is narrower. g08 judged its own entry broader: both say the prophetic Scripture is God's speech by the Holy Spirit and is addressed to the present hearers (Heb 1:1-2; 3:7; 10:15; 2 Pet 1:21; 1 Cor 10:11), and its own also holds God's speaking in the Son and from heaven (12:25), which the other does not.
@@ -558,9 +567,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: The "today" of Psalm 95 is the hearers' own time, in which God's voice is heard, hardening is possible and entry into his rest remains open, so long as it is called to-day, for God appointed another day through David long after Joshua (Heb 3:7, 13, 15; 4:7; 13:8).
 3. **Original terms**: σήμερον (sēmeron, "today"); ἄχρις οὗ τὸ Σήμερον καλεῖται (achris hou to sēmeron kaleitai, "so long as it is called to-day", Heb 3:13); ὁρίζω ἡμέραν (horizō hēmeran, "to appoint a day", Heb 4:7).
 4. **Includes and excludes**: Includes the present day of hearing and opportunity, and Jesus Christ the same yesterday and today and for ever (13:8). Excludes the "today" of Ps 2:7 (Heb 1:5; 5:5), the day of the Son's begetting, and a day that has passed. Related: God's rest (U0685, g08.E122). Related, not merged: the last hour of 1 John 2:18 (U0611, g08.E25), which also names the hearers' present as a decisive time; no record joins them.
-5. **Belongs to**: U0105, YHWH's rest, and hearing his voice "today" [agreed]; U0680, God who speaks [recorded: g08.E112].
+5. **Belongs to**: U0105, YHWH's rest, and hearing his voice "today" [agreed]; U0680, God who speaks: in the prophets, in the Son, in Scripture today, from heaven [recorded: g08.E112].
 6. **Contains**: None.
-7. **Books**: Hebrews.
+7. **Books**: Hebrews
 8. **Merged records**: Heb.P3.C.002 [g08.E112].
 9. **Open disagreements**: None recorded.
 
@@ -572,7 +581,7 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 4. **Includes and excludes**: Includes the Son made complete for his office through suffering and obedience; the worshippers brought to the goal of drawing near to God with a cleansed conscience by the one offering; the faithful of old made complete with the hearers. Excludes moral improvement of the Son (4:15; 7:26), the completion the law could not give (7:19; 10:1), and the hearers' maturity (5:14; 6:1), related but not the same.
 5. **Belongs to**: None.
 6. **Contains**: None.
-7. **Books**: Hebrews.
+7. **Books**: Hebrews
 8. **Merged records**: Heb.P3.C.008 [g08.E117].
 9. **Open disagreements**: Whether the love of God made complete in 1 John (2:5; 4:12, 17-18 τετελείωται; ἡ τελεία ἀγάπη), compiled inside g08.E07 (U0598) and g08.E09 (U0593), is this concept. Same verb, but in 1 John it is love brought to completion in the believer, in Hebrews persons brought to their appointed end by God; member g08 did not merge them (g08.E117).
 
@@ -583,8 +592,8 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 3. **Original terms**: σκηνή (skēnē, "tent, tabernacle"); ἀληθινός (alēthinos, "true, real"); ὑπόδειγμα (hypodeigma, "copy"); σκιά (skia, "shadow"); τύπος (typos, "pattern", Heb 8:5); ἀντίτυπος (antitypos, "copy, counterpart", Heb 9:24); εἰκών (eikōn, "image", Heb 10:1).
 4. **Includes and excludes**: Includes the heavenly sanctuary where Christ ministers and which he entered, the earthly tent as copy and shadow made after the pattern, and the law as shadow of the good things to come. Excludes a later temple, which Hebrews does not name, and a heavenly sanctuary conceived apart from Christ's entry into it.
 5. **Belongs to**: None.
-6. **Contains**: U0778, shadow and body: the figures of the law and their reality in Christ [disputed: g08.E119, g10.E21].
-7. **Books**: Hebrews.
+6. **Contains**: U0778, A shadow of things to come, but the body is Christ's (σκιὰ τῶν μελλόντων, τὸ δὲ σῶμα τοῦ Χριστοῦ) [disputed: g08.E119, g10.E21].
+7. **Books**: Hebrews
 8. **Merged records**: Heb.P3.C.010 [g08.E119].
 9. **Open disagreements**:
    - (a) The Hebrews record says this concept contains the better things (Heb.P3.C.033, U0693). Member g08 reads the better things as broader than the tent (they include the Son above the angels, hope, covenant, promises, resurrection) and keeps them as their own entry related to this one (g08.E132). Kept open (g08.E119).
@@ -598,7 +607,7 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 4. **Includes and excludes**: Includes the access Jesus opened by his blood, the approach to the throne of grace and into the holy places with confidence, the coming to Mount Zion and to God the judge, and the confidence that must be held fast. Excludes the approach the law allowed to the high priest once a year (9:7), the approach to the mountain that could be touched (12:18), and confidence resting on oneself.
 5. **Belongs to**: None.
 6. **Contains**: None.
-7. **Books**: Hebrews.
+7. **Books**: Hebrews
 8. **Merged records**: Heb.P3.C.016 [g08.E121].
 9. **Open disagreements**: Whether boldness before him in 1 John (U0632, g08.E50) and this drawing near with confidence are one concept is kept open under that entry (g08.E121).
 
@@ -609,8 +618,8 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 3. **Original terms**: κατάπαυσις (katapausis, "rest"); καταπαύω (katapauō, "to rest, give rest"); σαββατισμός (sabbatismos, "sabbath rest", Heb 4:9).
 4. **Includes and excludes**: Includes God's own rest after creation, the call to enter it by faith, its remaining open "today", and resting from one's works. Excludes the land of Canaan as the rest (4:8) and a rest that is only cessation of labour without entering God's rest. The Hebrews record joins rest to "today" (U0681, g08.E112), to faith (U0551, g08.E40) and to the promise (U0014, g08.E95).
 5. **Belongs to**: None.
-6. **Contains**: U0004, the seventh day: God's rest [disputed: g01-004, g08.E122].
-7. **Books**: Hebrews.
+6. **Contains**: U0004, The seventh day: God's rest [disputed: g01-004, g08.E122].
+7. **Books**: Hebrews
 8. **Merged records**: Heb.P3.C.017 [g08.E122].
 9. **Open disagreements**:
    - (a) g08.E122 against g01-106, YHWH's rest, and hearing his voice "today" (U0105). g08 judged "same idea": Heb 3:11; 4:3, 7, 9 and Ps 95:11 (אֲשֶׁר־נִשְׁבַּעְתִּי בְאַפִּי אִם־יְבֹאוּן אֶל־מְנוּחָתִי) with 95:7 "today" and Ps 132:8, 14: Hebrews expounds the other's verse word by word, and both join YHWH's rest to the oath and to the "today" of hearing; its doubt is that its own also joins God's seventh-day rest (Heb 4:4, Gen 2:2), which the other's record leaves open, and the other also has Zion as YHWH's resting place (Ps 132:14), which Hebrews does not use. g01 judged "related but distinct": Hebrews quotes Ps 95:11 and joins it to Gen 2:2 as one rest that remains for the people of God; its doubt is that Hebrews makes the rest of Ps 95 God's seventh-day rest and excludes the land (4:8), while in the Psalms the rest is the land and YHWH's resting place (Deut 12:9; Ps 132:8, 14), with another word; g01 keeps them distinct for the first hearers, and the joining is later Scripture's disclosure. Note: U0681 ("today"), the companion entry of this one in Hebrews, is agreed narrower than U0105.
@@ -623,8 +632,8 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 3. **Original terms**: ἡ οἰκουμένη ἡ μέλλουσα (hē oikoumenē hē mellousa, "the world to come"); δυνάμεις μέλλοντος αἰῶνος (dynameis mellontos aiōnos, "powers of the age to come", Heb 6:5); τὰ μέλλοντα ἀγαθά (ta mellonta agatha, "the good things to come"); ἡ μέλλουσα (hē mellousa, "the one to come", of the city, Heb 13:14).
 4. **Includes and excludes**: Includes the order God is bringing, already tasted and not yet seen in full: the world to come subjected to man in Jesus, the powers of the age to come, the good things of which the law was a shadow, and the city to come. Excludes the present world, whose heavens wear out (1:11) and which will be shaken (12:27). Related: the final shaking and the kingdom that cannot be shaken (U0473, g08.E131), which the Hebrews record joins to this.
 5. **Belongs to**: None.
-6. **Contains**: U0687, the city God has prepared: the heavenly and new Jerusalem [recorded: g08.E123].
-7. **Books**: Hebrews.
+6. **Contains**: U0687, The city God has prepared: the heavenly and new Jerusalem [recorded: g08.E123].
+7. **Books**: Hebrews
 8. **Merged records**: Heb.P3.C.027 [g08.E123].
 9. **Open disagreements**:
    - (a) Whether this and the new creation of Galatians (U0677) are one concept is kept open under U0677 (g08.E123).
@@ -636,9 +645,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: The city God built and prepared, which Abraham looked for and which the patriarchs sought as a heavenly homeland while strangers and pilgrims on the earth, is the heavenly Jerusalem, the city of the living God, to which the hearers have come and which they seek as the city to come, and which comes down out of heaven from God as the holy city, new Jerusalem, prepared as a bride adorned for her husband, where the tent of God is with men and he dwells with them as his peoples (Heb 11:9-10, 13-16; 12:22; 13:14; Rev 21:2-3).
 3. **Original terms**: πόλις (polis, "city"); θεμέλιοι (themelioi, "foundations", Heb 11:10; Rev 21:14); τεχνίτης καὶ δημιουργός (technitēs kai dēmiourgos, "builder and maker", Heb 11:10); πατρίς (patris, "homeland", Heb 11:14); ἐπουράνιος (epouranios, "heavenly"); ξένοι καὶ παρεπίδημοι (xenoi kai parepidēmoi, "strangers and pilgrims", Heb 11:13); ἡ νύμφη (hē nymphē, "the bride", Rev 21:2); Ἰερουσαλὴμ καινή (Ierousalēm kainē, "new Jerusalem"); ἡ σκηνὴ τοῦ θεοῦ (hē skēnē tou theou, "the tent of God", Rev 21:3); σκηνόω (skēnoō, "to dwell as in a tent", Rev 21:3).
 4. **Includes and excludes**: Includes the city God built and prepared, the heavenly homeland sought by strangers on earth, the heavenly Jerusalem to which the hearers have come, and the city to come (g08.E124); the holy city coming down from God as a bride; God's dwelling with mankind (Ezek 37:27; Zech 2:15 LXX); the city with no temple, lit by God and the Lamb, built on the tribes and the apostles, open to the nations and closed to the unclean; the marriage of the Lamb; the city as the counterpart of Babylon (U0345, g12.E57) (g12.E59). Excludes the land of promise in which Abraham sojourned as a foreign land (Heb 11:9) and the earthly city outside whose gate Jesus suffered (Heb 13:12) (g08.E124); the heavenly temple of Rev 11:19 and 15:5, which the city replaces (21:22) but which the text does not treat as the same thing (g12.E59). Near it: Christ purifying for himself a people (Titus 2:14, taking up Ezek 37:23; U0128, g12.E40), beside "they will be his peoples" (Rev 21:3, taking up Ezek 37:27) (g12.E59).
-5. **Belongs to**: U0686, the world and the good things to come [recorded: g08.E124]; U0745, the new creation and the end of the curse [recorded: g12.E59].
+5. **Belongs to**: U0686, The world and the good things to come (ἡ οἰκουμένη ἡ μέλλουσα) [recorded: g08.E124]; U0745, New heavens and a new earth (καινοὶ οὐρανοὶ καὶ γῆ καινή); "Behold, I make all things new" (ἰδοὺ καινὰ ποιῶ πάντα) [recorded: g12.E59].
 6. **Contains**: None.
-7. **Books**: Hebrews, Revelation.
+7. **Books**: Hebrews, Revelation
 8. **Merged records**: Heb.P3.C.018 [g08.E124]; Rev.P3.CON12 [g12.E59].
 9. **Open disagreements**:
    - (a) Whether the Jerusalem above of Gal 4:26 (U0668, g08.E97) is this concept is kept open under U0668 (g08.E124).
@@ -655,8 +664,8 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 3. **Original terms**: κατέχω (katechō, "to hold fast"); κρατέω (krateō, "to hold firmly", Heb 4:14; 6:18); ὁμολογία (homologia, "confession"); μέχρι τέλους / ἄχρι τέλους (mechri telous / achri telous, "to the end"); βέβαιος (bebaios, "firm"); μέτοχοι τοῦ Χριστοῦ (metochoi tou Christou, "companions of the Christ", Heb 3:14).
 4. **Includes and excludes**: Includes keeping firm to the end the confession, confidence and hope received, as the condition of being God's house and sharers of the Christ, with endurance as its narrower part. Excludes reception without continuance, and holding to strange teachings (13:9). Related by contrast: falling away (U0658), which the Hebrews record sets against this.
 5. **Belongs to**: None.
-6. **Contains**: U0561, affliction suffered for the word, and endurance [recorded: g08.E125].
-7. **Books**: Hebrews.
+6. **Contains**: U0561, Suffering, affliction and the testing of faith, and endurance (ὑπομονή) [recorded: g08.E125].
+7. **Books**: Hebrews
 8. **Merged records**: Heb.P3.C.021 [g08.E125].
 9. **Open disagreements**: Whether holding fast the confession and the confession of Jesus in 1 John and 2 John (U0626, g08.E41) are one concept. For: Heb 4:14; 10:23 (ὁμολογία) and 1 John 2:23; 4:15 (ὁμολογεῖν) share the root, and 2 John 9 (abiding in the teaching) and Jude 20-21 (keep yourselves) name continuance. Against: Hebrews stresses continuance to the end, 1 John and 2 John the content and act of confessing. Not merged by member g08 (g08.E125).
 
@@ -667,8 +676,8 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 3. **Original terms**: ἐλπίς (elpis, "hope"); ἡ προκειμένη ἐλπίς (hē prokeimenē elpis, "the hope set before", Heb 6:18); ἄγκυρα (ankyra, "anchor", Heb 6:19); ἐλπιζόμενα (elpizomena, "things hoped for", Heb 11:1).
 4. **Includes and excludes**: Includes the sure expectation of what God has promised, set before believers, by which they draw near to God, an anchor entering within the veil. Excludes hope resting on the law (7:19), and wishful expectation without God's oath.
 5. **Belongs to**: None.
-6. **Contains**: U0595, hope [disputed: g09.4.1, g08.E127].
-7. **Books**: Hebrews.
+6. **Contains**: U0595, Hope: the hope of the Lord's appearing and of glory [disputed: g09.4.1, g08.E127].
+7. **Books**: Hebrews
 8. **Merged records**: Heb.P3.C.022 [g08.E127].
 9. **Open disagreements**:
    - (a) Whether this and the hope of his appearing in 1 John 3:3 (g08.E03, now in U0595) are one concept is kept open by member g08. Gal 5:5 (ἐλπίδα δικαιοσύνης) names a hope inside g08.E89 (U0662). Not merged (g08.E127).
@@ -683,7 +692,7 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 4. **Includes and excludes**: Includes the shame that falls on Christ and on those who side with him and his people: Jesus' cross and suffering without the gate, Moses' choice, the hearers' former reproach, and the call to bear his reproach without the camp. Excludes shame for sin (6:6, related and inverse) and the honour of the world (11:26). Related: the cross in Galatians (U0666, g08.E93); endurance (U0561, g08.E126); and the city to come (U0687, g08.E124), which the Hebrews record joins to this.
 5. **Belongs to**: None.
 6. **Contains**: None.
-7. **Books**: Hebrews.
+7. **Books**: Hebrews
 8. **Merged records**: Heb.P3.C.026 [g08.E128].
 9. **Open disagreements**: Whether this is one concept with persecution in Galatians (U0676, g08.E106) is kept open under U0676 (g08.E128).
 
@@ -694,8 +703,8 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 3. **Original terms**: λατρεύω / λατρεία (latreuō / latreia, "to serve, worship / service"); εὐαρέστως (euarestōs, "acceptably", Heb 12:28); εὐαρεστέω (euaresteō, "to please", Heb 11:5-6); εὐάρεστος τῷ θεῷ (euarestos tō theō, "well pleasing to God", Rom 12:1; Phil 4:18); θυσία αἰνέσεως (thysia aineseōs, "sacrifice of praise", Heb 13:15); εὐποιΐα καὶ κοινωνία (eupoiia kai koinōnia, "doing good and communicating", Heb 13:16); θυσία (thysia, "sacrifice"); θυσία ζῶσα (thysia zōsa, "living sacrifice", Rom 12:1); λογικὴ λατρεία (logikē latreia, "reasonable worship", Rom 12:1); παρίστημι (paristēmi, "to present"); θυσία καὶ λειτουργία τῆς πίστεως (thysia kai leitourgia tēs pisteōs, "sacrifice and priestly service of faith", Phil 2:17); σπένδομαι (spendomai, "I am poured out as a libation", Phil 2:17); ὀσμὴ εὐωδίας, θυσία δεκτή (osmē euōdias, thysia dektē, "fragrant aroma, acceptable sacrifice", Phil 4:18); λειτουργός (leitourgos, "minister, priestly servant", Rom 15:16); ἀνακαίνωσις τοῦ νοός (anakainōsis tou noos, "renewal of the mind", Rom 12:2).
 4. **Includes and excludes**: Includes service of God made possible by the cleansed conscience, rendered with reverence, offered through Jesus as praise and as doing good and communicating, and God's working in his people what pleases him (g08.E129); the reversal of the worship of the creature and the unfit mind (Rom 1:24-28 answered by 12:1-2); Epaphroditus' service as λειτουργία (Phil 2:25, 30) (g10.E31). Excludes the service of the earthly tent, which could not cleanse the worshipper (Heb 9:9; 10:2; 13:10), and pleasing God without faith (11:6) (g08.E129); sacrifice of animals; a sacrifice that atones for sin (Philippians does not say so); a temple ritual performed by the church; conformity to this age (g10.E31). Related, not joined by any record: 1 John 3:22 (τὰ ἀρεστὰ ἐνώπιον αὐτοῦ ποιοῦμεν, inside g08.E67, U0520, and g08.E08, U0599) and Gal 1:10 (pleasing men or God, inside g08.E88, U0661) (g08.E129).
 5. **Belongs to**: None.
-6. **Contains**: U0606, Christ's giving of himself, and his self-giving as an offering to God [recorded: g10.E31]; U0900, Paul's death as an offering and a departure [one member: g10.E31].
-7. **Books**: Hebrews, Romans, Philippians.
+6. **Contains**: U0606, Christ's giving of himself for us and for our sins: the ransom, the blood of the covenant, redemption [recorded: g10.E31]; U0900, I am now ready to be offered (ἤδη σπένδομαι), and the time of my departure (ἀνάλυσις) is at hand [one member: g10.E31].
+7. **Books**: Hebrews, Romans, Philippians
 8. **Merged records**: Heb.P3.C.029 [g08.E129]; Rom.P3.concept.18, Phil.P3.C.020 [g10.E31].
 9. **Open disagreements**:
    - (a) No disagreement on the merge within g10.E31: the Philippians record names Rom 12:1 and 15:16 as the same words for the same thing (εὐάρεστος τῷ θεῷ; λειτουργός). Whether Christ's self-giving (g10.E23, U0606) belongs to this concept or only shares its words (ὀσμὴ εὐωδίας, Eph 5:2; Phil 4:18) is left open; it is named here for that reason (g10.E31).
@@ -711,7 +720,7 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 4. **Includes and excludes**: Includes the angels as God's servants, sent for the heirs of salvation, mediators of the law, worshippers of the firstborn, not rulers of the world to come, and present in the heavenly city. Excludes angels as objects of worship or sharers of the Son's rank, and the "angels" of 13:2 (the guests of Gen 18-19), which are related. The Hebrews record sets the angels in contrast with the Son (U0565, g08.E113).
 5. **Belongs to**: None.
 6. **Contains**: None.
-7. **Books**: Hebrews.
+7. **Books**: Hebrews
 8. **Merged records**: Heb.P3.C.030 [g08.E130].
 9. **Open disagreements**: Whether the angels who kept not their own principality in Jude 6 (U0635, g08.E55) and the angels through whom the law was given in Gal 3:19 (inside g08.E90, U0663) and Gal 1:8; 4:14 belong here as one concept of the angels. For: Heb 2:2 and Gal 3:19 name the same mediation of the law. Against: Jude names fallen angels, which Hebrews does not mention. Not merged by member g08 (g08.E130).
 
@@ -723,7 +732,7 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 4. **Includes and excludes**: Includes all that God gives in the Son set above what he gave before. Excludes comparisons between God's gift and a human invention, which the text never makes, and the lesser and greater of blessing (7:7), the ground of one argument and related.
 5. **Belongs to**: None.
 6. **Contains**: None.
-7. **Books**: Hebrews.
+7. **Books**: Hebrews
 8. **Merged records**: Heb.P3.C.033 [g08.E132].
 9. **Open disagreements**:
    - (a) The Hebrews record of the true tent (Heb.P3.C.010, U0683) says that concept contains this one; this record itself names it only as joined to the covenant, hope and the tent. Member g08 reads it as broader than the tent and keeps it as its own entry, related to the true tent (U0683), the covenant (U0408, g08.E118) and hope (U0689). Kept open (g08.E132).
@@ -735,9 +744,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: The state in which God's people are to be found at the Lord's coming, blameless in holiness before God, spotless and without fault before him, which the apostles pray for, God brings about and the believers are to be diligent in (1 Thess 2:10; 3:13; 5:23-24; 2 Pet 3:11-14).
 3. **Original terms**: ἄμεμπτος, ἀμέμπτως (amemptos, amemptōs, "blameless, blamelessly"); ἐν ἁγιωσύνῃ (en hagiōsynē, "in holiness"); ἄσπιλοι καὶ ἀμώμητοι (aspiloi kai amōmētoi, "spotless and blameless"); αὐτῷ εὑρεθῆναι (autō heurethēnai, "to be found by him"); ἐν ἁγίαις ἀναστροφαῖς καὶ εὐσεβείαις (en hagiais anastrophais kai eusebeiais, "in holy conduct and godliness", 2 Pet 3:11).
 4. **Includes and excludes**: Includes the prayer-wishes of 1 Thess 3:13 and 5:23; the apostles' own blameless conduct among the believers (1 Thess 2:10); the holy conduct and godliness fitting for those who await the day, and their being found spotless, blameless and in peace (2 Pet 3:11-14); God's keeping and completing it (1 Thess 5:24). Excludes sinlessness claimed for the present; good repute among men; conduct considered apart from the coming (2 Pet 3:11-14 draws it from the day with οὖν and διό).
-5. **Belongs to**: U0542, the coming (παρουσία) of the Lord Jesus and the day of the Lord [recorded: g09.1.1]; U0065, holiness: God making his people holy [recorded: g09.1.1]; U0775, holy and blameless before God [disputed: g09.1.1, g10.E16].
+5. **Belongs to**: U0542, The coming of the Lord Jesus: his parousia, revelation and appearing, and the day of the Lord [recorded: g09.1.1]; U0065, "Ye shall be holy; for I am holy": the holiness of God's people [recorded: g09.1.1]; U0775, Holy and without blame before him (ἁγίους καὶ ἀμώμους κατενώπιον αὐτοῦ): presented complete in Christ [disputed: g09.1.1, g10.E16].
 6. **Contains**: None.
-7. **Books**: 1 Thessalonians, 2 Peter.
+7. **Books**: 1 Thessalonians, 2 Peter
 8. **Merged records**: 1Thess.P3.concept.09, 2Pet.P3.concept.27 [g09.1.1].
 9. **Open disagreements**:
    - (a) The merge across authors. 1 Thess 3:13; 5:23 and 2 Pet 3:11-14 use different words (ἄμεμπτος; ἄσπιλοι καὶ ἀμώμητοι) for being found without fault at the coming. Member g09 merged them because the passages state one idea, holiness and blamelessness before the Lord at his coming; 1 Cor 1:8 (ἀνεγκλήτους ἐν τῇ ἡμέρᾳ, within 1Cor.P3.CON19, in U0542) states it too. Left for the council to confirm (g09.1.1).
@@ -751,9 +760,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: Christ's resurrection is the first part of the one harvest of the dead who are his, which pledges the rest: Christ the firstfruits, then those who are Christ's at his coming (1 Cor 15:20, 23).
 3. **Original terms**: ἀπαρχὴ τῶν κεκοιμημένων (aparchē tōn kekoimēmenōn, "firstfruits of them that are asleep"); ἀπαρχὴ Χριστός, ἔπειτα οἱ τοῦ Χριστοῦ (aparchē Christos, epeita hoi tou Christou, "Christ the firstfruits, then those of Christ").
 4. **Includes and excludes**: Includes 1 Cor 15:20 and 15:23. Excludes the household of Stephanas as ἀπαρχὴ τῆς Ἀχαΐας (1 Cor 16:15), the same word of first converts, and 2 Thess 2:13 ἀπαρχήν (a reading handed on, 2Thess H-06), which no record ties to this concept.
-5. **Belongs to**: U0377, the resurrection of the dead [recorded: g09.1.2.1].
+5. **Belongs to**: U0377, The resurrection of the dead: death swallowed up, and Jesus raised [recorded: g09.1.2.1].
 6. **Contains**: None.
-7. **Books**: 1 Corinthians.
+7. **Books**: 1 Corinthians
 8. **Merged records**: 1Cor.P3.CON11 [g09.1.2.1].
 9. **Open disagreements**: None recorded.
 
@@ -763,9 +772,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: The believers' present body is an earthly tent, and God has prepared for them an eternal dwelling from heaven, so that what is mortal is swallowed up of life (2 Cor 4:14, 17-18; 5:1-8).
 3. **Original terms**: ἡ ἐπίγειος ἡμῶν οἰκία τοῦ σκήνους (hē epigeios hēmōn oikia tou skēnous, "our earthly house of the tent"); οἰκοδομὴ ἐκ θεοῦ, οἰκία ἀχειροποίητος (oikodomē ek theou, oikia acheiropoiētos, "a building from God, a house not made with hands"); ἐπενδύσασθαι (ependysasthai, "to be clothed over"); ἵνα καταποθῇ τὸ θνητὸν ὑπὸ τῆς ζωῆς (hina katapothē to thnēton hypo tēs zōēs, "that what is mortal may be swallowed up of life"); αἰώνιον βάρος δόξης (aiōnion baros doxēs, "an eternal weight of glory", 2 Cor 4:17).
 4. **Includes and excludes**: Includes 2 Cor 4:14, 4:17-18 and 5:1-8: groaning and longing to be clothed over, the eternal weight of glory produced by affliction, walking by faith and preferring to be at home with the Lord. Excludes wishing to be unclothed (rejected in 5:4), and the putting off of the tent at death as 2 Pet 1:13-14 states it, which is the body as a tent laid aside at death (U0746, g09.47).
-5. **Belongs to**: U0377, the resurrection of the dead [disputed: g09.1.2.2, g04.49].
+5. **Belongs to**: U0377, The resurrection of the dead: death swallowed up, and Jesus raised [disputed: g09.1.2.2, g04.49].
 6. **Contains**: None.
-7. **Books**: 2 Corinthians.
+7. **Books**: 2 Corinthians
 8. **Merged records**: 2Cor.CO24 [g09.1.2.2].
 9. **Open disagreements**:
    - (a) The record itself gives no broader concept; the relation to the resurrection is drawn by member g09 from the record's own link to 1 Cor 15 and from the wording at both ends. The record excludes "the resurrection described in detail", so the concept study should test whether 2 Cor 5:1-8 is a form of the resurrection or a distinct concept of the dwelling from heaven (g09.1.2.2).
@@ -777,9 +786,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: At his coming believers, the dead raised and the living caught up, are gathered to the Lord Jesus and are with him from then on, for ever (1 Thess 4:14, 17; 5:10; 2 Thess 2:1).
 3. **Original terms**: σὺν κυρίῳ (syn kyriō, "with the Lord"); σὺν αὐτῷ (syn autō, "with him"); ἅμα σὺν αὐτῷ ζήσωμεν (hama syn autō zēsōmen, "we may live together with him", 1 Thess 5:10); ἁρπαγησόμεθα ... εἰς ἀπάντησιν τοῦ κυρίου (harpagēsometha ... eis apantēsin tou kyriou, "we shall be caught up ... to meet the Lord", 1 Thess 4:17); ἡμῶν ἐπισυναγωγὴ ἐπ’ αὐτόν (hēmōn episynagōgē ep’ auton, "our gathering together to him", 2 Thess 2:1).
 4. **Includes and excludes**: Includes 1 Thess 4:14, 4:17, 5:10 and 2 Thess 2:1, where 2 Thessalonians takes up the teaching of 1 Thess 4:17 (link 2Thess.2.1b>L1). Excludes present communion with Christ by faith; being at home with the Lord after death (2 Cor 5:8), which no record places at the coming; any gathering of the church for worship or of the nations.
-5. **Belongs to**: U0542, the coming (παρουσία) of the Lord Jesus and the day of the Lord [recorded: g09.1.3].
+5. **Belongs to**: U0542, The coming of the Lord Jesus: his parousia, revelation and appearing, and the day of the Lord [recorded: g09.1.3].
 6. **Contains**: None.
-7. **Books**: 1 Thessalonians, 2 Thessalonians.
+7. **Books**: 1 Thessalonians, 2 Thessalonians
 8. **Merged records**: 1Thess.P3.concept.23, 2Thess.P3.concept.04 [g09.1.3].
 9. **Open disagreements**: g09.1.3 against g11.038, the coming of the Son of Man, the appearing of the Lord Jesus Christ (U0542). g09 judged its own entry narrower: its own is the gathering of believers to the Lord at his coming, and g11.038 is the coming, which includes that gathering (2 Thess 2:1; 1 Thess 4:17; Mark 13:27 καὶ τότε ἀποστελεῖ τοὺς ἀγγέλους καὶ ἐπισυνάξει τοὺς ἐκλεκτοὺς ἐκ τῶν τεσσάρων ἀνέμων); its doubt is that Mark has the angels gather the elect, 1 Thessalonians the dead raised and the living caught up to meet the Lord, and whether these are one gathering is for the concept study, though the shared ἐπισυνάγω / ἐπισυναγωγή and the setting at the coming suggest so. g11 did not judge the pair: judged by that member only. The relation to U0542 is in any case recorded by g09.1.3's own Belongs to field.
 
@@ -789,9 +798,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: Believers, once darkness, now belong to the light in the Lord and to the coming day, so that the day will not overtake them as a thief, and they walk as children of light, bear the fruit of light and expose the works of darkness, Christ shining on the one who rises from the dead, while those outside belong to night and darkness (1 Thess 5:4-5, 8; Eph 1:18; 4:18; 5:8-14; 6:12).
 3. **Original terms**: υἱοὶ φωτός (huioi phōtos, "sons of light"); υἱοὶ ἡμέρας (huioi hēmeras, "sons of day"); οὐκ ἐστὲ ἐν σκότει (ouk este en skotei, "you are not in darkness", 1 Thess 5:4); ἡμέρας ὄντες (hēmeras ontes, "being of the day", 1 Thess 5:8); σκότος (skotos, "darkness"); φῶς (phōs, "light"); τέκνα φωτός (tekna phōtos, "children of light", Eph 5:8); τὰ ἔργα τοῦ σκότους (ta erga tou skotous, "the works of darkness", Eph 5:11); ἐπιφαύσει σοι ὁ Χριστός (epiphausei soi ho Christos, "Christ will shine on you", Eph 5:14); πεφωτισμένοι (pephōtismenoi, "enlightened", Eph 1:18).
 4. **Includes and excludes**: Includes 1 Thess 5:4-5 and 5:8 (g09.1.4); the world-rulers of this darkness (Eph 6:12), and the once / now of Eph 2 returning in 5:8 (g10.E58). Excludes physical daylight; light as revelation in 2 Cor 4:4-6, which no record joins to this concept (g09.1.4); light as natural understanding, and darkness as ignorance only (g10.E58). Lies near: Rom 13:12 ("put off the works of darkness, put on the armour of light"), which the Ephesians record says Ephesians takes up, in U0542 (g10.E32); Col 1:12-13 (light and the dominion of darkness), in U0825 (g10.E104).
-5. **Belongs to**: U0371, light and darkness [agreed]; U0542, the coming (παρουσία) of the Lord Jesus and the day of the Lord [disputed: g09.1.4, g10.E32].
+5. **Belongs to**: U0371, Light and darkness [agreed]; U0542, The coming of the Lord Jesus: his parousia, revelation and appearing, and the day of the Lord [disputed: g09.1.4, g10.E32].
 6. **Contains**: None.
-7. **Books**: 1 Thessalonians, Ephesians.
+7. **Books**: 1 Thessalonians, Ephesians
 8. **Merged records**: 1Thess.P3.concept.25 [g09.1.4]; Eph.P3.C020 [g10.E58].
 9. **Open disagreements**:
    - (a) Whether Rom.P3.concept.20 (g10.E32, now U0542) and Col.concept.12 (g10.E104, now U0825) should be merged here, at least in part. For: Rom 13:12 sets the works of darkness against the armour of light, and Col 1:12-13 the lot in the light against the dominion of darkness, as Eph 5:8-11 does, and the Ephesians record names Rom 13:12, Col 1:12-13 and Acts 26:18. Against: the Romans record is defined by the nearness of the day, and the Colossians record by the transfer into the kingdom of the Son; neither names darkness and light as its concept. The source of Eph 5:14 is unsettled (g10.E58).
@@ -808,9 +817,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: Because the Lord's coming is at an hour not known and the believers belong to the day, his servants are to watch and be ready, with a clear mind, armed with faith, love and hope, and in Gethsemane the disciples are told to watch and pray and are found sleeping (1 Thess 5:6, 8; Matt 24:42-44; 25:13; 26:38-41; Mark 13:33-37; 14:34-41).
 3. **Original terms**: γρηγορέω (grēgoreō, "to keep awake, watch"); νήφω (nēphō, "to be sober", 1 Thess 5:6, 8); ἀγρυπνέω (agrypneō, "to be alert", Mark 13:33); βλέπετε (blepete, "watch, beware", Mark 13:33); ἕτοιμος (hetoimos, "ready", Matt 24:44); οὐκ οἴδατε τὴν ἡμέραν οὐδὲ τὴν ὥραν (ouk oidate tēn hēmeran oude tēn hōran, "you do not know the day or the hour", Matt 25:13).
 4. **Includes and excludes**: Includes 1 Thess 5:6 and 5:8 (g09.1.5); the faithful and wicked servant, the wise and foolish virgins, the talents entrusted until the master comes, and the command repeated in Gethsemane (Matt 26:38-41) (g10.E05); the parable of the doorkeeper and the scene in Gethsemane, which share the finding asleep (Mark 13:36; 14:37) (g11.039). Excludes literal wakefulness and abstinence, and 1 Thess 5:10, where γρηγορέω stands for being alive (g09.1.5); calculation of the time (Matt 24:36) (g10.E05); βλέπω of physical sight (Mark 8:23-24) (g11.039). Not in any record of this concept: 1 Cor 16:13 Γρηγορεῖτε and 1 Cor 15:34 ἐκνήψατε (g09.1.5).
-5. **Belongs to**: U0542, the coming (παρουσία) of the Lord Jesus and the day of the Lord [agreed]; U0217, God's righteous judgement (wrath) [recorded: g10.E05].
+5. **Belongs to**: U0542, The coming of the Lord Jesus: his parousia, revelation and appearing, and the day of the Lord [agreed]; U0217, The judgement of God, and of Christ, according to works [recorded: g10.E05].
 6. **Contains**: None.
-7. **Books**: 1 Thessalonians, Matthew, Mark.
+7. **Books**: 1 Thessalonians, Matthew, Mark
 8. **Merged records**: 1Thess.P3.concept.26 [g09.1.5]; Matt.P3.concept.21 [g10.E05]; Mark.P3.concept.watching [g11.039].
 9. **Open disagreements**:
    - (a) Whether this concept is one with Rom 13:11-14 (g10.E32, now in U0542), "already it is time for you to awake out of sleep" (ἐξ ὕπνου ἐγερθῆναι). For: both commands rest on the coming day and set wakefulness against sleep, and both records name 1 Thess 5:1-10. Against: Romans stresses that the day is near, Matthew that its hour is unknown. Kept by member g10 as a narrower concept named under both (g10.E05).
@@ -822,9 +831,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: God's judgement on a people waits until their sins reach full measure, and then comes (1 Thess 2:16, taken up from Gen 15:16).
 3. **Original terms**: ἀναπληρῶσαι αὐτῶν τὰς ἁμαρτίας (anaplērōsai autōn tas hamartias, "to fill up their sins").
 4. **Includes and excludes**: Includes 1 Thess 2:16, taken up from Gen 15:16 (Rahlfs οὔπω γὰρ ἀναπεπλήρωνται αἱ ἁμαρτίαι τῶν Αμορραίων, link 1Thess.2.13b>L0); the idea is stated also in Matt 23:32 and Dan 8:23. Excludes judgement of one person for one act.
-5. **Belongs to**: U0217, God's righteous judgement (wrath) [recorded: g09.2.1].
+5. **Belongs to**: U0217, The judgement of God, and of Christ, according to works [recorded: g09.2.1].
 6. **Contains**: None.
-7. **Books**: 1 Thessalonians.
+7. **Books**: 1 Thessalonians
 8. **Merged records**: 1Thess.P3.concept.27 [g09.2.1].
 9. **Open disagreements**: Stated once in the five books of member g09; the record stands as a concept because Gen 15:16 and Matt 23:32 state the same idea, and its other places come from books outside that member's set (g09.2.1).
 
@@ -834,9 +843,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: The end of those whom God judges is destruction that is eternal, from the face of the Lord and from the glory of his might (2 Thess 1:9; 2:3, 8, 10).
 3. **Original terms**: ὄλεθρος αἰώνιος (olethros aiōnios, "eternal destruction"); ἀπὸ προσώπου τοῦ κυρίου καὶ ἀπὸ τῆς δόξης τῆς ἰσχύος αὐτοῦ (apo prosōpou tou kyriou kai apo tēs doxēs tēs ischyos autou, "from the face of the Lord and from the glory of his might"); ὁ υἱὸς τῆς ἀπωλείας (ho huios tēs apōleias, "the son of perdition", 2 Thess 2:3); οἱ ἀπολλύμενοι (hoi apollymenoi, "those who are perishing", 2 Thess 2:10).
 4. **Includes and excludes**: Includes 2 Thess 1:9, in the words of Isaiah's refrain (Isa 2:10, 19, 21); 2 Thess 2:3, 2:8, 2:10. Excludes the affliction of believers, which leads to rest.
-5. **Belongs to**: U0217, God's righteous judgement (wrath) [disputed: g09.2.2, g10.E04].
+5. **Belongs to**: U0217, The judgement of God, and of Christ, according to works [disputed: g09.2.2, g10.E04].
 6. **Contains**: None.
-7. **Books**: 2 Thessalonians.
+7. **Books**: 2 Thessalonians
 8. **Merged records**: 2Thess.P3.concept.02 [g09.2.2].
 9. **Open disagreements**:
    - (a) Whether ἀπό in 2 Thess 1:9 means "away from" or "from (proceeding from)" the face of the Lord is handed on (2Thess H-10); the name of the entry gives the ASV wording "from the face of the Lord", which keeps both readings open and does not decide it (the record's own name has "away from"). 2 Pet 2:1, 3 and 3:7 (ἀπώλεια) are in the 2 Peter record merged by member g09 into the broader entry (U0217), not here (g09.2.2).
@@ -848,9 +857,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: Salvation is God's rescue of his people from the coming wrath through the Lord Jesus who died for them, the goal to which God appointed them and the final standing of the believer before God, worn now as hope and worked out with fear and trembling as God works, set against destruction, and awaited from heaven in the Saviour, the Lord Jesus Christ (1 Thess 1:10; 2:16; 5:8-10; Phil 1:19, 28; 2:12; 3:20).
 3. **Original terms**: σωτηρία (sōtēria, "salvation"); σῴζω (sōzō, "to save"); σωτήρ (sōtēr, "Saviour", Phil 3:20); ῥύομαι (rhyomai, "to rescue", 1 Thess 1:10); περιποίησις σωτηρίας (peripoiēsis sōtērias, "obtaining of salvation", 1 Thess 5:9); περικεφαλαία ἐλπὶς σωτηρίας (perikephalaia elpis sōtērias, "helmet, the hope of salvation", 1 Thess 5:8); ἀπώλεια (apōleia, "destruction", Phil 1:28); τὴν ἑαυτῶν σωτηρίαν κατεργάζεσθε (tēn heautōn sōtērian katergazesthe, "work out your own salvation", Phil 2:12); τοῦτό μοι ἀποβήσεται εἰς σωτηρίαν (touto moi apobēsetai eis sōtērian, "this will turn out for my salvation", Phil 1:19, from Job 13:16).
 4. **Includes and excludes**: Includes 1 Thess 1:10; 2:16; 5:8-10, where salvation is set against wrath each time (g09.3); the church's steadfastness as a sign of its salvation from God (Phil 1:28) (g10.E85). Excludes rescue from present affliction, which believers are appointed to endure (1 Thess 3:3) (g09.3); release from prison or bodily danger as the whole of it (Phil 1:19-20), and a salvation achieved apart from God's working (Phil 2:13) (g10.E85). Lies near: grace, "by grace have ye been saved" (Eph 2:5, 8; U0594, g10.E09); "salvation is nearer" (Rom 13:11; U0542, g10.E32); "he shall save his people from their sins" (Matt 1:21; U0554, g10.E55) (g10.E85).
-5. **Belongs to**: U0550, salvation from God [agreed].
+5. **Belongs to**: U0550, Salvation from God, and God our Saviour [agreed].
 6. **Contains**: None.
-7. **Books**: 1 Thessalonians, Philippians.
+7. **Books**: 1 Thessalonians, Philippians
 8. **Merged records**: 1Thess.P3.concept.04 [g09.3]; Phil.P3.C.017 [g10.E85].
 9. **Open disagreements**:
    - (a) Salvation is named in records of other books of member g09 without a record of its own: 2 Thess 2:10, 13 (in God's choosing and calling, U0584), 2 Pet 3:15 (in the Lord's patience for repentance, U0744), 1 Cor 1:18, 21 (in the word of the cross, U0747), 2 Cor 6:2 (in reconciliation, U0765). Whether they should be gathered here is left to the council (g09.3).
@@ -867,9 +876,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: Faith, love and hope are named together as the marks of the believers' life that the gospel produces, faith directed to the Lord Jesus and love directed to all his holy ones, working, labouring and enduring, held together and grounded in the hope laid up in heaven, and put on as armour, with the prayer that faith become effective in deeds of love (1 Thess 1:3; 3:6; 5:8; Col 1:4-5, 23; 2:2; 3:14; Phlm 5-6).
 3. **Original terms**: ἡ πίστις, ἡ ἀγάπη, ἡ ἐλπίς (hē pistis, hē agapē, hē elpis, "faith, love, hope"); τὸ ἔργον τῆς πίστεως ... ὁ κόπος τῆς ἀγάπης ... ἡ ὑπομονὴ τῆς ἐλπίδος (to ergon tēs pisteōs ... ho kopos tēs agapēs ... hē hypomonē tēs elpidos, "the work of faith, the labour of love, the endurance of hope", 1 Thess 1:3); τὴν πίστιν ὑμῶν ἐν Χριστῷ Ἰησοῦ καὶ τὴν ἀγάπην ἣν ἔχετε εἰς πάντας τοὺς ἁγίους (tēn pistin hymōn en Christō Iēsou kai tēn agapēn hēn echete eis pantas tous hagious, Col 1:4); τὴν ἀγάπην καὶ τὴν πίστιν ἣν ἔχεις πρὸς τὸν κύριον Ἰησοῦν καὶ εἰς πάντας τοὺς ἁγίους (Phlm 5); ἐνεργὴς γένηται (energēs genētai, "may become effective", Phlm 6); σύνδεσμος τῆς τελειότητος (syndesmos tēs teleiotētos, "bond of completeness", Col 3:14).
 4. **Includes and excludes**: Includes 1 Thess 1:3; 3:6; 5:8, and the three named together in 1 Cor 13:13 (νυνὶ δὲ μένει πίστις, ἐλπίς, ἀγάπη), which the 1 Corinthians record of love cites (g09.4); the faith in which they must remain (Col 1:23) and love that knits the church together (Col 2:2) (g10.E26). Excludes any fourth member, and each of the three taken alone, which are the narrower entries (g09.4); faith as assent without hope or apart from love, and love as feeling without the bond it makes (g10.E26). Note: Eph 1:15 has the same pair, and no Ephesians record compiles it (g10.E26).
-5. **Belongs to**: U0705, love [disputed: g10.E26, g09.4].
-6. **Contains**: U0595, hope [recorded: g09.4, g10.E26]; U0704, the faith of the believers, growing and at work [recorded: g09.4]; U0705, love [disputed: g09.4, g10.E26].
-7. **Books**: 1 Thessalonians, Colossians, Philemon.
+5. **Belongs to**: U0705, Love (ἀγάπη) [disputed: g10.E26, g09.4].
+6. **Contains**: U0595, Hope: the hope of the Lord's appearing and of glory [recorded: g09.4, g10.E26]; U0704, The faith of the believers, growing and at work [recorded: g09.4]; U0705, Love (ἀγάπη) [disputed: g09.4, g10.E26]; U0593, Love of one another: brotherly love [recorded: g09.4.3.1].
+7. **Books**: 1 Thessalonians, Colossians, Philemon
 8. **Merged records**: 1Thess.P3.concept.05 [g09.4]; Col.concept.11, Phlm.P3.concept.02 [g10.E26].
 9. **Open disagreements**:
    - (a) Whether the triad of Colossians (faith, love, hope) and the pair of Philemon (faith and love) are one concept. For: Col 1:4 and Phlm 5 name the same two with the same objects, the Lord Jesus and "all the saints", and Col 1:5 adds hope as the ground of both. Against: the Philemon record defines its concept by faith that works as love (Gal 5:6), which the Colossians record does not state, and Colossians makes hope a member of the concept (g10.E26).
@@ -881,13 +890,14 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: The believers' faith grows, endures in persecution and believes the apostles' testimony and the truth, and God fulfils its work in power (2 Thess 1:3, 4, 10, 11; 2:13; 3:2).
 3. **Original terms**: πίστις (pistis, "faith"); πιστεύειν (pisteuein, "to believe"); ἔργον πίστεως (ergon pisteōs, "work of faith"); ὑπεραυξάνει ἡ πίστις (hyperauxanei hē pistis, "faith grows exceedingly").
 4. **Includes and excludes**: Includes 2 Thess 1:3, 4, 10, 11; 2:13; 3:2, and its taking up of 1 Thess 1:3 τοῦ ἔργου τῆς πίστεως. Excludes the faithfulness of the Lord (2 Thess 3:3), which the wording sets beside it as a different thing (οὐ γὰρ πάντων ἡ πίστις. πιστὸς δέ ἐστιν ὁ κύριος).
-5. **Belongs to**: U0703, faith, love and hope [recorded: g09.4.2]; U0551, faith: believing, and unbelief [disputed: g09.4.2, g08.E40, g11.013].
+5. **Belongs to**: U0703, Faith, love and hope [recorded: g09.4.2]; U0551, Faith (πίστις), believing (πιστεύω), and unbelief [disputed: g09.4.2, g08.E40, g11.013].
 6. **Contains**: None.
-7. **Books**: 2 Thessalonians.
+7. **Books**: 2 Thessalonians
 8. **Merged records**: 2Thess.P3.concept.13 [g09.4.2].
 9. **Open disagreements**:
    - (a) g09.4.2 against g08.E40, faith (U0551). g09 judged its own entry narrower: g08.E40 is faith in its whole reach (Abraham's faith reckoned as righteousness, faith by which the righteous live and endure; Gal 5:6; Heb 10:36, 38), and its own is the believers' faith in one church, growing and enduring in persecution (2 Thess 1:4, 11). g08 judged "same idea": the believers' faith at work and enduring (Gal 5:6; Heb 10:39; 11:1; 1 Thess 1:3; 3:10); its doubt is that the other entry is limited to the faith of believers, while its own also holds Abraham's faith and the faith that came (Gal 3:23), so that it could be judged broader.
    - (b) g09.4.2 against g11.013, believing, and unbelief (U0551). g09 judged its own entry narrower: g11.013 is believing in its whole reach in John and Mark, set against unbelief, and its own is the believers' faith growing and enduring (2 Thess 1:3, 10; 3:2; Mark 1:15; John 20:31). g11 judged "same idea": the believers' faith that endures under persecution and believes the testimony (2 Thess 1:4, 10; John 17:20; 20:31); its doubt is that g09.4.2 is the faith of a church that grows, within the triad, a form of the one concept rather than a different idea, and that g09 may place it only under the triad.
+   - (c) g09.4.2 against g07.E60, faith that saves, shown in what it does (U0551). g09 judged "related but distinct": both speak of faith that is at work (1 Thess 1:3 τοῦ ἔργου τῆς πίστεως; 2 Thess 1:11 πληρώσῃ ... ἔργον πίστεως ἐν δυνάμει; Jas 2:17 οὕτως καὶ ἡ πίστις, ἐὰν μὴ ἔχῃ ἔργα, νεκρά ἐστιν; Luke 7:50 ἡ πίστις σου σέσωκέν σε), but g07.E60 is faith that saves and is shown in works, set against dead faith, and g09.4.2 the faith of a church that grows and endures, whose work God fulfils; g09 recorded no doubt. g07 did not judge the pair: judged by that member only. With (a) and (b), this is why U0551 is named in field 5 as disputed.
 
 ### U0705. Love (ἀγάπη)
 
@@ -895,9 +905,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: The Father loves the Son, and God so loved the world that he gave his Son and shows his love in Christ's death for sinners and pours it into hearts by the Spirit; Jesus loved his own to the end and commands them to love one another as he loved them; and believers, beloved by the Lord, love God, the Lord and one another without hypocrisy, owing nothing but love, which builds up, seeks not its own, ranks above every gift, never faileth, fulfils the law and is shown in keeping his commandments and in deeds that refresh the saints (John 3:16, 35; 13:1, 34; 14:15; 15:9-13; 17:24-26; 2 Thess 1:3; 2:13, 16; 3:5; 1 Cor 8:1, 3; 12:31-14:1; 16:14, 22; Rom 5:5-8; 8:35-39; 12:9; 13:8-10; Phlm 5, 7, 9, 16).
 3. **Original terms**: ἀγάπη (agapē, "love"); ἀγαπάω (agapaō, "to love"); φιλέω (phileō, "to love, be fond of", John; the variation is not taken as two concepts, John.P3.ws.15); ἀγαπητός (agapētos, "beloved"); ἠγαπημένοι ὑπὸ κυρίου (ēgapēmenoi hypo kyriou, "beloved by the Lord", 2 Thess 2:13); ἡ ἀγάπη τοῦ θεοῦ (hē agapē tou theou, "the love of God"); ἡ ἀγάπη τοῦ θεοῦ ἡ ἐν Χριστῷ Ἰησοῦ (hē agapē tou theou hē en Christō Iēsou, "the love of God in Christ Jesus", Rom 8:39); ἡ ἀγάπη οἰκοδομεῖ (hē agapē oikodomei, "love builds up", 1 Cor 8:1); μείζων δὲ τούτων ἡ ἀγάπη (meizōn de toutōn hē agapē, "the greatest of these is love", 1 Cor 13:13); εἰ μὴ τὸ ἀλλήλους ἀγαπᾶν (ei mē to allēlous agapan, "except to love one another", Rom 13:8); κατὰ ἀγάπην περιπατεῖς (kata agapēn peripateis, "you walk according to love", Rom 14:15); διὰ τὴν ἀγάπην (dia tēn agapēn, "for love's sake", Phlm 9); ἐντολὴ καινή (entolē kainē, "a new commandment", John 13:34).
 4. **Includes and excludes**: Includes God's and the Lord's love for the believers as ground of choosing, comfort and hope (2 Thess 2:13, 16); the love into which the Lord directs their hearts (3:5); the love of each for one another (1:3); love toward God (1 Cor 8:3) and toward the Lord (16:22); love as the measure of knowledge, freedom and gifts (1 Cor 8:1; 12:31-14:1; 16:14) (g09.4.3); the love from which nothing separates (Rom 8:35-39); love toward the weak brother (Rom 14:15); love heard of and rejoiced in (Phlm 5, 7); love as the reason Paul entreats rather than commands (Phlm 9); "beloved brother" as the standing of a believer (Phlm 16) (g10.E22); the Father's love for the Son before the world, God's love for the world, Jesus' love for his own, the new commandment, love shown by keeping his commandments, laying down life for friends, the Father's love for the disciples, and Peter's threefold confession (g11.029). Excludes desire or affection in general, and ἀγαπητός as a form of address (g09.4.3); love as feeling without deed (Rom 12:9-21 and Phlm 7 spell out deeds) (g10.E22); love of darkness or of human glory (John 3:19; 12:43) except as opposite (g11.029); the refusal of "the love of the truth" (2 Thess 2:10), which is its opposite (g09.4.3). The entries differ on God's love for man: the 2 Thessalonians, Romans and John records include it; the Philemon record excludes it from its own scope because that letter does not name it; the 1 Corinthians record does not name it; see Open disagreements (a).
-5. **Belongs to**: U0703, faith, love and hope [disputed: g09.4.3, g10.E22].
-6. **Contains**: U0067, love of the neighbour as oneself [agreed]; U0593, love of one another [agreed]; U0598, the love of God for his people [agreed]; U0606, Christ's giving of himself, and his self-giving as an offering to God [recorded: g10.E22]; U0779, receiving one another as Christ received you [recorded: g10.E22]; U0703, faith, love and hope [disputed: g10.E22, g09.4.3]; U0781, entreaty for love's sake rather than command [recorded: g10.E22]; U0783, refreshing the hearts of the saints [recorded: g10.E22]; U0599, keeping his word and his commandments [recorded: g11.029].
-7. **Books**: 2 Thessalonians, 1 Corinthians, Romans, Philemon, John.
+5. **Belongs to**: U0703, Faith, love and hope [disputed: g09.4.3, g10.E22].
+6. **Contains**: U0067, "Thou shalt love thy neighbour as thyself" [agreed]; U0593, Love of one another: brotherly love [agreed]; U0598, The love of God for his people: God is love [agreed]; U0606, Christ's giving of himself for us and for our sins: the ransom, the blood of the covenant, redemption [recorded: g10.E22]; U0779, Receive one another (προσλαμβάνεσθε ἀλλήλους), as Christ also received you [recorded: g10.E22]; U0703, Faith, love and hope [disputed: g10.E22, g09.4.3]; U0781, For love's sake I rather appeal (διὰ τὴν ἀγάπην μᾶλλον παρακαλῶ) [recorded: g10.E22]; U0783, The hearts of the saints refreshed (τὰ σπλάγχνα τῶν ἁγίων ἀναπέπαυται) [recorded: g10.E22]; U0599, Keeping his commandments and his word [recorded: g11.029].
+7. **Books**: 2 Thessalonians, 1 Corinthians, Romans, Philemon, John
 8. **Merged records**: 2Thess.P3.concept.14, 1Cor.P3.CON13 [g09.4.3]; Rom.P3.concept.17, Phlm.P3.concept.01 [g10.E22]; John.P3.concept.21 [g11.029].
 9. **Open disagreements**:
    - (a) Bounds: whether God's love for his people and his people's love are one concept or two. The 2 Thessalonians record includes God's love for his people (2 Thess 2:13, 16); the 1 Thessalonians record of the love of one another (now in U0593) excludes God's love for them (1 Thess 1:4), recording it with election; the 1 Corinthians record speaks of love toward God and the brother and does not name God's love for his people (g09.4.3). The Romans record holds them together (from 5:5-8 to 12:9-14:15), and the Philemon record speaks only of the second (g10.E22). The John record holds the Father's love, Jesus' love and the commanded love together (g11.029). Kept open. The agreed relation to U0598 (the love of God for his people) as narrower bears on this question but does not settle it.
@@ -912,9 +922,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: Christ has been sacrificed as the church's Passover, so the church, unleavened, is to keep the feast by purging out the old leaven of evil (1 Cor 5:6-8, taken up from Exod 12:15, 21).
 3. **Original terms**: τὸ πάσχα ἡμῶν ἐτύθη Χριστός (to pascha hēmōn etythē Christos, "Christ our Passover was sacrificed"); ἐκκαθάρατε τὴν παλαιὰν ζύμην (ekkatharate tēn palaian zymēn, "purge out the old leaven"); ἄζυμοι (azymoi, "unleavened"); ἑορτάζωμεν (heortazōmen, "let us keep the feast", 1 Cor 5:8).
 4. **Includes and excludes**: Includes 1 Cor 5:6-8, taken up from Exod 12:15, 21. Excludes leaven as a proverb of influence in general.
-5. **Belongs to**: U0065, holiness: God making his people holy [recorded: g09.5.2].
+5. **Belongs to**: U0065, "Ye shall be holy; for I am holy": the holiness of God's people [recorded: g09.5.2].
 6. **Contains**: None.
-7. **Books**: 1 Corinthians.
+7. **Books**: 1 Corinthians
 8. **Merged records**: 1Cor.P3.CON17 [g09.5.2].
 9. **Open disagreements**:
    - (a) Stated once in the five books of member g09; the record stands on Exod 12 and on later Scripture naming Christ the lamb (John 1:29; 1 Pet 1:19; Rev 5:6), outside that member's set (g09.5.2).
@@ -926,9 +936,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: The Spirit of God alone knows the things of God and makes them known to those who have received him, so that the spiritual man receives what the natural man counts folly (1 Cor 2:10-16; 3:1; 12:3; 15:44-46).
 3. **Original terms**: ἀπεκάλυψεν ὁ θεὸς διὰ τοῦ πνεύματος (apekalypsen ho theos dia tou pneumatos, "God revealed through the Spirit"); τὸ πνεῦμα πάντα ἐραυνᾷ (to pneuma panta eraunā, "the Spirit searches all things", 1 Cor 2:10); ψυχικός (psychikos, "natural, having only the life of the soul") / πνευματικός (pneumatikos, "spiritual"); νοῦς Χριστοῦ (nous Christou, "the mind of Christ", 1 Cor 2:16).
 4. **Includes and excludes**: Includes 1 Cor 2:10-16; 3:1; 12:3; the natural and spiritual body of 15:44-46. Excludes the gifts of the Spirit as such (U0708), and the human spirit (2:11) except as comparison.
-5. **Belongs to**: U0622, the Holy Spirit given to God's people [recorded: g09.6.1].
-6. **Contains**: U0619, natural men without the Spirit [agreed].
-7. **Books**: 1 Corinthians.
+5. **Belongs to**: U0622, The Spirit God has given to his people, dwelling in them, against the flesh [recorded: g09.6.1].
+6. **Contains**: U0619, Natural men without the Spirit [agreed].
+7. **Books**: 1 Corinthians
 8. **Merged records**: 1Cor.P3.CON04 [g09.6.1].
 9. **Open disagreements**: None recorded.
 
@@ -938,9 +948,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: The Spirit gives each believer a manifestation of himself as he wills, to profit withal, and the gifts are ranked by how they build up the church (1 Cor 1:7; 7:7; 12:4-31; 13:8-10; 14).
 3. **Original terms**: χάρισμα (charisma, "gift of grace"); ἡ φανέρωσις τοῦ πνεύματος (hē phanerōsis tou pneumatos, "the manifestation of the Spirit", 1 Cor 12:7); πρὸς τὸ συμφέρον (pros to sympheron, "to profit withal"); τὰ πνευματικά (ta pneumatika, "spiritual things / gifts", 1 Cor 12:1; 14:1).
 4. **Includes and excludes**: Includes 1 Cor 1:7; 7:7; 12:4-31; 13:8-10; 14; prophecy, tongues, interpretation, healing and the rest; marriage and singleness each as one's own gift (7:7); prophecy not to be despised (1 Thess 5:20, in the 1 Thessalonians record of the Spirit). Excludes natural talents, and love, which is the way of the gifts and not one of them.
-5. **Belongs to**: U0622, the Holy Spirit given to God's people [recorded: g09.6.2].
-6. **Contains**: U0891, prophecy and the gift given to Timothy [disputed: g09.6.2, g11.116].
-7. **Books**: 1 Corinthians.
+5. **Belongs to**: U0622, The Spirit God has given to his people, dwelling in them, against the flesh [recorded: g09.6.2].
+6. **Contains**: U0891, The gift of God, which is in thee (τὸ χάρισμα τοῦ θεοῦ, ὅ ἐστιν ἐν σοί), given with the laying on of hands; prophecy, and the Holy Spirit dwelling in us [disputed: g09.6.2, g11.116].
+7. **Books**: 1 Corinthians
 8. **Merged records**: 1Cor.P3.CON24 [g09.6.2].
 9. **Open disagreements**:
    - (a) g09.6.2 against g10.E63, the gifts of the ascended Christ (U0797). g09 judged "same idea": both are the gifts given to each member of the church for building up the one body, with apostles and prophets among them (1 Cor 12:7, 28; Eph 4:7 ἑνὶ δὲ ἑκάστῳ ἡμῶν ἐδόθη ἡ χάρις κατὰ τὸ μέτρον τῆς δωρεᾶς τοῦ Χριστοῦ; 4:11-12): "to each ... is given", apostles and prophets first, and building up, at both ends; its doubt is that the giver is named differently (the one Spirit, 1 Cor 12:11; God, 12:28; the ascended Christ, Eph 4:8-11), and E63 names its gifts persons while g09.6.2 names them manifestations, 1 Cor 12:28 having both. g10 judged "related but distinct": the same author, the same "to each", the same apostles, prophets and teachers, the same building up (1 Cor 12:4-7, 28; Eph 4:7, 11-12), but in 1 Corinthians the giver named is the Spirit and the gifts are manifestations, in Ephesians the giver is the ascended Christ and the gifts are persons given to the church; its doubt is that the pair may be judged one idea, and Rom 12:6 (χαρίσματα κατὰ τὴν χάριν τὴν δοθεῖσαν) lies between and is kept apart within E63.
@@ -952,9 +962,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: God has established, anointed and sealed the believers and given the Spirit in their hearts as the first instalment and guarantee of the life to come, so that what is mortal is swallowed up of life (2 Cor 1:21-22; 5:5).
 3. **Original terms**: ὁ ἀρραβὼν τοῦ πνεύματος (ho arrabōn tou pneumatos, "the pledge of the Spirit"); σφραγισάμενος (sphragisamenos, "having sealed"); χρίσας (chrisas, "having anointed", 2 Cor 1:21).
 4. **Includes and excludes**: Includes 2 Cor 1:21-22 and 5:5, where the pledge guarantees that what is mortal is swallowed up of life. Excludes the Spirit's writing on hearts and giving life (2 Cor 3:3, 6), which are in the new covenant of the Spirit (U0408, g09.64).
-5. **Belongs to**: U0622, the Holy Spirit given to God's people [agreed].
+5. **Belongs to**: U0622, The Spirit God has given to his people, dwelling in them, against the flesh [agreed].
 6. **Contains**: None.
-7. **Books**: 2 Corinthians.
+7. **Books**: 2 Corinthians
 8. **Merged records**: 2Cor.CO9 [g09.6.3].
 9. **Open disagreements**: None recorded.
 
@@ -964,9 +974,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: The gospel and the apostles' word, given in the Lord's name, are to be obeyed, and those who do not obey the gospel are punished at the Lord's coming (2 Thess 1:8; 3:4, 6, 12, 14; 1 Thess 4:2).
 3. **Original terms**: ὑπακούειν τῷ εὐαγγελίῳ (hypakouein tō euangeliō, "to obey the gospel"); παραγγέλλειν ἐν ὀνόματι τοῦ κυρίου (parangellein en onomati tou kyriou, "to command in the name of the Lord", 2 Thess 3:6); ὁ λόγος ἡμῶν διὰ τῆς ἐπιστολῆς (ho logos hēmōn dia tēs epistolēs, "our word through the letter", 2 Thess 3:14).
 4. **Includes and excludes**: Includes 2 Thess 1:8; 3:4, 6, 12, 14, taking up 1 Thess 4:2 παραγγελίας ἐδώκαμεν ὑμῖν διὰ τοῦ κυρίου Ἰησοῦ. Excludes obedience to rulers or masters.
-5. **Belongs to**: U0352, the word of the Lord: the gospel [recorded: g09.7.1].
-6. **Contains**: U0647, the faith once delivered: what was received from the beginning, handed on and held [recorded: g09.7.1].
-7. **Books**: 2 Thessalonians.
+5. **Belongs to**: U0352, The word of YHWH, the word of God: the gospel [recorded: g09.7.1].
+6. **Contains**: U0647, The faith once delivered: what was received from the beginning, handed on and held [recorded: g09.7.1].
+7. **Books**: 2 Thessalonians
 8. **Merged records**: 2Thess.P3.concept.17 [g09.7.1].
 9. **Open disagreements**: g09.7.1 against g07.E34, the word of God that begets and abides (U0352). g09 judged its own entry narrower: its own is obedience to the gospel and to the apostles' word, with punishment for those who do not obey (2 Thess 1:8; 3:14), and g07.E34 includes disobedience to the word as part of the word of God (1 Pet 4:17 τί τὸ τέλος τῶν ἀπειθούντων τῷ τοῦ θεοῦ εὐαγγελίῳ; 2:8); its doubt is that g07.E34 does not have obedience to the apostles' own commands (2 Thess 3:4, 6, 14). g07 did not judge the pair: judged by that member only. The relation to U0352 is in any case recorded by g09.7.1's own Belongs to field.
 
@@ -976,9 +986,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: The apostles made known the power and coming of the Lord Jesus as eyewitnesses of his majesty who heard the Father's voice, and handed on the Lord's commandment, set beside the words of the prophets (2 Pet 1:16-18; 2:21; 3:2).
 3. **Original terms**: ἐπόπται γενηθέντες (epoptai genēthentes, "having become eyewitnesses"); ἐγνωρίσαμεν (egnōrisamen, "we made known", 2 Pet 1:16); ἡ τῶν ἀποστόλων ὑμῶν ἐντολὴ τοῦ κυρίου (hē tōn apostolōn hymōn entolē tou kyriou, "the commandment of the Lord through your apostles"); ἡ παραδοθεῖσα ἁγία ἐντολή (hē paradotheisa hagia entolē, "the holy commandment handed on", 2 Pet 2:21).
 4. **Includes and excludes**: Includes 2 Pet 1:16-18; 2:21; 3:2. Excludes clever myths (1:16) and the false teachers' fabricated words (2:3).
-5. **Belongs to**: U0352, the word of the Lord: the gospel [recorded: g09.7.2]; U0578, witness to Jesus, and the witnesses [disputed: g09.7.2, g11.009, g07.E91].
-6. **Contains**: U0712, the beloved Son, named by the Father [recorded: g09.7.2].
-7. **Books**: 2 Peter.
+5. **Belongs to**: U0352, The word of YHWH, the word of God: the gospel [recorded: g09.7.2]; U0578, Witness to Jesus [disputed: g09.7.2, g11.009, g07.E91].
+6. **Contains**: U0712, The beloved Son, named by the Father [recorded: g09.7.2].
+7. **Books**: 2 Peter
 8. **Merged records**: 2Pet.P3.concept.13 [g09.7.2].
 9. **Open disagreements**:
    - (a) 2 Pet 2:21 ἐκ τῆς παραδοθείσης αὐτοῖς ἁγίας ἐντολῆς uses the verb of tradition. Whether this entry and tradition received and handed on (U0647) are one concept is left to the council; member g09 keeps them apart because the 2 Peter record rests on eyewitness of the transfiguration, which the tradition records do not name (g09.7.2).
@@ -991,9 +1001,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: The Father, from the Majestic Glory, named Jesus his beloved Son in whom he delights, on the holy mountain, giving him honour and glory (2 Pet 1:17-18).
 3. **Original terms**: Ὁ υἱός μου ὁ ἀγαπητός μου οὗτός ἐστιν, εἰς ὃν ἐγὼ εὐδόκησα (ho huios mou ho agapētos mou houtos estin, eis hon egō eudokēsa, "this is my beloved Son, in whom I am well pleased"); τὸ ἅγιον ὄρος (to hagion oros, "the holy mountain"); τιμὴ καὶ δόξα (timē kai doxa, "honour and glory").
 4. **Includes and excludes**: Includes 2 Pet 1:17-18, with Ps 2:6-7 and Isa 42:1 (links). Excludes sonship by adoption at that moment, which the text does not say.
-5. **Belongs to**: U0565, the Son of God: the Son and the Father [agreed]; U0711, the apostles' eyewitness testimony [recorded: g09.7.2.1].
+5. **Belongs to**: U0565, The Son of God: the Father and the Son [agreed]; U0711, The apostles' eyewitness testimony and the commandment of the Lord through them [recorded: g09.7.2.1].
 6. **Contains**: None.
-7. **Books**: 2 Peter.
+7. **Books**: 2 Peter
 8. **Merged records**: 2Pet.P3.concept.14 [g09.7.2.1].
 9. **Open disagreements**:
    - (a) Stated once in the five books of member g09. The record rests on Ps 2:7 and Isa 42:1 and on the Synoptic accounts (held, H-2Pet-02). The Son is named in 1 Thess 1:10, 1 Cor 1:9; 15:28 and 2 Cor 1:19 without a record; whether a broader concept of the Son of God is shown was left to the council (g09.7.2.1); the agreed relation to U0565 now gives one.
@@ -1005,9 +1015,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: God is faithful: he completes what he called his people to, keeps them in temptation, and makes his word and his promises sure in Christ, and if we are faithless he abideth faithful, for he cannot deny himself (1 Thess 5:24; 1 Cor 1:9; 10:13; 2 Cor 1:18-20; 2 Tim 2:11, 13).
 3. **Original terms**: πιστὸς ὁ καλῶν ὑμᾶς, ὃς καὶ ποιήσει (pistos ho kalōn hymas, hos kai poiēsei, "faithful is he who calls you, who will also do it"); πιστὸς ὁ θεός (pistos ho theos, "God is faithful"); ὅσαι γὰρ ἐπαγγελίαι θεοῦ, ἐν αὐτῷ τὸ Ναί (hosai gar epangeliai theou, en autō to Nai, "for as many as are God's promises, in him is the Yes", 2 Cor 1:20); πιστὸς μένει (pistos menei, "he abideth faithful", 2 Tim 2:13); ἀρνήσασθαι ἑαυτὸν οὐ δύναται (arnēsasthai heauton ou dynatai, "he cannot deny himself"); ἀπιστέω (apisteō, "to be unfaithful"); πιστὸς ὁ λόγος (pistos ho logos, "the saying is faithful", 2 Tim 2:11).
 4. **Includes and excludes**: Includes 1 Thess 5:24; 1 Cor 1:9; 10:13; 2 Cor 1:18-20; the promises of 2 Cor 6:16-18 that the church has (7:1) (g09.8.1); Christ's faithfulness, which does not fail when men are unfaithful, and the reliability of the saying that states it, which the 2 Timothy record joins to Rom 3:3 (link 2Tim.2.11a>P3.L2), Deut 7:9 and Num 23:19 (g12.E17). Excludes the faithfulness required of men (1 Cor 4:2; πιστοῖς ἀνθρώποις, 2 Tim 2:2), and human plans and promises (2 Cor 1:15-17), which are the occasion. Near it: God who does not lie (Titus 1:2), merged by g12 into g12.E19 (U0640); Christ "the faithful witness" (Rev 1:5; 3:14), "Faithful and True" (19:11), and "these words are faithful and true" (21:5; 22:6), which no Revelation record compiles as a concept (g12.E17).
-5. **Belongs to**: U0584, God's choosing and calling [recorded: g09.8.1].
+5. **Belongs to**: U0584, The calling of God: his choosing and calling, by his purpose according to election [recorded: g09.8.1].
 6. **Contains**: None.
-7. **Books**: 1 Thessalonians, 1 Corinthians, 2 Corinthians, 2 Timothy.
+7. **Books**: 1 Thessalonians, 1 Corinthians, 2 Corinthians, 2 Timothy
 8. **Merged records**: 1Thess.P3.concept.37, 1Cor.P3.CON32, 2Cor.CO8 [g09.8.1]; 2Tim.P3.CN14 [g12.E17].
 9. **Open disagreements**:
    - (a) Whether faithfulness is narrower than calling (U0584). For: 1 Thess 5:24 and 1 Cor 1:9 join God's faithfulness to his calling. Against: 1 Cor 10:13 joins it to temptation and 2 Cor 1:18-20 to God's word and promises, with no mention of calling (g09.8.1). Kept open. Apart from this question: g12.E17, which records no view on calling, joins the faithfulness to his not denying himself (2 Tim 2:13) and to Christ's faithfulness, which does not fail when men are unfaithful (g12.E17).
@@ -1021,9 +1031,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: God counts his people worthy of the kingdom for which they suffer and of the calling with which he called them, as an act of his that the apostles pray for (2 Thess 1:5, 11; 1 Thess 2:12).
 3. **Original terms**: καταξιωθῆναι τῆς βασιλείας τοῦ θεοῦ (kataxiōthēnai tēs basileias tou theou, "to be counted worthy of the kingdom of God"); ἀξιώσῃ τῆς κλήσεως (axiōsē tēs klēseōs, "may count worthy of the calling").
 4. **Includes and excludes**: Includes 2 Thess 1:5, 11, taking up 1 Thess 2:12 ἀξίως τοῦ θεοῦ τοῦ καλοῦντος ὑμᾶς εἰς τὴν ἑαυτοῦ βασιλείαν καὶ δόξαν (links 2Thess.1.5b>P3-L5, 2Thess.1.11a>P3-L2). Excludes worth earned by merit (God is the subject), and the fitness of thanksgiving (1:3 καθὼς ἄξιόν ἐστιν).
-5. **Belongs to**: U0584, God's choosing and calling [recorded: g09.8.2]; U0548, the kingdom of God and of Christ [recorded: g09.8.2].
+5. **Belongs to**: U0584, The calling of God: his choosing and calling, by his purpose according to election [recorded: g09.8.2]; U0548, The kingdom of God, the kingdom of heaven, the kingdom of God and of Christ [recorded: g09.8.2].
 6. **Contains**: None.
-7. **Books**: 2 Thessalonians.
+7. **Books**: 2 Thessalonians
 8. **Merged records**: 2Thess.P3.concept.09 [g09.8.2].
 9. **Open disagreements**: None recorded.
 
@@ -1033,9 +1043,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: God, the God of all comfort, comforts his afflicted servants so that they can comfort others, and as the sufferings of Christ overflow to them so does comfort through Christ (2 Cor 1:3-7; 2:7; 7:4, 6-7, 13; 13:11).
 3. **Original terms**: παράκλησις, παρακαλέω (paraklēsis, parakaleō, "comfort, to comfort"); θεὸς πάσης παρακλήσεως (theos pasēs paraklēseōs, "God of all comfort"); ὁ παρακαλῶν τοὺς ταπεινούς (ho parakalōn tous tapeinous, "who comforts the lowly"); τὰ παθήματα τοῦ Χριστοῦ (ta pathēmata tou Christou, "the sufferings of Christ", 2 Cor 1:5).
 4. **Includes and excludes**: Includes 2 Cor 1:3-7; 2:7; 7:4, 6-7, 13; 13:11, with 7:6 taken up from Isa 49:13 (link 2Cor.7.5a>L1). Excludes appeal or exhortation, the other sense of παρακαλέω (2 Cor 5:20; 8:6; 10:1).
-5. **Belongs to**: U0561, affliction suffered for the word, and endurance [recorded: g09.10.1].
+5. **Belongs to**: U0561, Suffering, affliction and the testing of faith, and endurance (ὑπομονή) [recorded: g09.10.1].
 6. **Contains**: None.
-7. **Books**: 2 Corinthians.
+7. **Books**: 2 Corinthians
 8. **Merged records**: 2Cor.CO1 [g09.10.1].
 9. **Open disagreements**: g09.10.1 against g04.43, the comfort of Zion (U0368). g09 judged "same idea": both are God himself comforting his afflicted people (2 Cor 1:3; 7:6; Isa 49:13 כִּי־נִחַם יְהוָה עַמּוֹ וַעֲנִיָּו יְרַחֵם; 66:13 כֵּן אָנֹכִי אֲנַחֶמְכֶם), and 2 Cor 7:6 takes up Isa 49:13, whose Greek has God comforting τοὺς ταπεινούς of his people, with comfort and mercy (οἰκτιρμῶν / יְרַחֵם) joined at both ends; its doubt is that g04.43 is the comfort of Zion after judgement, with the ruins rebuilt, while its own is comfort in the affliction of God's servants, passed on to others and overflowing through Christ (2 Cor 1:4-5): the comforting God is one, the occasion differs. g04 judged "related but distinct": 2 Cor 1:3-4 and Isa 51:12 (אָנֹכִי אָנֹכִי הוּא מְנַחֶמְכֶם); 66:13 share God the comforter, but g09.10.1 is God's comfort of his afflicted servants so that they comfort others, g04.43 the comfort of Zion after judgement.
 
@@ -1045,15 +1055,16 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: Believers are to pattern their conduct on what God and Christ have done, forgiving as God forgave in Christ and loving as Christ loved, and to become imitators of the apostles, as the apostles are of the Lord, in receiving the word, in suffering and in their way of life, marking those who walk by the pattern given and so becoming a pattern for others, as Timothy has followed Paul's teaching, conduct, faith, endurance and sufferings and is to remain in what he learned (1 Thess 1:6-7; 2:14; 1 Cor 4:16-17; 11:1; Eph 4:32-5:2, 25; Phil 3:17; 4:9; 2 Tim 3:10-11, 14).
 3. **Original terms**: μιμηταί (mimētai, "imitators"); μιμεῖσθαι (mimeisthai, "to imitate"); μιμηταὶ τοῦ θεοῦ (mimētai tou theou, "imitators of God", Eph 5:1); συμμιμηταί μου (symmimētai mou, "fellow imitators of me", Phil 3:17); τύπος (typos, "pattern", 1 Thess 1:7; Phil 3:17); καθὼς κἀγὼ Χριστοῦ (kathōs kagō Christou, "as I also am of Christ"); καθὼς καὶ ὁ θεός / ὁ Χριστός (kathōs kai ho theos / ho Christos, "just as God / Christ also", Eph 4:32; 5:2); ἃ ... εἴδετε ἐν ἐμοί, ταῦτα πράσσετε (ha ... eidete en emoi, tauta prassete, "what you saw in me, do", Phil 4:9); παρακολουθέω (parakoloutheō, "to follow closely", 2 Tim 3:10); ὑποτύπωσις (hypotypōsis, "pattern", 2 Tim 1:13); ὧν παρ’ ἐμοῦ ἤκουσας (hōn par’ emou ēkousas, "which you heard from me").
 4. **Includes and excludes**: Includes 1 Thess 1:6-7; 2:14; 1 Cor 4:16-17; 11:1, and the pattern of 2 Thess 3:7-9, which member g09 records under walking in order (U0719) (g09.11); husbands loving as Christ the church (Eph 5:25, 29); practising what was learned, received, heard and seen in Paul (Phil 4:9) (g10.E61); Paul's appointment, suffering, endurance, persecutions, rescue, finished course and confidence, set beside each charge to Timothy as the pattern he has followed and is to follow (2 Tim 1:12; 2:10; 3:10; 4:6) (g12.E24). Excludes imitation of the nations' ways (1 Thess 4:5) and party loyalty to teachers (1 Cor 1:12) (g09.11); imitation of men as the final measure, or of Paul for his own sake; imitation of those who walk as enemies of the cross (Phil 3:18); a moral ideal apart from God's acts (g10.E61); imitation of any teacher other than Paul and Onesiphorus, the only examples 2 Timothy names (g12.E24). Near it: Titus set as a pattern of good works (Titus 2:7, τύπον), recorded in g12.E32 (U0887) (g12.E24).
-5. **Belongs to**: U0630, imitation of the good [disputed: g09.11, g08.E48].
-6. **Contains**: U0900, Paul's death as an offering and a departure [recorded: g12.E24].
-7. **Books**: 1 Thessalonians, 1 Corinthians, Ephesians, Philippians, 2 Timothy.
+5. **Belongs to**: U0630, Imitation of the good [disputed: g09.11, g08.E48, g12.E24].
+6. **Contains**: U0900, I am now ready to be offered (ἤδη σπένδομαι), and the time of my departure (ἀνάλυσις) is at hand [recorded: g12.E24].
+7. **Books**: 1 Thessalonians, 1 Corinthians, Ephesians, Philippians, 2 Timothy
 8. **Merged records**: 1Thess.P3.concept.15, 1Cor.P3.CON30 [g09.11]; Eph.P3.C022, Phil.P3.C.021 [g10.E61]; 2Tim.P3.CN21 [g12.E24].
 9. **Open disagreements**:
    - (a) Whether imitation of God and Christ (Ephesians) and imitation of the apostle (Philippians, and with them 1 Thessalonians, 1 Corinthians and 2 Timothy) are one concept. For: the Philippians record shows that imitating Paul is imitating the mind of Christ (his account of himself in 3:4-14 repeats 2:6-11), and it names 1 Cor 11:1 and 1 Thess 1:6, where the text joins imitation of the apostle and of the Lord; the Ephesians record names them also. Against: the Ephesians record excludes "imitation of men as the measure", and Eph 5:1 names God as the one imitated. The two exclusions agree that no man is the final measure; whether that makes one concept is kept open (g10.E61).
    - (b) A note of the writer, not a division of the unit: the 2 Timothy entry speaks of Timothy following closely (παρακολουθέω) Paul's teaching, conduct and sufferings as the pattern set before him, and does not use the word μιμέομαι; its exclusion limits the examples to Paul and Onesiphorus. The members agreed that it is one idea with imitation of the apostle.
    - (c) g09.11 against g08.E48, imitation of the good (U0630). g09 judged its own entry narrower: g08.E48 is taking the good, as seen in persons, for one's pattern (3 John 11 μὴ μιμοῦ τὸ κακὸν ἀλλὰ τὸ ἀγαθόν; Demetrius, 3 John 12), and imitating the apostles as they imitate Christ (1 Cor 11:1) is one case of it, the verb family μιμέομαι being at both ends; its doubt is that g08 doubts whether E48 is a concept or a single statement, and if Heb 13:7 (μιμεῖσθε τὴν πίστιν) is joined to it the two may be one idea. g08 judged "same idea": the same verb group for taking others' conduct as one's pattern (3 John 11; 1 Thess 1:6; 2:14); its doubt is that the other limits it to imitating the apostles and the Lord, while its own object is the good seen in a man.
    - (d) g10.E61 against g08.E48 (U0630). g08 judged "same idea": 3 John 11, after Diotrephes (9-10) and before Demetrius (12), and Eph 5:1; Phil 3:17 συμμιμηταί μου ... σκοπεῖτε τοὺς οὕτω περιπατοῦντας: conduct patterned on what is seen in others, with marking those who walk well and refusing the bad pattern; its doubt is that 3 John names the good, not God or the apostle, as the object, and whether 3 John 11 is a concept at all is open. g10 judged "related but distinct": the same verb family and conduct patterned on what is seen in others (3 John 11; Phil 3:17-18; Eph 5:1), but 3 John's object is the good as seen in persons, E61's God, Christ and the apostle; its doubt is that g08.E48's record names Heb 13:7; 6:12 as the same idea elsewhere.
+   - (e) g12.E24, Paul's example set before Timothy (in this unit), against g08.E48 (U0630). g08 judged "related but distinct": 3 John 11-12, the good to be imitated, with Demetrius borne witness to, against 2 Tim 3:10 σὺ δὲ παρηκολούθησάς μου τῇ διδασκαλίᾳ, τῇ ἀγωγῇ, Paul's example: an example followed in both, but g12.E24 is one man's example to his successor; g08 recorded no doubt. g12 did not judge the pair: judged by that member only. With (c) and (d), this is why U0630 is named in field 5 as disputed.
 
 ### U0717. Pleasing God, not men
 
@@ -1063,7 +1074,7 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 4. **Includes and excludes**: Includes 1 Thess 2:4, 15; 4:1. Excludes pleasing men (denied, 2:4). Not in any record of this concept: the "pleasing" of 1 Cor 7:32-34 and 10:33 and 2 Cor 5:9.
 5. **Belongs to**: None.
 6. **Contains**: None.
-7. **Books**: 1 Thessalonians.
+7. **Books**: 1 Thessalonians
 8. **Merged records**: 1Thess.P3.concept.16 [g09.12].
 9. **Open disagreements**:
    - (a) The first-stage entry's Belongs to field names no broader concept, and notes that 1 Thess 4:1 joins pleasing God to walking (περιπατεῖν καὶ ἀρέσκειν θεῷ), the concept of U0718, walking worthily. That is a relation named for a verse, not a placement, and is kept open here (g09.12).
@@ -1075,8 +1086,8 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 3. **Original terms**: περιπατέω (peripateō, "to walk, to conduct one's life"); περιπατεῖν ἀξίως τοῦ θεοῦ (peripatein axiōs tou theou, "to walk worthily of God"); περιπατεῖν εὐσχημόνως (peripatein euschēmonōs, "to walk becomingly") (g09.13); ἀξίως τῆς κλήσεως (axiōs tēs klēseōs, "worthily of the calling", Eph 4:1); ἀξίως τοῦ κυρίου εἰς πᾶσαν ἀρεσκείαν (axiōs tou kyriou eis pasan areskeian, "worthily of the Lord, pleasing him in all", Col 1:10); ἐν αὐτῷ περιπατεῖτε (en autō peripateite, "walk in him", Col 2:6); κλῆσις (klēsis, "calling") (g10.E59).
 4. **Includes and excludes**: Includes 1 Thess 2:12; 4:1, 12 (g09.13); the walk that turns into standing in the armour (Eph 6:11-14); the walk in wisdom toward outsiders (Col 4:5); the idiom is that of the Hebrew הלך (hālak, "to walk") for conduct (Ephesians record) (g10.E59). Excludes physical or literal walking (g09.13; g10.E59); conduct as the ground of salvation, since Eph 2:8-10 puts the walk after salvation (g10.E59). Noted but in no record of this concept: the walk in Romans (6:4; 8:4; 13:13; 14:15), which member g10 notes under its E11, E22 and E32 (g10.E59).
 5. **Belongs to**: None.
-6. **Contains**: U0719, walking in order [recorded: g09.13]; U0796, heavenly citizenship and the life worthy of the gospel [recorded: g10.E59]; U0585, good conduct before outsiders [agreed].
-7. **Books**: 1 Thessalonians, Ephesians, Colossians.
+6. **Contains**: U0719, Walking in order: working with one's own hands and eating one's own bread [recorded: g09.13]; U0796, Live as citizens worthy of the gospel of Christ (ἀξίως τοῦ εὐαγγελίου τοῦ Χριστοῦ πολιτεύεσθε), for the state to which we belong is in the heavens (ἡμῶν γὰρ τὸ πολίτευμα ἐν οὐρανοῖς ὑπάρχει) [recorded: g10.E59]; U0585, Good conduct before outsiders: above reproach, so that the word of God be not blasphemed [agreed].
+7. **Books**: 1 Thessalonians, Ephesians, Colossians
 8. **Merged records**: 1Thess.P3.concept.17 [g09.13]; Eph.P3.C021, Col.concept.17 [g10.E59].
 9. **Open disagreements**: None recorded. Member g10 notes there is none on its own merge of Ephesians and Colossians (the same verb with ἀξίως). Pleasing God (U0717) is joined to this walk by 1 Thess 4:1 (περιπατεῖν καὶ ἀρέσκειν θεῷ), but no record places one under the other.
 
@@ -1086,9 +1097,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: Believers are to be quiet, do their own business and work with their own hands so as to burden no one, after the apostles' example, and the disorderly who will not work are to be admonished (1 Thess 2:9; 4:11-12; 5:14; 2 Thess 3:6-13).
 3. **Original terms**: ἐργάζεσθαι ταῖς χερσίν (ergazesthai tais chersin, "to work with the hands"); ἡσυχάζειν, μετὰ ἡσυχίας (hēsychazein, meta hēsychias, "to be quiet, with quietness"); ἄτακτοι, ἀτάκτως περιπατεῖν (ataktoi, ataktōs peripatein, "the disorderly, to walk in disorder"); μὴ ἐπιβαρῆσαί τινα (mē epibarēsai tina, "not to burden anyone"); τὸν ἑαυτῶν ἄρτον ἐσθίειν (ton heautōn arton esthiein, "to eat their own bread").
 4. **Includes and excludes**: Includes 1 Thess 2:9; 4:11-12; 5:14; 2 Thess 3:6-13, which takes it up in the same words (links 2Thess.3.6b>L0, L1, L2; 2Thess.3.11b>L0); the rule εἴ τις οὐ θέλει ἐργάζεσθαι μηδὲ ἐσθιέτω. Excludes work as the ground of standing with God; inability to work (the rule is for one who οὐ θέλει); the apostles' right to support, which they did not use (2 Thess 3:9; 1 Cor 9). The apostles' example here (2 Thess 3:7-9) is also named under imitation (U0716) (g09.11).
-5. **Belongs to**: U0718, walking worthily [recorded: g09.13.1].
-6. **Contains**: U0720, withdrawal from a brother who walks in disorder [recorded: g09.13.1].
-7. **Books**: 1 Thessalonians, 2 Thessalonians.
+5. **Belongs to**: U0718, Walking worthily: of God, of the calling and of the Lord [recorded: g09.13.1].
+6. **Contains**: U0720, Withdrawal from a brother who walks in disorder, and admonition of him as a brother [recorded: g09.13.1].
+7. **Books**: 1 Thessalonians, 2 Thessalonians
 8. **Merged records**: 1Thess.P3.concept.34, 2Thess.P3.concept.18 [g09.13.1].
 9. **Open disagreements**: None recorded. The placement under U0718 is the member's own and is not in either book record.
 
@@ -1098,9 +1109,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: The church is to withdraw from a brother who walks in disorder or does not obey the apostles' word, so that he is put to shame, and yet to admonish him as a brother and not count him an enemy (2 Thess 3:6, 14-15).
 3. **Original terms**: στέλλεσθαι ἀπό (stellesthai apo, "to keep away from"); σημειοῦσθαι (sēmeiousthai, "to take note of, to mark"); μὴ συναναμίγνυσθαι (mē synanamignysthai, "not to associate with"); νουθετεῖτε ὡς ἀδελφόν (noutheteite hōs adelphon, "admonish as a brother").
 4. **Includes and excludes**: Includes 2 Thess 3:6, 14-15. Excludes treatment of outsiders; expulsion as an enemy (3:15); God's judgement.
-5. **Belongs to**: U0719, walking in order [recorded: g09.13.1.1].
+5. **Belongs to**: U0719, Walking in order: working with one's own hands and eating one's own bread [recorded: g09.13.1.1].
 6. **Contains**: None.
-7. **Books**: 2 Thessalonians.
+7. **Books**: 2 Thessalonians
 8. **Merged records**: 2Thess.P3.concept.19 [g09.13.1.1].
 9. **Open disagreements**:
    - (a) Whether 1 Cor 5:9-13, which uses the same verb μὴ συναναμίγνυσθαι within the Corinthian record of holiness, and 2 Thess 3:6-15 speak of one practice. Both book analysts handed this on (2Thess H-08; 1Cor.P3.H04). For one: the same verb and the same author. For two: 1 Cor 5:13 ἐξάρατε τὸν πονηρόν removes the man, while 2 Thess 3:15 μὴ ὡς ἐχθρὸν ἡγεῖσθε, ἀλλὰ νουθετεῖτε ὡς ἀδελφόν keeps him a brother. Kept open by member g09 (g09.13.1.1).
@@ -1111,9 +1122,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: God tests and approves his servants by their hearts. The genuineness of believers, of their love and obedience, and of all things is put to the proof, and the one approved is the one the Lord commends (1 Thess 2:4-5; 5:21; 2 Cor 2:9; 8:2, 8, 22; 9:13; 10:18; 13:3-7).
 3. **Original terms**: δοκιμάζω (dokimazō, "to test, to prove, to approve"); δοκιμή (dokimē, "proof, tested character"); δόκιμος / ἀδόκιμος (dokimos / adokimos, "approved / unapproved"); ὁ θεὸς ὁ δοκιμάζων τὰς καρδίας (ho theos ho dokimazōn tas kardias, "God who proveth the hearts"); θεὸς μάρτυς (theos martys, "God is witness").
 4. **Includes and excludes**: Includes 1 Thess 2:4-5; 5:21; 2 Cor 2:9; 8:2, 8, 22; 9:13; 10:18; 13:3-7. 2 Cor 13:5 ἑαυτοὺς πειράζετε is included because it stands with δοκιμάζετε as self-examination. Excludes temptation by Satan (πειράζω, 1 Thess 3:5), which aims to destroy.
-5. **Belongs to**: U0106, YHWH sees all and tests the heart [disputed: g01-107, g09.15].
-6. **Contains**: U0106, YHWH sees all and tests the heart [disputed: g09.15, g01-107, g03-weighs].
-7. **Books**: 1 Thessalonians, 2 Corinthians.
+5. **Belongs to**: U0106, YHWH sees, searches, tests and weighs the heart [disputed: g01-107, g09.15].
+6. **Contains**: U0106, YHWH sees, searches, tests and weighs the heart [disputed: g09.15, g01-107, g03-weighs].
+7. **Books**: 1 Thessalonians, 2 Corinthians
 8. **Merged records**: 1Thess.P3.concept.19, 2Cor.CO26 [g09.15].
 9. **Open disagreements**:
    - (a) Whether the 1 Thessalonians and 2 Corinthians records are one concept. Both are built on one word group, and the same word does not by itself make one concept. Member g09 merges them because the passages share one idea, proof of genuineness with God's approval as its end: 1 Thess 2:4 δεδοκιμάσμεθα ὑπὸ τοῦ θεοῦ and 2 Cor 10:18 ἐκεῖνός ἐστιν δόκιμος ... ὃν ὁ κύριος συνίστησιν. It asks that the merge be tested (g09.15).
@@ -1126,9 +1137,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: The false teachers disown the Master that bought them, as slaves bought by an owner disown him (2 Pet 2:1, answered by the slavery words of 2:19).
 3. **Original terms**: τὸν ἀγοράσαντα αὐτοὺς δεσπότην ἀρνούμενοι (ton agorasanta autous despotēn arnoumenoi, "denying the Master that bought them"); ἀγοράζω (agorazō, "to buy"); δεσπότης (despotēs, "master, owner"); ἀρνέομαι (arneomai, "to deny, to disown").
 4. **Includes and excludes**: Includes 2 Pet 2:1, answered by the slavery words of 2:19. Excludes denial under persecution.
-5. **Belongs to**: U0612, false prophets, false teachers and false apostles [recorded: g09.16.1.1]; U0626, the confession of Jesus as the Christ and its denial [agreed].
+5. **Belongs to**: U0612, The ungodly who have slipped in: false prophets, false teachers and false apostles [recorded: g09.16.1.1]; U0626, The confession of Jesus as the Christ, the Son of God, come in flesh, and its denial [agreed].
 6. **Contains**: None.
-7. **Books**: 2 Peter.
+7. **Books**: 2 Peter
 8. **Merged records**: 2Pet.P3.concept.17 [g09.16.1.1].
 9. **Open disagreements**:
    - (a) Whether this record should merge with "Bought with a price" (1Cor.P3.CON34: 1 Cor 6:20; 7:23; member g09's 53.1, U0753) under one concept of the Lord's purchase. The purchase (ἀγοράζω) is the idea of that record, and the denial is taken up in Jude 4 (held, H-2Pet-01). Member g09 leaves this to the joint merge and keeps them apart, because the 2 Peter record names the denial as its concept. No member judged the pair in the relations files (g09.16.1.1).
@@ -1139,9 +1150,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: The false teachers in their greed follow the road of the prophet who loved the wage of unrighteousness and was rebuked by a dumb beast (2 Pet 2:13, 15-16).
 3. **Original terms**: ἡ ὁδὸς τοῦ Βαλαάμ (hē hodos tou Balaam, "the way of Balaam"); μισθὸς ἀδικίας (misthos adikias, "the wage of unrighteousness"); παραφρονία (paraphronia, "madness").
 4. **Includes and excludes**: Includes 2 Pet 2:13, 15-16, with Num 22 and Deut 23:5 (links). Excludes Balaam's prophecies of blessing (Num 23-24).
-5. **Belongs to**: U0612, false prophets, false teachers and false apostles [recorded: g09.16.1.2]; U0620, the way of Cain, the error of Balaam, the rebellion of Korah [agreed].
+5. **Belongs to**: U0612, The ungodly who have slipped in: false prophets, false teachers and false apostles [recorded: g09.16.1.2]; U0620, The way of Cain, the error of Balaam, the gainsaying of Korah [agreed].
 6. **Contains**: None.
-7. **Books**: 2 Peter.
+7. **Books**: 2 Peter
 8. **Merged records**: 2Pet.P3.concept.18 [g09.16.1.2].
 9. **Open disagreements**: None recorded.
 
@@ -1151,9 +1162,9 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
 2. **Description**: A contest for the mind runs through 2 Corinthians. Israel's minds were hardened at the reading of Moses, the god of this world blinds the minds of the unbelieving, the church's minds are in danger of corruption, and every thought is brought into captivity to the obedience of Christ (2 Cor 2:11; 3:14; 4:4; 10:5; 11:3).
 3. **Original terms**: νόημα (noēma, "thought, mind, design"); ἐπωρώθη (epōrōthē, "was hardened"); ἐτύφλωσεν (etyphlōsen, "blinded"); φθαρῇ (phtharē, "be corrupted"); αἰχμαλωτίζοντες πᾶν νόημα εἰς τὴν ὑπακοὴν τοῦ Χριστοῦ (aichmalōtizontes pan noēma eis tēn hypakoēn tou Christou, "bringing every thought into captivity to the obedience of Christ").
 4. **Includes and excludes**: Includes 2 Cor 2:11; 3:14; 4:4; 10:5; 11:3. Excludes νοῦς and the other words for the mind, which the letter does not use in these places.
-5. **Belongs to**: U0541, Satan's work against God's work and people [recorded: g09.16.2].
-6. **Contains**: U0355, hardening and its reversal [disputed: g09.16.2, g04.35]; U0838, hardening: seeing without perceiving [disputed: g09.16.2, g11.008].
-7. **Books**: 2 Corinthians.
+5. **Belongs to**: U0541, The devil, Satan, the adversary, and his rule against God's [recorded: g09.16.2].
+6. **Contains**: U0355, Hardening and its reversal [disputed: g09.16.2, g04.35]; U0838, Hardening of heart: those who see and do not perceive, who hear and do not understand, as Isaiah foretold [disputed: g09.16.2, g11.008].
+7. **Books**: 2 Corinthians
 8. **Merged records**: 2Cor.CO20 [g09.16.2].
 9. **Open disagreements**:
    - (a) Whether this is one idea or only the record of a word. The record is built on one word, and five of its six New Testament uses are in this letter. Member g09 asks that it be tested against the specification of meaning ("A word is not a concept"). It admits the record because the author connects the uses: 4:4 Satan blinds the mind, 11:3 the mind is corrupted as Eve was deceived, and 10:5 every mind is brought into captivity to Christ (g09.16.2). The writer does not decide whether the text shows one idea, and keeps the question open.
