@@ -1,55 +1,48 @@
 # The list of concepts: outline
 
-The names of the 919 concepts of `concept-list.md`, in its order, each indented beneath the broader concept it belongs to. A concept that belongs to more than one broader concept is named under each of them; its full entry is at the place given after "see".
+The names of the 919 concepts of `concept-list.md`, and of U0124, which is not a concept, in its order. Each concept is indented beneath the broader concept that places it. A concept placed beneath more than one is named under each; its full entry is at the place given after "see". A concept named with the words "named, not placed" is related to the concept above it by a relation that is disputed or judged by one member only.
 
 - 1 U0006. The curse
 - 2 U0007. Death, and being gathered to one's people
   - 2.1 U0008. Man is breath, dust and a passing shadow
   - 2.2 U0009. Sheol, and the hope of redemption from death
+    - 2.2.1 U0311. Ransom from Sheol and death («מִיַּד שְׁאוֹל אֶפְדֵּם מִמָּוֶת אֶגְאָלֵם») (named, not placed: disputed; see 128 (U0311))
+  - 2.3 U0213. One event to all (מִקְרֶה אֶחָד) (named, not placed: disputed; see 92 (U0213))
+  - 2.4 U0227. Dust and spirit (named, not placed: judged by one member only; see 96 (U0227))
 - 3 U0010. Sin and the evil heart
   - 3.1 U0011. The deed returned on the doer: judgment that matches the sin
-    - 3.1.1 U0012. Innocent blood, and life for life: the shedder of blood answers with his own
-      - 3.1.1.1 U0011. The deed returned on the doer: judgment that matches the sin (see 3.1, above it: each is recorded as belonging to the other)
-      - 3.1.1.2 U0168. Purge the evil from your midst
-      - 3.1.1.3 U0173. YHWH's atonement for innocent blood and for his land
-      - 3.1.1.4 U0174. Refuge for the one who kills without intent
+    - 3.1.1 U0012. Innocent blood, and life for life: the shedder of blood answers with his own (named, not placed: disputed; see 104.1 (U0012))
     - 3.1.2 U0166. Vengeance belongs to YHWH: his judging and repaying
-      - 3.1.2.1 U0011. The deed returned on the doer: judgment that matches the sin (see 3.1, above it: each is recorded as belonging to the other)
+      - 3.1.2.1 U0011. The deed returned on the doer: judgment that matches the sin (named, not placed: disputed; see 3.1 (U0011))
     - 3.1.3 U0257. Rejoicing and derision over another's fall
-      - 3.1.3.1 U0326. No comforter for the fallen («מֵאַיִן אֲבַקֵּשׁ מְנַחֲמִים לָךְ»; «אֵין־לָהּ מְנַחֵם»)
     - 3.1.4 U0269. The cup of YHWH's wrath: the drink of judgement («כּוֹס חֲמָתוֹ»; «וְשָׁתוּ וְלָעוּ»)
     - 3.1.5 U0258. Visitation of iniquity
-    - 3.1.6 U0259. Sowing and reaping before God
+    - 3.1.6 U0259. Sowing and reaping before God (named, not placed: disputed; see 250.1.1.2 (U0259))
     - 3.1.7 U0334. YHWH's judgement of the nations for what they did to his people: their deed returned on their head («אָשִׁיב גְּמֻלְכֶם בְּרֹאשְׁכֶם»)
-      - 3.1.7.1 U0257. Rejoicing and derision over another's fall (see 3.1.3)
+      - 3.1.7.1 U0257. Rejoicing and derision over another's fall (named, not placed: disputed; see 3.1.3 (U0257))
       - 3.1.7.2 U0335. The harvest and winepress of judgement («שִׁלְחוּ מַגָּל כִּי בָשַׁל קָצִיר»)
     - 3.1.8 U0492. The plan returned on the planner's head
-    - 3.1.9 U0729. Not repaying evil for evil
-- 4 U0027. God's oath: "By myself I have sworn"
+    - 3.1.9 U0729. Not repaying evil for evil (μή τις κακὸν ἀντὶ κακοῦ τινι ἀποδῷ)
+- 4 U0027. God's oath: "By myself have I sworn"
   - 4.1 U0014. The promise to the fathers: land, seed and blessing, given by covenant and sworn by oath
     - 4.1.1 U0015. The seed
       - 4.1.1.1 U0016. Barrenness and the opened womb: the barren woman and the son YHWH gives
     - 4.1.2 U0017. The families of the earth blessed in the chosen, and the nations turning to YHWH
       - 4.1.2.1 U0333. The nations come to YHWH, join him and worship him («וְנָהֲרוּ אֵלָיו כָּל־הַגּוֹיִם»; «וְנִלְווּ גוֹיִם רַבִּים אֶל־יְהוָה»)
-        - 4.1.2.1.1 U0332. The nations before YHWH, the Lord of the whole earth («שִׁמְעוּ עַמִּים כֻּלָּם»; «לַאֲדוֹן כָּל־הָאָרֶץ»)
-          - 4.1.2.1.1.1 U0333. The nations come to YHWH, join him and worship him («וְנָהֲרוּ אֵלָיו כָּל־הַגּוֹיִם»; «וְנִלְווּ גוֹיִם רַבִּים אֶל־יְהוָה») (see 4.1.2.1, above it: each is recorded as belonging to the other)
-          - 4.1.2.1.1.2 U0334. YHWH's judgement of the nations for what they did to his people: their deed returned on their head («אָשִׁיב גְּמֻלְכֶם בְּרֹאשְׁכֶם») (see 3.1.7)
+        - 4.1.2.1.1 U0178. Those of the nations who hear of YHWH and come, and are given a place among his people (named, not placed: disputed; see 39.5 (U0178))
     - 4.1.3 U0018. Sojourning, the grave in the land, and the hope of return
     - 4.1.4 U0019. Kings from Abraham's body, the sceptre from Judah and the star from Jacob
     - 4.1.5 U0020. The land that YHWH gives, sworn to the fathers, and its inheritance and possession
       - 4.1.5.1 U0021. YHWH as the priests' and Levites' portion and inheritance
-        - 4.1.5.1.1 U0174. Refuge for the one who kills without intent (see 3.1.1.4)
+        - 4.1.5.1.1 U0174. Refuge for the one who kills without intent
       - 4.1.5.2 U0130. Inheritance: the land allotted by lot before YHWH
-        - 4.1.5.2.1 U0021. YHWH as the priests' and Levites' portion and inheritance (see 4.1.5.1)
+        - 4.1.5.2.1 U0021. YHWH as the priests' and Levites' portion and inheritance (see 4.1.5.1 (U0021))
       - 4.1.5.3 U0131. Rest round about and peace given by YHWH
-      - 4.1.5.4 U0132. Dispossessing the nations, and the nations that remain
-        - 4.1.5.4.1 U0133. The nations left to test Israel
-        - 4.1.5.4.2 U0134. The snare
+      - 4.1.5.4 U0132. Dispossessing the nations, and the nations that remain (named, not placed: disputed; see 67.2 (U0132))
     - 4.1.6 U0022. The blessing of YHWH that no curse can reverse
-      - 4.1.6.1 U0019. Kings from Abraham's body, the sceptre from Judah and the star from Jacob (see 4.1.4)
-    - 4.1.7 U0547. The inheritance (κληρονομία) and the heirs according to promise
-    - 4.1.8 U0557. God's people by his mercy and promise, not by descent: Abraham's children and seed, and Israel's names given
-      - 4.1.8.1 U0645. The chosen (ἐκλεκτός)
+      - 4.1.6.1 U0019. Kings from Abraham's body, the sceptre from Judah and the star from Jacob (see 4.1.4 (U0019))
+    - 4.1.7 U0547. The inheritance (κληρονομία) and the heirs according to promise (named, not placed: disputed; see 152.4.2 (U0547))
+    - 4.1.8 U0557. God's people by his mercy and promise, not by descent: Abraham's children and seed, and Israel's names given (named, not placed: disputed; see 246 (U0557))
     - 4.1.9 U0668. The two covenants and the two Jerusalems
   - 4.2 U0063. The oath, the forty years and the death of the unbelieving generation
 - 5 U0029. Walking with God and before God
@@ -59,1174 +52,1375 @@ The names of the 919 concepts of `concept-list.md`, in its order, each indented 
   - 7.1 U0033. Not sacrifice but what YHWH desires: YHWH ranks thanksgiving, obedience, justice and loyalty above offerings
     - 7.1.1 U0142. To listen is better than sacrifice
       - 7.1.1.1 U0143. Amalek: its deed remembered, its memory blotted out, and the ban on it
-    - 7.1.2 U0198. Ḥesed (חסד): loyal kindness within a bond
-      - 7.1.2.1 U0033. Not sacrifice but what YHWH desires: YHWH ranks thanksgiving, obedience, justice and loyalty above offerings (see 7.1, above it: each is recorded as belonging to the other)
-      - 7.1.2.2 U0138. The covenant and kindness between Jonathan and David
-      - 7.1.2.3 U0418. YHWH's steadfast love (hesed) that does not end
-        - 7.1.2.3.1 U0102. Waiting and hoping for YHWH and for what he has spoken
-          - 7.1.2.3.1.1 U0362. The prophet as watchman
-          - 7.1.2.3.1.2 U0447. Bearing YHWH's yoke in silence
-        - 7.1.2.3.2 U0279. YHWH's compassion (רחם) on his people: withdrawn, restored, and his grief
-          - 7.1.2.3.2.1 U0044. God sees the affliction, hears the cry, and remembers
-          - 7.1.2.3.2.2 U0280. God and not man, the Holy One in your midst («כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ»)
+    - 7.1.2 U0198. Ḥesed (חסד): loyal kindness within a bond (named, not placed: disputed; see 18.1.4.1 (U0198))
+    - 7.1.3 U0824. I will have mercy, and not sacrifice (Ἔλεος θέλω καὶ οὐ θυσίαν) (named, not placed: disputed; see 242.11.5 (U0824))
   - 7.2 U0034. The acceptable offering: acceptance before YHWH and the soothing aroma, and their withdrawal
     - 7.2.1 U0035. Without blemish
 - 8 U0036. YHWH with his people and his chosen servant: "I will be with you"
   - 8.1 U0037. The messenger of YHWH, and the seeing of God
   - 8.2 U0038. The glory of YHWH: seen, filling his dwelling, departing and returning
-  - 8.3 U0039. YHWH dwelling in the midst of his people: "that I may dwell in their midst"
-    - 8.3.1 U0038. The glory of YHWH: seen, filling his dwelling, departing and returning (see 8.2)
-    - 8.3.2 U0040. Zion and the place YHWH chose for his name: the city and the house of YHWH
-      - 8.3.2.1 U0038. The glory of YHWH: seen, filling his dwelling, departing and returning (see 8.2)
-      - 8.3.2.2 U0039. YHWH dwelling in the midst of his people: "that I may dwell in their midst" (see 8.3, above it: each is recorded as belonging to the other)
-      - 8.3.2.3 U0070. Approach to the holy: the ordered approach to YHWH, its danger and its guard
-        - 8.3.2.3.1 U0035. Without blemish (see 7.2.1)
-      - 8.3.2.4 U0131. Rest round about and peace given by YHWH (see 4.1.5.3)
-      - 8.3.2.5 U0178. Those of the nations who hear of YHWH and come, and are given a place among his people
-      - 8.3.2.6 U0185. YHWH relents of the evil (נחם על הרעה)
-      - 8.3.2.7 U0273. Zion holy, YHWH's holy mountain («עַל־הַר קָדְשִׁי»; «וְהָיְתָה יְרוּשָׁלִַם קֹדֶשׁ»)
-      - 8.3.2.8 U0369. The mountain of YHWH's house, ploughed and exalted
-        - 8.3.2.8.1 U0332. The nations before YHWH, the Lord of the whole earth («שִׁמְעוּ עַמִּים כֻּלָּם»; «לַאֲדוֹן כָּל־הָאָרֶץ») (see 4.1.2.1.1)
-        - 8.3.2.8.2 U0333. The nations come to YHWH, join him and worship him («וְנָהֲרוּ אֵלָיו כָּל־הַגּוֹיִם»; «וְנִלְווּ גוֹיִם רַבִּים אֶל־יְהוָה») (see 4.1.2.1)
-      - 8.3.2.9 U0370. Zion in labour: exile as birth-pangs that end in redemption and birth
-      - 8.3.2.10 U0333. The nations come to YHWH, join him and worship him («וְנָהֲרוּ אֵלָיו כָּל־הַגּוֹיִם»; «וְנִלְווּ גוֹיִם רַבִּים אֶל־יְהוָה») (see 4.1.2.1)
-      - 8.3.2.11 U0431. The sanctuary rejected and profaned; the appointed feasts ended
-      - 8.3.2.12 U0402. The high places: worship outside the place YHWH chose
-      - 8.3.2.13 U0432. "Hear in heaven and forgive": prayer toward this place
-      - 8.3.2.14 U0459. Praise and thanksgiving to YHWH
-      - 8.3.2.15 U0460. Joy given by YHWH: "YHWH had made them rejoice"
-      - 8.3.2.16 U0461. Yahweh's house before his people's own houses
-      - 8.3.2.17 U0462. The glory of the house
-      - 8.3.2.18 U0458. YHWH chooses Jerusalem again
-      - 8.3.2.19 U0463. Continuity with the first house
-    - 8.3.3 U0273. Zion holy, YHWH's holy mountain («עַל־הַר קָדְשִׁי»; «וְהָיְתָה יְרוּשָׁלִַם קֹדֶשׁ») (see 8.3.2.7)
-    - 8.3.4 U0342. YHWH King of Israel, shepherd of the gathered flock («מֶלֶךְ יִשְׂרָאֵל יְהוָה בְּקִרְבֵּךְ»; «רְעֵה עַמְּךָ בְשִׁבְטֶךָ»)
-      - 8.3.4.1 U0329. Sheep scattered on the mountains with no one to gather them («נָפֹשׁוּ עַמְּךָ עַל־הֶהָרִים וְאֵין מְקַבֵּץ»)
-      - 8.3.4.2 U0343. The ruler from Bethlehem Ephrathah who shepherds in the strength of YHWH
-    - 8.3.5 U0430. Living waters going out from YHWH's house and from Jerusalem
-    - 8.3.6 U0687. The city God has prepared: the heavenly and new Jerusalem
+  - 8.3 U0039. YHWH dwelling in the midst of his people: "that I may dwell among them" (named, not placed: disputed; see 17 (U0039))
   - 8.4 U0041. The face of God: hidden, sought and seen
     - 8.4.1 U0160. YHWH hides his face from his people, and hides it no more
   - 8.5 U0149. The charge to be strong and courageous, and not to fear
   - 8.6 U0453. God's help to those who rely on him
-    - 8.6.1 U0148. YHWH fights for his people: the battle is YHWH's
-      - 8.6.1.1 U0149. The charge to be strong and courageous, and not to fear (see 8.5)
-      - 8.6.1.2 U0150. YHWH gives, or sells, into the hand
-        - 8.6.1.2.1 U0151. The hand of a woman
-      - 8.6.1.3 U0152. Saviours whom YHWH raises and gives his people
-      - 8.6.1.4 U0321. YHWH's coming as warrior, at which creation gives way («אֱלוֹהַ מִתֵּימָן יָבוֹא»; «וּבָא יְהוָה אֱלֹהַי כָּל־קְדֹשִׁים עִמָּךְ»)
-        - 8.6.1.4.1 U0322. The salvation of YHWH's anointed («לְיֵשַׁע אֶת־מְשִׁיחֶךָ»)
+    - 8.6.1 U0148. YHWH fights for his people: the battle is YHWH's (named, not placed: disputed; see 61.1 (U0148))
 - 9 U0042. The younger chosen before the elder
 - 10 U0043. The firstborn and the birthright
-- 11 U0046. Deception and recognition
-- 12 U0047. Brothers: murder, hatred and reconciliation
-  - 12.1 U0271. The brother wronged: Esau's violence to his brother Jacob («מֵחֲמַס אָחִיךָ יַעֲקֹב»)
-- 13 U0048. God's purpose through men's evil: life preserved
-- 14 U0049. The name sought by men and the name given by God
-- 15 U0050. The knowledge of good and evil
-- 16 U0051. The name of YHWH
-  - 16.1 U0052. The name proclaimed: compassionate and gracious, slow to anger, great in steadfast love, forgiving and by no means clearing the guilty
-    - 16.1.1 U0162. YHWH a jealous God, a consuming fire
-      - 16.1.1.1 U0316. YHWH's zeal for his land and his jealousy for Zion («וַיְקַנֵּא יְהוָה לְאַרְצוֹ»; «קִנֵּאתִי לְצִיּוֹן קִנְאָה גְדוֹלָה»)
-      - 16.1.1.2 U0317. YHWH's jealousy as fire that consumes the earth («בְּאֵשׁ קִנְאָתוֹ תֵּאָכֵל כָּל־הָאָרֶץ»)
-    - 16.1.2 U0185. YHWH relents of the evil (נחם על הרעה) (see 8.3.2.6)
-    - 16.1.3 U0278. YHWH's pity for the great city, its persons and its cattle («וַאֲנִי לֹא אָחוּס עַל־נִינְוֵה הָעִיר הַגְּדוֹלָה»)
-    - 16.1.4 U0279. YHWH's compassion (רחם) on his people: withdrawn, restored, and his grief (see 7.1.2.3.2)
-    - 16.1.5 U0315. YHWH's pardon by his name, and his oath to the fathers («מִי־אֵל כָּמוֹךָ נֹשֵׂא עָוֺן וְעֹבֵר עַל־פֶּשַׁע»)
-      - 16.1.5.1 U0198. Ḥesed (חסד): loyal kindness within a bond (see 7.1.2)
-  - 16.2 U0053. Profaning and sanctifying YHWH's holy name
-    - 16.2.1 U0436. Gog, the last enemy
-  - 16.3 U0129. YHWH will not forsake his people, for his great name's sake
-  - 16.4 U0196. The honour owed to YHWH and his name: those who honour him he honours
-    - 16.4.1 U0034. The acceptable offering: acceptance before YHWH and the soothing aroma, and their withdrawal (see 7.2)
-  - 16.5 U0235. The nations called by YHWH's name
-  - 16.6 U0543. The name called over them
-- 17 U0055. Redemption: bringing out of Egypt, the house of slaves
-  - 17.1 U0056. Israel, YHWH's servants whom he brought out of Egypt
-  - 17.2 U0147. The crossing of the Jordan as the sea repeated
-- 18 U0057. The firstborn belong to YHWH: substitution and redemption
-- 19 U0058. The hardening of the heart
-- 20 U0059. Signs and wonders, and believing
-- 21 U0060. Distinction: God sets his people apart
-  - 21.1 U0061. Separation from the nations and their practices
-- 22 U0062. Murmuring, testing and rebellion: "a stiff-necked people", "not for your righteousness"
-  - 22.1 U0063. The oath, the forty years and the death of the unbelieving generation (see 4.2)
-- 23 U0064. Holiness: the holiness of YHWH, the Holy One, and "Holy to YHWH"
-  - 23.1 U0053. Profaning and sanctifying YHWH's holy name (see 16.2)
-  - 23.2 U0061. Separation from the nations and their practices (see 21.1)
-  - 23.3 U0065. "You shall be holy, for I am holy": the holiness of God's people
-    - 23.3.1 U0061. Separation from the nations and their practices (see 21.1)
-    - 23.3.2 U0066. "I am YHWH who sanctifies you"
-    - 23.3.3 U0067. "You shall love your neighbour as yourself"
-      - 23.3.3.1 U0126. Loving YHWH with all the heart and soul, and cleaving to him
-      - 23.3.3.2 U0600. Bearing one another's burdens: the law of Christ
-    - 23.3.4 U0068. Revering father and mother, and honouring the aged
-    - 23.3.5 U0583. The temple of God and the spiritual house: God dwelling in his people
-    - 23.3.6 U0694. Found blameless and holy at the Lord's coming
-    - 23.3.7 U0706. Christ our Passover; the old leaven cleaned out
-  - 23.4 U0069. Holy and most holy things, and who may eat them
-  - 23.5 U0070. Approach to the holy: the ordered approach to YHWH, its danger and its guard (see 8.3.2.3)
-  - 23.6 U0128. A holy people, God's treasured possession
-    - 23.6.1 U0862. The elect (οἱ ἐκλεκτοί)
-  - 23.7 U0489. Holiness and uncleanness, and how they pass
-- 24 U0071. Moses, servant of YHWH and mediator: "I stood between YHWH and you"
-- 25 U0074. Atonement: "the priest shall make atonement for him, and he shall be forgiven"
-  - 25.1 U0075. A ransom (כֹּפֶר) for a life
-  - 25.2 U0076. Bearing iniquity
-- 26 U0081. The priesthood: Aaron's perpetual priesthood, and "a kingdom of priests"
-  - 26.1 U0021. YHWH as the priests' and Levites' portion and inheritance (see 4.1.5.1)
-  - 26.2 U0026. The covenant of peace and of perpetual priesthood
-- 27 U0082. The righteous sufferer, without cause
-  - 27.1 U0104. The stone rejected by the builders, set by YHWH at the head of the corner
-- 28 U0083. One who stands for man before God: arbiter, witness, redeemer
-- 29 U0084. The trial with God: "I would set my case before him"
-- 30 U0085. Comfort and the comforters
-- 31 U0086. Speaking rightly of God
-- 32 U0087. The two ways and their end: "the way of the wicked shall perish"
-  - 32.1 U0247. The strange woman and adultery
-  - 32.2 U0248. The righteous and the wicked, and their outcome
-    - 32.2.1 U0358. The righteous lives by his faithfulness
-      - 32.2.1.1 U0359. Joy in the God of salvation when all fails
-    - 32.2.2 U0487. The distinction between righteous and wicked
-      - 32.2.2.1 U0488. Serving God
-  - 32.3 U0249. The ways of YHWH: the righteous walk in them, the transgressors stumble
-- 33 U0088. The righteousness of man before God: "Can mortal man be righteous before God?"
-- 34 U0090. Blessing given, taken and restored: "YHWH gave and YHWH has taken"
-- 35 U0091. The afflicted and needy, whom YHWH hears and defends
-  - 35.1 U0092. Provision for the poor: "if your brother grows poor"; the sojourner, the fatherless and the widow; "open your hand"
-    - 35.1.1 U0072. The sojourner
-      - 35.1.1.1 U0018. Sojourning, the grave in the land, and the hope of return (see 4.1.3)
-      - 35.1.1.2 U0073. One law for the sojourner and the native
-    - 35.1.2 U0153. The release in the seventh year
-    - 35.1.3 U0154. The harvest left for the poor, the stranger and the widow
-- 36 U0099. Refuge and trust in YHWH: "blessed are all who take refuge in him"; "trust in YHWH with all your heart"
-  - 36.1 U0203. Refuge under YHWH's wings
-  - 36.2 U0356. The purge of false trusts
-    - 36.2.1 U0306. Harlotry as unfaithfulness to YHWH («כִּי־זָנֹה תִזְנֶה הָאָרֶץ מֵאַחֲרֵי יְהוָה»; «אֶתְנַן זוֹנָה»)
-  - 36.3 U0357. The stone in Zion
-  - 36.4 U0320. YHWH roaring from Zion, the refuge of his people («וַיהוָה מִצִּיּוֹן יִשְׁאָג ... וַיהוָה מַחֲסֶה לְעַמּוֹ»)
-  - 36.5 U0358. The righteous lives by his faithfulness (see 32.2.1)
-  - 36.6 U0360. Unbelief toward YHWH's deed and word
-    - 36.6.1 U0358. The righteous lives by his faithfulness (see 32.2.1)
-  - 36.7 U0361. Deliverance of those who trust
-- 37 U0101. The new song
-- 38 U0103. YHWH the shepherd of his people: "YHWH is my shepherd"
-- 39 U0105. YHWH's rest, and hearing his voice "today"
-  - 39.1 U0681. "Today": the time in which God's voice is heard (σήμερον)
-  - 39.2 U0685. God's rest and the sabbath rest that remains (κατάπαυσις)
-- 40 U0107. Clean and unclean, holy and common, and distinguishing between them
-  - 40.1 U0114. The sabbath: remembered and hallowed, a sign between YHWH and Israel, profaned or kept
-  - 40.2 U0108. Impurity of death and its cleansing
-  - 40.3 U0444. The defiled sanctuary and land
-  - 40.4 U0445. The law of the house
-    - 40.4.1 U0411. Cleansing and atonement; removal of iniquity and cleansing from sin
-      - 40.4.1.1 U0475. Idols and false prophecy removed
-  - 40.5 U0489. Holiness and uncleanness, and how they pass (see 23.7)
-- 41 U0109. The life is in the blood; blood is not eaten
-- 42 U0110. Cutting off from the people
-- 43 U0111. The land is YHWH's
-- 44 U0112. The appointed times of YHWH and his sabbaths
-  - 44.1 U0113. The Passover, its memorial and the teaching of the children
-  - 44.2 U0114. The sabbath: remembered and hallowed, a sign between YHWH and Israel, profaned or kept (see 40.1)
-- 45 U0115. The kinsman-redeemer, redemption and release in the jubilee
-  - 45.1 U0171. Raising up the name of the dead on his inheritance
-- 46 U0118. Following YHWH fully
-- 47 U0119. The high hand: sin in error and sin in defiance
-- 48 U0120. The Spirit of YHWH on the men he chooses, coming and departing
-  - 48.1 U0184. The Spirit of YHWH speaking by the anointed
-- 49 U0121. The lifted serpent: life by looking
-- 50 U0122. Holy war and devoting to destruction
-  - 50.1 U0148. YHWH fights for his people: the battle is YHWH's (see 8.6.1)
-  - 50.2 U0165. Devotion to destruction (חֵרֶם)
-    - 50.2.1 U0143. Amalek: its deed remembered, its memory blotted out, and the ban on it (see 7.1.1.1)
-- 51 U0125. YHWH is one: YHWH alone is God, and there is none beside him
-  - 51.1 U0054. Knowing YHWH by his acts: "you shall know that I am YHWH"
-    - 51.1.1 U0146. Memorial and the children's question
-  - 51.2 U0077. Other gods and idols: "you shall have no other gods before me"; forsaking YHWH for vanities; the true God and the idols
-    - 51.2.1 U0162. YHWH a jealous God, a consuming fire (see 16.1.1)
-    - 51.2.2 U0161. Turning (šûḇ): turning back to YHWH from the evil way, and YHWH's turning in answer
-      - 51.2.2.1 U0116. Blessing and curse, life and death, set before Israel by YHWH's statutes
-        - 51.2.2.1.1 U0139. Hearing YHWH's voice and doing his word, and rebellion against his mouth
-          - 51.2.2.1.1.1 U0123. Doing all that YHWH commanded Moses
-          - 51.2.2.1.1.2 U0140. The book of the Torah of Moses: written, read, taught, kept and done as it is written
-            - 51.2.2.1.1.2.1 U0070. Approach to the holy: the ordered approach to YHWH, its danger and its guard (see 8.3.2.3)
-            - 51.2.2.1.1.2.2 U0188. The king under the Torah
-            - 51.2.2.1.1.2.3 U0514. The law of God as the wisdom of God
-          - 51.2.2.1.1.3 U0141. The hidden things and the revealed
-          - 51.2.2.1.1.4 U0142. To listen is better than sacrifice (see 7.1.1)
-        - 51.2.2.1.2 U0144. Accursed of God, hanged on a tree
-        - 51.2.2.1.3 U0282. Returning to YHWH refused under his strokes and his correction («וְלֹא־שַׁבְתֶּם עָדַי נְאֻם־יְהוָה»)
-          - 51.2.2.1.3.1 U0477. The work of the hands under curse and blessing
-        - 51.2.2.1.4 U0478. Blessing from this day
-        - 51.2.2.1.5 U0479. YHWH the giver of rain
-      - 51.2.2.2 U0281. Seeking YHWH («דָּרַשׁ / בִּקֵּשׁ אֶת־יְהוָה»), and forsaking him or turning back from him
-        - 51.2.2.2.1 U0137. Breach of faith (maʿal) toward YHWH, and the guilt it brings on the whole people
-        - 51.2.2.2.2 U0181. Inquiring of YHWH, and his answer or silence
-        - 51.2.2.2.3 U0161. Turning (šûḇ): turning back to YHWH from the evil way, and YHWH's turning in answer (see 51.2.2, above it: each is recorded as belonging to the other)
-        - 51.2.2.2.4 U0398. Humbling oneself before YHWH, and his answer
-          - 51.2.2.2.4.1 U0161. Turning (šûḇ): turning back to YHWH from the evil way, and YHWH's turning in answer (see 51.2.2, above it: each is recorded as belonging to the other)
-        - 51.2.2.2.5 U0451. The whole and willing heart
-        - 51.2.2.2.6 U0452. All Israel
-        - 51.2.2.2.7 U0453. God's help to those who rely on him (see 8.6)
-        - 51.2.2.2.8 U0454. Strength that turns to pride
-        - 51.2.2.2.9 U0455. The good hand of God upon those who seek him, and the work done by God
-          - 51.2.2.2.9.1 U0148. YHWH fights for his people: the battle is YHWH's (see 8.6.1)
-      - 51.2.2.3 U0282. Returning to YHWH refused under his strokes and his correction («וְלֹא־שַׁבְתֶּם עָדַי נְאֻם־יְהוָה») (see 51.2.2.1.3)
-      - 51.2.2.4 U0397. The watchman and the blood required
-      - 51.2.2.5 U0398. Humbling oneself before YHWH, and his answer (see 51.2.2.2.4)
-    - 51.2.3 U0305. The covenant as marriage: YHWH the husband of his people, and her harlotry («אִישִׁי»; «וְאֵרַשְׂתִּיךְ לִי לְעוֹלָם»)
-      - 51.2.3.1 U0013. The covenant (בְּרִית): made by YHWH, kept by him, transgressed and renewed
-        - 51.2.3.1.1 U0014. The promise to the fathers: land, seed and blessing, given by covenant and sworn by oath (see 4.1)
-        - 51.2.3.1.2 U0023. YHWH remembers his covenant
-          - 51.2.3.1.2.1 U0024. The covenant kept, broken and remembered
-        - 51.2.3.1.3 U0114. The sabbath: remembered and hallowed, a sign between YHWH and Israel, profaned or kept (see 40.1)
-        - 51.2.3.1.4 U0025. The covenant with David: YHWH's promise of a seed, a house and a throne for ever
-          - 51.2.3.1.4.1 U0096. YHWH's anointed king of David's line: "his anointed", the son of David, the Christ
-            - 51.2.3.1.4.1.1 U0025. The covenant with David: YHWH's promise of a seed, a house and a throne for ever (see 51.2.3.1.4, above it: each is recorded as belonging to the other)
-            - 51.2.3.1.4.1.2 U0097. A priest for ever after the order of Melchizedek
-              - 51.2.3.1.4.1.2.1 U0609. Once for all, against repetition
-            - 51.2.3.1.4.1.3 U0104. The stone rejected by the builders, set by YHWH at the head of the corner (see 27.1)
-            - 51.2.3.1.4.1.4 U0184. The Spirit of YHWH speaking by the anointed (see 48.1)
-            - 51.2.3.1.4.1.5 U0343. The ruler from Bethlehem Ephrathah who shepherds in the strength of YHWH (see 8.3.4.2)
-            - 51.2.3.1.4.1.6 U0322. The salvation of YHWH's anointed («לְיֵשַׁע אֶת־מְשִׁיחֶךָ») (see 8.6.1.4.1)
-          - 51.2.3.1.4.2 U0131. Rest round about and peace given by YHWH (see 4.1.5.3)
-          - 51.2.3.1.4.3 U0157. YHWH father to David's son
-          - 51.2.3.1.4.4 U0412. Permanence pledged by the order of creation: Israel, David and the Levites
-            - 51.2.3.1.4.4.1 U0420. Rejected for ever? YHWH's rejection of his people and its limit
-          - 51.2.3.1.4.5 U0423. YHWH's anointed and the fall of the kingdom
-          - 51.2.3.1.4.6 U0424. The condition: "if your sons keep their way, to walk before me"
-          - 51.2.3.1.4.7 U0425. "For the sake of David my servant", and the lamp in Jerusalem
-          - 51.2.3.1.4.8 U0426. The kingdom torn from the king and given to his servant
-          - 51.2.3.1.4.9 U0427. David the measure of the kings: "as David his father"
-          - 51.2.3.1.4.10 U0457. Yahweh's chosen servant and signet
-          - 51.2.3.1.4.11 U0466. The Branch, my servant
-        - 51.2.3.1.5 U0026. The covenant of peace and of perpetual priesthood (see 26.2)
-        - 51.2.3.1.6 U0135. The ten words
-        - 51.2.3.1.7 U0136. Witnesses against Israel to the covenant
-        - 51.2.3.1.8 U0139. Hearing YHWH's voice and doing his word, and rebellion against his mouth (see 51.2.2.1.1)
-        - 51.2.3.1.9 U0140. The book of the Torah of Moses: written, read, taught, kept and done as it is written (see 51.2.2.1.1.2)
-        - 51.2.3.1.10 U0137. Breach of faith (maʿal) toward YHWH, and the guilt it brings on the whole people (see 51.2.2.2.1)
-        - 51.2.3.1.11 U0138. The covenant and kindness between Jonathan and David (see 7.1.2.2)
-        - 51.2.3.1.12 U0307. Rejecting the Torah of YHWH («עַל־מָאֳסָם אֶת־תּוֹרַת יְהוָה וְחֻקָּיו לֹא שָׁמָרוּ»)
-        - 51.2.3.1.13 U0305. The covenant as marriage: YHWH the husband of his people, and her harlotry («אִישִׁי»; «וְאֵרַשְׂתִּיךְ לִי לְעוֹלָם») (see 51.2.3, above it: each is recorded as belonging to the other)
-        - 51.2.3.1.14 U0404. The covenant broken and its curses carried out
-          - 51.2.3.1.14.1 U0137. Breach of faith (maʿal) toward YHWH, and the guilt it brings on the whole people (see 51.2.2.2.1)
-          - 51.2.3.1.14.2 U0301. Exile: removal from YHWH's presence and from the land («גָּלֹה יִגְלֶה מֵעַל אַדְמָתוֹ»; «הֵסִיר ... מֵעַל פָּנָיו»)
-            - 51.2.3.1.14.2.1 U0302. The remnant («שְׁאֵרִית»; «פְּלֵיטָה»)
-              - 51.2.3.1.14.2.1.1 U0303. An escaped remnant on Mount Zion («וּבְהַר צִיּוֹן תִּהְיֶה פְלֵיטָה»)
-              - 51.2.3.1.14.2.1.2 U0331. The humble and afflicted of YHWH («כָּל־עַנְוֵי הָאָרֶץ»; «עַם עָנִי וָדָל»)
-            - 51.2.3.1.14.2.2 U0275. Return to Egypt and the new exodus («מִצְרַיִם יָשׁוּבוּ»; «וְהֹלַכְתִּיהָ הַמִּדְבָּר»)
-              - 51.2.3.1.14.2.2.1 U0276. The wilderness of the beginning («כַּעֲנָבִים בַּמִּדְבָּר מָצָאתִי יִשְׂרָאֵל»)
-            - 51.2.3.1.14.2.3 U0420. Rejected for ever? YHWH's rejection of his people and its limit (see 51.2.3.1.4.4.1)
-          - 51.2.3.1.14.3 U0339. The nation from afar of the covenant curse («מֵרָחוֹק יָבֹאוּ יָעֻפוּ כְּנֶשֶׁר»)
-          - 51.2.3.1.14.4 U0405. The enemy from the north: Babylon YHWH's servant, and the yoke that brings life
-            - 51.2.3.1.14.4.1 U0406. Seventy years
-              - 51.2.3.1.14.4.1.1 U0345. The proud city that says "I am, and there is none besides me", brought down; the fall of Babylon
-                - 51.2.3.1.14.4.1.1.1 U0346. The oppressor-city as harlot and sorceress that seduces the nations
-                - 51.2.3.1.14.4.1.1.2 U0348. The saying in the heart that denies YHWH
-          - 51.2.3.1.14.5 U0407. Release (deror) proclaimed and betrayed
-        - 51.2.3.1.15 U0408. The new and everlasting covenant
-          - 51.2.3.1.15.1 U0013. The covenant (בְּרִית): made by YHWH, kept by him, transgressed and renewed (see 51.2.3.1, above it: each is recorded as belonging to the other)
-          - 51.2.3.1.15.2 U0409. The new heart and new spirit
-          - 51.2.3.1.15.3 U0410. Shame and self-loathing in restoration
-          - 51.2.3.1.15.4 U0411. Cleansing and atonement; removal of iniquity and cleansing from sin (see 40.4.1)
-          - 51.2.3.1.15.5 U0413. The covenant formula: "they shall be my people, and I will be their God"
-          - 51.2.3.1.15.6 U0554. The forgiveness of sins (ἄφεσις ἁμαρτιῶν)
-            - 51.2.3.1.15.6.1 U0606. Christ's giving of himself for us and for our sins: the ransom, the blood of the covenant, redemption
-              - 51.2.3.1.15.6.1.1 U0607. The advocate with the Father and the atoning sacrifice
-              - 51.2.3.1.15.6.1.2 U0608. Blood: of the sacrifices, of the covenant, and Christ's own blood
-                - 51.2.3.1.15.6.1.2.1 U0606. Christ's giving of himself for us and for our sins: the ransom, the blood of the covenant, redemption (see 51.2.3.1.15.6.1, above it: each is recorded as belonging to the other)
-              - 51.2.3.1.15.6.1.3 U0609. Once for all, against repetition (see 51.2.3.1.4.1.2.1)
-          - 51.2.3.1.15.7 U0608. Blood: of the sacrifices, of the covenant, and Christ's own blood (see 51.2.3.1.15.6.1.2)
-          - 51.2.3.1.15.8 U0668. The two covenants and the two Jerusalems (see 4.1.9)
-          - 51.2.3.1.15.9 U0763. The Lord is the Spirit; the Spirit gives life and freedom
-          - 51.2.3.1.15.10 U0764. The glory of the Lord beheld with unveiled face, and the change into his image
-        - 51.2.3.1.16 U0412. Permanence pledged by the order of creation: Israel, David and the Levites (see 51.2.3.1.4.4)
-        - 51.2.3.1.17 U0413. The covenant formula: "they shall be my people, and I will be their God" (see 51.2.3.1.15.5)
-        - 51.2.3.1.18 U0471. The covenant word of the exodus
-      - 51.2.3.2 U0306. Harlotry as unfaithfulness to YHWH («כִּי־זָנֹה תִזְנֶה הָאָרֶץ מֵאַחֲרֵי יְהוָה»; «אֶתְנַן זוֹנָה») (see 36.2.1)
-    - 51.2.4 U0306. Harlotry as unfaithfulness to YHWH («כִּי־זָנֹה תִזְנֶה הָאָרֶץ מֵאַחֲרֵי יְהוָה»; «אֶתְנַן זוֹנָה») (see 36.2.1)
-    - 51.2.5 U0399. Idols and abominations: the idols in the heart and the abominations of the nations
-    - 51.2.6 U0400. The sin of Jeroboam, "which he sinned and which he made Israel sin"
-    - 51.2.7 U0401. YHWH or Baal: "If YHWH is God, go after him"
-    - 51.2.8 U0402. The high places: worship outside the place YHWH chose (see 8.3.2.12)
-    - 51.2.9 U0403. Inquiring of YHWH or of other gods
-  - 51.3 U0078. The fear of God, the fear of YHWH
-    - 51.3.1 U0079. Serving God for nothing: "Does Job fear God for nothing?"
-    - 51.3.2 U0128. A holy people, God's treasured possession (see 23.6)
-    - 51.3.3 U0214. Pride brought low and humility given grace: YHWH alone exalted
-      - 51.3.3.1 U0215. Wise in his own eyes (חָכָם בְּעֵינָיו)
-      - 51.3.3.2 U0216. Luxury and ease that do not grieve over Joseph's ruin
-      - 51.3.3.3 U0344. The rod of YHWH's anger: the nation he sends against his people and then judges
-        - 51.3.3.3.1 U0011. The deed returned on the doer: judgment that matches the sin (see 3.1)
-        - 51.3.3.3.2 U0339. The nation from afar of the covenant curse («מֵרָחוֹק יָבֹאוּ יָעֻפוּ כְּנֶשֶׁר») (see 51.2.3.1.14.3)
-      - 51.3.3.4 U0345. The proud city that says "I am, and there is none besides me", brought down; the fall of Babylon (see 51.2.3.1.14.4.1.1)
-      - 51.3.3.5 U0347. The strength that is made a god
-        - 51.3.3.5.1 U0077. Other gods and idols: "you shall have no other gods before me"; forsaking YHWH for vanities; the true God and the idols (see 51.2)
-      - 51.3.3.6 U0348. The saying in the heart that denies YHWH (see 51.2.3.1.14.4.1.1.2)
-      - 51.3.3.7 U0349. The arrogant ruler
-      - 51.3.3.8 U0433. Pride (ga'on) brought low
-        - 51.3.3.8.1 U0434. Man and not God: exalting oneself above every god and declaring oneself God
-      - 51.3.3.9 U0434. Man and not God: exalting oneself above every god and declaring oneself God (see 51.3.3.8.1)
-      - 51.3.3.10 U0454. Strength that turns to pride (see 51.2.2.2.8)
-    - 51.3.4 U0513. The book of remembrance
-  - 51.4 U0093. YHWH reigns: the kingship, throne and rule of YHWH over all
-    - 51.4.1 U0094. YHWH incomparable, above all gods, and judge of the gods: "Who is like you among the gods, YHWH?"
-      - 51.4.1.1 U0095. The council of the sons of God, and the adversary
-    - 51.4.2 U0005. The sea, Leviathan and the powers God masters
-    - 51.4.3 U0152. Saviours whom YHWH raises and gives his people (see 8.6.1.3)
-    - 51.4.4 U0465. The kingdom of YHWH and his throne, in the hand of David's sons
-      - 51.4.4.1 U0025. The covenant with David: YHWH's promise of a seed, a house and a throne for ever (see 51.2.3.1.4)
-    - 51.4.5 U0467. YHWH stirs the spirit and turns the heart
-    - 51.4.6 U0912. The kingdom of Christ (ἡ βασιλεία αὐτοῦ)
-      - 51.4.6.1 U0804. Union with Christ in his death, burial, resurrection and appearing
-        - 51.4.6.1.1 U0805. Circumcision not made with hands: the true circumcision
-  - 51.5 U0178. Those of the nations who hear of YHWH and come, and are given a place among his people (see 8.3.2.5)
-  - 51.6 U0199. YHWH rules the counsels and the events of men
-    - 51.6.1 U0467. YHWH stirs the spirit and turns the heart (see 51.4.5)
-  - 51.7 U0401. YHWH or Baal: "If YHWH is God, go after him" (see 51.2.7)
-  - 51.8 U0429. Life and death in YHWH's hand: he sustains his servant and gives life
-    - 51.8.1 U0312. Made alive and raised: the third day and the dry bones («בַּיּוֹם הַשְּׁלִישִׁי יְקִמֵנוּ»; «הֲתִחְיֶינָה הָעֲצָמוֹת הָאֵלֶּה»)
-  - 51.9 U0403. Inquiring of YHWH or of other gods (see 51.2.9)
-- 52 U0145. Remember, do not forget
-  - 52.1 U0143. Amalek: its deed remembered, its memory blotted out, and the ban on it (see 7.1.1.1)
-  - 52.2 U0146. Memorial and the children's question (see 51.1.1)
-- 53 U0155. The heart before YHWH: circumcised or stubborn, whole or turned
-  - 53.1 U0106. YHWH sees, searches, tests and weighs the heart
-    - 53.1.1 U0251. Man made upright, and no one righteous
-    - 53.1.2 U0721. Testing and approval (δοκιμάζω, δόκιμος)
-  - 53.2 U0409. The new heart and new spirit (see 51.2.3.1.15.2)
-  - 53.3 U0451. The whole and willing heart (see 51.2.2.2.5)
-- 54 U0156. YHWH the Father of his people, who made, carried and disciplines his son
-  - 54.1 U0157. YHWH father to David's son (see 51.2.3.1.4.3)
-- 55 U0158. The wilderness: testing, humbling and provision
-  - 55.1 U0080. YHWH's provision in the wilderness: "I will rain bread from heaven for you"
-  - 55.2 U0133. The nations left to test Israel (see 4.1.5.4.1)
-- 56 U0163. No image: YHWH heard, not seen
-- 57 U0164. The nations and their gods; the allotment of the nations
-- 58 U0169. Rejoicing before YHWH
-- 59 U0170. The brother: the fellow Israelite, not to be oppressed or enslaved
-  - 59.1 U0171. Raising up the name of the dead on his inheritance (see 45.1)
-  - 59.2 U0172. The brotherhood of the tribes, and its breaking
-- 60 U0175. The assembly of YHWH
-- 61 U0176. Moses the servant of YHWH, and Joshua his successor
-- 62 U0177. The oath sworn by YHWH, and the vow, bind those who make them
-- 63 U0182. Doing evil in YHWH's eyes; each doing what is right in his own eyes
-  - 63.1 U0183. Worship and priesthood of man's making
-- 64 U0186. The cry to YHWH from distress, and his answer
-- 65 U0191. Israel become like Canaan, and treated as Canaan
-  - 65.1 U0172. The brotherhood of the tribes, and its breaking (see 59.2)
-- 66 U0192. The Nazirite of God
-- 67 U0197. YHWH's regret, and his not relenting
-- 68 U0200. Building the house: a man's line continued
-  - 68.1 U0171. Raising up the name of the dead on his inheritance (see 45.1)
-  - 68.2 U0201. The sure house
-    - 68.2.1 U0025. The covenant with David: YHWH's promise of a seed, a house and a throne for ever (see 51.2.3.1.4)
-  - 68.3 U0202. The line of Perez to David
-- 69 U0204. Return, and the restoring of life
-- 70 U0205. YHWH the giver
-- 71 U0206. "The hand of YHWH has gone out against me": complaint and its answer
-- 72 U0207. Blessing in YHWH's name, and its answer
-  - 72.1 U0208. Rest in a husband's house
-- 73 U0209. All is breath (הֲבֵל הֲבָלִים ... הַכֹּל הָבֶל)
-  - 73.1 U0210. No gain under the sun (מַה־יִּתְרוֹן)
-- 74 U0211. Toil (עָמָל)
-- 75 U0212. Joy in one's portion as the gift of God
-- 76 U0213. One event to all (מִקְרֶה אֶחָד)
-- 77 U0218. The work of God that man cannot find out
-  - 77.1 U0219. The appointed time (עֵת, זְמָן)
-- 78 U0220. Remembrance and forgetting
-- 79 U0221. Wisdom: given by God, and set against folly
-  - 79.1 U0222. The words of the wise (דִּבְרֵי חֲכָמִים)
-  - 79.2 U0215. Wise in his own eyes (חָכָם בְּעֵינָיו) (see 51.3.3.1)
-  - 79.3 U0223. The simple, the fool and the scoffer
-  - 79.4 U0224. The limits of wisdom and the sufficiency of God's word
-    - 79.4.1 U0226. YHWH destroys the wisdom of the wise
-  - 79.5 U0225. Creation and wisdom in the order of the world
-  - 79.6 U0263. The wife from YHWH and the woman of strength
-  - 79.7 U0226. YHWH destroys the wisdom of the wise (see 79.4.1)
-  - 79.8 U0438. Wisdom given by God to judge: "a hearing heart"
-- 80 U0227. Dust and spirit
-- 81 U0228. God in heaven and man on earth
-- 82 U0229. Oppression of the poor
-  - 82.1 U0216. Luxury and ease that do not grieve over Joseph's ruin (see 51.3.3.2)
-- 83 U0230. Wealth and its limits
-  - 83.1 U0231. The sluggard and diligence
-  - 83.2 U0232. Surety (עָרַב)
-  - 83.3 U0375. Wealth cannot deliver on the day of YHWH
-- 84 U0233. The king and his rule
-  - 84.1 U0187. YHWH the king of Israel, and the king the people asked for
-    - 84.1.1 U0096. YHWH's anointed king of David's line: "his anointed", the son of David, the Christ (see 51.2.3.1.4.1)
-    - 84.1.2 U0188. The king under the Torah (see 51.2.2.1.1.2.2)
-    - 84.1.3 U0189. The king as shepherd and leader of YHWH's people
-    - 84.1.4 U0190. The justice and righteousness of the king
-    - 84.1.5 U0234. Raising the fallen booth of David
-      - 84.1.5.1 U0235. The nations called by YHWH's name (see 16.5)
-- 85 U0236. Love (אַהֲבָה) between a man and a woman
-  - 85.1 U0237. Love not roused before it pleases
-  - 85.2 U0238. Love strong as death, unquenchable and not for sale
-    - 85.2.1 U0239. The jealousy of love
-  - 85.3 U0240. Mutual belonging
-  - 85.4 U0241. Seeking and finding the one whom the soul loves
-  - 85.5 U0242. The beauty of the beloved and its praise
-  - 85.6 U0243. The one beloved above all others
-    - 85.6.1 U0242. The beauty of the beloved and its praise (see 85.5)
-  - 85.7 U0244. Bride and bridegroom, the wedding and its joy
-    - 85.7.1 U0245. The bride kept for her beloved alone and given to him
-  - 85.8 U0246. Desire (תְּשׁוּקָה) between man and woman
-- 86 U0250. Speech and its power
-  - 86.1 U0232. Surety (עָרַב) (see 83.2)
-  - 86.2 U0540. Oaths: let your yes be yes
-- 87 U0254. Justice and righteousness
-  - 87.1 U0011. The deed returned on the doer: judgment that matches the sin (see 3.1)
-  - 87.2 U0012. Innocent blood, and life for life: the shedder of blood answers with his own (see 3.1.1)
-  - 87.3 U0166. Vengeance belongs to YHWH: his judging and repaying (see 3.1.2)
-  - 87.4 U0167. Justice without partiality
-    - 87.4.1 U0168. Purge the evil from your midst (see 3.1.1.2)
-  - 87.5 U0190. The justice and righteousness of the king (see 84.1.4)
-  - 87.6 U0255. YHWH the Maker and Redeemer of the poor
-    - 87.6.1 U0256. Justice in the gate
-  - 87.7 U0256. Justice in the gate (see 87.6.1)
-  - 87.8 U0318. The wrath of YHWH, before which no one can stand («לִפְנֵי זַעְמוֹ מִי יַעֲמוֹד»)
-    - 87.8.1 U0269. The cup of YHWH's wrath: the drink of judgement («כּוֹס חֲמָתוֹ»; «וְשָׁתוּ וְלָעוּ») (see 3.1.4)
-    - 87.8.2 U0319. Wrath and mercy: in wrath remember compassion («בְּרֹגֶז רַחֵם תִּזְכּוֹר»)
-  - 87.9 U0325. YHWH as adversary: "Behold, I am against you" («הִנְנִי אֵלַיִךְ נְאֻם יְהוָה צְבָאוֹת»)
-  - 87.10 U0328. The full end that YHWH makes, once for all («כָּלָה הוּא עֹשֶׂה לֹא־תָקוּם פַּעֲמַיִם צָרָה»)
-  - 87.11 U0344. The rod of YHWH's anger: the nation he sends against his people and then judges (see 51.3.3.3)
-  - 87.12 U0407. Release (deror) proclaimed and betrayed (see 51.2.3.1.14.5)
-  - 87.13 U0437. YHWH the advocate and redeemer of the wronged
-  - 87.14 U0438. Wisdom given by God to judge: "a hearing heart" (see 79.8)
-- 88 U0260. The household: father, mother and son
-  - 88.1 U0261. The parents' teaching bound on the heart
-    - 88.1.1 U0089. God's discipline: "whom YHWH loves he reproves"
-      - 88.1.1.1 U0262. The heart and correction
-  - 88.2 U0263. The wife from YHWH and the woman of strength (see 79.6)
-- 89 U0264. The insatiable, and appetite
-  - 89.1 U0265. Wine and drunkenness («לֵץ הַיַּיִן הֹמֶה שֵׁכָר»)
-- 90 U0266. Anger and strife; slowness to anger («אֶרֶךְ אַפַּיִם רַב־תְּבוּנָה»)
-- 91 U0267. The neighbour and the friend («בְּכָל־עֵת אֹהֵב הָרֵעַ»)
-- 92 U0277. Betrayal by those who share one's bread and peace («אַנְשֵׁי שְׁלֹמֶךָ לַחְמְךָ»)
-- 93 U0283. Gentiles who turn to YHWH and fear him («וַיִּירְאוּ הָאֲנָשִׁים יִרְאָה גְדוֹלָה אֶת־יְהוָה»)
-  - 93.1 U0012. Innocent blood, and life for life: the shedder of blood answers with his own (see 3.1.1)
-- 94 U0284. No flight or escape from YHWH («לִבְרֹחַ תַּרְשִׁישָׁה מִלִּפְנֵי יְהוָה»; «לֹא־יָנוּס לָהֶם נָס»)
-- 95 U0285. The word of YHWH to and by his prophets («וַיְהִי דְּבַר־יְהוָה אֶל־יוֹנָה»; «אֲדֹנָי יְהוִה דִּבֶּר מִי לֹא יִנָּבֵא»)
-  - 95.1 U0286. YHWH reveals his counsel to his servants the prophets («כִּי אִם־גָּלָה סוֹדוֹ אֶל־עֲבָדָיו הַנְּבִיאִים»)
-  - 95.2 U0287. The word silenced and withdrawn («לֹא תִּנָּבְאוּ»; «רָעָב ... לִשְׁמֹעַ אֵת דִּבְרֵי יְהוָה»)
-- 96 U0288. Deliverance from perishing belongs to YHWH («יְשׁוּעָתָה לַיהוָה»; «וְלֹא נֹאבֵד»)
-  - 96.1 U0289. The three days and nights in the fish: the sign of Jonah («שְׁלֹשָׁה יָמִים וּשְׁלֹשָׁה לֵילוֹת»)
-- 97 U0290. Anger at YHWH's mercy to others («וַיֵּרַע אֶל־יוֹנָה רָעָה גְדוֹלָה וַיִּחַר לוֹ»; «הַהֵיטֵב חָרָה לָךְ»)
-  - 97.1 U0291. The prophet's wish to die («קַח־נָא אֶת־נַפְשִׁי מִמֶּנִּי כִּי טוֹב מוֹתִי מֵחַיָּי»)
-- 98 U0292. Sacrifice and vows paid by those YHWH delivered («וַיִּזְבְּחוּ־זֶבַח לַיהוָה וַיִּדְּרוּ נְדָרִים»; «שַׁלְּמִי נְדָרָיִךְ»)
-- 99 U0293. The hope that God may spare («אוּלַי יִתְעַשֵּׁת הָאֱלֹהִים לָנוּ»; «מִי־יוֹדֵעַ יָשׁוּב וְנִחַם הָאֱלֹהִים»)
-- 100 U0294. A city's evil comes before YHWH, and its overthrow is announced («כִּי־עָלְתָה רָעָתָם לְפָנָי»; «וְנִינְוֵה נֶהְפָּכֶת»)
-- 101 U0295. You only have I known: election that brings reckoning («רַק אֶתְכֶם יָדַעְתִּי מִכֹּל מִשְׁפְּחוֹת הָאֲדָמָה»)
-- 102 U0296. Transgression upon transgression («עַל־שְׁלֹשָׁה פִּשְׁעֵי ... וְעַל־אַרְבָּעָה לֹא אֲשִׁיבֶנּוּ»)
-- 103 U0297. YHWH, judge of all the nations («כֹּה אָמַר יְהוָה עַל־שְׁלֹשָׁה פִּשְׁעֵי ... וְשִׁלַּחְתִּי אֵשׁ»; «רִיב לַיהוָה בַּגּוֹיִם»)
-  - 103.1 U0269. The cup of YHWH's wrath: the drink of judgement («כּוֹס חֲמָתוֹ»; «וְשָׁתוּ וְלָעוּ») (see 3.1.4)
-  - 103.2 U0270. YHWH's judgement on Edom («חֲזוֹן עֹבַדְיָה כֹּה־אָמַר אֲדֹנָי יְהוִה לֶאֱדוֹם»)
-    - 103.2.1 U0214. Pride brought low and humility given grace: YHWH alone exalted (see 51.3.3)
-    - 103.2.2 U0271. The brother wronged: Esau's violence to his brother Jacob («מֵחֲמַס אָחִיךָ יַעֲקֹב») (see 12.1)
-    - 103.2.3 U0298. YHWH sends among the nations and summons them to war against a nation («וְצִיר בַּגּוֹיִם שֻׁלָּח»)
-  - 103.3 U0298. YHWH sends among the nations and summons them to war against a nation («וְצִיר בַּגּוֹיִם שֻׁלָּח») (see 103.2.3)
-  - 103.4 U0345. The proud city that says "I am, and there is none besides me", brought down; the fall of Babylon (see 51.2.3.1.14.4.1.1)
-  - 103.5 U0334. YHWH's judgement of the nations for what they did to his people: their deed returned on their head («אָשִׁיב גְּמֻלְכֶם בְּרֹאשְׁכֶם») (see 3.1.7)
-  - 103.6 U0433. Pride (ga'on) brought low (see 51.3.3.8)
-  - 103.7 U0435. The pit and the lower land
-  - 103.8 U0436. Gog, the last enemy (see 16.2.1)
-- 104 U0299. YHWH will no longer pass by: the end has come («בָּא הַקֵּץ אֶל־עַמִּי יִשְׂרָאֵל לֹא־אוֹסִיף עוֹד עֲבוֹר לוֹ»)
-- 105 U0300. YHWH passes through in judgement («כִּי־אֶעֱבֹר בְּקִרְבְּךָ אָמַר יְהוָה»)
-- 106 U0304. Mourning that YHWH brings («וְהָפַכְתִּי חַגֵּיכֶם לְאֵבֶל»)
-- 107 U0310. YHWH strikes and heals («כִּי הוּא טָרָף וְיִרְפָּאֵנוּ»; «נָגֹף וְרָפוֹא»)
-- 108 U0311. Ransom from Sheol and death («מִיַּד שְׁאוֹל אֶפְדֵּם מִמָּוֶת אֶגְאָלֵם»)
-  - 108.1 U0312. Made alive and raised: the third day and the dry bones («בַּיּוֹם הַשְּׁלִישִׁי יְקִמֵנוּ»; «הֲתִחְיֶינָה הָעֲצָמוֹת הָאֵלֶּה») (see 51.8.1)
-- 109 U0313. Forgetting YHWH after being filled («וַיִּשְׂבָּעוּ שָׂבְעוּ וַיָּרָם לִבָּם עַל־כֵּן שְׁכֵחוּנִי»)
-- 110 U0314. Jacob the father set before his children («בַּבֶּטֶן עָקַב אֶת־אָחִיו וּבְאוֹנוֹ שָׂרָה אֶת־אֱלֹהִים»)
-- 111 U0323. The breaking of the yoke: release from the oppressor («אֶשְׁבֹּר מֹטֵהוּ מֵעָלָיִךְ»)
-- 112 U0324. The herald of good news of peace («רַגְלֵי מְבַשֵּׂר מַשְׁמִיעַ שָׁלוֹם»)
-- 113 U0327. The nations witness the judgement and rejoice («וְהַרְאֵיתִי גוֹיִם מַעְרֵךְ»; «תָּקְעוּ כַף עָלֶיךָ»)
-- 114 U0330. YHWH's lawsuit against his people, turned to his pleading of their case («רִיב לַיהוָה עִם־עַמּוֹ»; «עַד אֲשֶׁר יָרִיב רִיבִי»)
-- 115 U0336. True and false prophecy: prophets YHWH sent and prophets he did not send («לֹא־שָׁלַחְתִּי אֶת־הַנְּבִאִים וְהֵם רָצוּ»)
-  - 115.1 U0045. Intercession: one who stands before God for others
-    - 115.1.1 U0026. The covenant of peace and of perpetual priesthood (see 26.2)
-  - 115.2 U0414. The prophet's suffering for the word, and his laments
-  - 115.3 U0397. The watchman and the blood required (see 51.2.2.4)
-  - 115.4 U0415. The prophet as a sign (mofet)
-  - 115.5 U0523. False prophecy: the prophet God did not send
-- 116 U0338. The curse written in the law of Moses carried out, and the restoration set after it («הָאָלָה וְהַשְּׁבֻעָה אֲשֶׁר כְּתוּבָה בְּתוֹרַת מֹשֶׁה»)
-  - 116.1 U0282. Returning to YHWH refused under his strokes and his correction («וְלֹא־שַׁבְתֶּם עָדַי נְאֻם־יְהוָה») (see 51.2.2.1.3)
-  - 116.2 U0381. Shame and reproach removed
-    - 116.2.1 U0340. Israel made a name and praise among the peoples («כִּי־אֶתֵּן אֶתְכֶם לְשֵׁם וְלִתְהִלָּה בְּכֹל עַמֵּי הָאָרֶץ»)
-  - 116.3 U0339. The nation from afar of the covenant curse («מֵרָחוֹק יָבֹאוּ יָעֻפוּ כְּנֶשֶׁר») (see 51.2.3.1.14.3)
-  - 116.4 U0340. Israel made a name and praise among the peoples («כִּי־אֶתֵּן אֶתְכֶם לְשֵׁם וְלִתְהִלָּה בְּכֹל עַמֵּי הָאָרֶץ») (see 116.2.1)
-  - 116.5 U0382. YHWH rejoicing over his restored people
-- 117 U0341. YHWH's deeds of old as the measure of what he will do («מִימֵי קֶדֶם»; «פָּעָלְךָ בְּקֶרֶב שָׁנִים חַיֵּיהוּ»)
-  - 117.1 U0159. Scattering among the nations and gathering home: exile, return and the new exodus
-    - 117.1.1 U0040. Zion and the place YHWH chose for his name: the city and the house of YHWH (see 8.3.2)
-    - 117.1.2 U0160. YHWH hides his face from his people, and hides it no more (see 8.4.1)
-    - 117.1.3 U0161. Turning (šûḇ): turning back to YHWH from the evil way, and YHWH's turning in answer (see 51.2.2)
-    - 117.1.4 U0274. Restoration: YHWH restores the fortunes of his people («וְשַׁבְתִּי אֶת־שְׁבוּת עַמִּי יִשְׂרָאֵל»)
-      - 117.1.4.1 U0159. Scattering among the nations and gathering home: exile, return and the new exodus (see 117.1, above it: each is recorded as belonging to the other)
-      - 117.1.4.2 U0302. The remnant («שְׁאֵרִית»; «פְּלֵיטָה») (see 51.2.3.1.14.2.1)
-      - 117.1.4.3 U0275. Return to Egypt and the new exodus («מִצְרַיִם יָשׁוּבוּ»; «וְהֹלַכְתִּיהָ הַמִּדְבָּר») (see 51.2.3.1.14.2.2)
-      - 117.1.4.4 U0312. Made alive and raised: the third day and the dry bones («בַּיּוֹם הַשְּׁלִישִׁי יְקִמֵנוּ»; «הֲתִחְיֶינָה הָעֲצָמוֹת הָאֵלֶּה») (see 51.8.1)
-      - 117.1.4.5 U0326. No comforter for the fallen («מֵאַיִן אֲבַקֵּשׁ מְנַחֲמִים לָךְ»; «אֵין־לָהּ מְנַחֵם») (see 3.1.3.1)
-      - 117.1.4.6 U0380. YHWH restores the majesty of Jacob
-      - 117.1.4.7 U0381. Shame and reproach removed (see 116.2)
-      - 117.1.4.8 U0382. YHWH rejoicing over his restored people (see 116.5)
-      - 117.1.4.9 U0422. The land of Israel: desolated, restored and divided
-        - 117.1.4.9.1 U0337. The inheritance (nachalah): seized and lost, kept from the fathers, and the people as YHWH's inheritance («נַחֲלַת אֲבֹתַי»; «צֹאן נַחֲלָתֶךָ»)
-- 118 U0351. The former things and the new things
-- 119 U0352. The word of YHWH, the word of God: the gospel
-  - 119.1 U0534. Hearing the word of God, with understanding, and doing it
-    - 119.1.1 U0098. The torah of YHWH: the law of God, good and perfect, given to be done
-      - 119.1.1.1 U0067. "You shall love your neighbour as yourself" (see 23.3.3)
-      - 119.1.1.2 U0535. One Lawgiver and Judge
-  - 119.2 U0536. Begotten of God: new birth, birth from above, and the children of God
-  - 119.3 U0660. Revelation as God's act of disclosure (ἀποκάλυψις)
-  - 119.4 U0710. Obedience to the gospel and to the apostles' word
-    - 119.4.1 U0647. The faith once delivered: what was received from the beginning, handed on and held
-      - 119.4.1.1 U0648. The teaching of the Christ (ἡ διδαχὴ τοῦ Χριστοῦ)
-      - 119.4.1.2 U0658. Falling away: departure from the living God and from the faith, after knowing the way
-        - 119.4.1.2.1 U0063. The oath, the forty years and the death of the unbelieving generation (see 4.2)
-      - 119.4.1.3 U0841. The good confession (ἡ καλὴ ὁμολογία)
-      - 119.4.1.4 U0842. The mystery of the faith and of godliness
-  - 119.5 U0711. The apostles' eyewitness testimony and the commandment of the Lord through them
-    - 119.5.1 U0712. The beloved Son, named by the Father
-  - 119.6 U0871. The word of God grows
-- 120 U0353. Creation and new creation
-  - 120.1 U0001. God the Maker of heaven and earth, of the sea and the dry land
-    - 120.1.1 U0002. The image and likeness of God in man
-      - 120.1.1.1 U0354. The order of creation: man made to rule
-    - 120.1.2 U0003. The blessing of fruitfulness: "be fruitful and multiply"
-    - 120.1.3 U0004. The seventh day: God's rest
-      - 120.1.3.1 U0685. God's rest and the sabbath rest that remains (κατάπαυσις) (see 39.2)
-    - 120.1.4 U0005. The sea, Leviathan and the powers God masters (see 51.4.2)
-    - 120.1.5 U0225. Creation and wisdom in the order of the world (see 79.5)
-  - 120.2 U0354. The order of creation: man made to rule (see 120.1.1.1)
-  - 120.3 U0374. Judgment as the undoing of creation
-  - 120.4 U0745. New heavens and a new earth, in which righteousness dwells
-    - 120.4.1 U0687. The city God has prepared: the heavenly and new Jerusalem (see 8.3.6)
-    - 120.4.2 U0917. Life (ζωή): the tree, the water and the book of life, against the second death
-      - 120.4.2.1 U0813. The book of life
-- 121 U0355. Hardening and its reversal
-  - 121.1 U0724. The mind (νόημα) hardened, blinded and corrupted, or taken captive to obey Christ
-- 122 U0363. The Spirit of YHWH, the Holy Spirit
-  - 122.1 U0364. The outpouring of YHWH's Spirit on all flesh: the promise of the Father
-  - 122.2 U0622. The Spirit God has given to his people, dwelling in them, against the flesh
-    - 122.2.1 U0547. The inheritance (κληρονομία) and the heirs according to promise (see 4.1.7)
-    - 122.2.2 U0619. Natural men without the Spirit
-    - 122.2.3 U0625. Praying in the Holy Spirit
-    - 122.2.4 U0623. Flesh against Spirit
-      - 122.2.4.1 U0624. The fruit of the Spirit and the works of the flesh
-    - 122.2.5 U0707. The Spirit who reveals God; the spiritual and the natural (ψυχικός) man
-      - 122.2.5.1 U0619. Natural men without the Spirit (see 122.2.2)
-    - 122.2.6 U0708. The gifts (χαρίσματα) of the one Spirit, for the common good
-    - 122.2.7 U0709. The Spirit given as pledge (ἀρραβών) and seal
-    - 122.2.8 U0773. Adoption as sons (υἱοθεσία)
-    - 122.2.9 U0774. The filling of the Spirit and the worship of the church
-    - 122.2.10 U0891. The gift (χάρισμα) of God given to Timothy, and the Spirit God gave
-  - 122.3 U0826. The Spirit of God on Jesus
-  - 122.4 U0836. Living water: the gift Jesus gives, which is the Spirit
-- 123 U0365. The servant of YHWH
-- 124 U0366. YHWH the Redeemer: redemption awaited and accomplished
-- 125 U0367. The arm of YHWH
-- 126 U0368. The comfort of Zion
-- 127 U0371. Light and darkness
-  - 127.1 U0698. Sons of light: once darkness, now light in the Lord
-  - 127.2 U0838. Hardening: seeing without perceiving, hearing without understanding
-    - 127.2.1 U0724. The mind (νόημα) hardened, blinded and corrupted, or taken captive to obey Christ (see 121.1)
-- 128 U0376. The vineyard of YHWH
-- 129 U0378. The offering in YHWH's house, cut off and restored
-- 130 U0379. YHWH's people and inheritance before the nations: their reproach and its return
-- 131 U0383. Telling YHWH's acts to the generations
-- 132 U0384. The appointed time and the end
-- 133 U0385. The earth filled with the knowledge of YHWH's glory
-- 134 U0386. The cry of the righteous: how long and why
-- 135 U0387. YHWH in his holy temple: silence before him
-- 136 U0388. Undivided allegiance: rival worship cut off
-  - 136.1 U0317. YHWH's jealousy as fire that consumes the earth («בְּאֵשׁ קִנְאָתוֹ תֵּאָכֵל כָּל־הָאָרֶץ») (see 16.1.1.2)
-- 137 U0389. The everlasting kingdom
-- 138 U0390. God reveals mysteries
-- 139 U0391. Faithfulness under foreign rule
-- 140 U0392. The sanctuary desolated and put right
-- 141 U0393. The heavenly princes
-- 142 U0395. The wise
-- 143 U0396. The book of God's record
-  - 143.1 U0513. The book of remembrance (see 51.3.4)
-  - 143.2 U0813. The book of life (see 120.4.2.1)
-- 144 U0428. The shepherd and the flock: the shepherds who fail, and the shepherd YHWH gives
-  - 144.1 U0189. The king as shepherd and leader of YHWH's people (see 84.1.3)
-  - 144.2 U0329. Sheep scattered on the mountains with no one to gather them («נָפֹשׁוּ עַמְּךָ עַל־הֶהָרִים וְאֵין מְקַבֵּץ») (see 8.3.4.1)
-  - 144.3 U0615. Shepherds who feed themselves
-- 145 U0439. For the sake of his name: the holy name
-  - 145.1 U0053. Profaning and sanctifying YHWH's holy name (see 16.2)
-- 146 U0440. Judgement according to sin and ways: YHWH righteous in it
-  - 146.1 U0011. The deed returned on the doer: judgment that matches the sin (see 3.1)
-  - 146.2 U0441. Each one's own way: the soul who sins shall die
-  - 146.3 U0442. The fathers' iniquity borne by the sons
-  - 146.4 U0443. Sodom, the measure of sin and of overthrow
-- 147 U0446. Eden, the garden of God
-- 148 U0419. The anger of YHWH against his own people; YHWH's wrath and its limit
-  - 148.1 U0160. YHWH hides his face from his people, and hides it no more (see 8.4.1)
-  - 148.2 U0185. YHWH relents of the evil (נחם על הרעה) (see 8.3.2.6)
-  - 148.3 U0268. The day of YHWH («יוֹם־יְהוָה»; «בַּיּוֹם הַהוּא»)
-    - 148.3.1 U0269. The cup of YHWH's wrath: the drink of judgement («כּוֹס חֲמָתוֹ»; «וְשָׁתוּ וְלָעוּ») (see 3.1.4)
-    - 148.3.2 U0270. YHWH's judgement on Edom («חֲזוֹן עֹבַדְיָה כֹּה־אָמַר אֲדֹנָי יְהוִה לֶאֱדוֹם») (see 103.2)
-    - 148.3.3 U0303. An escaped remnant on Mount Zion («וּבְהַר צִיּוֹן תִּהְיֶה פְלֵיטָה») (see 51.2.3.1.14.2.1.1)
-    - 148.3.4 U0234. Raising the fallen booth of David (see 84.1.5)
-    - 148.3.5 U0272. Prepare to meet your God («הִכּוֹן לִקְרַאת־אֱלֹהֶיךָ יִשְׂרָאֵל»)
-    - 148.3.6 U0321. YHWH's coming as warrior, at which creation gives way («אֱלוֹהַ מִתֵּימָן יָבוֹא»; «וּבָא יְהוָה אֱלֹהַי כָּל־קְדֹשִׁים עִמָּךְ») (see 8.6.1.4)
-    - 148.3.7 U0320. YHWH roaring from Zion, the refuge of his people («וַיהוָה מִצִּיּוֹן יִשְׁאָג ... וַיהוָה מַחֲסֶה לְעַמּוֹ») (see 36.4)
-    - 148.3.8 U0334. YHWH's judgement of the nations for what they did to his people: their deed returned on their head («אָשִׁיב גְּמֻלְכֶם בְּרֹאשְׁכֶם») (see 3.1.7)
-    - 148.3.9 U0372. YHWH's army that does his word
-    - 148.3.10 U0373. Signs in heaven and on earth before the day
-    - 148.3.11 U0317. YHWH's jealousy as fire that consumes the earth («בְּאֵשׁ קִנְאָתוֹ תֵּאָכֵל כָּל־הָאָרֶץ») (see 16.1.1.2)
-    - 148.3.12 U0374. Judgment as the undoing of creation (see 120.3)
-    - 148.3.13 U0375. Wealth cannot deliver on the day of YHWH (see 83.3)
-    - 148.3.14 U0485. The Lord's coming to his temple
-      - 148.3.14.1 U0486. Refining and purification
-    - 148.3.15 U0487. The distinction between righteous and wicked (see 32.2.2)
-  - 148.4 U0269. The cup of YHWH's wrath: the drink of judgement («כּוֹס חֲמָתוֹ»; «וְשָׁתוּ וְלָעוּ») (see 3.1.4)
-  - 148.5 U0420. Rejected for ever? YHWH's rejection of his people and its limit (see 51.2.3.1.4.4.1)
-  - 148.6 U0421. The punishment of Zion completed
-  - 148.7 U0469. God's righteousness in judgement, and his mercy beyond desert
-- 149 U0448. Weeping and prayer poured out before the Lord
-  - 149.1 U0044. God sees the affliction, hears the cry, and remembers (see 7.1.2.3.2.1)
-- 150 U0449. Deliverance by YHWH
-  - 150.1 U0437. YHWH the advocate and redeemer of the wronged (see 87.13)
-  - 150.2 U0450. The heavenly host and opened eyes
-- 151 U0456. YHWH's choice
-  - 151.1 U0127. YHWH's love and choice of his people, not for its merit
-    - 151.1.1 U0128. A holy people, God's treasured possession (see 23.6)
-    - 151.1.2 U0129. YHWH will not forsake his people, for his great name's sake (see 16.3)
-  - 151.2 U0457. Yahweh's chosen servant and signet (see 51.2.3.1.4.10)
-  - 151.3 U0458. YHWH chooses Jerusalem again (see 8.3.2.18)
-- 152 U0464. Sojourners before God
-- 153 U0468. The prophets YHWH sends, and the response to his word by them
-  - 153.1 U0117. The word of YHWH that does not fail: spoken, and fulfilled as he spoke
-    - 153.1.1 U0139. Hearing YHWH's voice and doing his word, and rebellion against his mouth (see 51.2.2.1.1)
-    - 153.1.2 U0131. Rest round about and peace given by YHWH (see 4.1.5.3)
-    - 153.1.3 U0179. The word of YHWH and his prophet
-      - 153.1.3.1 U0045. Intercession: one who stands before God for others (see 115.1)
-      - 153.1.3.2 U0180. The prophet like Moses, and the testing of prophets
-    - 153.1.4 U0404. The covenant broken and its curses carried out (see 51.2.3.1.14)
-    - 153.1.5 U0406. Seventy years (see 51.2.3.1.14.4.1)
-    - 153.1.6 U0416. Plucking up and planting: the two works of YHWH
-    - 153.1.7 U0417. The sentence on a royal house
-- 154 U0470. Consider your ways (set your heart)
-- 155 U0472. The wealth of the nations brought to Yahweh's house
-- 156 U0473. "Yet once more I will shake the heavens and the earth": the shaking and the kingdom that cannot be shaken
-  - 156.1 U0474. The overthrow of the kingdoms of the nations
-- 157 U0476. The accuser rebuked
-- 158 U0480. Truth, justice and mercy required
-- 159 U0481. Fasting turned to feasting
-- 160 U0482. The king who comes
-- 161 U0483. The pierced one, and the mourning over him
-- 162 U0484. The blood of the covenant, and the prisoners of hope
-- 163 U0490. The one sent by YHWH of hosts
-- 164 U0491. The turning about
-  - 164.1 U0492. The plan returned on the planner's head (see 3.1.8)
-  - 164.2 U0493. Mourning turned to joy
-- 165 U0494. The decree of destruction against the Jews
-- 166 U0495. Relief and deliverance for the Jews
-- 167 U0496. Rest from enemies
-- 168 U0497. The days of Purim remembered in every generation
-- 169 U0498. The writing that cannot be revoked
-- 170 U0499. Mordecai of Kish and Haman the Agagite
-- 171 U0500. Those who joined themselves to the Jews
-- 172 U0501. Favour at a foreign court
-- 173 U0502. Honour and greatness given by the king
-- 174 U0503. Keeping silent and speaking at such a time
-- 175 U0504. Esther's people and kindred
-- 176 U0505. The record written before the king
-- 177 U0506. Faithfulness to covenant and its betrayal (bāḡaḏ)
-  - 177.1 U0116. Blessing and curse, life and death, set before Israel by YHWH's statutes (see 51.2.2.1)
-  - 177.2 U0507. The covenant with Levi, the covenant of the priesthood, and its purity
-    - 177.2.1 U0116. Blessing and curse, life and death, set before Israel by YHWH's statutes (see 51.2.2.1)
-  - 177.3 U0508. Marriage as covenant, with YHWH as witness
-- 178 U0509. The justice of God questioned and answered
-  - 178.1 U0487. The distinction between righteous and wicked (see 32.2.2)
-- 179 U0510. The messenger sent before YHWH
-  - 179.1 U0511. Elijah before the day; the turning of hearts
-- 180 U0512. YHWH's unchangeableness
-- 181 U0515. Confession and the covenant of obedience
-- 182 U0516. Opposition to the work, and its overturning
-- 183 U0517. Servants of God, and slaves of kings in the land
-- 184 U0518. God remembers: his word, his servant for good, the wicked against them
-- 185 U0519. God who keeps covenant and steadfast love, and remembers his covenant
-  - 185.1 U0023. YHWH remembers his covenant (see 51.2.3.1.2)
-  - 185.2 U0159. Scattering among the nations and gathering home: exile, return and the new exodus (see 117.1)
-  - 185.3 U0394. Confession of sin, the people's and the fathers', with God righteous, and prayer heard
-- 186 U0520. Prayer to God who hears and gives
-  - 186.1 U0432. "Hear in heaven and forgive": prayer toward this place (see 8.3.2.13)
-  - 186.2 U0521. The prayer of faith
-- 187 U0522. The mercy of God, and mercy shown
-  - 187.1 U0052. The name proclaimed: compassionate and gracious, slow to anger, great in steadfast love, forgiving and by no means clearing the guilty (see 16.1)
-  - 187.2 U0655. Mercy (ἔλεος): received from the Lord, awaited and shown
-    - 187.2.1 U0644. Grace and peace (and mercy) from God the Father and from the Lord Jesus Christ
-    - 187.2.2 U0656. Snatching from the fire
-    - 187.2.3 U0657. Hatred of the garment stained by the flesh
-  - 187.3 U0847. The compassion of Jesus (σπλαγχνίζομαι)
-- 188 U0524. The firm pledge under curse and oath to walk in God's law
-  - 188.1 U0114. The sabbath: remembered and hallowed, a sign between YHWH and Israel, profaned or kept (see 40.1)
-  - 188.2 U0525. Not forsaking the house of God
-- 189 U0526. Complete and lacking nothing
-- 190 U0527. The double-souled man
-- 191 U0532. Desire (ἐπιθυμία), sin and corruption
-- 192 U0533. The Father of lights and his good gifts
-- 193 U0538. Friend of God
-- 194 U0539. Pure religion
-- 195 U0544. The chosen in the dispersion: God's people as sojourners among the nations
-- 196 U0545. Boasting: in the Lord, in the cross and in weakness, against boasting in the flesh
-  - 196.1 U0252. Human plans and YHWH's counsel that stands
-    - 196.1.1 U0253. The lot that falls on the one at fault
-    - 196.1.2 U0350. Plotting against YHWH
-- 197 U0546. The righteousness of God in James
-- 198 U0548. The kingdom of God, the kingdom of heaven, the kingdom of God and of Christ
-  - 198.1 U0541. The devil, Satan, the adversary, and his rule against God's
-    - 198.1.1 U0639. The defeat of the devil and the freeing from the fear of death
-    - 198.1.2 U0612. The ungodly who have slipped in: false prophets, false teachers and false apostles
-      - 198.1.2.1 U0613. Grace turned to licence
-      - 198.1.2.2 U0614. Dreamers who defile the flesh, reject lordship and revile glorious ones
-      - 198.1.2.3 U0615. Shepherds who feed themselves (see 144.3)
-      - 198.1.2.4 U0616. Promise without fruit
-      - 198.1.2.5 U0617. Grumbling
-      - 198.1.2.6 U0618. Partiality for gain
-      - 198.1.2.7 U0619. Natural men without the Spirit (see 122.2.2)
-      - 198.1.2.8 U0620. The way of Cain, the error of Balaam, the rebellion of Korah
-        - 198.1.2.8.1 U0723. The way of Balaam
-      - 198.1.2.9 U0634. Judgment written of beforehand
-        - 198.1.2.9.1 U0063. The oath, the forty years and the death of the unbelieving generation (see 4.2)
-        - 198.1.2.9.2 U0620. The way of Cain, the error of Balaam, the rebellion of Korah (see 198.1.2.8)
-        - 198.1.2.9.3 U0635. The angels who sinned, kept for judgment
-        - 198.1.2.9.4 U0636. Sodom as an example of eternal fire
-      - 198.1.2.10 U0637. Darkness kept for ever
-      - 198.1.2.11 U0722. Denying the Master who bought them
-      - 198.1.2.12 U0723. The way of Balaam (see 198.1.2.8.1)
-    - 198.1.3 U0724. The mind (νόημα) hardened, blinded and corrupted, or taken captive to obey Christ (see 121.1)
-  - 198.2 U0531. Greatness as service: receiving the kingdom as a child, the least as the greatest, the first last
-  - 198.3 U0549. Eating and drinking in the kingdom of God
-  - 198.4 U0555. Repentance (μετάνοια) and turning, with the fruit it bears
-    - 198.4.1 U0744. The Lord's patience for repentance
-  - 198.5 U0576. Hidden from them, and given to understand
-  - 198.6 U0577. Israel first, and light to all the nations
-    - 198.6.1 U0578. Witness to Jesus
-      - 198.6.1.1 U0711. The apostles' eyewitness testimony and the commandment of the Lord through them (see 119.5)
-      - 198.6.1.2 U0839. Testimony to them (εἰς μαρτύριον αὐτοῖς)
-      - 198.6.1.3 U0840. God raised Jesus from the dead
-      - 198.6.1.4 U0841. The good confession (ἡ καλὴ ὁμολογία) (see 119.4.1.3)
-    - 198.6.2 U0673. The impartiality of God (πρόσωπον οὐ λαμβάνει): no distinction, Gentile hearts cleansed by faith
-  - 198.7 U0714. Counted worthy of the kingdom of God and of the calling
-  - 198.8 U0825. Transfer from the dominion of darkness into the kingdom of the Son
-  - 198.9 U0823. Righteousness and doing the will of the Father
-    - 198.9.1 U0530. Wealth as a rival master, and treasure in heaven
-    - 198.9.2 U0581. Hypocrisy: the leaven of the Pharisees, righteousness done to be seen
-    - 198.9.3 U0592. The will of God
-    - 198.9.4 U0653. Brothers: the believers as one family of God
-      - 198.9.4.1 U0791. Brotherhood in the Lord across the bond of slavery
-      - 198.9.4.2 U0857. Honour (τιμή)
-    - 198.9.5 U0824. Mercy, not sacrifice
-  - 198.10 U0826. The Spirit of God on Jesus (see 122.3)
-  - 198.11 U0827. The assembly (ἐκκλησία), the keys, binding and loosing
-  - 198.12 U0849. The mystery of the kingdom: the hidden made manifest
-- 199 U0550. Salvation from God, and God our Saviour
-  - 199.1 U0551. Faith (πίστις), believing (πιστεύω), and unbelief
-    - 199.1.1 U0028. Faith counted as righteousness, and obedience
-    - 199.1.2 U0552. Justified: declared righteous by God
-      - 199.1.2.1 U0662. Justification: righteousness reckoned by faith, apart from works of law
-    - 199.1.3 U0626. The confession of Jesus as the Christ, the Son of God, come in flesh, and its denial
-      - 199.1.3.1 U0722. Denying the Master who bought them (see 198.1.2.11)
-    - 199.1.4 U0647. The faith once delivered: what was received from the beginning, handed on and held (see 119.4.1)
-    - 199.1.5 U0662. Justification: righteousness reckoned by faith, apart from works of law (see 199.1.2.1)
-    - 199.1.6 U0704. The faith of the believers, growing and at work
-  - 199.2 U0553. The lost sought and found; the wanderer turned back
-  - 199.3 U0554. The forgiveness of sins (ἄφεσις ἁμαρτιῶν) (see 51.2.3.1.15.6)
-  - 199.4 U0594. The grace of God
-    - 199.4.1 U0214. Pride brought low and humility given grace: YHWH alone exalted (see 51.3.3)
-    - 199.4.2 U0644. Grace and peace (and mercy) from God the Father and from the Lord Jesus Christ (see 187.2.1)
-    - 199.4.3 U0613. Grace turned to licence (see 198.1.2.1)
-    - 199.4.4 U0732. God's grace moving the gift for the saints, and equality
-    - 199.4.5 U0907. Grace given before eternal times and manifested now
-  - 199.5 U0702. Salvation (σωτηρία) awaited: rescue from the coming wrath, and the Saviour from heaven
-  - 199.6 U0854. Mercy to the first of sinners
-- 200 U0556. God's visitation of his people
-- 201 U0558. The plan of God and what must be (δεῖ)
-  - 201.1 U0561. Suffering, affliction and the testing of faith, and endurance (ὑπομονή)
-    - 201.1.1 U0562. The endurance of the prophets and Job
-    - 201.1.2 U0638. Overcoming and conquering
-    - 201.1.3 U0676. Persecution of those born according to the Spirit (διώκω)
-    - 201.1.4 U0715. God's comfort (παράκλησις) in affliction
-  - 201.2 U0559. The Scriptures of the prophets: spoken from God, written for those to whom the good news comes, and fulfilled in the Christ
-    - 201.2.1 U0096. YHWH's anointed king of David's line: "his anointed", the son of David, the Christ (see 51.2.3.1.4.1)
-    - 201.2.2 U0560. The sufferings of the Christ and the glory after them
-      - 201.2.2.1 U0104. The stone rejected by the builders, set by YHWH at the head of the corner (see 27.1)
-      - 201.2.2.2 U0561. Suffering, affliction and the testing of faith, and endurance (ὑπομονή) (see 201.1)
-      - 201.2.2.3 U0563. Suffering for doing good as calling and grace
-    - 201.2.3 U0785. God with us (Ἐμμανουήλ)
-    - 201.2.4 U0786. Jesus as Israel: the Son called from Egypt, tested in the wilderness
-    - 201.2.5 U0787. The servant of the Lord who bears weakness and brings justice to the nations
-    - 201.2.6 U0788. The handing over (παραδίδωμι) of the Son of Man
-    - 201.2.7 U0870. Remembering and understanding after the glorification
-  - 201.3 U0560. The sufferings of the Christ and the glory after them (see 201.2.2)
-- 202 U0564. His departure (ἔξοδος) to be fulfilled in Jerusalem; the taking up
-- 203 U0565. The Son of God: the Father and the Son
-  - 203.1 U0590. Christ seated at the right hand of God, exalted above every power
-    - 203.1.1 U0217. The judgement of God, and of Christ, according to works
-      - 203.1.1.1 U0166. Vengeance belongs to YHWH: his judging and repaying (see 3.1.2)
-      - 203.1.1.2 U0259. Sowing and reaping before God (see 3.1.6)
-      - 203.1.1.3 U0535. One Lawgiver and Judge (see 119.1.1.2)
-      - 203.1.1.4 U0640. The truth, and the lie
-        - 203.1.1.4.1 U0077. Other gods and idols: "you shall have no other gods before me"; forsaking YHWH for vanities; the true God and the idols (see 51.2)
-        - 203.1.1.4.2 U0593. Love of one another: brotherly love
-          - 203.1.1.4.2.1 U0067. "You shall love your neighbour as yourself" (see 23.3.3)
-        - 203.1.1.4.3 U0641. Walking in the truth
-          - 203.1.1.4.3.1 U0597. Joy made full: joy over children walking in the truth
-        - 203.1.1.4.4 U0642. Fellow workers with the truth
-        - 203.1.1.4.5 U0897. The progress of error only toward ungodliness
-      - 203.1.1.5 U0633. Judgment left to the Lord
-      - 203.1.1.6 U0634. Judgment written of beforehand (see 198.1.2.9)
-      - 203.1.1.7 U0635. The angels who sinned, kept for judgment (see 198.1.2.9.3)
-      - 203.1.1.8 U0636. Sodom as an example of eternal fire (see 198.1.2.9.4)
-      - 203.1.1.9 U0637. Darkness kept for ever (see 198.1.2.10)
-      - 203.1.1.10 U0699. Watchfulness (γρηγορέω) for the coming of the Lord
-      - 203.1.1.11 U0700. The measure of sins filled before judgement
-      - 203.1.1.12 U0701. Eternal destruction away from the face of the Lord
-    - 203.1.2 U0591. Baptism as antitype of the flood
-    - 203.1.3 U0739. Jesus Christ, the one Lord, named with the one God
-      - 203.1.3.1 U0740. The crucified is the Lord of glory
-    - 203.1.4 U0868. Jesus the servant (παῖς) of God
-  - 203.2 U0639. The defeat of the devil and the freeing from the fear of death (see 198.1.1)
-  - 203.3 U0675. The Father who sent the Son (and the Spirit of his Son)
-  - 203.4 U0712. The beloved Son, named by the Father (see 119.5.1)
-  - 203.5 U0786. Jesus as Israel: the Son called from Egypt, tested in the wilderness (see 201.2.4)
-  - 203.6 U0834. The Son makes the unseen Father known
-  - 203.7 U0851. The unity and mutual indwelling of the Father and the Son
-    - 203.7.1 U0852. That they may be one (ἵνα ὦσιν ἕν)
-- 204 U0566. "Today" (σήμερον) of salvation and fulfilment
-- 205 U0567. Peace (εἰρήνη) from God and the Lord of peace
-- 206 U0568. Glorifying God at his works
-- 207 U0569. The temple: God's house and house of prayer, judged, and the temple not made with hands
-- 208 U0570. Jerusalem: the city that kills the prophets, its visitation and its desolation
-- 209 U0571. The prophets sent and rejected, killed by their own people
-  - 209.1 U0572. "This generation" (ἡ γενεὰ αὕτη) under judgement
-  - 209.2 U0838. Hardening: seeing without perceiving, hearing without understanding (see 127.2)
-  - 209.3 U0872. The rejected stone made head of the corner
-  - 209.4 U0873. The prophet like Moses
-- 210 U0573. The sign given and the sign refused
-- 211 U0574. The authority of Jesus
-  - 211.1 U0827. The assembly (ἐκκλησία), the keys, binding and loosing (see 198.11)
-- 212 U0579. The righteous one condemned and declared innocent
-- 213 U0580. Eternal life: life in the age to come, possessed now, promised and inherited
-  - 213.1 U0686. The world and the good things to come (ἡ οἰκουμένη ἡ μέλλουσα)
-    - 213.1.1 U0687. The city God has prepared: the heavenly and new Jerusalem (see 8.3.6)
-  - 213.2 U0836. Living water: the gift Jesus gives, which is the Spirit (see 122.4)
-  - 213.3 U0837. The bread: the loaves Jesus gives, and the bread that is himself
-- 214 U0582. The breaking of the bread
-- 215 U0584. The calling of God: his choosing and calling, by his purpose according to election
-  - 215.1 U0557. God's people by his mercy and promise, not by descent: Abraham's children and seed, and Israel's names given (see 4.1.8)
-  - 215.2 U0645. The chosen (ἐκλεκτός) (see 4.1.8.1)
-  - 215.3 U0713. The faithfulness of God (πιστὸς ὁ θεός)
-  - 215.4 U0714. Counted worthy of the kingdom of God and of the calling (see 198.7)
-  - 215.5 U0773. Adoption as sons (υἱοθεσία) (see 122.2.8)
-  - 215.6 U0775. Holy and blameless before God
-    - 215.6.1 U0694. Found blameless and holy at the Lord's coming (see 23.3.6)
-    - 215.6.2 U0776. Children of God blameless in a crooked generation, shining as lights
-- 216 U0586. Subjection in the orders God has set, for the Lord's sake
-- 217 U0587. Christ as example and sin-bearer: the Servant of Isaiah 53
-- 218 U0588. The shepherd and the sheep: the good shepherd, the chief shepherd and overseer of souls
-  - 218.1 U0329. Sheep scattered on the mountains with no one to gather them («נָפֹשׁוּ עַמְּךָ עַל־הֶהָרִים וְאֵין מְקַבֵּץ») (see 8.3.4.1)
-  - 218.2 U0847. The compassion of Jesus (σπλαγχνίζομαι) (see 187.3)
-- 219 U0589. Christ as the LORD of Isaiah 8
-- 220 U0596. Fellowship with the Father, with his Son and with one another
-  - 220.1 U0597. Joy made full: joy over children walking in the truth (see 203.1.1.4.3.1)
-- 221 U0601. The tests by which we know
-- 222 U0602. Abiding
-  - 222.1 U0848. The true vine
-- 223 U0603. Sin: its confession, forgiveness and cleansing, slavery to sin and the sin that remains
-  - 223.1 U0100. Confession of sin and YHWH's forgiveness: "I will confess my transgressions to YHWH"
-  - 223.2 U0554. The forgiveness of sins (ἄφεσις ἁμαρτιῶν) (see 51.2.3.1.15.6)
-  - 223.3 U0604. Sin unto death and sin not unto death
-  - 223.4 U0605. Cleansing of the conscience from sins
-- 224 U0610. The world
-  - 224.1 U0537. Friendship with the world
-- 225 U0611. The last hour, the last days, and the opponents foretold for them
-  - 225.1 U0612. The ungodly who have slipped in: false prophets, false teachers and false apostles (see 198.1.2)
-- 226 U0621. The anointing from the Holy One: taught by God
-- 227 U0627. Sonship to God
-  - 227.1 U0089. God's discipline: "whom YHWH loves he reproves" (see 88.1.1)
-  - 227.2 U0536. Begotten of God: new birth, birth from above, and the children of God (see 119.2)
-  - 227.3 U0547. The inheritance (κληρονομία) and the heirs according to promise (see 4.1.7)
-  - 227.4 U0628. The sons whom the Son brings to glory: his brothers and the house of God
-- 228 U0629. Origin and belonging: being of God, of the truth, of the world, of the devil
-  - 228.1 U0536. Begotten of God: new birth, birth from above, and the children of God (see 119.2)
-  - 228.2 U0630. Imitation of the good
-- 229 U0631. Doing righteousness, as he is righteous
-- 230 U0632. Boldness before him
-- 231 U0643. Receiving those who go out, and partnership in their work
-  - 231.1 U0642. Fellow workers with the truth (see 203.1.1.4.4)
-- 232 U0646. Labour that may be in vain, and its full reward
-- 233 U0649. Witness borne to a man's walk, and the true testimony (μαρτυρία)
-- 234 U0651. Love of the first place (φιλοπρωτεύω)
-  - 234.1 U0652. Expulsion from the assembly
-- 235 U0654. Keeping and being kept (τηρέω)
-- 236 U0659. God the only Saviour, able to keep and to present blameless
-- 237 U0663. The law (ὁ νόμος): its purpose, its period, its weakness and its fulfilment
-  - 237.1 U0067. "You shall love your neighbour as yourself" (see 23.3.3)
-  - 237.2 U0664. Works of the law (ἔργα νόμου)
-  - 237.3 U0778. Shadow and body: the figures of the law and their reality in Christ
-- 238 U0665. Curse and blessing (κατάρα, εὐλογία)
-- 239 U0666. The cross and crucifixion with Christ (ὁ σταυρός)
-- 240 U0667. In Christ: union with Christ, the sphere of God's act and of the believer's life
-  - 240.1 U0804. Union with Christ in his death, burial, resurrection and appearing (see 51.4.6.1)
-  - 240.2 U0791. Brotherhood in the Lord across the bond of slavery (see 198.9.4.1)
-- 241 U0669. Freedom and slavery (ἐλευθερία, δουλεία)
-  - 241.1 U0670. The elements of the world and the beings that are not gods
-- 242 U0671. Circumcision displaced in Christ (περιτομή)
-- 243 U0674. The periods of God's dealing: before faith, under the law, the fullness of time
-- 244 U0678. Birth, and the formation of Christ in believers (ὠδίνω)
-- 245 U0679. Zeal for the ancestral traditions, which persecuted the church (ζηλωτής)
-- 246 U0680. God who speaks: in the prophets, in the Son, in Scripture today, from heaven
-  - 246.1 U0681. "Today": the time in which God's voice is heard (σήμερον) (see 39.1)
-- 247 U0682. Perfection: being brought by God to the appointed end (τελειόω)
-- 248 U0684. Drawing near to God with confidence through the way Jesus opened (προσέρχομαι)
-- 249 U0688. Holding fast the confession and the hope to the end (κατέχειν)
-  - 249.1 U0561. Suffering, affliction and the testing of faith, and endurance (ὑπομονή) (see 201.1)
-- 250 U0690. The reproach of Christ, borne outside the camp (ὁ ὀνειδισμὸς τοῦ Χριστοῦ)
-- 251 U0691. Acceptable service of God: the sacrifices that please him
-  - 251.1 U0606. Christ's giving of himself for us and for our sins: the ransom, the blood of the covenant, redemption (see 51.2.3.1.15.6.1)
-- 252 U0692. The angels as servants, below the Son (οἱ ἄγγελοι)
-- 253 U0716. Imitation (μιμηταί): of God, of Christ and of the apostle
-  - 253.1 U0900. Paul's death as an offering and a departure
-- 254 U0718. Walking worthily: of God, of the calling and of the Lord
-  - 254.1 U0585. Good conduct before outsiders: above reproach, so that God's word is not reviled
-  - 254.2 U0717. Pleasing God, not men
-  - 254.3 U0719. Walking in order: working with one's own hands and eating one's own bread
-    - 254.3.1 U0720. Withdrawal from a brother who walks in disorder, and admonition of him as a brother
-  - 254.4 U0796. Heavenly citizenship and life worthy of the gospel
-- 255 U0725. Death as sleep
-- 256 U0726. Thanksgiving to God and unceasing prayer for one another
-- 257 U0727. Joy
-  - 257.1 U0597. Joy made full: joy over children walking in the truth (see 203.1.1.4.3.1)
-- 258 U0728. Being established (στηρίζω): made firm, and the unstable
-- 259 U0730. Lawlessness (ἀνομία): its mystery and the man of lawlessness
-  - 259.1 U0434. Man and not God: exalting oneself above every god and declaring oneself God (see 51.3.3.8.1)
-- 260 U0731. The Lord glorified in his saints, and they in him
-- 261 U0733. God's power and his precious promises
-- 262 U0734. Escape from the corruption (φθορά) that is in the world through desire
-  - 262.1 U0658. Falling away: departure from the living God and from the faith, after knowing the way (see 119.4.1.2)
-  - 262.2 U0735. Freedom promised, and slavery to corruption
-- 263 U0736. Growth: supplying faith with virtue
-- 264 U0737. Godliness and ungodliness (εὐσέβεια, ἀσέβεια)
-  - 264.1 U0842. The mystery of the faith and of godliness (see 119.4.1.4)
-- 265 U0738. Righteousness (δικαιοσύνη)
-- 266 U0741. Reminder and remembering, and forgetting
-- 267 U0742. The way (ἡ ὁδός) of truth and of righteousness
-  - 267.1 U0575. Following Jesus: denying oneself, taking up the cross, leaving all
-    - 267.1.1 U0193. YHWH brings low and raises up: whoever humbles himself will be exalted
-      - 267.1.1.1 U0016. Barrenness and the opened womb: the barren woman and the son YHWH gives (see 4.1.1.1)
-      - 267.1.1.2 U0148. YHWH fights for his people: the battle is YHWH's (see 8.6.1)
-      - 267.1.1.3 U0194. YHWH chooses the least
-        - 267.1.1.3.1 U0106. YHWH sees, searches, tests and weighs the heart (see 53.1)
-      - 267.1.1.4 U0195. Emptied and filled
-      - 267.1.1.5 U0214. Pride brought low and humility given grace: YHWH alone exalted (see 51.3.3)
-      - 267.1.1.6 U0377. The resurrection of the dead: death swallowed up, and Jesus raised
-        - 267.1.1.6.1 U0695. Christ the firstfruits (ἀπαρχή) of those who have fallen asleep
-        - 267.1.1.6.2 U0754. Adam and Christ: the first and the last Adam
-        - 267.1.1.6.3 U0696. The tent and the building from God: the mortal swallowed up by life
-        - 267.1.1.6.4 U0840. God raised Jesus from the dead (see 198.6.1.3)
-      - 267.1.1.7 U0528. The poor to whom the kingdom is given
-        - 267.1.1.7.1 U0529. The cry of the defrauded
-      - 267.1.1.8 U0530. Wealth as a rival master, and treasure in heaven (see 198.9.1)
-      - 267.1.1.9 U0531. Greatness as service: receiving the kingdom as a child, the least as the greatest, the first last (see 198.2)
-      - 267.1.1.10 U0811. Suffering for Christ as God's gift, and fellowship in his sufferings
-- 268 U0743. Creation and judgement by the word of God
-- 269 U0746. The body as a tent laid aside at death
-- 270 U0747. The word of the cross: Christ crucified, God's wisdom and power, which the world counts folly
-  - 270.1 U0226. YHWH destroys the wisdom of the wise (see 79.4.1)
-  - 270.2 U0740. The crucified is the Lord of glory (see 203.1.3.1)
-- 271 U0748. God's power brought to completion in weakness
-- 272 U0749. Building up (οἰκοδομή)
-  - 272.1 U0750. Authority given by the Lord for building up, not for tearing down
-- 273 U0751. The church as the body of Christ
-- 274 U0752. The body belongs to the Lord and will be raised
-  - 274.1 U0753. Bought with a price
-- 275 U0755. God brings to nothing (καταργέω), and death the last enemy
-- 276 U0756. The Lord's supper: sharing in Christ's body and blood, and the new covenant
-- 277 U0757. Freedom and the right given up for others; conscience
-- 278 U0758. Mystery (μυστήριον) revealed
-  - 278.1 U0672. Jew and Gentile one people in Christ: the two made one, no distinction
-    - 278.1.1 U0577. Israel first, and light to all the nations (see 198.6)
-    - 278.1.2 U0661. Apostleship from God, not from men: the grace given to Paul for the nations
-      - 278.1.2.1 U0790. Bonds for Christ and the gospel, and the gospel's advance through them
-    - 278.1.3 U0673. The impartiality of God (πρόσωπον οὐ λαμβάνει): no distinction, Gentile hearts cleansed by faith (see 198.6.2)
-    - 278.1.4 U0765. Reconciliation: God reconciling the world to himself in Christ
-      - 278.1.4.1 U0766. Christ made sin for us, so that we become the righteousness of God in him
-    - 278.1.5 U0791. Brotherhood in the Lord across the bond of slavery (see 198.9.4.1)
-  - 278.2 U0789. Marriage referred to Christ and the church
-- 279 U0759. The order of God, Christ, man and woman; God all in all
-- 280 U0760. This age passing, and the shortened time
-- 281 U0761. Marriage as one flesh and mutual belonging; singleness as gift
-  - 281.1 U0240. Mutual belonging (see 85.3)
-- 282 U0762. Carrying the dying of Jesus, so that the life of Jesus is shown; God who raises the dead
-- 283 U0767. Godly grief that works repentance
-- 284 U0768. Commendation by the Lord, not self-commendation
-- 285 U0769. The church betrothed to Christ, and the jealousy of God
-- 286 U0770. According to the flesh (κατὰ σάρκα), and by the power of God
-- 287 U0771. The righteousness of God (δικαιοσύνη θεοῦ)
-  - 287.1 U0662. Justification: righteousness reckoned by faith, apart from works of law (see 199.1.2.1)
-- 288 U0772. All under sin: sin that reigns and kills, and the dead in trespasses
-  - 288.1 U0754. Adam and Christ: the first and the last Adam (see 267.1.1.6.2)
-- 289 U0777. Israel: God's word has not failed; remnant, hardening and salvation
-- 290 U0784. Governing authority appointed by God
-- 291 U0806. Serving another master in place of God: wealth, greed and the belly as rival gods
-  - 291.1 U0530. Wealth as a rival master, and treasure in heaven (see 198.9.1)
-- 292 U0792. All things in Christ: his preeminence over all, and all things summed up in him
-  - 292.1 U0590. Christ seated at the right hand of God, exalted above every power (see 203.1)
-  - 292.2 U0765. Reconciliation: God reconciling the world to himself in Christ (see 278.1.4)
-  - 292.3 U0794. The rulers and authorities in the heavenly places, and the devil
-    - 292.3.1 U0541. The devil, Satan, the adversary, and his rule against God's (see 198.1)
-  - 292.4 U0795. Christ the head and the church his body
-  - 292.5 U0793. The fullness of God dwelling in Christ, and believers filled in him
-  - 292.6 U0815. The Son, image of the invisible God
-    - 292.6.1 U0816. The old man put off and the new man put on
-      - 292.6.1.1 U0677. New creation (καινὴ κτίσις) in Christ
-- 293 U0797. The gifts of the ascended Christ
-- 294 U0798. The unity of the church grounded in the oneness of God
-  - 294.1 U0799. Standing firm in one spirit and one mind
-- 295 U0800. God the Father
-  - 295.1 U0644. Grace and peace (and mercy) from God the Father and from the Lord Jesus Christ (see 187.2.1)
-  - 295.2 U0801. The heavenly Father's care and his reward in secret
-- 296 U0802. The armour of God
-- 297 U0803. The glory of God as the end of all: the praise of his glory
-  - 297.1 U0739. Jesus Christ, the one Lord, named with the one God (see 203.1.3)
-- 298 U0807. God who begins, works and completes his work in his people
-  - 298.1 U0808. Contentment in Christ who strengthens
-- 299 U0809. Partnership (κοινωνία) in the gospel, and fellow workers
-  - 299.1 U0790. Bonds for Christ and the gospel, and the gospel's advance through them (see 278.1.2.1)
-- 300 U0810. The mind of Christ: being minded (φρονέω) as Christ Jesus was
-  - 300.1 U0193. YHWH brings low and raises up: whoever humbles himself will be exalted (see 267.1.1)
-  - 300.2 U0799. Standing firm in one spirit and one mind (see 294.1)
-  - 300.3 U0812. Gain and loss reckoned for Christ
-    - 300.3.1 U0308. Knowing God («דַּעַת אֱלֹהִים»; «יָדַע אֶת־יְהוָה»; «γινώσκειν τὸν θεόν»; «ἐπίγνωσις»)
-      - 300.3.1.1 U0054. Knowing YHWH by his acts: "you shall know that I am YHWH" (see 51.1)
-      - 300.3.1.2 U0033. Not sacrifice but what YHWH desires: YHWH ranks thanksgiving, obedience, justice and loyalty above offerings (see 7.1)
-      - 300.3.1.3 U0309. YHWH the giver of the land's produce, withheld and restored («כִּי אָנֹכִי נָתַתִּי לָהּ הַדָּגָן וְהַתִּירוֹשׁ וְהַיִּצְהָר»)
-        - 300.3.1.3.1 U0479. YHWH the giver of rain (see 51.2.2.1.5)
-- 301 U0814. Enemies of the cross of Christ, who mind earthly things
-- 302 U0818. Thanksgiving
-  - 302.1 U0774. The filling of the Spirit and the worship of the church (see 122.2.9)
-- 303 U0819. Spiritual begetting: the apostle as father of those he brings to faith
-- 304 U0820. Standing surety: taking another's debt on oneself
-- 305 U0821. Once and now: the former state and the present one in Christ
-  - 305.1 U0822. Made useful for the master's service
-- 306 U0828. The Son of Man (ὁ υἱὸς τοῦ ἀνθρώπου)
-  - 306.1 U0217. The judgement of God, and of Christ, according to works (see 203.1.1)
-  - 306.2 U0542. The coming of the Lord Jesus: his parousia, revelation and appearing, and the day of the Lord
-    - 306.2.1 U0377. The resurrection of the dead: death swallowed up, and Jesus raised (see 267.1.1.6)
-    - 306.2.2 U0595. Hope: the hope of the Lord's appearing and of glory
-      - 306.2.2.1 U0689. Hope: the better hope that enters within the veil (ἐλπίς)
-    - 306.2.3 U0694. Found blameless and holy at the Lord's coming (see 23.3.6)
-    - 306.2.4 U0697. Gathered to the Lord, and with him for ever
-    - 306.2.5 U0698. Sons of light: once darkness, now light in the Lord (see 127.1)
-    - 306.2.6 U0699. Watchfulness (γρηγορέω) for the coming of the Lord (see 203.1.1.10)
-  - 306.3 U0788. The handing over (παραδίδωμι) of the Son of Man (see 201.2.6)
-  - 306.4 U0846. The lifting up of the Son of Man: the cross as exaltation
-- 307 U0829. The heart (καρδία) of man
-  - 307.1 U0838. Hardening: seeing without perceiving, hearing without understanding (see 127.2)
-- 308 U0830. Faith and little faith (ὀλιγόπιστος)
-- 309 U0831. Stumbling and falling away (σκανδαλίζω)
-- 310 U0832. The worship (προσκυνέω) of Jesus
-- 311 U0833. The Word, who was with God and was God, and became flesh
-  - 311.1 U0834. The Son makes the unseen Father known (see 203.6)
-  - 311.2 U0835. ἐγώ εἰμι: Jesus names himself with the self-designation of the LORD
-- 312 U0843. The hour (ἡ ὥρα) of Jesus
-- 313 U0844. Signs and wonders by which God attests Jesus
-- 314 U0845. Glory and glorification (δόξα, δοξάζω)
-  - 314.1 U0846. The lifting up of the Son of Man: the cross as exaltation (see 306.4)
-- 315 U0850. Jesus' word fulfilled as he said
-- 316 U0853. Repentance and the forgiveness of sins
-  - 316.1 U0554. The forgiveness of sins (ἄφεσις ἁμαρτιῶν) (see 51.2.3.1.15.6)
-- 317 U0855. The commandment of God and the tradition of men
-- 318 U0856. The cup (τὸ ποτήριον)
-- 319 U0858. Clean and unclean
-  - 319.1 U0673. The impartiality of God (πρόσωπον οὐ λαμβάνει): no distinction, Gentile hearts cleansed by faith (see 198.6.2)
-- 320 U0859. The sabbath made for man
-- 321 U0860. Elijah who comes first, and the forerunner's fate
-- 322 U0861. Fear before the acts of God
-- 323 U0863. Testing (πειράζω, πειρασμός)
-- 324 U0864. The death of the Son on the cross
-  - 324.1 U0846. The lifting up of the Son of Man: the cross as exaltation (see 306.4)
-  - 324.2 U0865. The Lamb of God and the Passover
-- 325 U0866. The abomination of desolation and the great tribulation
-- 326 U0867. The bridegroom taken away
-- 327 U0869. The name of Jesus
-  - 327.1 U0561. Suffering, affliction and the testing of faith, and endurance (ὑπομονή) (see 201.1)
-  - 327.2 U0650. The Name (τὸ ὄνομα)
-- 328 U0874. The Creator who does not dwell in houses made with hands
-  - 328.1 U0875. Men taken for gods, and the glory that belongs to God alone
-  - 328.2 U0876. Answer from the creation
-- 329 U0877. Boldness (παρρησία) in speaking the word
-- 330 U0878. The innocence of the accused witnesses before the rulers
-- 331 U0879. Obeying God rather than men
-- 332 U0880. Having all things in common
-- 333 U0881. The breaking of bread (ἡ κλάσις τοῦ ἄρτου)
-- 334 U0884. A good conscience (συνείδησις ἀγαθή)
-- 335 U0885. The deposit (ἡ παραθήκη) and the charge, committed, guarded and handed on
-  - 335.1 U0882. Sound teaching (ἡ ὑγιαίνουσα διδασκαλία)
-    - 335.1.1 U0817. Human tradition and decrees against Christ
-    - 335.1.2 U0883. The law (ὁ νόμος) and its lawful use
-    - 335.1.3 U0905. Word-fights, empty talk and foolish disputes refused
-    - 335.1.4 U0893. Warning and refusing those who teach falsely or divide
-    - 335.1.5 U0894. Teaching for shameful gain
-  - 335.2 U0892. The faith received in the household and from teachers
-- 336 U0886. The only God, King of the ages
-- 337 U0887. Good works (ἔργα ἀγαθά, καλὰ ἔργα)
-- 338 U0888. Quietness (ἡσυχία)
-- 339 U0889. The living God (θεὸς ζῶν)
-- 340 U0890. Hope set on God (ἐλπίζω ἐπὶ θεῷ)
-- 341 U0895. Confessing Christ and not denying him, and his answering confession or denial
-  - 341.1 U0896. Not ashamed of the gospel
-- 342 U0898. The Lord knows those who are his, and they depart from unrighteousness
-- 343 U0899. The crown (ὁ στέφανος) at that day
-- 344 U0901. The power of God (δύναμις θεοῦ) and the Lord's strengthening
-- 345 U0902. Disordered love, and love for the Lord's appearing
-- 346 U0903. Desertion by men, and the Lord who stood by
-- 347 U0904. The Lord's rescue (ῥύομαι)
-- 348 U0906. God our Saviour, and Christ Jesus our Saviour
-  - 348.1 U0594. The grace of God (see 199.4)
-  - 348.2 U0606. Christ's giving of himself for us and for our sins: the ransom, the blood of the covenant, redemption (see 51.2.3.1.15.6.1)
-  - 348.3 U0908. The washing of regeneration and renewal by the Holy Spirit, poured out through Jesus Christ
-- 349 U0909. Self-control (σώφρων and its kin)
-- 350 U0910. The elder, the overseer as God's steward
-- 351 U0911. The kindness and love for man of God, as the pattern for gentleness toward all men
-- 352 U0913. The slain Lamb (τὸ ἀρνίον) who conquers
-  - 352.1 U0606. Christ's giving of himself for us and for our sins: the ransom, the blood of the covenant, redemption (see 51.2.3.1.15.6.1)
-- 353 U0914. True and false worship (προσκυνέω): "Worship God"
-- 354 U0915. The dragon and his beasts as counterfeit of God and the Lamb
-- 355 U0916. The seal and name of God against the mark of the beast
-- 356 U0918. The exodus as the pattern of judgement and deliverance: "the song of Moses"
-- 357 U0919. The book as prophecy and the testimony of Jesus
-- 358 U0920. The name of God and of Christ: the first and the last, who is and who was and who is coming
-- 359 U0598. The love of God for his people: God is love
-- 360 U0599. Keeping his commandments and his word
-  - 360.1 U0593. Love of one another: brotherly love (see 203.1.1.4.2)
-- 361 U0683. The true tent and its copy and shadow (ἡ σκηνὴ ἡ ἀληθινή)
-  - 361.1 U0693. The better things that God gives in the Son (κρείττων)
-    - 361.1.1 U0683. The true tent and its copy and shadow (ἡ σκηνὴ ἡ ἀληθινή) (see 361, above it: each is recorded as belonging to the other)
-- 362 U0703. Faith, love and hope
-  - 362.1 U0593. Love of one another: brotherly love (see 203.1.1.4.2)
-  - 362.2 U0595. Hope: the hope of the Lord's appearing and of glory (see 306.2.2)
-  - 362.3 U0704. The faith of the believers, growing and at work (see 199.1.6)
-  - 362.4 U0705. Love (ἀγάπη)
-    - 362.4.1 U0067. "You shall love your neighbour as yourself" (see 23.3.3)
-    - 362.4.2 U0593. Love of one another: brotherly love (see 203.1.1.4.2)
-    - 362.4.3 U0598. The love of God for his people: God is love (see 359)
-    - 362.4.4 U0599. Keeping his commandments and his word (see 360)
-    - 362.4.5 U0606. Christ's giving of himself for us and for our sins: the ransom, the blood of the covenant, redemption (see 51.2.3.1.15.6.1)
-    - 362.4.6 U0703. Faith, love and hope (see 362, above it: each is recorded as belonging to the other)
-    - 362.4.7 U0779. Receiving one another as Christ received you
-      - 362.4.7.1 U0780. The one sent is received as the one who sends him
-    - 362.4.8 U0781. Entreaty for love's sake rather than command
-      - 362.4.8.1 U0782. The willing good, not by compulsion
-    - 362.4.9 U0783. Refreshing the hearts of the saints
-- 363 U0124. "What this document is" (not a concept)
+- 11 U0044. God sees the affliction, hears the cry, and remembers
+- 12 U0046. Deception and recognition
+- 13 U0047. Brothers: murder, hatred and reconciliation
+  - 13.1 U0271. The brother wronged: Esau's violence to his brother Jacob («מֵחֲמַס אָחִיךָ יַעֲקֹב»)
+- 14 U0048. God's purpose through men's evil: life preserved
+- 15 U0049. The name sought by men and the name given by God
+- 16 U0050. The knowledge of good and evil
+- 17 U0039. YHWH dwelling in the midst of his people: "that I may dwell among them"
+  - 17.1 U0038. The glory of YHWH: seen, filling his dwelling, departing and returning (see 8.2 (U0038))
+  - 17.2 U0040. Zion and the place YHWH chose for his name: the city and the house of YHWH (named, not placed: disputed; see 39 (U0040))
+  - 17.3 U0273. Zion holy, YHWH's holy mountain («עַל־הַר קָדְשִׁי»; «וְהָיְתָה יְרוּשָׁלִַם קֹדֶשׁ») (named, not placed: disputed; see 39.7 (U0273))
+  - 17.4 U0430. Living waters going out from YHWH's house and from Jerusalem
+  - 17.5 U0583. The temple of God and the spiritual house: God dwelling in his people (named, not placed: disputed; see 47.6 (U0583))
+- 18 U0051. The name of YHWH
+  - 18.1 U0052. The name proclaimed: merciful and gracious, slow to anger, abundant in lovingkindness and truth, forgiving, and by no means clearing the guilty
+    - 18.1.1 U0185. YHWH relents of the evil (נחם על הרעה) (named, not placed: disputed; see 39.6 (U0185))
+    - 18.1.2 U0278. YHWH's pity for the great city, its persons and its cattle («וַאֲנִי לֹא אָחוּס עַל־נִינְוֵה הָעִיר הַגְּדוֹלָה») (named, not placed: disputed; see 110 (U0278))
+    - 18.1.3 U0279. YHWH's compassion (רחם) on his people: withdrawn, restored, and his grief
+      - 18.1.3.1 U0044. God sees the affliction, hears the cry, and remembers (named, not placed: disputed; see 11 (U0044))
+      - 18.1.3.2 U0280. God and not man, the Holy One in your midst («כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ»)
+    - 18.1.4 U0315. YHWH's pardon by his name, and his oath to the fathers («מִי־אֵל כָּמוֹךָ נֹשֵׂא עָוֺן וְעֹבֵר עַל־פֶּשַׁע»)
+      - 18.1.4.1 U0198. Ḥesed (חסד): loyal kindness within a bond
+        - 18.1.4.1.1 U0033. Not sacrifice but what YHWH desires: YHWH ranks thanksgiving, obedience, justice and loyalty above offerings (named, not placed: disputed; see 7.1 (U0033))
+        - 18.1.4.1.2 U0138. The covenant and kindness between Jonathan and David (named, not placed: disputed; see 436.12 (U0138))
+        - 18.1.4.1.3 U0418. YHWH's steadfast love (hesed) that does not end
+          - 18.1.4.1.3.1 U0279. YHWH's compassion (רחם) on his people: withdrawn, restored, and his grief (see 18.1.3 (U0279))
+        - 18.1.4.1.4 U0824. I will have mercy, and not sacrifice (Ἔλεος θέλω καὶ οὐ θυσίαν) (named, not placed: disputed; see 242.11.5 (U0824))
+    - 18.1.5 U0744. The Lord is patient (μακροθυμεῖ), not willing that any perish but that all come to repentance (named, not placed: disputed; see 242.6.1 (U0744))
+  - 18.2 U0053. Profaning and sanctifying YHWH's holy name
+    - 18.2.1 U0436. Gog, the last enemy
+  - 18.3 U0196. The honour owed to YHWH and his name: those who honour him he honours
+    - 18.3.1 U0034. The acceptable offering: acceptance before YHWH and the soothing aroma, and their withdrawal (see 7.2 (U0034))
+    - 18.3.2 U0053. Profaning and sanctifying YHWH's holy name (named, not placed: disputed; see 18.2 (U0053))
+  - 18.4 U0235. The nations called by YHWH's name (named, not placed: disputed; see 100.1.5.1 (U0235))
+  - 18.5 U0543. The name called over them
+    - 18.5.1 U0235. The nations called by YHWH's name (named, not placed: disputed; see 100.1.5.1 (U0235))
+- 19 U0055. Redemption: bringing out of Egypt, the house of slaves
+  - 19.1 U0056. Israel, YHWH's servants whom he brought out of Egypt (named, not placed: disputed; see 20 (U0056))
+  - 19.2 U0147. The crossing of the Jordan as the sea repeated
+- 20 U0056. Israel, YHWH's servants whom he brought out of Egypt
+- 21 U0057. The firstborn belong to YHWH: substitution and redemption
+- 22 U0058. The hardening of the heart
+- 23 U0059. Signs and wonders, and believing
+- 24 U0060. Distinction: God sets his people apart
+  - 24.1 U0061. Separation from the nations and their practices (named, not placed: disputed; see 47.1 (U0061))
+- 25 U0062. Murmuring, testing and rebellion: "a stiff-necked people", "not for your righteousness"
+  - 25.1 U0063. The oath, the forty years and the death of the unbelieving generation (named, not placed: disputed; see 4.2 (U0063))
+  - 25.2 U0617. Grumbling (named, not placed: disputed; see 242.3.1.5 (U0617))
+- 26 U0064. Holiness: the holiness of YHWH, the Holy One, and "Holy to YHWH"
+  - 26.1 U0053. Profaning and sanctifying YHWH's holy name (see 18.2 (U0053))
+  - 26.2 U0061. Separation from the nations and their practices (named, not placed: disputed; see 47.1 (U0061))
+  - 26.3 U0065. "Ye shall be holy; for I am holy": the holiness of God's people (named, not placed: disputed; see 47 (U0065))
+  - 26.4 U0069. Holy and most holy things, and who may eat them
+  - 26.5 U0070. Approach to the holy: the ordered approach to YHWH, its danger and its guard (named, not placed: disputed; see 39.3 (U0070))
+  - 26.6 U0107. Clean and unclean, holy and common, and distinguishing between them (named, not placed: disputed; see 50 (U0107))
+  - 26.7 U0128. A holy people, God's treasured possession
+    - 26.7.1 U0862. The elect (οἱ ἐκλεκτοί)
+  - 26.8 U0273. Zion holy, YHWH's holy mountain («עַל־הַר קָדְשִׁי»; «וְהָיְתָה יְרוּשָׁלִַם קֹדֶשׁ») (named, not placed: disputed; see 39.7 (U0273))
+  - 26.9 U0280. God and not man, the Holy One in your midst («כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ») (named, not placed: judged by one member only; see 18.1.3.2 (U0280))
+  - 26.10 U0489. Holiness and uncleanness, and how they pass
+- 27 U0071. Moses, servant of YHWH and mediator: "I stood between YHWH and you"
+- 28 U0074. Atonement: "the priest shall make an atonement for him, and it shall be forgiven him"
+  - 28.1 U0075. A ransom (כֹּפֶר) for a life
+  - 28.2 U0076. Bearing iniquity
+  - 28.3 U0173. YHWH's atonement for innocent blood and for his land (named, not placed: disputed; see 73 (U0173))
+- 29 U0081. The priesthood: Aaron's perpetual priesthood, and "a kingdom of priests"
+  - 29.1 U0021. YHWH as the priests' and Levites' portion and inheritance (see 4.1.5.1 (U0021))
+  - 29.2 U0026. The covenant of peace and of perpetual priesthood
+  - 29.3 U0507. The covenant with Levi, the covenant of the priesthood, and its purity (named, not placed: disputed; see 216.1 (U0507))
+- 30 U0082. The righteous sufferer, without cause
+- 31 U0083. One who stands for man before God: arbiter, witness, redeemer
+- 32 U0084. The trial with God: "I would set my case before him"
+- 33 U0085. Comfort and the comforters
+- 34 U0086. Speaking rightly of God
+- 35 U0087. The two ways and their end: "the way of the wicked shall perish"
+  - 35.1 U0247. The strange woman and adultery
+  - 35.2 U0248. The righteous and the wicked, and their outcome (named, not placed: disputed; see 102 (U0248))
+  - 35.3 U0249. The ways of YHWH: the righteous walk in them, the transgressors stumble (named, not placed: disputed; see 126 (U0249))
+  - 35.4 U0487. The distinction between righteous and wicked (named, not placed: disputed; see 102.2 (U0487))
+  - 35.5 U0509. The justice of God questioned and answered (named, not placed: disputed; see 217 (U0509))
+- 36 U0088. The righteousness of man before God: "Can mortal man be righteous before God?"
+- 37 U0090. Blessing given, taken and restored: "YHWH gave, and YHWH hath taken away"
+- 38 U0091. The afflicted and needy, whom YHWH hears and defends
+  - 38.1 U0092. Provision for the poor: "if your brother grows poor"; the sojourner, the fatherless and the widow; "open your hand" (named, not placed: disputed; see 49 (U0092))
+  - 38.2 U0255. YHWH the Maker and Redeemer of the poor (named, not placed: disputed; see 104.4 (U0255))
+  - 38.3 U0331. The humble and afflicted of YHWH («כָּל־עַנְוֵי הָאָרֶץ»; «עַם עָנִי וָדָל») (named, not placed: disputed; see 122.2.3.2.2 (U0331))
+- 39 U0040. Zion and the place YHWH chose for his name: the city and the house of YHWH
+  - 39.1 U0038. The glory of YHWH: seen, filling his dwelling, departing and returning (see 8.2 (U0038))
+  - 39.2 U0039. YHWH dwelling in the midst of his people: "that I may dwell among them" (named, not placed: disputed; see 17 (U0039))
+  - 39.3 U0070. Approach to the holy: the ordered approach to YHWH, its danger and its guard
+    - 39.3.1 U0035. Without blemish (see 7.2.1 (U0035))
+  - 39.4 U0131. Rest round about and peace given by YHWH (see 4.1.5.3 (U0131))
+  - 39.5 U0178. Those of the nations who hear of YHWH and come, and are given a place among his people
+  - 39.6 U0185. YHWH relents of the evil (נחם על הרעה)
+  - 39.7 U0273. Zion holy, YHWH's holy mountain («עַל־הַר קָדְשִׁי»; «וְהָיְתָה יְרוּשָׁלִַם קֹדֶשׁ»)
+    - 39.7.1 U0430. Living waters going out from YHWH's house and from Jerusalem (named, not placed: disputed; see 17.4 (U0430))
+  - 39.8 U0369. The mountain of YHWH's house, ploughed and exalted
+    - 39.8.1 U0332. The nations before YHWH, the Lord of the whole earth («שִׁמְעוּ עַמִּים כֻּלָּם»; «לַאֲדוֹן כָּל־הָאָרֶץ») (named, not placed: disputed; see 141 (U0332))
+    - 39.8.2 U0333. The nations come to YHWH, join him and worship him («וְנָהֲרוּ אֵלָיו כָּל־הַגּוֹיִם»; «וְנִלְווּ גוֹיִם רַבִּים אֶל־יְהוָה») (see 4.1.2.1 (U0333))
+  - 39.9 U0370. Zion in labour: exile as birth-pangs that end in redemption and birth
+  - 39.10 U0333. The nations come to YHWH, join him and worship him («וְנָהֲרוּ אֵלָיו כָּל־הַגּוֹיִם»; «וְנִלְווּ גוֹיִם רַבִּים אֶל־יְהוָה») (see 4.1.2.1 (U0333))
+  - 39.11 U0431. The sanctuary rejected and profaned; the appointed feasts ended (named, not placed: disputed; see 184 (U0431))
+  - 39.12 U0402. The high places: worship outside the place YHWH chose (named, not placed: disputed; see 278.1.9 (U0402))
+  - 39.13 U0432. "Hear in heaven and forgive": prayer toward this place
+  - 39.14 U0459. Praise and thanksgiving to YHWH
+  - 39.15 U0460. Joy given by YHWH: "YHWH had made them rejoice"
+  - 39.16 U0461. Yahweh's house before his people's own houses
+  - 39.17 U0462. The glory of the house
+  - 39.18 U0458. YHWH chooses Jerusalem again
+  - 39.19 U0463. Continuity with the first house
+  - 39.20 U0525. Not forsaking the house of God (named, not placed: judged by one member only; see 227.2 (U0525))
+  - 39.21 U0569. The temple: God's house and house of prayer, judged, and the temple not made with hands (named, not placed: disputed; see 254 (U0569))
+- 40 U0093. YHWH reigns: the kingship, throne and rule of YHWH over all
+  - 40.1 U0094. YHWH incomparable, above all gods, and judge of the gods: "Who is like you among the gods, YHWH?"
+    - 40.1.1 U0095. The council of the sons of God, and the adversary
+      - 40.1.1.1 U0476. The accuser rebuked (named, not placed: disputed; see 196 (U0476))
+  - 40.2 U0005. The sea, Leviathan and the powers God masters
+  - 40.3 U0152. Saviours whom YHWH raises and gives his people
+  - 40.4 U0199. YHWH rules the counsels and the events of men (named, not placed: disputed; see 62.6 (U0199))
+  - 40.5 U0344. The rod of YHWH's anger: the nation he sends against his people and then judges (named, not placed: judged by one member only; see 62.3.3.3 (U0344))
+  - 40.6 U0342. YHWH King of Israel, shepherd of the gathered flock («מֶלֶךְ יִשְׂרָאֵל יְהוָה בְּקִרְבֵּךְ»; «רְעֵה עַמְּךָ בְשִׁבְטֶךָ») (named, not placed: disputed; see 146 (U0342))
+  - 40.7 U0465. The kingdom of YHWH and his throne, in the hand of David's sons
+    - 40.7.1 U0025. The covenant with David: YHWH's promise of a seed, a house and a throne for ever (named, not placed: disputed; see 436.4 (U0025))
+    - 40.7.2 U0425. "For the sake of David my servant", and the lamp in Jerusalem (named, not placed: judged by one member only; see 187 (U0425))
+  - 40.8 U0467. YHWH stirs the spirit and turns the heart
+  - 40.9 U0548. The kingdom of God, the kingdom of heaven, the kingdom of God and of Christ (named, not placed: disputed; see 242 (U0548))
+  - 40.10 U0912. The kingdom of Christ (ἡ βασιλεία αὐτοῦ)
+    - 40.10.1 U0804. Buried with him, raised with him, made alive with him, seated with him (συνετάφημεν ... συνηγέρθητε ... συνεζωοποίησεν ... συνεκάθισεν); if we died with him we shall live with him, if we endure we shall reign with him
+      - 40.10.1.1 U0805. We are the circumcision (ἡμεῖς γάρ ἐσμεν ἡ περιτομή): a circumcision not made with hands (περιτομὴ ἀχειροποίητος)
+- 41 U0099. Refuge and trust in YHWH: "blessed are all they that take refuge in him"; "trust in YHWH with all thine heart"
+  - 41.1 U0203. Refuge under YHWH's wings
+  - 41.2 U0356. The purge of false trusts (named, not placed: disputed; see 147 (U0356))
+  - 41.3 U0357. The stone in Zion
+  - 41.4 U0320. YHWH roaring from Zion, the refuge of his people («וַיהוָה מִצִּיּוֹן יִשְׁאָג ... וַיהוָה מַחֲסֶה לְעַמּוֹ»)
+  - 41.5 U0358. The righteous lives by his faithfulness
+    - 41.5.1 U0359. Joy in the God of salvation when all fails
+  - 41.6 U0360. Unbelief toward YHWH's deed and word
+  - 41.7 U0361. Deliverance of those who trust
+- 42 U0101. The new song
+- 43 U0102. Waiting and hoping for YHWH and for what he has spoken
+  - 43.1 U0362. The prophet as watchman
+  - 43.2 U0447. Bearing YHWH's yoke in silence
+- 44 U0103. YHWH the shepherd of his people: "YHWH is my shepherd"
+  - 44.1 U0189. The king as shepherd and leader of YHWH's people (named, not placed: disputed; see 100.1.3 (U0189))
+  - 44.2 U0329. Sheep scattered on the mountains with no one to gather them («נָפֹשׁוּ עַמְּךָ עַל־הֶהָרִים וְאֵין מְקַבֵּץ») (named, not placed: disputed; see 176.3 (U0329))
+  - 44.3 U0342. YHWH King of Israel, shepherd of the gathered flock («מֶלֶךְ יִשְׂרָאֵל יְהוָה בְּקִרְבֵּךְ»; «רְעֵה עַמְּךָ בְשִׁבְטֶךָ») (named, not placed: disputed; see 146 (U0342))
+- 45 U0105. YHWH's rest, and hearing his voice "today"
+  - 45.1 U0681. "Today": the time in which God's voice is heard (σήμερον)
+- 46 U0106. YHWH sees, searches, tests and weighs the heart
+  - 46.1 U0251. Man made upright, and no one righteous
+  - 46.2 U0721. Testing and approval (δοκιμάζω, δόκιμος) (named, not placed: disputed; see 318 (U0721))
+- 47 U0065. "Ye shall be holy; for I am holy": the holiness of God's people
+  - 47.1 U0061. Separation from the nations and their practices
+  - 47.2 U0066. "I am YHWH which sanctify you" (named, not placed: disputed; see 48 (U0066))
+  - 47.3 U0067. "Thou shalt love thy neighbour as thyself"
+    - 47.3.1 U0125. YHWH is one: YHWH alone is God, and there is none beside him (named, not placed: disputed; see 62 (U0125))
+    - 47.3.2 U0126. Loving YHWH with all the heart and soul, and cleaving to him
+    - 47.3.3 U0600. Bearing one another's burdens: the law of Christ
+    - 47.3.4 U0729. Not repaying evil for evil (μή τις κακὸν ἀντὶ κακοῦ τινι ἀποδῷ) (named, not placed: disputed; see 3.1.9 (U0729))
+  - 47.4 U0068. Revering father and mother, and honouring the aged
+  - 47.5 U0168. Purge the evil from your midst (named, not placed: disputed; see 104.1.2 (U0168))
+  - 47.6 U0583. The temple of God and the spiritual house: God dwelling in his people
+  - 47.7 U0694. Found blameless and holy at the Lord's coming
+  - 47.8 U0706. Christ our Passover; the old leaven purged out
+- 48 U0066. "I am YHWH which sanctify you"
+- 49 U0092. Provision for the poor: "if your brother grows poor"; the sojourner, the fatherless and the widow; "open your hand"
+  - 49.1 U0072. The sojourner
+    - 49.1.1 U0018. Sojourning, the grave in the land, and the hope of return (see 4.1.3 (U0018))
+    - 49.1.2 U0073. One law for the sojourner and the native
+  - 49.2 U0153. The release in the seventh year
+  - 49.3 U0154. The harvest left for the poor, the stranger and the widow
+- 50 U0107. Clean and unclean, holy and common, and distinguishing between them
+  - 50.1 U0114. The sabbath: remembered and hallowed, a sign between YHWH and Israel, profaned or kept
+    - 50.1.1 U0859. The sabbath (τὸ σάββατον) made for man (named, not placed: disputed; see 393 (U0859))
+  - 50.2 U0108. Impurity of death and its cleansing
+  - 50.3 U0444. The defiled sanctuary and land
+  - 50.4 U0445. The law of the house
+    - 50.4.1 U0411. Cleansing and atonement; removal of iniquity and cleansing from sin
+      - 50.4.1.1 U0475. Idols and false prophecy removed
+  - 50.5 U0489. Holiness and uncleanness, and how they pass (see 26.10 (U0489))
+- 51 U0109. The life is in the blood; blood is not eaten
+- 52 U0110. Cutting off from the people
+- 53 U0111. The land is YHWH's
+- 54 U0112. The appointed times of YHWH and his sabbaths
+  - 54.1 U0113. The Passover, its memorial and the teaching of the children
+  - 54.2 U0114. The sabbath: remembered and hallowed, a sign between YHWH and Israel, profaned or kept (named, not placed: disputed; see 50.1 (U0114))
+- 55 U0115. The kinsman-redeemer, redemption and release in the jubilee
+  - 55.1 U0171. Raising up the name of the dead on his inheritance
+- 56 U0116. Blessing and curse, life and death, set before Israel by YHWH's statutes
+  - 56.1 U0139. Hearing YHWH's voice and doing his word, and rebellion against his mouth
+    - 56.1.1 U0123. Doing all that YHWH commanded Moses
+    - 56.1.2 U0140. The book of the Torah of Moses: written, read, taught, kept and done as it is written
+      - 56.1.2.1 U0070. Approach to the holy: the ordered approach to YHWH, its danger and its guard (see 39.3 (U0070))
+      - 56.1.2.2 U0188. The king under the Torah
+      - 56.1.2.3 U0514. The law of God as the wisdom of God
+    - 56.1.3 U0141. The hidden things and the revealed
+    - 56.1.4 U0142. To listen is better than sacrifice (see 7.1.1 (U0142))
+    - 56.1.5 U0282. Returning to YHWH refused under his strokes and his correction («וְלֹא־שַׁבְתֶּם עָדַי נְאֻם־יְהוָה») (named, not placed: judged by one member only; see 111.2.4 (U0282))
+  - 56.2 U0144. Accursed of God, hanged on a tree
+  - 56.3 U0282. Returning to YHWH refused under his strokes and his correction («וְלֹא־שַׁבְתֶּם עָדַי נְאֻם־יְהוָה») (named, not placed: disputed; see 111.2.4 (U0282))
+  - 56.4 U0478. Blessing from this day
+  - 56.5 U0479. YHWH the giver of rain
+- 57 U0118. Following YHWH fully
+- 58 U0119. The high hand: sin in error and sin in defiance
+- 59 U0120. The Spirit of YHWH on the men he chooses, coming and departing
+  - 59.1 U0184. The Spirit of YHWH speaking by the anointed
+  - 59.2 U0364. The outpouring of YHWH's Spirit on all flesh: the promise of the Father (named, not placed: disputed; see 152.3 (U0364))
+- 60 U0121. The lifted serpent: life by looking
+- 61 U0122. Holy war and devoting to destruction
+  - 61.1 U0148. YHWH fights for his people: the battle is YHWH's
+    - 61.1.1 U0149. The charge to be strong and courageous, and not to fear (see 8.5 (U0149))
+    - 61.1.2 U0150. YHWH gives, or sells, into the hand
+      - 61.1.2.1 U0151. The hand of a woman
+    - 61.1.3 U0152. Saviours whom YHWH raises and gives his people (see 40.3 (U0152))
+    - 61.1.4 U0321. YHWH's coming as warrior, at which creation gives way («אֱלוֹהַ מִתֵּימָן יָבוֹא»; «וּבָא יְהוָה אֱלֹהַי כָּל־קְדֹשִׁים עִמָּךְ») (named, not placed: disputed; see 182.3.7 (U0321))
+  - 61.2 U0165. Devotion to destruction (חֵרֶם)
+    - 61.2.1 U0143. Amalek: its deed remembered, its memory blotted out, and the ban on it (see 7.1.1.1 (U0143))
+    - 61.2.2 U0142. To listen is better than sacrifice (see 7.1.1 (U0142))
+- 62 U0125. YHWH is one: YHWH alone is God, and there is none beside him
+  - 62.1 U0054. Knowing YHWH by his acts: "you shall know that I am YHWH"
+    - 62.1.1 U0146. Memorial and the children's question
+  - 62.2 U0077. Other gods and idols: "thou shalt have no other gods before me"; forsaking YHWH for vanities; the true God and the idols (named, not placed: disputed; see 278.1 (U0077))
+  - 62.3 U0078. The fear of God, the fear of YHWH
+    - 62.3.1 U0079. Serving God for nothing: "Doth Job fear God for nought?"
+    - 62.3.2 U0128. A holy people, God's treasured possession (see 26.7 (U0128))
+    - 62.3.3 U0214. Pride brought low and humility given grace: YHWH alone exalted
+      - 62.3.3.1 U0215. Wise in his own eyes (חָכָם בְּעֵינָיו)
+      - 62.3.3.2 U0216. Luxury and ease that do not grieve over Joseph's ruin
+      - 62.3.3.3 U0344. The rod of YHWH's anger: the nation he sends against his people and then judges
+        - 62.3.3.3.1 U0339. The nation from afar of the covenant curse («מֵרָחוֹק יָבֹאוּ יָעֻפוּ כְּנֶשֶׁר»)
+      - 62.3.3.4 U0345. The proud city that says "I am, and there is none besides me", brought down; the fall of Babylon
+        - 62.3.3.4.1 U0346. The oppressor-city as harlot and sorceress that seduces the nations (named, not placed: disputed; see 138 (U0346))
+      - 62.3.3.5 U0347. The strength that is made a god
+        - 62.3.3.5.1 U0077. Other gods and idols: "thou shalt have no other gods before me"; forsaking YHWH for vanities; the true God and the idols (named, not placed: disputed; see 278.1 (U0077))
+      - 62.3.3.6 U0348. The saying in the heart that denies YHWH (named, not placed: disputed; see 166 (U0348))
+      - 62.3.3.7 U0349. The arrogant ruler
+        - 62.3.3.7.1 U0434. Man and not God: exalting oneself above every god and declaring oneself God (named, not placed: disputed; see 62.3.3.8.1 (U0434))
+      - 62.3.3.8 U0433. Pride (ga'on) brought low
+        - 62.3.3.8.1 U0434. Man and not God: exalting oneself above every god and declaring oneself God
+      - 62.3.3.9 U0434. Man and not God: exalting oneself above every god and declaring oneself God (see 62.3.3.8.1 (U0434))
+      - 62.3.3.10 U0454. Strength that turns to pride
+    - 62.3.4 U0513. The book of remembrance
+  - 62.4 U0093. YHWH reigns: the kingship, throne and rule of YHWH over all (named, not placed: disputed; see 40 (U0093))
+  - 62.5 U0178. Those of the nations who hear of YHWH and come, and are given a place among his people (see 39.5 (U0178))
+  - 62.6 U0199. YHWH rules the counsels and the events of men
+    - 62.6.1 U0467. YHWH stirs the spirit and turns the heart (see 40.8 (U0467))
+  - 62.7 U0401. YHWH or Baal: "If YHWH is God, go after him"
+  - 62.8 U0429. Life and death in YHWH's hand: he sustains his servant and gives life (named, not placed: disputed; see 188 (U0429))
+  - 62.9 U0403. Inquiring of YHWH or of other gods
+    - 62.9.1 U0181. Inquiring of YHWH, and his answer or silence (named, not placed: disputed; see 77 (U0181))
+- 63 U0127. YHWH's love and choice of his people, not for its merit
+  - 63.1 U0128. A holy people, God's treasured possession (see 26.7 (U0128))
+  - 63.2 U0129. YHWH will not forsake his people, for his great name's sake
+- 64 U0145. Remember, do not forget
+  - 64.1 U0143. Amalek: its deed remembered, its memory blotted out, and the ban on it (see 7.1.1.1 (U0143))
+  - 64.2 U0146. Memorial and the children's question (see 62.1.1 (U0146))
+  - 64.3 U0142. To listen is better than sacrifice (see 7.1.1 (U0142))
+  - 64.4 U0313. Forgetting YHWH after being filled («וַיִּשְׂבָּעוּ שָׂבְעוּ וַיָּרָם לִבָּם עַל־כֵּן שְׁכֵחוּנִי») (named, not placed: disputed; see 129 (U0313))
+- 65 U0155. The heart before YHWH: circumcised or stubborn, whole or turned
+  - 65.1 U0106. YHWH sees, searches, tests and weighs the heart (named, not placed: disputed; see 46 (U0106))
+  - 65.2 U0409. The new heart and new spirit
+  - 65.3 U0451. The whole and willing heart
+- 66 U0156. YHWH the Father of his people, who made, carried and disciplines his son
+  - 66.1 U0157. YHWH father to David's son
+- 67 U0158. The wilderness: testing, humbling and provision
+  - 67.1 U0080. YHWH's provision in the wilderness: "I will rain bread from heaven for you"
+  - 67.2 U0132. Dispossessing the nations, and the nations that remain
+    - 67.2.1 U0133. The nations left to test Israel
+    - 67.2.2 U0134. The snare
+  - 67.3 U0133. The nations left to test Israel (see 67.2.1 (U0133))
+- 68 U0162. YHWH a jealous God, a consuming fire
+  - 68.1 U0316. YHWH's zeal for his land and his jealousy for Zion («וַיְקַנֵּא יְהוָה לְאַרְצוֹ»; «קִנֵּאתִי לְצִיּוֹן קִנְאָה גְדוֹלָה»)
+  - 68.2 U0317. YHWH's jealousy as fire that consumes the earth («בְּאֵשׁ קִנְאָתוֹ תֵּאָכֵל כָּל־הָאָרֶץ»)
+- 69 U0163. No image: YHWH heard, not seen
+- 70 U0164. The nations and their gods; the allotment of the nations
+- 71 U0169. Rejoicing before YHWH
+- 72 U0170. The brother: the fellow Israelite, not to be oppressed or enslaved
+  - 72.1 U0153. The release in the seventh year (named, not placed: judged by one member only; see 49.2 (U0153))
+  - 72.2 U0171. Raising up the name of the dead on his inheritance (see 55.1 (U0171))
+  - 72.3 U0172. The brotherhood of the tribes, and its breaking
+- 73 U0173. YHWH's atonement for innocent blood and for his land
+- 74 U0175. The assembly of YHWH
+- 75 U0176. Moses the servant of YHWH, and Joshua his successor
+- 76 U0177. The oath sworn by YHWH, and the vow, bind those who make them
+- 77 U0181. Inquiring of YHWH, and his answer or silence
+- 78 U0182. Doing evil in YHWH's eyes; each doing what is right in his own eyes
+  - 78.1 U0183. Worship and priesthood of man's making
+- 79 U0186. The cry to YHWH from distress, and his answer
+- 80 U0191. Israel become like Canaan, and treated as Canaan
+  - 80.1 U0172. The brotherhood of the tribes, and its breaking (see 72.3 (U0172))
+- 81 U0192. The Nazirite of God
+- 82 U0197. YHWH's regret, and his not relenting
+- 83 U0195. Emptied and filled
+- 84 U0200. Building the house: a man's line continued
+  - 84.1 U0171. Raising up the name of the dead on his inheritance (see 55.1 (U0171))
+  - 84.2 U0201. The sure house
+    - 84.2.1 U0025. The covenant with David: YHWH's promise of a seed, a house and a throne for ever (named, not placed: disputed; see 436.4 (U0025))
+  - 84.3 U0202. The line of Perez to David
+- 85 U0204. Return, and the restoring of life
+- 86 U0205. YHWH the giver
+- 87 U0206. "The hand of YHWH is gone out against me": complaint and its answer
+- 88 U0207. Blessing in YHWH's name, and its answer
+  - 88.1 U0208. Rest in a husband's house
+- 89 U0209. All is breath (הֲבֵל הֲבָלִים ... הַכֹּל הָבֶל)
+  - 89.1 U0210. No gain under the sun (מַה־יִּתְרוֹן)
+- 90 U0211. Toil (עָמָל)
+- 91 U0212. Joy in one's portion as the gift of God
+- 92 U0213. One event to all (מִקְרֶה אֶחָד)
+- 93 U0218. The work of God that man cannot find out
+  - 93.1 U0219. The appointed time (עֵת, זְמָן)
+- 94 U0220. Remembrance and forgetting
+- 95 U0221. Wisdom: given by God, and set against folly
+  - 95.1 U0222. The words of the wise (דִּבְרֵי חֲכָמִים)
+  - 95.2 U0215. Wise in his own eyes (חָכָם בְּעֵינָיו) (see 62.3.3.1 (U0215))
+  - 95.3 U0223. The simple, the fool and the scoffer
+  - 95.4 U0224. The limits of wisdom and the sufficiency of God's word
+  - 95.5 U0225. Creation and wisdom in the order of the world
+  - 95.6 U0226. YHWH destroys the wisdom of the wise
+  - 95.7 U0438. Wisdom given by God to judge: "a hearing heart"
+- 96 U0227. Dust and spirit
+- 97 U0228. God in heaven and man on earth
+- 98 U0229. Oppression of the poor
+  - 98.1 U0216. Luxury and ease that do not grieve over Joseph's ruin (see 62.3.3.2 (U0216))
+- 99 U0230. Wealth and its limits
+  - 99.1 U0231. The sluggard and diligence
+  - 99.2 U0232. Surety (עָרַב)
+  - 99.3 U0375. Wealth cannot deliver on the day of YHWH
+- 100 U0233. The king and his rule
+  - 100.1 U0187. YHWH the king of Israel, and the king the people asked for
+    - 100.1.1 U0096. YHWH's anointed king of David's line: "his anointed", the son of David, the Christ (named, not placed: disputed; see 248.1 (U0096))
+    - 100.1.2 U0188. The king under the Torah (see 56.1.2.2 (U0188))
+    - 100.1.3 U0189. The king as shepherd and leader of YHWH's people
+      - 100.1.3.1 U0343. The ruler from Bethlehem Ephrathah who shepherds in the strength of YHWH (named, not placed: disputed; see 146.1 (U0343))
+    - 100.1.4 U0190. The justice and righteousness of the king
+    - 100.1.5 U0234. Raising the fallen booth of David
+      - 100.1.5.1 U0235. The nations called by YHWH's name
+  - 100.2 U0190. The justice and righteousness of the king (named, not placed: disputed; see 100.1.4 (U0190))
+- 101 U0236. Love (אַהֲבָה) between a man and a woman
+  - 101.1 U0237. Love not roused before it pleases
+  - 101.2 U0238. Love strong as death, unquenchable and not for sale
+    - 101.2.1 U0239. The jealousy of love
+  - 101.3 U0240. Mutual belonging
+  - 101.4 U0241. Seeking and finding the one whom the soul loves
+  - 101.5 U0242. The beauty of the beloved and its praise
+  - 101.6 U0243. The one beloved above all others
+  - 101.7 U0244. Bride and bridegroom, the wedding and its joy
+    - 101.7.1 U0245. The bride kept for her beloved alone and given to him
+  - 101.8 U0246. Desire (תְּשׁוּקָה) between man and woman
+- 102 U0248. The righteous and the wicked, and their outcome
+  - 102.1 U0358. The righteous lives by his faithfulness (see 41.5 (U0358))
+  - 102.2 U0487. The distinction between righteous and wicked
+    - 102.2.1 U0488. Serving God
+- 103 U0250. Speech and its power
+  - 103.1 U0232. Surety (עָרַב) (see 99.2 (U0232))
+  - 103.2 U0540. Oaths: let your yea be yea
+- 104 U0254. Justice and righteousness
+  - 104.1 U0012. Innocent blood, and life for life: the shedder of blood answers with his own
+    - 104.1.1 U0011. The deed returned on the doer: judgment that matches the sin (named, not placed: disputed; see 3.1 (U0011))
+    - 104.1.2 U0168. Purge the evil from your midst
+    - 104.1.3 U0173. YHWH's atonement for innocent blood and for his land (named, not placed: disputed; see 73 (U0173))
+    - 104.1.4 U0174. Refuge for the one who kills without intent (see 4.1.5.1.1 (U0174))
+  - 104.2 U0167. Justice without partiality
+    - 104.2.1 U0168. Purge the evil from your midst (see 104.1.2 (U0168))
+    - 104.2.2 U0673. The impartiality of God (πρόσωπον οὐ λαμβάνει): no distinction, Gentile hearts cleansed by faith (named, not placed: disputed; see 242.8.2 (U0673))
+  - 104.3 U0190. The justice and righteousness of the king (see 100.1.4 (U0190))
+  - 104.4 U0255. YHWH the Maker and Redeemer of the poor
+  - 104.5 U0256. Justice in the gate
+  - 104.6 U0407. Release (deror) proclaimed and betrayed (named, not placed: disputed; see 192.1.4.5 (U0407))
+  - 104.7 U0437. YHWH the advocate and redeemer of the wronged
+    - 104.7.1 U0255. YHWH the Maker and Redeemer of the poor (named, not placed: disputed; see 104.4 (U0255))
+  - 104.8 U0438. Wisdom given by God to judge: "a hearing heart" (see 95.7 (U0438))
+  - 104.9 U0480. Truth, justice and mercy required (named, not placed: disputed; see 197 (U0480))
+- 105 U0260. The household: father, mother and son
+  - 105.1 U0261. The parents' teaching bound on the heart
+    - 105.1.1 U0089. God's discipline: "whom YHWH loves he reproves"
+      - 105.1.1.1 U0262. The heart and correction
+  - 105.2 U0263. The wife from YHWH and the woman of strength
+- 106 U0264. The insatiable, and appetite
+  - 106.1 U0265. Wine and drunkenness («לֵץ הַיַּין הֹמֶה שֵׁכָר»)
+- 107 U0266. Anger and strife; slowness to anger («אֶרֶךְ אַפַּיִם רַב־תְּבוּנָה»)
+- 108 U0267. The neighbour and the friend («בְּכָל־עֵת אֹהֵב הָרֵעַ»)
+- 109 U0277. Betrayal by those who share one's bread and peace («אַנְשֵׁי שְׁלֹמֶךָ לַחְמְךָ»)
+- 110 U0278. YHWH's pity for the great city, its persons and its cattle («וַאֲנִי לֹא אָחוּס עַל־נִינְוֵה הָעִיר הַגְּדוֹלָה»)
+- 111 U0283. Gentiles who turn to YHWH and fear him («וַיִּירְאוּ הָאֲנָשִׁים יִרְאָה גְדוֹלָה אֶת־יְהוָה»)
+  - 111.1 U0078. The fear of God, the fear of YHWH (named, not placed: disputed; see 62.3 (U0078))
+  - 111.2 U0161. Turning (šûḇ): turning back to YHWH from the evil way, and YHWH's turning in answer
+    - 111.2.1 U0185. YHWH relents of the evil (נחם על הרעה) (named, not placed: judged by one member only; see 39.6 (U0185))
+    - 111.2.2 U0293. The hope that God may spare («אוּלַי יִתְעַשֵּׁת הָאֱלֹהִים לָנוּ»; «מִי־יוֹדֵעַ יָשׁוּב וְנִחַם הָאֱלֹהִים») (named, not placed: disputed; see 117 (U0293))
+    - 111.2.3 U0281. Seeking YHWH («דָּרַשׁ / בִּקֵּשׁ אֶת־יְהוָה»), and forsaking him or turning back from him (named, not placed: disputed; see 119 (U0281))
+    - 111.2.4 U0282. Returning to YHWH refused under his strokes and his correction («וְלֹא־שַׁבְתֶּם עָדַי נְאֻם־יְהוָה»)
+      - 111.2.4.1 U0477. The work of the hands under curse and blessing
+    - 111.2.5 U0397. The watchman and the blood required
+    - 111.2.6 U0398. Humbling oneself before YHWH, and his answer (named, not placed: disputed; see 119.4 (U0398))
+- 112 U0284. No flight or escape from YHWH («לִבְרֹחַ תַּרְשִׁישָׁה מִלִּפְנֵי יְהוָה»; «לֹא־יָנוּס לָהֶם נָס»)
+- 113 U0285. The word of YHWH to and by his prophets («וַיְהִי דְּבַר־יְהוָה אֶל־יוֹנָה»; «אֲדֹנָי יְהוִה דִּבֶּר מִי לֹא יִנָּבֵא»)
+  - 113.1 U0286. YHWH reveals his counsel to his servants the prophets («כִּי אִם־גָּלָה סוֹדוֹ אֶל־עֲבָדָיו הַנְּבִיאִים»)
+  - 113.2 U0287. The word silenced and withdrawn («לֹא תִּנָּבְאוּ»; «רָעָב ... לִשְׁמֹעַ אֵת דִּבְרֵי יְהוָה»)
+- 114 U0288. Deliverance from perishing belongs to YHWH («יְשׁוּעָתָה לַיהוָה»; «וְלֹא נֹאבֵד»)
+  - 114.1 U0289. The three days and nights in the fish: the sign of Jonah («שְׁלֹשָׁה יָמִים וּשְׁלֹשָׁה לֵילוֹת»)
+- 115 U0290. Anger at YHWH's mercy to others («וַיֵּרַע אֶל־יוֹנָה רָעָה גְדוֹלָה וַיִּחַר לוֹ»; «הַהֵיטֵב חָרָה לָךְ»)
+  - 115.1 U0291. The prophet's wish to die («קַח־נָא אֶת־נַפְשִׁי מִמֶּנִּי כִּי טוֹב מוֹתִי מֵחַיָּי»)
+- 116 U0292. Sacrifice and vows paid by those YHWH delivered («וַיִּזְבְּחוּ־זֶבַח לַיהוָה וַיִּדְּרוּ נְדָרִים»; «שַׁלְּמִי נְדָרָיִךְ»)
+- 117 U0293. The hope that God may spare («אוּלַי יִתְעַשֵּׁת הָאֱלֹהִים לָנוּ»; «מִי־יוֹדֵעַ יָשׁוּב וְנִחַם הָאֱלֹהִים»)
+- 118 U0294. A city's evil comes before YHWH, and its overthrow is announced («כִּי־עָלְתָה רָעָתָם לְפָנָי»; «וְנִינְוֵה נֶהְפָּכֶת»)
+- 119 U0281. Seeking YHWH («דָּרַשׁ / בִּקֵּשׁ אֶת־יְהוָה»), and forsaking him or turning back from him
+  - 119.1 U0137. Breach of faith (maʿal) toward YHWH, and the guilt it brings on the whole people
+  - 119.2 U0181. Inquiring of YHWH, and his answer or silence (named, not placed: disputed; see 77 (U0181))
+  - 119.3 U0161. Turning (šûḇ): turning back to YHWH from the evil way, and YHWH's turning in answer (named, not placed: disputed; see 111.2 (U0161))
+  - 119.4 U0398. Humbling oneself before YHWH, and his answer
+    - 119.4.1 U0161. Turning (šûḇ): turning back to YHWH from the evil way, and YHWH's turning in answer (named, not placed: disputed; see 111.2 (U0161))
+  - 119.5 U0403. Inquiring of YHWH or of other gods (named, not placed: disputed; see 62.9 (U0403))
+  - 119.6 U0451. The whole and willing heart (see 65.3 (U0451))
+  - 119.7 U0452. All Israel
+  - 119.8 U0453. God's help to those who rely on him (see 8.6 (U0453))
+  - 119.9 U0454. Strength that turns to pride (see 62.3.3.10 (U0454))
+  - 119.10 U0455. The good hand of God upon those who seek him, and the work done by God
+    - 119.10.1 U0148. YHWH fights for his people: the battle is YHWH's (see 61.1 (U0148))
+    - 119.10.2 U0467. YHWH stirs the spirit and turns the heart (named, not placed: judged by one member only; see 40.8 (U0467))
+- 120 U0295. You only have I known: election that brings reckoning («רַק אֶתְכֶם יָדַעְתִּי מִכֹּל מִשְׁפְּחוֹת הָאֲדָמָה»)
+- 121 U0296. Transgression upon transgression («עַל־שְׁלֹשָׁה פִּשְׁעֵי ... וְעַל־אַרְבָּעָה לֹא אֲשִׁיבֶנּוּ»)
+- 122 U0297. YHWH, judge of all the nations («כֹּה אָמַר יְהוָה עַל־שְׁלֹשָׁה פִּשְׁעֵי ... וְשִׁלַּחְתִּי אֵשׁ»; «רִיב לַיהוָה בַּגּוֹיִם»)
+  - 122.1 U0269. The cup of YHWH's wrath: the drink of judgement («כּוֹס חֲמָתוֹ»; «וְשָׁתוּ וְלָעוּ») (see 3.1.4 (U0269))
+  - 122.2 U0270. YHWH's judgement on Edom («חֲזוֹן עֹבַדְיָה כֹּה־אָמַר אֲדֹנָי יְהוִה לֶאֱדוֹם»)
+    - 122.2.1 U0214. Pride brought low and humility given grace: YHWH alone exalted (see 62.3.3 (U0214))
+    - 122.2.2 U0271. The brother wronged: Esau's violence to his brother Jacob («מֵחֲמַס אָחִיךָ יַעֲקֹב») (see 13.1 (U0271))
+    - 122.2.3 U0274. Restoration: YHWH restores the fortunes of his people («וְשַׁבְתִּי אֶת־שְׁבוּת עַמִּי יִשְׂרָאֵל»)
+      - 122.2.3.1 U0159. Scattering among the nations and gathering home: exile, return and the new exodus (named, not placed: disputed; see 145.1 (U0159))
+      - 122.2.3.2 U0302. The remnant («שְׁאֵרִית»; «פְּלֵיטָה»)
+        - 122.2.3.2.1 U0303. An escaped remnant on Mount Zion («וּבְהַר צִיּוֹן תִּהְיֶה פְלֵיטָה»)
+        - 122.2.3.2.2 U0331. The humble and afflicted of YHWH («כָּל־עַנְוֵי הָאָרֶץ»; «עַם עָנִי וָדָל»)
+      - 122.2.3.3 U0275. Return to Egypt and the new exodus («מִצְרַיִם יָשׁוּבוּ»; «וְהֹלַכְתִּיהָ הַמִּדְבָּר»)
+        - 122.2.3.3.1 U0159. Scattering among the nations and gathering home: exile, return and the new exodus (named, not placed: disputed; see 145.1 (U0159))
+        - 122.2.3.3.2 U0276. The wilderness of the beginning («כַּעֲנָבִים בַּמִּדְבָּר מָצָאתִי יִשְׂרָאֵל»)
+      - 122.2.3.4 U0312. Made alive and raised: the third day and the dry bones («בַּיּוֹם הַשְּׁלִישִׁי יְקִמֵנוּ»; «הֲתִחְיֶינָה הָעֲצָמוֹת הָאֵלֶּה»)
+      - 122.2.3.5 U0380. YHWH restores the majesty of Jacob (named, not placed: disputed; see 139 (U0380))
+      - 122.2.3.6 U0381. Shame and reproach removed
+        - 122.2.3.6.1 U0379. YHWH's people and inheritance before the nations: their reproach and its return (named, not placed: disputed; see 160 (U0379))
+      - 122.2.3.7 U0382. YHWH rejoicing over his restored people
+      - 122.2.3.8 U0422. The land of Israel: desolated, restored and divided (named, not placed: disputed; see 178 (U0422))
+    - 122.2.4 U0298. YHWH sends among the nations and summons them to war against a nation («וְצִיר בַּגּוֹיִם שֻׁלָּח»)
+  - 122.3 U0298. YHWH sends among the nations and summons them to war against a nation («וְצִיר בַּגּוֹיִם שֻׁלָּח») (see 122.2.4 (U0298))
+  - 122.4 U0345. The proud city that says "I am, and there is none besides me", brought down; the fall of Babylon (see 62.3.3.4 (U0345))
+  - 122.5 U0334. YHWH's judgement of the nations for what they did to his people: their deed returned on their head («אָשִׁיב גְּמֻלְכֶם בְּרֹאשְׁכֶם») (see 3.1.7 (U0334))
+  - 122.6 U0433. Pride (ga'on) brought low (see 62.3.3.8 (U0433))
+  - 122.7 U0435. The pit and the lower land
+  - 122.8 U0436. Gog, the last enemy (see 18.2.1 (U0436))
+- 123 U0299. YHWH will no longer pass by: the end has come («בָּא הַקֵּץ אֶל־עַמִּי יִשְׂרָאֵל לֹא־אוֹסִיף עוֹד עֲבוֹר לוֹ»)
+- 124 U0300. YHWH passes through in judgement («כִּי־אֶעֱבֹר בְּקִרְבְּךָ אָמַר יְהוָה»)
+- 125 U0304. Mourning that YHWH brings («וְהָפַכְתִּי חַגֵּיכֶם לְאֵבֶל»)
+- 126 U0249. The ways of YHWH: the righteous walk in them, the transgressors stumble
+- 127 U0310. YHWH strikes and heals («כִּי הוּא טָרָף וְיִרְפָּאֵנוּ»; «נָגֹף וְרָפוֹא»)
+- 128 U0311. Ransom from Sheol and death («מִיַּד שְׁאוֹל אֶפְדֵּם מִמָּוֶת אֶגְאָלֵם»)
+  - 128.1 U0312. Made alive and raised: the third day and the dry bones («בַּיּוֹם הַשְּׁלִישִׁי יְקִמֵנוּ»; «הֲתִחְיֶינָה הָעֲצָמוֹת הָאֵלֶּה») (named, not placed: disputed; see 122.2.3.4 (U0312))
+- 129 U0313. Forgetting YHWH after being filled («וַיִּשְׂבָּעוּ שָׂבְעוּ וַיָּרָם לִבָּם עַל־כֵּן שְׁכֵחוּנִי»)
+- 130 U0314. Jacob the father set before his children («בַּבֶּטֶן עָקַב אֶת־אָחִיו וּבְאוֹנוֹ שָׂרָה אֶת־אֱלֹהִים»)
+- 131 U0318. The wrath of YHWH, before which no one can stand («לִפְנֵי זַעְמוֹ מִי יַעֲמוֹד»)
+  - 131.1 U0269. The cup of YHWH's wrath: the drink of judgement («כּוֹס חֲמָתוֹ»; «וְשָׁתוּ וְלָעוּ») (see 3.1.4 (U0269))
+  - 131.2 U0319. Wrath and mercy: in wrath remember mercy («בְּרֹגֶז רַחֵם תִּזְכּוֹר»)
+  - 131.3 U0419. The anger of YHWH against his own people; YHWH's wrath and its limit (named, not placed: disputed; see 182 (U0419))
+- 132 U0323. The breaking of the yoke: release from the oppressor («אֶשְׁבֹּר מֹטֵהוּ מֵעָלָיִךְ»)
+- 133 U0324. The herald of good news of peace («רַגְלֵי מְבַשֵּׂר מַשְׁמִיעַ שָׁלוֹם»)
+- 134 U0325. YHWH as adversary: "Behold, I am against thee" («הִנְנִי אֵלַיִךְ נְאֻם יְהוָה צְבָאוֹת»)
+- 135 U0326. No comforter for the fallen («מֵאַיִן אֲבַקֵּשׁ מְנַחֲמִים לָךְ»; «אֵין־לָהּ מְנַחֵם»)
+- 136 U0327. The nations witness the judgement and rejoice («וְהַרְאֵיתִי גוֹיִם מַעְרֵךְ»; «תָּקְעוּ כַף עָלֶיךָ»)
+- 137 U0328. The full end that YHWH makes, once for all («כָּלָה הוּא עֹשֶׂה לֹא־תָקוּם פַּעֲמַיִם צָרָה»)
+- 138 U0346. The oppressor-city as harlot and sorceress that seduces the nations
+- 139 U0380. YHWH restores the majesty of Jacob
+- 140 U0330. YHWH's lawsuit against his people, turned to his pleading of their case («רִיב לַיהוָה עִם־עַמּוֹ»; «עַד אֲשֶׁר יָרִיב רִיבִי»)
+- 141 U0332. The nations before YHWH, the Lord of the whole earth («שִׁמְעוּ עַמִּים כֻּלָּם»; «לַאֲדוֹן כָּל־הָאָרֶץ»)
+  - 141.1 U0297. YHWH, judge of all the nations («כֹּה אָמַר יְהוָה עַל־שְׁלֹשָׁה פִּשְׁעֵי ... וְשִׁלַּחְתִּי אֵשׁ»; «רִיב לַיהוָה בַּגּוֹיִם») (named, not placed: disputed; see 122 (U0297))
+  - 141.2 U0333. The nations come to YHWH, join him and worship him («וְנָהֲרוּ אֵלָיו כָּל־הַגּוֹיִם»; «וְנִלְווּ גוֹיִם רַבִּים אֶל־יְהוָה») (see 4.1.2.1 (U0333))
+  - 141.3 U0334. YHWH's judgement of the nations for what they did to his people: their deed returned on their head («אָשִׁיב גְּמֻלְכֶם בְּרֹאשְׁכֶם») (see 3.1.7 (U0334))
+  - 141.4 U0474. The overthrow of the kingdoms of the nations (named, not placed: judged by one member only; see 195.1 (U0474))
+- 142 U0336. True and false prophecy: prophets YHWH sent and prophets he did not send («לֹא־שָׁלַחְתִּי אֶת־הַנְּבִאִים וְהֵם רָצוּ»)
+  - 142.1 U0045. Intercession: one who stands before God for others
+    - 142.1.1 U0026. The covenant of peace and of perpetual priesthood (see 29.2 (U0026))
+  - 142.2 U0286. YHWH reveals his counsel to his servants the prophets («כִּי אִם־גָּלָה סוֹדוֹ אֶל־עֲבָדָיו הַנְּבִיאִים») (named, not placed: disputed; see 113.1 (U0286))
+  - 142.3 U0414. The prophet's suffering for the word, and his laments
+  - 142.4 U0397. The watchman and the blood required (see 111.2.5 (U0397))
+  - 142.5 U0415. The prophet as a sign (mofet)
+  - 142.6 U0490. The one sent by YHWH of hosts (named, not placed: disputed; see 202 (U0490))
+  - 142.7 U0523. False prophecy: the prophet God did not send
+- 143 U0337. The inheritance (nachalah): seized and lost, kept from the fathers, and the people as YHWH's inheritance («נַחֲלַת אֲבֹתַי»; «צֹאן נַחֲלָתֶךָ»)
+  - 143.1 U0130. Inheritance: the land allotted by lot before YHWH (named, not placed: disputed; see 4.1.5.2 (U0130))
+- 144 U0338. The curse written in the law of Moses carried out, and the restoration set after it («הָאָלָה וְהַשְּׁבֻעָה אֲשֶׁר כְּתוּבָה בְּתוֹרַת מֹשֶׁה»)
+  - 144.1 U0159. Scattering among the nations and gathering home: exile, return and the new exodus (named, not placed: disputed; see 145.1 (U0159))
+  - 144.2 U0282. Returning to YHWH refused under his strokes and his correction («וְלֹא־שַׁבְתֶּם עָדַי נְאֻם־יְהוָה») (see 111.2.4 (U0282))
+  - 144.3 U0301. Exile: removal from YHWH's presence and from the land («גָּלֹה יִגְלֶה מֵעַל אַדְמָתוֹ»; «הֵסִיר ... מֵעַל פָּנָיו») (named, not placed: disputed; see 192.1.4.2 (U0301))
+  - 144.4 U0339. The nation from afar of the covenant curse («מֵרָחוֹק יָבֹאוּ יָעֻפוּ כְּנֶשֶׁר») (see 62.3.3.3.1 (U0339))
+  - 144.5 U0340. Israel made a name and praise among the peoples («כִּי־אֶתֵּן אֶתְכֶם לְשֵׁם וְלִתְהִלָּה בְּכֹל עַמֵּי הָאָרֶץ»)
+  - 144.6 U0404. The covenant broken and its curses carried out (named, not placed: disputed; see 192.1.4 (U0404))
+- 145 U0341. YHWH's deeds of old as the measure of what he will do («מִימֵי קֶדֶם»; «פָּעָלְךָ בְּקֶרֶב שָׁנִים חַיֵּיהוּ»)
+  - 145.1 U0159. Scattering among the nations and gathering home: exile, return and the new exodus
+    - 145.1.1 U0160. YHWH hides his face from his people, and hides it no more (see 8.4.1 (U0160))
+    - 145.1.2 U0161. Turning (šûḇ): turning back to YHWH from the evil way, and YHWH's turning in answer (see 111.2 (U0161))
+    - 145.1.3 U0274. Restoration: YHWH restores the fortunes of his people («וְשַׁבְתִּי אֶת־שְׁבוּת עַמִּי יִשְׂרָאֵל») (see 122.2.3 (U0274))
+    - 145.1.4 U0301. Exile: removal from YHWH's presence and from the land («גָּלֹה יִגְלֶה מֵעַל אַדְמָתוֹ»; «הֵסִיר ... מֵעַל פָּנָיו») (named, not placed: disputed; see 192.1.4.2 (U0301))
+    - 145.1.5 U0339. The nation from afar of the covenant curse («מֵרָחוֹק יָבֹאוּ יָעֻפוּ כְּנֶשֶׁר») (named, not placed: judged by one member only; see 62.3.3.3.1 (U0339))
+- 146 U0342. YHWH King of Israel, shepherd of the gathered flock («מֶלֶךְ יִשְׂרָאֵל יְהוָה בְּקִרְבֵּךְ»; «רְעֵה עַמְּךָ בְשִׁבְטֶךָ»)
+  - 146.1 U0343. The ruler from Bethlehem Ephrathah who shepherds in the strength of YHWH
+- 147 U0356. The purge of false trusts
+  - 147.1 U0306. Harlotry as unfaithfulness to YHWH («כִּי־זָנֹה תִזְנֶה הָאָרֶץ מֵאַחֲרֵי יְהוָה»; «אֶתְנַן זוֹנָה»)
+- 148 U0351. The former things and the new things
+- 149 U0352. The word of YHWH, the word of God: the gospel
+  - 149.1 U0117. The word of YHWH that does not fail: spoken, and fulfilled as he spoke (named, not placed: disputed; see 192.1 (U0117))
+  - 149.2 U0534. Hearing the word of God, with understanding, and doing it (named, not placed: disputed; see 228 (U0534))
+  - 149.3 U0536. Begotten of God: new birth, birth from above, and the children of God
+  - 149.4 U0660. Revelation as God's act of disclosure (ἀποκάλυψις)
+  - 149.5 U0710. Obedience to the gospel and to the apostles' word
+    - 149.5.1 U0647. The faith once delivered: what was received from the beginning, handed on and held
+      - 149.5.1.1 U0648. The teaching of the Christ (ἡ διδαχὴ τοῦ Χριστοῦ)
+      - 149.5.1.2 U0658. Falling away: departure from the living God and from the faith, after knowing the way
+        - 149.5.1.2.1 U0063. The oath, the forty years and the death of the unbelieving generation (see 4.2 (U0063))
+      - 149.5.1.3 U0841. The good confession (ἡ καλὴ ὁμολογία)
+      - 149.5.1.4 U0842. The mystery (τὸ μυστήριον) of the faith, of godliness
+  - 149.6 U0711. The apostles' eyewitness testimony and the commandment of the Lord through them
+    - 149.6.1 U0712. The beloved Son, named by the Father
+  - 149.7 U0871. The word of God grows (ὁ λόγος τοῦ θεοῦ ηὔξανεν)
+- 150 U0353. Creation and new creation
+  - 150.1 U0001. God the Maker of heaven and earth, of the sea and the dry land
+    - 150.1.1 U0002. The image and likeness of God in man
+      - 150.1.1.1 U0354. The order of creation: man made to rule
+    - 150.1.2 U0003. The blessing of fruitfulness: "be fruitful and multiply"
+    - 150.1.3 U0004. The seventh day: God's rest
+    - 150.1.4 U0005. The sea, Leviathan and the powers God masters (see 40.2 (U0005))
+    - 150.1.5 U0225. Creation and wisdom in the order of the world (see 95.5 (U0225))
+  - 150.2 U0354. The order of creation: man made to rule (see 150.1.1.1 (U0354))
+  - 150.3 U0745. New heavens and a new earth (καινοὶ οὐρανοὶ καὶ γῆ καινή); "Behold, I make all things new" (ἰδοὺ καινὰ ποιῶ πάντα)
+    - 150.3.1 U0687. The city God has prepared: the heavenly and new Jerusalem
+    - 150.3.2 U0917. Life (ζωή): the tree of life, the water of life and the book of life, against the second death
+      - 150.3.2.1 U0813. Whose names are in the book of life (ὧν τὰ ὀνόματα ἐν βίβλῳ ζωῆς)
+      - 150.3.2.2 U0836. Living water (ὕδωρ ζῶν) (named, not placed: disputed; see 152.6 (U0836))
+- 151 U0355. Hardening and its reversal
+  - 151.1 U0838. Hardening of heart: those who see and do not perceive, who hear and do not understand, as Isaiah foretold (named, not placed: disputed; see 157.2 (U0838))
+- 152 U0363. The Spirit of YHWH, the Holy Spirit
+  - 152.1 U0120. The Spirit of YHWH on the men he chooses, coming and departing (named, not placed: disputed; see 59 (U0120))
+  - 152.2 U0184. The Spirit of YHWH speaking by the anointed (named, not placed: disputed; see 59.1 (U0184))
+  - 152.3 U0364. The outpouring of YHWH's Spirit on all flesh: the promise of the Father
+  - 152.4 U0622. The Spirit God has given to his people, dwelling in them, against the flesh
+    - 152.4.1 U0364. The outpouring of YHWH's Spirit on all flesh: the promise of the Father (named, not placed: disputed; see 152.3 (U0364))
+    - 152.4.2 U0547. The inheritance (κληρονομία) and the heirs according to promise
+      - 152.4.2.1 U0899. The crown (ὁ στέφανος) at that day (named, not placed: disputed; see 418 (U0899))
+    - 152.4.3 U0619. Natural men without the Spirit (named, not placed: disputed; see 152.4.6.1 (U0619))
+    - 152.4.4 U0625. Praying in the Holy Spirit
+    - 152.4.5 U0623. Flesh against Spirit (named, not placed: disputed; see 288 (U0623))
+    - 152.4.6 U0707. The Spirit who reveals God; the spiritual and the natural (ψυχικός) man
+      - 152.4.6.1 U0619. Natural men without the Spirit
+    - 152.4.7 U0708. The gifts (χαρίσματα) of the one Spirit, to profit withal
+      - 152.4.7.1 U0891. The gift of God, which is in thee (τὸ χάρισμα τοῦ θεοῦ, ὅ ἐστιν ἐν σοί), given with the laying on of hands; prophecy, and the Holy Spirit dwelling in us (named, not placed: disputed; see 152.4.11 (U0891))
+    - 152.4.8 U0709. The Spirit given as pledge (ἀρραβών) and seal
+    - 152.4.9 U0773. Adoption as sons (υἱοθεσία): children and heirs of God
+    - 152.4.10 U0774. Be filled by the Spirit (πληροῦσθε ἐν πνεύματι): the worship of the church
+    - 152.4.11 U0891. The gift of God, which is in thee (τὸ χάρισμα τοῦ θεοῦ, ὅ ἐστιν ἐν σοί), given with the laying on of hands; prophecy, and the Holy Spirit dwelling in us
+  - 152.5 U0826. I will put my Spirit upon him (θήσω τὸ πνεῦμά μου ἐπ’ αὐτόν)
+  - 152.6 U0836. Living water (ὕδωρ ζῶν)
+- 153 U0365. The servant of YHWH
+  - 153.1 U0587. Christ as example and sin-bearer: the Servant of Isaiah 53 (named, not placed: disputed; see 264 (U0587))
+  - 153.2 U0787. My servant (ὁ παῖς μου), who took our weaknesses and will proclaim justice to the nations (named, not placed: disputed; see 248.5 (U0787))
+  - 153.3 U0868. Jesus the servant (ὁ παῖς) of God (named, not placed: disputed; see 250.1.3 (U0868))
+- 154 U0366. YHWH the Redeemer: redemption awaited and accomplished
+  - 154.1 U0437. YHWH the advocate and redeemer of the wronged (named, not placed: disputed; see 104.7 (U0437))
+- 155 U0367. The arm of YHWH
+- 156 U0368. The comfort of Zion
+  - 156.1 U0421. The punishment of Zion completed (named, not placed: judged by one member only; see 182.6 (U0421))
+- 157 U0371. Light and darkness
+  - 157.1 U0698. Sons of light: once darkness, now light in the Lord
+  - 157.2 U0838. Hardening of heart: those who see and do not perceive, who hear and do not understand, as Isaiah foretold
+- 158 U0376. The vineyard of YHWH
+- 159 U0378. The offering in YHWH's house, cut off and restored
+- 160 U0379. YHWH's people and inheritance before the nations: their reproach and its return
+  - 160.1 U0257. Rejoicing and derision over another's fall (named, not placed: disputed; see 3.1.3 (U0257))
+- 161 U0383. Telling YHWH's acts to the generations
+- 162 U0384. The appointed time and the end
+- 163 U0385. The earth filled with the knowledge of YHWH's glory
+- 164 U0386. The cry of the righteous: how long and why
+- 165 U0387. YHWH in his holy temple: silence before him
+- 166 U0348. The saying in the heart that denies YHWH
+- 167 U0388. Undivided allegiance: rival worship cut off
+  - 167.1 U0317. YHWH's jealousy as fire that consumes the earth («בְּאֵשׁ קִנְאָתוֹ תֵּאָכֵל כָּל־הָאָרֶץ») (see 68.2 (U0317))
+- 168 U0389. The everlasting kingdom
+- 169 U0390. God reveals mysteries
+- 170 U0391. Faithfulness under foreign rule
+- 171 U0392. The sanctuary desolated and put right
+- 172 U0393. The heavenly princes
+- 173 U0395. The wise
+- 174 U0396. The book of God's record
+  - 174.1 U0513. The book of remembrance (see 62.3.4 (U0513))
+  - 174.2 U0813. Whose names are in the book of life (ὧν τὰ ὀνόματα ἐν βίβλῳ ζωῆς) (see 150.3.2.1 (U0813))
+- 175 U0412. Permanence pledged by the order of creation: Israel, David and the Levites
+- 176 U0428. The shepherd and the flock: the shepherds who fail, and the shepherd YHWH gives
+  - 176.1 U0103. YHWH the shepherd of his people: "YHWH is my shepherd" (named, not placed: disputed; see 44 (U0103))
+  - 176.2 U0189. The king as shepherd and leader of YHWH's people (see 100.1.3 (U0189))
+  - 176.3 U0329. Sheep scattered on the mountains with no one to gather them («נָפֹשׁוּ עַמְּךָ עַל־הֶהָרִים וְאֵין מְקַבֵּץ»)
+  - 176.4 U0588. The shepherd and the sheep: the good shepherd, the chief shepherd and overseer of souls (named, not placed: disputed; see 265 (U0588))
+  - 176.5 U0615. Shepherds who feed themselves
+- 177 U0399. Idols and abominations: the idols in the heart and the abominations of the nations
+- 178 U0422. The land of Israel: desolated, restored and divided
+  - 178.1 U0337. The inheritance (nachalah): seized and lost, kept from the fathers, and the people as YHWH's inheritance («נַחֲלַת אֲבֹתַי»; «צֹאן נַחֲלָתֶךָ») (named, not placed: disputed; see 143 (U0337))
+- 179 U0439. For the sake of his name: the holy name
+  - 179.1 U0053. Profaning and sanctifying YHWH's holy name (named, not placed: disputed; see 18.2 (U0053))
+- 180 U0440. Judgement according to sin and ways: YHWH righteous in it
+  - 180.1 U0011. The deed returned on the doer: judgment that matches the sin (named, not placed: disputed; see 3.1 (U0011))
+  - 180.2 U0258. Visitation of iniquity (named, not placed: judged by one member only; see 3.1.5 (U0258))
+  - 180.3 U0394. Confession of sin, the people's and the fathers', with God righteous, and prayer heard (named, not placed: disputed; see 224.3 (U0394))
+  - 180.4 U0441. Each one's own way: the soul who sins shall die
+  - 180.5 U0442. The fathers' iniquity borne by the sons
+  - 180.6 U0443. Sodom, the measure of sin and of overthrow
+- 181 U0446. Eden, the garden of God
+- 182 U0419. The anger of YHWH against his own people; YHWH's wrath and its limit
+  - 182.1 U0160. YHWH hides his face from his people, and hides it no more (see 8.4.1 (U0160))
+  - 182.2 U0185. YHWH relents of the evil (נחם על הרעה) (see 39.6 (U0185))
+  - 182.3 U0268. The day of YHWH («יוֹם־יְהוָה»; «בַּיּוֹם הַהוּא»)
+    - 182.3.1 U0269. The cup of YHWH's wrath: the drink of judgement («כּוֹס חֲמָתוֹ»; «וְשָׁתוּ וְלָעוּ») (see 3.1.4 (U0269))
+    - 182.3.2 U0270. YHWH's judgement on Edom («חֲזוֹן עֹבַדְיָה כֹּה־אָמַר אֲדֹנָי יְהוִה לֶאֱדוֹם») (see 122.2 (U0270))
+    - 182.3.3 U0303. An escaped remnant on Mount Zion («וּבְהַר צִיּוֹן תִּהְיֶה פְלֵיטָה») (see 122.2.3.2.1 (U0303))
+    - 182.3.4 U0234. Raising the fallen booth of David (see 100.1.5 (U0234))
+    - 182.3.5 U0272. Prepare to meet thy God («הִכּוֹן לִקְרַאת־אֱלֹהֶיךָ יִשְׂרָאֵל»)
+    - 182.3.6 U0299. YHWH will no longer pass by: the end has come («בָּא הַקֵּץ אֶל־עַמִּי יִשְׂרָאֵל לֹא־אוֹסִיף עוֹד עֲבוֹר לוֹ») (named, not placed: disputed; see 123 (U0299))
+    - 182.3.7 U0321. YHWH's coming as warrior, at which creation gives way («אֱלוֹהַ מִתֵּימָן יָבוֹא»; «וּבָא יְהוָה אֱלֹהַי כָּל־קְדֹשִׁים עִמָּךְ»)
+      - 182.3.7.1 U0322. The salvation of YHWH's anointed («לְיֵשַׁע אֶת־מְשִׁיחֶךָ»)
+    - 182.3.8 U0320. YHWH roaring from Zion, the refuge of his people («וַיהוָה מִצִּיּוֹן יִשְׁאָג ... וַיהוָה מַחֲסֶה לְעַמּוֹ») (see 41.4 (U0320))
+    - 182.3.9 U0334. YHWH's judgement of the nations for what they did to his people: their deed returned on their head («אָשִׁיב גְּמֻלְכֶם בְּרֹאשְׁכֶם») (see 3.1.7 (U0334))
+    - 182.3.10 U0372. YHWH's army that does his word
+    - 182.3.11 U0373. Signs in heaven and on earth before the day
+    - 182.3.12 U0317. YHWH's jealousy as fire that consumes the earth («בְּאֵשׁ קִנְאָתוֹ תֵּאָכֵל כָּל־הָאָרֶץ») (see 68.2 (U0317))
+    - 182.3.13 U0374. Judgment as the undoing of creation
+    - 182.3.14 U0375. Wealth cannot deliver on the day of YHWH (see 99.3 (U0375))
+    - 182.3.15 U0485. The Lord's coming to his temple
+      - 182.3.15.1 U0486. Refining and purification
+    - 182.3.16 U0487. The distinction between righteous and wicked (see 102.2 (U0487))
+    - 182.3.17 U0542. The coming of the Lord Jesus: his parousia, revelation and appearing, and the day of the Lord (named, not placed: disputed; see 236 (U0542))
+  - 182.4 U0269. The cup of YHWH's wrath: the drink of judgement («כּוֹס חֲמָתוֹ»; «וְשָׁתוּ וְלָעוּ») (see 3.1.4 (U0269))
+  - 182.5 U0420. Rejected for ever? YHWH's rejection of his people and its limit
+  - 182.6 U0421. The punishment of Zion completed
+  - 182.7 U0469. God's righteousness in judgement, and his mercy beyond desert
+- 183 U0423. YHWH's anointed and the fall of the kingdom
+- 184 U0431. The sanctuary rejected and profaned; the appointed feasts ended
+- 185 U0448. Weeping and prayer poured out before the Lord
+- 186 U0400. The sin of Jeroboam, "which he sinned and which he made Israel sin"
+- 187 U0425. "For the sake of David my servant", and the lamp in Jerusalem
+- 188 U0429. Life and death in YHWH's hand: he sustains his servant and gives life
+  - 188.1 U0312. Made alive and raised: the third day and the dry bones («בַּיּוֹם הַשְּׁלִישִׁי יְקִמֵנוּ»; «הֲתִחְיֶינָה הָעֲצָמוֹת הָאֵלֶּה») (see 122.2.3.4 (U0312))
+- 189 U0449. Deliverance by YHWH
+  - 189.1 U0148. YHWH fights for his people: the battle is YHWH's (named, not placed: disputed; see 61.1 (U0148))
+  - 189.2 U0361. Deliverance of those who trust (named, not placed: disputed; see 41.7 (U0361))
+  - 189.3 U0437. YHWH the advocate and redeemer of the wronged (see 104.7 (U0437))
+  - 189.4 U0450. The heavenly host and opened eyes
+- 190 U0456. YHWH's choice
+  - 190.1 U0127. YHWH's love and choice of his people, not for its merit (named, not placed: disputed; see 63 (U0127))
+  - 190.2 U0457. Yahweh's chosen servant and signet
+  - 190.3 U0458. YHWH chooses Jerusalem again (see 39.18 (U0458))
+- 191 U0464. Sojourners before God
+- 192 U0468. The prophets YHWH sends, and the response to his word by them
+  - 192.1 U0117. The word of YHWH that does not fail: spoken, and fulfilled as he spoke
+    - 192.1.1 U0139. Hearing YHWH's voice and doing his word, and rebellion against his mouth (see 56.1 (U0139))
+    - 192.1.2 U0131. Rest round about and peace given by YHWH (see 4.1.5.3 (U0131))
+    - 192.1.3 U0179. The word of YHWH and his prophet
+      - 192.1.3.1 U0045. Intercession: one who stands before God for others (see 142.1 (U0045))
+      - 192.1.3.2 U0180. The prophet like Moses, and the testing of prophets
+    - 192.1.4 U0404. The covenant broken and its curses carried out
+      - 192.1.4.1 U0137. Breach of faith (maʿal) toward YHWH, and the guilt it brings on the whole people (see 119.1 (U0137))
+      - 192.1.4.2 U0301. Exile: removal from YHWH's presence and from the land («גָּלֹה יִגְלֶה מֵעַל אַדְמָתוֹ»; «הֵסִיר ... מֵעַל פָּנָיו»)
+        - 192.1.4.2.1 U0302. The remnant («שְׁאֵרִית»; «פְּלֵיטָה») (see 122.2.3.2 (U0302))
+        - 192.1.4.2.2 U0275. Return to Egypt and the new exodus («מִצְרַיִם יָשׁוּבוּ»; «וְהֹלַכְתִּיהָ הַמִּדְבָּר») (see 122.2.3.3 (U0275))
+      - 192.1.4.3 U0339. The nation from afar of the covenant curse («מֵרָחוֹק יָבֹאוּ יָעֻפוּ כְּנֶשֶׁר») (see 62.3.3.3.1 (U0339))
+      - 192.1.4.4 U0405. The enemy from the north: Babylon YHWH's servant, and the yoke that brings life
+        - 192.1.4.4.1 U0406. Seventy years
+      - 192.1.4.5 U0407. Release (deror) proclaimed and betrayed
+    - 192.1.5 U0406. Seventy years (see 192.1.4.4.1 (U0406))
+    - 192.1.6 U0416. Plucking up and planting: the two works of YHWH
+    - 192.1.7 U0417. The sentence on a royal house
+  - 192.2 U0571. The prophets sent and rejected, killed by their own people (named, not placed: disputed; see 256 (U0571))
+- 193 U0470. Consider your ways (set your heart)
+- 194 U0472. The wealth of the nations brought to Yahweh's house
+- 195 U0473. "Yet once more I will shake the heavens and the earth": the shaking and the kingdom that cannot be shaken
+  - 195.1 U0474. The overthrow of the kingdoms of the nations
+- 196 U0476. The accuser rebuked
+- 197 U0480. Truth, justice and mercy required
+- 198 U0481. Fasting turned to feasting
+- 199 U0482. The king who comes
+- 200 U0483. The pierced one, and the mourning over him
+- 201 U0484. The blood of the covenant, and the prisoners of hope
+- 202 U0490. The one sent by YHWH of hosts
+- 203 U0491. The turning about
+  - 203.1 U0492. The plan returned on the planner's head (see 3.1.8 (U0492))
+  - 203.2 U0493. Mourning turned to joy
+- 204 U0494. The decree of destruction against the Jews
+- 205 U0495. Relief and deliverance for the Jews
+- 206 U0496. Rest from enemies
+- 207 U0497. The days of Purim remembered in every generation
+- 208 U0498. The writing that cannot be revoked
+- 209 U0499. Mordecai of Kish and Haman the Agagite
+- 210 U0500. Those who joined themselves to the Jews
+- 211 U0501. Favour at a foreign court
+- 212 U0502. Honour and greatness given by the king
+- 213 U0503. Keeping silent and speaking at such a time
+- 214 U0504. Esther's people and kindred
+- 215 U0505. The record written before the king
+- 216 U0506. Faithfulness to covenant and its betrayal (bāḡaḏ)
+  - 216.1 U0507. The covenant with Levi, the covenant of the priesthood, and its purity
+    - 216.1.1 U0026. The covenant of peace and of perpetual priesthood (named, not placed: disputed; see 29.2 (U0026))
+  - 216.2 U0508. Marriage as covenant, with YHWH as witness
+- 217 U0509. The justice of God questioned and answered
+  - 217.1 U0487. The distinction between righteous and wicked (see 102.2 (U0487))
+- 218 U0510. The messenger sent before YHWH
+  - 218.1 U0511. Elijah before the day; the turning of hearts
+- 219 U0512. YHWH's unchangeableness
+- 220 U0515. Confession and the covenant of obedience
+  - 220.1 U0394. Confession of sin, the people's and the fathers', with God righteous, and prayer heard (named, not placed: disputed; see 224.3 (U0394))
+  - 220.2 U0524. The firm pledge under curse and oath to walk in God's law (named, not placed: disputed; see 227 (U0524))
+- 221 U0516. Opposition to the work, and its overturning
+- 222 U0517. Servants of God, and slaves of kings in the land
+- 223 U0518. God remembers: his word, his servant for good, the wicked against them
+  - 223.1 U0023. YHWH remembers his covenant (named, not placed: disputed; see 224.1 (U0023))
+- 224 U0519. God who keeps covenant and steadfast love, and remembers his covenant
+  - 224.1 U0023. YHWH remembers his covenant
+    - 224.1.1 U0024. The covenant kept, broken and remembered
+      - 224.1.1.1 U0301. Exile: removal from YHWH's presence and from the land («גָּלֹה יִגְלֶה מֵעַל אַדְמָתוֹ»; «הֵסִיר ... מֵעַל פָּנָיו») (named, not placed: judged by one member only; see 192.1.4.2 (U0301))
+      - 224.1.1.2 U0307. Rejecting the Torah of YHWH («עַל־מָאֳסָם אֶת־תּוֹרַת יְהוָה וְחֻקָּיו לֹא שָׁמָרוּ») (named, not placed: judged by one member only; see 436.13 (U0307))
+      - 224.1.1.3 U0338. The curse written in the law of Moses carried out, and the restoration set after it («הָאָלָה וְהַשְּׁבֻעָה אֲשֶׁר כְּתוּבָה בְּתוֹרַת מֹשֶׁה») (named, not placed: disputed; see 144 (U0338))
+  - 224.2 U0159. Scattering among the nations and gathering home: exile, return and the new exodus (see 145.1 (U0159))
+  - 224.3 U0394. Confession of sin, the people's and the fathers', with God righteous, and prayer heard
+  - 224.4 U0408. The new and everlasting covenant (named, not placed: disputed; see 436.16 (U0408))
+- 225 U0520. Prayer to God who hears and gives
+  - 225.1 U0186. The cry to YHWH from distress, and his answer (named, not placed: disputed; see 79 (U0186))
+  - 225.2 U0432. "Hear in heaven and forgive": prayer toward this place (see 39.13 (U0432))
+  - 225.3 U0521. The prayer of faith (named, not placed: disputed; see 229 (U0521))
+  - 225.4 U0726. Unceasing prayer for one another, with thanksgiving (ἀδιαλείπτως προσεύχεσθε; ἐν παντὶ τῇ προσευχῇ καὶ τῇ δεήσει μετ’ εὐχαριστίας) (named, not placed: disputed; see 320 (U0726))
+- 226 U0522. The mercy of God, and mercy shown
+  - 226.1 U0052. The name proclaimed: merciful and gracious, slow to anger, abundant in lovingkindness and truth, forgiving, and by no means clearing the guilty (see 18.1 (U0052))
+  - 226.2 U0185. YHWH relents of the evil (נחם על הרעה) (named, not placed: disputed; see 39.6 (U0185))
+  - 226.3 U0279. YHWH's compassion (רחם) on his people: withdrawn, restored, and his grief (named, not placed: disputed; see 18.1.3 (U0279))
+  - 226.4 U0418. YHWH's steadfast love (hesed) that does not end (named, not placed: disputed; see 18.1.4.1.3 (U0418))
+  - 226.5 U0655. Mercy (ἔλεος): received from the Lord, awaited and shown (named, not placed: disputed; see 286 (U0655))
+  - 226.6 U0847. The compassion of Jesus (σπλαγχνίζομαι)
+- 227 U0524. The firm pledge under curse and oath to walk in God's law
+  - 227.1 U0114. The sabbath: remembered and hallowed, a sign between YHWH and Israel, profaned or kept (see 50.1 (U0114))
+  - 227.2 U0525. Not forsaking the house of God
+- 228 U0534. Hearing the word of God, with understanding, and doing it
+  - 228.1 U0098. The torah of YHWH: the law of God, good and perfect, given to be done
+    - 228.1.1 U0067. "Thou shalt love thy neighbour as thyself" (see 47.3 (U0067))
+    - 228.1.2 U0514. The law of God as the wisdom of God (named, not placed: disputed; see 56.1.2.3 (U0514))
+    - 228.1.3 U0535. One Lawgiver and Judge
+- 229 U0521. The prayer of faith
+- 230 U0526. Complete and lacking nothing
+- 231 U0527. The double-souled man
+- 232 U0532. Desire (ἐπιθυμία), sin and corruption
+- 233 U0533. The Father of lights and his good gifts
+- 234 U0538. Friend of God
+- 235 U0539. Pure religion
+- 236 U0542. The coming of the Lord Jesus: his parousia, revelation and appearing, and the day of the Lord
+  - 236.1 U0377. The resurrection of the dead: death swallowed up, and Jesus raised
+    - 236.1.1 U0725. Death as sleep (οἱ κοιμώμενοι, "those who sleep") (named, not placed: judged by one member only; see 319 (U0725))
+    - 236.1.2 U0695. Christ the firstfruits (ἀπαρχή) of them that are asleep
+    - 236.1.3 U0696. The tent and the building from God: the mortal swallowed up of life (named, not placed: disputed; see 349 (U0696))
+    - 236.1.4 U0840. God raised Jesus from the dead (ὁ θεὸς ἀνέστησεν; ἤγειρεν ἐκ νεκρῶν)
+  - 236.2 U0595. Hope: the hope of the Lord's appearing and of glory (named, not placed: disputed; see 314.2 (U0595))
+  - 236.3 U0694. Found blameless and holy at the Lord's coming (see 47.7 (U0694))
+  - 236.4 U0697. Gathered to the Lord, and with him for ever
+  - 236.5 U0698. Sons of light: once darkness, now light in the Lord (named, not placed: disputed; see 157.1 (U0698))
+  - 236.6 U0699. Watchfulness (γρηγορέω) for the coming of the Lord
+- 237 U0544. The chosen in the dispersion: God's people as sojourners among the nations
+- 238 U0545. Boasting: in the Lord, in the cross and in weakness, against boasting in the flesh
+  - 238.1 U0252. Human plans and YHWH's counsel that stands
+    - 238.1.1 U0199. YHWH rules the counsels and the events of men (named, not placed: disputed; see 62.6 (U0199))
+    - 238.1.2 U0253. The lot that falls on the one at fault
+    - 238.1.3 U0350. Plotting against YHWH
+- 239 U0546. The righteousness of God in James
+- 240 U0553. The lost sought and found; the wanderer turned back
+- 241 U0562. The endurance of the prophets and Job
+- 242 U0548. The kingdom of God, the kingdom of heaven, the kingdom of God and of Christ
+  - 242.1 U0389. The everlasting kingdom (named, not placed: disputed; see 168 (U0389))
+  - 242.2 U0473. "Yet once more I will shake the heavens and the earth": the shaking and the kingdom that cannot be shaken (named, not placed: judged by one member only; see 195 (U0473))
+  - 242.3 U0541. The devil, Satan, the adversary, and his rule against God's
+    - 242.3.1 U0612. The ungodly who have slipped in: false prophets, false teachers and false apostles
+      - 242.3.1.1 U0613. Grace turned to licence
+      - 242.3.1.2 U0614. Dreamers who defile the flesh, reject lordship and revile glorious ones
+      - 242.3.1.3 U0615. Shepherds who feed themselves (see 176.5 (U0615))
+      - 242.3.1.4 U0616. Promise without fruit
+      - 242.3.1.5 U0617. Grumbling
+      - 242.3.1.6 U0618. Partiality for gain
+      - 242.3.1.7 U0619. Natural men without the Spirit (see 152.4.6.1 (U0619))
+      - 242.3.1.8 U0620. The way of Cain, the error of Balaam, the gainsaying of Korah
+        - 242.3.1.8.1 U0723. The way of Balaam
+      - 242.3.1.9 U0634. Judgment written of beforehand
+        - 242.3.1.9.1 U0063. The oath, the forty years and the death of the unbelieving generation (see 4.2 (U0063))
+        - 242.3.1.9.2 U0620. The way of Cain, the error of Balaam, the gainsaying of Korah (see 242.3.1.8 (U0620))
+        - 242.3.1.9.3 U0635. The angels who sinned, kept for judgment
+        - 242.3.1.9.4 U0636. Sodom as an example of eternal fire
+      - 242.3.1.10 U0637. Darkness kept for ever
+      - 242.3.1.11 U0722. Denying the Master that bought them
+      - 242.3.1.12 U0723. The way of Balaam (see 242.3.1.8.1 (U0723))
+      - 242.3.1.13 U0894. For the sake of shameful gain (αἰσχροῦ κέρδους χάριν) (named, not placed: judged by one member only; see 410.1.5 (U0894))
+    - 242.3.2 U0639. The defeat of the devil and the freeing from the fear of death (named, not placed: disputed; see 250.3 (U0639))
+    - 242.3.3 U0724. The mind (νόημα) hardened, blinded and corrupted, or brought into captivity to the obedience of Christ
+      - 242.3.3.1 U0355. Hardening and its reversal (named, not placed: disputed; see 151 (U0355))
+      - 242.3.3.2 U0838. Hardening of heart: those who see and do not perceive, who hear and do not understand, as Isaiah foretold (named, not placed: disputed; see 157.2 (U0838))
+  - 242.4 U0531. Greatness as service: receiving the kingdom as a child, the least as the greatest, the first last
+  - 242.5 U0549. Eating and drinking in the kingdom of God (named, not placed: disputed; see 243 (U0549))
+  - 242.6 U0555. Repentance (μετάνοια) and turning, with the fruit it bears
+    - 242.6.1 U0744. The Lord is patient (μακροθυμεῖ), not willing that any perish but that all come to repentance
+  - 242.7 U0576. Hidden from them, and given to understand
+    - 242.7.1 U0838. Hardening of heart: those who see and do not perceive, who hear and do not understand, as Isaiah foretold (named, not placed: disputed; see 157.2 (U0838))
+    - 242.7.2 U0870. Remembering and understanding after the glorification (ἐμνήσθησαν) (named, not placed: disputed; see 248.7 (U0870))
+    - 242.7.3 U0849. The mystery of the kingdom (τὸ μυστήριον τῆς βασιλείας τοῦ θεοῦ): the hidden made manifest (named, not placed: disputed; see 242.14 (U0849))
+  - 242.8 U0577. Israel first, and light to all the nations
+    - 242.8.1 U0578. Witness to Jesus
+      - 242.8.1.1 U0711. The apostles' eyewitness testimony and the commandment of the Lord through them (named, not placed: disputed; see 149.6 (U0711))
+      - 242.8.1.2 U0839. Testimony to them (εἰς μαρτύριον αὐτοῖς) (named, not placed: disputed; see 387 (U0839))
+      - 242.8.1.3 U0840. God raised Jesus from the dead (ὁ θεὸς ἀνέστησεν; ἤγειρεν ἐκ νεκρῶν) (see 236.1.4 (U0840))
+      - 242.8.1.4 U0841. The good confession (ἡ καλὴ ὁμολογία) (see 149.5.1.3 (U0841))
+    - 242.8.2 U0673. The impartiality of God (πρόσωπον οὐ λαμβάνει): no distinction, Gentile hearts cleansed by faith
+  - 242.9 U0714. Counted worthy of the kingdom of God and of the calling
+  - 242.10 U0825. He delivered us out of the authority of darkness and removed us into the kingdom of the Son of his love (ἐρρύσατο ἡμᾶς ἐκ τῆς ἐξουσίας τοῦ σκότους καὶ μετέστησεν εἰς τὴν βασιλείαν τοῦ υἱοῦ τῆς ἀγάπης αὐτοῦ) (named, not placed: disputed; see 374 (U0825))
+  - 242.11 U0823. Except your righteousness shall exceed the righteousness of the scribes (ἐὰν μὴ περισσεύσῃ ὑμῶν ἡ δικαιοσύνη); he that doeth the will of my Father (ὁ ποιῶν τὸ θέλημα τοῦ πατρός μου)
+    - 242.11.1 U0530. Wealth as a rival master, and treasure in heaven
+    - 242.11.2 U0581. Hypocrisy: the leaven of the Pharisees, righteousness done to be seen
+    - 242.11.3 U0592. The will of God
+    - 242.11.4 U0653. Brothers: the believers as one family of God
+      - 242.11.4.1 U0791. Not now as a servant, but above a servant, a brother beloved (οὐκέτι ὡς δοῦλον ἀλλὰ ὑπὲρ δοῦλον, ἀδελφὸν ἀγαπητόν)
+      - 242.11.4.2 U0857. Honour (τιμή)
+    - 242.11.5 U0824. I will have mercy, and not sacrifice (Ἔλεος θέλω καὶ οὐ θυσίαν)
+  - 242.12 U0826. I will put my Spirit upon him (θήσω τὸ πνεῦμά μου ἐπ’ αὐτόν) (see 152.5 (U0826))
+  - 242.13 U0827. On this rock I will build my assembly (ἐπὶ ταύτῃ τῇ πέτρᾳ οἰκοδομήσω μου τὴν ἐκκλησίαν); the keys of the kingdom
+  - 242.14 U0849. The mystery of the kingdom (τὸ μυστήριον τῆς βασιλείας τοῦ θεοῦ): the hidden made manifest
+  - 242.15 U0912. The kingdom of Christ (ἡ βασιλεία αὐτοῦ) (named, not placed: disputed; see 40.10 (U0912))
+- 243 U0549. Eating and drinking in the kingdom of God
+- 244 U0550. Salvation from God, and God our Saviour
+  - 244.1 U0551. Faith (πίστις), believing (πιστεύω), and unbelief
+    - 244.1.1 U0028. Faith counted as righteousness, and obedience
+    - 244.1.2 U0358. The righteous lives by his faithfulness (named, not placed: disputed; see 41.5 (U0358))
+    - 244.1.3 U0360. Unbelief toward YHWH's deed and word (named, not placed: judged by one member only; see 41.6 (U0360))
+    - 244.1.4 U0552. Justified: declared righteous by God
+      - 244.1.4.1 U0662. Justification: righteousness reckoned by faith, apart from works of law (named, not placed: disputed; see 290 (U0662))
+    - 244.1.5 U0626. The confession of Jesus as the Christ, the Son of God, come in flesh, and its denial
+      - 244.1.5.1 U0722. Denying the Master that bought them (see 242.3.1.11 (U0722))
+    - 244.1.6 U0647. The faith once delivered: what was received from the beginning, handed on and held (see 149.5.1 (U0647))
+    - 244.1.7 U0662. Justification: righteousness reckoned by faith, apart from works of law (named, not placed: disputed; see 290 (U0662))
+    - 244.1.8 U0704. The faith of the believers, growing and at work (named, not placed: disputed; see 314.3 (U0704))
+    - 244.1.9 U0830. O ye of little faith (ὀλιγόπιστοι); great is thy faith (named, not placed: disputed; see 380 (U0830))
+  - 244.2 U0553. The lost sought and found; the wanderer turned back (named, not placed: disputed; see 240 (U0553))
+  - 244.3 U0554. The forgiveness of sins (ἄφεσις ἁμαρτιῶν)
+    - 244.3.1 U0606. Christ's giving of himself for us and for our sins: the ransom, the blood of the covenant, redemption (named, not placed: disputed; see 311.1 (U0606))
+  - 244.4 U0594. The grace of God
+    - 244.4.1 U0214. Pride brought low and humility given grace: YHWH alone exalted (named, not placed: disputed; see 62.3.3 (U0214))
+    - 244.4.2 U0644. Grace and peace (and mercy) from God the Father and from the Lord Jesus Christ
+      - 244.4.2.1 U0655. Mercy (ἔλεος): received from the Lord, awaited and shown (named, not placed: disputed; see 286 (U0655))
+    - 244.4.3 U0613. Grace turned to licence (see 242.3.1.1 (U0613))
+    - 244.4.4 U0732. The grace of God given in the churches, and equality (ἡ χάρις τοῦ θεοῦ ἡ δεδομένη ἐν ταῖς ἐκκλησίαις; ἰσότης)
+    - 244.4.5 U0907. Grace given before eternal times (πρὸ χρόνων αἰωνίων) and manifested now (named, not placed: disputed; see 423 (U0907))
+  - 244.5 U0702. Salvation (σωτηρία) awaited: rescue from the coming wrath, and the Saviour from heaven
+  - 244.6 U0854. I received mercy (ἠλεήθην): mercy to the first of sinners
+  - 244.7 U0906. God our Saviour (ὁ σωτὴρ ἡμῶν θεός), and Christ Jesus our Saviour (named, not placed: disputed; see 425 (U0906))
+- 245 U0556. God's visitation of his people
+- 246 U0557. God's people by his mercy and promise, not by descent: Abraham's children and seed, and Israel's names given
+  - 246.1 U0645. The chosen (ἐκλεκτός) (named, not placed: disputed; see 281 (U0645))
+- 247 U0558. The plan of God and what must be (δεῖ)
+  - 247.1 U0561. Suffering, affliction and the testing of faith, and endurance (ὑπομονή)
+    - 247.1.1 U0562. The endurance of the prophets and Job (named, not placed: disputed; see 241 (U0562))
+    - 247.1.2 U0638. Overcoming and conquering
+    - 247.1.3 U0676. Persecution of those born according to the Spirit (διώκω) (named, not placed: disputed; see 298 (U0676))
+    - 247.1.4 U0715. God's comfort (παράκλησις) in affliction
+  - 247.2 U0559. The Scriptures of the prophets: spoken from God, written for those to whom the good news comes, and fulfilled in the Christ (named, not placed: disputed; see 248 (U0559))
+  - 247.3 U0560. The sufferings of the Christ and the glory after them
+    - 247.3.1 U0104. The stone rejected by the builders, set by YHWH at the head of the corner
+      - 247.3.1.1 U0357. The stone in Zion (named, not placed: disputed; see 41.3 (U0357))
+      - 247.3.1.2 U0872. The stone which the builders rejected is become the head of the corner (λίθον ὃν ἀπεδοκίμασαν οἱ οἰκοδομοῦντες, οὗτος ἐγενήθη εἰς κεφαλὴν γωνίας) (named, not placed: disputed; see 400 (U0872))
+    - 247.3.2 U0561. Suffering, affliction and the testing of faith, and endurance (ὑπομονή) (named, not placed: disputed; see 247.1 (U0561))
+    - 247.3.3 U0563. Suffering for doing good as calling and grace
+    - 247.3.4 U0788. The Son of Man is handed over (ὁ υἱὸς τοῦ ἀνθρώπου παραδίδοται); handing over (παραδίδωμι) (named, not placed: judged by one member only; see 248.6 (U0788))
+    - 247.3.5 U0864. The death of the Son on the cross (named, not placed: judged by one member only; see 397 (U0864))
+- 248 U0559. The Scriptures of the prophets: spoken from God, written for those to whom the good news comes, and fulfilled in the Christ
+  - 248.1 U0096. YHWH's anointed king of David's line: "his anointed", the son of David, the Christ
+    - 248.1.1 U0025. The covenant with David: YHWH's promise of a seed, a house and a throne for ever (named, not placed: disputed; see 436.4 (U0025))
+    - 248.1.2 U0097. A priest for ever after the order of Melchizedek
+      - 248.1.2.1 U0609. Once for all, against repetition
+    - 248.1.3 U0157. YHWH father to David's son (named, not placed: disputed; see 66.1 (U0157))
+    - 248.1.4 U0184. The Spirit of YHWH speaking by the anointed (see 59.1 (U0184))
+    - 248.1.5 U0234. Raising the fallen booth of David (named, not placed: disputed; see 100.1.5 (U0234))
+    - 248.1.6 U0343. The ruler from Bethlehem Ephrathah who shepherds in the strength of YHWH (named, not placed: disputed; see 146.1 (U0343))
+    - 248.1.7 U0322. The salvation of YHWH's anointed («לְיֵשַׁע אֶת־מְשִׁיחֶךָ») (see 182.3.7.1 (U0322))
+    - 248.1.8 U0457. Yahweh's chosen servant and signet (named, not placed: judged by one member only; see 190.2 (U0457))
+    - 248.1.9 U0466. The Branch, my servant (named, not placed: disputed; see 436.4.11 (U0466))
+    - 248.1.10 U0482. The king who comes (named, not placed: disputed; see 199 (U0482))
+    - 248.1.11 U0590. Christ seated at the right hand of God, exalted above every power (named, not placed: disputed; see 250.1 (U0590))
+  - 248.2 U0560. The sufferings of the Christ and the glory after them (see 247.3 (U0560))
+  - 248.3 U0785. Emmanuel, God with us (Ἐμμανουήλ, μεθ’ ἡμῶν ὁ θεός)
+  - 248.4 U0786. Out of Egypt have I called my son (Ἐξ Αἰγύπτου ἐκάλεσα τὸν υἱόν μου): Jesus as Israel
+  - 248.5 U0787. My servant (ὁ παῖς μου), who took our weaknesses and will proclaim justice to the nations
+  - 248.6 U0788. The Son of Man is handed over (ὁ υἱὸς τοῦ ἀνθρώπου παραδίδοται); handing over (παραδίδωμι)
+  - 248.7 U0870. Remembering and understanding after the glorification (ἐμνήσθησαν)
+- 249 U0564. His departure (ἔξοδος) to be fulfilled in Jerusalem; the taking up
+- 250 U0565. The Son of God: the Father and the Son
+  - 250.1 U0590. Christ seated at the right hand of God, exalted above every power
+    - 250.1.1 U0217. The judgement of God, and of Christ, according to works
+      - 250.1.1.1 U0166. Vengeance belongs to YHWH: his judging and repaying (see 3.1.2 (U0166))
+      - 250.1.1.2 U0259. Sowing and reaping before God
+      - 250.1.1.3 U0318. The wrath of YHWH, before which no one can stand («לִפְנֵי זַעְמוֹ מִי יַעֲמוֹד») (named, not placed: disputed; see 131 (U0318))
+      - 250.1.1.4 U0535. One Lawgiver and Judge (named, not placed: disputed; see 228.1.3 (U0535))
+      - 250.1.1.5 U0633. Judgment left to the Lord
+      - 250.1.1.6 U0634. Judgment written of beforehand (see 242.3.1.9 (U0634))
+      - 250.1.1.7 U0635. The angels who sinned, kept for judgment (see 242.3.1.9.3 (U0635))
+      - 250.1.1.8 U0636. Sodom as an example of eternal fire (see 242.3.1.9.4 (U0636))
+      - 250.1.1.9 U0637. Darkness kept for ever (see 242.3.1.10 (U0637))
+      - 250.1.1.10 U0699. Watchfulness (γρηγορέω) for the coming of the Lord (see 236.6 (U0699))
+      - 250.1.1.11 U0700. The measure of sins filled before judgement
+      - 250.1.1.12 U0701. Eternal destruction from the face of the Lord (named, not placed: disputed; see 323 (U0701))
+    - 250.1.2 U0739. One God the Father and one Lord Jesus Christ (εἷς θεὸς ὁ πατήρ ... καὶ εἷς κύριος Ἰησοῦς Χριστός); every tongue confesses that Jesus Christ is Lord, to the glory of God the Father (named, not placed: disputed; see 364.1 (U0739))
+    - 250.1.3 U0868. Jesus the servant (ὁ παῖς) of God
+  - 250.2 U0675. The Father who sent the Son (and the Spirit of his Son)
+  - 250.3 U0639. The defeat of the devil and the freeing from the fear of death
+  - 250.4 U0712. The beloved Son, named by the Father (see 149.6.1 (U0712))
+  - 250.5 U0815. Who is the image of the invisible God (ὅς ἐστιν εἰκὼν τοῦ θεοῦ τοῦ ἀοράτου) (named, not placed: disputed; see 371 (U0815))
+  - 250.6 U0786. Out of Egypt have I called my son (Ἐξ Αἰγύπτου ἐκάλεσα τὸν υἱόν μου): Jesus as Israel (see 248.4 (U0786))
+  - 250.7 U0834. The Son makes the unseen Father known; he that has seen the Son has seen the Father (named, not placed: disputed; see 383.1 (U0834))
+  - 250.8 U0851. I and the Father are one (ἐγὼ καὶ ὁ πατὴρ ἕν ἐσμεν); the Father is in me and I in the Father
+    - 250.8.1 U0852. That they may be one (ἵνα ὦσιν ἕν)
+- 251 U0566. "Today" (σήμερον) of salvation and fulfilment
+- 252 U0567. Peace (εἰρήνη) from God and the Lord of peace
+- 253 U0568. Glorifying God at his works
+- 254 U0569. The temple: God's house and house of prayer, judged, and the temple not made with hands
+- 255 U0570. Jerusalem: the city that kills the prophets, its visitation and its desolation
+- 256 U0571. The prophets sent and rejected, killed by their own people
+  - 256.1 U0572. "This generation" (ἡ γενεὰ αὕτη) under judgement
+  - 256.2 U0838. Hardening of heart: those who see and do not perceive, who hear and do not understand, as Isaiah foretold (see 157.2 (U0838))
+  - 256.3 U0872. The stone which the builders rejected is become the head of the corner (λίθον ὃν ἀπεδοκίμασαν οἱ οἰκοδομοῦντες, οὗτος ἐγενήθη εἰς κεφαλὴν γωνίας) (named, not placed: disputed; see 400 (U0872))
+  - 256.4 U0873. The prophet like Moses (προφήτην ... ὡς ἐμέ) (named, not placed: disputed; see 402 (U0873))
+- 257 U0573. The sign given and the sign refused
+  - 257.1 U0289. The three days and nights in the fish: the sign of Jonah («שְׁלֹשָׁה יָמִים וּשְׁלֹשָׁה לֵילוֹת») (named, not placed: disputed; see 114.1 (U0289))
+- 258 U0574. The authority of Jesus
+  - 258.1 U0827. On this rock I will build my assembly (ἐπὶ ταύτῃ τῇ πέτρᾳ οἰκοδομήσω μου τὴν ἐκκλησίαν); the keys of the kingdom (see 242.13 (U0827))
+- 259 U0579. The righteous one condemned and declared innocent
+- 260 U0580. Eternal life: life in the age to come, possessed now, promised and inherited
+  - 260.1 U0836. Living water (ὕδωρ ζῶν) (see 152.6 (U0836))
+  - 260.2 U0837. The bread (ὁ ἄρτος): the loaves Jesus gives, and the bread of life that is his flesh, his body
+- 261 U0582. The breaking of the bread
+- 262 U0584. The calling of God: his choosing and calling, by his purpose according to election
+  - 262.1 U0544. The chosen in the dispersion: God's people as sojourners among the nations (named, not placed: disputed; see 237 (U0544))
+  - 262.2 U0557. God's people by his mercy and promise, not by descent: Abraham's children and seed, and Israel's names given (named, not placed: disputed; see 246 (U0557))
+  - 262.3 U0645. The chosen (ἐκλεκτός) (named, not placed: judged by one member only; see 281 (U0645))
+  - 262.4 U0713. The faithfulness of God (πιστὸς ὁ θεός)
+  - 262.5 U0714. Counted worthy of the kingdom of God and of the calling (see 242.9 (U0714))
+  - 262.6 U0773. Adoption as sons (υἱοθεσία): children and heirs of God (see 152.4.9 (U0773))
+  - 262.7 U0775. Holy and without blame before him (ἁγίους καὶ ἀμώμους κατενώπιον αὐτοῦ): presented complete in Christ
+    - 262.7.1 U0694. Found blameless and holy at the Lord's coming (named, not placed: disputed; see 47.7 (U0694))
+    - 262.7.2 U0776. Children of God unblemished (ἄμωμα) in the midst of a generation crooked and perverted (τέκνα θεοῦ ἄμωμα μέσον γενεᾶς σκολιᾶς καὶ διεστραμμένης)
+  - 262.8 U0862. The elect (οἱ ἐκλεκτοί) (named, not placed: disputed; see 26.7.1 (U0862))
+- 263 U0586. Subjection in the orders God has set, for the Lord's sake
+  - 263.1 U0784. There is no power but of God (οὐ γὰρ ἔστιν ἐξουσία εἰ μὴ ὑπὸ θεοῦ) (named, not placed: disputed; see 358 (U0784))
+- 264 U0587. Christ as example and sin-bearer: the Servant of Isaiah 53
+- 265 U0588. The shepherd and the sheep: the good shepherd, the chief shepherd and overseer of souls
+  - 265.1 U0329. Sheep scattered on the mountains with no one to gather them («נָפֹשׁוּ עַמְּךָ עַל־הֶהָרִים וְאֵין מְקַבֵּץ») (see 176.3 (U0329))
+  - 265.2 U0847. The compassion of Jesus (σπλαγχνίζομαι) (see 226.6 (U0847))
+- 266 U0589. Christ as the LORD of Isaiah 8
+- 267 U0591. Baptism as antitype of the flood
+- 268 U0596. Fellowship with the Father, with his Son and with one another
+  - 268.1 U0597. Joy made full: joy over children walking in the truth
+- 269 U0601. The tests by which we know
+- 270 U0602. Abiding
+  - 270.1 U0848. The true vine (ἡ ἄμπελος ἡ ἀληθινή)
+- 271 U0603. Sin: its confession, forgiveness and cleansing, slavery to sin and the sin that remains
+  - 271.1 U0100. Confession of sin and YHWH's forgiveness: "I will confess my transgressions unto YHWH"
+    - 271.1.1 U0315. YHWH's pardon by his name, and his oath to the fathers («מִי־אֵל כָּמוֹךָ נֹשֵׂא עָוֺן וְעֹבֵר עַל־פֶּשַׁע») (named, not placed: judged by one member only; see 18.1.4 (U0315))
+    - 271.1.2 U0394. Confession of sin, the people's and the fathers', with God righteous, and prayer heard (named, not placed: disputed; see 224.3 (U0394))
+  - 271.2 U0554. The forgiveness of sins (ἄφεσις ἁμαρτιῶν) (named, not placed: disputed; see 244.3 (U0554))
+  - 271.3 U0604. Sin unto death and sin not unto death
+  - 271.4 U0605. Cleansing of the conscience from sins
+- 272 U0610. The world
+  - 272.1 U0537. Friendship with the world
+- 273 U0611. The last hour, the last days, and the opponents foretold for them
+  - 273.1 U0612. The ungodly who have slipped in: false prophets, false teachers and false apostles (named, not placed: disputed; see 242.3.1 (U0612))
+- 274 U0621. The anointing from the Holy One: taught by God
+- 275 U0629. Origin and belonging: being of God, of the truth, of the world, of the devil
+  - 275.1 U0536. Begotten of God: new birth, birth from above, and the children of God (see 149.3 (U0536))
+  - 275.2 U0630. Imitation of the good
+    - 275.2.1 U0716. Imitation (μιμηταί): of God, of Christ and of the apostle (named, not placed: disputed; see 315 (U0716))
+- 276 U0631. Doing righteousness, as he is righteous
+- 277 U0632. Boldness before him
+- 278 U0640. The truth, and the lie
+  - 278.1 U0077. Other gods and idols: "thou shalt have no other gods before me"; forsaking YHWH for vanities; the true God and the idols
+    - 278.1.1 U0162. YHWH a jealous God, a consuming fire (named, not placed: disputed; see 68 (U0162))
+    - 278.1.2 U0163. No image: YHWH heard, not seen (named, not placed: disputed; see 69 (U0163))
+    - 278.1.3 U0161. Turning (šûḇ): turning back to YHWH from the evil way, and YHWH's turning in answer (see 111.2 (U0161))
+    - 278.1.4 U0305. The covenant as marriage: YHWH the husband of his people, and her harlotry («אִישִׁי»; «וְאֵרַשְׂתִּיךְ לִי לְעוֹלָם»)
+      - 278.1.4.1 U0013. The covenant (בְּרִית): made by YHWH, kept by him, transgressed and renewed (named, not placed: disputed; see 436 (U0013))
+      - 278.1.4.2 U0306. Harlotry as unfaithfulness to YHWH («כִּי־זָנֹה תִזְנֶה הָאָרֶץ מֵאַחֲרֵי יְהוָה»; «אֶתְנַן זוֹנָה») (see 147.1 (U0306))
+    - 278.1.5 U0306. Harlotry as unfaithfulness to YHWH («כִּי־זָנֹה תִזְנֶה הָאָרֶץ מֵאַחֲרֵי יְהוָה»; «אֶתְנַן זוֹנָה») (see 147.1 (U0306))
+    - 278.1.6 U0399. Idols and abominations: the idols in the heart and the abominations of the nations (named, not placed: disputed; see 177 (U0399))
+    - 278.1.7 U0400. The sin of Jeroboam, "which he sinned and which he made Israel sin" (named, not placed: disputed; see 186 (U0400))
+    - 278.1.8 U0401. YHWH or Baal: "If YHWH is God, go after him" (see 62.7 (U0401))
+    - 278.1.9 U0402. The high places: worship outside the place YHWH chose
+    - 278.1.10 U0403. Inquiring of YHWH or of other gods (see 62.9 (U0403))
+  - 278.2 U0593. Love of one another: brotherly love
+    - 278.2.1 U0067. "Thou shalt love thy neighbour as thyself" (named, not placed: disputed; see 47.3 (U0067))
+  - 278.3 U0641. Walking in the truth (named, not placed: disputed; see 279 (U0641))
+  - 278.4 U0642. Fellow workers for the truth
+  - 278.5 U0897. They will advance further into ungodliness (ἐπὶ πλεῖον γὰρ προκόψουσιν ἀσεβείας), but they will not advance further
+- 279 U0641. Walking in the truth
+  - 279.1 U0597. Joy made full: joy over children walking in the truth (see 268.1 (U0597))
+- 280 U0643. Receiving those who go out, and partnership in their work
+  - 280.1 U0642. Fellow workers for the truth (see 278.4 (U0642))
+- 281 U0645. The chosen (ἐκλεκτός)
+- 282 U0646. Labour that may be in vain, and its full reward
+- 283 U0649. Witness borne to a man's walk, and the true testimony (μαρτυρία)
+- 284 U0651. Love of the first place (φιλοπρωτεύω)
+  - 284.1 U0652. Expulsion from the assembly
+- 285 U0654. Keeping and being kept (τηρέω)
+- 286 U0655. Mercy (ἔλεος): received from the Lord, awaited and shown
+  - 286.1 U0644. Grace and peace (and mercy) from God the Father and from the Lord Jesus Christ (named, not placed: disputed; see 244.4.2 (U0644))
+  - 286.2 U0656. Snatching from the fire
+  - 286.3 U0657. Hatred of the garment spotted by the flesh
+- 287 U0659. God the only Saviour, able to keep and to present blameless
+- 288 U0623. Flesh against Spirit
+  - 288.1 U0624. The fruit of the Spirit and the works of the flesh
+- 289 U0627. Sonship to God
+  - 289.1 U0089. God's discipline: "whom YHWH loves he reproves" (see 105.1.1 (U0089))
+  - 289.2 U0536. Begotten of God: new birth, birth from above, and the children of God (named, not placed: disputed; see 149.3 (U0536))
+  - 289.3 U0547. The inheritance (κληρονομία) and the heirs according to promise (see 152.4.2 (U0547))
+  - 289.4 U0628. The sons whom the Son brings to glory: his brothers and the house of God
+  - 289.5 U0773. Adoption as sons (υἱοθεσία): children and heirs of God (named, not placed: disputed; see 152.4.9 (U0773))
+- 290 U0662. Justification: righteousness reckoned by faith, apart from works of law
+  - 290.1 U0028. Faith counted as righteousness, and obedience (named, not placed: disputed; see 244.1.1 (U0028))
+- 291 U0663. The law (ὁ νόμος): its purpose, its period, its weakness and its fulfilment
+  - 291.1 U0067. "Thou shalt love thy neighbour as thyself" (see 47.3 (U0067))
+  - 291.2 U0664. Works of the law (ἔργα νόμου)
+  - 291.3 U0778. A shadow of things to come, but the body is Christ's (σκιὰ τῶν μελλόντων, τὸ δὲ σῶμα τοῦ Χριστοῦ) (named, not placed: disputed; see 370 (U0778))
+  - 291.4 U0883. The law is good, if a man use it lawfully (καλὸς ὁ νόμος ἐάν τις αὐτῷ νομίμως χρῆται) (named, not placed: disputed; see 410.1.2 (U0883))
+- 292 U0665. Curse and blessing (κατάρα, εὐλογία)
+  - 292.1 U0017. The families of the earth blessed in the chosen, and the nations turning to YHWH (named, not placed: disputed; see 4.1.2 (U0017))
+  - 292.2 U0144. Accursed of God, hanged on a tree (named, not placed: disputed; see 56.2 (U0144))
+- 293 U0666. The cross and crucifixion with Christ (ὁ σταυρός)
+- 294 U0667. In Christ: union with Christ, the sphere of God's act and of the believer's life
+  - 294.1 U0804. Buried with him, raised with him, made alive with him, seated with him (συνετάφημεν ... συνηγέρθητε ... συνεζωοποίησεν ... συνεκάθισεν); if we died with him we shall live with him, if we endure we shall reign with him (named, not placed: disputed; see 40.10.1 (U0804))
+  - 294.2 U0791. Not now as a servant, but above a servant, a brother beloved (οὐκέτι ὡς δοῦλον ἀλλὰ ὑπὲρ δοῦλον, ἀδελφὸν ἀγαπητόν) (see 242.11.4.1 (U0791))
+- 295 U0669. Freedom and slavery (ἐλευθερία, δουλεία)
+  - 295.1 U0670. The elements of the world and the beings that are not gods
+- 296 U0671. Circumcision displaced in Christ (περιτομή)
+- 297 U0674. The periods of God's dealing: before faith, under the law, the fullness of time
+- 298 U0676. Persecution of those born according to the Spirit (διώκω)
+- 299 U0677. New creation (καινὴ κτίσις) in Christ
+- 300 U0678. Birth, and the formation of Christ in believers (ὠδίνω)
+- 301 U0679. Zeal for the traditions of the fathers, which persecuted the church (ζηλωτής)
+- 302 U0680. God who speaks: in the prophets, in the Son, in Scripture today, from heaven
+  - 302.1 U0285. The word of YHWH to and by his prophets («וַיְהִי דְּבַר־יְהוָה אֶל־יוֹנָה»; «אֲדֹנָי יְהוִה דִּבֶּר מִי לֹא יִנָּבֵא») (named, not placed: disputed; see 113 (U0285))
+  - 302.2 U0559. The Scriptures of the prophets: spoken from God, written for those to whom the good news comes, and fulfilled in the Christ (named, not placed: disputed; see 248 (U0559))
+  - 302.3 U0681. "Today": the time in which God's voice is heard (σήμερον) (see 45.1 (U0681))
+- 303 U0682. Perfection: being brought by God to the appointed end (τελειόω)
+- 304 U0683. The true tent and its copy and shadow (ἡ σκηνὴ ἡ ἀληθινή)
+  - 304.1 U0778. A shadow of things to come, but the body is Christ's (σκιὰ τῶν μελλόντων, τὸ δὲ σῶμα τοῦ Χριστοῦ) (named, not placed: disputed; see 370 (U0778))
+- 305 U0684. Drawing near to God with confidence through the way Jesus opened (προσέρχομαι)
+- 306 U0685. God's rest and the sabbath rest that remains (κατάπαυσις)
+  - 306.1 U0004. The seventh day: God's rest (named, not placed: disputed; see 150.1.3 (U0004))
+- 307 U0686. The world and the good things to come (ἡ οἰκουμένη ἡ μέλλουσα)
+  - 307.1 U0687. The city God has prepared: the heavenly and new Jerusalem (see 150.3.1 (U0687))
+- 308 U0688. Holding fast the confession and the hope to the end (κατέχειν)
+  - 308.1 U0561. Suffering, affliction and the testing of faith, and endurance (ὑπομονή) (see 247.1 (U0561))
+- 309 U0689. Hope: the better hope that enters within the veil (ἐλπίς)
+  - 309.1 U0595. Hope: the hope of the Lord's appearing and of glory (named, not placed: disputed; see 314.2 (U0595))
+- 310 U0690. The reproach of Christ, borne without the camp (ὁ ὀνειδισμὸς τοῦ Χριστοῦ)
+- 311 U0691. Acceptable service of God: the sacrifices that please him
+  - 311.1 U0606. Christ's giving of himself for us and for our sins: the ransom, the blood of the covenant, redemption
+    - 311.1.1 U0607. The advocate with the Father and the atoning sacrifice
+    - 311.1.2 U0608. Blood: of the sacrifices, of the covenant, and Christ's own blood (named, not placed: disputed; see 436.16.8 (U0608))
+    - 311.1.3 U0609. Once for all, against repetition (see 248.1.2.1 (U0609))
+  - 311.2 U0900. I am now ready to be offered (ἤδη σπένδομαι), and the time of my departure (ἀνάλυσις) is at hand (named, not placed: judged by one member only; see 315.1 (U0900))
+- 312 U0692. The angels as servants, below the Son (οἱ ἄγγελοι)
+- 313 U0693. The better things that God gives in the Son (κρείττων)
+- 314 U0703. Faith, love and hope
+  - 314.1 U0593. Love of one another: brotherly love (see 278.2 (U0593))
+  - 314.2 U0595. Hope: the hope of the Lord's appearing and of glory
+  - 314.3 U0704. The faith of the believers, growing and at work
+  - 314.4 U0705. Love (ἀγάπη) (named, not placed: disputed; see 324 (U0705))
+- 315 U0716. Imitation (μιμηταί): of God, of Christ and of the apostle
+  - 315.1 U0900. I am now ready to be offered (ἤδη σπένδομαι), and the time of my departure (ἀνάλυσις) is at hand
+- 316 U0717. Pleasing God, not men
+- 317 U0718. Walking worthily: of God, of the calling and of the Lord
+  - 317.1 U0585. Good conduct before outsiders: above reproach, so that the word of God be not blasphemed
+  - 317.2 U0719. Walking in order: working with one's own hands and eating one's own bread
+    - 317.2.1 U0720. Withdrawal from a brother who walks in disorder, and admonition of him as a brother
+  - 317.3 U0796. Live as citizens worthy of the gospel of Christ (ἀξίως τοῦ εὐαγγελίου τοῦ Χριστοῦ πολιτεύεσθε), for the state to which we belong is in the heavens (ἡμῶν γὰρ τὸ πολίτευμα ἐν οὐρανοῖς ὑπάρχει)
+- 318 U0721. Testing and approval (δοκιμάζω, δόκιμος)
+  - 318.1 U0106. YHWH sees, searches, tests and weighs the heart (named, not placed: disputed; see 46 (U0106))
+- 319 U0725. Death as sleep (οἱ κοιμώμενοι, "those who sleep")
+- 320 U0726. Unceasing prayer for one another, with thanksgiving (ἀδιαλείπτως προσεύχεσθε; ἐν παντὶ τῇ προσευχῇ καὶ τῇ δεήσει μετ’ εὐχαριστίας)
+  - 320.1 U0818. Giving thanks to God the Father (εὐχαριστοῦντες τῷ θεῷ πατρί) (named, not placed: disputed; see 373 (U0818))
+- 321 U0727. Joy; "rejoice in the Lord always" (χαίρετε ἐν κυρίῳ πάντοτε)
+  - 321.1 U0597. Joy made full: joy over children walking in the truth (see 268.1 (U0597))
+- 322 U0728. Being established (στηρίζω): made firm, and the unstable
+- 323 U0701. Eternal destruction from the face of the Lord
+- 324 U0705. Love (ἀγάπη)
+  - 324.1 U0067. "Thou shalt love thy neighbour as thyself" (see 47.3 (U0067))
+  - 324.2 U0593. Love of one another: brotherly love (see 278.2 (U0593))
+  - 324.3 U0598. The love of God for his people: God is love
+  - 324.4 U0599. Keeping his commandments and his word
+    - 324.4.1 U0593. Love of one another: brotherly love (see 278.2 (U0593))
+  - 324.5 U0606. Christ's giving of himself for us and for our sins: the ransom, the blood of the covenant, redemption (see 311.1 (U0606))
+  - 324.6 U0703. Faith, love and hope (named, not placed: disputed; see 314 (U0703))
+  - 324.7 U0779. Receive one another (προσλαμβάνεσθε ἀλλήλους), as Christ also received you
+    - 324.7.1 U0780. Receive him as me (προσλαβοῦ αὐτὸν ὡς ἐμέ): the one sent received as the sender
+  - 324.8 U0781. For love's sake I rather appeal (διὰ τὴν ἀγάπην μᾶλλον παρακαλῶ)
+    - 324.8.1 U0782. Not as by compulsion but of free will (μὴ ὡς κατὰ ἀνάγκην ... ἀλλὰ κατὰ ἑκούσιον)
+  - 324.9 U0783. The hearts of the saints refreshed (τὰ σπλάγχνα τῶν ἁγίων ἀναπέπαυται)
+- 325 U0730. The mystery of lawlessness and the man of lawlessness (τὸ μυστήριον τῆς ἀνομίας; ὁ ἄνθρωπος τῆς ἀνομίας)
+  - 325.1 U0349. The arrogant ruler (named, not placed: disputed; see 62.3.3.7 (U0349))
+  - 325.2 U0434. Man and not God: exalting oneself above every god and declaring oneself God (see 62.3.3.8.1 (U0434))
+- 326 U0731. The Lord glorified in his saints, and they in him (ἐνδοξασθῆναι ἐν τοῖς ἁγίοις αὐτοῦ ... καὶ ὑμεῖς ἐν αὐτῷ)
+- 327 U0733. The divine power and the precious and greatest promises (ἡ θεία δύναμις; τὰ τίμια καὶ μέγιστα ἐπαγγέλματα)
+- 328 U0734. Escaping the corruption that is in the world through desire (ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς)
+  - 328.1 U0658. Falling away: departure from the living God and from the faith, after knowing the way (see 149.5.1.2 (U0658))
+  - 328.2 U0735. Freedom promised by slaves of corruption (ἐλευθερίαν ... ἐπαγγελλόμενοι, αὐτοὶ δοῦλοι ὑπάρχοντες τῆς φθορᾶς)
+- 329 U0736. Supplying in faith excellence (ἐπιχορηγήσατε ἐν τῇ πίστει ὑμῶν τὴν ἀρετήν), and growing in grace and knowledge
+  - 329.1 U0909. Self-control (σώφρων and its kin: σωφρονέω, σωφρονίζω, σωφρόνως) (named, not placed: judged by one member only; see 426 (U0909))
+- 330 U0737. Godliness (εὐσέβεια), and ungodliness (ἀσέβεια)
+  - 330.1 U0842. The mystery (τὸ μυστήριον) of the faith, of godliness (see 149.5.1.4 (U0842))
+- 331 U0738. Righteousness (δικαιοσύνη); the way of righteousness
+  - 331.1 U0771. The righteousness of God (δικαιοσύνη θεοῦ) revealed in the gospel (named, not placed: judged by one member only; see 355 (U0771))
+- 332 U0741. Reminder (ὑπόμνησις) and remembering, against forgetting (λήθη)
+- 333 U0742. The way (ἡ ὁδός): the way of the Lord, the way of truth and of righteousness, and the Way
+  - 333.1 U0575. Following Jesus: denying oneself, taking up the cross, leaving all
+    - 333.1.1 U0193. YHWH brings low and raises up: he that shall humble himself shall be exalted
+      - 333.1.1.1 U0016. Barrenness and the opened womb: the barren woman and the son YHWH gives (see 4.1.1.1 (U0016))
+      - 333.1.1.2 U0148. YHWH fights for his people: the battle is YHWH's (see 61.1 (U0148))
+      - 333.1.1.3 U0194. YHWH chooses the least
+      - 333.1.1.4 U0195. Emptied and filled (named, not placed: disputed; see 83 (U0195))
+      - 333.1.1.5 U0214. Pride brought low and humility given grace: YHWH alone exalted (named, not placed: disputed; see 62.3.3 (U0214))
+      - 333.1.1.6 U0377. The resurrection of the dead: death swallowed up, and Jesus raised (see 236.1 (U0377))
+      - 333.1.1.7 U0528. The poor to whom the kingdom is given
+        - 333.1.1.7.1 U0529. The cry of the defrauded
+      - 333.1.1.8 U0530. Wealth as a rival master, and treasure in heaven (see 242.11.1 (U0530))
+      - 333.1.1.9 U0531. Greatness as service: receiving the kingdom as a child, the least as the greatest, the first last (named, not placed: disputed; see 242.4 (U0531))
+      - 333.1.1.10 U0811. Unto you it is given in the behalf of Christ, not only to believe on him, but also to suffer for his sake (ὑμῖν ἐχαρίσθη ... τὸ ὑπὲρ αὐτοῦ πάσχειν); the fellowship of his sufferings (κοινωνία παθημάτων αὐτοῦ)
+- 334 U0743. By the word of God (τῷ τοῦ θεοῦ λόγῳ) the heavens and the earth were formed, and by the same word (τῷ αὐτῷ λόγῳ) they are "kept in store, reserved unto fire"
+  - 334.1 U0001. God the Maker of heaven and earth, of the sea and the dry land (named, not placed: disputed; see 150.1 (U0001))
+- 335 U0746. The putting off of my tent (ἡ ἀπόθεσις τοῦ σκηνώματός μου)
+- 336 U0747. The word of the cross (ὁ λόγος ὁ τοῦ σταυροῦ): Christ crucified, God's power and God's wisdom
+  - 336.1 U0226. YHWH destroys the wisdom of the wise (see 95.6 (U0226))
+  - 336.2 U0740. The Lord of glory (ὁ κύριος τῆς δόξης)
+- 337 U0748. Power is brought to completion in weakness (ἡ γὰρ δύναμις ἐν ἀσθενείᾳ τελεῖται)
+- 338 U0749. Building up (οἰκοδομή): "let all things be done unto edifying" (πάντα πρὸς οἰκοδομὴν γινέσθω)
+  - 338.1 U0750. The authority the Lord gave for building up and not for tearing down (ἡ ἐξουσία ... εἰς οἰκοδομὴν καὶ οὐκ εἰς καθαίρεσιν)
+- 339 U0751. Ye are the body of Christ, and members in particular (ὑμεῖς δέ ἐστε σῶμα Χριστοῦ καὶ μέλη ἐκ μέρους)
+- 340 U0752. The body is for the Lord, and the Lord for the body (τὸ δὲ σῶμα ... τῷ κυρίῳ, καὶ ὁ κύριος τῷ σώματι)
+  - 340.1 U0753. Ye are bought with a price (ἠγοράσθητε γὰρ τιμῆς)
+- 341 U0754. Adam and Christ: in Adam ... in Christ (ἐν τῷ Ἀδὰμ ... ἐν τῷ Χριστῷ); the last Adam (ὁ ἔσχατος Ἀδάμ); a type of the one to come (τύπος τοῦ μέλλοντος)
+- 342 U0755. The last enemy to be brought to nothing is death (ἔσχατος ἐχθρὸς καταργεῖται ὁ θάνατος)
+- 343 U0756. The Lord's supper (κυριακὸν δεῖπνον): the sharing in the blood and body of Christ, and the new covenant in his blood
+- 344 U0757. "All things are lawful unto me" (Πάντα μοι ἔξεστιν), and the right (ἐξουσία) given up for others; conscience
+- 345 U0758. The mystery (μυστήριον) hidden from the ages and now made known
+  - 345.1 U0672. Jew and Gentile one people in Christ: the two made one, no distinction
+    - 345.1.1 U0577. Israel first, and light to all the nations (named, not placed: disputed; see 242.8 (U0577))
+    - 345.1.2 U0661. Apostleship from God, not from men: the grace given to Paul for the nations
+      - 345.1.2.1 U0790. My bonds in Christ (οἱ δεσμοί μου ἐν Χριστῷ): imprisonment for Christ and the gospel, and the gospel's advance through it
+    - 345.1.3 U0673. The impartiality of God (πρόσωπον οὐ λαμβάνει): no distinction, Gentile hearts cleansed by faith (named, not placed: disputed; see 242.8.2 (U0673))
+    - 345.1.4 U0765. Reconciliation (καταλλαγή): God reconciling the world to himself in Christ; reconciled to God through the death of his Son, having made peace through the blood of his cross
+      - 345.1.4.1 U0766. He hath made him to be sin for us, who knew no sin; that we might be made the righteousness of God in him (τὸν μὴ γνόντα ἁμαρτίαν ὑπὲρ ἡμῶν ἁμαρτίαν ἐποίησεν, ἵνα ἡμεῖς γενώμεθα δικαιοσύνη θεοῦ ἐν αὐτῷ)
+    - 345.1.5 U0791. Not now as a servant, but above a servant, a brother beloved (οὐκέτι ὡς δοῦλον ἀλλὰ ὑπὲρ δοῦλον, ἀδελφὸν ἀγαπητόν) (named, not placed: disputed; see 242.11.4.1 (U0791))
+  - 345.2 U0789. This mystery is great; I speak of Christ and the church (τὸ μυστήριον τοῦτο μέγα ἐστίν· ἐγὼ δὲ λέγω εἰς Χριστὸν καὶ εἰς τὴν ἐκκλησίαν)
+- 346 U0759. "Ye are Christ's; and Christ is God's" (ὑμεῖς δὲ Χριστοῦ, Χριστὸς δὲ θεοῦ); "that God may be all in all" (ἵνα ᾖ ὁ θεὸς πάντα ἐν πᾶσιν)
+- 347 U0760. The fashion of this world passeth away (παράγει γὰρ τὸ σχῆμα τοῦ κόσμου τούτου); the time is short
+- 348 U0761. They twain shall be one flesh (ἔσονται οἱ δύο εἰς σάρκα μίαν): what God hath joined together (ὃ ὁ θεὸς συνέζευξεν)
+  - 348.1 U0240. Mutual belonging (see 101.3 (U0240))
+- 349 U0696. The tent and the building from God: the mortal swallowed up of life
+- 350 U0762. Always bearing about in the body the dying of Jesus, that the life also of Jesus might be made manifest (τὴν νέκρωσιν τοῦ Ἰησοῦ ... ἵνα καὶ ἡ ζωὴ τοῦ Ἰησοῦ ... φανερωθῇ); God who raises the dead
+- 351 U0767. Grief according to God works repentance to salvation (ἡ γὰρ κατὰ θεὸν λύπη μετάνοιαν εἰς σωτηρίαν ἀμεταμέλητον ἐργάζεται)
+- 352 U0768. Not he that commendeth himself is approved, but whom the Lord commendeth (οὐ γὰρ ὁ ἑαυτὸν συνιστάνων, ἐκεῖνός ἐστιν δόκιμος, ἀλλὰ ὃν ὁ κύριος συνίστησιν)
+- 353 U0769. I have espoused you to one husband, that I may present you as a chaste virgin to Christ (ἡρμοσάμην γὰρ ὑμᾶς ἑνὶ ἀνδρὶ παρθένον ἁγνὴν παραστῆσαι τῷ Χριστῷ); the jealousy of God
+- 354 U0770. According to the flesh (κατὰ σάρκα), set against the power of God: "walking in the flesh we do not war according to the flesh"
+- 355 U0771. The righteousness of God (δικαιοσύνη θεοῦ) revealed in the gospel
+  - 355.1 U0662. Justification: righteousness reckoned by faith, apart from works of law (named, not placed: disputed; see 290 (U0662))
+- 356 U0772. All under sin (πάντες ὑφ’ ἁμαρτίαν): sin that reigns in death, and man dead in trespasses and sins
+  - 356.1 U0754. Adam and Christ: in Adam ... in Christ (ἐν τῷ Ἀδὰμ ... ἐν τῷ Χριστῷ); the last Adam (ὁ ἔσχατος Ἀδάμ); a type of the one to come (τύπος τοῦ μέλλοντος) (named, not placed: disputed; see 341 (U0754))
+- 357 U0777. Israel: God's word has not failed (οὐχ οἷον δὲ ὅτι ἐκπέπτωκεν ὁ λόγος τοῦ θεοῦ): remnant, hardening and salvation
+  - 357.1 U0129. YHWH will not forsake his people, for his great name's sake (named, not placed: disputed; see 63.2 (U0129))
+  - 357.2 U0355. Hardening and its reversal (named, not placed: disputed; see 151 (U0355))
+- 358 U0784. There is no power but of God (οὐ γὰρ ἔστιν ἐξουσία εἰ μὴ ὑπὸ θεοῦ)
+- 359 U0792. All things (τὰ πάντα) in Christ: the firstborn of every creature, in whom all things are summed up
+  - 359.1 U0590. Christ seated at the right hand of God, exalted above every power (see 250.1 (U0590))
+  - 359.2 U0765. Reconciliation (καταλλαγή): God reconciling the world to himself in Christ; reconciled to God through the death of his Son, having made peace through the blood of his cross (see 345.1.4 (U0765))
+  - 359.3 U0794. The rulers and authorities (αἱ ἀρχαὶ καὶ αἱ ἐξουσίαι): created in Christ, under him, disarmed at the cross, and stood against
+    - 359.3.1 U0541. The devil, Satan, the adversary, and his rule against God's (named, not placed: disputed; see 242.3 (U0541))
+  - 359.4 U0795. He is the head of the body, the church (αὐτός ἐστιν ἡ κεφαλὴ τοῦ σώματος τῆς ἐκκλησίας)
+  - 359.5 U0793. All the fullness (πᾶν τὸ πλήρωμα) dwelling in him bodily, and you filled in him
+- 360 U0797. He gave gifts unto men (ἔδωκεν δόματα τοῖς ἀνθρώποις): grace given to every one according to the measure of the gift of Christ
+- 361 U0798. The unity of the Spirit (ἡ ἑνότης τοῦ πνεύματος): one body, one Spirit, one Lord, one God and Father of all
+  - 361.1 U0799. Stand firm in one spirit, with one soul (στήκετε ἐν ἑνὶ πνεύματι, μιᾷ ψυχῇ), and think the same in the Lord
+- 362 U0800. God the Father (ὁ θεὸς καὶ πατήρ): the Father of our Lord Jesus Christ, out of whom every fatherhood is named
+  - 362.1 U0644. Grace and peace (and mercy) from God the Father and from the Lord Jesus Christ (see 244.4.2 (U0644))
+  - 362.2 U0801. Thy Father which seeth in secret shall reward thee (ὁ πατήρ σου ὁ βλέπων ἐν τῷ κρυπτῷ ἀποδώσει σοι): the heavenly Father's care
+- 363 U0802. The whole armour of God (ἡ πανοπλία τοῦ θεοῦ)
+- 364 U0803. To the praise of his glory (εἰς ἔπαινον δόξης αὐτοῦ): the glory of God the Father as the end of all
+  - 364.1 U0739. One God the Father and one Lord Jesus Christ (εἷς θεὸς ὁ πατήρ ... καὶ εἷς κύριος Ἰησοῦς Χριστός); every tongue confesses that Jesus Christ is Lord, to the glory of God the Father
+    - 364.1.1 U0740. The Lord of glory (ὁ κύριος τῆς δόξης) (see 336.2 (U0740))
+- 365 U0806. Ye cannot serve God and mammon (οὐ δύνασθε θεῷ δουλεύειν καὶ μαμωνᾷ): greed that is idolatry; whose god is the belly
+  - 365.1 U0530. Wealth as a rival master, and treasure in heaven (named, not placed: disputed; see 242.11.1 (U0530))
+- 366 U0807. He which hath begun a good work in you will perform it (ὁ ἐναρξάμενος ἐν ὑμῖν ἔργον ἀγαθὸν ἐπιτελέσει)
+  - 366.1 U0808. I am strong for all things in the one who empowers me (πάντα ἰσχύω ἐν τῷ ἐνδυναμοῦντί με): learned contentment
+- 367 U0809. Your fellowship in the gospel (ἡ κοινωνία ὑμῶν εἰς τὸ εὐαγγέλιον): partners and fellow workers
+  - 367.1 U0790. My bonds in Christ (οἱ δεσμοί μου ἐν Χριστῷ): imprisonment for Christ and the gospel, and the gospel's advance through it (see 345.1.2.1 (U0790))
+- 368 U0810. Let this mind be in you, which was also in Christ Jesus (τοῦτο φρονεῖτε ἐν ὑμῖν ὃ καὶ ἐν Χριστῷ Ἰησοῦ)
+  - 368.1 U0193. YHWH brings low and raises up: he that shall humble himself shall be exalted (see 333.1.1 (U0193))
+  - 368.2 U0799. Stand firm in one spirit, with one soul (στήκετε ἐν ἑνὶ πνεύματι, μιᾷ ψυχῇ), and think the same in the Lord (see 361.1 (U0799))
+  - 368.3 U0812. What things were gain to me, those I counted loss for Christ (ἅτινα ἦν μοι κέρδη, ταῦτα ἥγημαι διὰ τὸν Χριστὸν ζημίαν)
+    - 368.3.1 U0308. Knowing God («דַּעַת אֱלֹהִים»; citation forms «יָדַע אֶת־יְהוָה», «γινώσκειν τὸν θεόν», «ἐπίγνωσις»)
+      - 368.3.1.1 U0054. Knowing YHWH by his acts: "you shall know that I am YHWH" (named, not placed: disputed; see 62.1 (U0054))
+      - 368.3.1.2 U0033. Not sacrifice but what YHWH desires: YHWH ranks thanksgiving, obedience, justice and loyalty above offerings (see 7.1 (U0033))
+      - 368.3.1.3 U0309. YHWH the giver of the land's produce, withheld and restored («כִּי אָנֹכִי נָתַתִּי לָהּ הַדָּגָן וְהַתִּירוֹשׁ וְהַיִּצְהָר»)
+        - 368.3.1.3.1 U0282. Returning to YHWH refused under his strokes and his correction («וְלֹא־שַׁבְתֶּם עָדַי נְאֻם־יְהוָה») (named, not placed: disputed; see 111.2.4 (U0282))
+        - 368.3.1.3.2 U0479. YHWH the giver of rain (see 56.5 (U0479))
+- 369 U0814. The enemies of the cross of Christ (οἱ ἐχθροὶ τοῦ σταυροῦ τοῦ Χριστοῦ)
+- 370 U0778. A shadow of things to come, but the body is Christ's (σκιὰ τῶν μελλόντων, τὸ δὲ σῶμα τοῦ Χριστοῦ)
+- 371 U0815. Who is the image of the invisible God (ὅς ἐστιν εἰκὼν τοῦ θεοῦ τοῦ ἀοράτου)
+  - 371.1 U0816. Put off the old man, put on the new man (ἀπεκδυσάμενοι τὸν παλαιὸν ἄνθρωπον ... ἐνδυσάμενοι τὸν νέον / τὸν καινὸν ἄνθρωπον), created according to God and renewed after the image of the Creator
+    - 371.1.1 U0677. New creation (καινὴ κτίσις) in Christ (named, not placed: disputed; see 299 (U0677))
+- 372 U0817. After the tradition of men (κατὰ τὴν παράδοσιν τῶν ἀνθρώπων), and not after Christ; commandments of men (ἐντάλματα / ἐντολαὶ ἀνθρώπων)
+- 373 U0818. Giving thanks to God the Father (εὐχαριστοῦντες τῷ θεῷ πατρί)
+  - 373.1 U0774. Be filled by the Spirit (πληροῦσθε ἐν πνεύματι): the worship of the church (see 152.4.10 (U0774))
+- 374 U0825. He delivered us out of the authority of darkness and removed us into the kingdom of the Son of his love (ἐρρύσατο ἡμᾶς ἐκ τῆς ἐξουσίας τοῦ σκότους καὶ μετέστησεν εἰς τὴν βασιλείαν τοῦ υἱοῦ τῆς ἀγάπης αὐτοῦ)
+- 375 U0819. My child, whom I begot in my bonds (τοῦ ἐμοῦ τέκνου, ὃν ἐγέννησα ἐν τοῖς δεσμοῖς)
+- 376 U0820. Put that on mine account; I will repay it (τοῦτο ἐμοὶ ἐλλόγα ... ἐγὼ ἀποτίσω)
+- 377 U0821. Once ... but now (ποτέ ... νυνὶ δέ); "for we too were once ..." (ἦμεν γάρ ποτε καὶ ἡμεῖς)
+  - 377.1 U0822. In time past to thee unprofitable, but now profitable to thee and to me (τόν ποτέ σοι ἄχρηστον νυνὶ δὲ σοὶ καὶ ἐμοὶ εὔχρηστον)
+- 378 U0828. The Son of Man (ὁ υἱὸς τοῦ ἀνθρώπου)
+  - 378.1 U0217. The judgement of God, and of Christ, according to works (see 250.1.1 (U0217))
+  - 378.2 U0542. The coming of the Lord Jesus: his parousia, revelation and appearing, and the day of the Lord (named, not placed: disputed; see 236 (U0542))
+  - 378.3 U0788. The Son of Man is handed over (ὁ υἱὸς τοῦ ἀνθρώπου παραδίδοται); handing over (παραδίδωμι) (see 248.6 (U0788))
+  - 378.4 U0846. The lifting up (ὑψόω) of the Son of Man
+- 379 U0829. Out of the heart proceed evil thoughts (ἐκ γὰρ τῆς καρδίας ἐξέρχονται διαλογισμοὶ πονηροί, Matt 15:19; ἔσωθεν γὰρ ἐκ τῆς καρδίας τῶν ἀνθρώπων οἱ διαλογισμοὶ οἱ κακοὶ ἐκπορεύονται, Mark 7:21)
+  - 379.1 U0838. Hardening of heart: those who see and do not perceive, who hear and do not understand, as Isaiah foretold (see 157.2 (U0838))
+- 380 U0830. O ye of little faith (ὀλιγόπιστοι); great is thy faith
+- 381 U0831. Blessed is whoever is not caused to stumble in me (μακάριός ἐστιν ὃς ἐὰν μὴ σκανδαλισθῇ ἐν ἐμοί)
+- 382 U0832. They worshipped him (προσεκύνησαν αὐτῷ)
+- 383 U0833. The Word (ὁ λόγος), who was with God and was God, through whom all was made, and who became flesh
+  - 383.1 U0834. The Son makes the unseen Father known; he that has seen the Son has seen the Father
+  - 383.2 U0835. ἐγώ εἰμι ("I am")
+- 384 U0843. The hour (ἡ ὥρα) of Jesus
+- 385 U0844. Signs (σημεῖα), and wonders and signs (τέρατα καὶ σημεῖα), done by God through Jesus and his servants
+- 386 U0845. Glory and glorification (δόξα, δοξάζω): the Son glorified in his death and return to the Father
+  - 386.1 U0731. The Lord glorified in his saints, and they in him (ἐνδοξασθῆναι ἐν τοῖς ἁγίοις αὐτοῦ ... καὶ ὑμεῖς ἐν αὐτῷ) (named, not placed: disputed; see 326 (U0731))
+  - 386.2 U0846. The lifting up (ὑψόω) of the Son of Man (see 378.4 (U0846))
+- 387 U0839. Testimony to them (εἰς μαρτύριον αὐτοῖς)
+- 388 U0850. Jesus' word fulfilled as he said (καθὼς εἶπεν)
+- 389 U0853. Repentance (μετάνοια) and the forgiveness of sins (ἄφεσις ἁμαρτιῶν)
+  - 389.1 U0554. The forgiveness of sins (ἄφεσις ἁμαρτιῶν) (see 244.3 (U0554))
+  - 389.2 U0555. Repentance (μετάνοια) and turning, with the fruit it bears (named, not placed: disputed; see 242.6 (U0555))
+- 390 U0855. The commandment of God (ἡ ἐντολὴ τοῦ θεοῦ) and the tradition of men (ἡ παράδοσις τῶν ἀνθρώπων)
+- 391 U0856. The cup (τὸ ποτήριον)
+- 392 U0858. Clean and unclean (καθαρίζω, κοινόω, ἀκάθαρτος): "to the pure all things are pure" (πάντα καθαρὰ τοῖς καθαροῖς)
+  - 392.1 U0673. The impartiality of God (πρόσωπον οὐ λαμβάνει): no distinction, Gentile hearts cleansed by faith (named, not placed: disputed; see 242.8.2 (U0673))
+- 393 U0859. The sabbath (τὸ σάββατον) made for man
+- 394 U0860. Elijah who comes first (Ἠλίας ἐλθὼν πρῶτον), and the forerunner's fate
+- 395 U0861. Fear (φόβος) and amazement before the acts of God, and the fear of the Lord
+- 396 U0863. Testing (πειράζω, πειρασμός)
+- 397 U0864. The death of the Son on the cross
+  - 397.1 U0846. The lifting up (ὑψόω) of the Son of Man (see 378.4 (U0846))
+  - 397.2 U0865. The Lamb of God (ὁ ἀμνὸς τοῦ θεοῦ) and the Passover: Jesus' death as the Passover lamb's
+- 398 U0866. The abomination of desolation (τὸ βδέλυγμα τῆς ἐρημώσεως) and the great tribulation
+- 399 U0867. The bridegroom (ὁ νυμφίος) taken away
+- 400 U0872. The stone which the builders rejected is become the head of the corner (λίθον ὃν ἀπεδοκίμασαν οἱ οἰκοδομοῦντες, οὗτος ἐγενήθη εἰς κεφαλὴν γωνίας)
+- 401 U0869. The name of Jesus (τὸ ὄνομα Ἰησοῦ Χριστοῦ)
+  - 401.1 U0561. Suffering, affliction and the testing of faith, and endurance (ὑπομονή) (see 247.1 (U0561))
+  - 401.2 U0650. The Name (τὸ ὄνομα)
+  - 401.3 U0742. The way (ἡ ὁδός): the way of the Lord, the way of truth and of righteousness, and the Way (named, not placed: disputed; see 333 (U0742))
+- 402 U0873. The prophet like Moses (προφήτην ... ὡς ἐμέ)
+- 403 U0874. The Creator (ὁ ποιήσας τὸν οὐρανὸν καὶ τὴν γῆν) who does not dwell in houses made with hands
+  - 403.1 U0875. Men taken for gods, and the glory that belongs to God alone
+  - 403.2 U0876. Answer from the creation: instruction grounded in what God made
+- 404 U0877. Boldness (παρρησία) in speaking the word
+- 405 U0878. Nothing deserving death or chains (Οὐδὲν θανάτου ἢ δεσμῶν ἄξιον, Acts 26:31): the innocence of the accused witnesses before the rulers
+- 406 U0879. We ought to obey God rather than men (Πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις)
+- 407 U0880. Having all things in common (εἶχον ἅπαντα κοινά): no one in need among them
+- 408 U0881. The breaking of bread (ἡ κλάσις τοῦ ἄρτου)
+- 409 U0884. A good conscience (συνείδησις ἀγαθή)
+- 410 U0885. Guard the deposit (τὴν παραθήκην φύλαξον): the charge (παραγγελία) committed, guarded and handed on
+  - 410.1 U0882. Sound teaching (ἡ ὑγιαίνουσα διδασκαλία), and the teaching that differs from it
+    - 410.1.1 U0817. After the tradition of men (κατὰ τὴν παράδοσιν τῶν ἀνθρώπων), and not after Christ; commandments of men (ἐντάλματα / ἐντολαὶ ἀνθρώπων) (named, not placed: disputed; see 372 (U0817))
+    - 410.1.2 U0883. The law is good, if a man use it lawfully (καλὸς ὁ νόμος ἐάν τις αὐτῷ νομίμως χρῆται)
+    - 410.1.3 U0905. Not to fight about words (μὴ λογομαχεῖν); profane empty talk and foolish disputes refused
+    - 410.1.4 U0893. Warning and refusing those who teach falsely or divide (named, not placed: disputed; see 424 (U0893))
+    - 410.1.5 U0894. For the sake of shameful gain (αἰσχροῦ κέρδους χάριν)
+  - 410.2 U0892. The faith received in the household and from teachers
+- 411 U0886. The only God, King of the ages (ὁ βασιλεὺς τῶν αἰώνων, μόνος θεός)
+- 412 U0887. Good works (ἔργα ἀγαθά, καλὰ ἔργα): ready to every good work
+- 413 U0888. Quietness (ἡσυχία)
+- 414 U0889. The living God (θεὸς ζῶν)
+- 415 U0890. Hope set on God (ἐλπίζω ἐπὶ θεῷ)
+- 416 U0895. Confessing Christ and not denying him; his answering confession or denial (ὁμολογέω, ἀρνέομαι)
+  - 416.1 U0896. Not ashamed (Μὴ οὖν ἐπαισχυνθῇς, 2 Tim 1:8) of the gospel, of the testimony of the Lord and of his prisoner
+- 417 U0898. "The Lord knoweth them that are his" (ἔγνω κύριος τοὺς ὄντας αὐτοῦ), and "let every one that nameth the name of the Lord depart from unrighteousness"
+- 418 U0899. The crown (ὁ στέφανος) at that day
+- 419 U0901. The power of God (δύναμις θεοῦ) and the Lord's strengthening
+- 420 U0902. Lovers of their own selves ... more than lovers of God (φίλαυτοι ... μᾶλλον ἢ φιλόθεοι), and love for the Lord's appearing
+- 421 U0903. All forsook me, but the Lord stood by me (πάντες με ἐγκατέλιπον ... ὁ δὲ κύριός μοι παρέστη)
+- 422 U0904. The Lord's rescue (ῥύομαι)
+- 423 U0907. Grace given before eternal times (πρὸ χρόνων αἰωνίων) and manifested now
+- 424 U0893. Warning and refusing those who teach falsely or divide
+- 425 U0906. God our Saviour (ὁ σωτὴρ ἡμῶν θεός), and Christ Jesus our Saviour
+  - 425.1 U0594. The grace of God (see 244.4 (U0594))
+  - 425.2 U0606. Christ's giving of himself for us and for our sins: the ransom, the blood of the covenant, redemption (see 311.1 (U0606))
+  - 425.3 U0908. The washing of regeneration (λουτρὸν παλιγγενεσίας) and renewing of the Holy Spirit, shed on us through Jesus Christ
+- 426 U0909. Self-control (σώφρων and its kin: σωφρονέω, σωφρονίζω, σωφρόνως)
+- 427 U0910. The elder (πρεσβύτερος), the overseer (ἐπίσκοπος) as God's steward (θεοῦ οἰκονόμος)
+- 428 U0911. The kindness (χρηστότης) and love for man (φιλανθρωπία) of God our Saviour
+- 429 U0913. The Lamb (τὸ ἀρνίον) standing as slain, who conquers
+  - 429.1 U0606. Christ's giving of himself for us and for our sins: the ransom, the blood of the covenant, redemption (named, not placed: disputed; see 311.1 (U0606))
+  - 429.2 U0753. Ye are bought with a price (ἠγοράσθητε γὰρ τιμῆς) (named, not placed: judged by one member only; see 340.1 (U0753))
+- 430 U0914. True and false worship (προσκυνέω): "Worship God" (τῷ θεῷ προσκύνησον)
+- 431 U0915. The dragon (ὁ δράκων), the beast and the false prophet, counterfeit of God and the Lamb
+- 432 U0916. The seal of God (ἡ σφραγὶς τοῦ θεοῦ) and his name on the foreheads, against the mark (τὸ χάραγμα) of the beast
+- 433 U0918. The exodus as the pattern of judgement and deliverance: "the song of Moses" (ἡ ᾠδὴ Μωϋσέως)
+  - 433.1 U0159. Scattering among the nations and gathering home: exile, return and the new exodus (named, not placed: disputed; see 145.1 (U0159))
+- 434 U0919. "The words of the prophecy of this book" (οἱ λόγοι τῆς προφητείας τοῦ βιβλίου τούτου) and "the testimony of Jesus" (ἡ μαρτυρία Ἰησοῦ)
+- 435 U0920. "Who is and who was and who is coming" (ὁ ὢν καὶ ὁ ἦν καὶ ὁ ἐρχόμενος); "Alpha and Omega, the first and the last"
+- 436 U0013. The covenant (בְּרִית): made by YHWH, kept by him, transgressed and renewed
+  - 436.1 U0014. The promise to the fathers: land, seed and blessing, given by covenant and sworn by oath (see 4.1 (U0014))
+  - 436.2 U0023. YHWH remembers his covenant (named, not placed: disputed; see 224.1 (U0023))
+  - 436.3 U0114. The sabbath: remembered and hallowed, a sign between YHWH and Israel, profaned or kept (see 50.1 (U0114))
+  - 436.4 U0025. The covenant with David: YHWH's promise of a seed, a house and a throne for ever
+    - 436.4.1 U0096. YHWH's anointed king of David's line: "his anointed", the son of David, the Christ (named, not placed: disputed; see 248.1 (U0096))
+    - 436.4.2 U0131. Rest round about and peace given by YHWH (see 4.1.5.3 (U0131))
+    - 436.4.3 U0157. YHWH father to David's son (see 66.1 (U0157))
+    - 436.4.4 U0412. Permanence pledged by the order of creation: Israel, David and the Levites (named, not placed: disputed; see 175 (U0412))
+    - 436.4.5 U0423. YHWH's anointed and the fall of the kingdom (named, not placed: disputed; see 183 (U0423))
+    - 436.4.6 U0424. The condition: "if your sons keep their way, to walk before me"
+    - 436.4.7 U0425. "For the sake of David my servant", and the lamp in Jerusalem (named, not placed: disputed; see 187 (U0425))
+    - 436.4.8 U0426. The kingdom torn from the king and given to his servant
+    - 436.4.9 U0427. David the measure of the kings: "as David his father"
+    - 436.4.10 U0457. Yahweh's chosen servant and signet (see 190.2 (U0457))
+    - 436.4.11 U0466. The Branch, my servant
+  - 436.5 U0024. The covenant kept, broken and remembered (named, not placed: disputed; see 224.1.1 (U0024))
+  - 436.6 U0026. The covenant of peace and of perpetual priesthood (named, not placed: disputed; see 29.2 (U0026))
+  - 436.7 U0135. The ten words
+  - 436.8 U0136. Witnesses against Israel to the covenant
+  - 436.9 U0139. Hearing YHWH's voice and doing his word, and rebellion against his mouth (see 56.1 (U0139))
+  - 436.10 U0140. The book of the Torah of Moses: written, read, taught, kept and done as it is written (see 56.1.2 (U0140))
+  - 436.11 U0137. Breach of faith (maʿal) toward YHWH, and the guilt it brings on the whole people (see 119.1 (U0137))
+  - 436.12 U0138. The covenant and kindness between Jonathan and David
+  - 436.13 U0307. Rejecting the Torah of YHWH («עַל־מָאֳסָם אֶת־תּוֹרַת יְהוָה וְחֻקָּיו לֹא שָׁמָרוּ»)
+  - 436.14 U0305. The covenant as marriage: YHWH the husband of his people, and her harlotry («אִישִׁי»; «וְאֵרַשְׂתִּיךְ לִי לְעוֹלָם») (named, not placed: disputed; see 278.1.4 (U0305))
+  - 436.15 U0404. The covenant broken and its curses carried out (see 192.1.4 (U0404))
+  - 436.16 U0408. The new and everlasting covenant
+    - 436.16.1 U0013. The covenant (בְּרִית): made by YHWH, kept by him, transgressed and renewed (see 436 (U0013), above it: each is placed beneath the other)
+    - 436.16.2 U0409. The new heart and new spirit (see 65.2 (U0409))
+    - 436.16.3 U0410. Shame and self-loathing in restoration
+    - 436.16.4 U0411. Cleansing and atonement; removal of iniquity and cleansing from sin (see 50.4.1 (U0411))
+    - 436.16.5 U0413. The covenant formula: "they shall be my people, and I will be their God"
+    - 436.16.6 U0554. The forgiveness of sins (ἄφεσις ἁμαρτιῶν) (see 244.3 (U0554))
+    - 436.16.7 U0668. The two covenants and the two Jerusalems (named, not placed: disputed; see 4.1.9 (U0668))
+    - 436.16.8 U0608. Blood: of the sacrifices, of the covenant, and Christ's own blood
+      - 436.16.8.1 U0606. Christ's giving of himself for us and for our sins: the ransom, the blood of the covenant, redemption (see 311.1 (U0606))
+    - 436.16.9 U0763. The Lord is that Spirit (ὁ δὲ κύριος τὸ πνεῦμά ἐστιν); where the Spirit of the Lord is, there is liberty
+    - 436.16.10 U0764. Beholding with unveiled face the glory of the Lord, we are being changed into the same image (ἀνακεκαλυμμένῳ προσώπῳ τὴν δόξαν κυρίου κατοπτριζόμενοι τὴν αὐτὴν εἰκόνα μεταμορφούμεθα)
+  - 436.17 U0412. Permanence pledged by the order of creation: Israel, David and the Levites (named, not placed: disputed; see 175 (U0412))
+  - 436.18 U0413. The covenant formula: "they shall be my people, and I will be their God" (named, not placed: disputed; see 436.16.5 (U0413))
+  - 436.19 U0471. The covenant word of the exodus
+  - 436.20 U0519. God who keeps covenant and steadfast love, and remembers his covenant (named, not placed: disputed; see 224 (U0519))
+  - 436.21 U0524. The firm pledge under curse and oath to walk in God's law (named, not placed: judged by one member only; see 227 (U0524))
+- 437 U0124. "What this document is" (not a concept)
