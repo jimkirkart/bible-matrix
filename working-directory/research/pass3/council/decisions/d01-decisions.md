@@ -1,0 +1,412 @@
+# Decisions of standing-council member d01: one concept or two
+
+[[SUMMARY]]
+
+Each section is headed by the units concerned and gives the question, the entries and records, the options with their support, the decision and its reason (or "Kept open"), and the change to the list that the decision requires. Nothing in the list has been changed: every change waits for the project director's approval. Quotations are from the compact texts of the books (`source/bible/<book>/pass3/prep/text.md`). Member entries are cited by their identifiers (g01-013, g02.E014, G05-012 and so on), book records by theirs (Gen.P3.C.011 and so on).
+
+## Part 1. The cross-unit group and the covenant
+
+### D01-01. U0013 (within the unit): covenant as such, and the covenant with Israel
+
+**Question.** Whether the seven entries joined in U0013 speak of one concept, or of a broad concept (YHWH's covenant) with a narrower one (YHWH's covenant with Israel made at Horeb) beneath it.
+
+**Entries and records.** g01-013 (Gen.P3.C.011, covenant in Genesis: Noah and all flesh, Abram, Abraham and his seed, covenants of men); g01-025 (Exod.P3.CON16, the covenant at Sinai and its renewal); g02.E014 (Deut.concept.7, Josh.P3.concept.23, Judg.P3.CON01, the covenant of YHWH with Israel made at Horeb, kept, transgressed, renewed); g03-covenant (Hos.P3.concept.7, the covenant broken and renewed, "my people" and "my God"); g04.45 (Isa.P3.CON23, the covenant in Isaiah's forms); G05-012 (2Kgs.P3.concept.09, the covenant in Kings). The unit was formed by a chain of "same idea" pairs; the other pairs were judged otherwise, as the list states.
+
+**Options and support.**
+1. One concept. Every entry is YHWH's covenant (בְּרִית), and the texts join its forms: YHWH remembers his covenant with Abraham, Isaac and Jacob when he brings Israel out (Exod 2:24 «וַיִּזְכֹּר אֱלֹהִים אֶת־בְּרִיתוֹ אֶת־אַבְרָהָם»; 6:4-5), and in exile remembers both the covenant with the fathers and "the covenant of the first ones whom I brought out" (Lev 26:42, 45); Isaiah joins the covenant of peace to the waters of Noah (Isa 54:9-10); Hosea's covenant with the beasts recalls Gen 9:9-10 (Hos 2:20). g04 and g05 wrote that the idea, YHWH's covenant, is one.
+2. A broad concept and a narrower one. The members' own judgements fall into two groups without exception: g01-013, g04.45 and G05-012 were judged broader than g01-025, g02.E014 and g03-covenant by their own members (g01: g01-013 broader than g02.E014; g03: g03-covenant narrower than g01-013; g04: g04.45 broader than g02.E014 and g03-covenant; g05: G05-012 broader than g01-025 and g03-covenant). The text itself sets the covenant made at Horeb apart from the covenant with the fathers: «לֹא אֶת־אֲבֹתֵינוּ כָּרַת יְהוָה אֶת־הַבְּרִית הַזֹּאת כִּי אִתָּנוּ» (Deut 5:3), and sets the new covenant against "the covenant that I cut with their fathers in the day I took them by the hand to bring them out of the land of Egypt" (Jer 31:32). That covenant has its own book, blood, tablets, words and renewals (Exod 24:7-8; 34:27; Deut 29:9-14; Josh 24:25), its own breach in its own words (Judg 2:20; Hos 8:1; 2 Kgs 17:15), and its own formula of belonging (Jer 11:3-4).
+
+**Decision and reason.** Two concepts: the broad concept of YHWH's covenant, and beneath it the covenant of YHWH with Israel made at Horeb. The authors use one word for every covenant YHWH makes and join the covenants in his remembering (Exod 2:24; Lev 26:42-45), so the broad concept holds. But the text itself distinguishes the covenant made with Israel at Horeb from the covenant with the fathers (Deut 5:3) and from the new covenant (Jer 31:32), and returns to it with its own terms (the book and blood of the covenant, the words of this covenant, "transgress my covenant which I commanded their fathers", Judg 2:20). By the specification, a general idea and a particular form of it that the text develops are each a concept. Every member's judgement of broader and narrower within the unit agrees with this division, and the "same idea" pairs across it (G05-012 with g01-025, g02.E014 and g03-covenant) were each judged broader by g05 itself. Covenants made between men (Gen 21:27; 26:28; 31:44; Josh 9:15), in which YHWH is called as witness (Gen 31:49-50) and is not a party, are not YHWH's covenant; they lie near the broad concept and outside it. The text does not decide more than this, and the covenant between Jonathan and David stays in its own unit (U0138).
+
+**Change to the list.** Divide U0013 into two entries. (a) "The covenant (בְּרִית): YHWH binds himself by covenant", the broad concept, with g01-013 (Gen.P3.C.011), g04.45 (Isa.P3.CON23) and G05-012 (2Kgs.P3.concept.09); it keeps U0013's relations to U0408, U0014, U0023, U0025, U0026 and U0305, and excludes covenants between men. (b) "The covenant of YHWH with Israel made at Horeb: kept by him, transgressed by Israel, renewed", beneath (a), with g01-025 (Exod.P3.CON16), g02.E014 (Deut.concept.7, Josh.P3.concept.23, Judg.P3.CON01) and g03-covenant (Hos.P3.concept.7), and with U0024 merged into it (D01-02). The relations of the narrower entries (U0404, U0413, U0471, U0524, U0307) go with (b) where the judgement that gives them was made on g01-025, g02.E014 or g03-covenant, and with (a) where it was made on g01-013, g04.45 or G05-012.
+
+### D01-02. U0013 and U0024: the covenant kept, broken and remembered (Lev 26)
+
+**Question.** Whether g01-024 (U0024) speaks of the same concept as g02.E014 and g03-covenant (U0013).
+
+**Entries and records.** g01-024 (Lev.P3.concept.21: the salt of the covenant, Lev 2:13; the bread an everlasting covenant, 24:8; the covenant established, broken, avenged and remembered, 26:9, 15, 25, 42-45). g02 judged g02.E014 and g01-024 "same idea" (Lev 26:15, 44 with Judg 2:1, 20); g03 judged g03-covenant and g01-024 "same idea" (Lev 26:12, 15, 42-45). g01 judged its own entry narrower than both, writing each time that a reader may judge it the same idea.
+
+**Options and support.**
+1. One concept. Lev 26 is the covenant with Israel given at Sinai (26:46 «אֲשֶׁר נָתַן יְהוָה בֵּינוֹ וּבֵין בְּנֵי יִשְׂרָאֵל בְּהַר סִינַי»), established with Israel (26:9), broken by Israel (26:15 «לְהַפְרְכֶם אֶת־בְּרִיתִי»), avenged (26:25 «נְקַם־בְּרִית»), and not broken by YHWH (26:44 «לְהָפֵר בְּרִיתִי אִתָּם»). That is the idea of g02.E014 in the same verb (Judg 2:1 «לֹא־אָפֵר בְּרִיתִי אִתְּכֶם לְעוֹלָם»). The remembering after exile (Lev 26:40-45) has its counterpart in g02.E014's Deut 4:31 «וְלֹא יִשְׁכַּח אֶת־בְּרִית אֲבֹתֶיךָ», which follows the scattering and the return in the same order (4:27-30).
+2. Two concepts. g01-024 is placed beneath YHWH's remembering of his covenant (U0023) because its end is the remembrance, which g02 holds in its entry of exile and return (g02.E046).
+
+**Decision and reason.** One concept. The record's places are all statements of YHWH's covenant with Israel and of its course: made, broken, avenged, not annulled, remembered. Lev 26:45 names it "the covenant of the first ones whom I brought out of the land of Egypt", the covenant of Horeb. The remembering is a part of that covenant's course, which g02.E014 holds in Deut 4:31, and it does not make a second idea. Both other members judged the pair one idea, and g01's own doubt was that a reader may judge it so.
+
+**Change to the list.** Merge U0024 into the narrower entry (b) of D01-01 (the covenant of YHWH with Israel made at Horeb). Lev.P3.concept.21 is added to its merged records and Leviticus to its books. U0024's recorded relation to U0023 (g01-024 belongs to g01-023) becomes a relation of entry (b) to U0023, tagged as recorded by g01-024. If D01-01 is not approved, merge U0024 into U0013.
+
+### D01-03. U0013 and U0408: the covenant and the new covenant
+
+**Question.** Whether G05-012 (U0013) and g08.E118 (U0408, the covenant, first and new, in Hebrews) are one concept.
+
+**Entries and records.** G05-012 (2Kgs.P3.concept.09); g08.E118 (Heb.P3.C.009). g05 judged "same idea": Heb 8:8-12 quotes Jer 31:31-34 entire, naming the covenant made "in the day I took them by the hand" and the new, and G05-012 holds both (the new through G05-020). g08 did not judge the pair. g05 wrote that if the council divides "covenant" into first and new, G05-020 answers g08.E118's new half; G05-020 and g08.E118 are already joined in U0408.
+
+**Options and support.**
+1. One concept: Hebrews speaks of one διαθήκη of God in two forms, first and new (Heb 8:7, 13; 9:15-20, quoting Exod 24:8), as G05-012 holds both.
+2. Two concepts: Hebrews' idea is the new covenant set against the first. Heb 8:13 «ἐν τῷ λέγειν Καινὴν πεπαλαίωκεν τὴν πρώτην» states it, as Jer 31:32 «לֹא כַבְּרִית אֲשֶׁר כָּרַתִּי אֶת־אֲבוֹתָם» does; the first covenant stands in g08.E118 as the covenant made old.
+
+**Decision and reason.** Two concepts. The idea that Hebrews returns to is the new covenant, of which Jesus is surety and mediator (7:22; 8:6), set against the first and making it old (8:13); that is the idea of Jer 31:31-34, which Hebrews quotes, and it is already one unit (U0408) with G05-020 and the 2 Corinthians record. G05-012 is the covenant as YHWH's binding, of which the new covenant is one form. The broader and the narrower are each a concept, and one does not absorb the other.
+
+**Change to the list.** None: U0013 (or, if D01-01 is approved, its broad entry (a)) and U0408 stand as two concepts. The reading supports U0408 beneath the broad covenant and set against the covenant made at Horeb (D01-01 (b)); the relation "U0013 beneath U0408", which rests on g08.E118 holding the first covenant, is for the director to weigh with this decision.
+
+### D01-04. U0013 and U0413: the covenant and the covenant formula
+
+**Question.** Whether g03-covenant (U0013) is the same concept as the covenant formula, G05-027 and g06.50 (U0413).
+
+**Entries and records.** g03-covenant (Hos.P3.concept.7): the covenant broken and renewed, «לֹא עַמִּי» (Hos 1:9) and «עַמִּי־אַתָּה וְהוּא יֹאמַר אֱלֹהָי» (2:25), with the covenant transgressed (6:7; 8:1) and the covenant with the beasts (2:20). g05 and g06 judged their formula entries "same idea" with g03-covenant; g03 judged its own entry broader.
+
+**Options and support.**
+1. One concept: Hosea's covenant is named by the formula, negated and restored, and the formula entries gather the same words (Lev 26:12; Jer 11:4; 31:33; Ezek 37:27; Zech 8:8).
+2. Two concepts: the formula states what the covenant makes. Jer 11:3-4 gives "the words of this covenant" as «וִהְיִיתֶם לִי לְעָם וְאָנֹכִי אֶהְיֶה לָכֶם לֵאלֹהִים»; Exod 6:7 and Lev 26:12, 45 give it as the purpose of the bringing out; Hosea's entry also holds the covenant as broken law (Hos 6:7; 8:1) and the covenant with the beasts (2:20), which are not the formula.
+
+**Decision and reason.** Two concepts. The text presents the formula as the content and end of the covenant ("the words of this covenant ... you shall be my people", Jer 11:3-4), so it is a narrower concept within the covenant. g03-covenant is the covenant with Israel, of which the formula, negated and restored, is the centre in Hosea, and it holds more than the formula. g03's own judgement, "own is broader", agrees.
+
+**Change to the list.** None. U0413 stands beneath the covenant; if D01-01 is approved, beneath entry (b), into which g03-covenant goes.
+
+### D01-05. U0013 and U0519: the covenant and God who keeps covenant
+
+**Question.** Whether g02.E014 (U0013) and g07.E02 (U0519, God who keeps covenant and steadfast love, and remembers his covenant) are one concept.
+
+**Entries and records.** g07.E02 (Neh.concept.3, Luke.P3.concept.11): Neh 1:5; 9:32 «שֹׁמֵר הַבְּרִית וָחֶסֶד», 9:8; Luke 1:54-55, 72-73; 22:20. g02 judged "same idea"; g07 judged its own entry narrower.
+
+**Options and support.**
+1. One concept: Nehemiah names God by the words of Deut 7:9 «שֹׁמֵר הַבְּרִית וְהַחֶסֶד», which stand in g02.E014.
+2. Two concepts: g07.E02 is God's keeping and remembering of his covenant, confessed in prayer and sung at the births; its covenant is the covenant with the fathers and Abraham (Neh 9:8; Luke 1:72-73) and the new covenant (Luke 22:20), not the covenant of Horeb as such.
+
+**Decision and reason.** Two concepts. The words shared are a title of God taken from Deut 7:9; g07.E02's idea is that title, God as the keeper of covenant, and the remembering of his oath to Abraham, while g02.E014 is the covenant made at Horeb, renewed and transgressed. One is an act of God named across his covenants, the other a covenant; g07's own judgement places its entry narrower than the covenant.
+
+**Change to the list.** None.
+
+### D01-06. U0013 and U0557: the covenant and God's people by mercy
+
+**Question.** Whether g03-covenant (U0013) and g07.E67 (U0557, God's people: Israel's names and Abraham's children given by mercy) are one concept.
+
+**Entries and records.** g07.E67 (Luke.P3.concept.12, 1Pet.P3.concept.12). g07 judged "same idea": 1 Pet 2:10 «οἵ ποτε οὐ λαὸς νῦν δὲ λαὸς θεοῦ, οἱ οὐκ ἠλεημένοι νῦν δὲ ἐλεηθέντες» cites Hos 2:25. g03 judged "related but distinct": its entry includes that application, but g07.E67 is God's people by mercy, not by descent.
+
+**Options and support.**
+1. One concept: 1 Peter takes up the centre of Hosea's covenant passage (Hos 1:6, 9; 2:25).
+2. Two concepts: g07.E67's idea is that descent is no claim before God (Luke 3:8; 13:16; 19:9) and that Israel's names are given to those who were not a people; Hosea's is the covenant bond broken and renewed. The shared ground is one quotation.
+
+**Decision and reason.** Two concepts. 1 Pet 2:10 takes Hosea's words up and says that they are fulfilled in those who have received mercy; that is a later text taking up an earlier one, recorded as such by the concept studies. It does not make g07.E67's idea, which is built also on Luke's sayings about Abraham's children and on Exod 19:5-6 and Isa 43:20-21, the same as the covenant.
+
+**Change to the list.** None.
+
+### D01-07. U0014 and U0027: the oath to the fathers and God's oath
+
+**Question.** Whether g02.E006 (in U0014, the oath to the fathers) and g01-028 (in U0027, God's oath, "By myself have I sworn") are one concept.
+
+**Entries and records.** g02.E006 (Deut.concept.4): the land and the seed sworn to Abraham, Isaac and Jacob (Deut 1:8; 7:8; 9:5, 27; 29:12; 34:4). g01-028 (Gen.P3.C.012): God swears by himself (Gen 22:16), the oath recalled (26:3; 50:24), and men's oaths by God (21:23-24; 24:3; 47:31). U0027 also holds Amos' oaths of judgment and Hebrews' oath. g02 judged "same idea"; g01 judged its own entry broader.
+
+**Options and support.**
+1. One concept: the oath of Deuteronomy is the oath of Gen 22:16; 26:3; 50:24, sworn to the same fathers for the same land and seed.
+2. Two concepts: U0027 is God's binding of himself by oath, whatever is sworn (blessing, judgment, the priesthood), and g02.E006 is one oath, defined by what it swears.
+
+**Decision and reason.** Two concepts. The oath to the fathers is one oath of God, and Deuteronomy names it by what it gives (the land, Deut 1:8). U0027 is the broader idea of God's oath, which the text applies to other objects (Amos 4:2; 8:7; Heb 6:13-18; 7:20-21). g01's judgement, its own broader, matches the texts. U0014 already names the promise as "sworn by oath", which states the relation.
+
+**Change to the list.** None.
+
+### D01-08. U0014 and U0519: the covenant with the fathers and God who keeps covenant
+
+**Question.** Whether g06.35 (in U0014, the covenant with the fathers in 1 Chronicles) and g07.E02 (U0519) are one concept.
+
+**Entries and records.** g06.35 (1Chr.concept.17): «זִכְרוּ לְעוֹלָם בְּרִיתוֹ ... אֲשֶׁר כָּרַת אֶת־אַבְרָהָם וּשְׁבוּעָתוֹ לְיִצְחָק» (1 Chr 16:15-16), the land and the multiplying (16:18; 27:23). g07 judged "same idea"; g06 judged "related but distinct".
+
+**Options and support.**
+1. One concept: both are the covenant with Abraham remembered (1 Chr 16:15-16; Luke 1:72-73; Neh 9:8).
+2. Two concepts: g06.35 is the covenant with the fathers itself, its content and its call on Israel to remember it (the imperative «זִכְרוּ»); g07.E02 is God's keeping and remembering, a title and an act of God across his covenants.
+
+**Decision and reason.** Two concepts. In 1 Chr 16:15 the people are called to remember the covenant; in Luke 1:72 and Neh 1:5 God keeps and remembers. The covenant with the fathers is one of the covenants that g07.E02's keeper keeps; the shared covenant does not make the keeping and the covenant one idea.
+
+**Change to the list.** None.
+
+### D01-09. U0015 and U0557: the seed
+
+**Question.** Whether g01-015 (U0015, the seed) and g08.E96 (in U0557, the seed and the sons of Abraham in Galatians) are one concept.
+
+**Entries and records.** g01-015 (Gen.P3.C.008): the promised seed, from Gen 3:15 to the seed of Abraham named in Isaac (21:12) to whom the land is given and in whom the nations are blessed (22:17-18). g08.E96 (Gal.P3.K014): the promise made to the one seed, Christ, those of faith sons of Abraham, those of Christ his seed and heirs (Gal 3:7, 16, 19, 29; 4:22). g01 judged "same idea" (Gal 3:16 reads Gen 13:15; 17:8; 22:18; Heb 11:18 quotes Gen 21:12); g08 judged "related but distinct" (Galatians reads the seed as one man, Genesis as the line of descent). U0557 joins g08.E96 with g07.E67, g10.E06 and g10.E18, whose idea is God's people by mercy and promise, not by descent.
+
+**Options and support.**
+1. One concept: Gal 3:16 «τῷ δὲ Ἀβραὰμ ἐρρέθησαν αἱ ἐπαγγελίαι καὶ τῷ σπέρματι αὐτοῦ ... Καὶ τῷ σπέρματί σου, ὅς ἐστιν Χριστός» takes up the seed of the promise and says whom it means; 3:29 names those of Christ "Abraham's seed, heirs according to the promise".
+2. Two concepts: Genesis' seed is a line of descendants; Galatians' is one man and those in him, and excludes descent.
+
+**Decision and reason.** The seed of g08.E96 is the seed of g01-015: Galatians quotes the promise to Abraham's seed and states what it means. By the way Scripture is read, that is later Scripture disclosing the meaning of the earlier, which is recorded apart from what the first hearers could understand and is not set aside; it does not make a second concept of the seed. But U0557 as a whole is another idea, God's people by mercy and not by descent, built also on Luke, 1 Peter, Romans and Colossians, and it is not the seed. The units are therefore two concepts, and the strand of g08.E96 on the one seed (Gal 3:16, 19, 29) speaks of the concept of U0015.
+
+**Change to the list.** No merge of the units. Gal.P3.K014 (g08.E96) is named also in the Merged records of U0015, as a record that takes up the seed, with Galatians added to its books and the reading of Gal 3:16 recorded there as later disclosure, apart from Genesis' first hearers. U0557 keeps the record.
+
+### D01-10. U0024 and U0159: the covenant kept, broken and remembered, and exile and return
+
+**Question.** Whether g01-024 (U0024) and the entries of exile and return in U0159 (g02.E046, g06.48, g07.E03) are one concept.
+
+**Entries and records.** g01 judged g01-024 "same idea" with each: YHWH scatters Israel for breaking his covenant and, when it humbles itself, does not destroy it and remembers the covenant (Lev 26:33, 40-45 with Deut 4:27-31; 30:1-10; Neh 1:8-9). g02, g06 and g07 did not judge the pairs. In its judgement of g02.E014, g01 had written that g01-024's centre is the remembrance after exile.
+
+**Options and support.**
+1. One concept: Lev 26 and Deut 4; 30 tell the same course, breach, scattering, turning, mercy.
+2. Two concepts: the record Lev.P3.concept.21 gathers the covenant itself, from Lev 2:13 and 24:8 to 26:9-45, and names no place of the scattering (26:33) or of a gathering home, which Lev 26 does not state; U0159 is named by the scattering among the nations and the gathering to the land.
+
+**Decision and reason.** Two concepts. Read against its record, g01-024 is the covenant, its establishing, breach, vengeance and remembrance (every place is a statement of «בְּרִית»); the scattering is the vengeance it names and the remembering is its keeping. U0159's idea is the exile and the return, with the new exodus. They meet in Lev 26:40-45 and Deut 4:27-31, and are related; they are not one idea.
+
+**Change to the list.** None (U0024 is merged into the covenant with Israel by D01-02).
+
+### D01-11. U0065 and U0066: "Ye shall be holy" and "I am YHWH which sanctify you"
+
+**Question.** Whether g01-067 (U0066) is the same concept as g08.E120 and g09 5 (in U0065).
+
+**Entries and records.** g01-067 (Lev.P3.concept.2): YHWH makes his people, priests and holy things holy (Lev 20:8; 21:8, 15, 23; 22:9, 16, 32) and is treated as holy among those near him (10:3); its own Belongs to is g01-066, which is in U0065. g08.E120 (Heb.P3.C.015, God's people made holy, ὁ ἁγιάζων, Heb 2:11; 13:12) and g09 5 (1Thess.P3.concept.08, 1Cor.P3.CON26, holiness as God's making his people holy) judged "same idea" with g01-067; g01 judged both "related but distinct" (in Hebrews the Son sanctifies by his offering, in Leviticus YHWH by his commands and presence), noting that a merge could be argued on "he who sanctifies".
+
+**Options and support.**
+1. One concept: Leviticus sets the command and YHWH's act in one statement, «וְהִתְקַדִּשְׁתֶּם וִהְיִיתֶם קְדֹשִׁים ... וּשְׁמַרְתֶּם אֶת־חֻקֹּתַי ... אֲנִי יְהוָה מְקַדִּשְׁכֶם» (Lev 20:7-8), and again «וְלֹא תְחַלְּלוּ ... אֲנִי יְהוָה מְקַדִּשְׁכֶם הַמּוֹצִיא אֶתְכֶם» (22:32-33); U0065 already joins the command (g01-066) and God's sanctifying (g08.E120, g09 5) by agreed pairs, and its Description names a holiness that God "wills, calls them to and works in them".
+2. Two concepts: the agent and means differ between Leviticus and Hebrews; g01-067 also holds the priests and the holy things.
+
+**Decision and reason.** One concept. The text does not set YHWH's sanctifying beside the command as a second idea: it gives it as the ground of the same command in the same breath (Lev 20:7-8; 22:31-33), and Lev 21:8 applies the same formula to the priest («קָדֹשׁ יִהְיֶה־לָּךְ כִּי קָדוֹשׁ אֲנִי יְהוָה מְקַדִּשְׁכֶם»). g01 itself places g01-067 beneath g01-066. Once U0065 holds God's making his people holy (Heb 2:11; 1 Thess 4:3, 7; 5:23), g01-067 is the Leviticus statement of that part. That in Hebrews the one who sanctifies is the Son is the later text's own claim on the idea, to be recorded by the concept study, and does not make another concept. Lev 10:3, YHWH sanctified among those near him, lies near U0053 and is kept in the merged entry as its record places it.
+
+**Change to the list.** Merge U0066 into U0065. Lev.P3.concept.2 is added to U0065's merged records; «אֲנִי יְהוָה מְקַדִּשְׁכֶם» to its original terms; the holiness of priests and holy things (Lev 21-22) to its Includes.
+
+### D01-12. U0065 and U0128: the holiness of God's people and the holy people, his treasured possession
+
+**Question.** Whether g01-066 and g07.E98 (U0065) and g02.E004 (U0128) are one concept.
+
+**Entries and records.** g01-066 (Lev.P3.concept.1, Num.P3.C.017), g07.E98 (1Pet.P3.concept.7), g02.E004 (Deut.concept.6). g01 and g07 judged "same idea" (Lev 20:26 with Deut 14:2; 1 Pet 2:9 with Exod 19:5-6 and Deut 7:6); g02 judged both "related but distinct": g01-066 and g07.E98 are the command "you shall be holy", g02.E004 the holy status given by YHWH's choice. U0128 also holds Mal 3:17 (g06.16) and Titus 2:14 (g12.E40), where the people are YHWH's own possession and holiness is not named.
+
+**Options and support.**
+1. One concept: Lev 20:26 «וִהְיִיתֶם לִי קְדֹשִׁים ... וָאַבְדִּל אֶתְכֶם מִן־הָעַמִּים לִהְיוֹת לִי» and Deut 14:2 «עַם קָדוֹשׁ אַתָּה ... וּבְךָ בָּחַר יְהוָה לִהְיוֹת לוֹ לְעַם סְגֻלָּה» both ground holiness in being set apart to be YHWH's, and each is followed by the laws of clean food (Lev 20:25; Deut 14:3-21); 1 Peter joins the command (1:15-16) and the titles (2:9).
+2. Two concepts: the authors return to two ideas with their own words: the command grounded in YHWH's holiness («קְדֹשִׁים תִּהְיוּ כִּי קָדוֹשׁ אֲנִי», Lev 11:44-45; 19:2; 1 Pet 1:16), and the people as YHWH's own treasured possession («סְגֻלָּה», Exod 19:5; Deut 7:6; 14:2; 26:18; Mal 3:17; περιούσιος, Titus 2:14; περιποίησις, 1 Pet 2:9).
+
+**Decision and reason.** Two concepts, which overlap. U0128 is named and held together by the possession, YHWH's choosing a people "to be his" as treasure, and two of its three records (Malachi, Titus) do not speak of the people's holiness at all. U0065 is held together by the command and God's work of holiness in his people's conduct. Deuteronomy's "holy people" (Deut 7:6; 14:2; 26:19; 28:9) stands in both and joins them, so the two are related, as both g01's and g02's notes say; but the possession is not the holiness, and a merge would lose what the Malachi and Titus records speak of.
+
+**Change to the list.** None.
+
+### D01-13. U0098 and U0140: the torah of YHWH and the book of the Torah of Moses
+
+**Question.** Whether g01-099 (U0098, the torah of YHWH in the Psalms) and g02.E020, G05-028 and g06.103 (U0140, the book of the Torah of Moses) are one concept.
+
+**Entries and records.** g01-099 (Ps.P3.CON07); g02.E020 (Deut.concept.37, Josh.P3.concept.8), G05-028 (2Kgs.P3.concept.10), g06.103 (Mal.concept.21, Ezra.concept.6). g01 judged "same idea" with each; g02 did not judge; g05 and g06 judged "related but distinct": g01-099 is the instruction as delight and meditation, U0140 the written book of Moses as the standard of kings and of worship "as it is written". U0098 also merges g07.E36 (Neh.concept.14, Jas.P3.concept.16).
+
+**Options and support.**
+1. One concept. The Psalms take up the words of the book: «וּבְתוֹרָתוֹ יֶהְגֶּה יוֹמָם וָלָיְלָה» and «וְכֹל אֲשֶׁר־יַעֲשֶׂה יַצְלִיחַ» (Ps 1:2-3) answer «סֵפֶר הַתּוֹרָה הַזֶּה ... וְהָגִיתָ בּוֹ יוֹמָם וָלַיְלָה ... כִּי־אָז תַּצְלִיחַ» (Josh 1:8), the same verb, time phrase and promise. Ezra 7:10 calls the Torah of Moses (7:6) «תּוֹרַת יְהוָה»; Neh 9:13-14, in U0098, names the torah given at Sinai «בְּיַד מֹשֶׁה עַבְדֶּךָ», as Mal 3:22 «תּוֹרַת מֹשֶׁה עַבְדִּי אֲשֶׁר צִוִּיתִי אוֹתוֹ בְחֹרֵב» in U0140. Both units describe the instruction given at Sinai or Horeb by Moses, kept, taught to the children (Ps 78:5; Deut 6:7) and meditated day and night.
+2. Two concepts: the written book used as a standard in history and worship is one idea; the instruction under its several names as delight and life is another.
+
+**Decision and reason.** One concept. The difference that g05 and g06 name is a difference of aspect, the book read and obeyed and the instruction loved, and the text joins the two aspects in the same words (Josh 1:8 and Ps 1:2-3) and names the same thing by both names (Ezra 7:6, 10; Neh 9:13-14; Mal 3:22). The authors return to one idea, YHWH's torah given by Moses, to be kept, read, taught, meditated and done.
+
+**Change to the list.** Merge U0098 and U0140 into one entry, named "The torah of YHWH given by the hand of Moses: written in the book, read and taught, meditated day and night, delighted in and done as it is written". Its merged records are Ps.P3.CON07, Neh.concept.14, Jas.P3.concept.16, Deut.concept.37, Josh.P3.concept.8, 2Kgs.P3.concept.10, Mal.concept.21 and Ezra.concept.6; the open disagreements of both units (among them the Malachi and Ezra merge of g06.103, and James's "perfect law of liberty") are kept in it; its relations are those of both units (U0098 beneath U0534; U0140 beneath U0139), which by D01-16 become one.
+
+### D01-14. U0098 and U0116: the law of God and life, blessing and curse
+
+**Question.** Whether g07.E36 (U0098) and g01-117 (U0116) are one concept.
+
+**Entries and records.** g07 judged "same idea": Neh 9:29 «אֲשֶׁר־יַעֲשֶׂה אָדָם וְחָיָה בָהֶם» quotes Lev 18:5 «אֲשֶׁר יַעֲשֶׂה אֹתָם הָאָדָם וָחַי בָּהֶם», the centre of g01-117. g01 judged "related but distinct": g07.E36 is the law itself, g01-117 the life, blessing and curse that follow.
+
+**Options and support.**
+1. One concept: the same verse is the ground of both.
+2. Two concepts: U0098's idea is what the torah is (good, true, perfect, life-giving, the delight of the one who keeps it); U0116's is the two outcomes set before Israel by YHWH and sent on it (Lev 26; Deut 11:26-28; 27-28; 30:15-20).
+
+**Decision and reason.** Two concepts. Neh 9:29 cites Lev 18:5 to say that the judgements give life to the one who does them, which is the torah's character; U0116 sets life and death, blessing and curse before Israel and tells how YHWH sends them. The shared verse joins them as related concepts; it does not make the law and its sanctions one idea.
+
+**Change to the list.** None.
+
+### D01-15. U0098 and U0139: the torah and hearing YHWH's voice
+
+**Question.** Whether g02.E019 (U0139, hearing YHWH's voice and doing his word: "it is your life") and g07.E36 (U0098) are one concept.
+
+**Entries and records.** g02 judged "same idea" (Deut 4:1; 30:15-20; 32:47 «כִּי־הוּא חַיֵּיכֶם» with Neh 9:29 and Jas 1:25); g07 judged "related but distinct" (g02.E019 is hearing and doing, which g07 judged one with g07.E35, U0534).
+
+**Options and support.**
+1. One concept: the word heard is the torah, and both call it life.
+2. Two concepts: one is the torah, the other the hearer's hearing and doing.
+
+**Decision and reason.** Two concepts. U0139 is the act required of Israel, to hear and do, and the rebellion of those who do not; U0098 is the torah that is heard. The text joins them (Deut 32:46-47 "all the words of this torah ... it is your life"), and they stand as related concepts, which the list already places one beneath the other (U0098 beneath U0534, which by D01-16 becomes one with U0139).
+
+**Change to the list.** None.
+
+### D01-16. U0139 and U0534: hearing YHWH's voice and doing it, and hearing the word of God and doing it
+
+**Question.** Whether g02.E019 (U0139) and g07.E35 (U0534) are one concept.
+
+**Entries and records.** g07.E35 (Neh.concept.10, Jas.P3.concept.15, Luke.P3.concept.39), with g11.062 (Mark.P3.concept.hearing) in U0534. g07 judged "same idea": Deut 4:1 and 30:14 join hearing and doing, as Neh 8:14-17, Jas 1:22 and Luke 8:21. g02 judged "related but distinct": g07.E35 centres on hearing with understanding (Neh 8) and the self-deceived hearer, g02.E019 on the word as life, neither added to nor taken from; it noted that a reader could take them as one. U0139 also merges G05-024 (hearing set against rebellion against YHWH's mouth).
+
+**Options and support.**
+1. One concept. The later texts take up Deuteronomy's hearing in its own words: Mark 12:29 quotes Deut 6:4 «שְׁמַע יִשְׂרָאֵל» (Ἄκουε, Ἰσραήλ); Mark 9:7 «ἀκούετε αὐτοῦ» answers Deut 18:15 «אֵלָיו תִּשְׁמָעוּן»; Luke 8:21 «οἱ τὸν λόγον τοῦ θεοῦ ἀκούοντες καὶ ποιοῦντες» and 11:28 «ἀκούοντες ... καὶ φυλάσσοντες» have the pairing of Deut 6:3 «וְשָׁמַעְתָּ ... וְשָׁמַרְתָּ לַעֲשׂוֹת»; James' doer and hearer (1:22-25) is the same pairing.
+2. Two concepts: understanding and the reading of the law (Nehemiah) and the self-deceived hearer (James) are not the Deuteronomic word as life.
+
+**Decision and reason.** One concept. The idea that the authors return to is that God's word is to be heard and done, and that refusing to hear is rebellion; the New Testament records take it up in Deuteronomy's own words and from its own verses. Understanding (Neh 8:8, 12) and the word as life (Deut 32:47) are aspects that the merged entry holds; neither is a second idea. The disagreement within U0534 whether Nehemiah's record is the same idea as the rest is that unit's own, outside this share, and is kept in the merged entry.
+
+**Change to the list.** Merge U0139 and U0534 into one entry, named "Hearing the word of YHWH and doing it, and rebellion against his mouth". Its merged records are Deut.concept.8, Jer.P3.concept.24, 1Kgs.P3.concept.22, Ezek.concept.9, Neh.concept.10, Jas.P3.concept.15, Luke.P3.concept.39 and Mark.P3.concept.hearing; it keeps the open disagreements of both units and the relations of both (U0139 beneath U0013; U0140 and, by D01-13, the merged torah entry beneath it).
+
+### D01-17. U0338 and U0404: the curse written in the law of Moses carried out, and the covenant broken and its curses carried out
+
+**Question.** Whether G05-013 (U0404) and g04.25 (U0338) are one concept.
+
+**Entries and records.** G05-013 (Jer.P3.concept.03, Ezek.concept.15, Lam.P3.CON03); g04.25 (Mic.P3.concept.14, Zeph.P3.concept.15, Dan.P3.concept.12). g05 judged "same idea"; g04 judged its own entry broader, because it also holds the restoration set after the curse (Zeph 3:19-20), and wrote that if the restoration is treated apart, its curse half and G05-013 are the same idea.
+
+**Options and support.**
+1. One concept: both name the curses written in the covenant of the law of Moses as carried out on YHWH's people: «וַתִּתַּךְ עָלֵינוּ הָאָלָה וְהַשְּׁבֻעָה אֲשֶׁר כְּתוּבָה בְּתוֹרַת מֹשֶׁה ... וַיָּקֶם אֶת־דְּבָרָיו» (Dan 9:11-12); «וָאָבִיא עֲלֵיהֶם אֶת־כָּל־דִּבְרֵי הַבְּרִית־הַזֹּאת» (Jer 11:8); «בִּצַּע אֶמְרָתוֹ אֲשֶׁר צִוָּה מִימֵי־קֶדֶם» (Lam 2:17); and the same curses in the same words (Mic 6:14-15 and Ezek 4:16 from Lev 26:26).
+2. Two concepts, or g04.25 broader: g04.25 holds the restoration after the curse.
+
+**Decision and reason.** One concept for the curse carried out: both members agree that it is one idea, and the texts name the same written curses fulfilled. Whether Zephaniah's restoration belongs within g04.25 or to the restoring of fortunes (U0274) is the open question already recorded in U0338, and it does not divide the curse.
+
+**Change to the list.** Merge U0404 into U0338 (and, by D01-18, both into U0116). Jer.P3.concept.03, Ezek.concept.15 and Lam.P3.CON03 are added to the merged records; U0338's open question on the restoration half (with U0274) is kept.
+
+### D01-18. U0116 and U0338: blessing and curse set before Israel, and the curse written carried out
+
+**Question.** Whether g01-117 and g06.55 (U0116) and g04.25 (U0338) are one concept.
+
+**Entries and records.** g01 judged g01-117 and g04.25 "same idea" (Lev 26:14-39 with Dan 9:11, 13 «כַּאֲשֶׁר כָּתוּב בְּתוֹרַת מֹשֶׁה»); g06 judged g06.55 and g04.25 "same idea" (Dan 9:11-13 with Zech 8:13-15; Mal 2:2; 3:9-12). g04 judged both "related but distinct": g01-117 is the conditional rule, g04.25 the curse carried out on a given generation, "one is the law, the other its fulfilment".
+
+**Options and support.**
+1. One concept: the curse carried out is named by the texts as the curse that was written and set before Israel (Dan 9:11, 13; Jer 11:3, 8 «אָרוּר הָאִישׁ אֲשֶׁר לֹא יִשְׁמַע אֶת־דִּבְרֵי הַבְּרִית הַזֹּאת», after Deut 27:26), in the words of Lev 26 and Deut 28 (Mic 6:14-15; Lam 2:20; 4:10 with Lev 26:29).
+2. Two concepts: the sanction set out and the sanction carried out.
+
+**Decision and reason.** One concept. The pass records, within each concept, its timeline: what is spoken at one time and fulfilled at another, and what the text says was fulfilled. The authors of Daniel, Jeremiah, Lamentations, Ezekiel and Micah do not speak of a new idea; they say that the curse set before Israel "as it is written" has come. The set-out and the carried-out are therefore one concept with a timeline, which the concept study records. U0116 also holds the blessing and the curse turned to blessing (Zech 8:13), which g04.25's restoration half answers.
+
+**Change to the list.** Merge U0338 (with U0404, D01-17) into U0116. The merged entry is named "Blessing and curse, life and death, set before Israel by YHWH's statutes, and the curse written in the law of Moses carried out"; its merged records are Lev.P3.concept.20, Deut.concept.9, Zech.P3.concept.16, Mal.concept.17, Mic.P3.concept.14, Zeph.P3.concept.15, Dan.P3.concept.12, Jer.P3.concept.03, Ezek.concept.15 and Lam.P3.CON03; it keeps the open disagreements of the three units and their relations (U0404 beneath U0013 or its entry (b) by D01-01; U0301 beneath U0404).
+
+### D01-19. U0116 and U0404: blessing and curse set before Israel, and the covenant broken and its curses carried out
+
+**Question.** Whether g01-117 (U0116) and G05-013 (U0404) are one concept.
+
+**Entries and records.** g01 judged "same idea" (Lev 26:25 «חֶרֶב נֹקֶמֶת נְקַם־בְּרִית» with Jer 11:3, 8); g05 judged "related but distinct" (the sanction set before Israel and the sanction carried out on a covenant broken), writing that the council may judge them one.
+
+**Options and support.** As in D01-18: one concept with a timeline, or the set-out and the carried-out kept as two.
+
+**Decision and reason.** One concept, for the reason given in D01-18: G05-013's curses are those Leviticus and Deuteronomy set out, named as now sent in the same words (Ezek 4:16 and 14:13 «שֹׁבֵר מַטֵּה־לֶחֶם» from Lev 26:26; Lam 2:20; 4:10 from Lev 26:29; Jer 11:3, 8).
+
+**Change to the list.** As in D01-17 and D01-18: U0404 is merged with U0338 into U0116.
+
+### D01-20. U0116 and U0665: blessing and curse, and curse and blessing in Galatians
+
+**Question.** Whether g02.E025 (U0116) and g08.E92 (U0665, κατάρα, εὐλογία) are one concept.
+
+**Entries and records.** g08.E92 (Gal.P3.K009). g08 judged "same idea": Gal 3:10 quotes Deut 27:26 and argues from the curse set before Israel. g02 judged "related but distinct": g08.E92 joins the curse of the law to the anathema on another gospel and to the blessing of Abraham for the nations, which g02.E025 does not hold.
+
+**Options and support.**
+1. One concept: «Ἐπικατάρατος πᾶς ὃς οὐκ ἐμμένει πᾶσιν τοῖς γεγραμμένοις ἐν τῷ βιβλίῳ τοῦ νόμου» (Gal 3:10) is Deut 27:26.
+2. Two concepts: the blessing of Galatians is "the blessing of Abraham" that comes to the nations (Gal 3:8, 14, quoting Gen 12:3; 18:18), not the blessing of Deut 28; Galatians sets the curse of the law against that blessing and says that Christ became a curse (3:13, quoting Deut 21:23).
+
+**Decision and reason.** Two concepts. Galatians' curse is the curse of U0116, quoted from Deuteronomy, and Gal 3:10 is later Scripture taking it up; but its blessing is the blessing of the nations in Abraham (U0017), and its idea is the curse borne by Christ so that Abraham's blessing reaches the nations. That joins two concepts of the earlier books in an argument of its own; it is not the blessing and curse set before Israel.
+
+**Change to the list.** No merge. Gal.P3.K009 is named also in the Merged records of U0116, as a record that takes up its curse (Deut 27:26 in Gal 3:10), with the reading of Galatians recorded there as later disclosure.
+
+### D01-21. U0159 and U0338: scattering and gathering, and the curse written carried out
+
+**Question.** Whether g07.E03 (U0159) and g04.25 (U0338) are one concept.
+
+**Entries and records.** g07.E03 (in U0159, the word God commanded Moses: scattering for unfaithfulness, gathering on return, Neh 1:8-9; 9:30). g07 judged "same idea" (Dan 9:7, 11-13 and Neh 1:8; Zeph 3:19-20 from Deut 30:3; Neh 1:9 from Deut 30:4); g04 judged its own entry broader: the scattering and the gathering are the exile-and-restoration part of g04.25.
+
+**Options and support.**
+1. One concept: both are the sanction written by Moses, owned in confession as carried out, with the restoration after it.
+2. Two concepts: the scattering and the gathering home are one of the curses and its reversal; U0338's curses are also futility, famine and invasion (Mic 6:13-16; Zeph 1:13), which Nehemiah does not name.
+
+**Decision and reason.** Two concepts. U0159 is an idea that the authors develop at length in its own terms, the scattering among the peoples and the gathering to the land as a new exodus (Deut 4:27-31; 30:1-5; Jer 16:14-15; Ezek 20:34; Neh 1:8-9); the exile is one of the curses of U0338 (with U0116 by D01-18), and the gathering one of its reversals. g04's judgement, its own entry broader, matches the texts; they are related and overlapping, not one.
+
+**Change to the list.** None.
+
+### D01-22. U0128 and U0557: God's treasured possession and God's people by mercy
+
+**Question.** Whether g12.E40 (U0128, God's own people, λαὸς περιούσιος, Titus 2:14) and g07.E67 and g10.E18 (U0557) are one concept.
+
+**Entries and records.** g12.E40 (Titus.concept.9); g07.E67 (Luke.P3.concept.12, 1Pet.P3.concept.12); g10.E18 (Col.concept.19). g07 judged g07.E67 and g12.E40 "same idea" (Titus 2:14 and 1 Pet 2:9 bear the title of Exod 19:5); g10 judged g10.E18 and g12.E40 "same idea" (Israel's Sinai titles given to God's chosen); g12 did not judge g07.E67 and judged g10.E18 "related but distinct".
+
+**Options and support.**
+1. One concept: the same transfer of Israel's titles to those Christ redeemed (Titus 2:14; 1 Pet 2:9; Col 3:12).
+2. Two concepts: U0128 is YHWH's own possession (Exod 19:5; Deut 7:6; 14:2; Mal 3:17; Titus 2:14); U0557 is belonging to God's people by mercy and promise, not by descent (Luke 3:8; 19:9; Gal 3:7, 29; Rom 9:8; 1 Pet 2:10).
+
+**Decision and reason.** Two concepts. Titus 2:14 «καθαρίσῃ ἑαυτῷ λαὸν περιούσιον» takes up Exod 19:5 and Deut 14:2, and so belongs to the possession, as Mal 3:17 does; U0557's idea is the denial that descent gives a claim and the giving of the names to those who were not a people. 1 Pet 2:9-10 bears on both, which makes them related. Whether U0557's own two strands (Abraham's children by faith; Israel's names given to those who were not a people) are one concept is that unit's open question, outside this share.
+
+**Change to the list.** None.
+
+### D01-23. U0139 and U0468: hearing YHWH's voice, and the prophets YHWH sends
+
+**Question.** Whether G05-024 (U0139, hearing YHWH's voice and rebellion against his mouth) and g06.36 (U0468, the prophets YHWH sends and the response to his word by them) are one concept.
+
+**Entries and records.** g06 judged "same idea": the same sending and refusal in the same words (Jer 7:25-26 «וָאֶשְׁלַח ... הַשְׁכֵּם וְשָׁלֹחַ וְלוֹא שָׁמְעוּ אֵלַי»; 2 Chr 36:15-16), one idea "seen from its two ends". g05 judged "related but distinct": in its entries the sending is G05-032 and G05-024 is the hearing of the word sent.
+
+**Options and support.**
+1. One concept: the prophets are sent and not heard; the refusal of the prophets' word is the refusal of YHWH's voice.
+2. Two concepts: U0139 is hearing YHWH's word, by whatever means it comes (the commandment, Deut 30:11-14; the word to the man of God, 1 Kgs 13), and the rebellion of those who refuse; U0468 is the sending of the prophets and what follows the response.
+
+**Decision and reason.** Two concepts. Jer 7:23-26 joins them, «שִׁמְעוּ בְקוֹלִי» and the prophets sent and not heard, but U0139 does not depend on the prophets (its centre in Deuteronomy is the commandment given at Horeb), and U0468 is the prophetic sending, which by D01-24 and D01-25 is one concept with the word of YHWH by his prophets. They are related; the list may record that U0468 names the refusal that U0139 defines.
+
+**Change to the list.** None.
+
+### D01-24. U0179 and U0285: the word of YHWH and his prophet, and the word of YHWH to and by his prophets
+
+**Question.** Whether g02.E075 (U0179) and g03-prophet (U0285) are one concept.
+
+**Entries and records.** g02.E075 (1Sam.concept.9): YHWH reveals himself to Samuel by his word, establishes him as a prophet and lets none of his words fall (1 Sam 3:1, 19-21). g03-prophet (Jonah.P3.concept.08, Amos.P3.concept.1, Hos.P3.concept.22). g02 judged "same idea"; g03 did not judge the pair.
+
+**Options and support.**
+1. One concept: in each the word of YHWH comes to a man whom YHWH makes his prophet, and by him YHWH speaks to Israel: «כִּי־נִגְלָה יְהוָה אֶל־שְׁמוּאֵל ... בִּדְבַר יְהוָה» (1 Sam 3:21), «וַיְהִי דְּבַר־יְהוָה אֶל־יוֹנָה» (Jonah 1:1), «כִּי אִם־גָּלָה סוֹדוֹ אֶל־עֲבָדָיו הַנְּבִיאִים» (Amos 3:7), «וּבְנָבִיא הֶעֱלָה יְהוָה אֶת־יִשְׂרָאֵל» (Hos 12:14).
+2. Two concepts: U0179 is the prophet confirmed by the fulfilment of his words, which belongs to the word that does not fail (U0117), beneath which U0179 is placed.
+
+**Decision and reason.** One concept. The centre of the 1 Samuel record is YHWH's revealing himself to Samuel by his word and establishing him as a prophet (3:19-21); that is the coming of YHWH's word to and through his prophet, the idea of g03-prophet. The fulfilment of his words is the mark by which all Israel knew it (3:20), and it keeps U0179's relation to U0117; it is not a second idea. No member judged the pair otherwise.
+
+**Change to the list.** Merge U0179 into U0285 (and, by D01-25, with U0468). 1Sam.concept.9 is added to the merged records; U0179's relation beneath U0117 is carried to the merged entry.
+
+### D01-25. U0285 and U0468: the word of YHWH to and by his prophets, and the prophets YHWH sends
+
+**Question.** Whether g03-prophet (U0285) and g06.36 (U0468) are one concept.
+
+**Entries and records.** g03 judged "same idea"; g06 did not judge the pair.
+
+**Options and support.**
+1. One concept: U0468's own name is "the word of YHWH by the hand of his prophets", and its records hold the prophet's word heard as YHWH's own voice (Hag 1:12 «וַיִּשְׁמַע ... בְּקוֹל יְהוָה אֱלֹהֵיהֶם וְעַל־דִּבְרֵי חַגַּי הַנָּבִיא כַּאֲשֶׁר שְׁלָחוֹ») and Malachi as YHWH's speech by his messenger, which is U0285's centre; U0285's records hold the refusal of the prophets (Amos 2:11-12 «וְעַל־הַנְּבִיאִים צִוִּיתֶם לֵאמֹר לֹא תִּנָּבְאוּ»; Hos 9:7), which is U0468's centre. Kings states both in one verse: «וַיָּעַד יְהוָה ... בְּיַד כָּל־נְבִיאָיו ... וַאֲשֶׁר שָׁלַחְתִּי אֲלֵיכֶם בְּיַד עֲבָדַי הַנְּבִיאִים» (2 Kgs 17:13).
+2. Two concepts: U0285 is the commission and the word coming to the prophet; U0468 the sending and the outcome that follows the people's response in each reign.
+
+**Decision and reason.** One concept. Both are YHWH speaking his word by the prophets he raises and sends, with the hearing or refusal of it; each unit holds what the other centres on, and the texts state the two together (2 Kgs 17:13; Amos 2:11-12; 3:7; Hag 1:12; Zech 1:4-6). The difference between the entries is of the books' emphasis.
+
+**Change to the list.** Merge U0285 and U0468 (with U0179, D01-24) into one entry, named "The word of YHWH to and by his prophets, whom he raises and sends, and the hearing or refusing of it". Its merged records are Jonah.P3.concept.08, Amos.P3.concept.1, Hos.P3.concept.22, 2Chr.P3.concept.08, Hag.concept.8, Zech.P3.concept.4, Mal.concept.24, Ezra.concept.18 and 1Sam.concept.9; it keeps the open disagreements of the three units, among them g06's question on the merge of its five records and g03's on its three.
+
+### D01-26. U0468 and U0571: the prophets YHWH sends, and the prophets sent and rejected
+
+**Question.** Whether g06.36 (U0468) and g07.E84 and g10.E111 (U0571) are one concept.
+
+**Entries and records.** g06 judged g06.36 "same idea" with g07.E84 (Luke 11:49-51; 13:34 with 2 Chr 24:19-22; 36:16) and with g10.E111; g07 judged its own entry narrower; g10 judged "related but distinct".
+
+**Options and support.**
+1. One concept: Luke 11:51 reaches back to 2 Chr 24:20-22, and the sending and the refusal are the same.
+2. Two concepts: U0571 is the rejection and killing of the prophets by their own people, carried to Jesus as the last sent, the Son killed after the servants, with the blood coming on this generation (Luke 11:49-51; 20:10-15; Matt 23:29-39; Acts 7:51-52); U0468 is the sending and the response either way, including the hearing that prospered the building (Hag 1:12; Ezra 6:14).
+
+**Decision and reason.** Two concepts, U0571 narrower. The text joins them (Luke 11:51 names Zechariah of 2 Chr 24:20-22; 2 Chr 36:16 «וַיִּהְיוּ מַלְעִבִים בְּמַלְאֲכֵי הָאֱלֹהִים»), but U0571 is one response, the killing of the sent, which the Gospels and Acts develop as their own idea and carry to Jesus. A particular form that the text develops is a concept of its own with its relation. g07's judgement, narrower, matches the texts; the application to Jesus is later disclosure, recorded by the concept study apart from what the first hearers of Chronicles could understand.
+
+**Change to the list.** None. U0571 may be placed beneath the merged entry of D01-25, as g07 judged.
+
+### D01-27. U0557 and U0653: God's chosen people and the believers as one family
+
+**Question.** Whether g10.E18 (U0557, God's chosen people: holy, beloved, faithful) and g09 28 (U0653, the church as brothers, a family of God) are one concept.
+
+**Entries and records.** g10 judged "same idea": the same titles given to Gentile believers by the same author (Col 1:2; 3:12; 1 Thess 1:4 «ἀδελφοὶ ἠγαπημένοι ὑπὸ θεοῦ, τὴν ἐκλογὴν ὑμῶν»; 2 Thess 2:13). g09 judged "related but distinct"; g10 noted that g09 28 is centred on the church as brothers, which in its file is another entry (E103).
+
+**Options and support.**
+1. One concept: chosen, beloved and brothers are joined in each verse.
+2. Two concepts: U0653 is the believers as one family, brothers, children of one Father; U0557 is belonging to God's people by mercy, not descent, with Israel's names given.
+
+**Decision and reason.** Two concepts. The words meet in the address of the letters, but the idea of U0653 is the brotherhood of the believers, and that of U0557 the ground of belonging to God's people. g10's own note places the brotherhood in another of its entries.
+
+**Change to the list.** None.
+
+### D01-28. U0159 and U0275: scattering and gathering, and the return to Egypt and the new exodus
+
+**Question.** Whether g03's entry 30.1 (U0275, Hosea's return to Egypt and the new exodus) and g06.48, g04.26.1 and G05-052 (U0159) are one concept.
+
+**Entries and records.** g03 judged its entry "same idea" with g06.48 (not judged by g06); g04 judged g04.26.1 broader than it; g05 judged G05-052 broader than it.
+
+**Options and support.**
+1. One concept: Hosea's exile is told as a return to Egypt (Hos 8:13 «הֵמָּה מִצְרַיִם יָשׁוּבוּ»; 9:3 «וְשָׁב אֶפְרַיִם מִצְרַיִם וּבְאַשּׁוּר טָמֵא יֹאכֵלוּ») and the return as a new exodus (2:16-17; 11:11), which is U0159's idea.
+2. Two concepts: Hosea's form, the exodus undone and done again, is a particular form of the scattering and the gathering.
+
+**Decision and reason.** Two concepts, U0275 narrower. U0159 already holds the new exodus as the form of the return; Hosea's undoing of the exodus as the form of the judgement (8:13; 9:3; and against it 11:5 «לֹא יָשׁוּב אֶל־אֶרֶץ מִצְרַיִם») is a particular form that Hosea develops and returns to. Both g04 and g05 judged their entries broader, which matches the texts.
+
+**Change to the list.** None.
+
+### D01-29. U0159 and U0301: scattering and gathering, and exile
+
+**Question.** Whether g02.E046 (U0159, exile and return) and g03's entry 53 (U0301, exile: removal from YHWH's presence and from the land) are one concept.
+
+**Entries and records.** g02 judged "same idea"; g03 judged "related but distinct". U0301 also merges G05-016.
+
+**Options and support.**
+1. One concept: the exile of U0301 is the scattering of U0159.
+2. Two concepts: U0301 is the exile itself, named as removal from YHWH's face and from his land («גָּלֹה יִגְלֶה מֵעַל אַדְמָתוֹ», Amos 7:11, 17; «הֵסִיר יְהוָה אֶת־יִשְׂרָאֵל מֵעַל פָּנָיו ... וַיִּגֶל יִשְׂרָאֵל מֵעַל אַדְמָתוֹ», 2 Kgs 17:23), without the gathering; U0159 is the scattering and the gathering together.
+
+**Decision and reason.** Two concepts. The exile as removal from the presence is an idea the authors return to in its own words (2 Kgs 17:18, 23; 24:20; Amos 7:11, 17), and U0159 holds it only as the first half of scattering and gathering. They are related as a part to a whole, not one idea.
+
+**Change to the list.** None.
+
