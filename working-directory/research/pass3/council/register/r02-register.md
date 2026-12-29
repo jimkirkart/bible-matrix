@@ -740,3 +740,25 @@ The register of the matters handed on to the concept council by the analysts of 
 - **Positions.** The Masoretic vowels read «וַיַּרְא», "he saw"; the Greek of 3 Kingdoms 19:3 reads «ἐφοβήθη», "he feared", as וַיִּרָא; the consonants allow both. The edition's reading is kept and the other recorded (1Kgs.P3.H-24).
 - **Support.** 19:3 «וַיַּרְא וַיָּקָם וַיֵּלֶךְ אֶל־נַפְשׁוֹ»; Rahlfs, CCAT 14.1Kings.mlxx.
 - **What would settle it.** The word study and a text-critical ruling.
+
+## 2 Kings
+
+The other matters of 2 Kings are gathered into R02-001 (H-05), R02-005 (H-03), R02-006 (H-08), R02-020 (H-01), R02-021 (H-02), R02-022 (H-09) and R02-068 (H-04).
+
+### R02-084. The feeding accounts of the Gospels and 2 Kings 4:42-44
+
+- **Books and records.** 2 Kings H-06; John John.6.5a>L1 (holds in John's matrix); Matthew Matt.14.15b>L2 (completed by Matthew's analyst); Luke Luke.9.12b>L3 and >L8 (removed by Luke's analyst).
+- **The matter.** The analysts of the later books disagree on whether the Gospel feedings take up 2 Kgs 4:42-44, where a hundred men are fed from twenty loaves by YHWH's word, with food left over.
+- **Positions.**
+  1. The John and Matthew analysts hold or complete their links; the Luke analyst removed his (as the 2 Kings record reports them).
+  2. 2 Kgs 4:42-44 is a feeding by YHWH's word with food left over, and John 6:9 alone shares the barley loaves (κριθίνους); the judgement belongs to the later books (2 Kings H-06).
+- **Support.** 2 Kgs 4:44 «וַיֹּאכְלוּ וַיּוֹתִרוּ כִּדְבַר יְהוָה»; 2 Kgs 4:42 «לֶחֶם בִּכּוּרִים עֶשְׂרִים־לֶחֶם שְׂעֹרִים»; John 6:9.
+- **What would settle it.** A common ruling by the link families for the Gospels.
+
+### R02-085. Egypt as a broken reed: 2 Kings 18:21 (and Isaiah 36:6) and Ezekiel 29:6-7
+
+- **Books and records.** 2 Kings H-07 (matrix inbound from Ezek.29.6a; 2Kgs.18.19a; Isa 36:6, added parallel).
+- **The matter.** Ezekiel is earlier than 2 Kings by the reference, but the image of the reed stands in the Rabshakeh's speech, which 2 Kings and Isaiah 36 tell in the same words.
+- **Positions.** If a link is made, it runs from 2 Kgs 18:21 to Ezek 29:6-7; it was not made, because the image is the Assyrian's and Ezekiel does not quote him (2 Kings H-07).
+- **Support.** 2 Kgs 18:21 «מִשְׁעֶנֶת הַקָּנֶה הָרָצוּץ»; Ezek 29:6 «מִשְׁעֶנֶת קָנֶה»; Isa 36:6.
+- **What would settle it.** The Ezekiel analyst's judgement, and a ruling whether a shared image spoken by a different speaker is a link or an image record.
