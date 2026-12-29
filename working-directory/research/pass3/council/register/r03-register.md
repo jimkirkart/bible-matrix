@@ -31,7 +31,7 @@ Pass 3 concept council, "The dispute register" (brief `instructions/pass3/BRIEF-
 ### R03-A02. Links between books whose order of writing the reference of facts leaves open: the general rule
 
 - **Matter.** The reference of facts gives many New Testament books overlapping ranges and leaves the direction of a link between them to the analysts (`order-of-writing.md`, "The rule"). Where the texts do not show which is later, how is the relation to be recorded?
-- **Handed on by (my books).** 1 Thessalonians 1Thess.P3.handed.10 (James, Luke 21:34-36, 1 Pet 3:9); 2 Corinthians 2Cor.HO1 (Galatians, 1 Peter, James, Hebrews, Jude, 2 Peter, Luke); Titus Titus.handon.1 (Titus with 1-2 Timothy; also R03-A05); 1 Timothy 1Tim.P3.ho.1 (1 Timothy with Titus and 1 Peter; also R03-A05); John H-22 (John 21:24 and 3 John 12); Revelation Rev.P3.H02 (Revelation and John, ἐξεκέντησαν of Zech 12:10).
+- **Handed on by (my books).** 1 Thessalonians 1Thess.P3.handed.10 (James, Luke 21:34-36, 1 Pet 3:9); 2 Corinthians 2Cor.HO1 (Galatians, 1 Peter, James, Hebrews, Jude, 2 Peter, Luke); Titus Titus.handon.1 (Titus with 1-2 Timothy; also R03-A05); 1 Timothy 1Tim.ho.1 (1 Timothy with Titus and 1 Peter; also R03-A05); John H-22 (John 21:24 and 3 John 12); Revelation Rev.P3.H02 (Revelation and John, ἐξεκέντησαν of Zech 12:10).
 - **Handed on by (other books, same matter).** James H-Jas-02 (James and 1 Peter); Luke Luke.P3.H-01 (Luke 21:34-36 and 1 Thess 5:1-3); 1 Peter H-1Pet-03; 1 John H-1Jn-02; 2 John H-01; 3 John H-02; Galatians Gal.P3.H010; Hebrews Heb.P3.H.018. The same question for Old Testament pairs is handed on in Exod.P3.H01, H-Job-07, H-Lev-04, Isa.P3.H02, Jer.P3.H-01, 1Sam.ho.1, 1Kgs.P3.H-01, H-Hos-09, H-Mic-08, H-Joel-13, H-Hab-07, H-Zeph-02, Lam.P3.H01, Ezek.ho.18, Ezra.ho.1, Neh.ho.1, Hag.ho.11, Mal.ho.3, Obad.P3.H01, Jonah.P3.H-01 and H-Ruth-03, and for particular pairs in many other records of those books.
 - **Positions.**
   1. *Hold each relation once, at one end, with the direction recorded as undecided or "not fixed".* Ephesians (Eph.P3.HO002, through R03-A04), Colossians, Philemon, Titus, 1 Timothy, Acts (Acts.P3.H-14), Luke, James, 1 Peter, 2 John, 3 John and Revelation (Rev.P3.H02, which kept its link to John 19:37 without deciding which is later). Support: the reference of facts makes the books overlap; no text names or quotes the other. 1 Timothy adds that most of its parallels with Titus are now recorded twice in opposite directions and asks that each be recorded once.
@@ -70,7 +70,7 @@ Pass 3 concept council, "The dispute register" (brief `instructions/pass3/BRIEF-
 ### R03-A05. The letters to Timothy and Titus: their order among themselves, and against Acts, Matthew and 1 Peter
 
 - **Matter.** Which of 1 Timothy, 2 Timothy and Titus is later, and whether Acts and Matthew were written before or after 2 Timothy, where the events and words they record are earlier.
-- **Handed on by.** Titus Titus.handon.1; 1 Timothy 1Tim.P3.ho.1 (Titus and 1 Peter); 2 Timothy 2Tim.P3.H03 (Acts and Matthew); Acts Acts.P3.H-14 (Matthew, Mark, John, 1 Peter, 2 Timothy; and Mark 16:18 with Acts 28:3-6).
+- **Handed on by.** Titus Titus.handon.1; 1 Timothy 1Tim.ho.1 (Titus and 1 Peter); 2 Timothy 2Tim.P3.H03 (Acts and Matthew); Acts Acts.P3.H-14 (Matthew, Mark, John, 1 Peter, 2 Timothy; and Mark 16:18 with Acts 28:3-6).
 - **Records concerned.** 1Tim.links.titus (10 links), 1Tim.2.8a>L0, 1Tim.3.16a>N1; Titus.1.1a>L1, Titus.1.10a>L0, Titus.1.12a>L0, Titus.2.3a>L0, Titus.3.8a, Titus.3.8a>L0, Titus.1.5b>N1; 1Pet.3.1a; 2Tim.2.11a>L0 (Matt 10:33); 2Tim.3.10a>L0, L1 (Acts 14:19; 13:50); 2Tim.4.6a>L2 (Acts 20:24); Acts.16.1a, Acts.20.22a, Acts.20.25a; the Acts links to Matthew, Mark, John, 1 Peter and 2 Timothy held with direction not fixed.
 - **Positions.**
   1. *Titus and 1 Timothy:* the texts do not decide which of the three letters is later; the reference gives all three AD 62-68 by tradition; none names or quotes another. The parallels (Titus 1:5-9 with 1 Tim 3:1-7; Titus 3:9-11 with 2 Tim 2:23; Titus 1:14 with 1 Tim 1:4 and 2 Tim 4:4) are repetitions of the same author's instructions, not citations. Most of the 1 Timothy-Titus relations are recorded twice in opposite directions.
@@ -82,7 +82,7 @@ Pass 3 concept council, "The dispute register" (brief `instructions/pass3/BRIEF-
 ### R03-A06. Parallel accounts: accounts of the same event or saying in the Gospels, Acts and the letters
 
 - **Matter.** Whether two accounts of one event or saying, where neither cites the other, are links in the Pass 3 sense; what their direction is; and how they are kept.
-- **Handed on by (my books).** Matthew H-01 (354 links typed "parallel account"); Mark Mark.P3.H-01 (299 records); John H-16; Acts Acts.P3.H-16 (the use of the kind); 2 Corinthians 2Cor.HO3 (Acts' narrative of events told in the letter); 2 Peter H-2Pet-02 (2 Pet 1:16-18 and the Synoptic transfiguration; 2 Pet 2:20 and the saying of the returning spirit); 1 Timothy 1Tim.P3.ho.2 (1 Tim 6:13 and the trial before Pilate).
+- **Handed on by (my books).** Matthew H-01 (354 links typed "parallel account"); Mark Mark.P3.H-01 (299 records); John H-16; Acts Acts.P3.H-16 (the use of the kind); 2 Corinthians 2Cor.HO3 (Acts' narrative of events told in the letter); 2 Peter H-2Pet-02 (2 Pet 1:16-18 and the Synoptic transfiguration; 2 Pet 2:20 and the saying of the returning spirit); 1 Timothy 1Tim.ho.2 (1 Tim 6:13 and the trial before Pilate).
 - **Handed on by (other books, same matter).** Luke Luke.P3.H-01 (323 links); Zechariah H-Zech-13 (in part: "parallel account" where the two texts do not report one event).
 - **Records concerned.** Matt.P3.links.parallel-accounts; Mark.P3.links.parallel-accounts; John links.jsonl ("parallel account" links kept and corrected; reclassified where the events differ: Luke 7:38; Mark 1:11; Matt 18:18); 2 Corinthians removals 2Cor.1.18b>L0, 2Cor.2.12a>L0, 2Cor.11.22b>L0, L1, 2Cor.11.30b>L1 and readings 2Cor.RD22, RD23; Acts.9.23a>P3-L0, Acts.14.19a>P3-L0, Acts.16.22a>L0, Acts.18.4a>P3-L1, Acts.20.1a>P3-L0; 2Pet.1.16a>L0, L1, L2; 2Pet.2.20a>L1, L2; Mark.P3.H-20; 1Tim.6.11b>L0, 1Tim.6.11b>L3, John.18.36a.
 - **Positions.**
@@ -108,7 +108,7 @@ Pass 3 concept council, "The dispute register" (brief `instructions/pass3/BRIEF-
   - Colossians: the link at 2Thess.3.17a to Col 4:18 should point from Col 4:18 to 2 Thess 3:17 and carry a type other than "formula"; Colossians added it from its own end (Col.L.new.12; Col.corr.8).
 - **Positions.**
   1. *The requesting analysts:* these records point the wrong way or rest on a formula or name, and should be removed or reversed at the far end. 2 Timothy holds that Romans, Titus, Colossians, Philippians, Philemon and 1 Timothy are earlier than 2 Timothy (running log item 1; 2 Tim 4:6-8; 1 Tim 3:14; 4:13; Titus 3:12; Phil 1:25; 2:24; Phlm 22; Col 4:14 and Phlm 24 against 2 Tim 4:10). Titus holds Galatians earlier than Titus (Galatians AD 49-57) and the Ephesians links wrong "on the reference's own bases".
-  2. *The positions of the far-end analysts* are not stated in these records, except where they have already acted (Philippians removed Phil.1.21a and Phil.2.17a; Romans, Galatians and Philemon removed their duplicates). The order of the letters to Timothy and Titus among themselves is itself undecided in Titus.handon.1 and 1Tim.P3.ho.1 (R03-A05), which bears on the 1 Timothy and Titus records that 2 Timothy names.
+  2. *The positions of the far-end analysts* are not stated in these records, except where they have already acted (Philippians removed Phil.1.21a and Phil.2.17a; Romans, Galatians and Philemon removed their duplicates). The order of the letters to Timothy and Titus among themselves is itself undecided in Titus.handon.1 and 1Tim.ho.1 (R03-A05), which bears on the 1 Timothy and Titus records that 2 Timothy names.
   3. *Philippians and 2 Corinthians:* the direction depends on R03-A03.
 - **What would settle it.** The analysts of the books that hold the records, in the recursive re-reading, or the council; then the link families. For the Philippians-2 Corinthians pair, the decision of R03-A03. For the 1 Timothy-Titus-2 Timothy records, the decision of R03-A05.
 - **Note of the register.** Philippians H.005 says that the 2 Corinthians analyst "has not yet written a links file". On branch pass3 as I read it (2026-12-29), `2-corinthians/pass3/links.jsonl` exists and records both 2Cor.11.7a>L1 and 2Cor.11.22b>L4 with the action "removed", for the reason that Philippians is later and the Philippians end holds the relation. The part of Phil.P3.H.005 that concerns those two records is therefore already answered by the 2 Corinthians analyst; the order on which both rest is still the matter of R03-A03.
@@ -156,7 +156,7 @@ Pass 3 concept council, "The dispute register" (brief `instructions/pass3/BRIEF-
 ### R03-A11. Names of the kinds of link
 
 - **Matter.** The instructions ask each link to name its kind in the plainest words and leave the reconciliation of names to the link families, with disputes to the standing council. Particular disputes of kind are handed on.
-- **Handed on by (my books).** Mark Mark.P3.H-05 (Dan 7:13 at Mark 13:26 and 14:62: allusion or quotation); 1 Timothy 1Tim.P3.ho.2 (in part, see R03-A06); Acts Acts.P3.H-16 (in part, see R03-A06).
+- **Handed on by (my books).** Mark Mark.P3.H-05 (Dan 7:13 at Mark 13:26 and 14:62: allusion or quotation); 1 Timothy 1Tim.ho.2 (in part, see R03-A06); Acts Acts.P3.H-16 (in part, see R03-A06).
 - **Handed on by (other books, same matter).** Zechariah H-Zech-13 ("repetition" between books, "structural", "parallel account"); Malachi Mal.ho.11 (a fixed list of kinds); Ruth H-Ruth-08 (kinds for laws taken up); 1 Peter H-1Pet-12 (1 Pet 2:24 / Isa 53:5: quotation, against the Isaiah analyst's allusion).
 - **Positions (Mark 13:26; 14:62).** The Mark analyst keeps "allusion": four words agree with Theodotion (μετὰ τῶν νεφελῶν τοῦ οὐρανοῦ), but they are woven into Jesus' own sentence with Ps 110:1 without a mark of citation. The Daniel analyst asked that "quotation" be considered (Pass 2 argument of Mark.14.55b>L1).
 - **Positions (the general question).** Zechariah uses "repetition" only within one book, "unmarked quotation" for words taken word for word between books without a formula, "allusion" for a taken-up phrase or scene, and "back-reference" where a book names earlier prophets or a known event. Malachi wrote each kind as a short description and did not invent a fixed list; the matrix uses "callback", "allusion", "repetition", "quotation".
@@ -166,7 +166,7 @@ Pass 3 concept council, "The dispute register" (brief `instructions/pass3/BRIEF-
 ### R03-A12. Relations shown in only one form of the Old Testament text, or on sense alone across languages
 
 - **Matter.** How to record a relation whose wording agrees only with the Hebrew against the Greek, or only with a Greek text that differs from the edition's Hebrew or Aramaic, or only in sense across languages.
-- **Handed on by.** 1 Corinthians 1Cor.P3.H20 (the rock that was Christ, 10:4, and the Rock of Deut 32); Mark Mark.P3.H-22 (Isa 63:19 Hebrew behind Mark 1:10); 1 Timothy 1Tim.P3.ho.11 (Dan 4:37 Old Greek; Prov 30:8 Greek); Revelation Rev.P3.H19 (Rev 22:20 and Μαράνα θά in 1 Cor 16:22).
+- **Handed on by.** 1 Corinthians 1Cor.P3.H20 (the rock that was Christ, 10:4, and the Rock of Deut 32); Mark Mark.P3.H-22 (Isa 63:19 Hebrew behind Mark 1:10); 1 Timothy 1Tim.ho.11 (Dan 4:37 Old Greek; Prov 30:8 Greek); Revelation Rev.P3.H19 (Rev 22:20 and Μαράνα θά in 1 Cor 16:22).
 - **Records concerned.** 1Cor.10.1a>L2, L3; 1Cor.P3.WS23; Mark.P3.sense.22; 1Tim.rd.17; 1Tim.6.6b>N1; Rev.22.20a>L3 (removed); 1Cor.P3.E28; 1 Corinthians running log item 14.
 - **Positions.**
   1. *1 Corinthians:* an observation, not a link. The Song names God הַצּוּר, but Rahlfs renders θεός, so Paul's wording does not show the Rock; 10:20 and 10:22 do take up Deut 32:17, 21.
@@ -204,7 +204,7 @@ Pass 3 concept council, "The dispute register" (brief `instructions/pass3/BRIEF-
 ### R03-A15. Textual variants that bear on meaning: how they are recorded
 
 - **Matter.** The edition (SBLGNT) marks variants at places where a link, title or sense rests on one reading. How is such a record kept: kept, marked, or doubled?
-- **Handed on by.** John H-02 (1:18 μονογενὴς θεός / ὁ μονογενὴς υἱός; 1:34 ὁ ἐκλεκτός / ὁ υἱός; 20:31 πιστεύητε / πιστεύσητε); Mark Mark.P3.H-14 (1:1 without υἱοῦ θεοῦ) and Mark.P3.H-21 (1:41 ὀργισθείς / σπλαγχνισθείς; 7:19 καθαρίζων / καθαρίζον); Acts Acts.P3.H-23 (11:20; 12:25; 13:18; 16:12; and the absent verses 8:37, 15:34, 24:7, 28:29, for which see also R03-A16); 1 Timothy 1Tim.P3.ho.9 (3:16 Ὅς / θεός; 6:13 ζῳογονοῦντος); Revelation Rev.P3.H11 (15:3 αἰώνων / ἐθνῶν; 21:3 λαοί / λαός).
+- **Handed on by.** John H-02 (1:18 μονογενὴς θεός / ὁ μονογενὴς υἱός; 1:34 ὁ ἐκλεκτός / ὁ υἱός; 20:31 πιστεύητε / πιστεύσητε); Mark Mark.P3.H-14 (1:1 without υἱοῦ θεοῦ) and Mark.P3.H-21 (1:41 ὀργισθείς / σπλαγχνισθείς; 7:19 καθαρίζων / καθαρίζον); Acts Acts.P3.H-23 (11:20; 12:25; 13:18; 16:12; and the absent verses 8:37, 15:34, 24:7, 28:29, for which see also R03-A16); 1 Timothy 1Tim.ho.9 (3:16 Ὅς / θεός; 6:13 ζῳογονοῦντος); Revelation Rev.P3.H11 (15:3 αἰώνων / ἐθνῶν; 21:3 λαοί / λαός).
 - **Records concerned.** John.1.18a, John.1.32a>L1, John.20.30a, John.P3.title.05, title.08; Mark.1.1a; Mark.P3.sense.04, sense.17; Acts.11.19a, 12.25a, 13.16b, 16.11a; 1Tim.3.16a, 1Tim.6.11b, 1Tim.exp.15, 1Tim.tit.11; Rev.P3.T06, Rev.21.3a>L5, Rev.P3.C01.
 - **Positions.** Every record reads the edition's text and records the variant without building on the other reading. Particulars: the link John.1.32a>L1 to Isa 42:1 depends on ἐκλεκτός, and the title θεός at 1:18 on μονογενὴς θεός; the variant at 20:31 bears on whether the book is written to bring to faith or to keep in faith. Mark's design does not depend on υἱοῦ θεοῦ at 1:1 (God calls Jesus Son at 1:11 and 9:7; the centurion at 15:39). At 1 Tim 3:16 the six clauses can be said only of Christ, so the reading does not change the referent; the reading of the variant at 6:13 is not shown in the project's text. Revelation follows αἰώνων and λαοί; λαοί agrees with Zech 2:15.
 - **What would settle it.** A project decision, for the project director, on how variants that the edition marks or does not print are recorded, and whether a link or title that rests on one reading is kept, marked or doubled. For each place, the apparatus of the edition: **citation needed** for those books whose apparatus is not in the library (the library holds the SBLGNT text and apparatus of Romans only, as listed in its index; 1 Timothy names the SBLGNT apparatus as needed).
@@ -1352,7 +1352,7 @@ Ordered by the earliest book of my set that hands each matter on, in the order o
 
 ### R03-159. 1 Tim 5:18: does ἡ γραφή govern the saying in Luke's wording, and does the link bear on the date of Luke?
 
-- **Books and records.** 1 Timothy 1Tim.P3.ho.3 (1Tim.5.17a>L1; Luke.10.3a); 2 Timothy 2Tim.P3.H09 (2Tim.2.11a>P3.L1 to Luke 12:9; 1Tim.5.17a; Luke.10.3a). Outside my set, the same matter: Luke Luke.P3.H-03 (1Tim.5.17a>L1; Luke.10.3a; the reference of facts).
+- **Books and records.** 1 Timothy 1Tim.ho.3 (1Tim.5.17a>L1; Luke.10.3a); 2 Timothy 2Tim.P3.H09 (2Tim.2.11a>P3.L1 to Luke 12:9; 1Tim.5.17a; Luke.10.3a). Outside my set, the same matter: Luke Luke.P3.H-03 (1Tim.5.17a>L1; Luke.10.3a; the reference of facts).
 - **The wording.** 1 Tim 5:18 λέγει γὰρ ἡ γραφή· Βοῦν ἀλοῶντα οὐ φιμώσεις, καί· Ἄξιος ὁ ἐργάτης τοῦ μισθοῦ αὐτοῦ. Luke 10:7 ἄξιος γὰρ ὁ ἐργάτης τοῦ μισθοῦ αὐτοῦ. Matt 10:10 has τῆς τροφῆς. No Old Testament text has the second saying.
 - **Positions.**
   1. *1 Timothy:* open. The formula is followed by two sayings joined by καί; the grammar allows the formula to govern both, and allows the second to be added as a further ground. Paul joins the law and the Lord's command in 1 Cor 9:9-14 without calling the Lord's word Scripture.
@@ -1362,73 +1362,73 @@ Ordered by the earliest book of my set that hands each matter on, in the order o
 
 ### R03-160. 1 Tim 2:15: who "will be saved", in what sense, and what "the childbearing" is
 
-- **Books and records.** 1 Timothy 1Tim.P3.ho.4; 1Tim.2.11b; 1Tim.2.11b>L4; 1Tim.rd.12; 1Tim.ws.6, ws.25.
+- **Books and records.** 1 Timothy 1Tim.ho.4; 1Tim.2.11b; 1Tim.2.11b>L4; 1Tim.rd.12; 1Tim.ws.6, ws.25.
 - **Positions.** Undecided. The singular verb follows "the woman" of 2:14 (Eve); the plural μείνωσιν widens to women (or to the woman and her children); the article in τῆς τεκνογονίας may be generic or point to a particular birth (Gen 3:16 Greek ἐν λύπαις τέξῃ τέκνα; σῴζω in the letter, 1:15; 2:4; 4:16). An outside reading takes the childbearing as the birth of the promised seed (Gen 3:15).
 - **What would settle it.** The concept study of salvation and the word studies of σῴζω and τεκνογονία, with the outside readings cited from sources. **Citation needed:** a source for the outside reading of the promised seed.
 
 ### R03-161. αὐθεντέω (1 Tim 2:12)
 
-- **Books and records.** 1 Timothy 1Tim.P3.ho.5; 1Tim.2.11b; 1Tim.ws.2.
+- **Books and records.** 1 Timothy 1Tim.ho.5; 1Tim.2.11b; 1Tim.ws.2.
 - **Positions.** Undecided between "exercise authority over" and "domineer, act on one's own authority against". Wis 12:6 αὐθέντας (perpetrators); 3 Macc 2:29 αὐθεντία (authority, status) (CCAT). The verb's period uses are not in the library.
 - **What would settle it.** **Citation needed:** the period uses of the verb (BGU 1208; Philodemus, *Rhetorica*; Ptolemy, *Tetrabiblos* 3.13), downloaded into the library and read.
 
 ### R03-162. μιᾶς γυναικὸς ἀνήρ / ἑνὸς ἀνδρὸς γυνή (1 Tim 3:2, 12; 5:9; Titus 1:6)
 
-- **Books and records.** 1 Timothy 1Tim.P3.ho.6 (1Tim.exp.12; 1Tim.3.1b, 1Tim.3.8b, 1Tim.5.9b; Titus 1:6); Titus Titus.handon.8 (in part: the expression μιᾶς γυναικὸς ἀνήρ at 1:6, which it asks the word study to read with 1 Tim 3:2, 12 and 5:9).
+- **Books and records.** 1 Timothy 1Tim.ho.6 (1Tim.exp.12; 1Tim.3.1b, 1Tim.3.8b, 1Tim.5.9b; Titus 1:6); Titus Titus.handon.8 (in part: the expression μιᾶς γυναικὸς ἀνήρ at 1:6, which it asks the word study to read with 1 Tim 3:2, 12 and 5:9).
 - **Positions.** *1 Timothy:* one whose marriage has been to one spouse in faithfulness; whether it excludes remarriage the text does not settle. 5:9, said of a widow, tells against a reference to polygamy only. *Titus:* the expression is recorded with the readings that remain open, none resolved by preference.
 - **What would settle it.** The word study of the expression, reading every occurrence. **Citation needed:** period usage of the formula (funerary inscriptions using μόνανδρος / univira).
 
 ### R03-163. γυναῖκας at 1 Tim 3:11: women serving as deacons, or wives of deacons
 
-- **Books and records.** 1 Timothy 1Tim.P3.ho.7; 1Tim.3.8b; 1Tim.ws.20.
+- **Books and records.** 1 Timothy 1Tim.ho.7; 1Tim.3.8b; 1Tim.ws.20.
 - **Positions.** Undecided. ὡσαύτως introduces a new group as at 3:8; the verse stands inside the deacons' list and has no possessive. Rom 16:1 calls Phoebe διάκονος of the church at Cenchreae.
 - **What would settle it.** The word study of διάκονος and γυνή across the New Testament, and the council.
 
 ### R03-164. Whether ἐπίσκοπος and πρεσβύτερος name one office
 
-- **Books and records.** 1 Timothy 1Tim.P3.ho.8; 1Tim.3.1b, 1Tim.5.17a; 1Tim.tit.17, tit.19.
+- **Books and records.** 1 Timothy 1Tim.ho.8; 1Tim.3.1b, 1Tim.5.17a; 1Tim.tit.17, tit.19.
 - **Positions.** The letter does not say. It gives the qualifications of "the overseer" (3:2) and speaks of elders who "rule well" (5:17). Titus 1:5-7 uses both of one group; Acts 20:17, 28 calls the Ephesian elders overseers.
 - **What would settle it.** A concept study of the leadership of the church across Acts and the letters.
 
 ### R03-165. Whether Revelation takes up 1 Tim 6:15 in the double title of the Lamb (Rev 17:14; 19:16), or Deut 10:17 or the Old Greek of Dan 4:37
 
-- **Books and records.** 1 Timothy 1Tim.P3.ho.10; 1Tim.6.11b (former link L5 removed); Rev.17.12a; 1Tim.rd.7.
+- **Books and records.** 1 Timothy 1Tim.ho.10; 1Tim.6.11b (former link L5 removed); Rev.17.12a; 1Tim.rd.7.
 - **Positions.** Not shown from the 1 Timothy end. Revelation's form (κύριος κυρίων ... βασιλεὺς βασιλέων) is nearer the Old Greek of Dan 4:37 than the participles of 1 Tim 6:15. Revelation is later than 1 Timothy in the reference of facts. (For relations resting on the Old Greek of Daniel, see R03-A12.)
 - **What would settle it.** The Revelation analyst's reading of Rev 17:14 and 19:16.
 
 ### R03-166. Which text of the Decalogue the vice list of 1 Tim 1:9-10 follows
 
-- **Books and records.** 1 Timothy 1Tim.P3.ho.12; 1Tim.1.8a>L1; 1Tim.rd.10.
+- **Books and records.** 1 Timothy 1Tim.ho.12; 1Tim.1.8a>L1; 1Tim.rd.10.
 - **Positions.** The order of 1 Tim 1:9-10 (murder, sexual sin, theft) agrees with the Hebrew of Exodus and Deuteronomy and with Matt 19:18 and Mark 10:19; it differs from the Greek of Exod 20 and Deut 5 and from Rom 13:9, Luke 18:20 and Jas 2:11, which put adultery first (CCAT Rahlfs Exod 20:13-15; Deut 5:17-19).
 - **What would settle it.** The concept study of the law and its commandments, recording the two orders and where each is used.
 
 ### R03-167. μάλιστα at 1 Tim 4:10
 
-- **Books and records.** 1 Timothy 1Tim.P3.ho.13; 1Tim.4.6b; 1Tim.ws.5.
+- **Books and records.** 1 Timothy 1Tim.ho.13; 1Tim.4.6b; 1Tim.ws.5.
 - **Positions.** *"Especially"* (the analyst), as at 5:8 and 5:17: God is "Saviour of all men, especially of believers". *"Namely"* (proposed by T. C. Skeat, not read): "of all men, that is, of believers".
 - **What would settle it.** The word study of μάλιστα with period usage. **Citation needed:** T. C. Skeat's study of μάλιστα.
 
 ### R03-168. The laying on of hands at 1 Tim 5:22: appointment, or the restoration of a penitent
 
-- **Books and records.** 1 Timothy 1Tim.P3.ho.14; 1Tim.5.22a; 1Tim.exp.19.
+- **Books and records.** 1 Timothy 1Tim.ho.14; 1Tim.5.22a; 1Tim.exp.19.
 - **Positions.** Undecided; the context of elders favours appointment (5:17-21; 5:22b sharing others' sins; 4:14 the act at Timothy's commissioning).
 - **What would settle it.** The word study of ἐπίθεσις τῶν χειρῶν, and the council.
 
 ### R03-169. Hymenaeus and Alexander (1 Tim 1:20; 2 Tim 2:17; 4:14; Acts 19:33)
 
-- **Books and records.** 1 Timothy 1Tim.P3.ho.15 (1Tim.ref.7, ref.8; 1Tim.rd.1); 2 Timothy 2Tim.P3.H10 (2Tim.4.14a; 2Tim.P3.R29; 2Tim.P3.T22; 1Tim.1.18a; Acts.19.32a).
+- **Books and records.** 1 Timothy 1Tim.ho.15 (1Tim.ref.7, ref.8; 1Tim.rd.1); 2 Timothy 2Tim.P3.H10 (2Tim.4.14a; 2Tim.P3.R29; 2Tim.P3.T22; 1Tim.1.18a; Acts.19.32a).
 - **Positions.** *1 Timothy:* Hymenaeus probably the same (same writer and addressee; the rare name with the same matter, ἀστοχέω); Alexander open (a common name). *2 Timothy:* the identity of Alexander the coppersmith is not settled; an uncertain identification and no link. The descriptor ὁ χαλκεύς may be given to distinguish him from another Alexander; in 1 Tim 1:20 Alexander is handed over to Satan with Hymenaeus, who is still active in 2 Tim 2:17; Acts 19:33 names an Alexander put forward by the Jews at Ephesus. None of the texts states identity.
 - **What would settle it.** The register of referents in the word studies, gathering every occurrence of the names.
 
 ### R03-170. 1 Tim 2:14 beside Rom 5:12-19
 
-- **Books and records.** 1 Timothy 1Tim.P3.ho.16; 1Tim.2.11b; 1Tim.rd.11.
+- **Books and records.** 1 Timothy 1Tim.ho.16; 1Tim.2.11b; 1Tim.rd.11.
 - **Positions.** The woman deceived and come into transgression (1 Tim 2:14) and sin entering through one man, the transgression of Adam (Rom 5:12-19), are recorded side by side; each is said for its own purpose. Not harmonised.
 - **What would settle it.** The concept study of the transgression of Genesis 3 as later Scripture takes it up (also 2 Cor 11:3).
 
 ### R03-171. What "the Spirit says expressly" (1 Tim 4:1) refers to
 
-- **Books and records.** 1 Timothy 1Tim.P3.ho.17; 1Tim.4.1b; 1Tim.rd.34.
+- **Books and records.** 1 Timothy 1Tim.ho.17; 1Tim.4.1b; 1Tim.rd.34.
 - **Positions.** Undecided: a prophetic word in the churches, Paul's own word in the Spirit, a word of Jesus (Mark 13:22), or a word of Scripture. The text names no source (Acts 20:23, 29-30; 1 Tim 1:18; 4:14).
 - **What would settle it.** The concept study of prophecy in the church.
 
@@ -1508,3 +1508,115 @@ Ordered by the earliest book of my set that hands each matter on, in the order o
 - **Note of the register.** This record names a concept for the concept council's list ("God's own people", in Titus concepts.jsonl). Its inclusion and extent belong to the members who merge the concept records; this register records the matter only.
 - **Related.** R03-065; R03-179.
 
+## Revelation
+
+### R03-183. The date of Revelation in the reference of facts
+
+- **Books and records.** Revelation Rev.P3.H01; `facts/order-of-writing.md` (Revelation, no. 66); Rev.P3.links.hold.
+- **Positions.** The date AD 81-96 (tradition) is kept as given. No link runs between Revelation and the books that overlap it (Mark, 1-3 John, Jude) that needs a direction, so none was decided on date alone. Irenaeus, *Against Heresies* 5.30.3 (library copy), places the vision at the end of Domitian's reign; Eusebius, *Church History* 3.18.1 (library copy), follows him. The text itself names Patmos (1:9) but no ruler.
+- **What would settle it.** A finding in the reference of facts; nothing in the text can settle it. (The fact's signatures are the matter of R03-A01.)
+- **Related.** R03-195.
+
+### R03-184. Whether Rev 1:7 takes up Matt 24:30, or both take up Dan 7:13 and Zech 12:10
+
+- **Books and records.** Revelation Rev.P3.H03; Rev.1.7a>L1 (completed); Rev.1.7a>P3-L1 (added, Dan 7:13).
+- **Positions.** The link to Matt 24:30 was completed, because κόψονται πᾶσαι αἱ φυλαὶ τῆς γῆς is shared word for word and the same two prophets are joined. Whether Revelation depends on the Gospel saying or on a common tradition is open.
+- **What would settle it.** Nothing in the two texts; the matter is recorded, not settled.
+- **Related.** R03-A08 (letters and Gospels carrying the words of Jesus).
+
+### R03-185. The kings from the east and the drying of the Euphrates (Rev 16:12)
+
+- **Books and records.** Revelation Rev.P3.H04; Rev.16.12a>L1 (held); Rev.16.12a>L2 (removed).
+- **Positions.** The river is dried to prepare the way of the kings from the rising of the sun. The link to Jer 51:36 (Babylon's waters dried; Rahlfs 28:36) is held; Isa 44:27 is removed. Who the kings are is not said.
+- **What would settle it.** Nothing further in the text.
+
+### R03-186. The place of Rev 19:11-21:8 in the structure: one sequence after the fall of Babylon, or a new vision that recapitulates
+
+- **Books and records.** Revelation Rev.P3.H05; the structure records Rev.P3.S; synopses of Rev.S3.7, Rev.S3.8.
+- **Positions.** The sections follow the matrix (19:11-20:15; 21:1-22:5). The text joins the scenes with καὶ εἶδον, which marks a new sight, not a time order; 20:7-10 has a gathering for war worded as 16:14 and 19:19 (the repeated wording of the gathering at 16:14; 19:19; 20:8).
+- **What would settle it.** A reading of the structure across the whole book; no one verse settles it.
+- **Related.** R03-189.
+
+### R03-187. Where the third woe is (Rev 11:14)
+
+- **Books and records.** Revelation Rev.P3.H06; Rev.11.14a, Rev.12.10a.
+- **Positions.** 11:14 says the third woe is coming soon, and the text never says "the third woe has passed". 12:12 says "woe to the earth and the sea" because the devil has come down. The analyst does not identify the third woe (8:13; 9:12; 11:14; 12:12).
+- **What would settle it.** Nothing further in the text.
+
+### R03-188. The 144,000 and the great multitude; the tribes without Dan (Rev 7)
+
+- **Books and records.** Revelation Rev.P3.H07; Rev.7.4a, Rev.7.9a, Rev.14.1b; log step 2, item 10.
+- **Positions.** John hears the number and then sees a multitude (7:4, 9), the same move as hearing of the Lion and seeing the Lamb (5:5-6). This is recorded as a parallel, not an identification. Why Dan is absent and Joseph and Manasseh both named is not said (14:1-5).
+- **What would settle it.** Nothing further in the text.
+
+### R03-189. The first resurrection and the thousand years (Rev 20:4-6)
+
+- **Books and records.** Revelation Rev.P3.H08; Rev.20.4a; Rev.20.4a>P3-L1 (Dan 7:9, 22).
+- **Positions.** The text says that those beheaded who did not worship the beast came to life and reigned with Christ a thousand years, and calls this the first resurrection. Whether ἔζησαν is bodily resurrection or life with Christ before the general resurrection, and how the thousand years relate to the rest of the book, the text does not decide (20:4-6; 2:11; 3:21; Dan 7:22).
+- **What would settle it.** A reading of the book's structure (R03-186), and of ἔζησαν against 2:8 and 13:14, where the same verb is used of rising from death.
+
+### R03-190. What the nearness of ἐν τάχει and ἐγγύς covers (Rev 1:1, 3; 22:6, 7, 10, 12, 20)
+
+- **Books and records.** Revelation Rev.P3.H09; Rev.P3.WS02; Rev.P3.E31.
+- **Positions.** The words mean soon and near in time, and 22:10 sets them against Daniel's sealing. How much of what the book shows is meant to be near is not said.
+- **What would settle it.** Nothing in the text beyond these verses.
+- **Related.** R03-101 (the time sayings in the Gospels); outside my set, James H-Jas-20 asks the time of "the coming of the Lord has drawn near" (Jas 5:8-9).
+
+### R03-191. The angels of the seven churches (Rev 1:20)
+
+- **Books and records.** Revelation Rev.P3.H10; Rev.P3.E30; Rev.1.17b.
+- **Positions.** The text explains the stars as angels of the churches. Elsewhere in the book ἄγγελος always means a heavenly angel, but the messages speak to the church itself in the second person (1:20; 2:1-3:22).
+- **What would settle it.** Nothing further in the text.
+
+### R03-192. The great city of Rev 11:8, and Babylon and any historical city
+
+- **Books and records.** Revelation Rev.P3.H12; Rev.11.7a; Rev.P3.WS06; Rev.17.15a, Rev.17.9a.
+- **Positions.** The great city is where their Lord was crucified and is called spiritually Sodom and Egypt (11:8). Babylon is the great city that rules the kings of the earth (17:18) and sits on seven mountains (17:9). The text does not name Rome, and sources that do were not read and are not cited (14:8; 16:19; 17:5, 9, 18; 18:10).
+- **What would settle it.** A reading that the text itself supports; no outside source was read for it.
+
+### R03-193. The two witnesses (Rev 11:3-6)
+
+- **Books and records.** Revelation Rev.P3.H13; Rev.11.3a; Rev.P3.C02; Rev.11.3a>P3-L1 (1 Kgs 17:1).
+- **Positions.** The text calls them two olive trees and two lampstands (Zech 4:3, 14), and gives them the signs of Elijah and Moses (1 Kgs 17:1; Exod 7:20). It does not name them.
+- **What would settle it.** Nothing further in the text.
+
+### R03-194. The grain harvest of Rev 14:14-16: a gathering of the saints, or a judgement like the vintage
+
+- **Books and records.** Revelation Rev.P3.H14; Rev.14.14a, Rev.14.17a.
+- **Positions.** The one like a son of man reaps the earth; the angel's vintage goes into the winepress of wrath. The text states the outcome of the vintage only (14:14-20; Joel 4:13).
+- **What would settle it.** Nothing further in the text.
+
+### R03-195. The identity of John (Rev 1:1, 4, 9; 22:8-9)
+
+- **Books and records.** Revelation Rev.P3.H15; Rev.1.9a; log step 2, item 11.
+- **Positions.** The text calls him John, brother of the churches and fellow servant of the prophets; it does not call him an apostle. Justin, *Dialogue* 81.4 (library copy), calls him "one of the apostles of Christ" (tier 4).
+- **What would settle it.** A finding in the reference of facts.
+- **Related.** R03-183; R03-118 (John 21 and the "we" of 21:24).
+
+### R03-196. The seven spirits (Rev 1:4; 3:1; 4:5; 5:6)
+
+- **Books and records.** Revelation Rev.P3.H16; Rev.1.4a, Rev.5.6a.
+- **Positions.** The seven spirits stand before the throne, are the seven torches, and are the Lamb's seven eyes sent into all the earth (Zech 4:10). Grace comes from them beside God and Christ (1:4). The text does not say more.
+- **What would settle it.** Nothing further in the text.
+
+### R03-197. The beast and the number 666 (Rev 13:18)
+
+- **Books and records.** Revelation Rev.P3.H17; Rev.P3.WS09; Rev.13.18a, Rev.17.9a.
+- **Positions.** The number is a human number to be counted (13:18; 21:17). The text gives no name. Irenaeus (*Against Heresies* 5.30.3) declined to assert a name.
+- **What would settle it.** Nothing in the text; any name would be brought from outside it.
+
+### R03-198. The background of the Lamb (ἀρνίον)
+
+- **Books and records.** Revelation Rev.P3.H18; Rev.P3.WS04; Rev.5.6a.
+- **Positions.** ἀρνίον is the word of Rahlfs Jer 11:19, not the ἀμνός of Isa 53:7; the Lamb's blood buys and frees (1:5; 5:9) as at the Passover (Exod 12). The analyst does not choose one background (5:6, 9, 12; 7:14; 13:8).
+- **What would settle it.** Nothing further in the text.
+
+---
+
+# Summary of the register
+
+- **Handed-on records of my books:** 300 (1 Thessalonians 13, 2 Thessalonians 11, 2 Peter 16, 1 Corinthians 21, 2 Corinthians 16, Romans 18, Ephesians 19, Philippians 13, Colossians 12, Philemon 13, Matthew 18, John 23, Mark 22, Acts 24, 1 Timothy 17, 2 Timothy 15, Titus 10, Revelation 19). Every record is accounted for in `r03-accounting.jsonl`.
+- **Entries:** 21 in Part A (R03-A01 to R03-A21) and 198 in Part B (R03-001 to R03-198): 219 in all.
+- **Entries that gather records of more than one book of my set** (counting records gathered in part, listed under `also` in the accounting): R03-A01 to R03-A10, R03-A12 to R03-A18, R03-A20, R03-A21, R03-004, R03-006, R03-011, R03-014, R03-018, R03-021, R03-030, R03-053, R03-070, R03-081, R03-101, R03-102, R03-144, R03-159, R03-162, R03-169.
+- **Entries that gather records of books outside my set (same matter):** R03-A01, R03-A02, R03-A03, R03-A06, R03-A08, R03-A09, R03-A11, R03-A14, R03-A16, R03-A18, R03-A19, R03-013, R03-016, R03-018, R03-019, R03-022, R03-029, R03-031, R03-035, R03-036, R03-053, R03-061, R03-076, R03-088, R03-101, R03-107, R03-108, R03-111, R03-114, R03-129, R03-131, R03-138, R03-147, R03-155, R03-159, R03-182.
+- **Marked citation needed:** the entries whose "What would settle it" names a source not in the library are marked in place. The register adds no source to the library.
