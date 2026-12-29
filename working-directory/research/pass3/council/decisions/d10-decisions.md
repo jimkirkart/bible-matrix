@@ -1,6 +1,6 @@
 # Decisions of standing council member d10: one concept or two
 
-[SUMMARY]
+Fifty-three questions were taken up: eighteen cross-unit questions (Part one) and thirty-five questions within the units U0644-U0724 (Part two). Five were decided as new merges of units (questions 2, 8, 11, 17, 18). Seven existing merges were confirmed as one concept (questions 19, 23, 24, 40, 45, 50, 52). Twenty-nine were decided as two concepts, with the relation stated as narrower, related or overlapping (questions 1, 3-7, 9, 10, 12-16, 20, 21, 29, 30, 32-39, 47-49, 53). Eleven were decided as one idea whose places lie in records of other units, so that places are named in Includes fields and overlaps recorded without moving any record (questions 22, 25, 27, 28, 31, 41-44, 46, 51); of these, question 22 (1 John 2:12; Heb 6:10; 13:15) and question 51 (the removal of 1 Cor 5:13 against the admonition of 2 Thess 3:15) are kept open in part. One was kept open (question 26, U0658 and U0604). Part three lists the share's open disagreements not taken up, and why.
 
 ## Part one: the cross-unit questions
 
@@ -764,3 +764,12 @@ The questions below are those of the Open disagreements of the units U0644 to U0
 **Decision and reason.** Two concepts, which overlap at the purchase. The purchase named in 2 Pet 2:1 is the purchase of 1 Cor 6:20 and 7:23 (and of Rev 5:9 «ἠγόρασας τῷ θεῷ ἐν τῷ αἵματί σου»), and it is what makes the denial grave: they deny the very Master who bought them. But each record develops a different idea from it. 1 Corinthians draws the claim on the body and the freedom from men (6:19-20; 7:22-23); 2 Peter, with Jude 4, describes the false teachers' denial of their Master and the destruction it brings (2:1-3). The denial is the concept of the one, the belonging of the bought of the other.
 
 **Change to the list.** No units are merged. The relation of U0722 and U0753 is recorded as an overlap at 2 Pet 2:1 (the purchase), and 2 Pet 2:1 is named in U0753's Includes field.
+
+## Part three: open disagreements of the share's units not taken up, and why
+
+The within-unit share holds these further entries under Open disagreements. None of them asks whether records speak of one concept or of two that is not already answered above or in another share's cross-unit questions, and so none is decided here.
+
+- **Whether the concept stands, or how it is named or placed (not a one-or-two question):** U0644 (a), (b); U0645 (a); U0647 (b), (c); U0653 (a), (b), (e); U0657; U0659 (a); U0662 (a), (c), (d); U0663 (a); U0665 (a), (b); U0666 (a), (b); U0673 (a); U0674 (a); U0679 (a), (b); U0683 (a); U0693 (a), (b); U0696 (a); U0700; U0706 (a); U0710; U0712 (a); U0713 (a), (d); U0717 (a); U0724 (a). These are for the concept studies and the director.
+- **Covered by a cross-unit question in another share:** U0662 (b) and U0684 (the pairs with U0631 and U0632, d09); U0667 (a), (b) (the pair with U0602, d09); U0689 (a) (the pair U0595/U0689); U0705 (b) (the pair with U0067, d02); U0687 (c)-(f) (cross-unit pairs, d05).
+- **Writer's notes only, with no question:** U0698 (b); U0716 (b).
+- **Questions of this share recorded also under units of other shares:** question 34 under U0745; question 48 under U0728; question 49 under U0733; question 53 under U0753. The decisions above answer them for both units, and the member whose share holds the other unit may cite them.
