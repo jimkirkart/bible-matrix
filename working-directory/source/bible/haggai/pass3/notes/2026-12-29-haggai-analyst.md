@@ -119,3 +119,13 @@ Notes made while recording:
   - Isa 64:10 («וְכָל־מַחֲמַדֵּינוּ הָיָה לְחָרְבָּה», of the burnt house) beside «חָרֵב» (1:4) and «חֶמְדַּת» (2:7).
   - Jer 14:13 (the false prophets' «שְׁלוֹם אֱמֶת אֶתֵּן לָכֶם בַּמָּקוֹם הַזֶּה») beside Hag 2:9 «וּבַמָּקוֹם הַזֶּה אֶתֵּן שָׁלוֹם». Same verb, noun and place-phrase, first person. It may be that Yahweh now gives in truth what the false prophets promised falsely before the fall, but the text does not show that Haggai means Jeremiah. Handed on (Hag.ho.10).
   - Jer 42:11 («אַל־תִּירְאוּ ... כִּי־אִתְּכֶם אָנִי», to «שְׁאֵרִית יְהוּדָה», who then did not «שָׁמַע בְּקוֹל יְהוָה», 43:4) beside Hag 1:12-13 and 2:4-5. The remnant of Haggai hears where the remnant of Jeremiah 42-43 refused. It is a striking contrast, but it is not shown to be the author's.
+
+## Step 4. Links
+
+`links.jsonl`: one holds record (3 ids); 14 completed; 1 kind corrected; 7 removed (4 for direction: Ezra ×2, 1 Chronicles, Zechariah ×2 counted as two of these with Ezra, see records; 2 to observations: 2 Sam 7:2, Jer 51:20-21); 4 added (Josh 1:5-9; Exod 34:27; Deut 8:8; Exod 15:1-5); 9 observations, which are not links.
+
+Far ends read in their own context, from the compact texts: Deut 28:15-40; Deut 11:13-17; Deut 8:7-10; Lev 26:14-26; Lev 6:17-23; Lev 22:1-9; Num 19:11-22; Amos 4:6-12; Exod 15:1-5; Exod 34:10, 27; 1 Kgs 8:9-11; Josh 1:1-9; Isa 60:1-17; Isa 14:12-17; Isa 13:13; Ezek 38:18-23; Jer 22:24-30; Ps 78:65-72; Zech 4:6-10; Zech 8:9-13. I kept one note on each for every link that reaches it (in the link records).
+
+Direction. Haggai is 520 BC by the reference of facts, Scripture basis. I verified it against the text (1:1, 1:15, 2:10: second year of Darius). Where the reference leaves the order to the analyst (Psalms, Jeremiah, 1 Chronicles, Zechariah), I judged it from the texts, and each judgement is in the link's direction field. I did not sign the reference of facts (Hag.ho.1).
+
+Queued on later books: Zechariah (3), 1 Chronicles (1), Matthew (2).
