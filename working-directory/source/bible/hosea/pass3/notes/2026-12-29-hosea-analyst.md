@@ -216,3 +216,11 @@ Isaiah, Micah (overlapping): 13.4 (Isa 43.11); 4.10 (Mic 6.14).
 17. 13.14: question or promise.
 18. 10.14 Shalman and Beth-arbel: identity (citation needed).
 19. 5.13; 10.6 «מֶלֶךְ יָרֵב»: a name or an epithet ("the contentious king" / "the great king").
+
+## Step 5 (word-senses)
+
+I recorded 21 word-sense records. Writings of the period were consulted on the apocrypha-pseudepigrapha branch, read only through `git show FETCH_HEAD`, using the Swete editions in `working-directory/source/apocrypha/*/pass2/prep/edition/`:
+- Sir 38:25 and 4 Macc 14:19 have «κέντρον» as a goad and as a bee's sting. This bears on the Greek of Hos 13:14 and on 1 Cor 15:55.
+- Sir 35:2-4 has keeping the commandments and doing mercy as the true sacrifice. This bears on 6:6 and 14:3.
+
+No other rare word in Hosea is used in those writings in a way that would decide its sense. The senses that stay unsettled are 6:7 «כְּאָדָם», 11:5 «לֹא», 5:11 «צָו», 10:2 «חָלַק» and the mood of 13:14 «אֶפְדֵּם».
