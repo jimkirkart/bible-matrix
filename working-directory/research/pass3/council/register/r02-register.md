@@ -1,0 +1,344 @@
+# Dispute register of council member r02
+
+The register of the matters handed on to the concept council by the analysts of Jeremiah, Ezekiel, Lamentations, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Haggai, Zechariah, Esther, Malachi, Ezra, Nehemiah, James, Luke, 1 Peter, 1 John, 2 John, 3 John, Jude, Galatians and Hebrews (the books in the order of writing of the reference of facts).
+
+## How to read this register
+
+- Each entry is one matter. For each it gives the books and records concerned, each position with its support as the records state it, and what would settle it. A matter that a source would settle names the source and is marked "citation needed".
+- Nothing is decided here. The standing council decides each matter once the list of concepts is approved.
+- Record identifiers are those of each book's `pass3/handed-on.jsonl`. Where a book's identifiers carry no book prefix (2 Kings, 2 John, 3 John, and Matthew, John, Philemon and 2 Thessalonians outside this set), the book is named before the identifier.
+- Where one matter is handed on by several books, the entry names every book and record. Records of books outside this set (those of members r01 and r03) are named where their own matter, read in their records, is the same; their positions are given only as far as their records state them, and the same matter may also stand in r01's or r03's register.
+- Part A holds the matters of rule that many books share. Part B holds the matters of particular passages, under the first book of this set (in the order of writing) that hands each on. An entry in Part B whose question is also a rule of Part A names that entry.
+- No change to a book's records follows yet from the list of concepts, which is not yet approved, so no change is queued by this register. Where a record says that a change is already queued in another book's queue, the entry says so.
+- The accounting of every handed-on record of these books, with the entry it is gathered into, is in `r02-accounting.jsonl`.
+
+---
+
+# Part A. Matters of rule shared by many books
+
+### R02-001. Signatures on the reference of facts
+
+- **Books and records.** In this set: Jeremiah Jer.P3.H-15; Ezekiel Ezek.ho.1; Lamentations Lam.P3.H03; 1 Kings 1Kgs.P3.H-02; 2 Kings H-05; 1 Chronicles 1Chr.handon.1; 2 Chronicles 2Chr.P3.handed.01; Haggai Hag.ho.1; Zechariah H-Zech-01; Esther H-Esth-06; Malachi Mal.ho.1; Ezra Ezra.ho.2; Nehemiah Neh.ho.3; James H-Jas-01; Luke Luke.P3.H-12 (the entry for Luke and the canon fact, order.canon_fact); 1 Peter H-1Pet-02; 1 John H-1Jn-16; 2 John H-08; 3 John H-06 (with a correction of a quoted rendering, below); Jude H-Jude-04; Galatians Gal.P3.H017; Hebrews Heb.P3.H.002 (with a challenge to the upper bound, entry R02-243). Outside this set, the same matter is handed on by: Genesis Gen.P3.H.016; Exodus Exod.P3.H03; Job H-Job-01; Psalms Ps.P3.H02; Leviticus H-Lev-01; Numbers Num.P3.H.001; Deuteronomy Deut.ho.1; Joshua Josh.P3.handed.4; 1 Samuel 1Sam.ho.2; 2 Samuel 2Sam.ho.1; Ruth H-Ruth-01; Ecclesiastes H-Eccl-01; Song of Songs H-Song-01; Proverbs H-Prov-01; Obadiah Obad.P3.H09; Jonah Jonah.P3.H-14; Amos H-Amos-01; Hosea H-Hos-01; Micah H-Mic-01; Isaiah Isa.P3.H01; Joel H-Joel-01; Habakkuk H-Hab-01; Zephaniah H-Zeph-01; Daniel H-Dan-21; 1 Thessalonians 1Thess.P3.handed.9; 2 Thessalonians H-02; 2 Peter H-2Pet-11; 1 Corinthians 1Cor.P3.H01; 2 Corinthians 2Cor.HO15; Romans Rom.P3.handed.18; Ephesians Eph.P3.HO001; Philippians Phil.P3.H.001; Philemon H-11; Titus Titus.handon.7.
+- **The matter.** Every analyst of this set verified the date of the book against the text (and several the dates of the books they overlap) and did not sign the reference of facts. Each records the same reason: the Pass 3 instructions direct an analyst who uses a fact with fewer than ten signatures to verify it and append a signature, and the book analyst's brief limited writing to the book's folder and the queues and running logs of other books. The two instructions conflicted, and each analyst followed the narrower.
+- **Positions.**
+  1. The verification stands recorded in the book's notes or links, and the signature waits for whoever may write in `facts/` (Jer.P3.H-15; Ezek.ho.1; 2Chr.P3.handed.01; Hag.ho.1, which gives the signature it would write: "Haggai 520 BC, Scripture basis, verified 2026-12-29 by haggai-analyst"; H-Esth-06, which gives "verified 2026-12-29, esther-analyst"; 3 John H-06, which gives "3-john-analyst, 2026-12-28").
+  2. The coordinator or the project director should either sign on the analyst's behalf or say which instruction governs (Jer.P3.H-15; 2 Kings H-05; Luke.P3.H-12; Gal.P3.H017; Mal.ho.1; Ezra.ho.2; Neh.ho.3).
+  3. A signature is appended only by an analyst who has verified the fact (Heb.P3.H.002, which could not verify the range of Hebrews from the text and asks for its upper bound to be reviewed).
+- **Support.** Each record cites its own verification: for example Jer 36:1 and 52:31 (Jer.P3.H-15); Ezek 1:2 and 29:17 (Ezek.ho.1); 2 Kgs 25:27 (2 Kings H-05); Neh 5:14, 13:6 (Neh.ho.3); Esth 1:3, 2:16, 3:7, 9:20 (H-Esth-06); Zech 1:1, 1:7, 7:1 (H-Zech-01); Acts 1:1 and Luke 24:44 (Luke.P3.H-12).
+- **What has changed since the records were written.** The Pass 3 instructions, section "Reference of facts", were amended on 2026-12-29 (commit 161da6c). They now say that the analyst writes each signature and each correction in the reference, "notwithstanding any limit that the brief sets on where else to write", and that each signature is a record with the fields date, time (UTC) and analyst, kept in the fact's own list `signatures`. The conflict that every record names is therefore resolved by the instructions as they now stand. On 2026-12-29 no fact in `order-of-writing.json` carries a signature.
+- **What would settle it.** The question of rule is settled by the amended instructions. What remains is who appends the signatures that these analysts verified: the instructions give the signature to the analyst who verified, with the time of the verification, and do not provide for one agent to sign for another. The standing council (or the agent that assigns the work) should say whether each book analyst is to be recalled to sign, or whether the verification is repeated in the first round of the recursive re-reading by the analyst who reopens the book. The 3 John record also asks that the quoted English of 3 John 9 in the reference read "does not receive us" (3 John H-06, corrections 3John.P3.corr.07); that is a correction for an analyst who verifies the 3 John entry.
+
+### R02-002. The direction of links between Old Testament books whose order of writing overlaps
+
+- **Books and records.** In this set: Jeremiah Jer.P3.H-01 (with R02-020); Ezekiel Ezek.ho.18; 1 Kings 1Kgs.P3.H-01 (with R02-064), 1Kgs.P3.H-18; 1 Chronicles 1Chr.handon.7 (with R02-090); Haggai Hag.ho.2 (with R02-089); Malachi Mal.ho.3 (with R02-090). Outside this set, the same question of rule is handed on by: Exodus Exod.P3.H01; Job H-Job-07; Leviticus H-Lev-04; Joshua Josh.P3.handed.9; Judges Judg.P3.H06, Judg.P3.H13; 1 Samuel 1Sam.ho.1, 1Sam.ho.10; 2 Samuel 2Sam.ho.2; Ruth H-Ruth-03; Song of Songs H-Song-02; Ecclesiastes H-Eccl-05; Proverbs H-Prov-04; Obadiah Obad.P3.H01, Obad.P3.H03; Hosea H-Hos-09; Micah H-Mic-08; Isaiah Isa.P3.H02; Joel H-Joel-02, H-Joel-03, H-Joel-04; Habakkuk H-Hab-07, H-Hab-08; Nahum Nah.P3.handed.2; Psalms Ps.P3.H05, Ps.P3.H20-H22 (see R02-018).
+- **The matter.** The reference of facts gives many Old Testament books ranges that overlap. Its rule leaves the direction of a link between overlapping books to the analyst, "from the texts themselves (for example where one names or quotes the other) and recorded with its basis" (order-of-writing.md, "The rule"). Where the texts do not show which takes up the other, the analysts did not agree on what to record.
+- **Positions.**
+  1. Remove the link and keep the shared wording as an observation, claiming no direction (Jer.P3.H-01: "I removed the links from Jeremiah to them and kept the shared wording as observations"; Ezek.ho.18; 1Kgs.P3.H-18, Proverbs and 1 Kgs 5:12).
+  2. Keep the relation as a link or parallel held "without direction", with the wording at both ends (1Chr.handon.7; Ezra.ho.1; Neh.ho.1; Mal.ho.2; Isa.P3.H02; Ps.P3.H20). 1Chr.handon.6 asks for "a link kind for related texts whose order is not decided".
+  3. Follow the order of writing in every case, by the date of the book's writing and not of the events it narrates; where the far book is earlier in writing, the link may stand even though its events come later (1Kgs.P3.H-01).
+  4. Fix a direction where the text shows one, even within an overlap: Chronicles ends in the middle of the decree that Ezra completes (2Chr.P3.handed.04, R02-097); Zech 1:1 dates Zechariah after Hag 1:1 (Hag.ho.11, R02-112); 1 Chr 3:19-24 runs Zerubbabel's line past 520 BC (Hag.ho.2, R02-089).
+- **Support.** The rule of the reference; Jer 2:5 / 2 Kgs 17:15 and Jer 33:17 / 1 Kgs 2:4 (Jer.P3.H-01); the sour-grapes proverb quoted by both Ezek 18:2 and Jer 31:29 as a common saying (Ezek.ho.18); Jonah 4:8 / 1 Kgs 19:4 and Mic 1:2 / 1 Kgs 22:28 (1Kgs.P3.H-01).
+- **What would settle it.** A ruling of the standing council (or of the link families, to whom several records address it) on how a relation between overlapping books is recorded when the texts do not show its direction: as a removed link and an observation, as a link of a stated kind "without direction", or otherwise; and whether the time of writing governs where the events narrated are earlier (see also R02-004). A narrower date in the reference of facts would settle particular pairs (Jer.P3.H-01, for the completion of Kings).
+
+### R02-003. The direction of links between New Testament books whose order of writing overlaps
+
+- **Books and records.** In this set: James H-Jas-02, H-Jas-04, H-Jas-12; Luke Luke.P3.H-01 (Luke 21:34-36 and 1 Thess 5:1-3; the Gospel parallels are R02-019); 1 Peter H-1Pet-03; Galatians Gal.P3.H010; Hebrews Heb.P3.H.018. Outside this set, the same matter is handed on by: 1 Thessalonians 1Thess.P3.handed.10; 2 Corinthians 2Cor.HO1; Romans Rom.P3.handed.10; Ephesians Eph.P3.HO002; Philippians Phil.P3.H.003, Phil.P3.H.004; Colossians Col.ho.1; Philemon H-02; Acts Acts.P3.H-14; 1 Timothy 1Tim.ho.1; 2 Timothy 2Tim.P3.H03, 2Tim.P3.H09; Titus Titus.handon.1; 1 Corinthians 1Cor.P3.H02 (with R02-169).
+- **The matter.** The reference of facts makes almost every New Testament letter overlap the others (James AD 30-62; 1 Peter AD 30-68; Galatians AD 49-57; Hebrews AD 49-68, and so on). Several pairs share wording that is "more than either letter takes from the Old Testament" (H-Jas-02), and none names or quotes the other.
+- **Positions.**
+  1. Record each place as a shared sequence and link each letter to the Old Testament text it takes up, not to each other (H-Jas-02; H-Jas-04, links "held, not listed as holding").
+  2. Hold the relation without direction, or as a shared source such as common apostolic instruction (H-1Pet-03).
+  3. Hold the relations as observations, not links, and leave the incoming records to their own analysts (Heb.P3.H.018, for Col 2:17 / Heb 10:1 and Jas 2:25 / Heb 11:31; H-Jas-12, for 2 Tim 4:8 / Jas 1:12, which is judged not a link on its wording).
+  4. Do not use direction as the ground of any removal where the reference gives no order; remove only where the relation is held at the other end, is queued there, or is the one author's expression (Gal.P3.H010).
+- **Support.** The shared change of κύριος to ὁ θεός in Prov 3:34 at Jas 4:6 and 1 Pet 5:5, followed in both by humbling and resisting the devil (H-Jas-02; H-1Pet-03); Jas 5:20 and 1 Pet 4:8 καλύψει / καλύπτει πλῆθος ἁμαρτιῶν (Prov 10:12); Rom 9:33 and 1 Pet 2:6-8 with the same joined stone texts (H-1Pet-03); Rom 5:3-4 / Jas 1:3-4 and Rom 2:13 / Jas 1:22-25 (H-Jas-04). H-1Pet-03 notes: "A shared change is evidence of a relation but not of its direction."
+- **What would settle it.** A ruling of the standing council on how links between texts of overlapping date are recorded (a relation without direction, or a shared source), and on which kind of relation it names (H-Jas-02; H-1Pet-03); or a narrower order of writing in the reference of facts, which Gal.P3.H010 asks for the letters of Paul "with its sources" (see also R02-236).
+
+### R02-004. Whether a link points by the time the words were spoken or by the time the book was written
+
+- **Books and records.** In this set: Lamentations Lam.P3.H09; 2 Chronicles 2Chr.P3.handed.02; Haggai Hag.ho.2 (with R02-089); 1 Kings 1Kgs.P3.H-01 (in part); James H-Jas-05; 1 Peter H-1Pet-04; 1 John H-1Jn-01; 2 John H-02. Outside this set: 1 Thessalonians 1Thess.P3.handed.6; 2 Thessalonians H-01; Mark Mark.P3.H-03; Matthew H-18 (and H-02, which it names).
+- **The matter.** A later book may report words as spoken earlier: an oracle (2 Kgs 21:10-13, spoken under Manasseh), a speech set in an earlier reign (Azariah, Jehoshaphat and Hezekiah in Chronicles), or a saying of Jesus that a Gospel records and a letter, possibly written before that Gospel, takes up. Whether a link follows the time of writing of each book or the time of the words is not settled.
+- **Positions.**
+  1. The date of writing of the book governs every link from it, including speeches it sets in an earlier time: the speeches in Chronicles are the author's, written after the prophets whose words they share, and the speakers are not said to quote them (2Chr.P3.handed.02); one book has one date of writing, so a link from 1 Chr 28:20 points to Hag 2:4 (Hag.ho.2); the order of writing, not the order of events, governs (1Kgs.P3.H-01).
+  2. A link may stand to an oracle that an overlapping later book reports as spoken earlier: Lam 2:8 is linked to 2 Kgs 21:13 because Lamentations presents the line stretched over Jerusalem as the word YHWH purposed (Lam.P3.H09).
+  3. A letter that takes up words of Jesus as heard "from the beginning" points to the Gospel's record of those words, with the direction resting on the time of the spoken word; this does not fix the order of writing of the books (H-1Jn-01; 2 John H-02, with the John analyst's reading John.P3.reading.26).
+  4. The relation of a letter to a saying of Jesus may be to the saying, not from one writing to the other, and is held without direction (H-1Pet-04, 1 Pet 3:14; 4:13-14 / Matt 5:10-12); only where the wording is close enough to show one saying is there a relation at all (H-Jas-05, Jas 5:12 / Matt 5:34-37 alone).
+- **Support.** 2 Chr 15:7 / Jer 31:16; 2 Chr 20:20 / Isa 7:9; 2 Chr 29:8 / Jer 29:18 (2Chr.P3.handed.02); 2 Kgs 21:10-13 «וְנָטִיתִי עַל־יְרוּשָׁלִַם אֵת קָו שֹׁמְרוֹן» and Lam 2:8 «נָטָה קָו» (Lam.P3.H09); 1 John 2:7, 2:24, 3:11, 4:21 and 2 John 4-6 «ἠκούσατε ἀπ’ ἀρχῆς», «οὐχ ὡς ἐντολὴν καινήν» beside John 13:34 «ἐντολὴν καινὴν δίδωμι ὑμῖν» (H-1Jn-01; 2 John H-02).
+- **What would settle it.** A ruling of the standing council: whether a link points by the date of writing of each book in every case, or may rest on the time of words that the later book itself presents as spoken earlier; and, for the New Testament, whether a letter is linked to the passage of a Gospel that records a saying, to the saying as an event, or not at all (H-Jas-05). 2Chr.P3.handed.02 adds: citation needed, a study of the speeches in Chronicles, not in the library.
+
+### R02-005. Links held at an earlier book that point to a later book
+
+- **Books and records.** In this set: 2 Kings H-03; 1 Chronicles 1Chr.handon.13; Zechariah H-Zech-14; Esther H-Esth-03; Nehemiah Neh.ho.2; 1 Kings 1Kgs.P3.H-01 (inbound links from Jonah, Micah and Isaiah, not queued). Outside this set: Ruth H-Ruth-06; Joshua Josh.P3.handed.17; 2 Timothy 2Tim.P3.H08; Titus Titus.handon.6.
+- **The matter.** Some books read earlier hold links that point from the earlier text to a later book, against the rule that a link points from the later text to the earlier: Isaiah, Amos, Deuteronomy, Ezekiel, Hosea, Jonah, Leviticus and Joel into 2 Kings (2 Kings H-03); Job 2:1 into 1 Chr 21:1 (1Chr.handon.13); Isa 62:10-11 into Zech 9:9, recorded as "repetition" (H-Zech-14); Dan 6:6 and 6:15 into Esther (H-Esth-03); Lev 25:39, Deut 28:45, 29:1, Dan 9:3, 9:11, 9:15 into Nehemiah, and a false link from Obad 1:19 (Neh.ho.2). The later book's analyst may not write in the earlier book's folder, and the queue is written only on later books.
+- **Positions.**
+  1. Where the relation holds, make it at the later book as an outbound link; the inbound records are the earlier analysts' to remove (2 Kings H-03; Neh.ho.2; H-Zech-14).
+  2. Remove the links and record an observation of a shared custom, or, if kept, reverse them with an argument from the wording (H-Esth-03, for the unalterable law of Media and Persia, Dan 6:9, 13, 16 and Esth 1:19; 8:8).
+  3. Make no link at the later end where the shared words stand in different roles, and hand the earlier link on (1Chr.handon.13: «וַתְּסִיתֵנִי בוֹ» Job 2:3 / «וַיָּסֶת אֶת־דָּוִיד» 1 Chr 21:1).
+  4. Do not queue the inbound links at all, because they run against the order of writing (1Kgs.P3.H-01).
+- **Support.** The rule of the Pass 3 instructions ("A link points in the order of writing, from the later text to the earlier") and of the reference of facts.
+- **What would settle it.** The analysts of the earlier books removing or reversing their records, or a ruling that inbound links against the order of writing are kept only as the earlier book's notes (2 Kings H-03); the standing council may direct the change to be queued for the recursive re-reading, in which any agent may write to the queue of any book (Pass 3 instructions, phase 7).
+
+### R02-006. Restatement by the same author, a refrain or a fixed formula: textual link or expression
+
+- **Books and records.** In this set: 2 Kings H-08; Galatians Gal.P3.H011; 2 John H-03; 3 John H-01; Jude H-Jude-09 (with R02-222). Outside this set: Philemon H-01; Philippians Phil.P3.H.006; Romans Rom.P3.handed.11; 1 Corinthians 1Cor.P3.H03, 1Cor.P3.H04; 2 Corinthians 2Cor.HO2; 1 Thessalonians 1Thess.P3.handed.11; 2 Thessalonians H-03, H-08; Colossians Col.ho.7.
+- **The matter.** The same author uses the same wording in two letters (Gal 5:9 / 1 Cor 5:6; Gal 6:15 / 2 Cor 5:17; Gal 2:16 / Rom 3:20; the elder's prescript, report of joy and close in 2 and 3 John); a narrator repeats a refrain (the high places in 2 Kings); a prophetic formula recurs («הִנְנִי מֵבִיא רָעָה»); a doxology shares a formula (2 Pet 3:18 / Jude 24-25). Whether such wording makes a textual link or is recorded only as an expression, joined by the lexicon's "same expression", is not settled.
+- **Positions.**
+  1. Not a textual link: neither text takes up the other, and the readers of one letter had not read the other; the wording is recorded as an expression with all its places (Gal.P3.H011; 2 John H-03; 3 John H-01; 2 Kings H-08, "unless the later text takes up a particular earlier instance").
+  2. A teaching restated, as distinct from a formula, is kept as a link (3 John H-01, for 3 John 11 / 1 John 3:6-10).
+  3. Distinctive restatements by the same author are kept as links of the kind "restatement by the same author" (the Romans analyst, Rom.3.19a>L1, Rom.4.1a>L1, Rom.6.5a>L0, Rom.10.4a>L1, recorded beside Gal.P3.H011).
+- **Support.** The specification of meaning: "Sharing a sense does not make a textual link between two passages"; the Pass 3 instructions: a link's justification "states what the later author means by taking up the earlier words", and no link is typed "formula".
+- **What would settle it.** A ruling of the link families or the standing council for the whole matrix, so that the letters of John and of Paul are treated alike (3 John H-01), on the kind "restatement by the same author" (Gal.P3.H011).
+
+### R02-007. The names of the kinds of link
+
+- **Books and records.** In this set: Zechariah H-Zech-13; Malachi Mal.ho.11. Outside this set: Ruth H-Ruth-08; Acts Acts.P3.H-16; Obadiah Obad.P3.H13 (and the particular disputes of kind in R02-142 and R02-192).
+- **The matter.** The instructions ask each link to name its kind "in the plainest words" and leave the reconciling of names to the link families and the standing council. The matrix uses names such as "callback", "allusion", "repetition", "quotation", "parallel account" and "structural", which the analysts used differently.
+- **Positions.**
+  1. Use "repetition" only within one book; between books call wording taken word for word without a formula an "unmarked quotation", a taken-up phrase or scene an "allusion", and use "back-reference" where the text names the former prophets or a known event; "parallel account" only where two texts report one event (H-Zech-13).
+  2. Name each kind in a short description of what is taken up and how ("the law of the hired man's wage taken up"), without a fixed list (Mal.ho.11).
+- **Support.** Pass 3 instructions, "Links": "Each link names its kind in the plainest words for what the later text does with the earlier. The link family analysts reconcile those names across the matrix, so that one kind of relation carries one name, and hand any name they cannot agree to the standing council."
+- **What would settle it.** The link families' reconciled list of kinds, and the standing council's decision on any name they cannot agree.
+
+### R02-008. Two later texts that take up the same earlier text, or share one form of it
+
+- **Books and records.** Hebrews Heb.P3.H.019, Heb.P3.H.011.
+- **The matter.** Rev 3:19 and Heb 12:5-6 both take up Prov 3:11-12 (Heb.P3.H.019). Heb 10:30 and Rom 12:19 both cite Deut 32:35 in the same form, «Ἐμοὶ ἐκδίκησις, ἐγὼ ἀνταποδώσω», which is not the form of Rahlfs and is nearer the Hebrew (Heb.P3.H.011).
+- **Positions.**
+  1. Each later text is linked to its source and not to the other, unless the wording shows that one takes up the other (Heb.P3.H.019).
+  2. A shared form of the cited text shows a shared form of the text, not that one letter takes up the other; no link is made between Hebrews and Romans (Heb.P3.H.011).
+- **Support.** Rev 3:19; Heb 12:5-6; Prov 3:11-12 LXX; Heb 10:30; Rom 12:19; Deut 32:35 LXX and MT.
+- **What would settle it.** The link families' convention for "parallel use of a common source" (Heb.P3.H.019); for the form of Deut 32:35, evidence of Greek revisions of Deuteronomy or of the Targum: citation needed (Heb.P3.H.011).
+
+### R02-009. The base text where the Greek, Qumran or other witnesses differ from the Masoretic Text
+
+- **Books and records.** Jeremiah Jer.P3.H-08, Jer.P3.H-09 (R02-028), Jer.P3.H-12 (R02-029); 1 Kings 1Kgs.P3.H-07 (R02-066); 1 Chronicles 1Chr.handon.8 (R02-091); 2 Chronicles 2Chr.P3.handed.07 (R02-099); Haggai Hag.ho.7 (R02-108). The particular readings are entered in Part B; this entry holds the question of rule they share.
+- **The matter.** The fixed edition of the Old Testament is the Westminster Leningrad Codex. Where the Greek of Rahlfs or a Qumran text has a shorter or different text, the analysts read the Hebrew and recorded the Greek, but three questions of rule are handed on: whether a link may rest on words that the Greek lacks; how a difference is weighed where the New Testament agrees with the Greek; and what base text is read where the Masoretic Text conflicts with itself.
+- **Positions.**
+  1. The Hebrew is read, as the instructions direct, and the Greek is recorded, with no claim on which represents the earlier edition (Jer.P3.H-08; Hag.ho.7; 1Kgs.P3.H-07).
+  2. A link from words the Greek lacks should be marked as resting on the Hebrew alone (Hag.ho.7, for Hag 2:5a).
+  3. The Hebrew governs as tier 1; where the Greek agrees with Ezra, Haggai and Matthew against it (Zerubbabel's father, 1 Chr 3:19), the difference is recorded, not harmonised (1Chr.handon.8).
+  4. Where the Masoretic Text conflicts with itself (2 Chr 22:2 against 21:20), the project must decide the base text (2Chr.P3.handed.07).
+- **Support.** The specification of meaning (the fixed edition); the source hierarchy, tier 1 (the Hebrew, Aramaic and Greek text "as established by textual criticism (Masoretic Text, Dead Sea Scrolls, Septuagint ...)"), which itself names more than one witness.
+- **What would settle it.** A rule of the council for editions (Jer.P3.H-08, H-09, H-12), with the material evidence: the Qumran fragments of Jeremiah 4QJer b and d (citation needed: DJD 15); the apparatus of BHS or BHQ (citation needed); for Kings and Chronicles a critical apparatus (citation needed). None is in the library.
+
+### R02-010. New Testament readings where the edition's text is disputed
+
+- **Books and records.** Hebrews Heb.P3.H.004 (R02-245); Luke Luke.P3.H-11 (R02-177); Jude H-Jude-01, H-Jude-08, H-Jude-12 (R02-221, R02-226, R02-227); 1 John H-1Jn-19 (R02-209); Galatians Gal.P3.H015 (R02-239). The particular readings are entered in Part B; this entry holds the question of rule.
+- **The matter.** The fixed edition of the New Testament is the SBLGNT. Where it marks a variant, brackets words or prints a reading that other editions do not (Jude 5 «Ἰησοῦς»; Heb 2:9 «χωρὶς θεοῦ»; Luke 22:19b-20, 22:43-44, 23:34a, 24:12, 24:51b, 24:52a), the analysts read the edition and marked the findings that rest on the disputed words. The SBLGNT apparatus is not in the library.
+- **Positions.**
+  1. Read the edition and mark every finding that rests on disputed words; do not decide the Greek of the brackets (Luke.P3.H-11; H-Jude-01; H-Jude-08).
+  2. Quote only the undisputed words, and leave the verse out of a concept that would rest on the disputed word (Heb.P3.H.004, which left Heb 2:9 out of the concept "the grace of God").
+  3. State the claim and synopsis conditionally where they rest on a disputed reading (H-Jude-01 asks for this decision).
+- **Support.** The specification of meaning (the fixed edition); the variant marks of the SBLGNT as printed in the prepared texts.
+- **What would settle it.** The project's policy on readings where the fixed edition is disputed (Heb.P3.H.004), and a reading of the apparatus (SBLGNT, NA28 and the early witnesses) by whoever is responsible for the text of the matrix: citation needed, not in the library.
+
+### R02-011. Citations whose source no extant text gives
+
+- **Books and records.** 1 Kings 1Kgs.P3.H-17, 1Kgs.P3.H-04; Luke Luke.P3.H-13; James H-Jas-07 (in part; R02-155), H-Jas-21. Related matters outside this set, each with its own source: Leviticus H-Lev-02 (10:3); Deuteronomy Deut.ho.20 (17:16); 1 Samuel 1Sam.ho.8 (2:30); Ephesians Eph.P3.HO010 (5:14); 1 Corinthians 1Cor.P3.H14 (2:9); John H-03 (7:38); 1 Timothy 1Tim.ho.17 (4:1).
+- **The matter.** A text introduces words as spoken by God or as written, and no extant text of Scripture has them in that form: "YHWH said that he would dwell in thick darkness" (1 Kgs 8:12); "you did well that it was in your heart" cited as YHWH's word to David (1 Kgs 8:18, repeated at 2 Chr 6:8), which 2 Sam 7 does not record; "the Wisdom of God said" (Luke 11:49); "the scripture says" (Jas 4:5); "and he was called the friend of God" after the citation of Gen 15:6 (Jas 2:23).
+- **Positions.**
+  1. Record the citation formula and leave the source open (1Kgs.P3.H-17: no passage of the Torah has YHWH saying these words; עֲרָפֶל is where God is at Sinai, Exod 20:21; Deut 4:11; 5:22; the Greek places the words after 8:53 and ends them "is it not written in the book of the song?", a book not extant).
+  2. Treat the word as known otherwise and not as a correction of the earlier account (1Kgs.P3.H-04, 1 Kgs 8:18).
+  3. Remove the link to the nearest text and supply no source (Luke.P3.H-13, which removed the link to 2 Chr 36:15-16).
+  4. Leave undecided whether the words after the formula are part of what "the scripture" says (H-Jas-21: Isa 41:8 and 2 Chr 20:7 give Abraham the title in Hebrew, אַבְרָהָם אֹהֲבִי, and the Greek of both lacks φίλος).
+- **Support.** 1 Kgs 8:12 «יְהוָה אָמַר לִשְׁכֹּן בָּעֲרָפֶל»; 1 Kgs 8:18 «הֱטִיבֹתָ כִּי הָיָה עִם־לְבָבֶךָ»; Luke 11:49 «ἡ σοφία τοῦ θεοῦ εἶπεν»; Jas 4:5 «ἡ γραφὴ λέγει»; Jas 2:23 «καὶ φίλος θεοῦ ἐκλήθη».
+- **What would settle it.** A ruling of the council on how the matrix records a citation formula that cites no extant text (1Kgs.P3.H-17); the 2 Samuel and 2 Chronicles analysts on whether the formula of 1 Kgs 8:18 cites 2 Sam 7 (1Kgs.P3.H-04); the concept study of wisdom and the usage of writings of the period (Luke.P3.H-13); for Jas 2:23 a study of the title in the Greek and Hebrew texts and writings of the period: citation needed (H-Jas-21).
+
+### R02-012. Labels for speakers, unnamed authors, authorial plurals and the form of a book
+
+- **Books and records.** In this set: 3 John H-07; Hebrews Heb.P3.H.001, Heb.P3.H.017, Heb.P3.H.024. Outside this set: Philippians Phil.P3.H.012; Numbers Num.P3.H.015.
+- **The matter.** The matrix assigns each passage a speaker class and each book a form. The analysts found labels that say more than the text: the class "apostle" for the author of Hebrews, who is unnamed and received the message "from those who heard" (Heb 2:3); the same for "the elder" of 3 John, whom the text does not name; "his companions" supplied for the plural of Heb 13:18; and a form field for Hebrews, which calls itself "the word of exhortation" (13:22) and has a letter's close but no opening address.
+- **Positions.**
+  1. The speaker should be "the author of Hebrews"; the class label for such an author is a question of the project's labels (Heb.P3.H.001).
+  2. The speaker type should not assert apostleship for the elder; tradition names John, and the identification was disputed in antiquity (3 John H-07).
+  3. The authorial plural may be epistolary or include companions; 13:19 moves to the singular (Heb.P3.H.024).
+  4. The form field should state what the text says of itself and no more (Heb.P3.H.017).
+- **Support.** Heb 2:3; 13:18-25; 3 John 1; 2 John 1.
+- **What would settle it.** A convention of the standing council for speaker classes of unnamed writers and non-Israelite seers (with Phil.P3.H.012 and Num.P3.H.015), for authorial plurals, and for the form field.
+
+### R02-013. Defects in the prepared texts and in the word index
+
+- **Books and records.** Esther H-Esth-07; Jude H-Jude-10. Outside this set: Ecclesiastes H-Eccl-02.
+- **The matter.** The compact texts made by `tools/pass3_prep.py` add English with no original under it: at Esth 3:7 the English ends "and it fell the lot on thirteen day of month two ten that is month of Adar", which the Hebrew lacks, and the Pass 2 synopsis may have taken "the lot fell" from it (H-Esth-07); at Eccl 9:2 the English supplies "and to the evil", which the WLC lacks (H-Eccl-02). In the word index, εἰδότας (Jude 5) is filed under ὁράω, splitting one word (οἶδα) and producing the gloss "have seen" at Jude 10 (H-Jude-10).
+- **Positions.** One position in each record: the prepared data is in error at these places and may be in error wherever a gloss source has words that the edition lacks.
+- **Support.** The comparison of the Hebrew and English lines at Esth 3:7 and Eccl 9:2; the forms and context of Jude 5 and 10.
+- **What would settle it.** Whoever maintains `tools/pass3_prep.py`: check the gloss source at these places and wherever the gloss count exceeds the word count, and rerun; whoever keeps the word index: check the lemma data (H-Jude-10). Any record that rests on the defective gloss is then reread (Esth.P3.corr.1, corr.2).
+
+### R02-014. Sources named but not held in the library
+
+- **Books and records.** 1 Kings 1Kgs.P3.H-25; Esther H-Esth-11. (Every other "citation needed" of these books is entered with its own matter.)
+- **The matter.** The analysts name sources that would bear on their records and that the library does not hold: the Ugaritic Baal cycle (KTU 1.1-1.6) and the divine council in the Ugaritic texts beside 1 Kgs 22:19; נִיר as "dominion" rather than "lamp" (11:36; 15:4); the derivation of גִּלּוּלִים; the meaning of קָדֵשׁ (14:24; 15:12; 22:47); the proposed emendation of עֶלְיוֹן in 9:8; Josephus and rabbinic traditions on 1 Kings 13 and 17 (1Kgs.P3.H-25); the Babylonian Talmud, Megillah 7a (H-Esth-11).
+- **Positions.** No claim is made either way at these places (1Kgs.P3.H-25); the reading of Megillah in Esth.P3.reading.10 is marked "citation needed" and not relied on (H-Esth-11). The library holds Whiston's English Josephus, which was not used for a claim.
+- **What would settle it.** Adding the named sources to the library and reading them (citation needed for each), under the rule on web sources.
+
+### R02-015. How the matrix records a New Testament quotation of a non-canonical writing
+
+- **Books and records.** Jude H-Jude-11 (and, for Jude 9, R02-120 and R02-223).
+- **The matter.** Jude 14-15 quotes words found in 1 Enoch 1:9 and calls them Enoch's prophecy; Jude 9 tells of Michael and the body of Moses, a tradition the early writers connect with the Assumption of Moses. The rules forbid linking a pseudepigraphon as Scripture, so the analyst recorded the quotation only in outside_reading fields and linked the words to Deut 33:2, which lies behind them. The matrix has no field that says plainly that a New Testament text quotes a non-canonical writing.
+- **Positions.** One position: a field for quotations of non-canonical writings is needed, kept separate from links, so that a reader does not miss "the plainest fact about verses 14-15" (H-Jude-11).
+- **Support.** Charles 1912 (the Greek of 1 En 1:9, App. I, pp. 274-275); Charles 1897 for the fragments of the Assumption of Moses (Origen, De Principiis 3.2.1; Clement, Adumbrationes; Didymus), as the record cites them.
+- **What would settle it.** A decision of the project on such a field. The brief's section "Writings of the same cultures and periods" says that where one of these writings retells or explains Scripture it is an outside reading, and that a passage of them "is never linked to Scripture as a passage of Scripture is"; it does not provide for the reverse case, where Scripture quotes them.
+
+### R02-016. Matthew 27:9 names Jeremiah for words nearest to Zechariah 11:12-13
+
+- **Books and records.** Jeremiah Jer.P3.H-16; Zechariah H-Zech-06; Matthew H-09.
+- **The matter.** Matt 27:9-10 introduces the thirty pieces of silver and the potter's field with «τότε ἐπληρώθη τὸ ῥηθὲν διὰ Ἰερεμίου τοῦ προφήτου». The thirty silver, the price set and the casting to the potter are Zech 11:12-13; the potter, the buying of a field and the valley that becomes a burial place are Jeremiah's (18-19; 32:6-15; 19:6, 11).
+- **Positions.**
+  1. Matthew may join the two under the name of the greater prophet; both are recorded and neither chosen (Jer.P3.H-16; Matthew H-09).
+  2. Matthew's attribution is recorded and not harmonised (H-Zech-06).
+- **Support.** Zech 11:13 «הַשְׁלִיכֵהוּ אֶל־הַיּוֹצֵר», «שְׁלֹשִׁים הַכֶּסֶף»; Jer 32:9 «וָאֶקְנֶה אֶת־הַשָּׂדֶה»; Jer 19:11 «וּבְתֹפֶת יִקְבְּרוּ»; Matt 27:9.
+- **What would settle it.** The Matthew analyst's reading of the composite citation; a decision of the council on how a link records a citation that joins two books under one name (H-Zech-06), or the link family of composite citations across the New Testament, compare Mark 1:2-3 (Matthew H-09; Mark Mark.P3.H-15 is the same question at Mark 1:2-3).
+
+### R02-017. "Zechariah son of Barachiah" (Matthew 23:35)
+
+- **Books and records.** 2 Chronicles 2Chr.P3.handed.06; Zechariah H-Zech-07; Matthew H-10.
+- **The matter.** Matt 23:35 names the last man killed «Ζαχαρίου υἱοῦ Βαραχίου», "between the sanctuary and the altar". 2 Chr 24:20-22 tells of Zechariah son of Jehoiada, stoned in the court of the house of YHWH, whose blood is to be required. Zech 1:1 names the prophet Zechariah son of Berechiah. Luke 11:51 has no patronymic.
+- **Positions.**
+  1. The place, the killing in the house and the requiring of blood point to Zechariah son of Jehoiada; Matthew's patronymic is that of the prophet; not settled (2Chr.P3.handed.06; Matthew H-10, which adds that 2 Chronicles is the last murder in the order of the Hebrew canon).
+  2. The difference is recorded and the two men are not identified (H-Zech-07).
+- **Support.** 2 Chr 24:20 «זְכַרְיָה בֶּן־יְהוֹיָדָע הַכֹּהֵן»; Zech 1:1 «זְכַרְיָה בֶּן־בֶּרֶכְיָה»; Matt 23:35; Luke 11:51.
+- **What would settle it.** The textual evidence of Matthew and its early readers: citation needed (2Chr.P3.handed.06); the referent study of the persons named Zechariah, with the order of the Hebrew canon (Matthew H-10); the council's handling of a conflict between two books, recorded and not harmonised (H-Zech-07).
+
+### R02-018. The order of writing of individual psalms
+
+- **Books and records.** In this set: Jeremiah Jer.P3.H-14; Ezekiel Ezek.ho.18 (Ps 106:23, 26-27; Ps 1:3); Lamentations Lam.P3.H02; 1 Chronicles 1Chr.handon.5; 2 Chronicles 2Chr.P3.handed.13; Zechariah H-Zech-04, H-Zech-05; Malachi Mal.ho.2; Ezra Ezra.ho.1 (Pss 106, 107). Outside this set: Psalms Ps.P3.H19, Ps.P3.H20, Ps.P3.H21, Ps.P3.H22 (and Ps.P3.H03 on the Asaph headings); Isaiah Isa.P3.H02; Amos H-Amos-02, H-Amos-03; Jonah Jonah.P3.H-02.
+- **The matter.** The reference of facts gives Psalms "1446 BC to open", overlapping every later Old Testament book. Many psalms that share wording with the books of this set have no heading, or a heading that does not fix a date. Every analyst kept these relations as observations or as links without direction.
+- **Positions.**
+  1. A psalm headed "of David" is earlier, and the link to it stands (Jer.P3.H-14, Jer 20:10 / Ps 31:14; Isa.P3.H02, psalms headed for David or Solomon).
+  2. A psalm that speaks of the fall or the exile cannot be dated before it: Ps 79:1 (Jer.P3.H-14; Ps.P3.H21); Ps 89:39-52, Ps 102 and Ps 106 (Lam.P3.H02); Ps 106:47 and 107:2-3 (Ezra.ho.1); 106:47 "is a prayer of the scattered" (Ps.P3.H19).
+  3. For 1 Chr 16:8-36, 1 Chronicles is later (16:35-36), and for Ps 132 it is later on the evidence of 2 Chr 6:41-42; for Ps 89:34 and the heading of Ps 60 no direction is asserted (1Chr.handon.5). The Chronicler's setting of the song at the bringing of the ark is a witness to the date of the psalms but does not prove they were composed then (Ps.P3.H19).
+  4. Untitled psalms (1, 33, 47, 66, 113, 115, 135) and the YHWH-reigns psalms are kept as observations or links without direction (Jer.P3.H-14; Lam.P3.H02; H-Zech-04; H-Zech-05; Mal.ho.2; Ps.P3.H20; Ps.P3.H22).
+- **Support.** Jer 17:8 / Ps 1:3; Jer 10:25 / Ps 79:6; Lam 2:7 / Ps 89:40 (נאר, only here); Lam 5:19 / Ps 102:13; Zech 13:9 / Ps 66:10; Zech 14:9 / Ps 47:8; Mal 1:11 / Ps 113:3, each as the records give the wording.
+- **What would settle it.** A decision in the reference of facts on the order of writing of the untitled psalms and of Ps 79 (Jer.P3.H-14), or a psalm-by-psalm dating (Ps.P3.H22); a council rule for the Psalms, whose span overlaps every later Old Testament book (1Chr.handon.5); the Psalms analyst's reading of each psalm named.
+
+### R02-019. Parallel accounts among the Gospels
+
+- **Books and records.** Luke Luke.P3.H-01 (the Gospel parallels). Outside this set: Matthew H-01; Mark Mark.P3.H-01, Mark.P3.H-02; John H-16; Acts Acts.P3.H-16 (the kind "parallel account"); 2 Corinthians 2Cor.HO3.
+- **The matter.** Luke holds 323 links to Matthew, Mark and John recorded as parallel accounts (Matthew holds 354). The reference of facts makes the four Gospels overlap, and the wording of the parallels does not show which takes up the other. Whether a parallel account of the same event is a link at all, and in which direction, is not settled.
+- **Positions.** Hold each as a parallel account with the wording at both ends and no direction (Luke.P3.H-01). (The positions of the Matthew, Mark and John analysts are in their own records and in r03's register.)
+- **Support.** The texts at both ends, checked in SBLGNT; the reference of facts.
+- **What would settle it.** A ruling of the standing council or the link families on how parallel accounts between overlapping books are directed and whether they are links; or a narrower dating in the reference of facts (Luke.P3.H-01).
+
+---
+
+# Part B. Matters of particular passages
+
+## Jeremiah
+
+### R02-020. Jeremiah 2:5 and 2 Kings 17:15, which share «וַיֵּלְכוּ אַחֲרֵי הַהֶבֶל וַיֶּהְבָּלוּ»
+
+- **Books and records.** Jeremiah Jer.P3.H-01; 2 Kings H-01. Rule: R02-002.
+- **The matter.** The two verses share a clause word for word, and Jer 33:17 shares the promise of 1 Kgs 2:4 («לֹא־יִכָּרֵת לְדָוִד אִישׁ יֹשֵׁב עַל־כִּסֵּא» / «לֹא־יִכָּרֵת לְךָ אִישׁ מֵעַל כִּסֵּא יִשְׂרָאֵל»). The reference of facts gives Jeremiah "605 BC to open" and 1-2 Kings 561-538 BC, so the books overlap. A Pass 2 note called Jer 2:5 the later text.
+- **Positions.**
+  1. No claim of which draws on which; the links were removed and the wording kept as observations. The shared wording may come from a common Deuteronomic idiom (Jer.P3.H-01).
+  2. No link made: Jer 2 is undated, and 2 Kgs 17:13 attributes the warnings to all YHWH's prophets, so neither text shows which is earlier (2 Kings H-01).
+- **Support.** Jer 2:5; 2 Kgs 17:15; Jer 33:17; 1 Kgs 2:4 (WLC, checked against the compact texts).
+- **What would settle it.** A ruling on the order of Jer 2 and 2 Kgs 17 from the reference of facts, a firmer date for the completion of Kings, or a reading by either analyst that finds ground in the text (Jer.P3.H-01; 2 Kings H-01).
+
+### R02-021. Jeremiah 52 and 39:1-10 beside 2 Kings 24:18-25:30
+
+- **Books and records.** Jeremiah Jer.P3.H-11; 2 Kings H-02. Rule: R02-002.
+- **The matter.** The two accounts of the fall of Jerusalem are nearly identical in wording and differ in places: the day of the burning, the tenth of the fifth month (Jer 52:12) against the seventh (2 Kgs 25:8); the day of Jehoiachin's release, the twenty-fifth (Jer 52:31) against the twenty-seventh (2 Kgs 25:27); the three deportations counted only in Jer 52:28-30; Gedaliah only in 2 Kgs 25:22-26, where Jeremiah has the full account in chapters 40-41. Both run past 561 BC.
+- **Positions.**
+  1. The differences are recorded and not harmonised; both books were written in the same years, so no claim is made of which draws on which (Jer.P3.H-11).
+  2. No link made. Jer 51:64 marks Jer 52 as outside Jeremiah's words («עַד־הֵנָּה דִּבְרֵי יִרְמְיָהוּ»); the differences are recorded (2 Kings H-02).
+- **Support.** Jer 52:12 «בֶּעָשׂוֹר לַחֹדֶשׁ» / 2 Kgs 25:8 «בְּשִׁבְעָה לַחֹדֶשׁ»; Jer 52:31 «בְּעֶשְׂרִים וַחֲמִשָּׁה לַחֹדֶשׁ» / 2 Kgs 25:27 «בְּעֶשְׂרִים וְשִׁבְעָה לַחֹדֶשׁ».
+- **What would settle it.** A decision for the matrix on how two parallel accounts of the same events in overlapping books are linked when neither text shows dependence (2 Kings H-02; Jer.P3.H-11).
+
+### R02-022. Coniah "childless" (Jeremiah 22:30), his sons, his release, and the line of David
+
+- **Books and records.** Jeremiah Jer.P3.H-02 (word-senses ws.06, עֲרִירִי); 2 Kings H-09 (2Kgs.25.27a; readings, the ending).
+- **The matter.** Jer 22:30 orders Coniah written «עֲרִירִי», "for no man of his seed will prosper sitting on David's throne". 1 Chr 3:17-18 lists his sons, Matt 1:12 traces the line through Jechoniah to Salathiel, and 2 Kgs 25:27-30 (with Jer 52:31-34) ends with him released and honoured above the kings with him.
+- **Positions.**
+  1. In 22:30 עֲרִירִי is defined by the clause that follows: he is childless as to the throne, not without sons. Matthew traces the line through him, and Jeremiah does not deny that line. The book does not say how the curse bears on a son of David who reigns (Jer.P3.H-02).
+  2. 2 Kings says nothing of his sons. Whether the release is a sign of hope for David's line (2 Kgs 8:19; 2 Sam 7) is not said in the text; recorded, not harmonised (2 Kings H-09).
+- **Support.** Jer 22:30 «כִּתְבוּ אֶת־הָאִישׁ הַזֶּה עֲרִירִי», «כִּי לֹא יִצְלַח מִזַּרְעוֹ אִישׁ יֹשֵׁב עַל־כִּסֵּא דָוִד»; Matt 1:12 «Ἰεχονίας ἐγέννησεν τὸν Σαλαθιήλ»; 2 Kgs 25:27-30.
+- **What would settle it.** The council's judgement on the concept "the house of David", with Matthew's analyst, and whether the genealogy of Luke 3:31 through Nathan bears on it (Jer.P3.H-02); the concept council reading the ending of Kings with later Scripture kept apart from what the first hearers could see (2 Kings H-09). See also R02-110 (Hag 2:23 and Jer 22:24).
+
+### R02-023. The burial of Jehoiakim
+
+- **Books and records.** Jeremiah Jer.P3.H-03 (Jer.22.18a, Jer.36.30a).
+- **The matter.** Jeremiah says that Jehoiakim will be buried with the burial of a donkey (22:19) and that his corpse will be cast out (36:30); 2 Kgs 24:6 says that he "slept with his fathers".
+- **Positions.** The two accounts are set side by side and not harmonised. "Slept with his fathers" need not include a burial; unlike 2 Kgs 21:18 and 23:30, 2 Kgs 24:6 records no burial; Jeremiah's word records what YHWH said would happen (Jer.P3.H-03).
+- **Support.** Jer 22:19 «קְבוּרַת חֲמוֹר יִקָּבֵר»; Jer 36:30 «וְנִבְלָתוֹ תִּהְיֶה מֻשְׁלֶכֶת לַחֹרֶב בַּיּוֹם»; 2 Kgs 24:6 «וַיִּשְׁכַּב יְהוֹיָקִים עִם־אֲבֹתָיו».
+- **What would settle it.** The 2 Kings analyst's reading of the formula; the Greek of 2 Chr 36:8, to be read from the library (citation needed: Rahlfs, 2 Paralipomenon 36:8; the CCAT text is in the library and the reading has not been made).
+
+### R02-024. Zedekiah "you shall die in peace" (Jeremiah 34:5)
+
+- **Books and records.** Jeremiah Jer.P3.H-04 (Jer.34.4a, Jer.52.8a).
+- **The matter.** Jer 34:4-5 promises Zedekiah that he will not die by the sword and will be mourned with burnings like the kings before him; Jer 52:11 records that he was blinded and imprisoned until the day of his death.
+- **Positions.** Two readings, neither chosen (Jer.P3.H-04): (1) "in peace" means a death not by the sword, with honours at burial; (2) it is a conditional promise, tied to surrender (38:17-18), that was forfeited; 34:4 opens with "only hear the word of YHWH", which may mark a condition.
+- **Support.** Jer 34:4 «לֹא תָמוּת בֶּחָרֶב»; 34:5 «בְּשָׁלוֹם תָּמוּת»; 52:11 «וַיִּתְּנֵהוּ בבית־הַפְּקֻדֹּת עַד־יוֹם מוֹתוֹ».
+- **What would settle it.** The council's judgement on whether a prophetic promise to a king is conditional, compared with Jer 38:17-18 and 18:7-10.
+
+### R02-025. "A female shall surround a man" (Jeremiah 31:22)
+
+- **Books and records.** Jeremiah Jer.P3.H-05 (readings; Jer.31.21a).
+- **The matter.** The sense of «נְקֵבָה תְּסוֹבֵב גָּבֶר», which the verse calls a new thing YHWH creates in the land.
+- **Positions.** No sense is chosen (Jer.P3.H-05): (1) a reversal, Israel, the "virgin" of 31:21, embraces or returns to YHWH; (2) a protective encircling. The Christian reading of a virgin conceiving is an outside reading that goes beyond what the words state. The Greek reads differently (38:22 LXX, «ἐν σωτηρίᾳ περιελεύσονται ἄνθρωποι»).
+- **Support.** Jer 31:22 «כִּי־בָרָא יְהוָה חֲדָשָׁה בָּאָרֶץ נְקֵבָה תְּסוֹבֵב גָּבֶר».
+- **What would settle it.** A word study of סבב with a personal object, and the judgement of the council.
+
+### R02-026. "I did not speak to your fathers ... concerning burnt offering and sacrifice" (Jeremiah 7:22)
+
+- **Books and records.** Jeremiah Jer.P3.H-06 (readings; Exodus, Leviticus).
+- **The matter.** Jer 7:22-23 says that on the day of the exodus YHWH did not command burnt offering and sacrifice, "but this word I commanded them: obey my voice", beside the sacrificial law of Exodus and Leviticus.
+- **Positions.** The text ranks the two with "not ... but" (כִּי אִם); it may mean "not first" or "not at all"; both readings are recorded and the statement is not smoothed over (Jer.P3.H-06).
+- **Support.** Jer 7:22 «כִּי לֹא־דִבַּרְתִּי אֶת־אֲבוֹתֵיכֶם וְלֹא צִוִּיתִים בְּיוֹם הוציא אוֹתָם»; 7:23 «כִּי אִם־אֶת־הַדָּבָר הַזֶּה צִוִּיתִי אוֹתָם לֵאמֹר שִׁמְעוּ בְקוֹלִי»; 1 Sam 15:22 sets the same priority.
+- **What would settle it.** The council's concept of sacrifice and obedience, read with Exod 19:5-6, Exod 20-24 and 1 Sam 15:22.
+
+### R02-027. The Levitical priests who will never lack a man (Jeremiah 33:18) and the change of priesthood (Hebrews 7:12)
+
+- **Books and records.** Jeremiah Jer.P3.H-07 (Jer.33.17a; Hebrews). Related: the text of Jer 33:14-26, which the Greek lacks (R02-028).
+- **The matter.** Jeremiah states the promise to the Levitical priests in the same form as the promise to David and joins the two covenants (33:21). Hebrews applies Jer 31:31-34 to the new covenant and says the priesthood is changed.
+- **Positions.** Both are recorded; Jeremiah does not show how the Levitical promise is kept (Jer.P3.H-07).
+- **Support.** Jer 33:18 «וְלַכֹּהֲנִים הַלְוִיִּם לֹא־יִכָּרֵת אִישׁ מִלְּפָנָי»; 33:21 «גַּם־בְּרִיתִי תֻפַר אֶת־דָּוִד עַבְדִּי»; Heb 7:12 «μετατιθεμένης γὰρ τῆς ἱερωσύνης».
+- **What would settle it.** The council's judgement across Jeremiah, Hebrews and Ezekiel 44, on the concept of the covenant with David and with the Levites.
+
+### R02-028. The two forms of the book of Jeremiah: the passages the Greek lacks, and the place of the oracles against the nations
+
+- **Books and records.** Jeremiah Jer.P3.H-08, Jer.P3.H-09 (readings; structure; library: CCAT Rahlfs lxxmorph 52.Jer1.mlxx, 53.Jer2.mlxx). Rule: R02-009.
+- **The matter.** The Greek lacks Jer 33:14-26 and other passages (29:16-20 among them): the Rahlfs text passes from 33:13 to 34:1 (Hebrew numbering) with nothing between. The oracles against the nations stand in chapters 46-51 in the Masoretic Text and after 25:13 in the Greek, in another order.
+- **Positions.** The Hebrew is read and its order followed, and the Greek's lack is recorded, with no claim on which represents the earlier edition (Jer.P3.H-08). Jer 25:13 ("all that is written in this book, which Jeremiah prophesied against all the nations") is read in the Hebrew as pointing ahead to 46-51; in the Greek it is the heading of the oracles that follow it (Jer.P3.H-09).
+- **Support.** Jer 33:14 «הִנֵּה יָמִים בָּאִים נְאֻם־יְהוָה וַהֲקִמֹתִי אֶת־הַדָּבָר הַטּוֹב»; Jer 25:13 «אֵת כָּל־הַכָּתוּב בַּסֵּפֶר הַזֶּה אֲשֶׁר־נִבָּא יִרְמְיָהוּ עַל־כָּל־הַגּוֹיִם».
+- **What would settle it.** Material evidence from the Qumran fragments of Jeremiah (4QJer b, d; citation needed: DJD 15, not in the library), and the council's rule for editions (R02-009).
+
+### R02-029. The heading of Jeremiah 27:1, "at the beginning of the reign of Jehoiakim"
+
+- **Books and records.** Jeremiah Jer.P3.H-12 (readings; Jer.27.1a). Rule: R02-009.
+- **The matter.** The heading names Jehoiakim, while the chapter is addressed to Zedekiah (27:3, 12, 20) and 28:1 dates "that year" to the beginning of Zedekiah's reign. The Greek lacks 27:1, and 26:1 has the same heading word for word.
+- **Positions.** The plain sense of the text is given and the discrepancy recorded; no emendation is made (Jer.P3.H-12).
+- **Support.** Jer 27:1 «בְּרֵאשִׁית מַמְלֶכֶת יְהוֹיָקִם»; 27:3 «... אֶל־צִדְקִיָּהוּ»; 28:1 «וַיְהִי בַּשָּׁנָה הַהִיא בְּרֵאשִׁית מַמְלֶכֶת צִדְקִיָּה». The Syriac and some manuscripts read Zedekiah (citation needed: BHS apparatus).
+- **What would settle it.** The council's rule for editions, with the apparatus of BHS or BHQ (citation needed; not in the library).
+
+### R02-030. The source of "let him who boasts boast in the Lord" (1 Corinthians 1:31; 2 Corinthians 10:17)
+
+- **Books and records.** Jeremiah Jer.P3.H-10 (links, Jer.9.22a; 1 and 2 Corinthians; 1 Sam 2:10 in the Greek).
+- **The matter.** Paul's "as it is written" may point to Jer 9:22-23 or to the Greek of 1 Sam 2:10, which carries an expanded text from Jeremiah (the wise man, the mighty man and the rich man, and the boast in knowing the Lord).
+- **Positions.** Either way the words are Jeremiah's, so the link to Jer 9:23 holds (Jer.P3.H-10).
+- **Support.** Jer 9:23 «כִּי אִם־בְּזֹאת יִתְהַלֵּל הַמִּתְהַלֵּל הַשְׂכֵּל וְיָדֹעַ אוֹתִי»; 1 Cor 1:31 «Ὁ καυχώμενος ἐν κυρίῳ καυχάσθω».
+- **What would settle it.** The 1 Corinthians analyst's judgement, after reading the Greek of 1 Sam 2:10 from the library (the CCAT text is held).
+
+### R02-031. Jeremiah's release: from the court of the guard (39:14) and from among the captives at Ramah (40:1-6)
+
+- **Books and records.** Jeremiah Jer.P3.H-13 (Jer.39.11a, Jer.40.1a, Jer.40.4a).
+- **The matter.** 39:14 has Jeremiah taken from the court of the guard and committed to Gedaliah; 40:1 has him released at Ramah, "bound in chains" among the exiles.
+- **Positions.** Both are recorded; they may be two stages, released in Jerusalem, then caught up in the march and freed again at Ramah; the text does not say how they fit (Jer.P3.H-13).
+- **Support.** Jer 39:14 «וַיִּקְחוּ אֶת־יִרְמְיָהוּ מֵחֲצַר הַמַּטָּרָה»; 40:1 «בְּקַחְתּוֹ אֹתוֹ וְהוּא־אָסוּר בָּאזִקִּים».
+- **What would settle it.** Council judgement; no evidence outside the text is known to the analyst.
+
+### R02-032. The speaker of Jeremiah 4:19-21 ("my bowels, my bowels")
+
+- **Books and records.** Jeremiah Jer.P3.H-17 (Jer.4.19a; structure, the prophet's laments).
+- **The matter.** Whether the anguish of 4:19-21 is the prophet's or the personified city's.
+- **Positions.** (1) The prophet's own, speaking with the city's voice in 4:20, "my tents" (the Pass 3 analyst); (2) left open between the prophet and the city (the Pass 2 analyst). Both are kept (Jer.P3.H-17).
+- **Support.** Jer 4:19 «מֵעַי מֵעַי», "I hear the sound of the trumpet"; 4:20 «פִּתְאֹם שֻׁדְּדוּ אֹהָלַי».
+- **What would settle it.** The council's concept of the prophet's laments (4:19-21; 8:18-23; 10:19-21).
+
+### R02-033. Who drink the cup "whose judgement was not to drink" (Jeremiah 49:12), and the addressees of Obadiah 16
+
+- **Books and records.** Jeremiah Jer.P3.H-18 (Jer.49.12a, Jer.25.27a); Obadiah Obad.P3.H02.
+- **The matter.** Obad 1:16 «שְׁתִיתֶם» may be addressed to Edom with the invaders or to Judah. Jer 49:12 says that those whose judgement was not to drink the cup shall surely drink it, and asks Edom whether it will go unpunished.
+- **Positions.**
+  1. By Jer 25:29 the first to drink are Jerusalem and Judah, the city called by YHWH's name; 49:12 applies the same reasoning to Edom, so in Jeremiah the ones who drank first are Judah. This supports reading Obad 1:16 of Judah but does not settle Obadiah's wording (Jer.P3.H-18).
+  2. Undecided. Reading Judah has the better support from later Scripture (Jer 49:12; Lam 4:21-22; compare Isa 51:17-23) and from the figurative drinking of the nations in the same verse; reading Edom keeps the addressee of 1:2-15 and has the Targum (Obad.P3.H02).
+- **Support.** Jer 49:12 «הִנֵּה אֲשֶׁר־אֵין מִשְׁפָּטָם לִשְׁתּוֹת הַכּוֹס שָׁתוֹ יִשְׁתּוּ»; Jer 25:29 «כִּי הִנֵּה בָעִיר אֲשֶׁר נִקְרָא־שְׁמִי עָלֶיהָ אָנֹכִי מֵחֵל לְהָרַע».
+- **What would settle it.** The Obadiah analyst's reading and the council's judgement; the concept study of the cup (Obad.P3.H02).
