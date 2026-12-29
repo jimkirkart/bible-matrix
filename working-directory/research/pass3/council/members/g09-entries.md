@@ -3,9 +3,9 @@
 Member: g09. Books, in the order of writing: 1 Thessalonians, 2 Thessalonians, 2 Peter, 1 Corinthians, 2 Corinthians.
 Brief: `instructions/pass3/BRIEF-concept-council.md`. This is the first stage of the council's work only: the merge of this member's books' concept records into entries. The joint merge of all members' entries and the dispute register are not part of it.
 
-**Status: in progress.** Books merged so far: 1 Thessalonians, 2 Thessalonians, 2 Peter, 1 Corinthians. Entries that will also take records of books not yet merged show here only the records of the books merged so far, and their numbers will change when the remaining books are added.
+**Status: complete** for all five books of this member: 1 Thessalonians, 2 Thessalonians, 2 Peter, 1 Corinthians, 2 Corinthians.
 
-Input records: 128. Entries: 95 (62 that belong to no broader concept, 33 narrower). Entries admitted by the council: none. Records that describe no concept: none (see the section after the entries).
+Input records: 155. Entries: 113 (71 that belong to no broader concept, 42 narrower). Entries admitted by the council: none. Records that describe no concept: none (see the section after the entries).
 
 ## How to read this list
 
@@ -77,7 +77,7 @@ Input records: 128. Entries: 95 (62 that belong to no broader concept, 33 narrow
    - Includes: God's raising of Jesus on the third day, as the gospel and with witnesses; 'εἰ ... ἀπέθανεν καὶ ἀνέστη, οὕτως καί' (1 Thess 4:14) and the argument of 1 Cor 15:12-20 that the raising of the dead stands or falls with Christ's; the dead in Christ rising first at his coming and at the trumpet (1 Thess 4:16; 1 Cor 15:23, 52); the change of the living; the raised body given by God.
    - Excludes: Return to mortal life; the immortality of a soul apart from the body, which the texts do not teach; the resurrection of the unrighteous, of which these records do not speak; the death-and-life pattern of the apostles' present sufferings (2 Cor 4:10-12), which is entry 'Carrying the dying of Jesus'.
 5. **Belongs to**: The coming of the Lord (1Thess.P3.concept.21 belongs_to; 1 Thess 4:15-16; 1 Cor 15:23 'ἔπειτα οἱ τοῦ Χριστοῦ ἐν τῇ παρουσίᾳ αὐτοῦ').
-6. **Contains**: 1.2.1 Christ the firstfruits (ἀπαρχή) of those who have fallen asleep
+6. **Contains**: 1.2.1 Christ the firstfruits (ἀπαρχή) of those who have fallen asleep; 1.2.2 The tent and the building from God: the mortal swallowed up by life
 7. **Books**: 1 Thessalonians, 1 Corinthians
 8. **Merged records**: 1Thess.P3.concept.21, 1Cor.P3.CON09
 9. **Open disagreements**: None.
@@ -97,6 +97,26 @@ Input records: 128. Entries: 95 (62 that belong to no broader concept, 33 narrow
 7. **Books**: 1 Corinthians
 8. **Merged records**: 1Cor.P3.CON11
 9. **Open disagreements**: None.
+
+##### 1.2.2. The tent and the building from God: the mortal swallowed up by life
+
+1. **Name**: The tent and the building from God: the mortal swallowed up by life
+2. **Description**: The believers' present body is an earthly tent, and God has prepared for them an eternal dwelling from heaven, so that what is mortal is swallowed up by life.
+3. **Original terms**:
+   - ἡ ἐπίγειος ἡμῶν οἰκία τοῦ σκήνους (hē epigeios hēmōn oikia tou skēnous, 'our earthly house of the tent')
+   - οἰκοδομὴ ἐκ θεοῦ, οἰκία ἀχειροποίητος (oikodomē ek theou, oikia acheiropoiētos, 'a building from God, a house not made with hands')
+   - ἐπενδύσασθαι (ependysasthai, 'to be clothed over')
+   - ἵνα καταποθῇ τὸ θνητὸν ὑπὸ τῆς ζωῆς (hina katapothē to thnēton hypo tēs zōēs, 'that the mortal may be swallowed up by life')
+   - αἰώνιον βάρος δόξης (aiōnion baros doxēs, 'an eternal weight of glory')
+4. **Includes and excludes**:
+   - Includes: 2 Cor 4:14, 4:17-18 and 5:1-8: groaning and longing to be clothed over, the eternal weight of glory produced by affliction, walking by faith and preferring to be at home with the Lord.
+   - Excludes: Wishing to be unclothed (rejected in 5:4); the putting off of the tent at death as 2 Pet 1:13-14 states it, which is the separate entry 'The body as a tent laid aside at death'.
+5. **Belongs to**: The resurrection of the dead: the 2 Corinthians analyst records it as a restatement to the same church of 1 Cor 15:51-54 (link 2Cor.5.1a>L0), and the wording shows it: 2 Cor 5:4 'καταποθῇ τὸ θνητόν' and 'ἐπενδύσασθαι' with 1 Cor 15:53-54 'τὸ θνητὸν τοῦτο ἐνδύσασθαι ... Κατεπόθη ὁ θάνατος'.
+6. **Contains**: None.
+7. **Books**: 2 Corinthians
+8. **Merged records**: 2Cor.CO24
+9. **Open disagreements**:
+   - The record itself gives no broader concept; the relation to the resurrection is drawn by this member from the record's own link to 1 Cor 15 and from the wording at both ends. The record excludes 'the resurrection described in detail', so the concept study should test whether 2 Cor 5:1-8 is a form of the resurrection or a distinct concept of the dwelling from heaven.
 
 #### 1.3. Gathered to the Lord, and with him for ever
 
@@ -365,8 +385,8 @@ Input records: 128. Entries: 95 (62 that belong to no broader concept, 33 narrow
    - Excludes: The temple in Jerusalem (1 Cor 9:13); 'the temple of God' in which the lawless one sits (2 Thess 2:4), whose identity is handed on (2Thess H-04) and which no record joins here; a rule for any particular bond that 2 Cor 6:14 does not name.
 5. **Belongs to**: Holiness (1Cor.P3.CON06 belongs_to CON26; 2Cor.CO13 'called to separation and holiness', 7:1 'ἐπιτελοῦντες ἁγιωσύνην').
 6. **Contains**: None.
-7. **Books**: 1 Corinthians
-8. **Merged records**: 1Cor.P3.CON06
+7. **Books**: 1 Corinthians, 2 Corinthians
+8. **Merged records**: 1Cor.P3.CON06, 2Cor.CO13
 9. **Open disagreements**: None.
 
 #### 5.2. Christ our Passover; the old leaven cleaned out
@@ -400,7 +420,7 @@ Input records: 128. Entries: 95 (62 that belong to no broader concept, 33 narrow
    - Includes: 1 Thess 1:5-6; 4:8, which takes up the gift of Ezek 37:6, 14 (link 1Thess.4.3b>L1); 5:19-20.
    - Excludes: The human spirit (1 Thess 5:23).
 5. **Belongs to**: None in the records.
-6. **Contains**: 6.1 The Spirit who reveals God; the spiritual and the natural (ψυχικός) man; 6.2 The gifts (χαρίσματα) of the one Spirit, for the common good The three narrower entries are placed here by this member: the records do not name this broader concept, but each passage speaks of the Spirit as given or received: 1 Cor 2:12 'ἐλάβομεν ... τὸ πνεῦμα τὸ ἐκ τοῦ θεοῦ', 1 Cor 12:7 'ἑκάστῳ δὲ δίδοται ἡ φανέρωσις τοῦ πνεύματος', 2 Cor 1:22 and 5:5 'δοὺς τὸν ἀρραβῶνα τοῦ πνεύματος'.
+6. **Contains**: 6.1 The Spirit who reveals God; the spiritual and the natural (ψυχικός) man; 6.2 The gifts (χαρίσματα) of the one Spirit, for the common good; 6.3 The Spirit given as pledge (ἀρραβών) and seal The three narrower entries are placed here by this member: the records do not name this broader concept, but each passage speaks of the Spirit as given or received: 1 Cor 2:12 'ἐλάβομεν ... τὸ πνεῦμα τὸ ἐκ τοῦ θεοῦ', 1 Cor 12:7 'ἑκάστῳ δὲ δίδοται ἡ φανέρωσις τοῦ πνεύματος', 2 Cor 1:22 and 5:5 'δοὺς τὸν ἀρραβῶνα τοῦ πνεύματος'.
 7. **Books**: 1 Thessalonians
 8. **Merged records**: 1Thess.P3.concept.10
 9. **Open disagreements**:
@@ -440,6 +460,23 @@ Input records: 128. Entries: 95 (62 that belong to no broader concept, 33 narrow
 6. **Contains**: None.
 7. **Books**: 1 Corinthians
 8. **Merged records**: 1Cor.P3.CON24
+9. **Open disagreements**: None.
+
+#### 6.3. The Spirit given as pledge (ἀρραβών) and seal
+
+1. **Name**: The Spirit given as pledge (ἀρραβών) and seal
+2. **Description**: God has established, anointed and sealed the believers and given the Spirit in their hearts as the first instalment and guarantee of the life to come.
+3. **Original terms**:
+   - ὁ ἀρραβὼν τοῦ πνεύματος (ho arrabōn tou pneumatos, 'the pledge of the Spirit')
+   - σφραγισάμενος (sphragisamenos, 'having sealed')
+   - χρίσας (chrisas, 'having anointed')
+4. **Includes and excludes**:
+   - Includes: 2 Cor 1:21-22 and 5:5, where the pledge guarantees that what is mortal is swallowed up by life.
+   - Excludes: The Spirit's writing on hearts and giving life (2 Cor 3:3, 6), which are in 'The new covenant'.
+5. **Belongs to**: The Holy Spirit given (by this member, on 2 Cor 1:22 and 5:5 'δούς').
+6. **Contains**: None.
+7. **Books**: 2 Corinthians
+8. **Merged records**: 2Cor.CO9
 9. **Open disagreements**: None.
 
 ### 7. The word of the Lord: the gospel the apostles preach, received as God's word
@@ -567,8 +604,8 @@ Input records: 128. Entries: 95 (62 that belong to no broader concept, 33 narrow
    - Excludes: The faithfulness required of men (1 Cor 4:2); human plans and promises (2 Cor 1:15-17), which are the occasion.
 5. **Belongs to**: God's choosing and calling (1Thess.P3.concept.37 belongs_to 12; 1 Cor 1:9 'πιστὸς ὁ θεὸς δι’ οὗ ἐκλήθητε').
 6. **Contains**: None.
-7. **Books**: 1 Thessalonians, 1 Corinthians
-8. **Merged records**: 1Thess.P3.concept.37, 1Cor.P3.CON32
+7. **Books**: 1 Thessalonians, 1 Corinthians, 2 Corinthians
+8. **Merged records**: 1Thess.P3.concept.37, 1Cor.P3.CON32, 2Cor.CO8
 9. **Open disagreements**:
    - Whether faithfulness is narrower than calling. For: 1 Thess 5:24 and 1 Cor 1:9 join God's faithfulness to his calling. Against: 1 Cor 10:13 joins it to temptation and 2 Cor 1:18-20 to God's word and promises, with no mention of calling. Kept open.
    - The 2 Thessalonians record 'The faithfulness of the Lord, who establishes and guards' (2Thess.P3.concept.15) has the same form as 1 Thess 5:24 ('πιστὸς δέ ἐστιν ὁ κύριος, ὃς στηρίξει', 3:3; link 2Thess.3.3a>P3-L1). This member has merged it into 'Being established' because two of its three passages (2:17; 3:5) and its analyst's account speak of establishing and directing hearts. Whether it belongs here instead is kept open.
@@ -625,11 +662,29 @@ Input records: 128. Entries: 95 (62 that belong to no broader concept, 33 narrow
    - Includes: 1 Thess 1:6; 2:2, 14; 3:3-4, 7; 2 Thess 1:4-7; 3:5, which take up 1 Thess 1:3, 1:6 and 3:3; the temptation the tempter works through it (1 Thess 3:5).
    - Excludes: Wrath, to which believers are not appointed (1 Thess 5:9); the affliction God repays to the afflicters (2 Thess 1:6).
 5. **Belongs to**: None in the records.
-6. **Contains**: None.
+6. **Contains**: 10.1 God's comfort (παράκλησις) in affliction
 7. **Books**: 1 Thessalonians, 2 Thessalonians
 8. **Merged records**: 1Thess.P3.concept.14, 2Thess.P3.concept.12
 9. **Open disagreements**:
    - The apostles' sufferings in 2 Corinthians (1:4-8; 4:8-12; 6:4-10; 11:23-29) are recorded under 'God's comfort in affliction' and 'Carrying the dying of Jesus'. Whether 'Carrying the dying of Jesus' is narrower than this entry is left to the joint merge.
+
+#### 10.1. God's comfort (παράκλησις) in affliction
+
+1. **Name**: God's comfort (παράκλησις) in affliction
+2. **Description**: God, the God of all comfort, comforts his afflicted servants so that they can comfort others, and as the sufferings of Christ overflow to them so does comfort through Christ.
+3. **Original terms**:
+   - παράκλησις, παρακαλέω (paraklēsis, parakaleō, 'comfort, to comfort')
+   - θεὸς πάσης παρακλήσεως (theos pasēs paraklēseōs, 'God of all comfort')
+   - ὁ παρακαλῶν τοὺς ταπεινούς (ho parakalōn tous tapeinous, 'who comforts the lowly')
+   - τὰ παθήματα τοῦ Χριστοῦ (ta pathēmata tou Christou, 'the sufferings of Christ')
+4. **Includes and excludes**:
+   - Includes: 2 Cor 1:3-7; 2:7; 7:4, 6-7, 13; 13:11; 7:6 taken up from Isa 49:13 (link 2Cor.7.5a>L1).
+   - Excludes: Appeal or exhortation, the other sense of παρακαλέω (2 Cor 5:20; 8:6; 10:1).
+5. **Belongs to**: Affliction (by this member: 2 Cor 1:4 'ὁ παρακαλῶν ἡμᾶς ἐπὶ πάσῃ τῇ θλίψει ἡμῶν'; 1 Thess 3:7 'παρεκλήθημεν ... ἐπὶ πάσῃ τῇ ἀνάγκῃ καὶ θλίψει ἡμῶν'; 2 Thess 2:16-17 'παράκλησιν αἰωνίαν ... παρακαλέσαι ὑμῶν τὰς καρδίας'); the record names no broader concept.
+6. **Contains**: None.
+7. **Books**: 2 Corinthians
+8. **Merged records**: 2Cor.CO1
+9. **Open disagreements**: None.
 
 ### 11. Imitation (μιμηταί): of the apostles as they imitate Christ
 
@@ -749,8 +804,8 @@ Input records: 128. Entries: 95 (62 that belong to no broader concept, 33 narrow
    - Excludes: Temptation by Satan (πειράζω, 1 Thess 3:5), which aims to destroy; 2 Cor 13:5 'ἑαυτοὺς πειράζετε' is included because it stands with δοκιμάζετε as self-examination.
 5. **Belongs to**: None in the records.
 6. **Contains**: None.
-7. **Books**: 1 Thessalonians
-8. **Merged records**: 1Thess.P3.concept.19
+7. **Books**: 1 Thessalonians, 2 Corinthians
+8. **Merged records**: 1Thess.P3.concept.19, 2Cor.CO26
 9. **Open disagreements**:
    - Merge. Both records are built on one word group; this member merges them because the passages share one idea, proof of genuineness with God's approval as its end: 1 Thess 2:4 'δεδοκιμάσμεθα ὑπὸ τοῦ θεοῦ' and 2 Cor 10:18 'ἐκεῖνός ἐστιν δόκιμος ... ὃν ὁ κύριος συνίστησιν'. The same word does not by itself make one concept, and the joint merge should test the merge.
 
@@ -772,9 +827,9 @@ Input records: 128. Entries: 95 (62 that belong to no broader concept, 33 narrow
    - Includes: 1 Thess 2:18; 3:5; 2 Cor 2:11; 4:4; 6:15; 11:3, 13-15; 12:7, where a messenger of Satan is made to serve God's purpose of humbling.
    - Excludes: God's testing (δοκιμάζω); human opponents considered only as men, unless the text ties them to Satan (2 Cor 11:13-15).
 5. **Belongs to**: None in the records.
-6. **Contains**: 16.1 False prophets, false teachers and false apostles
-7. **Books**: 1 Thessalonians
-8. **Merged records**: 1Thess.P3.concept.20
+6. **Contains**: 16.1 False prophets, false teachers and false apostles; 16.2 The mind (νόημα) hardened, blinded and corrupted, or taken captive to obey Christ
+7. **Books**: 1 Thessalonians, 2 Corinthians
+8. **Merged records**: 1Thess.P3.concept.20, 2Cor.CO19
 9. **Open disagreements**:
    - The working of Satan in the coming of the lawless one (2 Thess 2:9 'κατ’ ἐνέργειαν τοῦ Σατανᾶ') is in the entry 'Lawlessness'; no record joins the two, and the joint merge may consider it. Satan is also named in 1 Cor 5:5 and 7:5 without a record of this concept.
 
@@ -795,8 +850,8 @@ Input records: 128. Entries: 95 (62 that belong to no broader concept, 33 narrow
    - Excludes: The hearers themselves, who are established and warned (2 Pet 1:12; 3:17); the identity of the 'super-apostles' with the false apostles, which the text does not make (2Cor.HO6).
 5. **Belongs to**: Satan's work (2Cor.CO21 belongs_to CO19; 2 Cor 11:13-15 'οἱ διάκονοι αὐτοῦ'). The 2 Peter record names no broader concept and 2 Peter does not name Satan.
 6. **Contains**: 16.1.1 Denying the Master who bought them; 16.1.2 The way of Balaam
-7. **Books**: 2 Peter
-8. **Merged records**: 2Pet.P3.concept.16
+7. **Books**: 2 Peter, 2 Corinthians
+8. **Merged records**: 2Pet.P3.concept.16, 2Cor.CO21
 9. **Open disagreements**:
    - Merge across authors. This member merges the 2 Peter and 2 Corinthians records because the passages describe one kind of men: teachers within the church who bring another message, profit from it and will be judged by their works. The 2 Peter record ties them to the false prophets of Israel; the 2 Corinthians record ties them to Satan's disguise. Whether the entry belongs under Satan's work, as only the 2 Corinthians record says, is kept open. The shared wording of 2 Peter and Jude is held (H-2Pet-01).
 
@@ -833,6 +888,26 @@ Input records: 128. Entries: 95 (62 that belong to no broader concept, 33 narrow
 8. **Merged records**: 2Pet.P3.concept.18
 9. **Open disagreements**: None.
 
+#### 16.2. The mind (νόημα) hardened, blinded and corrupted, or taken captive to obey Christ
+
+1. **Name**: The mind (νόημα) hardened, blinded and corrupted, or taken captive to obey Christ
+2. **Description**: A contest for the mind runs through 2 Corinthians: Israel's minds hardened at the reading of Moses, unbelievers' minds blinded by the god of this age, the church's minds in danger of corruption, and every thought taken captive to the obedience of Christ.
+3. **Original terms**:
+   - νόημα (noēma, 'thought, mind, design')
+   - ἐπωρώθη (epōrōthē, 'was hardened')
+   - ἐτύφλωσεν (etyphlōsen, 'blinded')
+   - φθαρῇ (phtharē, 'be corrupted')
+   - αἰχμαλωτίζοντες πᾶν νόημα εἰς τὴν ὑπακοὴν τοῦ Χριστοῦ (aichmalōtizontes pan noēma eis tēn hypakoēn tou Christou, 'taking every thought captive to the obedience of Christ')
+4. **Includes and excludes**:
+   - Includes: 2 Cor 2:11; 3:14; 4:4; 10:5; 11:3.
+   - Excludes: νοῦς and the other words for the mind, which the letter does not use in these places.
+5. **Belongs to**: Satan's work (2Cor.CO20 belongs_to CO19).
+6. **Contains**: None.
+7. **Books**: 2 Corinthians
+8. **Merged records**: 2Cor.CO20
+9. **Open disagreements**:
+   - The record is built on one word (five of its six New Testament uses are in this letter). Whether it is a concept or the record of a word is a question the joint merge should test against the specification of meaning ('A word is not a concept'). This member admits it because the author connects the uses: 4:4 Satan blinds the mind; 11:3 the mind is corrupted as Eve was deceived; 10:5 every mind is taken captive to Christ.
+
 ### 17. Christ died for us, so that we live with and for him
 
 1. **Name**: Christ died for us, so that we live with and for him
@@ -848,8 +923,8 @@ Input records: 128. Entries: 95 (62 that belong to no broader concept, 33 narrow
    - Excludes: The death of believers, which is recorded as sleep; the apostles' sharing in Jesus' dying (2 Cor 4:10-12), which is its consequence but a different idea.
 5. **Belongs to**: None in the records.
 6. **Contains**: None.
-7. **Books**: 1 Thessalonians
-8. **Merged records**: 1Thess.P3.concept.22
+7. **Books**: 1 Thessalonians, 2 Corinthians
+8. **Merged records**: 1Thess.P3.concept.22, 2Cor.CO12
 9. **Open disagreements**:
    - Merge. 1 Thess 5:10 and 2 Cor 5:15 have the same form, Christ's death for us with a ἵνα clause of living to or with him. Christ's death 'for our sins' in 1 Cor 15:3 is in 'Tradition' and 'The resurrection', and Christ our Passover (1 Cor 5:7) and the reconciliation of 2 Cor 5:18-21 are separate entries; how far this entry reaches is left to the joint merge.
 
@@ -1149,11 +1224,31 @@ Input records: 128. Entries: 95 (62 that belong to no broader concept, 33 narrow
    - Includes: 2 Thess 1:2, 12; 2:16; 3:18; 1 Cor 1:3-4; 3:10; 15:10; 16:23.
    - Excludes: Thanks (χάρις as gratitude: 1 Cor 10:30; 15:57; 2 Cor 2:14; 8:16; 9:15); grace as human favour.
 5. **Belongs to**: None in the records.
-6. **Contains**: None.
+6. **Contains**: 32.1 God's grace moving the gift for the saints, and equality
 7. **Books**: 2 Thessalonians, 1 Corinthians
 8. **Merged records**: 2Thess.P3.concept.21, 1Cor.P3.CON33
 9. **Open disagreements**:
    - Grace is in the 1 Thessalonians greeting and close (1:1; 5:28) and in 2 Pet 1:2; 3:18, without a record of those books; 2 Thessalonians takes up 1 Thess 5:28 (links 2Thess.1.1a>L0, 2Thess.3.17a>L2).
+
+#### 32.1. God's grace moving the gift for the saints, and equality
+
+1. **Name**: God's grace moving the gift for the saints, and equality
+2. **Description**: God's grace given to the churches turns poverty into generosity, after the grace of the Lord Jesus who became poor, so that the gift for the saints makes equality and overflows in thanks and glory to God.
+3. **Original terms**:
+   - ἡ χάρις τοῦ θεοῦ ἡ δεδομένη ἐν ταῖς ἐκκλησίαις (hē charis tou theou hē dedomenē en tais ekklēsiais, 'the grace of God given in the churches')
+   - κοινωνία τῆς διακονίας (koinōnia tēs diakonias, 'sharing in the service')
+   - ἰσότης (isotēs, 'equality')
+   - ἁπλότης (haplotēs, 'generosity, singleness')
+   - ἱλαρὸς δότης (hilaros dotēs, 'a cheerful giver')
+   - εὐλογία (eulogia, 'blessing, bountiful gift')
+4. **Includes and excludes**:
+   - Includes: 2 Cor 8:1-9:15, with Exod 16:18 at 8:15 and Ps 111:9 LXX at 9:9 (links); the instruction of 1 Cor 16:1-4 (links 2Cor.8.1a>L0, 9.1b>L1).
+   - Excludes: Giving under compulsion or as extortion (2 Cor 9:5, 7); Paul's refusal of support from Corinth (2 Cor 11:7-11).
+5. **Belongs to**: Grace (by this member: 2 Cor 8:1 'τὴν χάριν τοῦ θεοῦ τὴν δεδομένην' has the wording of 1 Cor 1:4 'τῇ χάριτι τοῦ θεοῦ τῇ δοθείσῃ'; the record makes the three senses of χάρις in chapters 8-9 one movement); the record names no broader concept.
+6. **Contains**: None.
+7. **Books**: 2 Corinthians
+8. **Merged records**: 2Cor.CO15
+9. **Open disagreements**: None.
 
 ### 33. Knowing God (ἐπίγνωσις), and being known by him
 
@@ -1527,8 +1622,8 @@ Input records: 128. Entries: 95 (62 that belong to no broader concept, 33 narrow
    - Excludes: Joy or confidence in general; the plain pride in others of 2 Cor 7:14; 8:24; 9:2-3, except as the mutual boast on the day of the Lord (2 Cor 1:14).
 5. **Belongs to**: None in the records.
 6. **Contains**: None.
-7. **Books**: 1 Corinthians
-8. **Merged records**: 1Cor.P3.CON02
+7. **Books**: 1 Corinthians, 2 Corinthians
+8. **Merged records**: 1Cor.P3.CON02, 2Cor.CO16
 9. **Open disagreements**: None.
 
 ### 50. God's power brought to completion in weakness
@@ -1546,8 +1641,8 @@ Input records: 128. Entries: 95 (62 that belong to no broader concept, 33 narrow
    - Excludes: Weakness as moral failure; the opponents' charge (2 Cor 10:10) taken by itself.
 5. **Belongs to**: None in the records.
 6. **Contains**: None.
-7. **Books**: 1 Corinthians
-8. **Merged records**: 1Cor.P3.CON03
+7. **Books**: 1 Corinthians, 2 Corinthians
+8. **Merged records**: 1Cor.P3.CON03, 2Cor.CO3
 9. **Open disagreements**: None.
 
 ### 51. Building up (οἰκοδομή)
@@ -1563,11 +1658,28 @@ Input records: 128. Entries: 95 (62 that belong to no broader concept, 33 narrow
    - Includes: 1 Cor 3:9-15; 8:1, 10; 10:23; 14:3-5, 12, 17, 26.
    - Excludes: Literal building; self-edification (14:4), which is set below building up the church.
 5. **Belongs to**: None in the record.
-6. **Contains**: None.
+6. **Contains**: 51.1 Authority given by the Lord for building up, not for tearing down
 7. **Books**: 1 Corinthians
 8. **Merged records**: 1Cor.P3.CON05
 9. **Open disagreements**:
    - 'οἰκοδομεῖτε εἷς τὸν ἕνα' (1 Thess 5:11) is in no record of this concept.
+
+#### 51.1. Authority given by the Lord for building up, not for tearing down
+
+1. **Name**: Authority given by the Lord for building up, not for tearing down
+2. **Description**: The apostle's authority is the Lord's gift for building the church up and not for tearing it down, so its power to punish is held back and he writes while absent to spare severity when present.
+3. **Original terms**:
+   - ἐξουσία (exousia, 'authority')
+   - εἰς οἰκοδομὴν καὶ οὐκ εἰς καθαίρεσιν (eis oikodomēn kai ouk eis kathairesin, 'for building up and not for tearing down')
+4. **Includes and excludes**:
+   - Includes: 2 Cor 1:24; 10:4-6, 8; 12:19; 13:2, 10 (link 2Cor.13.10a>L0).
+   - Excludes: Lordship over the church's faith (1:24); the tearing down of strongholds against God (10:4-5).
+5. **Belongs to**: Building up (by this member, on 2 Cor 10:8 and 13:10 'εἰς οἰκοδομήν' and 12:19 'ὑπὲρ τῆς ὑμῶν οἰκοδομῆς'); the record names no broader concept.
+6. **Contains**: None.
+7. **Books**: 2 Corinthians
+8. **Merged records**: 2Cor.CO18
+9. **Open disagreements**:
+   - 1 Cor 9 speaks of Paul's ἐξουσία given up (in 'Freedom and the right given up'); whether apostolic authority is a concept that joins the two letters is left to the joint merge.
 
 ### 52. The church as the body of Christ
 
@@ -1752,8 +1864,8 @@ Input records: 128. Entries: 95 (62 that belong to no broader concept, 33 narrow
    - Excludes: The Corinthians' judging of Paul (1 Cor 4:3), the judgement he declines; Paul's discipline at his visit (2 Cor 13:1-2), which is apostolic, not the Lord's judgement.
 5. **Belongs to**: None in the records.
 6. **Contains**: None.
-7. **Books**: 1 Corinthians
-8. **Merged records**: 1Cor.P3.CON29
+7. **Books**: 1 Corinthians, 2 Corinthians
+8. **Merged records**: 1Cor.P3.CON29, 2Cor.CO23
 9. **Open disagreements**:
    - Whether this entry and 'God's righteous judgement on the ungodly' are one concept: see that entry.
    - Bounds. The 1 Corinthians record joins in one concept the Lord's judgement at his coming, the church's judging of its members now, and the saints' judging of the world and of angels; the 2 Corinthians record has only the judgement seat. Whether the church's judging is the same concept or a separate one (it is also in 'Holiness', 1 Cor 5:12-13) is kept open.
@@ -1796,6 +1908,233 @@ Input records: 128. Entries: 95 (62 that belong to no broader concept, 33 narrow
 8. **Merged records**: 1Cor.P3.CON35
 9. **Open disagreements**:
    - The meaning of 1 Thess 4:4 'τὸ ἑαυτοῦ σκεῦος κτᾶσθαι' (body or wife) is handed on (1Thess.P3.handed.5); if 'wife', the 1 Thessalonians passage bears on this concept. The man and the virgin of 7:36-38 are handed on (1Cor.P3.H12).
+
+### 63. Carrying the dying of Jesus, so that the life of Jesus is shown; God who raises the dead
+
+1. **Name**: Carrying the dying of Jesus, so that the life of Jesus is shown; God who raises the dead
+2. **Description**: The apostles' sufferings are a carrying about of the dying of Jesus in their bodies, so that the life of Jesus is shown in their mortal flesh, death working in them and life in the church, in trust in God who raises the dead.
+3. **Original terms**:
+   - ἡ νέκρωσις τοῦ Ἰησοῦ (hē nekrōsis tou Iēsou, 'the dying of Jesus')
+   - ἡ ζωὴ τοῦ Ἰησοῦ (hē zōē tou Iēsou, 'the life of Jesus')
+   - ὁ θεὸς ὁ ἐγείρων τοὺς νεκρούς (ho theos ho egeirōn tous nekrous, 'God who raises the dead')
+   - ὡς ἀποθνῄσκοντες καὶ ἰδοὺ ζῶμεν (hōs apothnēskontes kai idou zōmen, 'as dying, and behold we live')
+4. **Includes and excludes**:
+   - Includes: 2 Cor 1:8-10; 2:16; 4:7-14; 5:4; 6:9; 7:3; 13:4, with Ps 115:1 LXX at 4:13 and Ps 117:17-18 LXX at 6:9 (links).
+   - Excludes: Death as the end of the ungodly (2:16 'ἐκ θανάτου εἰς θάνατον'); Christ's death for all (entry 'Christ died for us'), its ground but a different idea.
+5. **Belongs to**: None in the record.
+6. **Contains**: None.
+7. **Books**: 2 Corinthians
+8. **Merged records**: 2Cor.CO2
+9. **Open disagreements**:
+   - Whether it is narrower than 'Affliction' or than 'God's power brought to completion in weakness' (2 Cor 13:4 is in both records) is left to the joint merge.
+
+### 64. The new covenant (καινὴ διαθήκη) of the Spirit, written on hearts
+
+1. **Name**: The new covenant (καινὴ διαθήκη) of the Spirit, written on hearts
+2. **Description**: The apostles are ministers of a new covenant, not of letter but of Spirit, written by the Spirit of the living God on hearts as the law was written on stone, a ministry of righteousness and lasting glory greater than the ministry of death.
+3. **Original terms**:
+   - καινὴ διαθήκη (kainē diathēkē, 'new covenant')
+   - οὐ γράμματος ἀλλὰ πνεύματος (ou grammatos alla pneumatos, 'not of letter but of Spirit')
+   - πλάκες καρδίαι σάρκιναι (plakes kardiai sarkinai, 'tablets of fleshly hearts')
+   - ἡ παλαιὰ διαθήκη (hē palaia diathēkē, 'the old covenant')
+   - διακονία (diakonia, 'ministry')
+4. **Includes and excludes**:
+   - Includes: 2 Cor 3:3-14, with Jer 31:31-33, Ezek 11:19; 36:26-27 and Exod 31:18; 34:29-35 (links).
+   - Excludes: A rejection of the law as evil: the old ministry came 'ἐν δόξῃ' (3:7, 9, 11).
+5. **Belongs to**: None in the record.
+6. **Contains**: 64.1 The Lord is the Spirit; the Spirit gives life and freedom; 64.2 The glory of the Lord beheld with unveiled face, and the change into his image
+7. **Books**: 2 Corinthians
+8. **Merged records**: 2Cor.CO4
+9. **Open disagreements**:
+   - See 'The Lord's supper' on 1 Cor 11:25.
+
+#### 64.1. The Lord is the Spirit; the Spirit gives life and freedom
+
+1. **Name**: The Lord is the Spirit; the Spirit gives life and freedom
+2. **Description**: The Lord to whom one turns, as Moses did, is met as the Spirit, and where the Spirit of the Lord is there is freedom, life and transformation.
+3. **Original terms**:
+   - ὁ δὲ κύριος τὸ πνεῦμά ἐστιν (ho de kyrios to pneuma estin, 'now the Lord is the Spirit')
+   - οὗ δὲ τὸ πνεῦμα κυρίου, ἐλευθερία (hou de to pneuma kyriou, eleutheria, 'where the Spirit of the Lord is, there is freedom')
+   - τὸ δὲ πνεῦμα ζῳοποιεῖ (to de pneuma zōopoiei, 'but the Spirit gives life')
+   - ἡ κοινωνία τοῦ ἁγίου πνεύματος (hē koinōnia tou hagiou pneumatos, 'the fellowship of the Holy Spirit')
+4. **Includes and excludes**:
+   - Includes: 2 Cor 3:6, 16-18, adapting Exod 34:34 (link 2Cor.3.12b>L1); 13:13.
+   - Excludes: Any definition of the relation of the Lord and the Spirit beyond the text's two phrases (2Cor.HO7).
+5. **Belongs to**: The new covenant (2Cor.CO5 belongs_to CO4).
+6. **Contains**: None.
+7. **Books**: 2 Corinthians
+8. **Merged records**: 2Cor.CO5
+9. **Open disagreements**:
+   - See 'The Holy Spirit given to God's people' on whether this entry also belongs there.
+
+#### 64.2. The glory of the Lord beheld with unveiled face, and the change into his image
+
+1. **Name**: The glory of the Lord beheld with unveiled face, and the change into his image
+2. **Description**: The glory on Moses' face was being set aside and veiled, but all who turn to the Lord behold his glory with unveiled face and are changed into the same image from glory to glory, for God's glory is in the face of Christ, the image of God.
+3. **Original terms**:
+   - ἀνακεκαλυμμένῳ προσώπῳ (anakekalymmenō prosōpō, 'with unveiled face')
+   - κάλυμμα (kalymma, 'veil')
+   - κατοπτριζόμενοι (katoptrizomenoi, 'beholding as in a mirror')
+   - μεταμορφούμεθα (metamorphoumetha, 'we are being transformed')
+   - εἰκὼν τοῦ θεοῦ (eikōn tou theou, 'image of God')
+   - ἐν προσώπῳ Χριστοῦ (en prosōpō Christou, 'in the face of Christ')
+4. **Includes and excludes**:
+   - Includes: 2 Cor 3:7-18; 4:3-6.
+   - Excludes: The future weight of glory (4:17), in 'The tent and the building from God'; the minds blinded by the god of this age, in 'The mind'.
+5. **Belongs to**: The new covenant (2Cor.CO6 belongs_to CO4).
+6. **Contains**: None.
+7. **Books**: 2 Corinthians
+8. **Merged records**: 2Cor.CO6
+9. **Open disagreements**:
+   - See 'The Lord glorified in his saints' on whether the two are one concept. The sense of κατοπτριζόμενοι is handed on (2Cor.HO9).
+
+### 65. New creation: light out of darkness, the inner man renewed
+
+1. **Name**: New creation: light out of darkness, the inner man renewed
+2. **Description**: God, who spoke light out of darkness at creation, has shone in believers' hearts, so that anyone in Christ is a new creation: the old has passed, the new has come, and the inner man is renewed day by day.
+3. **Original terms**:
+   - καινὴ κτίσις (kainē ktisis, 'new creation')
+   - τὰ ἀρχαῖα παρῆλθεν, ἰδοὺ γέγονεν καινά (ta archaia parēlthen, idou gegonen kaina, 'the old has passed away, behold the new has come')
+   - Ἐκ σκότους φῶς λάμψει (Ek skotous phōs lampsei, 'Light shall shine out of darkness')
+   - ἀνακαινοῦται (anakainoutai, 'is being renewed')
+4. **Includes and excludes**:
+   - Includes: 2 Cor 4:6, 16; 5:17, with Gen 1:2-3, Isa 9:1 and Isa 43:18-19 (links).
+   - Excludes: A new physical world, which this record excludes (see 'New heavens and a new earth'); the heavenly dwelling, which is future.
+5. **Belongs to**: None in the record.
+6. **Contains**: None.
+7. **Books**: 2 Corinthians
+8. **Merged records**: 2Cor.CO7
+9. **Open disagreements**:
+   - See 'New heavens and a new earth'.
+
+### 66. Reconciliation: God reconciling the world to himself in Christ
+
+1. **Name**: Reconciliation: God reconciling the world to himself in Christ
+2. **Description**: God reconciled the world to himself through Christ, not counting their trespasses, and gave the apostles the ministry and word of reconciliation, appealing through them, 'be reconciled to God', in the present day of salvation.
+3. **Original terms**:
+   - καταλλάσσω, καταλλαγή (katallassō, katallagē, 'reconcile, reconciliation')
+   - πρεσβεύομεν (presbeuomen, 'we are ambassadors')
+   - μὴ λογιζόμενος αὐτοῖς τὰ παραπτώματα (mē logizomenos autois ta paraptōmata, 'not counting their trespasses against them')
+   - ἰδοὺ νῦν ἡμέρα σωτηρίας (idou nyn hēmera sōtērias, 'behold, now is the day of salvation')
+4. **Includes and excludes**:
+   - Includes: 2 Cor 5:18-6:2, with Isa 49:8 at 6:2 (link 2Cor.6.1a>L0).
+   - Excludes: God reconciled to man after his anger, which the text reverses; the reconciliation between Paul and the church (6:11-13; 7:2), an application.
+5. **Belongs to**: None in the record.
+6. **Contains**: 66.1 Christ made sin for us, so that we become the righteousness of God in him
+7. **Books**: 2 Corinthians
+8. **Merged records**: 2Cor.CO10
+9. **Open disagreements**:
+   - 'τῷ ἀνδρὶ καταλλαγήτω' (1 Cor 7:11) is reconciliation between spouses and in no record of this concept.
+
+#### 66.1. Christ made sin for us, so that we become the righteousness of God in him
+
+1. **Name**: Christ made sin for us, so that we become the righteousness of God in him
+2. **Description**: God made the sinless Christ sin on our behalf, so that in him believers become God's righteousness, which the ministry of righteousness proclaims.
+3. **Original terms**:
+   - τὸν μὴ γνόντα ἁμαρτίαν ὑπὲρ ἡμῶν ἁμαρτίαν ἐποίησεν (ton mē gnonta hamartian hyper hēmōn hamartian epoiēsen, 'him who knew no sin he made sin for us')
+   - δικαιοσύνη θεοῦ ἐν αὐτῷ (dikaiosynē theou en autō, 'the righteousness of God in him')
+   - ἡ διακονία τῆς δικαιοσύνης (hē diakonia tēs dikaiosynēs, 'the ministry of righteousness')
+4. **Includes and excludes**:
+   - Includes: 2 Cor 3:9; 5:21.
+   - Excludes: A decision between 'sin' and 'sin offering' (2Cor.HO8); righteousness as the giver's generosity (9:9-10).
+5. **Belongs to**: Reconciliation (2Cor.CO11 belongs_to CO10).
+6. **Contains**: None.
+7. **Books**: 2 Corinthians
+8. **Merged records**: 2Cor.CO11
+9. **Open disagreements**:
+   - See 'Righteousness' (2 Pet 1:1).
+
+### 67. Godly grief that works repentance
+
+1. **Name**: Godly grief that works repentance
+2. **Description**: Grief caused by a rebuke and borne before God works repentance to salvation without regret, with earnestness and zeal, while the world's grief works death.
+3. **Original terms**:
+   - ἡ κατὰ θεὸν λύπη (hē kata theon lypē, 'grief according to God')
+   - μετάνοια (metanoia, 'repentance')
+   - ἡ τοῦ κόσμου λύπη (hē tou kosmou lypē, 'the grief of the world')
+   - ἀμεταμέλητος (ametamelētos, 'without regret')
+4. **Includes and excludes**:
+   - Includes: 2 Cor 2:1-7; 7:8-12; 12:21.
+   - Excludes: Grief as mere pain unless it leads to repentance; the excessive grief that could swallow up the forgiven offender (2:7).
+5. **Belongs to**: None in the record.
+6. **Contains**: None.
+7. **Books**: 2 Corinthians
+8. **Merged records**: 2Cor.CO14
+9. **Open disagreements**:
+   - Repentance is also in 2 Pet 3:9 (in 'The Lord's patience'); whether repentance is a broader concept that joins them is left to the joint merge. The identity of the offender and of the tearful letter is handed on (2Cor.HO5).
+
+### 68. Commendation by the Lord, not self-commendation
+
+1. **Name**: Commendation by the Lord, not self-commendation
+2. **Description**: The apostles do not commend themselves by letters: the church is their letter written by the Spirit, they commend themselves only by the open statement of the truth and by enduring as God's servants, and the approved man is the one the Lord commends.
+3. **Original terms**:
+   - συνίστημι (synistēmi, 'commend')
+   - συστατικαὶ ἐπιστολαί (systatikai epistolai, 'letters of commendation')
+   - ἐπιστολὴ Χριστοῦ (epistolē Christou, 'a letter of Christ')
+   - ὃν ὁ κύριος συνίστησιν (hon ho kyrios synistēsin, 'whom the Lord commends')
+4. **Includes and excludes**:
+   - Includes: 2 Cor 3:1-3; 4:2; 5:12; 6:4; 10:12, 18; 12:11.
+   - Excludes: Letters of commendation as a social custom apart from the argument.
+5. **Belongs to**: None in the record. 2 Cor 10:18 joins it to approval ('δόκιμος').
+6. **Contains**: None.
+7. **Books**: 2 Corinthians
+8. **Merged records**: 2Cor.CO17
+9. **Open disagreements**:
+   - Whether it is narrower than 'Testing and approval' (10:18) is left to the joint merge.
+
+### 69. The church betrothed to Christ, and the jealousy of God
+
+1. **Name**: The church betrothed to Christ, and the jealousy of God
+2. **Description**: The apostle betrothed the church to one husband, Christ, to present her as a pure virgin, and is jealous for her with God's jealousy lest her mind be corrupted from devotion to Christ.
+3. **Original terms**:
+   - ζηλῶ ὑμᾶς θεοῦ ζήλῳ (zēlō hymas theou zēlō, 'I am jealous for you with God's jealousy')
+   - ἡρμοσάμην ὑμᾶς ἑνὶ ἀνδρί (hērmosamēn hymas heni andri, 'I betrothed you to one husband')
+   - παρθένος ἁγνή (parthenos hagnē, 'pure virgin')
+4. **Includes and excludes**:
+   - Includes: 2 Cor 11:2-3.
+   - Excludes: Marriage among believers.
+5. **Belongs to**: None in the record.
+6. **Contains**: None.
+7. **Books**: 2 Corinthians
+8. **Merged records**: 2Cor.CO22
+9. **Open disagreements**:
+   - Stated once. The record rests on observations only (Hos 2:19-20; Isa 54:5; 62:5; Exod 20:5; Eph 5:25-27; Rev 19:7; 21:2) and links none; whether it stands as a concept depends on the joint merge with those books' records. The Lord provoked to jealousy (1 Cor 10:22, 'παραζηλοῦμεν τὸν κύριον', within 'Idols') is near it.
+
+### 70. According to the flesh (κατὰ σάρκα), and by the power of God
+
+1. **Name**: According to the flesh (κατὰ σάρκα), and by the power of God
+2. **Description**: Planning, knowing, walking, warring and boasting according to the flesh are set against God's grace, the Spirit and divine power, so that the apostles live in the flesh without warring according to it.
+3. **Original terms**:
+   - κατὰ σάρκα (kata sarka, 'according to the flesh')
+   - σοφία σαρκική (sophia sarkikē, 'fleshly wisdom')
+   - ἐν σαρκί (en sarki, 'in the flesh')
+   - σαρκικά (sarkika, 'fleshly')
+4. **Includes and excludes**:
+   - Includes: 2 Cor 1:12, 17; 5:16; 10:2-4; 11:18.
+   - Excludes: σάρξ as the body that suffers (4:11; 7:5; 12:7).
+5. **Belongs to**: None in the record.
+6. **Contains**: None.
+7. **Books**: 2 Corinthians
+8. **Merged records**: 2Cor.CO25
+9. **Open disagreements**:
+   - 'σαρκικοί ... κατὰ ἄνθρωπον περιπατεῖτε' (1 Cor 3:1-3) and 'οὐ πολλοὶ σοφοὶ κατὰ σάρκα' (1 Cor 1:26) are within other 1 Corinthians records; whether one concept joins them is left to the joint merge.
+
+### 71. The fear of the Lord
+
+1. **Name**: The fear of the Lord
+2. **Description**: Knowing the fear of the Lord, the apostles persuade men; holiness is completed in the fear of God; and the church shows fear in its repentance and in receiving God's servant.
+3. **Original terms**:
+   - ὁ φόβος τοῦ κυρίου (ho phobos tou kyriou, 'the fear of the Lord')
+   - ἐν φόβῳ θεοῦ (en phobō theou, 'in the fear of God')
+   - μετὰ φόβου καὶ τρόμου (meta phobou kai tromou, 'with fear and trembling')
+4. **Includes and excludes**:
+   - Includes: 2 Cor 5:11; 7:1, 11, 15.
+   - Excludes: Fear as anxiety (7:5; 11:3; 12:20).
+5. **Belongs to**: None in the record. It is joined to the judgement seat (5:10-11) and to holiness (7:1).
+6. **Contains**: None.
+7. **Books**: 2 Corinthians
+8. **Merged records**: 2Cor.CO27
+9. **Open disagreements**: None.
 ## Input records that describe no concept
 
 None. Every input record, read against the text, describes a concept or a part of one, and each is merged into an entry.
@@ -1804,4 +2143,4 @@ One record is merged without an entry of its own: 2Pet.P3.concept.4 ("sharing in
 
 ## Accounting
 
-One line per input record, with its book, its identifier and the entry it is merged into, is in `members/g09-accounting.jsonl`. A script checked that each of the 128 input records appears there once and that no entry merges a record that is not an input.
+One line per input record, with its book, its identifier and the entry it is merged into, is in `members/g09-accounting.jsonl`. A script checked that each of the 155 input records appears there once and that no entry merges a record that is not an input.
