@@ -1247,3 +1247,87 @@ Song of Songs record gathered into an earlier entry: H-Song-01 (r01-016).
 - **Books and records.** Song of Songs: H-Song-09; Song.P3.obs.1; isaiah/pass3 (Isa.5.1a).
 - **Positions.** Observation, not a link (the Song analyst): «שִׁירַת דּוֹדִי לְכַרְמוֹ» uses the Song's word for the lover, and «כֶּרֶם הָיָה לְ» is a set opening (1 Kgs 21:1). If Isaiah takes up the Song's love-song form, the link belongs at the Isaiah end. The Isaiah analyst did not hand it on.
 - **What would settle it.** The Isaiah analyst's reading.
+
+---
+
+## Proverbs
+
+Proverbs records gathered into earlier entries: H-Prov-01 (r01-016), H-Prov-04 (r01-174), H-Prov-06 (r01-151).
+
+### r01-181. Prov 8:22-31 and the New Testament's speech about Christ
+
+- **Books and records.** Proverbs: H-Prov-02; Prov.8.22b; Prov.P3.reading.6; Prov.P3.obs.41; Prov.P3.sense.8, 9, 11. Outside this set: Col.ho.9 (whether Col 1:15-20 takes up Prov 8:22-31); Col.ho.11 (whether Rev 3:14 takes up Col 1:15, 18). Col 1:15-17; John 1:1-3; Rev 3:14; 1 Cor 1:24, 30; Col 2:3; Heb 1:2-3.
+- **Positions.** The New Testament speaks of Christ in terms that Prov 8 uses of Wisdom: present at creation, the beginning of God's way, through whom all was made («רֵאשִׁית דַּרְכּוֹ», 8:22, and «ἡ ἀρχὴ τῆς κτίσεως τοῦ θεοῦ», Rev 3:14; «πρωτότοκος πάσης κτίσεως», Col 1:15; «πάντα δι’ αὐτοῦ ἐγένετο», John 1:3; «Χριστὸν θεοῦ δύναμιν καὶ θεοῦ σοφίαν», 1 Cor 1:24). No New Testament text quotes Prov 8 by formula. Both the Proverbs and Colossians analysts hold the relation as an observation, not a link, the shared words being common (the Colossians analyst holds that Col 2:3 does take up Prov 2:4-6). Rev 3:14 is held by the Colossians analyst as a candidate to take up Col 1:15, 18, queued on Revelation. The Proverbs analyst adds that Prov 8 sets Wisdom before the works and not among them, and that the Greek «ἔκτισέν με» narrows «קָנָנִי» to "created" (Sir 1:9 reads it so, r01-151).
+- **What would settle it.** The concept study of Wisdom and of the Son, reading the New Testament ends together, and a word study of «קנה» and «κτίζω» here (Proverbs); a concept study of wisdom and creation reading Prov 8, Wis 7:25-26 («εἰκών») and Col 1, under the rule for writings of the same culture (Colossians); the Revelation analyst on Rev 3:14.
+
+### r01-182. Prov 30:4 and John 3:13
+
+- **Books and records.** Proverbs: H-Prov-03; Prov.30.2a; Prov.P3.reading.11. John 3:13; Deut 30:12; Rom 10:6-7.
+- **Positions.** Agur's question who has gone up to heaven and come down, and what is his son's name («מִי עָלָה־שָׁמַיִם וַיֵּרַד ... מַה־שְּׁמוֹ וּמַה־שֶּׁם־בְּנוֹ»), is answered in John 3:13 by the Son of Man who came down from heaven. John does not quote Prov 30:4. Held as a reading, not as a link.
+- **What would settle it.** The John analyst and the link family for ascent and descent.
+
+### r01-183. The order and pluses of the Greek Proverbs, and the extent of Agur's words
+
+- **Books and records.** Proverbs: H-Prov-05; Prov.30.1a-30.32a; Prov.31.1a; LXX Proverbs (CCAT Rahlfs).
+- **Positions.** The Hebrew order is followed. The Greek orders the book 1:1-24:22, 30:1-14, 24:23-34, 30:15-33, 31:1-9, 25-29, 31:10-31. Whether 30:10-33 belongs to Agur, as the matrix speaker field says, is not stated by the text: the Hebrew has no heading after 30:1 until 31:1, and the Greek separates 30:1-14 from 30:15-33.
+- **What would settle it.** A study of the Greek Proverbs as a witness to the arrangement, and a decision by the council on the speaker field for 30:10-33.
+
+### r01-184. «שלשום» in Prov 22:20 and the proposed thirty sayings
+
+- **Books and records.** Proverbs: H-Prov-07; Prov.22.17a; Prov.P3.sense.20; Prov.P3.struct.17.
+- **Positions.** The ketiv means "formerly"; the qere is read "excellent things" or "officers"; the reading "thirty" is a proposal, resting on a comparison with the Egyptian Instruction of Amenemope. The Greek «τρισσῶς» reads a word of three. The analyst makes no claim that 22:17-24:22 is divided into thirty units or depends on an Egyptian text.
+- **What would settle it.** The comparative sources added to the library and read; then the word study of the «שׁלשׁ» forms. **Citation needed:** the Instruction of Amenemope in translation, and a comparative study of Prov 22:17-24:22.
+
+### r01-185. Massa, Lemuel, Agur, Ithiel and Ucal (Prov 30:1; 31:1)
+
+- **Books and records.** Proverbs: H-Prov-08; Prov.30.1a, Prov.31.1a; Prov.P3.sense.28, 29; Prov.P3.ref.9, 10; Prov.P3.title.11. Gen 25:14.
+- **Positions.** «מַשָּׂא» may be (1) "oracle" (30:1 has the article «הַמַּשָּׂא» with «נְאֻם»; the Greek reads "oracle" in 31:1) or (2) the people Massa (Gen 25:14 «וּמַשָּׂא»; 31:1 «מֶלֶךְ מַשָּׂא»). Ithiel and Ucal may be (1) names or (2) a redivided confession (the Greek has no names in 30:1). The analyst keeps the edition's pointing and leaves both open.
+- **What would settle it.** A study of Massa as a people in Arabian sources. **Citation needed:** a historical geography of north Arabia.
+
+### r01-186. Whether Prov 31:10-31 belongs to the words of Lemuel's mother
+
+- **Books and records.** Proverbs: H-Prov-09; Prov.31.1a, Prov.31.10b; Prov.P3.reading.12; Prov.P3.struct.26.
+- **Positions.** (1) It continues the mother's words: there is no new heading at 31:10, and the mother's teaching (31:1) and 1:8 «תּוֹרַת אִמֶּךָ» frame the book. (2) It stands apart: the acrostic form sets it apart, and the Greek places 31:10-31 after chapters 25-29, apart from 31:1-9. The analyst leaves the speaker open.
+- **What would settle it.** The council's reading of the book's frame.
+
+### r01-187. Hope at and beyond death in Proverbs
+
+- **Books and records.** Proverbs: H-Prov-10; Prov.12.28a, Prov.14.32b, Prov.11.7b, Prov.23.17a, Prov.24.13a; Prov.P3.sense.15, 17, 33. Related: r01-014 (gathered to one's people, and Sheol, in Genesis); r01-305 (Dan 12:2).
+- **Positions.** The book says that the path of righteousness has "no death" («וְדֶרֶךְ נְתִיבָה אַל־מָוֶת», 12:28), that the righteous has refuge in his death («וְחֹסֶה בְמוֹתוֹ צַדִּיק», 14:32), and that there is a future for the one who fears YHWH («כִּי אִם־יֵשׁ אַחֲרִית», 23:18; 24:14); it sets these against the end of the wicked man's hope at death (11:7). Whether the book teaches hope beyond bodily death is not settled within it. The Greek reads otherwise at 12:28 and 14:32; Ps 16:10; 49:16; 73:24 speak of God taking the righteous.
+- **What would settle it.** The concept study of life and death, with the analysts of Psalms and Job.
+
+### r01-188. The coals of fire on the enemy's head (Prov 25:22; Rom 12:20)
+
+- **Books and records.** Proverbs: H-Prov-11; Prov.25.21a; Prov.P3.sense.35; Prov.P3.image.17. Outside this set: Rom.P3.handed.14 (coals of fire, 12:20).
+- **Positions.** (1) The burning shame that may lead the enemy to change, as Rom 12:20-21 applies them (the Proverbs analyst, most probably); the verse rests the outcome on YHWH («כִּי גֶחָלִים אַתָּה חֹתֶה עַל־רֹאשׁוֹ וַיהוָה יְשַׁלֶּם־לָךְ»). (2) An Egyptian penitential rite is sometimes adduced. The Romans analyst leaves the sense undecided, having found no usage that settles it.
+- **What would settle it.** The comparative source in the library, the analyst of Romans, and a study of the idiom in the literature of the period. **Citation needed:** a study of the Egyptian rite and its source; the idiom in the literature of the period.
+
+### r01-189. The sevenfold repayment of the thief (Prov 6:31) and the law's rates
+
+- **Books and records.** Proverbs: H-Prov-12; Prov.6.30a; Prov.P3.sense.36; Prov.P3.link.c10. Exod 21:37; 22:3, 8; 2 Sam 12:6. Related: r01-150.
+- **Positions.** Sevenfold («יְשַׁלֵּם שִׁבְעָתָיִם אֶת־כָּל־הוֹן בֵּיתוֹ יִתֵּן») is the number of completeness, glossed by "all the wealth of his house"; it does not set a rate against the law (the analyst). No other position is named.
+- **What would settle it.** The concept study of restitution.
+
+### r01-190. The sense of «תּוֹרָה» in Proverbs 28-29
+
+- **Books and records.** Proverbs: H-Prov-13; Prov.28.4a, Prov.28.7b, Prov.28.9a, Prov.29.18a; Prov.P3.sense.3.
+- **Positions.** In 28-29 «תּוֹרָה» stands without a possessive and is kept or forsaken by a people (28:9 «גַּם־תְּפִלָּתוֹ תּוֹעֵבָה»; 29:18 «וְשֹׁמֵר תּוֹרָה אַשְׁרֵהוּ»); it most probably means the law of YHWH. Elsewhere in the book it is the teaching of parents and the wise.
+- **What would settle it.** The word study of «תּוֹרָה» across the Writings.
+
+### r01-191. Whether Prov 3:20 alludes to the flood
+
+- **Books and records.** Proverbs: H-Prov-14; Prov.3.19a; Prov.P3.sense.7. Gen 7:11.
+- **Positions.** The verse is read as creation and blessing (3:19-20 speaks of founding and of dew); the flood allusion (Gen 7:11 «נִבְקְעוּ כָּל־מַעְיְנֹת תְּהוֹם רַבָּה», sharing the verb and noun) is not affirmed.
+- **What would settle it.** The link family for the deeps («תְּהוֹם») at creation and flood.
+
+### r01-192. Whose steadfast love and faithfulness atone for iniquity (Prov 16:6)
+
+- **Books and records.** Proverbs: H-Prov-15; Prov.16.6b; Prov.P3.sense.21. Exod 34:6-7; Prov 3:3; 20:28.
+- **Positions.** «בְּחֶסֶד וֶאֱמֶת יְכֻפַּר עָוֺן»: the pair is (1) YHWH's, as in Exod 34:6-7, where he forgives iniquity («וְרַב־חֶסֶד וֶאֱמֶת ... נֹשֵׂא עָוֺן»), or (2) a man's, as in Prov 3:3 and 20:28. The verse does not decide; it does not make a man's deeds the price of atonement (the analyst).
+- **What would settle it.** The concept study of atonement.
+
+### r01-193. The count of 375 verses in Prov 10:1-22:16 and the name of Solomon
+
+- **Books and records.** Proverbs: H-Prov-16; Prov.P3.struct.27; Prov.10.1a, Prov.22.16a.
+- **Positions.** The count is a fact of this edition's numbering. The text does not point to it, and the analyst records it as an observation only (the proposal that it matches the numerical value of the name Solomon is not the text's).
+- **What would settle it.** The source of the proposal added to the library. **Citation needed:** a commentary on the structure of Proverbs.
