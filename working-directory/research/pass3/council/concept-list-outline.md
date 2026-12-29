@@ -54,7 +54,7 @@ The names of the 919 concepts of `concept-list.md`, and of U0124, which is not a
     - 4.9.3 U0141. The hidden things and the revealed
     - 4.9.4 U0142. To listen is better than sacrifice
       - 4.9.4.1 U0143. Amalek: its deed remembered, its memory blotted out, and the ban on it
-    - 4.9.5 U0282. Returning to YHWH refused under his strokes and his correction («וְלֹא־שַׁבְתֶּם עָדַי נְאֻם־יְהוָה») (named, not placed: judged by one member only; see 114.1.4 (U0282))
+    - 4.9.5 U0282. Returning to YHWH refused under his strokes and his correction («וְלֹא־שַׁבְתֶּם עָדַי נְאֻם־יְהוָה») (named, not placed: judged by one member only; see 147.2 (U0282))
   - 4.10 U0140. The book of the Torah of Moses: written, read, taught, kept and done as it is written (see 4.9.2 (U0140))
   - 4.11 U0137. Breach of faith (maʿal) toward YHWH, and the guilt it brings on the whole people
   - 4.12 U0138. The covenant and kindness between Jonathan and David
@@ -325,7 +325,7 @@ The names of the 919 concepts of `concept-list.md`, and of U0124, which is not a
 - 57 U0116. Blessing and curse, life and death, set before Israel by YHWH's statutes
   - 57.1 U0139. Hearing YHWH's voice and doing his word, and rebellion against his mouth (see 4.9 (U0139))
   - 57.2 U0144. Accursed of God, hanged on a tree
-  - 57.3 U0282. Returning to YHWH refused under his strokes and his correction («וְלֹא־שַׁבְתֶּם עָדַי נְאֻם־יְהוָה») (named, not placed: disputed; see 114.1.4 (U0282))
+  - 57.3 U0282. Returning to YHWH refused under his strokes and his correction («וְלֹא־שַׁבְתֶּם עָדַי נְאֻם־יְהוָה») (named, not placed: disputed; see 147.2 (U0282))
   - 57.4 U0478. Blessing from this day
   - 57.5 U0479. YHWH the giver of rain
 - 58 U0118. Following YHWH fully
@@ -359,7 +359,6 @@ The names of the 919 concepts of `concept-list.md`, and of U0124, which is not a
       - 64.3.3.4 U0345. The proud city that says "I am, and there is none besides me", brought down; the fall of Babylon
         - 64.3.3.4.1 U0346. The oppressor-city as harlot and sorceress that seduces the nations (named, not placed: disputed; see 141 (U0346))
       - 64.3.3.5 U0347. The strength that is made a god
-        - 64.3.3.5.1 U0077. Other gods and idols: "thou shalt have no other gods before me"; forsaking YHWH for vanities; the true God and the idols (named, not placed: disputed; see 283.1 (U0077))
       - 64.3.3.6 U0348. The saying in the heart that denies YHWH (named, not placed: disputed; see 169 (U0348))
       - 64.3.3.7 U0349. The arrogant ruler
         - 64.3.3.7.1 U0434. Man and not God: exalting oneself above every god and declaring oneself God (named, not placed: disputed; see 64.3.3.8.1 (U0434))
@@ -509,14 +508,6 @@ The names of the 919 concepts of `concept-list.md`, and of U0124, which is not a
 - 112 U0277. Betrayal by those who share one's bread and peace («אַנְשֵׁי שְׁלֹמֶךָ לַחְמְךָ»)
 - 113 U0278. YHWH's pity for the great city, its persons and its cattle («וַאֲנִי לֹא אָחוּס עַל־נִינְוֵה הָעִיר הַגְּדוֹלָה»)
 - 114 U0283. Gentiles who turn to YHWH and fear him («וַיִּירְאוּ הָאֲנָשִׁים יִרְאָה גְדוֹלָה אֶת־יְהוָה»)
-  - 114.1 U0161. Turning (šûḇ): turning back to YHWH from the evil way, and YHWH's turning in answer
-    - 114.1.1 U0185. YHWH relents of the evil (נחם על הרעה) (named, not placed: judged by one member only; see 40.6 (U0185))
-    - 114.1.2 U0293. The hope that God may spare («אוּלַי יִתְעַשֵּׁת הָאֱלֹהִים לָנוּ»; «מִי־יוֹדֵעַ יָשׁוּב וְנִחַם הָאֱלֹהִים») (named, not placed: disputed; see 120 (U0293))
-    - 114.1.3 U0281. Seeking YHWH («דָּרַשׁ / בִּקֵּשׁ אֶת־יְהוָה»), and forsaking him or turning back from him (named, not placed: disputed; see 122 (U0281))
-    - 114.1.4 U0282. Returning to YHWH refused under his strokes and his correction («וְלֹא־שַׁבְתֶּם עָדַי נְאֻם־יְהוָה»)
-      - 114.1.4.1 U0477. The work of the hands under curse and blessing
-    - 114.1.5 U0397. The watchman and the blood required
-    - 114.1.6 U0398. Humbling oneself before YHWH, and his answer (named, not placed: disputed; see 122.4 (U0398))
 - 115 U0284. No flight or escape from YHWH («לִבְרֹחַ תַּרְשִׁישָׁה מִלִּפְנֵי יְהוָה»; «לֹא־יָנוּס לָהֶם נָס»)
 - 116 U0285. The word of YHWH to and by his prophets («וַיְהִי דְּבַר־יְהוָה אֶל־יוֹנָה»; «אֲדֹנָי יְהוִה דִּבֶּר מִי לֹא יִנָּבֵא»)
   - 116.1 U0286. YHWH reveals his counsel to his servants the prophets («כִּי אִם־גָּלָה סוֹדוֹ אֶל־עֲבָדָיו הַנְּבִיאִים»)
@@ -531,9 +522,9 @@ The names of the 919 concepts of `concept-list.md`, and of U0124, which is not a
 - 122 U0281. Seeking YHWH («דָּרַשׁ / בִּקֵּשׁ אֶת־יְהוָה»), and forsaking him or turning back from him
   - 122.1 U0137. Breach of faith (maʿal) toward YHWH, and the guilt it brings on the whole people (see 4.11 (U0137))
   - 122.2 U0181. Inquiring of YHWH, and his answer or silence (named, not placed: disputed; see 80 (U0181))
-  - 122.3 U0161. Turning (šûḇ): turning back to YHWH from the evil way, and YHWH's turning in answer (named, not placed: disputed; see 114.1 (U0161))
+  - 122.3 U0161. Turning (šûḇ): turning back to YHWH from the evil way, and YHWH's turning in answer (named, not placed: disputed; see 283.1.3 (U0161))
   - 122.4 U0398. Humbling oneself before YHWH, and his answer
-    - 122.4.1 U0161. Turning (šûḇ): turning back to YHWH from the evil way, and YHWH's turning in answer (named, not placed: disputed; see 114.1 (U0161))
+    - 122.4.1 U0161. Turning (šûḇ): turning back to YHWH from the evil way, and YHWH's turning in answer (named, not placed: disputed; see 283.1.3 (U0161))
   - 122.5 U0403. Inquiring of YHWH or of other gods (named, not placed: disputed; see 64.9 (U0403))
   - 122.6 U0451. The whole and willing heart (see 67.3 (U0451))
   - 122.7 U0452. All Israel
@@ -598,7 +589,7 @@ The names of the 919 concepts of `concept-list.md`, and of U0124, which is not a
     - 145.1.1 U0026. The covenant of peace and of perpetual priesthood (see 30.2 (U0026))
   - 145.2 U0286. YHWH reveals his counsel to his servants the prophets («כִּי אִם־גָּלָה סוֹדוֹ אֶל־עֲבָדָיו הַנְּבִיאִים») (named, not placed: disputed; see 116.1 (U0286))
   - 145.3 U0414. The prophet's suffering for the word, and his laments
-  - 145.4 U0397. The watchman and the blood required (see 114.1.5 (U0397))
+  - 145.4 U0397. The watchman and the blood required
   - 145.5 U0415. The prophet as a sign (mofet)
   - 145.6 U0490. The one sent by YHWH of hosts (named, not placed: disputed; see 207 (U0490))
   - 145.7 U0523. False prophecy: the prophet God did not send
@@ -606,7 +597,8 @@ The names of the 919 concepts of `concept-list.md`, and of U0124, which is not a
   - 146.1 U0130. Inheritance: the land allotted by lot before YHWH (named, not placed: disputed; see 5.1.5.2 (U0130))
 - 147 U0338. The curse written in the law of Moses carried out, and the restoration set after it («הָאָלָה וְהַשְּׁבֻעָה אֲשֶׁר כְּתוּבָה בְּתוֹרַת מֹשֶׁה»)
   - 147.1 U0159. Scattering among the nations and gathering home: exile, return and the new exodus (named, not placed: disputed; see 148.1 (U0159))
-  - 147.2 U0282. Returning to YHWH refused under his strokes and his correction («וְלֹא־שַׁבְתֶּם עָדַי נְאֻם־יְהוָה») (see 114.1.4 (U0282))
+  - 147.2 U0282. Returning to YHWH refused under his strokes and his correction («וְלֹא־שַׁבְתֶּם עָדַי נְאֻם־יְהוָה»)
+    - 147.2.1 U0477. The work of the hands under curse and blessing
   - 147.3 U0301. Exile: removal from YHWH's presence and from the land («גָּלֹה יִגְלֶה מֵעַל אַדְמָתוֹ»; «הֵסִיר ... מֵעַל פָּנָיו») (named, not placed: disputed; see 4.15.2 (U0301))
   - 147.4 U0339. The nation from afar of the covenant curse («מֵרָחוֹק יָבֹאוּ יָעֻפוּ כְּנֶשֶׁר») (see 4.15.3 (U0339))
   - 147.5 U0340. Israel made a name and praise among the peoples («כִּי־אֶתֵּן אֶתְכֶם לְשֵׁם וְלִתְהִלָּה בְּכֹל עַמֵּי הָאָרֶץ»)
@@ -614,7 +606,7 @@ The names of the 919 concepts of `concept-list.md`, and of U0124, which is not a
 - 148 U0341. YHWH's deeds of old as the measure of what he will do («מִימֵי קֶדֶם»; «פָּעָלְךָ בְּקֶרֶב שָׁנִים חַיֵּיהוּ»)
   - 148.1 U0159. Scattering among the nations and gathering home: exile, return and the new exodus
     - 148.1.1 U0160. YHWH hides his face from his people, and hides it no more (see 9.4.1 (U0160))
-    - 148.1.2 U0161. Turning (šûḇ): turning back to YHWH from the evil way, and YHWH's turning in answer (named, not placed: disputed; see 114.1 (U0161))
+    - 148.1.2 U0161. Turning (šûḇ): turning back to YHWH from the evil way, and YHWH's turning in answer (named, not placed: disputed; see 283.1.3 (U0161))
     - 148.1.3 U0274. Restoration: YHWH restores the fortunes of his people («וְשַׁבְתִּי אֶת־שְׁבוּת עַמִּי יִשְׂרָאֵל») (see 125.2.3 (U0274))
     - 148.1.4 U0301. Exile: removal from YHWH's presence and from the land («גָּלֹה יִגְלֶה מֵעַל אַדְמָתוֹ»; «הֵסִיר ... מֵעַל פָּנָיו») (named, not placed: disputed; see 4.15.2 (U0301))
     - 148.1.5 U0339. The nation from afar of the covenant curse («מֵרָחוֹק יָבֹאוּ יָעֻפוּ כְּנֶשֶׁר») (named, not placed: judged by one member only; see 4.15.3 (U0339))
@@ -1095,7 +1087,13 @@ The names of the 919 concepts of `concept-list.md`, and of U0124, which is not a
   - 283.1 U0077. Other gods and idols: "thou shalt have no other gods before me"; forsaking YHWH for vanities; the true God and the idols
     - 283.1.1 U0162. YHWH a jealous God, a consuming fire (named, not placed: disputed; see 70 (U0162))
     - 283.1.2 U0163. No image: YHWH heard, not seen (named, not placed: disputed; see 71 (U0163))
-    - 283.1.3 U0161. Turning (šûḇ): turning back to YHWH from the evil way, and YHWH's turning in answer (see 114.1 (U0161))
+    - 283.1.3 U0161. Turning (šûḇ): turning back to YHWH from the evil way, and YHWH's turning in answer
+      - 283.1.3.1 U0185. YHWH relents of the evil (נחם על הרעה) (named, not placed: judged by one member only; see 40.6 (U0185))
+      - 283.1.3.2 U0293. The hope that God may spare («אוּלַי יִתְעַשֵּׁת הָאֱלֹהִים לָנוּ»; «מִי־יוֹדֵעַ יָשׁוּב וְנִחַם הָאֱלֹהִים») (named, not placed: disputed; see 120 (U0293))
+      - 283.1.3.3 U0281. Seeking YHWH («דָּרַשׁ / בִּקֵּשׁ אֶת־יְהוָה»), and forsaking him or turning back from him (named, not placed: disputed; see 122 (U0281))
+      - 283.1.3.4 U0282. Returning to YHWH refused under his strokes and his correction («וְלֹא־שַׁבְתֶּם עָדַי נְאֻם־יְהוָה») (see 147.2 (U0282))
+      - 283.1.3.5 U0397. The watchman and the blood required (see 145.4 (U0397))
+      - 283.1.3.6 U0398. Humbling oneself before YHWH, and his answer (named, not placed: disputed; see 122.4 (U0398))
     - 283.1.4 U0305. The covenant as marriage: YHWH the husband of his people, and her harlotry («אִישִׁי»; «וְאֵרַשְׂתִּיךְ לִי לְעוֹלָם»)
       - 283.1.4.1 U0013. The covenant (בְּרִית): made by YHWH, kept by him, transgressed and renewed (named, not placed: disputed; see 4 (U0013))
       - 283.1.4.2 U0306. Harlotry as unfaithfulness to YHWH («כִּי־זָנֹה תִזְנֶה הָאָרֶץ מֵאַחֲרֵי יְהוָה»; «אֶתְנַן זוֹנָה») (see 150.1 (U0306))
@@ -1316,7 +1314,7 @@ The names of the 919 concepts of `concept-list.md`, and of U0124, which is not a
       - 373.3.1.1 U0054. Knowing YHWH by his acts: "you shall know that I am YHWH" (named, not placed: disputed; see 64.1 (U0054))
       - 373.3.1.2 U0033. Not sacrifice but what YHWH desires: YHWH ranks thanksgiving, obedience, justice and loyalty above offerings (see 8.1 (U0033))
       - 373.3.1.3 U0309. YHWH the giver of the land's produce, withheld and restored («כִּי אָנֹכִי נָתַתִּי לָהּ הַדָּגָן וְהַתִּירוֹשׁ וְהַיִּצְהָר»)
-        - 373.3.1.3.1 U0282. Returning to YHWH refused under his strokes and his correction («וְלֹא־שַׁבְתֶּם עָדַי נְאֻם־יְהוָה») (named, not placed: disputed; see 114.1.4 (U0282))
+        - 373.3.1.3.1 U0282. Returning to YHWH refused under his strokes and his correction («וְלֹא־שַׁבְתֶּם עָדַי נְאֻם־יְהוָה») (named, not placed: disputed; see 147.2 (U0282))
         - 373.3.1.3.2 U0479. YHWH the giver of rain (see 57.5 (U0479))
 - 374 U0814. The enemies of the cross of Christ (οἱ ἐχθροὶ τοῦ σταυροῦ τοῦ Χριστοῦ)
 - 375 U0778. A shadow of things to come, but the body is Christ's (σκιὰ τῶν μελλόντων, τὸ δὲ σῶμα τοῦ Χριστοῦ)
@@ -1371,7 +1369,6 @@ The names of the 919 concepts of `concept-list.md`, and of U0124, which is not a
 - 406 U0869. The name of Jesus (τὸ ὄνομα Ἰησοῦ Χριστοῦ)
   - 406.1 U0561. Suffering, affliction and the testing of faith, and endurance (ὑπομονή) (see 252.1 (U0561))
   - 406.2 U0650. The Name (τὸ ὄνομα)
-  - 406.3 U0742. The way (ἡ ὁδός): the way of the Lord, the way of truth and of righteousness, and the Way (named, not placed: disputed; see 338 (U0742))
 - 407 U0873. The prophet like Moses (προφήτην ... ὡς ἐμέ)
 - 408 U0874. The Creator (ὁ ποιήσας τὸν οὐρανὸν καὶ τὴν γῆν) who does not dwell in houses made with hands
   - 408.1 U0875. Men taken for gods, and the glory that belongs to God alone
