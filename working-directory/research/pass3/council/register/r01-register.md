@@ -726,7 +726,7 @@ Deuteronomy records gathered into earlier entries: Deut.ho.1 (r01-016), Deut.ho.
 ### r01-102. "YHWH has said to you, you shall never return that way again" (Deut 17:16): which earlier word is quoted
 
 - **Books and records.** Deuteronomy: Deut.ho.20; links.jsonl Deut.17.16b>L0; 28:68.
-- **Positions.** Undecided; Exod 14:13 is the nearest, without the same words; Num 14:3-4 is named. Compare r01-061 (Lev 10:3) and r01-233 (Hos 8:13; 9:3; 11:5), which take up the return to Egypt.
+- **Positions.** Undecided; Exod 14:13 is the nearest, without the same words; Num 14:3-4 is named. Compare r01-061 (Lev 10:3, another saying of YHWH quoted without a known source) and r01-233 (Hos 8:13; 9:3; 11:5, on the return to Egypt, with Deut 17:16; 28:68).
 - **What would settle it.** The council.
 
 ### r01-103. «מֵרִבְבֹת קֹדֶשׁ» and «אֵשְׁדָּת» (Deut 33:2), and the law given through angels
@@ -1442,7 +1442,7 @@ Jonah records gathered into earlier entries: Jonah.P3.H-02 and Jonah.P3.H-06 (r0
 
 ### r01-210. Psalm 18:5-7 and Jonah 2:3-8
 
-- **Books and records.** Jonah: Jonah.P3.H-08 (L.006 removed; L.obs.01). Named at r01-038 (the Psalm 18 entry).
+- **Books and records.** Jonah: Jonah.P3.H-08 (L.006 removed; L.obs.01). Named at r01-039 (the Psalm 18 entry).
 - **Positions.** Observation; the link was removed, the shared words being common to psalms of distress (the Jonah analyst). No other position is recorded.
 - **What would settle it.** The link family analysts.
 
@@ -1559,3 +1559,79 @@ Amos records gathered into earlier entries: H-Amos-01 (r01-016), H-Amos-02 and H
 - **Books and records.** Amos: H-Amos-11 (Amos.P3.sense.10; Amos.P3.image.20).
 - **Positions.** Decided with doubt: the stone («צְרוֹר», compare 2 Sam 17:13) is kept in the sieve, and the sinners do not escape (9:10); the preservation of the house of Jacob rests on 9:8, not on the image. No other reading is recorded.
 - **What would settle it.** Further occurrences of «צְרוֹר» or a lexical source in the library.
+
+---
+
+## Hosea
+
+Hosea records gathered into earlier entries: H-Hos-01 (r01-016), H-Hos-03 (r01-018), H-Hos-07 (r01-003).
+
+### r01-229. Jehu's blood at Jezreel (Hos 1:4) and 2 Kgs 10:30-31; the agent of judgement who is himself judged
+
+- **Books and records.** Hosea: H-Hos-02 (Hos.1.4a; 2 Kgs 10:30-31). Outside this set: 2 Kings H-04 (matrix inbound from Hos.1.4a to 2Kgs.10.1a; 2Kgs.10.28a); 1Kgs.P3.H-06 (1 Kings links 16.5a: Baasha judged both for being like Jeroboam's house and "because he struck it", 1 Kgs 16:7, though his striking fulfilled YHWH's word, 15:29).
+- **Positions.** All three analysts record the texts, not harmonised. Hos 1:4 «וּפָקַדְתִּי אֶת־דְּמֵי יִזְרְעֶאל עַל־בֵּית יֵהוּא»; 2 Kgs 10:30 «הֱטִיבֹתָ לַעֲשׂוֹת הַיָּשָׁר בְּעֵינַי», with 10:31 that Jehu did not walk in YHWH's law with all his heart. The Hosea analyst: the agent of judgement who goes beyond his commission, or acts for himself, is himself judged (compare 1 Kgs 16:7). The 1 Kings analyst: the text holds both, that YHWH's word comes to pass by Baasha and that Baasha answers for the blood («וְעַל אֲשֶׁר־הִכָּה אֹתוֹ»), and Hos 1:4 judges Jehu's house in the same way, though Hosea is earlier in the order of writing. The 2 Kings analyst names the Hosea analyst's reading, which is given.
+- **What would settle it.** The concept council, weighing the agent of judgement who is himself judged (Isa 10:5-15; 1 Kgs 16:7; Hos 1:4; 2 Kgs 10:30-31) and the two texts together. The direction of the inbound link Hos.1.4a to 2 Kings is part of r01-121 and r01-205.
+
+### r01-230. Gomer and the woman of Hosea 3
+
+- **Books and records.** Hosea: H-Hos-04 (Hos.1.2b, Hos.3.1b, Hos.P3.ref.3). Named at r01-177.
+- **Positions.** Not settled. (1) Gomer was a harlot when taken: «לֵךְ קַח־לְךָ אֵשֶׁת זְנוּנִים» (1:2). (2) The phrase names a character and may look forward to what she became. Whether the woman of 3:1 is Gomer: «עוֹד לֵךְ אֱהַב־אִשָּׁה אֲהֻבַת רֵעַ וּמְנָאָפֶת» does not name her. The sign works either way: YHWH took Israel and loved her again.
+- **What would settle it.** The concept study of the covenant as marriage, comparing Ezek 16 and 23 and Jer 3.
+
+### r01-231. «כְּאָדָם» in Hos 6:7: like Adam, at Adam (the town), or like man
+
+- **Books and records.** Hosea: H-Hos-05 (Hos.6.7a; Hos.P3.obs.4; Hos.P3.sense.8; the Joshua queue entry on Josh 3:16; Gen 2-3).
+- **Positions.** Open. «שָׁם» and the places of 6:8-9 favour a place (Josh 3:16 «באדם הָעִיר»); the preposition «כְּ» favours a comparison. If Adam is meant, this is the only place outside Genesis that speaks of a covenant with Adam.
+- **What would settle it.** The concept council on covenant, weighing Job 31:33 «כְּאָדָם» and the use of «עָבַר בְּרִית».
+
+### r01-232. «אֱוִיל הַנָּבִיא» (Hos 9:7): whose verdict it is
+
+- **Books and records.** Hosea: H-Hos-06 (Hos.9.7a; Hos.P3.corr.5).
+- **Positions.** Open. (1) Israel's scorn of the true prophet: fits 9:8 (a snare on his ways, hostility in his God's house). (2) A verdict on the false prophets: fits 4:5 «וְכָשַׁל גַּם־נָבִיא».
+- **What would settle it.** The concept study of the prophet, comparing Jer 29:26 «לְכָל־אִישׁ מְשֻׁגָּע וּמִתְנַבֵּא».
+
+### r01-233. Return to Egypt in Hos 8:13 and 9:3 against 11:5
+
+- **Books and records.** Hosea: H-Hos-08 (Hos.8.11a, Hos.9.1a, Hos.11.5a; Hos.P3.sense.10; Rahlfs Hos 11:5). Related: r01-102 (Deut 17:16).
+- **Positions.** Recorded, not harmonised. 8:13 «הֵמָּה מִצְרַיִם יָשׁוּבוּ» and 9:3 «וְשָׁב אֶפְרַיִם מִצְרַיִם» say Ephraim will return to Egypt; 11:5 «לֹא יָשׁוּב אֶל־אֶרֶץ מִצְרַיִם» says he will not, and Assyria will be his king. Rahlfs 11:5 «κατῴκησεν Εφραιμ ἐν Αἰγύπτῳ» has no negative. 9:3 sets Egypt beside Assyria, which may make Egypt a figure of renewed bondage.
+- **What would settle it.** A study of "return to Egypt" as a covenant curse (Deut 28:68; 17:16) and its use in the prophets.
+
+### r01-234. The direction of links among the prophets whose dates overlap: Hosea, Amos, Micah, Isaiah, Joel, Habakkuk, Nahum, Zephaniah
+
+- **Books and records.** Hosea: H-Hos-09 (Hos.P3.links.parallels: Hos.1.1a>L0, Hos.2.16a>L1, Hos.4.7a>L1, Hos.13.4a>L3; Hos.P3.link.c14, c15; Q-Hos-Isa-1; the Micah heading linked to Hos 1:1). Amos: H-Amos-13 (Amos.1.1a>L0 removed; the Hosea matrix's inbound note from Amos.1.1a). Micah: H-Mic-08 (Mic.4.1a>L0; Mic.P3.L.10, L.13, L.26). Isaiah: Isa.P3.H02 (23 links kept with direction unsettled: Hosea 4, Micah 3, Joel 2, 1 Samuel 3, psalms 11; running-log entry 13); Isa.P3.H06 (Isa 52:7 and Nah 2:1; Isa.P3.E20). Joel: H-Joel-02 (Joel and Isa 13; Joel.P3.links.parallels, Joel.1.15a>L0, Joel.2.1b>L3); H-Joel-03 (Joel 4:10 and Isa 2:4 / Mic 4:3; Joel.4.9a>L0, L1); H-Joel-04 (Ps 42:2 / Joel 1:20; Hos 2:24 / Joel 2:19; Isa 44:3 / Joel 3:1; Isa 52:1 / Joel 4:17; Mic 7:10 / Joel 2:17). Habakkuk: H-Hab-07 (Hab.2.1a>L0, Hab.2.4a>L0, Hab.2.12a>L0, Hab.2.12a>P3-L4, Hab.2.18a>L0, Hab.2.12a>L3, Hab.3.16b>L2; the Isaiah queue, Isa.44.9a). Outside this set, the same question from other ends: Lam.P3.H01 (Lamentations and Isa 40-66, resting on the testimony of Isa 1:1 for the whole book); H-Zech-14 (Isa 62:11 and Zech 9:9). Related and entered apart: r01-239 (the date of Nahum, which moves Nahum after Isaiah, Joel and Habakkuk); r01-269 (the date of Joel, and Zephaniah's links that rest on disputed dates, among them the date of Isa 40-66); r01-054 (the undated psalms); r01-196 (Obadiah and Amos); r01-205 (Jonah). Member r02 enters the general rule for overlapping Old Testament books as R02-002.
+- **The matter.** The reference of facts gives these books overlapping ranges (Hosea 760-686, Amos 790-750, Micah 750-686, Isaiah 740-681, Joel and Habakkuk 697-642 by tradition, Nahum 750-732 by tradition), and a link points from the later text to the earlier. Within an overlap the reference gives no order.
+- **Positions, by pair.**
+  - Hosea and Amos. The direction runs from Hosea to Amos where the wording is at home in Amos, the fire refrain and the sentence on Bethel (the Hosea analyst). The shared dating clause of Hos 1:1 and Amos 1:1 is the fact of the two prophets being contemporaries, not a link either way; the Amos analyst removed Amos.1.1a>L0, so the Hosea matrix's inbound note has no counterpart, and wrote no queue entry on Hosea because Hosea is not later than Amos (the Amos analyst).
+  - Hosea and Isaiah. Four parallels held without direction; one (Isa 37:3) queued on Isaiah as later (the Hosea analyst); kept with direction unsettled (the Isaiah analyst).
+  - Micah and Isaiah (Isa 2:2-4 / Mic 4:1-4; Isa 2:6-8; 58:1), Micah and Hosea (6:6). Parallels without direction (Micah, Isaiah). Mic 4:3 «עֲצֻמִים» and 4:4 (vine and fig tree, «כִּי־פִי יְהוָה צְבָאוֹת דִּבֵּר») have no counterpart in Isaiah's form: the two forms are not one copied from the other word for word, which does not show which is earlier (Micah).
+  - Joel and Isaiah 13 (Isa 13:6 = Joel 1:15 word for word; Joel 2:6, 10; 4:15-16). The Joel analyst leans to Joel as later, since Joel's day of YHWH on Zion reapplies to Judah what Isa 13 says of Babylon, and Joel elsewhere takes up earlier prophets; the texts do not show it; held without direction. Isaiah holds Joel links with direction unsettled.
+  - Joel 4:10 and Isa 2:4 / Mic 4:3. Joel reverses the saying, and a reversal is easier read of a known saying: the Joel analyst leans to Joel as later; the reverse has been argued (that Isaiah and Micah reverse Joel); not demonstrated.
+  - Joel's other parallels (Ps 42:2; Hos 2:24; Isa 44:3; 52:1; Mic 7:10). Held without direction; Mic 7:10 / Joel 2:17 is a stock taunt, an observation only (the Joel analyst; compare r01-199).
+  - Habakkuk and Isaiah, Micah. Habakkuk is later: Isa 1:1 and Mic 1:1 place those books in reigns up to Hezekiah, and Habakkuk is placed by tradition in Manasseh's reign; the removal of Isa.44.9a → Hab is queued on Isaiah (the Habakkuk analyst). The Isaiah analyst keeps his links with overlapping books with direction unsettled.
+  - Isa 52:7 and Nah 2:1 (the herald on the mountains). Unsettled (Isaiah); Nahum is the later text (the Nahum analyst; see r01-239).
+- **What would settle it.** A decision of the standing council on how direction is judged within overlapping ranges (Micah, Isaiah), or a dated reference in one of the texts (Isaiah); a judgement of the link-family study taking all the shared wording of the eighth-century prophets together (Hosea); the Isaiah and Micah analysts' judgement of their passages (Joel); the Isaiah analyst's agreement or the standing council (Habakkuk); the decision on Nahum's date (r01-239), on which the Nahum pairs depend.
+- **Changes requested.** At Isaiah, the removal of Isa.44.9a → Hab (queued by the Habakkuk analyst); the counterpart of the removed Amos.1.1a>L0 in the Hosea matrix.
+
+### r01-235. Hos 13:14: question or promise, and Paul's use in 1 Cor 15:55
+
+- **Books and records.** Hosea: H-Hos-10 (Hos.13.14a; Hos.P3.sense.11, 12; Hos.P3.reading.4; 1 Cor 15:54-55). Outside this set: 1Cor.P3.H15 (1Cor.15.54a>L0; Hos.13.14a).
+- **Positions.** The Hosea analyst records both readings: the book holds the sentence (13:15-14:1) and the ransom (11:8-9; 14:5); in context the question fits the following «נֹחַם יִסָּתֵר מֵעֵינָי». Paul reads the promise, in a Greek form («ῥύσομαι ... λυτρώσομαι» in Rahlfs), of the resurrection. The 1 Corinthians analyst: Paul reads it as promise; the Hebrew context (13:12-16) can be read as threat (Hebrew «אֱהִי» and the close «נֹחַם יִסָּתֵר מֵעֵינָי»); he names the Hosea analyst's reading, which is the one just given.
+- **What would settle it.** The concept council on ransom from death, with the reading of the New Testament use.
+
+### r01-236. Hos 6:2, "on the third day", and 1 Cor 15:4 «κατὰ τὰς γραφάς»
+
+- **Books and records.** Hosea: H-Hos-11 (Hos.6.1a; Hos.P3.reading.7; 1Cor.15.3b>L4). Outside this set: 1Cor.P3.H07 (1Cor.15.3b>L3 to Isa 53, 1Cor.15.3b>L4 to Hos 6:2; 1Cor.P3.WS20).
+- **Positions.** The Hosea analyst holds it as an observation at the Hosea end: the people's words speak of revival after two days and raising on the third («בַּיּוֹם הַשְּׁלִישִׁי יְקִמֵנוּ וְנִחְיֶה לְפָנָיו»; Rahlfs «ἐν τῇ ἡμέρᾳ τῇ τρίτῃ ἀναστησόμεθα»); Paul does not quote it, and whether "according to the Scriptures" points here is not shown by wording beyond the day. The 1 Corinthians analyst: the phrase means the Scriptures as a whole; Isa 53 and Hos 6:2 are held as allusions of low certainty (the shared wording with Isa 53:5 LXX is «διὰ τὰς ἁμαρτίας ἡμῶν», with Hos 6:2 «τῇ ἡμέρᾳ τῇ τρίτῃ»). The two agree in substance; they differ in the kind of record (observation at the Hosea end, allusion of low certainty at the 1 Corinthians end).
+- **What would settle it.** The concept study of Christ's death and resurrection on the third day according to the Scriptures; the link family on whether a low-certainty allusion and an observation can stand for one relation.
+
+### r01-237. Shalman and Beth-arbel (Hos 10:14)
+
+- **Books and records.** Hosea: H-Hos-12 (Hos.10.13a; Hos.P3.ref.23).
+- **Positions.** Not identified. Shalman is not otherwise named in Scripture; the name may be a short form of Shalmaneser (2 Kgs 17:3 «שַׁלְמַנְאֶסֶר»), but the text does not show it. Beth-arbel is not otherwise named. No outside source was read.
+- **What would settle it.** A cited historical source from the library, read and weighed by the source hierarchy. **Citation needed:** a historical source on Shalman and Beth-arbel.
+
+### r01-238. «כִּי־נָשֹׂא אֶשָּׂא לָהֶם» (Hos 1:6): forgive, or lift up against
+
+- **Books and records.** Hosea: H-Hos-13 (Hos.1.6a; Hos.P3.sense.1; Rahlfs Hos 1:6).
+- **Positions.** (1) The forgiving that YHWH withholds, which 14:3 asks for («כָּל־תִּשָּׂא עָוֺן») (the analyst). (2) Hostility: Rahlfs «ἀντιτασσόμενος ἀντιτάξομαι αὐτοῖς». (3) A positive promise, against the negation (some readers).
+- **What would settle it.** A word study of «נשׂא» with «לְ» of persons.
