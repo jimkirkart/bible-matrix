@@ -148,3 +148,13 @@ Read after the first reading: `pass2/work/notes.md`, `pass2/work/rejected.jsonl`
 Reference of facts. 2 Samuel: "1050 BC to open", basis Scripture (1 Chr 29:29; 1 Sam 10:25; 1 Sam 27:6). I verified the entry against the text of the book: the book narrates David's reign to his old age and not his death (which is in 1 Kgs 2:10), names Nathan (7; 12) and Gad (24:11) as prophets of David, and contains "unto this day" notes (4:3; 6:8; 18:18) that presuppose readers later than the events. Nothing in 2 Samuel fixes the upper end. The entry is consistent with its basis. The fact has no signatures. My brief confines my writing to this book's folder (and the queues and logs of other books), so I do not write into `working-directory/facts/`; I record the verification here and hand it on (2Sam.ho.1), as the New Testament analysts did.
 
 Direction of links. Every book of the Law precedes 2 Samuel. Joshua (1406-1003 BC), Judges, 1 Samuel, Ruth and Psalms overlap it; most later Old Testament books also overlap it by its open end. Where 2 Samuel narrates events later than those of the other text and refers back to them (2 Sam 1:18 / Josh 10:13; 11:21 / Judg 9:53; 21:2 / Josh 9:15-20; the many back-references to 1 Samuel, which with 2 Samuel is one book in the Hebrew reckoning), I judge 2 Samuel the later text and record that basis on each link. Where another book takes up 2 Samuel by name or by narrating later events (1 Kgs 2:5; 12:16; 15:5; 1 Chr 17; Ps 89; 132), that book is the later one.
+
+## Step 3. Structure, expressions, titles, images, referents, readings
+
+Written to structure.jsonl (19), expressions.jsonl (22), titles.jsonl (15), images.jsonl (13), referents.jsonl (16) and readings.jsonl (14). Every Hebrew and Greek span in them was checked against prep/text.md of its book with a quote-checking script kept outside the repository (it locates words only; it found nothing). Points settled in this step:
+- The concentric order of 21-24 is recorded as a finding (2Sam.str.3); Pass 2 had it as an observation.
+- The blow אֶל־הַחֹמֶשׁ: 3:27 reads הַחֹמֶשׁ without אֶל; the noun occurs only in these four verses.
+- 8:14 spells וַיּוֹשַׁע, 8:6 וַיֹּשַׁע; the refrain is the same.
+- Readings keep first hearers and later disclosure in separate fields. The discipline clause of 7:14b and its bearing on the Son in Heb 1:5 is left to the concept council.
+- The relation of Eliam son of Ahithophel (23:34) to Eliam father of Bathsheba (11:3) is recorded as an observation only.
+- The structure of Absalom's claim at the gate against 8:15 is an observation (2Sam.str.19).
