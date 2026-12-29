@@ -1226,3 +1226,112 @@ Pass 3 concept council, last stage. Writer w11, 2026-12-29. The entries follow t
 9. **Open disagreements**:
    - From g10:E88: whether this record also belongs to the admitted entry U0806 (serving another master): its note joins Phil 3:19 to Rom 16:18 "as the same idea for the council". g10 recorded it there as a record that shows U0806, not as a narrower concept of it, because the record's concept is the group of opponents, not the rival master.
 
+### U0815. The Son, image of the invisible God
+
+1. **Name**: He is the image of the invisible God (ὅς ἐστιν εἰκὼν τοῦ θεοῦ τοῦ ἀοράτου).
+2. **Description**: The Son is the one in whom the invisible God is made visible and present, so that what God is and does is seen and done in him, creating, holding together and reconciling, and man is renewed after the image of his Creator (Col 1:15-16; 3:10).
+3. **Original terms**: εἰκὼν τοῦ θεοῦ τοῦ ἀοράτου (eikōn tou theou tou aoratou, "image of the invisible God"); κατ’ εἰκόνα τοῦ κτίσαντος (kat’ eikona tou ktisantos, "after the image of the one who created", Col 3:10).
+4. **Includes and excludes**: Includes the grounding of the image in creation (1:16 ὅτι ἐν αὐτῷ ἐκτίσθη τὰ πάντα). Excludes a copy or likeness that differs from its original, and any claim that the Son is a creature (excluded by 1:16-17). Lies near Rom 8:29 ("conformed to the image of his Son"), in U0584 (the unit holding g10:E15), and the Romans record of U0754 (g10:E08), which reads 8:29 as the reversal of 1:23; Wis 7:26 (of wisdom, a writing of the same culture, not Scripture), observed by the Colossians record.
+5. **Belongs to**: None recorded. The Colossians record says it "belongs with" the preeminence (U0792, g10:E48) as its ground; g10 recorded that as a relation, not as belonging.
+6. **Contains**: U0816 (The old man put off and the new man put on; g10:E91), from the Contains field of g10:E90.
+7. **Books**: Colossians.
+8. **Merged records**: Col.concept.1 (g10:E90).
+9. **Open disagreements**:
+   - With U0834 (The Son makes the unseen Father known; g11.002): g10 judged related but distinct: both make the unseen God seen in the Son ("θεὸν οὐδεὶς ἑώρακεν πώποτε· μονογενὴς θεὸς ... ἐκεῖνος ἐξηγήσατο", John 1:18; "ὁ ἑωρακὼς ἐμὲ ἑώρακεν τὸν πατέρα", 14:9; Col 1:15), but John says the Son makes him known and Colossians names the Son his image; its doubt: the idea is near and the vocabularies differ. g11 judged the same idea: both state that the God whom no one sees is seen in the Son; its doubt: John speaks of the Son making the Father known (ἐξηγήσατο) and of seeing the Father in him, Colossians of the Son as the image (εἰκών) of the unseen God, grounded in creation (1:16), and E90 contains the renewal of man after the image of the Creator (Col 3:10), which John 1:18 and 14:9 do not touch, so that the merge holds only for the core both state.
+   - With U0565 (The Father and the Son: Jesus as Son of God; the unit holding g08.E113 The Son through whom God has spoken (ὁ υἱός)): g10 judged related but distinct: both describe the Son as the one in whom God's being is shown and through whom all was made and is held ("ὃς ὢν ἀπαύγασμα τῆς δόξης καὶ χαρακτὴρ τῆς ὑποστάσεως αὐτοῦ, φέρων τε τὰ πάντα", Heb 1:3; 1:6; Col 1:15-17), but g08.E113 is the Son through whom God has spoken, and E90 the image; its doubt: χαρακτήρ and εἰκών are near in sense. g08 judged its entry broader: the Son as the visible likeness of God and the agent of creation who sustains all things is in both, in different words (εἰκών; ἀπαύγασμα, χαρακτήρ), as one part of its Son (Heb 1:2-3; Col 1:15-17); its doubt: the words differ, and the judgement rests on the same three claims in the same order.
+
+### U0816. The old man put off and the new man put on
+
+1. **Name**: Put off the old man, put on the new man (ἀπεκδυσάμενοι τὸν παλαιὸν ἄνθρωπον ... ἐνδυσάμενοι τὸν νέον / τὸν καινὸν ἄνθρωπον), created according to God and renewed after the image of the Creator.
+2. **Description**: The former self, corrupted by deceitful desires, with its deeds, is put off and the new self put on, created according to God in righteousness and holiness and continually renewed into knowledge after the image of its Creator, and so believers put to death their earthly members and put on compassion and love (Eph 4:22-32; Col 3:5-14).
+3. **Original terms**: ὁ παλαιὸς ἄνθρωπος (ho palaios anthrōpos, "the old man"); ὁ καινὸς / ὁ νέος ἄνθρωπος (ho kainos / ho neos anthrōpos, "the new man"); ἀποτίθημι / ἀπεκδύομαι (apotithēmi / apekdyomai, "put off"); ἐνδύομαι (endyomai, "put on"); ἀνανεοῦσθαι τῷ πνεύματι τοῦ νοός (ananeousthai tō pneumati tou noos, "to be renewed in the spirit of your mind", Eph 4:23); ἀνακαινόω (anakainoō, "renew"); κατὰ θεὸν κτισθέντα (kata theon ktisthenta, "created according to God", Eph 4:24); νεκρόω (nekroō, "put to death"); κτίζω (ktizō, "create").
+4. **Includes and excludes**: Includes the commands that the figure draws (Eph 4:25-32; Col 3:5-14); greed named as idolatry (Col 3:5; see U0806); "put on" returning in the armour (Eph 6:11, 14); the corporate new man (Eph 2:15) and the personal (Eph 4:24) as one expression in two settings. Excludes self-improvement of the old man by discipline of the body (Col 2:23); a new man made by man (κτισθέντα, by God); a renewal that keeps the old divisions among men (Col 3:11). Lies near Rom 6:6 ("our old man was crucified with him") and 13:14 ("put on the Lord Jesus Christ"), in U0804, and the renewal of the mind (Rom 12:2), in U0691 (the unit holding g10:E31).
+5. **Belongs to**: U0815 (The Son, image of the invisible God; g10:E90), for the Colossians record, from the Belongs to field of g10:E91.
+6. **Contains**: U0677 (New creation in Christ; the unit holding g10:E92, with g08.E107 and g09:65), from the Contains field of g10:E91.
+7. **Books**: Ephesians, Colossians.
+8. **Merged records**: Eph.P3.C018, Col.concept.13 (g10:E91).
+9. **Open disagreements**:
+   - From g10:E91: none on its merge: both letters have the old man and the new, put off and put on, with the Creator's act (Eph 4:24; Col 3:10), and each record names the other's letter. The Colossians record grounds this concept in union with Christ (U0804, g10:E71); that relation is recorded as grounding, not as belonging.
+
+### U0817. Human tradition and decrees against Christ
+
+1. **Name**: According to the tradition of men (κατὰ τὴν παράδοσιν τῶν ἀνθρώπων), not according to Christ; commandments of men (ἐντάλματα / ἐντολαὶ ἀνθρώπων).
+2. **Description**: Teaching handed on by men and measured by the elements of the world, not by Christ, imposes rules about food, drink, days, handling and tasting, with a show of wisdom, and would carry believers off, judge them or rule them out, and those who turn from the truth give heed to myths and commandments of men, professing to know God but denying him by their works (Col 2:4, 8, 16-23; Titus 1:14, 16).
+3. **Original terms**: παράδοσις τῶν ἀνθρώπων (paradosis tōn anthrōpōn, "tradition of men"); στοιχεῖα τοῦ κόσμου (stoicheia tou kosmou, "elements of the world"); δόγματα / δογματίζεσθε (dogmata / dogmatizesthe, "decrees / submit to decrees"); ἐντάλματα καὶ διδασκαλίαι τῶν ἀνθρώπων (entalmata kai didaskaliai tōn anthrōpōn, "commandments and teachings of men", Col 2:22, Isa 29:13); φιλοσοφία (philosophia, "philosophy"); πιθανολογία (pithanologia, "persuasive speech"); ἐντολαὶ ἀνθρώπων (entolai anthrōpōn, "commandments of men", Titus 1:14); Ἰουδαϊκοὶ μῦθοι (Ioudaikoi mythoi, "Jewish myths"); θεὸν ὁμολογοῦσιν εἰδέναι (theon homologousin eidenai, "they profess to know God"); τοῖς ἔργοις ἀρνοῦνται (tois ergois arnountai, "by their works they deny [him]"); διδάσκοντες ἃ μὴ δεῖ (didaskontes ha mē dei, "teaching what they ought not").
+4. **Includes and excludes**: Includes the warning grounded in the fullness (Col 2:9-10) and closed with Isaiah's words on worship taught by human commandment (2:22); rules of human origin taught as if they were God's, by people whose works deny the God they profess, which the Titus record joins to Isa 29:13. Excludes the tradition received from the apostles (Col 2:6-7), which is Christ himself; the law as Scripture (its figures are a shadow, U0778); the commandments of God; profession matched by deed. Lies near Matt 15:1-9 ("the tradition of the elders"; Isa 29:13), which the Matthew record of the heart (U0829, g10:E112) cites, though no Matthew record compiles human tradition as such; and 2 Tim 3:5, "having a form of godliness but having denied its power", which the 2 Timothy records place under g12.E26 (U0901), g12.E21 (U0898) and g12.E28 (U0611), not here. The entries differ in what they include: g12.E04 holds the profession of God denied in deed, which g10:E93 does not state; g10:E93 holds the elements of the world and the calendar and food rules.
+5. **Belongs to**: U0882 (Sound teaching; g12.E03), from the Belongs to field of g12.E04. g10:E93 records none.
+6. **Contains**: None recorded.
+7. **Books**: Colossians, Titus.
+8. **Merged records**: Col.concept.10 (g10:E93); Titus.concept.11 (g12.E04).
+9. **Open disagreements**:
+   - From g10:E93: the sense of στοιχεῖα (Col 2:8, 20) is undecided (Col.ws.13, Col.ho.3).
+   - From g10:E93: whether Matt 15:1-9 takes up the same idea is kept open.
+   - With U0670 (The elements and the beings that are not gods; g08.E99): g10 judged related but distinct: both warn against being ruled by the elements of the world and by the observance of days, by the same author, with the same phrase στοιχεῖα τοῦ κόσμου and the same calendar (Gal 4:3, 9-10; Col 2:8, 16, 20); its doubt: both leave the sense of στοιχεῖα undecided, g08.E99 includes the beings that are not gods, which E93 does not (in its file the powers are E52, U0794), and one idea may be judged. g08 judged the same idea: the same phrase, the same return to calendar rules, set against Christ ("ὑπὸ τὰ στοιχεῖα τοῦ κόσμου ἤμεθα δεδουλωμένοι", Gal 4:3; 4:9-10; Col 2:8, 16, 20); its doubt: its entry hands on what the στοιχεῖα are while E93 frames them as human tradition, and Galatians also holds the non-gods (4:8), which Colossians does not name.
+
+### U0818. Thanksgiving
+
+1. **Name**: Giving thanks to God the Father (εὐχαριστοῦντες τῷ θεῷ πατρί).
+2. **Description**: Thanks to God the Father go with every prayer and every act, believers abound in thanksgiving, and all they do in word or deed is done in the name of the Lord Jesus, giving thanks to the Father through him (Col 1:3, 12; 2:7; 3:15, 17; 4:2).
+3. **Original terms**: εὐχαριστέω (eucharisteō, "give thanks"); εὐχαριστία (eucharistia, "thanksgiving"); εὐχάριστος (eucharistos, "thankful"); ἐν ὀνόματι κυρίου Ἰησοῦ (en onomati kyriou Iēsou, "in the name of the Lord Jesus").
+4. **Includes and excludes**: Includes the return of thanks at each stage of the letter. Excludes thanks given to the powers or to men. Lies near U0726 (prayer with thanksgiving, Phil 4:6; g10:E86) and U0774 (Eph 5:20; g10:E14).
+5. **Belongs to**: None recorded.
+6. **Contains**: Named here by reference: U0774 (The filling of the Spirit and the worship of the church; g10:E14), from the Contains field of g10:E94; g10 wrote E14 in full under E11 (U0622).
+7. **Books**: Colossians.
+8. **Merged records**: Col.concept.25 (g10:E94).
+9. **Open disagreements**:
+   - From g10:E94 and g10:E86: whether thanksgiving is part of the concept of prayer for one another; stated under U0726.
+   - With U0726 (Thanksgiving to God and unceasing prayer for one another; g09:21): g10 judged related but distinct and g09 its entry broader; the support and doubt of each are given in full under U0726.
+
+### U0819. Spiritual begetting: the apostle as father of those he brings to faith
+
+1. **Name**: My child, whom I begot in my bonds (τοῦ ἐμοῦ τέκνου, ὃν ἐγέννησα ἐν τοῖς δεσμοῖς).
+2. **Description**: One who brings a person to new life in Christ through the gospel stands to him as father, with the claims of that relation (Phlm 10, 19).
+3. **Original terms**: τέκνον (teknon, "child"); γεννάω (gennaō, "beget"); προσοφείλεις (prosopheileis, "you owe besides").
+4. **Includes and excludes**: Includes the appeal grounded partly on it and the implied debt of Philemon to Paul (v. 19). Excludes physical parenthood, and adoption by God (a different idea, U0773). Other Scripture takes it up (1 Cor 4:14-17; Gal 4:19; 1 Thess 2:11; 1 Tim 1:2), as the record names; Phil 2:22 ("as a child with a father he served with me") is compiled by no Philippians record.
+5. **Belongs to**: None recorded.
+6. **Contains**: None recorded.
+7. **Books**: Philemon.
+8. **Merged records**: Phlm.P3.concept.06 (g10:E95).
+9. **Open disagreements**:
+   - With U0678 (Birth, and the formation of Christ in believers (ὠδίνω); g08.E109): g10 judged related but distinct: both are the apostle's bringing believers to birth, by the same author ("τεκνία μου, οὓς πάλιν ὠδίνω μέχρις οὗ μορφωθῇ Χριστὸς ἐν ὑμῖν", Gal 4:19; "ὃν ἐγέννησα", Phlm 10), and E95's record names Gal 4:19, but Galatians uses a mother's labour and Philemon a father's begetting, and g08.E109 also holds the two sons and the Jerusalem above; its doubt: the apostle's part of g08.E109 is near E95, and that part may be judged the same idea. g08 judged the same idea: both name the apostle's bringing believers to life in Christ as a parent's giving birth, with τέκνα (Gal 4:19; Phlm 10; 1 Cor 4:15 "ἐν γὰρ Χριστῷ Ἰησοῦ διὰ τοῦ εὐαγγελίου ἐγὼ ὑμᾶς ἐγέννησα"); its doubt: its entry also holds the birth of Isaac through promise, the barren one's children and Jerusalem above as mother (Gal 4:23-27), which are not the apostle's parenthood, so that if its entry is divided only 4:19 joins E95.
+
+### U0820. Standing surety: taking another's debt on oneself
+
+1. **Name**: Charge that to my account; I will repay (τοῦτο ἐμοὶ ἐλλόγα ... ἐγὼ ἀποτίσω).
+2. **Description**: One person binds himself to pay what another owes, so that the creditor may receive the debtor without loss (Phlm 18-19).
+3. **Original terms**: ἐλλογάω (ellogaō, "charge to an account"); ἀποτίνω (apotinō, "repay, make good"); ὀφείλω (opheilō, "owe"); ἀδικέω (adikeō, "wrong").
+4. **Includes and excludes**: Includes Paul's written pledge in his own hand. Excludes forgiveness of the debt by the creditor (Paul does not ask it), and a claim that Paul's act is an image of Christ's, which the record calls an outside reading and does not make. The record names the usage of Sir 8:13 for the surety's verb (usage only, not Scripture).
+5. **Belongs to**: None recorded.
+6. **Contains**: None recorded.
+7. **Books**: Philemon.
+8. **Merged records**: Phlm.P3.concept.11 (g10:E96).
+9. **Open disagreements**:
+   - From g10:E96: whether this record describes a concept or a single act in one letter. For a concept: other Scripture returns to the idea of surety (Judah for Benjamin, Gen 43:9; 44:32-33; the warnings of Prov 6:1; 11:15; 17:18; 22:26-27; Jesus the surety of a better covenant, Heb 7:22), as the record names. Against: Philemon states it once, and no text connects Paul's pledge with those places; the record itself refuses the comparison with Christ. Kept as an entry for the project director's judgement.
+   - With U0232 (surety, "עָרַב", "תֹּקַע כָּף"; g03 `g03-surety`): g10 judged related but distinct: both are one man binding himself to another's debt ("אִם־עָרַבְתָּ לְרֵעֶךָ תָּקַעְתָּ לַזָּר כַּפֶּיךָ", Prov 6:1; 11:15; 17:18; 22:26; Phlm 18-19), and E96's record names the Proverbs warnings, but Proverbs warns against surety for a neighbour or stranger, while Paul freely binds himself for Onesimus; its doubt: E96 itself asks whether it is a concept or a single act, names Gen 43:9; 44:32-33 and Heb 7:22 (ἔγγυος, within g08.E118, in U0408), and no g01 entry compiles Judah's surety, so whether surety is a concept should be decided with `g03-surety` and g08.E118. g03 judged the same idea: the same act of binding oneself to another's debt (Phlm 18-19; Prov 6:1; 11:15; 17:18); its doubt: Proverbs warns against the act and Philemon shows it done freely for a brother, so the idea is one and the judgement on it differs; Philemon does not use ערב or ἐγγυάομαι, and Heb 7:22 ("ἔγγυος", of Jesus) is in g08's book, with no entry found for it.
+
+### U0821. Once and now: the former state and the present one in Christ
+
+1. **Name**: Once ... but now (ποτέ ... νυνὶ δέ); "for we too were once ..." (ἦμεν γάρ ποτε καὶ ἡμεῖς).
+2. **Description**: The change a person undergoes by coming to Christ is stated as a contrast of then and now, the former state answered by the present one: Onesimus once useless and now useful, and believers once foolish, disobedient, deceived and enslaved to desires, whom God saved when the kindness and love for man of God our Saviour appeared, the memory of which grounds gentleness toward all men (Phlm 11, 15-16; Titus 3:2-5; with Eph 2:11-13; 5:8; Col 1:21-22; 3:7-8; Rom 6:19-22, as the record names).
+3. **Original terms**: ποτέ ... νυνὶ δέ (pote ... nyni de, "once ... but now"); πρὸς ὥραν ... αἰώνιον (pros hōran ... aiōnion, "for an hour ... for ever"); οὐκέτι ὡς δοῦλον ἀλλά (ouketi hōs doulon alla, "no longer as a slave but"); ἦμεν γάρ ποτε καὶ ἡμεῖς (ēmen gar pote kai hēmeis, "for we too were once"); ὅτε δὲ ... ἐπεφάνη (hote de ... epephanē, "but when ... appeared").
+4. **Includes and excludes**: Includes Onesimus once useless and now useful, separated for an hour to be had for ever; the former life of believers, God's saving change, and the memory of it as the ground of gentleness toward those still in it, which the Titus record joins to Eph 2:1-10 and 1 Cor 6:9-11. Excludes mere passage of time, and a change credited to the believers' own efforts. Lies near the "once" of U0772 (g10:E07) and U0698 (Sons of light and sons of the day; the unit holding g10:E58 Darkness and light), and the "now" of U0758 (g10:E40) and U0765 (g10:E43), which the Ephesians and Colossians records name.
+5. **Belongs to**: None recorded.
+6. **Contains**: U0822 (Made useful for the master's service; g10:E98), from the Contains field of g10:E97.
+7. **Books**: Philemon, Titus.
+8. **Merged records**: Phlm.P3.concept.13 (g10:E97); Titus.concept.18 (g12.E48).
+9. **Open disagreements**:
+   - From g10:E97: whether this is a concept or a form of contrast that carries several concepts. For a concept: the Philemon record names the same contrast in Eph 2:11-13, Col 1:21-22 and Rom 6:19-22, and the Ephesians records also note it (Eph.C008: "the 'once' of each place is answered by God's act or a 'now'"). Against: the specification of meaning distinguishes a concept from a pattern of wording, and what "once" and "now" contrast differs in each place (death in sins and life, far and near, darkness and light, useless and useful).
+   - Writer's note, not dividing the unit: g10 and g12 agreed the merge, and g12.E48 records no disagreement; but the question g10:E97 keeps open applies to the merged entry as a whole, since Titus 3:3-5 contrasts the former life of sin with God's saving act, while Phlm 11 contrasts a slave's uselessness with his usefulness. The project director's judgement on whether "once and now" is a concept decides both.
+
+### U0822. Made useful for the master's service
+
+1. **Name**: Once useless to you, now useful to you and to me (τόν ποτέ σοι ἄχρηστον νυνὶ δὲ σοὶ καὶ ἐμοὶ εὔχρηστον).
+2. **Description**: A person changed by Christ is made of use in service to others and to the Lord's work (Phlm 11, 13).
+3. **Original terms**: ἄχρηστος / εὔχρηστος (achrēstos / euchrēstos, "useless / useful"); διακονέω (diakoneō, "serve").
+4. **Includes and excludes**: Includes Onesimus's usefulness to Paul as service in the bonds of the gospel. Excludes usefulness measured only by labour value. Other Scripture takes up the word (2 Tim 2:21; 4:11), as the record names.
+5. **Belongs to**: U0821 (Once and now: the former state and the present one in Christ; g10:E97), from the Belongs to field of g10:E98.
+6. **Contains**: None recorded.
+7. **Books**: Philemon.
+8. **Merged records**: Phlm.P3.concept.14 (g10:E98).
+9. **Open disagreements**: None recorded.
+
