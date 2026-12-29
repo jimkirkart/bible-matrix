@@ -146,3 +146,11 @@ YHWH is named as the one who acts. He does not let the righteous hunger (10:3). 
 
 The fear of YHWH as the beginning and ground of wisdom. Wisdom personified: calling, given by YHWH, present at creation. The two ways and their end: life against death and Sheol. The strange woman and adultery as the way to death. The father's (and mother's) teaching as מוּסָר and תּוֹרָה, bound on the heart (Deuteronomy). Discipline and reproof as love, YHWH's and the father's. Speech: the mouth, lips and tongue, with life and death in them. The righteous and the wicked and their outcomes (אַחֲרִית, hope). YHWH sees and weighs the heart. Human plans and YHWH's direction. YHWH as Maker and defender of the poor (Redeemer of the fatherless). Just weights, boundaries, the bribe and the false witness: the law's justice taken up. Repayment according to work belongs to YHWH, not to man. Pride and humility. The sluggard and diligence. Surety. The king under YHWH, with a throne established by righteousness. Wealth and its limits. Wine. The wise in his own eyes. Trust in YHWH against trust in self or riches. Sacrifice without righteousness rejected. The insatiable (Sheol, eyes). The limits of human wisdom (21:30; 30:2-4) and the sufficiency of God's word (30:5-6). The wife as a gift from YHWH and the woman of strength.
 
+
+## Step 8. Compilation of the concepts
+
+I reread these notes before compiling. Every idea in the list above is kept in concepts.jsonl (31 records). I added creation by wisdom, anger and strife, the neighbour and the friend, the heart's response to correction, and the household, because the text returns to each and connects its places. I left out the count of 375 verses, the numbered sayings, and the repeated sayings across the collections, because they are features of the book's design and not ideas that the author takes up; they stay in structure.jsonl.
+
+## Prayer at the close of the book
+
+I prayed in the name of Jesus, with thanksgiving for his word in Proverbs, that God would forgive every error in this work, correct it by his Spirit, and use it only to make his meaning plain.
