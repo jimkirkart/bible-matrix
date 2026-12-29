@@ -1331,3 +1331,75 @@ Proverbs records gathered into earlier entries: H-Prov-01 (r01-016), H-Prov-04 (
 - **Books and records.** Proverbs: H-Prov-16; Prov.P3.struct.27; Prov.10.1a, Prov.22.16a.
 - **Positions.** The count is a fact of this edition's numbering. The text does not point to it, and the analyst records it as an observation only (the proposal that it matches the numerical value of the name Solomon is not the text's).
 - **What would settle it.** The source of the proposal added to the library. **Citation needed:** a commentary on the structure of Proverbs.
+
+---
+
+## Obadiah
+
+Obadiah records gathered into earlier entries: Obad.P3.H04 (r01-121), Obad.P3.H09 (r01-016).
+
+### r01-194. The date of Obadiah, and the direction of its relations with Jeremiah 49, Joel, Ezekiel 35, Lamentations 4 and Psalm 137
+
+- **Books and records.** Obadiah: Obad.P3.H01 (order-of-writing, Obadiah 796-767 BC by tradition; removed link records; the queues of Jeremiah, Joel, Micah and Isaiah; authorship/Obad.json). Joel: H-Joel-05 (Joel.3.5a>L0, L1: the referent of «כַּאֲשֶׁר אָמַר יְהוָה», Joel 3:5). Related and entered apart: r01-204 (the name of the kind for Joel 3:5 → Obad 17); r01-239 (the date of Nahum, which also moves the order among these prophets); r01-234.
+- **Positions.** (1) The reference of facts stands: Obadiah is earlier than Jeremiah, Joel, Ezekiel, Lamentations and Ps 137, and the links point to it (the Obadiah analyst follows it). The book gives no king or date (1:1) and describes a capture of Jerusalem with Edom's part (1:11-14) without naming the event. Seder Olam Rabbah 20, read in the library copy, dates "this war" of the vision to Amaziah («חזון עבדיה ... אימתי היתה מלחמה זו, בימי אמציה»; compare 2 Kgs 14:7; 8:20-22; 2 Chr 21:16-17); this is a tradition about the war announced, not about the year of writing. (2) The critical position, after 587 BC (Raabe, Wolff, Barton, recorded and not read), with Ps 137:7 and 1 Esd 4:45 («ὃν ἐνεπύρισαν οἱ Ἰδουμαῖοι ὅτε ἠρημώθη ἡ Ἰουδαία ὑπὸ τῶν Χαλδαίων») for Edom's part in 587: Obadiah would then be later than Jeremiah 49 and Joel, and those links would reverse. The Joel analyst: Obad 17 has the clause of Joel 3:5 word for word («וּבְהַר צִיּוֹן ... תִּהְיֶה פְלֵיטָה») and is earlier by the reference, so the formula is an explicit citation; Isa 37:32 shares Zion, Jerusalem and «פְלֵיטָה» but not the clause; if Obadiah were after 587, the formula could not cite it.
+- **What would settle it.** A decision of the project on whether the reference of facts stands for Obadiah, with the critical works read. **Citation needed:** Raabe, Wolff and Barton on Obadiah (not in the library). The direction of the Jer 49 relation and the referent of Joel 3:5 follow from it.
+
+### r01-195. The addressees of «שְׁתִיתֶם» (Obad 16): Edom with the invaders, or Judah
+
+- **Books and records.** Obadiah: Obad.P3.H02 (Obad.P3.WS07, I05, RD05; the Jeremiah queue, Jer.49.12a). Outside this set: Jer.P3.H-18 (Jer.49.12a, Jer.25.27a: who are "those whose judgement was not to drink the cup").
+- **Positions.** (a) Edom: keeps the addressee of 1:2-15, and the Targum reads so. (b) Judah: better supported by later Scripture (Jer 49:12; Lam 4:21-22; compare Isa 51:17, 22) and by the figurative drinking of the nations in the same verse; the Obadiah analyst leaves it undecided. The Jeremiah analyst: by Jer 25:29 the first to drink are Jerusalem and Judah, the city called by YHWH's name («כִּי הִנֵּה בָעִיר אֲשֶׁר נִקְרָא־שְׁמִי עָלֶיהָ אָנֹכִי מֵחֵל לְהָרַע»), and Jer 49:12 («הִנֵּה אֲשֶׁר־אֵין מִשְׁפָּטָם לִשְׁתּוֹת הַכּוֹס שָׁתוֹ יִשְׁתּוּ») applies the same reasoning to Edom; this supports (b) but does not settle Obadiah's own wording.
+- **What would settle it.** The concept study of the cup, and the standing council's judgement on Obadiah's wording; the Jeremiah analyst has given his reading.
+
+### r01-196. Obadiah and Amos on Edom, and the direction between them
+
+- **Books and records.** Obadiah: Obad.P3.H03 (Obad.1.1b>L1, direction unsettled; Obad.1.10a>L7 and Obad.1.19a>L1, removed). Amos: H-Amos-04 (Amos.1.11a, Amos.9.11a; Obad 1:4, 10, 19). Related: r01-234.
+- **Positions.** Both analysts: the ranges in the reference overlap (Obadiah 796-767, Amos 790-750 BC) and neither book names the other, so no direction can be taken. The Obadiah analyst keeps the Amos 9:2 link with its direction unsettled (Obad 4 «מִשָּׁם אוֹרִידְךָ», Amos 9:2 «מִשָּׁם אוֹרִידֵם»; Obad 6 and Amos 9:3 share «חפשׂ»). Both hold that Amos 1:11 / Obad 10 (violence to a brother, «מֵחֲמַס אָחִיךָ יַעֲקֹב») and Amos 9:12 / Obad 19 (possession of Edom, «יִירְשׁוּ אֶת־שְׁאֵרִית אֱדוֹם», «וְיָרְשׁוּ ... אֶת־הַר עֵשָׂו») share ideas but no wording that shows a taking up; the Obadiah analyst adds that both may take up Num 24:18. The Amos analyst names the Obadiah analyst's judgement, which is given.
+- **What would settle it.** An order between the two in the reference of facts (r01-194); the link family analysts.
+
+### r01-197. Whether Rev 11:15 takes up Obad 21 (or Ps 22:29)
+
+- **Books and records.** Obadiah: Obad.P3.H05 (Revelation pass 3, no link to either; Obad.P3.CON09).
+- **Positions.** Not linked (the Obadiah analyst). Rev 11:15 has the kingdom of the world become "our Lord's and his Christ's"; the Greek of Obad 21 is «καὶ ἔσται τῷ κυρίῳ ἡ βασιλεία» and of Ps 21:29 LXX «ὅτι τοῦ κυρίου ἡ βασιλεία»; the genitive form of Revelation is nearer the psalm, and "his Christ" is from Ps 2:2. The shared words are common. The idea is recorded in the concept of YHWH's kingship.
+- **What would settle it.** The concept study of YHWH's kingship and the Revelation analyst in the re-reading.
+
+### r01-198. Whether Obadiah takes up the Song of Moses (Deut 32:28-29, 35)
+
+- **Books and records.** Obadiah: Obad.P3.H06 (Obad.P3.L.obs01, obs02).
+- **Positions.** Observation only. Deut 32:35 «כִּי קָרוֹב יוֹם אֵידָם» has the three words that Obadiah divides between Jacob's day of calamity (13) and the near day of YHWH (15), with recompense in both; Deut 32:28-29 has «אבד», no understanding in them, and "if they were wise", beside Obad 7-8. Not demonstrated by the wording.
+- **What would settle it.** The link family analysts, comparing the use of Deut 32 in the other prophets.
+
+### r01-199. Mic 7:8-10 and Obad 10-12, and the enemy of Mic 7:8-10
+
+- **Books and records.** Obadiah: Obad.P3.H07 (the Micah queue, Mic.7.7a). Micah: H-Mic-11 (Mic.7.7a, Mic.P3.L.28, Obad.1.10a).
+- **Positions.** Both analysts: Mic 7:8-10 probably takes up Obad 10-12, a link of wording ("shame will cover" stands only in Obad 10 and Mic 7:10, with "do not rejoice" and "look on her"). The Micah analyst: the link does not identify the feminine enemy («אֹיַבְתִּי») as Edom; she may be Edom, Babylon, Assyria, or the nations as one; her taunt «אַיּוֹ יְהוָה אֱלֹהָיִךְ» is the nations' taunt in the Psalms (Ps 79:10; 115:2). No position names her.
+- **What would settle it.** The concept study of the nations' taunt and of Zion's enemy. The direction of the link rests on r01-194 and r01-234.
+
+### r01-200. The text of Obad 20: «הַחֵל», the construal of «אֲשֶׁר־כְּנַעֲנִים עַד־צָרְפַת», and Sepharad
+
+- **Books and records.** Obadiah: Obad.P3.H08 (Obad.P3.WS11, WS19; R18, R20; C03).
+- **Positions.** Left open; no sense or place is forced. The Greek reads «ἡ ἀρχὴ αὕτη ... ἕως Εφραθα», the Targum «עַמָא הָדֵין ... דִבְאַרְעָא כְנַעֲנָאֵי ... דִבְאַסְפַּמְיָא» (Spain).
+- **What would settle it.** A study of the early versions and of the geography. **Citation needed:** the Dead Sea Scrolls witness to Obadiah (Mur 88), not in the library.
+
+### r01-201. The kind of the relation Obad 7 / Jer 38:22 («יָכְלוּ לְךָ אַנְשֵׁי שְׁלֹמֶךָ»)
+
+- **Books and records.** Obadiah: Obad.P3.H10 (Jer.38.21a>L1, allusion; the Jeremiah queue, Jer.38.21a).
+- **Positions.** A shared saying, or Jeremiah's use of Obadiah; the wording does not decide (the Obadiah analyst). Pass 2 recorded "finding of shared wording"; the Pass 2 Jeremiah analyst "allusion, observation". The direction rests on r01-194.
+- **What would settle it.** The Jeremiah analyst, and the standing council if they disagree.
+
+### r01-202. The time of the prohibitions of Obad 12-14
+
+- **Books and records.** Obadiah: Obad.P3.H11 (Obad.P3.S07; SYN.04).
+- **Positions.** (1) A reproach in the form of commands, setting a deed of a day already past before Edom as forbidden: 1:11 has finite past verbs («שְׁבוֹת, בָּאוּ, יַדּוּ»), and 1:15 «כַּאֲשֶׁר עָשִׂיתָ» is perfect (the analyst's reading). (2) A warning about a day still to come: the grammar alone (eight times «אַל» with the short imperfect) would allow it. This bears on the date (r01-194).
+- **What would settle it.** The concept study of the day of YHWH; a study of prohibitive forms in prophetic speech.
+
+### r01-203. The "deliverers" of Obad 21 and the ruler from Jacob (Num 24:19)
+
+- **Books and records.** Obadiah: Obad.P3.H12 (Obad.P3.T09, RD08, CON10). Num 24:17-19; Judg 2:16; 3:9.
+- **Positions.** The text names no one. The link to Num 24:18-19 rests on the possession and the survivor, not on the ruler; that the deliverers are that ruler is not stated.
+- **What would settle it.** The concept study of YHWH's deliverers.
+
+### r01-204. The name of the kind for Joel 3:5 → Obad 17
+
+- **Books and records.** Obadiah: Obad.P3.H13 (the Joel queue, Joel.3.5a; Obad.P3.RD06). Related: r01-194, where the Joel analyst's record (H-Joel-05) is gathered.
+- **Positions.** Explicit citation: Joel says «כַּאֲשֶׁר אָמַר יְהוָה» and gives the words of Obad 17 (the Obadiah and Joel analysts). The matrix types it "quotation"; Pass 2 noted that Joel does not name Obadiah.
+- **What would settle it.** The link family analysts, who reconcile the names of kinds; the direction rests on r01-194.
