@@ -51,3 +51,9 @@ I read the earlier notes after my own step 1 notes were written. They are: `pass
 20. **Added links.** Lev 26:40 (queued by the Leviticus analyst), 1 Kgs 8:47-48, Gen 41:38, Isa 4:3, Isa 43:2, Deut 29:26, Jer 25:29, Exod 30:26-29, Isa 41:15-16, Hab 2:3 and Isa 30:18. Each rests on shared wording given in the record.
 
 21. **Queued on a later book.** Revelation: add Rev 13:7 → Dan 7:21.
+
+## Step 5: word senses (2026-12-29)
+
+22. **Senses recorded.** Thirty-one words and phrases. Three are left undecided with both readings stated: the holy ones of the Most High (7:18-27), the evening-mornings of 8:14 (days or offerings), and 'many will run to and fro' (12:4). 'Seven' in 9:24-27 is a seven of years, because 10:2-3 adds «יָמִים» when it means weeks of days. 'Like a son of man' is a likeness, not a title, in 7:13.
+
+23. **Outside reading.** For «עִיר» the later usage of 1 Enoch ('the Watchers of heaven') was read only in Charles's English translation in the library. It is recorded as evidence of usage, not as a link, and it decides nothing.
