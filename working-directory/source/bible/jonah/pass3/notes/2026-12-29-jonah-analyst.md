@@ -1,0 +1,83 @@
+# Jonah, Pass 3: notes of the book analyst (2026-12-29)
+
+Analyst: jonah-analyst (Pass 3 book analyst, session_01HfwHj4BumnbFN7CxF5Buta).
+
+## Prayer at the start of the book
+
+I prayed that the Lord's name be hallowed in this work, that His will be done in it, and that He give wisdom and the guidance of His Spirit, in the name of Jesus, so that the reading of Jonah bring no error into His word and alter nothing in it, and I gave thanks.
+
+## Step 1. First reading of the whole book (from prep/plain.md, WLC/OSHB, before the matrix or any earlier note)
+
+### What the author says and how the account moves
+
+- 1:1-3. The word of Yahweh comes to Jonah son of Amittai: "קוּם לֵךְ אֶל־נִינְוֵה הָעִיר הַגְּדוֹלָה וּקְרָא עָלֶיהָ כִּי־עָלְתָה רָעָתָם לְפָנָי". The reason given is Nineveh's wickedness "come up before me". Jonah "arises" (וַיָּקָם) but to flee (לִבְרֹחַ) to Tarshish "מִלִּפְנֵי יְהוָה", a phrase the verse says twice, framing the verse. He "goes down" (וַיֵּרֶד) to Joppa and "goes down" into the ship. The author gives no motive here; the motive is withheld until 4:2.
+- 1:4-16. Yahweh "hurls" (הֵטִיל) a great wind; the ship "thinks" (חִשְּׁבָה) to break. The sailors fear and cry each to his god and "hurl" the vessels; Jonah has gone down (יָרַד) into the innermost part and fallen asleep (וַיֵּרָדַם). The captain speaks the call of 1:2 back to the prophet: "קוּם קְרָא אֶל־אֱלֹהֶיךָ אוּלַי יִתְעַשֵּׁת הָאֱלֹהִים לָנוּ וְלֹא נֹאבֵד". Lots fall on Jonah. To four questions Jonah answers only identity and creed: "עִבְרִי אָנֹכִי וְאֶת־יְהוָה אֱלֹהֵי הַשָּׁמַיִם אֲנִי יָרֵא אֲשֶׁר־עָשָׂה אֶת־הַיָּם וְאֶת־הַיַּבָּשָׁה". The confession condemns him: he "fears" the Maker of the sea while fleeing Him by sea. The men fear "a great fear". Jonah asks to be hurled into the sea; they row to return to the dry land and cannot; they call to Yahweh by name, pray not to perish for this man's life nor to have "innocent blood" put on them, and confess "כִּי־אַתָּה יְהוָה כַּאֲשֶׁר חָפַצְתָּ עָשִׂיתָ". They hurl him; the sea stands from its raging; the men fear Yahweh with a great fear, sacrifice and vow. The movement of the sailors: fear of the storm (1:5) -> great fear (1:10) -> great fear of Yahweh with sacrifice and vows (1:16). Their calling moves from "each to his god" (1:5) to "to Yahweh" (1:14).
+- 2:1-11. Yahweh "appoints" (וַיְמַן) a great fish to swallow Jonah; three days and three nights. Jonah prays (וַיִּתְפַּלֵּל) "to Yahweh his God from the inward parts of the fish". The prayer (2:3-10) is a thanksgiving in past tense: "I called ... and He answered me; from the belly of Sheol I cried, You heard my voice". It describes the descent ("You cast me into the deep, in the heart of the seas ... To the roots of the mountains I went down ... the earth, its bars behind me for ever") and the rescue ("You brought up my life from the pit, Yahweh my God"). It turns toward "Your holy temple" twice (2:5, 2:8). It contrasts "those who keep worthless vanities" who "forsake their חֶסֶד" with the speaker who will sacrifice with thanksgiving and pay what he vowed, and closes "יְשׁוּעָתָה לַיהוָה". Yahweh speaks to the fish; it vomits Jonah to the dry land (הַיַּבָּשָׁה, cf. 1:9, 1:13).
+- 3:1-10. The word comes "a second time" (שֵׁנִית), in the same words as 1:1-2, with "the proclamation which I speak to you". Now Jonah arises and goes "כִּדְבַר יְהוָה". Nineveh is "עִיר־גְּדוֹלָה לֵאלֹהִים, a walk of three days". After one day's walk he cries five Hebrew words: "עוֹד אַרְבָּעִים יוֹם וְנִינְוֵה נֶהְפָּכֶת". No name of God, no call to repent, no condition is in the words. The men of Nineveh "believe in God" (וַיַּאֲמִינוּ ... בֵּאלֹהִים), proclaim a fast, put on sackcloth, from greatest to least. The word reaches the king; he rises from his throne, puts off his robe, covers himself with sackcloth, sits on the ash, and decrees fast for man and beast, sackcloth on both, calling "to God with strength", and turning "each from his evil way and from the violence that is in their palms". His reason: "מִי־יוֹדֵעַ יָשׁוּב וְנִחַם הָאֱלֹהִים וְשָׁב מֵחֲרוֹן אַפּוֹ וְלֹא נֹאבֵד". God sees their deeds, that they turned from their evil way, and God relents of the evil He said He would do to them, and did not do it.
+- 4:1-11. "וַיֵּרַע אֶל־יוֹנָה רָעָה גְדוֹלָה וַיִּחַר לוֹ": the evil God turned from becomes Jonah's great "evil" (displeasure). Jonah "prays" (the same verb as 2:2) and gives his reason at last: he fled because "I knew that You are a God gracious and compassionate, long of anger and great of חֶסֶד, and relenting of evil". He asks Yahweh to take his life: "טוֹב מוֹתִי מֵחַיָּי". Yahweh asks "הַהֵיטֵב חָרָה לָךְ". Jonah does not answer; he goes out east of the city, makes a booth, sits in its shade "until he should see what would be in the city". Yahweh God appoints a qiqayon to be shade over his head "to deliver him from his evil"; Jonah rejoices a great joy over it. God appoints a worm at dawn; the plant withers. God appoints a scorching east wind; the sun strikes Jonah's head; he faints and asks his life to die: "טוֹב מוֹתִי מֵחַיָּי". God asks again "הַהֵיטֵב חָרָה־לְךָ עַל־הַקִּיקָיוֹן" and Jonah answers "הֵיטֵב חָרָה־לִי עַד־מָוֶת". Yahweh closes: "You had pity (חַסְתָּ) on the plant, for which you did not toil and which you did not make grow, which was a son of a night and perished a son of a night; and I, shall I not have pity on Nineveh, the great city, in which are more than 120,000 persons who do not know between their right hand and their left, and much cattle?" The book ends with Yahweh's question, unanswered.
+
+### Design (what the text itself shows)
+
+- Two parallel halves, each opened by the same words: 1:1-2 and 3:1-2 ("וַיְהִי דְּבַר־יְהוָה אֶל־יוֹנָה ... לֵאמֹר קוּם לֵךְ אֶל־נִינְוֵה הָעִיר הַגְּדוֹלָה וּקְרָא"). 3:1 marks the repeat with "שֵׁנִית". The responses differ: 1:3 "וַיָּקָם יוֹנָה לִבְרֹחַ" against 3:3 "וַיָּקָם יוֹנָה וַיֵּלֶךְ ... כִּדְבַר יְהוָה".
+- In each half Gentiles in danger act before the prophet does, and a leader speaks a hope that God may spare: the captain, "אוּלַי יִתְעַשֵּׁת הָאֱלֹהִים לָנוּ וְלֹא נֹאבֵד" (1:6); the king, "מִי־יוֹדֵעַ יָשׁוּב וְנִחַם הָאֱלֹהִים ... וְלֹא נֹאבֵד" (3:9). Both end in "וְלֹא נֹאבֵד". Both groups are spared.
+- In each half Jonah then prays (וַיִּתְפַּלֵּל, 2:2 and 4:2). In ch. 2 he thanks Yahweh for his own deliverance and says "יְשׁוּעָתָה לַיהוָה"; in ch. 4 he is angry at the deliverance of Nineveh and asks to die. The two prayers stand against each other.
+- Descent and ascent. Jonah "goes down" (ירד) to Joppa, into the ship, into the hold (1:3, 1:3, 1:5), sleeps a deep sleep (וַיֵּרָדַם, 1:5), and "went down" to the roots of the mountains (2:7); Yahweh "brought up" (וַתַּעַל) his life from the pit (2:7). The wickedness of Nineveh "came up" (עָלְתָה) before Yahweh (1:2); the plant "came up" (וַיַּעַל) over Jonah (4:6).
+- Key words that bind the book (each found by reading, recorded for the structure): "great" (גָּדוֹל) of the city (1:2; 3:2; 3:3; 4:11), the wind and storm (1:4; 1:12), the fear (1:10; 1:16), the fish (2:1), the Ninevites "from their greatest" and the king's "great ones" (3:5; 3:7), Jonah's displeasure (4:1) and his joy (4:6); "evil" (רָעָה) of Nineveh's wickedness (1:2), the disaster on the ship (1:7; 1:8), the evil way (3:8; 3:10), the evil God intended (3:10; 4:2), Jonah's displeasure (4:1) and his discomfort (4:6); "hurl" (טול) 1:4, 1:5, 1:12, 1:15; "appoint" (מנה) 2:1; 4:6; 4:7; 4:8; "call" (קרא) 1:2; 1:6; 1:14; 2:3; 3:2; 3:4; 3:5; 3:8; "perish" (אבד) 1:6; 1:14; 3:9; 4:10; "turn" (שׁוב) 3:8; 3:9 (twice); 3:10; "relent" (נחם) 3:9; 3:10; 4:2; "burn" (חרה / חֲרוֹן) 3:9; 4:1; 4:4; 4:9 (twice); "life/soul" (נֶפֶשׁ) 1:14; 2:6; 2:8; 4:3; 4:8; "pity" (חוס) 4:10; 4:11.
+- 4:2 is the book's delayed disclosure: the reason for the flight in 1:3 is told only after Nineveh is spared. The reader rereads ch. 1 in its light.
+- The book ends in a question of Yahweh (4:10-11) to which no answer is given. The reader is left to answer.
+- Divine names: Jonah, the narrator with Jonah, and the sailors when they turn to Him use "יְהוָה" (1:1-4; 1:9; 1:14; 1:16; 2:1-3; 2:7; 2:10-11; 3:1; 3:3; 4:2-4; 4:10). The captain (1:6) and the Ninevites and narrator in ch. 3 use "(הָ)אֱלֹהִים" (3:5; 3:8; 3:9; 3:10). In ch. 4 the three appointments step from "יְהוָה־אֱלֹהִים" (4:6) to "הָאֱלֹהִים" (4:7) to "אֱלֹהִים" (4:8; 4:9), and "יְהוָה" returns for the last word (4:10). I record the distribution; I do not claim a rule beyond it.
+
+### Expressions noted in reading (meaning more than the words)
+
+- "עָלְתָה רָעָתָם לְפָנָי" (1:2): their wickedness has come to Yahweh's notice as requiring judgement.
+- "בָּרַח מִלִּפְנֵי יְהוָה" (1:3 twice; 1:10): to flee from Yahweh's presence, from standing before Him as His servant.
+- "מַה־לְּךָ" (1:6): what is the matter with you / how can you.
+- "יִרְאָה גְדוֹלָה ... יָרְאוּ" (1:10; 1:16): cognate accusative of intensity.
+- "נָתַן דָּם נָקִיא עַל" (1:14): to lay the guilt of innocent blood on someone.
+- "כַּאֲשֶׁר חָפַצְתָּ עָשִׂיתָ" (1:14): confession of Yahweh's sovereign freedom.
+- "בֶּטֶן שְׁאוֹל" (2:3), "לֵב יַמִּים" (2:4), "עַד־נֶפֶשׁ" (2:6), "קִצְבֵי הָרִים" (2:7), "הָאָרֶץ בְּרִחֶיהָ בַעֲדִי לְעוֹלָם" (2:7), "הֶעֱלָה מִשַּׁחַת חַיִּים" (2:7), "הִתְעַטֵּף עַל נֶפֶשׁ" (2:8), "שָׁמַר הַבְלֵי־שָׁוְא" (2:9), "עָזַב חֶסֶד" (2:9), "קוֹל תּוֹדָה" (2:10).
+- "עִיר־גְּדוֹלָה לֵאלֹהִים" (3:3): exceedingly great; or great in God's reckoning. Uncertain; to investigate.
+- "מִגְּדוֹלָם וְעַד־קְטַנָּם" (3:5): all without exception.
+- "שׁוּב מִדֶּרֶךְ הָרָעָה" (3:8; 3:10); "חָמָס ... בְּכַפֵּיהֶם" (3:8).
+- "מִי יוֹדֵעַ" (3:9): hope without presumption.
+- "שׁוּב מֵחֲרוֹן אַף" (3:9); "נִחַם עַל־הָרָעָה" (3:10; 4:2).
+- "וַיֵּרַע אֶל ... רָעָה גְדוֹלָה" (4:1); "וַיִּחַר לוֹ" (4:1); "הַהֵיטֵב חָרָה לְךָ" (4:4; 4:9).
+- "אֶרֶךְ אַפַּיִם" (4:2); the whole confession "אֵל־חַנּוּן וְרַחוּם אֶרֶךְ אַפַּיִם וְרַב־חֶסֶד וְנִחָם עַל־הָרָעָה".
+- "טוֹב מוֹתִי מֵחַיָּי" (4:3; 4:8); "שָׁאַל אֶת־נַפְשׁוֹ לָמוּת" (4:8); "עַד־מָוֶת" (4:9).
+- "בִן־לַיְלָה" (4:10, twice): of a night's span.
+- "לֹא־יָדַע בֵּין־יְמִינוֹ לִשְׂמֹאלוֹ" (4:11): unable to discern; incapacity of moral or practical judgement.
+
+### Ideas that may be concepts
+
+- Yahweh's word to His prophet, the prophet's sending and his flight; the word repeated a second time.
+- Yahweh the Maker and ruler of sea and dry land, who commands wind, sea, fish, plant, worm, east wind ("appointed").
+- The fear of Yahweh: the sailors' progression; Jonah's confession contradicted by his conduct.
+- Gentiles who turn to Yahweh/God: sailors and Ninevites.
+- Repentance: turning from the evil way; God's relenting of the evil He spoke.
+- Yahweh's character as confessed in 4:2 (gracious, compassionate, slow to anger, great in חֶסֶד, relenting of evil), and His pity (חוס) on the great city with its people and cattle.
+- Deliverance belongs to Yahweh (2:10): rescue from death, Sheol, the pit.
+- Prayer and vows; sacrifice of thanksgiving.
+- Anger at God's mercy; the prophet's wish to die.
+- Judgement announced and withheld (overthrow, cf. Sodom).
+
+### Places where the text takes up other Scripture (to be read at the far end)
+
+- 4:2 with Exod 34:6 (the confession of the Name), and the addition "וְנִחָם עַל־הָרָעָה".
+- 3:9-10 with Exod 32:12, 14 ("שׁוּב מֵחֲרוֹן אַפֶּךָ וְהִנָּחֵם עַל־הָרָעָה ... וַיִּנָּחֶם יְהוָה עַל־הָרָעָה אֲשֶׁר דִּבֶּר לַעֲשׂוֹת").
+- 1:14 "וְאַל־תִּתֵּן ... דָּם נָקִיא" with Deut 21:8 "וְאַל־תִּתֵּן דָּם נָקִי".
+- 1:2; 3:4 with Gen 18:20-21; 19:13, 25 (outcry come up; overthrow), to be tested.
+- 1:2 "נִינְוֵה ... הָעִיר הַגְּדֹלָה" with Gen 10:11-12.
+- 1:9 with Gen 1:9-10 and Exod 20:11 (maker of sea and dry land); "אֱלֹהֵי הַשָּׁמַיִם" with Gen 24:3, 7.
+- 2:3-10 with the psalms: Ps 18:5-7; 31:7, 23; 42:8; 69:2; 120:1; 142:4; 103:4; 30:4; 3:9; 26:7; 50:14; 116:14, 18; 5:8; 138:2. To be read at each far end; direction to be judged (Psalms overlaps Jonah).
+- 4:3, 8 with 1 Kgs 19:4 (Elijah: "קַח נַפְשִׁי", "וַיִּשְׁאַל אֶת־נַפְשׁוֹ לָמוּת"). The reference of facts places 1 Kings after Jonah in writing.
+- 4:4, 9 with Gen 4:5-7 (Yahweh's question to angry Cain, "לָמָּה חָרָה לָךְ ... הֲלוֹא אִם־תֵּיטִיב").
+- Later Scripture taking up Jonah: 2 Kgs 14:25 (the prophet); Joel 2:13-14 ("מִי יוֹדֵעַ יָשׁוּב וְנִחָם" and the confession with "וְנִחָם עַל־הָרָעָה"); Matt 12:39-41; 16:4; Luke 11:29-32 (sign of Jonah; three days and three nights; men of Nineveh); Mark 4:35-41 and parallels (storm, sleeper in the boat, "great fear"), to be tested.
+
+### Speakers, hearers and what they understood
+
+- The sailors understand more than Jonah lets on: they deduce flight (1:10) and they pray to Yahweh in words Israel's law uses (1:14).
+- Jonah's confession (1:9) is true; his flight denies it. His psalm (ch. 2) gives thanks for his own rescue while it condemns "those who keep vanities" (2:9); the Gentile sailors of ch. 1 and the Ninevites of ch. 3 left their vanities.
+- The Ninevites heard only "forty days and Nineveh overturned"; they understood a warning that might be withdrawn (3:9). Jonah understood the same thing from the start (4:2), and that is why he fled.
+- Jonah's anger rests on his knowledge of Yahweh's character, which he states correctly. What he fails to understand is shown in Yahweh's question: his pity for a plant against Yahweh's pity for a city of persons and cattle.
+- First hearers in Israel (eighth century and after) knew Nineveh as the Assyrian city, the enemy; they knew the confession of Exod 34. They could understand that Yahweh's mercy reaches a Gentile enemy who turns, and could hear the rebuke to a prophet, and to Israel, who would deny it.
+- Later Scripture (Matt 12; Luke 11) discloses that Jonah's three days and nights in the fish are a sign of the Son of Man in the heart of the earth, and that the men of Nineveh who repented at Jonah's proclamation will condemn the generation that did not repent at One greater than Jonah. These are recorded apart, in readings.jsonl.
