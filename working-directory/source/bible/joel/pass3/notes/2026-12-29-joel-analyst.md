@@ -136,3 +136,7 @@ Links checked at both ends against the edition texts by a script that compares w
 ## Step 6. Synopses
 
 42 synopses appended to synopses.jsonl: 23 passages, 14 sections, 4 chapters and the book, each with its Pass 2 version as previous_version. The Pass 2 synopses were sound in content; the new versions name YHWH as the agent of the plague and of the answer, give the speakers as I have corrected them, keep the open questions open (the army of 2:1-11; the first מוֹרֶה of 2:23; the suffix of בְּאַרְצָם in 4:19; the syntax of 4:21), and keep what later Scripture discloses in its own sentences at the end. The concepts named are the names I compile in step 8.
+
+## Step 7. Corrections and matters handed on
+
+22 corrections: the speakers and addressees of eight passages (1:5-7, 2:1-11, 2:12-14, 2:18-20, 4:9-12, 4:13-14, 4:15-17, 4:18-21), where the matrix gives one voice for a passage in which the prophet and YHWH alternate; the duplicate incoming link from Mark under Joel.4.15b; a pointing error in a link note; the far end of Joel.2.1b>L1; and the eleven Pass 2 structures, whose notes are all empty, two of them named 'parallel panels' where the second panel reverses the first. 15 matters handed on, among them the signature of the order-of-writing fact, the direction with Isaiah, Micah, Hosea and the Psalms, the army of 2:1-11, the textual cruxes, the direction of links to speeches reported in later books (1 Kgs 8:37), and the bearing of an outside, later dating of Joel on the removals for direction.
