@@ -409,3 +409,23 @@ I wrote the records from the notes of step 1, and checked every quoted span agai
 - `structure.jsonl` has 34 records. The Pass 2 structures hold, and each one is recorded with what I add. Two Pass 2 observations are raised to structures because the wording shows them: 36/45 (the same year and the same act of writing) and 30.3/33.26 (שׁוּב שְׁבוּת). The new structures are the repetitions across the parts, the pairs and reversals, the paired sign-acts of 18-19, the narrative pillars 26 and 36, the contrast of 34 and 35, the atbash, the cup and the oracles, Topheth, "his life as a prize of war", and the sequence of the confessions.
 - `expressions.jsonl` has 29 records, `titles.jsonl` 12, `images.jsonl` 18, `referents.jsonl` 13 and `readings.jsonl` 16. In every reading, first_hearers and later_scripture are kept in separate fields.
 - Records refer forward to word senses (ws.04 מַשָּׂא, ws.05 שְׁבוּת, ws.08 צֶמַח, ws.10 בָּעַלְתִּי, ws.11 פְּרָת) and to handed-on matters (H-01 to H-17). Those are written at steps 5 and 7 under the same ids.
+
+## Step 4. Links
+
+I read all 318 outbound links of the matrix and every proposal in `pass3/queue.jsonl` (30) and `jeremiah/queue.jsonl` (8).
+
+- **Hold.** 112 links have exact words at both ends, run from the later text to the earlier, name a kind and carry a justification. I checked the words quoted in their notes against both texts with a script that only locates words. They are listed in one record, `Jer.P3.L.holds`. In many of these the target field names the first verse of the far passage, and the note names the verse where the words stand.
+- **Completed.** 144 links that Pass 2 confirmed without giving words now have spans at both ends and a justification.
+- **Corrected.** 23 links are corrected:
+  - In 19 the direction is set by the reference of facts: the far book is Isaiah, Psalm 103 (headed for David), Proverbs or Obadiah, and each is earlier than Jeremiah.
+  - Kinds are corrected: "structural", "callback" and "back_reference" are replaced by kinds of the instructions.
+  - Far verses are corrected: Nah 3.5, Prov 23.11, Obad 1.7 and Mic 3.12 (26.18, as the Micah analyst asked).
+  - In 51.34 the span is set to the written text (ketiv בלענו).
+- **Removed.** 39 links are removed and kept as observations. Most point to 1-2 Kings or Lamentations, which overlap Jeremiah in the reference of facts. Where the texts do not show which took from which, a link cannot be given a direction. That covers Jer 52 and 39-41 against 2 Kgs 24-25, Jer 2.5 against 2 Kgs 17.15, Jer 33.17 against 1 Kgs 2.4, and Jer 51.12, 51 against Lam 2.17 and 1.10. I follow the 2 Kings analyst, who also made no link for Jer 52 (2 Kings H-02). Other removals:
+  - Ps 115 and Ps 135 have no heading, so they are handed on (H-14).
+  - The heading formula at 50.1 and the name of Babylon at 51.60 do not join passages by their words.
+  - 52.32 shares only כִּסֵּא with 22.30.
+  - One link pointed forward within the book (4.10 → 23.17). It is re-made from 23.17.
+- **Added.** 41 links are added. Of these, 28 come from the queues: Judges, Deuteronomy (four), Psalms 7 and 31, Proverbs (six), Nahum (two), Obadiah (three), Micah (three), 1 Samuel, Job (two) and Habakkuk (two). The other 13 I found in the reading: Deut 29.3 at 5.21, Hos 4.2 at 7.9, Deut 5.12-14 at 17.22, Hos 10.12 at 4.3, Hos 3.5 at 30.9, Isa 44.2 and Exod 34.7 at 30.10-11, Mic 5.1 at 30.21, Gen 22.17 at 33.22, Amos 2.5 at 17.27, Amos 9.7 at 47.4, Isa 2.2 at 51.44, Isa 28.16 at 51.26 and Isa 13.17 at 51.11.
+- **Observations.** Nine queued proposals are judged observations, each with its reason: Prov 1.24 at 7.13, Nah 2.12 at 50.17, Jonah 3.10 at 18.8, Jonah 3.8 at 26.3, Obad 1.16 at 49.12, Obad 1.4 at 49.22, Job 21.7 at 12.1, Hab 1.8 at 4.13 and Hab 2.12 at 22.13. For Obad 1.16 the Obadiah analyst asked for my reading of 49.12. I read "those whose sentence was not to drink" by 25.29: the drinking begins at the city called by YHWH's name, so Judah drank first. That is handed on.
+- **Queued on later books.** I checked the later books' matrices and Pass 3 records for links to Jeremiah. Almost every New Testament use of Jeremiah is already held at the later end: Matt 2.18; 21.13; 23.38; Mark 11.17; Luke 19.46; 22.20; 1 Cor 1.31; 2 Cor 3.3, 6; 10.17; Heb 8; 10; Rev 14.8, 10; 15.3-4; 18.4, 6, 20-23. Two are missing, and I queued them on Revelation: Rev 2.23 → Jer 17.10, and Rev 18.5 → Jer 51.9. The Old Testament books that take up Jeremiah (Daniel, Ezra, Chronicles, Haggai, Zechariah, Nehemiah) already hold their links. Ezekiel and Lamentations overlap Jeremiah, so I queue nothing on them. The parallels of Ezek 16 and 23 to Jer 3, Ezek 13.10 to Jer 6.14 and Ezek 34 to Jer 23 are observations.

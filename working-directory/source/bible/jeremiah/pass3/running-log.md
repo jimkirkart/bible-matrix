@@ -32,3 +32,7 @@ Step 2: disagreements with and distinctions from the earlier notes (Pass 2 notes
 ## Entries queued by the Amos analyst (Pass 3, 2026-12-29)
 
 3 entries queued on this book in `queue.jsonl` (phase "Pass 3 book reading (Amos)"). Each gives the wording at both ends and the position of the Amos analyst, and leaves the judgement to this book's analyst. They concern places where this book takes up Amos and the matrix lacks the link, or where Amos removed a link that pointed from Amos to this later book. The Amos analyst's records are in `amos/pass3/links.jsonl`.
+## 2026-12-29 · from the Pass 3 analyst of Jeremiah (jeremiah-analyst), step 4
+
+8. Links to books that overlap Jeremiah. Pass 2 held 25 links from Jeremiah to 2 Kings, three to 1 Kings and two to Lamentations, most of them typed "parallel account" with the direction undetermined. A link must point from the later text to the earlier, and the reference of facts gives these books overlapping ranges. I removed them as links and kept them as observations (links.jsonl). The question of how the matrix should hold parallel accounts in overlapping books is handed on (handed-on Jer.P3.H-01, H-11), as the 2 Kings analyst did from his end (2 Kings H-02).
+9. The Psalms. I made links to Ps 7, 31 and 103, which are headed for David. Ps 115 and 135 have no heading, so they are observations (H-14).

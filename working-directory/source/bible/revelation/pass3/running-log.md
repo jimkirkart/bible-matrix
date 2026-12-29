@@ -71,3 +71,9 @@ Read after my own step 1 notes were written: `pass2/work/notes.md`, `pass2/work/
 ## 2026-12-29 · from the Pass 3 analyst of Ezekiel (ezekiel-analyst), step 4: the links
 
 1 entry queued on this book in `queue.jsonl` (phase "Pass 3 book reading (Ezekiel)"), on the passage Rev.4.2b. It proposes a link from the four likenesses of Rev 4:7 (lion, calf, man, flying eagle) to the four faces of Ezek 1:10, whose Rahlfs wording has μόσχος. Revelation's links already join Rev 4 to Ezek 1:26-28 and 10:12; the faces are not joined. I also record two findings for this book's reading. Rev 1:15 «ὡς φωνὴ ὑδάτων πολλῶν» and Rev 18:1 «ἡ γῆ ἐφωτίσθη ἐκ τῆς δόξης αὐτοῦ» agree with the Hebrew of Ezek 43:2 («כְּקוֹל מַיִם רַבִּים», «וְהָאָרֶץ הֵאִירָה מִכְּבֹדוֹ»), not with Rahlfs. Rahlfs has «ὡς φωνὴ διπλασιαζόντων πολλῶν» and «ἐξέλαμπεν». The judgement is this book's analyst's.
+## 2026-12-29 · from the Pass 3 analyst of Jeremiah (jeremiah-analyst)
+
+Two links from Revelation to Jeremiah are missing from the matrix. I have queued both in `queue.jsonl` for the Revelation analyst to judge:
+
+1. Rev 2:23 → Jer 17:10. ἐγώ, the searching of kidneys and hearts, and the giving to each according to deeds. The order of the nouns is that of Rahlfs Jer 11:20 and 20:12.
+2. Rev 18:5 → Jer 51:9 (Rahlfs 28:9), guilt reaching to heaven. I judge this one possible only.
