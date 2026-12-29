@@ -122,3 +122,27 @@ The first hearers are the survivors in the land and in exile after the fall of J
 - The fathers' iniquity borne by the sons (5.7).
 - Mourning and weeping before YHWH (1.2, 16; 2.10-11, 18-19; 3.48-51).
 - Sodom (4.6) as the measure of iniquity.
+
+## Step 8: the concepts compiled, after rereading these notes
+
+I reread these notes, the running log and every record of steps 3-7 before compiling `concepts.jsonl` (23 concepts, Lam.P3.CON01-CON23). The candidates above are kept except as follows.
+
+- **Zion's reversal (what she was against what she has become)** is left out as a concept. It is the design of poems 1, 2 and 4 (the אֵיכָה contrast, Lam.P3.S04, S10) and is recorded as structure. The book does not state it as an idea of its own apart from the judgement (CON01) and the curse (CON03) that cause it.
+- **Zion personified as a woman (daughter Zion, the widow)** is left out as a concept. It is an expression (Lam.P3.E02), an image (Lam.P3.I01) and a referent (Lam.P3.R01), the manner in which the book speaks, not an idea it teaches.
+- **The suffering man** is not compiled as a concept of his own. The man is a referent (Lam.P3.R13); what he teaches is compiled as bearing the yoke in silence (CON11), hope and waiting (CON09) and YHWH the advocate (CON22).
+- **The children's suffering and the famine** are left out as concepts. They are what the book describes (Lam.P3.R21, images I26), and the book draws no teaching from them other than the curse fulfilled (CON03), which holds them.
+- **Exile and no rest among the nations** is not compiled separately. The book shows it only as the curse fulfilled (1.3, CON03) and its end (4.22, CON23).
+- Added from the later steps, by my own reading: **YHWH sovereign over evil and good** (3.37-38, CON21), **YHWH the advocate and redeemer of the wronged** (3.58-59, CON22) and **the punishment of Zion completed** (4.22, CON23).
+
+The synopses (step 6) were written before this compilation, and their `concepts_named` field was left empty, as the Psalms analyst did; the concepts are named in the synopses in the text's own terms. The council may fill the field from this file.
+
+## Checks and sources
+
+- Every Hebrew and Greek span in every record of this folder was checked by script against the cited verse of the book's own `pass3/prep/plain.md` (for Lamentations) or the far book's (for the other end): 906 spans, none failing after correction (accents and the order of combining marks normalised). Two Lamentations spans were corrected to the ketiv of the edition (5.7 אינם; 4.16 זקנים).
+- The Greek of Lamentations was read from the CCAT Rahlfs file in the source library (`ccat.sas.upenn.edu/gopher/text/religion/biblical/lxxmorph/56.Lam.mlxx`). The Rahlfs file has no lines for 3.22-24 and 3.29.
+- I did not search the Apocrypha branch or the Pseudepigrapha for the rare words of the book (נִשְׂקַד, יָעִיב, מְגִנַּת־לֵב, שֻׂכּוֹ, מִשְׁבַּתֶּהָ). For these hapax words the Greek of Rahlfs was the writing of the period consulted; the word studies should take up the later usage. Every place where a source outside the library would be needed is marked «citation needed» in its record.
+- The NT Greek in Matt 5.39 in the prep text carries variant markers (⸀) inside the words; the span I quoted was taken from a stretch without markers.
+
+## Prayer at the close of the book
+
+I prayed, in the name of Jesus and with thanksgiving, giving thanks for His word and for the work given, asking forgiveness for every error in it, and asking that He correct through others what I have wrongly recorded and use what is true for the understanding of His word.
