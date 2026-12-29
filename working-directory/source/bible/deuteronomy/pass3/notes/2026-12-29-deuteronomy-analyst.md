@@ -162,3 +162,26 @@ The Song's place in the book: Israel's whole history to its end and restoration 
 ## Commitment of step 1
 
 The first reading is complete for all 34 chapters. I read no earlier note and opened no matrix file before writing the notes above (the prep matrix file was opened only to see its format at the start, line 1-30, its book and first chapter synopsis; I record this: I saw the Pass 2 book synopsis and the synopses of chapters 1-9 in that glance, before the reading; my reading did not rest on them).
+
+## Step 8: the reread and the compilation of concepts (2026-12-29)
+
+I reread all of these notes, the running log and my records before compiling `concepts.jsonl` (47 concepts). Each concept rests on my own reading; none is taken from an earlier analyst's notes without my reading confirming it.
+
+Ideas from the list of candidates that I no longer hold as separate concepts, and why:
+
+- "The latter days" (4:30; 31:29): a time phrase within the foretelling of exile and return, not an idea of its own; kept inside Deut.concept.21.
+- "The iron furnace / house of slaves" and "the strong hand and outstretched arm": images and fixed wording of the redemption, recorded as images and expressions; the idea is Deut.concept.12.
+- "Days lengthened on the land" and "rest in the land": the fruit of obedience in the land; kept inside Deut.concept.5.
+- "Eat, be satisfied and bless / forget": the occasion of remembering or forgetting; kept inside Deut.concept.11.
+- "YHWH's incomparability": the same idea as the one God, as the book joins them (3:24; 4:34-35; 33:26); kept inside Deut.concept.1.
+- "The today": the book's way of joining each generation to the covenant; kept inside Deut.concept.7.
+- "The holiness of the camp, YHWH walking in its midst": kept inside Deut.concept.6.
+- "The wilderness provision": kept with the testing in Deut.concept.20, as the book joins them (8:2-4, 15-16).
+- "Two or three witnesses": a rule within justice; kept inside Deut.concept.32.
+- "Moses' exclusion": kept inside Deut.concept.34 (the mediator who bears the people's judgement).
+- "Sons of YHWH": kept with the father's discipline in Deut.concept.19.
+- "Do not fear": the command that answers YHWH's going before; kept inside Deut.concept.13.
+- "YHWH the faithful and merciful God" (7:9; 4:31): recorded as titles (titles.jsonl); the idea is carried by the covenant (Deut.concept.7) and by exile and return (Deut.concept.21), and I do not hold it as a separate concept of this book.
+- "The order of the code following the ten words": a structural proposal from outside (Kaufman, citation needed), not a concept; recorded in structure and handed on (Deut.ho.25).
+
+At the close of the book I prayed, in the name of Jesus and with thanksgiving, that what I have recorded of Moses' words be true to what YHWH spoke through him, that every error in it be found and corrected, and that the work serve the understanding of his word.
