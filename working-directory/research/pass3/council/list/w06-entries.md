@@ -612,282 +612,284 @@ How to read these entries:
 
 ### U0383. Telling YHWH's acts to the generations
 
-- **Name**: «עָלֶיהָ לִבְנֵיכֶם סַפֵּרוּ וּבְנֵיכֶם לִבְנֵיהֶם וּבְנֵיהֶם לְדוֹר אַחֵר» (Joel 1:3).
-- **Description**: The command to recount YHWH's acts, here his judgment on his land, from generation to generation, measured against the days of the fathers and the generations to come, so that his people know him.
-- **Original terms**: sapperu (recount); livnekhem ... uvnehem ledor ʾaḥer (to your children ... and their children to another generation); bime ʾavotekhem (in the days of your fathers); shene dor wador (the years of generation after generation); ledor wador (to all generations).
-- **Includes and excludes**: Includes Joel 1:2-3; 2:2; 4:20, taking up Exod 10:2, 6, with Deut 6:20-25 and Ps 78:3-6. Excludes telling as mere history: the telling has the purpose of knowing YHWH (g04.54, now in U0039 YHWH dwelling in the midst of his people).
-- **Belongs to**: none established.
-- **Contains**: none.
-- **Books**: Joel.
-- **Merged records**: Joel.P3.concept.17 (g04.57).
-- **Open disagreements**:
-  1. With U0054 (g02.E070, Knowing YHWH by his acts, and recounting them). g04 judged them the same idea: Joel 1:3; Exod 10:2 «וּלְמַעַן תְּסַפֵּר בְּאָזְנֵי בִנְךָ וּבֶן־בִּנְךָ ... וִידַעְתֶּם כִּי־אֲנִי יְהוָה»; Judg 2:10 «וַיָּקָם דּוֹר אַחֵר אַחֲרֵיהֶם אֲשֶׁר לֹא־יָדְעוּ אֶת־יְהוָה וְגַם אֶת־הַמַּעֲשֶׂה», within E070; Ps 78:4 «לְדוֹר אַחֲרוֹן מְסַפְּרִים תְּהִלּוֹת יְהוָה»: both are YHWH's acts recounted to the next generation so that it knows him, and the generation that does not know; Judg 2:10's «דּוֹר אַחֵר» is Joel 1:3's phrase; g04 notes that E070's centre is knowing YHWH by his acts, the recounting being its means, and that g02 may judge E070 broader. g02 judged them related but distinct: its entry includes the recounting (Judg 5:11; 6:13) and the passing of knowledge to the children (Josh 4:22-24), but is defined by the knowing.
+1. **Name**: «עָלֶיהָ לִבְנֵיכֶם סַפֵּרוּ וּבְנֵיכֶם לִבְנֵיהֶם וּבְנֵיהֶם לְדוֹר אַחֵר» (Joel 1:3).
+2. **Description**: The command to recount YHWH's acts, here his judgment on his land, from generation to generation, measured against the days of the fathers and the generations to come, so that his people know him.
+3. **Original terms**: sapperu (recount); livnekhem ... uvnehem ledor ʾaḥer (to your children ... and their children to another generation); bime ʾavotekhem (in the days of your fathers); shene dor wador (the years of generation after generation); ledor wador (to all generations).
+4. **Includes and excludes**: Includes Joel 1:2-3; 2:2; 4:20, taking up Exod 10:2, 6, with Deut 6:20-25 and Ps 78:3-6. Excludes telling as mere history: the telling has the purpose of knowing YHWH (g04.54, now in U0039 YHWH dwelling in the midst of his people).
+5. **Belongs to**: None.
+6. **Contains**: None.
+7. **Books**: Joel.
+8. **Merged records**: Joel.P3.concept.17 (g04.57).
+9. **Open disagreements**:
+   1. With U0054 (g02.E070, Knowing YHWH by his acts, and recounting them). g04 judged them the same idea: Joel 1:3; Exod 10:2 «וּלְמַעַן תְּסַפֵּר בְּאָזְנֵי בִנְךָ וּבֶן־בִּנְךָ ... וִידַעְתֶּם כִּי־אֲנִי יְהוָה»; Judg 2:10 «וַיָּקָם דּוֹר אַחֵר אַחֲרֵיהֶם אֲשֶׁר לֹא־יָדְעוּ אֶת־יְהוָה וְגַם אֶת־הַמַּעֲשֶׂה», within E070; Ps 78:4 «לְדוֹר אַחֲרוֹן מְסַפְּרִים תְּהִלּוֹת יְהוָה»: both are YHWH's acts recounted to the next generation so that it knows him, and the generation that does not know; Judg 2:10's «דּוֹר אַחֵר» is Joel 1:3's phrase; g04 notes that E070's centre is knowing YHWH by his acts, the recounting being its means, and that g02 may judge E070 broader. g02 judged them related but distinct: its entry includes the recounting (Judg 5:11; 6:13) and the passing of knowledge to the children (Josh 4:22-24), but is defined by the knowing.
 
 ### U0384. The appointed time and the end
 
-- **Name**: «כִּי עוֹד חָזוֹן לַמּוֹעֵד וְיָפֵחַ לַקֵּץ וְלֹא יְכַזֵּב» (Hab 2:3); «כִּי לְמוֹעֵד קֵץ» (Dan 8:19).
-- **Description**: The word YHWH gives a prophet to see belongs to a time he has fixed and hastens to its end without fail; and the course of history runs to an end God has set, the time of the end, the appointed time, until the indignation is complete.
-- **Original terms**: ḥazon (vision); moʿed (appointed time); qets (end); weloʾ yekhazzev (and it will not lie); leʿet-qets (for the time of the end); ki-ʿod qets lammoʿed (for the end is yet for the appointed time); ʿad-kalah zaʿam (until the indignation is complete); kalah weneḥeratsah (a full end, and decreed).
-- **Includes and excludes**: Includes the vision written plainly and fixed to its time (Hab 2:2-3) and the refrain of the Hebrew visions with its numbered spans (Dan 7:25; 8:14, 17, 19; 9:24-27; 10:14; 11:27, 35-36; 12:4, 7, 9, 11-13). Excludes dreams or human foresight, a word without a fixed time, and a calendar date of the end, which the book does not give.
-- **Belongs to**: none established.
-- **Contains**: none.
-- **Books**: Habakkuk, Daniel.
-- **Merged records**: Hab.P3.concept.3, Dan.P3.concept.10 (g04.58).
-- **Open disagreements**:
-  1. (g04.58) Whether the two records are one concept. For: the Habakkuk record says "Daniel takes up the appointed time of the end" (Dan 8:19; 10:14; 11:27, 35), and the Daniel record holds links to Hab 2:3 (Dan.8.18a>L1 and others) and says the refrain uses Habakkuk's words. Against: Habakkuk's concept is the vision given and fixed to its time, Daniel's the end set for the course of history; a reviewer may prefer Habakkuk's beneath Daniel's or the reverse.
-  2. (g04.58) Overlap with waiting for YHWH (g04.37, now in U0102 Waiting and hoping for YHWH), which the Habakkuk record names as related, is recorded, not decided.
+1. **Name**: «כִּי עוֹד חָזוֹן לַמּוֹעֵד וְיָפֵחַ לַקֵּץ וְלֹא יְכַזֵּב» (Hab 2:3); «כִּי לְמוֹעֵד קֵץ» (Dan 8:19).
+2. **Description**: The word YHWH gives a prophet to see belongs to a time he has fixed and hastens to its end without fail; and the course of history runs to an end God has set, the time of the end, the appointed time, until the indignation is complete.
+3. **Original terms**: ḥazon (vision); moʿed (appointed time); qets (end); weloʾ yekhazzev (and it will not lie); leʿet-qets (for the time of the end); ki-ʿod qets lammoʿed (for the end is yet for the appointed time); ʿad-kalah zaʿam (until the indignation is complete); kalah weneḥeratsah (a full end, and decreed).
+4. **Includes and excludes**: Includes the vision written plainly and fixed to its time (Hab 2:2-3) and the refrain of the Hebrew visions with its numbered spans (Dan 7:25; 8:14, 17, 19; 9:24-27; 10:14; 11:27, 35-36; 12:4, 7, 9, 11-13). Excludes dreams or human foresight, a word without a fixed time, and a calendar date of the end, which the book does not give.
+5. **Belongs to**: None.
+6. **Contains**: None.
+7. **Books**: Habakkuk, Daniel.
+8. **Merged records**: Hab.P3.concept.3, Dan.P3.concept.10 (g04.58).
+9. **Open disagreements**:
+   1. (g04.58) Whether the two records are one concept. For: the Habakkuk record says "Daniel takes up the appointed time of the end" (Dan 8:19; 10:14; 11:27, 35), and the Daniel record holds links to Hab 2:3 (Dan.8.18a>L1 and others) and says the refrain uses Habakkuk's words. Against: Habakkuk's concept is the vision given and fixed to its time, Daniel's the end set for the course of history; a reviewer may prefer Habakkuk's beneath Daniel's or the reverse.
+   2. (g04.58) Overlap with waiting for YHWH (g04.37, now in U0102 Waiting and hoping for YHWH), which the Habakkuk record names as related, is recorded, not decided.
 
 ### U0385. The earth filled with the knowledge of YHWH's glory
 
-- **Name**: «כִּי תִּמָּלֵא הָאָרֶץ לָדַעַת אֶת־כְּבוֹד יְהוָה כַּמַּיִם יְכַסּוּ עַל־יָם» (Hab 2:14).
-- **Description**: The end toward which YHWH brings history: the whole earth full of the knowledge of his glory as the waters cover the sea, shown already in the theophany in which his praise fills the earth.
-- **Original terms**: timmaleʾ haʾarets (the earth will be filled); ladaʿat ʾet-kevod YHWH (with the knowledge of the glory of YHWH); tehillato maleʾah haʾarets (his praise filled the earth, 3:3).
-- **Includes and excludes**: Includes Hab 2:14; 3:3, with Isa 11:9 and Num 14:21 as linked, and Isa 6:3 and Ps 72:19 named for the council. Excludes the glory of the conqueror, turned to shame (2:16).
-- **Belongs to**: none established.
-- **Contains**: none.
-- **Books**: Habakkuk.
-- **Merged records**: Hab.P3.concept.9 (g04.60).
-- **Open disagreements**:
-  1. (g04.60) Isa 11:9, which the Habakkuk record links, is included in no Isaiah record of g04's set except as a passage of the king of David's line (g04.38, now in U0096 YHWH's anointed king, whom he calls "my son", for Isa 11:1-10); no Isaiah record names the concept, so the entry stands with Habakkuk's record alone.
+1. **Name**: «כִּי תִּמָּלֵא הָאָרֶץ לָדַעַת אֶת־כְּבוֹד יְהוָה כַּמַּיִם יְכַסּוּ עַל־יָם» (Hab 2:14).
+2. **Description**: The end toward which YHWH brings history: the whole earth full of the knowledge of his glory as the waters cover the sea, shown already in the theophany in which his praise fills the earth.
+3. **Original terms**: timmaleʾ haʾarets (the earth will be filled); ladaʿat ʾet-kevod YHWH (with the knowledge of the glory of YHWH); tehillato maleʾah haʾarets (his praise filled the earth, 3:3).
+4. **Includes and excludes**: Includes Hab 2:14; 3:3, with Isa 11:9 and Num 14:21 as linked, and Isa 6:3 and Ps 72:19 named for the council. Excludes the glory of the conqueror, turned to shame (2:16).
+5. **Belongs to**: None.
+6. **Contains**: None.
+7. **Books**: Habakkuk.
+8. **Merged records**: Hab.P3.concept.9 (g04.60).
+9. **Open disagreements**:
+   1. (g04.60) Isa 11:9, which the Habakkuk record links, is included in no Isaiah record of g04's set except as a passage of the king of David's line (g04.38, now in U0096 YHWH's anointed king, whom he calls "my son", for Isa 11:1-10); no Isaiah record names the concept, so the entry stands with Habakkuk's record alone.
 
 ### U0386. The cry of the righteous: how long and why
 
-- **Name**: «עַד־אָנָה יְהוָה שִׁוַּעְתִּי וְלֹא תִשְׁמָע» (Hab 1:2); «לָמָּה תַרְאֵנִי אָוֶן» (Hab 1:3).
-- **Description**: The complaint brought to YHWH by one who trusts him, asking how long and why he allows evil, and waiting for his answer.
-- **Original terms**: ʿad-ʾanah (how long); lammah (why); shiwwaʿti (I cried for help); tokhaḥti (my complaint, reproof, 2:1).
-- **Includes and excludes**: Includes Hab 1:2-4, 12-17; 2:1, with Job 19:7 (possible link), Ps 13:2-3 and Ps 77:8-10. Excludes accusation without address to God, and despair.
-- **Belongs to**: none established.
-- **Contains**: none.
-- **Books**: Habakkuk.
-- **Merged records**: Hab.P3.concept.14 (g04.61).
-- **Open disagreements**: None recorded.
+1. **Name**: «עַד־אָנָה יְהוָה שִׁוַּעְתִּי וְלֹא תִשְׁמָע» (Hab 1:2); «לָמָּה תַרְאֵנִי אָוֶן» (Hab 1:3).
+2. **Description**: The complaint brought to YHWH by one who trusts him, asking how long and why he allows evil, and waiting for his answer.
+3. **Original terms**: ʿad-ʾanah (how long); lammah (why); shiwwaʿti (I cried for help); tokhaḥti (my complaint, reproof, 2:1).
+4. **Includes and excludes**: Includes Hab 1:2-4, 12-17; 2:1, with Job 19:7 (possible link), Ps 13:2-3 and Ps 77:8-10. Excludes accusation without address to God, and despair.
+5. **Belongs to**: None.
+6. **Contains**: None.
+7. **Books**: Habakkuk.
+8. **Merged records**: Hab.P3.concept.14 (g04.61).
+9. **Open disagreements**: None recorded.
 
 ### U0387. YHWH in his holy temple: silence before him
 
-- **Name**: «וַיהוָה בְּהֵיכַל קָדְשׁוֹ הַס מִפָּנָיו כָּל־הָאָרֶץ» (Hab 2:20).
-- **Description**: YHWH present in his holy temple, ruling and about to judge, before whom the whole earth is to be silent in awe.
-- **Original terms**: hekhal qodsho (his holy temple); has mippanaw kol-haʾarets (be silent before him, all the earth).
-- **Includes and excludes**: Includes Hab 2:20, with Ps 11:4, and Zeph 1:7 and Zech 2:17 as later. Excludes the temple as a building described for itself.
-- **Belongs to**: none established.
-- **Contains**: none.
-- **Books**: Habakkuk.
-- **Merged records**: Hab.P3.concept.17 (g04.62).
-- **Open disagreements**:
-  1. (g04.62) Whether it belongs to the holiness of YHWH (g04.28, now in U0064 Holiness), with which the Habakkuk record relates it, and whether Zephaniah's «הַס מִפְּנֵי אֲדֹנָי יְהוִה» (Zeph 1:7), which falls within the day of YHWH (g04.47, U0268), is the same idea. No record merges them; g04 records them as related.
+1. **Name**: «וַיהוָה בְּהֵיכַל קָדְשׁוֹ הַס מִפָּנָיו כָּל־הָאָרֶץ» (Hab 2:20).
+2. **Description**: YHWH present in his holy temple, ruling and about to judge, before whom the whole earth is to be silent in awe.
+3. **Original terms**: hekhal qodsho (his holy temple); has mippanaw kol-haʾarets (let all the earth keep silence before him).
+4. **Includes and excludes**: Includes Hab 2:20, with Ps 11:4, and Zeph 1:7 and Zech 2:17 as later. Excludes the temple as a building described for itself.
+5. **Belongs to**: None.
+6. **Contains**: None.
+7. **Books**: Habakkuk.
+8. **Merged records**: Hab.P3.concept.17 (g04.62).
+9. **Open disagreements**:
+   1. (g04.62) Whether it belongs to the holiness of YHWH (g04.28, now in U0064 Holiness), with which the Habakkuk record relates it, and whether Zephaniah's «הַס מִפְּנֵי אֲדֹנָי יְהוִה» (Zeph 1:7), which falls within the day of YHWH (g04.47, U0268), is the same idea. No record merges them; g04 records them as related.
 
 ### U0388. Undivided allegiance: rival worship cut off
 
-- **Name**: «וְהִכְרַתִּי מִן־הַמָּקוֹם הַזֶּה אֶת־שְׁאָר הַבַּעַל» (Zeph 1:4); «הַנִּשְׁבָּעִים לַיהוָה וְהַנִּשְׁבָּעִים בְּמַלְכָּם» (Zeph 1:5).
-- **Description**: YHWH claims all worship and oath for himself: he cuts off the remnant of Baal, the idol-priests, the worship of the host of heaven and the divided oath, and makes lean all the gods of the earth, so that the nations bow to him.
-- **Original terms**: sheʾar habbaʿal (the remnant of Baal); hakkemarim (the idol-priests); hammishtaḥawim ... litsva hashshamayim (those who bow ... to the host of heaven); hannishbaʿim laYHWH wehannishbaʿim bemalkam (those who swear to YHWH and swear by Malkam); kol-ʾelohe haʾarets (all the gods of the earth, 2:11).
-- **Includes and excludes**: Includes Zeph 1:4-6; 2:11, turning from Judah bowing to the host of heaven to the nations bowing to YHWH, with Deut 4:19; 6:13-14, 1 Kgs 18:21 and 2 Kgs 23:5, 13. Excludes foreign customs not tied to worship (left open at 1:8).
-- **Belongs to**: none established.
-- **Contains**: U0317 YHWH's jealousy as fire that consumes the earth (g04.63, by its g04.02.2: the Zephaniah record places its concept 2 within this one; g04 wrote it in full under g04.02, now U0162 YHWH a jealous God, a consuming fire).
-- **Books**: Zephaniah.
-- **Merged records**: Zeph.P3.concept.5 (g04.63).
-- **Open disagreements**:
-  1. (g04.63, with g04.36.1) Whether it is the same idea as Micah's purge of false trusts (U0356). For: the same act of cutting off from YHWH's people what they serve beside him («וְהִכְרַתִּי», Zeph 1:4; Mic 5:9-12). Against: the Zephaniah record speaks of worship and oath, the Micah record of every false trust, horses and fortresses included; g04 kept them apart.
-  2. (g04.63) Related to YHWH alone is God (g04.30, now in U0125 YHWH is one: YHWH is God, and there is none beside him); no record merges them.
-  3. With U0401 (G05-009, YHWH or Baal: "If YHWH is God, go after him"). g04 judged them the same idea: Zeph 1:4-5 and 1 Kgs 18:21 «עַד־מָתַי אַתֶּם פֹּסְחִים עַל־שְׁתֵּי הַסְּעִפִּים אִם־יְהוָה הָאֱלֹהִים לְכוּ אַחֲרָיו וְאִם־הַבַּעַל לְכוּ אַחֲרָיו», named in g04.63, are both the divided allegiance between YHWH and Baal, which YHWH does not allow; g04 notes that G05-009 is framed as the choice at Carmel with the fire as its answer, g04.63 as YHWH's cutting off of rival worship and the nations' bowing. g05 judged them related but distinct: divided worship is shared (Zeph 1:4-5 beside 1 Kgs 18:21), but g04.63 is YHWH's claim to all worship and his cutting off of rivals, G05-009 the people's choice at Carmel; near, not one.
-  4. With U0077 (g02.E073, Serving YHWH alone; forsaking him to serve other gods). g04 judged them the same idea: Josh 24:15 «בַּחֲרוּ לָכֶם הַיּוֹם אֶת־מִי תַעֲבֹדוּן ... וְאָנֹכִי וּבֵיתִי נַעֲבֹד אֶת־יְהוָה», Judg 2:13 and Deut 6:13-14 «וּבִשְׁמוֹ תִּשָּׁבֵעַ לֹא תֵלְכוּן אַחֲרֵי אֱלֹהִים אֲחֵרִים», named in g04.63 for the oath of Zeph 1:5: service and oath belong to YHWH alone, and the forsaking of him for Baal is cut off; E073 adds the inability of the gods to save, g04.63 the nations bowing to YHWH (Zeph 2:11). g02: not judged.
-  5. With U0078 (G05-069, The fear of YHWH). One-sided and not listed in the batch file. g05 judged them the same idea: 2 Kgs 17:33 «אֶת־יְהוָה הָיוּ יְרֵאִים וְאֶת־אֱלֹהֵיהֶם הָיוּ עֹבְדִים»; 17:41, against Zeph 1:5 «הַנִּשְׁבָּעִים לַיהוָה וְהַנִּשְׁבָּעִים בְּמַלְכָּם» and g04.63's claim of all worship and oath for YHWH, with Deut 6:13-14 and 1 Kgs 18:21: the divided worship that YHWH refuses, and his claim to be feared and worshipped alone. g05's doubt: g04.63 also holds the nations bowing to YHWH (Zeph 2:11), which G05-069 does not, and 1 Kgs 18:21 is in G05-009 (YHWH or Baal), which may be nearer g04.63. The g04 member did not judge the pair.
+1. **Name**: «וְהִכְרַתִּי מִן־הַמָּקוֹם הַזֶּה אֶת־שְׁאָר הַבַּעַל» (Zeph 1:4); «הַנִּשְׁבָּעִים לַיהוָה וְהַנִּשְׁבָּעִים בְּמַלְכָּם» (Zeph 1:5).
+2. **Description**: YHWH claims all worship and oath for himself: he cuts off the remnant of Baal, the idol-priests, the worship of the host of heaven and the divided oath, and makes lean all the gods of the earth, so that the nations bow to him.
+3. **Original terms**: sheʾar habbaʿal (the remnant of Baal); hakkemarim (the idol-priests); hammishtaḥawim ... litsva hashshamayim (those who bow ... to the host of heaven); hannishbaʿim laYHWH wehannishbaʿim bemalkam (those who swear to YHWH and swear by Malkam); kol-ʾelohe haʾarets (all the gods of the earth, 2:11).
+4. **Includes and excludes**: Includes Zeph 1:4-6; 2:11, turning from Judah bowing to the host of heaven to the nations bowing to YHWH, with Deut 4:19; 6:13-14, 1 Kgs 18:21 and 2 Kgs 23:5, 13. Excludes foreign customs not tied to worship (left open at 1:8).
+5. **Belongs to**: None.
+6. **Contains**: U0317 YHWH's jealousy as fire that consumes the earth [recorded: g04.63].
+7. **Books**: Zephaniah.
+8. **Merged records**: Zeph.P3.concept.5 (g04.63).
+9. **Open disagreements**:
+   1. (g04.63, with g04.36.1) Whether it is the same idea as Micah's purge of false trusts (U0356). For: the same act of cutting off from YHWH's people what they serve beside him («וְהִכְרַתִּי», Zeph 1:4; Mic 5:9-12). Against: the Zephaniah record speaks of worship and oath, the Micah record of every false trust, horses and fortresses included; g04 kept them apart.
+   2. (g04.63) Related to YHWH alone is God (g04.30, now in U0125 YHWH is one: YHWH is God, and there is none beside him); no record merges them.
+   3. With U0401 (G05-009, YHWH or Baal: "If YHWH is God, go after him"). g04 judged them the same idea: Zeph 1:4-5 and 1 Kgs 18:21 «עַד־מָתַי אַתֶּם פֹּסְחִים עַל־שְׁתֵּי הַסְּעִפִּים אִם־יְהוָה הָאֱלֹהִים לְכוּ אַחֲרָיו וְאִם־הַבַּעַל לְכוּ אַחֲרָיו», named in g04.63, are both the divided allegiance between YHWH and Baal, which YHWH does not allow; g04 notes that G05-009 is framed as the choice at Carmel with the fire as its answer, g04.63 as YHWH's cutting off of rival worship and the nations' bowing. g05 judged them related but distinct: divided worship is shared (Zeph 1:4-5 beside 1 Kgs 18:21), but g04.63 is YHWH's claim to all worship and his cutting off of rivals, G05-009 the people's choice at Carmel; near, not one.
+   4. With U0077 (g02.E073, Serving YHWH alone; forsaking him to serve other gods). g04 judged them the same idea: Josh 24:15 «בַּחֲרוּ לָכֶם הַיּוֹם אֶת־מִי תַעֲבֹדוּן ... וְאָנֹכִי וּבֵיתִי נַעֲבֹד אֶת־יְהוָה», Judg 2:13 and Deut 6:13-14 «וּבִשְׁמוֹ תִּשָּׁבֵעַ לֹא תֵלְכוּן אַחֲרֵי אֱלֹהִים אֲחֵרִים», named in g04.63 for the oath of Zeph 1:5: service and oath belong to YHWH alone, and the forsaking of him for Baal is cut off; E073 adds the inability of the gods to save, g04.63 the nations bowing to YHWH (Zeph 2:11). g02: not judged.
+   5. With U0078 (G05-069, The fear of YHWH). One-sided and not listed in the batch file; judged by that member only. g05 judged them the same idea: 2 Kgs 17:33 «אֶת־יְהוָה הָיוּ יְרֵאִים וְאֶת־אֱלֹהֵיהֶם הָיוּ עֹבְדִים»; 17:41, against Zeph 1:5 «הַנִּשְׁבָּעִים לַיהוָה וְהַנִּשְׁבָּעִים בְּמַלְכָּם» and g04.63's claim of all worship and oath for YHWH, with Deut 6:13-14 and 1 Kgs 18:21: the divided worship that YHWH refuses, and his claim to be feared and worshipped alone. g05's doubt: g04.63 also holds the nations bowing to YHWH (Zeph 2:11), which G05-069 does not, and 1 Kgs 18:21 is in G05-009 (YHWH or Baal), which may be nearer g04.63. The g04 member did not judge the pair.
+   6. Writer's note on Contains: g04.63 names g04.02.2 (U0317) as written in full under g04.02 (U0162 YHWH a jealous God, a consuming fire); U0162 is named there only as the place where U0317 is written.
 
 ### U0389. The everlasting kingdom
 
-- **Name**: «מַלְכוּ דִּי לְעָלְמִין לָא תִתְחַבַּל» (Dan 2:44); «מַלְכוּתֵהּ מַלְכוּת עָלַם» (Dan 3:33; 7:27).
-- **Description**: The kingdom of God, which will never be destroyed or left to another people, confessed by the kings as his, and given in the vision to one like a son of man and to the holy ones and the people of the holy ones of the Most High.
-- **Original terms**: (Aramaic) malkhu di leʿalmin laʾ titḥabbal (a kingdom that will never be destroyed); malkhuteh malkhut ʿalam (his kingdom is an everlasting kingdom); shalṭaneh shalṭan ʿalam (his dominion is an everlasting dominion); kevar ʾenash (one like a son of man, 7:13); qaddishe ʿelyonin (the holy ones of the Most High).
-- **Includes and excludes**: Includes Dan 2:44; 3:33; 4:31; 6:27; 7:14, 18, 22, 27, with Jer 10:10. Excludes the kingdoms of the image and the beasts, which pass, and the court's "live for ever" to the king.
-- **Belongs to**: none established.
-- **Contains**: none.
-- **Books**: Daniel.
-- **Merged records**: Dan.P3.concept.2 (g04.67).
-- **Open disagreements**:
-  1. (g04.67) Whether it belongs with YHWH King of Israel (g04.27, U0342), whose Micah record has YHWH reign on Mount Zion «מֵעַתָּה וְעַד־עוֹלָם» (Mic 4:7), and with the king of David's line (g04.38, U0096), whose Isaiah record has the reign without end (Isa 9:6). No record joins them; the relation of the one like a son of man to the king of David's line is not stated by any record of g04's set and is not decided.
-  2. With U0473 (g08.E131, The final shaking and the kingdom that cannot be shaken). g04 judged them the same idea: Heb 12:28 «βασιλείαν ἀσάλευτον παραλαμβάνοντες» and Dan 7:18 «וִיקַבְּלוּן מַלְכוּתָא קַדִּישֵׁי עֶלְיוֹנִין וְיַחְסְנוּן מַלְכוּתָא עַד־עָלְמָא», whose Greek in both versions (CCAT lxxmorph, Daniel OG and Theodotion) has the holy ones receive the kingdom with the same verb παραλαμβάνω, and Dan 2:44, after the kingdoms that pass: a kingdom that does not pass, received by God's people when what is made is removed; g04 notes that Hebrews does not cite Daniel and that E131's centre includes the final shaking of heaven and earth (Hag 2:6). g08 judged them related but distinct: a kingdom of God that cannot be destroyed or shaken, received (παραλαμβάνω) by his holy people, is in both, but g04.67 does not have the shaking of heaven and earth, the first part of g08.E131; g08 notes that the wording of Heb 12:28 and Dan 7:18 LXX is close and the director may judge the kingdom part of its entry one idea with g04.67.
-  3. With U0093 (g03 31, the kingship is YHWH's, «וְהָיְתָה לַיהוָה הַמְּלוּכָה»). g04 judged them the same idea: Obad 21, from Ps 22:29 «כִּי לַיהוָה הַמְּלוּכָה וּמֹשֵׁל בַּגּוֹיִם», with Dan 2:44 and 7:27: both are the kingship that is YHWH's at the close, after the judgement of the nations; g04 notes that Obadiah does not say "for ever" and does not give the kingdom to a people of holy ones. g03 judged them related but distinct: both end in YHWH's kingdom after judgment on the nations, but g04.67 is the kingdom given to the son of man and the holy ones.
-  4. With U0548 (The kingdom of God), four entries:
-     - g07.E57 (The kingdom of God). g04 judged g04.67 narrower: Luke 1:33 «καὶ τῆς βασιλείας αὐτοῦ οὐκ ἔσται τέλος» with Dan 7:14 «וּמַלְכוּתֵהּ דִּי־לָא תִתְחַבַּל»; Luke 12:32 «εὐδόκησεν ὁ πατὴρ ὑμῶν δοῦναι ὑμῖν τὴν βασιλείαν» with Dan 7:27 «יְהִיבַת לְעַם קַדִּישֵׁי עֶלְיוֹנִין»; E57 holds the kingdom without end and the kingdom given to the disciples, with its present working and its coming; g04 notes that Daniel's kingdom is given in a vision of the end and is not said to come near in a ministry, that Luke 1:33 joins it to David's throne, which Daniel does not, and that the kingdom given to one like a son of man is read of Jesus only in the New Testament. g07 judged them related but distinct: Dan 7:14 is near Luke 1:33, but g04.67 is the everlasting kingdom of Daniel, g07.E57 the kingdom proclaimed by Jesus; a director could judge them one idea.
-     - g11.042 (The kingdom of God). g04 judged g04.67 narrower: Mark 1:15 «Πεπλήρωται ὁ καιρὸς καὶ ἤγγικεν ἡ βασιλεία τοῦ θεοῦ» and Dan 7:22 «וְזִמְנָא מְטָה וּמַלְכוּתָא הֶחֱסִנוּ קַדִּישִׁין», the time come and the kingdom possessed; g11.042 holds God's reign proclaimed near, growing and to be seen come with power; the likeness of Mark 1:15 and Dan 7:22 is of wording, not a citation. g11 judged them related but distinct: Daniel's is the kingdom that ends the world's kingdoms (2:44; 7:14), Mark's the reign proclaimed and entered (1:15; 9:1); the director may form a broad concept of the kingdom of God of which these are forms.
-     - g10 E99 (The kingdom of heaven: God's rule come near). g04 judged g04.67 narrower: Dan 2:44 «יְקִים אֱלָהּ שְׁמַיָּא מַלְכוּ» and E99's kingdom of heaven come near (Matt 4:17), taken from those who do not yield its fruits and given to a nation that does, as Dan 2:44 says the kingdom will not be left to another people; E99 does not cite Daniel. g10 judged them related but distinct: both are God's kingdom given to a people (Dan 2:44; 7:14, 27; Matt 21:43; 28:18 «ἐδόθη μοι πᾶσα ἐξουσία», near Dan 7:14 LXX «ἐδόθη αὐτῷ ἐξουσία»), but g04.67 is the everlasting kingdom given to the son of man and the holy ones; in g10's file the Son of Man of Dan 7 is E110 (U0828), and Matt 21:43 does not cite Daniel.
-     - g09 24 (The kingdom of God and of Christ). g04 judged g04.67 narrower: 1 Cor 15:24 «τὴν βασιλείαν τῷ θεῷ καὶ πατρί», the kingdom handed over at the end; g09 24 holds the reign of God that the unrighteous and flesh and blood do not inherit and the eternal kingdom of Christ; Dan 7:18 «וְיַחְסְנוּן מַלְכוּתָא עַד־עָלְמָא» is the inheriting g09 24 speaks of; g09 24 makes the kingdom Christ's, Daniel gives it to one like a son of man and to the holy ones. g09 judged them the same idea: both are God's everlasting kingdom, given to his holy ones (Dan 2:44; 7:18, 27; 2 Pet 1:11 «τὴν αἰώνιον βασιλείαν τοῦ κυρίου ἡμῶν καὶ σωτῆρος Ἰησοῦ Χριστοῦ»; 1 Thess 2:12); g09 notes that its records do not take up Daniel, so the join rests on the wording only.
-  5. With U0093 (G05-065, YHWH King, enthroned for ever with the host of heaven). One-sided and not listed in the batch file. g05 judged them the same idea: Lam 5:19 «כִּסְאֲךָ לְדֹר וָדוֹר», said when Zion's throne has fallen, against Dan 3:33 «מַלְכוּתֵהּ מַלְכוּת עָלַם וְשָׁלְטָנֵהּ עִם־דָּר וְדָר» and 2:44, and Jer 10:10 (held in G05-064): God's kingship that lasts from generation to generation while earthly kingdoms fall. g05's doubt: g04.67 also holds the kingdom given to one like a son of man and to the holy ones (Dan 7), which G05-065 does not, and the council may judge G05-065 narrower. The g04 member did not judge the pair.
-  6. With U0093 (g01-094, YHWH reigns: the kingship of YHWH). One-sided and not listed in the batch file. g01 judged them the same idea: Dan 3:33; 4:31 (g04.67) is Ps 145:13 «מַלְכוּתְךָ מַלְכוּת כָּל־עֹלָמִים וּמֶמְשֶׁלְתְּךָ בְּכָל־דּוֹר וָדוֹר» (g01-094) in Aramaic, God's kingdom without end. g01's doubt: g04.67 also holds the kingdom given to one like a son of man and to the saints (Dan 7:14, 27), which g01-094 does not, and the g04 member may judge g01-094 one strand of g04.67. The g04 member did not judge the pair.
+1. **Name**: «מַלְכוּ דִּי לְעָלְמִין לָא תִתְחַבַּל» (Dan 2:44); «מַלְכוּתֵהּ מַלְכוּת עָלַם» (Dan 3:33; 7:27).
+2. **Description**: The kingdom of God, which shall never be destroyed nor left to another people, confessed by the kings as his, and given in the vision to one like a son of man and to the holy ones and the people of the holy ones of the Most High.
+3. **Original terms**: (Aramaic) malkhu di leʿalmin laʾ titḥabbal (a kingdom which shall never be destroyed); malkhuteh malkhut ʿalam (his kingdom is an everlasting kingdom); shalṭaneh shalṭan ʿalam (his dominion is an everlasting dominion); kevar ʾenash (one like a son of man, 7:13); qaddishe ʿelyonin (the holy ones of the Most High).
+4. **Includes and excludes**: Includes Dan 2:44; 3:33; 4:31; 6:27; 7:14, 18, 22, 27, with Jer 10:10. Excludes the kingdoms of the image and the beasts, which pass, and the court's "live for ever" to the king.
+5. **Belongs to**: U0548 The kingdom of God [disputed: g04.67 with g09 24].
+6. **Contains**: None.
+7. **Books**: Daniel.
+8. **Merged records**: Dan.P3.concept.2 (g04.67).
+9. **Open disagreements**:
+   1. (g04.67) Whether it belongs with YHWH King of Israel (g04.27, U0342), whose Micah record has YHWH reign on Mount Zion «מֵעַתָּה וְעַד־עוֹלָם» (Mic 4:7), and with the king of David's line (g04.38, U0096), whose Isaiah record has the reign without end (Isa 9:6). No record joins them; the relation of the one like a son of man to the king of David's line is not stated by any record of g04's set and is not decided.
+   2. With U0473 (g08.E131, The final shaking and the kingdom that cannot be shaken). g04 judged them the same idea: Heb 12:28 «βασιλείαν ἀσάλευτον παραλαμβάνοντες» and Dan 7:18 «וִיקַבְּלוּן מַלְכוּתָא קַדִּישֵׁי עֶלְיוֹנִין וְיַחְסְנוּן מַלְכוּתָא עַד־עָלְמָא», whose Greek in both versions (CCAT lxxmorph, Daniel OG and Theodotion) has the holy ones receive the kingdom with the same verb παραλαμβάνω, and Dan 2:44, after the kingdoms that pass: a kingdom that does not pass, received by God's people when what is made is removed; g04 notes that Hebrews does not cite Daniel and that E131's centre includes the final shaking of heaven and earth (Hag 2:6). g08 judged them related but distinct: a kingdom of God that cannot be destroyed or shaken, received (παραλαμβάνω) by his holy people, is in both, but g04.67 does not have the shaking of heaven and earth, the first part of g08.E131; g08 notes that the wording of Heb 12:28 and Dan 7:18 LXX is close and the director may judge the kingdom part of its entry one idea with g04.67.
+   3. With U0093 (g03 31, the kingship is YHWH's, «וְהָיְתָה לַיהוָה הַמְּלוּכָה»). g04 judged them the same idea: Obad 21, from Ps 22:29 «כִּי לַיהוָה הַמְּלוּכָה וּמֹשֵׁל בַּגּוֹיִם», with Dan 2:44 and 7:27: both are the kingship that is YHWH's at the close, after the judgement of the nations; g04 notes that Obadiah does not say "for ever" and does not give the kingdom to a people of holy ones. g03 judged them related but distinct: both end in YHWH's kingdom after judgment on the nations, but g04.67 is the kingdom given to the son of man and the holy ones.
+   4. With U0548 (The kingdom of God), four entries:
+      - g07.E57 (The kingdom of God). g04 judged g04.67 narrower: Luke 1:33 «καὶ τῆς βασιλείας αὐτοῦ οὐκ ἔσται τέλος» with Dan 7:14 «וּמַלְכוּתֵהּ דִּי־לָא תִתְחַבַּל»; Luke 12:32 «εὐδόκησεν ὁ πατὴρ ὑμῶν δοῦναι ὑμῖν τὴν βασιλείαν» with Dan 7:27 «יְהִיבַת לְעַם קַדִּישֵׁי עֶלְיוֹנִין»; E57 holds the kingdom without end and the kingdom given to the disciples, with its present working and its coming; g04 notes that Daniel's kingdom is given in a vision of the end and is not said to come near in a ministry, that Luke 1:33 joins it to David's throne, which Daniel does not, and that the kingdom given to one like a son of man is read of Jesus only in the New Testament. g07 judged them related but distinct: Dan 7:14 is near Luke 1:33, but g04.67 is the everlasting kingdom of Daniel, g07.E57 the kingdom proclaimed by Jesus; a director could judge them one idea.
+      - g11.042 (The kingdom of God). g04 judged g04.67 narrower: Mark 1:15 «Πεπλήρωται ὁ καιρὸς καὶ ἤγγικεν ἡ βασιλεία τοῦ θεοῦ» and Dan 7:22 «וְזִמְנָא מְטָה וּמַלְכוּתָא הֶחֱסִנוּ קַדִּישִׁין», the time come and the kingdom possessed; g11.042 holds God's reign proclaimed near, growing and to be seen come with power; the likeness of Mark 1:15 and Dan 7:22 is of wording, not a citation. g11 judged them related but distinct: Daniel's is the kingdom that ends the world's kingdoms (2:44; 7:14), Mark's the reign proclaimed and entered (1:15; 9:1); the director may form a broad concept of the kingdom of God of which these are forms.
+      - g10 E99 (The kingdom of heaven: God's rule come near). g04 judged g04.67 narrower: Dan 2:44 «יְקִים אֱלָהּ שְׁמַיָּא מַלְכוּ» and E99's kingdom of heaven come near (Matt 4:17), taken from those who do not yield its fruits and given to a nation that does, as Dan 2:44 says the kingdom will not be left to another people; E99 does not cite Daniel. g10 judged them related but distinct: both are God's kingdom given to a people (Dan 2:44; 7:14, 27; Matt 21:43; 28:18 «ἐδόθη μοι πᾶσα ἐξουσία», near Dan 7:14 LXX «ἐδόθη αὐτῷ ἐξουσία»), but g04.67 is the everlasting kingdom given to the son of man and the holy ones; in g10's file the Son of Man of Dan 7 is E110 (U0828), and Matt 21:43 does not cite Daniel.
+      - g09 24 (The kingdom of God and of Christ). g04 judged g04.67 narrower: 1 Cor 15:24 «τὴν βασιλείαν τῷ θεῷ καὶ πατρί», the kingdom handed over at the end; g09 24 holds the reign of God that the unrighteous and flesh and blood do not inherit and the eternal kingdom of Christ; Dan 7:18 «וְיַחְסְנוּן מַלְכוּתָא עַד־עָלְמָא» is the inheriting g09 24 speaks of; g09 24 makes the kingdom Christ's, Daniel gives it to one like a son of man and to the holy ones. g09 judged them the same idea: both are God's everlasting kingdom, given to his holy ones (Dan 2:44; 7:18, 27; 2 Pet 1:11 «τὴν αἰώνιον βασιλείαν τοῦ κυρίου ἡμῶν καὶ σωτῆρος Ἰησοῦ Χριστοῦ»; 1 Thess 2:12); g09 notes that its records do not take up Daniel, so the join rests on the wording only.
+   5. With U0093 (G05-065, YHWH King, enthroned for ever with the host of heaven). One-sided and not listed in the batch file; judged by that member only. g05 judged them the same idea: Lam 5:19 «כִּסְאֲךָ לְדֹר וָדוֹר», said when Zion's throne has fallen, against Dan 3:33 «מַלְכוּתֵהּ מַלְכוּת עָלַם וְשָׁלְטָנֵהּ עִם־דָּר וְדָר» and 2:44, and Jer 10:10 (held in G05-064): God's kingship that lasts from generation to generation while earthly kingdoms fall. g05's doubt: g04.67 also holds the kingdom given to one like a son of man and to the holy ones (Dan 7), which G05-065 does not, and the council may judge G05-065 narrower. The g04 member did not judge the pair.
+   6. With U0093 (g01-094, YHWH reigns: the kingship of YHWH). One-sided and not listed in the batch file; judged by that member only. g01 judged them the same idea: Dan 3:33; 4:31 (g04.67) is Ps 145:13 «מַלְכוּתְךָ מַלְכוּת כָּל־עֹלָמִים וּמֶמְשֶׁלְתְּךָ בְּכָל־דּוֹר וָדוֹר» (g01-094) in Aramaic, God's kingdom without end. g01's doubt: g04.67 also holds the kingdom given to one like a son of man and to the saints (Dan 7:14, 27), which g01-094 does not, and the g04 member may judge g01-094 one strand of g04.67. The g04 member did not judge the pair.
 
 ### U0390. God reveals mysteries
 
-- **Name**: «אִיתַי אֱלָהּ בִּשְׁמַיָּא גָּלֵא רָזִין» (Dan 2:28).
-- **Description**: God makes known what no man can know, the king's dream, the writing on the wall and the visions he explains through his messengers, and gives wisdom and understanding to his servants, while the words are sealed until the end.
-- **Original terms**: (Aramaic) gale razin (he reveals mysteries); razah geli (the mystery was revealed, 2:19); (Hebrew) natan lahem haʾelohim maddaʿ (God gave them knowledge, 1:17).
-- **Includes and excludes**: Includes Dan 1:17; 2:19-23, 28, 47; 5:24-28; 7:16; 8:16; 9:22; 10:14, and the limit of 8:27; 12:8-10, with Job 12:22 and Gen 41:16. Excludes the arts of the magicians, enchanters and Chaldeans, which fail each time.
-- **Belongs to**: none established.
-- **Contains**: none.
-- **Books**: Daniel.
-- **Merged records**: Dan.P3.concept.3 (g04.68).
-- **Open disagreements**:
-  1. (g04.68, with g04.32) Whether this concept and the former things and the new things (U0351) are one idea. For: both set the God who makes known what will be against those who cannot (the idols, Isa 41:21-29; the wise of Babylon, Dan 2:10-11, 27-28). Against: no record joins them, and Isaiah's concept turns on the fulfilment of what was declared beforehand, Daniel's on the revealing of what is hidden.
+1. **Name**: «אִיתַי אֱלָהּ בִּשְׁמַיָּא גָּלֵא רָזִין» (Dan 2:28).
+2. **Description**: God makes known what no man can know, the king's dream, the writing on the wall and the visions he explains through his messengers, and gives wisdom and understanding to his servants, while the words are sealed until the end.
+3. **Original terms**: (Aramaic) gale razin (he reveals mysteries); razah geli (the mystery was revealed, 2:19); (Hebrew) natan lahem haʾelohim maddaʿ (God gave them knowledge, 1:17).
+4. **Includes and excludes**: Includes Dan 1:17; 2:19-23, 28, 47; 5:24-28; 7:16; 8:16; 9:22; 10:14, and the limit of 8:27; 12:8-10, with Job 12:22 and Gen 41:16. Excludes the arts of the magicians, enchanters and Chaldeans, which fail each time.
+5. **Belongs to**: None.
+6. **Contains**: None.
+7. **Books**: Daniel.
+8. **Merged records**: Dan.P3.concept.3 (g04.68).
+9. **Open disagreements**:
+   1. (g04.68, with g04.32) Whether this concept and the former things and the new things (U0351) are one idea. For: both set the God who makes known what will be against those who cannot (the idols, Isa 41:21-29; the wise of Babylon, Dan 2:10-11, 27-28). Against: no record joins them, and Isaiah's concept turns on the fulfilment of what was declared beforehand, Daniel's on the revealing of what is hidden.
 
 ### U0391. Faithfulness under foreign rule
 
-- **Name**: «וַיָּשֶׂם דָּנִיֵּאל עַל־לִבּוֹ אֲשֶׁר לֹא־יִתְגָּאַל» (Dan 1:8); «וְעַם יֹדְעֵי אֱלֹהָיו יַחֲזִקוּ וְעָשׂוּ» (Dan 11:32).
-- **Description**: God's servants serve foreign kings well but refuse what would defile them and refuse to serve or worship any god but their own, keep praying under a decree against prayer, and in the time of the end stand firm under the king who profanes the sanctuary.
-- **Original terms**: loʾ-yitgaʾal (he would not defile himself); (Aramaic) laʾ-ʾitenaʾ falḥin (we do not serve, 3:18); (Hebrew) weʿam yodʿe ʾelohaw yaḥaziqu (the people who know their God will stand firm).
-- **Includes and excludes**: Includes Dan 1:8; 3:18, 28; 6:11; 11:32. Excludes disobedience to the king in other matters; the book shows them as faithful servants of the kings (6:5, 23).
-- **Belongs to**: none established.
-- **Contains**: none.
-- **Books**: Daniel.
-- **Merged records**: Dan.P3.concept.5 (g04.69).
-- **Open disagreements**:
-  1. (g04.69) Whether it belongs to trust in YHWH (g04.36, now in U0099 Refuge in YHWH), with deliverance of those who trust (U0361, g04.36.5) named by the Daniel record as God's answer to it. The record names no broader concept, and g04 kept it apart.
-  2. With U0879 (g11.102, Obeying God rather than men). g04 judged them the same idea: Dan 3:18 «דִּי לאלהיך לָא־איתינא פָלְחִין וּלְצֶלֶם דַּהֲבָא דִּי הֲקֵימְתָּ לָא נִסְגֻּד» (written form), Dan 6:11, and Acts 5:29 «Πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις» with 4:19: in both God's servants refuse a ruler's command that would set them against God, while honouring the rulers in all else; g04 notes that Daniel's refusals concern worship, food and prayer under foreign kings, and Acts the command to keep silent from the Jewish council. g11 judged them related but distinct: the shape is shared, refusal of a ruler's command for God's sake with loyalty otherwise (Acts 5:29; 23:5), but Daniel's concept is faithfulness under foreign rule in worship, Acts' the command to speak; g11 notes that it could be judged the same idea.
+1. **Name**: «וַיָּשֶׂם דָּנִיֵּאל עַל־לִבּוֹ אֲשֶׁר לֹא־יִתְגָּאַל» (Dan 1:8); «וְעַם יֹדְעֵי אֱלֹהָיו יַחֲזִקוּ וְעָשׂוּ» (Dan 11:32).
+2. **Description**: God's servants serve foreign kings well but refuse what would defile them and refuse to serve or worship any god but their own, keep praying under a decree against prayer, and in the time of the end are strong under the king who profanes the sanctuary.
+3. **Original terms**: loʾ-yitgaʾal (he would not defile himself); (Aramaic) laʾ-ʾitenaʾ falḥin (we do not serve, 3:18); (Hebrew) weʿam yodʿe ʾelohaw yaḥaziqu (the people that know their God shall be strong).
+4. **Includes and excludes**: Includes Dan 1:8; 3:18, 28; 6:11; 11:32. Excludes disobedience to the king in other matters; the book shows them as faithful servants of the kings (6:5, 23).
+5. **Belongs to**: None.
+6. **Contains**: None.
+7. **Books**: Daniel.
+8. **Merged records**: Dan.P3.concept.5 (g04.69).
+9. **Open disagreements**:
+   1. (g04.69) Whether it belongs to trust in YHWH (g04.36, now in U0099 Refuge in YHWH), with deliverance of those who trust (U0361, g04.36.5) named by the Daniel record as God's answer to it. The record names no broader concept, and g04 kept it apart.
+   2. With U0879 (g11.102, Obeying God rather than men). g04 judged them the same idea: Dan 3:18 «דִּי לאלהיך לָא־איתינא פָלְחִין וּלְצֶלֶם דַּהֲבָא דִּי הֲקֵימְתָּ לָא נִסְגֻּד» (written form), Dan 6:11, and Acts 5:29 «Πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις» with 4:19: in both God's servants refuse a ruler's command that would set them against God, while honouring the rulers in all else; g04 notes that Daniel's refusals concern worship, food and prayer under foreign kings, and Acts the command to keep silent from the Jewish council. g11 judged them related but distinct: the shape is shared, refusal of a ruler's command for God's sake with loyalty otherwise (Acts 5:29; 23:5), but Daniel's concept is faithfulness under foreign rule in worship, Acts' the command to speak; g11 notes that it could be judged the same idea.
 
 ### U0392. The sanctuary desolated and put right
 
-- **Name**: «מִקְדָּשְׁךָ הַשָּׁמֵם» (Dan 9:17); «וְנִצְדַּק קֹדֶשׁ» (Dan 8:14); «הַשִּׁקּוּץ מְשׁוֹמֵם» (Dan 11:31).
-- **Description**: The vessels of God's house carried off and profaned, the desolate sanctuary for which Daniel prays, the regular offering taken away and the sanctuary thrown down or profaned with the abomination that makes desolate, and the promise that the sanctuary will be put right.
-- **Original terms**: kele vet-haʾelohim (the vessels of the house of God); hattamid (the regular offering); miqdashekha hashshamem (your desolate sanctuary); wenitsdaq qodesh (the sanctuary will be put right); hashshiqquts meshomem (the abomination that makes desolate).
-- **Includes and excludes**: Includes Dan 1:2; 5:2-3, 23; 8:11-14; 9:17, 26-27; 11:31; 12:11, with Num 6:25 and Num 28:3. Excludes the identity of the events in each vision (H-Dan-11).
-- **Belongs to**: none established.
-- **Contains**: none.
-- **Books**: Daniel.
-- **Merged records**: Dan.P3.concept.8 (g04.70).
-- **Open disagreements**:
-  1. (g04.70) Whether Joel's offering cut off from YHWH's house (U0378, g04.52) is related, by the same loss of the regular offering. No record joins them, and their causes differ (plague; the arrogant ruler); recorded, not decided.
+1. **Name**: «מִקְדָּשְׁךָ הַשָּׁמֵם» (Dan 9:17); «וְנִצְדַּק קֹדֶשׁ» (Dan 8:14); «הַשִּׁקּוּץ מְשׁוֹמֵם» (Dan 11:31).
+2. **Description**: The vessels of God's house carried off and profaned, the desolate sanctuary for which Daniel prays, the regular offering taken away and the sanctuary thrown down or profaned with the abomination that maketh desolate, and the promise that the sanctuary will be put right.
+3. **Original terms**: kele vet-haʾelohim (the vessels of the house of God); hattamid (the regular offering); miqdashekha hashshamem (your desolate sanctuary); wenitsdaq qodesh (the sanctuary will be put right); hashshiqquts meshomem (the abomination that maketh desolate).
+4. **Includes and excludes**: Includes Dan 1:2; 5:2-3, 23; 8:11-14; 9:17, 26-27; 11:31; 12:11, with Num 6:25 and Num 28:3. Excludes the identity of the events in each vision (H-Dan-11).
+5. **Belongs to**: None.
+6. **Contains**: None.
+7. **Books**: Daniel.
+8. **Merged records**: Dan.P3.concept.8 (g04.70).
+9. **Open disagreements**:
+   1. (g04.70) Whether Joel's offering cut off from YHWH's house (U0378, g04.52) is related, by the same loss of the regular offering. No record joins them, and their causes differ (plague; the arrogant ruler); recorded, not decided.
 
 ### U0393. The heavenly princes
 
-- **Name**: «שַׂר מַלְכוּת פָּרַס» (Dan 10:13); «מִיכָאֵל הַשַּׂר הַגָּדוֹל הָעֹמֵד עַל־בְּנֵי עַמֶּךָ» (Dan 12:1).
-- **Description**: Heavenly beings who act in the affairs of nations: the watchers who announce the decree, Gabriel, the princes of Persia and Greece who oppose the messenger, and Michael, the prince of Daniel's people.
-- **Original terms**: sar malkhut Paras (the prince of the kingdom of Persia); sar-Yawan (the prince of Greece); Mikhaʾel (Michael); hassar haggadol (the great prince); (Aramaic) ʿir weqaddish (a watcher and a holy one, 4:10).
-- **Includes and excludes**: Includes Dan 4:10, 14; 8:16; 9:21; 10:13, 20-21; 12:1. Excludes the human kings, from whom the princes are distinguished (10:13).
-- **Belongs to**: none established.
-- **Contains**: none.
-- **Books**: Daniel.
-- **Merged records**: Dan.P3.concept.9 (g04.71).
-- **Open disagreements**:
-  1. (g04.71) Whether this record describes a concept or a set of referents (persons and beings the text names: Gabriel, Michael, the princes). For a concept: the record gathers the idea the last vision opens with, the conflict of princes behind the history it tells (10:12-11:1). For referents: its includes are a list of named beings, and the specification of meaning records persons as referents.
+1. **Name**: «שַׂר מַלְכוּת פָּרַס» (Dan 10:13); «מִיכָאֵל הַשַּׂר הַגָּדוֹל הָעֹמֵד עַל־בְּנֵי עַמֶּךָ» (Dan 12:1).
+2. **Description**: Heavenly beings who act in the affairs of nations: the watchers who announce the decree, Gabriel, the princes of Persia and Greece who oppose the messenger, and Michael, the prince of Daniel's people.
+3. **Original terms**: sar malkhut Paras (the prince of the kingdom of Persia); sar-Yawan (the prince of Greece); Mikhaʾel (Michael); hassar haggadol (the great prince); (Aramaic) ʿir weqaddish (a watcher and a holy one, 4:10).
+4. **Includes and excludes**: Includes Dan 4:10, 14; 8:16; 9:21; 10:13, 20-21; 12:1. Excludes the human kings, from whom the princes are distinguished (10:13).
+5. **Belongs to**: None.
+6. **Contains**: None.
+7. **Books**: Daniel.
+8. **Merged records**: Dan.P3.concept.9 (g04.71).
+9. **Open disagreements**:
+   1. (g04.71) Whether this record describes a concept or a set of referents (persons and beings the text names: Gabriel, Michael, the princes). For a concept: the record gathers the idea the last vision opens with, the conflict of princes behind the history it tells (10:12-11:1). For referents: its includes are a list of named beings, and the specification of meaning records persons as referents.
 
 ### U0394. Confession of sin, the people's and the fathers', with God righteous, and prayer heard
 
-- **Name**: «וָאֶתְפַּלְלָה לַיהוָה אֱלֹהַי וָאֶתְוַדֶּה» (Dan 9:4); «חָטָאנוּ וְעָוִינוּ» (Dan 9:5); «וַיִּתְוַדּוּ עַל־חַטֹּאתֵיהֶם וַעֲוֺנוֹת אֲבֹתֵיהֶם» (Neh 9:2); «וְאַתָּה צַדִּיק עַל כָּל־הַבָּא עָלֵינוּ» (Neh 9:33).
-- **Description**: The acknowledgement before God, in prayer for his people, that they and their fathers sinned, that the judgement that came on them was just and God dealt truly, with the people's shame confessed and mercy asked for his own sake and not for their righteousness, and God's answer sent to the one who prays.
-- **Original terms**: waʾetwaddeh (and I confessed); hitwaddah (confess; mitwaddeh; wayyitwaddu); ḥaṭaʾnu weʿawinu (we have sinned and done wrong); hirshaʿnu (we have acted wickedly); shemaʿ ʾelohenu ʾel-tefillat ʿavdekha (hear, our God, the prayer of your servant); loʾ ʿal-tsidqotenu (not because of our righteousness, Dan 9:18); nishmeʿu devarekha (your words were heard, Dan 10:12); weʾattah tsaddiq (and you are righteous); ki-ʾemet ʿasita (for you have dealt truly).
-- **Includes and excludes**: Includes Dan 2:18; 6:11; 9:3-23; 10:12, with Lev 26:40 and 1 Kgs 8:47; and the confession that includes the one who prays (Neh 1:6), the assembly's confession (9:2), the verdict that God is righteous in all that came (9:8, 33), and its application to the sabbath (13:18). Excludes prayer as a merit (Daniel); confession of others' sin only, self-justification, and the judgement as unjust (Nehemiah).
-- **Belongs to**: U0519 God who keeps covenant and steadfast love, and remembers his covenant (g07.E04, by its g07.E02, as Neh.concept.11 records it: God righteous).
-- **Contains**: none recorded.
-- **Books**: Daniel, Nehemiah.
-- **Merged records**: Dan.P3.concept.11 (g04.72); Neh.concept.11 (g07.E04).
-- **Open disagreements**:
-  1. (g04.72) The Daniel record connects it to the covenant curse fulfilled (g04.25, U0338 The curse written in the law of Moses carried out, and the restoration set after it), as what the confession acknowledges; recorded as a connection, not a placement.
-  2. With U0515 (g06.105, Confession and the covenant of obedience). g04 judged g04.72 the same idea: Ezra 9:6 «אֱלֹהַי בֹּשְׁתִּי וְנִכְלַמְתִּי לְהָרִים אֱלֹהַי פָּנַי אֵלֶיךָ», 9:15 «צַדִּיק אַתָּה ... הִנְנוּ לְפָנֶיךָ בְּאַשְׁמָתֵינוּ», Dan 9:7 «וְלָנוּ בֹּשֶׁת הַפָּנִים» and 9:18: confession of the people's sin with God's righteousness and their shame, not resting on their own righteousness; g04 notes that g06.105 turns the confession into a covenant of obedience and that Ezra asks nothing (9:15), while Daniel asks mercy and is answered. g06 judged them related but distinct: the same words of confession, shame and righteousness (Dan 9:4, 7; Ezra 9:6-7, 15; 10:1), but g04.72 asks mercy and is answered (Dan 9:18-19; 10:12), and Ezra's confession asks nothing and turns to covenant, which g04.72 does not hold. g07 judged g07.E04 the same idea as g06.105: Ezra 9:6-15; 10:1 and Neh 1:6; 9:2 are the same act, confession of one's own and the fathers' sin with God declared righteous (Ezra 9:7, 15; Neh 9:33), and in both books the confession turns into a binding engagement (Ezra 10:3; Neh 10:1); g07 notes that g06.105 includes the covenant that follows, which in Nehemiah is a separate entry (g07.E16, U0524), and that the relation of Neh 9:33 and Ezra 9:13, 15 is handed on (Ezra.ho.11). g06 judged g06.105 broader: the same confession (Neh 9:33; Ezra 9:7, 15), which g06.105 joins to the covenant that follows (10:3); if the director follows g07's division, g06.105 is the two together and each is narrower than it.
-  3. With U0100 (g01-101, Confession of sin and YHWH's forgiveness). g04 judged g04.72 narrower: Lev 26:40 «וְהִתְוַדּוּ אֶת־עֲוֺנָם וְאֶת־עֲוֺן אֲבֹתָם בְּמַעֲלָם אֲשֶׁר מָעֲלוּ־בִי», named in both, with Dan 9:7 «בְּמַעֲלָם אֲשֶׁר מָעֲלוּ־בָךְ», its words, and Ps 32:5; g01-101 holds confession by the person, the high priest and Israel in exile, and YHWH's forgiveness, and Daniel's confession for the people is the exile case; g01-101's centre is forgiveness, g04.72's the prayer heard. g01 judged them the same idea: both are confession of sin before YHWH and his hearing (Lev 26:40; 16:21; Ps 32:5; Dan 9:4, 20), the same verb, with the iniquity of the fathers as in Lev 26:40. g07 judged g07.E04 narrower than g01-101: Neh 9:2 follows Lev 26:40, which g01-101 includes with Ps 106:6 «חָטָאנוּ עִם־אֲבוֹתֵינוּ»; g01-101 is confession of sin as such, joined to forgiveness; Nehemiah's confessions ask for God's attention and relief (1:11; 9:32) and do not name forgiveness except in 9:17 «אֱלוֹהַּ סְלִיחוֹת». g01 judged them the same idea: confession of the sins of the fathers and one's own, with God righteous in what he brought (Neh 1:6-7; 9:2, 33; Lev 26:40; Ps 106:6).
-  4. With U0432 (G05-075, "Hear in heaven and forgive": prayer toward this place). g04 judged them related but distinct: 1 Kgs 8:47 «חָטָאנוּ וְהֶעֱוִינוּ רָשָׁעְנוּ», named in g04.72, and Dan 9:5 have the same three verbs, and Daniel prays toward Jerusalem (Dan 6:11; 1 Kgs 8:48), confessing in the words of Solomon's petition for the captives; but G05-075's idea is prayer toward the house and YHWH hearing in heaven and forgiving, in seven cases, and g04.72 does not hold prayer toward the place as its centre, its answer being sent by a messenger, not stated as forgiveness. g05 judged them the same idea: Daniel prays in exile toward Jerusalem in the words Solomon gave, and is heard (1 Kgs 8:47-48; Dan 9:5; 6:11; 10:12).
-  5. With U0469 (g06.39, God's righteousness in judgement, and his mercy beyond desert). g07 judged g07.E04 the same idea: Ezra 9:15 and 5:12, with Neh 9:33 «וְאַתָּה צַדִּיק עַל כָּל־הַבָּא עָלֵינוּ כִּי־אֱמֶת עָשִׂיתָ וַאֲנַחְנוּ הִרְשָׁעְנוּ», confess God righteous in the judgement he brought; g07 notes that g06.39 joins God's mercy beyond desert (Ezra 9:13), which in Nehemiah (9:31) g07 placed in g07.E12 (U0522 The mercy of God, and mercy shown). g06 judged them related but distinct: g07.E04 is the confession, which g06 judges the same idea as g06.105, and with g06.39 it shares the verdict "you are righteous" (Neh 9:33; Ezra 9:15; 5:12 «לָהֵן מִן־דִּי הַרְגִּזוּ אֲבָהֳתַנָא ... יְהַב הִמּוֹ בְּיַד נְבוּכַדְנֶצַּר»).
-  6. With U0440 (G05-091, Judgement according to sin and ways: YHWH righteous in it). g07 judged them related but distinct: Lam 1:18 «צַדִּיק הוּא יְהוָה כִּי פִיהוּ מָרִיתִי» is the same confession as Neh 9:33, but G05-091 is first the judgement measured by the people's ways (Ezek 7:3; 18:25-29), with YHWH's justice affirmed, and g07.E04 the act of confession; the Lamentations half of G05-091 could be judged the same idea. g05 judged G05-091 broader: the confession that YHWH is righteous in what he brought, because the people sinned (Lam 1:18; 3:42; Neh 9:33), is one part of it; it adds Ezekiel's judgement by ways and the dispute over YHWH's way (Ezek 18:25).
-  7. With U0442 (G05-093, The fathers' iniquity borne by the sons), for g07.E04. One-sided and not listed in the batch file. g05 judged them the same idea: Lam 5:7 «אֲבֹתֵינוּ חָטְאוּ אינם אנחנו עֲוֺנֹתֵיהֶם סָבָלְנוּ» (written form) and 5:16 «אוֹי־נָא לָנוּ כִּי חָטָאנוּ», against Neh 1:6 «וַאֲנִי וּבֵית־אָבִי חָטָאנוּ» and g07.E04's confession of the sins of the fathers and our own: the fathers' sin and our own, confessed together. g05's doubt: Lam 5:7 has a note of complaint, that we bear what they did, which Nehemiah's confession lacks, while Lam 5:16 makes it a confession; the council may judge them related. The g07 member did not judge the pair.
+1. **Name**: «וָאֶתְפַּלְלָה לַיהוָה אֱלֹהַי וָאֶתְוַדֶּה» (Dan 9:4); «חָטָאנוּ וְעָוִינוּ» (Dan 9:5); «וַיִּתְוַדּוּ עַל־חַטֹּאתֵיהֶם וַעֲוֺנוֹת אֲבֹתֵיהֶם» (Neh 9:2); «וְאַתָּה צַדִּיק עַל כָּל־הַבָּא עָלֵינוּ» (Neh 9:33).
+2. **Description**: The acknowledgement before God, in prayer for his people, that they and their fathers sinned, that the judgement that came on them was just and God dealt truly, with the people's shame confessed and mercy asked for his own sake and not for their righteousness, and God's answer sent to the one who prays.
+3. **Original terms**: waʾetwaddeh (and I confessed); hitwaddah (confess; mitwaddeh; wayyitwaddu); ḥaṭaʾnu weʿawinu (we have sinned, and have committed iniquity); hirshaʿnu (we have acted wickedly); shemaʿ ʾelohenu ʾel-tefillat ʿavdekha (hear, our God, the prayer of your servant); loʾ ʿal-tsidqotenu (not because of our righteousness, Dan 9:18); nishmeʿu devarekha (your words were heard, Dan 10:12); weʾattah tsaddiq (and you are righteous); ki-ʾemet ʿasita (for you have dealt truly).
+4. **Includes and excludes**: Includes Dan 2:18; 6:11; 9:3-23; 10:12, with Lev 26:40 and 1 Kgs 8:47; and the confession that includes the one who prays (Neh 1:6), the assembly's confession (9:2), the verdict that God is righteous in all that came (9:8, 33), and its application to the sabbath (13:18). Excludes prayer as a merit (Daniel); confession of others' sin only, self-justification, and the judgement as unjust (Nehemiah).
+5. **Belongs to**: U0519 God who keeps covenant and steadfast love, and remembers his covenant [recorded: g07.E04]; U0100 Confession of sin and YHWH's forgiveness [disputed: g04.72 with g01-101]; U0440 Judgement according to sin and ways: YHWH righteous in it [disputed: g07.E04 with G05-091]; U0515 Confession and the covenant of obedience [disputed: g07.E04 with g06.105].
+6. **Contains**: None.
+7. **Books**: Daniel, Nehemiah.
+8. **Merged records**: Dan.P3.concept.11 (g04.72); Neh.concept.11 (g07.E04).
+9. **Open disagreements**:
+   1. (g04.72) The Daniel record connects it to the covenant curse fulfilled (g04.25, U0338 The curse written in the law of Moses carried out, and the restoration set after it), as what the confession acknowledges; recorded as a connection, not a placement.
+   2. With U0515 (g06.105, Confession and the covenant of obedience). g04 judged g04.72 the same idea: Ezra 9:6 «אֱלֹהַי בֹּשְׁתִּי וְנִכְלַמְתִּי לְהָרִים אֱלֹהַי פָּנַי אֵלֶיךָ», 9:15 «צַדִּיק אַתָּה ... הִנְנוּ לְפָנֶיךָ בְּאַשְׁמָתֵינוּ», Dan 9:7 «וְלָנוּ בֹּשֶׁת הַפָּנִים» and 9:18: confession of the people's sin with God's righteousness and their shame, not resting on their own righteousness; g04 notes that g06.105 turns the confession into a covenant of obedience and that Ezra asks nothing (9:15), while Daniel asks mercy and is answered. g06 judged them related but distinct: the same words of confession, shame and righteousness (Dan 9:4, 7; Ezra 9:6-7, 15; 10:1), but g04.72 asks mercy and is answered (Dan 9:18-19; 10:12), and Ezra's confession asks nothing and turns to covenant, which g04.72 does not hold. g07 judged g07.E04 the same idea as g06.105: Ezra 9:6-15; 10:1 and Neh 1:6; 9:2 are the same act, confession of one's own and the fathers' sin with God declared righteous (Ezra 9:7, 15; Neh 9:33), and in both books the confession turns into a binding engagement (Ezra 10:3; Neh 10:1); g07 notes that g06.105 includes the covenant that follows, which in Nehemiah is a separate entry (g07.E16, U0524), and that the relation of Neh 9:33 and Ezra 9:13, 15 is handed on (Ezra.ho.11). g06 judged g06.105 broader: the same confession (Neh 9:33; Ezra 9:7, 15), which g06.105 joins to the covenant that follows (10:3); if the director follows g07's division, g06.105 is the two together and each is narrower than it.
+   3. With U0100 (g01-101, Confession of sin and YHWH's forgiveness). g04 judged g04.72 narrower: Lev 26:40 «וְהִתְוַדּוּ אֶת־עֲוֺנָם וְאֶת־עֲוֺן אֲבֹתָם בְּמַעֲלָם אֲשֶׁר מָעֲלוּ־בִי», named in both, with Dan 9:7 «בְּמַעֲלָם אֲשֶׁר מָעֲלוּ־בָךְ», its words, and Ps 32:5; g01-101 holds confession by the person, the high priest and Israel in exile, and YHWH's forgiveness, and Daniel's confession for the people is the exile case; g01-101's centre is forgiveness, g04.72's the prayer heard. g01 judged them the same idea: both are confession of sin before YHWH and his hearing (Lev 26:40; 16:21; Ps 32:5; Dan 9:4, 20), the same verb, with the iniquity of the fathers as in Lev 26:40. g07 judged g07.E04 narrower than g01-101: Neh 9:2 follows Lev 26:40, which g01-101 includes with Ps 106:6 «חָטָאנוּ עִם־אֲבוֹתֵינוּ»; g01-101 is confession of sin as such, joined to forgiveness; Nehemiah's confessions ask for God's attention and relief (1:11; 9:32) and do not name forgiveness except in 9:17 «אֱלוֹהַּ סְלִיחוֹת». g01 judged them the same idea: confession of the sins of the fathers and one's own, with God righteous in what he brought (Neh 1:6-7; 9:2, 33; Lev 26:40; Ps 106:6).
+   4. With U0432 (G05-075, "Hear in heaven and forgive": prayer toward this place). g04 judged them related but distinct: 1 Kgs 8:47 «חָטָאנוּ וְהֶעֱוִינוּ רָשָׁעְנוּ», named in g04.72, and Dan 9:5 have the same three verbs, and Daniel prays toward Jerusalem (Dan 6:11; 1 Kgs 8:48), confessing in the words of Solomon's petition for the captives; but G05-075's idea is prayer toward the house and YHWH hearing in heaven and forgiving, in seven cases, and g04.72 does not hold prayer toward the place as its centre, its answer being sent by a messenger, not stated as forgiveness. g05 judged them the same idea: Daniel prays in exile toward Jerusalem in the words Solomon gave, and is heard (1 Kgs 8:47-48; Dan 9:5; 6:11; 10:12).
+   5. With U0469 (g06.39, God's righteousness in judgement, and his mercy beyond desert). g07 judged g07.E04 the same idea: Ezra 9:15 and 5:12, with Neh 9:33 «וְאַתָּה צַדִּיק עַל כָּל־הַבָּא עָלֵינוּ כִּי־אֱמֶת עָשִׂיתָ וַאֲנַחְנוּ הִרְשָׁעְנוּ», confess God righteous in the judgement he brought; g07 notes that g06.39 joins God's mercy beyond desert (Ezra 9:13), which in Nehemiah (9:31) g07 placed in g07.E12 (U0522 The mercy of God, and mercy shown). g06 judged them related but distinct: g07.E04 is the confession, which g06 judges the same idea as g06.105, and with g06.39 it shares the verdict "you are righteous" (Neh 9:33; Ezra 9:15; 5:12 «לָהֵן מִן־דִּי הַרְגִּזוּ אֲבָהֳתַנָא ... יְהַב הִמּוֹ בְּיַד נְבוּכַדְנֶצַּר»).
+   6. With U0440 (G05-091, Judgement according to sin and ways: YHWH righteous in it). g07 judged them related but distinct: Lam 1:18 «צַדִּיק הוּא יְהוָה כִּי פִיהוּ מָרִיתִי» is the same confession as Neh 9:33, but G05-091 is first the judgement measured by the people's ways (Ezek 7:3; 18:25-29), with YHWH's justice affirmed, and g07.E04 the act of confession; the Lamentations half of G05-091 could be judged the same idea. g05 judged G05-091 broader: the confession that YHWH is righteous in what he brought, because the people sinned (Lam 1:18; 3:42; Neh 9:33), is one part of it; it adds Ezekiel's judgement by ways and the dispute over YHWH's way (Ezek 18:25).
+   7. With U0442 (G05-093, The fathers' iniquity borne by the sons), for g07.E04. One-sided and not listed in the batch file; judged by that member only. g05 judged them the same idea: Lam 5:7 «אֲבֹתֵינוּ חָטְאוּ אינם אנחנו עֲוֺנֹתֵיהֶם סָבָלְנוּ» (written form) and 5:16 «אוֹי־נָא לָנוּ כִּי חָטָאנוּ», against Neh 1:6 «וַאֲנִי וּבֵית־אָבִי חָטָאנוּ» and g07.E04's confession of the sins of the fathers and our own: the fathers' sin and our own, confessed together. g05's doubt: Lam 5:7 has a note of complaint, that we bear what they did, which Nehemiah's confession lacks, while Lam 5:16 makes it a confession; the council may judge them related. The g07 member did not judge the pair.
 
 ### U0395. The wise
 
-- **Name**: «וּמַשְׂכִּילֵי עָם יָבִינוּ לָרַבִּים» (Dan 11:33); «וְהַמַּשְׂכִּלִים יַזְהִרוּ ... וּמַצְדִּיקֵי הָרַבִּים» (Dan 12:3).
-- **Description**: Those given insight by God: the youths wise in all wisdom, and in the time of the end the wise of the people, who teach the many, stumble and are refined, will shine, and will understand.
-- **Original terms**: maskilim (the wise, those who give insight); maskile ʿam (the wise of the people); matsdiqe harabbim (those who make the many righteous); yazhiru (they will shine).
-- **Includes and excludes**: Includes Dan 1:4, 17; 11:33-35; 12:3, 10, with Isa 53:11 (link) and Isa 52:13 (observation). Excludes the wise men of Babylon, whose wisdom fails.
-- **Belongs to**: none established.
-- **Contains**: none.
-- **Books**: Daniel.
-- **Merged records**: Dan.P3.concept.13 (g04.73).
-- **Open disagreements**:
-  1. (g04.73, with g04.40) The Daniel record names Isa 53:11 and 52:13 as linked or observed; no record joins this concept to the servant of YHWH (U0365).
+1. **Name**: «וּמַשְׂכִּילֵי עָם יָבִינוּ לָרַבִּים» (Dan 11:33); «וְהַמַּשְׂכִּלִים יַזְהִרוּ ... וּמַצְדִּיקֵי הָרַבִּים» (Dan 12:3).
+2. **Description**: Those given insight by God: the youths wise in all wisdom, and in the time of the end the wise of the people, who teach the many, stumble and are refined, will shine, and will understand.
+3. **Original terms**: maskilim (the wise, those who give insight); maskile ʿam (the wise of the people); matsdiqe harabbim (those who make the many righteous); yazhiru (they will shine).
+4. **Includes and excludes**: Includes Dan 1:4, 17; 11:33-35; 12:3, 10, with Isa 53:11 (link) and Isa 52:13 (observation). Excludes the wise men of Babylon, whose wisdom fails.
+5. **Belongs to**: None.
+6. **Contains**: None.
+7. **Books**: Daniel.
+8. **Merged records**: Dan.P3.concept.13 (g04.73).
+9. **Open disagreements**:
+   1. (g04.73, with g04.40) The Daniel record names Isa 53:11 and 52:13 as linked or observed; no record joins this concept to the servant of YHWH (U0365).
 
 ### U0396. The book of God's record
 
-- **Name**: «וְסִפְרִין פְּתִיחוּ» (Dan 7:10); «כָּל־הַנִּמְצָא כָּתוּב בַּסֵּפֶר» (Dan 12:1).
-- **Description**: God's written record: the books opened at the judgment, the writing of truth in which what will happen is inscribed, and the book in which those who will be delivered are written.
-- **Original terms**: (Aramaic) wesifrin petiḥu (and the books were opened); (Hebrew) bikhtav ʾemet (in the writing of truth, 10:21); katuv bassefer (written in the book).
-- **Includes and excludes**: Includes Dan 7:10; 10:21; 12:1, with Exod 32:32 and Isa 4:3. Excludes Daniel's own book, which he is told to seal (12:4).
-- **Belongs to**: none established.
-- **Contains**: U0513 The book of remembrance (agreed); U0813 The book of life (agreed).
-- **Books**: Daniel.
-- **Merged records**: Dan.P3.concept.15 (g04.74).
-- **Open disagreements**:
-  1. (g04.74) Whether this record describes a concept or an image: the Daniel record itself says "the image is recorded in Dan.P3.image.14". For a concept: the record gathers what the book returns to and connects (judgment, the course of events, the delivered), beyond the object. For an image: the book is a concrete thing that stands for God's knowledge and decree.
+1. **Name**: «וְסִפְרִין פְּתִיחוּ» (Dan 7:10); «כָּל־הַנִּמְצָא כָּתוּב בַּסֵּפֶר» (Dan 12:1).
+2. **Description**: God's written record: the books opened at the judgment, the writing of truth in which what will happen is inscribed, and the book in which those who will be delivered are written.
+3. **Original terms**: (Aramaic) wesifrin petiḥu (and the books were opened); (Hebrew) bikhtav ʾemet (in the writing of truth, 10:21); katuv bassefer (written in the book).
+4. **Includes and excludes**: Includes Dan 7:10; 10:21; 12:1, with Exod 32:32 and Isa 4:3. Excludes Daniel's own book, which he is told to seal (12:4).
+5. **Belongs to**: None.
+6. **Contains**: U0513 The book of remembrance [agreed]; U0813 The book of life [agreed].
+7. **Books**: Daniel.
+8. **Merged records**: Dan.P3.concept.15 (g04.74).
+9. **Open disagreements**:
+   1. (g04.74) Whether this record describes a concept or an image: the Daniel record itself says "the image is recorded in Dan.P3.image.14". For a concept: the record gathers what the book returns to and connects (judgment, the course of events, the delivered), beyond the object. For an image: the book is a concrete thing that stands for God's knowledge and decree.
 
 ### U0397. The watchman and the blood required
 
-- **Name**: «צֹפֶה נְתַתִּיךָ לְבֵית יִשְׂרָאֵל» (Ezek 3:17; 33:7); «וְדָמוֹ מִיָּדְךָ אֲבַקֵּשׁ» (Ezek 3:18; 33:8).
-- **Description**: The prophet made a watchman for the house of Israel, to hear a word from YHWH's mouth and warn the wicked from him to turn from his way, and held accountable for the blood of the one he does not warn (Ezek 3:16-21; 33:1-9).
-- **Original terms**: tsofeh (watchman); hizhir (warn); damo miyyadekha avaqqesh (his blood I will require from your hand, Ezek 3:18; 33:8).
-- **Includes and excludes**: Includes the prophet's charge to warn the wicked to turn from his way, and his accountability for the blood of the one not warned (Ezek 3:16-21; 33:1-9). Excludes the prophet as a sign (U0415, G05-035), and the general sending of prophets (G05-032).
-- **Belongs to**: U0161 Returning to YHWH and putting away the foreign gods (G05-002, by its G05-001, turning); U0336 True and false prophecy (G05-002, by its G05-032, prophets sent and not sent).
-- **Contains**: none.
-- **Books**: Ezekiel.
-- **Merged records**: Ezek.concept.8 (G05-002).
-- **Open disagreements**: None recorded.
+1. **Name**: «צֹפֶה נְתַתִּיךָ לְבֵית יִשְׂרָאֵל» (Ezek 3:17; 33:7); «וְדָמוֹ מִיָּדְךָ אֲבַקֵּשׁ» (Ezek 3:18; 33:8).
+2. **Description**: The prophet made a watchman for the house of Israel, to hear a word from YHWH's mouth and warn the wicked from him to turn from his way, and held accountable for the blood of the one he does not warn (Ezek 3:16-21; 33:1-9).
+3. **Original terms**: tsofeh (watchman); hizhir (warn); damo miyyadekha avaqqesh (his blood I will require from your hand, Ezek 3:18; 33:8).
+4. **Includes and excludes**: Includes the prophet's charge to warn the wicked to turn from his way, and his accountability for the blood of the one not warned (Ezek 3:16-21; 33:1-9). Excludes the prophet as a sign (U0415, G05-035), and the general sending of prophets (G05-032).
+5. **Belongs to**: U0161 Returning to YHWH and putting away the foreign gods [recorded: G05-002]; U0336 True and false prophecy [recorded: G05-002].
+6. **Contains**: None.
+7. **Books**: Ezekiel.
+8. **Merged records**: Ezek.concept.8 (G05-002).
+9. **Open disagreements**: None recorded.
 
 ### U0398. Humbling oneself before YHWH, and his answer
 
-- **Name**: «יַעַן כִּי־נִכְנַע מִפָּנַי לֹא־אבי הָרָעָה בְּיָמָיו» (1 Kgs 21:29, written form); «וְיִכָּנְעוּ עַמִּי אֲשֶׁר נִקְרָא־שְׁמִי עֲלֵיהֶם ... וַאֲנִי אֶשְׁמַע מִן־הַשָּׁמַיִם וְאֶסְלַח לְחַטָּאתָם וְאֶרְפָּא» (2 Chr 7:14).
-- **Description**: When a king or YHWH's people humble themselves before him under judgement, with a soft heart, prayer, seeking his face and turning, YHWH hears and answers: in Kings he defers the evil beyond the days of the one who humbled himself, and in Chronicles he relents from destroying, forgives and heals, even for the worst of kings.
-- **Original terms**: nikhnaʿ mippanay (humbled himself before me, niphal of knʿ); rakh levavkha (your heart was soft, 2 Kgs 22:19); loʾ ʾavi haraʿah beyamaw (I will not bring the evil in his days); beshalom (in peace, 2 Kgs 22:20); hitḥannen (seek favour, 1 Kgs 8:47); weyikkaneʿu ʿammi ʾasher niqraʾ-shemi ʿalehem (and my people over whom my name is called humble themselves, 2 Chr 7:14); ʾeshmaʿ ... weʾeslaḥ ... weʾerpaʾ (I will hear ... forgive ... heal); ḥillah ʾet-pene YHWH (entreated the face of YHWH, 33:12); ʿad-leʾen marpeʾ (until there was no healing, 36:16).
-- **Includes and excludes**: Includes Ahab's humbling and the deferral of the evil to his son's days (1 Kgs 21:27-29); Josiah's soft heart, his tears and the promise that he will be gathered in peace before the evil comes (2 Kgs 22:18-20); the exiles who bring back to heart and seek favour (1 Kgs 8:47); YHWH's word at the dedication (2 Chr 7:14) and its fulfilment reign by reign in the same words: Rehoboam and the princes (12:6-7, 12), Hezekiah (32:26), Manasseh (33:12-13, 19), Josiah (34:27), and its refusal at the end (33:23; 36:12-13). Excludes the cancelling of the sentence, which Kings does not give: the evil is deferred, not removed (1 Kgs 21:29; 2 Kgs 23:26); pride and the hardened neck, which refuse to humble (2 Chr 32:25; 33:23; 36:12-13); and humbling imposed by defeat (hiphil, 13:18; 28:19) without turning. The entries differ in the answer: Kings states deferral, Chronicles hearing, forgiving and healing (see Open disagreements).
-- **Belongs to**: U0161 Returning to YHWH and putting away the foreign gods (G05-003, by its G05-001, turning); U0281 seek YHWH and live (g06.08, by its g06.01 Seeking YHWH, and forsaking him: the 2 Chronicles record; 7:14 joins humbling and seeking his face).
-- **Contains**: U0161 Returning to YHWH and putting away the foreign gods (g06.08, by its g06.09 Return to me, and I will return to you: the 2 Chronicles record places return here; g06 wrote it in full under g06.01). The unit thus both belongs to and contains U0161 by the records of two different entries; both relations are kept as the entries record them.
-- **Books**: 1 Kings, 2 Kings, 2 Chronicles.
-- **Merged records**: 1Kgs.P3.concept.23, 2Kgs.P3.concept.21 (G05-003); 2Chr.P3.concept.02 (g06.08).
-- **Open disagreements**:
-  1. Writer's note on the unit. G05-003 excludes the cancelling of the sentence ("the evil is deferred, not removed", 1 Kgs 21:29; 2 Kgs 23:26), while g06.08 includes forgiving and healing (2 Chr 7:14; 33:12-13). The members agreed that the entries are one idea by the same verb (knʿ) and the same act of humbling before YHWH; the difference lies in the answer each book records, and it is not decided here.
-  2. (g06.08) For the placement of return (g06.09), see g06.09: the 2 Chronicles record places return within humbling, while g06 wrote return in full under g06.01.
-  3. With U0432 (G05-075, "Hear in heaven and forgive": prayer toward this place). g06 judged g06.08 related but distinct: 2 Chr 7:14 «וַאֲנִי אֶשְׁמַע מִן־הַשָּׁמַיִם וְאֶסְלַח לְחַטָּאתָם» is YHWH's answer to Solomon's prayer "hear from heaven and forgive" (2 Chr 6:21, 25, 27, 30, 39 = 1 Kgs 8:30-50), and 1 Kgs 8:47 stands beside 2 Chr 7:14; but G05-075 is prayer toward the house and YHWH's hearing from his dwelling, g06.08 the people's humbling under judgement and God's hearing; the two meet at 2 Chr 7:14, which answers the prayer, and are two concepts. g05 judged them the same idea: 1 Kgs 8:30, 35; 9:3 and 2 Chr 7:14 are YHWH's answer to the dedication prayer, in its words: prayer and turning, heard from heaven and forgiven; g05 notes that g06.08 centres on humbling oneself (כנע), which Kings' prayer does not name, and that the hearing-and-forgiving answer is one idea with G05-075.
+1. **Name**: «יַעַן כִּי־נִכְנַע מִפָּנַי לֹא־אבי הָרָעָה בְּיָמָיו» (1 Kgs 21:29, written form); «וְיִכָּנְעוּ עַמִּי אֲשֶׁר נִקְרָא־שְׁמִי עֲלֵיהֶם ... וַאֲנִי אֶשְׁמַע מִן־הַשָּׁמַיִם וְאֶסְלַח לְחַטָּאתָם וְאֶרְפָּא» (2 Chr 7:14).
+2. **Description**: When a king or YHWH's people humble themselves before him under judgement, with a soft heart, prayer, seeking his face and turning, YHWH hears and answers: in Kings he defers the evil beyond the days of the one who humbled himself, and in Chronicles he relents from destroying, forgives and heals, even for the worst of kings.
+3. **Original terms**: nikhnaʿ mippanay (humbled himself before me, niphal of knʿ); rakh levavkha (your heart was soft, 2 Kgs 22:19); loʾ ʾavi haraʿah beyamaw (I will not bring the evil in his days); beshalom (in peace, 2 Kgs 22:20); hitḥannen (seek favour, 1 Kgs 8:47); weyikkaneʿu ʿammi ʾasher niqraʾ-shemi ʿalehem (and my people over whom my name is called humble themselves, 2 Chr 7:14); ʾeshmaʿ ... weʾeslaḥ ... weʾerpaʾ (I will hear ... forgive ... heal); ḥillah ʾet-pene YHWH (entreated the face of YHWH, 33:12); ʿad-leʾen marpeʾ (until there was no healing, 36:16).
+4. **Includes and excludes**: Includes Ahab's humbling and the deferral of the evil to his son's days (1 Kgs 21:27-29); Josiah's soft heart, his tears and the promise that he will be gathered in peace before the evil comes (2 Kgs 22:18-20); the exiles who bring back to heart and seek favour (1 Kgs 8:47); YHWH's word at the dedication (2 Chr 7:14) and its fulfilment reign by reign in the same words: Rehoboam and the princes (12:6-7, 12), Hezekiah (32:26), Manasseh (33:12-13, 19), Josiah (34:27), and its refusal at the end (33:23; 36:12-13). Excludes the cancelling of the sentence, which Kings does not give: the evil is deferred, not removed (1 Kgs 21:29; 2 Kgs 23:26); pride and the hardened neck, which refuse to humble (2 Chr 32:25; 33:23; 36:12-13); and humbling imposed by defeat (hiphil, 13:18; 28:19) without turning. The entries differ in the answer: Kings states deferral, Chronicles hearing, forgiving and healing (see Open disagreements).
+5. **Belongs to**: U0161 Returning to YHWH and putting away the foreign gods [disputed: G05-003; g06.08]; U0281 seek YHWH and live [recorded: g06.08].
+6. **Contains**: U0161 Returning to YHWH and putting away the foreign gods [disputed: g06.08; G05-003].
+7. **Books**: 1 Kings, 2 Kings, 2 Chronicles.
+8. **Merged records**: 1Kgs.P3.concept.23, 2Kgs.P3.concept.21 (G05-003); 2Chr.P3.concept.02 (g06.08).
+9. **Open disagreements**:
+   1. Writer's note on the unit. G05-003 excludes the cancelling of the sentence ("the evil is deferred, not removed", 1 Kgs 21:29; 2 Kgs 23:26), while g06.08 includes forgiving and healing (2 Chr 7:14; 33:12-13). The members agreed that the entries are one idea by the same verb (knʿ) and the same act of humbling before YHWH; the difference lies in the answer each book records, and it is not decided here.
+   2. (g06.08) For the placement of return (g06.09), see g06.09: the 2 Chronicles record places return within humbling, while g06 wrote return in full under g06.01.
+   3. With U0432 (G05-075, "Hear in heaven and forgive": prayer toward this place). g06 judged g06.08 related but distinct: 2 Chr 7:14 «וַאֲנִי אֶשְׁמַע מִן־הַשָּׁמַיִם וְאֶסְלַח לְחַטָּאתָם» is YHWH's answer to Solomon's prayer "hear from heaven and forgive" (2 Chr 6:21, 25, 27, 30, 39 = 1 Kgs 8:30-50), and 1 Kgs 8:47 stands beside 2 Chr 7:14; but G05-075 is prayer toward the house and YHWH's hearing from his dwelling, g06.08 the people's humbling under judgement and God's hearing; the two meet at 2 Chr 7:14, which answers the prayer, and are two concepts. g05 judged them the same idea: 1 Kgs 8:30, 35; 9:3 and 2 Chr 7:14 are YHWH's answer to the dedication prayer, in its words: prayer and turning, heard from heaven and forgiven; g05 notes that g06.08 centres on humbling oneself (כנע), which Kings' prayer does not name, and that the hearing-and-forgiving answer is one idea with G05-075.
+   4. Writer's note on Belongs to and Contains: U0161 is named under both fields because two first-stage entries record opposite relations: G05-003 records itself beneath G05-001 (turning, now in U0161), while g06.08 records g06.09 (return, now in U0161) beneath itself by the 2 Chronicles record (item 2). The members did not judge these pairs in the joint stage. Since the records place each unit beneath the other, both relations are marked disputed and neither is decided here. g06.08 names g06.01 (U0281) in its Contains field only as the place where g06.09 is written.
 
 ### U0399. Idols and abominations: the idols in the heart and the abominations of the nations
 
-- **Name**: «הֶעֱלוּ גִלּוּלֵיהֶם עַל־לִבָּם» (Ezek 14:3); «כְּתֹעֲבוֹת הַגּוֹיִם אֲשֶׁר הוֹרִישׁ יְהוָה» (2 Kgs 16:3; 21:2).
-- **Description**: The idols that YHWH's people set up in their heart and in his temple, and the abominations of the nations whom YHWH drove out, done by Israel and by the kings of Judah (Ezek 14:3; 2 Kgs 16:3; 17:8; 21:2, 11).
-- **Original terms**: gillulim (idols); toʿevot (abominations); heʿelu gillulehem ʿal libbam (set up their idols in their heart); ketoʿavot haggoyim ʾasher horish YHWH (according to the abominations of the nations whom YHWH drove out, 2 Kgs 16:3; 21:2); beḥuqqot haggoyim (in the statutes of the nations, 2 Kgs 17:8).
-- **Includes and excludes**: Includes the idols and abominations in the temple and in the heart (Ezek 8; 14:1-11; 20:7-8); the doing of the abominations of the nations that YHWH drove out before Israel, by Ahaz and Manasseh and by Israel (2 Kgs 16:3; 17:8; 21:2, 11). Excludes the defilement of the sanctuary and the land that these bring (G05-096, U0444), and the high places (U0402, G05-010).
-- **Belongs to**: U0077 Idolatry, and whoring after other gods (G05-005, by its G05-004).
-- **Contains**: none.
-- **Books**: Ezekiel, 2 Kings.
-- **Merged records**: Ezek.concept.10, 2Kgs.P3.concept.08 (G05-005).
-- **Open disagreements**: None recorded. (G05-005 gives the reason of its merge: 2 Kings joins the two words as Ezekiel does, 2 Kgs 21:11, and Ezekiel too measures Israel by the nations around, Ezek 5:7; 11:12.)
+1. **Name**: «הֶעֱלוּ גִלּוּלֵיהֶם עַל־לִבָּם» (Ezek 14:3); «כְּתֹעֲבוֹת הַגּוֹיִם אֲשֶׁר הוֹרִישׁ יְהוָה» (2 Kgs 16:3; 21:2).
+2. **Description**: The idols that YHWH's people set up in their heart and in his temple, and the abominations of the nations whom YHWH drove out, done by Israel and by the kings of Judah (Ezek 14:3; 2 Kgs 16:3; 17:8; 21:2, 11).
+3. **Original terms**: gillulim (idols); toʿevot (abominations); heʿelu gillulehem ʿal libbam (set up their idols in their heart); ketoʿavot haggoyim ʾasher horish YHWH (according to the abominations of the nations whom YHWH drove out, 2 Kgs 16:3; 21:2); beḥuqqot haggoyim (in the statutes of the nations, 2 Kgs 17:8).
+4. **Includes and excludes**: Includes the idols and abominations in the temple and in the heart (Ezek 8; 14:1-11; 20:7-8); the doing of the abominations of the nations that YHWH drove out before Israel, by Ahaz and Manasseh and by Israel (2 Kgs 16:3; 17:8; 21:2, 11). Excludes the defilement of the sanctuary and the land that these bring (G05-096, U0444), and the high places (U0402, G05-010).
+5. **Belongs to**: U0077 Idolatry, and whoring after other gods [recorded: G05-005].
+6. **Contains**: None.
+7. **Books**: Ezekiel, 2 Kings.
+8. **Merged records**: Ezek.concept.10, 2Kgs.P3.concept.08 (G05-005).
+9. **Open disagreements**: None recorded. (G05-005 gives the reason of its merge: 2 Kings joins the two words as Ezekiel does, 2 Kgs 21:11, and Ezekiel too measures Israel by the nations around, Ezek 5:7; 11:12.)
 
 ### U0400. The sin of Jeroboam, "which he sinned and which he made Israel sin"
 
-- **Name**: «חַטֹּאות יָרָבְעָם אֲשֶׁר חָטָא וַאֲשֶׁר הֶחֱטִיא אֶת־יִשְׂרָאֵל» (1 Kgs 15:30, and the formula through 2 Kgs 15:28).
-- **Description**: The calves Jeroboam set up at Bethel and Dan, with his priests and his feast, a sin he sinned and made Israel sin, by which every king of Israel is judged and to which the fall of Israel is traced (2 Kgs 17:21-23).
-- **Original terms**: hattoʾot yarovʿam ben-nevat ʾasher ḥaṭaʾ waʾasher heḥeṭiʾ ʾet-yisraʾel (the sins of Jeroboam son of Nebat, which he sinned and which he made Israel sin); ʿegle hazzahav (the golden calves); hinneh ʾelohekha yisraʾel (behold your gods, Israel, 1 Kgs 12:28); wayhi haddavar hazzeh leḥaṭṭaʾt (this thing became a sin, 1 Kgs 12:30).
-- **Includes and excludes**: Includes the calves at Bethel and Dan, the priests from all the people and the feast devised of his own heart (1 Kgs 12:26-33); the formula by which every king of Israel is judged (1 Kgs 15:30 to 2 Kgs 15:28); the fall of Israel traced to it (2 Kgs 17:21-23); Josiah's breaking of the altar at Bethel (2 Kgs 23:15). Excludes the sentence on Jeroboam's house (U0417, G05-038).
-- **Belongs to**: U0077 Idolatry, and whoring after other gods (G05-008, by its G05-004).
-- **Contains**: none.
-- **Books**: 1 Kings, 2 Kings.
-- **Merged records**: 1Kgs.P3.concept.13, 2Kgs.P3.concept.06 (G05-008).
-- **Open disagreements**:
-  1. With U0183 (g02.E082, Worship and priesthood of man's making). g05 judged them related but distinct: worship and priesthood of man's making at Dan is in both (Judg 18:30-31, the Danite sanctuary with Micah's image; 1 Kgs 12:29-31, 33 «אֲשֶׁר־בָּדָא מִלִּבּוֹ»), but g02.E082 is the private shrines of Judges and G05-008 the king's institution and the formula carried through Kings; related by place and kind, not one. g02 judged them the same idea: 1 Kgs 12:28-33, calves, a house of high places, priests from all the people and a feast "devised of his own heart", is worship of man's making in YHWH's name, as Micah's image, house of gods and hired Levite, and Dan's sanctuary with its own priesthood (Judg 17-18; 18:30); g02 notes that G05-008 is defined by Jeroboam's sin as the formula judging the kings of Israel, and that both places name Dan.
+1. **Name**: «חַטֹּאות יָרָבְעָם אֲשֶׁר חָטָא וַאֲשֶׁר הֶחֱטִיא אֶת־יִשְׂרָאֵל» (1 Kgs 15:30, and the formula through 2 Kgs 15:28).
+2. **Description**: The calves Jeroboam set up at Bethel and Dan, with his priests and his feast, a sin he sinned and made Israel sin, by which every king of Israel is judged and to which the fall of Israel is traced (2 Kgs 17:21-23).
+3. **Original terms**: hattoʾot yarovʿam ben-nevat ʾasher ḥaṭaʾ waʾasher heḥeṭiʾ ʾet-yisraʾel (the sins of Jeroboam son of Nebat, which he sinned and which he made Israel sin); ʿegle hazzahav (the golden calves); hinneh ʾelohekha yisraʾel (behold your gods, Israel, 1 Kgs 12:28); wayhi haddavar hazzeh leḥaṭṭaʾt (this thing became a sin, 1 Kgs 12:30).
+4. **Includes and excludes**: Includes the calves at Bethel and Dan, the priests from all the people and the feast devised of his own heart (1 Kgs 12:26-33); the formula by which every king of Israel is judged (1 Kgs 15:30 to 2 Kgs 15:28); the fall of Israel traced to it (2 Kgs 17:21-23); Josiah's breaking of the altar at Bethel (2 Kgs 23:15). Excludes the sentence on Jeroboam's house (U0417, G05-038).
+5. **Belongs to**: U0077 Idolatry, and whoring after other gods [recorded: G05-008].
+6. **Contains**: None.
+7. **Books**: 1 Kings, 2 Kings.
+8. **Merged records**: 1Kgs.P3.concept.13, 2Kgs.P3.concept.06 (G05-008).
+9. **Open disagreements**:
+   1. With U0183 (g02.E082, Worship and priesthood of man's making). g05 judged them related but distinct: worship and priesthood of man's making at Dan is in both (Judg 18:30-31, the Danite sanctuary with Micah's image; 1 Kgs 12:29-31, 33 «אֲשֶׁר־בָּדָא מִלִּבּוֹ»), but g02.E082 is the private shrines of Judges and G05-008 the king's institution and the formula carried through Kings; related by place and kind, not one. g02 judged them the same idea: 1 Kgs 12:28-33, calves, a house of high places, priests from all the people and a feast "devised of his own heart", is worship of man's making in YHWH's name, as Micah's image, house of gods and hired Levite, and Dan's sanctuary with its own priesthood (Judg 17-18; 18:30); g02 notes that G05-008 is defined by Jeroboam's sin as the formula judging the kings of Israel, and that both places name Dan.
 
 ### U0401. YHWH or Baal: "If YHWH is God, go after him"
 
-- **Name**: «עַד־מָתַי אַתֶּם פֹּסְחִים עַל־שְׁתֵּי הַסְּעִפִּים אִם־יְהוָה הָאֱלֹהִים לְכוּ אַחֲרָיו וְאִם־הַבַּעַל לְכוּ אַחֲרָיו» (1 Kgs 18:21).
-- **Description**: The choice set before the people at Carmel between YHWH and Baal, answered by Baal's silence and YHWH's fire, against the kings who served Baal.
-- **Original terms**: ʾim-YHWH haʾelohim lekhu ʾaḥaraw (if YHWH is God, go after him); weʾen qol weʾen ʿoneh (there was no voice and no one answering, 1 Kgs 18:26); ʿavad ʾet-habbaʿal (serve Baal).
-- **Includes and excludes**: Includes the choice set before the people at Carmel, the silence of Baal and the fire of YHWH; Ahab's and Ahaziah's service of Baal (1 Kgs 16:31; 22:54). Excludes the confession that follows, "YHWH, he is God" (G05-064, in U0125), and the remnant who did not bow to Baal (G05-017, U0302).
-- **Belongs to**: U0077 Idolatry, and whoring after other gods (agreed; G05-009, by its G05-004); U0125 YHWH is one: YHWH is God, and there is none beside him (G05-009, by its G05-064 YHWH alone is God).
-- **Contains**: none.
-- **Books**: 1 Kings.
-- **Merged records**: 1Kgs.P3.concept.17 (G05-009).
-- **Open disagreements**:
-  1. With U0388 (g04.63, Undivided allegiance: rival worship cut off). g05 judged them related but distinct: divided worship is shared (Zeph 1:5 «הַנִּשְׁבָּעִים לַיהוָה וְהַנִּשְׁבָּעִים בְּמַלְכָּם» and the remnant of Baal, 1:4, which the Zephaniah record sets beside 1 Kgs 18:21), but g04.63 is YHWH's claim to all worship and his cutting off of rivals, G05-009 the people's choice at Carmel; near, not one. g04 judged them the same idea: both are the divided allegiance between YHWH and Baal, which YHWH does not allow (Zeph 1:4-5; 1 Kgs 18:21, named in g04.63); g04 notes that G05-009 may hold the Carmel narrative as its own centre.
+1. **Name**: «עַד־מָתַי אַתֶּם פֹּסְחִים עַל־שְׁתֵּי הַסְּעִפִּים אִם־יְהוָה הָאֱלֹהִים לְכוּ אַחֲרָיו וְאִם־הַבַּעַל לְכוּ אַחֲרָיו» (1 Kgs 18:21).
+2. **Description**: The choice set before the people at Carmel between YHWH and Baal, answered by Baal's silence and YHWH's fire, against the kings who served Baal.
+3. **Original terms**: ʾim-YHWH haʾelohim lekhu ʾaḥaraw (if YHWH is God, go after him); weʾen qol weʾen ʿoneh (there was no voice and no one answering, 1 Kgs 18:26); ʿavad ʾet-habbaʿal (serve Baal).
+4. **Includes and excludes**: Includes the choice set before the people at Carmel, the silence of Baal and the fire of YHWH; Ahab's and Ahaziah's service of Baal (1 Kgs 16:31; 22:54). Excludes the confession that follows, "YHWH, he is God" (G05-064, in U0125), and the remnant who did not bow to Baal (G05-017, U0302).
+5. **Belongs to**: U0077 Idolatry, and whoring after other gods [agreed]; U0125 YHWH is one: YHWH is God, and there is none beside him [recorded: G05-009].
+6. **Contains**: None.
+7. **Books**: 1 Kings.
+8. **Merged records**: 1Kgs.P3.concept.17 (G05-009).
+9. **Open disagreements**:
+   1. With U0388 (g04.63, Undivided allegiance: rival worship cut off). g05 judged them related but distinct: divided worship is shared (Zeph 1:5 «הַנִּשְׁבָּעִים לַיהוָה וְהַנִּשְׁבָּעִים בְּמַלְכָּם» and the remnant of Baal, 1:4, which the Zephaniah record sets beside 1 Kgs 18:21), but g04.63 is YHWH's claim to all worship and his cutting off of rivals, G05-009 the people's choice at Carmel; near, not one. g04 judged them the same idea: both are the divided allegiance between YHWH and Baal, which YHWH does not allow (Zeph 1:4-5; 1 Kgs 18:21, named in g04.63); g04 notes that G05-009 may hold the Carmel narrative as its own centre.
 
 ### U0402. The high places: worship outside the place YHWH chose
 
-- **Name**: «רַק הַבָּמוֹת לֹא־סָרוּ» (2 Kgs 12:4, the formula of the kings of Judah; «אַךְ הַבָּמוֹת לֹא־סָרוּ», 1 Kgs 22:44).
-- **Description**: The high places on which the people still sacrificed and burned incense, outside the house built for YHWH's name, kept by most kings of Judah and removed by Hezekiah and Josiah.
-- **Original terms**: bamot (high places); raq habbamot loʾ-saru (only the high places were not removed); bet bamot (house of high places, 1 Kgs 12:31); kohane habbamot (priests of the high places).
-- **Includes and excludes**: Includes the people's sacrifice on the high places "because no house had yet been built for the name of YHWH" (1 Kgs 3:2); Solomon's high places for foreign gods (1 Kgs 11:7); Jeroboam's houses of high places; the reservation in the praise of good kings of Judah; their removal by Hezekiah and Josiah (2 Kgs 18:4, 22; 23:8, 13). Excludes the high places of Topheth in Jeremiah (Jer 7:31), which the Jeremiah record holds within forsaking (G05-004, U0077).
-- **Belongs to**: U0077 Idolatry, and whoring after other gods (G05-010, by its G05-004); U0040 Zion, the place YHWH chose for his dwelling (G05-010, by its G05-070 the house called by YHWH's name).
-- **Contains**: none.
-- **Books**: 1 Kings, 2 Kings.
-- **Merged records**: 1Kgs.P3.concept.28, 2Kgs.P3.concept.07 (G05-010).
-- **Open disagreements**: None recorded. (G05-010 gives the reason of its merge: one word and one formula, «רַק הַבָּמוֹת לֹא־סָרוּ», in both books.)
+1. **Name**: «רַק הַבָּמוֹת לֹא־סָרוּ» (2 Kgs 12:4, the formula of the kings of Judah; «אַךְ הַבָּמוֹת לֹא־סָרוּ», 1 Kgs 22:44).
+2. **Description**: The high places on which the people still sacrificed and burned incense, outside the house built for YHWH's name, kept by most kings of Judah and removed by Hezekiah and Josiah.
+3. **Original terms**: bamot (high places); raq habbamot loʾ-saru (only the high places were not removed); bet bamot (house of high places, 1 Kgs 12:31); kohane habbamot (priests of the high places).
+4. **Includes and excludes**: Includes the people's sacrifice on the high places "because there was no house built unto the name of YHWH" (1 Kgs 3:2); Solomon's high places for foreign gods (1 Kgs 11:7); Jeroboam's houses of high places; the reservation in the praise of good kings of Judah; their removal by Hezekiah and Josiah (2 Kgs 18:4, 22; 23:8, 13). Excludes the high places of Topheth in Jeremiah (Jer 7:31), which the Jeremiah record holds within forsaking (G05-004, U0077).
+5. **Belongs to**: U0077 Idolatry, and whoring after other gods [recorded: G05-010]; U0040 Zion, the place YHWH chose for his dwelling [recorded: G05-010].
+6. **Contains**: None.
+7. **Books**: 1 Kings, 2 Kings.
+8. **Merged records**: 1Kgs.P3.concept.28, 2Kgs.P3.concept.07 (G05-010).
+9. **Open disagreements**: None recorded. (G05-010 gives the reason of its merge: one word and one formula, «רַק הַבָּמוֹת לֹא־סָרוּ», in both books. Writer's note: in 1 Kings the formula reads «אַךְ הַבָּמוֹת לֹא־סָרוּ», 22:44.)
 
 ### U0403. Inquiring of YHWH or of other gods
 
