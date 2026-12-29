@@ -1276,3 +1276,112 @@ The other matters of Nehemiah are gathered into R02-001 (Neh.ho.3), R02-005 (Neh
 - **Books and records.** Nehemiah Neh.ho.13 (running log).
 - **Positions.** Outside Scripture; consulted as a writing of a later period only, and not used for meaning (Neh.ho.13).
 - **What would settle it.** Nothing is required in this pass. Entered because every handed-on matter is gathered into the register.
+
+## James
+
+The other matters of James are gathered into R02-001 (H-Jas-01), R02-003 (H-Jas-02, H-Jas-04, H-Jas-12), R02-004 (H-Jas-05), R02-011 (H-Jas-21) and R02-071 (H-Jas-06).
+
+### R02-154. James 2:14-26 beside Romans 3:27-4:25 and Galatians 2:16-3:9, and the senses of δικαιόω and πίστις
+
+- **Books and records.** James H-Jas-03 (links Jas.P3.link.h3, Jas.2.21b>L5 to Rom 4; Jas.P3.link.h4, Jas.2.21b>L6 to Gal 3:6; word-senses Jas.P3.sense.13, sense.14; readings Jas.P3.reading.5; corrections Jas.P3.corr.5); Galatians Gal.P3.H012 (Gal.3.6a>L4, removed; Jas.2.21b, inbound). Rule: R02-003.
+- **The matter.** James and Romans share the form of Gen 15:6 (δέ; Ἀβραάμ, against the Septuagint's καί and Ἀβράμ) and the words ἐξ ἔργων ἐδικαιώθη; Galatians quotes Gen 15:6 in another construction. Whether James answers Paul's use of Gen 15:6, and in what senses each uses δικαιόω, πίστις and ἔργα, is not settled.
+- **Positions.**
+  1. In James the verdict of 2:21-25 is God's: the scripture is fulfilled and Abraham is called God's friend. James's works are the offering of Isaac and Rahab's reception of the messengers; Romans's works are the works of the law before which Abraham was reckoned righteous; James's faith in 2:14-19 is a faith said and not done, which the demons share. Neither letter refers to the other, and their dates overlap (H-Jas-03).
+  2. Undecided whether James answers Paul; both quote Gen 15:6 in the same Greek form, James names no letter, and the order of the two is not given (Gal.P3.H012).
+- **Support.** The Greek of the three texts; Gen 15:6 and 22:9 checked in CCAT Rahlfs.
+- **What would settle it.** A study of the concept across Genesis 15 and 22, James, Romans and Galatians by the concept council, with the senses of δικαιόω, πίστις and ἔργα decided at each place by reading (H-Jas-03); the James analyst's judgement and the concept study of faith and works (Gal.P3.H012).
+
+### R02-155. The source, subject and sense of James 4:5
+
+- **Books and records.** James H-Jas-07 (word-senses Jas.P3.sense.22; corrections Jas.P3.corr.4; synopses Jas.4.4a). Rule for the source: R02-011.
+- **The matter.** James introduces the words as scripture («ἡ γραφὴ λέγει»), but no text of the Old Testament has them.
+- **Positions.** Undecided between two readings (H-Jas-07): (a) God yearns jealously over the spirit he made to dwell in us, which fits the image of adultery in 4:4 and Exod 20:5; 34:14; (b) the spirit that dwells in us yearns enviously, which fits 4:1-2. Whether 4:5 is one sentence or two questions bears on it; 4:6 «μείζονα δὲ δίδωσιν χάριν» favours (a) slightly.
+- **Support.** The Greek; Exod 20:5 and 34:14 checked in Rahlfs («θεὸς ζηλωτής»). Hermas, Mandate 3.1 bears on κατῴκισεν with πνεῦμα (citation needed: not in the library).
+- **What would settle it.** A study of φθόνος and ἐπιποθέω in the Greek Old Testament and the writings of the period, and of the jealousy of God as a concept across Scripture.
+
+### R02-156. James 5:6b «οὐκ ἀντιτάσσεται ὑμῖν»: statement or question, and its subject
+
+- **Books and records.** James H-Jas-08 (word-senses Jas.P3.sense.29; referents Jas.P3.ref.13; titles Jas.P3.title.12; synopses Jas.5.1a).
+- **Positions.** Three readings stay open (H-Jas-08): (a) a statement, the righteous one does not resist them; (b) a question with the righteous one as subject; (c) a question with God as subject, "does he not oppose you?", taking up 4:6 «ὁ θεὸς ὑπερηφάνοις ἀντιτάσσεται». SBLGNT prints a question mark, which favours (b) or (c) but is an editorial decision. Who the righteous one is (the righteous poor as a class, Jesus, or another) is not established by the text.
+- **Support.** The verb occurs in James only at 4:6 and 5:6.
+- **What would settle it.** A study of the verse with the use of ὁ δίκαιος in Wis 2:10-20 and Isa 57:1, and of the punctuation in the earliest editions and versions (citation needed).
+
+### R02-157. Who "the twelve tribes in the dispersion" are (James 1:1)
+
+- **Books and records.** James H-Jas-09 (referents Jas.P3.ref.4; synopses Jas.1.1a). Related: R02-186 (the hearers of 1 Peter).
+- **Positions.** Not established by the text: believers from Israel scattered outside the land, or the whole people of God named as Israel scattered in the world. The letter calls Abraham "our father" (2:21), speaks of a "synagogue" (2:2), and never speaks of Gentiles (H-Jas-09).
+- **What would settle it.** A study of the twelve tribes and the dispersion as a concept across Scripture (Deut 30:4; Isa 49:6; Ps 147:2; 1 Pet 1:1; Rev 7:4-8).
+
+### R02-158. Whether the rich man of James 1:10 is a brother
+
+- **Books and records.** James H-Jas-10 (referents Jas.P3.ref.5; synopses Jas.1.9a).
+- **Positions.** Undecided. The grammar lets ὁ ἀδελφός carry over to ὁ πλούσιος, and the call to boast in his humiliation would then be an exhortation; elsewhere in James the rich are outside the brotherhood and oppress it (2:6-7; 5:1-6), and "his humiliation" would then be irony (H-Jas-10).
+- **What would settle it.** A decision by reading 1:9-11 with 2:1-7 and 5:1-6, after the concept of the lowly and the rich is studied across the book.
+
+### R02-159. James 2:1: question or command, and the construction of τῆς δόξης
+
+- **Books and records.** James H-Jas-11 (corrections Jas.P3.corr.2; synopses Jas.2.1b; titles, "the Lord of glory"). Rule: R02-010.
+- **Positions.** SBLGNT prints 2:1 as a question; other editions read a command; the rebuke is the same either way. τῆς δόξης may qualify the Lord ("our glorious Lord Jesus Christ"), stand in apposition ("Jesus Christ, the glory"), or qualify the faith; the analyst reads it with the Lord, as the nearest noun and as 1 Cor 2:8 «τὸν κύριον τῆς δόξης», without deciding the others (H-Jas-11).
+- **What would settle it.** A decision by the council on the punctuation of the project's edition, and a study of the title "the Lord of glory".
+
+### R02-160. Where the objector's words end (James 2:18-19)
+
+- **Books and records.** James H-Jas-13 (structure Jas.P3.struct.10; synopses Jas.2.18a).
+- **Positions.** Not marked by the text: the objector may say only «σὺ πίστιν ἔχεις, κἀγὼ ἔργα ἔχω», with James answering from «δεῖξόν μοι», or the objection may run on into 2:19. The argument stands either way: faith shows itself by works (H-Jas-13).
+- **What would settle it.** A study of the form of the diatribe in James and in writings of the period.
+
+### R02-161. The syntax of James 3:6
+
+- **Books and records.** James H-Jas-14 (synopses Jas.3.6a; images, the tongue a fire).
+- **Positions.** Undecided. «ὁ κόσμος τῆς ἀδικίας» may be predicate or subject of what follows, and «ἡ γλῶσσα καθίσταται ἐν τοῖς μέλεσιν ἡμῶν» may begin a new sentence. That the tongue is a fire set alight by Gehenna, which stains the whole body, is clear under every reading (H-Jas-14).
+- **What would settle it.** A decision by reading, with the punctuation of the earliest editions and versions.
+
+### R02-162. Whether «φονεύετε» (James 4:2) is meant literally
+
+- **Books and records.** James H-Jas-15 (synopses Jas.4.1a).
+- **Positions.** Undecided: killing in the conflicts of the time, or hatred named as murder, as the commandment is read in 2:11 and as Matt 5:21-22 and 1 John 3:15 do. The conjecture φθονεῖτε is not in the text and is not adopted; SBLGNT has no variant here (H-Jas-15).
+- **What would settle it.** A reading of 4:1-3 with 2:11 and 5:6.
+
+### R02-163. Whose soul is saved and whose sins are covered (James 5:20)
+
+- **Books and records.** James H-Jas-16 (synopses Jas.5.19a; structure Jas.P3.struct.4).
+- **Positions.** Undecided. «ψυχὴν αὐτοῦ» (SBLGNT, with the mark of a variant) may be the soul of the sinner turned back or of the one who turns him; the sins covered may be either's. The sinner's soul is the nearer reading, since αὐτοῦ in «ἐκ πλάνης ὁδοῦ αὐτοῦ» in the same sentence is the sinner (H-Jas-16).
+- **Support.** Prov 10:12 (WLC and Rahlfs) and 1 Pet 4:8 bear on the covering of sins.
+- **What would settle it.** A study of the covering of sins as a concept across Scripture, and of the variant in 5:20 (R02-010).
+
+### R02-164. Who "the Lord" is in James where the text does not name him
+
+- **Books and records.** James H-Jas-17 (referents Jas.P3.ref.3 and the referent of God; word-senses Jas.P3.sense.24).
+- **Positions.** 1:1 and 2:1 name the Lord Jesus Christ; in 5:4 «κυρίου Σαβαώθ» is God; in 5:7-8 the coming of the Lord is probably the Lord Jesus Christ, but the text does not say so; in 5:10-11 the Lord who gave Job his end is God; in 5:14-15 "the name of the Lord" and "the Lord will raise him" are not decided; in 1:7, 3:9, 4:10, 4:15 the reference is God or not decided. The text joins God and the Lord Jesus Christ in one service (1:1) and does not mark the change of referent (H-Jas-17).
+- **What would settle it.** A study of κύριος in James with the same use in the other letters, by the concept council. Related: R02-190 (1 Pet 2:13), R02-223 (Jude 9, 14), R02-257 (Heb 12:14).
+
+### R02-165. "The good name called over you" (James 2:7)
+
+- **Books and records.** James H-Jas-18 (referents Jas.P3.ref.3).
+- **Positions.** Undecided: the name of the Lord Jesus Christ named in 2:1, or the name of God. The phrase is the Old Testament phrase for the name of the LORD called over his people (H-Jas-18).
+- **Support.** Deut 28:10 and Amos 9:12 in Rahlfs («τὸ ὄνομα κυρίου ἐπικέκληταί σοι»; «ἐφ᾽ οὓς ἐπικέκληται τὸ ὄνομά μου»); Jer 14:9.
+- **What would settle it.** The study of R02-164, and a study of the name called over a people across Scripture (Acts 15:17 cites Amos 9:12).
+
+### R02-166. The sense of ἀπείραστος (James 1:13)
+
+- **Books and records.** James H-Jas-19 (word-senses Jas.P3.sense.2).
+- **Positions.** Undecided between "not temptable by evil" and "without part in evil"; the logic of the sentence favours the first slightly. The word occurs nowhere else in Scripture or in the Greek Old Testament (H-Jas-19).
+- **What would settle it.** A lexical study of the word in Greek writings of the period (citation needed: BDAG and LSJ are not in the library).
+
+### R02-167. The time of the coming of the Lord that "has drawn near" (James 5:8-9), and the time and scope of the discourses of Luke 17:20-37 and 21:5-36
+
+- **Books and records.** James H-Jas-20 (word-senses Jas.P3.sense.24; synopses Jas.5.7b); Luke Luke.P3.H-06 (Luke.17.20a-17.34a; Luke.21.5b-21.34a; word-senses, ἡ γενεὰ αὕτη). The same question is handed on, for their own passages, by Matthew H-03, Mark Mark.P3.H-04 and Revelation Rev.P3.H09.
+- **The matter.** James says that the coming of the Lord has drawn near and the judge stands at the doors, with no date or event. Luke 21:20-24 speaks of Jerusalem surrounded by armies and trodden by the nations, 21:25-28 of the Son of Man coming in a cloud, and 21:32 says that "this generation" will not pass away until all things take place.
+- **Positions.**
+  1. The wording of James states nearness and gives no date or event (H-Jas-20).
+  2. In Luke "this generation" is the generation then living (7:31; 11:29-32, 50-51; 17:25); the text does not join or separate the fall of Jerusalem and the coming of the Son of Man in so many words (Luke.P3.H-06).
+  3. An outside reading, recorded and neither adopted nor rejected: J. Stuart Russell, The Parousia (1878, tier 8), reads these verses of a coming in judgement within the lifetime of the hearers, fulfilled in the generation of AD 70 (H-Jas-20; Luke.P3.H-06). Russell's work is not in the library (citation needed).
+- **Support.** Jas 5:8-9; Luke 21:32 «οὐ μὴ παρέλθῃ ἡ γενεὰ αὕτη ἕως ἂν πάντα γένηται».
+- **What would settle it.** The concept study of the coming of the Lord and its nearness across the New Testament (H-Jas-20), and of the coming of the Son of Man, with the Matthew and Mark discourses (Luke.P3.H-06).
+
+### R02-168. Who "us" are in James 1:18
+
+- **Books and records.** James H-Jas-22 (concepts "the word of truth", "firstfruits of his creatures"; synopses Jas.1.13b). Related: R02-205 (the seed of 1 John 3:9).
+- **Positions.** (1) The people God brought forth by the word, the writer and his hearers, made firstfruits of his creatures; the word is the same word that is implanted and saves (1:21); the context of 1:19-25 favours this (the analyst's reading). (2) The creation of man by the word (another reading) (H-Jas-22).
+- **Support.** The Greek; Jer 2:3 checked in Rahlfs.
+- **What would settle it.** A study of begetting by the word across Scripture (Deut 32:18; 1 Pet 1:23; John 1:13), by the concept council.
