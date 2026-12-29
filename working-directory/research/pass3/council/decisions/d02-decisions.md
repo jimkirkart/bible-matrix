@@ -344,3 +344,129 @@ The decisions are written under the brief `instructions/pass3/BRIEF-concept-coun
 **Decision and reason.** Two concepts, which meet in Malachi. The text names honour and fear as the dues of two relations, of the son to the father and of the servant to the master (Mal 1:6), and the books that return to each give each its own matter: 1 Sam 2:29-30 and Mal 1:6-14 the honour given or withheld in what is offered; Exod 20:20, Job 28:28, Prov 1:7 and Mal 3:16-20 the fear. Mal 1:6; 2:5; 3:16, 20 stand in both, which is an overlap recorded between two concepts.
 
 **Change to the list.** None to the merges. Record in both units that they overlap at Mal 1:6; 2:5; 3:16, 20. Remove the bullet from U0078's Open disagreements and bullet 1 from U0196's.
+
+## 25. U0082 (with U0079): the righteous sufferer without cause in Job and in the Psalms
+
+**Question.** Whether the Job record of suffering without cause (Job.P3.concept.4) and the Psalms record of the righteous sufferer who bears reproach for YHWH's sake and is answered (Ps.P3.CON25), merged in U0082 by g01-083, are one concept; and, with it, whether "for nothing" in Job 2:3 and 9:17 belongs to U0079 Serving God for nothing or to U0082.
+
+**Entries and records.** U0082 merges Job.P3.concept.4 "suffering without cause" (2:3; 3:23; 9:17; 30:20) and Ps.P3.CON25 (the one hated without cause, for YHWH's sake, crying as forsaken and answered). U0079 merges Job.P3.concept.2 "serving God for nothing" (1:9-11; 2:3; 9:17; 22:2-3; 35:7; 41:3). The direction between Job and the Psalms is not settled by the reference of facts (H-Job-07): both are placed at the head of the order with overlapping ranges.
+
+**Options and support.**
+- One concept. In both books the affliction falls on one who has not deserved it, and both name it «חִנָּם»: «וַתְּסִיתֵנִי בוֹ לְבַלְּעוֹ חִנָּם» (Job 2:3), «וְהִרְבָּה פְצָעַי חִנָּם» (9:17); «כִּי־חִנָּם טָמְנוּ־לִי שַׁחַת רִשְׁתָּם» (Ps 35:7), «שֹׂנְאַי חִנָּם» (35:19; 69:5). Both have the cry of the unanswered in one form: «אֲשַׁוַּע אֵלֶיךָ וְלֹא תַעֲנֵנִי» (Job 30:20); «אֱלֹהַי אֶקְרָא יוֹמָם וְלֹא תַעֲנֶה» (Ps 22:3).
+- Two concepts. The Psalms record defines its sufferer as one who bears reproach for YHWH's sake (Ps 69:8 «כִּי־עָלֶיךָ נָשָׂאתִי חֶרְפָּה»; 44:23 «כִּי־עָלֶיךָ הֹרַגְנוּ כָל־הַיּוֹם») at the hands of enemies, who is answered; the Job record defines it by the reader's knowledge of Job's innocence, with God as the one who strikes, and Job is answered only from the storm.
+
+**Decision and reason.** One concept, with two forms. The idea both books return to is the affliction of the righteous that is not the due of his own sin, named by the same word and voiced in the same cry; the specification counts an idea that the text takes up "in other books, in the same form or in different forms" as one concept, and the books here give it two forms: in the Psalms, reproach borne at the hands of enemies for YHWH's sake; in Job, the blow that God permits on a blameless man. Those forms differ in agent and outcome, and the concept study records them apart; they do not make two ideas, since both books exclude the same thing, suffering as the sufferer's own punishment (Ps.P3.CON25 excludes it; Job.P3.concept.4 excludes it as the friends' assumption). The later reading of Ps 22, 35 and 69 of the Christ (Matt 27:46; John 2:17; 15:25) is later Scripture's disclosure and is recorded apart. On "for nothing": Job 1:9 «הַחִנָּם יָרֵא אִיּוֹב אֱלֹהִים» means serving without gain, the idea of U0079; Job 2:3 takes up the adversary's word and answers that Job was struck «חִנָּם», without cause; 9:17 has the same sense. Job 2:3 therefore stands in both units, as the Job analyst placed it, and 9:17 belongs to U0082. This is a matter of passages within two concepts, not of their merging.
+
+**Change to the list.** None to the merges. Remove the bullets from the Open disagreements of U0082 and U0079; state in U0082's Includes and excludes the two forms; in U0079, note that Job 9:17 belongs with U0082 and that Job 2:3 stands in both.
+
+## 26. U0087: the two ways in Job, the Psalms and Proverbs
+
+**Question.** Whether the Job record of the fate of the wicked (Job.P3.concept.13), which is the friends' teaching contested in the book and judged in 42:7, and the Psalms and Proverbs records, which affirm the two ways and their end, are one concept.
+
+**Entries and records.** U0087 merges Job.P3.concept.13 and Ps.P3.CON08 (g01-088) and Prov.P3.concept.3 (g03 16). Job.P3.concept.13 includes the friends' teaching, Job's answer that the wicked prosper (12:6; 21:7-34; 24:1-17), and the LORD's own abasing of the wicked (38:13-15; 40:11-13). What the verdict of Job 42:7 approves and condemns is handed on (H-Job-02).
+
+**Options and support.**
+- One concept. The same words and images: «וְתִקְוַת חָנֵף תֹּאבֵד» (Job 8:13), «וְדֶרֶךְ רְשָׁעִים תֹּאבֵד» (Ps 1:6), «וְתִקְוַת רְשָׁעִים תֹּאבֵד» (Prov 10:28); the chaff before the wind, «יִהְיוּ כְּתֶבֶן לִפְנֵי־רוּחַ וּכְמֹץ גְּנָבַתּוּ סוּפָה» (Job 21:18) and «כַּמֹּץ אֲשֶׁר־תִּדְּפֶנּוּ רוּחַ» (Ps 1:4); the same scandal, «מַדּוּעַ רְשָׁעִים יִחְיוּ» (Job 21:7) and «שְׁלוֹם רְשָׁעִים אֶרְאֶה» (Ps 73:3), resolved in the Psalm by their end (73:17 «אָבִינָה לְאַחֲרִיתָם»).
+- Two concepts. The Job record holds a teaching that the book contests and the LORD's verdict judges (42:7), while the Psalms and Proverbs affirm the two ways as YHWH's knowing of the one and the perishing of the other.
+
+**Decision and reason.** One concept. Job, the Psalms and Proverbs speak of the same idea, the outcome of the righteous and of the wicked from YHWH, in the same words; what differs is how each book treats it. The Psalms themselves face the scandal that Job presses (Ps 73:3, 12-13) and answer it by the end of the wicked, and the Job record includes the LORD's own abasing of the wicked (38:13-15; 40:11-13), so that the book of Job does not deny the idea but contests the friends' use of it against Job. The concept study records each statement with its speaker; which of the friends' statements the verdict of 42:7 condemns remains the matter handed on in H-Job-02 and is not decided here.
+
+**Change to the list.** None. Remove the bullet from g01-088 and the writer's bullet on Proverbs from U0087's Open disagreements, and state in its Includes and excludes that the Job passages are included with their speakers, the friends' application of the teaching to Job being the matter of H-Job-02.
+
+## 27. U0089: discipline taught by Job's friends and by Elihu, by Proverbs and by Hebrews
+
+**Question.** Whether the teaching on discipline spoken by Eliphaz (Job 5:17-18) and Elihu (33:14-30; 36:8-15) is one concept with the teaching of Proverbs and Hebrews, as U0089 merges them.
+
+**Entries and records.** U0089 merges Job.P3.concept.15 (g01-090), Prov.P3.concept.7 (g03 23.1.1) and Heb.P3.C.024 (g08.E45). The Job record excludes "the book's own cause of Job's suffering, which is the test of 1-2, not discipline for sin". The members judged the entries one idea; the writer left the matter, as in U0087, for the standing council.
+
+**Options and support.**
+- One concept. The wording is the same: «הִנֵּה אַשְׁרֵי אֱנוֹשׁ יוֹכִחֶנּוּ אֱלוֹהַּ וּמוּסַר שַׁדַּי אַל־תִּמְאָס» (Job 5:17) and «מוּסַר יְהוָה בְּנִי אַל־תִּמְאָס וְאַל־תָּקֹץ בְּתוֹכַחְתּוֹ כִּי אֶת אֲשֶׁר יֶאֱהַב יְהוָה יוֹכִיחַ» (Prov 3:11-12), which Hebrews quotes, «Υἱέ μου, μὴ ὀλιγώρει παιδείας κυρίου ... ὃν γὰρ ἀγαπᾷ κύριος παιδεύει» (Heb 12:5-6); Elihu's «וַיִּגֶל אָזְנָם לַמּוּסָר» (Job 36:10) and «יְחַלֵּץ עָנִי בְעָנְיוֹ» (36:15) give the same purpose of suffering, to turn a man back.
+- Two concepts. In Job the teaching is spoken by men whom YHWH rebukes (42:7 «כִּי לֹא דִבַּרְתֶּם אֵלַי נְכוֹנָה»), and the book's own cause of Job's suffering is the test, not discipline.
+
+**Decision and reason.** One concept. Eliphaz and Proverbs state the idea in almost the same words, and the idea itself, that God disciplines those he loves so that they turn and live, is the same in Elihu, Proverbs and Hebrews. That Job's suffering was not discipline (Job 1-2) is a judgement about its application to Job, which the Job record already keeps by excluding the book's own cause; it does not make the teaching another idea. What the verdict of 42:7 condemns in the friends' words is the matter handed on in H-Job-02, which this decision leaves where it is. The difference between the entries on human fathers' discipline (Prov 13:24 included; Heb 12:9-10 used as comparison) is a difference of what each includes within the one concept, not a second concept.
+
+**Change to the list.** None. Remove the writer's bullet from U0089's Open disagreements, and state in its Includes and excludes that the Job passages are included with their speakers, and that the book's own cause of Job's suffering (the test of Job 1-2) is excluded.
+
+## 28. U0091 and U0044: the afflicted and needy whom YHWH hears and defends, and God who sees affliction and hears the cry
+
+**Question.** Whether U0091 (g01-092) is one concept with U0044 God sees the affliction, hears the cry, and remembers (g01-045).
+
+**Entries and records.** U0091 merges Job.P3.concept.19 and Ps.P3.CON10. U0044 holds Gen 16:11; 29:32; Exod 2:23-25; 3:7-9; 22:21-26 and Lamentations' pleas; it excludes the remembering of the afflicted soul itself.
+
+**Options and support.**
+- One concept. Both are YHWH hearing the cry of the afflicted in the same words: «צַעֲקַת עֲנִיִּים יִשְׁמָע» (Job 34:28); «לֹא־שָׁכַח צַעֲקַת עניים» (Ps 9:13); «רָאֹה רָאִיתִי אֶת־עֳנִי עַמִּי ... וְאֶת־צַעֲקָתָם שָׁמַעְתִּי» (Exod 3:7); «כִּי אִם־צָעֹק יִצְעַק אֵלַי שָׁמֹעַ אֶשְׁמַע צַעֲקָתוֹ» (Exod 22:22), of the widow and the orphan.
+- Two concepts. U0091 also holds YHWH's taking up the cause of the poor against their oppressors and his rising to save them: «יַעֲשֶׂה יְהוָה דִּין עָנִי מִשְׁפַּט אֶבְיֹנִים» (Ps 140:13); «מִשֹּׁד עֲנִיִּים ... עַתָּה אָקוּם יֹאמַר יְהוָה» (12:6); «כִּי־יַצִּיל אֶבְיוֹן מְשַׁוֵּעַ» (72:12). U0044 holds God's seeing and remembering of persons who are not the poor (Hagar, Leah, Rachel, Noah).
+
+**Decision and reason.** Two concepts that overlap. Where the text speaks of YHWH hearing the cry of the afflicted, the two units speak of the same thing in the same words (Exod 22:21-26; Job 34:28; Ps 9:13), and that overlap is to be recorded. But each holds what the other does not: U0091 the afflicted and needy as a class whose cause YHWH pleads and whose oppressors he judges, U0044 God's seeing and remembering in the narratives of persons and of the people in Egypt. Neither contains the other, so the relation is an overlap.
+
+**Change to the list.** None to the merges. Record in both units that they overlap where YHWH hears the cry of the afflicted (Exod 22:21-26; Job 34:28; Ps 9:13). Remove the bullet from U0091's Open disagreements and the corresponding one in U0044 if it stands there.
+
+## 29. U0093: YHWH's present rule over all, and his kingship acknowledged by all the earth on his day
+
+**Question.** Whether YHWH's present rule over all (g06.29) and his kingship acknowledged by all the earth on his day (g06.34), both merged in U0093, are one concept or a broader and a narrower one. The same question is raised against U0548 by g07 and g09.
+
+**Entries and records.** g06 recorded g06.34 (Zech.P3.concept.20, Mal.concept.3) as narrower than g06.29 (1Chr.concept.16, 2Chr.P3.concept.14, Zech.P3.concept.15), and g06.29 excludes "YHWH's kingship acknowledged by all the earth on his day"; the members' agreed merges put both in U0093 with g01-094 (Ps.P3.CON01), g03 31 (Obad.P3.CON09), g04.66, G05-065 and g12.E50.
+
+**Options and support.**
+- One concept. The text uses the same words of the present reign and of the reign on that day: «כִּי־יְהוָה עֶלְיוֹן נוֹרָא מֶלֶךְ גָּדוֹל עַל־כָּל־הָאָרֶץ» (Ps 47:3), «מָלַךְ אֱלֹהִים עַל־גּוֹיִם» (47:9), and «וְהָיָה יְהוָה לְמֶלֶךְ עַל־כָּל־הָאָרֶץ בַּיּוֹם הַהוּא» (Zech 14:9); «כִּי לַיהוָה הַמְּלוּכָה וּמֹשֵׁל בַּגּוֹיִם» (Ps 22:29) and «וְהָיְתָה לַיהוָה הַמְּלוּכָה» (Obad 21); the Psalms already call the nations to acknowledge the reign, «אִמְרוּ בַגּוֹיִם יְהוָה מָלָךְ» (Ps 96:10).
+- Two concepts, broader and narrower. The Chronicles prayers confess a rule exercised now over all kingdoms (1 Chr 29:11-12 «וְאַתָּה מוֹשֵׁל בַּכֹּל»; 2 Chr 20:6), while Zechariah speaks of a kingship that "will be" and of the nations coming up yearly to worship the King (14:9, 16).
+
+**Decision and reason.** One concept. The authors speak of YHWH's kingship over all the earth in one set of words whether they confess it now or announce it for his day, and the Psalms that confess it now call on the nations to acknowledge it, which is what Zechariah announces. What the text presents as now and as on that day is the concept's timeline, which the concept study records as the instructions direct; it does not make two ideas. The same reading bears on the question against U0548, which belongs to the cross-unit questions (Part 2).
+
+**Change to the list.** None. Remove the writer's first bullet and the bullet from g06.29 from U0093's Open disagreements, and state in its Includes and excludes that the reign confessed as present and the reign acknowledged by all the earth on YHWH's day are both included, with the timeline left to the concept study.
+
+## 30. U0093 and U0106: the Zechariah record "the Lord of all the earth, whose eyes range through it"
+
+**Question.** Whether the Zechariah record Zech.P3.concept.15, merged in U0093 through g06.29, speaks of YHWH's rule over the whole earth, or of a concept of its own, "the eyes of YHWH", to which it would move.
+
+**Entries and records.** Zech.P3.concept.15 includes "YHWH as owner and ruler of the whole earth, who surveys it by his servants and his eyes and sends his agents through it". U0106 YHWH sees, searches, tests and weighs the heart includes Prov 15:3 and Ps 33:13-15 (YHWH seeing all from heaven). No record in the list compiles "the eyes of YHWH" as a concept of its own.
+
+**Options and support.**
+- U0093. The title «אֲדוֹן כָּל־הָאָרֶץ» (Zech 4:14; 6:5; with Josh 3:11; Mic 4:13) states YHWH's lordship over the whole earth.
+- A concept of the eyes of YHWH. «שִׁבְעָה־אֵלֶּה עֵינֵי יְהוָה הֵמָּה מְשׁוֹטְטִים בְּכָל־הָאָרֶץ» (Zech 4:10) has the words of «כִּי יְהוָה עֵינָיו מְשֹׁטְטוֹת בְּכָל־הָאָרֶץ לְהִתְחַזֵּק עִם־לְבָבָם שָׁלֵם אֵלָיו» (2 Chr 16:9), where the eyes look for the whole heart.
+
+**Decision and reason.** The record speaks of two ideas, each already held by a unit. Its title, the Lord of all the earth, is the rule of U0093. Its eyes ranging through the earth are YHWH's seeing of all, which 2 Chr 16:9 joins to his looking on the heart that is whole toward him; that is the idea of U0106, which already holds Prov 15:3 «בְּכָל־מָקוֹם עֵינֵי יְהוָה» and Ps 33:13-15. The text does not show a third concept of "the eyes of YHWH" apart from these. The direction between 2 Chr 16:9 and Zech 4:10 remains handed on (2Chr.P3.handed.03; H-Zech-02).
+
+**Change to the list.** Keep Zech.P3.concept.15 merged in U0093 for the title "the Lord of all the earth"; show it in U0106 for Zech 4:10, with 2 Chr 16:9, adding Zechariah and 2 Chronicles to U0106's Books if the passages are not already held there. Remove the bullet from U0093's Open disagreements.
+
+## 31. U0093: the Zechariah and Malachi records of YHWH King over all the earth (g06.34)
+
+**Question.** Whether Zech.P3.concept.20 (the kingship of YHWH over all the earth on that day) and Mal.concept.3 (the greatness of YHWH's name among the nations; YHWH the great king), merged by g06 in g06.34, are one concept.
+
+**Entries and records.** g06.34, in U0093; the Malachi record names Zech 14:16 and "belongs with the honour of the name (Mal.concept.2)", which is in U0196.
+
+**Options and support.**
+- One concept. Both speak of YHWH as King whose kingship and name reach all the nations and are honoured by their worship: «וְעָלוּ ... לְהִשְׁתַּחֲוֺת לְמֶלֶךְ יְהוָה צְבָאוֹת» (Zech 14:16); «כִּי מֶלֶךְ גָּדוֹל אָנִי ... וּשְׁמִי נוֹרָא בַגּוֹיִם» (Mal 1:14); «וּבְכָל־מָקוֹם מֻקְטָר מֻגָּשׁ לִשְׁמִי» (1:11).
+- Two concepts. Zechariah speaks of a kingship that will be on that day, Malachi of a name that is great (the time of Mal 1:11 is open, Mal.ho.7), and Malachi's concern is the honour of the name rather than the kingship.
+
+**Decision and reason.** One concept. Mal 1:14 states the kingship in the words of Ps 47:3, «נוֹרָא מֶלֶךְ גָּדוֹל עַל־כָּל־הָאָרֶץ»: YHWH the great King, feared over all the earth, and that is the kingship Zechariah announces. The difference of time is the concept's timeline, as decided in decision 29, and Malachi's use of the kingship to charge the priests with the honour of the name is the relation of this concept to U0196, which the Malachi record itself states.
+
+**Change to the list.** None. Remove the bullet from g06.34 from U0093's Open disagreements, and record the relation of U0093 to U0196 at Mal 1:6-14.
+
+## 32. U0094 and U0095: YHWH incomparable above the gods, and the council of the sons of God
+
+**Question.** Whether the Job record of the council of the sons of God and the adversary (Job.P3.concept.5, U0095) should be merged with the Psalms record of YHWH's supremacy over and judgement of those called אֱלֹהִים (Ps.P3.CON15, in U0094), rather than placed beneath it.
+
+**Entries and records.** U0094 merges Exod.P3.CON10 and Ps.P3.CON15 (g01-095). U0095 merges Job.P3.concept.5 (g01-096) and is placed beneath U0094.
+
+**Options and support.**
+- One concept. The council is named in both books with the same nouns: «הַבְסוֹד אֱלוֹהַ תִּשְׁמָע» (Job 15:8) and «אֵל נַעֲרָץ בְּסוֹד־קְדֹשִׁים» (Ps 89:8); «קְדֹשִׁים» (Job 5:1; 15:15; Ps 89:6, 8); the sons of God present themselves before YHWH (Job 1:6) as the sons of gods are compared with him (Ps 89:7 «יִדְמֶה לַיהוָה בִּבְנֵי אֵלִים»).
+- Two concepts. The Job record's idea is the council and the adversary within it, before whom the matter of Job is set (Job 1:6-12; 2:1-6); the Psalms record's idea is that none among the heavenly beings is like YHWH, and that he judges them (Ps 82:1 «אֱלֹהִים נִצָּב בַּעֲדַת־אֵל בְּקֶרֶב אֱלֹהִים יִשְׁפֹּט»; 89:7-9; Exod 15:11).
+
+**Decision and reason.** Two concepts, and the present placement stands. The council is the setting in which Ps 89:6-8 and Ps 82:1 state YHWH's incomparability and judgement, so the two concepts meet in those verses; but the idea of U0094 is YHWH's rank over the gods and his judging of them, and the idea of U0095 is the assembly itself, in which the sons of God present themselves and the adversary speaks. Job never says that none is like YHWH among them, and the Psalms never set a matter of a man before the council. The narrower placement of U0095 beneath U0094 rests on g01's first-stage records and is not altered here.
+
+**Change to the list.** None. Remove the bullet from U0095's Open disagreements, and record that the two units meet at Ps 82:1 and 89:6-8.
+
+## 33. U0095 (with U0476): whether the adversary is a concept of its own
+
+**Question.** Whether U0095 is one concept, the council of the sons of God with the adversary as one of its members, or whether the adversary, the accuser in YHWH's court, is a concept of its own across Job, Zechariah and 1 Chr 21:1, to be joined with U0476 The accuser rebuked. g06 raised the question in judging g06.53 against g01-096.
+
+**Entries and records.** U0095 (g01-096, Job.P3.concept.5). U0476 (g06.53). g01 judged g01-096 broader than g06.53; g06 judged the pair "related but distinct". 1 Chr 21:1 is handed on (1Chr.handon.3).
+
+**Options and support.**
+- One concept, not divided. In Job the adversary comes «בְּתוֹכָם» among the sons of God (Job 1:6; 2:1), and his accusation is a matter of the council; in Zechariah too he stands in YHWH's court, «וְהַשָּׂטָן עֹמֵד עַל־יְמִינוֹ לְשִׂטְנוֹ» (Zech 3:1), among those who stand there (3:7). On this reading Zech 3:1-2 is the same council and U0476 lies within or beside U0095.
+- A concept of the adversary. The text returns to the figure and to his acts in three books: he accuses YHWH's servant (Job 1:9-11; 2:4-5; Zech 3:1) and incites, with the same verb, «וַתְּסִיתֵנִי בוֹ לְבַלְּעוֹ חִנָּם» (Job 2:3) and «וַיַּעֲמֹד שָׂטָן עַל־יִשְׂרָאֵל וַיָּסֶת אֶת־דָּוִיד» (1 Chr 21:1). On this reading the adversary is a concept of its own, of which the council is only the setting, and U0095 would be divided.
+
+**Decision and reason.** Kept open. The text supports both readings: Job and Zechariah set the adversary within YHWH's court, which supports one concept; the return of the figure and of the verb סות in 1 Chr 21:1 supports a concept of the adversary across books. What would decide it, whether the «שָׂטָן» of 1 Chr 21:1, without the article, is the figure of Job and Zechariah, is the matter handed on in 1Chr.handon.3, and it is not settled. The figure himself is also a referent, to be recorded in the register of referents whatever is decided about the concept.
+
+**Change to the list.** None now. State the two options and their support under U0095's Open disagreements in place of the present bullet, with what would settle them (1Chr.handon.3), and leave U0476 where it stands.
