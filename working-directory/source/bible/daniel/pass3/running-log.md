@@ -37,3 +37,17 @@ I read the earlier notes after my own step 1 notes were written. They are: `pass
 14. **New findings.** The verb 'give' with God as giver runs from 1:2 to 7:27 (struct.9, extending Pass 2's refrain in chapter 1). The two series, narratives and visions, are each in order of time and overlap (struct.14). Chapter 9's prayer is framed by its answer (struct.19). Daniel's troubled response closes each vision, and 12:9-10 answers it (struct.21). Chapter 2 needs a fourth subsection for 2:46-49 (struct.23).
 
 15. **Readings.** Readings are given for twenty passages taken up by the New Testament, with the first hearers' understanding kept apart from what later Scripture discloses, and for four places where Daniel takes up earlier Scripture. Greek Daniel (CCAT, Old Greek and Theodotion) shows which Greek form a New Testament writer uses: Mark 14:62 has Theodotion's 7:13, Matt 26:64 the Old Greek's, Matt 24:15 the Old Greek's 12:11, and Luke 20:18 Theodotion's «λικμήσει» of 2:44. 1 Macc 1:54 and 2:59-60 are cited only as outside readings.
+
+## Step 4: links (2026-12-29)
+
+16. **Links evaluated.** All 233 of Daniel's outgoing links were read at both ends. 146 hold as they stand. 35 are completed or corrected: spans were given or made complete, and kinds were corrected (four citations of Jeremiah and of the law of Moses are explicit citations, not back-references; 'repetition' is kept for links within the book; the Joseph set is made allusions). 52 are removed. 11 are added.
+
+17. **Disagreement: direction.** Pass 2 linked Daniel to Ezra, Nehemiah, Esther and Chronicles. These are later than Daniel with no overlap in the reference of facts. Those links are removed; where the later book already links back to Daniel this is noted.
+
+18. **Disagreement: shared stock phrases and observations.** Links resting on a court greeting, a decree formula, a stock comparison (Joel 2:2), a common question (Isa 45:9; Eccl 8:4), a shared name (Isa 13:17), a shared court title (Ezek 26:7), or a shared animal used differently (Hos 13:7-8) are removed and recorded as expressions, titles, images or observations.
+
+19. **Agreement, carried forward: the Pass 1 audit flaw at Dan.7.13a>L2.** The link still quoted 3:33 for «שָׁלְטָן עָלַם», which is in 4:31. The target and spans are corrected.
+
+20. **Added links.** Lev 26:40 (queued by the Leviticus analyst), 1 Kgs 8:47-48, Gen 41:38, Isa 4:3, Isa 43:2, Deut 29:26, Jer 25:29, Exod 30:26-29, Isa 41:15-16, Hab 2:3 and Isa 30:18. Each rests on shared wording given in the record.
+
+21. **Queued on a later book.** Revelation: add Rev 13:7 → Dan 7:21.
