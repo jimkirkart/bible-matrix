@@ -562,3 +562,157 @@ Ordered by the earliest book of my set that hands each matter on, in the order o
 - **What would settle it.** The concept study of headship, with Eph 5:23 and Col 1:18.
 - **Related.** R03-077 (ἀνακεφαλαιώσασθαι, Eph 1:10).
 
+## 2 Corinthians
+
+### R03-040. Which sending of Titus and the brother 2 Cor 12:18 refers to
+
+- **Books and records.** 2 Corinthians 2Cor.HO4; 2Cor.12.16a>L0; running log entry 14.
+- **Positions.** Open. 12:18 speaks of a past sending whose result is known; 8:18 sends Titus with a brother now; 8:6 says Titus "began before" (προενήρξατο) (8:6, 8:16-18, 12:17-18).
+- **What would settle it.** Nothing within the book; a reading of the whole letter's sequence of visits by the council, with the question of the letter's unity kept apart.
+
+### R03-041. The offender of 2 Cor 2:5-11 and 7:12, and the letter written "with many tears" (2:4; 7:8)
+
+- **Books and records.** 2 Corinthians 2Cor.HO5 (referents; running log entry 15); 1 Corinthians.
+- **Positions.** Not identified by the text. 7:12 speaks of "the one who did wrong" and "the one wronged", a wrong against a person; 1 Cor 5:1 describes a different offence. The tearful letter is not named (2:3-11; 7:8-12; 1 Cor 5:1-5).
+- **What would settle it.** Nothing in Scripture states it; the matter stays open.
+
+### R03-042. The "super-apostles" (2 Cor 11:5; 12:11) and the "false apostles" (11:13)
+
+- **Books and records.** 2 Corinthians 2Cor.HO6; referents; synopses 2Cor.11.5a, 2Cor.11.12a.
+- **Positions.** Open. The text sets them close (11:4-5, 12-13) but never says that they are one group; 12:11 compares Paul with the super-apostles without condemning them.
+- **What would settle it.** Nothing within the book decides it.
+
+### R03-043. The Lord and the Spirit in 2 Cor 3:16-18
+
+- **Books and records.** 2 Corinthians 2Cor.HO7; 2Cor.WS6; 2Cor.3.12b>L1.
+- **Positions.** κύριος at 3:16 is the Lord of Exod 34:34; 3:17 says the Lord is the Spirit and also speaks of "the Spirit of the Lord". Whether κύριος at 3:16 means God or Christ, and how ἀπὸ κυρίου πνεύματος (3:18) is construed, are open. Support: the article of 3:17 points back to 3:16; 4:5 calls Jesus Christ κύριος.
+- **What would settle it.** The concept council, with the record of κύριος and πνεῦμα across Paul's letters.
+- **Related.** R03-006.
+
+### R03-044. The second ἁμαρτία of 2 Cor 5:21
+
+- **Books and records.** 2 Corinthians 2Cor.HO8; 2Cor.WS11.
+- **Positions.** Open between "sin" (Christ treated as sin in our place) and "sin offering". The antithesis with "righteousness of God" favours one sense in both uses. Lev 4:21, 24 Greek (ἁμαρτία ἐστίν) and Isa 53:10 Greek (περὶ ἁμαρτίας) support the second.
+- **What would settle it.** A word study of ἁμαρτία, and the concept study of substitution.
+
+### R03-045. κατοπτριζόμενοι (2 Cor 3:18)
+
+- **Books and records.** 2 Corinthians 2Cor.HO9; 2Cor.WS4.
+- **Positions.** Beholding as in a mirror, with "reflecting" kept open. Support: the context of seeing (3:7, 13; 4:4-6); Abbott-Smith gives "reflect".
+- **What would settle it.** A word study with the period's usage of the middle voice. **Citation needed:** Liddell-Scott-Jones, s.v. κατοπτρίζω.
+
+### R03-046. How the "two or three witnesses" of 2 Cor 13:1 apply
+
+- **Books and records.** 2 Corinthians 2Cor.HO10; 2Cor.13.1b>L0.
+- **Positions.** Open. The text joins the rule to "this third time I am coming" and to the warning given "the second time" (13:2); whether the visits and warnings are counted as the witnesses, or witnesses will be heard at the visit, is not stated.
+- **What would settle it.** Nothing within the book decides it.
+
+### R03-047. The "third heaven" (2 Cor 12:2) and "paradise" (12:4)
+
+- **Books and records.** 2 Corinthians 2Cor.HO11; referents.
+- **Positions.** Open. The account repeats the rapture in two parallel sentences; it does not say whether paradise is the third heaven or within it.
+- **What would settle it.** Nothing in Scripture states it.
+
+### R03-048. Whose righteousness "remains for ever" (2 Cor 9:9)
+
+- **Books and records.** 2 Corinthians 2Cor.HO12; 2Cor.RD11; 2Cor.9.8a>L0.
+- **Positions.** The giver's, as in Ps 112 (Greek 111), with 9:10 "the harvest of your righteousness". The same words are said of God in Ps 111:3 (Greek 110:3).
+- **What would settle it.** The concept study of righteousness; nothing further in this book.
+
+### R03-049. The subject of καταργεῖται (2 Cor 3:14)
+
+- **Books and records.** 2 Corinthians 2Cor.HO13; 2Cor.WS8.
+- **Positions.** Open between the veil and the old covenant (3:14-16).
+- **What would settle it.** Nothing within the book decides it.
+
+### R03-050. Silvanus (2 Cor 1:19) and Silas (Acts 15-18): one person?
+
+- **Books and records.** 2 Corinthians 2Cor.HO14 (referents); the books named: Acts, 1 Thessalonians, 2 Thessalonians, 1 Peter.
+- **Positions.** Probable but not stated by any text. Both are with Paul and Timothy at Corinth (2 Cor 1:19; Acts 18:5); 1 Thess 1:1.
+- **What would settle it.** The register of referents across books.
+
+## Romans
+
+### R03-051. The referent of θεός in Rom 9:5
+
+- **Books and records.** Romans Rom.P3.handed.02; Rom.P3.title.04; Rom.9.1a>P3.22; Rom 1:25; 2 Cor 11:31.
+- **Positions.** Undecided. *Christ:* the clause follows ὁ Χριστὸς τὸ κατὰ σάρκα, and ὁ ὤν continues it. *The Father:* Paul's doxologies with εὐλογητός are said of God (1:25; 2 Cor 11:31, with ὁ ὤν).
+- **What would settle it.** The council on Christ's titles in Paul.
+- **Related.** R03-011.
+
+### R03-052. The ἐγώ of Rom 7:7-25
+
+- **Books and records.** Romans Rom.P3.handed.03; Rom.P3.corr.08.
+- **Positions.** Undecided. 7:9 ἔζων χωρὶς νόμου ποτέ and 7:11 ἐξηπάτησεν (compare Gen 3:13) suit Adam or Israel at Sinai; the present tenses of 7:14-25 and 7:25b suit the speaker's present; 8:2 ἠλευθέρωσέν σε answers 7:24.
+- **What would settle it.** A concept study of the flesh and the Spirit in Paul.
+
+### R03-053. πίστις (Ἰησοῦ) Χριστοῦ: faith in Christ or the faithfulness of Christ
+
+- **Books and records.** Romans Rom.P3.handed.04 (Rom.P3.expr.02; Rom.P3.sense.03; Rom 3:22, 26; Gal 2:16, 20; 3:22; Phil 3:9); Philippians Phil.P3.H.009 (in part: Phil.P3.WS.029). Outside my set, the same matter: Galatians Gal.P3.H001 (Gal.P3.W012; Gal.3.21a>L0).
+- **Positions.** Undecided in all three records. Galatians: the believing clauses that follow (2:16 "we believed into Christ Jesus"; 3:22 "to those who believe") favour faith in Christ; the genitive with a person elsewhere (Rom 3:3; 4:16) and the description of the Son in 2:20 leave the other reading open. Romans refers to its word-senses record Rom.P3.sense.03.
+- **What would settle it.** A word study of πίστις across all the places of the construction in Paul, with a decision on each place by reading.
+
+### R03-054. δικαιοσύνη θεοῦ: God's own righteousness or the righteousness he gives
+
+- **Books and records.** Romans Rom.P3.handed.05; Rom.P3.expr.01; Rom 1:17; 3:5, 21-26; 10:3; 2 Cor 5:21; Phil 3:9.
+- **Positions.** Both are shown (3:5 and 3:22), and 3:26 joins them; 1:17 is undecided (word-senses 01-02).
+- **What would settle it.** The word study of δικαιοσύνη.
+
+### R03-055. ἱλαστήριον (Rom 3:25)
+
+- **Books and records.** Romans Rom.P3.handed.06; Rom.3.21b>P3.16; Exod 25:17; Lev 16; Heb 9:5; 4 Macc 17:22.
+- **Positions.** Undecided between "mercy seat" and "means of propitiation" (word-senses 04).
+- **What would settle it.** The concept study of atonement.
+- **Related.** Outside my set, 1 John H-1Jn-17 asks the parallel question of ἱλασμός (1 John 2:2; 4:10): propitiation or expiation.
+
+### R03-056. τέλος νόμου (Rom 10:4)
+
+- **Books and records.** Romans Rom.P3.handed.07; Rom 10:4; 9:31; 6:21-22.
+- **Positions.** Undecided between "end" and "goal" (word-senses 05).
+- **What would settle it.** The concept study of the law in Paul.
+
+### R03-057. "All Israel" (Rom 11:26) and the time of its salvation
+
+- **Books and records.** Romans Rom.P3.handed.08; Rom 9:6; 11:5, 7, 25-27; Isa 59:20-21; 27:9.
+- **Positions.** The text states that a partial hardening lasts until the fullness of the Gentiles comes in, and that so all Israel will be saved; it does not state the extent of "all Israel" in other words. 9:6 distinguishes two uses of "Israel"; 11:28 (beloved for the fathers' sake) and 11:23-24 (natural branches grafted in) speak of ethnic Israel.
+- **What would settle it.** The concept study of Israel and the remnant.
+- **Related.** R03-105 (Matt 21:43 and "all the nations"); R03-152 and R03-153 (Acts 1:6; 28:25-28); outside my set, Gal.P3.H005 (the Israel of God, Gal 6:16) asks a different question.
+
+### R03-058. The plus in Rahlfs Ps 13:3 (= Rom 3:13-18)
+
+- **Books and records.** Romans Rom.P3.handed.09; Ps 13:3 LXX; Rom 3:13-18.
+- **Positions.** Not decided by these texts whether the plus entered the Greek psalter from Romans. Rahlfs prints it; the Hebrew lacks it; Paul's catena draws the same lines from Ps 5, 139, 9, Isa 59 and Ps 35.
+- **What would settle it.** **Citation needed:** the apparatus of the Göttingen Psalter.
+
+### R03-059. Ἰουδαίῳ τε πρῶτον: order in time or precedence
+
+- **Books and records.** Romans Rom.P3.handed.12; Rom 1:16; 2:9-10; 3:1-2, 9, 22; 10:12; 11:11-24.
+- **Positions.** Undecided (word-senses 16).
+- **What would settle it.** The concept study of Jew and Gentile.
+
+### R03-060. Ἰουνίαν and ἐπίσημοι ἐν τοῖς ἀποστόλοις (Rom 16:7)
+
+- **Books and records.** Romans Rom.P3.handed.13.
+- **Positions.** Undecided. The edition accents the name as feminine; the phrase allows "among" or "in the eyes of".
+- **What would settle it.** The word study of ἐπίσημος and the usage of ἐν with persons. **Citation needed** (period usage of ἐπίσημος with ἐν).
+
+### R03-061. Coals of fire (Rom 12:20; Prov 25:22)
+
+- **Books and records.** Romans Rom.P3.handed.14 (Rom 12:20; Prov 25:21-22; word-senses 14). Outside my set, the same matter from the earlier end: Proverbs H-Prov-11 (Prov.25.21a; Prov.P3.sense.35; Prov.P3.image.17), which names the analyst of Romans.
+- **Positions.**
+  1. *Romans:* undecided; no usage found that settles it.
+  2. *Proverbs:* the coals are most probably the burning shame that may lead the enemy to change, as Rom 12:20-21 applies them; the verse rests the outcome on YHWH (כִּי גֶחָלִים אַתָּה חֹתֶה עַל־רֹאשׁוֹ וַיהוָה יְשַׁלֶּם־לָךְ). An Egyptian penitential rite is sometimes adduced.
+- **What would settle it.** A study of the idiom in the literature of the period. **Citation needed:** a study of the Egyptian rite with its source (named by Proverbs), and period usage of the idiom (named by Romans).
+
+### R03-062. Rom 2:15 and Jer 31(38):33
+
+- **Books and records.** Romans Rom.P3.handed.16; Rom 2:14-15; Jer 38:33 LXX.
+- **Positions.** Observation only. Shared "written on hearts"; Jeremiah speaks of the new covenant with Israel, Paul of Gentiles who do the law by nature.
+- **What would settle it.** The concept study of the law written on the heart.
+
+### R03-063. Rufus (Rom 16:13) and Mark 15:21
+
+- **Books and records.** Romans Rom.P3.handed.17.
+- **Positions.** Identity left open: the same name, no other link in the text.
+- **What would settle it.** Nothing in Scripture settles it.
+
