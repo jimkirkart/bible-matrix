@@ -211,3 +211,7 @@ Where it stands: after the blessings and curses, the book ends with what a man f
 - Confession «הִתְוַדָּה» (5:5; 16:21; 26:40).
 - The poor man's provision (5:7-13; 12:8; 14:21-32; 19:9-10, 15; 23:22; 25:25-55; 27:8).
 - Profaning / sanctifying the name (18:21; 19:12; 20:3; 21:6; 22:2, 32).
+
+## Step 3: the new layer
+
+Written: structure.jsonl (29), expressions.jsonl (36), titles.jsonl (12), images.jsonl (10), referents.jsonl (25), readings.jsonl (24). Every quoted wording in these files was checked against prep/plain.md of the book concerned, and the Greek Old Testament wording against the CCAT Rahlfs files in the source library. Three expressions are left with their sense undecided: «לֹא תַעֲמֹד עַל־דַּם רֵעֶךָ» (19:16), «נָקַב» of the Name (24:11, 16) and the referent of «הַשַּׁבָּת» in «מִמָּחֳרַת הַשַּׁבָּת» (23:11, 15). Azazel is recorded as unidentified. In the readings, what the first hearers could understand is kept to what Leviticus itself says, and what later Scripture discloses is given in its own words; where a connection rests on an idea rather than a citation (16:21-22 with Isa 53; 26:44 with Rom 11:2), the reading says so.
