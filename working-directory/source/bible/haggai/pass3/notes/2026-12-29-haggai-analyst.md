@@ -97,3 +97,25 @@ The house of Yahweh lying desolate and built; the priority of Yahweh's house ove
 9. 2:15, 2:18 «וָמָעְלָה»: forward or backward from this day.
 10. 2:18: is the founding «הַיּוֹם אֲשֶׁר־יֻסַּד הֵיכַל־יְהוָה» the 24th of the 9th month itself, or an earlier founding (Ezra 3:10)?
 11. 2:23: is the promise to Zerubbabel in person, to the line he stands for, or both? The text names him and the day «בַּיּוֹם הַהוּא».
+
+## Step 2. Earlier notes read
+
+See `running-log.md`, entries 1-15. The Pass 2 reading and mine agree in substance. My main departures: I judge the direction of the links to 1 Chronicles, Ezra and Zechariah from the texts (all three are later in writing than Haggai). I remove the structural link to 2 Sam 7:2 and the link to Jer 51:20. I hold Isa 60 as a true link. I hold the Jer 22:24 signet link against the Pass 1 audit.
+
+## Step 3. The new layer
+
+Records: `structure.jsonl` (12), `expressions.jsonl` (20), `titles.jsonl` (8), `images.jsonl` (7), `referents.jsonl` (14), `readings.jsonl` (10).
+
+Notes made while recording:
+- Rahlfs (CCAT `47.Haggai.mlxx`, project library), read at the points of difficulty. 1:2 has one καιρός. 1:11 has «ῥομφαίαν» (reads חֶרֶב, so the sound-play is lost). 1:13 has «ὁ ἄγγελος κυρίου». 2:5 lacks the first clause («אֶת־הַדָּבָר ... מִמִּצְרַיִם») and reads «καὶ τὸ πνεῦμά μου ἐφέστηκεν ἐν μέσῳ ὑμῶν· θαρσεῖτε». 2:7 has «τὰ ἐκλεκτὰ» (plural). 2:9 adds a plus («καὶ εἰρήνην ψυχῆς εἰς περιποίησιν παντὶ τῷ κτίζοντι τοῦ ἀναστῆσαι τὸν ναὸν τοῦτον»). 2:14 adds a plus that ends «καὶ ἐμισεῖτε ἐν πύλαις ἐλέγχοντας», which is the wording of Amos 5:10 («שָׂנְאוּ בַשַּׁעַר מוֹכִיחַ»). The Greek joins Haggai to Amos at 2:14, as the Hebrew does at 2:17. 2:21 adds sea and dry land, as 2:6. 2:22 has «θρόνους βασιλέων» (plural thrones; 'kings', not 'kingdoms'). So Heb 12:28 «βασιλείαν ἀσάλευτον» shares no word with the Greek of 2:22. I keep the relation between the overthrown kingdoms and the unshaken kingdom as an observation only.
+- Writings of the same period. Sir 49:11 (Greek, CCAT `36.Sirach.mlxx`): «Πῶς μεγαλύνωμεν τὸν Ζοροβαβελ; καὶ αὐτὸς ὡς σφραγὶς ἐπὶ δεξιᾶς χειρός». Ben Sira joins Hag 2:23 («כַּחוֹתָם») to Jer 22:24 («עַל־יַד יְמִינִי»). It is an outside reading, Greek only in the project, which shows that the signet of Haggai was heard against Jeremiah's signet. Sir 17:22 («ἐλεημοσύνη ἀνδρὸς ὡς σφραγὶς μετ᾽ αὐτοῦ») shows a seal as a thing kept close and treasured. 1 Esd 6:1-2 and 7:3 retell Ezra 5:1-2 and 6:14 with the regnal year («Ἐν δὲ τῷ δευτέρῳ ἔτει τῆς τοῦ Δαρείου βασιλείας»), which agrees with Hag 1:1.
+- 1 Chr 3:19 (MT) makes Zerubbabel a son of Pedaiah, while Haggai, Ezra, Nehemiah, Matthew and Luke say 'son of Shealtiel'. Recorded in Hag.ref.3, not resolved. Luke 3:27 has Shealtiel son of Neri, Matt 1:12 son of Jeconiah. That belongs to the Gospel analysts.
+- Observations (perceived, not demonstrated by the wording, so not links):
+  - 2 Sam 7:2 and Ps 132:3-5 (the king's house against Yahweh's dwelling) beside Hag 1:4, 9.
+  - Isa 63:11 (the Spirit in the midst at the exodus) beside Hag 2:5.
+  - Exod 20:18-20 («אַל־תִּירָאוּ» at Sinai) and Ps 68:8-9 / Judg 5:4 («בְּצֵאתְךָ ... אֶרֶץ רָעָשָׁה ... שָׁמַיִם») beside Hag 2:5-6. Hebrews 12:26 itself names the Sinai shaking.
+  - Joel 4:16 and Isa 13:13 (heavens and earth shaken on Yahweh's day) beside Hag 2:6, 21.
+  - Ezek 43:5 (the glory filling the house) beside Hag 2:7.
+  - Isa 64:10 («וְכָל־מַחֲמַדֵּינוּ הָיָה לְחָרְבָּה», of the burnt house) beside «חָרֵב» (1:4) and «חֶמְדַּת» (2:7).
+  - Jer 14:13 (the false prophets' «שְׁלוֹם אֱמֶת אֶתֵּן לָכֶם בַּמָּקוֹם הַזֶּה») beside Hag 2:9 «וּבַמָּקוֹם הַזֶּה אֶתֵּן שָׁלוֹם». Same verb, noun and place-phrase, first person. It may be that Yahweh now gives in truth what the false prophets promised falsely before the fall, but the text does not show that Haggai means Jeremiah. Handed on (Hag.ho.10).
+  - Jer 42:11 («אַל־תִּירְאוּ ... כִּי־אִתְּכֶם אָנִי», to «שְׁאֵרִית יְהוּדָה», who then did not «שָׁמַע בְּקוֹל יְהוָה», 43:4) beside Hag 1:12-13 and 2:4-5. The remnant of Haggai hears where the remnant of Jeremiah 42-43 refused. It is a striking contrast, but it is not shown to be the author's.
