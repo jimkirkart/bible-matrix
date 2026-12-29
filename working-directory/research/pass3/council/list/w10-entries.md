@@ -894,3 +894,96 @@ Pass 3 concept council, last stage: writing the one list of concepts. Writer w10
    - (d) g10.E22 against g07.E37, love of neighbour as oneself, and love of enemies (U0067). g10 judged its own entry broader: both rest on the command of Lev 19:18 quoted in the same words (Rom 13:9 Ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν; Jas 2:8; Luke 10:27), and E22 includes love of neighbour as fulfilling the law and, in Rom 12, blessing persecutors and feeding the enemy (12:14, 20); its doubt is that E22's description does not name love of enemies, though Rom 12 holds it. g07 judged "related but distinct": Rom 13:10 is in E22 with love as God's love poured out and love of one another, while g07.E37 is the command of Lev 19:18 and love of enemies; its doubt is that Rom 13:8-10 would be the same idea as g07.E37 if drawn out of E22. (U0067 is in any case agreed narrower than this unit.)
    - (e) g10.E22 against g11.031, the commandments of love: love of the one God and of the neighbour (U0067). g10 judged its own entry broader: E22 includes the second commandment, quoted in the same words (Rom 13:9), as the summing up of the commandments (ἀνακεφαλαιοῦται), as Mark 12:31 makes it the second commandment; its doubt is that Romans does not cite the first commandment. g11 did not judge the pair against g10.E22, but g11.029, in this unit, records g11.031 as narrower (see Contains).
 
+### U0706. Christ our Passover; the old leaven cleaned out
+
+1. **Name**: τὸ πάσχα ἡμῶν ἐτύθη Χριστός, Christ our Passover was sacrificed; ἐκκαθάρατε τὴν παλαιὰν ζύμην, clean out the old leaven (1 Cor 5:7).
+2. **Description**: Christ has been sacrificed as the church's Passover, so the church, unleavened, is to keep the feast by cleaning out the old leaven of evil (1 Cor 5:6-8, taken up from Exod 12:15, 21).
+3. **Original terms**: τὸ πάσχα ἡμῶν ἐτύθη Χριστός (to pascha hēmōn etythē Christos, "Christ our Passover was sacrificed"); ἐκκαθάρατε τὴν παλαιὰν ζύμην (ekkatharate tēn palaian zymēn, "clean out the old leaven"); ἄζυμοι (azymoi, "unleavened"); ἑορτάζωμεν (heortazōmen, "let us keep the feast", 1 Cor 5:8).
+4. **Includes and excludes**: Includes 1 Cor 5:6-8, taken up from Exod 12:15, 21. Excludes leaven as a proverb of influence in general.
+5. **Belongs to**: U0065, holiness: God making his people holy (g09.5.2, from 1Cor.P3.CON17 belongs_to CON26).
+6. **Contains**: none recorded.
+7. **Books**: 1 Corinthians.
+8. **Merged records**: 1Cor.P3.CON17 [g09.5.2].
+9. **Open disagreements**:
+   - (a) Stated once in the five books of member g09; the record stands on Exod 12 and on later Scripture naming Christ the lamb (John 1:29; 1 Pet 1:19; Rev 5:6), outside that member's set (g09.5.2).
+   - (b) g09.5.2 against g11.083, the Lamb of God and the Passover (U0865). g09 judged "same idea": both take Jesus' death as the Passover sacrifice of Exod 12 (1 Cor 5:7; John 19:36, of Exod 12:46 Ὀστοῦν οὐ συντριβήσεται αὐτοῦ, with his death on the day of Preparation of the Passover, John 19:14); its doubt is that its own joins to it the cleaning out of the old leaven and the keeping of the feast by the church (1 Cor 5:7-8), which g11.083 does not include, while g11.083 includes "the Lamb of God who takes away the sin of the world" (John 1:29), so that the overlap is the Passover lamb. g11 judged "related but distinct": both read Christ's death as Passover, but g09's concept is about the church's unleavened life; its doubt is that it could be judged "same idea" on the Passover reading.
+
+### U0707. The Spirit who reveals God; the spiritual and the natural (ψυχικός) man
+
+1. **Name**: The Spirit who reveals God (ἀπεκάλυψεν ὁ θεὸς διὰ τοῦ πνεύματος, 1 Cor 2:10); the spiritual (πνευματικός) and the natural (ψυχικός) man (1 Cor 2:14-15).
+2. **Description**: The Spirit of God alone knows the things of God and makes them known to those who have received him, so that the spiritual man receives what the natural man counts folly (1 Cor 2:10-16; 3:1; 12:3; 15:44-46).
+3. **Original terms**: ἀπεκάλυψεν ὁ θεὸς διὰ τοῦ πνεύματος (apekalypsen ho theos dia tou pneumatos, "God revealed through the Spirit"); τὸ πνεῦμα πάντα ἐραυνᾷ (to pneuma panta eraunā, "the Spirit searches all things", 1 Cor 2:10); ψυχικός (psychikos, "natural, having only the life of the soul") / πνευματικός (pneumatikos, "spiritual"); νοῦς Χριστοῦ (nous Christou, "the mind of Christ", 1 Cor 2:16).
+4. **Includes and excludes**: Includes 1 Cor 2:10-16; 3:1; 12:3; the natural and spiritual body of 15:44-46. Excludes the gifts of the Spirit as such (U0708), and the human spirit (2:11) except as comparison.
+5. **Belongs to**: U0622, the Holy Spirit given to God's people (g09.6.1, a placement by member g09 on 1 Cor 2:12).
+6. **Contains**: U0619, natural men without the Spirit (agreed).
+7. **Books**: 1 Corinthians.
+8. **Merged records**: 1Cor.P3.CON04 [g09.6.1].
+9. **Open disagreements**: None recorded.
+
+### U0708. The gifts (χαρίσματα) of the one Spirit, for the common good
+
+1. **Name**: The gifts (χαρίσματα) of the one Spirit (διαιρέσεις δὲ χαρισμάτων εἰσίν, τὸ δὲ αὐτὸ πνεῦμα, 1 Cor 12:4), for the common good (πρὸς τὸ συμφέρον, 12:7).
+2. **Description**: The Spirit gives each believer a manifestation of himself as he wills, for the common good, and the gifts are ranked by how they build up the church (1 Cor 1:7; 7:7; 12:4-31; 13:8-10; 14).
+3. **Original terms**: χάρισμα (charisma, "gift of grace"); ἡ φανέρωσις τοῦ πνεύματος (hē phanerōsis tou pneumatos, "the manifestation of the Spirit", 1 Cor 12:7); πρὸς τὸ συμφέρον (pros to sympheron, "for the common good"); τὰ πνευματικά (ta pneumatika, "spiritual things / gifts", 1 Cor 12:1; 14:1).
+4. **Includes and excludes**: Includes 1 Cor 1:7; 7:7; 12:4-31; 13:8-10; 14; prophecy, tongues, interpretation, healing and the rest; marriage and singleness each as one's own gift (7:7); prophecy not to be despised (1 Thess 5:20, in the 1 Thessalonians record of the Spirit). Excludes natural talents, and love, which is the way of the gifts and not one of them.
+5. **Belongs to**: U0622, the Holy Spirit given to God's people (g09.6.2, a placement by member g09 on 1 Cor 12:7, 11).
+6. **Contains**: none recorded. (See Open disagreements for U0891, judged narrower by member g09.)
+7. **Books**: 1 Corinthians.
+8. **Merged records**: 1Cor.P3.CON24 [g09.6.2].
+9. **Open disagreements**:
+   - (a) g09.6.2 against g10.E63, the gifts of the ascended Christ (U0797). g09 judged "same idea": both are the gifts given to each member of the church for building up the one body, with apostles and prophets among them (1 Cor 12:7, 28; Eph 4:7 ἑνὶ δὲ ἑκάστῳ ἡμῶν ἐδόθη ἡ χάρις κατὰ τὸ μέτρον τῆς δωρεᾶς τοῦ Χριστοῦ; 4:11-12): "to each ... is given", apostles and prophets first, and building up, at both ends; its doubt is that the giver is named differently (the one Spirit, 1 Cor 12:11; God, 12:28; the ascended Christ, Eph 4:8-11), and E63 names its gifts persons while g09.6.2 names them manifestations, 1 Cor 12:28 having both. g10 judged "related but distinct": the same author, the same "to each", the same apostles, prophets and teachers, the same building up (1 Cor 12:4-7, 28; Eph 4:7, 11-12), but in 1 Corinthians the giver named is the Spirit and the gifts are manifestations, in Ephesians the giver is the ascended Christ and the gifts are persons given to the church; its doubt is that the pair may be judged one idea, and Rom 12:6 (χαρίσματα κατὰ τὴν χάριν τὴν δοθεῖσαν) lies between and is kept apart within E63.
+   - (b) g09.6.2 against g11.116, prophecy and the gift given to Timothy (U0891). g09 judged its own entry broader: g11.116 is the gift given to Timothy through prophecy (1 Tim 4:14 μὴ ἀμέλει τοῦ ἐν σοὶ χαρίσματος, ὃ ἐδόθη σοι διὰ προφητείας), a form of the gifts of the Spirit (1 Cor 12:4; 7:7 ἕκαστος ἴδιον ἔχει χάρισμα ἐκ θεοῦ); its doubt is that 1 Timothy does not name the Spirit as the giver of Timothy's χάρισμα, while 2 Tim 1:6-7 sets it beside the spirit God gave (g12.E14). g11 judged "related but distinct": the same word, but g09's concept is the distribution of gifts to every believer, its own one man's gift for his charge.
+
+### U0709. The Spirit given as pledge (ἀρραβών) and seal
+
+1. **Name**: ὁ ἀρραβὼν τοῦ πνεύματος, the pledge of the Spirit (2 Cor 1:22; 5:5); σφραγισάμενος, having sealed (2 Cor 1:22).
+2. **Description**: God has established, anointed and sealed the believers and given the Spirit in their hearts as the first instalment and guarantee of the life to come, so that what is mortal is swallowed up by life (2 Cor 1:21-22; 5:5).
+3. **Original terms**: ὁ ἀρραβὼν τοῦ πνεύματος (ho arrabōn tou pneumatos, "the pledge of the Spirit"); σφραγισάμενος (sphragisamenos, "having sealed"); χρίσας (chrisas, "having anointed", 2 Cor 1:21).
+4. **Includes and excludes**: Includes 2 Cor 1:21-22 and 5:5, where the pledge guarantees that what is mortal is swallowed up by life. Excludes the Spirit's writing on hearts and giving life (2 Cor 3:3, 6), which are in the new covenant of the Spirit (U0408, g09.64).
+5. **Belongs to**: U0622, the Holy Spirit given to God's people (agreed; and g09.6.3, on 2 Cor 1:22 and 5:5 δούς).
+6. **Contains**: none recorded.
+7. **Books**: 2 Corinthians.
+8. **Merged records**: 2Cor.CO9 [g09.6.3].
+9. **Open disagreements**: None recorded.
+
+### U0710. Obedience to the gospel and to the apostles' word
+
+1. **Name**: ὑπακούειν τῷ εὐαγγελίῳ, to obey the gospel (2 Thess 1:8); εἰ δέ τις οὐχ ὑπακούει τῷ λόγῳ ἡμῶν διὰ τῆς ἐπιστολῆς, if anyone does not obey our word through the letter (2 Thess 3:14).
+2. **Description**: The gospel and the apostles' word, given in the Lord's name, are to be obeyed, and those who do not obey the gospel are punished at the Lord's coming (2 Thess 1:8; 3:4, 6, 12, 14; 1 Thess 4:2).
+3. **Original terms**: ὑπακούειν τῷ εὐαγγελίῳ (hypakouein tō euangeliō, "to obey the gospel"); παραγγέλλειν ἐν ὀνόματι τοῦ κυρίου (parangellein en onomati tou kyriou, "to command in the name of the Lord", 2 Thess 3:6); ὁ λόγος ἡμῶν διὰ τῆς ἐπιστολῆς (ho logos hēmōn dia tēs epistolēs, "our word through the letter", 2 Thess 3:14).
+4. **Includes and excludes**: Includes 2 Thess 1:8; 3:4, 6, 12, 14, taking up 1 Thess 4:2 παραγγελίας ἐδώκαμεν ὑμῖν διὰ τοῦ κυρίου Ἰησοῦ. Excludes obedience to rulers or masters.
+5. **Belongs to**: U0352, the word of the Lord: the gospel the apostles preach, received as God's word (g09.7.1, a placement by member g09: 2 Thess 1:8 τῷ εὐαγγελίῳ and 3:14 τῷ λόγῳ ἡμῶν name what is obeyed; the record names no broader concept). (See Open disagreements.)
+6. **Contains**: U0647, the faith once delivered: tradition received and handed on (g09.7.1: g09.7.1.1).
+7. **Books**: 2 Thessalonians.
+8. **Merged records**: 2Thess.P3.concept.17 [g09.7.1].
+9. **Open disagreements**: g09.7.1 against g07.E34, the word of God that begets and abides (U0352). g09 judged its own entry narrower: its own is obedience to the gospel and to the apostles' word, with punishment for those who do not obey (2 Thess 1:8; 3:14), and g07.E34 includes disobedience to the word as part of the word of God (1 Pet 4:17 τί τὸ τέλος τῶν ἀπειθούντων τῷ τοῦ θεοῦ εὐαγγελίῳ; 2:8); its doubt is that g07.E34 does not have obedience to the apostles' own commands (2 Thess 3:4, 6, 14). g07 did not judge the pair. The relation to U0352 is in any case recorded by g09.7.1's own Belongs to field.
+
+### U0711. The apostles' eyewitness testimony and the commandment of the Lord through them
+
+1. **Name**: ἐπόπται γενηθέντες τῆς ἐκείνου μεγαλειότητος, having become eyewitnesses of his majesty (2 Pet 1:16); ἡ τῶν ἀποστόλων ὑμῶν ἐντολὴ τοῦ κυρίου, the commandment of the Lord through your apostles (2 Pet 3:2).
+2. **Description**: The apostles made known the power and coming of the Lord Jesus as eyewitnesses of his majesty who heard the Father's voice, and handed on the Lord's commandment, set beside the words of the prophets (2 Pet 1:16-18; 2:21; 3:2).
+3. **Original terms**: ἐπόπται γενηθέντες (epoptai genēthentes, "having become eyewitnesses"); ἐγνωρίσαμεν (egnōrisamen, "we made known", 2 Pet 1:16); ἡ τῶν ἀποστόλων ὑμῶν ἐντολὴ τοῦ κυρίου (hē tōn apostolōn hymōn entolē tou kyriou, "the commandment of the Lord through your apostles"); ἡ παραδοθεῖσα ἁγία ἐντολή (hē paradotheisa hagia entolē, "the holy commandment handed on", 2 Pet 2:21).
+4. **Includes and excludes**: Includes 2 Pet 1:16-18; 2:21; 3:2. Excludes clever myths (1:16) and the false teachers' fabricated words (2:3).
+5. **Belongs to**: U0352, the word of the Lord (g09.7.2, a placement by member g09: ἐγνωρίσαμεν ὑμῖν, 2 Pet 1:16, is the apostles' proclamation, and 2 Thess 1:10 calls it τὸ μαρτύριον ἡμῶν; the record names no broader concept). (See Open disagreements for U0578, judged broader by member g09.)
+6. **Contains**: U0712, the beloved Son, named by the Father (g09.7.2).
+7. **Books**: 2 Peter.
+8. **Merged records**: 2Pet.P3.concept.13 [g09.7.2].
+9. **Open disagreements**:
+   - (a) 2 Pet 2:21 ἐκ τῆς παραδοθείσης αὐτοῖς ἁγίας ἐντολῆς uses the verb of tradition. Whether this entry and tradition received and handed on (U0647) are one concept is left to the council; member g09 keeps them apart because the 2 Peter record rests on eyewitness of the transfiguration, which the tradition records do not name (g09.7.2).
+   - (b) g09.7.2 against g07.E91, witnesses of these things (U0578). g09 judged "same idea": both are the apostles as eyewitnesses whose testimony to what they saw is the ground of what the church has received (2 Pet 1:16, 18; Luke 1:2 καθὼς παρέδοσαν ἡμῖν οἱ ἀπ’ ἀρχῆς αὐτόπται καὶ ὑπηρέται γενόμενοι τοῦ λόγου; 24:48), with αὐτόπται / ἐπόπται and handing on what was seen at both ends; its doubt is that its eyewitness is of the transfiguration, g07.E91's of the suffering and rising, the witnessed events differing while the concept of apostolic eyewitness testimony is one. g07 judged "related but distinct": 2 Pet 1:16 is the apostles as eyewitnesses, as Luke 1:2, but g09.7.2 is eyewitness of the majesty on the mountain and the commandment handed on, g07.E91 witness of the suffering and rising and the preaching in his name.
+   - (c) g09.7.2 against g11.009, witness to Jesus, and the witnesses of his resurrection (U0578). g09 judged its own entry narrower: g11.009 is all witness borne to Jesus (by the Father, the works, the Scriptures, the Spirit and the disciples), with the chosen men who testify to what they saw (John 15:27; Acts 1:22), and its own is the apostles' eyewitness testimony (2 Pet 1:16, 18). g11 judged "same idea": the witnesses who saw and heard the Lord and make him known (2 Pet 1:16, 18; Acts 4:20; 1:21-22; 10:39-41); its doubt is that 2 Peter uses ἐπόπται, not μάρτυς, its object is the majesty seen at the transfiguration while Acts centres on the resurrection, and g09.7.2 also holds the commandment handed on through the apostles (2 Pet 3:2), nearer g11.109 (U0885).
+
+### U0712. The beloved Son, named by the Father
+
+1. **Name**: Ὁ υἱός μου ὁ ἀγαπητός μου οὗτός ἐστιν, εἰς ὃν ἐγὼ εὐδόκησα, this is my beloved Son, in whom I am well pleased (2 Pet 1:17).
+2. **Description**: The Father, from the Majestic Glory, named Jesus his beloved Son in whom he delights, on the holy mountain, giving him honour and glory (2 Pet 1:17-18).
+3. **Original terms**: Ὁ υἱός μου ὁ ἀγαπητός μου οὗτός ἐστιν, εἰς ὃν ἐγὼ εὐδόκησα (ho huios mou ho agapētos mou houtos estin, eis hon egō eudokēsa, "this is my beloved Son, in whom I am well pleased"); τὸ ἅγιον ὄρος (to hagion oros, "the holy mountain"); τιμὴ καὶ δόξα (timē kai doxa, "honour and glory").
+4. **Includes and excludes**: Includes 2 Pet 1:17-18, with Ps 2:6-7 and Isa 42:1 (links). Excludes sonship by adoption at that moment, which the text does not say.
+5. **Belongs to**: U0565, the Son of God: the Son and the Father (agreed); U0711, the apostles' eyewitness testimony (g09.7.2.1, from 2Pet.P3.concept.14 belongs_to 13).
+6. **Contains**: none recorded.
+7. **Books**: 2 Peter.
+8. **Merged records**: 2Pet.P3.concept.14 [g09.7.2.1].
+9. **Open disagreements**:
+   - (a) Stated once in the five books of member g09. The record rests on Ps 2:7 and Isa 42:1 and on the Synoptic accounts (held, H-2Pet-02). The Son is named in 1 Thess 1:10, 1 Cor 1:9; 15:28 and 2 Cor 1:19 without a record; whether a broader concept of the Son of God is shown was left to the council (g09.7.2.1); the agreed relation to U0565 now gives one.
+   - (b) g09.7.2.1 against g07.E76, the Father and the Son: Jesus as Son of God (U0565). g09 judged its own entry narrower: g07.E76 is the Father and the Son in Luke, including the voice from heaven (Luke 9:35 οὗτός ἐστιν ὁ υἱός μου ὁ ἐκλελεγμένος, αὐτοῦ ἀκούετε), and its own is the naming on the mountain (2 Pet 1:17); its doubt is that Luke has "the chosen" where 2 Peter and Matthew have "the beloved", the event being the same. g07 judged "same idea": 2 Pet 1:17 is the voice of the transfiguration (Luke 9:35) and the baptism (3:22); its doubt is that g09.7.2.1 is the naming on the mountain only, and g07 would accept "own is broader". The unit is in any case agreed narrower than U0565.
+
