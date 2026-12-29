@@ -862,14 +862,14 @@ How to read an entry:
    - (b) Within the unit: both members judged the entries the same idea; g12 noted that g11.106 names the opposite as ἑτεροδιδασκαλέω, a word the other two letters do not use, and that g12 placed the opposite (empty talk, word-fights) partly in its E34 (U0905), which the joint stage has agreed lies within this unit.
    - (c) With U0817 Human tradition and decrees against Christ. g11 and g10 both judged g11.106 and g10 E93 related but distinct: both set the apostolic teaching against teachings of rules about food and the like, by the same author (1 Tim 4:3; 1:3-4; Col 2:8, 21-23), but E93 is human tradition against Christ and g11.106 sound teaching and the other teaching; g10 noted that the other member may judge g11.106's ascetic part the same idea. g11 also judged g11.106 and g12 E04 related but distinct (both are human rules set against the truth, Titus 1:14; 1 Tim 4:3, and g12 E04 joins them to profession denied in deed), and g12 made no judgement of that pair. This is why the Contains field names U0817 as disputed though g12 E03 records it.
    - (d) With U0893 Warning and refusing those who teach falsely or divide (g12 E05). g11 and g12 both judged g11.106 and g12 E05 related but distinct: the same author charges his delegate to stop those who teach otherwise (1 Tim 1:3 ἵνα παραγγείλῃς τισὶν μὴ ἑτεροδιδασκαλεῖν; Titus 1:11, 13), but g12 E05 is the church's response to the persons and g11.106 the teaching itself and its opposite. This is why the Contains field names U0893 as disputed though g12 E03 records it.
-### U0883. The law (ὁ νόμος) and its lawful use
+### U0883. The law is good, if a man use it lawfully (καλὸς ὁ νόμος ἐάν τις αὐτῷ νομίμως χρῆται)
 
-1. **Name**: The law is good if one uses it lawfully (καλὸς ὁ νόμος ἐάν τις αὐτῷ νομίμως χρῆται).
-2. **Description**: The law is good if one uses it lawfully, laid down not for the righteous but for the lawless, in the order of the commandments, against those who wish to be teachers of the law (1 Tim 1:7-10).
+1. **Name**: The law is good, if a man use it lawfully (καλὸς ὁ νόμος ἐάν τις αὐτῷ νομίμως χρῆται).
+2. **Description**: The law is good, if a man use it lawfully, laid down not for the righteous but for the lawless, in the order of the commandments, against those who wish to be teachers of the law (1 Tim 1:7-10).
 3. **Original terms**: ὁ νόμος (ho nomos, "the law"); νομίμως χρῆσθαι (nomimōs chrēsthai, "to use lawfully", 1:8); νομοδιδάσκαλοι (nomodidaskaloi, "teachers of the law", 1:7).
 4. **Includes and excludes**: Includes the good law used as meant, the vice list in the order of the commandments (1Tim.ho.12), and the letter's own use of the law at 1 Tim 5:18-20. Excludes the Scripture as a whole, cited at 5:18 as ἡ γραφή.
-5. **Belongs to**: U0882 Sound teaching (g11 entry g11.107: g11.106, by the 1 Timothy analyst's record).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0882 Sound teaching and the other teaching [recorded: g11.107; g11.106]; U0663 The law: its curse, its purpose, its period and its fulfilment (ὁ νόμος) [disputed: g11.107 with g10 E20 and g08.E90].
+6. **Contains**: None.
 7. **Books**: 1 Timothy.
 8. **Merged records**: 1Tim.con.16 (g11 g11.107).
 9. **Open disagreements**:
@@ -883,20 +883,20 @@ How to read an entry:
 2. **Description**: The inner witness kept good and clean stands beside faith, so that whoever thrusts it away makes shipwreck of the faith, and those who depart have their conscience branded (1 Tim 1:5, 19; 3:9; 4:2).
 3. **Original terms**: συνείδησις ἀγαθή (syneidēsis agathē, "good conscience", 1:5, 19); καθαρὰ συνείδησις (kathara syneidēsis, "clean conscience", 3:9); κεκαυστηριασμένων τὴν ἰδίαν συνείδησιν (kekaustēriasmenōn tēn idian syneidēsin, "branded in their own conscience", 4:2).
 4. **Includes and excludes**: Includes the four uses and the joining to faith. Excludes the opinion of others, and conscience as a scruple about food, which the letter does not discuss.
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: 1 Timothy.
 8. **Merged records**: 1Tim.con.7 (g11 g11.108).
 9. **Open disagreements**:
    - (a) From g11 g11.108: Acts 23:1 (Paul's "all good conscience") is named by the 1 Timothy analyst; it is not compiled as an Acts concept.
-### U0885. The deposit (ἡ παραθήκη) and the charge, committed, guarded and handed on
+### U0885. Guard the deposit (τὴν παραθήκην φύλαξον): the charge (παραγγελία) committed, guarded and handed on
 
 1. **Name**: Guard the deposit (τὴν παραθήκην φύλαξον): the charge (παραγγελία) committed, guarded and handed on.
-2. **Description**: Paul commits to Timothy a charge, the gospel and the sound words he received and taught, as a deposit which Timothy must guard through the Holy Spirit who dwells in us and keep unstained until the appearing, and pass on by charging others and by entrusting it to faithful men who will be able to teach others, given before God, Christ and the angels (1 Tim 1:3, 5, 18; 4:11; 5:21; 6:13-14, 20; 2 Tim 1:13-14; 2:2).
+2. **Description**: Paul commits to Timothy a charge, the gospel and the sound words he received and taught, as a deposit which Timothy must guard through the Holy Spirit dwelling in us and keep unstained until the appearing, and pass on by charging others and by committing it to faithful men, who shall be able to teach others also, given before God, Christ and the angels (1 Tim 1:3, 5, 18; 4:11; 5:21; 6:13-14, 20; 2 Tim 1:13-14; 2:2).
 3. **Original terms**: παραγγελία (parangelia, "charge, instruction", 1 Tim 1:5, 18); παραγγέλλω (parangellō, "charge, command"); παραθήκη (parathēkē, "deposit, a thing left in another's keeping", 1 Tim 6:20; 2 Tim 1:12, 14); παρατίθημι (paratithēmi, "commit, entrust to another's keeping", 1 Tim 1:18; 2 Tim 2:2); φυλάσσω (phylassō, "guard"); τηρέω τὴν ἐντολήν (tēreō tēn entolēn, "keep the commandment", 1 Tim 6:14); μένε ἐν οἷς ἔμαθες (mene en hois emathes, "remain in the things you learned", 2 Tim 3:14); τὴν πίστιν τετήρηκα (tēn pistin tetērēka, "I have kept the faith", 2 Tim 4:7).
-4. **Includes and excludes**: Includes the charge received, guarded and passed on, its solemn setting, and its limit at the appearing (1 Tim 6:14 μέχρι τῆς ἐπιφανείας; 2 Tim 1:12 εἰς ἐκείνην τὴν ἡμέραν); the chain of entrusting from Paul to Timothy and from Timothy to faithful men; the duty to remain in what was learned; Paul's having kept the faith (2 Tim 4:7). The records are joined by one author's same words for the same thing entrusted, guarded and passed on (1 Tim 6:20 and 2 Tim 1:14; 1 Tim 1:18 and 2 Tim 2:2). Excludes tradition in general, and teaching not received from the apostle. Near it but outside it: the elder who holds fast the faithful word (Titus 1:9), recorded under U0882 and U0910; no Titus record speaks of a deposit. The two first-stage entries differ on 2 Tim 1:12: see Open disagreements (a).
-5. **Belongs to**: none recorded.
-6. **Contains**: U0892 The faith received in the household and from teachers (g12 entry E01: E02); U0882 Sound teaching (g12 entry E01: E03).
+4. **Includes and excludes**: Includes the charge received, guarded and passed on, its solemn setting, and its limit at the appearing (1 Tim 6:14 μέχρι τῆς ἐπιφανείας; 2 Tim 1:12 εἰς ἐκείνην τὴν ἡμέραν); the chain of entrusting from Paul to Timothy and from Timothy to faithful men; the duty to remain in what was learned; Paul's having kept the faith (2 Tim 4:7). In the joint stage both members joined the records by one author's same words for the same thing entrusted, guarded and passed on (1 Tim 6:20 and 2 Tim 1:14; 1 Tim 1:18 and 2 Tim 2:2). Excludes tradition in general, and teaching not received from the apostle. Near it but outside it: the elder who holds fast the faithful word (Titus 1:9), recorded under U0882 and U0910; no Titus record speaks of a deposit. The two first-stage entries differ on 2 Tim 1:12: see Open disagreements (a).
+5. **Belongs to**: None.
+6. **Contains**: U0892 The faith received in the household and from teachers [recorded: g12 E01; g12 E02]; U0882 Sound teaching and the other teaching [recorded: g12 E01; g12 E03].
 7. **Books**: 1 Timothy, 2 Timothy.
 8. **Merged records**: 1Tim.con.11 (g11 g11.109); 2Tim.P3.CN01 (g12 E01).
 9. **Open disagreements**:
@@ -907,14 +907,14 @@ How to read an entry:
    - (e) With U0647, through the same entry g09 7.1.1, from g12 E01. g12 judged them related but distinct: both speak of what the apostle received or taught being handed on and held (2 Tim 2:2 ἃ ἤκουσας παρ’ ἐμοῦ ... ταῦτα παράθου; 2 Thess 2:15; 1 Cor 15:3 παρέδωκα ... ὃ καὶ παρέλαβον), but the words differ (παραθήκη / παρατίθημι against παράδοσις / παραδίδωμι) and the text joins neither to the other; 2 Timothy names a deposit kept through the Spirit by an appointed man, 2 Thessalonians and 1 Corinthians the church's holding of what it received; g12 noted that if the deposit is judged a form of the tradition handed on, this unit would be narrower. g09 judged them the same idea: receiving from the apostle and handing on, and holding fast, at both ends (1 Cor 15:3; 2 Thess 2:15; 2 Tim 2:2; 1:13); both mean the apostolic teaching only.
    - (f) With U0647, through its entry g08.E73 What was heard from the beginning: the faith once delivered, from g12 E01. g12 judged them related but distinct: both set what was first received against those who depart from it (2 Tim 1:13-14; 3:14; Jude 3 τῇ ἅπαξ παραδοθείσῃ τοῖς ἁγίοις πίστει; 2 John 9), but Jude speaks of contending for the faith delivered to all the saints and 2 Timothy of a deposit guarded and entrusted by one man to others, and no wording joins them. g08 judged them the same idea: what was heard and handed over once is a fixed content to be kept and defended against those who go beyond it (Jude 3; 2 John 6 καθὼς ἠκούσατε ἀπ’ ἀρχῆς; 2 Tim 1:14; 2:2); g08 noted that the words differ.
    - Views (d) to (f) amount to one question: whether this unit is one with U0647, belongs to it, or stands beside it.
-### U0886. The only God, King of the ages
+### U0886. The only God, King of the ages (ὁ βασιλεὺς τῶν αἰώνων, μόνος θεός)
 
 1. **Name**: The only God, King of the ages (ὁ βασιλεὺς τῶν αἰώνων, μόνος θεός).
-2. **Description**: God is the one King, incorruptible and unseen, the blessed and only Sovereign, King of kings and Lord of lords, who alone has immortality and dwells in unapproachable light, whom no one has seen or can see, to whom honour belongs for ever (1 Tim 1:17; 6:15-16).
-3. **Original terms**: βασιλεὺς τῶν αἰώνων (basileus tōn aiōnōn, "King of the ages", 1:17); ἄφθαρτος (aphthartos, "incorruptible"); ἀόρατος (aoratos, "invisible"); μόνος θεός (monos theos, "only God"); μόνος δυνάστης (monos dynastēs, "only Sovereign", 6:15); ὁ βασιλεὺς τῶν βασιλευόντων καὶ κύριος τῶν κυριευόντων (ho basileus tōn basileuontōn kai kyrios tōn kyrieuontōn, "King of those who reign and Lord of those who rule", 6:15); ἀθανασία (athanasia, "immortality", 6:16); μακάριος (makarios, "blessed").
+2. **Description**: God is the one King, incorruptible and unseen, the blessed and only Potentate, King of kings and Lord of lords, who only hath immortality, dwelling in the light which no man can approach unto, whom no man hath seen nor can see, to whom honour belongs for ever (1 Tim 1:17; 6:15-16).
+3. **Original terms**: βασιλεὺς τῶν αἰώνων (basileus tōn aiōnōn, "King of the ages", 1:17); ἄφθαρτος (aphthartos, "incorruptible"); ἀόρατος (aoratos, "invisible"); μόνος θεός (monos theos, "only God"); μόνος δυνάστης (monos dynastēs, "only Potentate", 6:15); ὁ βασιλεὺς τῶν βασιλευόντων καὶ κύριος τῶν κυριευόντων (ho basileus tōn basileuontōn kai kyrios tōn kyrieuontōn, "King of those who reign and Lord of those who rule", 6:15); ἀθανασία (athanasia, "immortality", 6:16); μακάριος (makarios, "blessed").
 4. **Includes and excludes**: Includes the two matching doxologies and "the blessed God" (1 Tim 1:11). Excludes the kingship of earthly kings, for whom prayer is made (2:2).
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: 1 Timothy.
 8. **Merged records**: 1Tim.con.12 (g11 g11.110).
 9. **Open disagreements**:
@@ -922,15 +922,16 @@ How to read an entry:
    - (b) From g11 g11.110: that no one has seen God (1 Tim 6:16) is said also in John 1:18 (U0834), where the Son makes him known; the relation is noted, not recorded as containment.
    - (c) From g11 g11.110: whether Revelation takes up 1 Tim 6:15 is handed on (1Tim.ho.10), and how to record the Old Greek of Dan 4:37 (1Tim.ho.11).
    - (d) With U0093 YHWH reigns: the kingship of YHWH (g01-094). g11 judged them related but distinct: the kingship of God is shared (Ps 93-99; 145:13; 1 Tim 1:17 τῷ δὲ βασιλεῖ τῶν αἰώνων), but this unit joins it to invisibility, immortality and sole deity. g01 judged them the same idea: 1 Tim 1:17 is YHWH's kingship without end (Ps 145:13 מַלְכוּתְךָ מַלְכוּת כָּל־עֹלָמִים; 10:16 יְהוָה מֶלֶךְ עוֹלָם וָעֶד; 146:10); g01 noted that this unit adds that God is incorruptible, unseen and alone immortal, and that g11 may judge g01-094 broader or the two related but distinct.
+   - (e) With U0125 YHWH is one: YHWH is God, and there is none beside him (G05-064). g05 judged them the same idea: the only God, King of the ages or everlasting King (Jer 10:10 וּמֶלֶךְ עוֹלָם; 2 Kgs 19:15 לְבַדְּךָ; 1 Tim 1:17 τῷ δὲ βασιλεῖ τῶν αἰώνων, ἀφθάρτῳ, ἀοράτῳ, μόνῳ θεῷ); g05 noted that this unit is a doxology centred on God's unseen, immortal majesty and G05-064 a confession against the idols, so that they may be judged related. g11 made no judgement of the pair. Judged by that member only.
 
-### U0887. Good works (ἔργα ἀγαθά, καλὰ ἔργα)
+### U0887. Good works (ἔργα ἀγαθά, καλὰ ἔργα): ready to every good work
 
-1. **Name**: Good works (ἔργα ἀγαθά, καλὰ ἔργα): ready for every good work.
-2. **Description**: Deeds that are good, done for others by those who profess godliness and whom God has saved, adorn them and the teaching, attest a widow, become evident even when hidden, and make the rich rich toward God; Christ gave himself to purify for himself a people zealous for good works, and the cleansed vessel and the man of God equipped by Scripture are made ready for every good work (1 Tim 2:10; 3:1; 5:10, 25; 6:18; Titus 2:14; 3:1, 8, 14; 2 Tim 2:21; 3:17).
-3. **Original terms**: ἔργα ἀγαθά (erga agatha, "good works"); καλὰ ἔργα (kala erga, "good, noble works"); πᾶν ἔργον ἀγαθόν (pan ergon agathon, "every good work", 1 Tim 5:10; 2 Tim 2:21; 3:17; Titus 3:1); ἀγαθοεργέω (agathoergeō, "do good", 1 Tim 6:18); καλὸν ἔργον (kalon ergon, "a good work", 1 Tim 3:1); ἕτοιμος (hetoimos, "ready", Titus 3:1); ἑτοιμάζω (hetoimazō, "prepare", 2 Tim 2:21); ἐξαρτίζω (exartizō, "equip fully", 2 Tim 3:17); ἄρτιος (artios, "complete"); ζηλωτὴς καλῶν ἔργων (zēlōtēs kalōn ergōn, "zealous for good works", Titus 2:14); καλῶν ἔργων προΐστασθαι (kalōn ergōn proistasthai, "devote oneself to good works", Titus 3:8, 14; sense undecided, Titus.handon.8); ἄκαρπος (akarpos, "unfruitful", Titus 3:14); ὁ τοῦ θεοῦ ἄνθρωπος (ho tou theou anthrōpos, "the man of God"); δοῦλος κυρίου (doulos kyriou, "servant of the Lord").
-4. **Includes and excludes**: Includes the five uses across the order of the church in 1 Timothy; God's purpose in saving a people zealous for good works (Titus 2:14); good works that commend the teaching and meet needs (2:7; 3:8, 14); their opposite, those unfit for every good work (1:16 ἀδόκιμοι); the servant of God made ready for every good work by cleansing himself as a vessel for honour (2 Tim 2:21) and by Scripture, which completes him (3:17); the Lord's servant gentle and able to teach (2:24). The records are joined by the same author's same phrase πᾶν ἔργον ἀγαθόν with readiness. Excludes works of the law as ground of standing, which 1 Timothy does not name; and works as the ground of salvation (2 Tim 1:9; Titus 3:5), which the g12 records state and the 1 Timothy record does not: see Open disagreements (a).
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+1. **Name**: Good works (ἔργα ἀγαθά, καλὰ ἔργα): ready to every good work.
+2. **Description**: Deeds that are good, done for others by those who profess godliness and whom God has saved, adorn them and the teaching, attest a widow, become evident even when hidden, and make the rich rich toward God; Christ gave himself to purify for himself a people zealous of good works, and the cleansed vessel and the man of God equipped by Scripture are made ready for every good work (1 Tim 2:10; 3:1; 5:10, 25; 6:18; Titus 2:14; 3:1, 8, 14; 2 Tim 2:21; 3:17).
+3. **Original terms**: ἔργα ἀγαθά (erga agatha, "good works"); καλὰ ἔργα (kala erga, "good, noble works"); πᾶν ἔργον ἀγαθόν (pan ergon agathon, "every good work", 1 Tim 5:10; 2 Tim 2:21; 3:17; Titus 3:1); ἀγαθοεργέω (agathoergeō, "do good", 1 Tim 6:18); καλὸν ἔργον (kalon ergon, "a good work", 1 Tim 3:1); ἕτοιμος (hetoimos, "ready", Titus 3:1); ἑτοιμάζω (hetoimazō, "prepare", 2 Tim 2:21); ἐξαρτίζω (exartizō, "equip fully", 2 Tim 3:17); ἄρτιος (artios, "complete"); ζηλωτὴς καλῶν ἔργων (zēlōtēs kalōn ergōn, "zealous of good works", Titus 2:14); καλῶν ἔργων προΐστασθαι (kalōn ergōn proistasthai, "be careful to maintain good works", Titus 3:8, 14; sense undecided, Titus.handon.8); ἄκαρπος (akarpos, "unfruitful", Titus 3:14); ὁ τοῦ θεοῦ ἄνθρωπος (ho tou theou anthrōpos, "the man of God"); δοῦλος κυρίου (doulos kyriou, "servant of the Lord").
+4. **Includes and excludes**: Includes the five uses across the order of the church in 1 Timothy; God's purpose in saving a people zealous of good works (Titus 2:14); good works that commend the teaching and meet needs (2:7; 3:8, 14); their opposite, those unfit for every good work (1:16 ἀδόκιμοι); the servant of God made ready for every good work by cleansing himself as a vessel for honour (2 Tim 2:21) and by Scripture, which completes him (3:17); the Lord's servant gentle and able to teach (2:24). In the joint stage both members joined the records by the same author's same phrase πᾶν ἔργον ἀγαθόν with readiness. Excludes works of the law as ground of standing, which 1 Timothy does not name; and works as the ground of salvation (2 Tim 1:9; Titus 3:5), which the g12 records state and the 1 Timothy record does not: see Open disagreements (a).
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: 1 Timothy, 2 Timothy, Titus.
 8. **Merged records**: 1Tim.con.18 (g11 g11.111); 2Tim.P3.CN32 (g12 E32); Titus.concept.5 (g12 E32).
 9. **Open disagreements**:
@@ -942,8 +943,8 @@ How to read an entry:
 2. **Description**: A quiet and settled life is the aim of prayer for those in authority, and the woman is to learn in quietness (1 Tim 2:2, 11-12).
 3. **Original terms**: ἡσυχία (hēsychia, "quietness", 2:11, 12); ἡσύχιος (hēsychios, "quiet", 2:2); ἤρεμος (ēremos, "tranquil", 2:2).
 4. **Includes and excludes**: Includes the three uses within 1 Timothy 2. Excludes the decision whether the word means silence or quietness of manner, which is not made.
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: 1 Timothy.
 8. **Merged records**: 1Tim.con.20 (g11 g11.112).
 9. **Open disagreements**:
@@ -955,8 +956,8 @@ How to read an entry:
 2. **Description**: The church is the household of the living God, and believers have set their hope on the living God, who is the Saviour of all men (1 Tim 3:15; 4:10).
 3. **Original terms**: θεὸς ζῶν (theos zōn, "living God"); ἐκκλησία θεοῦ ζῶντος (ekklēsia theou zōntos, "church of the living God", 3:15).
 4. **Includes and excludes**: Includes the two uses, each with the church or its hope. Excludes nothing stated.
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: 1 Timothy.
 8. **Merged records**: 1Tim.con.26 (g11 g11.114).
 9. **Open disagreements**:
@@ -965,23 +966,24 @@ How to read an entry:
 ### U0890. Hope set on God (ἐλπίζω ἐπὶ θεῷ)
 
 1. **Name**: Hope set on God (ἐλπίζω ἐπὶ θεῷ).
-2. **Description**: Christ Jesus is "our hope", and the workers, the true widow and the rich are to have set their hope on God and not on the uncertainty of riches (1 Tim 1:1; 4:10; 5:5; 6:17).
+2. **Description**: Christ Jesus is "our hope", and the workers, the true widow and the rich are to have set their hope on God and not on uncertain riches (1 Tim 1:1; 4:10; 5:5; 6:17).
 3. **Original terms**: ἐλπίζω ἐπὶ θεῷ / ἐπὶ θεόν (elpizō epi theō / epi theon, "hope on God"); ἡ ἐλπὶς ἡμῶν (hē elpis hēmōn, "our hope", 1:1).
 4. **Includes and excludes**: Includes the perfect "have hoped on God" with ἐπί and God, three times, and Christ "our hope". Excludes Paul's hope of coming (1 Tim 3:14).
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: 1 Timothy.
 8. **Merged records**: 1Tim.con.27 (g11 g11.115).
 9. **Open disagreements**:
    - (a) From g11 g11.115: Acts 24:15 (ἐλπίδα ἔχων εἰς τὸν θεόν), whose content is the resurrection, set out by g11 under g11.065 (U0377); not merged here.
-### U0891. The gift (χάρισμα) of God given to Timothy, and the Spirit God gave
+   - (b) With U0099 Refuge in YHWH (g01-100). g01 judged them the same idea: 1 Tim 6:17 μηδὲ ἠλπικέναι ἐπὶ πλούτου ἀδηλότητι, ἀλλ’ ἐπὶ θεῷ sets reliance on God against reliance on wealth, as Ps 52:9; 62:11; 146:3-5, and the Greek Psalms render חָסָה and בָּטַח by ἐλπίζω (Ps 2:12; 5:12); g01 noted that g01-100 is named by refuge and this unit by hope, and that g11 may judge it nearer g01-103 (U0102). g11 made no judgement of the pair. Judged by that member only.
+### U0891. The gift of God, which is in thee (τὸ χάρισμα τοῦ θεοῦ, ὅ ἐστιν ἐν σοί), given with the laying on of hands; prophecy, and the Holy Spirit dwelling in us
 
-1. **Name**: The gift of God that is in you (τὸ χάρισμα τοῦ θεοῦ, ὅ ἐστιν ἐν σοί), given with the laying on of hands; prophecy, and the Holy Spirit who dwells in us.
-2. **Description**: The gift of God in Timothy, given to him through prophecy with the laying on of hands, which he is not to neglect but to rekindle, grounds his warfare and his charge, with the prophecies spoken over him before, and the spirit God gave, not of cowardice but of power, love and self-control, the Holy Spirit who dwells in us, by whom he is to guard the deposit (1 Tim 1:18; 4:14; 2 Tim 1:6-7, 14).
-3. **Original terms**: χάρισμα (charisma, "gift"); τὸ χάρισμα τοῦ θεοῦ (to charisma tou theou, "the gift of God", 2 Tim 1:6); προφητεῖαι (prophēteiai, "prophecies", 1 Tim 1:18); ἐπίθεσις τῶν χειρῶν τοῦ πρεσβυτερίου (epithesis tōn cheirōn tou presbyteriou, "laying on of the hands of the body of elders", 1 Tim 4:14); διὰ τῆς ἐπιθέσεως τῶν χειρῶν μου (dia tēs epitheseōs tōn cheirōn mou, "through the laying on of my hands", 2 Tim 1:6); ἀναζωπυρέω (anazōpyreō, "rekindle"); πνεῦμα δειλίας (pneuma deilias, "spirit of cowardice"); πνεῦμα δυνάμεως καὶ ἀγάπης καὶ σωφρονισμοῦ (pneuma dynameōs kai agapēs kai sōphronismou, "spirit of power and love and self-control", 2 Tim 1:7); πνεῦμα ἅγιον τὸ ἐνοικοῦν ἐν ἡμῖν (pneuma hagion to enoikoun en hēmin, "the Holy Spirit who dwells in us", 2 Tim 1:14).
+1. **Name**: The gift of God, which is in thee (τὸ χάρισμα τοῦ θεοῦ, ὅ ἐστιν ἐν σοί), given with the laying on of hands; prophecy, and the Holy Spirit dwelling in us.
+2. **Description**: The gift of God in Timothy, given to him through prophecy with the laying on of hands, which he is not to neglect but to rekindle, grounds his warfare and his charge, with the prophecies spoken over him before, and the spirit God gave, not of cowardice but of power and of love and of sound judgement, the Holy Spirit dwelling in us, by whom he is to guard the deposit (1 Tim 1:18; 4:14; 2 Tim 1:6-7, 14).
+3. **Original terms**: χάρισμα (charisma, "gift"); τὸ χάρισμα τοῦ θεοῦ (to charisma tou theou, "the gift of God", 2 Tim 1:6); προφητεῖαι (prophēteiai, "prophecies", 1 Tim 1:18); ἐπίθεσις τῶν χειρῶν τοῦ πρεσβυτερίου (epithesis tōn cheirōn tou presbyteriou, "laying on of the hands of the body of elders", 1 Tim 4:14); διὰ τῆς ἐπιθέσεως τῶν χειρῶν μου (dia tēs epitheseōs tōn cheirōn mou, "through the laying on of my hands", 2 Tim 1:6); ἀναζωπυρέω (anazōpyreō, "rekindle"); πνεῦμα δειλίας (pneuma deilias, "spirit of cowardice"); πνεῦμα δυνάμεως καὶ ἀγάπης καὶ σωφρονισμοῦ (pneuma dynameōs kai agapēs kai sōphronismou, "a spirit of power and of love and of sound judgement", 2 Tim 1:7); πνεῦμα ἅγιον τὸ ἐνοικοῦν ἐν ἡμῖν (pneuma hagion to enoikoun en hēmin, "the Holy Spirit dwelling in us", 2 Tim 1:14).
 4. **Includes and excludes**: Includes the two uses in 1 Timothy (the prophecies over Timothy and the gift given through prophecy with the elders' hands); the gift in Timothy through the laying on of Paul's hands (2 Tim 1:6, which the 2 Timothy record joins to 1 Tim 4:14); the spirit God gave; the Holy Spirit by whom the deposit is guarded. Excludes a human disposition gained by effort; and the laying on of hands at 1 Tim 5:22, whose sense is open. Near it: the Holy Spirit whom God poured out richly on us through Jesus Christ (Titus 3:5-6, U0908). The two first-stage entries do not cover the same extent: see Open disagreements (a).
-5. **Belongs to**: U0622 The Spirit God has given (agreed).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0622 The Spirit God has given (τὸ πνεῦμα) [agreed]; U0708 The gifts (χαρίσματα) of the one Spirit, for the common good [disputed: g09 6.2 with g11.116].
+6. **Contains**: None.
 7. **Books**: 1 Timothy, 2 Timothy.
 8. **Merged records**: 1Tim.con.29 (g11 g11.116); 2Tim.P3.CN10 (g12 E14).
 9. **Open disagreements**:
@@ -990,7 +992,7 @@ How to read an entry:
    - (c) From g11 g11.116: Acts 13:1-3 (prophets, fasting, prayer and the laying on of hands at the sending) lies within U0520 Prayer to God who hears and gives (through g11.074); the 1 Timothy analyst records it as an observation. Not merged.
    - (d) From g12 E14: the 2 Timothy entry asked the joint merge whether the other books' records show a broader concept of the Spirit given by God; the joint stage has since agreed U0622 as broader.
    - (e) With U0708 The gifts (χαρίσματα) of the one Spirit, for the common good (g09 6.2), through g11.116. g11 judged them related but distinct: the same word, but g09's concept is the distribution of gifts to every believer (1 Cor 12:4 χαρισμάτων ... τὸ δὲ αὐτὸ πνεῦμα), and this unit one man's gift for his charge (1 Tim 4:14). g09 judged its entry broader: a gift given to one man for his service is a form of the gifts of the Spirit (1 Cor 12:4; 7:7 ἕκαστος ἴδιον ἔχει χάρισμα ἐκ θεοῦ); g09 noted that 1 Timothy does not name the Spirit as the giver of Timothy's χάρισμα, while 2 Tim 1:6-7 sets it beside the spirit God gave.
-   - (f) With U0622, through its entry g10 E11 The Spirit of God given to and dwelling in believers, against the flesh, from g12 E14. g12 judged its entry narrower: the same author, the same verb and the same sentence shape (2 Tim 1:14 διὰ πνεύματος ἁγίου τοῦ ἐνοικοῦντος ἐν ἡμῖν; Rom 8:11 διὰ τοῦ ἐνοικοῦντος αὐτοῦ πνεύματος ἐν ὑμῖν; 2 Tim 1:7 οὐ γὰρ ἔδωκεν ἡμῖν ὁ θεὸς πνεῦμα δειλίας with Rom 8:15 οὐ γὰρ ἐλάβετε πνεῦμα δουλείας πάλιν εἰς φόβον); g12 noted that the relation holds for the Spirit, not the gift. g10 judged them the same idea on the same passages; g10 noted that this unit joins the χάρισμα given through the laying on of hands, which E11 does not include.
+   - (f) With U0622, through its entry g10 E11 The Spirit of God given to and dwelling in believers, against the flesh, from g12 E14. g12 judged its entry narrower: the same author, the same verb and the same sentence shape (2 Tim 1:14 διὰ πνεύματος ἁγίου τοῦ ἐνοικοῦντος ἐν ἡμῖν; Rom 8:11 διὰ τὸ ἐνοικοῦν αὐτοῦ πνεῦμα ἐν ὑμῖν, where the edition has the accusative, so that the sentence shape g12 names, διά with the genitive of the indwelling Spirit, is that of 2 Tim 1:14 and of the variant reading of Rom 8:11, not of the edition's text; 2 Tim 1:7 οὐ γὰρ ἔδωκεν ἡμῖν ὁ θεὸς πνεῦμα δειλίας with Rom 8:15 οὐ γὰρ ἐλάβετε πνεῦμα δουλείας πάλιν εἰς φόβον); g12 noted that the relation holds for the Spirit, not the gift. g10 judged them the same idea on the same passages; g10 noted that this unit joins the χάρισμα given through the laying on of hands, which E11 does not include.
    - (g) With U0622, through its entry g08.E36 The Spirit God has given (τὸ πνεῦμα), from g12 E14. g12 judged its entry narrower: God has given his Spirit to believers (1 John 3:24 ἐκ τοῦ πνεύματος οὗ ἡμῖν ἔδωκεν; 4:13; Gal 4:6; 2 Tim 1:7, 14), the relation holding for the Spirit, not the gift. g08 judged them the same idea: God's gift of the Spirit who dwells in believers (1 John 3:24; Gal 3:5; 2 Tim 1:7, 14); g08 noted that 2 Tim 1:7 πνεῦμα δειλίας / δυνάμεως may name a disposition rather than the Holy Spirit, while 1:14 is clear.
 ### U0892. The faith received in the household and from teachers
 
@@ -998,8 +1000,8 @@ How to read an entry:
 2. **Description**: The unfeigned faith that dwelt first in Timothy's grandmother Lois and his mother Eunice dwells also in him, and he is to remain in what he learned, knowing from whom he learned it and that from infancy he has known the sacred writings (2 Tim 1:5; 3:14-15).
 3. **Original terms**: πίστις ἀνυπόκριτος (pistis anypokritos, "unfeigned faith", 1:5); ἐνοικέω (enoikeō, "dwell in"); παρὰ τίνων ἔμαθες (para tinōn emathes, "from whom you learned", 3:14); ἀπὸ βρέφους (apo brephous, "from infancy", 3:15); ἀπὸ προγόνων (apo progonōn, "from forefathers", 1:3).
 4. **Includes and excludes**: Includes Paul's service of God from his forefathers with a clean conscience (2 Tim 1:3); the faith of Lois and Eunice and of Timothy; what Timothy learned from those who taught him, and the sacred writings he knew from infancy. Excludes faith as a natural inheritance apart from its object: the text names the faith "in Christ Jesus" (3:15).
-5. **Belongs to**: U0885 The deposit and the charge, committed, guarded and handed on (g12 entry E02: E01, by the record: the household's faith is one link in the chain of handing on, 1:5 with 2:2).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0885 The charge committed and guarded [recorded: g12 E02; g12 E01].
+6. **Contains**: None.
 7. **Books**: 2 Timothy.
 8. **Merged records**: 2Tim.P3.CN02 (g12 E02).
 9. **Open disagreements**: None recorded, in the first-stage entry or in the joint stage.
@@ -1010,72 +1012,75 @@ How to read an entry:
 2. **Description**: Those who contradict sound teaching are to be rebuked and silenced, rebuked sharply so that they may be sound in the faith, and a divisive man is to be refused after a first and a second warning (Titus 1:9, 11, 13; 3:10).
 3. **Original terms**: ἐλέγχω (elenchō, "rebuke, expose"); ἐπιστομίζω (epistomizō, "silence, stop the mouth", 1:11); ἀποτόμως (apotomōs, "sharply", 1:13); νουθεσία (nouthesia, "warning", 3:10); παραιτέομαι (paraiteomai, "refuse, have nothing to do with", 3:10); αἱρετικὸς ἄνθρωπος (hairetikos anthrōpos, "divisive man", 3:10); περιΐσταμαι (periistamai, "shun", 3:9).
 4. **Includes and excludes**: Includes the church's response to teachers who oppose sound teaching and to men who make divisions, at the beginning, middle and end of the letter (Titus 1:9-13; 2:15; 3:9-11). Excludes punishment for its own sake: the rebuke seeks the soundness of those rebuked (1:13).
-5. **Belongs to**: U0882 Sound teaching (g12 entry E05: E03).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0882 Sound teaching and the other teaching [disputed: g12 E05; g12 E03; g12 E05 with g11.106].
+6. **Contains**: None.
 7. **Books**: Titus.
 8. **Merged records**: Titus.concept.21 (g12 E05).
 9. **Open disagreements**:
-   - (a) From g12 E05: whether this concept and U0905 Word-fights, empty talk and foolish disputes refused (2Tim.P3.CN34) are one. For one: Titus 3:9-10 and 2 Tim 2:16, 23 give the same command in the same words (μωρὰς δὲ ζητήσεις, περιΐστασο, παραιτοῦ), and both records set the response to false teaching against sound teaching. For two: 2Tim.P3.CN34 is the refusal of disputes and empty talk, and it excludes correction, which 2 Tim 2:24-25 commands; Titus.concept.21 is the response to persons, and it includes rebuke and warning.
+   - (a) From g12 E05: whether this concept and U0905 Word-fights, empty talk and foolish disputes refused (2Tim.P3.CN34) are one. For one: Titus 3:9-10 and 2 Tim 2:16, 23 give the same command, with these words in common (a word list, not one quotation: μωρὰς ... ζητήσεις, Titus 3:9 and 2 Tim 2:23; περιΐστασο, Titus 3:9 and 2 Tim 2:16; παραιτοῦ, Titus 3:10 and 2 Tim 2:23), and both records set the response to false teaching against sound teaching. For two: 2Tim.P3.CN34 is the refusal of disputes and empty talk, and it excludes correction, which 2 Tim 2:24-25 commands; Titus.concept.21 is the response to persons, and it includes rebuke and warning.
+   - (b) With U0882 Sound teaching and the other teaching, through its entry g11.106. g12 and g11 both judged g12 E05 and g11.106 related but distinct: the same author charges his delegate to stop those who teach otherwise (1 Tim 1:3; Titus 1:11, 13), but g11.106 is the teaching itself and its opposite, and g12 E05 the response to the persons, which g12 placed beneath sound teaching (E03). This is why the Belongs to field names U0882 as disputed though g12 E05 records it.
 
-### U0894. Teaching for shameful gain
+### U0894. For the sake of shameful gain (αἰσχροῦ κέρδους χάριν)
 
 1. **Name**: For the sake of shameful gain (αἰσχροῦ κέρδους χάριν).
 2. **Description**: The overseer must not be greedy for shameful gain, and the false teachers overturn whole households, teaching what they ought not for the sake of shameful gain (Titus 1:7, 11).
 3. **Original terms**: αἰσχροκερδής (aischrokerdēs, "greedy for shameful gain", 1:7); αἰσχροῦ κέρδους χάριν (aischrou kerdous charin, "for the sake of shameful gain", 1:11).
 4. **Includes and excludes**: Includes teaching done for money, which disqualifies the overseer and marks the false teacher. Excludes the proper support of those who labour in the word, which Titus does not treat. Near it: "lovers of money" (φιλάργυροι, 2 Tim 3:2), recorded under U0902.
-5. **Belongs to**: U0882 Sound teaching (g12 entry E06: E03).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0882 Sound teaching and the other teaching [recorded: g12 E06; g12 E03]; U0612 The ungodly (ἀσεβεῖς) [one member: g09 16.1].
+6. **Contains**: None.
 7. **Books**: Titus.
 8. **Merged records**: Titus.concept.22 (g12 E06).
-9. **Open disagreements**: None recorded, in the first-stage entry or in the joint stage.
+9. **Open disagreements**:
+   - (a) With U0612 The ungodly (ἀσεβεῖς), through its entry g09 16.1 False prophets, false teachers and false apostles. g09 judged its entry broader: the false teachers, of whom greed is one mark (Titus 1:11 διδάσκοντες ἃ μὴ δεῖ αἰσχροῦ κέρδους χάριν; 2 Pet 2:3 καὶ ἐν πλεονεξίᾳ πλαστοῖς λόγοις ὑμᾶς ἐμπορεύσονται); g09 noted that this unit also holds the overseer's freedom from greed (Titus 1:7), which g09 16.1 does not. g12 made no judgement of the pair. Judged by that member only.
 
-### U0895. Confessing Christ and not denying him, and his answering confession or denial
+### U0895. Confessing Christ and not denying him; his answering confession or denial (ὁμολογέω, ἀρνέομαι)
 
 1. **Name**: Confessing Christ and not denying him; his answering confession or denial (ὁμολογέω, ἀρνέομαι).
 2. **Description**: Admitted by the council for the project director's review: both authors take up the saying of Jesus that he will confess before his Father those who confess him and deny those who deny him (Matt 10:32-33; Luke 12:8-9), so that the one who denies him will be denied (2 Tim 2:12) and the one who conquers, who has not denied his name, will have his name confessed before the Father and his angels (Rev 3:5, 8).
 3. **Original terms**: ἀρνέομαι (arneomai, "deny, disown"); ὁμολογέω (homologeō, "confess, acknowledge"); ἐπαισχύνομαι (epaischynomai, "be ashamed of"); οὐκ ἠρνήσω τὸ ὄνομά μου (ouk ērnēsō to onoma mou, "you did not deny my name", Rev 3:8); οὐκ ἠρνήσω τὴν πίστιν μου (ouk ērnēsō tēn pistin mou, "you did not deny my faith", Rev 2:13); κρατέω τὸ ὄνομα (krateō to onoma, "hold fast the name", Rev 2:13).
 4. **Includes and excludes**: Includes 2 Tim 2:12 εἰ ἀρνησόμεθα, κἀκεῖνος ἀρνήσεται ἡμᾶς (linked by the book analyst to Luke 12:9 and Matt 10:33); not being ashamed of the testimony of the Lord (2 Tim 1:8, 12, 16), which the 2 Timothy record joins to the saying on being ashamed (Mark 8:38; Luke 9:26); Rev 3:5 ὁμολογήσω τὸ ὄνομα αὐτοῦ ἐνώπιον τοῦ πατρός μου καὶ ἐνώπιον τῶν ἀγγέλων αὐτοῦ (linked to Matt 10:32 and Luke 12:8); Rev 3:8 οὐκ ἠρνήσω τὸ ὄνομά μου; and Rev 2:13 κρατεῖς τὸ ὄνομά μου, καὶ οὐκ ἠρνήσω τὴν πίστιν μου, a passage no Revelation concept record cites. Excludes other uses of the same verb: denying God by works (Titus 1:16, in U0817), renouncing ungodliness (Titus 2:12), and Christ who cannot deny himself (2 Tim 2:13, in U0713).
-5. **Belongs to**: none recorded.
-6. **Contains**: U0896 Not ashamed of the gospel (g12 entry E07: E08, placed there because 2Tim.P3.CN03 joins being ashamed to the same saying of Jesus; if the admission is not approved, U0896 stands alone).
+5. **Belongs to**: None.
+6. **Contains**: U0896 Not ashamed of the gospel [recorded: g12 E07; g12 E08].
 7. **Books**: 2 Timothy, Revelation.
 8. **Merged records**: Records that show it (each is merged in full into its own entry, which the g12 accounting gives): 2Tim.P3.CN03 (g12 E07; merged in g12 E08, U0896); 2Tim.P3.CN13 (g12 E07; merged in g12 E52, the denial line of 2:12, U0804); Rev.P3.CON03 (g12 E07; merged in g12 E10, the promise of 3:5, U0638); Rev.P3.CON04 (g12 E07; merged in g12 E09, the keeping of the name at 3:8, U0561).
 9. **Open disagreements**:
    - (a) From g12 E07: whether the idea is to be admitted, or its passages left where the records place them. For admission: both authors take up the same saying of Jesus in its wording, and the book analysts made the links. Against: each book analyst compiled the passages under other concepts, and no record of these books gathers them. g12 asked that the admission be tested against the concept records of Matthew, Mark and Luke; in the joint stage g12 found that no first-stage entry of Matthew, Mark or Luke compiles that saying (the entries on following Jesus, g07.E88, g10 E114, g11.059, cite the self-denial and the cross, not Matt 10:32-33, Luke 12:8-9 or Mark 8:38).
    - (b) With U0626 The confession of Jesus as the Christ, the Son of God, come in flesh, and its denial (g08.E41). g12 judged them related but distinct: both join confessing and denying Christ to his or the Father's answering acknowledgement (2 Tim 2:12; Rev 3:5, 8; 1 John 2:23 πᾶς ὁ ἀρνούμενος τὸν υἱὸν οὐδὲ τὸν πατέρα ἔχει· ὁ ὁμολογῶν τὸν υἱὸν καὶ τὸν πατέρα ἔχει), but g08.E41 is the confession of what Jesus is (the Christ, come in flesh), not the saying of Jesus that he will confess or deny before the Father, on which this unit rests. g08 judged them the same idea: the same pair of verbs, confessing and denying the Son, with the consequence for the one who confesses or denies (1 John 2:23; 4:15; 2 Tim 2:12; Rev 3:5, 8 with Matt 10:32-33); g08 noted that this unit is faithfulness under pressure and 1 John's confession is of a content against teachers who deny it, so that a director may judge them related but distinct.
-   - (c) This unit lies near U0841 The good confession (1 Tim 6:12-13); no member judged the pair in the joint stage.
-### U0896. Not ashamed of the gospel
+   - (c) With U0841 The good confession (1 Tim 6:12-13). g12 and g11 both judged g12.E07 and g11.012 related but distinct; the support of each is given under U0841 (b).
+   - (d) From g12 E07 (its Contains field): U0896 Not ashamed of the gospel is placed beneath this unit because 2Tim.P3.CN03 joins being ashamed to the same saying of Jesus; if the admission is not approved, U0896 stands alone.
+### U0896. Not ashamed (Μὴ οὖν ἐπαισχυνθῇς, 2 Tim 1:8) of the gospel, of the testimony of the Lord and of his prisoner
 
-1. **Name**: Not ashamed (μὴ ἐπαισχυνθῇς) of the gospel, of the testimony of the Lord and of his prisoner.
+1. **Name**: Not ashamed (Μὴ οὖν ἐπαισχυνθῇς, 2 Tim 1:8) of the gospel, of the testimony of the Lord and of his prisoner.
 2. **Description**: Timothy is not to be ashamed of the testimony of our Lord nor of Paul his prisoner, as Paul is not ashamed and Onesiphorus was not ashamed of his chain, and he is to present himself to God as a worker who has no cause for shame (2 Tim 1:8, 12, 16; 2:15).
 3. **Original terms**: ἐπαισχύνομαι (epaischynomai, "be ashamed of"); ἀνεπαίσχυντος (anepaischyntos, "having no cause for shame", 2:15); τὸ μαρτύριον τοῦ κυρίου ἡμῶν (to martyrion tou kyriou hēmōn, "the testimony of our Lord", 1:8).
 4. **Includes and excludes**: Includes refusal to disown the testimony, the gospel and the imprisoned apostle; Paul's confidence; Onesiphorus' example; the worker approved before God. The record joins it to Rom 1:16 by a link. Excludes shame as an inward feeling without public disowning, and the shame of sin.
-5. **Belongs to**: U0895 Confessing Christ and not denying him (g12 entry E08: E07, admitted for the project director's review; if the admission is not approved, this unit stands alone).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0895 Confessing Christ and not denying him, and his answering confession or denial [recorded: g12 E08; g12 E07].
+6. **Contains**: None.
 7. **Books**: 2 Timothy.
 8. **Merged records**: 2Tim.P3.CN03 (g12 E08).
 9. **Open disagreements**:
    - (a) The relation to U0895 depends on the admission of U0895, which is open (see U0895 (a)).
 
-### U0897. The progress of error only toward ungodliness
+### U0897. They will advance further into ungodliness (ἐπὶ πλεῖον γὰρ προκόψουσιν ἀσεβείας), but they will not advance further
 
-1. **Name**: They will advance further into ungodliness (ἐπὶ πλεῖον προκόψουσιν ἀσεβείας), but they will not advance further.
-2. **Description**: Empty talk and evil men will advance further into ungodliness and from bad to worse, but they will not advance further, for their folly will be plain to all (2 Tim 2:16; 3:9, 13).
+1. **Name**: They will advance further into ungodliness (ἐπὶ πλεῖον γὰρ προκόψουσιν ἀσεβείας), but they will not advance further.
+2. **Description**: Empty talk and evil men will advance further into ungodliness and to the worse, but they will not advance further, for their folly shall be manifest unto all (2 Tim 2:16; 3:9, 13).
 3. **Original terms**: προκόπτω (prokoptō, "advance"); ἐπὶ πλεῖον ἀσεβείας (epi pleion asebeias, "further into ungodliness", 2:16); ἐπὶ τὸ χεῖρον (epi to cheiron, "to the worse", 3:13); οὐ προκόψουσιν ἐπὶ πλεῖον (ou prokopsousin epi pleion, "they will not advance further", 3:9); ἄνοια ἔκδηλος (anoia ekdēlos, "folly plain to see", 3:9).
 4. **Includes and excludes**: Includes the advance of false teaching and evil men only in ungodliness, and the limit set beyond which they will not advance, as the magicians' folly was made plain (Exod 8:15 LXX). Excludes growth in godliness: the προκοπή of 1 Tim 4:15 is not used here.
-5. **Belongs to**: U0640 The truth, and the lie (g12 entry E20: E19).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0640 The truth, and the lie (ἡ ἀλήθεια, τὸ ψεῦδος) [recorded: g12 E20; g12 E19].
+6. **Contains**: None.
 7. **Books**: 2 Timothy.
 8. **Merged records**: 2Tim.P3.CN23 (g12 E20).
 9. **Open disagreements**: None recorded, in the first-stage entry or in the joint stage.
 
-### U0898. The Lord knows those who are his, and they depart from unrighteousness
+### U0898. "The Lord knoweth them that are his" (ἔγνω κύριος τοὺς ὄντας αὐτοῦ), and "let every one that nameth the name of the Lord depart from unrighteousness"
 
-1. **Name**: "The Lord knows those who are his" (ἔγνω κύριος τοὺς ὄντας αὐτοῦ), and "let everyone who names the name of the Lord depart from unrighteousness".
-2. **Description**: God's firm foundation stands, having the seal "The Lord knows those who are his" and "Let everyone who names the name of the Lord depart from unrighteousness", so that whoever cleanses himself will be a vessel for honour (2 Tim 2:19, 21).
-3. **Original terms**: ἔγνω κύριος τοὺς ὄντας αὐτοῦ (egnō kyrios tous ontas autou, "the Lord knows those who are his"); ἀφίστημι ἀπὸ ἀδικίας (aphistēmi apo adikias, "depart from unrighteousness"); ὀνομάζω τὸ ὄνομα κυρίου (onomazō to onoma kyriou, "name the name of the Lord"); ἐκκαθαίρω ἑαυτόν (ekkathairō heauton, "cleanse oneself", 2:21); σκεῦος εἰς τιμήν (skeuos eis timēn, "vessel for honour"); ἐπικαλέομαι τὸν κύριον (epikaleomai ton kyrion, "call on the Lord", 2:22); ἀποτρέπομαι (apotrepomai, "turn away from", 3:5).
+1. **Name**: "The Lord knoweth them that are his" (ἔγνω κύριος τοὺς ὄντας αὐτοῦ), and "let every one that nameth the name of the Lord depart from unrighteousness".
+2. **Description**: The foundation of God stands sure, having the seal "The Lord knoweth them that are his" and "Let every one that nameth the name of the Lord depart from unrighteousness", so that whoever cleanses himself will be a vessel for honour (2 Tim 2:19, 21).
+3. **Original terms**: ἔγνω κύριος τοὺς ὄντας αὐτοῦ (egnō kyrios tous ontas autou, "the Lord knoweth them that are his"); ἀφίστημι ἀπὸ ἀδικίας (aphistēmi apo adikias, "depart from unrighteousness"); ὀνομάζω τὸ ὄνομα κυρίου (onomazō to onoma kyriou, "name the name of the Lord"); ἐκκαθαίρω ἑαυτόν (ekkathairō heauton, "cleanse oneself", 2:21); σκεῦος εἰς τιμήν (skeuos eis timēn, "vessel for honour"); ἐπικαλέομαι τὸν κύριον (epikaleomai ton kyrion, "call on the Lord", 2:22); ἀποτρέπομαι (apotrepomai, "turn away from", 3:5).
 4. **Includes and excludes**: Includes God's settled knowledge of those who belong to him, taken from the Korah account (Num 16:5, 26 LXX, by the book analyst's links); the call to separate from unrighteousness; cleansing oneself to be a vessel for honour; fleeing youthful desires with those who call on the Lord from a pure heart (2 Tim 2:22); turning away from those who hold a form of godliness (3:5). Excludes separation from the world in a physical sense. Near it: U0862 The elect, which shares 2:19; U0858 Clean and unclean (Titus); the seal of God on his servants (Rev 7:3, U0916), where the same word σφραγίς is used but no record joins the two.
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: 2 Timothy.
 8. **Merged records**: 2Tim.P3.CN18 (g12 E21).
 9. **Open disagreements**:
@@ -1084,28 +1089,29 @@ How to read an entry:
 ### U0899. The crown (ὁ στέφανος) at that day
 
 1. **Name**: The crown (ὁ στέφανος) at that day.
-2. **Description**: The athlete is not crowned unless he competes according to the rules, and Paul, having fought the good fight, finished the course and kept the faith, has the crown of righteousness laid up for him, which the Lord, the righteous judge, will give him on that day, and to all who have loved his appearing (2 Tim 2:5; 4:7-8).
+2. **Description**: The one who contends is not crowned unless he contends lawfully, and Paul, having fought the good fight, finished his course and kept the faith, has a crown of righteousness laid up for him, which the Lord, the righteous judge, shall give him at that day, and not to him only but unto all them also that love his appearing (2 Tim 2:5; 4:7-8).
 3. **Original terms**: στέφανος (stephanos, "crown, victor's wreath"); στεφανόω (stephanoō, "crown", 2:5); ὁ τῆς δικαιοσύνης στέφανος (ho tēs dikaiosynēs stephanos, "the crown of righteousness", 4:8); ἀγών (agōn, "contest"); δρόμος (dromos, "course"); ἀθλέω (athleō, "compete as an athlete", 2:5).
 4. **Includes and excludes**: Includes the victor's crown given to the one who competes lawfully; Paul's contest fought and course finished; the crown laid up and given by the righteous judge on that day. Excludes a crown earned apart from grace (2 Tim 1:9). Near it: the crown of life promised to the one faithful to death (Rev 2:10) and the crown no one is to take (3:11), which the Revelation records place within U0638 Overcoming and U0917 Life; the 2 Timothy record connects Rev 2:10 as an observation.
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: U0547 The inheritance promised to those who love God [disputed: g07.E56 with g12 E23].
+6. **Contains**: None.
 7. **Books**: 2 Timothy.
 8. **Merged records**: 2Tim.P3.CN20 (g12 E23).
 9. **Open disagreements**:
    - (a) From g12 E23: the sense of the genitive in ὁ τῆς δικαιοσύνης στέφανος (2Tim.P3.H14).
-   - (b) With U0547 The inheritance promised to those who love God (g07.E56). g12 judged them related but distinct: the crown given at the Lord's appearing to the faithful (2 Tim 4:8 ... πᾶσι τοῖς ἠγαπηκόσι τὴν ἐπιφάνειαν αὐτοῦ; 1 Pet 5:4 τὸν ἀμαράντινον τῆς δόξης στέφανον; Jas 1:12 τὸν στέφανον τῆς ζωῆς ὃν ἐπηγγείλατο τοῖς ἀγαπῶσιν αὐτόν), but g07.E56 is the whole inheritance promised (kingdom, inheritance kept in heaven), of which the crown is one form; g12 noted that if g07.E56 is divided, the crown would be the same idea as this unit. g07 judged its entry broader: 2 Tim 4:8 is the crown promised to those who love, as Jas 1:12 and 1 Pet 5:4, and in g07.E56 the crown is one form of the promised inheritance; g07 noted that this unit joins the athlete's lawful contest, which James and 1 Peter do not.
-### U0900. Paul's death as an offering and a departure
+   - (b) With U0547 The inheritance promised to those who love God (g07.E56). g12 judged them related but distinct: the crown given at the Lord's appearing to the faithful (2 Tim 4:8 ... πᾶσιν τοῖς ἠγαπηκόσι τὴν ἐπιφάνειαν αὐτοῦ; 1 Pet 5:4 τὸν ἀμαράντινον τῆς δόξης στέφανον; Jas 1:12 τὸν στέφανον τῆς ζωῆς ὃν ἐπηγγείλατο τοῖς ἀγαπῶσιν αὐτόν), but g07.E56 is the whole inheritance promised (kingdom, inheritance kept in heaven), of which the crown is one form; g12 noted that if g07.E56 is divided, the crown would be the same idea as this unit. g07 judged its entry broader: 2 Tim 4:8 is the crown promised to those who love, as Jas 1:12 and 1 Pet 5:4, and in g07.E56 the crown is one form of the promised inheritance; g07 noted that this unit joins the athlete's lawful contest, which James and 1 Peter do not.
+### U0900. I am now ready to be offered (ἤδη σπένδομαι), and the time of my departure (ἀνάλυσις) is at hand
 
-1. **Name**: I am already being poured out as a drink offering (ἤδη σπένδομαι), and the time of my departure (ἀνάλυσις) has come.
-2. **Description**: Paul is already being poured out as a drink offering, and the time of his departure has come (2 Tim 4:6).
+1. **Name**: I am now ready to be offered (ἤδη σπένδομαι), and the time of my departure (ἀνάλυσις) is at hand.
+2. **Description**: Paul is now being poured out as a drink offering, and the time of his departure is at hand (2 Tim 4:6).
 3. **Original terms**: σπένδομαι (spendomai, "be poured out as a drink offering"); ἀνάλυσις (analysis, "departure").
 4. **Includes and excludes**: Includes Paul's coming death, already begun, as a drink offering poured out to God (Num 28:7 LXX) and as a departure, taking up his own words in Phil 2:17 and 1:23 (by the book analyst's links). Excludes death as defeat: the book sets it within the finished course and the crown.
-5. **Belongs to**: U0716 Imitation (μιμηταί): of the apostles as they imitate Christ (g12 entry E25: E24 Paul's example).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0716 Imitation (μιμηταί): of the apostles as they imitate Christ [recorded: g12 E25; g12 E24]; U0691 Acceptable service of God and the sacrifices that please Him (λατρεύειν) [one member: g10 E31].
+6. **Contains**: None.
 7. **Books**: 2 Timothy.
 8. **Merged records**: 2Tim.P3.CN22 (g12 E25).
 9. **Open disagreements**:
    - (a) The first-stage entry is drawn from one verse (2 Tim 4:6), with the book's return to it resting on links to Philippians (Phil 2:17; 1:23) and on the setting of the finished course and the crown (4:7-8). No member raised the question in the joint stage; the writer notes it only so that the concept study may test how far the text returns to the idea.
+   - (b) With U0691 Acceptable service of God and the sacrifices that please Him, through its entry g10 E31. g10 judged its entry broader: E31 includes Paul's being poured out as a libation upon the sacrifice of the church's faith (Phil 2:17 εἰ καὶ σπένδομαι ἐπὶ τῇ θυσίᾳ καὶ λειτουργίᾳ τῆς πίστεως ὑμῶν), and this unit is Paul's death as a drink offering in the same verb (2 Tim 4:6 Ἐγὼ γὰρ ἤδη σπένδομαι); g10 noted that this unit joins the departure (ἀνάλυσις), which in g10's set is near E82 (Phil 1:23), so that g12 may judge the pair related but distinct. g12 made no judgement of the pair. Judged by that member only.
 
 ### U0901. The power of God (δύναμις θεοῦ) and the Lord's strengthening
 
@@ -1113,20 +1119,20 @@ How to read an entry:
 2. **Description**: Timothy is to suffer for the gospel according to the power of God, who gave a spirit of power and is able to guard the deposit, and the Lord stood by Paul and strengthened him, while those of the last days deny the power of godliness (2 Tim 1:7-8, 12; 2:1; 3:5; 4:17).
 3. **Original terms**: δύναμις θεοῦ (dynamis theou, "the power of God", 1:8); ἐνδυναμόω (endynamoō, "strengthen", 2:1; 4:17); δυνατός (dynatos, "able", 1:12); ἡ δύναμις τῆς εὐσεβείας (hē dynamis tēs eusebeias, "the power of godliness", 3:5).
 4. **Includes and excludes**: Includes the power by which Timothy suffers; the spirit of power; God able to guard the deposit; Timothy strengthened in grace; the Lord who strengthened Paul at his defence; the power of godliness denied by those who keep its form. Excludes human ability; the "ability" of Scripture (2 Tim 3:15) is recorded under g12's E31 (in U0559).
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: 2 Timothy.
 8. **Merged records**: 2Tim.P3.CN24 (g12 E26).
 9. **Open disagreements**: None recorded, in the first-stage entry or in the joint stage.
 
-### U0902. Disordered love, and love for the Lord's appearing
+### U0902. Lovers of their own selves ... more than lovers of God (φίλαυτοι ... μᾶλλον ἢ φιλόθεοι), and love for the Lord's appearing
 
-1. **Name**: Lovers of self rather than lovers of God (φίλαυτοι ... μᾶλλον ἢ φιλόθεοι), and love for the Lord's appearing.
-2. **Description**: Men will be lovers of self, lovers of money and lovers of pleasure rather than lovers of God, Demas forsook Paul, having loved the present age, and the crown is for all who have loved the Lord's appearing (2 Tim 3:2, 4; 4:8, 10).
+1. **Name**: Lovers of their own selves ... more than lovers of God (φίλαυτοι ... μᾶλλον ἢ φιλόθεοι), and love for the Lord's appearing.
+2. **Description**: Men will be lovers of their own selves, lovers of money and lovers of pleasures more than lovers of God, Demas forsook Paul, having loved the present age, and the crown is for all them that love the Lord's appearing (2 Tim 3:2, 4; 4:8, 10).
 3. **Original terms**: φίλαυτος (philautos, "lover of self"); φιλάργυρος (philargyros, "lover of money"); φιλήδονος (philēdonos, "lover of pleasure"); φιλόθεος (philotheos, "lover of God"); ἀγαπάω τὸν νῦν αἰῶνα (agapaō ton nyn aiōna, "love the present age", 4:10); ἀγαπάω τὴν ἐπιφάνειαν (agapaō tēn epiphaneian, "love the appearing", 4:8).
 4. **Includes and excludes**: Includes the direction of man's love as the mark of his state. Excludes love between persons in the lists of virtues (2 Tim 1:7; 2:22; 3:10), a related but different use.
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: 2 Timothy.
 8. **Merged records**: 2Tim.P3.CN25 (g12 E27).
 9. **Open disagreements**: None recorded, in the first-stage entry or in the joint stage.
