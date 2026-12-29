@@ -787,3 +787,147 @@ The Open disagreements of the fifty units U0529-U0578 were read in full in the l
 **Decision and reason.** One concept. Matthew's «ἵνα πληρωθῶσιν αἱ γραφαὶ τῶν προφητῶν» (26:56) and Romans' «διὰ γραφῶν προφητικῶν» (16:26) name the same writings, and both say they speak of what has come in Jesus: «ὃ προεπηγγείλατο διὰ τῶν προφητῶν αὐτοῦ» (Rom 1:2), «μαρτυρουμένη ὑπὸ τοῦ νόμου καὶ τῶν προφητῶν» (3:21), and «οὐκ ἦλθον καταλῦσαι ἀλλὰ πληρῶσαι» of the Law and the Prophets (Matt 5:17). Promise and fulfilment are the two ends of one word.
 
 **Change to the list.** None.
+
+### U0560: the people's share in the sufferings and the glory
+
+**Question.** Whether the people's share in the Christ's sufferings and the glory after them is part of the concept of U0560, or a narrower concept of its own.
+
+**Entries and records.** U0560 (a); g07.E70; Luke.P3.concept.17; 1Pet.P3.concept.5; Luke 21:12-17; 24:26; Acts 14:22; 1 Pet 4:13; 5:1, 10. The pair of U0560 with U0811 is a cross-unit question and is not taken up here.
+
+**Options and support.** Part of it: 1 Peter makes the same order the shape of the hearers' life. Apart: the Luke record excludes the disciples' suffering, which Luke joins to his but keeps apart.
+
+**Decision and reason.** Two concepts: the people's share is a narrower concept, joined to U0560 by 1 Peter. Luke speaks of the Christ's own order, «οὐχὶ ταῦτα ἔδει παθεῖν τὸν χριστὸν καὶ εἰσελθεῖν εἰς τὴν δόξαν αὐτοῦ» (24:26), and of the disciples' way in like words, «διὰ πολλῶν θλίψεων δεῖ ἡμᾶς εἰσελθεῖν εἰς τὴν βασιλείαν τοῦ θεοῦ» (Acts 14:22), but does not call the one a share in the other. Peter does: «καθὸ κοινωνεῖτε τοῖς τοῦ Χριστοῦ παθήμασιν χαίρετε, ἵνα καὶ ἐν τῇ ἀποκαλύψει τῆς δόξης αὐτοῦ χαρῆτε» (4:13), and of himself, witness of the sufferings and «τῆς μελλούσης ἀποκαλύπτεσθαι δόξης κοινωνός» (5:1). The share is a further idea, sharing (κοινων-), built on the first; under spec item 7 the general idea and its particular form are each a concept, with the relation recorded.
+
+**Change to the list.** The people's share in the sufferings and glory (1 Pet 4:13; 5:1, 10) to stand as a concept beneath U0560, not within its Includes. Whether it is a new unit or is placed with U0811 waits on the cross-unit question U0560/U0811; it is not decided here.
+
+### U0560 and U0563: the Christ's sufferings and suffering for doing good
+
+**Question.** Whether g07.E70 (the sufferings of the Christ and the glory after them, U0560) and g07.E74 (suffering for doing good as calling and grace, U0563) are one concept, as the doubt recorded under U0563 (a) asks.
+
+**Entries and records.** U0560; U0563 (a); g07.E70; g07.E74; 1 Pet 2:19-21; 3:17-18; 4:13-16.
+
+**Options and support.** One: Peter grounds the calling to suffer in «καὶ Χριστὸς ἔπαθεν». Two: g07 kept two entries; U0563 is the believer's unjust suffering endured as grace, U0560 the Christ's own order of suffering and glory.
+
+**Decision and reason.** Two concepts, related. In 1 Peter the Christ's suffering is the ground and pattern of the believers', «εἰς τοῦτο γὰρ ἐκλήθητε, ὅτι καὶ Χριστὸς ἔπαθεν ὑπὲρ ὑμῶν, ὑμῖν ὑπολιμπάνων ὑπογραμμὸν» (2:21; 3:17-18). A pattern and those who follow it are two things. U0563 is defined by doing good and suffering for it, «εἰ ἀγαθοποιοῦντες καὶ πάσχοντες ὑπομενεῖτε, τοῦτο χάρις παρὰ θεῷ» (2:20), against suffering as a wrongdoer (4:15), which U0560 does not hold.
+
+**Change to the list.** None. U0563 related to U0560, by 1 Pet 2:21 and 3:18, may be recorded.
+
+### U0561: 1 Peter 4:12-16
+
+**Question.** Whether 1 Peter's sharing in Christ's sufferings and reproach for the name (4:13-16), which the 1 Peter record joins to the fiery trial, belongs to the testing of faith (U0561), to the Christ's sufferings (U0560), or to suffering for doing good (U0563).
+
+**Entries and records.** U0561 (a)(2); g07.E71; 1Pet.P3.concept.27; 1 Pet 1:6-7; 2:20; 4:12-16.
+
+**Options and support.** Testing: 4:12 names the fiery trial «πρὸς πειρασμόν». Otherwise: 4:13 speaks of sharing Christ's sufferings, and 4:14-16 of suffering for the name and not as a wrongdoer.
+
+**Decision and reason.** The passage holds three of Peter's ideas, each in its own place. 4:12 «τῇ ἐν ὑμῖν πυρώσει πρὸς πειρασμὸν» takes up the testing of faith by fire of 1:6-7 and is U0561's. 4:13 «κοινωνεῖτε τοῖς τοῦ Χριστοῦ παθήμασιν» is the people's share in the Christ's sufferings (see U0560 above). 4:14-16 take up the contrast of 2:20 and 3:17, suffering «ὡς Χριστιανός» and not «ὡς ... κακοποιός», and are U0563's. The text joins the three in one paragraph, and they are related there; it does not make them one idea.
+
+**Change to the list.** None to the merges; 1 Pet 4:13 and 4:14-16 may be counted among the passages of the people's share and of U0563, with the relation of each to U0561 at 4:12-16 recorded.
+
+### U0561: keeping (τηρέω) and endurance
+
+**Question.** Whether keeping the words and commandments, which the Revelation record joins to endurance, belongs to U0561, or is a concept of its own that both this unit and the deposit (U0885) touch.
+
+**Entries and records.** U0561 (h); g12.E09; Rev.P3.CON04; 2Tim.P3.CN04; U0599 (Keeping his commandments and his word); U0654 (Keeping and being kept, τηρέω); Rev 3:10; 14:12; 2 Tim 1:14; 4:7.
+
+**Options and support.** Within: Revelation joins keeping to endurance. Apart: 2 Timothy places Paul's keeping of the faith under the deposit; keeping stands in units of its own.
+
+**Decision and reason.** Two concepts, which meet in Revelation. Keeping is named as what endurance does, «ὅτι ἐτήρησας τὸν λόγον τῆς ὑπομονῆς μου» (Rev 3:10), «ὧδε ἡ ὑπομονὴ τῶν ἁγίων ἐστίν, οἱ τηροῦντες τὰς ἐντολὰς τοῦ θεοῦ» (14:12); but keeping God's commandments and word is a concept the authors use without suffering or endurance, and it already stands as its own (U0599, U0654). «τὴν πίστιν τετήρηκα» (2 Tim 4:7) is the keeping of what was entrusted.
+
+**Change to the list.** None; the meeting of U0561 with U0599 and U0654 at Rev 3:10 and 14:12 may be recorded.
+
+### U0561: whether the unit is one concept
+
+**Question.** Whether the unit's strands (the testing of faith in trials; endurance until the promise; affliction for the word; suffering for the name; suffering for the gospel with endurance) are one concept.
+
+**Entries and records.** U0561 (k); g07.E71, g08.E126, g09.10, g11.089, g12.E09 and their records; Jas 1:3; Rom 5:3-4; Heb 10:36; 2 Thess 1:4; Rev 1:9.
+
+**Options and support.** One: the members agreed them as one idea, on ὑπομονή and θλῖψις. Two: the line around the concept is unsettled, and several near concepts are judged the same by some and distinct by others.
+
+**Decision and reason.** One concept. The authors join affliction, testing and endurance in their own chains: «τὸ δοκίμιον ὑμῶν τῆς πίστεως κατεργάζεται ὑπομονήν» (Jas 1:3); «ἡ θλῖψις ὑπομονὴν κατεργάζεται, ἡ δὲ ὑπομονὴ δοκιμήν, ἡ δὲ δοκιμὴ ἐλπίδα» (Rom 5:3-4); «ὑπομονῆς ... ἐν πᾶσιν τοῖς διωγμοῖς ὑμῶν καὶ ταῖς θλίψεσιν» (2 Thess 1:4); «συγκοινωνὸς ἐν τῇ θλίψει καὶ βασιλείᾳ καὶ ὑπομονῇ» (Rev 1:9); «ὑπομονῆς γὰρ ἔχετε χρείαν ἵνα ... κομίσησθε τὴν ἐπαγγελίαν» (Heb 10:36). Affliction borne with endurance, which proves faith and waits for the end, is one idea in these places. Where the line falls against U0563, U0811 and U0676 is a set of cross-unit questions not decided here.
+
+**Change to the list.** None; the unit stays undivided.
+
+### U0562 and U0571: the prophets' suffering
+
+**Question.** Whether the prophets' suffering in James 5:10 is the same concept as the prophet sent and rejected (g07.E84, now U0571).
+
+**Entries and records.** U0562 (b); g07.E72; Jas.P3.concept.31; U0571; Jas 5:10-11; Luke 6:22-23; 11:49-50.
+
+**Options and support.** One: both speak of the prophets' suffering, and Luke 6:23 sets it before those who suffer now, with rejoicing. Two: James makes the prophets an example of endurance, Luke a pattern of Israel's rejection.
+
+**Decision and reason.** Two concepts. James takes the prophets as a pattern to follow, «ὑπόδειγμα λάβετε ... τῆς κακοπαθίας καὶ τῆς μακροθυμίας τοὺς προφήτας» (5:10), and blesses «τοὺς ὑπομείναντας» (5:11). U0571 is about those who send away and kill the sent, «ἀποστελῶ εἰς αὐτοὺς προφήτας ... καὶ ἐξ αὐτῶν ἀποκτενοῦσιν», and the blood required of the generation (Luke 11:49-50). Luke 6:22-23 stands where they meet: the disciples blessed as the prophets were treated by «οἱ πατέρες αὐτῶν».
+
+**Change to the list.** None; the meeting at Luke 6:22-23 may be recorded.
+
+### U0565, U0626 and U0675: one concept of the Son?
+
+**Question.** Whether the confession that Jesus is the Son of God in 1 and 2 John (g08.E41, now U0626) and the sending of the Son in Galatians (g08.E104, now U0675) belong under U0565 as one concept of the Son.
+
+**Entries and records.** U0565 (d); g08.E113; Heb.P3.C.003; U0626; U0675; 1 John 4:15; 5:5; Gal 4:4-6; Heb 1:1-3.
+
+**Options and support.** One: each speaks of the same Son, and the Hebrews record alone compiles the Son as a concept. Two: each record compiles the Son under another head, confession, sending, testimony.
+
+**Decision and reason.** Two concepts each, related to U0565. The confession is an act of those who believe, «ὃς ἐὰν ὁμολογήσῃ ὅτι Ἰησοῦς ἐστιν ὁ υἱὸς τοῦ θεοῦ, ὁ θεὸς ἐν αὐτῷ μένει» (1 John 4:15); the sending is God's act in time, «ὅτε δὲ ἦλθεν τὸ πλήρωμα τοῦ χρόνου, ἐξαπέστειλεν ὁ θεὸς τὸν υἱὸν αὐτοῦ» (Gal 4:4). Both have the Son as their object, which is U0565's concept, but the authors speak in them of what is done toward him or with him, not of who the Son is.
+
+**Change to the list.** None. U0626 and U0675 related to U0565 may be recorded.
+
+### U0565: "the Father and the Son" in John and the title "Son of God"
+
+**Question.** Whether "the Father and the Son" in John (g11.002, g11.047, g11.048, placed by g11 beneath g11.046) is a concept of its own, distinct from the title "Son of God".
+
+**Entries and records.** U0565 (e)(1); g11.046; John.P3.concept.02, 03, 04; John 5:19-26; 10:30-36; 20:31.
+
+**Options and support.** Within: g11's placement. Apart: the John analyst places the John records under no broader concept, or under the Word.
+
+**Decision and reason.** One concept. John joins the title to the relation in the same discourses. In 5:19-26 "the Son" and "the Father" run through the speech, and in its midst the dead hear «τῆς φωνῆς τοῦ υἱοῦ τοῦ θεοῦ», for «ὥσπερ γὰρ ὁ πατὴρ ἔχει ζωὴν ἐν ἑαυτῷ, οὕτως καὶ τῷ υἱῷ ἔδωκεν» (5:25-26). In 10:30-36 «ἐγὼ καὶ ὁ πατὴρ ἕν ἐσμεν» is defended as the claim «Υἱὸς τοῦ θεοῦ εἰμι», said by him «ὃν ὁ πατὴρ ἡγίασεν καὶ ἀπέστειλεν». The title names the relation. Narrower concepts within it (U0834, U0851) are not affected; the questions handed on (Mark.P3.H-17; John H-07) are not decided.
+
+**Change to the list.** None.
+
+### U0568: glorifying God, and the glory to be revealed
+
+**Question.** Whether "the glory to be revealed" (1 Pet 4:13; 5:1), which the 1 Peter record includes, belongs within U0568 (glorifying God at his works).
+
+**Entries and records.** U0568; g07.E81; Luke.P3.concept.29; 1Pet.P3.concept.31; Luke 7:16; 1 Pet 2:12; 4:11, 13, 16; 5:1.
+
+**Options and support.** Within: the 1 Peter record holds both. Apart: the Luke record excludes it as another sense of δόξα.
+
+**Decision and reason.** Two concepts. U0568 is the act of giving glory to God: «ἐδόξαζον τὸν θεὸν» (Luke 7:16), «δοξάσωσι τὸν θεὸν» (1 Pet 2:12), «ἵνα ἐν πᾶσιν δοξάζηται ὁ θεὸς» (4:11), «δοξαζέτω δὲ τὸν θεὸν» (4:16). The glory of 4:13 and 5:1 is Christ's own glory, which is to be revealed, «ἐν τῇ ἀποκαλύψει τῆς δόξης αὐτοῦ»; that is not an act of men toward God. It lies within U0542 and U0560, where the list already has it.
+
+**Change to the list.** The glory to be revealed (1 Pet 4:13; 5:1) not to be counted within U0568's Includes.
+
+### U0569 and U0040: Luke's temple and the house of YHWH
+
+**Question.** Whether Luke's temple (g07.E82) and the house built for YHWH's name (g06.17, placed in U0040) are one concept or two, as g07's doubt asks.
+
+**Entries and records.** U0569 (a)(f); U0040; g07.E82; g06.17; 2 Chr 7:12-16 and Isa 56:7 (read first); Luke 2:49; 13:35; 19:46; 21:6.
+
+**Options and support.** One: Luke's «Ὁ οἶκός μου» is YHWH's house in Jerusalem, called by his name, toward which prayer is made, in the words of Isa 56:7. Two: Luke develops the house in a design of his own: cleansed, wept over and doomed.
+
+**Decision and reason.** Two concepts. Luke speaks of the same house with the prophet's words, «ὁ οἶκός μου οἶκος προσευχῆς» (19:46), so the referent is one. But Luke's concept is the house as it stands toward Jesus: his Father's (2:49), cleansed (19:45-46), left to them, «ἀφίεται ὑμῖν ὁ οἶκος ὑμῶν» (13:35), and to be thrown down, stone from stone (21:6). U0040 is Zion and the place chosen for the name, which holds the city as well as the house, and its first hearers heard no word of the house's replacement. Whether U0569 stands beneath U0040 or only beside it is a question of relation, recorded as disputed, and is not decided here.
+
+**Change to the list.** None.
+
+### U0569: "made with hands" in Acts and "not made with hands" in Mark
+
+**Question.** Whether Acts' "made with hands" (χειροποίητος, 7:48; 17:24; recorded under the Creator, U0874) and Mark's temple "not made with hands" (14:58) belong to one concept.
+
+**Entries and records.** U0569 (d)(2); g11.041; g11.097; U0874; Isa 66:1-2 (read first); Mark 14:58; Acts 6:14; 7:47-50; 17:24-25.
+
+**Options and support.** One: the same word, and Acts 6:14 has the charge of Mark 14:58. Two: Acts sets every house against the Maker of all, Mark one temple against another.
+
+**Decision and reason.** Two concepts, which meet in Stephen's speech. Mark sets one temple against another to be built: «τὸν ναὸν τοῦτον τὸν χειροποίητον καὶ ... ἄλλον ἀχειροποίητον οἰκοδομήσω» (14:58). Acts says that the Most High dwells in nothing made with hands, because he made everything: «οὐχ ὁ ὕψιστος ἐν χειροποιήτοις κατοικεῖ ... οὐχὶ ἡ χείρ μου ἐποίησεν ταῦτα πάντα;» (7:48-50, from Isa 66:1-2), and «ὁ θεὸς ὁ ποιήσας τὸν κόσμον ... οὐκ ἐν χειροποιήτοις ναοῖς κατοικεῖ» (17:24). The one idea is replacement, the other the Creator whom no house contains. They meet at Acts 6:14 and 7:47-50, where the charge about the temple is answered by the Creator's word.
+
+**Change to the list.** None; the meeting at Acts 6:14; 7:47-50 may be recorded.
+
+### U0569: whether the unit is one concept
+
+**Question.** Whether the Luke record (the temple as God's house, its fall foretold) and the Matthew and Mark-John records (the temple judged, and what replaces or surpasses it) are one concept.
+
+**Entries and records.** U0569 (e); g07.E82, g10.E115, g11.041 and their records; Matt 12:6; 21:13; Mark 14:58; Luke 2:49; 19:46; 21:6; John 2:16-21.
+
+**Options and support.** One: the members agreed them as one idea. Two: the centres differ, God's house in Luke, the temple surpassed and replaced in the others.
+
+**Decision and reason.** One concept. Each strand stands in the other books: Matthew has the house of prayer in Luke's words (21:13), and John has "my Father's house" (2:16) as Luke has «ἐν τοῖς τοῦ πατρός μου» (2:49); Luke has the fall foretold (21:6), as the others have the temple judged. What surpasses or replaces it, «τοῦ ἱεροῦ μεῖζόν ἐστιν ὧδε» (Matt 12:6), «ἐγερῶ αὐτόν ... περὶ τοῦ ναοῦ τοῦ σώματος αὐτοῦ» (John 2:19-21), is said of the same temple. That Luke does not speak of replacement leaves a feature unnamed in one book; it does not make another idea. Whether the temple not made with hands in Mark is the body or the community is kept as stated (U0569 (d)(1)).
+
+**Change to the list.** None; the unit stays undivided.
