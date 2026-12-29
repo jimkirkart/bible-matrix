@@ -1125,28 +1125,28 @@ Pass 3 concept council, last stage: writing the one list (brief `instructions/pa
 
 ### U0506. Faithfulness to covenant and its betrayal (bāḡaḏ)
 
-1. **Name.** "Why do we deal treacherously each against his brother, profaning the covenant of our fathers?" (Mal 2:10).
-2. **Description.** Those bound by covenant before YHWH, brother, YHWH and wife, are to keep faith with one another, and betrayal of one is profaning the covenant of the fathers and what is holy to YHWH (Mal 2:10-16).
-3. **Original terms.** בָּגַד, bāḡaḏ, "deal treacherously, betray" (2:10, 11, 14, 15, 16); נִבְגַּד אִישׁ בְּאָחִיו, niḇgaḏ ʾîš bᵉʾāḥîw, "we deal treacherously each against his brother" (2:10); לְחַלֵּל בְּרִית אֲבֹתֵינוּ, lᵉḥallēl bᵉrîṯ ʾăḇōtênû, "to profane the covenant of our fathers" (2:10); בָּגְדָה יְהוּדָה, bāḡᵉḏâ yᵉhûḏâ, "Judah has dealt treacherously" (2:11); כִּי חִלֵּל יְהוּדָה קֹדֶשׁ יְהוָה, kî ḥillēl yᵉhûḏâ qōḏeš YHWH, "for Judah has profaned the holy thing of YHWH" (2:11); וְלֹא תִבְגֹּדוּ, wᵉlōʾ ṯiḇgōḏû, "and do not deal treacherously" (2:16).
-4. **Includes and excludes.** Includes: the five uses of the verb that bind Mal 2:10-16; the covenant of Levi (2:4-8), the covenant of the fathers (2:10) and the covenant wife (2:14) as covenants of the one God; the marriage to the daughter of a foreign god (2:11); "the messenger of the covenant" who comes (3:1). Excludes: deceit in general; covenant as a human contract without YHWH.
-5. **Belongs to.** None.
-6. **Contains.** U0507 (g06.95. The covenant with Levi, and the priest as messenger of YHWH); U0508 (g06.96. Marriage as covenant, with YHWH as witness); both as g06.94 records them.
-7. **Books.** Malachi.
-8. **Merged records.** Mal.concept.7 (g06.94).
-9. **Open disagreements.**
+1. **Name**: "why do we deal treacherously every man against his brother, by profaning the covenant of our fathers?" (Mal 2:10, KJV).
+2. **Description**: Those bound by covenant before YHWH, brother, YHWH and wife, are to keep faith with one another, and betrayal of one is profaning the covenant of the fathers and what is holy to YHWH (Mal 2:10-16).
+3. **Original terms**: בָּגַד, bāḡaḏ, "deal treacherously, betray" (2:10, 11, 14, 15, 16); נִבְגַּד אִישׁ בְּאָחִיו, niḇgaḏ ʾîš bᵉʾāḥîw, "we deal treacherously each against his brother" (2:10); לְחַלֵּל בְּרִית אֲבֹתֵינוּ, lᵉḥallēl bᵉrîṯ ʾăḇōtênû, "to profane the covenant of our fathers" (2:10); בָּגְדָה יְהוּדָה, bāḡᵉḏâ yᵉhûḏâ, "Judah has dealt treacherously" (2:11); כִּי חִלֵּל יְהוּדָה קֹדֶשׁ יְהוָה, kî ḥillēl yᵉhûḏâ qōḏeš YHWH, "for Judah has profaned the holy thing of YHWH" (2:11); וְלֹא תִבְגֹּדוּ, wᵉlōʾ ṯiḇgōḏû, "and do not deal treacherously" (2:16).
+4. **Includes and excludes**: Includes: the five uses of the verb that bind Mal 2:10-16; the covenant of Levi (2:4-8), the covenant of the fathers (2:10) and the covenant wife (2:14) as covenants of the one God; the marriage to the daughter of a foreign god (2:11); "the messenger of the covenant" who comes (3:1). Excludes: deceit in general; covenant as a human contract without YHWH.
+5. **Belongs to**: None.
+6. **Contains**: U0507 (g06.95 The covenant with Levi, and the priest as messenger of YHWH) [recorded: g06.94]; U0508 (g06.96 Marriage as covenant, with YHWH as witness) [recorded: g06.94].
+7. **Books**: Malachi
+8. **Merged records**: Mal.concept.7 (g06.94).
+9. **Open disagreements**:
    - Kept open by g06: whether betrayal (bāḡaḏ) here and unfaithfulness (maʿal, g06.02, unit U0137) are one concept. For: Mal 2:11 and Ezra 9:2 describe the same act, the marriage of Judah with the peoples or the daughter of a foreign god, as the profaning of what is holy to YHWH (Mal 2:11 ḥillēl ... qōḏeš YHWH; Ezra 9:2 hiṯʿārᵉḇû zeraʿ haqqōḏeš ... bammaʿal hazzeh), so that the two words may name one breach. Against: bāḡaḏ in Malachi reaches the faith kept between brothers and between husband and wife (Mal 2:10, 14-16), which maʿal in g06's records does not, and different words make one concept only if the text shows one idea. g06 kept them apart. Mal.ho.3 (Malachi and Ezra-Nehemiah) bears on it.
 
 ### U0507. The covenant with Levi, the covenant of the priesthood, and its purity
 
-1. **Name.** "My covenant with Levi" (bᵉrîṯî ʾeṯ-lēwî, Mal 2:4); "the covenant of the priesthood" (bᵉrîṯ hakkᵉhunnâ, Neh 13:29).
-2. **Description.** YHWH's covenant with the priestly tribe gave life and peace and required fear, so that the priest is to keep knowledge, give true instruction and serve as YHWH's messenger, and the priesthood is to be kept pure by descent, purification and separation, so that its corruption and defilement is the breach of the covenant of Levi and of the priesthood, which YHWH purifies so that it stands (Mal 2:4-9; 3:3; Neh 7:64; 12:30; 13:28-30).
-3. **Original terms.** בְּרִיתִי אֶת־לֵוִי, bᵉrîṯî ʾeṯ-lēwî, "my covenant with Levi" (Mal 2:4); בְּרִיתִי הָיְתָה אִתּוֹ הַחַיִּים וְהַשָּׁלוֹם, bᵉrîṯî hāyᵉṯâ ʾittô haḥayyîm wᵉhaššālôm, "my covenant was with him, life and peace" (2:5); תּוֹרַת אֱמֶת, tôraṯ ʾĕmeṯ, "true instruction" (2:6); כִּי מַלְאַךְ יְהוָה־צְבָאוֹת הוּא, kî malʾaḵ YHWH-ṣᵉḇāʾôṯ hûʾ, "for he is the messenger of YHWH of hosts" (2:7); שִׁחַתֶּם בְּרִית הַלֵּוִי, šiḥattem bᵉrîṯ hallēwî, "you have corrupted the covenant of Levi" (2:8); וְטִהַר אֶת־בְּנֵי־לֵוִי, wᵉṭihar ʾeṯ-bᵉnê-lēwî, "and he will purify the sons of Levi" (3:3); גָּאַל, gāʾal (II), "defile" (וַיְגֹאֲלוּ מִן־הַכְּהֻנָּה, "they were excluded as defiled from the priesthood", Neh 7:64; גָּאֳלֵי הַכְּהֻנָּה, "the defilements of the priesthood", 13:29); בְּרִית הַכְּהֻנָּה, bᵉrîṯ hakkᵉhunnâ, "the covenant of the priesthood" (13:29); טָהֵר, ṭāhēr, "be clean" (וַיִּטַּהֲרוּ, 12:30); מִשְׁמֶרֶת הַטָּהֳרָה, mišmereṯ haṭṭohŏrâ, "the charge of purification" (12:45).
-4. **Includes and excludes.** Includes: the command and curse sent so that the covenant may stand (Mal 2:4); the true priest of 2:5-7 as the measure of the priests' failure (2:8-9) and the goal of the refining (3:3); Levi's turning many from iniquity (2:6), taken up in Elijah's turning (3:24); the priest as messenger, which g06 notes belongs also to the line of messengers at g06.98 (unit U0510); purification of priests, people, gates and wall (Neh 12:30, 45; 13:9, 22, 30), and the covenant given to Phinehas (Num 25:13), which g07.E21 holds behind Neh 13:29. Excludes: priesthood as hereditary privilege without duty; instruction as the priest's own wisdom; the covenant as ended by the priests' failure; ritual cleanness alone; the purity of the people in general (g07.E19, unit U0061); the holy priesthood of 1 Pet 2:5, 9, a different referent kept in g07.E99 (unit U0583).
-5. **Belongs to.** U0506 (g06.94. Faithfulness to covenant and its betrayal), as g06.95 records it (the Malachi record). g07.E21 records no broader concept.
-6. **Contains.** None.
-7. **Books.** Malachi, Nehemiah.
-8. **Merged records.** Mal.concept.6 (g06.95); Neh.concept.22 (g07.E21).
-9. **Open disagreements.**
+1. **Name**: "My covenant with Levi" (bᵉrîṯî ʾeṯ-lēwî, Mal 2:4); "the covenant of the priesthood" (bᵉrîṯ hakkᵉhunnâ, Neh 13:29).
+2. **Description**: YHWH's covenant with the priestly tribe gave life and peace and required fear, so that the priest is to keep knowledge, give true instruction and serve as YHWH's messenger, and the priesthood is to be kept pure by descent, purification and separation, so that its corruption and defilement is the breach of the covenant of Levi and of the priesthood, which YHWH purifies so that it stands (Mal 2:4-9; 3:3; Neh 7:64; 12:30; 13:28-30).
+3. **Original terms**: בְּרִיתִי אֶת־לֵוִי, bᵉrîṯî ʾeṯ-lēwî, "my covenant with Levi" (Mal 2:4); בְּרִיתִי הָיְתָה אִתּוֹ הַחַיִּים וְהַשָּׁלוֹם, bᵉrîṯî hāyᵉṯâ ʾittô haḥayyîm wᵉhaššālôm, "my covenant was with him, life and peace" (2:5); תּוֹרַת אֱמֶת, tôraṯ ʾĕmeṯ, "true instruction" (2:6); כִּי מַלְאַךְ יְהוָה־צְבָאוֹת הוּא, kî malʾaḵ YHWH-ṣᵉḇāʾôṯ hûʾ, "for he is the messenger of YHWH of hosts" (2:7, KJV); שִׁחַתֶּם בְּרִית הַלֵּוִי, šiḥattem bᵉrîṯ hallēwî, "ye have corrupted the covenant of Levi" (2:8, KJV); וְטִהַר אֶת־בְּנֵי־לֵוִי, wᵉṭihar ʾeṯ-bᵉnê-lēwî, "and he shall purify the sons of Levi" (3:3, KJV); גָּאַל, gāʾal (II), "defile" (וַיְגֹאֲלוּ מִן־הַכְּהֻנָּה, wayḡōʾălû min-hakkᵉhunnâ, "therefore were they, as polluted, put from the priesthood", Neh 7:64, KJV; גָּאֳלֵי הַכְּהֻנָּה, gāʾŏlê hakkᵉhunnâ, "the defilements of the priesthood", 13:29); בְּרִית הַכְּהֻנָּה, bᵉrîṯ hakkᵉhunnâ, "the covenant of the priesthood" (13:29); טָהֵר, ṭāhēr, "be clean" (וַיִּטַּהֲרוּ, wayyiṭṭahărû, 12:30); מִשְׁמֶרֶת הַטָּהֳרָה, mišmereṯ haṭṭohŏrâ, "the charge of purification" (12:45).
+4. **Includes and excludes**: Includes: the command and curse sent so that the covenant may stand (Mal 2:4); the true priest of 2:5-7 as the measure of the priests' failure (2:8-9) and the goal of the refining (3:3); Levi's turning many from iniquity (2:6), taken up in Elijah's turning (3:24); the priest as messenger, which g06 notes belongs also to the line of messengers at g06.98 (unit U0510); purification of priests, people, gates and wall (Neh 12:30, 45; 13:9, 22, 30), and the covenant given to Phinehas (Num 25:13), which g07.E21 holds behind Neh 13:29. Excludes: priesthood as hereditary privilege without duty; instruction as the priest's own wisdom; the covenant as ended by the priests' failure; ritual cleanness alone; the purity of the people in general (g07.E19, unit U0061); the holy priesthood of 1 Pet 2:5, 9, a different referent kept in g07.E99 (unit U0583).
+5. **Belongs to**: U0081 (g01-082. The priesthood) [one member: g07.E21 with g01-082]; U0506 (g06.94 Faithfulness to covenant and its betrayal (bāḡaḏ)) [recorded: g06.95].
+6. **Contains**: U0026 (g01-027. The covenant of peace and of perpetual priesthood) [disputed: g06.95 with g01-027; g07.E21 with g01-027].
+7. **Books**: Malachi, Nehemiah
+8. **Merged records**: Mal.concept.6 (g06.95); Neh.concept.22 (g07.E21).
+9. **Open disagreements**:
    - Within the unit (writer's reading): g06.95 centres on the covenant with Levi as a covenant of life, peace, fear and true instruction, the priest as messenger, and YHWH's refining; g07.E21 centres on the purity of the priesthood by descent, purification and separation from marriage with enemies, and names the covenant of the priesthood at its breach (Neh 13:29). The members judged them one idea; whether the purity of the priesthood by descent and purification belongs to the one concept or is a narrower one is left open.
    - The relation of Mal 2:4-9 to Neh 13:29 is handed on (Mal.ho.3).
    - With U0026 (g01-027. The covenant of peace and of perpetual priesthood), for g06.95: g06 judged own broader (Num 25:12-13 הִנְנִי נֹתֵן לוֹ אֶת־בְּרִיתִי שָׁלוֹם ... בְּרִית כְּהֻנַּת עוֹלָם and Mal 2:5: the covenant of peace given to Levi, with fear; g06.95 also holds the priest's instruction, failure and refining; doubt: Malachi names Levi, not Phinehas, and whether the covenant with Levi is that of Num 25:12 or of Deut 33:8-11 is not decided; g01-027's centre is zeal, which Malachi does not name). g01 judged same idea (both are YHWH's covenant with the priestly line, a covenant of life and peace given for the priest's fear and zeal: Num 25:12-13; Mal 2:4-6 וְרַבִּים הֵשִׁיב מֵעָוֺן, as Phinehas turned back wrath, Num 25:11; doubt: Malachi names Levi, and Num 18:19, the covenant of salt, may also stand behind Mal 2:4).
@@ -1155,107 +1155,109 @@ Pass 3 concept council, last stage: writing the one list (brief `instructions/pa
 
 ### U0508. Marriage as covenant, with YHWH as witness
 
-1. **Name.** "YHWH was witness between you and the wife of your youth ... she is your companion and the wife of your covenant" (Mal 2:14).
-2. **Description.** The bond between a man and the wife of his youth is a covenant made before YHWH, who is witness to it, and sending her away is betrayal and violence that makes the husband's offering unacceptable (Mal 2:13-16).
-3. **Original terms.** אֵשֶׁת נְעוּרֶיךָ, ʾēšeṯ nᵉʿûreḵā, "the wife of your youth"; וְאֵשֶׁת בְּרִיתֶךָ, wᵉʾēšeṯ bᵉrîṯeḵā, "and the wife of your covenant" (2:14); יְהוָה הֵעִיד, YHWH hēʿîḏ, "YHWH was witness" (2:14); שַׁלַּח, šallaḥ, "sending away, divorce" (2:16); וְכִסָּה חָמָס עַל־לְבוּשׁוֹ, wᵉḵissâ ḥāmās ʿal-lᵉḇûšô, "and covers his garment with violence" (2:16).
-4. **Includes and excludes.** Includes: the marriage charge set between the charge of marrying a foreign god's daughter (Mal 2:11) and the refusal of the offering (2:13), with Prov 2:17 and the divorce law (Deut 24:1-4) behind it. Excludes: marriage as a private arrangement; divorce as morally neutral.
-5. **Belongs to.** U0506 (g06.94. Faithfulness to covenant and its betrayal), as g06.96 records it (the Malachi record).
-6. **Contains.** None.
-7. **Books.** Malachi.
-8. **Merged records.** Mal.concept.8 (g06.96).
-9. **Open disagreements.**
+1. **Name**: "YHWH hath been witness between thee and the wife of thy youth ... yet is she thy companion, and the wife of thy covenant" (Mal 2:14, KJV).
+2. **Description**: The bond between a man and the wife of his youth is a covenant made before YHWH, who is witness to it, and sending her away is betrayal and violence that makes the husband's offering unacceptable (Mal 2:13-16).
+3. **Original terms**: אֵשֶׁת נְעוּרֶיךָ, ʾēšeṯ nᵉʿûreḵā, "the wife of your youth"; וְאֵשֶׁת בְּרִיתֶךָ, wᵉʾēšeṯ bᵉrîṯeḵā, "and the wife of your covenant" (2:14); יְהוָה הֵעִיד, YHWH hēʿîḏ, "YHWH was witness" (2:14); שַׁלַּח, šallaḥ, "sending away, divorce" (2:16); וְכִסָּה חָמָס עַל־לְבוּשׁוֹ, wᵉḵissâ ḥāmās ʿal-lᵉḇûšô, "and covers violence over his garment" (2:16).
+4. **Includes and excludes**: Includes: the marriage charge set between the charge of marrying a foreign god's daughter (Mal 2:11) and the refusal of the offering (2:13), with Prov 2:17 and the divorce law (Deut 24:1-4) behind it. Excludes: marriage as a private arrangement; divorce as morally neutral.
+5. **Belongs to**: U0506 (g06.94 Faithfulness to covenant and its betrayal (bāḡaḏ)) [recorded: g06.96].
+6. **Contains**: None.
+7. **Books**: Malachi
+8. **Merged records**: Mal.concept.8 (g06.96).
+9. **Open disagreements**:
    - The text and sense of Mal 2:15-16 are handed on (Mal.ho.5).
 
 ### U0509. The justice of God questioned and answered
 
-1. **Name.** "Where is the God of justice?" (ʾayyēh ʾĕlōhê hammišpāṭ, Mal 2:17).
-2. **Description.** The people charge YHWH with indifference to evil or with favour to evildoers, in words spoken against him, and YHWH answers that he is coming to judge, will be a swift witness against the wrongdoers, and will show the distinction between righteous and wicked on his day (Mal 2:17-3:5; 3:13-21).
-3. **Original terms.** הוֹגַעְתֶּם יְהוָה בְּדִבְרֵיכֶם, hôḡaʿtem YHWH bᵉḏiḇrêḵem, "you have wearied YHWH with your words" (2:17); כָּל־עֹשֵׂה רָע טוֹב בְּעֵינֵי יְהוָה, kol-ʿōśēh rāʿ ṭôḇ bᵉʿênê YHWH, "everyone who does evil is good in YHWH's eyes" (2:17); אַיֵּה אֱלֹהֵי הַמִּשְׁפָּט, ʾayyēh ʾĕlōhê hammišpāṭ, "where is the God of justice?" (2:17); וְקָרַבְתִּי אֲלֵיכֶם לַמִּשְׁפָּט, wᵉqāraḇtî ʾălêḵem lammišpāṭ, "and I will draw near to you for judgement" (3:5); חָזְקוּ עָלַי דִּבְרֵיכֶם, ḥāzᵉqû ʿālay diḇrêḵem, "your words have been hard against me" (3:13).
-4. **Includes and excludes.** Includes: the complaint made twice (Mal 2:17; 3:13-15) and answered twice, by the coming (3:1-5) and by the day (3:16-21), with the answer taking up the complaint's words ("evildoers", "serve God", "test"). Excludes: a defence of God by argument; God's justice as present prosperity.
-5. **Belongs to.** None.
-6. **Contains.** U0487 (g06.69. The distinction between righteous and wicked), as g06.97 records it (g06 wrote g06.69 in full under g06.66).
-7. **Books.** Malachi.
-8. **Merged records.** Mal.concept.9 (g06.97).
-9. **Open disagreements.**
+1. **Name**: "Where is the God of judgment?" (ʾayyēh ʾĕlōhê hammišpāṭ, Mal 2:17, KJV).
+2. **Description**: The people charge YHWH with indifference to evil or with favour to evildoers, in words spoken against him, and YHWH answers that he is coming to judge, will be a swift witness against the wrongdoers, and will show the distinction between righteous and wicked on his day (Mal 2:17-3:5; 3:13-21).
+3. **Original terms**: הוֹגַעְתֶּם יְהוָה בְּדִבְרֵיכֶם, hôḡaʿtem YHWH bᵉḏiḇrêḵem, "Ye have wearied YHWH with your words" (2:17, KJV); כָּל־עֹשֵׂה רָע טוֹב בְּעֵינֵי יְהוָה, kol-ʿōśēh rāʿ ṭôḇ bᵉʿênê YHWH, "Every one that doeth evil is good in the sight of YHWH" (2:17, KJV); אַיֵּה אֱלֹהֵי הַמִּשְׁפָּט, ʾayyēh ʾĕlōhê hammišpāṭ, "Where is the God of judgment?" (2:17, KJV); וְקָרַבְתִּי אֲלֵיכֶם לַמִּשְׁפָּט, wᵉqāraḇtî ʾălêḵem lammišpāṭ, "And I will come near to you to judgment" (3:5, KJV); חָזְקוּ עָלַי דִּבְרֵיכֶם, ḥāzᵉqû ʿālay diḇrêḵem, "Your words have been stout against me" (3:13, KJV).
+4. **Includes and excludes**: Includes: the complaint made twice (Mal 2:17; 3:13-15) and answered twice, by the coming (3:1-5) and by the day (3:16-21), with the answer taking up the complaint's words ("evildoers", "serve God", "test"). Excludes: a defence of God by argument; God's justice as present prosperity.
+5. **Belongs to**: U0087 (g01-088. The two ways, and the end of the wicked) [disputed: g06.97 with g01-088].
+6. **Contains**: U0487 (g06.69 The distinction between righteous and wicked) [recorded: g06.97].
+7. **Books**: Malachi
+8. **Merged records**: Mal.concept.9 (g06.97).
+9. **Open disagreements**:
    - With U0087 (g01-088. The two ways, and the end of the wicked): g06 judged own narrower (Job 21:7; Ps 73:3, the scandal that the wicked prosper, resolved in their end; Mal 2:17 and 3:15 גַּם־נִבְנוּ עֹשֵׂי רִשְׁעָה גַּם בָּחֲנוּ אֱלֹהִים make that charge, answered by YHWH's coming and day; doubt: g06.69 stands in the same relation to g01-088, and in Malachi the charge is spoken against YHWH by the people, 3:13, not by a righteous sufferer). g01 judged related but distinct (Mal 3:14-15 is the complaint of Ps 73:3, 12-13, and both are answered by the end of the wicked, Mal 3:18-21; Ps 73:17-20, but g06.97 is God's justice questioned and answered, g01-088 the two ways).
+   - With U0217 (g03 6. the judgment of God), for g06.97: g03 judged same idea (Mal 2:17 אַיֵּה אֱלֹהֵי הַמִּשְׁפָּט and 3:18 וּרְאִיתֶם בֵּין צַדִּיק לְרָשָׁע answer the same complaint as Eccl 8:11-14, the wicked prospering and the righteous suffering, with 3:17 אֶת־הַצַּדִּיק וְאֶת־הָרָשָׁע יִשְׁפֹּט הָאֱלֹהִים: God will judge and distinguish righteous and wicked; doubt: g06.97 centres on the people's charge against God, which Qohelet observes but does not voice as a charge, and the g06 member may judge them related but distinct). g06 made no judgement of the pair: judged by that member only.
 
 ### U0510. The messenger sent before YHWH
 
-1. **Name.** "Behold, I send my messenger, and he will clear the way before me" (hinnî šōlēaḥ malʾāḵî ûp̄innâ-ḏereḵ lᵉp̄ānāy, Mal 3:1).
-2. **Description.** YHWH sends a messenger ahead of his own coming to prepare the way, and the book sets him in a line of messengers: the prophet, the priest as messenger, the messenger before YHWH, the messenger of the covenant and Elijah (Mal 1:1; 2:7; 3:1, 23).
-3. **Original terms.** הִנְנִי שֹׁלֵחַ מַלְאָכִי, hinnî šōlēaḥ malʾāḵî, "behold, I send my messenger" (3:1); וּפִנָּה־דֶרֶךְ לְפָנָי, ûp̄innâ-ḏereḵ lᵉp̄ānāy, "and he will clear the way before me" (3:1); מַלְאַךְ הַבְּרִית, malʾaḵ habbᵉrîṯ, "the messenger of the covenant" (3:1); הִנֵּה אָנֹכִי שֹׁלֵחַ לָכֶם אֵת אֵלִיָּה הַנָּבִיא, hinnēh ʾānōḵî šōlēaḥ lāḵem ʾēṯ ʾēliyyâ hannāḇîʾ, "behold, I am sending you Elijah the prophet" (3:23).
-4. **Includes and excludes.** Includes: the messenger sent before YHWH, in the words of Exod 23:20 and Isa 40:3, and the sending formula repeated for Elijah (Mal 3:23). Excludes: the messenger as an angel in the common sense (the text does not say so); the identification of the messengers with one another beyond what the text states.
-5. **Belongs to.** None.
-6. **Contains.** U0511 (g06.99. Elijah before the day; the turning of hearts), as g06.98 records it.
-7. **Books.** Malachi.
-8. **Merged records.** Mal.concept.10 (g06.98).
-9. **Open disagreements.**
+1. **Name**: "Behold, I will send my messenger, and he shall prepare the way before me" (hinnî šōlēaḥ malʾāḵî ûp̄innâ-ḏereḵ lᵉp̄ānāy, Mal 3:1, KJV).
+2. **Description**: YHWH sends a messenger ahead of his own coming to prepare the way, and the book sets him in a line of messengers: the prophet, the priest as messenger, the messenger before YHWH, the messenger of the covenant and Elijah (Mal 1:1; 2:7; 3:1, 23).
+3. **Original terms**: הִנְנִי שֹׁלֵחַ מַלְאָכִי, hinnî šōlēaḥ malʾāḵî, "Behold, I will send my messenger" (3:1, KJV); וּפִנָּה־דֶרֶךְ לְפָנָי, ûp̄innâ-ḏereḵ lᵉp̄ānāy, "and he shall prepare the way before me" (3:1, KJV); מַלְאַךְ הַבְּרִית, malʾaḵ habbᵉrîṯ, "the messenger of the covenant" (3:1); הִנֵּה אָנֹכִי שֹׁלֵחַ לָכֶם אֵת אֵלִיָּה הַנָּבִיא, hinnēh ʾānōḵî šōlēaḥ lāḵem ʾēṯ ʾēliyyâ hannāḇîʾ, "Behold, I will send you Elijah the prophet" (3:23, KJV).
+4. **Includes and excludes**: Includes: the messenger sent before YHWH, in the words of Exod 23:20 and Isa 40:3, and the sending formula repeated for Elijah (Mal 3:23). Excludes: the messenger as an angel in the common sense (the text does not say so); the identification of the messengers with one another beyond what the text states.
+5. **Belongs to**: None.
+6. **Contains**: U0511 (g06.99 Elijah before the day; the turning of hearts) [recorded: g06.98].
+7. **Books**: Malachi
+8. **Merged records**: Mal.concept.10 (g06.98).
+9. **Open disagreements**:
    - The identity of "my messenger", "the Lord" and "the messenger of the covenant" (Mal 3:1) and of Elijah (3:23), and the tension of John 1:21 with Matt 11:14 and 17:12, are handed on (Mal.ho.4); whether malʾāḵî in Mal 1:1 is a name or the title "my messenger" (Mal.ho.8).
    - The line of messengers overlaps g06.36 (unit U0468), where the word by the hand of the prophet (Mal 1:1) is merged, and g06.95 (unit U0507), where the priest is called messenger; g06 kept this entry for the messenger sent before YHWH's coming.
 
 ### U0511. Elijah before the day; the turning of hearts
 
-1. **Name.** "I am sending you Elijah the prophet before the coming of the great and fearful day of YHWH" (Mal 3:23).
-2. **Description.** YHWH will send Elijah the prophet before his great and fearful day to turn the hearts of fathers to sons and of sons to fathers, so that he need not come and strike the land with the ban (Mal 3:23-24).
-3. **Original terms.** אֵלִיָּה הַנָּבִיא, ʾēliyyâ hannāḇîʾ, "Elijah the prophet"; לִפְנֵי בּוֹא יוֹם יְהוָה, lip̄nê bôʾ yôm YHWH, "before the coming of the day of YHWH" (3:23); וְהֵשִׁיב לֵב־אָבוֹת עַל־בָּנִים וְלֵב בָּנִים עַל־אֲבוֹתָם, wᵉhēšîḇ lēḇ-ʾāḇôṯ ʿal-bānîm wᵉlēḇ bānîm ʿal-ʾăḇôṯām, "and he will turn the heart of fathers to sons and the heart of sons to their fathers" (3:24); פֶּן־אָבוֹא וְהִכֵּיתִי אֶת־הָאָרֶץ חֵרֶם, pen-ʾāḇôʾ wᵉhikkêṯî ʾeṯ-hāʾāreṣ ḥērem, "lest I come and strike the land with the ban" (3:24).
-4. **Includes and excludes.** Includes: Elijah repeating the sending formula of Mal 3:1, his turning recalling Carmel (1 Kgs 18:37) and Levi's turning many from iniquity (Mal 2:6), and mercy going before judgement. Excludes: Elijah as the Lord himself; the turning as family reconciliation only, apart from turning to YHWH. Sirach 48:10 is an outside reading, not Scripture, and g06 did not use it.
-5. **Belongs to.** U0510 (g06.98. The messenger sent before YHWH), as g06.99 records it (the Malachi record).
-6. **Contains.** None.
-7. **Books.** Malachi.
-8. **Merged records.** Mal.concept.22 (g06.99).
-9. **Open disagreements.**
+1. **Name**: "I will send you Elijah the prophet before the coming of the great and dreadful day of YHWH" (Mal 3:23, KJV).
+2. **Description**: YHWH will send Elijah the prophet before his great and fearful day to turn the hearts of fathers to sons and of sons to fathers, so that he need not come and strike the land with the ban (Mal 3:23-24).
+3. **Original terms**: אֵלִיָּה הַנָּבִיא, ʾēliyyâ hannāḇîʾ, "Elijah the prophet"; לִפְנֵי בּוֹא יוֹם יְהוָה, lip̄nê bôʾ yôm YHWH, "before the coming of the day of YHWH" (3:23); וְהֵשִׁיב לֵב־אָבוֹת עַל־בָּנִים וְלֵב בָּנִים עַל־אֲבוֹתָם, wᵉhēšîḇ lēḇ-ʾāḇôṯ ʿal-bānîm wᵉlēḇ bānîm ʿal-ʾăḇôṯām, "And he shall turn the heart of the fathers to the children, and the heart of the children to their fathers" (3:24, KJV); פֶּן־אָבוֹא וְהִכֵּיתִי אֶת־הָאָרֶץ חֵרֶם, pen-ʾāḇôʾ wᵉhikkêṯî ʾeṯ-hāʾāreṣ ḥērem, "lest I come and smite the land with the ban" (3:24).
+4. **Includes and excludes**: Includes: Elijah repeating the sending formula of Mal 3:1, his turning recalling Carmel (1 Kgs 18:37) and Levi's turning many from iniquity (Mal 2:6), and mercy going before judgement. Excludes: Elijah as the Lord himself; the turning as family reconciliation only, apart from turning to YHWH. Sirach 48:10 is an outside reading, not Scripture, and g06 did not use it.
+5. **Belongs to**: U0510 (g06.98 The messenger sent before YHWH) [recorded: g06.99].
+6. **Contains**: None.
+7. **Books**: Malachi
+8. **Merged records**: Mal.concept.22 (g06.99).
+9. **Open disagreements**:
    - The identity of Elijah (Mal 3:23) and the tension of John 1:21 with Matt 11:14 and 17:12 are handed on (Mal.ho.4); see U0510.
    - With U0860 (g11.075. Elijah who comes first, and the forerunner's fate): g06 judged same idea (Mark 9:11-12 δεῖ Ἠλίαν ἐλθεῖν πρῶτον ... ἀποκαθιστάνει πάντα, with John in Elijah's dress, 1:6, and Mal 3:23-24, LXX Mal 3:23 ὃς ἀποκαταστήσει καρδίαν πατρὸς πρὸς υἱόν, the verb of Mark 9:12: the same Elijah sent before, to restore; doubt: g11.075's centre is the claim that Elijah has come in John and suffered, g06.99's the promise before the day; whether the fulfilment belongs to the concept is later disclosure, for the director; g11.075 records John 1:21 against). g11 judged related but distinct (Mark answers the expectation Malachi gives, Mark 9:12-13 καὶ Ἠλίας ἐλήλυθεν, but g11.075 adds Elijah's suffering "as it is written" and the forerunner's death before the Son of Man, which Malachi does not have; doubt: if a promise and its stated fulfilment are taken as one concept, the relation would be same idea or own broader).
 
 ### U0512. YHWH's unchangeableness
 
-1. **Name.** "For I YHWH have not changed, and you, sons of Jacob, are not consumed" (kî ʾănî YHWH lōʾ šānîṯî, Mal 3:6).
-2. **Description.** YHWH does not change in his purpose and love toward Jacob, and therefore Jacob's sons, unchanged in their sin since the days of their fathers, are not consumed (Mal 3:6-7).
-3. **Original terms.** כִּי אֲנִי יְהוָה לֹא שָׁנִיתִי, kî ʾănî YHWH lōʾ šānîṯî, "for I YHWH have not changed" (3:6); וְאַתֶּם בְּנֵי־יַעֲקֹב לֹא כְלִיתֶם, wᵉʾattem bᵉnê-yaʿăqōḇ lōʾ ḵᵉlîṯem, "and you, sons of Jacob, are not consumed" (3:6); לְמִימֵי אֲבֹתֵיכֶם סַרְתֶּם מֵחֻקַּי, lᵉmîmê ʾăḇōṯêḵem sartem mēḥuqqay, "from the days of your fathers you have turned aside from my statutes" (3:7).
-4. **Includes and excludes.** Includes: the statement at the hinge of the book, which answers "who can endure?" (Mal 3:2), recalls the love of 1:2 and grounds the call to return (3:7). Excludes: unchangeableness as indifference; a statement about God's being apart from his faithfulness to his people. Ezra's prayer, "would you not be angry with us until we were consumed?" (Ezra 9:14), lies near it (g06.39, unit U0469). The Malachi record grounds it in YHWH's love for Jacob (g06.15, unit U0127) and has it ground return (g06.09, unit U0161); g06 recorded these as relations, not as Belongs to or Contains.
-5. **Belongs to.** None.
-6. **Contains.** None.
-7. **Books.** Malachi.
-8. **Merged records.** Mal.concept.15 (g06.100).
-9. **Open disagreements.** None.
+1. **Name**: "For I am YHWH, I change not; therefore ye sons of Jacob are not consumed" (kî ʾănî YHWH lōʾ šānîṯî, Mal 3:6, KJV).
+2. **Description**: YHWH does not change in his purpose and love toward Jacob, and therefore Jacob's sons, unchanged in their sin since the days of their fathers, are not consumed (Mal 3:6-7).
+3. **Original terms**: כִּי אֲנִי יְהוָה לֹא שָׁנִיתִי, kî ʾănî YHWH lōʾ šānîṯî, "For I am YHWH, I change not" (3:6, KJV); וְאַתֶּם בְּנֵי־יַעֲקֹב לֹא כְלִיתֶם, wᵉʾattem bᵉnê-yaʿăqōḇ lōʾ ḵᵉlîṯem, "therefore ye sons of Jacob are not consumed" (3:6, KJV); לְמִימֵי אֲבֹתֵיכֶם סַרְתֶּם מֵחֻקַּי, lᵉmîmê ʾăḇōṯêḵem sartem mēḥuqqay, "Even from the days of your fathers ye are gone away from mine ordinances" (3:7, KJV).
+4. **Includes and excludes**: Includes: the statement at the hinge of the book, which answers "who can endure?" (Mal 3:2), recalls the love of 1:2 and grounds the call to return (3:7). Excludes: unchangeableness as indifference; a statement about God's being apart from his faithfulness to his people. Ezra's prayer, "wouldest not thou be angry with us till thou hadst consumed us" (Ezra 9:14, KJV), lies near it (g06.39, unit U0469). The Malachi record grounds it in YHWH's love for Jacob (g06.15, unit U0127) and has it ground return (g06.09, unit U0161); g06 recorded these as relations, not as Belongs to or Contains.
+5. **Belongs to**: None.
+6. **Contains**: None.
+7. **Books**: Malachi
+8. **Merged records**: Mal.concept.15 (g06.100).
+9. **Open disagreements**:
+   - With U0280 (g03 33.3.1. God and not man, the Holy One in your midst), for g06.100: g03 judged same idea (Mal 3:6 כִּי אֲנִי יְהוָה לֹא שָׁנִיתִי וְאַתֶּם בְּנֵי־יַעֲקֹב לֹא כְלִיתֶם and Hos 11:9 לֹא אָשׁוּב לְשַׁחֵת אֶפְרָיִם כִּי אֵל אָנֹכִי וְלֹא־אִישׁ: YHWH's own nature as the ground that his sinful people are not consumed; doubt: Malachi grounds it in YHWH's not changing, Hosea in his being God and not man and holy in their midst, and the g06 member may judge them related but distinct). g06 made no judgement of the pair: judged by that member only.
 
 ### U0513. The book of remembrance
 
-1. **Name.** "A book of remembrance was written before him" (wayyikkāṯēḇ sēp̄er zikkārôn lᵉp̄ānāyw, Mal 3:16).
-2. **Description.** YHWH hears those who fear him and has a record written before him, so that they are not forgotten on his day (Mal 3:16-17).
-3. **Original terms.** סֵפֶר זִכָּרוֹן, sēp̄er zikkārôn, "book of remembrance"; וַיַּקְשֵׁב יְהוָה וַיִּשְׁמָע וַיִּכָּתֵב סֵפֶר זִכָּרוֹן לְפָנָיו, wayyaqšēḇ YHWH wayyišmāʿ wayyikkāṯēḇ sēp̄er zikkārôn lᵉp̄ānāyw, "and YHWH paid attention and heard, and a book of remembrance was written before him" (3:16).
-4. **Includes and excludes.** Includes: the record stated once, answering the complaint that serving God is futile (Mal 3:14). Excludes: a human archive; a record of deeds for merit.
-5. **Belongs to.** U0078 (g01-079. The fear of God), as g06.102 records it under g06.101 (The fear of YHWH and the God-fearers), by the Malachi record. Agreed: U0396 (g04.74. The book of God's record), judged broader by g04 and narrower by g06 (Dan 12:1 כָּל־הַנִּמְצָא כָּתוּב בַּסֵּפֶר; Exod 32:32; Isa 4:3, with Mal 3:16-17: a book written before God of those who are his, so that they are spared on his day).
-6. **Contains.** None.
-7. **Books.** Malachi.
-8. **Merged records.** Mal.concept.20 (g06.102).
-9. **Open disagreements.**
+1. **Name**: "a book of remembrance was written before him" (wayyikkāṯēḇ sēp̄er zikkārôn lᵉp̄ānāyw, Mal 3:16, KJV).
+2. **Description**: YHWH hears those who fear him and has a record written before him, so that they are not forgotten on his day (Mal 3:16-17).
+3. **Original terms**: סֵפֶר זִכָּרוֹן, sēp̄er zikkārôn, "book of remembrance"; וַיַּקְשֵׁב יְהוָה וַיִּשְׁמָע וַיִּכָּתֵב סֵפֶר זִכָּרוֹן לְפָנָיו, wayyaqšēḇ YHWH wayyišmāʿ wayyikkāṯēḇ sēp̄er zikkārôn lᵉp̄ānāyw, "and YHWH hearkened, and heard it, and a book of remembrance was written before him" (3:16, KJV).
+4. **Includes and excludes**: Includes: the record stated once, answering the complaint that serving God is futile (Mal 3:14). Excludes: a human archive; a record of deeds for merit.
+5. **Belongs to**: U0078 (g01-079. The fear of God) [recorded: g06.102]; U0396 (g04.74 The book of God's record) [agreed].
+6. **Contains**: None.
+7. **Books**: Malachi
+8. **Merged records**: Mal.concept.20 (g06.102).
+9. **Open disagreements**:
    - Whether this and Esther's record written before the king (g06.90, unit U0505) speak of one idea: kept open by g06; see U0505.
 
 ### U0514. The law of God as the wisdom of God
 
-1. **Name.** "According to the wisdom of your God that is in your hand" (kᵉḥoḵmaṯ ʾĕlāhāḵ dî-ḇîḏāḵ, Ezra 7:25).
-2. **Description.** The law that Ezra holds is named in the king's letter the wisdom of his God and given standing as law in the province, and to know it and to teach it is Ezra's task (Ezra 7:10, 14, 25-26).
-3. **Original terms.** כְּחָכְמַת אֱלָהָךְ דִּי־בִידָךְ, kᵉḥoḵmaṯ ʾĕlāhāḵ dî-ḇîḏāḵ, "according to the wisdom of your God that is in your hand" (7:25, Aramaic); בְּדָת אֱלָהָךְ דִּי בִידָךְ, bᵉḏāṯ ʾĕlāhāḵ dî ḇîḏāḵ, "according to the law of your God that is in your hand" (7:14, Aramaic); לִדְרוֹשׁ אֶת־תּוֹרַת יְהוָה וְלַעֲשֹׂת וּלְלַמֵּד, liḏrôš ʾeṯ-tôraṯ YHWH wᵉlaʿăśōṯ ûlᵉlammēḏ, "to seek the Torah of YHWH and to do and to teach" (7:10).
-4. **Includes and excludes.** Includes: the king's letter calling the law in Ezra's hand first law (Ezra 7:14) and then wisdom (7:25), after the narrator has said that Ezra seeks it, does it and teaches it (7:10). Excludes: human wisdom or royal law as its source; the law as merely a national custom. The link to Deut 4:6 is marked possible by the Ezra analyst.
-5. **Belongs to.** U0140 (g02.E020. The book of the Torah: written, read, taught and kept), as g06.104 records it under g06.103 (Remember the Torah of Moses); the Ezra record relates it to worship according to what is written.
-6. **Contains.** None.
-7. **Books.** Ezra.
-8. **Merged records.** Ezra.concept.7 (g06.104).
-9. **Open disagreements.**
+1. **Name**: "after the wisdom of thy God, that is in thine hand" (kᵉḥoḵmaṯ ʾĕlāhāḵ dî-ḇîḏāḵ, Ezra 7:25, KJV).
+2. **Description**: The law that Ezra holds is named in the king's letter the wisdom of his God and given standing as law in the province, and to know it and to teach it is Ezra's task (Ezra 7:10, 14, 25-26).
+3. **Original terms**: כְּחָכְמַת אֱלָהָךְ דִּי־בִידָךְ, kᵉḥoḵmaṯ ʾĕlāhāḵ dî-ḇîḏāḵ, "after the wisdom of thy God, that is in thine hand" (7:25, Aramaic; KJV); בְּדָת אֱלָהָךְ דִּי בִידָךְ, bᵉḏāṯ ʾĕlāhāḵ dî ḇîḏāḵ, "according to the law of thy God which is in thine hand" (7:14, Aramaic; KJV); לִדְרוֹשׁ אֶת־תּוֹרַת יְהוָה וְלַעֲשֹׂת וּלְלַמֵּד, liḏrôš ʾeṯ-tôraṯ YHWH wᵉlaʿăśōṯ ûlᵉlammēḏ, "to seek the Torah of YHWH and to do and to teach" (7:10).
+4. **Includes and excludes**: Includes: the king's letter calling the law in Ezra's hand first law (Ezra 7:14) and then wisdom (7:25), after the narrator has said that Ezra seeks it, does it and teaches it (7:10). g06.104 records it under g06.103 (Remember the Torah of Moses), and the Ezra record relates it to worship according to what is written. Excludes: human wisdom or royal law as its source; the law as merely a national custom. The link to Deut 4:6 is marked possible by the Ezra analyst.
+5. **Belongs to**: U0098 (g01-099. The torah of YHWH) [disputed: g06.104 with g01-099]; U0140 (g02.E020 The book of the Torah: written, read, taught and kept) [recorded: g06.104].
+6. **Contains**: None.
+7. **Books**: Ezra
+8. **Merged records**: Ezra.concept.7 (g06.104).
+9. **Open disagreements**:
    - With U0098 (g01-099. The torah of YHWH): g06 judged related but distinct (Ps 19:8 עֵדוּת יְהוָה נֶאֱמָנָה מַחְכִּימַת פֶּתִי, the torah that makes wise, and Ezra 7:25; but in the Psalm the torah makes the simple wise, in Ezra the law is called wisdom by a foreign king, and g01-099's centre is delight and meditation). g01 judged own broader (g01-099 holds the torah that makes wise, Ps 19:8; 119:98, and g06.104 is the law named the wisdom of God; doubt: Ezra's wording is the Persian king's, and g06 may judge it an outside naming, not a concept of its own).
 
 ### U0515. Confession and the covenant of obedience
 
-1. **Name.** Confession (hiṯwaddâ) and "let us make a covenant with our God" (Ezra 10:1, 3).
-2. **Description.** Acknowledging before God one's own and the fathers' sin and his justice gives him glory and turns at once into a covenant to do his will (Ezra 9:6-15; 10:1-5, 11).
-3. **Original terms.** וּכְהִתְוַדֹּתוֹ, ûḵᵉhiṯwaddōṯô, "and as he made confession" (10:1); בֹּשְׁתִּי וְנִכְלַמְתִּי, bōštî wᵉniḵlamtî, "I am ashamed and humiliated" (9:6); תְּנוּ תוֹדָה לַיהוָה ... וַעֲשׂוּ רְצוֹנוֹ, tᵉnû ṯôḏâ la-YHWH ... waʿăśû rᵉṣônô, "give praise (confession) to YHWH ... and do his will" (10:11); נִכְרָת־בְּרִית לֵאלֹהֵינוּ, niḵrāṯ-bᵉrîṯ lēʾlōhênû, "let us make a covenant with our God" (10:3).
-4. **Includes and excludes.** Includes: Ezra's confession as one of the guilty (Ezra 9:6-15), the people's taking it up (10:2), their binding by covenant and oath (10:3, 5), and Ezra's calling it giving praise to YHWH (10:11). Excludes: confession as a ritual without change; confession as a plea that earns forgiveness (9:15 asks nothing). Humbling oneself and God's hearing (g06.08, unit U0398), where confession of YHWH's righteousness also follows (2 Chr 12:6), lies near it; the records do not join them.
-5. **Belongs to.** None.
-6. **Contains.** None.
-7. **Books.** Ezra.
-8. **Merged records.** Ezra.concept.14 (g06.105).
-9. **Open disagreements.**
+1. **Name**: Confession (hiṯwaddâ) and "let us make a covenant with our God" (Ezra 10:1, 3, KJV).
+2. **Description**: Acknowledging before God one's own and the fathers' sin and his justice gives him glory and turns at once into a covenant to do his will (Ezra 9:6-15; 10:1-5, 11).
+3. **Original terms**: וּכְהִתְוַדֹּתוֹ, ûḵᵉhiṯwaddōṯô, "and as he made confession" (10:1); בֹּשְׁתִּי וְנִכְלַמְתִּי, bōštî wᵉniḵlamtî, "I am ashamed and humiliated" (9:6); תְּנוּ תוֹדָה לַיהוָה ... וַעֲשׂוּ רְצוֹנוֹ, tᵉnû ṯôḏâ la-YHWH ... waʿăśû rᵉṣônô, "give praise (confession) to YHWH ... and do his will" (10:11); נִכְרָת־בְּרִית לֵאלֹהֵינוּ, niḵrāṯ-bᵉrîṯ lēʾlōhênû, "let us make a covenant with our God" (10:3).
+4. **Includes and excludes**: Includes: Ezra's confession as one of the guilty (Ezra 9:6-15), the people's taking it up (10:2), their binding by covenant and oath (10:3, 5), and Ezra's calling it giving praise to YHWH (10:11). Excludes: confession as a ritual without change; confession as a plea that earns forgiveness (9:15 asks nothing). Humbling oneself and God's hearing (g06.08, unit U0398), where confession of YHWH's righteousness also follows (2 Chr 12:6), lies near it; the records do not join them.
+5. **Belongs to**: None.
+6. **Contains**: U0394 (g04.72 Confession and prayer heard) [disputed: g06.105 with g07.E04]; U0524 (g07.E16 The firm pledge under curse and oath to walk in God's law) [disputed: g06.105 with g07.E16].
+7. **Books**: Ezra
+8. **Merged records**: Ezra.concept.14 (g06.105).
+9. **Open disagreements**:
    - With U0394 (g04.72. Confession and prayer heard), for g07.E04 (Confession of the sins of the fathers and our own; God righteous in what he brought on us): g06 judged own broader (Neh 9:33 and Ezra 9:7 מִימֵי אֲבֹתֵינוּ אֲנַחְנוּ בְּאַשְׁמָה גְדֹלָה; 9:15 צַדִּיק אַתָּה: the same confession, which g06.105 joins to the covenant that follows, 10:3; doubt: g07 keeps the confession, E04, and the pledge, E16, as two entries, and if that division is followed, g06.105 is the two together). g07 judged same idea (Ezra 9:6-15; 10:1 and Neh 1:6; 9:2 וַיִּתְוַדּוּ עַל־חַטֹּאתֵיהֶם וַעֲוֺנוֹת אֲבֹתֵיהֶם are the same act, with God declared righteous, and in both books the confession turns into a binding engagement, Ezra 10:3; Neh 10:1; doubt: g06.105 includes the covenant that follows, which in Nehemiah is g07.E16; Ezra.ho.11 concerns the two prayers).
    - With U0394, for g04.72: g06 judged related but distinct (Dan 9:4, 7 וָאֶתְוַדֶּה ... וְלָנוּ בֹּשֶׁת הַפָּנִים and Ezra 9:6-7, 15; 10:1: the same words of confession, shame and righteousness; doubt: g04.72 asks mercy and is answered, Dan 9:18-19; 10:12, while Ezra's confession asks nothing and turns to covenant). g04 judged same idea (confession of the people's sin with God's righteousness and their shame, not resting on their own righteousness, Ezra 9:6, 15; Dan 9:7, 18; doubt: g06.105's centre may be the covenant part).
    - With U0524 (g07.E16. The firm pledge under curse and oath to walk in God's law): g06 judged own broader (Ezra 10:3, 5 נִכְרָת־בְּרִית לֵאלֹהֵינוּ ... וַיִּשָּׁבֵעוּ, covenant and oath to do the Torah after confession, is the second part of g06.105; doubt: E16 excludes God's covenant and notes that Nehemiah keeps berit for God's covenant, naming the pledge אֲמָנָה, Neh 10:1, while Ezra calls it berit; E16 also notes the pledge's breach, Neh 13). g07 judged related but distinct (Ezra 10:3, 5 follows confession as Neh 10:1 follows Neh 9, but g06.105 is centred on confession that turns into covenant, g07.E16 the written pledge under curse and oath and its terms; doubt: the structure is the same in Ezra 9-10 and Neh 9-10, and the binding half of g06.105 could be judged the same idea as g07.E16).
@@ -1263,104 +1265,109 @@ Pass 3 concept council, last stage: writing the one list (brief `instructions/pa
 
 ### U0516. Opposition to the work, and its overturning
 
-1. **Name.** "The adversaries of Judah and Benjamin" (ṣārê yᵉhûḏâ ûḇinyāmin); "weakening the hands of the people of Judah" (Ezra 4:1, 4).
-2. **Description.** The adversaries and the people of the land resist the building by fear, bribery and accusation, and God turns their resistance so that the enemies' inquiry leads to the work's provision (Ezra 3:3; 4:1-24; 5:3-6:13).
-3. **Original terms.** צָרֵי יְהוּדָה וּבִנְיָמִן, ṣārê yᵉhûḏâ ûḇinyāmin, "the adversaries of Judah and Benjamin" (4:1); מְרַפִּים יְדֵי עַם־יְהוּדָה, mᵉrappîm yᵉḏê ʿam-yᵉhûḏâ, "weakening the hands of the people of Judah" (4:4); כִּי בְּאֵימָה עֲלֵיהֶם, kî bᵉʾêmâ ʿălêhem, "for fear was on them" (3:3); שִׂטְנָה, śiṭnâ, "accusation" (4:6); שְׁבֻקוּ לַעֲבִידַת בֵּית־אֱלָהָא דֵךְ, šᵉḇuqû laʿăḇîḏaṯ bêṯ-ʾĕlāhāʾ ḏēḵ, "leave the work on this house of God alone" (6:7, Aramaic).
-4. **Includes and excludes.** Includes: the opposition gathered over several reigns in Ezra 4, and the same machinery of letters, archives and decrees turned to finish the house in Ezra 5-6. Excludes: opposition as the final word; the people's own strength as what overcomes it.
-5. **Belongs to.** None.
-6. **Contains.** None.
-7. **Books.** Ezra.
-8. **Merged records.** Ezra.concept.17 (g06.106).
-9. **Open disagreements.** None.
+1. **Name**: "The adversaries of Judah and Benjamin" (ṣārê yᵉhûḏâ ûḇinyāmin); "weakening the hands of the people of Judah" (Ezra 4:1, 4).
+2. **Description**: The adversaries and the people of the land resist the building by fear, bribery and accusation, and God turns their resistance so that the enemies' inquiry leads to the work's provision (Ezra 3:3; 4:1-24; 5:3-6:13).
+3. **Original terms**: צָרֵי יְהוּדָה וּבִנְיָמִן, ṣārê yᵉhûḏâ ûḇinyāmin, "the adversaries of Judah and Benjamin" (4:1); מְרַפִּים יְדֵי עַם־יְהוּדָה, mᵉrappîm yᵉḏê ʿam-yᵉhûḏâ, "weakening the hands of the people of Judah" (4:4); כִּי בְּאֵימָה עֲלֵיהֶם, kî bᵉʾêmâ ʿălêhem, "for fear was on them" (3:3); שִׂטְנָה, śiṭnâ, "accusation" (4:6); שְׁבֻקוּ לַעֲבִידַת בֵּית־אֱלָהָא דֵךְ, šᵉḇuqû laʿăḇîḏaṯ bêṯ-ʾĕlāhāʾ ḏēḵ, "Let the work of this house of God alone" (6:7, Aramaic; KJV).
+4. **Includes and excludes**: Includes: the opposition gathered over several reigns in Ezra 4, and the same machinery of letters, archives and decrees turned to finish the house in Ezra 5-6. Excludes: opposition as the final word; the people's own strength as what overcomes it.
+5. **Belongs to**: None.
+6. **Contains**: None.
+7. **Books**: Ezra
+8. **Merged records**: Ezra.concept.17 (g06.106).
+9. **Open disagreements**: None.
 
 ### U0517. Servants of God, and slaves of kings in the land
 
-1. **Name.** "For we are slaves" (kî-ʿăḇāḏîm ʾănaḥnû, Ezra 9:9; hinnēh ʾănaḥnû hayyôm ʿăḇāḏîm, Neh 9:36): servants of God whom he redeemed, and slaves of kings in the land.
-2. **Description.** The restored people, God's servants whom he redeemed, remain slaves under the kings of Persia in the land given to their fathers, a servitude that came because they did not serve God, given a little reviving in it and standing in the land as Israel stood at its first entry (Ezra 9:7-12; Neh 1:10; 9:35-37).
-3. **Original terms.** כִּי־עֲבָדִים אֲנַחְנוּ, kî-ʿăḇāḏîm ʾănaḥnû, "for we are slaves" (Ezra 9:9); מִחְיָה מְעַט בְּעַבְדֻתֵנוּ, miḥyâ mᵉʿaṭ bᵉʿaḇḏuṯēnû, "a little reviving in our slavery" (9:8); הָאָרֶץ אֲשֶׁר אַתֶּם בָּאִים לְרִשְׁתָּהּ, hāʾāreṣ ʾăšer ʾattem bāʾîm lᵉrištāh, "the land that you are entering to possess" (9:11); עֶבֶד, ʿeḇeḏ, "servant, slave" (עֲבָדֶיךָ, "your servants", Neh 1:10; עֲבָדִים, "slaves", 9:36); עָבַד, ʿāḇaḏ, "serve" (לֹא עֲבָדוּךָ, "they did not serve you", 9:35); פָּדָה, pāḏâ, "redeem" (Neh 1:10).
-4. **Includes and excludes.** Includes: the prayer that names the servitude (Ezra 9:7-9) and cites the commands for the entry (9:11-12, from Deut 7:1-3; 11:8), with Ezra 10 following the pattern of Joshua 7; "we his servants will arise and build" (Neh 2:20), the slavery of brothers to brothers (5:5), and the kings set over them for their sins (9:37; Deut 28:47-48). Excludes: the restoration as complete; the land as possessed without condition; political servitude without reference to God; servanthood to God as slavery (Lev 25:42). g06.107 refers to g06.28 (unit U0464) on the sojourners before God.
-5. **Belongs to.** None.
-6. **Contains.** None.
-7. **Books.** Ezra, Nehemiah.
-8. **Merged records.** Ezra.concept.19 (g06.107); Neh.concept.21 (g07.E20).
-9. **Open disagreements.**
+1. **Name**: "For we are slaves" (kî-ʿăḇāḏîm ʾănaḥnû, Ezra 9:9; hinnēh ʾănaḥnû hayyôm ʿăḇāḏîm, Neh 9:36): servants of God whom he redeemed, and slaves of kings in the land.
+2. **Description**: The restored people, God's servants whom he redeemed, remain slaves under the kings of Persia in the land given to their fathers, a servitude that came because they did not serve God, given a little reviving in it and standing in the land as Israel stood at its first entry (Ezra 9:7-12; Neh 1:10; 9:35-37).
+3. **Original terms**: כִּי־עֲבָדִים אֲנַחְנוּ, kî-ʿăḇāḏîm ʾănaḥnû, "for we are slaves" (Ezra 9:9); מִחְיָה מְעַט בְּעַבְדֻתֵנוּ, miḥyâ mᵉʿaṭ bᵉʿaḇḏuṯēnû, "a little reviving in our slavery" (9:8); הָאָרֶץ אֲשֶׁר אַתֶּם בָּאִים לְרִשְׁתָּהּ, hāʾāreṣ ʾăšer ʾattem bāʾîm lᵉrištāh, "The land, unto which ye go to possess it" (9:11, KJV); עֶבֶד, ʿeḇeḏ, "servant, slave" (עֲבָדֶיךָ, ʿăḇāḏeḵā, "your servants", Neh 1:10; עֲבָדִים, ʿăḇāḏîm, "slaves", 9:36); עָבַד, ʿāḇaḏ, "serve" (לֹא עֲבָדוּךָ, lōʾ ʿăḇāḏûḵā, "they did not serve you", 9:35); פָּדָה, pāḏâ, "redeem" (Neh 1:10).
+4. **Includes and excludes**: Includes: the prayer that names the servitude (Ezra 9:7-9) and cites the commands for the entry (9:11-12, from Deut 7:1-3; 11:8), with Ezra 10 following the pattern of Joshua 7; "we his servants will arise and build" (Neh 2:20, KJV), the slavery of brothers to brothers (5:5), and the kings set over them for their sins (9:37; Deut 28:47-48). Excludes: the restoration as complete; the land as possessed without condition; political servitude without reference to God; servanthood to God as slavery (Lev 25:42). g06.107 refers to g06.28 (unit U0464) on the sojourners before God.
+5. **Belongs to**: None.
+6. **Contains**: None.
+7. **Books**: Ezra, Nehemiah
+8. **Merged records**: Ezra.concept.19 (g06.107); Neh.concept.21 (g07.E20).
+9. **Open disagreements**:
    - Within the unit (writer's reading): g06.107 holds within the concept the new entry into the land under the same commands and danger as the first (Ezra 9:11-12); g07.E20 holds Israel as God's servants whom he redeemed set against their slavery to kings (Neh 1:10; 9:35-37). The members judged them one idea (Ezra 9:9 and Neh 9:36, the same confession, "we are slaves"); whether the new entry into the land belongs to the one concept is left open.
    - With U0056 (g01-057. Israel, YHWH's servants whom he brought out of Egypt), for g07.E20: g07 judged related but distinct (Neh 1:10 וְהֵם עֲבָדֶיךָ וְעַמֶּךָ אֲשֶׁר פָּדִיתָ is the idea of Lev 25:42 כִּי־עֲבָדַי הֵם, but g07.E20 is centred on servitude to foreign kings set against it, and excludes servanthood to God as slavery). g01 judged same idea (both are Israel as YHWH's servants whom he redeemed, set against their service to others: Lev 25:42, 55; Neh 1:10; 9:36; doubt: in Nehemiah the contrary service is to the kings of Persia in the land itself, in g01's books to Egypt).
 
 ### U0518. God remembers: his word, his servant for good, the wicked against them
 
-1. **Name.** God remembers (zāḵar): his word, his servant for good, the wicked against them.
-2. **Description.** God calls to mind his own word, the deeds of his servant and the deeds of the wicked as the ground of his acting, and his people are to remember him (Neh 1:8; 4:8; 5:19; 13:31).
-3. **Original terms.** זָכַר, zāḵar, "remember" (זְכָר־נָא, zᵉḵār-nāʾ, "remember, please", Neh 1:8; זָכְרָה־לִּי אֱלֹהַי לְטוֹבָה, zoḵrâ-llî ʾĕlōhay lᵉṭôḇâ, "remember me, my God, for good", 5:19; 13:31; זָכְרָה לָהֶם, zoḵrâ lāhem, "remember against them", 13:29); זִכָּרוֹן, zikkārôn, "memorial" (2:20).
-4. **Includes and excludes.** Includes: God's remembering of the word to Moses (1:8), of his servant's loyal deeds (5:19; 13:14, 22, 31) and of the deeds of enemies and defilers (6:14; 13:29); the people's duty to remember the Lord (4:8) and the fathers' failure to remember his wonders (9:17); the enemies' lack of a memorial in Jerusalem (2:20). Excludes: remembering as mere recollection; a claim of merit on God (13:22 joins the prayer to God's steadfast love). The record names the prayer of the servant to be remembered as within it; that is not compiled as a separate entry.
-5. **Belongs to.** None.
-6. **Contains.** None.
-7. **Books.** Nehemiah.
-8. **Merged records.** Neh.concept.1 (g07.E01).
-9. **Open disagreements.**
+1. **Name**: God remembers (zāḵar): his word, his servant for good, the wicked against them.
+2. **Description**: God calls to mind his own word, the deeds of his servant and the deeds of the wicked as the ground of his acting, and his people are to remember him (Neh 1:8; 4:8; 5:19; 13:31).
+3. **Original terms**: זָכַר, zāḵar, "remember" (זְכָר־נָא, zᵉḵār-nāʾ, "remember, please", Neh 1:8; זָכְרָה־לִּי אֱלֹהַי לְטוֹבָה, zoḵrâ-llî ʾĕlōhay lᵉṭôḇâ, "remember me, my God, for good", 5:19; 13:31; זָכְרָה לָהֶם, zoḵrâ lāhem, "remember against them", 13:29); זִכָּרוֹן, zikkārôn, "memorial" (2:20).
+4. **Includes and excludes**: Includes: God's remembering of the word to Moses (1:8), of his servant's loyal deeds (5:19; 13:14, 22, 31) and of the deeds of enemies and defilers (6:14; 13:29); the people's duty to remember the Lord (4:8) and the fathers' failure to remember his wonders (9:17); the enemies' lack of a memorial in Jerusalem (2:20). Excludes: remembering as mere recollection; a claim of merit on God (13:22 joins the prayer to God's steadfast love). The record names the prayer of the servant to be remembered as within it; that is not compiled as a separate entry.
+5. **Belongs to**: None.
+6. **Contains**: U0023 (g01-023. YHWH remembers his covenant) [disputed: g07.E01 with g01-023].
+7. **Books**: Nehemiah
+8. **Merged records**: Neh.concept.1 (g07.E01).
+9. **Open disagreements**:
    - g07's own open question: whether God's remembering of his covenant and mercy in Luke 1:54 (μνησθῆναι ἐλέους) and 1:72 (μνησθῆναι διαθήκης), placed in g07.E02 (unit U0519, God who keeps covenant and steadfast love), and the prayer "remember me" in Luke 23:42 (μνήσθητί μου, within Luke.P3.concept.01), are the same concept as this one. For one concept: the same act of God named by the same verb in Greek, with the same objects (his word or covenant; his servant). For two: Nehemiah's records make the remembering of persons for good or ill the centre, Luke's the remembering of the covenant with the fathers. g07 kept them apart and left the question to the joint merge.
    - With U0023 (g01-023. YHWH remembers his covenant): g07 judged own broader (Neh 1:8 זְכָר־נָא אֶת־הַדָּבָר אֲשֶׁר צִוִּיתָ אֶת־מֹשֶׁה asks God to remember the word of Lev 26 and Deut 30, whose scattering it quotes, and that word says וְזָכַרְתִּי אֶת־בְּרִיתִי, Lev 26:42, 45, the remembering of g01-023; so remembering the covenant word is one form of God's remembering in g07.E01, which also holds remembering the servant and the wicked, Neh 5:19; 13:14, 22, 29, 31; doubt: g01-023 excludes God's remembering of persons, the larger part of g07.E01; Nehemiah's object is הַדָּבָר, not בְּרִית; Luke 1:72 was placed in g07.E02; if the joint merge takes g01-023 with g07.E02 instead, this line falls). g01 judged related but distinct (Neh 1:8; 13:14, 22, 31 and Gen 8:1; 9:15; doubt: g07.E01 is God remembering his word, his servant and the wicked; g01-023 his covenant).
 
 ### U0519. God who keeps covenant and steadfast love, and remembers his covenant
 
-1. **Name.** The great and awesome God who keeps the covenant and steadfast love (šōmēr habbᵉrîṯ wāḥeseḏ); his holy covenant remembered (μνησθῆναι διαθήκης ἁγίας αὐτοῦ).
-2. **Description.** God keeps his covenant and steadfast love with his people and their fathers and remembers it to act on it, as Nehemiah confesses at each crisis (Neh 1:5; 9:32) and as the songs of Luke proclaim at the births that begin its fulfilment (Luke 1:54-55, 72-73), with the new covenant in Jesus' blood (Luke 22:20).
-3. **Original terms.** הָאֵל הַגָּדוֹל וְהַנּוֹרָא, hāʾēl haggāḏôl wᵉhannôrāʾ, "the great and awesome God"; שֹׁמֵר הַבְּרִית וָחֶסֶד, šōmēr habbᵉrîṯ wāḥeseḏ, "keeping the covenant and steadfast love"; בְּרִית, bᵉrîṯ, "covenant"; διαθήκη, diathēkē, "covenant"; ἔλεος, eleos, "mercy" (with ποιῆσαι, "to do mercy", Luke 1:72); ὅρκος, horkos, "oath" (1:73); μνησθῆναι, mnēsthēnai, "to remember"; ἡ καινὴ διαθήκη, hē kainē diathēkē, "the new covenant" (22:20); διατίθεμαι, diatithemai, "appoint (by covenant)" (22:29).
-4. **Includes and excludes.** Includes: God's self-naming of Deut 7:9, 21; 10:17 in Nehemiah's prayers (1:5; 4:8; 9:32); his keeping of his word to Abraham because he is righteous (Neh 9:8); his oath to Abraham remembered in mercy (Luke 1:54-55, 72-73); the new covenant in Jesus' blood and the kingdom appointed by covenant (Luke 22:20, 29). Excludes: God's greatness as remoteness; covenant-keeping that depends on Israel's faithfulness (Neh 9:33); human agreements (Luke 22:5 συνέθεντο); Nehemiah's pledge (ʾămānâ), which the record keeps apart from God's covenant (unit U0524).
-5. **Belongs to.** None.
-6. **Contains.** U0023 (g01-023. YHWH remembers his covenant), agreed. Recorded by g07.E02: U0159 (g02.E046. Exile and return), for g07.E03 (the word to Moses: scattering and gathering); U0394 (g04.72. Confession and prayer heard), for g07.E04 (confession; God righteous in judgement).
-7. **Books.** Nehemiah, Luke.
-8. **Merged records.** Neh.concept.3 (g07.E02); Luke.P3.concept.11 (g07.E02).
-9. **Open disagreements.**
+1. **Name**: The great and awesome God who keeps the covenant and steadfast love (šōmēr habbᵉrîṯ wāḥeseḏ); his holy covenant remembered (μνησθῆναι διαθήκης ἁγίας αὐτοῦ).
+2. **Description**: God keeps his covenant and steadfast love with his people and their fathers and remembers it to act on it, as Nehemiah confesses at each crisis (Neh 1:5; 9:32) and as the songs of Luke proclaim at the births that begin its fulfilment (Luke 1:54-55, 72-73), with the new covenant in Jesus' blood (Luke 22:20).
+3. **Original terms**: הָאֵל הַגָּדוֹל וְהַנּוֹרָא, hāʾēl haggāḏôl wᵉhannôrāʾ, "the great and terrible God" (KJV); שֹׁמֵר הַבְּרִית וָחֶסֶד, šōmēr habbᵉrîṯ wāḥeseḏ, "that keepeth covenant and mercy" (KJV); בְּרִית, bᵉrîṯ, "covenant"; διαθήκη, diathēkē, "covenant"; ἔλεος, eleos, "mercy" (with ποιῆσαι, "to do mercy", Luke 1:72); ὅρκος, horkos, "oath" (1:73); μνησθῆναι, mnēsthēnai, "to remember"; ἡ καινὴ διαθήκη, hē kainē diathēkē, "the new covenant" (22:20); διατίθεμαι, diatithemai, "appoint (by covenant)" (22:29).
+4. **Includes and excludes**: Includes: God's self-naming of Deut 7:9, 21; 10:17 in Nehemiah's prayers (1:5; 4:8; 9:32); his keeping of his word to Abraham because he is righteous (Neh 9:8); his oath to Abraham remembered in mercy (Luke 1:54-55, 72-73); the new covenant in Jesus' blood and the kingdom appointed by covenant (Luke 22:20, 29). Excludes: God's greatness as remoteness; covenant-keeping that depends on Israel's faithfulness (Neh 9:33); human agreements (Luke 22:5 συνέθεντο); Nehemiah's pledge (ʾămānâ), which the record keeps apart from God's covenant (unit U0524).
+5. **Belongs to**: U0013 (g01-013. Covenant) [disputed: g07.E02 with g02.E014].
+6. **Contains**: U0023 (g01-023. YHWH remembers his covenant) [agreed]; U0159 (g02.E046 Exile and return) [recorded: g07.E02]; U0394 (g04.72 Confession and prayer heard) [recorded: g07.E02]; U0408 (G05-020. The new and everlasting covenant) [disputed: g07.E02 with G05-020].
+7. **Books**: Nehemiah, Luke
+8. **Merged records**: Neh.concept.3 (g07.E02); Luke.P3.concept.11 (g07.E02).
+9. **Open disagreements**:
    - g07's own open question: whether the new covenant of Luke 22:20 (with its disputed attestation, Luke.P3.H-11) is the same concept as the covenant kept with the fathers, or a narrower or distinct concept. For one: Luke's record joins them under one name and one word (διαθήκη) and sets both as God's binding promise. For distinct: the covenant of 22:20 is called new (καινή), taking up Jer 38:31 LXX, against the covenant with Abraham.
    - g07's reference to its open question on God's remembering (see unit U0518).
    - With U0013 (g01-013. Covenant), for g02.E014: g07 judged own narrower (Neh 1:5; 9:32 quote Deut 7:9 שֹׁמֵר הַבְּרִית וְהַחֶסֶד, which g02.E014 includes as YHWH's keeping of his covenant with Israel, one side of a covenant made, kept, transgressed and renewed; doubt: g07.E02 also holds the oath to Abraham, Neh 9:8; Luke 1:72-73, which g02.E014 excludes, and Luke's new covenant; the overlap is in the Deuteronomy formula only). g02 judged same idea (Neh 1:5 is Deut 7:9, which g07.E02 names as its ground; own entry: YHWH keeps the covenant with steadfast love, Deut 7:9, 12; doubt: g07.E02 also holds the new covenant and the oath to Abraham, and g07 may judge own entry narrower).
    - With U0013, for g01-013: g07 judged own narrower (the covenant God keeps and remembers here is the covenant with Abraham to give the land to his seed, Neh 9:8; Luke 1:72-73, which g01-013 includes, Gen 15:18; 17; g01-013 is covenant as such; doubt: g01-013 also holds covenants between men). g01 made no judgement of the pair.
    - With U0014 (g01-014. The promise to the fathers: land, offspring and blessing, given by covenant and sworn by oath), for g06.35 (The covenant with the fathers): g07 judged same idea (1 Chr 16:15-18 = Ps 105:8-11 and Luke 1:72-73 name the same covenant with Abraham, sworn by oath, remembered; Neh 9:8 names it with the gift of Canaan, as 1 Chr 16:18 does; doubt: in 1 Chr 16:15 the people are told to remember the covenant, here God keeps and remembers it; g07.E02 also holds Deut 7:9 and Luke 22:20, which g06.35 does not). g06 judged related but distinct (Neh 9:7-8 and 1 Chr 16:15-18; doubt: g07.E02 is God who keeps covenant and steadfast love, with the covenant with Abraham as one case; g06.35 is the covenant with the fathers).
-   - With U0408 (G05-020. The new and everlasting covenant): g07 judged related but distinct (Luke 22:20 ἡ καινὴ διαθήκη takes up Jer 31:31, the covenant "not like the covenant I made with their fathers", 31:32, while g07.E02 holds the covenant kept with the fathers; doubt: the Luke record joined Luke 22:20 to the covenant with the fathers and g07.E02 keeps the question open; on this reading the Luke 22:20 element belongs with G05-020 and the rest does not; Luke 22:20 is textually disputed, Luke.P3.H-11). g05 judged own narrower (Luke 22:20 stands within g07.E02 beside the covenant remembered, Luke 1:72; Neh 1:5; the new covenant is the term of Jer 31:31; doubt: g07.E02 keeps open whether the covenant remembered and the new covenant are one concept).
+   - With U0408 (G05-020. The new and everlasting covenant): g07 judged related but distinct (Luke 22:20 ἡ καινὴ διαθήκη takes up Jer 31:31, the covenant "Not according to the covenant that I made with their fathers" (KJV), 31:32, while g07.E02 holds the covenant kept with the fathers; doubt: the Luke record joined Luke 22:20 to the covenant with the fathers and g07.E02 keeps the question open; on this reading the Luke 22:20 element belongs with G05-020 and the rest does not; Luke 22:20 is textually disputed, Luke.P3.H-11). g05 judged own narrower (Luke 22:20 stands within g07.E02 beside the covenant remembered, Luke 1:72; Neh 1:5; the new covenant is the term of Jer 31:31; doubt: g07.E02 keeps open whether the covenant remembered and the new covenant are one concept).
+   - With U0013, for g07.E02 and G05-012 (The covenant): g05 judged own broader (YHWH's keeping and remembering of his covenant with the fathers: 2 Kgs 13:23 and Neh 1:5; 9:32 שֹׁמֵר הַבְּרִית וָחֶסֶד, the words of Deut 7:9 and of Solomon's prayer, 1 Kgs 8:23; doubt: g07.E02 also holds Luke's covenant remembered, 1:72, and the new covenant in Jesus' blood, 22:20, which in g05's entries is G05-020, and it keeps open whether these are one concept). g07 made no judgement of the pair: judged by that member only.
+   - With U0013, for g07.E02 and g04.45 (The covenant): g04 judged own broader (Neh 1:5 שֹׁמֵר הַבְּרִית וָחֶסֶד לְאֹהֲבָיו; Isa 54:10; 55:3: God keeping his covenant and steadfast love is one aspect of g04.45; doubt: g07.E02 is God's faithfulness to the covenant, confessed in prayer and in Luke's songs, and the covenant's forms in Isaiah are wider). g07 made no judgement of the pair: judged by that member only.
 
 ### U0520. Prayer to God who hears and gives
 
-1. **Name.** Prayer (tᵉp̄illâ; προσευχή, προσεύχομαι, δέησις, αἰτέω) to God, who hears and gives.
-2. **Description.** God's servants pray and ask, and God attends to their prayer and gives what is asked according to his will, so that prayer stands at the turning points of his people's life and is made always, for all, in every place (Neh 1:6, 11; 9:27-28; Jas 1:5-6; 5:13-18; Luke 11:1-13; 18:1-8; 1 John 3:22; 5:14-16; Mark 11:24-25; Acts 1:14; 1 Tim 2:1, 8).
-3. **Original terms.** תְּפִלָּה, tᵉp̄illâ, "prayer"; הִתְפַּלֵּל, hiṯpallēl, "pray"; אָזְנְךָ־קַשֶּׁבֶת, ʾoznᵉḵā-qaššeḇeṯ, "your ear attentive"; שָׁמַע, šāmaʿ, "hear" (מִשָּׁמַיִם תִּשְׁמָע, miššāmayim tišmāʿ, "from heaven you hear", Neh 9:27); προσεύχομαι, proseuchomai, "pray"; προσευχή, proseuchē, "prayer"; δέομαι, deomai, δέησις, deēsis, "ask, petition"; αἰτέω, aiteō, "ask"; αἴτημα, aitēma, "request"; ἀκούω, akouō, of God, "hear and grant"; κατὰ τὸ θέλημα αὐτοῦ, kata to thelēma autou, "according to his will" (1 John 5:14); ἐν πίστει, en pistei, "in faith"; ἔντευξις, enteuxis, "intercession"; εὐχαριστία, eucharistia, "thanksgiving"; οἶκος προσευχῆς, oikos proseuchēs, "house of prayer"; προσκαρτεροῦντες ὁμοθυμαδὸν τῇ προσευχῇ, proskarterountes homothymadon tē proseuchē, "continuing with one mind in prayer".
-4. **Includes and excludes.** Includes: Nehemiah's prayers and the prayer of Neh 9, which recalls that God heard from heaven (1 Kgs 8), and prayer joined to action (Neh 2:4-5; 4:3); asking God, who gives simply, in undivided trust, and not having because not asking or asking wrongly (Jas 1:5-8; 4:2-3); prayer in every condition and the righteous man's prayer shown in Elijah (Jas 5:13-18); Jesus at prayer at the decisive moments of his life, the prayer he taught, persistence because the Father gives the Holy Spirit to those who ask, watching and praying (Luke 3:21; 6:12; 11:1-13; 18:1-8; 21:36; 22:40-46; Mark 1:35; 14:32-39); receiving what is asked because his commands are kept, being heard when asking according to his will, and asking life for a brother who sins not unto death (1 John 3:22; 5:14-16); prayer believing and forgiving (Mark 11:24-25); the house of prayer for all nations (Mark 11:17; Luke 19:46); the church continuing together in prayer before each new act of God, with his answers (Acts 1:14; 2:42; 4:24-31; 12:5; 13:3); prayers, intercessions and thanksgivings for all people and for kings, prayer in every place, the widow's prayer night and day, thanksgiving over food (1 Tim 2:1-8; 4:4-5; 5:5). Excludes: prayer as a substitute for action or as technique; asking for pleasures (Jas 4:3); prayer outside his will; prayer as display (Mark 12:40; Luke 20:47) and the Pharisee's prayer (Luke 18:11); prayer told only as the setting of a vision (Acts 10:9; 22:17), except as the same practice. g08 records praying in the Holy Spirit (g08.E39, unit U0625) as related and not merged: it names the manner of prayer, not its being heard.
-5. **Belongs to.** None.
-6. **Contains.** U0432 (G05-075. "Hear in heaven and forgive": prayer toward this place), agreed by g07.E08 and G05-075; for g11.074, g05 and g11 agreed the pair related but distinct (1 Kgs 8:30, 41-43 against Mark 11:17 and 1 Tim 2:8: 1 Kings ties prayer to the house, 1 Timothy frees it to every place). Recorded by g07.E08: U0521 (g07.E09. The prayer of faith).
-7. **Books.** Nehemiah, James, Luke, 1 John, Mark, Acts, 1 Timothy.
-8. **Merged records.** Neh.concept.7 (g07.E08); Jas.P3.concept.5 (g07.E08); Luke.P3.concept.30 (g07.E08); 1John.P3.concept.29 (g08.E67); Mark.P3.concept.prayer (g11.074); Acts.P3.concept.30 (g11.074); 1Tim.con.17 (g11.074).
-9. **Open disagreements.**
+1. **Name**: Prayer (tᵉp̄illâ; προσευχή, προσεύχομαι, δέησις, αἰτέω) to God, who hears and gives.
+2. **Description**: God's servants pray and ask, and God attends to their prayer and gives to those who ask in faith and according to his will, so that prayer stands at the turning points of his people's life and is made always, for all, in every place (Neh 1:6, 11; 9:27-28; Jas 1:5-6; 5:13-18; Luke 11:1-13; 18:1-8; 1 John 3:22; 5:14-16; Mark 11:24-25; Acts 1:14; 1 Tim 2:1, 8).
+3. **Original terms**: תְּפִלָּה, tᵉp̄illâ, "prayer"; הִתְפַּלֵּל, hiṯpallēl, "pray"; אָזְנְךָ־קַשֶּׁבֶת, ʾoznᵉḵā-qaššeḇeṯ, "your ear attentive"; שָׁמַע, šāmaʿ, "hear" (מִשָּׁמַיִם תִּשְׁמָע, miššāmayim tišmāʿ, "from heaven you hear", Neh 9:27); προσεύχομαι, proseuchomai, "pray"; προσευχή, proseuchē, "prayer"; δέομαι, deomai, δέησις, deēsis, "ask, petition"; αἰτέω, aiteō, "ask"; αἴτημα, aitēma, "request"; ἀκούω, akouō, of God, "hear and grant"; κατὰ τὸ θέλημα αὐτοῦ, kata to thelēma autou, "according to his will" (1 John 5:14); ἐν πίστει, en pistei, "in faith"; ἔντευξις, enteuxis, "intercession"; εὐχαριστία, eucharistia, "thanksgiving"; οἶκος προσευχῆς, oikos proseuchēs, "house of prayer"; προσκαρτεροῦντες ὁμοθυμαδὸν τῇ προσευχῇ, proskarterountes homothymadon tē proseuchē, "continuing with one mind in prayer".
+4. **Includes and excludes**: Includes: Nehemiah's prayers and the prayer of Neh 9, which recalls that God heard from heaven (1 Kgs 8), and prayer joined to action (Neh 2:4-5; 4:3); asking God, who gives simply, in undivided trust, and not having because not asking or asking wrongly (Jas 1:5-8; 4:2-3); prayer in every condition and the righteous man's prayer shown in Elijah (Jas 5:13-18); Jesus at prayer at the decisive moments of his life, the prayer he taught, persistence because the Father gives the Holy Spirit to those who ask, watching and praying (Luke 3:21; 6:12; 11:1-13; 18:1-8; 21:36; 22:40-46; Mark 1:35; 14:32-39); receiving what is asked because his commands are kept, being heard when asking according to his will, and asking life for a brother who sins not unto death (1 John 3:22; 5:14-16); prayer believing and forgiving (Mark 11:24-25); the house of prayer for all nations (Mark 11:17; Luke 19:46); the church continuing together in prayer before each new act of God, with his answers (Acts 1:14; 2:42; 4:24-31; 12:5; 13:3); prayers, intercessions and thanksgivings for all people and for kings, prayer in every place, the widow's prayer night and day, thanksgiving over food (1 Tim 2:1-8; 4:4-5; 5:5). Excludes: prayer as a substitute for action or as technique; asking for pleasures (Jas 4:3); prayer outside his will; prayer as display (Mark 12:40; Luke 20:47) and the Pharisee's prayer (Luke 18:11); prayer told only as the setting of a vision (Acts 10:9; 22:17), except as the same practice. g08 records praying in the Holy Spirit (g08.E39, unit U0625) as related and not merged: it names the manner of prayer, not its being heard.
+5. **Belongs to**: None.
+6. **Contains**: U0186 (g02.E086 The cry to YHWH) [disputed: g07.E08 with g02.E086; g07.E08 with g03 40]; U0432 (G05-075. "Hear in heaven and forgive": prayer toward this place) [agreed]; U0521 (g07.E09 The prayer of faith) [disputed: g07.E08]; U0726 (g09 21. Thanksgiving to God and unceasing prayer for one another) [disputed: g11.074 with g09 21].
+7. **Books**: Nehemiah, James, Luke, 1 John, Mark, Acts, 1 Timothy
+8. **Merged records**: Neh.concept.7 (g07.E08); Jas.P3.concept.5 (g07.E08); Luke.P3.concept.30 (g07.E08); 1John.P3.concept.29 (g08.E67); Mark.P3.concept.prayer (g11.074); Acts.P3.concept.30 (g11.074); 1Tim.con.17 (g11.074).
+9. **Open disagreements**:
    - g07's own open question: whether James's asking in faith (Jas.P3.concept.5) is better held as a narrower concept (asking in faith, against the double-souled) beneath a general concept of prayer, rather than merged into it. For merging: the three records speak of one act, asking God who hears and gives, and Luke 11:9-13 and Jas 1:5 join asking and God's giving in the same terms (αἰτέω; δίδωμι). For keeping it narrower: the James record makes undivided faith the point (Jas 1:6-8). g07 merged it, stating the faith in the description.
    - g11's own question: whether prayer is a concept, an idea the authors connect, or a practice the text often names; each analyst compiled it as a concept the book returns to.
    - With U0726 (21. Thanksgiving to God and unceasing prayer for one another), for g10's E86 (Prayer for one another, with thanksgiving, and God's answer): g07 judged same idea, for g07.E08 (Phil 4:6; Col 4:2 name prayer to God who answers, in every condition and persevering, as Jas 5:13; Luke 18:1; 21:36; doubt: E86 centres prayer for one another between apostle and church, with thanksgiving, and may be judged narrower). g10 judged related but distinct (g07.E08 is prayer and God's hearing as a whole, E86 the mutual prayer of apostle and church and God's answer with his peace; doubt: Jas 5:16 εὔχεσθε ὑπὲρ ἀλλήλων is mutual prayer as in E86, and g07.E08 may be judged broader). g11 judged same idea, for g11.074 (1 Tim 2:1; Mark 14:38; Acts 12:5 against Col 4:2; Phil 4:6; doubt: none material). g10 judged related but distinct (both are the church's persevering prayer with thanksgiving, with the same verb προσκαρτερέω, Acts 1:14; Col 4:2; but g11.074 is prayer as a whole, including Jesus' own; doubt: g11.074 may be judged broader than E86).
    - With U0726, for g09's entry 21: g11 judged same idea, for g11.074 (1 Thess 5:17 ἀδιαλείπτως προσεύχεσθε and 1 Tim 2:1; 5:5, joined to thanksgiving in both; doubt: none material). g09 judged own narrower (g11.074 is prayer in all its forms; g09's entry is the thanksgiving and prayer of the apostles and the church for one another, 1 Thess 5:17, 25).
    - With U0186 (g02.E086. The cry to YHWH), for g02.E086: g07 judged own broader (Neh 9:27-28 retells the cycle of Judges, Judg 3:9, 15, which is g02.E086; g07.E08 holds that cry within prayer that God hears; doubt: g02.E086 includes the cry refused, Judg 10:13-14, and the absent cry, 13:1). g02 judged related but distinct (Neh 9:27 stands within prayer to God who hears; g02's entry is the cry in oppression in Judges).
    - With U0186, for g03's entry 40 (crying to YHWH from distress, and his hearing): g07 judged own broader (Jonah 2:3 קָרָאתִי מִצָּרָה לִי אֶל־יְהוָה וַיַּעֲנֵנִי is the cry from distress that God hears, as Neh 9:27; it is a form of the prayer of g07.E08). g03 judged related but distinct (prayer heard in both, Neh 1:4-11; Luke 11:9-13; Jonah 2:2; but g07.E08 is prayer in general, g03's entry the cry from mortal danger).
+   - With U0432 (G05-075. "Hear in heaven and forgive": prayer toward this place): the relation is agreed between g07.E08 and G05-075. For g11.074, g05 and g11 both judged the pair related but distinct (1 Kgs 8:30, 41-43 against Mark 11:17 and 1 Tim 2:8: 1 Kings ties prayer to the house, 1 Timothy frees it to every place).
+   - With U0521 (g07.E09. The prayer of faith): g07.E08 records g07.E09 in its Contains. g08 judged g08.E67 and g07.E09 related but distinct (1 John 5:16 αἰτήσει, καὶ δώσει αὐτῷ ζωήν, of a brother's sin not unto death, and Jas 5:15-16 ἡ εὐχὴ τῆς πίστεως σώσει τὸν κάμνοντα ... εὔχεσθε ὑπὲρ ἀλλήλων: prayer for another that brings life or forgiveness, which James joins to sickness and the elders' anointing; doubt: a reader could merge the two on prayer for a sinning brother). g11 judged g11.074 and g07.E09 related but distinct (faith and forgiveness joined to prayer in both, Jas 5:15; Mark 11:24-25; 9:29, but g07.E09 is the elders' prayer over the sick; doubt: could be judged own broader). g07 made no judgement of either pair.
 
 ### U0521. The prayer of faith
 
-1. **Name.** The prayer of faith (ἡ εὐχὴ τῆς πίστεως, Jas 5:15).
-2. **Description.** The prayer of the elders over the sick, with anointing in the name of the Lord, which the Lord answers by raising the sick, joined to forgiveness, mutual confession and prayer for healing (Jas 5:14-16).
-3. **Original terms.** ἡ εὐχὴ τῆς πίστεως, hē euchē tēs pisteōs, "the prayer of faith"; ἀλείψαντες ... ἐλαίῳ ἐν τῷ ὀνόματι τοῦ κυρίου, aleipsantes ... elaiō en tō onomati tou kyriou, "anointing with oil in the name of the Lord"; ἐξομολογέομαι, exomologeomai, "confess"; δέησις δικαίου, deēsis dikaiou, "a righteous man's prayer".
-4. **Includes and excludes.** Includes: the Lord raising the sick, the forgiveness of sins, confession and prayer for one another, the power of a righteous man's prayer (Elijah). Excludes: healing apart from the Lord who raises; anointing as a means in itself.
-5. **Belongs to.** Recorded by g07.E09: U0520 (g07.E08. Prayer to God who hears and gives), as Jas.P3.concept.6 records it, "belongs to asking in faith".
-6. **Contains.** None.
-7. **Books.** James.
-8. **Merged records.** Jas.P3.concept.6 (g07.E09).
-9. **Open disagreements.**
+1. **Name**: The prayer of faith (ἡ εὐχὴ τῆς πίστεως, Jas 5:15).
+2. **Description**: The prayer of the elders over the sick, with anointing in the name of the Lord, which the Lord answers by raising the sick, joined to forgiveness, mutual confession and prayer for healing (Jas 5:14-16).
+3. **Original terms**: ἡ εὐχὴ τῆς πίστεως, hē euchē tēs pisteōs, "the prayer of faith"; ἀλείψαντες ... ἐλαίῳ ἐν τῷ ὀνόματι τοῦ κυρίου, aleipsantes ... elaiō en tō onomati tou kyriou, "anointing with oil in the name of the Lord"; ἐξομολογέομαι, exomologeomai, "confess"; δέησις δικαίου, deēsis dikaiou, "a righteous man's prayer".
+4. **Includes and excludes**: Includes: the Lord raising the sick, the forgiveness of sins, confession and prayer for one another, the power of a righteous man's prayer (Elijah). Excludes: healing apart from the Lord who raises; anointing as a means in itself.
+5. **Belongs to**: U0520 (g07.E08 Prayer to God who hears and gives) [disputed: g07.E09].
+6. **Contains**: None.
+7. **Books**: James
+8. **Merged records**: Jas.P3.concept.6 (g07.E09).
+9. **Open disagreements**:
    - g07's own open question: whether this concept also belongs to faith that saves (g07.E60, unit U0551): Jas 5:15 σώσει with ἡ εὐχὴ τῆς πίστεως stands beside Luke 8:48-50 (ἡ πίστις σου σέσωκέν σε; πίστευσον, καὶ σωθήσεται) and Luke 5:20-24 (forgiveness with healing). The James record places it only under asking in faith; g07 left it to the joint merge.
+   - With U0520 (g07.E08. Prayer to God who hears and gives): g07.E09 records itself beneath g07.E08, as Jas.P3.concept.6 records it, "belongs to asking in faith". g08 judged g08.E67 (Prayer heard) and g07.E09 related but distinct, and g11 judged g11.074 (Prayer) and g07.E09 related but distinct (both in that unit); g07 made no judgement of either pair. The support of each is given under U0520.
 
 ### U0522. The mercy of God, and mercy shown
 
-1. **Name.** The mercy of God and mercy shown: the God of forgivenesses, gracious and merciful (raḥămîm; ἔλεος, οἰκτίρμων).
-2. **Description.** God, whose name is gracious and merciful, does not forsake or make an end of his rebellious people but delivers them in his great compassion, shows his mercy to those who fear him from generation to generation, and commands his children to be merciful as he is (Neh 9:17, 19, 27, 31; Luke 1:50, 54, 72, 78; 6:36; 10:37).
-3. **Original terms.** אֱלוֹהַּ סְלִיחוֹת, ʾĕlôah sᵉlîḥôṯ, "God of forgivenesses"; חַנּוּן וְרַחוּם, ḥannûn wᵉraḥûm, "gracious and merciful"; רַחֲמִים רַבִּים, raḥămîm rabbîm, "great compassion"; לֹא עֲזַבְתָּם, lōʾ ʿăzaḇtām, "you did not forsake them"; חֶסֶד, ḥeseḏ, "steadfast love" (13:22); ἔλεος, eleos, "mercy"; ἐλεέω, eleeō, "have mercy"; σπλάγχνα ἐλέους, splanchna eleous, "heart of mercy"; σπλαγχνίζομαι, splanchnizomai, "be moved with compassion"; οἰκτίρμων, oiktirmōn, "merciful"; ἱλάσκομαι, hilaskomai, "be propitious".
-4. **Includes and excludes.** Includes: the name proclaimed at Sinai (Exod 34:6) confessed at each turn of Israel's rebellion (Neh 9); Nehemiah's plea for pity according to God's steadfast love (13:22); the mercy of the two songs of Luke 1; the cries "have mercy" answered by Jesus (Luke 17:13; 18:38-39); the compassion of Jesus, the Samaritan and the father (7:13; 10:33; 15:20); the command to be merciful as the Father (6:36) and to do mercy (10:37); the tax-collector's prayer (18:13). Excludes: indifference to sin (Neh 9:27, 30: God gave them into enemies' hands); mercy earned by return; pity without action.
-5. **Belongs to.** None.
-6. **Contains.** U0052 (g01-053. The name proclaimed: compassionate and gracious, slow to anger, great in steadfast love, forgiving and not clearing the guilty), agreed by g07.E12 and g01-053; the other entries of that unit judged the pair otherwise (see Open disagreements). U0847 (g11.028. The compassion of Jesus), agreed.
-7. **Books.** Nehemiah, Luke.
-8. **Merged records.** Neh.concept.12 (g07.E12); Luke.P3.concept.13 (g07.E12).
-9. **Open disagreements.**
+1. **Name**: The mercy of God and mercy shown: the God of forgivenesses, gracious and merciful (raḥămîm; ἔλεος, οἰκτίρμων).
+2. **Description**: God, whose name is gracious and merciful, does not forsake or make an end of his rebellious people but delivers them in his great compassion, shows his mercy to those who fear him from generation to generation, and commands his children to be merciful as he is (Neh 9:17, 19, 27, 31; Luke 1:50, 54, 72, 78; 6:36; 10:37).
+3. **Original terms**: אֱלוֹהַּ סְלִיחוֹת, ʾĕlôah sᵉlîḥôṯ, "God of forgivenesses"; חַנּוּן וְרַחוּם, ḥannûn wᵉraḥûm, "gracious and merciful"; רַחֲמִים רַבִּים, raḥămîm rabbîm, "great compassion"; לֹא עֲזַבְתָּם, lōʾ ʿăzaḇtām, "you did not forsake them"; חֶסֶד, ḥeseḏ, "steadfast love" (13:22); ἔλεος, eleos, "mercy"; ἐλεέω, eleeō, "have mercy"; σπλάγχνα ἐλέους, splanchna eleous, "heart of mercy"; σπλαγχνίζομαι, splanchnizomai, "be moved with compassion"; οἰκτίρμων, oiktirmōn, "merciful"; ἱλάσκομαι, hilaskomai, "be propitious".
+4. **Includes and excludes**: Includes: the name proclaimed at Sinai (Exod 34:6) confessed at each turn of Israel's rebellion (Neh 9); Nehemiah's plea for pity according to God's steadfast love (13:22); the mercy of the two songs of Luke 1; the cries "have mercy" answered by Jesus (Luke 17:13; 18:38-39); the compassion of Jesus, the Samaritan and the father (7:13; 10:33; 15:20); the command to be merciful as the Father (6:36) and to do mercy (10:37); the tax-collector's prayer (18:13). Excludes: indifference to sin (Neh 9:27, 30: God gave them into enemies' hands); mercy earned by return; pity without action.
+5. **Belongs to**: None.
+6. **Contains**: U0052 (g01-053. The name proclaimed: compassionate and gracious, slow to anger, great in steadfast love, forgiving and not clearing the guilty) [agreed]; U0185 (g02.E085 YHWH relents in compassion over his people's distress; entreated for the land) [disputed: g07.E12 with g02.E085]; U0279 (g03 33.3. YHWH's compassion withdrawn and restored) [disputed: g07.E12 with G05-043]; U0418 (G05-042. YHWH's steadfast love (hesed) that does not end) [disputed: g07.E12 with G05-042]; U0655 (g08.E81 Mercy received and shown (ἔλεος)) [disputed: g07.E12 with g08.E81]; U0847 (g11.028 The compassion of Jesus) [agreed].
+7. **Books**: Nehemiah, Luke
+8. **Merged records**: Neh.concept.12 (g07.E12); Luke.P3.concept.13 (g07.E12).
+9. **Open disagreements**:
    - g07's own open questions: (a) whether the Lord "full of compassion and merciful" of Jas 5:11 (Exod 34:6, within Jas.P3.concept.12 and .31) and the mercy over judgement of Jas 2:13 (within Jas.P3.concept.19, now g07.E41, unit U0217) belong to this concept; the James records place them elsewhere. (b) Whether Neh 9:17 "God of forgivenesses" belongs rather to forgiveness of sins (g07.E63, unit U0554); the Nehemiah record makes mercy its centre, and the Greek of 9:17 reads otherwise (Neh.ho.5).
    - With U0052, for g03's entry 33 (YHWH's name: gracious and compassionate, slow to anger, great in loyalty, relenting of evil): g07 judged own broader (Jonah 4:2 is the confession of Neh 9:17, 31, Exod 34:6, in both books joined to God's not making an end, Neh 9:31; Jonah 4:11; g07.E12 holds it with mercy shown by men, Luke 6:36; doubt: g03's entry is YHWH's character as named, including relenting of evil, and g07.E12 is wider). g03 judged same idea (Neh 9:17, 31 and Jonah 4:2: the name confessed and shown in act toward the undeserving; doubt: g07.E12 also holds mercy shown by God's children, Luke 6:36, which g03's entry does not).
    - With U0052, for g04.01 (The name YHWH proclaimed: gracious and compassionate, slow to anger, and by no means clearing the guilty): g07 judged own broader (Neh 9:17 quotes Exod 34:6 as Joel 2:13 and Nah 1:3 do; g04.01 is that proclamation, the ground of God's mercy in g07.E12, which also holds mercy shown by men; doubt: g04.01 includes "by no means clearing the guilty", which g07.E12 does not count as mercy). g04 judged related but distinct (g07.E12's idea is mercy as such, God's and man's, Luke 1:50-78; 6:36, which reaches beyond the proclaimed name and does not include its other half, וְנַקֵּה לֹא יְנַקֶּה; doubt: the Nehemiah part of g07.E12 is the same idea as g04.01, and if the joint list divides g07.E12, that part belongs with g04.01 and g01-053).
@@ -1372,43 +1379,43 @@ Pass 3 concept council, last stage: writing the one list (brief `instructions/pa
 
 ### U0523. False prophecy: the prophet God did not send
 
-1. **Name.** False prophecy: the prophet God did not send (lōʾ-ʾĕlōhîm šᵉlāḥô, Neh 6:12).
-2. **Description.** Prophecy spoken for hire or for the enemies' purposes, which God did not send and which aims to make God's servant afraid and lead him into sin (Neh 6:7, 12-14).
-3. **Original terms.** לֹא־אֱלֹהִים שְׁלָחוֹ, lōʾ-ʾĕlōhîm šᵉlāḥô, "God had not sent him"; נְבוּאָה, nᵉḇûʾâ, "prophecy"; נָבִיא, nāḇîʾ, נְבִיאָה, nᵉḇîʾâ, "prophet, prophetess"; שָׂכַר, śāḵar, "hire".
-4. **Includes and excludes.** Includes: the prophets set up to proclaim (6:7), Shemaiah hired (6:12-13), Noadiah and the rest (6:14), discerned by their fruit. Excludes: all prophecy in the period; the true testimony of the Spirit by the prophets (9:30).
-5. **Belongs to.** U0336 (g04.21. True and false prophecy), agreed by g07.E15 and g04.21; G05-032 of that unit judged the pair otherwise (see Open disagreements).
-6. **Contains.** None.
-7. **Books.** Nehemiah.
-8. **Merged records.** Neh.concept.16 (g07.E15).
-9. **Open disagreements.**
+1. **Name**: False prophecy: the prophet God did not send (lōʾ-ʾĕlōhîm šᵉlāḥô, Neh 6:12).
+2. **Description**: Prophecy spoken for hire or for the enemies' purposes, which God did not send and which aims to make God's servant afraid and lead him into sin (Neh 6:7, 12-14).
+3. **Original terms**: לֹא־אֱלֹהִים שְׁלָחוֹ, lōʾ-ʾĕlōhîm šᵉlāḥô, "God had not sent him"; נְבוּאָה, nᵉḇûʾâ, "prophecy"; נָבִיא, nāḇîʾ, נְבִיאָה, nᵉḇîʾâ, "prophet, prophetess"; שָׂכַר, śāḵar, "hire".
+4. **Includes and excludes**: Includes: the prophets set up to proclaim (6:7), Shemaiah hired (6:12-13), Noadiah and the rest (6:14), discerned by their fruit. Excludes: all prophecy in the period; the true testimony of the Spirit by the prophets (9:30).
+5. **Belongs to**: U0336 (g04.21 True and false prophecy) [agreed].
+6. **Contains**: None.
+7. **Books**: Nehemiah
+8. **Merged records**: Neh.concept.16 (g07.E15).
+9. **Open disagreements**:
    - With U0336, for G05-032 (Prophets YHWH sent and prophets he did not send): g07 judged same idea (Neh 6:12 is the judgement of Jer 28:15 and 23:21: a prophet who speaks without being sent by God, known and named as such; doubt: G05-032 also contains the true prophet who stands in YHWH's council, which g07.E15 excludes, and g05 may judge own the narrower). g05 judged own broader (the prophet God did not send, in the same verb, Neh 6:12; Jer 23:21; 14:14; doubt: g07.E15's false prophecy is hired against Nehemiah, G05-032's false prophets speak peace to the people; G05-032 also holds the true prophet).
-   - With U0612 (g08.E26. The ungodly (ἀσεβεῖς)): g07 judged related but distinct (2 Pet 2:1 names the false prophets in Israel as the type of false teachers, driven by greed, 2:3, as Shemaiah is hired, Neh 6:12; but g09's entry is false teachers within the church). g09 judged same idea (false speakers for hire whom God did not send, 2 Pet 2:3; 2 Cor 11:13 against Neh 6:12; doubt: g07.E15 rests on one episode, Neh 6:7-14, and may be judged too narrow for same idea, and the relation set as own broader).
+   - With U0612 (g08.E26. The ungodly (ἀσεβεῖς)), for g09 16.1 (False prophets, false teachers and false apostles): g07 judged related but distinct (2 Pet 2:1 names the false prophets in Israel as the type of false teachers, driven by greed, 2:3, as Shemaiah is hired, Neh 6:12; but g09 16.1 is false teachers within the church). g09 judged same idea (false speakers for hire whom God did not send, 2 Pet 2:3; 2 Cor 11:13 against Neh 6:12; doubt: g07.E15 rests on one episode, Neh 6:7-14, and may be judged too narrow for same idea, and the relation set as own broader).
 
 ### U0524. The firm pledge under curse and oath to walk in God's law
 
-1. **Name.** The firm pledge (ʾămānâ) under curse and oath to walk in God's law (Neh 10:1, 30).
-2. **Description.** The written, sealed engagement of the people, entered by curse and oath, to keep the law given by Moses in particular terms, with the oath and curse used also for the release of debts and against mixed marriage (Neh 10:1, 30; 5:12-13; 13:25).
-3. **Original terms.** אֲמָנָה, ʾămānâ, "firm pledge"; בָּאִים בְּאָלָה וּבִשְׁבוּעָה, bāʾîm bᵉʾālâ ûḇišḇûʿâ, "entering into a curse and an oath"; לָלֶכֶת בְּתוֹרַת הָאֱלֹהִים, lāleḵeṯ bᵉṯôraṯ hāʾĕlōhîm, "to walk in God's law"; הִשְׁבִּיעַ, hišbîaʿ, "make swear".
-4. **Includes and excludes.** Includes: the terms of Neh 10:31-40 (marriage, sabbath, seventh year, the house of God) and their breaches in 13:4-31. Excludes: God's covenant itself (בְּרִית is kept for God's covenant, Neh 9:8, 32); a pledge that secures obedience (Neh 13 records its breach).
-5. **Belongs to.** None.
-6. **Contains.** Recorded by g07.E16: U0525 (g07.E17. Not forsaking the house of God); U0114 (g01-115. The Sabbath and the seventh), for g07.E18 (The sabbath commanded by God, and its keeping), as Nehemiah's records place it.
-7. **Books.** Nehemiah.
-8. **Merged records.** Neh.concept.18 (g07.E16).
-9. **Open disagreements.**
+1. **Name**: The firm pledge (ʾămānâ) under curse and oath to walk in God's law (Neh 10:1, 30).
+2. **Description**: The written, sealed engagement of the people, entered by curse and oath, to keep the law given by Moses in particular terms, with the oath and curse used also for the release of debts and against mixed marriage (Neh 10:1, 30; 5:12-13; 13:25).
+3. **Original terms**: אֲמָנָה, ʾămānâ, "firm pledge"; בָּאִים בְּאָלָה וּבִשְׁבוּעָה, bāʾîm bᵉʾālâ ûḇišḇûʿâ, "entering into a curse and an oath"; לָלֶכֶת בְּתוֹרַת הָאֱלֹהִים, lāleḵeṯ bᵉṯôraṯ hāʾĕlōhîm, "to walk in God's law"; הִשְׁבִּיעַ, hišbîaʿ, "make swear".
+4. **Includes and excludes**: Includes: the terms of Neh 10:31-40 (marriage, sabbath, seventh year, the house of God) and their breaches in 13:4-31. Excludes: God's covenant itself (בְּרִית is kept for God's covenant, Neh 9:8, 32); a pledge that secures obedience (Neh 13 records its breach).
+5. **Belongs to**: U0013 (g01-013. Covenant) [one member: g07.E16 with G05-012]; U0515 (g06.105 Confession and the covenant of obedience) [disputed: g07.E16 with g06.105].
+6. **Contains**: U0114 (g01-115. The Sabbath and the seventh) [recorded: g07.E16]; U0525 (g07.E17 Not forsaking the house of God) [recorded: g07.E16].
+7. **Books**: Nehemiah
+8. **Merged records**: Neh.concept.18 (g07.E16).
+9. **Open disagreements**:
    - With U0515 (g06.105. Confession and the covenant of obedience): g07 judged related but distinct (Ezra 10:3, 5 follows confession, as Neh 10:1 follows the confession of Neh 9, and the people bind themselves by oath to do the law; but g06.105 is centred on confession that turns into covenant, g07.E16 on the written pledge under curse and oath and its terms; doubt: the structure, including the matter of foreign wives, is the same in Ezra 9-10 and Neh 9-10, and the binding half of g06.105 could be judged the same idea as g07.E16; Ezra calls it בְּרִית, Nehemiah אֲמָנָה). g06 judged own broader (Ezra 10:3, 5: covenant and oath to do the Torah after confession, the second part of g06.105; doubt: E16 excludes God's covenant, Nehemiah keeping berit for it, while Ezra calls the people's pledge berit; E16 also notes the pledge's breach, Neh 13, which Ezra does not tell).
    - With U0013 (g01-013. Covenant), for G05-012 (The covenant): g07 judged own narrower (2 Kgs 23:3 is the people's binding to the written law, as Neh 10:30; G05-012 is the covenant as a whole, including God's covenant with the fathers and the covenants cut by king and people within it; doubt: g07.E16 excludes God's covenant because Nehemiah does not call the pledge בְּרִית, and if that exclusion is held, the relation could be related but distinct). g05 made no judgement of the pair.
 
 ### U0525. Not forsaking the house of God
 
-1. **Name.** Not forsaking the house of God (wᵉlōʾ naʿăzōḇ ʾeṯ-bêṯ ʾĕlōhênû, Neh 10:40).
-2. **Description.** The people's pledge to provide for the house of God, its worship and those who serve in it, and its breach, set against God's not forsaking his people (Neh 10:40; 13:11).
-3. **Original terms.** וְלֹא נַעֲזֹב אֶת־בֵּית אֱלֹהֵינוּ, wᵉlōʾ naʿăzōḇ ʾeṯ-bêṯ ʾĕlōhênû, "we will not forsake the house of our God"; מַדּוּעַ נֶעֱזַב בֵּית־הָאֱלֹהִים, maddûaʿ neʿĕzaḇ bêṯ-hāʾĕlōhîm, "why is the house of God forsaken?"; עָזַב, ʿāzaḇ, "forsake".
-4. **Includes and excludes.** Includes: the provision for the service (10:33; 12:44) and the pledge kept and broken (12:44-47; 13:10-13). Excludes: the building alone; a pledge kept by one generation for ever.
-5. **Belongs to.** Recorded by g07.E17: U0524 (g07.E16. The firm pledge under curse and oath to walk in God's law).
-6. **Contains.** None.
-7. **Books.** Nehemiah.
-8. **Merged records.** Neh.concept.17 (g07.E17).
-9. **Open disagreements.**
+1. **Name**: Not forsaking the house of God (wᵉlōʾ naʿăzōḇ ʾeṯ-bêṯ ʾĕlōhênû, Neh 10:40).
+2. **Description**: The people's pledge to provide for the house of God, its worship and those who serve in it, and its breach, set against God's not forsaking his people (Neh 10:40; 13:11).
+3. **Original terms**: וְלֹא נַעֲזֹב אֶת־בֵּית אֱלֹהֵינוּ, wᵉlōʾ naʿăzōḇ ʾeṯ-bêṯ ʾĕlōhênû, "we will not forsake the house of our God" (KJV); מַדּוּעַ נֶעֱזַב בֵּית־הָאֱלֹהִים, maddûaʿ neʿĕzaḇ bêṯ-hāʾĕlōhîm, "Why is the house of God forsaken?" (KJV); עָזַב, ʿāzaḇ, "forsake".
+4. **Includes and excludes**: Includes: the provision for the service (10:33; 12:44) and the pledge kept and broken (12:44-47; 13:10-13). Excludes: the building alone; a pledge kept by one generation for ever.
+5. **Belongs to**: U0040 (g01-041. Zion, the place YHWH chose for his dwelling) [one member: g07.E17 with g06.17]; U0524 (g07.E16 The firm pledge under curse and oath to walk in God's law) [recorded: g07.E17].
+6. **Contains**: None.
+7. **Books**: Nehemiah
+8. **Merged records**: Neh.concept.17 (g07.E17).
+9. **Open disagreements**:
    - g07's own open question: whether a broader concept "the house of God" joins this entry, the temple as God's house in Luke (g07.E82, unit U0569, The temple, God's house and house of prayer) and the spiritual house in 1 Peter (g07.E99, unit U0583, The spiritual house and holy priesthood, with 1 Pet 4:17 taking up the sanctuary of Ezek 9:6). No book analyst compiled such a concept, and g07 did not admit it: the three records speak of the house in different respects (the pledge to provide for it; the temple as the place of God's acts; the people as the house). g07 left it to the joint merge.
    - With U0040 (g01-041. Zion, the place YHWH chose for his dwelling), for g06.17 (The house of YHWH, built for his name): g07 judged own narrower (Neh 10:40 and 13:11 concern the house of God whose service is ordered, Neh 12:45 after David's command, the house g06.17 compiles as "served in the order he appointed"; g07.E17 is the provision for that house, one part of it; doubt: g07.E17 excludes the building alone, and g06.17's centre includes the building; whether the provision is inside g06.17 depends on how "served in the order he appointed" is read). g06 made no judgement of the pair.
 
