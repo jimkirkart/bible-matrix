@@ -49,3 +49,11 @@ Earlier notes read after my own step 1 notes were written: `pass2/work/notes.md`
     - The planned evil (8:3; 9:24-25 «מַחֲשַׁבְתּוֹ הָרָעָה אֲשֶׁר־חָשַׁב עַל־הַיְּהוּדִים») and Joseph's word to his brothers (Gen 50:20 «וְאַתֶּם חֲשַׁבְתֶּם עָלַי רָעָה אֱלֹהִים חֲשָׁבָהּ לְטֹבָה»). The expression is common, but it falls within the Joseph set (point 4). This is an observation only.
 
 18. **The order of writing.** I verified the entry for Esther in the reference of facts against the text: the book dates its events to Ahasuerus's third, seventh and twelfth years (1:3; 2:16; 3:7) and names no writer, and 9:20 does not say that Mordecai's record is the book. The entry agrees with the text. The entry has no signatures. The Pass 3 instructions direct an analyst who uses such a fact to append a signature. My brief limits my writing to this book's folder and to the queue and running log of another book. I have not written to `working-directory/facts/`. The signature I would give is recorded here and handed on (handed-on.jsonl): verified 2026-12-29, esther-analyst.
+
+## Steps 4-8 (2026-12-29, esther-analyst)
+
+19. **Links (step 4).** links.jsonl holds the list of 32 links that hold, 17 links completed with spans at both ends, the 12 removals named in point 3 (each kept as an observation), the direction correction of the two Daniel 6 links (handed on, not applied), two new links (Esth.P3.link.new.1, 1:19 to 1 Sam 15:28; Esth.P3.link.new.2, 9:27 to 1:19), ten observations, and the inbound check (Mark 6:23 held, Rev 11:10 removed, by those books' analysts; I agree). I checked the uniqueness of each Joseph-set sequence by a search of the edition. Nothing is queued on a later book.
+20. **Word senses (step 5).** 19 records. Unsettled: 2:6 antecedent (H-Esth-08); 7:4b (H-Esth-09); 8:11 (H-Esth-10); 9:31 (H-Esth-05); מִתְיַהֲדִים (H-Esth-04).
+21. **Synopses (step 6).** All 53 passages, the 15 sections and the book, appended as Pass 3 version 1. The synopses keep the text's passives and do not name an agent of the turning that the text leaves unnamed.
+22. **Corrections and handed on (step 7).** 7 corrections, two of them not applied here (the prep gloss at 3:7; the Daniel links). 11 matters handed on.
+23. **Concepts (step 8).** 15 concepts. The dropped and merged ideas are listed in the notes.

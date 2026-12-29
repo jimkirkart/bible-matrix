@@ -132,3 +132,22 @@ The book is a narrative in Hebrew prose set in Susa the citadel (שׁוּשַׁ�
 - 4:14: "from another place" and "who knows".
 - 3:7 in `prep/plain.md`: the word-for-word English line carries glosses "and it fell the lot on thirteen day of month" that have no words in the Hebrew line, which ends לְחֹדֶשׁ שְׁנֵים־עָשָׂר הוּא־חֹדֶשׁ אֲדָר. The English line is therefore longer than the Hebrew at 3:7. To check against the edition and to record as an error of the preparation, not of the text.
 - Several Masoretic ketiv forms appear unpointed in the Hebrew line (for example מומכן 1:16, באמרם 3:4, ביהודיים 4:7, היהודיים 8:1; 8:13; 9:15, עתודים 8:13, והיהודיים 9:18, הפרוזים 9:19, וקבל 9:27, אחשרש 10:1). The reading is unaffected; the qere is in the edition's notes.
+
+## Step 8. Rereading of these notes, and the concepts
+
+I reread these notes and the running log before writing `concepts.jsonl`. Each idea listed under "Ideas that may be concepts" was tested against the wording.
+
+Kept as concepts (concepts.jsonl, Esth.P3.concept.1-15): the turning about; the plan returned on the planner's head; the decree of destruction against the Jews; relief and deliverance for the Jews; mourning turned to joy; rest from enemies; the days of Purim remembered in every generation; the writing that cannot be revoked; Mordecai of Kish and Haman the Agagite; those who joined themselves to the Jews; favour at a foreign court; honour and greatness given by the king; keeping silent and speaking at such a time; Esther's people and kindred; the record written before the king.
+
+Dropped or merged:
+- "Deliverance whose source the text leaves unnamed" is merged into "relief and deliverance for the Jews". The text has one deliverance, and the absence of a named source is recorded in its exclusions and in H-Esth-01. It is not a second concept.
+- "The exaltation of the humble servant and the humbling of the proud" is dropped. The text never calls Mordecai humble. What its wording supports is honour and greatness given by the king, which is kept. The fall of Haman is in "the plan returned on the planner's head".
+- "The ancient enmity of Amalek and Israel" is renamed "Mordecai of Kish and Haman the Agagite". Esther never uses the name Amalek. The links to Exod 17:14 and Deut 25:19 were removed as observations.
+- "Fasting and its remembrance" is not a concept of its own. The fasting is in "mourning turned to joy", and the fasts of 9:31 are an unsettled matter (H-Esth-05).
+- "Favour before rulers in exile, compared with Joseph and Daniel" is kept as "favour at a foreign court". The comparison with Daniel stays an observation.
+
+Three concepts were not on the first list. They came from the wording in later steps: keeping silent and speaking (4:14; 7:4), Esther's people and kindred (2:10, 2:20; 4:8; 7:3; 8:6), and the record written before the king (2:23; 6:1-2; 10:2).
+
+## Prayer at the close of the book
+
+I prayed at the close of the book, giving thanks for the reading and asking that what is recorded here be true to the text, in the name of Jesus.
