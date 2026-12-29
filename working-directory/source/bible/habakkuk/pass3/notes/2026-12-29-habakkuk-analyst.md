@@ -190,3 +190,7 @@ Correction to my step 4 note: the links completed or corrected number ten, not n
 ## Step 6. Synopses
 
 Written to `synopses.jsonl`: 17 passages, 5 sections and the book (23). Each record keeps the Pass 2 synopsis as `previous_version`; the earlier versions are not overwritten. Each synopsis names only the concepts I compile in step 8. I rewrote sentences that put a clause before the subject (the concessive of 3:17, the causal of 2:8) so that the subject comes first.
+
+## Step 7. Corrections and matters handed on
+
+Written to `corrections.jsonl` (8) and `handed-on.jsonl` (15). The corrections are to the speaker of the woes, the addressee of the prayer's third-person passages, two claims in 3:8-19 that resolved or misread the text (the suffix of «לַהֲפִיצֵנִי»; the uncertain syntax of 3:16b), the status of two Pass 2 structures, and an inbound link from Job in the wrong direction. I left out a record on «וַיְמֹדֶד» (3:6) because the Pass 2 claim already discloses both senses; a field without error gets no record.
