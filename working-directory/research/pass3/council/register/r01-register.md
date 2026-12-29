@@ -910,3 +910,57 @@ Judges records gathered into earlier entries: Judg.P3.H03 (r01-016; its second p
 - **Books and records.** Judges: Judg.P3.H14; Judg.P3.WS07, WS08, WS09, WS18, WS17.
 - **Positions.** «פְּרָעוֹת» (5:2), «פְרָזוֹן» (5:7, 11), «זֶה סִינַי» (5:5), «וְיִצְפֹּר מֵהַר הַגִּלְעָד» (7:3) and «מְנוּחָה» (20:43) are recorded as uncertain, with the senses the text allows and the readings of Rahlfs B and A. None is the basis of a concept.
 - **What would settle it.** The word studies, with Semitic writings of the period. **Citation needed.**
+
+---
+
+## 1 Samuel
+
+1 Samuel records gathered into earlier entries: 1Sam.ho.2 (r01-016), 1Sam.ho.9 (r01-021), 1Sam.ho.10 (r01-054), 1Sam.ho.11 (r01-038), 1Sam.ho.13 (r01-110).
+
+### r01-131. The direction of links between 1 Samuel and the books whose ranges overlap it
+
+- **Books and records.** 1 Samuel: 1Sam.ho.1; links.jsonl 1Sam.L.holds (Joshua and Judges far ends), 1Sam.L.t (later books), 1Sam.L.u.1-2; facts/order-of-writing (1 Samuel: 1050 BC to open).
+- **Positions.** The analyst judged from the texts. Joshua and Judges are treated as earlier, because 1 Samuel recalls their events as past (12:8-11 names Jerubbaal, Jephthah, Sisera; 12:6, 8 Moses and Aaron). 2 Samuel, Kings, Chronicles, Jeremiah and Ps 78, 99 are treated as later, because they continue the account or name its persons and events as past (2 Sam 1:1; 1 Kgs 2:27; Jer 15:1; 7:12; Ps 78:60-72; 99:6; 1 Chr 10:13-14). Isaiah 44 and Ps 44 are undecided. 1 Sam 27:6 ("the kings of Judah to this day") shows the narrator writing after the division of the kingdom.
+- **What would settle it.** A ruling of the council on how content may fix direction where the reference of facts leaves it open, or a closed end for 1 Samuel in the reference of facts. The same general question stands at r01-017, r01-054, r01-114, r01-153 and r01-234.
+
+### r01-132. Abiathar named in Mark 2:26, and Ahimelech in 1 Sam 21
+
+- **Books and records.** 1 Samuel: 1Sam.ho.3; Mark links on 1Sam.21.5a; referents 1Sam.ref.25, 1Sam.ref.26; 1Sam.rd.10. Outside this set: Mark.P3.H-11 (Mark.2.23a>L0).
+- **Positions.** 1 Sam 21:2 names the priest Ahimelech, and Abiathar is his son (22:20; 23:6; 30:7); 1 Samuel does not make Abiathar priest at the time. Mark's «ἐπὶ Ἀβιαθὰρ ἀρχιερέως» may mean (1) "in the time of Abiathar" or (2) "in the passage about Abiathar" (compare Mark 12:26 «ἐπὶ τοῦ βάτου»); Matthew and Luke do not name the priest. Both analysts record the difference and do not harmonise.
+- **What would settle it.** The Mark analyst's and the council's reading of Mark 2:26; a ruling on how the matrix records a conflict between two texts of Scripture on a name (Mark).
+
+### r01-133. "He did not seek YHWH" (1 Chr 10:13-14) and "Saul inquired of YHWH" (1 Sam 28:6)
+
+- **Books and records.** 1 Samuel: 1Sam.ho.4; 1 Chronicles links on 1Sam.28.3a, 1Sam.31.1a; 1Sam.rd.11. Outside this set: 1Chr.handon.4.
+- **Positions.** The verbs differ («שָׁאַל» in 1 Sam 28:6; «דָּרַשׁ» in 1 Chr 10:13-14). The 1 Samuel analyst holds that they may judge different things (Chronicles weighs the whole of Saul's life and his seeking the medium) and leaves it unsettled. The 1 Chronicles analyst judges, as his own judgement and not the text's statement, that one inquiry in distress is not "seeking" in the book's sense (13:3; 15:13; 16:11; 22:19; 28:9).
+- **What would settle it.** The word study of «דָּרַשׁ» and «שָׁאַל».
+
+### r01-134. David's introduction to Saul (1 Sam 16:14-23) and Saul's question (17:55-58); Goliath's head and weapons (17:54; 21:10)
+
+- **Books and records.** 1 Samuel: 1Sam.ho.5; 1Sam.str.22; 1Sam.16.19b, 1Sam.17.55a, 1Sam.17.54a, 1Sam.21.9a.
+- **Positions.** David is Saul's armour-bearer and loved (16:21), yet Saul asks "whose son is this youth?" (17:55-58); Goliath's head goes to Jerusalem and his weapons to David's tent (17:54), yet the sword is at Nob (21:10). The text sets the accounts side by side and does not reconcile them; recorded, not harmonised. The Greek consulted lacks much of 17:12-31 and 17:55-18:5 (not examined in full).
+- **What would settle it.** The council's ruling on how double accounts are recorded.
+
+### r01-135. The numbers of 1 Sam 13:1 and 6:19
+
+- **Books and records.** 1 Samuel: 1Sam.ho.6; 1Sam.13.1a, 1Sam.6.19b; 1Sam.corr.3.
+- **Positions.** The Masoretic numbers are defective at 13:1 (Saul's age and the length of his reign) and difficult at 6:19 (seventy men, fifty thousand men). They are recorded as they stand. Acts 13:21 gives Saul forty years.
+- **What would settle it.** A text-critical ruling of the council, if the project makes one.
+
+### r01-136. Who killed Goliath: David (1 Sam 17), Elhanan (2 Sam 21:19), and Lahmi the brother of Goliath (1 Chr 20:5)
+
+- **Books and records.** 1 Samuel: 1Sam.ho.7; 1Sam.ref.22. 2 Samuel: 2Sam.ho.5; 2Sam.L.c6. Outside this set: 1Chr.handon.9 (in part: 20:5 against 2 Sam 21:19).
+- **Positions.** 1 Sam 17 names David as killing the Philistine of Gath, named Goliath in 17:4, 23; 2 Sam 21:19 «אֵת גָּלְיָת הַגִּתִּי»; 1 Chr 20:5 «אֶת־לַחְמִי אֲחִי גָּלְיָת הַגִּתִּי». All three analysts record the texts as written, without harmonising; the 1 Chronicles analyst notes that the wording of 20:5 shows the author's purpose.
+- **What would settle it.** A text-critical ruling (2 Samuel); the council's rule for recording differences in parallel accounts (1 Chronicles).
+
+### r01-137. The faithful priest of 1 Sam 2:35, and the word YHWH "said" to Eli's house (2:30)
+
+- **Books and records.** 1 Samuel: 1Sam.ho.8; 1Sam.2.35a, 1Sam.2.30a; 1Sam.rd.3. 1 Kgs 2:27, 35.
+- **Positions.** (1) Zadok's line: 1 Kgs 2:27, 35 points to it. (2) Samuel, who is also called «נֶאֱמָן» (3:20). The earlier promise of 2:30 («אָמוֹר אָמַרְתִּי») is not quoted; Exod 29:9 and Num 25:13 are possible far ends but share no wording with 2:30, and no link is made (compare r01-061, Lev 10:3).
+- **What would settle it.** The council's concept study of the priesthood and of YHWH's conditional promises.
+
+### r01-138. Ahijah and Ahimelech sons of Ahitub; Ishvi and Abinadab
+
+- **Books and records.** 1 Samuel: 1Sam.ho.12; 1Sam.ref.10, 1Sam.ref.25, 1Sam.ref.44.
+- **Positions.** Whether Ahijah son of Ahitub (14:3) and Ahimelech son of Ahitub (21:2; 22:9, 20) are one man, and whether Ishvi (14:49) and Abinadab (31:2; 1 Chr 8:33; 10:2) are one man, is not settled by the text; recorded as uncertain.
+- **What would settle it.** A referent study across Samuel and Chronicles.
