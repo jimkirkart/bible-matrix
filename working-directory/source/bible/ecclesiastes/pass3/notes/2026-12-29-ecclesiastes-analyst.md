@@ -217,3 +217,18 @@ Changes of substance from Pass 2: 4.7a (the man does ask «וּלְמִי אֲנ
 12 records in corrections.jsonl: three speaker fields (1.2a, 7.27a, 12.8a: the frame voice «אָמַר קֹהֶלֶת» against 'human (Qohelet)'); three Pass 2 structure passage lists (the enjoyment refrain to 11.7a, 11.9a, 12.1b; 'after him' to 7.13a; the question of gain to 2.1b); claims 3.14a (3:15b open), 8.9a (8:10 variant) and 9.11a ('occurrence' for «פֶּגַע», not 'chance'); a note on 2.1b (שִׁדָּה not to be fixed); the 9:2 gloss (prep, not matrix); and the check promised in the running log that 12.1b keeps the order of «עַד אֲשֶׁר לֹא» (no change needed). The 4.7a error is corrected in the synopsis itself (step 6).
 
 14 records in handed-on.jsonl (H-Eccl-01 to 14): the facts signature; the 9:2 gloss; Rom 3:10 / Eccl 7:20; Rom 8:20 «ματαιότης»; Ps 49 without direction; 7:20 and 1 Kgs 8:46; Solomon implied, not named; the one Shepherd; 7:29 and Gen 1-6; the tension of judgment seen and known; Dan 4:32; the Gilgamesh parallel (citation needed, not read); Job 28; and Wisdom 2 as background (not Scripture; nothing linked).
+
+## Step 8. Concepts compiled for the council (notes)
+
+I reread the whole of these notes, from the reference of facts to step 7, before compiling. 18 records in concepts.jsonl, Eccl.P3.concept.1-18. All of them come from the first list of candidates, and I confirmed each by reading: (1) all is breath; (2) no gain under the sun; (3) toil; (4) joy in one's portion as the gift of God, which contains the power to enjoy; (5) one event to all; (6) the fear of God, which contains the keeping of his commandments; (7) the judgment of God; (8) the work of God that man cannot find out, which contains 'what will be after him'; (9) the appointed time; (10) remembrance and forgetting; (11) wisdom and folly, which contains (13) the words of the wise; (12) man made upright, and no one righteous; (14) dust and spirit; (15) God in heaven and man on earth; (16) oppression under the sun; (17) wealth and the power to enjoy it; (18) the king and rulers. The numbers follow those already cited in earlier records (concept.4, 6, 13). Every span in the file was checked against the edition by script (0 mismatches). The quotations from other books were checked by locating each verse.
+
+Ideas left out, each with its reason:
+- «תַּחַת הַשָּׁמֶשׁ» (candidate 4) is left out as a concept. It is the setting of Qohelet's observation and is recorded as an expression (Eccl.P3.expr.3). It enters concepts 1 and 2 only as a text term.
+- Companionship (candidate 20, 4:9-12) is left out. The book states it once, and it does not return to it. I found no later text that takes up the wording «טוֹבִים הַשְּׁנַיִם מִן־הָאֶחָד» or the threefold cord. It is part of the synopsis of 4.9a, and it is not a concept.
+- The woman whose heart is snares (7:26) is left out. It is stated once. The relation to the strange woman of Proverbs is an overlapping one with no direction shown (link.r16, r17 removed). The idea belongs to Proverbs' concept, if anywhere, and the Proverbs analyst has that.
+- 'What will be after him' (part of candidate 8) is not given its own record. It is contained in concept 8 and is named there under contains.
+- The power to enjoy is not given its own record. It is contained in concepts 4 and 17.
+
+## Prayer at the close
+
+At the close of the book I prayed with thanksgiving that God's name be hallowed and His will be done, that He forgive what I have done amiss in this reading and correct by the hands of others whatever in it is not true to His word, and that the work be kept from error and serve the understanding of His word, in the name of Jesus.
