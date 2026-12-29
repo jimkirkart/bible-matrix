@@ -35,3 +35,12 @@ My reading agrees with the Pass 2 notes on most passages. I record only disagree
 13. **Agreement with Pass 2 on the large numbers.** The text gives 603,550 and 601,730, and readings of אֶלֶף as "clan" or "unit" are outside proposals that the text does not make. I add nothing.
 
 14. **Pass 2 compared 2 Tim 2:19 with Swete's Greek.** I check the far end against Rahlfs in the project library (links.jsonl). The difference, if any, is recorded there.
+
+## Numbers analyst, Pass 3 (2026-12-29), step 4: links
+
+15. The 17 links typed "formula" are retyped by reading (links.jsonl). Two of them (Num.14.17a>L0, L1) are explicit citations: Moses says «כַּאֲשֶׁר דִּבַּרְתָּ לֵאמֹר» before the words of Exod 34:6-7, and the visitation clause agrees with Exod 20:5.
+16. Five outgoing links pointed to later books (1 Chr 26:23, Deut 5:9, 2 Chr 24:20, Ezek 39:15, 1 Sam 15:6). They are removed. Four of the relations stand already as incoming links in the right direction. Deut 5:9 and 1 Sam 15:6 are queued on their books with a suggested correction.
+17. Disagreement with the Pass 2 links Num.33.50a>L0 (→ Lev 26:1, one shared noun, different laws) and Num.26.8a>L1 (→ 17:3, different nouns and referents): both removed, with reasons.
+18. The Pass 1 audit asked for Num.11.11 and Num.12.4 to be evaluated. For 11:11 a link to Exod 5:22 is added («לָמָה הֲרֵעֹתָ»). For 12:4-8 the relation to Exod 33:11 is not linked: the wording differs (פֶּה אֶל־פֶּה against פָּנִים אֶל־פָּנִים); it is recorded as an observation. The link from Heb 3:5 to 12:7 stands.
+19. Leviticus has several outgoing links to Numbers that point from the earlier text to the later (Lev.10.1a, Lev.23.4a, Lev.23.37a, Lev.24.23a, Lev.27.1a, Lev.27.26a, Lev.27.28a). Numbers adds the missing ones in the right direction and queues the reversal on Leviticus.
+20. Oracles of Balaam: links added to Gen 49:9, 49:10, 27:29 and 13:16. Balaam's blessings on Israel are made of the patriarchal blessings.
