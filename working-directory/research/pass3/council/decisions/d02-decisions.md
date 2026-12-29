@@ -470,3 +470,158 @@ The decisions are written under the brief `instructions/pass3/BRIEF-concept-coun
 **Decision and reason.** Kept open. The text supports both readings: Job and Zechariah set the adversary within YHWH's court, which supports one concept; the return of the figure and of the verb סות in 1 Chr 21:1 supports a concept of the adversary across books. What would decide it, whether the «שָׂטָן» of 1 Chr 21:1, without the article, is the figure of Job and Zechariah, is the matter handed on in 1Chr.handon.3, and it is not settled. The figure himself is also a referent, to be recorded in the register of referents whatever is decided about the concept.
 
 **Change to the list.** None now. State the two options and their support under U0095's Open disagreements in place of the present bullet, with what would settle them (1Chr.handon.3), and leave U0476 where it stands.
+
+## 34. U0096: YHWH's anointed king in the Old Testament and the Christ in the New
+
+**Question.** Whether the anointed king of David's line as the Psalms, Samuel, Isaiah, Jeremiah and Ezekiel present him, and Jesus as the Christ, son of David and king of Israel in Luke, Matthew, Mark, John and 2 Timothy, are to stand as one entry, with what the first hearers could understand recorded apart, or as a broader and a narrower entry. The writer did not divide the unit, and several pair judgements of the members turn on the same question.
+
+**Entries and records.** U0096 merges g01-097 (Ps.P3.CON03), g02.E089 (1Sam.concept.2, 2Sam.concept.3), g04.38 (Isa.P3.CON13), G05-057 (Jer.P3.concept.17, Ezek.concept.23), g07.E77 (Luke.P3.concept.20), g07.E78 (Luke.P3.concept.21), g10 E36 (Matt.P3.concept.07), g11.036 (John.P3.concept.29, Mark.P3.concept.christ) and g12.E16 (2Tim.P3.CN12). g02.E089 excludes "any anointed figure beyond David's line, which is later Scripture's disclosure", and g01-097 holds that the New Testament readings of Ps 2:7; 45:7; 110:1 are later disclosure.
+
+**Options and support.**
+- One entry. The New Testament itself says that the anointed of the Psalms and the seed promised to David are the one it names: «κατὰ τοῦ κυρίου καὶ κατὰ τοῦ χριστοῦ αὐτοῦ. συνήχθησαν γὰρ ἐπ' ἀληθείας ... ἐπὶ τὸν ἅγιον παῖδά σου Ἰησοῦν, ὃν ἔχρισας» (Acts 4:26-27, quoting Ps 2:2 «עַל־יְהוָה וְעַל־מְשִׁיחוֹ»); «ἀναστήσας Ἰησοῦν, ὡς καὶ ἐν τῷ ψαλμῷ γέγραπται τῷ δευτέρῳ· Υἱός μου εἶ σύ» (Acts 13:33, Ps 2:7); «οὐχ ἡ γραφὴ εἶπεν ὅτι ἐκ τοῦ σπέρματος Δαυίδ ... ἔρχεται ὁ χριστός;» (John 7:42); «δώσει αὐτῷ κύριος ὁ θεὸς τὸν θρόνον Δαυὶδ τοῦ πατρὸς αὐτοῦ» (Luke 1:32-33, from 2 Sam 7:12-13).
+- Two entries, broader and narrower. What the first hearers of the Psalms and Samuel could understand was the king of David's line installed by YHWH; the identification with Jesus is the New Testament's.
+
+**Decision and reason.** One entry. The instructions direct that where later Scripture takes up a passage it is read also in that light, and that the disclosure is recorded apart from what the first hearers could understand, neither set aside nor read back. Here later Scripture states, in the words of the earlier, that it speaks of the same anointed (Acts 4:26-27; 13:33; John 7:42; Luke 1:32-33), so the authors themselves join the occurrences, which is what makes one concept. To write two entries would separate what the text joins; to write one without recording the first hearers' understanding apart would read the disclosure back. The entry is therefore one, and its record keeps the two apart within it.
+
+**Change to the list.** None to the merges and no division. Remove the writer's first bullet from U0096's Open disagreements, and state in its Description or Includes and excludes that the unit holds the anointed king as the Old Testament presents him to its first hearers and, recorded apart, the New Testament's disclosure that Jesus is that anointed (Acts 4:26-27; 13:33; John 7:42; Luke 1:32-33). The pair questions with U0025, U0234, U0466, U0482 and U0588 are cross-unit questions of other shares and are not decided here.
+
+## 35. U0096: John's "King of Israel" and Mark's "the Christ"
+
+**Question.** Whether John's "King" (John.P3.concept.29) and Mark's "Christ" (Mark.P3.concept.christ), merged by g11 in g11.036, are one concept, rather than a narrower concept (the King) within a broader one (the Christ).
+
+**Entries and records.** g11.036 "The Christ, the King of Israel", in U0096; the merge rests on the kingship and on Mark 15:32.
+
+**Options and support.**
+- One concept. Mark joins the two names in one phrase, «ὁ χριστὸς ὁ βασιλεὺς Ἰσραὴλ καταβάτω νῦν ἀπὸ τοῦ σταυροῦ» (Mark 15:32); John joins them in the confessions, «σὺ εἶ ὁ υἱὸς τοῦ θεοῦ, σὺ βασιλεὺς εἶ τοῦ Ἰσραήλ» (John 1:49) after «εὑρήκαμεν τὸν Μεσσίαν» (1:41), and states his purpose as «ἵνα πιστεύητε ὅτι Ἰησοῦς ἐστιν ὁ χριστός» (20:31).
+- A narrower and a broader concept. "The Christ" is wider than "King": the John analyst compiled no concept of the Christ as such.
+
+**Decision and reason.** One concept. Both evangelists set "the Christ" and "the King of Israel" side by side as names of the one Jesus, and in the Old Testament the anointed is the king (Ps 2:2, 6). Nothing in the text shows a Christ who is not the king, so no narrower entry is shown.
+
+**Change to the list.** None. Remove the bullet from g11.036 from U0096's Open disagreements.
+
+## 36. U0097 and U0607: the priest after the order of Melchizedek, and the advocate with the Father
+
+**Question.** Whether the advocate with the Father (1 John 2:1-2, U0607, g08.E20) is one concept with the high priest after the order of Melchizedek (U0097).
+
+**Entries and records.** U0097 merges Ps.P3.CON05 (g01-098) and Heb.P3.C.005 (g08.E115). U0607 merges the 1 John record of the advocate and the atoning sacrifice (g08.E20), which keeps the question open; the sense of ἱλασμός is handed on (H-1Jn-17). The reference of facts makes 1 John and Hebrews overlap.
+
+**Options and support.**
+- One concept. The high priest is made like his brothers «εἰς τὸ ἱλάσκεσθαι τὰς ἁμαρτίας τοῦ λαοῦ» (Heb 2:17), and «πάντοτε ζῶν εἰς τὸ ἐντυγχάνειν ὑπὲρ αὐτῶν» (7:25), appearing «τῷ προσώπῳ τοῦ θεοῦ ὑπὲρ ἡμῶν» (9:24); the advocate speaks for the one who sins and is «ἱλασμὸς ... περὶ τῶν ἁμαρτιῶν ἡμῶν» (1 John 2:1-2).
+- Two concepts. 1 John never names a priest or Melchizedek, and Hebrews never names an advocate. U0097's idea is the priest «לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק», sworn by YHWH's oath (Ps 110:4), whose order is not Aaron's.
+
+**Decision and reason.** Two concepts. Whatever the advocate shares with the interceding high priest of Hebrews, it does not share what makes U0097 a concept: the order of Melchizedek, the oath of Ps 110:4 and a priesthood that is not Aaron's. The shared idea of Jesus standing before God for his people, which Heb 7:25; 9:24 and 1 John 2:1 each state in their own words, is a relation between U0607 and the Hebrews passages within U0097, and is to be recorded as such. Whether that shared idea is itself a concept that the concept studies should name is not shown by the records before the council.
+
+**Change to the list.** None to the merges. Record the relation of U0607 to U0097 at Heb 2:17; 7:25; 9:24 and 1 John 2:1-2. Remove the bullet from U0097's Open disagreements and the bullet from g08.E20 in U0607.
+
+## 37. U0098: the Nehemiah and James records of the law of God
+
+**Question.** Whether Neh.concept.14 and Jas.P3.concept.16, merged by g07 in g07.E36, are one concept.
+
+**Entries and records.** g07.E36 "The law of God, good and perfect, given to be done", in U0098 with g01-099 (Ps.P3.CON07).
+
+**Options and support.**
+- One concept. Both state the law as God's good gift, perfect or good in itself, given to be done: «וַתִּתֵּן לָהֶם מִשְׁפָּטִים יְשָׁרִים וְתוֹרוֹת אֱמֶת חֻקִּים וּמִצְוֺת טוֹבִים» (Neh 9:13); «אֲשֶׁר־יַעֲשֶׂה אָדָם וְחָיָה בָהֶם» (9:29); «ὁ δὲ παρακύψας εἰς νόμον τέλειον τὸν τῆς ἐλευθερίας ... ποιητὴς ἔργου, οὗτος μακάριος ἐν τῇ ποιήσει αὐτοῦ ἔσται» (Jas 1:25), in the terms of Ps 19:8 «תּוֹרַת יְהוָה תְּמִימָה» and 119:1 «אַשְׁרֵי ... הַהֹלְכִים בְּתוֹרַת יְהוָה».
+- Two concepts. Nehemiah's record centres on life to the doer (Lev 18:5), which James does not cite; James's on liberty, wholeness and judgement (Jas 2:10-12).
+
+**Decision and reason.** One concept. The law that James calls perfect is the law given at Sinai, whose commandments he cites (Jas 2:11 «Μὴ μοιχεύσῃς ... Μὴ φονεύσῃς»), and Nehemiah's prayer names the same law given at Sinai as good and to be done; both join its goodness to its doing, as the Psalms do. Life to the doer and liberty and judgement are what each book develops of the one concept.
+
+**Change to the list.** None. Remove the bullet from g07.E36 from U0098's Open disagreements.
+
+## 38. U0099: refuge in YHWH and trust in YHWH
+
+**Question.** Whether refuge in YHWH (חָסָה) and trust in YHWH (בָּטַח, הֶאֱמִין), joined in U0099 by the members' agreed merges while g04 kept its two entries apart, are one concept; and whether taking refuge in YHWH's name (Zeph 3:12, within g04.55, U0031 Calling on the name of YHWH) is to be joined to refuge.
+
+**Entries and records.** U0099 merges g01-100 (Ps.P3.CON09), g02.E053 (Deut.concept.30, 2Sam.concept.12), g03 22 (Prov.P3.concept.20, Hos.P3.concept.12), g04.05 (Nah.P3.concept.5), g04.36 (Isa.P3.CON10) and G05-030 (Jer.P3.concept.05, 2Kgs.P3.concept.11). g04.05 records that "no record joins refuge and trust as one idea".
+
+**Options and support.**
+- One concept. The text sets the two verbs in parallel and opposes both to the same false reliance: «טוֹב לַחֲסוֹת בַּיהוָה מִבְּטֹחַ בָּאָדָם, טוֹב לַחֲסוֹת בַּיהוָה מִבְּטֹחַ בִּנְדִיבִים» (Ps 118:8-9); «אֹמַר לַיהוָה מַחְסִי וּמְצוּדָתִי אֱלֹהַי אֶבְטַח־בּוֹ» (91:2); «אֱלֹהַי בְּךָ בָטַחְתִּי אַל־אֵבוֹשָׁה» (25:2) and «אַל־אֵבוֹשׁ כִּי־חָסִיתִי בָךְ» (25:20), in one psalm with the same plea.
+- Two concepts. Refuge is shelter sought in YHWH in danger (Nah 1:7 «טוֹב יְהוָה לְמָעוֹז בְּיוֹם צָרָה וְיֹדֵעַ חֹסֵי בוֹ»); trust is reliance on YHWH and his word against Egypt, horses and alliances (Isa 30:15; 31:1).
+
+**Decision and reason.** One concept. The Psalms use the two verbs of one act toward YHWH, interchange them in one prayer, and oppose both to reliance on man (Ps 118:8-9), as Isaiah opposes trust in YHWH to reliance on horses and Egypt (31:1). The members who wrote the entries agreed the merges pair by pair, and the text gives no place where the two are set against each other. Taking refuge in YHWH's name (Zeph 3:12 «וְחָסוּ בְּשֵׁם יְהוָה»; Isa 14:32) is the same act with the name as its object, and it is to be shown in U0099 as well as in U0031, where it stands; this is an overlap between two units, not a merge.
+
+**Change to the list.** None to the merges. Remove the writer's first bullet and the bullet from g04.05 and g04.36 from U0099's Open disagreements; show Zeph 3:12 (from the Zephaniah record within g04.55) in U0099, and record the overlap of U0099 with U0031 at Zeph 3:12 and Isa 14:32.
+
+## 39. U0099: the true trust in Proverbs and the false trusts in Hosea; and Jonah's deliverance (U0288)
+
+**Question.** Whether the Proverbs record of trust (Prov.P3.concept.20) and the Hosea record of the false trusts (Hos.P3.concept.12), merged by g03 in g03 22, are one concept; and whether U0288 (g03-deliverance, Jonah) belongs here.
+
+**Entries and records.** g03 22 "trust in YHWH and not in men, horses or riches", in U0099. U0288 merges Jonah.P3.concept.09, which cites Prov 21:31.
+
+**Options and support.**
+- One concept. The same verb of the false trust: «בּוֹטֵחַ בְּלִבּוֹ הוּא כְסִיל» (Prov 28:26), «בּוֹטֵחַ בְּעָשְׁרוֹ הוּא יִפֹּל» (11:28), «כִּי־בָטַחְתָּ בְדַרְכְּךָ בְּרֹב גִּבּוֹרֶיךָ» (Hos 10:13); the horse against YHWH's saving: «סוּס מוּכָן לְיוֹם מִלְחָמָה וְלַיהוָה הַתְּשׁוּעָה» (Prov 21:31), «אַשּׁוּר לֹא יוֹשִׁיעֵנוּ עַל־סוּס לֹא נִרְכָּב» (Hos 14:4); the Proverbs record excludes the very trusts the Hosea record names.
+- Two concepts. Hosea's trusts are a nation's alliances, which it calls harlotry against the covenant (8:9 «אֶפְרַיִם הִתְנוּ אֲהָבִים»), a sense Proverbs does not have.
+- U0288 belongs here: Jonah.P3.concept.09 cites Prov 21:31, and Hos 13:4 «וּמוֹשִׁיעַ אַיִן בִּלְתִּי» says the same of YHWH as Jonah 2:10 «יְשׁוּעָתָה לַיהוָה».
+
+**Decision and reason.** One concept for the Proverbs and Hosea records: trust and false trust are the two sides of one idea, and the two books name both sides with the same verb and the same objects (one's own heart or way, riches, the horse) set against YHWH who saves. That Hosea also calls the alliances harlotry is the relation of this concept to U0306 (going after other gods), already recorded. U0288 is another concept: its idea is that salvation belongs to YHWH (Jonah 2:10; Hos 13:4), an act and possession of YHWH, while U0099's is man's reliance on him; Prov 21:31 stands in both, which is a relation between them.
+
+**Change to the list.** None to the merges. Remove the bullet from g03 22 from U0099's Open disagreements, and record the relation of U0099 to U0288 at Prov 21:31 and Hos 14:4.
+
+## 40. U0100: the Leviticus and Psalms records of confession
+
+**Question.** Whether the Leviticus record (Lev.P3.concept.22) and the Psalms record (Ps.P3.CON11), merged in g01-101, are one concept.
+
+**Entries and records.** U0100 merges g01-101 (Ps.P3.CON11, Lev.P3.concept.22) and g02.E103 (2Sam.concept.8). The Leviticus record is about the spoken confession, set within atonement (U0074); the Psalms record makes confession and forgiveness one concept and sets sacrifice apart.
+
+**Options and support.**
+- One concept. The same act in the same words: «וְהִתְוַדָּה אֲשֶׁר חָטָא עָלֶיהָ» (Lev 5:5) and «אָמַרְתִּי אוֹדֶה עֲלֵי פְשָׁעַי לַיהוָה וְאַתָּה נָשָׂאתָ עֲוֺן חַטָּאתִי» (Ps 32:5); the iniquity of the fathers confessed with one's own, «וְהִתְוַדּוּ אֶת־עֲוֺנָם וְאֶת־עֲוֺן אֲבֹתָם» (Lev 26:40) and «חָטָאנוּ עִם־אֲבוֹתֵינוּ» (Ps 106:6).
+- Two concepts. In Leviticus confession leads to the offering and the priest's atonement (Lev 5:5-6); in the Psalms sacrifice is set aside (Ps 51:18-19).
+
+**Decision and reason.** One concept. Both books join the confession of sin to YHWH's putting it away: in Leviticus the confession is followed by atonement «וְנִסְלַח לוֹ» (Lev 5:5-6, 10) and, in 26:40-42, by YHWH's remembering of his covenant; in the Psalms by «וְאַתָּה נָשָׂאתָ עֲוֺן חַטָּאתִי» (32:5). That Leviticus sets the confession beside the offering and Ps 51 sets the offering below the broken heart is a difference within the concept, recorded by the concept study, not a second idea.
+
+**Change to the list.** None. Remove the bullet from g01-101 from U0100's Open disagreements.
+
+## 41. U0102 and U0009: waiting for YHWH, and Job's hope
+
+**Question.** Whether Job's hope (Job.P3.concept.10, תִּקְוָה, in U0009 Sheol, and the hope of redemption from death) is the same idea as waiting and hoping for YHWH (U0102).
+
+**Entries and records.** U0102 merges g01-103 (Ps.P3.CON20), g04.37 (Isa.P3.CON11, Hab.P3.concept.2) and G05-101 (Lam.P3.CON09). Job.P3.concept.10 is merged in U0009; its record defines its concept by hope after death.
+
+**Options and support.**
+- One idea. The same root and verbs: «כִּי יֵשׁ לָעֵץ תִּקְוָה» (Job 14:7), «וְתִקְוַת אֱנוֹשׁ הֶאֱבַדְתָּ» (14:19), «וְאַיֵּה אֵפוֹ תִקְוָתִי» (17:15), «כָּל־יְמֵי צְבָאִי אֲיַחֵל עַד־בּוֹא חֲלִיפָתִי» (14:14); and «קִוִּיתִי יְהוָה ... וְלִדְבָרוֹ הוֹחָלְתִּי» (Ps 130:5), «עַל־כֵּן אוֹחִיל» (Lam 3:21, 24).
+- Two ideas. Job's hope has for its object a man's living again after death and its loss (14:13-15 «מִי יִתֵּן בִּשְׁאוֹל תַּצְפִּנֵנִי ... תִּקְרָא וְאָנֹכִי אֶעֱנֶךָּ»), while the waiting of U0102 is for YHWH, his word and his salvation (Ps 130:5-7; Lam 3:25-26 «טוֹב וְיָחִיל וְדוּמָם לִתְשׁוּעַת יְהוָה»; Isa 40:31; Hab 2:3).
+
+**Decision and reason.** Two concepts. The shared root names, in Job, the hope of life beyond death, which Job asks for and despairs of, and that is the idea of U0009; in the Psalms, Lamentations, Isaiah and Habakkuk it names the waiting of the faithful for YHWH to act and for what he has spoken. Job 14:14-15 stands near both, since Job would wait for YHWH's call out of Sheol, and that is a relation to be recorded between U0009 and U0102.
+
+**Change to the list.** None to the merges. Record the relation of U0102 to U0009 at Job 14:14-15. Remove the bullet from g01-103 from U0102's Open disagreements.
+
+## 42. U0103 (with U0176): YHWH the shepherd, and the succession of Joshua
+
+**Question.** Whether the succession of Joshua (Num 27:18-23), held in Num.P3.C.020 and merged in U0103 through g01-104, belongs to the concept of YHWH the shepherd of his people, or only its shepherd image does.
+
+**Entries and records.** Num.P3.C.020 "The shepherd of the congregation and the succession of Joshua" includes "Moses' prayer for a leader; YHWH's appointment of Joshua; the laying on of hands; the shepherd who goes out and comes in before the people". U0103 also merges Ps.P3.CON22, which includes "the leading through Moses and Aaron and the choice of David ... to shepherd Israel". U0176 Moses the servant of YHWH, and Joshua his successor, holds Deut 1:38; 3:21-28; 31:3-8, 14, 23; 34:9 and Josh 1.
+
+**Options and support.**
+- The whole record belongs here. Num 27:17 asks for a shepherd of YHWH's congregation, «וְלֹא תִהְיֶה עֲדַת יְהוָה כַּצֹּאן אֲשֶׁר אֵין־לָהֶם רֹעֶה», and the Psalms speak of YHWH shepherding through Moses, Aaron and David (Ps 77:21 «נָחִיתָ כַצֹּאן עַמֶּךָ בְּיַד־מֹשֶׁה וְאַהֲרֹן»; 78:70-72).
+- Only the shepherd image belongs here. The rest of the record is the appointment of a successor, with the laying on of hands and the Urim before Eleazar (Num 27:18-23), which the Psalms record does not touch, and which bears also on the spirit (U0120).
+
+**Decision and reason.** The record speaks of two ideas. Its shepherd strand (Num 27:16-17) is the idea of U0103, YHWH's shepherding of his people through the leader he gives, as the Psalms state it of Moses, Aaron and David. Its succession strand (27:18-23) is another idea, which later Scripture takes up in its own words: «וִיהוֹשֻׁעַ בִּן־נוּן מָלֵא רוּחַ חָכְמָה כִּי־סָמַךְ מֹשֶׁה אֶת־יָדָיו עָלָיו» (Deut 34:9) answers «אִישׁ אֲשֶׁר־רוּחַ בּוֹ וְסָמַכְתָּ אֶת־יָדְךָ עָלָיו» (Num 27:18), and that is the concept of U0176.
+
+**Change to the list.** Keep Num.P3.C.020 merged in U0103 for Num 27:16-17, and show it in U0176 for Num 27:18-23, adding Numbers to U0176's Books and Num 27:18-23 to its Includes, with the relation of U0176 to U0120 for the spirit in Joshua (Num 27:18; Deut 34:9). Remove the bullet from U0103's Open disagreements.
+
+## 43. U0105 and U0004: YHWH's rest in Ps 95, and God's rest on the seventh day
+
+**Question.** Whether YHWH's rest of Ps 95:11 (U0105) and God's rest on the seventh day (U0004) are one concept. Hebrews joins them (Heb 4:3-7); the same question stands under U0004, in another member's share.
+
+**Entries and records.** U0105 merges Ps.P3.CON24 (g01-106). U0004 merges Gen.P3.C.030 (g01-004) and includes Gen 2:1-3 only. Ps.P3.H10 hands on the difference of words. U0685 (g08.E122 God's rest and the sabbath rest that remains) holds Hebrews' reading; its pair with U0105 is a cross-unit question of another share.
+
+**Options and support.**
+- One concept. Hebrews expounds them as one rest: «καίτοι τῶν ἔργων ἀπὸ καταβολῆς κόσμου γενηθέντων. εἴρηκεν γάρ που περὶ τῆς ἑβδόμης οὕτως· Καὶ κατέπαυσεν ὁ θεὸς ἐν τῇ ἡμέρᾳ τῇ ἑβδόμῃ» (Heb 4:3-4), and «ὁ γὰρ εἰσελθὼν εἰς τὴν κατάπαυσιν αὐτοῦ καὶ αὐτὸς κατέπαυσεν ἀπὸ τῶν ἔργων αὐτοῦ ὥσπερ ἀπὸ τῶν ἰδίων ὁ θεός» (4:10). Exod 20:11 uses the root of Ps 95's noun for God's rest on the seventh day, «וַיָּנַח בַּיּוֹם הַשְּׁבִיעִי».
+- Two concepts. In the Psalm the rest is a place entered, «אִם־יְבֹאוּן אֶל־מְנוּחָתִי» (Ps 95:11), the land and YHWH's resting place: «אֶל־הַמְּנוּחָה וְאֶל־הַנַּחֲלָה» (Deut 12:9), «זֹאת־מְנוּחָתִי עֲדֵי־עַד» (Ps 132:14); Gen 2:2-3 speaks of God ceasing from his work, «וַיִּשְׁבֹּת», and blessing the day.
+
+**Decision and reason.** Two concepts for the Old Testament, with the joining recorded as later Scripture's disclosure. To the first hearers of the Psalm the rest was the land and YHWH's resting place, entered by a people; to the first hearers of Genesis it was God's ceasing on the seventh day; the shared root in Exod 20:11 is one word used of two things. Hebrews discloses that the rest offered in Ps 95 is God's own rest since the foundation of the world, into which his people enter, and denies that Joshua's land gave it (Heb 4:8). The instructions require that disclosure to be recorded and not read back: it is held in U0685, which relates to both U0004 and U0105, and those relations carry it. The units are not merged.
+
+**Change to the list.** None to the merges. Record the relations of U0685 to U0004 and to U0105 as "later Scripture joins them (Heb 4:3-10)", and remove the bullet from g01-106 from U0105's Open disagreements.
+
+## 44. U0106 (with U0158 and U0028): God's testing by events and YHWH's testing of the heart
+
+**Question.** Whether God's testing of Abraham and Israel and of Job (Gen 22:1; Exod 15:25; 16:4; 20:20; Job 23:10) belongs to U0106 YHWH sees, searches, tests and weighs the heart, or stays only in the concepts where the analysts recorded it.
+
+**Entries and records.** U0106 merges g01-107 (Ps.P3.CON26), g02.E099 (1Sam.concept.6) and g03 18 (Prov.P3.concept.9); the Psalms record defines its concept by God's seeing and knowing the heart. God's testing is held in U0028 (Gen 22), U0158 (Deut 8:2, 16; 13:4; and, by decision 1, Exod 15:25; 16:4; 20:20) and U0089 (Job 23:10).
+
+**Options and support.**
+- It belongs here. The same verbs with God as subject, and the text joins them: «בְּחָנֵנִי יְהוָה וְנַסֵּנִי צרופה כִלְיוֹתַי וְלִבִּי» (Ps 26:2), both verbs of one testing of the heart; «לְנַסֹּתְךָ לָדַעַת אֶת־אֲשֶׁר בִּלְבָבְךָ» (Deut 8:2) and «כִּי מְנַסֶּה יְהוָה אֱלֹהֵיכֶם אֶתְכֶם לָדַעַת הֲיִשְׁכֶם אֹהֲבִים ... בְּכָל־לְבַבְכֶם» (13:4), whose purpose is the knowing of the heart; «כִּי עַתָּה יָדַעְתִּי כִּי־יְרֵא אֱלֹהִים אַתָּה» (Gen 22:12) after «וְהָאֱלֹהִים נִסָּה אֶת־אַבְרָהָם» (22:1); «בְּחָנַנִי כַּזָּהָב אֵצֵא» (Job 23:10) with «מַצְרֵף לַכֶּסֶף וְכוּר לַזָּהָב וּבֹחֵן לִבּוֹת יְהוָה» (Prov 17:3); «כִּי־בְחַנְתָּנוּ אֱלֹהִים צְרַפְתָּנוּ כִּצְרָף־כָּסֶף» (Ps 66:10), of a people tried by events (66:11-12).
+- It stays elsewhere. The testing of Abraham and Israel is a test by events, recorded in other concepts by their own analysts.
+
+**Decision and reason.** One concept. The text itself states that God's testing by events is a testing of the heart, to know what is in it (Deut 8:2; 13:4; Gen 22:12), joins the two verbs of testing in one prayer (Ps 26:2), and uses one image, gold and silver refined, for the testing of the heart and for the testing of a man or a people by what befalls them (Prov 17:3; Job 23:10; Ps 66:10). The concepts in which the analysts recorded these tests hold them in their own settings (Abraham's obedience, the wilderness, Job's discipline), and those are relations of U0106 to U0028, U0158 and U0089, each of which keeps its passages.
+
+**Change to the list.** Show in U0106 the passages of God's testing: Gen 22:1, 12 (from Gen.P3.C.013, in U0028); Exod 15:25; 16:4; 20:20 (from Exod.P3.CON12, in U0158 by decision 1); Deut 8:2, 16; 13:4 (from Deut.concept.20, in U0158); Job 23:10 (from Job.P3.concept.15, in U0089); and Ps 66:10, adding the books concerned to U0106's Books. Record the relations of U0106 to U0028, U0158 and U0089 as overlaps at those passages. Remove the bullet from g01-107 from U0106's Open disagreements.
