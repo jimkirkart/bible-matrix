@@ -287,185 +287,190 @@ Pass 3 concept council, last stage. Writer w11, 2026-12-29. The entries follow t
    - With U0052 (The name proclaimed: compassionate and gracious, slow to anger, great in steadfast love, forgiving and not clearing the guilty; g01-053, g03 `g03-name`, g04.01), three pairs judged alike. g09 judged its entry narrower than each: the name proclaimed is slow to anger, and the Lord's patience for repentance is one part of it, אֶרֶךְ אַפַּיִם and μακροθυμία naming the same slowness to anger (Exod 34:6; "καὶ τὴν τοῦ κυρίου ἡμῶν μακροθυμίαν σωτηρίαν ἡγεῖσθε", 2 Pet 3:15), joined to the turning of men at both ends ("וְשׁוּבוּ אֶל־יְהוָה אֱלֹהֵיכֶם כִּי־חַנּוּן וְרַחוּם הוּא אֶרֶךְ אַפַּיִם", Joel 2:13; Jonah 4:11); its doubt: its records name Ps 90:4 and Ezek 33:11, not Exod 34:6, so the relation rests on the one attribute. g01, g03 and g04 each judged related but distinct: g01, because g09:44 is patience for repentance before the day (Greek μακρόθυμος for אֶרֶךְ אַפַּיִם); g03, because g09:44 is patience delaying the day, against YHWH's patience for repentance in Jonah 4:2, 11; g04, because 2 Peter does not quote the proclamation, its idea is the delay of the day for repentance, and the link is one word (μακρόθυμος, Exod 34:6 LXX; Joel 2:13 LXX).
    - On the agreed relation with U0555: g09 and g12 agreed: g12.E22 is repentance called for and given by God, with time given to repent, and g09:44 the Lord's patience that waits for repentance, with time given for repentance at both ends ("μακροθυμεῖ εἰς ὑμᾶς ... πάντας εἰς μετάνοιαν χωρῆσαι", 2 Pet 3:9; "ἔδωκα αὐτῇ χρόνον ἵνα μετανοήσῃ", Rev 2:21). With g07.E64, within the same unit, g07 and g09 agreed that the two are related but distinct (the Lord's patience against repentance itself, Luke 13:3).
 
-### U0745. New heavens and a new earth, in which righteousness dwells
+### U0745. New heavens and a new earth (καινοὶ οὐρανοὶ καὶ γῆ καινή); "Behold, I make all things new" (ἰδοὺ καινὰ ποιῶ πάντα)
 
 1. **Name**: New heavens and a new earth (καινοὶ οὐρανοὶ καὶ γῆ καινή); "Behold, I make all things new" (ἰδοὺ καινὰ ποιῶ πάντα).
-2. **Description**: The new heavens and new earth that God promised, which the believers await after the dissolving of the present world and in which righteousness dwells, and which John saw when the first heaven and earth had passed away and the one seated on the throne makes all things new, so that death, mourning and pain, the curse, the sea and the night are no more (2 Pet 3:13; Rev 21:1, 4-5; 22:3, 5).
-3. **Original terms**: καινοὶ οὐρανοὶ καὶ γῆ καινή (kainoi ouranoi kai gē kainē, "new heavens and a new earth"); ἐν οἷς δικαιοσύνη κατοικεῖ (en hois dikaiosynē katoikei, "in which righteousness dwells"); καινός (kainos, "new"); ἰδοὺ καινὰ ποιῶ πάντα (idou kaina poiō panta, "behold, I make all things new"); κατάθεμα (katathema, "curse"); τὰ πρῶτα ἀπῆλθαν (ta prōta apēlthan, "the first things have passed away").
-4. **Includes and excludes**: Includes 2 Pet 3:13, citing the promise of Isa 65:17; 66:22; the new heaven and new earth of Rev 21:1, with the new name, the new song and the new Jerusalem, the passing of the former things, and the end of the curse (Zech 14:11), the sea and the night. Excludes a renewal of the present world without judgement (the fire comes first, 2 Pet 3:10-12), and newness as mere recency. Lies near the regeneration of Titus 3:5, which the Titus record distinguishes from the renewal of the world (U0908, g12.E38). The two entries differ in what they include: g12.E58 holds the new Jerusalem, the end of the curse and life restored, which g09:45 does not; g09:45 holds righteousness dwelling there and the dissolving of the present world.
-5. **Belongs to**: U0353 (Creation and new creation; g04.34), by agreement of g04 with g09 and with g12. g09:45 also records it as the content of God's promise (2 Pet 3:13 "κατὰ τὸ ἐπάγγελμα αὐτοῦ"), without naming a broader concept.
-6. **Contains**: U0687 (The bride and the new Jerusalem, the dwelling of God with his peoples; g12.E59) and U0917 (Life: the tree, the water and the book of life, against the second death; g12.E60), from the Contains field of g12.E58 (the record: the new creation "includes life restored" and "is where God dwells with his peoples").
+2. **Description**: The new heavens and new earth that God promised, which the believers await after the dissolving of the present world and where righteousness has its dwelling, and which John saw when the first heaven and earth had passed away and the one seated on the throne makes all things new, so that death, mourning and pain, the curse, the sea and the night are no more (2 Pet 3:13; Rev 21:1, 4-5; 22:3, 5).
+3. **Original terms**: καινοὶ οὐρανοὶ καὶ γῆ καινή (kainoi ouranoi kai gē kainē, "new heavens and a new earth"); ἐν οἷς δικαιοσύνη κατοικεῖ (en hois dikaiosynē katoikei, "wherein dwelleth righteousness"); καινός (kainos, "new"); ἰδοὺ καινὰ ποιῶ πάντα (idou kaina poiō panta, "behold, I make all things new"); κατάθεμα (katathema, "curse"); τὰ πρῶτα ἀπῆλθαν (ta prōta apēlthan, "the first things have passed away").
+4. **Includes and excludes**: Includes 2 Pet 3:13, citing the promise of Isa 65:17; 66:22; the new heaven and new earth of Rev 21:1, with the new name, the new song and the new Jerusalem, the passing of the former things, and the end of the curse (Zech 14:11), the sea and the night. Excludes a renewal of the present world without judgement (the fire comes first, 2 Pet 3:10-12), and newness as mere recency. g09:45 records the new heavens and earth as the content of God's promise (2 Pet 3:13 "κατὰ τὸ ἐπάγγελμα αὐτοῦ"), without naming a broader concept; the Contains field of g12.E58 gives its reason in the record's words: the new creation "includes life restored" and "is where God dwells with his peoples". Lies near the regeneration of Titus 3:5, which the Titus record distinguishes from the renewal of the world (U0908, g12.E38). The two entries differ in what they include: g12.E58 holds the new Jerusalem, the end of the curse and life restored, which g09:45 does not; g09:45 holds righteousness dwelling there and the dissolving of the present world.
+5. **Belongs to**: U0353 (Creation and new creation; g04.34) [agreed].
+6. **Contains**: U0687 (The bride and the new Jerusalem, the dwelling of God with his peoples; g12.E59) [recorded: g12.E58]; U0917 (Life: the tree, the water and the book of life, against the second death; g12.E60) [recorded: g12.E58].
 7. **Books**: 2 Peter, Revelation.
 8. **Merged records**: 2Pet.P3.concept.26 (g09:45); Rev.P3.CON13 (g12.E58).
 9. **Open disagreements**:
    - From g09:45: the new creation of 2 Cor 5:17 (U0677, New creation: light out of darkness, the inner man renewed; g09:65 with g08.E107, g10:E92) is of the person in Christ, and its record excludes a new physical world. The two are not merged; whether they are one concept is kept open.
    - From the agreed relation to U0353: g04 records that g09:45 adds the dissolving of the present world and righteousness dwelling there, which Isaiah does not say in these words, and that g12.E58 has the end of the curse, the sea and the night, which g04.34 does not; g12 records that g04.34 also includes the first creation and the new exodus, which g12.E58 does not.
+   - On the agreed relation with U0353: g04 agreed with g09 for g09:45 and with g12 for g12.E58, each member judging its own entry narrower than g04.34 and g04 judging g04.34 broader.
 
-### U0746. The body as a tent laid aside at death
+### U0746. The putting off of my tent (ἡ ἀπόθεσις τοῦ σκηνώματός μου)
 
 1. **Name**: The putting off of my tent (ἡ ἀπόθεσις τοῦ σκηνώματός μου).
 2. **Description**: The apostle's bodily life is a tent, which he will soon put off as the Lord showed him, at his departure (2 Pet 1:13-15).
 3. **Original terms**: σκήνωμα (skēnōma, "tent, dwelling"); ἀπόθεσις τοῦ σκηνώματος (apothesis tou skēnōmatos, "putting off of the tent"); ἔξοδος (exodos, "departure").
 4. **Includes and excludes**: Includes 2 Pet 1:13-15. Excludes the tent of meeting, and the resurrection body.
-5. **Belongs to**: None recorded.
-6. **Contains**: None recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: 2 Peter.
 8. **Merged records**: 2Pet.P3.concept.30 (g09:47).
 9. **Open disagreements**:
    - From g09:47: stated once, in one passage. The record cites 2 Cor 5:1-4 ("ἡ ἐπίγειος ἡμῶν οἰκία τοῦ σκήνους") as the same image. Option (a): it is one concept with U0696 (The tent and the building from God: the mortal swallowed up by life; g09:1.2.2, record 2Cor.CO24), because both speak of the present body as a tent taken down at death (2 Cor 5:1 "καταλυθῇ"; 2 Pet 1:14 "ἀπόθεσις"). Option (b): it is an image (the specification's kind 5), shared by two authors, and not a concept, because 2 Peter states it once and the 2 Corinthians concept is the dwelling from God and life swallowing the mortal, of which 2 Peter says nothing. g09 wrote it as a separate entry and kept both options open.
 
-### U0747. The word of the cross: Christ crucified, God's wisdom and power, which the world counts folly
+### U0747. The word of the cross (ὁ λόγος ὁ τοῦ σταυροῦ): Christ crucified, God's power and God's wisdom
 
 1. **Name**: The word of the cross (ὁ λόγος ὁ τοῦ σταυροῦ): Christ crucified, God's power and God's wisdom.
 2. **Description**: The crucified Christ, preached, is God's power and God's wisdom, which the world's wisdom counts folly and by which God brings that wisdom to nothing and saves those who believe (1 Cor 1:17-31; 2:1-8; 3:18-20).
 3. **Original terms**: ὁ λόγος ὁ τοῦ σταυροῦ (ho logos ho tou staurou, "the word of the cross"); Χριστὸς ἐσταυρωμένος (Christos estaurōmenos, "Christ crucified"); θεοῦ δύναμις καὶ θεοῦ σοφία (theou dynamis kai theou sophia, "God's power and God's wisdom"); ἡ σοφία τοῦ κόσμου (hē sophia tou kosmou, "the wisdom of the world"); μωρία (mōria, "folly").
 4. **Includes and excludes**: Includes 1 Cor 1:17-31; 2:1-8; 3:18-20, with Isa 29:14 (1:19), Job 5:13 (3:19) and Jer 9:22 LXX. Excludes wisdom as such, which Paul speaks among the mature (2:6), and eloquence considered apart from the cross.
-5. **Belongs to**: None recorded.
-6. **Contains**: U0740 (The crucified is the Lord of glory; g09:39.1), from the Contains field of g09:48, written in full under U0739 and named here by reference. U0226 (YHWH destroys the wisdom of the wise; g03 `g03-destroywisdom`), by agreement of g03 and g09: Obad 8 ("וְהַאֲבַדְתִּי חֲכָמִים מֵאֱדוֹם וּתְבוּנָה מֵהַר עֵשָׂו") and Isa 29:14, which 1 Cor 1:19 quotes ("Ἀπολῶ τὴν σοφίαν τῶν σοφῶν"), with אבד and wisdom and understanding at both ends; both note that Paul quotes Isaiah, not Obadiah, and g03 allows that the two may be judged related but distinct, since g09:48 is defined by the cross.
+5. **Belongs to**: None.
+6. **Contains**: U0740 (The crucified is the Lord of glory; g09:39.1) [recorded: g09:48]; U0226 (YHWH destroys the wisdom of the wise; g03 `g03-destroywisdom`) [agreed].
 7. **Books**: 1 Corinthians.
 8. **Merged records**: 1Cor.P3.CON01 (g09:48).
 9. **Open disagreements**:
    - With U0666 (The cross and crucifixion with Christ (ὁ σταυρός); g08.E93): g08 judged the same idea: Christ crucified as the content of the preaching, a stumbling block, in which alone one boasts ("κατ’ ὀφθαλμοὺς Ἰησοῦς Χριστὸς προεγράφη ἐσταυρωμένος", Gal 3:1; "τὸ σκάνδαλον τοῦ σταυροῦ", 5:11; 6:14; 1 Cor 1:18, 23, 31; 2:2); its doubt: its entry also holds crucifixion with Christ (Gal 2:19-20). g09 judged related but distinct: both are Christ crucified preached as an offence, with σκάνδαλον and the cross at both ends (1 Cor 1:23; 2:2; Gal 5:11; 6:14), but g08.E93 also holds the believer and the flesh crucified with Christ (Gal 2:19-20; 5:24), and its own entry holds the cross as God's wisdom against the world's; its doubt: if the cross preached and its offence are taken as the centre of both, they are one idea, each entry adding its own part.
+   - On the agreed relation with U0226: g03 and g09 agreed: Obad 8 ("וְהַאֲבַדְתִּי חֲכָמִים מֵאֱדוֹם וּתְבוּנָה מֵהַר עֵשָׂו") and Isa 29:14, which 1 Cor 1:19 quotes ("Ἀπολῶ τὴν σοφίαν τῶν σοφῶν"), with אבד and wisdom and understanding at both ends; both note that Paul quotes Isaiah, not Obadiah, and g03 allows that the two may be judged related but distinct, since g09:48 is defined by the cross.
+   - g09:48 names g09:39.1 (U0740) in its Contains field as written in full under g09:39 (U0739) and named there by reference; U0740 is recorded beneath both units.
 
-### U0748. God's power brought to completion in weakness
+### U0748. Power is brought to completion in weakness (ἡ γὰρ δύναμις ἐν ἀσθενείᾳ τελεῖται)
 
 1. **Name**: Power is brought to completion in weakness (ἡ γὰρ δύναμις ἐν ἀσθενείᾳ τελεῖται).
 2. **Description**: God chooses the weak and makes his power known in weakness: in the cross, in the weak preacher and the clay jar, in the weaker members he honours, and in the body sown in weakness and raised in power (1 Cor 1:25-29; 2:3-5; 12:22-24; 15:43; 2 Cor 4:7; 12:9-10; 13:3-4).
 3. **Original terms**: τὸ ἀσθενὲς τοῦ θεοῦ (to asthenes tou theou, "the weakness of God"); τὰ ἀσθενῆ τοῦ κόσμου ἐξελέξατο ὁ θεός (ta asthenē tou kosmou exelexato ho theos, "God chose the weak things of the world"); ἡ γὰρ δύναμις ἐν ἀσθενείᾳ τελεῖται (hē gar dynamis en astheneia teleitai, "for power is brought to completion in weakness"); ὀστράκινα σκεύη (ostrakina skeuē, "clay jars"); ὅταν γὰρ ἀσθενῶ, τότε δυνατός εἰμι (hotan gar asthenō, tote dynatos eimi, "when I am weak, then I am strong").
 4. **Includes and excludes**: Includes 1 Cor 1:25-29; 2:3-5; 4:10; 8:7-12 (the weak brother for whom Christ died); 9:22; 12:22-24; 15:43; 2 Cor 4:7; 10:10; 11:21, 29-30; 12:5, 9-10; 13:3-4, 9. Excludes weakness as moral failure, and the opponents' charge (2 Cor 10:10) taken by itself.
-5. **Belongs to**: None recorded.
-6. **Contains**: None recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: 1 Corinthians, 2 Corinthians.
 8. **Merged records**: 1Cor.P3.CON03, 2Cor.CO3 (g09:50).
 9. **Open disagreements**: None recorded.
 
-### U0749. Building up (οἰκοδομή)
+### U0749. Building up (οἰκοδομή): "let all things be done unto edifying" (πάντα πρὸς οἰκοδομὴν γινέσθω)
 
-1. **Name**: Building up (οἰκοδομή): "let all things be done for building up" (πάντα πρὸς οἰκοδομὴν γινέσθω).
+1. **Name**: Building up (οἰκοδομή): "let all things be done unto edifying" (πάντα πρὸς οἰκοδομὴν γινέσθω).
 2. **Description**: The church is God's building on Christ the foundation, and love builds up, so that whether a freedom is used and how every gift is exercised is measured by whether it builds up the brother and the church (1 Cor 3:9-15; 8:1, 10; 10:23; 14:3-5, 12, 17, 26).
-3. **Original terms**: οἰκοδομή (oikodomē, "building, building up"); οἰκοδομέω (oikodomeō, "build up"); θεοῦ οἰκοδομή ἐστε (theou oikodomē este, "you are God's building"); πάντα πρὸς οἰκοδομὴν γινέσθω (panta pros oikodomēn ginesthō, "let all things be done for building up").
+3. **Original terms**: οἰκοδομή (oikodomē, "building, building up"); οἰκοδομέω (oikodomeō, "build up"); θεοῦ οἰκοδομή ἐστε (theou oikodomē este, "you are God's building"); πάντα πρὸς οἰκοδομὴν γινέσθω (panta pros oikodomēn ginesthō, "let all things be done unto edifying").
 4. **Includes and excludes**: Includes 1 Cor 3:9-15; 8:1, 10; 10:23; 14:3-5, 12, 17, 26. Excludes literal building, and self-edification (14:4), which is set below building up the church.
-5. **Belongs to**: None recorded.
-6. **Contains**: U0750 (Authority given by the Lord for building up, not for tearing down; g09:51.1), from the Contains field of g09:51.
+5. **Belongs to**: None.
+6. **Contains**: U0750 (Authority given by the Lord for building up, not for tearing down; g09:51.1) [recorded: g09:51].
 7. **Books**: 1 Corinthians.
 8. **Merged records**: 1Cor.P3.CON05 (g09:51).
 9. **Open disagreements**:
    - From g09:51: "οἰκοδομεῖτε εἷς τὸν ἕνα" (1 Thess 5:11) is in no record of this concept.
 
-### U0750. Authority given by the Lord for building up, not for tearing down
+### U0750. The authority the Lord gave for building up and not for tearing down (ἡ ἐξουσία ... εἰς οἰκοδομὴν καὶ οὐκ εἰς καθαίρεσιν)
 
 1. **Name**: The authority the Lord gave for building up and not for tearing down (ἡ ἐξουσία ... εἰς οἰκοδομὴν καὶ οὐκ εἰς καθαίρεσιν).
 2. **Description**: The apostle's authority is the Lord's gift for building the church up and not for tearing it down, so its power to punish is held back and he writes while absent to spare severity when present (2 Cor 10:8; 12:19; 13:2, 10).
 3. **Original terms**: ἐξουσία (exousia, "authority"); εἰς οἰκοδομὴν καὶ οὐκ εἰς καθαίρεσιν (eis oikodomēn kai ouk eis kathairesin, "for building up and not for tearing down").
 4. **Includes and excludes**: Includes 2 Cor 1:24; 10:4-6, 8; 12:19; 13:2, 10. Excludes lordship over the church's faith (1:24), and the tearing down of strongholds against God (10:4-5).
-5. **Belongs to**: U0749 (Building up (οἰκοδομή); g09:51), as g09 placed it, on 2 Cor 10:8 and 13:10 "εἰς οἰκοδομήν" and 12:19 "ὑπὲρ τῆς ὑμῶν οἰκοδομῆς"; the book analyst's record names no broader concept.
-6. **Contains**: None recorded.
+5. **Belongs to**: U0749 (Building up (οἰκοδομή); g09:51) [recorded: g09:51.1].
+6. **Contains**: None.
 7. **Books**: 2 Corinthians.
 8. **Merged records**: 2Cor.CO18 (g09:51.1).
 9. **Open disagreements**:
    - From g09:51.1: 1 Cor 9 speaks of Paul's ἐξουσία given up, in U0757 (Freedom and the right given up for others; conscience; g09:57); whether apostolic authority is a concept that joins the two letters is kept open.
+   - The placement beneath U0749 is the member's, written in the Belongs to field of g09:51.1 ("by this member"), on 2 Cor 10:8 and 13:10 "εἰς οἰκοδομήν" and 12:19 "ὑπὲρ τῆς ὑμῶν οἰκοδομῆς"; the book analyst's record names no broader concept.
 
-### U0751. The church as the body of Christ
+### U0751. Ye are the body of Christ, and members in particular (ὑμεῖς δέ ἐστε σῶμα Χριστοῦ καὶ μέλη ἐκ μέρους)
 
-1. **Name**: You are the body of Christ and members individually (ὑμεῖς δέ ἐστε σῶμα Χριστοῦ καὶ μέλη ἐκ μέρους).
+1. **Name**: Ye are the body of Christ, and members in particular (ὑμεῖς δέ ἐστε σῶμα Χριστοῦ καὶ μέλη ἐκ μέρους).
 2. **Description**: The many are one body in Christ, made one by the one bread and by baptism in one Spirit, with members placed by God, each needed and caring for the others (1 Cor 6:15; 10:16-17; 11:29; 12:12-27).
-3. **Original terms**: ἓν σῶμα οἱ πολλοί ἐσμεν (hen sōma hoi polloi esmen, "we who are many are one body"); σῶμα Χριστοῦ (sōma Christou, "body of Christ"); μέλη (melē, "members"); ἵνα μὴ ᾖ σχίσμα ἐν τῷ σώματι (hina mē ē schisma en tō sōmati, "so that there be no division in the body").
+3. **Original terms**: ἓν σῶμα οἱ πολλοί ἐσμεν (hen sōma hoi polloi esmen, "one body we, the many, are"); σῶμα Χριστοῦ (sōma Christou, "body of Christ"); μέλη (melē, "members"); ἵνα μὴ ᾖ σχίσμα ἐν τῷ σώματι (hina mē ē schisma en tō sōmati, "so that there be no division in the body").
 4. **Includes and excludes**: Includes 1 Cor 6:15; 10:16-17; 11:29; 12:12-27. Excludes the individual's body as such (U0752, The body belongs to the Lord and will be raised), except where 6:15 makes it a member of Christ.
-5. **Belongs to**: None recorded.
-6. **Contains**: None recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: 1 Corinthians.
 8. **Merged records**: 1Cor.P3.CON07 (g09:52).
 9. **Open disagreements**:
    - With U0795 (Christ the head and the church his body; g10:E54): g09 judged the same idea: both are the church as the body of Christ, its many members joined to one another, with σῶμα of the church and μέλη at both ends ("Ὑμεῖς δέ ἐστε σῶμα Χριστοῦ καὶ μέλη ἐκ μέρους", 1 Cor 12:27; 12:25; "ἥτις ἐστὶν τὸ σῶμα αὐτοῦ", Eph 1:23; 4:16); its doubt: E54 names Christ the head of the body (Eph 1:22; 4:15), which the Corinthian texts do not, and its own names the one bread and baptism into one body, which E54 does not; each adds a part, and the centre is one. g10 judged related but distinct: both make the church the body of Christ with many members (1 Cor 12:12, 27; 10:17; Eph 4:16; 5:30; Col 1:18), but in 1 Corinthians Christ is not named the head of the body (the head is a member, 12:21), while in Ephesians and Colossians Christ is the head and the body grows from him (Eph 4:15-16; Col 2:19); its doubt: the same author and the same image of body and members, so one idea may be judged, the head being a development; Rom 12:4-5 ("ἓν σῶμά ἐσμεν ἐν Χριστῷ") is in its Romans set but not compiled within E54.
 
-### U0752. The body belongs to the Lord and will be raised
+### U0752. The body is for the Lord, and the Lord for the body (τὸ δὲ σῶμα ... τῷ κυρίῳ, καὶ ὁ κύριος τῷ σώματι)
 
 1. **Name**: The body is for the Lord, and the Lord for the body (τὸ δὲ σῶμα ... τῷ κυρίῳ, καὶ ὁ κύριος τῷ σώματι).
 2. **Description**: The believer's body is the Lord's by purchase and union and will be raised, so its use in sexual conduct and in marriage is a matter of belonging to the Lord and glorifying God (1 Cor 6:12-20; 7:4, 34; 9:27).
 3. **Original terms**: τὸ δὲ σῶμα ... τῷ κυρίῳ, καὶ ὁ κύριος τῷ σώματι (to de sōma ... tō kyriō, kai ho kyrios tō sōmati, "the body is for the Lord, and the Lord for the body"); δοξάσατε δὴ τὸν θεὸν ἐν τῷ σώματι (doxasate dē ton theon en tō sōmati, "glorify God in your body").
 4. **Includes and excludes**: Includes 1 Cor 6:12-20; 7:4, 34; 9:27. Excludes the church as body (U0751), and food, which God will bring to nothing (6:13).
-5. **Belongs to**: None recorded.
-6. **Contains**: U0753 (Bought with a price; g09:53.1), from the Contains field of g09:53.
+5. **Belongs to**: None.
+6. **Contains**: U0753 (Bought with a price; g09:53.1) [recorded: g09:53].
 7. **Books**: 1 Corinthians.
 8. **Merged records**: 1Cor.P3.CON08 (g09:53).
 9. **Open disagreements**: None recorded.
 
-### U0753. Bought with a price
+### U0753. Ye are bought with a price (ἠγοράσθητε γὰρ τιμῆς)
 
-1. **Name**: You were bought with a price (ἠγοράσθητε γὰρ τιμῆς).
-2. **Description**: The believer has been bought at a price and so is not his own, and his body and his service belong to God and not to men (1 Cor 6:19-20; 7:22-23).
-3. **Original terms**: ἠγοράσθητε γὰρ τιμῆς (ēgorasthēte gar timēs, "for you were bought with a price"); μὴ γίνεσθε δοῦλοι ἀνθρώπων (mē ginesthe douloi anthrōpōn, "do not become slaves of men").
+1. **Name**: Ye are bought with a price (ἠγοράσθητε γὰρ τιμῆς).
+2. **Description**: The believer has been bought for a price and so is not his own, and his body and his service belong to God and not to men (1 Cor 6:19-20; 7:22-23).
+3. **Original terms**: ἠγοράσθητε γὰρ τιμῆς (ēgorasthēte gar timēs, "for ye are bought with a price"); μὴ γίνεσθε δοῦλοι ἀνθρώπων (mē ginesthe douloi anthrōpōn, "be not ye the servants of men").
 4. **Includes and excludes**: Includes 1 Cor 6:19-20; 7:22-23, and ἀπολύτρωσις in 1:30. Excludes commercial buying (1 Cor 7:30).
-5. **Belongs to**: U0752 (The body belongs to the Lord and will be raised; g09:53): 1Cor.P3.CON34 belongs to CON08.
-6. **Contains**: None recorded.
+5. **Belongs to**: U0752 (The body belongs to the Lord and will be raised; g09:53) [recorded: g09:53.1]; U0913 (The slain Lamb who conquers; g12.E53) [one member: g09:53.1].
+6. **Contains**: None.
 7. **Books**: 1 Corinthians.
 8. **Merged records**: 1Cor.P3.CON34 (g09:53.1).
 9. **Open disagreements**:
    - From g09:53.1: whether this record and U0722 (Denying the Master who bought them; g09:16.1.1, record 2Pet.P3.concept.17) are one concept is kept open there.
    - With U0913 (The slain Lamb who conquers; g12.E53): g09 judged its entry narrower: g12.E53 holds the Lamb's death as the price by which he bought a people for God, and its own entry is that purchase and the belonging that follows, with ἀγοράζω of the purchase of people for God at both ends ("ἠγοράσθητε γὰρ τιμῆς· δοξάσατε δὴ τὸν θεὸν ἐν τῷ σώματι ὑμῶν", 1 Cor 6:20; 6:19; "ὅτι ἐσφάγης καὶ ἠγόρασας τῷ θεῷ ἐν τῷ αἵματί σου", Rev 5:9). Its doubt: its entry does not name the price (τιμῆς only), and Revelation names it as blood; if the list keeps the Lamb apart, the purchase in g12.E53 and its own are the same idea. g12 did not judge the pair.
 
-### U0754. Adam and Christ: the first and the last Adam
+### U0754. Adam and Christ: in Adam ... in Christ (ἐν τῷ Ἀδὰμ ... ἐν τῷ Χριστῷ); the last Adam (ὁ ἔσχατος Ἀδάμ); a type of the one to come (τύπος τοῦ μέλλοντος)
 
 1. **Name**: Adam and Christ: in Adam ... in Christ (ἐν τῷ Ἀδὰμ ... ἐν τῷ Χριστῷ); the last Adam (ὁ ἔσχατος Ἀδάμ); a type of the one to come (τύπος τοῦ μέλλοντος).
 2. **Description**: Two men each determine those who belong to them: through the one man's trespass came sin, death and condemnation to all, and through the one man's obedience come righteousness and life to the many, much more; the first is a living soul of dust and the last a life-giving spirit from heaven, whose image believers will bear (Rom 5:12-21; 1 Cor 15:21-22, 45-49).
 3. **Original terms**: ἐν τῷ Ἀδὰμ ... ἐν τῷ Χριστῷ (en tō Adam ... en tō Christō, "in Adam ... in Christ"); ὁ ἔσχατος Ἀδάμ (ho eschatos Adam, "the last Adam"); ὁ δεύτερος ἄνθρωπος ἐξ οὐρανοῦ (ho deuteros anthrōpos ex ouranou, "the second man from heaven"); ἡ εἰκὼν τοῦ ἐπουρανίου (hē eikōn tou epouraniou, "the image of the heavenly one"); τύπος τοῦ μέλλοντος (typos tou mellontos, "a type of the one to come"); ὁ εἷς / οἱ πολλοί (ho heis / hoi polloi, "the one / the many"); παράπτωμα (paraptōma, "trespass"); ὑπακοή (hypakoē, "obedience").
 4. **Includes and excludes**: Includes 1 Cor 15:21-22, 45-49, with Gen 2:7 and 5:3; Rom 5:12-21, with the contrast of trespass and obedience and the "much more" of grace. Excludes Adam apart from his headship; the image of God in 1 Cor 11:7; a simple equality of the two (Rom 5:15 "οὐχ ὡς").
-5. **Belongs to**: U0772 (All under sin: sin that reigns and kills, and the dead in trespasses; g10:E07), from the Belongs to field of g10:E08. g09:54 records none; its record says it "belongs with" the resurrection (U0377, Death swallowed up, and the dead who awake from the dust, which holds g09:1.2), without stating a containment (see Open disagreements).
-6. **Contains**: None recorded.
+5. **Belongs to**: U0772 (All under sin: sin that reigns and kills, and the dead in trespasses; g10:E07) [disputed: g10:E08].
+6. **Contains**: None.
 7. **Books**: 1 Corinthians, Romans.
 8. **Merged records**: 1Cor.P3.CON10 (g09:54); Rom.P3.concept.07 (g10:E08).
 9. **Open disagreements**:
-   - From g09:54: whether it is narrower than the resurrection of the dead (U0377; both are argued in 1 Cor 15) is kept open.
+   - From g09:54: whether it is narrower than the resurrection of the dead (U0377, Death swallowed up, and the dead who awake from the dust, which holds g09:1.2; both are argued in 1 Cor 15) is kept open. The record says the concept "belongs with" the resurrection without stating a containment, so U0377 is not named under Belongs to.
+   - With U0772 (All under sin: sin that reigns and kills, and the dead in trespasses; g10:E07): the Belongs to field of g10:E08, in this unit, records E07 as its broader concept. g09 judged g09:54 and g10:E07 related but distinct: both trace death to the one man ("ὥσπερ γὰρ ἐν τῷ Ἀδὰμ πάντες ἀποθνῄσκουσιν", 1 Cor 15:22), but E07 is all under sin, which entered through one man and reigns, the one man its occasion, while the two men are the centre of g09:54; g10 did not judge that pair. Because a member judged the pair otherwise than the record, the relation is written as disputed.
 
-### U0755. God brings to nothing (καταργέω), and death the last enemy
+### U0755. The last enemy to be brought to nothing is death (ἔσχατος ἐχθρὸς καταργεῖται ὁ θάνατος)
 
 1. **Name**: The last enemy to be brought to nothing is death (ἔσχατος ἐχθρὸς καταργεῖται ὁ θάνατος).
 2. **Description**: God renders powerless what is against him or what is partial: the things that are, the rulers of this age, food and stomach, the partial gifts, every rule and authority, and last of all death, which is swallowed up in victory (1 Cor 1:28; 2:6; 6:13; 13:8-11; 15:24-26, 54-57).
-3. **Original terms**: καταργέω (katargeō, "bring to nothing, render powerless"); ἔσχατος ἐχθρὸς καταργεῖται ὁ θάνατος (eschatos echthros katargeitai ho thanatos, "the last enemy to be brought to nothing is death"); Κατεπόθη ὁ θάνατος εἰς νῖκος (Katepothē ho thanatos eis nikos, "Death has been swallowed up in victory").
+3. **Original terms**: καταργέω (katargeō, "bring to nothing, render powerless"); ἔσχατος ἐχθρὸς καταργεῖται ὁ θάνατος (eschatos echthros katargeitai ho thanatos, "the last enemy to be brought to nothing is death"); Κατεπόθη ὁ θάνατος εἰς νῖκος (Katepothē ho thanatos eis nikos, "Death is swallowed up in victory").
 4. **Includes and excludes**: Includes 1 Cor 1:28; 2:6; 6:13; 13:8-11; 15:24-26, 54-57, with Isa 25:8 and Hos 13:14. Excludes destruction of persons as such.
-5. **Belongs to**: None recorded.
-6. **Contains**: None recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: 1 Corinthians.
 8. **Merged records**: 1Cor.P3.CON12 (g09:55).
 9. **Open disagreements**:
    - From g09:55: the record is built on one verb. Whether the passing of the partial gifts (13:8-11) and of food (6:13) belong to the same idea as the bringing to nothing of the rulers and of death (2:6; 15:24-26), or whether the record groups the uses of a word, is kept open. The verb is also used of the lawless one (2 Thess 2:8) and of the old covenant's glory (2 Cor 3:7-14), in other records.
 
-### U0756. The Lord's supper: sharing in Christ's body and blood, and the new covenant
+### U0756. The Lord's supper (κυριακὸν δεῖπνον): the sharing in the blood and body of Christ, and the new covenant in his blood
 
 1. **Name**: The Lord's supper (κυριακὸν δεῖπνον): the sharing in the blood and body of Christ, and the new covenant in his blood.
 2. **Description**: The cup and the bread are a sharing in the blood and body of Christ, which makes the many one body, the cup is the new covenant in his blood, the eating proclaims his death until he comes, and unworthy eating falls under the Lord's judgement (1 Cor 10:16-21; 11:17-34).
 3. **Original terms**: κυριακὸν δεῖπνον (kyriakon deipnon, "the Lord's supper"); κοινωνία τοῦ αἵματος / τοῦ σώματος τοῦ Χριστοῦ (koinōnia tou haimatos / tou sōmatos tou Christou, "sharing in the blood / body of Christ"); ἡ καινὴ διαθήκη ἐστὶν ἐν τῷ ἐμῷ αἵματι (hē kainē diathēkē estin en tō emō haimati, "is the new covenant in my blood"); εἰς τὴν ἐμὴν ἀνάμνησιν (eis tēn emēn anamnēsin, "in remembrance of me"); ἄχρι οὗ ἔλθῃ (achri hou elthē, "until he comes").
 4. **Includes and excludes**: Includes 1 Cor 10:16-21; 11:17-34, with Luke 22:19-20, Jer 31:31 and Exod 24:8. Excludes ordinary meals at home (11:22, 34).
-5. **Belongs to**: None recorded.
-6. **Contains**: None recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: 1 Corinthians.
 8. **Merged records**: 1Cor.P3.CON18 (g09:56).
 9. **Open disagreements**:
    - From g09:56: the new covenant of 1 Cor 11:25 and U0408 (The new covenant (καινὴ διαθήκη) of the Spirit, written on hearts; g09:64, record 2Cor.CO4) share the term καινὴ διαθήκη. g09 did not merge the records, because the 1 Corinthians record is of the supper; whether the new covenant should be one entry that draws in 1 Cor 11:25 is kept open.
    - With U0606 (Christ's giving of Himself for sins; the unit holding g10:E56 The blood of the covenant and the ransom for many): g09 judged related but distinct: both are the cup as Jesus' blood of the covenant ("ἡ καινὴ διαθήκη ἐστὶν ἐν τῷ ἐμῷ αἵματι", 1 Cor 11:25; "τοῦτο γάρ ἐστιν τὸ αἷμά μου τῆς διαθήκης τὸ περὶ πολλῶν ἐκχυννόμενον εἰς ἄφεσιν ἁμαρτιῶν", Matt 26:28), but E56 is the blood of the covenant and the ransom for many, and its own the supper. g10 judged the same idea: the cup of the supper as the covenant in Christ's blood (1 Cor 11:25; 10:16; Matt 26:27-28); its doubt: 1 Corinthians names the covenant "new" (Jer 31:31) and the sharing in the body and blood, Matthew's text (SBLGNT) has no "new", and g09:56 is the whole of the supper, so E56 may be judged narrower.
 
-### U0757. Freedom and the right given up for others; conscience
+### U0757. "All things are lawful unto me" (Πάντα μοι ἔξεστιν), and the right (ἐξουσία) given up for others; conscience
 
-1. **Name**: "All things are lawful for me" (Πάντα μοι ἔξεστιν), and the right (ἐξουσία) given up for others; conscience.
+1. **Name**: "All things are lawful unto me" (Πάντα μοι ἔξεστιν), and the right (ἐξουσία) given up for others; conscience.
 2. **Description**: The believer's freedom and rights are real but limited by what helps, by what masters, and by the brother's conscience, and the apostle gives up his right to support and makes himself a slave to all to win some (1 Cor 6:12; 8:7-13; 9:1-23; 10:23-33).
-3. **Original terms**: Πάντα μοι ἔξεστιν (Panta moi exestin, "all things are lawful for me"); ἐξουσία (exousia, "right"); ἐλεύθερος (eleutheros, "free"); πᾶσιν ἐμαυτὸν ἐδούλωσα (pasin emauton edoulōsa, "I made myself a slave to all"); συνείδησις (syneidēsis, "conscience"); μηδεὶς τὸ ἑαυτοῦ ζητείτω (mēdeis to heautou zēteitō, "let no one seek his own").
+3. **Original terms**: Πάντα μοι ἔξεστιν (Panta moi exestin, "all things are lawful unto me"); ἐξουσία (exousia, "right"); ἐλεύθερος (eleutheros, "free"); πᾶσιν ἐμαυτὸν ἐδούλωσα (pasin emauton edoulōsa, "I made myself a slave to all"); συνείδησις (syneidēsis, "conscience"); μηδεὶς τὸ ἑαυτοῦ ζητείτω (mēdeis to heautou zēteitō, "let no one seek his own").
 4. **Includes and excludes**: Includes 1 Cor 6:12; 7:21-23; 8:7-13; 9:1-23; 10:23-33. Excludes freedom from slavery as a social state, except as 7:22 relates it to the Lord; the false freedom of 2 Pet 2:19 (U0735) and the freedom of the Spirit in 2 Cor 3:17 (U0763), which are other entries.
-5. **Belongs to**: None recorded.
-6. **Contains**: None recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: 1 Corinthians.
 8. **Merged records**: 1Cor.P3.CON23 (g09:57).
 9. **Open disagreements**:
    - From g09:57: whether 6:12 and 10:23 "Πάντα μοι ἔξεστιν" are the Corinthians' own words is handed on (1Cor.P3.H18); the entry does not rest on it.
    - From U0750 (g09:51.1): whether apostolic authority (ἐξουσία) is a concept that joins 1 Cor 9 and 2 Cor 10:8; 13:10 is kept open there.
 
-### U0758. Mystery (μυστήριον) revealed
+### U0758. The mystery (μυστήριον) hidden from the ages and now made known
 
 1. **Name**: The mystery (μυστήριον) hidden from the ages and now made known.
 2. **Description**: What God hid through past ages and generations and now makes known by the Spirit to his holy ones and through the apostles, his stewards, and through the prophetic Scriptures to all nations: his wisdom foreordained before the ages, the summing up of all things in Christ, Christ among the Gentiles as their hope of glory, the Gentiles as fellow heirs and members of the body, Israel hardened in part until the fullness of the Gentiles comes in, and the change of the living at the last trumpet (1 Cor 2:7; 4:1; 15:51; Rom 11:25; 16:25-26; Eph 1:9-10; 3:3-10; Col 1:26-27; 2:2; 4:3).
-3. **Original terms**: μυστήριον (mystērion, "mystery, hidden purpose now revealed"); θεοῦ σοφία ἐν μυστηρίῳ, ἡ ἀποκεκρυμμένη (theou sophia en mystēriō, hē apokekrymmenē, "God's wisdom in a mystery, the hidden one"); οἰκονόμοι μυστηρίων θεοῦ (oikonomoi mystēriōn theou, "stewards of God's mysteries"); ἰδοὺ μυστήριον ὑμῖν λέγω (idou mystērion hymin legō, "behold, I tell you a mystery"); ἀποκεκρυμμένον ἀπὸ τῶν αἰώνων (apokekrymmenon apo tōn aiōnōn, "hidden from the ages", Eph 3:9; Col 1:26); χρόνοις αἰωνίοις σεσιγημένον (chronois aiōniois sesigēmenon, "kept silent for long ages", Rom 16:25); ἀποκάλυψις (apokalypsis, "revelation"); γνωρίζω (gnōrizō, "make known"); φανερόω (phaneroō, "make manifest"); νῦν (nyn, "now"); Χριστὸς ἐν ὑμῖν (Christos en hymin, "Christ in you/among you", Col 1:27); οἰκονομία τοῦ μυστηρίου (oikonomia tou mystēriou, "administration of the mystery", Eph 3:9).
+3. **Original terms**: μυστήριον (mystērion, "mystery, hidden purpose now revealed"); θεοῦ σοφία ἐν μυστηρίῳ, ἡ ἀποκεκρυμμένη (theou sophia en mystēriō, hē apokekrymmenē, "God's wisdom in a mystery, the hidden one"); οἰκονόμοι μυστηρίων θεοῦ (oikonomoi mystēriōn theou, "stewards of God's mysteries"); ἰδοὺ μυστήριον ὑμῖν λέγω (idou mystērion hymin legō, "Behold, I shew you a mystery"); ἀποκεκρυμμένον ἀπὸ τῶν αἰώνων (apokekrymmenon apo tōn aiōnōn, "hidden from the ages", Eph 3:9; Col 1:26); χρόνοις αἰωνίοις σεσιγημένον (chronois aiōniois sesigēmenon, "kept silent for long ages", Rom 16:25); ἀποκάλυψις (apokalypsis, "revelation"); γνωρίζω (gnōrizō, "make known"); φανερόω (phaneroō, "make manifest"); νῦν (nyn, "now"); Χριστὸς ἐν ὑμῖν (Christos en hymin, "Christ in you/among you", Col 1:27); οἰκονομία τοῦ μυστηρίου (oikonomia tou mystēriou, "administration of the mystery", Eph 3:9).
 4. **Includes and excludes**: Includes 1 Cor 2:7; 4:1; 15:51; the definition of the word in Eph 3:6; the "now" that answers the "once" (Eph 3:5, 10; Col 1:26); the mystery to be proclaimed, for which Paul is bound (Col 4:3-4; Eph 6:19-20); the mystery of Gen 2:24 referred to Christ and the church (U0789). Excludes mysteries spoken in tongues (1 Cor 14:2) and knowing all mysteries without love (13:2), which are limits; "the mystery of lawlessness" (2 Thess 2:7, U0730); secret teaching for a few or a rite for initiates (Rom 16:26 "made known to all the nations"); a mystery that stays hidden; knowledge reached by human search (Eph 3:5). Lies near "the mysteries of the kingdom of heaven" given to the disciples (Matt 13:11) and "things hidden since the foundation" (Matt 13:35), in U0548 (The kingdom of heaven: God's rule come near; g10:E99) and U0576 (Hearing and understanding, against hardening; revelation to infants; g10:E105).
-5. **Belongs to**: None recorded.
-6. **Contains**: U0789 (Marriage referred to Christ and the church; g10:E41) and U0672 (Jew and Gentile one people: the two made one, no distinction; g10:E42), from the Contains field of g10:E40.
+5. **Belongs to**: None.
+6. **Contains**: U0789 (Marriage referred to Christ and the church; g10:E41) [recorded: g10:E40]; U0672 (Jew and Gentile one people: the two made one, no distinction; g10:E42) [recorded: g10:E40].
 7. **Books**: 1 Corinthians, Romans, Ephesians, Colossians.
 8. **Merged records**: 1Cor.P3.CON25 (g09:58); Rom.P3.concept.23, Eph.P3.C003, Col.concept.4 (g10:E40).
 9. **Open disagreements**:
@@ -474,81 +479,83 @@ Pass 3 concept council, last stage. Writer w11, 2026-12-29. The entries follow t
    - With U0842 (The mystery of the faith and of godliness; g11.016), concerning g09:58: g09 judged related but distinct: both are a mystery God has made known, which the church holds ("οἰκονόμους μυστηρίων θεοῦ", 1 Cor 4:1; "ἔχοντας τὸ μυστήριον τῆς πίστεως ἐν καθαρᾷ συνειδήσει", 1 Tim 3:9; "μέγα ἐστὶν τὸ τῆς εὐσεβείας μυστήριον· Ὃς ἐφανερώθη ἐν σαρκί", 3:16), but g11.016 is the mystery confessed as a person manifested and does not speak of the mystery as hidden before the ages, which is its own centre (1 Cor 2:7); its doubt: if every mystery God has made known is taken as one idea, g11.016 belongs with g09:58 and g10:E40. g11 judged the same idea: 1 Cor 2:7 and 4:1 are God's hidden purpose made known and entrusted to stewards, as 1 Tim 3:9, 16; its doubt: g09:58 includes 1 Cor 15:51, a mystery of another content, and 1 Cor 2:7-8 names the crucified Lord of glory as its centre, 1 Timothy the manifested one.
    - With U0842, concerning g10:E40: g10 judged related but distinct: 1 Tim 3:16 ("ὃς ἐφανερώθη ἐν σαρκί ... ἐκηρύχθη ἐν ἔθνεσιν") names as a mystery Christ manifested and proclaimed among the nations, as Col 1:27, but g11.016 is the mystery of the faith and of godliness as the church's confession, E40 the purpose hidden from the ages; its doubt: the φανερόω and the nations of 1 Tim 3:16 match E40, and one idea may be judged. g11 judged the same idea: the mystery whose content is Christ, once hidden and now manifested and proclaimed among the nations, with φανερόω and the proclamation to the nations at both ends (1 Tim 3:16; Col 1:26-27; Rom 16:25-26); its doubt: E40 holds also the summing up of all things in Christ (Eph 1:9-10) and the Gentiles as fellow heirs (Eph 3:6), which 1 Tim 3:16 does not state.
    - Writer's note: g09 and g10 each judged g11.016 related but distinct, and g11 judged it the same idea as both; g09:58 and g10:E40 are one unit by the agreement of g09 and g10.
+   - With U0907 (Grace given before eternal times and manifested now; g12.E37), concerning g10:E40: g12 judged the same idea: the same author names God's purpose kept before the ages and now made manifest ("πρὸ χρόνων αἰωνίων, φανερωθεῖσαν δὲ νῦν", 2 Tim 1:9-10; "τὸ μυστήριον τὸ ἀποκεκρυμμένον ἀπὸ τῶν αἰώνων ... νῦν δὲ ἐφανερώθη", Col 1:26; "πρὸ χρόνων αἰωνίων, ἐφανέρωσεν δὲ καιροῖς ἰδίοις", Titus 1:2-3); its doubt: 2 Timothy names grace given and Colossians a mystery hidden, and Rom 16:25-26, the closest wording, is lacking from the project's text of Romans (2Tim.P3.H07; Titus.handon.4). g10 did not judge the pair. Judged by that member only.
 
-### U0759. The order of God, Christ, man and woman; God all in all
+### U0759. "Ye are Christ's; and Christ is God's" (ὑμεῖς δὲ Χριστοῦ, Χριστὸς δὲ θεοῦ); "that God may be all in all" (ἵνα ᾖ ὁ θεὸς πάντα ἐν πᾶσιν)
 
-1. **Name**: "You are Christ's, and Christ is God's" (ὑμεῖς δὲ Χριστοῦ, Χριστὸς δὲ θεοῦ); "that God may be all in all" (ἵνα ᾖ ὁ θεὸς πάντα ἐν πᾶσιν).
+1. **Name**: "Ye are Christ's; and Christ is God's" (ὑμεῖς δὲ Χριστοῦ, Χριστὸς δὲ θεοῦ); "that God may be all in all" (ἵνα ᾖ ὁ θεὸς πάντα ἐν πᾶσιν).
 2. **Description**: An ordered belonging runs from God through Christ to the church and to man and woman, and ends in the Son's subjection to the Father so that God is all in all (1 Cor 3:21-23; 11:3-16; 15:24-28).
-3. **Original terms**: ὑμεῖς δὲ Χριστοῦ, Χριστὸς δὲ θεοῦ (hymeis de Christou, Christos de theou, "you are Christ's, and Christ is God's"); κεφαλή (kephalē, "head"); ὑποταγήσεται (hypotagēsetai, "will be subjected"); ἵνα ᾖ ὁ θεὸς πάντα ἐν πᾶσιν (hina ē ho theos panta en pasin, "that God may be all in all"); τὰ δὲ πάντα ἐκ τοῦ θεοῦ (ta de panta ek tou theou, "all things are from God").
+3. **Original terms**: ὑμεῖς δὲ Χριστοῦ, Χριστὸς δὲ θεοῦ (hymeis de Christou, Christos de theou, "ye are Christ's; and Christ is God's"); κεφαλή (kephalē, "head"); ὑποταγήσεται (hypotagēsetai, "will be subjected"); ἵνα ᾖ ὁ θεὸς πάντα ἐν πᾶσιν (hina ē ho theos panta en pasin, "that God may be all in all"); τὰ δὲ πάντα ἐκ τοῦ θεοῦ (ta de panta ek tou theou, "all things are from God").
 4. **Includes and excludes**: Includes 1 Cor 3:21-23; 11:3-16; 14:34; 15:24-28. Excludes civil or social ranks except as 7:22 relates them; the sense of κεφαλή is left open (1Cor.P3.H19).
-5. **Belongs to**: None recorded.
-6. **Contains**: None recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: 1 Corinthians.
 8. **Merged records**: 1Cor.P3.CON27 (g09:59).
 9. **Open disagreements**:
    - From g09:59: the command of 14:34-35 against 11:5 is handed on (1Cor.P3.H05).
 
-### U0760. This age passing, and the shortened time
+### U0760. The fashion of this world passeth away (παράγει γὰρ τὸ σχῆμα τοῦ κόσμου τούτου); the time is short
 
-1. **Name**: The form of this world is passing away (παράγει γὰρ τὸ σχῆμα τοῦ κόσμου τούτου); the time has been shortened.
+1. **Name**: The fashion of this world passeth away (παράγει γὰρ τὸ σχῆμα τοῦ κόσμου τούτου); the time is short.
 2. **Description**: This age and its rulers are passing and the time is made short, so that every possession and relation is held loosely, by those on whom the ends of the ages have come (1 Cor 1:20; 2:6-8; 3:18; 7:26-31; 10:11).
-3. **Original terms**: ὁ αἰὼν οὗτος (ho aiōn houtos, "this age"); ὁ καιρὸς συνεσταλμένος ἐστίν (ho kairos synestalmenos estin, "the time has been shortened"); παράγει γὰρ τὸ σχῆμα τοῦ κόσμου τούτου (paragei gar to schēma tou kosmou toutou, "for the form of this world is passing away"); τὰ τέλη τῶν αἰώνων (ta telē tōn aiōnōn, "the ends of the ages").
+3. **Original terms**: ὁ αἰὼν οὗτος (ho aiōn houtos, "this age"); ὁ καιρὸς συνεσταλμένος ἐστίν (ho kairos synestalmenos estin, "the time has been drawn together"); παράγει γὰρ τὸ σχῆμα τοῦ κόσμου τούτου (paragei gar to schēma tou kosmou toutou, "for the fashion of this world passeth away"); τὰ τέλη τῶν αἰώνων (ta telē tōn aiōnōn, "the ends of the ages").
 4. **Includes and excludes**: Includes 1 Cor 1:20; 2:6-8; 3:18; 7:26-31; 10:11. Excludes time measured for travel plans (16:5-8).
-5. **Belongs to**: None recorded.
-6. **Contains**: None recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: 1 Corinthians.
 8. **Merged records**: 1Cor.P3.CON31 (g09:61).
 9. **Open disagreements**:
    - From g09:61: "ὁ θεὸς τοῦ αἰῶνος τούτου" (2 Cor 4:4) is in U0541 (Satan's work against God's work and people; g09:16); whether it belongs to this concept too is kept open.
 
-### U0761. Marriage as one flesh and mutual belonging; singleness as gift
+### U0761. They twain shall be one flesh (ἔσονται οἱ δύο εἰς σάρκα μίαν): what God hath joined together (ὃ ὁ θεὸς συνέζευξεν)
 
-1. **Name**: The two shall become one flesh (ἔσονται οἱ δύο εἰς σάρκα μίαν): what God has joined together (ὃ ὁ θεὸς συνέζευξεν).
-2. **Description**: From the beginning of creation God made them male and female and joins the two into one flesh, so that man must not separate what God has joined and divorce and remarriage are adultery; sexual union makes one flesh, marriage is mutual debt and mutual authority over the body under the Lord's command not to separate, and singleness is a gift for undivided devotion to the Lord, while marriage is no sin (Mark 10:2-12; 12:25; 1 Cor 6:16; 7:1-40).
-3. **Original terms**: ἔσονται οἱ δύο εἰς σάρκα μίαν (esontai hoi dyo eis sarka mian, "the two shall become one flesh"); ὃ ὁ θεὸς συνέζευξεν (ho ho theos synezeuxen, "what God has joined together"); ἀπὸ δὲ ἀρχῆς κτίσεως (apo de archēs ktiseōs, "from the beginning of creation"); ὀφειλή (opheilē, "what is owed"); μὴ χωρισθῆναι (mē chōristhēnai, "not to separate"); ἀμέριμνος (amerimnos, "free from care"); μόνον ἐν κυρίῳ (monon en kyriō, "only in the Lord").
+1. **Name**: They twain shall be one flesh (ἔσονται οἱ δύο εἰς σάρκα μίαν): what God hath joined together (ὃ ὁ θεὸς συνέζευξεν).
+2. **Description**: From the beginning of the creation God made them male and female and joins the two into one flesh, so that man must not separate what God joined and divorce and remarriage are adultery; sexual union makes one flesh, marriage is mutual debt and mutual authority over the body under the Lord's command not to separate, and singleness is a gift for undivided devotion to the Lord, while marriage is no sin (Mark 10:2-12; 12:25; 1 Cor 6:16; 7:1-40).
+3. **Original terms**: ἔσονται οἱ δύο εἰς σάρκα μίαν (esontai hoi dyo eis sarka mian, "they twain shall be one flesh"); ὃ ὁ θεὸς συνέζευξεν (ho ho theos synezeuxen, "what God hath joined together"); ἀπὸ δὲ ἀρχῆς κτίσεως (apo de archēs ktiseōs, "from the beginning of the creation"); ὀφειλή (opheilē, "what is owed"); μὴ χωρισθῆναι (mē chōristhēnai, "not to separate"); ἀμέριμνος (amerimnos, "free from care"); μόνον ἐν κυρίῳ (monon en kyriō, "only in the Lord").
 4. **Includes and excludes**: Includes 1 Cor 6:16, from Gen 2:24; 1 Cor 7:1-40; God's joining from creation (Gen 1:27; 2:24); divorce and remarriage as adultery; marriage absent in the resurrection (Mark 12:25); Herod's unlawful marriage. Excludes sexual immorality, its violation, which is in U0752 (The body belongs to the Lord and will be raised) and U0065 (Holiness; g09:5); and the permission of the law (Deut 24:1), which answered hardness of heart. The entries differ in what they include: g09:62 holds singleness as gift and mutual authority over the body; g11.080 holds divorce and remarriage as adultery and marriage absent in the resurrection.
-5. **Belongs to**: None recorded.
-6. **Contains**: U0240 (mutual belonging, "דּוֹדִי לִי וַאֲנִי לוֹ"; g03 `g03-belonging`), by agreement of g03 and g09: each belongs to the other in equal measure (1 Cor 7:4; Song 2:16; 6:3; 7:11). Both members record the doubt that no wording shows 1 Corinthians takes up the Song, and that the Song speaks of love's belonging and 1 Cor 7 of marital duty, so that the two may be judged related but distinct.
+5. **Belongs to**: None.
+6. **Contains**: U0240 (mutual belonging, "דּוֹדִי לִי וַאֲנִי לוֹ"; g03 `g03-belonging`) [agreed].
 7. **Books**: 1 Corinthians, Mark.
 8. **Merged records**: 1Cor.P3.CON35 (g09:62); Mark.P3.concept.marriage (g11.080).
 9. **Open disagreements**:
    - From g09:62: the meaning of 1 Thess 4:4 "τὸ ἑαυτοῦ σκεῦος κτᾶσθαι" (body or wife) is handed on (1Thess.P3.handed.5); if "wife", the 1 Thessalonians passage bears on this concept. The man and the virgin of 7:36-38 are handed on (1Cor.P3.H12).
    - From g11.080: Mark argues from the creation to the conduct of man and woman (10:6), as 1 Timothy does (2:13; 4:3, in U0876, Answer from the creation; g11.099). The records do not state containment; kept as a relation.
+   - On the agreed relation with U0240: g03 and g09 agreed: each belongs to the other in equal measure (1 Cor 7:4; Song 2:16; 6:3; 7:11). Both members record the doubt that no wording shows 1 Corinthians takes up the Song, and that the Song speaks of love's belonging and 1 Cor 7 of marital duty, so that the two may be judged related but distinct.
 
-### U0762. Carrying the dying of Jesus, so that the life of Jesus is shown; God who raises the dead
+### U0762. Always bearing about in the body the dying of Jesus, that the life also of Jesus might be made manifest (τὴν νέκρωσιν τοῦ Ἰησοῦ ... ἵνα καὶ ἡ ζωὴ τοῦ Ἰησοῦ ... φανερωθῇ); God who raises the dead
 
-1. **Name**: Always carrying about in the body the dying of Jesus, so that the life of Jesus may be shown (τὴν νέκρωσιν τοῦ Ἰησοῦ ... ἵνα καὶ ἡ ζωὴ τοῦ Ἰησοῦ ... φανερωθῇ); God who raises the dead.
+1. **Name**: Always bearing about in the body the dying of Jesus, that the life also of Jesus might be made manifest (τὴν νέκρωσιν τοῦ Ἰησοῦ ... ἵνα καὶ ἡ ζωὴ τοῦ Ἰησοῦ ... φανερωθῇ); God who raises the dead.
 2. **Description**: The apostles' sufferings are a carrying about of the dying of Jesus in their bodies, so that the life of Jesus is shown in their mortal flesh, death working in them and life in the church, in trust in God who raises the dead (2 Cor 1:8-10; 4:7-14; 6:9; 13:4).
 3. **Original terms**: ἡ νέκρωσις τοῦ Ἰησοῦ (hē nekrōsis tou Iēsou, "the dying of Jesus"); ἡ ζωὴ τοῦ Ἰησοῦ (hē zōē tou Iēsou, "the life of Jesus"); ὁ θεὸς ὁ ἐγείρων τοὺς νεκρούς (ho theos ho egeirōn tous nekrous, "God who raises the dead"); ὡς ἀποθνῄσκοντες καὶ ἰδοὺ ζῶμεν (hōs apothnēskontes kai idou zōmen, "as dying, and behold we live").
 4. **Includes and excludes**: Includes 2 Cor 1:8-10; 2:16; 4:7-14; 5:4; 6:9; 7:3; 13:4, with Ps 115:1 LXX at 4:13 and Ps 117:17-18 LXX at 6:9. Excludes death as the end of the ungodly (2:16 "ἐκ θανάτου εἰς θάνατον"), and Christ's death for all (U0606, which holds g09:17 Christ died for us), its ground but a different idea.
-5. **Belongs to**: None recorded.
-6. **Contains**: None recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: 2 Corinthians.
 8. **Merged records**: 2Cor.CO2 (g09:63).
 9. **Open disagreements**:
    - From g09:63: whether it is narrower than U0561 (Affliction (θλῖψις) suffered for the word and the kingdom, and endurance; g09:10) or than U0748 (God's power brought to completion in weakness; g09:50), since 2 Cor 13:4 is in both records, is kept open.
 
-### U0763. The Lord is the Spirit; the Spirit gives life and freedom
+### U0763. The Lord is that Spirit (ὁ δὲ κύριος τὸ πνεῦμά ἐστιν); where the Spirit of the Lord is, there is liberty
 
-1. **Name**: The Lord is the Spirit (ὁ δὲ κύριος τὸ πνεῦμά ἐστιν); where the Spirit of the Lord is, there is freedom.
-2. **Description**: The Lord to whom one turns, as Moses did, is met as the Spirit, and where the Spirit of the Lord is there is freedom, life and transformation (2 Cor 3:6, 16-18; 13:13).
-3. **Original terms**: ὁ δὲ κύριος τὸ πνεῦμά ἐστιν (ho de kyrios to pneuma estin, "now the Lord is the Spirit"); οὗ δὲ τὸ πνεῦμα κυρίου, ἐλευθερία (hou de to pneuma kyriou, eleutheria, "where the Spirit of the Lord is, there is freedom"); τὸ δὲ πνεῦμα ζῳοποιεῖ (to de pneuma zōopoiei, "but the Spirit gives life"); ἡ κοινωνία τοῦ ἁγίου πνεύματος (hē koinōnia tou hagiou pneumatos, "the fellowship of the Holy Spirit").
+1. **Name**: The Lord is that Spirit (ὁ δὲ κύριος τὸ πνεῦμά ἐστιν); where the Spirit of the Lord is, there is liberty.
+2. **Description**: The Lord to whom one turns, as Moses did, is met as the Spirit, and where the Spirit of the Lord is there is liberty, life and transformation (2 Cor 3:6, 16-18; 13:13).
+3. **Original terms**: ὁ δὲ κύριος τὸ πνεῦμά ἐστιν (ho de kyrios to pneuma estin, "now the Lord is that Spirit"); οὗ δὲ τὸ πνεῦμα κυρίου, ἐλευθερία (hou de to pneuma kyriou, eleutheria, "where the Spirit of the Lord is, there is liberty"); τὸ δὲ πνεῦμα ζῳοποιεῖ (to de pneuma zōopoiei, "but the spirit giveth life"); ἡ κοινωνία τοῦ ἁγίου πνεύματος (hē koinōnia tou hagiou pneumatos, "the communion of the Holy Spirit").
 4. **Includes and excludes**: Includes 2 Cor 3:6, 16-18, adapting Exod 34:34; 13:13. Excludes any definition of the relation of the Lord and the Spirit beyond the text's two phrases (2Cor.HO7).
-5. **Belongs to**: U0408 (The new covenant (καινὴ διαθήκη) of the Spirit, written on hearts; g09:64): 2Cor.CO5 belongs to CO4.
-6. **Contains**: None recorded.
+5. **Belongs to**: U0408 (The new covenant (καινὴ διαθήκη) of the Spirit, written on hearts; g09:64) [recorded: g09:64.1].
+6. **Contains**: None.
 7. **Books**: 2 Corinthians.
 8. **Merged records**: 2Cor.CO5 (g09:64.1).
 9. **Open disagreements**:
    - From g09:64.1: whether this entry also belongs to U0622 (The Holy Spirit given to God's people; g09:6) is kept open there.
 
-### U0764. The glory of the Lord beheld with unveiled face, and the change into his image
+### U0764. Beholding with unveiled face the glory of the Lord, we are being changed into the same image (ἀνακεκαλυμμένῳ προσώπῳ τὴν δόξαν κυρίου κατοπτριζόμενοι τὴν αὐτὴν εἰκόνα μεταμορφούμεθα)
 
 1. **Name**: Beholding with unveiled face the glory of the Lord, we are being changed into the same image (ἀνακεκαλυμμένῳ προσώπῳ τὴν δόξαν κυρίου κατοπτριζόμενοι τὴν αὐτὴν εἰκόνα μεταμορφούμεθα).
 2. **Description**: The glory on Moses' face was being set aside and veiled, but all who turn to the Lord behold his glory with unveiled face and are changed into the same image from glory to glory, for God's glory is in the face of Christ, the image of God (2 Cor 3:7-18; 4:3-6).
 3. **Original terms**: ἀνακεκαλυμμένῳ προσώπῳ (anakekalymmenō prosōpō, "with unveiled face"); κάλυμμα (kalymma, "veil"); κατοπτριζόμενοι (katoptrizomenoi, "beholding as in a mirror"); μεταμορφούμεθα (metamorphoumetha, "we are being transformed"); εἰκὼν τοῦ θεοῦ (eikōn tou theou, "image of God"); ἐν προσώπῳ Χριστοῦ (en prosōpō Christou, "in the face of Christ").
 4. **Includes and excludes**: Includes 2 Cor 3:7-18; 4:3-6. Excludes the future weight of glory (4:17), in U0696 (The tent and the building from God; g09:1.2.2), and the minds blinded by the god of this age, in U0724 (The mind (νόημα) hardened, blinded and corrupted; g09:16.2).
-5. **Belongs to**: U0408 (The new covenant (καινὴ διαθήκη) of the Spirit, written on hearts; g09:64): 2Cor.CO6 belongs to CO4.
-6. **Contains**: None recorded.
+5. **Belongs to**: U0408 (The new covenant (καινὴ διαθήκη) of the Spirit, written on hearts; g09:64) [recorded: g09:64.2].
+6. **Contains**: None.
 7. **Books**: 2 Corinthians.
 8. **Merged records**: 2Cor.CO6 (g09:64.2).
 9. **Open disagreements**:
