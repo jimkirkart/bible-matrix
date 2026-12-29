@@ -140,7 +140,7 @@ Compiled by council member r01 on 2026-12-29. Notes: `../notes/2026-12-29-r01.md
 - **Books and records.** Every book of this set hands on the same matter: Genesis Gen.P3.H.016; Exodus Exod.P3.H03; Job H-Job-01; Psalms Ps.P3.H02; Leviticus H-Lev-01; Numbers Num.P3.H.001; Deuteronomy Deut.ho.1; Joshua Josh.P3.handed.4; Judges Judg.P3.H03 (whose second part, the suspended nun of Judg 18:30, is entered at r01-125); 1 Samuel 1Sam.ho.2; 2 Samuel 2Sam.ho.1; Ruth H-Ruth-01; Ecclesiastes H-Eccl-01; Song of Songs H-Song-01; Proverbs H-Prov-01; Obadiah Obad.P3.H09; Jonah Jonah.P3.H-14; Amos H-Amos-01; Hosea H-Hos-01; Micah H-Mic-01; Isaiah Isa.P3.H01; Joel H-Joel-01; Habakkuk H-Hab-01; Zephaniah H-Zeph-01; Daniel H-Dan-21. Outside this set the same matter is handed on by: 1 Chronicles 1Chr.handon.1; 1 Corinthians 1Cor.P3.H01; 1 John H-1Jn-16; 1 Kings 1Kgs.P3.H-02; 1 Peter H-1Pet-02; 1 Thessalonians 1Thess.P3.handed.9; 2 Chronicles 2Chr.P3.handed.01; 2 Corinthians 2Cor.HO15; 2 John H-08; 2 Kings H-05; 2 Peter H-2Pet-11; 2 Thessalonians H-02; 3 John H-06; Ephesians Eph.P3.HO001; Esther H-Esth-06; Ezekiel Ezek.ho.1; Ezra Ezra.ho.2; Galatians Gal.P3.H017; Haggai Hag.ho.1; Hebrews Heb.P3.H.002; James H-Jas-01; Jeremiah Jer.P3.H-15; Jude H-Jude-04; Lamentations Lam.P3.H03; Luke Luke.P3.H-12; Malachi Mal.ho.1; Nehemiah Neh.ho.3; Philemon H-11; Philippians Phil.P3.H.001; Romans Rom.P3.handed.18; Titus Titus.handon.7; Zechariah H-Zech-01. The challenge to the date of Nahum is a separate matter (r01-239).
 - **The matter.** Each analyst used the fact of the order of writing for his book, verified it against the text (each record states the verification and the passages it rests on), and did not sign, because the analyst's brief confined writing to the book's folder while the Pass 3 instructions direct a verifier to sign. Several analysts give the signature they would have written (Ruth, Joel, Habakkuk, Zephaniah: "2026-12-29, <analyst>, verified"). Two records add a qualification: the Habakkuk analyst verified consistency with the stated basis, not the tradition itself (Seder Olam not read); the Obadiah analyst read Seder Olam Rabbah 20 in the library and found it supports the entry in substance (see r01-194 for the dispute over Obadiah's date). The Judges analyst could not verify one statement of the record (that the nun of 18:30 is written suspended).
 - **Positions.** None in dispute about the facts themselves in these records (apart from those entered separately). The dispute was one of procedure.
-- **What would settle it.** Settled in principle by the Pass 3 instructions as they now stand (commit 161da6c, 2026-12-29, section "Reference of facts"): the analyst writes each signature in the reference "notwithstanding any limit that the brief sets on where else to write", pulling the work of others first and pushing at once after. What remains is the act: each analyst who verified a fact appends the signature (date, time in UTC, analyst identifier) to that fact's own list in `facts/order-of-writing.json`. As at this register's date every fact in the reference still has no signatures. Whether a verification recorded earlier in a book's notes may be signed later by the same analyst, or must be made again, is for the agent that assigns the work.
+- **What would settle it.** Settled in principle by the Pass 3 instructions as they now stand (commit 161da6c, 2026-12-29, section "Reference of facts"): the analyst writes each signature in the reference "notwithstanding any limit that the brief sets on where else to write", pulling the work of others first and pushing at once after. What remains is the act: each analyst who verified a fact appends the signature (date, time in UTC, analyst identifier) to that fact's own list in `facts/order-of-writing.json`. When the entries for the earlier books of this set were written, every fact in the reference had no signatures. By the close of this register (2026-12-29), members of the standing council had begun to verify and sign (commits ef2728d, 25709cd, 99a747b, 6b5365d, 25c85da, 2f42d91): 29 of the 66 book facts carry one signature. Of this set's 26 books, 12 are signed (Deuteronomy, Joshua, Judges, 1 Samuel, 2 Samuel and Ruth by council-g02; Micah, Isaiah, Joel, Habakkuk, Zephaniah and Daniel by council-g04) and 14 are not (Genesis, Exodus, Job, Psalms, Leviticus, Numbers, Ecclesiastes, Song of Songs, Proverbs, Obadiah, Jonah, Amos, Hosea, Nahum). council-g04 left Nahum unsigned for the conflict at r01-239 and reported it to the project director. The book analysts' own verifications, recorded in their notes, have not been signed by them. Whether those may still be signed by the same analysts, or whether the council members' verification stands in their place, is for the agent that assigns the work. This member signed none, having verified none of the facts himself.
 - **Changes requested.** A signature on each of the facts named, by its verifying analyst.
 
 ---
@@ -1994,3 +1994,117 @@ Zephaniah records gathered into earlier entries: H-Zeph-01 (r01-016), H-Zeph-02 
 - **Books and records.** Zephaniah: H-Zeph-12 (Zeph.P3.corr.8).
 - **Positions.** Probably the humble of 2:3; not decided. The masculine plural follows the feminine singular city, and 3:8 is a sentence on the nations.
 - **What would settle it.** The concept study of waiting for YHWH.
+
+---
+
+## Daniel
+
+Daniel records gathered into earlier entries: H-Dan-19 (r01-054), H-Dan-21 (r01-016). The links of Dan 6 to Esther and of Dan 9 to Nehemiah, which the Esther and Nehemiah analysts hand on, are at r01-121.
+
+### r01-292. The dates of Dan 1:1 ("the third year of Jehoiakim") and 2:1 ("the second year" of Nebuchadnezzar), and the direction between 2 Chr 36 and Dan 1; 9
+
+- **Books and records.** Daniel: H-Dan-01 (Dan 1:1; Jer 25:1; 46:2; 2 Kgs 24:1; Dan.1.1a>L0 removed; Dan.P3.ref.7); H-Dan-02 (Dan 1:5, 18; 2:1). Outside this set: 2Chr.P3.handed.05 (2 Chr 36:6-7, 21 and Dan 1:1-2; 9:2; 2Chr.P3.reading.07; 2Chr.36.5a>L1 held; inbound Dan.9.1a), which names the Daniel analyst's reading and the dates.
+- **Positions.** Jer 25:1 and 46:2 make the fourth year of Jehoiakim the first year of Nebuchadnezzar and the year of Carchemish; Dan 1:1 has the third year. The Daniel analyst records both as the texts give them and does not harmonise them: two reckonings of a king's years (counting or not counting the accession year) are commonly proposed to join them, but no text of Scripture states which reckoning each book uses. The same question touches 2:1 beside the three years of training (1:5, 18): the text does not say whether chapter 2 comes after the end of the training. The 2 Chronicles analyst holds the direction between 2 Chr 36 and Daniel open: both report the vessels taken in Jehoiakim's reign, and both read Jeremiah's seventy years with «לְמַלֹּאות».
+- **What would settle it.** A statement in Scripture, or in the reference of facts with a signed basis, of the reckoning used by Daniel and by Jeremiah (Daniel); the Daniel analyst's reading and the dates (2 Chronicles), that is, the order of writing between Daniel (605-530 BC in the reference) and Chronicles.
+
+### r01-293. Who Darius the Mede is
+
+- **Books and records.** Daniel: H-Dan-03 (Dan 6:1; 9:1; 11:1; 6:29; Dan.P3.ref.5).
+- **Positions.** Named as the text does: Darius the Mede, son of Ahasuerus, of the seed of the Medes, made king over the kingdom of the Chaldeans (the passive «הָמְלַךְ», 9:1, says he was made king by another), aged about sixty-two; 6:29 names him with Cyrus. No other book of Scripture names him, and he is not identified with a person known from other sources.
+- **What would settle it.** A text of Scripture naming him, or a fact in the reference of facts with a signed basis.
+
+### r01-294. In what sense Nebuchadnezzar is Belshazzar's "father"
+
+- **Books and records.** Daniel: H-Dan-04 (Dan 5:2, 11, 13, 18, 22; Dan.P3.ref.4).
+- **Positions.** The text's words are kept. "Father" in Hebrew and Aramaic can mean an ancestor or a predecessor; the book does not say which. The queen says "the king your father" three times in one verse (5:11), so the relation is stressed but not explained.
+- **What would settle it.** A statement in Scripture or a signed fact in the reference of facts.
+
+### r01-295. The four kingdoms of Daniel 2 and 7, and especially the fourth
+
+- **Books and records.** Daniel: H-Dan-05 (Dan 2:39-43; 7:17, 23; 8:20-21; Dan.P3.image.1, image.7, struct.12). Related: r01-296, r01-301.
+- **Positions.** Only the first (Babylon, 2:38) is named in chapters 2 and 7; chapter 8 names Media and Persia and Greece but does not number them; the synopses do not identify the second, third and fourth. Two main readings are held: (a) Babylon, Media, Persia, Greece, taking Media apart from Persia as in 5:28 and 6:1; (b) Babylon, Media-Persia, Greece, Rome, taking "Media and Persia" as one kingdom as in 8:20. The New Testament's reading of 7:13 and 9:27 places the fulfilment of the kingdom in the days of Jesus, which bears on the question but does not name the fourth kingdom.
+- **What would settle it.** A text of Scripture that names the kingdoms of chapters 2 and 7.
+
+### r01-296. Whether the little horn of Daniel 7, the little horn of Daniel 8 and the king of 11:21-45 are one figure
+
+- **Books and records.** Daniel: H-Dan-06 (Dan 7:8, 24-25; 8:9-12, 23-25; 11:21-45; Dan.P3.struct.12).
+- **Positions.** Observation: the three share a shape (speaking against God, warring on the holy ones, a sudden end) but not their wording. Chapter 8's horn comes from one of four horns of Greece (8:8-9, 21-23); chapter 7's horn comes from the fourth beast, which is not named. Not decided.
+- **What would settle it.** The identity of the fourth kingdom (r01-295).
+
+### r01-297. "The holy ones of the Most High" (Daniel 7)
+
+- **Books and records.** Daniel: H-Dan-07 (Dan 7:18, 21, 22, 25, 27; 8:24; 12:7; Dan.P3.sense.2, ref.23).
+- **Positions.** Undecided. (1) God's people on earth: they are warred against and prevailed over (7:21), given into the horn's hand (7:25), and "the people of the holy ones" (7:27; 8:24) and "the holy people" (12:7) are human. (2) Heavenly beings: the word means heavenly beings in 4:10, 14, 20 and 8:13.
+- **What would settle it.** No further text in Scripture is clearer than 7:27 (the analyst); the concept council's reading.
+
+### r01-298. "One like a son of man" (Dan 7:13): an individual or the holy ones; and Ezek 1:26
+
+- **Books and records.** Daniel: H-Dan-08 (Dan 7:13-14, 18, 27; Ezek 1:26; Mark 14:62; Matt 26:64; Dan.7.13a>L3 removed; Dan.P3.reading.1, sense.15). Related, outside this set and not gathered (each concerns the New Testament end of Dan 7:13): Mark.P3.H-05 (allusion or quotation at Mark 13:26 and 14:62; the Mark analyst keeps allusion, against the Pass 2 Daniel analyst's argument for quotation); Mark.P3.H-04 (the scope of Mark 13:24-30); Matthew H-04 (the cosmic signs of Matt 24:29); Rev.P3.H03 (Rev 1:7, Matt 24:30, Dan 7:13 and Zech 12:10).
+- **Positions.** For the first hearers either reading was open: the figure receives what the holy ones receive (7:14, 18, 27), and he comes with the clouds as the Lord does in Ps 104:3 and Isa 19:1. Later Scripture applies the figure to Jesus as an individual. The Ezekiel contact ("a likeness as the appearance of a man", Ezek 1:26) is held as an observation and not as a link, because no words are shared beyond a comparison with a man.
+- **What would settle it.** A second analyst's reading of Ezek 1:26 beside Dan 7:13; the Ezekiel analyst may judge the contact from his side. For the kind of the Mark link, a council decision on the name of the kind for an unmarked phrase of four or more words (Mark).
+
+### r01-299. "The prince of the host" (Dan 8:11) and "the prince of princes" (8:25)
+
+- **Books and records.** Daniel: H-Dan-09 (Dan.P3.title.10, sense.25).
+- **Positions.** Undecided. (1) God himself: the regular offering and the sanctuary are "his" (8:11). (2) A chief heavenly prince such as Michael (10:13, 21; 12:1): «שַׂר» is used of heavenly princes in chapters 10-12.
+- **What would settle it.** None in Scripture beyond these verses (the analyst); the concept council's reading.
+
+### r01-300. The 2,300 evening-mornings (Dan 8:14)
+
+- **Books and records.** Daniel: H-Dan-10 (Dan 8:14, 26; Dan.P3.sense.20).
+- **Positions.** Undecided between 2,300 days and 1,150 days. The question in 8:13 is about the regular offering of evening and morning; Gen 1 counts days as evening and morning.
+- **What would settle it.** None in Scripture (the analyst).
+
+### r01-301. Whether Dan 8:13; 9:27; 11:31; 12:11 describe one desecration or more
+
+- **Books and records.** Daniel: H-Dan-11 (Matt 24:15; Mark 13:14; Dan.P3.struct.10, reading.2, sense.7).
+- **Positions.** The refrain is recorded and the events not identified; the wording differs at each place, 11:31 and 12:11 being closest. Jesus speaks of the abomination "spoken of through Daniel the prophet" as still to come in his day. 1 Macc 1:54 uses the words of the desecration under Antiochus IV (outside reading).
+- **What would settle it.** The identity of the king of chapter 11 (r01-304), and the reading of Matt 24:15 by the Matthew analyst.
+
+### r01-302. The seventy sevens (Dan 9:24-27)
+
+- **Books and records.** Daniel: H-Dan-12 (Dan 9:24-27; Jer 29:10; Isa 44:28; Exod 30:29; Dan.P3.sense.4, 5, 6, 22; Dan.P3.reading.24; Dan.P3.link.a8). Related: r01-309.
+- **Positions.** The text is written as it stands and each question left open. The starting word, "the going out of the word to restore and build Jerusalem" (9:25): the word to Jeremiah (Jer 29:10), Cyrus's word foretold in Isa 44:28 («וְלֵאמֹר לִירוּשָׁלַםִ תִּבָּנֶה»), or a later decree. The division of 9:25: the Masoretic accent puts a break after "seven sevens", giving an anointed one after seven sevens; without it the anointed one comes after sixty-nine sevens. The subject of 9:27: the leader who is to come (9:26) is nearest; the anointed one is possible. What "a most holy" is (compare Exod 30:29) is left open.
+- **What would settle it.** A text of Scripture that interprets 9:24-27; none does explicitly (the analyst).
+
+### r01-303. The speakers of Daniel 10-12, and whether either is Gabriel
+
+- **Books and records.** Daniel: H-Dan-13 (Dan 10:5-6, 10, 16, 18; 12:6-7; 8:16; 9:21; Ezek 9:2; Dan.P3.ref.13).
+- **Positions.** Named as the text does and not joined. The man in linen shares Ezekiel's figure (link Dan.10.4a>L1). "One like the likeness of the sons of men" (10:16) and "one like the appearance of a man" (10:18) may be the same as the man in linen or another.
+- **What would settle it.** None in Scripture beyond these verses; Rev 1:13-15 takes up the features of 10:5-6 for Christ (an inbound link of Revelation), which the council may weigh.
+
+### r01-304. Whether Dan 11:36-45 continues the king of 11:21-35 or turns to a later king
+
+- **Books and records.** Daniel: H-Dan-14 (Dan 11:21-45; 2 Thess 2:4; Dan.P3.reading.14). Outside this set: 2 Thessalonians H-04 (the identity of the restrainer, the man of lawlessness, the apostasy and the temple of God in 2 Thess 2:3-7; 2Thess.2.1b, 2Thess.2.5b, 2Thess.P3.ref.12-15), which bears on the same figure from the later end.
+- **Positions.** The text gives no break at 11:36, and "the king" is the subject; but the details of 11:40-45 are not those of the rest of the chapter in the same manner, and "at the time of the end" (11:40) marks the end. Paul applies the words of 11:36 to a figure still to come (2 Thess 2:4). The Daniel analyst does not decide. The 2 Thessalonians analyst: the text does not establish the identities; the readers knew them from Paul's oral teaching (2:5-6), which Scripture does not record; the descriptions are taken from Dan 11:36 and Ezek 28:2, and the destruction from Isa 11:4; no identification is recorded, and outside readings are to be recorded as such.
+- **What would settle it.** A further text of Scripture; the Thessalonians analyst's judgement of 2 Thess 2:4 (which is given: no identification is established); the concept study, if it finds later Scripture that names them.
+
+### r01-305. Whether "many" in Dan 12:2 means all the dead or some
+
+- **Books and records.** Daniel: H-Dan-15 (Dan 12:2; Isa 53:11-12; John 5:28-29; Acts 24:15; Dan.P3.sense.13). Named at r01-187.
+- **Positions.** Undecided in Daniel itself. «רַבִּים» can name a whole multitude (Isa 53:11-12); later Scripture speaks of all who are in the tombs (John 5:28-29; Acts 24:15).
+- **What would settle it.** The New Testament readings, for those who read Daniel within the whole of Scripture.
+
+### r01-306. The 1,290 and 1,335 days (Dan 12:11-12) and "a time, times and a half" (12:7)
+
+- **Books and records.** Daniel: H-Dan-16 (Dan 12:7, 11, 12; 7:25; Rev 12:6, 14).
+- **Positions.** The numbers are recorded as given. Revelation counts 1,260 days beside "a time, times and half a time" (Rev 12:6, 14).
+- **What would settle it.** None in Scripture beyond these (the analyst).
+
+### r01-307. Whether the «דנאל» of Ezek 14:14, 20; 28:3 is this Daniel
+
+- **Books and records.** Daniel: H-Dan-17 (Ezek 14:14, 20; 28:3; Dan.4.4a>L2 removed; Dan.P3.ref.1). Outside this set: Ezek.ho.4 (Ezek.ref.5; Ezek.ws.5).
+- **Positions.** Both analysts leave it undecided. Ezekiel's spelling is without yod («דנאל»), and he is named with Noah and Job, figures of the ancient world. Ezek 28:3 ("wiser than Daniel; no hidden thing is hidden from you") fits Daniel's book, but the words differ from Dan 4:6 (the Daniel analyst). The book of Daniel spells its hero «דָּנִיֵּאל» (Dan 1:6), a younger contemporary of Ezekiel; Jub 4:20 knows an antediluvian Danel, and the Ugaritic Aqhat text is adduced; the sense of 14:14 does not depend on the identity (the Ezekiel analyst). The authorship record for Daniel cites Ezekiel as a witness to Daniel; that is a matter for the reference of facts (the Daniel analyst).
+- **What would settle it.** The Ezekiel analyst's reading (given: undecided) and the authorship record's handling of the spelling (Daniel); an edition of the Ugaritic text in the library, and the council's judgement (Ezekiel). **Citation needed:** the Ugaritic Aqhat text.
+
+### r01-308. The lion, leopard and bear of Hos 13:7-8 and the beasts of Dan 7:4-6
+
+- **Books and records.** Daniel: H-Dan-18 (Dan.7.4a>L1 removed; Dan.P3.image.7).
+- **Positions.** Observation only. The animals are shared; in Hosea they picture YHWH's judgement, in Daniel kingdoms; Jer 5:6 also has lion, wolf and leopard. No Hosea record takes it up.
+- **What would settle it.** A second analyst's judgement whether the shared animals are enough for an allusion.
+
+### r01-309. "The leader of the covenant" (Dan 11:22) and "an anointed one, a leader" (9:25) or the one cut off (9:26)
+
+- **Books and records.** Daniel: H-Dan-20 (Dan 9:25, 26; 11:22; Dan.11.21a>L1 removed; Dan.P3.sense.6). Related: r01-302, r01-304.
+- **Positions.** Not decided; only the word «נָגִיד» is shared.
+- **What would settle it.** The identity of the king of chapter 11 and of the anointed ones (r01-302, r01-304).
