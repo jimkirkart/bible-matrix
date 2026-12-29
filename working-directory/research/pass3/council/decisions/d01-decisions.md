@@ -762,3 +762,129 @@ Each section is headed by the units concerned and gives the question, the entrie
 
 **Change to the list.** None.
 
+### D01-55. U0036 (within the unit): YHWH with the chosen man and YHWH with his people
+
+**Question.** Whether the records of U0036 speak of one idea, the Genesis record speaking of God's being with individuals and the Exodus record of his going in the midst of a people (from g01-037), and the presence with the chosen man and in the midst of the people being kept open by g02.E069.
+
+**Entries and records.** U0036 merges g01-037 (Gen.P3.C.017, Exod.P3.CON13), g02.E069 (Josh.P3.concept.6, 1Sam.concept.7) and g06.26 (1Chr.concept.8, Hag.concept.6).
+
+**Options and support.**
+1. One idea: the same promise in the same words passes from the fathers to Moses, to Joshua, to Solomon and to the people: «וְאֶהְיֶה עִמְּךָ» (Gen 26:3; 31:3), «כִּי־אֶהְיֶה עִמָּךְ» (Exod 3:12), «כַּאֲשֶׁר הָיִיתִי עִם־מֹשֶׁה אֶהְיֶה עִמָּךְ לֹא אַרְפְּךָ וְלֹא אֶעֶזְבֶךָּ» (Josh 1:5), «לֹא יַרְפְּךָ וְלֹא יַעַזְבֶךָּ» (1 Chr 28:20), and to the people in the plural, «לֹא אוֹסִיף לִהְיוֹת עִמָּכֶם» (Josh 7:12), «כִּי־אֲנִי אִתְּכֶם» (Hag 2:4). Exod 33:16 joins the leader and the people in one presence: «בְּלֶכְתְּךָ עִמָּנוּ וְנִפְלֵינוּ אֲנִי וְעַמְּךָ».
+2. Two: the presence with one chosen servant for his task, and the presence going in the midst of a people with pillar, messenger and face.
+
+**Decision and reason.** One idea. The text passes the one promise, "I will be with you", from the chosen man to the people and back in the same words, and Exod 33:16 and Josh 1:5 with 7:12 state the two together. The scope differs, as g06 wrote; the idea does not.
+
+**Change to the list.** None.
+
+### D01-56. U0036 and U0039: YHWH with his people, and YHWH dwelling in their midst
+
+**Question.** Whether YHWH's dwelling in the midst of his people (U0039; for g06, g06.47 in Zion) is the same idea as YHWH with his people (U0036; g06.26); and whether the part of Num.P3.C.001 (in U0039) that speaks of presence "in their midst" as the ground of victory, and its absence as the ground of defeat (Num 14:42-44), belongs to U0039 or to U0036.
+
+**Entries and records.** g06 kept g06.26 and g06.47 apart; g01-040 records U0039 beneath U0036; g05 judged G05-072 narrower than g01-037.
+
+**Options and support.**
+1. One concept: the Zechariah record includes «אֱלֹהִים עִמָּכֶם» (Zech 8:23), and Hag 2:4-5 sets «כִּי־אֲנִי אִתְּכֶם» beside «וְרוּחִי עֹמֶדֶת בְּתוֹכְכֶם».
+2. Two concepts: the dwelling (שָׁכַן בְּתוֹךְ) is YHWH's coming to live among his people in the sanctuary he commanded and in the city (Exod 25:8 «וְעָשׂוּ לִי מִקְדָּשׁ וְשָׁכַנְתִּי בְּתוֹכָם»; 29:45-46; Zech 2:14 «הִנְנִי־בָא וְשָׁכַנְתִּי בְתוֹכֵךְ»), while YHWH with his people is his presence with them for their journey, their work and their wars.
+
+**Decision and reason.** Two concepts, U0039 beneath U0036 as the list already places it. The dwelling has its own verb, its own place (the sanctuary, the camp, the house, the city) and its own conditions of purity (Num 35:34), and the text gives it as the purpose of the exodus (Exod 29:46 «לְשָׁכְנִי בְתוֹכָם»). The presence "with" goes with a servant or a people wherever they go. Hag 2:4-5 and Zech 8:23 set the two side by side, which relates them. Num 14:42-44 speaks of the presence for war, «כִּי אֵין יְהוָה בְּקִרְבְּכֶם ... וְלֹא־יִהְיֶה יְהוָה עִמָּכֶם», in the words of U0036, and is a passage of that concept; the Numbers record, whose centre is the dwelling in the camp, stays in U0039.
+
+**Change to the list.** None. The concept study of U0036 is to weigh Num 14:42-44 (with Exod 33:3, 5).
+
+### D01-57. U0037 (within the unit): whether Gen 32 belongs to the messenger of YHWH or to the face of God
+
+**Question.** Whether Gen 32 (the one who wrestled with Jacob, named «אִישׁ», whom Hos 12:5 names a messenger) belongs in U0037 or in U0041 (the face of God).
+
+**Entries and records.** U0037 merges g01-038 (Gen.P3.C.027) and g02.E092 (Judg.P3.CON12).
+
+**Options and support.**
+1. U0037: Hosea names the one Jacob strove with «מַלְאָךְ» (Hos 12:5), beside «שָׂרָה אֶת־אֱלֹהִים» (12:4); and Jacob says he has seen God (Gen 32:31), which is the "seeing of God" of U0037's name, as in Judg 6:22; 13:22.
+2. U0041: «כִּי־רָאִיתִי אֱלֹהִים פָּנִים אֶל־פָּנִים» (Gen 32:31) is the face of God seen.
+
+**Decision and reason.** Gen 32 belongs in U0037, and Gen 32:31 is a passage also of U0041. The concept of U0037 is the messenger in whom God is met and the fear of having seen God, which Gen 32:31 and Judg 6:22-23; 13:22 state in the same terms; Hosea's naming of the messenger is later Scripture saying who Jacob met, recorded apart. The words "face to face" make the verse a passage of the face of God as well.
+
+**Change to the list.** None. The concept study of U0041 is to weigh Gen 32:31.
+
+### D01-58. U0038 (within the unit): the glory of YHWH in Exodus and in Ezekiel
+
+**Question.** Whether g01-039 and G05-071 are one idea, g05 having noted that g01-039 includes the glory gained over Pharaoh (Exod 14:4), a different use of כבד, and that G05-071 has the departure and return of the glory, which Exodus has not.
+
+**Entries and records.** U0038 merges g01-039 (Exod.P3.CON14) and G05-071 (Ezek.concept.1).
+
+**Options and support.**
+1. One idea: the glory seen and filling the dwelling (Exod 40:34-35) is the glory that departs from the house and returns to fill it (Ezek 10:18; 43:2-5 «וְהִנֵּה מָלֵא כְבוֹד־יְהוָה הַבָּיִת»), and Ezek 44:4 agrees word for word with 1 Kgs 8:11.
+2. Division: Exod 14:4, 17-18 «וְאִכָּבְדָה בְּפַרְעֹה» is YHWH gaining honour, not the glory seen.
+
+**Decision and reason.** One idea, not divided. The glory that fills the dwelling in Exodus and the house in Kings is the glory whose departure and return Ezekiel sees, in the same words; the departure answers the threatened withdrawal of Exod 33:3. The niphal of Exod 14:4, 17-18 is a different use of the verb; it is a passage for the concept study to test against the concept, and it does not divide the unit.
+
+**Change to the list.** None. The concept study of U0038 is to test Exod 14:4, 17-18.
+
+### D01-59. U0039 (within the unit): the Joel and Zephaniah records, the sanctuary, and Ezek 48:35
+
+**Question.** Whether the merge of the Joel and Zephaniah records in g04.54 holds (the Joel record's centre being the knowing of YHWH by his acts, the Zephaniah record's his presence as righteous and saving king); whether, as g04 noted, the sanctuary and its conditions of purity make g01-040 a distinct idea; and whether Ezek.concept.26, resting on the single passage Ezek 48:35, belongs.
+
+**Entries and records.** U0039 merges g01-040 (Exod.P3.CON23, Lev.P3.concept.9, Num.P3.C.001), g04.54 (Joel.P3.concept.9, Zeph.P3.concept.12), G05-072 (Ezek.concept.25, Ezek.concept.26, 1Kgs.P3.concept.06) and g06.47 (Zech.P3.concept.5).
+
+**Options and support.**
+1. One concept: «וִידַעְתֶּם כִּי בְקֶרֶב יִשְׂרָאֵל אָנִי» (Joel 2:27) and «מֶלֶךְ יִשְׂרָאֵל יְהוָה בְּקִרְבֵּךְ» (Zeph 3:15, 17) are both YHWH in the midst of his people, and the Zephaniah record names Joel 2:27; Joel joins the knowing to the presence as Exod 29:45-46 does («וְשָׁכַנְתִּי בְּתוֹךְ ... וְיָדְעוּ כִּי אֲנִי יְהוָה»); Ezek 48:35 «וְשֵׁם־הָעִיר מִיּוֹם יְהוָה שָׁמָּה» names the city by the same presence.
+2. Division: two entries joined as related (Joel and Zephaniah); the sanctuary as a separate idea; a single passage as no concept.
+
+**Decision and reason.** One concept, not divided. Every record of the unit speaks of YHWH present in the midst of his people, and the texts join them in their own words: Joel takes up the formula of Exod 29:45-46, and Zephaniah names Joel. The knowing by his acts is the purpose the formula itself gives the presence; the king in the midst is the presence named by his rule; the sanctuary is the place the dwelling is given in the wilderness, and its purity the condition of his dwelling (Num 35:34). Ezek 48:35 is a single verse, but it is the end of Ezekiel's account of the glory's departure and return (U0038) and names the city by the concept, so it belongs as one passage within it.
+
+**Change to the list.** None.
+
+### D01-60. U0040 (within the unit): the city, the house and the chosen place
+
+**Question.** Whether the city (Zion, Jerusalem) and the house called by the name are one concept, and whether the chosen place of Deuteronomy is the same idea as either; the unit was formed by a chain of "same idea" pairs while several pairs within it were judged otherwise (see the list).
+
+**Entries and records.** U0040 merges g01-041 (Ps.P3.CON06), g02.E037 (Deut.concept.14, Josh.P3.concept.25), g04.44 (Isa.P3.CON21), G05-070 (Jer.P3.concept.22, 1Kgs.P3.concept.05, 2Kgs.P3.concept.20), g06.17 (1Chr.concept.6, 2Chr.P3.concept.06, Hag.concept.1, Zech.P3.concept.14, Ezra.concept.3) and g07.E22 (Neh.concept.23).
+
+**Options and support.**
+1. One concept: the texts name the city and the house together as the one place YHWH chose for his name: «הָעִיר הַזֹּאת אֲשֶׁר־בָּחַרְתִּי אֶת־יְרוּשָׁלִַם וְאֶת־הַבַּיִת אֲשֶׁר אָמַרְתִּי יִהְיֶה שְׁמִי שָׁם» (2 Kgs 23:27); «דֶּרֶךְ הָעִיר אֲשֶׁר בָּחַרְתָּ בָּהּ וְהַבַּיִת אֲשֶׁר־בָּנִתִי לִשְׁמֶךָ» (1 Kgs 8:44); «בִּירוּשָׁלִַם הָעִיר אֲשֶׁר בָּחַרְתִּי לִי לָשׂוּם שְׁמִי שָׁם» (1 Kgs 11:36), in the words of Deuteronomy's «הַמָּקוֹם אֲשֶׁר־יִבְחַר יְהוָה ... לָשׂוּם אֶת־שְׁמוֹ שָׁם» (Deut 12:5). Jeremiah calls Shiloh «מְקוֹמִי אֲשֶׁר בְּשִׁילוֹ אֲשֶׁר שִׁכַּנְתִּי שְׁמִי שָׁם בָּרִאשׁוֹנָה» and threatens the house called by the name with Shiloh's end (Jer 7:12-14), so that the chosen place is one idea from Shiloh to Zion.
+2. Two or three concepts: the city and mountain (g01-041, g04.44); the house called by the name, its building, pattern and service (G05-070, g06.17); and the chosen place and the one altar (g02.E037), which the first hearers of Deuteronomy could not name.
+
+**Decision and reason.** One concept, not divided. The authors return to one idea, the place YHWH chooses to set his name, and they name it by the city and by the house together, in the words of Deuteronomy. That the first hearers of Deuteronomy could not name the place is recorded as what they could understand; Kings, Chronicles and the Psalms say which place it was (1 Kgs 8:16, 44; 2 Chr 6:6; Ps 78:68; 132:13), and Jeremiah that it was Shiloh first. The building of the house, its pattern and its service are the house's history within the concept, and the city judged, purged and restored is the city's; neither is another idea of the place.
+
+**Change to the list.** None.
+
+### D01-61. U0040 and U0570: Zion, the chosen city, and Luke's Jerusalem
+
+**Question.** Whether Luke's Jerusalem (U0570, g07.E83: the city that kills the prophets, its visitation and its desolation) is the same concept as U0040.
+
+**Entries and records.** g07.E22 (Neh.concept.23) in U0040 and g07.E83 (Luke.P3.concept.32) were kept apart by g07: Luke's record speaks of the city's judgment for not knowing its visitation, not of God's choice of it, and the two share a referent.
+
+**Options and support.**
+1. One concept: the same city, whose house is left (Luke 13:35, from Jer 22:5) and whose stones are thrown down (19:44).
+2. Two concepts: Luke's idea is the city that killed the prophets and did not know «τὸν καιρὸν τῆς ἐπισκοπῆς σου» (19:44), its siege, desolation and treading down "until the times of the nations are fulfilled" (21:20-24).
+
+**Decision and reason.** Two concepts. Luke develops an idea of his own about Jerusalem, its refusal of its visitation and the judgment that follows, which is not the choice of the place for YHWH's name; the shared city is a referent, which the register of referents joins. The two are related where Luke takes up the prophets' words against the chosen city and its house (Luke 13:35; 19:46), and the concept studies record those places.
+
+**Change to the list.** None.
+
+### D01-62. U0040 and U0569: the house of YHWH and the temple in the Gospels
+
+**Question.** Whether Luke's temple (g07.E82, in U0569), which g07 judged narrower than the house of YHWH built for his name and g06 judged related but distinct, is the same concept as U0040; g07 wrote that whether Luke's temple and the Chronicler's house are one concept or two is for the director.
+
+**Entries and records.** U0569 merges g07.E82 (Luke.P3.concept.31), g10.E115 (Matt.P3.concept.22) and g11.041 (John.P3.concept.35, Mark.P3.concept.temple).
+
+**Options and support.**
+1. One concept: Jesus names the temple with YHWH's own words for the house called by his name: «Ὁ οἶκός μου οἶκος προσευχῆς ... σπήλαιον λῃστῶν» (Luke 19:46) quotes Isa 56:7 and Jer 7:11 «הַמְעָרַת פָּרִצִים הָיָה הַבַּיִת הַזֶּה אֲשֶׁר־נִקְרָא־שְׁמִי עָלָיו», and the house's fall (Luke 21:6) answers the threat of Jer 7:14.
+2. Two concepts: the Gospels' temple is developed as a concept of their own design: the Father's house where Luke begins and ends (Luke 1:21-22; 2:49; 24:53), "one greater than the temple" (Matt 12:6), the temple destroyed and raised in three days, which John says was his body (John 2:19-21), and the curtain torn.
+
+**Decision and reason.** Two concepts, related. The Gospels take up the house of YHWH in its own words and so the concept studies record the link at Luke 19:46 and its sources; but U0569's idea, as its four records gather it, is the temple in the Gospels' own development, which reaches to one greater than the temple and to the temple of his body. That is not the place chosen for the name, though it rests on it. g07's judgement, its own entry narrower, is one form of this relation; the placement is the director's to weigh.
+
+**Change to the list.** None.
+
+### D01-63. U0040 and U0458: the place YHWH chose, and YHWH chooses Jerusalem again
+
+**Question.** Whether U0458 (g06.14, Zech.P3.concept.6), which g06 judged narrower than g01-041 while noting that the renewed choice may be judged a moment within it, is one concept with U0040.
+
+**Entries and records.** g01 did not judge the pair. U0458 includes Zech 1:17; 2:16; 3:2 and excludes "a first choice: «עוֹד», again, marks it as renewed".
+
+**Options and support.**
+1. One concept: «וְנִחַם יְהוָה עוֹד אֶת־צִיּוֹן וּבָחַר עוֹד בִּירוּשָׁלִָם» (Zech 1:17; 2:16) is the choice of Ps 132:13 «כִּי־בָחַר יְהוָה בְּצִיּוֹן» and 78:68, made again after the judgment; the word «עוֹד» names it as the same choice.
+2. A narrower concept: Zechariah's renewed choice, on which YHWH's rebuke of the accuser rests (3:2).
+
+**Decision and reason.** One concept. «עוֹד» says that the choice is the one already made, renewed: Zechariah does not speak of another idea but of the chosen city chosen again after the ruin that the Psalms mourn and the restoration they pray for (Ps 102:14-17), which U0040 already holds. A renewal of the same choice is a moment in the concept's timeline, which the concept study records, and the member who made the entry gave that reading as possible.
+
+**Change to the list.** Merge U0458 into U0040. Zech.P3.concept.6 is added to U0040's merged records, and Zech 1:17; 2:16; 3:2 to its Includes as the renewed choice.
+
