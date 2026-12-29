@@ -1348,3 +1348,163 @@ Ordered by the earliest book of my set that hands each matter on, in the order o
 - **Positions.** Open. As disciples of John they would know of the Spirit from the Scriptures and from John's word (Luke 3:16); the phrase may mean that they had not heard that the Spirit had been given (compare John 7:39 οὔπω γὰρ ἦν πνεῦμα). The text does not say which (19:2-6; 18:25).
 - **What would settle it.** The word analysts, on the elliptic εἰ πνεῦμα ἅγιον ἔστιν.
 
+## 1 Timothy
+
+### R03-159. 1 Tim 5:18: does ἡ γραφή govern the saying in Luke's wording, and does the link bear on the date of Luke?
+
+- **Books and records.** 1 Timothy 1Tim.P3.ho.3 (1Tim.5.17a>L1; Luke.10.3a); 2 Timothy 2Tim.P3.H09 (2Tim.2.11a>P3.L1 to Luke 12:9; 1Tim.5.17a; Luke.10.3a). Outside my set, the same matter: Luke Luke.P3.H-03 (1Tim.5.17a>L1; Luke.10.3a; the reference of facts).
+- **The wording.** 1 Tim 5:18 λέγει γὰρ ἡ γραφή· Βοῦν ἀλοῶντα οὐ φιμώσεις, καί· Ἄξιος ὁ ἐργάτης τοῦ μισθοῦ αὐτοῦ. Luke 10:7 ἄξιος γὰρ ὁ ἐργάτης τοῦ μισθοῦ αὐτοῦ. Matt 10:10 has τῆς τροφῆς. No Old Testament text has the second saying.
+- **Positions.**
+  1. *1 Timothy:* open. The formula is followed by two sayings joined by καί; the grammar allows the formula to govern both, and allows the second to be added as a further ground. Paul joins the law and the Lord's command in 1 Cor 9:9-14 without calling the Lord's word Scripture.
+  2. *Luke:* the words agree exactly, and the formula governs both lines; the link is held from 1 Timothy and none is added from Luke. Whether the formula covers the second line is not settled by the Luke analyst.
+  3. *2 Timothy:* Luke is probably earlier than 2 Timothy; the link from 2 Timothy to Luke is recorded with the doubt stated. If ἡ γραφή governs both, a written form with Luke's wording was known before 1 Timothy; whether it governs the second saying is not certain.
+- **What would settle it.** A concept study of "Scripture" across the New Testament (compare 2 Pet 3:16, R03-021), and the council's decision on 1 Tim 5:18 together with the Luke and 1 Timothy analysts' records; this bears on the direction of 1 Timothy and Luke.
+
+### R03-160. 1 Tim 2:15: who "will be saved", in what sense, and what "the childbearing" is
+
+- **Books and records.** 1 Timothy 1Tim.P3.ho.4; 1Tim.2.11b; 1Tim.2.11b>L4; 1Tim.rd.12; 1Tim.ws.6, ws.25.
+- **Positions.** Undecided. The singular verb follows "the woman" of 2:14 (Eve); the plural μείνωσιν widens to women (or to the woman and her children); the article in τῆς τεκνογονίας may be generic or point to a particular birth (Gen 3:16 Greek ἐν λύπαις τέξῃ τέκνα; σῴζω in the letter, 1:15; 2:4; 4:16). An outside reading takes the childbearing as the birth of the promised seed (Gen 3:15).
+- **What would settle it.** The concept study of salvation and the word studies of σῴζω and τεκνογονία, with the outside readings cited from sources. **Citation needed:** a source for the outside reading of the promised seed.
+
+### R03-161. αὐθεντέω (1 Tim 2:12)
+
+- **Books and records.** 1 Timothy 1Tim.P3.ho.5; 1Tim.2.11b; 1Tim.ws.2.
+- **Positions.** Undecided between "exercise authority over" and "domineer, act on one's own authority against". Wis 12:6 αὐθέντας (perpetrators); 3 Macc 2:29 αὐθεντία (authority, status) (CCAT). The verb's period uses are not in the library.
+- **What would settle it.** **Citation needed:** the period uses of the verb (BGU 1208; Philodemus, *Rhetorica*; Ptolemy, *Tetrabiblos* 3.13), downloaded into the library and read.
+
+### R03-162. μιᾶς γυναικὸς ἀνήρ / ἑνὸς ἀνδρὸς γυνή (1 Tim 3:2, 12; 5:9; Titus 1:6)
+
+- **Books and records.** 1 Timothy 1Tim.P3.ho.6 (1Tim.exp.12; 1Tim.3.1b, 1Tim.3.8b, 1Tim.5.9b; Titus 1:6); Titus Titus.handon.8 (in part: the expression μιᾶς γυναικὸς ἀνήρ at 1:6, which it asks the word study to read with 1 Tim 3:2, 12 and 5:9).
+- **Positions.** *1 Timothy:* one whose marriage has been to one spouse in faithfulness; whether it excludes remarriage the text does not settle. 5:9, said of a widow, tells against a reference to polygamy only. *Titus:* the expression is recorded with the readings that remain open, none resolved by preference.
+- **What would settle it.** The word study of the expression, reading every occurrence. **Citation needed:** period usage of the formula (funerary inscriptions using μόνανδρος / univira).
+
+### R03-163. γυναῖκας at 1 Tim 3:11: women serving as deacons, or wives of deacons
+
+- **Books and records.** 1 Timothy 1Tim.P3.ho.7; 1Tim.3.8b; 1Tim.ws.20.
+- **Positions.** Undecided. ὡσαύτως introduces a new group as at 3:8; the verse stands inside the deacons' list and has no possessive. Rom 16:1 calls Phoebe διάκονος of the church at Cenchreae.
+- **What would settle it.** The word study of διάκονος and γυνή across the New Testament, and the council.
+
+### R03-164. Whether ἐπίσκοπος and πρεσβύτερος name one office
+
+- **Books and records.** 1 Timothy 1Tim.P3.ho.8; 1Tim.3.1b, 1Tim.5.17a; 1Tim.tit.17, tit.19.
+- **Positions.** The letter does not say. It gives the qualifications of "the overseer" (3:2) and speaks of elders who "rule well" (5:17). Titus 1:5-7 uses both of one group; Acts 20:17, 28 calls the Ephesian elders overseers.
+- **What would settle it.** A concept study of the leadership of the church across Acts and the letters.
+
+### R03-165. Whether Revelation takes up 1 Tim 6:15 in the double title of the Lamb (Rev 17:14; 19:16), or Deut 10:17 or the Old Greek of Dan 4:37
+
+- **Books and records.** 1 Timothy 1Tim.P3.ho.10; 1Tim.6.11b (former link L5 removed); Rev.17.12a; 1Tim.rd.7.
+- **Positions.** Not shown from the 1 Timothy end. Revelation's form (κύριος κυρίων ... βασιλεὺς βασιλέων) is nearer the Old Greek of Dan 4:37 than the participles of 1 Tim 6:15. Revelation is later than 1 Timothy in the reference of facts. (For relations resting on the Old Greek of Daniel, see R03-A12.)
+- **What would settle it.** The Revelation analyst's reading of Rev 17:14 and 19:16.
+
+### R03-166. Which text of the Decalogue the vice list of 1 Tim 1:9-10 follows
+
+- **Books and records.** 1 Timothy 1Tim.P3.ho.12; 1Tim.1.8a>L1; 1Tim.rd.10.
+- **Positions.** The order of 1 Tim 1:9-10 (murder, sexual sin, theft) agrees with the Hebrew of Exodus and Deuteronomy and with Matt 19:18 and Mark 10:19; it differs from the Greek of Exod 20 and Deut 5 and from Rom 13:9, Luke 18:20 and Jas 2:11, which put adultery first (CCAT Rahlfs Exod 20:13-15; Deut 5:17-19).
+- **What would settle it.** The concept study of the law and its commandments, recording the two orders and where each is used.
+
+### R03-167. μάλιστα at 1 Tim 4:10
+
+- **Books and records.** 1 Timothy 1Tim.P3.ho.13; 1Tim.4.6b; 1Tim.ws.5.
+- **Positions.** *"Especially"* (the analyst), as at 5:8 and 5:17: God is "Saviour of all men, especially of believers". *"Namely"* (proposed by T. C. Skeat, not read): "of all men, that is, of believers".
+- **What would settle it.** The word study of μάλιστα with period usage. **Citation needed:** T. C. Skeat's study of μάλιστα.
+
+### R03-168. The laying on of hands at 1 Tim 5:22: appointment, or the restoration of a penitent
+
+- **Books and records.** 1 Timothy 1Tim.P3.ho.14; 1Tim.5.22a; 1Tim.exp.19.
+- **Positions.** Undecided; the context of elders favours appointment (5:17-21; 5:22b sharing others' sins; 4:14 the act at Timothy's commissioning).
+- **What would settle it.** The word study of ἐπίθεσις τῶν χειρῶν, and the council.
+
+### R03-169. Hymenaeus and Alexander (1 Tim 1:20; 2 Tim 2:17; 4:14; Acts 19:33)
+
+- **Books and records.** 1 Timothy 1Tim.P3.ho.15 (1Tim.ref.7, ref.8; 1Tim.rd.1); 2 Timothy 2Tim.P3.H10 (2Tim.4.14a; 2Tim.P3.R29; 2Tim.P3.T22; 1Tim.1.18a; Acts.19.32a).
+- **Positions.** *1 Timothy:* Hymenaeus probably the same (same writer and addressee; the rare name with the same matter, ἀστοχέω); Alexander open (a common name). *2 Timothy:* the identity of Alexander the coppersmith is not settled; an uncertain identification and no link. The descriptor ὁ χαλκεύς may be given to distinguish him from another Alexander; in 1 Tim 1:20 Alexander is handed over to Satan with Hymenaeus, who is still active in 2 Tim 2:17; Acts 19:33 names an Alexander put forward by the Jews at Ephesus. None of the texts states identity.
+- **What would settle it.** The register of referents in the word studies, gathering every occurrence of the names.
+
+### R03-170. 1 Tim 2:14 beside Rom 5:12-19
+
+- **Books and records.** 1 Timothy 1Tim.P3.ho.16; 1Tim.2.11b; 1Tim.rd.11.
+- **Positions.** The woman deceived and come into transgression (1 Tim 2:14) and sin entering through one man, the transgression of Adam (Rom 5:12-19), are recorded side by side; each is said for its own purpose. Not harmonised.
+- **What would settle it.** The concept study of the transgression of Genesis 3 as later Scripture takes it up (also 2 Cor 11:3).
+
+### R03-171. What "the Spirit says expressly" (1 Tim 4:1) refers to
+
+- **Books and records.** 1 Timothy 1Tim.P3.ho.17; 1Tim.4.1b; 1Tim.rd.34.
+- **Positions.** Undecided: a prophetic word in the churches, Paul's own word in the Spirit, a word of Jesus (Mark 13:22), or a word of Scripture. The text names no source (Acts 20:23, 29-30; 1 Tim 1:18; 4:14).
+- **What would settle it.** The concept study of prophecy in the church.
+
+## 2 Timothy
+
+### R03-172. τὴν παραθήκην μου (2 Tim 1:12)
+
+- **Books and records.** 2 Timothy 2Tim.P3.H01; 2Tim.1.8b, 2Tim.1.13a, 2Tim.2.1a; 1 Tim 6:20; 2Tim.P3.WS01; 2Tim.P3.I02.
+- **Positions.** Open; the analyst leans to (a) without settling it. (a) *The gospel God entrusted to Paul, which God himself guards:* 1:14 τὴν καλὴν παραθήκην φύλαξον and 2:2 ταῦτα παράθου use the same word for the teaching entrusted, and 1 Tim 6:20 likewise. (b) *What Paul entrusted to God, his life and work:* in Lev 5:21, 23 LXX the keeper of a παραθήκη holds what another left with him, and in 1:12 God is the keeper; μου most naturally names the depositor.
+- **What would settle it.** A study of παραθήκη and παρατίθημι across the Greek Bible and the writings of the period, with attention to the genitive with the noun.
+
+### R03-173. The referents of ὑπ’ αὐτοῦ and ἐκείνου (2 Tim 2:26)
+
+- **Books and records.** 2 Timothy 2Tim.P3.H02; 2Tim.2.23a; 2Tim.P3.WS20; 2Tim.P3.R17; 2Tim.P3.E18.
+- **Positions.** Open between three readings: both the devil; αὐτοῦ the devil and ἐκείνου God; αὐτοῦ the Lord's servant and ἐκείνου God. The nearness of τῆς τοῦ διαβόλου παγίδος supports the devil for αὐτοῦ; the change from αὐτοῦ to ἐκείνου supports a change of referent; ζωγρέω in Luke 5:10, of catching men for life, supports the third.
+- **What would settle it.** A study of αὐτός and ἐκεῖνος in the same sentence in Paul and in Greek of the period, and the concept study of captivity to the devil.
+
+### R03-174. The fourth line of the faithful saying (2 Tim 2:13): assurance or warning
+
+- **Books and records.** 2 Timothy 2Tim.P3.H05; 2Tim.2.11a; 2Tim.2.11a>P3.L2 (Rom 3:3); 2Tim.P3.WS10, WS11.
+- **Positions.** Open. (a) *Assurance:* Christ remains faithful to his people even when they fail; the line breaks the symmetry of the first three; the verb is ἀπιστέω, not ἀρνέομαι; Rom 3:3. (b) *Warning:* Christ remains true to his word, so the denier will be denied (line 3); ἀρνήσασθαι ἑαυτὸν οὐ δύναται grounds his faithfulness in his own nature and word.
+- **What would settle it.** The concept study of the faithfulness of God, reading 2:13 with Rom 3:3-4, Deut 7:9-10 and Num 23:19.
+
+### R03-175. ἀπὸ τούτων (2 Tim 2:21)
+
+- **Books and records.** 2 Timothy 2Tim.P3.H06; 2Tim.2.20a, 2Tim.2.16a, 2Tim.2.19a; 2Tim.P3.WS17; 2Tim.P3.I10.
+- **Positions.** Open. The analyst leans to the dishonourable vessels, the persons and their teaching together, because 2:19 commands separation in the words of the Korah account, where the people separate from men and their tents; the nearest antecedent is the vessels εἰς ἀτιμίαν (2:20), and Hymenaeus and Philetus are named in 2:17. The other reading, the profane talk of 2:16 only, leaves the image unapplied to persons.
+- **What would settle it.** The concept study of separation from unrighteousness, reading 2:19-21 with Num 16:26-27 and Isa 52:11.
+- **Related.** R03-176.
+
+### R03-176. Whether 2 Tim 2:19-21 takes up Isa 52:11
+
+- **Books and records.** 2 Timothy 2Tim.P3.H11; 2Tim.2.19a>P3.O1; Isa.52.11a; 2Tim.P3.WS15.
+- **Positions.** An observation, not a link. Isa 52:11 LXX joins ἀπόστητε ἀπόστητε and ἀκαθάρτου μὴ ἅπτεσθε with οἱ φέροντες τὰ σκεύη κυρίου; 2 Tim 2:19-21 joins ἀποστήτω, cleansing and σκεύη. The three together are suggestive, but the second inscription follows the Korah account, and Isaiah's vessels are the Lord's temple vessels, not persons. 2 Cor 6:17 takes up Isa 52:11, which shows that Paul used the verse of separation from unbelievers.
+- **What would settle it.** The concept study of separation from unrighteousness.
+
+### R03-177. Γαλατία in 2 Tim 4:10: Galatia in Asia Minor, or Gaul
+
+- **Books and records.** 2 Timothy 2Tim.P3.H13; 2Tim.4.9b; 2Tim.P3.WS36; 2Tim.P3.R21; 2Tim.P3.C10.
+- **Positions.** Open; no claim either way.
+- **What would settle it.** **Citation needed:** a Greek writer of the period using Γαλατία of Gaul, and a critical apparatus reporting the manuscripts that read Γαλλίαν.
+
+### R03-178. The genitive in ὁ τῆς δικαιοσύνης στέφανος (2 Tim 4:8)
+
+- **Books and records.** 2 Timothy 2Tim.P3.H14; 2Tim.4.6a; 2Tim.P3.WS32; 2Tim.P3.E28; 2Tim.P3.I06.
+- **Positions.** Open: the crown that is righteousness, or the crown due to righteousness and given by the righteous judge. The crown completes the athlete's crown of 2:5; the judge is ὁ δίκαιος κριτής; salvation is "not according to our works" (1:9); the crown is given to "all who have loved his appearing".
+- **What would settle it.** The concept study of the crown (Jas 1:12; 1 Pet 5:4; Rev 2:10; 1 Cor 9:25), and the word study of στέφανος with the genitive.
+
+## Titus
+
+### R03-179. λαὸς περιούσιος at Deut 26:18: in Rahlfs, absent in Swete
+
+- **Books and records.** Titus Titus.handon.5; Deut.26.16b and the Deuteronomy analyst's notes on λαὸς περιούσιος; Titus.2.11a>N1.
+- **Positions.** Rahlfs, the edition named in the specification, has the phrase (γενέσθαι σε αὐτῷ λαὸν περιούσιον καθάπερ εἶπέν σοι ...), so 26:18 is an occurrence; Abbott-Smith also lists Deut 26:18 among the Septuagint occurrences. Pass 2 reported that Swete lacks the word.
+- **What would settle it.** The Deuteronomy analyst's reading, and confirmation of Swete's text if Swete is to be cited at all. **Citation needed:** Swete's edition at Deut 26:18, if it is to be cited.
+- **Related.** R03-182.
+
+### R03-180. Senses left undecided in Titus
+
+- **Books and records.** Titus Titus.handon.8; word-senses προΐστημι (3:8, 14), πιστός (1:6), καθαρός / πάντα (1:15), λουτρόν (3:5; see R03-070); expressions μιᾶς γυναικὸς ἀνήρ (1:6; see R03-162) and καλῶν ἔργων προΐστασθαι.
+- **Positions.** Each is recorded with the readings that remain open and the reasons; none was resolved by preference.
+- **What would settle it.** The word studies, reading every occurrence. **Citation needed:** the papyrus usage of προΐστημι with the genitive.
+
+### R03-181. The Cretan prophet and the Greek of the Cretan line (Titus 1:12)
+
+- **Books and records.** Titus Titus.handon.9; Titus.1.12a; Titus.title.16; Titus.ref.CretanProphet.
+- **Positions.** Clement of Alexandria (*Stromata* 1.14, tier 4) identifies the prophet as Epimenides; the identification is marked uncertain. The line's first words in Callimachus, *Hymn to Zeus* 8, are reported, not verified in Greek. The library's copy of Stromata 1.14 is the ANF English; its copy of Callimachus (Dodd, 1755) is OCR whose Greek is unreadable.
+- **What would settle it.** **Citation needed:** a readable Greek edition of Callimachus' *Hymns*, and the Greek of Clement, *Stromata* 1.14.
+
+### R03-182. "A people for his own possession" (Titus 2:14; 1 Pet 2:9; Mal 3:17)
+
+- **Books and records.** Titus Titus.handon.10 (Titus.2.11a; links to Exod 19:5, Deut 7:6, 14:2, 26:18; 1 Pet 2:9 λαὸς εἰς περιποίησιν; Mal 3:17 Rahlfs ... εἰς περιποίησιν, rendering סְגֻלָּה; concepts.jsonl "God's own people"). Outside my set, the same relation from the earlier end: Malachi Mal.ho.9 (in part: 1 Pet 2:9 εἰς περιποίησιν and Mal 3:17 Rahlfs).
+- **Positions.**
+  1. *Titus:* the concept runs from Exodus through Deuteronomy to Titus and 1 Peter; how far 1 Pet 2:9 and Mal 3:17 belong to it is for the concept study to judge.
+  2. *Malachi:* an observation only. 1 Peter draws openly on Exod 19:6 and Isa 43:20-21; the shared wording is too slight to show that 1 Peter takes up Malachi.
+- **What would settle it.** The concept study, with the 1 Peter analyst's judgement of 1 Pet 2:9 (as Malachi asks).
+- **Note of the register.** This record names a concept for the concept council's list ("God's own people", in Titus concepts.jsonl). Its inclusion and extent belong to the members who merge the concept records; this register records the matter only.
+- **Related.** R03-065; R03-179.
+
