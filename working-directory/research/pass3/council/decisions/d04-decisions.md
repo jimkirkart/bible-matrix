@@ -1,6 +1,17 @@
 # Decisions of member d04 of the standing council: one concept or two
 
-(In progress: the cross-unit questions and the within-unit questions of U0183-U0217 are written; the rest of the within-unit share follows. The opening statement of counts is written when the share is complete.)
+This member took up 52 questions: the 18 cross-unit pairs of its share (questions 1-18) and 34 within-unit questions from U0183-U0264 that the cross-unit questions of the twelve shares do not cover (questions 19-52). They were decided as follows:
+- **Merged, 8**: U0453 and U0890 into U0099; U0704 and U0830 into U0551; U0552 with U0662; U0311 into U0009; U0885 into U0647; U0239 into U0238.
+- **One concept, the unit kept whole, 12**: U0185 (its occasions); U0198; U0214; U0217 (three questions); U0221, with personified Wisdom as a narrower concept; U0229; U0233; U0254 (two questions), with YHWH's saving righteousness as a narrower concept; U0257.
+- **Two concepts, 25**: including the narrower, overlapping and related pairs that follow; 11 of these are cross-unit pairs.
+- **A passage set in another concept, with the record not divided, 3**: Deut 32:36b in U0185; Hos 3:5 in U0234; Amos 9:12a in U0274.
+- **Passages set outside the concept, 2**: human relenting, from U0185; the church's and the saints' judging, from U0217.
+- **Divided, 1**: U0193; the Matthew record goes to U0531.
+- **Kept open, 1**: U0185 and U0197, YHWH's relenting and his regret over Saul (question 20).
+
+Within the share, these were not taken up because they are not questions of one concept or two, and they stay open as written: placement only (where a unit stands); whether a record describes a concept at all (for example U0253); the reach of a passage that no record division turns on; and matters handed on. The following were also not taken up, because they are pairs of `one-or-two.json` held in other shares: U0011-U0217, U0044-U0186, U0087-U0248, U0088-U0251, U0091-U0255, U0093-U0187, U0096-U0234, U0185-U0279, U0186-U0448, U0193-U0214, U0199-U0252, U0205-U0309, U0214-U0433, U0217-U0318, U0217-U0509, U0230-U0530, U0232-U0820, U0235-U0543, U0251-U0772, U0252-U0558, U0254-U0480 and U0255-U0437. Item 8 of U0254 (U0033 overlapping it) records no disagreement of one concept or two, so it was not taken up either.
+
+Nothing in the list has been changed by this member. Each section states the change it proposes.
 
 ## Part 1. The cross-unit questions
 
@@ -472,4 +483,298 @@ The remaining records speak of one idea: God's reversal of standing, bringing do
 **Decision and reason**: One concept. Revelation names both with the same words and the same rule: the altar says of the bowls «ἀληθιναὶ καὶ δίκαιαι αἱ κρίσεις σου» (16:7), the same is said of Babylon's judgement (19:2), Babylon is repaid «κατὰ τὰ ἔργα αὐτῆς» (18:6), and the dead are judged «κατὰ τὰ ἔργα αὐτῶν» (20:12-13); the hour of his judgement is announced before the bowls (14:7). U0217 already holds, by other records, God's past judgements as the pattern of the final one (2 Pet 2:4-9) and the wrath already come on those who hinder the gospel (1 Thess 2:16). The text does not set the judgements in the course of events apart as another idea; it calls them God's judgements by the same measure.
 
 **Change to the list**: None. Item 12 of U0217 is marked decided: one concept.
+
+### 34. U0218, U0252 and U0224: the work of God that man cannot find out, human plans and YHWH's counsel, and the limits of wisdom
+
+**Question**: Whether The work of God that man cannot find out (U0218, g03-work) is one concept with Human plans and YHWH's counsel that stands (U0252, so far as g03-plans holds it) or with The limits of wisdom and the sufficiency of God's word (U0224, g03-limits), or whether the three are separate concepts (item 1 of U0218; U0224 refers to it).
+
+**Entries and records**: Eccl.P3.concept.8 (U0218); Prov.P3.concept.10 (in U0252, with Isa.P3.CON04 and Jas.P3.concept.37); Prov.P3.concept.25 (U0224). All three entries are g03's; the member compiled them as three and kept the question open.
+
+**Options and support**:
+- (a) Three concepts, as compiled.
+- (b) U0218 and U0252 one concept of God's ordering, which man cannot know: Eccl 7:13 «מִי יוּכַל לְתַקֵּן אֵת אֲשֶׁר עִוְּתוֹ» beside Prov 16:4; Eccl 8:7; 10:14 beside Prov 27:1 «כִּי לֹא־תֵדַע מַה־יֵּלֶד יוֹם» and 20:24 «וְאָדָם מַה־יָּבִין דַּרְכּוֹ».
+- (c) U0218 and U0224 one concept of the limit of man's wisdom before God: Eccl 8:17 beside Prov 25:2 «כְּבֹד אֱלֹהִים הַסְתֵּר דָּבָר»; Eccl 3:14 and Prov 30:6 both take up Deut 4:2.
+
+**Decision and reason**: Three concepts, overlapping. Each text puts a different idea at the centre. Ecclesiastes speaks of God's work, whole and fixed, which man is given a sense of yet cannot find out: «מִבְּלִי אֲשֶׁר לֹא־יִמְצָא הָאָדָם אֶת־הַמַּעֲשֶׂה אֲשֶׁר־עָשָׂה הָאֱלֹהִים מֵרֹאשׁ וְעַד־סוֹף» (3:11; also 8:17; 11:5). What follows from this in the book is fear (3:14 «וְהָאֱלֹהִים עָשָׂה שֶׁיִּרְאוּ מִלְּפָנָיו») and action without knowledge (11:1-6). Proverbs' rule of plans is that man plans and what stands is YHWH's: «לֵב אָדָם יְחַשֵּׁב דַּרְכּוֹ וַיהוָה יָכִין צַעֲדוֹ» (16:9), «וַעֲצַת יְהוָה הִיא תָקוּם» (19:21). Its call is to commit one's works to YHWH (16:3), not to stand in ignorance before an unsearchable work. Agur's limit is the limit of wisdom before the Holy One, answered by the word: «וְלֹא־לָמַדְתִּי חָכְמָה וְדַעַת קְדֹשִׁים אֵדָע ... כָּל־אִמְרַת אֱלוֹהַּ צְרוּפָה ... אַל־תּוֹסְףְּ עַל־דְּבָרָיו» (30:3-6). Ecclesiastes offers no word as the answer to its limit. The use of Deut 4:2 shows the difference: Eccl 3:14 applies it to what God does («עָלָיו אֵין לְהוֹסִיף»), Prov 30:6 to what God says. The concepts meet at stated places:
+- Prov 20:24 and 27:1 (man does not understand his way, nor know what a day brings) state, within U0252, Ecclesiastes' not-knowing.
+- Eccl 8:17 («וְגַם אִם־יֹאמַר הֶחָכָם לָדַעַת לֹא יוּכַל לִמְצֹא») and Prov 25:2 state, within U0218 and U0224, the wise man's limit.
+These are overlaps between concepts; they do not make one concept.
+
+**Change to the list**: None to the units. Item 1 of U0218 is marked decided: three concepts. U0218 is related to U0252 at Prov 20:24; 27:1 (with Eccl 8:7; 10:14) and to U0224 at Prov 25:2 (with Eccl 8:17).
+
+### 35. U0220 and U0313: the command to remember one's Creator, and forgetting YHWH after being filled
+
+**Question**: Whether the command to remember one's Creator (Eccl 12:1) belongs with Remembrance and forgetting (U0220) or with Forgetting YHWH after being filled (U0313, g03-forgetting) (item 1 of U0220).
+
+**Entries and records**: Eccl.P3.concept.10 (U0220), whose record joins forgetting observed (1:11; 2:16; 9:5, 15) to remembering commanded (11:8; 12:1) and names Deut 8:18 as the same idea. Hos.P3.concept.19 (U0313). U0313 is placed, with dispute, beneath Remember, do not forget (U0145).
+
+**Options and support**:
+- With U0313: Eccl 12:1 «וּזְכֹר אֶת־בּוֹרְאֶיךָ» is the opposite of Hos 8:14 «וַיִּשְׁכַּח יִשְׂרָאֵל אֶת־עֹשֵׂהוּ»; both name God as Maker.
+- With U0220: the Ecclesiastes record holds the forgetting of men and the remembrance of the Creator as one movement (structure.12). Hosea's forgetting is of YHWH after being filled.
+
+**Decision and reason**: Eccl 12:1 is not U0313's concept, and the Ecclesiastes record stays one concept. U0313's idea is the people's forgetting of YHWH that comes from fullness and a lifted heart: «וַיִּשְׂבָּעוּ שָׂבְעוּ וַיָּרָם לִבָּם עַל־כֵּן שְׁכֵחוּנִי» (Hos 13:6), the warning of Deut 8:12-14 fulfilled. Eccl 12:1 commands a young man to remember his Creator before the evil days and the years without pleasure. It speaks of no fullness and no lifted heart, and it is said to the single reader, not to a people. Within Ecclesiastes the command is joined to what precedes it by the book's own sequence: «וְיִזְכֹּר אֶת־יְמֵי הַחֹשֶׁךְ» (11:8), then «וּזְכֹר אֶת־בּוֹרְאֶיךָ ... עַד אֲשֶׁר לֹא־יָבֹאוּ יְמֵי הָרָעָה» (12:1). That is, the remembrance men will not have after death (2:16 «הַכֹּל נִשְׁכָּח»; 9:5) is answered by the remembrance man is to keep while he lives. The author connects them, so the record does not join two ideas by a shared word. The command to remember God is near the broader idea of U0145 (Deut 8:18 «וְזָכַרְתָּ אֶת־יְהוָה אֱלֹהֶיךָ», which the Ecclesiastes record names), and it is related to it, not placed beneath it.
+
+**Change to the list**: None to the units. Item 1 of U0220 is marked decided: Eccl 12:1 stays in U0220, which is related to U0145 at Eccl 12:1 (Deut 8:18) and not to U0313.
+
+### 36. U0221: whether Wisdom is one concept, and where personified Wisdom stands
+
+**Question**: Whether Wisdom: given by God, and set against folly (U0221) is one concept across Ecclesiastes and Proverbs (item 1), and across James and Luke (item 2), and whether personified Wisdom (Prov 1-9; Luke 7:35; 11:49) is a narrower concept within it, or one concept running from Proverbs to Luke.
+
+**Entries and records**: Eccl.P3.concept.11 and Prov.P3.concept.2 (g03-wisdom); Jas.P3.concept.4 and Luke.P3.concept.49 (g07.E25). The Proverbs record names "Wisdom personified, who calls (1:20; 8:1; 9:3)" among its contents; it has no record or unit of its own.
+
+**Options and support**:
+- One concept: the same word and the same contrast with folly; wisdom gives life (Eccl 7:12 «הַחָכְמָה תְּחַיֶּה בְעָלֶיהָ»; Prov 3:18 «עֵץ־חַיִּים הִיא»); wisdom is God's gift (Prov 2:6; Jas 1:5; Luke 21:15).
+- Division: Proverbs' Wisdom speaks as a person beside YHWH at creation (8:22-31), which Ecclesiastes does not take up; Luke's wisdom that is justified by her children and sends prophets (7:35; 11:49; source handed on, Luke.P3.H-13) has no counterpart in James, whose concept is wisdom given for conduct.
+
+**Decision and reason**: One concept, with personified Wisdom as a narrower concept within it.
+- Ecclesiastes and Proverbs speak of one wisdom, God's gift set against folly: «כִּי לְאָדָם שֶׁטּוֹב לְפָנָיו נָתַן חָכְמָה וְדַעַת» (Eccl 2:26) as «כִּי־יְהוָה יִתֵּן חָכְמָה» (Prov 2:6). Ecclesiastes' weighing of wisdom under the sun (1:18; 2:16) is its own testimony about the same wisdom, whose limit Proverbs also states (21:30; 30:2-4).
+- James and Luke speak of the same wisdom, God's and given by him: «αἰτείτω παρὰ τοῦ διδόντος θεοῦ» (Jas 1:5), «ἐγὼ γὰρ δώσω ὑμῖν στόμα καὶ σοφίαν» (Luke 21:15). James's own wording ties it to Prov 2:6 in its Greek («ὅτι κύριος δίδωσιν σοφίαν», Rahlfs), as its record shows.
+- Personified Wisdom is a particular form that Proverbs develops, not one statement. She calls in the street (1:20-33), stands at the gates (8:1-21), was with YHWH before his works (8:22-31), addresses her sons («וְעַתָּה בָנִים שִׁמְעוּ־לִי», 8:32) and sends out her maidens («שָׁלְחָה נַעֲרֹתֶיהָ», 9:3).
+- Luke's two sayings use the same form: wisdom acts as a person who has children (7:35 «ἀπὸ πάντων τῶν τέκνων αὐτῆς») and who speaks and sends (11:49 «ἡ σοφία τοῦ θεοῦ εἶπεν· Ἀποστελῶ»).
+So they belong to the narrower concept by the form they share. Neither saying quotes Proverbs. Whether Luke takes it up, and the source of 11:49, stay handed on (Luke.P3.H-13); the narrower concept does not depend on them. Ecclesiastes and James do not personify wisdom, so their records stand in the broader concept only.
+
+**Change to the list**: U0221 stays one concept. Its Contains field adds "Wisdom personified, who calls and sends (Prov 1:20-33; 8; 9:1-6; Luke 7:35; 11:49), named by Prov.P3.concept.2; no record of its own", to be written as a unit when the recursive re-reading gives it a record. Items 1 and 2 of U0221 are marked decided.
+
+### 37. U0225 and U0001: creation and wisdom in the order of the world, and God the Maker
+
+**Question**: Whether Creation and wisdom in the order of the world (U0225, g03-creation) is to be merged into God the Maker of heaven and earth, of the sea and the dry land (U0001, where g03-maker holds Jonah 1:9 and the doxologies of Amos) (item 1 of U0225).
+
+**Entries and records**: Prov.P3.concept.31 (U0225); Jonah.P3.concept.06 and Amos.P3.concept.15 (g03-maker), with Gen.P3.C.001, Exod.P3.CON26, Job.P3.concept.8 and Ps.P3.CON13 (g01-001), in U0001. The joint stage agreed that U0225 is beneath U0001.
+
+**Options and support**:
+- Merge: the same Maker and the same works (Prov 3:19-20 «יָסַד־אָרֶץ», «תְּהוֹמוֹת»; Amos 9:6; Jonah 1:9).
+- Narrower: in Proverbs the point is the wisdom of the order and man's life within it; in Jonah and Amos it is the Maker's power over the one who flees or is judged.
+
+**Decision and reason**: Two concepts. U0225 is narrower and stays beneath U0001, as agreed. Proverbs develops a particular form of the idea of God the Maker: he made the world by wisdom, and that wisdom was present before the works and is to be found by man in the order of things. The text returns to this form at the centre of Prov 1-9 («יְהוָה בְּחָכְמָה יָסַד־אָרֶץ», 3:19; 8:22-31, with «בְּשׂוּמוֹ לַיָּם חֻקּוֹ», 8:29), and it turns the creatures into lessons (6:6-8; 30:24-28). This is not one instance among the passages of U0001. It is a form the text develops with its own consequence for man's life, so it is a narrower concept, not a merge. U0001 itself names Ps 104:24 «בְּחָכְמָה עָשִׂיתָ», where the same form appears in a psalm of the Maker.
+
+**Change to the list**: None. Item 1 of U0225 is marked decided: U0225 stays narrower beneath U0001 (agreed) and beneath U0221 (recorded); Ps 104:24 is named in U0225 as near it.
+
+### 38. U0228, U0033 and U0292: God in heaven and man on earth, what YHWH desires above sacrifice, and the vows of the rescued
+
+**Question**: Whether the section Eccl 4:17-5:6 (God in heaven and man on earth, U0228) belongs, wholly or in part, to Not sacrifice but what YHWH desires (U0033) or to Sacrifice and vows paid by those YHWH delivered (U0292) (item 1 of U0228).
+
+**Entries and records**: Eccl.P3.concept.15 (U0228); the records of U0033 (Ps.P3.CON16, Prov.P3.concept.30, Amos.P3.concept.11, Hos.P3.concept.15, Mic.P3.concept.9), beneath which To listen is better than sacrifice (U0142, 1Sam.concept.5) stands by agreement; Jonah.P3.concept.14 and Nah.P3.concept.11 (U0292).
+
+**Options and support**:
+- In part to U0033: Eccl 4:17 «וְקָרוֹב לִשְׁמֹעַ מִתֵּת הַכְּסִילִים זָבַח» takes up 1 Sam 15:22 «הִנֵּה שְׁמֹעַ מִזֶּבַח טוֹב», as Prov 21:3 and Hos 6:6 state the same preference.
+- In part to U0292: Eccl 5:3 «אֵת אֲשֶׁר־תִּדֹּר שַׁלֵּם» has the verbs of Jonah 2:10 «אֲשֶׁר נָדַרְתִּי אֲשַׁלֵּמָה».
+- Its own concept: the record's centre is the distance of God in heaven, which governs every part of the approach.
+
+**Decision and reason**: U0228 is a concept of its own. Its record is not divided. Eccl 4:17 is the idea of U0033 taken up, and Eccl 5:3-4 is not U0292's idea.
+- The section has one ground that governs each counsel: «כִּי הָאֱלֹהִים בַּשָּׁמַיִם וְאַתָּה עַל־הָאָרֶץ עַל־כֵּן יִהְיוּ דְבָרֶיךָ מְעַטִּים» (5:1). It is closed by «כִּי אֶת־הָאֱלֹהִים יְרָא» (5:6) and enclosed by dreams and many words (5:2, 6). No other record names that ground, so the section's idea is its own.
+- Within it, 4:17 sets hearing above the sacrifice of fools in the words of 1 Sam 15:22 (שְׁמֹעַ ... מִזֶּבַח). That is U0033's idea, the preference YHWH gives to obedience over offerings, which U0142 holds for Samuel's word.
+- The vow in 5:3-4 is given in the words of the law of vows, «כַּאֲשֶׁר תִּדֹּר נֶדֶר לֵאלֹהִים אַל־תְּאַחֵר לְשַׁלְּמוֹ», which is Deut 23:22 «כִּי־תִדֹּר נֶדֶר לַיהוָה אֱלֹהֶיךָ לֹא תְאַחֵר לְשַׁלְּמוֹ». And 5:4 «טוֹב אֲשֶׁר לֹא־תִדֹּר» is Deut 23:23 in other words. U0292 is the worship that the delivered offer for their deliverance, and it excludes "the law of vows as such". Ecclesiastes speaks of the vow under the law, with no deliverance named. The shared verbs נדר and שׁלם belong to every vow and do not make one concept.
+
+**Change to the list**: U0228 stays as written. U0033's Includes names Eccl 4:17 as the preference of hearing over sacrifice taken up from 1 Sam 15:22. Adding it to the records that hold that concept is for the recursive re-reading. U0228 is related to U0033 at Eccl 4:17. It is not related to U0292; Eccl 5:3-4 is recorded with Deut 23:22-24. Item 1 is marked decided.
+
+### 39. U0229: whether oppression in Ecclesiastes and in Amos is one concept, and the name
+
+**Question**: Whether Ecclesiastes and Amos speak of one concept in Oppression of the poor (U0229), and whether the name fits Ecclesiastes' oppression of man by man (item 1).
+
+**Entries and records**: Eccl.P3.concept.16 and Amos.P3.concept.9 (g03-oppression).
+
+**Options and support**:
+- One: the same verb and object (Eccl 5:7 «עֹשֶׁק רָשׁ»; Amos 4:1 «הָעֹשְׁקוֹת דַּלִּים»; Prov 14:31) and the same perversion of the court (Eccl 3:16; 5:7 «מִשְׁפָּט וָצֶדֶק»; Amos 5:7, 12).
+- Two: Ecclesiastes observes oppression and places it under God's time and judgement, counselling patience (3:17; 5:7; 10:4), while Amos indicts it and announces judgement. Ecclesiastes also includes oppression by officials of every rank and of man by man (5:7; 8:9).
+
+**Decision and reason**: One concept. Both books name the same wrong in the same words. The oppressed are «הָעֲשֻׁקִים» in Eccl 4:1 and «עֲשׁוּקִים» in Amos 3:9. Each joins oppression to the place of justice made wicked: «מְקוֹם הַמִּשְׁפָּט שָׁמָּה הָרֶשַׁע» (Eccl 3:16), «גֵּזֶל מִשְׁפָּט וָצֶדֶק» (5:7), «וְאֶבְיוֹנִים בַּשַּׁעַר הִטּוּ» (Amos 5:12). Ecclesiastes' counsel of patience and Amos's charge are two responses to the one wrong, and each book takes it up in its own way; a difference of response does not make another idea. Ecclesiastes does not set its observation apart from judgement either (3:17, after 3:16). Ecclesiastes' wider reach (man ruling man to his harm, 8:9; rank over rank, 5:7) is the same wrong, done by the strong to the weak, of which the poor are the case both books name.
+
+**Change to the list**: None to the merge. The name adds Eccl 4:1 as its second form: "Oppression of the poor" (עֹשֶׁק רָשׁ, Eccl 5:7; הָעֹשְׁקוֹת דַּלִּים, Amos 4:1); "all the oppressions that are done under the sun" (כָּל־הָעֲשֻׁקִים אֲשֶׁר נַעֲשִׂים תַּחַת הַשָּׁמֶשׁ, Eccl 4:1). Item 1 of U0229 is marked decided.
+
+### 40. U0233: whether the king of Ecclesiastes and the king of Proverbs are one concept
+
+**Question**: Whether The king and his rule (U0233) is one concept across Ecclesiastes and Proverbs (item 1).
+
+**Entries and records**: Eccl.P3.concept.18 and Prov.P3.concept.15 (g03-king). The Ecclesiastes record excludes "the king as God's judge (the book does not say this)". The Proverbs record includes the divine weight of his sentence (16:10), his reign by Wisdom (8:15) and his heart in YHWH's hand (21:1).
+
+**Options and support**:
+- One: the same office and the subject's conduct before it (Eccl 8:2-4; 10:4, 20; Prov 16:14-15; 19:12; 20:2; 24:21); Eccl 8:2 binds keeping the king's word to "the oath of God".
+- Two: Ecclesiastes sees the king from below, under God's time and judgement (8:5-6), without claiming that he rules under YHWH.
+
+**Decision and reason**: One concept. The two books speak of the same king in the same terms.
+- His will is unchecked: «כִּי כָּל־אֲשֶׁר יַחְפֹּץ יַעֲשֶׂה» (Eccl 8:3). Proverbs uses the same phrase to set that will in YHWH's hand: «לֶב־מֶלֶךְ בְּיַד־יְהוָה עַל־כָּל־אֲשֶׁר יַחְפֹּץ יַטֶּנּוּ» (21:1).
+- His anger is to be met with calm: «כִּי מַרְפֵּא יַנִּיחַ חֲטָאִים גְּדוֹלִים» (Eccl 10:4), as «חֲמַת־מֶלֶךְ מַלְאֲכֵי־מָוֶת וְאִישׁ חָכָם יְכַפְּרֶנָּה» (Prov 16:14).
+- He is kept or feared before God: «וְעַל דִּבְרַת שְׁבוּעַת אֱלֹהִים» (Eccl 8:2), as «יְרָא־אֶת־יְהוָה בְּנִי וָמֶלֶךְ» (Prov 24:21).
+- The land is blessed or cursed by him (Eccl 10:16-17), as it is established by his justice (Prov 29:4).
+Ecclesiastes does place the king under God's time and judgement (8:5-6). It does not say that his sentence is a divine decision, and Proverbs does (16:10). That is a difference in what each book says about the one king, to be recorded in the concept study, not a second concept.
+
+**Change to the list**: None. Item 1 of U0233 is marked decided; the concept study records Eccl 8:3 and Prov 21:1 together, and the difference at Prov 16:10.
+
+### 41. U0235 and U0274: the remnant of Edom in Amos 9:12
+
+**Question**: Whether the possession of the remnant of Edom (Amos 9:12a), which takes up Num 24:18 as Obad 19 does, belongs with Restoration (U0274, where Obad.P3.CON08 is merged) rather than with The nations called by YHWH's name (U0235) (item 1 of U0235). Item 2, on U0543, is a pair of `one-or-two.json` in another share.
+
+**Entries and records**: Amos.P3.concept.22 (U0235); Obad.P3.CON08 and Amos.P3.concept.23 (g03-restoration), with Joel, Zephaniah and Jeremiah records (U0274).
+
+**Options and support**:
+- With U0274: the same verb and the same object as Obad 19 «וְיָרְשׁוּ הַנֶּגֶב אֶת־הַר עֵשָׂו», both from Num 24:18 «וְהָיָה אֱדוֹם יְרֵשָׁה»; U0274 includes "the fivefold possess of Obad 17-20".
+- With U0235: in Amos one verb governs both objects: «לְמַעַן יִירְשׁוּ אֶת־שְׁאֵרִית אֱדוֹם וְכָל־הַגּוֹיִם אֲשֶׁר־נִקְרָא שְׁמִי עֲלֵיהֶם» (9:12).
+
+**Decision and reason**: The possession of Edom's remnant is U0274's idea. The Amos record is not divided. Amos 9:12a says what Obad 17-20 says, in the same verb (ירשׁ) of the same land (Edom, the mountain of Esau), with the same source (Num 24:18): the people restored possess what was its enemy's. U0274 holds that possession as part of the restoration. U0235's own idea is different: nations named as YHWH's own, over whom his name is called (Deut 28:10, used of nations), which the Greek of Amos and Acts 15:17 take up. In Amos the one verb joins the two, so the sentence stands at the meeting of the two concepts. That is an overlap, not one concept.
+
+**Change to the list**: Amos.P3.concept.22 stays in U0235. U0274's Includes names Amos 9:12a («לְמַעַן יִירְשׁוּ אֶת־שְׁאֵרִית אֱדוֹם») with Obad 19 and Num 24:18. U0235 and U0274 are related at Amos 9:12. Item 1 is marked decided.
+
+### 42. U0238, U0598 and U0705: love strong as death, and the love of God from which death does not separate
+
+**Question**: Whether Love strong as death, unquenchable and not for sale (U0238) and the love that death does not overcome in Rom 8:38-39 (The love of God for his people, U0598) and 1 Cor 13:8 (Love, U0705) are one idea, as the Song analyst asks (item 1 of U0238).
+
+**Entries and records**: Song.P3.concept.3 (U0238). The records of U0598 and U0705 that hold Rom 8:38-39 and 1 Cor 13:8. No member joined them in the joint stage.
+
+**Options and support**:
+- One: love set beside death and not overcome (Song 8:6-7; Rom 8:38-39; 1 Cor 13:8).
+- Two: the New Testament passages speak of God's love in Christ and of the love that never fails, and they do not take up the Song's wording.
+
+**Decision and reason**: Two concepts.
+- The Song speaks of the love between the man and the woman. It says that love holds as death holds and that no flood or wealth can end or buy it: «כִּי־עַזָּה כַמָּוֶת אַהֲבָה ... מַיִם רַבִּים לֹא יוּכְלוּ לְכַבּוֹת אֶת־הָאַהֲבָה ... אִם־יִתֵּן אִישׁ אֶת־כָּל־הוֹן בֵּיתוֹ בָּאַהֲבָה בּוֹז יָבוּזוּ לוֹ» (8:6-7). Death is the measure of love's strength, not something love overcomes.
+- Rom 8:38-39 speaks of God's love in Christ, from which death cannot separate those he loves: «οὔτε θάνατος ... δυνήσεται ἡμᾶς χωρίσαι ἀπὸ τῆς ἀγάπης τοῦ θεοῦ τῆς ἐν Χριστῷ Ἰησοῦ».
+- 1 Cor 13:8 sets the permanence of love against the gifts that pass: «Ἡ ἀγάπη οὐδέποτε πίπτει».
+The Greek of the Song («κραταιὰ ὡς θάνατος ἀγάπη», Rahlfs) shares only the two common nouns with Romans. Neither passage takes up the Song's comparison, its waters or its price. The same words do not make one concept, and the subject, the claim and the setting differ.
+
+**Change to the list**: None. Item 1 of U0238 is marked decided: two concepts, not related by the text.
+
+### 43. U0239 and U0238: the jealousy of love, and love strong as death
+
+**Question**: Whether The jealousy of love (U0239), whose record holds one statement only (Song 8:6) as the parallel of love's strength, is a concept of its own or part of Love strong as death (U0238) (item 2 of U0239, which writer w04 referred to the director).
+
+**Entries and records**: Song.P3.concept.10 (U0239), which "includes the one statement of 8:6, as the parallel of love's strength"; Song.P3.concept.3 (U0238), which includes 8:6-7 and 8:11-12.
+
+**Options and support**:
+- Its own concept: the analyst wrote a separate record; קִנְאָה is another word than אַהֲבָה.
+- Part of U0238: one statement only, in the parallel line of the same verse.
+
+**Decision and reason**: One concept: U0239 is merged into U0238. The specification says that a single statement is not a concept; what one passage says becomes part of a concept only where the text takes the idea up elsewhere. The Song says it once, and in the second half of a parallel line whose first half is U0238's name: «כִּי־עַזָּה כַמָּוֶת אַהֲבָה קָשָׁה כִשְׁאוֹל קִנְאָה» (8:6). Death and Sheol are a pair, and so are love and its ardour. The flames of the next clause («רְשָׁפֶיהָ רִשְׁפֵּי אֵשׁ») lead straight into the waters that cannot quench love (8:7 «לֹא יוּכְלוּ לְכַבּוֹת אֶת־הָאַהֲבָה»). The Song does not return to jealousy. The jealousy of 8:6 is the ardour of the love that U0238 describes, and its own record already defines it so ("love's ardent and exclusive claim"). Because it removes an entry from the list, this merge is one the director should weigh.
+
+**Change to the list**: Merge U0239 into U0238. Song.P3.concept.10 is added to its merged records, and «קִנְאָה» and «רְשָׁפֶיהָ רִשְׁפֵּי אֵשׁ» to its original terms. The description adds "its ardour, hard as Sheol and burning as fire (8:6)". U0239's excludes (envy and suspicion; the Song names no rival) pass to U0238. Item 1 of U0239 (YHWH's jealousy) is carried to U0238 and decided in question 44.
+
+### 44. U0239 (now in U0238) and U0162: the jealousy of love, and YHWH a jealous God
+
+**Question**: Whether the jealousy of love (Song 8:6; merged into U0238 by question 43) and YHWH's jealousy (YHWH a jealous God, a consuming fire, U0162; Exod 20:5; Deut 4:24) are one concept. The analyst says this depends partly on «שַׁלְהֶבֶתְיָה» (H-Song-04) (item 1 of U0239).
+
+**Entries and records**: Song.P3.concept.10; the records of U0162 (Deut 4:24; 5:9; 6:15; Nah 1:2; Ezek 39:25, with the units beneath it).
+
+**Options and support**:
+- One: the same noun (קִנְאָה), with fire on both sides (Song 8:6 «רִשְׁפֵּי אֵשׁ»; Deut 4:24 «אֵשׁ אֹכְלָה הוּא אֵל קַנָּא»). If «שַׁלְהֶבֶתְיָה» is read "a flame of Yah", the Song would name YHWH in the same line.
+- Two: the Song's jealousy has no rival and no covenant, and the record excludes jealousy as suspicion.
+
+**Decision and reason**: Two concepts, on either reading of «שַׁלְהֶבֶתְיָה». YHWH's jealousy is roused by other gods and images: «לֹא־תִשְׁתַּחֲוֶה לָהֶם ... כִּי אָנֹכִי יְהוָה אֱלֹהֶיךָ אֵל קַנָּא פֹּקֵד עֲוֺן» (Exod 20:5). It burns against those who turn away, and it works judgement and rescue (U0162). The Song's קִנְאָה is the ardour of the lovers' love, set in parallel with love's strength. It names no rival, no breach and no judgement. If the last word is read "a flame of Yah", it says how intense or where from the flame of love is. It would still not make the lovers' ardour YHWH's jealousy for his people, and the Greek does not render the divine name at all («φλόγες αὐτῆς», Rahlfs). So the decision does not wait on H-Song-04, which stays handed on. The shared noun and the shared image of fire are the same word and image, not one concept.
+
+**Change to the list**: None. Item 1 of U0239 (carried to U0238) is marked decided: two concepts. If the image of fire is recorded as an image unit, both passages may be named in it.
+
+### 45. U0240 and U0013: mutual belonging, and the covenant formula
+
+**Question**: Whether the formula of belonging in the Song (Mutual belonging, U0240) and the covenant formula of Lev 26:12 and Hos 2:25 (in The covenant, U0013, by g03-covenant; the formula itself is The covenant formula, U0413) are one concept (item 1 of U0240).
+
+**Entries and records**: Song.P3.concept.4 (U0240); the Hosea record of g03-covenant in U0013. The analyst holds the likeness to be of form only (H-Song-10).
+
+**Options and support**:
+- One: the same reciprocal form: «דּוֹדִי לִי וַאֲנִי לוֹ» (Song 2:16) and «עַמִּי־אַתָּה וְהוּא יֹאמַר אֱלֹהָי» (Hos 2:25); «וְהָיִיתִי לָכֶם לֵאלֹהִים וְאַתֶּם תִּהְיוּ־לִי לְעָם» (Lev 26:12).
+- Two: the likeness is of form only, and no record shows either passage taking up the other.
+
+**Decision and reason**: Two concepts. The idea of the Song's refrain is the lovers' whole belonging to each other, which the woman states three times and at the last joins to his desire (2:16; 6:3; 7:11). The covenant formula is YHWH's binding of a people to himself as their God. Hosea's form is his renaming of "Not my people" (2:25), which the Song does not echo. The two share only the reciprocal grammar of «לִי ... לוֹ». The Song names no covenant, and nothing in the wording carries one passage into the other. Whether later Scripture's bride of God reads the Song is handed on (H-Song-06, H-Song-10) and does not decide the question.
+
+**Change to the list**: None. Item 1 of U0240 is marked decided: two concepts. The concept study may note the likeness of form, as the analyst does.
+
+### 46. U0241, U0281 and U0161: seeking and finding the beloved, and seeking YHWH
+
+**Question**: Whether seeking and finding the one whom the soul loves (U0241) and seeking and finding YHWH (Seeking YHWH, U0281; Hos 5:6 within Turning, U0161) are one concept or related ones (item 1 of U0241).
+
+**Entries and records**: Song.P3.concept.5 (U0241); the records of U0281 and the Hosea record within U0161.
+
+**Options and support**:
+- One: Song 5:6 «וְדוֹדִי חָמַק עָבָר ... בִּקַּשְׁתִּיהוּ וְלֹא מְצָאתִיהוּ» beside Hos 5:6 «לְבַקֵּשׁ אֶת־יְהוָה וְלֹא יִמְצָאוּ חָלַץ מֵהֶם»; Deut 4:29; Prov 8:17.
+- Two: the verb pair is common, and no record shows either place taking up the other.
+
+**Decision and reason**: Two concepts. In both the one sought has withdrawn and is not found (חָמַק, חָלַץ). But the subjects and the causes differ. In the Song the woman seeks her beloved by night, finds him and holds him, or fails to find him and is beaten, and the search ends in the formula of belonging (3:1-4; 5:6-8; 6:1-3). In Hosea the people go with flocks and herds to seek YHWH, and he has withdrawn because of their faithlessness (5:6-7); seeking YHWH in U0281 is turning to him on whom life depends. The verbs בִּקֵּשׁ and מָצָא are the common words for any search. The Song's search is for a person loved, not for YHWH, and the text does not carry either passage into the other. That later readers took the Song figuratively is not the text.
+
+**Change to the list**: None. Item 1 of U0241 is marked decided: two concepts.
+
+### 47. U0244 with U0245, U0247, U0263 and U0305: human marriage, and the covenant as marriage
+
+**Question**: Whether the human marriage of the Song and of Proverbs and the covenant marriage of YHWH and Israel in Hosea are one concept, a general concept with particular forms, or two concepts related by a figure (item 1 of U0244; U0245, U0247 and U0263 refer to it).
+
+**Entries and records**: Song.P3.concept.8 and 11 (U0244, U0245); Prov.P3.concept.4 and 23 (U0247, U0263); Hos.P3.concept.1 (in U0305, The covenant as marriage).
+
+**Options and support**:
+- One, or one general concept: Proverbs calls a marriage "the covenant of her God" (2:17 «וְאֶת־בְּרִית אֱלֹהֶיהָ שָׁכֵחָה»). The Song and Proverbs share the man's own spring and well, kept for him alone (Song 4:12, 15; Prov 5:15-18). Hosea makes the prophet's marriage the sign of the covenant and grounds human love in YHWH's (Hos 1:2; 3:1 «כְּאַהֲבַת יְהוָה»).
+- Two: the Song names no covenant with God and is not shown to be taken up where Scripture uses the bride of God (H-Song-06). Hosea's marriage stands for the covenant, and the Hosea record excludes marriage as a picture of private devotion.
+
+**Decision and reason**: Two concepts, related through an image. Human marriage as the Song and Proverbs speak of it is one subject: the wife or bride kept for one man, his joy and his gift from YHWH. Proverbs places it under God (2:17; 19:14). Its shared wording with the Song (Song 4:12, 15; Prov 5:15-18) relates U0245 and U0263 within it; the units differ in what they set at the centre and stay as they are. YHWH's covenant with his people pictured as marriage (U0305) is another idea. Its subject is the covenant: YHWH as husband (Hos 2:18 «תִּקְרְאִי אִישִׁי»), her harlotry from him (1:2 «כִּי־זָנֹה תִזְנֶה הָאָרֶץ מֵאַחֲרֵי יְהוָה»), and the betrothal renewed in righteousness, ḥesed and faithfulness (2:21-22). In Hosea marriage is the concrete thing that stands for the covenant. The specification calls that an image, which is recorded as a unit of its own. It is not a broader concept that holds both. Hos 3:1 compares the prophet's love with YHWH's love («כְּאַהֲבַת יְהוָה»); a comparison relates the two, it does not join them. Prov 2:17 calls the human marriage a covenant before God, but it does not make it YHWH's marriage with Israel. Whether the Song is taken up by the passages of the bride of God (Isa 62:5; Jer 2:2; John 3:29; Rev 21:2) stays handed on (H-Song-06).
+
+**Change to the list**: None to the units. Item 1 of U0244 is marked decided: two concepts, human marriage (U0244, U0245, U0247, U0263) and the covenant as marriage (U0305), related through the image of marriage. That image is to be recorded as an image unit with each use and what it stands for. U0245 and U0263 are related at Song 4:12, 15 and Prov 5:15-18.
+
+### 48. U0252 and U0592: "If the Lord will", and the will of God
+
+**Question**: Whether Human plans and YHWH's counsel that stands (U0252, so far as g07.E54 holds Jas 4:13-15) is the same concept as The will of God (U0592, g07.E108 for 1 Peter) (item 1 of U0252). g07 kept them apart.
+
+**Entries and records**: Jas.P3.concept.37 (g07.E54, in U0252); 1Pet.P3 record of g07.E108, with 1 Thess 4:3; 5:18 (g09 14) and Mark 3:35; 14:36 (g11.067), in U0592.
+
+**Options and support**:
+- One: the same condition of God's willing what will happen (Jas 4:15 «Ἐὰν ὁ κύριος θελήσῃ»; 1 Pet 3:17 «εἰ θέλοι τὸ θέλημα τοῦ θεοῦ»).
+- Two: James's record places it under boasting, against arrogant planning; 1 Peter makes God's will the norm of conduct and the limit of suffering (2:15; 4:2, 19).
+
+**Decision and reason**: Two concepts, overlapping at 1 Pet 3:17 and 4:19. James's idea is U0252's: man plans, but whether he lives and does this or that is in the Lord's will. It is stated against those who say "today or tomorrow we will go" and do not know tomorrow (Jas 4:13-15, taking up Prov 27:1). U0592's idea is God's will as what his people are to do: «οὕτως ἐστὶν τὸ θέλημα τοῦ θεοῦ, ἀγαθοποιοῦντας φιμοῦν» (1 Pet 2:15), «θελήματι θεοῦ τὸν ἐπίλοιπον ἐν σαρκὶ βιῶσαι χρόνον» (4:2), «τοῦτο γάρ ἐστιν θέλημα τοῦ θεοῦ, ὁ ἁγιασμὸς ὑμῶν» (1 Thess 4:3). U0592 excludes God's counsel about events. Only at 1 Pet 3:17 («εἰ θέλοι τὸ θέλημα τοῦ θεοῦ, πάσχειν») and 4:19 («οἱ πάσχοντες κατὰ τὸ θέλημα τοῦ θεοῦ») does God's will in 1 Peter determine what happens to his people. There the two ideas meet.
+
+**Change to the list**: None to the units. U0252 and U0592 are related at Jas 4:15 and 1 Pet 3:17; 4:19. Item 1 of U0252 is marked decided.
+
+### 49. U0254: YHWH's own justice and righteousness, and his requital of his enemies
+
+**Question**: Whether YHWH's own justice and righteousness belong to Justice and righteousness (U0254), as g04.18 and G05-084 include them and g03-justice does not (item 1). Also whether YHWH's requital of his enemies, which the Nahum analyst names "the justice of the LORD", belongs to it (item 3).
+
+**Entries and records**: Prov.P3.concept.12 and Amos.P3.concept.8 (g03-justice); Mic.P3.concept.2, Isa.P3.CON12 and Zeph.P3.concept.19 (g04.18); Jer.P3.concept.33, Ezek.concept.36 and 1Kgs.P3.concept.20 (G05-084). G05-084 excludes YHWH's own righteousness in judging (U0440, G05-091). The six Nahum concepts are in U0166, U0318, U0325, U0011, U0328 and U0344.
+
+**Options and support**:
+- Within: YHWH does justice and righteousness and delights in them (Jer 9:23); YHWH is righteous in the midst of the city (Zeph 3:5); his righteousness is his saving act (Isa 46:13; 51:5). For requital: Mic 4:3 and Joel 4:2, 12 use שׁפט of YHWH judging the nations; Isa 5:16.
+- Outside: g03-justice speaks only of right dealing among men. The Micah record excludes "the judgment of punishment as such", and no Nahum passage uses מִשְׁפָּט or צְדָקָה.
+
+**Decision and reason**: YHWH's own doing of justice and righteousness belongs to the concept. His righteousness as saving act is a narrower concept within it. His requital of his enemies, as Nahum speaks of it, is outside it.
+- The texts set YHWH's justice and man's in one sentence and one idea. YHWH says he does «חֶסֶד מִשְׁפָּט וּצְדָקָה בָּאָרֶץ כִּי־בְאֵלֶּה חָפַצְתִּי» (Jer 9:23). Of the king who did «מִשְׁפָּט וּצְדָקָה» and judged the cause of the poor, he says «הֲלוֹא־הִיא הַדַּעַת אֹתִי» (Jer 22:15-16). Zephaniah sets «יְהוָה צַדִּיק בְּקִרְבָּהּ לֹא יַעֲשֶׂה עַוְלָה ... מִשְׁפָּטוֹ יִתֵּן לָאוֹר» (3:5) against the princes and judges of the same city (3:3-4). Isaiah's YHWH is exalted «בַּמִּשְׁפָּט ... בִּצְדָקָה» (5:16) in the song that looked for «מִשְׁפָּט ... צְדָקָה» and found bloodshed and a cry (5:7). The justice men are to do is the justice YHWH does and delights in, so his own justice cannot be set outside the concept.
+- Isaiah also develops a particular form: YHWH's righteousness as his saving act, near and about to be revealed («קֵרַבְתִּי צִדְקָתִי ... וּתְשׁוּעָתִי», 46:13; 51:5; 45:8; 59:16-17; 61:10). Isa 56:1 joins it to the broader concept in one verse: «שִׁמְרוּ מִשְׁפָּט וַעֲשׂוּ צְדָקָה כִּי־קְרוֹבָה יְשׁוּעָתִי לָבוֹא וְצִדְקָתִי לְהִגָּלוֹת».
+- YHWH's requital of his enemies in Nahum is spoken of as vengeance, wrath and the deed returned, in other words, and those ideas have their own units. YHWH's judging of the nations by שׁפט (Mic 4:3; Joel 4:2, 12) is his act as judge. That belongs to judgement (U0440 and the judgement units), which G05-084 already sets apart.
+
+**Change to the list**: Items 1 and 3 of U0254 are marked decided.
+- Its description adds that YHWH does justice and righteousness and delights in them (Jer 9:23; Zeph 3:5; Isa 5:16).
+- Its Contains adds "YHWH's righteousness as his saving act (Isa 45:8; 46:13; 51:5; 56:1; 59:16-17; 61:10), held by Isa.P3.CON12; no record of its own", to be written as a unit when the recursive re-reading gives it a record.
+- Its excludes keep YHWH's righteousness in judging (U0440) and add his requital of his enemies (U0166, U0318, U0011 and the other Nahum units). The six Nahum concepts are not placed beneath U0254.
+
+### 50. U0254: whether "the justice the law commands" is a narrower concept
+
+**Question**: Whether the merged concept is one concept named by the pair מִשְׁפָּט וּצְדָקָה, or holds a narrower concept, "the justice the law commands", built on the sayings of Proverbs in the wording of the Torah (item 2).
+
+**Entries and records**: Prov.P3.concept.12 ("the justice of the law") and Amos.P3.concept.8 (g03-justice), with the other records of U0254.
+
+**Options and support**:
+- One, named by the pair: the pair stands in Proverbs too (21:3; 16:8); both books cite Exod 23 and Deut 25 (false measures: Prov 11:1; 20:10; Amos 8:5).
+- A narrower concept: Proverbs builds its record on sayings in the wording of the law, with «תּוֹעֲבַת יְהוָה» and the keeping of תּוֹרָה (28:4; 29:18).
+
+**Decision and reason**: One concept; no narrower concept. The law itself names the just measure by the concept's word: «אֶבֶן שְׁלֵמָה וָצֶדֶק יִהְיֶה־לָּךְ אֵיפָה שְׁלֵמָה וָצֶדֶק» (Deut 25:15). Proverbs gives the same measures (Prov 11:1; 20:10 «אֶבֶן וָאֶבֶן אֵיפָה וְאֵיפָה»), and Amos charges their breach in the same words («לְהַקְטִין אֵיפָה ... וּלְעַוֵּת מֹאזְנֵי מִרְמָה», 8:5). Proverbs also states the pair as what YHWH chooses above sacrifice («עֲשֹׂה צְדָקָה וּמִשְׁפָּט נִבְחָר לַיהוָה מִזָּבַח», 21:3), as Amos does (5:21-24). The law's measures, the boundary, the bribe and the witness are the content of justice and righteousness, not a form of it that the text develops apart. Hos 12:8 «מֹאזְנֵי מִרְמָה» has the same phrase and may be named in the concept when a Hosea record holds it.
+
+**Change to the list**: None. Item 2 of U0254 is marked decided: one concept, named by the pair.
+
+### 51. U0257: whether the two records of rejoicing over another's fall are one concept
+
+**Question**: Whether g03-gloating (rejoicing over another's calamity as a sin that YHWH sees and punishes) and G05-081 (the derision itself, excluding the recompense) speak of one concept in Rejoicing and derision over another's fall (U0257) (item 1).
+
+**Entries and records**: Obad.P3.CON11 (g03-gloating); Lam.P3.CON20 (G05-081). Both place the concept beneath a concept of repayment (U0011 and U0334).
+
+**Options and support**:
+- One: the same act, rejoicing and mocking over a fall.
+- Two: g03-gloating includes the punishment that answers it; G05-081 excludes it.
+
+**Decision and reason**: One concept; the recompense lies outside it. The act is the same in the same words. Obadiah forbids «וְאַל־תֵּרֶא בְיוֹם־אָחִיךָ ... וְאַל־תִּשְׂמַח ... וְאַל־תַּגְדֵּל פִּיךָ» (Obad 12-13). Lamentations hears the enemies say «מָצָאנוּ רָאִינוּ» and open their mouth (2:16), and «שָׂשׂוּ כִּי אַתָּה עָשִׂיתָ» (1:21). Proverbs states the rule (24:17 «בִּנְפֹל אויביך אַל־תִּשְׂמָח»). That YHWH sees it and answers it is the text's consequence: «פֶּן־יִרְאֶה יְהוָה וְרַע בְּעֵינָיו» (Prov 24:18), «כַּאֲשֶׁר עָשִׂיתָ יֵעָשֶׂה לָּךְ» (Obad 15), and Edom told to rejoice while the cup passes to her (Lam 4:21). The returning of the deed is the idea of U0011 and U0334, so the concept study records the answer as the relation, not as a part of this concept. In that sense the two entries differ in bounds, not in idea.
+
+**Change to the list**: None to the merge. Item 1 of U0257 is marked decided: one concept. Its excludes hold the recompense (U0334, U0011), and its relations name Prov 24:18, Obad 15 and Lam 4:21 as the places where the answer is stated.
+
+### 52. U0258 and U0011: the visitation of iniquity in Amos and in Hosea
+
+**Question**: Whether Visitation of iniquity (U0258, Amos 3:2, 14) is one concept with the visitation that the Hosea record holds within The deed returned on the doer (U0011; Hos 4:9; 8:13; 9:9). That would make it a merge rather than a narrower concept (item 1 of U0258, so far as it asks one concept or two).
+
+**Entries and records**: Amos.P3.concept.5 (U0258); Hos.P3.concept.20 (g03-repayment, in U0011), whose passages include Hos 4:9 «וּפָקַדְתִּי עָלָיו דְּרָכָיו וּמַעֲלָלָיו אָשִׁיב לוֹ», 8:13 and 9:9 «יִזְכֹּר עֲוֺנָם וְיִפְקֹד חַטֹּאותָם».
+
+**Options and support**:
+- One with U0011's Hosea part: the same verb פָּקַד עַל with iniquity and sins (Amos 3:2, 14; Hos 4:9; 8:13; 9:9), both recalling Exod 32:34.
+- A narrower concept beneath U0011, as g03 placed it, or a top-level entry.
+
+**Decision and reason**: U0258 is not the same concept as U0011. The Hosea visitation is U0258's idea; the Hosea record is not divided. Visitation is YHWH's calling to account, bringing his people's iniquity upon them on his day. The text returns to it in the one expression, from Exod 32:34 «וּבְיוֹם פָּקְדִי וּפָקַדְתִּי עֲלֵיהֶם חַטָּאתָם»: Amos takes up its very words («כִּי בְּיוֹם פָּקְדִי פִשְׁעֵי־יִשְׂרָאֵל עָלָיו», 3:14), and Hosea repeats «יִפְקֹד חַטֹּאותָם» (8:13; 9:9). U0011's idea is narrower in another direction: the deed returned on the doer in the form and measure of the deed. Visitation does not state that measure (Amos 3:2 grounds it in election: «רַק אֶתְכֶם יָדַעְתִּי ... עַל־כֵּן אֶפְקֹד»). The two meet at Hos 4:9, where «וּפָקַדְתִּי עָלָיו דְּרָכָיו» stands in parallel with «וּמַעֲלָלָיו אָשִׁיב לוֹ». That is an overlap. Whether U0258 is placed beneath U0011, beneath U0440 or at the top is a question of placement, and it stays open as written.
+
+**Change to the list**: U0258's Includes names Hos 4:9; 8:13; 9:9 (the same expression; within Hos.P3.concept.20, not divided), and its Books add Hosea. U0258 and U0011 are related at Hos 4:9. Item 1 of U0258 is marked decided on one concept or two, with its placement left open.
 
