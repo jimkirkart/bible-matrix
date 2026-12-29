@@ -146,3 +146,16 @@ Records written: structure.jsonl (17), expressions.jsonl (26), titles.jsonl (13)
 - The Greek (Rahlfs) read for the senses: 2:7 «ἐν ταῖς δυνάμεσιν καὶ ἐν ταῖς ἰσχύσεσιν τοῦ ἀγροῦ» (the translator read צְבָאוֹת as "powers" and אַיְלוֹת as "strengths"); 2:12 «καιρὸς τῆς τομῆς» (pruning); 3:10 «ἀγάπην» (love, not leather); 6:12 «Αμιναδαβ» (a name); 7:1 «Σουλαμῖτις»; 7:11 «ἐπιστροφὴ αὐτοῦ»; 8:6 «φλόγες αὐτῆς» (no divine name); 1:2, 1:4, 4:10 and 7:13 «μαστοί» (the translator read דַּדִּים, breasts, for דֹּדִים, love).
 - Writings of the period consulted: Sir 24:13-21 (Rahlfs, Greek) uses the Song's flora and its eating and drinking of Wisdom (usage only); 2 Esd 5:24-26 (project holds only the KJV English) reads "one lily" and "one dove" as Israel chosen by God (an outside reading, recorded in images and handed-on). No Hebrew of the Dead Sea Scrolls or of Ben Sira is held in the library; where the later Hebrew use of תְּשׁוּקָה would bear, the place is marked "citation needed".
 - Passages and sections: I found no boundary of the matrix wrong. The boundary of S5 at 6:4 is the weakest; its basis is recorded in struct.14.
+
+## Step 4. Links (notes)
+
+Every existing link in which the Song is the later text was read at both ends (32 passages; 29 links at the Song end). Results in links.jsonl:
+
+- 25 internal links hold (listed in Song.P3.links.hold).
+- Completed: Song.4.16a>L0 (retyped from «repetition»: 5:1 tells what became of the locked garden of 4:12); Song.7.11a>L2 → Gen 3:16 (kept at low certainty, justification limited to what the wording shows); Song.4.8a>L1 → Prov 5:3, Song.4.12a>L0 → Prov 5:15, Song.8.5b>L1 → Prov 6:31 (held without direction; Proverbs and the Song overlap in the reference of facts and both stand under Solomon's name).
+- Removed: Song.1.2a>L0 and Song.3.6b>L0 → Ps 45 (common wedding language; the sword phrase is a fixed expression, Exod 32:27); Song.6.4b>L3 → Prov 31:28 (common form of praise, cf. Gen 30:13); Song.2.1a>L0 → Hos 14:5 (wrong direction; the relation is held at Hos.14.5a>L2).
+- Added (internal): Song.7.11a>N1 → 2:10-13; Song.6.1a>N1 → 4:16; Song.5.9b>N1 → 1:15 / 4:1; Song.8.5b>N1 → 8:4; Song.4.16a>N1 → 4:10-11.
+- No new link to another book is added. I looked for places where the Song takes up earlier Scripture and found the relations recorded as observations (Song.P3.obs.1-10). None is shown by the wording. An empty result here is the finding: apart from Gen 3:16 (at low certainty), the Song does not demonstrably take up any earlier text.
+- Queued on Hosea (hosea/pass3/queue.jsonl): keep Hos.14.5a>L2 as an allusion of low certainty, with spans at both ends.
+- Not queued: Isa 5:1 (observation; agreed with Pass 2); Rev 3:20 (the Revelation analyst's completed link holds, and I agree); the observations of the John and Ephesians analysts (John 20:15; 12:3; Eph 5:27), which I read at the Song end and agree are not links.
+- Far passages read for these links, each once in context: Gen 2:8-3:16 and 4:7; Exod 3:8; 30:23; 32:27; Deut 4:24; Judg 3:16; 1 Kgs 11:3; 21:1; Ps 45; Prov 5:1-23; 6:30-35; 7:4, 17; 31:28-29; Isa 5:1-7; Hos 14:5-10; Jer 31:20; Rev 3:20; Luke 12:36.
