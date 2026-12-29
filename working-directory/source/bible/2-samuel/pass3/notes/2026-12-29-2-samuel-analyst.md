@@ -140,3 +140,11 @@ The closing chapters also answer the opening of the book: the book opens with a 
 - Redemption of Israel from Egypt to be YHWH's people (7:23-24).
 - Humility before YHWH and honour (6:21-22).
 - The holiness of the ark (6:6-9).
+
+## Step 2. The earlier notes
+
+Read after the first reading: `pass2/work/notes.md`, `pass2/work/rejected.jsonl`, `authorship/2Sam.json`, the Pass 1 audit findings. The Pass 2 reading is close and careful, and most of its observations agree with mine. Disagreements and distinctions (12) are appended to `running-log.md`.
+
+Reference of facts. 2 Samuel: "1050 BC to open", basis Scripture (1 Chr 29:29; 1 Sam 10:25; 1 Sam 27:6). I verified the entry against the text of the book: the book narrates David's reign to his old age and not his death (which is in 1 Kgs 2:10), names Nathan (7; 12) and Gad (24:11) as prophets of David, and contains "unto this day" notes (4:3; 6:8; 18:18) that presuppose readers later than the events. Nothing in 2 Samuel fixes the upper end. The entry is consistent with its basis. The fact has no signatures. My brief confines my writing to this book's folder (and the queues and logs of other books), so I do not write into `working-directory/facts/`; I record the verification here and hand it on (2Sam.ho.1), as the New Testament analysts did.
+
+Direction of links. Every book of the Law precedes 2 Samuel. Joshua (1406-1003 BC), Judges, 1 Samuel, Ruth and Psalms overlap it; most later Old Testament books also overlap it by its open end. Where 2 Samuel narrates events later than those of the other text and refers back to them (2 Sam 1:18 / Josh 10:13; 11:21 / Judg 9:53; 21:2 / Josh 9:15-20; the many back-references to 1 Samuel, which with 2 Samuel is one book in the Hebrew reckoning), I judge 2 Samuel the later text and record that basis on each link. Where another book takes up 2 Samuel by name or by narrating later events (1 Kgs 2:5; 12:16; 15:5; 1 Chr 17; Ps 89; 132), that book is the later one.
