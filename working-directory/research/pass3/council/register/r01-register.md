@@ -1403,3 +1403,111 @@ Obadiah records gathered into earlier entries: Obad.P3.H04 (r01-121), Obad.P3.H0
 - **Books and records.** Obadiah: Obad.P3.H13 (the Joel queue, Joel.3.5a; Obad.P3.RD06). Related: r01-194, where the Joel analyst's record (H-Joel-05) is gathered.
 - **Positions.** Explicit citation: Joel says «כַּאֲשֶׁר אָמַר יְהוָה» and gives the words of Obad 17 (the Obadiah and Joel analysts). The matrix types it "quotation"; Pass 2 noted that Joel does not name Obadiah.
 - **What would settle it.** The link family analysts, who reconcile the names of kinds; the direction rests on r01-194.
+
+---
+
+## Jonah
+
+Jonah records gathered into earlier entries: Jonah.P3.H-02 and Jonah.P3.H-06 (r01-054), Jonah.P3.H-14 (r01-016).
+
+### r01-205. When the book of Jonah was written, and the direction of its links with 1 Kings, 2 Kings and Joel
+
+- **Books and records.** Jonah: Jonah.P3.H-01 (order-of-writing, Jonah 793-753 BC, basis "Scripture", with the note "the testimony dates the prophet and the events"; links L.001, L.007, L.011-L.014). Outside this set, the same matter from the other end: 1Kgs.P3.H-01 (links 19.4a>Jonah 4.8; inbound links from Jonah, Micah and Isaiah, not queued); 2 Kings H-03 (inbound links into 2 Kings from books placed earlier, among them Jonah 1:1). The same matter is entered by member r02 as R02-064. Related: r01-121; r01-206 (Jonah and Joel).
+- **Positions.** (1) Follow the reference: Jonah is earlier than 1 Kings, 2 Kings and Joel, and the links run from those books to Jonah (the Jonah analyst). (2) The reference's own note says Scripture dates the prophet (2 Kgs 14:25 under Jeroboam II), not the writing; the book is a third-person narrative with no superscription and names no writer or time (the Jonah analyst raises it). (3) Follow the order of writing, not of events: inbound links from Jonah, Micah and Isaiah to 1 Kings (Jonah 4:8 «טוֹב מוֹתִי מֵחַיָּי» to 1 Kgs 19:4 «טוֹב אָנֹכִי מֵאֲבֹתָי»; Mic 1:2 to 1 Kgs 22:28, «שִׁמְעוּ עַמִּים כֻּלָּם» word for word; Isa 6:1 to 1 Kgs 22:19) run against the order of writing (1 Kings analyst); the 2 Kings analyst makes the relations at the 2 Kings end as outbound links and leaves the inbound links to the earlier books' analysts.
+- **What would settle it.** A council ruling on whether a narrative book that names no writer is dated by the time of the prophet it narrates, and so whether the reference's entry for Jonah stands as "Scripture" or is marked otherwise; a ruling on whether a link runs by the order of writing in every case. The removal or reversal of the inbound links then follows.
+
+### r01-206. Whether Joel 2:13-14 takes up Jonah 4:2 and 3:9, or both draw on a common form
+
+- **Books and records.** Jonah: Jonah.P3.H-03 (Joel.2.12a, Jonah.3.5a, Jonah.4.1a; queue entries on Joel; Jonah.P3.read.09). Related: r01-213 (Nahum and the other half of the formula) and r01-270 (Joel 4:21 and Exod 34:7).
+- **Positions.** Probable that Joel takes up Jonah: the extension «וְנִחָם עַל־הָרָעָה» stands only in these two places with the formula of Exod 34:6, and «מִי יוֹדֵעַ יָשׁוּב וְנִחָם» only there (the Jonah analyst). Joel's date in the reference is tradition only, so the direction rests on the dates of both books (r01-205, r01-234).
+- **What would settle it.** The concept study of YHWH's name (Exod 34:6 and its forms), reading every form in the order of writing.
+
+### r01-207. The sense of «הַהֵיטֵב» in Jonah 4:4, 9
+
+- **Books and records.** Jonah: Jonah.P3.H-04 (Jonah.4.1a, Jonah.4.5a; Jonah.P3.ws.02).
+- **Positions.** Undecided between "rightly" (Gen 4:7 "do well") and "greatly" (the adverbial «הֵיטֵב» of the Law, "thoroughly"; the Greek «σφόδρα»; Jonah's reply "to death").
+- **What would settle it.** The word study of «יטב», reading every infinitive absolute «הֵיטֵב».
+
+### r01-208. Whether Jonah 4:4 takes up Gen 4:6-7
+
+- **Books and records.** Jonah: Jonah.P3.H-05 (L.obs.03; Gen.4.6a).
+- **Positions.** Observation, not a link (the Jonah analyst). Gen 4:6 «לָמָּה חָרָה לָךְ» and Jonah 4:4 «הַהֵיטֵב חָרָה לָךְ», each spoken by YHWH to an angry man, who in both goes out east (Gen 4:16 «קִדְמַת־עֵדֶן»; Jonah 4:5 «מִקֶּדֶם לָעִיר»); but «חָרָה לְךָ» also stands in 2 Sam 19:43, and the root «יטב» is in different constructions.
+- **What would settle it.** The concept study of anger against God's acceptance of another, or the link family analysts.
+
+### r01-209. Acts 27:18 and Jonah 1:5
+
+- **Books and records.** Jonah: Jonah.P3.H-07 (Acts.27.18a>L0; Jonah Pass 2 rejected.jsonl).
+- **Positions.** (1) Not a link: «ἐκβολὴν ποιεῖσθαι» is the ordinary idiom for jettisoning, and nothing else in Acts 27:14-20 points to Jonah (the Pass 2 and Pass 3 Jonah analysts). (2) A link: the Acts analyst kept and corrected it (Acts 27:18 «ἐκβολὴν ἐποιοῦντο»; Jonah 1:5 LXX «ἐκβολὴν ἐποιήσαντο»).
+- **What would settle it.** The link family analysts, or the re-reading of Acts; the standing council if they still disagree.
+
+### r01-210. Psalm 18:5-7 and Jonah 2:3-8
+
+- **Books and records.** Jonah: Jonah.P3.H-08 (L.006 removed; L.obs.01). Named at r01-038 (the Psalm 18 entry).
+- **Positions.** Observation; the link was removed, the shared words being common to psalms of distress (the Jonah analyst). No other position is recorded.
+- **What would settle it.** The link family analysts.
+
+### r01-211. Whether Matt 26:38 / Mark 14:34 («ἕως θανάτου») take up the Greek of Jonah 4:9
+
+- **Books and records.** Jonah: Jonah.P3.H-09 (L.obs.09; Matthew, Mark).
+- **Positions.** Not shown. «περίλυπος» is the word of Ps 41:6, 12 LXX; Jonah 4:9 LXX has «λελύπημαι ... ἕως θανάτου».
+- **What would settle it.** The re-reading of Matthew and Mark.
+
+### r01-212. Jer 18:8 and 26:3 with Jonah 3:8-10
+
+- **Books and records.** Jonah: Jonah.P3.H-10 (queue entries on Jer.18.1b and Jer.26.1b; L.009; Jonah.P3.expr.26, expr.30).
+- **Positions.** Observation; shared expressions of turning from evil and God's relenting. Queued for the Jeremiah analyst to judge.
+- **What would settle it.** The Jeremiah analyst.
+
+### r01-213. Jonah and Nahum: YHWH's mercy to Nineveh and his judgement on it
+
+- **Books and records.** Jonah: Jonah.P3.H-11 (Jonah Pass 2 rejected.jsonl: Nah.1.2a, Nah.3.18a). Related: r01-206 (Joel 2:13-14), r01-270 (Joel 4:21 and Exod 34:7) and r01-239 (the date of Nahum).
+- **Positions.** No link by wording. Nah 1:3 takes up Exod 34:6-7 with the other half of the formula against Nineveh («יְהֹוָה אֶרֶךְ אַפַּיִם וגדול־כֹּחַ וְנַקֵּה לֹא יְנַקֶּה», ketiv «וגדול»); Jonah 4:2 takes up the first half for Nineveh. The two books stand at the two sides of one confession, toward one city.
+- **What would settle it.** The concept study of YHWH's name, with a timeline.
+
+### r01-214. A double sense of «נֶהְפָּכֶת» (Jonah 3:4)
+
+- **Books and records.** Jonah: Jonah.P3.H-12 (Jonah.P3.ws.04).
+- **Positions.** The text states only "overthrown" (Gen 19:25); the reading "changed" (the niphal as 1 Sam 10:6) is an outside reading.
+- **What would settle it.** A cited source for the outside reading, and the word study of «הפך». **Citation needed:** the source of the reading "changed".
+
+### r01-215. The order of Jonah 4:5 after 3:10
+
+- **Books and records.** Jonah: Jonah.P3.H-13 (Jonah.4.5a).
+- **Positions.** Undecided: (1) Jonah sits «עַד אֲשֶׁר יִרְאֶה מַה־יִּהְיֶה בָּעִיר» after God has relented, in hope that the judgement will still fall; (2) 4:5 resumes an earlier time. The text does not say.
+- **What would settle it.** No further evidence in the text is expected (the analyst); the matter stays open unless the standing council rules on the reading.
+
+### r01-216. Neh 2:10 and Jonah 4:1 («וַיֵּרַע ... רָעָה גְדֹלָה»)
+
+- **Books and records.** Jonah: Jonah.P3.H-15 (L.obs.08; Nehemiah). Neh 2:10; 13:8.
+- **Positions.** An idiom of displeasure; no link. Noted for the re-reading of Nehemiah: Israel's enemies are displeased at Israel's good as Jonah at Nineveh's.
+- **What would settle it.** The re-reading of Nehemiah.
+
+### r01-217. The sign of Jonah in Matthew and in Luke
+
+- **Books and records.** Jonah: Jonah.P3.H-16 (Matt 12:39-40; 16:4; Luke 11:29-30; Jonah.P3.read.01).
+- **Positions.** Matthew states the sign as the three days and nights (12:40); Luke as Jonah himself being a sign to the Ninevites (11:30). Both are recorded and not merged.
+- **What would settle it.** The concept study of the sign of Jonah.
+
+### r01-218. «חַסְדָּם» in Jonah 2:9
+
+- **Books and records.** Jonah: Jonah.P3.H-17 (Jonah.P3.ws.09, expr.19).
+- **Positions.** Undecided: (1) their own loyalty; (2) God as their «חֶסֶד» (Ps 144:2; 59:11, 18).
+- **What would settle it.** The word study of «חֶסֶד».
+
+### r01-219. The referent of «הֵיכַל קָדְשֶׁךָ» (Jonah 2:5, 8)
+
+- **Books and records.** Jonah: Jonah.P3.H-18 (Jonah.P3.ref.14).
+- **Positions.** Undecided: (1) the temple in Jerusalem (1 Kgs 8:38, 44, 48, praying toward the house); (2) YHWH's heavenly dwelling (Ps 18:7 «מֵהֵיכָלוֹ»).
+- **What would settle it.** The referent register study of «הֵיכָל».
+
+### r01-220. Those "who do not know between their right hand and their left" (Jonah 4:11)
+
+- **Books and records.** Jonah: Jonah.P3.H-19 (Jonah.P3.expr.40).
+- **Positions.** Undecided: (1) the whole population; (2) its small children (compare Deut 1:39, children who do not know good and evil).
+- **What would settle it.** The word studies, or the concept study of YHWH's pity.
+
+### r01-221. «עִיר־גְּדוֹלָה לֵאלֹהִים» (Jonah 3:3)
+
+- **Books and records.** Jonah: Jonah.P3.H-20 (Jonah.P3.expr.23).
+- **Positions.** Undecided: (1) a superlative, "an exceedingly great city"; (2) great in God's reckoning (Gen 10:9; 23:6; Ps 36:7; 80:11).
+- **What would settle it.** The word study of «אֱלֹהִים» as a mark of degree.
