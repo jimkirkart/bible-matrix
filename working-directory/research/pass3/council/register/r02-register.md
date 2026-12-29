@@ -1385,3 +1385,122 @@ The other matters of James are gathered into R02-001 (H-Jas-01), R02-003 (H-Jas-
 - **Positions.** (1) The people God brought forth by the word, the writer and his hearers, made firstfruits of his creatures; the word is the same word that is implanted and saves (1:21); the context of 1:19-25 favours this (the analyst's reading). (2) The creation of man by the word (another reading) (H-Jas-22).
 - **Support.** The Greek; Jer 2:3 checked in Rahlfs.
 - **What would settle it.** A study of begetting by the word across Scripture (Deut 32:18; 1 Pet 1:23; John 1:13), by the concept council.
+
+## Luke
+
+The other matters of Luke are gathered into R02-001 (Luke.P3.H-12), R02-011 (H-13), R02-019 and R02-003 (H-01), R02-071 (H-19) and R02-167 (H-06).
+
+### R02-169. Luke 22:19-20 and 1 Corinthians 11:23-25
+
+- **Books and records.** Luke Luke.P3.H-02 (Luke.22.19a); 1 Corinthians 1Cor.P3.H02; Matthew H-18 (Matt 26:26 / 1 Cor 11:23-24, queued by the 1 Corinthians analyst). Rule: R02-003, R02-004.
+- **The matter.** The wording is close («τοῦτο ποιεῖτε εἰς τὴν ἐμὴν ἀνάμνησιν»; the cup, "the new covenant in my blood"), and 1 Corinthians (AD 53-55) falls within Luke's span (AD 30-64). Luke 22:19b-20 stands in SBLGNT, and its attestation is a further question (R02-177).
+- **Positions.**
+  1. No direction is fixed; which text takes up the other, or whether both hand on one tradition, is left open (Luke.P3.H-02).
+  2. Kept at the 1 Corinthians end with direction unsettled (1Cor.P3.H02).
+  3. No link from Matthew: Matt 26:26 and 1 Cor 11:23-24 are independent reports of the Lord's words, and Paul names the Lord as the source (1 Cor 11:23) (Matthew H-18).
+- **Support.** Luke 22:19 and 1 Cor 11:24 «τοῦτο ποιεῖτε εἰς τὴν ἐμὴν ἀνάμνησιν» (SBLGNT).
+- **What would settle it.** A narrower date for Luke, and the textual evidence for 22:19b-20 (Luke.P3.H-02); a decision of the council on the date of Luke or on how links between overlapping books are directed (1Cor.P3.H02); the rule of R02-004 on an earlier letter and a later Gospel that carry the same words of Jesus (Matthew H-18).
+
+### R02-170. 1 Timothy 5:18 quotes Luke 10:7 beside Deuteronomy 25:4 under "the scripture says"
+
+- **Books and records.** Luke Luke.P3.H-03 (Luke.10.3a; 1Tim.5.17a>L1); 1 Timothy 1Tim.ho.3.
+- **The matter.** «Ἄξιος ὁ ἐργάτης τοῦ μισθοῦ αὐτοῦ» agrees exactly with Luke 10:7. Whether «λέγει γὰρ ἡ γραφή» governs the second saying, and so whether 1 Timothy calls Luke's words Scripture and the link supports a date for Luke before 1 Timothy.
+- **Positions.**
+  1. The formula governs both lines; the link is held from 1 Timothy, and none is added from Luke; whether the formula covers the second line is not settled by the Luke analyst (Luke.P3.H-03).
+  2. Open: the grammar allows the formula to govern both sayings joined by καί, and allows the second to be added as a further ground (1Tim.ho.3).
+- **Support.** Luke 10:7 «ἄξιος γὰρ ὁ ἐργάτης τοῦ μισθοῦ αὐτοῦ»; 1 Tim 5:18 «λέγει γὰρ ἡ γραφή· Βοῦν ἀλοῶντα οὐ φιμώσεις, καί· Ἄξιος ὁ ἐργάτης τοῦ μισθοῦ αὐτοῦ».
+- **What would settle it.** The 1 Timothy analyst's reading and the concept council (Luke.P3.H-03); a concept study of "Scripture" across the New Testament (compare 2 Pet 3:16) and the council's judgement, which bears on the direction of 1 Timothy and Luke (1Tim.ho.3).
+
+### R02-171. "Seeing the kingdom of God" (Luke 9:27; Mark 9:1) and the transfiguration that follows
+
+- **Books and records.** Luke Luke.P3.H-04 (Luke.9.27a, Luke.9.28b); Mark Mark.P3.H-20.
+- **Positions.**
+  1. Luke joins the saying to the transfiguration "about eight days after these sayings"; the kingdom is also seen as present in Jesus (11:20; 17:21) and as coming (21:31); not decided (Luke.P3.H-04).
+  2. Mark places the saying, "until they see the kingdom of God having come with power", directly before "after six days" and the transfiguration; whether the transfiguration is the seeing promised, or a foretaste of a later coming in power, is not settled by the text (Mark.P3.H-20).
+- **Support.** Luke 9:27 «εἰσίν τινες τῶν αὐτοῦ ἑστηκότων οἳ οὐ μὴ γεύσωνται θανάτου ἕως ἂν ἴδωσιν τὴν βασιλείαν τοῦ θεοῦ»; 9:28.
+- **What would settle it.** The concept study of the kingdom of God, with its timeline.
+
+### R02-172. Whether Luke 19:38 fulfils 13:35
+
+- **Books and records.** Luke Luke.P3.H-05 (Luke.13.34a, Luke.19.28b; running log item 7).
+- **Positions.** Not held as a fulfilment: the words of 19:38 are the disciples', not Jerusalem's, and Jesus then weeps over the city (19:41-44); the saying may point to a later time; kept open (Luke.P3.H-05).
+- **Support.** Luke 13:35 «οὐ μὴ ἴδητέ με ἕως ἥξει ὅτε εἴπητε»; 19:37 «ἤρξαντο ἅπαν τὸ πλῆθος τῶν μαθητῶν χαίροντες αἰνεῖν τὸν θεὸν».
+- **What would settle it.** The concept study of the coming of the Lord and Jerusalem.
+
+### R02-173. "The times of the nations" (Luke 21:24)
+
+- **Books and records.** Luke Luke.P3.H-07 (Luke.21.20b; link Luke.21.20b>L2 to Zech 12:3).
+- **Positions.** The phrase sets a limit to the treading of Jerusalem; the text does not say what follows (Luke.P3.H-07).
+- **Support.** Luke 21:24 «ἄχρι οὗ πληρωθῶσιν καιροὶ ἐθνῶν».
+- **What would settle it.** The concept study of Jerusalem and the nations.
+
+### R02-174. The reading at Nazareth stops before "the day of vengeance" (Isaiah 61:2b), and Luke 21:22
+
+- **Books and records.** Luke Luke.P3.H-08 (Luke.4.16b, Luke.21.20b).
+- **Positions.** The stop is in the text ("he rolled up the scroll", 4:19-20). «ἡμέραι ἐκδικήσεως» at 21:22 uses another noun than Isaiah's Greek («ἀνταποδόσεως»). Recorded as an observation; no link made (Luke.P3.H-08).
+- **Support.** Luke 4:19 «κηρύξαι ἐνιαυτὸν κυρίου δεκτόν»; 21:22 «ἡμέραι ἐκδικήσεως αὗταί εἰσιν»; Isa 61:2 (Rahlfs).
+- **What would settle it.** The concept study of the day of the Lord.
+
+### R02-175. The number of those sent (Luke 10:1, 17) and the nations of Genesis 10
+
+- **Books and records.** Luke Luke.P3.H-09 (Luke.10.1a, Luke.10.17a).
+- **Positions.** SBLGNT reads seventy-two. A relation to Genesis 10 (seventy in the Hebrew, seventy-two in the Greek) is not shown by the wording; it is an observation (Luke.P3.H-09).
+- **Support.** SBLGNT 10:1 «ἑτέρους ἑβδομήκοντα δύο», 10:17.
+- **What would settle it.** Textual evidence for Luke 10:1, 17 (R02-010), and the Genesis analyst's count of the Greek of Genesis 10 (citation needed in the record; the CCAT Rahlfs text is in the library).
+
+### R02-176. Who hides the passion saying (Luke 9:45; 18:34) and who opens the mind (24:45)
+
+- **Books and records.** Luke Luke.P3.H-10 (Luke.9.44a, Luke.18.31a, Luke.24.44b, Luke.24.13b).
+- **Positions.** The passives (ἦν παρακεκαλυμμένον, κεκρυμμένον, ἐκρατοῦντο) leave the agent unnamed, and 24:45 names Jesus as the one who opens the mind. The analyst takes the passives as God's act, by the pattern of 10:21 (ἀπέκρυψας ... ἀπεκάλυψας), but the text does not state it in 9:45 (Luke.P3.H-10).
+- **Support.** Luke 9:45 «ἦν παρακεκαλυμμένον ἀπ’ αὐτῶν ἵνα μὴ αἴσθωνται αὐτό»; 24:45 «τότε διήνοιξεν αὐτῶν τὸν νοῦν τοῦ συνιέναι τὰς γραφάς».
+- **What would settle it.** The concept study of revelation and hiding.
+
+### R02-177. Passages of Luke whose attestation is in question
+
+- **Books and records.** Luke Luke.P3.H-11 (Luke.22.19a, Luke.22.39b, Luke.23.34a, Luke.24.12a, Luke.24.50a). Rule: R02-010.
+- **The matter.** 22:19b-20; 22:43-44 (bracketed); 23:34a (bracketed); 24:12; 24:51b (bracketed); 24:52a (bracketed).
+- **Positions.** The SBLGNT text is read and every finding that rests on these words is marked; the Greek of the brackets is not decided (Luke.P3.H-11).
+- **Support.** SBLGNT and its apparatus (not in the library).
+- **What would settle it.** A textual analyst with the apparatus (citation needed).
+
+### R02-178. The plural "days of the Son of Man" (Luke 17:22, 26) and the singular "his day" (17:24, 30)
+
+- **Books and records.** Luke Luke.P3.H-14 (Luke.17.22a, Luke.17.26b).
+- **Positions.** The text uses both; not decided whether the plural means the time of his ministry, the time before his day, or the day itself (Luke.P3.H-14).
+- **Support.** Luke 17:22 «μίαν τῶν ἡμερῶν τοῦ υἱοῦ τοῦ ἀνθρώπου»; 17:24, 26, 30.
+- **What would settle it.** The concept study of the day of the Son of Man (see also R02-167).
+
+### R02-179. The torn curtain of the temple (Luke 23:45)
+
+- **Books and records.** Luke Luke.P3.H-15 (Luke.23.44a).
+- **Positions.** Luke tells it before the death (23:45-46) without comment. Later Scripture speaks of the way through the curtain (Heb 10:20), but whether Luke means that, the text does not say (Luke.P3.H-15).
+- **Support.** Luke 23:45 «ἐσχίσθη δὲ τὸ καταπέτασμα τοῦ ναοῦ μέσον»; Heb 10:19-20.
+- **What would settle it.** The concept study of the temple; the Hebrews analyst.
+
+### R02-180. Senses not settled in Luke: ἐπιούσιος (11:3), ἐντὸς ὑμῶν (17:21), χριστὸς κύριος (2:11)
+
+- **Books and records.** Luke Luke.P3.H-16 (word-senses Luke.P3.ws.03, ws.07, ws.18). The same word ἐπιούσιος is left open by Matthew H-15 (Matt 6:11).
+- **Positions.** Each is stated in its record, with the evidence found in the library (Abbott-Smith; Rahlfs) (Luke.P3.H-16). For ἐπιούσιος the derivation is undecided (Matthew H-15).
+- **What would settle it.** Lexical evidence from papyri and writings of the period not in the library, such as Moulton-Milligan (citation needed), and the word studies; for ἐπιούσιος, the Aramaic behind the Lord's Prayer (Matthew H-15, citation needed).
+
+### R02-181. Names in Luke's genealogy: Ἰωβήλ (3:32) and Καϊνάμ (3:36)
+
+- **Books and records.** Luke Luke.P3.H-17 (Luke.3.23a; links Luke.3.23a>L1, L2); Ruth H-Ruth-11. Rule: R02-010.
+- **The matter.** SBLGNT reads «Ἰωβήλ» at 3:32, where Ruth 4:21-22 has Obed (Hebrew «עוֹבֵד», Rahlfs Ωβηδ); Luke 3:36 has Καϊνάμ, with the Greek of Gen 11:12-13 against the Hebrew.
+- **Positions.** Both differences are recorded and neither decided (Luke.P3.H-17; H-Ruth-11 agrees).
+- **Support.** SBLGNT; Rahlfs; WLC.
+- **What would settle it.** A textual analyst.
+
+### R02-182. The speaker of Luke 7:29-30
+
+- **Books and records.** Luke Luke.P3.H-18 (Luke.7.29a; corrections).
+- **Positions.** The narrator speaks (the analyst's judgement); the verses could be read as Jesus' words continued (Luke.P3.H-18).
+- **Support.** Luke 7:29-31.
+- **What would settle it.** The concept council, if the matter bears on a concept.
+
+### R02-183. Luke 4:8 «προσκυνήσεις» against Rahlfs Deuteronomy 6:13 «φοβηθήσῃ»
+
+- **Books and records.** Luke Luke.P3.H-20 (Luke.4.5b).
+- **Positions.** Luke's verb answers the devil's «προσκυνήσῃς» (4:7). Whether a Greek witness of Deuteronomy reads προσκυνήσεις is not known (Luke.P3.H-20).
+- **Support.** Luke 4:7-8; Rahlfs Deut 6:13.
+- **What would settle it.** A Septuagint apparatus, the Göttingen Deuteronomy (citation needed; not read).
