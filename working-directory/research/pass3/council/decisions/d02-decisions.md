@@ -768,3 +768,149 @@ On the writer's note: 2 Sam 6 and 1 Chr 13 tell the same event, but each record 
 **Decision and reason.** Two concepts, related. The law's concept is Israel's duty toward the stranger who lives among them, not to wrong or oppress him and to love him (Exod 22:20; 23:9; Deut 10:19), and the ground it gives is Israel's own sojourning in Egypt, which Gen 15:13 foretold. The fathers' concept is their own standing as sojourners in the land promised to them, «אֶרֶץ מְגֻרֶיךָ» (Gen 17:8), owning only a grave in it (23:4), counting their days as days of sojourning (47:9), and confessed by later Israel of itself before God, «כִּי־גֵרִים אֲנַחְנוּ לְפָנֶיךָ וְתוֹשָׁבִים כְּכָל־אֲבֹתֵינוּ» (1 Chr 29:15; Ps 39:13). The one is a duty toward others, the other a confession of one's own condition before God; the text joins them by ground, and Lev 25:23, where YHWH calls Israel sojourners with him in his land, stands with the fathers' idea and not with the law of the stranger. Hebrews' reading of the fathers' confession (11:13) is later Scripture's disclosure and is recorded apart; it takes up the fathers' concept, not the law of the sojourner.
 
 **Change to the list.** None to the merges. Record the relation of U0072 to U0018 as "grounded in: the law's 'for you were sojourners in the land of Egypt' (Exod 22:20; 23:9) rests on Gen 15:13". Remove the bullet "See U0018 on the fathers' sojourning" from U0072's Open disagreements and the bullet from g01-018 on this question from U0018's.
+
+# Part 2. Questions across units given to this member
+
+The two groups of `cross_unit_questions` in the share: nineteen pairs of units, in each of which one member judged an entry "same idea" as an entry in another unit and the other member did not. Each pair is decided on its own; a merge in one pair is not carried to the next by chain, and where an earlier decision in this part changes what a later pair stands on, the later section says so.
+
+## 55. U0001 and U0125: the Maker of sea and land and "YHWH alone is God"
+
+**Question.** Whether g03-maker (in U0001: the Jonah and Amos records of YHWH the Maker and ruler of sea, land and every creature, "YHWH is his name") is one concept with G05-064 (in U0125: YHWH alone is God, the Maker of heaven and earth; the gods are no gods).
+
+**Entries and records.** U0001 and U0125; first-stage entries g03-maker and G05-064; records Jonah.P3.concept.06, Amos.P3.concept.15, Jer.P3.concept.21, 1Kgs.P3.concept.09, 2Kgs.P3.concept.02. Read in order of writing: Amos 4:13; 5:8; 9:6; Jonah 1:9; 2 Kgs 19:15, 18; Jer 10:10-16; 27:5; 32:17.
+
+**Options and support.**
+- One concept (g03): Jer 10:12-16 «עֹשֵׂה אֶרֶץ בְּכֹחוֹ ... יְהוָה צְבָאוֹת שְׁמוֹ» and Amos 5:8 «הַקּוֹרֵא לְמֵי־הַיָּם ... יְהוָה שְׁמוֹ» are one hymn of the Maker named "YHWH is his name"; its doubt: G05-064 joins "the gods are no gods", which Amos does not state.
+- Two concepts (g05, related but distinct): g03-maker's idea is the Maker commanding his creatures beside his judgement; G05-064's is YHWH alone God; "the Maker strand is shared".
+
+**Decision and reason.** Two concepts, overlapping. Jeremiah's passage sets the two side by side as claim and ground: «אֱלָהַיָּא דִּי־שְׁמַיָּא וְאַרְקָא לָא עֲבַדוּ יֵאבַדוּ» (Jer 10:11) and then «עֹשֵׂה אֶרֶץ בְּכֹחוֹ» (10:12). The making is the ground of the claim that the gods are no gods, as in Hezekiah's prayer, «אַתָּה עָשִׂיתָ אֶת־הַשָּׁמַיִם וְאֶת־הָאָרֶץ» after «אַתָּה־הוּא הָאֱלֹהִים לְבַדְּךָ» (2 Kgs 19:15). Amos's hymns name the Maker without setting him against other gods (Amos 5:8). The text joins the two ideas by ground and keeps them as two statements, so the units stay apart and the passages where Jeremiah states the Maker strand are shared.
+
+**Change to the list.** None to the merges. Show Jer.P3.concept.21 in U0001 for Jer 10:12-16; 27:5; 32:17 (the record stays merged in U0125), adding Jeremiah to U0001's Books. Record the relation of U0125 to U0001 as "grounded in: the Maker is the one God (Jer 10:11-12; 2 Kgs 19:15)".
+
+## 56. U0001 and U0874: the Maker of heaven and earth and the Creator who does not dwell in houses made with hands
+
+**Question.** Whether g01-001 (U0001) is one concept with g11.097 (U0874, Acts).
+
+**Entries and records.** U0001 and U0874; first-stage entries g01-001 and g11.097; records Gen.P3.C.001, Ps.P3.CON13 and Acts.P3.concept.13. Read: Exod 20:11; Ps 146:6; Isa 66:1-2; Acts 4:24; 7:48-50; 14:15-17; 17:24-29.
+
+**Options and support.**
+- One concept (g01): Acts 4:24 and 14:15 «ὃς ἐποίησεν τὸν οὐρανὸν καὶ τὴν γῆν καὶ τὴν θάλασσαν καὶ πάντα τὰ ἐν αὐτοῖς» quote Ps 146:6 and Exod 20:11; 17:25 recalls Gen 2:7.
+- Two concepts (g11): the same confession, but its concept joins it to God not dwelling in temples and not being like images; "my concept's centre is the argument from creation against temples and images".
+
+**Decision and reason.** Two concepts, overlapping. The Acts speeches use the confession of the Maker as a premise and draw from it what U0001 does not hold: «ὁ θεὸς ὁ ποιήσας τὸν κόσμον ... οὐκ ἐν χειροποιήτοις ναοῖς κατοικεῖ» (Acts 17:24), with Stephen's citation of Isa 66:1-2 (Acts 7:48-50) and the turning from vain things to the living God (14:15). That inference, from creation against the temple made with hands and the image, is a distinct idea; the bare confession in the church's prayer (4:24) is U0001's idea in Psalm 146's own words.
+
+**Change to the list.** None to the merges. Show Acts.P3.concept.13 in U0001 for Acts 4:24; 14:15; 17:24a (the record stays merged in U0874), adding Acts to U0001's Books; record the relation of U0874 to U0001 as "grounded in (Acts 17:24)".
+
+## 57. U0077 and U0125: turning from idols to the living and true God, and "YHWH alone is God"
+
+**Question.** Whether g09 9 (in U0077: idols and the living and true God, turning from idolatry) is one concept with G05-064 (in U0125).
+
+**Entries and records.** U0077 and U0125; entries g09 9 and G05-064; records 1Thess.P3.concept.13, 1Cor.P3.CON16, Jer.P3.concept.21. Read: Jer 10:10, 15; 2 Kgs 19:18; 1 Thess 1:9; 4:5; 1 Cor 8:4-6; 10:20-21.
+
+**Options and support.**
+- One concept (g05): «וַיהוָה אֱלֹהִים אֱמֶת הוּא־אֱלֹהִים חַיִּים» (Jer 10:10) is answered by «θεῷ ζῶντι καὶ ἀληθινῷ» (1 Thess 1:9); its doubt: g09 9 holds the table of demons and the call to flee idolatry, the people's conduct, while its own is the confession.
+- Two concepts (g09): both set the one God against the gods that are no gods, but G05-064 is the confession and its own is turning from idols and keeping from the table of demons.
+
+**Decision and reason.** Two concepts, related. The texts of g09 9 speak of what the people do: «ἐπεστρέψατε πρὸς τὸν θεὸν ἀπὸ τῶν εἰδώλων δουλεύειν» (1 Thess 1:9), «φεύγετε ἀπὸ τῆς εἰδωλολατρίας» (1 Cor 10:14), and they ground it in the confession, «οὐδεὶς θεὸς εἰ μὴ εἷς» (8:4). The confession and the turning that rests on it are joined as ground and act, as decision 18 found for U0077 as a whole (the service of other gods and the turning from them). This pair does not decide the placement of U0077 beneath U0125, which is disputed and not taken up.
+
+**Change to the list.** None to the merges. Record the relation of U0077 to U0125 at this pair as "grounded in (1 Thess 1:9 with Jer 10:10; 1 Cor 8:4-6)"; the dispute on placement stays as it stands.
+
+## 58. U0077 and U0388: other gods and idols, and undivided allegiance with rival worship cut off
+
+**Question.** Whether g04.63 (U0388, Zephaniah) is one concept with g02.E073 (in U0077: serving YHWH alone; forsaking him to serve other gods).
+
+**Entries and records.** U0077 and U0388; entries g04.63 and g02.E073; records Zeph.P3.concept.5, Josh.P3.concept.20, Judg.P3.CON03. Read in order of writing: Exod 20:3; Deut 6:13-14; Josh 24:14-15; Judg 2:11-13; 1 Kgs 18:21; 2 Kgs 23:5, 13; Zeph 1:4-6; 2:11.
+
+**Options and support.**
+- One concept (g04): Josh 24:15 and Judg 2:13 with Deut 6:13-14, named by g04.63 for the oath of Zeph 1:5: service and oath belong to YHWH alone, and the forsaking of him for Baal is cut off; "One idea of exclusive service". Doubt: E073 adds the gods' inability to save; g04.63 adds the nations bowing (Zeph 2:11).
+- Two: g02 did not judge the pair; no reason against is recorded.
+
+**Decision and reason.** One concept. Zephaniah names those who are cut off by what they do in worship: the remnant of Baal and its priests, those who bow to the host of heaven, those who swear by YHWH and by Malcam, and «הַנְּסוֹגִים מֵאַחֲרֵי יְהוָה» (Zeph 1:4-6). That is the forsaking of YHWH to serve other gods and YHWH's cutting it off, the idea of U0077 in the law's own terms (Exod 20:3; Deut 6:13-14, which forbid going after other gods and give the oath to YHWH alone). The divided oath is one form of the other gods "before me". Zeph 2:11, YHWH making lean all the gods of the earth and the nations bowing to him, is a different idea, YHWH's judgement on the gods and the nations' worship, and is shown where that idea is held.
+
+**Change to the list.** Merge U0388 into U0077: Zeph.P3.concept.5 (g04.63) becomes a merged record of U0077, adding Zeph 1:4-6 and the divided oath to its Includes and Zephaniah to its Books; U0317 (YHWH's jealousy as fire) passes into U0077's Contains beside U0162. Show Zeph.P3.concept.5 in U0125 for Zeph 2:11 (see decision 65). U0388 is removed as a unit.
+
+## 59. U0077 and U0670: the idols and the beings that by nature are not gods
+
+**Question.** Whether g09 9 (in U0077) is one concept with g08.E99 (U0670: the elements of the world and the beings that are not gods).
+
+**Entries and records.** U0077 and U0670; entries g09 9 and g08.E99; records 1Thess.P3.concept.13, 1Cor.P3.CON16, Gal.P3.K031. Read: 1 Thess 1:9; 4:5; 1 Cor 8:5; 12:2; Gal 4:3, 8-10.
+
+**Options and support.**
+- One concept (g09): both are the Gentiles' former service of beings that are no gods, from which they turned to God; «οὐκ εἰδότες θεὸν ἐδουλεύσατε τοῖς φύσει μὴ οὖσι θεοῖς» (Gal 4:8), with the verb δουλεύω and the former ignorance of God (1 Thess 4:5). Doubt: g08.E99 holds the στοιχεῖα and the keeping of days.
+- Two (g08): beings called gods that are not, in both; but the other's concept is idolatry and turning from it.
+
+**Decision and reason.** Two concepts, overlapping at Gal 4:8-9. Gal 4:8 says what U0077 says, the Gentiles' former service of no-gods from which they came to know God. But Galatians uses that past to name a present danger which U0077 does not hold: «πῶς ἐπιστρέφετε πάλιν ἐπὶ τὰ ἀσθενῆ καὶ πτωχὰ στοιχεῖα ... ἡμέρας παρατηρεῖσθε» (4:9-10), and the enslavement under the elements of which it says «καὶ ἡμεῖς» (4:3), Jew with Gentile. The centre of U0670 is that enslavement under the elements, which is not idolatry in the text's own terms.
+
+**Change to the list.** None to the merges. Show Gal.P3.K031 in U0077 for Gal 4:8-9a (the record stays merged in U0670), adding Galatians to U0077's Books; record the relation as an overlap at Gal 4:8-9.
+
+## 60. U0078 and U0388: the fear of YHWH and undivided allegiance
+
+**Question.** Whether G05-069 (in U0078: the fear of YHWH, 2 Kgs 17) is one concept with g04.63 (U0388, merged into U0077 by decision 58).
+
+**Entries and records.** U0078 and U0388; entries G05-069 and g04.63; records 2Kgs.P3.concept.12 and Zeph.P3.concept.5. Read: Deut 6:13; 2 Kgs 17:24-41; Zeph 1:5.
+
+**Options and support.**
+- One concept (g05): «אֶת־יְהוָה הָיוּ יְרֵאִים וְאֶת־אֱלֹהֵיהֶם הָיוּ עֹבְדִים» (2 Kgs 17:33) is the divided worship that Zeph 1:5 condemns; doubt: Zephaniah adds the nations' bowing, and 1 Kgs 18:21 in G05-009 may be nearer.
+- Two: g04 did not judge the pair.
+
+**Decision and reason.** Two concepts, overlapping at 2 Kgs 17:33-41. The fear of YHWH in U0078 is the reverence learned from his words that governs all conduct (Deut 4:10; Prov 1:7) and is a wider idea than the refusal of rival worship. But in 2 Kgs 17 the narrator gives the fear of YHWH the sense of exclusive worship: «לֹא תִירְאוּ אֱלֹהִים אֲחֵרִים ... כִּי אִם־אֶת־יְהוָה אֱלֹהֵיכֶם תִּירָאוּ» (17:35, 39), and the settlers' fearing YHWH while serving their gods is the divided allegiance of Zeph 1:5. The record belongs to both ideas at that passage.
+
+**Change to the list.** None to the merges. Show 2Kgs.P3.concept.12 in U0077 for 2 Kgs 17:33-41 (the record stays merged in U0078); record the relation of U0078 to U0077 as an overlap at those verses.
+
+## 61. U0093 and U0187: YHWH reigns, and YHWH the king of Israel and the king the people asked for
+
+**Question.** Whether g01-094 (U0093) is one concept with g02.E087 (U0187).
+
+**Entries and records.** U0093 and U0187; entries g01-094 and g02.E087; records Ps.P3.CON01, Judg.P3.CON10, 1Sam.concept.1, Hos.P3.concept.13. Read in order of writing: Judg 8:22-23; 1 Sam 8:5-7; 12:12; Ps 5:3; 10:16; 44:5; 47:3; 99:1; Hos 8:4; 13:10-11.
+
+**Options and support.**
+- One concept (g01): both are YHWH's kingship over his people (Ps 10:16; 99:1; 47:3; Judg 8:23; 1 Sam 8:7; 12:12); its doubt: g02.E087 is centred on the request for a human king.
+- Two (g02): g01-094 is YHWH's kingship over the earth and the gods; its own is the conflict with the human king asked for.
+
+**Decision and reason.** Two concepts, related. U0187 is held together by an event and its judgement: the people ask for a king like all the nations and YHWH names it «כִּי־אֹתִי מָאֲסוּ מִמְּלֹךְ עֲלֵיהֶם» (1 Sam 8:7), and Hosea recalls it, «אֶתֶּן־לְךָ מֶלֶךְ בְּאַפִּי» (Hos 13:11). That idea, the human king asked for as rejection of YHWH's rule and yet given by him under condition, presupposes YHWH's kingship and is not the same as it. The confession «וַיהוָה אֱלֹהֵיכֶם מַלְכְּכֶם» (1 Sam 12:12; Judg 8:23) is the point where the two meet.
+
+**Change to the list.** None to the merges. Record the relation of U0187 to U0093 as "rests on: YHWH Israel's king (Judg 8:23; 1 Sam 8:7; 12:12)".
+
+## 62. U0093 and U0389: YHWH reigns, and the everlasting kingdom of Daniel
+
+**Question.** Three judgements: g01-094 (U0093) and g04.67 (U0389) "same idea", g04 not judging; g04.67 and g03-kingship (Obad 21, in U0093) "same idea" by g04, "related but distinct" by g03; G05-065 (U0093) and g04.67 "same idea", g04 not judging.
+
+**Entries and records.** U0093 and U0389; entries g01-094, g03-kingship, G05-065, g04.66 and g04.67; records Dan.P3.concept.1, Dan.P3.concept.2, Obad.P3.CON09, Lam.P3.CON15. Read in order of writing: Ps 10:16; 22:29; 145:13; Obad 15, 21; Lam 5:19; Dan 2:44; 3:33; 4:31; 6:27; 7:14, 18, 22, 27.
+
+**Options and support.**
+- One concept (g01, G05-065): «מַלְכוּתֵהּ מַלְכוּת עָלַם וְשָׁלְטָנֵהּ עִם־דָּר וְדָר» (Dan 3:33; 4:31) is Ps 145:13 «מַלְכוּתְךָ מַלְכוּת כָּל־עֹלָמִים וּמֶמְשֶׁלְתְּךָ בְּכָל־דּוֹר וָדוֹר» in Aramaic, and Lam 5:19 «כִּסְאֲךָ לְדֹר וָדוֹר». Doubt (both): g04.67 holds the kingdom given to one like a son of man and to the holy ones.
+- One concept (g04, with Obad 21): both end in the kingship that is YHWH's after the judgement of the nations. Doubt: Obadiah does not say "for ever" nor give the kingdom to a people.
+- Two (g03): Obadiah's deliverers on Mount Zion and the kingship YHWH's; g04.67 is the kingdom given to the son of man and the holy ones.
+
+**Decision and reason.** Two concepts, and the Daniel record is divided. Daniel speaks of God's kingdom in two ways. The kings confess that God's dominion is everlasting now, in the same words as Ps 145:13 (Dan 3:33; 4:31; 6:27); that is the idea of U0093, to which the member g04 assigned his other Daniel record (g04.66, the Most High rules in the kingdom of men, Dan 4:14, 22, 29, in the same chapter as 4:31). But Daniel also says that God will set up a kingdom at a time: «וּבְיוֹמֵיהוֹן דִּי מַלְכַיָּא אִנּוּן יְקִים אֱלָהּ שְׁמַיָּא מַלְכוּ» (2:44), which crushes the other kingdoms and is not left to another people, and which is given: «וְלֵהּ יְהִיב שָׁלְטָן וִיקָר וּמַלְכוּ» (7:14), «וִיקַבְּלוּן מַלְכוּתָא קַדִּישֵׁי עֶלְיוֹנִין» (7:18, 22, 27). A dominion that always is cannot be set up at a time or received, so the text marks two ideas; it joins them at 7:27, where the kingdom given to the people is called «מַלְכוּתֵהּ מַלְכוּת עָלַם», God's own everlasting kingdom. Obadiah's «וְהָיְתָה לַיהוָה הַמְּלוּכָה» (Obad 21) has no giving to a people and no setting up; it is YHWH's kingship shown on his day over the nations (Obad 15), held in U0093 by decision 29.
+
+**Change to the list.** Show Dan.P3.concept.2 in U0093 for Dan 3:33; 4:31; 6:27 (God's everlasting dominion confessed). The rest of the record, Dan 2:44; 7:14, 18, 22, 27, stands for the kingdom God sets up and gives (for its unit see decision 69). Obad.P3.CON09 and Lam.P3.CON15 stay in U0093. Record the relation of the kingdom set up and given to U0093 at Dan 7:27.
+
+## 63. U0093 and U0548: YHWH reigns, and the kingdom of God
+
+**Question.** Whether g01-094 (U0093) is one concept with g07.E57 (U0548, Luke), and whether g09 24 (U0548) is one concept with g12.E50 (in U0093: the throne and reign of God, Revelation).
+
+**Entries and records.** U0093 and U0548; entries g01-094, g12.E50, g07.E57 and g09 24; records Ps.P3.CON01, Rev.P3.CON01, Luke.P3.concept.01, 1Thess.P3.concept.33, 2Pet.P3.concept.11, 1Cor.P3.CON21. Read: Ps 10:16; 145:11-13; 146:10; Mark 1:15; Luke 1:33; 4:43; 11:2, 20; 12:32; 21:27, 31; 22:29; 1 Cor 6:9-10; 15:24-28; 1 Thess 2:12; 2 Pet 1:11; Rev 11:15, 17.
+
+**Options and support.**
+- One concept (g01): God's reign as king without end, Ps 145:11-13 and Luke 1:33 «τῆς βασιλείας αὐτοῦ οὐκ ἔσται τέλος». Doubt: in Luke the kingdom comes in Jesus; the Psalms speak of a present reign.
+- One concept (g09): the reign of God with his Christ at the end, 1 Cor 15:24 and Rev 11:15 «Ἐγένετο ἡ βασιλεία τοῦ κόσμου τοῦ κυρίου ἡμῶν καὶ τοῦ χριστοῦ αὐτοῦ». Doubt: g12.E50 centres on the throne in heaven.
+- Two (g07, related but distinct; g12 not judging).
+
+**Decision and reason.** Two concepts, related and overlapping at the end. The kingdom of the Gospels and epistles is announced as having come near at a fulfilled time, «Πεπλήρωται ὁ καιρὸς καὶ ἤγγικεν ἡ βασιλεία τοῦ θεοῦ» (Mark 1:15), prayed for to come (Luke 11:2), given, «εὐδόκησεν ὁ πατὴρ ὑμῶν δοῦναι ὑμῖν τὴν βασιλείαν» (12:32), entered and inherited (1 Cor 6:9-10; 2 Pet 1:11). None of this is said of «יְהוָה מָלָךְ», which is acclaimed as always true (Ps 10:16; 145:13). It is the idea Daniel marks as the kingdom God sets up and gives (decision 62), and Luke's own discourse joins the two figures of Dan 7: «ὄψονται τὸν υἱὸν τοῦ ἀνθρώπου ἐρχόμενον ἐν νεφέλῃ» and «ἐγγύς ἐστιν ἡ βασιλεία τοῦ θεοῦ» (Luke 21:27, 31). At the end the two meet: the kingdom handed to the Father (1 Cor 15:24-28) and the kingdom of the world become the Lord's and his Christ's, with «ἐβασίλευσας» (Rev 11:15, 17), which is held in U0093 by decision 29 with Zech 14:9.
+
+**Change to the list.** None to the merges. Show Rev.P3.CON01 in U0548 for Rev 11:15 (the record stays merged in U0093), adding Revelation to U0548's Books; record the relation of U0548 to U0093 as "related; they meet at the end (1 Cor 15:24-28; Rev 11:15)". The placement of U0548 beneath U0093 stays disputed and is not taken up.
+
+## 64. U0093 and U0886: YHWH reigns, and the only God, King of the ages
+
+**Question.** Whether g01-094 (U0093) is one concept with g11.110 (U0886, 1 Timothy).
+
+**Entries and records.** U0093 and U0886; entries g01-094 and g11.110; records Ps.P3.CON01 and 1Tim.con.12. Read: Ps 10:16; 145:13; Jer 10:10; 1 Tim 1:11, 17; 6:15-16.
+
+**Options and support.**
+- One concept (g01): «τῷ δὲ βασιλεῖ τῶν αἰώνων» (1 Tim 1:17) is YHWH's kingship without end, Ps 145:13; 10:16 «יְהוָה מֶלֶךְ עוֹלָם וָעֶד». Doubt: g11.110 adds that God is incorruptible, unseen and alone immortal.
+- Two (g11): the kingship of God is shared; its concept joins it to invisibility, immortality and sole deity.
+
+**Decision and reason.** Two concepts, overlapping in the title. The two doxologies of 1 Timothy give honour to God for what he is in himself: «ἀφθάρτῳ, ἀοράτῳ, μόνῳ θεῷ» (1:17), «ὁ μόνος ἔχων ἀθανασίαν, φῶς οἰκῶν ἀπρόσιτον, ὃν εἶδεν οὐδεὶς ἀνθρώπων οὐδὲ ἰδεῖν δύναται» (6:16). The kingship of the ages and "King of kings" (6:15) are part of that praise, and in those words the record says what U0093 says (Ps 10:16; Jer 10:10 «וּמֶלֶךְ עוֹלָם»); but the idea that holds the record together is the unseen, immortal, unapproachable God to whom honour belongs, which U0093 does not hold.
+
+**Change to the list.** None to the merges. Show 1Tim.con.12 in U0093 for 1 Tim 1:17a; 6:15 (the titles of kingship; the record stays merged in U0886), adding 1 Timothy to U0093's Books; record the relation as an overlap at those verses.
