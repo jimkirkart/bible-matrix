@@ -3,9 +3,9 @@
 Member: g09. Books, in the order of writing: 1 Thessalonians, 2 Thessalonians, 2 Peter, 1 Corinthians, 2 Corinthians.
 Brief: `instructions/pass3/BRIEF-concept-council.md`. This is the first stage of the council's work only: the merge of this member's books' concept records into entries. The joint merge of all members' entries and the dispute register are not part of it.
 
-**Status: in progress.** Books merged so far: 1 Thessalonians, 2 Thessalonians. Entries that will also take records of books not yet merged show here only the records of the books merged so far, and their numbers will change when the remaining books are added.
+**Status: in progress.** Books merged so far: 1 Thessalonians, 2 Thessalonians, 2 Peter. Entries that will also take records of books not yet merged show here only the records of the books merged so far, and their numbers will change when the remaining books are added.
 
-Input records: 62. Entries: 50 (32 that belong to no broader concept, 18 narrower). Entries admitted by the council: none. Records that describe no concept: none (see the section after the entries).
+Input records: 92. Entries: 73 (47 that belong to no broader concept, 26 narrower). Entries admitted by the council: none. Records that describe no concept: none (see the section after the entries).
 
 ## How to read this list
 
@@ -37,8 +37,8 @@ Input records: 62. Entries: 50 (32 that belong to no broader concept, 18 narrowe
    - Excludes: The first coming of Jesus; his presence by the Spirit now; the coming of men (Paul, Timothy, Titus) spoken of with the same verbs and with παρουσία (1 Cor 16:17; 2 Cor 7:6-7); the 'parousia' of the lawless one (2 Thess 2:9), which the text sets against the Lord's as a counterfeit; any claim that the day has already come (2 Thess 2:2); the transfiguration, which 2 Peter makes a witness to the coming, not the coming (2 Pet 1:16-18).
 5. **Belongs to**: None in the records.
 6. **Contains**: 1.1 Found blameless and holy at the Lord's coming; 1.2 The resurrection of the dead, grounded in the resurrection of Jesus; 1.3 Gathered to the Lord, and with him for ever; 1.4 Sons of light and sons of the day; 1.5 Watchfulness and sobriety
-7. **Books**: 1 Thessalonians, 2 Thessalonians
-8. **Merged records**: 1Thess.P3.concept.01, 1Thess.P3.concept.02, 2Thess.P3.concept.03, 2Thess.P3.concept.05
+7. **Books**: 1 Thessalonians, 2 Thessalonians, 2 Peter
+8. **Merged records**: 1Thess.P3.concept.01, 1Thess.P3.concept.02, 2Thess.P3.concept.03, 2Thess.P3.concept.05, 2Pet.P3.concept.24
 9. **Open disagreements**:
    - One concept or two, and which contains which. (a) The 1 Thessalonians analyst records the day of the Lord (1Thess.P3.concept.02) as the broader concept and the parousia (01) as its narrower form, 'its name for the Lord Jesus' coming', on 1 Thess 5:2 with 5:9 ('διὰ τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ'). (b) The 2 Thessalonians analyst records the revelation and parousia (2Thess.P3.concept.03) as the broader concept and the day of the Lord (05) as narrower, on 2 Thess 1:7-10 and 2:1-2, where the parousia and the gathering are the subject and the day is its time. (c) The 2 Peter analyst (2Pet.P3.concept.24) and the 1 Corinthians analyst (1Cor.P3.CON19) record one concept: 2 Pet 3:12 'τὴν παρουσίαν τῆς τοῦ θεοῦ ἡμέρας' names the coming of the day, and 1 Cor 1:7-8 sets 'τὴν ἀποκάλυψιν τοῦ κυρίου' and 'ἐν τῇ ἡμέρᾳ τοῦ κυρίου' side by side. This member writes one entry because all six records and their passages join the two names to one event; that is a merge, and the question whether the day of the Lord, which the letters take up from the prophets (Isa 13:6-9; Joel 2:1, 31; Amos 5:18-20; Zeph 1:14-18), is a broader concept than the coming of the Lord Jesus is kept open for the standing council.
    - Whether 2 Thess 2:2-3 (the day has not come; the apostasy comes first) and 1 Thess 5:2-4 (the day comes as a thief) state one expectation: the 2 Thessalonians analyst (05) holds that they do not contradict, because the thief comes on others and not on the readers (1 Thess 5:4). No record holds the contrary; recorded so that the concept study tests it.
@@ -58,8 +58,8 @@ Input records: 62. Entries: 50 (32 that belong to no broader concept, 18 narrowe
    - Excludes: Sinlessness claimed for the present; good repute among men; conduct considered apart from the coming (2 Pet 3:11-14 draws it from the day with οὖν and διό).
 5. **Belongs to**: The coming of the Lord (both records: 1 Thess 3:13; 5:23 'ἐν τῇ παρουσίᾳ'; 2 Pet 3:12-14 'προσδοκῶντες ... εὑρεθῆναι'); holiness (1Thess.P3.concept.09 belongs_to; 1 Thess 3:13 'ἀμέμπτους ἐν ἁγιωσύνῃ'; 2 Pet 3:11 'ἐν ἁγίαις ἀναστροφαῖς').
 6. **Contains**: None.
-7. **Books**: 1 Thessalonians
-8. **Merged records**: 1Thess.P3.concept.09
+7. **Books**: 1 Thessalonians, 2 Peter
+8. **Merged records**: 1Thess.P3.concept.09, 2Pet.P3.concept.27
 9. **Open disagreements**:
    - Merge across authors. 1 Thess 3:13 / 5:23 and 2 Pet 3:11-14 use different words (ἄμεμπτος; ἄσπιλοι καὶ ἀμώμητοι) for being found without fault at the coming. This member merges them because the passages state one idea: holiness and blamelessness before the Lord at his coming. 1 Cor 1:8 ('ἀνεγκλήτους ἐν τῇ ἡμέρᾳ', within 1Cor.P3.CON19) states it too. Kept for the joint merge to confirm.
 
@@ -149,9 +149,9 @@ Input records: 62. Entries: 50 (32 that belong to no broader concept, 18 narrowe
    - Includes: Wrath to come (1 Thess 1:10) and already come on those who hinder the gospel (2:16); the Lord as avenger (4:6); sudden ruin on the unready (5:3); God repaying affliction to the afflicters and rest to the afflicted, vengeance on 'those who do not know God' and do not obey the gospel (2 Thess 1:5-9); the judgement of those who did not believe the truth (2:12); God's past judgements (angels, the ancient world, Sodom) as the pattern by which he keeps the unrighteous for the day of judgement and rescues the godly (2 Pet 2:3-9; 2:17; 3:7).
    - Excludes: Human anger and human vengeance, which the letters do not grant (1 Thess 5:15); the afflictions believers suffer (θλῖψις), which are not wrath (1 Thess 5:9); the church's judging of its own members; the judgement of the believers' works at the judgement seat, which is the separate entry 'Judgement by the Lord at his coming'; God's patience, which delays the judgement (2 Pet 3:9).
 5. **Belongs to**: None in the records.
-6. **Contains**: 2.1 The measure of sins filled before judgement; 2.2 Eternal destruction away from the face of the Lord
-7. **Books**: 1 Thessalonians, 2 Thessalonians
-8. **Merged records**: 1Thess.P3.concept.03, 2Thess.P3.concept.01
+6. **Contains**: 2.1 The measure of sins filled before judgement; 2.2 Eternal destruction away from the face of the Lord; 2.3 The angels who sinned, kept for judgement
+7. **Books**: 1 Thessalonians, 2 Thessalonians, 2 Peter
+8. **Merged records**: 1Thess.P3.concept.03, 2Thess.P3.concept.01, 2Pet.P3.concept.21
 9. **Open disagreements**:
    - Merge across the three books. 2 Thess 1:8 'διδόντος ἐκδίκησιν τοῖς μὴ εἰδόσι θεόν' takes up 1 Thess 4:5-6 'τὰ ἔθνη τὰ μὴ εἰδότα τὸν θεόν ... ἔκδικος κύριος' and 'ὄλεθρος' (1 Thess 5:3 / 2 Thess 1:9), so the 1 and 2 Thessalonians records speak of one idea though one names it wrath and the other righteous judgement. 2 Pet 2:9 'οἶδεν κύριος εὐσεβεῖς ἐκ πειρασμοῦ ῥύεσθαι, ἀδίκους δὲ εἰς ἡμέραν κρίσεως ... τηρεῖν' has the same pair of rescue and judgement as 1 Thess 1:10 'τὸν ῥυόμενον ἡμᾶς ἐκ τῆς ὀργῆς'. The merge is this member's; it is kept for the joint merge.
    - Whether this entry and 'Judgement by the Lord at his coming: the judgement seat of Christ' are one concept. For one: 2 Cor 5:10 places 'all' before the judgement seat, and 2 Cor 11:15 gives the false apostles an end 'κατὰ τὰ ἔργα αὐτῶν'; 2 Thess 1:5 calls the believers' endurance evidence of the same 'righteous judgement'. For two: 1 Thess 5:9 'οὐκ ἔθετο ἡμᾶς ὁ θεὸς εἰς ὀργήν'; 1 Cor 11:32 'κρινόμενοι δὲ ὑπὸ κυρίου παιδευόμεθα, ἵνα μὴ σὺν τῷ κόσμῳ κατακριθῶμεν' sets the Lord's judging of his own apart from the condemnation of the world. Kept open.
@@ -189,6 +189,25 @@ Input records: 62. Entries: 50 (32 that belong to no broader concept, 18 narrowe
 8. **Merged records**: 2Thess.P3.concept.02
 9. **Open disagreements**:
    - Whether ἀπό in 1:9 means 'away from' or 'from (proceeding from)' the face of the Lord is handed on (2Thess H-10); the name of the entry follows the record and does not decide it. 2 Pet 2:1, 3 and 3:7 ('ἀπώλεια') are in the 2 Peter record merged into the broader entry, not here.
+
+#### 2.3. The angels who sinned, kept for judgement
+
+1. **Name**: The angels who sinned, kept for judgement
+2. **Description**: Angels who sinned, whom God did not spare but cast into Tartarus and handed over to chains of darkness, kept for judgement, as the first of his judgements.
+3. **Original terms**:
+   - ἄγγελοι ἁμαρτήσαντες (angeloi hamartēsantes, 'angels who sinned')
+   - ταρταρώσας (tartarōsas, 'having cast into Tartarus')
+   - σειραὶ ζόφου (seirai zophou, 'chains of gloom')
+   - εἰς κρίσιν τηρουμένους (eis krisin tēroumenous, 'kept for judgement')
+4. **Includes and excludes**:
+   - Includes: 2 Pet 2:4.
+   - Excludes: The δόξαι of 2 Pet 2:10 and the angels of 2:11, whose identity with these is not stated; the time and nature of their sin, which the text does not give.
+5. **Belongs to**: God keeps the unrighteous for judgement (2Pet.P3.concept.22 belongs_to).
+6. **Contains**: None.
+7. **Books**: 2 Peter
+8. **Merged records**: 2Pet.P3.concept.22
+9. **Open disagreements**:
+   - Stated once in the five books. The record links no Old Testament place; Jude 6 has the same idea, and the direction between 2 Peter and Jude is held (H-2Pet-01); Gen 6:1-4 and 1 Pet 3:19-20 are handed on (H-2Pet-09). Whether it stands as a concept depends on the joint merge with the Jude and 1 Peter records.
 
 ### 3. Salvation: rescue from the coming wrath through the Lord Jesus
 
@@ -346,7 +365,7 @@ Input records: 62. Entries: 50 (32 that belong to no broader concept, 18 narrowe
    - Includes: 1 Thess 1:5-8; 2:2-13; 3:2; 4:15 ('ἐν λόγῳ κυρίου'); 2 Thess 1:8, 10; 2:14; 3:1, which takes up 1 Thess 1:8 'ἐξήχηται ὁ λόγος τοῦ κυρίου' (link 2Thess.3.1a>P3-L1).
    - Excludes: Human speech, flattery and pretext (1 Thess 2:3-6); a spirit, word or letter falsely claimed as the apostles' (2 Thess 2:2); the written letter as an object (referents).
 5. **Belongs to**: None in the records.
-6. **Contains**: 7.1 Obedience to the gospel and to the apostles' word
+6. **Contains**: 7.1 Obedience to the gospel and to the apostles' word; 7.2 The apostles' eyewitness testimony and the commandment of the Lord through them
 7. **Books**: 1 Thessalonians, 2 Thessalonians
 8. **Merged records**: 1Thess.P3.concept.11, 2Thess.P3.concept.23
 9. **Open disagreements**:
@@ -387,6 +406,43 @@ Input records: 62. Entries: 50 (32 that belong to no broader concept, 18 narrowe
 8. **Merged records**: 2Thess.P3.concept.16
 9. **Open disagreements**: None.
 
+#### 7.2. The apostles' eyewitness testimony and the commandment of the Lord through them
+
+1. **Name**: The apostles' eyewitness testimony and the commandment of the Lord through them
+2. **Description**: The apostles made known the power and coming of the Lord Jesus as eyewitnesses of his majesty who heard the Father's voice, and handed on the Lord's commandment, set beside the words of the prophets.
+3. **Original terms**:
+   - ἐπόπται γενηθέντες (epoptai genēthentes, 'having become eyewitnesses')
+   - ἐγνωρίσαμεν (egnōrisamen, 'we made known')
+   - ἡ τῶν ἀποστόλων ὑμῶν ἐντολὴ τοῦ κυρίου (hē tōn apostolōn hymōn entolē tou kyriou, 'the commandment of the Lord through your apostles')
+   - ἡ παραδοθεῖσα ἁγία ἐντολή (hē paradotheisa hagia entolē, 'the holy commandment handed on')
+4. **Includes and excludes**:
+   - Includes: 2 Pet 1:16-18; 2:21; 3:2.
+   - Excludes: Clever myths (1:16); the false teachers' fabricated words (2:3).
+5. **Belongs to**: The word of the Lord (by this member: 'ἐγνωρίσαμεν ὑμῖν' (1:16) is the apostles' proclamation, and 2 Thess 1:10 calls it 'τὸ μαρτύριον ἡμῶν'); the record names no broader concept.
+6. **Contains**: 7.2.1 The beloved Son, named by the Father
+7. **Books**: 2 Peter
+8. **Merged records**: 2Pet.P3.concept.13
+9. **Open disagreements**:
+   - 2 Pet 2:21 'ἐκ τῆς παραδοθείσης αὐτοῖς ἁγίας ἐντολῆς' uses the verb of tradition. Whether this entry and 'Tradition received and handed on' are one concept is left to the joint merge; this member keeps them apart because the 2 Peter record rests on eyewitness of the transfiguration, which the tradition records do not name.
+
+##### 7.2.1. The beloved Son, named by the Father
+
+1. **Name**: The beloved Son, named by the Father
+2. **Description**: The Father, from the Majestic Glory, named Jesus his beloved Son in whom he delights, on the holy mountain, giving him honour and glory.
+3. **Original terms**:
+   - Ὁ υἱός μου ὁ ἀγαπητός μου οὗτός ἐστιν, εἰς ὃν ἐγὼ εὐδόκησα (ho huios mou ho agapētos mou houtos estin, eis hon egō eudokēsa, 'This is my beloved Son, in whom I am well pleased')
+   - τὸ ἅγιον ὄρος (to hagion oros, 'the holy mountain')
+   - τιμὴ καὶ δόξα (timē kai doxa, 'honour and glory')
+4. **Includes and excludes**:
+   - Includes: 2 Pet 1:17-18, with Ps 2:6-7 and Isa 42:1 (links).
+   - Excludes: Sonship by adoption at that moment, which the text does not say.
+5. **Belongs to**: The apostles' witness (2Pet.P3.concept.14 belongs_to 13).
+6. **Contains**: None.
+7. **Books**: 2 Peter
+8. **Merged records**: 2Pet.P3.concept.14
+9. **Open disagreements**:
+   - Stated once in the five books. The record rests on Ps 2:7 and Isa 42:1 and on the Synoptic accounts (held, H-2Pet-02). The Son is named in 1 Thess 1:10, 1 Cor 1:9; 15:28 and 2 Cor 1:19 without a record; whether a broader concept of the Son of God is shown is left to the joint merge.
+
 ### 8. God's choosing and calling
 
 1. **Name**: God's choosing and calling
@@ -403,8 +459,8 @@ Input records: 62. Entries: 50 (32 that belong to no broader concept, 18 narrowe
    - Excludes: Human decision as the ground of belonging; invitations among men (1 Cor 10:27).
 5. **Belongs to**: None in the records.
 6. **Contains**: 8.1 The faithfulness of God (πιστὸς ὁ θεός); 8.2 Counted worthy of the kingdom of God and of the calling
-7. **Books**: 1 Thessalonians, 2 Thessalonians
-8. **Merged records**: 1Thess.P3.concept.12, 2Thess.P3.concept.10
+7. **Books**: 1 Thessalonians, 2 Thessalonians, 2 Peter
+8. **Merged records**: 1Thess.P3.concept.12, 2Thess.P3.concept.10, 2Pet.P3.concept.2
 9. **Open disagreements**:
    - Bounds. The 2 Thessalonians record excludes 'the call of the apostles to their office'; the 1 Corinthians record includes Paul called to be an apostle (1 Cor 1:1 'κλητὸς ἀπόστολος'); the 2 Peter record excludes 'the calling to an office'. Kept open.
 
@@ -626,11 +682,66 @@ Input records: 62. Entries: 50 (32 that belong to no broader concept, 18 narrowe
    - Includes: 1 Thess 2:18; 3:5; 2 Cor 2:11; 4:4; 6:15; 11:3, 13-15; 12:7, where a messenger of Satan is made to serve God's purpose of humbling.
    - Excludes: God's testing (δοκιμάζω); human opponents considered only as men, unless the text ties them to Satan (2 Cor 11:13-15).
 5. **Belongs to**: None in the records.
-6. **Contains**: None.
+6. **Contains**: 16.1 False prophets, false teachers and false apostles
 7. **Books**: 1 Thessalonians
 8. **Merged records**: 1Thess.P3.concept.20
 9. **Open disagreements**:
    - The working of Satan in the coming of the lawless one (2 Thess 2:9 'κατ’ ἐνέργειαν τοῦ Σατανᾶ') is in the entry 'Lawlessness'; no record joins the two, and the joint merge may consider it. Satan is also named in 1 Cor 5:5 and 7:5 without a record of this concept.
+
+#### 16.1. False prophets, false teachers and false apostles
+
+1. **Name**: False prophets, false teachers and false apostles
+2. **Description**: Men arise among God's people as the false prophets arose in Israel, bringing a different message and destructive opinions, driven by greed and desire, disguised as servants of Christ, whose end will match their works.
+3. **Original terms**:
+   - ψευδοπροφῆται (pseudoprophētai, 'false prophets')
+   - ψευδοδιδάσκαλοι (pseudodidaskaloi, 'false teachers')
+   - ψευδαπόστολοι, ἐργάται δόλιοι (pseudapostoloi, ergatai dolioi, 'false apostles, deceitful workers')
+   - ἄλλος Ἰησοῦς, πνεῦμα ἕτερον, εὐαγγέλιον ἕτερον (allos Iēsous, pneuma heteron, euangelion heteron, 'another Jesus, a different spirit, a different gospel')
+   - αἱρέσεις ἀπωλείας (haireseis apōleias, 'destructive opinions')
+   - ἐμπαῖκται (empaiktai, 'scoffers')
+   - πλαστοὶ λόγοι (plastoi logoi, 'fabricated words')
+4. **Includes and excludes**:
+   - Includes: 2 Pet 2:1-3:3, 3:16-17; 2 Cor 10:12-16; 11:4-5, 12-15, 20, 26; their greed (2 Pet 2:3, 14; 2 Cor 11:20) and their end by their works (2 Pet 2:3; 2 Cor 11:15).
+   - Excludes: The hearers themselves, who are established and warned (2 Pet 1:12; 3:17); the identity of the 'super-apostles' with the false apostles, which the text does not make (2Cor.HO6).
+5. **Belongs to**: Satan's work (2Cor.CO21 belongs_to CO19; 2 Cor 11:13-15 'οἱ διάκονοι αὐτοῦ'). The 2 Peter record names no broader concept and 2 Peter does not name Satan.
+6. **Contains**: 16.1.1 Denying the Master who bought them; 16.1.2 The way of Balaam
+7. **Books**: 2 Peter
+8. **Merged records**: 2Pet.P3.concept.16
+9. **Open disagreements**:
+   - Merge across authors. This member merges the 2 Peter and 2 Corinthians records because the passages describe one kind of men: teachers within the church who bring another message, profit from it and will be judged by their works. The 2 Peter record ties them to the false prophets of Israel; the 2 Corinthians record ties them to Satan's disguise. Whether the entry belongs under Satan's work, as only the 2 Corinthians record says, is kept open. The shared wording of 2 Peter and Jude is held (H-2Pet-01).
+
+##### 16.1.1. Denying the Master who bought them
+
+1. **Name**: Denying the Master who bought them
+2. **Description**: The false teachers disown the Master who bought them, as slaves bought by an owner.
+3. **Original terms**:
+   - τὸν ἀγοράσαντα αὐτοὺς δεσπότην ἀρνούμενοι (ton agorasanta autous despotēn arnoumenoi, 'denying the Master who bought them')
+4. **Includes and excludes**:
+   - Includes: 2 Pet 2:1, answered by the slavery words of 2:19.
+   - Excludes: Denial under persecution.
+5. **Belongs to**: False teachers (2Pet.P3.concept.17 belongs_to 16).
+6. **Contains**: None.
+7. **Books**: 2 Peter
+8. **Merged records**: 2Pet.P3.concept.17
+9. **Open disagreements**:
+   - Stated once. The purchase (ἀγοράζω) is the idea of 'Bought with a price' (1Cor.P3.CON34: 1 Cor 6:20; 7:23); the denial is taken up in Jude 4 (held, H-2Pet-01). Whether this record should merge with CON34 under one concept of the Lord's purchase is left to the joint merge; this member keeps them apart because the 2 Peter record names the denial as its concept.
+
+##### 16.1.2. The way of Balaam
+
+1. **Name**: The way of Balaam
+2. **Description**: The road of the prophet who loved the wage of unrighteousness, rebuked by a dumb beast, which the false teachers follow in their greed.
+3. **Original terms**:
+   - ἡ ὁδὸς τοῦ Βαλαάμ (hē hodos tou Balaam, 'the way of Balaam')
+   - μισθὸς ἀδικίας (misthos adikias, 'wage of unrighteousness')
+   - παραφρονία (paraphronia, 'madness')
+4. **Includes and excludes**:
+   - Includes: 2 Pet 2:13, 15-16, with Num 22 and Deut 23:5 (links).
+   - Excludes: Balaam's prophecies of blessing (Num 23-24).
+5. **Belongs to**: False teachers (2Pet.P3.concept.18 belongs_to 16).
+6. **Contains**: None.
+7. **Books**: 2 Peter
+8. **Merged records**: 2Pet.P3.concept.18
+9. **Open disagreements**: None.
 
 ### 17. Christ died for us, so that we live with and for him
 
@@ -775,8 +886,8 @@ Input records: 62. Entries: 50 (32 that belong to no broader concept, 18 narrowe
    - Excludes: The glory the apostles do not seek from men and the glory the church is to them (1 Thess 2:6, 20), which the 1 Thessalonians record includes but which is glory in another sense; the Corinthians' imagined reigning now (1 Cor 4:8), included only as the false form of the idea; a present earthly realm.
 5. **Belongs to**: None in the records.
 6. **Contains**: 8.2 Counted worthy of the kingdom of God and of the calling (written in full under 8; named here by reference) 'Counted worthy of the kingdom of God and of the calling' is written in full under 'God's choosing and calling'.
-7. **Books**: 1 Thessalonians
-8. **Merged records**: 1Thess.P3.concept.33
+7. **Books**: 1 Thessalonians, 2 Peter
+8. **Merged records**: 1Thess.P3.concept.33, 2Pet.P3.concept.11
 9. **Open disagreements**:
    - Merge. The 2 Peter record names the kingdom of Christ, the 1 Thessalonians record the kingdom of God; 1 Cor 15:24 joins them (Christ reigns and hands the kingdom to the Father). This member merges them as one kingdom; whether the kingdom of Christ is a narrower concept is left to the joint merge.
    - Stated once in 1 Thessalonians and once in 2 Peter; both records stand because other Scripture takes the idea up (2 Thess 1:5; 2:14; 1 Pet 5:10; Dan 7:14, 27).
@@ -815,8 +926,8 @@ Input records: 62. Entries: 50 (32 that belong to no broader concept, 18 narrowe
    - Excludes: Firmness of human resolve alone; bodily or social security; the readers' own standing as an act apart from the Lord's establishing (the 2 Thessalonians record excludes 2:15 'στήκετε' as their response).
 5. **Belongs to**: None in the records.
 6. **Contains**: None.
-7. **Books**: 1 Thessalonians, 2 Thessalonians
-8. **Merged records**: 1Thess.P3.concept.36, 2Thess.P3.concept.15
+7. **Books**: 1 Thessalonians, 2 Thessalonians, 2 Peter
+8. **Merged records**: 1Thess.P3.concept.36, 2Thess.P3.concept.15, 2Pet.P3.concept.28
 9. **Open disagreements**:
    - Placement of 2Thess.P3.concept.15. Its name begins 'The faithfulness of the Lord'; this member has merged it here and not into 'The faithfulness of God', for the reason given there. Kept open.
    - Merge across authors: 2 Peter (στηρίζω, βέβαιος, ἀστήρικτος) with 1 and 2 Thessalonians. 1 Cor 1:8 and 2 Cor 1:21 ('βεβαιώσει'; 'ὁ βεβαιῶν') are in no record of this concept.
@@ -953,6 +1064,328 @@ Input records: 62. Entries: 50 (32 that belong to no broader concept, 18 narrowe
 8. **Merged records**: 2Thess.P3.concept.21
 9. **Open disagreements**:
    - Grace is in the 1 Thessalonians greeting and close (1:1; 5:28) and in 2 Pet 1:2; 3:18, without a record of those books; 2 Thessalonians takes up 1 Thess 5:28 (links 2Thess.1.1a>L0, 2Thess.3.17a>L2).
+
+### 33. Knowing God (ἐπίγνωσις), and being known by him
+
+1. **Name**: Knowing God (ἐπίγνωσις), and being known by him
+2. **Description**: The knowledge of God and of Jesus our Lord, by which grace is multiplied, all things for life are given and the world's defilements escaped, in which believers grow, which is partial now and complete at the end, and which rests on God's knowing of those who love him.
+3. **Original terms**:
+   - ἐπίγνωσις (epignōsis, 'knowledge, acknowledgement')
+   - ἐπιγινώσκω (epiginōskō, 'know fully')
+   - γνῶσις (gnōsis, 'knowledge')
+   - ἔγνωσται ὑπ’ αὐτοῦ (egnōstai hyp’ autou, 'he is known by him')
+   - ἐπιγνώσομαι καθὼς καὶ ἐπεγνώσθην (epignōsomai kathōs kai epegnōsthēn, 'I shall know fully as I have been fully known')
+   - ἀγνωσία θεοῦ (agnōsia theou, 'ignorance of God')
+4. **Includes and excludes**:
+   - Includes: 2 Pet 1:2-3, 5, 8; 2:20-21; 3:18; 1 Cor 8:1-3; 13:8-12; 15:34.
+   - Excludes: Knowledge of secret doctrines; knowledge of the teaching (2 Pet 1:12 'εἰδότας'); knowledge as a gift of speech (1 Cor 12:8) and the Corinthians' knowledge about idols (1 Cor 8:1, 7), except as foils.
+5. **Belongs to**: None in the records.
+6. **Contains**: None.
+7. **Books**: 2 Peter
+8. **Merged records**: 2Pet.P3.concept.1
+9. **Open disagreements**:
+   - Merge across authors. Both records speak of the personal knowledge of God (ἐπίγνωσις in both). The 'nations who do not know God' (1 Thess 4:5; 2 Thess 1:8) and the knowledge of the glory of God in the face of Christ (2 Cor 4:6) are in other entries; the reach of this concept is left to the joint merge.
+
+### 34. God's power and his precious promises
+
+1. **Name**: God's power and his precious promises
+2. **Description**: God's divine power has given all things for life and godliness, and his promises: that believers come to share the divine nature, that the Lord will come, and that there will be new heavens and a new earth.
+3. **Original terms**:
+   - ἡ θεία δύναμις (hē theia dynamis, 'the divine power')
+   - τὰ τίμια καὶ μέγιστα ἐπαγγέλματα (ta timia kai megista epangelmata, 'the precious and very great promises')
+   - ἐπαγγελία (epangelia, 'promise')
+   - θείας κοινωνοὶ φύσεως (theias koinōnoi physeōs, 'sharers of divine nature')
+4. **Includes and excludes**:
+   - Includes: 2 Pet 1:3-4; 3:4, 9, 13; the sharing in the divine nature of 1:4, as the purpose of the promises (record 2Pet.P3.concept.4, merged here).
+   - Excludes: Human promises: the false teachers' promise of freedom (2:19), set against God's; becoming God or divine in substance (1:4 does not say it).
+5. **Belongs to**: None in the records.
+6. **Contains**: None.
+7. **Books**: 2 Peter
+8. **Merged records**: 2Pet.P3.concept.3, 2Pet.P3.concept.4
+9. **Open disagreements**:
+   - 2Pet.P3.concept.4 ('sharing in the divine nature') is merged here and not written as an entry of its own: it is stated once (1:4), the letter returns only to its opposite (φθορά), and the other Scripture its record cites is observation only. Under the specification a single statement is part of a concept, not a concept; it is therefore kept within the concept it serves. Kept open for the joint merge.
+   - God's promises in 2 Cor 1:20 and 7:1 are in 'The faithfulness of God' (2Cor.CO8). Whether the promises are one concept with God's faithfulness is kept open (see that entry).
+
+### 35. Escape from the corruption (φθορά) that is in the world through desire
+
+1. **Name**: Escape from the corruption (φθορά) that is in the world through desire
+2. **Description**: The world's corruption through desire, with its defilements, which believers have escaped, which masters the false teachers as its slaves and destroys them, and into which some who escaped are entangled again.
+3. **Original terms**:
+   - φθορά, φθείρω (phthora, phtheirō, 'corruption, to corrupt')
+   - ἀποφεύγω (apopheugō, 'escape')
+   - μίασμα, μιασμός (miasma, miasmos, 'defilement')
+4. **Includes and excludes**:
+   - Includes: 2 Pet 1:4; 2:10, 12, 18-20.
+   - Excludes: Physical decay as such; the end of the world by fire. The φθορά of 1 Cor 15:42, 50 (the perishable body) is a different idea and in no record of this concept.
+5. **Belongs to**: None in the record.
+6. **Contains**: 35.1 Freedom promised, and slavery to corruption; 35.2 Turning back after knowing the way
+7. **Books**: 2 Peter
+8. **Merged records**: 2Pet.P3.concept.5
+9. **Open disagreements**: None.
+
+#### 35.1. Freedom promised, and slavery to corruption
+
+1. **Name**: Freedom promised, and slavery to corruption
+2. **Description**: The false teachers promise freedom while they are slaves of corruption, for a man is enslaved to whatever overcomes him.
+3. **Original terms**:
+   - ἐλευθερία (eleutheria, 'freedom')
+   - δοῦλοι τῆς φθορᾶς (douloi tēs phthoras, 'slaves of corruption')
+   - ᾧ γάρ τις ἥττηται, τούτῳ δεδούλωται (hō gar tis hēttētai, toutō dedoulōtai, 'by what one is overcome, to that he is enslaved')
+4. **Includes and excludes**:
+   - Includes: 2 Pet 2:19-20; set against Peter the slave of Jesus Christ (1:1) and the Master who bought them (2:1).
+   - Excludes: The believers' service of God as δοῦλοι (2 Pet 1:1); the freedom of the believer in 1 Cor 6:12; 9:1, 19 and the freedom of the Spirit in 2 Cor 3:17, which are other entries.
+5. **Belongs to**: Escape from corruption (2Pet.P3.concept.6 belongs_to 5).
+6. **Contains**: None.
+7. **Books**: 2 Peter
+8. **Merged records**: 2Pet.P3.concept.6
+9. **Open disagreements**: None.
+
+#### 35.2. Turning back after knowing the way
+
+1. **Name**: Turning back after knowing the way
+2. **Description**: Those who escaped the world's defilements through the knowledge of the Lord and are entangled and overcome again are worse off than before, like the dog returning to its vomit.
+3. **Original terms**:
+   - ὑποστρέψαι ἐκ τῆς ... ἁγίας ἐντολῆς (hypostrepsai ek tēs ... hagias entolēs, 'to turn back from the holy commandment')
+   - ἐμπλακέντες (emplakentes, 'entangled')
+   - τὰ ἔσχατα χείρονα τῶν πρώτων (ta eschata cheirona tōn prōtōn, 'the last things worse than the first')
+4. **Includes and excludes**:
+   - Includes: 2 Pet 2:20-22, with Prov 26:11 (link).
+   - Excludes: Stumbling in the course of growth, which the letter calls forgetting (1:9).
+5. **Belongs to**: Escape from corruption (2Pet.P3.concept.20 belongs_to 5).
+6. **Contains**: None.
+7. **Books**: 2 Peter
+8. **Merged records**: 2Pet.P3.concept.20
+9. **Open disagreements**:
+   - Stated once in the five books. Who the subject of 2:20-22 is, the false teachers or those they bait, is handed on (H-2Pet-16); the saying of Jesus (Matt 12:45; Luke 11:26) is held (H-2Pet-02).
+
+### 36. Growth: supplying faith with virtue
+
+1. **Name**: Growth: supplying faith with virtue
+2. **Description**: Believers, given all things by God, are to supply in their faith with all diligence excellence, knowledge, self-control, endurance, godliness, brotherly affection and love, so that they are fruitful, do not stumble and grow in grace and knowledge.
+3. **Original terms**:
+   - ἐπιχορηγέω (epichorēgeō, 'supply')
+   - σπουδή, σπουδάζω (spoudē, spoudazō, 'diligence, be diligent')
+   - ἀρετή (aretē, 'excellence')
+   - ἐγκράτεια (enkrateia, 'self-control')
+   - αὐξάνω (auxanō, 'grow')
+   - οὐκ ἀργοὺς οὐδὲ ἀκάρπους (ouk argous oude akarpous, 'not idle nor unfruitful')
+4. **Includes and excludes**:
+   - Includes: 2 Pet 1:5-10; 3:14, 18.
+   - Excludes: A means of earning the gift: the gift is given first (1:3-4) and the entrance is supplied by God (1:11).
+5. **Belongs to**: None in the record.
+6. **Contains**: None.
+7. **Books**: 2 Peter
+8. **Merged records**: 2Pet.P3.concept.7
+9. **Open disagreements**:
+   - The growth of faith and love in 2 Thess 1:3 ('ὑπεραυξάνει ... πλεονάζει') and 'περισσεύητε μᾶλλον' in 1 Thess 4:1, 10 are in other entries; whether growth is one concept across the books is left to the joint merge.
+
+### 37. Godliness and ungodliness (εὐσέβεια, ἀσέβεια)
+
+1. **Name**: Godliness and ungodliness (εὐσέβεια, ἀσέβεια)
+2. **Description**: Godliness, the life of reverence toward God which his power provides for and which fits those who await the day, set against the ungodly on whom his judgements fall.
+3. **Original terms**:
+   - εὐσέβεια, εὐσεβής (eusebeia, eusebēs, 'godliness, godly')
+   - ἀσέβεια, ἀσεβής (asebeia, asebēs, 'ungodliness, ungodly')
+4. **Includes and excludes**:
+   - Includes: 2 Pet 1:3, 6; 2:5-6, 9; 3:7, 11, with Gen 18:23-25 (link).
+   - Excludes: Religious practice as such; outward piety without the life.
+5. **Belongs to**: None in the record.
+6. **Contains**: None.
+7. **Books**: 2 Peter
+8. **Merged records**: 2Pet.P3.concept.8
+9. **Open disagreements**: None.
+
+### 38. Righteousness (δικαιοσύνη)
+
+1. **Name**: Righteousness (δικαιοσύνη)
+2. **Description**: The righteousness of our God and Saviour by which faith was received, the way of righteousness, the righteous kept through judgement, and the righteousness that dwells in the new heavens and new earth.
+3. **Original terms**:
+   - δικαιοσύνη (dikaiosynē, 'righteousness')
+   - δίκαιος (dikaios, 'righteous')
+   - ἡ ὁδὸς τῆς δικαιοσύνης (hē hodos tēs dikaiosynēs, 'the way of righteousness')
+   - δικαιοσύνης κῆρυξ (dikaiosynēs kēryx, 'herald of righteousness')
+4. **Includes and excludes**:
+   - Includes: 2 Pet 1:1; 2:5, 7-8, 21; 3:13.
+   - Excludes: Righteousness earned as ground of the gift; 'δίκαιον ἡγοῦμαι' (1:13), ordinary 'right'.
+5. **Belongs to**: None in the record.
+6. **Contains**: None.
+7. **Books**: 2 Peter
+8. **Merged records**: 2Pet.P3.concept.9
+9. **Open disagreements**:
+   - 'δικαιοσύνη θεοῦ' is also in 2 Cor 5:21 (in 'Christ made sin for us'); 2 Pet 1:1 'ἐν δικαιοσύνῃ τοῦ θεοῦ ἡμῶν'. Whether these are one concept is left to the joint merge; this member does not merge them, because the 2 Peter record is a general record of righteousness and the 2 Corinthians record is of one exchange.
+
+### 39. Jesus Christ, the one Lord, named with the one God
+
+1. **Name**: Jesus Christ, the one Lord, named with the one God
+2. **Description**: Jesus Christ is confessed as the one Lord through whom all things are, together with the one God the Father, named God and Saviour, called upon by name, given glory for ever, and confessed as Lord by the Spirit.
+3. **Original terms**:
+   - εἷς θεὸς ὁ πατήρ ... καὶ εἷς κύριος Ἰησοῦς Χριστός (heis theos ho patēr ... kai heis kyrios Iēsous Christos, 'one God the Father ... and one Lord Jesus Christ')
+   - ὁ θεὸς ἡμῶν καὶ σωτὴρ Ἰησοῦς Χριστός (ho theos hēmōn kai sōtēr Iēsous Christos, 'our God and Saviour Jesus Christ')
+   - ὁ κύριος ἡμῶν καὶ σωτήρ (ho kyrios hēmōn kai sōtēr, 'our Lord and Saviour')
+   - Κύριος Ἰησοῦς (Kyrios Iēsous, 'Jesus is Lord')
+   - ἐπικαλεῖσθαι τὸ ὄνομα τοῦ κυρίου (epikaleisthai to onoma tou kyriou, 'to call on the name of the Lord')
+   - δεσπότης (despotēs, 'master')
+4. **Includes and excludes**:
+   - Includes: 2 Pet 1:1-2, 11; 2:1, 20; 3:2, 18; 1 Cor 1:2; 8:4-6, from Deut 6:4 (link 1Cor.8.4a>L0); 12:3, 5; the Lord of glory (1 Cor 2:8, below).
+   - Excludes: Whether the so-called gods exist (1Cor.P3.H09); the title Saviour of the Father alone, which 2 Peter does not give.
+5. **Belongs to**: None in the records.
+6. **Contains**: None.
+7. **Books**: 2 Peter
+8. **Merged records**: 2Pet.P3.concept.10
+9. **Open disagreements**:
+   - Concept or title. The 2 Peter record is built on titles (θεός, σωτήρ, κύριος, δεσπότης) and the specification keeps a title apart from any concept associated with it. This member merges it with the 1 Corinthians record because both state one idea, Jesus named with and as the one God of Israel (2 Pet 1:1-2; 3:18; 1 Cor 8:6). Whether the 2 Peter record should instead go to the titles is kept open.
+   - Whether 2 Pet 1:1 'τοῦ θεοῦ ἡμῶν καὶ σωτῆρος Ἰησοῦ Χριστοῦ' names one person is handed on (H-2Pet-08); 2 Thess 1:12 has the same question (2Thess H-05). The entry does not rest on either.
+
+### 40. Reminder and remembering, and forgetting
+
+1. **Name**: Reminder and remembering, and forgetting
+2. **Description**: The apostle reminds the believers of what they know, before his death, so that they remember the words of the prophets and the commandment of the apostles, against the fault of forgetting.
+3. **Original terms**:
+   - ὑπομιμνῄσκω, ὑπόμνησις (hypomimnēskō, hypomnēsis, 'remind, reminder')
+   - μνήμη, μνησθῆναι (mnēmē, mnēsthēnai, 'remembrance, to remember')
+   - λήθη, λανθάνω (lēthē, lanthanō, 'forgetting, to escape notice')
+4. **Includes and excludes**:
+   - Includes: 2 Pet 1:9, 12-15; 3:1-2, 5, 8.
+   - Excludes: Memory of past events for their own sake.
+5. **Belongs to**: None in the record.
+6. **Contains**: None.
+7. **Books**: 2 Peter
+8. **Merged records**: 2Pet.P3.concept.12
+9. **Open disagreements**:
+   - 2 Thess 2:5 ('οὐ μνημονεύετε'), 1 Cor 4:17 ('ἀναμνήσει'), 11:2 and 11:24-25 ('εἰς τὴν ἐμὴν ἀνάμνησιν') speak of remembering within other records; whether one concept joins them is left to the joint merge.
+
+### 41. Scripture: the prophetic word, spoken from God and written for those at the end
+
+1. **Name**: Scripture: the prophetic word, spoken from God and written for those at the end
+2. **Description**: The prophetic word of Scripture is not of human origin but spoken from God by men borne along by the Holy Spirit, and it was written for the church, on whom the ends of the ages have come, as a lamp until the day.
+3. **Original terms**:
+   - ὁ προφητικὸς λόγος (ho prophētikos logos, 'the prophetic word')
+   - προφητεία γραφῆς (prophēteia graphēs, 'prophecy of Scripture')
+   - ὑπὸ πνεύματος ἁγίου φερόμενοι (hypo pneumatos hagiou pheromenoi, 'borne along by the Holy Spirit')
+   - αἱ γραφαί (hai graphai, 'the Scriptures')
+   - δι’ ἡμᾶς γὰρ ἐγράφη (di’ hēmas gar egraphē, 'for it was written for our sake')
+   - τύποι ἡμῶν (typoi hēmōn, 'examples for us')
+   - εἰς οὓς τὰ τέλη τῶν αἰώνων κατήντηκεν (eis hous ta telē tōn aiōnōn katēntēken, 'on whom the ends of the ages have come')
+   - γέγραπται (gegraptai, 'it is written')
+4. **Includes and excludes**:
+   - Includes: 2 Pet 1:19-21; 3:2, 16 (Paul's letters among 'the other Scriptures'); 1 Cor 4:6; 9:8-10; 10:1-11; the explicit citations of both letters.
+   - Excludes: Prophecy by the will of man and the false prophets (2 Pet 1:21; 2:1); Paul's earlier letter (1 Cor 5:9), a writing but not Scripture.
+5. **Belongs to**: None in the records.
+6. **Contains**: None.
+7. **Books**: 2 Peter
+8. **Merged records**: 2Pet.P3.concept.15
+9. **Open disagreements**:
+   - Merge across authors. The 2 Peter record speaks of where Scripture comes from (from God, by the Spirit); the 1 Corinthians record of whom it is written for (the church at the end of the ages). This member merges them because both take the prophetic Scriptures as God's word addressed to the present readers until the end (2 Pet 1:19 'ἕως οὗ ἡμέρα διαυγάσῃ'; 1 Cor 10:11). Whether they are two concepts is kept open.
+   - Which Scriptures 2 Pet 3:16 'τὰς λοιπὰς γραφάς' includes is handed on (H-2Pet-07); whose interpretation 'ἰδίας ἐπιλύσεως' excludes is handed on (H-2Pet-03); the referent of 1 Cor 4:6 is handed on (1Cor.P3.H06).
+
+### 42. The way (ἡ ὁδός) of truth and of righteousness
+
+1. **Name**: The way (ἡ ὁδός) of truth and of righteousness
+2. **Description**: The way of truth, the straight way, the way of righteousness: the life and teaching handed on, which is reviled because of the false teachers and abandoned by those who turn back.
+3. **Original terms**:
+   - ἡ ὁδὸς τῆς ἀληθείας (hē hodos tēs alētheias, 'the way of truth')
+   - εὐθεῖα ὁδός (eutheia hodos, 'the straight way')
+   - ἡ ὁδὸς τῆς δικαιοσύνης (hē hodos tēs dikaiosynēs, 'the way of righteousness')
+4. **Includes and excludes**:
+   - Includes: 2 Pet 2:2, 15, 21.
+   - Excludes: The way of Balaam (2:15), its opposite.
+5. **Belongs to**: None in the record.
+6. **Contains**: None.
+7. **Books**: 2 Peter
+8. **Merged records**: 2Pet.P3.concept.19
+9. **Open disagreements**:
+   - 'τὰς ὁδούς μου τὰς ἐν Χριστῷ' (1 Cor 4:17) and 'καθ’ ὑπερβολὴν ὁδόν' (1 Cor 12:31) are in no record of this concept.
+
+### 43. Creation and judgement by the word of God
+
+1. **Name**: Creation and judgement by the word of God
+2. **Description**: By God's word the heavens and the earth were formed out of water and through water, the world of that time was destroyed by water, and by the same word the present heavens and earth are stored up for fire, kept for the day of judgement.
+3. **Original terms**:
+   - τῷ τοῦ θεοῦ λόγῳ (tō tou theou logō, 'by the word of God')
+   - τῷ αὐτῷ λόγῳ (tō autō logō, 'by the same word')
+   - ἐξ ὕδατος καὶ δι’ ὕδατος (ex hydatos kai di’ hydatos, 'out of water and through water')
+   - κατακλυσθείς (kataklystheis, 'flooded')
+   - τεθησαυρισμένοι πυρί (tethēsaurismenoi pyri, 'stored up for fire')
+4. **Includes and excludes**:
+   - Includes: 2 Pet 2:5; 3:5-7, with Gen 1:6-9; 7:21-23; Ps 33:6-7; Isa 66:15-16 (links).
+   - Excludes: A world that continues of itself, the scoffers' claim (3:4).
+5. **Belongs to**: None in the record.
+6. **Contains**: None.
+7. **Books**: 2 Peter
+8. **Merged records**: 2Pet.P3.concept.23
+9. **Open disagreements**: None.
+
+### 44. The Lord's patience for repentance
+
+1. **Name**: The Lord's patience for repentance
+2. **Description**: The Lord is not slow about his promise but patient, not willing that any perish but that all come to repentance, so that his patience is to be counted salvation and his time is not man's.
+3. **Original terms**:
+   - μακροθυμέω, μακροθυμία (makrothymeō, makrothymia, 'be patient, patience')
+   - οὐ βραδύνει (ou bradynei, 'is not slow')
+   - εἰς μετάνοιαν χωρῆσαι (eis metanoian chōrēsai, 'to come to repentance')
+   - μία ἡμέρα παρὰ κυρίῳ ὡς χίλια ἔτη (mia hēmera para kyriō hōs chilia etē, 'one day with the Lord is as a thousand years')
+4. **Includes and excludes**:
+   - Includes: 2 Pet 3:8-9, 15, with Ps 90:4 and Ezek 33:11 (links).
+   - Excludes: Indifference or inability to judge; slowness 'as some count slowness'.
+5. **Belongs to**: None in the record. It delays the day (3:9-10) and does not cancel the judgement (3:7).
+6. **Contains**: None.
+7. **Books**: 2 Peter
+8. **Merged records**: 2Pet.P3.concept.25
+9. **Open disagreements**: None.
+
+### 45. New heavens and a new earth, in which righteousness dwells
+
+1. **Name**: New heavens and a new earth, in which righteousness dwells
+2. **Description**: The new heavens and new earth that God promised, which the believers await after the dissolving of the present world, and in which righteousness dwells.
+3. **Original terms**:
+   - καινοὶ οὐρανοὶ καὶ γῆ καινή (kainoi ouranoi kai gē kainē, 'new heavens and a new earth')
+   - ἐν οἷς δικαιοσύνη κατοικεῖ (en hois dikaiosynē katoikei, 'in which righteousness dwells')
+4. **Includes and excludes**:
+   - Includes: 2 Pet 3:13, citing the promise of Isa 65:17; 66:22.
+   - Excludes: A renewal of the present world without judgement (the fire comes first).
+5. **Belongs to**: None in the record. It is the content of God's promise (2 Pet 3:13 'κατὰ τὸ ἐπάγγελμα αὐτοῦ').
+6. **Contains**: None.
+7. **Books**: 2 Peter
+8. **Merged records**: 2Pet.P3.concept.26
+9. **Open disagreements**:
+   - New creation in 2 Cor 5:17 (entry 'New creation') is of the person in Christ, and its record excludes a new physical world. The two are not merged; whether they are one concept is left to the joint merge.
+
+### 46. Desire (ἐπιθυμία) as the root of corruption
+
+1. **Name**: Desire (ἐπιθυμία) as the root of corruption
+2. **Description**: Desire, with licence, greed and pleasure, is the root of the world's corruption and of the false teachers' and scoffers' conduct.
+3. **Original terms**:
+   - ἐπιθυμία (epithymia, 'desire')
+   - ἀσέλγεια (aselgeia, 'licence')
+   - πλεονεξία (pleonexia, 'greed')
+   - ἡδονή (hēdonē, 'pleasure')
+4. **Includes and excludes**:
+   - Includes: 2 Pet 1:4; 2:10, 14, 18; 3:3.
+   - Excludes: Good desire; the believers' waiting (προσδοκάω).
+5. **Belongs to**: None in the record.
+6. **Contains**: None.
+7. **Books**: 2 Peter
+8. **Merged records**: 2Pet.P3.concept.29
+9. **Open disagreements**:
+   - 'ἐν πάθει ἐπιθυμίας' (1 Thess 4:5) and 'ἐπιθυμητὰς κακῶν' (1 Cor 10:6) are within other records; no record of those books compiled this concept.
+
+### 47. The body as a tent laid aside at death
+
+1. **Name**: The body as a tent laid aside at death
+2. **Description**: The apostle's bodily life is a tent, which he will soon put off as the Lord showed him, at his departure.
+3. **Original terms**:
+   - σκήνωμα (skēnōma, 'tent, dwelling')
+   - ἀπόθεσις τοῦ σκηνώματος (apothesis tou skēnōmatos, 'putting off of the tent')
+   - ἔξοδος (exodos, 'departure')
+4. **Includes and excludes**:
+   - Includes: 2 Pet 1:13-15.
+   - Excludes: The tent of meeting; the resurrection body.
+5. **Belongs to**: None in the record.
+6. **Contains**: None.
+7. **Books**: 2 Peter
+8. **Merged records**: 2Pet.P3.concept.30
+9. **Open disagreements**:
+   - Stated once, in one passage. The record cites 2 Cor 5:1-4 ('ἡ ἐπίγειος ἡμῶν οἰκία τοῦ σκήνους') as the same image. Option (a): it is one concept with 'The tent and the building from God' (2Cor.CO24), because both speak of the present body as a tent taken down at death (2 Cor 5:1 'καταλυθῇ'; 2 Pet 1:14 'ἀπόθεσις'). Option (b): it is an image (the specification's kind 5), shared by two authors, and not a concept, because 2 Peter states it once and the 2 Corinthians concept is the dwelling from God and life swallowing the mortal, of which 2 Peter says nothing. This member writes it as a separate entry and keeps both options open.
 ## Input records that describe no concept
 
 None. Every input record, read against the text, describes a concept or a part of one, and each is merged into an entry.
@@ -961,4 +1394,4 @@ One record is merged without an entry of its own: 2Pet.P3.concept.4 ("sharing in
 
 ## Accounting
 
-One line per input record, with its book, its identifier and the entry it is merged into, is in `members/g09-accounting.jsonl`. A script checked that each of the 62 input records appears there once and that no entry merges a record that is not an input.
+One line per input record, with its book, its identifier and the entry it is merged into, is in `members/g09-accounting.jsonl`. A script checked that each of the 92 input records appears there once and that no entry merges a record that is not an input.
