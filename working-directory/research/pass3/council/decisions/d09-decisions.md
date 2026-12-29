@@ -238,7 +238,7 @@ Member d09. Share: /home/user/scratch/council-joint/decide-d09.json (cross-unit 
 - One concept. Adoption as sons through Christ, with the Spirit crying Abba, and heirship, in the same words: Gal 4:5-7 «ἵνα τὴν υἱοθεσίαν ἀπολάβωμεν ... κρᾶζον· Αββα ὁ πατήρ ... εἰ δὲ υἱός, καὶ κληρονόμος διὰ θεοῦ»; Rom 8:15-17 «ἐλάβετε πνεῦμα υἱοθεσίας ἐν ᾧ κράζομεν· Αββα ὁ πατήρ ... εἰ δὲ τέκνα, καὶ κληρονόμοι»; Eph 1:5. (g10, whose doubt is that E12 includes the adoption still awaited, Rom 8:23, which Galatians does not state.)
 - Two concepts, U0773 narrower. U0627 holds, beyond adoption, sonship through faith (Gal 3:26), the children of God of 1 John and the sons of Hebrews. (g08.)
 
-**Decision and reason.** One concept. The record merged in U0627 is the Galatians record alone; what g08 adds beyond it (begetting, the sons of Hebrews) stands in U0627 only as narrower concepts in its Contains field, not as its own records. The Galatians record and the Romans record state one idea in the same words by the same author: God gives sonship (υἱοθεσία) through his Son, the Spirit given cries "Abba, Father", and the son is heir (Gal 4:5-7; Rom 8:15-17). Rom 8:14 "as many as are led by the Spirit of God, these are sons of God" is the sonship of Gal 3:26 "you are all sons of God through faith in Christ Jesus", so the sonship through faith that g08 names as wider is in Romans too. The adoption still awaited (Rom 8:23) is the end of the same sonship, as Rom 8:17, 21 join the children's heirship to the glory to come; that Galatians does not state the awaited side bounds the Galatians record, it does not make another idea. Whether U0627, so merged, contains U0536 (being begotten of God) is the within-unit question taken up in the section on U0627 and U0536 below.
+**Decision and reason.** One concept. The record merged in U0627 is the Galatians record alone; what g08 adds beyond it (begetting, the sons of Hebrews) stands in U0627 only as narrower concepts in its Contains field, not as its own records. The Galatians record and the Romans record state one idea in the same words by the same author: God gives sonship (υἱοθεσία) through his Son, the Spirit given cries "Abba, Father", and the son is heir (Gal 4:5-7; Rom 8:15-17). Rom 8:14 "as many as are led by the Spirit of God, these are sons of God" is the sonship of Gal 3:26 "you are all sons of God through faith in Christ Jesus", so the sonship through faith that g08 names as wider is in Romans too. The adoption still awaited (Rom 8:23) is the end of the same sonship, as Rom 8:17, 21 join the children's heirship to the glory to come; that Galatians does not state the awaited side bounds the Galatians record, it does not make another idea. Whether U0627, so merged, contains U0536 (being begotten of God) is the within-unit question taken up in section 53 below (U0627 and U0536).
 
 **Change to the list.** Merge U0773 into U0627. The merged unit takes the name "Sonship to God (υἱοὶ θεοῦ, τέκνα θεοῦ): adoption as sons (υἱοθεσία), children and heirs of God". Merged records add `Rom.P3.concept.10` and `Eph.P3.C002` (g10.E12); Books add Romans and Ephesians in the order of writing; Original terms add πνεῦμα υἱοθεσίας, κληρονόμοι θεοῦ, συγκληρονόμοι Χριστοῦ, προορίσας ἡμᾶς εἰς υἱοθεσίαν, υἱοὶ θεοῦ ζῶντος; Includes add the adoption awaited, the redemption of the body (Rom 8:23), and the note on Israel's adoption (Rom 9:4). U0773's relations "belongs to U0622" and "belongs to U0584", each recorded by g10.E12, are carried to the merged unit. The disputed relation between U0627 and U0773 is removed; U0773's places at 155.4.9, 267.6 and 294.5 are removed.
 
@@ -564,4 +564,256 @@ Member d09. Share: /home/user/scratch/council-joint/decide-d09.json (cross-unit 
 **Decision and reason.** One concept, not divided. Hebrews uses the very name 1 Peter and 1 Thessalonians use for this love (φιλαδελφία, Heb 13:1; 1 Pet 1:22; 1 Thess 4:9) and the reciprocal ἀλλήλους (Heb 10:24), and what it names as the love's work is what the other authors name: the love shown toward his name in serving the saints (6:10 «τῆς ἀγάπης ἧς ἐνεδείξασθε εἰς τὸ ὄνομα αὐτοῦ, διακονήσαντες τοῖς ἁγίοις»), and hospitality (13:2; 1 Pet 4:9; 3 John 5-8). That Hebrews does not call it the commandment from the beginning is a difference of how one author frames it, recorded in the unit, not a second idea.
 
 **Change to the list.** None. The open question in U0593 is recorded as decided: the Hebrews places stay within the unit, the absence of the "commandment from the beginning" in Hebrews being recorded.
+
+## 41. U0594 and U0662 (the grace of God; justification by faith apart from works of law): Eph 2:8-9
+
+**Question.** Whether Eph 2:8-9, merged into U0594 (The grace of God) through `Eph.P3.C010` (g10 E09), belongs here or with righteousness by faith apart from works of law, U0662, so that the two units speak there of one concept (U0594, g10 E09).
+
+**Entries and records.** U0594 merges g07.E110 (`1Pet.P3.concept.30`), g08.E69 (`Gal.P3.K004`, `Heb.P3.C.036`), g09 32 (`2Thess.P3.concept.21`, `1Cor.P3.CON33`), g10 E09 (`Rom.P3.concept.06`, `Eph.P3.C010`), g11.053 (`Acts.P3.concept.21`) and g12.E36 (`2Tim.P3.CN05`, `Titus.concept.6`); U0662 merges g08.E89 (`Gal.P3.K005`) and g10.E02 (`Rom.P3.concept.02`, `Phil.P3.C.011`). The Romans record of E02 names Eph 2:8-9 among its other Scripture.
+
+**Options and support.**
+- With U0662. Eph 2:8-9 «οὐκ ἐξ ἔργων, ἵνα μή τις καυχήσηται» excludes boasting and works as Rom 3:27-28 does («Ποῦ οὖν ἡ καύχησις; ἐξεκλείσθη ... λογιζόμεθα γὰρ δικαιοῦσθαι πίστει ἄνθρωπον χωρὶς ἔργων νόμου»).
+- With U0594. Its terms are χάρις, δῶρον and "not from works", the terms of Rom 3:24 «δικαιούμενοι δωρεὰν τῇ αὐτοῦ χάριτι» and 11:6 «εἰ δὲ χάριτι, οὐκέτι ἐξ ἔργων»; and Ephesians says "saved" (σεσῳσμένοι, 2:5, 8), not "justified", and speaks of no reckoning of righteousness.
+
+**Decision and reason.** Two concepts; Eph 2:8-9 stays in U0594. U0662's idea is God's reckoning righteous the one who believes, apart from works of the law, with Abraham's faith reckoned (Gal 3:6; Rom 4:3-5); Eph 2:8-9 names neither righteousness, nor reckoning, nor the law: it says that by grace you have been saved through faith, the gift of God, not of works, lest anyone boast. Its idea is grace as the ground of salvation, set against works, which is U0594's idea as Rom 11:6, 2 Tim 1:9 and Titus 3:5 also state it. The two concepts meet where Paul joins them (Rom 3:24; 4:4-5; Gal 2:21; 5:4; Titus 3:7, «δικαιωθέντες τῇ ἐκείνου χάριτι»), and the exclusion of boasting is common to both; those places are recorded as the relation. They do not make Eph 2:8-9 a statement of justification.
+
+**Change to the list.** No merge. Eph 2:8-9 stays in U0594; U0662 names Eph 2:8-9 under Includes and excludes as lying near, and both units record each other as related, with Rom 3:24, 27-28; 4:4-5; 11:6; Gal 2:21; 5:4 and Titus 3:7 as the places where the two are joined. The open question in U0594 is recorded as decided.
+
+## 42. U0594 with John's "grace and truth" and U0854 ("I received mercy", 1 Tim 1:14)
+
+**Question.** Whether John's "grace and truth" (John 1:14, 16-17), with no John concept of grace compiled, and 1 Tim 1:14 (grace overflowing to Paul), within U0854 (I received mercy: mercy to the first of sinners), belong to U0594 (U0594, g11.053).
+
+**Entries and records.** U0594 as in section 41; U0854 merges g11.054 (`1Tim.con.13`). The sense of χάριν ἀντὶ χάριτος is handed on (John H-01).
+
+**Options and support.**
+- Belong to U0594. John 1:14, 16-17: «πλήρης χάριτος καὶ ἀληθείας ... ἐκ τοῦ πληρώματος αὐτοῦ ἡμεῖς πάντες ἐλάβομεν, καὶ χάριν ἀντὶ χάριτος· ὅτι ὁ νόμος διὰ Μωϋσέως ἐδόθη, ἡ χάρις καὶ ἡ ἀλήθεια διὰ Ἰησοῦ Χριστοῦ ἐγένετο»: grace received from Christ, set against the law given through Moses, as Gal 2:21 and Rom 6:14 set grace against law. 1 Tim 1:14 «ὑπερεπλεόνασεν δὲ ἡ χάρις τοῦ κυρίου ἡμῶν»: the grace that made Paul what he is (1 Cor 15:10; Gal 1:15).
+- Do not belong, or stand apart. John's grace occurs only in the prologue, and its sense, joined to truth and to "grace for grace", is not settled; 1 Tim 1:12-16 is a concept of its own, mercy to the first of sinners as a pattern, and speaks of mercy (ἠλεήθην, twice) more than of grace.
+
+**Decision and reason.** Both are places of U0594; U0854 stays a concept of its own, related. In John 1:16-17 grace is what all have received from the fullness of the incarnate Word, come through Jesus Christ, over against the law through Moses: that is God's undeserved favour in Christ, the idea of U0594, in the same relation to the law that Paul gives it (Gal 2:21; 5:4). John does not return to the word after the prologue, so there is no Johannine concept of grace apart from U0594; the sense of χάριν ἀντὶ χάριτος stays handed on and is not decided here. In 1 Tim 1:14 the grace of the Lord overflowing with faith and love toward the persecutor is the same grace by which God called Paul (Gal 1:13-15) and made him what he is (1 Cor 15:10); it is a place of U0594. U0854's own idea, mercy shown to the first of sinners so that Christ might display his patience as a pattern for those who would believe (1 Tim 1:13, 15-16), is not the grace of God as such, and it is kept as a concept of its own, related to U0594 through 1:14.
+
+**Change to the list.** No merge. John 1:14, 16-17 is added as a place of U0594 under Includes (the sense of χάριν ἀντὶ χάριτος handed on), and 1 Tim 1:14 is added as a place of U0594 while it stays within U0854; U0594 and U0854 record each other as related. The open question in U0594 is recorded as decided.
+
+## 43. U0594: grace as the ground of salvation against works, and grace in its many uses
+
+**Question.** Whether U0594 holds one concept or two: grace set against works as the ground of salvation and justification (g10 E09, g12.E36), and God's grace in its many uses, greeting, gifts, commission, calling, the throne of grace, the word of grace (g07.E110, g08.E69, g09 32, g11.053) (U0594, writer's note on centre).
+
+**Entries and records.** As in section 41. Every pair that made the unit was judged one idea.
+
+**Options and support.**
+- Two concepts. The one is a doctrine of the ground of salvation, stated against works (Rom 11:6; Eph 2:8-9; 2 Tim 1:9; Titus 3:5); the other is God's favour as it is named in many settings, many of which have nothing to do with works (1 Pet 4:10; 5:5; Heb 4:16; Acts 11:23; 1 Cor 1:4).
+- One concept. The same authors name the same grace in both ways within one letter: Galatians, God who called "in the grace of Christ" (1:6) and called Paul "through his grace" (1:15), the grace given to Paul for his commission (2:9), and the grace not set aside by righteousness through law (2:21) and fallen from by seeking justification by law (5:4); 1 Corinthians, grace given in Christ (1:4) and the grace that made Paul what he is and laboured with him (15:10); Ephesians, saved by grace not of works (2:8-9) and the grace given to Paul to preach to the nations (3:7-8) and to each one as Christ apportioned (4:7); Acts, saved through the grace of the Lord Jesus (15:11) and the gospel of the grace of God (20:24).
+
+**Decision and reason.** One concept, not divided. The grace that saves apart from works and the grace that calls, gives gifts, commissions the apostle and strengthens the heart are named by the same authors in the same letters as one favour of God, given in Christ: Paul's own calling is "by his grace" (Gal 1:15) and the gift that makes him a minister is "the gift of God's grace" (Eph 3:7), in the letters that set grace against works (Gal 2:21; Eph 2:8-9). The contrast with works is one thing the authors say about that grace, where works or law are in question; it is not a second idea. The greeting formula is already a narrower concept held beneath this unit (U0644), and thanks (χάρις as gratitude) and human favour are excluded by the entries.
+
+**Change to the list.** None. The writer's note in U0594 is recorded as answered: one concept, with the places named above showing the two centres joined.
+
+## 44. U0602 and U0667 (abiding; in Christ: union with Christ)
+
+**Question.** Whether abiding (U0602) and union with Christ (U0667, In Christ: union with Christ, the sphere of God's act and of the believer's life) are one concept (U0602, g08.E14, kept open; U0667, (b)).
+
+**Entries and records.** U0602 merges g08.E14 (`1John.P3.concept.11`, `2John.P3.concept.05`) and g11.033 (`John.P3.concept.25`); U0667 merges g08.E94 (`Gal.P3.K012`) and g10.E70 (`Eph.P3.C034`, `Phlm.P3.concept.20`). Whether "in Christ" is a concept at all, or a phrase whose sense varies with its setting, is itself open in U0667 (a).
+
+**Options and support.**
+- One concept. Both speak of the believer in Christ and Christ (or God) in the believer: «ἐν αὐτῷ μένει καὶ αὐτὸς ἐν αὐτῷ» (1 John 3:24); «μείνατε ἐν ἐμοί, κἀγὼ ἐν ὑμῖν» (John 15:4); «ζῇ δὲ ἐν ἐμοὶ Χριστός» (Gal 2:20); «ἐσμὲν ἐν τῷ ἀληθινῷ, ἐν τῷ υἱῷ αὐτοῦ» (1 John 5:20).
+- Two concepts. μένω names remaining and continuance, set against going ahead and leaving (2 John 9; 1 John 2:19, 24) and against not abiding as a branch that is cast out (John 15:6); Paul names entry and incorporation, baptized into Christ, putting on Christ, one in Christ Jesus (Gal 3:27-28), the sphere in which God blessed, chose and redeemed (Eph 1:3-13), and he never uses μένω so.
+
+**Decision and reason.** Kept open. The texts share the form "in him, and he in us", which is good ground for one idea of the believer's being in Christ; but each author develops his own idea in his own terms, John the remaining in what one has heard and in the Son, against departure, and Paul the incorporation into Christ in which God's acts are given; neither author connects his idea to the other's, and the shared preposition alone does not make a concept. Whether they are one idea turns also on the prior question still open in U0667, whether "in Christ" is a concept or a phrase whose senses vary, which the word studies of ἐν with Χριστῷ and κυρίῳ and of μένω must settle first. The text read so far does not decide the matter.
+
+**Change to the list.** None. The question stays open in both units, with the order named: the word studies of ἐν Χριστῷ and μένω first, then the concept studies of U0602 and U0667.
+
+## 45. U0606: the reach of Christ's giving of himself (1 Cor 15:3; Christ our Passover; reconciliation)
+
+**Question.** How far U0606 (Christ's giving of himself for us and for our sins: the ransom, the blood of the covenant, redemption) reaches: whether Christ's death "for our sins" in 1 Cor 15:3 (in U0647 and U0377), Christ our Passover (1 Cor 5:7, U0706, which section 18 above proposes to merge into U0865), and the reconciliation of 2 Cor 5:18-21 (U0765) are this concept or concepts of their own (U0606, g09 17, the reach of the merge, left to the joint merge).
+
+**Entries and records.** U0606 holds g08.E19 (no record of its own), g08.E21 (`Gal.P3.K010`), g09 17 (`1Thess.P3.concept.22`, `2Cor.CO12`), g10 E23 (`Eph.P3.C023`), g10 E56 (`Matt.P3.concept.23`), g11.055 (`Mark.P3.concept.ransom`), g11.056 (`Mark.P3.concept.covenant`) and g12.E39 (`Titus.concept.8`). U0765 is Reconciliation (καταλλαγή); U0647 is The faith once delivered; U0377 The resurrection of the dead.
+
+**Options and support.**
+- Wide reach. 1 Cor 15:3 «Χριστὸς ἀπέθανεν ὑπὲρ τῶν ἁμαρτιῶν ἡμῶν» has the form of Gal 1:4 «τοῦ δόντος ἑαυτὸν ὑπὲρ τῶν ἁμαρτιῶν ἡμῶν»; 1 Cor 5:7 «τὸ πάσχα ἡμῶν ἐτύθη Χριστός» is his death as sacrifice; 2 Cor 5:14-15 («εἷς ὑπὲρ πάντων ἀπέθανεν ... ἵνα οἱ ζῶντες μηκέτι ἑαυτοῖς ζῶσιν»), which is in U0606, runs straight into the reconciliation of 5:18-21, closing with «τὸν μὴ γνόντα ἁμαρτίαν ὑπὲρ ἡμῶν ἁμαρτίαν ἐποίησεν» (5:21).
+- Narrow reach. The Corinthian records compile 1 Cor 15:3 within tradition and the resurrection, 1 Cor 5:7 as Passover, and 2 Cor 5:18-21 as reconciliation; each is a concept of its own.
+
+**Decision and reason.** 1 Cor 15:3 is a place of U0606; reconciliation and the Passover are two concepts beside it, related. (a) In 1 Cor 15:3 Paul states the very idea of U0606, Christ's death for our sins, in the form Gal 1:4 and 1 Pet 3:18 use; that the statement is handed on as tradition and leads to the resurrection makes it a place of those concepts too, not of them alone. (b) Reconciliation is an idea of its own, which Paul returns to and develops in its own terms: God reconciling to himself, enmity ended, trespasses not reckoned, peace made, a ministry and word of reconciliation (2 Cor 5:18-20; Rom 5:10-11; Eph 2:16; Col 1:20-22). Christ's death is its means, as 2 Cor 5:14-15, 21 and Rom 5:10 state, so the two are joined, but reconciliation is the change of relation between God and men, not the self-giving itself. (c) The Passover is an idea of its own, the Passover lamb and its fulfilment in Jesus' death (U0865, with U0706 merged into it by section 18); 1 Cor 5:7 joins it to Christ's sacrificial death, and the relation is recorded. The reach of U0606 is the self-giving for us and our sins with the forms the unit already holds (ransom, covenant blood, redemption), not every concept of which Christ's death is the means.
+
+**Change to the list.** No merge. 1 Cor 15:3 is added as a place of U0606 under Includes (and stays within U0647 and U0377). U0606 records U0765 and U0865 as related, naming 2 Cor 5:14-15, 21; Rom 5:10 and 1 Cor 5:7. The open question in U0606 (g09 17) is recorded as decided.
+
+## 46. U0606 and U0125 (Christ's giving of himself; YHWH is one): 1 Tim 2:5-6
+
+**Question.** Whether the 1 Timothy record 1Tim.con.2 (the one God and the one mediator, "who gave himself a ransom for all", 1 Tim 2:5-6), which g11 merged into U0125 (YHWH is one: YHWH alone is God, and there is none beside him), should instead be merged into U0606, or U0606 placed beneath it (U0606, g11.055 1, kept open).
+
+**Entries and records.** U0606 as in section 45; U0125 holds the record 1Tim.con.2 through g11's merge. g11 records that 1 Tim 2:6 takes up Mark 10:45.
+
+**Options and support.**
+- Merge 1Tim.con.2 here, or the places in U0606. 1 Tim 2:6 «ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων» has the reflexive self-giving with ὑπέρ of Gal 1:4 and Titus 2:14 («ὃς ἔδωκεν ἑαυτὸν ὑπὲρ ἡμῶν, ἵνα λυτρώσηται ἡμᾶς») and the ransom of Mark 10:45 («δοῦναι τὴν ψυχὴν αὐτοῦ λύτρον ἀντὶ πολλῶν»).
+- Keep the record in U0125. The subject of 1 Tim 2:5 is the double confession, «εἷς γὰρ θεός, εἷς καὶ μεσίτης θεοῦ καὶ ἀνθρώπων», which grounds the prayer for all men (2:1-4), and the record compiles that confession.
+
+**Decision and reason.** Two concepts, and the record stays where it is; 1 Tim 2:6 is a place of U0606 as well. The verse holds both ideas in one sentence: the confession of one God and one mediator (U0125's idea, as Deut 6:4 taken up), and the mediator's self-giving as a ransom for all (U0606's idea, in the words of Mark 10:45 and Titus 2:14). The record's subject is the confession, so it rightly stands with U0125; but a record merged into one unit may give a place to another. Neither concept contains the other: the oneness of God is not a form of Christ's self-giving, nor the self-giving a form of the confession of the one God. The relation of the one mediator to the one God is for the concept study of U0125.
+
+**Change to the list.** No merge and no placement. 1 Tim 2:6 is added as a place of U0606 under Includes (the ransom for all, with Mark 10:45), and the record 1Tim.con.2 stays within U0125. Both units record each other as related through 1 Tim 2:5-6. The open question in U0606 is recorded as decided.
+
+## 47. U0607 and U0097 (the advocate with the Father and the atoning sacrifice; a priest for ever after the order of Melchizedek)
+
+**Question.** Whether U0607 (The advocate with the Father and the atoning sacrifice) is one concept with the merciful high priest of Hebrews, within U0097 (A priest for ever after the order of Melchizedek) (U0607, g08.E20, kept open).
+
+**Entries and records.** U0607 merges g08.E20 (`1John.P3.concept.14`); U0097 merges g01-098 (`Ps.P3.CON05`) and g08.E115 (`Heb.P3.C.005`). The sense of ἱλασμός is handed on (H-1Jn-17).
+
+**Options and support.**
+- One concept. Hebrews' high priest was made like his brothers «εἰς τὸ ἱλάσκεσθαι τὰς ἁμαρτίας τοῦ λαοῦ» (2:17) and «πάντοτε ζῶν εἰς τὸ ἐντυγχάνειν ὑπὲρ αὐτῶν» (7:25), as the advocate speaks for the one who sins and is himself the ἱλασμός: «παράκλητον ἔχομεν πρὸς τὸν πατέρα Ἰησοῦν Χριστὸν δίκαιον, καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν» (1 John 2:1-2).
+- Two concepts. 1 John never names a priest or Melchizedek, and Hebrews never names an advocate. U0097's idea is the priest sworn by oath for ever by an order other than Aaron's (Ps 110:4; Heb 5-7), which the advocate does not state.
+
+**Decision and reason.** Two concepts, related. U0097 is defined by the oath of Ps 110:4 and the order of Melchizedek: a priesthood of the king at YHWH's right hand, for ever, other than Aaron's, which Hebrews names Jesus' and develops against the Levitical priesthood (Heb 7:11-28). 1 John's idea is Jesus Christ the righteous as the one who speaks for the sinner with the Father and is himself the expiation for sins, the whole world's as well (1 John 2:1-2; 4:10); it states nothing of priesthood, oath or order. The two share what the Son does for those who sin, interceding and making expiation (Heb 2:17; 7:25 with 1 John 2:1-2), and that shared ground is recorded as the relation; but the first hearers of 1 John were given an advocate, not a priest, and the joining of the two figures is the reader's, not either author's. Neither is a form of the other.
+
+**Change to the list.** No merge. Both units record each other as related, with Heb 2:17; 7:25 and 1 John 2:1-2; 4:10 named; the sense of ἱλασμός stays handed on (H-1Jn-17). The open question in U0607 is recorded as decided.
+
+## 48. U0611: Jude's mockers of the last time
+
+**Question.** Whether Jude's mockers of the last time (Jude 17-19), merged into U0611 (The last hour, the last days, and the opponents foretold for them) by g08, are this concept, or a concept apart from 1 John's opponents of the last hour (U0611, g08.E25 a).
+
+**Entries and records.** U0611 merges g08.E25 (`1John.P3.concept.16`, `2John.P3.concept.07`, `Jude.P3.concept.21`) and g12.E28 (`2Tim.P3.CN26`).
+
+**Options and support.**
+- One concept. Both texts appeal to what the hearers heard beforehand, «καθὼς ἠκούσατε ὅτι ἀντίχριστος ἔρχεται» (1 John 2:18) and «μνήσθητε τῶν ῥημάτων τῶν προειρημένων ὑπὸ τῶν ἀποστόλων ... ὅτι ἔλεγον ὑμῖν» (Jude 17-18); both name the last time, ἐσχάτη ὥρα and ἐπ’ ἐσχάτου χρόνου; both apply the word to men now present, «καὶ νῦν ἀντίχριστοι πολλοὶ γεγόνασιν» and «οὗτοί εἰσιν» (Jude 19).
+- Two concepts. 1 John marks its opponents by denial of the Son and by going out from the community (2:19, 22); Jude marks his by ungodly desires and by having slipped in (Jude 4, 18).
+
+**Decision and reason.** One concept, not divided. The idea both authors return to is the same: the last time, foretold to the hearers, is known by the opponents who have now appeared among them. Each names the foretelling, the time and the present fulfilment in the same order. The marks they give the opponents differ, departure and denial of the Son in 1 John, ungodly desire, mockery and division in Jude, and the two differ again on whether the men have gone out (1 John 2:19) or remain within (Jude 12, 19, ἀποδιορίζοντες); those are differences of the men each author faced, recorded in the unit, not of the idea. 2 Pet 3:3 states the same foretelling of mockers ἐπ’ ἐσχάτων τῶν ἡμερῶν with the same phrase as Jude 18, and 2 Tim 3:1 (g12.E28) the same last days known by the men in them.
+
+**Change to the list.** None. The open question in U0611 is recorded as decided, with the differences of the marks kept in the unit.
+
+## 49. U0612: the false apostles of 2 Corinthians 11
+
+**Question.** Whether the false apostles of 2 Cor 11, merged into U0612 (The ungodly who have slipped in: false prophets, false teachers and false apostles) through `2Cor.CO21` (g09 16.1), belong to the same concept as Jude's ungodly and 2 Peter's false teachers (U0612, g09 16.1, merge across authors; writer's note, kept open).
+
+**Entries and records.** U0612 merges g08.E26 (`Jude.P3.concept.5`) and g09 16.1 (`2Pet.P3.concept.16`, `2Cor.CO21`). Jude's ungodly and 2 Peter's false teachers were agreed one idea; neither Jude nor 2 Peter names false apostles, and the joint stage notes that the false apostles are not set in the last days.
+
+**Options and support.**
+- One concept. The marks are the same: men who come in among the church (2 Cor 11:4 «ὁ ἐρχόμενος»; Jude 4 «παρεισέδυσαν»; 2 Pet 2:1 «παρεισάξουσιν»), disguised as what they are not (2 Cor 11:13 «μετασχηματιζόμενοι εἰς ἀποστόλους Χριστοῦ»), bringing another message (11:4, another Jesus, another gospel; 2 Pet 2:1, heresies of destruction), profiting from the hearers (2 Cor 11:20 «εἴ τις κατεσθίει, εἴ τις λαμβάνει»; 2 Pet 2:3 «ἐν πλεονεξίᾳ ... ἐμπορεύσονται»), and judged by their works (2 Cor 11:15 «ὧν τὸ τέλος ἔσται κατὰ τὰ ἔργα αὐτῶν»; 2 Pet 2:3; Jude 4). Paul himself uses the vocabulary of slipping in for false brothers at Gal 2:4 («παρεισάκτους ψευδαδέλφους, οἵτινες παρεισῆλθον»).
+- Two concepts. The 2 Corinthians record ties them to Satan's disguise (11:14-15) and to a claim to apostleship; 2 Peter ties his false teachers to Israel's false prophets and to the last days, and Jude to licence and denial of the Master. The errors named differ.
+
+**Decision and reason.** One concept; the false apostles of 2 Cor 11 belong to U0612. The idea the authors return to is the false teacher within the church: one who enters among God's people under a false appearance, brings a message other than the one received, serves his own gain, and comes to an end according to his works. Paul, Peter and Jude each state those marks, and Paul and the other two use the same picture of entering alongside (Gal 2:4; 2 Pet 2:1; Jude 4). The particular claim (apostles, teachers, prophets) and the particular error differ with the setting; the specification of meaning asks for the idea, and these are its forms in different churches. That 2 Cor 11 does not set them in the last days bears on their relation to U0611 (the last hour and its opponents), which remains open as a placement question, not on whether they are this concept. Whether the unit stands beneath Satan's work (U0541) is likewise a placement question left open.
+
+**Change to the list.** None to the merge. The writer's note in U0612 and the merge question of g09 16.1 are recorded as answered: one concept, including the false apostles; Gal 2:4 is named as a place for the concept study.
+
+## 50. U0621: the anointing that teaches (1 John 2:20, 27) and the taught of God (1 Thess 4:9)
+
+**Question.** Whether U0621 (The anointing from the Holy One: taught by God) holds one concept or two: the anointing received from him that teaches about all things, against those who lead astray (1 John 2:20, 27), and the hearers taught by God to love one another (1 Thess 4:9) (U0621, writer's note: both members recorded that a reader could hold them two).
+
+**Entries and records.** U0621 merges g08.E35 (`1John.P3.concept.17`) and g09 20 (`1Thess.P3.concept.29`). The members joined them on the shared turn οὐ χρείαν ἔχετε with a teaching from God. Whether the anointing is the Spirit or the word heard is a referent question, not decided by the text (H-1Jn-19 for the variant at 2:20).
+
+**Options and support.**
+- Two concepts. 1 John's anointing is named by an image the text does not identify; it teaches "about all things", is "true and no lie", and is set against those who deceive (2:26-27). 1 Thessalonians names God himself as teacher and love of one another as what is taught.
+- One concept. Both state that God himself teaches his people, so that they need no one else to teach them on that matter: «οὐ χρείαν ἔχετε ἵνα τις διδάσκῃ ὑμᾶς· ἀλλ’ ὡς τὸ αὐτοῦ χρῖσμα διδάσκει ὑμᾶς» (1 John 2:27); «Περὶ δὲ τῆς φιλαδελφίας οὐ χρείαν ἔχετε γράφειν ὑμῖν, αὐτοὶ γὰρ ὑμεῖς θεοδίδακτοί ἐστε εἰς τὸ ἀγαπᾶν ἀλλήλους» (1 Thess 4:9).
+
+**Decision and reason.** One concept, not divided. The idea both authors state is the same and is stated in the same order: you have no need of another's teaching, because you are taught from God. In 1 John the teacher is "his anointing", received from him and abiding in you; in 1 Thessalonians it is God. The matter taught differs, the truth against deceivers in 1 John, love of one another in 1 Thessalonians, but 1 John itself joins the two matters (the truth heard from the beginning, 2:24, and the commandment heard from the beginning, to love one another, 3:11), so the difference is of setting, not of idea. Neither letter cites the prophets, but the promise that all God's people will be taught by him and no longer teach one another (Isa 54:13 «וְכָל־בָּנַיִךְ לִמּוּדֵי יְהוָה»; Jer 31:34), which John 6:45 quotes, is recorded as an observation for the concept study, as later disclosure kept apart from the first hearers' reading of each letter. The identity of the anointing stays open as a referent question.
+
+**Change to the list.** None. The writer's note in U0621 is recorded as answered; Isa 54:13, Jer 31:34 and John 6:45 are named as an observation for the concept study.
+
+## 51. U0626: Jude's denial of the only Master and Lord (Jude 4)
+
+**Question.** Whether Jude's denial of "our only Master and Lord Jesus Christ" (Jude 4), merged into U0626 (The confession of Jesus as the Christ, the Son of God, come in flesh, and its denial) through `Jude.P3.concept.7` (g08.E41), is this concept (U0626, g08.E41 a).
+
+**Entries and records.** U0626 merges g08.E41 (`1John.P3.concept.19`, `2John.P3.concept.06`, `2John.P3.concept.08`, `Jude.P3.concept.7`). The Jude record also sets this denial among the acts of the ungodly (U0612). Whether κυριότης in Jude 8 belongs here is H-Jude-06.
+
+**Options and support.**
+- One concept. The same verb with Jesus Christ as its object, and in both the denial marks the opponents: «τὸν μόνον δεσπότην καὶ κύριον ἡμῶν Ἰησοῦν Χριστὸν ἀρνούμενοι» (Jude 4); «ὁ ἀρνούμενος ὅτι Ἰησοῦς οὐκ ἔστιν ὁ χριστός ... ὁ ἀρνούμενος τὸν υἱόν» (1 John 2:22-23).
+- Two concepts. The Jude record excludes a verbal denial only and shows the denial in conduct: turning God's grace into licence (4), defiling the flesh and setting aside lordship (8, «κυριότητα δὲ ἀθετοῦσιν»). 1 John's denial is of a confession with a content: that Jesus is the Christ, the Son, come in flesh (2:22; 4:2-3; 2 John 7).
+
+**Decision and reason.** Two concepts; Jude 4's denial belongs with the ungodly who have slipped in (U0612), not with the confession of U0626. In 1 and 2 John the denial is of what is confessed about Jesus, his identity as the Christ and the Son come in flesh, by teachers who have gone out (1 John 2:19, 22; 4:2-3; 2 John 7). In Jude the denial is of Jesus as Master and Lord, and Jude shows it in what the men do: licence, defiled flesh, lordship set aside (4, 8); Jude says nothing of what they confess about Jesus' identity. The same denial, in the same words of the Master, stands in 2 Pet 2:1 («καὶ τὸν ἀγοράσαντα αὐτοὺς δεσπότην ἀρνούμενοι»), which is within U0612; Jude 4 and 2 Pet 2:1 are one idea, the false teachers' refusal of the Master's rule, and the shared wording is already held (H-2Pet-01). The shared verb ἀρνέομαι alone does not make Jude 4 and 1 John 2:22 one concept.
+
+**Change to the list.** Division: the record `Jude.P3.concept.7` is taken out of U0626 and merged into U0612 (The ungodly who have slipped in), with Jude 4 and 2 Pet 2:1 named together there; U0626 records Jude 4 under Includes and excludes as excluded, related through the verb. The question of κυριότης (Jude 8) stays with H-Jude-06 and U0614. The open question in U0626 is recorded as decided.
+
+## 52. U0626: having the Father and the Son (2 John 9; 1 John 2:23)
+
+**Question.** Whether having God, the Father and the Son (2John.P3.concept.08), merged into U0626 by g08, is one concept with confession: 2 John 9 makes it the result of abiding in the teaching, 1 John 2:23 of confession (U0626, g08.E41 b).
+
+**Entries and records.** As in section 51. The 2 John record also relates it to abiding (U0602) and the teaching of the Christ (U0648).
+
+**Options and support.**
+- One concept. 1 John joins having the Father to confessing the Son in one sentence: «πᾶς ὁ ἀρνούμενος τὸν υἱὸν οὐδὲ τὸν πατέρα ἔχει· ὁ ὁμολογῶν τὸν υἱὸν καὶ τὸν πατέρα ἔχει» (1 John 2:23).
+- Two concepts, or a place of abiding. 2 John 9 joins it to abiding in the teaching of the Christ: «πᾶς ὁ προάγων καὶ μὴ μένων ἐν τῇ διδαχῇ τοῦ Χριστοῦ θεὸν οὐκ ἔχει· ὁ μένων ἐν τῇ διδαχῇ, οὗτος καὶ τὸν πατέρα καὶ τὸν υἱὸν ἔχει».
+
+**Decision and reason.** One concept, not divided. The teaching in which one must abide in 2 John 9 is the teaching whose content 2 John 7 has just named, the confession of Jesus Christ coming in flesh, which the deceivers do not confess; so abiding in the teaching and confessing the Son are, for the author, one thing seen in its continuance. In both letters having the Father stands or falls with the Son, confessed or denied (1 John 2:22-23; 2 John 7-9), which is the idea of U0626. The relation to abiding (U0602) and to the teaching of the Christ (U0648) is recorded as the 2 John record has it.
+
+**Change to the list.** None. The open question in U0626 is recorded as decided.
+
+## 53. U0627 and U0536 (sonship to God; begotten of God)
+
+**Question.** Whether being begotten of God (U0536, Begotten of God: new birth, birth from above, and the children of God) and adoption (U0627, Sonship to God) are two forms of one concept of sonship, as g08 placed them, or two concepts (U0627, g08.E42 a, kept open; U0536, Belongs to U0627 disputed; joint stage: g08 "own is broader" for g08.E42 against g11.024, g11 "related but distinct").
+
+**Entries and records.** U0627 merges g08.E42 (`Gal.P3.K016`); by section 17 above, U0773 (adoption as sons; g10 E12) is to be merged into it. U0536 merges g07.E39 (`Jas.P3.concept.14`, `1Pet.P3.concept.2`), g08.E43 (`1John.P3.concept.20`) and g11.024 (`John.P3.concept.16`).
+
+**Options and support.**
+- One concept of sonship with two forms (g08). Both name believers as God's children (1 John 3:1-2 «τέκνα θεοῦ»; Gal 3:26 «υἱοὶ θεοῦ») and both make the status God's act, not nature (1 John 3:1; Gal 4:5-6; John 1:12-13); Hebrews names the same sons (2:10; 12:5-8).
+- Two concepts (g11). Begetting (γεννάω ἐκ τοῦ θεοῦ, with his seed abiding, 1 John 3:9; ἀναγεννάω, 1 Pet 1:3, 23; ἀποκυέω, Jas 1:18) and adoption (υἱοθεσία, received through redemption, Gal 4:5) are different ideas of how one becomes God's child, and the records do not join them.
+
+**Decision and reason.** Two concepts; U0536 is narrower than U0627 and is placed beneath it. The general idea the authors return to is that believers are God's children, sons and heirs, by God's act; begetting and adoption are two ways the authors say how that standing comes about, each developed in its own terms, and each joined by its authors to the same standing and the same inheritance. Paul names the children of God and the sons of God and the adoption in one passage (Rom 8:14-17 «υἱοὶ θεοῦ ... πνεῦμα υἱοθεσίας ... ἐσμὲν τέκνα θεοῦ. εἰ δὲ τέκνα, καὶ κληρονόμοι»), and in the same chapter of Galatians as the adoption (4:5-7) he speaks of the children of promise as the one "born according to the Spirit" (4:28-29 «τὸν κατὰ πνεῦμα»). 1 Peter joins the begetting to the inheritance (1:3-4 «ἀναγεννήσας ἡμᾶς ... εἰς κληρονομίαν»), as Paul joins the adoption to it (Gal 4:7; Rom 8:17); Titus joins the washing of regeneration to being made heirs (3:5-7). John's begetting is the ground of being God's children (John 1:12-13; 1 John 3:1-2, 9-10). So begetting is one form of the sonship concept, held by James, 1 Peter, 1 John and John, beside the form of adoption held by Paul; the general concept is U0627 as section 17 names it. What is particular to the begetting (God's seed abiding, not sinning, doing righteousness, overcoming the world, 1 John 3:9; 5:4) stays within U0536. The two ways are recorded as the authors give them, not harmonised: no author says that the adopted are begotten or the begotten adopted.
+
+**Change to the list.** No merge. U0536 is placed beneath U0627 (relation "own is narrower" for U0536), the disputed tag in U0536's Belongs to field being replaced by the council's decision when approved. Adoption, with U0773 merged into U0627 by section 17, stays in U0627 itself. The open question in U0627 (g08.E42 a) is recorded as decided.
+
+## 54. U0632 and U0684 (boldness before him; drawing near to God with confidence)
+
+**Question.** Whether U0632 (Boldness before him) and drawing near to God with confidence (U0684, Drawing near to God with confidence through the way Jesus opened) are one concept (U0632, g08.E50 a, kept open).
+
+**Entries and records.** U0632 merges g08.E50 (`1John.P3.concept.23`); U0684 merges g08.E121 (`Heb.P3.C.016`).
+
+**Options and support.**
+- One concept. Heb 4:16 «προσερχώμεθα οὖν μετὰ παρρησίας τῷ θρόνῳ τῆς χάριτος, ἵνα λάβωμεν ἔλεος» and 10:19 «παρρησίαν εἰς τὴν εἴσοδον τῶν ἁγίων» name the same confident freedom before God in approach and asking as 1 John 3:21-22 «παρρησίαν ἔχομεν πρὸς τὸν θεόν, καὶ ὃ ἐὰν αἰτῶμεν λαμβάνομεν» and 5:14.
+- Two concepts. Hebrews compiles access through the way Jesus opened by his blood through the veil (10:19-22; 12:18-24), and uses παρρησία also of a confidence to be held fast (3:6; 10:35); 1 John names no access or way, and its boldness is also boldness at his coming and on the day of judgment (2:28; 4:17).
+
+**Decision and reason.** Two concepts, overlapping. U0684's idea is the approach to God made possible by Jesus: the way opened by his blood, the high priest over the house, drawing near to the throne and to Zion (Heb 7:19, 25; 10:19-22; 12:22); boldness is the manner of that approach, not its centre. U0632's idea is the believer's boldness before God, which 1 John grounds in a heart that does not condemn and in love made complete, and exercises in asking (3:21-22; 5:14) and at the Lord's appearing and the day of judgment (2:28; 4:17); 1 John names no way or entry. The two meet where boldness is in approach and asking (Heb 4:16; 10:19; and Eph 3:12 «τὴν παρρησίαν καὶ προσαγωγὴν ἐν πεποιθήσει»), and those places are recorded as shared. Neither contains the other: Hebrews' approach holds the way and the sanctuary, which boldness does not, and 1 John's boldness at the judgment is not an approach.
+
+**Change to the list.** No merge. U0632 names Heb 4:16; 10:19 and Eph 3:12 as places where it meets U0684, and both units record each other as related. The open question in U0632 is recorded as decided.
+
+## 55. U0639 and U0541 (the defeat of the devil and the freeing from the fear of death; the devil and his rule)
+
+**Question.** Whether Heb 2:14 (U0639, The defeat of the devil and the freeing from the fear of death) and 1 John 3:8 (in U0541, The devil, Satan, the adversary, and his rule against God's) speak of one act and should be one entry, and how U0639 stands to U0541 (U0639, g08.E62 a, kept open; joint stage: g07 and g11 each judged their entries of U0541 broader, g08 and g10 judged the pair with g10 E53 related but distinct).
+
+**Entries and records.** U0639 merges g08.E62 (`Heb.P3.C.031`); U0541 merges g07.E49, g08.E61 (`1John.P3.concept.27`), g09 16, g10.E53 (`Matt.P3.concept.28`) and g11.035. The Hebrews record cites 1 John 3:8.
+
+**Options and support.**
+- One act and one entry with the 1 John part of U0541. Both state the purpose of the Son's coming as the undoing of the devil: «εἰς τοῦτο ἐφανερώθη ὁ υἱὸς τοῦ θεοῦ ἵνα λύσῃ τὰ ἔργα τοῦ διαβόλου» (1 John 3:8); «ἵνα διὰ τοῦ θανάτου καταργήσῃ τὸν τὸ κράτος ἔχοντα τοῦ θανάτου, τοῦτ’ ἔστι τὸν διάβολον» (Heb 2:14).
+- Distinct. Hebrews joins it to death and the fear of death (2:15), 1 John to sin (3:8-9); the 1 John record compiles the devil as a person, not this act. Matthew's overthrow is by the casting out of demons (12:28-29).
+
+**Decision and reason.** Heb 2:14-15 and 1 John 3:8 are one concept, the Son's undoing of the devil, and U0639 is narrower than U0541 and placed beneath it. Both authors state a purpose clause for the Son's coming or sharing in flesh, with the devil as its object and a verb of bringing to nothing (λύω; καταργέω); that they name different works of the devil undone, his works of sin and his power of death, is a difference within the one idea, and each is recorded. The idea is a part of what U0541 holds: the devil and his rule against God's, which U0541 already includes with its overthrow by the stronger one (Matt 12:29), the ruler of this world cast out at the hour of the cross (John 12:31) and the devil resisted. The members who judged U0541's entries broader than U0639 read it so; the judgement of g08 and g10 that U0639 and Matthew's casting out (g10 E53) are related but distinct is correct of that pair and does not stand against U0639 being one part of the broader unit. The 1 John record is a record of the devil as a person and stays within U0541; 1 John 3:8 is a place of both.
+
+**Change to the list.** No merge. 1 John 3:8 is added as a place of U0639 under Includes (the works of the devil undone, beside the power of death), and stays within U0541. U0639 is placed beneath U0541 (relation "own is narrower" for U0639), the disputed tag in its Belongs to field being replaced by the council's decision when approved. The open question in U0639 is recorded as decided.
+
+## 56. U0640: the truth that Jesus is and the truth taught and known
+
+**Question.** Whether U0640 (The truth, and the lie) holds one concept or two: the truth set in a person ("I am ... the truth", John 14:6) and in the Father's word (17:17), and the truth as what is known and upheld by the church against other teaching (1 Tim 2:4; 3:15; 4:3; 6:5) (U0640, g11.032 a, kept open; writer's note on bounds).
+
+**Entries and records.** U0640 merges g08.E63 (`1John.P3.concept.28`, `2John.P3.concept.01`, `3John.P3.concept.01`), g09 30 (`2Thess.P3.concept.08`), g11.032 (`John.P3.concept.24`, `1Tim.con.28`) and g12.E19 (`2Tim.P3.CN16`, `Titus.concept.3`).
+
+**Options and support.**
+- Two concepts. John sets the truth in Jesus («Ἐγώ εἰμι ἡ ὁδὸς καὶ ἡ ἀλήθεια καὶ ἡ ζωή», 14:6); the letters to Timothy and Titus set it in what is known and taught, «εἰς ἐπίγνωσιν ἀληθείας ἐλθεῖν» (1 Tim 2:4), with the church as «στῦλος καὶ ἑδραίωμα τῆς ἀληθείας» (3:15).
+- One concept. g11 merged them on the shared "knowing the truth": «γνώσεσθε τὴν ἀλήθειαν, καὶ ἡ ἀλήθεια ἐλευθερώσει ὑμᾶς» (John 8:32), «εἰς ἐπίγνωσιν ἀληθείας» (1 Tim 2:4), «ἐπεγνωκόσι τὴν ἀλήθειαν» (4:3).
+
+**Decision and reason.** One concept, not divided. John himself holds the two sides together in one book: the truth is Jesus (14:6), it is the Father's word (17:17 «ὁ λόγος ὁ σὸς ἀλήθειά ἐστιν»), and it is known by abiding in Jesus' word (8:31-32). The letters of John likewise speak of the truth as what one does, walks in and is of, and as what abides in us (1 John 1:6; 3:19; 2 John 2), set against the lie. In 1 Timothy the knowledge of the truth to which God wills all to come is at once stated: one God, one mediator, Christ Jesus, who gave himself (2:4-6); the truth known is the truth about him. The authors speak of one truth of God, made known in Jesus and his word and held against the lie and error; the difference between John's and 1 Timothy's centres is one of emphasis, recorded in the unit, not of two ideas.
+
+**Change to the list.** None. The open question (g11.032 a) and the writer's note on bounds in U0640 are recorded as answered: one concept.
+
+## 57. U0640 and U0713 (the truth, and the lie; the faithfulness of God): "God, who cannot lie" (Titus 1:2)
+
+**Question.** Whether God who does not lie (Titus 1:2, ὁ ἀψευδὴς θεός), named in `Titus.concept.3` which is merged whole into U0640, belongs to the truth and the lie (U0640) or to the faithfulness of God (U0713) (U0640, g12.E19 a, kept open).
+
+**Entries and records.** U0640 as in section 56; U0713 merges g09 8.1 (`1Thess.P3.concept.37`, `1Cor.P3.CON32`, `2Cor.CO8`) and g12.E17 (`2Tim.P3.CN14`). Both records take up Num 23:19.
+
+**Options and support.**
+- U0640. The Titus analyst reads chapter 1 as truth set against the lie (Titus.struct.6): the knowledge of the truth (1:1), God who does not lie (1:2), the Cretans always liars (1:12), men who turn from the truth (1:14); God's truthfulness grounds the truth he makes known.
+- U0713. Titus 1:2 names God who does not lie as the one who promised eternal life before eternal times: «ἐπ’ ἐλπίδι ζωῆς αἰωνίου, ἣν ἐπηγγείλατο ὁ ἀψευδὴς θεὸς πρὸ χρόνων αἰωνίων». That is God's faithfulness to his promise, as 2 Tim 2:13 «ἐκεῖνος πιστὸς μένει· ἀρνήσασθαι ἑαυτὸν οὐ δύναται» and Num 23:19 «לֹא אִישׁ אֵל וִיכַזֵּב ... הַהוּא אָמַר וְלֹא יַעֲשֶׂה».
+
+**Decision and reason.** Titus 1:2 is a place of U0713; the record stays in U0640. In the verse itself God's not lying is stated of his promise and of the hope that rests on it: the God who promised does not lie. That is the idea of U0713, God's faithfulness that makes his word and promises sure (2 Cor 1:18-20; 2 Tim 2:13), and the same joining of the promise to God's inability to lie is made in Heb 6:17-18 («ἐν οἷς ἀδύνατον ψεύσασθαι θεόν», of the promise confirmed by oath) and in Num 23:19, which comes first in the order of writing. U0640's idea is the truth made known and known, set against the lie and error of men; Titus 1:1 belongs there, and the record's subject, the knowledge of the truth and those who turn from it, rightly keeps it there. The two concepts meet in Titus 1:1-2, where the truth known and the God who does not lie stand side by side; that is recorded as the relation.
+
+**Change to the list.** No merge. Titus 1:2 is added as a place of U0713 under Includes (with Num 23:19 and Heb 6:17-18 named), and the record `Titus.concept.3` stays merged in U0640; the two units record each other as related through Titus 1:1-2. The open question in U0640 is recorded as decided.
+
+## 58. U0641 and U0371 (walking in the truth; light and darkness)
+
+**Question.** Whether walking in the truth (U0641) and walking in the light, within U0371 (Light and darkness), are one concept (U0641, g08.E64 a, referring to g08.E06, where the question is recorded).
+
+**Entries and records.** U0641 merges g08.E64 (`2John.P3.concept.02`, `3John.P3.concept.08`); U0371 merges g04.46 (`Isa.P3.CON25`), g08.E06 (`1John.P3.concept.5`) and g11.007 (`John.P3.concept.07`).
+
+**Options and support.**
+- One concept. The same author uses the same verb of conduct with each: «ἐὰν δὲ ἐν τῷ φωτὶ περιπατῶμεν» (1 John 1:7) and «περιπατοῦντας ἐν ἀληθείᾳ» (2 John 4; 3 John 3-4); and in 1 John 1:6 walking in darkness is not doing the truth, «ἐν τῷ σκότει περιπατῶμεν, ψευδόμεθα καὶ οὐ ποιοῦμεν τὴν ἀλήθειαν».
+- Two concepts. U0371 is the light of God set against darkness, from Isaiah's light through John's light of the world to 1 John's "God is light"; walking in the truth in 2 and 3 John is joined to the commandment from the Father and to love (2 John 4-6) and to the witness of the brothers (3 John 3), with no image of light.
+
+**Decision and reason.** Two concepts, related. The idea of U0371 is God's light and the darkness opposed to it, in which his people walk in the light as he is in the light; it is an idea of the image of light, which John develops from Isaiah's. Walking in the truth is the conduct ordered by the truth received, defined in 2 John by the commandment: «καθὼς ἐντολὴν ἐλάβομεν παρὰ τοῦ πατρός ... αὕτη ἐστὶν ἡ ἀγάπη, ἵνα περιπατῶμεν κατὰ τὰς ἐντολὰς αὐτοῦ» (2 John 4-6). 1 John 1:6-7 joins the two, setting the light beside doing the truth, and that is recorded as the relation; but the shared verb περιπατέω does not make one concept, and the letters that speak of walking in truth do not take up the light.
+
+**Change to the list.** No merge. Both units record each other as related, with 1 John 1:6-7 named as the place that joins them. The open question in U0641 (and its record in U0371) is recorded as decided.
 
