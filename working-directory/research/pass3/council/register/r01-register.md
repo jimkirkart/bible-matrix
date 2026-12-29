@@ -234,3 +234,51 @@ Exodus records gathered into earlier entries: Exod.P3.H06 (r01-009), Exod.P3.H08
 - **Books and records.** Exodus: Exod.P3.H16; Exod.34.27b.
 - **Positions.** The subject of «וַיִּכְתֹּב» is not named. (1) YHWH, as he said in 34:1, and as Deut 10:2, 4 say; (2) Moses, who was told in 34:27 to write "these words". The analyst leaves it open.
 - **What would settle it.** The Deuteronomy analyst's reading of Deut 10:1-4 (not handed on), or the council.
+
+---
+
+## Job
+
+Job records gathered into earlier entries: H-Job-01 (r01-016), H-Job-07 (r01-017).
+
+### r01-029. What the LORD's verdict on the friends covers (Job 42:7-8), and the friends' sentences cited in later Scripture
+
+- **Books and records.** Job: H-Job-02; Job.42.7a; Job.P3.sense.21; Job.P3.read.3 (Job 5:13 in 1 Cor 3:19); Job.P3.read.10 (13:7-10). 1 Corinthians (1 Cor 3:19).
+- **Positions.** The verdict «כִּי לֹא דִבַּרְתֶּם אֵלַי נְכוֹנָה כְּעַבְדִּי אִיּוֹב» judges the friends' speaking as a whole: they applied true sentences about God falsely to Job and showed partiality for God (13:7-10 «הַלְאֵל תְּדַבְּרוּ עַוְלָה ... הוֹכֵחַ יוֹכִיחַ אֶתְכֶם»). It does not make every sentence of theirs false: Paul cites Eliphaz's 5:13 with «γέγραπται» (1 Cor 3:19). «נְכוֹנָה» means what is firm and right; «אֵלַי» may be (1) "to me" (Job spoke to God, the friends about him) or (2) "of me".
+- **What would settle it.** A council judgement on how a sentence spoken by a speaker whom God rebukes is weighed when later Scripture cites it; a concept-level study of "speaking rightly of God".
+
+### r01-030. The sense of Job 42:6
+
+- **Books and records.** Job: H-Job-03; Job.42.1a; Job.P3.sense.19, Job.P3.sense.20; Job.P3.expr.20; Job.P3.corr.7. Gen 18:27; Job 30:19.
+- **Positions.** «עַל־כֵּן אֶמְאַס וְנִחַמְתִּי עַל־עָפָר וָאֵפֶר». «אֶמְאַס» has no stated object; Job withdraws (or rejects) his words. «נִחַמְתִּי עַל» may mean (1) "I repent" (am sorry), (2) "I am comforted concerning", or (3) "I change my mind about". Support named: the Niphal of «נחם» with «עַל» elsewhere (Exod 32:12, 14); the comfort of 2:11 and 42:11 (same root); the LORD names no sin of Job (42:7). «עָפָר וָאֵפֶר» occurs only here, in 30:19 and in Gen 18:27, and names the state of a mortal before God. Disputed; the analyst does not choose.
+- **What would settle it.** A word study of «נחם» (Niphal) with «עַל» across the canon, with the Greek («ἐφαύλισα ἐμαυτὸν καὶ ἐτάκην ἥγημαι δὲ ἐμαυτὸν γῆν καὶ σποδόν») weighed as evidence only.
+
+### r01-031. The witness, advocate and redeemer of Job (9:33; 16:19-21; 19:25-27; 33:23)
+
+- **Books and records.** Job: H-Job-04; Job.9.32a, Job.16.18a, Job.19.23a, Job.33.23a; Job.P3.title.11-14; Job.P3.sense.7-9; Job.P3.read.6 (1 Tim 2:5); concept "one who stands for man before God". See also r01-161 (the redeemer in Ruth).
+- **Positions.** Job lacks an arbiter (9:33), declares a witness in heaven (16:19 «גַּם־עַתָּה הִנֵּה־בַשָּׁמַיִם עֵדִי»), asks for one who would argue for a man with God (16:21), and knows that his redeemer lives and will stand at the last on the dust (19:25 «וַאֲנִי יָדַעְתִּי גֹּאֲלִי חָי»). The redeemer may be (1) God himself (God against God), (2) a heavenly figure (compare the messenger-mediator of 33:23), or (3) Job's hope set beyond what he can name. "After my skin ... from my flesh I shall see God" (19:26) may mean (a) in the body or (b) apart from it. The text does not settle either question.
+- **What would settle it.** The concept council, with later Scripture's disclosure (1 Tim 2:5, Job.P3.read.6) kept apart from what Job's first hearers could understand.
+
+### r01-032. The voice of Job 24:18-24 and 27:13-23
+
+- **Books and records.** Job: H-Job-05; Job.24.18a, Job.27.13a; Job.P3.struct.9; Job.S22, Job.S27.
+- **Positions.** These verses state the fate of the wicked in the friends' terms within Job's speeches. The third cycle is short (Bildad six verses, 25:1-6; Zophar none). The analyst reads the text as it stands, as Job's words (27:1 and 29:1 «וַיֹּסֶף אִיּוֹב שְׂאֵת מְשָׁלוֹ» mark Job's speeches), and names three ways Job may speak them: (1) quoting the friends, (2) conceding a truth, (3) stating what the wicked deserve. 27:13 «זֶה חֵלֶק־אָדָם רָשָׁע עִם־אֵל» echoes Zophar's 20:29. The analyst does not reassign the verses (a fourth view, which reassigns them to Bildad or Zophar, is implied by the record and is not adopted).
+- **What would settle it.** A council judgement on reading speeches that seem to contradict their speaker, without rearranging the text.
+
+### r01-033. Job 13:15: ketiv «לֹא» or qere «לוֹ»
+
+- **Books and records.** Job: H-Job-06; Job.13.13a; Job.P3.sense.12; Job.P3.read.5. See also r01-259 (Isa 63:9, the same ketiv and qere).
+- **Positions.** The edition prints the ketiv «הֵן יִקְטְלֵנִי לא אֲיַחֵל»: (1) "he will slay me; I have no hope" (or "I will not wait"); the qere «לוֹ» gives (2) "I will hope in him". The verse goes on «אַךְ־דְּרָכַי אֶל־פָּנָיו אוֹכִיחַ», and Job's intention to argue his case stands either way. The analyst records both; the synopsis does not rest on either.
+- **What would settle it.** A council rule for ketiv and qere where the sense differs (the same rule is needed at Isa 63:9, r01-259, and at the ketiv and qere of Ruth 4:5, r01-152; Josh 5:1, r01-109; Zeph 2:7, 9, r01-284).
+
+### r01-034. Behemoth and Leviathan, and the powers of the sea in Job
+
+- **Books and records.** Job: H-Job-08; Job.40.15a, Job.40.25a, Job.41.22a; Job.P3.ref.19-23; Job.P3.read.2; Job.P3.sense.26; concept "the sea, Leviathan and the powers God masters". Isa 27:1 (queued to Isaiah).
+- **Positions.** The LORD presents both as creatures he made («אֲשֶׁר־עָשִׂיתִי עִמָּךְ», 40:15; «הוּא רֵאשִׁית דַּרְכֵי־אֵל», 40:19), described as beasts. Leviathan is also "king over all the sons of pride" (41:26), and Rahab, «תַּנִּין» and the fleeing serpent («נָחָשׁ בָּרִיחַ», 26:13) stand elsewhere in the book for the sea's power (3:8; 7:12; 9:13; 26:12-13). Isa 27:1 names Leviathan the fleeing serpent. The analyst does not join Leviathan to the adversary of chapters 1-2, because the text does not.
+- **What would settle it.** A concept study of the powers God masters across the canon, with first hearers kept apart from later disclosure.
+
+### r01-035. The standing of Elihu's speeches (Job 32-37)
+
+- **Books and records.** Job: H-Job-09; Job.S33; Job.32.2b, Job.33.23a; Job.P3.struct.12; Job.P3.title.13.
+- **Positions.** (1) Rebuked: the LORD's opening question «מִי זֶה מַחְשִׁיךְ עֵצָה בְמִלִּין בְּלִי־דָעַת» (38:2) follows Elihu's speech directly. (2) Approved or anticipating the LORD: Elihu's words on discipline and God's storm anticipate the LORD's, and 38:2 echoes Elihu's own charge against Job (34:35 «אִיּוֹב לֹא־בְדַעַת יְדַבֵּר»; 35:16), so it may be addressed to Job. (3) Unjudged: the verdict names Eliphaz and "your two friends" (42:7) and not Elihu. The analyst holds that the text leaves his standing unjudged and does not decide.
+- **What would settle it.** A council judgement on how a speech left unjudged by the LORD is weighed in the concepts it supports.
