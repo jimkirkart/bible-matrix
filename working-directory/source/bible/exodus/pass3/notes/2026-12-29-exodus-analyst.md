@@ -412,3 +412,9 @@ I read the matrix's book, chapter and section synopses, its structure records an
 Records written: structure 20 (16 findings, 1 correction, 3 observations); expressions 35; titles 18; images 10; referents 26; readings 41.
 
 Things I decided not to record as images: the bush that burns and is not consumed (3.2-3) — the text records the sight and draws no meaning, so I supply none; the lampstand's tree form (25.31-36) — the text describes almonds, buds and branches but says nothing it stands for; the cherubim on the veil as an echo of Gen 3.24 — perceived, not shown by the wording. Each stays an observation in these notes.
+
+## Step 4: links
+
+I read both ends of all 217 outbound links of Exodus (176 within the book, 41 to Genesis). 181 hold as they stand. The 31 typed "formula" were each retyped by reading (completed); two of them also had the far verse wrong by one (8.5 for 8.6; 22.24 for 22.26). One was corrected (11.1a>L2, to Gen 12.17 and 12.20: plague and sending away). One was completed with a lower certainty (14.10a>L0: the people quote words not found in 5.21). Four were removed: 2.16a>L0 (a type-scene, now an observation, S21), 7.14a>L1 (a refrain already recorded as structure), 18.10b>L1 (a common form of blessing), 18.17b>L0 (two common words). I added 19 links found by reading, among them 20.11 and 31.17 to Gen 2.2-3; 3.12 to Gen 26.3 and 31.3 (אהיה עמך); 3.16 to Gen 50.24; 6.4 to Gen 17.8; 12.48 to Gen 17.10; 32.10 to Gen 12.2; 33.1 to Gen 50.24; 34.6-7 to 20.5-6; 40.34-35 to 24.15-16. The later books that take up Exodus 32 (1 Kgs 12.28; Neh 9.18; Ps 106) already link to it in their matrices, so I queued nothing on them.
+
+Direction to Genesis: the reference of facts gives both books the same years. I took Exodus as the later text because Exodus presents itself as the sequel (1.1-7; 13.19). Handed on as H01.
