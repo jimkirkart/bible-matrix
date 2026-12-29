@@ -1421,37 +1421,37 @@ Pass 3 concept council, last stage: writing the one list (brief `instructions/pa
 
 ### U0526. Complete and lacking nothing
 
-1. **Name.** Complete and lacking nothing (τέλειος καὶ ὁλόκληρος, Jas 1:4).
-2. **Description.** The wholeness God intends for man, the end of testing, given by God's perfect gift and perfect law and shown in deeds, in faith completed by works and in the man who does not stumble in speech (Jas 1:4, 17, 25; 2:22; 3:2).
-3. **Original terms.** τέλειος, teleios, "complete, perfect"; ὁλόκληρος, holoklēros, "entire"; ἐν μηδενὶ λειπόμενοι, en mēdeni leipomenoi, "lacking in nothing"; τελειόω, teleioō, "complete" (ἐτελειώθη, 2:22); τελέω, teleō, "fulfil" (2:8).
-4. **Includes and excludes.** Includes: the perfect gift from above (1:17), the perfect law (1:25), the man who lacks asking (1:4-5). Excludes: perfection reached by man's own effort apart from God's gift. τέλος in 5:11 is cognate and listed for connection only.
-5. **Belongs to.** None.
-6. **Contains.** None.
-7. **Books.** James.
-8. **Merged records.** Jas.P3.concept.2 (g07.E23).
-9. **Open disagreements.** None.
+1. **Name**: Complete and lacking nothing (τέλειος καὶ ὁλόκληρος, Jas 1:4).
+2. **Description**: The wholeness God intends for man, the end of testing, given by God's perfect gift and perfect law and shown in deeds, in faith completed by works and in the man who does not stumble in speech (Jas 1:4, 17, 25; 2:22; 3:2).
+3. **Original terms**: τέλειος, teleios, "complete, perfect"; ὁλόκληρος, holoklēros, "entire"; ἐν μηδενὶ λειπόμενοι, en mēdeni leipomenoi, "lacking in nothing"; τελειόω, teleioō, "complete" (ἐτελειώθη, 2:22); τελέω, teleō, "fulfil" (2:8).
+4. **Includes and excludes**: Includes: the perfect gift from above (1:17), the perfect law (1:25), the man who lacks asking (1:4-5). Excludes: perfection reached by man's own effort apart from God's gift. τέλος in 5:11 is cognate and listed for connection only.
+5. **Belongs to**: None.
+6. **Contains**: None.
+7. **Books**: James
+8. **Merged records**: Jas.P3.concept.2 (g07.E23).
+9. **Open disagreements**: None.
 
 ### U0527. The double-souled man
 
-1. **Name.** The double-souled man (ἀνὴρ δίψυχος, Jas 1:8).
-2. **Description.** The divided man, whose trust is split and who is unstable in all his ways, set against the God who gives simply, the wisdom without division and the single yes and no (Jas 1:5-8; 3:17; 4:8; 5:12).
-3. **Original terms.** δίψυχος, dipsychos, "double-souled"; διακρίνομαι, diakrinomai, "doubt, be divided"; ἀκατάστατος, akatastatos, "unstable"; ἀκαταστασία, akatastasia, "disorder"; ἀδιάκριτος, adiakritos, "undivided"; ἁπλῶς, haplōs, "simply, without reserve"; ἐκ τοῦ αὐτοῦ στόματος, ek tou autou stomatos, "from the same mouth".
-4. **Includes and excludes.** Includes: the doubter (1:6), the divided assembly (2:4), the restless tongue (3:8) and the one mouth that blesses and curses (3:10), the disorder of earthly wisdom (3:16), the heart to be purified (4:8). Excludes: honest questioning that seeks God. διακρίνομαι in 2:4 is listed in the sense of making distinctions.
-5. **Belongs to.** None.
-6. **Contains.** None.
-7. **Books.** James.
-8. **Merged records.** Jas.P3.concept.3 (g07.E24).
-9. **Open disagreements.** None.
+1. **Name**: The double-souled man (ἀνὴρ δίψυχος, Jas 1:8).
+2. **Description**: The divided man, whose trust is split and who is unstable in all his ways, set against the God who gives simply, the wisdom without division and the single yes and no (Jas 1:5-8; 3:17; 4:8; 5:12).
+3. **Original terms**: δίψυχος, dipsychos, "double-souled"; διακρίνομαι, diakrinomai, "doubt, be divided"; ἀκατάστατος, akatastatos, "unstable"; ἀκαταστασία, akatastasia, "disorder"; ἀδιάκριτος, adiakritos, "undivided"; ἁπλῶς, haplōs, "simply, without reserve"; ἐκ τοῦ αὐτοῦ στόματος, ek tou autou stomatos, "from the same mouth".
+4. **Includes and excludes**: Includes: the doubter (1:6), the divided assembly (2:4), the restless tongue (3:8) and the one mouth that blesses and curses (3:10), the disorder of earthly wisdom (3:16), the heart to be purified (4:8). Excludes: honest questioning that seeks God. διακρίνομαι in 2:4 is listed in the sense of making distinctions.
+5. **Belongs to**: None.
+6. **Contains**: None.
+7. **Books**: James
+8. **Merged records**: Jas.P3.concept.3 (g07.E24).
+9. **Open disagreements**: None.
 
 ### U0528. The poor to whom the kingdom is given
 
-1. **Name.** The poor to whom the kingdom is given: good news to the poor (εὐαγγελίσασθαι πτωχοῖς); the poor chosen by God (ὁ θεὸς ἐξελέξατο τοὺς πτωχούς).
-2. **Description.** God has chosen the poor of the world to be rich in faith and heirs of the kingdom, the good news is proclaimed to the poor, and the poor, maimed and blind are brought in, while the rich oppress and dishonour them (Jas 2:2-6; 5:4-6; Luke 4:18; 6:20; 7:22; 14:13, 21; 16:20-25).
-3. **Original terms.** πτωχός, ptōchos, "poor"; ὁ θεὸς ἐξελέξατο τοὺς πτωχούς, ho theos exelexato tous ptōchous, "God chose the poor"; κληρονόμους τῆς βασιλείας, klēronomous tēs basileias, "heirs of the kingdom"; εὐαγγελίσασθαι πτωχοῖς, euangelisasthai ptōchois, "to bring good news to the poor"; Μακάριοι οἱ πτωχοί, makarioi hoi ptōchoi, "blessed are the poor"; καταδυναστεύω, katadynasteuō, "oppress".
-4. **Includes and excludes.** Includes: the poor man dishonoured in the assembly, the rich who drag the brothers to court, the defrauded labourers and the righteous condemned (Jas 2:2-6; 5:4-6); the poor first among those to whom Jesus is sent and the climax of his answer to John (Luke 4:18; 7:22), the poor invited to the table (14:13, 21), Lazarus comforted (16:20-25), giving to the poor (18:22; 19:8), the poor widow (21:2-3). Excludes: poverty as merit or virtue in itself.
-5. **Belongs to.** Recorded by g07.E28: U0193 (g02.E095. YHWH brings low and raises up), for g07.E26 (The lowly exalted and the exalted brought low).
-6. **Contains.** Recorded by g07.E28: U0529 (g07.E29. The cry of the defrauded).
-7. **Books.** James, Luke.
-8. **Merged records.** Jas.P3.concept.9 (g07.E28); Luke.P3.concept.24 (g07.E28).
-9. **Open disagreements.**
+1. **Name**: The poor to whom the kingdom is given: good news to the poor (εὐαγγελίσασθαι πτωχοῖς); the poor chosen by God (ὁ θεὸς ἐξελέξατο τοὺς πτωχούς).
+2. **Description**: God has chosen the poor of the world to be rich in faith and heirs of the kingdom, the good news is proclaimed to the poor, and the poor, maimed and blind are brought in, while the rich oppress and dishonour them (Jas 2:2-6; 5:4-6; Luke 4:18; 6:20; 7:22; 14:13, 21; 16:20-25).
+3. **Original terms**: πτωχός, ptōchos, "poor"; ὁ θεὸς ἐξελέξατο τοὺς πτωχούς, ho theos exelexato tous ptōchous, "God chose the poor"; κληρονόμους τῆς βασιλείας, klēronomous tēs basileias, "heirs of the kingdom"; εὐαγγελίσασθαι πτωχοῖς, euangelisasthai ptōchois, "to preach the gospel to the poor" (Luke 4:18, KJV); Μακάριοι οἱ πτωχοί, makarioi hoi ptōchoi, "blessed are the poor"; καταδυναστεύω, katadynasteuō, "oppress".
+4. **Includes and excludes**: Includes: the poor man dishonoured in the assembly, the rich who drag the brothers to court, the defrauded labourers and the righteous condemned (Jas 2:2-6; 5:4-6); the poor first among those to whom Jesus is sent and the climax of his answer to John (Luke 4:18; 7:22), the poor invited to the table (14:13, 21), Lazarus comforted (16:20-25), giving to the poor (18:22; 19:8), the poor widow (21:2-3). Excludes: poverty as merit or virtue in itself.
+5. **Belongs to**: U0193 (g02.E095 YHWH brings low and raises up) [recorded: g07.E28].
+6. **Contains**: U0529 (g07.E29 The cry of the defrauded) [recorded: g07.E28].
+7. **Books**: James, Luke
+8. **Merged records**: Jas.P3.concept.9 (g07.E28); Luke.P3.concept.24 (g07.E28).
+9. **Open disagreements**:
    - g07's own open question: whether "good news to the poor" (Luke) and "the poor chosen by God" (James) are one concept. For: both state that the kingdom belongs to the poor (Jas 2:5 κληρονόμους τῆς βασιλείας; Luke 6:20 ὑμετέρα ἐστὶν ἡ βασιλεία τοῦ θεοῦ), and the James record names Luke 6:20, 24 as the same idea (handed on, H-Jas-05). Against: Luke's record centres on the proclamation to the poor in Isaiah's words (Isa 61:1), James's on God's choice and on the oppression of the poor by the rich. g07 merged them.
