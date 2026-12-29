@@ -1,6 +1,6 @@
 # Decisions of standing council member d06: one concept or two
 
-HEADER-TO-BE-WRITTEN
+Fifty-one questions are taken up: eighteen cross-unit pairs (Q1 to Q18) and thirty-three questions within the units U0343 to U0425 (Q19 to Q51). Sixteen are decided as one concept (Q17, Q20, Q21, Q23, Q24, Q27, Q29, Q31, Q33, Q34, Q35, Q36, Q40, Q42, Q44, Q45); of these, one is a merge of two units (Q17, U0582 with U0881), and the rest keep a unit or a pair of records undivided. Thirty-three are decided as two concepts, with the relation between them named (Q1 to Q16, Q18, Q19, Q22, Q25, Q26, Q28, Q30, Q32, Q37, Q38, Q41, Q43, Q47 to Q51). One is decided by dividing a unit (Q46, U0411, the atonement of altar and house going to U0074). One is kept open (Q39, U0380 and U0274).
 
 The questions are taken in the order of the share file: first the eighteen cross-unit pairs, group by group, then the questions found in the Open disagreements of the units U0343 to U0425. Passages were read in the compact texts of each book (`source/bible/<book>/pass3/prep/text.md`), in the original language, and in the order of writing of `facts/order-of-writing.json`. The members' support is in `joint/gNN-relations.jsonl` and is stated in the Open disagreements of the list, from which it is summarised here. A decision of "two concepts" changes no unit; where the reading supports a relation between the two, it is stated, but a placement is not made by these decisions unless it is stated under "Change to the list".
 
@@ -487,3 +487,135 @@ The questions are taken in the order of the share file: first the eighteen cross
 **Decision and reason.** One concept. Daniel's refrain is Habakkuk's sentence taken up: «כִּי עוֹד חָזוֹן לַמּוֹעֵד וְיָפֵחַ לַקֵּץ» (Hab 2:3) and «כִּי לְמוֹעֵד קֵץ» (Dan 8:19), «כִּי־עוֹד חָזוֹן לַיָּמִים» (10:14), «כִּי־עוֹד קֵץ לַמּוֹעֵד» (11:27), «כִּי־עוֹד לַמּוֹעֵד» (11:35). The vision written and fixed to its time in Habakkuk (2:2-3) is in Daniel the vision for the time of the end, sealed until then (8:17; 12:4, 9). The difference the record names, a vision fixed to its time against the end set for history, is the later book developing the earlier book's idea, which is the mark of one concept.
 
 **Change to the list.** None.
+
+### Q41. U0387 and U0268 (Zeph 1:7)
+
+**Question.** Is Zephaniah's «הַס מִפְּנֵי אֲדֹנָי יְהוִה» (Zeph 1:7), which falls within the day of YHWH (U0268), the same idea as YHWH in his holy temple, silence before him (U0387, Habakkuk), as the g04 member's question asks?
+
+**Entries and records.** U0387 merges Hab.P3.concept.17 (g04.62); U0268 merges nine records, among them Zeph.P3.concept.1 (g04.47). Passages read: Hab 2:20; Zeph 1:7; Zech 2:17.
+
+**Options and support.** One: the same call to silence before the Lord. Two: no record merges them; Zeph 1:7 is part of the day of YHWH; g04 records them as related.
+
+**Decision and reason.** At Zeph 1:7 the idea is the same, and the two concepts remain two. The same cry stands in three prophets, each time because YHWH is present or about to act: «וַיהוָה בְּהֵיכַל קָדְשׁוֹ הַס מִפָּנָיו כָּל־הָאָרֶץ» (Hab 2:20), «הַס מִפְּנֵי אֲדֹנָי יְהוִה כִּי קָרוֹב יוֹם יְהוָה» (Zeph 1:7), «הַס כָּל־בָּשָׂר מִפְּנֵי יְהוָה כִּי נֵעוֹר מִמְּעוֹן קָדְשׁוֹ» (Zech 2:17). That is a returning idea, the silence of all before YHWH who comes from his holy dwelling, and Zeph 1:7 is one of its places. But the day of YHWH is a far wider idea, of which the call to silence is one statement in Zephaniah; U0268 is not the same concept as U0387. One passage serves both.
+
+**Change to the list.** None to the units. Zeph 1:7, and Zech 2:17, are to be named among the places of U0387 (for its concept study), while Zeph 1:7 stays in U0268.
+
+### Q42. U0398: whether humbling with the evil deferred (Kings) and humbling with forgiving and healing (Chronicles) are one concept
+
+**Question.** The writer noted that G05-003 excludes the cancelling of the sentence ("the evil is deferred, not removed", 1 Kgs 21:29; 2 Kgs 23:26), while g06.08 includes forgiving and healing (2 Chr 7:14; 33:12-13). The members agreed one idea. Is the unit one concept?
+
+**Entries and records.** 1Kgs.P3.concept.23, 2Kgs.P3.concept.21 (G05-003); 2Chr.P3.concept.02 (g06.08). Passages read: 1 Kgs 21:29; 2 Kgs 22:19-20; 23:26; 2 Chr 7:14; 12:6-7, 12; 32:26; 33:12-13; 34:27-28.
+
+**Options and support.** One: the same verb (כנע) and the same act of humbling before YHWH (both members). Two: the answers differ, deferral in Kings and forgiveness and healing in Chronicles.
+
+**Decision and reason.** One concept; the unit is not divided. The difference does not lie between the books but between the cases, and both books show it. Chronicles keeps the deferral that Kings records: Josiah's answer is given in the same words in both books (2 Kgs 22:19-20; 2 Chr 34:27-28), Hezekiah's humbling holds the wrath back «בִּימֵי יְחִזְקִיָּהוּ» (2 Chr 32:26), and Rehoboam's people are spared from destruction but made servants (2 Chr 12:7-8, 12). Chronicles adds cases of a fuller answer (7:14; 33:12-13). The act is one, «וַיִּכָּנַע ... מִלִּפְנֵי», and YHWH's answer is measured case by case; that is one concept whose answer the concept study is to record in each passage.
+
+**Change to the list.** None.
+
+### Q43. U0403 and U0281
+
+**Question.** Is inquiring of YHWH or of other gods (U0403, 2 Kings) one concept with seeking YHWH and forsaking him (U0281, Chronicles), or two? g06 wrote that "whether the one inquiry and the whole turning to YHWH are one concept with forms, or two concepts, is a judgement on how far דרשׁ reaches in Chronicles".
+
+**Entries and records.** U0403 merges 2Kgs.P3.concept.04 (G05-011); U0281 merges records of Chronicles and others (g06.01 among them). Passages read: 2 Kgs 1:3, 16; 22:13; 1 Chr 10:13-14; 28:9; 2 Chr 15:2, 12-13; 18:4.
+
+**Options and support.** Two, related (g05): the same verb with YHWH, but seeking in Chronicles is the whole turning of life to YHWH, inquiring in Kings the asking of a word of a god through his prophet. Two, U0403 narrower (g06): g06.01 has the same verb for the same act (2 Chr 34:21, the parallel of 2 Kgs 22:13) and names inquiring of other gods as its condemned opposite (2 Chr 25:15, 20; 1 Chr 10:13).
+
+**Decision and reason.** Two concepts, U0403 the narrower. Chronicles itself joins the single inquiry to the whole seeking: Saul died for his unfaithfulness «וְגַם־לִשְׁאוֹל בָּאוֹב לִדְרוֹשׁ וְלֹא־דָרַשׁ בַּיהוָה» (1 Chr 10:13-14), so that inquiring of a medium is the opposite of seeking YHWH and is judged as forsaking him; and the same book uses the verb both for asking YHWH's word before battle (2 Chr 18:4) and for the covenant to seek him with all the heart (15:12-13). Kings' contrast, «הַמִבְּלִי אֵין־אֱלֹהִים בְּיִשְׂרָאֵל לִדְרֹשׁ בִּדְבָרוֹ» (2 Kgs 1:16), with death for the inquirer, has the same shape as 1 Chr 10:13-14. Inquiry is therefore one form of seeking, as Chronicles shows; but U0281 holds much that is not inquiry (seeking with the whole heart, finding, forsaking, 1 Chr 28:9; 2 Chr 15:2), so the two are not the same concept.
+
+**Change to the list.** None to the units. The relation of U0403 beneath U0281 is supported by this reading.
+
+### Q44. U0408: whether Jeremiah's new covenant and Ezekiel's everlasting covenant are one concept
+
+**Question.** The g05 member asks the council to confirm that one concept is meant: Jeremiah calls the covenant new, not like the one made at the exodus (Jer 31:32), while Ezekiel has YHWH remember the covenant of Jerusalem's youth and establish an everlasting one (Ezek 16:60).
+
+**Entries and records.** Jer.P3.concept.04, Ezek.concept.20 (G05-020). Passages read: Jer 31:31-33; 32:39-40; 50:5; Ezek 16:60; 37:26; Heb 13:20.
+
+**Options and support.** One: the g05 member finds no contradiction in the text. Two: "new, not like" against "remember and establish".
+
+**Decision and reason.** One concept. Jeremiah himself names the covenant to come both new (31:31) and everlasting, «וְכָרַתִּי לָהֶם בְּרִית עוֹלָם ... וְאֶת־יִרְאָתִי אֶתֵּן בִּלְבָבָם» (32:40; 50:5), with the inward gift that makes it unlike the broken one (31:33; 32:39-40); Ezekiel's «בְּרִית עוֹלָם» (16:60; 37:26) is given with the same inward gift (36:26-27) and the same formula (37:27). Ezekiel's "I will remember my covenant with you in the days of your youth" grounds the new act in YHWH's faithfulness to his first bond; it does not make the covenant the old one, since Ezekiel too says the people broke that one (16:59). Hebrews joins the two names, the new covenant (8:8) and «διαθήκης αἰωνίου» (13:20).
+
+**Change to the list.** None.
+
+### Q45. U0408: whether the concept is the new covenant or the covenant, first and new, together
+
+**Question.** The writer left open whether the concept of U0408 is the new covenant (G05-020, g09 64) or the covenant first and new together (g08.E118), and the g05 member judged G05-020 narrower than g08.E118.
+
+**Entries and records.** Jer.P3.concept.04, Ezek.concept.20 (G05-020); Heb.P3.C.009 (g08.E118); 2Cor.CO4 (g09 64). Passages read: Jer 31:31-32; Heb 8:6-9, 13; 9:15, 18-20; 2 Cor 3:6, 14.
+
+**Options and support.** The new covenant (G05-020, g09 64): the first covenant is held only as that against which the new is set. The covenant first and new together (g08.E118): Hebrews holds the first covenant itself, inaugurated with blood (Heb 9:18-20, Exod 24:8), not kept and made old (8:9, 13); g08 judged G05-020 and g08.E118 the same idea.
+
+**Decision and reason.** The concept is the new covenant; the unit stays one, and g08.E118's record stays in it. Every text in the unit defines the new covenant against the first: Jeremiah's «לֹא כַבְּרִית אֲשֶׁר כָּרַתִּי אֶת־אֲבוֹתָם» (31:32), which Hebrews quotes (8:9) and from which it reasons «ἐν τῷ λέγειν Καινὴν πεπαλαίωκεν τὴν πρώτην» (8:13); Paul's ministers of a new covenant against the reading of the old (2 Cor 3:6, 14). The first covenant is in these passages as the term of the contrast. Where Hebrews speaks of the first covenant in itself, its blood and its inauguration (9:18-20), it speaks of the covenant made at Sinai, which is the idea of U0013 (g01-025 in it). So the first covenant as such belongs to U0013, and the new covenant set against it is U0408.
+
+**Change to the list.** U0408 keeps its records and its name. Its Description should state the new and everlasting covenant set against the first covenant broken at the exodus, and its Includes should name Heb 9:18-20 only as the first covenant against which the new is set. Of the two opposite relations with U0013, the relation of U0408 beneath U0013 (agreed: G05-020 narrower than g04.45) stands; the relation that would place U0013 beneath U0408 (g08.E118 broader than g02.E014) is not supported, since it rests on reading the unit as the covenant first and new.
+
+### Q46. U0411: whether YHWH's cleansing of his people and the atonement of altar and house are one concept
+
+**Question.** The g05 member's doubt: g06.51 does not hold the atonement of altar and house (Ezek 43; 45); U0074 and g06.51 each meet one half of G05-023, and the council may divide G05-023. The writer left open whether the atonement of altar and house belongs to the concept.
+
+**Entries and records.** Ezek.concept.38 (G05-023); Zech.P3.concept.10 (g06.51). Passages read: Ezek 16:63; 36:25, 29, 33; 37:23; 43:20, 26; 45:17, 20; Zech 3:4, 9; 13:1-2; Lev 16:30.
+
+**Options and support.** One: G05-023 joins them (atonement that cleanses, Ezek 43:26 «יְכַפְּרוּ אֶת־הַמִּזְבֵּחַ וְטִהֲרוּ אֹתוֹ»). Divide: the cleansing half is shown alike at both ends (Ezek 36:25; 37:23; Zech 13:1-2), while the atonement of altar and house is the atonement of the sanctuary in the words of Leviticus and Exodus (Lev 16:16, 20; Exod 29:37), which is U0074's idea (g05's own note).
+
+**Decision and reason.** The unit holds two ideas, and the atonement of altar and house is not the idea of the unit. YHWH's own act on his people is one idea at both ends: «וְזָרַקְתִּי עֲלֵיכֶם מַיִם טְהוֹרִים ... אֲטַהֵר אֶתְכֶם» (Ezek 36:25), «וְטִהַרְתִּי אוֹתָם» (37:23), «בְּיוֹם טַהֲרִי אֶתְכֶם מִכֹּל עֲוֺנוֹתֵיכֶם» (36:33), «בְּכַפְּרִי־לָךְ לְכָל־אֲשֶׁר עָשִׂית» (16:63), the fountain «לְחַטַּאת וּלְנִדָּה» (Zech 13:1), the iniquity taken away and removed in one day (Zech 3:4, 9). The atonement of the altar and the house in Ezekiel's vision is another thing: an act of the priests and the prince, by the blood of the purification offering on the altar's horns, for seven days and on set days (Ezek 43:20, 26; 45:17, 20), in the words of the sanctuary's atonement in Leviticus. The agent, the object and the means differ, and nothing in Ezek 43-45 says that it is YHWH's cleansing of his people from their idols. That part of the record speaks of the atonement of U0074.
+
+**Change to the list.** U0411 is divided in this way: it keeps both records, Ezek.concept.38 and Zech.P3.concept.10, and its idea, named "YHWH cleanses his people from sin and impurity, and atones for them («אֲטַהֵר אֶתְכֶם»; «מָקוֹר נִפְתָּח ... לְחַטַּאת וּלְנִדָּה»)", with Ezek 16:63; 36:25, 29, 33; 37:23; Zech 3:4, 9; 13:1-2. The atonement of altar and house (Ezek 43:18-27; 45:17-20) leaves U0411 and is named under U0074 (Atonement), with Ezek.concept.38 listed in U0074's Merged records as a record that also speaks of it, as the list already does for records named in two units. This division is subject to the decision on the pair U0074 and U0411, which is held in another share (one-or-two.json), and is to be read with it.
+
+### Q47. U0411 and U0486
+
+**Question.** Is Malachi's refining and purification (U0486, g06.68) the same idea as the removal of iniquity and cleansing from sin (g06.51, in U0411), as the g06 member's question asks?
+
+**Entries and records.** U0486 merges Mal.concept.12 (g06.68) and is placed beneath U0485 (The Lord's coming to his temple). U0411 merges Ezek.concept.38 (G05-023) and Zech.P3.concept.10 (g06.51). Passages read: Mal 3:2-3; Zech 3:4; 13:1, 9; Ezek 36:25.
+
+**Options and support.** One: in both YHWH himself makes clean, and in both the priesthood is cleansed (Zech 3:4; Mal 3:3 «וְטִהַר אֶת־בְּנֵי־לֵוִי»). Two: Zechariah speaks of iniquity removed and a fountain for sin and impurity, Malachi of metal refined by fire and cloth washed with lye so that the offering becomes acceptable; the g06 member kept them apart.
+
+**Decision and reason.** Two concepts, which are related. The verb טהר with YHWH its subject is shared, and in both the priesthood is made fit to serve. But Malachi's purification is the work of the day of the Lord's coming, which none can endure, by fire and lye, refining and sorting (Mal 3:2-3), so that the sons of Levi bring offerings in righteousness; it belongs with judgement. Zechariah's cleansing is a gift: a fountain opened, filthy garments taken off and iniquity passed away (Zech 3:4; 13:1). Zechariah does have refining by fire (13:9), but for the third left in the land, not in the passages of the cleansing. The images and the settings differ, and neither text takes up the other in its wording.
+
+**Change to the list.** None to the units. The relation is to be recorded as related, at Mal 3:3 with Zech 3:4.
+
+### Q48. U0412: whether the David strand of the pledge by the order of creation is the covenant with David (U0025)
+
+**Question.** g05 wrote that "a reviewer may judge the David half the same idea" as g01-026, and g01 wrote that "the strand on David is the same idea as g01-026". Should U0412 be divided, its David strand going to U0025?
+
+**Entries and records.** U0412 merges Jer.P3.concept.25 (G05-025); U0025 merges Ps.P3.CON04 (g01-026), 2Sam.concept.1 (g02.E108), 1Kgs.P3.concept.02 (G05-056), 1Chr.concept.5 (g06.31). Passages read: Jer 31:35-37; 33:17, 20-22, 25-26; Ps 89:30, 36-38.
+
+**Options and support.** Divide: the David strand is the covenant with David (Jer 33:21 «גַּם־בְּרִיתִי תֻפַר אֶת־דָּוִד עַבְדִּי»). Keep one: G05-025's idea is the pledge by the order of creation, for Israel and the Levites as well as David; both members judged the pair related but distinct.
+
+**Decision and reason.** Not divided; two concepts, which overlap. Jeremiah develops one form, in two passages and for three objects: if the ordinances of sun, moon and stars depart, or the covenant of day and night is broken, then Israel's seed will cease (31:35-37), and the covenant with David and with the Levites will be broken (33:20-22, 25-26). The form is the idea of U0412, and it is one across the three objects. The David strand names the covenant with David, and so lies also within U0025; and Ps 89 makes the same pledge for David's seed and throne, «כַשֶּׁמֶשׁ נֶגְדִּי כְּיָרֵחַ יִכּוֹן עוֹלָם» (89:37-38; 89:30). That is an overlap of two concepts at the David strand, not a second idea inside U0412: to divide the unit would separate what Jeremiah states in one form.
+
+**Change to the list.** None to the units. The relation is to be recorded as overlapping at Jer 33:20-21, 25-26 with Ps 89:30, 37-38; Ps 89:37-38 is to be named among the places of U0412's idea (for its concept study).
+
+### Q49. U0413 and U0128
+
+**Question.** Is Malachi's treasured possession (U0128, g06.16 in it) the same idea as the covenant formula, "they shall be my people, and I will be their God" (U0413, g06.50 in it), as the question named in U0413's Open disagreements asks?
+
+**Entries and records.** U0413 merges Ezek.concept.19 (G05-027) and Zech.P3.concept.9 (g06.50); U0128 merges Deut.concept.6 (g02.E004), Mal.concept.18 (g06.16) and Titus.concept.9 (g12.E40). Passages read: Exod 19:5; Mal 3:17; Zech 13:9; Ezek 37:27; Jer 31:33.
+
+**Options and support.** One: Mal 3:17 «וְהָיוּ לִי» is the first half of the formula's wording. Two: the formula is the paired exchange; the treasured possession is God's choice of a people as his own treasure among the peoples; the g06 member kept them apart.
+
+**Decision and reason.** Two concepts, which are related. The covenant formula is a fixed two-part exchange, YHWH's "you shall be my people" with "I will be your God", and in Zechariah the people's answering «יְהוָה אֱלֹהָי» (Zech 13:9; Jer 31:33; Ezek 37:27). The treasured possession is a different statement: «וִהְיִיתֶם לִי סְגֻלָּה מִכָּל־הָעַמִּים» (Exod 19:5), and in Malachi «וְהָיוּ לִי ... לַיּוֹם אֲשֶׁר אֲנִי עֹשֶׂה סְגֻלָּה» (Mal 3:17), the people as YHWH's own treasure, set apart from all peoples, and in Malachi those who fear him on his day. The words «וְהָיוּ לִי» are shared, but the second half of the formula is not there, and the idea of treasure and choice is not in the formula.
+
+**Change to the list.** None.
+
+### Q50. U0418 and U0522
+
+**Question.** Is YHWH's steadfast love that does not end (U0418, Jeremiah and Lamentations) the same idea as the mercy of God, and mercy shown (U0522, Nehemiah and Luke)? g05 wrote that the match of Neh 9:31 and Lam 3:22 is "close enough for the council to join them".
+
+**Entries and records.** U0418 merges Jer.P3.concept.10 and Lam.P3.CON06 (G05-042); U0522 merges the Nehemiah and Luke records of g07.E12. Passages read: Lam 3:22, 31-32; Jer 33:11; Neh 9:17, 31; 13:22.
+
+**Options and support.** One (g05's note; g07 judged g07.E12 broader): Neh 9:31 «וּבְרַחֲמֶיךָ הָרַבִּים לֹא־עֲשִׂיתָם כָּלָה וְלֹא עֲזַבְתָּם» is the thought of Lam 3:22. Two (g05's judgement): g07.E12 is mercy (raḥamim, ἔλεος), received and shown, in Nehemiah and Luke, while G05-042 is ḥesed, and compassion is its narrower G05-043.
+
+**Decision and reason.** Two concepts, which overlap. Lam 3:22 and Neh 9:31 say one thing in nearly one form: YHWH's ḥesed and his compassion are why his people were not made an end of («כִּי לֹא־תָמְנוּ ... כִּי לֹא־כָלוּ רַחֲמָיו»; «לֹא־עֲשִׂיתָם כָּלָה»). At that point the two entries meet. But U0418's idea is ḥesed that does not end, praised «כִּי־לְעוֹלָם חַסְדּוֹ» (Jer 33:11) and new every morning (Lam 3:22-23); U0522's idea is mercy as God's and as shown by men, in Luke as well as Nehemiah (the neighbour who showed mercy, Luke 10:37), which U0418 does not hold. Lamentations joins ḥesed and raḥamim (3:22, 32), and Nehemiah names both (9:17, 31); the overlap is real, but neither entry is the other.
+
+**Change to the list.** None to the units. The relation is to be recorded as overlapping at Lam 3:22 with Neh 9:31.
+
+### Q51. U0423 and U0025
+
+**Question.** Is YHWH's anointed and the fall of the kingdom (U0423, Lamentations) the same idea as the lament half of the covenant with David (U0025, g01-026 in it)? g05 wrote: "the lament half of g01-026 could be judged the same idea as own".
+
+**Entries and records.** U0423 merges Lam.P3.CON13 (G05-058). Passages read: Lam 2:2; 4:20; 5:16; Ps 89:39-40.
+
+**Options and support.** One (g05's doubt): both have the anointed's crown and kingdom profaned to the ground, «הִגִּיעַ לָאָרֶץ חִלֵּל מַמְלָכָה» (Lam 2:2) and «חִלַּלְתָּ לָאָרֶץ נִזְרוֹ» (Ps 89:40). Two (g05's judgement): Lamentations does not name the covenant with David; g01-026 sets the fall against the sworn covenant.
+
+**Decision and reason.** Two concepts, which overlap. The lament over the anointed king fallen is one idea at both ends, in the same verb and phrase (חלל with לָאָרֶץ, Lam 2:2; Ps 89:40), with the anointed taken (Lam 4:20 «מְשִׁיחַ יְהוָה נִלְכַּד») the crown fallen (Lam 5:16; Ps 89:40) and the throne cast to the ground (Ps 89:45). But U0025's idea is the sworn promise of seed, house and throne, and the lament of Ps 89:39-52 is set against that oath («נֵאַרְתָּה בְּרִית עַבְדֶּךָ», 89:40); Lamentations does not name the covenant, and its lament is joined to the people's sin (5:16 «כִּי חָטָאנוּ»). So U0423 is not the covenant concept, and the covenant concept is not the lament; they meet in the lament of Ps 89, which belongs to both.
+
+**Change to the list.** None to the units. The relation is to be recorded as overlapping at Lam 2:2; 4:20; 5:16 with Ps 89:39-46, and Ps 89:39-46 is to be named among the places of U0423's idea (for its concept study). The placement of U0423 beneath U0025, now tagged disputed, is not supported as containment.
