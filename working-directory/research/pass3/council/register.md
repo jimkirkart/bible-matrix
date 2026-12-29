@@ -506,3 +506,946 @@ Each member then judged, for each entry of its own part, the entries of the othe
 
 ---
 
+# Entries that contain others
+
+Each entry below was judged by at least one member to contain the entries named under it: the contained entry's question falls wholly within the containing entry's question, as a part or a particular case. The contained entries are not merged into their container. Each stands as written in its part, or in the joined entry named, and the container holds the general question of which it is a case; a ruling on the container bears on each entry it contains. "Both members" means the two members whose parts hold the pair. Where only one member judged the containment, or the members judged the pair differently, each judgement is given, and the pair is not joined.
+
+### Matters of rule
+
+**R03-A02. Links between books whose order of writing the reference of facts leaves open: the general rule** (stands as written). Contains:
+- R02-002 (the direction of links between Old Testament books whose order of writing overlaps): both members. R03-A02 states the rule for both testaments and names the Old Testament records of R02-002 as the same question; its own positions are drawn from the New Testament.
+- R02-003 (the direction of links between New Testament books whose order of writing overlaps): both members. R03-A02 gathers largely the same New Testament records with the same options, and names the Old Testament records as well.
+- R02-193 (the order of the letters of John, and their relation to John's Gospel and Revelation): both members. R02-193 is the rule applied to the Johannine writings, with its own request for one convention for links stored in both directions.
+- r01-017 (the direction of links among the books of Moses, Job and Joshua): both members. r01-017 adds the proposal that narrative order decides direction within one writer and period.
+- r01-131 (the direction of links between 1 Samuel and the books that overlap it): both members.
+- r01-153 (the direction of relations between Ruth and the books that overlap it): both members.
+- r01-234 (the direction of links among the prophets whose dates overlap): both members. r01-234 sets out the pairs one by one.
+- r01-054 (joined at J-03): judged differently. r01 judged it contained, as the particular case of the undated psalms under a rule that names the Old Testament records as the same question. r03 judged the pair "related but distinct": r01-054's own question is whether a heading or content dates a psalm, and it asks for psalm-by-psalm facts in the reference; R03-A02 does not gather the Psalms records.
+
+**R02-002. The direction of links between Old Testament books whose order of writing overlaps** (stands as written; itself contained in R03-A02). Contains:
+- r01-017 (the books of Moses, Job and Joshua): both members.
+- r01-054 (joined at J-03; the undated psalms and the books they overlap): both members. R02-002 names the Psalms records and refers the Psalms to R02-018.
+- r01-114 (the parallels between Joshua and Judges, and Joshua 21 and 1 Chronicles 6): both members. r01-114 has its own positions on Josh 19:47 and Judg 18.
+- r01-131 (1 Samuel and the books that overlap it): both members.
+- r01-153 (Ruth and the books that overlap it): both members.
+- r01-174 (the Song and Proverbs, and Proverbs with the undated Psalms 104 and 111): both members.
+- r01-196 (Obadiah and Amos on Edom): both members.
+- r01-234 (the prophets whose dates overlap): both members. r01-234 itself says that R02-002 enters the general rule.
+- r01-039 (Psalm 18 and 2 Samuel 22: direction and differences): judged differently. r01 judged it contained: R02-002 gathers Ps.P3.H05 and 2Sam.ho.2, and r01-039's question of direction falls within it. r02 judged the pair "related but distinct": r01-039's matter is also which form of the one song is earlier and how the differences are recorded, which R02-002 does not reach.
+
+**R02-003. The direction of links between New Testament books whose order of writing overlaps** (stands as written; itself contained in R03-A02). Contains:
+- R03-A04 (links between the letters of one sending: Ephesians, Colossians, Philemon, with Philippians and 1 Peter): both members.
+- R03-A05 (the letters to Timothy and Titus: their order among themselves, and against Acts, Matthew and 1 Peter): both members. r02 adds that R03-A05's point on earlier events touches R02-004.
+- R03-A03 (the relative order of Romans, 1-2 Corinthians, Galatians and Philippians, and the place of writing of Philippians): judged differently. r03 judged it contained: the relative order is a particular case of R02-003's question, which names Rom.P3.handed.10, Phil.P3.H.003 and Gal.P3.H010; but r03 notes that the place of writing of Philippians is not treated in R02-003. r02 judged the pair "related but distinct": R03-A03 asks for a fixed order and a place of writing, while R02-003 asks how relations are recorded where no order is given.
+- R03-016 (joined at J-39; the order of 2 Peter and Jude): judged by r02 only, as one overlapping pair of the New Testament whose Jude end is R02-222. r03 wrote no judgement of the pair.
+
+**R02-004. Whether a link points by the time the words were spoken or by the time the book was written** (stands as written). Contains:
+- R03-A08 (letters and the words of Jesus recorded in Gospels written later or in overlapping years): both members. R03-A08 is the New Testament part of R02-004's matter, with the same records; R02-004 adds the Old Testament speeches and oracles reported in later books.
+- r01-165 (links to an earlier speech reported in a later book: Eccl 7:20 and 1 Kgs 8:46; Joel and 1 Kgs 8:37): both members. r01-165 adds the point of two sayings of one speaker reported by two books.
+
+**R03-A08. Letters and the words of Jesus recorded in Gospels written later or in overlapping years** (stands as written; itself contained in R02-004). Contains:
+- R02-169 (Luke 22:19-20 and 1 Corinthians 11:23-25): both members. R02-169 is one of the pairs R03-A08 gathers; its textual question is pointed to R02-177.
+
+**R03-A06. Parallel accounts: accounts of the same event or saying in the Gospels, Acts and the letters** (stands as written). Contains:
+- R02-019 (parallel accounts among the Gospels): both members. R03-A06 holds the same question with the same records for the Gospels, and extends it to Acts and the letters (2 Corinthians and Acts, 2 Peter and the transfiguration, 1 Tim 6:13).
+
+**R03-A07. Links that point from the earlier text to the later, and duplicates awaiting removal at the far end** (stands as written). Contains:
+- r01-121 and R02-005 (joined at J-04): both members, for each. Wrong-direction links, the whole question of J-04, are one part of R03-A07, which also holds duplicates awaiting removal and records resting on a formula or a name only.
+
+**R03-A11. Names of the kinds of link** (stands as written). Contains:
+- R02-192 (the kind of the link from 1 Pet 2:24 to Isa 53:5): both members. R03-A11 names H-1Pet-12 among its particular disputes of kind.
+- r01-156 (names of the kinds of link for the laws taken up in Ruth): both members.
+- R02-007 (the names of the kinds of link): judged differently, and not joined (see "Pairs judged differently"). r02 judged that R03-A11 contains R02-007; r03 judged the pair "same matter".
+
+**R02-007. The names of the kinds of link** (stands as written). Contains:
+- r01-156 (names of the kinds of link for the laws taken up in Ruth): both members.
+- r01-204 (the name of the kind for Joel 3:5 → Obad 17): both members. Its direction also rests on r01-194.
+
+**R03-A13. Composite citations, and citations of Scripture that name no passage or whose wording no text has** (stands as written). Contains:
+- R02-011 (citations whose source no extant text gives): judged differently. r02 judged it contained: R03-A13 asks how a citation is recorded where no passage is named or no extant text has the words, which is R02-011's question, and adds composite citations. r03 judged the pair "related but distinct": the two overlap in part, R02-011 naming as related two records (Eph.P3.HO010 and 1Cor.P3.H14) that R03-A13 holds; the rule for citations of unknown wording is common to both.
+
+**R02-011. Citations whose source no extant text gives** (stands as written). Contains, as judged by r02 only:
+- r01-061 (the source of YHWH's saying quoted by Moses in Lev 10:3): r02 judged it an instance of R02-011's matter (R02-011 names H-Lev-02). r01 judged the pair "related but distinct": R02-011 names H-Lev-02 only as a related matter "with its own source", which it does not gather; a rule given for R02-011 would bear on r01-061, but its passage and candidates (Exod 19:22; 29:43-44) are its own.
+- r01-102 (which earlier word Deut 17:16 quotes): r02 judged it an instance (Deut.ho.20 is named in R02-011). r01 judged the pair "related but distinct", for the same reason; its candidates are Exod 14:13 and Num 14:3-4.
+
+**R02-012. Labels for speakers, unnamed authors, authorial plurals and the form of a book** (stands as written). Contains:
+- R03-A19 (the project's speaker-class labels): both members. R03-A19 is the speaker-class part; R02-012 also covers authorial plurals and the form field.
+- r01-086 (the speaker class "prophet" for Balaam): both members.
+
+**R03-A19. The project's speaker-class labels** (stands as written; itself contained in R02-012). Contains:
+- r01-086 (the speaker class "prophet" for Balaam): both members.
+
+**R02-013. Defects in the prepared texts and in the word index** (stands as written). Contains:
+- r01-162 (English glosses in the prepared texts that have no word of the edition under them, Eccl 9:2): both members. R02-013 gathers its two records (H-Eccl-02, H-Esth-07) and adds a defect of the word index at Jude 5 and 10.
+
+**R03-A14. Writings outside the canon that share wording with the New Testament** (stands as written). Contains:
+- R02-015 (how the matrix records a New Testament quotation of a non-canonical writing): both members. R03-A14 holds Jude's request (H-Jude-11), the whole of R02-015, and also the wording shared with the Apocrypha in Ephesians and Matthew.
+
+**R03-A16. Passages that the edition omits or prints in double brackets** (stands as written). Contains:
+- R02-177 (passages of Luke whose attestation is in question): both members. R03-A16 names Luke.P3.H-11 beside John 7:53-8:11, Mark 16:9-20 and the verses Acts omits.
+
+**R03-A18. Passage boundaries and passage identifiers** (stands as written). Contains:
+- r01-289 (a changed boundary and the passage identifiers Zeph.3.1a and Zeph.3.5a): both members.
+
+### Matters of particular passages
+
+**R02-018. The order of writing of individual psalms** (joined at J-03). Contains:
+- r01-053 (Psalms 96, 105 and 106 in 1 Chronicles 16, and the other psalms in Chronicles): both members. r01-053 is R02-018's position 3.
+
+**R02-088. Differences of names and numbers between 1 Chronicles and its parallels** (stands as written). Contains:
+- r01-055 (the heading of Ps 60, 2 Sam 8:13 and 1 Chr 18:12): both members.
+- r01-136 (who killed Goliath: 1 Sam 17, 2 Sam 21:19, 1 Chr 20:5): both members.
+R02-088 asks one rule for recording such differences.
+
+**R03-006. κύριος where the text does not say whether God or the Lord Jesus is meant** (stands as written). Contains, each judged so by both members, as the same question at one book's places:
+- R02-164 (who "the Lord" is in James where the text does not name him).
+- R02-190 (the referent of κύριος in 1 Pet 2:13).
+- R02-223 (who κύριος is in Jude 9 and 14).
+- R02-257 (the referent of τὸν κύριον in Heb 12:14).
+
+**r01-040. The divine council: who the «אֱלֹהִים» of Psalm 82 are, and the text of Deut 32:8** (stands as written). Contains:
+- R03-114 (the "gods" of Ps 82:6 cited at John 10:34-36): both members. R03-114 is r01-040's part (a), with the same Psalms record and readings; r01-040's part (b), the text of Deut 32:8 (Deut.ho.2), R03-114 refers to R03-031 (joined at J-11).
+
+**r01-103. «מֵרִבְבֹת קֹדֶשׁ» and «אֵשְׁדָּת» (Deut 33:2), and the law given through angels** (stands as written). Contains:
+- R02-237 (the law given through angels, Gal 3:19; Acts 7:53; Heb 2:2, and Deut 33:2 in the Greek): both members. R02-237 holds Gal.P3.H013 alone; r01-103 gathers it with Deut.ho.21 on the Hebrew of 33:2.
+
+**r01-181. Prov 8:22-31 and the New Testament's speech about Christ** (joined at J-23). Contains, as judged by r03 only:
+- R03-090 (whether Rev 3:14 takes up Col 1:15, 18). r01 judged the pair "related but distinct". Both judgements are given under J-23.
+
+**r01-248. «וּמוֹצָאֹתָיו מִקֶּדֶם מִימֵי עוֹלָם» (Mic 5:1), and «מוֹשֵׁל בְּיִשְׂרָאֵל» in 2 Chr 7:18** (stands as written). Contains:
+- R02-102 ("a ruler in Israel", 2 Chr 7:18, and Mic 5:1): both members. R02-102 holds 2Chr.P3.handed.10 alone, which is r01-248's second part.
+
+**r01-292. The dates of Dan 1:1 and 2:1, and the direction between 2 Chr 36 and Dan 1; 9** (stands as written). Contains:
+- R02-098 (2 Chr 36:6-7, 21 and Dan 1:1-2; 9:2): both members. R02-098 holds 2Chr.P3.handed.05 alone; r01-292 gathers it with H-Dan-01 and H-Dan-02 and asks also the dates on which the direction depends.
+
+**R02-236. Paul's visits to Jerusalem in Galatians and in Acts, with the date and the addressees of Galatians** (stands as written). Contains:
+- R03-148 (Acts 26:20 and Gal 1:22): both members. R02-236 holds it as its third position among the conflicts between Galatians and Acts.
+- R03-147 (which visit to Jerusalem in Acts is the visit of Gal 2:1-10): judged differently, and not joined (see "Pairs judged differently"). r03 judged that R02-236 contains R03-147; r02 judged the pair "same matter".
+
+**R03-029. κατὰ τὰς γραφάς (1 Cor 15:3-4): which Scriptures** (stands as written). Contains:
+- r01-236 (Hos 6:2, "on the third day", and 1 Cor 15:4): judged differently, and not joined (see "Pairs judged differently"). r01 judged that R03-029 contains r01-236; r03 judged the pair "same matter".
+
+---
+
+# Pairs judged differently
+
+No pair was judged "same matter" by one member alone with no judgement from the other. Three pairs were judged "same matter" by one member and "contains" by the other. They are not joined: each entry stands as written, and the standing council, deciding the matters, may read them together.
+
+- **R02-007 (The names of the kinds of link) and R03-A11 (Names of the kinds of link).** r03 judged them "same matter": both hold the names of the kinds of link and their reconciliation by the link families, with H-Zech-13, Mal.ho.11, H-Ruth-08 and Acts.P3.H-16; R03-A11 adds Mark 13:26; 14:62 (allusion or quotation) and 1 Pet 2:24; R02-007 adds Obad.P3.H13 and points to R02-142 and R02-192. r02 judged that R03-A11 contains R02-007: R03-A11 holds the same general question with the same records and adds particular disputes of kind (Mark 13:26; 14:62; 1 Pet 2:24).
+- **R02-236 (Paul's visits to Jerusalem in Galatians and in Acts, with the date and the addressees of Galatians) and R03-147 (Which visit to Jerusalem in Acts is the visit of Gal 2:1-10).** r02 judged them "same matter": both ask which visit in Acts is Gal 2:1-10, with the date and addressees of Galatians and τὸ πρότερον of 4:13, with the same records (Gal.P3.H009, Acts.P3.H-10) and positions. r03 judged that R02-236 contains R03-147: R02-236 gathers Gal.P3.H009, Acts.P3.H-10 and Acts.P3.H-11, and R03-147 is its question of which visit in Acts is Gal 2:1-10, with the same positions; R02-236 also holds the matter of R03-148.
+- **R03-029 (κατὰ τὰς γραφάς, 1 Cor 15:3-4: which Scriptures) and r01-236 (Hos 6:2, "on the third day", and 1 Cor 15:4).** r03 judged them "same matter": both hold which Scriptures «κατὰ τὰς γραφάς» points to and whether Hos 6:2 is among them, with the same two records (1Cor.P3.H07 and H-Hos-11) and the same positions; r01-236 adds the question whether a low-certainty allusion and an observation can stand for one relation. r01 judged that R03-029 contains r01-236: R03-029 asks which Scriptures are meant, with Isa 53 and Hos 6:2 as allusions of low certainty, and r01-236 is the Hos 6:2 part of that question, with the difference in kind of record between the two ends.
+
+The pairs in which one member judged containment and the other "related but distinct", or only one member judged the pair, are given under their containing entries above: R03-A02 / r01-054; R02-002 / r01-039; R02-003 / R03-A03; R02-003 / R03-016 (judged by r02 only); R03-A13 / R02-011; R02-011 / r01-061; R02-011 / r01-102; r01-181 / R03-090.
+
+---
+
+# Table of every entry of the three parts
+
+Every entry of the three parts, in the order of its part, with the joined entry it belongs to, or "stands as written". An entry that stands as written is the register's entry for its matter, in its part. Containment and the pairs judged differently are given in the two sections above.
+
+## Part r01 (`register/r01-register.md`)
+
+| Entry | Heading | In this register |
+|---|---|---|
+| r01-001 | The first person plural of God (Gen 1:26; 3:22; 11:7) | stands as written |
+| r01-002 | «רוּחַ אֱלֹהִים» at Gen 1:2: the Spirit of God or a wind from God | stands as written |
+| r01-003 | The messenger of YHWH and his relation to YHWH | stands as written |
+| r01-004 | The sons of God and the Nephilim (Gen 6:1-4; Num 13:33) | J-08 |
+| r01-005 | «שִׁילֹה» at Gen 49:10, and Ezek 21:32 | J-09 |
+| r01-006 | Acts 7:4 and 7:16 beside Genesis and Joshua | stands as written |
+| r01-007 | Gen 47:31: bed or staff, and Heb 11:21 | stands as written |
+| r01-008 | Seventy (Gen 46:27) and seventy-five (Acts 7:14) | stands as written |
+| r01-009 | The four hundred years (Gen 15:13) and the four hundred and thirty (Exod 12:40-41; Gal 3:17) | stands as written |
+| r01-010 | The name YHWH in Genesis and Exod 6:3 | stands as written |
+| r01-011 | Nimrod, «גִּבֹּר צַיִד לִפְנֵי יְהוָה» (Gen 10:9) | stands as written |
+| r01-012 | The syntax of Gen 49:24 and the sense of «פֹּרָת» (49:22) | stands as written |
+| r01-013 | 2 Kgs 8:20-22 and Isaac's word to Esau (Gen 27:40) | stands as written |
+| r01-014 | Being gathered to one's people, and Sheol, in Genesis | stands as written |
+| r01-015 | The plural verb with «הָאֱלֹהִים» (Gen 20:13; 35:7) | stands as written |
+| r01-016 | Signatures on the reference of facts | J-01 |
+| r01-017 | The direction of links among the books of Moses, Job and Joshua, whose ranges overlap | stands as written |
+| r01-018 | «אֶהְיֶה אֲשֶׁר אֶהְיֶה» (Exod 3:14), its Greek rendering, and whether Hos 1:9 sounds the name | J-10 |
+| r01-019 | Seeing God (Exod 24:10-11; 33:11, 20) | stands as written |
+| r01-020 | «הָאֱלֹהִים» in Exod 21:6 and 22:7-8: God at the sanctuary, or the judges | stands as written |
+| r01-021 | God's relenting and the statements that he does not relent | stands as written |
+| r01-022 | The referent of «אָסוֹן» in Exod 21:22-23 | stands as written |
+| r01-023 | The night encounter of Exod 4:24-26 | stands as written |
+| r01-024 | The order of Exodus 18 | stands as written |
+| r01-025 | What the gods of the nations are | J-11 |
+| r01-026 | The sign on the hand and between the eyes (Exod 13:9, 16; Deut 6:8-9) | stands as written |
+| r01-027 | Moses' father-in-law: Reuel, Jethro and Hobab | stands as written |
+| r01-028 | Who wrote on the second tablets (Exod 34:28) | stands as written |
+| r01-029 | What the LORD's verdict on the friends covers (Job 42:7-8), and the friends' sentences cited in later Scripture | stands as written |
+| r01-030 | The sense of Job 42:6 | stands as written |
+| r01-031 | The witness, advocate and redeemer of Job (9:33; 16:19-21; 19:25-27; 33:23) | stands as written |
+| r01-032 | The voice of Job 24:18-24 and 27:13-23 | stands as written |
+| r01-033 | Job 13:15: ketiv «לֹא» or qere «לוֹ» | stands as written |
+| r01-034 | Behemoth and Leviathan, and the powers of the sea in Job | stands as written |
+| r01-035 | The standing of Elihu's speeches (Job 32-37) | stands as written |
+| r01-036 | «נַשְּׁקוּ־בַר» (Ps 2:12): "kiss the son", or the Greek "take hold of instruction" | stands as written |
+| r01-037 | How a heading with «לְ» is read: the Asaph psalms that describe the fall of the temple and the exile (74; 79; 80; 83) | stands as written |
+| r01-038 | Abimelech in the heading of Ps 34, and Achish in 1 Sam 21:11-16 | stands as written |
+| r01-039 | Psalm 18 and 2 Samuel 22: direction and differences | stands as written |
+| r01-040 | The divine council: who the «אֱלֹהִים» of Psalm 82 are, and the text of Deut 32:8 | stands as written |
+| r01-041 | The speaker of the curses of Ps 109:6-19 | stands as written |
+| r01-042 | The source of John 19:36: Ps 34:21 or the paschal law | stands as written |
+| r01-043 | The king addressed as «אֱלֹהִים» (Ps 45:7-8; Heb 1:8-9) | J-12 |
+| r01-044 | "Today" and "rest" (Ps 95:7-11) in Heb 3:7-4:11, and the verse division at 95:7 | stands as written |
+| r01-045 | The subject of Ps 110:5-7 | stands as written |
+| r01-046 | Ps 68:19 "you received gifts among men" and Eph 4:8 "he gave gifts to men" | J-13 |
+| r01-047 | Ps 40:7 "ears you have dug for me" and Heb 10:5 "a body you prepared for me" | J-14 |
+| r01-048 | Ps 102:24 «עִנָּה» and the Greek «ἀπεκρίθη», and Heb 1:10-12 | stands as written |
+| r01-049 | The house dedicated in the heading of Ps 30 | stands as written |
+| r01-050 | The holy ones and the majestic ones of Ps 16:2-4 | stands as written |
+| r01-051 | Ps 23:6 «וְשַׁבְתִּי»: "I will return" or "I will dwell" | stands as written |
+| r01-052 | The missing nun line of Ps 145 | stands as written |
+| r01-053 | Psalms 96, 105 and 106 in 1 Chronicles 16, and the other psalms in Chronicles | stands as written |
+| r01-054 | The direction of links between the psalms that have no dated heading and the books that overlap the Psalms | J-03 |
+| r01-055 | The heading of Ps 60, 2 Sam 8:13 and 1 Chr 18:12 | stands as written |
+| r01-056 | Ps 22:17 «כָּאֲרִי», "like a lion", and the Greek «ὤρυξαν», "they dug" | stands as written |
+| r01-057 | The source of John 15:25: Ps 35:19 or Ps 69:5 | stands as written |
+| r01-058 | The colophon of Ps 72:20 and the psalms headed for David in Books 3-5 | stands as written |
+| r01-059 | The source of Heb 1:6: Deut 32:43 or Ps 97:7 | J-15 |
+| r01-060 | "The judgement written" (Ps 149:9), and how the faithful execute it | stands as written |
+| r01-061 | The source of YHWH's saying quoted by Moses in Lev 10:3 | stands as written |
+| r01-062 | «עֲזָאזֵל» (Lev 16:8, 10, 26) and the «שְׂעִירִם» of 17:7 | stands as written |
+| r01-063 | The place of Leviticus 27 after the colophon of 26:46 | stands as written |
+| r01-064 | «מִמָּחֳרַת הַשַּׁבָּת» (Lev 23:11, 15, 16) | stands as written |
+| r01-065 | «חֻקַּת עוֹלָם» in Leviticus and the later statements that the ordinances were until a time of reformation | stands as written |
+| r01-066 | The speaker of Lev 7:35-36 | stands as written |
+| r01-067 | The sense of «קֶרִי» (Lev 26:21-41) | stands as written |
+| r01-068 | The sense of «בִּקֹּרֶת» (Lev 19:20) | stands as written |
+| r01-069 | «לֹא תַעֲמֹד עַל־דַּם רֵעֶךָ» (Lev 19:16) | stands as written |
+| r01-070 | Whether "live" in Lev 18:5 means life in the land, or more | stands as written |
+| r01-071 | The subject of «וַיַּעַשׂ» in Lev 16:34b | stands as written |
+| r01-072 | Which persons may be devoted in Lev 27:29 | stands as written |
+| r01-073 | «נָקַב» with the Name (Lev 24:11, 16): to pronounce, or to curse | stands as written |
+| r01-074 | Which altar is meant in Lev 16:18 | stands as written |
+| r01-075 | Whether «ἀρσενοκοίτης» (1 Cor 6:9; 1 Tim 1:10) was formed from the Greek of Lev 18:22 and 20:13 | stands as written |
+| r01-076 | The total of the Levites: 22,000 (Num 3:39) and the sum of the clans, 22,300 | stands as written |
+| r01-077 | The age of Levitical service: thirty to fifty (Num 4) and twenty-five to fifty (8:24) | stands as written |
+| r01-078 | The referent of «עֲוֺנָם» in Num 18:23 | stands as written |
+| r01-079 | The fault of Moses and Aaron at Meribah, and the reasons for Moses' exclusion from the land | stands as written |
+| r01-080 | The place of Aaron's death: Moserah (Deut 10:6) or Mount Hor, and the order of the stations | stands as written |
+| r01-081 | The number who died at Peor: 24,000 (Num 25:9) and 23,000 (1 Cor 10:8) | J-16 |
+| r01-082 | The star of Num 24:17 and the star of Matt 2:2 | stands as written |
+| r01-083 | The Cushite woman of Num 12:1 | stands as written |
+| r01-084 | The status of the land east of the Jordan | stands as written |
+| r01-085 | The large numbers of the counts (603,550; 601,730) | stands as written |
+| r01-086 | The speaker class "prophet" for Balaam | stands as written |
+| r01-087 | Rahlfs Num 24:7: "a man" and "Gog" for the Hebrew "water" and "Agag" | stands as written |
+| r01-088 | "Not with our fathers did YHWH make this covenant" (Deut 5:3) | stands as written |
+| r01-089 | The ark made by Moses before the second ascent (Deut 10:1-3) and the ark made by Bezalel (Exod 37:1) | stands as written |
+| r01-090 | The Passover of Deut 16:2-7 and of Exod 12:5, 9 | stands as written |
+| r01-091 | "The Levitical priests, all the tribe of Levi" (Deut 18:1) and the priests and Levites of Numbers | stands as written |
+| r01-092 | The tithe of Deut 14:22-29 and the tithe of Num 18:21-24 | stands as written |
+| r01-093 | "There will be no poor among you" (Deut 15:4) and "the poor will never cease" (15:11) | stands as written |
+| r01-094 | Ammon and Moab did not meet Israel with bread and water (Deut 23:5), and the Moabites sold food (2:29) | stands as written |
+| r01-095 | "He was king in Jeshurun" (Deut 33:5): YHWH or Moses | stands as written |
+| r01-096 | Deut 28:69: heading of 29-30 or subscription of 5-28 | stands as written |
+| r01-097 | «לְמַעַן סְפוֹת הָרָוָה אֶת־הַצְּמֵאָה» (Deut 29:18) | stands as written |
+| r01-098 | The order of return and the circumcision of the heart (Deut 30:1-10) | stands as written |
+| r01-099 | The speaker of Deut 32:28-31 | stands as written |
+| r01-100 | One prophet or an office of prophets (Deut 18:15-18) | stands as written |
+| r01-101 | Ruth the Moabite and Deut 23:4 | stands as written |
+| r01-102 | "YHWH has said to you, you shall never return that way again" (Deut 17:16): which earlier word is quoted | stands as written |
+| r01-103 | «מֵרִבְבֹת קֹדֶשׁ» and «אֵשְׁדָּת» (Deut 33:2), and the law given through angels | stands as written |
+| r01-104 | «עֶרְוַת דָּבָר» (Deut 24:1): its scope | stands as written |
+| r01-105 | Whose vine in Deut 32:32 | stands as written |
+| r01-106 | The order of Deuteronomy 12-26 and the ten words | stands as written |
+| r01-107 | Queue entries written on later books, awaiting the later analysts | stands as written |
+| r01-108 | "The reproach of Egypt" rolled away at Gilgal (Josh 5:9) | stands as written |
+| r01-109 | The first-person ketiv forms of Josh 5:1, 6 and the notice of 19:47, as they bear on the date or narrator of Joshua | stands as written |
+| r01-110 | Places where the Greek (Rahlfs) differs from the Hebrew edition in Joshua, Judges and 1 Samuel, and how the matrix records them | J-02 |
+| r01-111 | The Reubenite cities of Josh 21:36-37 | stands as written |
+| r01-112 | The district of Bethlehem in the Greek of Josh 15:59a, and Mic 5:1 | stands as written |
+| r01-113 | "All the land" taken (Josh 10:40; 11:16, 23; 21:43-45) and "the land that remains" (13:1-7 and the notices of failure) | stands as written |
+| r01-114 | The direction of the parallels between Joshua and Judges (and between Joshua 21 and 1 Chronicles 6) | stands as written |
+| r01-115 | Whether the Rahab of Matt 1:5 is the Rahab of Joshua 2 and 6 | stands as written |
+| r01-116 | "As at the valley in Gibeon" (Isa 28:21): Joshua's battle or David's | stands as written |
+| r01-117 | Heb 13:5: Josh 1:5 or Deut 31:6, 8 | J-17 |
+| r01-118 | Jabin king of Hazor (Judg 4) and the Jabin whom Joshua killed (Josh 11) | stands as written |
+| r01-119 | Othniel or Kenaz the brother of Caleb (Josh 15:17) | stands as written |
+| r01-120 | Gen 48:22 "with my sword and my bow" and Josh 24:12 "not with your sword or your bow" | stands as written |
+| r01-121 | Links in earlier books that point to later books | J-04 |
+| r01-122 | «וַתִּקְצַר נַפְשׁוֹ בַּעֲמַל יִשְׂרָאֵל» (Judg 10:16) | stands as written |
+| r01-123 | What Jephthah did to his daughter (Judg 11:30-40) | stands as written |
+| r01-124 | Jerusalem taken and burned by Judah (Judg 1:8) and held by the Jebusites (1:21; 19:11-12) | stands as written |
+| r01-125 | Jonathan's grandfather in Judg 18:30: Manasseh or Moses, and the suspended nun | stands as written |
+| r01-126 | Why YHWH sent Israel against Benjamin and let it fall twice (Judg 20:18-25) | stands as written |
+| r01-127 | The voice of Judg 21:15, "for YHWH had made a breach in the tribes of Israel" | stands as written |
+| r01-128 | Chemosh named as the god of the king of Ammon (Judg 11:24) | stands as written |
+| r01-129 | Who "seeks an occasion" in Judg 14:4 | stands as written |
+| r01-130 | Obscure words in the Song of Deborah and the accounts (Judg 5:2, 5, 7, 11; 7:3; 20:43) | stands as written |
+| r01-131 | The direction of links between 1 Samuel and the books whose ranges overlap it | stands as written |
+| r01-132 | Abiathar named in Mark 2:26, and Ahimelech in 1 Sam 21 | J-18 |
+| r01-133 | "He did not seek YHWH" (1 Chr 10:13-14) and "Saul inquired of YHWH" (1 Sam 28:6) | J-19 |
+| r01-134 | David's introduction to Saul (1 Sam 16:14-23) and Saul's question (17:55-58); Goliath's head and weapons (17:54; 21:10) | stands as written |
+| r01-135 | The numbers of 1 Sam 13:1 and 6:19 | stands as written |
+| r01-136 | Who killed Goliath: David (1 Sam 17), Elhanan (2 Sam 21:19), and Lahmi the brother of Goliath (1 Chr 20:5) | stands as written |
+| r01-137 | The faithful priest of 1 Sam 2:35, and the word YHWH "said" to Eli's house (2:30) | stands as written |
+| r01-138 | Ahijah and Ahimelech sons of Ahitub; Ishvi and Abinadab | stands as written |
+| r01-139 | YHWH incited David (2 Sam 24:1) and «שָׂטָן» incited David (1 Chr 21:1) | J-20 |
+| r01-140 | 2 Sam 21:8: the five sons of Michal or of Merab | stands as written |
+| r01-141 | The syntax of 2 Sam 23:5 | stands as written |
+| r01-142 | «וְלֹא־יִשָּׂא אֱלֹהִים נֶפֶשׁ» (2 Sam 14:14) | stands as written |
+| r01-143 | David and Absalom (2 Sam 13:39; 14:1) | stands as written |
+| r01-144 | The discipline clause of 2 Sam 7:14b, its omission in 1 Chr 17:13, and Heb 1:5 | J-21 |
+| r01-145 | «וְזֹאת תּוֹרַת הָאָדָם» (2 Sam 7:19) | stands as written |
+| r01-146 | David's sons «כֹּהֲנִים» (2 Sam 8:18) and Ira the Jairite «כֹהֵן לְדָוִד» (20:26) | stands as written |
+| r01-147 | Absalom's three sons (2 Sam 14:27) and "I have no son" (18:18) | stands as written |
+| r01-148 | 2 Sam 15:7: "forty years" or "four years" | stands as written |
+| r01-149 | Heb 2:13 «ἐγὼ ἔσομαι πεποιθὼς ἐπ’ αὐτῷ»: 2 Sam 22:3 or Isa 8:17 | stands as written |
+| r01-150 | The fourfold restitution (2 Sam 12:6) and the death of four of David's sons | stands as written |
+| r01-151 | Relations with the Apocrypha recorded in these books: Sirach, Wisdom, Tobit | stands as written |
+| r01-152 | Readings of Ruth that bear on meaning: 4:5 ketiv and qere, 4:4, 3:15 | stands as written |
+| r01-153 | The direction of relations between Ruth and the books that overlap it | stands as written |
+| r01-154 | Links that rest on a stock idiom or a fixed pair of words | stands as written |
+| r01-155 | The link from 1 Sam 22:3 to Ruth 4:17 | stands as written |
+| r01-156 | Names of the kinds of link for the laws taken up in Ruth | stands as written |
+| r01-157 | The referent of «שְׁמוֹ» in Ruth 4:14 | stands as written |
+| r01-158 | The legal line and the line of descent (Ruth 4:10, 17, 21) | stands as written |
+| r01-159 | Luke 3:32 «Ἰωβήλ» and Ruth's «עוֹבֵד» (Obed); Luke 3:36 Kainam | J-22 |
+| r01-160 | Later usage of the root «עגן» (Ruth 1:13 «תֵּעָגֵנָה») | stands as written |
+| r01-161 | Ruth's «חֶסֶד» and the redeemer, and the broader concepts of YHWH as «גֹּאֵל» | stands as written |
+| r01-162 | English glosses in the prepared texts that have no word of the edition under them (Eccl 9:2) | stands as written |
+| r01-163 | Rom 3:10 and Eccl 7:20: observation or taking up | stands as written |
+| r01-164 | Rom 8:20 «τῇ γὰρ ματαιότητι ἡ κτίσις ὑπετάγη» and the «ματαιότης» of Greek Ecclesiastes | stands as written |
+| r01-165 | Links to an earlier speech reported in a later book: Eccl 7:20 and 1 Kgs 8:46; Joel and 1 Kgs 8:37 | stands as written |
+| r01-166 | Qohelet and Solomon | stands as written |
+| r01-167 | The "one Shepherd" of Eccl 12:11 | stands as written |
+| r01-168 | Eccl 7:29 and the early chapters of Genesis | stands as written |
+| r01-169 | God's judgement and what Qohelet sees | stands as written |
+| r01-170 | The link Dan 4:32 to Eccl 8:4 | stands as written |
+| r01-171 | Parallels outside Scripture to Eccl 9:7-9 (Gilgamesh; the Egyptian harpers' songs) | stands as written |
+| r01-172 | Job 28 and Ecclesiastes: wisdom not found, and the fear of God | stands as written |
+| r01-173 | Whether Song 7:11 «וְעָלַי תְּשׁוּקָתוֹ» intends Gen 3:16 | stands as written |
+| r01-174 | The direction of the relations between the Song and Proverbs, and between Proverbs and the undated Psalms 104 and 111 | stands as written |
+| r01-175 | Prov 7:17 and Song 4:14: a link or a shared list of perfumes | stands as written |
+| r01-176 | Whether God is named in the Song («שַׁלְהֶבֶתְ יָה», 8:6) | stands as written |
+| r01-177 | What later Scripture discloses of the Song as a whole; the allegorical readings; and whether human marriage and the covenant relation are one concept | stands as written |
+| r01-178 | Hos 14:5-9 and the Song | stands as written |
+| r01-179 | Who the beloved is: the king, Solomon, a shepherd | stands as written |
+| r01-180 | Isa 5:1, the song of the beloved's vineyard | stands as written |
+| r01-181 | Prov 8:22-31 and the New Testament's speech about Christ | J-23 |
+| r01-182 | Prov 30:4 and John 3:13 | stands as written |
+| r01-183 | The order and pluses of the Greek Proverbs, and the extent of Agur's words | stands as written |
+| r01-184 | «שלשום» in Prov 22:20 and the proposed thirty sayings | stands as written |
+| r01-185 | Massa, Lemuel, Agur, Ithiel and Ucal (Prov 30:1; 31:1) | stands as written |
+| r01-186 | Whether Prov 31:10-31 belongs to the words of Lemuel's mother | stands as written |
+| r01-187 | Hope at and beyond death in Proverbs | stands as written |
+| r01-188 | The coals of fire on the enemy's head (Prov 25:22; Rom 12:20) | J-24 |
+| r01-189 | The sevenfold repayment of the thief (Prov 6:31) and the law's rates | stands as written |
+| r01-190 | The sense of «תּוֹרָה» in Proverbs 28-29 | stands as written |
+| r01-191 | Whether Prov 3:20 alludes to the flood | stands as written |
+| r01-192 | Whose steadfast love and faithfulness atone for iniquity (Prov 16:6) | stands as written |
+| r01-193 | The count of 375 verses in Prov 10:1-22:16 and the name of Solomon | stands as written |
+| r01-194 | The date of Obadiah, and the direction of its relations with Jeremiah 49, Joel, Ezekiel 35, Lamentations 4 and Psalm 137 | stands as written |
+| r01-195 | The addressees of «שְׁתִיתֶם» (Obad 16): Edom with the invaders, or Judah | J-25 |
+| r01-196 | Obadiah and Amos on Edom, and the direction between them | stands as written |
+| r01-197 | Whether Rev 11:15 takes up Obad 21 (or Ps 22:29) | stands as written |
+| r01-198 | Whether Obadiah takes up the Song of Moses (Deut 32:28-29, 35) | stands as written |
+| r01-199 | Mic 7:8-10 and Obad 10-12, and the enemy of Mic 7:8-10 | stands as written |
+| r01-200 | The text of Obad 20: «הַחֵל», the construal of «אֲשֶׁר־כְּנַעֲנִים עַד־צָרְפַת», and Sepharad | stands as written |
+| r01-201 | The kind of the relation Obad 7 / Jer 38:22 («יָכְלוּ לְךָ אַנְשֵׁי שְׁלֹמֶךָ») | stands as written |
+| r01-202 | The time of the prohibitions of Obad 12-14 | stands as written |
+| r01-203 | The "deliverers" of Obad 21 and the ruler from Jacob (Num 24:19) | stands as written |
+| r01-204 | The name of the kind for Joel 3:5 → Obad 17 | stands as written |
+| r01-205 | When the book of Jonah was written, and the direction of its links with 1 Kings, 2 Kings and Joel | J-26 |
+| r01-206 | Whether Joel 2:13-14 takes up Jonah 4:2 and 3:9, or both draw on a common form | stands as written |
+| r01-207 | The sense of «הַהֵיטֵב» in Jonah 4:4, 9 | stands as written |
+| r01-208 | Whether Jonah 4:4 takes up Gen 4:6-7 | stands as written |
+| r01-209 | Acts 27:18 and Jonah 1:5 | stands as written |
+| r01-210 | Psalm 18:5-7 and Jonah 2:3-8 | stands as written |
+| r01-211 | Whether Matt 26:38 / Mark 14:34 («ἕως θανάτου») take up the Greek of Jonah 4:9 | stands as written |
+| r01-212 | Jer 18:8 and 26:3 with Jonah 3:8-10 | stands as written |
+| r01-213 | Jonah and Nahum: YHWH's mercy to Nineveh and his judgement on it | stands as written |
+| r01-214 | A double sense of «נֶהְפָּכֶת» (Jonah 3:4) | stands as written |
+| r01-215 | The order of Jonah 4:5 after 3:10 | stands as written |
+| r01-216 | Neh 2:10 and Jonah 4:1 («וַיֵּרַע ... רָעָה גְדֹלָה») | stands as written |
+| r01-217 | The sign of Jonah in Matthew and in Luke | stands as written |
+| r01-218 | «חַסְדָּם» in Jonah 2:9 | stands as written |
+| r01-219 | The referent of «הֵיכַל קָדְשֶׁךָ» (Jonah 2:5, 8) | stands as written |
+| r01-220 | Those "who do not know between their right hand and their left" (Jonah 4:11) | stands as written |
+| r01-221 | «עִיר־גְּדוֹלָה לֵאלֹהִים» (Jonah 3:3) | stands as written |
+| r01-222 | The darkening at noon (Amos 8:9) and the darkness at the crucifixion | stands as written |
+| r01-223 | 2 Kgs 14:25-27 and Amos 6:14 | stands as written |
+| r01-224 | The sense of «אֲנָךְ» (Amos 7:7-8) | stands as written |
+| r01-225 | The sense of «גְּאוֹן יַעֲקֹב» (Amos 8:7) | stands as written |
+| r01-226 | The tense of Amos 5:25-26, and Stephen's citation in Acts 7:42-43 | J-27 |
+| r01-227 | The tense of Amos 7:14 («לֹא־נָבִיא אָנֹכִי») | stands as written |
+| r01-228 | The sieve of Amos 9:9: which part is kept | stands as written |
+| r01-229 | Jehu's blood at Jezreel (Hos 1:4) and 2 Kgs 10:30-31; the agent of judgement who is himself judged | J-28 |
+| r01-230 | Gomer and the woman of Hosea 3 | stands as written |
+| r01-231 | «כְּאָדָם» in Hos 6:7: like Adam, at Adam (the town), or like man | stands as written |
+| r01-232 | «אֱוִיל הַנָּבִיא» (Hos 9:7): whose verdict it is | stands as written |
+| r01-233 | Return to Egypt in Hos 8:13 and 9:3 against 11:5 | stands as written |
+| r01-234 | The direction of links among the prophets whose dates overlap: Hosea, Amos, Micah, Isaiah, Joel, Habakkuk, Nahum, Zephaniah | stands as written |
+| r01-235 | Hos 13:14: question or promise, and Paul's use in 1 Cor 15:55 | J-29 |
+| r01-236 | Hos 6:2, "on the third day", and 1 Cor 15:4 «κατὰ τὰς γραφάς» | stands as written |
+| r01-237 | Shalman and Beth-arbel (Hos 10:14) | stands as written |
+| r01-238 | «כִּי־נָשֹׂא אֶשָּׂא לָהֶם» (Hos 1:6): forgive, or lift up against | stands as written |
+| r01-239 | The date of Nahum in the reference of facts, and the direction of Nahum's relations that depends on it | stands as written |
+| r01-240 | Whether Nahum's contacts with Isaiah form one family of links | stands as written |
+| r01-241 | Divergences of the Greek Nahum from the Masoretic text that bear on sense | stands as written |
+| r01-242 | Tobit 14:4 and the name of Nahum | stands as written |
+| r01-243 | The plotter of Nah 1:11, the ruler of 1:14 and the "worthless one" of 2:1 | stands as written |
+| r01-244 | Whether the harlot-city is one concept across Scripture | stands as written |
+| r01-245 | Rev 6:17 and Acts 10:36: Nahum or Isaiah | stands as written |
+| r01-246 | Whether Jeremiah 30 takes up Nahum | stands as written |
+| r01-247 | The breaker and the king of Mic 2:13 | stands as written |
+| r01-248 | «וּמוֹצָאֹתָיו מִקֶּדֶם מִימֵי עוֹלָם» (Mic 5:1), and «מוֹשֵׁל בְּיִשְׂרָאֵל» in 2 Chr 7:18 | stands as written |
+| r01-249 | "She who is in labour" (Mic 5:2) | stands as written |
+| r01-250 | «שִׁמְעוּ עַמִּים כֻּלָּם»: Mic 1:2 and Micaiah son of Imlah (1 Kgs 22:28; 2 Chr 18:27) | J-30 |
+| r01-251 | Mic 7:8, 11, 14 and Amos 9:11 | stands as written |
+| r01-252 | The sense of «הַצְנֵעַ» (Mic 6:8) | stands as written |
+| r01-253 | The sign of Immanuel (Isa 7:14): a first fulfilment in Ahaz's day, and who the «עַלְמָה» is | stands as written |
+| r01-254 | The identity of the servant of YHWH for the first hearers | stands as written |
+| r01-255 | The first-person speakers of Isa 40:6; 48:16b; 49:1-6; 50:4-9; 59:21; 61:1-3, 10; 62:1 | stands as written |
+| r01-256 | Whether «צֶמַח יְהוָה» (Isa 4:2) is already a title of the king of David's line | stands as written |
+| r01-257 | The later reading of «הֵילֵל» (Isa 14:12) as Satan | stands as written |
+| r01-258 | Death in the new Jerusalem (Isa 65:20) and death swallowed up (25:8) | stands as written |
+| r01-259 | The text of Isa 63:9a: ketiv «לֹא», qere «לוֹ» | stands as written |
+| r01-260 | "The everlasting covenant" broken in Isa 24:5 | stands as written |
+| r01-261 | Which peg falls in Isa 22:25 | stands as written |
+| r01-262 | "The king in his beauty" (Isa 33:17) | stands as written |
+| r01-263 | Whom YHWH takes "also from them" as priests and Levites (Isa 66:21) | stands as written |
+| r01-264 | The army of Joel 2:1-11 and "the northerner" (2:20) | stands as written |
+| r01-265 | Textual cruxes of Joel | stands as written |
+| r01-266 | The speaker of "my land ... my vine ... my fig tree" (Joel 1:6-7) | stands as written |
+| r01-267 | The valley of Jehoshaphat and the wadi of the acacias (Joel 4:2, 12, 18) | stands as written |
+| r01-268 | The scope of «כָּל־בָּשָׂר» (Joel 3:1) for the first hearers, and Acts 2:17, 39; 10:45 | stands as written |
+| r01-269 | The date of Joel, and the direction of links that rest on disputed dates (Joel, Habakkuk, Isaiah 40-66) | stands as written |
+| r01-270 | Joel 4:21 and Exod 34:7 («וְנַקֵּה לֹא יְנַקֶּה») | stands as written |
+| r01-271 | Whether Joel presents the plague as the covenant curse of Deut 28 | stands as written |
+| r01-272 | The readings of the Qumran commentary on Habakkuk (1QpHab) | stands as written |
+| r01-273 | «לֹא נָמוּת» (Hab 1:12) and the report of a scribes' correction | stands as written |
+| r01-274 | Hab 2:4: «בֶּאֱמוּנָתוֹ» against «ἐκ πίστεώς μου», and the New Testament forms | stands as written |
+| r01-275 | Hab 2:2 and Deut 27:8: link or observation | stands as written |
+| r01-276 | Numbers 14 as a text Habakkuk takes up | stands as written |
+| r01-277 | YHWH's anointed in Hab 3:13 | stands as written |
+| r01-278 | The syntax of Hab 3:16b | stands as written |
+| r01-279 | Whether the wrong of Hab 1:2-4 is within Judah or the foreign oppressor's | stands as written |
+| r01-280 | Pestilence and plague in Hab 3:5 | stands as written |
+| r01-281 | Hab 2:3: the vision that comes, or the one who comes | stands as written |
+| r01-282 | The senses of «יָרוּץ» (Hab 2:2) and «עֻפְּלָה» (2:4) | stands as written |
+| r01-283 | «מַלְכָּם» (Zeph 1:5): "their king" or Milcom | stands as written |
+| r01-284 | Textual difficulties in Zephaniah that bear on meaning | stands as written |
+| r01-285 | Matt 13:41 and Zeph 1:3 | stands as written |
+| r01-286 | Whether Jeremiah takes up Zephaniah | stands as written |
+| r01-287 | Outside readings of Zeph 3:14-17 in Luke 1:28-31 | stands as written |
+| r01-288 | The day of judgement and the day of restoration in Zephaniah: one day or two | stands as written |
+| r01-289 | A changed boundary and the passage identifiers Zeph.3.1a and Zeph.3.5a | stands as written |
+| r01-290 | Hezekiah (Zeph 1:1), the warrior (1:14) and the guests (1:7) | stands as written |
+| r01-291 | The addressees of «חַכּוּ־לִי» (Zeph 3:8) | stands as written |
+| r01-292 | The dates of Dan 1:1 ("the third year of Jehoiakim") and 2:1 ("the second year" of Nebuchadnezzar), and the direction between 2 Chr 36 and Dan 1; 9 | stands as written |
+| r01-293 | Who Darius the Mede is | stands as written |
+| r01-294 | In what sense Nebuchadnezzar is Belshazzar's "father" | stands as written |
+| r01-295 | The four kingdoms of Daniel 2 and 7, and especially the fourth | stands as written |
+| r01-296 | Whether the little horn of Daniel 7, the little horn of Daniel 8 and the king of 11:21-45 are one figure | stands as written |
+| r01-297 | "The holy ones of the Most High" (Daniel 7) | stands as written |
+| r01-298 | "One like a son of man" (Dan 7:13): an individual or the holy ones; and Ezek 1:26 | stands as written |
+| r01-299 | "The prince of the host" (Dan 8:11) and "the prince of princes" (8:25) | stands as written |
+| r01-300 | The 2,300 evening-mornings (Dan 8:14) | stands as written |
+| r01-301 | Whether Dan 8:13; 9:27; 11:31; 12:11 describe one desecration or more | stands as written |
+| r01-302 | The seventy sevens (Dan 9:24-27) | stands as written |
+| r01-303 | The speakers of Daniel 10-12, and whether either is Gabriel | stands as written |
+| r01-304 | Whether Dan 11:36-45 continues the king of 11:21-35 or turns to a later king | stands as written |
+| r01-305 | Whether "many" in Dan 12:2 means all the dead or some | stands as written |
+| r01-306 | The 1,290 and 1,335 days (Dan 12:11-12) and "a time, times and a half" (12:7) | stands as written |
+| r01-307 | Whether the «דנאל» of Ezek 14:14, 20; 28:3 is this Daniel | J-31 |
+| r01-308 | The lion, leopard and bear of Hos 13:7-8 and the beasts of Dan 7:4-6 | stands as written |
+| r01-309 | "The leader of the covenant" (Dan 11:22) and "an anointed one, a leader" (9:25) or the one cut off (9:26) | stands as written |
+
+## Part R02 (`register/r02-register.md`)
+
+| Entry | Heading | In this register |
+|---|---|---|
+| R02-001 | Signatures on the reference of facts | J-01 |
+| R02-002 | The direction of links between Old Testament books whose order of writing overlaps | stands as written |
+| R02-003 | The direction of links between New Testament books whose order of writing overlaps | stands as written |
+| R02-004 | Whether a link points by the time the words were spoken or by the time the book was written | stands as written |
+| R02-005 | Links held at an earlier book that point to a later book | J-04 |
+| R02-006 | Restatement by the same author, a refrain or a fixed formula: textual link or expression | J-05 |
+| R02-007 | The names of the kinds of link | stands as written |
+| R02-008 | Two later texts that take up the same earlier text, or share one form of it | stands as written |
+| R02-009 | The base text where the Greek, Qumran or other witnesses differ from the Masoretic Text | J-02 |
+| R02-010 | New Testament readings where the edition's text is disputed | J-06 |
+| R02-011 | Citations whose source no extant text gives | stands as written |
+| R02-012 | Labels for speakers, unnamed authors, authorial plurals and the form of a book | stands as written |
+| R02-013 | Defects in the prepared texts and in the word index | stands as written |
+| R02-014 | Sources named but not held in the library | J-07 |
+| R02-015 | How the matrix records a New Testament quotation of a non-canonical writing | stands as written |
+| R02-016 | Matthew 27:9 names Jeremiah for words nearest to Zechariah 11:12-13 | J-32 |
+| R02-017 | "Zechariah son of Barachiah" (Matthew 23:35) | J-33 |
+| R02-018 | The order of writing of individual psalms | J-03 |
+| R02-019 | Parallel accounts among the Gospels | stands as written |
+| R02-020 | Jeremiah 2:5 and 2 Kings 17:15, which share «וַיֵּלְכוּ אַחֲרֵי הַהֶבֶל וַיֶּהְבָּלוּ» | stands as written |
+| R02-021 | Jeremiah 52 and 39:1-10 beside 2 Kings 24:18-25:30 | stands as written |
+| R02-022 | Coniah "childless" (Jeremiah 22:30), his sons, his release, and the line of David | stands as written |
+| R02-023 | The burial of Jehoiakim | stands as written |
+| R02-024 | Zedekiah "you shall die in peace" (Jeremiah 34:5) | stands as written |
+| R02-025 | "A female shall surround a man" (Jeremiah 31:22) | stands as written |
+| R02-026 | "I did not speak to your fathers ... concerning burnt offering and sacrifice" (Jeremiah 7:22) | stands as written |
+| R02-027 | The Levitical priests who will never lack a man (Jeremiah 33:18) and the change of priesthood (Hebrews 7:12) | stands as written |
+| R02-028 | The two forms of the book of Jeremiah: the passages the Greek lacks, and the place of the oracles against the nations | stands as written |
+| R02-029 | The heading of Jeremiah 27:1, "at the beginning of the reign of Jehoiakim" | stands as written |
+| R02-030 | The source of "let him who boasts boast in the Lord" (1 Corinthians 1:31; 2 Corinthians 10:17) | stands as written |
+| R02-031 | Jeremiah's release: from the court of the guard (39:14) and from among the captives at Ramah (40:1-6) | stands as written |
+| R02-032 | The speaker of Jeremiah 4:19-21 ("my bowels, my bowels") | stands as written |
+| R02-033 | Who drink the cup "whose judgement was not to drink" (Jeremiah 49:12), and the addressees of Obadiah 16 | J-25 |
+| R02-034 | "The thirtieth year" (Ezekiel 1:1) | stands as written |
+| R02-035 | Ezekiel 5:7 against 11:12: did Jerusalem act by the judgements of the nations? | stands as written |
+| R02-036 | The identity of «דנאל» (Ezekiel 14:14, 20; 28:3) | J-31 |
+| R02-037 | "Statutes that were not good" (Ezekiel 20:25-26) | stands as written |
+| R02-038 | The righteous and the wicked cut off (Ezekiel 21:8-9), beside chapters 9 and 18 | stands as written |
+| R02-039 | Ezekiel 21:32 «עַד־בֹּא אֲשֶׁר־לוֹ הַמִּשְׁפָּט» and Genesis 49:10 «עַד כִּי־יָבֹא שִׁילֹה» | J-09 |
+| R02-040 | Ezekiel 28:12-19: who is addressed, the readings of 28:14 and 28:16, and the stones of 28:13 | stands as written |
+| R02-041 | Tyre never rebuilt (Ezekiel 26:14) and no wages from Tyre (29:18) | stands as written |
+| R02-042 | «רֹאשׁ» in Ezekiel 38:2-3; 39:1: chief, or the people Rosh | stands as written |
+| R02-043 | The prophets of Ezekiel 38:17 | stands as written |
+| R02-044 | «פִּגְרֵי מַלְכֵיהֶם» (Ezekiel 43:7, 9): corpses or memorial stones | stands as written |
+| R02-045 | The house of Ezekiel 40-48: a plan to be built, or a vision of YHWH's dwelling | stands as written |
+| R02-046 | The prince of Ezekiel 44-46 and David of 34:23-24 and 37:24-25 | stands as written |
+| R02-047 | The differences between Ezekiel 40-48 and the Torah | stands as written |
+| R02-048 | The land without Transjordan (Ezekiel 47:15-20) and the new order of the tribes (48) | stands as written |
+| R02-049 | Ezekiel 43:5 and 44:4 word for word with 1 Kings 8:10-11, and the other relations with Kings | stands as written |
+| R02-050 | Ezekiel 16:50 «כַּאֲשֶׁר רָאִיתִי» and 39:26 «וְנָשׂוּ אֶת־כְּלִמָּתָם» | stands as written |
+| R02-051 | "The face of the cherub" (Ezekiel 10:14) where 1:10 has the face of the ox | stands as written |
+| R02-052 | The opened mouth of Ezekiel 29:21 (571 BC) against 24:27 and 33:22 (585 BC) | stands as written |
+| R02-053 | Whose sword is addressed in Ezekiel 21:33-37 | stands as written |
+| R02-054 | The direction of the links between Lamentations and Isaiah, above all Isaiah 40-66 | stands as written |
+| R02-055 | «כִּי אִם» in Lamentations 5:22, the last verse of the book | stands as written |
+| R02-056 | The sense of «לְנִידָה» (Lamentations 1:8) | stands as written |
+| R02-057 | The text of Lamentations 3:22 («תָמְנוּ») and the absence of 3:22-24 and 3:29 from the Greek of Rahlfs | stands as written |
+| R02-058 | The order of the letters ע and פ in poem 1 against poems 2-4 | stands as written |
+| R02-059 | Two links from Lamentations that belong at the 2 Chronicles end | stands as written |
+| R02-060 | Ezekiel 37:11 and Lamentations 3:18, 3:54 | stands as written |
+| R02-061 | The man (הַגֶּבֶר) of Lamentations 3, and the authorship of the book | stands as written |
+| R02-062 | The New Testament links queued from Lamentations | stands as written |
+| R02-063 | The perfects of Lamentations 3:56-61 | stands as written |
+| R02-064 | When Jonah was written, and the direction of its links with 1 and 2 Kings (Jonah 4:8 and 1 Kings 19:4) | J-26 |
+| R02-065 | The condition in the promise to David | stands as written |
+| R02-066 | "Hear, all peoples" (1 Kings 22:28; 2 Chronicles 18:27) and Micah 1:2 | J-30 |
+| R02-067 | The count of the tribes (1 Kings 11:31-36; 12:20-21) | stands as written |
+| R02-068 | The agent of judgement who is himself judged: Baasha (1 Kings 16:7) and Jehu (2 Kings 10:30; Hosea 1:4) | J-28 |
+| R02-069 | The place of the dogs (1 Kings 21:19; 22:38; 2 Kings 9:25-26) | stands as written |
+| R02-070 | "You have turned their heart back" (1 Kings 18:37) | stands as written |
+| R02-071 | The length of the drought: "in the third year" (1 Kings 18:1) and "three years and six months" (Luke 4:25; James 5:17) | stands as written |
+| R02-072 | Abiathar listed as priest (1 Kings 4:4) after his removal (2:27) | stands as written |
+| R02-073 | The levy "from all Israel" (1 Kings 5:27) and "of the sons of Israel Solomon made no slave" (9:22) | stands as written |
+| R02-074 | Maacah, mother of Abijam and of Asa (1 Kings 15:2, 10) and Micaiah (2 Chronicles 13:2) | stands as written |
+| R02-075 | The war of Rehoboam and Jeroboam repeated in Abijam's notice (1 Kings 15:6) | stands as written |
+| R02-076 | The commission to anoint Hazael, Jehu and Elisha (1 Kings 19:15-17) | stands as written |
+| R02-077 | Nothing in the ark but the two tablets (1 Kings 8:9), and Hebrews 9:4 | stands as written |
+| R02-078 | "To this day" in 1 Kings and the date of its writing | stands as written |
+| R02-079 | Solomon's stalls of horses: 40,000 (1 Kings 5:6) and 4,000 (2 Chronicles 9:25) | stands as written |
+| R02-080 | Jeroboam in the assembly at Shechem (1 Kings 12:2-3) and called to the assembly (12:20) | stands as written |
+| R02-081 | "This day; and what? even now" (1 Kings 14:14) | stands as written |
+| R02-082 | YHWH sends a lying spirit into the mouth of Ahab's prophets (1 Kings 22:19-23) | stands as written |
+| R02-083 | "And he saw" or "and he feared" (1 Kings 19:3) | stands as written |
+| R02-084 | The feeding accounts of the Gospels and 2 Kings 4:42-44 | stands as written |
+| R02-085 | Egypt as a broken reed: 2 Kings 18:21 (and Isaiah 36:6) and Ezekiel 29:6-7 | stands as written |
+| R02-086 | «שָׂטָן» in 1 Chronicles 21:1 and YHWH's anger in 2 Samuel 24:1 | J-20 |
+| R02-087 | Saul "did not seek YHWH" (1 Chronicles 10:14) and "Saul inquired of YHWH" (1 Samuel 28:6) | J-19 |
+| R02-088 | Differences of names and numbers between 1 Chronicles and its parallels | stands as written |
+| R02-089 | 1 Chronicles 28:20 and Haggai 2:4 | stands as written |
+| R02-090 | The relations among 1-2 Chronicles, Ezra, Nehemiah and Malachi | stands as written |
+| R02-091 | The father of Zerubbabel (1 Chronicles 3:19) and the Greek of 17:14 and 29:23 | stands as written |
+| R02-092 | The omission of 2 Samuel 7:14b in 1 Chronicles 17:13 | J-21 |
+| R02-093 | Undecided senses in 1 Chronicles | stands as written |
+| R02-094 | The identity of persons, and the genealogical names of 1 Chronicles | stands as written |
+| R02-095 | The division of the numbers at the parbar (1 Chronicles 26:18) | stands as written |
+| R02-096 | 2 Chronicles 16:9 and Zechariah 4:10: the eyes of YHWH that run to and fro in all the earth | stands as written |
+| R02-097 | 2 Chronicles 36:22-23 and Ezra 1:1-3 | stands as written |
+| R02-098 | 2 Chronicles 36:6-7, 21 and Daniel 1:1-2; 9:2 | stands as written |
+| R02-099 | The numbers of 2 Chronicles 22:2 and 36:9 | stands as written |
+| R02-100 | The time of Elijah's letter (2 Chronicles 21:12) | stands as written |
+| R02-101 | High places removed and not removed (2 Chronicles 14:4 / 15:17; 17:6 / 20:33) | stands as written |
+| R02-102 | "A ruler in Israel" (2 Chronicles 7:18) and Micah 5:1 | stands as written |
+| R02-103 | Why the ark had to be set in the house (2 Chronicles 35:3) | stands as written |
+| R02-104 | The founding of the house: Haggai 2:18 (with Zechariah 4:9; 8:9) and Ezra 3:10; 5:16 | stands as written |
+| R02-105 | «כָּבוֹד» in Haggai 2:3, 7, 9: splendour, or the glory of YHWH's presence | stands as written |
+| R02-106 | «חֶמְדַּת כָּל־הַגּוֹיִם» (Haggai 2:7): things or a person | stands as written |
+| R02-107 | The referent of "this people ... this nation" (Haggai 2:14) | stands as written |
+| R02-108 | Textual matters of Haggai: 1:15 with 2:1; 2:5a lacking in the Greek; the Greek pluses at 2:9 and 2:14 | stands as written |
+| R02-109 | Two Matthew links to Haggai | stands as written |
+| R02-110 | The promise to Zerubbabel (Haggai 2:23): the person, the line, or both | stands as written |
+| R02-111 | Haggai 2:9 and Jeremiah 14:13: peace "in this place" | stands as written |
+| R02-112 | The direction of the links between Haggai and Zechariah | stands as written |
+| R02-113 | «מִן־הַיּוֹם הַזֶּה וָמָעְלָה» (Haggai 2:15, 18): forward or backward | stands as written |
+| R02-114 | Hadad-rimmon in the plain of Megiddo (Zechariah 12:11) | stands as written |
+| R02-115 | The shepherd struck in Zechariah 13:7 | stands as written |
+| R02-116 | The pierced one of Zechariah 12:10 | stands as written |
+| R02-117 | The crown and the Branch (Zechariah 6:11-14) | stands as written |
+| R02-118 | The one sent in Zechariah 2:12-15, 4:9 and 6:15 | stands as written |
+| R02-119 | The date of Zechariah 9-14 in the reference of facts | stands as written |
+| R02-120 | Zechariah 3:2 and Jude 9: "the LORD rebuke you" | stands as written |
+| R02-121 | Whether "from another place" (Esther 4:14) and the turning about of the book (9:1, 22) speak of God, in a book whose Hebrew does not name God | stands as written |
+| R02-122 | What the wording contacts with the Joseph narrative mean | stands as written |
+| R02-123 | Those who "made themselves Jews" (Esther 8:17) and "joined themselves" to them (9:27) | stands as written |
+| R02-124 | Which fasts "the matters of the fasts and their cry" (Esther 9:31) refers to | stands as written |
+| R02-125 | Whether Mordecai or Kish was exiled with Jeconiah (Esther 2:6) | stands as written |
+| R02-126 | «כִּי אֵין הַצָּר שֹׁוֶה בְּנֵזֶק הַמֶּלֶךְ» (Esther 7:4b) | stands as written |
+| R02-127 | Whether "children and women" in Esther 8:11 are of the attackers or of the Jews | stands as written |
+| R02-128 | "My messenger", "the Lord", "the messenger of the covenant" (Malachi 3:1) and Elijah (3:23), with John 1:21 and Matthew 11:14; 17:12 | stands as written |
+| R02-129 | The text and sense of Malachi 2:15-16 | stands as written |
+| R02-130 | Are the God-fearers of Malachi 3:16 the speakers of 3:13-15? | stands as written |
+| R02-131 | The time and meaning of Malachi 1:11, and its outside readings | stands as written |
+| R02-132 | «מַלְאָכִי» in Malachi 1:1: the prophet's name, or the title "my messenger" | stands as written |
+| R02-133 | Possible New Testament uptakes of Malachi not made links: 1 Peter 2:9 and Luke 1:78 | stands as written |
+| R02-134 | YHWH's love and hatred (Malachi 1:2-3) and Paul's reading in Romans 9:13 | stands as written |
+| R02-135 | "The king of Assyria" (Ezra 6:22) | stands as written |
+| R02-136 | Which Artaxerxes (Ezra 4:7-23; 7:1) | stands as written |
+| R02-137 | The pointing «אֲדֹנָי» in Ezra 10:3 | stands as written |
+| R02-138 | «עָמְדוּ עַל־זֹאת» (Ezra 10:15) | stands as written |
+| R02-139 | The last clause of Ezra 10:44 | stands as written |
+| R02-140 | The totals of Ezra 1:9-11 and 2:64 | stands as written |
+| R02-141 | Zechariah "son of Iddo" (Ezra 5:1; 6:14) and "son of Berechiah son of Iddo" (Zechariah 1:1) | stands as written |
+| R02-142 | The kind of the relation between Nehemiah 9:33 and Ezra 9:13, 15 | stands as written |
+| R02-143 | The identifiers of the added links in Ezra's records | stands as written |
+| R02-144 | The speaker of the prayer of Nehemiah 9:6-37 | stands as written |
+| R02-145 | Nehemiah 9:17: «בְּמִרְיָם» against the Greek «ἐν Αἰγύπτῳ», and «אֱלוֹהַּ סְלִיחוֹת» against «θεὸς ἐλεήμων» | stands as written |
+| R02-146 | The sense of «מְפֹרָשׁ» (Nehemiah 8:8) | stands as written |
+| R02-147 | The genitive of «חֶדְוַת יְהוָה» (Nehemiah 8:10) | stands as written |
+| R02-148 | The sense of «וּבְכָל־זֹאת» (Nehemiah 10:1) | stands as written |
+| R02-149 | Whose "lords" the nobles of Tekoa refused to serve (Nehemiah 3:5) | stands as written |
+| R02-150 | «אִישׁ שִׁלְחוֹ הַמָּיִם» (Nehemiah 4:17) | stands as written |
+| R02-151 | Persons of uncertain identity in Nehemiah | stands as written |
+| R02-152 | The source of John 6:31, "bread from heaven he gave them to eat" | stands as written |
+| R02-153 | 2 Maccabees 1:18-36 (Nehemiah and the fire of the altar) | stands as written |
+| R02-154 | James 2:14-26 beside Romans 3:27-4:25 and Galatians 2:16-3:9, and the senses of δικαιόω and πίστις | stands as written |
+| R02-155 | The source, subject and sense of James 4:5 | stands as written |
+| R02-156 | James 5:6b «οὐκ ἀντιτάσσεται ὑμῖν»: statement or question, and its subject | stands as written |
+| R02-157 | Who "the twelve tribes in the dispersion" are (James 1:1) | stands as written |
+| R02-158 | Whether the rich man of James 1:10 is a brother | stands as written |
+| R02-159 | James 2:1: question or command, and the construction of τῆς δόξης | stands as written |
+| R02-160 | Where the objector's words end (James 2:18-19) | stands as written |
+| R02-161 | The syntax of James 3:6 | stands as written |
+| R02-162 | Whether «φονεύετε» (James 4:2) is meant literally | stands as written |
+| R02-163 | Whose soul is saved and whose sins are covered (James 5:20) | stands as written |
+| R02-164 | Who "the Lord" is in James where the text does not name him | stands as written |
+| R02-165 | "The good name called over you" (James 2:7) | stands as written |
+| R02-166 | The sense of ἀπείραστος (James 1:13) | stands as written |
+| R02-167 | The time of the coming of the Lord that "has drawn near" (James 5:8-9), and the time and scope of the discourses of Luke 17:20-37 and 21:5-36 | J-34 |
+| R02-168 | Who "us" are in James 1:18 | stands as written |
+| R02-169 | Luke 22:19-20 and 1 Corinthians 11:23-25 | stands as written |
+| R02-170 | 1 Timothy 5:18 quotes Luke 10:7 beside Deuteronomy 25:4 under "the scripture says" | J-35 |
+| R02-171 | "Seeing the kingdom of God" (Luke 9:27; Mark 9:1) and the transfiguration that follows | J-36 |
+| R02-172 | Whether Luke 19:38 fulfils 13:35 | stands as written |
+| R02-173 | "The times of the nations" (Luke 21:24) | stands as written |
+| R02-174 | The reading at Nazareth stops before "the day of vengeance" (Isaiah 61:2b), and Luke 21:22 | stands as written |
+| R02-175 | The number of those sent (Luke 10:1, 17) and the nations of Genesis 10 | stands as written |
+| R02-176 | Who hides the passion saying (Luke 9:45; 18:34) and who opens the mind (24:45) | stands as written |
+| R02-177 | Passages of Luke whose attestation is in question | stands as written |
+| R02-178 | The plural "days of the Son of Man" (Luke 17:22, 26) and the singular "his day" (17:24, 30) | stands as written |
+| R02-179 | The torn curtain of the temple (Luke 23:45) | stands as written |
+| R02-180 | Senses not settled in Luke: ἐπιούσιος (11:3), ἐντὸς ὑμῶν (17:21), χριστὸς κύριος (2:11) | stands as written |
+| R02-181 | Names in Luke's genealogy: Ἰωβήλ (3:32) and Καϊνάμ (3:36) | J-22 |
+| R02-182 | The speaker of Luke 7:29-30 | stands as written |
+| R02-183 | Luke 4:8 «προσκυνήσεις» against Rahlfs Deuteronomy 6:13 «φοβηθήσῃ» | stands as written |
+| R02-184 | The order of 1 Peter and 2 Peter, and whether 2 Peter 3:1-2 refers back to 1 Peter | J-37 |
+| R02-185 | The spirits in prison (1 Peter 3:19), the angels who sinned (2 Peter 2:4; Jude 6) and the sons of God of Genesis 6:1-4 | J-08 |
+| R02-186 | Who the hearers of 1 Peter were | stands as written |
+| R02-187 | In what respect the wife is the "weaker vessel" (1 Peter 3:7) | stands as written |
+| R02-188 | The referent of Babylon (1 Peter 5:13) | stands as written |
+| R02-189 | "To this they were also appointed" (1 Peter 2:8) | stands as written |
+| R02-190 | The referent of κύριος in 1 Peter 2:13 (διὰ τὸν κύριον) | stands as written |
+| R02-191 | The judge of the living and the dead (1 Peter 4:5) | stands as written |
+| R02-192 | The kind of the link from 1 Peter 2:24 to Isaiah 53:5 | stands as written |
+| R02-193 | The order of the letters of John, and their relation to John's Gospel and Revelation | stands as written |
+| R02-194 | Who the opponents of 1 John were | stands as written |
+| R02-195 | "Whoever says he has no sin deceives himself" (1 John 1:8-10) and "whoever is begotten of God does not sin and cannot sin" (3:6, 9; 5:18) | stands as written |
+| R02-196 | Little children, fathers and young men (1 John 2:12-14) | stands as written |
+| R02-197 | «ὁ λόγος τῆς ζωῆς» (1 John 1:1) and «τὸν ἀπ’ ἀρχῆς» (2:13-14) | stands as written |
+| R02-198 | The syntax of 1 John 3:19-20 | stands as written |
+| R02-199 | Water and blood (1 John 5:6-8) | stands as written |
+| R02-200 | What "the idols" are (1 John 5:21) | stands as written |
+| R02-201 | "Sin unto death" (1 John 5:16-17) | stands as written |
+| R02-202 | The referent of οὗτος in 1 John 5:20, "this is the true God and eternal life" | stands as written |
+| R02-203 | "Antichrist is coming" and "many antichrists have come" (1 John 2:18, 22; 4:3), and 2 Thessalonians 2:3-12 and Revelation 13 | J-38 |
+| R02-204 | Who «ὁ γεννηθεὶς ἐκ τοῦ θεοῦ» is (1 John 5:18) | stands as written |
+| R02-205 | What the "seed" of 1 John 3:9 is | stands as written |
+| R02-206 | The referent of αὐτός and "him" in 1 John (God or the Son) | stands as written |
+| R02-207 | ἱλασμός (1 John 2:2; 4:10): propitiation, expiation, or both | stands as written |
+| R02-208 | Observations of 1 John left for a second analyst | stands as written |
+| R02-209 | The variant at 1 John 2:20 (πάντες or πάντα), on which the link to Jeremiah 31:34 partly rests | stands as written |
+| R02-210 | The elect lady, her children and her elect sister (2 John 1, 5, 13) | stands as written |
+| R02-211 | Whether "the truth that abides in us and will be with us forever" (2 John 2) is the Spirit of truth of John 14:16-17 | stands as written |
+| R02-212 | The time of «ἐρχόμενον ἐν σαρκί» (2 John 7) | stands as written |
+| R02-213 | The genitive in «ἡ διδαχὴ τοῦ Χριστοῦ» (2 John 9) | stands as written |
+| R02-214 | What the elder "wrote to the church" (3 John 9) | stands as written |
+| R02-215 | Whose name is "the Name" (3 John 7) | stands as written |
+| R02-216 | Two undecided senses in 3 John: ἐν ἀληθείᾳ (1) and τῇ ἀληθείᾳ with συνεργοί (8) | stands as written |
+| R02-217 | Whether Demetrius carries the letter (3 John 12) | stands as written |
+| R02-218 | "The friends" (3 John 15): a name drawn from Jesus' word, or the common word | stands as written |
+| R02-219 | How "the truth itself" bears witness to Demetrius (3 John 12) | stands as written |
+| R02-220 | Whether «Εἰρήνη σοι» (3 John 15) confers peace or is a greeting only | stands as written |
+| R02-221 | The subject of Jude 5 (Ἰησοῦς, κύριος or θεός) and the place of ἅπαξ | stands as written |
+| R02-222 | The direction of the shared wording of Jude and 2 Peter | J-39 |
+| R02-223 | Who κύριος is in Jude 9 and 14: God, or the Lord Jesus Christ | stands as written |
+| R02-224 | κυριότης in Jude 8: the Lord's lordship or a rank of powers | stands as written |
+| R02-225 | The sense of «διακρινομένους» (Jude 22): "wavering" or "disputing" | stands as written |
+| R02-226 | The text of Jude 22-23: three groups (SBLGNT) or two | stands as written |
+| R02-227 | Other undecided variants in Jude: 4 (+ θεόν), 15, 16 | stands as written |
+| R02-228 | πίστις (Ἰησοῦ) Χριστοῦ: faith in Christ, or the faithfulness of Christ | J-40 |
+| R02-229 | ἐξ ἀκοῆς πίστεως (Gal 3:2, 5): "hearing with faith" or "the message of faith" | stands as written |
+| R02-230 | The meaning of Gal 3:20, "the mediator is not of one, but God is one" | stands as written |
+| R02-231 | τὰ στοιχεῖα (τοῦ κόσμου): elementary principles, physical elements, or heavenly bodies and powers (Gal 4:3, 9; Col 2:8, 20; 2 Pet 3:10, 12) | J-41 |
+| R02-232 | Whom "the Israel of God" (Gal 6:16) names | stands as written |
+| R02-233 | Where Paul's words to Cephas end (Gal 2:14, 2:16 or 2:21) | stands as written |
+| R02-234 | ἐπάθετε (Gal 3:4): "suffered" or "experienced" | stands as written |
+| R02-235 | Who "some from James" and "those of the circumcision" (Gal 2:12) were | stands as written |
+| R02-236 | Paul's visits to Jerusalem in Galatians and in Acts, with the date and the addressees of Galatians | stands as written |
+| R02-237 | The law given through angels (Gal 3:19; Acts 7:53; Heb 2:2) and Deut 33:2 in the Greek | stands as written |
+| R02-238 | The scope of "us" in Gal 3:13-14 and 4:5 | stands as written |
+| R02-239 | οἱ περιτεμνόμενοι (Gal 6:13), and its variant | stands as written |
+| R02-240 | πνεῦμα in Gal 6:1: a human disposition or the Holy Spirit | stands as written |
+| R02-241 | Whether Paul's illness was of the eyes (Gal 4:13-15; 6:11) | stands as written |
+| R02-242 | Ishmael's "persecution" of Isaac (Gal 4:29; Gen 21:9) | stands as written |
+| R02-243 | The upper bound of the date of Hebrews in the reference of facts (AD 68) | stands as written |
+| R02-244 | Heb 1:8 «Ὁ θρόνος σου ὁ θεός» and Ps 45:7-8 (vocative or nominative) | J-12 |
+| R02-245 | The text of Heb 2:9: χωρὶς θεοῦ or χάριτι θεοῦ | stands as written |
+| R02-246 | The impossibility of renewing to repentance (Heb 6:4-6) | stands as written |
+| R02-247 | The θυμιατήριον of Heb 9:4 and its place | stands as written |
+| R02-248 | "Daily" (καθ’ ἡμέραν) at Heb 7:27 against the yearly Day of Atonement | stands as written |
+| R02-249 | The subject of Heb 11:11: Abraham or Sarah | stands as written |
+| R02-250 | Which departure Heb 11:27 means | stands as written |
+| R02-251 | The referent of αὐτήν in Heb 12:17: the repentance or the blessing | stands as written |
+| R02-252 | «διὰ πνεύματος αἰωνίου» (Heb 9:14): the Holy Spirit or Christ's own spirit | stands as written |
+| R02-253 | The source and text form of Heb 1:6: Deut 32:43 (Greek), the Odes, or Ps 97:7 | J-15 |
+| R02-254 | "The reproach of the Christ" (Heb 11:26) | stands as written |
+| R02-255 | The form and source of Heb 13:5, "I will never leave you nor forsake you" | J-17 |
+| R02-256 | Ps 40:7: σῶμα (Hebrews) against ὠτία (Rahlfs) and "ears" (Hebrew) | J-14 |
+| R02-257 | The referent of τὸν κύριον in Heb 12:14 | stands as written |
+| R02-258 | διαθήκη at Heb 9:16-17: covenant or testament | stands as written |
+| R02-259 | "The first tent" (Heb 9:8) and "the greater and more perfect tent" (9:11) | stands as written |
+| R02-260 | The leaders of Heb 13:7, 17, 24 | stands as written |
+| R02-261 | ὑπόστασις at Heb 3:14 and 11:1 | stands as written |
+| R02-262 | Senses in Hebrews that the matrix claims had resolved, kept open | stands as written |
+
+## Part R03 (`register/r03-register.md`)
+
+| Entry | Heading | In this register |
+|---|---|---|
+| R03-A01 | Signatures on the reference of facts | J-01 |
+| R03-A02 | Links between books whose order of writing the reference of facts leaves open: the general rule | stands as written |
+| R03-A03 | The relative order of Romans, 1-2 Corinthians, Galatians and Philippians, and the place of writing of Philippians | stands as written |
+| R03-A04 | Links between the letters of one sending: Ephesians, Colossians, Philemon (with Philippians and 1 Peter) | stands as written |
+| R03-A05 | The letters to Timothy and Titus: their order among themselves, and against Acts, Matthew and 1 Peter | stands as written |
+| R03-A06 | Parallel accounts: accounts of the same event or saying in the Gospels, Acts and the letters | stands as written |
+| R03-A07 | Links that point from the earlier text to the later, and duplicates awaiting removal at the far end | stands as written |
+| R03-A08 | Letters and the words of Jesus recorded in Gospels written later or in overlapping years | stands as written |
+| R03-A09 | The same author's wording in two letters: restatement, formula, or expression | J-05 |
+| R03-A10 | Relations that rest only on a shared personal name | stands as written |
+| R03-A11 | Names of the kinds of link | stands as written |
+| R03-A12 | Relations shown in only one form of the Old Testament text, or on sense alone across languages | stands as written |
+| R03-A13 | Composite citations, and citations of Scripture that name no passage or whose wording no text has | stands as written |
+| R03-A14 | Writings outside the canon that share wording with the New Testament | stands as written |
+| R03-A15 | Textual variants that bear on meaning: how they are recorded | J-06 |
+| R03-A16 | Passages that the edition omits or prints in double brackets | stands as written |
+| R03-A17 | Romans 16:25-27, absent from the project's text of Romans | stands as written |
+| R03-A18 | Passage boundaries and passage identifiers | stands as written |
+| R03-A19 | The project's speaker-class labels | stands as written |
+| R03-A20 | Sources to be added to the library | J-07 |
+| R03-A21 | Queue files named by one analyst and not found by another | stands as written |
+| R03-001 | θεοδίδακτοι (1 Thess 4:9) and Isa 54:13: link or observation | stands as written |
+| R03-002 | εἰς τέλος and the aorist ἔφθασεν (1 Thess 2:16) | stands as written |
+| R03-003 | "The Jews" of 1 Thess 2:14-16, and whether the passage is part of the letter | stands as written |
+| R03-004 | "All his holy ones" at the coming of the Lord (1 Thess 3:13; 2 Thess 1:10) | stands as written |
+| R03-005 | τὸ ἑαυτοῦ σκεῦος κτᾶσθαι (1 Thess 4:4): body or wife | stands as written |
+| R03-006 | κύριος where the text does not say whether God or the Lord Jesus is meant | stands as written |
+| R03-007 | "Our letter" (2 Thess 2:15): is it 1 Thessalonians? | stands as written |
+| R03-008 | Εἰρήνη καὶ ἀσφάλεια (1 Thess 5:3) as a Roman political slogan | stands as written |
+| R03-009 | The sense of σαίνεσθαι (1 Thess 3:3) | stands as written |
+| R03-010 | The restrainer, the man of lawlessness, the apostasy and the temple of God (2 Thess 2:3-7) | stands as written |
+| R03-011 | "Our God and Saviour / Lord Jesus Christ": one person or two (2 Thess 1:12; 2 Pet 1:1; Titus 2:13) | stands as written |
+| R03-012 | ἀπαρχήν or ἀπ’ ἀρχῆς (2 Thess 2:13) | stands as written |
+| R03-013 | Whether later Scripture takes up 2 Thess 2:1-12 (1 John 2:18; 4:3; Rev 13:13-14; 19:20; 2 Pet 3:15-17) | J-38 |
+| R03-014 | ἀπὸ τοῦ πονηροῦ: the evil one or evil (2 Thess 3:3; Matt 6:13; 5:37) | stands as written |
+| R03-015 | ἀπὸ προσώπου τοῦ κυρίου (2 Thess 1:9): separation or source | stands as written |
+| R03-016 | The order of 2 Peter and Jude, and the direction of their shared wording | J-39 |
+| R03-017 | ἰδίας ἐπιλύσεως (2 Pet 1:20): the prophet's own interpretation or the reader's | stands as written |
+| R03-018 | τὰ στοιχεῖα (Gal 4:3, 9; Col 2:8, 20; 2 Pet 3:10, 12) | J-41 |
+| R03-019 | "The second letter" (2 Pet 3:1) and 1 Peter | J-37 |
+| R03-020 | "The fathers" (2 Pet 3:4) | stands as written |
+| R03-021 | Paul's letters in 2 Pet 3:15-16, "the other Scriptures", and the scope of πᾶσα γραφή (2 Tim 3:16) | stands as written |
+| R03-022 | The angels who sinned (2 Pet 2:4), the δόξαι (2:10-11), Jude 6, the spirits in prison (1 Pet 3:19-20) and Gen 6:1-4 | J-08 |
+| R03-023 | The reading and sense of εὑρεθήσεται (2 Pet 3:10) | stands as written |
+| R03-024 | σπεύδοντας (2 Pet 3:12): "hastening" the day or "eagerly desiring" it | stands as written |
+| R03-025 | The punctuation and sense of 2 Pet 1:19 | stands as written |
+| R03-026 | The subject of 2 Pet 2:20-22: the false teachers or those they bait | stands as written |
+| R03-027 | The command of silence (1 Cor 14:34-35) against women praying and prophesying (11:5), and the unnamed law of 14:34 | stands as written |
+| R03-028 | Μὴ ὑπὲρ ἃ γέγραπται (1 Cor 4:6) | stands as written |
+| R03-029 | κατὰ τὰς γραφάς (1 Cor 15:3-4): which Scriptures | stands as written |
+| R03-030 | The rulers of this age (1 Cor 2:6, 8), the ruler of the authority of the air (Eph 2:2), and the ruler of this world (John 12:31; 14:30; 16:11) | stands as written |
+| R03-031 | The "so-called gods" (1 Cor 8:5; 10:20) and the gods of the nations | J-11 |
+| R03-032 | ἐξουσία on the head, and "because of the angels" (1 Cor 11:10) | stands as written |
+| R03-033 | Baptism on behalf of the dead (1 Cor 15:29) | stands as written |
+| R03-034 | The man and the virgin (1 Cor 7:36-38) | stands as written |
+| R03-035 | Twenty-three thousand (1 Cor 10:8) against twenty-four thousand (Num 25:9) | J-16 |
+| R03-036 | Hos 13:14, cited in 1 Cor 15:55: promise or threat | J-29 |
+| R03-037 | Theodotion at Isa 25:8 (κατεπόθη ὁ θάνατος εἰς νῖκος, 1 Cor 15:54) | stands as written |
+| R03-038 | Unmarked quotations of the Corinthians' own words (1 Cor 6:12, 13a; 7:1b; 8:1, 4) | stands as written |
+| R03-039 | κεφαλή in 1 Cor 11:3 | stands as written |
+| R03-040 | Which sending of Titus and the brother 2 Cor 12:18 refers to | stands as written |
+| R03-041 | The offender of 2 Cor 2:5-11 and 7:12, and the letter written "with many tears" (2:4; 7:8) | stands as written |
+| R03-042 | The "super-apostles" (2 Cor 11:5; 12:11) and the "false apostles" (11:13) | stands as written |
+| R03-043 | The Lord and the Spirit in 2 Cor 3:16-18 | stands as written |
+| R03-044 | The second ἁμαρτία of 2 Cor 5:21 | stands as written |
+| R03-045 | κατοπτριζόμενοι (2 Cor 3:18) | stands as written |
+| R03-046 | How the "two or three witnesses" of 2 Cor 13:1 apply | stands as written |
+| R03-047 | The "third heaven" (2 Cor 12:2) and "paradise" (12:4) | stands as written |
+| R03-048 | Whose righteousness "remains for ever" (2 Cor 9:9) | stands as written |
+| R03-049 | The subject of καταργεῖται (2 Cor 3:14) | stands as written |
+| R03-050 | Silvanus (2 Cor 1:19) and Silas (Acts 15-18): one person? | stands as written |
+| R03-051 | The referent of θεός in Rom 9:5 | stands as written |
+| R03-052 | The ἐγώ of Rom 7:7-25 | stands as written |
+| R03-053 | πίστις (Ἰησοῦ) Χριστοῦ: faith in Christ or the faithfulness of Christ | J-40 |
+| R03-054 | δικαιοσύνη θεοῦ: God's own righteousness or the righteousness he gives | stands as written |
+| R03-055 | ἱλαστήριον (Rom 3:25) | stands as written |
+| R03-056 | τέλος νόμου (Rom 10:4) | stands as written |
+| R03-057 | "All Israel" (Rom 11:26) and the time of its salvation | stands as written |
+| R03-058 | The plus in Rahlfs Ps 13:3 (= Rom 3:13-18) | stands as written |
+| R03-059 | Ἰουδαίῳ τε πρῶτον: order in time or precedence | stands as written |
+| R03-060 | Ἰουνίαν and ἐπίσημοι ἐν τοῖς ἀποστόλοις (Rom 16:7) | stands as written |
+| R03-061 | Coals of fire (Rom 12:20; Prov 25:22) | J-24 |
+| R03-062 | Rom 2:15 and Jer 31(38):33 | stands as written |
+| R03-063 | Rufus (Rom 16:13) and Mark 15:21 | stands as written |
+| R03-064 | Who are "we" in Eph 1:11-12 (τοὺς προηλπικότας ἐν τῷ Χριστῷ) | stands as written |
+| R03-065 | ἐκληρώθημεν (Eph 1:11) | stands as written |
+| R03-066 | The grammar of Eph 1:23 (τὸ πλήρωμα τοῦ τὰ πάντα ἐν πᾶσιν πληρουμένου) | stands as written |
+| R03-067 | The prophets of Eph 2:20 | stands as written |
+| R03-068 | The object of the four dimensions (Eph 3:18) | stands as written |
+| R03-069 | The descent of Eph 4:9 (κατέβη εἰς τὰ κατώτερα μέρη τῆς γῆς) | stands as written |
+| R03-070 | The washing (λουτρόν) of Eph 5:26 and Titus 3:5 | stands as written |
+| R03-071 | ἐντολὴ πρώτη ἐν ἐπαγγελίᾳ (Eph 6:2) | stands as written |
+| R03-072 | The land clause left out of the fifth commandment (Eph 6:3) | stands as written |
+| R03-073 | The evil day (Eph 6:13) | stands as written |
+| R03-074 | The construal of τὴν ἔχθραν (Eph 2:14-15) | stands as written |
+| R03-075 | ἐν πνεύματι (Eph 5:18; 2:22; 3:5; 6:18) | stands as written |
+| R03-076 | Eph 4:8 (ἔδωκεν) and Ps 68:19 (Greek ἔλαβες; Hebrew לָקַחְתָּ) | J-13 |
+| R03-077 | Whether ἀνακεφαλαιώσασθαι (Eph 1:10) is to be heard with κεφαλή (1:22; 4:15; 5:23) | stands as written |
+| R03-078 | "The name above every name" (Phil 2:9) | stands as written |
+| R03-079 | The opponents of Phil 1:28, 3:2 and 3:18-19: one group or more | stands as written |
+| R03-080 | Senses left undecided in Philippians | stands as written |
+| R03-081 | Isaiah 53 behind Phil 2:7, Mark 10:45 and 14:24 | stands as written |
+| R03-082 | Partition theories of Philippians | stands as written |
+| R03-083 | Clement of Phil 4:3 | stands as written |
+| R03-084 | "The holy ones in the light" (Col 1:12) | stands as written |
+| R03-085 | "What is lacking of the afflictions of Christ" (Col 1:24) | stands as written |
+| R03-086 | Whose "body of the flesh" is put off, and what "the circumcision of Christ" is (Col 2:11) | stands as written |
+| R03-087 | "The letter from Laodicea" (Col 4:16) | stands as written |
+| R03-088 | Col 1:15-20 and Prov 8:22-31 | J-23 |
+| R03-089 | The practice opposed in Col 2:18 | stands as written |
+| R03-090 | Whether Rev 3:14 (ἡ ἀρχὴ τῆς κτίσεως τοῦ θεοῦ) takes up Col 1:15, 18 | stands as written |
+| R03-091 | Whether Acts 26:18 takes up Col 1:12-14 | stands as written |
+| R03-092 | Whether the passive ἐχωρίσθη with ἵνα (Phlm 1:15) states a purpose of God | stands as written |
+| R03-093 | "Even beyond what I say" (Phlm 1:21): freedom for Onesimus, or his return to Paul's service | stands as written |
+| R03-094 | πρεσβύτης (Phlm 1:9): "old man" or "envoy" | stands as written |
+| R03-095 | Whose house is meant by κατ’ οἶκόν σου (Phlm 1:2) | stands as written |
+| R03-096 | To whom the ὑπακοή of Phlm 1:21 is owed | stands as written |
+| R03-097 | Phlm 1:15-16 and the law of the brother who is not to serve as a slave (Lev 25:39-46), or of the slave "for ever" (Exod 21:5-6; Deut 15:12-17) | stands as written |
+| R03-098 | ἡ κοινωνία τῆς πίστεώς σου (Phlm 1:6) | stands as written |
+| R03-099 | αἰώνιον (Phlm 1:15): "permanently" or "eternally" | stands as written |
+| R03-100 | συναιχμάλωτος (Phlm 1:23): literal or figurative | stands as written |
+| R03-101 | "This generation" and the time sayings (Matt 10:23; 16:28; 24:34; Mark 13:24-30; Luke 21:32) | J-34 |
+| R03-102 | The darkened sun and falling stars (Matt 24:29; Mark 13:24-25): literal, or the prophets' figure for judgement in history | stands as written |
+| R03-103 | "The least of these my brothers" (Matt 25:40) | stands as written |
+| R03-104 | ταύτῃ τῇ πέτρᾳ (Matt 16:18) | stands as written |
+| R03-105 | The ἔθνος of Matt 21:43, and whether πάντα τὰ ἔθνη (24:14; 25:32; 28:19) includes Israel | stands as written |
+| R03-106 | Ναζωραῖος κληθήσεται (Matt 2:23) | stands as written |
+| R03-107 | Matt 27:9-10: "Jeremiah the prophet" for words closest to Zech 11:12-13 | J-32 |
+| R03-108 | "Zechariah son of Barachiah" (Matt 23:35) | J-33 |
+| R03-109 | Binding and loosing (Matt 16:19; 18:18) and the future perfect periphrasis | stands as written |
+| R03-110 | The third set of fourteen generations (Matt 1:17) | stands as written |
+| R03-111 | ἐπιούσιος (Matt 6:11; Luke 11:3) and βιάζεται (Matt 11:12) | stands as written |
+| R03-112 | Matthew's agreement with the Alexandrian text of Zech 13:7 (Matt 26:31) | stands as written |
+| R03-113 | χάριν ἀντὶ χάριτος (John 1:16) | stands as written |
+| R03-114 | The "gods" of Ps 82:6 cited at John 10:34-36 | stands as written |
+| R03-115 | The coming of Jesus in John (14:3; 14:18-23; 16:16-22; 21:22-23) | stands as written |
+| R03-116 | "The Father is greater than I" (John 14:28) | stands as written |
+| R03-117 | The day and hour of the crucifixion (John 18:28; 19:14, 31) against Mark 14:12 and 15:25 | stands as written |
+| R03-118 | John 21 and the "we" of 21:24 | stands as written |
+| R03-119 | The sequence at John 14:31 and chapters 15-17 | stands as written |
+| R03-120 | The subject of "he has blinded their eyes" (John 12:40) and of "he saw his glory" (12:41) | stands as written |
+| R03-121 | ἐκάθισεν (John 19:13): Pilate sat, or he seated Jesus | stands as written |
+| R03-122 | παρέδωκεν τὸ πνεῦμα (John 19:30) | stands as written |
+| R03-123 | The construal of John 8:25 (Τὴν ἀρχὴν ὅ τι καὶ λαλῶ ὑμῖν;) | stands as written |
+| R03-124 | ἀγαπάω and φιλέω in John 21:15-17 | stands as written |
+| R03-125 | ἐμβριμάομαι (John 11:33, 38) | stands as written |
+| R03-126 | κατέλαβεν (John 1:5) | stands as written |
+| R03-127 | The boundaries of the speeches in John 3:10-21 and 3:27-36 | stands as written |
+| R03-128 | One occasion or two (Mark 10:41-45 and Luke 22:24-27; Mark 11:15-17 and John 2:13-17) | stands as written |
+| R03-129 | The fuller sense of ἐγώ εἰμι (Mark 6:50; 14:62) and the name of Exod 3:14 | J-10 |
+| R03-130 | The passive "handed over" and the agency of God (Mark 9:31; 10:33; 14:21, 41) | stands as written |
+| R03-131 | Abiathar at Mark 2:26 | J-18 |
+| R03-132 | Herodias' first husband (Mark 6:17) and Josephus | stands as written |
+| R03-133 | Mary the mother of James and Joses (Mark 15:40, 47; 16:1) and the brothers of Jesus (6:3) | stands as written |
+| R03-134 | Psalm 22 at Mark 15:34: the opening cry, or the whole psalm | stands as written |
+| R03-135 | The centurion's υἱὸς θεοῦ (Mark 15:39) | stands as written |
+| R03-136 | ἀπέχει (Mark 14:41) and ἐπιβαλών (14:72) | stands as written |
+| R03-137 | The young man (νεανίσκος) of Mark 14:51-52 and 16:5 | stands as written |
+| R03-138 | Mark 9:1 (Luke 9:27; Matt 16:28) and the transfiguration | J-36 |
+| R03-139 | What Saul's companions heard, and how they stood or fell (Acts 9:7; 22:9; 26:14) | stands as written |
+| R03-140 | ἀναστήσας Ἰησοῦν (Acts 13:33): raising from the dead, or raising up | stands as written |
+| R03-141 | The wording and text of Acts 20:28 | stands as written |
+| R03-142 | How Acts 15:21 grounds the four abstentions of 15:20 | stands as written |
+| R03-143 | "Through the Spirit not to go up" (Acts 21:4), "bound in the Spirit" (20:22), and "the will of the Lord be done" (21:14) | stands as written |
+| R03-144 | "None of you will see my face again" (Acts 20:25, 38), and the setting of 2 Timothy against the end of Acts | stands as written |
+| R03-145 | Why Stephen sees the Son of Man standing (Acts 7:55-56) | stands as written |
+| R03-146 | ἐν ὀλίγῳ (Acts 26:28-29) | stands as written |
+| R03-147 | Which visit to Jerusalem in Acts is the visit of Gal 2:1-10 | stands as written |
+| R03-148 | Paul's preaching "throughout all the region of Judea" (Acts 26:20) and "unknown by face to the churches of Judea" (Gal 1:22) | stands as written |
+| R03-149 | Who watched the gates of Damascus: "the Jews" (Acts 9:23-24) or "the ethnarch of Aretas the king" (2 Cor 11:32) | stands as written |
+| R03-150 | Timothy's movements (Acts 17:14-15; 18:5) and 1 Thess 3:1-2 | stands as written |
+| R03-151 | ἀπερίτμητοι καρδίαις καὶ τοῖς ὠσίν (Acts 7:51) and Jer 6:10 | stands as written |
+| R03-152 | "Restore the kingdom to Israel" (Acts 1:6) | stands as written |
+| R03-153 | Whether the turn to the nations at Acts 28:25-28 is final for Israel | stands as written |
+| R03-154 | James's citation of Amos 9:11-12 after the Greek (Acts 15:16-18) | stands as written |
+| R03-155 | Stephen's citation of Amos 5:25-27 (Acts 7:42-43) | J-27 |
+| R03-156 | "In the last days" (Acts 2:17) where Joel 3:1 LXX reads μετὰ ταῦτα | stands as written |
+| R03-157 | The breaking of bread in the ship (Acts 27:35) | stands as written |
+| R03-158 | "We have not even heard whether there is a Holy Spirit" (Acts 19:2) | stands as written |
+| R03-159 | 1 Tim 5:18: does ἡ γραφή govern the saying in Luke's wording, and does the link bear on the date of Luke? | J-35 |
+| R03-160 | 1 Tim 2:15: who "will be saved", in what sense, and what "the childbearing" is | stands as written |
+| R03-161 | αὐθεντέω (1 Tim 2:12) | stands as written |
+| R03-162 | μιᾶς γυναικὸς ἀνήρ / ἑνὸς ἀνδρὸς γυνή (1 Tim 3:2, 12; 5:9; Titus 1:6) | stands as written |
+| R03-163 | γυναῖκας at 1 Tim 3:11: women serving as deacons, or wives of deacons | stands as written |
+| R03-164 | Whether ἐπίσκοπος and πρεσβύτερος name one office | stands as written |
+| R03-165 | Whether Revelation takes up 1 Tim 6:15 in the double title of the Lamb (Rev 17:14; 19:16), or Deut 10:17 or the Old Greek of Dan 4:37 | stands as written |
+| R03-166 | Which text of the Decalogue the vice list of 1 Tim 1:9-10 follows | stands as written |
+| R03-167 | μάλιστα at 1 Tim 4:10 | stands as written |
+| R03-168 | The laying on of hands at 1 Tim 5:22: appointment, or the restoration of a penitent | stands as written |
+| R03-169 | Hymenaeus and Alexander (1 Tim 1:20; 2 Tim 2:17; 4:14; Acts 19:33) | stands as written |
+| R03-170 | 1 Tim 2:14 beside Rom 5:12-19 | stands as written |
+| R03-171 | What "the Spirit says expressly" (1 Tim 4:1) refers to | stands as written |
+| R03-172 | τὴν παραθήκην μου (2 Tim 1:12) | stands as written |
+| R03-173 | The referents of ὑπ’ αὐτοῦ and ἐκείνου (2 Tim 2:26) | stands as written |
+| R03-174 | The fourth line of the faithful saying (2 Tim 2:13): assurance or warning | stands as written |
+| R03-175 | ἀπὸ τούτων (2 Tim 2:21) | stands as written |
+| R03-176 | Whether 2 Tim 2:19-21 takes up Isa 52:11 | stands as written |
+| R03-177 | Γαλατία in 2 Tim 4:10: Galatia in Asia Minor, or Gaul | stands as written |
+| R03-178 | The genitive in ὁ τῆς δικαιοσύνης στέφανος (2 Tim 4:8) | stands as written |
+| R03-179 | λαὸς περιούσιος at Deut 26:18: in Rahlfs, absent in Swete | stands as written |
+| R03-180 | Senses left undecided in Titus | stands as written |
+| R03-181 | The Cretan prophet and the Greek of the Cretan line (Titus 1:12) | stands as written |
+| R03-182 | "A people for his own possession" (Titus 2:14; 1 Pet 2:9; Mal 3:17) | stands as written |
+| R03-183 | The date of Revelation in the reference of facts | stands as written |
+| R03-184 | Whether Rev 1:7 takes up Matt 24:30, or both take up Dan 7:13 and Zech 12:10 | stands as written |
+| R03-185 | The kings from the east and the drying of the Euphrates (Rev 16:12) | stands as written |
+| R03-186 | The place of Rev 19:11-21:8 in the structure: one sequence after the fall of Babylon, or a new vision that recapitulates | stands as written |
+| R03-187 | Where the third woe is (Rev 11:14) | stands as written |
+| R03-188 | The 144,000 and the great multitude; the tribes without Dan (Rev 7) | stands as written |
+| R03-189 | The first resurrection and the thousand years (Rev 20:4-6) | stands as written |
+| R03-190 | What the nearness of ἐν τάχει and ἐγγύς covers (Rev 1:1, 3; 22:6, 7, 10, 12, 20) | stands as written |
+| R03-191 | The angels of the seven churches (Rev 1:20) | stands as written |
+| R03-192 | The great city of Rev 11:8, and Babylon and any historical city | stands as written |
+| R03-193 | The two witnesses (Rev 11:3-6) | stands as written |
+| R03-194 | The grain harvest of Rev 14:14-16: a gathering of the saints, or a judgement like the vintage | stands as written |
+| R03-195 | The identity of John (Rev 1:1, 4, 9; 22:8-9) | stands as written |
+| R03-196 | The seven spirits (Rev 1:4; 3:1; 4:5; 5:6) | stands as written |
+| R03-197 | The beast and the number 666 (Rev 13:18) | stands as written |
+| R03-198 | The background of the Lamb (ἀρνίον) | stands as written |
+
+Entries: 790 (r01 309, R02 262, R03 219). Joined into J-01 to J-41: 84. Standing as written: 706.
