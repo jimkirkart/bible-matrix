@@ -1070,7 +1070,7 @@ Ruth records gathered into earlier entries: H-Ruth-01 (r01-016), H-Ruth-05 (r01-
 
 ### r01-154. Links that rest on a stock idiom or a fixed pair of words
 
-- **Books and records.** Ruth: H-Ruth-04 (Prov.12.4a to Ruth.3.10a, repetition of «אֵשֶׁת חַיִל»; Job.27.1a to Ruth.1.19a, Shaddai with the Hiphil of «מרר»). Micah: H-Mic-06 (Job 30:29 with Mic 1:8, jackals and ostriches; Lam 3:58 with Mic 7:9, pleading the case); H-Mic-07 (the pair «לְשַׁמָּה ... לִשְׁרֵקָה», Mic 6:16, and Jeremiah, for example 19:8; 25:9). Outside this set, the same question: 2 Kings H-08 (removal of links that share only a refrain or formula, «הִנְנִי מֵבִיא רָעָה», and the high-places refrain). Related: r01-174 (Prov 7:17 and Song 4:14, a set of perfumes).
+- **Books and records.** Ruth: H-Ruth-04 (Prov.12.4a to Ruth.3.10a, repetition of «אֵשֶׁת חַיִל»; Job.27.1a to Ruth.1.19a, Shaddai with the Hiphil of «מרר»). Micah: H-Mic-06 (Job 30:29 with Mic 1:8, jackals and ostriches; Lam 3:58 with Mic 7:9, pleading the case); H-Mic-07 (the pair «לְשַׁמָּה ... לִשְׁרֵקָה», Mic 6:16, and Jeremiah, for example 19:8; 25:9). Outside this set, the same question: 2 Kings H-08 (removal of links that share only a refrain or formula, «הִנְנִי מֵבִיא רָעָה», and the high-places refrain). Related: r01-175 (Prov 7:17 and Song 4:14, a set of perfumes).
 - **Positions.** Each analyst holds that a shared stock expression without shown dependence is recorded as an expression, not as a link, unless the later text takes up a particular earlier instance. The Ruth analyst removed the links at the Ruth end and recorded the expressions (Ruth.P3.expr.9, 13), noting also that the Job link points from an earlier text (Job, 1446-1406 BC by tradition) to a later one and the Proverbs link lies between overlapping books. The Micah analyst judges that the Job and Lamentations links do not show a taking-up of Micah, the pairs recurring (Isa 34:13; 43:20; Ps 43:1; Jer 50:34); and that Mic 6:16 is the first occurrence of «שַׁמָּה ... שְׁרֵקָה» in the order of writing, but the pair became a fixed curse expression and no Jeremiah passage shows Micah's context, so no link is queued.
 - **What would settle it.** A ruling of the link families for the whole matrix on shared idioms and formulas (2 Kings, Ruth, Micah); the Job and Proverbs analysts' readings (Ruth).
 - **Changes requested.** The links Prov.12.4a and Job.27.1a (to Ruth), and the Job 30:29 and Lam 3:58 links (to Micah), to be removed or retyped at their ends if the ruling holds.
@@ -1117,3 +1117,79 @@ Ruth records gathered into earlier entries: H-Ruth-01 (r01-016), H-Ruth-05 (r01-
 - **Books and records.** Ruth: H-Ruth-13; concepts Ruth.P3.concept.1, Ruth.P3.concept.2. Related: r01-031 (the redeemer of Job 19:25).
 - **Positions.** Ruth does not call YHWH a «גֹּאֵל»; it shows human redeemers and blesses YHWH for providing one (4:14; 2:20; 3:9). Isaiah calls YHWH Israel's «גֹּאֵל» (41:14; 43:14; 44:6, 24; 47:4) and in 54:4-8 joins widowhood, husband, redeemer and the «חֶסֶד» of YHWH; Job 19:25 and the «חֶסֶד» of YHWH in the Psalms are named. Isaiah overlaps Ruth in the reference and does not name Ruth. The analyst records the relation for the council, not as a teaching of Ruth.
 - **What would settle it.** The concept council, merging the records of redemption and «חֶסֶד» (a matter of the list, which this member does not merge).
+
+---
+
+## Ecclesiastes
+
+Ecclesiastes records gathered into earlier entries: H-Eccl-01 (r01-016), H-Eccl-05 (r01-054), H-Eccl-14 (r01-151).
+
+### r01-162. English glosses in the prepared texts that have no word of the edition under them (Eccl 9:2)
+
+- **Books and records.** Ecclesiastes: H-Eccl-02; pass3/prep/plain.md and text.md, Eccl 9:2; tools/pass3_prep.py (or the gloss source). Outside this set, the same defect: H-Esth-07 (Esther 3:7; Esth.P3.corr.1, corr.2).
+- **The matter.** At Eccl 9:2 the English line has "to the good and to the evil and to the clean", but the edition has «לַטּוֹב וְלַטָּהוֹר» with no «וְלָרָע»; the gloss supplies a word from the versions (the Greek «καὶ τῷ κακῷ», CCAT Rahlfs Qoh 9:2). At Esther 3:7 the English line ends with words for which the Hebrew has none. Both analysts warn that other books' prepared files may have the same defect wherever the gloss source has words that the edition lacks.
+- **Positions.** Not a dispute of meaning; a defect of a tool that every analyst reads "for location only".
+- **What would settle it.** Whoever maintains tools/pass3_prep.py: check the gloss source at these places, and at every place where the gloss count exceeds the word count, and rerun. Until then, no record should rest on a gloss without a word of the edition under it.
+- **Changes requested.** The correction of the tool and of the prepared texts (not a change to any record).
+
+### r01-163. Rom 3:10 and Eccl 7:20: observation or taking up
+
+- **Books and records.** Ecclesiastes: H-Eccl-03; Eccl.7.19a; Eccl.P3.reading.1; Rom.3.9b; Rom.P3.obs.30; queue on Romans (Rom.3.9b).
+- **Positions.** (1) Probable taking up (the Ecclesiastes analyst): Paul's heading line «Οὐκ ἔστιν δίκαιος» takes its key word from the Greek of Eccl 7:20 («ὅτι ἄνθρωπος οὐκ ἔστιν δίκαιος ἐν τῇ γῇ»), joined to the psalm's «οὐδὲ εἷς»; Ps 13:1-3 LXX has «οὐκ ἔστιν ποιῶν χρηστότητα» and no «δίκαιος». (2) Observation (the Romans analyst), with Paul's citation following Ps 13:1-3 under «καθὼς γέγραπται».
+- **What would settle it.** The Romans re-reading or the council, weighing whether a catena's heading line can draw on a second text. **Citation needed:** commentaries on Rom 3:10.
+
+### r01-164. Rom 8:20 «τῇ γὰρ ματαιότητι ἡ κτίσις ὑπετάγη» and the «ματαιότης» of Greek Ecclesiastes
+
+- **Books and records.** Ecclesiastes: H-Eccl-04; Rom.8.18a; Eccl.1.2a; Eccl.P3.sense.1, sense.22.
+- **Positions.** Observation only (the Ecclesiastes analyst): «ματαιότης» is the Greek of every «הֶבֶל» in Ecclesiastes (39 times), and the idea of the world under futility by God's appointment is shared (Eccl 1:13; Rom 8:20 «διὰ τὸν ὑποτάξαντα»); no wording beyond the one word joins them, and no link is made or queued.
+- **What would settle it.** The concept council, if the concept of futility ("all is breath") is approved across books; the Romans analyst's reading of 8:20.
+
+### r01-165. Links to an earlier speech reported in a later book: Eccl 7:20 and 1 Kgs 8:46; Joel and 1 Kgs 8:37
+
+- **Books and records.** Ecclesiastes: H-Eccl-06; Eccl.7.19a; 1Kgs.8.46; 2Chr.6.36a>L2. Joel: H-Joel-07; links.jsonl Joel.P3.obs (1 Kgs 8:37-38); 1-kings/pass3. Related outside this set: 1Kgs.P3.H-01 (the order of writing against the order of the events in 1 Kings).
+- **The matter.** 1 Kings (561-538 BC in the reference) reports Solomon's prayer, set long before Ecclesiastes and Joel were written. Eccl 7:20 «אֵין צַדִּיק ... אֲשֶׁר יַעֲשֶׂה־טּוֹב וְלֹא יֶחֱטָא» stands beside 1 Kgs 8:46 «כִּי אֵין אָדָם אֲשֶׁר לֹא־יֶחֱטָא» (the same king's word); Joel's call to pray at the house in a locust plague (1:4, 14; 2:15-17) stands beside the prayer that names locust and caterpillar (1 Kgs 8:37-38).
+- **Positions.** The Ecclesiastes analyst records an observation: Kings is later in writing, so a link would run from Kings to Ecclesiastes, and Kings does not take up Ecclesiastes' words; he agrees with the 2 Chronicles analyst's removal of the link. The Joel analyst records an observation: a link from 1 Kings to Joel would point to a text that the prayer precedes, and a link from Joel to 1 Kings would point to a later book. The 1 Kings analyst follows the order of writing, not the order of the events.
+- **What would settle it.** A ruling by the council on the direction of links to speeches reported in later books (Joel), and on how to record two sayings of one speaker reported by two books (Ecclesiastes).
+
+### r01-166. Qohelet and Solomon
+
+- **Books and records.** Ecclesiastes: H-Eccl-07; Eccl.P3.ref.2; Eccl.1.1a; authorship/audit/Eccl.json.
+- **Positions.** The identification is implied by the text and never stated: "son of David, king in Jerusalem" (1:1), "king over Israel in Jerusalem" (1:12), wisdom above all before him in Jerusalem (1:16), great works and wealth (2:4-9). The name is not written. Later Jewish tradition names Solomon (Tosefta Yadayim 2:14; the Targum, noted by the authorship audit). The analyst records the implication and writes the name into no field as the text's.
+- **What would settle it.** The council's rule for referents implied but not named; the authorship record.
+
+### r01-167. The "one Shepherd" of Eccl 12:11
+
+- **Books and records.** Ecclesiastes: H-Eccl-08; Eccl.12.11a; Eccl.P3.title.5; Eccl.P3.sense.11.
+- **Positions.** (1) God, with moderate certainty: Gen 48:15; 49:24; Ps 23:1; the passive «נִתְּנוּ»; «אֶחָד» against the many wise. (2) The king, or (3) a teacher, which remain open.
+- **What would settle it.** The concept council on God as shepherd across books. **Citation needed:** commentaries on 12:11.
+
+### r01-168. Eccl 7:29 and the early chapters of Genesis
+
+- **Books and records.** Ecclesiastes: H-Eccl-09; Eccl.7.27a. Gen 1:26-27; 5:1; 6:5.
+- **Positions.** Observation, not a link (the analyst): «עָשָׂה הָאֱלֹהִים אֶת־הָאָדָם יָשָׁר וְהֵמָּה בִקְשׁוּ חִשְּׁבֹנוֹת רַבִּים» agrees with Gen 1-6 in idea, but its words («יָשָׁר», «חִשְּׁבֹנוֹת») are not those of Genesis; «מַחְשָׁבָה» (Gen 6:5 «וְכָל־יֵצֶר מַחְשְׁבֹת לִבּוֹ רַק רַע») and «חִשָּׁבוֹן» share only the root «חשׁב».
+- **What would settle it.** The concept council (man made upright; the fall), deciding whether a shared root and idea suffice for a link.
+
+### r01-169. God's judgement and what Qohelet sees
+
+- **Books and records.** Ecclesiastes: H-Eccl-10; Eccl.3.16a, Eccl.7.15a, Eccl.8.11a, Eccl.8.14a, Eccl.9.1a, Eccl.12.13a; Eccl.P3.structure.8.
+- **Positions.** The tension is in the text and is not to be removed: Qohelet knows («יָדַעְתִּי», «יוֹדֵעַ אָנִי») that God will judge and that it will be well with those who fear God (3:17; 8:12-13; 11:9); he sees («רָאִיתִי») the righteous and the wicked receive the same, or each the other's due (7:15; 8:14; 9:2-3). The book does not reconcile them under the sun; the epilogue sets judgement last (12:14).
+- **What would settle it.** The concept council on the judgement of God; the synthesis, for the place of Ecclesiastes in the whole.
+
+### r01-170. The link Dan 4:32 to Eccl 8:4
+
+- **Books and records.** Ecclesiastes: H-Eccl-11; Dan.4.31a>L4; Eccl.8.1a; Eccl.P3.expr.16; queue on Daniel.
+- **Positions.** "Who will say to him, what are you doing?" is a fixed form about sovereign power. Daniel uses it of God (4:32 «וְיֵאמַר לֵהּ מָה עֲבַדְתְּ»), as Job 9:12 does («מִי־יֹאמַר אֵלָיו מַה־תַּעֲשֶׂה»); Ecclesiastes uses it of a king (8:4 «וּמִי יֹאמַר־לוֹ מַה־תַּעֲשֶׂה»). If Daniel takes up an earlier text, it is nearer to Job 9:12. Queued on Daniel for retyping or removal; the Daniel analyst did not hand it on.
+- **What would settle it.** The Daniel re-reading.
+- **Changes requested.** Dan.4.31a>L4 retyped (to Job 9:12, or as a shared expression) or removed.
+
+### r01-171. Parallels outside Scripture to Eccl 9:7-9 (Gilgamesh; the Egyptian harpers' songs)
+
+- **Books and records.** Ecclesiastes: H-Eccl-12; Eccl.9.7a.
+- **Positions.** Not used. 9:7-9 (eat your bread with joy, white garments, oil, the wife you love) is often compared with the alewife's counsel in the Old Babylonian Gilgamesh (the Meissner fragment); the analyst did not find the text in the library and records nothing from it.
+- **What would settle it.** A reading of the Gilgamesh text from a library source, then the council's judgement whether it is a writing of the same culture that sheds light on the expression. **Citation needed:** the Old Babylonian Gilgamesh, Meissner fragment; the Egyptian harpers' songs.
+
+### r01-172. Job 28 and Ecclesiastes: wisdom not found, and the fear of God
+
+- **Books and records.** Ecclesiastes: H-Eccl-13; Eccl.7.23a, Eccl.8.16a, Eccl.12.13a. Job 28:12-28.
+- **Positions.** Observation (the analyst): both books say that man cannot find wisdom («וְהַחָכְמָה מֵאַיִן תִּמָּצֵא», Job 28:12; «עָמֹק עָמֹק מִי יִמְצָאֶנּוּ», Eccl 7:24) and both end in the fear of God (Job 28:28 «הֵן יִרְאַת אֲדֹנָי הִיא חָכְמָה»; Eccl 12:13). The wording differs; the shared design is not shown to be a taking up (link.r15 removed).
+- **What would settle it.** The concept council (the fear of God; wisdom that man cannot find).
