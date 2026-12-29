@@ -197,3 +197,11 @@ The removals fall into four groups. (1) Links to books written later than Eccles
 Queued on later books for the re-reading: Romans (3:10 with Eccl 7:20, probable; 2:16 with Eccl 12:14, possible), 2 Corinthians (5:10 with 12:14, possible), Matthew (6:7 with 5:1-2, possible), John (3:8 with 11:5, possible), Luke (12:19-20 with 8:15 and 2:18-19, possible), Daniel (4:32 > Eccl 8:4, retype or remove). 1 Tim 6:7 > Eccl 5:14 is already recorded by the 1 Timothy analyst and holds.
 
 Far passages read once in their context for these links: Gen 2:7; 3:17-19; 5:1-2; 6:5-6; Num 15:22-31; 15:37-41; Deut 4:1-2; 13:1-5; 23:22-24; 1 Sam 15:22-23; Job 1:20-22; 3:11-19; 9:11-12; 28:12-28; 34:10-15; Ps 14; 39; 49; 58; 104:27-30; 144:3-4; Prov 1:1; 5:1-6; 6:6-11; 7:21-23; 10:27; 16:26; 22:14, 17-21; 26:27; 27:20; 1 Kgs 5:9-14; 8:46; 10:6-7, 23; Jer 8:16-17; Isa 13:9-10; and the New Testament passages queued.
+
+## Step 5. Word senses (notes)
+
+25 records in word-senses.jsonl. Settled with high certainty: «קֹהֶלֶת» (role-noun, 'gatherer/speaker to the assembly'); «מִקְרֶה» (always death in this book, not chance); «יִתְרוֹן» (no final gain under the sun, but real relative advantage of wisdom); «מִצְוֺתָיו» (God's commandments in the words of Deut 13:5); the qere of 9:4; the comparative sense of 2:24; «ματαιότης» as the Greek of every «הֶבֶל» (39 times, located by script). «הֶבֶל» is given by occurrence in three uses (brief; empty; not to be held or accounted for), with the note that no single English word covers them and that the word never calls God's making evil (3:11).
+
+Left open, with both readings stated: 3:15 «נִרְדָּף» (the past sought again, or the persecuted); 2:25 «מִמֶּנִּי» against Greek «αὐτοῦ»; 8:10 forgotten against praised; 5:8; 12:13 «כָּל־הָאָדָם» (two compatible senses). Moderate: 3:11 «הָעֹלָם» (duration); 5:5 the messenger (the priest, from Num 15:25); 3:21 (interrogative); 8:8 «רוּחַ» (life-breath); 11:1; 11:5; 12:11 (God); 4:17b; 7:28 (read with 7:29, not as a rule about women). Low: 2:8 «שִׁדָּה וְשִׁדּוֹת»; 3:5 the stones.
+
+Later books cited only for usage (Hosea, Ezra, Malachi, 1 Kings, 2 Kings) are marked as later in the records; no link is made from them.
