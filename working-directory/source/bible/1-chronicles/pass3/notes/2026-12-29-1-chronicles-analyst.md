@@ -174,3 +174,9 @@ Read after step 1: Pass 1 speakers and audit findings; the authorship record and
 
 - links.jsonl: 1 record of links that hold (218 link ids), 38 completed, 10 corrected, 17 removed, 10 added, 9 observations kept from removed links. 1 entry queued on 2 Chronicles (2Chr.36.22a). Running-log entries 11-16 give the disagreements with Pass 2.
 - word-senses.jsonl: 18 records. Lexicon used: TBESH (STEPBible clone in the library). Senses left undecided: the antecedent in 13:3, בַּיִת in 17:14, רוּחַ in 28:12, מַשָּׂא in 15:22, שָׂטָן in 21:1.
+
+## Step 6. Synopses
+
+synopses.jsonl holds 234 new versions: 213 passages, 20 sections (1Chr.S1-S20, as the matrix holds them) and the book. Each is written in plain sentences, subject first, and says what the unit discloses of God and of man. The genealogical passages are given short synopses; I did not add meaning to bare lists. Where a list carries a comment of the author (2:3, 2:7, 4:9-10, 5:1-2, 5:20-22, 5:25-26, 5:41, 6:16-17, 6:34, 7:21-23, 9:1, 9:20), the synopsis states it. Where the text is ambiguous (15:22 מַשָּׂא; 20:3 וַיָּשַׂר; 28:12 בָרוּחַ), the synopsis does not settle it.
+
+While checking the spans of links.jsonl against the passage ranges, I found that five records from step 4 named the wrong 1 Chronicles passage for their near span (23.28a>L1, L2; 5.30a>L0; 29.9a>L0; 22.9a>N1), and that 14.8a>L1 and the added 14:17 link named 1Chr.14.13a where 14:12 is in 1Chr.14.8a and 14:17 is its own passage 1Chr.14.17a. I corrected links.jsonl (the added link is now 1Chr.14.17a>N1). The earlier version is in the history of the branch.
