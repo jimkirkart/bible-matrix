@@ -1699,3 +1699,138 @@ The other matters of 1 John are gathered into R02-001 (H-1Jn-16) and R02-004 (H-
 - **Positions.** SBLGNT reads πάντες ("you all know"). With πάντα ("you know all things") the element "all know" of Jer 38:34 (Rahlfs) would rest on 2:27 alone; the link holds on its other three elements in either reading (H-1Jn-19).
 - **Support.** 2:20 SBLGNT «καὶ οἴδατε πάντες»; Jer 38:34 Rahlfs «πάντες εἰδήσουσίν με».
 - **What would settle it.** The project's text-critical record for 2:20.
+
+## 2 John
+
+The other matters of 2 John are gathered into R02-193 (H-01), R02-004 (H-02), R02-006 (H-03) and R02-001 (H-08).
+
+### R02-210. The elect lady, her children and her elect sister (2 John 1, 5, 13)
+
+- **Books and records.** 2 John H-04 (referents 2John.P3.ref.02, ref.03, ref.09; titles 2John.P3.title.02, title.03; images 2John.P3.image.02; struct.02). Related: 1 Peter 5:13 (R02-188, the referent of Babylon).
+- **Positions.** Undecided. The letter's own evidence leans toward a congregation: the address turns plural (6-12); the sister's children greet, not the sister; "all who have known the truth" love her. The singular address and the ordinary sense of κυρία and τέκνα fit a woman and her household (H-04).
+- **Support.** 2 John 1, 4-6, 8, 10, 12-13; 1 Pet 5:13 «ἡ ἐν Βαβυλῶνι συνεκλεκτή».
+- **What would settle it.** The concept council's decision whether the image of a woman for an assembly (1 Pet 5:13; the daughter of Zion) is a concept the text takes up here; the word study of κυρία and ἐκλεκτός.
+
+### R02-211. Whether "the truth that abides in us and will be with us forever" (2 John 2) is the Spirit of truth of John 14:16-17
+
+- **Books and records.** 2 John H-05 (link 2John.1.1a>P3-L1; reading 2John.P3.reading.02; ws.01). Related: R02-004 (the time of the spoken word).
+- **Positions.** The wording takes up Jesus' promise of the Spirit of truth ("that he may be with you forever ... he abides with you") and says it of "the truth"; the text does not name the Spirit, and the identification is not made (H-05).
+- **Support.** John 14:16-17; 16:13; 1 John 5:6 «τὸ πνεῦμά ἐστιν ἡ ἀλήθεια».
+- **What would settle it.** The concept studies of the truth and of the Spirit, reading every Johannine passage.
+
+### R02-212. The time of «ἐρχόμενον ἐν σαρκί» (2 John 7)
+
+- **Books and records.** 2 John H-06 (ws.09; expr.09).
+- **Positions.** Better supported: the coming in flesh stated without regard to time, "the one who comes" as a designation of Jesus Christ. Open: a future coming in flesh (H-06).
+- **Support.** 1 John 4:2 «ἐν σαρκὶ ἐληλυθότα» (perfect); ὁ ἐρχόμενος as designation (John 1:15, 27; 6:14; 11:27; Matt 11:3); 2 John says nothing of a future appearing.
+- **What would settle it.** The word study of ἔρχομαι in Johannine use; the concept study of the confession of Jesus Christ in flesh.
+
+### R02-213. The genitive in «ἡ διδαχὴ τοῦ Χριστοῦ» (2 John 9)
+
+- **Books and records.** 2 John H-07 (ws.12; title.07).
+- **Positions.** Undecided between "the Christ's own teaching" and "the teaching about the Christ"; the two are not exclusive (H-07).
+- **Support.** 2 John 7, 10; John 7:16-17 «ἡ ἐμὴ διδαχή».
+- **What would settle it.** The word study of διδαχή.
+
+## 3 John
+
+The other matters of 3 John are gathered into R02-006 (H-01), R02-193 (H-02), R02-001 (H-06) and R02-012 (H-07).
+
+### R02-214. What the elder "wrote to the church" (3 John 9)
+
+- **Books and records.** 3 John H-03 (3John.1.9a; referent 3John.P3.ref.15); 2 John (whole). Related: R02-193.
+- **Positions.** Open. Nothing in 3 John identifies the writing (Ἔγραψά τι, indefinite); 2 John is addressed to "the elect lady and her children" and concerns the deceivers, not the receiving of the brothers. Neither the identification with 2 John nor its denial is shown (H-03).
+- **What would settle it.** Nothing within the texts; the council's decision on the order of the Johannine letters (R02-193) would not settle it either.
+
+### R02-215. Whose name is "the Name" (3 John 7)
+
+- **Books and records.** 3 John H-04 (3John.1.5a; title 3John.P3.title.07; referent 3John.P3.ref.09; word-senses 3John.P3.ws.13).
+- **Positions.** Open between God (named in 6) and Jesus Christ. The New Testament use of the absolute phrase (Acts 5:41 after 5:40) and the Johannine "name of his Son Jesus Christ" (1 John 3:23; 5:13) incline to Jesus Christ; the Old Testament absolute הַשֵּׁם (Lev 24:11) is of the LORD (H-04).
+- **What would settle it.** The concept study of the Name across Scripture.
+
+### R02-216. Two undecided senses in 3 John: ἐν ἀληθείᾳ (1) and τῇ ἀληθείᾳ with συνεργοί (8)
+
+- **Books and records.** 3 John H-05 (word-senses 3John.P3.ws.01, ws.07).
+- **Positions.** Both left open, each with the reading the letter's usage favours: the truth as sphere ("in truth"); "fellow workers with the truth" (H-05).
+- **What would settle it.** The word study of ἀλήθεια in the Johannine writings.
+
+### R02-217. Whether Demetrius carries the letter (3 John 12)
+
+- **Books and records.** 3 John H-08 (3John.1.12a; referent 3John.P3.ref.06).
+- **Positions.** Open; the text commends him and says no more. The authorship record calls him "probably the bearer", by inference (H-08).
+- **What would settle it.** Nothing in the text; the authorship record should state its inference as inference.
+
+### R02-218. "The friends" (3 John 15): a name drawn from Jesus' word, or the common word
+
+- **Books and records.** 3 John H-09 (3John.1.13a; title 3John.P3.title.05).
+- **Positions.** Open. That believers on both sides are meant is clear; the source of the usage is not stated (H-09).
+- **Support.** John 15:14-15; Luke 12:4; Acts 27:3 «πρὸς τοὺς φίλους».
+- **What would settle it.** The word study of φίλος in the New Testament.
+
+### R02-219. How "the truth itself" bears witness to Demetrius (3 John 12)
+
+- **Books and records.** 3 John H-10 (3John.1.12a; word-senses 3John.P3.ws.03; concept 3John.P3.concept.02).
+- **Positions.** The text names the truth as an agent of witness beside "all" and "we" and does not explain the mode; the analyst supplies none (H-10).
+- **Support.** 3 John 3, 8, 12.
+- **What would settle it.** The concept study of the truth (with R02-211).
+
+### R02-220. Whether «Εἰρήνη σοι» (3 John 15) confers peace or is a greeting only
+
+- **Books and records.** 3 John H-11 (3John.1.13a; expression 3John.P3.expr.19).
+- **Positions.** Not decided. The text says no more than the greeting; Luke 10:5-6 shows the spoken peace of those sent resting on a house (H-11; Pass 2 held the content category open).
+- **Support.** Judg 6:23; 19:20; John 20:19, 21, 26; Luke 10:5-6.
+- **What would settle it.** The expression study of the peace greeting across Scripture.
+
+## Jude
+
+The other matters of Jude are gathered into R02-001 (H-Jude-04), R02-185 (H-Jude-05), R02-013 (H-Jude-10) and R02-015 (H-Jude-11).
+
+### R02-221. The subject of Jude 5 (Ἰησοῦς, κύριος or θεός) and the place of ἅπαξ
+
+- **Books and records.** Jude H-Jude-01 (Jude.P3.ref.4; Jude.P3.title.2; Jude.P3.sense.35; Jude.P3.corr.8; synopses Jude.1.5a and Jude). Rule: R02-010.
+- **Positions.** The analyst followed the edition: in SBLGNT «Ἰησοῦς» saved a people from Egypt and afterwards destroyed the unbelievers, and is the subject of τετήρηκεν in 6. With κύριος the referent would be open; with θεός it would be God. The place of ἅπαξ (with εἰδότας in SBLGNT, with σώσας elsewhere) changes the pairing "once ... the second time" (H-Jude-01).
+- **Support.** The SBLGNT text as the matrix prints it; the variants are taken from the Pass 2 records, because the apparatus was not in the source index and was not fetched.
+- **What would settle it.** A reading of the apparatus (SBLGNT, NA28 and the early witnesses listed there) by whoever is responsible for the text of the matrix (citation needed: the SBLGNT apparatus is not in the library index as read); a decision whether the claim and synopsis of 1.5a should be stated conditionally.
+
+### R02-222. The direction of the shared wording of Jude and 2 Peter
+
+- **Books and records.** Jude H-Jude-02 (Jude.P3.links.parallels: Jude.1.3b>L0, 5a>L4, 5a>L5, 8b>L0, 8b>L1, 11a>L5, 12a>L1, 12a>L2, 14b>L1, 17a>L0, 17a>L1), H-Jude-09 (2Pet.3.17a → Jude.1.24a); 2 Peter H-2Pet-01 (2Pet.1.12a>L0, 2.1a>L0, 2.4b>L4, 2.4b>L5, 2.11b>L1-L3, 2.17a>L0, 2.17a>L1, 3.1a>L0; inbound links from Jude; Jude queue.jsonl; 2Cor.HO1). Rule: R02-003; for the doxology, R02-006.
+- **The matter.** The reference of facts gives Jude AD 30 to an open end and 2 Peter AD 50-68; the ranges overlap.
+- **Positions.**
+  1. Neither text names or quotes the other; the parallels are kept without direction and are not counted among the links that hold. Jude 17-18 ("the apostles were saying" mockers would come) and 2 Pet 3:3 ("mockers will come") can each be read as earlier or later (H-Jude-02).
+  2. The relation is real and the wording at both ends exact; the 2 Peter analyst leans to Jude as the later text, but does not hold the direction demonstrated and lists none of the links as holding. For: Jude 17-18 gives as the apostles' foretelling what is 2 Pet 3:3 in substance and much of its wording, and 2 Pet 3:2 speaks of "the commandment ... through your apostles"; 2 Peter foretells (2:1 ἔσονται; 2:3; 3:3 ἐλεύσονται) what Jude reports as come (4 παρεισέδυσαν). Against: Jude's "apostles" are plural and may refer to spoken teaching; 2 Peter mixes present and future (2:10-22); each has examples the other lacks (H-2Pet-01).
+  3. The inbound record 2Pet.3.17a → Jude.1.24a shares only «καὶ νῦν καὶ εἰς» in a doxological formula; that is a common doxological form, not a link, and the direction is undecided. The record belongs to 2 Peter and was not changed (H-Jude-09).
+- **What would settle it.** A reasoned order of writing for Jude and 2 Peter set in the reference of facts by the council, or an agreed reading of Jude 17-18 as citing 2 Pet 3:3 (H-2Pet-01; H-Jude-02); the 2 Peter analyst's judgement of 2Pet.3.17a (H-Jude-09).
+
+### R02-223. Who κύριος is in Jude 9 and 14: God, or the Lord Jesus Christ
+
+- **Books and records.** Jude H-Jude-03 (Jude.P3.ref.3, ref.4; Jude.P3.title.7). Related: R02-221; Zechariah H-Zech-15 (R02-120, on Zech 3:2 and Jude 9).
+- **Positions.** Undecided. In 9 the words are those of the LORD in Zech 3:2. In 14 Jude supplies κύριος where the Greek of 1 Enoch 1:9 has no subject. Jude calls Jesus Christ "our Lord" in 4, 17, 21 and 25, and in SBLGNT names Jesus as the one who acted in the exodus (5); that inclines toward Jesus in 14, but the text does not say so (H-Jude-03).
+- **Support.** Jude's own use of κύριος; Charles 1912, App. I, for the Greek of 1 Enoch 1:9.
+- **What would settle it.** A study of absolute κύριος across the later New Testament letters, with the result of R02-221.
+
+### R02-224. κυριότης in Jude 8: the Lord's lordship or a rank of powers
+
+- **Books and records.** Jude H-Jude-06 (Jude.P3.sense.8).
+- **Positions.** Undecided. The singular and verse 4 favour the Lord's lordship; Eph 1:21 and Col 1:16 show the word for a rank of powers (H-Jude-06).
+- **Support.** Jude 4, 8; Abbott-Smith s.v. κυριότης.
+- **What would settle it.** A joint reading with the analysts of Ephesians, Colossians and 2 Peter (2 Pet 2:10).
+
+### R02-225. The sense of «διακρινομένους» (Jude 22): "wavering" or "disputing"
+
+- **Books and records.** Jude H-Jude-07 (Jude.P3.sense.9). Related: R02-226.
+- **Positions.** Undecided. "Wavering" suits the mercy commanded; "disputing" is the sense of the same verb in 9 (H-Jude-07).
+- **Support.** Jude 9, 22; Jas 1:6; Rom 4:20; Acts 11:2.
+- **What would settle it.** The decision on the text of 22-23 (R02-226).
+
+### R02-226. The text of Jude 22-23: three groups (SBLGNT) or two
+
+- **Books and records.** Jude H-Jude-08 (Jude.1.22b; Jude.P3.corr.9; Jude.P3.struct.9). Rule: R02-010.
+- **Positions.** The analyst followed SBLGNT (three clauses, «οὓς μὲν ... οὓς δὲ ... οὓς δὲ»); the Pass 2 synopsis recorded the variation, and the Pass 3 synopsis follows the edition (H-Jude-08).
+- **What would settle it.** A reading of the apparatus by whoever is responsible for the text of the matrix (citation needed: the apparatus was not fetched).
+
+### R02-227. Other undecided variants in Jude: 4 (+ θεόν), 15, 16
+
+- **Books and records.** Jude H-Jude-12 (Jude.P3.sense.27). Rule: R02-010.
+- **Positions.** The analyst followed SBLGNT. With θεόν after δεσπότην in 4 (RP), "the only Master" would be God and Jesus Christ "our Lord" distinct; the reading in 15 (πάντας τοὺς ἀσεβεῖς / πᾶσαν ψυχήν) does not change the sense of judgement; 16 αὐτῶν / ἑαυτῶν (H-Jude-12).
+- **What would settle it.** A reading of the apparatus (citation needed).
