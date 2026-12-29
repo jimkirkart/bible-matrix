@@ -160,3 +160,19 @@ YHWH's love for Israel shown in the choice of Jacob over Esau; the honour and fe
 - 3:1 the identity of מַלְאַךְ הַבְּרִית; whether "my messenger" (3:1) and "Elijah" (3:23) are one.
 - 3:16 the relation of 3:16 to 3:13-15: אָז ("then") may mean that the God-fearers spoke in answer to the complaint, or that the complainers of 3:13-15 are themselves the God-fearers who then spoke. The Greek reads ταῦτα κατελάλησαν οἱ φοβούμενοι τὸν κύριον, making the God-fearers the speakers of the complaint. Left open.
 - The Greek (Rahlfs) orders the close 3:22-24 as: Elijah (LXX 3:22-23), then Moses (LXX 3:24), and it names Elijah τὸν Θεσβίτην and adds καὶ καρδίαν ἀνθρώπου πρὸς τὸν πλησίον αὐτοῦ.
+
+## Step 2. Earlier notes
+
+Read after step 1; my disagreements and distinctions are in `running-log.md` (19 entries, 2026-12-29). In substance Pass 2 agrees with my reading. The chief disagreement is the matrix's section list, which leaves 1:1, 1:2-5 and 3:6-12 in no section.
+
+## Step 3. The new layer
+
+Recorded in `structure.jsonl` (17), `expressions.jsonl` (45), `titles.jsonl` (17), `images.jsonl` (18), `referents.jsonl` (25), `readings.jsonl` (19). Every Hebrew span of this book was checked against the edition (WLC/OSHB, the plain text of `prep/`) with a script kept outside the repository; the script only checks wording. Spans were brought into the edition's own order of points where my typing differed only in the order of combining marks.
+
+Notes made while recording:
+- Passage boundaries: I tested each of the 22 passages against the wording and find none wrong. The boundary at 3:6 is a hinge (Mal.str.15); the passages 1.6a-1.14a and 2.1a-2.8a divide one address to the priests correctly into charge and sanction.
+- Neh 13:29 «גָּאֳלֵי הַכְּהֻנָּה» uses the root גאל ('defile') that Malachi uses of the priests' food (1:7, 1:12). An observation only (overlapping books).
+- Lev 19:13 «וְלֹא תִגְזֹל» and Mal 1:13 «גָּזוּל»: one shared root; observation.
+- Num 25:11 «וְלֹא־כִלִּיתִי אֶת־בְּנֵי־יִשְׂרָאֵל» and Mal 3:6 «וְאַתֶּם בְּנֵי־יַעֲקֹב לֹא כְלִיתֶם»: observation.
+- Deut 4:10 joins Horeb, fear and the teaching of children: matter of Mal 3:22-24 (recorded in Mal.rd.16, not as a separate link).
+- Isa 62:4 (the land no longer called «שְׁמָמָה» but «חֶפְצִי־בָהּ», «כִּי־חָפֵץ יְהוָה בָּךְ») and Mal 3:12 «אֶרֶץ חֵפֶץ» with 1:3 «שְׁמָמָה»: to be weighed at step 4.
