@@ -169,3 +169,8 @@ Read after step 1: Pass 1 speakers and audit findings; the authorship record and
 - Expressions: 24 records (expressions.jsonl).
 - Titles: 14; images: 9; referents: 27.
 - **On the register of referents.** 1 Chronicles names well over a thousand persons and places, most of them once, in lists. I recorded the referents that the narrative and the concepts of the book rest on, each with its names and occurrences. I did not make a record for each name of the genealogies. A record for each of them would be complete only if it carried the identification of each name with its occurrences elsewhere, and that work belongs to the gathering of referents across Scripture in the word studies (Pass 3 instructions, phase 5). I hand it on (handed-on.jsonl), so that the gap is seen and is not hidden.
+
+## Step 4 and step 5
+
+- links.jsonl: 1 record of links that hold (218 link ids), 38 completed, 10 corrected, 17 removed, 10 added, 9 observations kept from removed links. 1 entry queued on 2 Chronicles (2Chr.36.22a). Running-log entries 11-16 give the disagreements with Pass 2.
+- word-senses.jsonl: 18 records. Lexicon used: TBESH (STEPBible clone in the library). Senses left undecided: the antecedent in 13:3, בַּיִת in 17:14, רוּחַ in 28:12, מַשָּׂא in 15:22, שָׂטָן in 21:1.
