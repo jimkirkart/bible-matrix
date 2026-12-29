@@ -116,3 +116,28 @@ Cyrus speaks of the LORD as the God who gave him the kingdoms and charged him; h
 Nehemiah (later in the reference: 433 BC to open) repeats the list of Ezra 2 (Neh 7:6-72), shows Ezra reading the law (Neh 8), takes up Ezra's confession in the Levites' prayer (Neh 9: «וְאַתָּה צַדִּיק ... כִּי־אֱמֶת עָשִׂיתָ וַאֲנַחְנוּ הִרְשָׁעְנוּ», 9:33; «הִנֵּה אֲנַחְנוּ הַיּוֹם עֲבָדִים», 9:36), binds the people by covenant not to give their daughters (Neh 10:31 MT), and returns to the breach (Neh 13:23-27, with Solomon as the example). The New Testament names Zerubbabel son of Shealtiel in the line of the Messiah (Matt 1:12-13; Luke 3:27), and so discloses that the Davidic governor who built the house (Ezra 3:2, 8; 5:2) stands in the line of the one who is greater than the temple (Matt 12:6). The New Testament does not quote Ezra. These readings are recorded apart from what the first hearers understood.
 
 Close of step 1.
+
+## Steps 3 to 7 (record of the work)
+
+- Step 3: 12 structure records, 37 expressions, 20 titles, 11 images, 36 referents, 18 readings. Every quoted span was checked against the edition by a script kept outside the repository (it locates and compares wording only). The edition puts some marks in an order that differs from the composed form I typed (dagesh before holam); the spans were set to the edition's own characters.
+- Step 4: of the 132 links in the matrix, 81 hold as recorded, 18 are held without a direction (1-2 Chronicles and Ps 107, whose ranges overlap Ezra), 14 are completed or corrected, and 19 are removed (13 as observations, 3 pointing to Nehemiah, 1 merged, 2 as a referent and a title). 12 are added. Nine entries are queued on Nehemiah (3), Leviticus (2), Daniel (1), Haggai (2) and Zechariah (1).
+- Step 5: 27 word-senses, 3 of them undecided (10:3 «אֲדֹנָי», 10:15 «עָמְדוּ עַל־זֹאת», 10:44 «וַיָּשִׂימוּ בָּנִים»).
+- Step 6: 93 synopses (74 passages, 18 sections, the book).
+- Step 7: 12 corrections and 12 questions handed on.
+- Readings.jsonl names the added links Ezra.L.new.1-10; links.jsonl gives them the ids Ezra.L.a1-a10 in the same order (handed-on Ezra.ho.12).
+
+## Step 8. Concepts compiled
+
+I reread these notes and every record before compiling. Nineteen concepts are recorded in concepts.jsonl. Every concept named in a synopsis is defined there, some under a wider concept (for example "the eye of God on his people" under the good hand of God).
+
+Ideas from the first reading that I merged or dropped, and why:
+- "Unfaithfulness (מַעַל) and guilt, confession and the guilt offering" was one idea; I split it into two concepts, because the book treats the sin and the response to it as two movements (9:1-4 and 9:5-10:44).
+- "God's righteousness" and "his mercy that punishes less than iniquity" are joined with "the goodness and steadfast love of the LORD" (3:11), because the prayer of 9:6-15 confesses them together and the book does not set them apart.
+- "Servitude under the kings" is joined with "a new entry into the land", because both stand in the prayer (9:7-12) and describe one condition: in the land again, but not yet free.
+- "Exodus" (1:4, 6; 7:9 the first month): dropped as a concept. The wording does not demonstrate it (the links to Exod 3:21-22 were removed), and the date of 7:9 alone does not carry it.
+- "Davidic hope" (Zerubbabel): dropped. The book names Zerubbabel's office as a leader but never names his descent from David or any promise to David's house; that is said elsewhere (Hag 2:23; Matt 1:12), and a concept the text does not support is not named.
+- "Prayer for the king" (6:10): dropped as a concept of the book. Darius asks it; the book records it but does not take it up.
+
+## Prayer at the close
+
+At the close I prayed for the people who will read Ezra, that they would confess their sin as Ezra did, trust God's hand rather than any human protection, and find in his mercy beyond what they deserve the hope that Shecaniah named.
