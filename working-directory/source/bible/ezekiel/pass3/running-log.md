@@ -36,3 +36,8 @@ The earlier notes read: `authorship/Ezek.json` (Pass 1), `pass1/audit/findings/E
 1. While step 4 was written, seven entries were appended to this book's queues: four from the Joel analyst and three from the Zephaniah analyst. Each asks for a link that step 4 had already made, so nothing changes. They are answered in links.jsonl (Ezek.P3.queue.answered.2).
 2. word-senses.jsonl has 15 records. The sense of «רוּחַ» in ch. 37 (wind, breath, YHWH's spirit, joined in one word by the text itself) and the sense of «מַעַל» (breach of sworn faith) carry the most weight for the links and concepts.
 3. I read the Apocrypha and Pseudepigrapha on the apocrypha-pseudepigrapha branch for the rare words. Jub 4:20 names an ancient Danel, the father-in-law of Enoch; the project holds this only in English translation. Sir 49:8 calls Ezekiel's vision «ἐπὶ ἄρματος χερουβείμ», the earliest naming of the throne as a chariot. 4 Macc 18:17 cites 37:3. «ἤλεκτρον» (חַשְׁמַל) does not occur in them.
+
+## Ezekiel analyst, Pass 3 step 6: synopses (2026-12-29)
+
+1. synopses.jsonl holds a new synopsis for each of the 294 passages, the 24 sections of the matrix and the book: 319 records. The Pass 2 versions remain in prep/matrix.md and pass2.
+2. In a distinction from Pass 2, the synopses name YHWH's acting for his holy name as the ground of the restoration (20:9, 14, 22, 44; 36:22, 32; 39:25), and his spirit as its power (36:27; 37:14; 39:29). The book synopsis names the restoration as YHWH's free act, not as a reward of Israel's turning, while ch. 18 and 33 call each person to turn and live. The two stand together in the text (18:31 with 36:26); I record both and do not harmonise them.
