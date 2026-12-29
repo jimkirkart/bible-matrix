@@ -1,6 +1,6 @@
 # The list of concepts: entries of writer w11 (units U0725 to U0822)
 
-Pass 3 concept council, last stage. Writer w11, 2026-12-29. The entries follow the order of the batch file `batch-w11.json`. Each entry states one unit: a first-stage entry, or a group of first-stage entries that both members judged "same idea". Units outside this batch are named under Belongs to, Contains and Open disagreements by their identifier and by the name of their first first-stage entry, since each unit is named in the list by its own writer. First-stage entries are cited as member and identifier (for example g09:18, g10:E86, g11.105, g12.E43). No disagreement is decided here.
+Pass 3 concept council, last stage. Writer w11, 2026-12-29. The entries follow the order of the batch file `batch-w11.json`. Each entry states one unit: a first-stage entry, or a group of first-stage entries that both members judged "same idea". Other units are named under Belongs to, Contains and Open disagreements by their identifier and by the name of the first-stage entry in that unit that the relation concerns (each unit outside this batch is named in the list by its own writer, who may name it otherwise). First-stage entries are cited as member and identifier (for example g09:18, g10:E86, g11.105, g12.E43). No disagreement is decided here.
 
 ### U0725. Death as sleep
 
@@ -455,7 +455,7 @@ Pass 3 concept council, last stage. Writer w11, 2026-12-29. The entries follow t
 1. **Name**: The mystery (μυστήριον) hidden from the ages and now made known.
 2. **Description**: What God hid through past ages and generations and now makes known by the Spirit to his holy ones and through the apostles, his stewards, and through the prophetic Scriptures to all nations: his wisdom foreordained before the ages, the summing up of all things in Christ, Christ among the Gentiles as their hope of glory, the Gentiles as fellow heirs and members of the body, Israel hardened in part until the fullness of the Gentiles comes in, and the change of the living at the last trumpet (1 Cor 2:7; 4:1; 15:51; Rom 11:25; 16:25-26; Eph 1:9-10; 3:3-10; Col 1:26-27; 2:2; 4:3).
 3. **Original terms**: μυστήριον (mystērion, "mystery, hidden purpose now revealed"); θεοῦ σοφία ἐν μυστηρίῳ, ἡ ἀποκεκρυμμένη (theou sophia en mystēriō, hē apokekrymmenē, "God's wisdom in a mystery, the hidden one"); οἰκονόμοι μυστηρίων θεοῦ (oikonomoi mystēriōn theou, "stewards of God's mysteries"); ἰδοὺ μυστήριον ὑμῖν λέγω (idou mystērion hymin legō, "behold, I tell you a mystery"); ἀποκεκρυμμένον ἀπὸ τῶν αἰώνων (apokekrymmenon apo tōn aiōnōn, "hidden from the ages", Eph 3:9; Col 1:26); χρόνοις αἰωνίοις σεσιγημένον (chronois aiōniois sesigēmenon, "kept silent for long ages", Rom 16:25); ἀποκάλυψις (apokalypsis, "revelation"); γνωρίζω (gnōrizō, "make known"); φανερόω (phaneroō, "make manifest"); νῦν (nyn, "now"); Χριστὸς ἐν ὑμῖν (Christos en hymin, "Christ in you/among you", Col 1:27); οἰκονομία τοῦ μυστηρίου (oikonomia tou mystēriou, "administration of the mystery", Eph 3:9).
-4. **Includes and excludes**: Includes 1 Cor 2:7; 4:1; 15:51; the definition of the word in Eph 3:6; the "now" that answers the "once" (Eph 3:5, 10; Col 1:26); the mystery to be proclaimed, for which Paul is bound (Col 4:3-4; Eph 6:19-20); the mystery of Gen 2:24 referred to Christ and the church (U0789). Excludes mysteries spoken in tongues (1 Cor 14:2) and knowing all mysteries without love (13:2), which are limits; "the mystery of lawlessness" (2 Thess 2:7, U0730); secret teaching for a few or a rite for initiates (Rom 16:26 "made known to all the nations"); a mystery that stays hidden; knowledge reached by human search (Eph 3:5). Lies near "the mysteries of the kingdom of heaven" given to the disciples (Matt 13:11) and "things hidden since the foundation" (Matt 13:35), in U0548 (g10:E99) and U0576 (g10:E105).
+4. **Includes and excludes**: Includes 1 Cor 2:7; 4:1; 15:51; the definition of the word in Eph 3:6; the "now" that answers the "once" (Eph 3:5, 10; Col 1:26); the mystery to be proclaimed, for which Paul is bound (Col 4:3-4; Eph 6:19-20); the mystery of Gen 2:24 referred to Christ and the church (U0789). Excludes mysteries spoken in tongues (1 Cor 14:2) and knowing all mysteries without love (13:2), which are limits; "the mystery of lawlessness" (2 Thess 2:7, U0730); secret teaching for a few or a rite for initiates (Rom 16:26 "made known to all the nations"); a mystery that stays hidden; knowledge reached by human search (Eph 3:5). Lies near "the mysteries of the kingdom of heaven" given to the disciples (Matt 13:11) and "things hidden since the foundation" (Matt 13:35), in U0548 (The kingdom of heaven: God's rule come near; g10:E99) and U0576 (Hearing and understanding, against hardening; revelation to infants; g10:E105).
 5. **Belongs to**: None recorded.
 6. **Contains**: U0789 (Marriage referred to Christ and the church; g10:E41) and U0672 (Jew and Gentile one people: the two made one, no distinction; g10:E42), from the Contains field of g10:E40.
 7. **Books**: 1 Corinthians, Romans, Ephesians, Colossians.
@@ -638,7 +638,7 @@ Pass 3 concept council, last stage. Writer w11, 2026-12-29. The entries follow t
 7. **Books**: Romans.
 8. **Merged records**: Rom.P3.concept.01 (g10:E01).
 9. **Open disagreements**:
-   - From g10:E01: none within the entry; where Phil 3:9 (ἡ ἐκ θεοῦ δικαιοσύνη) is placed is stated under U0662 (g10:E02).
+   - From g10:E01: none within the entry; where Phil 3:9 (ἡ ἐκ θεοῦ δικαιοσύνη) is placed is stated under U0662 (Righteousness by faith apart from works of law; g10:E02).
    - With U0738 (Righteousness (δικαιοσύνη); g09:38): g09 judged its entry broader than E01, on δικαιοσύνη θεοῦ with πίστις at both ends (2 Pet 1:1; Rom 3:21-22), with the doubt that 2 Pet 1:1 may mean God's fairness in giving equal faith; g10 did not judge the pair. The support is given in full under U0738.
 
 ### U0772. All under sin: sin that reigns and kills, and the dead in trespasses
@@ -950,4 +950,279 @@ Pass 3 concept council, last stage. Writer w11, 2026-12-29. The entries follow t
    - From g10:E52: none on its merge: the pair ἀρχαί / ἐξουσίαι in the heavenly places stands in both, and each record names the other's letter.
    - From g10:E52: whether τὰ στοιχεῖα τοῦ κόσμου (Col 2:8, 20) are among these powers is undecided (Col.ws.13, Col.ho.3).
    - From g10:E52: the Colossians record notes that the Jewish background of heavenly powers needs a citation (Heiser, The Unseen Realm, not in the library): citation needed; nothing here rests on it.
+
+### U0795. Christ the head and the church his body
+
+1. **Name**: He is the head of the body, the church (αὐτός ἐστιν ἡ κεφαλὴ τοῦ σώματος τῆς ἐκκλησίας).
+2. **Description**: The church is the body of Christ, of which he is the head, its members joined to one another and the whole body, supplied and knit together through its joints and ligaments, growing from the head with a growth from God and building itself up in love (Eph 1:22-23; 4:4, 12-16; 5:23, 29-30; Col 1:18, 24; 2:19; 3:15).
+3. **Original terms**: σῶμα (sōma, "body"); κεφαλή (kephalē, "head"); ἐκκλησία (ekklēsia, "church, assembly"); μέλη (melē, "members"); σύσσωμα (syssōma, "fellow members of the body"); ἁφαί καὶ σύνδεσμοι (haphai kai syndesmoi, "joints and ligaments"); αὔξησις (auxēsis, "growth"); οἰκοδομὴ τοῦ σώματος (oikodomē tou sōmatos, "building up of the body"); ἓν σῶμα (hen sōma, "one body").
+4. **Includes and excludes**: Includes Christ as saviour of the body who nourishes and cherishes it (Eph 5:23, 29); the readers called in one body (Col 3:15); Paul's sufferings for the body (Col 1:24); the teaching that does not hold the head (Col 2:19). Excludes a body that grows by its own means apart from the head; headship without care, or care without authority; the body of his flesh (Col 1:22); the house church as a separate body. Lies near Rom 12:4-5 "one body in Christ" (U0779, g10:E24), and the church as temple (U0583, the unit holding g10:E57 The church as God's temple and dwelling), with which the body merges in Eph 2:21; 4:16 (συναρμολογέω).
+5. **Belongs to**: U0792 (All things in Christ: his preeminence over all, and all things summed up in him; g10:E48), for the Colossians record, from the Belongs to field of g10:E54.
+6. **Contains**: None recorded.
+7. **Books**: Ephesians, Colossians.
+8. **Merged records**: Eph.P3.C014, Col.concept.7 (g10:E54).
+9. **Open disagreements**:
+   - From g10:E54: none on its merge: Eph 4:16 and Col 2:19 have nearly the same wording (ἐξ οὗ πᾶν τὸ σῶμα ... συμβιβαζόμενον ... αὔξησιν).
+   - From g10:E54: whether Rom.P3.concept.19 belongs here; kept open under U0779.
+   - With U0751 (The church as the body of Christ; g09:52): g10 judged related but distinct and g09 the same idea; the support and doubt of each are given in full under U0751.
+
+### U0796. Heavenly citizenship and life worthy of the gospel
+
+1. **Name**: Live as citizens worthy of the gospel of Christ (ἀξίως τοῦ εὐαγγελίου τοῦ Χριστοῦ πολιτεύεσθε), for our commonwealth is in heaven (ἡμῶν τὸ πολίτευμα ἐν οὐρανοῖς).
+2. **Description**: The church's commonwealth is in heaven, from which it awaits its Saviour, and its conduct is that of citizens whose law is the gospel of Christ, set against minding earthly things (Phil 1:27; 3:19-20).
+3. **Original terms**: πολιτεύομαι (politeuomai, "live as a citizen"); πολίτευμα (politeuma, "commonwealth, citizenship"); ἀξίως τοῦ εὐαγγελίου (axiōs tou euangeliou, "worthily of the gospel"); οἱ τὰ ἐπίγεια φρονοῦντες (hoi ta epigeia phronountes, "those who mind earthly things").
+4. **Includes and excludes**: Includes the frame of the exhortation of Phil 1:27-4:1, and the usage of the verb by Jewish writers of the period of living by God's law (4 Macc 5:16, recorded by the book analyst as usage only). Excludes contempt for earthly duty, and a citizenship possessed apart from conduct.
+5. **Belongs to**: U0718 (The walk worthy of the calling and of the Lord; the unit holding g10:E59), from the Belongs to field of g10:E60 (see Open disagreements).
+6. **Contains**: None recorded.
+7. **Books**: Philippians.
+8. **Merged records**: Phil.P3.C.016 (g10:E60).
+9. **Open disagreements**:
+   - From g10:E60: whether this belongs to U0718 (the walk). For: Phil 1:27 has the same construction, "worthily of" with a verb of conduct, as Eph 4:1 and Col 1:10, and Phil 3:17-18 speaks of those who "walk" (περιπατοῦντας). Against: Philippians uses πολιτεύομαι, not περιπατέω, and its record is defined by the heavenly commonwealth (3:20), which the walk records do not state; its analyst names no broader concept.
+
+### U0797. The gifts of the ascended Christ
+
+1. **Name**: He gave gifts to men (ἔδωκεν δόματα τοῖς ἀνθρώποις): grace given to each by the measure of Christ's gift.
+2. **Description**: To each believer grace is given by the measure of Christ's gift, and the ascended Christ gives apostles, prophets, evangelists, shepherds and teachers to equip the saints for service and the building up of his body (Eph 4:7-12; with 3:2, 7-8).
+3. **Original terms**: ἐδόθη ἡ χάρις κατὰ τὸ μέτρον τῆς δωρεᾶς τοῦ Χριστοῦ (edothē hē charis kata to metron tēs dōreas tou Christou, "grace was given according to the measure of Christ's gift"); δόματα (domata, "gifts"); ἀπόστολοι, προφῆται, εὐαγγελισταί, ποιμένες καὶ διδάσκαλοι (apostoloi, prophētai, euangelistai, poimenes kai didaskaloi, "apostles, prophets, evangelists, shepherds and teachers"); καταρτισμὸς τῶν ἁγίων (katartismos tōn hagiōn, "equipping of the saints").
+4. **Includes and excludes**: Includes the citation of Ps 68:19 with "gave" for "received", and the grace given to Paul as one instance. Excludes gifts as rank or possession for the self. Lies near Rom 12:3-8, "gifts that differ according to the grace given to us" (χαρίσματα κατὰ τὴν χάριν τὴν δοθεῖσαν ἡμῖν, 12:6), which is part of the Romans records of g10:E09 (in U0594) and g10:E24 (U0779), and U0795 (the body).
+5. **Belongs to**: None recorded.
+6. **Contains**: None recorded.
+7. **Books**: Ephesians.
+8. **Merged records**: Eph.P3.C026 (g10:E63).
+9. **Open disagreements**:
+   - From g10:E63: whether Rom 12:3-8 speaks of the same idea, and so whether this entry should take in the Romans records that cite it (Rom.P3.concept.06, 19). For: the same "grace given" by "measure" (μέτρον, Rom 12:3; Eph 4:7) for the members of one body; the Ephesians record names Rom 12:3-8. Against: the Romans records compile Rom 12 under grace and under receiving one another, not as a concept of gifts. Kept apart.
+   - With U0708 (The gifts (χαρίσματα) of the one Spirit, for the common good; g09:6.2): g10 judged related but distinct: both are gifts given to each member for the building up of the one body, by the same author, with the same "to each" and the same apostles, prophets and teachers (1 Cor 12:4-7, 28; Eph 4:7, 11-12), but in 1 Corinthians the giver named is the Spirit and the gifts are manifestations, in Ephesians the giver is the ascended Christ and the gifts are persons given to the church; its doubt: the pair may be judged one idea, and Rom 12:6 lies between and is kept apart in E63 itself. g09 judged the same idea: "to each ... is given", apostles and prophets first, and building up at both ends ("ἑκάστῳ δὲ δίδοται ἡ φανέρωσις τοῦ πνεύματος πρὸς τὸ συμφέρον", 1 Cor 12:7; 12:28; "ἑνὶ δὲ ἑκάστῳ ἡμῶν ἐδόθη ἡ χάρις", Eph 4:7; 4:11-12); its doubt: the giver is named differently (the one Spirit, 1 Cor 12:11; God, 12:28; the ascended Christ, Eph 4:8-11), and E63 names its gifts persons while its own names them manifestations, though 1 Cor 12:28 has both.
+
+### U0798. The unity of the church grounded in the oneness of God
+
+1. **Name**: The unity of the Spirit (ἡ ἑνότης τοῦ πνεύματος): one body, one Spirit, one Lord, one God and Father of all.
+2. **Description**: The unity given by the Spirit is to be kept by believers in the bond of peace, grounded in the one body, Spirit, hope, Lord, faith, baptism and God and Father of all, and the body is to reach the unity of the faith (Eph 4:3-6, 13; with 2:14-18).
+3. **Original terms**: ἡ ἑνότης τοῦ πνεύματος (hē henotēs tou pneumatos, "the unity of the Spirit"); ἓν σῶμα καὶ ἓν πνεῦμα (hen sōma kai hen pneuma, "one body and one Spirit"); εἷς κύριος, μία πίστις, ἓν βάπτισμα (heis kyrios, mia pistis, hen baptisma, "one Lord, one faith, one baptism"); εἷς θεὸς καὶ πατὴρ πάντων (heis theos kai patēr pantōn, "one God and Father of all"); ἡ ἑνότης τῆς πίστεως (hē henotēs tēs pisteōs, "the unity of the faith").
+4. **Includes and excludes**: Includes the "one" of 2:14-18 taken up as the ground of the exhortation. Excludes a unity made by agreement or organisation, and a unity apart from truth (4:14-15). Lies near Rom 15:5-6, "to think the same ... with one voice" (in U0779).
+5. **Belongs to**: None recorded.
+6. **Contains**: U0799 (Standing firm in one spirit and one mind; g10:E65), from the Contains field of g10:E64 (see the disagreement kept open under U0799).
+7. **Books**: Ephesians.
+8. **Merged records**: Eph.P3.C027 (g10:E64).
+9. **Open disagreements**:
+   - From g10:E64: whether U0799 should be merged into this entry rather than stand beneath it; kept open under U0799.
+   - With U0852 (That they may be one; g11.049): g10 judged related but distinct: both are the oneness of believers grounded in the oneness of God ("ἵνα πάντες ἓν ὦσιν, καθὼς σύ, πάτερ, ἐν ἐμοὶ κἀγὼ ἐν σοί", John 17:21; 11:52; Eph 4:3-6; 2:14-16), but in John the unity is prayed for and modelled on the Father and the Son, and in Ephesians it is given by the Spirit, kept by believers, and grounded in the series of "one"; its doubt: the two may be one concept of the church's unity in God, the grounds named differing. g11 judged the same idea: both ground the believers' oneness in the oneness of God (Eph 4:4-6; John 17:21), and both exclude a unity by organisation; its doubt: Ephesians speaks of a unity to be kept and reached, John of a unity prayed for.
+
+### U0799. Standing firm in one spirit and one mind
+
+1. **Name**: Stand firm in one spirit, with one soul (στήκετε ἐν ἑνὶ πνεύματι, μιᾷ ψυχῇ), and think the same in the Lord.
+2. **Description**: The church is to stand firm in the Lord against opponents, contending together with one soul for the faith of the gospel, of one mind and one love, as Paul calls two named women to be of one mind in the Lord (Phil 1:27; 2:2; 4:1-3).
+3. **Original terms**: στήκετε (stēkete, "stand firm"); ἐν ἑνὶ πνεύματι, μιᾷ ψυχῇ (en heni pneumati, mia psychē, "in one spirit, with one soul"); συναθλέω (synathleō, "contend together"); τὸ αὐτὸ φρονεῖν ἐν κυρίῳ (to auto phronein en kyriō, "to think the same in the Lord"); σύμψυχοι, τὸ ἓν φρονοῦντες (sympsychoi, to hen phronountes, "united in soul, thinking the one thing").
+4. **Includes and excludes**: Includes the frame of 1:27 and 4:1-3. Excludes uniformity of opinion as an end, and peace bought by giving up the gospel.
+5. **Belongs to**: U0798 (The unity of the church grounded in the oneness of God; g10:E64), shown by the passages (unity "in one Spirit", Phil 1:27; Eph 4:3-4); U0810 (The mind of Christ: being minded (φρονέω) as Christ Jesus was; g10:E78), for the Philippians record; from the Belongs to field of g10:E65, which writes it under E78.
+6. **Contains**: None recorded.
+7. **Books**: Philippians.
+8. **Merged records**: Phil.P3.C.018 (g10:E65).
+9. **Open disagreements**:
+   - From g10:E65: whether this should be merged into U0798 rather than stand beneath it. For merging: both speak of the church's oneness "in one Spirit" (ἐν ἑνὶ πνεύματι, Phil 1:27; Eph 2:18; 4:3-4) and in the faith (Phil 1:27; Eph 4:13). Against: Philippians grounds the unity in the mind of Christ (2:5) and defines it by standing firm against opponents; Ephesians grounds it in the oneness of God. Whether ἐν ἑνὶ πνεύματι in Phil 1:27 names the Holy Spirit or the church's common spirit is not decided by the book records.
+
+### U0800. God the Father
+
+1. **Name**: God the Father (ὁ θεὸς καὶ πατήρ): the Father of our Lord Jesus Christ, from whom every family is named.
+2. **Description**: God is the Father of our Lord Jesus Christ and the Father of glory, the one God and Father of all, from whom every family in heaven and on earth is named, to whom believers have access and give thanks, and who with the Lord Jesus Christ is the source of grace and peace (Eph 1:2-3, 17; 2:18; 3:14-15; 4:6; 5:20).
+3. **Original terms**: πατήρ (patēr, "father"); ὁ θεὸς καὶ πατὴρ τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ (ho theos kai patēr tou kyriou hēmōn Iēsou Christou, "the God and Father of our Lord Jesus Christ"); ὁ πατὴρ τῆς δόξης (ho patēr tēs doxēs, "the Father of glory"); ἐξ οὗ πᾶσα πατριὰ ... ὀνομάζεται (ex hou pasa patria ... onomazetai, "from whom every family is named"); εἷς θεὸς καὶ πατὴρ πάντων (heis theos kai patēr pantōn, "one God and Father of all").
+4. **Includes and excludes**: Includes the Father named with Christ and the Spirit in each part of the letter, the adoption of 1:5 and "beloved children" of 5:1. Excludes fatherhood as a human projection, and the Father apart from the Son and the Spirit. Lies near the relation of the Son and the Father in Matthew (U0565, the unit holding g10:E109).
+5. **Belongs to**: None recorded.
+6. **Contains**: U0801 (The heavenly Father's care and his reward in secret; g10:E67); and, named here by reference, U0644 (Grace and peace from God the Father and the Lord Jesus Christ; g10:E10, with g08.E70); from the Contains field of g10:E66.
+7. **Books**: Ephesians.
+8. **Merged records**: Eph.P3.C028 (g10:E66).
+9. **Open disagreements**:
+   - From g10:E66: the Ephesians record names Matt 6:9; the Matthew record that compiles the Father's care (U0801) is placed beneath this entry, and whether it belongs here is kept open under U0801.
+
+### U0801. The heavenly Father's care and his reward in secret
+
+1. **Name**: Your Father who sees in secret will repay you (ὁ πατήρ σου ὁ βλέπων ἐν τῷ κρυπτῷ ἀποδώσει σοι): the heavenly Father's care.
+2. **Description**: The disciples' heavenly Father sees in secret and repays, knows what they need before they ask, and lets no sparrow fall without him, so that they need not be anxious or afraid (Matt 6:1-18, 25-34; 10:29-31).
+3. **Original terms**: ὁ πατὴρ ὑμῶν ὁ οὐράνιος (ho patēr hymōn ho ouranios, "your heavenly Father"); ὁ βλέπων ἐν τῷ κρυπτῷ (ho blepōn en tō kryptō, "who sees in secret"); μισθός (misthos, "reward"); οἶδεν γὰρ ὁ πατὴρ ὑμῶν (oiden gar ho patēr hymōn, "for your Father knows").
+4. **Includes and excludes**: Includes the reward the hypocrites already have (6:2, 5, 16), merged here by the book analyst. Excludes earning God's favour by works done to be seen.
+5. **Belongs to**: U0800 (God the Father; g10:E66), from the Belongs to field of g10:E67 (see Open disagreements).
+6. **Contains**: None recorded.
+7. **Books**: Matthew.
+8. **Merged records**: Matt.P3.concept.27 (g10:E67).
+9. **Open disagreements**:
+   - From g10:E67: whether this belongs to U0800. For: both speak of God as Father to his people (Matt 6:9, which the Ephesians record names; Eph 4:6). Against: the Matthew record names no broader concept, and its subject is the Father's care and reward, which the Ephesians record does not state.
+
+### U0802. The armour of God
+
+1. **Name**: The whole armour of God (ἡ πανοπλία τοῦ θεοῦ).
+2. **Description**: God gives his people his own armour, truth, righteousness, the readiness of the gospel of peace, faith, salvation and the word of God, with prayer in the Spirit, to stand in the Lord's might against the devil's schemes in the evil day (Eph 6:10-18).
+3. **Original terms**: ἡ πανοπλία τοῦ θεοῦ (hē panoplia tou theou, "the whole armour of God"); ἐνδύσασθε (endysasthe, "put on"); στῆναι (stēnai, "to stand"); ὁ θώραξ τῆς δικαιοσύνης (ho thōrax tēs dikaiosynēs, "the breastplate of righteousness"); ἡ περικεφαλαία τοῦ σωτηρίου (hē perikephalaia tou sōtēriou, "the helmet of salvation"); ἡ μάχαιρα τοῦ πνεύματος, ὅ ἐστιν ῥῆμα θεοῦ (hē machaira tou pneumatos, ho estin rhēma theou, "the sword of the Spirit, which is the word of God").
+4. **Includes and excludes**: Includes the pieces taken from Isa 11:5, 52:7 and 59:17, where the LORD and the shoot of Jesse wear them, and "put on the weapons of light" of Rom 13:12. Excludes human weapons against human enemies, and a strength of the believers' own.
+5. **Belongs to**: None recorded.
+6. **Contains**: None recorded.
+7. **Books**: Ephesians.
+8. **Merged records**: Eph.P3.C030 (g10:E68).
+9. **Open disagreements**: None recorded.
+
+### U0803. The glory of God as the end of all: the praise of his glory
+
+1. **Name**: To the praise of his glory (εἰς ἔπαινον δόξης αὐτοῦ): the glory of God the Father as the end of all.
+2. **Description**: The glory and praise of God the Father is the end of all his acts toward his people, of their fruit of righteousness, of the confession of Jesus as Lord and of his supply, and is ascribed to him in the church and in Christ Jesus for ever (Eph 1:6, 12, 14; 3:21; Phil 1:11; 2:11; 4:19-20).
+3. **Original terms**: εἰς ἔπαινον δόξης (eis epainon doxēs, "to the praise of glory"); εἰς δόξαν καὶ ἔπαινον θεοῦ (eis doxan kai epainon theou, "to the glory and praise of God", Phil 1:11); εἰς δόξαν θεοῦ πατρός (eis doxan theou patros, "to the glory of God the Father"); αὐτῷ ἡ δόξα ἐν τῇ ἐκκλησίᾳ (autō hē doxa en tē ekklēsia, "to him be glory in the church"); τῷ δὲ θεῷ καὶ πατρὶ ἡμῶν ἡ δόξα (tō de theō kai patri hēmōn hē doxa, "to our God and Father be glory").
+4. **Includes and excludes**: Includes the refrain that closes the three movements of Eph 1:3-14, and the doxologies (Eph 3:20-21; Phil 4:20). Excludes glory given to man for what God did (Eph 2:9), and glory sought by men for themselves (κενοδοξία, Phil 2:3; glory in their shame, 3:19). Lies near the hope of glory (U0595, the unit holding g10:E27 The hope of glory, laid up in heaven), which is the glory believers will share.
+5. **Belongs to**: None recorded.
+6. **Contains**: Named here by reference: U0739 (Jesus Christ confessed as Lord to the glory of God the Father; g10:E51, with g09:39), from the Contains field of g10:E69; g10 wrote E51 in full under E50 (U0590).
+7. **Books**: Ephesians, Philippians.
+8. **Merged records**: Eph.P3.C033, Phil.P3.C.008 (g10:E69).
+9. **Open disagreements**:
+   - From g10:E69: none on its merge (the same expression, εἰς ἔπαινον δόξης / εἰς δόξαν καὶ ἔπαινον).
+
+### U0804. Union with Christ in his death, burial, resurrection and appearing
+
+1. **Name**: Buried with him, raised with him, made alive with him, seated with him (συνετάφημεν ... συνηγέρθητε ... συνεζωοποίησεν ... συνεκάθισεν); if we died with him we shall live with him, if we endure we shall reign with him.
+2. **Description**: Believers, baptised into Christ's death, were buried, crucified and died with him and are dead to sin, to the law and to the elements of the world, and God has made them alive, raised them and seated them with Christ, so that their life is hidden with him and will appear with him in glory, and those who die and endure with him shall live and reign with him, Christ having made his people a kingdom and priests to God (Rom 6:3-11; 7:4; Eph 2:5-6; Col 2:12-13, 20; 3:1-4; 2 Tim 2:11-12; Rev 1:6; 5:10; 20:4-6; 22:5).
+3. **Original terms**: συνθάπτω (synthaptō, "bury with"); συσταυρόω (systauroō, "crucify with"); συνεγείρω (synegeirō, "raise with"); συζωοποιέω (syzōopoieō, "make alive with"); συγκαθίζω (synkathizō, "seat with"); βάπτισμα / βαπτισμός (baptisma / baptismos, "baptism"); ὁ παλαιὸς ἡμῶν ἄνθρωπος συνεσταυρώθη (ho palaios hēmōn anthrōpos synestaurōthē, "our old man was crucified with him", Rom 6:6); ἀπεθάνετε σὺν Χριστῷ (apethanete syn Christō, "you died with Christ"); σὺν αὐτῷ φανερωθήσεσθε (syn autō phanerōthēsesthe, "you will appear with him"); συγκληρονόμοι Χριστοῦ (synklēronomoi Christou, "fellow heirs with Christ", Rom 8:17); συναποθνῄσκω (synapothnēskō, "die with"); συζάω (syzaō, "live with"); συμβασιλεύω (symbasileuō, "reign with"); βασιλεύω μετὰ τοῦ Χριστοῦ (basileuō meta tou Christou, "reign with Christ"); βασιλεία, ἱερεῖς (basileia, hiereis, "a kingdom, priests"); ἀρνέομαι (arneomai, "deny").
+4. **Includes and excludes**: Includes union applied to the law (Rom 7:4), carried into the Spirit and joint heirship (Rom 8:9-17); "put on the Lord Jesus Christ" (Rom 13:14); what God worked in Christ (Eph 1:20) worked in those in Christ (Eph 2:5-6); the two conclusions of Col 2:20 and 3:1; the believer's union with Christ in death and life, endurance and reign (2 Tim 2:11-12 with Rom 6:8); the reciprocal denial of the one who denies him (2 Tim 2:12, U0895); Christ's making his people a kingdom and priests to God (Rev 1:6; 5:10; Exod 19:6); their reign on the earth, with Christ for the thousand years, and for ever (Rev 5:10; 20:4-6; 22:5); the promise of authority over the nations and a seat on Christ's throne (Rev 2:26-27; 3:21). Excludes a rite that works apart from faith (Col 2:12 "through faith in the working of God"; Romans says nothing of it); a life given apart from union; union reached by mystical experience or visions (Col 2:18); a resurrection already complete in every respect (Col 3:4 keeps the appearing future); the reign of God himself (U0093, The throne and reign of God; g12.E50); and the authority given to the beast and the ten kings. Lies near the old man and the new (U0816, g10:E91), which the Colossians record grounds in this, and sharing Christ's sufferings and being conformed to his death (Phil 3:10, U0811, g10:E80). The entries differ on the time of the reign and on the death with Christ (see Open disagreements).
+5. **Belongs to**: U0667 (In Christ, in the Lord: the sphere of God's act and of the believer's relations; g10:E70, with g08.E94), for the Ephesians record, from the Belongs to field of g10:E71; U0912 (The kingdom of Christ; g12.E51), from the Belongs to field of g12.E52 (2Tim.P3.CN27 includes the reign of those who endure, 2 Tim 2:12).
+6. **Contains**: U0805 (Circumcision not made with hands: the true circumcision; g10:E72), from the Contains field of g10:E71.
+7. **Books**: Romans, Ephesians, Colossians, 2 Timothy, Revelation.
+8. **Merged records**: Rom.P3.concept.08, Eph.P3.C007, Col.concept.15 (g10:E71); 2Tim.P3.CN13, Rev.P3.CON05 (g12.E52).
+9. **Open disagreements**:
+   - From g10:E71: none on its merge: Col 2:12 takes up Rom 6:4, and Eph 2:5 and Col 2:13 have the same verb συνεζωοποίησεν; each record names the others' letters. Whether the "raised with" of Ephesians and Colossians, stated as done, and the "we shall live with him" of Rom 6:8, stated as future, describe one union is not raised as a disagreement by any record; both letters keep a future appearing (Col 3:4).
+   - From g12.E52: the time of the reign. 2Tim.P3.CN13 excludes reigning now, because the verbs of 2 Tim 2:11-12 are future; Rev.P3.CON05 includes a kingdom already made (Rev 1:6, ἐποίησεν) and, in SBLGNT, the present βασιλεύουσιν at 5:10, beside the futures of 20:6 and 22:5.
+   - From g12.E52: the death with Christ. The 2 Timothy record joins 2:11 to Rom 6:8, the believer's union with Christ, while Rev 20:4 speaks of those beheaded for the testimony; whether 2:11 speaks of the same death is open.
+   - From g12.E52: the first resurrection and the thousand years (Rev.P3.H08).
+   - From g12.E52: whether the title "a kingdom, priests" belongs to U0128 (God's own people: chosen, redeemed and purified for himself; g12.E40).
+   - With U0667 (Union with Christ: in Christ, Christ in the believer, belonging to Christ; g08.E94), concerning g10:E71: g10 judged its entry narrower: g08.E94 holds baptism into Christ and crucifixion with him within union with Christ (Gal 3:27; 2:19-20), and E71 is the union in his death, burial, raising and appearing (Rom 6:3-4, 6; 13:14); in its file E71 belongs to E70, which it judges the same idea as g08.E94; its doubt: the crucifixion-with part may be judged one idea with E71 rather than containing it, and g08.E93 also holds it. g08 judged related but distinct: baptism into Christ in both (Gal 3:27; 2:20; Rom 6:3-5), the other being union with his death and rising in particular.
+   - Writer's note: g10:E71 belongs to U0667 by its own Belongs to field (E70), and the unit U0667 holds g08.E94; the disagreement above concerns that same unit, so the relation of containment is the view of g10 and not of g08.
+
+### U0805. Circumcision not made with hands: the true circumcision
+
+1. **Name**: We are the circumcision (ἡμεῖς γάρ ἐσμεν ἡ περιτομή): a circumcision not made with hands (περιτομὴ ἀχειροποίητος).
+2. **Description**: Those in Christ have been circumcised with a circumcision done by God and not by hand, the putting off of the body of the flesh, so that they are the circumcision who worship by the Spirit of God, boast in Christ Jesus and put no confidence in the flesh, and circumcision of the flesh no longer divides them (Phil 3:2-7; Col 2:11, 13; 3:11).
+3. **Original terms**: περιτομή (peritomē, "circumcision"); ἀχειροποίητος (acheiropoiētos, "not made with hands"); ἡ περιτομὴ τοῦ Χριστοῦ (hē peritomē tou Christou, "the circumcision of Christ"); ἡ ἀπέκδυσις τοῦ σώματος τῆς σαρκός (hē apekdysis tou sōmatos tēs sarkos, "the putting off of the body of the flesh"); ἀκροβυστία τῆς σαρκός (akrobystia tēs sarkos, "uncircumcision of the flesh"); οἱ πνεύματι θεοῦ λατρεύοντες (hoi pneumati theou latreuontes, "who worship by the Spirit of God"); οὐκ ἐν σαρκὶ πεποιθότες (ouk en sarki pepoithotes, "not trusting in the flesh"); ἡ κατατομή (hē katatomē, "the mutilation").
+4. **Includes and excludes**: Includes Paul's fleshly privileges renounced as grounds of confidence (Phil 3:4-7), and the Gentiles' uncircumcision answered by their being made alive with Christ (Col 2:13). Excludes contempt for Israel or its covenant as such (Paul names his descent without shame); the literal rite as needed for those in Christ; circumcision as a mark that divides the new man (Col 3:11); "flesh" as the body (Phil 1:22, 24, a different sense). Lies near Rom 2:28-29 (circumcision of the heart, in Spirit not letter), which both records name and which is among the passages of Rom.P3.concept.09 (g10:E11, in U0622), and Eph 2:11 ("the so-called circumcision in the flesh made by hands"), in U0672 (g10:E42).
+5. **Belongs to**: U0804 (Union with Christ in his death, burial, resurrection and appearing; g10:E71), for the Colossians record, from the Belongs to field of g10:E72.
+6. **Contains**: None recorded.
+7. **Books**: Philippians, Colossians.
+8. **Merged records**: Phil.P3.C.012, Col.concept.20 (g10:E72).
+9. **Open disagreements**:
+   - From g10:E72: none on its merge: both set a circumcision not of the flesh against the rite, and both name Deut 30:6 and Rom 2:28-29.
+   - From g10:E72: whose "body of the flesh" is put off in Col 2:11 (Christ's in his death, or the believer's) is undecided (Col.ws.10, Col.ho.5).
+
+### U0806. Serving another master in place of God: wealth, greed and the belly as rival gods
+
+1. **Name**: You cannot serve God and wealth (οὐ δύνασθε θεῷ δουλεύειν καὶ μαμωνᾷ): greed that is idolatry; whose god is the belly.
+2. **Description**: Admitted by the council for the project director's review: the authors return to the idea that a man serves as master or god something other than God, wealth, greed or his own belly, and they connect it in the same terms, so that greed is named idolatry and those whose god is the belly do not serve Christ (Matt 6:24; Eph 5:5; Col 3:5; Phil 3:19; with Rom 16:18).
+3. **Original terms**: δουλεύω (douleuō, "serve as a slave"); μαμωνᾶς (mamōnas, "wealth"); οὐδεὶς δύναται δυσὶ κυρίοις δουλεύειν (oudeis dynatai dysi kyriois douleuein, "no one can serve two masters", Matt 6:24); πλεονεξία ἥτις ἐστὶν εἰδωλολατρία (pleonexia hētis estin eidōlolatria, "greed, which is idolatry", Col 3:5); πλεονέκτης, ὅ ἐστιν εἰδωλολάτρης (pleonektēs, ho estin eidōlolatrēs, "a greedy man, who is an idolater", Eph 5:5); ὧν ὁ θεὸς ἡ κοιλία (hōn ho theos hē koilia, "whose god is the belly", Phil 3:19); τῷ κυρίῳ ἡμῶν Χριστῷ οὐ δουλεύουσιν ἀλλὰ τῇ ἑαυτῶν κοιλίᾳ (tō kyriō hēmōn Christō ou douleuousin alla tē heautōn koilia, "they do not serve our Lord Christ but their own belly", Rom 16:18).
+4. **Includes and excludes**: Includes wealth as a rival master and treasure in heaven (g10:E74, in U0530); the greedy man excluded from the inheritance of the kingdom (Eph 5:5); greed put to death as an earthly member (Col 3:5); the enemies of the cross who mind earthly things (Phil 3:18-19). Excludes poverty as a virtue in itself; idolatry of images as such (which none of these passages addresses); a judgement on the identity of the group in Phil 3:18-19 (Phil H-08).
+5. **Belongs to**: None recorded.
+6. **Contains**: U0530 (Wealth as a rival master, and treasure in heaven; the unit holding g10:E74 with g07.E30 and g11.079), from the Contains field of g10:E73 (see Open disagreements).
+7. **Books**: Ephesians, Philippians, Colossians, Matthew. (Rom 16:18 is cited for the wording; no Romans record shows the idea.)
+8. **Merged records**: Admitted entry of g10 (g10:E73). The records that show it: Matt.P3.concept.35 (written in full as g10:E74, in U0530); Col.concept.13 ("greed named as idolatry", Col 3:5; merged in g10:E91, U0816); Eph.P3.C017 (the inheritance denied to the greedy, Eph 5:5; merged in g10:E13, U0547); Phil.P3.C.025 ("whose god is the belly", Phil 3:19, with its note on Rom 16:18; written in full as g10:E88, U0814). No input record is accounted to this entry itself.
+9. **Open disagreements**:
+   - From g10:E73: whether this is one concept or several separate statements. For: the same structure, serving (δουλεύω) a master other than God or Christ, in Matt 6:24 and Rom 16:18, and the same equation of greed with idolatry in Eph 5:5 and Col 3:5, which the Philippians analyst joins to Rom 16:18 as "the same idea for the council". Against: no book analyst compiled the idea across these places; the Matthew record speaks of wealth and the heart, the Philippians record of a group of opponents, and the letters of greed among other vices; whether the belly and wealth are one rival "god" is the council's reading, not stated by any one text.
+   - With U0530 (Wealth (μαμωνᾶς) and treasure in heaven; g07.E30): g10 judged related but distinct: the same saying (Luke 16:13 "οὐ δύνασθε θεῷ δουλεύειν καὶ μαμωνᾷ"; Matt 6:24 in the same words; Luke 12:15 "πλεονεξίας"), but g07.E30 is wealth and treasure in heaven (in its file E74, which it judges the same idea), and E73 the wider rival master, wealth, greed and the belly; its doubt: if E73 is not kept, its unity being in question, g07.E30 is the counterpart of E74 alone. g07 judged its entry narrower: E73 contains E74 (wealth as rival master) with greed and the belly as rival gods (Eph 5:5; Col 3:5; Phil 3:19), and Luke 16:13 and 12:15 ("φυλάσσεσθε ἀπὸ πάσης πλεονεξίας") are the wealth and greed parts.
+
+### U0807. God who begins, works and completes his work in his people
+
+1. **Name**: He who began a good work in you will complete it (ὁ ἐναρξάμενος ἐν ὑμῖν ἔργον ἀγαθὸν ἐπιτελέσει).
+2. **Description**: God began the good work in the church, works in it both the willing and the working for his good pleasure, grants it faith and suffering for Christ, supplies every need, and will complete his work at the day of Christ, and the believers' own working rests on his (Phil 1:6, 28-29; 2:12-13; 3:12; 4:13, 19).
+3. **Original terms**: ἐνάρχομαι / ἐπιτελέω (enarchomai / epiteleō, "begin / complete"); θεὸς γάρ ἐστιν ὁ ἐνεργῶν ἐν ὑμῖν (theos gar estin ho energōn en hymin, "for it is God who works in you"); κατεργάζεσθε (katergazesthe, "work out"); τοῦτο ἀπὸ θεοῦ (touto apo theou, "this is from God"); ὑμῖν ἐχαρίσθη (hymin echaristhē, "it was granted to you"); ὑπὲρ τῆς εὐδοκίας (hyper tēs eudokias, "for his good pleasure").
+4. **Includes and excludes**: Includes Paul's pursuit resting on Christ's prior grasp (3:12) and his strength in every state (4:13). Excludes human effort apart from or competing with God's working, and a completion reached by the believers' own power. Lies near U0584 (the unit holding g10:E15 God's purpose by election, before the ages, carried out in Christ; Eph 1:11 "who works all things", Phil 2:13 "good pleasure", εὐδοκία, as Eph 1:5, 9) and U0542 (the unit holding g10:E32 The day of Christ, near and awaited).
+5. **Belongs to**: None recorded.
+6. **Contains**: U0808 (Contentment in Christ who strengthens; g10:E76), from the Contains field of g10:E75.
+7. **Books**: Philippians.
+8. **Merged records**: Phil.P3.C.001 (g10:E75).
+9. **Open disagreements**:
+   - From g10:E75: whether this belongs to U0584 (God's purpose). For: God working (ἐνεργέω) his good pleasure (εὐδοκία) in his people, as Eph 1:5, 9, 11. Against: the Philippians record speaks of God completing a work begun, and states no choosing or destining before the ages; its analyst names no broader concept. Kept apart.
+
+### U0808. Contentment in Christ who strengthens
+
+1. **Name**: I can do all things in him who strengthens me (πάντα ἰσχύω ἐν τῷ ἐνδυναμοῦντί με): learned contentment.
+2. **Description**: Paul has learned to be content in want and in plenty by the strength of the one who strengthens him, and God will supply every need of the church (Phil 4:11-13, 19).
+3. **Original terms**: αὐτάρκης (autarkēs, "content, sufficient"); μεμύημαι (memyēmai, "I have learned the secret"); ἐνδυναμόω (endynamoō, "strengthen"); πληρώσει πᾶσαν χρείαν (plērōsei pasan chreian, "will supply every need").
+4. **Includes and excludes**: Includes the turn from Paul's sufficiency to God's supply. Excludes the self-sufficiency of the man who needs no one, and indifference to the church's gift (4:10).
+5. **Belongs to**: U0807 (God who begins, works and completes his work in his people; g10:E75), from the Belongs to field of g10:E76.
+6. **Contains**: None recorded.
+7. **Books**: Philippians.
+8. **Merged records**: Phil.P3.C.022 (g10:E76).
+9. **Open disagreements**: None recorded.
+
+### U0809. Partnership (κοινωνία) in the gospel, and fellow workers
+
+1. **Name**: Your partnership in the gospel (ἡ κοινωνία ὑμῶν εἰς τὸ εὐαγγέλιον): partners and fellow workers.
+2. **Description**: Believers share with one another and with the apostle in the work of the gospel from the first day, in grace, in his bonds and defence, in affliction and in giving and receiving, as partners, fellow workers, fellow soldiers and fellow prisoners, and the partnership grounds a request (Phil 1:5, 7, 27; 4:3, 14-15; Phlm 1-2, 6, 17, 23-24).
+3. **Original terms**: κοινωνία (koinōnia, "partnership, sharing, fellowship"); κοινωνός (koinōnos, "partner"); συγκοινωνός (synkoinōnos, "fellow sharer"); κοινωνέω εἰς λόγον δόσεως καὶ λήμψεως (koinōneō eis logon doseōs kai lēmpseōs, "share in the matter of giving and receiving"); συνεργός (synergos, "fellow worker"); συστρατιώτης (systratiōtēs, "fellow soldier"); συναιχμάλωτος (synaichmalōtos, "fellow prisoner"); συναθλέω (synathleō, "contend together"); ἡ κοινωνία τῆς πίστεώς σου (hē koinōnia tēs pisteōs sou, "the partnership of your faith", Phlm 6).
+4. **Includes and excludes**: Includes the gifts that Paul names an offering to God (Phil 4:18, in U0691, the unit holding g10:E31 Sacrifice acceptable to God offered in the life of the church); the frame of Phil 1:5 and 4:14-15; Philemon set among the fellow workers by address and greetings; receiving Onesimus as the working of the partnership (Phlm 17). Excludes sharing as mere sympathy without participation, and commercial partnership or trade for its own sake (the ledger words serve the partnership).
+5. **Belongs to**: None recorded. The Philippians record names a broader idea for the council, "fellowship in Christ and the Spirit (the general idea of κοινωνία)", which it did not compile; g10 did not admit it, because no record of its set shows it beyond Phil 2:1 (κοινωνία πνεύματος), which no record cites.
+6. **Contains**: Named here by reference: U0790 (Bonds for Christ and the gospel, and the gospel's advance through them; g10:E45), from the Contains field of g10:E77; g10 wrote E45 in full under E44 (U0661).
+7. **Books**: Philippians, Philemon.
+8. **Merged records**: Phil.P3.C.003, Phlm.P3.concept.03, Phlm.P3.concept.19 (g10:E77).
+9. **Open disagreements**:
+   - From g10:E77: whether "fellow workers in the gospel" (Phlm.P3.concept.19) is one concept with partnership or a narrower one. For one: the Philippians record counts fellow workers and fellow strugglers within the partnership (συνεργός, συναθλέω, Phil 4:3), and Phlm 1, 17 and 24 join κοινωνός and συνεργός. For narrower: the Philemon analyst compiled them apart.
+   - From g10:E77: the sense of κοινωνία at Phlm 6 is undecided (Phlm.P3.ws.05); it bears on whether that verse speaks of partnership in the gospel or of the common share of faith.
+   - With U0642 (Fellow workers with the truth (συνεργοί); g08.E66): g10 judged related but distinct: both name fellow workers (συνεργοί) in the work of the gospel or the truth (3 John 8; Phil 4:3; Phlm 1, 24), but g08.E66 is those who support the travelling brothers, and E77 the partnership of the church and the apostle; its doubt: E77 itself keeps open whether "fellow workers" is one concept with partnership. g08 judged the same idea: those who support the messengers become sharers and fellow workers in the work itself ("ἵνα συνεργοὶ γινώμεθα τῇ ἀληθείᾳ", 3 John 8, of supporting those who went out ὑπὲρ τοῦ ὀνόματος, v. 7; Phil 1:5; 4:15; 4:3); its doubt: its entry excludes those who themselves go out, while the συνεργοί of Phil 4:3 are those who laboured with Paul, so that the sharing by support (Phil 4:15) is its idea and the labour beside him is not.
+
+### U0810. The mind of Christ: being minded (φρονέω) as Christ Jesus was
+
+1. **Name**: Have this mind among yourselves which was also in Christ Jesus (τοῦτο φρονεῖτε ἐν ὑμῖν ὃ καὶ ἐν Χριστῷ Ἰησοῦ).
+2. **Description**: A settled disposition, shown in conduct and held in common, that counts others above oneself, looks to their interests and refuses rivalry and empty glory, given its content by Christ Jesus and shown in his servants, against the mind set on earthly things (Phil 2:2-8, 20-21, 30; 3:7-19).
+3. **Original terms**: φρονέω (phroneō, "think, be minded"); τὸ αὐτὸ φρονεῖν (to auto phronein, "to think the same"); ταπεινοφροσύνη (tapeinophrosynē, "humility"); ἡγέομαι (hēgeomai, "count, regard"); μὴ τὰ ἑαυτῶν ... ἀλλὰ καὶ τὰ ἑτέρων (mē ta heautōn ... alla kai ta heterōn, "not your own things but also those of others"); κενοδοξία (kenodoxia, "empty glory"); ἐριθεία (eritheia, "rivalry").
+4. **Includes and excludes**: Includes Timothy, Epaphroditus and Paul as men who show the mind, and the opponents of 3:19 as the opposite mind. Excludes agreement of opinion alone; the mind set on earthly things (3:19); a humility only outward. Lies near the same verb of the mind's direction in Rom 8:5-7 (the mind of the flesh and of the Spirit, g10:E11 in U0622), Col 3:2 ("set your minds on things above", g10:E50 in U0590), Matt 16:23 ("you do not think the things of God", g10:E53 in U0541), and Rom 15:3, 5 (U0779); no record of those books compiles the idea with φρονέω.
+5. **Belongs to**: None recorded.
+6. **Contains**: U0193 (Self-humbling and exaltation by God: greatness in being a servant; the unit holding g10:E79, with g02.E095 and g07.E26); U0812 (Gain and loss reckoned for Christ; g10:E82); and, named here by reference, U0799 (Standing firm in one spirit and one mind; g10:E65, written in full under U0798); from the Contains field of g10:E78.
+7. **Books**: Philippians.
+8. **Merged records**: Phil.P3.C.005 (g10:E78).
+9. **Open disagreements**:
+   - From g10:E78: the reach of the concept beyond Philippians (Rom 8:5-7; Col 3:2; Matt 16:23; Rom 15:3, 5), where the same verb is used but no record compiles the idea with φρονέω, is kept open.
+
+### U0811. Suffering for Christ as God's gift, and fellowship in his sufferings
+
+1. **Name**: It has been granted to you not only to believe in him but also to suffer for him (ὑμῖν ἐχαρίσθη ... τὸ ὑπὲρ αὐτοῦ πάσχειν); the fellowship of his sufferings (κοινωνία παθημάτων αὐτοῦ).
+2. **Description**: God grants suffering on Christ's behalf together with believing, the church shares Paul's contest, and Paul shares in Christ's sufferings and is conformed to his death, ready to be poured out, as Epaphroditus came near to death for the work of Christ (Phil 1:29-30; 2:17, 30; 3:10).
+3. **Original terms**: πάσχω (paschō, "suffer"); ἐχαρίσθη (echaristhē, "it was granted"); κοινωνία παθημάτων αὐτοῦ (koinōnia pathēmatōn autou, "fellowship of his sufferings"); συμμορφιζόμενος τῷ θανάτῳ αὐτοῦ (symmorphizomenos tō thanatō autou, "being conformed to his death"); ἀγών (agōn, "contest"); μέχρι θανάτου (mechri thanatou, "to the point of death").
+4. **Includes and excludes**: Includes Paul's possible death as a libation. Excludes suffering as punishment or as a mark of God's disfavour, and suffering sought for its own sake. Lies near U0661 (the unit holding g10:E44, for Col 1:24, Paul's sufferings for the body); U0575 (the unit holding g10:E114 Following Jesus and taking up the cross, Matthew); Rom 8:17 ("if we suffer with him"), in U0773 and U0804.
+5. **Belongs to**: U0193 (Self-humbling and exaltation by God: greatness in being a servant; the unit holding g10:E79), from the Belongs to field of g10:E80.
+6. **Contains**: None recorded.
+7. **Books**: Philippians.
+8. **Merged records**: Phil.P3.C.010 (g10:E80).
+9. **Open disagreements**:
+   - From g10:E80: whether Matthew's "taking up the cross" (g10:E114, in U0575) is the same idea. For: the disciples' road is the Master's road of suffering to death (Matt 16:21-24; Phil 3:10). Against: the Matthew record is defined by following (ἀκολουθέω) and self-denial, the Philippians record by suffering as God's gift and by fellowship in Christ's sufferings. Kept apart.
+   - With U0560 (The sufferings of the Christ and the glory after them; g07.E70): g10 judged related but distinct: both name the believers' sharing (κοινων-) in Christ's sufferings, with the glory that follows, in the same noun phrase ("καθὸ κοινωνεῖτε τοῖς τοῦ Χριστοῦ παθήμασιν χαίρετε", 1 Pet 4:13; "κοινωνίαν παθημάτων αὐτοῦ", Phil 3:10-11, 21), but g07.E70 is the order of Christ's sufferings and glory, the believers' share being part, and E80 suffering for Christ as God's gift; its doubt: g07.E70's own record keeps open whether the people's share is part of its concept, and if it is split, the share is the same idea as E80's "fellowship of his sufferings". g07 judged the same idea: Phil 3:10 is the sharing in Christ's sufferings of 1 Pet 4:13, with the glory or resurrection to follow (Phil 3:10-11; 1 Pet 4:13; 5:1); its doubt: E80 joins suffering as God's gift (Phil 1:29) and g07.E70 the Christ's own sufferings foretold (Luke 24:26), so E80 may be judged the narrower.
+   - With U0563 (Suffering for doing good as calling and grace; g07.E74): g10 judged related but distinct: both hold suffering for doing good, or for Christ, as God's grace and calling, χάρις and ἐχαρίσθη being of one root (1 Pet 2:19-21; Phil 1:29), but 1 Peter's is unjust suffering endured and Philippians' suffering on Christ's behalf with the fellowship of his sufferings; its doubt: the "gift" of suffering is near in both, and one idea may be judged. g07 judged the same idea: Phil 1:29 is suffering as gift, as 1 Pet 2:19-20 ("τοῦτο γὰρ χάρις ... τοῦτο χάρις παρὰ θεῷ") and 2:21 ("εἰς τοῦτο γὰρ ἐκλήθητε"), and fellowship in Christ's sufferings (Phil 3:10) is 1 Pet 4:13; its doubt: it also judged E80 the same idea as g07.E70, so the director may need to decide whether g07.E70 and g07.E74 are one concept.
+   - With U0561 (The testing of faith in trials; the unit holding g11.089 Suffering for the name: through many afflictions into the kingdom): g10 judged related but distinct: both are suffering on behalf of Christ or his name, received as honour, with the same ὑπέρ and πάσχω ("κατηξιώθησαν ὑπὲρ τοῦ ὀνόματος ἀτιμασθῆναι", Acts 5:41; "ὅσα δεῖ αὐτὸν ὑπὲρ τοῦ ὀνόματός μου παθεῖν", 9:16; Phil 1:29; 2:17), but g11.089 is suffering for the name and afflictions on the way to the kingdom, and E80 suffering as gift and fellowship in Christ's sufferings. g11 judged the same idea: suffering for Christ as honour and gift (Phil 1:29; Acts 5:41; 9:16); its doubt: E80 includes fellowship in Christ's sufferings and conformity to his death (Phil 3:10), which its entry excludes except as pattern, so E80 may be judged broader.
+   - Writer's note: g07 judged E80 the same idea as two different units (U0560 and U0563), and g11 as a third (U0561); g10 judged each related but distinct. The concept studies will need the director's decision on these three pairs together.
+
+### U0812. Gain and loss reckoned for Christ
+
+1. **Name**: Whatever gain I had, I counted as loss for Christ (ἅτινα ἦν μοι κέρδη, ταῦτα ἥγημαι διὰ τὸν Χριστὸν ζημίαν).
+2. **Description**: Paul reckons all former gains loss and refuse for the surpassing worth of knowing Christ, so as to gain Christ, and counts death gain because it is to be with Christ (Phil 1:21; 3:7-8).
+3. **Original terms**: κέρδος (kerdos, "gain"); ζημία (zēmia, "loss"); σκύβαλα (skybala, "refuse"); ἵνα Χριστὸν κερδήσω (hina Christon kerdēsō, "that I may gain Christ"); ἡγέομαι (hēgeomai, "count").
+4. **Includes and excludes**: Includes the ledger of 3:7-8 answering 2:6 (Christ did not count equality with God a thing to use for himself). Excludes gain as worldly profit, and loss as asceticism for its own sake. Lies near Matt 16:26 (gaining the world and losing one's life), which the record names, in U0575 (g10:E114).
+5. **Belongs to**: U0810 (The mind of Christ: being minded (φρονέω) as Christ Jesus was; g10:E78), from the Belongs to field of g10:E82.
+6. **Contains**: U0308 (the unit holding g10:E83 Knowledge and wisdom of God in Christ), from the Contains field of g10:E82.
+7. **Books**: Philippians.
+8. **Merged records**: Phil.P3.C.013 (g10:E82).
+9. **Open disagreements**: None recorded.
+
+### U0813. The book of life
+
+1. **Name**: Whose names are in the book of life (ὧν τὰ ὀνόματα ἐν βίβλῳ ζωῆς).
+2. **Description**: God keeps a record of the names of those who belong to him, among them Paul's fellow workers (Phil 4:3).
+3. **Original terms**: βίβλος ζωῆς (biblos zōēs, "book of life"); τὰ ὀνόματα (ta onomata, "the names").
+4. **Includes and excludes**: Includes the place that other Scripture gives the idea (Exod 32:32; Ps 69:28; Dan 12:1; Rev 3:5; 20:12), as the record names. Excludes a record of deeds (Rev 20:12 distinguishes the books of deeds from the book of life), and any statement on whether a name may be erased, which Philippians does not make.
+5. **Belongs to**: U0396 (The book of God's record; g04.74), by agreement of g04 and g10: Dan 12:1 ("כָּל־הַנִּמְצָא כָּתוּב בַּסֵּפֶר"), Phil 4:3 and Exod 32:32 ("מְחֵנִי נָא מִסִּפְרְךָ אֲשֶׁר כָּתָבְתָּ"), with g04.74 also holding the books opened at the judgement (Dan 7:10), which E87 excludes. U0917 (Life: the tree, the water and the book of life, against the second death; g12.E60), by agreement of g10 and g12: the same phrase, of names written (Rev 3:5; 13:8; 20:15; 21:27; Phil 4:3). g10 records the doubt that E87 excludes any statement on erasure while Rev 3:5 makes one, and that the book of life may be set as its own concept with E87 the same idea.
+6. **Contains**: None recorded.
+7. **Books**: Philippians.
+8. **Merged records**: Phil.P3.C.024 (g10:E87).
+9. **Open disagreements**:
+   - From g10:E87: the Philippians letter states the idea once; it stands as a concept because other Scripture takes it up, as the record shows. No other record of g10's set takes it up.
+
+### U0814. Enemies of the cross of Christ, who mind earthly things
+
+1. **Name**: The enemies of the cross of Christ (οἱ ἐχθροὶ τοῦ σταυροῦ τοῦ Χριστοῦ).
+2. **Description**: Those who walk as enemies of the cross, whose end is destruction, whose god is the belly, whose glory is in their shame and who set their minds on earthly things, with the opponents whose destruction the church's steadfastness shows (Phil 1:28; 3:18-19).
+3. **Original terms**: οἱ ἐχθροὶ τοῦ σταυροῦ (hoi echthroi tou staurou, "the enemies of the cross"); ὧν τὸ τέλος ἀπώλεια (hōn to telos apōleia, "whose end is destruction"); ὧν ὁ θεὸς ἡ κοιλία (hōn ho theos hē koilia, "whose god is the belly"); οἱ τὰ ἐπίγεια φρονοῦντες (hoi ta epigeia phronountes, "who mind earthly things").
+4. **Includes and excludes**: Includes the group as the counter-image of the mind of Christ and of the heavenly citizenship (3:20 "for our" answering 3:19). Excludes an identification of the group (the text does not say whether the enemies of 3:18 are the opponents of 1:28 or 3:2, Phil H-08).
+5. **Belongs to**: None recorded.
+6. **Contains**: None recorded.
+7. **Books**: Philippians.
+8. **Merged records**: Phil.P3.C.025 (g10:E88).
+9. **Open disagreements**:
+   - From g10:E88: whether this record also belongs to the admitted entry U0806 (serving another master): its note joins Phil 3:19 to Rom 16:18 "as the same idea for the council". g10 recorded it there as a record that shows U0806, not as a narrower concept of it, because the record's concept is the group of opponents, not the rival master.
 
