@@ -142,3 +142,95 @@ Compiled by council member r01 on 2026-12-29. Notes: `../notes/2026-12-29-r01.md
 - **Positions.** None in dispute about the facts themselves in these records (apart from those entered separately). The dispute was one of procedure.
 - **What would settle it.** Settled in principle by the Pass 3 instructions as they now stand (commit 161da6c, 2026-12-29, section "Reference of facts"): the analyst writes each signature in the reference "notwithstanding any limit that the brief sets on where else to write", pulling the work of others first and pushing at once after. What remains is the act: each analyst who verified a fact appends the signature (date, time in UTC, analyst identifier) to that fact's own list in `facts/order-of-writing.json`. As at this register's date every fact in the reference still has no signatures. Whether a verification recorded earlier in a book's notes may be signed later by the same analyst, or must be made again, is for the agent that assigns the work.
 - **Changes requested.** A signature on each of the facts named, by its verifying analyst.
+
+---
+
+## Exodus
+
+Exodus records gathered into earlier entries: Exod.P3.H06 (r01-009), Exod.P3.H08 (r01-003), Exod.P3.H11 (r01-010).
+
+### r01-017. The direction of links among the books of Moses, Job and Joshua, whose ranges overlap
+
+- **Books and records.** Exodus: Exod.P3.H01; facts/order-of-writing (#1 Genesis, #2 Exodus); Exod.P3.links.hold; every Exodus link to Genesis. Leviticus: H-Lev-04; Leviticus links.jsonl (holds and removals); queue entries on Numbers, Deuteronomy and Joshua. Job: H-Job-07; Job.P3.links.parallels (16 links); Job.P3.read.17 (Job 2:7 / Deut 28:35); Job.P3.read.18 (Job 42:6 / Gen 18:27).
+- **The matter.** The reference gives Genesis and Exodus the same years (1446-1406 BC) and the same writer; Leviticus and Numbers 1445-1406; Deuteronomy 1406; Joshua from 1406; Job 1446-1406 by tradition. Links point from the later text to the earlier, and the reference leaves the direction between overlapping books to the analyst.
+- **Positions.**
+  1. Within one writer and one period, the order of the narrative and the book's own setting decide the direction. The Exodus analyst took Exodus as later than Genesis in every link: Exod 1:1-7 resumes Gen 46:8-27 and 50:26, and 13:19 cites the oath of Gen 50:25 as already sworn. The Leviticus analyst took Genesis and Exodus as earlier (Lev 1:1 continues Exod 40:35; Lev 8 performs Exod 29) and Numbers, Deuteronomy and Joshua as later (Num 1:1; Deut 1:3; Josh 5:10; Num 3:4 and 26:61 recall Lev 10).
+  2. Where the texts give no such order, no direction is assigned. The Job analyst kept the sixteen parallels between Job and the Pentateuch (and the undated psalms) without direction and did not count them among the links that hold, because the ranges overlap and Job states no setting relative to them.
+- **What would settle it.** A ruling of the standing council, or a note in the reference of facts, that within the books of one writer and one period the narrative order decides the direction (Exodus, Leviticus); and for Job, a reasoned fact on the relative order of Job and the Pentateuch, or a joint judgement of the analysts of both books (Job). The same general question is handed on for other overlapping books in r01-039, r01-054, r01-114, r01-131, r01-153, r01-174 and r01-234.
+
+### r01-018. «אֶהְיֶה אֲשֶׁר אֶהְיֶה» (Exod 3:14), its Greek rendering, and whether Hos 1:9 sounds the name
+
+- **Books and records.** Exodus: Exod.P3.H02; Exod.P3.T01, Exod.P3.WS01; Exod.3.13b. Hosea: H-Hos-03; Hos.1.8a; Hos.P3.obs.1.
+- **Positions.**
+  1. "I will be". Support: the context of presence promised, 3:12 «כִּי־אֶהְיֶה עִמָּךְ»; Gen 26:3; 31:3; Exod 4:12, 15.
+  2. "I am". Support: the Greek «ἐγώ εἰμι ὁ ὤν», which takes it as being; the later use of «ἐγώ εἰμι» (John 8:58 and elsewhere).
+  The Exodus analyst holds both. On Hosea: «וְאָנֹכִי לֹא־אֶהְיֶה לָכֶם» (Hos 1:9) reads as the second half of the covenant formula (Lev 26:12), and the link is made there; whether it also sounds the name of Exod 3:14 is held as an observation.
+- **What would settle it.** A word study of «היה» in the first person with God as speaker, and of «אֶהְיֶה» without a predicate wherever the name may be heard, with the Greek rendering across the canon (asked by both analysts).
+
+### r01-019. Seeing God (Exod 24:10-11; 33:11, 20)
+
+- **Books and records.** Exodus: Exod.P3.H04; Exod.24.9a, Exod.33.7b, Exod.33.18b; Exod.33.7b>P3-L0.
+- **Positions.** The leaders "saw the God of Israel" and ate and drank (24:10-11); YHWH speaks with Moses "face to face, as a man speaks to his friend" (33:11); "man shall not see me and live" (33:20). The analyst holds all three without harmonising: 24:10 describes only what was under his feet; 33:11 is said of speech; 33:20 is said of the face. Gen 32:31; Num 12:8; Deut 34:10 are named.
+- **What would settle it.** A concept study of seeing God across the canon. Bears on r01-003 (those who saw the messenger say they have seen God).
+
+### r01-020. «הָאֱלֹהִים» in Exod 21:6 and 22:7-8: God at the sanctuary, or the judges
+
+- **Books and records.** Exodus: Exod.P3.H05; Exod.P3.WS04; Exod.21.5a, Exod.22.6a. See also r01-040 (Ps 82).
+- **Positions.**
+  1. God, before whom the case is brought at the sanctuary. Support: 18:15-19 (to inquire of God; to bring the cases to God); Deut 19:17 "before YHWH, before the priests and the judges".
+  2. The judges. Support: the plural verb of 22:8 «יַרְשִׁיעֻן»; 22:27 «אֱלֹהִים» beside «נָשִׂיא»; the later Ps 82:1, 6.
+  The analyst holds both senses and chooses neither.
+- **What would settle it.** A word study of «אֱלֹהִים» said of judges, with the later law (Deut 19:17). Its result bears on the judges reading of Ps 82 (r01-040).
+
+### r01-021. God's relenting and the statements that he does not relent
+
+- **Books and records.** Exodus: Exod.P3.H07; Exod.P3.WS08; Exod.32.11b. 1 Samuel: 1Sam.ho.9; 1Sam.ws.7; 1Sam.15.34a, 1Sam.19.22a; running log entry 9.
+- **The matter.** YHWH relents of the harm he spoke, in answer to intercession (Exod 32:14); YHWH regretted that he made Saul king (1 Sam 15:11, 35), yet "the Glory of Israel will not lie and will not relent, for he is not a man that he should relent" (15:29; Num 23:19). The 1 Samuel record also hands on a second tension of the same chapter: Samuel did not see Saul again until his death (15:35), yet Saul lay before Samuel (19:24).
+- **Positions.** Both analysts state the texts as given, without smoothing. The Exodus analyst notes that in 32:14 the object of the relenting is the harm spoken (compare Gen 6:6-7; Jer 18:7-10; Jonah 3:10). On 15:35 and 19:24 the 1 Samuel analyst notes that «רָאָה» of a visit may differ from Saul's coming to where Samuel was; not settled. The 1 Samuel record also notes that the Greek lacks «נֵצַח יִשְׂרָאֵל» at 15:29 (r01-110).
+- **What would settle it.** A concept study of YHWH's relenting and constancy, with a timeline of the texts (Gen 6:6-7; Exod 32:10-14; Num 23:19; 1 Sam 15:11, 29, 35; Jer 18:7-10; Joel 2:13-14; Jonah 3:9-10; 4:2).
+
+### r01-022. The referent of «אָסוֹן» in Exod 21:22-23
+
+- **Books and records.** Exodus: Exod.P3.H09; Exod.P3.WS05; Exod.21.22b.
+- **Positions.** The sense of the word is serious harm (Gen 42:4, 38; 44:29); its referent is not named: (1) the woman only, or (2) the woman and the child who comes out. The Greek of 21:22-23 («ἐξεικονισμένον») reads the case differently (by whether the child is formed). The analyst leaves it open.
+- **What would settle it.** A study of the law in its grammar, with the Greek and the later Jewish readings, by the council.
+
+### r01-023. The night encounter of Exod 4:24-26
+
+- **Books and records.** Exodus: Exod.P3.H10; Exod.P3.E20; Exod.P3.WS21; Exod.4.24a.
+- **Positions.** The text names neither the one YHWH sought to kill (Moses or his son) nor the one whose feet were touched, and the sense of «חֲתַן דָּמִים» is not explained by the text beyond the narrator's note «לַמּוּלֹת». The analyst gives the words their sense and leaves the rest open; Gen 17:14 (the uncircumcised cut off) is named.
+- **What would settle it.** The council's reading of the passage with the concept of the covenant sign.
+
+### r01-024. The order of Exodus 18
+
+- **Books and records.** Exodus: Exod.P3.H12; Exod.18.5a, Exod.18.24a.
+- **Positions.** Jethro comes "to the mountain of God" (18:5) before Israel reaches Sinai (19:1-2), and Deut 1:9-18 places the appointing of judges at Horeb at the departure. Exodus gives no date in chapter 18, and the analyst does not reorder it.
+- **What would settle it.** The Numbers and Deuteronomy analysts' readings of the same events (Num 10:29-32; Deut 1:9-18); neither handed it on, so it remains with the standing council.
+
+### r01-025. What the gods of the nations are
+
+- **Books and records.** Exodus: Exod.P3.H13; Exod.P3.R14; Exod.12.12a, Exod.15.11a, Exod.18.10b. Deuteronomy: Deut.ho.3; titles.jsonl; concepts.jsonl. Zephaniah: H-Zeph-08. See also r01-040 (the divine council and Deut 32:8) and r01-280 (pestilence and plague in Hab 3:5).
+- **The matter.** YHWH executes judgement "on all the gods of Egypt" (Exod 12:12); "who is like you among the gods" (15:11); "greater than all gods" (18:11); "you shall have no other gods" (20:3). Deuteronomy confesses "God of gods and Lord of lords" (10:17) and "there is none besides him" (4:35, 39; 32:39), and calls the gods «לֹא אֱלֹהַ» (32:17) and «לֹא־אֵל» (32:21). Zephaniah has YHWH act against «כָּל־אֱלֹהֵי הָאָרֶץ» (2:11).
+- **Positions.**
+  1. The books speak of the gods as judged and powerless before YHWH, and do not say what they are (the Exodus and Zephaniah analysts record the wording only).
+  2. "God of gods" is a superlative of supremacy that does not grant the other gods the nature of God (the Deuteronomy analyst, by 32:17, 21).
+  3. The gods are spiritual beings to whom the nations were allotted (Deut 4:19; 32:8-9 in the Greek and Qumran reading), the reading of Dr. Michael S. Heiser on the Deuteronomy 32 worldview (tier 6), which the Zephaniah analyst names and could not read.
+- **What would settle it.** A concept study of the gods of the nations (asked by the Exodus analyst), with the concept of the one God and of «אֱלֹהִים אֲחֵרִים» (Deuteronomy), and Heiser's work downloaded into the library (Zephaniah). **Citation needed:** M. S. Heiser on the gods of the nations (not in the library).
+
+### r01-026. The sign on the hand and between the eyes (Exod 13:9, 16; Deut 6:8-9)
+
+- **Books and records.** Exodus: Exod.P3.H14; Exod.P3.I10; Exod.13.9a. Deuteronomy: Deut.ho.24; images.jsonl.
+- **Positions.** (1) A command to wear or write something, the concrete terms of Deut 6:8-9 and 11:18-20 (doorposts and gates) read plainly; (2) a figure of remembrance, as in Exod 13:9, "a sign ... and a memorial ... that the law of YHWH may be in your mouth", and Prov 3:3; 6:21. Both analysts record the image and leave the practice open. Matt 23:5 (phylacteries) is named by the Deuteronomy analyst as later evidence of a practice.
+- **What would settle it.** The concept council, reading Exodus and Deuteronomy together; the question of practice is outside the text's own statement.
+
+### r01-027. Moses' father-in-law: Reuel, Jethro and Hobab
+
+- **Books and records.** Exodus: Exod.P3.H15; Exod.P3.R05. Numbers: Num.P3.H.010; Num.10.29a; Num.P3.ref.21.
+- **Positions.** Exodus names Reuel (2:18) and Jethro (3:1; 18:1; «יֶתֶר», 4:18) without explanation. In Num 10:29 the apposition «חֹתֵן מֹשֶׁה» can belong to Hobab or to Reuel; Judg 4:11 names Hobab as Moses' father-in-law. Both analysts record the grammar and the names as open and do not decide whether they name one man.
+- **What would settle it.** A referent study of Moses' father-in-law across Exod 2:18; 3:1; 4:18; 18:1; Num 10:29; Judg 4:11 (Judges did not hand it on).
+
+### r01-028. Who wrote on the second tablets (Exod 34:28)
+
+- **Books and records.** Exodus: Exod.P3.H16; Exod.34.27b.
+- **Positions.** The subject of «וַיִּכְתֹּב» is not named. (1) YHWH, as he said in 34:1, and as Deut 10:2, 4 say; (2) Moses, who was told in 34:27 to write "these words". The analyst leaves it open.
+- **What would settle it.** The Deuteronomy analyst's reading of Deut 10:1-4 (not handed on), or the council.
