@@ -147,3 +147,200 @@ The decisions are written under the brief `instructions/pass3/BRIEF-concept-coun
 **Decision and reason.** One concept. The Lord's own words take up "you shall love your neighbour" and give it its reach, to the enemy (Matt 5:43-44), and Luke joins the commandment and the enemy by the parable of the neighbour (10:29-37) as well as by the sermon (6:27-36); Leviticus already sets the love in the refusal of vengeance and extends it to the sojourner. That the love of enemies is not always given with the citation of Lev 19:18 does not make it another idea, since the text itself states that it is the reach of that commandment. What the first hearers of Leviticus could understand (the neighbour of one's people and the sojourner, 19:18, 34) is recorded apart from the reach the Lord gives it.
 
 **Change to the list.** None to the merges. Remove the bullet from U0067's Open disagreements; state in its Includes and excludes that love of enemies (Matt 5:43-44; Luke 6:27-36) is included as the reach the Lord gives to Lev 19:18, recorded apart from Leviticus' first hearers.
+
+## 11. U0067 and U0593: love of the neighbour and love of one another
+
+**Question.** Whether love of the neighbour as oneself (U0067) and love of one another, brotherly love (U0593), are one concept, or whether U0067 is a narrower concept within U0593, as g08.E10 placed it so that the joint merge might decide; and whether brotherly love in 1 Peter (g07.E109, in U0593) belongs to U0067.
+
+**Entries and records.** U0067 (g01-068, g07.E37, g08.E10, g11.031). U0593 (g07.E109, g08.E09, g09 4.3.1), whose Contains names U0067 [disputed: g08.E09]. Both are agreed narrower than U0705 Love.
+
+**Options and support.**
+- One concept. Paul names love of one another as the keeping of Lev 19:18: «Μηδενὶ μηδὲν ὀφείλετε, εἰ μὴ τὸ ἀλλήλους ἀγαπᾶν· ὁ γὰρ ἀγαπῶν τὸν ἕτερον νόμον πεπλήρωκεν ... ἐν τῷ· Ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν» (Rom 13:8-9); «διὰ τῆς ἀγάπης δουλεύετε ἀλλήλοις· ὁ γὰρ πᾶς νόμος ἐν ἑνὶ λόγῳ πεπλήρωται, ἐν τῷ· Ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν» (Gal 5:13-14). The 1 John record links the old commandment (1 John 2:7-11) to Lev 19:17-18.
+- Two concepts. Love of one another is the love of the brothers, given its own measure, «καθὼς ἠγάπησα ὑμᾶς» (John 13:34; 1 John 3:23), heard "from the beginning" by the hearers (1 John 2:7; 3:11; 2 John 5), and set beside love "toward all" (1 Thess 3:12). Love of the neighbour reaches beyond the brothers: to the sojourner (Lev 19:34 «וְאָהַבְתָּ לוֹ כָּמוֹךָ»), to the Samaritan who shows mercy (Luke 10:29-37) and to the enemy (Matt 5:43-44; decision 10).
+- U0067 narrower than U0593 (g08.E10's placement).
+
+**Decision and reason.** Two concepts, related. The text does not give them one reach or one measure: the neighbour of Lev 19:18 includes the sojourner and, in the Lord's words, the enemy, while love of one another is the love within the brotherhood, measured by Christ's love and called new and old at once. Paul joins them by stating that the love of one another fulfils the commandment of the neighbour (Rom 13:8-10; Gal 5:13-14), which is a relation in which love of one another is one case of the neighbour's love, not the reverse; so U0067 is not shown to be narrower than U0593. Brotherly love in 1 Peter (1:22 «εἰς φιλαδελφίαν ... ἀλλήλους ἀγαπήσατε ἐκτενῶς»; 4:8) does not cite Lev 19:18 and belongs where it is, in U0593.
+
+**Change to the list.** None to the merges. Remove U0067 from the Contains field of U0593 (the containment rests on g08.E09 alone and is not shown by the text), and record the two units as related: "Paul names love of one another as the fulfilment of 'you shall love your neighbour as yourself' (Rom 13:8-10; Gal 5:13-14)". Remove the bullets (from g07.E37 on brotherly love, and from g08.E10) from U0067's Open disagreements.
+
+## 12. U0067: Mark's second commandment and John's new commandment
+
+**Question.** Whether the commandment of Mark 12:31 (Lev 19:18, "as yourself") and the "new" commandment of John 13:34 ("as I have loved you") are one concept or two.
+
+**Entries and records.** g11.031 (Mark.P3.concept.love) is merged in U0067. John 13:34 is held in U0705 Love, whose Description says that Jesus "commands them to love one another as he loved them"; the John analyst records Lev 19:18 and Deut 6:5 as not linked to John.
+
+**Options and support.**
+- One concept. Both are a commandment of Jesus to love, and both stand among the commandments of love.
+- Two concepts. John names the commandment new and gives it another object and another measure: «ἐντολὴν καινὴν δίδωμι ὑμῖν ἵνα ἀγαπᾶτε ἀλλήλους, καθὼς ἠγάπησα ὑμᾶς» (John 13:34), the disciples among themselves, by which all will know them (13:35); Mark's second commandment is Lev 19:18 in its words, «Ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν» (Mark 12:31, 33).
+
+**Decision and reason.** Two concepts. John's commandment is love of one another, the idea of U0593, which 1 John and 2 John take up as the commandment heard from the beginning (1 John 2:7-8; 3:11, 23 «καθὼς ἔδωκεν ἐντολὴν ἡμῖν»; 2 John 5); Mark's is the neighbour of Lev 19:18. The relation between them is the one stated in decision 11.
+
+**Change to the list.** Show John 13:34-35 (and 15:12, 17) in U0593, from the John record merged in U0705, as the commandment that 1 John 3:23 and 2 John 5 take up; the record stays merged in U0705. Remove the bullet from U0067's Open disagreements.
+
+## 13. U0067 and U0125: the oneness of God in Mark's commandments
+
+**Question.** Whether the oneness of God (Mark 12:29, 32) belongs to the concept of the commandments of love (g11.031, in U0067) or stands as a concept of its own (U0125 YHWH is one).
+
+**Entries and records.** Mark.P3.concept.love "love of the one God and of the neighbour" is merged in U0067 through g11.031; Mark.P3.concept.one-god "God alone" is merged in U0125 through g11.064, and the Mark analyst placed it beneath the commandments of love.
+
+**Options and support.**
+- Part of the commandments. Mark sets the confession at the head of the first commandment: «Ἄκουε, Ἰσραήλ, κύριος ὁ θεὸς ἡμῶν κύριος εἷς ἐστιν, καὶ ἀγαπήσεις κύριον τὸν θεόν σου» (12:29-30).
+- A concept of its own. The scribe repeats the confession as a statement in its own right, «εἷς ἐστιν καὶ οὐκ ἔστιν ἄλλος πλὴν αὐτοῦ» (12:32), in the words of Deut 4:35; and Mark returns to God alone elsewhere (2:7; 10:18).
+
+**Decision and reason.** Two concepts. The oneness of God is the confession of Deut 6:4, which the text gives as the ground of the first commandment, the love of God (U0126), and not as part of the love of the neighbour; and the record that holds it is already merged in U0125. The relation is between U0125 and the first commandment.
+
+**Change to the list.** None to the merges. Record the relation of U0125 to U0126 (the love of YHWH with all the heart): "the confession 'the Lord is one' is the ground of the first commandment (Deut 6:4-5; Mark 12:29-30)". Remove the two bullets on U0125 from U0067's Open disagreements.
+
+## 14. U0071 and U0045: Moses the mediator, and intercession
+
+**Question.** Whether Moses' intercession (Exod 32:11-14, 30-32; Deut 9:18-29), merged in U0071 Moses, servant of YHWH and mediator, belongs to that concept or to U0045 Intercession: one who stands before God for others.
+
+**Entries and records.** U0071 merges g01-072 (Exod.P3.CON18, Num.P3.C.019) and g02.E059 (Deut.concept.34); both include Moses' intercession. U0045 (g01-046 with g02.E077 and others) already includes Moses' intercession in Numbers (Num 11:2; 12:13; 14:13-19; 16:22; 21:7) and names Exod 32 and Ps 106:23 as near it, under U0071.
+
+**Options and support.**
+- U0071. Moses' standing between YHWH and the people is one office: he brings the word (Exod 20:19 «דַּבֵּר־אַתָּה עִמָּנוּ וְנִשְׁמָעָה»; Deut 5:5 «אָנֹכִי עֹמֵד בֵּין־יְהוָה וּבֵינֵיכֶם ... לְהַגִּיד לָכֶם אֶת־דְּבַר יְהוָה») and pleads for the people (Exod 32:30 «אוּלַי אֲכַפְּרָה בְּעַד חַטַּאתְכֶם»; Deut 9:18-20).
+- U0045. Later Scripture names Moses' pleading together with that of others as one kind of act: «אִם־יַעֲמֹד מֹשֶׁה וּשְׁמוּאֵל לְפָנַי» (Jer 15:1); «מֹשֶׁה וְאַהֲרֹן ... וּשְׁמוּאֵל בְּקֹרְאֵי שְׁמוֹ קֹרִאים אֶל־יְהוָה וְהוּא יַעֲנֵם» (Ps 99:6); «לוּלֵי מֹשֶׁה בְחִירוֹ עָמַד בַּפֶּרֶץ לְפָנָיו לְהָשִׁיב חֲמָתוֹ» (Ps 106:23), beside Phinehas (106:30).
+
+**Decision and reason.** Two concepts, and Moses' intercession belongs to U0045. The idea of U0071 is the servant whom YHWH speaks with mouth to mouth and who bears his word to the people (Num 12:7-8; Deut 5:5; Exod 20:19); the idea of U0045 is the one who stands before God for others and is answered, and the text itself sets Moses' pleading with Samuel's, Aaron's and Phinehas' (Jer 15:1; Ps 99:6; 106:23, 30). U0045 already holds Moses' intercession in Numbers; to hold his intercession in Exodus and Deuteronomy in another unit divides one idea. The office of mediator and the act of intercession meet in Moses, which is a relation between the two concepts.
+
+**Change to the list.** Show Exod.P3.CON18 and Deut.concept.34 in U0045 for Moses' intercession (Exod 32:11-14, 30-32; 33:12-17; 34:9; Deut 9:18-29), adding Exodus and Deuteronomy to its Books; the records stay merged in U0071 for the mediator's office. In U0071, state under Includes and excludes that Moses' intercession is held in U0045, and record the relation between the two units. Whether Samuel's intercession is the same concept as Moses' is answered by the same reading (Jer 15:1 joins them), and the bullet on it may be closed in U0045 by the director together with this one.
+
+## 15. U0073 and U0072: one law for the sojourner and the native
+
+**Question.** Whether "one law for the sojourner and the native" (U0073) is a concept of its own or part of U0072 The sojourner.
+
+**Entries and records.** U0073 merges Lev.P3.concept.19 (g01-074) and is placed beneath U0072 [recorded: g01-074, g01-073]. U0072 merges Exod.P3.CON19 (g01-073), which includes Exod 12:43-49.
+
+**Options and support.**
+- Part of U0072. Exod 12:49 states it within the Exodus record of the sojourner, and the sojourner is its only subject.
+- A concept of its own, narrower. The text returns to it in a fixed form of its own: «תּוֹרָה אַחַת יִהְיֶה לָאֶזְרָח וְלַגֵּר הַגָּר בְּתוֹכְכֶם» (Exod 12:49); «מִשְׁפַּט אֶחָד יִהְיֶה לָכֶם כַּגֵּר כָּאֶזְרָח» (Lev 24:22); «חֻקָּה אַחַת יִהְיֶה לָכֶם וְלַגֵּר» (Num 9:14); «חֻקָּה אַחַת ... תּוֹרָה אַחַת וּמִשְׁפָּט אֶחָד» (Num 15:15-16, 29).
+
+**Decision and reason.** Two concepts: a narrower one within the broader, as the list already places it. The specification counts a general idea and each particular form of it that the text develops as concepts, with the relation recorded; the one law is such a form, returned to in its own words in three books, while U0072's idea is the sojourner himself, whom Israel must not wrong because it was a sojourner in Egypt (Exod 22:20; 23:9).
+
+**Change to the list.** None to the units. Show Exod.P3.CON19 in U0073 for Exod 12:48-49 (the record stays merged in U0072); add Exodus to U0073's Books and Exod 12:49 to its Includes, with Num 9:14; 15:15-16, 29 as passages no Numbers record compiles. Remove the bullet from U0073's Open disagreements.
+
+## 16. U0074 (with U0075): atonement by ransom and atonement by blood
+
+**Question.** Whether atonement by the payment of a ransom (Exod 30:12-16) and atonement by blood (Lev 17:11) are one idea.
+
+**Entries and records.** U0074 merges Exod.P3.CON22 ("atonement and ransom") and Lev.P3.concept.5 (blood and offering only) through g01-075. U0075 A ransom (כֹּפֶר) for a life is admitted by g01-076 for the director's review, from Exod.P3.CON22, Job.P3.concept.6, Ps.P3.CON12 and Num.P3.C.025.
+
+**Options and support.**
+- One idea. The text gives the half-shekel and the blood the same purpose in the same words: «לָתֵת אֶת־תְּרוּמַת יְהוָה לְכַפֵּר עַל־נַפְשֹׁתֵיכֶם» and «וְלָקַחְתָּ אֶת־כֶּסֶף הַכִּפֻּרִים ... לְכַפֵּר עַל־נַפְשֹׁתֵיכֶם» (Exod 30:15-16); «וַאֲנִי נְתַתִּיו לָכֶם עַל־הַמִּזְבֵּחַ לְכַפֵּר עַל־נַפְשֹׁתֵיכֶם» (Lev 17:11).
+- Two ideas. The silver is a price, «כֹּפֶר נַפְשׁוֹ» (Exod 30:12), like the ransom of Exod 21:30, while the blood is life on the altar; the Leviticus record speaks of blood and offering only.
+
+**Decision and reason.** One idea of atonement, held in U0074. The text names both acts by the same verb with the same object, "to make atonement for your lives", and appoints both: the silver «לִפְנֵי יְהוָה» as a memorial (Exod 30:16), the blood «עַל־הַמִּזְבֵּחַ» (Lev 17:11). That the means differ is a difference within the one concept, which the Leviticus record narrows to its own book. The price given for a forfeit life, «כֹּפֶר», which the text names also where no atonement is made (Exod 21:30; Num 35:31-32; Ps 49:8; Job 33:24), is the matter of U0075; the two units meet at Exod 30:12-16, and that overlap is recorded as a relation. Whether U0075 is to be admitted is for the director and is not decided here.
+
+**Change to the list.** None to the merges. Record in U0074 and U0075 that they overlap at Exod 30:12-16 (the ransom given "to make atonement for your lives"). Remove the bullet from U0074's Open disagreements.
+
+## 17. U0076 and U0052: bearing iniquity, and YHWH who bears iniquity
+
+**Question.** Whether YHWH's «נֹשֵׂא עָוֺן» in the proclaimed name (Exod 34:7; Num 14:18) belongs to U0076 Bearing iniquity.
+
+**Entries and records.** U0076 merges Lev.P3.concept.10 (g01-077): men bear their own iniquity, or the priests and the goat bear it for others. U0052 The name proclaimed holds Exod 34:6-7, and U0315 YHWH's pardon by his name holds Mic 7:18.
+
+**Options and support.**
+- U0076. The same expression; and the record holds that one bears it for another (Lev 10:17 «לָשֵׂאת אֶת־עֲוֺן הָעֵדָה לְכַפֵּר עֲלֵיהֶם»; 16:22 «וְנָשָׂא הַשָּׂעִיר עָלָיו אֶת־כָּל־עֲוֺנֹתָם»).
+- Apart. In the proclamation the subject is YHWH and the sense is forgiving: «נֹשֵׂא עָוֺן וָפֶשַׁע וְחַטָּאָה וְנַקֵּה לֹא יְנַקֶּה» (Exod 34:7), with Num 14:19 «סְלַח־נָא ... וְכַאֲשֶׁר נָשָׂאתָה לָעָם הַזֶּה»; Mic 7:18 «נֹשֵׂא עָוֺן וְעֹבֵר עַל־פֶּשַׁע»; Ps 32:5 «וְאַתָּה נָשָׂאתָ עֲוֺן חַטָּאתִי». In Leviticus a man "bears his iniquity" as its penalty (Lev 5:1, 17; Num 14:34).
+
+**Decision and reason.** Two concepts. The same expression in two senses does not make one concept. When YHWH is its subject, the text sets it in the confession of his name and pairs it with pardon and with "he will by no means clear the guilty", so that it is his forgiving; in Leviticus it is guilt borne, by the sinner as penalty, or by the priest and the goat for others so that atonement is made. The Levitical bearing for others, which carries iniquity away (Lev 16:22), and YHWH's taking iniquity away are related, and the relation is to be recorded; the concept study of either may trace it. YHWH's «נֹשֵׂא עָוֺן» is already held in U0052 and U0315.
+
+**Change to the list.** None to the merges. Record the relation of U0076 to U0052 (the expression «נָשָׂא עָוֺן» with YHWH as subject, his forgiving, and with priest and goat as subject, guilt carried for others). Remove the bullet from U0076's Open disagreements.
+
+## 18. U0077: the covenant people's other gods, the nations' made gods, and the Gentiles' turning from idols
+
+**Question.** Whether U0077 speaks of one concept, or is to be divided into the service of other gods by the covenant people (Exodus, Numbers, Joshua, Judges, Hosea, Jeremiah, 1 Kings), the made gods of the nations that cannot act (Jonah, Nahum, Habakkuk, Daniel), and the Gentile converts' turning from idols (1 Thessalonians, 1 Corinthians, 1 John). The writer recorded the distinction and did not divide the unit; the entries also differ on the command against images (g01-078 includes it; g04.30.1 and g02.E073 exclude it).
+
+**Entries and records.** U0077 merges g01-078 (Exod.P3.CON24, Num.P3.C.023), g02.E073 (Josh.P3.concept.20, Judg.P3.CON03), g03 43 (Jonah.P3.concept.15, Hos.P3.concept.14), g04.30.1 (Nah.P3.concept.22, Hab.P3.concept.8, Dan.P3.concept.7), G05-004 (Jer.P3.concept.02, 1Kgs.P3.concept.15), g08.E65 (1John.P3.concept.30) and g09 9 (1Thess.P3.concept.13, 1Cor.P3.CON16), joined pair by pair by the members' agreed merges.
+
+**Options and support.**
+- One concept. The authors set the covenant people's apostasy and the nations' gods in one judgement and in the same words: «הַהֵימִיר גּוֹי אֱלֹהִים וְהֵמָּה לֹא אֱלֹהִים וְעַמִּי הֵמִיר כְּבוֹדוֹ בְּלוֹא יוֹעִיל» (Jer 2:11); «אֶל־דֶּרֶךְ הַגּוֹיִם אַל־תִּלְמָדוּ ... כִּי־חֻקּוֹת הָעַמִּים הֶבֶל הוּא כִּי־עֵץ מִיַּעַר כְּרָתוֹ מַעֲשֵׂה יְדֵי־חָרָשׁ» (Jer 10:2-3), with the living and true God set against them (10:10); Israel's calf «וְהוּא חָרָשׁ עָשָׂהוּ וְלֹא אֱלֹהִים הוּא» (Hos 8:6) in the words used of the nations' idols (Hab 2:18 «מָה־הוֹעִיל פֶּסֶל ... לַעֲשׂוֹת אֱלִילִים אִלְּמִים»). The New Testament gives the converts' former gods the same names: «πρὸς τὰ εἴδωλα τὰ ἄφωνα» (1 Cor 12:2), the dumb idols of Hab 2:18; «δουλεύειν θεῷ ζῶντι καὶ ἀληθινῷ» (1 Thess 1:9), against Jer 10:10; and Paul warns the Corinthians against idolatry by Israel's calf, quoting Exod 32:6 (1 Cor 10:7), and calls their sacrifices sacrifices to demons in the words of Deut 32:17 (1 Cor 10:20).
+- Three concepts. The subjects differ: a covenant people forsaking its God, which Hosea and Jeremiah call harlotry; nations serving gods they made; Gentiles turning from what they served before they knew God.
+
+**Decision and reason.** One concept, with these three forms within it. The text itself joins the forms: the prophets measure Israel's apostasy by the nations' gods and the nations' gods by the living God, in the same words (הֶבֶל, «לֹא אֱלֹהִים», «מַעֲשֵׂה יְדֵי»), and the apostle measures the converts' former idols and the danger of returning to them by the same Old Testament words and by Israel's calf. The difference of subject is a difference of the setting in which the one idea, the gods that are no gods set against YHWH, is applied; the specification allows the narrower forms to be entered as concepts where the text develops them, and none of the records merged here compiles them apart. On the command against images (Exod 20:4), the entries differ in what they include, not in what concept they hold: the ban on images is held in U0163 (No image), to which U0077 is related, and the calf, which breaks that command, is also a turning to another god (Exod 32:4, 8 «אֵלֶּה אֱלֹהֶיךָ יִשְׂרָאֵל»), and so belongs to U0077 as well.
+
+**Change to the list.** None to the merges and no division. Remove the writer's bullet on the joining of subjects and the bullet on the image from U0077's Open disagreements, and state in its Includes and excludes the three forms (the covenant people's service of other gods; the nations' made gods; the Gentiles' turning from idols) as forms of one concept, with the command against images held in U0163 and the calf included as service of another god.
+
+## 19. U0077: the Jonah and Hosea records
+
+**Question.** Whether the Jonah record (Jonah.P3.concept.15) and the Hosea record (Hos.P3.concept.14), merged by g03 in g03 43, are one concept.
+
+**Entries and records.** g03 43 "idols: worthless, made by hands, and not God", in U0077, kept the question open.
+
+**Options and support.**
+- One concept. Both set the false gods and those devoted to them against YHWH: «מְשַׁמְּרִים הַבְלֵי־שָׁוְא חַסְדָּם יַעֲזֹבוּ» (Jonah 2:9); «וְלֹא אֱלֹהִים הוּא» (Hos 8:6); «וְלֹא־נֹאמַר עוֹד אֱלֹהֵינוּ לְמַעֲשֵׂה יָדֵינוּ» (Hos 14:4). Deut 32:21 «כִּעֲסוּנִי בְּהַבְלֵיהֶם», named by the Jonah record, uses הֶבֶל of the idols that Hosea calls no god.
+- Two concepts. The two books share no wording; Jonah's idols are the gods of the nations, Hosea's the calf of Israel's own making, which Hosea calls harlotry.
+
+**Decision and reason.** One concept. This is the same question as decision 18 in small: the nations' worthless gods and Israel's made god are set against YHWH in the terms the authors share, הֶבֶל and "the work of our hands" and "no god" (Deut 32:21; Jonah 2:9; Hos 8:6; 14:4), and Hosea's renouncing «לְמַעֲשֵׂה יָדֵינוּ» is the renouncing of what Jonah calls «הַבְלֵי־שָׁוְא». That Hosea calls it harlotry is held also in U0306 (going after other gods), to which U0077 is agreed broader.
+
+**Change to the list.** None. Remove the bullet from U0077's Open disagreements.
+
+## 20. U0077: the Gentiles' turning from idols (1 Thessalonians) and idolatry (1 Corinthians)
+
+**Question.** Whether the conversion from idols of 1 Thessalonians is a narrower concept of its own, apart from the idolatry and the table of demons of 1 Corinthians, which g09 merged in g09 9.
+
+**Entries and records.** g09 9 merges 1Thess.P3.concept.13 and 1Cor.P3.CON16 because 1 Cor 12:2 and 1 Thess 1:9 speak of the same former state, and 1 Cor 8:4-6 and 1 Thess 1:9 set the idols against the one, living God; it left the question open.
+
+**Options and support.**
+- One concept. «πῶς ἐπεστρέψατε πρὸς τὸν θεὸν ἀπὸ τῶν εἰδώλων δουλεύειν θεῷ ζῶντι καὶ ἀληθινῷ» (1 Thess 1:9) and «ὅτε ἔθνη ἦτε πρὸς τὰ εἴδωλα τὰ ἄφωνα ὡς ἂν ἤγεσθε ἀπαγόμενοι» (1 Cor 12:2) name the same former service; «φεύγετε ἀπὸ τῆς εἰδωλολατρίας» (1 Cor 10:14) and «φυλάξατε ἑαυτὰ ἀπὸ τῶν εἰδώλων» (1 John 5:21) keep the converts from returning to it; Gal 4:8-9 «ἐδουλεύσατε τοῖς φύσει μὴ οὖσι θεοῖς ... πῶς ἐπιστρέφετε πάλιν» joins the turning and the danger of turning back.
+- A narrower concept. The turning to God is an act of conversion, which the 1 Thessalonians record names as its centre.
+
+**Decision and reason.** One concept, within U0077. What the converts turned from is the idolatry that 1 Corinthians forbids them to return to, and the same letters name both the turning and the keeping from it. The act of turning itself is held by the concept of turning (to God, from what was served before), to which U0077 is related; within U0077, the conversion is not a separate idea.
+
+**Change to the list.** None. Remove the bullet from U0077's Open disagreements, and record the relation of U0077 to the unit of turning to YHWH (G05-001 and the units agreed with it) for 1 Thess 1:9 and Gal 4:8-9.
+
+## 21. U0078: the fear of God in Exodus and in Job
+
+**Question.** Whether the Exodus record, which includes the people's fear at the sea and at Moses' shining face (Exod 14:31; 34:30), is broader than the Job record, which sets dread apart from the fear that is wisdom; that is, whether the Exodus record holds a second concept beside the fear of God.
+
+**Entries and records.** g01-079 merges Exod.P3.CON25 and Job.P3.concept.1 on the fixed expression (Exod 1:17; 18:21; Job 1:1; 28:28), with Gen 22:12 in U0028.
+
+**Options and support.**
+- One concept. The fixed expression is the same: «וַתִּירֶאןָ הַמְיַלְּדֹת אֶת־הָאֱלֹהִים» (Exod 1:17), «יִרְאֵי אֱלֹהִים אַנְשֵׁי אֱמֶת» (18:21), «וִירֵא אֱלֹהִים וְסָר מֵרָע» (Job 1:1), «יִרְאַת אֲדֹנָי הִיא חָכְמָה וְסוּר מֵרָע בִּינָה» (28:28).
+- The Exodus record broader, holding dread as well.
+
+**Decision and reason.** One concept; the Exodus record's dread is outside it, by the text's own distinction. Exodus itself sets the two apart: «אַל־תִּירָאוּ כִּי לְבַעֲבוּר נַסּוֹת אֶתְכֶם בָּא הָאֱלֹהִים וּבַעֲבוּר תִּהְיֶה יִרְאָתוֹ עַל־פְּנֵיכֶם לְבִלְתִּי תֶחֱטָאוּ» (Exod 20:20): the people are not to be afraid, and his fear is to be on them so that they do not sin. The fear that keeps from sin is the fear of Job 1:1 and 28:28 («וְסָר מֵרָע»). At the sea the fear has YHWH for its object and is joined to believing (Exod 14:31 «וַיִּירְאוּ הָעָם אֶת־יְהוָה וַיַּאֲמִינוּ בַּיהוָה»), and belongs to the concept; the people's fear of coming near Moses (34:30 «וַיִּירְאוּ מִגֶּשֶׁת אֵלָיו») is fear of a man's shining face, and does not.
+
+**Change to the list.** None to the merges. In U0078's Includes and excludes, include Exod 14:31 and 20:20b, and exclude fear as dread, with Exod 20:20a «אַל־תִּירָאוּ» and 34:30 named. Remove the bullet from U0078's Open disagreements.
+
+## 22. U0078: the fear of God in Ecclesiastes and the fear of YHWH in Proverbs and Jonah
+
+**Question.** Whether Ecclesiastes' "fear of God" is the same concept as the "fear of YHWH" of Proverbs and Jonah.
+
+**Entries and records.** g03 5 merges Eccl.P3.concept.6, Prov.P3.concept.1 and Jonah.P3.concept.05; the Ecclesiastes record excludes "the fear of YHWH by name, since the book never uses the name", and says "it is the same God".
+
+**Options and support.**
+- One concept. The same construction with the same object, and the same pairings: «אֶת־הָאֱלֹהִים יְרָא וְאֶת־מִצְוֺתָיו שְׁמוֹר» (Eccl 12:13) and «יְרָא אֶת־יְהוָה וְסוּר מֵרָע» (Prov 3:7); «יִהְיֶה־טּוֹב לְיִרְאֵי הָאֱלֹהִים ... וְטוֹב לֹא־יִהְיֶה לָרָשָׁע» (Eccl 8:12-13) and Prov 14:26-27.
+- A narrower or another concept. Ecclesiastes never uses the name, and its fear of God answers a work of God that man cannot find out: «וְהָאֱלֹהִים עָשָׂה שֶׁיִּרְאוּ מִלְּפָנָיו» (Eccl 3:14; 7:13-18).
+
+**Decision and reason.** One concept. The fixed expression «יְרֵא אֱלֹהִים» is used of the fear of YHWH elsewhere in Scripture (Exod 1:17; 18:21; Job 1:1, beside «יִרְאַת אֲדֹנָי», 28:28), so that the absence of the name does not mark another idea; and Eccl 12:13 joins the fear to the keeping of the commandments as Prov 3:7 and Deut 13:5 join it to obedience. That Ecclesiastes grounds the fear in the work of God that man cannot alter is the book's own development of the one concept, which the concept study records.
+
+**Change to the list.** None. Remove the bullet from U0078's Open disagreements.
+
+## 23. U0078 and U0283: the sailors' fear of YHWH (Jonah 1:16)
+
+**Question.** Whether the sailors' fear (Jonah 1:16, in Jonah.P3.concept.05, merged in U0078) belongs to the fear of YHWH or only to U0283 Gentiles who turn to YHWH and fear him.
+
+**Entries and records.** g03 merged Jonah.P3.concept.05 in g03 5 (U0078) and wrote g03 35 (U0283) as its own entry; the Jonah record places concept.05 within concept.04 "in the sailors".
+
+**Options and support.**
+- U0078. «וַיִּירְאוּ הָאֲנָשִׁים יִרְאָה גְדוֹלָה אֶת־יְהוָה וַיִּזְבְּחוּ־זֶבַח לַיהוָה וַיִּדְּרוּ נְדָרִים» (Jonah 1:16) has the words of the fear of YHWH (Prov 3:7) and follows the prophet's confession «וְאֶת־יְהוָה ... אֲנִי יָרֵא» (1:9).
+- U0283 only. The verse is the Gentiles' turning to YHWH, the idea of g03 35.
+
+**Decision and reason.** Both: one passage, two concepts. The sailors' fear in 1:16, with YHWH as its object and expressed in sacrifice and vows, is the fear of YHWH, the idea of U0078, in the words of 1:9; it is also the instance in which U0283 sees Gentiles turning to YHWH. The record belongs to U0078, as merged, and the passage is shown in U0283 as well. The sailors' first fear, «וַיִּירְאוּ הָאֲנָשִׁים יִרְאָה גְדוֹלָה» (1:10), has no object and is dread at the storm and at Jonah's flight; it falls outside U0078 as decided in decision 21.
+
+**Change to the list.** None to the merges. Record the relation of U0078 to U0283 at Jonah 1:16, and remove the two bullets on it from U0078's Open disagreements.
+
+## 24. U0078 and U0196: the fear of YHWH and the honour owed to his name
+
+**Question.** Whether the honour owed to YHWH and his name (U0196) and the fear of YHWH and the God-fearers (U0078, g06.101) are one concept.
+
+**Entries and records.** U0196 merges 1Sam.concept.10 (g02.E100) and Mal.concept.2 (g06.91); U0078 merges Mal.concept.19 (g06.101) with the other records of the fear of God. The Malachi analyst kept the two apart, and g06 did likewise.
+
+**Options and support.**
+- One concept. They share the fear (מוֹרָא, ירא) and the passages Mal 1:6; 2:5; 3:16, 20.
+- Two concepts. Mal 1:6 names two dues side by side, «בֵּן יְכַבֵּד אָב וְעֶבֶד אֲדֹנָיו וְאִם־אָב אָנִי אַיֵּה כְבוֹדִי וְאִם־אֲדוֹנִים אָנִי אַיֵּה מוֹרָאִי»; the honour is given or withheld in offerings and in the priests' service (1:7-14; 2:2) and answered by YHWH's honouring of those who honour him (1 Sam 2:30); the fear of YHWH is the reverence that keeps from evil and marks those who are his (Mal 3:16 «יִרְאֵי יְהוָה ... וּלְחֹשְׁבֵי שְׁמוֹ»; 3:20).
+
+**Decision and reason.** Two concepts, which meet in Malachi. The text names honour and fear as the dues of two relations, of the son to the father and of the servant to the master (Mal 1:6), and the books that return to each give each its own matter: 1 Sam 2:29-30 and Mal 1:6-14 the honour given or withheld in what is offered; Exod 20:20, Job 28:28, Prov 1:7 and Mal 3:16-20 the fear. Mal 1:6; 2:5; 3:16, 20 stand in both, which is an overlap recorded between two concepts.
+
+**Change to the list.** None to the merges. Record in both units that they overlap at Mal 1:6; 2:5; 3:16, 20. Remove the bullet from U0078's Open disagreements and bullet 1 from U0196's.
