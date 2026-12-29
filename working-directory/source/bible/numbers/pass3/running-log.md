@@ -51,3 +51,8 @@ My reading agrees with the Pass 2 notes on most passages. I record only disagree
 22. Synopses: one for each of the 267 passages, the 33 sections of Pass 2, and the book, appended; the Pass 2 versions stay in the matrix.
 23. Corrections: five narrator passages had a character as addressee (Num.P3.CORR.001). The claim of 3:39 omits the difference between 22,000 and the sum 22,300 (CORR.002). The 'ranking' issue of the Pass 1 audit was found already fixed in pass1/audit/fixes; no further correction.
 24. Handed on: 16 matters (handed-on.jsonl), among them the signature on the reference of facts, which is not written for the reason given there.
+
+## Numbers analyst, Pass 3 (2026-12-29), step 8
+
+25. Correction to item 21: the undecided word senses are seven (Num.P3.WS.001, 002, 004, 005, 009, 010, 012); 24:3 was counted twice.
+26. Concepts: 27 compiled (concepts.jsonl). The notes record the ideas dropped and the reasons.

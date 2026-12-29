@@ -291,3 +291,22 @@ I prayed, in the name of Jesus and with thanksgiving, that the Lord's name be ha
 24. The lifted serpent: life by looking at what God provides (21:8-9) - one passage, taken up John 3:14 and 2 Kgs 18:4.
 25. Holy war / vengeance of YHWH on Midian; devoting (חרם) - 21:2-3; 31.
 26. Blood pollutes the land; no ransom for the murderer (35:31-34).
+
+## Step 8. Compilation of the concepts and rereading of the notes
+
+The 26 candidate ideas of the first reading were tested against the text. All 26 hold and are compiled in concepts.jsonl (Num.P3.C.001-026). Each has its text terms, every place in the book, its relations and the other Scripture that takes it up or that it takes up. One concept was added in step 8: YHWH's provision of manna, quail and water (Num.P3.C.027), which the first reading had placed only under murmuring; the text names the gift and its despising separately (11:6-9; 20:11; 21:16), so it stands as its own idea.
+
+Ideas dropped or kept only as observations, with the reason:
+- The relation of 12:8 (פֶּה אֶל־פֶּה) to Exod 33:11 (פָּנִים אֶל־פָּנִים) is close in sense, but the wording differs; no link is made.
+- Num 16:13 (תִשְׂתָּרֵר עָלֵינוּ) and Exod 2:14 (שַׂר ... עָלֵינוּ): the root and the preposition are shared, but nothing else; observation only.
+- Num 33:52 and Lev 26:1 share only מַשְׂכִּית; the Pass 2 link is removed (links.jsonl).
+- Num 14:22 (וַיְנַסּוּ אֹתִי) and Exod 17:2, 7 (Massah): the verb is shared, but Num 14:22 sums up ten testings and names none; no link is made.
+- Heb 12:9 τῷ πατρὶ τῶν πνευμάτων and Num 16:22; 27:16: the incoming link is the Hebrews analyst's; I note that the wording differs (πατήρ for אֱלֹהִים) and do not add a link.
+- Gen 12:3 behind Num 24:9: the sense is related, but the wording of 24:9b is that of Gen 27:29; only the latter is linked.
+- A design of the whole book as a chiasm was considered and dropped: the text shows the three places, the two counts, the frame of 5:3 and 35:34, and the inclusio of Zelophehad's daughters, but no ordered return of parts that would show a chiasm.
+
+Correction to running-log.md item 21 (appended there): the undecided senses are seven, not eight; 24:3 was counted twice.
+
+## Prayer at the close
+
+I prayed in thanksgiving for the reading of Numbers, and asked that what has been recorded be true to the text, that every error in it be found and corrected, and that the work serve those who will read the Scriptures after it.
