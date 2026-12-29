@@ -2,12 +2,13 @@
 
 This member took up 52 questions: the 18 cross-unit pairs of its share (questions 1-18) and 34 within-unit questions from U0183-U0264 that the cross-unit questions of the twelve shares do not cover (questions 19-52). They were decided as follows:
 - **Merged, 8**: U0453 and U0890 into U0099; U0704 and U0830 into U0551; U0552 with U0662; U0311 into U0009; U0885 into U0647; U0239 into U0238.
-- **One concept, the unit kept whole, 12**: U0185 (its occasions); U0198; U0214; U0217 (three questions); U0221, with personified Wisdom as a narrower concept; U0229; U0233; U0254 (two questions), with YHWH's saving righteousness as a narrower concept; U0257.
+- **One concept, the unit kept whole, 12**: U0185 (its occasions); U0198; U0214; U0217 (three questions); U0221, with personified Wisdom as a narrower concept admitted for review; U0229; U0233; U0254 (two questions), with YHWH's saving righteousness as a narrower concept admitted for review; U0257.
 - **Two concepts, 25**: including the narrower, overlapping and related pairs that follow; 11 of these are cross-unit pairs.
 - **A passage set in another concept, with the record not divided, 3**: Deut 32:36b in U0185; Hos 3:5 in U0096 (two concepts with U0234); Amos 9:12a in U0274.
 - **Passages set outside the concept, 2**: human relenting, from U0185; the church's and the saints' judging, from U0217.
-- **Divided, 1**: U0193; the Matthew record goes to U0531.
-- **Kept open, 1**: U0185 and U0197, YHWH's relenting and his regret over Saul (question 20).
+- **Divided, 1**: U0193; the Matthew record goes to U0531 and is named in U0193 for Matt 18:4 and 23:12.
+- **Kept open, 1**: U0185 and U0197, YHWH's relenting and his regret over Saul (question 20). Within question 36, the place of Luke 7:35 and 11:49 in personified Wisdom is also kept open, pending Luke.P3.H-13.
+- **Entries admitted for the project director's review, 2**, both narrower concepts within units kept whole: personified Wisdom beneath U0221 (question 36); YHWH's righteousness as his saving act beneath U0254 (question 49).
 
 Within the share, these were not taken up because they are not questions of one concept or two, and they stay open as written: placement only (where a unit stands); whether a record describes a concept at all (for example U0253); the reach of a passage that no record division turns on; and matters handed on. The following were also not taken up, because they are pairs of `one-or-two.json` held in other shares: U0011-U0217, U0044-U0186, U0087-U0248, U0088-U0251, U0091-U0255, U0093-U0187, U0096-U0234, U0185-U0279, U0186-U0448, U0193-U0214, U0199-U0252, U0205-U0309, U0214-U0433, U0217-U0318, U0217-U0509, U0230-U0530, U0232-U0820, U0235-U0543, U0251-U0772, U0252-U0558, U0254-U0480 and U0255-U0437. Item 8 of U0254 (U0033 overlapping it) records no disagreement of one concept or two, so it was not taken up either.
 
@@ -169,7 +170,7 @@ Nothing in the list has been changed by this member. Each section states the cha
 
 **Decision and reason**: Two concepts, which overlap at Ezek 43:18-27 and 45:15-20. The centre of U0411, in both of its records, is YHWH himself as the one who cleanses and removes iniquity in the restoration: «וְזָרַקְתִּי עֲלֵיכֶם מַיִם טְהוֹרִים ... אֲטַהֵר אֶתְכֶם» (Ezek 36:25), «בְּכַפְּרִי־לָךְ» with YHWH as subject (16:63), «הֶעֱבַרְתִּי מֵעָלֶיךָ עֲוֺנֶךָ» and «וּמַשְׁתִּי אֶת־עֲוֺן הָאָרֶץ־הַהִיא בְּיוֹם אֶחָד» (Zech 3:4, 9), the fountain opened for sin and impurity (13:1); the Ezekiel record says this is "not a cleansing Israel performs for itself". The centre of U0074 is the atonement the priest makes by blood and offering, which YHWH has given for that purpose (Lev 17:11), so that the offerer is forgiven (Lev 4:20, 26). The rites of Ezek 43-45 take up the wording of Exod 29 and Lev 16, and there the two concepts meet; the Ezekiel record joins those rites to YHWH's own cleansing as the means by which he accepts his restored people. That is a place where a later text takes up an earlier one, not evidence that the two ideas are one.
 
-**Change to the list**: None to the units. The Open disagreements of U0074 and U0411 record the decision: two concepts, overlapping where Ezek 43:18-27 and 45:15-20 take up Exod 29:37 and Lev 16 in their wording, for the concept studies.
+**Change to the list**: None to the units. The Open disagreements of U0074 and U0411 record the decision: two concepts, overlapping where Ezek 43:18-27 and 45:15-20 take up Exod 29:37 and Lev 16 in their wording, for the concept studies. d06's question Q46 (U0411) decides from within U0411 whether YHWH's cleansing and the atonement of altar and house are one concept, and divides the unit at Ezek 43:18-27 and 45:17-20.
 
 ### 12. U0411 and U0605: cleansing in the restoration, and the cleansing of the conscience
 
@@ -463,7 +464,7 @@ The remaining records speak of one idea: God's reversal of standing, bringing do
 
 **Decision and reason**: Two concepts. U0248 is the two kinds of men and what comes to each, the hope and the fear that befall them, their memory and their end, as Proverbs states it in life: «הֵן צַדִּיק בָּאָרֶץ יְשֻׁלָּם אַף כִּי־רָשָׁע וְחוֹטֵא» (Prov 11:31), and as Habakkuk questions it (Hab 1:4, 13). The judgement of God in Ecclesiastes is God's act of judging at his time, and Ecclesiastes says expressly that it is not seen in the outcomes under the sun: «יֵשׁ צַדִּיקִים אֲשֶׁר מַגִּיעַ אֲלֵהֶם כְּמַעֲשֵׂה הָרְשָׁעִים» (Eccl 8:14), which U0217 records among its exclusions. The two books do speak of one God who judges, but the idea of U0248, the outcome visible in the life of each kind of man, is the very thing Ecclesiastes sets against its judgement. Their meeting point, the repayment of a man according to his deed (Prov 24:12), is U0011's, and its relation to U0217 is decided in another share. The tension between Prov 11:31 and Eccl 8:14 is the text's own and is recorded, not resolved.
 
-**Change to the list**: None to the units. Item 3 of U0217 (so far as it concerns U0248) and item 5 of U0248 record the decision: two concepts, in tension at Prov 11:31 and Eccl 8:14.
+**Change to the list**: None to the units. Item 3 of U0217 (so far as it concerns U0248) and item 5 of U0248 record the decision: two concepts, in tension at Prov 11:31 and Eccl 8:14. d09's section 13 (U0087 and U0248) merges U0248 into U0087, so that what is recorded here of U0248 would stand in that merged unit.
 
 ### 32. U0217: the church's judging and the saints' judging within the 1 Corinthians record
 
@@ -540,9 +541,9 @@ These are overlaps between concepts; they do not make one concept.
 - James and Luke speak of the same wisdom, God's and given by him: «αἰτείτω παρὰ τοῦ διδόντος θεοῦ» (Jas 1:5), «ἐγὼ γὰρ δώσω ὑμῖν στόμα καὶ σοφίαν» (Luke 21:15). James's own wording ties it to Prov 2:6 in its Greek («ὅτι κύριος δίδωσιν σοφίαν», Rahlfs), as its record shows.
 - Personified Wisdom is a particular form that Proverbs develops, not one statement. She calls in the street (1:20-33), stands at the gates (8:1-21), was with YHWH before his works (8:22-31), addresses her sons («וְעַתָּה בָנִים שִׁמְעוּ־לִי», 8:32) and sends out her maidens («שָׁלְחָה נַעֲרֹתֶיהָ», 9:3).
 - Luke's two sayings use the same form: wisdom acts as a person who has children (7:35 «ἀπὸ πάντων τῶν τέκνων αὐτῆς») and who speaks and sends (11:49 «ἡ σοφία τοῦ θεοῦ εἶπεν· Ἀποστελῶ»).
-So they belong to the narrower concept by the form they share. Neither saying quotes Proverbs. Whether Luke takes it up, and the source of 11:49, stay handed on (Luke.P3.H-13); the narrower concept does not depend on them. Ecclesiastes and James do not personify wisdom, so their records stand in the broader concept only.
+The form is shared, but neither saying quotes Proverbs, and only Luke's taking up of Proverbs' Wisdom would show that the two sayings speak of the same personified Wisdom. Whether Luke takes it up, and the source of 11:49, stay handed on (Luke.P3.H-13). So the place of Luke 7:35 and 11:49 in the narrower concept is kept open until that matter is settled; the narrower concept itself rests on Proverbs. Ecclesiastes and James do not personify wisdom, so their records stand in the broader concept only.
 
-**Change to the list**: U0221 stays one concept. Its Contains field adds "Wisdom personified, who calls and sends (Prov 1:20-33; 8; 9:1-6; Luke 7:35; 11:49), named by Prov.P3.concept.2; no record of its own", to be written as a unit when the recursive re-reading gives it a record. Items 1 and 2 of U0221 are marked decided.
+**Change to the list**: U0221 stays one concept. A narrower entry beneath it, "Wisdom personified, who calls and sends (Prov 1:20-33; 8; 9:1-6)", is admitted by the council for the project director's review, as step 7 of the brief's method provides: its Description begins "Admitted by the council for the project director's review", and its Merged records name Prov.P3.concept.2, the record that shows it, which also stays merged in U0221. Luke.P3.concept.49 is named beside it for Luke 7:35 and 11:49, with their place in it kept open pending Luke.P3.H-13. U0221's Contains names the admitted entry. Items 1 and 2 of U0221 are marked decided, except that the place of Luke 7:35 and 11:49 stays open.
 
 ### 37. U0225 and U0001: creation and wisdom in the order of the world, and God the Maker
 
@@ -573,8 +574,9 @@ So they belong to the narrower concept by the form they share. Neither saying qu
 - The section has one ground that governs each counsel: «כִּי הָאֱלֹהִים בַּשָּׁמַיִם וְאַתָּה עַל־הָאָרֶץ עַל־כֵּן יִהְיוּ דְבָרֶיךָ מְעַטִּים» (5:1). It is closed by «כִּי אֶת־הָאֱלֹהִים יְרָא» (5:6) and enclosed by dreams and many words (5:2, 6). No other record names that ground, so the section's idea is its own.
 - Within it, 4:17 sets hearing above the sacrifice of fools in the words of 1 Sam 15:22 (שְׁמֹעַ ... מִזֶּבַח). That is U0033's idea, the preference YHWH gives to obedience over offerings, which U0142 holds for Samuel's word.
 - The vow in 5:3-4 is given in the words of the law of vows, «כַּאֲשֶׁר תִּדֹּר נֶדֶר לֵאלֹהִים אַל־תְּאַחֵר לְשַׁלְּמוֹ», which is Deut 23:22 «כִּי־תִדֹּר נֶדֶר לַיהוָה אֱלֹהֶיךָ לֹא תְאַחֵר לְשַׁלְּמוֹ». And 5:4 «טוֹב אֲשֶׁר לֹא־תִדֹּר» is Deut 23:23 in other words. U0292 is the worship that the delivered offer for their deliverance, and it excludes "the law of vows as such". Ecclesiastes speaks of the vow under the law, with no deliverance named. The shared verbs נדר and שׁלם belong to every vow and do not make one concept.
+- What 5:3-4 does state, in the words of the law, is that a vow made to God binds the one who makes it. That is the idea of U0177, The oath sworn by YHWH, and the vow, bind those who make them, whose Judges record holds Jephthah's «וְאָנֹכִי פָּצִיתִי־פִי אֶל־יְהוָה וְלֹא אוּכַל לָשׁוּב» (Judg 11:35). The section is related to U0177 there; its own ground, God in heaven and man on earth, keeps it a concept of its own.
 
-**Change to the list**: U0228 stays as written. U0033's Includes names Eccl 4:17 as the preference of hearing over sacrifice taken up from 1 Sam 15:22. Adding it to the records that hold that concept is for the recursive re-reading. U0228 is related to U0033 at Eccl 4:17. It is not related to U0292; Eccl 5:3-4 is recorded with Deut 23:22-24. Item 1 is marked decided.
+**Change to the list**: U0228 stays as written. U0033's Includes names Eccl 4:17 as the preference of hearing over sacrifice taken up from 1 Sam 15:22. Adding it to the records that hold that concept is for the recursive re-reading. U0228 is related to U0033 at Eccl 4:17. It is not related to U0292. U0228 is related to U0177 at Eccl 5:3-4 (the vow that binds, in the words of Deut 23:22-23), and U0177's Includes names Eccl 5:3-4 as near it. Item 1 is marked decided. D01-53 in d01's file decides the question of Eccl 4:17 from U0033's side, and d03's question 19 places Deut 23:22-24 in U0177.
 
 ### 39. U0229: whether oppression in Ecclesiastes and in Amos is one concept, and the name
 
@@ -681,7 +683,7 @@ The Greek of the Song («κραταιὰ ὡς θάνατος ἀγάπη», Rah
 
 **Decision and reason**: Two concepts. The idea of the Song's refrain is the lovers' whole belonging to each other, which the woman states three times and at the last joins to his desire (2:16; 6:3; 7:11). The covenant formula is YHWH's binding of a people to himself as their God. Hosea's form is his renaming of "Not my people" (2:25), which the Song does not echo. The two share only the reciprocal grammar of «לִי ... לוֹ». The Song names no covenant, and nothing in the wording carries one passage into the other. Whether later Scripture's bride of God reads the Song is handed on (H-Song-06, H-Song-10) and does not decide the question.
 
-**Change to the list**: None. Item 1 of U0240 is marked decided: two concepts. The concept study may note the likeness of form, as the analyst does.
+**Change to the list**: None. Item 1 of U0240 is marked decided: two concepts. The concept study may note the likeness of form, as the analyst does. D01-01 in d01's file divides U0013 and places the Hosea record of g03-covenant (Hos.P3.concept.7) in its entry (b), the covenant of YHWH with Israel made at Horeb, so that the U0013 meant here is that entry if D01-01 is approved.
 
 ### 46. U0241, U0281 and U0161: seeking and finding the beloved, and seeking YHWH
 
@@ -742,7 +744,7 @@ The Greek of the Song («κραταιὰ ὡς θάνατος ἀγάπη», Rah
 
 **Change to the list**: Items 1 and 3 of U0254 are marked decided.
 - Its description adds that YHWH does justice and righteousness and delights in them (Jer 9:23; Zeph 3:5; Isa 5:16).
-- Its Contains adds "YHWH's righteousness as his saving act (Isa 45:8; 46:13; 51:5; 56:1; 59:16-17; 61:10), held by Isa.P3.CON12; no record of its own", to be written as a unit when the recursive re-reading gives it a record.
+- A narrower entry beneath it, "YHWH's righteousness as his saving act (Isa 45:8; 46:13; 51:5; 56:1; 59:16-17; 61:10)", is admitted by the council for the project director's review, as step 7 of the brief's method provides: its Description begins "Admitted by the council for the project director's review", and its Merged records name Isa.P3.CON12, the record that shows it, which also stays merged in U0254. The record shows it in one book, which returns to it, as the specification allows a concept to be developed within one book; whether to admit it is the director's. U0254's Contains names the admitted entry.
 - Its excludes keep YHWH's righteousness in judging (U0440) and add his requital of his enemies (U0166, U0318, U0011 and the other Nahum units). The six Nahum concepts are not placed beneath U0254.
 
 ### 50. U0254: whether "the justice the law commands" is a narrower concept
