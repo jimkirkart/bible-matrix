@@ -224,3 +224,15 @@ I recorded 21 word-sense records. Writings of the period were consulted on the a
 - Sir 35:2-4 has keeping the commandments and doing mercy as the true sacrifice. This bears on 6:6 and 14:3.
 
 No other rare word in Hosea is used in those writings in a way that would decide its sense. The senses that stay unsettled are 6:7 «כְּאָדָם», 11:5 «לֹא», 5:11 «צָו», 10:2 «חָלַק» and the mood of 13:14 «אֶפְדֵּם».
+
+## Step 8 (concepts)
+
+I reread the notes and compiled 25 concepts in `concepts.jsonl`. Two concepts were added in the course of the work that were not on the step 1 list: "YHWH repays according to ways and deeds" (4:6, 9; 8:7, 13; 9:9; 10:13; 12:3, 15) and "raised up on the third day" (6:2). Four candidates from step 1 are not kept as concepts of their own:
+- Candidate 15, the priests' rejection of knowledge and law, is not a separate concept. It is the case of the knowledge of God that 4:6 names, and it is held within that concept (Hos.P3.concept.3).
+- Candidate 17, YHWH as a beast of prey and as the lion who calls, is an image, not an idea. It is recorded in images.jsonl (Hos.P3.image.6), and its meaning belongs to the concepts of judgement and of the return from exile.
+- Candidate 19, Israel's history as sin from the beginning and as YHWH's care from the beginning, is a design of the book (structure Hos.P3.struct.6). The ideas it carries are recorded as "the wilderness of the beginning" and "Jacob the father set before his children".
+- Candidate 24, the remnant hope for Judah and the reunion under one head, is held within "kings made without YHWH, and David their king" (2:2; 3:5). Judah's place beside Israel is a design of the book (Hos.P3.struct.12), not a concept of its own.
+
+## Prayer at the close
+
+At the close I gave thanks for the word given through Hosea. I prayed that what has been recorded here would be true to it, that every error in it would be found and corrected, and that the work would serve the knowledge of God and not obscure it.
