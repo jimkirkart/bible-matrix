@@ -246,3 +246,20 @@ The added links fall into three groups:
 Two links are weak: Job 9:8 and Lev 26:5. Job 9:8-9 together point to a hymn source.
 
 Observations not made into links: Exod 22:12 (3:12); Deut 28:29 (8:9); Lev 26:33, 36-37 (9:4); Lev 26:44 (9:8); Deut 2:23 (9:7); Deut 28:10 (9:12); Gen 18:19 (3:2); Num 24:20 (6:1); Exod 23:13 (6:10); Gen 32:11 (7:2); Gen 7:11 (7:4); Gen 6:13 (8:2); Ps 89:36, 41 (4:2; 9:11); Ps 78:70-71 (7:15); Ps 139:7-10 (9:2-4); Job 12:22 (5:8); Prov 11:1 (8:5). The two Psalms links are left as observations because the reference of facts does not settle whether these psalms come before Amos; they are handed on.
+
+## Step 5 (word senses)
+
+word-senses.jsonl has 22 records. Seven are undecided:
+- אֲנָךְ (tin or plumb line)
+- גְּאוֹן יַעֲקֹב in 8:7
+- the tense of 7:14
+- סִכּוּת / כִּיּוּן
+- אַשְׁמַת שֹׁמְרוֹן
+- מֵעִיק
+- צִנּוֹת / סִירוֹת דּוּגָה
+
+Two are decided with doubt: צְרוֹר and יִדֹּם.
+
+The gloss in the prep text for 8:8 «כָאֹר» reads "like the light", which is a gloss error. The word is the Nile. Recorded so that no one builds on it.
+
+Rahlfs 7:7 has «ἀνὴρ» for «אֲדֹנָי» and «ἀδάμας» for «אֲנָךְ».
