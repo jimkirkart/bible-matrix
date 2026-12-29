@@ -436,3 +436,144 @@ The order of writing is that of `facts/order-of-writing.json`. Where it matters 
 **Decision and reason.** Two concepts: U0478 stays a narrower concept beneath U0116, and U0282 is not folded in. Haggai's promise is a particular form of the general idea. It is the turn from curse to blessing, given by YHWH from a stated day and set against the evidence of the harvest. Zechariah's taking-up of it (8:9-13) is the text's own joining, and it confirms the placement beneath U0116. U0282's centre is not the curse as such but YHWH's strokes sent to bring the people back, and their refusal to return. It holds Amos and Zephaniah, which speak of no blessing. Folding it into U0116 would lose that idea. It stays a unit of its own, related to U0116.
 
 **Change to the list.** None. U0478 stays beneath U0116 [recorded]. Record a relation between U0478 and U0282 (the blessing from this day set against the curse of futility, Hag 2:15-19; 1:6-11). The Open disagreement is closed.
+
+### 31. U0481 (Fasting turned to feasting) and U0493 (Mourning turned to joy)
+
+**Question.** g06 kept open whether Esther's mourning turned to joy and Zechariah's fasting turned to feasting are one concept.
+
+**Entries and records.** U0481: Zech.P3.concept.18 (g06.61). U0493: Esth.P3.concept.5 (g06.78).
+
+**Options and support.**
+- One concept. In both, fasting and mourning are turned into joy and good days in like words. Zech 8:19 «צוֹם הָרְבִיעִי ... יִהְיֶה לְבֵית־יְהוּדָה לְשָׂשׂוֹן וּלְשִׂמְחָה וּלְמֹעֲדִים טוֹבִים». Esth 9:22 «וְהַחֹדֶשׁ אֲשֶׁר נֶהְפַּךְ לָהֶם מִיָּגוֹן לְשִׂמְחָה וּמֵאֵבֶל לְיוֹם טוֹב»; 8:16 «אוֹרָה וְשִׂמְחָה וְשָׂשֹׂן». Esther's wording is also that of YHWH's promise in Jer 31:13 «וְהָפַכְתִּי אֶבְלָם לְשָׂשׂוֹן ... וְשִׂמַּחְתִּים מִיגוֹנָם»: the same verb הָפַךְ and the same nouns אֵבֶל, יָגוֹן, שִׂמְחָה.
+- Two concepts. In Zechariah YHWH turns the fasts by his word («כֹּה־אָמַר יְהוָה צְבָאוֹת»). Esther names no one who turned the month, and the verb is passive (נֶהְפַּךְ). The Esther analyst records Zech 8:19 as an observation only. (g06's support.)
+
+**Decision and reason.** Kept open. The question cannot be decided apart from a question handed on: whether Esther speaks, without naming him, of God's acting (H-Esth-01). If it does, Esther's turning is the turning that YHWH promises in Jer 31:13 and in Zech 8:19, and the likeness of wording would show one idea. If it does not, Esther speaks of a reversal of fortune that the text gives no agent for, and that is a different idea from YHWH's turning of his people's fasts. The text of Esther does not say which, and to decide it here would decide the handed-on question by another route. The echo of Jer 31:13 in Esth 9:22 is recorded as an observation, for those who take up H-Esth-01.
+
+**Change to the list.** None. The question is kept open under both units, with the note that it depends on H-Esth-01 and with the observation of Jer 31:13 against Esth 9:22.
+
+### 32. U0485 (The Lord's coming to his temple) and U0321 (YHWH's coming)
+
+**Question.** g06 kept open whether the Lord's coming to his temple (Mal 3:1-5) and YHWH's coming with his holy ones (U0321) are one concept.
+
+**Entries and records.** U0485: Mal.concept.11 (g06.67). U0321: Nah.P3.concept.6 and Hab.P3.concept.10 (g04.06); Zech.P3.concept.25 (g06.07).
+
+**Options and support.**
+- One concept. Both are YHWH's own coming on his day: Zech 14:5 «וּבָא יְהוָה אֱלֹהַי כָּל־קְדֹשִׁים עִמָּךְ»; Mal 3:1-2 «וּפִתְאֹם יָבוֹא אֶל־הֵיכָלוֹ הָאָדוֹן ... וּמִי מְכַלְכֵּל אֶת־יוֹם בּוֹאוֹ».
+- Two concepts. In Zechariah and in U0321 he comes as warrior against the nations, and creation gives way: Zech 14:3 «וְיָצָא יְהוָה וְנִלְחַם בַּגּוֹיִם הָהֵם», the Mount of Olives split (14:4). In Malachi he comes to his temple to refine the sons of Levi and to judge his own people: «וְטִהַר אֶת־בְּנֵי־לֵוִי» (3:3); «וְקָרַבְתִּי אֲלֵיכֶם לַמִּשְׁפָּט» (3:5). (g06's support.)
+
+**Decision and reason.** Two concepts, both forms of YHWH's coming. Each passage gives the coming a different place, purpose and object. In U0321 YHWH comes out to fight the nations for Jerusalem, and the earth gives way before him. In Malachi the Lord comes suddenly to his temple, and his coming is a refining fire on the priesthood and a witness against those in Israel who do not fear him. The shared verb and the day are what make both forms of the one broader idea of YHWH's coming. They do not make the coming to the temple to refine the same idea as the coming to war. The identity of the figures in Mal 3:1 stays handed on (Mal.ho.4).
+
+**Change to the list.** None. U0485 stays beneath U0321 as it is placed, or beside it as a narrower form of YHWH's coming. Record that both are forms of YHWH's coming, and that the question is closed as two.
+
+### 33. U0486 (Refining and purification) and U0411 (Cleansing and the removal of iniquity)
+
+**Question.** g06 kept open whether Malachi's refining and Zechariah's removal of iniquity and cleansing are one concept. The Malachi analyst also links Mal 3:2-3 to Zech 13:9, which is in the remnant unit U0302.
+
+**Entries and records.** U0486: Mal.concept.12 (g06.68). U0411: Ezek.concept.38 (G05-023); Zech.P3.concept.10 (g06.51). U0302 holds Zech.P3.concept.28 (g06.45), among others.
+
+**Options and support.**
+- One concept with U0411. In both YHWH himself makes clean, and in both the priesthood is cleansed: Zech 3:4 «הֶעֱבַרְתִּי מֵעָלֶיךָ עֲוֺנֶךָ»; Mal 3:3 «וְטִהַר אֶת־בְּנֵי־לֵוִי».
+- Two concepts. Zechariah speaks of iniquity removed (3:4, 9 «וּמַשְׁתִּי אֶת־עֲוֺן הָאָרֶץ־הַהִיא בְּיוֹם אֶחָד») and a fountain for sin and impurity (13:1 «מָקוֹר נִפְתָּח ... לְחַטַּאת וּלְנִדָּה»). Malachi speaks of metal refined by fire and cloth washed by lye, so that the offering becomes acceptable: «כִּי־הוּא כְּאֵשׁ מְצָרֵף וּכְבֹרִית מְכַבְּסִים» (3:2); «וְזִקַּק אֹתָם כַּזָּהָב וְכַכָּסֶף וְהָיוּ לַיהוָה מַגִּישֵׁי מִנְחָה בִּצְדָקָה» (3:3). (g06's support.)
+- The refining of Zech 13:9 and of Mal 3:2-3 is one concept: «וְהֵבֵאתִי אֶת־הַשְּׁלִשִׁית בָּאֵשׁ וּצְרַפְתִּים כִּצְרֹף אֶת־הַכֶּסֶף וּבְחַנְתִּים כִּבְחֹן אֶת־הַזָּהָב». (The Malachi analyst's link.)
+
+**Decision and reason.** Two concepts as between U0486 and U0411, but Zech 13:9 belongs with U0486. U0411 is YHWH's removal of iniquity and his cleansing by water or fountain. U0486 is his refining by fire, which purifies through testing, as metal is refined, so that those refined serve him rightly. The text uses different figures, and the ends differ. The overlap at the cleansing of the priesthood (Zech 3:4; Mal 3:3) is recorded as a relation. Zech 13:9 uses Malachi's own figure and verb (צָרַף, with silver and gold) of YHWH bringing a part of his people through fire, and it ends with the covenant answer «עַמִּי הוּא ... יְהוָה אֱלֹהָי». That is the idea of Mal 3:2-3: YHWH refines his people by fire, and they belong to him. So the refining is an idea the authors return to and connect, and Zech 13:9 belongs to it as well as to the remnant.
+
+**Change to the list.** In U0486, name Zech 13:9 in Includes and name Zech.P3.concept.28 (g06.45) also in Merged records, for its passage of refining. Books: Malachi, Zechariah. Original terms add «וּצְרַפְתִּים כִּצְרֹף אֶת־הַכֶּסֶף וּבְחַנְתִּים כִּבְחֹן אֶת־הַזָּהָב» (Zech 13:9). Zech.P3.concept.28 stays in U0302. Record a relation between U0486 and U0411 at Zech 3:4 and Mal 3:3.
+
+### 34. U0496 (Rest from enemies) and U0131 (Rest given by YHWH)
+
+**Question.** g06 kept open whether Esther's rest from enemies belongs with the rest given by YHWH.
+
+**Entries and records.** U0496: Esth.P3.concept.6 (g06.81). U0131: Josh.P3.concept.4, Judg.P3.CON26 (g02.E010); 1Kgs.P3.concept.24 (G05-039); 1Chr.concept.7, Hag.concept.12 (g06.18).
+
+**Options and support.**
+- One concept. The same expression, rest from enemies, of the same state of the people after danger: Esth 9:16 «וְנוֹחַ מֵאֹיְבֵיהֶם»; 9:22 «כַּיָּמִים אֲשֶׁר־נָחוּ בָהֶם הַיְּהוּדִים מֵאוֹיְבֵיהֶם»; 1 Chr 22:9 «וַהֲנִחוֹתִי לוֹ מִכָּל־אוֹיְבָיו מִסָּבִיב». Deut 25:19 joins rest from enemies to the blotting out of Amalek: «בְּהָנִיחַ יְהוָה אֱלֹהֶיךָ לְךָ מִכָּל־אֹיְבֶיךָ ... תִּמְחֶה אֶת־זֵכֶר עֲמָלֵק». Esther sets Haman the Agagite against Mordecai.
+- Two concepts. Esther names no giver, which is the defining mark of U0131. The Esther analyst removed the link to Deut 25:19 and records it as an observation only. (g06's support.)
+
+**Decision and reason.** Kept open. As in question 31, the decision depends on the handed-on question of whether Esther speaks, without naming him, of God's acting (H-Esth-01). U0131 is defined by its giver: YHWH gives rest. In Esther the verb is intransitive, with no giver named, and the Jews stand for their lives (9:16). If H-Esth-01 is answered that the book speaks of God's acting, the rest of Esther is the rest that YHWH gives, and the links through Deut 25:19 and the Agagite become relevant to it. If not, it is the condition of the Jews after deliverance, and a distinct idea. The text of Esther alone does not decide it.
+
+**Change to the list.** None. The question is kept open under both units, with the note that it depends on H-Esth-01. The observation of Deut 25:19 stays as recorded by the Esther analyst.
+
+### 35. U0500 (Those who joined themselves to the Jews) and U0333 (The nations come to Zion and worship YHWH)
+
+**Question.** g06 kept open whether Esther's joiners and the nations joining YHWH in Zechariah are one concept.
+
+**Entries and records.** U0500: Esth.P3.concept.10 (g06.85). U0333: Isa.P3.CON22, Zeph.P3.concept.16 (g04.20.1); Zech.P3.concept.8 (g06.49).
+
+**Options and support.**
+- One concept. The same verb, נִלְוָה, of people of the nations joining: Esth 9:27 «וְעַל כָּל־הַנִּלְוִים עֲלֵיהֶם»; Zech 2:15 «וְנִלְווּ גוֹיִם רַבִּים אֶל־יְהוָה».
+- Two concepts. In Esther they join the Jews, and make themselves Jews for fear: 8:17 «וְרַבִּים מֵעַמֵּי הָאָרֶץ מִתְיַהֲדִים כִּי־נָפַל פַּחַד־הַיְּהוּדִים עֲלֵיהֶם». The text does not say they turned to the God of Israel. In Zechariah they join YHWH and become his people: «וְהָיוּ לִי לְעָם». (g06's support.)
+
+**Decision and reason.** Two concepts. The verb is shared, but its object differs, and with it the idea. In Zechariah, the nations join YHWH, become his people, and he dwells among them. In Esther, people of the land join the Jews and keep their feast (9:27), and their making themselves Jews is ascribed to fear of the Jews. To join the two would read into Esther a turning to YHWH that the text does not state. The meaning of מִתְיַהֲדִים and the bearing of Zech 8:19-23 are handed on (H-Esth-04). If that question finds that Esther speaks of joining the God of Israel, this decision may be reopened.
+
+**Change to the list.** None. Record the shared verb (Esth 9:27; Zech 2:15) as an observation, with a note that H-Esth-04 may reopen the question.
+
+### 36. U0505 (The record written before the king) and U0513 (The book of remembrance)
+
+**Question.** g06 kept open whether Esther's record written before the king and Malachi's book of remembrance are one concept.
+
+**Entries and records.** U0505: Esth.P3.concept.15 (g06.90). U0513: Mal.concept.20 (g06.102).
+
+**Options and support.**
+- One concept. The wording is close: a deed is written in a book of memorials "before" the one who will act on it, so that it is not forgotten. Esth 2:23 «וַיִּכָּתֵב בְּסֵפֶר דִּבְרֵי הַיָּמִים לִפְנֵי הַמֶּלֶךְ»; 6:1 «סֵפֶר הַזִּכְרֹנוֹת דִּבְרֵי הַיָּמִים»; Mal 3:16 «וַיִּכָּתֵב סֵפֶר זִכָּרוֹן לְפָנָיו לְיִרְאֵי יְהוָה». Both lead to the honouring of those written.
+- Two concepts. Esther's book is the king's annal, and its writing is court routine. Malachi's is written before YHWH for those who fear him and think on his name. The Esther analyst records Mal 3:16 as an observation only. (g06's support.)
+
+**Decision and reason.** Two concepts. The book in Esther is a human king's chronicle, and the text says nothing of God in it. The book in Malachi is written before YHWH, who listens and hears, for those who fear him. To join them would make the king of Persia stand for YHWH, which the text of Esther does not say. The likeness of wording is recorded as an observation.
+
+**Change to the list.** None. Record the likeness of wording (Esth 2:23; 6:1; Mal 3:16) as an observation.
+
+### 37. U0506 (Faithfulness to covenant and its betrayal, bāḡaḏ) and U0137 (Breach of faith, maʿal)
+
+**Question.** g06 kept open whether betrayal (בָּגַד) in Malachi and breach of faith (מַעַל) are one concept.
+
+**Entries and records.** U0506: Mal.concept.7 (g06.94). U0137: Josh.P3.concept.12 (g02.E017); Ezek.concept.13 (G05-019); 1Chr.concept.2, 2Chr.P3.concept.05, Ezra.concept.13 (g06.02).
+
+**Options and support.**
+- One concept. Mal 2:11 and Ezra 9:2 describe the same act, the marriage of Judah with the peoples or with the daughter of a foreign god, as the profaning of what is holy. Mal 2:11 «בָּגְדָה יְהוּדָה ... כִּי חִלֵּל יְהוּדָה קֹדֶשׁ יְהוָה ... וּבָעַל בַּת־אֵל נֵכָר». Ezra 9:2 «וְהִתְעָרְבוּ זֶרַע הַקֹּדֶשׁ בְּעַמֵּי הָאֲרָצוֹת ... בַּמַּעַל הַזֶּה»; 10:2 «אֲנַחְנוּ מָעַלְנוּ בֵאלֹהֵינוּ וַנֹּשֶׁב נָשִׁים נָכְרִיּוֹת»; Neh 13:27 «לִמְעֹל בֵּאלֹהֵינוּ לְהֹשִׁיב נָשִׁים נָכְרִיּוֹת».
+- Two concepts. In Malachi בָּגַד reaches the faith kept between brothers and between husband and wife: 2:10 «מַדּוּעַ נִבְגַּד אִישׁ בְּאָחִיו לְחַלֵּל בְּרִית אֲבֹתֵינוּ»; 2:14 «אֲשֶׁר אַתָּה בָּגַדְתָּה בָּהּ וְהִיא חֲבֶרְתְּךָ וְאֵשֶׁת בְּרִיתֶךָ»; 2:16 «וְלֹא תִבְגֹּדוּ». מַעַל does not reach these in the records. Different words make one concept only if the text shows one idea. (g06's support.)
+
+**Decision and reason.** Two concepts, which overlap at the foreign marriages. Malachi's idea is faithlessness to a covenant, at every level at which a covenant binds: with the fathers' God, with one's brother and with the wife of one's covenant. The foreign marriage is one case of it (2:11). The idea of מַעַל in U0137 is the breach of faith against YHWH by taking or mixing what is his. In Ezra-Nehemiah it is named at the same foreign marriages. The two words name the same act there, and that is the overlap. But Malachi's idea reaches the faith between persons, which מַעַל does not in these texts, and מַעַל reaches the devoted things and the holy things (Josh 7; 2 Chr), which בָּגַד does not. Mal.ho.3 (Malachi and Ezra-Nehemiah) stays handed on.
+
+**Change to the list.** None. Record a relation of overlap between U0506 and U0137 at Mal 2:11 against Ezra 9:2; 10:2; Neh 13:27.
+
+### 38. U0507 (The covenant with Levi, the covenant of the priesthood, and its purity): whether the purity by descent belongs to the concept
+
+**Question.** The members joined g06.95 and g07.E21. g06.95 centres on the covenant with Levi as a covenant of life, peace, fear and true instruction. g07.E21 centres on the purity of the priesthood by descent, purification and separation from marriage with enemies, and names the covenant of the priesthood at its breach (Neh 13:29). Does the purity of the priesthood by descent and purification belong to the one concept, or is it narrower?
+
+**Entries and records.** Mal.concept.6 (g06.95); Neh.concept.22 (g07.E21).
+
+**Options and support.**
+- It belongs. Nehemiah joins the defilement of the priesthood to its covenant in one phrase: 13:29 «זָכְרָה לָהֶם אֱלֹהָי עַל גָּאֳלֵי הַכְּהֻנָּה וּבְרִית הַכְּהֻנָּה וְהַלְוִיִּם», after a priest's son became Sanballat's son-in-law (13:28). The same root names the exclusion of those without a record of descent: 7:64 «וַיְגֹאֲלוּ מִן־הַכְּהֻנָּה». Malachi names the covenant at its corruption: 2:8 «שִׁחַתֶּם בְּרִית הַלֵּוִי».
+- It is narrower, a concept of its own beneath the covenant. Malachi's covenant is «הַחַיִּים וְהַשָּׁלוֹם ... מוֹרָא» (2:5) and true instruction (2:6-7), and speaks of no descent records.
+
+**Decision and reason.** One concept; the unit is not divided. Nehemiah himself joins the purity of the priesthood to the covenant of the priesthood with the same root (גאל) at 7:64 and 13:29: to defile the priesthood is to defile its covenant. Malachi's covenant with Levi is likewise measured against its corruption by the priests (2:8). The two books name the covenant at its breach, and the breach is a part of the idea in both. Malachi's breach is in instruction, Nehemiah's in descent and marriage. These are features of one idea, the covenant given to the priestly line and kept or corrupted by it, and neither is developed apart. The relation of Mal 2:4-9 to Neh 13:29 stays handed on (Mal.ho.3).
+
+**Change to the list.** None. The Open disagreement within the unit is closed: the purity of the priesthood by descent and purification belongs to U0507.
+
+### 39. U0517 (Servants of God, and slaves of kings in the land): whether the new entry into the land belongs to the concept
+
+**Question.** The members joined g06.107 and g07.E20 on the same confession, "we are slaves" (Ezra 9:9; Neh 9:36). g06.107 holds within the concept the new entry into the land under the same commands and danger as the first (Ezra 9:11-12). Does the new entry into the land belong to the one concept?
+
+**Entries and records.** Ezra.concept.19 (g06.107); Neh.concept.21 (g07.E20).
+
+**Options and support.**
+- It belongs. Ezra's confession joins the slavery to the land and its good: 9:9 «כִּי־עֲבָדִים אֲנַחְנוּ ... לִפְנֵי מַלְכֵי פָרַס»; 9:11 «הָאָרֶץ אֲשֶׁר אַתֶּם בָּאִים לְרִשְׁתָּהּ»; 9:12 «וַאֲכַלְתֶּם אֶת־טוּב הָאָרֶץ וְהוֹרַשְׁתֶּם לִבְנֵיכֶם». Nehemiah's confession joins them too: 9:36 «וְהָאָרֶץ אֲשֶׁר־נָתַתָּה לַאֲבֹתֵינוּ לֶאֱכֹל אֶת־פִּרְיָהּ וְאֶת־טוּבָהּ הִנֵּה אֲנַחְנוּ עֲבָדִים עָלֶיהָ»; 9:37 «וּתְבוּאָתָהּ מַרְבָּה לַמְּלָכִים». (g06's reading.)
+- It does not; the concept is the contrast of God's servants with slaves of kings (Neh 1:10 «וְהֵם עֲבָדֶיךָ וְעַמֶּךָ אֲשֶׁר פָּדִיתָ»). (g07's reading.)
+
+**Decision and reason.** It belongs; the unit is not divided. Both confessions join the slavery to the land. They are slaves in the land given to the fathers, and its good is eaten by kings (Neh 9:36-37), or they enter it again to eat its good, under the command that kept them from the peoples of the land (Ezra 9:11-12). The phrase "the good of the land" (טוּב הָאָרֶץ; טוּבָהּ) is in both. The land is part of the one idea in both books, not an addition by one analyst.
+
+**Change to the list.** None. The Open disagreement within the unit is closed: the land and the new entry into it (Ezra 9:9-12; Neh 9:36-37) belong to U0517.
+
+### 40. U0518 (God remembers: his word, his servant for good, the wicked against them) and U0519 (God who keeps covenant and steadfast love, and remembers his covenant)
+
+**Question.** g07 left to the joint merge whether God's remembering of his covenant and mercy in Luke 1:54, 72 (placed in U0519), and the prayer "remember me" in Luke 23:42, are the same concept as U0518.
+
+**Entries and records.** U0518: Neh.concept.1 (g07.E01). U0519: Neh.concept.3 and Luke.P3.concept.11 (g07.E02). Luke 23:42 is within Luke.P3.concept.01.
+
+**Options and support.**
+- One concept. The same act of God is named by the same verb, with the same objects: his word or covenant, and his servant. Neh 1:8 asks God to remember his word. Neh 5:19 «זָכְרָה־לִּי אֱלֹהַי לְטוֹבָה»; 13:14, 22; Luke 1:54 «μνησθῆναι ἐλέους»; 1:72 «μνησθῆναι διαθήκης ἁγίας αὐτοῦ»; 23:42 «Ἰησοῦ, μνήσθητί μου».
+- Two concepts. Nehemiah's records make the remembering of persons, for good or ill, the centre (5:19; 13:14, 22, 29, 31). Luke's is the remembering of the covenant with the fathers (1:72-73). (g07's own doubt.)
+
+**Decision and reason.** Two concepts. The remembering in Luke 1:54, 72 is God's faithfulness to his covenant and mercy promised to the fathers, sworn to Abraham. That is the idea of U0519, where it stands, joined there to the keeping of covenant and steadfast love. Nehemiah's prayers that God remember him for good, and the wicked against them, are an idea of their own: God's remembering of persons and their deeds. Luke 23:42 is a prayer of that second kind, addressed to Jesus. It is a relation to U0518, and its standing as a concept is not decided here. The verb is the same, but the idea is not.
+
+**Change to the list.** None to the units. Record a relation between U0518 and U0519 (the one verb, of persons and of the covenant), and a relation of Luke 23:42 to U0518.
