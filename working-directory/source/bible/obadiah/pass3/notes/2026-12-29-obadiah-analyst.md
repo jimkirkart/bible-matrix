@@ -147,3 +147,22 @@ Far passages read once for all links that reach them; my notes on each are in th
 ## Step 7. Corrections and matters handed on
 
 8 corrections in `corrections.jsonl` (speaker of Obad.1.1b; the claims of Obad.1.5b, 1.15a and 1.19a; the status of a matrix structure; two misnamed far verses; the book-in-the-whole synopsis). 13 matters handed on in `handed-on.jsonl`, chief among them the date of Obadiah and the direction of its relations with Jeremiah 49 and Joel (H01), the addressees of 1.16 (H02), the Amos direction (H03), the Psalm 22 link held at the wrong end (H04) and the unsigned fact (H09).
+
+## Step 8. Concepts compiled for the council
+
+I reread these notes from step 1 and the records of steps 3-7 before compiling. 15 concepts are written to `concepts.jsonl`:
+
+CON01 pride of heart that deceives, and YHWH who brings the proud down; CON02 the brother wronged (Esau's violence to Jacob); CON03 as you have done, it will be done to you; CON04 the day of YHWH near upon all the nations; CON05 the drink of judgement the nations drink; CON06 an escaped remnant on Mount Zion; CON07 Zion holy, YHWH's holy mountain; CON08 the house of Jacob possesses, and Edom becomes a possession; CON09 the kingship is YHWH's; CON10 deliverers whom YHWH gives; CON11 rejoicing over another's calamity; CON12 betrayal by those who share one's bread; CON13 YHWH summons the nations to war against a nation; CON14 YHWH destroys the wisdom of the wise; CON15 YHWH's judgement on Edom (containing CON01, CON02 and CON08, and belonging to CON04).
+
+Ideas from step 1 and from the earlier notes that I no longer judge to be concepts, and why:
+- Mount Esau against Mount Zion: a design of the book (Obad.P3.S02), not an idea that other Scripture takes up and connects; the designation הַר עֵשָׂו stands only in Obadiah.
+- Standing aloof as complicity (1.11): stated once, and no other text takes up the idea with Obadiah in a way the wording shows (2 Sam 18:13 and Ps 38:12 share the idiom only). Kept as an expression (Obad.P3.E14).
+- The high dwelling and the eagle's nest: an image (Obad.P3.I01) serving CON01, not a concept of its own.
+- Esau's hidden treasures searched out (1.6): a single statement, taken up only within Jeremiah's repetition of the oracle.
+- The Joel-Obadiah «cluster» of Pass 2: not a concept but a set of links, now queued on Joel.
+
+Matters for the council's attention: CON09 belongs to the Psalms analyst's concept Ps.P3.CON01 (YHWH reigns); CON02 belongs to a broader idea of wrong done to a brother (Gen 4; 1 John 3:12), which I name but do not compile, because Obadiah does not take up Cain; CON05 rests on a verse whose first clause is undecided (Obad.P3.H02).
+
+## Prayer at the close
+
+At the close I prayed to the Lord with thanksgiving, in the name of Jesus, giving thanks for His word in Obadiah and for His help through the work, asking forgiveness for any error I have made in it, and asking that nothing I have recorded add to, alter or obscure His word, and that His kingdom come.
