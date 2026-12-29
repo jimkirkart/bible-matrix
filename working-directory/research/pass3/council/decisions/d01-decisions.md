@@ -1,6 +1,6 @@
 # Decisions of standing-council member d01: one concept or two
 
-[[SUMMARY]]
+This file takes up 80 questions: 29 in Part 1 (the cross-unit group of 28 pairs, and the division of U0013 on which they depend) and 51 in Part 2 (the within-unit share, U0001 to U0061). Decided one concept, with a merge of units: 11 (D01-02, 11, 13, 16, 17, 18, 19, 24, 25, 63, 72). Decided two concepts by dividing a unit: 1 (D01-01, U0013). Decided two concepts, the units or entries kept apart: 40. Decided one concept, the unit not divided: 23. Decided which unit a record or passage belongs to, with no division: 5 (D01-31, 44, 45, 50, 57). Kept open: none. In six decisions a record that straddles two units is named also in the second unit rather than the unit divided (D01-09, 20, 44, 46, 77, 78).
 
 Each section is headed by the units concerned and gives the question, the entries and records, the options with their support, the decision and its reason (or "Kept open"), and the change to the list that the decision requires. Nothing in the list has been changed: every change waits for the project director's approval. Quotations are from the compact texts of the books (`source/bible/<book>/pass3/prep/text.md`). Member entries are cited by their identifiers (g01-013, g02.E014, G05-012 and so on), book records by theirs (Gen.P3.C.011 and so on).
 
@@ -1028,3 +1028,101 @@ Each section is headed by the units concerned and gives the question, the entrie
 
 **Change to the list.** None.
 
+
+### D01-74. U0054 (within the unit): knowing YHWH by his acts, and the formula of Ezekiel
+
+**Question.** Whether the formula of Ezekiel (G05-041) is to be kept as a narrower concept apart from g01-055 and g02.E070, and whether the generation "that knew not YHWH" (Judg 2:10, in g02.E070) belongs here or with knowing God (U0308, G05-040).
+
+**Entries and records.** U0054 merges g01-055 (Exod.P3.CON07), g02.E070 (the Joshua and Judges records) and G05-041 (the Ezekiel record). Every pair was judged "same idea" by both members; g05 noted that the council may prefer to keep the Ezekiel formula as a narrower entry; g02 noted that Judg 2:10 is nearer G05-040.
+
+**Options and support.**
+1. One concept: the formula is the same words in Exodus and Ezekiel, «וִידַעְתֶּם כִּי אֲנִי יְהוָה» (Exod 6:7; Ezek 6:7), and in both closes YHWH's act, for Israel and for the nations (Exod 7:5 «וְיָדְעוּ מִצְרַיִם כִּי־אֲנִי יְהוָה בִּנְטֹתִי אֶת־יָדִי»; Ezek 36:23 «וְיָדְעוּ הַגּוֹיִם כִּי־אֲנִי יְהוָה ... בְּהִקָּדְשִׁי בָכֶם לְעֵינֵיהֶם»). Joshua gives the same purpose without the fixed form (Josh 4:24 «לְמַעַן דַּעַת כָּל־עַמֵּי הָאָרֶץ אֶת־יַד יְהוָה»), and Judg 2:10 joins the knowing of YHWH to «הַמַּעֲשֶׂה אֲשֶׁר עָשָׂה לְיִשְׂרָאֵל».
+2. Two: the Ezekiel formula is a fixed closing of oracles of judgement and restoration, a narrower form; Judg 2:10 is the lack of the bond's knowing (U0308).
+
+**Decision and reason.** One concept, not divided. Ezekiel uses the formula of Exodus in its words and for the same end, recognition brought about by YHWH's acts in judgement and deliverance; its frequency in one book makes it a characteristic use, not a second idea, and the concept study can record it as the particular form in Ezekiel. Judg 2:10 stays here: the verse names the works with the knowing, «וְגַם אֶת־הַמַּעֲשֶׂה», and takes up Josh 24:31 «אֲשֶׁר יָדְעוּ אֵת כָּל־מַעֲשֵׂה יְהוָה»; its contact with U0308 is the relation already recorded between the two units, which the cross-unit pairs carry.
+
+**Change to the list.** None.
+
+### D01-75. U0055 and U0057: the redemption of the firstborn (Exod 13:13-15)
+
+**Question.** Whether the redemption of the firstborn, which the Exodus record of redemption (Exod.P3.CON04) includes, belongs to U0055 (YHWH's redeeming Israel from Egypt) or to U0057 (the firstborn belong to YHWH).
+
+**Entries and records.** g01-056 (Exod.P3.CON04) in U0055 lists Exod 13:13-16 and the verb פָּדָה at 13:13, 15; g01-058 (Exod.P3.CON05, Num.P3.C.003) in U0057 includes Exod 13:11-16. The question is raised in both units.
+
+**Options and support.**
+1. U0055: the verses give the bringing out as the ground, «בְּחֹזֶק יָד הוֹצִיאָנוּ יְהוָה מִמִּצְרַיִם מִבֵּית עֲבָדִים» (Exod 13:14).
+2. U0057: the redeeming is the Israelite's redeeming of his firstborn, «וְכֹל בְּכוֹר אָדָם בְּבָנֶיךָ תִּפְדֶּה» (13:13), and the reason given is the death of Egypt's firstborn, «וַיַּהֲרֹג יְהֹוָה כָּל־בְּכוֹר ... עַל־כֵּן אֲנִי זֹבֵחַ ... וְכָל־בְּכוֹר בָּנַי אֶפְדֶּה» (13:15), which Num 3:13 takes up, «כִּי לִי כָּל־בְּכוֹר בְּיוֹם הַכֹּתִי כָל־בְּכוֹר בְּאֶרֶץ מִצְרַיִם».
+
+**Decision and reason.** Two concepts; the redemption of the firstborn belongs to U0057. In 13:13 and 13:15 the one who redeems is the father and the thing redeemed is the firstborn, which is the concept of U0057; YHWH's redeeming of Israel (Exod 6:6 «וְגָאַלְתִּי אֶתְכֶם») is not spoken of there. Exod 13:14 names the bringing out as the ground of the rite, and that verse stays in U0055 as its ground.
+
+**Change to the list.** In U0055, Exod 13:13 and 13:15 are taken out of the passages and out of the citation of פָּדָה (which keeps Deut 7:8; 15:15); Exod 13:3, 9, 14, 16 stay. U0057 keeps Exod 13:11-16. No record moves: Exod.P3.CON04 stays in U0055.
+
+### D01-76. U0055 and U0115: the kinsman's redemption in the jubilee
+
+**Question.** Whether the kinsman's redemption (U0115, g01-116, Lev.P3.concept.15) belongs to the redemption from Egypt, since Lev 25:38, 42, 55 ground it in the bringing out.
+
+**Entries and records.** g01-056 (U0055) raised it; U0115's own entry excludes "redemption by YHWH from Egypt as such (U0055), though the Leviticus laws ground themselves in it".
+
+**Options and support.**
+1. One: the same verb גאל (Exod 6:6; Lev 25:25), and the jubilee laws end with the exodus (25:38, 42, 55).
+2. Two: the redeemer in Lev 25 is the next of kin, «וּבָא גֹאֲלוֹ הַקָּרֹב אֵלָיו וְגָאַל אֵת מִמְכַּר אָחִיו» (25:25), recovering a brother's land or person, while in U0055 YHWH redeems the people from slavery; the grounding verses state YHWH's claim, «כִּי־עֲבָדַי הֵם אֲשֶׁר־הוֹצֵאתִי אֹתָם» (25:42), not a kinsman's act.
+
+**Decision and reason.** Two concepts. The kinsman's office is a duty within the family with its order of nearness and its ceding (Ruth 4), which the redemption from Egypt does not have; Lev 25 grounds the law in the exodus, and a ground is a relation between concepts, not an identity. The grounding verses are held in U0056 (Lev 25:38-55), which states YHWH's claim.
+
+**Change to the list.** None. The relation of U0115 to U0055 and U0056 (grounded in) is for the concept study.
+
+### D01-77. U0056 (within the unit): the Leviticus record and the Exodus record of service
+
+**Question.** Whether Lev.P3.concept.16, which makes the exodus the ground of holiness, justice, the feast of booths and the remembered covenant, is broader than Exod.P3.CON06 (Israel's passing from Egypt's service to YHWH's), so that the unit holds two ideas.
+
+**Entries and records.** U0056 merges Exod.P3.CON06 and Lev.P3.concept.16, both from g01-057. The Leviticus record's passages are Lev 11:45; 18:3; 19:34, 36; 22:33; 23:43; 25:38, 42, 55; 26:13, 45.
+
+**Options and support.**
+1. One concept: Lev 25:42-43 takes up the service of Exod 1:13-14 and the demand of Exod 7:16 («בְּפָרֶךְ»), and Lev 26:13 «מִהְיֹת לָהֶם עֲבָדִים» ends the blessing with it.
+2. The Leviticus record holds a second idea: in 11:45; 19:36; 22:33; 23:43; 25:38; 26:45 the formula «אֲשֶׁר־הוֹצֵאתִי אֶתְכֶם מֵאֶרֶץ מִצְרַיִם» with «לִהְיוֹת לָכֶם לֵאלֹהִים» closes laws of holiness, just weights, booths and covenant, and speaks of no service; that is the deed as the ground of the commandments, which U0055 holds (Exod 6:7; 20:2; 29:46).
+
+**Decision and reason.** The unit is one concept, but the Leviticus record straddles two. Where Leviticus speaks of Israel as YHWH's servants (25:42, 55; 26:13, with 25:43 in the words of Exod 1:13), it is the concept of U0056. Where the formula closes laws without the word of service (11:45; 19:36; 22:33; 23:43; 26:45), it is YHWH's bringing out "to be your God" as the ground of his commands, which is the concept and the wording of U0055 (Exod 6:7 «וְהָיִיתִי לָכֶם לֵאלֹהִים»; 29:46). As with other records that straddle two units, the record is named in both rather than the unit divided.
+
+**Change to the list.** U0056 is not divided. Lev.P3.concept.16 is named also in U0055's merged records, with Leviticus added to its books and Lev 11:45; 19:36; 22:33; 23:43; 25:38; 26:45 to its passages; U0056 keeps all its passages, so that the formula passages are listed in both units, and Lev 25:38-55 and 26:13 remain its own.
+
+### D01-78. U0059 and U0062: Num.P3.C.005, unbelief and the testing of YHWH
+
+**Question.** Whether the Numbers record of unbelief and testing belongs to signs and believing (U0059) rather than to murmuring, testing and rebellion (U0062), where g01 placed it.
+
+**Entries and records.** Num.P3.C.005 is merged in U0062 (g01-063). Its includes are "the refusal to believe YHWH's word and power after his signs; the testing of YHWH ten times; the evil report of the land; unbelief named in Moses and Aaron at Meribah".
+
+**Options and support.**
+1. U0059: Num 14:11 «וְעַד־אָנָה לֹא־יַאֲמִינוּ בִי בְּכֹל הָאֹתוֹת אֲשֶׁר עָשִׂיתִי בְּקִרְבּוֹ» names unbelief in the face of the signs, in the words of Exod 4:5-9 and 14:31.
+2. U0062: Num 14:22 joins it to testing, «וַיְנַסּוּ אֹתִי זֶה עֶשֶׂר פְּעָמִים וְלֹא שָׁמְעוּ בְּקוֹלִי», the word of Exod 17:2, 7, and the record joins it to the evil report (13:32) and the rebellion.
+
+**Decision and reason.** Two units; the record stays in U0062 and is named also in U0059. The record's centre is the wilderness people's refusal, joined in the text itself to testing and the evil report (Num 14:22 sets "my signs" and "tested me" in one sentence), which is U0062. But U0059 already describes "in the wilderness the people refuse to believe after all the signs", and Num 14:11 is the negative of Exod 4:5 «לְמַעַן יַאֲמִינוּ» and 14:31 «וַיַּאֲמִינוּ בַּיהוָה»; that part of the record is the concept of U0059.
+
+**Change to the list.** Num.P3.C.005 is named also in U0059's merged records, with Numbers added to its books and Num 14:11 to its passages; it stays in U0062.
+
+### D01-79. U0061 and U0065: separation from the peoples, and the holiness of the called
+
+**Question.** Whether the holiness of the called (1 Pet 1:15-16, g07.E98, in U0065) is the same concept as separation from the nations (g07.E19, in U0061).
+
+**Entries and records.** g07 kept g07.E19 and g07.E98 apart. U0061 stands beneath U0065.
+
+**Options and support.**
+1. One: the holiness formula 1 Peter cites is joined in Lev 20:26 to the separation, «וִהְיִיתֶם לִי קְדֹשִׁים כִּי קָדוֹשׁ אֲנִי יְהוָה וָאַבְדִּל אֶתְכֶם מִן־הָעַמִּים לִהְיוֹת לִי».
+2. Two: 1 Pet 1:15-16 cites «Ἅγιοι ἔσεσθε, ὅτι ἐγὼ ἅγιος» and speaks of holiness «ἐν πάσῃ ἀναστροφῇ», not of separation from peoples; Ezra and Nehemiah speak of separation, not of holiness in conduct.
+
+**Decision and reason.** Two concepts, as the list already has them. 1 Peter takes up the general command of holiness, which is U0065 itself, not the particular form of Lev 20:26; the separation from the peoples is one form in which holiness is commanded, and so stands beneath U0065. That 1 Peter's readers are called out of a former life is later disclosure to be recorded with U0065, not a joining of the two.
+
+**Change to the list.** None.
+
+### D01-80. U0061 (within the unit): Leviticus and the return; YHWH's act and the people's
+
+**Question.** Whether U0061 holds two concepts: in Lev 18-20 YHWH's separating Israel from the peoples and the forbidding of their practices; in Ezra and Nehemiah the people's separating themselves, with marriage as its centre.
+
+**Entries and records.** U0061 merges g01-062 (Leviticus), g06.73 (Ezra) and g07.E19 (Nehemiah). Every pair was judged "same idea" by both members; g01 noted that marriage is not named in Lev 18-20; g06 that the merged entry should hold both the divine act and the people's.
+
+**Options and support.**
+1. One concept: Ezra 9:1 charges «לֹא־נִבְדְּלוּ הָעָם ... מֵעַמֵּי הָאֲרָצוֹת כְּתוֹעֲבֹתֵיהֶם», with the verb of Lev 20:24, 26 «הִבְדַּלְתִּי אֶתְכֶם מִן־הָעַמִּים» and the "abominations" of Lev 18:26-30; Ezra 10:11 and Neh 10:29 «וְכָל־הַנִּבְדָּל מֵעַמֵּי הָאֲרָצוֹת אֶל־תּוֹרַת הָאֱלֹהִים» make it the people's answer to the law; Neh 13:3 does it on hearing the law read.
+2. Two: the subject differs (YHWH in Leviticus, the people in the return), and the centre differs (the peoples' practices in Leviticus, mixed marriage in the return, «וְהִתְעָרְבוּ זֶרַע הַקֹּדֶשׁ בְּעַמֵּי הָאֲרָצוֹת», Ezra 9:2).
+
+**Decision and reason.** One concept, not divided. The return takes up the Leviticus separation in its own words, and the people separate themselves because YHWH has separated them; the two sides belong to one idea as command and keeping. Marriage is the occasion in Ezra and Nehemiah, and the occasion is joined to the practices by the text itself (Ezra 9:1 «כְּתוֹעֲבֹתֵיהֶם», 9:12 in the words of Deut 7:3); the concept study records it as the form the separation took in the return.
+
+**Change to the list.** None.
