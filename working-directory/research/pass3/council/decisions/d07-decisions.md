@@ -296,3 +296,143 @@ The order of writing is that of `facts/order-of-writing.json`. Where it matters 
 **Decision and reason.** One concept; the unit is not divided. The two books speak of the one judgement on Jerusalem from its two sides, YHWH's word and the people's confession. Each also holds the other side in its own words: Lamentations measures the judgement by the transgressions, and Ezekiel defends YHWH's rightness against the charge that his way is not right. What the confession holds beyond this, the act of confessing with the fathers' sin, is the matter of U0394 and U0442, decided elsewhere.
 
 **Change to the list.** None. The note brought for the director's judgement is answered: the merge stands.
+
+### 21. U0455 (The good hand of God upon those who seek him, and the work done by God): whether the anger on those who forsake belongs to the concept
+
+**Question.** The members joined g06.11 and g07.E06. g06.11 holds within the concept God's strength and anger on those who forsake him (Ezra 8:22; 10:14). g07.E06 names no anger. Does the anger belong to the one concept?
+
+**Entries and records.** Ezra.concept.9 (g06.11); Neh.concept.5 (g07.E06).
+
+**Options and support.**
+- The anger belongs. Ezra states the hand as a rule with two halves: «יַד־אֱלֹהֵינוּ עַל־כָּל־מְבַקְשָׁיו לְטוֹבָה וְעֻזּוֹ וְאַפּוֹ עַל כָּל־עֹזְבָיו» (8:22). The people then find themselves among those who forsake (9:10) and seek to turn away «חֲרוֹן אַף־אֱלֹהֵינוּ» (10:14). (g06's reading.)
+- The anger is another concept, YHWH's wrath (U0419), and U0455 holds only the good hand. Nehemiah, whose record is joined here, speaks only of «כְּיַד־אֱלֹהַי הַטּוֹבָה עָלָי» (Neh 2:8, 18). (g07's record.)
+
+**Decision and reason.** The anger belongs to the concept; the unit is not divided. Ezra himself defines the idea in 8:22 as one rule with two halves: the hand for good on those who seek, the strength and anger on those who forsake. The second half is not an added theme. It is the reverse of the same hand, and Ezra's later chapters turn on it. That Nehemiah names only the good half does not make a second concept: Nehemiah's wording (2:8) is that of Ezra 7:6 («כְּיַד־יְהוָה אֱלֹהָיו עָלָיו»), with "good" added from Ezra 7:9; 8:18, and he takes up the same idea at its first half. Whether this anger is also a form of YHWH's wrath (U0419) is a relation for the concept studies, as g06.11 notes, and is not decided here.
+
+**Change to the list.** None to the records. The Open disagreement within the unit is closed: the anger on those who forsake (Ezra 8:22; 10:14) belongs to U0455. The description stands as written.
+
+### 22. U0457 (Yahweh's chosen servant and signet) and U0466 (The Branch, my servant)
+
+**Question.** Do Haggai's chosen servant and signet and Zechariah's "my servant the Branch" speak of one concept? g06 kept them apart. The Haggai record judged them one figure; the Zechariah record did not.
+
+**Entries and records.** U0457: Hag.concept.15 (g06.13). U0466: Zech.P3.concept.12 (g06.32).
+
+**Options and support.**
+- One concept. Both are called «עַבְדִּי» in the same reign. Zechariah's servant builds the house (6:12-13 «וּבָנָה אֶת־הֵיכַל יְהוָה»), and Zech 4:9 says «יְדֵי זְרֻבָּבֶל יִסְּדוּ הַבַּיִת הַזֶּה וְיָדָיו תְּבַצַּעְנָה». (The Haggai record's support.)
+- Two concepts. Hag 2:23 «אֶקָּחֲךָ זְרֻבָּבֶל ... עַבְדִּי ... וְשַׂמְתִּיךָ כַּחוֹתָם כִּי־בְךָ בָחַרְתִּי» takes up the signet torn from Coniah's hand (Jer 22:24 «חוֹתָם עַל־יַד יְמִינִי»). The Branch takes its title from Jer 23:5 «וַהֲקִמֹתִי לְדָוִד צֶמַח צַדִּיק». In Zech 3:8 he is still to come («הִנְנִי מֵבִיא»), the text does not name him, and the crown is set on the priest. (The Zechariah record's and g06's support.)
+
+**Decision and reason.** Two concepts. The two passages say different things in different figures, each drawn from a different text of Jeremiah. Haggai's is YHWH's choosing and setting of a named servant of Coniah's line as his signet, the reversal of Jer 22:24. Zechariah's is the coming one, announced to the high priest by the title of Jer 23:5, who will build the temple and rule on his throne with a priest beside him. Whether the two words point to one person is a question of referent, not of concept. The text does not answer it. Zech 4:9 has Zerubbabel's hands founding and finishing the house, and 6:12-13 has the Branch building it, but the Branch is not named, and in 3:8 he is still to come. That question is kept open and stays handed on (Hag.ho.9; H-Zech-10).
+
+**Change to the list.** None. Record a relation between U0457 and U0466 (both "my servant", in the same reign, and the building of the house, Zech 4:9; 6:12-13), with the identity of the referent kept open and handed on.
+
+### 23. U0466 (The Branch, my servant) and U0482 (The king who comes)
+
+**Question.** Are the Branch and the king who comes one concept? The Zechariah record holds that the text does not identify them.
+
+**Entries and records.** U0466: Zech.P3.concept.12 (g06.32). U0482: Zech.P3.concept.19 (g06.62).
+
+**Options and support.**
+- One concept. Both are the coming ruler of Zechariah's book, and both are called righteous with the words of Jer 23:5 («צֶמַח צַדִּיק ... וּמָלַךְ מֶלֶךְ»): Zech 9:9 «הִנֵּה מַלְכֵּךְ יָבוֹא לָךְ צַדִּיק וְנוֹשָׁע הוּא».
+- Two concepts. The Branch is announced to the high priest, builds the temple and sits on his throne with a priest (6:12-13). The king comes to Zion lowly, riding on a donkey, and speaks peace to the nations (9:9-10). Zechariah gives them different titles and does not join them. (The Zechariah record's support.)
+
+**Decision and reason.** Two concepts. Each passage holds its own idea, which the book does not join to the other: the Branch who builds and the king who comes lowly to Zion. The likeness in the word צַדִּיק, which Jer 23:5 also has, is recorded as a relation through Jeremiah. Whether one person is meant is a question of referent, which the text does not decide and which is kept open.
+
+**Change to the list.** None. Record a relation between U0466 and U0482 by Jer 23:5 (צֶמַח צַדִּיק; צַדִּיק, Zech 9:9), with the identity of the referent kept open.
+
+### 24. U0460 (Joy given by YHWH: "YHWH had made them rejoice"): whether the concept is bound to the house
+
+**Question.** The members joined g06.22 and g07.E13 on the clause שִׂמְּחָם. g06.22 places the joy in YHWH's worship at his house. g07.E13 places it at God's saving acts, Luke included. Is the one concept bound to the house?
+
+**Entries and records.** 2Chr.P3.concept.10 and Ezra.concept.16 (g06.22); Neh.concept.13 and Luke.P3.concept.28 (g07.E13).
+
+**Options and support.**
+- Bound to the house. The clause stands at the feasts and the dedication: Ezra 6:22 «וַיַּעֲשׂוּ חַג־מַצּוֹת ... בְּשִׂמְחָה כִּי שִׂמְּחָם יְהוָה», with the work of the house of God; Neh 12:43 at the dedication of the wall; 2 Chr 29:36 at the restored service. (g06's reading.)
+- Not bound to the house. The same clause stands at a victory: 2 Chr 20:27 «לָשׁוּב אֶל־יְרוּשָׁלִַם בְּשִׂמְחָה כִּי־שִׂמְּחָם יְהוָה מֵאוֹיְבֵיהֶם». Neh 8:10-12 gives joy at the understanding of the word, and Luke 2:10 «εὐαγγελίζομαι ὑμῖν χαρὰν μεγάλην ἥτις ἔσται παντὶ τῷ λαῷ» gives it at the news of salvation. (g07's reading.)
+
+**Decision and reason.** One concept, not bound to the house. The text names the ground of the joy in the clause itself: YHWH made them rejoice, and in 2 Chr 20:27 he made them rejoice "over their enemies". The joy is given by God at what he has done. The house and its feasts are where that joy is most often seen in these books, since that is where his acts are celebrated, but the house is the setting, not part of the idea. The description of the unit already says this.
+
+**Change to the list.** None. The Open disagreement within the unit is closed: the concept is not bound to the house, and the relation of g06.22 to the house of YHWH stays as a relation.
+
+### 25. U0460 (Joy given by YHWH) and the joy in trials held in U0561 and U0560
+
+**Question.** g07 kept open whether joy in trials and in sharing Christ's sufferings (Jas 1:2; 1 Pet 1:6, 8; 4:13, within U0561 and U0560) is the same concept as U0460. Is it one concept or two?
+
+**Entries and records.** U0460: as in question 24. U0561: Jas.P3.concept.1 and 1Pet.P3.concept.27 (g07.E71), with the other records listed there. U0560: Luke.P3.concept.17 and 1Pet.P3.concept.5 (g07.E70).
+
+**Options and support.**
+- One concept. Joy in God's people is in every case his gift at his saving work, and 1 Pet 1:8 calls it «χαρᾷ ἀνεκλαλήτῳ καὶ δεδοξασμένῃ», joy in the Christ whom they believe.
+- Two concepts. The joy of U0460 is joy at what God has done, in feasts and at deliverance. The joy of James and 1 Peter stands in testing and suffering, and is commanded in it: Jas 1:2 «Πᾶσαν χαρὰν ἡγήσασθε ... ὅταν πειρασμοῖς περιπέσητε ποικίλοις»; 1 Pet 1:6 «ἐν ᾧ ἀγαλλιᾶσθε, ὀλίγον ἄρτι ... λυπηθέντες ἐν ποικίλοις πειρασμοῖς»; 4:13 «καθὸ κοινωνεῖτε τοῖς τοῦ Χριστοῦ παθήμασιν χαίρετε»; Luke 6:23 «χάρητε ἐν ἐκείνῃ τῇ ἡμέρᾳ». (The James and 1 Peter records.)
+
+**Decision and reason.** Two concepts, which overlap. The joy in trials is an idea the authors develop for itself: joy in the testing of faith because of what the testing produces, and joy in sharing Christ's sufferings because of the glory to be revealed. It is held within the concepts of testing and of the sufferings and the glory, where the records place it. U0460 is joy given at God's saving acts. The two meet where 1 Peter grounds the present joy in the salvation and the Christ believed (1:6-9), which is recorded as an overlap. They are not merged.
+
+**Change to the list.** None to the units. Record a relation of overlap between U0460 and U0561, and between U0460 and U0560, at Jas 1:2; 1 Pet 1:6-8; 4:13; Luke 6:23.
+
+### 26. U0465 (The kingdom of YHWH and his throne, in the hand of David's sons): the covenant part of the 2 Chronicles record
+
+**Question.** g06 kept open the following. The 2 Chronicles record joins the covenant with David to the kingdom in one concept. The 1 Chronicles record has the house of David (g06.31, unit U0025) beneath the kingdom. If the covenant with David is a concept of its own, the covenant part of 2Chr.P3.concept.07 bears on U0025. Is the covenant with David in 2 Chronicles part of this concept, or does it speak of the other?
+
+**Entries and records.** U0465: 1Chr.concept.4 and 2Chr.P3.concept.07 (g06.30). U0025: Ps.P3.CON04, 2Sam.concept.1, 1Kgs.P3.concept.02, 1Chr.concept.5.
+
+**Options and support.**
+- One concept, with the covenant part held here. Chronicles joins the two in one passage: 2 Chr 13:5 «כִּי יְהוָה אֱלֹהֵי יִשְׂרָאֵל נָתַן מַמְלָכָה לְדָוִיד עַל־יִשְׂרָאֵל לְעוֹלָם לוֹ וּלְבָנָיו בְּרִית מֶלַח» and 13:8 «מַמְלֶכֶת יְהוָה בְּיַד בְּנֵי דָוִיד». (The 2 Chronicles record.)
+- The covenant part speaks of U0025. U0025 is the covenant with David, already a concept of its own, recorded from Psalms, 2 Samuel, 1 Kings and 1 Chronicles. The passages of the 2 Chronicles record that name the covenant say what that concept says: 2 Chr 6:16 «שְׁמֹר לְעַבְדְּךָ דָוִיד אָבִי אֵת אֲשֶׁר דִּבַּרְתָּ לּוֹ לֵאמֹר לֹא־יִכָּרֵת לְךָ אִישׁ מִלְּפָנַי יוֹשֵׁב עַל־כִּסֵּא יִשְׂרָאֵל»; 7:18 «כַּאֲשֶׁר כָּרַתִּי לְדָוִיד אָבִיךָ»; 21:7 «לְמַעַן הַבְּרִית אֲשֶׁר כָּרַת לְדָוִיד».
+
+**Decision and reason.** The covenant with David is a concept of its own, U0025. The covenant part of 2Chr.P3.concept.07 (2 Chr 6:14-16; 7:18; 13:5; 21:7) speaks of it. U0465 keeps its own idea: the kingdom and throne are YHWH's and are held by David's sons (1 Chr 17:14 «בְּבֵיתִי וּבְמַלְכוּתִי»; 28:5; 29:23; 2 Chr 13:8). Chronicles itself joins the two ideas at 2 Chr 13:5, 8: YHWH gave the kingdom to David and his sons by a covenant, and it is the kingdom of YHWH in their hand. That joining is recorded as a relation. It does not make one idea of the two. Since the record is one and cannot be divided, it stays in U0465 and is named also in U0025.
+
+**Change to the list.** In U0025, name 2Chr.P3.concept.07 (g06.30) also in Merged records, for its covenant passages (2 Chr 6:14-16; 7:18; 13:5; 21:7), and add 2 Chronicles to its Books. In U0465, record the relation to U0025 at 2 Chr 13:5, 8 as the text's own joining. The Open disagreement within U0465 is closed.
+
+### 27. U0468 (The prophets YHWH sends, and the response to his word by them): the merge of five records
+
+**Question.** g06 brought for the director's judgement the merge of five records. Each analyst compiled a narrower idea: the prophets sent and refused; obedience to the prophet's word; the word that overtakes; the book as YHWH's speech; the prophetic word as the power of the building. Does the merge hold as one concept?
+
+**Entries and records.** 2Chr.P3.concept.08, Hag.concept.8, Zech.P3.concept.4, Mal.concept.24 and Ezra.concept.18 (g06.36).
+
+**Options and support.**
+- One concept. The text joins the records. 2 Chr 36:15-16 «וַיִּשְׁלַח יְהוָה ... בְּיַד מַלְאָכָיו הַשְׁכֵּם וְשָׁלוֹחַ ... וַיִּהְיוּ מַלְעִבִים בְּמַלְאֲכֵי הָאֱלֹהִים וּבוֹזִים דְּבָרָיו» tells the sending and refusal of Zech 7:11-12 «וַיְמָאֲנוּ לְהַקְשִׁיב ... אֶת־הַדְּבָרִים אֲשֶׁר שָׁלַח יְהוָה צְבָאוֹת בְּרוּחוֹ בְּיַד הַנְּבִיאִים הָרִאשֹׁנִים וַיְהִי קֶצֶף גָּדוֹל». 2 Chr 20:20 «הַאֲמִינוּ בִנְבִיאָיו וְהַצְלִיחוּ» states the outcome of hearing as Ezra 6:14 does: «וּמַצְלְחִין בִּנְבוּאַת חַגַּי ... וּזְכַרְיָה». Hag 1:12 «וַיִּשְׁמַע ... בְּקוֹל יְהוָה אֱלֹהֵיהֶם וְעַל־דִּבְרֵי חַגַּי הַנָּבִיא» is the hearing that Ezra 5:1-2 records. Hag 1:1 «בְּיַד־חַגַּי» and Mal 1:1 «בְּיַד מַלְאָכִי» use the same formula. (g06's support.)
+- Several concepts, with the narrower ideas kept beneath this one. (g06's doubt.)
+
+**Decision and reason.** One concept; the merge holds. The five books state one idea: YHWH sends his word by the hand of his prophets, and what follows for the people turns on whether they hear it. The books cite or echo one another's wording, so the joining is the text's own and not the analyst's. Each analyst's narrower emphasis is one side of the same idea: refusal and its wrath, or hearing and its prospering. None is developed apart as an idea with its own content. Zechariah's words that overtake the fathers (Zech 1:6) also touch the fulfilment of YHWH's word (U0117). That is recorded as a relation, and Zech.P3.concept.4 stays here, where its main content lies.
+
+**Change to the list.** None to the records. The note brought for the director's judgement is answered: the merge stands. Record the relation of U0468 to U0117 at Zech 1:6.
+
+### 28. U0468 (The prophets YHWH sends) and U0510 (The messenger sent before YHWH)
+
+**Question.** Malachi's line of messengers (U0510), which includes the prophet of Mal 1:1 and the priest of 2:7, overlaps U0468. g06 kept the messenger sent before YHWH's coming apart. Are they one concept or two?
+
+**Entries and records.** U0468: as in question 27. U0510: Mal.concept.10 (g06.98).
+
+**Options and support.**
+- One concept. Malachi names the prophet by the same formula (Mal 1:1 «בְּיַד מַלְאָכִי»), calls the priest «מַלְאַךְ יְהוָה־צְבָאוֹת» (2:7), and Haggai is «מַלְאַךְ יְהוָה» (Hag 1:13).
+- Two concepts. The messenger of Mal 3:1 is sent ahead of YHWH's own coming, to prepare the way: «הִנְנִי שֹׁלֵחַ מַלְאָכִי וּפִנָּה־דֶרֶךְ לְפָנָי וּפִתְאֹם יָבוֹא אֶל־הֵיכָלוֹ הָאָדוֹן». The sending formula is repeated for Elijah «לִפְנֵי בּוֹא יוֹם יְהוָה הַגָּדוֹל וְהַנּוֹרָא» (3:23). (g06's support.)
+
+**Decision and reason.** Two concepts, which overlap. U0468 is the prophetic word sent, and its hearing or refusal. U0510 is a messenger sent before YHWH's coming to prepare his way, and its centre is that coming. The shared word מַלְאָךְ and Malachi's line of messengers are the overlap and are recorded as such. They do not make the preparing of the way a form of the word by the prophets.
+
+**Change to the list.** None. Record a relation of overlap between U0468 and U0510 at Mal 1:1; 2:7; Hag 1:13.
+
+### 29. U0473 ("Yet once more I will shake the heavens and the earth"): how far the one concept reaches
+
+**Question.** The members joined g06.43 and g08.E131 because Heb 12:26 cites Hag 2:6. g08.E131 holds the kingdom that cannot be shaken received by God's people (Heb 12:28), which g06.43 does not name. g06.43 holds the overthrow of the nations' kingdoms and the coming of their treasure (Hag 2:7, 22), which g08.E131 does not name. How far does the one concept reach?
+
+**Entries and records.** Hag.concept.14 (g06.43); Heb.P3.C.032 (g08.E131).
+
+**Options and support.**
+- The concept reaches both halves. Heb 12:26-27 quotes Hag 2:6 «עוֹד אַחַת מְעַט הִיא וַאֲנִי מַרְעִישׁ אֶת־הַשָּׁמַיִם וְאֶת־הָאָרֶץ» as «Ἔτι ἅπαξ ἐγὼ σείσω οὐ μόνον τὴν γῆν ἀλλὰ καὶ τὸν οὐρανόν». It reads "once more" as «τῶν σαλευομένων μετάθεσιν ... ἵνα μείνῃ τὰ μὴ σαλευόμενα» and concludes «διὸ βασιλείαν ἀσάλευτον παραλαμβάνοντες». Haggai's shaking ends in the overthrow of the kingdoms: «וְהָפַכְתִּי כִּסֵּא מַמְלָכוֹת וְהִשְׁמַדְתִּי חֹזֶק מַמְלְכוֹת הַגּוֹיִם» (2:22), in the Greek «καταστρέψω θρόνους βασιλέων».
+- The concept is only the shaking, and the kingdom received and the overthrow of kingdoms belong to other concepts (U0389, U0474, U0548).
+
+**Decision and reason.** The concept reaches both halves, and the unit is not divided. In both books the shaking is not an event without an end. The text itself gives its end: what is shaken is removed and overthrown, and what cannot be shaken remains. In Haggai, the kingdoms of the nations are overthrown and their treasure comes to the house (2:7, 22). In Hebrews, the made things are removed, and God's people receive a kingdom that cannot be shaken. The removal of what is shaken (Heb 12:27) and the overthrow of the thrones of kingdoms (Hag 2:22) are one outcome of the one shaking. Hebrews' naming of an unshakable kingdom received is its own development of Haggai's word, and it is recorded as later disclosure, apart from what Haggai's hearers could understand. The relations to U0389 and U0548 are decided by others, and nothing here prejudges them.
+
+**Change to the list.** None to the records. The Open disagreement within the unit is closed: U0473 holds the shaking with its end in both books, the overthrow of the kingdoms (Hag 2:7, 22) and the unshakable kingdom received (Heb 12:26-28).
+
+### 30. U0478 (Blessing from this day) and U0282 (The refusal to return), beneath U0116 (Blessing and curse)
+
+**Question.** g06 placed the Haggai records of curse and blessing (g06.56 in U0282, and g06.58 in U0478) beneath g06.55 (U0116) and did not merge them into it, because the Haggai analyst kept them apart. Should they be folded into U0116?
+
+**Entries and records.** U0478: Hag.concept.4 (g06.58). U0282: Amos.P3.concept.13, Zeph.P3.concept.11, Hag.concept.3 (g06.56). U0116: Lev.P3.concept.20, Deut.concept.9, Zech.P3.concept.16, Mal.concept.17.
+
+**Options and support.**
+- Fold them in. Zech 8:9-13 takes up Haggai's turn at the founding of the house: «בְּיוֹם יֻסַּד בֵּית־יְהוָה צְבָאוֹת» (8:9), the vine that gives its fruit (8:12), and «כַּאֲשֶׁר הֱיִיתֶם קְלָלָה בַּגּוֹיִם ... כֵּן אוֹשִׁיעַ אֶתְכֶם וִהְיִיתֶם בְּרָכָה» (8:13). That is the blessing and curse of U0116.
+- Keep them apart, U0478 beneath U0116. Haggai's blessing is promised from a named day, before any harvest shows it: «הַעוֹד הַזֶּרַע בַּמְּגוּרָה ... לֹא נָשָׂא מִן־הַיּוֹם הַזֶּה אֲבָרֵךְ» (Hag 2:19). The curse of futility belongs with the refrain of not returning in a unit of three books (U0282).
+
+**Decision and reason.** Two concepts: U0478 stays a narrower concept beneath U0116, and U0282 is not folded in. Haggai's promise is a particular form of the general idea. It is the turn from curse to blessing, given by YHWH from a stated day and set against the evidence of the harvest. Zechariah's taking-up of it (8:9-13) is the text's own joining, and it confirms the placement beneath U0116. U0282's centre is not the curse as such but YHWH's strokes sent to bring the people back, and their refusal to return. It holds Amos and Zephaniah, which speak of no blessing. Folding it into U0116 would lose that idea. It stays a unit of its own, related to U0116.
+
+**Change to the list.** None. U0478 stays beneath U0116 [recorded]. Record a relation between U0478 and U0282 (the blessing from this day set against the curse of futility, Hag 2:15-19; 1:6-11). The Open disagreement is closed.
