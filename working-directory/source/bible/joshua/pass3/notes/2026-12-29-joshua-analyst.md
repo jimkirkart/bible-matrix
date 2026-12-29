@@ -190,3 +190,11 @@ Learned from Rahlfs (CCAT JoshB) while checking senses:
 ## Step 6: synopses
 
 synopses.jsonl: 158 passages, 22 sections and the book, each Pass 3 version 1 with the Pass 2 wording kept as previous_version. Josh.10.12a is written for 10:12-15 and Josh.10.15a for 10:16-19, the corrected ranges. The book synopsis carries the two fields 'of God' and 'of man'. I wrote the synopses from my own reading and notes; the Pass 2 lines were read only to record them as the earlier version.
+
+## Step 7: corrections and matters handed on
+
+corrections.jsonl: 18 records. Josh.P3.corr.1 moves 10:15 from the head of the cave story to the end of the sun-and-moon episode (10.12a = 10:12-15; 10.15a = 10:16-19). Fourteen Pass 2 claims stopped before the end of their passage (5.2b, 6.1b, 6.15b, 10.28b, 13.1b, 13.15b, 14.6b, 15.1b, 15.20b, 17.14b, 21.9b, 22.21b, 23.14b, 24.2b); each correction adds what the rest of the passage says, with the Hebrew of its turning point. Two speaker fields are corrected (6.1b adds YHWH for 6:2-5; 10.6a adds the men of Gibeon and the narrator). One record notes that every Pass 2 structure in the matrix has a null note, which the Pass 3 structure records supply. The empty far end of Isa.65.8a>L0 is queued on Isaiah, not corrected here.
+
+handed-on.jsonl: 17 records. The commander of 5:13-15 (handed.1) and 21:36-37 (handed.6) are the two the synopses and titles already cite. The others: the reproach of Egypt; the first-person Ketiv of 5:1 and 5:6 and the notice of 19:47; the unsigned date fact; the Rahlfs readings; 15:59a; all the land and the land that remains; the direction of the parallels with Judges and Chronicles; Acts 7:16; Matthew's Rahab; Isa 28:21; Heb 13:5; Jabin of Hazor; Othniel's relation to Caleb; Gen 48:22 and 24:12; seven links from Deuteronomy and Leviticus that point the wrong way.
+
+On the date fact: I verified it (1:1 after Moses' death; 15:63 before 2 Sam 5:6-9; 16:10 before 1 Kgs 9:16) but did not sign, because the brief limits my writing to this folder while the instructions ask the user of a fact to append a signature. Handed on as Josh.P3.handed.4.
