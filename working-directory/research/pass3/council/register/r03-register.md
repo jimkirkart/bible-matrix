@@ -1216,3 +1216,135 @@ Ordered by the earliest book of my set that hands each matter on, in the order o
 - **What would settle it.** The concept study of the kingdom of God, with its timeline.
 - **Related.** R03-101; R03-A06 (2 Pet 1:16-18 and the transfiguration).
 
+## Acts
+
+### R03-139. What Saul's companions heard, and how they stood or fell (Acts 9:7; 22:9; 26:14)
+
+- **Books and records.** Acts Acts.P3.H-01; Acts.9.7a, Acts.22.9a, Acts.26.12a; Acts.P3.struct.08.
+- **Positions.** The three tellings differ: in 9:7 they stood speechless, hearing the voice and seeing no one (ἀκούοντες μὲν τῆς φωνῆς μηδένα δὲ θεωροῦντες); in 22:9 they saw the light and did not hear the voice of the one speaking (τὴν δὲ φωνὴν οὐκ ἤκουσαν τοῦ λαλοῦντός μοι); in 26:14 all fell to the ground. The text does not reconcile them, and the analyst does not. The explanation by the case of ἀκούω (genitive in 9:7, accusative in 22:9) is a grammarians' reading outside the text and is not adopted. The tellings are by different speakers to different hearers.
+- **What would settle it.** A ruling of the concept council on how differing tellings of one event within one book are recorded.
+
+### R03-140. ἀναστήσας Ἰησοῦν (Acts 13:33): raising from the dead, or raising up
+
+- **Books and records.** Acts Acts.P3.H-02; Acts.13.30a; Acts.P3.reading.03; Acts.P3.ws.10.
+- **Positions.** Open. 13:30 and 13:34 speak of raising from the dead, and 13:34 adds ἐκ νεκρῶν as if to mark a second sense; 3:22 and 7:37 use ἀνίστημι of God's raising up a prophet. Both readings fit Ps 2:7 as cited (uses in 2:24, 32; 3:22, 26; 7:37; 13:33, 34; 17:31).
+- **What would settle it.** A study of transitive ἀνίστημι in the Lukan writings and the Septuagint by the word analysts.
+
+### R03-141. The wording and text of Acts 20:28
+
+- **Books and records.** Acts Acts.P3.H-03; Acts.20.28b; Acts.P3.ws.11.
+- **Positions.** The edition reads τοῦ αἵματος τοῦ ἰδίου; "the blood of his own (Son)" is judged possible, but not settled against "his own blood". The variant κυρίου for θεοῦ bears on the same question and is recorded, not decided. ἴδιος is used substantivally of persons in 4:23 and 24:23.
+- **What would settle it.** The textual record of the edition, and a ruling of the concept council on how a disputed text is carried into a concept (R03-A15). **Citation needed:** the papyrus usage of ὁ ἴδιος as a term of endearment (a lexicon such as Moulton-Milligan).
+
+### R03-142. How Acts 15:21 grounds the four abstentions of 15:20
+
+- **Books and records.** Acts Acts.P3.H-04; Acts.15.19a; Acts.P3.reading.08; Acts.P3.struct.14.
+- **Positions.** Open. The γάρ ties the abstentions to Moses being read every sabbath in every city (Μωϋσῆς γὰρ ἐκ γενεῶν ἀρχαίων κατὰ πόλιν τοὺς κηρύσσοντας αὐτὸν ἔχει); whether this means that the Gentiles already know these demands, that Jewish neighbours must not be offended, or that the law is in no danger, the text does not say (15:20-21, 28-29; 21:25). Lev 17-18 as the place of the four things is an outside reading (tier 6), held as illumination only.
+- **What would settle it.** A reading by the concept council of the decree with Lev 17-18.
+
+### R03-143. "Through the Spirit not to go up" (Acts 21:4), "bound in the Spirit" (20:22), and "the will of the Lord be done" (21:14)
+
+- **Books and records.** Acts Acts.P3.H-05; Acts.21.4a; Acts.P3.reading.05; Acts.20.22a; Acts.21.12a.
+- **Positions.** Open. The text says both. The analyst's reading: the Spirit made known what awaited Paul (20:23; 21:11), and the disciples drew from it that he should not go; but 21:4 puts διὰ τοῦ πνεύματος on the telling itself, and the tension is not explained away.
+- **What would settle it.** A study of prophecy and its interpretation in Acts by the concept council.
+
+### R03-144. "None of you will see my face again" (Acts 20:25, 38), and the setting of 2 Timothy against the end of Acts
+
+- **Books and records.** Acts Acts.P3.H-06 (Acts.20.25a; Acts.P3.reading.06; 1 Timothy, 2 Timothy, Philippians, Philemon); 2 Timothy 2Tim.P3.H15 (2Tim.4.19a, 2Tim.4.9b; Acts.20.25a; Acts.28.30a; the 2 Timothy authorship record and audit).
+- **Positions.**
+  1. *Acts:* open. Acts reports Paul's knowing (οἶδα) and does not tell the end. The letters, which the reference places overlapping or after Acts, may imply later travels in the East (1 Tim 1:3; 2 Tim 4:20; Phil 2:24; Phlm 22). No link is made, and no judgement is made whether the expectation was fulfilled.
+  2. *2 Timothy:* not settled within the book. 2 Tim 4:13, 20 imply recent travel through Troas, Corinth and Miletus, which Acts does not narrate after Acts 20. Acts 20:25 reports an expectation, not a statement of what happened. No meaning in 2 Timothy depends on the answer.
+- **What would settle it.** The concept council, with the analysts of the letters to Timothy and Titus, and the council's decision on the setting of those letters. **Citation needed:** Eusebius, *Church History* 2.22, and 1 Clement 5:7, for the tradition of a release (asked by the 2 Timothy authorship audit; not read).
+- **Related.** R03-A05.
+
+### R03-145. Why Stephen sees the Son of Man standing (Acts 7:55-56)
+
+- **Books and records.** Acts Acts.P3.H-08; Acts.7.54a; titles (Son of Man).
+- **Positions.** Open. The text gives no reason why he stands (ἑστῶτα) where Ps 110:1 and Acts 2:34 say "sit" (Luke 22:69). Readings that he stands as witness or advocate, or to receive Stephen, are outside readings and are not made part of the meaning.
+- **What would settle it.** The concept council, on the exaltation of Jesus.
+
+### R03-146. ἐν ὀλίγῳ (Acts 26:28-29)
+
+- **Books and records.** Acts Acts.P3.H-09; Acts.26.27a; Acts.P3.ws.13.
+- **Positions.** "With little (effort or argument)" is judged the better sense, because Paul's answer pairs ἐν ὀλίγῳ with ἐν μεγάλῳ; "in a short time" remains possible. Both are kept in the synopsis.
+- **What would settle it.** The word analysts.
+
+### R03-147. Which visit to Jerusalem in Acts is the visit of Gal 2:1-10
+
+- **Books and records.** Acts Acts.P3.H-10 (Acts.15.1a-Acts.15.30a; Acts.11.27a; Acts.12.25a; the Galatians queue). Outside my set, the same matter: Galatians Gal.P3.H009 (Gal 1:18; 2:1; 4:13; Acts 9:26-30; 11:30; 12:25; 15:1-29; 16:6; 18:23; the reference of facts for Galatians; `authorship/Gal.json`).
+- **Positions.**
+  1. *Acts:* open. The issue and the persons agree best with Acts 15; the count of visits in Gal 1:18-2:1 agrees better with Acts 11:30. No parallel-account link was recorded between Acts 15 and Gal 2 for this reason; the links from Acts to Galatians stand on shared wording only.
+  2. *Galatians:* undecided. The text gives intervals but no place or year; the reference of facts records both positions (Hemer AD 49-50; Lightfoot 52-57), and with it the addressees (north or south Galatia) and τὸ πρότερον in 4:13 (the first of two visits, or "formerly"). The conflicts between Gal 1:22 and Acts 26:20, and between Gal 1:17-19 and Acts 9:26-28, are recorded, not harmonised (Acts.9.26a>L0, Acts.15.1a>L0, Acts.26.19a>L3).
+- **What would settle it.** A council decision on the correlation, with the Galatians and Acts analysts, which would also narrow the date of Galatians in the reference of facts.
+- **Related.** R03-148.
+
+### R03-148. Paul's preaching "throughout all the region of Judea" (Acts 26:20) and "unknown by face to the churches of Judea" (Gal 1:22)
+
+- **Books and records.** Acts Acts.P3.H-11 (Acts.26.19a; Galatians). Galatians Gal.P3.H009 records the same conflict among others (R03-147).
+- **Positions.** Open. The two say different things of different times or audiences; the text does not reconcile them, and neither analyst does (Acts 26:20 πᾶσάν τε τὴν χώραν τῆς Ἰουδαίας; 9:28-29; Gal 1:22).
+- **What would settle it.** The concept council with the Galatians analyst.
+
+### R03-149. Who watched the gates of Damascus: "the Jews" (Acts 9:23-24) or "the ethnarch of Aretas the king" (2 Cor 11:32)
+
+- **Books and records.** Acts Acts.P3.H-12; Acts.9.23a and its link to 2 Cor 11:32-33 (parallel account).
+- **Positions.** The two tell one escape and name different watchers; the text does not reconcile them, and the difference is recorded without harmonising (Acts 9:23-25 παρετηροῦντο δὲ καὶ τὰς πύλας; 2 Cor 11:32-33). The 2 Corinthians analyst holds that this Acts record is a relation of events, not a link (R03-A06).
+- **What would settle it.** The concept council.
+
+### R03-150. Timothy's movements (Acts 17:14-15; 18:5) and 1 Thess 3:1-2
+
+- **Books and records.** Acts Acts.P3.H-13; Acts.17.13a, Acts.18.4a; the 1 Thessalonians queue.
+- **Positions.** Acts does not tell of Timothy coming to Athens; 1 Thessalonians implies that he did, since Paul sent him from Athens to Thessalonica. The accounts can stand together, but Acts does not say so, and no claim is made beyond the two texts (Acts 17:14-16; 18:5; 1 Thess 3:1-6).
+- **What would settle it.** The concept council with the 1 Thessalonians analyst.
+
+### R03-151. ἀπερίτμητοι καρδίαις καὶ τοῖς ὠσίν (Acts 7:51) and Jer 6:10
+
+- **Books and records.** Acts Acts.P3.H-15; Acts.7.51a>L1; the Jeremiah running log.
+- **Positions.** 1. *Acts:* it takes up Jer 6:10 LXX: the pair "uncircumcised" and "ears" is Jeremiah's (ἀπερίτμητα τὰ ὦτα αὐτῶν), with Lev 26:41 and Jer 9:25 for the hearts. The link holds in Acts. 2. *The Jeremiah analyst disagrees* (as reported in the Acts record and the Jeremiah running log; the Jeremiah analyst did not hand the matter on).
+- **What would settle it.** The link families.
+
+### R03-152. "Restore the kingdom to Israel" (Acts 1:6)
+
+- **Books and records.** Acts Acts.P3.H-17; Acts.1.6a; Acts.P3.reading.01.
+- **Positions.** Jesus withholds the time (1:7) and gives the task (1:8); he neither denies nor affirms the restoration. 3:21 (the restoration of all things) and 26:6-7, 28:20 (the hope of Israel) bear on it. Whether he answers it as a true hope with its time withheld, or sets the question aside, is not settled.
+- **What would settle it.** The concept council, on the hope of Israel.
+- **Related.** R03-057; R03-153.
+
+### R03-153. Whether the turn to the nations at Acts 28:25-28 is final for Israel
+
+- **Books and records.** Acts Acts.P3.H-18; Acts.28.25a, Acts.28.28a; Acts.P3.reading.07; Acts.P3.struct.12.
+- **Positions.** The same declaration is made at 13:46 and 18:6, and each time Paul goes again to the synagogue (14:1; 19:8); 28:30 says he welcomed all who came. The ending does not state finality, and the analyst does not read it in.
+- **What would settle it.** The concept council, on Israel and the nations.
+
+### R03-154. James's citation of Amos 9:11-12 after the Greek (Acts 15:16-18)
+
+- **Books and records.** Acts Acts.P3.H-19; Acts.15.15a; Acts.P3.reading.04; its link to Amos 9:11-12.
+- **Positions.** The citation agrees with the LXX in the point that matters to the argument (ὅπως ἂν ἐκζητήσωσιν οἱ κατάλοιποι τῶν ἀνθρώπων τὸν κύριον), where the Hebrew reads "possess the remnant of Edom". The difference is recorded, and the Greek as the form Acts uses; no judgement is made between the forms of Amos.
+- **What would settle it.** The Amos analyst and the link families.
+
+### R03-155. Stephen's citation of Amos 5:25-27 (Acts 7:42-43)
+
+- **Books and records.** Acts Acts.P3.H-20 (Acts.7.42a and its link to Amos 5:25-27). Outside my set, the same passage from the earlier end: Amos H-Amos-09 (Amos.5.25a; Amos.P3.reading.5; Amos.P3.sense.12).
+- **Positions.**
+  1. *Acts:* the citation differs from the LXX: προσκυνεῖν αὐτοῖς is added; "beyond Babylon" stands for "beyond Damascus" (ἐπέκεινα Βαβυλῶνος); the god's name is Ῥαιφάν, marked as a variant. The reason is not stated by the text; "Babylon" answers the exile that came; no further claim is made.
+  2. *Amos:* the Hebrew leaves open whether 5:26 is past (in the wilderness) or future (into exile); Acts reads it as past idolatry in the wilderness, following the Greek. The concept council should not build on either tense for Amos itself.
+- **What would settle it.** The Amos analyst (for the changes), and the Acts analyst's record of how Acts reads it (as Amos asks).
+
+### R03-156. "In the last days" (Acts 2:17) where Joel 3:1 LXX reads μετὰ ταῦτα
+
+- **Books and records.** Acts Acts.P3.H-21; Acts.2.17a; Acts.P3.reading.02.
+- **Positions.** The edition reads ἐν ταῖς ἐσχάταις ἡμέραις; the analyst takes it as Peter's reading of when Joel's word falls (Isa 2:2). Some manuscripts read μετὰ ταῦτα; the question is recorded.
+- **What would settle it.** The textual record of the edition (R03-A15) and the Joel analyst.
+- **Related.** Outside my set, Joel H-Joel-11 asks the scope of כָּל־בָּשָׂר (Joel 3:1) for the first hearers and what Acts 2:17, 39 and 10:45 disclose, a different question on the same citation.
+
+### R03-157. The breaking of bread in the ship (Acts 27:35)
+
+- **Books and records.** Acts Acts.P3.H-22; Acts.27.35a.
+- **Positions.** The words take, give thanks, break are those of Luke 22:19 and 24:30, and the shared wording is recorded. Those present are mostly not believers, and the text says the meal was for their safety (27:34). The analyst does not call it the Lord's Supper (2:42, 46; 20:7, 11; 27:33-36).
+- **What would settle it.** The concept council, on the breaking of bread.
+
+### R03-158. "We have not even heard whether there is a Holy Spirit" (Acts 19:2)
+
+- **Books and records.** Acts Acts.P3.H-24; Acts.19.1a; Acts.P3.ws.22.
+- **Positions.** Open. As disciples of John they would know of the Spirit from the Scriptures and from John's word (Luke 3:16); the phrase may mean that they had not heard that the Spirit had been given (compare John 7:39 οὔπω γὰρ ἦν πνεῦμα). The text does not say which (19:2-6; 18:25).
+- **What would settle it.** The word analysts, on the elliptic εἰ πνεῦμα ἅγιον ἔστιν.
+
