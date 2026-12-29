@@ -36,3 +36,10 @@ Earlier notes read after my own first reading (notes/2026-12-29-joel-analyst.md,
 ## Entries queued by the Amos analyst (Pass 3, 2026-12-29)
 
 1 entry queued on this book in `queue.jsonl` (phase "Pass 3 book reading (Amos)"). Each gives the wording at both ends and the position of the Amos analyst, and leaves the judgement to this book's analyst. They concern places where this book takes up Amos and the matrix lacks the link, or where Amos removed a link that pointed from Amos to this later book. The Amos analyst's records are in `amos/pass3/links.jsonl`.
+
+## Step 4 (2026-12-29, joel-analyst)
+
+- The seven entries queued on Joel (two by the Jonah analyst, three by the Obadiah analyst, one by the Zephaniah analyst, one by the Amos analyst: Amos 1:2, answered by a7) are all taken up in links.jsonl: Joel.4.1a>L4 removed, as the Zephaniah analyst asks, with the link held at Zephaniah's end (Zeph.P3.link.a12); Jonah 4:2 (a1) and 3:9 (a2) added; Joel.3.5a>L0 retyped as explicit citation of Obad 17; Obad 15 (a9) and Obad 17 (a10) added.
+- 24 links hold; 9 parallels are held without direction (Isaiah, Micah, Psalms, Hosea overlap Joel); 9 completed or corrected; 6 removed and kept as observations or expressions; 12 removed for direction; 11 added; 12 observations.
+- Queue entries written on Ezekiel (4), Zechariah (2), Jeremiah (1), Malachi (1), Psalms (1), Revelation (1), Mark (1), Matthew (1). Amos is not queued: its analyst has no links file yet, and the Amos 1:2 and 9:13 relations are now held at Joel's end; the reference of facts makes Amos earlier, so the Amos analyst will find its two links to Joel pointing the wrong way.
+- The dates cited for the later books were checked in facts/order-of-writing.json before writing (Jeremiah 605 BC onward; Malachi 458-430 BC; Hosea 760-686; Isaiah 740-681).
