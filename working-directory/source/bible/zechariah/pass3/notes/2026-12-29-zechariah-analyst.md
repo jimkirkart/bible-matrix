@@ -272,3 +272,8 @@ Later Scripture that I know takes up Zechariah:
 ## Step 6: synopses
 
 - synopses.jsonl (70): one for each of the 52 passages, 16 for the sections (S15 now runs 12:1-13:9), one for the book, and one sentence for the book read in the light of the whole. Each record keeps the earlier version in previous_version. Each synopsis names only concepts the text shows.
+
+## Step 7: corrections and matters handed on
+
+- corrections.jsonl (14): speakers (3.6a, 4.8a, 5.1a, 5.5b); the singular «וְיָדַעְתָּ» at 4:9; who is valued at 11:13; «אֵלַי» at 12:10; «עֲמִיתִי» at 13:7; the chapter 13 summary; the empty Pass 2 inclusio notes; the range of S15; the target verses of five links; the kinds of four links; the book's "renewed covenant".
+- handed-on.jsonl (15), H-Zech-01 to H-Zech-15. H-Zech-01 records the verification of the facts entry. I did not sign it in the facts file.
