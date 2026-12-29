@@ -1,7 +1,8 @@
 /* The timeline, inside the text at every level of the reading view, as the links are (trial).
 
-   A button in the reading bar shows and hides it. It is drawn in the empty margin beside the text, so the text never moves:
-   the line of years draws itself downward and the ties grow out of it to the rows, and hiding it plays the same backwards.
+   It is expanded and minimized at its own head, beside the title of the text, where the line begins; the head stays in view
+   with the line. It is drawn in the empty margin, so the text never moves: the line of years draws itself downward out of the
+   head and the ties grow out of it to the rows, and minimizing it draws everything back up into the head.
    The choice is kept for the next visit; the timeline begins hidden.
 
    One line of years stands at the left edge of the page and stays in view. It holds the years of whatever is open: the whole
@@ -48,8 +49,11 @@ function toggle(){
  const a=amt,z=+on,t0=performance.now(),D=calm()?0:700*Math.abs(z-a);if(!D){amt=z;paint();return}
  const step=t=>{const x=Math.min(1,Math.max(0,(t-t0)/D));amt=a+(z-a)*(x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2);paint();if(x<1)run=requestAnimationFrame(step)};run=requestAnimationFrame(step)}
 function label(){
- if(!btn){const v=document.getElementById('vbar'),bar=document.getElementById('rdbar');if(!bar)return;btn=document.createElement('button');btn.type='button';btn.id='tbtn';btn.innerHTML='<span><i>Show</i><i>Hide</i></span> timeline';btn.onclick=toggle;if(v)v.after(btn);else bar.append(btn)}
- btn.hidden=!goal;btn.classList.toggle('on',on);btn.setAttribute('aria-label',on?'Hide timeline':'Show timeline')}
+ if(!btn){btn=document.createElement('button');btn.type='button';btn.id='thead';btn.innerHTML='<span>Timeline</span><svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1.5 1.5L6 6L10.5 1.5"/></svg>';btn.onclick=toggle;
+  // pointing at the head is not pointing at the title behind it
+  btn.addEventListener('pointermove',e=>{e.stopPropagation();if(hot>=0){hot=-1;soon()}});
+  document.getElementById('main').before(btn)}
+ btn.hidden=!goal;btn.classList.toggle('on',on);btn.setAttribute('aria-expanded',on);btn.title=on?'Minimize the timeline':'Expand the timeline'}
 function collect(){
  const main=document.getElementById('main');rows=[];hot=-1;const h2=main.querySelector(':scope>h2');
  if(!cur||cur.t==='cmp'||!h2){goal=null;return}
@@ -60,7 +64,7 @@ function collect(){
 }
 // the line moves from the years it showed to the years of what was opened, in the same moment as the text
 function travel(){
- cancelAnimationFrame(anim);label();{const t=document.getElementById('trail');if(t)t.scrollLeft=t.scrollWidth}if(!goal){view=null;paint();return}
+ cancelAnimationFrame(anim);label();if(!goal){view=null;paint();return}
  if(!view||!amt||calm()){view=goal.slice();paint();return}
  const from=view.slice(),to=goal.slice(),t0=performance.now(),D=650;
  const step=t=>{const x=Math.min(1,Math.max(0,(t-t0)/D)),k=x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;view=[from[0]+(to[0]-from[0])*k,from[1]+(to[1]-from[1])*k];paint();if(x<1)anim=requestAnimationFrame(step)};anim=requestAnimationFrame(step)
@@ -69,11 +73,15 @@ function travel(){
 function beside(el,w,right){const g=document.createRange();g.selectNodeContents(el);const q=[...g.getClientRects()],e=Math.max(...q.map(z=>z.right)),gap=PH()?8:16;return new Set(q.map(z=>Math.round(z.top))).size===1&&e+gap+w<=right?{x:e+gap,y:q[0].top+q[0].height/2+2}:null}
 function paint(){
  if(!svg){const d=document.createElement('div');d.id='tline';d.setAttribute('aria-hidden','true');d.innerHTML='<svg></svg>';document.body.append(d);svg=d.firstChild;chip=document.createElement('div');chip.id='tchip';document.body.append(chip)}
- if(!view||!rows.length||!amt){svg.innerHTML='';chip.className='';return}
+ if(!view||!rows.length){svg.innerHTML='';chip.className='';return}
  const main=document.getElementById('main'),M=main.getBoundingClientRect(),ph=PH(),bar=document.getElementById('rdbar'),vh=document.querySelector('.vhead');
  let lim=bar?bar.getBoundingClientRect().bottom:0;if(vh){const r=vh.getBoundingClientRect();if(r.top<=lim+2)lim=Math.max(lim,r.bottom)}
- const G=parseFloat(getComputedStyle(main).paddingLeft)||0,tight=G<100,top=Math.max(lim,M.top)+12,foot=innerHeight-(ph?70:18),x=ph?M.left-3:tight?M.left-4:M.left+28,Y=y=>top+(foot-top)*(y-view[0])/(view[1]-view[0]);
- let g=`<path class="ln" d="M${x} ${top-6}V${top-6+(foot-top+12)*amt}"/>`;
+ const G=parseFloat(getComputedStyle(main).paddingLeft)||0,tight=innerWidth<1280,head=Math.max(lim,M.top)+(ph?8:6),foot=innerHeight-(ph?70:18),x=ph?M.left-3:tight?M.left-4:M.left+28,top=head+btn.offsetHeight+8,Y=y=>top+(foot-top)*(y-view[0])/(view[1]-view[0]);
+ btn.style.transform=`translate(${Math.round(ph?0:tight?x-btn.offsetWidth+4:x-btn.offsetWidth/2)}px,${Math.round(head)}px)`;
+ // an open list of links lies over the line, and so over its head
+ {const h=btn.getBoundingClientRect();btn.classList.toggle('under',[...document.querySelectorAll('#lkg .lkframe')].some(f=>{const q=f.getBoundingClientRect();return q.left<h.right&&q.right>h.left&&q.top<h.bottom&&q.bottom>h.top}))}
+ if(!amt){svg.innerHTML='';chip.className='';return}
+ let g=`<path class="ln" d="M${x} ${top-8}V${top-8+(foot-top+14)*amt}"/>`;
  const reach=top+(foot-top)*amt,grow=Math.max(0,Math.min(1,amt*1.6-.6)),dash=amt<1?` pathLength="1" stroke-dasharray="${grow.toFixed(3)} 2"`:'';
  // where the names of a row's links reach the line, the years there give way
  const names=ph||tight?[]:[...document.querySelectorAll('#lkg .lkn text')].map(e=>e.getBoundingClientRect()).filter(q=>q.left<x+4&&q.width);

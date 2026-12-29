@@ -10,8 +10,11 @@
 #tchip{position:fixed;left:0;top:0;z-index:3;display:flex;gap:12px;padding:1px 8px;background:#fff;border:1px solid #c3c9dc;border-radius:10px;font-size:13px;line-height:18px;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .15s}
 #tchip.on{opacity:1}#tchip b{font-weight:600;color:var(--c)}
 @media (max-width:760px){#tline .ty{font-size:8.5px}#tchip.two{flex-direction:column;gap:0}#tline .sp{stroke-width:3.4}#tchip{font-size:12px;line-height:16px;gap:8px;padding:0 6px}}
-/* the button: both words hold their place, so nothing beside it moves when one gives way to the other */
-#tbtn{flex:none;font:600 14px/20px 'Source Sans 3',sans-serif;padding:7px 12px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--acc);cursor:pointer;white-space:nowrap}
-#tbtn[hidden]{display:none}#tbtn:hover{background:#eef0f6}
-#tbtn span{display:inline-grid;justify-items:end}#tbtn i{grid-area:1/1;font-style:normal;transition:opacity .3s}#tbtn i:last-child,#tbtn.on i:first-child{opacity:0}#tbtn.on i:last-child{opacity:1}
-@media (max-width:760px){#tbtn{font-size:13px;line-height:15px;width:66px;padding:0 4px;min-height:40px;white-space:normal}#tbtn span{display:grid;justify-items:center}}
+/* the head of the line, which expands and minimizes it */
+#thead{position:fixed;left:0;top:0;z-index:2;display:flex;flex-direction:column;align-items:center;gap:3px;padding:3px 6px 5px;border:1px solid #c3c9dc;border-radius:8px;background:#fff;color:var(--acc);font:600 12px/15px 'Source Sans 3',sans-serif;cursor:pointer;touch-action:manipulation}
+#thead{transition:opacity .2s}#thead.under{opacity:0;pointer-events:none}#thead[hidden]{display:none}#thead:hover{background:#eef0f6}
+#thead svg{width:12px;height:8px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .5s}#thead.on svg{transform:rotate(180deg)}
+/* in a narrow margin the word stands upright; the area that can be pressed is wider than what is drawn */
+@media (max-width:1279px){#thead{padding:7px 2px;gap:5px}#thead span{writing-mode:vertical-rl;transform:rotate(180deg)}#thead svg{width:10px}#thead::after{content:'';position:absolute;inset:-6px -8px}}
+@media (max-width:760px){#thead{border-left:0;border-radius:0 6px 6px 0;padding:6px 0;width:12px;font-size:11px;line-height:11px}#thead svg{width:9px}#thead::after{inset:-6px -12px -6px 0}}
+@media (prefers-reduced-motion:reduce){#thead svg{transition:none}}
