@@ -1,0 +1,599 @@
+# The list of concepts: entries of writer w07 (units U0426 to U0528)
+
+Pass 3 concept council, last stage: writing the one list (brief `instructions/pass3/BRIEF-concept-council.md`). Writer w07, 2026-12-29.
+
+- **Units.** Each entry below is one unit of `/home/user/scratch/council-joint/units.json`: one first-stage entry, or a group of first-stage entries whose two members both judged them "same idea". The entries are written in the order of the batch file `batch-w07.json`; the ordering of the whole list under its broad concepts is made when the writers' parts are joined.
+- **References.** A unit is named by its identifier and, in brackets, the name of its first first-stage entry. A first-stage entry is named by its member's identifier (for example G05-063, g06.63, g07.E08, g08.E67, g09 29.1, g11.074).
+- **Belongs to and Contains** give the agreed relations between units, and every relation that a first-stage entry of the unit records, mapped to its unit. Where a relation is agreed, or recorded, for only one entry of the unit, the field says so.
+- **Books** are in the order of writing of the reference of facts.
+- **Merged records** give each book analyst's record identifier, with the first-stage entry in brackets.
+- **Open disagreements** give every open disagreement of the first-stage entries, and every disagreement between members that touches the unit, with each member's view and the wording it cites. No disagreement is decided here.
+- **Transliteration** follows the first-stage entry it is drawn from; the members used different schemes.
+
+---
+
+### U0426. The kingdom torn from the king and given to his servant
+
+1. **Name.** The kingdom torn from the king and given to his servant.
+2. **Description.** YHWH tears the kingdom from Solomon's hand for his sin and gives ten tribes to Jeroboam his servant, as Ahijah's torn garment shows and as 1 Kings says came about "from YHWH" ("Behold, I am tearing the kingdom from the hand of Solomon, and I will give you ten tribes", 1 Kgs 11:31).
+3. **Original terms.** qaroa` eqra` et-hammamlakhah me`alekha, "I will surely tear the kingdom from you" (1 Kgs 11:11); untattiha le`avdekha, "and give it to your servant"; qera`im, "pieces"; va'eqra` et-hammamlakhah mibbet david, "I tore the kingdom from the house of David" (1 Kgs 14:8).
+4. **Includes and excludes.** Includes: the sentence on Solomon, Ahijah's torn garment, and the division of the kingdom brought about "from YHWH" (1 Kgs 11:11-13, 29-39; 12:15, 24; 14:8). Excludes: the one tribe left for David's sake (G05-060, unit U0425). The first-stage entry records it as related to G05-036 (U0117, the word of YHWH watched over and fulfilled), by 1 Kgs 12:15 lema`an haqim et-devaro.
+5. **Belongs to.** U0025 (g01-026. The covenant with David: oath, seed and throne for ever), as G05-061 records it under G05-056.
+6. **Contains.** None.
+7. **Books.** 1 Kings.
+8. **Merged records.** 1Kgs.P3.concept.12 (G05-061).
+9. **Open disagreements.** None.
+
+### U0427. David the measure of the kings: "as David his father"
+
+1. **Name.** David the measure of the kings: "as David his father" (kedavid aviv).
+2. **Description.** The kings are judged by whether they walked as David walked, who did what was right in the eyes of YHWH and did not turn aside from anything he commanded him all his days, "except in the matter of Uriah the Hittite" (1 Kgs 15:5).
+3. **Original terms.** ka'asher halakh david avikha, "as David your father walked" (1 Kgs 3:14; 9:4); kedavid aviv, "like David his father" (1 Kgs 11:4, 6; 15:11); vayya`as hayyashar be`ene YHWH, "he did what was right in the eyes of YHWH"; vayya`as hara` be`ene YHWH, "he did what was evil in the eyes of YHWH"; raq bidvar uriyyah hahitti, "except in the matter of Uriah the Hittite".
+4. **Includes and excludes.** Includes: the measure by which the kings of Judah, and Jeroboam as offered the same, are judged (1 Kgs 11:38; 14:8; 15:3, 11; 22:43), and the exception named for David himself. Excludes: the sin of Jeroboam (G05-008, unit U0400), the opposite measure for the kings of Israel.
+5. **Belongs to.** U0025 (g01-026. The covenant with David: oath, seed and throne for ever), as G05-062 records it under G05-056.
+6. **Contains.** None.
+7. **Books.** 1 Kings.
+8. **Merged records.** 1Kgs.P3.concept.16 (G05-062).
+9. **Open disagreements.** None.
+
+### U0428. The shepherd and the flock: the shepherds who fail, and the shepherd YHWH gives
+
+1. **Name.** The shepherd (ro`eh) and the flock (tso'n): the shepherds who fail the flock, and the shepherd YHWH gives.
+2. **Description.** YHWH's people are his flock, and its rulers are shepherds who fail it, scatter it and are judged, while YHWH visits and gathers his flock and gives it the shepherd or shepherds he raises over it (Jer 23:1-4; Ezek 34:11-16; Zech 10:2-3; 11:4-17; 13:7).
+3. **Original terms.** ro`eh / haro`im, "shepherd", "the shepherds"; hoy ro`im me'abbedim umefitsim, "woe to the shepherds who destroy and scatter" (Jer 23:1); ro`im kelibbi, "shepherds after my heart" (Jer 3:15); tso'n ovedot, "lost sheep" (Jer 50:6); ani er`eh tso'ni, "I myself will shepherd my sheep" (Ezek 34:15); uviqqashti et-tso'ni, "I will search for my sheep" (Ezek 34:11); ushmaro kero`eh `edro, "he will keep him as a shepherd his flock" (Jer 31:10); כְּצֹאן עַמּוֹ, kᵉṣōʾn ʿammô, "as the flock of his people" (Zech 9:16); כִּי־אֵין רֹעֶה, kî-ʾên rōʿeh, "for there is no shepherd" (Zech 10:2); צֹאן הַהֲרֵגָה, ṣōʾn hahărēḡâ, "the flock of slaughter" (Zech 11:4); שְׁלֹשִׁים כָּסֶף, šᵉlōšîm kāsep, "thirty (pieces of) silver" (Zech 11:12); רֹעִי הָאֱלִיל, rōʿî hāʾĕlîl, "the worthless shepherd" (Zech 11:17); עַל־רֹעִי וְעַל־גֶּבֶר עֲמִיתִי, ʿal-rōʿî wᵉʿal-geḇer ʿămîṯî, "against my shepherd and against the man who is my fellow" (Zech 13:7).
+4. **Includes and excludes.** Includes: the rulers as shepherds who scatter the flock and are judged (Jer 2:8; 10:21; 23:1-2; 25:34-36; Zech 10:3), with Ezek 34:1-10 as the setting of the Ezekiel passage; the shepherds YHWH gives (Jer 3:15; 23:4); YHWH as the shepherd who gathers, seeks and feeds his flock (Jer 31:10; Ezek 34:11-16; Zech 9:16; 10:3); the flock without a shepherd (Zech 10:2); the shepherd YHWH appoints, rejected and valued at thirty silver (Zech 11:4-14); the worthless shepherd (Zech 11:15-17); and YHWH's shepherd struck (Zech 13:7). Excludes: literal shepherding (g06.63); "my servant David" as the one shepherd (G05-057, unit U0096), which G05-063 records as related and writes there. The two entries differ in what they hold of the shepherd YHWH gives: see Open disagreements.
+5. **Belongs to.** None (neither entry records a broader concept).
+6. **Contains.** Agreed: U0189 (g02.E090. The king as shepherd and leader of YHWH's people), agreed between G05-063 and g02.E090 only (g06 and g02 judged g06.63 and g02.E090 related but distinct); U0329 (g04.16. Sheep scattered on the mountains with no one to gather them), agreed for both entries; U0615 (g08.E29. Shepherds who feed themselves), agreed between G05-063 and g08.E29 (for g06.63 see Open disagreements).
+7. **Books.** Jeremiah, Ezekiel, Zechariah.
+8. **Merged records.** Jer.P3.concept.18 (G05-063); Ezek.concept.22 (G05-063); Zech.P3.concept.21 (g06.63).
+9. **Open disagreements.**
+   - Within the unit (writer's reading): G05-063 writes the one shepherd "my servant David" (Ezek 34:23) apart, in G05-057; g06.63 holds within itself the shepherd YHWH gives who is rejected, and YHWH's shepherd, "the man who is my fellow", who is struck (Zech 11:4-14; 13:7). The members judged the entries one idea; whether the one concept holds the shepherd YHWH gives, or only the failing shepherds and YHWH's own shepherding, is left open.
+   - Handed on by the Zechariah analyst (g06.63): whether the shepherd struck in Zech 13:7 is the good shepherd of 11:4-14 or the worthless one of 11:15-17 (H-Zech-08); and Matthew's attribution of Zech 11:12-13 to Jeremiah (H-Zech-06).
+   - With U0103 (g01-104. YHWH the shepherd of his people), for G05-063: g05 judged own broader (Ezek 34:15 אֲנִי אֶרְעֶה צֹאנִי; Jer 31:10; g01-104 is YHWH the shepherd and excludes "shepherd used of human rulers alone", while G05-063 also holds the false shepherds judged; doubt: the YHWH-shepherd half is one idea in both). g01 judged same idea (both are YHWH as the shepherd of his flock who shepherds through the leader he gives: Ezek 34:11-15, 23 וַהֲקִמֹתִי עֲלֵיהֶם רֹעֶה אֶחָד; Ps 23:1; 80:2; 78:70-72; doubt: G05-063 is centred on the false shepherds, g01-104 has none).
+   - With U0103, for g06.63: g06 judged own broader (Zech 9:16 ketso'n ʿammo and 10:2-3 ki-faqad YHWH ... 'et-ʿedro belong to g01-104; g06.63 adds the failing human shepherds, which g01-104 excludes; doubt: g01-104 includes human shepherds through whom YHWH shepherds). g01 judged same idea (YHWH's people his flock, which he visits and shepherds when its shepherds fail: Zech 10:2-3 כִּי־פָקַד יְהוָה צְבָאוֹת אֶת־עֶדְרוֹ; Ps 80:2; 95:7; 100:3; doubt: g06.63 is centred on the failing and struck shepherds).
+   - With U0588 (g07.E104. The shepherd and overseer of souls), for G05-063 and g07.E104: g05 judged own broader (Ezek 34:11, 16 אֶת־הָאֹבֶדֶת אֲבַקֵּשׁ; 1 Pet 2:25 ἐπεστράφητε νῦν ἐπὶ τὸν ποιμένα καὶ ἐπίσκοπον τῶν ψυχῶν ὑμῶν; elders under the chief shepherd, 5:2-4; doubt: Peter names Christ the shepherd, G05-063 names YHWH). g07 judged same idea (Jer 23:4 and Ezek 34:11 are YHWH the shepherd who seeks the strayed flock and the shepherds he gives; 1 Pet 2:25 joins Isa 53:6 to this; doubt: in Ezek 34 the shepherd is YHWH and his servant David, 1 Peter gives the title to Christ).
+   - With U0588, for G05-063 and g11.027 (The shepherd and the sheep): g05 judged related but distinct (the scattered gathered is common, Ezek 34:16; Jer 23:3; John 10:11, 16 μία ποίμνη, εἷς ποιμήν; Mark 6:34; but g11.027 returns to the shepherd who lays down his life and the struck shepherd, Mark 14:27; doubt: John 10:16 stands nearer Ezek 34:23, in G05-057). g11 judged same idea (the same figure of false shepherds, the true shepherd, scattering and gathering: Jer 23:1-4; Ezek 34:11-16; John 10:11-16; Mark 6:34; doubt: g11.027's shepherd is Jesus, not YHWH, though John 10:28-30 joins the two).
+   - With U0588, for g06.63 and g11.027: g06 judged related but distinct (Mark 14:27 γέγραπται· πατάξω τὸν ποιμένα, quoting Zech 13:7 הַךְ אֶת־הָרֹעֶה וּתְפוּצֶיןָ הַצֹּאן, and Mark 6:34 as Zech 10:2; but g11.027 is Jesus the good shepherd, g06.63 the Zechariah line of failing, rejected and struck shepherds; the quotation joins one verse, not the two concepts). g11 judged same idea (Mark takes up the same line of the struck shepherd and the scattered flock, Mark 14:27; 6:34 μὴ ἔχοντα ποιμένα; no material doubt).
+   - With U0615 (g08.E29. Shepherds who feed themselves), for g06.63: g06 judged own broader (Jude 12 ἀφόβως ἑαυτοὺς ποιμαίνοντες after Ezek 34:2, 8; Zech 11:16 uvesar haberi'ah yo'khal stands within g06.63's failing shepherds; doubt: neither Jude nor g08.E29 names Zechariah, the shared ground is Ezek 34). g08 judged related but distinct (failed shepherds in both, Zech 11:5 וְרֹעֵיהֶם לֹא יַחְמוֹל עֲלֵיהֶן; but g06.63 is the whole shepherd-flock relation).
+
+### U0429. Life and death in YHWH's hand: he sustains his servant and gives life
+
+1. **Name.** Life and death in YHWH's hand: "to kill and to make alive" (lehamit ulehahayot).
+2. **Description.** YHWH alone kills and makes alive: he feeds and keeps his servants alive, raises the dead and decrees death or adds life, as the king of Israel confesses, "Am I God, to kill and to make alive?" (2 Kgs 5:7).
+3. **Original terms.** lehamit ulehahayot, "to kill and to make alive" (2 Kgs 5:7); vayhi, "and he lived" (2 Kgs 4:35; 13:21); hineni rofe' lakh, "behold, I am healing you" (2 Kgs 20:5); tsivviti ... lekhalkelkha, "I have commanded ... to sustain you" (1 Kgs 17:4, 9); kad haqqemah lo tikhlah, "the jar of flour shall not be spent" (1 Kgs 17:14, 16); tashov na nefesh-hayyeled hazzeh `al-qirbo, "let this child's life return into him" (1 Kgs 17:21); re'i hai benekh, "see, your son lives" (1 Kgs 17:23); qum ekhol, "arise, eat" (1 Kgs 19:5).
+4. **Includes and excludes.** Includes: YHWH's feeding of Elijah by ravens, the widow and the angel (1 Kgs 17:2-16; 19:5-8); the hiding of the prophets (1 Kgs 18:4); the raising of the widow's son and the Shunammite's son, and the dead man who touched Elisha's bones (1 Kgs 17:17-24; 2 Kgs 4:32-37; 13:21); death decreed (2 Kgs 1:16) and life added (2 Kgs 20:5-6); the king's confession that only God kills and makes alive (2 Kgs 5:7). Excludes: deliverance from enemies (G05-104, unit U0449).
+5. **Belongs to.** U0125 (g02.E001. YHWH is one: YHWH is God, and there is none beside him), as G05-068 records it under G05-064 (2 Kgs 5:7 ha'elohim ani: only God does this).
+6. **Contains.** U0312 (g03 62.1. raised up on the third day), as G05-068 records G05-053, the dead made alive in the valley of dry bones, which g05 wrote under G05-051.
+7. **Books.** 1 Kings, 2 Kings.
+8. **Merged records.** 1Kgs.P3.concept.30 (G05-068); 2Kgs.P3.concept.03 (G05-068).
+9. **Open disagreements.** None.
+
+### U0430. Living waters going out from YHWH's house and from Jerusalem
+
+1. **Name.** The river of life from the sanctuary: "living waters will go out from Jerusalem" (yēṣᵉʾû mayim-ḥayyîm mîrûšālaim).
+2. **Description.** Water goes out from YHWH's house, or from Jerusalem on that day, and gives life where it flows: in Ezekiel a river from under the threshold of the house that heals the sea and feeds trees whose leaves heal (Ezek 47:1-12), and in Zechariah living waters going out to both seas, summer and winter (Zech 14:8).
+3. **Original terms.** vehinneh-mayim yots'im mittahat miftan habbayit, "and behold, water was coming out from under the threshold of the house" (Ezek 47:1); kol asher-yavo shammah hannahal yihyeh, "everything will live where the river goes"; veyerape'u, "and they will be healed" (Ezek 47:8-9); vehayah piryo lema'akhal ve`alehu litrufah, "its fruit for food and its leaf for healing" (Ezek 47:12); וְהָיָה בַּיּוֹם הַהוּא יֵצְאוּ מַיִם־חַיִּים מִירוּשָׁלִַם, wᵉhāyâ bayyôm hahûʾ yēṣᵉʾû mayim-ḥayyîm mîrûšālaim, "and on that day living waters will go out from Jerusalem" (Zech 14:8).
+4. **Includes and excludes.** Includes: the water from the house that deepens into a river, heals the Dead Sea and feeds trees with fruit every month (Ezek 47:1-12); the living waters from Jerusalem to both seas (Zech 14:8), which g06.63 reads as taken from Ezek 47:1 and Joel 4:18 and notes as taken up in John 7:38 and Rev 22:1 by those books' analysts. Excludes: the "fountain of living waters" of Jer 2:13 (G05-004, unit U0077), a related picture of YHWH himself, not of water from his house; the fountain for sin of Zech 13:1, a separate image. G05-073 records it as related to G05-099 (U0446, Eden, the garden of God); the Zechariah record relates it to the day of YHWH.
+5. **Belongs to.** U0039 (g01-040. YHWH dwelling in the midst of his people), as G05-073 records it under G05-072. g06.74 records no broader concept.
+6. **Contains.** None.
+7. **Books.** Ezekiel, Zechariah.
+8. **Merged records.** Ezek.concept.40 (G05-073); Zech.P3.concept.27 (g06.74).
+9. **Open disagreements.**
+   - g06.74 notes that the Zechariah waters are stated once in the book and may be better recorded as an image than as a concept; g06 kept it as an entry because other Scripture takes up the idea.
+   - With U0273 (g03 29. Zion holy, YHWH's holy mountain), for G05-073 and g04.44.3 (Zion holy, and the land made abundant from YHWH's house): g05 judged same idea (Ezek 47:1, 12 כִּי מֵימָיו מִן־הַמִּקְדָּשׁ הֵמָּה יוֹצְאִים; Joel 4:18 וּמַעְיָן מִבֵּית יְהוָה יֵצֵא וְהִשְׁקָה אֶת־נַחַל הַשִּׁטִּים: a spring going out from YHWH's house that waters the land; doubt: g04.44.3 is wider, Zion holy and closed to strangers). g04 judged related but distinct (water going out from YHWH's house in both, but G05-073 is the river of life that heals, and g04.44.3 is Zion holy with the spring as one part; for the spring alone the two are one idea).
+   - With U0273, for g06.74 and g04.44.3: g06 judged own narrower (Joel 4:18 umaʿyan mibbeyt YHWH yetse' ... bayyom hahu' and Zech 14:8 bayyom hahu' yets'u mayim-hayyim mirushalayim are the same waters from YHWH's place on that day, one part of g04.44.3; doubt: g04.44.3's centre is Zion's holiness, and the waters of Joel, Ezekiel and Zechariah might be set together apart from it). g04 judged related but distinct (the waters are one part of g04.44.3, as with G05-073).
+
+### U0431. The sanctuary rejected and profaned; the appointed feasts ended
+
+1. **Name.** The sanctuary rejected and profaned; the appointed feasts (mo`ed) ended.
+2. **Description.** The Lord has rejected his altar and spurned his sanctuary, given the walls of Zion to the enemy, who shout in the house of YHWH as on a day of appointed feast, so that feast and sabbath are forgotten in Zion (Lam 2:6-7).
+3. **Original terms.** miqdash, "sanctuary"; bet YHWH, "the house of YHWH"; mizbeah, "altar"; hadom raglav, "his footstool" (Lam 2:1); sukko, "his booth" (Lam 2:6); mo`ed, "appointed feast"; shabbat, "sabbath" (Lam 2:6); ni'er, "spurned".
+4. **Includes and excludes.** Includes: YHWH's rejection of his altar, footstool and booth (Lam 2:1, 6-7); the nations entering the sanctuary (Lam 1:10); the feasts and sabbath forgotten (Lam 1:4; 2:6); priest and prophet slain in the sanctuary (Lam 2:20); Mount Zion desolate (Lam 5:18). Excludes: the sanctuary defiled by Israel's own abominations (G05-096, unit U0444), a related idea: there the people defile, here YHWH rejects.
+5. **Belongs to.** U0040 (g01-041. Zion, the place YHWH chose for his dwelling), as G05-074 records it under G05-070.
+6. **Contains.** None.
+7. **Books.** Lamentations.
+8. **Merged records.** Lam.P3.CON16 (G05-074).
+9. **Open disagreements.** None.
+
+### U0432. "Hear in heaven and forgive": prayer toward this place
+
+1. **Name.** "Hear in heaven and forgive" (veshama`ta hashshamayim vesalahta): prayer toward this place.
+2. **Description.** Solomon asks that when YHWH's servant and his people pray toward the house, YHWH hear in heaven, his dwelling place, and when he hears, forgive, and YHWH answers that he has heard the prayer (1 Kgs 8:30; 9:3).
+3. **Original terms.** veshama`ta hashshamayim vesalahta, "hear in heaven and forgive"; vehitpalelu elekha derekh, "and they pray to you toward" (1 Kgs 8:44, 48); veshavu elekha vehodu et-shemekha, "and they turn to you and confess your name" (1 Kgs 8:33, 35); shama`ti et-tefillatekha, "I have heard your prayer" (1 Kgs 9:3).
+4. **Includes and excludes.** Includes: the seven petitions of Solomon's prayer, for sin, defeat, drought, plague, the foreigner, war and captivity (1 Kgs 8:31-53), and YHWH's answer (9:3). Excludes: intercession forbidden (G05-033, unit U0045); forgiveness in the new covenant (G05-020, unit U0408). G05-075 records it as related to G05-001 (U0161, turning), by 1 Kgs 8:33, 35, 47-48.
+5. **Belongs to.** U0040 (g01-041. Zion, the place YHWH chose for his dwelling), as G05-075 records it under G05-070. Agreed: U0520 (g07.E08. Prayer to God who hears and gives), judged broader by g07 and narrower by g05 (Neh 1:6, 11 and 9:27-28 take up Solomon's prayer, 1 Kgs 8:29, 52, and its refrain "hear in heaven").
+6. **Contains.** None.
+7. **Books.** 1 Kings.
+8. **Merged records.** 1Kgs.P3.concept.07 (G05-075).
+9. **Open disagreements.**
+   - With U0394 (g04.72. Confession and prayer heard): g05 judged same idea (1 Kgs 8:47-48 חָטָאנוּ וְהֶעֱוִינוּ רָשָׁעְנוּ ... וְהִתְפַּלְלוּ אֵלֶיךָ דֶּרֶךְ אַרְצָם; Dan 9:5; 6:11 נֶגֶד יְרוּשְׁלֶם; 10:12 נִשְׁמְעוּ דְבָרֶיךָ: Daniel prays in exile toward Jerusalem in the words Solomon gave, and is heard). g04 judged related but distinct (the same three verbs and the prayer toward Jerusalem, but G05-075's idea is prayer toward the house and YHWH hearing in heaven and forgiving in seven cases, g04.72's is confession and its answer, which comes by a messenger and is not stated as forgiveness).
+   - With U0398 (G05-003. Humbling before YHWH, and the evil deferred), for g06.08 (Humbling oneself, and God's hearing, forgiving and healing): g05 judged same idea (2 Chr 7:14 וַאֲנִי אֶשְׁמַע מִן־הַשָּׁמַיִם וְאֶסְלַח לְחַטָּאתָם is YHWH's answer to the dedication prayer in its words, 1 Kgs 8:30, 35; 9:3; doubt: g06.08 centres on humbling, כנע, which Kings' prayer does not name). g06 judged related but distinct (2 Chr 7:14 answers the prayer of 2 Chr 6:21-39 = 1 Kgs 8:30-50, but G05-075 is prayer toward the house and YHWH's hearing from his dwelling, g06.08 the people's humbling under judgement and God's hearing; they meet at 2 Chr 7:14 and are two concepts).
+
+### U0433. Pride (ga'on) brought low
+
+1. **Name.** Pride (ga'on, zadon) brought low.
+2. **Description.** The pride of Judah and of the nations, the insolence of the heart that deceives its owner, YHWH brings down: "though you make your nest as high as the eagle's, from there I will bring you down" (Jer 49:16).
+3. **Original terms.** ge'on yehudah ug'on yerushalayim, "the pride of Judah and the pride of Jerusalem" (Jer 13:9); ge'on mo'av, "the pride of Moab" (Jer 48:29); zedon libbekha hishshi'ekh, "the insolence of your heart has deceived you" (Jer 49:16); zadon, "insolence" (Jer 50:31); al-yithallel, "let him not boast" (Jer 9:22).
+4. **Includes and excludes.** Includes: the pride of Judah marred like the waistcloth (Jer 13:9, 15-17); the pride of Moab, Edom and Babylon brought down (Jer 48:29-30, 42; 49:16; 50:29-32). Excludes: the boast in knowing YHWH (G05-040, unit U0308), which Jer 9:22-23 sets against it.
+5. **Belongs to.** U0297 (g03 49. YHWH, judge of all the nations), as G05-078 records it under G05-076. Agreed: U0214 (g03 5.1. pride and humility), by g04.29 (YHWH alone exalted, the proud brought low), which g04 judged broader and g05 judged broader (Jer 48:29 with Isa 16:6; Jer 49:16 with Isa 2:17; 10:12). For g03 5.1 in the same unit, see Open disagreements.
+6. **Contains.** U0434 (G05-079. Man and not God: the pride that claims divinity), as G05-078 records it.
+7. **Books.** Jeremiah.
+8. **Merged records.** Jer.P3.concept.31 (G05-078).
+9. **Open disagreements.**
+   - With U0214, for g03 5.1 (pride and humility): g05 judged own narrower (Jer 49:16 and Obad 3-4 are the same words, זְדוֹן לִבְּךָ הִשִּׁיאֶךָ ... מִשָּׁם אוֹרִידְךָ, but g03 5.1 holds pride and humility together; doubt: the pride half is word for word one idea). g03 judged same idea (the same sentence on Edom in both, and Prov 16:18 לִפְנֵי־שֶׁבֶר גָּאוֹן has the same noun; doubt: g03 5.1 also holds the pride of the single man and humility, Prov 3:34; 15:33; 29:23).
+
+### U0434. Man and not God: exalting oneself above every god and declaring oneself God
+
+1. **Name.** Man and not God (adam velo-el): the pride that claims divinity, exalting oneself above every so-called god.
+2. **Description.** A ruler whose heart is lifted up says "I am a god" and takes the seat of God, though he is man and not God, and is brought down (Ezek 28:2, 9); and the man of lawlessness exalts himself above every so-called god and takes his seat in the temple of God, showing himself that he is God (2 Thess 2:4).
+3. **Original terms.** el ani, "I am a god"; ve'attah adam velo-el, "but you are man and not God"; gavah libbekha, "your heart is proud" (Ezek 28:2); li ye'ori va'ani `asitini, "my Nile is mine and I made myself" (Ezek 29:3); veram levavo begovho, "his heart was lifted up in its height" (Ezek 31:10); ὑπεραιρόμενος ἐπὶ πάντα λεγόμενον θεόν, hyperairomenos epi panta legomenon theon, "exalting himself above every so-called god"; ἀποδεικνύντα ἑαυτὸν ὅτι ἔστιν θεός, apodeiknynta heauton hoti estin theos, "showing himself that he is God" (2 Thess 2:4).
+4. **Includes and excludes.** Includes: the prince of Tyre's claim to be a god (Ezek 28:1-10); Pharaoh's claim to have made the Nile and himself (Ezek 29:3, 9); the cedar of Assyria lifted up and cut down (Ezek 31:10-14); 2 Thess 2:4, which the 2 Thessalonians record takes up from Dan 11:36 and Ezek 28:2, 9. Excludes: pride without the claim to divinity (G05-078, unit U0433); lawful honour given to rulers; the identity of "the temple of God" (handed on, 2Thess H-04).
+5. **Belongs to.** U0433 (G05-078. Pride brought low), as G05-079 records it (both Jeremiah and Ezekiel records share gavah lev / zedon lev, the pride of the heart; G05-079 is marked narrower by the claim). U0730 (g09 29. Lawlessness: its mystery and the man of lawlessness), as g09 29.1 records it (2Thess.P3.concept.07 belongs_to 06). Agreed: U0214 (g03 5.1. pride and humility), by g04.29 (YHWH alone exalted, the proud brought low), which g04 judged broader than both entries and g09 judged broader than 29.1 (Isa 14:13-15 אֶעֱלֶה עַל־בָּמֳתֵי עָב אֶדַּמֶּה לְעֶלְיוֹן), and by g03 5.1, which g03 judged broader than G05-079.
+6. **Contains.** None.
+7. **Books.** Ezekiel, 2 Thessalonians.
+8. **Merged records.** Ezek.concept.27 (G05-079); 2Thess.P3.concept.07 (g09 29.1).
+9. **Open disagreements.**
+   - g09 29.1 notes that the idea is stated once in its five books and stands on Dan 11:36 and Ezek 28:2; the ὑπεραίρωμαι of 2 Cor 12:7 is a different use and in no record of the concept.
+   - With U0875 (g11.098. Men taken for gods, and the glory that belongs to God alone), for G05-079: g05 judged same idea (Ezek 28:2, 9 אָדָם וְלֹא־אֵל and Acts 12:22-23 Θεοῦ φωνὴ καὶ οὐκ ἀνθρώπου ... ἀνθ' ὧν οὐκ ἔδωκεν τὴν δόξαν τῷ θεῷ, a ruler who takes the place of God and is struck; g11.098 includes Herod's death with Ezek 28:2 Greek; doubt: g11.098 also holds apostles who refuse worship, Acts 14:11-15). g11 made no judgement of the pair.
+   - With U0349 (g04.29.5. The arrogant ruler), for g09 29.1: g09 judged own narrower (g04.29.5 is the arrogant ruler in all his acts, and 29.1 his exalting himself above every god, 2 Thess 2:4 with Dan 11:36 וְיִתְרוֹמֵם וְיִתְגַּדֵּל עַל־כָּל־אֵל). g04 judged same idea (the one who exalts himself above every god and is brought to his end; Paul takes up Daniel's words; doubt: whether Daniel's last rulers are one is open, H-Dan-06, while Paul's is one man in God's temple).
+
+### U0435. The pit and the lower land
+
+1. **Name.** The pit (bor) and the lower land (erets tahtiyyot).
+2. **Description.** YHWH sends the proud nations, Tyre, Assyria and Egypt, down to the lower land with those who go down to the pit, to lie among the slain and the uncircumcised (Ezek 32:18-32).
+3. **Original terms.** yorede vor, "those who go down to the pit"; erets tahtiyyot, "the lower land"; she'ol, "Sheol"; `arelim, "the uncircumcised" (Ezek 32:19-32).
+4. **Includes and excludes.** Includes: Tyre, Assyria and Egypt sent down to the pit among the slain and the uncircumcised (Ezek 26:19-21; 31:14-18; 32:17-32). Excludes: the dry bones (G05-053, unit U0312).
+5. **Belongs to.** U0297 (g03 49. YHWH, judge of all the nations), as G05-082 records it under G05-076.
+6. **Contains.** None.
+7. **Books.** Ezekiel.
+8. **Merged records.** Ezek.concept.29 (G05-082).
+9. **Open disagreements.** None.
+
+### U0436. Gog, the last enemy
+
+1. **Name.** Gog of the land of Magog, the last enemy.
+2. **Description.** In the latter days YHWH brings Gog against his restored land and people and defeats him, so that the nations may know YHWH when he is sanctified through Gog before their eyes (Ezek 38:16).
+3. **Original terms.** gog erets hammagog, "Gog of the land of Magog" (Ezek 38:2); be'aharit hayyamim, "in the latter days" (Ezek 38:16); be'aharit hashshanim, "in the latter years" (Ezek 38:8); behiqqadeshi vekha, "when I am sanctified through you".
+4. **Includes and excludes.** Includes: Gog's attack on the restored land, his defeat by YHWH, and the burial and burning of his weapons (Ezek 38-39). Excludes: the nations judged for contempt (G05-080, unit U0334).
+5. **Belongs to.** U0297 (g03 49. YHWH, judge of all the nations), as G05-083 records it under G05-076; U0053 (g01-054. Profaning and sanctifying YHWH's holy name), as G05-083 records it under G05-090 (YHWH sanctified before the nations).
+6. **Contains.** None.
+7. **Books.** Ezekiel.
+8. **Merged records.** Ezek.concept.42 (G05-083).
+9. **Open disagreements.** None.
+
+### U0437. YHWH the advocate and redeemer of the wronged
+
+1. **Name.** YHWH the advocate and redeemer of the wronged: "you have pleaded the causes of my soul; you have redeemed my life" (Lam 3:58).
+2. **Description.** The Lord takes up the cause of the one wronged and redeems his life, seeing the wrong done and judging his cause, and he does not approve the turning aside of a man's right (Lam 3:34-36, 58-59).
+3. **Original terms.** ravta ... rive nafshi, "you have pleaded the causes of my soul"; ga'alta hayyai, "you have redeemed my life" (Lam 3:58); ra'itah YHWH `avvatati shoftah mishpati, "you have seen, YHWH, the wrong done to me; judge my cause" (Lam 3:59); lehattot mishpat-gaver, "to turn aside a man's right" (Lam 3:35).
+4. **Includes and excludes.** Includes: YHWH as the one who takes up the cause of the wronged and redeems (Lam 3:52-60); the perversion of a man's right that the Lord does not approve (Lam 3:34-36). Excludes: deliverance from the enemy in war (G05-104, unit U0449), a related idea in other words.
+5. **Belongs to.** U0254 (g03 20. justice and righteousness), as G05-087 records it under G05-084; U0449 (G05-104. Deliverance by YHWH), as G05-087 records it.
+6. **Contains.** None.
+7. **Books.** Lamentations.
+8. **Merged records.** Lam.P3.CON22 (G05-087).
+9. **Open disagreements.**
+   - With U0255 (g03 20.1. YHWH the Maker and Redeemer of the poor): g05 judged same idea (Lam 3:58 רַבְתָּ אֲדֹנָי רִיבֵי נַפְשִׁי גָּאַלְתָּ חַיָּי and Prov 23:11 כִּי־גֹאֲלָם חָזָק הוּא־יָרִיב אֶת־רִיבָם; 22:23: the same pair of words, גאל and ריב; doubt: g03 20.1 is bound to the poor and to YHWH as their Maker). g03 judged own narrower (the same two verbs, but G05-087 is the redeemer of the wronged in general and g03 20.1 of the poor and fatherless, Prov 23:10).
+   - With U0366 (g04.41. YHWH the Redeemer): g05 judged related but distinct (Lam 3:58 גָּאַלְתָּ חַיָּי and Isa 41:14 וְגֹאֲלֵךְ קְדוֹשׁ יִשְׂרָאֵל; but g04.41 is the people redeemed from slavery and exile, one soul against the people). g04 judged own broader (YHWH as redeemer of the wronged one is a form of YHWH the Redeemer of his people, Isa 41:14; 44:22; doubt: G05-087 joins redemption to taking up the cause, רִיב, and g04.41 to the next of kin who takes back his people).
+
+### U0438. Wisdom given by God to judge: "a hearing heart"
+
+1. **Name.** Wisdom given by God to judge: "a hearing heart" (lev shome`a).
+2. **Description.** Solomon asks YHWH for a hearing heart to judge his people and discern between good and evil, and YHWH gives him a wise and discerning heart, so that the people see the wisdom of God in him to do justice (1 Kgs 3:9, 12, 28).
+3. **Original terms.** lev shome`a lishpot et-`ammekha, "a hearing heart to judge your people" (1 Kgs 3:9); lev hakham venavon, "a wise and discerning heart" (1 Kgs 3:12); hokhmat elohim beqirbo la`asot mishpat, "the wisdom of God in him to do justice" (1 Kgs 3:28); vaYHWH natan hokhmah lishlomoh, "YHWH gave Solomon wisdom" (1 Kgs 5:26).
+4. **Includes and excludes.** Includes: Solomon's request and its gift (1 Kgs 3:5-14); the judgement between the two women (1 Kgs 3:16-28); his wisdom greater than all, sought by all the earth (1 Kgs 5:9-14; 10:6-9, 23-24). Excludes: the wise counsel of men (1 Kgs 12:6-14).
+5. **Belongs to.** U0254 (g03 20. justice and righteousness), as G05-088 records it under G05-084. Agreed: U0221 (g03 9. wisdom and folly), by g03 9, which g03 judged broader and g05 judged broader (1 Kgs 5:9; 3:12, 28 with Prov 2:6 כִּי־יְהוָה יִתֵּן חָכְמָה). For g07.E25 in the same unit, see Open disagreements.
+6. **Contains.** None.
+7. **Books.** 1 Kings.
+8. **Merged records.** 1Kgs.P3.concept.19 (G05-088).
+9. **Open disagreements.**
+   - With U0221, for g07.E25 (The wisdom of God, given from above): g05 judged related but distinct (1 Kgs 3:9, 12 and Jas 1:5; Luke 11:31: wisdom asked and given by God, but g07.E25's idea is the wisdom from above shown in conduct; doubt: Solomon's asking and James's asking may be judged one idea). g07 judged own broader (1 Kgs 3:9, 12 is wisdom asked of God and given, as Jas 1:5; G05-088 is that gift for judging, one form of g07.E25; doubt: G05-088 is wisdom to judge only).
+
+### U0439. For the sake of his name: the holy name
+
+1. **Name.** For the sake of my name (lema`an shemi): the holy name (shem qodshi).
+2. **Description.** YHWH acts toward Israel not for their sake but for his holy name, which they profaned among the nations, sparing them and restoring them so that it should not be profaned in the sight of the nations (Ezek 20:9; 36:22).
+3. **Original terms.** lema`an shemi, "for the sake of my name" (Ezek 20:9, 14, 22, 44); shem qodshi, "my holy name" (Ezek 36:20-22; 39:7, 25; 43:7-8); lo lema`ankhem, "not for your sake" (Ezek 36:22, 32); levilti hehel le`ene haggoyim, "that it should not be profaned in the sight of the nations" (Ezek 20:9).
+4. **Includes and excludes.** Includes: YHWH's sparing of Israel in the wilderness for his name's sake (Ezek 20:9-22); the name profaned by Israel among the nations and the restoration done for its sake (Ezek 36:20-32); the name no more defiled (Ezek 39:7; 43:7-8). Jeremiah's plea "for your name's sake" (Jer 14:7, 21) is a related use (14:21 is cited in G05-013, unit U0404). Excludes: the name put in the house (G05-070, unit U0040), a related idea; "for my sake and for David's sake" (2 Kgs 19:34), held in G05-060 (unit U0425).
+5. **Belongs to.** None.
+6. **Contains.** U0053 (g01-054. Profaning and sanctifying YHWH's holy name), as G05-089 records G05-090 (YHWH sanctified before the nations), which is in that unit.
+7. **Books.** Ezekiel.
+8. **Merged records.** Ezek.concept.3 (G05-089).
+9. **Open disagreements.**
+   - With U0129 (g02.E005. YHWH will not forsake his people, for his great name's sake): g05 judged same idea (Ezek 36:22; 20:9 and 1 Sam 12:22 כִּי לֹא־יִטֹּשׁ יְהוָה אֶת־עַמּוֹ בַּעֲבוּר שְׁמוֹ הַגָּדוֹל: YHWH keeps his people not for their worth but for his own name; doubt: g02.E005 excludes a guarantee for evildoers, 12:25, while Ezekiel's name spares a rebellious people). g02 judged related but distinct (both act for his name's sake and not theirs, but G05-089 is YHWH keeping his name from profanation among the nations, g02.E005 his not forsaking his people).
+   - With U0053 (g01-054. Profaning and sanctifying YHWH's holy name), for g01-054: g05 judged related but distinct (Ezek 36:20-21 and Lev 22:32 וְלֹא תְחַלְּלוּ אֶת־שֵׁם קָדְשִׁי, the holy name profaned in the same words; G05-089's idea is YHWH acting for its sake, which is not in g01-054; the sanctifying half is placed with G05-090). g01 judged own narrower (G05-089, acting for the sake of the holy name, Ezek 36:22; 20:9, 14, 22, includes the profaning and sanctifying of g01-054; doubt: Num 14:13-16 and Ps 106:8 לְמַעַן שְׁמוֹ are the same idea as G05-089 and stand in g01-072 and g01-063). G05-089's own Contains places G05-090, of the same unit U0053, beneath it.
+
+### U0440. Judgement according to sin and ways: YHWH righteous in it
+
+1. **Name.** Judgement according to sin and ways (kidrakhayikh eshpetekh): YHWH righteous in it (tsaddiq hu' YHWH).
+2. **Description.** YHWH judges his people according to their ways and returns their way on their head, and the people confess that he is righteous in what has come on them, because they rebelled against his word (Ezek 7:3; 9:10; Lam 1:18).
+3. **Original terms.** kidrakhayikh eshpetekh, "according to your ways I will judge you" (Ezek 7:3, 8; 24:14; 36:19); darkam berosham natatti, "I have returned their way on their head" (Ezek 9:10; 11:21; 22:31); lo yittakhen derekh adonai, "the way of the Lord is not right" (Ezek 18:25; 33:17, 20); het' / hata', "sin"; pesha` / pasha`, "transgression"; marah, "rebel"; `avon, "iniquity"; tsaddiq hu' YHWH, "YHWH is righteous" (Lam 1:18).
+4. **Includes and excludes.** Includes: judgement measured by the people's ways and deeds (Ezek 7:3-9; 16:43; 24:14; 36:19); the people's charge that YHWH's way is not right and the answer (Ezek 18:25-29; 33:17-20); Lamentations' confession that the fall came for the multitude of transgressions and that YHWH is righteous (Lam 1:5, 8, 14, 18, 20, 22; 3:39-42; 4:6, 13, 22; 5:16). Jeremiah's "to give to each according to his ways" (Jer 17:10) is held in G05-031 (unit U0155). Excludes: YHWH's anger as such (G05-045, unit U0419); recompense on the enemies (G05-080, unit U0334). The Lamentations record places Lam.P3.CON12 (the prophets and priests) beneath Lam.P3.CON04; g05 merged that record into G05-032 (unit U0336) and entered it as related, not contained.
+5. **Belongs to.** None.
+6. **Contains.** U0441 (G05-092. Each one's own way: the soul who sins shall die); U0442 (G05-093. The fathers' iniquity borne by the sons); U0443 (G05-094. Sodom, the measure of sin and of overthrow); U0011 (g01-011. Judgment that matches the sin), as G05-091 records G05-086 (blood returned on the head), which is in that unit; all as G05-091 records them.
+7. **Books.** Ezekiel, Lamentations.
+8. **Merged records.** Ezek.concept.5 (G05-091); Lam.P3.CON04 (G05-091).
+9. **Open disagreements.**
+   - Noted by g05 for the director's judgement within the entry: the Lamentations record names sin as the cause and YHWH as righteous, the Ezekiel record names the measure of the recompense; g05 merged them because each text holds both halves (Ezek 33:20 ish kidrakhav eshpot; Lam 1:22 ka'asher `olalta li `al kol-pesha`ai).
+   - With U0011, for g03 21 (the deed returns on the doer: YHWH repays): g05 judged same idea (Ezek 7:3; 9:10 דַּרְכָּם בְּרֹאשָׁם נָתָתִּי; 16:43 and Hos 12:3 כְּמַעֲלָלָיו יָשִׁיב לוֹ; Obad 15 גְּמֻלְךָ יָשׁוּב בְּרֹאשֶׁךָ; doubt: G05-091 includes Lamentations' confession that YHWH is righteous, which g03 21 does not stress, and g03 21 includes the prohibition of private revenge). g03 made no judgement of the pair. G05-091's own Contains places G05-086, of the same unit U0011, beneath it.
+   - With U0394 (g04.72. Confession and prayer heard), for g07.E04 (Confession of the sins of the fathers and our own; God righteous in what he brought on us): g05 judged own broader (Lam 1:18; 3:42 and Neh 9:33 וְאַתָּה צַדִּיק עַל כָּל־הַבָּא עָלֵינוּ: the confession that YHWH is righteous is one part of G05-091, which adds Ezekiel's judgement by ways). g07 judged related but distinct (Lam 1:18 is the same confession as Neh 9:33, but G05-091 is first the judgement measured by the people's ways, g07.E04 the act of confession; doubt: the Lamentations half could be judged the same idea as g07.E04).
+   - With U0258 (g03 21.2. visitation of iniquity): g05 judged own broader (Lam 4:22 פָּקַד עֲוֺנֵךְ; Ezek 7:3-9 and Amos 3:2 עַל־כֵּן אֶפְקֹד עֲלֵיכֶם: YHWH's visiting of iniquity is one form of judgement by the people's deeds). g03 made no judgement of the pair.
+
+### U0441. Each one's own way: the soul who sins shall die
+
+1. **Name.** Each one's own way: "the soul who sins shall die" (hannefesh hahote't hi' tamut).
+2. **Description.** All souls are YHWH's, the father's and the son's alike, and each is judged by his own way, so that the soul who sins shall die and the righteous man's righteousness saves only himself (Ezek 18:4, 20; 14:14).
+3. **Original terms.** hannefesh hahote't hi' tamut, "the soul who sins shall die"; kol-hannefashot li hennah, "all souls are mine" (Ezek 18:4); ish kidrakhav, "each according to his ways" (Ezek 18:30; 33:20); noah, dani'el ve'iyyov, "Noah, Daniel and Job" (Ezek 14:14, 20).
+4. **Includes and excludes.** Includes: the answer to the proverb of the sour grapes (Ezek 18:2-4); the righteous man, the wicked son and the righteous grandson (Ezek 18:5-20); the three righteous men who would save only themselves (Ezek 14:12-20). Excludes: the turning that gives life (G05-001, unit U0161), which follows in Ezek 18:21-32.
+5. **Belongs to.** U0440 (G05-091. Judgement according to sin and ways), as G05-092 records it.
+6. **Contains.** None.
+7. **Books.** Ezekiel.
+8. **Merged records.** Ezek.concept.6 (G05-092).
+9. **Open disagreements.**
+   - Ezek 21:8-9 (righteous and wicked cut off by the sword) beside Ezek 9 (the marked spared) and Ezek 18 (each judged by his own way): the Ezekiel record keeps the three without harmonising them (21:8-9 speaks of the sword on the land as a whole, ch. 18 of who lives and dies before YHWH, ch. 9 of those marked for their grief); Rahlfs 21:8 reads "unrighteous and lawless", which removes the tension (Ezek.ho.6). To be settled by the study of corporate and individual judgement, which also bears on U0442.
+   - The sour-grapes proverb (Ezek 18:2; Jer 31:29) is held by the Ezekiel analyst as a common saying quoted by both, with the direction undetermined (Ezek.ho.18).
+
+### U0442. The fathers' iniquity borne by the sons
+
+1. **Name.** The fathers' iniquity borne by the sons: "our fathers sinned and are no more, and we bear their iniquities" (Lam 5:7).
+2. **Description.** The children confess that they bear the iniquities of their fathers who sinned and are no more, and set beside it their own sin: "woe to us, for we have sinned" (Lam 5:7, 16).
+3. **Original terms.** avotenu hate'u, "our fathers sinned"; `avonotehem savalnu, "we have borne their iniquities" (Lam 5:7); oy-na lanu ki hata'nu, "woe to us, for we have sinned" (Lam 5:16).
+4. **Includes and excludes.** Includes: the confession that the children bear their fathers' sins (Lam 5:7), set beside their own (Lam 5:16). Excludes: the denial of the proverb in Ezek 18:2-4 (G05-092, unit U0441), which answers the same complaint. g05 kept the idea as a concept, though the record says it is stated once, because Ezekiel and Jeremiah take up the same saying (Ezek 18:2; Jer 31:29) and the law behind it (Exod 20:5) is taken up in Jer 32:18; g05 did not merge it with G05-092, since Lamentations states the complaint and Ezekiel denies the proverb.
+5. **Belongs to.** U0440 (G05-091. Judgement according to sin and ways), as G05-093 records it (the Lamentations record places it under Lam.P3.CON04, merged into G05-091).
+6. **Contains.** None.
+7. **Books.** Lamentations.
+8. **Merged records.** Lam.P3.CON17 (G05-093).
+9. **Open disagreements.**
+   - How Lam 5:7 stands with Ezek 18:2-4 and Jer 31:29-30 is the matter of corporate and individual judgement handed on by Ezek.ho.6 (see U0441).
+   - With U0394 (g04.72. Confession and prayer heard), for g07.E04 (Confession of the sins of the fathers and our own): g05 judged same idea (Lam 5:7; 5:16 and Neh 1:6 וַאֲנִי וּבֵית־אָבִי חָטָאנוּ: the fathers' sin and our own confessed together; doubt: Lam 5:7 has a note of complaint that Nehemiah's confession lacks, and the two may be judged related). g07 made no judgement of the pair.
+
+### U0443. Sodom, the measure of sin and of overthrow
+
+1. **Name.** Sodom (sedom), the measure of sin and of overthrow.
+2. **Description.** Sodom, overthrown in a moment, is the measure against which the sin of Jerusalem is weighed and found greater, and the measure of the ruin of Edom and Babylon (Lam 4:6; Jer 49:18; 50:40).
+3. **Original terms.** sedom, "Sodom"; hahafukhah khemo-raga`, "overthrown as in a moment" (Lam 4:6); kemahpekhat sedom va`amorah, "as at the overthrow of Sodom and Gomorrah" (Jer 49:18; 50:40); hayu-li khullam kisdom, "they have all become to me like Sodom" (Jer 23:14).
+4. **Includes and excludes.** Includes: Sodom as the measure that Jerusalem's sin exceeds (Lam 4:6; Ezek 16:46-56, where Sodom is Jerusalem's sister); the prophets of Jerusalem like Sodom (Jer 23:14); the overthrow of Sodom as the measure of Edom's and Babylon's ruin (Jer 49:18; 50:40). Excludes: Sodom's restoration of fortunes in Ezek 16:53, a further step not in the Lamentations record. The record cites one passage (Lam 4:6); g05 kept it as a concept because Jeremiah and Ezekiel take up Sodom as the same measure.
+5. **Belongs to.** U0440 (G05-091. Judgement according to sin and ways), as G05-094 records it (the Lamentations record places it under Lam.P3.CON04).
+6. **Contains.** None.
+7. **Books.** Lamentations.
+8. **Merged records.** Lam.P3.CON19 (G05-094).
+9. **Open disagreements.**
+   - With U0636 (g08.E56. Sodom as an example of eternal fire): g05 judged same idea (Lam 4:6; Jer 49:18 and Jude 7 ὡς Σόδομα καὶ Γόμορρα ... πρόκεινται δεῖγμα πυρὸς αἰωνίου δίκην ὑπέχουσαι: Sodom set forth as the example of sin and its overthrow by which others are measured; doubt: Jude names Sodom's sin as sexual immorality and its penalty eternal fire, Ezek 16:49 names pride and neglect of the poor, so what the sin was is not agreed in the texts). g08 judged related but distinct (Sodom as standing example in both, but G05-094 uses it as a measure of Jerusalem's or the nations' sin and ruin, g08.E56 as an example of eternal fire; doubt: it could be judged own narrower, both being Sodom as a pattern of judgement).
+
+### U0444. The defiled sanctuary and land
+
+1. **Name.** The defiled (tamme') sanctuary and land.
+2. **Description.** The house of Israel defiled the land by their way and their deeds and defiled YHWH's sanctuary with their abominations and idols, and YHWH promises that they shall no longer defile his holy name and his house (Ezek 36:17; 5:11; 43:7).
+3. **Original terms.** et-miqdashi timme't, "you have defiled my sanctuary" (Ezek 5:11; 23:38); vaytamme'u otah, "they defiled it" (Ezek 36:17); tum'ah, "uncleanness"; velo yetamme'u `od, "they shall no longer defile" (Ezek 43:7).
+4. **Includes and excludes.** Includes: the sanctuary defiled by abominations and idols (Ezek 5:11; 8; 23:38-39); the land defiled by blood and idols (Ezek 36:17-18); the promise that the name and the house will be defiled no more (Ezek 43:7-9). Excludes: the sanctuary rejected by YHWH (G05-074, unit U0431). G05-096 records it as related to G05-005 (U0399, idols and abominations).
+5. **Belongs to.** U0107 (g01-108. Clean and unclean, and distinguishing between them), as G05-096 records it under G05-095.
+6. **Contains.** None.
+7. **Books.** Ezekiel.
+8. **Merged records.** Ezek.concept.11 (G05-096).
+9. **Open disagreements.** None.
+
+### U0445. The law of the house
+
+1. **Name.** "This is the law of the house" (zo't torat habbayit).
+2. **Description.** The restored house is given its law: its whole territory on the top of the mountain is most holy, and its measures, ordinances, statutes and laws are made known for its altar, priests and offerings (Ezek 43:10-12; 44:5).
+3. **Original terms.** zo't torat habbayit, "this is the law of the house" (Ezek 43:12); qodesh qodashim, "most holy"; huqqot habbayit vekhol-torotav, "the statutes of the house and all its laws" (Ezek 43:11; 44:5).
+4. **Includes and excludes.** Includes: the measures, ordinances and laws of the restored house, its altar, priests and offerings (Ezek 43:10-46:24), and the priests' teaching (Ezek 44:23-24). Excludes: the dimensions of Solomon's house (1 Kgs 6-7), which no record of g05's books names as a concept.
+5. **Belongs to.** U0107 (g01-108. Clean and unclean, and distinguishing between them), as G05-097 records it under G05-095.
+6. **Contains.** U0411 (G05-023. Cleansing and atonement), as G05-097 records it.
+7. **Books.** Ezekiel.
+8. **Merged records.** Ezek.concept.39 (G05-097).
+9. **Open disagreements.** None.
+
+### U0446. Eden, the garden of God
+
+1. **Name.** Eden, the garden of God (`eden gan-elohim).
+2. **Description.** Eden, the garden of God, is where the king of Tyre was and from which he was cast out, whose trees envied the cedar of Assyria, and to which the restored desolate land is likened (Ezek 28:13; 31:9; 36:35).
+3. **Original terms.** `eden gan-elohim, "Eden, the garden of God" (Ezek 28:13); kegan-`eden, "like the garden of Eden" (Ezek 36:35); `atse-`eden, "the trees of Eden" (Ezek 31:9, 16, 18).
+4. **Includes and excludes.** Includes: the king of Tyre in Eden and cast out (Ezek 28:11-19); Assyria the cedar envied by the trees of Eden (Ezek 31:8-18); the restored land like Eden (Ezek 36:35). Excludes: the river of life (G05-073, unit U0430), which the Ezekiel record keeps apart, though its trees for food and healing recall the garden. G05-099 records it as related to G05-073 (U0430) and G05-054 (U0422, the land of Israel desolated, restored and divided).
+5. **Belongs to.** None.
+6. **Contains.** None.
+7. **Books.** Ezekiel.
+8. **Merged records.** Ezek.concept.41 (G05-099).
+9. **Open disagreements.** None.
+
+### U0447. Bearing YHWH's yoke in silence
+
+1. **Name.** Bearing the yoke (`ol) in silence: "it is good for a man that he bear the yoke in his youth" (Lam 3:27).
+2. **Description.** The yoke of Zion's transgressions is bound by YHWH's hand, and it is good for a man to bear the yoke, to sit alone and be silent because he has laid it on him, and to give his cheek to the one who strikes him, for there may yet be hope (Lam 1:14; 3:27-30).
+3. **Original terms.** `ol, "yoke"; nasa', "bear"; yeshev badad veyiddom ki natal `alav, "let him sit alone and be silent, for he has laid it on him" (Lam 3:28); yitten lemakkehu lehi, "let him give his cheek to the one who strikes him" (Lam 3:30); nisqad `ol pesha`ai, "the yoke of my transgressions is bound" (Lam 1:14).
+4. **Includes and excludes.** Includes: the yoke of Zion's transgressions bound by YHWH's hand (Lam 1:14); the yoke borne in youth, in silence, with the mouth in the dust and the cheek given to the striker (Lam 3:27-30). Excludes: the yoke of the king of Babylon in Jeremiah (G05-014, unit U0405); the two are related, both being YHWH's judgement accepted with life or hope beyond it (Jer 27:12 vihyu; Lam 3:29 ulay yesh tiqvah), but g05 did not merge them because Jeremiah names a political submission commanded by a prophet and Lamentations a personal bearing taught as wisdom.
+5. **Belongs to.** U0102 (g01-103. Waiting and hoping for YHWH), as G05-102 records it under G05-101 (the same dumam, Lam 3:26, 28).
+6. **Contains.** None.
+7. **Books.** Lamentations.
+8. **Merged records.** Lam.P3.CON11 (G05-102).
+9. **Open disagreements.** None.
+
+### U0448. Weeping and prayer poured out before the Lord
+
+1. **Name.** Weeping and prayer poured out before the Lord: "pour out your heart like water before the face of the Lord" (Lam 2:19).
+2. **Description.** Zion and the poet weep, and Zion is called to cry out in the night, pour out her heart like water before the Lord and lift her hands to him for her children, and the one who called from the pit is heard (Lam 2:18-19; 3:55-57).
+3. **Original terms.** bakhah, "weep"; dim`ah, "tear"; `eni yordah mayim, "my eye runs down with water" (Lam 1:16; 3:48); shifkhi khammayim libbekh, "pour out your heart like water"; nasa' kappayim, "lift the hands" (Lam 2:19; 3:41); tsa`aq, "cry"; qara', "call" (Lam 3:55); shiwwa`, "cry for help" (Lam 3:8, 56).
+4. **Includes and excludes.** Includes: Zion's weeping and the poet's (Lam 1:16; 2:11, 18; 3:48-51); the call to pour out the heart in prayer (Lam 2:18-19; 3:41); the cry from the pit and YHWH's hearing (Lam 3:55-57). Excludes: the prophet's weeping in Jeremiah (G05-034, unit U0414), a related picture (Jer 8:23); intercession by a prophet for the people (G05-033, unit U0045); prayer toward the house (G05-075, unit U0432). G05-103 records it as related to G05-044 (U0044, the plea that YHWH see).
+5. **Belongs to.** None.
+6. **Contains.** None.
+7. **Books.** Lamentations.
+8. **Merged records.** Lam.P3.CON18 (G05-103).
+9. **Open disagreements.**
+   - With U0186 (g02.E086. The cry to YHWH), for g03 40 (crying to YHWH from distress, and his hearing): g05 judged same idea (Lam 3:55-57 קָרָאתִי שִׁמְךָ יְהוָה מִבּוֹר תַּחְתִּיּוֹת ... קוֹלִי שָׁמָעְתָּ and Jonah 2:3 קָרָאתִי מִצָּרָה לִי אֶל־יְהוָה וַיַּעֲנֵנִי ... שָׁמַעְתָּ קוֹלִי: the cry from the pit or Sheol and his hearing, in the same verbs; doubt: G05-103's centre is broader, weeping and the heart poured out, and may be judged broader). g03 judged related but distinct (Lam 3:55-57 is the same idea as g03 40, מִבּוֹר beside Jonah 2:7 מִשַּׁחַת, but G05-103 as a whole is weeping and prayer poured out).
+
+### U0449. Deliverance by YHWH
+
+1. **Name.** Deliverance by YHWH: "he will deliver you from the hand of all your enemies" (2 Kgs 17:39).
+2. **Description.** YHWH saves and delivers his people from the hand of their enemies, by a deliverer he gives or by his own act, as when he defends Jerusalem from Assyria in answer to Hezekiah's prayer, while the one who fears him is promised deliverance (2 Kgs 13:5; 17:39; 19:19, 34).
+3. **Original terms.** hoshi`a, "save"; moshi`a, "saviour, deliverer" (2 Kgs 13:5); hitstsil, "deliver" (2 Kgs 17:39; 18:30; 20:6); hoshi`enu na, "save us, we pray" (2 Kgs 19:19); vegannoti el-ha`ir hazzo't lehoshi`ah, "I will defend this city to save it" (2 Kgs 19:34).
+4. **Includes and excludes.** Includes: the deliverer given to Israel under Aram (2 Kgs 13:5) and the saving by Jeroboam son of Joash (2 Kgs 14:27); the deliverance of Jerusalem from Assyria in answer to Hezekiah's prayer (2 Kgs 18:30-19:37; 20:6); the contrast of Ahaz, who asks the king of Assyria to save him (2 Kgs 16:7). Excludes: YHWH's compassion that moves the deliverance (G05-043, unit U0279), entered as related (2 Kgs 13:4-5, 23). G05-104 also records it as related to G05-064 (U0125, YHWH alone is God), by 2 Kgs 19:19.
+5. **Belongs to.** None.
+6. **Contains.** U0450 (G05-105. The heavenly host and opened eyes); U0437 (G05-087. YHWH the advocate and redeemer of the wronged), which g05 wrote under G05-084; both as G05-104 records them.
+7. **Books.** 2 Kings.
+8. **Merged records.** 2Kgs.P3.concept.22 (G05-104).
+9. **Open disagreements.**
+   - The input relations between 2Kgs.P3.concept.19 (G05-043, unit U0279) and 2Kgs.P3.concept.22 run both ways: each lists the other under "contains". g05 entered compassion and deliverance as related, not as parent and child, and asks that the 2 Kings analyst be asked which relation was meant.
+   - With U0152 (g02.E036. YHWH saves Israel by the saviours and judges he raises): g05 judged same idea (2 Kgs 13:5 וַיִּתֵּן יְהוָה לְיִשְׂרָאֵל מוֹשִׁיעַ; 14:27 and Judg 2:16; 3:9 וַיָּקֶם יְהוָה מוֹשִׁיעַ: YHWH gives a saviour and saves Israel by his hand, in the words of Judges; doubt: G05-104 also holds YHWH's direct deliverance of Jerusalem, nearer g06.06 and g02.E032, and may be judged broader). g02 made no judgement of the pair.
+   - With U0148 (g02.E032. YHWH fights for Israel and saves it: the battle is YHWH's), for g06.06 (YHWH fights for his people): g05 judged same idea (2 Kgs 19:34-35 וַיֵּצֵא מַלְאַךְ יְהוָה וַיַּךְ בְּמַחֲנֵה אַשּׁוּר and 2 Chr 32:21; 20:17 וּרְאוּ אֶת־יְשׁוּעַת יְהוָה: the deliverance from Assyria is one event in both books; doubt: g06.06 centres on YHWH fighting, G05-104 on saving in answer to prayer). g06 judged own narrower (the same deliverance told in parallel; G05-104 is deliverance by a deliverer he gives or by his own act, and YHWH's fighting is one form of it; doubt: whether YHWH's own fighting is narrower within deliverance or a concept beside it depends on how far G05-104 reaches).
+   - With U0361 (g04.36.5. Deliverance of those who trust): g05 judged related but distinct (2 Kgs 19:35; 20:6 וּמִכַּף מֶלֶךְ־אַשּׁוּר אַצִּילְךָ and Dan 3:28 דִּי־שְׁלַח מַלְאֲכֵהּ וְשֵׁיזִב לְעַבְדוֹהִי דִּי הִתְרְחִצוּ עֲלוֹהִי: God delivers by his angel, but g04.36.5 is the deliverance of faithful servants from a king's sentence; doubt: could be judged own broader). g04 judged own narrower (YHWH's deliverance of his own, 2 Kgs 17:39; Dan 3:28; 6:24; doubt: G05-104 does not make trust the ground, and Daniel's entry excludes a promise that the faithful will never suffer, 3:18).
+
+### U0450. The heavenly host and opened eyes
+
+1. **Name.** The heavenly host and opened eyes: "YHWH, open his eyes that he may see" (2 Kgs 6:17).
+2. **Description.** When YHWH opens the eyes of Elisha's servant at the prophet's prayer, he sees the mountain full of horses and chariots of fire around Elisha, for those who are with them are more than those against them (2 Kgs 6:16-17).
+3. **Original terms.** rekhev esh vesuse esh, "a chariot of fire and horses of fire" (2 Kgs 2:11); peqah-na et-`enav, "open his eyes" (2 Kgs 6:17); rabbim asher ittanu, "more are with us" (2 Kgs 6:16); rekhev yisra'el ufarashav, "the chariot of Israel and its horsemen" (2 Kgs 2:12; 13:14); qol rekhev qol sus, "the sound of chariots, the sound of horses" (2 Kgs 7:6).
+4. **Includes and excludes.** Includes: the chariot and horses of fire at Elijah's taking up (2 Kgs 2:11-12); the host around Elisha seen when the servant's eyes are opened (2 Kgs 6:15-17); the sound that put Aram to flight (2 Kgs 7:6); the prophet called "the chariot of Israel and its horsemen" (2 Kgs 2:12; 13:14). Excludes: the host of heaven before YHWH's throne (G05-065, unit U0093), recorded as related; the host of heaven worshipped as gods (2 Kgs 17:16; 21:3, 5), which the record does not hold.
+5. **Belongs to.** U0449 (G05-104. Deliverance by YHWH), as G05-105 records it.
+6. **Contains.** None.
+7. **Books.** 2 Kings.
+8. **Merged records.** 2Kgs.P3.concept.14 (G05-105).
+9. **Open disagreements.** None.
+
+### U0451. The whole and willing heart
+
+1. **Name.** The whole heart (lēḇ šālēm, lēḇāḇ šālēm), and the willing soul (nepeš ḥăpēṣâ).
+2. **Description.** The whole heart is the undivided loyalty of the heart to YHWH, set firmly to seek him and willing in giving to him, which YHWH searches for, delights in and strengthens, and which David prays YHWH himself will keep in his people (1 Chr 28:9; 29:17-19; 2 Chr 16:9).
+3. **Original terms.** לֵב שָׁלֵם / לֵבָב שָׁלֵם, lēḇ šālēm, lēḇāḇ šālēm, "a whole (undivided) heart"; לֵב אֶחָד, lēḇ ʾeḥād, "one heart" (1 Chr 12:39); בְּלֹא לֵב וָלֵב, bᵉlōʾ lēḇ wālēḇ, "without a double heart" (1 Chr 12:34); נֶפֶשׁ חֲפֵצָה, nepeš ḥăpēṣâ, "a willing soul" (1 Chr 28:9); הִתְנַדֵּב, hitnaddēḇ, "offer willingly" (1 Chr 29:5-17); בֹּחֵן לֵבָב, bōḥēn lēḇāḇ, "who tests the heart" (1 Chr 29:17); יֵצֶר מַחְשְׁבוֹת, yēṣer maḥšᵉḇôt, "the form of the thoughts" (1 Chr 28:9; 29:18).
+4. **Includes and excludes.** Includes: the undivided heart with which the people make David king (1 Chr 12:39), serve God and give for his house (1 Chr 29:9); YHWH's searching of every heart (1 Chr 28:9; 29:17); his strengthening of those whose heart is whole toward him (2 Chr 16:9); the verdicts on kings in terms of the heart (2 Chr 15:17; 19:3; 25:2); the prepared heart accepted above ritual purity at Hezekiah's Passover (2 Chr 30:18-20); the prayer that YHWH keep the willing heart and give Solomon a whole heart (1 Chr 29:18-19), which makes the whole heart God's own work. Excludes: outward compliance; right action without the whole heart (2 Chr 25:2); the lifted heart of pride (2 Chr 26:16), which is g06.10 (unit U0454); giving under compulsion.
+5. **Belongs to.** U0281 (g03 34.1. seek YHWH and live), as g06.03 records it under g06.01, by the 2 Chronicles record (1 Chr 22:19 and 28:9 join heart and seeking). Agreed: U0155 (g02.E042. The heart: a heart to fear, the heart circumcised), by G05-031 (The heart: turned or whole, stubborn, deceitful, and tested by YHWH), which g05 judged broader and g06 judged broader (1 Kgs 15:14 = 2 Chr 15:17 רַק לְבַב־אָסָא הָיָה שָׁלֵם; 1 Kgs 8:61; bohen lev, Jer 17:10, and bohen levav, 1 Chr 29:17).
+6. **Contains.** None.
+7. **Books.** 1 Chronicles, 2 Chronicles.
+8. **Merged records.** 1Chr.concept.11 (g06.03); 2Chr.P3.concept.04 (g06.03).
+9. **Open disagreements.** None.
+
+### U0452. All Israel
+
+1. **Name.** All Israel (kol-yiśrāʾēl).
+2. **Description.** All Israel is the whole people of the twelve tribes, recorded in one genealogy and gathered as the assembly of YHWH around his house in Jerusalem, which the books find again in those of every tribe who come to seek YHWH there and in the small company of returned exiles who offer for twelve tribes (1 Chr 9:1-3; 2 Chr 11:16; Ezra 6:17).
+3. **Original terms.** כָּל־יִשְׂרָאֵל, kol-yiśrāʾēl, "all Israel"; קְהַל יְהוָה, qᵉhal YHWH, "the assembly of YHWH" (1 Chr 28:8); לְמִנְיָן שִׁבְטֵי יִשְׂרָאֵל, lᵉminyān šiḇṭê yiśrāʾēl, "according to the number of the tribes of Israel" (Ezra 6:17, Aramaic); בְּנֵי הַגּוֹלָה, bᵉnê haggôlâ, "the sons of the exile"; הַגֵּרִים הַבָּאִים מֵאֶרֶץ יִשְׂרָאֵל, haggērîm habbāʾîm mēʾereṣ yiśrāʾēl, "the sojourners who came from the land of Israel" (2 Chr 30:25).
+4. **Includes and excludes.** Includes: the twelve sons of Israel and the genealogies of all the tribes, even those carried off by Assyria (1 Chr 2:1-2; 5:26); all Israel acting with one heart at each act of David's reign (1 Chr 11:1-4; 12:39; 13:2-8; 15:3, 28; 28:1, 8; 29:21-25); after the division, those of every tribe who give their heart to seek YHWH and come to Jerusalem, and the sojourners with them (2 Chr 11:16; 15:9; 30:1-12, 25); the returned community, counted by name and fathers' house, holding the land town by town and offering for all Israel by twelve tribes (Ezra 2:70; 6:17; 8:35; 10:5). Excludes: Israel as the northern kingdom only, and its claim as a rival kingdom (2 Chr 13:8); a people defined by the border of Judah alone; the claim of the adversaries to be the same community (Ezra 4:1-3).
+5. **Belongs to.** U0281 (g03 34.1. seek YHWH and live), as g06.04 records it under g06.01, by the 2 Chronicles record only; the 1 Chronicles and Ezra records place it under no broader concept (see Open disagreements).
+6. **Contains.** None.
+7. **Books.** 1 Chronicles, 2 Chronicles, Ezra.
+8. **Merged records.** 1Chr.concept.13 (g06.04); 2Chr.P3.concept.11 (g06.04); Ezra.concept.5 (g06.04).
+9. **Open disagreements.**
+   - Whether all Israel belongs to seeking YHWH (kept open by g06). For: the 2 Chronicles record, on 2 Chr 11:16 ("from all the tribes of Israel, those who gave their heart to seek YHWH") and 30:1-12, where the people of the north are invited as Israel by turning to YHWH; Ezra 6:21 joins to the returned exiles "everyone who had separated himself ... to seek YHWH". Against: the 1 Chronicles record grounds all Israel in the genealogy of the twelve tribes (1 Chr 2:1-2; 9:1) and the Ezra record in the counted houses and the offerings for twelve tribes (Ezra 2; 6:17), neither of which is defined by seeking. g06 wrote it under seeking because one record places it there; the placement is not decided.
+
+### U0453. God's help to those who rely on him
+
+1. **Name.** God helps (ʿāzar), and relying on YHWH (nišʿan ʿal).
+2. **Description.** God gives help in battle and in service to those who cry to him and rely on him rather than on armies, allies or physicians, confessing that they have no strength of their own (1 Chr 5:20; 2 Chr 14:10; 32:8).
+3. **Original terms.** עָזַר, ʿāzar, "help"; וַיֵּעָזְרוּ, wayyēʿāzᵉrû, "and they were helped" (1 Chr 5:20); עֲזָרְךָ אֱלֹהֶיךָ, ʿăzārᵉḵā ʾĕlōheḵā, "your God helps you" (1 Chr 12:19); עָזְרֵנוּ יְהוָה אֱלֹהֵינוּ כִּי־עָלֶיךָ נִשְׁעַנּוּ, ʿozrēnû YHWH ʾĕlōhênû kî-ʿāleḵā nišʿannû, "help us, YHWH our God, for we rely on you" (2 Chr 14:10); נִשְׁעַן עַל, nišʿan ʿal, "lean, rely on" (2 Chr 16:7-8); בָּטַח, bāṭaḥ, "trust" (1 Chr 5:20); זְרוֹעַ בָּשָׂר, zᵉrôaʿ bāśār, "an arm of flesh" (2 Chr 32:8).
+4. **Includes and excludes.** Includes: the help God gives to those who cry to him in battle and trust him (1 Chr 5:20); the help that is the reason men come to help David (1 Chr 12:1, 18-23); God's help to the Levites who carry the ark (1 Chr 15:26); the three prayers before great armies and their answers (2 Chr 14:10; 20:12; 32:7-8); YHWH's fighting for his people, which is g06.06 (unit U0148). Excludes: human alliance without reference to God (1 Chr 19:12, 19); reliance on a foreign king (2 Chr 16:7), on Assyria (2 Chr 28:16, 20-21) or on the gods of Damascus (2 Chr 28:23); human strength as such (2 Chr 32:8).
+5. **Belongs to.** U0281 (g03 34.1. seek YHWH and live), as g06.05 records it under g06.01, by the 2 Chronicles record; U0036 (g01-037. God with his people: his presence going with them and in their midst), as g06.05 records it under g06.26, by the 1 Chronicles record ("YHWH with the king" contains "God helps"; 2 Chr 32:8 "with us is YHWH our God to help us").
+6. **Contains.** U0148 (g02.E032. YHWH fights for Israel and saves it: the battle is YHWH's), as g06.05 records g06.06, which is in that unit.
+7. **Books.** 1 Chronicles, 2 Chronicles.
+8. **Merged records.** 1Chr.concept.14 (g06.05); 2Chr.P3.concept.03 (g06.05).
+9. **Open disagreements.**
+   - With U0099 (g01-100. Refuge in YHWH), for g04.36 (Trust in YHWH): g06 judged same idea (both join reliance on YHWH, set against armies, horses and allies, to his help: 2 Chr 16:7-8; 14:10; 1 Chr 5:20 כִּי־בָטְחוּ בוֹ; 2 Chr 32:8 and Isa 31:1, 3 וְלֹא שָׁעוּ עַל־קְדוֹשׁ יִשְׂרָאֵל ... וְכָשַׁל עוֹזֵר וְנָפַל עָזֻר; doubt: g06.05 is named from God's help, g04.36 from man's trust, and g04.36 also holds trust in YHWH's word, Isa 7:9, which Chronicles reaches only at 2 Chr 20:20, a passage not cited by g06's records). g04 made no judgement of the pair.
+   - With U0099, for G05-030 (Trust: in YHWH, or in falsehood): g06 judged same idea (the same trust in the same crisis in parallel accounts: 2 Kgs 18:5, 19-20 מָה הַבִּטָּחוֹן הַזֶּה and 2 Chr 32:7-10; Jer 17:5-7 sets the same arm of flesh against YHWH as 2 Chr 32:8; doubt: G05-030 includes trust in false words and in the temple's name, Jer 7:4-14, and g06.05 help given in service, 1 Chr 15:26). g05 made no judgement of the pair.
+   - With U0099, for g03 22 (trust in YHWH and not in men, horses or riches): g06 judged same idea (Prov 3:5; Hos 14:4 אַשּׁוּר לֹא יוֹשִׁיעֵנוּ עַל־סוּס לֹא נִרְכָּב and 2 Chr 16:7-8; 14:10; 1 Chr 5:20; 32:8: the same verb and the same opposition; doubt: g03 keeps open whether its Proverbs and Hosea records are one concept, and the focus differs, God's help against man's trust). g03 judged related but distinct (the same verb נִשְׁעַן, 2 Chr 14:10 and Prov 3:5 וְאֶל־בִּינָתְךָ אַל־תִּשָּׁעֵן, and 2 Chr 16:7-12 is the same idea as g03 22, but g06.05 as a whole centres on God's help in battle).
+
+### U0454. Strength that turns to pride
+
+1. **Name.** Strength that turns to pride: "his heart was lifted up" (gāḇah libbô).
+2. **Description.** When the kingdom is made strong, the king who was helped forgets his dependence, lifts up his heart and forsakes YHWH or takes what is not his (2 Chr 12:1; 26:15-16; 32:25).
+3. **Original terms.** כְּחֶזְקָתוֹ גָּבַהּ לִבּוֹ, kᵉḥezqātô gāḇah libbô, "when he was strong his heart was lifted up" (2 Chr 26:16); הִפְלִיא לְהֵעָזֵר עַד כִּי־חָזָק, hiplîʾ lᵉhēʿāzēr ʿad kî-ḥāzāq, "he was marvellously helped until he was strong" (26:15); גָבַהּ לִבּוֹ, gāḇah libbô, "his heart was lifted up" (32:25); כְּהָכִין ... וּכְחֶזְקָתוֹ, kᵉhāḵîn ... ûḵᵉḥezqātô, "when it was established ... and when he was strong" (12:1).
+4. **Includes and excludes.** Includes: the turn of the second half of reigns: Rehoboam (2 Chr 12:1), Amaziah (25:17-19), Uzziah (26:16), Hezekiah (32:25), and the humbling that may follow it (32:26). Excludes: courage in YHWH's ways (2 Chr 17:6), which the same words describe.
+5. **Belongs to.** U0281 (g03 34.1. seek YHWH and live), as g06.10 records it under g06.01, by the 2 Chronicles record. Agreed: U0214 (g03 5.1. pride and humility), by g03 5.1, which g03 judged broader and g06 judged broader (Prov 16:18; 18:12 לִפְנֵי־שֶׁבֶר יִגְבַּהּ לֵב־אִישׁ and 2 Chr 26:16; 32:25-26: the lifted heart, here as it arises from the strength YHWH gave). For g04.29 in the same unit, see Open disagreements.
+6. **Contains.** None.
+7. **Books.** 2 Chronicles.
+8. **Merged records.** 2Chr.P3.concept.15 (g06.10).
+9. **Open disagreements.**
+   - With U0313 (g03 63. forgetting YHWH after being filled): g06 judged same idea (Hos 13:6 וַיִּשְׂבָּעוּ שָׂבְעוּ וַיָּרָם לִבָּם עַל־כֵּן שְׁכֵחוּנִי, with Deut 8:12-14, and 2 Chr 26:16; 12:1; 32:25: given strength or plenty, the lifted heart, the turning from YHWH; doubt: Hosea and Deuteronomy name the end forgetting, Chronicles forsaking and maʿal, and speak of the people, not the king). g03 made no judgement of the pair.
+   - With U0214, for g04.29 (YHWH alone exalted, the proud brought low): g06 judged related but distinct (Isa 2:11-17; Hab 1:11 beside 2 Chr 26:16 and 32:25-26; but g04.29 is YHWH's bringing low of every human height, chiefly of the nations, and g06.10 the pride of a king of YHWH's people who was helped). g04 judged own broader (a king's heart lifted when he is strong, 2 Chr 26:16, is one case of g04.29; doubt: g06.10's point is the turn in a reign from dependence to pride when YHWH has helped, which g04.29 does not have).
+
+### U0455. The good hand of God upon those who seek him, and the work done by God
+
+1. **Name.** The good hand of God (yad-ʾĕlōhay haṭṭôḇāh) upon his servant and on all who seek him.
+2. **Description.** The hand of God is upon his servant and on all who seek him for good, directing their way and the decisions of kings, putting purposes into the heart and prospering the work so that it is seen to be done by God, while his strength and anger are on all who forsake him (Ezra 7:6, 28; 8:22; Neh 2:8, 18; 6:16).
+3. **Original terms.** כְּיַד־יְהוָה אֱלֹהָיו עָלָיו, kᵉyad-YHWH ʾĕlōhāyw ʿālāyw, "according to the hand of YHWH his God upon him" (Ezra 7:6, 28); יַד־אֱלֹהֵינוּ עַל־כָּל־מְבַקְשָׁיו לְטוֹבָה וְעֻזּוֹ וְאַפּוֹ עַל כָּל־עֹזְבָיו, yad-ʾĕlōhênû ʿal-kol-mᵉḇaqšāyw lᵉṭôḇâ wᵉʿuzzô wᵉʾappô ʿal kol-ʿōzᵉḇāyw, "the hand of our God is on all who seek him for good, and his strength and his anger on all who forsake him" (Ezra 8:22); עֵין אֱלָהֲהֹם, ʿên ʾĕlāhăhōm, "the eye of their God" (Ezra 5:5, Aramaic); חֲרוֹן אַף־אֱלֹהֵינוּ, ḥărôn ʾap-ʾĕlōhênû, "the burning anger of our God" (Ezra 10:14); יַד־אֱלֹהַי הַטּוֹבָה עָלָי, yaḏ-ʾĕlōhay haṭṭôḇāh ʿālāy, "the good hand of my God upon me" (Neh 2:8, 18); נֹתֵן אֶל־לִבִּי, nōṯēn ʾel-libbî, "putting into my heart" (Neh 2:12); הֵפֵר עֵצָה, hēp̄ēr ʿēṣāh, "frustrate counsel" (Neh 4:9); הִצְלִיחַ, hiṣlîaḥ, "prosper" (Neh 2:20); מֵאֵת אֱלֹהֵינוּ נֶעֶשְׂתָה, mēʾēṯ ʾĕlōhênû neʿeśṯāh, "it was done by our God" (Neh 6:16).
+4. **Includes and excludes.** Includes: the six statements of the hand in Ezra 7-8 (7:6, 9, 28; 8:18, 22, 31), stated as a rule in 8:22; the eye of God on the elders (Ezra 5:5); the people's finding themselves among those who forsake (Ezra 9:10) and their seeking to turn the anger away (Ezra 10:14); the hand of God set against the slack hands the enemies seek (Neh 6:9) and joined to the strengthened hands of the people (Neh 2:18). Excludes: luck, fate or the king's goodwill as the explanation; human strategy without God; any assurance of favour apart from seeking him; a hand of God that excludes human labour.
+5. **Belongs to.** U0281 (g03 34.1. seek YHWH and live), as g06.11 records it under g06.01 (the Ezra record makes seeking its condition; Ezra 8:22 is the rule of g06.01 in other words). g07.E06 records no broader concept.
+6. **Contains.** U0148 (g02.E032. YHWH fights for Israel and saves it: the battle is YHWH's), as g07.E06 records g07.E07 (God fights for his people), which is in that unit.
+7. **Books.** Ezra, Nehemiah.
+8. **Merged records.** Ezra.concept.9 (g06.11); Neh.concept.5 (g07.E06).
+9. **Open disagreements.**
+   - Within the unit (writer's reading): g06.11 holds within the concept his strength and anger on those who forsake him (Ezra 8:22; 10:14); g07.E06 holds the hand of God upon his servant with God's putting into the heart, frustrating the enemies' counsel and the work done by God (Neh 2:12; 4:9; 6:16), and names no anger. The members judged them one idea; whether the anger on those who forsake belongs to the one concept is left open.
+   - g06.11 notes that whether the anger of Ezra 8:22 and 10:14 belongs also to YHWH's wrath (g06.38, unit U0419) is a relation for the concept studies.
+   - With U0467 (g06.33. YHWH stirs the spirit and turns the heart), for g07.E06: g07 judged own broader (Neh 2:12 מָה אֱלֹהַי נֹתֵן אֶל־לִבִּי and 7:5 are the act of Ezra 7:27 אֲשֶׁר נָתַן כָּזֹאת בְּלֵב הַמֶּלֶךְ and Ezra 1:1, 5: God moves the will of his servant and of kings for his work, one part of g07.E06; doubt: g06.33 is stated in the stirring of the spirit, הֵעִיר רוּחַ, which Nehemiah does not use). g06 made no judgement of the pair.
+
+### U0456. YHWH's choice
+
+1. **Name.** YHWH's choice (bāḥar): "his chosen ones" (bᵉḥîrāyw).
+2. **Description.** YHWH chooses whom he will, Judah to lead, the house of Jesse, David among his brothers, Solomon among David's sons, and the Levites to carry the ark and minister to him, and those he chose are his for the service he appoints (1 Chr 15:2; 28:4-6; 29:1).
+3. **Original terms.** בָּחַר, bāḥar, "choose"; בְּחִירָיו, bᵉḥîrāyw, "his chosen ones" (1 Chr 16:13); רָצָה, rāṣâ, "be pleased with" (28:4); כִּי־בָם בָּחַר יְהוָה, kî-ḇām bāḥar YHWH, "for YHWH chose them" (15:2); בָחַרְתִּי בוֹ לִי לְבֵן, bāḥartî ḇô lî lᵉḇēn, "I have chosen him to be my son" (28:6).
+4. **Includes and excludes.** Includes: YHWH's choice of the Levites (1 Chr 15:2), of the sons of Jacob (16:13), of Judah, of David's father's house and of David (28:4), of Solomon to sit on the throne of the kingdom of YHWH and to build the house (28:5-6, 10; 29:1), with Judah prevailing among his brothers (5:2) and David taken from the pasture (17:7). Excludes: human election by popular choice alone (the people make David king because YHWH has spoken, 11:3, 10; 12:24); the lot, which assigns service among those already chosen (1 Chr 24-26). YHWH's choice of the house for his name (2 Chr 7:16) is in g06.17 (unit U0040).
+5. **Belongs to.** None.
+6. **Contains.** U0457 (g06.13. Yahweh's chosen servant and signet); U0458 (g06.14. YHWH chooses Jerusalem again); U0127 (g02.E003. YHWH's love and choice of Israel, not for its merit), as g06.12 records g06.15 (YHWH's love for Jacob), which is in that unit.
+7. **Books.** 1 Chronicles.
+8. **Merged records.** 1Chr.concept.3 (g06.12).
+9. **Open disagreements.** None.
+
+### U0457. Yahweh's chosen servant and signet
+
+1. **Name.** "My servant ... I will set you as a signet, for I have chosen you" (Hag 2:23).
+2. **Description.** On the day he overthrows the kingdoms, YHWH will take Zerubbabel son of Shealtiel as his servant and set him as the signet of his authority, because he has chosen him (Hag 2:23).
+3. **Original terms.** אֶקָּחֲךָ, ʾeqqāḥăḵā, "I will take you"; עַבְדִּי, ʿaḇdî, "my servant"; וְשַׂמְתִּיךָ כַּחוֹתָם, wᵉśamtîḵā kaḥôtām, "and I will set you as a signet"; כִּי־בְךָ בָחַרְתִּי, kî-ḇᵉḵā ḇāḥartî, "for I have chosen you" (Hag 2:23).
+4. **Includes and excludes.** Includes: YHWH's taking, choosing and setting of Zerubbabel, joined at the close of the book to the governor named at its opening (Hag 1:1; 2:21, 23), in words that take up the signet torn off from Coniah (Jer 22:24) and David chosen, taken and called servant (Ps 78:70). Excludes: kingship by Persian appointment: Zerubbabel's office is paḥat yᵉhûdâ, "governor of Judah" (Hag 1:1), and the text does not call him king.
+5. **Belongs to.** U0456 (g06.12. YHWH's choice), by the verb bāḥar; U0025 (g01-026. The covenant with David: oath, seed and throne for ever), as g06.13 records it under g06.31 (The house of David), by the line of Coniah and Shealtiel (1 Chr 3:17-19) and by Ps 78:70.
+6. **Contains.** None.
+7. **Books.** Haggai.
+8. **Merged records.** Hag.concept.15 (g06.13).
+9. **Open disagreements.**
+   - Whether Haggai's chosen servant and Zechariah's "my servant the Branch" (g06.32, unit U0466) speak of one figure (kept open by g06). For: the Haggai record, because Zech 3:8; 4:6-10; 6:12-13 take up a servant and a builder of the house in the same reign, and both are called ʿaḇdî. Against: the Zechariah record, because the text does not name the Branch, in 3:8 he is still to come ("I am bringing"), and the crown is set on the priest (H-Zech-10). Whether the promise is to the person, to the line, or both is handed on (Hag.ho.9). g06 kept the two apart.
+   - With U0096 (g01-097. YHWH's anointed king, whom he calls "my son"), for G05-057 (The house of David judged, and the David whom YHWH raises: the righteous Branch, "my servant David"): g06 judged own narrower (Hag 2:23 answers Jer 22:24 כִּי אִם־יִהְיֶה כָּנְיָהוּ ... חוֹתָם עַל־יַד יְמִינִי: the signet torn from Coniah is set again on his grandson, 1 Chr 3:17-19, one turn of G05-057, the line restored in Zerubbabel called "my servant"; doubt: G05-057 does not name Jer 22:24 among its terms, and whether Hag 2:23 speaks of the person, the line or the coming one is open here and in G05-057's own disagreement on Coniah "childless"). g05 made no judgement of the pair.
+
+### U0458. YHWH chooses Jerusalem again
+
+1. **Name.** "He will again choose Jerusalem" (bāḥar ʿôḏ bîrûšālāim).
+2. **Description.** After judgement YHWH chooses Jerusalem again, and his defence of her priest against the accuser and his inheritance of Judah rest on that choice (Zech 1:17; 2:16; 3:2).
+3. **Original terms.** וּבָחַר עוֹד בִּירוּשָׁלִָם, ûḇāḥar ʿôḏ bîrûšālāim, "and he will again choose Jerusalem" (Zech 1:17; 2:16); הַבֹּחֵר בִּירוּשָׁלִָם, habbōḥēr bîrûšālāim, "who chooses Jerusalem" (3:2); וְנָחַל יְהוָה אֶת־יְהוּדָה חֶלְקוֹ, wᵉnāḥal YHWH ʾet-yᵉhûdâ ḥelqô, "and YHWH will inherit Judah as his portion" (2:16).
+4. **Includes and excludes.** Includes: the renewed choice that closes the first vision and the oracles of chapter 2, and the choice on which YHWH's rebuke of the accuser rests (Zech 3:2). Excludes: a first choice: ʿôḏ, "again", marks it as renewed.
+5. **Belongs to.** U0456 (g06.12. YHWH's choice), as g06.14 records it. Agreed: U0040 (g01-041. Zion, the place YHWH chose for his dwelling), by g04.44 (Zion, the city of YHWH) and g07.E22 (Jerusalem, the place God chose for his name), each judged broader by its member and by g06 (Isa 14:1 וּבָחַר עוֹד בְּיִשְׂרָאֵל with Zech 1:16-17; Neh 1:9 with Zech 1:17; 2:16). For g01-041 in the same unit, see Open disagreements.
+6. **Contains.** None.
+7. **Books.** Zechariah.
+8. **Merged records.** Zech.P3.concept.6 (g06.14).
+9. **Open disagreements.**
+   - With U0040, for g01-041: g06 judged own narrower (Ps 132:13 כִּי־בָחַר יְהוָה בְּצִיּוֹן; 78:68; Ps 102:14-17 and Zech 1:17; 2:16: the same choice, renewed; doubt: the renewed choice may be judged a moment within g01-041 rather than a narrower concept). g01 made no judgement of the pair.
+
+### U0459. Praise and thanksgiving to YHWH
+
+1. **Name.** "Give thanks to YHWH, for his steadfast love is for ever" (hôdû la-YHWH ... kî lᵉʿôlām ḥasdô).
+2. **Description.** Thanksgiving, praise and blessing are given to YHWH for his steadfast love and his deeds, sung by the Levites before the ark and at the house in an order the king appointed and called prophesying, and joined by all the people, so that his deeds are made known among the nations (1 Chr 16:4-36, 41; 25:1-7; 29:10-20).
+3. **Original terms.** הוֹדוּ לַיהוָה, hôdû la-YHWH, "give thanks to YHWH"; כִּי לְעוֹלָם חַסְדּוֹ, kî lᵉʿôlām ḥasdô, "for his steadfast love is for ever" (16:34, 41); לְהַזְכִּיר וּלְהוֹדוֹת וּלְהַלֵּל, lᵉhazkîr ûlᵉhôdôt ûlᵉhallēl, "to call to remembrance, to thank and to praise" (16:4); שִׁיר, šîr, "song"; הַנִּבְּאִים, hannibbᵉʾîm, "who prophesied" (25:1); בָּרוּךְ יְהוָה, bārûḵ YHWH, "blessed be YHWH" (29:10).
+4. **Includes and excludes.** Includes: the service of song in the house of YHWH appointed by David (1 Chr 6:16-32; 9:33; 15:16); the song of thanksgiving at the coming of the ark (16:8-36); the thanksgiving every morning and evening (23:30); the twenty-four courses of song (25); David's blessing and the assembly's (29:10-13, 20). Excludes: music as entertainment or royal display; praise of the king. The song at the founding of the second house (Ezra 3:10-11), in the same refrain, is cited by the Ezra record under g06.39 (unit U0469) and lies near this concept.
+5. **Belongs to.** U0040 (g01-041. Zion, the place YHWH chose for his dwelling), as g06.20 records it under g06.17 (the service of song is in the house, 1 Chr 6:16; the 1 Chronicles record relates it to the ark).
+6. **Contains.** None.
+7. **Books.** 1 Chronicles.
+8. **Merged records.** 1Chr.concept.10 (g06.20).
+9. **Open disagreements.** None.
+
+### U0460. Joy given by YHWH: "YHWH had made them rejoice"
+
+1. **Name.** "YHWH had made them rejoice" (kî-śimmᵉḥām YHWH): joy given by God in his worship and at his saving acts (śimḥâ gᵉḏôlâ; χαρὰ μεγάλη).
+2. **Description.** The great joy of God's people at what he has done, at victory, at the restored worship of his house and its feasts, at the understanding of his word, and at his salvation announced to all the people, is given by God himself (2 Chr 20:27; Ezra 6:22; Neh 8:10-12; 12:43; Luke 2:10).
+3. **Original terms.** כִּי־שִׂמְּחָם יְהוָה, kî-śimmᵉḥām YHWH, "for YHWH had made them rejoice" (2 Chr 20:27; Ezra 6:22); הָאֱלֹהִים שִׂמְּחָם, "God made them rejoice" (Neh 12:43); שִׂמְחָה, śimḥâ, "joy"; שִׂמְחָה גְדוֹלָה, śimḥāh ḡəḏôlāh, "great joy" (2 Chr 30:21-26; Ezra 3:12; Neh 8:17; 12:43); בְּחֶדְוָה, bᵉḥedwâ, "with joy" (Ezra 6:16, Aramaic); חֶדְוַת יְהוָה, ḥeḏwaṯ YHWH, "the joy of YHWH" (Neh 8:10); עַל הַהֵכִין הָאֱלֹהִים לָעָם, ʿal hahēḵîn hāʾĕlōhîm lāʿām, "because God had prepared it for the people" (2 Chr 29:36); χαρά, chara, "joy" (χαρὰ μεγάλη, "great joy", Luke 2:10); χαίρω, chairō, "rejoice"; ἀγαλλίασις, agalliasis, ἀγαλλιάομαι, agalliaomai, "exultation, exult"; εὐφραίνομαι, euphrainomai, "make merry".
+4. **Includes and excludes.** Includes: the joy that ends each restoration in 2 Chronicles (7:8-10; 15:15; 20:27; 23:18; 24:10; 29:30, 36; 30:21-26), Hezekiah's joy measured against Solomon's days (30:26); the joy at the founding of the second house, mixed with weeping (Ezra 3:12), at its dedication (6:16), and at the feast of unleavened bread, given by YHWH who turned the king's heart (6:22); the movement from weeping to joy at the reading of the law (Neh 8:9-12), the joy of booths (8:17) and of the dedication, which God gave (12:43); in Luke, joy at the births and the great joy for all the people (1:14, 44, 47; 2:10), Jesus rejoicing in the Spirit (10:21), names written in heaven (10:20), joy in heaven over the lost found (15), joy at the risen one (24:41, 52). Excludes: joy as the people's own achievement, or as a mood produced by success; mourning forbidden as such (Neh 9:1); joy without root (Luke 8:13); the joy of enemies (Luke 22:5; 23:8). The joy of Esther (g06.78, unit U0493) and the fasts turned to joy in Zechariah (g06.61, unit U0481) lie near it and are kept apart by g06.
+5. **Belongs to.** U0040 (g01-041. Zion, the place YHWH chose for his dwelling), as g06.22 records it under g06.17, by the 2 Chronicles record. g07.E13 records no broader concept.
+6. **Contains.** None.
+7. **Books.** 2 Chronicles, Ezra, Nehemiah, Luke.
+8. **Merged records.** 2Chr.P3.concept.10 (g06.22); Ezra.concept.16 (g06.22); Neh.concept.13 (g07.E13); Luke.P3.concept.28 (g07.E13).
+9. **Open disagreements.**
+   - Within the unit (writer's reading): g06.22 places the joy in YHWH's worship at his house and records it under the house of YHWH; g07.E13 places it at God's saving acts, including Luke's joy at the births, in heaven over the lost and at the risen one, and records no broader concept. The members judged them one idea (the same clause, שִׂמְּחָם, in Ezra 6:22 and Neh 12:43); whether the one concept is bound to the house is left open.
+   - Kept open by g07: whether joy in trials and in sharing Christ's sufferings (Jas 1:2; 1 Pet 1:6, 8; 4:13, within g07.E71, unit U0561, and g07.E70, unit U0560) is the same concept; the James and 1 Peter records place that joy within testing and suffering, and it is not merged here.
+   - With U0169 (g02.E060. Rejoicing before YHWH), for g06.22: g06 judged related but distinct (Deut 12:12, 18; 16:11, 14-15 וְשָׂמַחְתָּ לִפְנֵי יְהוָה ... כִּי יְבָרֶכְךָ and 2 Chr 30:21-26; Ezra 6:22; but g02.E060 is the commanded rejoicing of the worshippers at the chosen place, g06.22 joy that YHWH himself gives, שִׂמְּחָם, and the wording differs). g02 judged same idea (2 Chr 30:21 בְּשִׂמְחָה גְדוֹלָה and the rejoicing at the feasts in the house are the command of Deut 16:11, 14 at the place YHWH chooses; doubt: g06.22 is joy given, g02.E060 joy commanded).
+
+### U0461. Yahweh's house before his people's own houses
+
+1. **Name.** "My house which is desolate, while you run each to his own house" (Hag 1:9).
+2. **Description.** YHWH's dwelling comes before the comfort of his people's dwellings, and he judges a people who reverse that order of concern (Hag 1:4, 9).
+3. **Original terms.** הַעֵת לָכֶם אַתֶּם לָשֶׁבֶת בְּבָתֵּיכֶם סְפוּנִים וְהַבַּיִת הַזֶּה חָרֵב, haʿēt lāḵem ʾattem lāšeḇet bᵉḇāttêḵem sᵉpûnîm wᵉhabbayit hazzeh ḥārēḇ, "is it a time for you yourselves to dwell in your panelled houses, while this house lies desolate?" (1:4); יַעַן בֵּיתִי אֲשֶׁר־הוּא חָרֵב וְאַתֶּם רָצִים אִישׁ לְבֵיתוֹ, yaʿan bêtî ʾăšer-hûʾ ḥārēḇ wᵉʾattem rāṣîm ʾîš lᵉḇêtô, "because of my house which is desolate, while you run each to his own house" (1:9).
+4. **Includes and excludes.** Includes: the order of concern and the judgement on its reversal, given in Hag 1:9 as the cause (yaʿan) of the drought. Excludes: a rule against private houses as such. The Haggai record notes David's cedar house and the ark in curtains (2 Sam 7:2) and his vow (Ps 132:3-5) as observations, not links.
+5. **Belongs to.** U0040 (g01-041. Zion, the place YHWH chose for his dwelling), as g06.23 records it under g06.17 (the Haggai record).
+6. **Contains.** None.
+7. **Books.** Haggai.
+8. **Merged records.** Hag.concept.2 (g06.23).
+9. **Open disagreements.** None.
+
+### U0462. The glory of the house
+
+1. **Name.** The glory (kāḇôḏ) of this house, former and latter.
+2. **Description.** YHWH fills his house with glory and is glorified in it, and the latter glory of this house will be greater than its former glory (Hag 1:8; 2:3, 7, 9).
+3. **Original terms.** כָּבוֹד, kāḇôḏ, "glory, weight, splendour"; וְאֶכָּבְדָה, wᵉʾekkāḇᵉḏâ (qere; ketiv ואכבד), "and I will be glorified" (1:8); בִּכְבוֹדוֹ הָרִאשׁוֹן, biḵḇôḏô hāriʾšôn, "in its former glory" (2:3); וּמִלֵּאתִי אֶת־הַבַּיִת הַזֶּה כָּבוֹד, ûmillēʾtî ʾet-habbayit hazzeh kāḇôḏ, "and I will fill this house with glory" (2:7); גָּדוֹל יִהְיֶה כְּבוֹד הַבַּיִת הַזֶּה הָאַחֲרוֹן מִן־הָרִאשׁוֹן, gāḏôl yihyeh kᵉḇôḏ habbayit hazzeh hāʾaḥărôn min-hāriʾšôn, "greater will be the latter glory of this house than the former" (2:9).
+4. **Includes and excludes.** Includes: the building so that YHWH may be glorified (Hag 1:8), the former glory that makes the present house seem as nothing (2:3), the filling with glory (2:7) as his glory filled the first house (1 Kgs 8:11), and the greater latter glory (2:9). Excludes: human pride in the building. Zechariah's "I will be the glory in her midst" (Zech 2:9, in g06.47, unit U0039) lies near it.
+5. **Belongs to.** U0040 (g01-041. Zion, the place YHWH chose for his dwelling), as g06.24 records it under g06.17 (the Haggai record).
+6. **Contains.** None.
+7. **Books.** Haggai.
+8. **Merged records.** Hag.concept.10 (g06.24).
+9. **Open disagreements.**
+   - Whether kāḇôḏ in Hag 2:3, 7, 9 is splendour, the glory of YHWH's presence, or both, is undecided and handed on (Hag.ho.4).
+
+### U0463. Continuity with the first house
+
+1. **Name.** The second house as the first house restored (habbayit hāriʾšôn).
+2. **Description.** The second house is the same house of God restored, its vessels returned, its altar set on its own place, its materials brought as Solomon's were and its song by David's order, while the weeping of those who saw the first house is kept (Ezra 1:7; 3:3, 10-12; 5:11).
+3. **Original terms.** כְּלֵי בֵית־יְהוָה, kᵉlê ḇêt-YHWH, "the vessels of the house of YHWH" (1:7); עַל־מְכוֹנֹתָיו, ʿal-mᵉḵônōtāyw, "on its place (foundations)" (3:3); עַל־יְדֵי דָּוִיד, ʿal-yᵉḏê dāwîḏ, "by the direction of David" (3:10); הַבַּיִת הָרִאשׁוֹן, habbayit hāriʾšôn, "the first house" (3:12); וּמֶלֶךְ לְיִשְׂרָאֵל רַב בְּנָהִי, ûmeleḵ lᵉyiśrāʾēl raḇ bᵉnāhî, "and a great king of Israel built it" (5:11, Aramaic).
+4. **Includes and excludes.** Includes: the vessels counted out (Ezra 1:9-11), named in Cyrus' memorandum (6:5) and weighed at Ezra's coming (8:25-34); the elders' naming of Solomon's building as the house they rebuild (5:11). Excludes: a new cult or a new house replacing the first; denial of the loss (3:12). Haggai's "this house" in its former and latter glory (g06.24, unit U0462; Hag 2:3, 9) treats the two as one house and is linked by the Ezra analyst.
+5. **Belongs to.** U0040 (g01-041. Zion, the place YHWH chose for his dwelling), as g06.25 records it under g06.17 (the Ezra record).
+6. **Contains.** None.
+7. **Books.** Ezra.
+8. **Merged records.** Ezra.concept.4 (g06.25).
+9. **Open disagreements.** None.
+
+### U0464. Sojourners before God
+
+1. **Name.** "We are sojourners before you and settlers, as all our fathers were" (gērîm ... wᵉṯôšāḇîm).
+2. **Description.** God's people, even in the land and at the height of the kingdom, live before him as strangers and sojourners as the fathers did, their days a shadow and all they have his (1 Chr 29:14-16).
+3. **Original terms.** כִּי־גֵרִים אֲנַחְנוּ לְפָנֶיךָ וְתוֹשָׁבִים כְּכָל־אֲבֹתֵינוּ, kî-gērîm ʾănaḥnû lᵉpāneḵā wᵉṯôšāḇîm kᵉḵol-ʾăḇōtênû, "for we are sojourners before you and settlers, as all our fathers" (29:15); כַּצֵּל יָמֵינוּ עַל־הָאָרֶץ וְאֵין מִקְוֶה, kaṣṣēl yāmênû ʿal-hāʾāreṣ wᵉʾên miqweh, "our days on the earth are like a shadow, and there is no abiding" (29:15); כִּי־מִמְּךָ הַכֹּל, kî-mimmᵉḵā hakkōl, "for all is from you" (29:14).
+4. **Includes and excludes.** Includes: David's confession for the whole assembly (1 Chr 29:14-16), in the words of Abraham (Gen 23:4), the law of the land (Lev 25:23) and the psalm (Ps 39:13), and the fathers as few sojourners going from nation to nation (1 Chr 16:19-20). Excludes: the legal status of resident aliens in Israel (1 Chr 22:2), though the word is the same. Ezra's "we are slaves" (g06.107, unit U0517) lies near it in the confession of the people's standing before God, but the records and the wording (ʿăḇāḏîm, not gērîm) do not join them.
+5. **Belongs to.** None.
+6. **Contains.** None.
+7. **Books.** 1 Chronicles.
+8. **Merged records.** 1Chr.concept.12 (g06.28).
+9. **Open disagreements.**
+   - With U0544 (g07.E52. The chosen in the dispersion: God's people as sojourners among the nations): g06 judged related but distinct (1 Pet 1:1; 2:11 παρεπιδήμοις διασπορᾶς ... ὡς παροίκους καὶ παρεπιδήμους and 1 Chr 29:15, with Ps 39:13 כִּי גֵר אָנֹכִי עִמָּךְ תּוֹשָׁב, whose pair of words both take up; but g07.E52 is the chosen people scattered among the nations, g06.28 the people as sojourners before God even in the land; g06 had not checked the Greek of 1 Chr 29:15 against 1 Pet 2:11). g07 judged same idea (1 Pet 2:11 and 1:17 take the words of Gen 23:4 and Ps 39:13, which 1 Chr 29:15 repeats: God's people live before him as sojourners as the fathers did; doubt: g06.28 places the sojourning in the land, g07.E52 among the nations in dispersion).
+
+### U0465. The kingdom of YHWH and his throne, in the hand of David's sons
+
+1. **Name.** The kingdom of YHWH (malḵût YHWH; mamleḵet YHWH) and the throne of YHWH, in the hand of the sons of David.
+2. **Description.** The kingdom over Israel belongs to YHWH, who sets David's son in his own house and kingdom, so that the son sits on YHWH's throne, and who gives it to David and his sons by an enduring covenant, keeping a lamp for David through unfaithful kings (1 Chr 17:14; 28:5; 29:23; 2 Chr 13:8; 21:7).
+3. **Original terms.** וְהַעֲמַדְתִּיהוּ בְּבֵיתִי וּבְמַלְכוּתִי, wᵉhaʿămaḏtîhû bᵉḇêtî ûḇᵉmalḵûtî, "and I will set him in my house and in my kingdom" (1 Chr 17:14); כִּסֵּא מַלְכוּת יְהוָה, kissēʾ malḵût YHWH, "the throne of the kingdom of YHWH" (28:5); כִּסֵּא יְהוָה, kissēʾ YHWH, "the throne of YHWH" (29:23); לְךָ יְהוָה הַמַּמְלָכָה, lᵉḵā YHWH hammamlāḵâ, "yours, YHWH, is the kingdom" (29:11); יְהוָה מָלָךְ, YHWH mālāḵ, "YHWH reigns" (16:31); מַמְלֶכֶת יְהוָה בְּיַד בְּנֵי דָוִיד, mamleḵet YHWH bᵉyaḏ bᵉnê dāwîḏ, "the kingdom of YHWH in the hand of the sons of David" (2 Chr 13:8); עַל־כִּסְאוֹ לְמֶלֶךְ לַיהוָה, ʿal-kisʾô lᵉmeleḵ la-YHWH, "on his throne as king for YHWH" (2 Chr 9:8); הַבְּרִית אֲשֶׁר כָּרַת לְדָוִיד, habbᵉrît ʾăšer kārat lᵉḏāwîḏ, "the covenant he made with David" (21:7); נִיר, nîr, "lamp" (21:7); חַסְדֵי דָּוִיד, ḥasdê dāwîḏ, "the steadfast loves of David" (6:42).
+4. **Includes and excludes.** Includes: the change of "your house and your kingdom" (2 Sam 7:16) to "my house and my kingdom" (1 Chr 17:14); the throne three times called YHWH's (1 Chr 28:5; 29:23; 2 Chr 9:8); the kingdom turned to David by YHWH (1 Chr 10:14) and exalted for his people's sake (14:2); the confession that the kingdom is YHWH's (29:11); Abijah's word to the north (2 Chr 13:5-8); the covenant with David named where Kings does not (7:18; 21:7); YHWH's keeping of the lamp (21:7) and of the line (22:10-23:3); the book's end without a Davidic king but with the house to be rebuilt (36:23). Excludes: a kingdom held by human right or force (2 Chr 13:6-8), and the north's claim to the kingdom; the kingdoms of the nations, which are under YHWH's rule but are not called his throne.
+5. **Belongs to.** U0093 (g01-094. YHWH reigns: the kingship of YHWH), as g06.30 records it under g06.29 (YHWH's rule over all), by the 1 Chronicles record.
+6. **Contains.** U0025 (g01-026. The covenant with David: oath, seed and throne for ever), as g06.30 records g06.31 (The house of David), which is in that unit.
+7. **Books.** 1 Chronicles, 2 Chronicles.
+8. **Merged records.** 1Chr.concept.4 (g06.30); 2Chr.P3.concept.07 (g06.30).
+9. **Open disagreements.**
+   - Kept open by g06: the 2 Chronicles record joins the covenant with David to the kingdom in one concept; the 1 Chronicles record has the house of David (g06.31) as a narrower concept within the kingdom. g06 merged the 2 Chronicles record here and kept the 1 Chronicles house of David beneath it, so that both analysts' structures stand; if the covenant with David is found a concept of its own, the covenant part of 2Chr.P3.concept.07 bears on g06.31 (unit U0025).
+   - The Greek of 1 Chr 17:14 and 29:23 is handed on (1Chr.handon.8).
+
+### U0466. The Branch, my servant
+
+1. **Name.** "My servant the Branch" (ʿaḇdî ṣemaḥ); "a man whose name is Branch".
+2. **Description.** The Branch is the coming one whom YHWH will bring, who will build the temple of YHWH, bear majesty and rule on his throne, with a priest on his throne and a counsel of peace between them (Zech 3:8; 6:12-13).
+3. **Original terms.** הִנְנִי מֵבִיא אֶת־עַבְדִּי צֶמַח, hinnî mēḇîʾ ʾet-ʿaḇdî ṣemaḥ, "I am bringing my servant the Branch" (3:8); הִנֵּה־אִישׁ צֶמַח שְׁמוֹ וּמִתַּחְתָּיו יִצְמָח, hinnēh-ʾîš ṣemaḥ šᵉmô ûmittaḥtāyw yiṣmāḥ, "behold a man whose name is Branch, and from his place he will branch out" (6:12); וְהוּא־יִשָּׂא הוֹד וְיָשַׁב וּמָשַׁל עַל־כִּסְאוֹ, wᵉhûʾ-yiśśāʾ hôḏ wᵉyāšaḇ ûmāšal ʿal-kisʾô, "and he will bear majesty and sit and rule on his throne" (6:13); וַעֲצַת שָׁלוֹם, waʿăṣat šālôm, "and a counsel of peace" (6:13).
+4. **Includes and excludes.** Includes: the Branch announced to the high priest twice, still to come in Zech 3:8 and described in his work in 6:12-13, in the title taken from Jer 23:5; 33:15, with the crown on Joshua as the sign. Excludes: an identification with Zerubbabel or Joshua, which the text does not make.
+5. **Belongs to.** U0025 (g01-026. The covenant with David: oath, seed and throne for ever), as g06.32 records it under g06.31 (The house of David): the title is taken from Jer 23:5; 33:15, "a righteous Branch for David", and the Zechariah record names him the coming one of David's line.
+6. **Contains.** None.
+7. **Books.** Zechariah.
+8. **Merged records.** Zech.P3.concept.12 (g06.32).
+9. **Open disagreements.**
+   - Whether the Branch and Haggai's chosen servant (g06.13, unit U0457) are one figure: see U0457.
+   - Whether the Branch and the king who comes (g06.62, unit U0482) are one figure: the Zechariah record holds that the text does not identify them.
+   - Whether Zech 6:13 joins king and priest in one person or two is handed on (H-Zech-10).
+   - With U0096 (g01-097. YHWH's anointed king, whom he calls "my son"), for G05-057 (The house of David judged, and the David whom YHWH raises: the righteous Branch, "my servant David"): g06 judged own narrower (Zech 3:8; 6:12 take the title from Jer 23:5 וַהֲקִמֹתִי לְדָוִד צֶמַח צַדִּיק and 33:15, which G05-057 holds with "my servant David", Ezek 34:23-24; the Branch of Zechariah is the Branch of Jeremiah announced again, and G05-057 is broader; doubt: g06.32 adds the building of the temple, the throne and the priest beside it, Zech 6:12-13, which the Jeremiah wording does not have). g05 judged same idea (Jer 23:5; 33:15 אַצְמִיחַ לְדָוִד צֶמַח צְדָקָה and Zech 3:8; 6:12: the same coming one of David's line; doubt: in Zechariah the Branch builds the temple and a priest sits beside him, and g06.32 may be judged narrower).
+
+### U0467. YHWH stirs the spirit and turns the heart
+
+1. **Name.** "YHWH stirred up the spirit" (hēʿîr YHWH ʾet-rûaḥ).
+2. **Description.** YHWH moves the wills of foreign kings and of his own people to resolve and act for his purpose, so that kings decree, fund and protect the building of his house and his people go up and work on it (Hag 1:14; Ezra 1:1, 5; 6:22; 7:27).
+3. **Original terms.** וַיָּעַר יְהוָה אֶת־רוּחַ, wayyāʿar YHWH ʾet-rûaḥ, "and YHWH stirred the spirit" (Hag 1:14); הֵעִיר יְהוָה אֶת־רוּחַ כֹּרֶשׁ, hēʿîr YHWH ʾet-rûaḥ kōreš, "YHWH stirred the spirit of Cyrus" (Ezra 1:1); לְכֹל הֵעִיר הָאֱלֹהִים אֶת־רוּחוֹ, lᵉḵōl hēʿîr hāʾĕlōhîm ʾet-rûḥô, "everyone whose spirit God had stirred" (Ezra 1:5); וְהֵסֵב לֵב מֶלֶךְ־אַשּׁוּר עֲלֵיהֶם, wᵉhēsēḇ lēḇ meleḵ-ʾaššûr ʿălêhem, "and he had turned the heart of the king of Assyria to them" (Ezra 6:22); אֲשֶׁר נָתַן כָּזֹאת בְּלֵב הַמֶּלֶךְ, ʾăšer nātan kāzōʾt bᵉlēḇ hammeleḵ, "who put such a thing in the heart of the king" (Ezra 7:27); וַיַּט־עָלֵינוּ חֶסֶד לִפְנֵי מַלְכֵי פָרַס, wayyaṭ-ʿālênû ḥeseḏ lip̄nê malḵê p̄āras, "and he extended steadfast love to us before the kings of Persia" (Ezra 9:9).
+4. **Includes and excludes.** Includes: the stirring of the spirit of Zerubbabel, Joshua and all the remnant of the people (Hag 1:14); of Cyrus and of the heads of the fathers' houses (Ezra 1:1, 5; 2 Chr 36:22); the turning of the king's heart and the putting of the thing in his heart (Ezra 6:22; 7:27); steadfast love extended before the kings (Ezra 7:28; 9:9). Excludes: persuasion by the prophet alone (the text names YHWH as the agent after the people's obedience, Hag 1:12-14); any claim that the kings act independently of him or that their favour is earned by their own piety.
+5. **Belongs to.** U0093 (g01-094. YHWH reigns: the kingship of YHWH), as g06.33 records it under g06.29 (YHWH's rule over all): the stirring of kings is part of it (1 Chr 5:26; 2 Chr 36:22), the stirring of his own people is not, which is why g06 kept this as a concept of its own. Agreed: U0199 (g02.E104. YHWH rules the counsels of men), by G05-066 (YHWH's ordering of events), which g05 judged broader and g06 judged broader (1 Kgs 12:15 = 2 Chr 10:15 כִּי־הָיְתָה נְסִבָּה; Ezra 1:1 לִכְלוֹת דְּבַר־יְהוָה ... הֵעִיר יְהוָה; 1 Chr 5:26). g06 and g02 judged g06.33 and g02.E104 related but distinct.
+6. **Contains.** None.
+7. **Books.** Haggai, Ezra.
+8. **Merged records.** Hag.concept.7 (g06.33); Ezra.concept.2 (g06.33).
+9. **Open disagreements.**
+   - Kept open by g06: whether Esther's favour at the court (g06.86, unit U0501) is a form of this concept; see U0501.
+   - "The king of Assyria" in Ezra 6:22 is handed on (Ezra.ho.4).
+   - With U0455 (g06.11. The hand of God on those who seek him), for g07.E06: g07 judged g07.E06 broader than g06.33 (Neh 2:12; 7:5 with Ezra 7:27; 1:1, 5: God moves the will of his servant and of kings for his work; doubt: g06.33 is stated in the stirring of the spirit, which Nehemiah does not use). g06 made no judgement of the pair.
+
+### U0468. The prophets YHWH sends, and the response to his word by them
+
+1. **Name.** The word of YHWH by the hand of his prophets (bᵉyaḏ hannᵉḇîʾîm), and the hearing or refusing of it.
+2. **Description.** YHWH sends his prophets, his messengers, early and persistently, out of compassion for his people, to bring them back and to speak his own word, and the outcome for the people follows their response: those who refused were overtaken by his words and his wrath, and those who heard his voice in the prophet's words prospered in the work (2 Chr 20:20; 36:15-16; Zech 1:4-6; 7:12; Hag 1:12-13; Ezra 5:1-2; 6:14).
+3. **Original terms.** וַיִּשְׁלַח יְהוָה ... בְּיַד מַלְאָכָיו הַשְׁכֵּם וְשָׁלוֹחַ כִּי־חָמַל עַל־עַמּוֹ, wayyišlaḥ YHWH ... bᵉyaḏ malʾāḵāyw haškēm wᵉšālôaḥ kî-ḥāmal ʿal-ʿammô, "and YHWH sent ... by the hand of his messengers, rising early and sending, because he had compassion on his people" (2 Chr 36:15); הַאֲמִינוּ בִנְבִיאָיו וְהַצְלִיחוּ, haʾămînû ḇinḇîʾāyw wᵉhaṣlîḥû, "believe his prophets and prosper" (2 Chr 20:20); הַנְּבִיאִים הָרִאשֹׁנִים, hannᵉḇîʾîm hāriʾšōnîm, "the former prophets" (Zech 1:4; 7:7, 12); דְּבָרַי וְחֻקַּי ... הֲלוֹא הִשִּׂיגוּ אֲבֹתֵיכֶם, dᵉḇāray wᵉḥuqqay ... hălôʾ hiśśîḡû ʾăḇōtêḵem, "my words and my statutes ... did they not overtake your fathers?" (Zech 1:6); וַיִּשְׁמַע ... בְּקוֹל יְהוָה אֱלֹהֵיהֶם וְעַל־דִּבְרֵי חַגַּי הַנָּבִיא כַּאֲשֶׁר שְׁלָחוֹ יְהוָה, "and they obeyed the voice of YHWH their God and the words of Haggai the prophet, as YHWH had sent him" (Hag 1:12); חַגַּי מַלְאַךְ יְהוָה בְּמַלְאֲכוּת יְהוָה, ḥaggay malʾaḵ YHWH bᵉmalʾăḵût YHWH, "Haggai, the messenger of YHWH, with the message of YHWH" (Hag 1:13); בְּיַד־חַגַּי, bᵉyaḏ-ḥaggay, "by the hand of Haggai" (Hag 1:1); מַשָּׂא דְבַר־יְהוָה ... בְּיַד מַלְאָכִי, maśśāʾ dᵉḇar-YHWH ... bᵉyaḏ malʾāḵî, "the burden of the word of YHWH ... by the hand of Malachi (my messenger)" (Mal 1:1); בְּשֻׁם אֱלָהּ יִשְׂרָאֵל, bᵉšum ʾĕlāh yiśrāʾēl, "in the name of the God of Israel" (Ezra 5:1, Aramaic); וּמַצְלְחִין בִּנְבוּאַת, ûmaṣlᵉḥîn binḇûʾat, "and they prospered through the prophesying" (Ezra 6:14, Aramaic).
+4. **Includes and excludes.** Includes: the prophets, seers and men of God sent at each turning of the history of the kings, the outcome of each reign following the response to the word, and the history itself written by prophets (2 Chr 11-36; 36:15-16); the former prophets, whose words and statutes, sent by YHWH's spirit, outlasted both prophets and hearers and came upon those who refused them, with the great wrath that followed (Zech 1:4-6; 7:7-12), and the present prophets set in their line (8:9); the hearing of the word sent by the hand of Haggai as YHWH's own voice, with the fear of YHWH that answers it (Hag 1:1, 12-13); the book of Malachi as YHWH's own speech laid on Israel by his messenger, YHWH speaking in the first person throughout (Mal 1:1-2); Haggai and Zechariah prophesying in the name of the God of Israel, standing with the builders, so that the building resumes before any decree and prospers (Ezra 5:1-2; 6:14). Excludes: false prophets who say what the king wants (2 Chr 18:5-11), and the false guidance of teraphim and diviners (g06.52, unit U0475); obedience to the prophet as a man apart from his sending (Hag 1:12, kaʾăšer šᵉlāḥô); the prophet's own opinion; royal permission as the cause of the resumption of the building (Ezra 5:1-2 comes before any new decree).
+5. **Belongs to.** None.
+6. **Contains.** U0117 (g01-118. The word of God that does not fail), as g06.36 records g06.37 (The word of YHWH fulfilled), which is in that unit.
+7. **Books.** 2 Chronicles, Haggai, Zechariah, Malachi, Ezra.
+8. **Merged records.** 2Chr.P3.concept.08 (g06.36); Hag.concept.8 (g06.36); Zech.P3.concept.4 (g06.36); Mal.concept.24 (g06.36); Ezra.concept.18 (g06.36).
+9. **Open disagreements.**
+   - Brought by g06 for the director's judgement: this merge of five records. For: the text joins them: 2 Chr 36:15-16 and Zech 7:11-12 tell the same sending and refusal with the wrath that followed, and the 2 Chronicles record cites Zech 1:4; 2 Chr 20:20 ("believe his prophets and prosper", haṣlîḥû) and Ezra 6:14 ("they prospered through the prophesying", maṣlᵉḥîn) state the same outcome of hearing; the Haggai record cites Ezra 5:1-2; 6:14 as the uptake of Haggai's prophesying; Hag 1:1, 13 and Mal 1:1 use the same terms, "by the hand of" and "messenger of YHWH". Against: each analyst compiled a narrower idea (the prophets sent and refused; obedience to the prophet's word; the word that overtakes; the book as YHWH's speech; the prophetic word as the power of the building), and some may be kept as narrower concepts under this entry.
+   - Malachi's line of messengers (g06.98, unit U0510), which includes the prophet of Mal 1:1 and the priest of 2:7, overlaps this entry; g06 kept the messenger sent before YHWH's coming apart.
+   - Zechariah's words that overtake (Zech 1:6) touch the word fulfilled (g06.37, unit U0117) as well; g06 merged the record here, where its main content lies.
+   - Speakers in Chronicles who use the words of other prophets are handed on (2Chr.P3.handed.02).
+   - With U0139 (g02.E019. Hearing YHWH's voice and doing his word), for G05-024 (Hearing YHWH's voice, and rebellion against his mouth): g06 judged same idea (the same sending and refusal in the same words: Jer 7:25-26 וָאֶשְׁלַח ... הַשְׁכֵּם וְשָׁלֹחַ וְלוֹא שָׁמְעוּ אֵלַי and 2 Chr 36:15-16; Zech 1:4; 7:7, 12; one idea seen from its two ends; doubt: G05-024 is centred on hearing YHWH's voice, Jer 7:23, with the prophets as the means). g05 judged related but distinct (the same sending and not hearing, but in g05's entries the sending is G05-032, unit U0336, and G05-024 is the hearing of the word sent).
+   - With U0571 (g07.E84. The prophet sent and rejected), for g07.E84: g06 judged same idea (Luke 11:49-51 ἀποστελῶ εἰς αὐτοὺς προφήτας ... ἀπὸ αἵματος Ἅβελ ἕως αἵματος Ζαχαρίου, taking in 2 Chr 24:20-22, and 13:34, with 2 Chr 24:19; 36:16: prophets sent, refused and killed, and judgement following; doubt: g07.E84 applies the pattern to Jesus and includes prophets sent to outsiders, Luke 4:25-27, a later disclosure to be recorded apart from what Chronicles' first hearers could understand). g07 judged own narrower (g06.36 is the sending and the response either way, g07.E84 the sending and the rejection; 2 Chr 36:15-16; Luke 11:51 names Zechariah).
+   - With U0571, for g10 E111 (The rejection of the prophets and the righteous blood coming on this generation): g06 judged same idea (Matt 23:34-35 ἀποστέλλω πρὸς ὑμᾶς προφήτας ... ἕως τοῦ αἵματος Ζαχαρίου with 2 Chr 24:20-22; 36:15-16 עַד־לְאֵין מַרְפֵּא; doubt: Matthew names Zechariah "son of Barachiah", as Zech 1:1, while 2 Chr 24:20 has the son of Jehoiada, a question for the Matthew analysts; E111 joins "this generation", which Chronicles does not have). g10 judged related but distinct (both are God sending his prophets persistently and their being refused, with wrath following, 2 Chr 36:15-16; Matt 23:34-36; 21:34-36; doubt: g06.36 includes those who heeded and were spared, E111 the blood coming on this generation).
+
