@@ -301,3 +301,30 @@ handed-on.jsonl has 13 records:
 - Hosea 1:1
 
 No passage boundaries are corrected.
+
+## Step 8 (concepts for the council)
+
+I reread these notes from step 1 onward before compiling. concepts.jsonl has 30 concepts. Five are stated once in the book, and each of those has its places elsewhere in Scripture: YHWH reveals his counsel (3:7); prepare to meet your God (4:12); YHWH passes through (5:17); the nations called by YHWH's name (9:12); rejecting the Torah (2:4).
+
+Containment:
+- The word of YHWH contains his revealing of his counsel.
+- Justice and righteousness contain justice in the gate.
+- The day of YHWH contains prepare to meet your God.
+- The name of YHWH and the raising of David's booth both contain the nations called by his name.
+
+Ideas from the earlier notes or my own reading that I no longer judge to be concepts, and why:
+- The earthquake (1:1). It is an event and a referent, not an idea the author develops. The shaking in 8:8 and 9:1, 5 is covered by the creator concept.
+- The plumb line. The sense of «אֲנָךְ» is undecided, and what the vision means is carried by "YHWH will no longer pass by".
+- The sieve (9:9). It is an image within the concept of the remnant.
+- The cows of Bashan, the laden cart, the basket of summer fruit, horses on rock. These are images (images.jsonl) that serve the concepts of luxury, inescapable judgement and the end.
+- Astral idolatry (Sikkuth, Kiyyun, 5:26). The sense and tense are undecided, so it is not made a concept. The oaths by other gods (8:14) are included under worship rejected.
+- The sabbath and new moon (8:5). They are named only as the setting of the traders' fraud and are included under oppression of the poor. The book does not develop the sabbath as an idea.
+- Nazirites (2:11-12). They are included under YHWH's saving acts (election) and the word silenced. Their vow is not developed.
+- The "king's sanctuary" (7:13). It is included under the word silenced and worship rejected.
+- The calf of Bethel. It is not named in Amos. The relation to Exod 32 is recorded as a link (a3) and in the concept of visitation, not as a concept of its own.
+- The covenant curses as a separate concept. They are included under "returning to YHWH refused under the covenant strokes", because Amos presents the curses only as strokes meant to turn Israel back.
+- "Fall and rise" as a separate concept. It is included under the raising of David's booth, where 5:2 is answered.
+
+## Prayer at the close
+
+I prayed at the close in thanksgiving to the Lord for His word in Amos, asking forgiveness for any error I have made in handling it, that what is wrong in this work be corrected and what is true serve His glory, and that His people hear His word and seek Him and live, in the name of Jesus.
