@@ -313,3 +313,20 @@ The three last sections are marked by 48.22 = 57.21 and 66.24. The single servan
 ### The speakers and hearers (summary of the first reading)
 - The book is presented as Isaiah's vision; first-person prophetic narration in 6; 8; 21.2-4, 10; 22.4, 14; 24.16; 25.1?; the third-person narrative in 7; 20; 36-39. Within 40-66 the speaker is mostly YHWH; the servant speaks in 49.1-6; 50.4-9; an unnamed "I" in 48.16b; 61.1-3; 61.10; 62.1 (YHWH or the prophet; 62.1 "I will not keep silent" — likely YHWH, cf. 65.6 and 42.14, but uncertain); a community "we" in 53.1-6; 59.9-15a; 63.7-64.11.
 - The first hearers of chs. 1-39: Judah and Jerusalem under Uzziah-Hezekiah (1.1). Chs. 40-55 address Jacob/Israel and Zion as in Babylonian exile (43.14; 47; 48.20; 52.11) and as Jerusalem ruined (44.26; 49.19; 51.3; 52.9); chs. 56-66 address a community in the land with a temple question (56.5-7; 66.1-6) and a burnt temple (64.10). The superscription assigns the whole to Isaiah's vision (1.1). The text itself presents 40-66 as spoken to those who will hear of the fall of Babylon and the decree of Cyrus (44.28; 45.1) as things declared beforehand (41.26; 44.7-8; 46.10; 48.3-6). The question of authorship and date I take from the facts file and do not decide by preference.
+
+## Steps 5-8 (word senses, synopses, corrections and handed-on matters, concepts)
+
+- Step 5: twenty word senses are recorded in word-senses.jsonl (Isa.P3.WS01-WS20). The Qumran reading «light» at 53.11 is recorded as reported only, because no copy of the Qumran Isaiah scrolls is held in the source library (Isa.P3.WS15).
+- Step 6: a new synopsis is written for each of the 309 passages, the 43 sections and the book (synopses.jsonl, 353 records). The one-sentence synopsis of the book «in the whole» is left to the synthesis, which writes it in the light of the whole of Scripture.
+- Step 7: forty-two corrections to the matrix (corrections.jsonl). Most of them supply what the Pass 2 claims leave out, where a claim stops before the centre of its passage. Some separate claims that were copied across neighbouring passages (5.20-22; 17.7-11; 19.18-25; 63.15-64.3). The claims of 59.9-21 were shifted by one passage. Fifteen matters are handed on (handed-on.jsonl, Isa.P3.H01-H15).
+- Step 8: I reread these notes in full, with the candidate list above, and compiled 32 concepts (concepts.jsonl, Isa.P3.CON01-CON32). Every concept named in a synopsis is one of them.
+
+### Candidates left out of concepts.jsonl, and why
+- «The Holy One of Israel» is a title, not a concept. It is recorded with the titles and folded into the concept of YHWH's holiness (Isa.P3.CON01).
+- «The highway» is an image within the new exodus. It is recorded under the new exodus (Isa.P3.CON17) and not as a concept of its own.
+- «The nations' worship / Egypt and Assyria my people» is merged into «the nations come to Zion» (Isa.P3.CON22), because the book does not separate the two.
+- «In that day» is an expression (Isa.P3.E03), and the concept it points to is the day of YHWH (Isa.P3.CON26).
+- «Zion's new name» and «the one servant becoming the servants» are kept as parts of Zion (Isa.P3.CON21) and of the servant (Isa.P3.CON15). They are not separate concepts.
+
+### Prayer at the close
+I gave thanks to God for the work completed. I asked forgiveness for any error I have brought into the record of his word, and asked that he correct it through those who come after. I prayed that what is written serve the understanding of his word and the hallowing of his name, in the name of Jesus.
