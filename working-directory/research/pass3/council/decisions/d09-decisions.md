@@ -410,3 +410,158 @@ Member d09. Share: /home/user/scratch/council-joint/decide-d09.json (cross-unit 
 
 **Change to the list.** No merge. U0784 is placed beneath U0586 (relation "own is narrower" for U0784), the disputed tag on its Belongs to field being replaced by the council's decision when approved. The difference between Rom 13:1 and 1 Pet 2:13 is recorded in both units.
 
+## 30. U0587 and U0575 (Christ as example and sin-bearer; following Jesus)
+
+**Question.** Whether 1 Pet 2:21 ("leaving you an example, that ye should follow his steps", ἐπακολουθήσητε τοῖς ἴχνεσιν αὐτοῦ), within U0587, belongs with following Jesus in U0575 (Following Jesus: denying oneself, taking up the cross, leaving all), so that the two are one concept (U0587, from g07.E88).
+
+**Entries and records.** U0587 merges g07.E103 (`1Pet.P3.concept.17`); U0575 merges g07.E88 (`Luke.P3.concept.40`), g10.E114 (`Matt.P3.concept.18`) and g11.059 (`Mark.P3.concept.discipleship`). g07 kept them apart.
+
+**Options and support.**
+- One concept. Following Christ in suffering in both: «εἴ τις θέλει ὀπίσω μου ἔρχεσθαι, ἀρνησάσθω ἑαυτὸν καὶ ἀράτω τὸν σταυρὸν αὐτοῦ καθ’ ἡμέραν, καὶ ἀκολουθείτω μοι» (Luke 9:23) and «εἰς τοῦτο γὰρ ἐκλήθητε, ὅτι καὶ Χριστὸς ἔπαθεν ὑπὲρ ὑμῶν, ὑμῖν ὑπολιμπάνων ὑπογραμμὸν ἵνα ἐπακολουθήσητε τοῖς ἴχνεσιν αὐτοῦ» (1 Pet 2:21).
+- Two concepts. 1 Peter joins the example to the sin-bearing (2:24) and to suffering unjustly for doing good (2:19-20), not to leaving all; the Gospels' following is the call to come after Jesus, leaving work, house and possessions.
+
+**Decision and reason.** Two concepts; 1 Pet 2:21 is a place of both. U0587 is Christ's own suffering seen in two respects, as the example and as the bearing of sins (2:21-24; 3:18); its centre is Christ. U0575 is the call to the disciple to come after Jesus at the cost of self, cross and possessions; its centre is the disciple's following. 1 Pet 2:21 states the disciple's side in the Gospels' terms, calling the hearers to follow his steps in suffering, and the cross carried after him (Luke 9:23; 14:27) and the steps followed in suffering (1 Pet 2:21) speak of one thing. The rest of U0587 (the sin-bearing, Isa 53) is not in U0575, and the leaving of all in U0575 is not in 1 Peter. The two concepts meet in this verse and are not one.
+
+**Change to the list.** No merge. 1 Pet 2:21 is added as a place of U0575 under Includes, with the note that 1 Peter states following in suffering and not the leaving of possessions; each unit records the other as related. The open question in U0587 is recorded as decided.
+
+## 31. U0587 and U0366 (Christ as sin-bearer; redemption by the precious blood)
+
+**Question.** Whether U0587 and redemption by the blood within U0366 (YHWH the Redeemer: redemption awaited and accomplished), which the 1 Peter record calls "the same work", are one concept (U0587, g07.E103).
+
+**Entries and records.** U0587 merges g07.E103; U0366 merges g04.41 (`Isa.P3.CON16`) and g07.E66 (`Luke.P3.concept.10`, `1Pet.P3.concept.8`). g07 kept them apart.
+
+**Options and support.**
+- One concept. Both are Christ's death for his people in 1 Peter: redeemed «τιμίῳ αἵματι ὡς ἀμνοῦ ἀμώμου καὶ ἀσπίλου Χριστοῦ» (1:18-19), and «ὃς τὰς ἁμαρτίας ἡμῶν αὐτὸς ἀνήνεγκεν ἐν τῷ σώματι αὐτοῦ ἐπὶ τὸ ξύλον» (2:24). The record names them the same work.
+- Two concepts. 1 Peter names them in different words and settings: redemption from the futile way of life by a price (λυτρόω, 1:18), and sin-bearing and example in the call to suffer patiently (2:21-25).
+
+**Decision and reason.** Two concepts, related. The work is one event, Christ's death, but the ideas the authors return to are distinct. U0366 is the idea of redemption, God taking back his people, named from Isaiah's Redeemer through Luke's awaited redemption to 1 Peter's price of blood; its terms are λύτρωσις and λυτρόω and גָּאַל. U0587 is the idea of the righteous Servant's suffering as example and as sin-bearing, in the words of Isa 53. 1 Peter uses each idea in its own setting and wording (1:18-19; 2:21-25). One event spoken of in two connected ideas is two concepts, with the relation recorded; the identity of the event is a matter of referent, not of concept.
+
+**Change to the list.** No merge. Both units record the other as related, naming 1 Pet 1:18-19 and 2:24. The open question in U0587 is recorded as decided.
+
+## 32. U0588 and U0553 (the shepherd and overseer of souls; the lost sought and the wanderer turned back)
+
+**Question.** Whether the shepherd to whom the straying sheep have returned (1 Pet 2:25), within U0588, belongs with the lost sought and found in Luke and the wanderer turned back in James, U0553 (U0588, from g07.E62 b).
+
+**Entries and records.** U0588 merges g07.E104 (`1Pet.P3.concept.18`) and g11.027 (`John.P3.concept.20`, `Mark.P3.concept.shepherd`); U0553 merges g07.E62 (`Jas.P3.concept.33`, `Luke.P3.concept.08`). g07 kept them apart.
+
+**Options and support.**
+- One concept. Both take up Ezek 34:16 «אֶת־הָאֹבֶדֶת אֲבַקֵּשׁ וְאֶת־הַנִּדַּחַת אָשִׁיב»: Luke 19:10 «ζητῆσαι καὶ σῶσαι τὸ ἀπολωλός» and the shepherd who seeks the lost sheep (15:4-7); 1 Pet 2:25 «ἦτε γὰρ ὡς πρόβατα πλανώμενοι, ἀλλὰ ἐπεστράφητε νῦν ἐπὶ τὸν ποιμένα»; Jas 5:19-20 uses the same pair of verbs, πλανάω and ἐπιστρέφω.
+- Two concepts. U0588 is Christ as shepherd and overseer, who lays down his life, gathers the flock, is struck, goes before them, and sets the elders to shepherd under him as chief shepherd (John 10; Mark 14:27-28; 1 Pet 5:2-4). U0553 is the seeking of the lost and the turning back of the wanderer, by God, by the Son of Man and by a brother.
+
+**Decision and reason.** Two concepts, overlapping in one place. The shepherd concept is wider than the seeking (it holds the laying down of life, the one flock, the striking of the shepherd, the under-shepherds), and the seeking concept is wider than the shepherd (it holds the woman's coin, the father's son, and a brother who turns a sinner back, Jas 5:19-20, with no shepherd in view). In 1 Pet 2:25 the two ideas touch: the straying (πλανώμενοι) brought back (ἐπεστράφητε) is the matter of U0553, and the one to whom they return is the shepherd of U0588; Luke 15:4-7 likewise holds a shepherd who seeks. The ground shared is the Ezek 34:16 figure. Neither contains the other, and the authors connect the two only in these places; they are related concepts with shared places.
+
+**Change to the list.** No merge. Each unit names the other under Includes and excludes as related, with the shared places (Ezek 34:16; Luke 15:4-7; 19:10; 1 Pet 2:25; Jas 5:19-20). The open question in U0588 is recorded as decided.
+
+## 33. U0590 and U0574 ("All authority hath been given unto me in heaven and on earth", Matt 28:18)
+
+**Question.** Whether Matt 28:18, within U0574 (The authority of Jesus), is the same exaltation as U0590 (Christ seated at the right hand of God, exalted above every power), a question g10 E50 left to the joint merge (U0590, g10 E50).
+
+**Entries and records.** U0590 merges g07.E106, g08.E114, g10 E50 and g11.086; U0574 merges g07.E87 (`Luke.P3.concept.38`), g10.E117 (`Matt.P3.concept.26`) and g11.050 (`Mark.P3.concept.authority`).
+
+**Options and support.**
+- One concept (for Matt 28:18). After the resurrection, authority given to Jesus over heaven and earth: «Ἐδόθη μοι πᾶσα ἐξουσία ἐν οὐρανῷ καὶ ἐπὶ τῆς γῆς» (Matt 28:18), as Eph 1:20-22 «ὑπεράνω πάσης ἀρχῆς καὶ ἐξουσίας» and 1 Pet 3:22 «ὑποταγέντων αὐτῷ ἀγγέλων καὶ ἐξουσιῶν καὶ δυνάμεων»; Dan 7:14 «וְלֵהּ יְהִיב שָׁלְטָן», which the Old Greek renders «καὶ ἐδόθη αὐτῷ ἐξουσία», gives the passive of giving with authority.
+- Two concepts. U0574 is the authority Jesus exercises in his ministry, to teach, command spirits, forgive sins and give authority to the Twelve, and the question by what authority he acts; Matt 28:18 belongs with that concept in Matthew's own wording (ἐξουσία, 7:29; 9:6-8; 21:23-27).
+
+**Decision and reason.** Two concepts; Matt 28:18 is a place of U0590 as well as of U0574. U0574 and U0590 are distinct ideas: the authority Jesus has and uses on earth during his ministry (Mark 2:10 «ἐξουσίαν ἔχει ὁ υἱὸς τοῦ ἀνθρώπου ἐπὶ τῆς γῆς»), and his exaltation after the resurrection above every power. Matt 28:18 belongs to the second in substance: it is spoken by the risen Jesus, the authority is given (aorist passive) and it extends to heaven, which is the exaltation that Eph 1:20-22 and 1 Pet 3:22 state with the session; and it is given in the words of Dan 7:14 as the Old Greek has them. It also carries Matthew's word ἐξουσία through to the end of his book, so it stays a place of U0574. It is not the session at the right hand by name, but U0590's description already reaches beyond the session to exaltation above every power. Later Scripture's joining (Eph 1:20-22) is recorded apart from the first hearers' understanding of Dan 7:14.
+
+**Change to the list.** No merge. Matt 28:18 is added as a place of U0590 under Includes (exaltation over heaven and earth after the resurrection), and stays in U0574; each unit names the other as related. The open question in U0590 is recorded as decided.
+
+## 34. U0590: the proclamation to the spirits in prison (1 Pet 3:19-20)
+
+**Question.** Whether the proclamation to the spirits in prison (1 Pet 3:19-20), held in U0590 through g07.E106 only, is part of the concept of Christ seated at the right hand, exalted above every power, or a concept of its own (U0590, writer's note, with H-1Pet-05).
+
+**Entries and records.** U0590 merges g07.E106 (`1Pet.P3.concept.22`), g08.E114 (`Heb.P3.C.004`), g10 E50 (`Eph.P3.C005`, `Col.concept.22`) and g11.086 (`Mark.P3.concept.right-hand`, `Acts.P3.concept.06`). The identity of the spirits is handed on (H-1Pet-05).
+
+**Options and support.**
+- Part of U0590. 1 Peter frames 3:18-22 as one movement of Christ from death to the right hand: «θανατωθεὶς μὲν σαρκὶ ζῳοποιηθεὶς δὲ πνεύματι· ἐν ᾧ καὶ τοῖς ἐν φυλακῇ πνεύμασιν πορευθεὶς ἐκήρυξεν» (3:18-19) and «ὅς ἐστιν ἐν δεξιᾷ θεοῦ πορευθεὶς εἰς οὐρανὸν ὑποταγέντων αὐτῷ ἀγγέλων καὶ ἐξουσιῶν καὶ δυνάμεων» (3:22); the same participle πορευθείς at both points, and the passage ends with spirits, angels and powers subject to him.
+- A concept of its own. The three other entries are the session alone; the proclamation to the spirits is a single statement, whose content and hearers the text does not explain; and 1 Peter joins it to Noah's days and baptism as antitype (3:20-21, U0591).
+
+**Decision and reason.** One concept; the proclamation stays within U0590, as the first step of the movement that ends at the right hand. 1 Peter returns to no separate idea of a proclamation to spirits: the statement occurs once, and a single statement does not make a concept. What 1 Peter connects it with is the exaltation: he who was put to death and made alive went (πορευθείς) and proclaimed, and went (πορευθείς) into heaven, and is at God's right hand with angels, authorities and powers subjected to him. Whether the spirits are those of Gen 6:1-4 and of U0635 (the sin of the angels, 2 Pet 2:4; Jude 6) is a question of referent, handed on (H-1Pet-05); that tie is recorded as an observation, not as a relation of concepts, and later disclosure is kept apart from what the first hearers would understand.
+
+**Change to the list.** None. The writer's note in U0590 is recorded as answered; the referent of the spirits in prison stays with H-1Pet-05, and the possible tie to U0635 is recorded as an observation for the concept study.
+
+## 35. U0591 and John's baptism of repentance (Luke 3:3, within U0554 and U0555)
+
+**Question.** Whether John's baptism of repentance for the forgiveness of sins (Luke 3:3), now within U0554 (The forgiveness of sins) and U0555 (Repentance and turning, with the fruit it bears), belongs with U0591 (Baptism as antitype of the flood) (U0591, g07.E107).
+
+**Entries and records.** U0591 merges g07.E107 (`1Pet.P3.concept.23`); U0554 merges g07.E63, g08.E17 and g10.E55; U0555 merges g07.E64, g07.E96, g10.E108 and g12.E22. No Luke record compiles baptism; g07 kept them apart.
+
+**Options and support.**
+- One concept. Both are baptism, both concern the conscience and sins before God: «κηρύσσων βάπτισμα μετανοίας εἰς ἄφεσιν ἁμαρτιῶν» (Luke 3:3) and «ὃ καὶ ὑμᾶς ἀντίτυπον νῦν σῴζει βάπτισμα, οὐ σαρκὸς ἀπόθεσις ῥύπου ἀλλὰ συνειδήσεως ἀγαθῆς ἐπερώτημα εἰς θεόν» (1 Pet 3:21).
+- Two concepts. 1 Peter's baptism saves "through the resurrection of Jesus Christ" and is the antitype of the flood through which eight souls were brought; Luke's is John's preaching of repentance before the coming one.
+
+**Decision and reason.** Two concepts. The word baptism alone does not make a concept. 1 Peter's idea is baptism as the counterpart of Noah's passage through water, saving through Christ's resurrection; Luke's record states John's baptism as the sign of repentance for forgiveness, and Luke's own second book distinguishes the two baptisms in so many words: «Ἰωάννης ἐβάπτισεν βάπτισμα μετανοίας ... ἀκούσαντες δὲ ἐβαπτίσθησαν εἰς τὸ ὄνομα τοῦ κυρίου Ἰησοῦ» (Acts 19:4-5). John's baptism stays where it is, with repentance and forgiveness. Whether a broader concept of baptism (in the name of Jesus, Acts 2:38; into Christ's death, Rom 6:3-4; Col 2:12) holds U0591 is a question for a concept study of baptism, which no record has yet compiled; it is not before this council.
+
+**Change to the list.** No merge. U0591 records Luke 3:3 under Includes and excludes as excluded, with Acts 19:3-5 as the reason. The open question in U0591 is recorded as decided.
+
+## 36. U0592 and U0252 ("if the Lord will", Jas 4:15)
+
+**Question.** Whether "if the Lord will" (Jas 4:15, ἐὰν ὁ κύριος θελήσῃ), within U0252 (Human plans and YHWH's counsel that stands), is the same concept as the will of God in U0592 (The will of God) (U0592, g07.E108 with g07.E54).
+
+**Entries and records.** U0592 merges g07.E108 (`1Pet.P3.concept.24`), g09 14 (`1Thess.P3.concept.18`) and g11.067 (`Mark.P3.concept.will-of-god`); U0252 merges g03-plans (`Prov.P3.concept.10`), g04.31 (`Isa.P3.CON04`) and g07.E54 (`Jas.P3.concept.37`). g07 kept them apart.
+
+**Options and support.**
+- One concept. The same conditional on God's willing what will happen: «ἐὰν ὁ κύριος θελήσῃ, καὶ ζήσομεν καὶ ποιήσομεν τοῦτο ἢ ἐκεῖνο» (Jas 4:15) and «εἰ θέλοι τὸ θέλημα τοῦ θεοῦ, πάσχειν» (1 Pet 3:17).
+- Two concepts. James's saying stands against the boasting of men who plan their year and their trading (4:13-16) and takes up the wisdom of Prov 16:9; 19:21 (man plans, YHWH directs, his counsel stands); 1 Peter's will of God is chiefly the norm of conduct (2:15; 4:2) and, with Thessalonians and Mark, what God wills that his people do (1 Thess 4:3; 5:18; Mark 3:35).
+
+**Decision and reason.** Two concepts, overlapping at one point. U0252 is the idea that man plans but the Lord determines what comes to pass, the idea of Prov 16:1-9 and 19:21 and Isa 14:24-27, which Jas 4:13-15 applies to the trader: Jas 4:15 belongs there, as its record has it. U0592 is God's will as what he wills for his people and what they are to do, as section 37 below decides. The two meet in 1 Pet 3:17 (and 4:19), where God's will is over what befalls his people in suffering; there the ideas touch, and the relation is recorded. James's conditional does not speak of God's will as a norm, and 1 Peter's will of God is not set against human planning.
+
+**Change to the list.** No merge. Each unit names the other as related, with Jas 4:15 and 1 Pet 3:17; 4:19 named. The open question in U0592 is recorded as decided.
+
+## 37. U0592: the will of God as norm and the will of God over events
+
+**Question.** Whether U0592 holds one concept or two: God's will as what his people are to do (g09 14 excludes "God's counsel about events"), and God's will over what happens to them, the limit of suffering (1 Pet 3:17; 4:19, in g07.E108) (U0592, writer's note on bounds).
+
+**Entries and records.** As in section 36. The three entries were agreed as one idea in the joint stage; the bounds differ on this point.
+
+**Options and support.**
+- Two concepts. The will as norm: «τοῦτο γάρ ἐστιν θέλημα τοῦ θεοῦ, ὁ ἁγιασμὸς ὑμῶν» (1 Thess 4:3; 5:18); «ὃς ἂν ποιήσῃ τὸ θέλημα τοῦ θεοῦ» (Mark 3:35); «θελήματι θεοῦ τὸν ἐπίλοιπον ἐν σαρκὶ βιῶσαι χρόνον» (1 Pet 4:2). The will over events: «εἰ θέλοι τὸ θέλημα τοῦ θεοῦ, πάσχειν» (1 Pet 3:17); «οἱ πάσχοντες κατὰ τὸ θέλημα τοῦ θεοῦ» (4:19).
+- One concept. The authors hold the two together in the same sentences: 1 Pet 2:15 (God's will that by doing good you silence ignorance), 3:17 (suffering for doing good if God wills), 4:19 (those who suffer by God's will entrust themselves to the faithful Creator in doing good); and in Mark 14:36 Jesus yields his will to the Father's in what is to happen to him and so does the Father's will («ἀλλ’ οὐ τί ἐγὼ θέλω ἀλλὰ τί σύ»).
+
+**Decision and reason.** One concept, not divided. In 1 Peter the will of God that his people suffer, where it so wills, is never apart from the will that they do good: every place that names the will over suffering names doing good in the same clause (3:17 ἀγαθοποιοῦντας; 4:19 ἐν ἀγαθοποιΐᾳ), and the rest of life is lived by the same will (4:2). In Mark the will Jesus yields to in Gethsemane is both what will befall him and what he will do. The authors speak of one will of God, which his people do and to which they submit what befalls them. g09 14's exclusion of "God's counsel about events" fits its own record, where only the norm is named, and does not show a second idea in the others. The fine distinctions of θέλημα in each place belong to the word studies.
+
+**Change to the list.** None. The writer's note in U0592 is recorded as answered: one concept, with 1 Pet 3:17; 4:19 and Mark 14:36 holding the two sides together.
+
+## 38. U0593 and U0067 (love of one another; "thou shalt love thy neighbour as thyself")
+
+**Question.** Whether love of one another (U0593) and love of the neighbour (U0067) are one concept, or one narrower than the other, and if so which (U0593, g07.E109 a and g08.E09 b; U0067, Belongs to U0593 disputed: g08.E10 and g08.E09 against g07.E37 and g11.031; joint stage: g11 and g09 "related but distinct").
+
+**Entries and records.** U0593 merges g07.E109 (`1Pet.P3.concept.26`), g08.E09 (`1John.P3.concept.7`, `2John.P3.concept.03`, `3John.P3.concept.09`, `Heb.P3.C.034`) and g09 4.3.1 (`1Thess.P3.concept.06`); U0067 merges g01-068 (`Lev.P3.concept.18`), g07.E37 (`Jas.P3.concept.17`, `Luke.P3.concept.14`, `1Pet.P3.concept.19`), g08.E10 (`Gal.P3.K024`) and g11.031 (`Mark.P3.concept.love`).
+
+**Options and support.**
+- One concept, or love of the neighbour narrower within love of one another (g08). Gal 5:13-14 has «διὰ τῆς ἀγάπης δουλεύετε ἀλλήλοις· ὁ γὰρ πᾶς νόμος ἐν ἑνὶ λόγῳ πεπλήρωται, ἐν τῷ· Ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν»; the 1 John record links the old commandment (1 John 2:7-11) to Lev 19:17-18; the Galatians record cites John 13:34 beside Lev 19:18.
+- Love of one another narrower than love of neighbour, or distinct (g07). 1 Peter distinguishes "honour all, love the brotherhood" (2:17); love of neighbour reaches to the sojourner (Lev 19:34) and, in Luke, to whoever is in need and to enemies (Luke 6:27; 10:29-37).
+- Related but distinct (g11, g09). Mark's measure is "as thyself" (12:31), John's "as I have loved you" (John 13:34); 1 Thessalonians sets love for one another beside love for all (3:12; 5:15); 2 John binds the commandment to the hearers' first hearing.
+
+**Decision and reason.** Two concepts; love of one another (U0593) is narrower than love of the neighbour (U0067). The command in the law that comes first in the order of writing already speaks of the brother as the neighbour, «לֹא־תִשְׂנָא אֶת־אָחִיךָ בִּלְבָבֶךָ ... וְאָהַבְתָּ לְרֵעֲךָ כָּמוֹךָ» (Lev 19:17-18), and extends the same love to the sojourner (19:34). When Paul commands love of one another he grounds it in that command and names it the fulfilment of the law: «εἰ μὴ τὸ ἀλλήλους ἀγαπᾶν· ὁ γὰρ ἀγαπῶν τὸν ἕτερον νόμον πεπλήρωκεν ... Ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν» (Rom 13:8-9; Gal 5:13-14). So the love of one another is the neighbour command lived within the brotherhood. And the authors who name the brotherhood set it within a wider love: «πάντας τιμήσατε, τὴν ἀδελφότητα ἀγαπᾶτε» (1 Pet 2:17); «τῇ ἀγάπῃ εἰς ἀλλήλους καὶ εἰς πάντας» (1 Thess 3:12); «ἐργαζώμεθα τὸ ἀγαθὸν πρὸς πάντας, μάλιστα δὲ πρὸς τοὺς οἰκείους τῆς πίστεως» (Gal 6:10). The narrower concept has its own marks, which are recorded and not harmonised: in John's writings it is the commandment heard from the beginning, old and new, with the measure "as I have loved you" (John 13:34; 1 John 2:7-8; 3:16), which the neighbour command does not state; and 1 John and 2 John do not cite Lev 19:18. g08's reverse placement (U0067 beneath U0593) is kept as an earlier view in the record.
+
+**Change to the list.** No merge. U0593 is placed beneath U0067 (relation "own is narrower" for U0593), replacing the disputed placement of U0067 beneath U0593, when approved; U0593 keeps its agreed place beneath U0705. The Johannine measure "as I have loved you" is recorded in U0593 as a mark of the narrower concept.
+
+## 39. U0593 and U0170 (love of one another; the brother, the fellow Israelite)
+
+**Question.** Whether love of one another is the same concept as the brother in Deuteronomy and Nehemiah, U0170 (The brother: the fellow Israelite, not to be oppressed or enslaved), the obligation among brothers of one people (U0593, g07.E109 b).
+
+**Entries and records.** U0593 as in section 38; U0170 merges g02.E061 (`Deut.concept.38`) and g07.E11 (`Neh.concept.9`). g07 kept them apart.
+
+**Options and support.**
+- One concept. The same name and the same duty to the brother in need: «לֹא תְאַמֵּץ אֶת־לְבָבְךָ וְלֹא תִקְפֹּץ אֶת־יָדְךָ מֵאָחִיךָ הָאֶבְיוֹן» (Deut 15:7) and «καὶ θεωρῇ τὸν ἀδελφὸν αὐτοῦ χρείαν ἔχοντα καὶ κλείσῃ τὰ σπλάγχνα αὐτοῦ ἀπ’ αὐτοῦ» (1 John 3:17).
+- Two concepts. U0170 is the standing of the fellow Israelite as brother and the laws it shapes: release, lending without pledge-seizure, the servant, the king chosen from among the brothers, the forbidding of sale into slavery (Deut 15; 17:15; Neh 5:1-13). U0593 is the love commanded among those begotten by God, in deed and truth.
+
+**Decision and reason.** Two concepts, related. U0170's idea is a status and its laws, the brother as kin of one people, against oppression and enslavement; U0593's idea is a love, commanded and taught by God (1 Thess 4:9 θεοδίδακτοι), among those born of God. The likeness of Deut 15:7 and 1 John 3:17, the heart or hand shut against the brother in need, is recorded as an observation; 1 John does not cite Deuteronomy, and no link joins them. A shared name, "brother", does not make one concept.
+
+**Change to the list.** No merge. U0593 names U0170 as related, with the observation on Deut 15:7 and 1 John 3:17 for the concept studies. The open question in U0593 is recorded as decided.
+
+## 40. U0593: Hebrews' love shown in serving the saints
+
+**Question.** Whether Hebrews' love shown in serving the saints (Heb 6:10; 10:24; 13:1-3, 16), merged into U0593 by g08, is this concept or a concept of its own (U0593, g08.E09 a).
+
+**Entries and records.** U0593 as in section 38; the Hebrews record is `Heb.P3.C.034`, within g08.E09.
+
+**Options and support.**
+- One concept. «Ἡ φιλαδελφία μενέτω» (Heb 13:1) and «κατανοῶμεν ἀλλήλους εἰς παροξυσμὸν ἀγάπης» (10:24) name love of the brothers, love of one another; the acts named, serving the saints (6:10), hospitality (13:2), remembering prisoners (13:3), sharing (13:16), are the "deed" of 1 John 3:17-18 and of 3 John 5-8 and the hospitality of 1 Pet 4:9.
+- Two concepts. Hebrews does not frame it as the commandment heard from the beginning, as the Johannine letters do.
+
+**Decision and reason.** One concept, not divided. Hebrews uses the very name 1 Peter and 1 Thessalonians use for this love (φιλαδελφία, Heb 13:1; 1 Pet 1:22; 1 Thess 4:9) and the reciprocal ἀλλήλους (Heb 10:24), and what it names as the love's work is what the other authors name: the love shown toward his name in serving the saints (6:10 «τῆς ἀγάπης ἧς ἐνεδείξασθε εἰς τὸ ὄνομα αὐτοῦ, διακονήσαντες τοῖς ἁγίοις»), and hospitality (13:2; 1 Pet 4:9; 3 John 5-8). That Hebrews does not call it the commandment from the beginning is a difference of how one author frames it, recorded in the unit, not a second idea.
+
+**Change to the list.** None. The open question in U0593 is recorded as decided: the Hebrews places stay within the unit, the absence of the "commandment from the beginning" in Hebrews being recorded.
+
