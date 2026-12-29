@@ -25,3 +25,15 @@ I read the earlier notes after my own step 1 notes were written. They are: `pass
 9. **Distinction: the authorship record's further witnesses.** The authorship audit asks for 1 Macc 2:59-60, 3 Macc 6:6-7, 4 Macc 16:3, 16:21 and 18:12-13, and 2 Esd 12:11 as testimony. These are not Scripture. In this pass they are outside readings only: early Jewish retellings of Daniel 3, 6 and 7. They bear on how the tales were received. They do not bear on what Daniel means, and they receive no links.
 
 10. **Distinction: Pass 2's English working set.** Pass 2 records that Bible Gateway refused its requests (HTTP 403). I use no English translation to decide a sense. Biblegateway addresses appear in these records only as reference links, as the brief writes them.
+
+## Step 3: structure, expressions, titles, images, referents, readings (2026-12-29)
+
+11. **Agreement, with a change of status: the pairing of the Aramaic chapters.** Pass 2 held the mirror arrangement of chapters 2-7 as an observation. Each pair shares wording found nowhere else in the book (2:44 / 7:14; 3:28 / 6:23; 3:29 / 6:27; 4:14 / 5:21), and 5:18-21 retells chapter 4. I record the pairing as a finding (Dan.P3.struct.3). I do not confirm a centre, because the text marks none.
+
+12. **Disagreement: shared formulas made into links.** Pass 2 linked passages to one another by the court greeting, the decree formula «שִׂים טְעֵם», the four winds, the changed face, the lifted heart, and the land «צְבִי». These are expressions or one referent named by one word, not links. They are recorded in expressions.jsonl and referents.jsonl, and the links are removed in step 4.
+
+13. **Distinction: inclusio at 1:21 and 12:13.** The two verses share no wording. Pass 2's observation is kept as an observation and not confirmed (Dan.P3.struct.22).
+
+14. **New findings.** The verb 'give' with God as giver runs from 1:2 to 7:27 (struct.9, extending Pass 2's refrain in chapter 1). The two series, narratives and visions, are each in order of time and overlap (struct.14). Chapter 9's prayer is framed by its answer (struct.19). Daniel's troubled response closes each vision, and 12:9-10 answers it (struct.21). Chapter 2 needs a fourth subsection for 2:46-49 (struct.23).
+
+15. **Readings.** Readings are given for twenty passages taken up by the New Testament, with the first hearers' understanding kept apart from what later Scripture discloses, and for four places where Daniel takes up earlier Scripture. Greek Daniel (CCAT, Old Greek and Theodotion) shows which Greek form a New Testament writer uses: Mark 14:62 has Theodotion's 7:13, Matt 26:64 the Old Greek's, Matt 24:15 the Old Greek's 12:11, and Luke 20:18 Theodotion's «λικμήσει» of 2:44. 1 Macc 1:54 and 2:59-60 are cited only as outside readings.
