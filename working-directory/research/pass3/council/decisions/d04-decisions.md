@@ -1,6 +1,6 @@
 # Decisions of member d04 of the standing council: one concept or two
 
-(In progress: the cross-unit questions of this share are written; the within-unit questions follow. The opening statement of counts is written when the share is complete.)
+(In progress: the cross-unit questions and the within-unit questions of U0183-U0217 are written; the rest of the within-unit share follows. The opening statement of counts is written when the share is complete.)
 
 ## Part 1. The cross-unit questions
 
@@ -256,3 +256,220 @@
 **Decision and reason**: One concept. The records of U0885 tell the same thing as those of U0647, a fixed content received from the apostle that is to be kept and handed on, with the same verbs (ἀκούω, παρατίθημι beside παραδίδωμι, φυλάσσω beside κρατέω and κατέχω, μένω in 2 Tim 3:14 as in 2 John 9). The deciding wording is in 1 Timothy itself, where the charge committed and the faith held stand in one sentence: «Ταύτην τὴν παραγγελίαν παρατίθεμαί σοι ... ἔχων πίστιν ... ἥν τινες ἀπωσάμενοι περὶ τὴν πίστιν ἐναυάγησαν» (1 Tim 1:18-19), and «τὴν παραθήκην φύλαξον ... ἥν τινες ἐπαγγελλόμενοι περὶ τὴν πίστιν ἠστόχησαν» (6:20-21). The guarding of the deposit and the departure from the faith are the two sides of one idea, and the second already stands in U0647 by the record 1Tim.con.8. That the deposit is entrusted to one minister, and by him to faithful men, describes how the received teaching is handed on, as 1 Cor 15:3 describes Paul's own receiving and handing on; it is not another idea. The open question in U0885 on 2 Tim 1:12 («τὴν παραθήκην μου», which may be what Paul has entrusted to God rather than the teaching entrusted to him) is carried into the merged entry.
 
 **Change to the list**: U0885 is merged into U0647. 1Tim.con.11 and 2Tim.P3.CN01 are added to the Merged records and 2 Timothy to the Books of U0647; parathēkē (παραθήκη), paratithēmi (παρατίθημι), parangelia (παραγγελία) and phylassō (φυλάσσω) are added to its Original terms, and the name takes the added clause "and the deposit guarded (τὴν παραθήκην φύλαξον)". U0885's recorded narrower concepts U0892 and U0882 are carried beneath the merged entry with their tags, and item (a) of U0885 on 2 Tim 1:12 is carried into its Open disagreements.
+
+## Part 2. The within-unit questions
+
+### 19. U0185: whether the occasions of YHWH's relenting are one concept
+
+**Question**: Whether YHWH relents of the evil (U0185) is one concept, or holds narrower concepts by the occasion of the relenting: at the people's distress (Judg 2:18), at turning (Jonah 3:10), at intercession without turning (Amos 7:2-6), and at the altar (2 Sam 24; 1 Chr 21) (items 1 and 5 of its Open disagreements).
+
+**Entries and records**: Judg.P3.CON07 and 2Sam.concept.13 (g02.E085); Jonah.P3.concept.02 and Amos.P3.concept.18 (g03-relents); 1Chr.concept.15 (g06.21). The members agreed that the three entries are one idea.
+
+**Options and support**:
+- One concept with several occasions: YHWH is the subject of the same verb with the same object in every record: «כִּי־יִנָּחֵם יְהוָה מִנַּאֲקָתָם» (Judg 2:18); «וַיִּנָּחֶם יְהוָה אֶל־הָרָעָה» (2 Sam 24:16); «וַיִּנָּחֶם עַל־הָרָעָה» (1 Chr 21:15); «וַיִּנָּחֶם הָאֱלֹהִים עַל־הָרָעָה אֲשֶׁר־דִּבֶּר לַעֲשׂוֹת־לָהֶם» (Jonah 3:10); «נִחַם יְהוָה עַל־זֹאת» (Amos 7:3, 6); and both Jonah and Amos take up Exod 32 (the g03 entry).
+- Narrower concepts: relenting at man's turning, and relenting at intercession, with relenting at distress and at the altar as further forms; the Judges record excludes repentance as the cause, the Jonah record includes it, and the Chronicles record makes the altar the answer.
+
+**Decision and reason**: One concept; no division. The act is the same in every record, YHWH's turning from the harm he had spoken or begun, and the text itself names that act as one trait of YHWH, apart from any one occasion: «כִּי יָדַעְתִּי כִּי אַתָּה אֵל־חַנּוּן וְרַחוּם ... וְנִחָם עַל־הָרָעָה» (Jonah 4:2), with the same words in Joel 2:13. The occasions are where the narratives place the act, and the records differ in which occasions they include, but no text develops relenting-at-turning or relenting-at-intercession as an idea of its own apart from the trait. The difference of occasions (and the question of what moves YHWH, item 1) is kept within the concept for the concept study, which is to record each occasion with its wording.
+
+**Change to the list**: None. Items 1 and 5 of U0185's Open disagreements are marked decided: one concept; the occasions are recorded within it.
+
+### 20. U0185 and U0197: YHWH's relenting, and YHWH's regret over Saul
+
+**Question**: Whether YHWH's regret, and his not relenting (U0197, g02.E101) and YHWH relents of the evil (U0185) are one concept, as the shared verb נחם raises (U0185 item 3; U0197 item 1); g02 kept them apart.
+
+**Entries and records**: U0197 merges 1Sam.concept.19 (1 Sam 15:11, 29, 35). U0185 as in question 19.
+
+**Options and support**:
+- One concept: the same verb with YHWH as subject; and Jer 18:7-10 sets YHWH's relenting of the evil and his relenting of the good he said he would do under one rule («וְנִחַמְתִּי עַל־הָרָעָה», 18:8; «וְנִחַמְתִּי עַל־הַטּוֹבָה», 18:10), so that YHWH's regret that he made Saul king «כִּי־שָׁב מֵאַחֲרַי» (1 Sam 15:11) may be the second half of the one idea.
+- Two concepts (g02): the same word does not make one concept; 1 Sam 15:29 sets the regret beside «לֹא יִנָּחֵם כִּי לֹא אָדָם הוּא לְהִנָּחֵם», and the regret is grief over a past act (with Gen 6:6, «וַיִּנָּחֶם יְהוָה כִּי־עָשָׂה אֶת־הָאָדָם ... וַיִּתְעַצֵּב אֶל־לִבּוֹ»), not a turning from threatened harm.
+
+**Decision and reason**: Kept open. The text does not decide between the options. Read in 1 Samuel alone, 15:11 and 15:35 speak of regret for what YHWH has done (the making of Saul king), in the same frame as Samuel's mourning (15:35 «כִּי־הִתְאַבֵּל שְׁמוּאֵל»), and Gen 6:6 joins the same regret to grief; that is not the relenting of the evil. But Jer 18:10 names a relenting of the good when a people turns from YHWH, and Saul's kingdom, which «would have been established» (1 Sam 13:13), is withdrawn because he turned back from following YHWH (15:11); read so, the regret is the reverse side of U0185's act. Which reading the author of 1 Samuel meant is the matter handed on in 1Sam.ho.9, with the tension of 15:29, and the council cannot settle it by preference. Both options stand.
+
+**Change to the list**: None. Item 3 of U0185 and item 1 of U0197 state that the standing council keeps the question open, with both options and their support as above (Jer 18:8-10 and 1 Sam 13:13 for one concept; Gen 6:6 and 1 Sam 15:29, 35 for two), until the concept study of either unit or the re-reading of 1Sam.ho.9 brings it back.
+
+### 21. U0185 and U0166: Deut 32:36 within the record of vengeance
+
+**Question**: Whether the part of Deut.concept.31 (in U0166, vengeance belongs to YHWH) that speaks of YHWH repenting himself for his servants, Deut 32:36, belongs to U0185 (item 4 of U0185).
+
+**Entries and records**: Deut.concept.31 (g02.E054, in U0166); U0185 as in question 19.
+
+**Options and support**:
+- It belongs to U0185: «כִּי־יָדִין יְהוָה עַמּוֹ וְעַל־עֲבָדָיו יִתְנֶחָם כִּי יִרְאֶה כִּי־אָזְלַת יָד» is YHWH's relenting over his people when he sees their strength gone, the same occasion and the same verb as Judg 2:18 («כִּי־יִנָּחֵם יְהוָה מִנַּאֲקָתָם»).
+- It stays only in U0166: the Song's verse belongs to the vindication of YHWH's people in the record of vengeance.
+
+**Decision and reason**: One concept with U0185 for that verse; the record is not divided. Deut 32:36b states U0185's idea in U0185's verb and on U0185's occasion: YHWH turns toward his servants in compassion because their power is gone, which is what Judg 2:18 tells of the time of the judges. The verse's first half («כִּי־יָדִין יְהוָה עַמּוֹ») belongs with the vindication in the record of vengeance, and the record as a whole stays in U0166, because its centre is vengeance; a record is not divided between units by this council. The passage belongs to both concepts.
+
+**Change to the list**: U0166 is unchanged. U0185's Includes names Deut 32:36 as a passage of the concept, held in Deut.concept.31 (U0166), and its Books gain Deuteronomy for that passage; item 4 of U0185 is marked decided. Adding the verse to the Judges or Deuteronomy concept records is for the recursive re-reading, if the book's analyst finds it so by reading.
+
+### 22. U0185: human relenting within the concept
+
+**Question**: Whether Israel's relenting over Benjamin (Judg 21:6, 15), which the Judges record includes as "the human counterpart", belongs to U0185, which g03-relents limits to YHWH (item 12).
+
+**Entries and records**: Judg.P3.CON07 (g02.E085); Jonah.P3.concept.02 and Amos.P3.concept.18 (g03-relents).
+
+**Options and support**:
+- Within the concept: the Judges record holds YHWH's compassion at Israel's distress (2:18) and Israel's compassion for Benjamin (21:6 «וַיִּנָּחֲמוּ בְּנֵי יִשְׂרָאֵל אֶל־בִּנְיָמִן אָחִיו»; 21:15) in one record, with the same verb.
+- Outside it: the concept is YHWH's relenting of the evil, and the same word does not make one concept.
+
+**Decision and reason**: Outside the concept. Judg 21:6, 15 tell Israel's grief over a tribe almost destroyed by its own war, «כִּי־עָשָׂה יְהוָה פֶּרֶץ בְּשִׁבְטֵי יִשְׂרָאֵל»; the verb is the same, but nothing in the book connects that grief with YHWH's relenting from harm toward his people, and no other text takes it up. The record's pairing is the analyst's observation of the design of the book, which may be kept as an observation in the Judges record; it is not a part of the idea that the authors return to in U0185, and it describes no concept of its own.
+
+**Change to the list**: U0185's Includes and excludes moves Judg 21:6, 15 to "near it, outside it": human relenting, recorded by the Judges record as a counterpart. Item 12 is marked decided.
+
+### 23. U0186 and U0181: the cry to YHWH, and inquiring of YHWH
+
+**Question**: Whether the cry answered belongs to The cry to YHWH from distress, and his answer (U0186) or to Inquiring of YHWH, and his answer or silence (U0181): the Joshua and 1 Samuel records of U0181 include prayer that YHWH hears (Josh 10:14) and Samuel's cry that YHWH answers (1 Sam 7:9), while the Judges records keep the cry for rescue apart from inquiry (U0186 item 1; U0181's first item).
+
+**Entries and records**: U0186 merges Judg.P3.CON08 (g02.E086) and Jonah.P3.concept.10 (g03-crying). U0181 merges Josh.P3.concept.28, Judg.P3.CON23 and 1Sam.concept.15 (g02.E080).
+
+**Options and support**:
+- One concept of asking YHWH and his answer, in which inquiry and cry are two forms: both are addressed to YHWH and answered or not («וַיַּעֲנֵהוּ יְהוָה», 1 Sam 7:9; «וְלֹא עָנָהוּ יְהוָה», 28:6).
+- Two concepts (the Judges records): inquiry asks what to do, «מִי יַעֲלֶה־לָּנוּ» (Judg 1:1), «וְאֶת־פִּי יְהוָה לֹא שָׁאָלוּ» (Josh 9:14); the cry asks for rescue, «וַיִּזְעֲקוּ בְנֵי־יִשְׂרָאֵל אֶל־יְהוָה וַיָּקֶם יְהוָה מוֹשִׁיעַ» (Judg 3:9).
+
+**Decision and reason**: Two concepts. The wording keeps them apart: inquiry is asked with שָׁאַל ב־ (or by ephod, priest and prophet) and seeks a word for action; the cry is זָעַק / צָעַק / קָרָא אֶל and seeks deliverance from distress. 1 Sam 7:8-9 is by its wording the cry, not inquiry: «אַל־תַּחֲרֵשׁ מִמֶּנּוּ מִזְּעֹק אֶל־יְהוָה אֱלֹהֵינוּ וְיֹשִׁעֵנוּ מִיַּד פְּלִשְׁתִּים ... וַיִּזְעַק שְׁמוּאֵל אֶל־יְהוָה בְּעַד יִשְׂרָאֵל וַיַּעֲנֵהוּ יְהוָה». Josh 10:12-14 is Joshua's word to YHWH in battle, which YHWH heard («לִשְׁמֹעַ יְהוָה בְּקוֹל אִישׁ»); it is neither a request for direction nor a cry from oppression, and it lies at the edge of both. That the 1 Samuel and Joshua records hold these passages under inquiry is a matter of where the records draw their bounds, not a sign that the two ideas are one.
+
+**Change to the list**: None to the units. U0186's Includes names 1 Sam 7:8-9 as a passage of the cry, held in 1Sam.concept.15 (U0181); U0181's entry marks 1 Sam 7:9 as belonging to the cry by its wording and Josh 10:14 as lying at the edge of both. The first item of U0181 and item 1 of U0186 are marked decided. The adjustment of the 1 Samuel and Joshua records is for the recursive re-reading.
+
+### 24. U0187 and U0234: "David their king" in Hosea, and the fallen booth of David raised
+
+**Question**: Whether the part of Hos.P3.concept.13 (in U0187) that promises "David their king" (Hos 3:5) and Raising the fallen booth of David (U0234, g03-davidbooth) speak of one concept, "the Davidic king restored", which item 1 of U0234 names as an option the writers could not take without dividing a record (with item 6 of U0187).
+
+**Entries and records**: U0187 merges Judg.P3.CON10 and 1Sam.concept.1 (g02.E087) and Hos.P3.concept.13 (g03-kingswithout: Hos 2:2; 3:4-5; 7:7; 8:4; 10:3; 13:10-11). U0234 merges Amos.P3.concept.21 (Amos 9:11, with 5:2).
+
+**Options and support**:
+- One idea: Hos 3:5 «וּבִקְשׁוּ אֶת־יְהוָה אֱלֹהֵיהֶם וְאֵת דָּוִד מַלְכָּם בְּאַחֲרִית הַיָּמִים» and Amos 9:11 «בַּיּוֹם הַהוּא אָקִים אֶת־סֻכַּת דָּוִיד הַנֹּפֶלֶת» both promise the house of David after the judgement of the people, and both take up 2 Sam 7 (the g03 member).
+- Two: Amos raises a house or booth, Hosea speaks of the king the people will seek; the Hosea record's centre is the kings made without YHWH (8:4), of which "David their king" is the answer, not a separate idea.
+
+**Decision and reason**: One idea, for the part of the Hosea record that speaks of David; the record is not divided. Read in each book, the two promises say the same: after the fall that the prophet announces, YHWH restores the rule of David's house, so that Israel returns to it (Hosea) and its ruins are raised and built as in the days of old (Amos). Amos's booth is the house of 2 Sam 7, whose seed and throne YHWH promised to raise («וַהֲקִימֹתִי אֶת־זַרְעֲךָ», 2 Sam 7:12); Hosea's David is the king of that house. Hosea sets this promise against the kings "not from me" (8:4), and that contrast is the centre of Hos.P3.concept.13, which is why the record belongs whole to U0187. Whether the idea shared by Hos 3:5 and Amos 9:11 is a concept of its own or part of the house of David and the David whom YHWH raises (U0096) is the question of U0096 and U0234 in the share of d03 (one-or-two.json), and this member does not decide it.
+
+**Change to the list**: U0187 and U0234 stay as they are. U0234's Includes names Hos 3:5 as a passage of its idea, held in Hos.P3.concept.13 (U0187), and U0187's entry notes that its Hosea record's promise of "David their king" belongs by idea with U0234 (and with whatever d03's decision on U0096 and U0234 makes of it). Item 1 of U0234, so far as it asks whether the two speak of one idea, is marked decided; the placement options it names stay open.
+
+### 25. U0193: whether the unit is one concept, and where the Matthew record belongs
+
+**Question**: Whether the records of YHWH brings low and raises up: he that shall humble himself shall be exalted (U0193) speak of one concept: whether the Philippians and Matthew records of E79 are one idea, and whether God's reversal of conditions, Christ's self-humbling and exaltation, and greatness as service are one idea or a broader idea with narrower ones (items 1, 6 and 7).
+
+**Entries and records**: 1Sam.concept.3 and 2Sam.concept.16 (g02.E095); Jas.P3.concept.7 and Luke.P3.concept.23 (g07.E26); Phil.P3.C.006 and Matt.P3.concept.19 (g10 E79). Item 6 and 7 bear on U0531 (Greatness as service), which merges Luke.P3.concept.03 (g07.E31) and Mark.P3.concept.service (g11.060).
+
+**Options and support**:
+- One concept for the whole unit: the same pair of verbs in the same order, humbling and exalting (Phil 2:8-9; Matt 18:4; 23:12; Luke 14:11; 18:14; Jas 4:10), Hannah's song taken up in Mary's (1 Sam 2:7 «מַשְׁפִּיל אַף־מְרוֹמֵם», in the Greek «ταπεινοῖ καὶ ἀνυψοῖ»; Luke 1:52 «καθεῖλεν δυνάστας ἀπὸ θρόνων καὶ ὕψωσεν ταπεινούς»), and the ground of greatness in the Lord who served (Matt 20:27-28).
+- A division: the Philippians record is defined by the account of Christ (2:6-11) and its order of humiliation then glory; the Matthew record by the reversal of first and last, greatness in service and care for the little ones, which is the idea of U0531 (g10 and g11's doubts: "if E79 is split, g11.060 is the same idea as the Matthew part"; g07's on g07.E31).
+
+**Decision and reason**: The unit is divided by one record: Matt.P3.concept.19 belongs to U0531, and the rest of U0193 is one concept.
+
+The Matthew record's own centre, by its name and its passages, is "the first and the last: greatness in service, the little ones" (Matt 18:1-4; 19:30; 20:16, 26-28; 23:11). Its central words are the words of the Mark and Luke records in U0531, in the same sayings: «ὃς ἂν θέλῃ ἐν ὑμῖν μέγας γενέσθαι ἔσται ὑμῶν διάκονος ... ὥσπερ ὁ υἱὸς τοῦ ἀνθρώπου οὐκ ἦλθεν διακονηθῆναι ἀλλὰ διακονῆσαι» (Matt 20:26-28) is Mark 10:43-45 word for word, and the child set in the midst as the greatest (Matt 18:1-4) is Luke 9:46-48. Parallel accounts of the same sayings are one idea, and that idea is U0531's.
+
+The remaining records speak of one idea: God's reversal of standing, bringing down the high and raising the low, including the one who humbles himself. Luke 1:52-53 takes up 1 Sam 2:7-8 in its wording; Luke 14:11 and 18:14, Matt 23:12 and Jas 4:10 state the same reversal as a saying about self-humbling; and Phil 2:8-9 tells it of Christ in the same verbs («ἐταπείνωσεν ἑαυτὸν ... διὸ καὶ ὁ θεὸς αὐτὸν ὑπερύψωσεν»), with God as the one who exalts, as in the passive of Luke 14:11. The account of Christ is the chief instance of the concept in Philippians, which the book carries to the believers' body (3:21); it is not shown to be developed as an idea of its own apart from the reversal. The point where U0531 and U0193 meet is shown by Matthew itself, which joins the servant and the self-humbling in one saying (Matt 23:11-12; 18:4); that is a relation between the two concepts, whose placement stays as the list records it (disputed).
+
+**Change to the list**: Matt.P3.concept.19 is moved from the Merged records of U0193 to those of U0531, and Matthew is added to U0531's Books; the terms πρῶτος ... ἔσχατος, μικρός and ταπεινόω (Matt 18:4) are added to U0531's Original terms, with "the little ones" (Matt 18:6-14) recorded as the edge of that record for the concept study. U0193 keeps 1Sam.concept.3, 2Sam.concept.16, Jas.P3.concept.7, Luke.P3.concept.23 and Phil.P3.C.006; its name, description and Books are unchanged except that Matthew leaves its Books unless a remaining record holds a passage there (none does). The Matthew record's placement beneath U0575 (E114, item 8) travels with it to U0531. Items 1, 6 and 7 of U0193 and the matching items of U0531 are marked decided.
+
+### 26. U0196 and U0078: the honour owed to YHWH, and the fear of YHWH
+
+**Question**: Whether The honour owed to YHWH and his name: those who honour him he honours (U0196) and The fear of God, the fear of YHWH (U0078, which holds g06.101) are one concept (item 1 of U0196); the Malachi analyst and g06 kept them apart.
+
+**Entries and records**: U0196 merges 1Sam.concept.10 (g02.E100) and Mal.concept.2 (g06.91). U0078 merges, among others, Mal.concept.19 (g06.101).
+
+**Options and support**:
+- One concept: Mal 1:6 sets the honour and the fear in parallel («וְאִם־אָב אָנִי אַיֵּה כְבוֹדִי וְאִם־אֲדוֹנִים אָנִי אַיֵּה מוֹרָאִי»), and the two share Mal 1:6; 2:5; 3:16, 20; U0078's description includes "honouring him".
+- Two concepts (the Malachi analyst, g06): the honour owed to the name by the priests, with its opposites (despising, profaning, defiling), against the fear of YHWH and the God-fearers distinguished at the close.
+
+**Decision and reason**: Two concepts, which overlap in Malachi. The honour concept is defined by the pair honour and despise (כבד / בזה) and by its reciprocity: «כִּי־מְכַבְּדַי אֲכַבֵּד וּבֹזַי יֵקָלּוּ» (1 Sam 2:30), which governs the falls of Eli's house and Saul's, and which Malachi carries in the despisers made despised (Mal 1:6 «בּוֹזֵי שְׁמִי» answered by 2:9 «נִבְזִים»), with the honour to be given to the name (2:2 «לָתֵת כָּבוֹד לִשְׁמִי»). That reciprocity is not part of the fear of YHWH as U0078 holds it, the fear that is the beginning of wisdom, turns from evil and frees from the fear of men. Mal 1:6 does set the two side by side, as the son's honour and the servant's fear, and Malachi's record itself names both; the parallel shows that they are near and that Malachi joins them, which is an overlap, not one concept.
+
+**Change to the list**: None to the units. Item 1 of U0196 records the decision: two concepts, overlapping at Mal 1:6; 2:5; 3:16, 20.
+
+### 27. U0198: whether YHWH's ḥesed and the ḥesed of men are one concept
+
+**Question**: Whether YHWH's ḥesed and the ḥesed required of and done by men are one concept within Ḥesed: loyal kindness within a bond (U0198), or two (item 2).
+
+**Entries and records**: 2Sam.concept.4 and Ruth.P3.concept.1 (g02.E102); Hos.P3.concept.4 (g03-chesed); Mic.P3.concept.18 (g04.01.1.1). YHWH's ḥesed in the proclamation of the name is held in U0052.
+
+**Options and support**:
+- One concept (each record): every record holds both; g02.E102 matches the human kindness to YHWH's, g04.01.1.1 holds ḥesed required of man and delighted in and given by YHWH, and the Hosea record holds both.
+- Two concepts: YHWH's ḥesed (Hos 2:21; Jonah 4:2 «רַב־חֶסֶד») as his own attribute, and the loyalty required of Israel (Hos 4:1; 6:6).
+
+**Decision and reason**: One concept. The texts join the two within the same passage and the same bond: Naomi asks that YHWH do ḥesed with her daughters-in-law «כַּאֲשֶׁר עֲשִׂיתֶם עִם־הַמֵּתִים וְעִמָּדִי» (Ruth 1:8); David will do «חֶסֶד אֱלֹהִים» to Saul's house (2 Sam 9:3) and Jonathan asks «חֶסֶד יְהוָה» of David (1 Sam 20:14); YHWH betroths Israel «בְּחֶסֶד וּבְרַחֲמִים» (Hos 2:21) and requires ḥesed of it (4:1; 6:6); Micah requires man to love ḥesed (6:8) and confesses that YHWH delights in ḥesed and gives it to Abraham (7:18, 20). The human ḥesed is named after YHWH's and answers it, within the same bond. YHWH's ḥesed as a word of his proclaimed name (U0052) is a relation of this concept to that one, already recorded there.
+
+**Change to the list**: None. Item 2 of U0198 is marked decided: one concept, holding YHWH's ḥesed and man's.
+
+### 28. U0214: whether pride brought low and humility given grace are one concept
+
+**Question**: Whether the records of Pride brought low and humility given grace: YHWH alone exalted (U0214) speak of one concept: whether the pride of a people secure in its dwelling (Obadiah) and the pride of a man (Proverbs) are one, and the same question between pride brought low (g04.29) and grace given to the humble (g07.E27) (item 1).
+
+**Entries and records**: Prov.P3.concept.14 and Obad.P3.CON01 (g03-pride); Isa.P3.CON02, Zeph.P3.concept.9 and Dan.P3.concept.4 (g04.29); Jas.P3.concept.8 and 1Pet.P3.concept.28 (g07.E27).
+
+**Options and support**:
+- One concept: the same word and the same end, YHWH bringing pride down (Obad 3 «זְדוֹן לִבְּךָ הִשִּׁיאֶךָ»; Prov 11:2; 13:10; 21:24; Obad 4 «מִשָּׁם אוֹרִידְךָ»; Prov 15:25; 16:18; 29:23).
+- Narrower concepts: Obadiah's record centres on pride's self-deception («הִשִּׁיא», 3, 7) and on a nation, which no Proverbs record names; and pride brought low may stand apart from humility given grace.
+
+**Decision and reason**: One concept; no division. The idea in every record is that YHWH brings down the one who lifts himself up and lifts the humble, and the texts state the two halves together: «גַּאֲוַת אָדָם תַּשְׁפִּילֶנּוּ וּשְׁפַל־רוּחַ יִתְמֹךְ כָּבוֹד» (Prov 29:23), «לִפְנֵי־שֶׁבֶר יִגְבַּהּ לֵב־אִישׁ וְלִפְנֵי כָבוֹד עֲנָוָה» (18:12), and Prov 3:34 in its Greek, «κύριος ὑπερηφάνοις ἀντιτάσσεται ταπεινοῖς δὲ δίδωσιν χάριν» (Rahlfs), which James and 1 Peter quote with «ὁ θεός» and follow with the call to humble oneself (Jas 4:6, 10; 1 Pet 5:5-6). The pride of a nation and the pride of a man are one pride in the text: Isaiah's «עֵינֵי גַּבְהוּת אָדָם שָׁפֵל ... וְנִשְׂגַּב יְהוָה לְבַדּוֹ» (Isa 2:11) is said of man as such; Daniel tells it of one king (Dan 4:34 «וְדִי מַהְלְכִין בְּגֵוָה יָכִל לְהַשְׁפָּלָה»); Obadiah of a people; Proverbs of a man. The self-deception of pride (Obad 3, 7) is a feature of the idea that Obadiah states and Jer 49:16 shares in the same oracle; it is not developed as an idea of its own. Whether the pride of the nations in Jeremiah and Ezekiel (U0433) is the same is the question of U0214 and U0433 in another share.
+
+**Change to the list**: None. Item 1 of U0214 is marked decided: one concept.
+
+### 29. U0217: whether the unit is one concept or a broader concept with narrower ones
+
+**Question**: Whether the twenty records of The judgement of God, and of Christ, according to works (U0217) speak of one concept, or of a broader concept with narrower ones: E04 (judgement by the Son of Man and the final separation) beside E03; g11.018 (Jesus appointed judge) beneath g11.017; g09 60 (the judgement seat of Christ, before which his own appear) beside g09 2 and E03 (God's righteous judgement on the ungodly); and judgement by belief (John 3:18-19) beside judgement by works (items 1, 4, 5, 8 and 18).
+
+**Entries and records**: Eccl.P3.concept.7 (g03-judgment); Jas.P3.concept.19, 1Pet.P3.concept.25 (g07.E41); 1John.P3.concept.24, Jude.P3.concept.18, Heb.P3.C.028 (g08.E51); 1Thess.P3.concept.03, 2Thess.P3.concept.01, 2Pet.P3.concept.21 (g09 2); 1Cor.P3.CON29, 2Cor.CO23 (g09 60); Rom.P3.concept.03, Eph.P3.C009, Col.concept.29 (E03); Matt.P3.concept.20 (E04); John.P3.concept.10, Mark.P3.concept.judgment (g11.017); Acts.P3.concept.25 (g11.018); 2Tim.P3.CN08, Rev.P3.CON06 (g12.E12).
+
+**Options and support**:
+- One concept: the unit stands by agreed "same idea" judgements between its pairs; the same repayment according to deeds (Matt 16:27; Rom 2:6, both from Ps 62:13; Rev 22:12), on the same day, which Rom 2:16 places «διὰ Χριστοῦ Ἰησοῦ»; the same appointment of the judge (Acts 10:42; 17:31; 2 Tim 4:1).
+- A broader concept with narrower ones: the members' own "narrower" judgements (E04 beneath E03 and g11.017; g11.018 beneath g11.017; g09 60 beneath E03 and g11.017; g09 2 beneath g08.E51 and g12.E12); judgement of God's own people at the judgement seat set apart from the condemnation of the world (1 Thess 5:9 «οὐκ ἔθετο ἡμᾶς ὁ θεὸς εἰς ὀργήν»; 1 Cor 11:32); judgement by belief (John 3:18) set apart from judgement by works (Rom 2:6; Jas 2:12-13); the nearness of the end joined to judgement in 1 Peter but kept with the coming in James (item 5).
+
+**Decision and reason**: One concept. The texts themselves join what the members' narrower judgements set apart. (a) The judge: the same seat is called «τῷ βήματι τοῦ θεοῦ» (Rom 14:10) and «τοῦ βήματος τοῦ Χριστοῦ» (2 Cor 5:10); God judges the secrets of men «διὰ Χριστοῦ Ἰησοῦ» (Rom 2:16), judges the world «ἐν ἀνδρὶ ᾧ ὥρισεν» (Acts 17:31), and has given all judgement to the Son (John 5:22); the Son of Man repays each «κατὰ τὴν πρᾶξιν αὐτοῦ» (Matt 16:27) as God repays «κατὰ τὰ ἔργα αὐτοῦ» (Rom 2:6). The judgement of God and the judgement by Christ are one judgement, and the appointment of the judge (g11.018) and the Son of Man's judging (E04) are said of that one judgement, not developed as other ideas. (b) Those judged: the same texts set God's own people before the same judgement: «τοὺς γὰρ πάντας ἡμᾶς φανερωθῆναι δεῖ» (2 Cor 5:10), «πάντες γὰρ παραστησόμεθα» (Rom 14:10), «ὁ καιρὸς τοῦ ἄρξασθαι τὸ κρίμα ἀπὸ τοῦ οἴκου τοῦ θεοῦ» (1 Pet 4:17), with the outcome divided: life and judgement (John 5:29), rest and affliction (2 Thess 1:6-7), approval and wrath. 1 Thess 5:9 and 1 Cor 11:32 speak of the outcome for God's own, not of a different judgement. (c) The ground: John, who says the unbeliever is judged already (3:18), also says that those who did good come out to the resurrection of life and those who did evil to the resurrection of judgement (5:29); judgement by belief and by works stand side by side in the same book, and the concept study is to set them out in their wording, not to divide the concept by them. (d) The nearness: James joins the judge to the nearness as 1 Peter does («ἰδοὺ ὁ κριτὴς πρὸ τῶν θυρῶν ἕστηκεν», Jas 5:9; 1 Pet 4:5-7); nearness belongs both to the judgement and to the coming (U0542), and the records' different bounds do not make two concepts. The narrower concepts already written beneath U0217 by agreed or recorded relations (the angels kept for judgement, Sodom, darkness kept, and the rest) remain as they are.
+
+**Change to the list**: None to the unit. Items 1, 4, 5, 8 and 18 of U0217 are marked decided: one concept; the members' "narrower" judgements among its own entries make no narrower concepts. The concept study is to record the tension of judgement by belief and by works (John 3:18; 5:29; Rom 2:6; Jas 2:12-13), and of rescue and wrath for God's own (1 Thess 5:9; 1 Cor 11:32; 2 Cor 5:10), in the wording of each.
+
+### 30. U0217: whether the judgement of God in Ecclesiastes is the judgement of the New Testament
+
+**Question**: Whether the judgement of God in Ecclesiastes (Eccl.P3.concept.7, g03-judgment) is the same idea as the New Testament judgement of U0217 (item 2). g03 judged g03-judgment the same idea as E03 and as g12.E12; g10 judged g03-judgment and E03 related but distinct.
+
+**Entries and records**: Eccl.P3.concept.7 (Eccl 3:17; 8:5-6; 11:9; 12:14); the New Testament records of U0217, as in question 29.
+
+**Options and support**:
+- One concept (g03): Rom 2:16 «κρίνει ὁ θεὸς τὰ κρυπτὰ τῶν ἀνθρώπων» and 2:6 with Eccl 12:14 and 3:17; Rev 20:12-13 and 2 Tim 4:1 with Eccl 12:14 and 11:9. Its doubts: E03 joins wrath revealed now (Rom 1:18), while Ecclesiastes says sentence is not executed speedily (8:11); the New Testament names Christ as judge, Ecclesiastes God.
+- Two (g10): Qohelet's judgement is known and not seen, with no day of wrath; close in wording on hidden deeds but distinct in scope.
+
+**Decision and reason**: One concept. Ecclesiastes states the idea in full in its own words: «אֶת־הַצַּדִּיק וְאֶת־הָרָשָׁע יִשְׁפֹּט הָאֱלֹהִים כִּי־עֵת לְכָל־חֵפֶץ» (3:17); «כִּי אֶת־כָּל־מַעֲשֶׂה הָאֱלֹהִים יָבִא בְמִשְׁפָּט עַל כָּל־נֶעְלָם אִם־טוֹב וְאִם־רָע» (12:14). That is God's judgement of every man's deeds, hidden or open, good or evil, at a time he sets, which is the concept of U0217. The New Testament says the same in matching terms: God judges «τὰ κρυπτὰ τῶν ἀνθρώπων» (Rom 2:16), and each receives «πρὸς ἃ ἔπραξεν, εἴτε ἀγαθὸν εἴτε φαῦλον» (2 Cor 5:10), which answers Rahlfs' Eccl 12:14 «ἐὰν ἀγαθὸν καὶ ἐὰν πονηρόν». What the New Testament adds, that the judge is Christ and the day is fixed, is later Scripture's disclosure about the one judgement that Ecclesiastes already names, not another idea. It is recorded apart from what Qohelet's hearers could understand, as the instructions require, within the concept. Qohelet's insistence that the judgement is known and not seen under the sun (8:14) is his own testimony about it, kept in the record.
+
+**Change to the list**: None. Item 2 of U0217 is marked decided: one concept; the concept study is to record what Ecclesiastes' hearers could understand (God's judgement of every deed at his time) apart from the New Testament's disclosure of the judge and the day.
+
+### 31. U0217 and U0248: the judgement of God in Ecclesiastes, and the outcome of the righteous and the wicked
+
+**Question**: Whether the judgement of God in Ecclesiastes (in U0217) and the outcome of the righteous and the wicked in Proverbs (U0248, g03-righteous) are one concept (item 3 of U0217, so far as it concerns U0248). The same item asks the question of U0217 and YHWH's repaying (U0011), which is a pair of `one-or-two.json` in another share and is not decided here.
+
+**Entries and records**: Eccl.P3.concept.7 (in U0217); U0248 merges Prov.P3.concept.6 (g03-righteous) and Hab.P3.concept.4 (g04.59).
+
+**Options and support**:
+- One concept: both speak of God bringing every man's work back on him (Eccl 12:14; Prov 24:12).
+- Two: Ecclesiastes says that under the sun the righteous receive according to the deeds of the wicked (8:14) and holds the judgement as known, not seen (H-Eccl-10), while Proverbs says the righteous is repaid on earth (11:31).
+
+**Decision and reason**: Two concepts. U0248 is the two kinds of men and what comes to each, the hope and the fear that befall them, their memory and their end, as Proverbs states it in life: «הֵן צַדִּיק בָּאָרֶץ יְשֻׁלָּם אַף כִּי־רָשָׁע וְחוֹטֵא» (Prov 11:31), and as Habakkuk questions it (Hab 1:4, 13). The judgement of God in Ecclesiastes is God's act of judging at his time, and Ecclesiastes says expressly that it is not seen in the outcomes under the sun: «יֵשׁ צַדִּיקִים אֲשֶׁר מַגִּיעַ אֲלֵהֶם כְּמַעֲשֵׂה הָרְשָׁעִים» (Eccl 8:14), which U0217 records among its exclusions. The two books do speak of one God who judges, but the idea of U0248, the outcome visible in the life of each kind of man, is the very thing Ecclesiastes sets against its judgement. Their meeting point, the repayment of a man according to his deed (Prov 24:12), is U0011's, and its relation to U0217 is decided in another share. The tension between Prov 11:31 and Eccl 8:14 is the text's own and is recorded, not resolved.
+
+**Change to the list**: None to the units. Item 3 of U0217 (so far as it concerns U0248) and item 5 of U0248 record the decision: two concepts, in tension at Prov 11:31 and Eccl 8:14.
+
+### 32. U0217: the church's judging and the saints' judging within the 1 Corinthians record
+
+**Question**: Whether the church's judging of its members now (1 Cor 5:3, 12-13; 6:1-6) and the saints' judging of the world and of angels (6:2-3), which the 1 Corinthians record joins to the Lord's judgement at his coming, are the same concept as U0217 or another (item 9).
+
+**Entries and records**: 1Cor.P3.CON29 (g09 60), "Judgement: by the Lord at his coming, and within the church now". U0168 (Put the evil away from among you, Deut.concept.16) and U0804 (which holds the judgement given to the saints, Rev 20:4) bear on it.
+
+**Options and support**:
+- The same concept: the record joins them under one verb (κρίνω) and one setting, «τοὺς δὲ ἔξω ὁ θεὸς κρίνει» (1 Cor 5:13) beside «οὐχὶ τοὺς ἔσω ὑμεῖς κρίνετε» (5:12).
+- Separate: the church's judging is men's act within the body, which is also in g09's entry on holiness; the saints' judging is their share in judgement to come.
+
+**Decision and reason**: Separate from U0217. The church's judging of those within is men's act of discipline, and Paul gives it in the words of Deuteronomy: «ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν» (1 Cor 5:13) is Deuteronomy's refrain «וּבִעַרְתָּ הָרָע מִקִּרְבֶּךָ» in the Greek of Deut 17:7 («καὶ ἐξαρεῖς τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν», Rahlfs; Deut 13:6 has ἀφανιεῖς for the same Hebrew), whose idea is U0168 (Israel puts away the evil from among it by the judgement of the guilty). That is the earlier concept taken up, not God's judgement. In the same verse Paul sets it apart from God's judgement of those outside («τοὺς δὲ ἔξω ὁ θεὸς κρίνει»). The saints' judging of the world and of angels (6:2-3) is the share of God's people in the judgement to come, which U0217 excludes where Revelation states it («καὶ κρίμα ἐδόθη αὐτοῖς», Rev 20:4, in U0804). The record's centre, the Lord's judgement of his servants at his coming (4:4-5), with his present discipline at the table (11:32), belongs to U0217, so the record stays there whole.
+
+**Change to the list**: 1Cor.P3.CON29 stays in U0217. U0217's Includes and excludes moves the church's judging of those within (1 Cor 5:3, 12-13; 6:1-6) and the saints' judging of the world and angels (6:2-3) to "near it, outside it", naming U0168 for the first (1 Cor 5:13 taking up Deut 17:7 in the Greek) and U0804 for the second. Item 9 is marked decided. Adding these passages to the records that hold those concepts is for the recursive re-reading.
+
+### 33. U0217: God's judgements within the course of events in Revelation
+
+**Question**: Whether God's judgements within the course of events in Revelation (the seals, trumpets and bowls, the fall of Babylon) are the same concept as the final judgement on "that day", or a narrower concept within it (item 12). The Revelation record holds them as one.
+
+**Entries and records**: Rev.P3.CON06 and 2Tim.P3.CN08 (g12.E12).
+
+**Options and support**:
+- One concept (the Revelation record): "the just and true judgements of God".
+- A narrower concept: the judgements in history beside the judgement of the dead by their works; 2 Timothy speaks only of the final day.
+
+**Decision and reason**: One concept. Revelation names both with the same words and the same rule: the altar says of the bowls «ἀληθιναὶ καὶ δίκαιαι αἱ κρίσεις σου» (16:7), the same is said of Babylon's judgement (19:2), Babylon is repaid «κατὰ τὰ ἔργα αὐτῆς» (18:6), and the dead are judged «κατὰ τὰ ἔργα αὐτῶν» (20:12-13); the hour of his judgement is announced before the bowls (14:7). U0217 already holds, by other records, God's past judgements as the pattern of the final one (2 Pet 2:4-9) and the wrath already come on those who hinder the gospel (1 Thess 2:16). The text does not set the judgements in the course of events apart as another idea; it calls them God's judgements by the same measure.
+
+**Change to the list**: None. Item 12 of U0217 is marked decided: one concept.
+
