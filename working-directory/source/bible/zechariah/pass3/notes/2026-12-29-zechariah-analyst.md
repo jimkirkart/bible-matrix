@@ -268,3 +268,7 @@ Later Scripture that I know takes up Zechariah:
 
 - word-senses.jsonl (24). The obscure places are 1:8, 2:12 (twice), 4:14, 5:6, 6:13, 9:1, 11:7/11, 14:6. For each I record the Hebrew of the edition, the Rahlfs Greek as read in the CCAT file, and my judgement. Where a judgement is open I leave it open.
 - Matters cited from knowledge and not read in the library: the tiqqun sopherim tradition for 2:12; the Syriac at 3:2 and 11:13; the manuscript «אֵלָיו» at 12:10. The records say so.
+
+## Step 6: synopses
+
+- synopses.jsonl (70): one for each of the 52 passages, 16 for the sections (S15 now runs 12:1-13:9), one for the book, and one sentence for the book read in the light of the whole. Each record keeps the earlier version in previous_version. Each synopsis names only concepts the text shows.
