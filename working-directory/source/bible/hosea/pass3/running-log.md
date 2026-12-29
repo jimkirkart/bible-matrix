@@ -32,3 +32,5 @@ Entries by the Pass 3 Hosea analyst (Claude Opus 5.5, session_01HfwHj4BumnbFN7Cx
 19. Isaiah is a contemporary. Four parallels are held without direction. One relation is queued on Isaiah: the Hezekiah crisis is later than Hos 13:13.
 20. Amos is the earlier contemporary. The direction is judged from where the wording is at home: the fire refrain stands seven times in Amos 1-2, and the sentence of «אָוֶן» on Bethel is made in Amos 5:5. Both links now run from Hosea to Amos.
 21. Six links are queued on Jeremiah (Q-Hos-Jer-1 to 6).
+
+22. Song of Songs queue entry (Hos.14.5a>L2), which arrived during step 8. It agrees with step 4 (Hos.P3.link.c13 and Hos.14.5a>P3-L1). Its addition, the fruit of 14:9 against Song 2:3 «וּפִרְיוֹ מָתוֹק לְחִכִּי», is accepted and recorded as Hos.P3.link.c16. (2026-12-29, hosea-analyst)
