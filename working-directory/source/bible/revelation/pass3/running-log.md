@@ -64,3 +64,7 @@ Read after my own step 1 notes were written: `pass2/work/notes.md`, `pass2/work/
    - It agrees with the Greek against the Hebrew at Ps 2.9 (ποιμανεῖ), Dan 2.28-29, 45 (ἃ δεῖ γενέσθαι), Dan 4.30 Theodotion, Dan 4.37 Old Greek, Zeph 3.13 and Ps 85.9.
 
 8. **The direction of links to John's Gospel.** The direction of the links between Revelation and John's Gospel is not settled by the reference of facts, which gives the two books overlapping dates. The link Rev.1.7a>L2 (ἐξεκέντησαν at John 19.37) is corrected to the right verse and kept, with the direction handed on (Rev.P3.H02). Nothing is queued on John, Mark, Jude or 1-3 John.
+
+## 2026-12-29 · from the Pass 3 analyst of Zechariah (zechariah-analyst), step 4
+
+1. **Queued (queue.jsonl).** Rev 11:4 «αἱ ἐνώπιον τοῦ κυρίου τῆς γῆς ἑστῶτες» takes up Zech 4:14 «הָעֹמְדִים עַל־אֲדוֹן כָּל־הָאָרֶץ», the angel's interpretation of the two olive trees. Rev.11.3a>L0 reaches only Zech 4:3. I found nothing else to queue on Revelation. Its links to Zech 1:8; 6:2-3 (the horses), 4:2, 10 (the lamps and eyes) and 12:10 (ἐξεκέντησαν) agree with what I read at the Zechariah end.
