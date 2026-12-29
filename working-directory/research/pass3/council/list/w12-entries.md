@@ -976,3 +976,257 @@ How to read an entry:
    - (e) With U0708 The gifts (χαρίσματα) of the one Spirit, for the common good (g09 6.2), through g11.116. g11 judged them related but distinct: the same word, but g09's concept is the distribution of gifts to every believer (1 Cor 12:4 χαρισμάτων ... τὸ δὲ αὐτὸ πνεῦμα), and this unit one man's gift for his charge (1 Tim 4:14). g09 judged its entry broader: a gift given to one man for his service is a form of the gifts of the Spirit (1 Cor 12:4; 7:7 ἕκαστος ἴδιον ἔχει χάρισμα ἐκ θεοῦ); g09 noted that 1 Timothy does not name the Spirit as the giver of Timothy's χάρισμα, while 2 Tim 1:6-7 sets it beside the spirit God gave.
    - (f) With U0622, through its entry g10 E11 The Spirit of God given to and dwelling in believers, against the flesh, from g12 E14. g12 judged its entry narrower: the same author, the same verb and the same sentence shape (2 Tim 1:14 διὰ πνεύματος ἁγίου τοῦ ἐνοικοῦντος ἐν ἡμῖν; Rom 8:11 διὰ τοῦ ἐνοικοῦντος αὐτοῦ πνεύματος ἐν ὑμῖν; 2 Tim 1:7 οὐ γὰρ ἔδωκεν ἡμῖν ὁ θεὸς πνεῦμα δειλίας with Rom 8:15 οὐ γὰρ ἐλάβετε πνεῦμα δουλείας πάλιν εἰς φόβον); g12 noted that the relation holds for the Spirit, not the gift. g10 judged them the same idea on the same passages; g10 noted that this unit joins the χάρισμα given through the laying on of hands, which E11 does not include.
    - (g) With U0622, through its entry g08.E36 The Spirit God has given (τὸ πνεῦμα), from g12 E14. g12 judged its entry narrower: God has given his Spirit to believers (1 John 3:24 ἐκ τοῦ πνεύματος οὗ ἡμῖν ἔδωκεν; 4:13; Gal 4:6; 2 Tim 1:7, 14), the relation holding for the Spirit, not the gift. g08 judged them the same idea: God's gift of the Spirit who dwells in believers (1 John 3:24; Gal 3:5; 2 Tim 1:7, 14); g08 noted that 2 Tim 1:7 πνεῦμα δειλίας / δυνάμεως may name a disposition rather than the Holy Spirit, while 1:14 is clear.
+### U0892. The faith received in the household and from teachers
+
+1. **Name**: The faith received in the household and from teachers.
+2. **Description**: The unfeigned faith that dwelt first in Timothy's grandmother Lois and his mother Eunice dwells also in him, and he is to remain in what he learned, knowing from whom he learned it and that from infancy he has known the sacred writings (2 Tim 1:5; 3:14-15).
+3. **Original terms**: πίστις ἀνυπόκριτος (pistis anypokritos, "unfeigned faith", 1:5); ἐνοικέω (enoikeō, "dwell in"); παρὰ τίνων ἔμαθες (para tinōn emathes, "from whom you learned", 3:14); ἀπὸ βρέφους (apo brephous, "from infancy", 3:15); ἀπὸ προγόνων (apo progonōn, "from forefathers", 1:3).
+4. **Includes and excludes**: Includes Paul's service of God from his forefathers with a clean conscience (2 Tim 1:3); the faith of Lois and Eunice and of Timothy; what Timothy learned from those who taught him, and the sacred writings he knew from infancy. Excludes faith as a natural inheritance apart from its object: the text names the faith "in Christ Jesus" (3:15).
+5. **Belongs to**: U0885 The deposit and the charge, committed, guarded and handed on (g12 entry E02: E01, by the record: the household's faith is one link in the chain of handing on, 1:5 with 2:2).
+6. **Contains**: none recorded.
+7. **Books**: 2 Timothy.
+8. **Merged records**: 2Tim.P3.CN02 (g12 E02).
+9. **Open disagreements**: None recorded, in the first-stage entry or in the joint stage.
+
+### U0893. Warning and refusing those who teach falsely or divide
+
+1. **Name**: Warning and refusing those who teach falsely or divide.
+2. **Description**: Those who contradict sound teaching are to be rebuked and silenced, rebuked sharply so that they may be sound in the faith, and a divisive man is to be refused after a first and a second warning (Titus 1:9, 11, 13; 3:10).
+3. **Original terms**: ἐλέγχω (elenchō, "rebuke, expose"); ἐπιστομίζω (epistomizō, "silence, stop the mouth", 1:11); ἀποτόμως (apotomōs, "sharply", 1:13); νουθεσία (nouthesia, "warning", 3:10); παραιτέομαι (paraiteomai, "refuse, have nothing to do with", 3:10); αἱρετικὸς ἄνθρωπος (hairetikos anthrōpos, "divisive man", 3:10); περιΐσταμαι (periistamai, "shun", 3:9).
+4. **Includes and excludes**: Includes the church's response to teachers who oppose sound teaching and to men who make divisions, at the beginning, middle and end of the letter (Titus 1:9-13; 2:15; 3:9-11). Excludes punishment for its own sake: the rebuke seeks the soundness of those rebuked (1:13).
+5. **Belongs to**: U0882 Sound teaching (g12 entry E05: E03).
+6. **Contains**: none recorded.
+7. **Books**: Titus.
+8. **Merged records**: Titus.concept.21 (g12 E05).
+9. **Open disagreements**:
+   - (a) From g12 E05: whether this concept and U0905 Word-fights, empty talk and foolish disputes refused (2Tim.P3.CN34) are one. For one: Titus 3:9-10 and 2 Tim 2:16, 23 give the same command in the same words (μωρὰς δὲ ζητήσεις, περιΐστασο, παραιτοῦ), and both records set the response to false teaching against sound teaching. For two: 2Tim.P3.CN34 is the refusal of disputes and empty talk, and it excludes correction, which 2 Tim 2:24-25 commands; Titus.concept.21 is the response to persons, and it includes rebuke and warning.
+
+### U0894. Teaching for shameful gain
+
+1. **Name**: For the sake of shameful gain (αἰσχροῦ κέρδους χάριν).
+2. **Description**: The overseer must not be greedy for shameful gain, and the false teachers overturn whole households, teaching what they ought not for the sake of shameful gain (Titus 1:7, 11).
+3. **Original terms**: αἰσχροκερδής (aischrokerdēs, "greedy for shameful gain", 1:7); αἰσχροῦ κέρδους χάριν (aischrou kerdous charin, "for the sake of shameful gain", 1:11).
+4. **Includes and excludes**: Includes teaching done for money, which disqualifies the overseer and marks the false teacher. Excludes the proper support of those who labour in the word, which Titus does not treat. Near it: "lovers of money" (φιλάργυροι, 2 Tim 3:2), recorded under U0902.
+5. **Belongs to**: U0882 Sound teaching (g12 entry E06: E03).
+6. **Contains**: none recorded.
+7. **Books**: Titus.
+8. **Merged records**: Titus.concept.22 (g12 E06).
+9. **Open disagreements**: None recorded, in the first-stage entry or in the joint stage.
+
+### U0895. Confessing Christ and not denying him, and his answering confession or denial
+
+1. **Name**: Confessing Christ and not denying him; his answering confession or denial (ὁμολογέω, ἀρνέομαι).
+2. **Description**: Admitted by the council for the project director's review: both authors take up the saying of Jesus that he will confess before his Father those who confess him and deny those who deny him (Matt 10:32-33; Luke 12:8-9), so that the one who denies him will be denied (2 Tim 2:12) and the one who conquers, who has not denied his name, will have his name confessed before the Father and his angels (Rev 3:5, 8).
+3. **Original terms**: ἀρνέομαι (arneomai, "deny, disown"); ὁμολογέω (homologeō, "confess, acknowledge"); ἐπαισχύνομαι (epaischynomai, "be ashamed of"); οὐκ ἠρνήσω τὸ ὄνομά μου (ouk ērnēsō to onoma mou, "you did not deny my name", Rev 3:8); οὐκ ἠρνήσω τὴν πίστιν μου (ouk ērnēsō tēn pistin mou, "you did not deny my faith", Rev 2:13); κρατέω τὸ ὄνομα (krateō to onoma, "hold fast the name", Rev 2:13).
+4. **Includes and excludes**: Includes 2 Tim 2:12 εἰ ἀρνησόμεθα, κἀκεῖνος ἀρνήσεται ἡμᾶς (linked by the book analyst to Luke 12:9 and Matt 10:33); not being ashamed of the testimony of the Lord (2 Tim 1:8, 12, 16), which the 2 Timothy record joins to the saying on being ashamed (Mark 8:38; Luke 9:26); Rev 3:5 ὁμολογήσω τὸ ὄνομα αὐτοῦ ἐνώπιον τοῦ πατρός μου καὶ ἐνώπιον τῶν ἀγγέλων αὐτοῦ (linked to Matt 10:32 and Luke 12:8); Rev 3:8 οὐκ ἠρνήσω τὸ ὄνομά μου; and Rev 2:13 κρατεῖς τὸ ὄνομά μου, καὶ οὐκ ἠρνήσω τὴν πίστιν μου, a passage no Revelation concept record cites. Excludes other uses of the same verb: denying God by works (Titus 1:16, in U0817), renouncing ungodliness (Titus 2:12), and Christ who cannot deny himself (2 Tim 2:13, in U0713).
+5. **Belongs to**: none recorded.
+6. **Contains**: U0896 Not ashamed of the gospel (g12 entry E07: E08, placed there because 2Tim.P3.CN03 joins being ashamed to the same saying of Jesus; if the admission is not approved, U0896 stands alone).
+7. **Books**: 2 Timothy, Revelation.
+8. **Merged records**: Records that show it (each is merged in full into its own entry, which the g12 accounting gives): 2Tim.P3.CN03 (g12 E07; merged in g12 E08, U0896); 2Tim.P3.CN13 (g12 E07; merged in g12 E52, the denial line of 2:12, U0804); Rev.P3.CON03 (g12 E07; merged in g12 E10, the promise of 3:5, U0638); Rev.P3.CON04 (g12 E07; merged in g12 E09, the keeping of the name at 3:8, U0561).
+9. **Open disagreements**:
+   - (a) From g12 E07: whether the idea is to be admitted, or its passages left where the records place them. For admission: both authors take up the same saying of Jesus in its wording, and the book analysts made the links. Against: each book analyst compiled the passages under other concepts, and no record of these books gathers them. g12 asked that the admission be tested against the concept records of Matthew, Mark and Luke; in the joint stage g12 found that no first-stage entry of Matthew, Mark or Luke compiles that saying (the entries on following Jesus, g07.E88, g10 E114, g11.059, cite the self-denial and the cross, not Matt 10:32-33, Luke 12:8-9 or Mark 8:38).
+   - (b) With U0626 The confession of Jesus as the Christ, the Son of God, come in flesh, and its denial (g08.E41). g12 judged them related but distinct: both join confessing and denying Christ to his or the Father's answering acknowledgement (2 Tim 2:12; Rev 3:5, 8; 1 John 2:23 πᾶς ὁ ἀρνούμενος τὸν υἱὸν οὐδὲ τὸν πατέρα ἔχει· ὁ ὁμολογῶν τὸν υἱὸν καὶ τὸν πατέρα ἔχει), but g08.E41 is the confession of what Jesus is (the Christ, come in flesh), not the saying of Jesus that he will confess or deny before the Father, on which this unit rests. g08 judged them the same idea: the same pair of verbs, confessing and denying the Son, with the consequence for the one who confesses or denies (1 John 2:23; 4:15; 2 Tim 2:12; Rev 3:5, 8 with Matt 10:32-33); g08 noted that this unit is faithfulness under pressure and 1 John's confession is of a content against teachers who deny it, so that a director may judge them related but distinct.
+   - (c) This unit lies near U0841 The good confession (1 Tim 6:12-13); no member judged the pair in the joint stage.
+### U0896. Not ashamed of the gospel
+
+1. **Name**: Not ashamed (μὴ ἐπαισχυνθῇς) of the gospel, of the testimony of the Lord and of his prisoner.
+2. **Description**: Timothy is not to be ashamed of the testimony of our Lord nor of Paul his prisoner, as Paul is not ashamed and Onesiphorus was not ashamed of his chain, and he is to present himself to God as a worker who has no cause for shame (2 Tim 1:8, 12, 16; 2:15).
+3. **Original terms**: ἐπαισχύνομαι (epaischynomai, "be ashamed of"); ἀνεπαίσχυντος (anepaischyntos, "having no cause for shame", 2:15); τὸ μαρτύριον τοῦ κυρίου ἡμῶν (to martyrion tou kyriou hēmōn, "the testimony of our Lord", 1:8).
+4. **Includes and excludes**: Includes refusal to disown the testimony, the gospel and the imprisoned apostle; Paul's confidence; Onesiphorus' example; the worker approved before God. The record joins it to Rom 1:16 by a link. Excludes shame as an inward feeling without public disowning, and the shame of sin.
+5. **Belongs to**: U0895 Confessing Christ and not denying him (g12 entry E08: E07, admitted for the project director's review; if the admission is not approved, this unit stands alone).
+6. **Contains**: none recorded.
+7. **Books**: 2 Timothy.
+8. **Merged records**: 2Tim.P3.CN03 (g12 E08).
+9. **Open disagreements**:
+   - (a) The relation to U0895 depends on the admission of U0895, which is open (see U0895 (a)).
+
+### U0897. The progress of error only toward ungodliness
+
+1. **Name**: They will advance further into ungodliness (ἐπὶ πλεῖον προκόψουσιν ἀσεβείας), but they will not advance further.
+2. **Description**: Empty talk and evil men will advance further into ungodliness and from bad to worse, but they will not advance further, for their folly will be plain to all (2 Tim 2:16; 3:9, 13).
+3. **Original terms**: προκόπτω (prokoptō, "advance"); ἐπὶ πλεῖον ἀσεβείας (epi pleion asebeias, "further into ungodliness", 2:16); ἐπὶ τὸ χεῖρον (epi to cheiron, "to the worse", 3:13); οὐ προκόψουσιν ἐπὶ πλεῖον (ou prokopsousin epi pleion, "they will not advance further", 3:9); ἄνοια ἔκδηλος (anoia ekdēlos, "folly plain to see", 3:9).
+4. **Includes and excludes**: Includes the advance of false teaching and evil men only in ungodliness, and the limit set beyond which they will not advance, as the magicians' folly was made plain (Exod 8:15 LXX). Excludes growth in godliness: the προκοπή of 1 Tim 4:15 is not used here.
+5. **Belongs to**: U0640 The truth, and the lie (g12 entry E20: E19).
+6. **Contains**: none recorded.
+7. **Books**: 2 Timothy.
+8. **Merged records**: 2Tim.P3.CN23 (g12 E20).
+9. **Open disagreements**: None recorded, in the first-stage entry or in the joint stage.
+
+### U0898. The Lord knows those who are his, and they depart from unrighteousness
+
+1. **Name**: "The Lord knows those who are his" (ἔγνω κύριος τοὺς ὄντας αὐτοῦ), and "let everyone who names the name of the Lord depart from unrighteousness".
+2. **Description**: God's firm foundation stands, having the seal "The Lord knows those who are his" and "Let everyone who names the name of the Lord depart from unrighteousness", so that whoever cleanses himself will be a vessel for honour (2 Tim 2:19, 21).
+3. **Original terms**: ἔγνω κύριος τοὺς ὄντας αὐτοῦ (egnō kyrios tous ontas autou, "the Lord knows those who are his"); ἀφίστημι ἀπὸ ἀδικίας (aphistēmi apo adikias, "depart from unrighteousness"); ὀνομάζω τὸ ὄνομα κυρίου (onomazō to onoma kyriou, "name the name of the Lord"); ἐκκαθαίρω ἑαυτόν (ekkathairō heauton, "cleanse oneself", 2:21); σκεῦος εἰς τιμήν (skeuos eis timēn, "vessel for honour"); ἐπικαλέομαι τὸν κύριον (epikaleomai ton kyrion, "call on the Lord", 2:22); ἀποτρέπομαι (apotrepomai, "turn away from", 3:5).
+4. **Includes and excludes**: Includes God's settled knowledge of those who belong to him, taken from the Korah account (Num 16:5, 26 LXX, by the book analyst's links); the call to separate from unrighteousness; cleansing oneself to be a vessel for honour; fleeing youthful desires with those who call on the Lord from a pure heart (2 Tim 2:22); turning away from those who hold a form of godliness (3:5). Excludes separation from the world in a physical sense. Near it: U0862 The elect, which shares 2:19; U0858 Clean and unclean (Titus); the seal of God on his servants (Rev 7:3, U0916), where the same word σφραγίς is used but no record joins the two.
+5. **Belongs to**: none recorded.
+6. **Contains**: none recorded.
+7. **Books**: 2 Timothy.
+8. **Merged records**: 2Tim.P3.CN18 (g12 E21).
+9. **Open disagreements**:
+   - (a) From g12 E21: what ἀπὸ τούτων (2 Tim 2:21) refers to (2Tim.P3.H06); whether 2:19-21 takes up Isa 52:11 (2Tim.P3.H11); whether κύριος at 2:19 is God or Christ (2Tim.P3.H12).
+
+### U0899. The crown (ὁ στέφανος) at that day
+
+1. **Name**: The crown (ὁ στέφανος) at that day.
+2. **Description**: The athlete is not crowned unless he competes according to the rules, and Paul, having fought the good fight, finished the course and kept the faith, has the crown of righteousness laid up for him, which the Lord, the righteous judge, will give him on that day, and to all who have loved his appearing (2 Tim 2:5; 4:7-8).
+3. **Original terms**: στέφανος (stephanos, "crown, victor's wreath"); στεφανόω (stephanoō, "crown", 2:5); ὁ τῆς δικαιοσύνης στέφανος (ho tēs dikaiosynēs stephanos, "the crown of righteousness", 4:8); ἀγών (agōn, "contest"); δρόμος (dromos, "course"); ἀθλέω (athleō, "compete as an athlete", 2:5).
+4. **Includes and excludes**: Includes the victor's crown given to the one who competes lawfully; Paul's contest fought and course finished; the crown laid up and given by the righteous judge on that day. Excludes a crown earned apart from grace (2 Tim 1:9). Near it: the crown of life promised to the one faithful to death (Rev 2:10) and the crown no one is to take (3:11), which the Revelation records place within U0638 Overcoming and U0917 Life; the 2 Timothy record connects Rev 2:10 as an observation.
+5. **Belongs to**: none recorded.
+6. **Contains**: none recorded.
+7. **Books**: 2 Timothy.
+8. **Merged records**: 2Tim.P3.CN20 (g12 E23).
+9. **Open disagreements**:
+   - (a) From g12 E23: the sense of the genitive in ὁ τῆς δικαιοσύνης στέφανος (2Tim.P3.H14).
+   - (b) With U0547 The inheritance promised to those who love God (g07.E56). g12 judged them related but distinct: the crown given at the Lord's appearing to the faithful (2 Tim 4:8 ... πᾶσι τοῖς ἠγαπηκόσι τὴν ἐπιφάνειαν αὐτοῦ; 1 Pet 5:4 τὸν ἀμαράντινον τῆς δόξης στέφανον; Jas 1:12 τὸν στέφανον τῆς ζωῆς ὃν ἐπηγγείλατο τοῖς ἀγαπῶσιν αὐτόν), but g07.E56 is the whole inheritance promised (kingdom, inheritance kept in heaven), of which the crown is one form; g12 noted that if g07.E56 is divided, the crown would be the same idea as this unit. g07 judged its entry broader: 2 Tim 4:8 is the crown promised to those who love, as Jas 1:12 and 1 Pet 5:4, and in g07.E56 the crown is one form of the promised inheritance; g07 noted that this unit joins the athlete's lawful contest, which James and 1 Peter do not.
+### U0900. Paul's death as an offering and a departure
+
+1. **Name**: I am already being poured out as a drink offering (ἤδη σπένδομαι), and the time of my departure (ἀνάλυσις) has come.
+2. **Description**: Paul is already being poured out as a drink offering, and the time of his departure has come (2 Tim 4:6).
+3. **Original terms**: σπένδομαι (spendomai, "be poured out as a drink offering"); ἀνάλυσις (analysis, "departure").
+4. **Includes and excludes**: Includes Paul's coming death, already begun, as a drink offering poured out to God (Num 28:7 LXX) and as a departure, taking up his own words in Phil 2:17 and 1:23 (by the book analyst's links). Excludes death as defeat: the book sets it within the finished course and the crown.
+5. **Belongs to**: U0716 Imitation (μιμηταί): of the apostles as they imitate Christ (g12 entry E25: E24 Paul's example).
+6. **Contains**: none recorded.
+7. **Books**: 2 Timothy.
+8. **Merged records**: 2Tim.P3.CN22 (g12 E25).
+9. **Open disagreements**:
+   - (a) The first-stage entry is drawn from one verse (2 Tim 4:6), with the book's return to it resting on links to Philippians (Phil 2:17; 1:23) and on the setting of the finished course and the crown (4:7-8). No member raised the question in the joint stage; the writer notes it only so that the concept study may test how far the text returns to the idea.
+
+### U0901. The power of God (δύναμις θεοῦ) and the Lord's strengthening
+
+1. **Name**: The power of God (δύναμις θεοῦ) and the Lord's strengthening.
+2. **Description**: Timothy is to suffer for the gospel according to the power of God, who gave a spirit of power and is able to guard the deposit, and the Lord stood by Paul and strengthened him, while those of the last days deny the power of godliness (2 Tim 1:7-8, 12; 2:1; 3:5; 4:17).
+3. **Original terms**: δύναμις θεοῦ (dynamis theou, "the power of God", 1:8); ἐνδυναμόω (endynamoō, "strengthen", 2:1; 4:17); δυνατός (dynatos, "able", 1:12); ἡ δύναμις τῆς εὐσεβείας (hē dynamis tēs eusebeias, "the power of godliness", 3:5).
+4. **Includes and excludes**: Includes the power by which Timothy suffers; the spirit of power; God able to guard the deposit; Timothy strengthened in grace; the Lord who strengthened Paul at his defence; the power of godliness denied by those who keep its form. Excludes human ability; the "ability" of Scripture (2 Tim 3:15) is recorded under g12's E31 (in U0559).
+5. **Belongs to**: none recorded.
+6. **Contains**: none recorded.
+7. **Books**: 2 Timothy.
+8. **Merged records**: 2Tim.P3.CN24 (g12 E26).
+9. **Open disagreements**: None recorded, in the first-stage entry or in the joint stage.
+
+### U0902. Disordered love, and love for the Lord's appearing
+
+1. **Name**: Lovers of self rather than lovers of God (φίλαυτοι ... μᾶλλον ἢ φιλόθεοι), and love for the Lord's appearing.
+2. **Description**: Men will be lovers of self, lovers of money and lovers of pleasure rather than lovers of God, Demas forsook Paul, having loved the present age, and the crown is for all who have loved the Lord's appearing (2 Tim 3:2, 4; 4:8, 10).
+3. **Original terms**: φίλαυτος (philautos, "lover of self"); φιλάργυρος (philargyros, "lover of money"); φιλήδονος (philēdonos, "lover of pleasure"); φιλόθεος (philotheos, "lover of God"); ἀγαπάω τὸν νῦν αἰῶνα (agapaō ton nyn aiōna, "love the present age", 4:10); ἀγαπάω τὴν ἐπιφάνειαν (agapaō tēn epiphaneian, "love the appearing", 4:8).
+4. **Includes and excludes**: Includes the direction of man's love as the mark of his state. Excludes love between persons in the lists of virtues (2 Tim 1:7; 2:22; 3:10), a related but different use.
+5. **Belongs to**: none recorded.
+6. **Contains**: none recorded.
+7. **Books**: 2 Timothy.
+8. **Merged records**: 2Tim.P3.CN25 (g12 E27).
+9. **Open disagreements**: None recorded, in the first-stage entry or in the joint stage.
+
+### U0903. Desertion by men, and the Lord who stood by
+
+1. **Name**: All forsook me, but the Lord stood by me (πάντες με ἐγκατέλιπον ... ὁ δὲ κύριός μοι παρέστη).
+2. **Description**: All in Asia turned away from Paul, Demas forsook him, and at his first defence all forsook him, but Onesiphorus was not ashamed of his chain, Luke alone is with him, and the Lord stood by him and strengthened him (2 Tim 1:15-16; 4:10-11, 16-17).
+3. **Original terms**: ἀποστρέφομαι (apostrephomai, "turn away from", 1:15); ἐγκαταλείπω (enkataleipō, "forsake", 4:10, 16); παρίστημι (paristēmi, "stand by", 4:17); μόνος (monos, "alone", 4:11).
+4. **Includes and excludes**: Includes those who turned away from or forsook Paul, those who stayed faithful, and the Lord who stood by him when all forsook him, read with Ps 22 (LXX 21; by the book analyst's links). Excludes apostasy from the faith as such: the desertion named is of Paul.
+5. **Belongs to**: none recorded.
+6. **Contains**: none recorded.
+7. **Books**: 2 Timothy.
+8. **Merged records**: 2Tim.P3.CN28 (g12 E29).
+9. **Open disagreements**: None recorded, in the first-stage entry or in the joint stage.
+
+### U0904. The Lord's rescue (ῥύομαι)
+
+1. **Name**: The Lord's rescue (ῥύομαι).
+2. **Description**: The Lord rescued Paul out of all his persecutions and from the lion's mouth, and he will rescue him from every evil work and save him into his heavenly kingdom (2 Tim 3:11; 4:17-18).
+3. **Original terms**: ῥύομαι (rhyomai, "rescue"); ἐκ στόματος λέοντος (ek stomatos leontos, "from the lion's mouth", 4:17); σῴζω εἰς τὴν βασιλείαν (sōzō eis tēn basileian, "save into the kingdom", 4:18).
+4. **Includes and excludes**: Includes the Lord's rescue of Paul in the past and his coming rescue, which passes through death into the kingdom (with Ps 34:20 and 22:22 LXX). Excludes a promise of rescue from death itself: Paul expects death (2 Tim 4:6). Near it: Christ's keeping the church from the hour of trial (Rev 3:10), which the Revelation record sets with U0916.
+5. **Belongs to**: none recorded.
+6. **Contains**: none recorded.
+7. **Books**: 2 Timothy.
+8. **Merged records**: 2Tim.P3.CN29 (g12 E30).
+9. **Open disagreements**: None recorded, in the first-stage entry or in the joint stage.
+### U0905. Word-fights, empty talk and foolish disputes refused
+
+1. **Name**: Not to fight about words (μὴ λογομαχεῖν); profane empty talk and foolish disputes refused.
+2. **Description**: Timothy is to charge them not to fight about words, to shun profane empty talk and to refuse foolish and ignorant disputes, which breed quarrels, because the Lord's servant must not quarrel (2 Tim 2:14, 16, 23-24).
+3. **Original terms**: λογομαχέω (logomacheō, "fight about words", 2:14); βέβηλοι κενοφωνίαι (bebēloi kenophōniai, "profane empty talk", 2:16); μωραὶ καὶ ἀπαίδευτοι ζητήσεις (mōrai kai apaideutoi zētēseis, "foolish and ignorant disputes", 2:23); μάχη, μάχομαι (machē, machomai, "quarrel", 2:23-24); περιΐσταμαι (periistamai, "shun", 2:16); παραιτέομαι (paraiteomai, "refuse", 2:23).
+4. **Includes and excludes**: Includes fighting about words, profane empty talk and foolish disputes, which ruin hearers, advance in ungodliness and breed quarrels; the charge to refuse them; the Lord's servant who must not quarrel. Excludes teaching and correction, which the same passage commands (2 Tim 2:24-25). Near it: Titus 3:9, the same command in the same words, recorded in U0893.
+5. **Belongs to**: U0882 Sound teaching (agreed).
+6. **Contains**: none recorded.
+7. **Books**: 2 Timothy.
+8. **Merged records**: 2Tim.P3.CN34 (g12 E34).
+9. **Open disagreements**:
+   - (a) From g12 E34: whether this concept and U0893 Warning and refusing those who teach falsely or divide are one; the support is given under U0893 (a).
+
+### U0906. God our Saviour, and Christ Jesus our Saviour
+
+1. **Name**: God our Saviour (ὁ σωτὴρ ἡμῶν θεός), and Christ Jesus our Saviour.
+2. **Description**: God our Saviour saved us, and the same title is given to Christ Jesus our Saviour, through whom God poured out the Holy Spirit on us, in the one work of saving (Titus 1:3-4; 2:10, 13; 3:4-6).
+3. **Original terms**: σωτήρ (sōtēr, "Saviour"); ὁ σωτὴρ ἡμῶν θεός (ho sōtēr hēmōn theos, "God our Saviour", 1:3; 2:10; 3:4); Χριστὸς Ἰησοῦς ὁ σωτὴρ ἡμῶν (Christos Iēsous ho sōtēr hēmōn, "Christ Jesus our Saviour", 1:4; 3:6); σωτήριος (sōtērios, "bringing salvation", 2:11); σῴζω (sōzō, "save", 3:5); σωτηρία (sōtēria, "salvation").
+4. **Includes and excludes**: Includes God saving his people and Jesus Christ saving them, the title paired in each part of the letter (Titus.struct.2); the grace of God bringing salvation to all men (Titus 2:11). 2 Tim 1:10 also names "our Saviour Christ Jesus", within the record merged into g12 E36 (U0594). Excludes saving in the sense of rescue from bodily danger alone (recorded under U0904), and a saviour other than God and Christ.
+5. **Belongs to**: none recorded.
+6. **Contains**: U0594 The grace of God (g12 entry E35: E36 Saved not by works); U0908 New birth and renewal by the Holy Spirit poured out through Jesus Christ (g12 entry E35: E38); U0606 Christ's giving of Himself for sins (g12 entry E35: E39 Redemption from lawlessness).
+7. **Books**: Titus. (The first-stage entry names 2 Timothy also, through its narrower entry E36, now in U0594.)
+8. **Merged records**: Titus.concept.1 (g12 E35).
+9. **Open disagreements**:
+   - (a) From g12 E35: Titus 2:13, one person or two (Titus.handon.2).
+   - (b) With U0550 Salvation from God, through its entry g11.052 Salvation, and God our Saviour. g12 judged them the same idea: the same author names God our Saviour who wills all men to be saved (1 Tim 2:3-4 τοῦ σωτῆρος ἡμῶν θεοῦ, ὃς πάντας ἀνθρώπους θέλει σωθῆναι; 1:1; 4:10 ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων; Titus 1:3; 2:10-11; 3:4); g12 noted that Titus gives the title also to Christ in each part (1:4; 2:13; 3:6) while 1 Timothy gives it to God alone, and that g11.052 merges Mark and Acts, which do not use the title of God. g11 judged its entry broader: g11.052 holds the same title (1 Tim 2:3; 1:1; 4:10) within salvation as a whole; g11 noted that g12 may judge the same idea since this unit also speaks of the one work of saving.
+   - (c) With U0659 God the only Saviour, able to keep and to present blameless (g08.E85). g12 judged them the same idea: the same title of God (Jude 25 μόνῳ θεῷ σωτῆρι ἡμῶν διὰ Ἰησοῦ Χριστοῦ τοῦ κυρίου ἡμῶν; Titus 3:4-6 τοῦ σωτῆρος ἡμῶν θεοῦ ... διὰ Ἰησοῦ Χριστοῦ τοῦ σωτῆρος ἡμῶν); g12 noted that Jude does not name Christ Saviour and that g08.E85 is defined by God's power to keep and present blameless. g08 judged them related but distinct: the title is shared, but g08's concept is God's power to keep and present, to which the title is joined in the doxology; g08 noted that if the title is taken as the concept, its entry is narrower.
+
+### U0907. Grace given before eternal times and manifested now
+
+1. **Name**: Grace given before eternal times (πρὸ χρόνων αἰωνίων) and manifested now.
+2. **Description**: God's grace was given us in Christ Jesus before eternal times and has now been made manifest through the appearing of our Saviour Christ Jesus (2 Tim 1:9-10).
+3. **Original terms**: πρὸ χρόνων αἰωνίων (pro chronōn aiōniōn, "before eternal times"); φανερόω (phaneroō, "make manifest"); νῦν (nyn, "now").
+4. **Includes and excludes**: Includes God's grace given before the ages and now made manifest by the appearing of Christ (with Eph 3:11). Excludes a grace that comes into being only at the appearing. Near it: Titus 1:2-3 states the same pattern of the promise of eternal life ("before eternal times ... manifested at its own time"), which the Titus records place in g12's E13, E11 and E18 (U0580, U0542, U0352); Rom 16:25-26, which the project's text of Romans lacks (2Tim.P3.H07; Titus.handon.4).
+5. **Belongs to**: U0594 The grace of God (g12 entry E37: E36 Saved not by works).
+6. **Contains**: none recorded.
+7. **Books**: 2 Timothy.
+8. **Merged records**: 2Tim.P3.CN06 (g12 E37).
+9. **Open disagreements**:
+   - (a) With U0758 The mystery hidden from the ages and now made known (g10 E40). g12 judged them the same idea: the same author names God's purpose kept before the ages and now made manifest (2 Tim 1:9-10 πρὸ χρόνων αἰωνίων, φανερωθεῖσαν δὲ νῦν; Col 1:26 τὸ μυστήριον τὸ ἀποκεκρυμμένον ἀπὸ τῶν αἰώνων ... νῦν δὲ ἐφανερώθη; Titus 1:2-3); g12 noted that 2 Timothy names grace given and Colossians a mystery hidden, and that Rom 16:25-26, the closest wording, is lacking from the project's text of Romans (2Tim.P3.H07; Titus.handon.4). g10 recorded no judgement of the pair.
+   - (b) With U0584, through its entry g10 E15 God's purpose by election, before the ages, carried out in Christ. g12 judged them related but distinct: the same author on God's own purpose before the ages, not from works (2 Tim 1:9 κατὰ ἰδίαν πρόθεσιν καὶ χάριν, τὴν δοθεῖσαν ἡμῖν ἐν Χριστῷ Ἰησοῦ πρὸ χρόνων αἰωνίων; Eph 1:4; 1:11; Rom 8:28), but E15 is election and this unit is grace given then and manifested now; g12 noted that if the two are judged one, this unit would be narrower. g10 judged them the same idea: God's purpose and grace given before the ages and now made manifest, in the same words (Eph 3:11 κατὰ πρόθεσιν τῶν αἰώνων ἣν ἐποίησεν ἐν τῷ Χριστῷ Ἰησοῦ; 1:4; Rom 8:28; 2 Tim 1:9-10), with g12 itself naming Eph 3:11; g10 noted that the "made manifest now" side is also its E40 (U0758), and that g12 may judge this unit nearer E40.
+### U0908. The washing of regeneration and renewal by the Holy Spirit, poured out through Jesus Christ
+
+1. **Name**: The washing of regeneration (λουτρὸν παλιγγενεσίας) and renewal by the Holy Spirit, poured out through Jesus Christ.
+2. **Description**: God saved us through the washing of regeneration and renewal by the Holy Spirit, whom he poured out on us richly through Jesus Christ our Saviour (Titus 3:5-6).
+3. **Original terms**: λουτρὸν παλιγγενεσίας (loutron palingenesias, "washing of regeneration"); ἀνακαίνωσις πνεύματος ἁγίου (anakainōsis pneumatos hagiou, "renewal by the Holy Spirit"); ἐκχέω (ekcheō, "pour out"); πλουσίως (plousiōs, "richly").
+4. **Includes and excludes**: Includes the Spirit as the means of salvation and the gift that leads to the inheritance; the outpouring of Joel 3:1 LXX taken up (by the book analyst's link). Excludes the renewal of the world (Matt 19:28), another sense of παλιγγενεσία; and any claim that the text names baptism. Near it: the Spirit who dwells in us (2 Tim 1:14, U0891).
+5. **Belongs to**: U0906 God our Saviour, and Christ Jesus our Saviour (g12 entry E38: E35).
+6. **Contains**: none recorded.
+7. **Books**: Titus.
+8. **Merged records**: Titus.concept.7 (g12 E38).
+9. **Open disagreements**:
+   - (a) From g12 E38: the construction of Titus 3:5 and whether a rite of water is in view (Titus.handon.3).
+   - (b) With U0536, through its entry g11.024 Birth from above: becoming children of God. g12 judged them related but distinct: birth by water and Spirit stands at both ends (John 3:5 ἐὰν μή τις γεννηθῇ ἐξ ὕδατος καὶ πνεύματος; Titus 3:5 διὰ λουτροῦ παλιγγενεσίας καὶ ἀνακαινώσεως πνεύματος ἁγίου), but the words differ (γεννηθῆναι ἄνωθεν against παλιγγενεσία), and whether a rite of water is meant is open in both. g11 judged them the same idea: both are a new birth by the Spirit, with water or washing named with it; g11 noted that this unit is defined also by the outpouring of the Spirit through Jesus Christ (3:6), and held that the new birth by the Spirit is the centre of both.
+   - (c) With U0536, through its entry g07.E39 Begotten by God through the word. g12 judged them related but distinct: God's begetting anew by his mercy (1 Pet 1:3 ὁ κατὰ τὸ πολὺ αὐτοῦ ἔλεος ἀναγεννήσας ἡμᾶς; Titus 3:5 κατὰ τὸ αὐτοῦ ἔλεος ἔσωσεν ἡμᾶς διὰ λουτροῦ παλιγγενεσίας), but 1 Peter names the word and the resurrection as the means, Titus the washing and the Spirit. g07 judged them the same idea: Titus 3:5 joins mercy and new birth, as 1 Pet 1:3; g07 noted the same difference of means.
+   - Views (b) and (c) amount to the question whether this unit is one with U0536, belongs to it, or stands beside it.
+
+### U0909. Self-control (σώφρων and its kin)
+
+1. **Name**: Self-control (σώφρων and its kin: σωφρονέω, σωφρονίζω, σωφρόνως).
+2. **Description**: Self-control is asked of the overseer, of older men, of young women and of younger men, and the grace of God trains all believers to live self-controlled in the present age (Titus 1:8; 2:2, 4-6, 12).
+3. **Original terms**: σώφρων (sōphrōn, "self-controlled, sober-minded"); σωφρονέω (sōphroneō, "be self-controlled", 2:6); σωφρονίζω (sōphronizō, "train in self-control", 2:4); σωφρόνως (sōphronōs, "with self-control", 2:12).
+4. **Includes and excludes**: Includes mastery of desires and sober judgement, asked in the instructions and trained by grace in the ground (Titus.struct.8). Excludes a self-control set against God's grace or achieved without it. Near it: the spirit of σωφρονισμός God gave (2 Tim 1:7), recorded under U0891.
+5. **Belongs to**: none recorded.
+6. **Contains**: none recorded.
+7. **Books**: Titus.
+8. **Merged records**: Titus.concept.14 (g12 E44).
+9. **Open disagreements**: None recorded, in the first-stage entry or in the joint stage.
+
+### U0910. The elder, the overseer as God's steward
+
+1. **Name**: The elder (πρεσβύτερος), the overseer (ἐπίσκοπος) as God's steward (θεοῦ οἰκονόμος).
+2. **Description**: Titus is to appoint elders in every city, for the overseer must be blameless as God's steward, ruling his own household well and holding to the faithful word (Titus 1:5-9).
+3. **Original terms**: πρεσβύτεροι (presbyteroi, "elders", 1:5); ὁ ἐπίσκοπος (ho episkopos, "the overseer", 1:7); θεοῦ οἰκονόμος (theou oikonomos, "God's steward", 1:7); ἀνέγκλητος (anenklētos, "blameless", 1:6-7).
+4. **Includes and excludes**: Includes men appointed in each church to oversee it as stewards of God's household, with the qualifications that repeat 1 Tim 3:1-7 (by the book analyst's link), set against the opponent (Titus.struct.5). Excludes leadership resting on age alone (πρεσβύτας at Titus 2:2 is the plain sense of age). Near it: the faithful men who will teach others (2 Tim 2:2, U0885).
+5. **Belongs to**: none recorded.
+6. **Contains**: none recorded.
+7. **Books**: Titus.
+8. **Merged records**: Titus.concept.17 (g12 E47).
+9. **Open disagreements**: None recorded, in the first-stage entry or in the joint stage.
+
+### U0911. The kindness and love for man of God, as the pattern for gentleness toward all men
+
+1. **Name**: The kindness (χρηστότης) and love for man (φιλανθρωπία) of God our Saviour.
+2. **Description**: The grace of God has appeared bringing salvation to all men, and the kindness and love for man of God our Saviour appeared, so that believers are to show all gentleness to all men (Titus 2:11; 3:2, 4).
+3. **Original terms**: χρηστότης (chrēstotēs, "kindness", 3:4); φιλανθρωπία (philanthrōpia, "love for mankind", 3:4); πρὸς πάντας ἀνθρώπους (pros pantas anthrōpous, "toward all men", 3:2); πᾶσιν ἀνθρώποις (pasin anthrōpois, "to all men", 2:11).
+4. **Includes and excludes**: Includes God's kindness to mankind when they were hateful, and the believers' gentleness to all men for the same reason (the γάρ of Titus 3:3); the Titus record notes that in the usage of the period φιλανθρωπία is a sovereign's benevolence. Excludes benevolence toward one's own group alone.
+5. **Belongs to**: none recorded.
+6. **Contains**: none recorded.
+7. **Books**: Titus.
+8. **Merged records**: Titus.concept.19 (g12 E49).
+9. **Open disagreements**: None recorded, in the first-stage entry or in the joint stage.
