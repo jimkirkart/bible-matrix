@@ -1,6 +1,23 @@
 # Decisions of standing-council member d11: one concept or two
 
-In progress. The count of questions and decisions is given here when the share is complete.
+This file records the decisions of council member d11 on the questions of one concept or two kept open in the approved concept list. The share is given in `decide-d11.json`.
+
+I took up 44 questions:
+- **Cross-unit:** the 18 unit-pairs in the nine groups. These are sections 1 to 9.
+- **Within-unit:** 26 questions from the Open disagreements of units U0725 to U0822 that `one-or-two.json` does not already cover. These are sections 10 to 35.
+
+I decided 43 of them and kept one open:
+- **One concept, 20 questions.**
+  - Seven are cross-unit pairs. They lead to merging U0645 into U0862, U0433 into U0214, U0169 into U0460, U0332 into U0297, U0908 into U0536, U0631 into U0823 and U0751 into U0795.
+  - Thirteen are within units. Ten leave the records where they stand. Three change the list: U0799 is merged into U0798 (section 29), and the descriptions and includes of U0813 and U0821 are revised (sections 34 and 35).
+- **Two concepts, 23 questions.** Eleven are cross-unit pairs and twelve are within units. Two of the within-unit decisions take a record out of its unit:
+  - Rev.P3.CON05 out of U0804, to be listed as its own unit (section 30);
+  - 2Pet.P3.concept.30 out of U0746, to be listed apart as an image, subject to the director's approval (section 20).
+- **Kept open, 1 question.** U0755, the senses of καταργέω, pending the word study (section 23).
+
+Section 16 decides that U0738 and U0766 are two concepts. It keeps open whether 2 Pet 1:1 speaks of the righteousness of 2 Cor 5:21.
+
+I change nothing in the list myself. Each section states the change proposed.
 
 ## 1. U0018, U0464, U0544, U0645, U0862: the sojourners, the chosen in the dispersion, and the elect
 
@@ -172,7 +189,7 @@ I read, in the order of writing: 1 Cor 6:15; 10:16-17; 11:3; 12:12-27; Rom 12:4-
 
 **Decision and reason.** *One concept.* The same author returns to the same idea in the same words. One body with many members: «τὸ σῶμα ἕν ἐστιν καὶ μέλη πολλὰ ἔχει» (1 Cor 12:12); «οἱ πολλοὶ ἓν σῶμά ἐσμεν ἐν Χριστῷ, τὸ δὲ καθ’ εἷς ἀλλήλων μέλη» (Rom 12:5); «ἐσμὲν ἀλλήλων μέλη» (Eph 4:25). One body joined to one Spirit: «ἐν ἑνὶ πνεύματι ... εἰς ἓν σῶμα ἐβαπτίσθημεν» (1 Cor 12:13); «ἓν σῶμα καὶ ἓν πνεῦμα» with «ἓν βάπτισμα» (Eph 4:4-5); «ἐκλήθητε ἐν ἑνὶ σώματι» (Col 3:15). The body joined together by God or from Christ: «ὁ θεὸς συνεκέρασεν τὸ σῶμα» (1 Cor 12:24); «πᾶν τὸ σῶμα συναρμολογούμενον καὶ συμβιβαζόμενον» (Eph 4:16; Col 2:19). That Christ is the head is a development within the one idea, not a second idea. In 1 Cor 12:21 "the head" is a part of the body image used of members, and it does not deny what Eph 1:22 and Col 1:18 say of Christ. 1 Cor 11:3 already names Christ as head («παντὸς ἀνδρὸς ἡ κεφαλὴ ὁ Χριστός ἐστιν»), though not of the body. Ephesians and Colossians take up 1 Corinthians' image of the body and its members and add the head from whom it grows. No record or reading makes the head an idea of its own apart from the body. The headship is therefore a strand of the one concept, recorded within it.
 
-**Change to the list.** Merge U0751 into U0795, named "The church, the body of Christ: ye are the body of Christ, and members in particular (ὑμεῖς δέ ἐστε σῶμα Χριστοῦ καὶ μέλη ἐκ μέρους); he is the head of the body (αὐτός ἐστιν ἡ κεφαλὴ τοῦ σώματος)". It merges records 1Cor.P3.CON07, Eph.P3.C014 and Col.concept.7. Its Books are 1 Corinthians, Ephesians and Colossians, in the order of writing. U0751's includes are added (1 Cor 6:15; 10:16-17; 11:29; 12:12-27), and so is its exclude (the individual's body as such, U0752, except where 6:15 makes it a member of Christ). The merged unit keeps U0795's recorded place beneath U0792. g10's observation that the head is named only in Ephesians and Colossians stays as a note within the entry. Where Rom.P3.concept.19 belongs is decided in section 23 (U0779).
+**Change to the list.** Merge U0751 into U0795, named "The church, the body of Christ: ye are the body of Christ, and members in particular (ὑμεῖς δέ ἐστε σῶμα Χριστοῦ καὶ μέλη ἐκ μέρους); he is the head of the body (αὐτός ἐστιν ἡ κεφαλὴ τοῦ σώματος)". It merges records 1Cor.P3.CON07, Eph.P3.C014 and Col.concept.7. Its Books are 1 Corinthians, Ephesians and Colossians, in the order of writing. U0751's includes are added (1 Cor 6:15; 10:16-17; 11:29; 12:12-27), and so is its exclude (the individual's body as such, U0752, except where 6:15 makes it a member of Christ). The merged unit keeps U0795's recorded place beneath U0792. g10's observation that the head is named only in Ephesians and Colossians stays as a note within the entry. Where Rom.P3.concept.19 belongs is decided in section 25 (U0779).
 
 ## 10. U0726, U0818: unceasing prayer for one another, with thanksgiving; giving thanks to God the Father
 
@@ -416,4 +433,287 @@ I read, in the order of writing: Exod 24:8; Jer 31:31-34; Luke 22:20; 1 Cor 10:1
 **Decision and reason.** *Two concepts. 1 Cor 11:25 is a passage of both.* The covenant named over the cup is the new covenant of U0408. It is «καινὴ διαθήκη», the covenant Jeremiah promised (31:31), joined to blood as Exod 24:8 joins the first covenant to blood and as Hebrews joins the new covenant to Jesus' blood (9:15-20). That strand of U0756 is the idea of U0408. But U0756 is not the new covenant. Its centre is the supper. It is the sharing in Christ's blood and body that makes the many one body (10:16-17), set against the table of demons (10:21). It is the proclaiming of the Lord's death until he comes, and the judgement on unworthy eating. None of that is in U0408. A passage may show more than one concept, so 1 Cor 11:25 stands in both. This is a passage shared by two concepts, not two concepts that are one.
 
 **Change to the list.** None to the units. U0756 and U0408 stand, and the open item is closed. The list should record a relation between them, the supper and the new covenant in Christ's blood, at 1 Cor 11:25 against Jer 31:31. 1 Cor 11:25 (with Luke 22:20, whose words the edition marks as of doubtful text) should be named in U0408's Includes as a passage that names it, for the concept study of the new covenant.
+
+## 25. U0779, U0795: the place of the record Rom.P3.concept.19
+
+**Question.** U0779, Open disagreements (from g10:E24), asks where Rom.P3.concept.19 belongs. It could belong here, with receiving one another. Or it could belong with U0795, the body of Christ.
+
+**Entries and records.**
+- U0779 (Rom.P3.concept.19, Phlm.P3.concept.09): believers welcome one another, the strong and the weak, as Christ received them (Rom 14:1; 15:7; Phlm 17).
+- U0795, which section 9 merges with U0751: the church as the body of Christ, with Christ its head. Its entry already says it lies near Rom 12:4-5.
+- Rom.P3.concept.19, "One body in Christ, receiving one another: the weak and the strong". It has twelve passages. Two are in Rom 12 (12:3, 4). Ten are in Rom 14:1-15:7. It is framed by «προσλαμβάνεσθε» (14:1; 15:7) and ends in one voice (15:5-6). Its exclude is uniformity of opinion (14:5).
+
+I read, in the order of writing: 1 Cor 12:12-27; Rom 12:3-10; 14:1-15:7; Eph 4:25; Col 3:15; Phlm 17.
+
+**Options and support.**
+- (a) The record belongs to U0779. Its analyst finds the instruction framed by «προσλαμβάνεσθε», and the Philemon record names Rom 14:1, 3 and 15:7.
+- (b) The record belongs to U0795. It opens with «οἱ πολλοὶ ἓν σῶμά ἐσμεν ἐν Χριστῷ» (12:5), which is the body idea.
+
+**Decision and reason.** *The record belongs to U0779, and the unit holds one concept.* A record is placed by what it says as a whole. Nearly all of this record's passages, and both of its framing words, are the command to receive. «Τὸν δὲ ἀσθενοῦντα τῇ πίστει προσλαμβάνεσθε» (14:1) opens it. «Προσλαμβάνεσθε ἀλλήλους, καθὼς καὶ ὁ Χριστὸς προσελάβετο ὑμᾶς» (15:7) closes it. Between them come the strong and the weak, who are not to despise or judge one another (14:3, 10, 13), and the strong bearing with the weak (15:1). This is the idea of U0779, and it is the same as the Philemon record's «προσλαβοῦ αὐτόν» (Phlm 17).
+
+The body is the ground the record starts from, not its subject. Rom 12:4-5 does speak the idea of U0795. "One body in Christ, and members one of another" is the same author's 1 Cor 12:12, 27, and «ἐσμὲν ἀλλήλων μέλη» returns in Eph 4:25. So Rom 12:4-5 is a passage of the body concept. But that is one passage within a record whose concept is another, and a passage may show more than one concept.
+
+**Change to the list.** None to the units. Rom.P3.concept.19 stays in U0779, and the open item is closed. Rom 12:4-5 should be named in the Includes of the body unit (U0795, merged with U0751 as section 9 proposes) as a passage that shows it. Romans need not be added to that unit's Books on this ground, because no Romans record compiles the body as its concept. The relation "grounded in", from U0779 to the body unit at Rom 12:4-5, should be recorded.
+
+## 26. U0790: the Philippians and Philemon records on Paul's bonds
+
+**Question.** U0790, Open disagreements (from g10:E45), asks whether Phil.P3.C.004 and Phlm.P3.concept.12 speak of one idea.
+
+**Entries and records.**
+- Phil.P3.C.004, "The advance of the gospel through the sufferings of its servants". It covers the gospel's furtherance brought about by Paul's chains, the preaching of Christ by others whatever their motive, and the gospel reaching the praetorium and Caesar's household. Its passages are Phil 1:12, 13, 18, 25 and 4:22.
+- Phlm.P3.concept.12, "Imprisonment for Christ and for the gospel". It covers the bonds borne because of Christ and the gospel, which become the place of fruitful work (a convert begotten, service rendered) and a ground of appeal. Its passages are Phlm 1, 9, 10, 13 and 23, and it names Phil 1:7, 12-14.
+
+I read, in the order of writing: Eph 3:1; 4:1; Phil 1:7, 12-18, 25; 4:22; Phlm 1, 9-10, 13, 23.
+
+**Options and support.**
+- For one idea: both make Paul's bonds for Christ the place where the gospel bears fruit.
+- Against: the Philippians record is defined by the advance (προκοπή) and includes preaching by others, which lies beyond the bonds. The Philemon record is defined by the bonds themselves.
+
+**Decision and reason.** *One concept.* In Philippians the advance is not set beside the bonds. It comes through them. The bonds have become «φανεροὺς ἐν Χριστῷ» throughout the praetorium (1:13). That is the result clause (ὥστε) of the gospel's advance (1:12). The brothers speak the word more boldly «πεποιθότας τοῖς δεσμοῖς μου» (1:14). Even the rivals preach thinking to stir up affliction «τοῖς δεσμοῖς μου» (1:17). So the preaching by others, which seemed to lie beyond the bonds, is told as the bonds' own fruit. Philemon says the same thing of the same bonds. Onesimus was begotten «ἐν τοῖς δεσμοῖς» (v. 10), and he would serve «ἐν τοῖς δεσμοῖς τοῦ εὐαγγελίου» (v. 13). In both letters the bonds are borne for Christ (Phil 1:13; Phlm 1, 9), and in both the gospel bears fruit through them. Each record has a strand the other lacks. In Philemon the bonds are a ground of appeal (v. 9). In Philippians the church's own progress appears at 1:25. That progress hangs on Paul's remaining, not on his bonds. These strands are parts of one idea or lie near it. They do not divide it.
+
+**Change to the list.** None to the unit. The merge stands, and the open item is closed. The entry might note that Phil 1:25 («εἰς τὴν ὑμῶν προκοπήν») uses the word of the church's progress rather than of the bonds.
+
+## 27. U0792, U0793: where the Ephesians record Eph.P3.C004 belongs
+
+**Question.** U0792 and U0793, Open disagreements (from g10:E48 and g10:E49), raise one question. Eph.P3.C004 holds together the summing up of all things and the fullness (πλήρωμα). The Colossians analyst compiled the two apart: Col.concept.2 (the preeminence over all things) contains Col.concept.3 (the fullness dwelling in him). The list merges Eph.C004 with Col.concept.2 in U0792 and keeps Col.concept.3 beneath it as U0793. The question is whether Eph.C004 should instead be merged with U0793.
+
+**Entries and records.**
+- Eph.P3.C004, "All things summed up and filled in Christ". Its passages are Eph 1:10 «ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ», 1:23, 3:19, 4:10 «ἵνα πληρώσῃ τὰ πάντα», 4:13 and 5:18. Its analyst notes that «τὰ πάντα» and πλήρωμα / πληρόω run together from 1:10 to 5:18.
+- Col.concept.2: all things created in, through and for the Son, holding together in him, with him first in all (1:15-18; 2:10; 3:11). It contains Col.concept.3.
+- Col.concept.3: all the fullness dwelling in him bodily, and believers filled in him (1:19; 2:9-10). It names Eph 1:23 and 3:19.
+
+I read, in the order of writing: 1 Cor 15:27-28; Eph 1:10, 22-23; 3:19; 4:10, 13; Col 1:15-20; 2:9-10.
+
+**Options and support.**
+- (a) Merge with U0792. The record's first statement is the summing up of all things (1:10), and its fullness is the fullness of the one who fills all things (1:23; 4:10).
+- (b) Merge with U0793. Most of the record's passages name πλήρωμα or πληρόω (1:23; 3:19; 4:13; 5:18).
+
+**Decision and reason.** *The record belongs to U0792. U0793 stays beneath it, and the unit holds one concept.* In Ephesians the fullness is not a second idea beside "all things". It is the way Christ holds all things. The church is «τὸ πλήρωμα τοῦ τὰ πάντα ἐν πᾶσιν πληρουμένου» (1:23). The ascended Christ went up «ἵνα πληρώσῃ τὰ πάντα» (4:10). So the record joins the two in one statement. The Colossians passage that the list holds as U0792 does the same. In Col 1:16-20 the fullness dwelling in him (1:19) lies between «τὰ πάντα ἐν αὐτῷ ἐκτίσθη» and «δι’ αὐτοῦ ἀποκαταλλάξαι τὰ πάντα», and it is the ground (ὅτι) of the reconciling of all things, «εἴτε τὰ ἐπὶ τῆς γῆς εἴτε τὰ ἐν τοῖς οὐρανοῖς». Eph 1:10 has the same pair, «τὰ ἐπὶ τοῖς οὐρανοῖς καὶ τὰ ἐπὶ τῆς γῆς». Eph 1:22, «αὐτὸν ἔδωκεν κεφαλὴν ὑπὲρ πάντα τῇ ἐκκλησίᾳ», is the headship that Col.concept.2 contains. A record that holds both the general idea and its particular form goes with the general idea. Its fullness passages are then particular instances within it. U0793, the fullness of deity dwelling bodily (Col 2:9), is not stated in Ephesians at all. What Ephesians shares with U0793 is that believers are filled (Eph 3:19; Col 2:10), and that is a passage shared by the two units, not a ground for moving the record.
+
+This decision leaves the grammar of Eph 1:23 open, as the list hands it on.
+
+**Change to the list.** None to the units. Eph.P3.C004 stays in U0792, U0793 stays beneath it, and the open items at U0792 (the first) and U0793 are closed. Eph 3:19 and 4:13 should be named in U0793's Includes as passages where believers are filled, from the Ephesians record held in U0792.
+
+## 28. U0797: whether the Romans records that cite Rom 12:3-8 belong here
+
+**Question.** U0797, Open disagreements (from g10:E63), asks whether Rom 12:3-8 speaks of the same idea. If it does, the question is whether this entry should take in the Romans records that cite it: Rom.P3.concept.06, in U0594, and Rom.P3.concept.19, in U0779.
+
+**Entries and records.**
+- U0797 (Eph.P3.C026): grace given to each by the measure of Christ's gift, and the ascended Christ giving apostles, prophets, evangelists, shepherds and teachers for the building up of the body (Eph 4:7-12; 3:2, 7-8).
+- Rom.P3.concept.06, "Grace and the free gift": God's undeserved favour, which justifies, reigns and gives eternal life, set against wages and works (3:24; 4:4; 5:15-21; 6:23; 11:5-6). Rom 12:3-4 is two of its thirteen passages, as "the ground of gifts".
+- Rom.P3.concept.19: see section 25.
+
+I read, in the order of writing: 1 Cor 12:4-11, 28; Rom 3:24; 5:15-17; 6:23; 11:5-6; 12:3-8; Eph 3:2, 7-8; 4:7-12.
+
+**Options and support.**
+- For taking in: the same «χάρις ... δοθεῖσα» by measure (μέτρον, Rom 12:3; Eph 4:7), for the members of one body. The Ephesians record names Rom 12:3-8.
+- Against: the Romans records compile Rom 12 under grace and under receiving one another, not as a concept of gifts.
+
+**Decision and reason.** *Two concepts. Rom 12:3-8 speaks the idea of U0797, but neither Romans record belongs in the unit.* The passage itself is the idea of U0797. "Each, as God has dealt the measure of faith" (12:3) and «χαρίσματα κατὰ τὴν χάριν τὴν δοθεῖσαν ἡμῖν διάφορα» (12:6) answer «ἑνὶ δὲ ἑκάστῳ ἡμῶν ἐδόθη ἡ χάρις κατὰ τὸ μέτρον τῆς δωρεᾶς τοῦ Χριστοῦ» (Eph 4:7). Prophecy, service and teaching stand in both lists (Rom 12:6-7; Eph 4:11). Both are within one body (Rom 12:4-5; Eph 4:12). But a record goes where its whole concept goes.
+- Rom.P3.concept.06 is grace as free favour against works and wages, which reigns and justifies. Rom 12:3 enters it only as one place where grace is the ground. That is U0594's concept, not U0797's.
+- Rom.P3.concept.19 is receiving one another (section 25).
+
+Moving either record would carry its other passages into a concept they do not speak of.
+
+**Change to the list.** None to the units. Rom.P3.concept.06 stays in U0594, Rom.P3.concept.19 stays in U0779, and the open item is closed. Rom 12:3-8 should be named in U0797's Includes as a passage that speaks its idea, with the same author's measure of grace and the differing gifts. Romans should not be added to the Books, because no Romans record compiles the idea.
+
+## 29. U0798, U0799: the unity of the Spirit, and standing firm in one spirit
+
+**Question.** U0798 and U0799, Open disagreements (from g10:E64 and g10:E65), ask whether U0799 should be merged into U0798 rather than stand beneath it.
+
+**Entries and records.**
+- U0798 (Eph.P3.C027): the unity given by the Spirit, to be kept in the bond of peace, grounded in one body, Spirit, hope, Lord, faith, baptism and God, and reached as the unity of the faith (Eph 4:3-6, 13; with 2:14-18). Its exclude is a unity apart from truth (4:14-15).
+- U0799 (Phil.P3.C.018, "Standing firm in one spirit and one mind"): the church standing firm in the Lord against opponents, contending with one soul for the faith of the gospel, of one mind and one love, as two named women are called to be of one mind in the Lord (Phil 1:27; 2:2; 4:1-3). Its exclude is peace bought by giving up the gospel. In its book it belongs to Phil.P3.C.005, the mind of Christ. In the list it is recorded beneath both U0798 and U0810.
+
+I read, in the order of writing: Rom 15:5-6; Eph 2:14-18; 4:1-6, 13-16; Phil 1:27-28; 2:1-5; 4:1-3.
+
+**Options and support.**
+- For merging: both speak of the church's oneness «ἐν ἑνὶ πνεύματι» (Phil 1:27; Eph 2:18; 4:3-4) and in the faith (Phil 1:27; Eph 4:13).
+- Against: Philippians grounds the unity in the mind of Christ (2:5) and defines it by standing firm against opponents, while Ephesians grounds it in the oneness of God. The book records do not decide whether «ἐν ἑνὶ πνεύματι» in Phil 1:27 names the Holy Spirit or the church's common spirit.
+
+**Decision and reason.** *One concept. U0799 should be merged into U0798.* The same author gives the same exhortation in the same order of thought. Eph 4:1-3 calls the church «ἀξίως περιπατῆσαι τῆς κλήσεως», with all lowliness (ταπεινοφροσύνη), bearing with one another in love, to keep the unity of the Spirit. Phil 1:27-2:3 calls it «ἀξίως τοῦ εὐαγγελίου τοῦ Χριστοῦ πολιτεύεσθε», to stand in one spirit and one soul, having the same love, being of one mind, in lowliness (ταπεινοφροσύνη, 2:3). What both letters ask is the church's oneness, kept in conduct worthy of the calling or the gospel, in humility and love, and held in the faith (Eph 4:13; Phil 1:27). Both exclude a unity bought at the cost of truth or of the gospel.
+
+The arguments against do not divide the idea:
+- **Opponents.** Philippians names them at 1:28, but the unity it asks for is also among the members themselves, at 2:2-4 and at 4:2 with Euodia and Syntyche. Ephesians, for its part, sets the unity against the winds of teaching (4:14).
+- **Grounds.** The two letters name different grounds. Philippians names the mind of Christ, and also «κοινωνία πνεύματος» (2:1) and "in the Lord" (4:2). Ephesians names the series of "one", among them "one Lord". Different grounds named for the same unity are a relation to be recorded, not a second concept.
+- **The sense of Phil 1:27.** The merge does not rest on «ἐν ἑνὶ πνεύματι» naming the Holy Spirit. The idea is the same whichever sense the word study finds.
+
+**Change to the list.** Merge U0799 into U0798. The merged unit:
+- **Records:** Eph.P3.C027 and Phil.P3.C.018.
+- **Books:** Ephesians and Philippians, in the order of writing.
+- **Includes:** U0799's description and its frame of Phil 1:27 and 4:1-3 are added to U0798's.
+- **Excludes:** "uniformity of opinion as an end" and "peace bought by giving up the gospel" are added.
+- **Relation to U0810:** U0799's recorded place beneath U0810, the mind of Christ, becomes the relation "grounded in" (Phil 2:5), from the merged unit to U0810. The Ephesians part of the unit is not contained in the mind of Christ.
+
+The question on the sense of «ἐν ἑνὶ πνεύματι» (Phil 1:27) stays as a note within the entry for the word study. The pair with U0852 (John 17) is not decided here.
+
+## 30. U0804: the 2 Timothy and Revelation records within the union with Christ in death and life
+
+**Question.** U0804 holds two merges. g10:E71 merges Rom.P3.concept.08, Eph.P3.C007 and Col.concept.15. g12.E52 merges 2Tim.P3.CN13 and Rev.P3.CON05. Open disagreements (from g12.E52) keep open two questions:
+- the time of the reign: future in 2 Tim 2:12, but a kingdom already made in Rev 1:6 and a present «βασιλεύουσιν» in Rev 5:10;
+- the death with Christ: 2 Tim 2:11 is joined to Rom 6:8, while Rev 20:4 speaks of those beheaded for the testimony.
+
+Both questions ask whether the records gathered in the unit speak of one concept.
+
+**Entries and records.**
+- Rom.P3.concept.08, Eph.P3.C007, Col.concept.15 (g10:E71): buried, raised, made alive and seated with Christ, so that the believer's life is hidden with him and will appear with him (Rom 6:3-11; Eph 2:5-6; Col 2:12-13; 3:1-4).
+- 2Tim.P3.CN13, "dying and living with Christ, enduring and reigning with him". Its passages are 2 Tim 2:11-12. It is joined to Rom 6:8 and excludes reigning now, because the verbs are future.
+- Rev.P3.CON05, "The kingdom and priesthood of the redeemed". It covers Christ's making his people a kingdom and priests to God, their reign on the earth, with Christ for the thousand years, and for ever, and the promise of authority over the nations and a seat on Christ's throne. Its passages are Rev 1:6; 2:26-27; 3:21; 5:10; 20:4-6; 22:5. It names Exod 19:6 and Dan 7:22.
+
+I read, in the order of writing: Exod 19:6; Dan 7:22, 27; Rom 6:3-8; Eph 2:5-6; Col 2:12-13; 3:1-4; 2 Tim 2:8-13; 4:1, 18; Rev 1:5-6; 2:26-27; 3:21; 5:9-10; 20:4-6; 22:5.
+
+**Options and support.**
+- (a) One concept, as merged. g12 joined the reign of 2 Tim 2:12 to the reign of Revelation, and g10 joined 2 Tim 2:11 to Rom 6:8.
+- (b) The records differ on when the reign is, and on whether the death with Christ is the believer's union in baptism or the martyr's death. They may not be one concept.
+
+**Decision and reason.** *Two concepts. 2Tim.P3.CN13 belongs to U0804. Rev.P3.CON05 is a concept of its own.*
+
+2 Tim 2:11 is the death with Christ of Rom 6:8. The form is the same: «εἰ γὰρ συναπεθάνομεν, καὶ συζήσομεν» against «εἰ δὲ ἀπεθάνομεν σὺν Χριστῷ, πιστεύομεν ὅτι καὶ συζήσομεν αὐτῷ». The aorist names a death already undergone by those who speak, and they are alive, so it is not the martyr's death. The record therefore belongs with the union of Rom 6. The reign "with him" (συμβασιλεύσομεν) is the end of that union, as living with him is.
+
+Rev.P3.CON05 is a different idea. Its centre is the people's standing: Christ «ἐποίησεν ἡμᾶς βασιλείαν, ἱερεῖς τῷ θεῷ» (1:6), by his blood (1:5; 5:9-10). It takes up «מַמְלֶכֶת כֹּהֲנִים» (Exod 19:6). Its reign is the reign of that people, on the earth (5:10), for the thousand years (20:4-6) and for ever (22:5). None of its passages speaks of being buried, raised or made alive with Christ, or of the believer's death with him. The beheaded of 20:4 are named because they died for the testimony, not in union with his death. Only one point is shared: reigning with Christ and sitting with him (2 Tim 2:12; Rev 3:21; 20:4, 6). That is a point where two concepts meet, not a ground for one.
+
+With the records divided this way, both open questions resolve. The death in question is the union of Rom 6, which Rev 20:4 does not speak of. The difference in the time of the reign lies within the Revelation record, between 1:6, 5:10 and 20:6, and is for the concept study of that record.
+
+**Change to the list.**
+- Take Rev.P3.CON05 out of U0804. List it as its own unit: "A kingdom and priests to God (βασιλεία, ἱερεῖς): the reign of the redeemed". Its Books are Revelation, and its Includes and Excludes are those of the record.
+- Record these relations from the new unit:
+  - "takes up" Exod 19:6. Whether the new unit belongs beneath U0128 stays open, as the list hands it on.
+  - "lies near" U0804, at the reign with Christ (2 Tim 2:12; Rev 3:21; 20:4-6).
+  - the place beneath U0912 (the kingdom of Christ), which g12.E52 recorded.
+- 2Tim.P3.CN13 stays in U0804. Revelation is removed from U0804's Books, and the Revelation passages and exclusions are removed from its Includes and Excludes. U0804's place beneath U0912 stays on the ground that 2Tim.P3.CN27 names the reign in his kingdom (2 Tim 4:1, 18).
+- The first-resurrection item (Rev.P3.H08) goes with the new unit.
+
+## 31. U0806: serving God and mammon, greed that is idolatry, and the belly as god
+
+**Question.** U0806, Open disagreements (from g10:E73), asks whether this is one concept or several separate statements. The entry was admitted by the council for the director's review and has no record of its own.
+
+**Entries and records.**
+- U0806 names Matt 6:24; Eph 5:5; Col 3:5; Phil 3:19, and cites Rom 16:18 for its wording only.
+- The records that show it are held elsewhere:
+  - Matt.P3.concept.35 (in U0530);
+  - Col.concept.13 (greed named as idolatry, in U0816);
+  - Eph.P3.C017 (the inheritance denied to the greedy, in U0547);
+  - Phil.P3.C.025 ("whose god is the belly", with its note on Rom 16:18, in U0814).
+
+I read, in the order of writing: Rom 16:17-18; Eph 5:3-5; Phil 3:18-20; Col 3:1-6; Matt 6:19-24.
+
+**Options and support.**
+- For one concept: the same structure, serving (δουλεύω) a master other than God or Christ (Matt 6:24; Rom 16:18), and the same equation of greed with idolatry (Eph 5:5; Col 3:5). The Philippians analyst joins Phil 3:19 to Rom 16:18.
+- Against: no book analyst compiled the idea across these places. The records speak of wealth and the heart, of opponents, and of greed among other vices. Whether the belly and wealth are one rival god is the council's reading, not stated by any one text.
+
+**Decision and reason.** *One concept.* The same author returns to the idea in four letters, in the same terms, and he connects it.
+- **Serving.** Some do not serve Christ but «τῇ ἑαυτῶν κοιλίᾳ» (Rom 16:18).
+- **Worship.** Of the enemies of the cross he writes «ὧν ὁ θεὸς ἡ κοιλία» (Phil 3:19). The greedy man is «εἰδωλολάτρης» (Eph 5:5), and greed is «εἰδωλολατρία» (Col 3:5).
+- **The connection.** In each place a man's own desire stands where God or Christ should stand, as the master he serves or the god he worships. Paul joins the places by one contrast of mind. Those whose god is the belly are «οἱ τὰ ἐπίγεια φρονοῦντες», set against the citizenship in heaven (Phil 3:19-20). Greed as idolatry is among «τὰ μέλη τὰ ἐπὶ τῆς γῆς», put to death by those who set their minds «τὰ ἄνω ..., μὴ τὰ ἐπὶ τῆς γῆς» (Col 3:2, 5).
+- **Matthew.** Matthew's saying has the same structure and the same contrast. «Οὐ δύνασθε θεῷ δουλεύειν καὶ μαμωνᾷ» (6:24) closes the teaching on treasure on earth and treasure in heaven, where the heart is (6:19-21).
+
+So the unity is not the council's construction. The text gives the structure (a rival served or worshipped in God's place) and the frame (earth set against heaven).
+
+The objection that no single text equates the belly with wealth is right. But the concept does not need that equation. Wealth, greed and the belly are particular forms of the one idea. By the specification, the general idea and each particular form are separate concepts with their relation recorded. That is how the list already holds wealth as a rival master (U0530) beneath this unit.
+
+**Change to the list.** None to the unit. U0806 stands as a concept, and the open item is closed. The relation with U0530 stays disputed, as recorded, and is not decided here, because it is a question of narrower against related, not of one against two. Col 3:1-2 and Phil 3:20 should be named in the Includes as the frame in which the author connects the places.
+
+## 32. U0809: partnership in the gospel, and fellow workers
+
+**Question.** U0809, Open disagreements (from g10:E77), asks whether "fellow workers in the gospel" (Phlm.P3.concept.19) is one concept with partnership or a narrower one.
+
+**Entries and records.**
+- Phil.P3.C.003, "Partnership (κοινωνία) in the gospel": the church's sharing with Paul in the work of the gospel from the first day. It covers its share in grace, in his chains and defence, in his affliction, and in giving and receiving, and it includes "fellow workers and fellow strugglers in the gospel" (Phil 1:5, 7, 27; 2:22; 4:3, 14-15).
+- Phlm.P3.concept.19, "Fellow workers in the gospel": those who share with Paul the work, the struggle and the bonds of the gospel (συνεργός, συστρατιώτης, συναιχμάλωτος; Phlm 1, 2, 23, 24).
+
+I read, in the order of writing: Phil 1:5, 7; 2:22, 25; 4:3, 14-15; Phlm 1-2, 6, 17, 23-24.
+
+**Options and support.**
+- For one: the Philippians record counts fellow workers and fellow strugglers within the partnership (Phil 4:3), and Philemon joins κοινωνός and συνεργός (vv. 1, 17, 24).
+- For narrower: the Philemon analyst compiled them apart.
+
+**Decision and reason.** *One concept.* The author uses the same words for the same relation in both letters.
+- **Epaphroditus.** He is «συνεργὸν καὶ συστρατιώτην μου» (Phil 2:25), the very pair given to Philemon and Archippus (Phlm 1-2).
+- **Phil 4:3.** Those who contended with Paul in the gospel (συνήθλησάν) stand with "the rest of my fellow workers" (τῶν λοιπῶν συνεργῶν μου), in the letter's frame of partnership (1:5, 27).
+- **Philemon.** The fellow worker of v. 1 is asked to hold Paul «κοινωνόν» (v. 17).
+
+So "fellow worker" names those who stand in the partnership. It does not name a different relation. The Philemon record's own includes, "those who share with Paul the work, the struggle and the bonds of the gospel", state the partnership of the Philippians record. The two differ in emphasis. One record looks at persons named in greetings. The other looks at a church that also shares by gifts (Phil 4:15). That is the extent of what each letter says, not two ideas.
+
+**Change to the list.** None to the unit. The merge stands, and the first open item is closed. The sense of κοινωνία at Phlm 6 stays undecided for the word study, as the list hands it on. It does not bear on this decision, because the Philemon record does not cite v. 6. The pair with U0642 is not decided here.
+
+## 33. U0811, U0575: suffering on Christ's behalf, and taking up the cross
+
+**Question.** U0811, Open disagreements (from g10:E80), asks whether Matthew's "taking up the cross" (Matt.P3.concept.18, g10:E114, in U0575) is the same idea as suffering for Christ as God's gift and the fellowship of his sufferings.
+
+**Entries and records.**
+- U0811 (Phil.P3.C.010): God grants suffering on Christ's behalf together with believing, the church shares Paul's contest, and Paul shares in Christ's sufferings and is conformed to his death (Phil 1:29-30; 2:17, 30; 3:10).
+- U0575, which holds Matt.P3.concept.18 with Luke and Mark records: following Jesus, which means leaving all, denying oneself, taking up one's cross and losing one's life for his sake (Matt 10:38-39; 16:24-26; 19:21).
+
+I read, in the order of writing: Phil 1:29-30; 2:17; 3:10-11; Matt 10:38-39; 16:21-26.
+
+**Options and support.**
+- For one: the disciple's road is the Master's road of suffering to death (Matt 16:21-24; Phil 3:10).
+- Against: the Matthew record is defined by following (ἀκολουθέω) and self-denial. The Philippians record is defined by suffering as God's gift and by fellowship in Christ's sufferings.
+
+**Decision and reason.** *Two concepts.* The two texts meet at one point. In Matthew, Jesus's word to the disciples on the cross (16:24) follows at once on his showing that he must suffer and be killed (16:21). In Philippians, Paul seeks to be conformed to Christ's death (3:10). Each joins the disciple to the way of Christ's death.
+
+But they say different things about it. Matthew's concept is the call to follow. «Εἴ τις θέλει ὀπίσω μου ἐλθεῖν, ἀπαρνησάσθω ἑαυτὸν καὶ ἀράτω τὸν σταυρὸν αὐτοῦ καὶ ἀκολουθείτω μοι» (16:24) is a condition of following, a man's choice to lose his life for Jesus's sake (10:38-39; 16:25). It belongs with the leaving of all, under which U0575 rightly holds it. Philippians speaks of suffering as something given: «ὑμῖν ἐχαρίσθη ... τὸ ὑπὲρ αὐτοῦ πάσχειν» (1:29). It speaks of sharing (κοινωνία) in Christ's own sufferings, with the power of his resurrection (3:10-11). It also speaks of the church's contest shared with the apostle (1:30). The cross taken up is not named in Philippians, and the gift and fellowship are not named in Matthew. Joining them would rest on a theme, not on what each text says.
+
+**Change to the list.** None to the units. The open item is closed, and Matt.P3.concept.18 stays in U0575. U0811's note "lies near U0575" stays, at Matt 16:21-24 against Phil 3:10. The three pairs of U0811 with U0560, U0563 and U0561 are not decided here.
+
+## 34. U0813, U0917: whose names are in the book of life
+
+**Question.** U0813, Open disagreements (on its agreed relation with U0917, from g10:E87), records a doubt. The book of life may be set as its own concept, with Phil.P3.C.024 as the same idea, rather than U0813 standing as a narrower part beneath U0917. Its exclusion of any statement on erasure stands against Rev 3:5, which makes one.
+
+**Entries and records.**
+- U0813 (Phil.P3.C.024): God keeps a record of the names of those who belong to him, among them Paul's fellow workers (Phil 4:3). It names Exod 32:32; Ps 69:28; Dan 12:1; Rev 3:5; 20:12. It excludes a record of deeds, and any statement on erasure. It is recorded beneath U0396 (the book of God's record, Daniel) and U0917 (Life in Revelation: the tree, the water and the book of life), both agreed.
+- U0917 (Rev.P3.CON14): life, with the book of life as one of its strands (Rev 3:5; 13:8; 17:8; 20:12, 15; 21:27).
+
+I read, in the order of writing: Exod 32:32-33; Ps 69:29 (Hebrew numbering); Dan 12:1; Phil 4:3; Rev 3:5; 13:8; 17:8; 20:12, 15; 21:27.
+
+**Options and support.**
+- (a) As listed: U0813 stays a narrower concept beneath U0917 and U0396.
+- (b) The book of life is its own concept, and U0813 is that concept.
+
+**Decision and reason.** *One concept: U0813 is the book of life, and the book of life in Revelation is the same idea.* The authors return to the book in which God has written the names of his own, and they connect it in the same words.
+- **The Law, the Psalms and Daniel.** Moses asks to be blotted «מִסִּפְרְךָ אֲשֶׁר כָּתָבְתָּ», and YHWH answers that whoever sins he will blot out of his book (Exod 32:32-33). The psalm prays «יִמָּחוּ מִסֵּפֶר חַיִּים וְעִם צַדִּיקִים אַל־יִכָּתֵבוּ» (Ps 69:29). Daniel promises the deliverance of «כָּל־הַנִּמְצָא כָּתוּב בַּסֵּפֶר» (12:1).
+- **Philippians.** Paul says of his fellow workers «ὧν τὰ ὀνόματα ἐν βίβλῳ ζωῆς» (Phil 4:3).
+- **Revelation.** It promises «οὐ μὴ ἐξαλείψω τὸ ὄνομα αὐτοῦ ἐκ τῆς βίβλου τῆς ζωῆς» (3:5). It speaks of names written or not written «ἐν τῷ βιβλίῳ τῆς ζωῆς» (13:8; 17:8; 21:27), and of judgement by whether one is found written there (20:15). It sets the book of life apart from the books of deeds (20:12), as U0813 already does.
+
+In Revelation, then, this strand is not a different idea from Phil 4:3. Phil 4:3 states that strand in the same words. U0813's exclusion of erasure only reports that Philippians says nothing of it. Exod 32:33 and Rev 3:5 do speak of blotting out, so the concept study of the book of life has to take erasure in.
+
+The relations already listed fit this. The book of life is a particular form of God's written record (U0396), and it is one of the things of life that U0917 gathers in Revelation. Rev.P3.CON14 is one record and stays whole in U0917. The book of life within it is therefore a passage shared with U0813, not a record to be moved.
+
+**Change to the list.**
+- U0813 stays as it stands, beneath U0396 and U0917, both agreed, and the doubt is closed.
+- Its name may stay.
+- Its Description should read as the book of life, not as the Philippians statement alone: "God has written in the book of life the names of those who belong to him".
+- Rev 3:5; 13:8; 17:8; 20:12, 15; 21:27 and Exod 32:32-33 should be named in its Includes as passages of the concept.
+- Its exclusion "any statement on whether a name may be erased, which Philippians does not make" should be replaced. The new wording should note that Philippians makes no such statement, while Exod 32:33 and Rev 3:5 do. The concept study is to weigh it.
+
+## 35. U0821: once ... but now
+
+**Question.** U0821, Open disagreements (from g10:E97), asks whether this is a concept or a form of contrast that carries several concepts. The writer's note applies the question to the whole merged entry: Phlm.P3.concept.13 (g10:E97) and Titus.concept.18 (g12.E48).
+
+**Entries and records.**
+- Phlm.P3.concept.13, "Before and now: the former state and the present one in Christ": the change a person undergoes by coming to Christ, stated as a contrast of then and now (Phlm 11, 15-16). It contains Phlm.P3.concept.14 (U0822, made useful for service). It names Col 1:21-22; Eph 2:11-13; 5:8; Rom 6:19-22; Col 3:7-8; Titus 3:3-5.
+- Titus.concept.18, "Once we were ..., but God saved us: the former life and the change God made". Believers were once foolish, disobedient, deceived and enslaved to desires. God's kindness appeared and saved them, and the memory grounds gentleness toward those still in that life (Titus 3:2-5). Its analyst says the author restates the "once ... but" of Eph 2:1-10 and 1 Cor 6:9-11. It excludes a change credited to the believers' own efforts.
+
+I read, in the order of writing: 1 Cor 6:9-11; Rom 6:17-22; Eph 2:1-5, 11-13; 5:8; Col 1:21-22; 3:7-8; Phlm 10-16; Titus 3:1-5.
+
+**Options and support.**
+- For a concept: the Philemon record names the same contrast in Eph 2:11-13, Col 1:21-22 and Rom 6:19-22, and the Ephesians records note it.
+- For a form of contrast: the specification distinguishes a concept from a pattern of wording, and what "once" and "now" contrast differs in each place: death and life, far and near, darkness and light, useless and useful.
+
+**Decision and reason.** *A concept, and the two records speak of one idea.* The objection would hold if the "once" differed in content from place to place. In most of the places it does not. The former state is the same life of sin, described in the same terms:
+- «ἐν αἷς ποτε περιεπατήσατε ... ἐν ταῖς ἐπιθυμίαις τῆς σαρκός», among «τοῖς υἱοῖς τῆς ἀπειθείας» (Eph 2:2-3);
+- «ἐν οἷς καὶ ὑμεῖς περιεπατήσατέ ποτε» (Col 3:7);
+- «ὅτε γὰρ δοῦλοι ἦτε τῆς ἁμαρτίας» (Rom 6:20);
+- «ἦμεν γάρ ποτε καὶ ἡμεῖς ... ἀπειθεῖς ..., δουλεύοντες ἐπιθυμίαις» (Titus 3:3).
+
+The "now" is in each place God's act in Christ: «ὁ δὲ θεὸς ... συνεζωοποίησεν» (Eph 2:4-5), «νυνὶ δὲ ἀποκατηλλάγητε» (Col 1:22), «νυνὶ δὲ ἐλευθερωθέντες» (Rom 6:22), «ὅτε δὲ ἡ χρηστότης ... ἐπεφάνη ... ἔσωσεν ἡμᾶς» (Titus 3:4-5). The authors also use the contrast in the same way, as remembered and as the ground of present conduct: «μνημονεύετε ὅτι ποτέ» (Eph 2:11); «νυνὶ δὲ ἀπόθεσθε» (Col 3:8); "now present your members" (Rom 6:19); and gentleness toward all men, «ἦμεν γάρ ποτε» (Titus 3:2-3).
+
+That is an idea the authors return to and connect: the former life before Christ and the present one God has made, remembered as the ground of conduct. It is not merely a pattern of wording. The particular contrasts are particular concepts with their own units, related to this one: death in trespasses and sins (U0772) set against being made alive with Christ (U0804), darkness and light (U0698), and the old man and the new (U0816). The far and the near of Eph 2:11-13 is another particular contrast of the same kind.
+
+Philemon speaks the same idea of one man. Onesimus was begotten in Paul's bonds (v. 10). Once useless, he is now useful (v. 11). He is to be had "no longer as a slave but more than a slave, a beloved brother" (v. 16). His usefulness is the particular form that U0822 already holds beneath this unit.
+
+**Change to the list.** None to the merge. Phlm.P3.concept.13 and Titus.concept.18 stay in U0821, and the open item and the writer's note are closed.
+- **Name.** The name might state the idea rather than the wording: "Once ... but now (ποτέ ... νυνὶ δέ): the former life before Christ and the change God has made, remembered as the ground of conduct; for we too were once ... (ἦμεν γάρ ποτε καὶ ἡμεῖς)".
+- **Includes.** Eph 2:1-5, 11-13; 5:8; Col 1:21-22; 3:7-8; Rom 6:19-22 should be named in the Includes as passages the records name.
+- **Relations.** Relations "lies near" to U0772, U0698, U0804 and U0816 should be recorded at those passages.
 
