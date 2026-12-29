@@ -183,3 +183,27 @@ synopses.jsonl holds 159 records: 141 passages, 16 sections (S1, S1a-c, S2, S2a-
 ## Step 7. Corrections and matters handed on
 
 corrections.jsonl holds 16 records: three verified links lost from the matrix and restored; duplicates and a misplaced span; three far-end verses wrong or missing; non-plain kinds; the null notes of all 23 Pass 2 structure records; the status of the chiasm of 21-24 and of the Hushai placing; the scope of the Pass 2 "inclusio of chs 1 and 22"; and my own error in running-log entry 1. handed-on.jsonl holds 16 matters, listed in the final report. One fix in this step: titles.jsonl 2Sam.tit.11 pointed to readings 2Sam.rd.2 for Heb 1:5; the right record is 2Sam.rd.1. I rewrote the record in place because the file is my own work from this run and has not been reviewed.
+
+## Queued items on this book, answered
+
+Five items had been queued on 2 Samuel by earlier-book analysts (four by the 1 Samuel analyst in `2-samuel/queue.jsonl`, one by the Judges analyst in `2-samuel/pass3/queue.jsonl`). I read both ends of each. One is accepted as a link (19:23 / 1 Sam 11:13, 2Sam.L.new.19, with its mirror queued on 1 Samuel). Two are agreed as observations (6:9 / 1 Sam 6:20; 18:18 / 1 Sam 15:12). One is identity of persons, not a link (2:2 / 1 Sam 30:5). One is declined in favour of the closer far end already held (3:18: 1 Sam 9:16 rather than Judg 13:5). The answers are in links.jsonl (2Sam.L.queue). I did not change those queue files: they are append-only, and the re-reading rounds close their items.
+
+## Step 8. Concepts; rereading of these notes
+
+concepts.jsonl holds 16 concepts. Each was tested against the provisional list of the first reading:
+- Kept as concepts: the house of David; YHWH father to the son; YHWH's anointed; חֶסֶד; the king as shepherd; sin judged in kind (with forgiveness that leaves a consequence, now split into two concepts, 7 and 8); blood guilt; YHWH's rule over counsel; the rock; YHWH relenting and entreated for the land (with the altar, concept 13); justice and righteousness; humility and honour (concept 16); the holiness of the ark (concept 5).
+- Added in the reading: the oath that binds across generations (concept 10); the Spirit of YHWH speaking by the anointed (concept 14).
+- Dropped as separate concepts, with reasons:
+  - Inquiring of YHWH (2:1; 5:19, 23). It is an expression of the book, recorded as 2Sam.exp.6. It is a practice, not a concept the book develops, and it does not recur after ch. 5.
+  - "YHWH with David" (5:10; 7:3, 9). It is gathered into concepts 1 and 12; the text gives it as the cause of David's rise, not as a theme of its own.
+  - The lamp of Israel (21:17; 22:29). It is an image (2Sam.img.6), not a concept; it belongs to concept 1 in later Scripture (1 Kgs 11:36; Ps 132:17).
+  - The house of YHWH and the place of the name (7:5-7, 13; 24:18-25). The temple is promised but not built in this book. I record it under concepts 1, 5 and 13 and in reading 2Sam.rd.11, and leave the temple to the concept council.
+  - Rest from enemies (7:1, 11). It is part of concept 1 and of the victories (concept 12). It is not developed on its own beyond ch. 7.
+  - Redemption from Egypt to be YHWH's people (7:23-24). It is taken up in David's prayer only. It is recorded in the links to Exod 6:7 and Deut 4, and it belongs to a concept of the Law, not of this book.
+- Two observations were raised in step 1 and not carried into any record: the lame of 5:6-8 and Mephibosheth's lameness (פִּסֵּחַ), because the text does not join them; and Hushai's "whom YHWH has chosen" (16:18) as a double meaning, which is recorded only in the synopsis of 2Sam.16.15a.
+
+On rereading these notes I found two errors and corrected both in the records, not here. The first is running-log entry 1 (corrected by entry 13 and 2Sam.corr.16). The second is the step 1 note on 1:18, which cites Josh 10:13 with "cf." as if the two texts were related; the link to Josh 10:13 has been removed (2Sam.L.r1), and the "cf." now means only that both cite the same lost book. The rest of the notes agree with the records.
+
+## Prayer at the close
+
+At the close of the book I gave thanks to the Father, in the name of Jesus, for His word and for what He has let me see in it. I asked Him to forgive what I have done wrongly, to correct by others whatever I have misread, and to keep this work from every error that would lead anyone away from His truth, that His name be hallowed and His will be done.
