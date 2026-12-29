@@ -570,3 +570,197 @@ The questions below are those of the Open disagreements of the units U0644 to U0
 **Decision and reason.** Decided in two parts. The angels who sinned (U0635) are a concept apart from U0692: Jude and 2 Peter speak of angels who left their own dwelling and are kept for the judgement of the great day (Jude 6; 2 Pet 2:4), while Hebrews speaks of angels sent to serve those who will inherit salvation, below the Son to whom the world to come is subjected (1:14; 2:5). Nothing joins these two. The mediation of the law through angels is one idea at both ends: Hebrews and Galatians each name it to set the law below what God has given in Christ, Hebrews by the argument from the lesser word to the greater salvation (2:2-3), Galatians by the mediator set against the one God and the promise (3:19-20); Acts says the same in Stephen's speech (7:38, 53 «ἐλάβετε τὸν νόμον εἰς διαταγὰς ἀγγέλων»). That idea lies within U0692 (Heb 2:2) and within U0663 (Gal 3:19), and is an overlap of the two units. Gal 1:8 and 4:14, which name an angel in other settings, are not part of it.
 
 **Change to the list.** No units are merged. The relation of U0692 and U0663 is recorded as an overlap at Heb 2:2 and Gal 3:19-20, with Acts 7:38, 53 named in U0692's Includes field as a place no record compiles. No relation is recorded between U0692 and U0635 beyond their being both of angels.
+
+#### Question 40. U0694 (Found blameless and holy at the Lord's coming): the merge of the 1 Thessalonians and 2 Peter records
+
+**Question.** Whether 1 Thess 3:13; 5:23 and 2 Pet 3:11-14, which use different words, speak of one idea (U0694 (a)).
+
+**Entries and records.** 1Thess.P3.concept.09 and 2Pet.P3.concept.27, merged by g09 as g09.1.1, which left the merge for the council to confirm; 1 Cor 1:8 states the idea within 1Cor.P3.CON19 (U0542).
+
+**Options and support.**
+- One concept. The passages state one idea, holiness and blamelessness before the Lord at his coming: «εἰς τὸ στηρίξαι ὑμῶν τὰς καρδίας ἀμέμπτους ἐν ἁγιωσύνῃ ἔμπροσθεν τοῦ θεοῦ ... ἐν τῇ παρουσίᾳ τοῦ κυρίου ἡμῶν Ἰησοῦ» (1 Thess 3:13); «ἀμέμπτως ἐν τῇ παρουσίᾳ ... τηρηθείη» (5:23); «σπουδάσατε ἄσπιλοι καὶ ἀμώμητοι αὐτῷ εὑρεθῆναι ἐν εἰρήνῃ» (2 Pet 3:14), with «ἐν ἁγίαις ἀναστροφαῖς» (3:11) and the coming of the day of God awaited (3:12) (g09.1.1).
+- Two concepts. The words differ (ἄμεμπτος; ἄσπιλος, ἀμώμητος), and in 1 Thessalonians God establishes and keeps his people, while in 2 Peter the readers are to be diligent (g09.1.1, the question it raises).
+
+**Decision and reason.** One concept; the merge holds. The same author's own words show that the difference of agent does not divide it: in 1 Thessalonians God establishes and keeps (3:13; 5:23-24), and the readers are also charged to walk in holiness (4:1-7); in 2 Peter the readers are charged, and the same letter grounds their diligence in what God has given (1:3-4). Different words for blamelessness and holiness, set at the coming of the Lord or the day of God, before him, name one idea, as the specification of meaning allows: different words may name one concept. 1 Cor 1:8 «ἀνεγκλήτους ἐν τῇ ἡμέρᾳ τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ» states the same idea in a third word.
+
+**Change to the list.** None to the units. U0694's Includes field names 1 Cor 1:8 as a place of the concept within the record 1Cor.P3.CON19.
+
+#### Question 41. U0698 (Sons of light: once darkness, now light in the Lord) with the Romans record in U0542 and the Colossians record in U0825
+
+**Question.** Whether Rom.P3.concept.20 (g10.E32, now in U0542) and Col.concept.12 (g10.E104, now U0825) should be merged with U0698, at least in part (U0698 (a)).
+
+**Entries and records.** U0698 merges 1Thess.P3.concept.25 (g09.1.4) and Eph.P3.C020 (g10.E58). The Ephesians record names Rom 13:12, Col 1:12-13 and Acts 26:18.
+
+**Options and support.**
+- Merge, at least in part. Rom 13:12 sets the works of darkness against the armour of light, and Col 1:12-13 the lot in the light against the dominion of darkness, as Eph 5:8-11 does (g10.E58).
+- Keep apart. The Romans record is defined by the nearness of the day, and the Colossians record by the transfer into the kingdom of the Son; neither names darkness and light as its concept (g10.E58).
+
+**Decision and reason.** Neither record is merged here, and the passages named are places of U0698's concept. Rom 13:11-14 is the same exhortation as 1 Thess 5:4-8, which U0698 holds: night and day, sleep and waking, the armour put on, the walk as in the day (Rom 13:12-13 «ἀποβαλώμεθα οὖν τὰ ἔργα τοῦ σκότους, ἐνδυσώμεθα δὲ τὰ ὅπλα τοῦ φωτός. ὡς ἐν ἡμέρᾳ εὐσχημόνως περιπατήσωμεν»; 1 Thess 5:5-8); and «τὰ ἔργα τοῦ σκότους» is the phrase of Eph 5:11. Col 1:12-13 is the change from darkness to light that Eph 5:8 states, «ἦτε γάρ ποτε σκότος, νῦν δὲ φῶς ἐν κυρίῳ»: the lot of the saints in the light, deliverance from the authority of darkness. But each record has another centre that U0698 does not hold, the day near in Romans and the kingdom of the Son in Colossians, and a record is not divided between units. The decision is therefore an overlap at those verses. The placement of U0825 itself is the question of U0825 (a), which lies in another share and is not decided here.
+
+**Change to the list.** No units are merged. U0698's Includes field names Rom 13:11-14 and Col 1:12-13 (with Acts 26:18) as places of the concept; the relations of U0698 to U0542 and to U0825 are recorded as overlaps at Rom 13:11-14 and Col 1:12-13.
+
+#### Question 42. U0699 (Watchfulness (γρηγορέω) for the coming of the Lord) and Rom 13:11-14 (within U0542)
+
+**Question.** Whether watchfulness is one concept with Rom 13:11-14, "it is already the hour for you to awake out of sleep" (g10.E32, now in U0542) (U0699 (a)).
+
+**Entries and records.** U0699 merges 1Thess.P3.concept.26 (g09.1.5), Matt.P3.concept.21 (g10.E05) and Mark.P3.concept.watching (g11.039), and is agreed narrower than U0542. g10 kept watchfulness as a narrower concept named under both.
+
+**Options and support.**
+- One concept. Both commands rest on the coming day and set wakefulness against sleep, and both records name 1 Thess 5:1-10 (g10.E05).
+- Two. Romans stresses that the day is near, Matthew that its hour is unknown (g10.E05).
+
+**Decision and reason.** Rom 13:11-14 is a place of the concept of watchfulness, and no unit is merged. The command is the same: to be awake and not asleep because of the coming day (Rom 13:11 «ὥρα ἤδη ὑμᾶς ἐξ ὕπνου ἐγερθῆναι»; 1 Thess 5:6 «μὴ καθεύδωμεν ὡς οἱ λοιποί, ἀλλὰ γρηγορῶμεν καὶ νήφωμεν»; Matt 24:42). The nearness of the day (Romans) and the unknown hour (Matthew, Mark) are two grounds given for the one command, and 1 Thessalonians gives both together (5:2-6). The Romans record stays in U0542, whose centre is the day itself.
+
+**Change to the list.** No units are merged. U0699's Includes field names Rom 13:11-14 as a place of the concept, and its Books field adds Romans; the overlap with the record Rom.P3.concept.20 in U0542 is recorded.
+
+#### Question 43. U0702 (Salvation (σωτηρία) awaited) and the places of salvation in other records of g09's books
+
+**Question.** Whether the places where salvation is named in records of other units should be gathered into U0702: 2 Thess 2:10, 13 (in U0584), 2 Pet 3:15 (in U0744), 1 Cor 1:18, 21 (in U0747), 2 Cor 6:2 (in U0765) (U0702 (a)).
+
+**Entries and records.** U0702 merges 1Thess.P3.concept.04 (g09.3) and Phil.P3.C.017 (g10.E85). g09 left the question to the council.
+
+**Options and support.**
+- Gather them. Each names salvation, σωτηρία or σῴζω, the word of the unit (g09.3).
+- Leave them. Each lies in a record defined by another concept: God's choosing, the Lord's patience, the word of the cross, reconciliation.
+
+**Decision and reason.** The places are of one concept, salvation, but not all of them are of U0702's narrower form. U0702 is salvation awaited, rescue from the coming wrath (1 Thess 1:10; 5:9; Phil 3:20). Of the places named, 2 Thess 2:13-14 is of that form: God chose them «εἰς σωτηρίαν», to which he called them, «εἰς περιποίησιν δόξης τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ», the words of 1 Thess 5:9 «εἰς περιποίησιν σωτηρίας»; so is 2 Pet 3:15, where the Lord's patience is counted salvation while the day of God is awaited (3:12-15). The others speak of salvation now: those who are being saved by the word of the cross (1 Cor 1:18, 21) and the day of salvation that is now (2 Cor 6:2), and 2 Thess 2:10 of those who perish because they did not receive the love of the truth so as to be saved. These are of salvation as such, which the list holds as the broader concept of which U0702 is a form (U0550, by relations decided in another share). No record is moved, since each record has its own centre.
+
+**Change to the list.** No units are merged. U0702's Includes field names 2 Thess 2:13-14 and 2 Pet 3:15 as places of the concept. 1 Cor 1:18, 21, 2 Cor 6:2 and 2 Thess 2:10 are named for the concept study of salvation (U0550, or the unit that the decision of U0550 and U0702 in another share makes of it).
+
+#### Question 44. U0702 and salvation in Ephesians and Romans (within U0594, U0771 and U0542)
+
+**Question.** Whether salvation in Philippians (g10.E85) is one concept with Eph 2:5-8 (U0594, g10.E09) and Rom 1:16; 13:11 (U0771, g10.E01; U0542, g10.E32), which speak of salvation in other settings (U0702 (b)).
+
+**Entries and records.** g10.E85; no record of Romans or Ephesians compiles salvation as such, and g10 kept them apart.
+
+**Options and support.**
+- One concept. The same author names one salvation: «τὴν ἑαυτῶν σωτηρίαν κατεργάζεσθε» (Phil 2:12); «σωτῆρα ἀπεκδεχόμεθα» (3:20); «χάριτί ἐστε σεσῳσμένοι» (Eph 2:5, 8); «δύναμις γὰρ θεοῦ ἐστιν εἰς σωτηρίαν» (Rom 1:16); «νῦν γὰρ ἐγγύτερον ἡμῶν ἡ σωτηρία ἢ ὅτε ἐπιστεύσαμεν» (13:11).
+- Two concepts. Philippians' salvation is the final standing worked out and awaited; Ephesians' is already given by grace; Romans' is the gospel's power and the salvation drawing near; each is held in another concept (g10.E85).
+
+**Decision and reason.** One concept of salvation, of which U0702 is the form awaited. Paul himself joins the times of salvation in one sentence: «δικαιωθέντες νῦν ἐν τῷ αἵματι αὐτοῦ σωθησόμεθα δι’ αὐτοῦ ἀπὸ τῆς ὀργῆς» (Rom 5:9-10), the rescue from wrath of 1 Thess 1:10 and 5:9 grounded in what is already done. So Eph 2:5-8, salvation already given by grace through faith, and Rom 1:16, the gospel as God's power for salvation, are the one salvation at its beginning, and Rom 13:11, salvation nearer than when we believed, is the salvation awaited that U0702 itself holds. The units in which these places lie, the grace of God (U0594), the righteousness of God (U0771) and the coming (U0542), are other concepts that overlap salvation at those verses.
+
+**Change to the list.** No units are merged. U0702's Includes field names Rom 13:11 (with 5:9-10) as places of the concept. Eph 2:5-8 and Rom 1:16 are named for the concept study of salvation (U0550, as in question 43), and the overlaps of U0594 and U0771 with salvation at those verses are recorded.
+
+#### Question 45. U0703 (Faith, love and hope): the merge of the Colossians and Philemon records
+
+**Question.** Whether the triad of Colossians (faith, love, hope) and the pair of Philemon (faith and love) are one concept (U0703 (a)).
+
+**Entries and records.** Col.concept.11 and Phlm.P3.concept.02, merged by g10 as E26; with 1Thess.P3.concept.05 (g09.4) in U0703.
+
+**Options and support.**
+- One concept. Col 1:4 and Phlm 5 name the same two with the same objects, the Lord Jesus and "all the saints", and Col 1:5 adds hope as the ground of both (g10.E26).
+- Two. The Philemon record defines its concept by faith that works as love (Gal 5:6), which the Colossians record does not state, and Colossians makes hope a member of the concept (g10.E26).
+
+**Decision and reason.** One concept; the merge holds. The two letters, by the same author and sent together, report what Paul has heard in the same words: «ἀκούσαντες τὴν πίστιν ὑμῶν ἐν Χριστῷ Ἰησοῦ καὶ τὴν ἀγάπην ἣν ἔχετε εἰς πάντας τοὺς ἁγίους» (Col 1:4); «ἀκούων σου τὴν ἀγάπην καὶ τὴν πίστιν ἣν ἔχεις πρὸς τὸν κύριον Ἰησοῦν καὶ εἰς πάντας τοὺς ἁγίους» (Phlm 5). Hope's place, as the ground in Colossians and as a third member in 1 Thess 1:3, and the working of faith in Phlm 6, are differences within the one concept, which the unit's Includes field records.
+
+**Change to the list.** None. Question (a) of U0703 is closed.
+
+#### Question 46. U0705 (Love (ἀγάπη)): God's love for his people and his people's love
+
+**Question.** Whether God's love for his people and his people's love are one concept or two, which is the question of the bounds of U0705 (U0705 (a)).
+
+**Entries and records.** U0705 merges 2Thess.P3.concept.14 and 1Cor.P3.CON13 (g09.4.3), Rom.P3.concept.17 and Phlm.P3.concept.01 (g10.E22), and John.P3.concept.21 (g11.029). U0598 (the love of God for his people) and U0593 (love of one another) are agreed narrower than U0705. The 1 Thessalonians record of love of one another (in U0593) excludes God's love for them.
+
+**Options and support.**
+- One concept. The Romans record holds them together (from 5:5-8 to 12:9-14:15), and the John record holds the Father's love, Jesus' love and the commanded love together (g10.E22; g11.029).
+- Two concepts. The 1 Thessalonians record of love of one another excludes God's love for them (1 Thess 1:4), recording it with election; the 1 Corinthians record does not name God's love for his people; the Philemon record speaks only of the second (g09.4.3; g10.E22).
+
+**Decision and reason.** One concept, with the two as narrower concepts within it, as the agreed relations already place them. The text joins them as source and answer, in the same word: «ἐν τούτῳ ἐστὶν ἡ ἀγάπη, οὐχ ὅτι ἡμεῖς ἠγαπήκαμεν τὸν θεόν, ἀλλ’ ὅτι αὐτὸς ἠγάπησεν ἡμᾶς ... ἀγαπητοί, εἰ οὕτως ὁ θεὸς ἠγάπησεν ἡμᾶς, καὶ ἡμεῖς ὀφείλομεν ἀλλήλους ἀγαπᾶν» (1 John 4:10-11; 4:19); «καθὼς ἠγάπησα ὑμᾶς ἵνα καὶ ὑμεῖς ἀγαπᾶτε ἀλλήλους» (John 13:34; 15:9, 12); «ἡ ἀγάπη τοῦ θεοῦ ἐκκέχυται ἐν ταῖς καρδίαις ἡμῶν» (Rom 5:5). That some records compile only one side shows what those books develop, and it is why the two sides are each a narrower concept; it does not divide the broad concept, which the text itself holds together.
+
+**Change to the list.** None to the units. U0705's Includes field states that the concept holds God's love for his people and his people's love, the first as the source and measure of the second, with U0598 and U0593 beneath it.
+
+#### Question 47. U0711 (The apostles' eyewitness testimony and the commandment of the Lord through them) and U0647 (The faith once delivered)
+
+**Question.** Whether this entry and the tradition received and handed on (U0647) are one concept, since 2 Pet 2:21 uses the verb of tradition (U0711 (a)).
+
+**Entries and records.** U0711 merges 2Pet.P3.concept.13 (g09.7.2). g09 kept it apart from U0647 because the 2 Peter record rests on the eyewitness of the transfiguration, which the tradition records do not name.
+
+**Options and support.**
+- One concept. «ὑποστρέψαι ἐκ τῆς παραδοθείσης αὐτοῖς ἁγίας ἐντολῆς» (2 Pet 2:21) and «μνησθῆναι ... τῆς τῶν ἀποστόλων ὑμῶν ἐντολῆς τοῦ κυρίου καὶ σωτῆρος» (3:2) speak of what was delivered through the apostles and is to be remembered and not left, as Jude 3 and 17 do.
+- Two concepts. The 2 Peter record rests on eyewitness of the majesty on the mountain (1:16-18), which the tradition records do not name (g09.7.2).
+
+**Decision and reason.** Two concepts, which overlap. U0711's centre is the apostles' eyewitness: they did not follow cleverly devised myths but saw his majesty and heard the voice from heaven (1:16-18), and that is the ground of what they made known. That is not the idea of U0647, which is the standing of what was received at the first. But 2 Pet 2:21 and 3:2 state U0647's idea in its own words: a holy commandment handed on (παραδοθείσης) through the apostles, to be remembered, from which some turn back; Jude, which U0647 holds, says the same in the same order (Jude 3, 17). Those verses belong to both concepts.
+
+**Change to the list.** No units are merged. U0647's Includes field names 2 Pet 2:21 and 3:2 as places of the concept, and the relation of U0711 and U0647 is recorded as an overlap at those verses.
+
+#### Question 48. U0713 (The faithfulness of God) and the record 2Thess.P3.concept.15 (in U0728)
+
+**Question.** Whether the 2 Thessalonians record "The faithfulness of the Lord, who establishes and guards" (2Thess.P3.concept.15), which g09 merged into being established (U0728), belongs here instead (U0713 (b); the same question is recorded under U0728).
+
+**Entries and records.** 2Thess.P3.concept.15: passages 2:17, 3:3, 3:5; it records that 3:3 takes up 1 Thess 5:24 in the same form, and 2:17 and 3:5 take up 1 Thess 3:2, 11, 13. U0713 merges 1Thess.P3.concept.37, 1Cor.P3.CON32 and 2Cor.CO8 (g09.8.1) and 2Tim.P3.CN14 (g12.E17). U0728 merges 1Thess.P3.concept.36, 2Thess.P3.concept.15 and 2Pet.P3.concept.28 (g09.26).
+
+**Options and support.**
+- Here. The record's name begins with the faithfulness of the Lord, and 3:3 has the form of 1 Thess 5:24: «πιστὸς δέ ἐστιν ὁ κύριος, ὃς στηρίξει ὑμᾶς καὶ φυλάξει ἀπὸ τοῦ πονηροῦ»; «πιστὸς ὁ καλῶν ὑμᾶς, ὃς καὶ ποιήσει».
+- In U0728. Two of its three passages (2:17; 3:5) and its analyst's account of how the book returns to it speak of establishing and directing hearts (g09.8.1).
+
+**Decision and reason.** The record stays in U0728, and 2 Thess 3:3 is a place where the two concepts meet. The text joins God's faithfulness to his keeping and establishing more than once: «ὃς καὶ βεβαιώσει ὑμᾶς ἕως τέλους ἀνεγκλήτους ... πιστὸς ὁ θεός» (1 Cor 1:8-9); «πιστὸς ὁ καλῶν ὑμᾶς, ὃς καὶ ποιήσει» after the prayer that they be kept blameless (1 Thess 5:23-24); and 2 Thess 3:3. The establishing is the act of the faithful God, and the faithfulness is the ground of the establishing. They are two concepts that the text connects, not one. The record's own account of how the letter returns to its idea is the establishing of hearts in the two prayers (2:17; 3:3) and their directing (3:5), which is U0728's concept, and its description already names "the faithful Lord, who establishes and guards". One record is not divided between units.
+
+**Change to the list.** None to the units. U0713's Includes field names 2 Thess 3:3 as a place of the concept, and the relation of U0713 and U0728 is recorded as related, at 1 Cor 1:8-9, 1 Thess 5:23-24 and 2 Thess 3:3.
+
+#### Question 49. U0713 (The faithfulness of God) and U0733 (The divine power and the precious and greatest promises)
+
+**Question.** Whether God's promises (2 Cor 1:20; 7:1, in the record 2Cor.CO8 in U0713) and the promises of 2 Peter (U0733) are one concept with God's faithfulness (U0713 (c); the same question is recorded under U0733).
+
+**Entries and records.** 2Cor.CO8 (g09.8.1, in U0713); 2Pet.P3.concept.3 and 2Pet.P3.concept.4 (g09.34, U0733). g09 kept them apart.
+
+**Options and support.**
+- One concept. 2 Pet 3:9 «οὐ βραδύνει κύριος τῆς ἐπαγγελίας» joins the Lord's faithfulness to the promise, as 2 Cor 1:18-20 does: «πιστὸς δὲ ὁ θεός ... ὅσαι γὰρ ἐπαγγελίαι θεοῦ, ἐν αὐτῷ τὸ Ναί» (g09.8.1).
+- Two concepts. U0733 is the divine power and the promises given, whose purpose is that believers share the divine nature (2 Pet 1:3-4), with the promises of the coming and of new heavens and a new earth (3:4, 9, 13); U0713 is God's being faithful, that he completes, keeps and does not deny himself (g09.34).
+
+**Decision and reason.** Two concepts, which the text relates. God's faithfulness is the ground on which his promises are sure (2 Cor 1:18-20; with Heb 10:23 «πιστὸς γὰρ ὁ ἐπαγγειλάμενος»), and 2 Pet 3:9 says that the Lord is not slow concerning his promise. But the promises are what God has given and said, with their content (sharing the divine nature, his coming, new heavens and earth), and faithfulness is a character of God that the text names in many settings without promises (temptation, 1 Cor 10:13; calling and keeping, 1 Thess 5:24; his not denying himself, 2 Tim 2:13). The record 2Cor.CO8 holds both in 2 Cor 1:18-20, and stays where it is.
+
+**Change to the list.** No units are merged. The relation of U0713 and U0733 is recorded as related: God's faithfulness makes his promises sure (2 Cor 1:18-20; 2 Pet 3:9).
+
+#### Question 50. U0716 (Imitation, merged with U0630 by question 17): imitation of God and Christ, and imitation of the apostle
+
+**Question.** Whether imitation of God and Christ (Ephesians) and imitation of the apostle (Philippians, with 1 Thessalonians, 1 Corinthians and 2 Timothy) are one concept (U0716 (a)).
+
+**Entries and records.** g10.E61 (Eph.P3.C022; Phil.P3.C.021), with g09.11 and g12.E24 in U0716. The Ephesians record excludes "imitation of men as the measure", and Eph 5:1 names God as the one imitated; the Philippians record shows that imitating Paul is imitating the mind of Christ.
+
+**Options and support.** As stated in U0716 (a): for one, Paul's account of himself (Phil 3:4-14) repeats Christ's (2:6-11), and 1 Cor 11:1 and 1 Thess 1:6 join imitation of the apostle and of the Lord; against, Eph 5:1 names God and the Ephesians record excludes men as the measure.
+
+**Decision and reason.** One concept. The text joins the two objects in one command: «μιμηταί μου γίνεσθε, καθὼς κἀγὼ Χριστοῦ» (1 Cor 11:1); «ὑμεῖς μιμηταὶ ἡμῶν ἐγενήθητε καὶ τοῦ κυρίου» (1 Thess 1:6). The apostle is imitated as he imitates Christ, so that the measure is never the man. That is what the Ephesians record's exclusion protects, and the two exclusions agree, as the list notes. Imitation of God (Eph 5:1-2) is set in the same act, «καθὼς καὶ ὁ Χριστὸς ἠγάπησεν ἡμᾶς». The objects differ within one concept, as question 17 found also for 3 John's good seen in others.
+
+**Change to the list.** None beyond question 17. Question (a) of U0716 is closed.
+
+#### Question 51. U0720 (Withdrawal from a brother who walks in disorder) and 1 Cor 5:9-13 (within U0065)
+
+**Question.** Whether 1 Cor 5:9-13, which uses the same verb μὴ συναναμίγνυσθαι within the Corinthian record of holiness (1Cor.P3.CON26, in U0065), and 2 Thess 3:6-15 speak of one practice (U0720 (a); handed on as 2Thess H-08 and 1Cor.P3.H04).
+
+**Entries and records.** U0720 merges 2Thess.P3.concept.19 (g09.13.1.1). g09 kept the question open.
+
+**Options and support.**
+- One practice. The same rare verb and the same author: «μὴ συναναμίγνυσθαι ἐάν τις ἀδελφὸς ὀνομαζόμενος ᾖ πόρνος ... τῷ τοιούτῳ μηδὲ συνεσθίειν» (1 Cor 5:11; 5:9); «τοῦτον σημειοῦσθε, μὴ συναναμίγνυσθαι αὐτῷ, ἵνα ἐντραπῇ» (2 Thess 3:14).
+- Two practices. 1 Cor 5:13 «ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν» removes the man, while 2 Thess 3:15 «μὴ ὡς ἐχθρὸν ἡγεῖσθε, ἀλλὰ νουθετεῖτε ὡς ἀδελφόν» keeps him a brother (g09.13.1.1).
+
+**Decision and reason.** One practice in the act the verb names, with a difference in what 1 Corinthians joins to it. The act is the same in both: the church does not keep company with one who is called a brother and persists in what the apostle's word forbids, and the act has a purpose for the man himself (2 Thess 3:14 «ἵνα ἐντραπῇ»; 1 Cor 5:5 «ἵνα τὸ πνεῦμα σωθῇ ἐν τῇ ἡμέρᾳ τοῦ κυρίου»). The verb occurs in these places only, and the same author uses it of the same act. 1 Corinthians adds to the not mixing a further act, the removal of the man from among them in the words of Deuteronomy (5:13), and a graver occasion; 2 Thessalonians adds the charge to admonish him as a brother. Whether these two additions are two degrees of one discipline or two different practices the text does not say, and that part is kept open. The concept study of U0720 reads 1 Cor 5:9-13 as a place of the practice of withdrawal and records the difference.
+
+**Change to the list.** No units are merged. U0720's Includes field names 1 Cor 5:9-13 as a place of the practice, with the removal of 5:13 recorded as the difference kept open; the relation of U0720 to U0065 is recorded as an overlap at 1 Cor 5:9-13.
+
+#### Question 52. U0721 (Testing and approval (δοκιμάζω, δόκιμος)): the merge of the 1 Thessalonians and 2 Corinthians records
+
+**Question.** Whether the 1 Thessalonians and 2 Corinthians records are one concept, since the same word does not by itself make one concept (U0721 (a)).
+
+**Entries and records.** 1Thess.P3.concept.19 and 2Cor.CO26, merged by g09 as g09.15, which asked that the merge be tested.
+
+**Options and support.**
+- One concept. The passages share one idea, proof of genuineness with God's approval as its end: «καθὼς δεδοκιμάσμεθα ὑπὸ τοῦ θεοῦ ... θεῷ τῷ δοκιμάζοντι τὰς καρδίας ἡμῶν» (1 Thess 2:4); «οὐ γὰρ ὁ ἑαυτὸν συνιστάνων, ἐκεῖνός ἐστιν δόκιμος, ἀλλὰ ὃν ὁ κύριος συνίστησιν» (2 Cor 10:18) (g09.15).
+- Two. The same word group alone does not make one concept.
+
+**Decision and reason.** One concept; the merge holds. The idea, not only the word, is the same at both ends: what is genuine is shown by testing, and the approval that counts is God's. 1 Thessalonians sets God's testing of the hearts of his messengers against pleasing men (2:4) and charges the church to test all things and hold the good (5:21). 2 Corinthians sets the Lord's commendation against self-commendation (10:18), tests the genuineness of love (8:8 «τὸ τῆς ὑμετέρας ἀγάπης γνήσιον δοκιμάζων») and calls the church to test itself whether it is in the faith (13:5). The same author, writing of the same matter in both letters, the approval of his ministry and of the church, joins the testing to God's approval in each.
+
+**Change to the list.** None. Question (a) of U0721 is closed.
+
+#### Question 53. U0722 (Denying the Master that bought them) and U0753 (Ye are bought with a price)
+
+**Question.** Whether the 2 Peter record of denying the Master who bought them and the record "Bought with a price" (1Cor.P3.CON34: 1 Cor 6:20; 7:23) are one concept of the Lord's purchase (U0722 (a); the same question is recorded under U0753).
+
+**Entries and records.** U0722 merges 2Pet.P3.concept.17 (g09.16.1.1). U0753 merges 1Cor.P3.CON34 (g09.53.1). g09 kept them apart, because the 2 Peter record names the denial as its concept; no member judged the pair.
+
+**Options and support.**
+- One concept. The purchase (ἀγοράζω) is the idea of the 1 Corinthians record and stands in 2 Pet 2:1: «τὸν ἀγοράσαντα αὐτοὺς δεσπότην ἀρνούμενοι»; «ἠγοράσθητε γὰρ τιμῆς» (1 Cor 6:20; 7:23) (g09.16.1.1).
+- Two concepts. The 2 Peter record's concept is the denial of the Master, taken up in Jude 4 «τὸν μόνον δεσπότην καὶ κύριον ἡμῶν Ἰησοῦν Χριστὸν ἀρνούμενοι»; the 1 Corinthians record's concept is that those who were bought belong to the one who bought them, and must glorify God in the body and not become slaves of men (g09.16.1.1).
+
+**Decision and reason.** Two concepts, which overlap at the purchase. The purchase named in 2 Pet 2:1 is the purchase of 1 Cor 6:20 and 7:23 (and of Rev 5:9 «ἠγόρασας τῷ θεῷ ἐν τῷ αἵματί σου»), and it is what makes the denial grave: they deny the very Master who bought them. But each record develops a different idea from it. 1 Corinthians draws the claim on the body and the freedom from men (6:19-20; 7:22-23); 2 Peter, with Jude 4, describes the false teachers' denial of their Master and the destruction it brings (2:1-3). The denial is the concept of the one, the belonging of the bought of the other.
+
+**Change to the list.** No units are merged. The relation of U0722 and U0753 is recorded as an overlap at 2 Pet 2:1 (the purchase), and 2 Pet 2:1 is named in U0753's Includes field.
