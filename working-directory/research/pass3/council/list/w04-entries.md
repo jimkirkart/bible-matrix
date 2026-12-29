@@ -679,3 +679,239 @@ Each entry merges the first-stage entries of one unit (`batch-w04.json`), in the
 - **Open disagreements:**
   1. Whether this concept and riches, contentment, and the true life (U0530, g11.079) are one idea. g03 judges them the same idea: 1 Tim 6:7 ~ Eccl 5:14 (nothing carried out at death); 1 Tim 6:17 «μηδὲ ἠλπικέναι ἐπὶ πλούτου ἀδηλότητι» ~ Prov 11:28; 23:5; 1 Tim 6:6 ~ Prov 15:16; 1 Tim 6:17 God "who provides us all things richly for enjoyment" ~ Eccl 5:18: wealth from God, not to be trusted, not lasting, not carried at death, worth less than godliness; its doubt: g11 may judge its entry narrower (the danger of riches in the frame of the kingdom and eternal life, Mark 10:17-27), and the link of 1 Tim 6:7 to Eccl 5:14 is noted by U0876 (g11.099). g11 judges them related but distinct: the limit of riches is in both (Prov 11:4; 1 Tim 6:17), but g03-wealth holds wealth also as God's gift.
 
+### U0231. The sluggard and diligence
+
+- **Name:** "Go to the ant, sluggard" (לֵךְ־אֶל־נְמָלָה עָצֵל, Prov 6:6); "the hand of the diligent makes rich" (וְיַד חָרוּצִים תַּעֲשִׁיר, Prov 10:4).
+- **Description:** The lazy man who loves sleep, invents excuses, will not finish what he begins and is wise in his own eyes, and so comes to want, set against the diligent man who works in season, has plenty and stands before kings (Prov 6:6-11; 10:4-5; 26:13-16).
+- **Original terms:** עָצֵל (ʿāṣēl, "sluggard"); רְמִיָּה (rəmiyyâ, "slackness"); חָרוּץ (ḥārûṣ, "diligent"); שֵׁנָה, תְּנוּמָה (šēnâ, tənûmâ, "sleep, slumber").
+- **Includes and excludes:** Includes the ant (6:6; 30:25); the repeated warning of 6:10-11 and 24:33-34; the sayings gathered in 26:13-16; the skilled man before kings (22:29). Excludes toil for wealth as the end of life (23:4); the claim that work alone gives wealth (10:22). Near it: U0211 (g03-toil; Eccl 10:18, cited by this record).
+- **Belongs to:** U0230 Wealth and its limits (g03-wealth), as its record says.
+- **Contains:** None.
+- **Books:** Proverbs.
+- **Merged records:** Prov.P3.concept.16 [g03-sluggard].
+- **Open disagreements:** None.
+
+### U0232. Surety (עָרַב)
+
+- **Name:** "My son, if you have become surety for your neighbour, have struck your hands for a stranger" (בְּנִי אִם־עָרַבְתָּ לְרֵעֶךָ תָּקַעְתָּ לַזָּר כַּפֶּיךָ, Prov 6:1).
+- **Description:** Standing surety for a neighbour or a stranger by striking hands, which binds a man to another's debt and puts him in another's power, and against which Proverbs warns in every collection (Prov 6:1-5; 11:15; 17:18; 20:16; 22:26-27; 27:13).
+- **Original terms:** עָרַב (ʿārab, "to stand surety"); תָּקַע כַּף (tāqaʿ kap, "to strike the hand"); זָר (zār, "a stranger").
+- **Includes and excludes:** Includes the command to free oneself at once (6:1-5); the garment taken from the surety for a stranger (20:16 = 27:13). Excludes generosity to the poor, which the book commends (19:17); lending as such.
+- **Belongs to:** U0230 Wealth and its limits (g03-wealth); U0250 Speech and its power (g03-speech, where it is named: a man is snared by the words of his mouth, 6:2), as its record says.
+- **Contains:** None.
+- **Books:** Proverbs.
+- **Merged records:** Prov.P3.concept.27 [g03-surety].
+- **Open disagreements:**
+  1. Whether this concept and standing surety: taking another's debt on oneself (U0820, E96) are one idea. g03 judges them the same idea: Phlm 18-19 «τοῦτο ἐμοὶ ἐλλόγα ... ἐγὼ ἀποτίσω» is one binding himself to pay what another owes, the same act as Prov 6:1; 11:15; 17:18; its doubt: Proverbs warns against the act and Philemon shows it done freely for a brother; Philemon does not use ערב or ἐγγυάομαι; Heb 7:22 «ἔγγυος» (of Jesus) is in g08's book and g03 found no entry for it. g10 judges them related but distinct: both are one man binding himself to another's debt, but Proverbs warns against surety for a neighbour or stranger, while Paul freely binds himself for Onesimus; its doubt: E96's own entry asks whether surety is a concept or a single act and names Gen 43:9; 44:32-33 (Judah's surety) and Heb 7:22 (within U0408, g08.E118), and whether surety is a concept is to be decided with g03-surety and g08.E118.
+
+### U0233. The king and his rule
+
+- **Name:** "The king" (מֶלֶךְ); "for the throne is established by righteousness" (כִּי בִצְדָקָה יִכּוֹן כִּסֵּא, Prov 16:12); "the king's heart is in the hand of YHWH" (Prov 21:1).
+- **Description:** The human king, whose word has power and is to be kept and whom one fears beside YHWH, whose heart is in YHWH's hand and whose throne is established by righteousness (Eccl 8:2-4; Prov 16:12; 21:1; 24:21).
+- **Original terms:** מֶלֶךְ (melek, "king"); מוֹשֵׁל, שַׁלִּיט (môšēl, šallîṭ, "ruler"); שָׂרִים (śārîm, "princes"); רֹזְנִים (rōzənîm, "rulers"); כִּסֵּא (kissēʾ, "throne"); דְּבַר־מֶלֶךְ שִׁלְטוֹן (dəbar-melek šilṭôn, "the word of a king is power", Eccl 8:4); קֶסֶם עַל־שִׂפְתֵי־מֶלֶךְ (qesem ʿal-śiptê-melek, "a decision is on the king's lips", Prov 16:10).
+- **Includes and excludes:** Includes Qohelet as king (Eccl 1:12); the king's word that may not be questioned, kept "because of the oath of God" (Eccl 8:2-4); calm before an angry ruler and not cursing the king (Eccl 10:4, 20); the land blessed or cursed by its king (Eccl 10:16-17); the youth who reigns and is forgotten (Eccl 4:13-16); kings reigning by Wisdom (Prov 8:15); the king's heart in YHWH's hand (Prov 21:1); his throne established by righteousness and steadfast love (Prov 16:12; 20:28; 25:5; 29:14); his sentence and his duty to justice, to remove the wicked, to keep from wine and women and to speak for the poor (Prov 16:10; 20:8; 31:1-9); the king feared beside YHWH (Prov 24:21). Excludes kingship as a remedy for what is breath (the king's search found none, Eccl 2); the king as a law to himself; the king's favour as a substitute for YHWH's justice (Prov 29:26). Near it: YHWH's own kingship (U0093, g03-kingship), which the Obadiah record keeps apart from human kingship; the justice that is the king's duty (U0254, g03-justice).
+- **Belongs to:** None.
+- **Contains:** U0187 Kings made without YHWH, and David their king (g03-kingswithout).
+- **Books:** Ecclesiastes, Proverbs.
+- **Merged records:** Eccl.P3.concept.18 [g03-king]; Prov.P3.concept.15 [g03-king].
+- **Open disagreements:**
+  1. (g03-king) Whether the king of Ecclesiastes and the king of Proverbs are one concept. The Ecclesiastes record excludes "the king as God's judge (the book does not say this)"; the Proverbs record includes that "his sentence has the weight of a divine decision" (16:10) and that he reigns by Wisdom (8:15) with his heart in YHWH's hand (21:1). For one: both speak of the same office and the subject's conduct before it (Eccl 8:2-4; 10:4, 20; Prov 16:14-15; 19:12; 20:2; 24:21), and Eccl 8:2 binds the keeping of the king's word to "the oath of God". For two: Ecclesiastes sees the king from below, under God's time and judgement (8:5-6), without claiming that he rules under YHWH. Kept open.
+  2. (g03-king) The Proverbs record says that this concept contains the justice of the law (Prov.P3.concept.12), and that record says that justice is the duty of the king. g03 wrote justice as its own entry (U0254, g03-justice) and named the king's duty there; it may be placed otherwise.
+  3. Whether the justice and righteousness of the king (U0190, g02.E091) is narrower: g03 judges g03-king broader, g02 related but distinct (see U0190, item 1).
+
+### U0234. Raising the fallen booth of David
+
+- **Name:** "On that day I will raise up the fallen booth of David" (בַּיּוֹם הַהוּא אָקִים אֶת־סֻכַּת דָּוִיד הַנֹּפֶלֶת, Amos 9:11).
+- **Description:** YHWH's raising of the fallen house of David on that day, walling its breaches, raising its ruins and building it as in the days of old, so that what had fallen with no one to raise it is raised by him (Amos 9:11; 5:2).
+- **Original terms:** סֻכַּת דָּוִיד (sukkat dāwîd, "the booth of David"); הַנֹּפֶלֶת (hannōpelet, "the fallen"); אָקִים (ʾāqîm, "I will raise up"); כִּימֵי עוֹלָם (kîmê ʿôlām, "as in the days of old"); אֵין מְקִימָהּ (ʾên məqîmāh, "there is none to raise her", 5:2).
+- **Includes and excludes:** Includes the answer of 9:11 to the lament of 5:2; the promise to David of 2 Sam 7:12-13 kept by raising what has fallen; the purpose of 9:12. Excludes the restoration of the land and its plenty, which is U0274 (g03-restoration); Israel's own rising ("they will fall and not rise again", 8:14).
+- **Belongs to:** U0187 Kings made without YHWH, and David their king (g03-kingswithout, placed by the g03 member: Hos 3:5 and Amos 9:11 both promise the house of David after the judgement, and both take up 2 Sam 7); U0268 The day of YHWH (g03-day, where it is named, by the same «בַּיּוֹם הַהוּא»). The Amos record names no broader concept.
+- **Contains:** U0235 The nations called by YHWH's name (g03-nationsname), as both records say.
+- **Books:** Amos.
+- **Merged records:** Amos.P3.concept.21 [g03-davidbooth].
+- **Open disagreements:**
+  1. (g03-davidbooth) Placement. Options: beneath U0187 (g03-kingswithout); a concept with no broader one, as the Amos record leaves it; or one concept, "the Davidic king restored", joining this record with the part of Hos.P3.concept.13 that promises "David their king" (3:5), which the council cannot do without dividing a record. Kept open.
+  2. Whether this concept and the house of David judged, and the David whom YHWH raises (U0096, G05-057) are one idea, or this concept is narrower. g05 judges them the same idea: Jer 30:9 «וְאֵת דָּוִד מַלְכָּם אֲשֶׁר אָקִים לָהֶם»; Jer 23:5 «וַהֲקִמֹתִי לְדָוִד» and Amos 9:11: YHWH raises (קום Hiphil) for David after his house has fallen under judgement; its doubt: Amos speaks of the fallen booth raised, not of one king. g03 judges g03-davidbooth narrower: G05-057 holds both the judgement of the house of David and the David raised, Amos 9:11 the raising of the fallen booth; its doubt: Amos raises a house or booth, Jeremiah and Ezekiel a person (Branch, "my servant David"), and the two may be judged related but distinct.
+
+### U0235. The nations called by YHWH's name
+
+- **Name:** "And all the nations over whom my name is called" (וְכָל־הַגּוֹיִם אֲשֶׁר־נִקְרָא שְׁמִי עֲלֵיהֶם, Amos 9:12).
+- **Description:** Nations that belong to YHWH, over whom his name is called, possessed by the restored house of David together with the remnant of Edom (Amos 9:12).
+- **Original terms:** נִקְרָא שְׁמִי עֲלֵיהֶם (niqrāʾ šəmî ʿălêhem, "over whom my name is called"); יִירְשׁוּ אֶת־שְׁאֵרִית אֱדוֹם (yîrəšû ʾet-šəʾērît ʾĕdôm, "they will possess the remnant of Edom").
+- **Includes and excludes:** Includes the phrase used of Israel in Deut 28:10, here used of nations; the possession of Edom from Balaam's oracle (Num 24:18); the reading of the Greek form in Acts 15:16-17, recorded by the Amos record as later disclosure. Excludes the nations as objects of judgement (U0297, g03-nationsjudge): here they are named as YHWH's own.
+- **Belongs to:** U0234 Raising the fallen booth of David (g03-davidbooth: its purpose, «לְמַעַן»); U0051 The name of YHWH (g03-nameyhwh, where it is named); both as the records say.
+- **Contains:** None.
+- **Books:** Amos.
+- **Merged records:** Amos.P3.concept.22 [g03-nationsname].
+- **Open disagreements:**
+  1. (g03-nationsname) Whether the possession of the remnant of Edom (9:12), which takes up Num 24:18 as Obad 19 does, belongs with U0274 (g03-restoration, where Obad.P3.CON08 is merged) rather than here. Kept open. g03 names as related U0283 (g03-gentiles, Gentiles who turn to YHWH) and U0274.
+  2. Whether this concept and the name called over them (U0543, g07.E51) are one idea, or this concept is narrower. g07 judges them the same idea: Jas 2:7 «τὸ καλὸν ὄνομα τὸ ἐπικληθὲν ἐφ’ ὑμᾶς» is the phrase of Amos 9:12, in the Greek form spoken by James in Acts 15:17 «ἐφ’ οὓς ἐπικέκληται τὸ ὄνομά μου ἐπ’ αὐτούς», the name called over those who belong to the Lord, and g07.E51 names Amos 9:12 among its passages; its doubt: g03-nationsname is the nations so called and their possession by David's house, g07.E51 the name called over the people addressed; whether the name in Jas 2:7 is God's or Jesus' is handed on (H-Jas-18). g03 judges g03-nationsname narrower: g07.E51 is the name called over God's people as his own (Jas 2:7; Amos 9:12 LXX; Deut 28:10), and g03-nationsname is that ownership spoken of nations; its doubt: it could be judged the same idea, since g07.E51 already includes Amos 9:12 and James writes to a mixed people.
+
+### U0236. Love (אַהֲבָה) between a man and a woman
+
+- **Name:** "Love" (אַהֲבָה; הָאַהֲבָה, "love itself"); "for love is strong as death" (Song 8:6).
+- **Description:** The bond of a man and a woman to each other in longing, delight, praise, union and devotion, which the Song names אַהֲבָה and in its bodily expression דֹּדִים, and of which it speaks as love itself, with its own will and its own strength (Song 1:2; 2:7; 8:6-7).
+- **Original terms:** אַהֲבָה (ʾahăbâ, "love"); הָאַהֲבָה (hāʾahăbâ, "love itself"); דֹּדִים (dōdîm, "love, caresses"); שֶׁאָהֲבָה נַפְשִׁי (šeʾāhăbâ napšî, "whom my soul loves"); חוֹלַת אַהֲבָה (ḥôlat ʾahăbâ, "sick with love").
+- **Includes and excludes:** Includes love in every section of the Song, its nature stated once in general terms (8:6-7), ranked above wine (1:2; 4:10), felt in the body (2:5; 5:8), given (7:13). Excludes love of God or of neighbour, of which the Song does not speak; desire that seeks the other only for itself; love bought or let for gain (8:7, 11-12).
+- **Belongs to:** None. Its record proposes "possibly a broader concept of love in Scripture (for the council)"; no such relation was agreed in the joint stage.
+- **Contains:** U0237 Love not roused before it pleases (g03-notroused); U0238 Love strong as death (g03-strongdeath); U0240 Mutual belonging (g03-belonging); U0241 Seeking and finding the one whom the soul loves (g03-seeking); U0242 The beauty of the beloved and its praise (g03-beauty); U0243 The one beloved above all others (g03-onebeloved); U0244 Bride and bridegroom, the wedding and its joy (g03-bride); U0246 Desire between man and woman (g03-desire). (The record names four of these; two name it as their broader concept; one is named by it as the form its love takes; one is placed here by the g03 member, because this record includes praise among the forms of love.)
+- **Books:** Song of Songs.
+- **Merged records:** Song.P3.concept.1 [g03-love].
+- **Open disagreements:** None.
+
+### U0237. Love not roused before it pleases
+
+- **Name:** "That you not stir up or awaken love until it pleases" (אִם־תָּעִירוּ וְאִם־תְּעוֹרְרוּ אֶת־הָאַהֲבָה עַד שֶׁתֶּחְפָּץ, Song 2:7; 3:5; 8:4).
+- **Description:** Love has its own time, and the daughters of Jerusalem are put under oath not to rouse it before that time, while the one to whom it belongs rouses it in its place (Song 2:7; 3:5; 8:4-5).
+- **Original terms:** עוּר, עוֹרֵר (ʿûr, ʿôrēr, "to rouse, awaken"); עַד שֶׁתֶּחְפָּץ (ʿad šetteḥpāṣ, "until it pleases").
+- **Includes and excludes:** Includes the refrain closing each scene of union (2:7; 3:5; 8:4); love roused in its place (8:5). Excludes a ban on love: the charge sets a time and does not forbid. Near it, not shown to take it up: Eccl 3:5, 8 (within U0219, g03-time).
+- **Belongs to:** U0236 Love between a man and a woman (g03-love).
+- **Contains:** None.
+- **Books:** Song of Songs.
+- **Merged records:** Song.P3.concept.2 [g03-notroused].
+- **Open disagreements:** None.
+
+### U0238. Love strong as death, unquenchable and not for sale
+
+- **Name:** "For love is strong as death" (כִּי־עַזָּה כַמָּוֶת אַהֲבָה, Song 8:6); "many waters cannot quench love" (מַיִם רַבִּים לֹא יוּכְלוּ לְכַבּוֹת אֶת־הָאַהֲבָה, Song 8:7).
+- **Description:** Love holds as death holds, no flood can put it out and no wealth can buy it, and the beloved's own vineyard is not let out for gain (Song 8:6-7, 11-12).
+- **Original terms:** עַזָּה כַמָּוֶת (ʿazzâ kammāwet, "strong as death"); מַיִם רַבִּים לֹא יוּכְלוּ לְכַבּוֹת (mayim rabbîm lōʾ yûkəlû ləkabbôt, "many waters cannot quench"); בּוֹז יָבוּזוּ לוֹ (bôz yābûzû lô, "he would be utterly despised").
+- **Includes and excludes:** Includes the statement at the close, as the reason of the plea to be set as a seal (8:6 «כִּי»); its showing in the vineyard not for sale (8:11-12). Excludes love as a commodity or a contract of price.
+- **Belongs to:** U0236 Love between a man and a woman (g03-love).
+- **Contains:** U0239 The jealousy of love (g03-jealousy).
+- **Books:** Song of Songs.
+- **Merged records:** Song.P3.concept.3 [g03-strongdeath].
+- **Open disagreements:**
+  1. (g03-strongdeath) The Song analyst notes that Rom 8:38-39 and 1 Cor 13:8 speak of a love that death does not overcome, of God and in Christ, without taking up the Song's wording, and asks the council to test whether the idea is one. No member's judgement in the joint stage joined them; kept open. Prov 6:31, 35 (the same words «כָּל־הוֹן בֵּיתוֹ»: no payment covers adultery) are held by the analyst without direction.
+
+### U0239. The jealousy of love
+
+- **Name:** "Jealousy is hard as Sheol" (קָשָׁה כִשְׁאוֹל קִנְאָה, Song 8:6).
+- **Description:** Love's ardent and exclusive claim on the beloved, which holds as Sheol holds and burns as fire (Song 8:6).
+- **Original terms:** קִנְאָה (qinʾâ, "jealousy, ardour"); רְשָׁפֶיהָ רִשְׁפֵּי אֵשׁ (rəšāpêhā rišpê ʾēš, "its flashes are flashes of fire"); שַׁלְהֶבֶתְיָה (šalhebetyâ, "a flame of Yah", or "a mighty flame"; H-Song-04).
+- **Includes and excludes:** Includes the one statement of 8:6, as the parallel of love's strength. Excludes envy, and jealousy as suspicion: the Song names no rival.
+- **Belongs to:** U0238 Love strong as death (g03-strongdeath), as its record says.
+- **Contains:** None.
+- **Books:** Song of Songs.
+- **Merged records:** Song.P3.concept.10 [g03-jealousy].
+- **Open disagreements:**
+  1. (g03-jealousy) Whether the jealousy of love and YHWH's jealousy (Exod 20:5; Deut 4:24) are one concept; the analyst says this depends partly on «שַׁלְהֶבֶתְיָה» (H-Song-04). The husband's jealousy in Prov 6:34 is held by the analyst without direction. Kept open.
+  2. (Writer w04) The record includes one statement only (Song 8:6), as the parallel of love's strength; whether it is a concept of its own under the specification of meaning, or a part of U0238, is for the director.
+
+### U0240. Mutual belonging
+
+- **Name:** "My beloved is mine and I am his" (דּוֹדִי לִי וַאֲנִי לוֹ, Song 2:16).
+- **Description:** Each lover belongs wholly to the other, and the woman says so three times, changing the order and at the last joining belonging to his desire (Song 2:16; 6:3; 7:11).
+- **Original terms:** דּוֹדִי לִי וַאֲנִי לוֹ (dôdî lî waʾănî lô, "my beloved is mine and I am his"); אֲנִי לְדוֹדִי וְעָלַי תְּשׁוּקָתוֹ (ʾănî lədôdî wəʿālay təšûqātô, "I am my beloved's and his desire is for me", 7:11).
+- **Includes and excludes:** Includes the three forms of the refrain. Excludes ownership of one by the other without return: the Song gives no rule of one over the other.
+- **Belongs to:** U0236 Love between a man and a woman (g03-love); U0761 Marriage as one flesh and mutual belonging; singleness as gift (g09 62; agreed relation).
+- **Contains:** None.
+- **Books:** Song of Songs.
+- **Merged records:** Song.P3.concept.4 [g03-belonging].
+- **Open disagreements:**
+  1. (g03-belonging) Whether the formula of belonging and the covenant formula of Lev 26:12 and Hos 2:25 «עַמִּי־אַתָּה וְהוּא יֹאמַר אֱלֹהָי» (in U0013, g03-covenant) are one concept. The Song analyst holds the likeness to be of form only (H-Song-10); no record shows either taking up the other. Kept open.
+
+### U0241. Seeking and finding the one whom the soul loves
+
+- **Name:** "I sought him, but did not find him" (בִּקַּשְׁתִּיו וְלֹא מְצָאתִיו, Song 3:1-2).
+- **Description:** Love seeks the beloved when he is absent, does not rest until it finds him, holds him when found and endures not finding him (Song 3:1-4; 5:6; 6:1-3).
+- **Original terms:** בִּקֵּשׁ (biqqēš, "to seek"); מָצָא (māṣāʾ, "to find"); אֵת שֶׁאָהֲבָה נַפְשִׁי (ʾēt šeʾāhăbâ napšî, "the one whom my soul loves"); אָנָה הָלַךְ דּוֹדֵךְ (ʾānâ hālak dôdēk, "where has your beloved gone?", 6:1).
+- **Includes and excludes:** Includes the two night scenes, with opposite outcomes (3:1-4; 5:6-8); the daughters joining the search (6:1); the search ending in knowledge of where he is and in the formula of belonging (6:2-3). Excludes seeking anything other than the beloved himself.
+- **Belongs to:** U0236 Love between a man and a woman (g03-love), as its record says.
+- **Contains:** None.
+- **Books:** Song of Songs.
+- **Merged records:** Song.P3.concept.5 [g03-seeking].
+- **Open disagreements:**
+  1. (g03-seeking) The Song analyst asks whether seeking and finding the beloved and seeking and finding YHWH are one concept or related ones. Wording: Song 5:6 «וְדוֹדִי חָמַק עָבָר ... בִּקַּשְׁתִּיהוּ וְלֹא מְצָאתִיהוּ» and Hos 5:6 «לְבַקֵּשׁ אֶת־יְהוָה וְלֹא יִמְצָאוּ חָלַץ מֵהֶם» (within U0161, g03-turning), with Deut 4:29 and Prov 8:17. The verb pair is common, and no record shows either place taking up the other. g03 kept the Song's concept apart from U0281 (g03-seek) and U0161 (g03-turning); kept open.
+
+### U0242. The beauty of the beloved and its praise
+
+- **Name:** "Behold, you are beautiful, my love" (הִנָּךְ יָפָה רַעְיָתִי, Song 1:15; 4:1).
+- **Description:** The lovers praise each other's beauty, in descriptions of the whole body and in summaries of the whole person, and others confess it (Song 1:15-16; 4:7; 5:16; 6:4, 9; 7:7).
+- **Original terms:** יָפֶה, יָפָה (yāpeh, yāpâ, "beautiful"); כֻּלָּךְ יָפָה (kullāk yāpâ, "you are all beautiful", 4:7); מַה־יָּפִית (mah-yyāpît, "how beautiful you are", 7:7); מַחֲמַדִּים (maḥămaddîm, "desirable things", 5:16).
+- **Includes and excludes:** Includes the four descriptions (Song.P3 struct.8) and the summaries; the confession of others (6:9). Excludes beauty praised apart from the person; beauty as a thing to be bought. Near it: Prov 31:30 «וְהֶבֶל הַיֹּפִי», which the analyst calls a different weighing, not a taking-up.
+- **Belongs to:** U0236 Love between a man and a woman (g03-love, placed by the g03 member: Song.P3.concept.1 includes praise among the forms of love; this record names no broader concept and ties the praise to U0243, g03-onebeloved).
+- **Contains:** None.
+- **Books:** Song of Songs.
+- **Merged records:** Song.P3.concept.6 [g03-beauty].
+- **Open disagreements:** None.
+
+### U0243. The one beloved above all others
+
+- **Name:** "My dove, my perfect one, is one" (אַחַת הִיא יוֹנָתִי תַמָּתִי, Song 6:9).
+- **Description:** Each lover is unique to the other and set above all others, so that love is exclusive (Song 2:2-3; 5:10; 6:8-9; 8:11-12).
+- **Original terms:** אַחַת הִיא (ʾaḥat hîʾ, "she is one, unique"); כְּשׁוֹשַׁנָּה בֵּין הַחוֹחִים (kəšôšannâ bên haḥôḥîm, "like a lily among thorns", 2:2); דָּגוּל מֵרְבָבָה (dāgûl mērəbābâ, "distinguished above ten thousand", 5:10).
+- **Includes and excludes:** Includes the one against the many (2:2-3; 5:9-10; 6:8-9; 8:11-12). Excludes love shared among many (the sixty queens and eighty concubines are set aside, 6:8-9).
+- **Belongs to:** U0236 Love between a man and a woman (g03-love).
+- **Contains:** None.
+- **Books:** Song of Songs.
+- **Merged records:** Song.P3.concept.7 [g03-onebeloved].
+- **Open disagreements:** None. g03 names as related Prov 5:17 (the wife for her husband alone), within U0263 (g03-wife).
+
+### U0244. Bride and bridegroom, the wedding and its joy
+
+- **Name:** "On the day of his wedding, on the day of the joy of his heart" (בְּיוֹם חֲתֻנָּתוֹ וּבְיוֹם שִׂמְחַת לִבּוֹ, Song 3:11); "my sister, bride" (אֲחֹתִי כַלָּה, Song 4:9-12; 5:1).
+- **Description:** The love of the Song as the love of a bride and her bridegroom, with the wedding day as the day of the heart's joy, the garden entered and the friends feasting (Song 3:11; 4:8-5:1).
+- **Original terms:** כַּלָּה (kallâ, "bride"); אֲחֹתִי כַלָּה (ʾăḥōtî kallâ, "my sister, bride"); חֲתֻנָּה (ḥătunnâ, "wedding"); שִׂמְחַת לִבּוֹ (śimḥat libbô, "the joy of his heart").
+- **Includes and excludes:** Includes the wedding (3:6-11) followed at once by the bride and the garden at the centre of the book (4:1-5:1). Excludes love outside marriage: the Song frames its union by the wedding and the bride.
+- **Belongs to:** U0236 Love between a man and a woman (g03-love, which names it as the form its love takes).
+- **Contains:** U0245 The bride kept for her beloved alone and given to him (g03-kept).
+- **Books:** Song of Songs.
+- **Merged records:** Song.P3.concept.8 [g03-bride].
+- **Open disagreements:**
+  1. (g03-bride) Whether the human marriage of the Song and of Proverbs and the covenant marriage of YHWH and Israel in Hosea are one concept, or a general concept with particular forms, or two concepts related by a figure. The Song analyst asks this of the bride and bridegroom (H-Song-06). For one, or for one general concept: Proverbs calls a marriage "the covenant of her God" (2:17 «וְאֶת־בְּרִית אֱלֹהֶיהָ שָׁכֵחָה»); the Song and Proverbs share the wording of the man's own spring and well kept for him alone (Song 4:12, 15; Prov 5:15-18 «וְנֹזְלִים מִתּוֹךְ בְּאֵרֶךָ ... יִהְיוּ־לְךָ לְבַדֶּךָ»); Hosea makes the prophet's marriage the sign of the covenant and grounds the human love in YHWH's (Hos 1:2; 3:1 «כְּאַהֲבַת יְהוָה»). For two: the Song speaks of no covenant with God and is not shown to be taken up by the places that use the bride of God and his people (Isa 62:5; Jer 2:2; John 3:29; Rev 21:2; H-Song-06); Hosea's marriage stands for the covenant (it may be an image in the sense of the specification), and the Hosea record excludes marriage as a picture of private devotion apart from the people. The records concerned: Song.P3.concept.8 and 11 (here and U0245); Prov.P3.concept.4 and 23 (U0247, U0263); Hos.P3.concept.1 (U0305, g03-marriage). Kept open.
+
+### U0245. The bride kept for her beloved alone and given to him
+
+- **Name:** "A garden locked ... a spring sealed" (גַּן נָעוּל ... מַעְיָן חָתוּם, Song 4:12); "my own vineyard is before me" (כַּרְמִי שֶׁלִּי לְפָנָי, Song 8:12).
+- **Description:** The woman's own self, pictured as her vineyard, a locked garden, a sealed spring and a wall, kept for one and opened to him by her own invitation (Song 1:6; 4:12, 16; 8:10, 12).
+- **Original terms:** כַּרְמִי שֶׁלִּי (karmî šellî, "my own vineyard"); גַּן נָעוּל (gan nāʿûl, "a locked garden"); מַעְיָן חָתוּם (maʿyān ḥātûm, "a sealed spring"); אֲנִי חוֹמָה (ʾănî ḥômâ, "I am a wall", 8:10).
+- **Includes and excludes:** Includes the frame of the book (1:6; 8:12) and its centre (4:12-16). Excludes a self taken by force or let for gain (8:11-12); a self neglected under others' demands (1:6), shown as the state from which she comes.
+- **Belongs to:** U0244 Bride and bridegroom, the wedding and its joy (g03-bride), as its record says.
+- **Contains:** None.
+- **Books:** Song of Songs.
+- **Merged records:** Song.P3.concept.11 [g03-kept].
+- **Open disagreements:** None of its own; see U0244, item 1 (g03 names Prov 5:15-17, the wife as a man's own spring, within U0263, g03-wife, as related).
+
+### U0246. Desire (תְּשׁוּקָה) between man and woman
+
+- **Name:** "I am my beloved's, and his desire is for me" (אֲנִי לְדוֹדִי וְעָלַי תְּשׁוּקָתוֹ, Song 7:11).
+- **Description:** The longing of one lover for the other, which seeks union, running in the Song from the man to the woman with no rule following, and from her to him (Song 7:11; 2:3; 5:16).
+- **Original terms:** תְּשׁוּקָה (təšûqâ, "desire, longing"); חִמַּדְתִּי (ḥimmadtî, "I delighted, desired", 2:3); מַחֲמַדִּים (maḥămaddîm, "desirable", 5:16).
+- **Includes and excludes:** Includes desire named (7:11), shown (7:9), and her delight-desire (2:3; 5:16). Excludes desire that masters or rules the other.
+- **Belongs to:** U0236 Love between a man and a woman (g03-love), as its record says.
+- **Contains:** None.
+- **Books:** Song of Songs.
+- **Merged records:** Song.P3.concept.9 [g03-desire].
+- **Open disagreements:**
+  1. (g03-desire) Whether Song 7:11 «וְעָלַי תְּשׁוּקָתוֹ» takes up Gen 3:16 «וְאֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ» with the direction reversed and without the rule: the analyst holds it at low certainty (H-Song-03). This bears on the concept's relation to Genesis; kept open.
+
+### U0247. The strange woman and adultery
+
+- **Name:** "The strange woman" (אִשָּׁה זָרָה, Prov 2:16; 5:3); "a man's wife" (אֵשֶׁת אִישׁ, Prov 6:26).
+- **Description:** The woman outside a man's own marriage, another man's wife or the harlot, whose smooth words lead to death, and adultery as the forgetting of the covenant of God, a fire that burns the man who takes it and a way to Sheol, with Folly as the same woman in figure (Prov 2:16-19; 5; 6:20-35; 7; 9:13-18).
+- **Original terms:** אִשָּׁה זָרָה (ʾiššâ zārâ, "the strange woman"); נָכְרִיָּה (nokriyyâ, "the foreign woman"; in Proverbs a woman outside one's marriage: Prov.P3.sense.6); אֵשֶׁת אִישׁ (ʾēšet ʾîš, "a man's wife"); זוֹנָה (zônâ, "harlot"); אֵשֶׁת כְּסִילוּת (ʾēšet kəsîlût, "the woman Folly", 9:13); בְּרִית אֱלֹהֶיהָ (bərît ʾĕlōhêhā, "the covenant of her God", 2:17).
+- **Includes and excludes:** Includes her return in each part of Prov 1-9 and her setting against Wisdom in the same places and words (Prov.P3 struct.7); the later collections (22:14; 23:27-28; 29:3; 30:20). Excludes a woman of another nation as such; the man's own wife, whose love he is to enjoy (5:15-19). Near it: U0306 (g03-harlotry) in Hosea, where harlotry is unfaithfulness to YHWH; that record excludes sexual sin without reference to YHWH, while this record sets adultery as forgetting "the covenant of her God" (2:17). See U0244, item 1.
+- **Belongs to:** U0087 The two ways and their end (g03-twoways), as its record says.
+- **Contains:** None.
+- **Books:** Proverbs.
+- **Merged records:** Prov.P3.concept.4 [g03-strange].
+- **Open disagreements:** None of its own; see U0244, item 1.
+
+### U0248. The righteous and the wicked, and their outcome
+
+- **Name:** "The righteous" and "the wicked" (צַדִּיק, רָשָׁע); "the hope of the righteous is joy, but the expectation of the wicked perishes" (Prov 10:28); "for the wicked surrounds the righteous" (כִּי רָשָׁע מַכְתִּיר אֶת־הַצַּדִּיק, Hab 1:4); "when the wicked swallows one more righteous than he" (בְּבַלַּע רָשָׁע צַדִּיק מִמֶּנּוּ, Hab 1:13).
+- **Description:** The two kinds of men set against each other before YHWH, the righteous and the wicked: the righteous, oppressed and swallowed by the wicked, is promised life and is delivered, established, remembered and given hope, while the wicked, who surrounds and swallows him, is struck down, overthrown, forgotten and cut off and his hope perishes (Prov 10:3-28; 11:7, 31; 14:32; Hab 1:4, 13; 2:4; 3:13).
+- **Original terms:** צַדִּיק (ṣaddîq, "righteous"); רָשָׁע (rāšāʿ, "wicked"); יָשָׁר (yāšār, "upright"); תָּם (tām, "blameless"); תִּקְוָה, תּוֹחֶלֶת (tiqwâ, tôḥelet, "hope"); מַכְתִּיר (maktîr, "surrounds", Hab 1:4); בְּבַלַּע (bəballaʿ, "when he swallows", Hab 1:13).
+- **Includes and excludes:** Includes the antithetic sayings of Prov 10-15; the frame of 28-29; the righteous who falls seven times and rises (24:16); refuge in death (14:32), which bears on hope at death (H-Prov-10); Hab 1:4, 13; 2:4; 3:13, with Ps 1:6 and Gen 18:23-25 named by the Habakkuk record. Excludes a mechanical reward without YHWH; the claim that the righteous never suffer (Prov 24:16); the comparative judgement of nations as such, and a ranking of merit. The entries differ in their weight: g03-righteous centres on the outcome YHWH gives each, g04.59 on the two kinds of men set against each other, "whatever the referents", and the complaint that the wicked swallows the righteous (see Open disagreements).
+- **Belongs to:** U0087 The two ways and their end (g03-twoways), as the Proverbs record says.
+- **Contains:** U0358 The righteous lives by his faithfulness (g04.36.3, named here, written under U0099, g04.36); U0487 The distinction between righteous and wicked (g06.69; agreed relation).
+- **Books:** Proverbs, Habakkuk.
+- **Merged records:** Prov.P3.concept.6 [g03-righteous]; Hab.P3.concept.4 [g04.59].
+- **Open disagreements:**
+  1. (g04.59) See U0358 (g04.36.3), whose open disagreements bear on this concept. g04.59 records no broader concept ("none established").
+  2. Whether the two ways, and the end of the wicked (U0087, g01-088) is the same idea or broader. For g03-righteous: g03 judges them the same idea (Ps 1:6; 37 and Prov 10:24-25, 27-30; 11:7: the two kinds of men and their outcome from YHWH); g01 judges g01-088 broader: the outcome of the righteous and the wicked (Prov 10:24-30) is held within the two ways (Ps 37:9-11; 112:10), and g03 itself places g03-righteous beneath g03-twoways, which is the same idea as g01-088. For g04.59: g04 judges them the same idea (Ps 1:6, named in both; Job 21:7 and Hab 1:13, the scandal of the prospering wicked; its doubt: g01-088 is framed as two ways, g04.59 as two kinds of men); g01 judges g01-088 broader (Hab 1:4, 13 are held with their end, Ps 37:12, 32; its doubt: Habakkuk's question is near U0082, g01-083, the righteous sufferer, as well). The relation to U0087 stands under Belongs to by g03's own field.
+  3. g04 judges g04.59 narrower than the two ways and their end (U0087, g03-twoways): Prov 4:18-19 and Hab 1:4, 13, by g03's own structure; its doubt: g04.59 has no ways, only men. g03 did not judge this pair.
+  4. Whether the distinction between righteous and wicked (U0487, g06.69) is narrower than g04.59. g04 judges g04.59 broader: Mal 3:18 «וּרְאִיתֶם בֵּין צַדִּיק לְרָשָׁע», answering Mal 3:15, and Hab 1:13; its doubt: g06.69's centre is the day on which the distinction is shown, g04.59 the pair of men, and the two may be the same idea. g06 judges them related but distinct: Mal 2:17; 3:15 make the same complaint as Hab 1:13, answered by the distinction (3:18), but Habakkuk's wicked is the oppressor who swallows the righteous and Malachi's the arrogant within the people who prosper, and g04.59 has no day of distinction. The relation of U0487 to this unit stands under Contains by the agreed judgement of g03 and g06 on g03-righteous.
+  5. (g03-righteous) g03 names U0011 (g03-repayment), on which its record says it rests, and U0217 (g03-judgment), with which it is in tension (see U0217, item 3), as related.
+
