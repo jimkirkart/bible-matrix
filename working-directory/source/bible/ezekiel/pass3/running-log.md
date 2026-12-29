@@ -47,3 +47,9 @@ The earlier notes read: `authorship/Ezek.json` (Pass 1), `pass1/audit/findings/E
 1. Correction to my own step-2 entry, item 9. I wrote that the preparation drops the word-for-word English at the ketiv/qere markers of this book. That is wrong for Ezekiel's prep/plain.md, which has not changed since it was prepared: the English line is present at those places. The defect in this book is different. The English renders the qere at a ketiv without saying so: at 32:32 it reads «terror/ my» for the ketiv «חתיתו», and at 42:16 «hundred<s>» for the ketiv «אמות». The defect is recorded in corrections.jsonl (Ezek.corr.4). No record of mine rests on the English line.
 2. Correction to my step-6 entry: the matrix has 26 sections, not 24, so synopses.jsonl holds 294 + 26 + 1 = 321 records. Every section has its synopsis.
 3. corrections.jsonl has 6 records and handed-on.jsonl has 22. The signature of the facts file is handed on (Ezek.ho.1); I verified the Ezekiel row, but I do not sign it.
+
+## Ezekiel analyst, Pass 3 step 8: concepts for the council (2026-12-29)
+
+1. concepts.jsonl holds 46 concepts. Each gives its name in the text's terms where the text has them, what it includes and excludes, its passages with exact words, how the book takes it up, where else in Scripture it appears, and how it relates to the other concepts. The ideas left out are listed with reasons in the notes.
+2. Four more entries from the Isaiah analyst were appended to the queue after step 5. They are answered in links.jsonl (Ezek.P3.queue.answered.3), with four links added (Ezek.L.new.28-31): Isa 37:29 (the hooks), Isa 51:2 (Abraham was one), Isa 54:10 (the covenant of peace), and Isa 55:3 (the everlasting covenant with David).
+3. The closing prayer is recorded in the notes.

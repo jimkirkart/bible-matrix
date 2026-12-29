@@ -171,3 +171,20 @@ What the first hearers could understand: the exiles, whose temple had been burne
 
 The glory of YHWH (its appearance, departure, return); knowing that I am YHWH; YHWH's holy name profaned and sanctified; Israel the house of rebellion; abominations and idols (גִּלּוּלִים) and defilement; the watchman's responsibility; each one bears his own iniquity, and the turning of the wicked; the new heart and new spirit, my Spirit; the covenant formula; the covenant of peace / everlasting covenant (Lev 26 blessings); the shepherd and David my servant; the remnant and the exiles as true Israel; the land, its desolation, its restoration, its division; the nations' judgement for their treatment of Israel and for pride (claiming to be god); the descent to the pit; Jerusalem the faithless wife / harlot; the sanctuary and YHWH's dwelling «שָׁכַן בְּתוֹךְ»; separation of holy and common; the sabbaths profaned; the day of YHWH; the end; the sign (מוֹפֵת) in the prophet's person; judgement according to ways; YHWH does not delight in the death of the wicked; Eden and the garden of God; the life-giving water; YHWH as king (20:33); bearing shame and remembering (16:61-63; 20:43; 36:31-32).
 
+
+## Step 8. The notes reread; the concepts compiled (2026-12-29)
+
+I reread these notes from the first reading onward, together with the records of steps 3 to 7, and compiled 46 concepts in concepts.jsonl. Every provisional concept of the first reading is kept, except those below. Three concepts are added that the first list named only in passing: the land, the sabbaths, and YHWH as king.
+
+Ideas left out, and why:
+
+- "The remnant and the exiles as true Israel" (first reading). The remnant is kept as a concept. The phrase "true Israel" is not the text's. The text does show YHWH present with the exiles (11:16) and rejecting the claim of those left in the land (11:15; 33:24). It also shows the survivors of Jerusalem corrupt (14:22-23) and the exiles not doing what they hear (33:31-32). I do not state a concept the text does not name.
+- "The throne-chariot" (merkavah). The book never uses «מֶרְכָּבָה»; Sir 49:8 «ἐπὶ ἄρματος χερουβείμ» and 1 Chr 28:18 name it so. The vision is recorded under the glory of YHWH.
+- "The fall of Satan" (28:11-19). This is an outside reading, recorded in readings and handed on (Ezek.ho.8). It is not a concept of this book's text.
+- "A temple to be built" (40-48). The text gives no command to build. It is recorded under the law of the house and YHWH's dwelling, and the question is handed on (Ezek.ho.13).
+- "The sour-grapes proverb" as a concept of its own. It is a saying that YHWH rejects, and it belongs to "each one's own way".
+- "The sign-acts" as a concept apart from "the prophet as a sign". They are one idea; the text's word is «מוֹפֵת».
+
+## Prayer at the close
+
+I gave thanks for the book and for the work, and prayed that the Lord would forgive what I have read wrongly, keep the records from teaching anything he has not said, and use the work to make his holy name known, in the name of Jesus.
