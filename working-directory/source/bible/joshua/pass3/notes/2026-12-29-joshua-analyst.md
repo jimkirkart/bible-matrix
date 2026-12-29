@@ -150,3 +150,15 @@ The account uses "to this day" to bind events to the narrator's present: 4:9; 5:
 - **The single altar and the unity of the people**: 8:30-31; 9:27; 22:10-34. From Deut 12.
 - **Asylum for the innocent slayer**: 20; 21. From Num 35; Deut 19.
 - **Faithful following** (מִלֵּא אַחֲרֵי יְהוָה): 14:8, 9, 14 (Caleb). From Num 14:24; 32:11-12; Deut 1:36.
+
+## Step 3: the new layer
+
+Written: structure.jsonl (24), expressions.jsonl (31), titles.jsonl (17), images.jsonl (11), referents.jsonl (26), readings.jsonl (15). Every Joshua span was checked against the WLC text of the prep (marks compared after Unicode canonical ordering, since the prep puts dagesh before the vowel). Hebrew wording quoted from other books was checked against the WLC in the library (macula-hebrew tsv), and New Testament Greek against the SBLGNT (macula-greek tsv). Three quotations I had written from memory were wrong and are corrected: Gen 50:17 («שָׂא נָא לְפֶשַׁע עַבְדֵי אֱלֹהֵי אָבִיךָ», not 'your brothers'), 1 Kgs 5:17 («רַגְלָי»), and the order «בְיָדְךָ נָתַתִּי» in Num 21:34 / Deut 3:2.
+
+Points learned while writing the layer:
+- Rahlfs (CCAT JoshB) reads «Σηλω» Shiloh at 24:1 and at 24:25 ('before the tent of the God of Israel'), where the MT has Shechem. Recorded on Josh.P3.ref.24; handed on.
+- Rahlfs has «πόρνης» (2:1) and «πόρνην» (6:17, 23, 25) for Rahab; Hebrews and James keep the word. Matthew 1:5 spells «Ῥαχάβ», Hebrews and James «Ῥαάβ».
+- 22:34 gives no name to the altar in the MT; the name 'witness' is read from the clause.
+- «תִּקְוַת חוּט הַשָּׁנִי» (2:18, 21): «תִּקְוָה» 'cord' is a homonym of 'hope'. Hos 2:17 has «לְפֶתַח תִּקְוָה» for the valley of Achor. The sound is the same; there is nothing in Hosea to tie the valley to Rahab's cord, so it is not a link and not a reading.
+- «חָרַץ לָשׁוֹן» occurs only in 10:21 and Exod 11:7; the rare idiom shared is kept as a link (step 4).
+- 24:19 «לֹא־יִשָּׂא לְפִשְׁעֲכֶם» is word for word Exod 23:21, spoken there of the angel in whom the LORD's name is.
