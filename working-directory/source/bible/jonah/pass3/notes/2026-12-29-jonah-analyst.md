@@ -109,3 +109,7 @@ Result (`links.jsonl`, 30 records): 9 links hold; 5 completed or corrected (Ps 4
 Queued on later books (with a line in each running log): Joel 2 (two links, if the Joel analyst, now at work, has not made them), 2 Kings 1 (the prophet named), 1 Kings 1 (Jonah 4:3), Jeremiah 2 (to be judged; my position is observation), Psalms 1 (removal of Ps.3.8a>L0).
 
 Later books' links into Jonah that I checked and found present: Matt 12:40 (Matt.12.38a>L0), Matt 12:41 (Matt.12.41a>L0), Matt 8:24 (Matt.8.23a>L0), Mark 4:35-41 (Mark.4.35b>L2), Luke 11:30, 32 (Luke.11.29b>L0, L3), Acts 27:18 (Acts.27.18a>L0; I disagree, handed on), 1 Kgs 19:4 (1Kgs.P3.L.141), and the Lamentations 3 links (Lam.3.7a, Lam.3.55a; Lamentations is not yet read). Matt 16:4 names Jonah only ("τὸ σημεῖον Ἰωνᾶ") and has no wording at the Jonah end beyond the name, so no link is missing there.
+
+## Step 5. The sense of the words the links rest on
+
+`word-senses.jsonl`, 20 records. Undecided and kept so: הֵיטֵב (4:4, 4:9) and חֶסֶד in 2:9. Probable, not certain: חֲרִישִׁית (4:8). Two words occur only in Jonah (קִיקָיוֹן, קְרִיאָה), and one only here in Hebrew (עשׁת hitpael); for עשׁת the Aramaic of Dan 6:4 shows the usage. For טַעַם ('decree', 3:7) the Aramaic of Ezra and Daniel shows the usage. The Greek variants at 1:9 (δοῦλος) and 3:4 (three days) are recorded with the Hebrew read as it stands. Writings outside Scripture consulted for usage: Tobit 3:6 (BA) for the form of the wish to die (expr.36). The project holds Tobit in Greek (CCAT Rahlfs); I read the Greek.
