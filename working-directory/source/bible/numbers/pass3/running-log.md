@@ -44,3 +44,10 @@ My reading agrees with the Pass 2 notes on most passages. I record only disagree
 18. The Pass 1 audit asked for Num.11.11 and Num.12.4 to be evaluated. For 11:11 a link to Exod 5:22 is added («לָמָה הֲרֵעֹתָ»). For 12:4-8 the relation to Exod 33:11 is not linked: the wording differs (פֶּה אֶל־פֶּה against פָּנִים אֶל־פָּנִים); it is recorded as an observation. The link from Heb 3:5 to 12:7 stands.
 19. Leviticus has several outgoing links to Numbers that point from the earlier text to the later (Lev.10.1a, Lev.23.4a, Lev.23.37a, Lev.24.23a, Lev.27.1a, Lev.27.26a, Lev.27.28a). Numbers adds the missing ones in the right direction and queues the reversal on Leviticus.
 20. Oracles of Balaam: links added to Gen 49:9, 49:10, 27:29 and 13:16. Balaam's blessings on Israel are made of the patriarchal blessings.
+
+## Numbers analyst, Pass 3 (2026-12-29), steps 5-7
+
+21. Word senses: 19 recorded; 8 undecided (18:23 עֲוֺנָם; 23:21 אָוֶן/עָמָל; 24:3 שְׁתֻם; 24:17 בְּנֵי־שֵׁת; 4:20 כְּבַלַּע; תוֹעֲפֹת; the manner of הוֹקַע; 24:3 leaning to 'opened').
+22. Synopses: one for each of the 267 passages, the 33 sections of Pass 2, and the book, appended; the Pass 2 versions stay in the matrix.
+23. Corrections: five narrator passages had a character as addressee (Num.P3.CORR.001). The claim of 3:39 omits the difference between 22,000 and the sum 22,300 (CORR.002). The 'ranking' issue of the Pass 1 audit was found already fixed in pass1/audit/fixes; no further correction.
+24. Handed on: 16 matters (handed-on.jsonl), among them the signature on the reference of facts, which is not written for the reason given there.
