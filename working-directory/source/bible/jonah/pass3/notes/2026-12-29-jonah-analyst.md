@@ -125,3 +125,23 @@ Later books' links into Jonah that I checked and found present: Matt 12:40 (Matt
 `handed-on.jsonl`, 20 records for the council. The weightiest: H-01 (whether the book is dated by the prophet's time; this decides the direction of its links with 1 Kings, 2 Kings and Joel); H-02 (direction toward Psalms 42 and 120); H-03 (Joel 2:13-14 as take-up or common form); H-11 (Jonah and Nahum at the two sides of one confession toward one city); H-14 (the signature conflict).
 
 The preparation files were checked for the defect reported in other books (dropped English at variant markers): every Hebrew line of `prep/plain.md` has its English line, and no unpointed (ketiv) word stands in Jonah. Nothing to report for this book.
+
+## Step 8. Concepts compiled for the council
+
+I reread all of these notes and every record of this pass before compiling. `concepts.jsonl` holds 20 concepts, each with its terms in the text, what it includes and excludes, its passages in the book with exact wording, how the author takes it up, its connections with wording, the places elsewhere in Scripture, and its relations to the other concepts. The centre of the book is concept 01 (YHWH's name as confessed in 4:2), which contains concepts 02 (He relents of the evil) and 11 (His pity for the great city); concept 12 (anger at His mercy to others) is set against it.
+
+Ideas from my first reading that I no longer judge to be concepts, and why:
+- Descent and ascent (ירד / עלה). It is a design of the book (struct.04), not an idea the authors return to and connect as such; its content (rescue from the pit) belongs to concept 09.
+- "Great" (גָּדוֹל). A key word of the book (struct.11), not an idea.
+- The distribution of the divine names (struct.12). An observation with no stated meaning; no idea is shown.
+- The shade as a small deliverance (4:6). Part of the argument of concepts 11 and 12, not a concept by itself.
+- Jonah as "a Hebrew" (1:9). A single statement that the text does not take up as an idea.
+- Prayer reaching YHWH's holy temple (2:5, 2:8). The book returns to it twice and 1 Kgs 8:38-48 speaks of prayer toward the house from afar, but the referent of הֵיכַל is undecided here (H-18); I keep it within concept 10 and do not make it a concept of its own.
+- Fasting and sackcloth (3:5-8). The form Nineveh's turning takes; kept within concept 03.
+- The sleeper in the storm (1:5-6). Taken up by Mark 4:38, but as part of a narrative pattern recorded by the link and the reading (read.03), not as an idea of its own.
+
+No idea from the earlier analysts' notes is included that my own reading did not confirm.
+
+## Prayer at the close of the book
+
+I gave thanks to the Lord, in the name of Jesus, for His word in the book of Jonah and for His mercy, which the book declares, and I asked forgiveness for any error in this work, that nothing recorded here add to His word or alter it, and that whatever is wrong in it be found and corrected.
