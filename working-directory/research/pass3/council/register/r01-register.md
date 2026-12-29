@@ -964,3 +964,88 @@ Judges records gathered into earlier entries: Judg.P3.H03 (r01-016; its second p
 - **Books and records.** 1 Samuel: 1Sam.ho.12; 1Sam.ref.10, 1Sam.ref.25, 1Sam.ref.44.
 - **Positions.** Whether Ahijah son of Ahitub (14:3) and Ahimelech son of Ahitub (21:2; 22:9, 20) are one man, and whether Ishvi (14:49) and Abinadab (31:2; 1 Chr 8:33; 10:2) are one man, is not settled by the text; recorded as uncertain.
 - **What would settle it.** A referent study across Samuel and Chronicles.
+
+---
+
+## 2 Samuel
+
+2 Samuel records gathered into earlier entries: 2Sam.ho.1 (r01-016), 2Sam.ho.2 (r01-039), 2Sam.ho.5 (r01-136).
+
+### r01-139. YHWH incited David (2 Sam 24:1) and «שָׂטָן» incited David (1 Chr 21:1)
+
+- **Books and records.** 2 Samuel: 2Sam.ho.3; 2Sam.rd.12. Outside this set: 1Chr.handon.3 (1Chr.21.1a>L0; title 1Chr.title.11; reading 1Chr.read.10). Related: r01-121 (the Job link Job.2.1a>L2 to 1 Chr 21:1, named by 1Chr.handon.13).
+- **Positions.** 24:1 «וַיָּסֶת ... אֶת־דָּוִד» with YHWH (his anger) as subject; 1 Chr 21:1 «וַיָּסֶת אֶת־דָּוִיד» with «שָׂטָן» as subject. Both analysts record both statements; neither is denied, and both hold David guilty. Whether «שָׂטָן» is (1) a proper name or (2) "an adversary", human or heavenly, is undecided (1 Chronicles): it has no article in 21:1, against «הַשָּׂטָן» in Job and Zechariah; compare Num 22:22, 32; 1 Kgs 11:14; and the angel of YHWH as destroyer in 1 Chr 21:12-15.
+- **What would settle it.** A concept study of YHWH's sovereignty over the adversary's acts (1 Kgs 22:19-23; Job 1-2) (2 Samuel); the word studies of «שָׂטָן» across the Old Testament, and the council's rule for parallel accounts that name different agents (1 Chronicles).
+
+### r01-140. 2 Sam 21:8: the five sons of Michal or of Merab
+
+- **Books and records.** 2 Samuel: 2Sam.ho.4; 2Sam.ref.3. 1 Sam 18:19; 2 Sam 6:23.
+- **Positions.** The Masoretic text reads «מִיכַל»; 6:23 says Michal had no child; 1 Sam 18:19 says Merab was given to Adriel the Meholathite, the father named in 21:8. The analyst makes no change to the text.
+- **What would settle it.** A text-critical judgement by the word or text studies.
+
+### r01-141. The syntax of 2 Sam 23:5
+
+- **Books and records.** 2 Samuel: 2Sam.ho.6; 2Sam.rd.13; word-senses.
+- **Positions.** «כִּי־לֹא־כֵן בֵּיתִי עִם־אֵל ... כִּי־לֹא יַצְמִיחַ»: (1) questions ("is not my house so with God? ... will he not make it grow?"); (2) statements. The everlasting covenant is affirmed either way; undecided.
+- **What would settle it.** The word studies on «כִּי־לֹא» in poetry.
+
+### r01-142. «וְלֹא־יִשָּׂא אֱלֹהִים נֶפֶשׁ» (2 Sam 14:14)
+
+- **Books and records.** 2 Samuel: 2Sam.ho.7; 2Sam.ws.9.
+- **Positions.** Probable: God does not take away life but devises means for the banished to return, the clause being read with «וְחָשַׁב» that follows. No other reading is named in the record.
+- **What would settle it.** The word studies.
+
+### r01-143. David and Absalom (2 Sam 13:39; 14:1)
+
+- **Books and records.** 2 Samuel: 2Sam.ho.8; 2Sam.ws.8.
+- **Positions.** (1) David longed to go out to Absalom; (2) he ceased to go out against him. And whether his heart was "toward" or "against" Absalom (14:1, «עַל»). Undecided; 14:24, 28 (the king does not see him for two years) weigh against simple longing.
+- **What would settle it.** The word studies on «כלה» with «לְ» and the infinitive, and on «עַל» in 14:1.
+
+### r01-144. The discipline clause of 2 Sam 7:14b, its omission in 1 Chr 17:13, and Heb 1:5
+
+- **Books and records.** 2 Samuel: 2Sam.ho.9; 2Sam.rd.1; Hebrews (Heb.1.5b>L1). Outside this set: 1Chr.handon.10 (1Chr.17.10a>L2; reading 1Chr.read.1).
+- **Positions.** 2 Sam 7:14 «אֲשֶׁר בְּהַעֲוֺתוֹ וְהֹכַחְתִּיו בְּשֵׁבֶט אֲנָשִׁים»; Hebrews cites only 7:14a («Ἐγὼ ἔσομαι αὐτῷ εἰς πατέρα»); 1 Chr 17:13 omits the clause. The text of 1 Chronicles does not say why: (1) because Solomon is presented without his sin (Chronicles also omits Solomon's apostasy, 1 Kgs 11), or (2) because the promise looks to a son of whom it is not said. Neither analyst decides how the clause bears on the Son.
+- **What would settle it.** A concept study of the promise to David through to the New Testament, with Heb 1:5 and the 2 Chronicles analyst's reading of Solomon.
+
+### r01-145. «וְזֹאת תּוֹרַת הָאָדָם» (2 Sam 7:19)
+
+- **Books and records.** 2 Samuel: 2Sam.ho.10; 2Sam.ws.10. 1 Chr 17:17.
+- **Positions.** Undecided; the parallel in Chronicles differs («וּרְאִיתַנִי כְּתוֹר הָאָדָם הַמַּעֲלָה»).
+- **What would settle it.** The word studies.
+
+### r01-146. David's sons «כֹּהֲנִים» (2 Sam 8:18) and Ira the Jairite «כֹהֵן לְדָוִד» (20:26)
+
+- **Books and records.** 2 Samuel: 2Sam.ho.11; 2Sam.ws.11. 1 Chr 18:17.
+- **Positions.** Undecided between (1) priests and (2) chief officials; 1 Chr 18:17 has «הָרִאשֹׁנִים לְיַד הַמֶּלֶךְ».
+- **What would settle it.** The word studies; a concept study of priesthood and kingship.
+
+### r01-147. Absalom's three sons (2 Sam 14:27) and "I have no son" (18:18)
+
+- **Books and records.** 2 Samuel: 2Sam.ho.12; 2Sam.L.r14; 2Sam.img.13.
+- **Positions.** Recorded as a tension, not linked. The sons may have died before 18:18; the text does not say.
+- **What would settle it.** Nothing in the text settles it; the council may record it.
+
+### r01-148. 2 Sam 15:7: "forty years" or "four years"
+
+- **Books and records.** 2 Samuel: 2Sam.ho.13; 2Sam.ws.12.
+- **Positions.** The Masoretic "forty" is kept; some versions read "four". Undecided.
+- **What would settle it.** A text-critical judgement. **Citation needed:** the versions that read "four".
+
+### r01-149. Heb 2:13 «ἐγὼ ἔσομαι πεποιθὼς ἐπ’ αὐτῷ»: 2 Sam 22:3 or Isa 8:17
+
+- **Books and records.** 2 Samuel: 2Sam.ho.14; Hebrews (Heb.2.10b>L3 removed and made an observation).
+- **Positions.** Isa 8:17-18 is the source (the 2 Samuel and Hebrews analysts agree): the words that follow, «καὶ ἰδοὺ ἐγὼ καὶ τὰ παιδία», are Isa 8:18. The Greek of 2 Sam 22:3 «πεποιθὼς ἔσομαι ἐπ’ αὐτῷ» is close in words. No disagreement remains.
+- **What would settle it.** Nothing further, unless the link families reopen it. Recorded as agreed.
+
+### r01-150. The fourfold restitution (2 Sam 12:6) and the death of four of David's sons
+
+- **Books and records.** 2 Samuel: 2Sam.ho.15; 2Sam.L holds 2Sam.12.1b>L0 (Exod 21:37). Related: r01-189 (the sevenfold repayment of Prov 6:31).
+- **Positions.** The fourfold («אַרְבַּעְתָּיִם») is the law of Exod 21:37. That it was fulfilled in four sons (the child, Amnon, Absalom, Adonijah) is a later Jewish reading (b. Yoma 22b), not the text's own statement: an observation only. The Greek reads sevenfold («ἑπταπλασίονα»).
+- **What would settle it.** A reception study; the text does not say. **Citation needed:** b. Yoma 22b; the Greek reading.
+
+### r01-151. Relations with the Apocrypha recorded in these books: Sirach, Wisdom, Tobit
+
+- **Books and records.** 2 Samuel: 2Sam.ho.16 (Sir 2:18 retells 2 Sam 24:14; apocrypha-pseudepigrapha branch, site/data/text/Sir.js 2.18). Proverbs: H-Prov-06 (relations recorded from the Sirach end in Pass 2: Sir 1:4, 9; 2:5; 4:21; 8:18; 10:27; 15:3; 21:10; 26:2; running log point 5). Ecclesiastes: H-Eccl-14 (Wis 2:1-9 as an answer to a reading of Ecclesiastes; Sir 18:6 beside Eccl 3:14). Amos: H-Amos-12 (Tob 2:6 quotes Amos 8:10 by name; Tob.js 2.6, Swete text). Related and entered apart: r01-242 (Tobit 14:4 and the name of Nahum); r01-171 (Gilgamesh).
+- **Positions.** All four analysts hold that these are not links of Scripture, under the Pass 3 instructions: the Apocrypha are consulted as writings of the same cultures and periods, and their retellings are outside readings. What each shows: Sir 2:18 «ἐμπεσούμεθα εἰς χεῖρας Κυρίου καὶ οὐκ εἰς χεῖρας ἀνθρώπων» is evidence of reception and usage of 2 Sam 24:14; Sir 1:9 (the Lord himself created wisdom) shows how LXX Prov 8:22 «κύριος ἔκτισέν με» was read in the second century BC; Wis 2:1-9 shows that Ecclesiastes' language (portion, shadow, no remembrance; «ὅτι αὕτη ἡ μερὶς ἡμῶν», 2:9) could be read as a counsel of godless pleasure, while Ecclesiastes binds enjoyment to God's gift and judgement (2:24-26; 11:9); Tob 2:6 «καὶ ἐμνήσθην τῆς προφητείας Ἀμώς» is an early witness that Amos 8:10 was read as prophecy fulfilled in the exile.
+- **What would settle it.** A council decision on how the Pass 2 relations from the Sirach end are retyped or removed (Proverbs); otherwise nothing beyond recording them for the word studies and as outside readings, and the later study of the Apocrypha as the instructions set out.
+- **Changes requested.** The Pass 2 relations recorded from the Sirach end to Proverbs to be retyped or removed (H-Prov-06); these are held on the apocrypha-pseudepigrapha branch, to which no agent of this pass writes.
