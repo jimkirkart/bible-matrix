@@ -30,3 +30,4 @@ Earlier notes read after my own step 1 notes were written: `pass2/work/notes.md`
 
 12. **Distinction: the reading of Hebrews 4:8.** The authorship audit corrected "an incomplete rest pointing beyond itself" to "as not having given the rest of which God later spoke (Heb 4:8-9)". I agree, and record in readings.jsonl what the first hearers of Joshua could understand (a real rest, given, and conditional on faithfulness: 21:44; 23:1, 15-16) apart from what Hebrews discloses.
 - 2026-12-29 step 7: corrections.jsonl (18), handed-on.jsonl (17).
+- 2026-12-29 step 8: concepts.jsonl (28). Closing prayer recorded in the notes. Book complete for Pass 3.
