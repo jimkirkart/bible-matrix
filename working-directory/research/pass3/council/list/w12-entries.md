@@ -587,8 +587,8 @@ How to read an entry:
 2. **Description**: Satan tests Jesus in the wilderness, Pharisees and others test him with questions and the demand for a sign, and the disciples are to pray that they not enter into testing (Mark 1:13; 8:11; 10:2; 12:15; 14:38).
 3. **Original terms**: πειράζω (peirazō, "test, tempt"); πειρασμός (peirasmos, "testing"); πειραζόμενος ὑπὸ τοῦ σατανᾶ (peirazomenos hypo tou satana, "tested by Satan", 1:13).
 4. **Includes and excludes**: Includes the five uses. Excludes God's testing of Israel (Deut 13:4), which is linked but distinct.
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: Mark.
 8. **Merged records**: Mark.P3.concept.testing (g11 g11.081).
 9. **Open disagreements**:
@@ -598,10 +598,10 @@ How to read an entry:
 
 1. **Name**: The death of the Son on the cross.
 2. **Description**: Jesus is crucified as King of the Jews, mocked, cries to God in the words of Ps 22, breathes his last, and the curtain is torn as the centurion confesses him, and he is truly dead and buried (Mark 15:24-46).
-3. **Original terms**: σταυρόω (stauroō, "crucify"); σταυρός (stauros, "cross"); ἐξέπνευσεν (exepneusen, "he breathed his last", 15:37); Ελωι ελωι λεμα σαβαχθανι (Elōi elōi lema sabachthani, "My God, my God, why have you forsaken me", 15:34).
-4. **Includes and excludes**: Includes the crucifixion between robbers, the mockery, the darkness, the cry, the death, the torn curtain, the confession, and the burial. Excludes a death he could not escape: he refuses to save himself and accepts the Father's cup.
-5. **Belongs to**: none recorded.
-6. **Contains**: U0865 The Lamb of God and the Passover (g11 entry g11.082: g11.083, recorded by g11); U0846 The lifting up of the Son of Man (g11 entry g11.082: g11.022, recorded by g11, written under g11.021). The Mark analyst names "the cross" as contained, without a record of its own.
+3. **Original terms**: σταυρόω (stauroō, "crucify"); σταυρός (stauros, "cross"); ἐξέπνευσεν (exepneusen, "he breathed his last", 15:37); Ἐλωῒ ἐλωῒ λεμὰ σαβαχθάνι (Elōi elōi lema sabachthani, "My God, my God, why hast thou forsaken me", 15:34).
+4. **Includes and excludes**: Includes the crucifixion between robbers, the mockery, the darkness, the cry, the death, the torn curtain, the confession, and the burial. Excludes a death he could not escape: he refuses to save himself and accepts the Father's cup. The Mark analyst names "the cross" as contained, without a record of its own (g11.082).
+5. **Belongs to**: U0560 The sufferings of the Christ and the glory after them [one member: g11.082].
+6. **Contains**: U0865 The Lamb of God and the Passover [recorded: g11.082; g11.083]; U0846 The lifting up of the Son of Man: the cross as exaltation [recorded: g11.082; g11.022].
 7. **Books**: Mark.
 8. **Merged records**: Mark.P3.concept.death-of-jesus (g11 g11.082).
 9. **Open disagreements**:
@@ -609,111 +609,113 @@ How to read an entry:
    - (b) From g11 g11.082: g11 places the John records of the lifting up (U0846) and of the Lamb (U0865) beneath this unit; the John analyst places the lifting up under glory (U0845) and the Lamb under no broader concept.
    - (c) With U0560 The sufferings of the Christ and the glory after them (g07.E70). g11 judged its entry narrower: the Christ had to suffer and enter his glory (Luke 24:26 ἔδει παθεῖν τὸν χριστόν), including the passion account (Luke 22-23) and his people's share, and the crucifixion, cry, death, torn curtain and burial (Mark 15:24-46) lie inside it; g11 noted that g07 may judge the death itself to be no separate concept in Luke. g07 recorded no judgement of the pair.
 
-### U0865. The Lamb of God and the Passover
+### U0865. The Lamb of God (ὁ ἀμνὸς τοῦ θεοῦ) and the Passover: Jesus' death as the Passover lamb's
 
 1. **Name**: The Lamb of God (ὁ ἀμνὸς τοῦ θεοῦ) and the Passover: Jesus' death as the Passover lamb's.
 2. **Description**: Jesus is named the Lamb of God who takes away the sin of the world, dies on the day of Preparation of the Passover, and his bones are not broken, as the Scripture says (John 1:29; 18:28; 19:14, 36).
 3. **Original terms**: ὁ ἀμνὸς τοῦ θεοῦ (ho amnos tou theou, "the Lamb of God"); ὁ αἴρων τὴν ἁμαρτίαν τοῦ κόσμου (ho airōn tēn hamartian tou kosmou, "who takes away the sin of the world", 1:29); τὸ πάσχα (to pascha, "the Passover"); παρασκευὴ τοῦ πάσχα (paraskeuē tou pascha, "the day of Preparation of the Passover", 19:14); ὀστοῦν οὐ συντριβήσεται (osteon ou syntribēsetai, "a bone will not be broken", 19:36).
 4. **Includes and excludes**: Includes the naming, the three Passovers of the book, the death on the day of Preparation, the unbroken bones (Exod 12:46; Num 9:12; Ps 34:21), and the hyssop (an observation). Excludes a full theory of atonement, which the text does not state, and the identification with Isa 53:7 or Gen 22:8 (observations).
-5. **Belongs to**: U0864 The death of the Son on the cross (g11 entry g11.083: g11.082, recorded by g11 because John 19:36 ἐγένετο γὰρ ταῦτα ... Ὀστοῦν οὐ συντριβήσεται αὐτοῦ is said of his body after his death on the cross).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0864 The death of the Son on the cross [recorded: g11.083; g11.082].
+6. **Contains**: None.
 7. **Books**: John.
 8. **Merged records**: John.P3.concept.33 (g11 g11.083).
 9. **Open disagreements**:
    - (a) From g11 g11.083: the day of the crucifixion relative to the Passover, and the hour, against Mark 14:12 and 15:25, are handed on (John H-08), recorded and not harmonised.
    - (b) From g11 g11.082: the John analyst places this record under no broader concept; the placement under U0864 is g11's.
    - (c) With U0706 Christ our Passover; the old leaven cleaned out (g09 5.2). g11 judged them related but distinct: both read Christ's death as Passover (1 Cor 5:7 τὸ πάσχα ἡμῶν ἐτύθη Χριστός; John 19:14, 36; Exod 12:46), but g09's concept is about the church's unleavened life; g11 noted that it could be judged the same idea on the Passover reading. g09 judged them the same idea: both take Jesus' death as the Passover sacrifice of Exod 12 (1 Cor 5:7; John 19:36, 14); g09 noted that its entry joins to it the cleaning out of the old leaven and the keeping of the feast (1 Cor 5:7-8), and this unit "the Lamb of God who takes away the sin of the world" (John 1:29), so that the overlap is the Passover lamb.
-   - (d) This unit lies near U0913 The slain Lamb who conquers (g12.E53, Revelation's ἀρνίον); no member judged the pair in the joint stage, and the words differ (ἀμνός, ἀρνίον).
+   - (d) With U0913 The slain Lamb who conquers (g12.E53, Revelation's ἀρνίον). g11 and g12 both judged g11.083 and g12.E53 related but distinct; the words differ (ἀμνός, ἀρνίον). g11: both name Jesus a lamb in his death (John 1:29; Rev 5:6, 9), but Revelation's Lamb reigns and conquers, which John's does not say, and Revelation never links its Lamb to the Passover day or the bones; g11 called it a strong candidate for the same idea. g12: Christ is named the lamb who dies for the sin or the redemption of men at both ends, but the words differ, the Revelation analyst chooses no background (Rev.P3.H18), and Revelation's Lamb conquers and shares the throne.
 
-### U0866. The abomination of desolation and the great tribulation
+### U0866. The abomination of desolation (τὸ βδέλυγμα τῆς ἐρημώσεως) and the great tribulation
 
 1. **Name**: The abomination of desolation (τὸ βδέλυγμα τῆς ἐρημώσεως) and the great tribulation.
 2. **Description**: When the disciples see the abomination of desolation standing where he ought not, those in Judea must flee, for there will be tribulation such as has not been from the beginning of creation, which the Lord shortens for the elect (Mark 13:14-20).
-3. **Original terms**: τὸ βδέλυγμα τῆς ἐρημώσεως (to bdelygma tēs erēmōseōs, "the abomination of desolation"); θλῖψις οἵα οὐ γέγονεν (thlipsis hoia ou gegonen, "tribulation such as has not been", 13:19); ὁ ἀναγινώσκων νοείτω (ho anaginōskōn noeitō, "let the reader understand", 13:14).
+3. **Original terms**: τὸ βδέλυγμα τῆς ἐρημώσεως (to bdelygma tēs erēmōseōs, "the abomination of desolation"); θλῖψις οἵα οὐ γέγονεν (thlipsis hoia ou gegonen, "tribulation such as has not been", 13:19); ὁ ἀναγινώσκων νοείτω (ho anaginōskōn noeitō, "let the one reading understand", 13:14).
 4. **Includes and excludes**: Includes the sign, the flight, the unequalled tribulation, its shortening for the elect, and the narrator's call to the reader (with Dan 9:27; 11:31; 12:1, 11). Excludes the wars, earthquakes and famines, which are only the beginning (Mark 13:7-8), and the coming of the Son of Man, which follows "after that tribulation" (13:24).
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: Mark.
 8. **Merged records**: Mark.P3.concept.tribulation (g11 g11.084).
 9. **Open disagreements**:
    - (a) From g11 g11.084: its timing is handed on (Mark.P3.H-04).
 
-### U0867. The bridegroom taken away
+### U0867. The bridegroom (ὁ νυμφίος) taken away
 
 1. **Name**: The bridegroom (ὁ νυμφίος) taken away.
 2. **Description**: Jesus is the bridegroom: while he is with them the disciples do not fast, and when he is taken away they will fast (Mark 2:19-20).
 3. **Original terms**: ὁ νυμφίος (ho nymphios, "the bridegroom"); ὅταν ἀπαρθῇ ἀπ’ αὐτῶν ὁ νυμφίος (hotan aparthē ap’ autōn ho nymphios, "when the bridegroom is taken away from them", 2:20).
 4. **Includes and excludes**: Includes the saying, the first veiled word of his death. Excludes a teaching about weddings.
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: Mark.
 8. **Merged records**: Mark.P3.concept.bridegroom (g11 g11.085).
 9. **Open disagreements**:
    - (a) From g11 g11.085: John 3:29 has the bridegroom in the Baptist's saying, not compiled as a John concept; whether it belongs here was left to the joint merge.
-### U0868. Jesus the servant (παῖς) of God
+### U0868. Jesus the servant (ὁ παῖς) of God
 
 1. **Name**: Jesus the servant (ὁ παῖς) of God.
 2. **Description**: God glorified his servant Jesus, whom they denied and killed, raised him up and sent him first to bless Israel, anointed him, and does signs through his name, and the servant led as a sheep to slaughter in Isaiah is Jesus (Acts 3:13, 26; 4:27, 30; 8:32-35).
-3. **Original terms**: ὁ παῖς αὐτοῦ Ἰησοῦς (ho pais autou Iēsous, "his servant Jesus", 3:13); ὁ ἅγιος παῖς σου Ἰησοῦς (ho hagios pais sou Iēsous, "your holy servant Jesus", 4:27, 30); ὡς πρόβατον ἐπὶ σφαγὴν ἤχθη (hōs probaton epi sphagēn ēchthē, "as a sheep he was led to slaughter", 8:32).
+3. **Original terms**: ὁ παῖς αὐτοῦ Ἰησοῦς (ho pais autou Iēsous, "his servant Jesus", 3:13); ὁ ἅγιος παῖς σου Ἰησοῦς (ho hagios pais sou Iēsous, "thy holy servant Jesus", 4:27, 30); ὡς πρόβατον ἐπὶ σφαγὴν ἤχθη (hōs probaton epi sphagēn ēchthē, "as a sheep he was led to slaughter", 8:32).
 4. **Includes and excludes**: Includes the title in the early chapters, from the Greek of Isa 52:13, and Philip's answer to the eunuch from Isa 53:7-8; the witnesses given the servant's task (Acts 13:47; 26:16-18). Excludes παῖς of a child or slave (20:12), and David as God's servant (4:25) except as the one in whose mouth the Spirit spoke.
-5. **Belongs to**: U0590 Christ exalted over the powers (g11 entry g11.087: g11.086 Jesus at the right hand of God, by the Acts analyst's record).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0590 Christ exalted over the powers; the spirits in prison [recorded: g11.087; g11.086]; U0365 The servant of YHWH [disputed: g04.40 with g11.087].
+6. **Contains**: None.
 7. **Books**: Acts.
 8. **Merged records**: Acts.P3.concept.15 (g11 g11.087).
 9. **Open disagreements**:
    - (a) From g11 g11.087: the Greek of Isa 52:13 (ὑψωθήσεται καὶ δοξασθήσεται) is also taken up in John 12:32 (U0845, U0846); Isa 53 behind Mark 10:45 is an observation only (Mark.P3.H-06). Whether these belong to one concept of the servant is for the concept study.
    - (b) With U0787 The servant of the Lord who bears weakness and brings justice to the nations (g10 E38). g11 judged them the same idea: Jesus named God's παῖς as the servant of Isaiah (Matt 12:18 ὁ παῖς μου, Isa 42:1; Matt 8:17, Isa 53:4; Acts 3:13 from Isa 52:13; 4:27; 8:32-35, Isa 53:7); g11 noted that the Isaiah passages differ and that g10 may hold Matthew's servant as healer and Acts' as sufferer to be distinct. g10 judged them related but distinct: both name Jesus God's servant, παῖς, from the Isaian servant (Isa 42:1 LXX Ιακωβ ὁ παῖς μου; Isa 52:13 LXX ὁ παῖς μου ... δοξασθήσεται, echoed in Acts 3:13), but this unit joins the servant's anointing and his being sent first to Israel, and E38 the bearing of weakness and justice to the nations; g10 noted that it is the same title for the same person, and the other member may judge one idea.
    - (c) With U0365 The servant of YHWH (g04.40). g11 judged them related but distinct: g04.40 is the servant of YHWH, Israel and the one called from the womb, despised and pierced, exalted (Isa 52:13 יָרוּם וְנִשָּׂא; 53:7), and Acts names Jesus that servant (3:13; 8:32-35); the New Testament entry reads Isaiah's servant as Jesus, while the Isaiah entry includes Israel as servant and is the prophet's concept; g11 noted that it could be judged narrower. g04 judged its entry broader: the servant glorified and led to slaughter (Acts 3:13 from Isa 52:13 Greek; 8:32 from Isa 53:7 כַּשֶּׂה לַטֶּבַח יוּבָל); g04 noted that this unit includes the witnesses given the servant's task (Acts 13:47, from Isa 49:6), which matches the servants within Israel, and that the identification with Jesus is the Acts reading.
+   - (d) With U0587 Christ as example and sin-bearer: the Servant of Isaiah 53 (g07.E103). g07 judged them the same idea: Acts 8:32-35 (Isa 53:7-8, Ὡς πρόβατον ἐπὶ σφαγὴν ἤχθη, told of Jesus) and Acts 3:13 make the servant of Isa 53 Jesus, as 1 Pet 2:22-25 tells the passion in the words of Isa 53:9, 5, 6; g07 noted that 1 Peter does not use παῖς and that g07.E103 holds the example and sin-bearing, which Acts does not state. g11 made no judgement of the pair. Judged by that member only.
 
-### U0869. The name of Jesus
+### U0869. The name of Jesus (τὸ ὄνομα Ἰησοῦ Χριστοῦ)
 
 1. **Name**: The name of Jesus (τὸ ὄνομα Ἰησοῦ Χριστοῦ).
 2. **Description**: The name of Jesus stands for the presence and authority of the exalted Lord: in it men are baptized, healed and saved, in no other name is salvation, the apostles speak and suffer for it, and those who do not belong to him cannot use it (Acts 2:21, 38; 3:6, 16; 4:7-12, 18; 5:41; 16:18; 19:13-17; 22:16).
 3. **Original terms**: τὸ ὄνομα Ἰησοῦ Χριστοῦ (to onoma Iēsou Christou, "the name of Jesus Christ"); ἐν τῷ ὀνόματι (en tō onomati, "in the name"); ἐπὶ τῷ ὀνόματι (epi tō onomati, "on / in the name"); ὑπὲρ τοῦ ὀνόματος (hyper tou onomatos, "for the name", 5:41); ἐπικαλέομαι τὸ ὄνομα (epikaleomai to onoma, "call on the name", 2:21; 22:16).
 4. **Includes and excludes**: Includes baptism, healing and salvation in the name, speaking and suffering for it, calling on it, and its misuse by the sons of Sceva; Joel's "the name of the Lord" (Acts 2:21) answered by the name of Jesus Christ (2:38; 22:16). Excludes the naming of persons and places, and the name of God in the Old Testament citations except where Acts applies "the Lord" of Joel to Jesus.
-5. **Belongs to**: none recorded.
-6. **Contains**: U0650 The Name (τὸ ὄνομα) (agreed); U0561 The testing of faith in trials (g11 entry g11.088: g11.089 Suffering for the name, by the Acts analyst's record); U0742 The way (ἡ ὁδός) of truth and of righteousness (g11 entry g11.088: the Acts analyst places Acts.P3.concept.18, the Way, here "only loosely"; g11 wrote it under g11.058).
+5. **Belongs to**: None.
+6. **Contains**: U0650 The Name (τὸ ὄνομα) [agreed]; U0561 The testing of faith in trials [recorded: g11.088; g11.089].
 7. **Books**: Acts.
 8. **Merged records**: Acts.P3.concept.03 (g11 g11.088).
 9. **Open disagreements**:
    - (a) From g11 g11.088: the council's question "by what authority" (Mark 11:28) and "in what name" (Acts 4:7), set out by g11 under g11.050 (U0574 The authority of Jesus in word and deed).
    - (b) From g11 g11.088: John's believing "in his name" and asking "in my name" (John 1:12; 14:13; 20:31) are within other John records, and Mark 9:38-41 within the Mark records of Satan and the Christ; no other book analyst of g11's set compiled the name as a concept.
-   - (c) Whether the Way (Acts.P3.concept.18) is contained here, as the Acts analyst places it "only loosely", is not settled by the record.
+   - (c) From g11 g11.088 and g11.058: the Acts analyst places Acts.P3.concept.18, the Way, beneath this concept "only loosely"; g11 does not adopt that placement (g11.058, Open disagreements (2)) and merged the Way into g11.058 (U0742 The way (ἡ ὁδός) of truth and of righteousness). No containment of U0742 is recorded here; the Acts analyst's placement is kept as that analyst's view.
 
-### U0870. Remembering and understanding after the glorification
+### U0870. Remembering and understanding after the glorification (ἐμνήσθησαν)
 
 1. **Name**: Remembering and understanding after the glorification (ἐμνήσθησαν).
 2. **Description**: The disciples did not understand at the time, and after Jesus was raised and glorified they remembered what he said and what was written and believed, as he promised and as the Spirit would remind them (John 2:22; 12:16; 13:7; 14:26; 20:9).
 3. **Original terms**: ἐμνήσθησαν (emnēsthēsan, "they remembered", 2:22; 12:16); οὐκ ἔγνωσαν ... τὸ πρῶτον (ouk egnōsan ... to prōton, "they did not understand at first", 12:16); γνώσῃ δὲ μετὰ ταῦτα (gnōsē de meta tauta, "you will understand afterwards", 13:7); ὑπομνήσει (hypomnēsei, "he will remind", 14:26).
 4. **Includes and excludes**: Includes the three notices of later understanding, the promise, and the Spirit's reminding; the book is written from that understanding. Excludes the misunderstanding of opponents, which is not followed by understanding.
-5. **Belongs to**: U0559 What the prophets wrote concerning the Christ, fulfilled (g11 entry g11.092: g11.091 The fulfilment of Scripture, by the John analyst's record).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0559 What the prophets wrote concerning the Christ, fulfilled [recorded: g11.092; g11.091]; U0576 Hidden from them: not understanding, and the opening of eyes and mind [disputed: g11.092 with g07.E89 and g10 E105].
+6. **Contains**: None.
 7. **Books**: John.
 8. **Merged records**: John.P3.concept.32 (g11 g11.092).
 9. **Open disagreements**:
    - (a) From g11 g11.092: whether this unit and U0850 Jesus' word fulfilled as he said (Mark) are one concept or two; the support is given under U0850 (a).
    - (b) With U0576, through its entry g07.E89 Hidden from them: not understanding, and the opening of eyes and mind. g11 judged its entry narrower: Jesus' words were hidden from the disciples (Luke 18:34 ἦν τὸ ῥῆμα τοῦτο κεκρυμμένον ἀπ’ αὐτῶν), resolved when the risen Jesus opens their mind (24:45 διήνοιξεν αὐτῶν τὸν νοῦν τοῦ συνιέναι τὰς γραφάς), and the disciples' later understanding after the resurrection (John 2:22 ἐμνήσθησαν ... καὶ ἐπίστευσαν τῇ γραφῇ; 12:16) lies within it; g11 noted that John's agent is the Spirit reminding (14:26) and Luke's the risen Jesus. g07 judged them the same idea: John 12:16 and 2:22 are the disciples' not understanding until after the resurrection, as Luke 18:34 resolved by 24:8 καὶ ἐμνήσθησαν τῶν ῥημάτων αὐτοῦ and 24:45; g07 noted that its entry also holds Jerusalem's blindness (19:42), which this unit excludes.
+   - (c) With U0576, through its entry g10 E105 Hearing and understanding, against hardening. g11 judged them related but distinct: both concern understanding (Matt 13:11-15; John 12:16), but g10's is the divide between disciples and the hardened. g10 made no judgement of the pair. With (b), this is why the Belongs to field names U0576 as disputed.
 
-### U0871. The word of God grows
+### U0871. The word of God grows (ὁ λόγος τοῦ θεοῦ ηὔξανεν)
 
 1. **Name**: The word of God grows (ὁ λόγος τοῦ θεοῦ ηὔξανεν).
 2. **Description**: The word of God grew and multiplied, and with it the disciples and churches, through persecution and in spite of rulers, until it is spoken in Rome unhindered (Acts 6:7; 8:4; 9:31; 12:24; 16:5; 19:20; 28:31).
 3. **Original terms**: ὁ λόγος τοῦ θεοῦ ηὔξανεν (ho logos tou theou ēuxanen, "the word of God grew", 6:7); ἐπληθύνετο (eplēthyneto, "multiplied"); κατὰ κράτος τοῦ κυρίου ὁ λόγος ηὔξανεν καὶ ἴσχυεν (kata kratos tou kyriou ho logos ēuxanen kai ischyen, "with the might of the Lord the word grew and prevailed", 19:20); ἀκωλύτως (akōlytōs, "unhindered", 28:31).
 4. **Includes and excludes**: Includes the summaries that close the panels of the book and the word as the agent that spreads. Excludes numerical growth told without the word (Acts 2:41; 4:4) except as the same idea in narrative, and the "word" of a man's speech.
-5. **Belongs to**: U0352 The word of YHWH; the word of God (agreed).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0352 The word of YHWH [agreed].
+6. **Contains**: None.
 7. **Books**: Acts.
 8. **Merged records**: Acts.P3.concept.08 (g11 g11.093).
 9. **Open disagreements**:
    - (a) From g11 g11.093: Mark 4:8, the seed, which is the word, growing, is set out by g11 under g11.062 (U0534 Hearing the word of God with understanding and doing it); whether it belongs here is open. The Acts analyst names Gen 1:28 and Exod 1:7 for the pair of verbs, with no link claimed.
-### U0872. The rejected stone made head of the corner
+### U0872. The stone which the builders rejected is become the head of the corner (λίθον ὃν ἀπεδοκίμασαν οἱ οἰκοδομοῦντες, οὗτος ἐγενήθη εἰς κεφαλὴν γωνίας)
 
-1. **Name**: The stone the builders rejected has become the head of the corner (λίθον ὃν ἀπεδοκίμασαν οἱ οἰκοδομοῦντες, οὗτος ἐγενήθη εἰς κεφαλὴν γωνίας).
-2. **Description**: The stone the builders rejected has become the head of the corner, the Lord's doing, as the Son of Man must be rejected by the elders, chief priests and scribes (Mark 8:31; 12:10-11).
-3. **Original terms**: λίθον ὃν ἀπεδοκίμασαν οἱ οἰκοδομοῦντες, οὗτος ἐγενήθη εἰς κεφαλὴν γωνίας (lithon hon apedokimasan hoi oikodomountes, houtos egenēthē eis kephalēn gōnias, "the stone the builders rejected has become the head of the corner", 12:10, from Ps 118:22); ἀποδοκιμάζω (apodokimazō, "reject", 8:31; 12:10).
+1. **Name**: The stone which the builders rejected is become the head of the corner (λίθον ὃν ἀπεδοκίμασαν οἱ οἰκοδομοῦντες, οὗτος ἐγενήθη εἰς κεφαλὴν γωνίας).
+2. **Description**: The stone which the builders rejected is become the head of the corner, the Lord's doing, as the Son of Man must be rejected by the elders, chief priests and scribes (Mark 8:31; 12:10-11).
+3. **Original terms**: λίθον ὃν ἀπεδοκίμασαν οἱ οἰκοδομοῦντες, οὗτος ἐγενήθη εἰς κεφαλὴν γωνίας (lithon hon apedokimasan hoi oikodomountes, houtos egenēthē eis kephalēn gōnias, "the stone which the builders rejected is become the head of the corner", 12:10, from Ps 118:22); ἀποδοκιμάζω (apodokimazō, "reject", 8:31; 12:10).
 4. **Includes and excludes**: Includes the quotation of Ps 118:22-23 that closes the parable of the killed son, joined by ἀποδοκιμάζω to Mark 8:31. Excludes the stones of the temple (13:1-2).
-5. **Belongs to**: U0571 The prophet sent and rejected (g11 entry g11.095: g11.094 The rejected deliverer, recorded by g11 because the Acts record includes the rejected stone made head of the corner, Acts 4:11 οὗτός ἐστιν ὁ λίθος ὁ ἐξουθενηθεὶς ὑφ’ ὑμῶν τῶν οἰκοδόμων, ὁ γενόμενος εἰς κεφαλὴν γωνίας, the same Psalm as Mark 12:10).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0571 The prophet sent and rejected [disputed: g11.095; g11.094; g11.095 with g10 E111]; U0104 The stone the builders rejected [disputed: g11.095 with g07.E73 and g01-105].
+6. **Contains**: None.
 7. **Books**: Mark.
 8. **Merged records**: Mark.P3.concept.rejected-stone (g11 g11.095).
 9. **Open disagreements**:
@@ -721,29 +723,31 @@ How to read an entry:
    - (b) With U0104, through its entry g07.E73 The stone rejected and chosen. g11 judged its entry narrower: g07.E73 is Christ the living stone rejected by men but chosen, the cornerstone and the stone of stumbling, joining Isa 28:16, Ps 118:22 and Isa 8:14 (1 Pet 2:7 λίθος ὃν ἀπεδοκίμασαν οἱ οἰκοδομοῦντες), and Mark's single text lies within g07's three. g07 judged them the same idea: Mark 12:10 // Luke 20:17 and 1 Pet 2:7 cite Ps 118:22 of Christ rejected by men and set by God.
    - (c) With U0104, through its entry g01-105 The stone the builders rejected. g11 judged them related but distinct: g01-105 is the stone the builders rejected set by YHWH in the chief place (Ps 118:22 אֶבֶן מָאֲסוּ הַבּוֹנִים), and Mark reads the same verse of the killed son and of the Son of Man (Mark 12:10); the psalm's idea is the delivered one at the gate, Mark's is Jesus. g01 judged them the same idea: Acts 4:11 and Mark 12:10-11 quote Ps 118:22-23.
    - Views (b) and (c) amount to the question whether this unit is one with U0104, belongs to it, or stands beside it.
+   - (d) With U0571 The prophet sent and rejected, through its entry g10 E111. g11 and g10 both judged g11.095 and g10 E111 related but distinct: both quote Ps 118:22 at the close of the parable of the tenants in the same words (Mark 12:10; Matt 21:42), but E111 is the rejection of the prophets and the son and judgement on the generation, and g11.095 the rejected stone made head of the corner. With (a), this is why the Belongs to field names U0571 as disputed though g11.095 records it.
 
-### U0873. The prophet like Moses
+### U0873. The prophet like Moses (προφήτην ... ὡς ἐμέ)
 
 1. **Name**: The prophet like Moses (προφήτην ... ὡς ἐμέ).
 2. **Description**: Jesus is the prophet Moses foretold, whom all must hear in everything he says, and whoever does not listen is cut off from the people; Moses who said it was himself refused (Acts 3:22-23; 7:37).
-3. **Original terms**: προφήτην ὑμῖν ἀναστήσει κύριος ὁ θεὸς ἐκ τῶν ἀδελφῶν ὑμῶν ὡς ἐμέ (prophētēn hymin anastēsei kyrios ho theos ek tōn adelphōn hymōn hōs eme, "the Lord God will raise up for you a prophet from your brothers like me", 3:22); ἐξολεθρευθήσεται ἐκ τοῦ λαοῦ (exolethreuthēsetai ek tou laou, "will be utterly cut off from the people", 3:23).
+3. **Original terms**: προφήτην ὑμῖν ἀναστήσει κύριος ὁ θεὸς ἐκ τῶν ἀδελφῶν ὑμῶν ὡς ἐμέ (prophētēn hymin anastēsei kyrios ho theos ek tōn adelphōn hymōn hōs eme, "a prophet shall the Lord God raise up unto you of your brethren, like unto me", 3:22); ἐξολεθρευθήσεται ἐκ τοῦ λαοῦ (exolethreuthēsetai ek tou laou, "will be utterly cut off from the people", 3:23).
 4. **Includes and excludes**: Includes Deut 18:15-19 (with Lev 23:29) as fulfilled in Jesus, and Moses as the type, a rejected ruler and redeemer. Excludes prophets in the church (Acts 11:27; 13:1; 21:9-10).
-5. **Belongs to**: U0571 The prophet sent and rejected (g11 entry g11.096: g11.094 The rejected deliverer, by the Acts analyst's record).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0571 The prophet sent and rejected [disputed: g11.096; g11.094; g11.096 with g07.E84].
+6. **Contains**: None.
 7. **Books**: Acts.
 8. **Merged records**: Acts.P3.concept.24 (g11 g11.096).
 9. **Open disagreements**:
    - (a) From g11 g11.096: "hear him" at the transfiguration (Mark 9:7) takes up Deut 18:15 by a link recorded within g11.062 (U0534) and g11.046 (U0565); the Mark analyst compiled no concept of the prophet like Moses.
    - (b) With U0180 The prophet like Moses, and the testing of prophets (g02.E076). g11 judged them related but distinct: g02.E076 is YHWH's promise to raise a prophet like Moses whom Israel must hear (Deut 18:15 נָבִיא ... כָּמֹנִי ... אֵלָיו תִּשְׁמָעוּן), with none like Moses yet arisen (34:10), and Acts claims the fulfilment in Jesus (Acts 3:22-23; 7:37); g11 kept the promise and its New Testament fulfilment as related, and noted that it could be judged narrower. g02 judged them the same idea: Acts 3:22 quotes Deut 18:15, and this unit is the prophet like Moses whom all must hear; g02 noted that the naming of Jesus as that prophet is later disclosure, and that g02's entry also holds the tests of prophets (Deut 13; 18:20-22), which this unit does not.
+   - (c) With U0571 The prophet sent and rejected, through its entry g07.E84. g11 judged them related but distinct: Jesus is a prophet in both (Luke 7:16; 24:19; Acts 3:22), but g07's concept is the rejection of the prophets, and Luke does not cite Deut 18 there. g07 made no judgement of the pair. This is why the Belongs to field names U0571 as disputed though g11.096 records it.
 
-### U0874. The Creator who does not dwell in houses made with hands
+### U0874. The Creator (ὁ ποιήσας τὸν οὐρανὸν καὶ τὴν γῆν) who does not dwell in houses made with hands
 
 1. **Name**: The Creator (ὁ ποιήσας τὸν οὐρανὸν καὶ τὴν γῆν) who does not dwell in houses made with hands.
 2. **Description**: God made heaven, earth, the sea and all in them, gives life and breath and all things to all, needs nothing from man, is not far from anyone, and does not dwell in temples made with hands or resemble images, so that men are to turn from vain things to the living God (Acts 4:24; 7:48-50; 14:15-17; 17:24-29; 19:26).
 3. **Original terms**: ὁ ποιήσας τὸν οὐρανὸν καὶ τὴν γῆν (ho poiēsas ton ouranon kai tēn gēn, "who made heaven and earth", 4:24); χειροποίητος (cheiropoiētos, "made with hands", 7:48; 17:24); οὐ ... κατοικεῖ (ou ... katoikei, "does not dwell"); διδοὺς πᾶσι ζωὴν καὶ πνοήν (didous pasi zōēn kai pnoēn, "giving to all life and breath", 17:25); ἐπιστρέφειν ἐπὶ θεὸν ζῶντα (epistrephein epi theon zōnta, "to turn to the living God", 14:15); τὸ θεῖον (to theion, "the divine", 17:29).
 4. **Includes and excludes**: Includes the church's prayer to the Creator (Ps 146:6), Stephen's citation of Isa 66:1-2, the calf as the works of their hands, the speeches to Gentiles that begin from creation, and Demetrius's statement of Paul's teaching. Excludes the temple as a place of prayer in which the apostles and Paul worship, which the book does not condemn, and the rule over the nations allotted to the sons of God (an outside reading of Deut 32:8, recorded in the Acts links note).
-5. **Belongs to**: none recorded.
-6. **Contains**: U0875 Men taken for gods, and the glory that belongs to God alone (g11 entry g11.097: g11.098, by the Acts analyst's record); U0876 Answer from the creation (g11 entry g11.097: g11.099, recorded by g11).
+5. **Belongs to**: None.
+6. **Contains**: U0875 Men taken for gods, and the glory that belongs to God alone [recorded: g11.097; g11.098]; U0876 Answer from the creation [recorded: g11.097; g11.099].
 7. **Books**: Acts.
 8. **Merged records**: Acts.P3.concept.13 (g11 g11.097).
 9. **Open disagreements**:
@@ -754,21 +758,22 @@ How to read an entry:
 
 1. **Name**: Men taken for gods, and the glory that belongs to God alone.
 2. **Description**: Peter, Paul and Barnabas refuse the worship offered them as men, while Herod accepts "the voice of a god and not of a man" and is struck because he did not give God the glory (Acts 10:25-26; 12:22-23; 14:11-15; 28:6).
-3. **Original terms**: θεοῦ φωνὴ καὶ οὐκ ἀνθρώπου (theou phōnē kai ouk anthrōpou, "the voice of a god and not of a man", 12:22); οὐκ ἔδωκεν τὴν δόξαν τῷ θεῷ (ouk edōken tēn doxan tō theō, "he did not give the glory to God", 12:23); καὶ ἐγὼ αὐτὸς ἄνθρωπός εἰμι (kai egō autos anthrōpos eimi, "I too am a man", 10:26); οἱ θεοὶ ὁμοιωθέντες ἀνθρώποις (hoi theoi homoiōthentes anthrōpois, "the gods in the likeness of men", 14:11).
+3. **Original terms**: θεοῦ φωνὴ καὶ οὐκ ἀνθρώπου (theou phōnē kai ouk anthrōpou, "the voice of a god and not of a man", 12:22); οὐκ ἔδωκεν τὴν δόξαν τῷ θεῷ (ouk edōken tēn doxan tō theō, "he did not give the glory to God", 12:23); καὶ ἐγὼ αὐτὸς ἄνθρωπός εἰμι (kai egō autos anthrōpos eimi, "I myself also am a man", 10:26); οἱ θεοὶ ὁμοιωθέντες ἀνθρώποις (hoi theoi homoiōthentes anthrōpois, "the gods in the likeness of men", 14:11).
 4. **Includes and excludes**: Includes the worship offered and refused, Herod's death (with the Greek of Ezek 28:2), and the Maltese saying that Paul is a god. Excludes the worship of idols (U0874) except where the two meet at Lystra.
-5. **Belongs to**: U0874 The Creator who does not dwell in houses made with hands (g11 entry g11.098: g11.097, by the Acts analyst's record).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0874 The Creator who does not dwell in houses made with hands [recorded: g11.098; g11.097].
+6. **Contains**: None.
 7. **Books**: Acts.
 8. **Merged records**: Acts.P3.concept.31 (g11 g11.098).
-9. **Open disagreements**: None recorded, in the first-stage entry or in the joint stage.
-### U0876. Answer from the creation
+9. **Open disagreements**:
+   - (a) With U0434 Man and not God: the pride that claims divinity (G05-079). g05 judged them the same idea: Ezek 28:2, 9 אָדָם וְלֹא־אֵל, the man who claims to be a god and is slain, and Acts 12:22-23 Θεοῦ φωνὴ καὶ οὐκ ἀνθρώπου ... ἀνθ’ ὧν οὐκ ἔδωκεν τὴν δόξαν τῷ θεῷ, which this unit holds with the Greek of Ezek 28:2: a ruler who takes the place of God and is struck; g05 noted that this unit also holds apostles who refuse worship (Acts 14:11-15), so that the council may judge G05-079 one with the Herod strand only. g11 made no judgement of the pair. Judged by that member only.
+### U0876. Answer from the creation: instruction grounded in what God made
 
 1. **Name**: Answer from the creation: instruction grounded in what God made.
-2. **Description**: 1 Timothy answers a teaching or a desire from what God made: the order of the first man and woman, the goodness of every creature received with thanksgiving against bans on marriage and foods, the bare birth and death of every man, and God who gives life to all things and provides all things richly for enjoyment (1 Tim 2:13-14; 4:3-5; 6:7, 13, 17).
-3. **Original terms**: ἔπλασεν / ἐπλάσθη (eplasen / eplasthē, "formed / was formed", 2:13); κτίζω (ktizō, "create", 4:3); κτίσμα θεοῦ (ktisma theou, "creature of God", 4:4); ὁ ζῳογονῶν τὰ πάντα (ho zōogonōn ta panta, "who gives life to all things", 6:13); οὐδὲν εἰσηνέγκαμεν εἰς τὸν κόσμον (ouden eisēnenkamen eis ton kosmon, "we brought nothing into the world", 6:7); παρέχοντι ἡμῖν πάντα πλουσίως εἰς ἀπόλαυσιν (parechonti hēmin panta plousiōs eis apolausin, "who richly provides us with all things for enjoyment", 6:17).
+2. **Description**: 1 Timothy answers a teaching or a desire from what God made: the order of the first man and woman, the goodness of every creature received with thanksgiving against bans on marriage and foods, the bare birth and death of every man, and God who makes all things live and gives all things richly to enjoy (1 Tim 2:13-14; 4:3-5; 6:7, 13, 17).
+3. **Original terms**: ἔπλασεν / ἐπλάσθη (eplasen / eplasthē, "formed / was formed", 2:13); κτίζω (ktizō, "create", 4:3); κτίσμα θεοῦ (ktisma theou, "creature of God", 4:4); ὁ ζῳογονῶν τὰ πάντα (ho zōogonōn ta panta, "who quickeneth all things", 6:13); οὐδὲν γὰρ εἰσηνέγκαμεν εἰς τὸν κόσμον (ouden gar eisēnenkamen eis ton kosmon, "for we brought nothing into this world", 6:7); παρέχοντι ἡμῖν πάντα πλουσίως εἰς ἀπόλαυσιν (parechonti hēmin panta plousiōs eis apolausin, "who giveth us richly all things to enjoy", 6:17).
 4. **Includes and excludes**: Includes the four answers: from Gen 1-3, from birth and death (with Job 1:21; Greek Eccl 5:14), and from God the giver. Excludes creation as a subject of speculation (the myths and genealogies of 1 Tim 1:4).
-5. **Belongs to**: U0874 The Creator who does not dwell in houses made with hands (g11 entry g11.099: g11.097, recorded by g11 from τοῦ θεοῦ τοῦ ζῳογονοῦντος τὰ πάντα, 1 Tim 6:13, with αὐτὸς διδοὺς πᾶσι ζωὴν καὶ πνοὴν καὶ τὰ πάντα, Acts 17:25; and βρωμάτων ἃ ὁ θεὸς ἔκτισεν, 1 Tim 4:3, with the God who fills hearts with food, ἐμπιπλῶν τροφῆς, Acts 14:17).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0874 The Creator who does not dwell in houses made with hands [recorded: g11.099; g11.097].
+6. **Contains**: None.
 7. **Books**: 1 Timothy.
 8. **Merged records**: 1Tim.con.19 (g11 g11.099).
 9. **Open disagreements**:
@@ -781,49 +786,49 @@ How to read an entry:
 2. **Description**: The witnesses speak openly and unafraid before rulers and crowds, as they ask God in prayer and as the Spirit fills them, and the book ends with Paul speaking with all boldness, unhindered (Acts 4:13, 29, 31; 9:27; 13:46; 14:3; 19:8; 26:26; 28:31).
 3. **Original terms**: παρρησία (parrēsia, "boldness, openness"); παρρησιάζομαι (parrēsiazomai, "speak boldly"); μετὰ παρρησίας λαλεῖν τὸν λόγον (meta parrēsias lalein ton logon, "speak the word with boldness", 4:29, 31).
 4. **Includes and excludes**: Includes the boldness asked for and given, the sign by which the council knows they had been with Jesus, and the last note of the book. Excludes boldness as a natural trait and the speech of opponents.
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: Acts.
 8. **Merged records**: Acts.P3.concept.14 (g11 g11.100).
 9. **Open disagreements**:
    - (a) From g11 g11.100: 1 Tim 3:13, "great boldness in the faith" (within U0647 through g11.014), uses the same noun; not merged.
 
-### U0878. The innocence of the accused witnesses before the rulers
+### U0878. Nothing deserving death or chains (Οὐδὲν θανάτου ἢ δεσμῶν ἄξιον, Acts 26:31): the innocence of the accused witnesses before the rulers
 
-1. **Name**: Nothing deserving death or chains (οὐδὲν ἄξιον θανάτου ἢ δεσμῶν): the innocence of the accused witnesses before the rulers.
+1. **Name**: Nothing deserving death or chains (Οὐδὲν θανάτου ἢ δεσμῶν ἄξιον, Acts 26:31): the innocence of the accused witnesses before the rulers.
 2. **Description**: Roman, Herodian and civic authorities find in turn that the witnesses have done nothing deserving death or chains, so that the charges are not proved and the dispute is one of Jewish law and the resurrection (Acts 16:37; 18:15; 19:37; 23:29; 25:25; 26:31-32; 28:18).
-3. **Original terms**: οὐδὲν ἄξιον θανάτου ἢ δεσμῶν (ouden axion thanatou ē desmōn, "nothing deserving death or chains", 23:29; 26:31); ἀπολελύσθαι ἐδύνατο (apolelysthai edynato, "he could have been released", 26:32); οὔτε ἱεροσύλους οὔτε βλασφημοῦντας (oute hierosylous oute blasphēmountas, "neither temple-robbers nor blasphemers", 19:37).
+3. **Original terms**: Οὐδὲν θανάτου ἢ δεσμῶν ἄξιον (ouden thanatou ē desmōn axion, "nothing deserving death or chains", 26:31); μηδὲν δὲ ἄξιον θανάτου ἢ δεσμῶν (mēden de axion thanatou ē desmōn, "nothing deserving death or chains", 23:29); ἀπολελύσθαι ἐδύνατο (apolelysthai edynato, "he could have been released", 26:32); οὔτε ἱεροσύλους οὔτε βλασφημοῦντας (oute hierosylous oute blasphēmountas, "neither temple-robbers nor blasphemers", 19:37).
 4. **Includes and excludes**: Includes the repeated verdicts, the unproved charges, and the dispute stated as one of law and resurrection. Excludes a claim that the authorities are just in themselves (Acts 24:26-27; 25:9).
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: Acts.
 8. **Merged records**: Acts.P3.concept.17 (g11 g11.101).
 9. **Open disagreements**:
    - (a) From g11 g11.101: the 1 Timothy concept of being above reproach before outsiders (U0585 Good conduct among the Gentiles, through g11.113) lies near this; the records speak of different things (verdicts of rulers; conduct that gives no ground of reproach). Not merged.
    - (b) From g11 g11.101: Pilate's "I find no crime in him" (John 18:38; 19:4, 6) is not compiled as a John concept; whether it belongs here was left to the joint merge.
 
-### U0879. Obeying God rather than men
+### U0879. We ought to obey God rather than men (Πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις)
 
-1. **Name**: We must obey God rather than men (Πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις).
+1. **Name**: We ought to obey God rather than men (Πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις).
 2. **Description**: The witnesses refuse the council's order to keep silent because God commands them to speak, Gamaliel warns against fighting God, Peter could not hinder God, and Paul was not disobedient to the heavenly vision while honouring the ruler of the people (Acts 4:19; 5:29, 39; 11:17; 23:5; 26:19).
-3. **Original terms**: Πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις (peitharchein dei theō mallon ē anthrōpois, "we must obey God rather than men", 5:29); θεομάχοι (theomachoi, "fighters against God", 5:39); τίς ἤμην δυνατὸς κωλῦσαι τὸν θεόν (tis ēmēn dynatos kōlysai ton theon, "who was I to hinder God", 11:17); οὐκ ἐγενόμην ἀπειθής (ouk egenomēn apeithēs, "I was not disobedient", 26:19).
+3. **Original terms**: Πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις (peitharchein dei theō mallon ē anthrōpois, "we ought to obey God rather than men", 5:29); θεομάχοι (theomachoi, "fighters against God", 5:39); τίς ἤμην δυνατὸς κωλῦσαι τὸν θεόν (tis ēmēn dynatos kōlysai ton theon, "who was I to hinder God", 11:17); οὐκ ἐγενόμην ἀπειθής (ouk egenomēn apeithēs, "I was not disobedient", 26:19).
 4. **Includes and excludes**: Includes the question to the council and the answer, Gamaliel's principle, the Gentile question settled by the same reasoning, and Paul's obedience to the vision. Excludes disobedience to authority in general, and the book's respect for rulers (Acts 23:5).
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: Acts.
 8. **Merged records**: Acts.P3.concept.19 (g11 g11.102).
 9. **Open disagreements**:
    - (a) From g11 g11.102: the contrast "from God or from men" also stands in Mark (ἐξ οὐρανοῦ ἦν ἢ ἐξ ἀνθρώπων, Mark 11:30; the things of God and of men, 8:33; the commandment of God and the tradition of men, 7:8), within U0574 (g11.050), U0855 (g11.063) and U0592 (g11.067). Whether these speak of one idea is open; g11 did not merge them.
-   - (b) With U0391 Faithfulness under foreign rule (g04.69). g11 judged them related but distinct: the shape is shared, refusal of a ruler's command for God's sake with loyalty otherwise (Dan 3:18 לֵאלָהָךְ לָא אִיתַנָא פָלְחִין; 6:11; Acts 5:29; 23:5), but Daniel's concept is faithfulness under foreign rule in worship and Acts' is the command to speak; g11 noted that it could be judged the same idea. g04 judged them the same idea: in both God's servants refuse a ruler's command that would set them against God while honouring the rulers in all else (Dan 3:18; 6:11; Acts 5:29; 4:19); g04 noted that Daniel's refusals concern worship, food and prayer under foreign kings, and Acts the command to keep silent from the Jewish council.
+   - (b) With U0391 Faithfulness under foreign rule (g04.69). g11 judged them related but distinct: the shape is shared, refusal of a ruler's command for God's sake with loyalty otherwise (Dan 3:18 לאלהיך לָא־איתינא פָלְחִין; 6:11; Acts 5:29; 23:5), but Daniel's concept is faithfulness under foreign rule in worship and Acts' is the command to speak; g11 noted that it could be judged the same idea. g04 judged them the same idea: in both God's servants refuse a ruler's command that would set them against God while honouring the rulers in all else (Dan 3:18; 6:11; Acts 5:29; 4:19); g04 noted that Daniel's refusals concern worship, food and prayer under foreign kings, and Acts the command to keep silent from the Jewish council.
 
-### U0880. Having all things in common
+### U0880. Having all things in common (εἶχον ἅπαντα κοινά): no one in need among them
 
 1. **Name**: Having all things in common (εἶχον ἅπαντα κοινά): no one in need among them.
-2. **Description**: The believers shared their goods freely as any had need, with one heart and soul, so that no one among them was in need, and Ananias's lie violated it before God (Acts 2:44-45; 4:32-37; 5:1-11; 11:29; 20:35).
-3. **Original terms**: εἶχον ἅπαντα κοινά (eichon hapanta koina, "they had all things in common", 2:44); οὐδὲ ἐνδεής τις ἦν ἐν αὐτοῖς (oude endeēs tis ēn en autois, "there was not anyone in need among them", 4:34); καρδία καὶ ψυχὴ μία (kardia kai psychē mia, "one heart and soul", 4:32).
+2. **Description**: The believers shared their goods freely as any had need, of one heart and of one soul, so that no one among them was in need, and Ananias's lie violated it before God (Acts 2:44-45; 4:32-37; 5:1-11; 11:29; 20:35).
+3. **Original terms**: εἶχον ἅπαντα κοινά (eichon hapanta koina, "they had all things in common", 2:44); οὐδὲ γὰρ ἐνδεής τις ἦν ἐν αὐτοῖς (oude gar endeēs tis ēn en autois, "for there was not anyone in need among them", 4:34); καρδία καὶ ψυχὴ μία (kardia kai psychē mia, "of one heart and of one soul", 4:32).
 4. **Includes and excludes**: Includes the two summaries (Acts 4:34 taking up the Greek of Deut 15:4), Barnabas, Ananias and Sapphira, the relief sent to Judea, and Paul's working and giving. Excludes a rule abolishing property (5:4).
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: Acts.
 8. **Merged records**: Acts.P3.concept.26 (g11 g11.103).
 9. **Open disagreements**: None recorded, in the first-stage entry or in the joint stage.
@@ -833,8 +838,8 @@ How to read an entry:
 2. **Description**: The believers break bread together, named with the apostles' teaching, the fellowship and the prayers, in houses and on the first day of the week (Acts 2:42, 46; 20:7, 11).
 3. **Original terms**: ἡ κλάσις τοῦ ἄρτου (hē klasis tou artou, "the breaking of the bread", 2:42); κλάσαι ἄρτον (klasai arton, "to break bread", 20:7); κλάσας (klasas, "having broken", 20:11).
 4. **Includes and excludes**: Includes the four uses. Excludes the meal on the ship (Acts 27:35) as the same act: the text shares the wording and gives another purpose (27:34).
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: Acts.
 8. **Merged records**: Acts.P3.concept.27 (g11 g11.104).
 9. **Open disagreements**:
@@ -842,19 +847,21 @@ How to read an entry:
    - (b) From g11 g11.104: whether the ship meal is the Lord's Supper is handed on; the record cites the matter as Acts.P3.H-21, but in the book's handed-on file it is Acts.P3.H-22 (H-21 concerns Acts 2:17). g11 asks that the cross-reference be corrected in the re-reading.
    - (c) With U0582 The breaking of the bread (g07.E97). g11 judged them related but distinct: g07.E97 is Jesus taking bread, giving thanks, breaking and giving it, at the feeding, the supper and Emmaus, where he is known in the breaking of the bread (Luke 24:35 ἐν τῇ κλάσει τοῦ ἄρτου), and this unit is the believers devoting themselves to the breaking of the bread (Acts 2:42; 20:7); the same phrase in the same author, but g07's concept is Jesus' act, told with the four verbs, and it excludes meals where the acts are not told, while Acts tells only the believers' gathering and does not join it in words to Jesus' body; g11 called it a strong candidate for the same idea. g07 judged them the same idea: Acts 2:42 τῇ κλάσει τοῦ ἄρτου is the name Luke gives at 24:35 ὡς ἐγνώσθη αὐτοῖς ἐν τῇ κλάσει τοῦ ἄρτου, both in Luke's writing, and g07.E97 records that the second volume takes the name up; g07 noted that in Luke it is Jesus' act and in Acts the believers'.
 
-### U0882. Sound teaching (ἡ ὑγιαίνουσα διδασκαλία)
+### U0882. Sound teaching (ἡ ὑγιαίνουσα διδασκαλία), and the teaching that differs from it
 
 1. **Name**: Sound teaching (ἡ ὑγιαίνουσα διδασκαλία), and the teaching that differs from it.
 2. **Description**: The healthy teaching entrusted to Paul and handed on to Timothy and Titus, the sound words of the Lord Jesus Christ according to the gospel, is to be held as a pattern, spoken and taught, so that its hearers may be sound in the faith, and is set against a teaching that differs from it and against those who will not endure it: myths, genealogies, empty talk, word-battles, commandments of men, ascetic rules and falsely named knowledge (1 Tim 1:3-11; 4:1-6; 6:3-5, 20; 2 Tim 1:13; 4:3; Titus 1:9, 13; 2:1).
 3. **Original terms**: ἡ ὑγιαίνουσα διδασκαλία (hē hygiainousa didaskalia, "the sound, healthy teaching", 1 Tim 1:10; 2 Tim 4:3; Titus 1:9; 2:1); ὑγιαίνοντες λόγοι (hygiainontes logoi, "sound words", 1 Tim 6:3; 2 Tim 1:13); λόγος ὑγιής (logos hygiēs, "sound word", Titus 2:8); ὑγιαίνειν ἐν τῇ πίστει (hygiainein en tē pistei, "to be sound in the faith", Titus 1:13); ἑτεροδιδασκαλέω (heterodidaskaleō, "teach otherwise", 1 Tim 1:3; 6:3); ἡ καλὴ διδασκαλία (hē kalē didaskalia, "the good teaching", 1 Tim 4:6); νοσῶν (nosōn, "sick", 1 Tim 6:4); διδασκαλίαι δαιμονίων (didaskaliai daimoniōn, "teachings of demons", 1 Tim 4:1); ὁ πιστὸς λόγος κατὰ τὴν διδαχήν (ho pistos logos kata tēn didachēn, "the faithful word according to the teaching", Titus 1:9); ἡ διδασκαλία τοῦ σωτῆρος ἡμῶν θεοῦ (hē didaskalia tou sōtēros hēmōn theou, "the teaching of God our Saviour", Titus 2:10).
-4. **Includes and excludes**: Includes, in 1 Timothy, the frame of the letter with the same verb at both ends, the figure of health and sickness, and teaching as the duty of Timothy, the overseer and the elders; in 2 Timothy and Titus, the sound words Timothy heard from Paul, held as a pattern (2 Tim 1:13), Paul's teaching that Timothy followed (3:10), Scripture as profitable for teaching (3:16), the elder's holding to the faithful word so as to exhort in sound teaching and rebuke those who contradict (Titus 1:9), Titus' speaking what befits sound teaching (2:1), soundness in faith, love and endurance (2:2), integrity and sound speech in teaching (2:7-8), the teaching of God our Saviour that slaves adorn (2:10), and what is good and profitable against what is unprofitable and vain (3:8-9). Its opposite is recorded with it: the other teaching, whose source includes the teachings of demons (1 Tim 4:1); teachers heaped up to suit desires and the turning to myths (2 Tim 4:3-4); empty talkers, myths, commandments of men, genealogies and quarrels (Titus 1:10-14; 3:9). The records are joined by one author's one expression, ἡ ὑγιαίνουσα διδασκαλία, with the one image of health against sickness (1 Tim 6:4 νοσῶν; 2 Tim 2:17 ὡς γάγγραινα), and by myths in all three letters (1 Tim 1:4; 2 Tim 4:4; Titus 1:14). Excludes teaching as a general skill or a mere activity, whatever its content.
-5. **Belongs to**: U0885 The charge committed and guarded; the deposit (g12 entry E03: E01, by 2Tim.P3.CN17: the sound words are the deposit, 2 Tim 1:13-14).
-6. **Contains**: U0905 Word-fights, empty talk and foolish disputes refused (agreed); U0883 The law and its lawful use (g11 entry g11.106: g11.107, by the 1 Timothy analyst's record); U0817 Human tradition and decrees against Christ (g12 entry E03: E04 Commandments of men, and God professed but denied in deed, by Titus.concept.10); U0893 Warning and refusing those who teach falsely or divide (g12 entry E03: E05, by Titus.concept.10); U0894 Teaching for shameful gain (g12 entry E03: E06, by Titus.concept.10).
+4. **Includes and excludes**: Includes, in 1 Timothy, the frame of the letter with the same verb at both ends, the figure of health and sickness, and teaching as the duty of Timothy, the overseer and the elders; in 2 Timothy and Titus, the sound words Timothy heard from Paul, held as a pattern (2 Tim 1:13), Paul's teaching that Timothy followed (3:10), Scripture as profitable for teaching (3:16), the elder's holding to the faithful word so as to exhort in sound teaching and rebuke those who contradict (Titus 1:9), Titus' speaking what befits sound teaching (2:1), soundness in faith, love and endurance (2:2), integrity and sound speech in teaching (2:7-8), the teaching of God our Saviour that slaves adorn (2:10), and what is good and profitable against what is unprofitable and vain (3:8-9). Its opposite is recorded with it: the other teaching, whose source includes the teachings of demons (1 Tim 4:1); teachers heaped up to suit desires and the turning to myths (2 Tim 4:3-4); empty talkers, myths, commandments of men, genealogies and quarrels (Titus 1:10-14; 3:9). In the joint stage both members joined the records by one author's one expression, ἡ ὑγιαίνουσα διδασκαλία, with the one image of health against sickness (1 Tim 6:4 νοσῶν; 2 Tim 2:17 ὡς γάγγραινα), and by myths in all three letters (1 Tim 1:4; 2 Tim 4:4; Titus 1:14). Excludes teaching as a general skill or a mere activity, whatever its content.
+5. **Belongs to**: U0885 The charge committed and guarded [recorded: g12 E03; g12 E01].
+6. **Contains**: U0905 Word-fights, empty talk and foolish disputes refused [agreed]; U0883 The law and its lawful use [recorded: g11.106; g11.107]; U0817 Human tradition and decrees against Christ [disputed: g12 E03; g12 E04; g11.106 with g10 E93 and g12 E04]; U0893 Warning and refusing those who teach falsely or divide [disputed: g12 E03; g12 E05; g11.106 with g12 E05]; U0894 Teaching for shameful gain [recorded: g12 E03; g12 E06].
 7. **Books**: 1 Timothy, 2 Timothy, Titus.
 8. **Merged records**: 1Tim.con.6 (g11 g11.106); 2Tim.P3.CN17 (g12 E03); Titus.concept.10 (g12 E03). The Merged records of g12 E03 also cite the image record Titus.image.1 (g12 E03) for the image of health that joins the records; it is cited, not merged.
 9. **Open disagreements**:
    - (a) From g11 g11.106: Mark's "teaching as doctrines the commandments of men" (Mark 7:7, within U0855 through g11.063), and Paul's warning to the Ephesian elders (Acts 20:29-30), which the 1 Timothy analyst records as an observation, lie near this; not merged.
    - (b) Within the unit: both members judged the entries the same idea; g12 noted that g11.106 names the opposite as ἑτεροδιδασκαλέω, a word the other two letters do not use, and that g12 placed the opposite (empty talk, word-fights) partly in its E34 (U0905), which the joint stage has agreed lies within this unit.
+   - (c) With U0817 Human tradition and decrees against Christ. g11 and g10 both judged g11.106 and g10 E93 related but distinct: both set the apostolic teaching against teachings of rules about food and the like, by the same author (1 Tim 4:3; 1:3-4; Col 2:8, 21-23), but E93 is human tradition against Christ and g11.106 sound teaching and the other teaching; g10 noted that the other member may judge g11.106's ascetic part the same idea. g11 also judged g11.106 and g12 E04 related but distinct (both are human rules set against the truth, Titus 1:14; 1 Tim 4:3, and g12 E04 joins them to profession denied in deed), and g12 made no judgement of that pair. This is why the Contains field names U0817 as disputed though g12 E03 records it.
+   - (d) With U0893 Warning and refusing those who teach falsely or divide (g12 E05). g11 and g12 both judged g11.106 and g12 E05 related but distinct: the same author charges his delegate to stop those who teach otherwise (1 Tim 1:3 ἵνα παραγγείλῃς τισὶν μὴ ἑτεροδιδασκαλεῖν; Titus 1:11, 13), but g12 E05 is the church's response to the persons and g11.106 the teaching itself and its opposite. This is why the Contains field names U0893 as disputed though g12 E03 records it.
 ### U0883. The law (ὁ νόμος) and its lawful use
 
 1. **Name**: The law is good if one uses it lawfully (καλὸς ὁ νόμος ἐάν τις αὐτῷ νομίμως χρῆται).
