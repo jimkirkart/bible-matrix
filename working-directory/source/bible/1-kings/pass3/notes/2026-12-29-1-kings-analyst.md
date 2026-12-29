@@ -301,3 +301,27 @@ New versions were written for 273 passages, 43 sections, 22 chapters and the boo
 corrections.jsonl holds 16 records: the 16.15a/16.19a boundary; ten speaker or addressee fields where a prophet speaks YHWH's word and the matrix names YHWH as speaker, or where YHWH addresses the prophet and the matrix names the hearer of the message (11.29a, 13.1a, 13.20a, 14.5a, 17.13a, 20.13a, 20.26a, 20.38a, 21.17a, 21.20a); claims that render הֶבֶל as "idols" or leave it out (16.25a, 16.11a); the terebinth of 13.14; the Pass 2 prayer refrain that counted 8.28a among the cases; and the link count. I checked that every link the Pass 2 entries verified is in the matrix, and that no withdrawn link remains; none is missing.
 
 handed-on.jsonl holds 25 matters (H-01 to H-25). I read the Greek of 3 Kingdoms in the library's local copy of Rahlfs' text (CCAT) at 8.53a, 12.1-3, 18.37, 19.3 and 22.28. The Greek lacks "hear, all peoples" at 22.28 (H-07). It reads "he feared" at 19.3 (H-24). It has no Jeroboam in the assembly at 12.3 (H-21). It sets the words of 8.12-13 after 8.53 and refers them to "the book of the song" (H-17).
+
+## Step 8. The concepts
+
+I reread the notes from step 1 onward and compiled 31 concepts in concepts.jsonl. While compiling them I found that seven links my step 1 notes had judged were not in links.jsonl: 2.45 → 2 Sam 7.16; 6.12 → Lev 26.3; 8.13 → Exod 15.17; 8.35 → Deut 11.17; 8.51 → Deut 9.29; 10.9 → 2 Sam 8.15; 17.6 → Exod 16.12. They are appended as added links (1Kgs.P3.L.149-155), so the additions now number 25. Where a concept names a connection that no link records, the record says "observation (no link recorded)".
+
+Ideas from the first reading and the synopses that I no longer judge to be concepts, and why:
+
+- Disguise (14.2; 20.38; 22.30): I grouped the three scenes myself. The text uses different verbs (הִשְׁתַּנָּה, הִתְחַפֵּשׂ) and does not connect them. They are kept as structure.
+- Forced labour and the yoke (5.27; 9.15-22; 11.28; 12.4): the book returns to the labour, but as a cause in the narrative of the division. The text does not develop it as an idea it connects elsewhere. It is handed on as H-12 and recorded in expressions.
+- The king as servant (12.7): a single statement that the text does not take up again. No later passage takes it up in its wording.
+- Oath, death, fear, worship, holiness, blessing, war, violence: these are words or topics, not ideas the text connects.
+- The regnal record, the treasures (7.51; 14.26; 15.18), the ships (9.26; 10.22; 22.49) and the king's houses: structure, not concepts.
+- Riches and abundance: these belong to concept 19 (wisdom, with riches added) and concept 2. The text does not develop them on their own.
+- The lion (13.24; 20.36): a sign within the pattern of concept 22, not an idea of its own.
+- Drought and rain: part of concepts 7 and 17, where the text joins them to sin and to Baal.
+- Selling oneself to do evil (21.20, 25): part of concept 16 (the escalation of evil). 2 Kgs 17.17 takes it up, and the concept record names it.
+- The golden calf: part of concept 13.
+- Foreign wives: part of concepts 11 and 26.
+- The ordered kingdom (4.1-19): a list. It is not an idea the text returns to.
+- "The prophet who stands before YHWH" (17.1; 18.15): an expression within concept 27, recorded in expressions.
+- The high places' priests "from the ends of the people", the feast devised from his heart: these belong to concept 13.
+- Succession of prophets (19.16-21): it is taken up in 2 Kings, not in this book. It is handed on with H-15 rather than recorded as a concept.
+
+At the close of the book I prayed to the Father, in the name of Jesus and with thanksgiving, that what has been recorded of 1 Kings be true to what he caused to be written and that any error in it be found and corrected.
