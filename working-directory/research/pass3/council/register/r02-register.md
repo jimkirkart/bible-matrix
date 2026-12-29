@@ -762,3 +762,94 @@ The other matters of 2 Kings are gathered into R02-001 (H-05), R02-005 (H-03), R
 - **Positions.** If a link is made, it runs from 2 Kgs 18:21 to Ezek 29:6-7; it was not made, because the image is the Assyrian's and Ezekiel does not quote him (2 Kings H-07).
 - **Support.** 2 Kgs 18:21 «מִשְׁעֶנֶת הַקָּנֶה הָרָצוּץ»; Ezek 29:6 «מִשְׁעֶנֶת קָנֶה»; Isa 36:6.
 - **What would settle it.** The Ezekiel analyst's judgement, and a ruling whether a shared image spoken by a different speaker is a link or an image record.
+
+## 1 Chronicles
+
+The other matters of 1 Chronicles are gathered into R02-001 (1Chr.handon.1), R02-005 (1Chr.handon.13), R02-018 (1Chr.handon.5) and R02-065 (1Chr.handon.2).
+
+### R02-086. «שָׂטָן» in 1 Chronicles 21:1 and YHWH's anger in 2 Samuel 24:1
+
+- **Books and records.** 1 Chronicles 1Chr.handon.3 (link 1Chr.21.1a>L0; word-senses; title 1Chr.title.11; reading 1Chr.read.10); 2 Samuel 2Sam.ho.3. Related: R02-082 (1 Kgs 22:19-23).
+- **The matter.** 2 Sam 24:1 says that YHWH's anger incited David to number the people; 1 Chr 21:1 says that «שָׂטָן» stood against Israel and incited David.
+- **Positions.**
+  1. Undecided whether «שָׂטָן» is a proper name or "an adversary", human or heavenly. The two accounts name two agents of one incitement; neither is denied (1Chr.handon.3).
+  2. Both statements are recorded and not harmonised; both hold David guilty (2Sam.ho.3).
+- **Support.** No article in 1 Chr 21:1, against «הַשָּׂטָן» in Job and Zechariah; the angel of YHWH as destroyer in 21:12-15; Job 1-2; Zech 3:1-2; Num 22:22, 32; 1 Kgs 11:14.
+- **What would settle it.** The word studies of שָׂטָן across the Old Testament, and the council's rule for parallel accounts that name different agents (1Chr.handon.3); a concept study of YHWH's sovereignty over the adversary's acts, with 1 Kgs 22:19-23 and Job 1-2 (2Sam.ho.3).
+
+### R02-087. Saul "did not seek YHWH" (1 Chronicles 10:14) and "Saul inquired of YHWH" (1 Samuel 28:6)
+
+- **Books and records.** 1 Chronicles 1Chr.handon.4 (10:13-14; word-senses דָּרַשׁ); 1 Samuel 1Sam.ho.4.
+- **Positions.**
+  1. The verbs differ (שָׁאַל / דָּרַשׁ); the book does not contradict Samuel, for one inquiry in distress is not "seeking" in the book's sense; this is the analyst's judgement, not the text's statement (1Chr.handon.4).
+  2. The two use different verbs and may judge different things: Chronicles weighs the whole of Saul's life and his seeking the medium; not settled (1Sam.ho.4).
+- **Support.** The uses of דָּרַשׁ in 1 Chr 13:3; 15:13; 16:11; 22:19; 28:9.
+- **What would settle it.** The word study of דָּרַשׁ and שָׁאַל.
+
+### R02-088. Differences of names and numbers between 1 Chronicles and its parallels
+
+- **Books and records.** 1 Chronicles 1Chr.handon.9; 2 Samuel 2Sam.ho.5 (2 Sam 21:19); 1 Samuel 1Sam.ho.7 (1 Sam 17 and 2 Sam 21:19); Psalms Ps.P3.H23 (the heading of Ps 60). Related: R02-079 (1 Kgs 5:6 / 2 Chr 9:25).
+- **The matter.** 1 Chr 11:11 (three hundred) / 2 Sam 23:8 (eight hundred); 18:4 (a thousand chariots and seven thousand horsemen) / 2 Sam 8:4 (seventeen hundred horsemen); 18:12 (Abishai, eighteen thousand of Edom) / 2 Sam 8:13 (David, eighteen thousand of Aram) / the heading of Ps 60 (Joab, twelve thousand of Edom); 19:18 / 2 Sam 10:18; 20:5 (Elhanan killed Lahmi the brother of Goliath) / 2 Sam 21:19 (Elhanan struck Goliath the Gittite) / 1 Sam 17 (David killed the Philistine); 21:5 / 2 Sam 24:9; 21:12 (three years of famine) / 2 Sam 24:13 (seven years); 21:25 (six hundred shekels of gold for the site) / 2 Sam 24:24 (fifty shekels of silver for the floor and oxen); 7:6 and 8:1 / Gen 46:21 and Num 26:38-41 (the sons of Benjamin).
+- **Positions.**
+  1. Recorded, not harmonised; no difference is used to find meaning except where the text's own wording shows the author's purpose, as at 21:25, where the whole site is bought, and 20:5 (1Chr.handon.9).
+  2. Recorded as written, with no harmonisation (2Sam.ho.5); not settled within 1 Samuel (1Sam.ho.7); recorded, not harmonised, with the reading ד for ר at 2 Sam 8:13 noted (Ps.P3.H23).
+- **Support.** The prepared texts of both books.
+- **What would settle it.** The council's rule for recording differences in parallel accounts (1Chr.handon.9); a text-critical ruling (2Sam.ho.5); the text of 2 Sam 8:13 (Ps.P3.H23).
+
+### R02-089. 1 Chronicles 28:20 and Haggai 2:4
+
+- **Books and records.** 1 Chronicles 1Chr.handon.6 (1Chr.28.20a>L3, corrected); Haggai Hag.ho.2 (Hag.L.r4; Hag.L.a1; the 1 Chronicles queue entry of 2026-12-29). Rule: R02-002, R02-004.
+- **The matter.** David's charge to Solomon (1 Chr 28:20) and Haggai's to Zerubbabel and Joshua (Hag 2:4) both take up the charge to Joshua ("be strong ... do not fear"). Haggai (520 BC) lies within the open span of 1 Chronicles (538 BC to open).
+- **Positions.**
+  1. Undecided; no direction asserted; a link kind is needed for related texts whose order is not decided (1Chr.handon.6).
+  2. 1 Chronicles is later in writing, and a link, if any, points from 1 Chr 28:20 to Hag 2:4: 1 Chr 3:19-24 runs Zerubbabel's line for generations past 520 BC (which the 1 Chronicles analyst judged "clear" for 1Chr.3.17a>L1), and one book has one date of writing (Hag.ho.2).
+- **Support.** 1 Chr 3:19-24; 28:20; Hag 2:4.
+- **What would settle it.** The council's ruling on whether the date of writing of a book governs every link from it, including speeches set in an earlier time (Hag.ho.2; R02-004).
+
+### R02-090. The relations among 1-2 Chronicles, Ezra, Nehemiah and Malachi
+
+- **Books and records.** 1 Chronicles 1Chr.handon.7 (1Chr.9.2a>L0, 9.10a>L0, 9.14a>L0, 9.17a>L1; 1Chr.5.30a>L0; 1Chr.3.17a>L0; Ezra's inbound links to 1 Chr 6:35, 16:34, 23:1, 23:6, 23:24, 25:1, 28:9); Ezra Ezra.ho.1 (Ezra.L.pending, 18 ids; Ezra.L.a6); Nehemiah Neh.ho.1 (Neh.L.pending, 27 ids; Neh.L.incoming); Malachi Mal.ho.3 (readings Mal.rd.6, Mal.rd.10; Neh.13.29a held without direction; the removal of Esth.2.21a > Mal 3:16, agreed). Rule: R02-002. The one pair whose direction is argued from the text, 2 Chr 36:22-23 and Ezra 1:1-3, is R02-097.
+- **The matter.** The reference of facts gives 1-2 Chronicles 538 BC to open, Ezra 458 BC to open, Nehemiah 433 BC to open, Malachi 458-430 BC (tradition) and Esther 473 BC to open, all overlapping. The books share lists (1 Chr 9 / Neh 11; 1 Chr 6 / Ezra 7:1-5; the register of Neh 7:6-72 / Ezra 2), accounts (the temple building, the Levites, David's order of singers, the Passovers of Hezekiah and Josiah, the seventh month of Ezra 3:1 / Neh 7:72-8:1) and practices (marriage to foreign women, Mal 2:11 / Ezra 9:1-2 / Neh 13:23-27; neglected tithes, Mal 3:8-10 / Neh 10:38-40; 13:10-13; the covenant of Levi, Mal 2:4-8 / Neh 13:29).
+- **Positions.**
+  1. No direction asserted; the texts do not show which list is the source (1Chr.handon.7; Ezra.ho.1; Neh.ho.1).
+  2. The register of Neh 7 is introduced as a document found (7:5), so both books may reproduce one source; Ezra 3:4 has the feast of booths kept and Neh 8:17 says Israel had not done so since Joshua (word sense Neh.ws.16) (Neh.ho.1).
+  3. No link from Malachi to Ezra or Nehemiah; the same practices are recorded as readings of the same history; Neh 13:29 «וּבְרִית הַכְּהֻנָּה וְהַלְוִיִּם» and «גָּאֳלֵי הַכְּהֻנָּה» share words with Mal 2:4-8 and 1:7, 12, but Neh 13:27 uses מעל where Malachi uses בגד (Mal.ho.3).
+- **Support.** Each record's links give the wording at both ends.
+- **What would settle it.** A marker in either text that cites or names the other, or a decision on the order of writing in the reference of facts that closes the ranges (Ezra.ho.1; Mal.ho.3, "a closer order of writing within 458-430 BC"); a council judgement whether shared history with shared terms makes a link between overlapping books (Mal.ho.3); the link families' judgement on Ezra, Nehemiah and Chronicles, taking account of their traditional unity (Ezra-Nehemiah one book in the Hebrew canon and in 2 Esdras of the Greek) (Neh.ho.1).
+
+### R02-091. The father of Zerubbabel (1 Chronicles 3:19) and the Greek of 17:14 and 29:23
+
+- **Books and records.** 1 Chronicles 1Chr.handon.8 (readings 1Chr.read.2, 1Chr.read.7; Rahlfs, CCAT 16.1Chron.mlxx). Rule: R02-009.
+- **The matter.** The Hebrew of 1 Chr 3:19 makes Zerubbabel a son of Pedaiah; Rahlfs reads Salathiel, agreeing with Ezra 3:2, Hag 1:1, Matt 1:12 and Luke 3:27. At 17:14 the Hebrew reads «בְּמַלְכוּתִי» (Rahlfs «ἐν βασιλείᾳ αὐτοῦ») and at 29:23 «כִּסֵּא יְהוָה» (Rahlfs «θρόνου Δαυιδ τοῦ πατρὸς αὐτοῦ»); at 28:5 both have the kingdom of YHWH.
+- **Positions.** Recorded, not harmonised. The Hebrew governs (tier 1). The Greek agrees with Ezra, Haggai and Matthew on Zerubbabel's father, and softens two of the three statements that the throne is YHWH's (1Chr.handon.8).
+- **What would settle it.** The council's treatment of tier 1 and tier 2 differences where the New Testament agrees with the Greek (R02-009).
+
+### R02-092. The omission of 2 Samuel 7:14b in 1 Chronicles 17:13
+
+- **Books and records.** 1 Chronicles 1Chr.handon.10 (1Chr.17.10a>L2; reading 1Chr.read.1); 2 Samuel 2Sam.ho.9. Related: R02-065.
+- **The matter.** 1 Chr 17:13 omits the clause on the son's iniquity ("when he commits iniquity, I will chasten him"); Heb 1:5 cites 2 Sam 7:14a of the Son.
+- **Positions.**
+  1. The text does not say why the clause is left out: because Solomon is presented without his sin (Chronicles also omits Solomon's apostasy of 1 Kgs 11), or because the promise looks to a son of whom it is not said. 1 Chronicles does not decide (1Chr.handon.10).
+  2. Not decided; Hebrews cites only 7:14a, and Chronicles omits the clause (2Sam.ho.9).
+- **What would settle it.** The concept council, with Heb 1:5 and the 2 Chronicles analyst's reading of Solomon (1Chr.handon.10); a concept study of the promise to David through to the New Testament (2Sam.ho.9).
+
+### R02-093. Undecided senses in 1 Chronicles
+
+- **Books and records.** 1 Chronicles 1Chr.handon.11 (word-senses).
+- **The matter.** רוּחַ in 28:12; מַשָּׂא in 15:22, 27; בַּיִת in 17:14; the antecedent in 13:3; וַיָּשַׂר in 20:3.
+- **Positions.** Each is left undecided, with its options set out in word-senses.jsonl; the synopses do not settle them (1Chr.handon.11).
+- **What would settle it.** The word studies.
+
+### R02-094. The identity of persons, and the genealogical names of 1 Chronicles
+
+- **Books and records.** 1 Chronicles 1Chr.handon.12 (referents, 27 records).
+- **The matter.** Ethan, Heman, Calcol and Darda (2:6; 1 Kgs 5:11; 6:18, 29; 15:17; Ps 88:1; 89:1); Ethan (6:29; 15:17) and Jeduthun (16:41; 25:1); Obed-edom the Gittite (13:13) and Obed-edom the Levite (15:18; 16:38; 26:4); Samuel as a Levite (6:13, 18) and 1 Sam 1:1 (אֶפְרָתִי); Sibbecai (11:29; 20:4; 27:11); Ira (11:28; 27:9).
+- **Positions.** Recorded as uncertain where the text does not state the identity. The book names well over a thousand persons and places; no record was made for each genealogical name (1Chr.handon.12).
+- **What would settle it.** The gathering of referents across Scripture in the word studies (phase 5).
+
+### R02-095. The division of the numbers at the parbar (1 Chronicles 26:18)
+
+- **Books and records.** 1 Chronicles 1Chr.handon.14 (corrections, the 1Chr.26.17a claim).
+- **Positions.** Probable: four at the road, two at the parbar (1Chr.handon.14).
+- **Support.** The order of the words.
+- **What would settle it.** The accentuation, from an accented WLC text (citation needed).
