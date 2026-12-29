@@ -162,3 +162,10 @@ The text read is the Westminster Leningrad Codex with the TAHOT word-for-word En
 ## Step 2: the earlier notes
 
 Read after step 1: Pass 1 speakers and audit findings; the authorship record and its audit; the Pass 2 brief, reading notes, review, outbound notes and rejected candidates. My disagreements and distinctions are appended to `running-log.md` (ten entries, 2026-12-29). The Pass 2 notes added points I had not recorded in step 1, and I accept them as uncertainties to keep: the placement of הוּא אֲשֶׁר כִּהֵן (5:36); וַשְׁנִי in 6:13 against 1 Samuel 8:2; the differences between 8:29-38 and 9:35-44; the numbers of 11:11, 18:4, 19:18, 21:5, 21:12 and 21:25 against Samuel; and Zerubbabel "son of Pedaiah" (3:19) against "son of Shealtiel" (Ezra 3:2; Haggai 1:1).
+
+## Step 3: what was recorded, and what was not
+
+- Structure: 11 records (structure.jsonl), ten findings and one observation, with a boundary check that confirms the matrix sections.
+- Expressions: 24 records (expressions.jsonl).
+- Titles: 14; images: 9; referents: 27.
+- **On the register of referents.** 1 Chronicles names well over a thousand persons and places, most of them once, in lists. I recorded the referents that the narrative and the concepts of the book rest on, each with its names and occurrences. I did not make a record for each name of the genealogies. A record for each of them would be complete only if it carried the identification of each name with its occurrences elsewhere, and that work belongs to the gathering of referents across Scripture in the word studies (Pass 3 instructions, phase 5). I hand it on (handed-on.jsonl), so that the gap is seen and is not hidden.
