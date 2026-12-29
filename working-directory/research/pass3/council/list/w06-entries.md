@@ -797,7 +797,7 @@ How to read these entries:
 
 ### U0398. Humbling oneself before YHWH, and his answer
 
-- **Name**: «יַעַן כִּי־נִכְנַע מִפָּנַי לֹא־אָבִי הָרָעָה בְּיָמָיו» (1 Kgs 21:29); «וְיִכָּנְעוּ עַמִּי אֲשֶׁר נִקְרָא־שְׁמִי עֲלֵיהֶם ... וַאֲנִי אֶשְׁמַע מִן־הַשָּׁמַיִם וְאֶסְלַח לְחַטָּאתָם וְאֶרְפָּא» (2 Chr 7:14).
+- **Name**: «יַעַן כִּי־נִכְנַע מִפָּנַי לֹא־אבי הָרָעָה בְּיָמָיו» (1 Kgs 21:29, written form); «וְיִכָּנְעוּ עַמִּי אֲשֶׁר נִקְרָא־שְׁמִי עֲלֵיהֶם ... וַאֲנִי אֶשְׁמַע מִן־הַשָּׁמַיִם וְאֶסְלַח לְחַטָּאתָם וְאֶרְפָּא» (2 Chr 7:14).
 - **Description**: When a king or YHWH's people humble themselves before him under judgement, with a soft heart, prayer, seeking his face and turning, YHWH hears and answers: in Kings he defers the evil beyond the days of the one who humbled himself, and in Chronicles he relents from destroying, forgives and heals, even for the worst of kings.
 - **Original terms**: nikhnaʿ mippanay (humbled himself before me, niphal of knʿ); rakh levavkha (your heart was soft, 2 Kgs 22:19); loʾ ʾavi haraʿah beyamaw (I will not bring the evil in his days); beshalom (in peace, 2 Kgs 22:20); hitḥannen (seek favour, 1 Kgs 8:47); weyikkaneʿu ʿammi ʾasher niqraʾ-shemi ʿalehem (and my people over whom my name is called humble themselves, 2 Chr 7:14); ʾeshmaʿ ... weʾeslaḥ ... weʾerpaʾ (I will hear ... forgive ... heal); ḥillah ʾet-pene YHWH (entreated the face of YHWH, 33:12); ʿad-leʾen marpeʾ (until there was no healing, 36:16).
 - **Includes and excludes**: Includes Ahab's humbling and the deferral of the evil to his son's days (1 Kgs 21:27-29); Josiah's soft heart, his tears and the promise that he will be gathered in peace before the evil comes (2 Kgs 22:18-20); the exiles who bring back to heart and seek favour (1 Kgs 8:47); YHWH's word at the dedication (2 Chr 7:14) and its fulfilment reign by reign in the same words: Rehoboam and the princes (12:6-7, 12), Hezekiah (32:26), Manasseh (33:12-13, 19), Josiah (34:27), and its refusal at the end (33:23; 36:12-13). Excludes the cancelling of the sentence, which Kings does not give: the evil is deferred, not removed (1 Kgs 21:29; 2 Kgs 23:26); pride and the hardened neck, which refuse to humble (2 Chr 32:25; 33:23; 36:12-13); and humbling imposed by defeat (hiphil, 13:18; 28:19) without turning. The entries differ in the answer: Kings states deferral, Chronicles hearing, forgiving and healing (see Open disagreements).
@@ -824,7 +824,7 @@ How to read these entries:
 
 ### U0400. The sin of Jeroboam, "which he sinned and which he made Israel sin"
 
-- **Name**: «חַטֹּאות יָרָבְעָם בֶּן־נְבָט אֲשֶׁר חָטָא וַאֲשֶׁר הֶחֱטִיא אֶת־יִשְׂרָאֵל» (1 Kgs 15:30 and the formula through 2 Kgs 15:28).
+- **Name**: «חַטֹּאות יָרָבְעָם אֲשֶׁר חָטָא וַאֲשֶׁר הֶחֱטִיא אֶת־יִשְׂרָאֵל» (1 Kgs 15:30, and the formula through 2 Kgs 15:28).
 - **Description**: The calves Jeroboam set up at Bethel and Dan, with his priests and his feast, a sin he sinned and made Israel sin, by which every king of Israel is judged and to which the fall of Israel is traced (2 Kgs 17:21-23).
 - **Original terms**: hattoʾot yarovʿam ben-nevat ʾasher ḥaṭaʾ waʾasher heḥeṭiʾ ʾet-yisraʾel (the sins of Jeroboam son of Nebat, which he sinned and which he made Israel sin); ʿegle hazzahav (the golden calves); hinneh ʾelohekha yisraʾel (behold your gods, Israel, 1 Kgs 12:28); wayhi haddavar hazzeh leḥaṭṭaʾt (this thing became a sin, 1 Kgs 12:30).
 - **Includes and excludes**: Includes the calves at Bethel and Dan, the priests from all the people and the feast devised of his own heart (1 Kgs 12:26-33); the formula by which every king of Israel is judged (1 Kgs 15:30 to 2 Kgs 15:28); the fall of Israel traced to it (2 Kgs 17:21-23); Josiah's breaking of the altar at Bethel (2 Kgs 23:15). Excludes the sentence on Jeroboam's house (U0417, G05-038).
@@ -850,7 +850,7 @@ How to read these entries:
 
 ### U0402. The high places: worship outside the place YHWH chose
 
-- **Name**: «רַק הַבָּמוֹת לֹא־סָרוּ» (1 Kgs 22:44 and the formula of the kings of Judah).
+- **Name**: «רַק הַבָּמוֹת לֹא־סָרוּ» (2 Kgs 12:4, the formula of the kings of Judah; «אַךְ הַבָּמוֹת לֹא־סָרוּ», 1 Kgs 22:44).
 - **Description**: The high places on which the people still sacrificed and burned incense, outside the house built for YHWH's name, kept by most kings of Judah and removed by Hezekiah and Josiah.
 - **Original terms**: bamot (high places); raq habbamot loʾ-saru (only the high places were not removed); bet bamot (house of high places, 1 Kgs 12:31); kohane habbamot (priests of the high places).
 - **Includes and excludes**: Includes the people's sacrifice on the high places "because no house had yet been built for the name of YHWH" (1 Kgs 3:2); Solomon's high places for foreign gods (1 Kgs 11:7); Jeroboam's houses of high places; the reservation in the praise of good kings of Judah; their removal by Hezekiah and Josiah (2 Kgs 18:4, 22; 23:8, 13). Excludes the high places of Topheth in Jeremiah (Jer 7:31), which the Jeremiah record holds within forsaking (G05-004, U0077).
