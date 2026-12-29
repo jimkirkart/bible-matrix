@@ -158,3 +158,14 @@ Written to structure.jsonl (19), expressions.jsonl (22), titles.jsonl (15), imag
 - Readings keep first hearers and later disclosure in separate fields. The discipline clause of 7:14b and its bearing on the Son in Heb 1:5 is left to the concept council.
 - The relation of Eliam son of Ahithophel (23:34) to Eliam father of Bathsheba (11:3) is recorded as an observation only.
 - The structure of Absalom's claim at the gate against 8:15 is an observation (2Sam.str.19).
+
+## Step 4. Links
+
+All 104 outgoing links of the matrix were read at both ends (far ends read in each book's prep/text.md). Result, in links.jsonl:
+- 63 hold as they stand (2Sam.L.holds).
+- 17 corrected: five kinds written back_reference retyped; one far end with no verse (21.18b>L0, now 1 Sam 17:7); two far-end verses wrong within the right passage (22.21a>L0 to 26:23; 22.47a>L1 to 2:10); the rest given exact spans and plain kinds. Three that Pass 2 had judged observations are kept because the wording at both ends is exact and the later text uses it (3.17a>L0 to 1 Sam 9:16; 15.1a>L0 to 1 Sam 8:11; 7.14b>L2 to 1 Sam 2:35), at certainty "probable".
+- 24 removed: duplicates (14.12b>L1; 13.15b>L0; 3.6a>L0; 22.1a>L0), common expressions or stock phrases that no text takes up (kinship, dead dog, angel of God, Dan to Beer-sheba, great salvation, חרף, regnal formula), names of the same person, a shared written source (Jashar), and one tension (18:18 / 14:27) that is not a link.
+- 18 added, three of them restored links verified in Pass 2 and lost from the matrix (6.20b to 1 Sam 13:14; 22.8b to 1 Sam 2:10; 18.9b to 18:5).
+- 5 missing incoming links queued on later books (Ps 51; Ps 132; Ps 78; Isa 55; 1 Kgs 2:31-33), and 36 mirror entries queued on the earlier books whose incoming links fall or are added (1 Samuel 16, Genesis 6, Exodus 5, Deuteronomy 5, Judges 2, Joshua 1, Numbers 1).
+Weighed and not linked (observations): 16:12 / Deut 23:6 (curse turned to good; one shared noun); 12:13 / 1 Sam 15:24, 30 (חָטָאתִי is common; the contrast of Saul's and David's confessions is recorded in the synopses, not as a link); 11:11 / 1 Sam 21:5-6; 22:17 / Exod 2:10 (משה); 24 / Exod 30:12 (census and plague); 15:21 / Ruth 1:16-17; 14:6 / Gen 4:8; 21:6-10 / Deut 21:23; 17:19 / Josh 2:6; the Kidron (15:23 / John 18:1) is the John analyst's link and I leave it.
+The 206 incoming links were not re-judged here; their owners judge them. I checked that the New Testament analysts' changes on 2 Samuel (Heb 1:5; Heb 2:13 removed; Rom 15:9 added; Matt 2:6; Matt 27:5) agree with my reading, and they do.
