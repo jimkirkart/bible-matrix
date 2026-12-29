@@ -134,3 +134,26 @@ Movement 3.
 
 The first hearers of 5.1 (Hezekiah's Judah) could understand a ruler of David's line, coming from David's origin rather than from the present Jerusalem house, who would shepherd in YHWH's strength and end the time of being given up; "his goings forth from of old" in Micah's own usage (7.14, 20) ties him to the ancient days of the fathers and the covenant. Matt 2.4-6 discloses that the chief priests and scribes read 5.1 as the birthplace of the Christ, and Matthew records Jesus' birth there; John 7.42 shows the crowd's reading. The deeper sense of מוֹצָאֹתָיו מִקֶּדֶם is not stated by the NT citation (Matthew does not quote that clause); I will record that.
 
+
+## Steps 4-7 (record of work)
+
+Step 4: 41 link records (links.jsonl): one record of the links that hold (12 Micah links), 19 completed or corrected, 12 removed, 9 added, one of them (Mic 7:8-10 / Obad 1:10-12) on the request the Obadiah analyst queued on Mic.7.7a. Seven changes queued on later books: Jer.26.17a, Jer.5.10a, Jer.23.16a, Jer.50.17a, Zech.8.20a, Zech.3.8a, Luke.1.67a. Step 5: 17 word-senses. Step 6: 45 synopses (27 passages, 10 sections, 7 chapters, the book). Step 7: 8 corrections (all speaker fields) and 11 handed-on matters. The running-log entry 13 said 4:9-10 needed a speaker correction; on checking, the matrix already gives the prophet as speaker there, so I made no correction to it. The corrections I did make are 1:2-7, 2:1-5, 3:5-8, 4:11-13, 4:14-5:2, 6:1-5, 6:6-8 and 7:7-10.
+
+## Step 8. Concepts compiled after rereading these notes and the running log
+
+I reread these notes, the running log and every record I wrote, and I compiled 19 concepts (concepts.jsonl, Mic.P3.concept.1-19). Ideas from my provisional list and from the synopses that I do not keep as concepts, and why:
+
+- "The wound that reaches Jerusalem" (1:9, 12): a feature of one lament that moves the judgment from Samaria to Judah. The book does not return to it as an idea. It is part of the judgment the lawsuit announces (Mic.P3.concept.1).
+- "Exile" as a separate concept: the book names it at 1:16 and 4:10 only in connection with Zion's labour and redemption, so I keep it inside Mic.P3.concept.15.
+- "Light after darkness" (7:8-9): stated once, within Zion's waiting for YHWH to plead her case; I keep it inside Mic.P3.concept.1.
+- "Rest in the land" (2:10): stated once, in the words of Deut 12:9; it belongs to the inheritance (Mic.P3.concept.8).
+- "Walking in the name of YHWH" (4:5) and "walking with God" (6:8): two places with the same verb; I keep them inside what YHWH requires (Mic.P3.concept.9), not as a concept of their own.
+- "The word of YHWH" (1:1) and the openings with «שִׁמְעוּ»: these are the design of the book (structure.jsonl), not an idea the book teaches apart from true and false prophecy (Mic.P3.concept.7).
+- "YHWH Lord of the whole earth" (4:13) and "YHWH judge of the nations" (4:3): titles, recorded in titles.jsonl, and kept inside the nations (Mic.P3.concept.6).
+- "The righteous acts of YHWH" (6:5): stated once, as the ground of the lawsuit; inside Mic.P3.concept.1 and Mic.P3.concept.11.
+- The name Micah answered by «מִי־אֵל כָּמוֹךָ» (7:18), and David's lament and flight framing 1:10-15: observations of design, not concepts.
+- The taunt «אַיּוֹ יְהוָה אֱלֹהָיִךְ» (7:10): an expression (expressions.jsonl), not a concept of this book.
+
+## Prayer at the close
+
+I prayed in secret, giving thanks to the Lord for His word in Micah and for His pardon of iniquity, asking Him to forgive what I have done wrongly in this work and to correct it through others, and committing the reading to Him, in the name of Jesus.

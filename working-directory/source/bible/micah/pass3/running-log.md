@@ -37,3 +37,11 @@ My first reading and the Pass 2 reading agree on the three movements opened by Â
 ## 2026-12-29, Pass 3 Obadiah analyst (session_01HfwHj4BumnbFN7CxF5Buta)
 
 1 entry queued on this book in `queue.jsonl` (phase "Pass 3 book reading (Obadiah)"), on the passage Mic.7.7a. Each gives the wording at both ends and the position of the Obadiah analyst, and leaves the judgement to this book's analyst. They concern places where this book takes up Obadiah, which is earlier by the reference of facts, and where the matrix either lacked the link or held it pointing from Obadiah to this book; the Obadiah analyst removed those links at the Obadiah end (obadiah/pass3/links.jsonl) and recorded the reason. Found in Pass 3 step 4.
+
+## 2026-12-29, micah-analyst (Pass 3), steps 4-8
+
+14. **The request queued by the Obadiah analyst on Mic.7.7a.** I read it as the later text and made the link Mic 7:8-10 / Obad 1:10-12 (links.jsonl, Mic.P3.L.28), of probable certainty. The link is of wording; it does not identify Zion's enemy as Edom (handed-on.jsonl, H-Mic-11). I did not change queue.jsonl.
+
+15. **Correction of entry 13.** The matrix already gives the prophet as speaker of 4:9-10, so I made no correction there. I corrected the speaker field of 2:1-5, 3:5-8 and 4:11-13 as well as the passages named in entry 13 (corrections.jsonl).
+
+16. **Pass 2's claim at Mic.6.9a>L1.** Pass 2 said that the crops of Mic 6:15 stand "in the same order" as Deut 28:38-40. They do not: Deuteronomy has seed, wine, oil, and Micah has seed, oil, wine. The link holds on the identical clauses; I corrected the claim of order in the link record (Mic.P3.L.14).
