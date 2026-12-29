@@ -117,3 +117,11 @@ Later books' links into Jonah that I checked and found present: Matt 12:40 (Matt
 ## Step 6. Synopses
 
 `synopses.jsonl`, 24 records: 13 passages, 6 sections, 4 chapters (each chapter coincides in range with a section, and its synopsis is the section's), and the book. Each is appended as a new version; the Pass 2 versions stay in `pass2/work/synopses.json` and the matrix. The synopses keep the undecided "הַהֵיטֵב" in Hebrew (Jonah.4.1a) or describe it as "a question about his anger", so as not to decide it. The one-sentence synopsis of the book in the light of the whole belongs to the synthesis phase and is not written here.
+
+## Step 7. Corrections and matters handed on
+
+`corrections.jsonl`, 7 records: the speaker field of Jonah.4.1a; the Pass 2 synopsis of section Jonah.S2b ("in the same words" is not exact: 4.9 adds "over the plant"); the status of the Pass 2 parallel-panels structure (observation to finding); three Greek variants missing from the passage records (1.9, 2.5, 3.4); and a note that no field may silently decide הַהֵיטֵב. Corrections to links are in links.jsonl. The struct.02 cross-reference to corrections was renumbered to corr.03 before this commit.
+
+`handed-on.jsonl`, 20 records for the council. The weightiest: H-01 (whether the book is dated by the prophet's time; this decides the direction of its links with 1 Kings, 2 Kings and Joel); H-02 (direction toward Psalms 42 and 120); H-03 (Joel 2:13-14 as take-up or common form); H-11 (Jonah and Nahum at the two sides of one confession toward one city); H-14 (the signature conflict).
+
+The preparation files were checked for the defect reported in other books (dropped English at variant markers): every Hebrew line of `prep/plain.md` has its English line, and no unpointed (ketiv) word stands in Jonah. Nothing to report for this book.
