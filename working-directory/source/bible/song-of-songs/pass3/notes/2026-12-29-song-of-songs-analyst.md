@@ -175,3 +175,19 @@ synopses.jsonl: 48 new versions (32 passages, 7 sections including S3.1, 8 chapt
 corrections.jsonl: 11 records. Matrix fields: the book synopsis in the whole (2 Esdras), the claims of Song.6.4b (6:10 unmarked), Song.8.5b («שַׁלְהֶבֶתְ יָה» undecided), Song.6.11a (6:12 obscure) and Song.7.1b (Mahanaim), the speaker of Song.8.11a, and the status of the Pass 2 frame structure. Prepared texts: the glosses at 3:10 and 8:6, and the loss of the qere at the four ketiv places (1:17; 2:11; 2:13; 4:9) in both plain.md and text.md. The edition file carries the qere; the preparation tool drops it. This is a defect of the same kind as the one the coordinator reported at the New Testament variant markers, and it is reported here for the tool's correction.
 
 handed-on.jsonl: 10 matters (H-Song-01 to H-Song-10). The weightiest for the council are H-Song-06 (what later Scripture discloses of the Song as a whole, and the allegorical readings as outside readings), H-Song-04 (whether God is named at 8:6), H-Song-03 (Gen 3:16) and H-Song-02 (the direction of the Proverbs relations). H-Song-01 records that I verified the date of the Song in the reference of facts but did not sign it, because the brief and the instructions conflict on where the signature is written.
+
+## Step 8: concepts
+
+I compiled 11 concepts in concepts.jsonl. Concept 1 (love between a man and a woman) contains concepts 2, 3, 4, 5, 7 and 9. Concept 3 contains 10, and concept 8 contains 11. Each record gives the passages in the book with their wording, the related places elsewhere, and where needed a note for the council.
+
+Rereading my notes, these are the ideas I dropped, with the reason for each:
+- The garden as a concept. It is an image (images.jsonl), and the idea it carries is concept 11.
+- The king and shepherd portrayal as a concept. It is a matter of referents (referents.jsonl), not an idea the book states.
+- Love of God for his people as a concept of this book. The Song never says it. It is noted for the council under concepts 5, 8 and 10 and in H-Song-06.
+- Night and absence as a separate concept. It is the setting of seeking (concept 5), not a separate idea.
+- The daughters of Jerusalem as witnesses. They are a referent and a structural device (struct.2), not a concept.
+- Concept 5 at first held the seeking of wisdom (Prov 8:17) as the same concept. I dropped that claim, because nothing in the wording shows it, and I left the question for the council.
+
+## Close
+
+At the close of the book I prayed that the work would be faithful to the text and of use to those who read it.
