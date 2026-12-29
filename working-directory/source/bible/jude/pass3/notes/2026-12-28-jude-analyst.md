@@ -266,3 +266,28 @@ corrections.jsonl has 13 records:
 Two of the gloss faults are the same fault in the prep tool that the James analyst found: glosses are dropped at variant markers. In 1:5 this drops «Ἰησοῦς», the very word at issue.
 
 handed-on.jsonl has 12 matters (H-Jude-01 to 12). I wrote nothing outside the Jude pass3 folder. No queue entry on another book was needed, because no book can be ordered after Jude by the facts.
+
+## Step 8: notes reread, concepts compiled
+
+I reread these notes from the first reading on and compiled 27 concepts in concepts.jsonl. Each is named in the text's terms and gives:
+- what it includes and excludes
+- its passages, with the Greek wording
+- how Jude takes it up, and its connections to other concepts
+- other Scripture, with Rahlfs wording where it is quoted, and whether each item is a link, an observation, or an overlapping book with no direction
+
+The concept names used in synopses.jsonl were brought into line with this list.
+
+These are the ideas I merged or dropped, and where each one now sits:
+- 'Called, loved and kept' (1) is recorded under "keeping and being kept" and "love of God". The text joins the three participles, and each has its place there.
+- 'Words spoken beforehand' (17) is recorded inside "judgement written of beforehand". The three προ- verbs make one design.
+- 'Woe' (11) is not a concept of its own. It is the form of the oracle and is recorded under "the way of Cain, the error of Balaam, the rebellion of Korah".
+- 'Glory' (24-25) is recorded under "God the only Saviour, able to keep and present blameless". The letter names glory only in the doxology and of God (also 8, δόξαι, glorious beings, a different referent).
+- 'Reviling' (8-10) and 'dreamers' (8) are one concept, "dreamers who defile the flesh and revile glorious beings". The text joins them in one sentence.
+- 'Grumbling' and 'partiality for gain' are concepts of their own, and they are contained in "the ungodly".
+- The love feasts (12) are a referent and a word sense (sense 12), not a concept.
+- 'Second death' (δὶς ἀποθανόντα) and 'stars as angels' were not recorded, because the text does not state them.
+- The quotation of 1 Enoch is not a concept. It is a fact of the wording, handed on as a question of how the matrix should record it (H-Jude-11).
+
+## Prayer at the close
+
+I prayed at the close of the book, giving glory to the only God our Saviour through Jesus Christ our Lord, who is able to keep from stumbling. I asked forgiveness for every error in this work, and asked that what is true in it serve the understanding of His word and that He keep it from leading anyone astray, in the name of Jesus.
