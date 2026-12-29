@@ -20,4 +20,21 @@ At the start, in silence and in my own words, I asked that God's name be hallowe
 - M11, M12: removed by the members' corrections; the files agree.
 - m15: one rule for four pairs: a relation both files read, stated by the text at both ends, is recorded now. For U0115 the ground is U0056 at Lev 25:55, by D01-77.
 
-(Continued below as the work goes on.)
+- m16: d02 3's change stands (the remembering strand held in U0023, as U0023 already records); D01-45's direction to the concept study stays a direction.
+- m17: the record forms its own unit (d11 30) and is named in U0128 for the title at Rev 1:6; 5:10 (d03 25); the placement of the new unit beneath U0128 is kept open with both options; its place beneath U0912 follows M4 in another part.
+- m18, m19, m20: removed by the corrections; the files agree. For m20, every circle named has at least one disputed link, which by the list's rule does not place.
+- m21: d07 26's passages stand (2 Chr 6:14-16; 7:18; 13:5; 21:7), because 7:18 calls the promise of 6:16 a covenant made with David; 6:17 and 23:3 noted for the concept study only.
+
+## Counts
+
+11 conflicts taken up; 5 removed by the members' corrections (M11, M12, m18, m19, m20); 6 decided (M9, M10, m15, m16, m17, m21); none kept open as a whole; one point within m17 kept open. Commits: after the first five conflicts, and at the end.
+
+## Tools and permissions
+
+No tool or permission check refused an action. `git pull --rebase origin pass3` ran without the "multiple branches" error. Quoted wording was checked by the script in scratch (62 quotations, all found in `text.md` after NFC normalisation).
+
+## What remains
+
+Nothing in my part. The changes wait for the project director's approval, together with the decisions of the other three reconcilers, in particular on M4 (U0912), on which m17 depends, and the approval of d07 13, on which M9's place of naming depends.
+
+At the close, in silence, I gave thanks for the work and asked that only what is true in it be carried forward, and that any error in it be brought to light and corrected, in the name of Jesus.
