@@ -151,3 +151,19 @@ Ruth's oath (1:16-17) and Boaz's interpretation (2:12) tell the hearers that a M
 The book closes with David. The first hearers, living after David (4:7), heard how the house of David came from Bethlehem through a Moabite woman, a redeemer's faithfulness and YHWH's giving. Later Scripture: Matthew names Ruth in the line of Jesus the Christ, the son of David (Matt 1:1, 5), beside Tamar and Rahab (the wife of Salmon, which Ruth does not state). Luke traces the same line (3:31-33). Later Scripture thus discloses that the line YHWH built through Ruth reached the Christ. This disclosure is recorded apart from what the first hearers could understand.
 
 Step 1 written before any matrix or earlier note on Ruth was opened.
+
+## Step 8: concepts (2026-12-29)
+
+I reread these notes, the running log and the step 3 to 7 records, and compiled 15 concepts in concepts.jsonl (Ruth.P3.concept.1 to 15). Each concept is named in the text's terms and has its passages, spans, basis and connections.
+
+Ideas left out, and why:
+- "Chance" (וַיִּקֶר מִקְרֶהָ, 2:3): it is a single expression whose irony is a reading of the narrator's design (expressions, readings). The book's idea behind it is already in concepts 9 and 15, so it is not a concept of its own.
+- Bethlehem as "house of bread": the book does not draw on the name's meaning in its words. The famine and bread there belong to concept 8.
+- Naming (Naomi / Mara; the names of the sons): it is kept under titles and readings. The book's idea of a name, as continuance, is concept 3.
+- The sandal custom (4:7): it is a custom the narrator explains, recorded as an expression and a link. It is not a concept.
+- Oath by YHWH (1:17; 3:13): it is shown under concept 10 and the expressions, not separately.
+- Worth (חַיִל) was kept with hesitation. The note on concept 14 says why.
+
+## Closing prayer
+
+I prayed that what I have written of Ruth be true to the text, that my errors be found and corrected by those who come after, and that the work serve those who read the Scriptures.
