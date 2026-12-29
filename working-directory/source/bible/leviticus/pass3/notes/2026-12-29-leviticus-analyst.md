@@ -235,3 +235,9 @@ Correction to the step 4 counts above: on writing the synopses I found that Lev.
 ## Step 6: synopses
 
 synopses.jsonl holds a new version for each of the 217 passages, the 25 sections and the book, each with the previous version beside it. In writing them I kept to what each unit says of YHWH and of man. Three judgements shape many of them. First, uncleanness is not called sin in chapters 11-15, and the synopses do not call it so; it is unfitness to come near, chiefly from death and the flow of life. Second, holiness is first YHWH's act («אֲנִי יְהוָה מְקַדִּשְׁכֶם») and then the people's task, and the synopses of 19-22 keep that order. Third, the readings in the light of later Scripture appear in a synopsis only where later Scripture itself takes up the passage by its words (for example 12:8 with Luke 2:24, 16 with Hebrews, 19:18, 25:10 with Isa 61:1, 26:11-12); the other passages are stated in their own terms.
+
+## Step 7: corrections and handed-on matters
+
+I surveyed every speaker and addressee field of the matrix against the speech frames. Five corrections are recorded (corrections.jsonl): the speech frame of 1:1-2 (corr.1); the narrator wrongly given Moses' addressees at 10:16 (corr.2); the claim at 16:34b that supplies "Aaron" as the subject of «וַיַּעַשׂ» (corr.3); the speech of Moses inside 10:4 (corr.4); and the far passage of two links to 19:31 (corr.5, also in links.jsonl k1-k2). The speaker of 7:35-36 I left as it stands and handed on (H-Lev-08). The Greek of 16:34 reads a future passive («ποιηθήσεται»), which I noted under H-Lev-13.
+
+Seventeen matters are handed on (handed-on.jsonl, H-Lev-01 to H-Lev-17), the first being the signing of the reference of facts, which I verified but did not sign because my brief limits my writing to this folder.
