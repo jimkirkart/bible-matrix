@@ -619,3 +619,171 @@ The Open disagreements of the fifty units U0529-U0578 were read in full in the l
 **Decision and reason.** Two concepts, related. Jude 3 speaks of «τῇ ἅπαξ παραδοθείσῃ τοῖς ἁγίοις πίστει»: a thing handed over once to the saints, to be contended for. That is said of something received and passed on, not of the act of believing, which is each one's own. 1 Tim 1:19 sets the two side by side: holding faith, some made shipwreck «περὶ τὴν πίστιν». The same word serves both, but the authors speak of two things.
 
 **Change to the list.** None; U0647 stays its own unit, related to U0551.
+
+### U0552: justified in James and in Luke
+
+**Question.** Whether the James and Luke records of being justified (g07 entry E61) are one concept.
+
+**Entries and records.** U0552 and its open disagreement (a); g07.E61; the James and Luke records; Jas 2:21-25; Luke 16:15; 18:9-14. The pairs with U0662 and U0028 belong to the cross-unit questions and are not taken up here.
+
+**Options and support.** One: in both δικαιόω names God's verdict of righteousness on a person, and both set it against a righteousness claimed. Two: the grounds differ, faith acting in works in James, the humble sinner's plea for mercy in Luke.
+
+**Decision and reason.** One concept. Both speak of God's verdict on a person with the same verb: «Ἀβραὰμ ... οὐκ ἐξ ἔργων ἐδικαιώθη» (Jas 2:21), «κατέβη οὗτος δεδικαιωμένος» (Luke 18:14). Both set it against a claim: in Luke those «πεποιθότας ἐφ' ἑαυτοῖς ὅτι εἰσὶν δίκαιοι» (18:9) and «οἱ δικαιοῦντες ἑαυτοὺς ἐνώπιον τῶν ἀνθρώπων» while God knows the heart (16:15); in James the faith that only says (2:14-20). The grounds named differ, and they are features of the one verdict, not two ideas. How James stands to Paul stays open as recorded (H-Jas-03).
+
+**Change to the list.** None.
+
+### U0553: the lost in James and in Luke
+
+**Question.** Whether the James and Luke records of the lost sought and the wanderer turned back are one concept.
+
+**Entries and records.** U0553 and its open disagreement (a); g07.E62; Jas.P3.concept.33; Luke.P3.concept.08; Jas 5:19-20; Luke 1:16; 15:6-7, 24; 19:10; 22:32.
+
+**Options and support.** One: the sinner gone astray brought back from death to life in both. Two: in Luke God or the Son of Man seeks; in James one brother turns another.
+
+**Decision and reason.** One concept. James speaks of the sinner «ἐκ πλάνης ὁδοῦ αὐτοῦ» turned back and his soul saved «ἐκ θανάτου» (5:20); Luke of the son «νεκρὸς ἦν καὶ ἀνέζησεν, ἦν ἀπολωλὼς καὶ εὑρέθη» (15:24) and joy over «ἑνὶ ἁμαρτωλῷ μετανοοῦντι» (15:7). The difference of who turns does not divide them, since Luke too has men who turn others: John who «πολλοὺς ... ἐπιστρέψει ἐπὶ κύριον» (1:16), and Peter told «ἐπιστρέψας στήρισον τοὺς ἀδελφούς σου» (22:32).
+
+**Change to the list.** None.
+
+### U0553 and U0588: the straying sheep and the shepherd
+
+**Question.** Whether the shepherd to whom the straying sheep have returned (1 Pet 2:25, g07.E104, now U0588) belongs within U0553.
+
+**Entries and records.** U0553 (b); U0588; Ezek 34:16 (read first, in order of writing; Greek of the LXX as handed down); Luke 15:4-7; 19:10; 1 Pet 2:25; 5:2-4.
+
+**Options and support.** Within: Luke 19:10 and 1 Pet 2:25 both take up Ezek 34:16, «τὸ ἀπολωλὸς ζητήσω καὶ τὸ πλανώμενον ἐπιστρέψω». Apart: the 1 Peter record's concept is Christ as shepherd and overseer, with the elders' shepherding.
+
+**Decision and reason.** Two concepts, which meet where both take up Ezek 34:16. In 1 Peter the straying is told in one clause, «ἦτε γὰρ ὡς πρόβατα πλανώμενοι, ἀλλὰ ἐπεστράφητε νῦν», and the weight falls on him to whom they turned, «τὸν ποιμένα καὶ ἐπίσκοπον τῶν ψυχῶν ὑμῶν» (2:25), and then on the elders who shepherd under the chief shepherd (5:2-4). U0553 is the seeking and turning back of the lost. The prophet's one promise stands behind both.
+
+**Change to the list.** None. The meeting of U0553 and U0588 at 1 Pet 2:25 and Luke 19:10, by Ezek 34:16, may be recorded.
+
+### U0554: forgiveness in Matthew and in the letters
+
+**Question.** Whether the Matthew record of forgiveness is one concept with the forgiveness of Ephesians and Colossians (g10.E55).
+
+**Entries and records.** U0554 (d)(2); g10.E55; Matt 6:12, 14-15; 26:28; Eph 1:7; 4:32; Col 1:14; 3:13.
+
+**Options and support.** One: the same noun of God's forgiveness through Jesus' blood, and the same rule that the forgiven forgive. Two: Matthew does not use ἀπολύτρωσις, and warns that the unforgiving will not be forgiven.
+
+**Decision and reason.** One concept. Matthew's «τὸ αἷμά μου τῆς διαθήκης ... εἰς ἄφεσιν ἁμαρτιῶν» (26:28) and Ephesians' «τὴν ἀπολύτρωσιν διὰ τοῦ αἵματος αὐτοῦ, τὴν ἄφεσιν τῶν παραπτωμάτων» (1:7) name one forgiveness through one blood; and Eph 4:32 («χαριζόμενοι ἑαυτοῖς καθὼς καὶ ὁ θεὸς ... ἐχαρίσατο ὑμῖν») gives the rule of Matt 6:12. The warning of Matt 6:15 is the same rule stated from its other side; that the letters do not state it does not make another idea.
+
+**Change to the list.** None.
+
+### U0554: the coming redemption and the forgiveness of sins
+
+**Question.** Whether the redemption ahead (ἀπολύτρωσις, Eph 1:14; 4:30) is the same concept as the forgiveness of sins (U0554), or a neighbouring one (Rom 8:23, in U0773).
+
+**Entries and records.** U0554 (d)(3); g10.E55; Eph 1:7, 14; 4:30; Rom 8:23; U0773.
+
+**Options and support.** Same: Eph 1:7 sets redemption in apposition to forgiveness. Neighbouring: in 1:14 and 4:30 the redemption is ahead, a day to which believers are sealed, as the redemption of the body in Rom 8:23.
+
+**Decision and reason.** Two concepts: the coming redemption is not the forgiveness of sins. In Eph 1:7 redemption is possessed now and named as forgiveness, «ἔχομεν τὴν ἀπολύτρωσιν ... τὴν ἄφεσιν»; in 1:14 the Spirit is the pledge «εἰς ἀπολύτρωσιν τῆς περιποιήσεως», and in 4:30 believers are sealed «εἰς ἡμέραν ἀπολυτρώσεως», a day not yet come. What is awaited is not the forgiveness already had. Whether Eph 1:14 and 4:30 are one concept with Rom 8:23 «τὴν ἀπολύτρωσιν τοῦ σώματος ἡμῶν» (U0773), or with redemption in U0606, is not decided here.
+
+**Change to the list.** Eph 1:14 and 4:30 are not to stand among the passages of U0554 as forgiveness; U0554 related to the coming redemption may be recorded.
+
+### U0555: God's gift of repentance (2 Timothy) and the call to repent (Revelation)
+
+**Question.** Whether God's gift of repentance in 2 Timothy and the call to repent with its refusal in Revelation (g12.E22) are one concept.
+
+**Entries and records.** U0555 (d)(1); g12.E22; 2Tim.P3.CN19; Rev.P3.CON07; 2 Tim 2:25-26; Rev 2:5, 16, 21; 9:20; Acts 5:31; 11:18; 17:30.
+
+**Options and support.** One: both speak of μετάνοια of those in error or under judgement, both join it to deceit and Satan, and both speak of repentance as given. Two: a gift that brings to knowledge of the truth, against a command whose refusal is met by judgement.
+
+**Decision and reason.** One concept. Both books speak of giving: «μήποτε δώῃ αὐτοῖς ὁ θεὸς μετάνοιαν» (2 Tim 2:25) and «ἔδωκα αὐτῇ χρόνον ἵνα μετανοήσῃ» (Rev 2:21). Luke in Acts holds gift and command of one repentance: God exalted Jesus «δοῦναι μετάνοιαν τῷ Ἰσραὴλ» (5:31; 11:18) and «παραγγέλλει τοῖς ἀνθρώποις πάντας πανταχοῦ μετανοεῖν» (17:30). Gift and call are two sides of one turning. The referents in 2 Tim 2:26 are a separate question and are not decided here.
+
+**Change to the list.** None.
+
+### U0555: the fruit and the tree, and repentance
+
+**Question.** Whether the fruit worthy of repentance and the tree known by its fruit (g07.E96, Luke.P3.concept.51) are one concept with repentance (g07.E64), or a concept of their own to be taken out of U0555.
+
+**Entries and records.** U0555 (e); g07.E64, g07.E96, g10.E108; Luke.P3.concept.07, Luke.P3.concept.51, Matt.P3.concept.34; Isa 5:1-7; Matt 3:8-10; 7:16-20; 21:43; Luke 3:8-9; 6:43-44; 8:15; 13:3-9; 20:10.
+
+**Options and support.** One: Matthew joins repentance and its fruit in one record, and the saying of the tree returns from John's call. Two: g07 kept them apart, and the fruit entry also holds conduct by which God judges his people beyond the call to repent (the vineyard).
+
+**Decision and reason.** One concept. Both evangelists join the tree to the call to repent with the same words: «ποιήσατε οὖν καρπὸν ἄξιον τῆς μετανοίας ... πᾶν οὖν δένδρον μὴ ποιοῦν καρπὸν καλὸν ἐκκόπτεται καὶ εἰς πῦρ βάλλεται» (Matt 3:8-10; Luke 3:8-9), and Matthew gives the last clause again word for word at 7:19. Luke sets «ἐὰν μὴ μετανοῆτε πάντες ὡσαύτως ἀπολεῖσθε» (13:5) straight before the fig tree in which the owner seeks fruit and finds none (13:6-7). The fruit the owner seeks of his vineyard (Luke 20:10; Isa 5:1-7) is the conduct which the call to repent demands. The seed bearing fruit with patience (Luke 8:15) is the word bearing fruit and lies nearer U0352; it is not decided here.
+
+**Change to the list.** None.
+
+### U0556 and U0585: the day of visitation (1 Peter 2:12)
+
+**Question.** Whether "the day of visitation" on which the Gentiles glorify God (1 Pet 2:12), within the 1 Peter record of good conduct (g07.E101, now U0585), is the same concept as God's visitation of his people (U0556).
+
+**Entries and records.** U0556 (g07.E65); U0585; Isa 10:3 (read first; Hebrew and LXX); Luke 1:68; 7:16; 19:44; 1 Pet 2:12.
+
+**Options and support.** Same: the same noun of God's coming, with glorifying God at it (Luke 7:16). Apart: the 1 Peter record's concept is good conduct, and its day of visitation is future.
+
+**Decision and reason.** The phrase is the same concept as U0556; U0585 stays a concept of its own, and the two meet at 1 Pet 2:12. Peter's «ἐν ἡμέρᾳ ἐπισκοπῆς» is the phrase of Isa 10:3 («לְיוֹם פְּקֻדָּה»; LXX «ἐν τῇ ἡμέρᾳ τῆς ἐπισκοπῆς»), where it names the day God comes to his people to deal with them; Luke speaks of the same coming in «ἐπεσκέψατο» (1:68; 7:16) and «τὸν καιρὸν τῆς ἐπισκοπῆς σου» (19:44). That the day is future in 1 Peter and come in Luke does not make another idea: Isaiah's day too is ahead. What 1 Peter's record is about is the conduct by which the Gentiles come to glorify God at it; that is U0585's concept. Whether the visitation of 1 Pet 2:12 is for mercy or for judgement the text does not say, and it is not decided.
+
+**Change to the list.** None to the units; the meeting of U0556 and U0585 at 1 Pet 2:12 may be recorded, with 1 Pet 2:12 counted among the passages of U0556.
+
+### U0557: the Luke and 1 Peter records
+
+**Question.** Whether the Luke and 1 Peter records of God's people by mercy, not descent (g07.E67), are one concept.
+
+**Entries and records.** U0557 (a); g07.E67; Luke 3:8; 1 Pet 2:9-10; 3:6.
+
+**Options and support.** One: both state who belongs to God's people and the patriarchs' family, both deny that it rests on descent, both ground it in mercy, both name a patriarch's children by conduct. Two: Luke speaks of Israelites within Israel; 1 Peter of hearers given Israel's names.
+
+**Decision and reason.** One concept. Luke's «μὴ ἄρξησθε λέγειν ... Πατέρα ἔχομεν τὸν Ἀβραάμ, λέγω γὰρ ὑμῖν ὅτι δύναται ὁ θεὸς ἐκ τῶν λίθων τούτων ἐγεῖραι τέκνα τῷ Ἀβραάμ» (3:8) and Peter's «ἧς ἐγενήθητε τέκνα ἀγαθοποιοῦσαι» (3:6, Sarah's children by doing good) say the same: the patriarchs' children are made so by God and known by conduct, not by birth. Who Peter's hearers were by birth is a question handed on (H-1Pet-06) and does not change the idea.
+
+**Change to the list.** None.
+
+### U0557: Abraham's seed by promise, and Israel's names given to those not a people
+
+**Question.** Whether the two strands of U0557 (Abraham's children and seed by faith and promise, not descent; and Israel's names given to those who were not a people) are one concept or two.
+
+**Entries and records.** U0557 (b); g07.E67; g08.E96; g10.E06; g10.E18; Hos 2:25 (read first); Rom 9:6-8, 24-26; Gal 3:29; 1 Pet 2:9-10; Col 3:12.
+
+**Options and support.** One: g07.E67 holds both, and the agreed merges brought them together. Two: g08 and g10 kept them apart; Col 3:12 gives the names without naming Abraham.
+
+**Decision and reason.** One concept. Paul joins the two in one argument: «οὐδ' ὅτι εἰσὶν σπέρμα Ἀβραάμ, πάντες τέκνα ... οὐ τὰ τέκνα τῆς σαρκὸς ταῦτα τέκνα τοῦ θεοῦ, ἀλλὰ τὰ τέκνα τῆς ἐπαγγελίας λογίζεται εἰς σπέρμα» (Rom 9:7-8), and then, of those called «οὐ μόνον ἐξ Ἰουδαίων ἀλλὰ καὶ ἐξ ἐθνῶν», «Καλέσω τὸν οὐ λαόν μου λαόν μου» (9:24-25), from Hosea. Peter uses the same Hosea text and the patriarch's family in one letter (1 Pet 2:10; 3:6). That Col 3:12 does not name Abraham makes it one place of the concept, not another concept. This is later disclosure; Hosea's "not my people" was first spoken to Israel, and who they are is a referent question not decided here.
+
+**Change to the list.** None; the unit stays undivided.
+
+### U0558 and U0559: the plan of God and the fulfilment of Scripture
+
+**Question.** Whether the fulfilment of Scripture (U0559, with g07.E69 and g11.091) is one concept with the plan of God and what must be (U0558), or a concept of its own.
+
+**Entries and records.** U0558 (c)(d); U0559 (f)(h); g07.E68, g07.E69, g10.E34, g11.090, g11.091; Matt 26:54-56; Luke 4:43; 24:44; Acts 2:23; 3:18; Rom 15:4.
+
+**Options and support.** One: δεῖ is joined to what is written (Luke 24:44; Matt 26:54). Two: necessity stands not tied to Scripture (Luke 2:49; 4:43), and the Scriptures are spoken of as written for later readers without necessity (Rom 15:4).
+
+**Decision and reason.** Two concepts, overlapping where δεῖ is joined to what is written. Luke has «δεῖ πληρωθῆναι πάντα τὰ γεγραμμένα» (24:44), and Matthew «πῶς οὖν πληρωθῶσιν αἱ γραφαὶ ὅτι οὕτως δεῖ γενέσθαι» (26:54); Acts says «ὁ δὲ θεὸς ἃ προκατήγγειλεν διὰ στόματος πάντων τῶν προφητῶν ... ἐπλήρωσεν οὕτως» (3:18), close to «τῇ ὡρισμένῃ βουλῇ» (2:23). But each stands without the other: «εὐαγγελίσασθαί με δεῖ τὴν βασιλείαν» (Luke 4:43) names no Scripture, and «ὅσα γὰρ προεγράφη, εἰς τὴν ἡμετέραν διδασκαλίαν ἐγράφη» (Rom 15:4) no necessity. Whether U0559 stands beneath U0558 or only beside it is a question of relation, recorded as disputed, and is not decided here.
+
+**Change to the list.** None.
+
+### U0559: Scripture's origin and use, and its fulfilment
+
+**Question.** Whether the two strands of U0559 (the fulfilment of what the prophets wrote of the Christ; and what Scripture is and for whom it was written) are one concept or two.
+
+**Entries and records.** U0559 (b); g07.E69, g09.41, g10.E34, g11.091, g12.E31; 1 Pet 1:10-12; 2 Tim 3:15-16; Rom 1:2; 15:4; 16:26; 2 Pet 1:19-21.
+
+**Options and support.** One: several entries hold both. Two: g12.E31 and g09.41 speak of Scripture's origin and use and name no fulfilment.
+
+**Decision and reason.** One concept. The same authors join the strands. Peter: the Spirit of Christ in the prophets «προμαρτυρόμενον τὰ εἰς Χριστὸν παθήματα», and «οὐχ ἑαυτοῖς ὑμῖν δὲ διηκόνουν αὐτά» (1 Pet 1:11-12), origin, fulfilment and later hearers in one sentence. Paul: the gospel «προεπηγγείλατο διὰ τῶν προφητῶν αὐτοῦ ἐν γραφαῖς ἁγίαις» (Rom 1:2), made known «διὰ γραφῶν προφητικῶν» (16:26), written «εἰς τὴν ἡμετέραν διδασκαλίαν» (15:4); and the sacred writings «τὰ δυνάμενά σε σοφίσαι εἰς σωτηρίαν διὰ πίστεως τῆς ἐν Χριστῷ Ἰησοῦ», God-breathed (2 Tim 3:15-16). Records that name only one side are places of the one concept. The questions handed on (2Tim.P3.H04; H-2Pet-03; H-2Pet-07) are not decided.
+
+**Change to the list.** None; the unit stays undivided.
+
+### U0559: the 2 Peter and 1 Corinthians records
+
+**Question.** Whether the 2 Peter record (where Scripture comes from) and the 1 Corinthians record (for whom it is written) merged by g09 are one concept.
+
+**Entries and records.** U0559 (d); g09.41; 2Pet.P3.concept.15; 1Cor.P3.CON20; 2 Pet 1:19-21; 1 Cor 10:11; 1 Pet 1:12.
+
+**Options and support.** One: both take the prophetic Scriptures as God's word addressed to the present readers until the end. Two: one speaks of origin, the other of address.
+
+**Decision and reason.** One concept, for the reason of the previous question. 2 Peter itself speaks of the prophetic word as for its readers «ἕως οὗ ἡμέρα διαυγάσῃ» (1:19) as well as of its source, «ὑπὸ πνεύματος ἁγίου φερόμενοι ἐλάλησαν ἀπὸ θεοῦ ἄνθρωποι» (1:21); 1 Corinthians says «ἐγράφη δὲ πρὸς νουθεσίαν ἡμῶν, εἰς οὓς τὰ τέλη τῶν αἰώνων κατήντηκεν» (10:11). Both speak of Scripture as the word given beforehand for those at the end; 1 Pet 1:12 holds origin and address together.
+
+**Change to the list.** None.
+
+### U0559: the Romans and Matthew records
+
+**Question.** Whether Romans' "promised beforehand ... witnessed ... written for us" and Matthew's "fulfilled" (g10.E34) are one concept.
+
+**Entries and records.** U0559 (e); g10.E34; Rom.P3.concept.22; Matt.P3.concept.03; Rom 1:2; 3:21; 15:4; 16:26; Matt 5:17; 26:56.
+
+**Options and support.** One: both say the prophets' word points to and is realised in Jesus, both use "the Law and the Prophets", both name the writings of the prophets. Two: Matthew turns on πληρόω, Romans on promise, witness and instruction.
+
+**Decision and reason.** One concept. Matthew's «ἵνα πληρωθῶσιν αἱ γραφαὶ τῶν προφητῶν» (26:56) and Romans' «διὰ γραφῶν προφητικῶν» (16:26) name the same writings, and both say they speak of what has come in Jesus: «ὃ προεπηγγείλατο διὰ τῶν προφητῶν αὐτοῦ» (Rom 1:2), «μαρτυρουμένη ὑπὸ τοῦ νόμου καὶ τῶν προφητῶν» (3:21), and «οὐκ ἦλθον καταλῦσαι ἀλλὰ πληρῶσαι» of the Law and the Prophets (Matt 5:17). Promise and fulfilment are the two ends of one word.
+
+**Change to the list.** None.
