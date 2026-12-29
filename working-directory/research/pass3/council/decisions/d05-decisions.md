@@ -2,7 +2,7 @@
 
 Pass 3 standing council, before the concept studies. These decisions answer the disagreements of the approved list (`concept-list.md`) in the share of member d05. Nothing in the list has been changed: each "Change to the list" is what the decision requires, and it is made only when the project director approves it. The passages were read in the compact text of each book (`source/bible/<book>/pass3/prep/text.md`), in the order of writing given by the reference of facts, and the Greek Old Testament in the CCAT text of Rahlfs in the project's source library.
 
-SUMMARY_PLACEHOLDER
+**Summary.** 52 questions taken up: 18 cross-unit questions (the nine groups of `cross_unit_questions`) and 34 questions within units U0265-U0342 not covered by the cross-unit pairs of any share. Decided as one concept: 18, of which 3 are merges of two units (U0859 into U0114, section 14; U0747 into U0666, section 18; U0315 into U0052, section 45) and 15 hold a unit or a disputed reach together as one concept (sections 19, 20, 21, 24, 27, 30, 31, 36, 37, 38, 39, 41, 43, 51, 52). Decided as two concepts: 34, of which 2 are divisions of a unit (U0282, section 28; U0337, section 50, with the second sense joining U0379) and 32 keep two units or two ideas apart, with their relation stated (narrower, overlapping or related). Kept open: none; in section 25 the placing of the removed idea (a narrower concept beneath U0352, or a name in its Includes) is left to the project director, and in sections 27, 34 and 50 a placement or a further relation outside the question is named as not decided here.
 
 ## Cross-unit questions
 
@@ -491,3 +491,257 @@ SUMMARY_PLACEHOLDER
 **Decision and reason.** U0295 is its own concept, and Hos 13:5 belongs to it. The idea of Amos 3:2 is YHWH's knowing of Israel, his choosing them out of all families, as the ground of reckoning; Hos 13:5-8 states the same idea in the same verb and turns it to judgement in the same way, so the two books return to one idea. It is not one with U0276, whose idea is the wilderness as the time of Israel's beginning with YHWH (Hos 9:10; 2:16-17); the wilderness is only the setting of 13:5. It is not the same as Israel's knowing of YHWH, which is the centre of U0308. Whether it is placed beneath U0308 is a placement, which this question does not decide.
 
 **Change to the list.** Add Hos 13:5-8 to the Includes of U0295 as passages its concept study reads, naming Hos.P3.concept.3 and Hos.P3.concept.24 as the records that hold them. The option "one concept with U0276" in the first item under U0295 is closed with this decision; the placement beneath U0308 remains open.
+
+## 35. U0297 (YHWH, judge of all the nations) and U0268 (The day of YHWH): the day upon the nations
+
+**Question.** Within the g03 entry: whether YHWH's judgement of the nations is one concept with the day of YHWH in Obadiah, which is "upon all the nations" (Obad 15), or two concepts that meet in Edom.
+
+**Entries and records.** U0297: g03-nationsjudge (Amos.P3.concept.7), G05-076 (Jer.P3.concept.28). U0268 as in section 19.
+
+**Options and support.**
+- One concept. Obad 15 «כִּי־קָרוֹב יוֹם־יְהוָה עַל־כָּל־הַגּוֹיִם»; Joel 4:12, 14 «כִּי שָׁם אֵשֵׁב לִשְׁפֹּט אֶת־כָּל־הַגּוֹיִם ... כִּי קָרוֹב יוֹם יְהוָה בְּעֵמֶק הֶחָרוּץ»: the judgement of the nations is set on the day.
+- Two concepts. Amos's oracles on the nations, which judge Edom too (1:11-12), are not set on the day of YHWH, and Amos's day falls on Israel (5:18-20); Jeremiah's oracles on the nations are spoken without the day as their frame (Jer 25:31 «כִּי רִיב לַיהוָה בַּגּוֹיִם»).
+
+**Decision and reason.** Two concepts that overlap. YHWH's judging of the nations is an idea the text states with or without the day (Amos 1:3-2:3; Jer 25; 46-51), and the day of YHWH falls on Israel as well as on the nations (section 19). Where the text sets the judgement of the nations on the day (Obad 15; Joel 4:12-14), the two concepts meet; that is an overlap, not one concept.
+
+**Change to the list.** No merge. Record under both units the relation "overlaps where the day falls on the nations (Obad 15; Joel 4:12-14)". The first item under U0297 is closed with this decision.
+
+## 36. U0297 (YHWH, judge of all the nations): the restoration of the nations
+
+**Question.** A difference of reach between the merged entries: G05-076 includes the restoration of the nations and their coming to YHWH (Jer 12:14-17; 16:19; 48:47), which the Amos record does not hold; whether that restoration is part of this concept or a related one.
+
+**Entries and records.** As in section 35.
+
+**Options and support.**
+- Within the concept. Jeremiah sets the restoration inside the oracles of judgement on the nations and counts it as part of the judgement: «וְשַׁבְתִּי שְׁבוּת־מוֹאָב בְּאַחֲרִית הַיָּמִים נְאֻם־יְהוָה עַד־הֵנָּה מִשְׁפַּט מוֹאָב» (48:47); «וְאַחֲרֵי־כֵן אָשִׁיב אֶת־שְׁבוּת בְּנֵי־עַמּוֹן» (49:6); Elam (49:39); the evil neighbours plucked up and then pitied and returned, if they learn the ways of YHWH's people (12:14-17).
+- A related concept. The nations' coming to YHWH (Jer 16:19 «אֵלֶיךָ גּוֹיִם יָבֹאוּ מֵאַפְסֵי־אָרֶץ») is held in U0333 (the nations come to YHWH).
+
+**Decision and reason.** Within the concept, for the restoration that Jeremiah sets inside the judgement of a nation; outside it, for the nations' coming to worship YHWH. Jer 48:47 marks the restoration of Moab as the close of "the judgement of Moab", so the text itself makes it part of YHWH's judging of that nation. Jer 16:19 is a different idea, the nations coming to YHWH and confessing that their fathers inherited lies, which is U0333; it is an overlap of the two units.
+
+**Change to the list.** None to the units. The Includes of U0297 should state that the restoration of fortunes that Jeremiah sets within the judgement of a nation (Jer 12:14-17; 46:26; 48:47; 49:6, 39) is within the concept, and name Jer 16:19 as held in U0333. The second item under U0297 is closed with this decision.
+
+## 37. U0301 (Exile: removal from YHWH's presence and from the land): the exile of the nations
+
+**Question.** A difference of reach between the merged entries: g03-exile includes the exile of the nations (Amos 1:5, 15) and the reversal (9:15); G05-016 is the removal of Israel and Judah from YHWH's presence and holds no return. Whether the exile of the nations is within the concept.
+
+**Entries and records.** U0301: g03-exile (Amos.P3.concept.24), G05-016 (1Kgs.P3.concept.08, 2Kgs.P3.concept.15).
+
+**Options and support.**
+- Within. Amos gives the nations and Israel the same sentence in the same verb and builds them as one series: «וְגָלוּ עַם־אֲרָם קִירָה» (1:5); «וְהָלַךְ מַלְכָּם בַּגּוֹלָה» (1:15); «וְיִשְׂרָאֵל גָּלֹה יִגְלֶה מֵעַל אַדְמָתוֹ» (7:11, 17); «וְהִגְלֵיתִי אֶתְכֶם מֵהָלְאָה לְדַמָּשֶׂק» (5:27); and YHWH moves the peoples as he moved Israel (9:7).
+- Outside. Kings names the exile as removal "from before YHWH's face" (2 Kgs 17:23 «עַד אֲשֶׁר־הֵסִיר יְהוָה אֶת־יִשְׂרָאֵל מֵעַל פָּנָיו ... וַיִּגֶל יִשְׂרָאֵל מֵעַל אַדְמָתוֹ»), which is said of his own people only.
+
+**Decision and reason.** Within. The idea the unit holds is YHWH's removal of a people from its land as his judgement; Amos states it of the nations and of Israel in one series and in one verb, so for Amos it is one idea. Removal from YHWH's presence is the form it takes for Israel and Judah, whom he had set before his face in his land, and Kings states that form. The return (Amos 9:15) is the reversal of the same exile, and its relation to U0274 is not a question of this item.
+
+**Change to the list.** None to the unit. Its Includes should state that the exile of the nations in Amos is within it, with removal from YHWH's presence as the form it takes for his people. The first item under U0301 is closed with this decision.
+
+## 38. U0302 (The remnant) and U0303 (An escaped remnant on Mount Zion), and g03-remnant with g06.45
+
+**Question.** Within the g03 entry: whether Obadiah's escaped remnant (U0303) and Amos's remnant are one concept; and within the unit, whether g03-remnant and g06.45 (the remnant of the return) are one idea, which g03 judged and g06 did not.
+
+**Entries and records.** U0302: g03-remnant (Amos.P3.concept.26), g04.19 (Mic.P3.concept.3, Isa.P3.CON08, Zeph.P3.concept.8), G05-017 (Jer.P3.concept.15, Ezek.concept.24, 1Kgs.P3.concept.18, 2Kgs.P3.concept.16), g06.45 (Hag.concept.16, Zech.P3.concept.28, Ezra.concept.10). U0303: g03-escaped (Obad.P3.CON06). The agreed relation places U0303 beneath U0302.
+
+**Options and support.**
+- One concept with two faces, Obadiah beneath. The words are joined in one place by the text itself: «כִּי מִירוּשָׁלִַם תֵּצֵא שְׁאֵרִית וּפְלֵיטָה מֵהַר צִיּוֹן» (Isa 37:32); «שְׁאָר יִשְׂרָאֵל וּפְלֵיטַת בֵּית־יַעֲקֹב» (Isa 10:20); Joel 3:5 «כִּי בְּהַר־צִיּוֹן וּבִירוּשָׁלִַם תִּהְיֶה פְלֵיטָה כַּאֲשֶׁר אָמַר יְהוָה וּבַשְּׂרִידִים» takes up Obad 17; Ezra joins them for the people of the return: «לְהַשְׁאִיר לָנוּ פְּלֵיטָה» (9:8), «לְאֵין שְׁאֵרִית וּפְלֵיטָה» (9:14), «כִּי־נִשְׁאַרְנוּ פְלֵיטָה» (9:15).
+- One concept for the escaped of Obadiah and the preserved remnant of Amos 9:8, with the remnant as the measure of loss outside it.
+- Two concepts. The Obadiah record excludes survivors whom YHWH does not preserve; the Amos record includes the remnant as the measure of loss (3:12; 5:3).
+
+**Decision and reason.** One concept, with U0303 narrower beneath it, as agreed. The text joins שְׁאֵרִית and פְּלֵיטָה in the same sentences, on the same mountain, and Joel cites Obadiah's escape as a word already spoken; Ezra uses both of the remnant that returned. So the remnant YHWH leaves (Amos 9:8 «אֶפֶס כִּי לֹא הַשְׁמֵיד אַשְׁמִיד אֶת־בֵּית יַעֲקֹב»), the escaped on Zion, and the remnant of the return are one idea. g03-remnant and g06.45 are therefore the same idea, as g03 judged. Obadiah's escape on Zion keeps its own narrower entry, as the form of the remnant given on the day on Mount Zion.
+
+**Change to the list.** None to the units; the agreed relation stands. The first item under U0302, the item between g03-remnant and g06.45, and the item under U0303 are closed with this decision.
+
+## 39. U0302 (The remnant): the remnant that perishes and the remnant of the nations
+
+**Question.** A difference of reach among the merged entries: whether the remnant that perishes (Amos 1:8; Jer 44:14), the remnant of the nations (Amos 9:12), the remnant of Baal (Zeph 1:4) and the remnant as the measure of loss (Amos 3:12; 5:3) are within the concept.
+
+**Entries and records.** As in section 38.
+
+**Options and support.**
+- Within. The same nouns are used: «וְאָבְדוּ שְׁאֵרִית פְּלִשְׁתִּים» (Amos 1:8); «וְלֹא יִהְיֶה פָּלִיט וְשָׂרִיד לִשְׁאֵרִית יְהוּדָה הַבָּאִים לָגוּר־שָׁם בְּאֶרֶץ מִצְרָיִם» (Jer 44:14); «אֶת־שְׁאָר הַבַּעַל» (Zeph 1:4); «כֵּן יִנָּצְלוּ בְּנֵי יִשְׂרָאֵל» (Amos 3:12); «הָעִיר הַיֹּצֵאת אֶלֶף תַּשְׁאִיר מֵאָה» (5:3).
+- Outside. g04.19 excludes the remnant of other nations and of Baal and says that in every place YHWH is the agent; g06.45 excludes every survivor regardless of the return.
+
+**Decision and reason.** Partly within. The concept is the remnant that YHWH leaves through his judgement. Where the noun only means "those left over", of a people or a worship that is to be cut off (Amos 1:8; Zeph 1:4; Jer 44:14, the remnant in Egypt), the word is used without the idea, and the specification forbids making one concept of one word; those places are outside it. The remnant as the measure of loss in Amos is within it: Amos speaks of what YHWH leaves of Israel through the judgement (3:12 uses the verb of rescue, «יַצִּיל ... יִנָּצְלוּ»; 5:3 «לְבֵית יִשְׂרָאֵל»), and he sets it against the hope of grace for "the remnant of Joseph" (5:15) and the preserved house of Jacob (9:8-9); the smallness is the judgement side of the same idea. The remnant of Edom and of the nations called by YHWH's name (Amos 9:12) is the object of Israel's possession, not a remnant YHWH preserves for himself, and lies outside it (it is held in U0235).
+
+**Change to the list.** None to the units. The Includes and excludes of U0302 should state: included, the remnant as the measure of what is left of Israel through judgement (Amos 3:12; 5:3); excluded, the noun where it means only those left of a people or a worship to be cut off (Amos 1:8; Zeph 1:4; Jer 44:14), and the remnant of the nations of Amos 9:12 (held in U0235). The item on the difference of reach is closed with this decision.
+
+## 40. U0305 (The covenant as marriage) and U0244 (Bride and bridegroom, the wedding and its joy)
+
+**Question.** Within the g03 entry (by its reference to g03-bride): whether the human marriage of the Song and of Proverbs and the covenant marriage of YHWH and Israel in Hosea are one concept, a general concept with particular forms, or two concepts related by a figure.
+
+**Entries and records.** U0305: g03-marriage (Hos.P3.concept.1), G05-006 (Ezek.concept.14). U0244: g03-bride (Song.P3.concept.8). Records named in the question: Song.P3.concept.8 and 11; Prov.P3.concept.4 and 23; Hos.P3.concept.1.
+
+**Options and support.**
+- One concept, or a general concept with forms. Proverbs calls marriage "the covenant of her God": «הַעֹזֶבֶת אַלּוּף נְעוּרֶיהָ וְאֶת־בְּרִית אֱלֹהֶיהָ שָׁכֵחָה» (Prov 2:17), and Malachi «וְהִיא חֲבֶרְתְּךָ וְאֵשֶׁת בְּרִיתֶךָ» (2:14); the Song and Proverbs share the man's own spring and well (Song 4:12, 15; Prov 5:15-18); Hosea makes the prophet's marriage the sign of the covenant and grounds the human love in YHWH's: «לֵךְ אֱהַב־אִשָּׁה ... כְּאַהֲבַת יְהוָה אֶת־בְּנֵי יִשְׂרָאֵל» (Hos 3:1; also 1:2).
+- Two concepts related by a figure. The Song speaks of no covenant with God and is not shown to be taken up by the places that use the bride of God and his people; in Hosea the marriage stands for the covenant (2:18 «תִּקְרְאִי אִישִׁי»; 2:21-22 «וְאֵרַשְׂתִּיךְ לִי לְעוֹלָם ... וְיָדַעַתְּ אֶת־יְהוָה»), and the Hosea record excludes marriage as a picture of private devotion apart from the people.
+
+**Decision and reason.** Two concepts, related by a figure. In Hosea the husband is YHWH and the wife is his people; in the Song and in Proverbs the husband and wife are a man and a woman. Hosea uses the human bond to speak of the divine one and grounds the prophet's love in YHWH's love, and Proverbs and Malachi name human marriage a covenant before God; these are relations between the two ideas, and they do not make the human marriage the covenant of YHWH with Israel. The text never reads the Song's love of YHWH. Later Scripture keeps the same distinction when it joins them: Eph 5:31-32 quotes the joining of man and wife and says «τὸ μυστήριον τοῦτο μέγα ἐστίν, ἐγὼ δὲ λέγω εἰς Χριστὸν καὶ εἰς τὴν ἐκκλησίαν», speaking of the one through the other; that disclosure is recorded apart and does not make the Song's hearers understand it so.
+
+**Change to the list.** No merge. Record under both units the relation "related by a figure: the human marriage the figure through which the covenant of YHWH with his people is spoken (Hos 1:2; 3:1); marriage itself a covenant before God (Prov 2:17; Mal 2:14)". The first item under U0305 is closed with this decision.
+
+## 41. U0308 (Knowing God): the Colossians and Philippians records, and g10.E83 in the unit
+
+**Question.** Within the g10 entry: whether the Colossians and Philippians records speak of one idea; and within the unit, whether E83 (knowledge and wisdom of God in Christ) belongs to the concept, or is a narrower or related concept.
+
+**Entries and records.** U0308: g03-knowledge (Hos.P3.concept.3), G05-040 (Jer.P3.concept.09), g08.E12 (1John.P3.concept.9, Gal.P3.K032), g09 33 (2Pet.P3.concept.1, 1Cor.P3.CON14), g10.E83 (Col.concept.23, Phil.P3.C.014). g10 judged E83 related but distinct from g03-knowledge, G05-040 and g08.E12; g09 and g10 judged E83 and g09 33 the same idea.
+
+**Options and support.**
+- One idea, and E83 within the concept. Colossians names knowledge of God in the words of 2 Peter: «αὐξανόμενοι τῇ ἐπιγνώσει τοῦ θεοῦ» (Col 1:10), «ἐν ἐπιγνώσει τοῦ θεοῦ καὶ Ἰησοῦ τοῦ κυρίου ἡμῶν» (2 Pet 1:2), joined to a walk worthy of the Lord (Col 1:10), as 1 John joins knowing him to keeping his commandments (2:3-4). Philippians sets knowing Christ above every other ground of boast, «διὰ τὸ ὑπερέχον τῆς γνώσεως Χριστοῦ Ἰησοῦ τοῦ κυρίου μου» (3:8), as Jer 9:22-23 sets knowing YHWH above wisdom, might and riches («כִּי אִם־בְּזֹאת יִתְהַלֵּל הַמִּתְהַלֵּל הַשְׂכֵּל וְיָדֹעַ אוֹתִי»), which 1 Cor 1:31 takes up.
+- Related or narrower. The Colossians record is defined by wisdom set against a show of wisdom (Col 2:3 «ἐν ᾧ εἰσιν πάντες οἱ θησαυροὶ τῆς σοφίας καὶ γνώσεως ἀπόκρυφοι»; 3:16; 4:5), the Philippians record by knowing Christ through sharing his resurrection and sufferings (3:10).
+
+**Decision and reason.** One idea in the two records, and E83 belongs to the concept. Both records make knowledge of God, or of Christ, the aim of the apostle's prayer and the matter of his life (Phil 1:9; 3:8-10; Col 1:9-10; 2:2), and Colossians uses the very expression ἐπίγνωσις τοῦ θεοῦ that holds the rest of the unit together. The wisdom hidden in Christ and the sharing of his sufferings are parts of how these letters speak of that knowing, which the concept study sets out; they do not make another concept. The members' "related but distinct" judgements rest on the setting (Israel's knowledge lost, the church's knowledge in Christ), which is the timeline of one concept, recorded with what later Scripture discloses kept apart.
+
+**Change to the list.** None; the unit is not divided. The item within the g10 entry and the item on pairs not agreed are closed with this decision.
+
+## 42. U0308 (Knowing God) and U0125 (YHWH is one: YHWH alone is God): "know that YHWH is God"
+
+**Question.** Within the g05 entry, for the project director's judgement: whether 1 Kings' "know that YHWH is God" (G05-064, in U0125) is the same concept as Jeremiah's knowing YHWH. (The part of the same item on Ezekiel's formula of recognition, U0054, is the pair U0054-U0308, which another share decides.)
+
+**Entries and records.** U0308: G05-040 (Jer.P3.concept.09) and the other entries. U0125: G05-064 and the other entries of that unit. The g05 entry kept them apart.
+
+**Options and support.**
+- One concept. Both use the verb ידע with YHWH: «וְיֵדְעוּ הָעָם הַזֶּה כִּי־אַתָּה יְהוָה הָאֱלֹהִים» (1 Kgs 18:37); «לְמַעַן דַּעַת כָּל־עַמֵּי הָאָרֶץ כִּי יְהוָה הוּא הָאֱלֹהִים אֵין עוֹד» (8:60); «כִּי־כוּלָּם יֵדְעוּ אוֹתִי» (Jer 31:34).
+- Two concepts. In 1 Kings the knowing is a recognition that YHWH, and not another, is God, worked by his act on Carmel and answered with the confession «יְהוָה הוּא הָאֱלֹהִים» (18:39); in Jeremiah knowing YHWH is a standing of the heart and of conduct: «דָּן דִּין־עָנִי וְאֶבְיוֹן אָז טוֹב הֲלוֹא־הִיא הַדַּעַת אֹתִי» (22:16), boasting in knowing him (9:23), and the knowing given in the new covenant (31:34).
+
+**Decision and reason.** Two concepts, related. The construction marks the difference: "to know that (כִּי) YHWH is God" has a statement as its object and belongs with the confession of U0125; "to know YHWH" has YHWH himself as its object and is the bond of relation and obedience that U0308 holds. The recognition can lead to the bond, which is the relation between them; the text does not make them one.
+
+**Change to the list.** No merge. Record under both units the relation "related: the recognition that YHWH is God (1 Kgs 8:60; 18:37-39) and the knowing of YHWH (Jer 9:23; 22:16; 31:34)". The U0125 part of the item within the g05 entry under U0308 is closed with this decision.
+
+## 43. U0310 (YHWH strikes and heals): Nahum's incurable wound
+
+**Question.** Within the g04 entry: whether Nahum's incurable wound is the same idea as YHWH's striking and healing.
+
+**Entries and records.** U0310: g03-healer (Hos.P3.concept.16), g04.13 (Nah.P3.concept.18, Isa.P3.CON24).
+
+**Options and support.**
+- The same idea. The Nahum record defines its concept as the ruin of a people pictured as a fracture or wound, healed by the LORD or not, and names Isa 1:5-6; 53:5 and Jer 30:12-17.
+- Not the same. Nah 3:19 does not name YHWH as the one who struck or who refuses to heal; the Isaiah and Hosea records make YHWH's striking and healing the core (Hos 6:1 «כִּי הוּא טָרָף וְיִרְפָּאֵנוּ יַךְ וְיַחְבְּשֵׁנוּ»).
+
+**Decision and reason.** The same idea; the unit is not divided. Nahum's words are Jeremiah's: «אֵין־כֵּהָה לְשִׁבְרֶךָ נַחְלָה מַכָּתֶךָ» (Nah 3:19) and «אָנוּשׁ לְשִׁבְרֵךְ נַחְלָה מַכָּתֵךְ» (Jer 30:12), where YHWH then says «וּמִמַּכּוֹתַיִךְ אֶרְפָּאֵךְ» (30:17). In Nahum the one who brings the wound is named in the same oracle: «הִנְנִי אֵלַיִךְ נְאֻם יְהוָה צְבָאוֹת» (3:5). The wound left unhealed on Nineveh and the wound healed on Zion are the two outcomes of the one idea, as the unit's name already says.
+
+**Change to the list.** None; the item within the g04 entry is closed with this decision.
+
+## 44. U0314 (Jacob the father set before his children) and U0271 (The brother wronged)
+
+**Question.** Within the g03 entry: whether Hosea's Jacob and Obadiah's brothers belong together.
+
+**Entries and records.** U0314: g03-jacob (Hos.P3.concept.23). U0271: g03-brother (Obad.P3.CON02).
+
+**Options and support.**
+- Together. Both rest on the Genesis story of the twins: «בַּבֶּטֶן עָקַב אֶת־אָחִיו» (Hos 12:4); «מֵחֲמַס אָחִיךָ יַעֲקֹב» (Obad 10).
+- Apart. Hosea's Jacob is the father whose deceit and striving Israel repeats, set before his children for judgement and as a pattern of seeking (Hos 12:3-5); Obadiah's Jacob is the wronged brother, and the subject is Esau's violence and gloating (Obad 10-12).
+
+**Decision and reason.** Two concepts. The books use the same story for opposite ends: in Hosea Jacob is the one judged, and in Obadiah he is the one wronged. No wording but the names and the story is shared, and no record joins them; the shared story is a relation of referent, not one idea.
+
+**Change to the list.** No merge; the item under U0314 is closed with this decision.
+
+## 45. U0315 (YHWH's pardon by his name, and his oath to the fathers) and U0052 (The name proclaimed)
+
+**Question.** Within the g04 entry: whether Micah's hymn of pardon should be merged into the proclamation of the name rather than written beneath it.
+
+**Entries and records.** U0315: g04.01.1 (Mic.P3.concept.10). U0052: g01-053 (Exod.P3.CON21, Ps.P3.CON02, Num.P3.C.007), g03-name (Jonah.P3.concept.01), g04.01 (Nah.P3.concept.1, Joel.P3.concept.3). g04 judged its own entry narrower than g01-053; g01 did not judge the pair.
+
+**Options and support.**
+- Merge. Mic 7:18-20 takes up the words of Exod 34:6-7, more of them than Nahum or Joel does: «נֹשֵׂא עָוֺן וְעֹבֵר עַל־פֶּשַׁע» (Exod 34:7 «נֹשֵׂא עָוֺן וָפֶשַׁע»), «לֹא־הֶחֱזִיק לָעַד אַפּוֹ» (with «אֶרֶךְ אַפַּיִם»), «כִּי־חָפֵץ חֶסֶד הוּא», «יְרַחֲמֵנוּ» (with «רַחוּם»), and «תִּתֵּן אֱמֶת לְיַעֲקֹב חֶסֶד לְאַבְרָהָם» (with «וְרַב־חֶסֶד וֶאֱמֶת»). U0052 already merges the records of Nahum (Nah 1:3, one member of the proclamation) and Joel (Joel 2:13) on the same footing.
+- Narrower. The Micah record joins the pardon to the oath to the fathers (7:20) and to the remnant, which lie outside the proclamation, and its idea is the bearing of iniquity, one member of the name.
+
+**Decision and reason.** Merge: one concept. The hymn is a confession of YHWH in the words of his proclaimed name, as the Joel and Nahum passages are, and it takes up more members of it than they do; to keep it beneath the name while the other take-ups are merged in it would treat like records unlike. The incomparability («מִי־אֵל כָּמוֹךָ») and the oath to the fathers are the hymn's own setting of the name, as Joel's call to return and Nahum's oracle on Nineveh are theirs; the oath is a relation of the merged unit to U0014.
+
+**Change to the list.** Merge U0315 into U0052, which keeps its number and name. Add Mic.P3.concept.10 (g04.01.1) to its Merged records and Micah to its Books; add «מִי־אֵל כָּמוֹךָ נֹשֵׂא עָוֺן וְעֹבֵר עַל־פֶּשַׁע» (Mic 7:18) to its Original terms and Mic 7:18-20 to its Includes. U0315's relations pass to U0052 as they stand: U0198 under Contains [recorded: g04.01.1], U0100 under Belongs to [one member: g04.01.1], and the relation "related: the oath to the fathers (Mic 7:20)" to U0014.
+
+## 46. U0321 (YHWH's coming as warrior) and U0485 (The Lord's coming to his temple)
+
+**Question.** Within the g06 entry: whether YHWH's coming in Zechariah 14 and the Lord's coming to his temple in Malachi are one coming.
+
+**Entries and records.** U0321: g04.06 (Nah.P3.concept.6, Hab.P3.concept.10), g06.07 (Zech.P3.concept.25). U0485: the Malachi entry of the Lord's coming to his temple. The g06 member kept them apart.
+
+**Options and support.**
+- One coming. Both are YHWH's own coming on his day: «וּבָא יְהוָה אֱלֹהַי כָּל־קְדֹשִׁים עִמָּךְ» (Zech 14:5); «וּפִתְאֹם יָבוֹא אֶל־הֵיכָלוֹ הָאָדוֹן ... וּמִי מְכַלְכֵּל אֶת־יוֹם בּוֹאוֹ» (Mal 3:1-2), and Mal 3:2 «וּמִי הָעֹמֵד» asks Nahum's question (Nah 1:6 «לִפְנֵי זַעְמוֹ מִי יַעֲמוֹד»).
+- Two. In Zechariah, Nahum and Habakkuk YHWH comes as warrior against the nations and creation gives way (Zech 14:3-4; Nah 1:5; Hab 3:3, 6); in Malachi the Lord comes after his messenger to his temple, as a refiner's fire, to purify the sons of Levi and to judge his own people (Mal 3:1-3, 5).
+
+**Decision and reason.** Two concepts, related. Both are forms of YHWH's coming on his day, and both stand under the day of YHWH; but the idea that U0321 holds, the warrior's march at which mountains split and nations are struck, is not in Malachi, and Malachi's coming to the temple to refine and to testify against sorcerers, adulterers and oppressors is not in the warrior texts. The shared question "who can stand" belongs to the day and to YHWH's wrath, not to either coming alone.
+
+**Change to the list.** No merge. Record under both units the relation "related: two forms of YHWH's coming on his day". Item (b) within the g06 entry under U0321 is closed with this decision.
+
+## 47. U0326 (No comforter for the fallen) and U0368 (The comfort of Zion)
+
+**Question.** Within the g04 entry: whether this concept and the comfort of Zion are one idea seen from its two sides; and the difference of scope between the merged entries, whether the comfort YHWH gives lies within this concept.
+
+**Entries and records.** U0326: g04.12 (Nah.P3.concept.16), G05-100 (Lam.P3.CON05). U0368: g04.43 (Isaiah). g04 kept them apart.
+
+**Options and support.**
+- One idea from two sides. Isaiah answers the lack in its own words: «שְׁתַּיִם הֵנָּה קֹרְאֹתַיִךְ מִי יָנוּד לָךְ ... מִי אֲנַחֲמֵךְ» (51:19) and «אָנֹכִי אָנֹכִי הוּא מְנַחֶמְכֶם» (51:12); «עֲנִיָּה סֹעֲרָה לֹא נֻחָמָה» (54:11) is followed by the promise; «נַחֲמוּ נַחֲמוּ עַמִּי» (40:1) answers Lamentations' «אֵין־לָהּ מְנַחֵם» (Lam 1:2, 9, 17, 21).
+- Two. Nahum's city has no comforter and none follows: «שָׁדְּדָה נִינְוֵה מִי יָנוּד לָהּ מֵאַיִן אֲבַקֵּשׁ מְנַחֲמִים לָךְ» (Nah 3:7); the text sets the lack and the comfort as opposites, the judged left alone and YHWH comforting after judgement.
+
+**Decision and reason.** Two concepts, related as lack and answer. For Zion the text does set the comfort against the lack in the same words, so the relation is shown; but the concept of U0326 is the fallen left without a comforter, and it holds Nineveh, for whom the text gives no comfort, so it is not one side of Zion's comfort. YHWH's comfort is the idea of U0368. The scope follows: the comfort YHWH gives is outside U0326 and is held in U0368; Lamentations' YHWH's compassion (Lam 3:22, 32) is held in U0279, and the healing of the wound in U0274.
+
+**Change to the list.** No merge. Remove from the Includes of U0326 the reversal in which YHWH is the comforter (Isa 40:1; 51:12) and name it as held in U0368; record under both units the relation "related: the lack of a comforter answered by YHWH's comfort (Lam 1:2, 9, 17, 21; Isa 40:1; 51:12, 19; 54:11)". The first two items under U0326 are closed with this decision.
+
+## 48. U0328 (The full end that YHWH makes) and U0384 (The appointed time and the end)
+
+**Question.** Within the g04 entry: whether this concept overlaps or joins the appointed time and the end.
+
+**Entries and records.** U0328: g04.15 (Nah.P3.concept.20). U0384: g04.58 (Habakkuk, Daniel). g04 kept them apart.
+
+**Options and support.**
+- Join. Isa 10:23 «כִּי כָלָה וְנֶחֱרָצָה אֲדֹנָי יְהוִה צְבָאוֹת עֹשֶׂה בְּקֶרֶב כָּל־הָאָרֶץ», cited by the Nahum record, is the wording Dan 9:27 «וְעַד־כָּלָה וְנֶחֱרָצָה תִּתַּךְ עַל־שֹׁמֵם» and 11:36 «עַד־כָּלָה זַעַם כִּי נֶחֱרָצָה נֶעֱשָׂתָה» take up; Nah 1:8-9 «כָּלָה יַעֲשֶׂה ... כָּלָה הוּא עֹשֶׂה לֹא־תָקוּם פַּעֲמַיִם צָרָה».
+- Apart. Nahum speaks of the end made of an enemy; the Daniel record of the end of the course of history set by God (Dan 8:19 «כִּי לְמוֹעֵד קֵץ»; Hab 2:3 «וְיָפֵחַ לַקֵּץ»).
+
+**Decision and reason.** Two concepts that overlap at Dan 9:27 and 11:36. The full end (כָּלָה) is complete destruction that YHWH makes, of an enemy or, withheld, of his own people (Jer 30:11 «כִּי אֶעֱשֶׂה כָלָה בְּכָל־הַגּוֹיִם ... אַךְ אֹתְךָ לֹא־אֶעֱשֶׂה כָלָה»); the end (קֵץ) and the appointed time (מוֹעֵד) are the term God has fixed. Daniel joins them where the decreed full end of Isaiah is poured on the desolator at the end; there the two ideas meet, and the concept study of U0328 reads those verses. The words and the ideas differ elsewhere, so they are not one.
+
+**Change to the list.** No merge. Add Dan 9:27 and 11:36 to the Includes of U0328 as passages its concept study reads, and record under both units the relation "overlaps at Dan 9:27; 11:36 (the decreed full end, from Isa 10:23)". Item (2) within the g04 entry under U0328 is closed with this decision.
+
+## 49. U0333 (The nations come to YHWH, join him and worship him) and U0500 (Those who joined themselves to the Jews)
+
+**Question.** Within the g06 entry: whether Esther's "those who joined themselves to the Jews" is the same idea as the nations joining YHWH; and whether the nations' seeking (Zech 8:21-22) belongs to seeking YHWH (U0281).
+
+**Entries and records.** U0333: g04.20.1 (Isa.P3.CON22, Zeph.P3.concept.16), g06.49 (Zech.P3.concept.8). U0500: g06.85 (Esther). The Esther analyst records Zech 2:15 as an observation only (H-Esth-04). g06 kept them apart.
+
+**Options and support.**
+- The same idea. The same verb of people of the nations joining: «וְעַל כָּל־הַנִּלְוִים עֲלֵיהֶם» (Esth 9:27); «וְנִלְווּ גוֹיִם רַבִּים אֶל־יְהוָה בַּיּוֹם הַהוּא וְהָיוּ לִי לְעָם» (Zech 2:15); «וּבְנֵי הַנֵּכָר הַנִּלְוִים עַל־יְהוָה» (Isa 56:6).
+- Apart. In Esther they join the Jews and become Jews «כִּי־נָפַל פַּחַד־הַיְּהוּדִים עֲלֵיהֶם» (8:17), and the text does not say that they turned to the God of Israel; in Zechariah and Isaiah they join YHWH, to serve him and love his name.
+
+**Decision and reason.** Two concepts, related. The verb is shared, but the one joined differs, and the text of Esther, which does not name God, does not supply what Zechariah and Isaiah state, that the joiners are joined to YHWH and become his people. Reading that into Esther would bring to the text what it does not say. The nations' seeking in Zech 8:21-22 («לְבַקֵּשׁ אֶת־יְהוָה צְבָאוֹת») is the nations' coming, which this unit holds, and it is related to U0281 by the verb; it is not moved.
+
+**Change to the list.** No merge. Record under both units the relation "related by the verb נִלְוָה; Esther does not say that the joiners turned to YHWH", and under U0333 and U0281 the relation "related: the nations' seeking (Zech 8:21-22)". Item within the g06 entry under U0333 is closed with this decision.
+
+## 50. U0337 (The inheritance): one idea or two senses of one word, and the people as YHWH's inheritance (U0379)
+
+**Question.** Both entries hold two senses under one word: the land as the family's or Israel's inheritance, and Israel as YHWH's inheritance. The g05 entry asks the director whether they are kept together; and within the g04 entry, whether the closing sense, YHWH's people as his inheritance (Mic 7:14, 18), joins U0379 (YHWH's people and inheritance before the nations).
+
+**Entries and records.** U0337: g04.22 (Mic.P3.concept.8), G05-055 (1Kgs.P3.concept.29). U0379: g04.53 (Joel.P3.concept.8), g07.E05 (Neh.concept.4).
+
+**Options and support.**
+- One idea. Micah's book moves from the inheritances seized (2:2 «וְעָשְׁקוּ גֶּבֶר וּבֵיתוֹ וְאִישׁ וְנַחֲלָתוֹ»; 2:4 «חֵלֶק עַמִּי יָמִיר») to YHWH's people as his inheritance (7:14 «צֹאן נַחֲלָתֶךָ»; 7:18 «לִשְׁאֵרִית נַחֲלָתוֹ»); Solomon's prayer names both, the land given «לְנַחֲלָה» (1 Kgs 8:36) and the people «עַמְּךָ וְנַחֲלָתְךָ» (8:51).
+- Two senses, two ideas. The land held from the fathers, which Naboth will not give up «חָלִילָה לִּי מֵיהוָה מִתִּתִּי אֶת־נַחֲלַת אֲבֹתַי לָךְ» (1 Kgs 21:3), is one thing; the people as YHWH's own portion is another, the words of Deut 32:9 «כִּי חֵלֶק יְהֹוָה עַמּוֹ יַעֲקֹב חֶבֶל נַחֲלָתוֹ» and 4:20 «לִהְיוֹת לוֹ לְעַם נַחֲלָה».
+- The people-as-inheritance sense joins U0379. Mic 7:14 pleads «רְעֵה עַמְּךָ ... צֹאן נַחֲלָתֶךָ» with the pair "your people ... your inheritance" that Joel 2:17 pleads «חוּסָה יְהוָה עַל־עַמֶּךָ וְאַל־תִּתֵּן נַחֲלָתְךָ לְחֶרְפָּה», that Solomon pleads (1 Kgs 8:51, 53), and that Moses pleads (Deut 9:29 «וְהֵם עַמְּךָ וְנַחֲלָתֶךָ», which the 1 Kings record names and U0379 includes). Against: the Micah concept is first the land inheritance, and the people as inheritance only its close.
+
+**Decision and reason.** Two ideas carried by one word, and the unit is divided. A word is not a concept, and here the text uses נַחֲלָה of two different things: the land a family or tribe holds from its fathers, and the people that is YHWH's own. Micah's movement from the one to the other is a reversal that the book designs, those who seized inheritances losing their lot and YHWH's inheritance pardoned at the end; that is a relation between the two ideas. The second idea is the one U0379 holds: the people pleaded before YHWH as "your people and your inheritance", in the fixed pair that Moses, Solomon, Micah and Joel use, and Joel 4:2 «עַמִּי וְנַחֲלָתִי יִשְׂרָאֵל» joins it to the land divided. U0379's emphasis on the reproach before the nations is one setting of that plea.
+
+**Change to the list.** Divide U0337. U0337 keeps the land sense, with the name "The inheritance of the fathers (נַחֲלַת אֲבֹתַי): the land held from the fathers, seized and lost", and keeps both records (Mic.P3.concept.8, 1Kgs.P3.concept.29) under its Merged records. The sense "Israel YHWH's inheritance" goes to U0379: add Mic 7:14, 18 and 1 Kgs 8:51, 53 to its Includes, name Mic.P3.concept.8 and 1Kgs.P3.concept.29 as the records that hold those passages, add Micah and 1 Kings to its Books, and widen its name to "YHWH's people and inheritance («עַמְּךָ וְנַחֲלָתְךָ»): pleaded before him and before the nations, their reproach and its return". Record between U0337 and U0379 the relation "related: the inheritances seized, and the people that is YHWH's inheritance (Mic 2:2-5; 7:14, 18)". The relation of U0337 to U0130 (g02.E008, the land allotted by lot), which g02 judged would be the same idea once the senses are separated, is not decided here; it is a cross-unit pair of another share if any member judged it so, and otherwise passes to the concept study. The first two items under U0337 are closed with this decision.
+
+## 51. U0338 (The curse written in the law of Moses carried out, and the restoration set after it): the restoration half
+
+**Question.** Within the g04 entry: whether Zephaniah's restoration half belongs here or only to the restoring of fortunes (U0274, g04.56).
+
+**Entries and records.** U0338: g04.25 (Mic.P3.concept.14, Zeph.P3.concept.15, Dan.P3.concept.12). U0274 as in section 21.
+
+**Options and support.**
+- Here. The law sets restoration after the curse in one passage: «וְהָיָה כִי־יָבֹאוּ עָלֶיךָ כָּל־הַדְּבָרִים הָאֵלֶּה הַבְּרָכָה וְהַקְּלָלָה ... וְשָׁב יְהוָה אֱלֹהֶיךָ אֶת־שְׁבוּתְךָ וְרִחֲמֶךָ וְשָׁב וְקִבֶּצְךָ» (Deut 30:1-3), and Zephaniah closes with its expression: «בָּעֵת קַבְּצִי אֶתְכֶם ... בְּשׁוּבִי אֶת־שְׁבוּתֵיכֶם» (Zeph 3:20).
+- Only in U0274. The Micah and Daniel records speak of the curse only (Dan 9:11-13 «וַתִּתַּךְ עָלֵינוּ הָאָלָה וְהַשְּׁבֻעָה אֲשֶׁר כְּתוּבָה בְּתוֹרַת מֹשֶׁה»), and the restoring of fortunes is the idea of U0274.
+
+**Decision and reason.** Both: the two concepts overlap at the restoration that the law sets after the curse. U0338's idea is the sanction of the law carried out as written, and the law itself sets the restoration after the curse in that same writing (Deut 30:1-3), so the restoration as the law orders it belongs to the concept; Daniel's plea after confessing the curse fulfilled (Dan 9:16-19) looks for it. U0274 is the restoration of fortunes as YHWH's act, with or without the frame of the law's sanctions (Amos 9:14 states no condition). Zeph 3:20 and Deut 30:3 are where they meet.
+
+**Change to the list.** None to the units. Record under both units the relation "overlaps at the restoration that the law sets after the curse (Deut 30:1-3; Zeph 3:19-20)". The first item under U0338 is closed with this decision.
+
+## 52. U0342 (YHWH King of Israel, shepherd of the gathered flock): king and shepherd
+
+**Question.** Within the g04 entry: whether "king" and "shepherd" are one concept here or two.
+
+**Entries and records.** g04.27: Mic.P3.concept.17, Zeph.P3.concept.13.
+
+**Options and support.**
+- One. Micah sets the gathered flock and the king in one saying: «קַבֵּץ אֲקַבֵּץ שְׁאֵרִית יִשְׂרָאֵל יַחַד אֲשִׂימֶנּוּ כְּצֹאן בָּצְרָה ... וַיַּעֲבֹר מַלְכָּם לִפְנֵיהֶם וַיהוָה בְּרֹאשָׁם» (2:12-13); and again «אֹסְפָה הַצֹּלֵעָה וְהַנִּדָּחָה אֲקַבֵּצָה ... וּמָלַךְ יְהוָה עֲלֵיהֶם בְּהַר צִיּוֹן ... וְאַתָּה מִגְדַּל־עֵדֶר» (4:6-8).
+- Two. The Zephaniah record speaks of kingship only (3:15 «מֶלֶךְ יִשְׂרָאֵל יְהוָה בְּקִרְבֵּךְ»), and Isa 44:6 «מֶלֶךְ־יִשְׂרָאֵל וְגֹאֲלוֹ», which it names, has no shepherd.
+
+**Decision and reason.** One concept. Micah joins the two twice in single sayings: YHWH gathers his scattered people as a flock and reigns over them on Zion. Zephaniah has the same joining in the same words, for after «מֶלֶךְ יִשְׂרָאֵל יְהוָה בְּקִרְבֵּךְ» (3:15) it says «וְהוֹשַׁעְתִּי אֶת־הַצֹּלֵעָה וְהַנִּדָּחָה אֲקַבֵּץ» (3:19), the words of Mic 4:6; so the Zephaniah record's kingship is the king of the gathered flock. The idea is YHWH's reign over the flock he gathers, not kingship and shepherding as two ideas that happen to meet.
+
+**Change to the list.** None; the unit stands undivided, and the first item within the g04 entry is closed with this decision. The relations with U0103 and U0093 are not changed by it.
