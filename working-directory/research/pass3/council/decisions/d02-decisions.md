@@ -625,3 +625,102 @@ The decisions are written under the brief `instructions/pass3/BRIEF-concept-coun
 **Decision and reason.** One concept. The text itself states that God's testing by events is a testing of the heart, to know what is in it (Deut 8:2; 13:4; Gen 22:12), joins the two verbs of testing in one prayer (Ps 26:2), and uses one image, gold and silver refined, for the testing of the heart and for the testing of a man or a people by what befalls them (Prov 17:3; Job 23:10; Ps 66:10). The concepts in which the analysts recorded these tests hold them in their own settings (Abraham's obedience, the wilderness, Job's discipline), and those are relations of U0106 to U0028, U0158 and U0089, each of which keeps its passages.
 
 **Change to the list.** Show in U0106 the passages of God's testing: Gen 22:1, 12 (from Gen.P3.C.013, in U0028); Exod 15:25; 16:4; 20:20 (from Exod.P3.CON12, in U0158 by decision 1); Deut 8:2, 16; 13:4 (from Deut.concept.20, in U0158); Job 23:10 (from Job.P3.concept.15, in U0089); and Ps 66:10, adding the books concerned to U0106's Books. Record the relations of U0106 to U0028, U0158 and U0089 as overlaps at those passages. Remove the bullet from g01-107 from U0106's Open disagreements.
+
+## 45. U0107 (with U0064): clean and unclean, holy and common
+
+**Question.** Whether U0107 is one concept, or whether its pair holy/common belongs rather to holiness (U0064), so that the unit would be divided into clean and unclean (g01-108) and holy and common (G05-095).
+
+**Entries and records.** U0107 merges Lev.P3.concept.4 (g01-108), centred on clean and unclean, and Ezek.concept.12 (G05-095), centred on holy and common. The Leviticus analyst keeps the distinction apart from holiness; the writer did not divide the unit, since Lev 10:10 and Ezek 44:23 name both pairs as the priests' one task.
+
+**Options and support.**
+- One concept. The text names the two pairs together as the objects of one act of distinguishing and teaching: «וּלֲהַבְדִּיל בֵּין הַקֹּדֶשׁ וּבֵין הַחֹל וּבֵין הַטָּמֵא וּבֵין הַטָּהוֹר» (Lev 10:10), «וְאֶת־עַמִּי יוֹרוּ בֵּין קֹדֶשׁ לְחֹל וּבֵין־טָמֵא לְטָהוֹר יוֹדִעֻם» (Ezek 44:23), and its failure, «בֵּין־קֹדֶשׁ לְחֹל לֹא הִבְדִּילוּ וּבֵין־הַטָּמֵא לְטָהוֹר לֹא הוֹדִיעוּ» (Ezek 22:26).
+- Divided. Holy and common belongs to holiness (U0064), as Lev 11:44-45 grounds even the food laws in "be holy", and the two pairs are two distinctions.
+
+**Decision and reason.** One concept, not divided. The idea that the authors return to is the distinguishing itself, the priests' task of separating and teaching both pairs, which Leviticus states and Ezekiel takes up in its very words, both in the charge and in the failure. That the holy belongs to holiness and the clean is grounded in holiness are relations of this concept to U0064 and U0065, which the list records as relations.
+
+**Change to the list.** None. Remove the bullet from g01-108 and the writer's note on it from U0107's Open disagreements.
+
+## 46. U0109 and U0074: the life is in the blood, and atonement
+
+**Question.** Whether "the life is in the blood; blood is not eaten" (U0109) belongs to atonement (U0074), as Lev 17:11 gives the blood "on the altar to atone".
+
+**Entries and records.** U0109 merges Lev.P3.concept.6 (g01-110); the Leviticus analyst keeps it a concept of its own. U0074 merges Exod.P3.CON22 and Lev.P3.concept.5.
+
+**Options and support.**
+- Atonement. «כִּי נֶפֶשׁ הַבָּשָׂר בַּדָּם הִוא וַאֲנִי נְתַתִּיו לָכֶם עַל־הַמִּזְבֵּחַ לְכַפֵּר עַל־נַפְשֹׁתֵיכֶם כִּי־הַדָּם הוּא בַּנֶּפֶשׁ יְכַפֵּר» (Lev 17:11), followed by «עַל־כֵּן אָמַרְתִּי ... לֹא־תֹאכַל דָּם» (17:12).
+- A concept of its own. The text returns to the life in the blood and the ban on eating it apart from the altar: «אַךְ־בָּשָׂר בְּנַפְשׁוֹ דָמוֹ לֹא תֹאכֵלוּ» (Gen 9:4), given to Noah before any altar law; «כִּי נֶפֶשׁ כָּל־בָּשָׂר דָּמוֹ בְנַפְשׁוֹ הוּא ... דַּם כָּל־בָּשָׂר לֹא תֹאכֵלוּ» (Lev 17:14), of game poured out on the ground (17:13); «כִּי הַדָּם הוּא הַנָּפֶשׁ וְלֹא־תֹאכַל הַנֶּפֶשׁ עִם־הַבָּשָׂר» (Deut 12:23), of meat slaughtered far from the place.
+
+**Decision and reason.** Two concepts, joined at Lev 17:11. The life in the blood and the ban on eating it are stated without atonement in Gen 9:4, Lev 17:13-14 and Deut 12:23, so the idea stands on its own; Lev 17:11 gives the life in the blood as the reason why YHWH gives the blood on the altar to atone, which is the relation between the two concepts, stated by the text.
+
+**Change to the list.** None to the merges. Record the relation of U0109 to U0074 at Lev 17:11 ("the blood given on the altar to atone, because the life is in the blood"). Remove the bullet from U0109's Open disagreements.
+
+## 47. U0110 and U0119: cutting off from the people in Leviticus and in Numbers
+
+**Question.** Whether the penalty of cutting off in Numbers (Num 15:30-31, held in g01-120, U0119 The high hand) is the same concept as cutting off from the people in Leviticus (U0110).
+
+**Entries and records.** U0110 merges Lev.P3.concept.11 (g01-111). U0119 merges the Numbers record of sin in error and sin with a high hand. Neither analyst records the link.
+
+**Options and support.**
+- The same concept. The penalty is stated in the same formula: «וְנִכְרְתָה הַנֶּפֶשׁ הַהִוא מֵעַמֶּיהָ» (Lev 7:20-21; 17:4, 10, 14 «כָּל־אֹכְלָיו יִכָּרֵת») and «וְנִכְרְתָה הַנֶּפֶשׁ הַהִוא מִקֶּרֶב עַמָּהּ ... הִכָּרֵת תִּכָּרֵת הַנֶּפֶשׁ הַהִוא עֲוֺנָה בָהּ» (Num 15:30-31), and Numbers uses it elsewhere too (9:13; 19:13, 20).
+- Another concept. The Numbers record's idea is the distinction between sin in error and sin with a high hand, not the penalty.
+
+**Decision and reason.** The penalty is one concept wherever it is stated: Numbers uses the formula of Leviticus without change, for the same kind of breach of YHWH's order (the Passover neglected, Num 9:13; the dwelling defiled, 19:13, 20; the word despised, 15:30-31). U0119's own idea, the difference between sin in error and sin with a high hand, is another concept, which uses this penalty for its second member; the two are related.
+
+**Change to the list.** Show in U0110 the Numbers passages of the penalty (Num 9:13; 15:30-31; 19:13, 20), from the Numbers record merged in U0119 and from the records that hold Num 9 and 19 (U0108 holds Num 19), and add Numbers to U0110's Books; record the relation of U0110 to U0119 at Num 15:30-31. Remove the bullet from U0110's Open disagreements.
+
+## 48. U0114 and U0004: the sabbath of Israel and God's rest on the seventh day
+
+**Question.** Whether the sabbath commanded to Israel (U0114) and God's rest on the seventh day (U0004) are one concept. The same question stands under U0004, in another member's share.
+
+**Entries and records.** U0114 merges Exod.P3.CON17 (g01-115), Jer.P3.concept.26 and Ezek.concept.45 (G05-026), Neh.concept.19 and Luke.P3.concept.48 (g07.E18). U0004 merges Gen.P3.C.030 and includes Gen 2:1-3 only.
+
+**Options and support.**
+- One concept. Exod 20:11 takes up Gen 2:3 in its own words: «וַיָּנַח בַּיּוֹם הַשְּׁבִיעִי עַל־כֵּן בֵּרַךְ יְהוָה אֶת־יוֹם הַשַּׁבָּת וַיְקַדְּשֵׁהוּ»; Exod 31:17 «וּבַיּוֹם הַשְּׁבִיעִי שָׁבַת וַיִּנָּפַשׁ».
+- Two concepts. Genesis states God's rest and does not command it of man; Exodus gives God's rest as the ground («עַל־כֵּן», «כִּי») of the command, and Deuteronomy gives the same command another ground, «וְזָכַרְתָּ כִּי־עֶבֶד הָיִיתָ בְּאֶרֶץ מִצְרַיִם ... עַל־כֵּן צִוְּךָ» (Deut 5:15).
+
+**Decision and reason.** Two concepts, with a relation that the text states. God's rest is an act of God, done once and blessed; the sabbath is a day commanded to Israel, kept or profaned, a sign between YHWH and Israel (Exod 31:13-17). Exodus grounds the one in the other by «עַל־כֵּן», which is a relation of ground and command, and Deuteronomy shows that the command has more than one ground, so that the sabbath is not simply God's rest repeated.
+
+**Change to the list.** None to the merges. Record the relation of U0114 to U0004 as "grounded in (Exod 20:11; 31:17)", and remove the bullet from g01-115 from U0114's Open disagreements.
+
+## 49. U0114 (with U0407, U0111 and U0115): the seventh year
+
+**Question.** Whether the seventh year (Exod 21:2; 23:10-11), included in the Exodus record of the sabbath, belongs to the sabbath (U0114), or with the jubilee and the land (U0115; U0111), or, as G05-026 places it, outside the sabbath, in U0407 Release (deror) proclaimed and betrayed.
+
+**Entries and records.** Exod.P3.CON17 (g01-115), in U0114. U0115 (jubilee) merges Lev.P3.concept.15 and Ruth.P3.concept.2; U0111 merges Lev.P3.concept.13; U0407 holds Jer 34.
+
+**Options and support.**
+- The sabbath. Exodus gives the year of the land and the seventh day in one law and one form: «וְהַשְּׁבִיעִת תִּשְׁמְטֶנָּה וּנְטַשְׁתָּהּ ... שֵׁשֶׁת יָמִים תַּעֲשֶׂה מַעֲשֶׂיךָ וּבַיּוֹם הַשְּׁבִיעִי תִּשְׁבֹּת» (Exod 23:10-12); Leviticus names the year with the sabbath's own name, «וְשָׁבְתָה הָאָרֶץ שַׁבָּת לַיהוָה ... וּבַשָּׁנָה הַשְּׁבִיעִת שַׁבַּת שַׁבָּתוֹן יִהְיֶה לָאָרֶץ שַׁבָּת לַיהוָה» (Lev 25:2, 4; with Exod 16:23 «שַׁבַּת־קֹדֶשׁ לַיהוָה»), and its neglect is answered by the land's keeping of «שַׁבְּתֹתֶיהָ» in the exile (Lev 26:34-35).
+- The jubilee and the land. Lev 25 sets the year within the chapter of the jubilee and of «כִּי־לִי הָאָרֶץ» (25:23).
+- Release (U0407). The seventh year of the Hebrew slave, «וּבַשְּׁבִעִת יֵצֵא לַחָפְשִׁי חִנָּם» (Exod 21:2), is the release that Jeremiah cites, «מִקֵּץ שֶׁבַע שָׁנִים תְּשַׁלְּחוּ אִישׁ אֶת־אָחִיו הָעִבְרִי ... וְשִׁלַּחְתּוֹ חָפְשִׁי» (Jer 34:14).
+
+**Decision and reason.** The seventh year in the Exodus record holds two ideas, and the text places each. The rest of the land in the seventh year is named by the text a sabbath to YHWH, in the sabbath's form of six and seven, in the same law as the seventh day (Exod 23:10-12; Lev 25:2-4; 26:34-35): it belongs to U0114, related to U0111 and U0115, in whose chapter Leviticus sets it. The release of the Hebrew slave in the seventh year is never called a sabbath; it is the release that Jer 34:14 takes up from Exod 21:2 and Deut 15:12, and it belongs to U0407, as G05-026 placed it.
+
+**Change to the list.** In U0114, keep Exod 23:10-11 and add Lev 25:2-7; 26:34-35 to the Includes as the sabbath of the land (from Lev.P3.concept.15, merged in U0115, shown here), recording the relations of U0114 to U0111 and U0115. Show Exod.P3.CON17 in U0407 for Exod 21:2 (with Deut 15:12, if a Deuteronomy record holds it), and take Exod 21:2 out of U0114's Includes. Remove the bullet from g01-115 on the seventh year from U0114's Open disagreements.
+
+## 50. U0114: the Nehemiah and Luke records of the sabbath
+
+**Question.** Whether Neh.concept.19 and Luke.P3.concept.48, merged by g07 in g07.E18, are one concept or two.
+
+**Entries and records.** g07.E18 "The sabbath commanded by God, and its keeping", in U0114; g07 merged them as one concept with two developments and left the question to the joint merge.
+
+**Options and support.**
+- One concept. Both rest on the commandment and ask what keeping the day requires and forbids: «וּמְחַלְּלִים אֶת־יוֹם הַשַּׁבָּת» (Neh 13:17-18), with the fathers' profaning as the cause of the evil brought on the city; «εἰ ἔξεστιν τῷ σαββάτῳ ἀγαθοποιῆσαι ἢ κακοποιῆσαι» (Luke 6:9); «καὶ τὸ μὲν σάββατον ἡσύχασαν κατὰ τὴν ἐντολήν» (23:56).
+- Two concepts. Nehemiah's concept is the hallowing of the day against profanation; Luke's is that the day is for doing good and for release: «ταύτην δὲ θυγατέρα Ἀβραὰμ οὖσαν ... οὐκ ἔδει λυθῆναι ἀπὸ τοῦ δεσμοῦ τούτου τῇ ἡμέρᾳ τοῦ σαββάτου;» (13:16).
+
+**Decision and reason.** One concept, with two developments. Both books speak of the one sabbath commanded at Sinai (Neh 9:14 «וְאֶת־שַׁבַּת קָדְשְׁךָ הוֹדַעַתָ לָהֶם»; Luke 23:56 «κατὰ τὴν ἐντολήν»), and both are about what its keeping is; Nehemiah guards it against trade, the Lord in Luke asks what is lawful on it and answers by doing good and loosing. The release on the sabbath stands near the ground Deuteronomy gives the commandment (Deut 5:15, the slave brought out), which the concept study may record; it does not make a second concept.
+
+**Change to the list.** None. Remove the bullet from g07.E18 from U0114's Open disagreements.
+
+## 51. U0081 (with U0128): Aaron's priesthood and "a kingdom of priests"
+
+**Question.** Whether the people's priesthood (Exod 19:6) and Aaron's priesthood are one concept, as the Exodus record joins them under one name in U0081.
+
+**Entries and records.** U0081 merges Exod.P3.CON28 and Lev.P3.concept.25 (g01-082). The Exodus record joins "Israel is called a kingdom of priests" with Aaron's ordination; the Leviticus record excludes a priesthood open to all Israel and confines it to Aaron's line, pointing to Exod 19:6 as the other side. U0128 A holy people, God's treasured possession, holds the people set apart as YHWH's own (Deut 7:6; 14:2; 26:18-19; Mal 3:17 "in the word of Exod 19:5"; Titus 2:14).
+
+**Options and support.**
+- One concept. The same word, כֹּהֵן/כְּהֻנָּה, of the people and of Aaron's house; Exodus states both.
+- Two concepts. Exod 19:5-6 gives the people a status among the nations as YHWH's own: «וִהְיִיתֶם לִי סְגֻלָּה מִכָּל־הָעַמִּים ... וְאַתֶּם תִּהְיוּ־לִי מַמְלֶכֶת כֹּהֲנִים וְגוֹי קָדוֹשׁ»; Aaron's priesthood is an office given to one house within the people, «וְהָיְתָה לָהֶם כְּהֻנָּה לְחֻקַּת עוֹלָם» (Exod 29:9). The text sets the two against each other when Korah claims the priesthood on the ground of the people's holiness: «כִּי כָל־הָעֵדָה כֻּלָּם קְדֹשִׁים» (Num 16:3), answered «וּבִקַּשְׁתֶּם גַּם־כְּהֻנָּה» (16:10).
+
+**Decision and reason.** Two concepts. Aaron's perpetual priesthood is an office of one house, given to minister at the altar; the people's priesthood of Exod 19:6 is the calling of the whole nation, named in one breath with its being YHWH's treasured possession and a holy nation, which is the idea of U0128; and later Scripture takes up that phrase with those names, «βασίλειον ἱεράτευμα, ἔθνος ἅγιον, λαὸς εἰς περιποίησιν» (1 Pet 2:9). Numbers 16 shows that the text does not let the one be claimed as the other.
+
+**Change to the list.** In U0081, take "a kingdom of priests" (Exod 19:6) out of the Name, Description and Includes; the name becomes "The priesthood: Aaron's perpetual priesthood". Show Exod.P3.CON28 in U0128 for Exod 19:5-6 (the record stays merged in U0081 for Aaron's priesthood), adding Exodus to U0128's Books; record the relation of U0081 to U0128 at Exod 19:6 and Num 16:3-10. Remove the bullet from U0081's Open disagreements.
