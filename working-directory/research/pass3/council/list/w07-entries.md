@@ -597,3 +597,250 @@ Pass 3 concept council, last stage: writing the one list (brief `instructions/pa
    - With U0571 (g07.E84. The prophet sent and rejected), for g07.E84: g06 judged same idea (Luke 11:49-51 ἀποστελῶ εἰς αὐτοὺς προφήτας ... ἀπὸ αἵματος Ἅβελ ἕως αἵματος Ζαχαρίου, taking in 2 Chr 24:20-22, and 13:34, with 2 Chr 24:19; 36:16: prophets sent, refused and killed, and judgement following; doubt: g07.E84 applies the pattern to Jesus and includes prophets sent to outsiders, Luke 4:25-27, a later disclosure to be recorded apart from what Chronicles' first hearers could understand). g07 judged own narrower (g06.36 is the sending and the response either way, g07.E84 the sending and the rejection; 2 Chr 36:15-16; Luke 11:51 names Zechariah).
    - With U0571, for g10 E111 (The rejection of the prophets and the righteous blood coming on this generation): g06 judged same idea (Matt 23:34-35 ἀποστέλλω πρὸς ὑμᾶς προφήτας ... ἕως τοῦ αἵματος Ζαχαρίου with 2 Chr 24:20-22; 36:15-16 עַד־לְאֵין מַרְפֵּא; doubt: Matthew names Zechariah "son of Barachiah", as Zech 1:1, while 2 Chr 24:20 has the son of Jehoiada, a question for the Matthew analysts; E111 joins "this generation", which Chronicles does not have). g10 judged related but distinct (both are God sending his prophets persistently and their being refused, with wrath following, 2 Chr 36:15-16; Matt 23:34-36; 21:34-36; doubt: g06.36 includes those who heeded and were spared, E111 the blood coming on this generation).
 
+### U0469. God's righteousness in judgement, and his mercy beyond desert
+
+1. **Name.** "You are righteous" (ṣaddîq ʾattâ); "you have held back below our iniquities" (ḥāśaḵtā lᵉmaṭṭâ mēʿăwōnēnû).
+2. **Description.** God is righteous in the exile he sent on the fathers, and his steadfast love toward Israel endures, so that he punished less than their iniquity deserved and left a remnant (Ezra 3:11; 5:12; 9:13, 15).
+3. **Original terms.** צַדִּיק אַתָּה, ṣaddîq ʾattâ, "you are righteous" (9:15); חָשַׂכְתָּ לְמַטָּה מֵעֲוֺנֵנוּ, ḥāśaḵtā lᵉmaṭṭâ mēʿăwōnēnû, "you have held back below our iniquity" (9:13); כִּי טוֹב כִּי־לְעוֹלָם חַסְדּוֹ עַל־יִשְׂרָאֵל, kî ṭôḇ kî-lᵉʿôlām ḥasdô ʿal-yiśrāʾēl, "for he is good, for his steadfast love is for ever toward Israel" (3:11); תְחִנָּה, tᵉḥinnâ, "favour" (9:8); הַרְגִּזוּ אֲבָהֳתַנָא לֶאֱלָהּ שְׁמַיָּא, hargizû ʾăḇāhŏṯanāʾ leʾĕlāh šᵉmayyāʾ, "our fathers angered the God of heaven" (5:12, Aramaic).
+4. **Includes and excludes.** Includes: the elders' confession of the exile as God's judgement (Ezra 5:12), the song confessing his steadfast love at the founding (3:11), and the prayer joining both (9:7-9, 13-15). Excludes: any reproach of God for the exile; mercy that cancels his righteousness or makes sin safe. Rehoboam's "YHWH is righteous" (2 Chr 12:6, in g06.08, unit U0398) is the same confession and lies near it.
+5. **Belongs to.** U0419 (G05-045. The anger of YHWH against his own people), as g06.39 records it under g06.38 (YHWH's wrath and its limit), by Ezra 9:13-14, which sets the punishment "below our iniquity" against an anger "until we are consumed". The placement is g06's; the Ezra record names no broader concept.
+6. **Contains.** None.
+7. **Books.** Ezra.
+8. **Merged records.** Ezra.concept.15 (g06.39).
+9. **Open disagreements.**
+   - The relation between Neh 9:33 and Ezra 9:13, 15 is handed on (Ezra.ho.11).
+   - With U0394 (g04.72. Confession and prayer heard), for g07.E04 (Confession of the sins of the fathers and our own; God righteous in what he brought on us): g06 judged related but distinct (Neh 9:33 וְאַתָּה צַדִּיק עַל כָּל־הַבָּא עָלֵינוּ and Ezra 9:15; 5:12 share the verdict "you are righteous", but g06 judges g07.E04 the same idea as g06.105, confession; the entries should be read together). g07 judged same idea (Ezra 9:15 and 5:12 with Neh 9:33 confess God righteous in the judgement he brought; doubt: g06.39 joins to it God's mercy beyond desert, Ezra 9:13, which in Nehemiah, 9:31, g07 placed in g07.E12, unit U0522).
+
+### U0470. Consider your ways (set your heart)
+
+1. **Name.** "Set your heart on your ways" (śîmû lᵉḇaḇᵉḵem ʿal-darḵêḵem).
+2. **Description.** YHWH calls his people to weigh their conduct and their circumstances, so that they understand his dealings with them and turn (Hag 1:5, 7; 2:15, 18).
+3. **Original terms.** שִׂימוּ לְבַבְכֶם עַל־דַּרְכֵיכֶם, śîmû lᵉḇaḇᵉḵem ʿal-darḵêḵem, "set your heart on your ways" (1:5, 7); שִׂימוּ־נָא לְבַבְכֶם, śîmû-nāʾ lᵉḇaḇᵉḵem, "set now your heart" (2:15, 18).
+4. **Includes and excludes.** Includes: the five calls in two clusters: the people weigh their ways, which explain the curse (Hag 1:5, 7), and then the day, which begins the blessing (2:15, 18). Excludes: introspection for its own sake: the text always gives the thing to be weighed. Malachi's "if you do not lay it to heart" (Mal 2:2) uses a like expression; no Malachi record compiled it.
+5. **Belongs to.** None.
+6. **Contains.** None.
+7. **Books.** Haggai.
+8. **Merged records.** Hag.concept.5 (g06.40).
+9. **Open disagreements.**
+   - Whether "from this day and upward" (Hag 2:15, 18) looks forward or back is handed on (Hag.ho.12).
+
+### U0471. The covenant word of the exodus
+
+1. **Name.** "The word that I cut with you when you came out of Egypt" (Hag 2:5).
+2. **Description.** The binding word YHWH made with Israel when they came out of Egypt still stands with the returned generation as the ground of "do not fear" (Hag 2:4-5).
+3. **Original terms.** אֶת־הַדָּבָר אֲשֶׁר־כָּרַתִּי אִתְּכֶם בְּצֵאתְכֶם מִמִּצְרַיִם, ʾet-haddāḇār ʾăšer-kārattî ʾittᵉḵem bᵉṣēʾtᵉḵem mimmiṣrāyim, "the word that I cut with you when you came out of Egypt" (Hag 2:5).
+4. **Includes and excludes.** Includes: the covenant word set as the ground of the charge and of the removal of fear (Hag 2:4-5), taken up from Exod 34:27 and 1 Kgs 8:9. Excludes: the covenants with Abraham or David, which are not named here. The Haggai record notes that Jer 31:32 speaks of the same covenant as the one to be replaced, and leaves that relation to the concept study. Zechariah's "blood of your covenant" (g06.65, unit U0484) and Malachi's Horeb (g06.103, unit U0140) lie near it.
+5. **Belongs to.** Agreed: U0013 (g01-013. Covenant), by g01-025 (The covenant at Sinai and its renewal), judged broader by g01 and by g06 (Exod 19:5; 24:7-8; 34:10, 27 כָּרַתִּי אִתְּךָ בְּרִית), and by G05-012 (The covenant), judged broader by g05 (1 Kgs 8:9 אֲשֶׁר כָּרַת יְהוָה עִם־בְּנֵי יִשְׂרָאֵל בְּצֵאתָם מֵאֶרֶץ מִצְרָיִם; 2 Kgs 17:15). g04 judged g04.45 (The covenant) related but distinct (Hag 2:5 beside Isa 59:21: the covenant word joined to the Spirit present). For g02.E014 in the same unit, see Open disagreements.
+6. **Contains.** None.
+7. **Books.** Haggai.
+8. **Merged records.** Hag.concept.9 (g06.41).
+9. **Open disagreements.**
+   - The words of Hag 2:5a are absent from the Greek (Hag.ho.7).
+   - With U0013, for g02.E014 (The covenant of YHWH with Israel: made, kept by YHWH, transgressed by Israel, renewed): g06 judged own narrower (Deut 5:2-3; 29:9-14 לֹא אֶת־אֲבֹתֵינוּ כָּרַת יְהוָה אֶת־הַבְּרִית הַזֹּאת כִּי אִתָּנוּ and Hag 2:5: the covenant of the exodus as standing with the present generation; doubt: the reading of Hag 2:5 as covenant rests on כָּרַת). g02 made no judgement of the pair.
+
+### U0472. The wealth of the nations brought to Yahweh's house
+
+1. **Name.** "The treasure of all the nations will come" (ûḇāʾû ḥemdat kol-haggôyim).
+2. **Description.** When YHWH shakes the nations their treasures will come to his house, because all silver and gold are his (Hag 2:7-8).
+3. **Original terms.** וּבָאוּ חֶמְדַּת כָּל־הַגּוֹיִם, ûḇāʾû ḥemdat kol-haggôyim, "and the treasure (desire) of all the nations will come" (2:7); לִי הַכֶּסֶף וְלִי הַזָּהָב, lî hakkesep wᵉlî hazzāhāḇ, "mine is the silver and mine the gold" (2:8).
+4. **Includes and excludes.** Includes: the coming of the nations' treasure to the house, taken up from Isa 60:5-13 and taken up again in Zech 14:14. Excludes: the nations' conversion, which the text does not state here; tribute to Persia.
+5. **Belongs to.** None recorded (the Haggai record relates it to the house, its glory and the shaking; see Open disagreements).
+6. **Contains.** None.
+7. **Books.** Haggai.
+8. **Merged records.** Hag.concept.11 (g06.42).
+9. **Open disagreements.**
+   - Whether ḥemdat kol-haggôyim means things or a person is handed on (Hag.ho.5).
+   - Left by g06 to the joint merge: whether the entry belongs to the house (g06.17, unit U0040) or to the shaking (g06.43, unit U0473); Hag 2:7 joins all three in one verse.
+
+### U0473. "Yet once more I will shake the heavens and the earth": the shaking and the kingdom that cannot be shaken
+
+1. **Name.** "Once more, in a little while, I will shake the heavens and the earth" (Hag 2:6); Ἔτι ἅπαξ ἐγὼ σείσω, "yet once more I will shake" (Heb 12:26).
+2. **Description.** Once more God will shake the heavens and the earth and the nations, so that what is shaken is removed and overthrown and what cannot be shaken remains, and his people receive a kingdom that cannot be shaken (Hag 2:6-7, 21-22; Heb 12:26-28).
+3. **Original terms.** עוֹד אַחַת מְעַט הִיא, ʿôḏ ʾaḥat mᵉʿaṭ hîʾ, "once more, it is a little while" (Hag 2:6); וַאֲנִי מַרְעִישׁ אֶת־הַשָּׁמַיִם וְאֶת־הָאָרֶץ, waʾănî marʿîš ʾet-haššāmayim wᵉʾet-hāʾāreṣ, "and I am shaking the heavens and the earth" (Hag 2:6, 21); וְהִרְעַשְׁתִּי אֶת־כָּל־הַגּוֹיִם, wᵉhirʿaštî ʾet-kol-haggôyim, "and I will shake all the nations" (Hag 2:7); σείω, seiō, "shake"; σαλεύω, saleuō, "shake"; μετάθεσις, metathesis, "removal"; ἀσάλευτος, asaleutos, "that cannot be shaken"; βασιλεία, basileia, "kingdom"; διαμένω, diamenō, "remain" (Heb 1:10-12; 12:26-28).
+4. **Includes and excludes.** Includes: the shaking that opens both of Haggai's last promises (Hag 2:6-7; 2:21-22), with "once more" implying an earlier shaking, to which 2:5 points as the exodus; Heb 12:26-27, which cites Hag 2:6 and names Sinai; the removal of made things, the unshakable kingdom received, and the Son who remains when the heavens wear out like a garment (Heb 1:10-12; 12:26-28). Excludes: natural earthquake as such, since the text gives the shaking its ends (Hag 2:7, 22); the shaking of the earth at Sinai (Heb 12:26 τότε), past and partial. g08.E131 records as related g08.E123 (unit U0686, the world to come) and g08.E111 (unit U0680, God who speaks, 12:25-26), which the Hebrews record joins to this; Gal 5:21 (the kingdom inherited, inside g08.E46, unit U0547); 1 John 2:17 (the world passes away, inside g08.E24, unit U0610).
+5. **Belongs to.** None.
+6. **Contains.** U0474 (g06.44. The overthrow of the kingdoms of the nations), as g06.43 records it.
+7. **Books.** Haggai, Hebrews.
+8. **Merged records.** Hag.concept.14 (g06.43); Heb.P3.C.032 (g08.E131).
+9. **Open disagreements.**
+   - Within the unit (writer's reading): g08.E131 holds within the concept the kingdom that cannot be shaken received by God's people (Heb 12:28), which g06.43 does not name; g06.43 holds the overthrow of the nations' kingdoms and the coming of their treasure (Hag 2:7, 22), which g08.E131 does not name. The members judged them one idea (Heb 12:26 cites Hag 2:6); how far the one concept reaches is left open.
+   - With U0389 (g04.67. The everlasting kingdom), for g08.E131: g08 judged related but distinct (Heb 12:28 βασιλείαν ἀσάλευτον παραλαμβάνοντες with Dan 2:44 מַלְכוּ דִּי לְעָלְמִין לָא תִתְחַבַּל; 7:18, LXX παραλήψονται τὴν βασιλείαν: a kingdom that cannot be destroyed, received by his holy people, but g04.67 does not have the shaking of heaven and earth; doubt: the wording of Heb 12:28 and Dan 7:18 LXX is close, and the kingdom part may be judged one idea). g04 judged same idea (both Greek versions of Dan 7:18 have the holy ones receive the kingdom with παραλαμβάνω; a kingdom that does not pass, received by God's people when what is made is removed; doubt: Hebrews does not cite Daniel, and g08.E131's centre includes the final shaking, which Daniel does not name).
+
+### U0474. The overthrow of the kingdoms of the nations
+
+1. **Name.** "I will overturn the throne of kingdoms" (wᵉhāp̄aḵtî kissēʾ mamlāḵôt).
+2. **Description.** YHWH destroys the power of the kingdoms of the nations, overturning their chariots and riders as he overthrew Pharaoh at the sea, so that they fall each by the sword of his brother (Hag 2:22).
+3. **Original terms.** וְהָפַכְתִּי כִּסֵּא מַמְלָכוֹת, wᵉhāp̄aḵtî kissēʾ mamlāḵôt, "and I will overturn the throne of kingdoms"; וְהִשְׁמַדְתִּי חֹזֶק מַמְלְכוֹת הַגּוֹיִם, wᵉhišmaḏtî ḥōzeq mamlᵉḵôt haggôyim, "and I will destroy the strength of the kingdoms of the nations"; אִישׁ בְּחֶרֶב אָחִיו, ʾîš bᵉḥereḇ ʾāḥîw, "each by the sword of his brother" (Hag 2:22).
+4. **Includes and excludes.** Includes: the overthrow as the form the shaking of Hag 2:21 takes, taken up from Exod 15 and Ezek 38:21. Excludes: conquest by Judah's arms: YHWH is the only subject, and the enemies fall by each other's swords. YHWH's fighting for his people (g06.06, unit U0148), where the enemies are turned on one another (2 Chr 20:23), lies near it.
+5. **Belongs to.** U0473 (g06.43. Yahweh shakes heaven, earth and the nations), as g06.44 records it (the Haggai record).
+6. **Contains.** None.
+7. **Books.** Haggai.
+8. **Merged records.** Hag.concept.17 (g06.44).
+9. **Open disagreements.** None.
+
+### U0475. Idols and false prophecy removed
+
+1. **Name.** "I will cut off the names of the idols from the land" (ʾaḵrît ʾet-šᵉmôt hāʿăṣabbîm).
+2. **Description.** The false guidance of teraphim and diviners, which leaves the people without a shepherd, is removed by YHWH, who cuts off the names of the idols and puts false prophets to shame (Zech 10:2; 13:2-6).
+3. **Original terms.** כִּי הַתְּרָפִים דִּבְּרוּ־אָוֶן וְהַקּוֹסְמִים חָזוּ שֶׁקֶר, kî hattᵉrāp̄îm dibbᵉrû-ʾāwen wᵉhaqqôsᵉmîm ḥāzû šeqer, "for the teraphim spoke iniquity and the diviners saw a lie" (10:2); אַכְרִית אֶת־שְׁמוֹת הָעֲצַבִּים מִן־הָאָרֶץ, ʾaḵrît ʾet-šᵉmôt hāʿăṣabbîm min-hāʾāreṣ, "I will cut off the names of the idols from the land" (13:2); כִּי שֶׁקֶר דִּבַּרְתָּ בְּשֵׁם יְהוָה, kî šeqer dibbartā bᵉšēm YHWH, "for you have spoken a lie in the name of YHWH" (13:3); לֹא נָבִיא אָנֹכִי, lōʾ nāḇîʾ ʾānōḵî, "I am not a prophet" (13:5).
+4. **Includes and excludes.** Includes: the lack of a shepherd due to false guidance (Zech 10:2) and its removal within the cleansing of 13:1-2. Excludes: true prophecy, which the book itself is.
+5. **Belongs to.** U0411 (G05-023. Cleansing and atonement), as g06.52 records it under g06.51 (Removal of iniquity and cleansing from sin): the Zechariah record places the removal within the cleansing of Zech 13:1-2.
+6. **Contains.** None.
+7. **Books.** Zechariah.
+8. **Merged records.** Zech.P3.concept.30 (g06.52).
+9. **Open disagreements.**
+   - With U0356 (g04.36.1. The purge of false trusts): g06 judged same idea (Mic 5:11-12 וְהִכְרַתִּי כְשָׁפִים ... וְהִכְרַתִּי פְסִילֶיךָ and Zech 13:2; 10:2: the same verb, krt hiphil with YHWH speaking, and the same objects, images and diviners; doubt: g04.36.1 includes horses, chariots and fortresses, cut off in Zechariah in another passage, 9:10, and g06.52 the false prophets, the unclean spirit and the shepherdless people; g04 keeps open whether Zeph 1:4 is the same idea). g04 judged related but distinct (the cutting off of idols and diviners is shared, but g04.36.1 is the cutting off of every false trust, and g06.52 joins the idols to the false prophets and has no horses or cities).
+
+### U0476. The accuser rebuked
+
+1. **Name.** "YHWH rebuke you, the accuser" (yiḡʿar YHWH bᵉḵā haśśāṭān; Zech 3:2).
+2. **Description.** The adversary in YHWH's court accuses the high priest, and YHWH rebukes him because YHWH has chosen Jerusalem and has plucked the priest as a brand from the fire (Zech 3:1-2).
+3. **Original terms.** הַשָּׂטָן, haśśāṭān, "the adversary, the accuser"; לְשִׂטְנוֹ, lᵉśiṭnô, "to accuse him" (3:1); יִגְעַר יְהוָה בְּךָ, yiḡʿar YHWH bᵉḵā, "may YHWH rebuke you" (3:2).
+4. **Includes and excludes.** Includes: the scene in which the accusation is answered not by Joshua's innocence but by YHWH's choice and his removal of the guilt (Zech 3:2-4), with the same court in Job 1 and the same words given to Michael in Jude 9. Excludes: any account of the accuser's origin, which the text does not give. It is stated once in the book and stands as a concept because other Scripture takes it up (Job 1:6-12; Jude 9; Rev 12:10, by the Zechariah record).
+5. **Belongs to.** None.
+6. **Contains.** None.
+7. **Books.** Zechariah.
+8. **Merged records.** Zech.P3.concept.11 (g06.53).
+9. **Open disagreements.**
+   - The speaker of yiḡʿar YHWH bᵉḵā and the words given to Michael are handed on (H-Zech-15). The śāṭān of 1 Chr 21:1 (1Chr.handon.3) bears on it.
+   - With U0095 (g01-096. The council of the sons of God, and the adversary): g06 judged related but distinct (Job 1:6; 2:1 וַיָּבוֹא גַם־הַשָּׂטָן בְּתוֹכָם and Zech 3:1-2: the same figure accusing YHWH's servant in his court, but g01-096 is the council with the adversary as one member, g06.53 the rebuke of the accuser on the ground of YHWH's choice of Jerusalem; whether the accuser is a concept of its own across Job, Zechariah and 1 Chr 21:1 is for the joint list). g01 judged own broader (g01-096 holds the same figure standing among the sons of God before YHWH and accusing Job, Job 1:6-11; 2:1-5; doubt: Job has no rebuke, and the two may be judged the same idea).
+
+### U0477. The work of the hands under curse and blessing
+
+1. **Name.** "All the labour of the hands" (kol-yᵉḡîaʿ kappāyim); "all the work of their hands" (kol-maʿăśēh yᵉḏêhem).
+2. **Description.** All that the people's labour produces is the place where YHWH's curse and his blessing fall, under drought, uncleanness and blow, and then under his blessing (Hag 1:11; 2:14, 17, 19).
+3. **Original terms.** כָּל־יְגִיעַ כַּפָּיִם, kol-yᵉḡîaʿ kappāyim, "all the labour of the hands" (1:11); כָּל־מַעֲשֵׂה יְדֵיהֶם, kol-maʿăśēh yᵉḏêhem, "all the work of their hands" (2:14); כָּל־מַעֲשֵׂה יְדֵיכֶם, kol-maʿăśēh yᵉḏêḵem, "all the work of your hands" (2:17).
+4. **Includes and excludes.** Includes: the three statements under drought (Hag 1:11), uncleanness (2:14) and blow (2:17), answered by "I will bless" (2:19); in Deuteronomy the same phrase names what YHWH promises to bless (Deut 2:7; 14:29; 16:15; 24:19; 28:12). Excludes: labour as virtue in itself.
+5. **Belongs to.** U0282 (g03 34.2. returning to YHWH refused under the covenant strokes), as g06.57 records it under g06.56 (The curse of futility on the labour of the land), by the Haggai record.
+6. **Contains.** None.
+7. **Books.** Haggai.
+8. **Merged records.** Hag.concept.19 (g06.57).
+9. **Open disagreements.** None.
+
+### U0478. Blessing from this day
+
+1. **Name.** "From this day I will bless" (min-hayyôm hazzeh ʾăḇārēḵ).
+2. **Description.** YHWH promises to bless his people's land and labour from a day he names, before any harvest shows it (Hag 2:15, 18-19).
+3. **Original terms.** מִן־הַיּוֹם הַזֶּה אֲבָרֵךְ, min-hayyôm hazzeh ʾăḇārēḵ, "from this day I will bless" (2:19); מִן־הַיּוֹם הַזֶּה וָמָעְלָה, min-hayyôm hazzeh wāmāʿlâ, "from this day and upward" (2:15, 18).
+4. **Includes and excludes.** Includes: the promise set against the curse (Hag 2:16-17), marked by date (2:18), naming the trees of the good land (Deut 8:8), and taken up in Zech 8:12. Excludes: blessing earned by the offerings, which Hag 2:14 has just declared unclean.
+5. **Belongs to.** U0116 (g01-117. Walking in YHWH's statutes: life, blessing and curse), as g06.58 records it under g06.55 (Curse and blessing).
+6. **Contains.** None.
+7. **Books.** Haggai.
+8. **Merged records.** Hag.concept.4 (g06.58).
+9. **Open disagreements.**
+   - Kept open by g06 under g06.55: the Haggai records of curse and blessing (g06.56, unit U0282, and g06.58) are placed beneath g06.55 and not merged into it, because the Haggai analyst kept the curse of futility and the blessing from this day apart, related as reversed and reversing; Zech 8:9-13 takes up Haggai's turn at the founding (Hag 2:18-19). Whether they should be folded into g06.55 is open.
+   - Whether "from this day and upward" looks forward or back is handed on (Hag.ho.12).
+
+### U0479. YHWH the giver of rain
+
+1. **Name.** "Ask rain of YHWH" (šaʾălû mêYHWH māṭār).
+2. **Description.** YHWH gives rain and growth, is to be asked for it rather than the teraphim, and withholds it from those who do not come up to worship him (Zech 10:1-2; 8:12; 14:17).
+3. **Original terms.** שַׁאֲלוּ מֵיְהוָה מָטָר בְּעֵת מַלְקוֹשׁ, šaʾălû mêYHWH māṭār bᵉʿēt malqôš, "ask of YHWH rain in the time of the latter rain" (10:1); וְהַשָּׁמַיִם יִתְּנוּ טַלָּם, wᵉhaššāmayim yittᵉnû ṭallām, "and the heavens will give their dew" (8:12); וְלֹא עֲלֵיהֶם יִהְיֶה הַגָּשֶׁם, wᵉlōʾ ʿălêhem yihyeh haggāšem, "and on them there will be no rain" (14:17).
+4. **Includes and excludes.** Includes: rain asked of YHWH, not of the teraphim (Zech 10:1-2), the dew given again (8:12), and rain withheld from the nations that do not come up (14:17). Excludes: rain as a natural process apart from YHWH.
+5. **Belongs to.** U0116 (g01-117. Walking in YHWH's statutes: life, blessing and curse), as g06.59 records it under g06.55 (Curse and blessing): rain withheld and given is the form of the curse and the blessing in Hag 1:10-11; Zech 8:12; Mal 3:10. This placement is g06's (see Open disagreements). Agreed: U0309 (g03 58.1. YHWH the giver of the land's gifts, credited to Baal), by g04.51 (The produce of the land, YHWH's gift withheld and restored), which g04 judged broader and g06 judged broader (Joel 2:23 וַיּוֹרֶד לָכֶם גֶּשֶׁם מוֹרֶה וּמַלְקוֹשׁ with Zech 10:1; 8:12; Deut 11:14). For g03 58.1 in the same unit, see Open disagreements.
+6. **Contains.** None.
+7. **Books.** Zechariah.
+8. **Merged records.** Zech.P3.concept.31 (g06.59).
+9. **Open disagreements.**
+   - Kept open by g06: the placement under curse and blessing rests on the wording of Hag 1:10-11 and Zech 8:12; the Zechariah record names only a relation to the kingship of YHWH (g06.34, unit U0093) through Zech 14:17. Both placements are open.
+   - With U0309, for g03 58.1: g06 judged related but distinct (Hos 2:10 כִּי אָנֹכִי נָתַתִּי לָהּ הַדָּגָן and Zech 10:1-2: YHWH, not the false sources, is the giver, but g03 58.1 is the gifts of the land credited to Baal as harlot's hire, g06.59 rain asked of YHWH against the teraphim). g03 judged own broader (Zech 10:1-2 and Hos 2:7, 10; 14:9 מִמֶּנִּי פֶּרְיְךָ נִמְצָא: the land's goods are asked of or given by YHWH, not the idols, and g06.59 is the rain within the gifts).
+
+### U0480. Truth, justice and mercy required
+
+1. **Name.** "Judge true judgement, and show steadfast love and compassion each to his brother" (Zech 7:9).
+2. **Description.** YHWH requires true judgement, kindness and compassion, no oppression of the widow, orphan, stranger and poor, no evil plotted against a neighbour, no false oath, and the love of truth and peace (Zech 7:9-10; 8:16-17, 19).
+3. **Original terms.** מִשְׁפַּט אֱמֶת שְׁפֹטוּ, mišpaṭ ʾĕmet šᵉp̄ōṭû, "judge true judgement" (7:9); וְחֶסֶד וְרַחֲמִים עֲשׂוּ, wᵉḥeseḏ wᵉraḥămîm ʿăśû, "and do steadfast love and compassion" (7:9); וְאַלְמָנָה וְיָתוֹם גֵּר וְעָנִי אַל־תַּעֲשֹׁקוּ, wᵉʾalmānâ wᵉyāṯôm gēr wᵉʿānî ʾal-taʿăšōqû, "and do not oppress the widow and orphan, stranger and poor" (7:10); דַּבְּרוּ אֱמֶת אִישׁ אֶת־רֵעֵהוּ, dabbᵉrû ʾĕmet ʾîš ʾet-rēʿēhû, "speak truth each to his neighbour" (8:16); וְהָאֱמֶת וְהַשָּׁלוֹם אֱהָבוּ, wᵉhāʾĕmet wᵉhaššālôm ʾĕhāḇû, "and love truth and peace" (8:19).
+4. **Includes and excludes.** Includes: the requirement given twice, once as the former prophets' word that the fathers refused (Zech 7:9-10) and once to the people of the return (8:16-17), and the false oath (5:4; 8:17); the city named "the city of truth" (8:3). Excludes: ritual observance, which YHWH sets aside as serving the worshipper (7:5-6). Mal 3:5 names like wrongdoers under YHWH's coming to judgement (g06.97, unit U0509); the records do not join the requirement and the judgement.
+5. **Belongs to.** None.
+6. **Contains.** None.
+7. **Books.** Zechariah.
+8. **Merged records.** Zech.P3.concept.17 (g06.60).
+9. **Open disagreements.**
+   - With U0033 (g01-034. Not sacrifice but thanksgiving, obedience and a broken spirit), for g04.23 (What YHWH requires of man): g06 judged same idea (Zech 7:9-10; 8:16, given as YHWH's answer to the question of the fast, 7:5-6, and Mic 6:8 עֲשׂוֹת מִשְׁפָּט וְאַהֲבַת חֶסֶד, the answer to the question about offerings: mishpat joined to hesed, ranked above the rite; doubt: Zechariah names truth, compassion, the four, the false oath and love of truth and peace, which Mic 6:8 does not, and Mic 6:8 has הַצְנֵעַ לֶכֶת, which Zechariah does not; if g04.23 is the single answer of Mic 6:8, g06.60 is wider and the two only overlap). g04 made no judgement of the pair.
+   - With U0254 (g03 20. justice and righteousness), for g04.18 (Justice and righteousness: required of man and his rulers, and done by YHWH): g06 judged own narrower (Zech 7:9-10 and 8:16 are the requirement of Isa 1:17; 56:1, above all for the poor, orphan and widow; doubt: g04.18 also holds YHWH's own justice as his saving act, and Zechariah's pair is mishpat with hesed and rahamim). g04 judged related but distinct (Zech 7:9-10 requires true justice for the four, as Isa 1:17, but g06.60 joins justice to hesed and compassion as one requirement, as Mic 6:8, and is closer to g04.23).
+   - With U0254, for g03 20: g06 judged own narrower (Zech 8:16-17 אֱמֶת וּמִשְׁפַּט שָׁלוֹם שִׁפְטוּ בְּשַׁעֲרֵיכֶם ... וּשְׁבֻעַת שֶׁקֶר stands within g03 20, right dealing in judgement and true witness; doubt: g03 20 is built on Proverbs and Amos in the wording of the law, and Zechariah adds hesed and rahamim). g03 judged same idea (Zech 7:9; 8:16-17 with Prov 12:17; 14:5; Amos 5:15 וְהַצִּיגוּ בַשַּׁעַר מִשְׁפָּט: true judgement in the gates required above ritual, Zech 7:5-6 ~ Prov 21:3; Amos 5:21-24; doubt: g06.60 joins חֶסֶד וְרַחֲמִים, which g03 20 does not hold).
+   - With U0254, for G05-084 (Justice and righteousness): g06 judged own narrower (Jer 22:3 עֲשׂוּ מִשְׁפָּט וּצְדָקָה ... וְגֵר יָתוֹם וְאַלְמָנָה אַל־תֹּנוּ and Zech 7:9-10: the same charge for the same four; doubt: Jeremiah addresses the king's house, Zechariah the whole people, and the pair differs). g05 judged same idea (Jer 22:3; 7:6 and Zech 7:9-10, which Zechariah gives as the former prophets' word: true judgement and no oppression of the stranger, orphan and widow; doubt: g06.60 joins mercy and truth to justice and excludes ritual, and may be judged overlapping).
+
+### U0481. Fasting turned to feasting
+
+1. **Name.** "Was it for me that you fasted?" (hăṣôm ṣamtunî ʾānî); the fasts to become joy and gladness and good feasts (Zech 7:5; 8:19).
+2. **Description.** The fasts kept for the fall of Jerusalem, questioned as serving the people, are turned by YHWH into joy, gladness and good feasts for the house of Judah (Zech 7:3-5; 8:19).
+3. **Original terms.** הֲצוֹם צַמְתֻּנִי אָנִי, hăṣôm ṣamtunî ʾānî, "was it for me that you fasted?" (7:5); צוֹם הָרְבִיעִי ... יִהְיֶה לְבֵית־יְהוּדָה לְשָׂשׂוֹן וּלְשִׂמְחָה וּלְמֹעֲדִים טוֹבִים, ṣôm hārᵉḇîʿî ... yihyeh lᵉḇêt-yᵉhûḏâ lᵉśāśôn ûlᵉśimḥâ ûlᵉmōʿăḏîm ṭôḇîm, "the fast of the fourth ... will be for the house of Judah joy and gladness and good appointed feasts" (8:19).
+4. **Includes and excludes.** Includes: the question that opens and closes chapters 7-8 and the answer that the true fast is justice (Zech 7:5-10). Excludes: fasting in general.
+5. **Belongs to.** None.
+6. **Contains.** None.
+7. **Books.** Zechariah.
+8. **Merged records.** Zech.P3.concept.18 (g06.61).
+9. **Open disagreements.**
+   - Kept open by g06: whether Esther's mourning turned to joy (g06.78, unit U0493) is the same idea. For: in both, fasting and mourning are turned into joy, gladness and a good day or good feasts, in like words (Zech 8:19 lᵉśāśôn ûlᵉśimḥâ ûlᵉmōʿăḏîm ṭôḇîm; Esth 9:22 miyyāḡôn lᵉśimḥâ ûmēʾēḇel lᵉyôm ṭôḇ; 8:16-17 śimḥâ wᵉśāśōn). Against: in Zechariah YHWH turns the fasts by his word; Esther names no one who turned the month, and the Esther analyst records Zech 8:19 as an observation only. g06 kept them apart.
+
+### U0482. The king who comes
+
+1. **Name.** "Behold, your king comes to you" (hinnēh malkēḵ yāḇôʾ lāḵ).
+2. **Description.** Zion's king comes to her, righteous, delivered by YHWH, lowly and riding on a donkey, and he speaks peace to the nations and rules from sea to sea to the ends of the earth (Zech 9:9-10).
+3. **Original terms.** הִנֵּה מַלְכֵּךְ יָבוֹא לָךְ, hinnēh malkēḵ yāḇôʾ lāḵ, "behold, your king comes to you"; צַדִּיק וְנוֹשָׁע הוּא עָנִי וְרֹכֵב עַל־חֲמוֹר, ṣaddîq wᵉnôšāʿ hûʾ ʿānî wᵉrōḵēḇ ʿal-ḥămôr, "righteous and delivered is he, lowly and riding on a donkey" (9:9); וְדִבֶּר שָׁלוֹם לַגּוֹיִם וּמָשְׁלוֹ מִיָּם עַד־יָם, wᵉḏibber šālôm laggôyim ûmošlô miyyām ʿaḏ-yām, "and he will speak peace to the nations, and his rule from sea to sea" (9:10).
+4. **Includes and excludes.** Includes: the king announced once, set beside YHWH's own coming (Zech 9:14) and YHWH's kingship (14:9), in words taken from Gen 49:11 and Ps 72:8, and quoted in Matt 21:5 and John 12:15. Excludes: a king who conquers by chariot and horse: YHWH cuts these off (9:10).
+5. **Belongs to.** None.
+6. **Contains.** None.
+7. **Books.** Zechariah.
+8. **Merged records.** Zech.P3.concept.19 (g06.62).
+9. **Open disagreements.**
+   - Whether the king who comes and the Branch (g06.32, unit U0466) are one figure: the Zechariah record holds that the text does not identify them.
+   - Whether the king belongs to the house of David (g06.31, unit U0025): Ps 72:8 is a royal psalm, but Zech 9:9 does not name David, and g06 did not place it there.
+   - The relation of Isa 62:11 to Zech 9:9 is handed on (H-Zech-14).
+   - With U0096 (g01-097. YHWH's anointed king, whom he calls "my son"), for g10 E36 (Son of David, king of Israel and shepherd of God's people): g06 judged own narrower (E36 includes the humble king who comes on a donkey, Matt 21:5 ἰδοὺ ὁ βασιλεύς σου ἔρχεταί σοι πραῢς καὶ ἐπιβεβηκὼς ἐπὶ ὄνον, quoting Zech 9:9; doubt: E36 is the Son of David and Zech 9:9-10 does not name David; Matt 21:5 renders עָנִי by πραΰς and leaves out צַדִּיק וְנוֹשָׁע). g10 judged related but distinct (Matt 21:5 quotes Zech 9:9 and says the entry happened so that it was fulfilled, 21:4; the humble king who comes is a part of E36; doubt: the relation is own broader if the Old Testament entry is taken with Matthew's reading).
+   - With U0096, for g11.036 (The Christ, the King of Israel): g06 judged own narrower (John 12:13, 15 ὁ βασιλεὺς τοῦ Ἰσραήλ ... ἰδοὺ ὁ βασιλεύς σου ἔρχεται, καθήμενος ἐπὶ πῶλον ὄνου, quoting Zech 9:9; doubt: g11.036 does not name John 12:15 or Zechariah, is wider and rests on other passages; the link may be only a quotation). g11 judged related but distinct (g06.62 is the one figure of the king who comes lowly, with peace to the nations, g11.036 the Christ as King in all his trial and death; doubt: if a quoted figure is taken as the same concept the relation would be own broader; the Zechariah record says the text does not join its king to the house of David).
+
+### U0483. The pierced one, and the mourning over him
+
+1. **Name.** "They will look to me, whom they pierced, and they will mourn over him as the mourning over an only son" (Zech 12:10).
+2. **Description.** The one whom the house of David and the inhabitants of Jerusalem have pierced is joined in YHWH's words to YHWH himself, and YHWH's outpoured spirit brings a great mourning over him, family by family, after which a fountain is opened for sin (Zech 12:10-13:1).
+3. **Original terms.** וְהִבִּיטוּ אֵלַי אֵת אֲשֶׁר־דָּקָרוּ, wᵉhibbîṭû ʾēlay ʾēt ʾăšer-dāqārû, "and they will look to me, whom they pierced" (12:10); וְסָפְדוּ עָלָיו כְּמִסְפֵּד עַל־הַיָּחִיד, wᵉsāp̄ᵉḏû ʿālāyw kᵉmispēḏ ʿal-hayyāḥîḏ, "and they will mourn over him as the mourning over an only son" (12:10); יִגְדַּל הַמִּסְפֵּד בִּירוּשָׁלִַם, yiḡdal hammispēḏ bîrûšālaim, "the mourning in Jerusalem will be great" (12:11).
+4. **Includes and excludes.** Includes: the piercing and the mourning, stated once in the centre of the second burden, followed by the fountain (Zech 13:1), and quoted in John 19:37 and taken up in Rev 1:7. Excludes: the piercing of the false prophet in Zech 13:3, which uses the same verb but is a separate act. The Zechariah record holds that the text does not identify the pierced one with the struck shepherd of 13:7.
+5. **Belongs to.** None.
+6. **Contains.** None.
+7. **Books.** Zechariah.
+8. **Merged records.** Zech.P3.concept.22 (g06.64).
+9. **Open disagreements.**
+   - The reading ʾēlay or ʾēlāyw and the Greek against John 19:37 are handed on (H-Zech-09); Hadad-rimmon and the mourning for Josiah (H-Zech-03).
+
+### U0484. The blood of the covenant, and the prisoners of hope
+
+1. **Name.** "By the blood of your covenant I have sent out your prisoners" (bᵉḏam-bᵉrîṯēḵ šillaḥtî ʾăsîrayiḵ); "prisoners of hope" (ʾăsîrê hattiqwâ).
+2. **Description.** Because of the blood of Zion's covenant YHWH sets her prisoners free from the waterless pit and calls them to return to the stronghold as prisoners of hope (Zech 9:11-12).
+3. **Original terms.** גַּם־אַתְּ בְּדַם־בְּרִיתֵךְ שִׁלַּחְתִּי אֲסִירַיִךְ מִבּוֹר אֵין מַיִם בּוֹ, gam-ʾat bᵉḏam-bᵉrîṯēḵ šillaḥtî ʾăsîrayiḵ mibbôr ʾên mayim bô, "you also, by the blood of your covenant, I have sent your prisoners out of the pit with no water in it" (9:11); שׁוּבוּ לְבִצָּרוֹן אֲסִירֵי הַתִּקְוָה, šûḇû lᵉḇiṣṣārôn ʾăsîrê hattiqwâ, "return to the stronghold, prisoners of hope" (9:12).
+4. **Includes and excludes.** Includes: the release stated once, after the coming of the king, with the covenant blood of Exod 24:8 and the pit of Gen 37:24. Excludes: a covenant newly made: the text speaks of "your covenant", already in force. Haggai's covenant word of the exodus (g06.41, unit U0471) lies near it in pointing to Sinai; the records do not join them.
+5. **Belongs to.** None.
+6. **Contains.** None.
+7. **Books.** Zechariah.
+8. **Merged records.** Zech.P3.concept.23 (g06.65).
+9. **Open disagreements.** None.
+
+### U0485. The Lord's coming to his temple
+
+1. **Name.** "Suddenly the Lord whom you seek will come to his temple" (Mal 3:1).
+2. **Description.** YHWH himself, the Lord, comes suddenly to his temple in a coming none can endure, to refine and to judge, in answer to the question "Where is the God of justice?" (Mal 2:17-3:5).
+3. **Original terms.** וּפִתְאֹם יָבוֹא אֶל־הֵיכָלוֹ הָאָדוֹן אֲשֶׁר־אַתֶּם מְבַקְשִׁים, ûp̄itʾōm yāḇôʾ ʾel-hêḵālô hāʾāḏôn ʾăšer-ʾattem mᵉḇaqšîm, "and suddenly the Lord whom you seek will come to his temple" (3:1); וּמִי מְכַלְכֵּל אֶת־יוֹם בּוֹאוֹ, ûmî mᵉḵalkēl ʾet-yôm bôʾô, "and who can endure the day of his coming?" (3:2); וְקָרַבְתִּי אֲלֵיכֶם לַמִּשְׁפָּט, wᵉqāraḇtî ʾălêḵem lammišpāṭ, "and I will draw near to you for judgement" (3:5); פֶּן־אָבוֹא, pen-ʾāḇôʾ, "lest I come" (3:24).
+4. **Includes and excludes.** Includes: the coming that answers the complaint of Mal 2:17, the question "who can stand", taken from Joel 2:11, the coming as the day (3:2), and the refining it brings (g06.68, unit U0486). Excludes: a coming in blessing only; the coming of a human king.
+5. **Belongs to.** U0268 (g03 28. the day of YHWH), as g06.67 records it under g06.66 (the Malachi record: the coming is the day).
+6. **Contains.** U0486 (g06.68. Refining and purification), as g06.67 records it.
+7. **Books.** Malachi.
+8. **Merged records.** Mal.concept.11 (g06.67).
+9. **Open disagreements.**
+   - The identity of "my messenger", "the Lord" and "the messenger of the covenant" in Mal 3:1 is open (Mal.ho.4).
+   - Kept open by g06 under g06.07: whether this coming and YHWH's coming with his holy ones (g06.07, unit U0321) are one. For: both are YHWH's own coming on his day (Zech 14:5 ûḇāʾ YHWH; Mal 3:1-2 yāḇôʾ ... yôm bôʾô). Against: in Zechariah he comes to fight the nations for Jerusalem; in Malachi he comes to his temple to refine the sons of Levi and to judge his own people (Mal 3:3, 5). g06 kept them apart.
+
+### U0486. Refining and purification
+
+1. **Name.** "He is like a refiner's fire and like launderers' lye" (kᵉʾēš mᵉṣārēp ûḵᵉḇōrîṯ mᵉḵabbᵉsîm).
+2. **Description.** At his coming YHWH purifies his people, first the sons of Levi, as metal is refined by fire and cloth is washed by lye, so that they bring offerings in righteousness and the offering of Judah and Jerusalem is pleasing to him (Mal 3:2-4).
+3. **Original terms.** כְּאֵשׁ מְצָרֵף, kᵉʾēš mᵉṣārēp, "like a refiner's fire"; וּכְבֹרִית מְכַבְּסִים, ûḵᵉḇōrîṯ mᵉḵabbᵉsîm, "and like launderers' lye" (3:2); וְיָשַׁב מְצָרֵף וּמְטַהֵר כֶּסֶף, wᵉyāšaḇ mᵉṣārēp ûmᵉṭahēr kesep, "and he will sit as a refiner and purifier of silver" (3:3); וְטִהַר אֶת־בְּנֵי־לֵוִי, wᵉṭihar ʾet-bᵉnê-lēwî, "and he will purify the sons of Levi" (3:3); וְזִקַּק אֹתָם כַּזָּהָב וְכַכָּסֶף, wᵉziqqaq ʾōṯām kazzāhāḇ wᵉḵakkāsep, "and refine them like gold and silver" (3:3).
+4. **Includes and excludes.** Includes: the refining that answers the corruption of the covenant of Levi (Mal 2:8) and makes the offering pure (3:3-4, with 1:11 ṭᵉhôrâ). Excludes: destruction without restoration; self-purification. g06.68 notes that it serves the acceptable offering (g06.92, unit U0034) and the covenant with Levi (g06.95, unit U0507).
+5. **Belongs to.** U0485 (g06.67. The Lord's coming to his temple), as g06.68 records it (the Malachi record).
+6. **Contains.** None.
+7. **Books.** Malachi.
+8. **Merged records.** Mal.concept.12 (g06.68).
+9. **Open disagreements.**
+   - Kept open by g06 under g06.51: whether this is the same idea as Zechariah's removal of iniquity and cleansing (g06.51, unit U0411). For: in both YHWH himself makes clean, and in both the priesthood is cleansed (Zech 3:4; Mal 3:3, wᵉṭihar ʾet-bᵉnê-lēwî). Against: Zechariah speaks of iniquity removed and a fountain for sin and impurity, Malachi of metal refined by fire and cloth washed by lye so that the offering becomes acceptable; the images and the ends differ. g06 kept them apart.
+   - The Malachi analyst links Mal 3:2-3 to Zech 13:9, where the remnant is refined like silver and tested like gold; that refining is in the remnant entry (g06.45, unit U0302), and it may be judged that the refining of Zech 13:9 and of Mal 3:3 is one concept, apart from the remnant.
+
