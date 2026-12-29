@@ -170,3 +170,13 @@ What I judged in this step, in brief:
 - The close of the book (3:16-19) shows 2:3-4 lived (struct.6). The text does not say so; the sequence and the opposite verbs (כזב / כחשׁ; חכה / נוח) show it. I record that this rests on the arrangement.
 - The salvation of the anointed (3:13) and the God of my salvation (3:18) are fixed expressions of the Psalms; I record them as expressions and do not link them to any single psalm.
 - Referents left open: the anointed (3:13), the city of the woes (2:8, 12, 17), Cushan (3:7), pestilence and plague (3:5), the temple (2:20), whether the oppressor is the king or the nation.
+
+## Step 4. The links
+
+Written to `links.jsonl` (27 records). Four links hold as they stand (Hab.1.5b>L0, Hab.2.1a>L0, Hab.2.2a>L0, Hab.2.15a>L0). Nine are completed or corrected (kind, spans, justification or direction): Hab.2.4a>L0, Hab.2.12a>L0, Hab.2.12a>L3, Hab.2.18a>L0, Hab.3.3a>L0, Hab.3.8b>L0, Hab.3.8b>L1, Hab.3.16b>L0, Hab.3.16b>L1, Hab.3.16b>L2. Nine are removed: eight because they point from Habakkuk to a later book (Daniel three times, Jeremiah five times), each queued at the later end with my judgement; one (Prov 1:6) because the wording names a kind of saying and takes nothing up. Six are added: 1:14 / Gen 1:26; 2:13 / Isa 21:10; 2:14 / Num 14:21; 2:4 / Num 14:44 (possible); 3:2 / Ps 77:10-13; 1:2 / Job 19:7 (possible, answering the Job analyst's queue entry). Ten relations are recorded as observations.
+
+The far passages read in their context for this step: Gen 1:26-28; 9:21-22; 49:26; Exod 14:16, 21; 15:1-19; 34:29; Num 14:9-45; 24:17, 21; Deut 27:8; 28:49-52; 32:4, 13, 24; 33:2, 15, 26-29; Josh 10:12-13; Judg 5:4-5, 26; 2 Sam 1:23; 22:1, 33-34; Ps 8:5-9; 11:4; 13:2; 18:1, 8-20, 33-36, 47-51; 20:7; 28:8-9; 44:2; 68:5, 8-9, 22; 75:9; 77:1-21; 78:48-50; 110:6; 114:3-5; Prov 1:6; 21:24; 27:20; 30:15-16; Job 19:7; Isa 5:8-14; 6:3; 11:9; 21:1-17; 30:8; 44:9-10; Mic 3:9-12; 7:1-10; Obad 1:4; Jer 4:13; 10:14; 22:13-17; 25:15-16; 49:16; 51:17, 58; Lam 4:21; Zeph 1:7; 3:3-4; Zech 2:17; 9:14; Dan 8:17-19; 10:14; 11:27, 35; Luke 19:40-44; Acts 13:40-41; Rom 1:16-17; Gal 3:11; Heb 10:36-39. The Greek of Habakkuk was read in Rahlfs (CCAT).
+
+The finding I did not expect: Num 14. The root עפל, which makes 2:4 obscure, occurs as a verb elsewhere only at Num 14:44, in the chapter where YHWH asks 'how long will they not believe me', swears that his glory will fill the earth, and spares Joshua and Caleb, who 'lived'. Habakkuk has all four. I hold it as design (struct.11) and make the 2:14 link probable and the 2:4 link possible, because the obscure word cannot bear more.
+
+Queued at other books: Jeremiah (5), Daniel (3), Isaiah (1), Lamentations (1, new queue file), Acts (1).
