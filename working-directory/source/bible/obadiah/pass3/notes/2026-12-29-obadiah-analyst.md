@@ -139,3 +139,7 @@ Far passages read once for all links that reach them; my notes on each are in th
 ## Step 5. Senses of the words that the links, expressions and concepts rest on
 
 19 records in `word-senses.jsonl`. Judged: אָח, נִדְמֵיתָה, פְלֵיטָה, קֹדֶשׁ, מוֹשִׁעִים, לִשְׁפֹּט, הַמְּלוּכָה, חָמָס, נָכְרוֹ, אֵיד, צִיר. Judged with a recorded rival or uncertainty: מָזוֹר, לַחְמְךָ, הַפֶּרֶק, מִקָּטֶל, מוֹרָשֵׁיהֶם. Undecided: שְׁתִיתֶם (two senses kept open). Left open: הַחֵל, סְפָרַד. Evidence from the Greek Old Testament (CCAT Rahlfs) and the Targum (Sefaria, Mikraot Gedolot) is cited as early versions, under the source hierarchy, and never decides the sense against the Hebrew.
+
+## Step 6. Synopses
+
+15 new versions appended in `synopses.jsonl`: 7 passages, 5 sections, the chapter, the book, and the one-sentence synopsis of the book in the light of the whole. Each records the Pass 2 version it follows. The synopses name the concepts compiled in step 8 by their identifiers.
