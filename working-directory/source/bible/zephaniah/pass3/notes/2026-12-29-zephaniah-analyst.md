@@ -96,3 +96,17 @@ Later Scripture that may take up Zephaniah (to be read at the far end): Ezek 7:1
 ### What the speakers meant, what the hearers understood, and what later Scripture discloses
 
 The first hearers are Judah in Josiah's days, with the cults of 1:4-5 still present. They knew the day of YHWH from Amos, Isaiah and Joel, and the covenant curses and restoration of Deuteronomy. They could understand the day as the coming of an enemy on Judah (1:16 trumpet, fortified cities), which Jerusalem's own complacent (1:12) denied. They could understand the nations around them by their own map, and Nineveh as standing (2:13-15). They could not see beyond what is said of the peoples' purified lip (3:9) and the remnant on the holy mountain (3:11-13); the text gives them no date for "then" (3:9 «אָז»). The humble could understand 2:3 as a call to keep seeking YHWH without any guarantee («אוּלַי»), and 3:8 «חַכּוּ־לִי» as waiting for him to act. What later Scripture discloses is recorded in readings.jsonl, kept apart, after the far ends are read.
+
+## Step 3. The new layer (2026-12-29)
+
+Written to structure.jsonl (24), expressions.jsonl (41), titles.jsonl (11), images.jsonl (14), referents.jsonl (29) and readings.jsonl (14). Every span of the original, in Zephaniah and at the far ends, was checked by script against the compact texts of the books (WLC/OSHB; SBLGNT); the script checks wording only. The Greek of Zephaniah was read in the CCAT morphological text of Rahlfs in the project library (`/mnt/project-files/sources/ccat.sas.upenn.edu/gopher/text/religion/biblical/lxxmorph/46.Zeph.mlxx`), converted from betacode by my own script, kept in my scratch folder.
+
+Points decided in this step:
+- The boundary 3.1-4 / 3.5-7 is corrected to 3.1-5 / 3.6-7 (struct.15), for the reasons in the running log (step 2, item 2).
+- The book's second movement is closed by the refrain at 3:8, so the text's design runs 1:2-18 / 2:1-3:8 / 3:9-20 (struct.2). The Pass 2 sections are kept, with the difference of level stated.
+- The four directions of chapter 2 stay an observation; the sequence of woes ending at Jerusalem is a finding (struct.3).
+- The exulting of 2:15, 3:11 and 3:14 is a finding (struct.9), against Pass 2's observation.
+- The Greek of Zeph 1:3 lacks «וְהַמַּכְשֵׁלוֹת אֶת־הָרְשָׁעִים». Matt 13:41 agrees with the Hebrew. This bears on the queue to Matthew (step 4).
+- At 3:10 «בַּת־פוּצַי»: Deut 30:3 «אֲשֶׁר הֱפִיצְךָ» uses the same verb of Israel scattered, as Gen 11:8-9 does of the peoples. I leave the identification open.
+
+Writings of the same period consulted: Sir 5:8 «οὐδὲν γὰρ ὠφελήσεις ἐν ἡμέρᾳ ἐπαγωγῆς» (Greek, apocrypha-pseudepigrapha branch, site/data/text/Sir.js) and 1 En 52:7 (English translation only, the same branch, 1En.js) show that the saying that wealth does not avail in the day of calamity was current; recorded in word-senses. The Hebrew of Ben Sira is not held in the project library; where a Hebrew usage of the period would settle a rare word, I mark it "citation needed".
