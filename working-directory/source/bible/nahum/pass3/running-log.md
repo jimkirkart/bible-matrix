@@ -27,3 +27,9 @@ Earlier notes read after my own step 1 notes were written: `pass2/work/notes.md`
 10. **Distinction: Tobit 14:4.** Pass 2 noted that the project's text of Tobit reads «Ἰωνᾶς». I confirm it from the branch apocrypha-pseudepigrapha (site/data/text/Tob.js, the Swete text). The other Greek form of Tobit that names Nahum is not held by the project; any statement about it is marked "citation needed" (handed-on).
 
 11. **Distinction: Josephus.** The authorship record cites Josephus for the date. I read Josephus' account in the library's copy (Whiston, Ant. 9.11.3). Josephus paraphrases Nah 2:9-14 and says that what Nahum foretold happened "a hundred and fifteen years afterward". This is an outside reading of the book's fulfilment and its date; it is recorded as such (readings.jsonl).
+- 2026-12-29 step 3: structure.jsonl (13), expressions.jsonl (25), titles.jsonl (6), images.jsonl (9), referents.jsonl (10), readings.jsonl (8).
+- 2026-12-29 step 4: links.jsonl (1 list of links that hold; 4 completed; 2 removed; 10 added; 11 observations). Queued: Jeremiah (4), Revelation (1), Acts (1).
+- 2026-12-29 step 5: word-senses.jsonl (25).
+- 2026-12-29 step 6: synopses.jsonl (15 passages, 6 sections, 3 chapters, the book).
+- 2026-12-29 step 7: corrections.jsonl (8), handed-on.jsonl (10).
+- 2026-12-29 step 8: concepts.jsonl (22). Notes reread; ideas dropped recorded in the notes; closing prayer recorded. Book complete for Pass 3.

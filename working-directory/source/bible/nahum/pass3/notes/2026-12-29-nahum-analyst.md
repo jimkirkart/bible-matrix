@@ -97,3 +97,24 @@ The LORD's character proclaimed (Exod 34:6-7) and how it bears on his enemies; t
 The speaker of the whole is the prophet, and within it the LORD speaks in the first person (1:12-14; 2:14; 3:5-7). The book's hearers are Judah (addressed by name in 2:1) though the oracle is "of Nineveh". Nineveh hears nothing in the text: the addresses to her are spoken in Judah's hearing. For Judah, which had borne Assyria's yoke, the message is that the LORD who proclaimed his name to Moses is slow to anger but does not acquit, and that the time of Assyria's end has come. The first hearers knew Exodus 34, the Song of Moses and the Song of the Sea, and (by my reading of the date) the words of Isaiah on Assyria and on the cup and the herald. They could understand Nahum as the LORD's announcement that what Isaiah had promised about Assyria and about Zion's release was now to be done.
 
 Later Scripture: Nahum's book is not quoted by name in the New Testament. The herald's words of 2:1 are cited by Paul in Rom 10:15 in the wording of Isa 52:7, not of Nahum (Paul's «ὡς ὡραῖοι» renders Isaiah's «מַה־נָּאווּ», which Nahum lacks). Rev 18:23 («ἐν τῇ φαρμακείᾳ σου ἐπλανήθησαν πάντα τὰ ἔθνη») and Rev 17-18's great harlot take up the harlot-city that seduces nations by sorcery, which only Nahum 3:4 joins in these terms (LXX «ἡγουμένη φαρμάκων ἡ πωλοῦσα ἔθνη ἐν τῇ πορνείᾳ αὐτῆς»). The question "who can stand?" (1:6) recurs in Joel 2:11, Mal 3:2 and Rev 6:17. To be tested in steps 3-4.
+
+## Steps 3-7 (summary of what was recorded and why)
+
+After reading the earlier notes (running log, step 2), I recorded the design of the book (structure.jsonl, 13 records), its expressions (25), titles (6), images (9), referents (10), and the readings in the light of other Scripture (8). The chief finding is that Nahum takes up Isaiah's words on Assyria and on Zion's release (Isa 8; 14; 33; 50; 51-52) and announces them as coming to pass; Pass 2 had found the Isaiah 51-52 contacts and left their direction open. The direction rests on the book's own testimony to its date (3:8-10), which disagrees with the reference of facts; this is handed on (Nah.P3.handed.1). Links: four existing links completed, two removed as duplicates pointing to later books, ten added, eleven observations kept apart from links (links.jsonl). Six entries were queued on Jeremiah, Revelation and Acts. Word senses (25), synopses (25 units), corrections (8) and matters handed on (10) follow.
+
+## Step 8. Reread of all notes and compilation of concepts
+
+I reread these notes, the running log and every record. The concepts compiled for the council are in concepts.jsonl (22 records). Ideas from my step 1 list that I no longer judge to be concepts, and why:
+
+- The LORD's goodness and the day of distress: not separate concepts; both belong to "the LORD a refuge for those who take refuge in him" (Nah.P3.concept.5), where the text joins them in one verse.
+- The LORD's rebuke of the sea: contained in "the LORD's coming, at which creation gives way" (concept 6), not a concept of its own in Nahum.
+- Assyria as the rod of the LORD's anger: Nahum does not name the rod; what it states is the LORD's affliction of his people and its end (concept 8), and I record Isa 10 there.
+- Woe: a form of speech, not an idea the authors connect as such; its content in Nahum belongs to concept 15.
+- The oracle against a nation («מַשָּׂא»): a kind of writing, not a concept.
+- The lion: an image (Nah.P3.image.1), not a concept.
+- An exodus pattern in 1:4, 1:10 and 1:13: each contact is weak alone (Nah.P3.obs.1), and the book does not name the exodus; I keep it as an observation and do not offer it as a concept.
+- Nahum and Jonah on Nineveh: a relation between two books about one city, recorded as an observation (Nah.P3.reading.2), not a concept.
+
+## Prayer at the close of the book
+
+At the close of Nahum I prayed, in the name of Jesus and with thanksgiving, for the reading given, asking forgiveness for any error in these records, that the auditors may find and correct it, and that this work may serve only to make the LORD's own words plain.
