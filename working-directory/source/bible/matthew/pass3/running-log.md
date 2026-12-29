@@ -80,3 +80,8 @@ I answered the three entries that the 1 Corinthians analyst queued in pass3/queu
 ## 2026-12-28, step 8: concepts for the council; close of the book (matthew-analyst)
 
 concepts.jsonl has 35 records, one per concept. Each gives the name in the text's terms, what the concept includes and excludes, its passages as exact SBLGNT spans (137 in all, each checked against the text), how Matthew takes it up and connects it with other concepts and with Scripture, places elsewhere in Scripture, and what it belongs to and contains. The main concepts are the kingdom of heaven (containing God's rule against Satan's, the assembly and keys, hearing and understanding, Israel and the nations, the Spirit of God on Jesus, and repentance and fruit), fulfilment (containing God with us, Jesus as Israel, the servant, and the son of David), and the Son of Man (containing the judgment and watchfulness, and the handing over). Ideas left out or merged are noted in the notes, with the reason. Old Testament wording in the records was checked against the WLC and the CCAT Rahlfs (Old Greek and Theodotion for Daniel). The closing prayer is recorded in the notes.
+
+
+## Entries queued by the Zephaniah analyst (Pass 3, 2026-12-29)
+
+1 entry queued on this book in `queue.jsonl` (phase "Pass 3 book reading (Zephaniah)"). Each gives the wording at both ends and the position of the Zephaniah analyst, and leaves the judgement to this book's analyst. They concern places where this book takes up Zephaniah and the matrix lacks the link or holds it incompletely, or links that point from an earlier book to Zephaniah, the later one. The Zephaniah analyst's records are in `zephaniah/pass3/links.jsonl` (records of action "queued on the later book").

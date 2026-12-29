@@ -110,3 +110,21 @@ Points decided in this step:
 - At 3:10 «בַּת־פוּצַי»: Deut 30:3 «אֲשֶׁר הֱפִיצְךָ» uses the same verb of Israel scattered, as Gen 11:8-9 does of the peoples. I leave the identification open.
 
 Writings of the same period consulted: Sir 5:8 «οὐδὲν γὰρ ὠφελήσεις ἐν ἡμέρᾳ ἐπαγωγῆς» (Greek, apocrypha-pseudepigrapha branch, site/data/text/Sir.js) and 1 En 52:7 (English translation only, the same branch, 1En.js) show that the saying that wealth does not avail in the day of calamity was current; recorded in word-senses. The Hebrew of Ben Sira is not held in the project library; where a Hebrew usage of the period would settle a rare word, I mark it "citation needed".
+
+## Step 4. Links (2026-12-29)
+
+Every far end was read in its own context in the compact texts before the link was made. Notes on far passages, kept once for every link that reaches them:
+- Isa 13 (13:3, 13:6, 13:9, 13:11): the oracle on Babylon has YHWH's consecrated and called warriors «עַלִּיזֵי גַּאֲוָתִי», «הֵילִילוּ כִּי קָרוֹב יוֹם יְהוָה», «עֶבְרָה וַחֲרוֹן אָף ... לְשַׁמָּה», «וּפָקַדְתִּי עַל־תֵּבֵל ... וְהִשְׁבַּתִּי גְּאוֹן זֵדִים». Zephaniah takes up three of these in exact words (1:7; 1:11; 3:11). The others (עֶבְרָה, חֲרוֹן אַף, פָּקַד עַל, גָּאוֹן) are common enough that I record them only as support, not as further links.
+- Isa 34 (34:6, 34:11): the oracle on Edom has YHWH's «זֶבַח» and the desert creatures. Zephaniah takes both.
+- Deut 28:29-30 and 28:39: adjacent curses; Zeph 1:13 and 1:17 take up both.
+- Deut 30:3-9: restoration, gathering of the outcast, YHWH rejoicing over his people. Zeph 3:17-20 takes up all three. 30:3 «אֲשֶׁר הֱפִיצְךָ» bears on Zeph 3:10 «בַּת־פוּצַי».
+- Deut 32:4, 21-22: the Song's confession of YHWH's righteousness and its fire of jealousy. Zeph 3:5 and 1:18.
+- Deut 6:15: «כִּי אֵל קַנָּא יְהוָה אֱלֹהֶיךָ בְּקִרְבֶּךָ ... וְהִשְׁמִידְךָ מֵעַל פְּנֵי הָאֲדָמָה». The verse holds four of Zephaniah's terms (jealousy, YHWH in the midst, burning anger, destruction from the face of the ground). I record it as an observation only: no clause of Zephaniah reproduces it, and its terms are each linked elsewhere to closer passages.
+- Gen 11:1-9: «שָׂפָה אֶחָת», «וְשָׂפָה אַחַת לְכֻלָּם», «בָּלַל ... שְׂפַת כָּל־הָאָרֶץ», «הֱפִיצָם», and «וְנַעֲשֶׂה־לָּנוּ שֵׁם» (11:4). The link to Zeph 3:9-10 is marked probable.
+- Ezek 7:19, 22:25-31, 25:15-16: later; each takes up Zephaniah (queued).
+- Matt 13:41: the Greek of Zeph 1:3 lacks the phrase Matthew agrees with. Queued as probable.
+- Rev 14:5 (held by the Revelation analyst as Rev.14.1b>P3-L1), Rev 8:1 (removed by the Revelation analyst; I agree: the silence in heaven shares no wording with Zeph 1:7), Rev 16:1 (callback to Zeph 3:8 held at Revelation's end; I do not judge it here), John 12:15 (held at John's end; I agree).
+- Hab 1:8 «זְאֵבֵי עֶרֶב»: observation only (agrees with Pass 2).
+- Isa 41:23 «תֵּיטִיבוּ וְתָרֵעוּ»: observation only; the merism is common.
+- Amos 1:6-8: the same four Philistine cities without Gath, and «וְאָבְדוּ שְׁאֵרִית פְּלִשְׁתִּים» beside Zeph 2:5 «וְהַאֲבַדְתִּיךְ». The cities are named, not quoted; I hold it as an observation.
+- Jer 33:7-9 («וַהֲשִׁבֹתִי אֶת־שְׁבוּת יְהוּדָה ... לְשֵׁם ... לִתְהִלָּה ... לְכֹל גּוֹיֵי הָאָרֶץ») and Jer 7:28 («לֹא־שָׁמְעוּ בְּקוֹל ... וְלֹא לָקְחוּ מוּסָר»): Jeremiah is later and shares wording with Zeph 3:20 and 3:2, but the same wording stands in Deuteronomy (26:19; 30:3) and in Jeremiah's own refrain. I cannot tell whether Jeremiah takes up Zephaniah; handed on, not queued.

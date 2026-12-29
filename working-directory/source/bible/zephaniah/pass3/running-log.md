@@ -37,3 +37,9 @@ Entries of zephaniah-analyst, written after my own first reading (notes/2026-12-
 14. **Distinction: the authorship audit (2026-12-11), finding on 2 Esd 1:40.** 2 Esdras is outside the 66 books read in Pass 3. Its list of the prophets is a writing of a later period and not Scripture under the Pass 3 instructions. I take nothing from it for the reading.
 
 15. **Agreement: Pass 2 on 1:2 «אָסֵף» (units.json revision, 2026-12-16).** I agree that the finite «אָסֵף» of 1:2-3 is pointed as the Hiphil of סוף and that only the infinitive «אָסֹף» is of אסף; my notes read the two roots as a play of sound. The structure of gathering (1:2; 3:8; 3:18) therefore rests on «אָסֹף» in 1:2 and on 3:8 and 3:18, as Pass 2 narrowed it.
+
+## Zephaniah analyst, Pass 3 step 4 (2026-12-29)
+
+16. **The queued entry from the Proverbs analyst (queue.jsonl, Zeph.1.14b → Prov 11:4) is made**, as Zeph.P3.link.a7 (allusion, probable), with the reason in links.jsonl and in entry 13 above.
+
+17. **Links evaluated.** 4 hold as they stand; 13 are completed (spans, kind in plain words, direction or justification); 3 are corrected (Zeph.1.7a>L1 and Zeph.1.14b>L0 retargeted; see links.jsonl); 5 are removed (Zeph.1.1a>L0 as no relation between passages; Zeph.2.4a>L0, Zeph.2.13a>L2, Zeph.3.14a>L0 and Zeph.3.14a>L2 because they pointed from Zephaniah to later books, where each relation is held at the later end); 18 are added. Seven changes are queued on later books (Ezekiel 3, Matthew 1, Joel 1, Isaiah 2), each also noted in that book's running log.

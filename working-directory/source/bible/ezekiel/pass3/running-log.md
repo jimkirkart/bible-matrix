@@ -17,3 +17,8 @@ The earlier notes read: `authorship/Ezek.json` (Pass 1), `pass1/audit/findings/E
 7. Authorship (Pass 1) dated the book 593-571 BC from 1:2 and 29:17; the reference of facts gives the same. I verified this from the text (1:2 «בַּחֲמִשָּׁה לַחֹדֶשׁ הִיא הַשָּׁנָה הַחֲמִישִׁית לְגָלוּת הַמֶּלֶךְ יוֹיָכִין»; 29:17 «בְּעֶשְׂרִים וָשֶׁבַע שָׁנָה»). The brief confines my writing to this book's folder, so I do not sign the facts file; I hand the signature on (handed-on.jsonl).
 8. Pass 1 left open the meaning of «בִּשְׁלֹשִׁים שָׁנָה» (1:1). It is still open: the text gives no reference point. I do not adopt any proposal (the prophet's age, the years from Josiah's reform), since none is stated in Scripture.
 9. The prep text drops the word-for-word English at ketiv/qere markers (e.g. 1:8; 4:6; 14:14; 32:32; 42:16). I read the Hebrew at those places directly; no reading in my records depends on the missing English.
+
+
+## Entries queued by the Zephaniah analyst (Pass 3, 2026-12-29)
+
+3 entries queued on this book in `queue.jsonl` (phase "Pass 3 book reading (Zephaniah)"). Each gives the wording at both ends and the position of the Zephaniah analyst, and leaves the judgement to this book's analyst. They concern places where this book takes up Zephaniah and the matrix lacks the link or holds it incompletely, or links that point from an earlier book to Zephaniah, the later one. The Zephaniah analyst's records are in `zephaniah/pass3/links.jsonl` (records of action "queued on the later book").

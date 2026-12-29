@@ -21,3 +21,8 @@ Earlier notes read after my own first reading: `pass2/work/notes.md` (Pass 2 ana
 ## 2026-12-29, Pass 3 Obadiah analyst (session_01HfwHj4BumnbFN7CxF5Buta)
 
 1 entry queued on this book in `queue.jsonl` (phase "Pass 3 book reading (Obadiah)"), on the passage Isa.14.12a. Each gives the wording at both ends and the position of the Obadiah analyst, and leaves the judgement to this book's analyst. They concern places where this book takes up Obadiah, which is earlier by the reference of facts, and where the matrix either lacked the link or held it pointing from Obadiah to this book; the Obadiah analyst removed those links at the Obadiah end (obadiah/pass3/links.jsonl) and recorded the reason. Found in Pass 3 step 4.
+
+
+## Entries queued by the Zephaniah analyst (Pass 3, 2026-12-29)
+
+2 entries queued on this book in `queue.jsonl` (phase "Pass 3 book reading (Zephaniah)"). Each gives the wording at both ends and the position of the Zephaniah analyst, and leaves the judgement to this book's analyst. They concern places where this book takes up Zephaniah and the matrix lacks the link or holds it incompletely, or links that point from an earlier book to Zephaniah, the later one. The Zephaniah analyst's records are in `zephaniah/pass3/links.jsonl` (records of action "queued on the later book").
