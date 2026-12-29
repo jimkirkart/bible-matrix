@@ -1179,40 +1179,41 @@ How to read these entries:
 
 ### U0423. YHWH's anointed and the fall of the kingdom
 
-- **Name**: «רוּחַ אַפֵּינוּ מְשִׁיחַ יְהוָה נִלְכַּד בִּשְׁחִיתוֹתָם» (Lam 4:20).
-- **Description**: The capture of YHWH's anointed king, in whose shadow the people said they would live among the nations, and the profaning of the kingdom and its princes, the crown fallen from their head (Lam 2:2, 6, 9; 4:20; 5:16).
-- **Original terms**: meshiaḥ YHWH (the anointed of YHWH); ruaḥ ʾappenu (the breath of our nostrils); betsillo niḥyeh (in his shadow we shall live, Lam 4:20); mamlakhah (kingdom, Lam 2:2); malkah wesareha baggoyim (her king and her princes are among the nations, Lam 2:9); nafelah ʿateret roshenu (the crown of our head has fallen, Lam 5:16).
-- **Includes and excludes**: Includes the capture of the king and the profaning of the kingdom and its princes (Lam 2:2, 6, 9; 4:20; 5:16). Excludes the promise of a David to come (G05-057, U0096), which Lamentations does not name.
-- **Belongs to**: U0025 The covenant with David: oath, seed and throne for ever (G05-058, by its G05-056).
-- **Contains**: none.
-- **Books**: Lamentations.
-- **Merged records**: Lam.P3.CON13 (G05-058).
-- **Open disagreements**: None recorded. The g05 member notes that the Lamentations record shares words with Ezek 19, the lament over the princes, and that the Ezekiel analyst leaves the direction undetermined (Ezek.ho.18).
+1. **Name**: «רוּחַ אַפֵּינוּ מְשִׁיחַ יְהוָה נִלְכַּד בִּשְׁחִיתוֹתָם» (Lam 4:20).
+2. **Description**: The capture of YHWH's anointed king, in whose shadow the people said they would live among the nations, and the profaning of the kingdom and its princes, the crown fallen from their head (Lam 2:2, 6, 9; 4:20; 5:16).
+3. **Original terms**: meshiaḥ YHWH (the anointed of YHWH); ruaḥ ʾappenu (the breath of our nostrils); betsillo niḥyeh (in his shadow we shall live, Lam 4:20); mamlakhah (kingdom, Lam 2:2); malkah wesareha baggoyim (her king and her princes are among the nations, Lam 2:9); nafelah ʿateret roshenu (the crown of our head has fallen, Lam 5:16).
+4. **Includes and excludes**: Includes the capture of the king and the profaning of the kingdom and its princes (Lam 2:2, 6, 9; 4:20; 5:16). Excludes the promise of a David to come (G05-057, U0096), which Lamentations does not name.
+5. **Belongs to**: U0025 The covenant with David: oath, seed and throne for ever [recorded: G05-058].
+6. **Contains**: None.
+7. **Books**: Lamentations.
+8. **Merged records**: Lam.P3.CON13 (G05-058).
+9. **Open disagreements**: None recorded. The g05 member notes that the Lamentations record shares words with Ezek 19, the lament over the princes, and that the Ezekiel analyst leaves the direction undetermined (Ezek.ho.18).
 
 ### U0424. The condition: "if your sons keep their way, to walk before me"
 
-- **Name**: «אִם־יִשְׁמְרוּ בָנֶיךָ אֶת־דַּרְכָּם לָלֶכֶת לְפָנַי בֶּאֱמֶת» (1 Kgs 2:4).
-- **Description**: The condition set on the throne and the house of David, that a man will not be cut off from the throne of Israel if his sons keep their way and walk before YHWH in truth with all their heart, and its reverse if they turn away, stated by David, by YHWH to Solomon and in the prayer, and offered in the same form to Jeroboam (1 Kgs 2:4; 6:12; 8:25; 9:4-9; 11:38).
-- **Original terms**: ʾim-yishmeru vanekha ʾet-darkam (if your sons keep their way, 1 Kgs 2:4; 8:25); ʾim-telekh lefanai (if you walk before me, 1 Kgs 3:14; 9:4); loʾ-yikkaret lekha ʾish meʿal kisseʾ yisraʾel (a man shall not be cut off for you from the throne of Israel, 1 Kgs 2:4); weʾim-shov teshuvun (but if you turn away, 1 Kgs 9:6).
-- **Includes and excludes**: Includes the condition on the throne and on the house, stated by David, by YHWH to Solomon and in the prayer (1 Kgs 2:4; 6:12; 8:25; 9:4-9), and the same condition offered to Jeroboam (1 Kgs 11:38). Excludes the lasting lamp (G05-060, U0425), which the book sets beside it.
-- **Belongs to**: U0025 The covenant with David: oath, seed and throne for ever (agreed: G05-059 narrower than g01-026, by 1 Kgs 2:4; 8:25 with Ps 132:12 and Ps 89:31-33, both members; and G05-059, by its G05-056).
-- **Contains**: none.
-- **Books**: 1 Kings.
-- **Merged records**: 1Kgs.P3.concept.03 (G05-059).
-- **Open disagreements**:
-  1. (G05-059) 1 Kgs 2:4, 8:25 and 9:4-5 state the promise with "if", while 2 Sam 7:14-16 states the lasting kindness without condition. The 1 Kings record holds both and does not harmonise them; it notes that the throne in the condition is "the throne of Israel", that the ten tribes are torn away while a lamp remains for David's sake (1 Kgs 11:36; 15:4), that Ps 132:12 has the condition in the same form, and that Ps 89:31-38 joins chastening to an oath that does not fail (1Kgs.P3.H-03). Jer 33:17 states the throne promise without condition (G05-025, U0412). The g05 member asks that it be settled by the council reading 2 Sam 7, 1 Kgs 2:4, 8:25, 9:4-5, Ps 89, Ps 132 and Jer 33 together.
-  2. With U0025 (g06.31, The house of David). g05 judged G05-059 narrower: 1 Kgs 2:4; 9:4-5 against 1 Chr 28:7 «וַהֲכִינוֹתִי אֶת־מַלְכוּתוֹ עַד־לְעוֹלָם אִם־יֶחֱזַק לַעֲשׂוֹת מִצְוֺתַי וּמִשְׁפָּטַי», which g06.31 includes (1 Chr 28:4-7): the conditional clause within the promise; g05 records no doubt of substance. The g06 member did not judge the pair.
+1. **Name**: «אִם־יִשְׁמְרוּ בָנֶיךָ אֶת־דַּרְכָּם לָלֶכֶת לְפָנַי בֶּאֱמֶת» (1 Kgs 2:4).
+2. **Description**: The condition set on the throne and the house of David, that a man will not be cut off from the throne of Israel if his sons keep their way and walk before YHWH in truth with all their heart, and its reverse if they turn away, stated by David, by YHWH to Solomon and in the prayer, and offered in the same form to Jeroboam (1 Kgs 2:4; 6:12; 8:25; 9:4-9; 11:38).
+3. **Original terms**: ʾim-yishmeru vanekha ʾet-darkam (if your sons keep their way, 1 Kgs 2:4; 8:25); ʾim-telekh lefanai (if you walk before me, 1 Kgs 3:14; 9:4); loʾ-yikkaret lekha ʾish meʿal kisseʾ yisraʾel (a man shall not be cut off for you from the throne of Israel, 1 Kgs 2:4); weʾim-shov teshuvun (but if you turn away, 1 Kgs 9:6).
+4. **Includes and excludes**: Includes the condition on the throne and on the house, stated by David, by YHWH to Solomon and in the prayer (1 Kgs 2:4; 6:12; 8:25; 9:4-9), and the same condition offered to Jeroboam (1 Kgs 11:38). Excludes the lasting lamp (G05-060, U0425), which the book sets beside it.
+5. **Belongs to**: U0025 The covenant with David: oath, seed and throne for ever [agreed].
+6. **Contains**: None.
+7. **Books**: 1 Kings.
+8. **Merged records**: 1Kgs.P3.concept.03 (G05-059).
+9. **Open disagreements**:
+   1. (G05-059) 1 Kgs 2:4, 8:25 and 9:4-5 state the promise with "if", while 2 Sam 7:14-16 states the lasting kindness without condition. The 1 Kings record holds both and does not harmonise them; it notes that the throne in the condition is "the throne of Israel", that the ten tribes are torn away while a lamp remains for David's sake (1 Kgs 11:36; 15:4), that Ps 132:12 has the condition in the same form, and that Ps 89:31-38 joins chastening to an oath that does not fail (1Kgs.P3.H-03). Jer 33:17 states the throne promise without condition (G05-025, U0412). The g05 member asks that it be settled by the council reading 2 Sam 7, 1 Kgs 2:4, 8:25, 9:4-5, Ps 89, Ps 132 and Jer 33 together.
+   2. With U0025 (g06.31, The house of David). g05 judged G05-059 narrower: 1 Kgs 2:4; 9:4-5 against 1 Chr 28:7 «וַהֲכִינוֹתִי אֶת־מַלְכוּתוֹ עַד־לְעוֹלָם אִם־יֶחֱזַק לַעֲשׂוֹת מִצְוֺתַי וּמִשְׁפָּטַי», which g06.31 includes (1 Chr 28:4-7): the conditional clause within the promise; g05 records no doubt of substance. The g06 member did not judge the pair.
 
 ### U0425. "For the sake of David my servant", and the lamp in Jerusalem
 
-- **Name**: «לְמַעַן הֱיוֹת־נִיר לְדָוִיד־עַבְדִּי כָּל־הַיָּמִים לְפָנַי בִּירוּשָׁלִַם» (1 Kgs 11:36); «לְמַעַן דָּוִד עַבְדִּי» (1 Kgs 11:13).
-- **Description**: YHWH's acting for the sake of David his servant: the tearing of the kingdom deferred and limited so that one tribe is left to David's son and David may have a lamp always before YHWH in Jerusalem, the lamp kept for later kings of Judah, and Jerusalem defended for YHWH's own sake and David's (1 Kgs 11:12-13, 32-36; 15:4; 2 Kgs 8:19; 19:34; 20:6).
-- **Original terms**: lemaʿan dawid ʿavdi (for the sake of David my servant); nir (lamp); lemaʿan yerushalayim ʾasher baḥarti (for the sake of Jerusalem which I have chosen, 1 Kgs 11:13, 32); shevet ʾeḥad (one tribe); lemaʿani ulemaʿan dawid ʿavdi (for my own sake and for the sake of David my servant, 2 Kgs 19:34; 20:6).
-- **Includes and excludes**: Includes the tearing of the kingdom deferred and limited for David's sake (1 Kgs 11:12-13, 32-36), the lamp kept for Abijam and for Jehoram (1 Kgs 15:4; 2 Kgs 8:19), and Jerusalem defended for YHWH's sake and David's (2 Kgs 19:34; 20:6). Excludes the condition (G05-059, U0424).
-- **Belongs to**: U0025 The covenant with David: oath, seed and throne for ever (G05-060, by its G05-056).
-- **Contains**: none.
-- **Books**: 1 Kings, 2 Kings.
-- **Merged records**: 1Kgs.P3.concept.04, 2Kgs.P3.concept.05 (G05-060). The g05 member's reason: one formula and one picture, 1 Kgs 15:4 and 2 Kgs 8:19 both having lemaʿan dawid ... latet lo nir.
-- **Open disagreements**:
-  1. With U0465 (g06.30, The kingdom of YHWH and his throne, in the hand of David's sons). g05 judged G05-060 narrower: 2 Kgs 8:19 «וְלֹא־אָבָה יְהוָה לְהַשְׁחִית אֶת־יְהוּדָה לְמַעַן דָּוִד עַבְדּוֹ» and 1 Kgs 11:36 against 2 Chr 21:7 «וְלֹא־אָבָה יְהוָה לְהַשְׁחִית אֶת־בֵּית דָּוִיד לְמַעַן הַבְּרִית אֲשֶׁר כָּרַת לְדָוִיד», which g06.30 includes (YHWH's keeping of the lamp): the parallel verse is exact except that Chronicles names the covenant; g05 records no doubt of substance. The g06 member did not judge the pair.
-  2. With U0025 (g01-026, The covenant with David: oath, seed and throne for ever). g05 judged them related but distinct: 1 Kgs 11:36 against Ps 132:17 «עָרַכְתִּי נֵר לִמְשִׁיחִי» and 132:10 «בַּעֲבוּר דָּוִד עַבְדֶּךָ», a lamp for David in Zion and "for the sake of David your servant" in both; g05 notes that nir and ner are one image, but in Ps 132 it is promised glory and in Kings the reason judgement is held back, and that it could be judged own narrower. g01 judged g01-026 broader: G05-060 is YHWH acting for David's sake and keeping him a lamp (1 Kgs 11:13, 36; 2 Kgs 8:19), and the Psalms hold both in the words of the promise (Ps 132:10, 17); g01 notes that those verses are in g01-097 rather than g01-026, beside it, and that the g05 member may judge G05-060 related but distinct.
+1. **Name**: «לְמַעַן הֱיוֹת־נִיר לְדָוִיד־עַבְדִּי כָּל־הַיָּמִים לְפָנַי בִּירוּשָׁלִַם» (1 Kgs 11:36); «לְמַעַן דָּוִד עַבְדִּי» (1 Kgs 11:13).
+2. **Description**: YHWH's acting for the sake of David his servant: the tearing of the kingdom deferred and limited so that one tribe is left to David's son and David may have a lamp always before YHWH in Jerusalem, the lamp kept for later kings of Judah, and Jerusalem defended for YHWH's own sake and David's (1 Kgs 11:12-13, 32-36; 15:4; 2 Kgs 8:19; 19:34; 20:6).
+3. **Original terms**: lemaʿan dawid ʿavdi (for the sake of David my servant); nir (lamp); lemaʿan yerushalayim ʾasher baḥarti (for the sake of Jerusalem which I have chosen, 1 Kgs 11:13, 32); shevet ʾeḥad (one tribe); lemaʿani ulemaʿan dawid ʿavdi (for my own sake and for the sake of David my servant, 2 Kgs 19:34; 20:6).
+4. **Includes and excludes**: Includes the tearing of the kingdom deferred and limited for David's sake (1 Kgs 11:12-13, 32-36), the lamp kept for Abijam and for Jehoram (1 Kgs 15:4; 2 Kgs 8:19), and Jerusalem defended for YHWH's sake and David's (2 Kgs 19:34; 20:6). Excludes the condition (G05-059, U0424).
+5. **Belongs to**: U0025 The covenant with David: oath, seed and throne for ever [disputed: G05-060 with g01-026]; U0465 The kingdom of YHWH and his throne, in the hand of David's sons [one member: G05-060].
+6. **Contains**: None.
+7. **Books**: 1 Kings, 2 Kings.
+8. **Merged records**: 1Kgs.P3.concept.04, 2Kgs.P3.concept.05 (G05-060). The g05 member's reason: one formula and one picture, 1 Kgs 15:4 and 2 Kgs 8:19 both having lemaʿan dawid ... latet lo nir.
+9. **Open disagreements**:
+   1. With U0465 (g06.30, The kingdom of YHWH and his throne, in the hand of David's sons). g05 judged G05-060 narrower: 2 Kgs 8:19 «וְלֹא־אָבָה יְהוָה לְהַשְׁחִית אֶת־יְהוּדָה לְמַעַן דָּוִד עַבְדּוֹ» and 1 Kgs 11:36 against 2 Chr 21:7 «וְלֹא־אָבָה יְהוָה לְהַשְׁחִית אֶת־בֵּית דָּוִיד לְמַעַן הַבְּרִית אֲשֶׁר כָּרַת לְדָוִיד», which g06.30 includes (YHWH's keeping of the lamp): the parallel verse is exact except that Chronicles names the covenant; g05 records no doubt of substance. The g06 member did not judge the pair.
+   2. With U0025 (g01-026, The covenant with David: oath, seed and throne for ever). g05 judged them related but distinct: 1 Kgs 11:36 against Ps 132:17 «עָרַכְתִּי נֵר לִמְשִׁיחִי» and 132:10 «בַּעֲבוּר דָּוִד עַבְדֶּךָ», a lamp for David in Zion and "for the sake of David your servant" in both; g05 notes that nir and ner are one image, but in Ps 132 it is promised glory and in Kings the reason judgement is held back, and that it could be judged own narrower. g01 judged g01-026 broader: G05-060 is YHWH acting for David's sake and keeping him a lamp (1 Kgs 11:13, 36; 2 Kgs 8:19), and the Psalms hold both in the words of the promise (Ps 132:10, 17); g01 notes that those verses are in g01-097 rather than g01-026, beside it, and that the g05 member may judge G05-060 related but distinct.
+   3. Writer's note on Belongs to: U0025 is recorded by G05-060 (by its G05-056), but the members judged the pair G05-060 with g01-026 differently (item 2), so it is marked disputed.
