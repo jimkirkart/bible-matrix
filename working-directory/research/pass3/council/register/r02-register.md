@@ -501,3 +501,81 @@ The register of the matters handed on to the concept council by the analysts of 
 - **Positions.** Undecided: the sword of Babylon, told to return to its sheath and be judged in its own land, or the sword of Ammon, told it will not prevail (Ezek.ho.22).
 - **Support.** 21:35 «הָשַׁב אֶל־תַּעְרָהּ בִּמְקוֹם אֲשֶׁר־נִבְרֵאת».
 - **What would settle it.** The council.
+
+## Lamentations
+
+### R02-054. The direction of the links between Lamentations and Isaiah, above all Isaiah 40-66
+
+- **Books and records.** Lamentations Lam.P3.H01 (links Lam.1.1a>L0, Lam.1.8a>L0, Lam.3.25b>L0, Lam.3.46b>L1, Lam.4.13a>L1, L2, Lam.5.19a>L1, Lam.5.21a>L2, Lam.P3.L.a04, Lam.P3.L.a09; readings Lam.P3.RD08, RD13, RD14, RD15). The same question of the dates resting on Isaiah 40-66, from another book: Zephaniah H-Zeph-02.
+- **The matter.** The reference of facts sets Isaiah at 740-681 BC, on the testimony of Isa 1:1, and the links are recorded from Lamentations to Isaiah. Several shared phrases are asked in Lamentations and answered in Isaiah.
+- **Positions.**
+  1. The links follow the reference. The wording does not by itself show which text takes up the other: Zion forgotten and forsaken, the cup taken from Zion, "who will comfort you?", the widow who sits, fit Isaiah answering Lamentations as well as Lamentations echoing Isaiah (Lam.P3.H01).
+  2. Following the reference, Isaiah precedes Zephaniah; the reference itself records that critical scholarship dates Isa 40-55 and 56-66 after the exile, under which five links would reverse; the wording does not decide direction (Zeph 2:15 and Isa 47:8 are identical) (H-Zeph-02).
+- **Support.** Isa 49:14 / Lam 5:20; Isa 51:19, 22 / Lam 2:13; 4:21-22; Isa 47:7-8 / Lam 1:1, 9; Isa 52:11 / Lam 4:15.
+- **What would settle it.** The project's decision on the testimony of Isa 1:1 for the whole book (Lam.P3.H01); the standing council, if a challenge to the reference is raised (H-Zeph-02).
+
+### R02-055. «כִּי אִם» in Lamentations 5:22, the last verse of the book
+
+- **Books and records.** Lamentations Lam.P3.H04 (word-senses Lam.P3.WS16; structure Lam.P3.S11; readings Lam.P3.RD10).
+- **Positions.** Undecided among "unless", "but", "even if" and a question. After the positive petition of 5:21, "unless" or the concessive is more likely; the Greek reads "for you have utterly rejected us" (Lam.P3.H04).
+- **Support.** Lam 5:21-22; Gen 32:27; Rahlfs «ὅτι ἀπωθούμενος ἀπώσω ἡμᾶς»; Lam 3:31; Lev 26:44.
+- **What would settle it.** A grammatical study of כִּי אִם after a positive clause (citation needed: a Hebrew grammar or lexicon such as BDB or HALOT, not in the library).
+
+### R02-056. The sense of «לְנִידָה» (Lamentations 1:8)
+
+- **Books and records.** Lamentations Lam.P3.H05 (word-senses Lam.P3.WS01; corrections Lam.P3.C02).
+- **Positions.** Undecided between "object of head-shaking" (נוד) and "impurity" (נִדָּה) (Lam.P3.H05).
+- **Support.** The spelling with yod at 1:8; 1:9 «טֻמְאָתָהּ»; 1:17 «לְנִדָּה»; 2:15 «וַיָּנִעוּ רֹאשָׁם»; Rahlfs «εἰς σάλον».
+- **What would settle it.** A lexicon entry and the Qumran reading of the verse, if any (citation needed).
+
+### R02-057. The text of Lamentations 3:22 («תָמְנוּ») and the absence of 3:22-24 and 3:29 from the Greek of Rahlfs
+
+- **Books and records.** Lamentations Lam.P3.H06 (word-senses Lam.P3.WS08; structure Lam.P3.S05). Rule: R02-009.
+- **Positions.** Both readings of «תָמְנוּ» are recorded; the confession of YHWH's mercy stands in both. The verses missing in the Greek are present in the Hebrew edition and stand in the text read (Lam.P3.H06).
+- **Support.** CCAT Rahlfs 56.Lam.mlxx has no lines for 3:22-24 and 3:29.
+- **What would settle it.** Editions of the Targum and the Peshitta of Lamentations, and the Göttingen edition of the Greek (Ziegler), which may give the hexaplaric text of these verses (citation needed; none in the library).
+
+### R02-058. The order of the letters ע and פ in poem 1 against poems 2-4
+
+- **Books and records.** Lamentations Lam.P3.H07 (structure Lam.P3.S03).
+- **Positions.** Recorded as the text shows it, with no cause asserted (Lam.P3.H07).
+- **Support.** 1:16-17 ע before פ; 2:16-17, 3:46-51, 4:16-17 פ before ע.
+- **What would settle it.** The reading of 4QLam (4Q111) at Lam 1:16-17 (citation needed: DJD edition, not in the library).
+
+### R02-059. Two links from Lamentations that belong at the 2 Chronicles end
+
+- **Books and records.** Lamentations Lam.P3.H08 (links Lam.1.10a>L1, Lam.2.20a>L2, removed; readings Lam.P3.RD19); 2 Chronicles queue.jsonl, the entry for 2Chr.36.17a.
+- **The matter.** 2 Chr 36:17 and 36:19 share wording with Lam 1:10 and 2:21. 2 Chronicles is later in writing, so the links were removed at Lamentations and queued at 2 Chronicles; the 2 Chronicles analyst had already finished its book.
+- **Positions.** The relation belongs at the later end and waits there (Lam.P3.H08).
+- **Support.** 2 Chr 36:17 «וְלֹא חָמַל עַל־בָּחוּר וּבְתוּלָה זָקֵן»; 36:19 «כְּלֵי מַחֲמַדֶּיהָ»; Lam 1:10; 2:21.
+- **What would settle it.** The 2 Chronicles end judging the queued entry, in the recursive re-reading.
+
+### R02-060. Ezekiel 37:11 and Lamentations 3:18, 3:54
+
+- **Books and records.** Lamentations Lam.P3.H10 (links Lam.3.14a>L3, removed; readings Lam.P3.RD20).
+- **The matter.** The shared words (hope lost, cut off, bones) are clear; the direction is not. Ezek 37 is after the fall (33:21) and quotes a saying of the house of Israel.
+- **Positions.** Held as an observation (Lam.P3.H10).
+- **Support.** Ezek 37:11 «וְאָבְדָה תִקְוָתֵנוּ נִגְזַרְנוּ לָנוּ»; Lam 3:18 «אָבַד ... וְתוֹחַלְתִּי»; 3:54 «נִגְזָרְתִּי».
+- **What would settle it.** The Ezekiel end judging whether 37:11 quotes Lam 3, and queuing an entry there if it judges so.
+
+### R02-061. The man (הַגֶּבֶר) of Lamentations 3, and the authorship of the book
+
+- **Books and records.** Lamentations Lam.P3.H11 (referents Lam.P3.R13; titles Lam.P3.T08).
+- **Positions.** The text does not name him. His words echo Jeremiah's (3:14 / Jer 20:7; 3:48 / Jer 14:17; 3:53-55, the pit / Jer 38:6), and 3:48 uses the narrator's phrase of 2:11, but none of this names him. The attribution to Jeremiah is tradition (the Greek preface; Baba Bathra 15a) and is recorded as such (Lam.P3.H11; Lam.P3.H03).
+- **Support.** Lam 3:1; 3:14; 3:48; 3:53; Jer 20:7; 38:6; 2 Chr 35:25 (Jeremiah's laments for Josiah, a different event).
+- **What would settle it.** Nothing in Scripture settles it; it remains a matter of tradition (Lam.P3.H11).
+
+### R02-062. The New Testament links queued from Lamentations
+
+- **Books and records.** Lamentations Lam.P3.H12 (readings Lam.P3.RD17, RD18); Matthew queue.jsonl (Matt.27.39a, Matt.23.34a); Mark queue.jsonl (Mark.15.29a).
+- **The matter.** The passers-by who shake their heads at the cross (Matt 27:39; Mark 15:29) and the righteous blood (Matt 23:35) may allude to the Greek of Lam 2:15 and 4:13.
+- **Positions.** The kind is proposed as an allusion through the Greek, with the certainty "probable" for Matt 27:39 / Mark 15:29 and "possible" for Matt 23:35 (Lam.P3.H12).
+- **Support.** Rahlfs Lam 2:15 «πάντες οἱ παραπορευόμενοι ὁδόν ... ἐκίνησαν τὴν κεφαλὴν αὐτῶν»; Lam 4:13 «τῶν ἐκχεόντων αἷμα δίκαιον».
+- **What would settle it.** The Matthew and Mark ends judging the queued entries.
+
+### R02-063. The perfects of Lamentations 3:56-61
+
+- **Books and records.** Lamentations Lam.P3.H13 (word-senses Lam.P3.WS11).
+- **Positions.** Read as past: YHWH heard, drew near, pleaded the cause and redeemed. The precative reading ("hear", "draw near") is recorded (Lam.P3.H13).
+- **Support.** 3:55 «קָרָאתִי»; 3:56 «שָׁמָעְתָּ»; 3:57 «קָרַבְתָּ ... אָמַרְתָּ»; 3:58 «רַבְתָּ ... גָּאַלְתָּ»; 3:59 «שָׁפְטָה» (imperative).
+- **What would settle it.** A study of the precative perfect in Hebrew poetry (citation needed).
