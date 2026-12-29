@@ -1933,3 +1933,64 @@ Habakkuk records gathered into earlier entries: H-Hab-01 (r01-016), H-Hab-07 (r0
 - **Books and records.** Habakkuk: H-Hab-14 (Hab.P3.sense.7, 8). Related: r01-276.
 - **Positions.** Undecided; both senses of each are kept, as recorded in the word-senses.
 - **What would settle it.** The word studies.
+
+---
+
+## Zephaniah
+
+Zephaniah records gathered into earlier entries: H-Zeph-01 (r01-016), H-Zeph-02 (r01-269), H-Zeph-08 (r01-025).
+
+### r01-283. «מַלְכָּם» (Zeph 1:5): "their king" or Milcom
+
+- **Books and records.** Zephaniah: H-Zeph-03 (Zeph.P3.title.11, sense.3, ref.15).
+- **Positions.** Undecided. (1) "Their king", a god so called: the Masoretic pointing and the Greek «τοῦ βασιλέως αὐτῶν». (2) Milcom: 1 Kgs 11:5; 2 Kgs 23:13.
+- **What would settle it.** The word study of «מֶלֶךְ» / «מִלְכֹּם», with the versions. **Citation needed:** the Syriac and the Vulgate at Zeph 1:5, not in the library.
+
+### r01-284. Textual difficulties in Zephaniah that bear on meaning
+
+- **Books and records.** Zephaniah: H-Zeph-04 (Zeph 1:3; 2:2; 2:7; 2:9; 3:8; 3:17; 3:18). Named at r01-033 and r01-110. Related: r01-285.
+- **Positions.** The edition is followed and the other readings recorded as open in the word-senses: 1:3 (the Greek lacks «וְהַמַּכְשֵׁלוֹת אֶת־הָרְשָׁעִים»); 2:2 «בְּטֶרֶם לֶדֶת חֹק כְּמֹץ עָבַר יוֹם»; 2:7 ketiv «שבותם», qere «שְׁבִיתָם»; 2:9 ketiv «גוי», qere «גוֹיִי»; 3:8 «לְעַד», Greek «εἰς μαρτύριον»; 3:17 «יַחֲרִישׁ», Greek «καινιεῖ»; 3:18 (syntax; the Greek divides differently). None of the analyst's links rests on a disputed reading except the queued Matt 13:41 (on 1:3), where Matthew agrees with the Hebrew.
+- **What would settle it.** The word studies, with an edition of the Hebrew witnesses; a council rule for ketiv and qere where the sense differs (r01-033). **Citation needed:** the Minor Prophets scroll from Wadi Murabbaʿat, not in the library.
+
+### r01-285. Matt 13:41 and Zeph 1:3
+
+- **Books and records.** Zephaniah: H-Zeph-05 (the Matthew queue, Matt.13.36b; Zeph.P3.reading.1).
+- **Positions.** The link is probable: gathering out «σκάνδαλα» with the lawless corresponds to «אָסֹף ... הַמַּכְשֵׁלוֹת אֶת־הָרְשָׁעִים», and Matthew agrees with the Hebrew against the Greek of Zephaniah, which lacks the clause (the Zephaniah analyst). The Matthew analyst has not yet judged the queue entry.
+- **What would settle it.** The Matthew analyst in the recursive re-reading; the standing council if they differ.
+
+### r01-286. Whether Jeremiah takes up Zephaniah
+
+- **Books and records.** Zephaniah: H-Zeph-06 (Jer 7:28 / Zeph 3:2; Jer 33:7-9 / Zeph 3:20; Jer 19:8; 49:17; 50:13 / Zeph 2:15).
+- **Positions.** Not queued. Jeremiah is later and shares wording with Zephaniah, but the same wording stands in Deuteronomy (26:19; 30:3) and in Jeremiah's own refrains («לֹא לָקְחוּ מוּסָר» six times); the text does not show whether Jeremiah takes up Zephaniah or the common source.
+- **What would settle it.** The Jeremiah analyst, reading Jeremiah in the light of Zephaniah and Deuteronomy together.
+
+### r01-287. Outside readings of Zeph 3:14-17 in Luke 1:28-31
+
+- **Books and records.** Zephaniah: H-Zeph-07 (Luke 1:28-31; Zeph 3:14-17 Greek).
+- **Positions.** Not linked. Some interpreters hear in «Χαῖρε ... ὁ κύριος μετὰ σοῦ ... Μὴ φοβοῦ» the Greek of Zeph 3:14-17 («χαῖρε σφόδρα θύγατερ Σιων ... κύριος ὁ θεός σου ἐν σοί»); the shared words are a common greeting and a common reassurance, and the Greek of Zeph 3:16 has «θάρσει», not «μὴ φοβοῦ». The wording does not clearly support a link.
+- **What would settle it.** The Luke analyst (already finished, so the re-reading) or the concept study of YHWH in the midst of Zion. **Citation needed:** a source for the outside reading; none is in the library.
+
+### r01-288. The day of judgement and the day of restoration in Zephaniah: one day or two
+
+- **Books and records.** Zephaniah: H-Zeph-09 (Zeph.P3.struct.18; concepts.jsonl, the day of YHWH).
+- **Positions.** The book uses one phrase («בַּיּוֹם הַהוּא», «בָּעֵת הַהִיא») for the day of wrath (ch. 1) and the day of restoration (ch. 3), and 3:8-9 sets the restoration «אָז» after the sentence. The text does not say whether they are one day; the relation is recorded and not decided.
+- **What would settle it.** The concept study of the day of YHWH, with its timeline across Scripture.
+
+### r01-289. A changed boundary and the passage identifiers Zeph.3.1a and Zeph.3.5a
+
+- **Books and records.** Zephaniah: H-Zeph-10 (Zeph.3.1a, now 3:1-5; Zeph.3.5a, now 3:6-7; Zeph.P3.struct.15).
+- **Positions.** The identifiers are kept. Zeph.3.5a now begins at 3:6, so its identifier no longer names its first verse; links and records that cite Zeph.3.5a for 3:5 must be read as Zeph.3.1a.
+- **What would settle it.** The agent that maintains the matrix: whether to rename the identifier. Not a matter of meaning for the standing council.
+- **Changes requested.** A decision on renaming Zeph.3.5a; until then, a note on every record that cites Zeph.3.5a for 3:5.
+
+### r01-290. Hezekiah (Zeph 1:1), the warrior (1:14) and the guests (1:7)
+
+- **Books and records.** Zephaniah: H-Zeph-11 (Zeph.P3.ref.6, title.7, image.1).
+- **Positions.** Each left open: the text gives Hezekiah no title, does not say whose the warrior of 1:14 is, and does not name the guests.
+- **What would settle it.** Nothing within the book; the council may decide whether any of them needs a decision.
+
+### r01-291. The addressees of «חַכּוּ־לִי» (Zeph 3:8)
+
+- **Books and records.** Zephaniah: H-Zeph-12 (Zeph.P3.corr.8).
+- **Positions.** Probably the humble of 2:3; not decided. The masculine plural follows the feminine singular city, and 3:8 is a sentence on the nations.
+- **What would settle it.** The concept study of waiting for YHWH.
