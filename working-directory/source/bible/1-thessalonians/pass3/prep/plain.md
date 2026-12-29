@@ -1,6 +1,6 @@
 # 1Thess: plain text
 
-Original text, without the markers of the matrix, with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
+Original text, without the markers of the matrix, with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0; a gloss marked ~ is the commonest gloss of the same lemma elsewhere, used where macula gives none). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
 
 1.1 Παῦλος καὶ Σιλουανὸς καὶ Τιμόθεος τῇ ἐκκλησίᾳ Θεσσαλονικέων ἐν θεῷ πατρὶ καὶ κυρίῳ Ἰησοῦ Χριστῷ· χάρις ὑμῖν καὶ ⸀εἰρήνη.
    = Paul | and | Silvanus | and | Timothy | To the | church | of the Thessalonians | in | God | [the] Father | and | [the] Lord | Jesus | Christ | Grace | to you | and | peace
@@ -65,7 +65,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 3.1 Διὸ μηκέτι στέγοντες εὐδοκήσαμεν καταλειφθῆναι ἐν Ἀθήναις μόνοι,
    = Therefore | no longer | enduring | we thought it best | to be left behind | in | Athens | alone
 3.2 καὶ ἐπέμψαμεν Τιμόθεον, τὸν ἀδελφὸν ἡμῶν καὶ ⸀συνεργὸν τοῦ ⸀θεοῦ ἐν τῷ εὐαγγελίῳ τοῦ Χριστοῦ, εἰς τὸ στηρίξαι ὑμᾶς καὶ παρακαλέσαι ⸀ὑπὲρ τῆς πίστεως ὑμῶν
-   = and | we sent | Timothy | the | brother | of us | and | — | - | of God | in | the | gospel | - | of Christ | in order | - | to strengthen | you | and | to encourage | concerning | the | faith | of you
+   = and | we sent | Timothy | the | brother | of us | and | ~fellow workers | - | of God | in | the | gospel | - | of Christ | in order | - | to strengthen | you | and | to encourage | concerning | the | faith | of you
 3.3 τὸ μηδένα σαίνεσθαι ἐν ταῖς θλίψεσιν ταύταις. αὐτοὶ γὰρ οἴδατε ὅτι εἰς τοῦτο κείμεθα·
    = that | no one | be moved | in | the | tribulations | these | Yourselves | for | you know | that | for | this | we are destined
 3.4 καὶ γὰρ ὅτε πρὸς ὑμᾶς ἦμεν, προελέγομεν ὑμῖν ὅτι μέλλομεν θλίβεσθαι, καθὼς καὶ ἐγένετο καὶ οἴδατε.
@@ -107,7 +107,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 4.9 Περὶ δὲ τῆς φιλαδελφίας οὐ χρείαν ἔχετε γράφειν ὑμῖν, αὐτοὶ γὰρ ὑμεῖς θεοδίδακτοί ἐστε εἰς τὸ ἀγαπᾶν ἀλλήλους·
    = Concerning | now | - | brotherly love | no | need | you have [for me] | to write | to you | yourselves | for | you | taught by God | are | in order | - | to love | one another
 4.10 καὶ γὰρ ποιεῖτε αὐτὸ εἰς πάντας τοὺς ἀδελφοὺς τοὺς ἐν ὅλῃ τῇ Μακεδονίᾳ. παρακαλοῦμεν δὲ ὑμᾶς, ἀδελφοί, περισσεύειν μᾶλλον,
-   = And | for | you are doing | this | toward | all | the | brothers | — | in | all | - | Macedonia | We exhort | however | you | brothers | to abound | more and more
+   = And | for | you are doing | this | toward | all | the | brothers | ~the | in | all | - | Macedonia | We exhort | however | you | brothers | to abound | more and more
 4.11 καὶ φιλοτιμεῖσθαι ἡσυχάζειν καὶ πράσσειν τὰ ἴδια καὶ ἐργάζεσθαι ⸀ταῖς χερσὶν ὑμῶν, καθὼς ὑμῖν παρηγγείλαμεν,
    = and | to strive earnestly | to live quietly | and | to attend to | the | own | and | to work with | the | hands | of you | just as | you | we commanded
 4.12 ἵνα περιπατῆτε εὐσχημόνως πρὸς τοὺς ἔξω καὶ μηδενὸς χρείαν ἔχητε.
@@ -149,7 +149,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 5.12 Ἐρωτῶμεν δὲ ὑμᾶς, ἀδελφοί, εἰδέναι τοὺς κοπιῶντας ἐν ὑμῖν καὶ προϊσταμένους ὑμῶν ἐν κυρίῳ καὶ νουθετοῦντας ὑμᾶς,
    = We implore | however | you | brothers | to appreciate | those | toiling | among | you | and | taking the lead | over you | in | [the] Lord | and | admonishing | you
 5.13 καὶ ἡγεῖσθαι αὐτοὺς ⸀ὑπερεκπερισσοῦ ἐν ἀγάπῃ διὰ τὸ ἔργον αὐτῶν. εἰρηνεύετε ἐν ⸀ἑαυτοῖς.
-   = and | to esteem | them | — | in | love | because of | the | work | of them | Be at peace | among | yourselves
+   = and | to esteem | them | ~exceedingly | in | love | because of | the | work | of them | Be at peace | among | yourselves
 5.14 παρακαλοῦμεν δὲ ὑμᾶς, ἀδελφοί, νουθετεῖτε τοὺς ἀτάκτους, παραμυθεῖσθε τοὺς ὀλιγοψύχους, ἀντέχεσθε τῶν ἀσθενῶν, μακροθυμεῖτε πρὸς πάντας.
    = We exhort | now | you | brothers | to admonish | the | unruly | encourage | the | fainthearted | help | the | weak | be patient | toward | all
 5.15 ὁρᾶτε μή τις κακὸν ἀντὶ κακοῦ τινι ἀποδῷ, ἀλλὰ πάντοτε τὸ ἀγαθὸν ⸀διώκετε εἰς ἀλλήλους καὶ εἰς πάντας.

@@ -1,6 +1,6 @@
 # 2Tim: compact text
 
-Original text with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0) and the Pass 2 passage markers (▶). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
+Original text with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0; a gloss marked ~ is the commonest gloss of the same lemma elsewhere, used where macula gives none) and the Pass 2 passage markers (▶). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
 
 
 ▶ 2Tim.1.1a (1.1–1.2)
@@ -87,7 +87,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ 2Tim.2.14a (2.14–2.15)
 2.14 Ταῦτα ὑπομίμνῃσκε, διαμαρτυρόμενος ἐνώπιον τοῦ ⸀κυρίου, μὴ λογομαχεῖν, ⸀ἐπ’ οὐδὲν χρήσιμον, ἐπὶ καταστροφῇ τῶν ἀκουόντων.
-   = These things | remind [them] | solemnly charging [them] | before | - | — | not | to quarrel about words | for | nothing | profitable | [but] to | [the] subversion | of those | hearing
+   = These things | remind [them] | solemnly charging [them] | before | - | ~Lord | not | to quarrel about words | for | nothing | profitable | [but] to | [the] subversion | of those | hearing
 2.15 σπούδασον σεαυτὸν δόκιμον παραστῆσαι τῷ θεῷ, ἐργάτην ἀνεπαίσχυντον, ὀρθοτομοῦντα τὸν λόγον τῆς ἀληθείας.
    = Hasten | yourself | approved | to present | - | to God | a workman | not ashamed | accurately handling | the | word | - | of truth
 

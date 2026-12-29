@@ -1,6 +1,6 @@
 # 2Thess: compact text
 
-Original text with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0) and the Pass 2 passage markers (▶). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
+Original text with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0; a gloss marked ~ is the commonest gloss of the same lemma elsewhere, used where macula gives none) and the Pass 2 passage markers (▶). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
 
 
 ▶ 2Thess.1.1a (1.1–1.2)
@@ -23,7 +23,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 1.7 καὶ ὑμῖν τοῖς θλιβομένοις ἄνεσιν μεθ’ ἡμῶν ἐν τῇ ἀποκαλύψει τοῦ κυρίου Ἰησοῦ ἀπ’ οὐρανοῦ μετ’ ἀγγέλων δυνάμεως αὐτοῦ
    = and | to you | - | being oppressed | repose | with | us | at | the | revelation | of the | Lord | Jesus | from | heaven | with | [the] angels | mighty | of Him
 1.8 ἐν ⸂φλογὶ πυρός⸃, διδόντος ἐκδίκησιν τοῖς μὴ εἰδόσι θεὸν καὶ τοῖς μὴ ὑπακούουσιν τῷ εὐαγγελίῳ τοῦ κυρίου ἡμῶν Ἰησοῦ,
-   = in | — | — | inflicting | vengeance | on those | not | knowing | God | and | on those | not | obeying | the | gospel | of the | Lord | of us | Jesus
+   = in | ~a flame | ~fire | inflicting | vengeance | on those | not | knowing | God | and | on those | not | obeying | the | gospel | of the | Lord | of us | Jesus
 1.9 οἵτινες δίκην τίσουσιν ὄλεθρον αἰώνιον ἀπὸ προσώπου τοῦ κυρίου καὶ ἀπὸ τῆς δόξης τῆς ἰσχύος αὐτοῦ,
    = who | [the] penalty | will suffer | of destruction | eternal | away from | [the] presence | of the | Lord | and | from | the | glory | of the | power | of Him
 1.10 ὅταν ἔλθῃ ἐνδοξασθῆναι ἐν τοῖς ἁγίοις αὐτοῦ καὶ θαυμασθῆναι ἐν πᾶσιν τοῖς πιστεύσασιν, ὅτι ἐπιστεύθη τὸ μαρτύριον ἡμῶν ἐφ’ ὑμᾶς, ἐν τῇ ἡμέρᾳ ἐκείνῃ.
@@ -67,7 +67,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ 2Thess.2.13a (2.13–2.14)
 2.13 Ἡμεῖς δὲ ὀφείλομεν εὐχαριστεῖν τῷ θεῷ πάντοτε περὶ ὑμῶν, ἀδελφοὶ ἠγαπημένοι ὑπὸ κυρίου, ὅτι εἵλατο ὑμᾶς ὁ θεὸς ⸀ἀπαρχὴν εἰς σωτηρίαν ἐν ἁγιασμῷ πνεύματος καὶ πίστει ἀληθείας,
-   = We | however | ought | to give thanks | - | to God | always | concerning | you | brothers | beloved | by | [the] Lord | that | has chosen | you | - | God | — | unto | salvation | in | [the] sanctification | of [the] Spirit | and | [by] faith | of [the] truth
+   = We | however | ought | to give thanks | - | to God | always | concerning | you | brothers | beloved | by | [the] Lord | that | has chosen | you | - | God | ~firstfruit | unto | salvation | in | [the] sanctification | of [the] Spirit | and | [by] faith | of [the] truth
 2.14 εἰς ⸀ὃ ἐκάλεσεν ὑμᾶς διὰ τοῦ εὐαγγελίου ἡμῶν, εἰς περιποίησιν δόξης τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ.
    = to | this | He called | you | through | the | gospel | of us | to | [the] obtaining | of [the] glory | of the | Lord | of us | Jesus | Christ
 
@@ -97,7 +97,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ 2Thess.3.6b (3.6–3.10)
 3.6 Παραγγέλλομεν δὲ ὑμῖν, ἀδελφοί, ἐν ὀνόματι τοῦ κυρίου ⸀ἡμῶν Ἰησοῦ Χριστοῦ στέλλεσθαι ὑμᾶς ἀπὸ παντὸς ἀδελφοῦ ἀτάκτως περιπατοῦντος καὶ μὴ κατὰ τὴν παράδοσιν ἣν ⸀παρελάβοσαν παρ’ ἡμῶν.
-   = We command | now | you | brothers | in | [the] name | of the | Lord | — | Jesus | Christ | are to withdraw | you | from | every | brother | idly | walking | and | not | according to | the | tradition | that | — | from | us
+   = We command | now | you | brothers | in | [the] name | of the | Lord | ~Me | Jesus | Christ | are to withdraw | you | from | every | brother | idly | walking | and | not | according to | the | tradition | that | ~having taken | from | us
 3.7 αὐτοὶ γὰρ οἴδατε πῶς δεῖ μιμεῖσθαι ἡμᾶς, ὅτι οὐκ ἠτακτήσαμεν ἐν ὑμῖν
    = Yourselves | for | you know | how | it behooves [you] | to imitate | us | because | not | we were idle | among | you
 3.8 οὐδὲ δωρεὰν ἄρτον ἐφάγομεν παρά τινος, ἀλλ’ ἐν κόπῳ καὶ μόχθῳ ⸂νυκτὸς καὶ ἡμέρας⸃ ἐργαζόμενοι πρὸς τὸ μὴ ἐπιβαρῆσαί τινα ὑμῶν·

@@ -1,6 +1,6 @@
 # Jude: plain text
 
-Original text, without the markers of the matrix, with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
+Original text, without the markers of the matrix, with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0; a gloss marked ~ is the commonest gloss of the same lemma elsewhere, used where macula gives none). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
 
 1.1 Ἰούδας Ἰησοῦ Χριστοῦ δοῦλος, ἀδελφὸς δὲ Ἰακώβου, τοῖς ἐν θεῷ πατρὶ ⸀ἠγαπημένοις καὶ Ἰησοῦ Χριστῷ τετηρημένοις κλητοῖς·
    = Jude | of Jesus | Christ | servant | brother | then | of James | To those | in | God | [the] Father | having been loved | and | in Jesus | Christ | having been kept | called
@@ -11,7 +11,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 1.4 παρεισέδυσαν γάρ τινες ἄνθρωποι, οἱ πάλαι προγεγραμμένοι εἰς τοῦτο τὸ κρίμα, ἀσεβεῖς, τὴν τοῦ θεοῦ ἡμῶν χάριτα μετατιθέντες εἰς ἀσέλγειαν καὶ τὸν μόνον ⸀δεσπότην καὶ κύριον ἡμῶν Ἰησοῦν Χριστὸν ἀρνούμενοι.
    = Came in stealthily | for | certain | men | those | long ago | having been designated | unto | this | - | condemnation | ungodly [ones] | the | of the | God | of us | grace | changing | into | sensuality | and | the | only | master | and | Lord | of us | Jesus | Christ | denying
 1.5 Ὑπομνῆσαι δὲ ὑμᾶς βούλομαι, εἰδότας ⸂ὑμᾶς ἅπαξ⸃ ⸀πάντα, ὅτι ⸀Ἰησοῦς λαὸν ἐκ γῆς Αἰγύπτου σώσας τὸ δεύτερον τοὺς μὴ πιστεύσαντας ἀπώλεσεν,
-   = To remind | now | you | I want | having known | — | at one time | all this | that | — | a people | out of | [the] land | of Egypt | having saved | - | afterward | those | not | having believed | He destroyed
+   = To remind | now | you | I want | having known | ~you | at one time | all this | that | ~Jesus | a people | out of | [the] land | of Egypt | having saved | - | afterward | those | not | having believed | He destroyed
 1.6 ἀγγέλους τε τοὺς μὴ τηρήσαντας τὴν ἑαυτῶν ἀρχὴν ἀλλὰ ἀπολιπόντας τὸ ἴδιον οἰκητήριον εἰς κρίσιν μεγάλης ἡμέρας δεσμοῖς ἀϊδίοις ὑπὸ ζόφον τετήρηκεν·
    = [The] angels | both | - | not | having kept | [own] | their | domain | but | having left | the | own | dwelling | unto | [the] judgment | of [the] great | day | in chains | eternal | under | darkness | He keeps
 1.7 ὡς Σόδομα καὶ Γόμορρα καὶ αἱ περὶ αὐτὰς πόλεις, τὸν ὅμοιον ⸂τρόπον τούτοις⸃ ἐκπορνεύσασαι καὶ ἀπελθοῦσαι ὀπίσω σαρκὸς ἑτέρας, πρόκεινται δεῖγμα πυρὸς αἰωνίου δίκην ὑπέχουσαι.
@@ -47,7 +47,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 1.22 καὶ οὓς μὲν ⸀ἐλεᾶτε ⸂διακρινομένους,
    = And | those who | indeed | have mercy on | are doubting
 1.23 οὓς δὲ σῴζετε ἐκ πυρὸς ἁρπάζοντες, οὓς δὲ ἐλεᾶτε ἐν φόβῳ⸃, μισοῦντες καὶ τὸν ἀπὸ τῆς σαρκὸς ἐσπιλωμένον χιτῶνα.
-   = — | — | save | out of | [the] fire | snatching | to others | then | show mercy | with | fear | hating | even | the | by | the | flesh | having been stained | clothing
+   = ~which | ~now | save | out of | [the] fire | snatching | to others | then | show mercy | with | fear | hating | even | the | by | the | flesh | having been stained | clothing
 1.24 Τῷ δὲ δυναμένῳ φυλάξαι ⸀ὑμᾶς ἀπταίστους καὶ στῆσαι κατενώπιον τῆς δόξης αὐτοῦ ἀμώμους ἐν ἀγαλλιάσει
    = To Him | now | being able | to keep | you | from stumbling | and | to present [you] | in the presence of | the | glory | of Him | blameless | with | exultation
 1.25 ⸀μόνῳ θεῷ σωτῆρι ἡμῶν ⸂διὰ Ἰησοῦ Χριστοῦ τοῦ κυρίου ἡμῶν⸃ ⸀δόξα μεγαλωσύνη κράτος καὶ ἐξουσία ⸂πρὸ παντὸς τοῦ αἰῶνος⸃ καὶ νῦν καὶ εἰς πάντας τοὺς αἰῶνας· ἀμήν.

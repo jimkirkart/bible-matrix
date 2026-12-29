@@ -1,6 +1,6 @@
 # 1Pet: compact text
 
-Original text with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0) and the Pass 2 passage markers (▶). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
+Original text with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0; a gloss marked ~ is the commonest gloss of the same lemma elsewhere, used where macula gives none) and the Pass 2 passage markers (▶). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
 
 
 ▶ 1Pet.1.1a (1.1–1.2)
@@ -25,7 +25,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 1.8 ὃν οὐκ ⸀ἰδόντες ἀγαπᾶτε, εἰς ὃν ἄρτι μὴ ὁρῶντες πιστεύοντες δὲ ⸀ἀγαλλιᾶσθε χαρᾷ ἀνεκλαλήτῳ καὶ δεδοξασμένῃ,
    = whom | not | having seen | you love | on | whom | now [though] | not | seeing | believing | now | you exult | with joy | inexpressible | and | filled with glory
 1.9 κομιζόμενοι τὸ τέλος τῆς πίστεως ⸀ὑμῶν σωτηρίαν ψυχῶν.
-   = receiving | the | outcome | of the | faith | — | [the] salvation | of [your] souls
+   = receiving | the | outcome | of the | faith | ~you | [the] salvation | of [your] souls
 
 ▶ 1Pet.1.10a (1.10–1.12)
 1.10 Περὶ ἧς σωτηρίας ἐξεζήτησαν καὶ ἐξηραύνησαν προφῆται οἱ περὶ τῆς εἰς ὑμᾶς χάριτος προφητεύσαντες,
@@ -43,7 +43,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 1.15 ἀλλὰ κατὰ τὸν καλέσαντα ὑμᾶς ἅγιον καὶ αὐτοὶ ἅγιοι ἐν πάσῃ ἀναστροφῇ γενήθητε,
    = But | as | the [One] | having called | you | [is] holy | also | yourselves | holy | in | all | [your] conduct | be
 1.16 διότι γέγραπται ⸀ὅτι Ἅγιοι ⸀ἔσεσθε, ὅτι ἐγὼ ⸀ἅγιος.
-   = because | it has been written | — | Holy | you shall be | because | I | holy
+   = because | it has been written | ~that | Holy | you shall be | because | I | holy
 
 ▶ 1Pet.1.17a (1.17–1.21)
 1.17 Καὶ εἰ πατέρα ἐπικαλεῖσθε τὸν ἀπροσωπολήμπτως κρίνοντα κατὰ τὸ ἑκάστου ἔργον, ἐν φόβῳ τὸν τῆς παροικίας ὑμῶν χρόνον ἀναστράφητε·
@@ -177,7 +177,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ 1Pet.3.18a (3.18–3.22)
 3.18 ὅτι καὶ Χριστὸς ἅπαξ περὶ ἁμαρτιῶν ⸀ἔπαθεν, δίκαιος ὑπὲρ ἀδίκων, ἵνα ⸀ὑμᾶς προσαγάγῃ τῷ θεῷ, θανατωθεὶς μὲν σαρκὶ ζῳοποιηθεὶς δὲ πνεύματι·
-   = because | also | Christ | once | for | sins | — | [the] righteous | for | [the] unrighteous | so that | you | He might bring | - | to God | having been put to death | indeed | in [the] flesh | having been made alive | however | in [the] spirit
+   = because | also | Christ | once | for | sins | ~to suffer | [the] righteous | for | [the] unrighteous | so that | you | He might bring | - | to God | having been put to death | indeed | in [the] flesh | having been made alive | however | in [the] spirit
 3.19 ἐν ᾧ καὶ τοῖς ἐν φυλακῇ πνεύμασιν πορευθεὶς ἐκήρυξεν,
    = in | which | also | to the | in | prison | spirits | having gone | He preached
 3.20 ἀπειθήσασίν ποτε ὅτε ἀπεξεδέχετο ἡ τοῦ θεοῦ μακροθυμία ἐν ἡμέραις Νῶε κατασκευαζομένης κιβωτοῦ εἰς ἣν ⸀ὀλίγοι, τοῦτ’ ἔστιν ὀκτὼ ψυχαί, διεσώθησαν δι’ ὕδατος.
@@ -237,7 +237,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 5.1 Πρεσβυτέρους ⸀οὖν ἐν ὑμῖν παρακαλῶ ὁ συμπρεσβύτερος καὶ μάρτυς τῶν τοῦ Χριστοῦ παθημάτων, ὁ καὶ τῆς μελλούσης ἀποκαλύπτεσθαι δόξης κοινωνός,
    = Elders | - | among | you | I exhort | - | a fellow elder | and | witness | of the | - | of Christ | sufferings | who [am] | also | of the | being about | to be revealed | glory | partaker
 5.2 ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ, ⸀ἐπισκοποῦντες μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ⸂κατὰ θεόν⸃, μηδὲ αἰσχροκερδῶς ἀλλὰ προθύμως,
-   = Shepherd | the | among | you | flock | - | of God | — | not | under compulsion | but | willingly | according to | God | and not | for base gain | but | eagerly
+   = Shepherd | the | among | you | flock | - | of God | ~observing | not | under compulsion | but | willingly | according to | God | and not | for base gain | but | eagerly
 5.3 μηδ’ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι τοῦ ποιμνίου·
    = not | as | exercising lordship over | - | those in your charge | but | examples | being | to the | flock
 5.4 καὶ φανερωθέντος τοῦ ἀρχιποίμενος κομιεῖσθε τὸν ἀμαράντινον τῆς δόξης στέφανον.

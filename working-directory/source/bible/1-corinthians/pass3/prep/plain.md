@@ -1,6 +1,6 @@
 # 1Cor: plain text
 
-Original text, without the markers of the matrix, with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
+Original text, without the markers of the matrix, with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0; a gloss marked ~ is the commonest gloss of the same lemma elsewhere, used where macula gives none). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
 
 1.1 Παῦλος κλητὸς ἀπόστολος ⸂Χριστοῦ Ἰησοῦ⸃ διὰ θελήματος θεοῦ καὶ Σωσθένης ὁ ἀδελφὸς
    = Paul | a called | apostle | of Christ | Jesus | by [the] | will | of God | and | Sosthenes | the | brother
@@ -9,7 +9,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 1.3 χάρις ὑμῖν καὶ εἰρήνη ἀπὸ θεοῦ πατρὸς ἡμῶν καὶ κυρίου Ἰησοῦ Χριστοῦ.
    = Grace | to you | and | peace | from | God | Father | of us | and | [the] Lord | Jesus | Christ
 1.4 Εὐχαριστῶ τῷ θεῷ ⸀μου πάντοτε περὶ ὑμῶν ἐπὶ τῇ χάριτι τοῦ θεοῦ τῇ δοθείσῃ ὑμῖν ἐν Χριστῷ Ἰησοῦ,
-   = I thank | the | God | — | always | concerning | you | for | the | grace | - | of God | - | having been given | you | in | Christ | Jesus
+   = I thank | the | God | ~Me | always | concerning | you | for | the | grace | - | of God | - | having been given | you | in | Christ | Jesus
 1.5 ὅτι ἐν παντὶ ἐπλουτίσθητε ἐν αὐτῷ, ἐν παντὶ λόγῳ καὶ πάσῃ γνώσει,
    = that | in | everything | you have been enriched | in | Him | in | all | speech | and | all | knowledge
 1.6 καθὼς τὸ μαρτύριον τοῦ Χριστοῦ ἐβεβαιώθη ἐν ὑμῖν,
@@ -93,7 +93,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 2.14 Ψυχικὸς δὲ ἄνθρωπος οὐ δέχεται τὰ τοῦ πνεύματος τοῦ θεοῦ, μωρία γὰρ αὐτῷ ἐστίν, καὶ οὐ δύναται γνῶναι, ὅτι πνευματικῶς ἀνακρίνεται·
    = [The] natural | however | man | not | accepts | the things | of the | Spirit | - | of God | foolishness | for | to him | they are | and | not | he is able | to understand [them] | because | spiritually | they are discerned
 2.15 ὁ δὲ πνευματικὸς ἀνακρίνει ⸀τὰ πάντα, αὐτὸς δὲ ὑπ’ οὐδενὸς ἀνακρίνεται.
-   = He who [is] | however | spiritual | judges | — | all things | he himself | however | by | no one | is judged
+   = He who [is] | however | spiritual | judges | ~the | all things | he himself | however | by | no one | is judged
 2.16 τίς γὰρ ἔγνω νοῦν κυρίου, ὃς συμβιβάσει αὐτόν; ἡμεῖς δὲ νοῦν Χριστοῦ ἔχομεν.
    = Who | for | has known | [the] mind | of [the] Lord | Who | will instruct | Him | We | however | [the] mind | of Christ | have
 3.1 Κἀγώ, ἀδελφοί, οὐκ ἠδυνήθην ⸂λαλῆσαι ὑμῖν⸃ ὡς πνευματικοῖς ἀλλ’ ὡς ⸀σαρκίνοις, ὡς νηπίοις ἐν Χριστῷ.
@@ -119,7 +119,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 3.11 θεμέλιον γὰρ ἄλλον οὐδεὶς δύναται θεῖναι παρὰ τὸν κείμενον, ὅς ἐστιν Ἰησοῦς Χριστός·
    = Foundation | for | another | no one | is able | to lay | besides | the [one] | being already laid | which | is | Jesus | Christ
 3.12 εἰ δέ τις ἐποικοδομεῖ ἐπὶ τὸν ⸀θεμέλιον ⸂χρυσόν, ἄργυρον⸃, λίθους τιμίους, ξύλα, χόρτον, καλάμην,
-   = If | now | anyone | builds | upon | the | foundation | — | — | stones | precious | wood | hay | straw
+   = If | now | anyone | builds | upon | the | foundation | ~gold | ~silver | stones | precious | wood | hay | straw
 3.13 ἑκάστου τὸ ἔργον φανερὸν γενήσεται, ἡ γὰρ ἡμέρα δηλώσει· ὅτι ἐν πυρὶ ἀποκαλύπτεται, καὶ ἑκάστου τὸ ἔργον ὁποῖόν ἐστιν τὸ πῦρ ⸀αὐτὸ δοκιμάσει.
    = of each | the | work | manifest | will become | the | for | day | will disclose [it] | because | in | fire | it is revealed | and | of each | the | work | what sort | it is | the | fire | itself | will prove
 3.14 εἴ τινος τὸ ἔργον μενεῖ ὃ ἐποικοδόμησεν, μισθὸν λήμψεται·
@@ -187,11 +187,11 @@ Original text, without the markers of the matrix, with a word-for-word English l
 5.1 Ὅλως ἀκούεται ἐν ὑμῖν πορνεία, καὶ τοιαύτη πορνεία ἥτις οὐδὲ ἐν τοῖς ⸀ἔθνεσιν, ὥστε γυναῖκά τινα τοῦ πατρὸς ἔχειν.
    = Actually | is reported | among | you | sexual immorality | and | such | sexual immorality | as | not even | among | the | pagans | so as for | [the] wife | one | of the | father | to have
 5.2 καὶ ὑμεῖς πεφυσιωμένοι ἐστέ, καὶ οὐχὶ μᾶλλον ἐπενθήσατε, ἵνα ⸀ἀρθῇ ἐκ μέσου ὑμῶν ὁ τὸ ἔργον τοῦτο ⸀ποιήσας;
-   = And | you | puffed up | are | and | not | rather | have mourned | so that | might be taken | out of | midst | of you | the [one] | the | deed | this | —
+   = And | you | puffed up | are | and | not | rather | have mourned | so that | might be taken | out of | midst | of you | the [one] | the | deed | this | ~to do
 5.3 Ἐγὼ μὲν γάρ, ⸀ἀπὼν τῷ σώματι παρὼν δὲ τῷ πνεύματι, ἤδη κέκρικα ὡς παρὼν τὸν οὕτως τοῦτο κατεργασάμενον
    = I | indeed | though | being absent | - | in body | being present | now | - | in spirit | already | have judged | as | being present | the [one] | so | this | having produced
 5.4 ἐν τῷ ὀνόματι τοῦ κυρίου ἡμῶν ⸀Ἰησοῦ, συναχθέντων ὑμῶν καὶ τοῦ ἐμοῦ πνεύματος σὺν τῇ δυνάμει τοῦ κυρίου ἡμῶν ⸁Ἰησοῦ,
-   = in | the | name | of the | Lord | — | Jesus | having been gathered together | you | and | - | of me | in spirit | with | the | power | of the | Lord | of us | Jesus
+   = in | the | name | of the | Lord | ~Me | Jesus | having been gathered together | you | and | - | of me | in spirit | with | the | power | of the | Lord | of us | Jesus
 5.5 παραδοῦναι τὸν τοιοῦτον τῷ Σατανᾷ εἰς ὄλεθρον τῆς σαρκός, ἵνα τὸ πνεῦμα σωθῇ ἐν τῇ ἡμέρᾳ τοῦ ⸀κυρίου.
    = to deliver | - | such a one | - | to Satan | for | destruction | of the | flesh | so that | the | spirit | may be saved | in | the | day | of the | Lord
 5.6 Οὐ καλὸν τὸ καύχημα ὑμῶν. οὐκ οἴδατε ὅτι μικρὰ ζύμη ὅλον τὸ φύραμα ζυμοῖ;
@@ -267,7 +267,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 7.8 Λέγω δὲ τοῖς ἀγάμοις καὶ ταῖς χήραις, καλὸν ⸀αὐτοῖς ἐὰν μείνωσιν ὡς κἀγώ·
    = I say | now | to the | unmarried | and | to the | widows | [it is] good | for them | if | they should remain | as | even I
 7.9 εἰ δὲ οὐκ ἐγκρατεύονται, γαμησάτωσαν, κρεῖττον γάρ ἐστιν ⸀γαμῆσαι ἢ πυροῦσθαι.
-   = If | however | not | they have self-control | let them marry | better | for | it is | — | than | to burn with passion
+   = If | however | not | they have self-control | let them marry | better | for | it is | ~to marry | than | to burn with passion
 7.10 Τοῖς δὲ γεγαμηκόσιν παραγγέλλω, οὐκ ἐγὼ ἀλλὰ ὁ κύριος, γυναῖκα ἀπὸ ἀνδρὸς μὴ χωρισθῆναι—
    = To those | now | having married | I give this charge | not | I | but | the | Lord | A wife | from | a husband | not | is to be separated
 7.11 ἐὰν δὲ καὶ χωρισθῇ, μενέτω ἄγαμος ἢ τῷ ἀνδρὶ καταλλαγήτω— καὶ ἄνδρα γυναῖκα μὴ ἀφιέναι.
@@ -275,15 +275,15 @@ Original text, without the markers of the matrix, with a word-for-word English l
 7.12 Τοῖς δὲ λοιποῖς ⸂λέγω ἐγώ⸃, οὐχ ὁ κύριος· εἴ τις ἀδελφὸς γυναῖκα ἔχει ἄπιστον, καὶ αὕτη συνευδοκεῖ οἰκεῖν μετ’ αὐτοῦ, μὴ ἀφιέτω αὐτήν·
    = To the | now | rest | I say | I | not | the | Lord | If | any | brother | a wife | has | unbelieving | and | she | consents | to dwell | with | him | not | let him divorce | her
 7.13 καὶ γυνὴ ⸂εἴ τις⸃ ἔχει ἄνδρα ἄπιστον, καὶ ⸀οὗτος συνευδοκεῖ οἰκεῖν μετ’ αὐτῆς, μὴ ἀφιέτω ⸂τὸν ἄνδρα⸃.
-   = And | a woman | — | — | has | a husband | unbelieving | and | he | consents | to dwell | with | her | not | let her divorce | the | husband
+   = And | a woman | ~if | ~anyone | has | a husband | unbelieving | and | he | consents | to dwell | with | her | not | let her divorce | the | husband
 7.14 ἡγίασται γὰρ ὁ ἀνὴρ ὁ ἄπιστος ἐν τῇ γυναικί, καὶ ἡγίασται ἡ γυνὴ ἡ ἄπιστος ἐν τῷ ⸀ἀδελφῷ· ἐπεὶ ἄρα τὰ τέκνα ὑμῶν ἀκάθαρτά ἐστιν, νῦν δὲ ἅγιά ἐστιν.
    = Is sanctified | for | the | husband | - | unbelieving | in | the | wife | and | is sanctified | the | wife | - | unbelieving | in | the | husband | else | then | the | children | of you | unclean | are | now | however | holy | they are
 7.15 εἰ δὲ ὁ ἄπιστος χωρίζεται, χωριζέσθω· οὐ δεδούλωται ὁ ἀδελφὸς ἢ ἡ ἀδελφὴ ἐν τοῖς τοιούτοις, ἐν δὲ εἰρήνῃ κέκληκεν ⸀ἡμᾶς ὁ θεός.
-   = If | however | the | unbeliever | separates himself | let him separate himself | not | is under bondage | the | brother | or | the | sister | in | - | such [cases] | Into | however | peace | has called | — | - | God
+   = If | however | the | unbeliever | separates himself | let him separate himself | not | is under bondage | the | brother | or | the | sister | in | - | such [cases] | Into | however | peace | has called | ~Me | - | God
 7.16 τί γὰρ οἶδας, γύναι, εἰ τὸν ἄνδρα σώσεις; ἢ τί οἶδας, ἄνερ, εἰ τὴν γυναῖκα σώσεις;
    = How | for | know you | wife | if | the | husband | you will save | Or | how | know you | husband | if | the | wife | you will save
 7.17 Εἰ μὴ ἑκάστῳ ὡς ⸀ἐμέρισεν ὁ ⸀κύριος, ἕκαστον ὡς κέκληκεν ὁ ⸀θεός, οὕτως περιπατείτω· καὶ οὕτως ἐν ταῖς ἐκκλησίαις πάσαις διατάσσομαι.
-   = If | not | to each | as | — | the | Lord | to each | as | has called | - | God | so | let him walk | And | thus | in | the | churches | all | I prescribe
+   = If | not | to each | as | ~is divided | the | Lord | to each | as | has called | - | God | so | let him walk | And | thus | in | the | churches | all | I prescribe
 7.18 περιτετμημένος τις ἐκλήθη; μὴ ἐπισπάσθω· ἐν ἀκροβυστίᾳ ⸂κέκληταί τις⸃; μὴ περιτεμνέσθω.
    = Having been circumcised | anyone | was called | Not | let him be uncircumcised | In | uncircumcision | was called | anyone | Not | let Him be circumcised
 7.19 ἡ περιτομὴ οὐδέν ἐστιν, καὶ ἡ ἀκροβυστία οὐδέν ἐστιν, ἀλλὰ τήρησις ἐντολῶν θεοῦ.
@@ -345,7 +345,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 8.7 Ἀλλ’ οὐκ ἐν πᾶσιν ἡ γνῶσις· τινὲς δὲ τῇ ⸀συνηθείᾳ ⸂ἕως ἄρτι τοῦ εἰδώλου⸃ ὡς εἰδωλόθυτον ἐσθίουσιν, καὶ ἡ συνείδησις αὐτῶν ἀσθενὴς οὖσα μολύνεται.
    = But | not | in | all [is] | this | knowledge | Some | now | - | by habit | until | now | of the | idol | as of | a thing sacrificed to an idol | eat | and | the | conscience | of them | weak | being | it is defiled
 8.8 βρῶμα δὲ ἡμᾶς οὐ ⸀παραστήσει τῷ θεῷ· οὔτε ⸂γὰρ ἐὰν φάγωμεν, περισσεύομεν, οὔτε ἐὰν μὴ φάγωμεν, ὑστερούμεθα⸃.
-   = Food | however | us | not | will commend | to | God | neither | — | if | we should eat | have we an advantage | nor | if | not | we should eat | do we come short
+   = Food | however | us | not | will commend | to | God | neither | ~for | if | we should eat | have we an advantage | nor | if | not | we should eat | do we come short
 8.9 βλέπετε δὲ μή πως ἡ ἐξουσία ὑμῶν αὕτη πρόσκομμα γένηται τοῖς ⸀ἀσθενέσιν.
    = Be careful | however | lest | somehow | the | right | of you | this | an occasion of stumbling | becomes | to those | being weak
 8.10 ἐὰν γάρ τις ἴδῃ σὲ τὸν ἔχοντα γνῶσιν ἐν εἰδωλείῳ κατακείμενον, οὐχὶ ἡ συνείδησις αὐτοῦ ἀσθενοῦς ὄντος οἰκοδομηθήσεται εἰς τὸ τὰ εἰδωλόθυτα ἐσθίειν;
@@ -425,9 +425,9 @@ Original text, without the markers of the matrix, with a word-for-word English l
 10.7 μηδὲ εἰδωλολάτραι γίνεσθε, καθώς τινες αὐτῶν· ὥσπερ γέγραπται· Ἐκάθισεν ὁ λαὸς φαγεῖν καὶ πεῖν, καὶ ἀνέστησαν παίζειν.
    = Neither | idolaters | are you to be | as | some | of them | as | it has been written | Sat down | the | people | to eat | and | to drink | and | rose up | to play
 10.8 μηδὲ πορνεύωμεν, καθώς τινες αὐτῶν ἐπόρνευσαν, καὶ ἔπεσαν μιᾷ ἡμέρᾳ εἴκοσι τρεῖς χιλιάδες.
-   = Neither | should we commit sexual immorality | as | some | of them | committed sexual immorality | and | fell | in one | day | — | — | thousand
+   = Neither | should we commit sexual immorality | as | some | of them | committed sexual immorality | and | fell | in one | day | ~twenty | ~three | thousand
 10.9 μηδὲ ἐκπειράζωμεν τὸν ⸀Χριστόν, ⸀καθώς τινες αὐτῶν ἐπείρασαν, καὶ ὑπὸ τῶν ὄφεων ⸀ἀπώλλυντο.
-   = Neither | should we test | the | — | as | some | of them | tested | and | by | - | serpents | were destroyed
+   = Neither | should we test | the | ~Christ | as | some | of them | tested | and | by | - | serpents | were destroyed
 10.10 μηδὲ γογγύζετε, ⸀καθάπερ τινὲς αὐτῶν ἐγόγγυσαν, καὶ ἀπώλοντο ὑπὸ τοῦ ὀλοθρευτοῦ.
    = Neither | are you to grumble | as | some | of them | grumbled | and | perished | by | the | Destroyer
 10.11 ταῦτα ⸀δὲ ⸂τυπικῶς συνέβαινεν⸃ ἐκείνοις, ἐγράφη δὲ πρὸς νουθεσίαν ἡμῶν, εἰς οὓς τὰ τέλη τῶν αἰώνων ⸀κατήντηκεν.
@@ -579,7 +579,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 12.17 εἰ ὅλον τὸ σῶμα ὀφθαλμός, ποῦ ἡ ἀκοή; εἰ ὅλον ἀκοή, ποῦ ἡ ὄσφρησις;
    = If | all | the | body [were] | an eye | where | [would be] the | hearing | If | all | [were] hearing | where | [would be] the | sense of smell
 12.18 ⸀νυνὶ δὲ ὁ θεὸς ἔθετο τὰ μέλη, ἓν ἕκαστον αὐτῶν, ἐν τῷ σώματι καθὼς ἠθέλησεν.
-   = — | however | - | God | has arranged | the | members | one | each | of them | in | the | body | as | He desired
+   = ~Now | however | - | God | has arranged | the | members | one | each | of them | in | the | body | as | He desired
 12.19 εἰ δὲ ἦν τὰ πάντα ἓν μέλος, ποῦ τὸ σῶμα;
    = If | now | were | - | all | one | member | where | [would be] the | body
 12.20 νῦν δὲ πολλὰ ⸀μὲν μέλη, ἓν δὲ σῶμα.
@@ -591,7 +591,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 12.23 καὶ ἃ δοκοῦμεν ἀτιμότερα εἶναι τοῦ σώματος, τούτοις τιμὴν περισσοτέραν περιτίθεμεν, καὶ τὰ ἀσχήμονα ἡμῶν εὐσχημοσύνην περισσοτέραν ἔχει,
    = and | those which | we think | less honorable | to be | of the | body | these | honor | more abundant | we bestow | and | the | unpresentable [parts] | of us | decorum | more abundant | have
 12.24 τὰ δὲ εὐσχήμονα ἡμῶν οὐ χρείαν ⸀ἔχει. ἀλλὰ ὁ θεὸς συνεκέρασεν τὸ σῶμα, τῷ ⸀ὑστεροῦντι περισσοτέραν δοὺς τιμήν,
-   = - | and | the presentable [parts] | of us | no | need | have | But | - | God | has composed | the | body | to the [parts] | — | more abundant | having given | honor
+   = - | and | the presentable [parts] | of us | no | need | have | But | - | God | has composed | the | body | to the [parts] | ~lack I | more abundant | having given | honor
 12.25 ἵνα μὴ ᾖ ⸀σχίσμα ἐν τῷ σώματι, ἀλλὰ τὸ αὐτὸ ὑπὲρ ἀλλήλων μεριμνῶσι τὰ μέλη.
    = that | not | there should be | division | in | the | body | but | the | same | for | one another | should have concern | the | members
 12.26 καὶ ⸀εἴτε πάσχει ἓν μέλος, συμπάσχει πάντα τὰ μέλη· εἴτε δοξάζεται ⸀μέλος, συγχαίρει πάντα τὰ μέλη.
@@ -643,7 +643,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 14.5 θέλω δὲ πάντας ὑμᾶς λαλεῖν γλώσσαις, μᾶλλον δὲ ἵνα προφητεύητε· μείζων ⸀δὲ ὁ προφητεύων ἢ ὁ λαλῶν γλώσσαις, ἐκτὸς εἰ μὴ ⸀διερμηνεύῃ, ἵνα ἡ ἐκκλησία οἰκοδομὴν λάβῃ.
    = I desire | now | all | you | to speak | in tongues | rather | however | that | you should prophesy | greater [is] | now | the [one] | prophesying | than | the [one] | speaking | in tongues | except | if | not | he should interpret | so that | the | church | edification | might receive
 14.6 ⸀Νῦν δέ, ἀδελφοί, ἐὰν ἔλθω πρὸς ὑμᾶς γλώσσαις λαλῶν, τί ὑμᾶς ὠφελήσω, ἐὰν μὴ ὑμῖν λαλήσω ἢ ἐν ἀποκαλύψει ἢ ἐν γνώσει ἢ ἐν προφητείᾳ ἢ ἐν διδαχῇ;
-   = Now | however | brothers | if | I should come | to | you | in tongues | speaking | what | you | will I profit | if | not | to you | I should speak | either | in | revelation | or | in | knowledge | or | in | prophecy | or | — | teaching
+   = Now | however | brothers | if | I should come | to | you | in tongues | speaking | what | you | will I profit | if | not | to you | I should speak | either | in | revelation | or | in | knowledge | or | in | prophecy | or | ~in | teaching
 14.7 ὅμως τὰ ἄψυχα φωνὴν διδόντα, εἴτε αὐλὸς εἴτε κιθάρα, ἐὰν διαστολὴν τοῖς φθόγγοις μὴ ⸀δῷ, πῶς γνωσθήσεται τὸ αὐλούμενον ἢ τὸ κιθαριζόμενον;
    = Even | - | lifeless things | a sound | giving | whether | flute | or | harp | if | distinction | to the | sounds | not | they give | how | will it be known | what [is] | being piped | or | - | being harped
 14.8 καὶ γὰρ ἐὰν ἄδηλον ⸂φωνὴν σάλπιγξ⸃ δῷ, τίς παρασκευάσεται εἰς πόλεμον;
@@ -731,7 +731,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 15.9 ἐγὼ γάρ εἰμι ὁ ἐλάχιστος τῶν ἀποστόλων, ὃς οὐκ εἰμὶ ἱκανὸς καλεῖσθαι ἀπόστολος, διότι ἐδίωξα τὴν ἐκκλησίαν τοῦ θεοῦ·
    = I | for | am | the | least | of the | apostles | who | not | am | fit | to be called | an apostle | because | I persecuted | the | church | - | of God
 15.10 χάριτι δὲ θεοῦ εἰμι ὅ εἰμι, καὶ ἡ χάρις αὐτοῦ ἡ εἰς ἐμὲ οὐ κενὴ ἐγενήθη, ἀλλὰ περισσότερον αὐτῶν πάντων ἐκοπίασα, οὐκ ἐγὼ δὲ ἀλλὰ ἡ χάρις τοῦ θεοῦ ⸀ἡ σὺν ἐμοί.
-   = [By the] grace | however | of God | I am | what | I am | and | the | grace | of Him | - | toward | me | not | void | has been | Rather | more abundantly | than them | all | I toiled | not | I | however | but | the | grace | - | of God | — | with | me
+   = [By the] grace | however | of God | I am | what | I am | and | the | grace | of Him | - | toward | me | not | void | has been | Rather | more abundantly | than them | all | I toiled | not | I | however | but | the | grace | - | of God | ~the | with | me
 15.11 εἴτε οὖν ἐγὼ εἴτε ἐκεῖνοι, οὕτως κηρύσσομεν καὶ οὕτως ἐπιστεύσατε.
    = Whether | therefore | I | or | they | thus | we preach | and | thus | you believed
 15.12 Εἰ δὲ Χριστὸς κηρύσσεται ὅτι ἐκ νεκρῶν ἐγήγερται, πῶς λέγουσιν ⸂ἐν ὑμῖν τινες⸃ ὅτι ἀνάστασις νεκρῶν οὐκ ἔστιν;
@@ -759,7 +759,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 15.23 ἕκαστος δὲ ἐν τῷ ἰδίῳ τάγματι· ἀπαρχὴ Χριστός, ἔπειτα οἱ τοῦ Χριστοῦ ἐν τῇ παρουσίᾳ αὐτοῦ·
    = Each | however | in | the | own | order | [the] firstfruit | Christ | then | those | of | Christ | at | the | coming | of Him
 15.24 εἶτα τὸ τέλος, ὅταν ⸀παραδιδῷ τὴν βασιλείαν τῷ θεῷ καὶ πατρί, ὅταν καταργήσῃ πᾶσαν ἀρχὴν καὶ πᾶσαν ἐξουσίαν καὶ δύναμιν,
-   = then | the | end | when | — | the | kingdom | to the | God | and | Father | when | He shall have annulled | all | dominion | and | all | authority | and | power
+   = then | the | end | when | ~will betray | the | kingdom | to the | God | and | Father | when | He shall have annulled | all | dominion | and | all | authority | and | power
 15.25 δεῖ γὰρ αὐτὸν βασιλεύειν ἄχρι ⸀οὗ θῇ πάντας τοὺς ἐχθροὺς ὑπὸ τοὺς πόδας αὐτοῦ.
    = It behooves | for | Him | to reign | until | that | He shall have put | all | the | enemies | under | the | feet | of Him
 15.26 ἔσχατος ἐχθρὸς καταργεῖται ὁ θάνατος,
@@ -809,7 +809,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 15.48 οἷος ὁ χοϊκός, τοιοῦτοι καὶ οἱ χοϊκοί, καὶ οἷος ὁ ἐπουράνιος, τοιοῦτοι καὶ οἱ ἐπουράνιοι·
    = As | the [one] | made of dust | so | also [are] | those | of the earth | and | as | the | heavenly [one] | so | also | those | of heaven
 15.49 καὶ καθὼς ἐφορέσαμεν τὴν εἰκόνα τοῦ χοϊκοῦ, ⸀φορέσομεν καὶ τὴν εἰκόνα τοῦ ἐπουρανίου.
-   = And | as | we have born | the | image | of the | earthly | — | also | the | image | of the | heavenly
+   = And | as | we have born | the | image | of the | earthly | ~wearing | also | the | image | of the | heavenly
 15.50 Τοῦτο δέ φημι, ἀδελφοί, ὅτι σὰρξ καὶ αἷμα βασιλείαν θεοῦ κληρονομῆσαι οὐ ⸀δύναται, οὐδὲ ἡ φθορὰ τὴν ἀφθαρσίαν κληρονομεῖ.
    = This | now | I say | brothers | that | flesh | and | blood | [the] kingdom | of God | to inherit | not | is able | nor | the | decay | the | immortality | does inherit
 15.51 ἰδοὺ μυστήριον ὑμῖν λέγω· ⸀πάντες οὐ κοιμηθησόμεθα πάντες δὲ ἀλλαγησόμεθα,
@@ -839,7 +839,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 16.5 Ἐλεύσομαι δὲ πρὸς ὑμᾶς ὅταν Μακεδονίαν διέλθω, Μακεδονίαν γὰρ διέρχομαι,
    = I will come | however | to | you | when | Macedonia | I shall have gone through | Macedonia | for | I am going through
 16.6 πρὸς ὑμᾶς δὲ τυχὸν ⸀παραμενῶ ἢ ⸀καὶ παραχειμάσω, ἵνα ὑμεῖς με προπέμψητε οὗ ἐὰν πορεύωμαι.
-   = With | you | then | possibly | — | or | even | I will winter | so that | you | me | may equip | wherever | if | I may go
+   = With | you | then | possibly | ~will continue with | or | even | I will winter | so that | you | me | may equip | wherever | if | I may go
 16.7 οὐ θέλω γὰρ ὑμᾶς ἄρτι ἐν παρόδῳ ἰδεῖν, ἐλπίζω ⸀γὰρ χρόνον τινὰ ἐπιμεῖναι πρὸς ὑμᾶς, ἐὰν ὁ κύριος ⸀ἐπιτρέψῃ.
    = Not | I want | for | you | now | in | passing | to see | I hope | indeed | a time | certain | to remain | with | you | if | the | Lord | permits
 16.8 ⸀ἐπιμενῶ δὲ ἐν Ἐφέσῳ ἕως τῆς πεντηκοστῆς·

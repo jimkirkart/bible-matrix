@@ -1,6 +1,6 @@
 # 3John: compact text
 
-Original text with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0) and the Pass 2 passage markers (▶). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
+Original text with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0; a gloss marked ~ is the commonest gloss of the same lemma elsewhere, used where macula gives none) and the Pass 2 passage markers (▶). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
 
 
 ▶ 3John.1.1a (1.1–1.1)
@@ -45,4 +45,4 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 1.14 ἐλπίζω δὲ εὐθέως ⸂σε ἰδεῖν⸃, καὶ στόμα πρὸς στόμα λαλήσομεν.
    = I hope | however | soon | you | to see | and | mouth | to | mouth | we will speak
 1.15 Εἰρήνη σοι. ἀσπάζονταί σε οἱ φίλοι. ἀσπάζου τοὺς φίλους κατ’ ὄνομα.
-   = Peace | to you | Greet | you | the | friends | Greet | the | friends | by | —
+   = Peace | to you | Greet | you | the | friends | Greet | the | friends | by | ~name

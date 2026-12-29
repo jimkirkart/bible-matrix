@@ -1,6 +1,6 @@
 # Jude: compact text
 
-Original text with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0) and the Pass 2 passage markers (▶). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
+Original text with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0; a gloss marked ~ is the commonest gloss of the same lemma elsewhere, used where macula gives none) and the Pass 2 passage markers (▶). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
 
 
 ▶ Jude.1.1a (1.1–1.2)
@@ -17,7 +17,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ Jude.1.5a (1.5–1.7)
 1.5 Ὑπομνῆσαι δὲ ὑμᾶς βούλομαι, εἰδότας ⸂ὑμᾶς ἅπαξ⸃ ⸀πάντα, ὅτι ⸀Ἰησοῦς λαὸν ἐκ γῆς Αἰγύπτου σώσας τὸ δεύτερον τοὺς μὴ πιστεύσαντας ἀπώλεσεν,
-   = To remind | now | you | I want | having known | — | at one time | all this | that | — | a people | out of | [the] land | of Egypt | having saved | - | afterward | those | not | having believed | He destroyed
+   = To remind | now | you | I want | having known | ~you | at one time | all this | that | ~Jesus | a people | out of | [the] land | of Egypt | having saved | - | afterward | those | not | having believed | He destroyed
 1.6 ἀγγέλους τε τοὺς μὴ τηρήσαντας τὴν ἑαυτῶν ἀρχὴν ἀλλὰ ἀπολιπόντας τὸ ἴδιον οἰκητήριον εἰς κρίσιν μεγάλης ἡμέρας δεσμοῖς ἀϊδίοις ὑπὸ ζόφον τετήρηκεν·
    = [The] angels | both | - | not | having kept | [own] | their | domain | but | having left | the | own | dwelling | unto | [the] judgment | of [the] great | day | in chains | eternal | under | darkness | He keeps
 1.7 ὡς Σόδομα καὶ Γόμορρα καὶ αἱ περὶ αὐτὰς πόλεις, τὸν ὅμοιον ⸂τρόπον τούτοις⸃ ἐκπορνεύσασαι καὶ ἀπελθοῦσαι ὀπίσω σαρκὸς ἑτέρας, πρόκεινται δεῖγμα πυρὸς αἰωνίου δίκην ὑπέχουσαι.
@@ -67,7 +67,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 1.22 καὶ οὓς μὲν ⸀ἐλεᾶτε ⸂διακρινομένους,
    = And | those who | indeed | have mercy on | are doubting
 1.23 οὓς δὲ σῴζετε ἐκ πυρὸς ἁρπάζοντες, οὓς δὲ ἐλεᾶτε ἐν φόβῳ⸃, μισοῦντες καὶ τὸν ἀπὸ τῆς σαρκὸς ἐσπιλωμένον χιτῶνα.
-   = — | — | save | out of | [the] fire | snatching | to others | then | show mercy | with | fear | hating | even | the | by | the | flesh | having been stained | clothing
+   = ~which | ~now | save | out of | [the] fire | snatching | to others | then | show mercy | with | fear | hating | even | the | by | the | flesh | having been stained | clothing
 
 ▶ Jude.1.24a (1.24–1.25)
 1.24 Τῷ δὲ δυναμένῳ φυλάξαι ⸀ὑμᾶς ἀπταίστους καὶ στῆσαι κατενώπιον τῆς δόξης αὐτοῦ ἀμώμους ἐν ἀγαλλιάσει

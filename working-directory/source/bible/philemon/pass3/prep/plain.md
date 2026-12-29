@@ -1,6 +1,6 @@
 # Phlm: plain text
 
-Original text, without the markers of the matrix, with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
+Original text, without the markers of the matrix, with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0; a gloss marked ~ is the commonest gloss of the same lemma elsewhere, used where macula gives none). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
 
 1.1 Παῦλος δέσμιος Χριστοῦ Ἰησοῦ καὶ Τιμόθεος ὁ ἀδελφὸς Φιλήμονι τῷ ἀγαπητῷ καὶ συνεργῷ ἡμῶν
    = Paul | a prisoner | of Christ | Jesus | and | Timothy | [our] | brother | To Philemon | the | beloved | and | fellow worker | of us

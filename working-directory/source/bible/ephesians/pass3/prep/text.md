@@ -1,6 +1,6 @@
 # Eph: compact text
 
-Original text with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0) and the Pass 2 passage markers (▶). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
+Original text with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0; a gloss marked ~ is the commonest gloss of the same lemma elsewhere, used where macula gives none) and the Pass 2 passage markers (▶). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
 
 
 ▶ Eph.1.1a (1.1–1.2)
@@ -37,7 +37,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 1.13 ἐν ᾧ καὶ ὑμεῖς ἀκούσαντες τὸν λόγον τῆς ἀληθείας, τὸ εὐαγγέλιον τῆς σωτηρίας ὑμῶν, ἐν ᾧ καὶ πιστεύσαντες ἐσφραγίσθητε τῷ πνεύματι τῆς ἐπαγγελίας τῷ ἁγίῳ,
    = in | whom | also | you | having heard | the | word | - | of truth | the | gospel | of the | salvation | of you | in | whom | also | having believed | you were sealed | with the | Spirit | - | of promise | - | Holy
 1.14 ⸀ὅ ἐστιν ἀρραβὼν τῆς κληρονομίας ἡμῶν, εἰς ἀπολύτρωσιν τῆς περιποιήσεως, εἰς ἔπαινον τῆς δόξης αὐτοῦ.
-   = — | is | [the] guarantee | of the | inheritance | of us | to | [the] redemption | of the | acquired possession | to | [the] praise | of the | glory | of Him
+   = ~which | is | [the] guarantee | of the | inheritance | of us | to | [the] redemption | of the | acquired possession | to | [the] praise | of the | glory | of Him
 
 ▶ Eph.1.15b (1.15–1.19)
 1.15 Διὰ τοῦτο κἀγώ, ἀκούσας τὴν καθ’ ὑμᾶς πίστιν ἐν τῷ κυρίῳ Ἰησοῦ καὶ τὴν ⸂ἀγάπην τὴν⸃ εἰς πάντας τοὺς ἁγίους,
@@ -137,7 +137,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 3.8 ἐμοὶ τῷ ἐλαχιστοτέρῳ πάντων ἁγίων ἐδόθη ἡ χάρις αὕτη— ⸀τοῖς ἔθνεσιν εὐαγγελίσασθαι ⸂τὸ ἀνεξιχνίαστον πλοῦτος⸃ τοῦ Χριστοῦ,
    = To me | the | very least | of all | saints | was given | the | grace | this | to the | Gentiles | to preach | the | unsearchable | riches | - | of Christ
 3.9 καὶ φωτίσαι ⸀πάντας τίς ἡ οἰκονομία τοῦ μυστηρίου τοῦ ἀποκεκρυμμένου ἀπὸ τῶν αἰώνων ἐν τῷ θεῷ τῷ τὰ πάντα ⸀κτίσαντι,
-   = and | to enlighten | — | what [is] | the | administration | of the | mystery | - | having been hidden | from | the | ages | in | - | God | the [One] | - | all things | having created
+   = and | to enlighten | ~all | what [is] | the | administration | of the | mystery | - | having been hidden | from | the | ages | in | - | God | the [One] | - | all things | having created
 3.10 ἵνα γνωρισθῇ νῦν ταῖς ἀρχαῖς καὶ ταῖς ἐξουσίαις ἐν τοῖς ἐπουρανίοις διὰ τῆς ἐκκλησίας ἡ πολυποίκιλος σοφία τοῦ θεοῦ,
    = so that | should be made known | now | to the | rulers | and | the | authorities | in | the | heavenly realms | through | the | church | the | manifold | wisdom | - | of God
 3.11 κατὰ πρόθεσιν τῶν αἰώνων ἣν ἐποίησεν ἐν ⸀τῷ Χριστῷ Ἰησοῦ τῷ κυρίῳ ἡμῶν,
@@ -259,7 +259,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 5.1 γίνεσθε οὖν μιμηταὶ τοῦ θεοῦ, ὡς τέκνα ἀγαπητά,
    = Be | therefore | imitators | - | of God | as | children | beloved
 5.2 καὶ περιπατεῖτε ἐν ἀγάπῃ, καθὼς καὶ ὁ Χριστὸς ἠγάπησεν ⸀ἡμᾶς καὶ παρέδωκεν ἑαυτὸν ὑπὲρ ⸀ἡμῶν προσφορὰν καὶ θυσίαν τῷ θεῷ εἰς ὀσμὴν εὐωδίας.
-   = and | walk | in | love | just as | also | - | Christ | loved | — | and | gave up | himself | for | us | [as] an offering | and | a sacrifice | - | to God | into | an aroma | of a sweet smell
+   = and | walk | in | love | just as | also | - | Christ | loved | ~Me | and | gave up | himself | for | us | [as] an offering | and | a sacrifice | - | to God | into | an aroma | of a sweet smell
 
 ▶ Eph.5.3a (5.3–5.5)
 5.3 Πορνεία δὲ καὶ ⸂ἀκαθαρσία πᾶσα⸃ ἢ πλεονεξία μηδὲ ὀνομαζέσθω ἐν ὑμῖν, καθὼς πρέπει ἁγίοις,
@@ -335,7 +335,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ Eph.5.31a (5.31–5.33)
 5.31 ἀντὶ τούτου καταλείψει ἄνθρωπος ⸀τὸν ⸀πατέρα καὶ ⸀τὴν μητέρα καὶ προσκολληθήσεται ⸂τῇ γυναικὶ⸃ αὐτοῦ, καὶ ἔσονται οἱ δύο εἰς σάρκα μίαν.
-   = Because of | this | will leave | a man | his | father | and | - | mother | and | be joined | — | — | of him | and | will be | the | two | into | flesh | one
+   = Because of | this | will leave | a man | his | father | and | - | mother | and | be joined | ~the | ~wife | of him | and | will be | the | two | into | flesh | one
 5.32 τὸ μυστήριον τοῦτο μέγα ἐστίν, ἐγὼ δὲ λέγω εἰς Χριστὸν καὶ εἰς τὴν ἐκκλησίαν.
    = The | mystery | this | great | is | I | however | speak | as to | Christ | and | as to | the | church
 5.33 πλὴν καὶ ὑμεῖς οἱ καθ’ ἕνα ἕκαστος τὴν ἑαυτοῦ γυναῖκα οὕτως ἀγαπάτω ὡς ἑαυτόν, ἡ δὲ γυνὴ ἵνα φοβῆται τὸν ἄνδρα.
@@ -361,7 +361,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 6.7 μετ’ εὐνοίας δουλεύοντες, ὡς τῷ κυρίῳ καὶ οὐκ ἀνθρώποις,
    = with | good will | rendering service | as | to the | Lord | and | not | to men
 6.8 εἰδότες ὅτι ⸂ἕκαστος, ὃ ἂν⸃ ποιήσῃ ἀγαθόν, τοῦτο ⸀κομίσεται ⸀παρὰ κυρίου, εἴτε δοῦλος εἴτε ἐλεύθερος.
-   = knowing | that | each one | — | — | he might have done | good | this | he will receive [back] | from | [the] Lord | whether | slave | or | free
+   = knowing | that | each one | ~which | ~- | he might have done | good | this | he will receive [back] | from | [the] Lord | whether | slave | or | free
 
 ▶ Eph.6.9a (6.9–6.9)
 6.9 Καὶ οἱ κύριοι, τὰ αὐτὰ ποιεῖτε πρὸς αὐτούς, ἀνιέντες τὴν ἀπειλήν, εἰδότες ὅτι καὶ ⸂αὐτῶν καὶ ὑμῶν⸃ ὁ κύριός ἐστιν ἐν οὐρανοῖς, καὶ προσωπολημψία οὐκ ἔστιν παρ’ αὐτῷ.

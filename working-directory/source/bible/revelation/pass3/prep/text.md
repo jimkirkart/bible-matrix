@@ -1,6 +1,6 @@
 # Rev: compact text
 
-Original text with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0) and the Pass 2 passage markers (▶). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
+Original text with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0; a gloss marked ~ is the commonest gloss of the same lemma elsewhere, used where macula gives none) and the Pass 2 passage markers (▶). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
 
 
 ▶ Rev.1.1a (1.1–1.2)
@@ -55,7 +55,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 1.18 καὶ ὁ ζῶν— καὶ ἐγενόμην νεκρὸς καὶ ἰδοὺ ζῶν εἰμι εἰς τοὺς αἰῶνας τῶν ⸀αἰώνων— καὶ ἔχω τὰς κλεῖς τοῦ θανάτου καὶ τοῦ ᾅδου.
    = and | the | Living [One] | and | I was | dead | and | behold | living | I am | to | the | ages | of the | ages | and | I have | the | keys | of | Death | and | of | Hades
 1.19 γράψον οὖν ἃ εἶδες καὶ ἃ εἰσὶν καὶ ἃ μέλλει ⸀γίνεσθαι μετὰ ταῦτα.
-   = Write | therefore | the things that | you have seen | and | the things that | are | and | the things that | are about | — | after | these
+   = Write | therefore | the things that | you have seen | and | the things that | are | and | the things that | are about | ~it came to pass | after | these
 1.20 τὸ μυστήριον τῶν ἑπτὰ ἀστέρων ⸀οὓς εἶδες ἐπὶ τῆς δεξιᾶς μου, καὶ τὰς ἑπτὰ λυχνίας τὰς χρυσᾶς· οἱ ἑπτὰ ἀστέρες ἄγγελοι τῶν ἑπτὰ ἐκκλησιῶν εἰσίν, καὶ αἱ λυχνίαι αἱ ἑπτὰ ἑπτὰ ἐκκλησίαι εἰσίν.
    = the | mystery | of the | seven | stars | which | you saw | on | the | right hand | of Me | and | the | seven | lampstands | - | golden | The | seven | stars | [the] angels | of the | seven | churches | are | and | the | lampstands | - | seven | [the] seven | churches | are
 
@@ -87,7 +87,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ Rev.2.10a (2.10–2.11)
 2.10 ⸀μηδὲν φοβοῦ ἃ μέλλεις ⸀πάσχειν. ⸀ἰδοὺ μέλλει ⸀βάλλειν ὁ διάβολος ἐξ ὑμῶν εἰς φυλακὴν ἵνα πειρασθῆτε, καὶ ⸀ἕξετε θλῖψιν ἡμερῶν δέκα. γίνου πιστὸς ἄχρι θανάτου, καὶ δώσω σοι τὸν στέφανον τῆς ζωῆς.
-   = — | fear | what | you are about | to suffer | Behold | is about | to cast | the | devil | [some] of | you | into | prison | so that | you might be tested | and | you shall have | tribulation | days | ten | Be | faithful | unto | death | and | I will give | to you | the | crown | - | of life
+   = ~nothing | fear | what | you are about | to suffer | Behold | is about | to cast | the | devil | [some] of | you | into | prison | so that | you might be tested | and | you shall have | tribulation | days | ten | Be | faithful | unto | death | and | I will give | to you | the | crown | - | of life
 2.11 ὁ ἔχων οὖς ἀκουσάτω τί τὸ πνεῦμα λέγει ταῖς ἐκκλησίαις. ὁ νικῶν οὐ μὴ ἀδικηθῇ ἐκ τοῦ θανάτου τοῦ δευτέρου.
    = The [one] | having | an ear | let him hear | what | the | Spirit | says | to the | churches | The [one] | overcoming | no | not | shall be injured | by | the | death | - | second
 
@@ -121,7 +121,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 2.21 καὶ ἔδωκα αὐτῇ χρόνον ἵνα μετανοήσῃ, καὶ οὐ θέλει μετανοῆσαι ἐκ τῆς πορνείας αὐτῆς.
    = And | I have given | her | time | that | she might repent | and | not | she is willing | to repent | of | the | sexual immorality | of her
 2.22 ἰδοὺ βάλλω αὐτὴν εἰς κλίνην, καὶ τοὺς μοιχεύοντας μετ’ αὐτῆς εἰς θλῖψιν μεγάλην, ἐὰν μὴ ⸀μετανοήσωσιν ἐκ τῶν ἔργων αὐτῆς·
-   = Behold | I will cast | her | into | a sickbed | and | those | committing adultery | with | her | into | tribulation | great | if | not | — | of | the | deeds | of her
+   = Behold | I will cast | her | into | a sickbed | and | those | committing adultery | with | her | into | tribulation | great | if | not | ~Repent | of | the | deeds | of her
 2.23 καὶ τὰ τέκνα αὐτῆς ἀποκτενῶ ἐν θανάτῳ· καὶ γνώσονται πᾶσαι αἱ ἐκκλησίαι ὅτι ἐγώ εἰμι ὁ ἐραυνῶν νεφροὺς καὶ καρδίας, καὶ δώσω ὑμῖν ἑκάστῳ κατὰ τὰ ἔργα ὑμῶν.
    = And | the | children | of her | I will kill | with | death | and | will know | all | the | churches | that | I | am | the [One] | searching | affections | and | hearts | and | I will give | of you | to each | according to | the | works | of you
 
@@ -145,7 +145,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 3.1 Καὶ τῷ ἀγγέλῳ τῆς ἐν Σάρδεσιν ἐκκλησίας γράψον· Τάδε λέγει ὁ ἔχων τὰ ἑπτὰ πνεύματα τοῦ θεοῦ καὶ τοὺς ἑπτὰ ἀστέρας· Οἶδά σου τὰ ἔργα, ὅτι ὄνομα ἔχεις ὅτι ζῇς, καὶ νεκρὸς εἶ.
    = And | to the | messenger | of the | in | Sardis | church | write | These things | says | the [One] | having | the | seven | Spirits | - | of God | and | the | seven | stars | I know | your | - | deeds | that | [the] characterization | you have | that | you are alive | and yet | dead | you are
 3.2 γίνου γρηγορῶν, καὶ στήρισον τὰ λοιπὰ ἃ ⸂ἔμελλον ἀποθανεῖν⸃, οὐ γὰρ εὕρηκά σου ⸀τὰ ἔργα πεπληρωμένα ἐνώπιον τοῦ θεοῦ μου·
-   = Be | watching | and | strengthen | the things | that remain | which | are about | to die | not | for | I have found | your | — | works | having been completed | in the sight of | the | God | of Me
+   = Be | watching | and | strengthen | the things | that remain | which | are about | to die | not | for | I have found | your | ~the | works | having been completed | in the sight of | the | God | of Me
 3.3 μνημόνευε οὖν πῶς εἴληφας καὶ ἤκουσας καὶ τήρει, καὶ μετανόησον· ἐὰν οὖν μὴ γρηγορήσῃς, ⸀ἥξω ὡς κλέπτης, καὶ οὐ μὴ ⸀γνῷς ποίαν ὥραν ἥξω ἐπὶ σέ·
    = Remember | therefore | what | you have received | and | heard | and | keep [it] | and | repent | If | therefore | not | you shall watch | I will come | like | a thief | and | no | not | shall you know | at what | hour | I will come | upon | you
 
@@ -199,7 +199,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ Rev.3.20a (3.20–3.22)
 3.20 ἰδοὺ ἕστηκα ἐπὶ τὴν θύραν καὶ κρούω· ἐάν τις ἀκούσῃ τῆς φωνῆς μου καὶ ἀνοίξῃ τὴν θύραν, ⸀καὶ εἰσελεύσομαι πρὸς αὐτὸν καὶ δειπνήσω μετ’ αὐτοῦ καὶ αὐτὸς μετ’ ἐμοῦ.
-   = Behold | I stand | at | the | door | and | knock | If | anyone | should hear | the | voice | of Me | and | open | the | door | — | I will come in | to | him | and | will dine | with | him | and | he | with | Me
+   = Behold | I stand | at | the | door | and | knock | If | anyone | should hear | the | voice | of Me | and | open | the | door | ~and | I will come in | to | him | and | will dine | with | him | and | he | with | Me
 3.21 ὁ νικῶν δώσω αὐτῷ καθίσαι μετ’ ἐμοῦ ἐν τῷ θρόνῳ μου, ὡς κἀγὼ ἐνίκησα καὶ ἐκάθισα μετὰ τοῦ πατρός μου ἐν τῷ θρόνῳ αὐτοῦ.
    = The [one] | overcoming | I will give | to him | to sit | with | Me | on | the | throne | of Me | as | I also | overcame | and | sat down | with | the | Father | of Me | on | the | throne | of Him
 3.22 ὁ ἔχων οὖς ἀκουσάτω τί τὸ πνεῦμα λέγει ταῖς ἐκκλησίαις.
@@ -215,7 +215,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 4.3 ⸂καὶ ὁ καθήμενος⸃ ὅμοιος ὁράσει λίθῳ ἰάσπιδι καὶ σαρδίῳ, καὶ ἶρις κυκλόθεν τοῦ θρόνου ⸂ὅμοιος ὁράσει σμαραγδίνῳ⸃.
    = and | the [One] | sitting | [was] like | in appearance | stone | jasper | and | sardius | And | a rainbow | [was] around | the | throne | like | in appearance | an emerald
 4.4 καὶ κυκλόθεν τοῦ θρόνου ⸀θρόνοι εἴκοσι τέσσαρες, καὶ ἐπὶ τοὺς ⸀θρόνους εἴκοσι τέσσαρας πρεσβυτέρους καθημένους περιβεβλημένους ⸀ἐν ἱματίοις λευκοῖς, καὶ ἐπὶ τὰς κεφαλὰς αὐτῶν στεφάνους χρυσοῦς.
-   = And | around | the | throne | — | twenty | — | and | on | the | thrones | [were] twenty | four | elders | sitting | having been clothed | in | garments | white | and | on | the | heads | of them | crowns | golden
+   = And | around | the | throne | ~throne | twenty | ~four | and | on | the | thrones | [were] twenty | four | elders | sitting | having been clothed | in | garments | white | and | on | the | heads | of them | crowns | golden
 4.5 καὶ ἐκ τοῦ θρόνου ἐκπορεύονται ἀστραπαὶ καὶ φωναὶ καὶ βρονταί· καὶ ἑπτὰ λαμπάδες πυρὸς καιόμεναι ἐνώπιον τοῦ θρόνου, ⸀ἅ εἰσιν ⸀τὰ ἑπτὰ πνεύματα τοῦ θεοῦ,
    = And | out of | the | throne | come | flashes of lightning | and | voices | and | thunderings | And | [there were] seven | lamps | of fire | burning | before | the | throne | which | are | the | seven | Spirits | - | of God
 4.6 καὶ ἐνώπιον τοῦ θρόνου ὡς θάλασσα ὑαλίνη ὁμοία κρυστάλλῳ. Καὶ ἐν μέσῳ τοῦ θρόνου καὶ κύκλῳ τοῦ θρόνου τέσσαρα ζῷα γέμοντα ὀφθαλμῶν ἔμπροσθεν καὶ ὄπισθεν·
@@ -241,7 +241,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 5.3 καὶ οὐδεὶς ἐδύνατο ἐν τῷ ⸀οὐρανῷ ⸂οὐδὲ ἐπὶ τῆς γῆς οὐδὲ⸃ ὑποκάτω τῆς γῆς ἀνοῖξαι τὸ βιβλίον οὔτε βλέπειν αὐτό.
    = And | no one | was able | in | - | heaven | nor | upon | the | earth | nor | under | the | earth | to open | the | scroll | nor | to see | it
 5.4 καὶ ⸀ἐγὼ ἔκλαιον πολὺ ὅτι οὐδεὶς ἄξιος εὑρέθη ἀνοῖξαι τὸ βιβλίον οὔτε βλέπειν αὐτό·
-   = And | — | was weeping | loudly | because | no one | worthy | was found | to open | the | scroll | nor | to see | it
+   = And | ~Me | was weeping | loudly | because | no one | worthy | was found | to open | the | scroll | nor | to see | it
 
 ▶ Rev.5.5a (5.5–5.5)
 5.5 καὶ εἷς ἐκ τῶν πρεσβυτέρων λέγει μοι· Μὴ κλαῖε· ἰδοὺ ἐνίκησεν ὁ λέων ὁ ἐκ τῆς φυλῆς Ἰούδα, ἡ ῥίζα Δαυίδ, ⸀ἀνοῖξαι τὸ βιβλίον καὶ τὰς ἑπτὰ σφραγῖδας αὐτοῦ.
@@ -259,13 +259,13 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 5.9 καὶ ᾄδουσιν ᾠδὴν καινὴν λέγοντες· Ἄξιος εἶ λαβεῖν τὸ βιβλίον καὶ ἀνοῖξαι τὰς σφραγῖδας αὐτοῦ, ὅτι ἐσφάγης καὶ ἠγόρασας τῷ ⸀θεῷ ἐν τῷ αἵματί σου ἐκ πάσης φυλῆς καὶ γλώσσης καὶ λαοῦ καὶ ἔθνους,
    = And | they are singing | a song | new | saying | Worthy | are You | to take | the | scroll | and | to open | the | seals | of it | because | You were slain | and | You purchased | - | to God | by | the | blood | of You | out of | every | tribe | and | tongue | and | people | and | nation
 5.10 καὶ ἐποίησας αὐτοὺς τῷ θεῷ ἡμῶν ⸀βασιλείαν καὶ ἱερεῖς, καὶ ⸀βασιλεύουσιν ἐπὶ τῆς γῆς.
-   = and | You have made | them | to the | God | of us | a kingdom | and | priests | and | — | upon | the | earth
+   = and | You have made | them | to the | God | of us | a kingdom | and | priests | and | ~to reign | upon | the | earth
 
 ▶ Rev.5.11a (5.11–5.12)
 5.11 Καὶ εἶδον, καὶ ⸀ἤκουσα φωνὴν ἀγγέλων πολλῶν κύκλῳ τοῦ θρόνου καὶ τῶν ζῴων καὶ τῶν πρεσβυτέρων, καὶ ἦν ὁ ἀριθμὸς αὐτῶν μυριάδες μυριάδων καὶ χιλιάδες χιλιάδων,
    = And | I looked | and | I heard | [the] voice | of angels | many | around | the | throne | and | of the | living creatures | and | of the | elders | and | was | the | number | of them | myriads | of myriads | and | thousands | of thousands
 5.12 λέγοντες φωνῇ μεγάλῃ· Ἄξιόν ἐστιν τὸ ἀρνίον τὸ ἐσφαγμένον λαβεῖν τὴν δύναμιν ⸀καὶ πλοῦτον καὶ σοφίαν καὶ ἰσχὺν καὶ τιμὴν καὶ δόξαν καὶ εὐλογίαν.
-   = saying | in a voice | loud | — | is | the | Lamb | - | having been slain | to receive | the | power | and | riches | and | wisdom | and | strength | and | honor | and | glory | and | blessing
+   = saying | in a voice | loud | ~worthy | is | the | Lamb | - | having been slain | to receive | the | power | and | riches | and | wisdom | and | strength | and | honor | and | glory | and | blessing
 
 ▶ Rev.5.13a (5.13–5.14)
 5.13 καὶ πᾶν κτίσμα ὃ ἐν τῷ οὐρανῷ καὶ ἐπὶ τῆς γῆς καὶ ὑποκάτω τῆς γῆς καὶ ἐπὶ τῆς ⸀θαλάσσης, καὶ τὰ ἐν αὐτοῖς ⸀πάντα, ἤκουσα λέγοντας· Τῷ καθημένῳ ἐπὶ ⸂τῷ θρόνῳ⸃ καὶ τῷ ἀρνίῳ ἡ εὐλογία καὶ ἡ τιμὴ καὶ ἡ δόξα καὶ τὸ κράτος εἰς τοὺς αἰῶνας τῶν ⸀αἰώνων.
@@ -303,7 +303,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 6.10 καὶ ἔκραξαν φωνῇ μεγάλῃ λέγοντες· Ἕως πότε, ὁ δεσπότης ὁ ἅγιος καὶ ἀληθινός, οὐ κρίνεις καὶ ἐκδικεῖς τὸ αἷμα ἡμῶν ἐκ τῶν κατοικούντων ἐπὶ τῆς γῆς;
    = And | they were crying | in a voice | loud | saying | Until | when | O | Lord | - | holy | and | true | not | do You judge | and | avenge | the | blood | of us | from | those | dwelling | upon | the | earth
 6.11 καὶ ἐδόθη αὐτοῖς ἑκάστῳ στολὴ λευκή, καὶ ἐρρέθη αὐτοῖς ἵνα ⸀ἀναπαύσονται ἔτι χρόνον ⸀μικρόν, ἕως ⸀πληρωθῶσιν καὶ οἱ σύνδουλοι αὐτῶν καὶ οἱ ἀδελφοὶ ⸀αὐτῶν οἱ μέλλοντες ⸀ἀποκτέννεσθαι ὡς καὶ αὐτοί.
-   = And | were given | to them | each | robes | white | and | it was said | to them | that | — | yet | a time | little | until | would be fulfilled | also | the | fellow servants | of them | and | the | brothers | of them | those | being about | to be killed | as | also [had been] | they
+   = And | were given | to them | each | robes | white | and | it was said | to them | that | ~take your rest | yet | a time | little | until | would be fulfilled | also | the | fellow servants | of them | and | the | brothers | of them | those | being about | to be killed | as | also [had been] | they
 
 ▶ Rev.6.12a (6.12–6.14)
 6.12 Καὶ εἶδον ὅτε ἤνοιξεν τὴν σφραγῖδα τὴν ἕκτην, καὶ σεισμὸς μέγας ἐγένετο, καὶ ὁ ἥλιος ⸂ἐγένετο μέλας⸃ ὡς σάκκος τρίχινος, καὶ ἡ σελήνη ὅλη ἐγένετο ὡς αἷμα,
@@ -411,11 +411,11 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 9.2 καὶ ἤνοιξεν τὸ φρέαρ τῆς ἀβύσσου, καὶ ἀνέβη καπνὸς ἐκ τοῦ φρέατος ὡς καπνὸς καμίνου ⸀μεγάλης, καὶ ⸀ἐσκοτώθη ὁ ἥλιος καὶ ὁ ἀὴρ ἐκ τοῦ καπνοῦ τοῦ φρέατος.
    = And | he opened | the | pit | of the | abyss | and | went up | smoke | out of | the | pit | like | [the] smoke | of a furnace | great | and | were darkened | the | sun | and | the | air | by | the | smoke | of the | pit
 9.3 καὶ ἐκ τοῦ καπνοῦ ἐξῆλθον ἀκρίδες εἰς τὴν γῆν, καὶ ἐδόθη αὐταῖς ἐξουσία ὡς ἔχουσιν ἐξουσίαν οἱ σκορπίοι τῆς γῆς.
-   = And | out of | the | smoke | came forth | locusts | unto | the | earth | and | was given | — | power | like | have | power | the | scorpions | of the | earth
+   = And | out of | the | smoke | came forth | locusts | unto | the | earth | and | was given | ~Him | power | like | have | power | the | scorpions | of the | earth
 
 ▶ Rev.9.4a (9.4–9.6)
 9.4 καὶ ἐρρέθη αὐταῖς ἵνα μὴ ⸀ἀδικήσουσιν τὸν χόρτον τῆς γῆς οὐδὲ πᾶν χλωρὸν οὐδὲ πᾶν δένδρον, εἰ μὴ τοὺς ἀνθρώπους οἵτινες οὐκ ἔχουσι τὴν σφραγῖδα τοῦ θεοῦ ἐπὶ τῶν ⸀μετώπων.
-   = And | it was said | — | that | not | they shall harm | the | grass | of the | earth | nor | any | green thing | nor | any | tree | if | not | the | men | - | not | having | the | seal | - | of God | on | the | foreheads
+   = And | it was said | ~Him | that | not | they shall harm | the | grass | of the | earth | nor | any | green thing | nor | any | tree | if | not | the | men | - | not | having | the | seal | - | of God | on | the | foreheads
 9.5 καὶ ἐδόθη ⸀αὐτοῖς ἵνα μὴ ἀποκτείνωσιν αὐτούς, ἀλλ’ ἵνα ⸀βασανισθήσονται μῆνας πέντε· καὶ ὁ βασανισμὸς αὐτῶν ὡς βασανισμὸς σκορπίου, ὅταν παίσῃ ἄνθρωπον.
    = And | it was granted | to them | that | not | they should kill | them | but | that | they shall torment [them] | months | five | And | the | torment | of them | [was] like | torment | of a scorpion | when | it might strike | a man
 9.6 καὶ ἐν ταῖς ἡμέραις ἐκείναις ζητήσουσιν οἱ ἄνθρωποι τὸν θάνατον καὶ οὐ μὴ εὑρήσουσιν αὐτόν, καὶ ἐπιθυμήσουσιν ἀποθανεῖν καὶ ⸀φεύγει ⸂ὁ θάνατος ἀπ’ αὐτῶν⸃.
@@ -423,7 +423,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ Rev.9.7a (9.7–9.11)
 9.7 Καὶ τὰ ὁμοιώματα τῶν ἀκρίδων ὅμοια ἵπποις ἡτοιμασμένοις εἰς πόλεμον, καὶ ἐπὶ τὰς κεφαλὰς αὐτῶν ὡς στέφανοι ⸂ὅμοιοι χρυσῷ⸃, καὶ τὰ πρόσωπα αὐτῶν ὡς πρόσωπα ἀνθρώπων,
-   = And | the | appearance | of the | locusts [was] | — | horses | having been prepared | for | battle | and | upon | the | heads | of them | [were something] like | crowns | like | gold | and | the | faces | of them | like | [the] faces | of men
+   = And | the | appearance | of the | locusts [was] | ~like | horses | having been prepared | for | battle | and | upon | the | heads | of them | [were something] like | crowns | like | gold | and | the | faces | of them | like | [the] faces | of men
 9.8 καὶ εἶχον τρίχας ὡς τρίχας γυναικῶν, καὶ οἱ ὀδόντες αὐτῶν ὡς λεόντων ἦσαν,
    = And | they had | hair | like | hair | of women | and | the | teeth | of them | like [those] | of lions | were
 9.9 καὶ εἶχον θώρακας ὡς θώρακας σιδηροῦς, καὶ ἡ φωνὴ τῶν πτερύγων αὐτῶν ὡς φωνὴ ἁρμάτων ἵππων πολλῶν τρεχόντων εἰς πόλεμον·
@@ -457,7 +457,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ Rev.9.20a (9.20–9.21)
 9.20 Καὶ οἱ λοιποὶ τῶν ἀνθρώπων, οἳ οὐκ ἀπεκτάνθησαν ἐν ταῖς πληγαῖς ταύταις, ⸀οὐδὲ μετενόησαν ἐκ τῶν ἔργων τῶν χειρῶν αὐτῶν, ἵνα μὴ ⸀προσκυνήσουσιν τὰ δαιμόνια καὶ τὰ εἴδωλα τὰ χρυσᾶ καὶ τὰ ἀργυρᾶ καὶ τὰ χαλκᾶ καὶ τὰ λίθινα καὶ τὰ ξύλινα, ἃ οὔτε βλέπειν ⸀δύνανται οὔτε ἀκούειν οὔτε περιπατεῖν,
-   = — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | —
+   = ~and | ~the | ~rest | ~the | ~man | ~which | ~not | ~to kill | ~in | ~the | ~plagues | ~this | ~nor | ~Repent | ~of | ~the | ~works | ~the | ~hands | ~Him | ~that | ~not | ~to worship | ~the | ~demons | ~and | ~the | ~idols | ~the | ~golden | ~and | ~the | ~silver | ~and | ~the | — | ~and | ~the | ~of stone | ~and | ~the | ~wooden | ~which | ~nor | ~seeing | ~is able | ~nor | ~having heard | ~nor | ~walking
 9.21 καὶ οὐ μετενόησαν ἐκ τῶν φόνων αὐτῶν οὔτε ἐκ τῶν ⸀φαρμάκων αὐτῶν οὔτε ἐκ τῆς πορνείας αὐτῶν οὔτε ἐκ τῶν κλεμμάτων αὐτῶν.
    = And | not | they repented | of | the | murders | of them | nor | of | the | sorceries | of them | nor | of | the | sexual immorality | of them | nor | of | the | thefts | of them
 
@@ -537,7 +537,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 11.17 λέγοντες· Εὐχαριστοῦμέν σοι, κύριε, ὁ θεός, ὁ παντοκράτωρ, ὁ ὢν καὶ ὁ ἦν, ὅτι εἴληφας τὴν δύναμίν σου τὴν μεγάλην καὶ ἐβασίλευσας.
    = saying | We give thanks | to You | Lord | - | God | - | Almighty | the [One] | being | and | who | was | that | You have taken | the | power | of You | - | great | and | have begun to reign
 11.18 καὶ τὰ ἔθνη ὠργίσθησαν, καὶ ἦλθεν ἡ ὀργή σου καὶ ὁ καιρὸς τῶν νεκρῶν κριθῆναι καὶ δοῦναι τὸν μισθὸν τοῖς δούλοις σου τοῖς προφήταις καὶ τοῖς ἁγίοις καὶ τοῖς φοβουμένοις τὸ ὄνομά σου, ⸂τοὺς μικροὺς καὶ τοὺς μεγάλους⸃, καὶ διαφθεῖραι τοὺς διαφθείροντας τὴν γῆν.
-   = And | the | nations | were enraged | and | came | the | wrath | of You | and | the | time | for the | dead | to be judged | and | to give | the | reward | to the | servants | of You | the | prophets | and | to the | saints | and | to those | fearing | the | name | of You | — | — | and | — | — | and | to destroy | those who | are destroying | the | earth
+   = And | the | nations | were enraged | and | came | the | wrath | of You | and | the | time | for the | dead | to be judged | and | to give | the | reward | to the | servants | of You | the | prophets | and | to the | saints | and | to those | fearing | the | name | of You | ~the | ~a little | and | ~the | ~great | and | to destroy | those who | are destroying | the | earth
 
 ▶ Rev.11.19a (11.19–11.19)
 11.19 Καὶ ἠνοίγη ὁ ναὸς τοῦ θεοῦ ⸀ὁ ἐν τῷ οὐρανῷ, καὶ ὤφθη ἡ κιβωτὸς τῆς διαθήκης ⸀αὐτοῦ ἐν τῷ ναῷ αὐτοῦ· καὶ ἐγένοντο ἀστραπαὶ καὶ φωναὶ καὶ βρονταὶ ⸂καὶ σεισμὸς⸃ καὶ χάλαζα μεγάλη.
@@ -565,7 +565,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 12.7 Καὶ ἐγένετο πόλεμος ἐν τῷ οὐρανῷ, ὁ Μιχαὴλ καὶ οἱ ἄγγελοι αὐτοῦ ⸀τοῦ πολεμῆσαι μετὰ τοῦ δράκοντος. καὶ ὁ δράκων ἐπολέμησεν καὶ οἱ ἄγγελοι αὐτοῦ,
    = And | there was | war | in | - | heaven | - | Michael | and | the | angels | of him | - | warred | against | the | dragon | and | the | dragon | warred [back] | and | the | angels | of him
 12.8 καὶ οὐκ ⸀ἴσχυσεν, οὐδὲ τόπος εὑρέθη ⸀αὐτῶν ἔτι ἐν τῷ οὐρανῷ.
-   = And | not | — | nor | a place | was found | for them | any longer | in | - | heaven
+   = And | not | ~was able | nor | a place | was found | for them | any longer | in | - | heaven
 12.9 καὶ ἐβλήθη ὁ δράκων ὁ μέγας, ὁ ὄφις ὁ ἀρχαῖος, ὁ καλούμενος Διάβολος καὶ ⸀ὁ Σατανᾶς, ὁ πλανῶν τὴν οἰκουμένην ὅλην— ἐβλήθη εἰς τὴν γῆν, καὶ οἱ ἄγγελοι αὐτοῦ μετ’ αὐτοῦ ἐβλήθησαν.
    = And | was thrown [out] | the | dragon | - | great | the | serpent | - | ancient | who | is called | [the] devil | and | - | Satan | - | deceiving | the | inhabited [world] | whole | He was thrown down | to | the | earth | and | the | angels | of him | with | him | were thrown down
 
@@ -575,7 +575,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 12.11 καὶ αὐτοὶ ἐνίκησαν αὐτὸν διὰ τὸ αἷμα τοῦ ἀρνίου καὶ διὰ τὸν λόγον τῆς μαρτυρίας αὐτῶν, καὶ οὐκ ἠγάπησαν τὴν ψυχὴν αὐτῶν ἄχρι θανάτου·
    = And | they | have overcome | him | by reason | of the | blood | of the | Lamb | and | by reason of | the | word | of the | testimony | of them | and | not | they have loved | the | life | of them | unto | death
 12.12 διὰ τοῦτο εὐφραίνεσθε, ⸀οἱ οὐρανοὶ καὶ οἱ ἐν αὐτοῖς σκηνοῦντες. οὐαὶ ⸂τὴν γῆν καὶ τὴν θάλασσαν⸃, ὅτι κατέβη ὁ διάβολος πρὸς ὑμᾶς, ἔχων θυμὸν μέγαν, εἰδὼς ὅτι ὀλίγον καιρὸν ἔχει.
-   = Because of | this | rejoice | — | heavens | and | those | in | them | dwelling | Woe to | the | earth | and | the | sea | because | has come down | the | devil | to | you | having | fury | great | knowing | that | a short | time | he has
+   = Because of | this | rejoice | ~the | heavens | and | those | in | them | dwelling | Woe to | the | earth | and | the | sea | because | has come down | the | devil | to | you | having | fury | great | knowing | that | a short | time | he has
 
 ▶ Rev.12.13a (12.13–12.16)
 12.13 Καὶ ὅτε εἶδεν ὁ δράκων ὅτι ἐβλήθη εἰς τὴν γῆν, ἐδίωξεν τὴν γυναῖκα ἥτις ἔτεκεν τὸν ἄρσενα.
@@ -621,7 +621,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 13.9 Εἴ τις ἔχει οὖς ἀκουσάτω.
    = If | anyone | has | an ear | let him hear
 13.10 εἴ τις ⸂εἰς αἰχμαλωσίαν, εἰς αἰχμαλωσίαν⸃ ὑπάγει· εἴ τις ἐν μαχαίρῃ ⸀ἀποκτανθῆναι αὐτὸν ἐν μαχαίρῃ ἀποκτανθῆναι. ὧδέ ἐστιν ἡ ὑπομονὴ καὶ ἡ πίστις τῶν ἁγίων.
-   = If | anyone [is to go] | into | captivity | into | captivity | he goes | If | anyone | with | [the] sword | — | him | by | [the] sword | to be killed | Here | is | the | endurance | and | the | faith | of the | saints
+   = If | anyone [is to go] | into | captivity | into | captivity | he goes | If | anyone | with | [the] sword | ~to kill | him | by | [the] sword | to be killed | Here | is | the | endurance | and | the | faith | of the | saints
 
 ▶ Rev.13.11a (13.11–13.12)
 13.11 Καὶ εἶδον ἄλλο θηρίον ἀναβαῖνον ἐκ τῆς γῆς, καὶ εἶχεν κέρατα δύο ὅμοια ἀρνίῳ, καὶ ἐλάλει ὡς δράκων.
@@ -655,7 +655,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 14.2 καὶ ἤκουσα φωνὴν ἐκ τοῦ οὐρανοῦ ὡς φωνὴν ὑδάτων πολλῶν καὶ ὡς φωνὴν βροντῆς μεγάλης, καὶ ἡ φωνὴ ἣν ἤκουσα ὡς κιθαρῳδῶν κιθαριζόντων ἐν ταῖς κιθάραις αὐτῶν.
    = And | I heard | a voice | out of | - | heaven | as | [the] sound | of waters | many | and | as | [the] sound | of thunder | loud | And | the | voice | that | I heard | [was] like that | of harpists | harping | with | the | harps | of them
 14.3 καὶ ᾄδουσιν ⸀ὡς ᾠδὴν καινὴν ἐνώπιον τοῦ θρόνου καὶ ἐνώπιον τῶν τεσσάρων ζῴων καὶ τῶν πρεσβυτέρων· καὶ οὐδεὶς ἐδύνατο μαθεῖν τὴν ᾠδὴν εἰ μὴ αἱ ἑκατὸν τεσσεράκοντα τέσσαρες χιλιάδες, οἱ ἠγορασμένοι ἀπὸ τῆς γῆς.
-   = And | they are singing | — | a song | new | before | the | throne | and | before | the | four | living creatures | and | the | elders | And | no one | was able | to learn | the | song | if | not | the | one hundred | forty | four | thousand | - | having been redeemed | from | the | earth
+   = And | they are singing | ~as | a song | new | before | the | throne | and | before | the | four | living creatures | and | the | elders | And | no one | was able | to learn | the | song | if | not | the | one hundred | forty | four | thousand | - | having been redeemed | from | the | earth
 14.4 οὗτοί εἰσιν οἳ μετὰ γυναικῶν οὐκ ἐμολύνθησαν, παρθένοι γάρ εἰσιν· ⸀οὗτοι οἱ ἀκολουθοῦντες τῷ ἀρνίῳ ὅπου ἂν ⸀ὑπάγῃ· ⸁οὗτοι ἠγοράσθησαν ἀπὸ τῶν ἀνθρώπων ἀπαρχὴ τῷ θεῷ καὶ τῷ ἀρνίῳ,
    = These | are | they who | with | women | not | have not been defiled | pure | for | they are | these | - | following | the | Lamb | wherever | - | He shall go | These | have been redeemed | out from | - | men | [as] firstfruits | - | to God | and | to the | Lamb
 14.5 καὶ ⸂ἐν τῷ στόματι αὐτῶν οὐχ εὑρέθη⸃ ψεῦδος· ⸀ἄμωμοί εἰσιν.
@@ -685,7 +685,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ Rev.14.13a (14.13–14.13)
 14.13 Καὶ ἤκουσα φωνῆς ἐκ τοῦ οὐρανοῦ λεγούσης· Γράψον· Μακάριοι οἱ νεκροὶ οἱ ἐν κυρίῳ ἀποθνῄσκοντες ἀπ’ ἄρτι. ⸂ναί, λέγει⸃ τὸ πνεῦμα, ἵνα ⸀ἀναπαήσονται ἐκ τῶν κόπων αὐτῶν, τὰ ⸀γὰρ ἔργα αὐτῶν ἀκολουθεῖ μετ’ αὐτῶν.
-   = And | I heard | a voice | out of | - | heaven | saying | Write | Blessed [are] | the | dead | - | in | the Lord | dying | — | — | Yes | says | the | Spirit | so that | they will rest | from | the | labors | of them | - | for | the works | of them | follow | with | them
+   = And | I heard | a voice | out of | - | heaven | saying | Write | Blessed [are] | the | dead | - | in | the Lord | dying | ~from | ~now | Yes | says | the | Spirit | so that | they will rest | from | the | labors | of them | - | for | the works | of them | follow | with | them
 
 ▶ Rev.14.14a (14.14–14.16)
 14.14 Καὶ εἶδον, καὶ ἰδοὺ νεφέλη λευκή, καὶ ἐπὶ τὴν νεφέλην καθήμενον ὅμοιον ⸀υἱὸν ἀνθρώπου, ἔχων ἐπὶ τῆς κεφαλῆς αὐτοῦ στέφανον χρυσοῦν καὶ ἐν τῇ χειρὶ αὐτοῦ δρέπανον ὀξύ.
@@ -713,7 +713,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 15.2 Καὶ εἶδον ὡς θάλασσαν ὑαλίνην μεμιγμένην πυρί, καὶ τοὺς νικῶντας ἐκ τοῦ θηρίου καὶ ἐκ τῆς εἰκόνος αὐτοῦ καὶ ἐκ τοῦ ἀριθμοῦ τοῦ ὀνόματος αὐτοῦ ἑστῶτας ἐπὶ τὴν θάλασσαν τὴν ὑαλίνην, ἔχοντας κιθάρας τοῦ θεοῦ.
    = And | I saw | [something] like | a sea | of glass | mingled | with fire | and | those | conquering | over | the | beast | and | of | the | image | of it | and | over | the | number | of the | name | of it | standing | upon | the | sea | of the | glass | having | harps | - | of God
 15.3 καὶ ᾄδουσιν τὴν ᾠδὴν Μωϋσέως τοῦ δούλου τοῦ θεοῦ καὶ τὴν ᾠδὴν τοῦ ἀρνίου λέγοντες· Μεγάλα καὶ θαυμαστὰ τὰ ἔργα σου, κύριε, ὁ θεός, ὁ παντοκράτωρ· δίκαιαι καὶ ἀληθιναὶ αἱ ὁδοί σου, ὁ βασιλεὺς τῶν ⸀αἰώνων·
-   = And | they are singing | the | song | of Moses | the | servant | of | God | and | the | song | of the | Lamb | saying | Great | and | wonderful [are] | the | works | of You | Lord | - | God | the | Almighty | Righteous | and | true [are] | the | ways | of You | O | King | of the | —
+   = And | they are singing | the | song | of Moses | the | servant | of | God | and | the | song | of the | Lamb | saying | Great | and | wonderful [are] | the | works | of You | Lord | - | God | the | Almighty | Righteous | and | true [are] | the | ways | of You | O | King | of the | ~age
 15.4 τίς οὐ μὴ ⸀φοβηθῇ, κύριε, καὶ ⸀δοξάσει τὸ ὄνομά σου, ὅτι μόνος ⸀ὅσιος; ὅτι πάντα τὰ ἔθνη ἥξουσιν καὶ προσκυνήσουσιν ἐνώπιόν σου, ὅτι τὰ δικαιώματά σου ἐφανερώθησαν.
    = Who | no | not | should fear [You] | O Lord | and | will glorify | the | name | of You | For [You] | alone [are] | holy | For | all | the | nations | will come | and | will worship | before | You | because | the | righteous acts | of You | have been revealed
 
@@ -763,7 +763,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ Rev.16.12a (16.12–16.12)
 16.12 Καὶ ὁ ἕκτος ἐξέχεεν τὴν φιάλην αὐτοῦ ἐπὶ τὸν ποταμὸν τὸν μέγαν ⸀τὸν Εὐφράτην· καὶ ἐξηράνθη τὸ ὕδωρ αὐτοῦ, ἵνα ἑτοιμασθῇ ἡ ὁδὸς τῶν βασιλέων τῶν ἀπὸ ἀνατολῆς ἡλίου.
-   = And | the | sixth | poured out | the | bowl | of him | upon | the | river | - | great | — | Euphrates | and | was dried up | the | water | of it | so that | might be prepared | the | way | of the | kings | - | of the | rising | of the sun
+   = And | the | sixth | poured out | the | bowl | of him | upon | the | river | - | great | ~the | Euphrates | and | was dried up | the | water | of it | so that | might be prepared | the | way | of the | kings | - | of the | rising | of the sun
 
 ▶ Rev.16.13a (16.13–16.14)
 16.13 καὶ εἶδον ἐκ τοῦ στόματος τοῦ δράκοντος καὶ ἐκ τοῦ στόματος τοῦ θηρίου καὶ ἐκ τοῦ στόματος τοῦ ψευδοπροφήτου πνεύματα ⸂τρία ἀκάθαρτα⸃ ὡς βάτραχοι·
@@ -783,7 +783,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 16.17 Καὶ ὁ ἕβδομος ἐξέχεεν τὴν φιάλην αὐτοῦ ἐπὶ τὸν ἀέρα— καὶ ἐξῆλθεν φωνὴ μεγάλη ⸀ἐκ τοῦ ⸀ναοῦ ἀπὸ τοῦ θρόνου λέγουσα· Γέγονεν—
    = And | the | seventh | poured out | the | bowl | of him | upon | the | air | and | came out | a voice | loud | from | the | temple | from | the | throne | saying | It is done
 16.18 καὶ ἐγένοντο ἀστραπαὶ καὶ ⸂φωναὶ καὶ βρονταί⸃, καὶ σεισμὸς ⸀ἐγένετο μέγας, οἷος οὐκ ἐγένετο ἀφ’ οὗ ⸂ἄνθρωποι ἐγένοντο⸃ ἐπὶ τῆς γῆς τηλικοῦτος σεισμὸς οὕτω μέγας,
-   = And | there were | flashes of lightning | and | voices | and | thunders | and | an earthquake | there was | great | such as | not | had there been | since | - | — | — | upon | the | earth | so great | [was the] earthquake | so | mighty
+   = And | there were | flashes of lightning | and | voices | and | thunders | and | an earthquake | there was | great | such as | not | had there been | since | - | ~man | ~it came to pass | upon | the | earth | so great | [was the] earthquake | so | mighty
 16.19 καὶ ἐγένετο ἡ πόλις ἡ μεγάλη εἰς τρία μέρη, καὶ αἱ πόλεις τῶν ἐθνῶν ἔπεσαν· καὶ Βαβυλὼν ἡ μεγάλη ἐμνήσθη ἐνώπιον τοῦ θεοῦ δοῦναι αὐτῇ τὸ ποτήριον τοῦ οἴνου τοῦ θυμοῦ τῆς ὀργῆς αὐτοῦ·
    = And | was [split] | the | city | - | great | into | three | parts | and | the | cities | of the | nations | fell | and | Babylon | the | great | was remembered | before | - | God | to give | her | the | cup | of the | wine | of the | fury | the | wrath | of Him
 16.20 καὶ πᾶσα νῆσος ἔφυγεν, καὶ ὄρη οὐχ εὑρέθησαν.
@@ -843,9 +843,9 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 18.1 Μετὰ ταῦτα εἶδον ἄλλον ἄγγελον καταβαίνοντα ἐκ τοῦ οὐρανοῦ, ἔχοντα ἐξουσίαν μεγάλην, καὶ ἡ γῆ ἐφωτίσθη ἐκ τῆς δόξης αὐτοῦ.
    = After | these things | I saw | another | angel | descending | out of | - | heaven | having | authority | great | and | the | earth | was illuminated | from | the | glory | of him
 18.2 καὶ ἔκραξεν ⸀ἐν ἰσχυρᾷ φωνῇ λέγων· Ἔπεσεν, ⸀ἔπεσεν Βαβυλὼν ἡ μεγάλη, καὶ ἐγένετο κατοικητήριον ⸀δαιμονίων καὶ φυλακὴ παντὸς πνεύματος ἀκαθάρτου καὶ φυλακὴ παντὸς ὀρνέου ἀκαθάρτου ⸂καὶ φυλακὴ παντὸς θηρίου ἀκαθάρτου⸃ καὶ μεμισημένου,
-   = And | he cried out | in | a mighty | voice | saying | Fallen | Fallen is | Babylon | the | great | And | she has become | a habitation | of demons | and | a prison | of every | spirit | unclean | and | a prison | of every | bird | unclean | and | — | — | — | — | — | having been hated
+   = And | he cried out | in | a mighty | voice | saying | Fallen | Fallen is | Babylon | the | great | And | she has become | a habitation | of demons | and | a prison | of every | spirit | unclean | and | a prison | of every | bird | unclean | and | ~prison | ~all | ~beast | ~unclean | ~and | having been hated
 18.3 ὅτι ἐκ τοῦ οἴνου τοῦ θυμοῦ τῆς πορνείας αὐτῆς ⸀πέπτωκαν πάντα τὰ ἔθνη, καὶ οἱ βασιλεῖς τῆς γῆς μετ’ αὐτῆς ἐπόρνευσαν, καὶ οἱ ἔμποροι τῆς γῆς ἐκ τῆς δυνάμεως τοῦ στρήνους αὐτῆς ἐπλούτησαν.
-   = For | of | the | wine | of the | wrath | of the | sexual immorality | of her | — | all | the | nations | and | the | kings | of the | earth | with | her | have committed sexual immorality | and | the | merchants | of the | earth | through | the | power | of the | sensuality | of her | have been enriched
+   = For | of | the | wine | of the | wrath | of the | sexual immorality | of her | ~to drink | all | the | nations | and | the | kings | of the | earth | with | her | have committed sexual immorality | and | the | merchants | of the | earth | through | the | power | of the | sensuality | of her | have been enriched
 
 ▶ Rev.18.4a (18.4–18.5)
 18.4 Καὶ ἤκουσα ἄλλην φωνὴν ἐκ τοῦ οὐρανοῦ λέγουσαν· ⸀Ἐξέλθατε, ⸂ὁ λαός μου, ἐξ αὐτῆς⸃, ἵνα μὴ συγκοινωνήσητε ταῖς ἁμαρτίαις αὐτῆς, καὶ ἐκ τῶν πληγῶν αὐτῆς ἵνα μὴ λάβητε·
@@ -887,9 +887,9 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 18.17 ὅτι μιᾷ ὥρᾳ ἠρημώθη ὁ τοσοῦτος πλοῦτος. Καὶ πᾶς κυβερνήτης καὶ πᾶς ὁ ἐπὶ τόπον πλέων, καὶ ναῦται καὶ ὅσοι τὴν θάλασσαν ἐργάζονται, ἀπὸ μακρόθεν ἔστησαν
    = For [in] | one | hour | has been brought to desolation | - | such great | wealth | And | every | shipmaster | and | all | those | to | a place | sailing | and | sailors | and | as many as | the | sea | trade by | at | a distance | stood
 18.18 καὶ ⸀ἔκραξαν βλέποντες τὸν καπνὸν τῆς πυρώσεως αὐτῆς λέγοντες· Τίς ὁμοία τῇ πόλει τῇ μεγάλῃ;
-   = and | — | seeing | the | smoke | of the | burning | of her | saying | What [is] | like | the | city | - | great
+   = and | ~crying out | seeing | the | smoke | of the | burning | of her | saying | What [is] | like | the | city | - | great
 18.19 καὶ ἔβαλον χοῦν ἐπὶ τὰς κεφαλὰς αὐτῶν καὶ ⸀ἔκραξαν κλαίοντες καὶ ⸀πενθοῦντες λέγοντες· Οὐαὶ οὐαί, ἡ πόλις ἡ μεγάλη, ἐν ᾗ ἐπλούτησαν πάντες οἱ ἔχοντες τὰ πλοῖα ἐν τῇ θαλάσσῃ ἐκ τῆς τιμιότητος αὐτῆς, ὅτι μιᾷ ὥρᾳ ἠρημώθη.
-   = And | they cast | dust | upon | the | heads | of them | and | — | weeping | and | mourning | saying | Woe | woe | the | city | - | great | in | which | were enriched | all | those | having | - | ships | in | the | sea | through | the | wealth | of her | For | in one | hour | she has been brought to desolation
+   = And | they cast | dust | upon | the | heads | of them | and | ~crying out | weeping | and | mourning | saying | Woe | woe | the | city | - | great | in | which | were enriched | all | those | having | - | ships | in | the | sea | through | the | wealth | of her | For | in one | hour | she has been brought to desolation
 
 ▶ Rev.18.20a (18.20–18.20)
 18.20 Εὐφραίνου ἐπ’ αὐτῇ, οὐρανέ, καὶ οἱ ἅγιοι καὶ οἱ ἀπόστολοι καὶ οἱ προφῆται, ὅτι ἔκρινεν ὁ θεὸς τὸ κρίμα ὑμῶν ἐξ αὐτῆς.
@@ -917,7 +917,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 19.4 καὶ ἔπεσαν οἱ πρεσβύτεροι οἱ εἴκοσι τέσσαρες καὶ τὰ τέσσαρα ζῷα, καὶ προσεκύνησαν τῷ θεῷ τῷ καθημένῳ ἐπὶ ⸂τῷ θρόνῳ⸃ λέγοντες· Ἀμήν, Ἁλληλουϊά.
    = And | fell down | the | elders | - | twenty | four | and | the | four | living creatures | and | they worshiped | - | God | the [One] | sitting | on | the | throne | saying | Amen | Hallelujah
 19.5 Καὶ φωνὴ ἀπὸ τοῦ θρόνου ἐξῆλθεν λέγουσα· Αἰνεῖτε ⸂τῷ θεῷ⸃ ἡμῶν, πάντες οἱ δοῦλοι αὐτοῦ, ⸀καὶ οἱ φοβούμενοι αὐτόν, οἱ μικροὶ καὶ οἱ μεγάλοι.
-   = And | a voice | from | the | throne | came forth | saying | Praise | the | God | of us | all | the | servants | of Him | — | those | fearing | Him | the | small | and | the | great
+   = And | a voice | from | the | throne | came forth | saying | Praise | the | God | of us | all | the | servants | of Him | ~and | those | fearing | Him | the | small | and | the | great
 
 ▶ Rev.19.6a (19.6–19.8)
 19.6 καὶ ἤκουσα ὡς φωνὴν ὄχλου πολλοῦ καὶ ὡς φωνὴν ὑδάτων πολλῶν καὶ ὡς φωνὴν βροντῶν ἰσχυρῶν, ⸀λεγόντων· Ἁλληλουϊά, ὅτι ἐβασίλευσεν κύριος, ὁ ⸀θεός, ὁ παντοκράτωρ.
@@ -975,7 +975,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ Rev.20.4a (20.4–20.6)
 20.4 Καὶ εἶδον θρόνους, καὶ ἐκάθισαν ἐπ’ αὐτούς, καὶ κρίμα ἐδόθη αὐτοῖς, καὶ τὰς ψυχὰς τῶν πεπελεκισμένων διὰ τὴν μαρτυρίαν Ἰησοῦ καὶ διὰ τὸν λόγον τοῦ θεοῦ, καὶ οἵτινες οὐ προσεκύνησαν τὸ θηρίον οὐδὲ τὴν εἰκόνα αὐτοῦ καὶ οὐκ ἔλαβον τὸ χάραγμα ἐπὶ τὸ μέτωπον καὶ ἐπὶ τὴν χεῖρα αὐτῶν· καὶ ἔζησαν καὶ ἐβασίλευσαν μετὰ τοῦ χριστοῦ ⸀χίλια ἔτη.
-   = — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | —
+   = ~and | ~having seen | ~throne | ~and | ~having sat down | ~upon | ~them | ~and | ~judgment | ~to give | ~Him | ~and | ~the | ~life | ~the | — | ~through | ~the | ~testimony | ~Jesus | ~and | ~through | ~the | ~word | ~the | ~God | ~and | ~who | ~not | ~to worship | ~the | ~beast | ~nor | ~the | ~image | ~Him | ~and | ~not | ~having taken | ~the | ~mark | ~upon | ~the | ~foreheads | ~and | ~upon | ~the | ~hands | ~Him | ~and | ~living | ~and | ~to reign | ~with | ~the | ~Christ | ~thousand | ~years
 20.5 ⸀οἱ λοιποὶ τῶν νεκρῶν οὐκ ἔζησαν ἄχρι τελεσθῇ τὰ χίλια ἔτη. αὕτη ἡ ἀνάστασις ἡ πρώτη.
    = The | rest | of the | dead | not | lived again | until | shall have been completed | the | thousand | years | This [is] | the | resurrection | - | first
 20.6 μακάριος καὶ ἅγιος ὁ ἔχων μέρος ἐν τῇ ἀναστάσει τῇ πρώτῃ· ἐπὶ τούτων ὁ δεύτερος θάνατος οὐκ ἔχει ἐξουσίαν, ἀλλ’ ἔσονται ἱερεῖς τοῦ θεοῦ καὶ τοῦ χριστοῦ, καὶ βασιλεύσουσιν μετ’ αὐτοῦ ⸀χίλια ἔτη.
@@ -993,7 +993,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ Rev.20.11a (20.11–20.15)
 20.11 Καὶ εἶδον θρόνον μέγαν λευκὸν καὶ τὸν καθήμενον ⸂ἐπ’ αὐτοῦ⸃, οὗ ἀπὸ ⸀τοῦ προσώπου ἔφυγεν ἡ γῆ καὶ ὁ οὐρανός, καὶ τόπος οὐχ εὑρέθη αὐτοῖς.
-   = And | I saw | a throne | great | white | and | the [One] | sitting | on | — | whose | from | - | face | fled | the | earth | and | - | heaven | and | place | not | was found | for them
+   = And | I saw | a throne | great | white | and | the [One] | sitting | on | ~Him | whose | from | - | face | fled | the | earth | and | - | heaven | and | place | not | was found | for them
 20.12 καὶ εἶδον τοὺς νεκρούς, τοὺς μεγάλους καὶ τοὺς μικρούς, ἑστῶτας ἐνώπιον τοῦ θρόνου, καὶ βιβλία ἠνοίχθησαν· καὶ ἄλλο βιβλίον ἠνοίχθη, ὅ ἐστιν τῆς ζωῆς· καὶ ἐκρίθησαν οἱ νεκροὶ ἐκ τῶν γεγραμμένων ἐν τοῖς βιβλίοις κατὰ τὰ ἔργα αὐτῶν.
    = And | I saw | the | dead | - | great | and | - | small | standing | before | the | throne | and | books | were opened | And | another | book | was opened | which | is | the [one] | of life | And | were judged | the | dead | out of | the things | having been written | in | the | books | according to | the | deeds | of them
 20.13 καὶ ἔδωκεν ἡ θάλασσα τοὺς νεκροὺς τοὺς ἐν αὐτῇ, καὶ ὁ θάνατος καὶ ὁ ᾅδης ἔδωκαν τοὺς νεκροὺς τοὺς ἐν αὐτοῖς, καὶ ἐκρίθησαν ἕκαστος κατὰ τὰ ἔργα αὐτῶν.
@@ -1043,7 +1043,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 21.15 Καὶ ὁ λαλῶν μετ’ ἐμοῦ εἶχεν μέτρον κάλαμον χρυσοῦν, ἵνα μετρήσῃ τὴν πόλιν καὶ τοὺς πυλῶνας αὐτῆς καὶ τὸ τεῖχος αὐτῆς.
    = And | the [one] | speaking | with | me | had | a measuring | reed | golden | so that | he could measure | the | city | and | the | gates | of it | and | the | wall | of it
 21.16 καὶ ἡ πόλις τετράγωνος κεῖται, καὶ τὸ μῆκος αὐτῆς ⸀ὅσον τὸ πλάτος. καὶ ἐμέτρησεν τὴν πόλιν τῷ καλάμῳ ἐπὶ ⸀σταδίους δώδεκα ⸀χιλιάδων· τὸ μῆκος καὶ τὸ πλάτος καὶ τὸ ὕψος αὐτῆς ἴσα ἐστίν.
-   = And | the | city | foursquare | lies | and | the | length | of it [is] | the same as | the | width | And | he measured | the | city | with the | reed | at | — | twelve | thousand | The | length | and | the | breadth | and | the | height | of it | equal | are
+   = And | the | city | foursquare | lies | and | the | length | of it [is] | the same as | the | width | And | he measured | the | city | with the | reed | at | ~stadia | twelve | thousand | The | length | and | the | breadth | and | the | height | of it | equal | are
 21.17 καὶ ἐμέτρησεν τὸ τεῖχος αὐτῆς ἑκατὸν τεσσεράκοντα τεσσάρων πηχῶν, μέτρον ἀνθρώπου, ὅ ἐστιν ἀγγέλου.
    = And | he measured | the | wall | of it | one hundred | forty | four | cubits | [the] measure | of man | that | is | of the angel
 
@@ -1085,7 +1085,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 22.4 καὶ ὄψονται τὸ πρόσωπον αὐτοῦ, καὶ τὸ ὄνομα αὐτοῦ ἐπὶ τῶν μετώπων αὐτῶν.
    = And | they will see | the | face | of Him | and | the | name | of Him | [will be] on | the | foreheads | of them
 22.5 καὶ νὺξ οὐκ ἔσται ⸀ἔτι, καὶ ⸂οὐκ ἔχουσιν χρείαν⸃ ⸀φωτὸς λύχνου καὶ ⸀φῶς ἡλίου, ὅτι κύριος ὁ θεὸς φωτίσει ⸀ἐπ’ αὐτούς, καὶ βασιλεύσουσιν εἰς τοὺς αἰῶνας τῶν αἰώνων.
-   = And | night | not | there will be | there | and | not | they have | need | of [the] light | of a lamp | and | — | of [the] sun | because | [the] Lord | - | God | will enlighten | upon | them | and | they will reign | to | the | ages | of the | ages
+   = And | night | not | there will be | there | and | not | they have | need | of [the] light | of a lamp | and | ~light | of [the] sun | because | [the] Lord | - | God | will enlighten | upon | them | and | they will reign | to | the | ages | of the | ages
 
 ▶ Rev.22.6a (22.6–22.7)
 22.6 Καὶ ⸀εἶπέν μοι· Οὗτοι οἱ λόγοι πιστοὶ καὶ ἀληθινοί, καὶ ⸀ὁ κύριος, ὁ θεὸς τῶν πνευμάτων τῶν προφητῶν, ἀπέστειλεν τὸν ἄγγελον αὐτοῦ δεῖξαι τοῖς δούλοις αὐτοῦ ἃ δεῖ γενέσθαι ἐν τάχει·

@@ -1,6 +1,6 @@
 # 2Thess: plain text
 
-Original text, without the markers of the matrix, with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
+Original text, without the markers of the matrix, with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0; a gloss marked ~ is the commonest gloss of the same lemma elsewhere, used where macula gives none). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
 
 1.1 Παῦλος καὶ Σιλουανὸς καὶ Τιμόθεος τῇ ἐκκλησίᾳ Θεσσαλονικέων ἐν θεῷ πατρὶ ἡμῶν καὶ κυρίῳ Ἰησοῦ Χριστῷ·
    = Paul | and | Silvanus | and | Timothy | To the | church | of [the] Thessalonians | in | God | [the] Father | of us | and | the Lord | Jesus | Christ
@@ -17,7 +17,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 1.7 καὶ ὑμῖν τοῖς θλιβομένοις ἄνεσιν μεθ’ ἡμῶν ἐν τῇ ἀποκαλύψει τοῦ κυρίου Ἰησοῦ ἀπ’ οὐρανοῦ μετ’ ἀγγέλων δυνάμεως αὐτοῦ
    = and | to you | - | being oppressed | repose | with | us | at | the | revelation | of the | Lord | Jesus | from | heaven | with | [the] angels | mighty | of Him
 1.8 ἐν ⸂φλογὶ πυρός⸃, διδόντος ἐκδίκησιν τοῖς μὴ εἰδόσι θεὸν καὶ τοῖς μὴ ὑπακούουσιν τῷ εὐαγγελίῳ τοῦ κυρίου ἡμῶν Ἰησοῦ,
-   = in | — | — | inflicting | vengeance | on those | not | knowing | God | and | on those | not | obeying | the | gospel | of the | Lord | of us | Jesus
+   = in | ~a flame | ~fire | inflicting | vengeance | on those | not | knowing | God | and | on those | not | obeying | the | gospel | of the | Lord | of us | Jesus
 1.9 οἵτινες δίκην τίσουσιν ὄλεθρον αἰώνιον ἀπὸ προσώπου τοῦ κυρίου καὶ ἀπὸ τῆς δόξης τῆς ἰσχύος αὐτοῦ,
    = who | [the] penalty | will suffer | of destruction | eternal | away from | [the] presence | of the | Lord | and | from | the | glory | of the | power | of Him
 1.10 ὅταν ἔλθῃ ἐνδοξασθῆναι ἐν τοῖς ἁγίοις αὐτοῦ καὶ θαυμασθῆναι ἐν πᾶσιν τοῖς πιστεύσασιν, ὅτι ἐπιστεύθη τὸ μαρτύριον ἡμῶν ἐφ’ ὑμᾶς, ἐν τῇ ἡμέρᾳ ἐκείνῃ.
@@ -51,7 +51,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 2.12 ἵνα κριθῶσιν ⸀πάντες οἱ μὴ πιστεύσαντες τῇ ἀληθείᾳ ἀλλὰ εὐδοκήσαντες ⸀τῇ ἀδικίᾳ.
    = in order that | should be judged | all | those | not | having believed | the | truth | but | having delighted | - | in unrighteousness
 2.13 Ἡμεῖς δὲ ὀφείλομεν εὐχαριστεῖν τῷ θεῷ πάντοτε περὶ ὑμῶν, ἀδελφοὶ ἠγαπημένοι ὑπὸ κυρίου, ὅτι εἵλατο ὑμᾶς ὁ θεὸς ⸀ἀπαρχὴν εἰς σωτηρίαν ἐν ἁγιασμῷ πνεύματος καὶ πίστει ἀληθείας,
-   = We | however | ought | to give thanks | - | to God | always | concerning | you | brothers | beloved | by | [the] Lord | that | has chosen | you | - | God | — | unto | salvation | in | [the] sanctification | of [the] Spirit | and | [by] faith | of [the] truth
+   = We | however | ought | to give thanks | - | to God | always | concerning | you | brothers | beloved | by | [the] Lord | that | has chosen | you | - | God | ~firstfruit | unto | salvation | in | [the] sanctification | of [the] Spirit | and | [by] faith | of [the] truth
 2.14 εἰς ⸀ὃ ἐκάλεσεν ὑμᾶς διὰ τοῦ εὐαγγελίου ἡμῶν, εἰς περιποίησιν δόξης τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ.
    = to | this | He called | you | through | the | gospel | of us | to | [the] obtaining | of [the] glory | of the | Lord | of us | Jesus | Christ
 2.15 ἄρα οὖν, ἀδελφοί, στήκετε, καὶ κρατεῖτε τὰς παραδόσεις ἃς ἐδιδάχθητε εἴτε διὰ λόγου εἴτε δι’ ἐπιστολῆς ἡμῶν.
@@ -71,7 +71,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 3.5 ὁ δὲ κύριος κατευθύναι ὑμῶν τὰς καρδίας εἰς τὴν ἀγάπην τοῦ θεοῦ καὶ εἰς τὴν ὑπομονὴν τοῦ Χριστοῦ.
    = - | And | the Lord | may direct | your | - | hearts | into | the | love | - | of God | and | into | the | steadfastness | - | of Christ
 3.6 Παραγγέλλομεν δὲ ὑμῖν, ἀδελφοί, ἐν ὀνόματι τοῦ κυρίου ⸀ἡμῶν Ἰησοῦ Χριστοῦ στέλλεσθαι ὑμᾶς ἀπὸ παντὸς ἀδελφοῦ ἀτάκτως περιπατοῦντος καὶ μὴ κατὰ τὴν παράδοσιν ἣν ⸀παρελάβοσαν παρ’ ἡμῶν.
-   = We command | now | you | brothers | in | [the] name | of the | Lord | — | Jesus | Christ | are to withdraw | you | from | every | brother | idly | walking | and | not | according to | the | tradition | that | — | from | us
+   = We command | now | you | brothers | in | [the] name | of the | Lord | ~Me | Jesus | Christ | are to withdraw | you | from | every | brother | idly | walking | and | not | according to | the | tradition | that | ~having taken | from | us
 3.7 αὐτοὶ γὰρ οἴδατε πῶς δεῖ μιμεῖσθαι ἡμᾶς, ὅτι οὐκ ἠτακτήσαμεν ἐν ὑμῖν
    = Yourselves | for | you know | how | it behooves [you] | to imitate | us | because | not | we were idle | among | you
 3.8 οὐδὲ δωρεὰν ἄρτον ἐφάγομεν παρά τινος, ἀλλ’ ἐν κόπῳ καὶ μόχθῳ ⸂νυκτὸς καὶ ἡμέρας⸃ ἐργαζόμενοι πρὸς τὸ μὴ ἐπιβαρῆσαί τινα ὑμῶν·

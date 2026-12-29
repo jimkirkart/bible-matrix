@@ -1,6 +1,6 @@
 # Jas: compact text
 
-Original text with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0) and the Pass 2 passage markers (▶). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
+Original text with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0; a gloss marked ~ is the commonest gloss of the same lemma elsewhere, used where macula gives none) and the Pass 2 passage markers (▶). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
 
 
 ▶ Jas.1.1a (1.1–1.1)
@@ -203,9 +203,9 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 4.7 ὑποτάγητε οὖν τῷ θεῷ· ἀντίστητε δὲ τῷ διαβόλῳ, καὶ φεύξεται ἀφ’ ὑμῶν·
    = Subject yourselves | therefore | - | to God | Resist | however | the | devil | and | he will flee | from | you
 4.8 ἐγγίσατε τῷ θεῷ, καὶ ⸀ἐγγιεῖ ὑμῖν. καθαρίσατε χεῖρας, ἁμαρτωλοί, καὶ ἁγνίσατε καρδίας, δίψυχοι.
-   = Draw near | - | to God | and | — | to you | Cleanse | [your] hands | [you] sinners | and | have purified | hearts | [you] double-minded
+   = Draw near | - | to God | and | ~has drawn near | to you | Cleanse | [your] hands | [you] sinners | and | have purified | hearts | [you] double-minded
 4.9 ταλαιπωρήσατε καὶ πενθήσατε καὶ κλαύσατε· ὁ γέλως ὑμῶν εἰς πένθος ⸀μετατραπήτω καὶ ἡ χαρὰ εἰς κατήφειαν·
-   = — | — | — | — | — | The | laughter | of you | to | mourning | let be turned | and | the | joy | to | gloom
+   = — | ~and | ~mourning | ~and | ~weeping | The | laughter | of you | to | mourning | let be turned | and | the | joy | to | gloom
 4.10 ταπεινώθητε ἐνώπιον ⸀κυρίου, καὶ ὑψώσει ὑμᾶς.
    = Humble yourselves | in the presence of | [the] Lord | and | He will exalt | you
 
@@ -219,7 +219,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 4.13 Ἄγε νῦν οἱ λέγοντες· Σήμερον ⸀ἢ αὔριον ⸀πορευσόμεθα εἰς τήνδε τὴν πόλιν καὶ ⸀ποιήσομεν ἐκεῖ ⸀ἐνιαυτὸν καὶ ⸀ἐμπορευσόμεθα καὶ ⸀κερδήσομεν·
    = Come | now | those | saying | Today | or | tomorrow | we will go | into | such | - | city | and | will spend | there | a year | and | will trade | and | will make a profit
 4.14 οἵτινες οὐκ ἐπίστασθε ⸀τὸ τῆς αὔριον ⸀ποία ἡ ζωὴ ὑμῶν· ἀτμὶς γάρ ⸀ἐστε ⸀ἡ πρὸς ὀλίγον φαινομένη, ⸀ἔπειτα καὶ ἀφανιζομένη·
-   = who | not | know | — | on the | next day [is] | What [is] | the | life | of you | A vapor | just | it is | - | for | a little [while] | appearing | then | also | vanishing
+   = who | not | know | ~the | on the | next day [is] | What [is] | the | life | of you | A vapor | just | it is | - | for | a little [while] | appearing | then | also | vanishing
 4.15 ἀντὶ τοῦ λέγειν ὑμᾶς· Ἐὰν ὁ κύριος ⸀θελήσῃ, καὶ ⸀ζήσομεν καὶ ⸀ποιήσομεν τοῦτο ἢ ἐκεῖνο.
    = Instead [ought] | - | to say | you | If | the | Lord | should will | both | we will live | and | we will do | this | or | that
 4.16 νῦν δὲ καυχᾶσθε ἐν ταῖς ἀλαζονείαις ὑμῶν· πᾶσα καύχησις τοιαύτη πονηρά ἐστιν.
@@ -261,11 +261,11 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 5.13 Κακοπαθεῖ τις ἐν ὑμῖν; προσευχέσθω· εὐθυμεῖ τις; ψαλλέτω.
    = Is suffering hardships | anyone | among | you | Let him pray | Is cheerful | anyone | Let him sing praises
 5.14 ἀσθενεῖ τις ἐν ὑμῖν; προσκαλεσάσθω τοὺς πρεσβυτέρους τῆς ἐκκλησίας, καὶ προσευξάσθωσαν ἐπ’ αὐτὸν ἀλείψαντες ⸀αὐτὸν ἐλαίῳ ἐν τῷ ὀνόματι τοῦ κυρίου·
-   = Is sick | anyone | among | you | Let him call near | the | elders | of the | church | and | let them pray | over | him | having anointed | — | with oil | in | the | name | of the | Lord
+   = Is sick | anyone | among | you | Let him call near | the | elders | of the | church | and | let them pray | over | him | having anointed | ~Him | with oil | in | the | name | of the | Lord
 5.15 καὶ ἡ εὐχὴ τῆς πίστεως σώσει τὸν κάμνοντα, καὶ ἐγερεῖ αὐτὸν ὁ κύριος· κἂν ἁμαρτίας ᾖ πεποιηκώς, ἀφεθήσεται αὐτῷ.
    = And | the | prayer | - | of faith | will save | the one | ailing | and | will raise up | him | the | Lord | and if | sins | he might be [one] | having committed | it will be forgiven | him
 5.16 ἐξομολογεῖσθε ⸀οὖν ἀλλήλοις ⸂τὰς ἁμαρτίας⸃ καὶ ⸀εὔχεσθε ὑπὲρ ἀλλήλων, ὅπως ἰαθῆτε. πολὺ ἰσχύει δέησις δικαίου ἐνεργουμένη.
-   = Confess | therefore | to one another | the | sins | and | — | for | one another | so that | you may be healed | Much | prevails | [the] prayer | of a righteous [man] | being made effective
+   = Confess | therefore | to one another | the | sins | and | ~I would wish | for | one another | so that | you may be healed | Much | prevails | [the] prayer | of a righteous [man] | being made effective
 5.17 Ἠλίας ἄνθρωπος ἦν ὁμοιοπαθὴς ἡμῖν, καὶ προσευχῇ προσηύξατο τοῦ μὴ βρέξαι, καὶ οὐκ ἔβρεξεν ἐπὶ τῆς γῆς ἐνιαυτοὺς τρεῖς καὶ μῆνας ἕξ·
    = Elijah | a man | was | of like nature | to us | and | with fervent prayer | he prayed [for it] | - | not | to rain | and | not | it did rain | upon | the | earth | years | three | and | months | six
 5.18 καὶ πάλιν προσηύξατο, καὶ ὁ οὐρανὸς ⸂ὑετὸν ἔδωκεν⸃ καὶ ἡ γῆ ἐβλάστησεν τὸν καρπὸν αὐτῆς.
@@ -275,4 +275,4 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 5.19 Ἀδελφοί ⸀μου, ἐάν τις ἐν ὑμῖν πλανηθῇ ἀπὸ τῆς ἀληθείας καὶ ἐπιστρέψῃ τις αὐτόν,
    = Brothers | of Me | if | anyone | among | you | might wander | from | the | truth | and | should bring back | someone | him
 5.20 ⸀γινωσκέτω ὅτι ὁ ἐπιστρέψας ἁμαρτωλὸν ἐκ πλάνης ὁδοῦ αὐτοῦ σώσει ψυχὴν ⸀αὐτοῦ ἐκ θανάτου καὶ καλύψει πλῆθος ἁμαρτιῶν.
-   = — | that | the [one] | having brought back | a sinner | from | [the] error | of the way | of him | will save | the soul | of him | from | death | and | will cover over | a multitude | of sins
+   = ~know | that | the [one] | having brought back | a sinner | from | [the] error | of the way | of him | will save | the soul | of him | from | death | and | will cover over | a multitude | of sins

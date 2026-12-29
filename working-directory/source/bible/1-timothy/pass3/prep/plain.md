@@ -1,6 +1,6 @@
 # 1Tim: plain text
 
-Original text, without the markers of the matrix, with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
+Original text, without the markers of the matrix, with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0; a gloss marked ~ is the commonest gloss of the same lemma elsewhere, used where macula gives none). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
 
 1.1 Παῦλος ἀπόστολος ⸂Χριστοῦ Ἰησοῦ⸃ κατ’ ἐπιταγὴν θεοῦ σωτῆρος ἡμῶν καὶ ⸂Χριστοῦ Ἰησοῦ⸃ τῆς ἐλπίδος ἡμῶν
    = Paul | an apostle | of Christ | Jesus | according to | [the] command | of God | [the] Savior | of us | and | of Christ | Jesus | the | hope | of us
@@ -59,7 +59,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 2.8 Βούλομαι οὖν προσεύχεσθαι τοὺς ἄνδρας ἐν παντὶ τόπῳ, ἐπαίροντας ὁσίους χεῖρας χωρὶς ὀργῆς καὶ ⸀διαλογισμοῦ.
    = I desire | therefore | to pray | the | men | in | every | place | lifting up | holy | hands | apart from | anger | and | dissension
 2.9 ὡσαύτως ⸀καὶ γυναῖκας ἐν καταστολῇ κοσμίῳ μετὰ αἰδοῦς καὶ σωφροσύνης κοσμεῖν ἑαυτάς, μὴ ἐν πλέγμασιν ⸀καὶ ⸀χρυσίῳ ἢ μαργαρίταις ἢ ἱματισμῷ πολυτελεῖ,
-   = Likewise | — | women | in | apparel | respectable | with | modesty | and | self-control | should adorn | themselves | not | with | braided hair | or | gold | or | pearls | or | clothing | costly
+   = Likewise | ~and | women | in | apparel | respectable | with | modesty | and | self-control | should adorn | themselves | not | with | braided hair | or | gold | or | pearls | or | clothing | costly
 2.10 ἀλλ’ ὃ πρέπει γυναιξὶν ἐπαγγελλομέναις θεοσέβειαν, δι’ ἔργων ἀγαθῶν.
    = but | with what | is becoming | to women | professing | [the] fear of God | through | works | good
 2.11 γυνὴ ἐν ἡσυχίᾳ μανθανέτω ἐν πάσῃ ὑποταγῇ·
@@ -99,7 +99,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 3.13 οἱ γὰρ καλῶς διακονήσαντες βαθμὸν ἑαυτοῖς καλὸν περιποιοῦνται καὶ πολλὴν παρρησίαν ἐν πίστει τῇ ἐν Χριστῷ Ἰησοῦ.
    = Those | for | well | having served | a standing | for themselves | good | acquire | and | great | confidence | in | [the] faith | that [is] | in | Christ | Jesus
 3.14 Ταῦτά σοι γράφω, ἐλπίζων ἐλθεῖν πρὸς σὲ ⸂ἐν τάχει⸃,
-   = These things | to you | I am writing | hoping | to come | to | you | — | —
+   = These things | to you | I am writing | hoping | to come | to | you | ~in | ~quickness
 3.15 ἐὰν δὲ βραδύνω, ἵνα εἰδῇς πῶς δεῖ ἐν οἴκῳ θεοῦ ἀναστρέφεσθαι, ἥτις ἐστὶν ἐκκλησία θεοῦ ζῶντος, στῦλος καὶ ἑδραίωμα τῆς ἀληθείας·
    = if | however | I should delay | so that | you may know | how | it behooves [one] | in | [the] household | of God | to conduct oneself | which | is | [the] church | of God | [the] living | [the] pillar | and | base | of the | truth
 3.16 καὶ ὁμολογουμένως μέγα ἐστὶν τὸ τῆς εὐσεβείας μυστήριον· ⸀Ὃς ἐφανερώθη ἐν σαρκί, ἐδικαιώθη ἐν πνεύματι, ὤφθη ἀγγέλοις, ἐκηρύχθη ἐν ἔθνεσιν, ἐπιστεύθη ἐν κόσμῳ, ἀνελήμφθη ἐν δόξῃ.
@@ -123,7 +123,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 4.9 πιστὸς ὁ λόγος καὶ πάσης ἀποδοχῆς ἄξιος,
    = Trustworthy [is] | the | saying | and | of full | acceptance | worthy
 4.10 εἰς τοῦτο ⸀γὰρ κοπιῶμεν καὶ ⸀ὀνειδιζόμεθα, ὅτι ἠλπίκαμεν ἐπὶ θεῷ ζῶντι, ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων, μάλιστα πιστῶν.
-   = For | this | for | we toil | and | — | because | we have hope | on | God | [the] living | who | is | [the] Savior | of all | men | especially | of believers
+   = For | this | for | we toil | and | ~were upbraiding | because | we have hope | on | God | [the] living | who | is | [the] Savior | of all | men | especially | of believers
 4.11 Παράγγελλε ταῦτα καὶ δίδασκε.
    = Command | these things | and | teach
 4.12 μηδείς σου τῆς νεότητος καταφρονείτω, ἀλλὰ τύπος γίνου τῶν πιστῶν ἐν λόγῳ, ἐν ἀναστροφῇ, ἐν ⸀ἀγάπῃ, ἐν πίστει, ἐν ἁγνείᾳ.
@@ -211,7 +211,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 6.12 ἀγωνίζου τὸν καλὸν ἀγῶνα τῆς πίστεως, ἐπιλαβοῦ τῆς αἰωνίου ζωῆς, εἰς ἣν ἐκλήθης καὶ ὡμολόγησας τὴν καλὴν ὁμολογίαν ἐνώπιον πολλῶν μαρτύρων.
    = Fight | the | good | fight | of the | faith | Lay hold | of the | eternal | life | to | which | you were called | and also | did confess | the | good | confession | before | many | witnesses
 6.13 παραγγέλλω σοι ἐνώπιον τοῦ θεοῦ τοῦ ⸀ζῳογονοῦντος τὰ πάντα καὶ Χριστοῦ Ἰησοῦ τοῦ μαρτυρήσαντος ἐπὶ Ποντίου Πιλάτου τὴν καλὴν ὁμολογίαν,
-   = I charge | — | before | - | God | the [One] | giving life | to | all things | and | Christ | Jesus | the [One] | having testified | before | Pontius | Pilate | the | good | confession
+   = I charge | ~you | before | - | God | the [One] | giving life | to | all things | and | Christ | Jesus | the [One] | having testified | before | Pontius | Pilate | the | good | confession
 6.14 τηρῆσαί σε τὴν ἐντολὴν ἄσπιλον ἀνεπίλημπτον μέχρι τῆς ἐπιφανείας τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ,
    = to keep | you | the | commandment | without stain | above reproach | until | the | appearing | of the | Lord | of us | Jesus | Christ
 6.15 ἣν καιροῖς ἰδίοις δείξει ὁ μακάριος καὶ μόνος δυνάστης, ὁ βασιλεὺς τῶν βασιλευόντων καὶ κύριος τῶν κυριευόντων,

@@ -1,6 +1,6 @@
 # Matt: plain text
 
-Original text, without the markers of the matrix, with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
+Original text, without the markers of the matrix, with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0; a gloss marked ~ is the commonest gloss of the same lemma elsewhere, used where macula gives none). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
 
 1.1 Βίβλος γενέσεως Ἰησοῦ χριστοῦ υἱοῦ Δαυὶδ υἱοῦ Ἀβραάμ.
    = [The] book | of [the] genealogy | of Jesus | Christ | son | of David | son | of Abraham
@@ -101,7 +101,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 3.1 Ἐν δὲ ταῖς ἡμέραις ἐκείναις παραγίνεται Ἰωάννης ὁ βαπτιστὴς κηρύσσων ἐν τῇ ἐρήμῳ τῆς Ἰουδαίας
    = In | then | the | days | those | comes | John | the | Baptist | preaching | in | the | wilderness | - | of Judea
 3.2 ⸀καὶ λέγων· Μετανοεῖτε, ἤγγικεν γὰρ ἡ βασιλεία τῶν οὐρανῶν.
-   = — | saying | Repent | has drawn near | for | the | kingdom | of the | heavens
+   = ~and | saying | Repent | has drawn near | for | the | kingdom | of the | heavens
 3.3 οὗτος γάρ ἐστιν ὁ ῥηθεὶς ⸀διὰ Ἠσαΐου τοῦ προφήτου λέγοντος· Φωνὴ βοῶντος ἐν τῇ ἐρήμῳ· Ἑτοιμάσατε τὴν ὁδὸν κυρίου, εὐθείας ποιεῖτε τὰς τρίβους αὐτοῦ.
    = This | for | is | the [One] | having been spoken of | through | Isaiah | the | prophet | saying | [The] voice | of one crying | in | the | wilderness | Prepare | the | way | of [the] Lord | straight | make | the | paths | of Him
 3.4 αὐτὸς δὲ ὁ Ἰωάννης εἶχεν τὸ ἔνδυμα αὐτοῦ ἀπὸ τριχῶν καμήλου καὶ ζώνην δερματίνην περὶ τὴν ὀσφὺν αὐτοῦ, ἡ δὲ τροφὴ ⸂ἦν αὐτοῦ⸃ ἀκρίδες καὶ μέλι ἄγριον.
@@ -111,7 +111,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 3.6 καὶ ἐβαπτίζοντο ἐν τῷ Ἰορδάνῃ ⸀ποταμῷ ὑπ’ αὐτοῦ ἐξομολογούμενοι τὰς ἁμαρτίας αὐτῶν.
    = and | were being baptized | in | the | Jordan | River | by | him | confessing | the | sins | of them
 3.7 Ἰδὼν δὲ πολλοὺς τῶν Φαρισαίων καὶ Σαδδουκαίων ἐρχομένους ἐπὶ τὸ βάπτισμα ⸀αὐτοῦ εἶπεν αὐτοῖς· Γεννήματα ἐχιδνῶν, τίς ὑπέδειξεν ὑμῖν φυγεῖν ἀπὸ τῆς μελλούσης ὀργῆς;
-   = Having seen | now | many | of the | Pharisees | and | Sadducees | coming | to | the | baptism | — | he said | to them | Brood | of vipers | who | forewarned | you | to flee | from | the | coming | wrath
+   = Having seen | now | many | of the | Pharisees | and | Sadducees | coming | to | the | baptism | ~Him | he said | to them | Brood | of vipers | who | forewarned | you | to flee | from | the | coming | wrath
 3.8 ποιήσατε οὖν καρπὸν ἄξιον τῆς μετανοίας
    = Produce | therefore | fruit | worthy | - | of repentance
 3.9 καὶ μὴ δόξητε λέγειν ἐν ἑαυτοῖς· Πατέρα ἔχομεν τὸν Ἀβραάμ, λέγω γὰρ ὑμῖν ὅτι δύναται ὁ θεὸς ἐκ τῶν λίθων τούτων ἐγεῖραι τέκνα τῷ Ἀβραάμ.
@@ -125,9 +125,9 @@ Original text, without the markers of the matrix, with a word-for-word English l
 3.13 Τότε παραγίνεται ὁ Ἰησοῦς ἀπὸ τῆς Γαλιλαίας ἐπὶ τὸν Ἰορδάνην πρὸς τὸν Ἰωάννην τοῦ βαπτισθῆναι ὑπ’ αὐτοῦ.
    = Then | comes | - | Jesus | from | - | Galilee | to | the | Jordan | unto | - | John | - | to be baptized | by | him
 3.14 ὁ δὲ ⸀Ἰωάννης διεκώλυεν αὐτὸν λέγων· Ἐγὼ χρείαν ἔχω ὑπὸ σοῦ βαπτισθῆναι, καὶ σὺ ἔρχῃ πρός με;
-   = - | But | — | was hindering | Him | saying | I | need | have | by | You | to be baptized | and | You | come | to | me
+   = - | But | ~John | was hindering | Him | saying | I | need | have | by | You | to be baptized | and | You | come | to | me
 3.15 ἀποκριθεὶς δὲ ὁ Ἰησοῦς εἶπεν ⸂πρὸς αὐτόν⸃· Ἄφες ἄρτι, οὕτως γὰρ πρέπον ἐστὶν ἡμῖν πληρῶσαι πᾶσαν δικαιοσύνην. τότε ἀφίησιν αὐτόν.
-   = Answering | however | - | Jesus | said | — | — | Permit [it] | presently | thus | for | fitting | it is | to us | to fulfill | all | righteousness | Then | he permits | Him
+   = Answering | however | - | Jesus | said | ~to | ~Him | Permit [it] | presently | thus | for | fitting | it is | to us | to fulfill | all | righteousness | Then | he permits | Him
 3.16 ⸂βαπτισθεὶς δὲ⸃ ὁ Ἰησοῦς ⸂εὐθὺς ἀνέβη⸃ ἀπὸ τοῦ ὕδατος· καὶ ἰδοὺ ⸀ἠνεῴχθησαν οἱ οὐρανοί, καὶ εἶδεν ⸀πνεῦμα θεοῦ καταβαῖνον ὡσεὶ ⸀περιστερὰν ἐρχόμενον ἐπ’ αὐτόν·
    = Having been baptized | now | - | Jesus | immediately | went up | from | the | water | and | behold | were opened | the | heavens | and | he saw | Spirit | God | descending | as | a dove | alighting | upon | Him
 3.17 καὶ ἰδοὺ φωνὴ ἐκ τῶν οὐρανῶν λέγουσα· Οὗτός ἐστιν ὁ υἱός μου ὁ ἀγαπητός, ἐν ᾧ εὐδόκησα.
@@ -279,7 +279,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 5.48 Ἔσεσθε οὖν ὑμεῖς τέλειοι ⸀ὡς ὁ πατὴρ ὑμῶν ὁ ⸀οὐράνιος τέλειός ἐστιν.
    = Shall be | therefore | you | perfect | as | the | Father | of you | who [is] | Heavenly | perfect | is
 6.1 Προσέχετε ⸀δὲ τὴν ⸀δικαιοσύνην ὑμῶν μὴ ποιεῖν ἔμπροσθεν τῶν ἀνθρώπων πρὸς τὸ θεαθῆναι αὐτοῖς· εἰ δὲ μή γε, μισθὸν οὐκ ἔχετε παρὰ τῷ πατρὶ ὑμῶν τῷ ἐν τοῖς οὐρανοῖς.
-   = Beware | now | the | righteousness | of you | not | to do | before | - | men | in order | - | to be seen | by them | if | now | — | — | reward | not | have you | with | the | Father | of you | who [is] | in | the | heavens
+   = Beware | now | the | righteousness | of you | not | to do | before | - | men | in order | - | to be seen | by them | if | now | ~not | ~indeed | reward | not | have you | with | the | Father | of you | who [is] | in | the | heavens
 6.2 Ὅταν οὖν ποιῇς ἐλεημοσύνην, μὴ σαλπίσῃς ἔμπροσθέν σου, ὥσπερ οἱ ὑποκριταὶ ποιοῦσιν ἐν ταῖς συναγωγαῖς καὶ ἐν ταῖς ῥύμαις, ὅπως δοξασθῶσιν ὑπὸ τῶν ἀνθρώπων· ἀμὴν λέγω ὑμῖν, ἀπέχουσιν τὸν μισθὸν αὐτῶν.
    = When | therefore | you do | acts of charity | not | do sound a trumpet | before | you | as | the | hypocrites | do | in | the | synagogues | and | in | the | streets | so that | they may have glory | from | - | men | Truly | I say | to you | they have | the | reward | of them
 6.3 σοῦ δὲ ποιοῦντος ἐλεημοσύνην μὴ γνώτω ἡ ἀριστερά σου τί ποιεῖ ἡ δεξιά σου,
@@ -385,7 +385,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 7.19 πᾶν δένδρον μὴ ποιοῦν καρπὸν καλὸν ἐκκόπτεται καὶ εἰς πῦρ βάλλεται.
    = Every | tree | not | producing | fruit | good | is cut down | and | into | fire | is thrown
 7.20 ἄρα γε ἀπὸ τῶν καρπῶν αὐτῶν ἐπιγνώσεσθε αὐτούς.
-   = — | — | by | the | fruits | of them | you will know | them
+   = ~then | ~indeed | by | the | fruits | of them | you will know | them
 7.21 Οὐ πᾶς ὁ λέγων μοι· Κύριε κύριε εἰσελεύσεται εἰς τὴν βασιλείαν τῶν οὐρανῶν, ἀλλ’ ὁ ποιῶν τὸ θέλημα τοῦ πατρός μου τοῦ ἐν ⸀τοῖς οὐρανοῖς.
    = Not | everyone | - | saying | to Me | Lord | Lord | will enter | into | the | kingdom | of the | heavens | but | the [one] | doing | the | will | the | Father | of Me | who [is] | in | the | heavens
 7.22 πολλοὶ ἐροῦσίν μοι ἐν ἐκείνῃ τῇ ἡμέρᾳ· Κύριε κύριε, οὐ τῷ σῷ ὀνόματι ἐπροφητεύσαμεν, καὶ τῷ σῷ ὀνόματι δαιμόνια ἐξεβάλομεν, καὶ τῷ σῷ ὀνόματι δυνάμεις πολλὰς ἐποιήσαμεν;
@@ -417,9 +417,9 @@ Original text, without the markers of the matrix, with a word-for-word English l
 8.6 καὶ λέγων· Κύριε, ὁ παῖς μου βέβληται ἐν τῇ οἰκίᾳ παραλυτικός, δεινῶς βασανιζόμενος.
    = and | saying | Lord | the | servant | of me | is lying | in | the | house | paralyzed | grievously | tormented
 8.7 ⸀καὶ λέγει ⸀αὐτῷ· Ἐγὼ ἐλθὼν θεραπεύσω αὐτόν.
-   = — | He says | to him | I | having come | will heal | him
+   = ~and | He says | to him | I | having come | will heal | him
 8.8 ⸂καὶ ἀποκριθεὶς⸃ ὁ ἑκατόνταρχος ἔφη· Κύριε, οὐκ εἰμὶ ἱκανὸς ἵνα μου ὑπὸ τὴν στέγην εἰσέλθῃς· ἀλλὰ μόνον εἰπὲ λόγῳ, καὶ ἰαθήσεται ὁ παῖς μου·
-   = — | Answering | the | centurion | said | Lord | not | I am | worthy | that | of me | under | the | roof | You should come | but | only | speak | the word | and | will be healed | the | servant | of me
+   = ~and | Answering | the | centurion | said | Lord | not | I am | worthy | that | of me | under | the | roof | You should come | but | only | speak | the word | and | will be healed | the | servant | of me
 8.9 καὶ γὰρ ἐγὼ ἄνθρωπός εἰμι ὑπὸ ⸀ἐξουσίαν, ἔχων ὑπ’ ἐμαυτὸν στρατιώτας, καὶ λέγω τούτῳ· Πορεύθητι, καὶ πορεύεται, καὶ ἄλλῳ· Ἔρχου, καὶ ἔρχεται, καὶ τῷ δούλῳ μου· Ποίησον τοῦτο, καὶ ποιεῖ.
    = Also | for | I | a man | am | under | authority | having | under | me | soldiers | and | I say | to this [one] | Go | and | he goes | and | to another | Come | and | he comes | and | to | [the] servant | of me | Do | this | and | he does [it]
 8.10 ἀκούσας δὲ ὁ Ἰησοῦς ἐθαύμασεν καὶ εἶπεν τοῖς ἀκολουθοῦσιν· Ἀμὴν λέγω ὑμῖν, ⸂παρ’ οὐδενὶ τοσαύτην πίστιν ἐν τῷ Ἰσραὴλ⸃ εὗρον.
@@ -439,7 +439,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 8.17 ὅπως πληρωθῇ τὸ ῥηθὲν διὰ Ἠσαΐου τοῦ προφήτου λέγοντος· Αὐτὸς τὰς ἀσθενείας ἡμῶν ἔλαβεν καὶ τὰς νόσους ἐβάστασεν.
    = so that | it might be fulfilled | that | having been spoken | by | Isaiah | the | prophet | saying | Himself | the | infirmities | of us | He took | and | our | diseases | bore
 8.18 Ἰδὼν δὲ ὁ Ἰησοῦς ⸂πολλοὺς ὄχλους⸃ περὶ αὐτὸν ἐκέλευσεν ἀπελθεῖν εἰς τὸ πέραν.
-   = Having seen | now | - | Jesus | — | — | around | Him | He commanded | to depart | to | the | other side
+   = Having seen | now | - | Jesus | ~many | ~crowd | around | Him | He commanded | to depart | to | the | other side
 8.19 καὶ προσελθὼν εἷς γραμματεὺς εἶπεν αὐτῷ· Διδάσκαλε, ἀκολουθήσω σοι ὅπου ἐὰν ἀπέρχῃ.
    = And | having come to [him] | one | scribe | said | to Him | Teacher | I will follow | You | wherever | if | You might go
 8.20 καὶ λέγει αὐτῷ ὁ Ἰησοῦς· Αἱ ἀλώπεκες φωλεοὺς ἔχουσιν καὶ τὰ πετεινὰ τοῦ οὐρανοῦ κατασκηνώσεις, ὁ δὲ υἱὸς τοῦ ἀνθρώπου οὐκ ἔχει ποῦ τὴν κεφαλὴν κλίνῃ.
@@ -483,7 +483,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 9.5 τί γάρ ἐστιν εὐκοπώτερον, εἰπεῖν· ⸀Ἀφίενταί σου αἱ ἁμαρτίαι, ἢ εἰπεῖν· ⸀Ἔγειρε καὶ περιπάτει;
    = Which | for | is | easier | to say | Are forgiven | of you | the | sins | or | to say | Arise | and | walk
 9.6 ἵνα δὲ εἰδῆτε ὅτι ἐξουσίαν ἔχει ὁ υἱὸς τοῦ ἀνθρώπου ἐπὶ τῆς γῆς ἀφιέναι ἁμαρτίας— τότε λέγει τῷ παραλυτικῷ· ⸀Ἐγερθεὶς ἆρόν σου τὴν κλίνην καὶ ὕπαγε εἰς τὸν οἶκόν σου.
-   = So that | however | you may know | that | authority | has | the | Son | - | of Man | on | the | earth | to forgive | sins | Then | He says | to the | paralytic | — | take up | your | - | mat | and | go | to | the | house | of you
+   = So that | however | you may know | that | authority | has | the | Son | - | of Man | on | the | earth | to forgive | sins | Then | He says | to the | paralytic | ~are raised | take up | your | - | mat | and | go | to | the | house | of you
 9.7 καὶ ἐγερθεὶς ἀπῆλθεν εἰς τὸν οἶκον αὐτοῦ.
    = And | having arisen | he went away | to | the | house | of him
 9.8 ἰδόντες δὲ οἱ ὄχλοι ⸀ἐφοβήθησαν καὶ ἐδόξασαν τὸν θεὸν τὸν δόντα ἐξουσίαν τοιαύτην τοῖς ἀνθρώποις.
@@ -499,15 +499,15 @@ Original text, without the markers of the matrix, with a word-for-word English l
 9.13 πορευθέντες δὲ μάθετε τί ἐστιν· Ἔλεος θέλω καὶ οὐ θυσίαν· οὐ γὰρ ἦλθον καλέσαι δικαίους ἀλλὰ ⸀ἁμαρτωλούς.
    = Having gone | however | learn | what | is | Mercy | I desire | and | not | sacrifice | Not | for | I came | to call | [the] righteous | but | sinners
 9.14 Τότε προσέρχονται αὐτῷ οἱ μαθηταὶ Ἰωάννου λέγοντες· Διὰ τί ἡμεῖς καὶ οἱ Φαρισαῖοι νηστεύομεν ⸀πολλά, οἱ δὲ μαθηταί σου οὐ νηστεύουσιν;
-   = Then | come | to Him | the | disciples | of John | saying | Because of | why | we | and | the | Pharisees | do fast | — | the | however | disciples | of You | not | fast
+   = Then | come | to Him | the | disciples | of John | saying | Because of | why | we | and | the | Pharisees | do fast | ~many | the | however | disciples | of You | not | fast
 9.15 καὶ εἶπεν αὐτοῖς ὁ Ἰησοῦς· Μὴ δύνανται οἱ υἱοὶ τοῦ νυμφῶνος πενθεῖν ἐφ’ ὅσον μετ’ αὐτῶν ἐστιν ὁ νυμφίος; ἐλεύσονται δὲ ἡμέραι ὅταν ἀπαρθῇ ἀπ’ αὐτῶν ὁ νυμφίος, καὶ τότε νηστεύσουσιν.
    = And | said | to them | - | Jesus | Not | can | the | sons | of the | bridechamber | mourn | as | long as | with | them | is | the | bridegroom | Will come | however | days | when | shall have been taken away | from | them | the | bridegroom | and | then | they will fast
 9.16 οὐδεὶς δὲ ἐπιβάλλει ἐπίβλημα ῥάκους ἀγνάφου ἐπὶ ἱματίῳ παλαιῷ· αἴρει γὰρ τὸ πλήρωμα αὐτοῦ ἀπὸ τοῦ ἱματίου, καὶ χεῖρον σχίσμα γίνεται.
    = No one | however | puts | a patch | of cloth | unshrunk | on | clothing | old | tears away | for | the | patch | of it | from | the | garment | and | a worse | tear | emerges
 9.17 οὐδὲ βάλλουσιν οἶνον νέον εἰς ἀσκοὺς παλαιούς· εἰ δὲ μή γε, ῥήγνυνται οἱ ἀσκοί, καὶ ὁ οἶνος ἐκχεῖται καὶ οἱ ἀσκοὶ ⸀ἀπόλλυνται· ἀλλὰ βάλλουσιν οἶνον νέον εἰς ἀσκοὺς καινούς, καὶ ἀμφότεροι συντηροῦνται.
-   = Nor | pour they | wine | new | into | wineskins | old | if | now | — | — | are burst | the | wineskins | and | the | wine | is poured out | and | the | wineskins | are destroyed | But | they pour | wine | new | into | wineskins | new | and | both | are preserved
+   = Nor | pour they | wine | new | into | wineskins | old | if | now | ~not | ~indeed | are burst | the | wineskins | and | the | wine | is poured out | and | the | wineskins | are destroyed | But | they pour | wine | new | into | wineskins | new | and | both | are preserved
 9.18 Ταῦτα αὐτοῦ λαλοῦντος αὐτοῖς ἰδοὺ ἄρχων εἷς ⸀ἐλθὼν προσεκύνει αὐτῷ λέγων ὅτι Ἡ θυγάτηρ μου ἄρτι ἐτελεύτησεν· ἀλλὰ ἐλθὼν ἐπίθες τὴν χεῖρά σου ἐπ’ αὐτήν, καὶ ζήσεται.
-   = These things | of Him | speaking | to them | behold | a ruler | certain | — | was kneeling down | to Him | saying | - | The | daughter | of Me | presently | has died | but | having come | lay | the | hand | of You | upon | her | and | she will live
+   = These things | of Him | speaking | to them | behold | a ruler | certain | ~having come | was kneeling down | to Him | saying | - | The | daughter | of Me | presently | has died | but | having come | lay | the | hand | of You | upon | her | and | she will live
 9.19 καὶ ἐγερθεὶς ὁ Ἰησοῦς ⸀ἠκολούθει αὐτῷ καὶ οἱ μαθηταὶ αὐτοῦ.
    = And | having arisen | - | Jesus | followed | him | also | the | disciples | of Him
 9.20 Καὶ ἰδοὺ γυνὴ αἱμορροοῦσα δώδεκα ἔτη προσελθοῦσα ὄπισθεν ἥψατο τοῦ κρασπέδου τοῦ ἱματίου αὐτοῦ·
@@ -525,7 +525,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 9.26 καὶ ἐξῆλθεν ἡ φήμη αὕτη εἰς ὅλην τὴν γῆν ἐκείνην.
    = And | went out | the | report | this | into | all | the | land | that
 9.27 Καὶ παράγοντι ἐκεῖθεν τῷ Ἰησοῦ ἠκολούθησαν ⸀αὐτῷ δύο τυφλοὶ κράζοντες καὶ λέγοντες· Ἐλέησον ἡμᾶς, ⸀υἱὲ Δαυίδ.
-   = And | passing on | from there | - | Jesus | followed | — | two | blind [men] | crying out | and | saying | Have mercy on | us | — | of David
+   = And | passing on | from there | - | Jesus | followed | ~Him | two | blind [men] | crying out | and | saying | Have mercy on | us | ~Son | of David
 9.28 ἐλθόντι δὲ εἰς τὴν οἰκίαν προσῆλθον αὐτῷ οἱ τυφλοί, καὶ λέγει αὐτοῖς ὁ Ἰησοῦς· Πιστεύετε ὅτι δύναμαι τοῦτο ποιῆσαι; λέγουσιν αὐτῷ· Ναί, κύριε.
    = Having come | now | into | the | house | came | to Him | the | blind [men] | and | says | to them | - | Jesus | Believe you | that | I am able | this | to do | They say | to him | Yes | Lord
 9.29 τότε ἥψατο τῶν ὀφθαλμῶν αὐτῶν λέγων· Κατὰ τὴν πίστιν ὑμῶν γενηθήτω ὑμῖν.
@@ -535,7 +535,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 9.31 οἱ δὲ ἐξελθόντες διεφήμισαν αὐτὸν ἐν ὅλῃ τῇ γῇ ἐκείνῃ.
    = - | But | having gone out | they make known | Him | in | all | the | land | that
 9.32 Αὐτῶν δὲ ἐξερχομένων ἰδοὺ προσήνεγκαν αὐτῷ ⸀ἄνθρωπον κωφὸν δαιμονιζόμενον·
-   = [As] they | now | were going out | behold | they brought | to Him | — | mute | possessed by a demon
+   = [As] they | now | were going out | behold | they brought | to Him | ~man | mute | possessed by a demon
 9.33 καὶ ἐκβληθέντος τοῦ δαιμονίου ἐλάλησεν ὁ κωφός. καὶ ἐθαύμασαν οἱ ὄχλοι λέγοντες· Οὐδέποτε ἐφάνη οὕτως ἐν τῷ Ἰσραήλ.
    = And | having been cast out | the | demon | spoke | the | mute [man] | And | marveled | the | crowds | saying | Never | was it seen | thus | in | - | Israel
 9.34 οἱ δὲ Φαρισαῖοι ἔλεγον· Ἐν τῷ ἄρχοντι τῶν δαιμονίων ἐκβάλλει τὰ δαιμόνια.
@@ -593,7 +593,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 10.22 καὶ ἔσεσθε μισούμενοι ὑπὸ πάντων διὰ τὸ ὄνομά μου· ὁ δὲ ὑπομείνας εἰς τέλος οὗτος σωθήσεται.
    = And | you will be | hated | by | all | on account of | the | name | of Me | the [one] | however | having endured | to | [the] end | he | will be saved
 10.23 ὅταν δὲ διώκωσιν ὑμᾶς ἐν τῇ πόλει ταύτῃ, φεύγετε εἰς τὴν ⸀ἑτέραν· ἀμὴν γὰρ λέγω ὑμῖν, οὐ μὴ τελέσητε τὰς πόλεις ⸀τοῦ Ἰσραὴλ ἕως ⸀ἂν ἔλθῃ ὁ υἱὸς τοῦ ἀνθρώπου.
-   = Whenever | then | they persecute | you | in | the | city | one | flee | to | the | next | Truly | for | I say | to you | no | not | shall you have completed | the | cities | of | Israel | until | — | be come | the | Son | of | Man
+   = Whenever | then | they persecute | you | in | the | city | one | flee | to | the | next | Truly | for | I say | to you | no | not | shall you have completed | the | cities | of | Israel | until | ~- | be come | the | Son | of | Man
 10.24 Οὐκ ἔστιν μαθητὴς ὑπὲρ τὸν διδάσκαλον οὐδὲ δοῦλος ὑπὲρ τὸν κύριον αὐτοῦ.
    = Not | is | a disciple | above | the | teacher | nor | a servant | above | the | master | of him
 10.25 ἀρκετὸν τῷ μαθητῇ ἵνα γένηται ὡς ὁ διδάσκαλος αὐτοῦ, καὶ ὁ δοῦλος ὡς ὁ κύριος αὐτοῦ. εἰ τὸν οἰκοδεσπότην Βεελζεβοὺλ ⸀ἐπεκάλεσαν, πόσῳ μᾶλλον τοὺς οἰκιακοὺς αὐτοῦ.
@@ -631,7 +631,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 10.41 ὁ δεχόμενος προφήτην εἰς ὄνομα προφήτου μισθὸν προφήτου λήμψεται, καὶ ὁ δεχόμενος δίκαιον εἰς ὄνομα δικαίου μισθὸν δικαίου λήμψεται.
    = The [one] | receiving | a prophet | in [the] | name | of a prophet | [the] reward | of a prophet | will receive | and | the [one] | receiving | a righteous [man] | in [the] | name | of a righteous [man] | the reward | of a righteous [man] | will receive
 10.42 καὶ ὃς ⸀ἂν ποτίσῃ ἕνα τῶν μικρῶν τούτων ποτήριον ψυχροῦ μόνον εἰς ὄνομα μαθητοῦ, ἀμὴν λέγω ὑμῖν, οὐ μὴ ἀπολέσῃ τὸν μισθὸν αὐτοῦ.
-   = And | whoever | — | shall give to drink | one | the | little ones | of these | a cup | of cold [water] | only | in [the] | name | of a disciple | truly | I say | to you | no | not | shall he lose | the | reward | of him
+   = And | whoever | ~- | shall give to drink | one | the | little ones | of these | a cup | of cold [water] | only | in [the] | name | of a disciple | truly | I say | to you | no | not | shall he lose | the | reward | of him
 11.1 Καὶ ἐγένετο ὅτε ἐτέλεσεν ὁ Ἰησοῦς διατάσσων τοῖς δώδεκα μαθηταῖς αὐτοῦ, μετέβη ἐκεῖθεν τοῦ διδάσκειν καὶ κηρύσσειν ἐν ταῖς πόλεσιν αὐτῶν.
    = And | it came to pass | when | had finished | - | Jesus | commanding | the | twelve | disciples | of Him | He departed | from there | - | to teach | and | to preach | in | the | cities | of them
 11.2 Ὁ δὲ Ἰωάννης ἀκούσας ἐν τῷ δεσμωτηρίῳ τὰ ἔργα τοῦ χριστοῦ πέμψας ⸀διὰ τῶν μαθητῶν αὐτοῦ
@@ -647,7 +647,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 11.7 Τούτων δὲ πορευομένων ἤρξατο ὁ Ἰησοῦς λέγειν τοῖς ὄχλοις περὶ Ἰωάννου· Τί ἐξήλθατε εἰς τὴν ἔρημον θεάσασθαι; κάλαμον ὑπὸ ἀνέμου σαλευόμενον;
    = As these | now | were going away | began | - | Jesus | to speak | to the | crowds | concerning | John | What | went you out | into | the | wilderness | to see | A reed | by [the] | wind | shaken
 11.8 ἀλλὰ τί ἐξήλθατε ἰδεῖν; ἄνθρωπον ἐν ⸀μαλακοῖς ἠμφιεσμένον; ἰδοὺ οἱ τὰ μαλακὰ φοροῦντες ἐν τοῖς οἴκοις τῶν ⸀βασιλέων ⸀εἰσίν.
-   = But | what | did you go out | to see | A man | in | delicate [clothing] | having been dressed | Behold | those | - | delicate [clothing] | wearing | in | the | houses | - | of kings | —
+   = But | what | did you go out | to see | A man | in | delicate [clothing] | having been dressed | Behold | those | - | delicate [clothing] | wearing | in | the | houses | - | of kings | ~is
 11.9 ἀλλὰ τί ἐξήλθατε⸂; προφήτην ἰδεῖν⸃; ναί, λέγω ὑμῖν, καὶ περισσότερον προφήτου.
    = But | what | did you go out | a prophet | to see | Yes | I say | to you | and [one] | more excellent | than a prophet
 11.10 ⸀οὗτός ἐστιν περὶ οὗ γέγραπται· Ἰδοὺ ἐγὼ ἀποστέλλω τὸν ἄγγελόν μου πρὸ προσώπου σου, ὃς κατασκευάσει τὴν ὁδόν σου ἔμπροσθέν σου.
@@ -711,7 +711,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 12.9 Καὶ μεταβὰς ἐκεῖθεν ἦλθεν εἰς τὴν συναγωγὴν αὐτῶν·
    = And | having departed | from there | He went | into | the | synagogue | of them
 12.10 καὶ ἰδοὺ ⸀ἄνθρωπος χεῖρα ἔχων ξηράν. καὶ ἐπηρώτησαν αὐτὸν λέγοντες· Εἰ ἔξεστι τοῖς σάββασιν ⸀θεραπεύειν; ἵνα κατηγορήσωσιν αὐτοῦ.
-   = And | behold | a man | a hand | having | withered | And | they asked | Him | saying | Is | it lawful | on the | Sabbaths | — | so that | they might accuse | Him
+   = And | behold | a man | a hand | having | withered | And | they asked | Him | saying | Is | it lawful | on the | Sabbaths | ~He healed | so that | they might accuse | Him
 12.11 ὁ δὲ εἶπεν αὐτοῖς· Τίς ⸀ἔσται ἐξ ὑμῶν ἄνθρωπος ὃς ἕξει πρόβατον ἕν, καὶ ἐὰν ἐμπέσῃ τοῦτο τοῖς σάββασιν εἰς βόθυνον, οὐχὶ κρατήσει αὐτὸ καὶ ἐγερεῖ;
    = - | And | He said | to them | What | will there be | among | you | man | who | will have | sheep | one | and | if | falls | it | on the | Sabbaths | into | a pit | not | will he take hold of | it | and | will raise [it] up
 12.12 πόσῳ οὖν διαφέρει ἄνθρωπος προβάτου. ὥστε ἔξεστιν τοῖς σάββασιν καλῶς ποιεῖν.
@@ -727,7 +727,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 12.17 ⸀ἵνα πληρωθῇ τὸ ῥηθὲν διὰ Ἠσαΐου τοῦ προφήτου λέγοντος·
    = so that | might be fulfilled | that | having been spoken | by | Isaiah | the | prophet | saying
 12.18 Ἰδοὺ ὁ παῖς μου ὃν ᾑρέτισα, ὁ ἀγαπητός μου ⸂εἰς ὃν⸃ εὐδόκησεν ἡ ψυχή μου· θήσω τὸ πνεῦμά μου ἐπ’ αὐτόν, καὶ κρίσιν τοῖς ἔθνεσιν ἀπαγγελεῖ.
-   = Behold | the | servant | of Me | whom | I have chosen | the | beloved | of Me | — | whom | has found delight | the | soul | of Me | I will put | the | Spirit | of Me | upon | Him | and | justice | to the | Gentiles | He will proclaim
+   = Behold | the | servant | of Me | whom | I have chosen | the | beloved | of Me | ~into | whom | has found delight | the | soul | of Me | I will put | the | Spirit | of Me | upon | Him | and | justice | to the | Gentiles | He will proclaim
 12.19 οὐκ ἐρίσει οὐδὲ κραυγάσει, οὐδὲ ἀκούσει τις ἐν ταῖς πλατείαις τὴν φωνὴν αὐτοῦ.
    = Not | will He quarrel | nor | will he cry out | nor | will hear | anyone | in | the | streets | the | voice | of Him
 12.20 κάλαμον συντετριμμένον οὐ κατεάξει καὶ λίνον τυφόμενον οὐ σβέσει, ἕως ἂν ἐκβάλῃ εἰς νῖκος τὴν κρίσιν.
@@ -783,7 +783,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 12.45 τότε πορεύεται καὶ παραλαμβάνει μεθ’ ἑαυτοῦ ἑπτὰ ἕτερα πνεύματα πονηρότερα ἑαυτοῦ, καὶ εἰσελθόντα κατοικεῖ ἐκεῖ· καὶ γίνεται τὰ ἔσχατα τοῦ ἀνθρώπου ἐκείνου χείρονα τῶν πρώτων. οὕτως ἔσται καὶ τῇ γενεᾷ ταύτῃ τῇ πονηρᾷ.
    = Then | it goes | and | takes | with | itself | seven | other | spirits | more evil | than itself | and | having entered in | they dwell | there | and | becomes | the | last | of the | man | that | worse | than the | first | So | it will be | also | unto | generation | this | the | evil
 12.46 Ἔτι ⸀δὲ αὐτοῦ λαλοῦντος τοῖς ὄχλοις ἰδοὺ ἡ μήτηρ καὶ οἱ ἀδελφοὶ αὐτοῦ εἱστήκεισαν ἔξω ζητοῦντες αὐτῷ λαλῆσαι.
-   = While | — | He | was speaking | to the | crowds | behold | the | mother | and | the | brothers | of Him | were standing | outside | seeking | to Him | to speak
+   = While | ~now | He | was speaking | to the | crowds | behold | the | mother | and | the | brothers | of Him | were standing | outside | seeking | to Him | to speak
 12.47 ⸂εἶπεν δέ τις αὐτῷ· Ἰδοὺ ἡ μήτηρ σου καὶ οἱ ἀδελφοί σου ἔξω ἑστήκασιν, ζητοῦντές σοι λαλῆσαι.⸃
    = Said | now | someone | to Him | Behold | the | mother | of You | and | the | brothers | of you | outside | are standing | seeking | to You | to speak
 12.48 ὁ δὲ ἀποκριθεὶς εἶπεν τῷ ⸀λέγοντι αὐτῷ· Τίς ἐστιν ἡ μήτηρ μου, καὶ τίνες εἰσὶν οἱ ἀδελφοί μου;
@@ -805,7 +805,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 13.6 ἡλίου δὲ ἀνατείλαντος ἐκαυματίσθη καὶ διὰ τὸ μὴ ἔχειν ῥίζαν ἐξηράνθη.
    = [the] sun | now | having risen | they were scorched | and | through | the | not | having | root | were dried up
 13.7 ἄλλα δὲ ἔπεσεν ἐπὶ τὰς ἀκάνθας, καὶ ἀνέβησαν αἱ ἄκανθαι καὶ ⸀ἔπνιξαν αὐτά.
-   = Other | now | fell | upon | the | thorns | and | grew up | the | thorns | and | — | them
+   = Other | now | fell | upon | the | thorns | and | grew up | the | thorns | and | ~he was throttling [him] | them
 13.8 ἄλλα δὲ ἔπεσεν ἐπὶ τὴν γῆν τὴν καλὴν καὶ ἐδίδου καρπόν, ὃ μὲν ἑκατὸν ὃ δὲ ἑξήκοντα ὃ δὲ τριάκοντα.
    = Other | now | fell | upon | the | soil | - | good | and | were yielding | fruit | some | indeed | a hundredfold | some | now | sixty | some | now | thirty
 13.9 ὁ ἔχων ⸀ὦτα ἀκουέτω.
@@ -813,7 +813,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 13.10 Καὶ προσελθόντες οἱ μαθηταὶ εἶπαν αὐτῷ· Διὰ τί ἐν παραβολαῖς λαλεῖς αὐτοῖς;
    = And | having come to [Him] | the | disciples | said | to Him | Because of | why | in | parables | speak You | to them
 13.11 ὁ δὲ ἀποκριθεὶς εἶπεν ⸀αὐτοῖς· Ὅτι ὑμῖν δέδοται γνῶναι τὰ μυστήρια τῆς βασιλείας τῶν οὐρανῶν, ἐκείνοις δὲ οὐ δέδοται.
-   = - | And | answering | He said | — | Because | to you | it has been granted | to know | the | mysteries | of the | kingdom | of the | heavens | to them | however | not | it has been granted
+   = - | And | answering | He said | ~Him | Because | to you | it has been granted | to know | the | mysteries | of the | kingdom | of the | heavens | to them | however | not | it has been granted
 13.12 ὅστις γὰρ ἔχει, δοθήσεται αὐτῷ καὶ περισσευθήσεται· ὅστις δὲ οὐκ ἔχει, καὶ ὃ ἔχει ἀρθήσεται ἀπ’ αὐτοῦ.
    = Whoever | for | has | will be given | to him | and | he will be in abundance | whoever | now | not | has | even | what | he has | will be taken away | from | him
 13.13 διὰ τοῦτο ἐν παραβολαῖς αὐτοῖς λαλῶ, ὅτι βλέποντες οὐ βλέπουσιν καὶ ἀκούοντες οὐκ ἀκούουσιν οὐδὲ συνίουσιν·
@@ -835,7 +835,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 13.21 οὐκ ἔχει δὲ ῥίζαν ἐν ἑαυτῷ ἀλλὰ πρόσκαιρός ἐστιν, γενομένης δὲ θλίψεως ἢ διωγμοῦ διὰ τὸν λόγον εὐθὺς σκανδαλίζεται.
    = no | he has | now | root | in | himself | but | temporary | is | having come | however | tribulation | or | persecution | on account of | the | word | immediately | he falls away
 13.22 ὁ δὲ εἰς τὰς ἀκάνθας σπαρείς, οὗτός ἐστιν ὁ τὸν λόγον ἀκούων, καὶ ἡ μέριμνα τοῦ αἰῶνος ⸀τούτου καὶ ἡ ἀπάτη τοῦ πλούτου συμπνίγει τὸν λόγον, καὶ ἄκαρπος γίνεται.
-   = That which | now | among | the | thorns | having been sown | this | is | the [one] | the | word | hearing | and | the | care | - | present age | — | and | the | deceit | - | of riches | choke | the | word | and | unfruitful | it becomes
+   = That which | now | among | the | thorns | having been sown | this | is | the [one] | the | word | hearing | and | the | care | - | present age | ~this | and | the | deceit | - | of riches | choke | the | word | and | unfruitful | it becomes
 13.23 ὁ δὲ ἐπὶ τὴν ⸂καλὴν γῆν⸃ σπαρείς, οὗτός ἐστιν ὁ τὸν λόγον ἀκούων καὶ ⸀συνιείς, ὃς δὴ καρποφορεῖ καὶ ποιεῖ ὃ μὲν ἑκατὸν ὃ δὲ ἑξήκοντα ὃ δὲ τριάκοντα.
    = That | however | on | the | good | soil | having been sown | this | is | the [one] | the | word | hearing | and | understanding | who | indeed | brings forth fruit | and | produces | some | indeed | a hundredfold | some | now | sixty | some | now | thirty
 13.24 Ἄλλην παραβολὴν παρέθηκεν αὐτοῖς λέγων· Ὡμοιώθη ἡ βασιλεία τῶν οὐρανῶν ἀνθρώπῳ ⸀σπείραντι καλὸν σπέρμα ἐν τῷ ἀγρῷ αὐτοῦ.
@@ -851,7 +851,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 13.29 ὁ δέ ⸀φησιν· Οὔ, μήποτε συλλέγοντες τὰ ζιζάνια ἐκριζώσητε ἅμα αὐτοῖς τὸν σῖτον·
    = - | And | he said | No | — | gathering | the | weeds | you would uproot | with | them | the | wheat
 13.30 ἄφετε συναυξάνεσθαι ἀμφότερα ⸀μέχρι τοῦ θερισμοῦ· καὶ ἐν καιρῷ τοῦ θερισμοῦ ἐρῶ τοῖς θερισταῖς· Συλλέξατε πρῶτον τὰ ζιζάνια καὶ δήσατε αὐτὰ εἰς δέσμας πρὸς τὸ κατακαῦσαι αὐτά, τὸν δὲ σῖτον ⸀συναγάγετε εἰς τὴν ἀποθήκην μου.
-   = Allow | to grow together | both | — | the | harvest | and | in | the time | of the | harvest | I will say | to the | harvesters | Gather | first | the | weeds | and | bind | them | into | bundles | in order | - | to burn | them | - | and | the wheat | gather together | into | the | barn | of me
+   = Allow | to grow together | both | ~until | the | harvest | and | in | the time | of the | harvest | I will say | to the | harvesters | Gather | first | the | weeds | and | bind | them | into | bundles | in order | - | to burn | them | - | and | the wheat | gather together | into | the | barn | of me
 13.31 Ἄλλην παραβολὴν παρέθηκεν αὐτοῖς λέγων· Ὁμοία ἐστὶν ἡ βασιλεία τῶν οὐρανῶν κόκκῳ σινάπεως, ὃν λαβὼν ἄνθρωπος ἔσπειρεν ἐν τῷ ἀγρῷ αὐτοῦ·
    = Another | parable | put He before | them | saying | Like | is | the | kingdom | of the | heavens | to a grain | of mustard | which | having taken | a man | sowed | in | the | field | of him
 13.32 ὃ μικρότερον μέν ἐστιν πάντων τῶν σπερμάτων, ὅταν δὲ αὐξηθῇ μεῖζον τῶν λαχάνων ἐστὶν καὶ γίνεται δένδρον, ὥστε ἐλθεῖν τὰ πετεινὰ τοῦ οὐρανοῦ καὶ κατασκηνοῦν ἐν τοῖς κλάδοις αὐτοῦ.
@@ -871,7 +871,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 13.39 ὁ δὲ ἐχθρὸς ὁ σπείρας αὐτά ἐστιν ὁ διάβολος· ὁ δὲ θερισμὸς συντέλεια ⸀αἰῶνός ἐστιν, οἱ δὲ θερισταὶ ἄγγελοί εἰσιν.
    = - | and | the enemy | - | having sown | them | is | the | devil | - | and | the harvest | [the] consummation | of the age | is | - | and | the harvesters | angels | are
 13.40 ὥσπερ οὖν συλλέγεται τὰ ζιζάνια καὶ πυρὶ ⸀καίεται, οὕτως ἔσται ἐν τῇ συντελείᾳ τοῦ ⸀αἰῶνος·
-   = As | therefore | is gathered | the | weeds | and | in fire | — | thus | it will be | in | the | consummation | of the | age
+   = As | therefore | is gathered | the | weeds | and | in fire | ~burning | thus | it will be | in | the | consummation | of the | age
 13.41 ἀποστελεῖ ὁ υἱὸς τοῦ ἀνθρώπου τοὺς ἀγγέλους αὐτοῦ, καὶ συλλέξουσιν ἐκ τῆς βασιλείας αὐτοῦ πάντα τὰ σκάνδαλα καὶ τοὺς ποιοῦντας τὴν ἀνομίαν,
    = Will send forth | the | Son | - | of Man | the | angels | of Him | and | they will gather | out of | the | kingdom | of Him | all | the | causes of sin | and | those | practicing | - | lawlessness
 13.42 καὶ βαλοῦσιν αὐτοὺς εἰς τὴν κάμινον τοῦ πυρός· ἐκεῖ ἔσται ὁ κλαυθμὸς καὶ ὁ βρυγμὸς τῶν ὀδόντων.
@@ -879,9 +879,9 @@ Original text, without the markers of the matrix, with a word-for-word English l
 13.43 Τότε οἱ δίκαιοι ἐκλάμψουσιν ὡς ὁ ἥλιος ἐν τῇ βασιλείᾳ τοῦ πατρὸς αὐτῶν. ὁ ἔχων ⸀ὦτα ἀκουέτω.
    = Then | the | righteous | will shine forth | as | the | sun | in | the | kingdom | of the | Father | of them | The [one] | having | ears | let him hear
 13.44 ⸀Ὁμοία ἐστὶν ἡ βασιλεία τῶν οὐρανῶν θησαυρῷ κεκρυμμένῳ ἐν τῷ ἀγρῷ, ὃν εὑρὼν ἄνθρωπος ἔκρυψεν, καὶ ἀπὸ τῆς χαρᾶς αὐτοῦ ὑπάγει καὶ ⸂πωλεῖ πάντα ὅσα ἔχει⸃ καὶ ἀγοράζει τὸν ἀγρὸν ἐκεῖνον.
-   = Like | is | the | kingdom | of the | heavens | treasure | having been hidden | in | the | field | which | having found | a man | hid | and | for | the | joy | of it | goes | and | he sells | — | that | he has | and | buys | the | field | that
+   = Like | is | the | kingdom | of the | heavens | treasure | having been hidden | in | the | field | which | having found | a man | hid | and | for | the | joy | of it | goes | and | he sells | ~all | that | he has | and | buys | the | field | that
 13.45 Πάλιν ὁμοία ἐστὶν ἡ βασιλεία τῶν οὐρανῶν ⸀ἀνθρώπῳ ἐμπόρῳ ζητοῦντι καλοὺς μαργαρίτας·
-   = Again | like | is | the | kingdom | of the | heavens | — | a merchant | seeking | fine | pearls
+   = Again | like | is | the | kingdom | of the | heavens | ~man | a merchant | seeking | fine | pearls
 13.46 ⸂εὑρὼν δὲ⸃ ἕνα πολύτιμον μαργαρίτην ἀπελθὼν πέπρακεν πάντα ὅσα εἶχεν καὶ ἠγόρασεν αὐτόν.
    = having found | now | one | very precious | pearl | having gone away | he has sold | all things | as many as | he had | and | bought | it
 13.47 Πάλιν ὁμοία ἐστὶν ἡ βασιλεία τῶν οὐρανῶν σαγήνῃ βληθείσῃ εἰς τὴν θάλασσαν καὶ ἐκ παντὸς γένους συναγαγούσῃ·
@@ -913,7 +913,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 14.2 καὶ εἶπεν τοῖς παισὶν αὐτοῦ· Οὗτός ἐστιν Ἰωάννης ὁ βαπτιστής· αὐτὸς ἠγέρθη ἀπὸ τῶν νεκρῶν, καὶ διὰ τοῦτο αἱ δυνάμεις ἐνεργοῦσιν ἐν αὐτῷ.
    = and | he said | to | [the] servants | of him | This | is | John | the | Baptist | he | is risen | from | the | dead | and | because of | this | the | miraculous powers | are working | in | him
 14.3 Ὁ γὰρ Ἡρῴδης κρατήσας τὸν Ἰωάννην ἔδησεν ⸀αὐτὸν καὶ ⸂ἐν φυλακῇ ἀπέθετο⸃ διὰ Ἡρῳδιάδα τὴν γυναῖκα Φιλίππου τοῦ ἀδελφοῦ αὐτοῦ,
-   = - | For | Herod | having seized | - | John | he bound | — | and | in | prison | put [him] | on account of | Herodias | the | wife | of Philip | the | brother | of him
+   = - | For | Herod | having seized | - | John | he bound | ~Him | and | in | prison | put [him] | on account of | Herodias | the | wife | of Philip | the | brother | of him
 14.4 ἔλεγεν γὰρ ⸂αὐτῷ ὁ Ἰωάννης⸃· Οὐκ ἔξεστίν σοι ἔχειν αὐτήν·
    = Had been saying | for | to him | - | John | Not | it is lawful | for you | to have | her
 14.5 καὶ θέλων αὐτὸν ἀποκτεῖναι ἐφοβήθη τὸν ὄχλον, ὅτι ὡς προφήτην αὐτὸν εἶχον.
@@ -927,7 +927,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 14.9 καὶ ⸂λυπηθεὶς ὁ βασιλεὺς διὰ⸃ τοὺς ὅρκους καὶ τοὺς συνανακειμένους ἐκέλευσεν δοθῆναι,
    = And | having been grieved | the | king | on account of | the | oaths | and | those | reclining with [him] | he commanded [it] | to be given
 14.10 καὶ πέμψας ἀπεκεφάλισεν ⸀τὸν Ἰωάννην ἐν τῇ φυλακῇ·
-   = And | he having sent | beheaded | — | John | in | the | prison
+   = And | he having sent | beheaded | ~the | John | in | the | prison
 14.11 καὶ ἠνέχθη ἡ κεφαλὴ αὐτοῦ ἐπὶ πίνακι καὶ ἐδόθη τῷ κορασίῳ, καὶ ἤνεγκεν τῇ μητρὶ αὐτῆς.
    = And | was brought | the | head | of him | on | a platter | and | was given | to the | girl | and | she brought [it] | to | [the] mother | of her
 14.12 καὶ προσελθόντες οἱ μαθηταὶ αὐτοῦ ἦραν τὸ ⸀πτῶμα καὶ ἔθαψαν ⸀αὐτόν, καὶ ἐλθόντες ἀπήγγειλαν τῷ Ἰησοῦ.
@@ -967,7 +967,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 14.29 ὁ δὲ εἶπεν· Ἐλθέ. καὶ καταβὰς ἀπὸ τοῦ ⸀πλοίου Πέτρος περιεπάτησεν ἐπὶ τὰ ὕδατα ⸂καὶ ἦλθεν⸃ πρὸς τὸν Ἰησοῦν.
    = - | And | He said | Come | And | having descended | from | the | boat | Peter | walked | upon | the | water | and | came | to | - | Jesus
 14.30 βλέπων δὲ τὸν ἄνεμον ⸀ἰσχυρὸν ἐφοβήθη, καὶ ἀρξάμενος καταποντίζεσθαι ἔκραξεν λέγων· Κύριε, σῶσόν με.
-   = Seeing | now | the | wind | — | he was afraid | and | having begun | to sink | he cried out | saying | Lord | save | me
+   = Seeing | now | the | wind | ~strong | he was afraid | and | having begun | to sink | he cried out | saying | Lord | save | me
 14.31 εὐθέως δὲ ὁ Ἰησοῦς ἐκτείνας τὴν χεῖρα ἐπελάβετο αὐτοῦ καὶ λέγει αὐτῷ· Ὀλιγόπιστε, εἰς τί ἐδίστασας;
    = Immediately | now | - | Jesus | having stretched out | the | hand | took hold | of him | and | says | to him | [You] of little faith | of | why | did you doubt
 14.32 καὶ ⸀ἀναβάντων αὐτῶν εἰς τὸ πλοῖον ἐκόπασεν ὁ ἄνεμος.
@@ -983,7 +983,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 15.1 Τότε προσέρχονται τῷ ⸀Ἰησοῦ ἀπὸ Ἱεροσολύμων ⸂Φαρισαῖοι καὶ γραμματεῖς⸃ λέγοντες
    = Then | come | - | to Jesus | from | Jerusalem | Pharisees | and | scribes | saying
 15.2 Διὰ τί οἱ μαθηταί σου παραβαίνουσιν τὴν παράδοσιν τῶν πρεσβυτέρων; οὐ γὰρ νίπτονται τὰς χεῖρας ⸀αὐτῶν ὅταν ἄρτον ἐσθίωσιν.
-   = Because of | why | the | disciples | of You | break | the | tradition | of the | elders | Not | for | they wash | the | hands | — | when | bread | they shall eat
+   = Because of | why | the | disciples | of You | break | the | tradition | of the | elders | Not | for | they wash | the | hands | ~Him | when | bread | they shall eat
 15.3 ὁ δὲ ἀποκριθεὶς εἶπεν αὐτοῖς· Διὰ τί καὶ ὑμεῖς παραβαίνετε τὴν ἐντολὴν τοῦ θεοῦ διὰ τὴν παράδοσιν ὑμῶν;
    = - | And | answering | He said | to them | Because of | why | also | you | break | the | commandment | - | of God | on account of | the | tradition | of you
 15.4 ὁ γὰρ θεὸς ⸀εἶπεν· Τίμα τὸν πατέρα καὶ τὴν μητέρα, καί· Ὁ κακολογῶν πατέρα ἢ μητέρα θανάτῳ τελευτάτω·
@@ -1009,7 +1009,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 15.14 ἄφετε αὐτούς· ⸂τυφλοί εἰσιν ὁδηγοὶ τυφλῶν⸃· τυφλὸς δὲ τυφλὸν ἐὰν ὁδηγῇ, ἀμφότεροι εἰς βόθυνον πεσοῦνται.
    = Leave | them | Blind | they are | guides | of the blind | Blind | now | blind | if | they lead | both | into | a pit | will fall
 15.15 Ἀποκριθεὶς δὲ ὁ Πέτρος εἶπεν αὐτῷ· Φράσον ἡμῖν τὴν παραβολὴν ⸀ταύτην.
-   = Answering | then | - | Peter | said | to Him | Explain | to us | the | parable | —
+   = Answering | then | - | Peter | said | to Him | Explain | to us | the | parable | ~this
 15.16 ὁ ⸀δὲ εἶπεν· Ἀκμὴν καὶ ὑμεῖς ἀσύνετοί ἐστε;
    = - | And | He said | Still | also | you | without understanding | are
 15.17 ⸀οὐ νοεῖτε ὅτι πᾶν τὸ εἰσπορευόμενον εἰς τὸ στόμα εἰς τὴν κοιλίαν χωρεῖ καὶ εἰς ἀφεδρῶνα ἐκβάλλεται;
@@ -1073,7 +1073,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 16.7 οἱ δὲ διελογίζοντο ἐν ἑαυτοῖς λέγοντες ὅτι Ἄρτους οὐκ ἐλάβομεν.
    = - | And | they were reasoning | among | themselves | saying | Because | bread | not | we took
 16.8 γνοὺς δὲ ὁ Ἰησοῦς ⸀εἶπεν· Τί διαλογίζεσθε ἐν ἑαυτοῖς, ὀλιγόπιστοι, ὅτι ἄρτους οὐκ ⸀ἐλάβετε;
-   = Having known [this] | however | - | Jesus | said | Why | reason you | among | yourselves | O [you] of little faith | because | bread | not | —
+   = Having known [this] | however | - | Jesus | said | Why | reason you | among | yourselves | O [you] of little faith | because | bread | not | ~having taken
 16.9 οὔπω νοεῖτε, οὐδὲ μνημονεύετε τοὺς πέντε ἄρτους τῶν πεντακισχιλίων καὶ πόσους κοφίνους ἐλάβετε;
    = Not yet | do you understand | nor | remember | the | five | loaves | for the | five thousand | and | how many | hand-baskets | you gathered
 16.10 οὐδὲ τοὺς ἑπτὰ ἄρτους τῶν τετρακισχιλίων καὶ πόσας σπυρίδας ἐλάβετε;
@@ -1097,9 +1097,9 @@ Original text, without the markers of the matrix, with a word-for-word English l
 16.19 ⸀δώσω σοι τὰς ⸀κλεῖδας τῆς βασιλείας τῶν οὐρανῶν, καὶ ὃ ⸀ἐὰν δήσῃς ἐπὶ τῆς γῆς ἔσται δεδεμένον ἐν τοῖς οὐρανοῖς, καὶ ὃ ⸁ἐὰν λύσῃς ἐπὶ τῆς γῆς ἔσται λελυμένον ἐν τοῖς οὐρανοῖς.
    = I will give | to you | the | keys | of the | kingdom | of the | heavens | and | whatever | if | you might bind | on | the | earth | will be | bound | in | the | heavens | and | whatever | if | you might loose | on | the | earth | will be | loosed | in | the | heavens
 16.20 τότε ⸀διεστείλατο τοῖς ⸀μαθηταῖς ἵνα μηδενὶ εἴπωσιν ὅτι αὐτός ⸀ἐστιν ὁ χριστός.
-   = Then | — | the | disciples | that | to no one | they should say | that | He | is | the | Christ
+   = Then | ~He instructed | the | disciples | that | to no one | they should say | that | He | is | the | Christ
 16.21 Ἀπὸ τότε ἤρξατο ⸂ὁ Ἰησοῦς⸃ δεικνύειν τοῖς μαθηταῖς αὐτοῦ ὅτι δεῖ αὐτὸν ⸂εἰς Ἱεροσόλυμα ἀπελθεῖν⸃ καὶ πολλὰ παθεῖν ἀπὸ τῶν πρεσβυτέρων καὶ ἀρχιερέων καὶ γραμματέων καὶ ἀποκτανθῆναι καὶ τῇ τρίτῃ ἡμέρᾳ ἐγερθῆναι.
-   = From | that time | began | — | Jesus | to show | to the | disciples | of Him | that | it is necessary for | Him | to | Jerusalem | to go away | and | many things | to suffer | from | the | elders | and | chief priests | and | scribes | and | to be killed | and | on the | third | day | to be raised
+   = From | that time | began | ~the | Jesus | to show | to the | disciples | of Him | that | it is necessary for | Him | to | Jerusalem | to go away | and | many things | to suffer | from | the | elders | and | chief priests | and | scribes | and | to be killed | and | on the | third | day | to be raised
 16.22 καὶ προσλαβόμενος αὐτὸν ὁ Πέτρος ἤρξατο ἐπιτιμᾶν αὐτῷ λέγων· Ἵλεώς σοι, κύριε· οὐ μὴ ἔσται σοι τοῦτο.
    = And | having taken aside | Him | - | Peter | began | to rebuke | Him | saying | Far be it | from You | Lord | never | not | will be | to You | this
 16.23 ὁ δὲ στραφεὶς εἶπεν τῷ Πέτρῳ· Ὕπαγε ὀπίσω μου, Σατανᾶ· σκάνδαλον ⸂εἶ ἐμοῦ⸃, ὅτι οὐ φρονεῖς τὰ τοῦ θεοῦ ἀλλὰ τὰ τῶν ἀνθρώπων.
@@ -1121,7 +1121,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 17.3 καὶ ἰδοὺ ⸀ὤφθη αὐτοῖς Μωϋσῆς καὶ Ἠλίας ⸂συλλαλοῦντες μετ’ αὐτοῦ⸃.
    = And | behold | appeared | to them | Moses | and | Elijah | talking | with | Him
 17.4 ἀποκριθεὶς δὲ ὁ Πέτρος εἶπεν τῷ Ἰησοῦ· Κύριε, καλόν ἐστιν ἡμᾶς ὧδε εἶναι· εἰ θέλεις, ⸀ποιήσω ὧδε τρεῖς σκηνάς, σοὶ μίαν καὶ Μωϋσεῖ μίαν καὶ ⸂Ἠλίᾳ μίαν⸃.
-   = Answering | now | - | Peter | said | - | to Jesus | Lord | good | it is | for us | here | to be | If | You wish | I will make | here | three | tabernacles | for You | one | and | for Moses | one | and | — | one
+   = Answering | now | - | Peter | said | - | to Jesus | Lord | good | it is | for us | here | to be | If | You wish | I will make | here | three | tabernacles | for You | one | and | for Moses | one | and | ~Elijah | one
 17.5 ἔτι αὐτοῦ λαλοῦντος ἰδοὺ νεφέλη φωτεινὴ ἐπεσκίασεν αὐτούς, καὶ ἰδοὺ φωνὴ ἐκ τῆς νεφέλης λέγουσα· Οὗτός ἐστιν ὁ υἱός μου ὁ ἀγαπητός, ἐν ᾧ εὐδόκησα· ⸂ἀκούετε αὐτοῦ⸃.
    = While yet | he | was speaking | behold | a cloud | bright | overshadowed | them | and | behold | a voice | out of | the | cloud | saying | This | is | the | Son | of Me | the | beloved | in | whom | I am well pleased | Listen | to Him
 17.6 καὶ ἀκούσαντες οἱ μαθηταὶ ἔπεσαν ἐπὶ πρόσωπον αὐτῶν καὶ ἐφοβήθησαν σφόδρα.
@@ -1143,7 +1143,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 17.14 Καὶ ⸀ἐλθόντων πρὸς τὸν ὄχλον προσῆλθεν αὐτῷ ἄνθρωπος γονυπετῶν αὐτὸν
    = And | they having come | to | the | crowd | came | to Him | a man | kneeling down to | Him
 17.15 καὶ λέγων· Κύριε, ἐλέησόν μου τὸν υἱόν, ὅτι σεληνιάζεται καὶ κακῶς ⸀πάσχει, πολλάκις γὰρ πίπτει εἰς τὸ πῦρ καὶ πολλάκις εἰς τὸ ὕδωρ.
-   = and | saying | Lord | have mercy on | my | - | son | for | he is epileptic | and | miserably | — | often | for | he falls | into | the | fire | and | often | into | the | water
+   = and | saying | Lord | have mercy on | my | - | son | for | he is epileptic | and | miserably | ~to suffer | often | for | he falls | into | the | fire | and | often | into | the | water
 17.16 καὶ προσήνεγκα αὐτὸν τοῖς μαθηταῖς σου, καὶ οὐκ ἠδυνήθησαν αὐτὸν θεραπεῦσαι.
    = And | I brought | him | to the | disciples | of You | and | not | they were able | him | to heal
 17.17 ἀποκριθεὶς δὲ ὁ Ἰησοῦς εἶπεν· Ὦ γενεὰ ἄπιστος καὶ διεστραμμένη, ἕως πότε ⸂μεθ’ ὑμῶν ἔσομαι⸃; ἕως πότε ἀνέξομαι ὑμῶν; φέρετέ μοι αὐτὸν ὧδε.
@@ -1159,11 +1159,11 @@ Original text, without the markers of the matrix, with a word-for-word English l
 17.23 καὶ ἀποκτενοῦσιν αὐτόν, καὶ τῇ τρίτῃ ἡμέρᾳ ἐγερθήσεται. καὶ ἐλυπήθησαν σφόδρα.
    = and | they will kill | Him | and | on the | third | day | He will be raised up | And | they were grieved | deeply
 17.24 Ἐλθόντων δὲ αὐτῶν εἰς Καφαρναοὺμ προσῆλθον οἱ τὰ δίδραχμα λαμβάνοντες τῷ Πέτρῳ καὶ εἶπαν· Ὁ διδάσκαλος ὑμῶν οὐ τελεῖ τὰ δίδραχμα;
-   = Having come | now | they | to | Capernaum | came | those | the | didrachmas | collecting | - | to Peter | and | said | The | Teacher | of you | not | does he pay | — | didrachmas
+   = Having come | now | they | to | Capernaum | came | those | the | didrachmas | collecting | - | to Peter | and | said | The | Teacher | of you | not | does he pay | ~the | didrachmas
 17.25 λέγει· Ναί. καὶ ⸀ἐλθόντα εἰς τὴν οἰκίαν προέφθασεν αὐτὸν ὁ Ἰησοῦς λέγων· Τί σοι δοκεῖ, Σίμων; οἱ βασιλεῖς τῆς γῆς ἀπὸ τίνων λαμβάνουσιν τέλη ἢ κῆνσον; ἀπὸ τῶν υἱῶν αὐτῶν ἢ ἀπὸ τῶν ἀλλοτρίων;
    = He says | Yes | And | he having entered | into | the | house | anticipated | him | - | Jesus | saying | What | you | do think | Simon | The | kings | of the | earth | from | whom | do they receive | custom | or | tribute | From | the | sons | of them | or | from | - | strangers
 17.26 ⸂εἰπόντος δέ⸃· Ἀπὸ τῶν ἀλλοτρίων, ἔφη αὐτῷ ὁ Ἰησοῦς· Ἄρα γε ἐλεύθεροί εἰσιν οἱ υἱοί.
-   = He having said | now | From | the | strangers | said | to him | - | Jesus | — | — | free | are | the | sons
+   = He having said | now | From | the | strangers | said | to him | - | Jesus | ~then | ~indeed | free | are | the | sons
 17.27 ἵνα δὲ μὴ σκανδαλίσωμεν αὐτούς, πορευθεὶς ⸀εἰς θάλασσαν βάλε ἄγκιστρον καὶ τὸν ⸀ἀναβάντα πρῶτον ἰχθὺν ἆρον, καὶ ἀνοίξας τὸ στόμα αὐτοῦ εὑρήσεις στατῆρα· ἐκεῖνον λαβὼν δὸς αὐτοῖς ἀντὶ ἐμοῦ καὶ σοῦ.
    = That | however | not | we might offend | them | having gone | to | sea | cast | a hook | and | the | having come up | first | fish | take | and | having opened | the | mouth | of it | you will find | a four-drachma coin | That | having taken | give | to them | for | Me | and | yourself
 18.1 Ἐν ἐκείνῃ τῇ ὥρᾳ προσῆλθον οἱ μαθηταὶ τῷ Ἰησοῦ λέγοντες· Τίς ἄρα μείζων ἐστὶν ἐν τῇ βασιλείᾳ τῶν οὐρανῶν;
@@ -1177,7 +1177,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 18.5 καὶ ὃς ⸀ἐὰν δέξηται ⸂ἓν παιδίον τοιοῦτο⸃ ἐπὶ τῷ ὀνόματί μου, ἐμὲ δέχεται.
    = And | whoever | if | shall receive | one | little child | such | in | the | name | of Me | Me | receives
 18.6 Ὃς δ’ ἂν σκανδαλίσῃ ἕνα τῶν μικρῶν τούτων τῶν πιστευόντων εἰς ἐμέ, συμφέρει αὐτῷ ἵνα κρεμασθῇ μύλος ὀνικὸς ⸀εἰς τὸν τράχηλον αὐτοῦ καὶ καταποντισθῇ ἐν τῷ πελάγει τῆς θαλάσσης.
-   = Whoever | then | - | shall cause to stumble | one | of the | little ones | of these | - | believing | in | Me | it is better | for him | that | should be hung | a millstone | heavy | — | the | neck | of him | and | he be sunk | in | the | depth | of the | sea
+   = Whoever | then | - | shall cause to stumble | one | of the | little ones | of these | - | believing | in | Me | it is better | for him | that | should be hung | a millstone | heavy | ~into | the | neck | of him | and | he be sunk | in | the | depth | of the | sea
 18.7 οὐαὶ τῷ κόσμῳ ἀπὸ τῶν σκανδάλων· ἀνάγκη ⸀γὰρ ἐλθεῖν τὰ σκάνδαλα, πλὴν οὐαὶ τῷ ⸀ἀνθρώπῳ δι’ οὗ τὸ σκάνδαλον ἔρχεται.
    = Woe | to the | world | because of | the | causes of sin | Necessary [are] | for | to come | the | stumbling blocks | but | woe | to the | man | by | whom | the | offense | comes
 18.8 Εἰ δὲ ἡ χείρ σου ἢ ὁ πούς σου σκανδαλίζει σε, ἔκκοψον ⸀αὐτὸν καὶ βάλε ἀπὸ σοῦ· καλόν σοί ἐστιν εἰσελθεῖν εἰς τὴν ζωὴν ⸂κυλλὸν ἢ χωλόν⸃, ἢ δύο χεῖρας ἢ δύο πόδας ἔχοντα βληθῆναι εἰς τὸ πῦρ τὸ αἰώνιον.
@@ -1193,7 +1193,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 18.14 οὕτως οὐκ ἔστιν θέλημα ⸀ἔμπροσθεν τοῦ πατρὸς ⸀ὑμῶν τοῦ ἐν οὐρανοῖς ἵνα ἀπόληται ⸀ἓν τῶν μικρῶν τούτων.
    = Thus | not | it is | [the] will | of | the | Father | of you | who [is] | in | [the] heavens | that | should perish | one | of the | little ones | of these
 18.15 Ἐὰν δὲ ἁμαρτήσῃ ⸂εἰς σὲ⸃ ὁ ἀδελφός σου, ⸀ὕπαγε ἔλεγξον αὐτὸν μεταξὺ σοῦ καὶ αὐτοῦ μόνου. ἐάν σου ἀκούσῃ, ἐκέρδησας τὸν ἀδελφόν σου·
-   = If | now | sins | — | — | the | brother | of you | go | reprove | him | between | you | and | him | alone | If | you | he will hear | you have gained | the | brother | of you
+   = If | now | sins | ~into | ~you | the | brother | of you | go | reprove | him | between | you | and | him | alone | If | you | he will hear | you have gained | the | brother | of you
 18.16 ἐὰν δὲ μὴ ἀκούσῃ, παράλαβε μετὰ σοῦ ἔτι ἕνα ἢ δύο, ἵνα ἐπὶ στόματος δύο μαρτύρων ἢ τριῶν σταθῇ πᾶν ῥῆμα·
    = If | however | not | he will hear | take | with | you | more | one | or | two | that | upon | [the] testimony | of two | witnesses | or | of three | may be strengthened | every | word
 18.17 ἐὰν δὲ παρακούσῃ αὐτῶν, εἰπὸν τῇ ἐκκλησίᾳ· ἐὰν δὲ καὶ τῆς ἐκκλησίας παρακούσῃ, ἔστω σοι ὥσπερ ὁ ἐθνικὸς καὶ ὁ τελώνης.
@@ -1211,7 +1211,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 18.23 Διὰ τοῦτο ὡμοιώθη ἡ βασιλεία τῶν οὐρανῶν ἀνθρώπῳ βασιλεῖ ὃς ἠθέλησεν συνᾶραι λόγον μετὰ τῶν δούλων αὐτοῦ·
    = Because of | this | has become like | the | kingdom | of the | heavens | to a man | a king | who | desired | to settle | accounts | with | the | servants | of him
 18.24 ἀρξαμένου δὲ αὐτοῦ συναίρειν ⸀προσηνέχθη ⸂αὐτῷ εἷς⸃ ὀφειλέτης μυρίων ταλάντων.
-   = Having begun | then | he | to settle | — | to him | one | a debtor | of ten thousand | talents
+   = Having begun | then | he | to settle | ~they brought | to him | one | a debtor | of ten thousand | talents
 18.25 μὴ ἔχοντος δὲ αὐτοῦ ἀποδοῦναι ἐκέλευσεν αὐτὸν ὁ ⸀κύριος πραθῆναι καὶ τὴν ⸀γυναῖκα καὶ τὰ τέκνα καὶ πάντα ὅσα ⸀ἔχει καὶ ἀποδοθῆναι.
    = Nothing | having | now | he | to pay | commanded | him | the | master | to be sold | and | the | wife | and | the | children | and | all | as many as | he had | and | payment to be made
 18.26 πεσὼν οὖν ὁ δοῦλος προσεκύνει αὐτῷ λέγων· ⸀Μακροθύμησον ἐπ’ ⸀ἐμοί, καὶ πάντα ⸂ἀποδώσω σοι⸃.
@@ -1223,7 +1223,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 18.29 πεσὼν οὖν ὁ σύνδουλος ⸀αὐτοῦ παρεκάλει αὐτὸν λέγων· Μακροθύμησον ἐπ’ ⸀ἐμοί, καὶ ἀποδώσω σοι.
    = Having fallen down | therefore | the | fellow servant | of him | was begging | him | saying | Have patience | with | me | and | I will pay | you
 18.30 ὁ δὲ οὐκ ἤθελεν, ἀλλὰ ἀπελθὼν ἔβαλεν αὐτὸν εἰς φυλακὴν ἕως ⸀οὗ ἀποδῷ τὸ ὀφειλόμενον.
-   = - | But | not | he was willing | rather | having gone | he cast | him | into | prison | until | — | he should pay | that which | was owing
+   = - | But | not | he was willing | rather | having gone | he cast | him | into | prison | until | ~which | he should pay | that which | was owing
 18.31 ἰδόντες ⸀οὖν οἱ σύνδουλοι αὐτοῦ τὰ γενόμενα ἐλυπήθησαν σφόδρα, καὶ ἐλθόντες διεσάφησαν τῷ κυρίῳ ἑαυτῶν πάντα τὰ γενόμενα.
    = Having seen | therefore | the | fellow servants | of him | the things | having taken place | they were grieved | deeply | and | having gone | narrated | to | master | of themselves | all | that | having taken place
 18.32 τότε προσκαλεσάμενος αὐτὸν ὁ κύριος αὐτοῦ λέγει αὐτῷ· Δοῦλε πονηρέ, πᾶσαν τὴν ὀφειλὴν ἐκείνην ἀφῆκά σοι, ἐπεὶ παρεκάλεσάς με·
@@ -1239,7 +1239,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 19.2 καὶ ἠκολούθησαν αὐτῷ ὄχλοι πολλοί, καὶ ἐθεράπευσεν αὐτοὺς ἐκεῖ.
    = And | followed | Him | crowds | great | and | He healed | them | there
 19.3 Καὶ προσῆλθον ⸀αὐτῷ Φαρισαῖοι πειράζοντες αὐτὸν καὶ ⸀λέγοντες· Εἰ ἔξεστιν ⸀ἀνθρώπῳ ἀπολῦσαι τὴν γυναῖκα αὐτοῦ κατὰ πᾶσαν αἰτίαν;
-   = And | came | to Him | Pharisees | testing | Him | and | saying | If | is it lawful | — | to divorce | the | a wife | to him | for | every | cause
+   = And | came | to Him | Pharisees | testing | Him | and | saying | If | is it lawful | ~man | to divorce | the | a wife | to him | for | every | cause
 19.4 ὁ δὲ ἀποκριθεὶς ⸀εἶπεν· Οὐκ ἀνέγνωτε ὅτι ὁ ⸀κτίσας ἀπ’ ἀρχῆς ἄρσεν καὶ θῆλυ ἐποίησεν αὐτοὺς
    = Which | now | answering | He said | Not | have you read | that | the [One] | having created | from [the] | beginning | male | and | female | made | them
 19.5 καὶ εἶπεν· ⸀Ἕνεκα τούτου καταλείψει ἄνθρωπος τὸν πατέρα καὶ τὴν μητέρα καὶ ⸀κολληθήσεται τῇ γυναικὶ αὐτοῦ, καὶ ἔσονται οἱ δύο εἰς σάρκα μίαν;
@@ -1247,11 +1247,11 @@ Original text, without the markers of the matrix, with a word-for-word English l
 19.6 ὥστε οὐκέτι εἰσὶν δύο ἀλλὰ σὰρξ μία. ὃ οὖν ὁ θεὸς συνέζευξεν ἄνθρωπος μὴ χωριζέτω.
    = so that | no longer | are they | two | but | flesh | one | What | therefore | - | God | united together | man | not | let separate
 19.7 λέγουσιν αὐτῷ· Τί οὖν Μωϋσῆς ἐνετείλατο δοῦναι βιβλίον ἀποστασίου καὶ ἀπολῦσαι ⸀αὐτήν;
-   = They say | to Him | Why | then | Moses | did command | to give | a roll | of divorce | and | to send away | —
+   = They say | to Him | Why | then | Moses | did command | to give | a roll | of divorce | and | to send away | ~them
 19.8 λέγει αὐτοῖς ὅτι Μωϋσῆς πρὸς τὴν σκληροκαρδίαν ὑμῶν ἐπέτρεψεν ὑμῖν ἀπολῦσαι τὰς γυναῖκας ὑμῶν, ἀπ’ ἀρχῆς δὲ οὐ γέγονεν οὕτως.
    = He says | to them | - | Moses | in view of | the | hardness of heart | of you | allowed | you | to divorce | the | wives | of you | from [the] | beginning | however | not | was [it] | this way
 19.9 λέγω δὲ ὑμῖν ⸀ὅτι ὃς ἂν ἀπολύσῃ τὴν γυναῖκα αὐτοῦ μὴ ἐπὶ πορνείᾳ καὶ γαμήσῃ ἄλλην μοιχᾶται ⸂καὶ ὁ ἀπολελυμένην γαμήσας μοιχᾶται⸃.
-   = I say | now | to you | that | whoever | - | shall divorce | - | wife | of him | except | for | sexual immorality | and | shall marry | another | commits adultery | — | — | — | — | —
+   = I say | now | to you | that | whoever | - | shall divorce | - | wife | of him | except | for | sexual immorality | and | shall marry | another | commits adultery | ~and | ~the | ~Dismiss | ~to marry | ~commits adultery
 19.10 Λέγουσιν αὐτῷ οἱ ⸀μαθηταί· Εἰ οὕτως ἐστὶν ἡ αἰτία τοῦ ἀνθρώπου μετὰ τῆς γυναικός, οὐ συμφέρει γαμῆσαι.
    = Say | to Him | the | disciples | If | this | is | the | case | of the | man | with | the | wife | not | it is better | to marry
 19.11 ὁ δὲ εἶπεν αὐτοῖς· Οὐ πάντες χωροῦσι τὸν λόγον ⸀τοῦτον ἀλλ’ οἷς δέδοται.
@@ -1267,9 +1267,9 @@ Original text, without the markers of the matrix, with a word-for-word English l
 19.16 Καὶ ἰδοὺ εἷς προσελθὼν ⸂αὐτῷ εἶπεν⸃· ⸀Διδάσκαλε, τί ἀγαθὸν ποιήσω ἵνα ⸀σχῶ ζωὴν αἰώνιον;
    = And | behold | one | having come | to Him | said | Teacher | what | good [thing] | shall I do | that | I might have | life | eternal
 19.17 ὁ δὲ εἶπεν αὐτῷ· Τί με ⸂ἐρωτᾷς περὶ τοῦ ἀγαθοῦ; εἷς ἐστιν ὁ ἀγαθός⸃· εἰ δὲ θέλεις ⸂εἰς τὴν ζωὴν εἰσελθεῖν⸃, ⸀τήρησον τὰς ἐντολάς.
-   = - | And | He said | to him | Why | Me | ask you | about | what is | good | Only One | is | - | good | If | however | you desire | into | - | life | to enter | — | the | commandments
+   = - | And | He said | to him | Why | Me | ask you | about | what is | good | Only One | is | - | good | If | however | you desire | into | - | life | to enter | ~keeping | the | commandments
 19.18 λέγει αὐτῷ· Ποίας; ὁ δὲ Ἰησοῦς ⸀εἶπεν· Τὸ Οὐ φονεύσεις, Οὐ μοιχεύσεις, Οὐ κλέψεις, Οὐ ψευδομαρτυρήσεις,
-   = He says | to him | Which | - | And | Jesus | — | - | Not | shall you murder | not | shall you commit adultery | not | shall you steal | not | shall you bear false witness
+   = He says | to him | Which | - | And | Jesus | ~saying | - | Not | shall you murder | not | shall you commit adultery | not | shall you steal | not | shall you bear false witness
 19.19 Τίμα τὸν πατέρα καὶ τὴν μητέρα, καὶ Ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν.
    = you shall honor | the | father | and | the | mother | and | you shall love | - | neighbor | of you | as | yourself
 19.20 λέγει αὐτῷ ὁ νεανίσκος· ⸂Πάντα ταῦτα⸃ ⸀ἐφύλαξα· τί ἔτι ὑστερῶ;
@@ -1289,9 +1289,9 @@ Original text, without the markers of the matrix, with a word-for-word English l
 19.27 Τότε ἀποκριθεὶς ὁ Πέτρος εἶπεν αὐτῷ· Ἰδοὺ ἡμεῖς ἀφήκαμεν πάντα καὶ ἠκολουθήσαμέν σοι· τί ἄρα ἔσται ἡμῖν;
    = Then | answering | - | Peter | said | to Him | Behold | we | left | all things | and | followed | You | what | then | will be | to us
 19.28 ὁ δὲ Ἰησοῦς εἶπεν αὐτοῖς· Ἀμὴν λέγω ὑμῖν ὅτι ὑμεῖς οἱ ἀκολουθήσαντές μοι ἐν τῇ παλιγγενεσίᾳ, ὅταν καθίσῃ ὁ υἱὸς τοῦ ἀνθρώπου ἐπὶ θρόνου δόξης αὐτοῦ, ⸀καθήσεσθε καὶ ⸀ὑμεῖς ἐπὶ δώδεκα θρόνους κρίνοντες τὰς δώδεκα φυλὰς τοῦ Ἰσραήλ.
-   = - | And | Jesus | said | to them | Truly | I say | to you | that | you | - | having followed | Me | in | the | regeneration | when | shall sit down | the | Son | - | of Man | upon | [the] throne | of glory | of Him | will sit | also | — | on | twelve | thrones | judging | the | twelve | tribes | - | of Israel
+   = - | And | Jesus | said | to them | Truly | I say | to you | that | you | - | having followed | Me | in | the | regeneration | when | shall sit down | the | Son | - | of Man | upon | [the] throne | of glory | of Him | will sit | also | ~you | on | twelve | thrones | judging | the | twelve | tribes | - | of Israel
 19.29 καὶ πᾶς ⸀ὅστις ἀφῆκεν ⸂οἰκίας ἢ⸃ ἀδελφοὺς ἢ ἀδελφὰς ἢ πατέρα ἢ μητέρα ἢ ⸂γυναῖκα ἢ⸃ τέκνα ἢ ⸀ἀγροὺς ἕνεκεν τοῦ ⸂ὀνόματός μου⸃, ⸀ἑκατονταπλασίονα λήμψεται καὶ ζωὴν αἰώνιον κληρονομήσει.
-   = And | everyone | who | has left | houses | or | brothers | or | sisters | or | father | or | mother | or | — | — | children | or | lands | for the sake of | - | name | My | — | will receive | and | life | eternal | will inherit
+   = And | everyone | who | has left | houses | or | brothers | or | sisters | or | father | or | mother | or | ~wife | ~or | children | or | lands | for the sake of | - | name | My | ~a hundredfold | will receive | and | life | eternal | will inherit
 19.30 πολλοὶ δὲ ἔσονται πρῶτοι ἔσχατοι καὶ ἔσχατοι πρῶτοι.
    = Many | however | will be | first | last | and | last | first
 20.1 Ὁμοία γάρ ἐστιν ἡ βασιλεία τῶν οὐρανῶν ἀνθρώπῳ οἰκοδεσπότῃ ὅστις ἐξῆλθεν ἅμα πρωῒ μισθώσασθαι ἐργάτας εἰς τὸν ἀμπελῶνα αὐτοῦ.
@@ -1309,9 +1309,9 @@ Original text, without the markers of the matrix, with a word-for-word English l
 20.7 λέγουσιν αὐτῷ· Ὅτι οὐδεὶς ἡμᾶς ἐμισθώσατο. λέγει αὐτοῖς· Ὑπάγετε καὶ ὑμεῖς εἰς τὸν ⸀ἀμπελῶνα.
    = They say | to him | Because | no one | us | has hired | He says | to them | Go | also | You | into | the | vineyard
 20.8 ὀψίας δὲ γενομένης λέγει ὁ κύριος τοῦ ἀμπελῶνος τῷ ἐπιτρόπῳ αὐτοῦ· Κάλεσον τοὺς ἐργάτας καὶ ἀπόδος ⸀αὐτοῖς τὸν μισθὸν ἀρξάμενος ἀπὸ τῶν ἐσχάτων ἕως τῶν πρώτων.
-   = Evening | then | having arrived | says | the | master | of the | vineyard | to | foreman | of him | Call | the | workmen | and | pay | — | the | wages | having begun | from | the | last | unto | the | first
+   = Evening | then | having arrived | says | the | master | of the | vineyard | to | foreman | of him | Call | the | workmen | and | pay | ~Him | the | wages | having begun | from | the | last | unto | the | first
 20.9 ⸂καὶ ἐλθόντες⸃ οἱ περὶ τὴν ἑνδεκάτην ὥραν ἔλαβον ἀνὰ δηνάριον.
-   = — | having come | those [hired] | about | the | eleventh | hour | they received | each | a denarius
+   = ~and | having come | those [hired] | about | the | eleventh | hour | they received | each | a denarius
 20.10 ⸂καὶ ἐλθόντες⸃ οἱ πρῶτοι ἐνόμισαν ὅτι ⸀πλεῖον λήμψονται· καὶ ἔλαβον ⸂τὸ ἀνὰ δηνάριον καὶ αὐτοί⸃.
    = And | having come | the | first | they thought | that | more | they will receive | but | they received | those | each | a denarius | also | themselves
 20.11 λαβόντες δὲ ἐγόγγυζον κατὰ τοῦ οἰκοδεσπότου
@@ -1327,15 +1327,15 @@ Original text, without the markers of the matrix, with a word-for-word English l
 20.16 οὕτως ἔσονται οἱ ἔσχατοι πρῶτοι καὶ οἱ πρῶτοι ⸀ἔσχατοι.
    = Thus | will be | the | last | first | and | the | first | last
 20.17 ⸂Καὶ ἀναβαίνων ὁ⸃ Ἰησοῦς εἰς Ἱεροσόλυμα παρέλαβεν τοὺς δώδεκα ⸀μαθητὰς κατ’ ἰδίαν, ⸂καὶ ἐν τῇ ὁδῷ⸃ εἶπεν αὐτοῖς·
-   = — | — | — | Jesus | to | Jerusalem | He took | the | twelve | — | aside | themselves | and | on | the | way | He said | to them
+   = ~and | ~went up | ~the | Jesus | to | Jerusalem | He took | the | twelve | ~disciples | aside | themselves | and | on | the | way | He said | to them
 20.18 Ἰδοὺ ἀναβαίνομεν εἰς Ἱεροσόλυμα, καὶ ὁ υἱὸς τοῦ ἀνθρώπου παραδοθήσεται τοῖς ἀρχιερεῦσιν καὶ γραμματεῦσιν, καὶ κατακρινοῦσιν αὐτὸν θανάτῳ,
-   = Behold | we go up | to | Jerusalem | and | the | Son | - | of Man | will be betrayed | to the | chief priests | and | scribes | and | they will condemn | Him | —
+   = Behold | we go up | to | Jerusalem | and | the | Son | - | of Man | will be betrayed | to the | chief priests | and | scribes | and | they will condemn | Him | ~death
 20.19 καὶ παραδώσουσιν αὐτὸν τοῖς ἔθνεσιν εἰς τὸ ἐμπαῖξαι καὶ μαστιγῶσαι καὶ σταυρῶσαι, καὶ τῇ τρίτῃ ἡμέρᾳ ⸀ἐγερθήσεται.
    = and | they will betray | Him | the | Gentiles | unto | - | to mock | and | to flog | and | to crucify | and | the | third | day | He will rise again
 20.20 Τότε προσῆλθεν αὐτῷ ἡ μήτηρ τῶν υἱῶν Ζεβεδαίου μετὰ τῶν υἱῶν αὐτῆς προσκυνοῦσα καὶ αἰτοῦσά τι ⸀παρ’ αὐτοῦ.
-   = Then | came | to Him | the | mother | of the | sons | of Zebedee | with | the | sons | of her | kneeling down | and | asking | something | — | Him
+   = Then | came | to Him | the | mother | of the | sons | of Zebedee | with | the | sons | of her | kneeling down | and | asking | something | ~from | Him
 20.21 ὁ δὲ εἶπεν αὐτῇ· Τί θέλεις; λέγει αὐτῷ· Εἰπὲ ἵνα καθίσωσιν οὗτοι οἱ δύο υἱοί μου εἷς ἐκ δεξιῶν ⸀σου καὶ εἷς ἐξ εὐωνύμων σου ἐν τῇ βασιλείᾳ σου.
-   = - | And | He said | to her | What | do you desire | She says | to Him | Say | that | might sit | these | - | two | sons | of mine | one | on | [the] right hand | — | and | one | on | [the] left hand | of You | in | the | kingdom | of You
+   = - | And | He said | to her | What | do you desire | She says | to Him | Say | that | might sit | these | - | two | sons | of mine | one | on | [the] right hand | ~you | and | one | on | [the] left hand | of You | in | the | kingdom | of You
 20.22 ἀποκριθεὶς δὲ ὁ Ἰησοῦς εἶπεν· Οὐκ οἴδατε τί αἰτεῖσθε· δύνασθε πιεῖν τὸ ποτήριον ὃ ἐγὼ μέλλω ⸀πίνειν; λέγουσιν αὐτῷ· Δυνάμεθα.
    = Answering | now | - | Jesus | said | Not | you know | what | you ask for | Are you able | to drink | the | cup | which | I | am about | to drink | They say | to Him | We are able
 20.23 ⸀λέγει αὐτοῖς· Τὸ μὲν ποτήριόν μου ⸀πίεσθε, τὸ δὲ καθίσαι ἐκ δεξιῶν μου καὶ ἐξ ⸀εὐωνύμων οὐκ ἔστιν ⸀ἐμὸν δοῦναι, ἀλλ’ οἷς ἡτοίμασται ὑπὸ τοῦ πατρός μου.
@@ -1345,7 +1345,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 20.25 ὁ δὲ Ἰησοῦς προσκαλεσάμενος αὐτοὺς εἶπεν· Οἴδατε ὅτι οἱ ἄρχοντες τῶν ἐθνῶν κατακυριεύουσιν αὐτῶν καὶ οἱ μεγάλοι κατεξουσιάζουσιν αὐτῶν.
    = - | And | Jesus | having called to [him] | them | said | You know | that | the | rulers | of the | Gentiles | exercise lordship over | them | and | the | great ones | exercise authority over | them
 20.26 οὐχ οὕτως ⸀ἔσται ἐν ὑμῖν· ἀλλ’ ὃς ⸀ἂν θέλῃ ἐν ὑμῖν μέγας γενέσθαι ἔσται ὑμῶν διάκονος,
-   = Not | thus | — | among | you | but | whoever | — | wishes | among | you | great | to become | he will be | your | servant
+   = Not | thus | ~is | among | you | but | whoever | ~- | wishes | among | you | great | to become | he will be | your | servant
 20.27 καὶ ὃς ⸀ἂν θέλῃ ἐν ὑμῖν εἶναι πρῶτος ⸀ἔσται ὑμῶν δοῦλος·
    = and | whoever | - | wishes | among | you | to be | first | he will be | your | slave
 20.28 ὥσπερ ὁ υἱὸς τοῦ ἀνθρώπου οὐκ ἦλθεν διακονηθῆναι ἀλλὰ διακονῆσαι καὶ δοῦναι τὴν ψυχὴν αὐτοῦ λύτρον ἀντὶ πολλῶν.
@@ -1365,7 +1365,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 21.1 Καὶ ὅτε ἤγγισαν εἰς Ἱεροσόλυμα καὶ ἦλθον εἰς Βηθφαγὴ ⸀εἰς τὸ Ὄρος τῶν Ἐλαιῶν, τότε ⸀Ἰησοῦς ἀπέστειλεν δύο μαθητὰς
    = And | when | they drew near | to | Jerusalem | and | came | to | Bethphage | on | the | Mount | - | of Olives | then | Jesus | sent | two | disciples
 21.2 λέγων αὐτοῖς· ⸀Πορεύεσθε εἰς τὴν κώμην τὴν ⸀κατέναντι ὑμῶν, καὶ ⸀εὐθέως εὑρήσετε ὄνον δεδεμένην καὶ πῶλον μετ’ αὐτῆς· λύσαντες ⸀ἀγάγετέ μοι.
-   = saying | to them | Go | into | the | village | - | in front | of you | and | — | you will find | a donkey | having been tied | and | a colt | with | her | having untied [them] | bring [them] | to Me
+   = saying | to them | Go | into | the | village | - | in front | of you | and | ~immediately | you will find | a donkey | having been tied | and | a colt | with | her | having untied [them] | bring [them] | to Me
 21.3 καὶ ἐάν τις ὑμῖν εἴπῃ τι, ἐρεῖτε ὅτι Ὁ κύριος αὐτῶν χρείαν ἔχει· ⸀εὐθὺς δὲ ⸀ἀποστελεῖ αὐτούς.
    = And | if | anyone | to you | says | anything | you will say | that | the | Lord | of them | need | has | Immediately | then | he will send | them
 21.4 Τοῦτο ⸀δὲ γέγονεν ἵνα πληρωθῇ τὸ ῥηθὲν διὰ τοῦ προφήτου λέγοντος·
@@ -1397,7 +1397,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 21.17 καὶ καταλιπὼν αὐτοὺς ἐξῆλθεν ἔξω τῆς πόλεως εἰς Βηθανίαν, καὶ ηὐλίσθη ἐκεῖ.
    = And | having left | them | He went | out of | the | city | to | Bethany | and | He passed the night | there
 21.18 ⸀Πρωῒ δὲ ⸀ἐπανάγων εἰς τὴν πόλιν ἐπείνασεν.
-   = In the morning | then | — | into | the | city | He became hungry
+   = In the morning | then | ~to put off | into | the | city | He became hungry
 21.19 καὶ ἰδὼν συκῆν μίαν ἐπὶ τῆς ὁδοῦ ἦλθεν ἐπ’ αὐτήν, καὶ οὐδὲν εὗρεν ἐν αὐτῇ εἰ μὴ φύλλα μόνον, καὶ λέγει αὐτῇ· ⸀Μηκέτι ἐκ σοῦ καρπὸς γένηται εἰς τὸν αἰῶνα· καὶ ἐξηράνθη παραχρῆμα ἡ συκῆ.
    = And | having seen | fig tree | one | along | the | road | He came | to | it | and | nothing | found | on | it | if | not | leaves | only | And | He says | to it | no more | from | you | fruit | let there be | to | the | age | And | withered | immediately | the | fig tree
 21.20 καὶ ἰδόντες οἱ μαθηταὶ ἐθαύμασαν λέγοντες· Πῶς παραχρῆμα ἐξηράνθη ἡ συκῆ;
@@ -1419,11 +1419,11 @@ Original text, without the markers of the matrix, with a word-for-word English l
 21.28 Τί δὲ ὑμῖν δοκεῖ; ἄνθρωπος εἶχεν τέκνα δύο. ⸀προσελθὼν τῷ πρώτῳ εἶπεν· Τέκνον, ὕπαγε σήμερον ἐργάζου ἐν τῷ ⸀ἀμπελῶνι.
    = What | however | you | think | A man | had | sons | two | having come | to the | first | he said | Son | go | today | work | in | the | vineyard
 21.29 ὁ δὲ ἀποκριθεὶς εἶπεν· ⸂Οὐ θέλω· ὕστερον δὲ μεταμεληθεὶς⸃ ἀπῆλθεν.
-   = - | And | answering | he said | I [will] | sir | and | — | not | did he go
+   = - | And | answering | he said | I [will] | sir | and | ~now | not | did he go
 21.30 ⸂προσελθὼν δὲ⸃ τῷ ⸀δευτέρῳ εἶπεν ὡσαύτως· ὁ δὲ ἀποκριθεὶς εἶπεν· ⸂Ἐγώ, κύριε· καὶ οὐκ⸃ ἀπῆλθεν.
    = Having come | then | to the | second | he said | likewise | - | And | answering | he said | will I | master | however | Not | he went
 21.31 τίς ἐκ τῶν δύο ἐποίησεν τὸ θέλημα τοῦ πατρός; ⸀λέγουσιν· Ὁ ⸀πρῶτος. λέγει αὐτοῖς ὁ Ἰησοῦς· Ἀμὴν λέγω ὑμῖν ὅτι οἱ τελῶναι καὶ αἱ πόρναι προάγουσιν ὑμᾶς εἰς τὴν βασιλείαν τοῦ θεοῦ.
-   = Which | of | the | two | did | the | will | of the | father | They say | The | — | Says | to them | - | Jesus | Truly | I say | to you | that | the | tax collectors | and | the | prostitutes | go before | you | into | the | kingdom | - | of God
+   = Which | of | the | two | did | the | will | of the | father | They say | The | ~first | Says | to them | - | Jesus | Truly | I say | to you | that | the | tax collectors | and | the | prostitutes | go before | you | into | the | kingdom | - | of God
 21.32 ἦλθεν γὰρ ⸂Ἰωάννης πρὸς ὑμᾶς⸃ ἐν ὁδῷ δικαιοσύνης, καὶ οὐκ ἐπιστεύσατε αὐτῷ· οἱ δὲ τελῶναι καὶ αἱ πόρναι ἐπίστευσαν αὐτῷ· ὑμεῖς δὲ ἰδόντες ⸀οὐδὲ μετεμελήθητε ὕστερον τοῦ πιστεῦσαι αὐτῷ.
    = Came | for | John | to | you | in [the] | way | of righteousness | and | not | you did believe | him | - | however | the tax collectors | and | the | prostitutes | believed | him | you | then | having seen | not even | did repent | afterward | - | to believe | him
 21.33 Ἄλλην παραβολὴν ἀκούσατε. ⸀Ἄνθρωπος ἦν οἰκοδεσπότης ὅστις ἐφύτευσεν ἀμπελῶνα καὶ φραγμὸν αὐτῷ περιέθηκεν καὶ ὤρυξεν ἐν αὐτῷ ληνὸν καὶ ᾠκοδόμησεν πύργον, καὶ ἐξέδετο αὐτὸν γεωργοῖς, καὶ ἀπεδήμησεν.
@@ -1473,7 +1473,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 22.9 πορεύεσθε οὖν ἐπὶ τὰς διεξόδους τῶν ὁδῶν, καὶ ὅσους ⸀ἐὰν εὕρητε καλέσατε εἰς τοὺς γάμους.
    = Go | therefore | into | the | thoroughfares | of the | highways | and | as many as | if | you shall find | invite | to | the | wedding feast
 22.10 καὶ ἐξελθόντες οἱ δοῦλοι ἐκεῖνοι εἰς τὰς ὁδοὺς συνήγαγον πάντας ⸀οὓς εὗρον, πονηρούς τε καὶ ἀγαθούς· καὶ ἐπλήσθη ὁ ⸀γάμος ἀνακειμένων.
-   = And | having gone out | the | servants | those | into | the | highways | they brought together | all | as many as | they found | evil | both | and | good | and | became full | the | — | of those reclining
+   = And | having gone out | the | servants | those | into | the | highways | they brought together | all | as many as | they found | evil | both | and | good | and | became full | the | ~wedding feast | of those reclining
 22.11 εἰσελθὼν δὲ ὁ βασιλεὺς θεάσασθαι τοὺς ἀνακειμένους εἶδεν ἐκεῖ ἄνθρωπον οὐκ ἐνδεδυμένον ἔνδυμα γάμου·
    = Having entered in | then | the | king | to see | those | reclining | he beheld | there | a man | not | being dressed | in clothes | of wedding
 22.12 καὶ λέγει αὐτῷ· Ἑταῖρε, πῶς εἰσῆλθες ὧδε μὴ ἔχων ἔνδυμα γάμου; ὁ δὲ ἐφιμώθη.
@@ -1485,7 +1485,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 22.15 Τότε πορευθέντες οἱ Φαρισαῖοι συμβούλιον ἔλαβον ὅπως αὐτὸν παγιδεύσωσιν ἐν λόγῳ.
    = Then | having gone out | the | Pharisees | counsel | took | how | Him | they might trap | in | His words
 22.16 καὶ ἀποστέλλουσιν αὐτῷ τοὺς μαθητὰς αὐτῶν μετὰ τῶν Ἡρῳδιανῶν ⸀λέγοντες· Διδάσκαλε, οἴδαμεν ὅτι ἀληθὴς εἶ καὶ τὴν ὁδὸν τοῦ θεοῦ ἐν ἀληθείᾳ διδάσκεις, καὶ οὐ μέλει σοι περὶ οὐδενός, οὐ γὰρ βλέπεις εἰς πρόσωπον ἀνθρώπων·
-   = And | they send | to Him | the | disciples | of them | with | the | Herodians | — | Teacher | we know | that | true | You are | and | the | way | - | of God | in | [the] truth | You teach | and | not | there is care | to You | about | no one | not | for | You look | on [the] | appearance | of men
+   = And | they send | to Him | the | disciples | of them | with | the | Herodians | ~saying | Teacher | we know | that | true | You are | and | the | way | - | of God | in | [the] truth | You teach | and | not | there is care | to You | about | no one | not | for | You look | on [the] | appearance | of men
 22.17 εἰπὸν οὖν ἡμῖν τί σοι δοκεῖ· ἔξεστιν δοῦναι κῆνσον Καίσαρι ἢ οὔ;
    = Tell | therefore | us | what | You | think | Is it lawful | to give | tribute | to Caesar | or | not
 22.18 γνοὺς δὲ ὁ Ἰησοῦς τὴν πονηρίαν αὐτῶν εἶπεν· Τί με πειράζετε, ὑποκριταί;
@@ -1495,7 +1495,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 22.20 καὶ λέγει αὐτοῖς· Τίνος ἡ εἰκὼν αὕτη καὶ ἡ ἐπιγραφή;
    = And | He says | to them | Whose [is] | the | likeness | this | And | whose | inscription
 22.21 λέγουσιν ⸀αὐτῷ· Καίσαρος. τότε λέγει αὐτοῖς· Ἀπόδοτε οὖν τὰ Καίσαρος Καίσαρι καὶ τὰ τοῦ θεοῦ τῷ θεῷ.
-   = They say | — | Caesar’s | Then | He says | to them | Give back | therefore | the things | of Caesar | to Caesar | and | the things | - | of God | - | to God
+   = They say | ~Him | Caesar’s | Then | He says | to them | Give back | therefore | the things | of Caesar | to Caesar | and | the things | - | of God | - | to God
 22.22 καὶ ἀκούσαντες ἐθαύμασαν, καὶ ἀφέντες αὐτὸν ἀπῆλθαν.
    = And | having heard | they marveled | and | having left | Him | they went away
 22.23 Ἐν ἐκείνῃ τῇ ἡμέρᾳ προσῆλθον αὐτῷ Σαδδουκαῖοι, ⸀λέγοντες μὴ εἶναι ἀνάστασιν, καὶ ἐπηρώτησαν αὐτὸν
@@ -1513,7 +1513,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 22.29 Ἀποκριθεὶς δὲ ὁ Ἰησοῦς εἶπεν αὐτοῖς· Πλανᾶσθε μὴ εἰδότες τὰς γραφὰς μηδὲ τὴν δύναμιν τοῦ θεοῦ·
    = Answering | now | - | Jesus | said | to them | You err | not | knowing | the | Scriptures | nor | the | power | - | of God
 22.30 ἐν γὰρ τῇ ἀναστάσει οὔτε γαμοῦσιν οὔτε ⸀γαμίζονται, ἀλλ’ ὡς ἄγγελοι ⸀θεοῦ ἐν ⸀τῷ οὐρανῷ εἰσιν·
-   = In | for | the | resurrection | neither | do they marry | nor | are given in marriage | but | like | angels | — | in | - | heaven | they are
+   = In | for | the | resurrection | neither | do they marry | nor | are given in marriage | but | like | angels | ~God | in | - | heaven | they are
 22.31 περὶ δὲ τῆς ἀναστάσεως τῶν νεκρῶν οὐκ ἀνέγνωτε τὸ ῥηθὲν ὑμῖν ὑπὸ τοῦ θεοῦ λέγοντος·
    = Concerning | now | the | resurrection | of the | dead | not | have you read | that which | has been spoken | to you | by | - | God | saying
 22.32 Ἐγώ εἰμι ὁ θεὸς Ἀβραὰμ καὶ ὁ θεὸς Ἰσαὰκ καὶ ὁ θεὸς Ἰακώβ; οὐκ ἔστιν ⸂ὁ θεὸς⸃ νεκρῶν ἀλλὰ ζώντων.
@@ -1531,7 +1531,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 22.38 αὕτη ἐστὶν ⸂ἡ μεγάλη καὶ πρώτη⸃ ἐντολή.
    = This | is | the | great | and | first | commandment
 22.39 Δευτέρα ⸀δὲ ὁμοία ⸀αὐτῇ· Ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν.
-   = [The] second | — | [is] like | it | You shall love | the | neighbor | of you | as | yourself
+   = [The] second | ~now | [is] like | it | You shall love | the | neighbor | of you | as | yourself
 22.40 ἐν ταύταις ταῖς δυσὶν ἐντολαῖς ὅλος ὁ νόμος ⸂κρέμαται καὶ οἱ προφῆται⸃.
    = On | these | - | two | commandments | all | the | law | hangs | and | the | Prophets
 22.41 Συνηγμένων δὲ τῶν Φαρισαίων ἐπηρώτησεν αὐτοὺς ὁ Ἰησοῦς
@@ -1589,13 +1589,13 @@ Original text, without the markers of the matrix, with a word-for-word English l
 23.22 καὶ ὁ ὀμόσας ἐν τῷ οὐρανῷ ὀμνύει ἐν τῷ θρόνῳ τοῦ θεοῦ καὶ ἐν τῷ καθημένῳ ἐπάνω αὐτοῦ.
    = And | the [one] | having sworn | by | - | heaven | swears | by | the | throne | - | of God | and | by | the [One] | sitting | upon | it
 23.23 Οὐαὶ ὑμῖν, γραμματεῖς καὶ Φαρισαῖοι ὑποκριταί, ὅτι ἀποδεκατοῦτε τὸ ἡδύοσμον καὶ τὸ ἄνηθον καὶ τὸ κύμινον, καὶ ἀφήκατε τὰ βαρύτερα τοῦ νόμου, τὴν κρίσιν καὶ ⸂τὸ ἔλεος⸃ καὶ τὴν πίστιν· ⸀ταῦτα ἔδει ποιῆσαι κἀκεῖνα μὴ ⸀ἀφιέναι.
-   = Woe | to you | scribes | and | Pharisees | hypocrites | For | you pay tithes of | - | mint | and | - | dill | and | - | cummin | and | you have neglected | the | weightier [matters] | of the | law | - | justice | and | - | mercy | and | - | faithfulness | These | it behooved you | to do | those | not | —
+   = Woe | to you | scribes | and | Pharisees | hypocrites | For | you pay tithes of | - | mint | and | - | dill | and | - | cummin | and | you have neglected | the | weightier [matters] | of the | law | - | justice | and | - | mercy | and | - | faithfulness | These | it behooved you | to do | those | not | ~having left
 23.24 ὁδηγοὶ τυφλοί, ⸀οἱ διϋλίζοντες τὸν κώνωπα τὴν δὲ κάμηλον καταπίνοντες.
    = Guides | blind | Those | straining out | the | gnat | the | however | camel | swallowing
 23.25 Οὐαὶ ὑμῖν, γραμματεῖς καὶ Φαρισαῖοι ὑποκριταί, ὅτι καθαρίζετε τὸ ἔξωθεν τοῦ ποτηρίου καὶ τῆς παροψίδος, ἔσωθεν δὲ γέμουσιν ἐξ ἁρπαγῆς καὶ ⸀ἀκρασίας.
    = Woe | to you | scribes | and | Pharisees | hypocrites | For | you cleanse | the | outside | of the | cup | and | of the | dish | inside | however | they are full | of | greed | and | self-indulgence
 23.26 Φαρισαῖε τυφλέ, καθάρισον πρῶτον τὸ ἐντὸς τοῦ ποτηρίου ⸂καὶ τῆς παροψίδος⸃, ἵνα γένηται καὶ τὸ ἐκτὸς ⸀αὐτοῦ καθαρόν.
-   = Pharisee | blind | Cleanse | first | the | inside | of the | cup | — | — | — | that | might become | also | the | outside | of them | clean
+   = Pharisee | blind | Cleanse | first | the | inside | of the | cup | ~and | ~the | ~dish | that | might become | also | the | outside | of them | clean
 23.27 Οὐαὶ ὑμῖν, γραμματεῖς καὶ Φαρισαῖοι ὑποκριταί, ὅτι ⸀παρομοιάζετε τάφοις κεκονιαμένοις, οἵτινες ἔξωθεν μὲν φαίνονται ὡραῖοι ἔσωθεν δὲ γέμουσιν ὀστέων νεκρῶν καὶ πάσης ἀκαθαρσίας·
    = Woe | to you | scribes | and | Pharisees | hypocrites | For | you are like | tombs | having been whitewashed | which | outwardly | indeed | appear | beautiful | Inside | however | they are full | of bones | of [the] dead | and | of all | impurity
 23.28 οὕτως καὶ ὑμεῖς ἔξωθεν μὲν φαίνεσθε τοῖς ἀνθρώποις δίκαιοι, ἔσωθεν δέ ⸂ἐστε μεστοὶ⸃ ὑποκρίσεως καὶ ἀνομίας.
@@ -1619,7 +1619,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 23.37 Ἰερουσαλὴμ Ἰερουσαλήμ, ἡ ⸀ἀποκτείνουσα τοὺς προφήτας καὶ λιθοβολοῦσα τοὺς ἀπεσταλμένους πρὸς αὐτήν— ποσάκις ἠθέλησα ἐπισυναγαγεῖν τὰ τέκνα σου, ὃν τρόπον ⸂ὄρνις ἐπισυνάγει⸃ τὰ νοσσία ⸀αὐτῆς ὑπὸ τὰς πτέρυγας, καὶ οὐκ ἠθελήσατε;
    = Jerusalem | Jerusalem | - | killing | the | prophets | and | stoning | those | having been sent | to | her | How often | would I | have gathered together | the | children | of you | in which | way | a hen | gathers together | the | chicks | of her | under | the | wings | and | not | you were willing
 23.38 ἰδοὺ ἀφίεται ὑμῖν ὁ οἶκος ὑμῶν ⸀ἔρημος.
-   = Behold | is left | to you | the | house | of you | —
+   = Behold | is left | to you | the | house | of you | ~wilderness
 23.39 λέγω γὰρ ὑμῖν, οὐ μή με ἴδητε ἀπ’ ἄρτι ἕως ἂν εἴπητε· Εὐλογημένος ὁ ἐρχόμενος ἐν ὀνόματι κυρίου.
    = I say | for | to you | no | not | Me | shall you see | from | now | until | - | you say | Blessed [is] | the [One] | coming | in [the] | name | of [the] Lord
 24.1 Καὶ ἐξελθὼν ὁ Ἰησοῦς ⸂ἀπὸ τοῦ ἱεροῦ ἐπορεύετο⸃, καὶ προσῆλθον οἱ μαθηταὶ αὐτοῦ ἐπιδεῖξαι αὐτῷ τὰς οἰκοδομὰς τοῦ ἱεροῦ·
@@ -1653,7 +1653,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 24.15 Ὅταν οὖν ἴδητε τὸ βδέλυγμα τῆς ἐρημώσεως τὸ ῥηθὲν διὰ Δανιὴλ τοῦ προφήτου ⸀ἑστὸς ἐν τόπῳ ἁγίῳ, ὁ ἀναγινώσκων νοείτω,
    = When | therefore | you shall see | the | abomination | - | of desolation | - | having been spoken of | by | Daniel | the | prophet | standing | in [the] | place | holy | the [one] | reading | let him understand
 24.16 τότε οἱ ἐν τῇ Ἰουδαίᾳ φευγέτωσαν ⸀ἐπὶ τὰ ὄρη,
-   = then | those | in | - | Judea | let them flee | — | the | mountains
+   = then | those | in | - | Judea | let them flee | ~upon | the | mountains
 24.17 ὁ ἐπὶ τοῦ δώματος μὴ ⸀καταβάτω ἆραι τὰ ἐκ τῆς οἰκίας αὐτοῦ,
    = the [one] | on | the | housetop | not | let him come down | to take | anything | out of | the | house | of him
 24.18 καὶ ὁ ἐν τῷ ἀγρῷ μὴ ἐπιστρεψάτω ὀπίσω ἆραι ⸂τὸ ἱμάτιον⸃ αὐτοῦ.
@@ -1681,9 +1681,9 @@ Original text, without the markers of the matrix, with a word-for-word English l
 24.29 Εὐθέως δὲ μετὰ τὴν θλῖψιν τῶν ἡμερῶν ἐκείνων ὁ ἥλιος σκοτισθήσεται, καὶ ἡ σελήνη οὐ δώσει τὸ φέγγος αὐτῆς, καὶ οἱ ἀστέρες πεσοῦνται ἀπὸ τοῦ οὐρανοῦ, καὶ αἱ δυνάμεις τῶν οὐρανῶν σαλευθήσονται.
    = Immediately | then | after | the | tribulation | the | days | of those | The | sun | will be darkened | and | the | moon | not | will give | the | light | of it | and | the | stars | will fall | from | the | sky | and | the | powers | of the | heavens | will be shaken
 24.30 καὶ τότε φανήσεται τὸ σημεῖον τοῦ υἱοῦ τοῦ ἀνθρώπου ἐν ⸀τῷ οὐρανῷ, καὶ τότε κόψονται πᾶσαι αἱ φυλαὶ τῆς γῆς καὶ ὄψονται τὸν υἱὸν τοῦ ἀνθρώπου ἐρχόμενον ἐπὶ τῶν νεφελῶν τοῦ οὐρανοῦ μετὰ δυνάμεως καὶ δόξης πολλῆς·
-   = And | then | will appear | the | sign | of the | Son | - | of Man | in | — | heaven | and | then | will mourn | all | the | tribes | of the | earth | and | they will see | the | Son | - | of Man | coming | on | the | clouds | - | of heaven | with | power | and | glory | great
+   = And | then | will appear | the | sign | of the | Son | - | of Man | in | ~the | heaven | and | then | will mourn | all | the | tribes | of the | earth | and | they will see | the | Son | - | of Man | coming | on | the | clouds | - | of heaven | with | power | and | glory | great
 24.31 καὶ ἀποστελεῖ τοὺς ἀγγέλους αὐτοῦ μετὰ ⸀σάλπιγγος μεγάλης, καὶ ἐπισυνάξουσιν τοὺς ἐκλεκτοὺς αὐτοῦ ἐκ τῶν τεσσάρων ἀνέμων ἀπ’ ἄκρων οὐρανῶν ἕως ⸀τῶν ἄκρων αὐτῶν.
-   = And | He will send | the | angels | of Him | with | a trumpet call | great | and | they will gather together | the | elect | of Him | from | the | four | winds | from | [the] ends | of the heavens | to | — | ends | of them
+   = And | He will send | the | angels | of Him | with | a trumpet call | great | and | they will gather together | the | elect | of Him | from | the | four | winds | from | [the] ends | of the heavens | to | ~the | ends | of them
 24.32 Ἀπὸ δὲ τῆς συκῆς μάθετε τὴν παραβολήν· ὅταν ἤδη ὁ κλάδος αὐτῆς γένηται ἁπαλὸς καὶ τὰ φύλλα ἐκφύῃ, γινώσκετε ὅτι ἐγγὺς τὸ θέρος·
    = Of | now | the | fig tree | learn | the | parable | When | already | the | branch | of it | may have become | tender | and | the | leaves | it puts forth | you know | that | near [is] | the | summer
 24.33 οὕτως καὶ ὑμεῖς, ὅταν ἴδητε ⸂πάντα ταῦτα⸃, γινώσκετε ὅτι ἐγγύς ἐστιν ἐπὶ θύραις.
@@ -1729,13 +1729,13 @@ Original text, without the markers of the matrix, with a word-for-word English l
 25.2 πέντε δὲ ⸂ἐξ αὐτῶν ἦσαν⸃ ⸂μωραὶ καὶ πέντε φρόνιμοι⸃.
    = Five | now | of | them | were | foolish | and | five | wise
 25.3 ⸂αἱ γὰρ⸃ μωραὶ λαβοῦσαι τὰς λαμπάδας αὐτῶν οὐκ ἔλαβον μεθ’ ἑαυτῶν ἔλαιον·
-   = The | for | foolish | having taken | the | lamps | — | not | did take | with | them | oil
+   = The | for | foolish | having taken | the | lamps | ~Him | not | did take | with | them | oil
 25.4 αἱ δὲ φρόνιμοι ἔλαβον ἔλαιον ἐν τοῖς ⸀ἀγγείοις μετὰ τῶν λαμπάδων ⸀ἑαυτῶν.
    = - | but | the wise | took | oil | in | the | vessels | with | the | lamps | of them
 25.5 χρονίζοντος δὲ τοῦ νυμφίου ἐνύσταξαν πᾶσαι καὶ ἐκάθευδον.
    = Tarrying | then | the | bridegroom | they became drowsy | all | and | were sleeping
 25.6 μέσης δὲ νυκτὸς κραυγὴ γέγονεν· Ἰδοὺ ὁ ⸀νυμφίος, ἐξέρχεσθε εἰς ἀπάντησιν ⸀αὐτοῦ.
-   = At middle | then | of [the] night | a cry | there was | Behold | the | bridegroom | Go forth | to | meet | —
+   = At middle | then | of [the] night | a cry | there was | Behold | the | bridegroom | Go forth | to | meet | ~Him
 25.7 τότε ἠγέρθησαν πᾶσαι αἱ παρθένοι ἐκεῖναι καὶ ἐκόσμησαν τὰς λαμπάδας ⸀ἑαυτῶν.
    = Then | arose | all | the | virgins | those | and | trimmed | the | lamps | of them
 25.8 αἱ δὲ μωραὶ ταῖς φρονίμοις εἶπαν· Δότε ἡμῖν ἐκ τοῦ ἐλαίου ὑμῶν, ὅτι αἱ λαμπάδες ἡμῶν σβέννυνται.
@@ -1767,7 +1767,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 25.21 ⸀ἔφη αὐτῷ ὁ κύριος αὐτοῦ· Εὖ, δοῦλε ἀγαθὲ καὶ πιστέ, ἐπὶ ὀλίγα ἦς πιστός, ἐπὶ πολλῶν σε καταστήσω· εἴσελθε εἰς τὴν χαρὰν τοῦ κυρίου σου.
    = Said | to him | the | master | of Him | Well done | servant | good | and | faithful | Over | a few things | you were | faithful | over | many things | you | will I set | Enter | into | the | joy | of the | master | of you
 25.22 προσελθὼν ⸀δὲ καὶ ὁ τὰ δύο ⸀τάλαντα εἶπεν· Κύριε, δύο τάλαντά μοι παρέδωκας· ἴδε ἄλλα δύο τάλαντα ⸀ἐκέρδησα.
-   = Having come | — | also | the [one] | with the | two | talents | he said | Master | two | talents | to me | you did deliver | Behold | more | two | talents | have I gained
+   = Having come | ~now | also | the [one] | with the | two | talents | he said | Master | two | talents | to me | you did deliver | Behold | more | two | talents | have I gained
 25.23 ἔφη αὐτῷ ὁ κύριος αὐτοῦ· Εὖ, δοῦλε ἀγαθὲ καὶ πιστέ, ἐπὶ ὀλίγα ἦς πιστός, ἐπὶ πολλῶν σε καταστήσω· εἴσελθε εἰς τὴν χαρὰν τοῦ κυρίου σου.
    = Said | to him | the | master | of Him | Well done | servant | good | and | faithful | Over | a few things | you were | faithful | over | many things | you | will I set | Enter | into | the | joy | of the | master | of you
 25.24 προσελθὼν δὲ καὶ ὁ τὸ ἓν τάλαντον εἰληφὼς εἶπεν· Κύριε, ἔγνων σε ὅτι σκληρὸς εἶ ἄνθρωπος, θερίζων ὅπου οὐκ ἔσπειρας καὶ συνάγων ὅθεν οὐ διεσκόρπισας·
@@ -1805,7 +1805,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 25.40 καὶ ἀποκριθεὶς ὁ βασιλεὺς ἐρεῖ αὐτοῖς· Ἀμὴν λέγω ὑμῖν, ἐφ’ ὅσον ἐποιήσατε ἑνὶ τούτων τῶν ἀδελφῶν μου τῶν ἐλαχίστων, ἐμοὶ ἐποιήσατε.
    = And | answering | the | King | will say | to them | Truly | I say | to you | to the extent | as much as | you did [it] | to one | of these | the | brothers | of Me | the | least | to Me | you did [it]
 25.41 τότε ἐρεῖ καὶ τοῖς ἐξ εὐωνύμων· Πορεύεσθε ἀπ’ ἐμοῦ ⸀οἱ κατηραμένοι εἰς τὸ πῦρ τὸ αἰώνιον τὸ ἡτοιμασμένον τῷ διαβόλῳ καὶ τοῖς ἀγγέλοις αὐτοῦ.
-   = Then | will He say | also | to those | on | [the] left | Depart | from | Me | — | being cursed | into | the | fire | - | eternal | - | having been prepared | for the | devil | and | the | angels | of him
+   = Then | will He say | also | to those | on | [the] left | Depart | from | Me | ~the | being cursed | into | the | fire | - | eternal | - | having been prepared | for the | devil | and | the | angels | of him
 25.42 ἐπείνασα γὰρ καὶ οὐκ ἐδώκατέ μοι φαγεῖν, ⸀ἐδίψησα καὶ οὐκ ἐποτίσατέ με,
    = I hungered | for | and | nothing | you gave | to Me | to eat | I thirsted | and | nothing | You gave to drink | Me
 25.43 ξένος ἤμην καὶ οὐ συνηγάγετέ με, γυμνὸς καὶ οὐ περιεβάλετέ με, ἀσθενὴς καὶ ἐν φυλακῇ καὶ οὐκ ἐπεσκέψασθέ με.
@@ -1905,7 +1905,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 26.44 καὶ ἀφεὶς αὐτοὺς ⸂πάλιν ἀπελθὼν⸃ προσηύξατο ἐκ τρίτου τὸν αὐτὸν λόγον εἰπὼν ⸀πάλιν.
    = And | having left | them | again | having gone away | He prayed | for | [the] third time | the | same | thing | having said | again
 26.45 τότε ἔρχεται πρὸς τοὺς ⸀μαθητὰς καὶ λέγει αὐτοῖς· Καθεύδετε ⸀τὸ λοιπὸν καὶ ἀναπαύεσθε· ἰδοὺ ἤγγικεν ἡ ὥρα καὶ ὁ υἱὸς τοῦ ἀνθρώπου παραδίδοται εἰς χεῖρας ἁμαρτωλῶν.
-   = Then | He comes | to | the | disciples | and | says | to them | Sleep | — | later on | and | take your rest | Behold | has drawn near | the | hour | and | the | Son | - | of Man | is betrayed | into | [the] hands | of sinners
+   = Then | He comes | to | the | disciples | and | says | to them | Sleep | ~the | later on | and | take your rest | Behold | has drawn near | the | hour | and | the | Son | - | of Man | is betrayed | into | [the] hands | of sinners
 26.46 ἐγείρεσθε ἄγωμεν· ἰδοὺ ἤγγικεν ὁ παραδιδούς με.
    = Rise up | let us go | Behold | has drawn near | he who | is betraying | Me
 26.47 Καὶ ἔτι αὐτοῦ λαλοῦντος ἰδοὺ Ἰούδας εἷς τῶν δώδεκα ἦλθεν καὶ μετ’ αὐτοῦ ὄχλος πολὺς μετὰ μαχαιρῶν καὶ ξύλων ἀπὸ τῶν ἀρχιερέων καὶ πρεσβυτέρων τοῦ λαοῦ.
@@ -1963,7 +1963,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 26.73 μετὰ μικρὸν δὲ προσελθόντες οἱ ἑστῶτες εἶπον τῷ Πέτρῳ· Ἀληθῶς καὶ σὺ ἐξ αὐτῶν εἶ, καὶ γὰρ ἡ λαλιά σου δῆλόν σε ποιεῖ·
    = After | a little while | also | having come to [him] | those | standing by | they said | - | to Peter | Surely | also | you | of | them | are | even | for | the | speech | of you | away | you | gives
 26.74 τότε ἤρξατο καταθεματίζειν καὶ ὀμνύειν ὅτι Οὐκ οἶδα τὸν ἄνθρωπον. καὶ ⸀εὐθέως ἀλέκτωρ ἐφώνησεν·
-   = Then | he began | to curse | and | to swear | - | Not | I know | the | man | And | — | a rooster | crowed
+   = Then | he began | to curse | and | to swear | - | Not | I know | the | man | And | ~immediately | a rooster | crowed
 26.75 καὶ ἐμνήσθη ὁ Πέτρος τοῦ ⸀ῥήματος Ἰησοῦ ⸀εἰρηκότος ὅτι Πρὶν ἀλέκτορα φωνῆσαι τρὶς ἀπαρνήσῃ με, καὶ ἐξελθὼν ἔξω ἔκλαυσεν πικρῶς.
    = And | remembered | - | Peter | the | word | of Jesus | He having said | - | Before [the] | rooster | crowing | three times | you will deny | Me | And | having gone | out | he wept | bitterly
 27.1 Πρωΐας δὲ γενομένης συμβούλιον ἔλαβον πάντες οἱ ἀρχιερεῖς καὶ οἱ πρεσβύτεροι τοῦ λαοῦ κατὰ τοῦ Ἰησοῦ ὥστε θανατῶσαι αὐτόν·
@@ -1971,7 +1971,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 27.2 καὶ δήσαντες αὐτὸν ἀπήγαγον καὶ ⸀παρέδωκαν Πιλάτῳ τῷ ἡγεμόνι.
    = And | having bound | Him | they led away [Him] | and | delivered Him to | Pilate | the | governor
 27.3 Τότε ἰδὼν Ἰούδας ὁ ⸀παραδιδοὺς αὐτὸν ὅτι κατεκρίθη μεταμεληθεὶς ⸀ἔστρεψεν τὰ τριάκοντα ἀργύρια τοῖς ἀρχιερεῦσιν ⸀καὶ πρεσβυτέροις
-   = Then | having seen | Judas | the [one] | — | Him | that | He was condemned | having regretted [it] | he returned | the | thirty | pieces of silver | to the | chief priests | and | elders
+   = Then | having seen | Judas | the [one] | ~will betray | Him | that | He was condemned | having regretted [it] | he returned | the | thirty | pieces of silver | to the | chief priests | and | elders
 27.4 λέγων· Ἥμαρτον παραδοὺς αἷμα ⸀ἀθῷον. οἱ δὲ εἶπαν· Τί πρὸς ἡμᾶς; σὺ ⸀ὄψῃ.
    = saying | I sinned | having betrayed | blood | innocent | - | Then | they said | What [is that] | to | us | You | will see
 27.5 καὶ ῥίψας τὰ ἀργύρια ⸂εἰς τὸν ναὸν⸃ ἀνεχώρησεν, καὶ ἀπελθὼν ἀπήγξατο.
@@ -1997,9 +1997,9 @@ Original text, without the markers of the matrix, with a word-for-word English l
 27.15 Κατὰ δὲ ἑορτὴν εἰώθει ὁ ἡγεμὼν ἀπολύειν ἕνα τῷ ὄχλῳ δέσμιον ὃν ἤθελον.
    = At | now | [the] feast | was accustomed | the | governor | to release | one | to the | multitude | prisoner | whom | they were wishing
 27.16 εἶχον δὲ τότε δέσμιον ἐπίσημον λεγόμενον ⸀Ἰησοῦν Βαραββᾶν.
-   = They were holding | now | at that time | a prisoner | notable | called | — | Barabbas
+   = They were holding | now | at that time | a prisoner | notable | called | ~Jesus | Barabbas
 27.17 συνηγμένων οὖν αὐτῶν εἶπεν αὐτοῖς ὁ Πιλᾶτος· Τίνα θέλετε ἀπολύσω ὑμῖν, ⸂Ἰησοῦν τὸν⸃ Βαραββᾶν ἢ Ἰησοῦν τὸν λεγόμενον χριστόν;
-   = Being gathered together | therefore | of them | said | to them | - | Pilate | Whom | will you [that] | I shall release | to you | — | — | Barabbas | or | Jesus | who | is called | Christ
+   = Being gathered together | therefore | of them | said | to them | - | Pilate | Whom | will you [that] | I shall release | to you | ~Jesus | ~the | Barabbas | or | Jesus | who | is called | Christ
 27.18 ᾔδει γὰρ ὅτι διὰ φθόνον παρέδωκαν αὐτόν.
    = He knew | for | that | through | envy | they delivered up | him
 27.19 Καθημένου δὲ αὐτοῦ ἐπὶ τοῦ βήματος ἀπέστειλεν πρὸς αὐτὸν ἡ γυνὴ αὐτοῦ λέγουσα· Μηδὲν σοὶ καὶ τῷ δικαίῳ ἐκείνῳ, πολλὰ γὰρ ἔπαθον σήμερον κατ’ ὄναρ δι’ αὐτόν.
@@ -2013,7 +2013,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 27.23 ὁ ⸀δὲ ἔφη· Τί γὰρ κακὸν ἐποίησεν; οἱ δὲ περισσῶς ἔκραζον λέγοντες· Σταυρωθήτω.
    = - | And | he said | What | for | evil | did He commit | - | And | all the more | they kept crying out | saying | Let [Him] be crucified
 27.24 ἰδὼν δὲ ὁ Πιλᾶτος ὅτι οὐδὲν ὠφελεῖ ἀλλὰ μᾶλλον θόρυβος γίνεται λαβὼν ὕδωρ ἀπενίψατο τὰς χεῖρας ⸀ἀπέναντι τοῦ ὄχλου λέγων· Ἀθῷός εἰμι ἀπὸ τοῦ ⸀αἵματος τούτου· ὑμεῖς ὄψεσθε.
-   = Having seen | now | - | Pilate | that | nothing | it availed | but | rather | a riot | is arising | having taken | water | he washed | the | hands | — | the | crowd | saying | Guiltless | I am | of | the | blood | of this | For yourselves | you will see
+   = Having seen | now | - | Pilate | that | nothing | it availed | but | rather | a riot | is arising | having taken | water | he washed | the | hands | ~before | the | crowd | saying | Guiltless | I am | of | the | blood | of this | For yourselves | you will see
 27.25 καὶ ἀποκριθεὶς πᾶς ὁ λαὸς εἶπεν· Τὸ αἷμα αὐτοῦ ἐφ’ ἡμᾶς καὶ ἐπὶ τὰ τέκνα ἡμῶν.
    = And | answering | all | the | people | said | The | blood | of Him | [be] on | us | and | on | the | children | of us
 27.26 τότε ἀπέλυσεν αὐτοῖς τὸν Βαραββᾶν, τὸν δὲ Ἰησοῦν φραγελλώσας παρέδωκεν ἵνα σταυρωθῇ.
@@ -2047,7 +2047,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 27.40 καὶ λέγοντες· Ὁ καταλύων τὸν ναὸν καὶ ἐν τρισὶν ἡμέραις οἰκοδομῶν, σῶσον σεαυτόν· εἰ υἱὸς εἶ τοῦ θεοῦ, ⸀κατάβηθι ἀπὸ τοῦ σταυροῦ.
    = and | saying | The [One] | destroying | the | temple | and | in | three | days | building [it] | save | Yourself | If | [the] Son | You are | - | of God | descend | from | the | cross
 27.41 ὁμοίως ⸀καὶ οἱ ἀρχιερεῖς ἐμπαίζοντες μετὰ τῶν γραμματέων καὶ ⸀πρεσβυτέρων ἔλεγον·
-   = Likewise | — | the | chief priests | mocking | with | the | scribes | and | elders | were saying
+   = Likewise | ~and | the | chief priests | mocking | with | the | scribes | and | elders | were saying
 27.42 Ἄλλους ἔσωσεν, ἑαυτὸν οὐ δύναται σῶσαι· ⸀βασιλεὺς Ἰσραήλ ἐστιν, καταβάτω νῦν ἀπὸ τοῦ σταυροῦ καὶ πιστεύσομεν ἐπ’ ⸀αὐτόν.
    = Others | He saved | Himself | not | is He able | to save | King | of Israel | He is | Let Him descend | now | from | the | cross | and | we will believe | in | Him
 27.43 πέποιθεν ἐπὶ τὸν θεόν, ῥυσάσθω ⸀νῦν εἰ θέλει αὐτόν· εἶπεν γὰρ ὅτι Θεοῦ εἰμι υἱός.
@@ -2063,7 +2063,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 27.48 καὶ εὐθέως δραμὼν εἷς ἐξ αὐτῶν καὶ λαβὼν σπόγγον πλήσας τε ὄξους καὶ περιθεὶς καλάμῳ ἐπότιζεν αὐτόν.
    = And | immediately | having run | one | of | them | and | having taken | a sponge | having filled [it] | and | with vinegar | and | having put [it] on | a reed | gave to drink | Him
 27.49 οἱ δὲ λοιποὶ ⸀ἔλεγον· Ἄφες ἴδωμεν εἰ ἔρχεται Ἠλίας σώσων ⸀αὐτόν.
-   = - | And | the rest | — | Let be | Let us see | whether | comes | Elijah | to save | Him
+   = - | And | the rest | ~saying | Let be | Let us see | whether | comes | Elijah | to save | Him
 27.50 ὁ δὲ Ἰησοῦς πάλιν κράξας φωνῇ μεγάλῃ ἀφῆκεν τὸ πνεῦμα.
    = - | And | Jesus | again | having cried | in a voice | loud | yielded up | [His] | spirit
 27.51 καὶ ἰδοὺ τὸ καταπέτασμα τοῦ ναοῦ ἐσχίσθη ⸂ἀπ’ ἄνωθεν ἕως κάτω εἰς δύο⸃, καὶ ἡ γῆ ἐσείσθη, καὶ αἱ πέτραι ἐσχίσθησαν,
@@ -2073,7 +2073,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 27.53 καὶ ἐξελθόντες ἐκ τῶν μνημείων μετὰ τὴν ἔγερσιν αὐτοῦ εἰσῆλθον εἰς τὴν ἁγίαν πόλιν καὶ ἐνεφανίσθησαν πολλοῖς.
    = and | having gone forth | out of | the | tombs | after | the | resurrection | of Him | they entered | into | the | holy | city | and | appeared | to many
 27.54 Ὁ δὲ ἑκατόνταρχος καὶ οἱ μετ’ αὐτοῦ τηροῦντες τὸν Ἰησοῦν ἰδόντες τὸν σεισμὸν καὶ τὰ ⸀γενόμενα ἐφοβήθησαν σφόδρα λέγοντες· Ἀληθῶς ⸂θεοῦ υἱὸς⸃ ἦν οὗτος.
-   = - | And | the centurion | and | those | with | him | keeping guard over | - | Jesus | having seen | the | earthquake | and | the things | — | feared | greatly | saying | Truly | God’s | Son | was | this
+   = - | And | the centurion | and | those | with | him | keeping guard over | - | Jesus | having seen | the | earthquake | and | the things | ~it came to pass | feared | greatly | saying | Truly | God’s | Son | was | this
 27.55 Ἦσαν δὲ ἐκεῖ γυναῖκες πολλαὶ ἀπὸ μακρόθεν θεωροῦσαι, αἵτινες ἠκολούθησαν τῷ Ἰησοῦ ἀπὸ τῆς Γαλιλαίας διακονοῦσαι αὐτῷ·
    = They were | now | there | women | many | from | afar off | looking on | who | followed | - | Jesus | from | - | Galilee | ministering | to Him
 27.56 ἐν αἷς ἦν Μαρία ἡ Μαγδαληνὴ καὶ Μαρία ἡ τοῦ Ἰακώβου καὶ ⸀Ἰωσὴφ μήτηρ καὶ ἡ μήτηρ τῶν υἱῶν Ζεβεδαίου.
@@ -2093,7 +2093,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 27.63 λέγοντες· Κύριε, ἐμνήσθημεν ὅτι ἐκεῖνος ὁ πλάνος εἶπεν ἔτι ζῶν· Μετὰ τρεῖς ἡμέρας ἐγείρομαι·
    = saying | Sir | we have remembered | how | that | - | deceiver | said | while | living | After | three | days | I arise
 27.64 κέλευσον οὖν ἀσφαλισθῆναι τὸν τάφον ἕως τῆς τρίτης ἡμέρας, μήποτε ἐλθόντες οἱ μαθηταὶ ⸀αὐτοῦ κλέψωσιν αὐτὸν καὶ εἴπωσιν τῷ λαῷ· Ἠγέρθη ἀπὸ τῶν νεκρῶν, καὶ ἔσται ἡ ἐσχάτη πλάνη χείρων τῆς πρώτης.
-   = Command | therefore | to be secured | the | tomb | until | the | third | day | — | having come | the | disciples | — | steal away | him | and | say | to the | people | He is risen | from | the | dead | And | will be | the | last | deception | worse | than the | first
+   = Command | therefore | to be secured | the | tomb | until | the | third | day | — | having come | the | disciples | ~Him | steal away | him | and | say | to the | people | He is risen | from | the | dead | And | will be | the | last | deception | worse | than the | first
 27.65 ⸀ἔφη αὐτοῖς ὁ Πιλᾶτος· Ἔχετε κουστωδίαν· ὑπάγετε ἀσφαλίσασθε ὡς οἴδατε.
    = Said | to them | - | Pilate | You have | a guard | Go | make [it as] secure | as | you know [how]
 27.66 οἱ δὲ πορευθέντες ἠσφαλίσαντο τὸν τάφον σφραγίσαντες τὸν λίθον μετὰ τῆς κουστωδίας.
@@ -2125,9 +2125,9 @@ Original text, without the markers of the matrix, with a word-for-word English l
 28.13 λέγοντες· Εἴπατε ὅτι Οἱ μαθηταὶ αὐτοῦ νυκτὸς ἐλθόντες ἔκλεψαν αὐτὸν ἡμῶν κοιμωμένων·
    = saying | Say | that | the | disciples | of Him | by night | having come | stole | Him | we | being asleep
 28.14 καὶ ἐὰν ἀκουσθῇ τοῦτο ⸀ἐπὶ τοῦ ἡγεμόνος, ἡμεῖς πείσομεν ⸀αὐτὸν καὶ ὑμᾶς ἀμερίμνους ποιήσομεν.
-   = And | if | is heard | this | by | the | governor | we | will persuade | — | and | you | out of trouble | will keep
+   = And | if | is heard | this | by | the | governor | we | will persuade | ~Him | and | you | out of trouble | will keep
 28.15 οἱ δὲ λαβόντες ⸀τὰ ἀργύρια ἐποίησαν ὡς ἐδιδάχθησαν. Καὶ διεφημίσθη ὁ λόγος οὗτος παρὰ Ἰουδαίοις μέχρι τῆς σήμερον ⸀ἡμέρας.
-   = - | And | having taken | — | money | they did | as | they were instructed | And | is spread abroad | the | report | this | among [the] | Jews | until | the | present | day
+   = - | And | having taken | ~the | money | they did | as | they were instructed | And | is spread abroad | the | report | this | among [the] | Jews | until | the | present | day
 28.16 Οἱ δὲ ἕνδεκα μαθηταὶ ἐπορεύθησαν εἰς τὴν Γαλιλαίαν εἰς τὸ ὄρος οὗ ἐτάξατο αὐτοῖς ὁ Ἰησοῦς,
    = - | And | the eleven | disciples | went | into | - | Galilee | to | the | mountain | where | assigned | them | - | Jesus
 28.17 καὶ ἰδόντες αὐτὸν ⸀προσεκύνησαν, οἱ δὲ ἐδίστασαν.

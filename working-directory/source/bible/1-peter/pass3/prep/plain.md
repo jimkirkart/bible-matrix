@@ -1,6 +1,6 @@
 # 1Pet: plain text
 
-Original text, without the markers of the matrix, with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
+Original text, without the markers of the matrix, with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0; a gloss marked ~ is the commonest gloss of the same lemma elsewhere, used where macula gives none). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
 
 1.1 Πέτρος ἀπόστολος Ἰησοῦ Χριστοῦ ἐκλεκτοῖς παρεπιδήμοις διασπορᾶς Πόντου, Γαλατίας, Καππαδοκίας, Ἀσίας, καὶ Βιθυνίας,
    = Peter | an apostle | of Jesus | Christ | To [the] elect | sojourners | of [the] Dispersion | of Pontus | Galatia | Cappadocia | Asia | and | Bithynia
@@ -19,7 +19,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 1.8 ὃν οὐκ ⸀ἰδόντες ἀγαπᾶτε, εἰς ὃν ἄρτι μὴ ὁρῶντες πιστεύοντες δὲ ⸀ἀγαλλιᾶσθε χαρᾷ ἀνεκλαλήτῳ καὶ δεδοξασμένῃ,
    = whom | not | having seen | you love | on | whom | now [though] | not | seeing | believing | now | you exult | with joy | inexpressible | and | filled with glory
 1.9 κομιζόμενοι τὸ τέλος τῆς πίστεως ⸀ὑμῶν σωτηρίαν ψυχῶν.
-   = receiving | the | outcome | of the | faith | — | [the] salvation | of [your] souls
+   = receiving | the | outcome | of the | faith | ~you | [the] salvation | of [your] souls
 1.10 Περὶ ἧς σωτηρίας ἐξεζήτησαν καὶ ἐξηραύνησαν προφῆται οἱ περὶ τῆς εἰς ὑμᾶς χάριτος προφητεύσαντες,
    = Concerning | this | salvation | sought out | and | searched out diligently | [the] prophets | - | of | the | toward | you | grace | having prophesied
 1.11 ἐραυνῶντες εἰς τίνα ἢ ποῖον καιρὸν ἐδήλου τὸ ἐν αὐτοῖς πνεῦμα Χριστοῦ προμαρτυρόμενον τὰ εἰς Χριστὸν παθήματα καὶ τὰς μετὰ ταῦτα δόξας·
@@ -33,7 +33,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 1.15 ἀλλὰ κατὰ τὸν καλέσαντα ὑμᾶς ἅγιον καὶ αὐτοὶ ἅγιοι ἐν πάσῃ ἀναστροφῇ γενήθητε,
    = But | as | the [One] | having called | you | [is] holy | also | yourselves | holy | in | all | [your] conduct | be
 1.16 διότι γέγραπται ⸀ὅτι Ἅγιοι ⸀ἔσεσθε, ὅτι ἐγὼ ⸀ἅγιος.
-   = because | it has been written | — | Holy | you shall be | because | I | holy
+   = because | it has been written | ~that | Holy | you shall be | because | I | holy
 1.17 Καὶ εἰ πατέρα ἐπικαλεῖσθε τὸν ἀπροσωπολήμπτως κρίνοντα κατὰ τὸ ἑκάστου ἔργον, ἐν φόβῳ τὸν τῆς παροικίας ὑμῶν χρόνον ἀναστράφητε·
    = And | if | [as] Father | you call on | the [One] | impartially | judging | according to | the | of each | work | in | fear | during the | of the | sojourn | of you | time | conduct yourselves
 1.18 εἰδότες ὅτι οὐ φθαρτοῖς, ἀργυρίῳ ἢ χρυσίῳ, ἐλυτρώθητε ἐκ τῆς ματαίας ὑμῶν ἀναστροφῆς πατροπαραδότου,
@@ -137,7 +137,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 3.17 κρεῖττον γὰρ ἀγαθοποιοῦντας, εἰ θέλοι τὸ θέλημα τοῦ θεοῦ, πάσχειν ἢ κακοποιοῦντας.
    = [It is] better | for | doing good | if | wills [it] | the | will | - | of God | to suffer | than | doing evil
 3.18 ὅτι καὶ Χριστὸς ἅπαξ περὶ ἁμαρτιῶν ⸀ἔπαθεν, δίκαιος ὑπὲρ ἀδίκων, ἵνα ⸀ὑμᾶς προσαγάγῃ τῷ θεῷ, θανατωθεὶς μὲν σαρκὶ ζῳοποιηθεὶς δὲ πνεύματι·
-   = because | also | Christ | once | for | sins | — | [the] righteous | for | [the] unrighteous | so that | you | He might bring | - | to God | having been put to death | indeed | in [the] flesh | having been made alive | however | in [the] spirit
+   = because | also | Christ | once | for | sins | ~to suffer | [the] righteous | for | [the] unrighteous | so that | you | He might bring | - | to God | having been put to death | indeed | in [the] flesh | having been made alive | however | in [the] spirit
 3.19 ἐν ᾧ καὶ τοῖς ἐν φυλακῇ πνεύμασιν πορευθεὶς ἐκήρυξεν,
    = in | which | also | to the | in | prison | spirits | having gone | He preached
 3.20 ἀπειθήσασίν ποτε ὅτε ἀπεξεδέχετο ἡ τοῦ θεοῦ μακροθυμία ἐν ἡμέραις Νῶε κατασκευαζομένης κιβωτοῦ εἰς ἣν ⸀ὀλίγοι, τοῦτ’ ἔστιν ὀκτὼ ψυχαί, διεσώθησαν δι’ ὕδατος.
@@ -187,7 +187,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 5.1 Πρεσβυτέρους ⸀οὖν ἐν ὑμῖν παρακαλῶ ὁ συμπρεσβύτερος καὶ μάρτυς τῶν τοῦ Χριστοῦ παθημάτων, ὁ καὶ τῆς μελλούσης ἀποκαλύπτεσθαι δόξης κοινωνός,
    = Elders | - | among | you | I exhort | - | a fellow elder | and | witness | of the | - | of Christ | sufferings | who [am] | also | of the | being about | to be revealed | glory | partaker
 5.2 ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ, ⸀ἐπισκοποῦντες μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ⸂κατὰ θεόν⸃, μηδὲ αἰσχροκερδῶς ἀλλὰ προθύμως,
-   = Shepherd | the | among | you | flock | - | of God | — | not | under compulsion | but | willingly | according to | God | and not | for base gain | but | eagerly
+   = Shepherd | the | among | you | flock | - | of God | ~observing | not | under compulsion | but | willingly | according to | God | and not | for base gain | but | eagerly
 5.3 μηδ’ ὡς κατακυριεύοντες τῶν κλήρων ἀλλὰ τύποι γινόμενοι τοῦ ποιμνίου·
    = not | as | exercising lordship over | - | those in your charge | but | examples | being | to the | flock
 5.4 καὶ φανερωθέντος τοῦ ἀρχιποίμενος κομιεῖσθε τὸν ἀμαράντινον τῆς δόξης στέφανον.

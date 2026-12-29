@@ -1,6 +1,6 @@
 # 2Tim: plain text
 
-Original text, without the markers of the matrix, with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
+Original text, without the markers of the matrix, with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0; a gloss marked ~ is the commonest gloss of the same lemma elsewhere, used where macula gives none). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
 
 1.1 Παῦλος ἀπόστολος ⸂Χριστοῦ Ἰησοῦ⸃ διὰ θελήματος θεοῦ κατ’ ἐπαγγελίαν ζωῆς τῆς ἐν Χριστῷ Ἰησοῦ
    = Paul | an apostle | of Christ | Jesus | by | [the] will | of God | according to | [the] promise | of life | - | in | Christ | Jesus
@@ -65,7 +65,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 2.13 εἰ ἀπιστοῦμεν, ἐκεῖνος πιστὸς μένει· ⸀ἀρνήσασθαι ἑαυτὸν οὐ δύναται.
    = if | we are faithless | He | faithful | remains | to deny | Himself | not | He is able
 2.14 Ταῦτα ὑπομίμνῃσκε, διαμαρτυρόμενος ἐνώπιον τοῦ ⸀κυρίου, μὴ λογομαχεῖν, ⸀ἐπ’ οὐδὲν χρήσιμον, ἐπὶ καταστροφῇ τῶν ἀκουόντων.
-   = These things | remind [them] | solemnly charging [them] | before | - | — | not | to quarrel about words | for | nothing | profitable | [but] to | [the] subversion | of those | hearing
+   = These things | remind [them] | solemnly charging [them] | before | - | ~Lord | not | to quarrel about words | for | nothing | profitable | [but] to | [the] subversion | of those | hearing
 2.15 σπούδασον σεαυτὸν δόκιμον παραστῆσαι τῷ θεῷ, ἐργάτην ἀνεπαίσχυντον, ὀρθοτομοῦντα τὸν λόγον τῆς ἀληθείας.
    = Hasten | yourself | approved | to present | - | to God | a workman | not ashamed | accurately handling | the | word | - | of truth
 2.16 τὰς δὲ βεβήλους κενοφωνίας περιΐστασο· ἐπὶ πλεῖον γὰρ προκόψουσιν ἀσεβείας,

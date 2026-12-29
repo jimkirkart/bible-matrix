@@ -1,6 +1,6 @@
 # Phil: compact text
 
-Original text with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0) and the Pass 2 passage markers (▶). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
+Original text with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0; a gloss marked ~ is the commonest gloss of the same lemma elsewhere, used where macula gives none) and the Pass 2 passage markers (▶). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
 
 
 ▶ Phil.1.1a (1.1–1.2)
@@ -63,7 +63,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 1.23 συνέχομαι δὲ ἐκ τῶν δύο, τὴν ἐπιθυμίαν ἔχων εἰς τὸ ἀναλῦσαι καὶ σὺν Χριστῷ εἶναι, πολλῷ ⸀γὰρ μᾶλλον κρεῖσσον,
    = I am pressed | however | between | the | two | the | desire | having | for [myself] | - | to depart | and | with | Christ | to be | very much | for | more | better
 1.24 τὸ δὲ ἐπιμένειν ⸀ἐν τῇ σαρκὶ ἀναγκαιότερον δι’ ὑμᾶς.
-   = - | but | to remain | — | the | flesh | [is] more necessary | for the sake of | you
+   = - | but | to remain | ~in | the | flesh | [is] more necessary | for the sake of | you
 
 ▶ Phil.1.25a (1.25–1.26)
 1.25 καὶ τοῦτο πεποιθὼς οἶδα ὅτι μενῶ καὶ ⸀παραμενῶ πᾶσιν ὑμῖν εἰς τὴν ὑμῶν προκοπὴν καὶ χαρὰν τῆς πίστεως,
@@ -179,7 +179,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 3.7 Ἀλλὰ ἅτινα ἦν μοι κέρδη, ταῦτα ἥγημαι διὰ τὸν Χριστὸν ζημίαν.
    = But | whatever things | were | to me | gain | these | I have esteemed | because of | - | Christ | loss
 3.8 ἀλλὰ ⸀μενοῦνγε καὶ ἡγοῦμαι πάντα ζημίαν εἶναι διὰ τὸ ὑπερέχον τῆς γνώσεως Χριστοῦ Ἰησοῦ τοῦ κυρίου μου δι’ ὃν τὰ πάντα ἐζημιώθην, καὶ ἡγοῦμαι ⸀σκύβαλα ἵνα Χριστὸν κερδήσω
-   = But | — | also | I count | all things | loss | to be | because of | the | excelling | - | knowledge | of Christ | Jesus | the | Lord | of me | because of | whom | - | all things | I have lost | and | esteem [them] | rubbish | that | Christ | I may gain
+   = But | ~but rather | also | I count | all things | loss | to be | because of | the | excelling | - | knowledge | of Christ | Jesus | the | Lord | of me | because of | whom | - | all things | I have lost | and | esteem [them] | rubbish | that | Christ | I may gain
 3.9 καὶ εὑρεθῶ ἐν αὐτῷ, μὴ ἔχων ἐμὴν δικαιοσύνην τὴν ἐκ νόμου ἀλλὰ τὴν διὰ πίστεως Χριστοῦ, τὴν ἐκ θεοῦ δικαιοσύνην ἐπὶ τῇ πίστει,
    = and | be found | in | Him | not | having | my own | righteousness | which [is] | of | [the] Law | but | that | through | faith | from Christ | the | of | God | righteousness | on the basis of | - | faith
 3.10 τοῦ γνῶναι αὐτὸν καὶ τὴν δύναμιν τῆς ἀναστάσεως αὐτοῦ καὶ ⸀κοινωνίαν παθημάτων αὐτοῦ, ⸀συμμορφιζόμενος τῷ θανάτῳ αὐτοῦ,
@@ -191,7 +191,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 3.12 Οὐχ ὅτι ἤδη ἔλαβον ἢ ἤδη τετελείωμαι, διώκω δὲ εἰ καὶ καταλάβω, ἐφ’ ᾧ καὶ κατελήμφθην ὑπὸ ⸀Χριστοῦ.
    = Not | that | already | I have obtained [it] | or | already | have been perfected | I am pursuing | however | if | also | I may lay hold | of | that for which | also | I was laid hold of | by | Christ
 3.13 ἀδελφοί, ἐγὼ ἐμαυτὸν ⸀οὐ λογίζομαι κατειληφέναι· ἓν δέ, τὰ μὲν ὀπίσω ἐπιλανθανόμενος τοῖς δὲ ἔμπροσθεν ἐπεκτεινόμενος,
-   = Brothers | I | myself | — | do consider | to have taken hold [of it] | One thing | however | The things | indeed | behind | forgetting | to the things | now | ahead | reaching forward
+   = Brothers | I | myself | ~not | do consider | to have taken hold [of it] | One thing | however | The things | indeed | behind | forgetting | to the things | now | ahead | reaching forward
 3.14 κατὰ σκοπὸν διώκω ⸀εἰς τὸ βραβεῖον τῆς ἄνω κλήσεως τοῦ θεοῦ ἐν Χριστῷ Ἰησοῦ.
    = toward | [the] goal | I press on | for | the | prize | of the | upward | calling | - | of God | in | Christ | Jesus
 

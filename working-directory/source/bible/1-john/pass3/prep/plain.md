@@ -1,6 +1,6 @@
 # 1John: plain text
 
-Original text, without the markers of the matrix, with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
+Original text, without the markers of the matrix, with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0; a gloss marked ~ is the commonest gloss of the same lemma elsewhere, used where macula gives none). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
 
 1.1 Ὃ ἦν ἀπ’ ἀρχῆς, ὃ ἀκηκόαμεν, ὃ ἑωράκαμεν τοῖς ὀφθαλμοῖς ἡμῶν, ὃ ἐθεασάμεθα καὶ αἱ χεῖρες ἡμῶν ἐψηλάφησαν, περὶ τοῦ λόγου τῆς ζωῆς—
    = That which | was | from | [the] beginning | that which | we have heard | that which | we have seen | with the | eyes | of us | that which | we have gazed upon | and | the | hands | of us | have handled | concerning | the | Word | - | of life
@@ -121,7 +121,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 3.20 ὅτι ἐὰν καταγινώσκῃ ἡμῶν ἡ καρδία, ὅτι μείζων ἐστὶν ὁ θεὸς τῆς καρδίας ἡμῶν καὶ γινώσκει πάντα.
    = that | if | should condemn [us] | our | - | heart | that | greater than | is | - | God | the | heart | of us | and | He knows | all things
 3.21 ἀγαπητοί, ἐὰν ἡ καρδία ⸂μὴ καταγινώσκῃ ἡμῶν⸃, παρρησίαν ἔχομεν πρὸς τὸν θεόν,
-   = Beloved | if | the | heart | not | should condemn [us] | — | confidence | we have | toward | - | God
+   = Beloved | if | the | heart | not | should condemn [us] | ~Me | confidence | we have | toward | - | God
 3.22 καὶ ὃ ⸀ἐὰν αἰτῶμεν λαμβάνομεν ⸀ἀπ’ αὐτοῦ, ὅτι τὰς ἐντολὰς αὐτοῦ τηροῦμεν καὶ τὰ ἀρεστὰ ἐνώπιον αὐτοῦ ποιοῦμεν.
    = and | whatever | if | we might ask | we receive | from | Him | because | the | commandments | of Him | we keep | and | the things | pleasing | before | Him | we do
 3.23 καὶ αὕτη ἐστὶν ἡ ἐντολὴ αὐτοῦ, ἵνα ⸀πιστεύσωμεν τῷ ὀνόματι τοῦ υἱοῦ αὐτοῦ Ἰησοῦ Χριστοῦ καὶ ἀγαπῶμεν ἀλλήλους, καθὼς ἔδωκεν ἐντολὴν ⸀ἡμῖν.
@@ -171,7 +171,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 4.21 καὶ ταύτην τὴν ἐντολὴν ἔχομεν ἀπ’ αὐτοῦ, ἵνα ὁ ἀγαπῶν τὸν θεὸν ἀγαπᾷ καὶ τὸν ἀδελφὸν αὐτοῦ.
    = And | this | the | commandment | we have | from | Him | that | the [one] | loving | - | God | should love | also | the | brother | of him
 5.1 Πᾶς ὁ πιστεύων ὅτι Ἰησοῦς ἐστιν ὁ χριστὸς ἐκ τοῦ θεοῦ γεγέννηται, καὶ πᾶς ὁ ἀγαπῶν τὸν γεννήσαντα ἀγαπᾷ ⸀καὶ τὸν γεγεννημένον ἐξ αὐτοῦ.
-   = Everyone | - | believing | that | Jesus | is | the | Christ | of | - | God | has been born | and | everyone | - | loving | the [One] | having begotten [Him] | loves | — | the [one] | having been begotten | from | Him
+   = Everyone | - | believing | that | Jesus | is | the | Christ | of | - | God | has been born | and | everyone | - | loving | the [One] | having begotten [Him] | loves | ~and | the [one] | having been begotten | from | Him
 5.2 ἐν τούτῳ γινώσκομεν ὅτι ἀγαπῶμεν τὰ τέκνα τοῦ θεοῦ, ὅταν τὸν θεὸν ἀγαπῶμεν καὶ τὰς ἐντολὰς αὐτοῦ ⸀ποιῶμεν·
    = By | this | we know | that | we love | the | children | - | of God | when | - | God | we love | and | the | commandments | of Him | keep
 5.3 αὕτη γάρ ἐστιν ἡ ἀγάπη τοῦ θεοῦ ἵνα τὰς ἐντολὰς αὐτοῦ τηρῶμεν, καὶ αἱ ἐντολαὶ αὐτοῦ βαρεῖαι οὐκ εἰσίν,
@@ -179,7 +179,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 5.4 ὅτι πᾶν τὸ γεγεννημένον ἐκ τοῦ θεοῦ νικᾷ τὸν κόσμον. καὶ αὕτη ἐστὶν ἡ νίκη ἡ νικήσασα τὸν κόσμον, ἡ πίστις ἡμῶν·
    = For | everyone | - | having been born | of | - | God | overcomes | the | world | and | this | is | the | victory | - | having overcome | the | world | the | faith | of us
 5.5 τίς ⸂δέ ἐστιν⸃ ὁ νικῶν τὸν κόσμον εἰ μὴ ὁ πιστεύων ὅτι Ἰησοῦς ἐστιν ὁ υἱὸς τοῦ θεοῦ;
-   = Who | — | is | the [one] | overcoming | the | world | if | not | the [one] | believing | that | Jesus | is | the | Son | - | of God
+   = Who | ~now | is | the [one] | overcoming | the | world | if | not | the [one] | believing | that | Jesus | is | the | Son | - | of God
 5.6 Οὗτός ἐστιν ὁ ἐλθὼν δι’ ὕδατος καὶ αἵματος, Ἰησοῦς Χριστός· οὐκ ἐν τῷ ὕδατι μόνον ἀλλ’ ἐν τῷ ὕδατι καὶ ⸀ἐν τῷ αἵματι· καὶ τὸ πνεῦμά ἐστιν τὸ μαρτυροῦν, ὅτι τὸ πνεῦμά ἐστιν ἡ ἀλήθεια.
    = This | is | the [One] | having come | by | water | and | blood | Jesus | Christ | not | by | - | water | only | but | by | - | water | and | by | - | blood | And | the | Spirit | is | the [One] | testifying | because | the | Spirit | is | the | truth
 5.7 ὅτι τρεῖς εἰσιν οἱ μαρτυροῦντες,

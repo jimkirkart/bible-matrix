@@ -1,6 +1,6 @@
 # Heb: compact text
 
-Original text with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0) and the Pass 2 passage markers (▶). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
+Original text with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0; a gloss marked ~ is the commonest gloss of the same lemma elsewhere, used where macula gives none) and the Pass 2 passage markers (▶). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
 
 
 ▶ Heb.1.1b (1.1–1.4)
@@ -9,7 +9,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 1.2 ἐπ’ ἐσχάτου τῶν ἡμερῶν τούτων ἐλάλησεν ἡμῖν ἐν υἱῷ, ὃν ἔθηκεν κληρονόμον πάντων, δι’ οὗ καὶ ⸂ἐποίησεν τοὺς αἰῶνας⸃·
    = in | last | - | days | these | has spoken | to us | in | [His] Son | whom | He appointed | heir | of all things | through | whom | also | He made | the | ages
 1.3 ὃς ὢν ἀπαύγασμα τῆς δόξης καὶ χαρακτὴρ τῆς ὑποστάσεως αὐτοῦ, φέρων τε τὰ πάντα τῷ ῥήματι τῆς δυνάμεως, ⸂δι’ αὑτοῦ⸃ καθαρισμὸν ⸂τῶν ἁμαρτιῶν ποιησάμενος⸃ ἐκάθισεν ἐν δεξιᾷ τῆς μεγαλωσύνης ἐν ὑψηλοῖς,
-   = who | being | [the] radiance | of [His] | glory | and | [the] exact expression | of the | substance | of Him | upholding | then | - | all things | by the | word | of the | power | — | of Himself | [the] purification | - | of sins | having made | sat down | at | [the] right hand | of the | Majesty | on | high
+   = who | being | [the] radiance | of [His] | glory | and | [the] exact expression | of the | substance | of Him | upholding | then | - | all things | by the | word | of the | power | ~through | of Himself | [the] purification | - | of sins | having made | sat down | at | [the] right hand | of the | Majesty | on | high
 1.4 τοσούτῳ κρείττων γενόμενος τῶν ἀγγέλων ὅσῳ διαφορώτερον παρ’ αὐτοὺς κεκληρονόμηκεν ὄνομα.
    = By so much | superior | having become | to the | angels | as much as | more excellent | beyond | theirs | He has inherited | a name
 
@@ -21,7 +21,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 1.7 καὶ πρὸς μὲν τοὺς ἀγγέλους λέγει· Ὁ ποιῶν τοὺς ἀγγέλους αὐτοῦ πνεύματα, καὶ τοὺς λειτουργοὺς αὐτοῦ πυρὸς φλόγα·
    = And | as to | indeed | the | angels | He says | The [One] | making | the | angels | of Him | winds | and | the | ministers | of Him | of fire | a flame
 1.8 πρὸς δὲ τὸν υἱόν· Ὁ θρόνος σου ὁ θεὸς εἰς τὸν αἰῶνα τοῦ αἰῶνος, ⸂καὶ ἡ ῥάβδος τῆς εὐθύτητος⸃ ῥάβδος τῆς βασιλείας ⸀σου.
-   = Unto | however | the | Son | The | throne | of You | O | God | [is] to | the | age | of the | age | and | the | scepter | of | righteousness [is] | [the] scepter | of the | kingdom | —
+   = Unto | however | the | Son | The | throne | of You | O | God | [is] to | the | age | of the | age | and | the | scepter | of | righteousness [is] | [the] scepter | of the | kingdom | ~you
 1.9 ἠγάπησας δικαιοσύνην καὶ ἐμίσησας ἀνομίαν· διὰ τοῦτο ἔχρισέν σε ὁ θεός, ὁ θεός σου, ἔλαιον ἀγαλλιάσεως παρὰ τοὺς μετόχους σου·
    = You have loved | righteousness | and | have hated | wickedness | because of | this | has anointed | You | - | God | the | God | of You | with [the] oil | of exultation | above | the | companions | of You
 1.10 καί· Σὺ κατ’ ἀρχάς, κύριε, τὴν γῆν ἐθεμελίωσας, καὶ ἔργα τῶν χειρῶν σού εἰσιν οἱ οὐρανοί·
@@ -55,7 +55,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 2.8 πάντα ὑπέταξας ὑποκάτω τῶν ποδῶν αὐτοῦ· ἐν ⸂τῷ γὰρ⸃ ⸀ὑποτάξαι τὰ πάντα οὐδὲν ἀφῆκεν αὐτῷ ἀνυπότακτον. νῦν δὲ οὔπω ὁρῶμεν αὐτῷ τὰ πάντα ὑποτεταγμένα·
    = all things | You have put in subjection | under | the | feet | of him | In | - | for | subjecting | - | all things | nothing | He left | to him | unsubject | At present | however | not yet | do we see | to him | - | all things | having been subjected
 2.9 τὸν δὲ βραχύ τι παρ’ ἀγγέλους ἠλαττωμένον βλέπομεν Ἰησοῦν διὰ τὸ πάθημα τοῦ θανάτου δόξῃ καὶ τιμῇ ἐστεφανωμένον, ὅπως ⸀χωρὶς θεοῦ ὑπὲρ παντὸς γεύσηται θανάτου.
-   = Who | however | a little | one | than | [the] angels | having been made lower | we see | Jesus | because of | the | suffering | - | of death | with glory | and | with honor | having been crowned | so that | — | of God | for | everyone | He might taste | death
+   = Who | however | a little | one | than | [the] angels | having been made lower | we see | Jesus | because of | the | suffering | - | of death | with glory | and | with honor | having been crowned | so that | ~apart from | of God | for | everyone | He might taste | death
 
 ▶ Heb.2.10b (2.10–2.13)
 2.10 Ἔπρεπεν γὰρ αὐτῷ, δι’ ὃν τὰ πάντα καὶ δι’ οὗ τὰ πάντα, πολλοὺς υἱοὺς εἰς δόξαν ἀγαγόντα τὸν ἀρχηγὸν τῆς σωτηρίας αὐτῶν διὰ παθημάτων τελειῶσαι.
@@ -91,7 +91,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 3.5 καὶ Μωϋσῆς μὲν πιστὸς ἐν ὅλῳ τῷ οἴκῳ αὐτοῦ ὡς θεράπων εἰς μαρτύριον τῶν λαληθησομένων,
    = And | Moses | indeed | [was] faithful | in | all | the | house | of Him | as | a servant | unto | a testimony | of the things | going to be spoken
 3.6 Χριστὸς δὲ ὡς υἱὸς ἐπὶ τὸν οἶκον αὐτοῦ· ⸀ὃς οἶκός ἐσμεν ἡμεῖς, ⸀ἐὰν τὴν παρρησίαν καὶ τὸ καύχημα τῆς ⸀ἐλπίδος κατάσχωμεν.
-   = Christ | however | as | [the] Son | over | the | house | of Him | — | house | are | we | if indeed | [our] | confidence | and | the | boast | of [our] | hope | we should hold
+   = Christ | however | as | [the] Son | over | the | house | of Him | ~which | house | are | we | if indeed | [our] | confidence | and | the | boast | of [our] | hope | we should hold
 
 ▶ Heb.3.7a (3.7–3.11)
 3.7 Διό, καθὼς λέγει τὸ πνεῦμα τὸ ἅγιον· Σήμερον ἐὰν τῆς φωνῆς αὐτοῦ ἀκούσητε,
@@ -129,7 +129,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 4.1 Φοβηθῶμεν οὖν μήποτε καταλειπομένης ἐπαγγελίας εἰσελθεῖν εἰς τὴν κατάπαυσιν αὐτοῦ δοκῇ τις ἐξ ὑμῶν ὑστερηκέναι·
    = We should fear | therefore | — | left remaining | of the promise | to enter | into | the | rest | of Him | should seem | any | of | you | to have fallen short
 4.2 καὶ γάρ ἐσμεν εὐηγγελισμένοι καθάπερ κἀκεῖνοι, ἀλλ’ οὐκ ὠφέλησεν ὁ λόγος τῆς ἀκοῆς ἐκείνους, μὴ ⸀συγκεκερασμένους τῇ πίστει τοῖς ἀκούσασιν.
-   = And | for | we are [those] | having had the gospel preached | just as | they [did] | but | not | did profit | the | message | of [their] | hearing | them | not | — | the | faith | of those | having heard
+   = And | for | we are [those] | having had the gospel preached | just as | they [did] | but | not | did profit | the | message | of [their] | hearing | them | not | ~has composed | the | faith | of those | having heard
 4.3 εἰσερχόμεθα γὰρ ⸀εἰς κατάπαυσιν οἱ πιστεύσαντες, καθὼς εἴρηκεν· Ὡς ὤμοσα ἐν τῇ ὀργῇ μου, Εἰ εἰσελεύσονται εἰς τὴν κατάπαυσίν μου, καίτοι τῶν ἔργων ἀπὸ καταβολῆς κόσμου γενηθέντων,
    = We enter | for | into | rest | those | having believed | as | He has said | So | I swore | in | the | wrath | of me | Not | shall they enter | into | the | rest | of Me | And yet | the | works | from | [the] foundation | of [the] world | have been finished
 4.4 εἴρηκεν γάρ που περὶ τῆς ἑβδόμης οὕτως· Καὶ κατέπαυσεν ὁ θεὸς ἐν τῇ ἡμέρᾳ τῇ ἑβδόμῃ ἀπὸ πάντων τῶν ἔργων αὐτοῦ,
@@ -199,7 +199,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 6.1 Διὸ ἀφέντες τὸν τῆς ἀρχῆς τοῦ Χριστοῦ λόγον ἐπὶ τὴν τελειότητα φερώμεθα, μὴ πάλιν θεμέλιον καταβαλλόμενοι μετανοίας ἀπὸ νεκρῶν ἔργων, καὶ πίστεως ἐπὶ θεόν,
    = Therefore | having left | the | - | beginning | of the | Christ | teaching | to | - | maturity | we should go on | not | again | a foundation | laying | of repentance | from | dead | works | and | faith | in | God
 6.2 βαπτισμῶν ⸀διδαχὴν ἐπιθέσεώς τε χειρῶν, ἀναστάσεώς ⸀τε νεκρῶν καὶ κρίματος αἰωνίου.
-   = about baptisms | instruction | of laying on | then | of hands | of [the] resurrection | — | of [the] dead | and | of judgment | eternal
+   = about baptisms | instruction | of laying on | then | of hands | of [the] resurrection | ~then | of [the] dead | and | of judgment | eternal
 6.3 καὶ τοῦτο ⸀ποιήσομεν ἐάνπερ ἐπιτρέπῃ ὁ θεός.
    = And | this | we will do | if | permits | - | God
 
@@ -261,7 +261,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 7.8 καὶ ὧδε μὲν δεκάτας ἀποθνῄσκοντες ἄνθρωποι λαμβάνουσιν, ἐκεῖ δὲ μαρτυρούμενος ὅτι ζῇ.
    = And | here | indeed | tithes | dying | men | receive | in that place | however | it is testified | that | he lives on
 7.9 καὶ ὡς ἔπος εἰπεῖν, δι’ Ἀβραὰμ καὶ Λευὶ ὁ δεκάτας λαμβάνων δεδεκάτωται,
-   = And | so | a word | to speak | through | Abraham | also | — | the [one] | tithes | receiving | paid the tithe
+   = And | so | a word | to speak | through | Abraham | also | ~of Levi | the [one] | tithes | receiving | paid the tithe
 7.10 ἔτι γὰρ ἐν τῇ ὀσφύϊ τοῦ πατρὸς ἦν ὅτε συνήντησεν αὐτῷ ⸀Μελχισέδεκ.
    = Still | for | in | the | loin | of [his] | father | he was | when | met | him | Melchizedek
 
@@ -321,7 +321,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 8.5 (οἵτινες ὑποδείγματι καὶ σκιᾷ λατρεύουσιν τῶν ἐπουρανίων, καθὼς κεχρημάτισται Μωϋσῆς μέλλων ἐπιτελεῖν τὴν σκηνήν, Ὅρα γάρ, φησίν, ποιήσεις πάντα κατὰ τὸν τύπον τὸν δειχθέντα σοι ἐν τῷ ὄρει)·
    = who | a copy | and | shadow | serve | of the | heavenly | as | was divinely instructed | Moses | being about | to complete | the | tabernacle | See that | for | He says | you shall make | all things | according to | the | pattern | - | having been shown | you | in | the | mountain
 8.6 ⸀νυνὶ δὲ διαφορωτέρας τέτυχεν λειτουργίας, ὅσῳ καὶ κρείττονός ἐστιν διαθήκης μεσίτης, ἥτις ἐπὶ κρείττοσιν ἐπαγγελίαις νενομοθέτηται.
-   = — | however | more excellent | He has obtained | a ministry | as much as | also | of a better | He is | covenant | [the] mediator | which | upon | better | promises | has been enacted
+   = ~Now | however | more excellent | He has obtained | a ministry | as much as | also | of a better | He is | covenant | [the] mediator | which | upon | better | promises | has been enacted
 
 ▶ Heb.8.7b (8.7–8.13)
 8.7 Εἰ γὰρ ἡ πρώτη ἐκείνη ἦν ἄμεμπτος, οὐκ ἂν δευτέρας ἐζητεῖτο τόπος·
@@ -529,11 +529,11 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ Heb.11.13a (11.13–11.16)
 11.13 Κατὰ πίστιν ἀπέθανον οὗτοι πάντες, μὴ ⸀λαβόντες τὰς ἐπαγγελίας, ἀλλὰ πόρρωθεν αὐτὰς ἰδόντες καὶ ἀσπασάμενοι, καὶ ὁμολογήσαντες ὅτι ξένοι καὶ παρεπίδημοί εἰσιν ἐπὶ τῆς γῆς.
-   = In | faith | died | these | all | not | — | the | promises | but | from afar | them | having seen | and | having embraced [them] | and | having confessed | that | strangers | and | sojourners | they are | on | the | earth
+   = In | faith | died | these | all | not | ~having taken | the | promises | but | from afar | them | having seen | and | having embraced [them] | and | having confessed | that | strangers | and | sojourners | they are | on | the | earth
 11.14 οἱ γὰρ τοιαῦτα λέγοντες ἐμφανίζουσιν ὅτι πατρίδα ἐπιζητοῦσιν.
    = Those | for | such things | saying | make manifest | that [their] | own country | they are seeking
 11.15 καὶ εἰ μὲν ἐκείνης ⸀μνημονεύουσιν ἀφ’ ἧς ⸀ἐξέβησαν, εἶχον ἂν καιρὸν ἀνακάμψαι·
-   = And | if | indeed | that | — | from | where | they came out | they would have had | - | opportunity | to return
+   = And | if | indeed | that | ~Remember | from | where | they came out | they would have had | - | opportunity | to return
 11.16 νῦν δὲ κρείττονος ὀρέγονται, τοῦτ’ ἔστιν ἐπουρανίου. διὸ οὐκ ἐπαισχύνεται αὐτοὺς ὁ θεὸς θεὸς ἐπικαλεῖσθαι αὐτῶν, ἡτοίμασεν γὰρ αὐτοῖς πόλιν.
    = Now | however | a better [one] | they stretch forward to | that | is | a heavenly [one] | Therefore | not | is ashamed of | them | - | God | God | to be called | of them | He has prepared | indeed | for them | a city
 
@@ -607,7 +607,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 12.2 ἀφορῶντες εἰς τὸν τῆς πίστεως ἀρχηγὸν καὶ τελειωτὴν Ἰησοῦν, ὃς ἀντὶ τῆς προκειμένης αὐτῷ χαρᾶς ὑπέμεινεν σταυρὸν αἰσχύνης καταφρονήσας, ἐν δεξιᾷ τε τοῦ θρόνου τοῦ θεοῦ κεκάθικεν.
    = looking | to | the | of [our] | faith | founder | and | perfecter | Jesus | who | in view of | the | lying before | Him | joy | endured | [the] cross | [its] shame | having despised | at | right hand | and | of the | throne | - | of God | sat down
 12.3 Ἀναλογίσασθε γὰρ τὸν τοιαύτην ὑπομεμενηκότα ὑπὸ τῶν ἁμαρτωλῶν εἰς ⸀ἑαυτοὺς ἀντιλογίαν, ἵνα μὴ κάμητε ταῖς ψυχαῖς ὑμῶν ἐκλυόμενοι.
-   = Consider fully | for | the [One] | such great | having endured | from | - | sinners | against | — | hostility | so that | not | you shall grow weary | in the | souls | of you | fainting
+   = Consider fully | for | the [One] | such great | having endured | from | - | sinners | against | ~them | hostility | so that | not | you shall grow weary | in the | souls | of you | fainting
 
 ▶ Heb.12.4b (12.4–12.11)
 12.4 οὔπω μέχρις αἵματος ἀντικατέστητε πρὸς τὴν ἁμαρτίαν ἀνταγωνιζόμενοι,
@@ -625,7 +625,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 12.10 οἱ μὲν γὰρ πρὸς ὀλίγας ἡμέρας κατὰ τὸ δοκοῦν αὐτοῖς ἐπαίδευον, ὁ δὲ ἐπὶ τὸ συμφέρον εἰς τὸ μεταλαβεῖν τῆς ἁγιότητος αὐτοῦ.
    = - | Truly | indeed | for | a few | days | according to | that | seeming good | to them | they were disciplining [us] | - | but [He] | for | [our] | benefitting | in order | - | to share | of the | holiness | of Him
 12.11 πᾶσα ⸀δὲ παιδεία πρὸς μὲν τὸ παρὸν οὐ δοκεῖ χαρᾶς εἶναι ἀλλὰ λύπης, ὕστερον δὲ καρπὸν εἰρηνικὸν τοῖς δι’ αὐτῆς γεγυμνασμένοις ἀποδίδωσιν δικαιοσύνης.
-   = All | — | discipline | for | indeed | those | being present | not | seems | of joy | to be | but | of grief | afterward | however | [the] fruit | peaceable | to those | by | it | having been trained | it yields | of righteousness
+   = All | ~now | discipline | for | indeed | those | being present | not | seems | of joy | to be | but | of grief | afterward | however | [the] fruit | peaceable | to those | by | it | having been trained | it yields | of righteousness
 
 ▶ Heb.12.12a (12.12–12.13)
 12.12 Διὸ τὰς παρειμένας χεῖρας καὶ τὰ παραλελυμένα γόνατα ἀνορθώσατε,
@@ -637,7 +637,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 12.14 Εἰρήνην διώκετε μετὰ πάντων, καὶ τὸν ἁγιασμόν, οὗ χωρὶς οὐδεὶς ὄψεται τὸν κύριον,
    = Peace | pursue | with | all | and | - | holiness | which | without | no one | will see | the | Lord
 12.15 ἐπισκοποῦντες μή τις ὑστερῶν ἀπὸ τῆς χάριτος τοῦ θεοῦ, μή τις ῥίζα πικρίας ἄνω φύουσα ἐνοχλῇ καὶ ⸂δι’ αὐτῆς⸃ μιανθῶσιν ⸀πολλοί,
-   = observing | lest | any | be failing | of | the | grace | - | of God | lest | any | root | of bitterness | up | springing | should trouble [you] | and | by | — | might be defiled | many
+   = observing | lest | any | be failing | of | the | grace | - | of God | lest | any | root | of bitterness | up | springing | should trouble [you] | and | by | ~Him | might be defiled | many
 12.16 μή τις πόρνος ἢ βέβηλος ὡς Ἠσαῦ, ὃς ἀντὶ βρώσεως μιᾶς ἀπέδετο τὰ πρωτοτόκια ⸀ἑαυτοῦ.
    = lest [there be] | any | fornicator | or | profane person | as | Esau | who | for | meal | one | sold | the | birthright | of himself
 12.17 ἴστε γὰρ ὅτι καὶ μετέπειτα θέλων κληρονομῆσαι τὴν εὐλογίαν ἀπεδοκιμάσθη, μετανοίας γὰρ τόπον οὐχ εὗρεν, καίπερ μετὰ δακρύων ἐκζητήσας αὐτήν.

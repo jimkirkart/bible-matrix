@@ -1,6 +1,6 @@
 # 2Cor: plain text
 
-Original text, without the markers of the matrix, with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
+Original text, without the markers of the matrix, with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0; a gloss marked ~ is the commonest gloss of the same lemma elsewhere, used where macula gives none). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
 
 1.1 Παῦλος ἀπόστολος ⸂Χριστοῦ Ἰησοῦ⸃ διὰ θελήματος θεοῦ καὶ Τιμόθεος ὁ ἀδελφὸς τῇ ἐκκλησίᾳ τοῦ θεοῦ τῇ οὔσῃ ἐν Κορίνθῳ, σὺν τοῖς ἁγίοις πᾶσιν τοῖς οὖσιν ἐν ὅλῃ τῇ Ἀχαΐᾳ·
    = Paul | apostle | of Christ | Jesus | by | [the] will | of God | and | Timothy | the | brother | To the | church | - | of God | - | being | in | Corinth | with | the | saints | all | - | being | in | all | - | Achaia
@@ -51,7 +51,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 1.24 οὐχ ὅτι κυριεύομεν ὑμῶν τῆς πίστεως, ἀλλὰ συνεργοί ἐσμεν τῆς χαρᾶς ὑμῶν, τῇ γὰρ πίστει ἑστήκατε.
    = Not | that | we lord it over | your | - | faith | but | fellow workers | are | of the | joy | with you | in the | for | faith | you stand firm
 2.1 ἔκρινα ⸀γὰρ ἐμαυτῷ τοῦτο, τὸ μὴ πάλιν ἐν λύπῃ πρὸς ὑμᾶς ἐλθεῖν·
-   = I judged | — | within myself | this | - | not | again | in | grief | to | you | to come
+   = I judged | ~for | within myself | this | - | not | again | in | grief | to | you | to come
 2.2 εἰ γὰρ ἐγὼ λυπῶ ὑμᾶς, καὶ ⸀τίς ὁ εὐφραίνων με εἰ μὴ ὁ λυπούμενος ἐξ ἐμοῦ;
    = If | for | I | grieve | you | again | who | - | is gladdening | me | if | not | the [one] | being grieved | by | me
 2.3 καὶ ⸀ἔγραψα τοῦτο αὐτὸ ἵνα μὴ ἐλθὼν λύπην ⸀σχῶ ἀφ’ ὧν ἔδει με χαίρειν, πεποιθὼς ἐπὶ πάντας ὑμᾶς ὅτι ἡ ἐμὴ χαρὰ πάντων ὑμῶν ἐστιν.
@@ -101,7 +101,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 3.8 πῶς οὐχὶ μᾶλλον ἡ διακονία τοῦ πνεύματος ἔσται ἐν δόξῃ;
    = how | not | more | the | ministry | of the | Spirit | will be | in | glory
 3.9 εἰ γὰρ ⸂τῇ διακονίᾳ⸃ τῆς κατακρίσεως δόξα, πολλῷ μᾶλλον περισσεύει ἡ διακονία τῆς ⸀δικαιοσύνης δόξῃ.
-   = If | for | — | ministry | - | of condemnation [was] | glory | much | more | abounds | in the | ministry | - | of righteousness | [in] glory
+   = If | for | ~the | ministry | - | of condemnation [was] | glory | much | more | abounds | in the | ministry | - | of righteousness | [in] glory
 3.10 καὶ γὰρ οὐ δεδόξασται τὸ δεδοξασμένον ἐν τούτῳ τῷ μέρει ⸀εἵνεκεν τῆς ὑπερβαλλούσης δόξης·
    = Even | for | not | has been glorified | that | having been made glorious | in | this | - | respect | on account of | the | surpassing [it] | glory
 3.11 εἰ γὰρ τὸ καταργούμενον διὰ δόξης, πολλῷ μᾶλλον τὸ μένον ἐν δόξῃ.
@@ -153,7 +153,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 4.16 Διὸ οὐκ ⸀ἐγκακοῦμεν, ἀλλ’ εἰ καὶ ὁ ἔξω ἡμῶν ἄνθρωπος διαφθείρεται, ἀλλ’ ὁ ⸂ἔσω ἡμῶν⸃ ἀνακαινοῦται ἡμέρᾳ καὶ ἡμέρᾳ.
    = Therefore | not | we lose heart | but | if | indeed | the | outward | of us | man | is being brought to decay | yet | the | inner | of us | is being renewed | day | and | day
 4.17 τὸ γὰρ παραυτίκα ἐλαφρὸν τῆς θλίψεως ⸀ἡμῶν καθ’ ὑπερβολὴν εἰς ὑπερβολὴν αἰώνιον βάρος δόξης κατεργάζεται ἡμῖν,
-   = The | for | momentary | lightness | - | affliction | — | far | surpassing | to | excessiveness | an eternal | weight | of glory | is producing | for us
+   = The | for | momentary | lightness | - | affliction | ~Me | far | surpassing | to | excessiveness | an eternal | weight | of glory | is producing | for us
 4.18 μὴ σκοπούντων ἡμῶν τὰ βλεπόμενα ἀλλὰ τὰ μὴ βλεπόμενα, τὰ γὰρ βλεπόμενα πρόσκαιρα, τὰ δὲ μὴ βλεπόμενα αἰώνια.
    = not | are looking at | we | the things | being seen | but | the things | not | being seen | The things | for | being seen [are] | temporary | the things | however | not | being seen | [are] eternal
 5.1 Οἴδαμεν γὰρ ὅτι ἐὰν ἡ ἐπίγειος ἡμῶν οἰκία τοῦ σκήνους καταλυθῇ, οἰκοδομὴν ἐκ θεοῦ ἔχομεν οἰκίαν ἀχειροποίητον αἰώνιον ἐν τοῖς οὐρανοῖς.
@@ -261,7 +261,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 7.13 διὰ τοῦτο παρακεκλήμεθα. Ἐπὶ δὲ τῇ παρακλήσει ⸀ἡμῶν περισσοτέρως μᾶλλον ἐχάρημεν ἐπὶ τῇ χαρᾷ Τίτου, ὅτι ἀναπέπαυται τὸ πνεῦμα αὐτοῦ ἀπὸ πάντων ὑμῶν·
    = On account of | this | we have been comforted | Besides | now | the | comfort | of us | the more abundantly | rather | we have rejoiced | at | the | joy | of Titus | because | has been refreshed | the | spirit | of him | by | all | of you
 7.14 ὅτι εἴ τι αὐτῷ ὑπὲρ ὑμῶν κεκαύχημαι, οὐ κατῃσχύνθην, ἀλλ’ ὡς πάντα ἐν ἀληθείᾳ ἐλαλήσαμεν ὑμῖν, οὕτως καὶ ἡ καύχησις ἡμῶν ⸀ἡ ἐπὶ Τίτου ἀλήθεια ἐγενήθη.
-   = For | if | anything | to him | about | you | I have boasted | not | I was put to shame | but | as | all things | in | truth | we have spoken | to you | so | also | the | boasting | of us | — | to | Titus | truth | became
+   = For | if | anything | to him | about | you | I have boasted | not | I was put to shame | but | as | all things | in | truth | we have spoken | to you | so | also | the | boasting | of us | ~the | to | Titus | truth | became
 7.15 καὶ τὰ σπλάγχνα αὐτοῦ περισσοτέρως εἰς ὑμᾶς ἐστιν ἀναμιμνῃσκομένου τὴν πάντων ὑμῶν ὑπακοήν, ὡς μετὰ φόβου καὶ τρόμου ἐδέξασθε αὐτόν.
    = And | the | affections | of him | more abundantly | toward | you | are | remembering | the | of all | of you | obedience | how | with | fear | and | trembling | you received | him
 7.16 χαίρω ὅτι ἐν παντὶ θαρρῶ ἐν ὑμῖν.
@@ -303,7 +303,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 8.18 συνεπέμψαμεν δὲ μετ’ αὐτοῦ τὸν ἀδελφὸν οὗ ὁ ἔπαινος ἐν τῷ εὐαγγελίῳ διὰ πασῶν τῶν ἐκκλησιῶν—
    = We have sent | now | with | him | the | brother | whose | - | praise | [is] in | the | gospel | through | all | of the | churches
 8.19 οὐ μόνον δὲ ἀλλὰ καὶ χειροτονηθεὶς ὑπὸ τῶν ἐκκλησιῶν συνέκδημος ἡμῶν ⸀σὺν τῇ χάριτι ταύτῃ τῇ διακονουμένῃ ὑφ’ ἡμῶν πρὸς τὴν ⸀αὐτοῦ τοῦ κυρίου δόξαν καὶ προθυμίαν ἡμῶν—
-   = not | only | now | but | also | having been chosen | by | the | churches | fellow traveler | of us | — | - | grace | this | that [is] | being administered | by | us | toward | the | himself | of the | Lord | glory | and | readiness | of us
+   = not | only | now | but | also | having been chosen | by | the | churches | fellow traveler | of us | ~with | - | grace | this | that [is] | being administered | by | us | toward | the | himself | of the | Lord | glory | and | readiness | of us
 8.20 στελλόμενοι τοῦτο μή τις ἡμᾶς μωμήσηται ἐν τῇ ἁδρότητι ταύτῃ τῇ διακονουμένῃ ὑφ’ ἡμῶν,
    = avoiding | this | lest | anyone | us | should blame | in | the | abundance | this | - | being administered | by | us
 8.21 ⸂προνοοῦμεν γὰρ⸃ καλὰ οὐ μόνον ἐνώπιον κυρίου ἀλλὰ καὶ ἐνώπιον ἀνθρώπων.
@@ -333,7 +333,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 9.9 (καθὼς γέγραπται· Ἐσκόρπισεν, ἔδωκεν τοῖς πένησιν, ἡ δικαιοσύνη αὐτοῦ μένει εἰς τὸν αἰῶνα·
    = As | it has been written | He has scattered abroad | He has given | to the | poor | the | righteousness | of Him | abides | to | the | age
 9.10 ὁ δὲ ἐπιχορηγῶν ⸀σπόρον τῷ σπείροντι καὶ ἄρτον εἰς βρῶσιν ⸀χορηγήσει καὶ ⸀πληθυνεῖ τὸν σπόρον ὑμῶν καὶ ⸀αὐξήσει τὰ γενήματα τῆς δικαιοσύνης ὑμῶν·)
-   = The [One] | now | supplying | — | to him | sowing | and | bread | for | food | will supply | and | will multiply | the | seed for sowing | of you | and | will increase | the | fruits | of the | righteousness | of you
+   = The [One] | now | supplying | ~seed | to him | sowing | and | bread | for | food | will supply | and | will multiply | the | seed for sowing | of you | and | will increase | the | fruits | of the | righteousness | of you
 9.11 ἐν παντὶ πλουτιζόμενοι εἰς πᾶσαν ἁπλότητα, ἥτις κατεργάζεται δι’ ἡμῶν εὐχαριστίαν τῷ θεῷ—
    = in | every [way] | enriching you | to | all | generosity | which | produces | through | us | thanksgiving | - | to God
 9.12 ὅτι ἡ διακονία τῆς λειτουργίας ταύτης οὐ μόνον ἐστὶν προσαναπληροῦσα τὰ ὑστερήματα τῶν ἁγίων, ἀλλὰ καὶ περισσεύουσα διὰ πολλῶν εὐχαριστιῶν τῷ θεῷ—
@@ -385,7 +385,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 11.2 ζηλῶ γὰρ ὑμᾶς θεοῦ ζήλῳ, ἡρμοσάμην γὰρ ὑμᾶς ἑνὶ ἀνδρὶ παρθένον ἁγνὴν παραστῆσαι τῷ Χριστῷ·
    = I am jealous as to | for | you | of God | with [the] jealousy | I have betrothed | for | you | to one | husband | a virgin | pure | to present | - | to Christ
 11.3 φοβοῦμαι δὲ μή πως, ὡς ὁ ὄφις ⸂ἐξηπάτησεν Εὕαν⸃ ἐν τῇ πανουργίᾳ αὐτοῦ, ⸀φθαρῇ τὰ νοήματα ὑμῶν ἀπὸ τῆς ἁπλότητος ⸂καὶ τῆς ἁγνότητος⸃ τῆς εἰς τὸν Χριστόν.
-   = I am afraid | however | lest | by any means | as | the | serpent | deceived | Eve | in | the | craftiness | of him | might be corrupted | the | minds | of you | from | the | simplicity | and | the | purity | - | in | — | Christ
+   = I am afraid | however | lest | by any means | as | the | serpent | deceived | Eve | in | the | craftiness | of him | might be corrupted | the | minds | of you | from | the | simplicity | and | the | purity | - | in | ~the | Christ
 11.4 εἰ μὲν γὰρ ὁ ἐρχόμενος ἄλλον Ἰησοῦν κηρύσσει ὃν οὐκ ἐκηρύξαμεν, ἢ πνεῦμα ἕτερον λαμβάνετε ὃ οὐκ ἐλάβετε, ἢ εὐαγγέλιον ἕτερον ὃ οὐκ ἐδέξασθε, καλῶς ⸀ἀνέχεσθε.
    = If | indeed | for | the [one] | coming | another | Jesus | proclaims | whom | not | we did proclaim | or | a spirit | different | you receive | which | not | you did receive | or | glad tidings | different | which | not | you did accept | well | are you bearing with [it]
 11.5 λογίζομαι γὰρ μηδὲν ὑστερηκέναι τῶν ὑπερλίαν ἀποστόλων·
@@ -411,7 +411,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 11.15 οὐ μέγα οὖν εἰ καὶ οἱ διάκονοι αὐτοῦ μετασχηματίζονται ὡς διάκονοι δικαιοσύνης, ὧν τὸ τέλος ἔσται κατὰ τὰ ἔργα αὐτῶν.
    = [It is] not | surprising | therefore | if | also | the | servants | of him | masquerade | as | servants | of righteousness | whose | - | end | will be | according to | the | deeds | of them
 11.16 Πάλιν λέγω, μή τίς με δόξῃ ἄφρονα εἶναι— εἰ δὲ μή γε, κἂν ὡς ἄφρονα δέξασθέ με, ἵνα κἀγὼ μικρόν τι καυχήσωμαι·
-   = Again | I say | no | one | me | should think | a fool | to be | if | however | — | — | even | as | a fool | receive | me | that | I also | little | a | may boast
+   = Again | I say | no | one | me | should think | a fool | to be | if | however | ~not | ~indeed | even | as | a fool | receive | me | that | I also | little | a | may boast
 11.17 ὃ λαλῶ οὐ ⸂κατὰ κύριον λαλῶ⸃, ἀλλ’ ὡς ἐν ἀφροσύνῃ, ἐν ταύτῃ τῇ ὑποστάσει τῆς καυχήσεως.
    = What | I am saying | not | according to | [the] Lord | am I saying | but | as | in | foolishness | in | this | the | confidence | - | of boasting
 11.18 ἐπεὶ πολλοὶ καυχῶνται ⸀κατὰ σάρκα, κἀγὼ καυχήσομαι.
@@ -457,13 +457,13 @@ Original text, without the markers of the matrix, with a word-for-word English l
 12.5 ὑπὲρ τοῦ τοιούτου καυχήσομαι, ὑπὲρ δὲ ἐμαυτοῦ οὐ καυχήσομαι εἰ μὴ ἐν ταῖς ⸀ἀσθενείαις.
    = Concerning | - | such a man | I will boast | concerning | however | myself | not | I will boast | if | not | in | the | weaknesses
 12.6 ἐὰν γὰρ θελήσω καυχήσασθαι, οὐκ ἔσομαι ἄφρων, ἀλήθειαν γὰρ ἐρῶ· φείδομαι δέ, μή τις εἰς ἐμὲ λογίσηται ὑπὲρ ὃ βλέπει με ἢ ἀκούει ⸀τι ἐξ ἐμοῦ,
-   = If | for | I should desire | to boast | not | I will be | a fool | [the] truth | for | I will be speaking | I refrain | however | lest | anyone | to | me | should credit | more than | what | he sees | in me | or | hears | — | of | me
+   = If | for | I should desire | to boast | not | I will be | a fool | [the] truth | for | I will be speaking | I refrain | however | lest | anyone | to | me | should credit | more than | what | he sees | in me | or | hears | ~anyone | of | me
 12.7 καὶ τῇ ὑπερβολῇ τῶν ἀποκαλύψεων. ⸀διὸ ἵνα μὴ ὑπεραίρωμαι, ἐδόθη μοι σκόλοψ τῇ σαρκί, ἄγγελος ⸀Σατανᾶ, ἵνα με κολαφίζῃ, ⸂ἵνα μὴ ὑπεραίρωμαι⸃.
    = and | the | surpassingness | of the | revelations | Therefore | that | not | I should become conceited | was given | to me | a thorn | in [my] | flesh | a messenger | of Satan | that | me | he might buffet | so that | not | I should become conceited
 12.8 ὑπὲρ τούτου τρὶς τὸν κύριον παρεκάλεσα ἵνα ἀποστῇ ἀπ’ ἐμοῦ·
    = For | this | three times | the | Lord | I begged | that | it might depart | from | me
 12.9 καὶ εἴρηκέν μοι· Ἀρκεῖ σοι ἡ χάρις μου· ἡ γὰρ ⸀δύναμις ἐν ἀσθενείᾳ ⸀τελεῖται. ἥδιστα οὖν μᾶλλον καυχήσομαι ἐν ταῖς ἀσθενείαις ⸀μου, ἵνα ἐπισκηνώσῃ ἐπ’ ἐμὲ ἡ δύναμις τοῦ Χριστοῦ.
-   = And | He said | to me | Suffices | you | the | grace | of Me | the | for | power | in | weakness | is perfected | Most gladly | therefore | rather | will I boast | in | the | weaknesses | — | so that | may rest | upon | me | the | power | - | of Christ
+   = And | He said | to me | Suffices | you | the | grace | of Me | the | for | power | in | weakness | is perfected | Most gladly | therefore | rather | will I boast | in | the | weaknesses | ~Me | so that | may rest | upon | me | the | power | - | of Christ
 12.10 διὸ εὐδοκῶ ἐν ἀσθενείαις, ἐν ὕβρεσιν, ἐν ἀνάγκαις, ἐν διωγμοῖς ⸀καὶ στενοχωρίαις, ὑπὲρ Χριστοῦ· ὅταν γὰρ ἀσθενῶ, τότε δυνατός εἰμι.
    = Therefore | I take pleasure | in | weaknesses | in | insults | in | hardships | in | persecutions | and | difficulties | for | Christ | when | for | I might be weak | then | strong | I am
 12.11 Γέγονα ⸀ἄφρων· ὑμεῖς με ἠναγκάσατε· ἐγὼ γὰρ ὤφειλον ὑφ’ ὑμῶν συνίστασθαι. οὐδὲν γὰρ ὑστέρησα τῶν ὑπερλίαν ἀποστόλων, εἰ καὶ οὐδέν εἰμι·
@@ -475,7 +475,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 12.14 Ἰδοὺ τρίτον ⸀τοῦτο ἑτοίμως ἔχω ἐλθεῖν πρὸς ὑμᾶς, καὶ οὐ ⸀καταναρκήσω· οὐ γὰρ ζητῶ τὰ ὑμῶν ἀλλὰ ὑμᾶς, οὐ γὰρ ὀφείλει τὰ τέκνα τοῖς γονεῦσιν θησαυρίζειν, ἀλλὰ οἱ γονεῖς τοῖς τέκνοις.
    = Behold | third time | this | ready | I am | to come | to | you | and | not | I will burden [you] | not | for | I seek | what [is] | yours | but | you | Not | for | ought | the | children | for the | parents | to treasure up | but | the | parents | for the | children
 12.15 ἐγὼ δὲ ἥδιστα δαπανήσω καὶ ἐκδαπανηθήσομαι ὑπὲρ τῶν ψυχῶν ὑμῶν. ⸀εἰ περισσοτέρως ὑμᾶς ⸀ἀγαπῶν, ἧσσον ἀγαπῶμαι;
-   = I | now | most gladly | will spend | and | will be utterly spent | for | the | souls | of you | If | more abundantly | you | — | less | I am loved
+   = I | now | most gladly | will spend | and | will be utterly spent | for | the | souls | of you | If | more abundantly | you | ~loving | less | I am loved
 12.16 ἔστω δέ, ἐγὼ οὐ κατεβάρησα ὑμᾶς· ἀλλὰ ὑπάρχων πανοῦργος δόλῳ ὑμᾶς ἔλαβον.
    = Be it so | however | I | not | did burden | you | but | being | crafty | by trickery | you | I caught
 12.17 μή τινα ὧν ἀπέσταλκα πρὸς ὑμᾶς, δι’ αὐτοῦ ἐπλεονέκτησα ὑμᾶς;
@@ -513,4 +513,4 @@ Original text, without the markers of the matrix, with a word-for-word English l
 13.12 ἀσπάσασθε ἀλλήλους ἐν ἁγίῳ φιλήματι. ἀσπάζονται ὑμᾶς οἱ ἅγιοι πάντες.
    = Greet | one another | with | a holy | kiss | Greet | you | the | saints | all
 13.13 ἡ χάρις τοῦ κυρίου Ἰησοῦ Χριστοῦ καὶ ἡ ἀγάπη τοῦ θεοῦ καὶ ἡ κοινωνία τοῦ ἁγίου πνεύματος μετὰ πάντων ⸀ὑμῶν.
-   = The | grace | of the | Lord | Jesus | Christ | and | the | love | of | God | and | the | fellowship | of the | Holy | — | [be] with | all | of you
+   = The | grace | of the | Lord | Jesus | Christ | and | the | love | of | God | and | the | fellowship | of the | Holy | ~Spirit | [be] with | all | of you

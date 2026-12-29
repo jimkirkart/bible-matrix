@@ -1,6 +1,6 @@
 # Gal: plain text
 
-Original text, without the markers of the matrix, with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
+Original text, without the markers of the matrix, with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0; a gloss marked ~ is the commonest gloss of the same lemma elsewhere, used where macula gives none). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
 
 1.1 Παῦλος ἀπόστολος, οὐκ ἀπ’ ἀνθρώπων οὐδὲ δι’ ἀνθρώπου ἀλλὰ διὰ Ἰησοῦ Χριστοῦ καὶ θεοῦ πατρὸς τοῦ ἐγείραντος αὐτὸν ἐκ νεκρῶν,
    = Paul | an apostle | not | from | men | nor | through | man | but | through | Jesus | Christ | and | God | [the] Father | the [One] | having raised | Him | out from | [the] dead
@@ -17,7 +17,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 1.7 ὃ οὐκ ἔστιν ἄλλο· εἰ μή τινές εἰσιν οἱ ταράσσοντες ὑμᾶς καὶ θέλοντες μεταστρέψαι τὸ εὐαγγέλιον τοῦ Χριστοῦ.
    = which | not | is | another | if | not | some | there are | who | are troubling | you | and | are desiring | to pervert | the | gospel | - | of Christ
 1.8 ἀλλὰ καὶ ἐὰν ἡμεῖς ἢ ἄγγελος ἐξ οὐρανοῦ ⸀εὐαγγελίζηται ⸀ὑμῖν παρ’ ὃ εὐηγγελισάμεθα ὑμῖν, ἀνάθεμα ἔστω.
-   = But | even | if | we | or | an angel | out of | heaven | — | to you | contrary to | what | we proclaimed | to you | accursed | let him be
+   = But | even | if | we | or | an angel | out of | heaven | ~proclaiming the gospel | to you | contrary to | what | we proclaimed | to you | accursed | let him be
 1.9 ὡς προειρήκαμεν, καὶ ἄρτι πάλιν λέγω, εἴ τις ὑμᾶς εὐαγγελίζεται παρ’ ὃ παρελάβετε, ἀνάθεμα ἔστω.
    = As | we have said before | even | now | again | I say | if | anyone | [to] you | is preaching a gospel | contrary to | what | you received | accursed | let him be
 1.10 Ἄρτι γὰρ ἀνθρώπους πείθω ἢ τὸν θεόν; ἢ ζητῶ ἀνθρώποις ἀρέσκειν; ⸀εἰ ἔτι ἀνθρώποις ἤρεσκον, Χριστοῦ δοῦλος οὐκ ἂν ἤμην.
@@ -87,7 +87,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 2.18 εἰ γὰρ ἃ κατέλυσα ταῦτα πάλιν οἰκοδομῶ, παραβάτην ἐμαυτὸν ⸀συνιστάνω.
    = If | for | that | I had torn down | these things | again | I build | a transgressor | myself | I prove
 2.19 ἐγὼ γὰρ διὰ νόμου νόμῳ ἀπέθανον ἵνα θεῷ ζήσω· Χριστῷ συνεσταύρωμαι·
-   = I | for | through | [the] Law | to [the] Law | died | that | to God | I might live | — | —
+   = I | for | through | [the] Law | to [the] Law | died | that | to God | I might live | ~Christ | ~having been crucified
 2.20 ζῶ δὲ οὐκέτι ἐγώ, ζῇ δὲ ἐν ἐμοὶ Χριστός· ὃ δὲ νῦν ζῶ ἐν σαρκί, ἐν πίστει ζῶ τῇ τοῦ ⸂υἱοῦ τοῦ θεοῦ⸃ τοῦ ἀγαπήσαντός με καὶ παραδόντος ἑαυτὸν ὑπὲρ ἐμοῦ.
    = I live | now | no longer | I | lives | however | in | me | Christ | Christ that which | I have been crucified with then | now | I live | in | [the] flesh | through | faith | I live | that | from the | Son | - | of God | the [One] | having loved | me | and | having given up | Himself | for | me
 2.21 οὐκ ἀθετῶ τὴν χάριν τοῦ θεοῦ· εἰ γὰρ διὰ νόμου δικαιοσύνη, ἄρα Χριστὸς δωρεὰν ἀπέθανεν.
@@ -129,7 +129,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 3.18 εἰ γὰρ ἐκ νόμου ἡ κληρονομία, οὐκέτι ἐξ ἐπαγγελίας· τῷ δὲ Ἀβραὰμ δι’ ἐπαγγελίας κεχάρισται ὁ θεός.
    = If | for | by | [the] Law [is] | the | inheritance | [it is] no longer | by | a promise | - | but | to Abraham | through | a promise | has granted [it] | - | God
 3.19 Τί οὖν ὁ νόμος; τῶν παραβάσεων χάριν προσετέθη, ἄχρις ⸀οὗ ἔλθῃ τὸ σπέρμα ᾧ ἐπήγγελται, διαταγεὶς δι’ ἀγγέλων ἐν χειρὶ μεσίτου·
-   = Why | then | the | Law | - | Transgressions | on account of | it was added | until | — | should have come | the | seed | to whom | promise has been made | having been ordained | through | angels | in | [the] hand | of a mediator
+   = Why | then | the | Law | - | Transgressions | on account of | it was added | until | ~which | should have come | the | seed | to whom | promise has been made | having been ordained | through | angels | in | [the] hand | of a mediator
 3.20 ὁ δὲ μεσίτης ἑνὸς οὐκ ἔστιν, ὁ δὲ θεὸς εἷς ἐστιν.
    = - | However | a mediator | of one [person] | not | is | - | but | God | one | is
 3.21 Ὁ οὖν νόμος κατὰ τῶν ἐπαγγελιῶν τοῦ θεοῦ; μὴ γένοιτο· εἰ γὰρ ἐδόθη νόμος ὁ δυνάμενος ζῳοποιῆσαι, ὄντως ⸂ἐκ νόμου ἂν⸃ ἦν ἡ δικαιοσύνη.
@@ -167,7 +167,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 4.8 Ἀλλὰ τότε μὲν οὐκ εἰδότες θεὸν ἐδουλεύσατε τοῖς ⸂φύσει μὴ⸃ οὖσι θεοῖς·
    = But | at that time | indeed | not | knowing | God | you were enslaved | to those | by nature | not | being | gods
 4.9 νῦν δὲ γνόντες θεόν, μᾶλλον δὲ γνωσθέντες ὑπὸ θεοῦ, πῶς ἐπιστρέφετε πάλιν ἐπὶ τὰ ἀσθενῆ καὶ πτωχὰ στοιχεῖα, οἷς πάλιν ἄνωθεν ⸀δουλεύειν θέλετε;
-   = now | however | having known | God | rather | however | having been known | by | God | how | do you turn | again | to | the | weak | and | destitute | principles | to which | again | anew | — | you desire
+   = now | however | having known | God | rather | however | having been known | by | God | how | do you turn | again | to | the | weak | and | destitute | principles | to which | again | anew | ~to serve | you desire
 4.10 ἡμέρας παρατηρεῖσθε καὶ μῆνας καὶ καιροὺς καὶ ἐνιαυτούς.
    = Days | you observe | and | months | and | seasons | and | years
 4.11 φοβοῦμαι ὑμᾶς μή πως εἰκῇ κεκοπίακα εἰς ὑμᾶς.
@@ -225,7 +225,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 5.6 ἐν γὰρ Χριστῷ Ἰησοῦ οὔτε περιτομή τι ἰσχύει οὔτε ἀκροβυστία, ἀλλὰ πίστις δι’ ἀγάπης ἐνεργουμένη.
    = In | for | Christ | Jesus | neither | circumcision | any | has power | nor | uncircumcision | but only | faith | through | love | working
 5.7 Ἐτρέχετε καλῶς· τίς ὑμᾶς ἐνέκοψεν ⸀τῇ ἀληθείᾳ μὴ πείθεσθαι;
-   = You were running | well | Who | you | cut into | — | truth | not | to obey
+   = You were running | well | Who | you | cut into | ~the | truth | not | to obey
 5.8 ἡ πεισμονὴ οὐκ ἐκ τοῦ καλοῦντος ὑμᾶς.
    = [This] | persuasion [is] | not | of | the [One] | calling | you
 5.9 μικρὰ ζύμη ὅλον τὸ φύραμα ζυμοῖ.
@@ -283,7 +283,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 6.9 τὸ δὲ καλὸν ποιοῦντες μὴ ⸀ἐγκακῶμεν, καιρῷ γὰρ ἰδίῳ θερίσομεν μὴ ἐκλυόμενοι.
    = - | And | [in] well | doing | not | we should grow weary | in time | for | due | we will reap a harvest | not | giving up
 6.10 ἄρα οὖν ὡς καιρὸν ⸀ἔχομεν, ἐργαζώμεθα τὸ ἀγαθὸν πρὸς πάντας, μάλιστα δὲ πρὸς τοὺς οἰκείους τῆς πίστεως.
-   = So | then | as | occasion | — | we should work | - | good | toward | all | especially | now | toward | those | of the household | of the | of faith
+   = So | then | as | occasion | ~having | we should work | - | good | toward | all | especially | now | toward | those | of the household | of the | of faith
 6.11 Ἴδετε πηλίκοις ὑμῖν γράμμασιν ἔγραψα τῇ ἐμῇ χειρί.
    = See | in how large | to you | letters | I have written | with | my own | hand
 6.12 ὅσοι θέλουσιν εὐπροσωπῆσαι ἐν σαρκί, οὗτοι ἀναγκάζουσιν ὑμᾶς περιτέμνεσθαι, μόνον ⸀ἵνα τῷ σταυρῷ τοῦ ⸀Χριστοῦ ⸀μὴ διώκωνται·

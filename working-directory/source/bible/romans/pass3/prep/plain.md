@@ -1,6 +1,6 @@
 # Rom: plain text
 
-Original text, without the markers of the matrix, with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
+Original text, without the markers of the matrix, with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0; a gloss marked ~ is the commonest gloss of the same lemma elsewhere, used where macula gives none). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
 
 1.1 Παῦλος δοῦλος ⸂Χριστοῦ Ἰησοῦ⸃, κλητὸς ἀπόστολος, ἀφωρισμένος εἰς εὐαγγέλιον θεοῦ
    = Paul | a servant | of Christ | Jesus | a called | apostle | having been set apart | for | [the] gospel | of God
@@ -97,7 +97,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 2.15 οἵτινες ἐνδείκνυνται τὸ ἔργον τοῦ νόμου γραπτὸν ἐν ταῖς καρδίαις αὐτῶν, συμμαρτυρούσης αὐτῶν τῆς συνειδήσεως καὶ μεταξὺ ἀλλήλων τῶν λογισμῶν κατηγορούντων ἢ καὶ ἀπολογουμένων,
    = who | show | the | work | of the | law | written | in | the | hearts | of them | bearing witness | their | - | conscience | and | between | one another | the | thoughts | accusing | or | also | defending [them]
 2.16 ἐν ⸂ἡμέρᾳ ὅτε⸃ ⸀κρίνει ὁ θεὸς τὰ κρυπτὰ τῶν ἀνθρώπων κατὰ τὸ εὐαγγέλιόν μου διὰ ⸂Χριστοῦ Ἰησοῦ⸃.
-   = on | day | — | will judge | - | God | the | secrets | - | of men | according to | the | gospel | of me | by | Christ | Jesus
+   = on | day | ~when | will judge | - | God | the | secrets | - | of men | according to | the | gospel | of me | by | Christ | Jesus
 2.17 ⸂Εἰ δὲ⸃ σὺ Ἰουδαῖος ἐπονομάζῃ καὶ ἐπαναπαύῃ ⸀νόμῳ καὶ καυχᾶσαι ἐν θεῷ
    = If | however | you | a Jew | are called | and | rely on | [the] law | and | boast | in | God
 2.18 καὶ γινώσκεις τὸ θέλημα καὶ δοκιμάζεις τὰ διαφέροντα κατηχούμενος ἐκ τοῦ νόμου,
@@ -131,7 +131,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 3.3 τί γάρ; εἰ ἠπίστησάν τινες, μὴ ἡ ἀπιστία αὐτῶν τὴν πίστιν τοῦ θεοῦ καταργήσει;
    = What | for | if | disbelieved | some | Not | the | unbelief | of them | the | faithfulness | - | of God | will nullify
 3.4 μὴ γένοιτο· γινέσθω δὲ ὁ θεὸς ἀληθής, πᾶς δὲ ἄνθρωπος ψεύστης, ⸀καθὼς γέγραπται· Ὅπως ἂν δικαιωθῇς ἐν τοῖς λόγοις σου καὶ ⸀νικήσεις ἐν τῷ κρίνεσθαί σε.
-   = Never | may it be | Let be | however | - | God | true | every | now | man | a liar | — | it has been written | That | - | You may be justified | in | the | words | of You | and | will prevail | in | - | being judged | Your
+   = Never | may it be | Let be | however | - | God | true | every | now | man | a liar | ~as | it has been written | That | - | You may be justified | in | the | words | of You | and | will prevail | in | - | being judged | Your
 3.5 εἰ δὲ ἡ ἀδικία ἡμῶν θεοῦ δικαιοσύνην συνίστησιν, τί ἐροῦμεν; μὴ ἄδικος ὁ θεὸς ὁ ἐπιφέρων τὴν ὀργήν; κατὰ ἄνθρωπον λέγω.
    = If | however | the | unrighteousness | of us | God’s | righteousness | shows | what | shall we say | [Is] | unrighteous | - | God | - | inflicting | the | wrath | According to | man | I speak
 3.6 μὴ γένοιτο· ἐπεὶ πῶς κρινεῖ ὁ θεὸς τὸν κόσμον;
@@ -237,7 +237,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 4.25 ὃς παρεδόθη διὰ τὰ παραπτώματα ἡμῶν καὶ ἠγέρθη διὰ τὴν δικαίωσιν ἡμῶν.
    = who | was delivered over | for | the | trespasses | of us | and | was raised | for | the | justification | of us
 5.1 Δικαιωθέντες οὖν ἐκ πίστεως εἰρήνην ⸀ἔχομεν πρὸς τὸν θεὸν διὰ τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ,
-   = Having been justified | therefore | by | faith | peace | — | with | - | God | through | the | Lord | of us | Jesus | Christ
+   = Having been justified | therefore | by | faith | peace | ~having | with | - | God | through | the | Lord | of us | Jesus | Christ
 5.2 δι’ οὗ καὶ τὴν προσαγωγὴν ἐσχήκαμεν τῇ πίστει εἰς τὴν χάριν ταύτην ἐν ᾗ ἑστήκαμεν, καὶ καυχώμεθα ἐπ’ ἐλπίδι τῆς δόξης τοῦ θεοῦ·
    = through | whom | also | - | access | we have | by the | faith | into | the | grace | this | in | which | we stand | and | we boast | in | hope | of the | glory | - | of God
 5.3 οὐ μόνον δέ, ἀλλὰ καὶ ⸀καυχώμεθα ἐν ταῖς θλίψεσιν, εἰδότες ὅτι ἡ θλῖψις ὑπομονὴν κατεργάζεται,
@@ -357,7 +357,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 7.16 εἰ δὲ ὃ οὐ θέλω τοῦτο ποιῶ, σύμφημι τῷ νόμῳ ὅτι καλός.
    = If | now | that which | not | I do want | this | I do | I consent | to the | law | that [it is] | good
 7.17 νυνὶ δὲ οὐκέτι ἐγὼ κατεργάζομαι αὐτὸ ἀλλὰ ἡ ⸀οἰκοῦσα ἐν ἐμοὶ ἁμαρτία.
-   = In that case | now | no longer | I | am doing | it | but | the | — | in | me | sin
+   = In that case | now | no longer | I | am doing | it | but | the | ~dwells | in | me | sin
 7.18 οἶδα γὰρ ὅτι οὐκ οἰκεῖ ἐν ἐμοί, τοῦτ’ ἔστιν ἐν τῇ σαρκί μου, ἀγαθόν· τὸ γὰρ θέλειν παράκειταί μοι, τὸ δὲ κατεργάζεσθαι τὸ καλὸν ⸀οὔ·
    = I know | for | that | nothing | there dwells | in | me | that | is | in | the | flesh | of me | good | - | for | to will | is present with | me | - | but | to do | the | good | not
 7.19 οὐ γὰρ ὃ θέλω ποιῶ ἀγαθόν, ἀλλὰ ὃ οὐ θέλω κακὸν τοῦτο πράσσω.
@@ -395,7 +395,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 8.10 εἰ δὲ Χριστὸς ἐν ὑμῖν, τὸ μὲν σῶμα νεκρὸν διὰ ἁμαρτίαν, τὸ δὲ πνεῦμα ζωὴ διὰ δικαιοσύνην.
    = If | however | Christ | [is] in | you | the | indeed | body [is] | dead | on account of | sin | the | however | Spirit | [is] life | on account of | righteousness
 8.11 εἰ δὲ τὸ πνεῦμα τοῦ ἐγείραντος ⸀τὸν Ἰησοῦν ἐκ νεκρῶν οἰκεῖ ἐν ὑμῖν, ὁ ἐγείρας ⸂ἐκ νεκρῶν Χριστὸν Ἰησοῦν⸃ ζῳοποιήσει καὶ τὰ θνητὰ σώματα ὑμῶν διὰ ⸂τὸ ἐνοικοῦν αὐτοῦ πνεῦμα⸃ ἐν ὑμῖν.
-   = If | now | the | Spirit | of the [One] | having raised up | - | Jesus | out from | [the] dead | dwells | in | you | the [One] | having raised up | out from | [the] dead | Christ | Jesus | will give life | also | to the | mortal | bodies | of you | on account of | — | — | His | — | in | you
+   = If | now | the | Spirit | of the [One] | having raised up | - | Jesus | out from | [the] dead | dwells | in | you | the [One] | having raised up | out from | [the] dead | Christ | Jesus | will give life | also | to the | mortal | bodies | of you | on account of | ~the | ~I will dwell | His | ~Spirit | in | you
 8.12 Ἄρα οὖν, ἀδελφοί, ὀφειλέται ἐσμέν, οὐ τῇ σαρκὶ τοῦ κατὰ σάρκα ζῆν,
    = So | then | brothers | debtors | we are | not | to the | flesh | - | according to | flesh | to live
 8.13 εἰ γὰρ κατὰ σάρκα ζῆτε μέλλετε ἀποθνῄσκειν, εἰ δὲ πνεύματι τὰς πράξεις τοῦ σώματος θανατοῦτε, ζήσεσθε.
@@ -415,7 +415,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 8.20 τῇ γὰρ ματαιότητι ἡ κτίσις ὑπετάγη, οὐχ ἑκοῦσα ἀλλὰ διὰ τὸν ὑποτάξαντα, ⸀ἐφ’ ἑλπίδι
    = To the | for | futility | the | creation | was subjected | not | willingly | but | because of | the [One] | having subjected [it] | in | hope
 8.21 ὅτι καὶ αὐτὴ ἡ κτίσις ἐλευθερωθήσεται ἀπὸ τῆς δουλείας τῆς φθορᾶς εἰς τὴν ἐλευθερίαν τῆς δόξης τῶν τέκνων τοῦ θεοῦ.
-   = — | also | itself | the | creation | will be set free | from | the | bondage | - | of decay | into | the | freedom | of the | glory | of the | children | - | of God
+   = ~that | also | itself | the | creation | will be set free | from | the | bondage | - | of decay | into | the | freedom | of the | glory | of the | children | - | of God
 8.22 οἴδαμεν γὰρ ὅτι πᾶσα ἡ κτίσις συστενάζει καὶ συνωδίνει ἄχρι τοῦ νῦν·
    = We know | for | that | all | the | creation | groans together | and | travails together | until | - | now
 8.23 οὐ μόνον δέ, ἀλλὰ ⸂καὶ αὐτοὶ⸃ τὴν ἀπαρχὴν τοῦ πνεύματος ἔχοντες ⸂ἡμεῖς καὶ⸃ αὐτοὶ ἐν ἑαυτοῖς στενάζομεν, υἱοθεσίαν ἀπεκδεχόμενοι τὴν ἀπολύτρωσιν τοῦ σώματος ἡμῶν.
@@ -441,7 +441,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 8.33 τίς ἐγκαλέσει κατὰ ἐκλεκτῶν θεοῦ; θεὸς ὁ δικαιῶν·
    = Who | will bring an accusation | against | [the] elect | of God | God [is] | the [One] | justifying
 8.34 τίς ὁ ⸀κατακρινῶν; ⸀Χριστὸς ὁ ἀποθανών, μᾶλλον ⸀δὲ ⸀ἐγερθείς, ὅς ⸀καί ἐστιν ἐν δεξιᾷ τοῦ θεοῦ, ὃς καὶ ἐντυγχάνει ὑπὲρ ἡμῶν·
-   = Who [is] | the [one] | condemning | [For it is] Christ | the [one] | having died | rather | now | having been raised up | who | — | is | at [the] | right hand | - | of God | who | and | is interceding | for | us
+   = Who [is] | the [one] | condemning | [For it is] Christ | the [one] | having died | rather | now | having been raised up | who | ~and | is | at [the] | right hand | - | of God | who | and | is interceding | for | us
 8.35 τίς ἡμᾶς χωρίσει ἀπὸ τῆς ἀγάπης τοῦ Χριστοῦ; θλῖψις ἢ στενοχωρία ἢ διωγμὸς ἢ λιμὸς ἢ γυμνότης ἢ κίνδυνος ἢ μάχαιρα;
    = Who | us | will separate | from | the | love | - | of Christ | Tribulation | or | distress | or | persecution | or | famine | or | nakedness | or | danger | or | sword
 8.36 καθὼς γέγραπται ὅτι Ἕνεκεν σοῦ θανατούμεθα ὅλην τὴν ἡμέραν, ἐλογίσθημεν ὡς πρόβατα σφαγῆς.
@@ -477,7 +477,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 9.12 οὐκ ἐξ ἔργων ἀλλ’ ἐκ τοῦ καλοῦντος, ἐρρέθη αὐτῇ ὅτι Ὁ μείζων δουλεύσει τῷ ἐλάσσονι·
    = not | of | works | but | of | the [One] | calling | it was said | to her | - | The | older | will serve | the | younger
 9.13 ⸀καθὼς γέγραπται· Τὸν Ἰακὼβ ἠγάπησα, τὸν δὲ Ἠσαῦ ἐμίσησα.
-   = — | it has been written | - | Jacob | I loved | - | but | Esau | I hated
+   = ~as | it has been written | - | Jacob | I loved | - | but | Esau | I hated
 9.14 Τί οὖν ἐροῦμεν; μὴ ἀδικία παρὰ τῷ θεῷ; μὴ γένοιτο·
    = What | then | shall we say | Not | injustice | with | - | God [is there] | Never | may it be
 9.15 τῷ ⸂Μωϋσεῖ γὰρ⸃ λέγει· Ἐλεήσω ὃν ἂν ἐλεῶ, καὶ οἰκτιρήσω ὃν ἂν οἰκτίρω.
@@ -489,7 +489,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 9.18 ἄρα οὖν ὃν θέλει ἐλεεῖ, ὃν δὲ θέλει σκληρύνει.
    = So | then | to whom | He wants | He shows mercy | whom | now | He wants | He hardens
 9.19 Ἐρεῖς ⸂μοι οὖν⸃· Τί ⸀οὖν ἔτι μέμφεται; τῷ γὰρ βουλήματι αὐτοῦ τίς ἀνθέστηκεν;
-   = You will say | to me | then | Why | — | still | does He find fault | The | for | purpose | of Him | who | is resisting
+   = You will say | to me | then | Why | ~therefore | still | does He find fault | The | for | purpose | of Him | who | is resisting
 9.20 ⸂ὦ ἄνθρωπε, μενοῦνγε⸃ σὺ τίς εἶ ὁ ἀνταποκρινόμενος τῷ θεῷ; μὴ ἐρεῖ τὸ πλάσμα τῷ πλάσαντι Τί με ἐποίησας οὕτως;
    = O | man | but rather | you | who | are | - | answering against | - | God | Not | will say | the | thing formed | to the [One] | having formed [it] | Why | me | have you made | like this
 9.21 ἢ οὐκ ἔχει ἐξουσίαν ὁ κεραμεὺς τοῦ πηλοῦ ἐκ τοῦ αὐτοῦ φυράματος ποιῆσαι ὃ μὲν εἰς τιμὴν σκεῦος ὃ δὲ εἰς ἀτιμίαν;
@@ -527,7 +527,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 10.4 τέλος γὰρ νόμου Χριστὸς εἰς δικαιοσύνην παντὶ τῷ πιστεύοντι.
    = [The] end | for | of law | [is] Christ | unto | righteousness | to everyone | - | believing
 10.5 Μωϋσῆς γὰρ γράφει ⸂ὅτι τὴν δικαιοσύνην τὴν ἐκ ⸀τοῦ νόμου⸃ ὁ ⸀ποιήσας ἄνθρωπος ζήσεται ἐν ⸀αὐτῇ.
-   = Moses | for | writes | - | [of] the | righteousness | that [is] | of | — | law | The | having done | man | will live | by | —
+   = Moses | for | writes | - | [of] the | righteousness | that [is] | of | ~the | law | The | having done | man | will live | by | ~Him
 10.6 ἡ δὲ ἐκ πίστεως δικαιοσύνη οὕτως λέγει· Μὴ εἴπῃς ἐν τῇ καρδίᾳ σου· Τίς ἀναβήσεται εἰς τὸν οὐρανόν; τοῦτ’ ἔστιν Χριστὸν καταγαγεῖν·
    = The | however | of | faith | righteousness | thus | speaks | Not | you should say | in | the | heart | of you | Who | will ascend | into | - | heaven | that | is | Christ | to bring down
 10.7 ἤ· Τίς καταβήσεται εἰς τὴν ἄβυσσον; τοῦτ’ ἔστιν Χριστὸν ἐκ νεκρῶν ἀναγαγεῖν.
@@ -547,7 +547,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 10.14 Πῶς οὖν ⸀ἐπικαλέσωνται εἰς ὃν οὐκ ἐπίστευσαν; πῶς δὲ ⸀πιστεύσωσιν οὗ οὐκ ἤκουσαν; πῶς δὲ ⸀ἀκούσωσιν χωρὶς κηρύσσοντος;
    = How | then | shall they call | on [Him] | whom | not | they believed | How | now | shall they believe on [Him] | of whom | not | they have heard | How | now | shall they hear | apart from | preaching
 10.15 πῶς δὲ ⸀κηρύξωσιν ἐὰν μὴ ἀποσταλῶσιν; ⸀καθὼς γέγραπται· Ὡς ὡραῖοι οἱ πόδες τῶν ⸀εὐαγγελιζομένων ⸀τὰ ἀγαθά.
-   = How | now | shall they preach | if | not | they are sent | — | it has been written | How | beautiful | the | feet | of those | proclaiming good news | — | good things
+   = How | now | shall they preach | if | not | they are sent | ~as | it has been written | How | beautiful | the | feet | of those | proclaiming good news | ~the | good things
 10.16 ἀλλ’ οὐ πάντες ὑπήκουσαν τῷ εὐαγγελίῳ· Ἠσαΐας γὰρ λέγει· Κύριε, τίς ἐπίστευσεν τῇ ἀκοῇ ἡμῶν;
    = But | not | all | heeded | the | good news | Isaiah | for | says | Lord | who | has believed | the | report | of us
 10.17 ἄρα ἡ πίστις ἐξ ἀκοῆς, ἡ δὲ ἀκοὴ διὰ ῥήματος ⸀Χριστοῦ.
@@ -557,13 +557,13 @@ Original text, without the markers of the matrix, with a word-for-word English l
 10.19 ἀλλὰ λέγω, μὴ ⸂Ἰσραὴλ οὐκ ἔγνω⸃; πρῶτος Μωϋσῆς λέγει· Ἐγὼ παραζηλώσω ὑμᾶς ἐπ’ οὐκ ἔθνει, ἐπ’ ἔθνει ἀσυνέτῳ παροργιῶ ὑμᾶς.
    = But | I ask | not | Israel | not | did know | First | Moses | says | I | will provoke to jealousy | you | by [those] | not | a nation | by | a nation | without understanding | I will anger | you
 10.20 Ἠσαΐας δὲ ἀποτολμᾷ καὶ λέγει· Εὑρέθην ⸀ἐν τοῖς ἐμὲ μὴ ζητοῦσιν, ἐμφανὴς ⸀ἐγενόμην τοῖς ἐμὲ μὴ ἐπερωτῶσιν.
-   = Isaiah | then | is very bold | and | says | I was found | — | those | Me | not | seeking | manifest | I became | to those | Me | not | inquiring after
+   = Isaiah | then | is very bold | and | says | I was found | ~in | those | Me | not | seeking | manifest | I became | to those | Me | not | inquiring after
 10.21 πρὸς δὲ τὸν Ἰσραὴλ λέγει· Ὅλην τὴν ἡμέραν ἐξεπέτασα τὰς χεῖράς μου πρὸς λαὸν ἀπειθοῦντα καὶ ἀντιλέγοντα.
    = As for | however | - | Israel | he says | All | the | day | I have stretched out | the | hands | of Me | to | a people | disobeying | and | contradicting
 11.1 Λέγω οὖν, μὴ ἀπώσατο ὁ θεὸς τὸν λαὸν αὐτοῦ; μὴ γένοιτο· καὶ γὰρ ἐγὼ Ἰσραηλίτης εἰμί, ἐκ σπέρματος Ἀβραάμ, φυλῆς Βενιαμίν.
    = I ask | then | not | did reject | - | God | the | people | of Him | Never | may it be | Also | for | I | an Israelite | am | of [the] | seed | of Abraham | of [the] tribe | of Benjamin
 11.2 οὐκ ἀπώσατο ὁ θεὸς τὸν λαὸν αὐτοῦ ὃν προέγνω. ἢ οὐκ οἴδατε ἐν Ἠλίᾳ τί λέγει ἡ γραφή, ὡς ἐντυγχάνει τῷ θεῷ κατὰ τοῦ ⸀Ἰσραήλ;
-   = Not | did reject | - | God | the | people | of Him | whom | He foreknew | Or | not | know you | in | — | what | says | the | Scripture | how | he pleads | - | with God | against | - | Israel
+   = Not | did reject | - | God | the | people | of Him | whom | He foreknew | Or | not | know you | in | ~Elijah | what | says | the | Scripture | how | he pleads | - | with God | against | - | Israel
 11.3 Κύριε, τοὺς προφήτας σου ἀπέκτειναν, ⸀τὰ θυσιαστήριά σου κατέσκαψαν, κἀγὼ ὑπελείφθην μόνος, καὶ ζητοῦσιν τὴν ψυχήν μου.
    = Lord | the | prophets | of You | they have killed | the | altars | of You | they have torn down | and I | have been left | alone | and | they are seeking | the | life | of me
 11.4 ἀλλὰ τί λέγει αὐτῷ ὁ χρηματισμός; Κατέλιπον ἐμαυτῷ ἑπτακισχιλίους ἄνδρας, οἵτινες οὐκ ἔκαμψαν γόνυ τῇ Βάαλ.
@@ -575,7 +575,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 11.7 τί οὖν; ὃ ἐπιζητεῖ Ἰσραήλ, τοῦτο οὐκ ἐπέτυχεν, ἡ δὲ ἐκλογὴ ἐπέτυχεν· οἱ δὲ λοιποὶ ἐπωρώθησαν,
    = What | then | What | is seeking | Israel | this | not | it has obtained | - | but | the elect | obtained [it] | The | now | rest | were hardened
 11.8 ⸀καθὼς γέγραπται· Ἔδωκεν αὐτοῖς ὁ θεὸς πνεῦμα κατανύξεως, ὀφθαλμοὺς τοῦ μὴ βλέπειν καὶ ὦτα τοῦ μὴ ἀκούειν, ἕως τῆς σήμερον ἡμέρας.
-   = — | it has been written | Gave | them | - | God | a spirit | of stupor | eyes | - | not | to see | and | ears | - | not | to hear | unto | the | today | day
+   = ~as | it has been written | Gave | them | - | God | a spirit | of stupor | eyes | - | not | to see | and | ears | - | not | to hear | unto | the | today | day
 11.9 καὶ Δαυὶδ λέγει· Γενηθήτω ἡ τράπεζα αὐτῶν εἰς παγίδα καὶ εἰς θήραν καὶ εἰς σκάνδαλον καὶ εἰς ἀνταπόδομα αὐτοῖς,
    = And | David | says | Let be | the | table | of them | for | a snare | and | for | a trap | and | for | a stumbling block | and | for | a retribution | to them
 11.10 σκοτισθήτωσαν οἱ ὀφθαλμοὶ αὐτῶν τοῦ μὴ βλέπειν, καὶ τὸν νῶτον αὐτῶν διὰ παντὸς σύγκαμψον.
@@ -697,7 +697,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 13.11 Καὶ τοῦτο εἰδότες τὸν καιρόν, ὅτι ὥρα ⸂ἤδη ὑμᾶς⸃ ἐξ ὕπνου ἐγερθῆναι, νῦν γὰρ ἐγγύτερον ἡμῶν ἡ σωτηρία ἢ ὅτε ἐπιστεύσαμεν.
    = And | this | knowing | the | time | that [it is the] | hour | already | for you | out of | sleep | to awaken | now | for | nearer | [is] of us | the | salvation | than | when first | we believed
 13.12 ἡ νὺξ προέκοψεν, ἡ δὲ ἡμέρα ἤγγικεν. ⸀ἀποβαλώμεθα οὖν τὰ ἔργα τοῦ σκότους, ⸂ἐνδυσώμεθα δὲ⸃ τὰ ὅπλα τοῦ φωτός.
-   = The | night | is nearly over | - | and | the day | has drawn near | — | therefore | the | works | - | of darkness | we should put on | now | the | armor | - | of light
+   = The | night | is nearly over | - | and | the day | has drawn near | ~having cast away | therefore | the | works | - | of darkness | we should put on | now | the | armor | - | of light
 13.13 ὡς ἐν ἡμέρᾳ εὐσχημόνως περιπατήσωμεν, μὴ κώμοις καὶ μέθαις, μὴ κοίταις καὶ ἀσελγείαις, μὴ ἔριδι καὶ ζήλῳ,
    = As | in | daytime | properly | we should walk | not | in reveling | and | drinking | not | in sexual immorality | and | sensuality | not | in dissension | and | jealousy
 13.14 ἀλλὰ ἐνδύσασθε τὸν κύριον Ἰησοῦν Χριστόν, καὶ τῆς σαρκὸς πρόνοιαν μὴ ποιεῖσθε εἰς ἐπιθυμίας.
@@ -739,11 +739,11 @@ Original text, without the markers of the matrix, with a word-for-word English l
 14.18 ὁ γὰρ ἐν ⸀τούτῳ δουλεύων τῷ Χριστῷ εὐάρεστος τῷ θεῷ καὶ δόκιμος τοῖς ἀνθρώποις.
    = The [one] | for | in | these things | serving | - | Christ | [is] well-pleasing | - | to God | and | approved | - | by men
 14.19 ἄρα οὖν τὰ τῆς εἰρήνης διώκωμεν καὶ τὰ τῆς οἰκοδομῆς τῆς εἰς ἀλλήλους.
-   = So | then | the things | - | of peace | — | and | the things | - | for edification | - | among | each other
+   = So | then | the things | - | of peace | ~persecuting | and | the things | - | for edification | - | among | each other
 14.20 μὴ ἕνεκεν βρώματος κατάλυε τὸ ἔργον τοῦ θεοῦ. πάντα μὲν καθαρά, ἀλλὰ κακὸν τῷ ἀνθρώπῳ τῷ διὰ προσκόμματος ἐσθίοντι.
    = Not | for the sake of | food | destroy | the | work | - | of God | All things | indeed [are] | clean | but | [it is] wrong | to the | man | - | through | a stumbling block | eating
 14.21 καλὸν τὸ μὴ φαγεῖν κρέα μηδὲ πιεῖν οἶνον μηδὲ ἐν ᾧ ὁ ἀδελφός σου προσκόπτει ⸂ἢ σκανδαλίζεται ἢ ἀσθενεῖ⸃·
-   = [It is] good | - | neither | to eat | meat | nor | to drink | wine | nor [anything] | in | which | the | brother | of you | stumbles | — | — | — | —
+   = [It is] good | - | neither | to eat | meat | nor | to drink | wine | nor [anything] | in | which | the | brother | of you | stumbles | ~or | ~will fall away | ~or | ~ailing
 14.22 σὺ πίστιν ⸀ἣν ἔχεις κατὰ σεαυτὸν ἔχε ἐνώπιον τοῦ θεοῦ. μακάριος ὁ μὴ κρίνων ἑαυτὸν ἐν ᾧ δοκιμάζει·
    = You | [the] faith | that | have | to | yourself | keep | before | - | God | Blessed [is] | the [one] | not | judging | himself | in | what | he approves
 14.23 ὁ δὲ διακρινόμενος ἐὰν φάγῃ κατακέκριται, ὅτι οὐκ ἐκ πίστεως· πᾶν δὲ ὃ οὐκ ἐκ πίστεως ἁμαρτία ⸀ἐστίν.
@@ -761,7 +761,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 15.6 ἵνα ὁμοθυμαδὸν ἐν ἑνὶ στόματι δοξάζητε τὸν θεὸν καὶ πατέρα τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ.
    = so that | with one accord | with | one | mouth | you may glorify | the | God | and | Father | of the | Lord | of us | Jesus | Christ
 15.7 Διὸ προσλαμβάνεσθε ἀλλήλους, καθὼς καὶ ὁ Χριστὸς προσελάβετο ⸀ὑμᾶς, εἰς δόξαν ⸀τοῦ θεοῦ.
-   = Therefore | receive | one another | as | also | - | Christ | received | — | to | [the] glory | - | of God
+   = Therefore | receive | one another | as | also | - | Christ | received | ~you | to | [the] glory | - | of God
 15.8 λέγω ⸀γὰρ ⸀Χριστὸν διάκονον ⸀γεγενῆσθαι περιτομῆς ὑπὲρ ἀληθείας θεοῦ, εἰς τὸ βεβαιῶσαι τὰς ἐπαγγελίας τῶν πατέρων,
    = I say | for | Christ | a servant | to have become | of [the] circumcision | for | [the] truth | of God | in order | - | to confirm | the | promises given | to the | fathers
 15.9 τὰ δὲ ἔθνη ὑπὲρ ἐλέους δοξάσαι τὸν θεόν· καθὼς γέγραπται· Διὰ τοῦτο ἐξομολογήσομαί σοι ἐν ἔθνεσι, καὶ τῷ ὀνόματί σου ψαλῶ.
@@ -777,7 +777,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 15.14 Πέπεισμαι δέ, ἀδελφοί μου, καὶ αὐτὸς ἐγὼ περὶ ὑμῶν, ὅτι καὶ αὐτοὶ μεστοί ἐστε ἀγαθωσύνης, πεπληρωμένοι ⸀πάσης γνώσεως, δυνάμενοι καὶ ⸀ἀλλήλους νουθετεῖν.
    = I am persuaded | now | brothers | of me | also | myself | I | concerning | you | that | also | you yourselves | full | are | of goodness | being filled | with all | knowledge | being able | also | one another | to admonish
 15.15 ⸀τολμηρότερον δὲ ἔγραψα ⸀ὑμῖν ἀπὸ μέρους, ὡς ἐπαναμιμνῄσκων ὑμᾶς, διὰ τὴν χάριν τὴν δοθεῖσάν μοι ⸀ὑπὸ τοῦ θεοῦ
-   = — | however | I have written | to you | in | part | as | reminding | you | because of | the | grace | - | having been given | to me | — | - | God
+   = — | however | I have written | to you | in | part | as | reminding | you | because of | the | grace | - | having been given | to me | ~by | - | God
 15.16 εἰς τὸ εἶναί με λειτουργὸν ⸂Χριστοῦ Ἰησοῦ⸃ εἰς τὰ ἔθνη, ἱερουργοῦντα τὸ εὐαγγέλιον τοῦ θεοῦ, ἵνα γένηται ἡ προσφορὰ τῶν ἐθνῶν εὐπρόσδεκτος, ἡγιασμένη ἐν πνεύματι ἁγίῳ.
    = for | - | to be | me | a minister | Christ | of Jesus | to | the | Gentiles | administering the sacred service | of the | gospel | - | of God | so that | might become | the | offering | of the | Gentiles | acceptable | having been sanctified | in [the] | Spirit | Holy
 15.17 ἔχω οὖν ⸀τὴν καύχησιν ἐν Χριστῷ Ἰησοῦ τὰ πρὸς τὸν θεόν·
@@ -815,7 +815,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 15.33 ὁ δὲ θεὸς τῆς εἰρήνης μετὰ πάντων ὑμῶν· ἀμήν.
    = - | And | the God | - | of peace | [be] with | all | of you | Amen
 16.1 Συνίστημι δὲ ὑμῖν Φοίβην τὴν ἀδελφὴν ἡμῶν, οὖσαν ⸀καὶ διάκονον τῆς ἐκκλησίας τῆς ἐν Κεγχρεαῖς,
-   = I commend | now | to you | Phoebe | the | sister | of us | being | — | a servant | of the | church | - | in | Cenchrea
+   = I commend | now | to you | Phoebe | the | sister | of us | being | ~and | a servant | of the | church | - | in | Cenchrea
 16.2 ἵνα ⸂αὐτὴν προσδέξησθε⸃ ἐν κυρίῳ ἀξίως τῶν ἁγίων, καὶ παραστῆτε αὐτῇ ἐν ᾧ ἂν ὑμῶν χρῄζῃ πράγματι, καὶ γὰρ αὐτὴ προστάτις πολλῶν ἐγενήθη καὶ ⸂ἐμοῦ αὐτοῦ⸃.
    = that | her | you might receive | in [the] | Lord | worthily | - | of the saints | and | you might assist | her | in | whatever | - | of you | she may need | matter | Also | for | she | a patroness | of many | has been | and | of me | myself
 16.3 Ἀσπάσασθε Πρίσκαν καὶ Ἀκύλαν τοὺς συνεργούς μου ἐν Χριστῷ Ἰησοῦ,
@@ -825,7 +825,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 16.5 καὶ τὴν κατ’ οἶκον αὐτῶν ἐκκλησίαν. ἀσπάσασθε Ἐπαίνετον τὸν ἀγαπητόν μου, ὅς ἐστιν ἀπαρχὴ τῆς ⸀Ἀσίας εἰς Χριστόν.
    = and | the | at | house | their | church | Greet | Epenetus | the | beloved | of me | who | is | a firstfruit | - | of Asia | for | Christ
 16.6 ἀσπάσασθε ⸀Μαριάμ, ἥτις πολλὰ ἐκοπίασεν εἰς ⸀ὑμᾶς.
-   = Greet | — | who | much | toiled | for | you
+   = Greet | ~Mary | who | much | toiled | for | you
 16.7 ἀσπάσασθε Ἀνδρόνικον καὶ ⸀Ἰουνίαν τοὺς συγγενεῖς μου καὶ συναιχμαλώτους μου, οἵτινές εἰσιν ἐπίσημοι ἐν τοῖς ἀποστόλοις, οἳ καὶ πρὸ ἐμοῦ ⸀γέγοναν ἐν Χριστῷ.
    = Greet | Andronicus | and | Junias | - | kinsmen | of me | and | fellow prisoners | with me | who | are | of note | among | the | apostles | who | also | before | me | were | in | Christ
 16.8 ἀσπάσασθε ⸀Ἀμπλιᾶτον τὸν ἀγαπητόν μου ἐν κυρίῳ.
@@ -853,7 +853,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 16.19 ἡ γὰρ ὑμῶν ὑπακοὴ εἰς πάντας ἀφίκετο· ⸂ἐφ’ ὑμῖν οὖν χαίρω⸃, θέλω δὲ ὑμᾶς ⸀σοφοὺς εἶναι εἰς τὸ ἀγαθόν, ἀκεραίους δὲ εἰς τὸ κακόν.
    = The | for | of you | obedience | to | all | has reached | Over | you | therefore | I rejoice | I wish | however | you | wise | to be | to | - | good | innocent | however | to | - | evil
 16.20 ὁ δὲ θεὸς τῆς εἰρήνης συντρίψει τὸν Σατανᾶν ὑπὸ τοὺς πόδας ὑμῶν ἐν τάχει. ἡ χάρις τοῦ κυρίου ἡμῶν Ἰησοῦ ⸀Χριστοῦ μεθ’ ὑμῶν.
-   = The | now | God | - | of peace | will crush | - | Satan | under | the | feet | of you | in | a short time | The | grace | of the | Lord | of us | Jesus | — | [be] with | you
+   = The | now | God | - | of peace | will crush | - | Satan | under | the | feet | of you | in | a short time | The | grace | of the | Lord | of us | Jesus | ~Christ | [be] with | you
 16.21 ⸀Ἀσπάζεται ὑμᾶς Τιμόθεος ὁ συνεργός μου, καὶ Λούκιος καὶ Ἰάσων καὶ Σωσίπατρος οἱ συγγενεῖς μου.
    = Greets | you | Timothy | the | fellow worker | of me | also | Lucius | and | Jason | and | Sosipater | the | kinsmen | of me
 16.22 ἀσπάζομαι ὑμᾶς ἐγὼ Τέρτιος ὁ γράψας τὴν ἐπιστολὴν ἐν κυρίῳ.
@@ -861,4 +861,4 @@ Original text, without the markers of the matrix, with a word-for-word English l
 16.23 ἀσπάζεται ὑμᾶς Γάϊος ὁ ξένος μου καὶ ⸂ὅλης τῆς ἐκκλησίας⸃. ἀσπάζεται ὑμᾶς Ἔραστος ὁ οἰκονόμος τῆς πόλεως καὶ Κούαρτος ὁ ἀδελφός.
    = Greets | you | Gaius | the | host | of me | and | of all | the | church | Greets | you | Erastus | the | steward | of the | city | and | Quartus | the | brother
 16.24 ⸂Ἡ χάρις τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ μετὰ πάντων ὑμῶν.⸃ ⸀Ἀμήν.
-   = — | — | — | — | — | — | — | — | — | — | —
+   = ~the | ~grace | ~the | ~Lord | ~Me | ~Jesus | ~Christ | ~with | ~all | ~you | ~Truly

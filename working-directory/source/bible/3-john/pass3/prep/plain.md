@@ -1,6 +1,6 @@
 # 3John: plain text
 
-Original text, without the markers of the matrix, with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
+Original text, without the markers of the matrix, with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0; a gloss marked ~ is the commonest gloss of the same lemma elsewhere, used where macula gives none). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
 
 1.1 Ὁ πρεσβύτερος Γαΐῳ τῷ ἀγαπητῷ, ὃν ἐγὼ ἀγαπῶ ἐν ἀληθείᾳ.
    = The | elder | To Gaius | the | beloved | whom | I | love | in | truth
@@ -31,4 +31,4 @@ Original text, without the markers of the matrix, with a word-for-word English l
 1.14 ἐλπίζω δὲ εὐθέως ⸂σε ἰδεῖν⸃, καὶ στόμα πρὸς στόμα λαλήσομεν.
    = I hope | however | soon | you | to see | and | mouth | to | mouth | we will speak
 1.15 Εἰρήνη σοι. ἀσπάζονταί σε οἱ φίλοι. ἀσπάζου τοὺς φίλους κατ’ ὄνομα.
-   = Peace | to you | Greet | you | the | friends | Greet | the | friends | by | —
+   = Peace | to you | Greet | you | the | friends | Greet | the | friends | by | ~name

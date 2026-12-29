@@ -1,6 +1,6 @@
 # John: compact text
 
-Original text with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0) and the Pass 2 passage markers (▶). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
+Original text with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0; a gloss marked ~ is the commonest gloss of the same lemma elsewhere, used where macula gives none) and the Pass 2 passage markers (▶). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
 
 
 ▶ John.1.1a (1.1–1.2)
@@ -77,7 +77,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 1.25 καὶ ἠρώτησαν αὐτὸν καὶ εἶπαν αὐτῷ· Τί οὖν βαπτίζεις εἰ σὺ οὐκ εἶ ὁ χριστὸς ⸂οὐδὲ Ἠλίας οὐδὲ⸃ ὁ προφήτης;
    = And | they asked | him | and | said | to him | Why | then | baptize you | if | you | not | are | the | Christ | nor | Elijah | nor | the | prophet
 1.26 ἀπεκρίθη αὐτοῖς ὁ Ἰωάννης λέγων· Ἐγὼ βαπτίζω ἐν ὕδατι· ⸀μέσος ὑμῶν ⸀ἕστηκεν ὃν ὑμεῖς οὐκ οἴδατε,
-   = Answered | them | - | John | saying | I | baptize | with | water | but in [the] midst | of you | — | whom | you | not | know
+   = Answered | them | - | John | saying | I | baptize | with | water | but in [the] midst | of you | ~standing | whom | you | not | know
 1.27 ⸀ὁ ὀπίσω μου ⸀ἐρχόμενος, οὗ ⸂οὐκ εἰμὶ⸃ ἄξιος ἵνα λύσω αὐτοῦ τὸν ἱμάντα τοῦ ὑποδήματος.
    = the [One] | after | me | coming | of whom | not | am | worthy | that | I should untie | of Him | the | strap | of the | sandal
 1.28 ταῦτα ἐν Βηθανίᾳ ἐγένετο πέραν τοῦ Ἰορδάνου, ὅπου ἦν ⸀ὁ Ἰωάννης βαπτίζων.
@@ -97,7 +97,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 1.33 κἀγὼ οὐκ ᾔδειν αὐτόν, ἀλλ’ ὁ πέμψας με βαπτίζειν ἐν ὕδατι ἐκεῖνός μοι εἶπεν· Ἐφ’ ὃν ἂν ἴδῃς τὸ πνεῦμα καταβαῖνον καὶ μένον ἐπ’ αὐτόν, οὗτός ἐστιν ὁ βαπτίζων ἐν πνεύματι ἁγίῳ·
    = And I | not | knew | Him | but | the [One] | having sent | me | to baptize | with | water | He | to me | said | Upon | whom | - | you shall see | the | Spirit | descending | and | abiding | on | Him | He | is | the [One] | baptizing | with | [the] Spirit | Holy
 1.34 κἀγὼ ἑώρακα, καὶ μεμαρτύρηκα ὅτι οὗτός ἐστιν ὁ ⸀ἐκλεκτὸς τοῦ θεοῦ.
-   = And I | have seen | and | have borne witness | that | this | is | the | — | - | of God
+   = And I | have seen | and | have borne witness | that | this | is | the | ~elect | - | of God
 
 ▶ John.1.35a (1.35–1.39)
 1.35 Τῇ ἐπαύριον πάλιν εἱστήκει ⸀ὁ Ἰωάννης καὶ ἐκ τῶν μαθητῶν αὐτοῦ δύο,
@@ -131,7 +131,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ John.1.47a (1.47–1.49)
 1.47 εἶδεν ⸀ὁ Ἰησοῦς τὸν Ναθαναὴλ ἐρχόμενον πρὸς αὐτὸν καὶ λέγει περὶ αὐτοῦ· Ἴδε ἀληθῶς Ἰσραηλίτης ἐν ᾧ δόλος οὐκ ἔστιν.
-   = Saw | — | Jesus | - | Nathanael | coming | to | Him | and | He says | concerning | him | Behold | truly | an Israelite | in | whom | deceit | not | there is
+   = Saw | ~the | Jesus | - | Nathanael | coming | to | Him | and | He says | concerning | him | Behold | truly | an Israelite | in | whom | deceit | not | there is
 1.48 λέγει αὐτῷ Ναθαναήλ· Πόθεν με γινώσκεις; ἀπεκρίθη Ἰησοῦς καὶ εἶπεν αὐτῷ· Πρὸ τοῦ σε Φίλιππον φωνῆσαι ὄντα ὑπὸ τὴν συκῆν εἶδόν σε.
    = Says | to Him | Nathanael | From where | me | know You | Answered | Jesus | and | said | to him | Before | - | you | Philip | calling | being | under | the | fig tree | I saw | you
 1.49 ἀπεκρίθη ⸂αὐτῷ Ναθαναήλ⸃· Ῥαββί, σὺ εἶ ὁ υἱὸς τοῦ θεοῦ, σὺ ⸂βασιλεὺς εἶ⸃ τοῦ Ἰσραήλ.
@@ -181,7 +181,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 2.14 καὶ εὗρεν ἐν τῷ ἱερῷ τοὺς πωλοῦντας βόας καὶ πρόβατα καὶ περιστερὰς καὶ τοὺς κερματιστὰς καθημένους,
    = And | He found | in | the | temple | those | selling | oxen | and | sheep | and | doves | and | the | money changers | sitting
 2.15 καὶ ποιήσας φραγέλλιον ἐκ σχοινίων πάντας ἐξέβαλεν ἐκ τοῦ ἱεροῦ τά τε πρόβατα καὶ τοὺς βόας, καὶ τῶν κολλυβιστῶν ἐξέχεεν ⸂τὰ κέρματα⸃ καὶ τὰς τραπέζας ⸀ἀνέστρεψεν,
-   = And | having made | a whip | of | cords | all | He drove out | from | the | temple | - | both | sheep | and | - | oxen | and | of the | money changers | He poured out | the | coins | and | the | tables | —
+   = And | having made | a whip | of | cords | all | He drove out | from | the | temple | - | both | sheep | and | - | oxen | and | of the | money changers | He poured out | the | coins | and | the | tables | ~having returned
 2.16 καὶ τοῖς τὰς περιστερὰς πωλοῦσιν εἶπεν· Ἄρατε ταῦτα ἐντεῦθεν, μὴ ποιεῖτε τὸν οἶκον τοῦ πατρός μου οἶκον ἐμπορίου.
    = And | to those | - | doves | selling | He said | Take | these things | from here | not | make | the | house | of the | Father | of Me | a house | of trade
 
@@ -259,7 +259,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ John.3.18a (3.18–3.18)
 3.18 ὁ πιστεύων εἰς αὐτὸν οὐ κρίνεται· ὁ ⸀δὲ μὴ πιστεύων ἤδη κέκριται, ὅτι μὴ πεπίστευκεν εἰς τὸ ὄνομα τοῦ μονογενοῦς υἱοῦ τοῦ θεοῦ.
-   = The [one] | believing | on | Him | not | is judged | the [one] | — | not | believing | already | has been judged | because | not | he has believed | in | the | name | of the | only begotten | Son | - | of God
+   = The [one] | believing | on | Him | not | is judged | the [one] | ~now | not | believing | already | has been judged | because | not | he has believed | in | the | name | of the | only begotten | Son | - | of God
 
 ▶ John.3.19a (3.19–3.21)
 3.19 αὕτη δέ ἐστιν ἡ κρίσις ὅτι τὸ φῶς ἐλήλυθεν εἰς τὸν κόσμον καὶ ἠγάπησαν οἱ ἄνθρωποι μᾶλλον τὸ σκότος ἢ τὸ φῶς, ἦν γὰρ ⸂αὐτῶν πονηρὰ⸃ τὰ ἔργα.
@@ -273,9 +273,9 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 3.22 Μετὰ ταῦτα ἦλθεν ὁ Ἰησοῦς καὶ οἱ μαθηταὶ αὐτοῦ εἰς τὴν Ἰουδαίαν γῆν, καὶ ἐκεῖ διέτριβεν μετ’ αὐτῶν καὶ ἐβάπτιζεν.
    = After | these things | came | - | Jesus | and | the | disciples | of Him | into | the | Judean | land | and | there | He was staying | with | them | and | was baptizing
 3.23 ἦν δὲ καὶ ⸀ὁ Ἰωάννης βαπτίζων ἐν Αἰνὼν ἐγγὺς τοῦ Σαλείμ, ὅτι ὕδατα πολλὰ ἦν ἐκεῖ, καὶ παρεγίνοντο καὶ ἐβαπτίζοντο·
-   = Was | now | also | — | John | baptizing | in | Aenon | near | - | Salim | because | waters | many | were | there | and | they were coming | and | being baptized
+   = Was | now | also | ~the | John | baptizing | in | Aenon | near | - | Salim | because | waters | many | were | there | and | they were coming | and | being baptized
 3.24 οὔπω γὰρ ἦν βεβλημένος εἰς τὴν φυλακὴν ⸀ὁ Ἰωάννης.
-   = Not yet | for | had been | cast | into | the | prison | — | John
+   = Not yet | for | had been | cast | into | the | prison | ~the | John
 
 ▶ John.3.25a (3.25–3.26)
 3.25 Ἐγένετο οὖν ζήτησις ἐκ τῶν μαθητῶν Ἰωάννου μετὰ Ἰουδαίου περὶ καθαρισμοῦ.
@@ -285,7 +285,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ John.3.27a (3.27–3.30)
 3.27 ἀπεκρίθη Ἰωάννης καὶ εἶπεν· Οὐ δύναται ἄνθρωπος λαμβάνειν ⸂οὐδὲ ἓν⸃ ἐὰν μὴ ᾖ δεδομένον αὐτῷ ἐκ τοῦ οὐρανοῦ.
-   = Answered | John | and | said | Nothing | is able | a man | to receive | nothing | — | if | not | it is | given | to him | from | - | heaven
+   = Answered | John | and | said | Nothing | is able | a man | to receive | nothing | ~one | if | not | it is | given | to him | from | - | heaven
 3.28 αὐτοὶ ὑμεῖς ⸀μοι μαρτυρεῖτε ὅτι ⸀εἶπον· Οὐκ εἰμὶ ἐγὼ ὁ χριστός, ἀλλ’ ὅτι Ἀπεσταλμένος εἰμὶ ἔμπροσθεν ἐκείνου.
    = Yourselves | you | to me | bear witness | that | I said | Not | am | I | the | Christ | but | - | sent | I am | before | Him
 3.29 ὁ ἔχων τὴν νύμφην νυμφίος ἐστίν· ὁ δὲ φίλος τοῦ νυμφίου ὁ ἑστηκὼς καὶ ἀκούων αὐτοῦ, χαρᾷ χαίρει διὰ τὴν φωνὴν τοῦ νυμφίου. αὕτη οὖν ἡ χαρὰ ἡ ἐμὴ πεπλήρωται.
@@ -311,7 +311,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ John.4.1a (4.1–4.4)
 4.1 Ὡς οὖν ἔγνω ὁ ⸀Ἰησοῦς ὅτι ἤκουσαν οἱ Φαρισαῖοι ὅτι Ἰησοῦς πλείονας μαθητὰς ποιεῖ καὶ βαπτίζει ἢ Ἰωάννης—
-   = When | therefore | knew | - | — | that | heard | the | Pharisees | that | Jesus | more | disciples | makes | and | baptizes | than | John
+   = When | therefore | knew | - | ~Jesus | that | heard | the | Pharisees | that | Jesus | more | disciples | makes | and | baptizes | than | John
 4.2 καίτοιγε Ἰησοῦς αὐτὸς οὐκ ἐβάπτιζεν ἀλλ’ οἱ μαθηταὶ αὐτοῦ—
    = although indeed | Jesus | Himself | not | was baptizing | but | the | disciples | of Him
 4.3 ἀφῆκεν τὴν Ἰουδαίαν καὶ ἀπῆλθεν ⸀πάλιν εἰς τὴν Γαλιλαίαν.
@@ -321,7 +321,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ John.4.5a (4.5–4.6)
 4.5 ἔρχεται οὖν εἰς πόλιν τῆς Σαμαρείας λεγομένην Συχὰρ πλησίον τοῦ χωρίου ὃ ἔδωκεν Ἰακὼβ ⸀τῷ Ἰωσὴφ τῷ υἱῷ αὐτοῦ·
-   = He comes | therefore | to | a city | - | of Samaria | called | Sychar | near | the | plot of ground | that | had given | Jacob | — | Joseph | the | son | of him
+   = He comes | therefore | to | a city | - | of Samaria | called | Sychar | near | the | plot of ground | that | had given | Jacob | ~the | Joseph | the | son | of him
 4.6 ἦν δὲ ἐκεῖ πηγὴ τοῦ Ἰακώβ. ὁ οὖν Ἰησοῦς κεκοπιακὼς ἐκ τῆς ὁδοιπορίας ἐκαθέζετο οὕτως ἐπὶ τῇ πηγῇ· ὥρα ἦν ⸀ὡς ἕκτη.
    = Was | now | there | [the] well | - | of Jacob | - | Therefore | Jesus | being wearied | from | the | journey | was sitting | thus | at | the | well | [The] hour | was | about | [the] sixth
 
@@ -337,7 +337,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 4.10 ἀπεκρίθη Ἰησοῦς καὶ εἶπεν αὐτῇ· Εἰ ᾔδεις τὴν δωρεὰν τοῦ θεοῦ καὶ τίς ἐστιν ὁ λέγων σοι· Δός μοι πεῖν, σὺ ἂν ᾔτησας αὐτὸν καὶ ἔδωκεν ἄν σοι ὕδωρ ζῶν.
    = Answered | Jesus | and | said | to her | If | you had known | the | gift | - | of God | and | who | it is | - | saying | to you | Give | Me | to drink | you | - | would have asked | Him | and | He would have given | - | to you | water | living
 4.11 λέγει αὐτῷ ⸂ἡ γυνή⸃· Κύριε, οὔτε ἄντλημα ἔχεις καὶ τὸ φρέαρ ἐστὶν βαθύ· πόθεν οὖν ἔχεις τὸ ὕδωρ τὸ ζῶν;
-   = Says | to Him | — | — | Sir | nothing | to draw with | You have | and | the | well | is | deep | from where | then | have You | the | water | - | living
+   = Says | to Him | ~the | ~wife | Sir | nothing | to draw with | You have | and | the | well | is | deep | from where | then | have You | the | water | - | living
 4.12 μὴ σὺ μείζων εἶ τοῦ πατρὸς ἡμῶν Ἰακώβ, ὃς ἔδωκεν ἡμῖν τὸ φρέαρ καὶ αὐτὸς ἐξ αὐτοῦ ἔπιεν καὶ οἱ υἱοὶ αὐτοῦ καὶ τὰ θρέμματα αὐτοῦ;
    = Not | You | greater than | are | the | father | of us | Jacob | who | gave | us | the | well | and | himself | of | it | drank | and | the | sons | of him | and | the | livestock | of him
 
@@ -353,7 +353,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 4.16 Λέγει ⸀αὐτῇ· Ὕπαγε φώνησον ⸂τὸν ἄνδρα σου⸃ καὶ ἐλθὲ ἐνθάδε.
    = He says | to her | Go | call | the | husband | of you | and | come | here
 4.17 ἀπεκρίθη ἡ γυνὴ καὶ εἶπεν ⸀αὐτῷ· Οὐκ ἔχω ἄνδρα. λέγει αὐτῇ ὁ Ἰησοῦς· Καλῶς εἶπας ὅτι Ἄνδρα οὐκ ἔχω·
-   = Answered | the | woman | and | said | — | Not | I have | a husband | Says | to her | - | Jesus | Correctly | you have spoken | - | A husband | not | I have
+   = Answered | the | woman | and | said | ~Him | Not | I have | a husband | Says | to her | - | Jesus | Correctly | you have spoken | - | A husband | not | I have
 4.18 πέντε γὰρ ἄνδρας ἔσχες, καὶ νῦν ὃν ἔχεις οὐκ ἔστιν σου ἀνήρ· τοῦτο ἀληθὲς εἴρηκας.
    = Five | for | husbands | you have had | and | now | he whom | you have | not | is | your | husband | this | truly | you have spoken
 4.19 λέγει αὐτῷ ἡ γυνή· Κύριε, θεωρῶ ὅτι προφήτης εἶ σύ.
@@ -371,7 +371,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 4.23 ἀλλὰ ἔρχεται ὥρα καὶ νῦν ἐστιν, ὅτε οἱ ἀληθινοὶ προσκυνηταὶ προσκυνήσουσιν τῷ πατρὶ ἐν πνεύματι καὶ ἀληθείᾳ, καὶ γὰρ ὁ πατὴρ τοιούτους ζητεῖ τοὺς προσκυνοῦντας αὐτόν·
    = But | is coming | an hour | and | now | is | when | the | true | worshipers | will worship | the | Father | in | spirit | and | truth | also | for | the | Father | such | seeks | who | worship | Him
 4.24 πνεῦμα ὁ θεός, καὶ τοὺς προσκυνοῦντας αὐτὸν ἐν πνεύματι καὶ ἀληθείᾳ δεῖ προσκυνεῖν.
-   = Spirit | - | God [is] | and | those | worshiping | — | in | spirit | and | truth | it behooves | to worship
+   = Spirit | - | God [is] | and | those | worshiping | ~Him | in | spirit | and | truth | it behooves | to worship
 
 ▶ John.4.25a (4.25–4.26)
 4.25 λέγει αὐτῷ ἡ γυνή· Οἶδα ὅτι Μεσσίας ἔρχεται, ὁ λεγόμενος χριστός· ὅταν ἔλθῃ ἐκεῖνος, ἀναγγελεῖ ἡμῖν ⸀ἅπαντα.
@@ -385,7 +385,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 4.28 ἀφῆκεν οὖν τὴν ὑδρίαν αὐτῆς ἡ γυνὴ καὶ ἀπῆλθεν εἰς τὴν πόλιν καὶ λέγει τοῖς ἀνθρώποις·
    = Left | then | the | water pot | of her | the | woman | and | went away | into | the | city | and | says | to the | men
 4.29 Δεῦτε ἴδετε ἄνθρωπον ὃς εἶπέ μοι πάντα ⸀ὅσα ἐποίησα· μήτι οὗτός ἐστιν ὁ χριστός;
-   = Come | see | a man | who | told | me | all things | — | I did | Can it be [that] | this | is | the | Christ
+   = Come | see | a man | who | told | me | all things | ~as many as | I did | Can it be [that] | this | is | the | Christ
 4.30 ἐξῆλθον ἐκ τῆς πόλεως καὶ ἤρχοντο πρὸς αὐτόν.
    = They went forth | out of | the | city | and | were coming | unto | Him
 
@@ -397,7 +397,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 4.33 ἔλεγον οὖν οἱ μαθηταὶ πρὸς ἀλλήλους· Μή τις ἤνεγκεν αὐτῷ φαγεῖν;
    = Were saying | therefore | the | disciples | to | one another | No | one | did bring | Him | [anything] to eat
 4.34 λέγει αὐτοῖς ὁ Ἰησοῦς· Ἐμὸν βρῶμά ἐστιν ἵνα ⸀ποιήσω τὸ θέλημα τοῦ πέμψαντός με καὶ τελειώσω αὐτοῦ τὸ ἔργον.
-   = Says | to them | - | Jesus | My | food | is | that | — | the | will | of the [One] | having sent | Me | and | should finish | of Him | the | work
+   = Says | to them | - | Jesus | My | food | is | that | ~to do | the | will | of the [One] | having sent | Me | and | should finish | of Him | the | work
 
 ▶ John.4.35a (4.35–4.38)
 4.35 οὐχ ὑμεῖς λέγετε ὅτι Ἔτι τετράμηνός ἐστιν καὶ ὁ θερισμὸς ἔρχεται; ἰδοὺ λέγω ὑμῖν, ἐπάρατε τοὺς ὀφθαλμοὺς ὑμῶν καὶ θεάσασθε τὰς χώρας ὅτι λευκαί εἰσιν πρὸς θερισμόν· ἤδη
@@ -441,7 +441,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ John.4.51a (4.51–4.54)
 4.51 ἤδη δὲ αὐτοῦ καταβαίνοντος οἱ δοῦλοι αὐτοῦ ⸀ὑπήντησαν ⸀αὐτῷ λέγοντες ὅτι ὁ παῖς ⸀αὐτοῦ ζῇ.
-   = Already | then | [as] he | is going down | the | servants | — | met | him | saying | that | the | boy | of him | lives
+   = Already | then | [as] he | is going down | the | servants | ~Him | met | him | saying | that | the | boy | of him | lives
 4.52 ἐπύθετο οὖν ⸂τὴν ὥραν παρ’ αὐτῶν⸃ ἐν ᾗ κομψότερον ἔσχεν· ⸂εἶπαν οὖν⸃ αὐτῷ ὅτι ⸀Ἐχθὲς ὥραν ἑβδόμην ἀφῆκεν αὐτὸν ὁ πυρετός.
    = He inquired | therefore | the | hour | from | them | in | which | better | he got | They said | therefore | to him | - | Yesterday | [at the] hour | seventh | left | him | the | fever
 4.53 ἔγνω οὖν ὁ πατὴρ ⸀ὅτι ἐκείνῃ τῇ ὥρᾳ ἐν ᾗ εἶπεν αὐτῷ ὁ ⸀Ἰησοῦς· Ὁ υἱός σου ζῇ, καὶ ἐπίστευσεν αὐτὸς καὶ ἡ οἰκία αὐτοῦ ὅλη.
@@ -473,7 +473,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 5.11 ⸂ὃς δὲ⸃ ἀπεκρίθη αὐτοῖς· Ὁ ποιήσας με ὑγιῆ ἐκεῖνός μοι εἶπεν Ἆρον τὸν κράβαττόν σου καὶ περιπάτει.
    = who | however | answered | them | The [One] | having made | me | well | that One | to me | said | Take up | the | mat | of you | and | walk
 5.12 ἠρώτησαν ⸀οὖν αὐτόν· Τίς ἐστιν ὁ ἄνθρωπος ὁ εἰπών σοι· ⸀Ἆρον καὶ περιπάτει;
-   = They asked | — | him | Who | is | the | man | - | having said | to you | Take up | and | walk
+   = They asked | ~therefore | him | Who | is | the | man | - | having said | to you | Take up | and | walk
 5.13 ὁ δὲ ἰαθεὶς οὐκ ᾔδει τίς ἐστιν, ὁ γὰρ Ἰησοῦς ἐξένευσεν ὄχλου ὄντος ἐν τῷ τόπῳ.
    = The [one] | now | having been healed | not | knew | who | it is | - | for | Jesus | had moved away | a crowd | being | in | the | place
 
@@ -481,7 +481,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 5.14 μετὰ ταῦτα εὑρίσκει αὐτὸν ὁ Ἰησοῦς ἐν τῷ ἱερῷ καὶ εἶπεν αὐτῷ· Ἴδε ὑγιὴς γέγονας· μηκέτι ἁμάρτανε, ἵνα μὴ χεῖρόν ⸂σοί τι⸃ γένηται.
    = After | these things | finds | him | - | Jesus | in | the | temple | and | said | to him | Behold | well | you have become | no more | sin | that | not | worse | to you | something | happens
 5.15 ἀπῆλθεν ὁ ἄνθρωπος καὶ ⸀ἀνήγγειλεν τοῖς Ἰουδαίοις ὅτι Ἰησοῦς ἐστιν ὁ ποιήσας αὐτὸν ὑγιῆ.
-   = Went away | the | man | and | — | the | Jews | that | Jesus | it is | the [One] | having made | him | well
+   = Went away | the | man | and | ~will disclose | the | Jews | that | Jesus | it is | the [One] | having made | him | well
 5.16 καὶ διὰ τοῦτο ἐδίωκον ⸂οἱ Ἰουδαῖοι τὸν Ἰησοῦν⸃ ὅτι ταῦτα ἐποίει ἐν σαββάτῳ.
    = And | because of | this | were persecuting | the | Jews | - | Jesus | because | these things | He was doing | on | [the] Sabbath
 
@@ -493,7 +493,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ John.5.19a (5.19–5.20)
 5.19 Ἀπεκρίνατο οὖν ὁ Ἰησοῦς καὶ ⸀ἔλεγεν αὐτοῖς· Ἀμὴν ἀμὴν λέγω ὑμῖν, οὐ δύναται ὁ υἱὸς ποιεῖν ἀφ’ ἑαυτοῦ οὐδὲν ⸀ἐὰν μή τι βλέπῃ τὸν πατέρα ποιοῦντα· ἃ γὰρ ἂν ἐκεῖνος ποιῇ, ταῦτα καὶ ὁ υἱὸς ὁμοίως ποιεῖ.
-   = Answered | therefore | - | Jesus | and | was saying | to them | Truly | truly | I say | to you | not | is able | the | Son | to do | of | Himself | nothing | — | not | anything | He might see | the | Father | doing | whatever | for | - | He | does | these things | also | the | Son | likewise | does
+   = Answered | therefore | - | Jesus | and | was saying | to them | Truly | truly | I say | to you | not | is able | the | Son | to do | of | Himself | nothing | ~if | not | anything | He might see | the | Father | doing | whatever | for | - | He | does | these things | also | the | Son | likewise | does
 5.20 ὁ γὰρ πατὴρ φιλεῖ τὸν υἱὸν καὶ πάντα δείκνυσιν αὐτῷ ἃ αὐτὸς ποιεῖ, καὶ μείζονα τούτων δείξει αὐτῷ ἔργα, ἵνα ὑμεῖς θαυμάζητε.
    = - | For | the Father | loves | the | Son | and | all things | shows | to Him | that | He | does | and | greater | than these | He will show | Him | works | so that | you | may marvel
 
@@ -521,7 +521,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 5.28 μὴ θαυμάζετε τοῦτο, ὅτι ἔρχεται ὥρα ἐν ᾗ πάντες οἱ ἐν τοῖς μνημείοις ⸀ἀκούσουσιν τῆς φωνῆς αὐτοῦ
    = Not | marvel at | this | for | is coming | an hour | in | which | all | those | in | the | tombs | will hear | the | voice | of Him
 5.29 καὶ ἐκπορεύσονται οἱ τὰ ἀγαθὰ ποιήσαντες εἰς ἀνάστασιν ζωῆς, οἱ ⸀δὲ τὰ φαῦλα πράξαντες εἰς ἀνάστασιν κρίσεως.
-   = and | will come forth | those | - | good | having done | to | [the] resurrection | of life | - | — | those | evil | having done | to | [the] resurrection | of judgment
+   = and | will come forth | those | - | good | having done | to | [the] resurrection | of life | - | ~now | those | evil | having done | to | [the] resurrection | of judgment
 
 ▶ John.5.30a (5.30–5.30)
 5.30 Οὐ δύναμαι ἐγὼ ποιεῖν ἀπ’ ἐμαυτοῦ οὐδέν· καθὼς ἀκούω κρίνω, καὶ ἡ κρίσις ἡ ἐμὴ δικαία ἐστίν, ὅτι οὐ ζητῶ τὸ θέλημα τὸ ἐμὸν ἀλλὰ τὸ θέλημα τοῦ πέμψαντός ⸀με.
@@ -575,7 +575,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 6.1 Μετὰ ταῦτα ἀπῆλθεν ὁ Ἰησοῦς πέραν τῆς θαλάσσης τῆς Γαλιλαίας τῆς Τιβεριάδος.
    = After | these things | went away | - | Jesus | over | the | Sea | - | of Galilee | - | of Tiberias
 6.2 ⸂ἠκολούθει δὲ⸃ αὐτῷ ὄχλος πολύς, ὅτι ⸀ἐθεώρουν τὰ σημεῖα ἃ ἐποίει ἐπὶ τῶν ἀσθενούντων.
-   = Was following | now | Him | a crowd | great | because | — | the | signs | which | He was doing | upon | those | being sick
+   = Was following | now | Him | a crowd | great | because | ~beholding | the | signs | which | He was doing | upon | those | being sick
 6.3 ἀνῆλθεν δὲ εἰς τὸ ⸀ὄρος Ἰησοῦς, καὶ ἐκεῖ ἐκάθητο μετὰ τῶν μαθητῶν αὐτοῦ.
    = Went up | now | on | the | mountain | Jesus | and | there | He was sitting | with | the | disciples | of Him
 6.4 ἦν δὲ ἐγγὺς τὸ πάσχα, ἡ ἑορτὴ τῶν Ἰουδαίων.
@@ -643,7 +643,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 6.28 εἶπον οὖν πρὸς αὐτόν· Τί ποιῶμεν ἵνα ἐργαζώμεθα τὰ ἔργα τοῦ θεοῦ;
    = They said | therefore | to | Him | What | must we do | that | we may be doing | the | works | - | of God
 6.29 ἀπεκρίθη ⸀ὁ Ἰησοῦς καὶ εἶπεν αὐτοῖς· Τοῦτό ἐστιν τὸ ἔργον τοῦ θεοῦ ἵνα ⸀πιστεύητε εἰς ὃν ἀπέστειλεν ἐκεῖνος.
-   = Answered | — | Jesus | and | said | to them | This | is | the | work | - | of God | that | you should believe | in | Him whom | has sent | He
+   = Answered | ~the | Jesus | and | said | to them | This | is | the | work | - | of God | that | you should believe | in | Him whom | has sent | He
 
 ▶ John.6.30a (6.30–6.31)
 6.30 εἶπον οὖν αὐτῷ· Τί οὖν ποιεῖς σὺ σημεῖον, ἵνα ἴδωμεν καὶ πιστεύσωμέν σοι; τί ἐργάζῃ;
@@ -709,7 +709,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ John.6.52a (6.52–6.54)
 6.52 Ἐμάχοντο οὖν πρὸς ἀλλήλους οἱ Ἰουδαῖοι λέγοντες· Πῶς δύναται οὗτος ἡμῖν δοῦναι τὴν σάρκα ⸀αὐτοῦ φαγεῖν;
-   = Were arguing | therefore | with | one another | the | Jews | saying | How | is able | this [man] | us | to give | the | flesh | — | to eat
+   = Were arguing | therefore | with | one another | the | Jews | saying | How | is able | this [man] | us | to give | the | flesh | ~Him | to eat
 6.53 εἶπεν οὖν αὐτοῖς ὁ Ἰησοῦς· Ἀμὴν ἀμὴν λέγω ὑμῖν, ἐὰν μὴ φάγητε τὴν σάρκα τοῦ υἱοῦ τοῦ ἀνθρώπου καὶ πίητε αὐτοῦ τὸ αἷμα, οὐκ ἔχετε ζωὴν ἐν ἑαυτοῖς.
    = Said | therefore | to them | - | Jesus | Truly | truly | I say | to you | if | not | you shall have eaten | the | flesh | of the | Son | - | of Man | and | shall have drunk | of Him | the | blood | not | you have | life | in | yourselves
 6.54 ὁ τρώγων μου τὴν σάρκα καὶ πίνων μου τὸ αἷμα ἔχει ζωὴν αἰώνιον, κἀγὼ ἀναστήσω αὐτὸν τῇ ἐσχάτῃ ἡμέρᾳ.
@@ -747,7 +747,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ John.6.66a (6.66–6.69)
 6.66 Ἐκ τούτου πολλοὶ ⸀ἐκ ⸂τῶν μαθητῶν αὐτοῦ ἀπῆλθον⸃ εἰς τὰ ὀπίσω καὶ οὐκέτι μετ’ αὐτοῦ περιεπάτουν.
-   = From | that [time] | many | — | the | disciples | of Him | departed | to | the | back | and | no longer | with | Him | walked
+   = From | that [time] | many | ~of | the | disciples | of Him | departed | to | the | back | and | no longer | with | Him | walked
 6.67 εἶπεν οὖν ὁ Ἰησοῦς τοῖς δώδεκα· Μὴ καὶ ὑμεῖς θέλετε ὑπάγειν;
    = Said | therefore | - | Jesus | to the | Twelve | Not | also | you | are wishing | to go away
 6.68 ⸀ἀπεκρίθη αὐτῷ Σίμων Πέτρος· Κύριε, πρὸς τίνα ἀπελευσόμεθα; ῥήματα ζωῆς αἰωνίου ἔχεις,
@@ -779,9 +779,9 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 7.7 οὐ δύναται ὁ κόσμος μισεῖν ὑμᾶς, ἐμὲ δὲ μισεῖ, ὅτι ἐγὼ μαρτυρῶ περὶ αὐτοῦ ὅτι τὰ ἔργα αὐτοῦ πονηρά ἐστιν.
    = Not | is able | the | world | to hate | you | Me | however | it hates | because | I | bear witness | concerning | it | that | the | works | of it | evil | are
 7.8 ὑμεῖς ἀνάβητε εἰς τὴν ⸀ἑορτήν· ἐγὼ ⸀οὐκ ἀναβαίνω εἰς τὴν ἑορτὴν ταύτην, ὅτι ὁ ⸂ἐμὸς καιρὸς⸃ οὔπω πεπλήρωται.
-   = You | go up | to | the | feast | I | — | am going up | to | the | feast | this | for | - | My | time | not yet | has been fulfilled
+   = You | go up | to | the | feast | I | ~not | am going up | to | the | feast | this | for | - | My | time | not yet | has been fulfilled
 7.9 ταῦτα ⸀δὲ εἰπὼν ⸀αὐτὸς ἔμεινεν ἐν τῇ Γαλιλαίᾳ.
-   = These things | now | having said | — | He remained | in | - | Galilee
+   = These things | now | having said | ~Him | He remained | in | - | Galilee
 
 ▶ John.7.10a (7.10–7.13)
 7.10 Ὡς δὲ ἀνέβησαν οἱ ἀδελφοὶ αὐτοῦ ⸂εἰς τὴν ἑορτήν, τότε καὶ αὐτὸς ἀνέβη⸃, οὐ φανερῶς ἀλλὰ ὡς ἐν κρυπτῷ.
@@ -799,7 +799,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 7.15 ⸂ἐθαύμαζον οὖν⸃ οἱ Ἰουδαῖοι λέγοντες· Πῶς οὗτος γράμματα οἶδεν μὴ μεμαθηκώς;
    = Were marveling | then | the | Jews | saying | How | this one | writings | knows | not | having studied
 7.16 ἀπεκρίθη οὖν αὐτοῖς ⸀ὁ Ἰησοῦς καὶ εἶπεν· Ἡ ἐμὴ διδαχὴ οὐκ ἔστιν ἐμὴ ἀλλὰ τοῦ πέμψαντός με·
-   = Answered | therefore | them | — | Jesus | and | said | - | My | teaching | not | is | of Myself | but | of the [One] | having sent | Me
+   = Answered | therefore | them | ~the | Jesus | and | said | - | My | teaching | not | is | of Myself | but | of the [One] | having sent | Me
 7.17 ἐάν τις θέλῃ τὸ θέλημα αὐτοῦ ποιεῖν, γνώσεται περὶ τῆς διδαχῆς πότερον ἐκ τοῦ θεοῦ ἐστιν ἢ ἐγὼ ἀπ’ ἐμαυτοῦ λαλῶ.
    = If | anyone | desires | the | will | of Him | to do | he will know | concerning | the | teaching | whether | from | - | God | it is | or | I | from | Myself | speak
 7.18 ὁ ἀφ’ ἑαυτοῦ λαλῶν τὴν δόξαν τὴν ἰδίαν ζητεῖ· ὁ δὲ ζητῶν τὴν δόξαν τοῦ πέμψαντος αὐτὸν οὗτος ἀληθής ἐστιν καὶ ἀδικία ἐν αὐτῷ οὐκ ἔστιν.
@@ -807,7 +807,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ John.7.19a (7.19–7.20)
 7.19 Οὐ Μωϋσῆς ⸀δέδωκεν ὑμῖν τὸν νόμον; καὶ οὐδεὶς ἐξ ὑμῶν ποιεῖ τὸν νόμον. τί με ζητεῖτε ἀποκτεῖναι;
-   = Not | Moses | — | to you | the | law | and | no one | of | you | keeps | the | law | Why | Me | do you seek | to kill
+   = Not | Moses | ~to give | to you | the | law | and | no one | of | you | keeps | the | law | Why | Me | do you seek | to kill
 7.20 ἀπεκρίθη ὁ ⸀ὄχλος· Δαιμόνιον ἔχεις· τίς σε ζητεῖ ἀποκτεῖναι;
    = Answered | the | crowd | A demon | You have | who | You | seeks | to kill
 
@@ -819,7 +819,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 7.23 εἰ περιτομὴν ⸀λαμβάνει ἄνθρωπος ἐν σαββάτῳ ἵνα μὴ λυθῇ ὁ νόμος Μωϋσέως, ἐμοὶ χολᾶτε ὅτι ὅλον ἄνθρωπον ὑγιῆ ἐποίησα ἐν σαββάτῳ;
    = If | circumcision | receives | a man | on | Sabbath | so that | not | might be broken | the | law | of Moses | with Me | are you angry | because | entirely | a man | sound | I made | on | the Sabbath
 7.24 μὴ κρίνετε κατ’ ὄψιν, ἀλλὰ τὴν δικαίαν κρίσιν ⸀κρίνετε.
-   = Not | judge | according to | appearance | but | the | righteous | judgment | —
+   = Not | judge | according to | appearance | but | the | righteous | judgment | ~judging
 
 ▶ John.7.25a (7.25–7.27)
 7.25 Ἔλεγον οὖν τινες ἐκ τῶν Ἱεροσολυμιτῶν· Οὐχ οὗτός ἐστιν ὃν ζητοῦσιν ἀποκτεῖναι;
@@ -895,7 +895,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ John.8.12a (8.12–8.12)
 8.12 Πάλιν οὖν αὐτοῖς ⸂ἐλάλησεν ὁ Ἰησοῦς⸃ λέγων· Ἐγώ εἰμι τὸ φῶς τοῦ κόσμου· ὁ ἀκολουθῶν ⸀ἐμοὶ οὐ μὴ περιπατήσῃ ἐν τῇ σκοτίᾳ, ἀλλ’ ἕξει τὸ φῶς τῆς ζωῆς.
-   = Again | therefore | to them | spoke | - | Jesus | saying | I | am | the | light | of the | world | the [one] | following | — | no | not | shall walk | in | the | darkness | but | will have | the | light | - | of life
+   = Again | therefore | to them | spoke | - | Jesus | saying | I | am | the | light | of the | world | the [one] | following | ~Me | no | not | shall walk | in | the | darkness | but | will have | the | light | - | of life
 
 ▶ John.8.13x (8.13–8.18)
 8.13 εἶπον οὖν αὐτῷ οἱ Φαρισαῖοι· Σὺ περὶ σεαυτοῦ μαρτυρεῖς· ἡ μαρτυρία σου οὐκ ἔστιν ἀληθής.
@@ -905,7 +905,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 8.15 ὑμεῖς κατὰ τὴν σάρκα κρίνετε, ἐγὼ οὐ κρίνω οὐδένα.
    = You | according to | the | flesh | judge | I | not | am judging | no one
 8.16 καὶ ἐὰν κρίνω δὲ ἐγώ, ἡ κρίσις ἡ ἐμὴ ⸀ἀληθινή ἐστιν, ὅτι μόνος οὐκ εἰμί, ἀλλ’ ἐγὼ καὶ ὁ πέμψας με πατήρ.
-   = And | if | judge | however | I | - | judgment | - | My | true | is | because | alone | not | I am | but | I | and | the | having sent | Me | —
+   = And | if | judge | however | I | - | judgment | - | My | true | is | because | alone | not | I am | but | I | and | the | having sent | Me | ~Father
 8.17 καὶ ἐν τῷ νόμῳ δὲ τῷ ὑμετέρῳ γέγραπται ὅτι δύο ἀνθρώπων ἡ μαρτυρία ἀληθής ἐστιν.
    = And | in | the | law | also | - | of you | it has been written | that | of two | men | the | testimony | true | is
 8.18 ἐγώ εἰμι ὁ μαρτυρῶν περὶ ἐμαυτοῦ καὶ μαρτυρεῖ περὶ ἐμοῦ ὁ πέμψας με πατήρ.
@@ -971,13 +971,13 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ John.8.39a (8.39–8.41)
 8.39 Ἀπεκρίθησαν καὶ εἶπαν αὐτῷ· Ὁ πατὴρ ἡμῶν Ἀβραάμ ἐστιν. λέγει αὐτοῖς ὁ Ἰησοῦς· Εἰ τέκνα τοῦ Ἀβραάμ ⸀ἐστε, τὰ ἔργα τοῦ Ἀβραὰμ ⸀ἐποιεῖτε·
-   = They answered | and | said | to Him | The | father | of us | Abraham | is | Says | to them | - | Jesus | If | children | - | of Abraham | you were | the | works | - | of Abraham | —
+   = They answered | and | said | to Him | The | father | of us | Abraham | is | Says | to them | - | Jesus | If | children | - | of Abraham | you were | the | works | - | of Abraham | ~to do
 8.40 νῦν δὲ ζητεῖτέ με ἀποκτεῖναι, ἄνθρωπον ὃς τὴν ἀλήθειαν ὑμῖν λελάληκα ἣν ἤκουσα παρὰ τοῦ θεοῦ· τοῦτο Ἀβραὰμ οὐκ ἐποίησεν.
    = now | however | you seek | Me | to kill | a man | who | the | truth | to you | has spoken | that | I heard | from | - | God | This | Abraham | not | did
 
 ▶ John.8.41x (8.41–8.43)
 8.41 ὑμεῖς ποιεῖτε τὰ ἔργα τοῦ πατρὸς ὑμῶν. ⸀εἶπαν αὐτῷ· Ἡμεῖς ἐκ πορνείας ⸂οὐ γεγεννήμεθα⸃· ἕνα πατέρα ἔχομεν τὸν θεόν.
-   = You | are doing | the | works | of the | father | of you | They said | to Him | We | of | sexual immorality | not | — | one | Father | we have | - | God
+   = You | are doing | the | works | of the | father | of you | They said | to Him | We | of | sexual immorality | not | ~begat | one | Father | we have | - | God
 8.42 ⸀εἶπεν αὐτοῖς ὁ Ἰησοῦς· Εἰ ὁ θεὸς πατὴρ ὑμῶν ἦν ἠγαπᾶτε ἂν ἐμέ, ἐγὼ γὰρ ἐκ τοῦ θεοῦ ἐξῆλθον καὶ ἥκω· οὐδὲ γὰρ ἀπ’ ἐμαυτοῦ ἐλήλυθα, ἀλλ’ ἐκεῖνός με ἀπέστειλεν.
    = Said | to them | - | Jesus | If | - | God | Father | of you | were | you would have loved | - | Me | I | for | from | - | God | came forth | and | am here | not even | for | of | Myself | have I come | but | He | Me | sent
 8.43 διὰ τί τὴν λαλιὰν τὴν ἐμὴν οὐ γινώσκετε; ὅτι οὐ δύνασθε ἀκούειν τὸν λόγον τὸν ἐμόν.
@@ -1043,7 +1043,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ John.9.6a (9.6–9.7)
 9.6 ταῦτα εἰπὼν ἔπτυσεν χαμαὶ καὶ ἐποίησεν πηλὸν ἐκ τοῦ πτύσματος, καὶ ⸀ἐπέχρισεν ⸀αὐτοῦ τὸν πηλὸν ἐπὶ τοὺς ⸀ὀφθαλμούς,
-   = These things | having said | He spat | on [the] ground | and | made | clay | of | the | spittle | and | — | to him | the | clay | to | the | eyes
+   = These things | having said | He spat | on [the] ground | and | made | clay | of | the | spittle | and | ~anointed | to him | the | clay | to | the | eyes
 9.7 καὶ εἶπεν αὐτῷ· Ὕπαγε νίψαι εἰς τὴν κολυμβήθραν τοῦ Σιλωάμ (ὃ ἑρμηνεύεται Ἀπεσταλμένος). ἀπῆλθεν οὖν καὶ ἐνίψατο, καὶ ἦλθεν βλέπων.
    = And | He said | to him | Go | wash | in | the | pool | - | of Siloam | which | means | Sent | He went | therefore | and | washed | and | came [back] | seeing
 
@@ -1151,7 +1151,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ John.10.7a (10.7–10.10)
 10.7 Εἶπεν οὖν πάλιν ⸀αὐτοῖς ὁ Ἰησοῦς· Ἀμὴν ἀμὴν λέγω ὑμῖν ⸀ὅτι ἐγώ εἰμι ἡ θύρα τῶν προβάτων.
-   = Said | therefore | again | — | - | Jesus | Truly | truly | I say | to you | - | I | am | the | door | of the | sheep
+   = Said | therefore | again | ~Him | - | Jesus | Truly | truly | I say | to you | - | I | am | the | door | of the | sheep
 10.8 πάντες ὅσοι ἦλθον ⸂πρὸ ἐμοῦ⸃ κλέπται εἰσὶν καὶ λῃσταί· ἀλλ’ οὐκ ἤκουσαν αὐτῶν τὰ πρόβατα.
    = All | who ever | came | before | Me | thieves | are | and | robbers | but | not | did hear | them | the | sheep
 10.9 ἐγώ εἰμι ἡ θύρα· δι’ ἐμοῦ ἐάν τις εἰσέλθῃ σωθήσεται καὶ εἰσελεύσεται καὶ ἐξελεύσεται καὶ νομὴν εὑρήσει.
@@ -1173,13 +1173,13 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 10.15 καθὼς γινώσκει με ὁ πατὴρ κἀγὼ γινώσκω τὸν πατέρα, καὶ τὴν ψυχήν μου τίθημι ὑπὲρ τῶν προβάτων.
    = As | knows | Me | the | Father | I also | know | the | Father | and | the | life | of Me | I lay down | for | the | sheep
 10.16 καὶ ἄλλα πρόβατα ἔχω ἃ οὐκ ἔστιν ἐκ τῆς αὐλῆς ταύτης· κἀκεῖνα ⸂δεῖ με⸃ ἀγαγεῖν, καὶ τῆς φωνῆς μου ἀκούσουσιν, καὶ ⸀γενήσονται μία ποίμνη, εἷς ποιμήν.
-   = And | other | sheep | I have | which | not | are | of | the | fold | this | those also | it behooves | Me | to bring | and | the | voice | of Me | they will hear | and | — | one | flock | with one | shepherd
+   = And | other | sheep | I have | which | not | are | of | the | fold | this | those also | it behooves | Me | to bring | and | the | voice | of Me | they will hear | and | ~it came to pass | one | flock | with one | shepherd
 
 ▶ John.10.17a (10.17–10.18)
 10.17 διὰ τοῦτό ⸂με ὁ πατὴρ⸃ ἀγαπᾷ ὅτι ἐγὼ τίθημι τὴν ψυχήν μου, ἵνα πάλιν λάβω αὐτήν.
    = Because of | this | Me | the | Father | loves | because | I | lay down | the | life | of Me | that | again | I might take | it
 10.18 οὐδεὶς ⸀αἴρει αὐτὴν ἀπ’ ἐμοῦ, ἀλλ’ ἐγὼ τίθημι αὐτὴν ἀπ’ ἐμαυτοῦ. ἐξουσίαν ἔχω θεῖναι αὐτήν, καὶ ἐξουσίαν ἔχω πάλιν λαβεῖν αὐτήν· ταύτην τὴν ἐντολὴν ἔλαβον παρὰ τοῦ πατρός μου.
-   = No one | — | it | from | Me | but | I | lay down | it | of | Myself | Authority | I have | to lay down | it | and | authority | I have | again | to take | it | This | - | commandment | I received | from | the | Father | of Me
+   = No one | ~will be taken away | it | from | Me | but | I | lay down | it | of | Myself | Authority | I have | to lay down | it | and | authority | I have | again | to take | it | This | - | commandment | I received | from | the | Father | of Me
 
 ▶ John.10.19a (10.19–10.21)
 10.19 ⸀Σχίσμα πάλιν ἐγένετο ἐν τοῖς Ἰουδαίοις διὰ τοὺς λόγους τούτους.
@@ -1209,13 +1209,13 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 10.28 κἀγὼ ⸂δίδωμι αὐτοῖς ζωὴν αἰώνιον⸃, καὶ οὐ μὴ ἀπόλωνται εἰς τὸν αἰῶνα, καὶ οὐχ ἁρπάσει τις αὐτὰ ἐκ τῆς χειρός μου.
    = and I | give | them | life | eternal | and | never | not | shall they perish | to | the | age | and | never | will seize | anyone | them | out of | the | hand | of Me
 10.29 ὁ πατήρ μου ⸀ὃ δέδωκέν ⸀μοι ⸂πάντων μεῖζων⸃ ἐστίν, καὶ οὐδεὶς δύναται ἁρπάζειν ἐκ τῆς χειρὸς τοῦ ⸀πατρός.
-   = The | Father | of Me | who | has given [them] | to Me | than all | — | is | and | no one | is able | to seize [them] | out of | the | hand | the | Father
+   = The | Father | of Me | who | has given [them] | to Me | than all | ~great | is | and | no one | is able | to seize [them] | out of | the | hand | the | Father
 10.30 ἐγὼ καὶ ὁ πατὴρ ἕν ἐσμεν.
    = I | and | the | Father | one | are
 
 ▶ John.10.31a (10.31–10.33)
 10.31 Ἐβάστασαν ⸀οὖν πάλιν λίθους οἱ Ἰουδαῖοι ἵνα λιθάσωσιν αὐτόν.
-   = Took up | — | again | stones | the | Jews | that | they might stone | Him
+   = Took up | ~therefore | again | stones | the | Jews | that | they might stone | Him
 10.32 ἀπεκρίθη αὐτοῖς ὁ Ἰησοῦς· Πολλὰ ⸂ἔργα καλὰ ἔδειξα ὑμῖν⸃ ἐκ τοῦ ⸀πατρός· διὰ ποῖον αὐτῶν ἔργον ⸂ἐμὲ λιθάζετε⸃;
    = Answered | them | - | Jesus | Many | works | good | I have shown | you | from | the | Father | because of | which | of these | work | Me | do you stone
 10.33 ἀπεκρίθησαν αὐτῷ οἱ ⸀Ἰουδαῖοι· Περὶ καλοῦ ἔργου οὐ λιθάζομέν σε ἀλλὰ περὶ βλασφημίας, καὶ ὅτι σὺ ἄνθρωπος ὢν ποιεῖς σεαυτὸν θεόν.
@@ -1239,7 +1239,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ John.10.40x (10.40–10.42)
 10.40 Καὶ ἀπῆλθεν πάλιν πέραν τοῦ Ἰορδάνου εἰς τὸν τόπον ὅπου ἦν Ἰωάννης τὸ πρῶτον βαπτίζων, καὶ ἔμεινεν ἐκεῖ.
-   = And | He departed | again | beyond | the | Jordan | to | the | place | where | was | John | - | at first | baptizing | And | — | there
+   = And | He departed | again | beyond | the | Jordan | to | the | place | where | was | John | - | at first | baptizing | And | ~abides | there
 10.41 καὶ πολλοὶ ἦλθον πρὸς αὐτὸν καὶ ἔλεγον ὅτι Ἰωάννης μὲν σημεῖον ἐποίησεν οὐδέν, πάντα δὲ ὅσα εἶπεν Ἰωάννης περὶ τούτου ἀληθῆ ἦν.
    = And | many | came | to | Him | and | were saying | - | John | indeed | sign | did | no | everything | however | that | said | John | about | this [man] | true | was
 10.42 καὶ ⸂πολλοὶ ἐπίστευσαν εἰς αὐτὸν ἐκεῖ⸃.
@@ -1293,15 +1293,15 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 11.17 Ἐλθὼν οὖν ὁ Ἰησοῦς εὗρεν αὐτὸν τέσσαρας ⸂ἤδη ἡμέρας⸃ ἔχοντα ἐν τῷ μνημείῳ.
    = Having come | therefore | - | Jesus | found | him | four | already | days | having been | in | the | tomb
 11.18 ἦν δὲ ⸀ἡ Βηθανία ἐγγὺς τῶν Ἱεροσολύμων ὡς ἀπὸ σταδίων δεκαπέντε.
-   = Was | now | — | Bethany | near | - | Jerusalem | about | away | stadia | fifteen
+   = Was | now | ~the | Bethany | near | - | Jerusalem | about | away | stadia | fifteen
 11.19 ⸂πολλοὶ δὲ⸃ ἐκ τῶν Ἰουδαίων ἐληλύθεισαν πρὸς ⸀τὴν Μάρθαν καὶ ⸀Μαριὰμ ἵνα παραμυθήσωνται αὐτὰς περὶ τοῦ ⸀ἀδελφοῦ.
    = Many | now | of | the | Jews | had come | unto | - | Martha | and | Mary | that | they might console | them | concerning | the | brother
 
 ▶ John.11.20a (11.20–11.22)
 11.20 ἡ οὖν Μάρθα ὡς ἤκουσεν ὅτι Ἰησοῦς ἔρχεται ὑπήντησεν αὐτῷ· ⸀Μαρία δὲ ἐν τῷ οἴκῳ ἐκαθέζετο.
-   = - | Therefore | Martha | when | she heard | that | Jesus | is coming | met | Him | — | however | in | the | house | was sitting
+   = - | Therefore | Martha | when | she heard | that | Jesus | is coming | met | Him | ~Mary | however | in | the | house | was sitting
 11.21 εἶπεν οὖν ⸀ἡ Μάρθα πρὸς ⸀τὸν Ἰησοῦν· Κύριε, εἰ ἦς ὧδε ⸂οὐκ ἂν ἀπέθανεν ὁ ἀδελφός μου⸃·
-   = Said | then | - | Martha | to | — | Jesus | Lord | if | You had been | here | not | - | would have died | the | brother | of me
+   = Said | then | - | Martha | to | ~the | Jesus | Lord | if | You had been | here | not | - | would have died | the | brother | of me
 11.22 ⸀καὶ νῦν οἶδα ὅτι ὅσα ἂν αἰτήσῃ τὸν θεὸν δώσει σοι ὁ θεός.
    = even | now | I know | that | whatever | - | You might ask | - | God | will give | You | - | God
 
@@ -1323,7 +1323,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 11.28 Καὶ ⸀τοῦτο εἰποῦσα ἀπῆλθεν καὶ ἐφώνησεν ⸀Μαριὰμ τὴν ἀδελφὴν αὐτῆς λάθρᾳ εἰποῦσα· Ὁ διδάσκαλος πάρεστιν καὶ φωνεῖ σε.
    = And | these things | having said | she went away | and | called | Mary | the | sister | of her | secretly | having said | The | Teacher | is come | and | He calls | you
 11.29 ἐκείνη ⸀δὲ ὡς ἤκουσεν ⸀ἠγέρθη ταχὺ καὶ ⸀ἤρχετο πρὸς αὐτόν·
-   = She | then | when | she heard | — | quickly | and | was coming | to | Him
+   = She | then | when | she heard | ~are raised | quickly | and | was coming | to | Him
 11.30 οὔπω δὲ ἐληλύθει ὁ Ἰησοῦς εἰς τὴν κώμην, ἀλλ’ ἦν ⸀ἔτι ἐν τῷ τόπῳ ὅπου ὑπήντησεν αὐτῷ ἡ Μάρθα.
    = Not yet | now | had come | - | Jesus | into | the | village | but | was | still | in | the | place | where | had met | Him | - | Martha
 11.31 οἱ οὖν Ἰουδαῖοι οἱ ὄντες μετ’ αὐτῆς ἐν τῇ οἰκίᾳ καὶ παραμυθούμενοι αὐτήν, ἰδόντες τὴν ⸀Μαριὰμ ὅτι ταχέως ἀνέστη καὶ ἐξῆλθεν, ἠκολούθησαν αὐτῇ ⸀δόξαντες ὅτι ὑπάγει εἰς τὸ μνημεῖον ἵνα κλαύσῃ ἐκεῖ.
@@ -1431,7 +1431,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ John.12.12a (12.12–12.13)
 12.12 Τῇ ἐπαύριον ⸀ὁ ὄχλος πολὺς ὁ ἐλθὼν εἰς τὴν ἑορτήν, ἀκούσαντες ὅτι ἔρχεται ⸁ὁ Ἰησοῦς εἰς Ἱεροσόλυμα,
-   = On the | next day | the | crowd | great | - | having come | to | the | feast | having heard | that | is coming | — | Jesus | into | Jerusalem
+   = On the | next day | the | crowd | great | - | having come | to | the | feast | having heard | that | is coming | ~the | Jesus | into | Jerusalem
 12.13 ἔλαβον τὰ βαΐα τῶν φοινίκων καὶ ἐξῆλθον εἰς ὑπάντησιν αὐτῷ, καὶ ⸀ἐκραύγαζον· Ὡσαννά, εὐλογημένος ὁ ἐρχόμενος ἐν ὀνόματι κυρίου, ⸂καὶ ὁ⸃ βασιλεὺς τοῦ Ἰσραήλ.
    = took | the | branches | of the | palm trees | and | went out | to | meet | Him | and | were shouting | Hosanna | Blessed is | the [One] | coming | in | [the] name | of [the] Lord | And | the | King | - | of Israel
 
@@ -1559,7 +1559,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 13.9 λέγει αὐτῷ Σίμων Πέτρος· Κύριε, μὴ τοὺς πόδας μου μόνον ἀλλὰ καὶ τὰς χεῖρας καὶ τὴν κεφαλήν.
    = Says | to Him | Simon | Peter | Lord | not | the | feet | of me | only | but | also | the | hands | and | the | head
 13.10 λέγει αὐτῷ ⸀ὁ Ἰησοῦς· Ὁ λελουμένος ⸂οὐκ ἔχει χρείαν⸃ ⸂εἰ μὴ⸃ τοὺς πόδας νίψασθαι, ἀλλ’ ἔστιν καθαρὸς ὅλος· καὶ ὑμεῖς καθαροί ἐστε, ἀλλ’ οὐχὶ πάντες.
-   = Says | to him | — | Jesus | The [one] | having been bathed | not | has | need | if | not | the | feet | to wash | but | is | clean | wholly | and | you all | clean | are | but | not | all
+   = Says | to him | ~the | Jesus | The [one] | having been bathed | not | has | need | if | not | the | feet | to wash | but | is | clean | wholly | and | you all | clean | are | but | not | all
 13.11 ᾔδει γὰρ τὸν παραδιδόντα αὐτόν· διὰ τοῦτο εἶπεν ⸀ὅτι Οὐχὶ πάντες καθαροί ἐστε.
    = He knew | for | the [one who] | was betraying | Him | on account of | this | He said | - | Not | all | clean | you are
 
@@ -1583,7 +1583,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 13.18 οὐ περὶ πάντων ὑμῶν λέγω· ἐγὼ οἶδα ⸀τίνας ἐξελεξάμην· ἀλλ’ ἵνα ἡ γραφὴ πληρωθῇ· Ὁ τρώγων ⸀μου τὸν ἄρτον ἐπῆρεν ἐπ’ ἐμὲ τὴν πτέρναν αὐτοῦ.
    = Not | about | all | of you | I speak | I | know | whom | I chose | but | that | the | Scripture | may be fulfilled | The [one] | eating | of Me | the | bread | lifted up | against | Me | the | heel | of him
 13.19 ἀπ’ ἄρτι λέγω ὑμῖν πρὸ τοῦ γενέσθαι, ἵνα ⸂πιστεύσητε ὅταν γένηται⸃ ὅτι ἐγώ εἰμι.
-   = From | this time | I am telling | you | before | - | it comes to pass | so that | — | when | it comes to pass | that | I | am [He]
+   = From | this time | I am telling | you | before | - | it comes to pass | so that | ~believing | when | it comes to pass | that | I | am [He]
 
 ▶ John.13.20a (13.20–13.20)
 13.20 ἀμὴν ἀμὴν λέγω ὑμῖν, ὁ λαμβάνων ⸀ἄν τινα πέμψω ἐμὲ λαμβάνει, ὁ δὲ ἐμὲ λαμβάνων λαμβάνει τὸν πέμψαντά με.
@@ -1591,13 +1591,13 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ John.13.21a (13.21–13.26)
 13.21 Ταῦτα εἰπὼν ⸀ὁ Ἰησοῦς ἐταράχθη τῷ πνεύματι καὶ ἐμαρτύρησεν καὶ εἶπεν· Ἀμὴν ἀμὴν λέγω ὑμῖν ὅτι εἷς ἐξ ὑμῶν παραδώσει με.
-   = These things | having said | — | Jesus | was troubled | - | in spirit | and | He testified | and | said | Truly | truly | I say | to you | that | one | of | you | will betray | Me
+   = These things | having said | ~the | Jesus | was troubled | - | in spirit | and | He testified | and | said | Truly | truly | I say | to you | that | one | of | you | will betray | Me
 13.22 ⸀ἔβλεπον εἰς ἀλλήλους οἱ μαθηταὶ ἀπορούμενοι περὶ τίνος λέγει.
    = Began to look | upon | one another | the | disciples | being uncertain | of | whom | He is speaking
 13.23 ⸀ἦν ἀνακείμενος εἷς ⸀ἐκ τῶν μαθητῶν αὐτοῦ ἐν τῷ κόλπῳ τοῦ Ἰησοῦ, ὃν ἠγάπα ὁ Ἰησοῦς·
    = There was | reclining | one | of | the | disciples | of Him | in | the | bosom | - | of Jesus | whom | loved | - | Jesus
 13.24 νεύει οὖν τούτῳ Σίμων Πέτρος ⸂πυθέσθαι τίς ἂν εἴη⸃ περὶ οὗ λέγει.
-   = Motions | therefore | to him | Simon | Peter | — | who | — | — | about | whom | He is speaking
+   = Motions | therefore | to him | Simon | Peter | ~he was inquiring | who | ~- | ~is | about | whom | He is speaking
 13.25 ⸀ἀναπεσὼν ἐκεῖνος οὕτως ἐπὶ τὸ στῆθος τοῦ Ἰησοῦ λέγει αὐτῷ· Κύριε, τίς ἐστιν;
    = Having leaned | he | thus | on | the | breast | - | of Jesus | he says | to Him | Lord | who | is it
 13.26 ⸀ἀποκρίνεται ὁ Ἰησοῦς· Ἐκεῖνός ἐστιν ᾧ ἐγὼ ⸀βάψω τὸ ψωμίον ⸂καὶ δώσω αὐτῷ⸃· ⸂βάψας οὖν⸃ τὸ ⸀ψωμίον δίδωσιν Ἰούδᾳ Σίμωνος ⸀Ἰσκαριώτου.
@@ -1605,11 +1605,11 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ John.13.27a (13.27–13.30)
 13.27 καὶ μετὰ τὸ ψωμίον τότε εἰσῆλθεν εἰς ἐκεῖνον ὁ Σατανᾶς. λέγει οὖν αὐτῷ ⸀ὁ Ἰησοῦς· Ὃ ποιεῖς ποίησον τάχιον.
-   = And | after | the | morsel | then | entered | into | him | - | Satan | Says | therefore | to him | — | Jesus | What | you do | do | quickly
+   = And | after | the | morsel | then | entered | into | him | - | Satan | Says | therefore | to him | ~the | Jesus | What | you do | do | quickly
 13.28 τοῦτο δὲ οὐδεὶς ἔγνω τῶν ἀνακειμένων πρὸς τί εἶπεν αὐτῷ·
    = This | now | no one | knew | of those | reclining | to | what | He spoke | to him
 13.29 τινὲς γὰρ ἐδόκουν, ἐπεὶ τὸ γλωσσόκομον ⸀εἶχεν Ἰούδας, ὅτι λέγει αὐτῷ ⸀ὁ Ἰησοῦς· Ἀγόρασον ὧν χρείαν ἔχομεν εἰς τὴν ἑορτήν, ἢ τοῖς πτωχοῖς ἵνα τι δῷ.
-   = Some | for | were thinking | since | the | money bag | had | Judas | that | is saying | to him | — | Jesus | Buy | what things | need [of] | we have | for | the | feast | or | to the | poor | that | something | he should give
+   = Some | for | were thinking | since | the | money bag | had | Judas | that | is saying | to him | ~the | Jesus | Buy | what things | need [of] | we have | for | the | feast | or | to the | poor | that | something | he should give
 13.30 λαβὼν οὖν τὸ ψωμίον ἐκεῖνος ⸂ἐξῆλθεν εὐθύς⸃. ἦν δὲ νύξ.
    = Having received | therefore | the | morsel | he | went out | immediately | it was | now | night
 
@@ -1633,7 +1633,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 13.36 Λέγει αὐτῷ Σίμων Πέτρος· Κύριε, ποῦ ὑπάγεις; ⸀ἀπεκρίθη Ἰησοῦς· Ὅπου ὑπάγω οὐ δύνασαί μοι νῦν ἀκολουθῆσαι, ⸂ἀκολουθήσεις δὲ ὕστερον⸃.
    = Says | to Him | Simon | Peter | Lord | where | go You | Answered | Jesus | Where | I go | not | you are able | Me | now | to follow | you will follow | however | afterward
 13.37 λέγει αὐτῷ ⸀ὁ Πέτρος· Κύριε, διὰ τί οὐ δύναμαί σοι ⸀ἀκολουθῆσαι ἄρτι; τὴν ψυχήν μου ὑπὲρ σοῦ θήσω.
-   = Says | to Him | — | Peter | Lord | because of | why | not | am I able | You | to follow | presently | The | life | of me | for | You | I will lay down
+   = Says | to Him | ~the | Peter | Lord | because of | why | not | am I able | You | to follow | presently | The | life | of me | for | You | I will lay down
 13.38 ⸀ἀποκρίνεται Ἰησοῦς· Τὴν ψυχήν σου ὑπὲρ ἐμοῦ θήσεις; ἀμὴν ἀμὴν λέγω σοι, οὐ μὴ ἀλέκτωρ φωνήσῃ ἕως οὗ ⸀ἀρνήσῃ με τρίς.
    = Answered | Jesus | The | life | of you | for | Me | will you lay down | Truly | truly | I say | to you | no | not | [the] rooster | will crow | until | that | you will deny | Me | three times
 
@@ -1649,17 +1649,17 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ John.14.5a (14.5–14.7)
 14.5 λέγει αὐτῷ Θωμᾶς· Κύριε, οὐκ οἴδαμεν ποῦ ὑπάγεις· ⸀πῶς ⸂δυνάμεθα τὴν ὁδὸν εἰδέναι⸃;
-   = Says | to Him | Thomas | Lord | not | we know | where | You are going | how | — | the | way | —
+   = Says | to Him | Thomas | Lord | not | we know | where | You are going | how | ~is able | the | way | ~I know
 14.6 λέγει αὐτῷ ⸀ὁ Ἰησοῦς· Ἐγώ εἰμι ἡ ὁδὸς καὶ ἡ ἀλήθεια καὶ ἡ ζωή· οὐδεὶς ἔρχεται πρὸς τὸν πατέρα εἰ μὴ δι’ ἐμοῦ.
-   = Says | to him | — | Jesus | I | am | the | way | and | the | truth | and | the | life | No one | comes | to | the | Father | if | not | by | Me
+   = Says | to him | ~the | Jesus | I | am | the | way | and | the | truth | and | the | life | No one | comes | to | the | Father | if | not | by | Me
 14.7 εἰ ⸀ἐγνώκειτέ με, καὶ τὸν πατέρα μου ⸂ἂν ᾔδειτε⸃· ⸀ἀπ’ ἄρτι γινώσκετε αὐτὸν καὶ ἑωράκατε ⸀αὐτόν.
-   = If | you had known | Me | also | the | Father | of Me | - | you would have known | from | now | you know | Him | and | have seen | —
+   = If | you had known | Me | also | the | Father | of Me | - | you would have known | from | now | you know | Him | and | have seen | ~Him
 
 ▶ John.14.8a (14.8–14.11)
 14.8 Λέγει αὐτῷ Φίλιππος· Κύριε, δεῖξον ἡμῖν τὸν πατέρα, καὶ ἀρκεῖ ἡμῖν.
    = Says | to Him | Philip | Lord | show | us | the | Father | and | it is enough | for us
 14.9 λέγει αὐτῷ ὁ Ἰησοῦς· ⸂Τοσούτῳ χρόνῳ⸃ μεθ’ ὑμῶν εἰμι καὶ οὐκ ἔγνωκάς με, Φίλιππε; ὁ ἑωρακὼς ἐμὲ ἑώρακεν τὸν πατέρα· ⸀πῶς σὺ λέγεις· Δεῖξον ἡμῖν τὸν πατέρα;
-   = Says | to him | - | Jesus | — | — | with | you | am I | and | not | you have known | Me | Philip | The [one] | having seen | Me | has seen | the | Father | how | you | say | Show | us | the | Father
+   = Says | to him | - | Jesus | ~so many | ~time | with | you | am I | and | not | you have known | Me | Philip | The [one] | having seen | Me | has seen | the | Father | how | you | say | Show | us | the | Father
 14.10 οὐ πιστεύεις ὅτι ἐγὼ ἐν τῷ πατρὶ καὶ ὁ πατὴρ ἐν ἐμοί ἐστιν; τὰ ῥήματα ἃ ἐγὼ ⸀λέγω ὑμῖν ἀπ’ ἐμαυτοῦ οὐ λαλῶ, ὁ δὲ ⸀πατὴρ ἐν ἐμοὶ ⸀μένων ποιεῖ τὰ ἔργα ⸀αὐτοῦ.
    = Not | believe you | that | I [am] | in | the | Father | and | the | Father | in | Me | is | The | words | that | I | speak | to you | from | Myself | not | I speak | - | but | the Father | in | Me | dwelling | does | the | works | of Him
 14.11 πιστεύετέ μοι ὅτι ἐγὼ ἐν τῷ πατρὶ καὶ ὁ πατὴρ ἐν ἐμοί· εἰ δὲ μή, διὰ τὰ ἔργα αὐτὰ ⸀πιστεύετε.
@@ -1743,7 +1743,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 15.7 ἐὰν μείνητε ἐν ἐμοὶ καὶ τὰ ῥήματά μου ἐν ὑμῖν μείνῃ, ὃ ἐὰν θέλητε ⸀αἰτήσασθε καὶ γενήσεται ὑμῖν·
    = If | you abide | in | Me | and | the | words | of Me | in | you | abide | whatever | if | you wish | you shall ask | and | it will come to pass | to you
 15.8 ἐν τούτῳ ἐδοξάσθη ὁ πατήρ μου ἵνα καρπὸν πολὺν φέρητε καὶ ⸀γένησθε ἐμοὶ μαθηταί.
-   = In | this | is glorified | the | Father | of Me | that | fruit | much | you should bear | and | — | to Me | disciples
+   = In | this | is glorified | the | Father | of Me | that | fruit | much | you should bear | and | ~it came to pass | to Me | disciples
 
 ▶ John.15.9a (15.9–15.11)
 15.9 καθὼς ἠγάπησέν με ὁ πατήρ, κἀγὼ ⸂ὑμᾶς ἠγάπησα⸃, μείνατε ἐν τῇ ἀγάπῃ τῇ ἐμῇ.
@@ -1831,7 +1831,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 16.12 Ἔτι πολλὰ ἔχω ⸂ὑμῖν λέγειν⸃, ἀλλ’ οὐ δύνασθε βαστάζειν ἄρτι·
    = Yet | many things | I have | to you | to say | but | not | you are able | to bear them | now
 16.13 ὅταν δὲ ἔλθῃ ἐκεῖνος, τὸ πνεῦμα τῆς ἀληθείας, ὁδηγήσει ὑμᾶς ⸂ἐν τῇ ἀληθείᾳ πάσῃ⸃, οὐ γὰρ λαλήσει ἀφ’ ἑαυτοῦ, ἀλλ’ ὅσα ⸀ἀκούσει λαλήσει, καὶ τὰ ἐρχόμενα ἀναγγελεῖ ὑμῖν.
-   = When | however | shall come | He | the | Spirit | - | of truth | He will guide | you | — | — | — | — | not | for | He will speak | from | Himself | but | whatever | — | He will speak | and | the things | coming | He will declare | to you
+   = When | however | shall come | He | the | Spirit | - | of truth | He will guide | you | ~in | ~the | ~truth | ~all | not | for | He will speak | from | Himself | but | whatever | ~having heard | He will speak | and | the things | coming | He will declare | to you
 16.14 ἐκεῖνος ἐμὲ δοξάσει, ὅτι ἐκ τοῦ ἐμοῦ λήμψεται καὶ ἀναγγελεῖ ὑμῖν.
    = He | Me | will glorify | for | from | that which [is] | Mine | He will take | and | will disclose | to you
 16.15 πάντα ὅσα ἔχει ὁ πατὴρ ἐμά ἐστιν· διὰ τοῦτο εἶπον ὅτι ἐκ τοῦ ἐμοῦ λαμβάνει καὶ ἀναγγελεῖ ὑμῖν.
@@ -1961,7 +1961,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ John.18.1a (18.1–18.3)
 18.1 Ταῦτα ⸀εἰπὼν Ἰησοῦς ἐξῆλθεν σὺν τοῖς μαθηταῖς αὐτοῦ πέραν τοῦ χειμάρρου ⸀τοῦ Κεδρὼν ὅπου ἦν κῆπος, εἰς ὃν εἰσῆλθεν αὐτὸς καὶ οἱ μαθηταὶ αὐτοῦ.
-   = These things | having said | Jesus | went out | with | the | disciples | of Him | beyond | the | winter stream | — | of Kidron | where | there was | a garden | into | which | entered | He | and | the | disciples | of Him
+   = These things | having said | Jesus | went out | with | the | disciples | of Him | beyond | the | winter stream | ~the | of Kidron | where | there was | a garden | into | which | entered | He | and | the | disciples | of Him
 18.2 ᾔδει δὲ καὶ Ἰούδας ὁ παραδιδοὺς αὐτὸν τὸν τόπον, ὅτι πολλάκις ⸀συνήχθη Ἰησοῦς ἐκεῖ μετὰ τῶν μαθητῶν αὐτοῦ.
    = Knew | now | also | Judas | who | was delivering up | Him | the | place | because | often | gathered together | Jesus | there | with | the | disciples | of Him
 18.3 ὁ οὖν Ἰούδας λαβὼν τὴν σπεῖραν καὶ ἐκ τῶν ἀρχιερέων καὶ ⸂ἐκ τῶν⸃ Φαρισαίων ὑπηρέτας ἔρχεται ἐκεῖ μετὰ φανῶν καὶ λαμπάδων καὶ ὅπλων.
@@ -2033,7 +2033,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 18.28 Ἄγουσιν οὖν τὸν Ἰησοῦν ἀπὸ τοῦ Καϊάφα εἰς τὸ πραιτώριον· ἦν δὲ πρωΐ· καὶ αὐτοὶ οὐκ εἰσῆλθον εἰς τὸ πραιτώριον, ἵνα μὴ μιανθῶσιν ⸀ἀλλὰ φάγωσιν τὸ πάσχα.
    = They are leading | then | - | Jesus | from | - | Caiaphas | into | the | Praetorium | It was | now | early | and | they | not | entered | into | the | Praetorium | so that | not | they should be defiled | but | might eat | the | Passover
 18.29 ἐξῆλθεν οὖν ὁ Πιλᾶτος ⸀ἔξω πρὸς αὐτοὺς καὶ ⸀φησίν· Τίνα κατηγορίαν φέρετε ⸀κατὰ τοῦ ἀνθρώπου τούτου;
-   = Went | therefore | - | Pilate | out | to | them | and | said | What | accusation | bring you | — | the | man | this
+   = Went | therefore | - | Pilate | out | to | them | and | said | What | accusation | bring you | ~according to | the | man | this
 18.30 ἀπεκρίθησαν καὶ εἶπαν αὐτῷ· Εἰ μὴ ἦν οὗτος ⸂κακὸν ποιῶν⸃, οὐκ ἄν σοι παρεδώκαμεν αὐτόν.
    = They answered | and | said | to him | If | not | were | He | evil | doing | not | - | to you | we would have delivered | Him
 
@@ -2047,7 +2047,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 18.33 Εἰσῆλθεν οὖν ⸂πάλιν εἰς τὸ πραιτώριον⸃ ὁ Πιλᾶτος καὶ ἐφώνησεν τὸν Ἰησοῦν καὶ εἶπεν αὐτῷ· Σὺ εἶ ὁ βασιλεὺς τῶν Ἰουδαίων;
    = Entered | therefore | again | into | the | Praetorium | - | Pilate | and | he called | - | Jesus | and | said | to Him | You | are | the | King | of the | Jews
 18.34 ⸀ἀπεκρίθη Ἰησοῦς· ⸂Ἀπὸ σεαυτοῦ⸃ σὺ τοῦτο λέγεις ἢ ἄλλοι ⸂εἶπόν σοι⸃ περὶ ἐμοῦ;
-   = Answered | Jesus | Of | — | you | this | say | or | others | did say [it] | to you | concerning | Me
+   = Answered | Jesus | Of | ~yourself | you | this | say | or | others | did say [it] | to you | concerning | Me
 18.35 ἀπεκρίθη ὁ Πιλᾶτος· Μήτι ἐγὼ Ἰουδαῖός εἰμι; τὸ ἔθνος τὸ σὸν καὶ οἱ ἀρχιερεῖς παρέδωκάν σε ἐμοί· τί ἐποίησας;
    = Answered | - | Pilate | Not | I | a Jew | am | The | nation | - | of You | and | the | chief priests | delivered | You | to me | What | have You done
 
@@ -2093,7 +2093,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 19.10 λέγει οὖν αὐτῷ ὁ Πιλᾶτος· Ἐμοὶ οὐ λαλεῖς; οὐκ οἶδας ὅτι ἐξουσίαν ἔχω ⸂ἀπολῦσαί σε καὶ ἐξουσίαν ἔχω σταυρῶσαί⸃ σε;
    = Says | therefore | to Him | - | Pilate | To me | not | speak You | Not | know You | that | authority | I have | to release | You | and | authority | I have | to crucify | You
 19.11 ἀπεκρίθη ⸀αὐτῷ Ἰησοῦς· Οὐκ εἶχες ἐξουσίαν ⸂κατ’ ἐμοῦ οὐδεμίαν⸃ εἰ μὴ ἦν ⸂δεδομένον σοι⸃ ἄνωθεν· διὰ τοῦτο ὁ ⸀παραδούς μέ σοι μείζονα ἁμαρτίαν ἔχει.
-   = Answered | — | Jesus | Not | you would have | authority | also | Me | against | if | not | it were | given | to you | from above | Because of | this | the [one] | having delivered up | Me | to you | greater | sin | has
+   = Answered | ~Him | Jesus | Not | you would have | authority | also | Me | against | if | not | it were | given | to you | from above | Because of | this | the [one] | having delivered up | Me | to you | greater | sin | has
 
 ▶ John.19.12a (19.12–19.12)
 19.12 ἐκ τούτου ⸂ὁ Πιλᾶτος ἐζήτει⸃ ἀπολῦσαι αὐτόν· οἱ δὲ Ἰουδαῖοι ⸀ἐκραύγασαν λέγοντες· Ἐὰν τοῦτον ἀπολύσῃς, οὐκ εἶ φίλος τοῦ Καίσαρος· πᾶς ὁ βασιλέα ἑαυτὸν ποιῶν ἀντιλέγει τῷ Καίσαρι.
@@ -2129,7 +2129,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 19.23 οἱ οὖν στρατιῶται ὅτε ἐσταύρωσαν τὸν Ἰησοῦν ἔλαβον τὰ ἱμάτια αὐτοῦ καὶ ἐποίησαν τέσσαρα μέρη, ἑκάστῳ στρατιώτῃ μέρος, καὶ τὸν χιτῶνα. ἦν δὲ ὁ χιτὼν ἄραφος, ἐκ τῶν ἄνωθεν ὑφαντὸς δι’ ὅλου·
    = The | then | soldiers | when | they crucified | - | Jesus | took | the | garments | of Him | and | made | four | parts | to each | soldier | a part | and also | the | tunic | Was | now | the | tunic | seamless | from | the | top | woven | throughout | all
 19.24 εἶπαν οὖν πρὸς ἀλλήλους· Μὴ σχίσωμεν αὐτόν, ἀλλὰ λάχωμεν περὶ αὐτοῦ τίνος ἔσται· ἵνα ἡ γραφὴ πληρωθῇ ⸂ἡ λέγουσα⸃· Διεμερίσαντο τὰ ἱμάτιά μου ἑαυτοῖς καὶ ἐπὶ τὸν ἱματισμόν μου ἔβαλον κλῆρον. Οἱ μὲν οὖν στρατιῶται ταῦτα ἐποίησαν.
-   = They said | therefore | to | one another | Not | let us tear up | it | but | let us cast lots | for | it | whose | it will be | that | the | Scripture | might be fulfilled | — | — | They divided | the | garments | of Me | among them | and | for | the | clothing | of Me | they cast | a lot | The | indeed | therefore | soldiers | these things | did
+   = They said | therefore | to | one another | Not | let us tear up | it | but | let us cast lots | for | it | whose | it will be | that | the | Scripture | might be fulfilled | ~the | ~saying | They divided | the | garments | of Me | among them | and | for | the | clothing | of Me | they cast | a lot | The | indeed | therefore | soldiers | these things | did
 
 ▶ John.19.25a (19.25–19.27)
 19.25 Εἱστήκεισαν δὲ παρὰ τῷ σταυρῷ τοῦ Ἰησοῦ ἡ μήτηρ αὐτοῦ καὶ ἡ ἀδελφὴ τῆς μητρὸς αὐτοῦ, Μαρία ἡ τοῦ Κλωπᾶ καὶ Μαρία ἡ Μαγδαληνή.
@@ -2247,7 +2247,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 20.24 Θωμᾶς δὲ εἷς ἐκ τῶν δώδεκα, ὁ λεγόμενος Δίδυμος, οὐκ ἦν μετ’ αὐτῶν ὅτε ⸀ἦλθεν Ἰησοῦς.
    = Thomas | however | one | of | the | Twelve | the [one] | called | Didymus | not | was | with | them | when | came | Jesus
 20.25 ἔλεγον οὖν αὐτῷ οἱ ἄλλοι μαθηταί· Ἑωράκαμεν τὸν κύριον. ὁ δὲ εἶπεν αὐτοῖς· Ἐὰν μὴ ἴδω ἐν ταῖς χερσὶν αὐτοῦ τὸν τύπον τῶν ἥλων καὶ βάλω τὸν δάκτυλόν μου εἰς τὸν τύπον τῶν ἥλων καὶ βάλω ⸂μου τὴν χεῖρα⸃ εἰς τὴν πλευρὰν αὐτοῦ, οὐ μὴ πιστεύσω.
-   = Were saying | therefore | to him | the | other | disciples | We have seen | the | Lord | - | But | he said | to them | If | not | I see | in | the | hands | of Him | the | mark | of the | nails | and | put | the | finger | of me | into | the | — | of the | nails | and | put | of me | the | hand | into | the | side | of Him | no | not | will I believe
+   = Were saying | therefore | to him | the | other | disciples | We have seen | the | Lord | - | But | he said | to them | If | not | I see | in | the | hands | of Him | the | mark | of the | nails | and | put | the | finger | of me | into | the | ~pattern | of the | nails | and | put | of me | the | hand | into | the | side | of Him | no | not | will I believe
 
 ▶ John.20.26a (20.26–20.29)
 20.26 Καὶ μεθ’ ἡμέρας ὀκτὼ πάλιν ἦσαν ἔσω οἱ μαθηταὶ αὐτοῦ καὶ Θωμᾶς μετ’ αὐτῶν. ἔρχεται ὁ Ἰησοῦς τῶν θυρῶν κεκλεισμένων, καὶ ἔστη εἰς τὸ μέσον καὶ εἶπεν· Εἰρήνη ὑμῖν.
@@ -2267,7 +2267,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ John.21.1a (21.1–21.3)
 21.1 Μετὰ ταῦτα ἐφανέρωσεν ἑαυτὸν πάλιν ⸀ὁ Ἰησοῦς τοῖς μαθηταῖς ἐπὶ τῆς θαλάσσης τῆς Τιβεριάδος· ἐφανέρωσεν δὲ οὕτως.
-   = After | these things | revealed | Himself | again | — | Jesus | to the | disciples | at | the | sea | - | of Tiberias | He revealed [Himself] | now | in this way
+   = After | these things | revealed | Himself | again | ~the | Jesus | to the | disciples | at | the | sea | - | of Tiberias | He revealed [Himself] | now | in this way
 21.2 ἦσαν ὁμοῦ Σίμων Πέτρος καὶ Θωμᾶς ὁ λεγόμενος Δίδυμος καὶ Ναθαναὴλ ὁ ἀπὸ Κανὰ τῆς Γαλιλαίας καὶ οἱ τοῦ Ζεβεδαίου καὶ ἄλλοι ἐκ τῶν μαθητῶν αὐτοῦ δύο.
    = They were | together | Simon | Peter | and | Thomas | - | called | Didymus | and | Nathanael | - | from | Cana | - | of Galilee | and | the [sons] | - | of Zebedee | and | others | of | the | disciples | His | two
 21.3 λέγει αὐτοῖς Σίμων Πέτρος· Ὑπάγω ἁλιεύειν· λέγουσιν αὐτῷ· Ἐρχόμεθα καὶ ἡμεῖς σὺν σοί. ἐξῆλθον καὶ ἐνέβησαν εἰς τὸ ⸀πλοῖον, καὶ ἐν ἐκείνῃ τῇ νυκτὶ ἐπίασαν οὐδέν.
@@ -2275,9 +2275,9 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 
 ▶ John.21.4a (21.4–21.8)
 21.4 Πρωΐας δὲ ἤδη ⸀γενομένης ⸀ἔστη Ἰησοῦς εἰς τὸν αἰγιαλόν· οὐ μέντοι ᾔδεισαν οἱ μαθηταὶ ὅτι Ἰησοῦς ἐστιν.
-   = Morning | now | already | — | stood | Jesus | on | the | shore | not | however | knew | the | disciples | that | Jesus | it is
+   = Morning | now | already | ~it came to pass | stood | Jesus | on | the | shore | not | however | knew | the | disciples | that | Jesus | it is
 21.5 λέγει οὖν αὐτοῖς ⸀ὁ Ἰησοῦς· Παιδία, μή τι προσφάγιον ἔχετε; ἀπεκρίθησαν αὐτῷ· Οὔ.
-   = Says | therefore | to them | — | Jesus | Children | not | any | fish | have you | They answered | Him | No
+   = Says | therefore | to them | ~the | Jesus | Children | not | any | fish | have you | They answered | Him | No
 21.6 ὁ δὲ εἶπεν αὐτοῖς· Βάλετε εἰς τὰ δεξιὰ μέρη τοῦ πλοίου τὸ δίκτυον, καὶ εὑρήσετε. ἔβαλον οὖν, καὶ οὐκέτι αὐτὸ ἑλκύσαι ⸀ἴσχυον ἀπὸ τοῦ πλήθους τῶν ἰχθύων.
    = - | And | He said | to them | Cast | to | the | right | side | of the | boat | the | net | and | you will find [some] | They cast | therefore | and | not | it | to haul in | were they able | from | the | multitude | of the | fish
 21.7 λέγει οὖν ὁ μαθητὴς ἐκεῖνος ὃν ἠγάπα ὁ Ἰησοῦς τῷ Πέτρῳ· Ὁ κύριός ἐστιν. Σίμων οὖν Πέτρος, ἀκούσας ὅτι ὁ κύριός ἐστιν, τὸν ἐπενδύτην διεζώσατο, ἦν γὰρ γυμνός, καὶ ἔβαλεν ἑαυτὸν εἰς τὴν θάλασσαν·
@@ -2291,21 +2291,21 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 21.10 λέγει αὐτοῖς ὁ Ἰησοῦς· Ἐνέγκατε ἀπὸ τῶν ὀψαρίων ὧν ἐπιάσατε νῦν.
    = Says | to them | - | Jesus | Bring | [some] of | the | fish | that | you have caught | now
 21.11 ἀνέβη ⸀οὖν Σίμων Πέτρος καὶ εἵλκυσεν τὸ δίκτυον ⸂εἰς τὴν γῆν⸃ μεστὸν ἰχθύων μεγάλων ἑκατὸν πεντήκοντα τριῶν· καὶ τοσούτων ὄντων οὐκ ἐσχίσθη τὸ δίκτυον.
-   = Went up | — | Simon | Peter | and | drew | the | net | to | the | land | full | of fish | large | a hundred | fifty | three | although | so many | there are | not | was torn | the | net
+   = Went up | ~therefore | Simon | Peter | and | drew | the | net | to | the | land | full | of fish | large | a hundred | fifty | three | although | so many | there are | not | was torn | the | net
 21.12 λέγει αὐτοῖς ὁ Ἰησοῦς· Δεῦτε ἀριστήσατε. οὐδεὶς ⸀δὲ ἐτόλμα τῶν μαθητῶν ἐξετάσαι αὐτόν· Σὺ τίς εἶ; εἰδότες ὅτι ὁ κύριός ἐστιν.
-   = Says | to them | - | Jesus | Come | have breakfast | None | — | dared | of the | disciples | to ask | Him | You | who | are | knowing | that | the | Lord | it is
+   = Says | to them | - | Jesus | Come | have breakfast | None | ~now | dared | of the | disciples | to ask | Him | You | who | are | knowing | that | the | Lord | it is
 21.13 ⸀ἔρχεται ⸀ὁ Ἰησοῦς καὶ λαμβάνει τὸν ἄρτον καὶ δίδωσιν αὐτοῖς, καὶ τὸ ὀψάριον ὁμοίως.
-   = Comes | — | Jesus | and | takes | the | bread | and | gives [it] | to them | and | the | fish | likewise
+   = Comes | ~the | Jesus | and | takes | the | bread | and | gives [it] | to them | and | the | fish | likewise
 21.14 τοῦτο ἤδη τρίτον ἐφανερώθη ⸀ὁ Ἰησοῦς τοῖς ⸀μαθηταῖς ἐγερθεὶς ἐκ νεκρῶν.
-   = This [is] | now | the third time | was revealed | — | Jesus | to the | disciples | having been raised | out from | [the] dead
+   = This [is] | now | the third time | was revealed | ~the | Jesus | to the | disciples | having been raised | out from | [the] dead
 
 ▶ John.21.15a (21.15–21.17)
 21.15 Ὅτε οὖν ἠρίστησαν λέγει τῷ Σίμωνι Πέτρῳ ὁ Ἰησοῦς· Σίμων ⸀Ἰωάννου, ἀγαπᾷς με πλέον τούτων; λέγει αὐτῷ· Ναί, κύριε, σὺ οἶδας ὅτι φιλῶ σε. λέγει αὐτῷ· Βόσκε τὰ ἀρνία μου.
    = When | therefore | they had dined | says | - | to Simon | Peter | - | Jesus | Simon | [son] of John | love you | Me | more | than these | He says | to Him | Yes | Lord | You | know | that | I dearly love | You | He says | to him | Feed | the | lambs | of Me
 21.16 λέγει αὐτῷ πάλιν δεύτερον· Σίμων ⸀Ἰωάννου, ἀγαπᾷς με; λέγει αὐτῷ· Ναί, κύριε, σὺ οἶδας ὅτι φιλῶ σε. λέγει αὐτῷ· Ποίμαινε τὰ πρόβατά μου.
-   = He says | to him | again | a second time | Simon | [son] of John | love you | Me | He says | to Him | Yes | Lord | You | know | that | I dearly love | You | He says | to him | Shepherd | the | — | of Me
+   = He says | to him | again | a second time | Simon | [son] of John | love you | Me | He says | to Him | Yes | Lord | You | know | that | I dearly love | You | He says | to him | Shepherd | the | ~sheep | of Me
 21.17 λέγει αὐτῷ τὸ τρίτον· Σίμων ⸀Ἰωάννου, φιλεῖς με; ἐλυπήθη ὁ Πέτρος ὅτι εἶπεν αὐτῷ τὸ τρίτον· Φιλεῖς με; καὶ ⸀εἶπεν αὐτῷ· Κύριε, ⸂πάντα σὺ⸃ οἶδας, σὺ γινώσκεις ὅτι φιλῶ σε. λέγει αὐτῷ ⸀ὁ Ἰησοῦς· Βόσκε τὰ ⸀πρόβατά μου.
-   = He says | to him | the | third time | Simon | [son] of John | do you dearly love | Me | Was grieved | - | Peter | because | He said | to him | the | third time | Do you dearly love | Me | And | he said | to Him | Lord | all things | You | know | You | know | that | I dearly love | You | Says | to him | — | Jesus | Feed | the | — | of Me
+   = He says | to him | the | third time | Simon | [son] of John | do you dearly love | Me | Was grieved | - | Peter | because | He said | to him | the | third time | Do you dearly love | Me | And | he said | to Him | Lord | all things | You | know | You | know | that | I dearly love | You | Says | to him | ~the | Jesus | Feed | the | ~sheep | of Me
 
 ▶ John.21.18a (21.18–21.19)
 21.18 ἀμὴν ἀμὴν λέγω σοι, ὅτε ἦς νεώτερος, ἐζώννυες σεαυτὸν καὶ περιεπάτεις ὅπου ἤθελες· ὅταν δὲ γηράσῃς, ἐκτενεῖς τὰς χεῖράς σου, καὶ ἄλλος ⸂σε ζώσει⸃ καὶ οἴσει ὅπου οὐ θέλεις.

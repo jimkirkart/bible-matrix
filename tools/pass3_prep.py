@@ -37,10 +37,17 @@ for e in ENTRIES:
 # word-for-word English
 GL=collections.defaultdict(list)
 with open(f"{LIB}/github.com/Clear-Bible/macula-greek.clone/SBLGNT/tsv/macula-greek-SBLGNT.tsv",encoding="utf-8") as f:
-    hdr=f.readline().rstrip("\n").split("\t"); ir,ig=hdr.index("ref"),hdr.index("gloss")
-    for line in f:
-        p=line.rstrip("\n").split("\t")
-        m=re.match(r"(\S+) (\d+):(\d+)!",p[ir]); GL[(m[1],f"{m[2]}.{m[3]}")].append(p[ig] or "—")
+    hdr=f.readline().rstrip("\n").split("\t"); ir,ig,il=hdr.index("ref"),hdr.index("gloss"),hdr.index("lemma")
+    rows=[line.rstrip("\n").split("\t") for line in f]
+# Where macula leaves a word's gloss empty (chiefly words that carry a variant marker), the gloss
+# most often given to the same lemma elsewhere in the New Testament is used, marked with "~".
+LEMMA=collections.defaultdict(collections.Counter)
+for p in rows:
+    if p[ig]: LEMMA[p[il]][p[ig]]+=1
+for p in rows:
+    m=re.match(r"(\S+) (\d+):(\d+)!",p[ir]); g=p[ig]
+    if not g and LEMMA[p[il]]: g="~"+LEMMA[p[il]].most_common(1)[0][0]
+    GL[(m[1],f"{m[2]}.{m[3]}")].append(g or "—")
 tdir=f"{LIB}/github.com/STEPBible/STEPBible-Data.clone/Translators Amalgamated OT+NT"
 for fn in sorted(os.listdir(tdir)):
     if not fn.startswith("TAHOT"): continue
@@ -64,7 +71,7 @@ for b,folder in FOLDER.items():
     start={}
     for e in es: start.setdefault(".".join(e["ref"].split(".")[1:3]),[]).append(e)
     code=MAC.get(b) or TAH[b]
-    T=[f"# {b}: compact text\n",f"Original text with a word-for-word English line ({'Clear-Bible macula-greek glosses, CC BY 4.0' if b in MAC else 'STEPBible TAHOT glosses, CC BY 4.0'}) and the Pass 2 passage markers (▶). Verse numbers are those of the matrix ({'SBLGNT' if b in MAC else 'Masoretic numbering'}). Prepared by tools/pass3_prep.py, for location only.\n"]
+    T=[f"# {b}: compact text\n",f"Original text with a word-for-word English line ({'Clear-Bible macula-greek glosses, CC BY 4.0; a gloss marked ~ is the commonest gloss of the same lemma elsewhere, used where macula gives none' if b in MAC else 'STEPBible TAHOT glosses, CC BY 4.0'}) and the Pass 2 passage markers (▶). Verse numbers are those of the matrix ({'SBLGNT' if b in MAC else 'Masoretic numbering'}). Prepared by tools/pass3_prep.py, for location only.\n"]
     for r in sorted(text,key=lambda r:vkey(r) if re.fullmatch(r"\d+\.\d+",r) else (999,0)):
         for e in start.get(r,[]): T.append(f"\n▶ {e['id']} ({'.'.join(e['ref'].split('.')[1:])}–{'.'.join(e['end'].split('.')[1:])})")
         g=GL.get((code,r)); T.append(f"{r} {text[r][0]}")

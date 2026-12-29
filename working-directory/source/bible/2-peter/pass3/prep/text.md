@@ -1,6 +1,6 @@
 # 2Pet: compact text
 
-Original text with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0) and the Pass 2 passage markers (▶). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
+Original text with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0; a gloss marked ~ is the commonest gloss of the same lemma elsewhere, used where macula gives none) and the Pass 2 passage markers (▶). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
 
 
 ▶ 2Pet.1.1a (1.1–1.2)
@@ -23,7 +23,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 1.8 ταῦτα γὰρ ὑμῖν ὑπάρχοντα καὶ πλεονάζοντα οὐκ ἀργοὺς οὐδὲ ἀκάρπους καθίστησιν εἰς τὴν τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ ἐπίγνωσιν·
    = These things | for | in you | being | and | abounding | neither | idle | nor | unfruitful | make [you] | as to | the | of the | Lord | of us | Jesus | Christ | knowledge
 1.9 ᾧ γὰρ μὴ πάρεστιν ταῦτα, τυφλός ἐστιν μυωπάζων, λήθην λαβὼν τοῦ καθαρισμοῦ τῶν πάλαι αὐτοῦ ⸀ἁμαρτημάτων.
-   = In whomever | for | not | are present | these things | blind | he is | being short sighted | forgetfulness | having received | of the | purification | the | former | of him | —
+   = In whomever | for | not | are present | these things | blind | he is | being short sighted | forgetfulness | having received | of the | purification | the | former | of him | ~sins
 1.10 διὸ μᾶλλον, ἀδελφοί, σπουδάσατε βεβαίαν ὑμῶν τὴν κλῆσιν καὶ ἐκλογὴν ποιεῖσθαι· ταῦτα γὰρ ποιοῦντες οὐ μὴ πταίσητέ ποτε·
    = Therefore | rather | brothers | be diligent | sure | your | - | calling | and | election | to make | these things | for | practicing | never | not | shall you stumble | at any time
 1.11 οὕτως γὰρ πλουσίως ἐπιχορηγηθήσεται ὑμῖν ἡ εἴσοδος εἰς τὴν αἰώνιον βασιλείαν τοῦ κυρίου ἡμῶν καὶ σωτῆρος Ἰησοῦ Χριστοῦ.
@@ -69,7 +69,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 2.5 καὶ ἀρχαίου κόσμου οὐκ ἐφείσατο, ἀλλὰ ὄγδοον Νῶε δικαιοσύνης κήρυκα ἐφύλαξεν, κατακλυσμὸν κόσμῳ ἀσεβῶν ἐπάξας,
    = and | [the] ancient | world | not | He spared | but | one of eight | Noah | of righteousness | a herald | preserved | [the] flood upon | [the] world | of [the] ungodly | having brought in
 2.6 καὶ πόλεις Σοδόμων καὶ Γομόρρας τεφρώσας ⸀καταστροφῇ κατέκρινεν, ὑπόδειγμα μελλόντων ⸀ἀσεβέσιν τεθεικώς,
-   = and | [the] cities | of Sodom | and | Gomorrah | having reduced to ashes | to destruction | He condemned [them] | an example | of what is coming on | — | having set
+   = and | [the] cities | of Sodom | and | Gomorrah | having reduced to ashes | to destruction | He condemned [them] | an example | of what is coming on | ~ungodly | having set
 2.7 καὶ δίκαιον Λὼτ καταπονούμενον ὑπὸ τῆς τῶν ἀθέσμων ἐν ἀσελγείᾳ ἀναστροφῆς ἐρρύσατο—
    = and | righteous | Lot | being distressed | by | the | of the | lawless | in | sensuality | conduct | He rescued
 2.8 βλέμματι γὰρ καὶ ἀκοῇ ⸀ὁ δίκαιος ἐγκατοικῶν ἐν αὐτοῖς ἡμέραν ἐξ ἡμέρας ψυχὴν δικαίαν ἀνόμοις ἔργοις ἐβασάνιζεν—
@@ -99,7 +99,7 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 2.18 ὑπέρογκα γὰρ ματαιότητος φθεγγόμενοι δελεάζουσιν ἐν ἐπιθυμίαις σαρκὸς ἀσελγείαις τοὺς ⸀ὀλίγως ⸀ἀποφεύγοντας τοὺς ἐν πλάνῃ ἀναστρεφομένους,
    = Arrogant | for | of vanity | speaking words | they entice | with | [the] passions | of [the] flesh | to sensuality | those | barely | escaping | from those | in | error | living
 2.19 ἐλευθερίαν αὐτοῖς ἐπαγγελλόμενοι, αὐτοὶ δοῦλοι ὑπάρχοντες τῆς φθορᾶς· ᾧ γάρ τις ἥττηται, τούτῳ ⸀καὶ δεδούλωται.
-   = freedom | them | promising | themselves | slaves | being | - | of corruption | By what | for | anyone | has been subdued | by that | — | he is enslaved
+   = freedom | them | promising | themselves | slaves | being | - | of corruption | By what | for | anyone | has been subdued | by that | ~and | he is enslaved
 
 ▶ 2Pet.2.20a (2.20–2.22)
 2.20 εἰ γὰρ ἀποφυγόντες τὰ μιάσματα τοῦ κόσμου ἐν ἐπιγνώσει τοῦ ⸀κυρίου καὶ σωτῆρος Ἰησοῦ Χριστοῦ τούτοις δὲ πάλιν ἐμπλακέντες ἡττῶνται, γέγονεν αὐτοῖς τὰ ἔσχατα χείρονα τῶν πρώτων.
@@ -153,10 +153,10 @@ Original text with a word-for-word English line (Clear-Bible macula-greek glosse
 3.15 καὶ τὴν τοῦ κυρίου ἡμῶν μακροθυμίαν σωτηρίαν ἡγεῖσθε, καθὼς καὶ ὁ ἀγαπητὸς ἡμῶν ἀδελφὸς Παῦλος κατὰ τὴν ⸂δοθεῖσαν αὐτῷ⸃ σοφίαν ἔγραψεν ὑμῖν,
    = And | the | of the | Lord | of us | patience | [as] salvation | esteem | just as | also | - | beloved | of us | brother | Paul | according to | the | having been given | to him | wisdom | wrote | to you
 3.16 ὡς καὶ ἐν πάσαις ⸀ταῖς ἐπιστολαῖς λαλῶν ἐν αὐταῖς περὶ τούτων, ἐν ⸀αἷς ἐστιν δυσνόητά τινα, ἃ οἱ ἀμαθεῖς καὶ ἀστήρικτοι στρεβλοῦσιν ὡς καὶ τὰς λοιπὰς γραφὰς πρὸς τὴν ἰδίαν αὐτῶν ἀπώλειαν.
-   = as | also | in | all | — | letters | speaking | in | them | concerning | these things | among | which | are | difficult to be understood | some things | which | the | ignorant | and | unestablished | distort | as | also | the | other | Scriptures | to | the | own | of them | destruction
+   = as | also | in | all | ~the | letters | speaking | in | them | concerning | these things | among | which | are | difficult to be understood | some things | which | the | ignorant | and | unestablished | distort | as | also | the | other | Scriptures | to | the | own | of them | destruction
 
 ▶ 2Pet.3.17a (3.17–3.18)
 3.17 ὑμεῖς οὖν, ἀγαπητοί, προγινώσκοντες φυλάσσεσθε ἵνα μὴ τῇ τῶν ἀθέσμων πλάνῃ συναπαχθέντες ἐκπέσητε τοῦ ἰδίου στηριγμοῦ,
    = You | therefore | beloved | knowing [this] beforehand | beware | that | not | by the | of the | lawless | error | having been led away | you should fall from | the | own | steadfastness
 3.18 αὐξάνετε δὲ ἐν χάριτι καὶ γνώσει τοῦ κυρίου ἡμῶν καὶ σωτῆρος Ἰησοῦ Χριστοῦ. αὐτῷ ἡ δόξα καὶ νῦν καὶ εἰς ἡμέραν αἰῶνος. ⸀ἀμήν.
-   = Grow | however | in | grace | and | in knowledge | of the | Lord | of us | and | Savior | Jesus | Christ | To Him [be] | the | glory | both | now | and | to | [the] day | of eternity | —
+   = Grow | however | in | grace | and | in knowledge | of the | Lord | of us | and | Savior | Jesus | Christ | To Him [be] | the | glory | both | now | and | to | [the] day | of eternity | ~Truly

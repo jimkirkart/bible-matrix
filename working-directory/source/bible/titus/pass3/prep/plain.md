@@ -1,6 +1,6 @@
 # Titus: plain text
 
-Original text, without the markers of the matrix, with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
+Original text, without the markers of the matrix, with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0; a gloss marked ~ is the commonest gloss of the same lemma elsewhere, used where macula gives none). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
 
 1.1 Παῦλος δοῦλος θεοῦ, ἀπόστολος δὲ Ἰησοῦ Χριστοῦ κατὰ πίστιν ἐκλεκτῶν θεοῦ καὶ ἐπίγνωσιν ἀληθείας τῆς κατ’ εὐσέβειαν
    = Paul | a servant | of God | an apostle | now | of Jesus | Christ | according to | [the] faith | of [the] elect | of God | and | knowledge | of [the] truth | which [is] | according to | godliness
@@ -21,7 +21,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 1.9 ἀντεχόμενον τοῦ κατὰ τὴν διδαχὴν πιστοῦ λόγου, ἵνα δυνατὸς ᾖ καὶ παρακαλεῖν ἐν τῇ διδασκαλίᾳ τῇ ὑγιαινούσῃ καὶ τοὺς ἀντιλέγοντας ἐλέγχειν.
    = holding to | the | according to | the | teaching | faithful | word | that | able | he may be | both | to encourage | with | - | teaching | - | sound | and | those | contradicting [it] | to convict
 1.10 Εἰσὶν γὰρ πολλοὶ ⸀καὶ ἀνυπότακτοι, ματαιολόγοι καὶ φρεναπάται, μάλιστα οἱ ἐκ ⸀τῆς περιτομῆς,
-   = There are | for | many | — | insubordinate | empty talkers | and | deceivers | especially | those | of | the | circumcision
+   = There are | for | many | ~and | insubordinate | empty talkers | and | deceivers | especially | those | of | the | circumcision
 1.11 οὓς δεῖ ἐπιστομίζειν, οἵτινες ὅλους οἴκους ἀνατρέπουσιν διδάσκοντες ἃ μὴ δεῖ αἰσχροῦ κέρδους χάριν.
    = whom | it is necessary | to silence | who | whole | households | overthrow | teaching | things that [they] | not | ought | base | gain | for [the] sake of
 1.12 εἶπέν τις ἐξ αὐτῶν, ἴδιος αὐτῶν προφήτης, Κρῆτες ἀεὶ ψεῦσται, κακὰ θηρία, γαστέρες ἀργαί·
@@ -81,7 +81,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 3.8 Πιστὸς ὁ λόγος, καὶ περὶ τούτων βούλομαί σε διαβεβαιοῦσθαι, ἵνα φροντίζωσιν καλῶν ἔργων προΐστασθαι οἱ πεπιστευκότες θεῷ. ταῦτά ⸀ἐστιν καλὰ καὶ ὠφέλιμα τοῖς ἀνθρώποις·
    = Trustworthy [is] | the | saying | and | concerning | these things | I want | you | to affirm strongly | so that | may take care | good | works | to be devoted to | those | believing | God | These things | are | excellent | and | profitable | - | to men
 3.9 μωρὰς δὲ ζητήσεις καὶ γενεαλογίας καὶ ⸀ἔρεις καὶ μάχας νομικὰς περιΐστασο, εἰσὶν γὰρ ἀνωφελεῖς καὶ μάταιοι.
-   = Foolish | however | controversies | and | genealogies | and | — | and | quarrels | about [the] Law | avoid | they are | for | unprofitable | and | worthless
+   = Foolish | however | controversies | and | genealogies | and | ~strife | and | quarrels | about [the] Law | avoid | they are | for | unprofitable | and | worthless
 3.10 αἱρετικὸν ἄνθρωπον μετὰ μίαν καὶ δευτέραν νουθεσίαν παραιτοῦ,
    = A factious | man | after | one | and | a second | admonition | reject
 3.11 εἰδὼς ὅτι ἐξέστραπται ὁ τοιοῦτος καὶ ἁμαρτάνει, ὢν αὐτοκατάκριτος.

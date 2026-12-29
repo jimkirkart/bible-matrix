@@ -1,6 +1,6 @@
 # Col: plain text
 
-Original text, without the markers of the matrix, with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
+Original text, without the markers of the matrix, with a word-for-word English line (Clear-Bible macula-greek glosses, CC BY 4.0; a gloss marked ~ is the commonest gloss of the same lemma elsewhere, used where macula gives none). Verse numbers are those of the matrix (SBLGNT). Prepared by tools/pass3_prep.py, for location only.
 
 1.1 Παῦλος ἀπόστολος ⸂Χριστοῦ Ἰησοῦ⸃ διὰ θελήματος θεοῦ καὶ Τιμόθεος ὁ ἀδελφὸς
    = Paul | an apostle | of Christ | Jesus | by | [the] will | of God | and | Timothy | the | brother
@@ -15,7 +15,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 1.6 τοῦ παρόντος εἰς ὑμᾶς, καθὼς καὶ ἐν παντὶ τῷ ⸀κόσμῳ ἐστὶν καρποφορούμενον καὶ αὐξανόμενον καθὼς καὶ ἐν ὑμῖν, ἀφ’ ἧς ἡμέρας ἠκούσατε καὶ ἐπέγνωτε τὴν χάριν τοῦ θεοῦ ἐν ἀληθείᾳ·
    = the [one] | being present | unto | you | just as | also | in | all | the | world | it is | bearing fruit | and | increasing | just as | also | among | you | from | the | day | you heard | and | knew | the | grace | - | of God | in | truth
 1.7 ⸀καθὼς ἐμάθετε ἀπὸ Ἐπαφρᾶ τοῦ ἀγαπητοῦ συνδούλου ἡμῶν, ὅς ἐστιν πιστὸς ὑπὲρ ⸀ἡμῶν διάκονος τοῦ Χριστοῦ,
-   = just as | you learned | from | Epaphras | the | beloved | fellow bond-servant | of us | who | is | faithful | on behalf of | — | a servant | - | of Christ
+   = just as | you learned | from | Epaphras | the | beloved | fellow bond-servant | of us | who | is | faithful | on behalf of | ~Me | a servant | - | of Christ
 1.8 ὁ καὶ δηλώσας ἡμῖν τὴν ὑμῶν ἀγάπην ἐν πνεύματι.
    = the [one] | also | having made known | to us | - | your | love | in | [the] Spirit
 1.9 Διὰ τοῦτο καὶ ἡμεῖς, ἀφ’ ἧς ἡμέρας ἠκούσαμεν, οὐ παυόμεθα ὑπὲρ ὑμῶν προσευχόμενοι καὶ αἰτούμενοι ἵνα πληρωθῆτε τὴν ἐπίγνωσιν τοῦ θελήματος αὐτοῦ ἐν πάσῃ σοφίᾳ καὶ συνέσει πνευματικῇ,
@@ -45,7 +45,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 1.21 καὶ ὑμᾶς ποτε ὄντας ἀπηλλοτριωμένους καὶ ἐχθροὺς τῇ διανοίᾳ ἐν τοῖς ἔργοις τοῖς πονηροῖς—
    = And | you | once | being | alienated | and | hostile | - | in mind | in | the | deeds | - | evil
 1.22 νυνὶ δὲ ⸀ἀποκατηλλάγητε ἐν τῷ σώματι τῆς σαρκὸς αὐτοῦ διὰ τοῦ θανάτου— παραστῆσαι ὑμᾶς ἁγίους καὶ ἀμώμους καὶ ἀνεγκλήτους κατενώπιον αὐτοῦ,
-   = now | however | — | in | the | body | of the | flesh | of Him | through | - | death | to present | you | holy | and | unblemished | and | blameless | before | Him
+   = now | however | ~He might reconcile | in | the | body | of the | flesh | of Him | through | - | death | to present | you | holy | and | unblemished | and | blameless | before | Him
 1.23 εἴ γε ἐπιμένετε τῇ πίστει τεθεμελιωμένοι καὶ ἑδραῖοι καὶ μὴ μετακινούμενοι ἀπὸ τῆς ἐλπίδος τοῦ εὐαγγελίου οὗ ἠκούσατε, τοῦ κηρυχθέντος ἐν ⸀πάσῃ κτίσει τῇ ὑπὸ τὸν οὐρανόν, οὗ ἐγενόμην ἐγὼ Παῦλος διάκονος.
    = if | indeed | you continue | - | in the faith | established | and | firm | and | not | being moved away | from | the | hope | of the | gospel | that | you have heard | - | having been proclaimed | in | all | creation | - | under | - | heaven | of which | have become | I | Paul | a minister
 1.24 Νῦν χαίρω ἐν τοῖς παθήμασιν ὑπὲρ ὑμῶν, καὶ ἀνταναπληρῶ τὰ ὑστερήματα τῶν θλίψεων τοῦ Χριστοῦ ἐν τῇ σαρκί μου ὑπὲρ τοῦ σώματος αὐτοῦ, ὅ ἐστιν ἡ ἐκκλησία,
@@ -55,7 +55,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 1.26 τὸ μυστήριον τὸ ἀποκεκρυμμένον ἀπὸ τῶν αἰώνων καὶ ἀπὸ τῶν γενεῶν,— ⸀νῦν δὲ ἐφανερώθη τοῖς ἁγίοις αὐτοῦ,
    = the | mystery | - | having been hidden | from | the | ages | and | from | the | generations | now | however | having been manifested | to the | saints | of Him
 1.27 οἷς ἠθέλησεν ὁ θεὸς γνωρίσαι τί τὸ πλοῦτος τῆς δόξης τοῦ μυστηρίου τούτου ἐν τοῖς ἔθνεσιν, ⸀ὅ ἐστιν Χριστὸς ἐν ὑμῖν, ἡ ἐλπὶς τῆς δόξης·
-   = to whom | has willed | - | God | to make known | what [is] | the | riches | of the | glory | of the | mystery | this | among | the | Gentiles | — | is | Christ | in | you | the | hope | - | of glory
+   = to whom | has willed | - | God | to make known | what [is] | the | riches | of the | glory | of the | mystery | this | among | the | Gentiles | ~which | is | Christ | in | you | the | hope | - | of glory
 1.28 ὃν ἡμεῖς καταγγέλλομεν νουθετοῦντες πάντα ἄνθρωπον καὶ διδάσκοντες πάντα ἄνθρωπον ἐν πάσῃ σοφίᾳ, ἵνα παραστήσωμεν πάντα ἄνθρωπον τέλειον ἐν ⸀Χριστῷ·
    = whom | we | preach | admonishing | every | man | and | teaching | every | man | in | all | wisdom | so that | we may present | every | man | perfect | in | Christ
 1.29 εἰς ὃ καὶ κοπιῶ ἀγωνιζόμενος κατὰ τὴν ἐνέργειαν αὐτοῦ τὴν ἐνεργουμένην ἐν ἐμοὶ ἐν δυνάμει.
@@ -83,15 +83,15 @@ Original text, without the markers of the matrix, with a word-for-word English l
 2.11 ἐν ᾧ καὶ περιετμήθητε περιτομῇ ἀχειροποιήτῳ ἐν τῇ ἀπεκδύσει τοῦ ⸀σώματος τῆς σαρκός, ἐν τῇ περιτομῇ τοῦ Χριστοῦ,
    = in | whom | also | you were circumcised | with [the] circumcision | made without hands | in | the | removal | of the | body | of the | flesh | in | the | circumcision | - | of Christ
 2.12 συνταφέντες αὐτῷ ἐν τῷ ⸀βαπτισμῷ, ἐν ᾧ καὶ συνηγέρθητε διὰ τῆς πίστεως τῆς ἐνεργείας τοῦ θεοῦ τοῦ ἐγείραντος αὐτὸν ⸀ἐκ νεκρῶν·
-   = having been buried with | Him | in | - | — | in | which | also | you were raised with [Him] | through | the | faith | of the | working | - | of God | the [One] | having raised | Him | out from | the dead
+   = having been buried with | Him | in | - | ~washings | in | which | also | you were raised with [Him] | through | the | faith | of the | working | - | of God | the [One] | having raised | Him | out from | the dead
 2.13 καὶ ὑμᾶς νεκροὺς ὄντας ⸀ἐν τοῖς παραπτώμασιν καὶ τῇ ἀκροβυστίᾳ τῆς σαρκὸς ὑμῶν, συνεζωοποίησεν ὑμᾶς σὺν αὐτῷ· χαρισάμενος ἡμῖν πάντα τὰ παραπτώματα,
-   = And | you | dead | being | — | the | trespasses | and | in the | uncircumcision | of the | flesh | of you | He made alive together | you | with | Him | having forgiven | us | all | the | transgressions
+   = And | you | dead | being | ~in | the | trespasses | and | in the | uncircumcision | of the | flesh | of you | He made alive together | you | with | Him | having forgiven | us | all | the | transgressions
 2.14 ἐξαλείψας τὸ καθ’ ἡμῶν χειρόγραφον τοῖς δόγμασιν ὃ ἦν ὑπεναντίον ἡμῖν, καὶ αὐτὸ ἦρκεν ἐκ τοῦ μέσου προσηλώσας αὐτὸ τῷ σταυρῷ·
    = having blotted out | the | against | us | handwriting | in the | decrees | which | was | adverse | to us | and | it | He has taken | out of | the | way | having nailed | it | to the | cross
 2.15 ἀπεκδυσάμενος τὰς ἀρχὰς καὶ τὰς ἐξουσίας ἐδειγμάτισεν ἐν παρρησίᾳ, θριαμβεύσας αὐτοὺς ἐν αὐτῷ.
    = Having disarmed | the | rulers | and | the | authorities | He made a show [of them] | in | public | having triumphed | over them | in | it
 2.16 Μὴ οὖν τις ὑμᾶς κρινέτω ἐν βρώσει ⸀ἢ ἐν πόσει ἢ ἐν μέρει ἑορτῆς ἢ νουμηνίας ἢ σαββάτων,
-   = Not | therefore | anyone | you | let judge | in regard to | food | — | in regard to | drink | or | in | regard | to a feast | or | a New Moon | or | Sabbaths
+   = Not | therefore | anyone | you | let judge | in regard to | food | ~or | in regard to | drink | or | in | regard | to a feast | or | a New Moon | or | Sabbaths
 2.17 ἅ ἐστιν σκιὰ τῶν μελλόντων, τὸ δὲ σῶμα ⸀τοῦ Χριστοῦ.
    = which | are | a shadow | the things | coming | the | however | body [is] | - | of Christ
 2.18 μηδεὶς ὑμᾶς καταβραβευέτω θέλων ἐν ταπεινοφροσύνῃ καὶ θρησκείᾳ τῶν ἀγγέλων, ⸀ἃ ἑόρακεν ἐμβατεύων, εἰκῇ φυσιούμενος ὑπὸ τοῦ νοὸς τῆς σαρκὸς αὐτοῦ,
@@ -113,11 +113,11 @@ Original text, without the markers of the matrix, with a word-for-word English l
 3.3 ἀπεθάνετε γάρ, καὶ ἡ ζωὴ ὑμῶν κέκρυπται σὺν τῷ Χριστῷ ἐν τῷ θεῷ·
    = You have died | for | and | the | life | of you | has been hidden | with | - | Christ | in | - | God
 3.4 ὅταν ὁ Χριστὸς φανερωθῇ, ἡ ζωὴ ⸀ὑμῶν, τότε καὶ ὑμεῖς σὺν αὐτῷ φανερωθήσεσθε ἐν δόξῃ.
-   = When | - | Christ | may be revealed | the | life | — | then | also | you | with | Him | will appear | in | glory
+   = When | - | Christ | may be revealed | the | life | ~you | then | also | you | with | Him | will appear | in | glory
 3.5 Νεκρώσατε οὖν τὰ ⸀μέλη τὰ ἐπὶ τῆς γῆς, πορνείαν, ἀκαθαρσίαν, πάθος, ἐπιθυμίαν κακήν, καὶ τὴν πλεονεξίαν ἥτις ἐστὶν εἰδωλολατρία,
    = Put to death | therefore | the | members | which [are] | upon | the | earth | sexual immorality | impurity | passion | desire | evil | and | - | covetousness | which | is | idolatry
 3.6 δι’ ἃ ἔρχεται ἡ ὀργὴ τοῦ θεοῦ ⸂ἐπὶ τοὺς υἱοὺς τῆς ἀπειθείας⸃·
-   = because of | which things | is coming | the | wrath | - | of God | — | — | — | — | —
+   = because of | which things | is coming | the | wrath | - | of God | ~upon | ~the | ~Son | ~the | ~disobedience
 3.7 ἐν οἷς καὶ ὑμεῖς περιεπατήσατέ ποτε ὅτε ἐζῆτε ἐν ⸀τούτοις·
    = in | which | also | you | walked | once | when | you were living | in | them
 3.8 νυνὶ δὲ ἀπόθεσθε καὶ ὑμεῖς τὰ πάντα, ὀργήν, θυμόν, κακίαν, βλασφημίαν, αἰσχρολογίαν ἐκ τοῦ στόματος ὑμῶν·
@@ -127,7 +127,7 @@ Original text, without the markers of the matrix, with a word-for-word English l
 3.10 καὶ ἐνδυσάμενοι τὸν νέον τὸν ἀνακαινούμενον εἰς ἐπίγνωσιν κατ’ εἰκόνα τοῦ κτίσαντος αὐτόν,
    = and | having put on | the | new | the [one] | being renewed | in | knowledge | according to | [the] image | of the [one] | having created | him
 3.11 ὅπου οὐκ ἔνι Ἕλλην καὶ Ἰουδαῖος, περιτομὴ καὶ ἀκροβυστία, βάρβαρος, Σκύθης, δοῦλος, ἐλεύθερος, ἀλλὰ ⸀τὰ πάντα καὶ ἐν πᾶσιν Χριστός.
-   = where | not | there is | Greek | and | Jew | circumcision | and | uncircumcision | Barbarian | Scythian | slave | free | but | — | all | and | in | all | Christ [is]
+   = where | not | there is | Greek | and | Jew | circumcision | and | uncircumcision | Barbarian | Scythian | slave | free | but | ~the | all | and | in | all | Christ [is]
 3.12 Ἐνδύσασθε οὖν ὡς ἐκλεκτοὶ τοῦ θεοῦ, ἅγιοι καὶ ἠγαπημένοι, σπλάγχνα οἰκτιρμοῦ, χρηστότητα, ταπεινοφροσύνην, πραΰτητα, μακροθυμίαν,
    = Put on | therefore | as | [the] elect | - | of God | holy | and | beloved | hearts | of compassion | kindness | humility | gentleness | [and] patience
 3.13 ἀνεχόμενοι ἀλλήλων καὶ χαριζόμενοι ἑαυτοῖς ἐάν τις πρός τινα ἔχῃ μομφήν· καθὼς καὶ ὁ ⸀κύριος ἐχαρίσατο ὑμῖν οὕτως καὶ ὑμεῖς·
