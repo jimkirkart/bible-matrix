@@ -490,3 +490,34 @@ The sections follow the structure records:
 - S15 52
 
 I followed the Hebrew order of the chapters (H-09). Where a passage depends on a disputed reading (27.1, 33.14-26, 49.12), the synopsis gives the plain sense of the Masoretic Text, and the matter is set out in the readings or handed-on records.
+
+## Step 7: corrections and handed-on matters
+
+**Corrections.** I read the speaker and addressee fields of all 403 passages against the text, and the claims where they carry dates, numbers or names. I record nine errors in `corrections.jsonl` (Jer.P3.corr.01-09):
+- six speaker or addressee fields that skip a change of speaker inside the passage: 3.22b, 4.10, 14.13-14, 15.10-11, 38.19-20, 42.4-5;
+- one addressee: 43.8-10;
+- one passage, 45.1-5, whose speaker and claim describe only its heading;
+- the convention by which a link target names the first verse of the far passage and not the verse that holds the words.
+
+The link errors themselves are in `links.jsonl`. Where I found no error I wrote no record.
+
+**Handed on.** `handed-on.jsonl` records 18 matters (Jer.P3.H-01 to H-18), each with my position, its support, the wording and what would settle it:
+- H-01: the direction of links with books that overlap Jeremiah in their writing;
+- H-02: Coniah "childless" and the genealogies;
+- H-03: the burial of Jehoiakim;
+- H-04: Zedekiah "in peace";
+- H-05: 31.22;
+- H-06: 7.22;
+- H-07: the Levites of 33.18 and Hebrews 7;
+- H-08 and H-09: the Greek's shorter text and the order of the oracles against the nations;
+- H-10: 1 Cor 1.31;
+- H-11: Jer 52 and 2 Kgs 24-25;
+- H-12: the heading of 27.1;
+- H-13: 39.14 and 40.1;
+- H-14: Psalms 1, 79, 115 and 135;
+- H-15: the unsigned fact in the order-of-writing file;
+- H-16: Matt 27.9;
+- H-17: the speaker of 4.19-21;
+- H-18: 49.12, which bears on Obad.P3.H02.
+
+Before writing H-05 and H-08 I checked the Greek again in the CCAT Rahlfs text (38.22 and 40.13 in the Greek numbering).
