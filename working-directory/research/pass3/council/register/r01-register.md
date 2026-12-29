@@ -554,3 +554,81 @@ Leviticus records gathered into earlier entries: H-Lev-01 (r01-016), H-Lev-04 (r
 - **Books and records.** Leviticus: H-Lev-17; Lev.P3.reading.10.
 - **Positions.** Likely from the wording of the Greek Lev 20:13 «μετὰ ἄρσενος κοίτην» (the analyst), but not stated in Scripture.
 - **What would settle it.** The New Testament word study, with the Greek writings of the period.
+
+---
+
+## Numbers
+
+Numbers records gathered into earlier entries: Num.P3.H.001 (r01-016), Num.P3.H.008 (r01-004), Num.P3.H.010 (r01-027), Num.P3.H.012 (r01-003).
+
+### r01-076. The total of the Levites: 22,000 (Num 3:39) and the sum of the clans, 22,300
+
+- **Books and records.** Numbers: Num.P3.H.002; Num.3.39a, Num.3.40b; Num.P3.CORR.002.
+- **Positions.** The clans number 7,500 + 8,600 + 6,200 = 22,300 (3:22, 28, 34); the total is 22,000 (3:39), and the redemption of 273 firstborn (3:46) is computed from 22,000 against 22,273 (3:43). The text gives both and does not explain the difference; the analyst records it without harmonising.
+- **What would settle it.** A council decision on how the matrix records a stated total that differs from the sum of its parts (the same kind of question as r01-081 and r01-085).
+
+### r01-077. The age of Levitical service: thirty to fifty (Num 4) and twenty-five to fifty (8:24)
+
+- **Books and records.** Numbers: Num.P3.H.003; Num.4.1b, Num.8.23a; Num.8.23a>L0.
+- **Positions.** (1) Two rules for two tasks: chapter 4 counts the Levites for carrying the dwelling on the march (4:3, 23, 30, 35), and 8:24-26 speaks of the service at the tent and the older men's assisting. (2) A difference left in the text. The text does not say whether the two ages belong to different tasks. 1 Chr 23:24, 27 gives twenty.
+- **What would settle it.** A council decision whether the difference is recorded as two rules for two tasks or left as a difference.
+
+### r01-078. The referent of «עֲוֺנָם» in Num 18:23
+
+- **Books and records.** Numbers: Num.P3.H.004; Num.18.21a; Num.P3.WS.001.
+- **Positions.** (1) The guilt of the Israelites, borne by the Levites: the nearest plural antecedent. (2) The Levites' own guilt (responsibility): the subject of the clause and 18:1. Undecided.
+- **What would settle it.** A study of «נָשָׂא עָוֺן» with a human subject across the Pentateuch (Exod 28:38; Lev 10:17; 16:22; Num 14:34; 30:16).
+
+### r01-079. The fault of Moses and Aaron at Meribah, and the reasons for Moses' exclusion from the land
+
+- **Books and records.** Numbers: Num.P3.H.005; Num.20.9a, Num.20.12a, Num.20.22b, Num.27.12a; Num.P3.reading.19. Deuteronomy: Deut.ho.4; structure.jsonl Deut.str.11; links.jsonl (Num 20:12; 27:14).
+- **Positions.** The texts each name a side of it: not believing YHWH so as to hold him holy (Num 20:12); rebelling against his command (20:24; 27:14); breaking faith, «עַל אֲשֶׁר מְעַלְתֶּם בִּי» (Deut 32:51); Moses spoke rashly with his lips (Ps 106:32-33); and, in Deuteronomy, YHWH was angry with Moses "on your account" («גַּם־בִּי הִתְאַנַּף יְהוָה בִּגְלַלְכֶם», 1:37; 3:26; 4:21). The narrative shows the staff, the words to the people and the two blows. Both analysts keep them side by side, without choosing one as the fault and without harmonising the people's account with the breach of faith.
+- **What would settle it.** The council records all the descriptions together (Numbers); the council's reading of the mediator who bears the people's judgement, with Num 20 (Deuteronomy).
+
+### r01-080. The place of Aaron's death: Moserah (Deut 10:6) or Mount Hor, and the order of the stations
+
+- **Books and records.** Numbers: Num.P3.H.006; Num.33.16a, Num.33.37a, Num.20.22b. Deuteronomy: Deut.ho.6; links.jsonl Deut.L.new (10:6 to Num 20:28).
+- **Positions.** Numbers has Moseroth before Bene-jaakan (33:30-31) and Aaron's death on Mount Hor (20:22-28; 33:38; so also Deut 32:50). Deut 10:6 has Beeroth Bene-jaakan before Moserah and Aaron's death at Moserah («מוֹסֵרָה שָׁם מֵת אַהֲרֹן»). Both analysts record the difference and do not harmonise it.
+- **What would settle it.** The council decides how the difference is shown (Numbers); the Numbers analyst's reading of the itinerary, already given (Deuteronomy).
+
+### r01-081. The number who died at Peor: 24,000 (Num 25:9) and 23,000 (1 Cor 10:8)
+
+- **Books and records.** Numbers: Num.P3.H.007; Num.25.6a; 1Cor.10.6a (incoming); Num.P3.reading.11. Outside this set: 1Cor.P3.H13.
+- **Positions.** Numbers gives «אַרְבָּעָה וְעֶשְׂרִים אָלֶף» in the Hebrew and in Rahlfs; 1 Cor 10:8 gives 23,000 who fell in one day. Both analysts record the difference and do not harmonise.
+- **What would settle it.** A council rule for how the matrix shows a number that differs between an earlier text and a later text that takes it up.
+
+### r01-082. The star of Num 24:17 and the star of Matt 2:2
+
+- **Books and records.** Numbers: Num.P3.H.009; Num.24.15b; Matt.2.1a (incoming); Num.P3.reading.05.
+- **Positions.** (1) Observation, not a link (the Numbers analyst): Matthew does not cite Num 24:17; the shared words (ἀστήρ; the root ἀνατελ-) are few, and Matthew speaks of a star seen, not of a ruler named by a star. (2) A possible allusion, typed by the Matthew analyst "possible allusion (not shown by wording)". Rev 22:16 and 2 Pet 1:19 are named as other later uses of the star.
+- **What would settle it.** The concept study of the promised ruler decides whether the relation is a link or an observation.
+
+### r01-083. The Cushite woman of Num 12:1
+
+- **Books and records.** Numbers: Num.P3.H.011; Num.12.1a; Num.P3.ref.09.
+- **Positions.** The text says Moses had taken a Cushite wife and that Miriam and Aaron spoke because of her; it does not say whether she is (1) Zipporah (Exod 2:21; Hab 3:7 sets Cushan beside Midian) or (2) another wife. YHWH answers the complaint on another ground (Moses' place as prophet, 12:6-8).
+- **What would settle it.** The referent study.
+
+### r01-084. The status of the land east of the Jordan
+
+- **Books and records.** Numbers: Num.P3.H.013; Num.32.1a, Num.32.6b, Num.34.1b, Num.34.13a. Related, outside this set and not gathered: Ezek.ho.16 (the land without Transjordan in Ezek 47:15-20).
+- **Positions.** The borders of 34:1-12 end at the Jordan, and the eastern tribes' land lies outside them; Moses grants it on condition (32:20-33), and the tribes call it their possession (32:32). The text does not call it part of the land of Canaan, and does not call the request a sin once the condition is accepted. Josh 22:19 ("if the land of your possession is unclean") is named. The analyst records both sides.
+- **What would settle it.** The concept study of the land given.
+
+### r01-085. The large numbers of the counts (603,550; 601,730)
+
+- **Books and records.** Numbers: Num.P3.H.014; Num.1.44a, Num.26.51a.
+- **Positions.** (1) The text treats them as numbers to be summed: it adds the tribal figures to these totals and computes the redemption of 273 firstborn by arithmetic (1:46; 2:32; 3:43-50; 11:21; 26:51; Exod 12:37; 38:26); the analyst's reading, in agreement with Pass 2. (2) «אֶלֶף» as a clan unit: an outside reading, recorded only as such.
+- **What would settle it.** The council's standing decision on numbers; no change to the matrix is proposed.
+
+### r01-086. The speaker class "prophet" for Balaam
+
+- **Books and records.** Numbers: Num.P3.H.015; Num.23.7b, Num.23.18b, Num.24.3b, Num.24.15b, Num.24.20a, Num.24.21a, Num.24.23a.
+- **Positions.** Numbers never calls Balaam «נָבִיא». He uses divination (22:7 «קְסָמִים»; 24:1 «נְחָשִׁים») until 24:1; the spirit of God comes on him (24:2); Josh 13:22 calls him «הַקּוֹסֵם»; 2 Pet 2:16 calls him «προφήτης». The class "prophet" describes what he does in 23-24 (he speaks the word God puts in his mouth, 22:38; 23:5) but not what the text calls him.
+- **What would settle it.** The council decides the class label for a non-Israelite seer who speaks God's word. The same kind of question (a class label the text does not use) is handed on outside this set for the label "apostle" (Heb.P3.H.001; Phil.P3.H.012).
+
+### r01-087. Rahlfs Num 24:7: "a man" and "Gog" for the Hebrew "water" and "Agag"
+
+- **Books and records.** Numbers: Num.P3.H.016; Num.24.3b; Num.P3.reading.06.
+- **Positions.** The Greek reads «ἐξελεύσεται ἄνθρωπος ἐκ τοῦ σπέρματος αὐτοῦ» and «ἡ Γωγ βασιλεία αὐτοῦ» where the Hebrew has water from the buckets and «מֵאֲגַג». The matrix follows the Hebrew; the Greek reading is recorded, because it bears on how the oracle was read before the New Testament (compare 24:17 Rahlfs «ἄνθρωπος»; Ezek 38-39).
+- **What would settle it.** The concept study of the promised ruler records the Greek reading with the Hebrew.
