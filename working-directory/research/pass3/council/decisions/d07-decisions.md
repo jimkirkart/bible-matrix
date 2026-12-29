@@ -7,7 +7,7 @@ I took up 45 questions. Eighteen are the pairs of units in the nine groups of cr
 Of the 45 questions, I decided 17 as one concept and 26 as two concepts, and I kept 2 open.
 
 - Cross-unit questions (18): one concept, 6 (U0787 with U0868; U0336 with U0523; U0104 with U0872; U0059 with U0844; U0127 with U0295; U0595 with U0689); two concepts, 12.
-- Questions within units (27): one concept, 11; two concepts, 14 (in two of these, U0465 and U0519, a record is shared with a second unit); kept open, 2 (U0481 with U0493; U0496 with U0131).
+- Questions within units (27): one concept, 11; two concepts, 14 (in three of these, U0465, U0486 and U0519, a record is named also in a second unit); kept open, 2 (U0481 with U0493; U0496 with U0131).
 
 The changes these decisions require are not made in the list. Each is stated under "Change to the list" and waits for the project director's approval. Where I quote the original, the wording is that of the compact text of the book (WLC/OSHB; SBLGNT) or of the CCAT text of Rahlfs, read in the project's source library.
 
@@ -251,7 +251,7 @@ The order of writing is that of `facts/order-of-writing.json`. Where it matters 
 
 **Decision and reason.** One concept. The authors use the one word for the one stance toward the one future, and they connect it by the same marks: held fast and not moved from (Heb 3:6; 10:23; Col 1:23), unseen (Heb 11:1; Rom 8:24-25), with endurance (Heb 6:11-12; Rom 8:25; 1 Thess 1:3), and set against those who have none (1 Thess 4:13). Hebrews also sets hope in the triad of faith, hope and love (10:22-24), as 1 Thess 1:3; 5:8 and Col 1:4-5 do, which is the broader concept U0703 to which U0595 belongs. The anchor within the veil and the better hope than the law are Hebrews' own development of the one hope, not a second idea. U0595 itself already joins hope whose object is named differently (the appearing in 1 John, the glory in Romans and Colossians).
 
-**Change to the list.** Merge U0689 into U0595. Name: Hope (ἐλπίς): the hope set before us, laid up in heaven, of the Lord's appearing and of glory. Merged records add Heb.P3.C.022 (g08.E127). Books: 1 John, Hebrews, 1 Thessalonians, Romans, Colossians. Original terms add ἡ προκειμένη ἐλπίς, ἄγκυρα τῆς ψυχῆς and κρείττων ἐλπίς. U0595's Belongs to (U0703 [recorded]; U0542 [disputed]) stands. Remove U0689's containment of U0595. U0689's open matter (a), on Gal 5:5, is carried over.
+**Change to the list.** Merge U0689 into U0595. Name: Hope (ἐλπίς): the hope set before us, laid up in heaven, of the Lord's appearing and of glory. Merged records add Heb.P3.C.022 (g08.E127). Books: 1 John, Hebrews, 1 Thessalonians, Romans, Colossians. Original terms add ἡ προκειμένη ἐλπίς, ἄγκυρα τῆς ψυχῆς and κρείττων ἐλπίς. U0595's Belongs to (U0703 [recorded]; U0542 [disputed]) stands. Remove U0689's containment of U0595. U0689's open matter (a) is answered for 1 John 3:3 by this merge; its note on Gal 5:5 (U0662) is carried over.
 
 ### 18. U0678 (Birth, and the formation of Christ in believers (ὠδίνω)) and U0819 (My child, whom I begot in my bonds)
 
@@ -461,9 +461,9 @@ The order of writing is that of `facts/order-of-writing.json`. Where it matters 
 - One concept. Both are YHWH's own coming on his day: Zech 14:5 «וּבָא יְהוָה אֱלֹהַי כָּל־קְדֹשִׁים עִמָּךְ»; Mal 3:1-2 «וּפִתְאֹם יָבוֹא אֶל־הֵיכָלוֹ הָאָדוֹן ... וּמִי מְכַלְכֵּל אֶת־יוֹם בּוֹאוֹ».
 - Two concepts. In Zechariah and in U0321 he comes as warrior against the nations, and creation gives way: Zech 14:3 «וְיָצָא יְהוָה וְנִלְחַם בַּגּוֹיִם הָהֵם», the Mount of Olives split (14:4). In Malachi he comes to his temple to refine the sons of Levi and to judge his own people: «וְטִהַר אֶת־בְּנֵי־לֵוִי» (3:3); «וְקָרַבְתִּי אֲלֵיכֶם לַמִּשְׁפָּט» (3:5). (g06's support.)
 
-**Decision and reason.** Two concepts, both forms of YHWH's coming. Each passage gives the coming a different place, purpose and object. In U0321 YHWH comes out to fight the nations for Jerusalem, and the earth gives way before him. In Malachi the Lord comes suddenly to his temple, and his coming is a refining fire on the priesthood and a witness against those in Israel who do not fear him. The shared verb and the day are what make both forms of the one broader idea of YHWH's coming. They do not make the coming to the temple to refine the same idea as the coming to war. The identity of the figures in Mal 3:1 stays handed on (Mal.ho.4).
+**Decision and reason.** Two concepts, both of YHWH's coming on his day. Each passage gives the coming a different place, purpose and object. In U0321 YHWH comes out to fight the nations for Jerusalem, and the earth gives way before him. In Malachi the Lord comes suddenly to his temple, and his coming is a refining fire on the priesthood and a witness against those in Israel who do not fear him. The shared verb and the day are why both stand beneath the day of YHWH (U0268), where the list already places them. They do not make the coming to the temple to refine the same idea as the coming to war. The identity of the figures in Mal 3:1 stays handed on (Mal.ho.4).
 
-**Change to the list.** None. U0485 stays beneath U0321 as it is placed, or beside it as a narrower form of YHWH's coming. Record that both are forms of YHWH's coming, and that the question is closed as two.
+**Change to the list.** None. Both units stay beneath U0268 [recorded], and U0485 is not placed beneath U0321. Record a relation between U0485 and U0321 (YHWH's own coming on his day, Zech 14:5; Mal 3:1-2). The question is closed as two.
 
 ### 33. U0486 (Refining and purification) and U0411 (Cleansing and the removal of iniquity)
 
@@ -577,3 +577,73 @@ The order of writing is that of `facts/order-of-writing.json`. Where it matters 
 **Decision and reason.** Two concepts. The remembering in Luke 1:54, 72 is God's faithfulness to his covenant and mercy promised to the fathers, sworn to Abraham. That is the idea of U0519, where it stands, joined there to the keeping of covenant and steadfast love. Nehemiah's prayers that God remember him for good, and the wicked against them, are an idea of their own: God's remembering of persons and their deeds. Luke 23:42 is a prayer of that second kind, addressed to Jesus. It is a relation to U0518, and its standing as a concept is not decided here. The verb is the same, but the idea is not.
 
 **Change to the list.** None to the units. Record a relation between U0518 and U0519 (the one verb, of persons and of the covenant), and a relation of Luke 23:42 to U0518.
+
+### 41. U0519 (God who keeps covenant and steadfast love, and remembers his covenant): the new covenant of Luke 22:20
+
+**Question.** g07 kept open whether the new covenant of Luke 22:20 is the same concept as the covenant kept with the fathers, or a narrower or distinct concept. Its attestation is disputed (Luke.P3.H-11).
+
+**Entries and records.** U0519: Neh.concept.3 and Luke.P3.concept.11 (g07.E02). U0408: Jer.P3.concept.04, Ezek.concept.20 (G05-020); Heb.P3.C.009 (g08.E118); 2Cor.CO4 (g09 64).
+
+**Options and support.**
+- One concept. Luke's record joins them under one name and one word, διαθήκη, and sets both as God's binding promise: Luke 1:72-73 «μνησθῆναι διαθήκης ἁγίας αὐτοῦ, ὅρκον ὃν ὤμοσεν πρὸς Ἀβραάμ»; 22:20 «Τοῦτο τὸ ποτήριον ἡ καινὴ διαθήκη ἐν τῷ αἵματί μου». (The Luke record's joining.)
+- Distinct. The covenant of 22:20 is called new, in the term of Jer 31:31 «בְּרִית חֲדָשָׁה», which is set against the covenant with the fathers: 31:32 «לֹא כַבְּרִית אֲשֶׁר כָּרַתִּי אֶת־אֲבוֹתָם». It is the concept of U0408. (g07's doubt, and g05's reading of the pair with U0408.)
+
+**Decision and reason.** Distinct; the unit's content is divided. The idea of U0519 is God's faithfulness to the covenant he made and swore to the fathers: he keeps it with steadfast love (Neh 1:5; 9:32) and remembers it (Luke 1:72-73; Neh 9:8). The covenant of Luke 22:20 is named new, and the term is Jeremiah's for a covenant "not like" the one made with the fathers. That is the idea of U0408. Luke's record placed the two together, but the text of Luke does not join them, and the word "new" sets them apart. Because the record is one and cannot be divided, it stays in U0519 and is named also in U0408 for its passage. The disputed attestation of Luke 22:20 stays handed on (Luke.P3.H-11). Nothing here decides it, and if the verse is not read, the naming in U0408 falls.
+
+**Change to the list.** In U0408, name Luke.P3.concept.11 (g07.E02) also in Merged records for Luke 22:20, and add Luke to its Books, with a note of Luke.P3.H-11. In U0519, take Luke 22:20 and "the new covenant" out of Includes and the description, and record a relation to U0408. The Open disagreement within U0519 is closed.
+
+### 42. U0520 (Prayer to God who hears and gives): James's asking in faith
+
+**Question.** g07 kept open whether James's asking in faith (Jas.P3.concept.5) is better held as a narrower concept beneath a general concept of prayer, rather than merged into it.
+
+**Entries and records.** Neh.concept.7, Jas.P3.concept.5, Luke.P3.concept.30 (g07.E08); 1John.P3.concept.29 (g08.E67); Mark.P3.concept.prayer, Acts.P3.concept.30, 1Tim.con.17 (g11.074).
+
+**Options and support.**
+- Merged. The records speak of one act, asking God who hears and gives, and Luke and James join asking and God's giving in the same terms: Luke 11:9 «αἰτεῖτε, καὶ δοθήσεται ὑμῖν»; 11:13 «δώσει πνεῦμα ἅγιον τοῖς αἰτοῦσιν αὐτόν»; Jas 1:5 «αἰτείτω παρὰ τοῦ διδόντος θεοῦ ... καὶ δοθήσεται αὐτῷ». Mark 11:24 also joins asking to faith: «πάντα ὅσα προσεύχεσθε καὶ αἰτεῖσθε, πιστεύετε ὅτι ἐλάβετε». (g07's merge.)
+- Narrower. The James record makes undivided faith the point: Jas 1:6-8 «αἰτείτω δὲ ἐν πίστει, μηδὲν διακρινόμενος ... ἀνὴρ δίψυχος».
+
+**Decision and reason.** Merged; one concept. James's asking is the asking of Luke 11:9-13, in the same verbs, to God who gives. The condition of faith, and the warning against the double-souled who will receive nothing, is a feature of that idea, and Mark 11:24, already in this unit, states it too. It is not a second idea. g07 has already stated the faith in the description. g11's question, whether prayer is a concept at all, is not a one-or-two question, and it is not decided here.
+
+**Change to the list.** None. The Open disagreement on James's record is closed: Jas.P3.concept.5 stays merged in U0520.
+
+### 43. U0522 (The mercy of God, and mercy shown): the James passages and Neh 9:17
+
+**Question.** g07 kept open (a) whether the Lord "full of compassion and merciful" of Jas 5:11 (within Jas.P3.concept.12 and .31) and the mercy over judgement of Jas 2:13 (within Jas.P3.concept.19, unit U0217) belong to this concept, and (b) whether Neh 9:17, "God of forgivenesses", belongs rather to the forgiveness of sins (U0554).
+
+**Entries and records.** U0522: Neh.concept.12 and Luke.P3.concept.13 (g07.E12). The James records are in other units, Jas.P3.concept.19 in U0217.
+
+**Options and support.**
+- (a) They belong. Jas 5:11 «ὅτι πολύσπλαγχνός ἐστιν ὁ κύριος καὶ οἰκτίρμων» names God's mercy in the confession of Exod 34:6, as Neh 9:17, 31 do. Jas 2:13 «ἡ γὰρ κρίσις ἀνέλεος τῷ μὴ ποιήσαντι ἔλεος· κατακαυχᾶται ἔλεος κρίσεως» is mercy shown, as Luke 6:36 «γίνεσθε οἰκτίρμονες καθὼς ὁ πατὴρ ὑμῶν οἰκτίρμων ἐστίν». They do not belong: the James records place them within endurance (5:11) and within judgement by the law of liberty (2:12-13).
+- (b) Neh 9:17 «וְאַתָּה אֱלוֹהַּ סְלִיחוֹת חַנּוּן וְרַחוּם אֶרֶךְ־אַפַּיִם וְרַב־וחסד וְלֹא עֲזַבְתָּם» belongs to forgiveness, by סְלִיחוֹת. It belongs here, because the Nehemiah record makes mercy its centre, and 9:31 «וּבְרַחֲמֶיךָ הָרַבִּים לֹא־עֲשִׂיתָם כָּלָה» takes up the same confession.
+
+**Decision and reason.** (a) The passages are of this concept, but the records stay where they are. Jas 5:11 and 2:13 speak of the idea of U0522: God's mercy, and the mercy he requires of his people, in its own words (οἰκτίρμων, ἔλεος). But each James record compiles a different idea, endurance or judgement by the law of liberty, of which the mercy is one part. A record is not divided, so the records are not merged here. The passages are named in U0522, and the relations are recorded. (b) Neh 9:17 stays in U0522. Nehemiah's sentence names God by his forgivenesses and his mercy together, and the verse goes on, "and you did not forsake them". The point of the sentence is God's mercy toward a rebellious people, and 9:31 confirms it. Its relation to forgiveness (U0554) is recorded. The Greek of 9:17 stays handed on (Neh.ho.5).
+
+**Change to the list.** In U0522, name Jas 2:13 and Jas 5:11 in Includes as passages of the concept, and record relations to U0217 (at Jas 2:13) and to the units of Jas.P3.concept.12 and .31 (at Jas 5:11). No record is moved. Neh 9:17 stays, with a relation to U0554. The Open disagreement is closed.
+
+### 44. U0528 (The poor to whom the kingdom is given): "good news to the poor" and "the poor chosen by God"
+
+**Question.** g07 kept open whether "good news to the poor" (Luke) and "the poor chosen by God" (James) are one concept. g07 merged them.
+
+**Entries and records.** Jas.P3.concept.9 and Luke.P3.concept.24 (g07.E28).
+
+**Options and support.**
+- One concept. Both state that the kingdom belongs to the poor: Jas 2:5 «οὐχ ὁ θεὸς ἐξελέξατο τοὺς πτωχοὺς τῷ κόσμῳ πλουσίους ἐν πίστει καὶ κληρονόμους τῆς βασιλείας»; Luke 6:20 «Μακάριοι οἱ πτωχοί, ὅτι ὑμετέρα ἐστὶν ἡ βασιλεία τοῦ θεοῦ». The James record names Luke 6:20, 24 as the same idea (handed on, H-Jas-05). (g07's merge.)
+- Two concepts. Luke's record centres on the proclamation to the poor in Isaiah's words: Luke 4:18 «ἔχρισέν με εὐαγγελίσασθαι πτωχοῖς». James's centres on God's choice and on the oppression of the poor by the rich (2:5-7).
+
+**Decision and reason.** One concept; the merge holds. The idea the two books share is that God gives his kingdom to the poor. In Luke the good news to the poor is the announcement of that kingdom, as Luke 6:20 says in the beatitude. In James, God chose the poor to be heirs of the kingdom. Luke's proclamation and James's choice are two sides of the one idea: what God has chosen to give, and the announcement of the gift. Both set the rich against the poor (Luke 6:24; Jas 2:6-7; 5:1-6). The literary relation of James to Luke stays handed on (H-Jas-05).
+
+**Change to the list.** None. The Open disagreement is closed: the merge stands.
+
+### 45. U0515 (Confession and the covenant of obedience) and U0524 (The firm pledge under curse and oath to walk in God's law)
+
+**Question.** g06 judged its entry (U0515) broader than g07.E16 (U0524). g07 judged them related but distinct, allowing that the binding half of g06.105 could be the same idea as g07.E16. Is the people's binding pledge one concept in the two books, or two?
+
+**Entries and records.** U0515: Ezra.concept.14 (g06.105). U0524: Neh.concept.18 (g07.E16).
+
+**Options and support.**
+- One concept. The two books tell the same act in the same order. A confession of the people's and the fathers' sins is followed by a binding engagement under oath to do God's law, with the foreign marriages as its first term. Ezra 10:1 «וּכְהִתְפַּלֵּל עֶזְרָא וּכְהִתְוַדֹּתוֹ»; 10:3 «וְעַתָּה נִכְרָת־בְּרִית לֵאלֹהֵינוּ לְהוֹצִיא כָל־נָשִׁים ... וְכַתּוֹרָה יֵעָשֶׂה»; 10:5 «וַיַּשְׁבַּע ... לַעֲשׂוֹת כַּדָּבָר הַזֶּה וַיִּשָּׁבֵעוּ». Neh 9:2 «וַיִּתְוַדּוּ עַל־חַטֹּאתֵיהֶם וַעֲוֺנוֹת אֲבֹתֵיהֶם»; 10:1 «וּבְכָל־זֹאת אֲנַחְנוּ כֹּרְתִים אֲמָנָה וְכֹתְבִים»; 10:30 «וּבָאִים בְּאָלָה וּבִשְׁבוּעָה לָלֶכֶת בְּתוֹרַת הָאֱלֹהִים»; 10:31 «וַאֲשֶׁר לֹא־נִתֵּן בְּנֹתֵינוּ לְעַמֵּי הָאָרֶץ». (g06's support, and g07's doubt.)
+- Two concepts. g06.105 centres on confession that turns into covenant. g07.E16 centres on the written pledge under curse and oath and its terms. Nehemiah keeps בְּרִית for God's covenant and names the pledge אֲמָנָה, while Ezra calls it בְּרִית. E16 also notes the pledge's breach (Neh 13). (g07's support.)
+
+**Decision and reason.** One concept. The text shows one idea under two words. In both books, a confession of the people's and the fathers' sin leads to the people binding themselves before God, by an act called "cutting" (כָּרַת, with בְּרִית in Ezra and אֲמָנָה in Nehemiah) and confirmed by oath, to do the law of God, beginning with the separation from foreign marriages. Neh 10:1 ties the pledge to the confession by its first words: "and because of all this". That Nehemiah names the pledge differently and records its later breach (Neh 13:23-29) are features of one idea, the people's pledge and its keeping, not a second idea. The confession itself, which U0515 also holds, relates to U0394 and U0100. Those pairs are in one-or-two.json and are decided by others, so nothing here prejudges them.
+
+**Change to the list.** Merge U0524 into U0515. Name: Confession and the binding covenant of obedience: the people's pledge under oath to walk in God's law («נִכְרָת־בְּרִית לֵאלֹהֵינוּ», Ezra 10:3; «כֹּרְתִים אֲמָנָה», Neh 10:1). Merged records: Ezra.concept.14 (g06.105); Neh.concept.18 (g07.E16). Books: Ezra, Nehemiah. Original terms add אֲמָנָה and «בְּאָלָה וּבִשְׁבוּעָה» (Neh 10:30). Includes add Neh 9:2; 10:1, 29-40; 13:23-29 (the breach). U0524's disputed relation beneath U0013 and its relation to U0013 through g01-025 are carried over. U0515's pairs with U0394 and U0100 are left to the members who decide them.
