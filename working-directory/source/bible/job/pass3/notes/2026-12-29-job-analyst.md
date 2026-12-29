@@ -329,3 +329,20 @@ Within the reference of facts no book is wholly earlier than Job. Relations note
 
 James 5:11 discloses the meaning of the account in later Scripture: the hearers "heard" of Job's endurance («ὑπομονή») and "saw the end of the Lord" («τὸ τέλος κυρίου»): that the Lord is very compassionate and merciful. James reads the outcome (42:10-17) as showing the Lord's purpose («τέλος») and His compassion. That reading is a disclosure of later Scripture, recorded apart from what the first hearers understood. It is the only place in the New Testament that names Job.
 
+
+## Steps 6-8 (record of work)
+
+Step 6: new synopses written for all 220 passages, 44 sections and the book (synopses.jsonl, 265 records), appended with the Pass 2 versions kept as previous_version. 42:6 is stated as disputed in every synopsis that reaches it (corr.7, H-Job-03). The one-sentence synopsis of the book in the light of the whole is left to the synthesis phase, which the instructions assign it to.
+
+Step 7: 10 corrections (corrections.jsonl) and 9 matters handed on (handed-on.jsonl, H-Job-01 to H-Job-09).
+
+Step 8: I reread these notes in full and the running log. The 18 candidates of the first reading are confirmed, merged or added to as follows; 20 concepts go to the council (concepts.jsonl).
+- Candidates 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 18 are kept (concepts 3, 1, 14, 7, 6, 10, 8, 17, 13, 15, 2, 11, 9, 5, 20, 16).
+- Candidate 12 (blessing and cursing God) is not kept as a concept of its own: the euphemistic «ברך» is an expression (Job.P3.expr.1, sense.1), and the giving, taking and restoring of blessing is concept 18.
+- Candidate 17 (God hides his face; God's silence) is joined to candidate 16 as one concept (concept 20), because the book sets the hiding and the seeing against each other in the same terms (13:24; 19:26-27; 23:8-9; 42:5).
+- Added from the later reading: suffering without cause (concept 4), speaking rightly of God (concept 12), the poor and the oppressed (concept 19).
+- Not kept: "repentance" as a concept of the book, because the sense of 42:6 is not settled (H-Job-03) and no other passage of Job names Job's repentance; "wisdom by search" (28:1-11) as distinct from concept 1 and 8, because the poem uses the search only to deny that wisdom is found by it.
+
+## Prayer at the close
+
+I prayed that the work done on Job be true to what God means by it, that its errors be found and corrected, and that the council and all who read it be led to fear God and to speak rightly of him.
