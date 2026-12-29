@@ -422,3 +422,9 @@ Each record carries the Pass 2 text as previous_version, so the log keeps every 
 At the heading passages the synopsis states only what the heading says. At passages taken up by later Scripture it states the first sense and then names the later text, keeping the two apart as the readings records do.
 
 Every sentence is meant to put its subject first. I checked the drafts for sentences that open with a fronted clause or phrase and rewrote 200 of them.
+
+## Step 7: corrections and handed-on
+
+Nine corrections (Ps.P3.C01-C09) are recorded in corrections.jsonl. They correct speaker, addressee and claim fields of the Pass 2 records at 2.7a, 72.1a, 82.1a, 89.20a, 90.1a, 95.7c, 110.1a, 110.4a and 127.1a. Each one gives the original wording on which it rests.
+
+Twenty-eight matters (Ps.P3.H01-H28) are handed on in handed-on.jsonl. The order-of-writing facts for Psalms were used as given and not signed (H02). The brief confines my writing to this folder, and the coordinator reports that a correction on signing is coming. The Deuteronomy handed-on file has no record on 32.43, so H27 names the Deuteronomy pass3 folder in general.
