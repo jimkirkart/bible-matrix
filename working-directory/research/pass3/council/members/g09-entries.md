@@ -3,9 +3,9 @@
 Member: g09. Books, in the order of writing: 1 Thessalonians, 2 Thessalonians, 2 Peter, 1 Corinthians, 2 Corinthians.
 Brief: `instructions/pass3/BRIEF-concept-council.md`. This is the first stage of the council's work only: the merge of this member's books' concept records into entries. The joint merge of all members' entries and the dispute register are not part of it.
 
-**Status: in progress.** Books merged so far: 1 Thessalonians. Entries that will also take records of books not yet merged show here only the records of the books merged so far, and their numbers will change when the remaining books are added.
+**Status: in progress.** Books merged so far: 1 Thessalonians, 2 Thessalonians. Entries that will also take records of books not yet merged show here only the records of the books merged so far, and their numbers will change when the remaining books are added.
 
-Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower). Entries admitted by the council: none. Records that describe no concept: none (see the section after the entries).
+Input records: 62. Entries: 50 (32 that belong to no broader concept, 18 narrower). Entries admitted by the council: none. Records that describe no concept: none (see the section after the entries).
 
 ## How to read this list
 
@@ -37,8 +37,8 @@ Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower
    - Excludes: The first coming of Jesus; his presence by the Spirit now; the coming of men (Paul, Timothy, Titus) spoken of with the same verbs and with παρουσία (1 Cor 16:17; 2 Cor 7:6-7); the 'parousia' of the lawless one (2 Thess 2:9), which the text sets against the Lord's as a counterfeit; any claim that the day has already come (2 Thess 2:2); the transfiguration, which 2 Peter makes a witness to the coming, not the coming (2 Pet 1:16-18).
 5. **Belongs to**: None in the records.
 6. **Contains**: 1.1 Found blameless and holy at the Lord's coming; 1.2 The resurrection of the dead, grounded in the resurrection of Jesus; 1.3 Gathered to the Lord, and with him for ever; 1.4 Sons of light and sons of the day; 1.5 Watchfulness and sobriety
-7. **Books**: 1 Thessalonians
-8. **Merged records**: 1Thess.P3.concept.01, 1Thess.P3.concept.02
+7. **Books**: 1 Thessalonians, 2 Thessalonians
+8. **Merged records**: 1Thess.P3.concept.01, 1Thess.P3.concept.02, 2Thess.P3.concept.03, 2Thess.P3.concept.05
 9. **Open disagreements**:
    - One concept or two, and which contains which. (a) The 1 Thessalonians analyst records the day of the Lord (1Thess.P3.concept.02) as the broader concept and the parousia (01) as its narrower form, 'its name for the Lord Jesus' coming', on 1 Thess 5:2 with 5:9 ('διὰ τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ'). (b) The 2 Thessalonians analyst records the revelation and parousia (2Thess.P3.concept.03) as the broader concept and the day of the Lord (05) as narrower, on 2 Thess 1:7-10 and 2:1-2, where the parousia and the gathering are the subject and the day is its time. (c) The 2 Peter analyst (2Pet.P3.concept.24) and the 1 Corinthians analyst (1Cor.P3.CON19) record one concept: 2 Pet 3:12 'τὴν παρουσίαν τῆς τοῦ θεοῦ ἡμέρας' names the coming of the day, and 1 Cor 1:7-8 sets 'τὴν ἀποκάλυψιν τοῦ κυρίου' and 'ἐν τῇ ἡμέρᾳ τοῦ κυρίου' side by side. This member writes one entry because all six records and their passages join the two names to one event; that is a merge, and the question whether the day of the Lord, which the letters take up from the prophets (Isa 13:6-9; Joel 2:1, 31; Amos 5:18-20; Zeph 1:14-18), is a broader concept than the coming of the Lord Jesus is kept open for the standing council.
    - Whether 2 Thess 2:2-3 (the day has not come; the apostasy comes first) and 1 Thess 5:2-4 (the day comes as a thief) state one expectation: the 2 Thessalonians analyst (05) holds that they do not contradict, because the thief comes on others and not on the readers (1 Thess 5:4). No record holds the contrary; recorded so that the concept study tests it.
@@ -95,8 +95,8 @@ Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower
    - Excludes: Present communion with Christ by faith; being at home with the Lord after death (2 Cor 5:8), which no record places at the coming; any gathering of the church for worship or of the nations.
 5. **Belongs to**: The coming of the Lord (both records: 1Thess.P3.concept.23 and 2Thess.P3.concept.04 belongs_to).
 6. **Contains**: None.
-7. **Books**: 1 Thessalonians
-8. **Merged records**: 1Thess.P3.concept.23
+7. **Books**: 1 Thessalonians, 2 Thessalonians
+8. **Merged records**: 1Thess.P3.concept.23, 2Thess.P3.concept.04
 9. **Open disagreements**: None.
 
 #### 1.4. Sons of light and sons of the day
@@ -149,9 +149,9 @@ Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower
    - Includes: Wrath to come (1 Thess 1:10) and already come on those who hinder the gospel (2:16); the Lord as avenger (4:6); sudden ruin on the unready (5:3); God repaying affliction to the afflicters and rest to the afflicted, vengeance on 'those who do not know God' and do not obey the gospel (2 Thess 1:5-9); the judgement of those who did not believe the truth (2:12); God's past judgements (angels, the ancient world, Sodom) as the pattern by which he keeps the unrighteous for the day of judgement and rescues the godly (2 Pet 2:3-9; 2:17; 3:7).
    - Excludes: Human anger and human vengeance, which the letters do not grant (1 Thess 5:15); the afflictions believers suffer (θλῖψις), which are not wrath (1 Thess 5:9); the church's judging of its own members; the judgement of the believers' works at the judgement seat, which is the separate entry 'Judgement by the Lord at his coming'; God's patience, which delays the judgement (2 Pet 3:9).
 5. **Belongs to**: None in the records.
-6. **Contains**: 2.1 The measure of sins filled before judgement
-7. **Books**: 1 Thessalonians
-8. **Merged records**: 1Thess.P3.concept.03
+6. **Contains**: 2.1 The measure of sins filled before judgement; 2.2 Eternal destruction away from the face of the Lord
+7. **Books**: 1 Thessalonians, 2 Thessalonians
+8. **Merged records**: 1Thess.P3.concept.03, 2Thess.P3.concept.01
 9. **Open disagreements**:
    - Merge across the three books. 2 Thess 1:8 'διδόντος ἐκδίκησιν τοῖς μὴ εἰδόσι θεόν' takes up 1 Thess 4:5-6 'τὰ ἔθνη τὰ μὴ εἰδότα τὸν θεόν ... ἔκδικος κύριος' and 'ὄλεθρος' (1 Thess 5:3 / 2 Thess 1:9), so the 1 and 2 Thessalonians records speak of one idea though one names it wrath and the other righteous judgement. 2 Pet 2:9 'οἶδεν κύριος εὐσεβεῖς ἐκ πειρασμοῦ ῥύεσθαι, ἀδίκους δὲ εἰς ἡμέραν κρίσεως ... τηρεῖν' has the same pair of rescue and judgement as 1 Thess 1:10 'τὸν ῥυόμενον ἡμᾶς ἐκ τῆς ὀργῆς'. The merge is this member's; it is kept for the joint merge.
    - Whether this entry and 'Judgement by the Lord at his coming: the judgement seat of Christ' are one concept. For one: 2 Cor 5:10 places 'all' before the judgement seat, and 2 Cor 11:15 gives the false apostles an end 'κατὰ τὰ ἔργα αὐτῶν'; 2 Thess 1:5 calls the believers' endurance evidence of the same 'righteous judgement'. For two: 1 Thess 5:9 'οὐκ ἔθετο ἡμᾶς ὁ θεὸς εἰς ὀργήν'; 1 Cor 11:32 'κρινόμενοι δὲ ὑπὸ κυρίου παιδευόμεθα, ἵνα μὴ σὺν τῷ κόσμῳ κατακριθῶμεν' sets the Lord's judging of his own apart from the condemnation of the world. Kept open.
@@ -171,6 +171,24 @@ Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower
 8. **Merged records**: 1Thess.P3.concept.27
 9. **Open disagreements**:
    - Stated once in the five books; the record stands as a concept because Gen 15:16 and Matt 23:32 state the same idea. Its other members come from books outside this member's set.
+
+#### 2.2. Eternal destruction away from the face of the Lord
+
+1. **Name**: Eternal destruction away from the face of the Lord
+2. **Description**: The end of those whom God judges: destruction that is eternal, away from the presence of the Lord and the glory of his strength.
+3. **Original terms**:
+   - ὄλεθρος αἰώνιος (olethros aiōnios, 'eternal destruction')
+   - ἀπὸ προσώπου τοῦ κυρίου καὶ ἀπὸ τῆς δόξης τῆς ἰσχύος αὐτοῦ (apo prosōpou tou kyriou kai apo tēs doxēs tēs ischyos autou, 'from the face of the Lord and from the glory of his strength')
+   - ὁ υἱὸς τῆς ἀπωλείας (ho huios tēs apōleias, 'the son of destruction'); οἱ ἀπολλύμενοι (hoi apollymenoi, 'those who are perishing')
+4. **Includes and excludes**:
+   - Includes: 2 Thess 1:9, in the words of Isaiah's refrain (Isa 2:10, 19, 21); 2 Thess 2:3, 2:8, 2:10.
+   - Excludes: The affliction of believers, which leads to rest.
+5. **Belongs to**: Wrath / righteous judgement (2Thess.P3.concept.02 belongs_to).
+6. **Contains**: None.
+7. **Books**: 2 Thessalonians
+8. **Merged records**: 2Thess.P3.concept.02
+9. **Open disagreements**:
+   - Whether ἀπό in 1:9 means 'away from' or 'from (proceeding from)' the face of the Lord is handed on (2Thess H-10); the name of the entry follows the record and does not decide it. 2 Pet 2:1, 3 and 3:7 ('ἀπώλεια') are in the 2 Peter record merged into the broader entry, not here.
 
 ### 3. Salvation: rescue from the coming wrath through the Lord Jesus
 
@@ -202,7 +220,7 @@ Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower
    - Includes: 1 Thess 1:3; 3:6; 5:8; the three named together in 1 Cor 13:13 ('νυνὶ δὲ μένει πίστις, ἐλπίς, ἀγάπη'), which the 1 Corinthians record of love cites.
    - Excludes: Any fourth member; each of the three taken alone, which is the narrower entry below it.
 5. **Belongs to**: None in the records.
-6. **Contains**: 4.1 Hope
+6. **Contains**: 4.1 Hope; 4.2 The faith of the believers, growing and at work; 4.3 Love (ἀγάπη)
 7. **Books**: 1 Thessalonians
 8. **Merged records**: 1Thess.P3.concept.05
 9. **Open disagreements**: None.
@@ -223,7 +241,44 @@ Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower
 8. **Merged records**: 1Thess.P3.concept.07
 9. **Open disagreements**: None.
 
-### 5. Love of one another (φιλαδελφία)
+#### 4.2. The faith of the believers, growing and at work
+
+1. **Name**: The faith of the believers, growing and at work
+2. **Description**: The believers' faith, which grows, endures in persecution and believes the apostles' testimony and the truth, whose work God fulfils in power.
+3. **Original terms**:
+   - πίστις (pistis, 'faith'); πιστεύειν (pisteuein, 'to believe')
+   - ἔργον πίστεως (ergon pisteōs, 'work of faith')
+   - ὑπεραυξάνει ἡ πίστις (hyperauxanei hē pistis, 'faith grows exceedingly')
+4. **Includes and excludes**:
+   - Includes: 2 Thess 1:3, 4, 10, 11; 2:13; 3:2, and its taking up of 1 Thess 1:3 'τοῦ ἔργου τῆς πίστεως'.
+   - Excludes: The faithfulness of the Lord (2 Thess 3:3), which the wording sets beside it as a different thing ('οὐ γὰρ πάντων ἡ πίστις. πιστὸς δέ ἐστιν ὁ κύριος').
+5. **Belongs to**: Faith, love and hope: the record names no broader concept; placed here by this member on 2 Thess 1:3-4, where faith and love are named together with endurance, as 1 Thess 1:3 names the three.
+6. **Contains**: None.
+7. **Books**: 2 Thessalonians
+8. **Merged records**: 2Thess.P3.concept.13
+9. **Open disagreements**: None.
+
+#### 4.3. Love (ἀγάπη)
+
+1. **Name**: Love (ἀγάπη)
+2. **Description**: Love that comes from God and is shown by his people toward him and toward one another, which builds up, does not seek its own, ranks above every gift and never fails.
+3. **Original terms**:
+   - ἀγάπη (agapē, 'love'); ἀγαπᾶν (agapan, 'to love')
+   - ἠγαπημένοι ὑπὸ κυρίου (ēgapēmenoi hypo kyriou, 'beloved by the Lord')
+   - ἡ ἀγάπη τοῦ θεοῦ (hē agapē tou theou, 'the love of God')
+   - ἡ ἀγάπη οἰκοδομεῖ (hē agapē oikodomei, 'love builds up')
+   - μείζων δὲ τούτων ἡ ἀγάπη (meizōn de toutōn hē agapē, 'the greatest of these is love')
+4. **Includes and excludes**:
+   - Includes: God's and the Lord's love for the believers as ground of choosing, comfort and hope (2 Thess 2:13, 16); the love into which the Lord directs their hearts (3:5); the love of each for one another (1:3); love toward God (1 Cor 8:3) and toward the Lord (16:22); love as the measure of knowledge, freedom and gifts (1 Cor 8:1; 12:31-14:1; 16:14); the refusal of 'the love of the truth' (2 Thess 2:10) as its opposite.
+   - Excludes: Desire or affection in general; ἀγαπητός as a form of address.
+5. **Belongs to**: Faith, love and hope: neither record names it; placed here by this member on 1 Cor 13:13 and 2 Thess 1:3, and because 1Thess.P3.concept.06, a narrower form of it, belongs to the triad.
+6. **Contains**: 4.3.1 Love of one another (φιλαδελφία)
+7. **Books**: 2 Thessalonians
+8. **Merged records**: 2Thess.P3.concept.14
+9. **Open disagreements**:
+   - Bounds. The 2 Thessalonians record includes God's love for his people (2 Thess 2:13, 16); the 1 Thessalonians record of the love of one another excludes God's love for them (1 Thess 1:4), recording it with election; the 1 Corinthians record speaks of love toward God and the brother and does not name God's love for his people. Whether God's love for his people and his people's love are one concept is kept open.
+
+##### 4.3.1. Love of one another (φιλαδελφία)
 
 1. **Name**: Love of one another (φιλαδελφία)
 2. **Description**: The love of believers for one another and for all, taught by God and increased by the Lord, shown toward the brothers.
@@ -240,7 +295,7 @@ Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower
 8. **Merged records**: 1Thess.P3.concept.06
 9. **Open disagreements**: None.
 
-### 6. Holiness (ἁγιασμός): God making his people holy
+### 5. Holiness (ἁγιασμός): God making his people holy
 
 1. **Name**: Holiness (ἁγιασμός): God making his people holy
 2. **Description**: God's setting his people apart to himself, which he wills, calls to and works by his Spirit in Christ, and which they are to keep by clean conduct and by removing evil from among them.
@@ -260,7 +315,7 @@ Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower
 9. **Open disagreements**:
    - 1Cor.P3.CON26 includes the church's removing of the evil person (1 Cor 5:9-13, with μὴ συναναμίγνυσθαι, 5:9, 11). 2 Thess 3:14 uses the same verb for keeping away from a disobedient brother (entry 'Withdrawal from a brother who walks in disorder'). Whether these are one practice is handed on by both analysts (2Thess H-08; 1Cor.P3.H04) and kept open here.
 
-### 7. The Holy Spirit given to God's people
+### 6. The Holy Spirit given to God's people
 
 1. **Name**: The Holy Spirit given to God's people
 2. **Description**: God gives his own Holy Spirit into his people, at work in the coming of the gospel, in joy and holiness, and in prophecy, which the church must not quench.
@@ -278,7 +333,7 @@ Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower
 9. **Open disagreements**:
    - The relation of this entry to 'The Lord is the Spirit' (2Cor.CO5, under 'The new covenant') is not recorded by any analyst; 2 Cor 3:3, 6 ('πνεύματι θεοῦ ζῶντος'; 'τὸ δὲ πνεῦμα ζῳοποιεῖ') speak of the same Spirit. Left for the joint merge.
 
-### 8. The word of the Lord: the gospel the apostles preach, received as God's word
+### 7. The word of the Lord: the gospel the apostles preach, received as God's word
 
 1. **Name**: The word of the Lord: the gospel the apostles preach, received as God's word
 2. **Description**: The gospel the apostles preach is truly God's word and not men's, which came in power and the Spirit, was received in affliction, works in those who believe, runs and is glorified.
@@ -291,13 +346,48 @@ Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower
    - Includes: 1 Thess 1:5-8; 2:2-13; 3:2; 4:15 ('ἐν λόγῳ κυρίου'); 2 Thess 1:8, 10; 2:14; 3:1, which takes up 1 Thess 1:8 'ἐξήχηται ὁ λόγος τοῦ κυρίου' (link 2Thess.3.1a>P3-L1).
    - Excludes: Human speech, flattery and pretext (1 Thess 2:3-6); a spirit, word or letter falsely claimed as the apostles' (2 Thess 2:2); the written letter as an object (referents).
 5. **Belongs to**: None in the records.
-6. **Contains**: None.
-7. **Books**: 1 Thessalonians
-8. **Merged records**: 1Thess.P3.concept.11
+6. **Contains**: 7.1 Obedience to the gospel and to the apostles' word
+7. **Books**: 1 Thessalonians, 2 Thessalonians
+8. **Merged records**: 1Thess.P3.concept.11, 2Thess.P3.concept.23
 9. **Open disagreements**:
    - The word of the cross (1Cor.P3.CON01), the gospel of 1 Cor 15:1-3 and of 2 Cor 4:3-4 are not merged here: the 1 Corinthians record makes the cross the content and God's wisdom, a narrower and distinct idea. Whether the joint merge should place it under this entry is left open.
 
-### 9. God's choosing and calling
+#### 7.1. Obedience to the gospel and to the apostles' word
+
+1. **Name**: Obedience to the gospel and to the apostles' word
+2. **Description**: The gospel and the apostles' word, given in the Lord's name, are to be obeyed, and those who do not obey the gospel are punished at the Lord's coming.
+3. **Original terms**:
+   - ὑπακούειν τῷ εὐαγγελίῳ (hypakouein tō euangeliō, 'to obey the gospel')
+   - παραγγέλλειν ἐν ὀνόματι τοῦ κυρίου (parangellein en onomati tou kyriou, 'to command in the name of the Lord')
+   - ὁ λόγος ἡμῶν διὰ τῆς ἐπιστολῆς (ho logos hēmōn dia tēs epistolēs, 'our word through the letter')
+4. **Includes and excludes**:
+   - Includes: 2 Thess 1:8; 3:4, 6, 12, 14; taking up 1 Thess 4:2 'παραγγελίας ἐδώκαμεν ὑμῖν διὰ τοῦ κυρίου Ἰησοῦ'.
+   - Excludes: Obedience to rulers or masters.
+5. **Belongs to**: The word of the Lord (by this member: 2 Thess 1:8 'τῷ εὐαγγελίῳ' and 3:14 'τῷ λόγῳ ἡμῶν' name what is obeyed); the record names no broader concept.
+6. **Contains**: 7.1.1 Tradition (παράδοσις) received and handed on
+7. **Books**: 2 Thessalonians
+8. **Merged records**: 2Thess.P3.concept.17
+9. **Open disagreements**: None.
+
+##### 7.1.1. Tradition (παράδοσις) received and handed on
+
+1. **Name**: Tradition (παράδοσις) received and handed on
+2. **Description**: What the apostles received from the Lord and handed on to the church, in person and by letter, which the church receives, holds and stands in, and by which a brother's walk is measured.
+3. **Original terms**:
+   - παράδοσις (paradosis, 'tradition, what is handed on')
+   - παραδίδωμι / παραλαμβάνω (paradidōmi / paralambanō, 'hand on / receive')
+   - κρατεῖτε / κατέχετε τὰς παραδόσεις (krateite / katechete tas paradoseis, 'hold the traditions')
+   - εἴτε διὰ λόγου εἴτε δι’ ἐπιστολῆς (eite dia logou eite di’ epistolēs, 'whether by word or by letter')
+4. **Includes and excludes**:
+   - Includes: 2 Thess 2:5, 15; 3:6, 14, 17; 1 Cor 11:2, 23; 15:1-3, where the Lord's supper and the gospel of Christ's death and resurrection are what was received and handed on.
+   - Excludes: Human traditions in general; teaching not 'from us' (2 Thess 2:2).
+5. **Belongs to**: Obedience to the apostles' word (2Thess.P3.concept.16 belongs_to 17).
+6. **Contains**: None.
+7. **Books**: 2 Thessalonians
+8. **Merged records**: 2Thess.P3.concept.16
+9. **Open disagreements**: None.
+
+### 8. God's choosing and calling
 
 1. **Name**: God's choosing and calling
 2. **Description**: God chooses his people in love and calls them through the gospel into fellowship with his Son, into holiness, into his kingdom and glory and to salvation, and they are to make that calling firm.
@@ -312,13 +402,13 @@ Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower
    - Includes: 1 Thess 1:4; 2:12; 4:7; 5:9, 24; 2 Thess 1:11; 2:13-14, which take up 1 Thess 1:4, 4:7, 5:9 and 2:12 (links 2Thess.2.13a>L1, P3-L1, P3-L2, L2); 2 Pet 1:3, 10; 1 Cor 1:1-2, 9, 24, 26-28; 7:15-24 ('ἕκαστος ἐν ᾧ ἐκλήθη ... μενέτω'); God's calling of Paul to be an apostle (1 Cor 1:1).
    - Excludes: Human decision as the ground of belonging; invitations among men (1 Cor 10:27).
 5. **Belongs to**: None in the records.
-6. **Contains**: 9.1 The faithfulness of God (πιστὸς ὁ θεός)
-7. **Books**: 1 Thessalonians
-8. **Merged records**: 1Thess.P3.concept.12
+6. **Contains**: 8.1 The faithfulness of God (πιστὸς ὁ θεός); 8.2 Counted worthy of the kingdom of God and of the calling
+7. **Books**: 1 Thessalonians, 2 Thessalonians
+8. **Merged records**: 1Thess.P3.concept.12, 2Thess.P3.concept.10
 9. **Open disagreements**:
    - Bounds. The 2 Thessalonians record excludes 'the call of the apostles to their office'; the 1 Corinthians record includes Paul called to be an apostle (1 Cor 1:1 'κλητὸς ἀπόστολος'); the 2 Peter record excludes 'the calling to an office'. Kept open.
 
-#### 9.1. The faithfulness of God (πιστὸς ὁ θεός)
+#### 8.1. The faithfulness of God (πιστὸς ὁ θεός)
 
 1. **Name**: The faithfulness of God (πιστὸς ὁ θεός)
 2. **Description**: God is faithful: he completes what he called his people to, keeps them in temptation, and makes his word and his promises sure in Christ.
@@ -338,7 +428,23 @@ Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower
    - The 2 Thessalonians record 'The faithfulness of the Lord, who establishes and guards' (2Thess.P3.concept.15) has the same form as 1 Thess 5:24 ('πιστὸς δέ ἐστιν ὁ κύριος, ὃς στηρίξει', 3:3; link 2Thess.3.3a>P3-L1). This member has merged it into 'Being established' because two of its three passages (2:17; 3:5) and its analyst's account speak of establishing and directing hearts. Whether it belongs here instead is kept open.
    - 2Cor.CO8 overlaps with 'God's promises' (2Pet.P3.concept.3), which this member keeps apart: 2 Pet 3:9 'οὐ βραδύνει κύριος τῆς ἐπαγγελίας' also joins the Lord's faithfulness to the promise. Kept open for the joint merge.
 
-### 10. Idols and the living and true God: turning from idolatry
+#### 8.2. Counted worthy of the kingdom of God and of the calling
+
+1. **Name**: Counted worthy of the kingdom of God and of the calling
+2. **Description**: God counts his people worthy of the kingdom for which they suffer and of the calling with which he called them, as an act of his that the apostles pray for.
+3. **Original terms**:
+   - καταξιωθῆναι τῆς βασιλείας τοῦ θεοῦ (kataxiōthēnai tēs basileias tou theou, 'to be counted worthy of the kingdom of God')
+   - ἀξιώσῃ τῆς κλήσεως (axiōsē tēs klēseōs, 'may count worthy of the calling')
+4. **Includes and excludes**:
+   - Includes: 2 Thess 1:5, 11, taking up 1 Thess 2:12 'ἀξίως τοῦ θεοῦ τοῦ καλοῦντος ὑμᾶς εἰς τὴν ἑαυτοῦ βασιλείαν καὶ δόξαν' (links 2Thess.1.5b>P3-L5, 2Thess.1.11a>P3-L2).
+   - Excludes: Worth earned by merit (God is the subject); the fitness of thanksgiving (1:3 'καθὼς ἄξιόν ἐστιν').
+5. **Belongs to**: God's choosing and calling (2Thess.P3.concept.09 belongs_to 10); the kingdom of God (by this member, on 2 Thess 1:5).
+6. **Contains**: None.
+7. **Books**: 2 Thessalonians
+8. **Merged records**: 2Thess.P3.concept.09
+9. **Open disagreements**: None.
+
+### 9. Idols and the living and true God: turning from idolatry
 
 1. **Name**: Idols and the living and true God: turning from idolatry
 2. **Description**: Idols are nothing and what is sacrificed to them goes to demons, so God's people, who turned from idols to serve the living and true God, may not share the table of demons and must flee idolatry.
@@ -359,7 +465,7 @@ Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower
 9. **Open disagreements**:
    - Merge. The 1 Thessalonians record is the Gentiles' turning from idols to God; the 1 Corinthians record is idolatry and the table of demons. This member merges them because 1 Cor 12:2 and 1 Thess 1:9 speak of the same former state, and 1 Cor 8:4-6 and 1 Thess 1:9 set idols against the one, living God. Whether the conversion is a narrower concept of its own is left to the joint merge.
 
-### 11. Affliction (θλῖψις) suffered for the word and the kingdom, and endurance
+### 10. Affliction (θλῖψις) suffered for the word and the kingdom, and endurance
 
 1. **Name**: Affliction (θλῖψις) suffered for the word and the kingdom, and endurance
 2. **Description**: Believers are appointed to affliction, which they suffer for the word and for the kingdom of God, receive with joy, endure in faith, and which the apostles foretold and share.
@@ -374,12 +480,12 @@ Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower
    - Excludes: Wrath, to which believers are not appointed (1 Thess 5:9); the affliction God repays to the afflicters (2 Thess 1:6).
 5. **Belongs to**: None in the records.
 6. **Contains**: None.
-7. **Books**: 1 Thessalonians
-8. **Merged records**: 1Thess.P3.concept.14
+7. **Books**: 1 Thessalonians, 2 Thessalonians
+8. **Merged records**: 1Thess.P3.concept.14, 2Thess.P3.concept.12
 9. **Open disagreements**:
    - The apostles' sufferings in 2 Corinthians (1:4-8; 4:8-12; 6:4-10; 11:23-29) are recorded under 'God's comfort in affliction' and 'Carrying the dying of Jesus'. Whether 'Carrying the dying of Jesus' is narrower than this entry is left to the joint merge.
 
-### 12. Imitation (μιμηταί): of the apostles as they imitate Christ
+### 11. Imitation (μιμηταί): of the apostles as they imitate Christ
 
 1. **Name**: Imitation (μιμηταί): of the apostles as they imitate Christ
 2. **Description**: Believers are to become imitators of the apostles, as the apostles are of the Lord, in receiving the word, in suffering and in their way of life, and so become a pattern for others.
@@ -397,7 +503,7 @@ Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower
 8. **Merged records**: 1Thess.P3.concept.15
 9. **Open disagreements**: None.
 
-### 13. Pleasing God, not men
+### 12. Pleasing God, not men
 
 1. **Name**: Pleasing God, not men
 2. **Description**: Living and speaking so as to please God rather than men, which is the apostles' aim and the conduct taught to the church.
@@ -413,7 +519,7 @@ Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower
 8. **Merged records**: 1Thess.P3.concept.16
 9. **Open disagreements**: None.
 
-### 14. Walking (περιπατεῖν) worthily of God
+### 13. Walking (περιπατεῖν) worthily of God
 
 1. **Name**: Walking (περιπατεῖν) worthily of God
 2. **Description**: The whole conduct of life measured by God who calls, pleasing to him and seemly before those outside.
@@ -424,12 +530,12 @@ Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower
    - Includes: 1 Thess 2:12; 4:1, 12.
    - Excludes: Physical walking.
 5. **Belongs to**: None in the record.
-6. **Contains**: 14.1 Walking in order: working with one's own hands and eating one's own bread
+6. **Contains**: 13.1 Walking in order: working with one's own hands and eating one's own bread
 7. **Books**: 1 Thessalonians
 8. **Merged records**: 1Thess.P3.concept.17
 9. **Open disagreements**: None.
 
-#### 14.1. Walking in order: working with one's own hands and eating one's own bread
+#### 13.1. Walking in order: working with one's own hands and eating one's own bread
 
 1. **Name**: Walking in order: working with one's own hands and eating one's own bread
 2. **Description**: Believers are to live quietly, mind their own affairs and work with their own hands so as to burden no one, after the apostles' example, and the disorderly who will not work are to be admonished.
@@ -443,12 +549,31 @@ Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower
    - Includes: 1 Thess 2:9; 4:11-12; 5:14; 2 Thess 3:6-13, which takes it up in the same words (links 2Thess.3.6b>L0, L1, L2; 2Thess.3.11b>L0); the rule 'εἴ τις οὐ θέλει ἐργάζεσθαι μηδὲ ἐσθιέτω'.
    - Excludes: Work as the ground of standing with God; inability to work (the rule is for one who 'οὐ θέλει'); the apostles' right to support, which they did not use (2 Thess 3:9; 1 Cor 9).
 5. **Belongs to**: Walking worthily (by this member, on 1 Thess 4:11-12 'ἐργάζεσθαι ... ἵνα περιπατῆτε εὐσχημόνως' and 2 Thess 3:6, 11 'ἀτάκτως περιπατοῦντας'); neither record names a broader concept.
-6. **Contains**: None.
-7. **Books**: 1 Thessalonians
-8. **Merged records**: 1Thess.P3.concept.34
+6. **Contains**: 13.1.1 Withdrawal from a brother who walks in disorder, and admonition of him as a brother
+7. **Books**: 1 Thessalonians, 2 Thessalonians
+8. **Merged records**: 1Thess.P3.concept.34, 2Thess.P3.concept.18
 9. **Open disagreements**: None.
 
-### 15. The will of God for his people
+##### 13.1.1. Withdrawal from a brother who walks in disorder, and admonition of him as a brother
+
+1. **Name**: Withdrawal from a brother who walks in disorder, and admonition of him as a brother
+2. **Description**: The church is to keep away from a brother who walks in disorder or does not obey the apostles' word, so that he is put to shame, and yet to admonish him as a brother and not count him an enemy.
+3. **Original terms**:
+   - στέλλεσθαι ἀπό (stellesthai apo, 'to keep away from')
+   - σημειοῦσθαι (sēmeiousthai, 'to take note of, mark')
+   - μὴ συναναμίγνυσθαι (mē synanamignysthai, 'not to associate with')
+   - νουθετεῖτε ὡς ἀδελφόν (noutheteite hōs adelphon, 'admonish as a brother')
+4. **Includes and excludes**:
+   - Includes: 2 Thess 3:6, 14-15.
+   - Excludes: Treatment of outsiders; expulsion as an enemy (3:15); God's judgement.
+5. **Belongs to**: Walking in order (2Thess.P3.concept.19 belongs_to 18).
+6. **Contains**: None.
+7. **Books**: 2 Thessalonians
+8. **Merged records**: 2Thess.P3.concept.19
+9. **Open disagreements**:
+   - Whether 1 Cor 5:9-13 (the same verb μὴ συναναμίγνυσθαι, within 'Holiness') and 2 Thess 3:6-15 speak of one practice: handed on by both analysts (2Thess H-08; 1Cor.P3.H04). For one: the same verb and the same author. For two: 1 Cor 5:13 'ἐξάρατε τὸν πονηρόν' removes, while 2 Thess 3:15 'μὴ ὡς ἐχθρὸν ἡγεῖσθε, ἀλλὰ νουθετεῖτε ὡς ἀδελφόν' keeps him a brother. Kept open.
+
+### 14. The will of God for his people
 
 1. **Name**: The will of God for his people
 2. **Description**: What God wills for his people, named in the same formula twice: their holiness, and their joy, prayer and thanksgiving in every circumstance.
@@ -463,7 +588,7 @@ Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower
 8. **Merged records**: 1Thess.P3.concept.18
 9. **Open disagreements**: None.
 
-### 16. Testing and approval (δοκιμάζω, δόκιμος)
+### 15. Testing and approval (δοκιμάζω, δόκιμος)
 
 1. **Name**: Testing and approval (δοκιμάζω, δόκιμος)
 2. **Description**: God tests and approves his servants by their hearts, and the genuineness of believers, of their love and obedience and of all things is put to the proof, the one approved being the one the Lord commends.
@@ -483,7 +608,7 @@ Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower
 9. **Open disagreements**:
    - Merge. Both records are built on one word group; this member merges them because the passages share one idea, proof of genuineness with God's approval as its end: 1 Thess 2:4 'δεδοκιμάσμεθα ὑπὸ τοῦ θεοῦ' and 2 Cor 10:18 'ἐκεῖνός ἐστιν δόκιμος ... ὃν ὁ κύριος συνίστησιν'. The same word does not by itself make one concept, and the joint merge should test the merge.
 
-### 17. Satan's work against God's work and people
+### 16. Satan's work against God's work and people
 
 1. **Name**: Satan's work against God's work and people
 2. **Description**: Satan, the tempter and adversary, hinders the apostles, tempts the afflicted, schemes against the church, blinds the minds of unbelievers and disguises himself and his servants, so that the apostles' labour comes to nothing.
@@ -507,7 +632,7 @@ Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower
 9. **Open disagreements**:
    - The working of Satan in the coming of the lawless one (2 Thess 2:9 'κατ’ ἐνέργειαν τοῦ Σατανᾶ') is in the entry 'Lawlessness'; no record joins the two, and the joint merge may consider it. Satan is also named in 1 Cor 5:5 and 7:5 without a record of this concept.
 
-### 18. Christ died for us, so that we live with and for him
+### 17. Christ died for us, so that we live with and for him
 
 1. **Name**: Christ died for us, so that we live with and for him
 2. **Description**: The Lord Jesus died for his people, so that whether they live or die they may live together with him, and the living live no longer for themselves but for him who died and was raised for them.
@@ -527,7 +652,7 @@ Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower
 9. **Open disagreements**:
    - Merge. 1 Thess 5:10 and 2 Cor 5:15 have the same form, Christ's death for us with a ἵνα clause of living to or with him. Christ's death 'for our sins' in 1 Cor 15:3 is in 'Tradition' and 'The resurrection', and Christ our Passover (1 Cor 5:7) and the reconciliation of 2 Cor 5:18-21 are separate entries; how far this entry reaches is left to the joint merge.
 
-### 19. Death as sleep
+### 18. Death as sleep
 
 1. **Name**: Death as sleep
 2. **Description**: The death of believers is spoken of as sleep, because they will rise and live with the Lord.
@@ -545,7 +670,7 @@ Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower
 9. **Open disagreements**:
    - The same use is in 1 Cor 7:39; 11:30; 15:6, 18, 20, 51 and 2 Pet 3:4 ('οἱ πατέρες ἐκοιμήθησαν'), but no record of those books compiled it, so the entry's Books field names 1 Thessalonians only. The record notes that it is also recorded as an expression; whether it is a concept or an expression is left to the joint merge.
 
-### 20. The killing of the prophets by their own people
+### 19. The killing of the prophets by their own people
 
 1. **Name**: The killing of the prophets by their own people
 2. **Description**: God's people killed the prophets God sent, and then the Lord Jesus, and drove out his messengers.
@@ -561,7 +686,7 @@ Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower
 9. **Open disagreements**:
    - Stated once in the five books; the record stands because other Scripture states it repeatedly. Who 'the Jews' of 2:14-16 are, and whether the passage is part of the letter, is handed on (1Thess.P3.handed.3).
 
-### 21. Taught by God (θεοδίδακτοι)
+### 20. Taught by God (θεοδίδακτοι)
 
 1. **Name**: Taught by God (θεοδίδακτοι)
 2. **Description**: God himself teaches his people directly, so that they need no human teacher for what he teaches, here the love of one another.
@@ -577,7 +702,7 @@ Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower
 9. **Open disagreements**:
    - Stated once in the five books. 1 Cor 2:13 'ἐν διδακτοῖς πνεύματος' speaks of words taught by the Spirit, which no record joins to this concept; left to the joint merge.
 
-### 22. Thanksgiving to God and unceasing prayer for one another
+### 21. Thanksgiving to God and unceasing prayer for one another
 
 1. **Name**: Thanksgiving to God and unceasing prayer for one another
 2. **Description**: Constant thanks to God and prayer, which the apostles owe and practise for the church and which the church is commanded as God's will, including prayer for the apostles and for the word's course.
@@ -593,11 +718,11 @@ Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower
    - Excludes: Thanksgiving to men; prayer as a single act.
 5. **Belongs to**: None in the records.
 6. **Contains**: None.
-7. **Books**: 1 Thessalonians
-8. **Merged records**: 1Thess.P3.concept.30
+7. **Books**: 1 Thessalonians, 2 Thessalonians
+8. **Merged records**: 1Thess.P3.concept.30, 2Thess.P3.concept.22
 9. **Open disagreements**: None.
 
-### 23. Joy
+### 22. Joy
 
 1. **Name**: Joy
 2. **Description**: Joy given by the Holy Spirit in affliction, the apostles' joy in the church before God and at the coming, and joy commanded always.
@@ -614,7 +739,7 @@ Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower
 9. **Open disagreements**:
    - Joy in affliction recurs in 2 Cor 6:10; 7:4; 8:2 within other records; no 2 Corinthians record compiled it.
 
-### 24. Peace from the God and Lord of peace, and false peace
+### 23. Peace from the God and Lord of peace, and false peace
 
 1. **Name**: Peace from the God and Lord of peace, and false peace
 2. **Description**: Peace is the gift and work of God the Father and of the Lord Jesus, given always and in every way, kept within the church, and set against the false cry of peace of those on whom destruction comes.
@@ -629,12 +754,12 @@ Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower
    - Excludes: Political peace and the absence of persecution, which the letters do not promise.
 5. **Belongs to**: None in the records.
 6. **Contains**: None.
-7. **Books**: 1 Thessalonians
-8. **Merged records**: 1Thess.P3.concept.32
+7. **Books**: 1 Thessalonians, 2 Thessalonians
+8. **Merged records**: 1Thess.P3.concept.32, 2Thess.P3.concept.20
 9. **Open disagreements**:
    - Bounds. The 1 Thessalonians record includes the false peace of 5:3; the 2 Thessalonians record names only peace given by the Lord. Whether 'Εἰρήνη καὶ ἀσφάλεια' (5:3) belongs to this concept or only stands as its opposite is kept open; its sense as a political slogan is handed on (1Thess.P3.handed.12).
 
-### 25. The kingdom (βασιλεία) of God and of Christ
+### 24. The kingdom (βασιλεία) of God and of Christ
 
 1. **Name**: The kingdom (βασιλεία) of God and of Christ
 2. **Description**: The reign of God, into which God calls his people and for which they suffer, which the unrighteous and flesh and blood do not inherit, which is the eternal kingdom of the Lord Jesus Christ and which Christ hands over to the Father at the end.
@@ -649,14 +774,14 @@ Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower
    - Includes: 1 Thess 2:12; 2 Pet 1:11; 1 Cor 4:20; 6:9-10; 15:24, 50; the believers counted worthy of it (2 Thess 1:5, named below).
    - Excludes: The glory the apostles do not seek from men and the glory the church is to them (1 Thess 2:6, 20), which the 1 Thessalonians record includes but which is glory in another sense; the Corinthians' imagined reigning now (1 Cor 4:8), included only as the false form of the idea; a present earthly realm.
 5. **Belongs to**: None in the records.
-6. **Contains**: None.
+6. **Contains**: 8.2 Counted worthy of the kingdom of God and of the calling (written in full under 8; named here by reference) 'Counted worthy of the kingdom of God and of the calling' is written in full under 'God's choosing and calling'.
 7. **Books**: 1 Thessalonians
 8. **Merged records**: 1Thess.P3.concept.33
 9. **Open disagreements**:
    - Merge. The 2 Peter record names the kingdom of Christ, the 1 Thessalonians record the kingdom of God; 1 Cor 15:24 joins them (Christ reigns and hands the kingdom to the Father). This member merges them as one kingdom; whether the kingdom of Christ is a narrower concept is left to the joint merge.
    - Stated once in 1 Thessalonians and once in 2 Peter; both records stand because other Scripture takes the idea up (2 Thess 1:5; 2:14; 1 Pet 5:10; Dan 7:14, 27).
 
-### 26. Labour not in vain
+### 25. Labour not in vain
 
 1. **Name**: Labour not in vain
 2. **Description**: The apostles' toil for the church, which they fear the tempter may empty and which proves not to be empty.
@@ -673,7 +798,7 @@ Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower
 9. **Open disagreements**:
    - 1 Cor 15:10, 14, 58 and 2 Cor 6:1 use κενός of grace, preaching, faith and labour; the 1 Corinthians record of the resurrection names 'the κενός frame' but no record of those books compiled this concept.
 
-### 27. Being established (στηρίζω): made firm, and the unstable
+### 26. Being established (στηρίζω): made firm, and the unstable
 
 1. **Name**: Being established (στηρίζω): made firm, and the unstable
 2. **Description**: Believers are made firm in faith and in the truth by the apostles' ministry and by the faithful Lord, who establishes and guards them, so that they stand and are not shaken or carried away, while the unstable are baited and fall.
@@ -690,13 +815,13 @@ Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower
    - Excludes: Firmness of human resolve alone; bodily or social security; the readers' own standing as an act apart from the Lord's establishing (the 2 Thessalonians record excludes 2:15 'στήκετε' as their response).
 5. **Belongs to**: None in the records.
 6. **Contains**: None.
-7. **Books**: 1 Thessalonians
-8. **Merged records**: 1Thess.P3.concept.36
+7. **Books**: 1 Thessalonians, 2 Thessalonians
+8. **Merged records**: 1Thess.P3.concept.36, 2Thess.P3.concept.15
 9. **Open disagreements**:
    - Placement of 2Thess.P3.concept.15. Its name begins 'The faithfulness of the Lord'; this member has merged it here and not into 'The faithfulness of God', for the reason given there. Kept open.
    - Merge across authors: 2 Peter (στηρίζω, βέβαιος, ἀστήρικτος) with 1 and 2 Thessalonians. 1 Cor 1:8 and 2 Cor 1:21 ('βεβαιώσει'; 'ὁ βεβαιῶν') are in no record of this concept.
 
-### 28. Not repaying evil for evil
+### 27. Not repaying evil for evil
 
 1. **Name**: Not repaying evil for evil
 2. **Description**: Believers do not retaliate but pursue what is good toward one another and toward all.
@@ -713,7 +838,7 @@ Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower
 9. **Open disagreements**:
    - Stated once in the five books. 1 Cor 4:12-13 ('λοιδορούμενοι εὐλογοῦμεν') and 1 Cor 6:7 are in no record of this concept.
 
-### 29. The church as brothers, a family of God
+### 28. The church as brothers, a family of God
 
 1. **Name**: The church as brothers, a family of God
 2. **Description**: The believers are brothers beloved by God, an assembly in God the Father, with the apostles as nurse, father and bereaved kin.
@@ -732,6 +857,102 @@ Input records: 39. Entries: 38 (29 that belong to no broader concept, 9 narrower
 8. **Merged records**: 1Thess.P3.concept.39
 9. **Open disagreements**:
    - 1 Cor 4:14-15 ('ἐγὼ ὑμᾶς ἐγέννησα'), 2 Cor 6:13, 18 and 12:14 use the same images, and 2 Cor 6:18 names God's sons and daughters (within 'The temple of God'); no record of those books compiled this concept.
+
+### 29. Lawlessness (ἀνομία): its mystery and the man of lawlessness
+
+1. **Name**: Lawlessness (ἀνομία): its mystery and the man of lawlessness
+2. **Description**: Lawlessness is already at work in hidden form and will be embodied in one man, revealed in his own time, who comes by the working of Satan, opposes and exalts himself above every god, and whom the Lord Jesus destroys at his coming.
+3. **Original terms**:
+   - ἀνομία (anomia, 'lawlessness')
+   - ὁ ἄνθρωπος τῆς ἀνομίας (ho anthrōpos tēs anomias, 'the man of lawlessness')
+   - τὸ μυστήριον τῆς ἀνομίας (to mystērion tēs anomias, 'the mystery of lawlessness')
+   - ὁ ἄνομος (ho anomos, 'the lawless one')
+   - ἡ ἀποστασία (hē apostasia, 'the apostasy')
+   - τὸ κατέχον, ὁ κατέχων (to katechon, ho katechōn, 'what restrains, he who restrains')
+4. **Includes and excludes**:
+   - Includes: 2 Thess 2:3-9, with Isa 11:4 (link 2Thess.2.5b>L1).
+   - Excludes: The disorderly walk of 2 Thess 3:6-11 (a different word and fault); any identification of the figure, the restrainer or the temple (handed on, 2Thess H-04).
+5. **Belongs to**: None in the record.
+6. **Contains**: 29.1 Exalting oneself above every god and declaring oneself God
+7. **Books**: 2 Thessalonians
+8. **Merged records**: 2Thess.P3.concept.06
+9. **Open disagreements**:
+   - Whether later Scripture takes it up (1 John 2:18, 22; 4:3; Rev 13; 19:20) is handed on (2Thess H-07). 2 Cor 6:14 'ἀνομία' is in no record of this concept.
+
+#### 29.1. Exalting oneself above every god and declaring oneself God
+
+1. **Name**: Exalting oneself above every god and declaring oneself God
+2. **Description**: A man sets himself against God, exalts himself above everything called god and takes his seat in God's dwelling, declaring himself God.
+3. **Original terms**:
+   - ὑπεραιρόμενος ἐπὶ πάντα λεγόμενον θεόν (hyperairomenos epi panta legomenon theon, 'exalting himself above every so-called god')
+   - ἀποδεικνύντα ἑαυτὸν ὅτι ἔστιν θεός (apodeiknynta heauton hoti estin theos, 'showing himself that he is God')
+4. **Includes and excludes**:
+   - Includes: 2 Thess 2:4, taken up from Dan 11:36 and Ezek 28:2, 9 (links 2Thess.2.1b>L0, P3-L1).
+   - Excludes: Lawful honour given to rulers; the identity of 'the temple of God' (2Thess H-04).
+5. **Belongs to**: Lawlessness (2Thess.P3.concept.07 belongs_to 06).
+6. **Contains**: None.
+7. **Books**: 2 Thessalonians
+8. **Merged records**: 2Thess.P3.concept.07
+9. **Open disagreements**:
+   - Stated once in the five books; the record stands on Dan 11:36 and Ezek 28:2. The 'ὑπεραίρωμαι' of 2 Cor 12:7 (Paul kept from exalting himself) is a different use and in no record of this concept.
+
+### 30. Truth and the lie: deception, and the delusion God sends on those who refuse the truth
+
+1. **Name**: Truth and the lie: deception, and the delusion God sends on those who refuse the truth
+2. **Description**: Those who refuse the love of the truth are deceived by the signs of falsehood, and God sends them a working of delusion so that they believe the lie and are judged, while those he chose believe the truth.
+3. **Original terms**:
+   - ἀλήθεια (alētheia, 'truth')
+   - ψεῦδος (pseudos, 'lie')
+   - ἐξαπατᾶν, ἀπάτη (exapatan, apatē, 'to deceive, deceit')
+   - πλάνη (planē, 'delusion, error')
+   - ἐνέργεια πλάνης (energeia planēs, 'a working of delusion')
+   - ἡ ἀγάπη τῆς ἀληθείας (hē agapē tēs alētheias, 'the love of the truth')
+4. **Includes and excludes**:
+   - Includes: 2 Thess 2:3, 9-13.
+   - Excludes: Error from ignorance without refusal of the truth; the source of the miracles, which the text gives as 'the working of Satan' without further account.
+5. **Belongs to**: None in the record. Connected to the righteous judgement by 2:12 'ἵνα κριθῶσιν'.
+6. **Contains**: None.
+7. **Books**: 2 Thessalonians
+8. **Merged records**: 2Thess.P3.concept.08
+9. **Open disagreements**:
+   - The serpent's deception of Eve (2 Cor 11:3, 'ἐξηπάτησεν') and the false teachers' deceit and error (2 Pet 2:13, 18; 3:17) use the same words for deception and are in the entries 'Satan's work' and 'False teachers'. Whether deception is a broader concept that joins them is left to the joint merge.
+
+### 31. The Lord glorified in his saints, and they in him
+
+1. **Name**: The Lord glorified in his saints, and they in him
+2. **Description**: At his coming the Lord Jesus is glorified in his saints and marvelled at in all who believed, his name is glorified in them and they in him, and they are called to obtain his glory.
+3. **Original terms**:
+   - ἐνδοξασθῆναι ἐν τοῖς ἁγίοις αὐτοῦ (endoxasthēnai en tois hagiois autou, 'to be glorified in his saints')
+   - θαυμασθῆναι (thaumasthēnai, 'to be marvelled at')
+   - ὅπως ἐνδοξασθῇ τὸ ὄνομα τοῦ κυρίου ... ἐν ὑμῖν, καὶ ὑμεῖς ἐν αὐτῷ (hopōs endoxasthē to onoma tou kyriou ... en hymin, kai hymeis en autō, 'that the name of the Lord be glorified in you, and you in him')
+   - περιποίησις δόξης (peripoiēsis doxēs, 'obtaining of glory')
+4. **Includes and excludes**:
+   - Includes: 2 Thess 1:9-12; 2:14; 3:1, with Ps 88:8 and 67:36 LXX and Isa 66:5 (links).
+   - Excludes: Any glory of the lawless one; human boasting.
+5. **Belongs to**: None in the record.
+6. **Contains**: None.
+7. **Books**: 2 Thessalonians
+8. **Merged records**: 2Thess.P3.concept.11
+9. **Open disagreements**:
+   - Whether this entry and 'The glory of the Lord beheld with unveiled face' (2Cor.CO6) are one concept, the believers' share in the Lord's glory, is left to the joint merge. For one: 2 Thess 1:12 'καὶ ὑμεῖς ἐν αὐτῷ' and 2 Cor 3:18 'μεταμορφούμεθα ἀπὸ δόξης εἰς δόξαν'. For two: the 2 Thessalonians record places the glory at the coming; the 2 Corinthians record places it in the present and excludes the future glory of 4:17. Who 'his holy ones' are (1:10) is handed on (2Thess H-11).
+
+### 32. The grace (χάρις) of God and of the Lord Jesus Christ
+
+1. **Name**: The grace (χάρις) of God and of the Lord Jesus Christ
+2. **Description**: God's free gift in Christ, from God the Father and the Lord Jesus Christ, by which comfort and hope are given, which makes Paul what he is and works in his labour, and which opens and closes the letters.
+3. **Original terms**:
+   - χάρις (charis, 'grace')
+   - κατὰ τὴν χάριν τοῦ θεοῦ τὴν δοθεῖσάν μοι (kata tēn charin tou theou tēn dotheisan moi, 'according to the grace of God given to me')
+   - χάριτι δὲ θεοῦ εἰμι ὅ εἰμι (chariti de theou eimi ho eimi, 'by the grace of God I am what I am')
+4. **Includes and excludes**:
+   - Includes: 2 Thess 1:2, 12; 2:16; 3:18; 1 Cor 1:3-4; 3:10; 15:10; 16:23.
+   - Excludes: Thanks (χάρις as gratitude: 1 Cor 10:30; 15:57; 2 Cor 2:14; 8:16; 9:15); grace as human favour.
+5. **Belongs to**: None in the records.
+6. **Contains**: None.
+7. **Books**: 2 Thessalonians
+8. **Merged records**: 2Thess.P3.concept.21
+9. **Open disagreements**:
+   - Grace is in the 1 Thessalonians greeting and close (1:1; 5:28) and in 2 Pet 1:2; 3:18, without a record of those books; 2 Thessalonians takes up 1 Thess 5:28 (links 2Thess.1.1a>L0, 2Thess.3.17a>L2).
 ## Input records that describe no concept
 
 None. Every input record, read against the text, describes a concept or a part of one, and each is merged into an entry.
@@ -740,4 +961,4 @@ One record is merged without an entry of its own: 2Pet.P3.concept.4 ("sharing in
 
 ## Accounting
 
-One line per input record, with its book, its identifier and the entry it is merged into, is in `members/g09-accounting.jsonl`. A script checked that each of the 39 input records appears there once and that no entry merges a record that is not an input.
+One line per input record, with its book, its identifier and the entry it is merged into, is in `members/g09-accounting.jsonl`. A script checked that each of the 62 input records appears there once and that no entry merges a record that is not an input.
