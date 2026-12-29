@@ -281,3 +281,28 @@ Later Scripture that I know takes up Zechariah:
 ## Sources: a correction to steps 3 and 5
 
 - When I reread the brief, I found that I had stated some things from memory without a source in the library. I have now looked each one up in the library index. The tiqqun sopherim at 2:12 is now cited from Bullinger, Figures of Speech (1898), in the local copy. For the rest the library has nothing. Each of those places now says "citation needed" and names the source that would settle it: Parker and Dubberstein for the Julian dates; the Assyrian annals for Hadrach; the BHS apparatus for «אֵלָיו» at 12:10; the Peshitta for 11:13. I dropped the claim about the Syriac at 3:2. In its place I cite the Rahlfs Greek, which I read.
+
+## Step 8: concepts, and the notes reread
+
+- concepts.jsonl (31). For each concept I give its name in the text's terms where it has them, what it includes and excludes, every passage in the book where it appears, how the author takes it up, its connections, and the other Scripture that takes it up or that it takes up. Six concepts are stated only once in the book. For these I give the places elsewhere: the accuser rebuked; the king who comes; the pierced one; the blood of the covenant; living waters; and the Branch, which is stated twice.
+- **Notes reread.** I reread my notes from step 1 against the records. One link from them had been missed and is now added: 6:13 → 2 Sam 7:13.
+- **Ideas from my first reading that I dropped, with the reason:**
+  - 2:10 «אַרְבַּע רוּחוֹת» and Ezek 37:9; Jer 49:36. The four winds are a common figure, and the specific use is within the book (6:5).
+  - 3:8 and Isa 4:2 «צֶמַח יְהוָה». The title in Zechariah is Jeremiah's Davidic Branch, not Isaiah's growth of YHWH.
+  - 6:5 and Job 1:6 «לְהִתְיַצֵּב עַל־יְהוָה». This is a court idiom. The scene is already linked at 3:2.
+  - 7:11-13 and Jer 7:13, 24-27; 11:10; 17:23. The idioms of refusal are common in Jeremiah, and no single place is marked. They are recorded as expressions.
+  - 7:14 and Deut 28:64. Only the thought of scattering is shared; the words differ.
+  - 8:8 and Jer 31:33; Ezek 36:28. The covenant formula is common. The link is made at 8:6-8 → Jer 32:27-38, where the whole sequence agrees.
+  - 8:12 and Lev 26:4. Only the thought of produce is shared; Haggai's words are the nearer.
+  - 9:12 «מִשְׁנֶה» and Isa 61:7. One word only.
+  - 10:12 and Mic 4:5. Kept as an observation in the running log (step 2).
+  - 12:11 and 2 Kgs 23:29. Kings records no mourning. The relation is handed on with 2 Chr 35 (H-Zech-03).
+  - 14:7 and Isa 60:19-20. Only the thought of light is shared, and the word «אוֹר» is common.
+  - 14:9 and Obad 21. Only the thought of YHWH's kingdom is shared; it is recorded in concepts.
+  - 14:13 and Deut 7:23 «מְהוּמָה». The motif is common to several narratives.
+  - Concepts I did not make from my first list: the anointed pair (the text does not say they are anointed; word-senses.jsonl, Zech.P3.sense.7); renewed covenant (not the text's term).
+- From the earlier notes (Pass 2) I took up only what my own reading confirmed. Where I disagreed, the disagreement is in the running log.
+
+## Prayer at the close
+
+I gave thanks to the Lord for His word and asked Him to forgive what I have read wrongly, to keep what is true in this work and correct what is not, and to use it for the hallowing of His name, in the name of Jesus.

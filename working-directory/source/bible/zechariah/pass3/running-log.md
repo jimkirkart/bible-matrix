@@ -24,3 +24,7 @@ I wrote my own notes first (`notes/2026-12-29-zechariah-analyst.md`). I then rea
 13. **Inbound queue answered.** Psalms (Ps 72:8): the link holds, typed as an unmarked quotation. Micah (Mic 4:3 at 8:22): it holds. Micah (Mic 4:4 at 3:10): not added and kept as an observation, because the vine and fig tree is a conventional expression (1 Kgs 5:5; 2 Kgs 18:31). Joel (Joel 2:20 at 14:8): added. Joel (Joel 4:17 at 8:3): not added and kept as an observation, because the words are common to the theme. The Ezra analyst records that Zech.4.8a>L1 is to be removed here, but no entry reached this queue. I removed it on my own reading.
 14. **Direction across overlapping ranges.** For Haggai, which overlaps Zechariah, I judged the direction by the dates in the two books: Hag 2:18 is dated in Darius' second year, and Zech 8 falls under the date of Zech 7:1 in the fourth year. Lam 2:17 and the Jeremiah links I judged from content or from Jeremiah's own dates. Ps 66:10, Ps 47:8 and 2 Chr 35:22 I left as observations with the direction open, and handed them on.
 15. **Queued on Revelation.** Rev 11:4 → Zech 4:14 (standing before the Lord of all the earth).
+
+## 2026-12-29 · from the Pass 3 analyst of Zechariah (zechariah-analyst), step 8
+
+16. **One link added on rereading.** Zech 6:13 «וְהוּא יִבְנֶה אֶת־הֵיכַל יְהוָה ... עַל־כִּסְאוֹ» takes up 2 Sam 7:13 «הוּא יִבְנֶה־בַּיִת לִשְׁמִי וְכֹנַנְתִּי אֶת־כִּסֵּא מַמְלַכְתּוֹ». There are now 8 added links.
