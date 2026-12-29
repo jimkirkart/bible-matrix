@@ -442,3 +442,28 @@ Ten more proposals were queued after I first evaluated the queue: six from Hosea
   - Joel 4.16 and 4.2 at 25.30-31, possible, beside the Amos 1.2 link that holds.
 
 The final count for step 4 is 112 links that hold, 144 completed, 23 corrected, 39 removed, 48 added and 9 observations.
+
+## Step 5. Word senses
+
+`word-senses.jsonl` has 16 records:
+
+- פתה (20.7, 10)
+- שׁוּב
+- שֶׁקֶר
+- מַשָּׂא (23.33-40)
+- שְׁבוּת
+- עֲרִירִי (22.30)
+- נֶפֶשׁ לְשָׁלָל
+- צֶמַח
+- דְּרוֹר
+- בָּעַל with בְּ (3.14; 31.32)
+- פְּרָת (13.4-7)
+- חֶסֶד
+- יָדַע אֶת־יְהוָה
+- בָּטַח
+- מְשׁוּבָה
+- גְּאֻלָּה / גֹּאֵל
+
+For the rare words and the disputed ones I read the Rahlfs Greek (CCAT). That gives ἠπάτησας (20.7), ὑμεῖς ἐστε τὸ λῆμμα (23.33), ἐκκήρυκτον (22.30), ἀνατολή (23.5), ἄφεσις (34.8), ἀποστρέψω τὴν ἀποικίαν (30.3), ἠμέλησα (31.32), κατακυριεύσω (3.14), εἰς εὕρεμα (38.2) and τὸν Εὐφράτην (13.4). The Greek lacks the restoration of fortunes in 29.14. For the use of שׁוּב in the return from exile, I read Baruch 2.30-35 in the Greek, on the Apocrypha branch (read only, through `git show`).
+
+On פְּרָת the text does not decide between the Euphrates and Parah near Anathoth, so both are recorded. On בָּעַלְתִּי the Hebrew and the Greek are recorded side by side, and neither is harmonized to the other.
