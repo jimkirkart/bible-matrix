@@ -1211,3 +1211,68 @@ The other matters of Ezra are gathered into R02-001 (Ezra.ho.2), R02-090 (Ezra.h
 - **Books and records.** Ezra Ezra.ho.12 (readings; links).
 - **Positions.** readings.jsonl (step 3) names the added links Ezra.L.new.1-10; links.jsonl gives the same links the identifiers Ezra.L.a1-a10, in the same order, and each added record says which "new" name it carries. Recorded so that a reader can map one to the other (Ezra.ho.12).
 - **What would settle it.** Nothing; the record asks no decision. It is entered because every handed-on matter is gathered into the register.
+
+## Nehemiah
+
+The other matters of Nehemiah are gathered into R02-001 (Neh.ho.3), R02-005 (Neh.ho.2) and R02-090 (Neh.ho.1).
+
+### R02-144. The speaker of the prayer of Nehemiah 9:6-37
+
+- **Books and records.** Nehemiah Neh.ho.4 (running log entry on 9:6; pass1 speakers). Rule: R02-009.
+- **Positions.** In the Masoretic Text the prayer follows the Levites' call (9:5) with no new speaker, so the Levites speak; the Greek of 2 Esdras 19:6 begins «καὶ εἶπεν Εσδρας», making Ezra the speaker. The Hebrew is read and the variant recorded (Neh.ho.4).
+- **What would settle it.** The textual judgement of the council; it does not change the content of the prayer.
+
+### R02-145. Nehemiah 9:17: «בְּמִרְיָם» against the Greek «ἐν Αἰγύπτῳ», and «אֱלוֹהַּ סְלִיחוֹת» against «θεὸς ἐλεήμων»
+
+- **Books and records.** Nehemiah Neh.ho.5 (Neh.ws.18; Neh.L.new.4; Num 14:4). Rule: R02-009.
+- **Positions.** The Hebrew is read. The Greek "in Egypt" agrees with Num 14:4 («נִתְּנָה רֹאשׁ וְנָשׁוּבָה מִצְרָיְמָה») and may reflect בְּמִצְרַיִם; the Hebrew "in their rebellion" fits the context of 9:16-17. Undecided which is earlier (Neh.ho.5).
+- **What would settle it.** The textual judgement of the council.
+
+### R02-146. The sense of «מְפֹרָשׁ» (Nehemiah 8:8)
+
+- **Books and records.** Nehemiah Neh.ho.6 (Neh.ws.1; Neh.exp.31).
+- **Positions.** Undecided between "distinctly" and "with translation or explanation" (Neh.ho.6).
+- **What would settle it.** The word studies; the Aramaic use of Ezra 4:18, and the practice of reading with translation in later Jewish sources (citation needed: not in the library).
+
+### R02-147. The genitive of «חֶדְוַת יְהוָה» (Nehemiah 8:10)
+
+- **Books and records.** Nehemiah Neh.ho.7 (Neh.ws.3; Neh.exp.34).
+- **Positions.** Read as joy given by YHWH (12:43, "God made them rejoice"); YHWH's own joy in his people is possible. The Greek lacks the phrase (Neh.ho.7).
+- **What would settle it.** The concept council, for the concept "joy".
+
+### R02-148. The sense of «וּבְכָל־זֹאת» (Nehemiah 10:1)
+
+- **Books and records.** Nehemiah Neh.ho.8 (Neh.ws.5).
+- **Positions.** Undecided between "because of all this" and "in spite of all this" (Neh.ho.8).
+- **What would settle it.** The word studies.
+
+### R02-149. Whose "lords" the nobles of Tekoa refused to serve (Nehemiah 3:5)
+
+- **Books and records.** Nehemiah Neh.ho.9 (Neh.ws.8; Neh.exp.10).
+- **Positions.** Undecided between God (a plural of majesty) and the human overseers (Neh.ho.9).
+- **What would settle it.** The word studies.
+
+### R02-150. «אִישׁ שִׁלְחוֹ הַמָּיִם» (Nehemiah 4:17)
+
+- **Books and records.** Nehemiah Neh.ho.10 (Neh.exp.57; Neh.ws.9).
+- **Positions.** Obscure; the Greek lacks it; no sense is adopted; the Vulgate was not read (Neh.ho.10).
+- **What would settle it.** The textual judgement of the council.
+
+### R02-151. Persons of uncertain identity in Nehemiah
+
+- **Books and records.** Nehemiah Neh.ho.11 (Neh.ref.9, ref.26, ref.27).
+- **The matter.** The king whose command governed the singers (11:23); Darius the Persian (12:22); Jonathan (12:11) and Johanan (12:22-23) in the high-priestly line; whether Eliashib the priest over the chambers (13:4) is Eliashib the high priest (3:1; 13:28).
+- **Positions.** The text does not decide; recorded as undecided referents (Neh.ho.11).
+- **What would settle it.** The referent studies.
+
+### R02-152. The source of John 6:31, "bread from heaven he gave them to eat"
+
+- **Books and records.** Nehemiah Neh.ho.12 (Neh.rd.2; John John.6.30a>L3).
+- **Positions.** The citation is of mixed form, as the John analyst also judges: Neh 9:15 («לֶחֶם מִשָּׁמַיִם נָתַתָּה לָהֶם») and Ps 78:24 («וּדְגַן־שָׁמַיִם נָתַן לָמוֹ») are both near, and Exod 16:4, 15 stand behind both (Neh.ho.12).
+- **What would settle it.** The link-family analysts.
+
+### R02-153. 2 Maccabees 1:18-36 (Nehemiah and the fire of the altar)
+
+- **Books and records.** Nehemiah Neh.ho.13 (running log).
+- **Positions.** Outside Scripture; consulted as a writing of a later period only, and not used for meaning (Neh.ho.13).
+- **What would settle it.** Nothing is required in this pass. Entered because every handed-on matter is gathered into the register.
