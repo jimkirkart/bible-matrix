@@ -1043,3 +1043,55 @@ The other matters of Zechariah are gathered into R02-001 (H-Zech-01), R02-005 (H
 - **Positions.** No ground at the Zechariah end to change the Jude link (H-Zech-15).
 - **Support.** Rahlfs «ἐπιτιμήσαι κύριος ἐν σοί»; Jude 9 «Ἐπιτιμήσαι σοι κύριος».
 - **What would settle it.** The Jude analyst's reading of Jude 9 and its source.
+
+## Esther
+
+The other matters of Esther are gathered into R02-001 (H-Esth-06), R02-005 (H-Esth-03), R02-013 (H-Esth-07) and R02-014 (H-Esth-11).
+
+### R02-121. Whether "from another place" (Esther 4:14) and the turning about of the book (9:1, 22) speak of God, in a book whose Hebrew does not name God
+
+- **Books and records.** Esther H-Esth-01 (Esth 4:14, 6:1, 9:1, 9:22; Esth.P3.sense.3, sense.18; Esth.P3.struct.16; Esth.P3.reading.2; synopses Esth.4.13a, Esth.6.1a, Esth). Comparable question in another book: Song of Songs H-Song-04.
+- **Positions.** Only what the Hebrew says is written: relief would come from another place, the king's sleep fled, the matter was turned about, and no agent is named. The silence is recorded as a fact of the Hebrew text, and the reading that God is meant as a reading. The Greek book names God (6:13 «ὅτι θεὸς ζῶν μετ᾽ αὐτοῦ»; Additions C and D), and Josephus reads the story as God's providence; these are lower tiers and may illuminate but not overrule the Hebrew (H-Esth-01).
+- **Support.** The Hebrew text; the CCAT Greek text and Josephus, Antiquities 11.6 (Whiston's English, library copy).
+- **What would settle it.** The concept council's judgement on whether a concept of God's unseen governance can be named from Esther; it would have to rest on other books (Gen 45:5-8; 50:20; Prov 16:33; 21:1) joined to Esther by demonstrated links, not by the reading alone.
+
+### R02-122. What the wording contacts with the Joseph narrative mean
+
+- **Books and records.** Esther H-Esth-02 (Esth.P3.struct.15; Esth.2.1a>L0, Esth.3.3a>L0, Esth.3.10a>L0, Esth.6.10a>L1, Esth.8.1a>L1, Esth.8.3a>L0; Esth.P3.reading.3).
+- **Positions.** The set is demonstrated: six wording contacts, each found only in Esther and the Joseph narrative, so the book's design sets Mordecai and Esther beside Joseph in a foreign court. What the author means by it is not stated. In Genesis God is named as the one who sent Joseph ahead to keep a people alive (Gen 45:5-8; 50:20); the set may invite the hearer to read Esther in that light, but Esther does not make it (H-Esth-02).
+- **Support.** The links held in links.jsonl; the uniqueness of each sequence checked by a search of the edition.
+- **What would settle it.** The council's decision whether the concept "favour at a foreign court" should include the Genesis statement of God's purpose, or only the pattern.
+
+### R02-123. Those who "made themselves Jews" (Esther 8:17) and "joined themselves" to them (9:27)
+
+- **Books and records.** Esther H-Esth-04 (Esth.P3.sense.6; Esth.P3.expr.26, expr.27; Esth.P3.reading.6; Esth.P3.obs.zech8; Esth.P3.corr.4).
+- **Positions.** The text says that many of the peoples made themselves Jews for fear, and that the Jews bound on themselves, their seed and all who joined them the keeping of Purim; it does not say whether these were converts or what joining meant. The cluster of Zech 8:19-23 (fasts turned to feasts, truth and peace, the nations taking hold of "a Jewish man") is notable, but each element is common, so it is an observation and not a link (H-Esth-04).
+- **Support.** The Hebrew; the Greek «περιετέμοντο καὶ ιουδάιζον» (a reading); Isa 14:1 and 56:3-6 for the verb לוה in the niphal.
+- **What would settle it.** The council's decision whether "those who joined themselves to the Jews" is one concept with Isa 56:3-6 and Zech 2:15, which use the same verb, by links that the readers of those books demonstrate.
+
+### R02-124. Which fasts "the matters of the fasts and their cry" (Esther 9:31) refers to
+
+- **Books and records.** Esther H-Esth-05 (Esth.P3.sense.9; Esth.P3.corr.5; Esth.9.29a>L1, removed).
+- **Positions.** The referent is not stated: the fasts of 4:1-3 and 4:16, or standing fasts the Jews had already established (compare Zech 7:3-5; 8:19) (H-Esth-05).
+- **What would settle it.** A reading of the earliest Jewish reception of 9:31 (Megillah, the Targums) and of the Greek, as readings, not proofs (citation needed for Megillah and the Targums: not in the library).
+
+### R02-125. Whether Mordecai or Kish was exiled with Jeconiah (Esther 2:6)
+
+- **Books and records.** Esther H-Esth-08 (Esth.P3.sense.1; Esth.P3.corr.3).
+- **Positions.** The grammar does not decide it. Chronology makes Mordecai unlikely (he would be more than 118 years from the exile by 2:16), but the text does not give his age (H-Esth-08).
+- **Support.** The Hebrew of 2:5-6; 2 Kgs 24:15; the reference of facts.
+- **What would settle it.** Nothing in Scripture settles it; the records should state the ambiguity and decide nothing.
+
+### R02-126. «כִּי אֵין הַצָּר שֹׁוֶה בְּנֵזֶק הַמֶּלֶךְ» (Esther 7:4b)
+
+- **Books and records.** Esther H-Esth-09 (Esth.P3.sense.5; synopsis Esth.7.3a).
+- **Positions.** Two readings, both recorded: "the adversary could not make good the king's loss", or "the distress would not have been worth the king's trouble". The Greek takes צָר as a person («ὁ διάβολος») (H-Esth-09).
+- **Support.** The Hebrew of 3:8, 5:13, 7:4, 7:6; the Aramaic נזק in Ezra 4 and Dan 6; the CCAT Greek.
+- **What would settle it.** Not settled by the text; a lexical study of נֵזֶק (citation needed: critical lexical sources).
+
+### R02-127. Whether "children and women" in Esther 8:11 are of the attackers or of the Jews
+
+- **Books and records.** Esther H-Esth-10 (Esth.P3.sense.8; synopsis Esth.8.9b; Esth 3:13).
+- **Positions.** The syntax allows both. The account of the fighting names only men killed and says the Jews took no plunder; the text does not show that the permission concerning children and women was used (H-Esth-10).
+- **Support.** The Hebrew of 8:11, 3:13, 9:6-16.
+- **What would settle it.** Not settled by the text; the synopsis and claim should not decide it.
