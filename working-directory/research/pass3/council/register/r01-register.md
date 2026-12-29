@@ -1807,3 +1807,57 @@ Isaiah records gathered into earlier entries: Isa.P3.H01 (r01-016), Isa.P3.H02 a
 - **Books and records.** Isaiah: Isa.P3.H15 (synopsis of Isa.66.18a).
 - **Positions.** Not settled. (1) The Israelites who are brought: the nearest antecedent is the brothers brought as an offering (66:20 «אֶת־כָּל־אֲחֵיכֶם מִכָּל־הַגּוֹיִם»). (2) The nations who are sent and bring: the movement of 66:18-21 is toward the nations, and 56:6-7 already gives foreigners a place at the altar.
 - **What would settle it.** The concept study of the nations coming to Zion.
+
+---
+
+## Joel
+
+Joel records gathered into earlier entries: H-Joel-01 (r01-016), H-Joel-02, H-Joel-03 and H-Joel-04 (r01-234), H-Joel-05 (r01-194), H-Joel-07 (r01-165), H-Joel-12 (r01-239).
+
+### r01-264. The army of Joel 2:1-11 and "the northerner" (2:20)
+
+- **Books and records.** Joel: H-Joel-06 (Joel.2.1b, Joel.2.18a, Joel.2.25a; Joel.P3.sense.2). Related, outside this set and not gathered: Ezek.ho.11 (the prophets of Ezek 38:17, among whose possible texts the Ezekiel analyst names Joel 2:20 «הַצְּפוֹנִי»).
+- **Positions.** (1) The locusts of chapter 1 as YHWH's army: the text names the locusts "my great army" (2:25 «חֵילִי הַגָּדוֹל»), and the army is compared to horses and warriors («כְּמַרְאֵה סוּסִים ... כְּגִבּוֹרִים»), not identified with them (the analyst, probable). (2) A human army described as locusts, or (3) locusts as the figure of a coming army: 2:17 asks that the nations not rule over YHWH's people, and 2:20 calls the enemy "the northerner", the side from which invading armies come against Judah (Jer 1:14-15; Ezek 38:15). The analyst leaves open a further reference to an invader.
+- **What would settle it.** The concept study of the day of YHWH and of YHWH's army; readings of Rev 9; the link family's study of the foe from the north (Ezekiel).
+
+### r01-265. Textual cruxes of Joel
+
+- **Books and records.** Joel: H-Joel-08 (Joel.P3.sense.1, 4, 16, 20, 23). Named at r01-110.
+- **Positions.** 2:23 «הַמּוֹרֶה לִצְדָקָה» (the early rain, a teacher, or with the Greek "food"); 4:21 «וְנִקֵּיתִי» (the Greek reads a verb of vengeance); 1:17 (three words found only here; the Greek has another text); 1:8 Greek «πρός με» (reading «אֵלַי»); 3:5 Greek «εὐαγγελιζόμενοι» for «וּבַשְּׂרִידִים»; 4:11 «עוּשׁוּ» and 4:11b. Each is recorded with the witnesses read (Rahlfs, Targum Jonathan, BDB, TBESH) and left open where they disagree.
+- **What would settle it.** The word studies; a text-critical judgement, which this pass does not make.
+
+### r01-266. The speaker of "my land ... my vine ... my fig tree" (Joel 1:6-7)
+
+- **Books and records.** Joel: H-Joel-09 (Joel.P3.corr.1).
+- **Positions.** (1) YHWH, probable: 2:18 «לְאַרְצוֹ»; 4:2 «אַרְצִי». (2) The prophet speaking for the land.
+- **What would settle it.** The concept study of YHWH's land.
+
+### r01-267. The valley of Jehoshaphat and the wadi of the acacias (Joel 4:2, 12, 18)
+
+- **Books and records.** Joel: H-Joel-10 (Joel.P3.sense.21, 22).
+- **Positions.** The text explains the valley's name by YHWH's judging and gives no location; the wadi of acacias is not identified. The identification with the valley of Beracah (2 Chr 20:26) is an outside reading.
+- **What would settle it.** Nothing in the text (the analyst); it may stay open.
+
+### r01-268. The scope of «כָּל־בָּשָׂר» (Joel 3:1) for the first hearers, and Acts 2:17, 39; 10:45
+
+- **Books and records.** Joel: H-Joel-11 (Joel.P3.sense.6; Joel.P3.reading.7). Related, outside this set and not gathered (a matter of the Greek wording of Acts 2:17, which names the Joel analyst): Acts.P3.H-21 ("in the last days" where Joel 3:1 LXX reads «μετὰ ταῦτα»; the Acts analyst takes the edition's «ἐν ταῖς ἐσχάταις ἡμέραις» as Peter's reading of when Joel's word falls, some manuscripts reading «μετὰ ταῦτα»).
+- **Positions.** Joel's list (sons and daughters, old and young, male and female servants) defines the scope within the people addressed and neither states nor excludes the nations; Acts discloses that the gift reaches the far-off and the Gentiles. The two are kept apart (the Joel analyst).
+- **What would settle it.** The concept council's study of the Spirit; for Acts 2:17, the textual record of the edition.
+
+### r01-269. The date of Joel, and the direction of links that rest on disputed dates (Joel, Habakkuk, Isaiah 40-66)
+
+- **Books and records.** Joel: H-Joel-13 (order-of-writing, Joel; links.jsonl removals for direction). Zephaniah: H-Zeph-02 (Zeph.2.13a>L0 to Isa 47:8; Zeph.3.14a>L1 to Isa 62:5; Zeph.1.14b>L0, L1 to Joel 2:1-2; Zeph.P3.link.a12 to Joel 4:2; Zeph.1.7a>L0 to Hab 2:20; the facts for Isaiah, Joel and Habakkuk). Related: r01-234; r01-239 (Nahum's date, which would make Nahum overlap Joel, Habakkuk and Zephaniah); r01-194 (Obadiah and Joel 3:5).
+- **Positions.** Both analysts follow the reference of facts, which governs: Joel and Habakkuk by tradition in Manasseh's reign (697-642), Isaiah 740-681, all before Zephaniah (640-609). Both record other positions as outside readings, not harmonised: many modern scholars date Joel after the exile (Joel names no king, and 4:6 names the Greeks, «לִבְנֵי הַיְּוָנִים»), and on that dating the direction of Joel's links with Zephaniah, Ezekiel, Jeremiah and Malachi would reverse (the Joel analyst); critical scholarship dates Isa 40-55 and 56-66 after the exile, and Joel and Habakkuk are dated by others later than Zephaniah, under which positions five of Zephaniah's links would reverse (the Zephaniah analyst, who notes that the reference itself records these positions). The wording does not decide direction: Zeph 2:15 and Isa 47:8 are identical, and Zeph 1:15 and Joel 2:2 are identical.
+- **What would settle it.** The council's review of the reference for Joel (Joel); the standing council, if a challenge to the reference is raised (Zephaniah). No analyst has raised a challenge; each records the outside position only. Council member g04 has signed the facts for Isaiah, Joel, Habakkuk and Zephaniah as they stand (commit 25709cd).
+
+### r01-270. Joel 4:21 and Exod 34:7 («וְנַקֵּה לֹא יְנַקֶּה»)
+
+- **Books and records.** Joel: H-Joel-14 (Joel.4.18b>L8, observation). Related: r01-206 (Joel 2:13-14 and Jonah); r01-213 (Nah 1:3 and the other half of the formula); r01-265 (the crux of «וְנִקֵּיתִי»).
+- **Positions.** A possible echo, since Joel 2:13 already takes up Exod 34:6; not demonstrated, because the syntax of 4:21 is uncertain.
+- **What would settle it.** The concept study of YHWH's name proclaimed at Sinai.
+
+### r01-271. Whether Joel presents the plague as the covenant curse of Deut 28
+
+- **Books and records.** Joel: H-Joel-15 (links.jsonl observation, Deut 28:38, 51).
+- **Positions.** Joel names no sin and gives no cause beyond YHWH's sending (2:25); it calls to return (2:12-13), which implies estrangement. The relation to Deut 28 (locust 28:38; grain, wine and oil 28:51; compare 30:2-3) is recorded as an observation and should not be read in as a link.
+- **What would settle it.** The concept study of return and of the covenant blessing and curse.
