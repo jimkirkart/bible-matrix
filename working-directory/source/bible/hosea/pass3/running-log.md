@@ -20,3 +20,15 @@ Entries by the Pass 3 Hosea analyst (Claude Opus 5.5, session_01HfwHj4BumnbFN7Cx
 10. **9.15 with 1 Sam 11.15.** Pass 2 judged it not shown (only the place name is shared). I agree, and I remove it as a link in step 4, recording the place in the referent record of Gilgal.
 11. **The direction of links to Kings.** The matrix holds links from Hosea to 1-2 Kings (Hos.1.4a>L0, Hos.8.4a>L0, Hos.10.5a>L2, Hos.13.1a>L2, Hos.13.15a>L0, L1). By the reference of facts 1-2 Kings were written 561-538 BC, after Hosea (760-686 BC). Hosea cannot take up words written after him. Where Kings narrates an event that Hosea names, the event is a referent of Hosea's words, not a text Hosea takes up. Pass 2 typed these "back-reference" and did not consider the order of writing. I correct them in step 4 and record the events as referents in step 3.
 12. **Shalman and Beth-arbel (10.14).** Pass 2 called them unknown. I agree that Scripture names them nowhere else; I make no identification and mark the place "citation needed".
+
+### Step 4 (2026-12-29, hosea-analyst): answers to the queue and the main changes to the links
+
+13. Deuteronomy queue (Hos 9:10 → Deut 32:10): accepted as an allusion, probable (Hos.9.10a>P3-L0). The Song of Moses stands behind Hosea in four places: 5:14, 6:1-2, 8:14 and 9:10.
+14. Psalms queue (Hos 7:16 → Ps 78:57, «כְּקֶשֶׁת רְמִיָּה»): accepted as an allusion, probable (Hos.7.13a>P3-L0). The phrase stands only in these two places. The direction rests on the psalm's heading.
+15. Joshua queue (Hos.6.7a>L0): removed as a link and kept as an observation (Hos.P3.obs.4). The wording does not decide whether «כְּאָדָם» means the town, Adam or man. Handed on as H-Hos-05.
+16. Job queue (Hos 6:1 → Job 5:18): added as a possible allusion (Hos.6.1a>P3-L0). «כִּי הוּא» stands with a wounding verb, «חבשׁ» and «רפא». Deut 32:39 is the stronger far end.
+17. Proverbs queue (Hos 12:8 → Prov 11:1 / 20:23): kept as an observation, not a link (Hos.P3.obs.12). «מֹאזְנֵי מִרְמָה» is a fixed term of trade, and Amos 8:5 has it as well.
+18. The links to 1-2 Kings point the wrong way, since Kings is later than Hosea. Five are removed (r1, r9, r11, r18, r22-23). The events they name are referents. The 2 Kings analyst already holds the tension over Jehu (2 Kings handed-on.jsonl).
+19. Isaiah is a contemporary. Four parallels are held without direction. One relation is queued on Isaiah: the Hezekiah crisis is later than Hos 13:13.
+20. Amos is the earlier contemporary. The direction is judged from where the wording is at home: the fire refrain stands seven times in Amos 1-2, and the sentence of «אָוֶן» on Bethel is made in Amos 5:5. Both links now run from Hosea to Amos.
+21. Six links are queued on Jeremiah (Q-Hos-Jer-1 to 6).

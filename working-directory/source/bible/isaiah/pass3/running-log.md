@@ -26,3 +26,7 @@ Earlier notes read after my own first reading: `pass2/work/notes.md` (Pass 2 ana
 ## Entries queued by the Zephaniah analyst (Pass 3, 2026-12-29)
 
 2 entries queued on this book in `queue.jsonl` (phase "Pass 3 book reading (Zephaniah)"). Each gives the wording at both ends and the position of the Zephaniah analyst, and leaves the judgement to this book's analyst. They concern places where this book takes up Zephaniah and the matrix lacks the link or holds it incompletely, or links that point from an earlier book to Zephaniah, the later one. The Zephaniah analyst's records are in `zephaniah/pass3/links.jsonl` (records of action "queued on the later book").
+
+## 2026-12-29, Pass 3 Hosea analyst (session_01HfwHj4BumnbFN7CxF5Buta)
+
+1 entry queued on this book in `queue.jsonl` (phase "Pass 3 book reading (Hosea)", id Q-Hos-Isa-1), on the passage Isa.37.1a: whether Isa 37:3 «כִּי בָאוּ בָנִים עַד־מַשְׁבֵּר» relates to Hos 13:13 «בְּמִשְׁבַּר בָּנִים». The matrix held it at the Hosea end; it is removed there because the event of Isa 37 is later than Hosea's word. Four other parallels between the two books (Hos 1:1 / Isa 1:1; Hos 2:17 / Isa 65:10; Hos 4:9 / Isa 24:2; Hos 13:4 / Isa 43:11) are held at the Hosea end without direction (hosea/pass3/links.jsonl, Hos.P3.links.parallels; handed on as H-Hos-09). Found in Pass 3 step 4.
