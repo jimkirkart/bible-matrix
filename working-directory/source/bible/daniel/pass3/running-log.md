@@ -1,0 +1,27 @@
+# Daniel: running log
+
+This log is only appended to. Nothing in it is overwritten or deleted.
+
+## 2026-12-29, daniel-analyst (Pass 3), step 2: disagreements with and distinctions from the earlier notes
+
+I read the earlier notes after my own step 1 notes were written. They are: `pass2/work/notes.md` (Pass 2 reading notes, 2026-12-16), `pass2/work/units.json` (passage boundaries, read for the division), `pass2/work/outbound-notes.jsonl`, `pass2/work/rejected.jsonl`, `pass1/speakers/Dan.json`, `pass1/audit/findings/Dan-01.json` and `Dan-02.json` (Pass 1 audit), `authorship/Dan.json` and `authorship/audit/Dan.json`. The Pass 2 brief (`pass2/brief/Dan.md`) is a brief, not a note on the book, and I did not treat it as an earlier note. No earlier running log for Daniel exists, so this file begins it.
+
+1. **Agreement: the sections, and 6:1 with chapter 5.** I accept the Pass 2 sections. Pass 2 judges that 6:1 closes the unit of chapter 5, because «וְדָרְיָוֶשׁ מָדָיָא קַבֵּל מַלְכוּתָא» (6:1) fulfils «וִיהִיבַת לְמָדַי וּפָרָס» (5:28) within the book. I agree. In my step 1 summary I placed 6:1 at the head of chapter 6 by the chapter number only. The wording places it with chapter 5, and the Pass 2 division stands.
+
+2. **Distinction: the direction of the links Pass 2 listed to Ezra, Nehemiah, Esther, Zechariah, Malachi and Baruch.** Pass 2 lists, as texts that Daniel takes up, Ezra 9:5-7 (Dan 9:7, 9:21), Neh 1:5 and 9:32 (Dan 9:4), Neh 9:10 (Dan 9:15), Esth 1:19 and 8:8 (Dan 6:9), Zech 13:9 and Mal 3:3 (Dan 12:10), Mal 3:16 (Dan 12:1) and Bar 1:15-2:19 (Dan 9). The reference of facts places Daniel at 605-530 BC. It places Ezra (458 BC to open), Nehemiah (433 BC to open), Esther (473 BC to open), Zechariah (520-518 BC) and Malachi (458-430 BC) after Daniel, with no overlap. A link between Daniel and any of these points from the other book to Daniel, never from Daniel to it. Baruch is not Scripture and is never linked. I therefore make no link from Daniel to any of them. Where the wording shows that one of them takes up Daniel, the link belongs on the later book's passage, and I queue it there.
+
+3. **Distinction: the giving of God as the design of the book.** Pass 2 records the refrain of the Most High's rule and the doxologies of the everlasting kingdom. It does not record that the narrator's first verb for God is «וַיִּתֵּן» (1:2), followed by 1:9 and 1:17. Nor does it record that the verbs נתן / יהב carry the transfer of every kingdom in the book, from 1:2 to 7:27. I record this as a structure finding (step 3).
+
+4. **Agreement, with a distinction: the Joseph contacts.** Pass 2 lists the contacts with Gen 40-41 as echoes to be tested, and records one link at Dan.2.1a. I agree that the contacts are there, by wording at each point. They are: 2:1 / Gen 41:8 «וַתִּפָּעֶם רוּחוֹ»; the חַרְטֻמִּים; 2:28, 2:30 / Gen 41:16, 41:25; 4:5, 5:11, 5:14 / Gen 41:38; 5:29 / Gen 41:42. Several sequences of wording, each shared by these two court accounts, are more than single echoes. I record the set as a structure finding of the book and evaluate each link in step 4.
+
+5. **Agreement: the rejection of Dan 6:11 to Ps 55:18.** In step 1 I listed Ps 55:18 beside 6:11 as a candidate. Pass 2 rejected it because only the number three is shared. I agree, and I make no link.
+
+6. **Agreement: Ezekiel's Daniel.** Pass 2 holds open whether the «דנאל» of Ezek 14:14, 14:20 and 28:3 is this Daniel. I hold it open too. I hand it on (step 7).
+
+7. **Distinction: the Pass 1 audit's major findings.** The Pass 1 audit found two faults. First, Dan.5.30a carried a link typed "fulfillment" to 5:26 that shares no wording. Second, Dan.7.13a carried a link to 3:33 quoting «שָׁלְטָן עָלַם», which stands at 4:31, not 3:33. It also found that the claim of Dan.7.11a made the horn's words the cause of the slaying. I test each of these against the current matrix in steps 4 and 7.
+
+8. **Agreement, for evaluation: Pass 2's outbound notes.** Pass 2 notes to the New Testament analysts: Mark 14:62 «μετὰ τῶν νεφελῶν τοῦ οὐρανοῦ» has Theodotion's wording and Matt 26:64 «ἐπὶ τῶν νεφελῶν τοῦ οὐρανοῦ» the Old Greek's; Rev 13:2 takes up the leopard, bear and lion; Rev 14:8 and 18:2 «Βαβυλὼν ἡ μεγάλη» take up Dan 4:27 «בָּבֶל רַבְּתָא». I take these into the readings in the light of later Scripture (step 3). I check the inbound links that the New Testament analysts recorded, where the matrix shows them.
+
+9. **Distinction: the authorship record's further witnesses.** The authorship audit asks for 1 Macc 2:59-60, 3 Macc 6:6-7, 4 Macc 16:3, 16:21 and 18:12-13, and 2 Esd 12:11 as testimony. These are not Scripture. In this pass they are outside readings only: early Jewish retellings of Daniel 3, 6 and 7. They bear on how the tales were received. They do not bear on what Daniel means, and they receive no links.
+
+10. **Distinction: Pass 2's English working set.** Pass 2 records that Bible Gateway refused its requests (HTTP 403). I use no English translation to decide a sense. Biblegateway addresses appear in these records only as reference links, as the brief writes them.
