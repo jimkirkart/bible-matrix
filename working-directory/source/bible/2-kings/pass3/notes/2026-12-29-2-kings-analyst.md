@@ -418,3 +418,20 @@ All 193 links of the matrix were read with both ends. 132 hold as they stand (on
 Principle followed for fulfilment without citation: a link is made where 2 Kings itself points to a prophetic word (כִּדְבַר יְהוָה, כַּאֲשֶׁר דִּבֶּר בְּיַד ... הַנְּבִיאִים) or repeats a prophet's distinctive words. Where the narrative only tells an event a prophet foretold (16.9 and Amos 1:5; 25.1 and Ezek 24:1-2; 25.7 and Ezek 12:13), no link is made; the correspondence is noted here.
 
 Not linked, with the reason: 25.26 and Deut 28:68 (return to Egypt; perceived, the text does not point); 25.27-29 and Gen 40:13, 20; 41:14 (idiom and likeness; expression 2Kgs.P3.expr.21); 4.1-7 and 1 Kgs 17:14-16 (only שֶׁמֶן shared); 5.27 and Num 12:10 / Exod 4:6 (the expression 'leprous as snow'); 23.26 and Exod 32:12 (שׁוּב מֵחֲרוֹן אַף is shared also by Num 25:4; Deut 13:18; Josh 7:26; Jonah 3:9); 17.15 and Jer 2:5 (direction undecided; handed on); 24.18-25.30 and Jer 52 (direction undecided; handed on).
+
+## Step 8. Rereading the notes; concepts (2026-12-29)
+
+I reread these notes from the opening prayer to the step 4 section, with the earlier notes in the running log, and tested each candidate concept against the text. Twenty-two concepts are recorded in concepts.jsonl, numbered as they are already cited in the synopses and other records.
+
+Ideas dropped or merged, and why:
+- The treasures of YHWH's house going out step by step (12.19; 14.14; 16.8; 18.15-16; 20.13-17; 24.13; 25.13-17). Kept as a structure record, not a concept: the text tells the sequence but names no idea that joins the passages beyond the events.
+- Josiah's turning (שׁוּב, 23.25) and YHWH not turning (23.26). Merged into concept 13 (the prophets' warning and turning), since the text joins them to the call «שֻׁבוּ מִדַּרְכֵיכֶם הָרָעִים» (17.13) by the same verb.
+- The regnal comparison with David («כְּדָוִד אָבִיו»). Not a concept: a fixed formula of the frame, recorded in expressions.jsonl. YHWH's forbearance for David's sake (concept 05) is kept apart from it.
+- The prophets as YHWH's servants. Not separate: it is contained in concepts 01 and 13.
+- Hope for David's line in Jehoiachin's release (25.27-30). Not recorded as a concept: the text gives no interpretation of the release; the readings are kept and the matter handed on (H-09). What later Scripture discloses about David's line is not brought into the book's concepts.
+- Ps 20:8 and 1 Sam 17:37 were first written under 'elsewhere in Scripture' for concepts 11 and 22 and removed: they share an idea, not words or a reference, and Psalms overlaps the book.
+- From the earlier notes: Pass 2 proposed no concept beyond those compiled here; nothing from them was included without my own reading of the text.
+
+## Prayer at the close
+
+At the close of the book I gave thanks to God the Father, in the name of Jesus, for His word in 2 Kings and for His patience and faithfulness to His word that it shows, asked forgiveness for any error I have brought into the record, and asked that what is recorded stay true to what He has said and that the council and the audit correct whatever does not.
