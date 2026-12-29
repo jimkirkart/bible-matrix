@@ -27,3 +27,11 @@ Read after my own step 1 notes were written: `pass2/work/notes.md` (the Pass 2 r
 10. **Ranking in 11.3 and elsewhere.** The Pass 1 auditor found several "rankings" in the matrix that compare nothing (11.3a, 23.18a, 30.11a, 30.22a). I agree with the auditor in each case I read; where these remain in the matrix I correct them at step 7.
 
 11. **The date and the reference of facts.** The authorship audit found that the years 1446-1406 BC are the analysts' reckoning from 1 Kgs 6.1, not the witnesses' own; the reference of facts now says so ("The years are the record's reckoning"), and records Josephus Ant. 8.61 (592 years) beside it. I verified the testimony that the reference cites against the text of Exodus itself (17.14; 24.4; 34.27-28) and found that the text states the writing of parts (the Amalek memorial, the words of YHWH, the words of the renewed covenant), not of the whole book; and that 16.35 and 40.36-38 speak from the end of the wilderness at the earliest. The reference's statement agrees with this. I sign nothing in the reference, because my brief confines my writing to this book's folder; the verification is handed on (handed-on.jsonl).
+
+## 2026-12-29, Exodus analyst, step 7: corrections and matters handed on
+
+12. **Item 10 closed.** I read the Pass 2 entries (pass2/work/entries.jsonl) for 11.3a, 23.18a, 30.11a and 30.22a, and for the missing evaluations the Pass 1 audit found (32.7a, 32.9a, 33.1a, 33.5a, 16.27a, 33.17a). Pass 2 had already removed the false rankings (30.22a is now a gradation; the others carry no ranking) and recorded the evaluations. The link 6.20a>Lev 18.12 is no longer in the matrix. Nothing is left to correct there.
+
+13. **Corrections made** (corrections.jsonl, C01-C07): the section gap at 2.23-25 (S1.5); the addressee of 7.3a; two word senses of the Pass 2 term log (קרן 34.29; נחם 32.12, 14); the far verse of two links (9.13a>L0; 34.5b>L0); the Pass 2 observation on the speeches of 25-31.
+
+14. **Matters handed on** (handed-on.jsonl, H01-H16). Among them: the direction of links with Genesis, which the reference of facts does not order (H01); the signature of the reference of facts (H03); seeing God, 24.10-11 against 33.20 (H04); אלהים as judges (H05); 12.40 and the Greek (H06); the identity of the messenger (H08).
