@@ -4,7 +4,8 @@ Writer w12, 2026-12-29. Last stage of the concept council: the one list of conce
 
 How to read an entry:
 - The heading gives the unit identifier and its name. The nine fields follow the brief's layout, in its order.
-- Belongs to and Contains name units by identifier and name. They give the relations agreed between members in the joint stage, and every relation that a first-stage entry records, mapped to the unit of the entry it names. The source of each is given in brackets: "agreed" for a relation both members judged alike; "gNN entry" for a relation recorded in that member's first-stage entry. Where a first-stage entry names a concept only with a reference ("named here"), that is kept.
+- Belongs to names only units that a relation places above the unit, and Contains only units that a relation places beneath it; a unit that is only related, or named for a verse, is named under Open disagreements or under Includes and excludes instead. After each unit named stands one tag: [agreed] where both members judged the relation in the joint stage; [recorded: ...] where a first-stage entry, named in the tag, records it in its own Belongs to or Contains field and no member judged the pair otherwise; [one member: ...] where only one member judged it in the joint stage and the other made no judgement; [disputed: ...] where the members judged it differently, or where a first-stage entry records it and a member judged a pair of the two units otherwise. Every relation tagged one member or disputed is also stated under Open disagreements. "None." stands where no unit is named. The order of the list can follow these fields without deciding any disagreement.
+- Books gives only the books whose records are merged in the unit.
 - Books are in the order of writing of the reference of facts (`working-directory/facts/order-of-writing.json`).
 - Merged records gives each book analyst's record identifier with the first-stage entry identifier in brackets.
 - Open disagreements gives each disagreement kept open in the first-stage entries, and each disagreement of the joint stage that touches the unit: where two members judged a pair of entries differently, or only one judged it. Each member's view is given with its support from the relations files (`joint/gNN-relations.jsonl`). The council decides none of them here.
@@ -12,71 +13,75 @@ How to read an entry:
 
 ---
 
-### U0823. Righteousness and doing the will of the Father
+### U0823. Except your righteousness shall exceed the righteousness of the scribes (ἐὰν μὴ περισσεύσῃ ὑμῶν ἡ δικαιοσύνη); he that doeth the will of my Father (ὁ ποιῶν τὸ θέλημα τοῦ πατρός μου)
 
-1. **Name**: Unless your righteousness exceeds that of the scribes (ἐὰν μὴ περισσεύσῃ ὑμῶν ἡ δικαιοσύνη); the one who does the will of my Father (ὁ ποιῶν τὸ θέλημα τοῦ πατρός μου).
+1. **Name**: Except your righteousness shall exceed the righteousness of the scribes (ἐὰν μὴ περισσεύσῃ ὑμῶν ἡ δικαιοσύνη); he that doeth the will of my Father (ὁ ποιῶν τὸ θέλημα τοῦ πατρός μου).
 2. **Description**: The doing of what God requires, which must exceed that of the scribes and Pharisees, is sought first with God's kingdom, is the test of entry and the mark of Jesus' kin, is done first by the Son in Gethsemane, and is wholeness as the heavenly Father is whole (Matt 5:20, 48; 6:10, 33; 7:21; 12:50; 26:42).
-3. **Original terms**: δικαιοσύνη (dikaiosynē, "righteousness"); ποιεῖν τὸ θέλημα τοῦ πατρός (poiein to thelēma tou patros, "to do the Father's will"); γενηθήτω τὸ θέλημά σου (genēthētō to thelēma sou, "your will be done", 6:10; 26:42); δίκαιος (dikaios, "righteous"); τέλειος (teleios, "whole, complete").
+3. **Original terms**: δικαιοσύνη (dikaiosynē, "righteousness"); ποιεῖν τὸ θέλημα τοῦ πατρός (poiein to thelēma tou patros, "to do the Father's will"); γενηθήτω τὸ θέλημά σου (genēthētō to thelēma sou, "thy will be done", 6:10; 26:42); δίκαιος (dikaios, "righteous"); τέλειος (teleios, "whole, complete").
 4. **Includes and excludes**: Includes "Lord, Lord" set against doing (Matt 7:21). Excludes righteousness as a status reckoned apart from doing, which Matthew does not discuss; and the outward show of righteousness (U0581). Lies near but outside: the righteousness of God and righteousness by faith in Romans and Philippians (U0771, U0662), which are stated in other terms.
-5. **Belongs to**: U0548 The kingdom of God (g10 entry E100: E99).
-6. **Contains**: U0592 The will of God (agreed); U0824 Mercy, not sacrifice (g10 entry E100: E101); U0581 Hypocrisy: the leaven of the Pharisees (g10 entry E100: E102); U0653 The believers as one family: brothers, children, friends (g10 entry E100: E103); U0530 Wealth and treasure in heaven (g10 entry E100, named there: E74, written in full by g10 under E73).
+5. **Belongs to**: U0548 The kingdom of God [recorded: g10 E100; g10 E99].
+6. **Contains**: U0592 The will of God [agreed]; U0824 Mercy, not sacrifice [recorded: g10 E100; g10 E101]; U0581 Hypocrisy: the leaven of the Pharisees [recorded: g10 E100; g10 E102]; U0653 The believers as one family: brothers, children, friends [recorded: g10 E100; g10 E103]; U0530 Wealth (μαμωνᾶς) and treasure in heaven [recorded: g10 E100; g10 E74].
 7. **Books**: Matthew.
 8. **Merged records**: Matt.P3.concept.02 (g10 E100).
 9. **Open disagreements**:
-   - (a) From g10 E100: whether Matthew's righteousness and the righteousness of Romans and Philippians (U0771, U0662) are one concept, two, or two that overlap. The records do not join them: the Matthew record excludes "a status reckoned apart from doing", and the Romans record excludes "a faith without obedience". The Romans record of g10 E02 hands on Jas 2:14-26 as "the same terms in another argument".
+   - (a) From g10 E100: whether Matthew's righteousness and the righteousness of Romans and Philippians (U0771, U0662) are one concept, two, or two that overlap. The records do not join them: the Matthew record excludes "a status reckoned apart from doing", and the Romans record excludes "a faith without obedience". The Romans record of g10 E02 hands on Jas 2:14-26 as "the same terms in another argument". Kept as separate entries; the question is for the joint merge and the standing council.
    - (b) With U0631 Doing righteousness, as He is righteous (g08.E49). g10 judged them related but distinct: both make the doing of righteousness the mark of belonging to God and both exclude a status apart from doing (1 John 3:7 ὁ ποιῶν τὴν δικαιοσύνην δίκαιός ἐστιν, καθὼς ἐκεῖνος δίκαιός ἐστιν; Matt 5:20; 7:21; 5:48), but in 1 John the doer has been begotten of God, while in Matthew the doer enters the kingdom; g10 noted that "as he is righteous" and "as your Father is perfect" are near. g08 judged them the same idea: righteousness as what is done, the test of belonging, measured by God's own character (1 John 2:29 πᾶς ὁ ποιῶν τὴν δικαιοσύνην ἐξ αὐτοῦ γεγέννηται; 3:7, 10; Matt 5:20, 48; 7:21).
 
-### U0824. Mercy, not sacrifice
+### U0824. I will have mercy, and not sacrifice (Ἔλεος θέλω καὶ οὐ θυσίαν)
 
-1. **Name**: I desire mercy and not sacrifice (Ἔλεος θέλω καὶ οὐ θυσίαν).
+1. **Name**: I will have mercy, and not sacrifice (Ἔλεος θέλω καὶ οὐ θυσίαν).
 2. **Description**: God desires mercy above sacrifice, and Jesus cites this against the Pharisees when he eats with sinners and when the disciples pluck grain on the sabbath, as a text they have not understood, and lists mercy among the weightier matters of the law (Matt 9:13; 12:7; 23:23).
-3. **Original terms**: ἔλεος (eleos, "mercy"); ἐλεέω (eleeō, "have mercy"); Ἔλεος θέλω καὶ οὐ θυσίαν (Eleos thelō kai ou thysian, "I desire mercy and not sacrifice", Matt 9:13; 12:7, citing Hos 6:6).
+3. **Original terms**: ἔλεος (eleos, "mercy"); ἐλεέω (eleeō, "have mercy"); Ἔλεος θέλω καὶ οὐ θυσίαν (Eleos thelō kai ou thysian, "I will have mercy, and not sacrifice", Matt 9:13; 12:7, citing Hos 6:6).
 4. **Includes and excludes**: Includes the cry "have mercy" to Jesus. Excludes a rejection of sacrifice as such: the citation compares and ranks.
-5. **Belongs to**: U0823 Righteousness and doing the will of the Father (g10 entry E101: E100).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0823 Righteousness (δικαιοσύνη) and doing the will of the Father [recorded: g10 E101; g10 E100]; U0033 Not sacrifice but thanksgiving, obedience and a broken spirit [disputed: g01-034, g03-sacrifice and g04.23 with g10 E101]; U0198 חסד: loyal kindness within a bond [disputed: g03-chesed with g10 E101].
+6. **Contains**: None.
 7. **Books**: Matthew.
 8. **Merged records**: Matt.P3.concept.12 (g10 E101).
 9. **Open disagreements**:
    - (a) With U0033 YHWH desires righteousness, justice and loyalty rather than sacrifice (g03-sacrifice). g10 judged its entry narrower: g03-sacrifice holds YHWH's desire for righteousness, justice and loyalty above sacrifice, among them Hos 6:6 כִּי חֶסֶד חָפַצְתִּי וְלֹא־זָבַח, and E101 is that verse as Jesus cites it (Matt 9:13; 12:7, the LXX of Hos 6:6), with mercy among the weightier matters (23:23); g10 noted that in Hosea חֶסֶד is covenant loyalty toward YHWH and neighbour, while Matthew applies ἔλεος to mercy toward sinners and the hungry. g03 judged them the same idea: Matt 9:13; 12:7 quote Hos 6:6 in the words of the LXX (διότι ἔλεος θέλω καὶ οὐ θυσίαν), which g03's entry holds with Prov 21:3 and Amos 5:21-24; God desires mercy above sacrifice.
    - (b) With U0198 chesed: covenant loyalty (g03-chesed). g10 judged them related but distinct: g03-chesed is the loyalty itself, given and required, while E101 is the ranking of mercy above sacrifice; g10 noted that the g03-chesed record itself joins Matthew, so the list may set this unit beneath it. g03 judged its entry broader: it includes the quotation of Hos 6:6 in Matt 9:13; 12:7, of mercy to sinners and the hungry, and E101 is the one saying while g03's entry is the whole of chesed in Hosea.
    - (c) With U0033 What YHWH requires of man (g04.23). g10 judged them related but distinct: both rank justice and mercy above offerings, with the same three (Mic 6:8 עֲשׂוֹת מִשְׁפָּט וְאַהֲבַת חֶסֶד וְהַצְנֵעַ לֶכֶת עִם־אֱלֹהֶיךָ against Matt 23:23 τὴν κρίσιν καὶ τὸ ἔλεος καὶ τὴν πίστιν), but Matthew does not cite Micah. g04 judged them the same idea: chesed ranked above sacrifice, with sacrifice not forbidden, in both (Matt 9:13 from Hos 6:6; Mic 6:8 וְאַהֲבַת חֶסֶד above the burnt offerings of 6:6), though E101 is Jesus' use of Hosea against the Pharisees, which the Micah entry lacks.
+   - (d) With U0033, through its entry g01-034 Not sacrifice but thanksgiving, obedience and a broken spirit. g01 judged its entry broader: Matt 9:13; 12:7 Ἔλεος θέλω καὶ οὐ θυσίαν quotes Hos 6:6 כִּי חֶסֶד חָפַצְתִּי וְלֹא־זָבַח, of the same form as Ps 40:7 זֶבַח וּמִנְחָה לֹא־חָפַצְתָּ and 51:18, YHWH's delight set above sacrifice without rejecting it; g01 noted that what YHWH seeks differs (mercy in Hosea and Matthew; thanksgiving, obedience and a broken heart in the Psalms). g10 made no judgement of the pair. Judged by that member only.
+   - (e) Taken with (a) and (c), the members' views on U0033 amount to the question whether this unit belongs to U0033, is one with it, or stands beside it; the Belongs to field names U0033 and U0198 as disputed for that reason.
 
-### U0825. Transfer from the dominion of darkness into the kingdom of the Son
+### U0825. He delivered us out of the authority of darkness and removed us into the kingdom of the Son of his love (ἐρρύσατο ἡμᾶς ἐκ τῆς ἐξουσίας τοῦ σκότους καὶ μετέστησεν εἰς τὴν βασιλείαν τοῦ υἱοῦ τῆς ἀγάπης αὐτοῦ)
 
-1. **Name**: He rescued us from the dominion of darkness and transferred us into the kingdom of the Son of his love (ἐρρύσατο ἡμᾶς ἐκ τῆς ἐξουσίας τοῦ σκότους καὶ μετέστησεν εἰς τὴν βασιλείαν τοῦ υἱοῦ τῆς ἀγάπης αὐτοῦ).
-2. **Description**: The Father has rescued a people from the dominion of darkness and transferred them into the kingdom of his beloved Son, made them fit for the lot of the holy ones in the light, and has fellow workers labouring for the kingdom of God (Col 1:12-13; 4:11).
+1. **Name**: He delivered us out of the authority of darkness and removed us into the kingdom of the Son of his love (ἐρρύσατο ἡμᾶς ἐκ τῆς ἐξουσίας τοῦ σκότους καὶ μετέστησεν εἰς τὴν βασιλείαν τοῦ υἱοῦ τῆς ἀγάπης αὐτοῦ).
+2. **Description**: The Father has delivered a people out of the authority of darkness and removed them into the kingdom of the Son of his love, made them fit for the lot of the holy ones in the light, and has fellow workers labouring for the kingdom of God (Col 1:12-13; 4:11).
 3. **Original terms**: ῥύομαι (rhyomai, "rescue"); μεθίστημι (methistēmi, "transfer"); ἡ ἐξουσία τοῦ σκότους (hē exousia tou skotous, "the dominion of darkness"); ἡ βασιλεία τοῦ υἱοῦ (hē basileia tou huiou, "the kingdom of the Son"); ἡ βασιλεία τοῦ θεοῦ (hē basileia tou theou, "the kingdom of God", 4:11); φῶς (phōs, "light").
 4. **Includes and excludes**: Includes the bridge from the prayer to the praise of the Son (Col 1:13-15). Excludes a kingdom only future, and an escape achieved by knowledge or rite.
-5. **Belongs to**: U0548 The kingdom of God (g10 entry E104: E99, shown by "the kingdom of God", Col 4:11, the phrase of Matt 12:28, and by the kingdom of the Son, as "his kingdom", the Son of Man's, Matt 13:41).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0548 The kingdom of God [disputed: g10 E104; g10 E99; g09 24 and g11.042 with g10 E104].
+6. **Contains**: None.
 7. **Books**: Colossians.
 8. **Merged records**: Col.concept.12 (g10 E104).
 9. **Open disagreements**:
    - (a) From g10 E104: whether this belongs to U0548 The kingdom of God, should be merged into it, or belongs rather with U0698 Sons of light and sons of the day (g10 E58, darkness and light) or with U0541 The devil, the adversary: resisted and overthrown (g10 E53) or U0794 The rulers and authorities in the heavenly places, and the devil (g10 E52). For U0548: the same "kingdom of God" (Col 4:11; Matt 12:28), and Matthew too speaks of the Son's kingdom (13:41; 16:28). For U0698: the light and the darkness of Col 1:12-13, which the Ephesians record of g10 E58 names. For U0541: the two dominions set side by side, as Matt 12:26-28. The Colossians record relates it to the powers and to the inheritance and names no broader concept.
    - (b) From g10 E104: whether "the holy ones" of Col 1:12 are believers or angels is undecided (Col.ws.2).
    - (c) With U0548 The kingdom of God, through its entry g09 24 The kingdom of God and of Christ. g10 judged them related but distinct: both are God calling his people into the kingdom, and the kingdom as Christ's, by the same author (1 Thess 2:12 εἰς τὴν ἑαυτοῦ βασιλείαν καὶ δόξαν; 1 Cor 15:24; Col 1:13; 4:11), but g09 24 is the kingdom of God and of Christ and this unit the transfer into the Son's kingdom; g10 noted that if the list holds the kingdom of the letters as one concept, g09 24 is broader. g09 judged its entry broader: this unit is the transfer of God's people into the kingdom of the Son, and g09's entry contains the kingdom of Christ (2 Pet 1:11 τὴν αἰώνιον βασιλείαν τοῦ κυρίου ἡμῶν); g09 noted that the transfer is held as done here, while entry into the kingdom is to come in its books (2 Pet 1:11; 1 Cor 15:50).
+   - (d) With U0912 The kingdom of Christ (g12.E51). g12 judged them the same idea: the same author on the Lord's rescue into the kingdom of the Son (Col 1:13 ὃς ἐρρύσατο ἡμᾶς ἐκ τῆς ἐξουσίας τοῦ σκότους καὶ μετέστησεν εἰς τὴν βασιλείαν τοῦ υἱοῦ τῆς ἀγάπης αὐτοῦ; 2 Tim 4:18 ῥύσεταί με ὁ κύριος ... καὶ σώσει εἰς τὴν βασιλείαν αὐτοῦ τὴν ἐπουράνιον); g12 noted that Colossians speaks of the transfer as done and 2 Timothy of the saving into it as to come. g10 made no judgement of the pair. Judged by that member only.
+   - (e) With U0548 The kingdom of God, through its entry g11.042 The kingdom of God. g11 judged them related but distinct: both are a passing into a kingdom (Col 1:13 μετέστησεν εἰς τὴν βασιλείαν τοῦ υἱοῦ τῆς ἀγάπης αὐτοῦ; Mark 10:23; Acts 14:22), and Colossians speaks of it as done, of the Son, and out of darkness. g10 made no judgement of the pair. With (a) and (c), this is why the Belongs to field names U0548 as disputed though g10 E104 records it.
 
-### U0826. The Spirit of God on Jesus
+### U0826. I will put my Spirit upon him (θήσω τὸ πνεῦμά μου ἐπ’ αὐτόν)
 
 1. **Name**: I will put my Spirit upon him (θήσω τὸ πνεῦμά μου ἐπ’ αὐτόν).
 2. **Description**: Jesus is conceived from the Holy Spirit, the Spirit of God descends on him at the baptism and leads him into the wilderness, God puts his Spirit on his servant, Jesus casts out demons by the Spirit of God, blasphemy against the Spirit is not forgiven, and disciples are baptised in the name of the Father, the Son and the Holy Spirit (Matt 1:18, 20; 3:16; 4:1; 12:18, 28, 31-32; 28:19).
 3. **Original terms**: πνεῦμα θεοῦ (pneuma theou, "Spirit of God"); πνεῦμα ἅγιον (pneuma hagion, "Holy Spirit"); θήσω τὸ πνεῦμά μου ἐπ’ αὐτόν (thēsō to pneuma mou ep’ auton, "I will put my Spirit on him", 12:18); ἐν πνεύματι θεοῦ (en pneumati theou, "by the Spirit of God", 12:28).
 4. **Includes and excludes**: Includes the gathering of the theme in Matthew 12. Excludes the Spirit given to the disciples beyond Matt 10:20, of which the book says little. Lies near: U0622 The Spirit God has given (the Spirit given to and dwelling in believers).
-5. **Belongs to**: U0363 The Spirit of YHWH (agreed); U0548 The kingdom of God (g10 entry E106: E99).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0363 The Spirit of YHWH [agreed]; U0548 The kingdom of God [recorded: g10 E106; g10 E99].
+6. **Contains**: None.
 7. **Books**: Matthew.
 8. **Merged records**: Matt.P3.concept.29 (g10 E106).
 9. **Open disagreements**:
    - (a) From g10 E106: whether the Spirit on Jesus and the Spirit given to believers (U0622) are narrower forms of one concept of the Spirit of God. g10 found no record of its set stating the broader concept and kept them apart. The joint stage has since agreed that this unit belongs to U0363 The Spirit of YHWH; whether U0622 also belongs there is a matter of that unit's entry.
 
-### U0827. The assembly (ἐκκλησία), the keys, binding and loosing
+### U0827. On this rock I will build my assembly (ἐπὶ ταύτῃ τῇ πέτρᾳ οἰκοδομήσω μου τὴν ἐκκλησίαν); the keys of the kingdom
 
 1. **Name**: On this rock I will build my assembly (ἐπὶ ταύτῃ τῇ πέτρᾳ οἰκοδομήσω μου τὴν ἐκκλησίαν); the keys of the kingdom.
 2. **Description**: Jesus promises to build his assembly on this rock, against which the gates of Hades will not prevail, gives Peter the keys of the kingdom of heaven, and gives binding and loosing on earth, ratified in heaven, first to Peter and then to the disciples, with the assembly as the last step in dealing with a brother who sins (Matt 16:18-19; 18:15-20).
 3. **Original terms**: ἐκκλησία (ekklēsia, "assembly, church"); αἱ κλεῖδες τῆς βασιλείας τῶν οὐρανῶν (hai kleides tēs basileias tōn ouranōn, "the keys of the kingdom of heaven"); δέω ... λύω (deō ... lyō, "bind ... loose"); πύλαι ᾅδου (pylai hadou, "gates of Hades").
 4. **Includes and excludes**: Includes the repetition from singular to plural (Matt 16:19; 18:18) and the promise of presence that follows (18:20). Excludes later church offices, which the book does not name. Lies near: the church as body and as house in the letters (U0795 Christ the head and the church his body; U0583 The spiritual house and holy priesthood), which no record joins to this.
-5. **Belongs to**: U0548 The kingdom of God (g10 entry E107: E99); U0574 The authority of Jesus in word and deed (g10 entry E107: E117).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0548 The kingdom of God [recorded: g10 E107; g10 E99]; U0574 The authority of Jesus in word and deed [recorded: g10 E107; g10 E117].
+6. **Contains**: None.
 7. **Books**: Matthew.
 8. **Merged records**: Matt.P3.concept.31 (g10 E107).
 9. **Open disagreements**:
@@ -89,8 +94,8 @@ How to read an entry:
 2. **Description**: Jesus' own designation of himself, which carries his authority on earth to forgive sins and to judge, his lowliness, his suffering, being handed over and giving his life a ransom, and his rising, and his being seen at the right hand of Power and coming with the clouds of heaven in glory to judge; in John also the Son of Man who descended from heaven and ascends (Matt 8:20; 9:6; 20:18, 28; 24:30; 25:31; 26:64; Mark 2:10; 8:31; 10:45; 14:62; John 1:51; 3:13; 5:27; 6:62).
 3. **Original terms**: ὁ υἱὸς τοῦ ἀνθρώπου (ho huios tou anthrōpou, "the Son of Man"); υἱὸς ἀνθρώπου (huios anthrōpou, "Son of Man", without the article, John 5:27); ἐρχόμενον ἐπὶ / μετὰ τῶν νεφελῶν τοῦ οὐρανοῦ (erchomenon epi / meta tōn nephelōn tou ouranou, "coming on / with the clouds of heaven", Matt 24:30; 26:64; Mark 14:62); καθήμενον ἐκ δεξιῶν τῆς δυνάμεως (kathēmenon ek dexiōn tēs dynameōs, "seated at the right hand of the Power"); ἀναβαίνω / καταβαίνω (anabainō / katabainō, "ascend / descend", John 3:13).
 4. **Includes and excludes**: Includes, in Matthew and Mark, the authority to forgive sins (Matt 9:6; Mark 2:10) and over the sabbath, the announcements of the passion, the service and ransom (Matt 20:28; Mark 10:45), the coming in glory, and the answer at the trial with Dan 7:13 and Ps 110:1 (Matt 26:64; Mark 14:62); in John, the Son of Man on whom heaven is opened, who alone descended and ascends, who is lifted up and glorified, to whom judgement is given because he is Son of Man (5:27 ἐξουσίαν ἔδωκεν αὐτῷ κρίσιν ποιεῖν, ὅτι υἱὸς ἀνθρώπου ἐστίν), who gives the food that endures, and in whom the healed man believes. Excludes the general "sons of men" (Mark 3:28), and any use of the phrase by another speaker to name Jesus: in Matthew only Jesus uses it of himself, and the crowd's words in John 12:34 are a question. Lies near: U0590 Christ exalted over the powers (Christ seated at the right hand, Ps 110:1).
-5. **Belongs to**: none recorded.
-6. **Contains**: U0542 The coming of the Lord: the day of the Son of Man (g11 entry g11.037: g11.038, by the Mark analyst's record); U0846 The lifting up of the Son of Man: the cross as exaltation (g11 entry g11.037: g11.022, recorded by g11, written under g11.021); U0217 The judgment of God (g10 entry E110, named there: E04 Judgement by the Son of Man and the final separation, written in full by g10 under E03); U0788 The handing over (παραδίδωμι) of the Son of Man (g10 entry E110, named there: E39, written in full by g10 under E34).
+5. **Belongs to**: None.
+6. **Contains**: U0542 The coming of the Lord: the day of the Son of Man, the revelation of Jesus Christ [disputed: g11.037; g11.038; g10 E110 and g11.037 with g07.E50]; U0846 The lifting up of the Son of Man: the cross as exaltation [recorded: g11.037; g11.022]; U0217 the judgment of God [recorded: g10 E110; g10 E04]; U0788 The handing over (παραδίδωμι) of the Son of Man [recorded: g10 E110; g10 E39].
 7. **Books**: Matthew, John, Mark.
 8. **Merged records**: Matt.P3.concept.06 (g10 E110); John.P3.concept.30 (g11 g11.037); Mark.P3.concept.son-of-man (g11 g11.037).
 9. **Open disagreements**:
@@ -99,15 +104,16 @@ How to read an entry:
    - (c) From g11 g11.037: Acts 7:56, the Son of Man standing at the right hand of God, is recorded by the Acts analyst under the exaltation (g11.086, in U0590); the Acts analyst compiled no Son of Man concept. Why he stands is handed on (Acts.P3.H-08).
    - (d) With U0542 The coming of the Lord, through its entry g11.038 The coming of the Son of Man, the appearing of the Lord Jesus Christ. g10 judged this unit broader: g11.038 is the coming of the Son of Man in his Father's glory with the angels to gather the elect (Mark 8:38; 13:26-27), which g10 E110 holds (Matt 24:30-31; 25:31 ὅταν δὲ ἔλθῃ ὁ υἱὸς τοῦ ἀνθρώπου ἐν τῇ δόξῃ αὐτοῦ) with the present lowliness and the suffering; g10 noted that g11.038 also holds the appearing of the Lord Jesus Christ in 1 Timothy, which is near g10's E32 (the day of Christ). g11 recorded no judgement of this pair in the joint stage, though its own first-stage entry g11.037 places g11.038 beneath the Son of Man.
    - (e) Within the unit: both members judged the entries the same idea, the same name used only by Jesus, with the same parts in the same verses (Matt 9:6 = Mark 2:10; Matt 20:28 = Mark 10:45; Matt 26:64 = Mark 14:62); both noted that g11.037 adds John's descending and ascending and lifted-up Son of Man (John 3:13), which g10 E110 does not hold, and g10 E110 the homeless Son of Man (Matt 8:20): one concept with each book's parts.
+   - (f) With U0542 The coming of the Lord, through its entry g07.E50. g10 and g07 both judged g10 E110 and g07.E50 related but distinct: g10, because both are the coming of the Son of Man in glory at an hour not known (Luke 12:40; 21:27; Matt 24:30, 44), while g07.E50 is the coming of the Lord and E110 the Son of Man in all his work; g07, because E110 holds the coming within Jesus' self-designation and g07.E50 is the coming itself. g11 judged g11.037 and g07.E50 related but distinct (g11.037 holds the coming as one part, but is the name in all its uses), and g07 made no judgement of that pair. With (d), this is why the Contains field names U0542 as disputed though g11.037 records it.
 
-### U0829. The heart (καρδία) of man
+### U0829. Out of the heart proceed evil thoughts (ἐκ γὰρ τῆς καρδίας ἐξέρχονται διαλογισμοὶ πονηροί, Matt 15:19; ἔσωθεν γὰρ ἐκ τῆς καρδίας τῶν ἀνθρώπων οἱ διαλογισμοὶ οἱ κακοὶ ἐκπορεύονται, Mark 7:21)
 
-1. **Name**: Out of the heart come evil thoughts (ἐκ γὰρ τῆς καρδίας ἐξέρχονται διαλογισμοὶ πονηροί, Matt 15:19; ἐκ τῆς καρδίας τῶν ἀνθρώπων οἱ διαλογισμοὶ οἱ κακοὶ ἐκπορεύονται, Mark 7:21).
+1. **Name**: Out of the heart proceed evil thoughts (ἐκ γὰρ τῆς καρδίας ἐξέρχονται διαλογισμοὶ πονηροί, Matt 15:19; ἔσωθεν γὰρ ἐκ τῆς καρδίας τῶν ἀνθρώπων οἱ διαλογισμοὶ οἱ κακοὶ ἐκπορεύονται, Mark 7:21).
 2. **Description**: The heart is the inner man, the source from which evil thoughts and deeds go out and which defiles a person, which can be dulled, hardened or far from God, and which is the place of treasure, of the word sown, of faith without doubting, of forgiveness from the heart and of the love of God with the whole heart (Matt 5:8, 28; 6:21; 13:15, 19; 15:8, 18-19; 18:35; Mark 2:6-8; 3:5; 6:52; 7:6, 19-23; 11:23; 12:30, 33).
-3. **Original terms**: καρδία (kardia, "heart"); ἐκ τῆς καρδίας ἐξέρχονται / ἐκπορεύονται (ek tēs kardias exerchontai / ekporeuontai, "they come out of the heart"); κοινοῖ τὸν ἄνθρωπον (koinoi ton anthrōpon, "defiles the man"); ἡ καρδία αὐτῶν πόρρω ἀπέχει ἀπ’ ἐμοῦ (hē kardia autōn porrō apechei ap’ emou, "their heart is far from me", Matt 15:8; Mark 7:6, from Isa 29:13).
+3. **Original terms**: καρδία (kardia, "heart"); ἐκ τῆς καρδίας ἐξέρχονται / ἐκπορεύονται (ek tēs kardias exerchontai / ekporeuontai, "they come out of the heart"); διαλογισμοὶ πονηροί (dialogismoi ponēroi, "evil thoughts", Matt 15:19); οἱ διαλογισμοὶ οἱ κακοί (hoi dialogismoi hoi kakoi, "the evil thoughts", Mark 7:21); κοινοῖ τὸν ἄνθρωπον (koinoi ton anthrōpon, "defiles the man"); ἡ δὲ καρδία αὐτῶν πόρρω ἀπέχει ἀπ’ ἐμοῦ (hē de kardia autōn porrō apechei ap’ emou, "their heart is far from me", Matt 15:8; Mark 7:6, from Isa 29:13).
 4. **Includes and excludes**: Includes the heart as source of thought, will and love; its hardening; its distance in worship with the lips, in the dispute about washing opened with Isa 29:13; its faith; and the love of God with the whole heart (Mark 12:30). Excludes the body and physical defilement by foods: food enters the stomach, not the heart (Matt 15:11, 17-20; Mark 7:19). Lies near: U0817 Human tradition and decrees against Christ (Col 2:22 takes up Isa 29:13 against human tradition); U0581 Hypocrisy: the leaven of the Pharisees.
-5. **Belongs to**: none recorded.
-6. **Contains**: U0838 Hardening: seeing without perceiving, hearing without understanding (g11 entry g11.061: g11.008, by the Mark analyst's record; written by g11 under g11.007).
+5. **Belongs to**: None.
+6. **Contains**: U0838 Hardening: seeing without perceiving, hearing without understanding [recorded: g11.061; g11.008].
 7. **Books**: Matthew, Mark.
 8. **Merged records**: Matt.P3.concept.14 (g10 E112); Mark.P3.concept.heart (g11 g11.061).
 9. **Open disagreements**:
@@ -115,14 +121,14 @@ How to read an entry:
    - (b) With U0155 The heart, through its entry g02.E042 The heart: a heart to fear, the heart circumcised. g11 judged them the same idea: the heart as the seat of love, knowledge and choice, loving YHWH with all the heart (Deut 6:5, quoted in Mark 12:30), and Deut 10:16 וּמַלְתֶּם אֵת עָרְלַת לְבַבְכֶם וְעָרְפְּכֶם לֹא תַקְשׁוּ עוֹד, set against the hardened heart of Mark 3:5; 6:52; g11 noted that g02.E042 is defined also by the heart's circumcision by YHWH, which Mark does not have. g02 recorded no judgement of the pair.
    - (c) With U0155 The heart, through its entry G05-031 The heart: turned or whole, stubborn, deceitful, and tested by YHWH. g11 judged them the same idea: Jer 17:9 עָקֹב הַלֵּב מִכֹּל וְאָנֻשׁ הוּא, the heart turned or whole, stubborn, tested by YHWH, against the evil thoughts out of the heart (Mark 7:21), the hardened heart (3:5) and the whole heart (12:30). g05 judged them related but distinct, citing the heart hardened or far from God and the heart with which God is loved wholly (Mark 7:6, 21; 12:30) against Jer 5:23 לֵב סוֹרֵר וּמוֹרֶה and 1 Kgs 8:61 לֵבָב שָׁלֵם.
 
-### U0830. Faith and little faith (ὀλιγόπιστος)
+### U0830. O ye of little faith (ὀλιγόπιστοι); great is thy faith
 
-1. **Name**: You of little faith (ὀλιγόπιστοι); great is your faith.
+1. **Name**: O ye of little faith (ὀλιγόπιστοι); great is thy faith.
 2. **Description**: Jesus finds faith in the centurion, the woman, the blind and the Canaanite, rebukes the disciples' little faith in the storm, on the water and about bread, and their doubt returns at the last mountain together with worship (Matt 6:30; 8:10, 26; 14:31; 15:28; 16:8; 17:20; 28:17).
 3. **Original terms**: πίστις (pistis, "faith"); πιστεύω (pisteuō, "believe"); ὀλιγόπιστος (oligopistos, "of little faith"); ὀλιγοπιστία (oligopistia, "littleness of faith"); διστάζω (distazō, "doubt").
 4. **Includes and excludes**: Includes faith always directed to Jesus' power and word. Excludes faith as assent to a set of statements. Lies near: faith in the letters (U0662 Justification and righteousness before God; U0703 Faith, love and hope), which those records state in other settings.
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: U0551 Faith that saves, shown in what it does [disputed: g08.E40 with g10 E113].
+6. **Contains**: None.
 7. **Books**: Matthew.
 8. **Merged records**: Matt.P3.concept.17 (g10 E113).
 9. **Open disagreements**:
@@ -130,54 +136,54 @@ How to read an entry:
    - (b) With U0551, through its entry g11.013 Believing, and unbelief. g10 judged them related but distinct: both are trust in Jesus and in God set against fear and unbelief, in the same accounts (Mark 4:40 τί δειλοί ἐστε; οὔπω ἔχετε πίστιν; 9:23-24; 11:22-23; Matt 8:26 τί δειλοί ἐστε, ὀλιγόπιστοι; 17:20; 21:21), but g11.013 is believing and unbelief with John's believing in the name; g10 noted that the Mark part of g11.013 is the same idea, and the John part is believing that Jesus is the Christ. g11 judged them the same idea: faith directed to Jesus' power and word, found in outsiders and lacking in the disciples (Matt 8:10; 15:28; 8:26; Mark 4:40; 9:23-24; 11:22 ἔχετε πίστιν θεοῦ).
    - (c) With U0551, through its entry g08.E40 Faith (πίστις). g10 judged them related but distinct: both use πίστις of trust in God's word and power (Heb 11:1, 6 χωρὶς δὲ πίστεως ἀδύνατον εὐαρεστῆσαι; Gal 3:6-14; Matt 8:10; 17:20), but g08.E40 is faith by which a man is justified and endures, and this unit the faith Jesus finds or rebukes as little; g10 asked the joint list to decide whether faith in the Gospels and in the letters is one concept. g08 judged its entry broader: faith as trust in God that acts and endures (Heb 11:1, 6), within which Matthew's measure of faith (Matt 8:26; 14:31) falls.
    - Since all three of these entries are in one unit, U0551, the members' views amount to the question whether this unit belongs to U0551, is one with it, or stands beside it.
-### U0831. Stumbling and falling away (σκανδαλίζω)
+### U0831. Blessed is whoever is not caused to stumble in me (μακάριός ἐστιν ὃς ἐὰν μὴ σκανδαλισθῇ ἐν ἐμοί)
 
-1. **Name**: Blessed is he who does not stumble over me (μακάριός ἐστιν ὃς ἐὰν μὴ σκανδαλισθῇ ἐν ἐμοί).
+1. **Name**: Blessed is whoever is not caused to stumble in me (μακάριός ἐστιν ὃς ἐὰν μὴ σκανδαλισθῇ ἐν ἐμοί).
 2. **Description**: People take offence at Jesus, the shallow hearer falls away under trouble, the disciples fall away on the night of the arrest, many fall away in the last trials, causing a little one to stumble is warned against, and Peter is called a stumbling block (Matt 11:6; 13:21, 57; 16:23; 18:6-9; 24:10; 26:31-33).
 3. **Original terms**: σκανδαλίζω (skandalizō, "cause to stumble, take offence, fall away"); σκάνδαλον (skandalon, "stumbling block").
 4. **Includes and excludes**: Includes the Son of Man gathering out all σκάνδαλα at the end (Matt 13:41). Excludes mere annoyance (Matt ws.15). Lies near: the stumbling of Israel (Rom 9:32-33; 11:9, 11), compiled in no Romans record as such.
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: Matthew.
 8. **Merged records**: Matt.P3.concept.25 (g10 E116).
 9. **Open disagreements**: None recorded, in the first-stage entry or in the joint stage.
 
-### U0832. The worship (προσκυνέω) of Jesus
+### U0832. They worshipped him (προσεκύνησαν αὐτῷ)
 
 1. **Name**: They worshipped him (προσεκύνησαν αὐτῷ).
 2. **Description**: The magi fall down and worship the child, the disciples in the boat worship and confess the Son of God, and the women and the Eleven worship the risen Jesus, while Jesus answers the tempter that worship belongs to God alone (Matt 2:11; 4:9-10; 14:33; 28:9, 17).
-3. **Original terms**: προσκυνέω (proskyneō, "worship, bow down before"); κύριον τὸν θεόν σου προσκυνήσεις (kyrion ton theon sou proskynēseis, "you shall worship the Lord your God", Matt 4:10).
+3. **Original terms**: προσκυνέω (proskyneō, "worship, bow down before"); κύριον τὸν θεόν σου προσκυνήσεις (kyrion ton theon sou proskynēseis, "thou shalt worship the Lord thy God", Matt 4:10).
 4. **Includes and excludes**: Includes the contrast, the text's own, between the tempter's demand and the worship given to Jesus at the beginning and end of the book. Excludes mere bowing in request, which the verb can also mean (Matt 8:2; 9:18; 15:25; 20:20). Lies near: U0739 Jesus Christ, the one Lord, named with the one God (every knee bowing in the name of Jesus, Phil 2:10).
-5. **Belongs to**: none recorded.
-6. **Contains**: none recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: Matthew.
 8. **Merged records**: Matt.P3.concept.32 (g10 E118).
 9. **Open disagreements**:
    - (a) From g10 E118: whether Matthew means the worship due to God at Matt 2:11 cannot be settled from that verse alone; the book record says 4:10 and 28:17 weigh toward it.
    - (b) From g10 E118: whether Phil 2:10-11 (in U0739) takes up the same idea was left to the joint merge; no joint judgement in the batch joins them.
 
-### U0833. The Word, who was with God and was God, and became flesh
+### U0833. The Word (ὁ λόγος), who was with God and was God, through whom all was made, and who became flesh
 
 1. **Name**: The Word (ὁ λόγος), who was with God and was God, through whom all was made, and who became flesh.
 2. **Description**: The one whom the prologue names ὁ λόγος was in the beginning with God and was God, made all things, and became flesh and dwelt among men, so that his glory was seen (John 1:1-3, 14).
 3. **Original terms**: ὁ λόγος (ho logos, "the Word"); ἐν ἀρχῇ (en archē, "in the beginning"); σὰρξ ἐγένετο (sarx egeneto, "became flesh"); ἐσκήνωσεν (eskēnōsen, "dwelt, pitched his tent").
 4. **Includes and excludes**: Includes the Word as personal and eternal, with God and God, the agent of creation, and the one who became flesh. Excludes λόγος in its ordinary sense of a saying or message (John 4:37; 15:3), and any notion of an intermediary less than God, which 1:1c excludes. Near it but outside it: U0565 The Father and the Son: Jesus as Son of God, with which the book identifies the same one without using λόγος after the prologue.
-5. **Belongs to**: none recorded.
-6. **Contains**: U0834 The Son makes the unseen Father known (g11 entry g11.001: g11.002, by the John analyst's record); U0835 ἐγώ εἰμι (g11 entry g11.001: g11.003, by the John analyst's record John.P3.concept.05, which places itself here, though John.P3.concept.01 lists only concept 02 under contains).
+5. **Belongs to**: None.
+6. **Contains**: U0834 The Son makes the unseen Father known [recorded: g11.001; g11.002]; U0835 ἐγώ εἰμι: Jesus names himself with the self-designation of the LORD [recorded: g11.001; g11.003].
 7. **Books**: John.
 8. **Merged records**: John.P3.concept.01 (g11 g11.001).
 9. **Open disagreements**:
    - (a) From g11 g11.001: the John analyst's record of the Word's relation to God's creative speech (Gen 1:1-3; Ps 33:6, recorded as not a link) is left for the concept study.
-   - (b) From g11 g11.001 (by the John analyst's records): whether ἐγώ εἰμι (U0835) belongs to this unit; John.P3.concept.05 places itself here, and John.P3.concept.01 does not list it.
+   - (b) A note of g11 g11.001, not a disagreement: John.P3.concept.05 (ἐγώ εἰμι, U0835) places itself beneath this concept, though John.P3.concept.01 lists only concept 02 under its contains; g11 records U0835 as contained here, and no member judged otherwise.
 
-### U0834. The Son makes the unseen Father known
+### U0834. The Son makes the unseen Father known; he that has seen the Son has seen the Father
 
-1. **Name**: The Son makes the unseen Father known; whoever has seen the Son has seen the Father.
-2. **Description**: No one has ever seen God, and the only one who is at the Father's side has made him known, so that whoever has seen Jesus has seen the Father (John 1:18; 14:9).
-3. **Original terms**: ἐξηγήσατο (exēgēsato, "he made [him] known", John 1:18); ὁ ἑωρακὼς ἐμὲ ἑώρακεν τὸν πατέρα (ho heōrakōs eme heōraken ton patera, "whoever has seen me has seen the Father", 14:9); ἐφανέρωσά σου τὸ ὄνομα (ephanerōsa sou to onoma, "I made your name manifest", 17:6).
+1. **Name**: The Son makes the unseen Father known; he that has seen the Son has seen the Father.
+2. **Description**: No one has ever seen God, and the only one who is at the Father's side has made him known, so that he that has seen Jesus has seen the Father (John 1:18; 14:9).
+3. **Original terms**: ἐξηγήσατο (exēgēsato, "he made [him] known", John 1:18); ὁ ἑωρακὼς ἐμὲ ἑώρακεν τὸν πατέρα (ho heōrakōs eme heōraken ton patera, "he that hath seen me hath seen the Father", 14:9); ἐφανέρωσά σου τὸ ὄνομα (ephanerōsa sou to onoma, "I made your name manifest", 17:6).
 4. **Includes and excludes**: Includes the revelation of the Father by and in the Son, in his words, works and person; knowing the Son as knowing the Father; the making known of the Father's name. Excludes any sight of God apart from the Son (John 1:18 and 6:46 deny it), and revelation by the Spirit as a separate source (16:14). Near it but outside it: U0886 The only God, King of the ages, where 1 Tim 6:16 says of God what John 1:18 says, without the Son as revealer.
-5. **Belongs to**: U0833 The Word, who was with God and was God (g11 entry g11.002: g11.001, by the John analyst's record); U0565 The Father and the Son: Jesus as Son of God (g11 entry g11.002: g11.046, recorded by g11 from the wording of the Son and the Father, ὁ ὢν εἰς τὸν κόλπον τοῦ πατρός, John 1:18; ὁ ἑωρακὼς ἐμὲ ἑώρακεν τὸν πατέρα, 14:9).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0833 The Word, who was with God and was God, and became flesh [recorded: g11.002; g11.001]; U0565 The Father and the Son: Jesus as Son of God [disputed: g11.002; g11.046; g10 E109 with g11.002].
+6. **Contains**: None.
 7. **Books**: John.
 8. **Merged records**: John.P3.concept.02 (g11 g11.002).
 9. **Open disagreements**:
@@ -185,55 +191,55 @@ How to read an entry:
    - (b) With U0565, through its entry g10 E109 The Son and the Father: the Son known by the Father and revealing him. g11 judged its entry narrower: Matt 11:27 οὐδὲ τὸν πατέρα τις ἐπιγινώσκει εἰ μὴ ὁ υἱὸς καὶ ᾧ ἐὰν βούληται ὁ υἱὸς ἀποκαλύψαι states the idea of John 1:18, and E109 also holds the voice from heaven and the confession and testing of the Son of God, so it is the broader concept; g11 noted that E109 may be the same idea as g11.046, under which g11 already placed g11.002. g10 judged them related but distinct: both make the Son the one who reveals the Father whom no one else knows, but E109's centre is the naming of the Son by the voice; g10 noted that Matt 11:27 is the same idea as g11.002.
    - (c) With U0565, through its entry g07.E76 The Father and the Son: Jesus as Son of God. g11 judged its entry narrower: Luke 10:22 τίς ἐστιν ὁ πατὴρ εἰ μὴ ὁ υἱὸς καὶ ᾧ ἐὰν βούληται ὁ υἱὸς ἀποκαλύψαι is the saying of Matt 11:27 and states what John 1:18 states, and g07.E76 is the broader concept of the Father and the Son (Luke 1:35; 3:22; 9:35; 22:29; 23:46). g07 recorded no judgement of the pair.
    - Views (b) and (c) agree with the relation g11's first-stage entry records (this unit belongs to U0565); they are kept here because each pair was judged by one side only or differently.
-### U0835. ἐγώ εἰμι: Jesus names himself with the self-designation of the LORD
+### U0835. ἐγώ εἰμι ("I am")
 
 1. **Name**: ἐγώ εἰμι ("I am").
 2. **Description**: Jesus uses the absolute "I am" of himself, as the LORD does in Isaiah, so that belief that "I am" is demanded and his being is set against Abraham's coming into being (John 8:24, 28, 58; 13:19; 18:5-8).
-3. **Original terms**: ἐγώ εἰμι (egō eimi, "I am"), absolute; πρὶν Ἀβραὰμ γενέσθαι ἐγὼ εἰμί (prin Abraam genesthai egō eimi, "before Abraham came to be, I am", John 8:58).
+3. **Original terms**: ἐγώ εἰμι (egō eimi, "I am"), absolute; πρὶν Ἀβραὰμ γενέσθαι ἐγὼ εἰμί (prin Abraam genesthai egō eimi, "before Abraham was, I am", John 8:58).
 4. **Includes and excludes**: Includes the absolute uses at John 8:24, 28, 58; 13:19; 18:5-8, taking up the Greek of Isa 43:10. Excludes the ordinary "it is I" (9:9), the uses at 4:26 and 6:20, which the analyst does not count as absolute, and the sayings with a predicate (bread, light, door, shepherd, way, vine), which are recorded under the concept each names.
-5. **Belongs to**: U0833 The Word, who was with God and was God, and became flesh (g11 entry g11.003: g11.001, by the John analyst's record John.P3.concept.05).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0833 The Word, who was with God and was God, and became flesh [recorded: g11.003; g11.001].
+6. **Contains**: None.
 7. **Books**: John.
 8. **Merged records**: John.P3.concept.05 (g11 g11.003).
 9. **Open disagreements**:
    - (a) From g11 g11.003: Mark has ἐγώ εἰμι at 6:50 (on the sea, with "do not fear") and 14:62 (before the high priest); the Mark analyst records 14:62 under the Christ (Mark.P3.concept.christ, "Owned: Ἐγώ εἰμι") and compiles no record of the absolute use. Whether Mark 6:50 and 14:62 belong to this concept is open for the concept study; no record places them here.
 
-### U0836. Living water: the gift Jesus gives, which is the Spirit
+### U0836. Living water (ὕδωρ ζῶν)
 
 1. **Name**: Living water (ὕδωρ ζῶν).
-2. **Description**: Jesus gives water that ends thirst and becomes a spring welling up to eternal life, and the narrator says he spoke of the Spirit (John 4:10-14; 7:37-39).
-3. **Original terms**: ὕδωρ ζῶν (hydōr zōn, "living water"); διψάω (dipsaō, "thirst"); πηγὴ ὕδατος ἁλλομένου εἰς ζωὴν αἰώνιον (pēgē hydatos hallomenou eis zōēn aiōnion, "a spring of water welling up to eternal life", 4:14).
+2. **Description**: Jesus gives water that ends thirst and becomes a spring of water leaping up into eternal life, and the narrator says he spoke of the Spirit (John 4:10-14; 7:37-39).
+3. **Original terms**: ὕδωρ ζῶν (hydōr zōn, "living water"); διψάω (dipsaō, "thirst"); πηγὴ ὕδατος ἁλλομένου εἰς ζωὴν αἰώνιον (pēgē hydatos hallomenou eis zōēn aiōnion, "a spring of water leaping up into eternal life", 4:14).
 4. **Includes and excludes**: Includes the water Jesus gives, the invitation to the thirsty, and the narrator's gloss that it is the Spirit (John 7:39). Excludes the water of purification (2:6) and of baptism (1:26; 3:23) except as set beside his gift, and the blood and water of 19:34.
-5. **Belongs to**: U0580 This age and the age to come; eternal life inherited (g11 entry g11.005: g11.004, by the John analyst's record); U0363 The Spirit of YHWH (g11 entry g11.005: g11.025, by the John analyst's record, named there).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0580 This age and the age to come; eternal life inherited [recorded: g11.005; g11.004]; U0363 The Spirit of YHWH [recorded: g11.005; g11.025]; U0917 Life: the tree, the water and the book of life, against the second death [disputed: g11.005 with g12 E60].
+6. **Contains**: None.
 7. **Books**: John.
 8. **Merged records**: John.P3.concept.18 (g11 g11.005).
 9. **Open disagreements**:
    - (a) From g11 g11.005: the agent of "out of his belly" (John 7:38) is undecided (John H-03); it does not change what the concept is.
    - (b) With U0917 Life: the tree, the water and the book of life, against the second death (g12.E60). g11 judged its entry narrower: the water of life is given freely to the thirsty at both ends, with the same invitation (thirst, come, drink, freely) and image (spring, water, life): John 7:37 ἐάν τις διψᾷ ἐρχέσθω πρός με καὶ πινέτω; 4:14; Rev 21:6 ἐγὼ τῷ διψῶντι δώσω ἐκ τῆς πηγῆς τοῦ ὕδατος τῆς ζωῆς δωρεάν; 22:17 ὁ διψῶν ἐρχέσθω, ὁ θέλων λαβέτω ὕδωρ ζωῆς δωρεάν; g12.E60 holds also the tree and the book of life. g12 judged them related but distinct, on the same passages, because John names the water as the Spirit (7:39) and Revelation does not. g11 noted that in Rev 22:17 τὸ πνεῦμα καὶ ἡ νύμφη λέγουσιν· Ἔρχου, and that whether Revelation's water is the same gift is for the concept study.
 
-### U0837. The bread: the loaves Jesus gives, and the bread that is himself
+### U0837. The bread (ὁ ἄρτος): the loaves Jesus gives, and the bread of life that is his flesh, his body
 
 1. **Name**: The bread (ὁ ἄρτος): the loaves Jesus gives, and the bread of life that is his flesh, his body.
 2. **Description**: Jesus feeds the crowds with bread that the disciples do not understand, and gives as bread himself, his flesh for the life of the world and his body at the supper (Mark 6:41-52; 8:14-21; 14:22; John 6:26-58).
 3. **Original terms**: ἄρτος (artos, "bread, loaf"); ὁ ἄρτος τῆς ζωῆς (ho artos tēs zōēs, "the bread of life"); ὁ ἄρτος ἐκ τοῦ οὐρανοῦ (ho artos ek tou ouranou, "the bread from heaven"); ἡ σάρξ μου (hē sarx mou, "my flesh", John 6:51); τὸ σῶμά μου (to sōma mou, "my body", Mark 14:22); τρώγω (trōgō, "eat"); the verbs λαβὼν ... εὐλογήσας / εὐχαριστήσας ... ἔκλασεν ... ἐδίδου (labōn ... eulogēsas / eucharistēsas ... eklasen ... edidou, "taking ... blessing / giving thanks ... he broke ... he gave").
 4. **Includes and excludes**: Includes, in John, Jesus as the true bread from heaven given by the Father, received by coming and believing and by eating his flesh and drinking his blood, set against the manna; in Mark, the loaves of the two feedings, which the disciples do not understand (Mark 6:52; 8:14-21), the children's bread given to the gentile woman (7:27-28), and the bread that is his body (14:22). The texts join the two records: the crowd seeks him for the loaves, not the signs (John 6:26), as the disciples do not understand about the loaves (Mark 8:17-21); the bread Jesus gives is ἡ σάρξ μου (John 6:51), and at the supper τοῦτό ἐστιν τὸ σῶμά μου (Mark 14:22). Excludes bread as a matter of washing (Mark 7:2, 5), and the bread of the feeding as such where John 6:26 sets it apart. John names no rite. Near it but outside it: U0881 The breaking of bread of the believers in Acts.
-5. **Belongs to**: U0580 This age and the age to come; eternal life inherited (g11 entry g11.006: g11.004, by the John analyst's record John.P3.concept.19).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0580 This age and the age to come; eternal life inherited [recorded: g11.006; g11.004].
+6. **Contains**: None.
 7. **Books**: John, Mark.
 8. **Merged records**: John.P3.concept.19 (g11 g11.006); Mark.P3.concept.bread (g11 g11.006).
 9. **Open disagreements**:
    - (a) From g11 g11.006: the Mark record ties the bread to the nations (Mark 7:27-28) and to hardening (6:52); the John record ties it to eternal life. g11's merge rests on the shared feeding and on "my flesh" / "my body"; whether the Markan loaves of the feedings and the Johannine bread of life are one concept, or the bread of life is a narrower concept within the Markan bread, is open.
    - (b) From g11 g11.006: whether the believers' breaking of bread in Acts (U0881) belongs to this concept is open (see U0881).
 
-### U0838. Hardening: seeing without perceiving, hearing without understanding
+### U0838. Hardening of heart: those who see and do not perceive, who hear and do not understand, as Isaiah foretold
 
 1. **Name**: Hardening of heart: those who see and do not perceive, who hear and do not understand, as Isaiah foretold.
 2. **Description**: The text says, in Isaiah's words, that the people's eyes are blinded and their heart hardened, so that they see and do not perceive and hear and do not understand, lest they turn (Mark 4:12; John 12:40; Acts 28:26-27, each from Isa 6:9-10).
-3. **Original terms**: πώρωσις τῆς καρδίας, πεπωρωμένη καρδία (pōrōsis tēs kardias, pepōrōmenē kardia, "hardness of heart, hardened heart"); σκληροκαρδία (sklērokardia, "hardness of heart"); βλέποντες ... μὴ ἴδωσιν (blepontes ... mē idōsin, "seeing ... they may not perceive"); τυφλός (typhlos, "blind"); τετύφλωκεν (tetyphlōken, "he has blinded", John 12:40); ἐπαχύνθη ἡ καρδία (epachynthē hē kardia, "the heart has grown dull", Acts 28:27); ἀκοῇ ἀκούσετε καὶ οὐ μὴ συνῆτε (akoē akousete kai ou mē synēte, "you will hear with hearing and not understand", Acts 28:26); σκληροτράχηλοι καὶ ἀπερίτμητοι καρδίαις καὶ τοῖς ὠσίν (sklērotrachēloi kai aperitmētoi kardiais kai tois ōsin, "stiff-necked and uncircumcised in hearts and ears", Acts 7:51).
+3. **Original terms**: πώρωσις τῆς καρδίας, πεπωρωμένη καρδία (pōrōsis tēs kardias, pepōrōmenē kardia, "hardness of heart, hardened heart"); σκληροκαρδία (sklērokardia, "hardness of heart"); βλέποντες ... μὴ ἴδωσιν (blepontes ... mē idōsin, "seeing ... they may not perceive"); τυφλός (typhlos, "blind"); τετύφλωκεν (tetyphlōken, "he has blinded", John 12:40); ἐπαχύνθη ἡ καρδία (epachynthē hē kardia, "the heart was made thick", Acts 28:27); ἀκοῇ ἀκούσετε καὶ οὐ μὴ συνῆτε (akoē akousete kai ou mē synēte, "you will hear with hearing and not understand", Acts 28:26); σκληροτράχηλοι καὶ ἀπερίτμητοι καρδίαις καὶ τοῖς ὠσίν (sklērotrachēloi kai aperitmētoi kardiais kai tois ōsin, "stiff-necked and uncircumcised in hearts and ears", Acts 7:51).
 4. **Includes and excludes**: Includes the heart's refusal or failure to perceive what God shows: in the opponents (Mark 3:5), in those outside (Mark 4:12), in the disciples after the loaves (Mark 6:52; 8:17-18), in Israel under the law of divorce (Mark 10:5), in the eleven rebuked by the risen Lord (Mark 16:14); the blindness of those who claim to see (John 9:39-41) and the blinding of John 12:40; the Jews of Rome who do not believe (Acts 28:24-27), with Stephen's "uncircumcised in heart and ears" and the stopping of ears (Acts 7:51, 57). All three books cite Isa 6:9-10 at this point. Excludes physical blindness or deafness as such, though Mark sets the healings of eyes and ears beside it and John 9 enacts it in the giving of sight; excludes a judgement on every Jew, since some were persuaded (Acts 28:24).
-5. **Belongs to**: U0371 Light and darkness (g11 entry g11.008: g11.007, by the John analyst's record John.P3.concept.23); U0829 The heart (καρδία) of man (g11 entry g11.008: g11.061, by the Mark analyst's record Mark.P3.concept.hardening, named there); U0571 The prophet sent and rejected (g11 entry g11.008: g11.094 The rejected deliverer and the people who resist the Holy Spirit, by the Acts analyst's record Acts.P3.concept.22, named there).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0371 Light and darkness [recorded: g11.008; g11.007]; U0829 The heart (καρδία) as the source of what defiles and of understanding [recorded: g11.008; g11.061]; U0571 The prophet sent and rejected [recorded: g11.008; g11.094]; U0355 Hardening and its reversal [disputed: g04.35 with g11.008]; U0576 Hidden from them: not understanding, and the opening of eyes and mind [disputed: g10 E105 with g11.008]; U0724 The mind (νόημα) hardened, blinded and corrupted, or taken captive to obey Christ [disputed: g09 16.2 with g11.008].
+6. **Contains**: None.
 7. **Books**: John, Mark, Acts.
 8. **Merged records**: John.P3.concept.23 (g11 g11.008); Mark.P3.concept.hardening (g11 g11.008); Acts.P3.concept.22 (g11 g11.008).
 9. **Open disagreements**:
@@ -248,21 +254,22 @@ How to read an entry:
 2. **Description**: Evidence is set before others which they must answer: the cleansed leper's offering, the dust shaken off against a town that refuses, and the disciples standing before governors and kings for Jesus' sake (Mark 1:44; 6:11; 13:9).
 3. **Original terms**: εἰς μαρτύριον αὐτοῖς (eis martyrion autois, "as a testimony to them"); μαρτυρία (martyria, "testimony"; of the false testimony at the trial, Mark 14:55-59).
 4. **Includes and excludes**: Includes the three uses of the phrase and, by contrast, the false testimony against Jesus that does not agree (Mark 14:55-59). Excludes true testimony in the trial, which no one gives.
-5. **Belongs to**: U0578 Witnesses of these things (g11 entry g11.010: g11.009 Witness, recorded by g11 from Mark 13:9 ἐπὶ ἡγεμόνων καὶ βασιλέων σταθήσεσθε ἕνεκεν ἐμοῦ εἰς μαρτύριον αὐτοῖς, the disciples' testimony for Jesus' sake before rulers, the setting of Acts 9:15; 23:11; 26).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0578 Witnesses of these things [disputed: g11.010; g11.009; g11.010 with g07.E91].
+6. **Contains**: None.
 7. **Books**: Mark.
 8. **Merged records**: Mark.P3.concept.testimony (g11 g11.010).
 9. **Open disagreements**:
-   - (a) From g11 g11.010: whether this record belongs under witness (U0578), or is a distinct concept of evidence set before others: Mark 1:44 (the offering to the priest) and 6:11 (the dust) are not witness to Jesus in the sense of U0578, while 13:9 is.
+   - (a) From g11 g11.010: whether this record belongs under witness (U0578), or is a distinct concept of evidence set before others: Mark 1:44 (the offering to the priest) and 6:11 (the dust) are not witness to Jesus in the sense of U0578, while 13:9 is. Kept open.
+   - (b) With U0578 Witnesses of these things, through its entry g07.E91. g11 judged g11.010 and g07.E91 related but distinct: Luke 21:13 ἀποβήσεται ὑμῖν εἰς μαρτύριον is the saying of Mark 13:9, but Mark 1:44 and 6:11 in g11.010 are not witness to Jesus, so that g11.010 as a whole is not within g07.E91. g07 made no judgement of the pair. With (a), this is why the Belongs to field names U0578 as disputed though g11.010 records it.
 
-### U0840. God raised Jesus from the dead
+### U0840. God raised Jesus from the dead (ὁ θεὸς ἀνέστησεν; ἤγειρεν ἐκ νεκρῶν)
 
 1. **Name**: God raised Jesus from the dead (ὁ θεὸς ἀνέστησεν; ἤγειρεν ἐκ νεκρῶν).
 2. **Description**: God raised the crucified Jesus, loosing the pains of death so that he did not see corruption, reversing the verdict of those who killed him (Acts 2:24, 31; 3:15; 4:10; 13:30-37).
 3. **Original terms**: ὁ θεὸς ἀνέστησεν (ho theos anestēsen, "God raised up"); ἤγειρεν ἐκ νεκρῶν (ēgeiren ek nekrōn, "raised from the dead"); ἀνάστασις (anastasis, "resurrection"); οὐκ εἶδεν διαφθοράν (ouk eiden diaphthoran, "did not see corruption", 13:37).
 4. **Includes and excludes**: Includes God's act of raising Jesus, the contrast "you killed ... God raised", the resurrection as fulfilment of the promise to the fathers and of the Scriptures (Ps 16:10; 2:7; Isa 55:3), and as God's proof that Jesus is the appointed judge (Acts 17:31). Excludes the general resurrection of the dead, except where the book joins them (4:2; 17:31; 26:8, 23).
-5. **Belongs to**: U0377 Death swallowed up; the resurrection of the dead (agreed; also g11 entry g11.011: g11.065 The resurrection of the dead, the hope of Israel, by the Acts analyst's record Acts.P3.concept.16, named there); U0578 Witnesses of these things (g11 entry g11.011: g11.009 Witness, by the Acts analyst's record).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0377 Death swallowed up, and the dead who awake from the dust [agreed]; U0578 Witnesses of these things [recorded: g11.011; g11.009].
+6. **Contains**: None.
 7. **Books**: Acts.
 8. **Merged records**: Acts.P3.concept.05 (g11 g11.011).
 9. **Open disagreements**:
@@ -274,22 +281,22 @@ How to read an entry:
 2. **Description**: Timothy confessed the good confession before many witnesses, as Christ Jesus bore witness to the good confession before Pontius Pilate (1 Tim 6:12-13).
 3. **Original terms**: ὁμολογέω τὴν καλὴν ὁμολογίαν (homologeō tēn kalēn homologian, "confess the good confession"); μαρτυρέω (martyreō, "bear witness", 6:13); ὁμολογουμένως (homologoumenōs, "confessedly", 3:16).
 4. **Includes and excludes**: Includes Timothy's confession before many witnesses, Christ's witness before Pilate, and the church's confession of the mystery (1 Tim 3:16). Excludes confession of sins.
-5. **Belongs to**: U0578 Witnesses of these things (g11 entry g11.012: g11.009 Witness, recorded by g11 from τοῦ μαρτυρήσαντος ἐπὶ Ποντίου Πιλάτου τὴν καλὴν ὁμολογίαν, 1 Tim 6:13, which names the event in which Jesus says he came ἵνα μαρτυρήσω τῇ ἀληθείᾳ, John 18:37); U0647 What was heard from the beginning: the faith once delivered (g11 entry g11.012: g11.014 The faith, recorded by g11 because the 1 Timothy record of the faith gives "the good confession" as its confession, 6:12; named there).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0578 Witnesses of these things [recorded: g11.012; g11.009]; U0647 What was heard from the beginning: the faith once delivered [recorded: g11.012; g11.014].
+6. **Contains**: None.
 7. **Books**: 1 Timothy.
 8. **Merged records**: 1Tim.con.25 (g11 g11.012).
 9. **Open disagreements**:
    - (a) From g11 g11.012: the 1 Timothy analyst places the record under no broader concept; both relations above are g11's. The kind of the relation of 1 Tim 6:13 to the trial before Pilate is handed on (1Tim.ho.2); g11 records only the shared wording μαρτυρέω and the event.
-   - (b) This unit lies near U0895 Confessing Christ and not denying him (g12.E07, from 2 Timothy and Revelation); no member judged the pair in the joint stage, and nothing here joins them.
+   - (b) With U0895 Confessing Christ and not denying him (g12.E07, from 2 Timothy and Revelation). g11 and g12 both judged g11.012 and g12.E07 related but distinct, and nothing here joins them. g11: both are confession of Christ before men under threat (1 Tim 6:12; Matt 10:32; 2 Tim 2:12), but g12.E07's idea is Christ's answering confession or denial, which 1 Tim 6:12-13 does not state. g12: both speak of confessing before others with Christ's own witness as its ground (1 Tim 6:12-13; Rev 1:5; 2:13; 3:5), but g11.012 names no answering confession or denial by Christ.
 
-### U0842. The mystery of the faith and of godliness
+### U0842. The mystery (τὸ μυστήριον) of the faith, of godliness
 
 1. **Name**: The mystery (τὸ μυστήριον) of the faith, of godliness.
 2. **Description**: The mystery is what God has made known and the church confesses: he who was manifested in flesh, vindicated in spirit, seen by angels, proclaimed among nations, believed in the world, taken up in glory (1 Tim 3:9, 16).
 3. **Original terms**: τὸ μυστήριον τῆς πίστεως (to mystērion tēs pisteōs, "the mystery of the faith", 3:9); τὸ τῆς εὐσεβείας μυστήριον (to tēs eusebeias mystērion, "the mystery of godliness", 3:16); ἐφανερώθη ἐν σαρκί (ephanerōthē en sarki, "he was manifested in flesh").
 4. **Includes and excludes**: Includes the mystery that deacons hold with a clean conscience and that the church confesses in six clauses, whose relative "who" makes it a person. Excludes secret knowledge reserved for some, and the falsely named knowledge of 1 Tim 6:20.
-5. **Belongs to**: U0647 What was heard from the beginning: the faith once delivered (g11 entry g11.016: g11.014 The faith, by the 1 Timothy analyst's record); U0737 Godliness and ungodliness (g11 entry g11.016: g11.105 Godliness, by the analyst's record, named there).
-6. **Contains**: none recorded.
+5. **Belongs to**: U0647 What was heard from the beginning: the faith once delivered [recorded: g11.016; g11.014]; U0737 Godliness and ungodliness (εὐσέβεια, ἀσέβεια) [recorded: g11.016; g11.105].
+6. **Contains**: None.
 7. **Books**: 1 Timothy.
 8. **Merged records**: 1Tim.con.5 (g11 g11.016).
 9. **Open disagreements**:
