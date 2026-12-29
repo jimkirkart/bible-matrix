@@ -274,3 +274,30 @@ synopses.jsonl has 61 records, all "Pass 3, version 1": 46 passages, 14 sections
 - 5.10a now includes 5:12-13.
 - The links found in step 4 are named in the synopses where they carry the meaning: Gen 12:3, Exod 32:34, Exod 19, Exod 12:12, Deut 8:3, 2 Sam 7.
 No passage boundaries are changed.
+
+## Step 7 (corrections and handed-on)
+
+corrections.jsonl has 11 records:
+- 5 speaker corrections
+- the «אֲנָךְ» synopsis correction
+- the 5:26 tense correction
+- 'herdsman' changed to 'sheep-breeder' in 1:1
+- link direction and link kind (two records pointing to links.jsonl)
+- the prep gloss of 8:8
+
+handed-on.jsonl has 13 records:
+- facts signature
+- Ps 139 direction
+- Ps 89
+- Obadiah
+- the darkness at noon and the Gospels (Irenaeus is not in the library, so I did not read it)
+- 2 Kgs 14:25-27
+- אֲנָךְ
+- גְּאוֹן יַעֲקֹב
+- 5:25-26 and Acts
+- 7:14
+- the sieve
+- Tob 2:6, checked in the Apocrypha branch: it names Amos and quotes 8:10 freely
+- Hosea 1:1
+
+No passage boundaries are corrected.
