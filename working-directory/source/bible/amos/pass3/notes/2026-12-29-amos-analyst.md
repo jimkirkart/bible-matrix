@@ -263,3 +263,14 @@ Two are decided with doubt: צְרוֹר and יִדֹּם.
 The gloss in the prep text for 8:8 «כָאֹר» reads "like the light", which is a gloss error. The word is the Nile. Recorded so that no one builds on it.
 
 Rahlfs 7:7 has «ἀνὴρ» for «אֲדֹנָי» and «ἀδάμας» for «אֲנָךְ».
+
+## Step 6 (synopses)
+
+synopses.jsonl has 61 records, all "Pass 3, version 1": 46 passages, 14 sections (S1-S14) and the book. Each record carries its previous version from the matrix. Changes from the previous versions:
+- Speakers corrected in 3.1a, 4.4a, 5.4a, 5.10a and 9.1a.
+- "Plumb line" replaced by the undecided «אֲנָךְ» in 7.7a and S11.
+- 5.25a no longer asserts the tense of 5:26.
+- 1.1a: sheep-breeder, not herdsman.
+- 5.10a now includes 5:12-13.
+- The links found in step 4 are named in the synopses where they carry the meaning: Gen 12:3, Exod 32:34, Exod 19, Exod 12:12, Deut 8:3, 2 Sam 7.
+No passage boundaries are changed.
