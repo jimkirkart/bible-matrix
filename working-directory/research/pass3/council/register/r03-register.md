@@ -905,3 +905,141 @@ Ordered by the earliest book of my set that hands each matter on, in the order o
 - **Note of the register.** `acts/pass3/queue.jsonl` holds an entry proposing that the relation be recorded from Acts 26:18 to Ephesians and Colossians ("the closer far end is Col 1:12-14"), with the kind "parallel of the same speaker reported by another author, or observation". It awaits the re-reading of Acts.
 - **Related.** R03-084.
 
+## Philemon
+
+### R03-092. Whether the passive ἐχωρίσθη with ἵνα (Phlm 1:15) states a purpose of God
+
+- **Books and records.** Philemon H-03; Phlm.1.15a (subject field: Pass 1 "god_purposes", removed by Pass 2); Phlm.P3.ws.12.
+- **Positions.** Open. The text offers a purpose (ἵνα αἰώνιον αὐτὸν ἀπέχῃς) that neither man set, and names no agent; τάχα makes it tentative. The analyst does not restore "god_purposes" as a stated subject. Pass 1 had it; Pass 2 removed it.
+- **What would settle it.** The concept study of divine purpose in events, reading the passive with purpose clauses in Paul (Rom 8:28; Phil 1:12) and Gen 50:20 (ὁ δὲ θεὸς ἐβουλεύσατο περὶ ἐμοῦ εἰς ἀγαθά), without forcing a link.
+
+### R03-093. "Even beyond what I say" (Phlm 1:21): freedom for Onesimus, or his return to Paul's service
+
+- **Books and records.** Philemon H-04; Phlm.1.21a, Phlm.1.13a.
+- **Positions.** Open; the text does not say. 1:13 (ὃν ἐγὼ ἐβουλόμην πρὸς ἐμαυτὸν κατέχειν, ἵνα ὑπὲρ σοῦ μοι διακονῇ) shows what Paul would have wished; 1:16 asks for a change in how Onesimus is had, not stated as release. Col 4:9 shows Onesimus travelling as Paul's messenger, which does not settle his status.
+- **What would settle it.** Nothing in Scripture states the outcome.
+
+### R03-094. πρεσβύτης (Phlm 1:9): "old man" or "envoy"
+
+- **Books and records.** Philemon H-05; Phlm.P3.ws.09; Phlm.P3.title.10; the authorship record (unresolved).
+- **Positions.** Undecided. 2 Macc 11:34 πρεσβῦται Ῥωμαίων (envoys, in a letter prescript); 4 Macc 5:6 ὦ πρεσβῦτα (old man); Eph 6:20 πρεσβεύω ἐν ἁλύσει with παρρησιάσωμαι beside Phlm 1:8-9.
+- **What would settle it.** The word study of πρεσβύτης / πρεσβευτής across the Greek Old Testament, the Apocrypha and documentary usage. **Citation needed:** a study of the spelling interchange in Koine (for example Gignac, *Grammar of the Greek Papyri*, vol. 1).
+
+### R03-095. Whose house is meant by κατ’ οἶκόν σου (Phlm 1:2)
+
+- **Books and records.** Philemon H-06; the claim and addressee of Phlm.1.1a; Phlm.P3.ref.03, ref.06.
+- **Positions.** Undecided, Philemon more probable: he is named first and is the singular addressee from 1:4, and the request concerns the one in whose house Onesimus belongs. Archippus is the nearest name. Col 4:17 names Archippus without a house.
+- **What would settle it.** Nothing further in Scripture.
+
+### R03-096. To whom the ὑπακοή of Phlm 1:21 is owed
+
+- **Books and records.** Philemon H-07; Phlm.P3.ws.21; Phlm.P3.struct.05.
+- **Positions.** Open. The analyst's reading: obedience to τὸ ἀνῆκον (1:8), what is fitting in Christ, given freely (1:14 κατὰ ἑκούσιον; 1:21 πεποιθὼς τῇ ὑπακοῇ σου; compare 2 Cor 7:15). The text does not state it.
+- **What would settle it.** The concept study of obedience in Paul's letters.
+
+### R03-097. Phlm 1:15-16 and the law of the brother who is not to serve as a slave (Lev 25:39-46), or of the slave "for ever" (Exod 21:5-6; Deut 15:12-17)
+
+- **Books and records.** Philemon H-08; observation Phlm.1.15a>P3-O1; the Pass 2 notes to Exod.21.5a and Deut.15.16a.
+- **Positions.** Not shown by the wording; the ideas meet. Recorded as an observation only (Lev 25:39-40, 46 LXX; Exod 21:5-6 LXX; Deut 15:12, 16-17 LXX).
+- **What would settle it.** The concept study of slavery and brotherhood under the law and in the church, judging whether the authors connect these ideas.
+
+### R03-098. ἡ κοινωνία τῆς πίστεώς σου (Phlm 1:6)
+
+- **Books and records.** Philemon H-09; Phlm.P3.ws.05; Phlm.P3.corr.07.
+- **Positions.** Undecided; partnership arising from faith is favoured by the return of κοινωνός at 1:17.
+- **What would settle it.** The word study of κοινωνία.
+
+### R03-099. αἰώνιον (Phlm 1:15): "permanently" or "eternally"
+
+- **Books and records.** Philemon H-10; Phlm.P3.ws.13.
+- **Positions.** Undecided; ἐν κυρίῳ (1:16) supports the fuller sense.
+- **What would settle it.** The word study of αἰώνιος in Paul.
+
+### R03-100. συναιχμάλωτος (Phlm 1:23): literal or figurative
+
+- **Books and records.** Philemon H-13; Phlm.P3.image.04; Phlm.P3.title.09.
+- **Positions.** Undecided. Col 4:10 gives the word to Aristarchus, Philemon to Epaphras (Phlm 1:23-24; Col 4:10, 12; Rom 16:7).
+- **What would settle it.** The word study of συναιχμάλωτος / αἰχμάλωτος.
+
+## Matthew
+
+### R03-101. "This generation" and the time sayings (Matt 10:23; 16:28; 24:34; Mark 13:24-30; Luke 21:32)
+
+- **Books and records.** Matthew H-03 (Matt.P3.reading.05, reading.06, reading.08; Matt.P3.expr.03; Matt.P3.ws.01); Mark Mark.P3.H-04 (Mark.13.24a>L0, L1, L2; Mark.P3.sense.06, sense.07). Outside my set, the same matter: Luke Luke.P3.H-06 (Luke 17:20-37; 21:5-36; ἡ γενεὰ αὕτη).
+- **Positions.**
+  1. *All three analysts:* ἡ γενεὰ αὕτη means the people then living (Matt.P3.ws.01; Mark.P3.sense.06; Luke 7:31; 11:29-32, 50-51; 17:25).
+  2. *Matthew:* the parable of 24:32-33 places "all these things" before the coming ("when you see all these things, know that he is near"); 24:36 turns with περὶ δέ to "that day and hour", which only the Father knows. The book does not say whether 10:23 and 16:28 refer to the transfiguration, the resurrection and the authority of 28:18, the events of AD 70, or a coming not yet (16:28 followed by 17:1-9; 26:64 ἀπ’ ἄρτι ὄψεσθε).
+  3. *Mark:* "all these things" takes up the disciples' question about the temple (13:4); whether it includes the heavenly signs and the coming of the Son of Man (13:24-27) is not settled; 13:32 sets "that day or hour" apart as known to the Father alone.
+  4. *Luke:* 21:20-24 speaks of Jerusalem surrounded by armies and trodden by the nations; 21:25-28 of the Son of Man coming in a cloud. The text does not join or separate the two parts in so many words.
+  5. *Outside reading:* J. Stuart Russell, *The Parousia* (1878, tier 8), reads the whole discourse as fulfilled in the generation of AD 70 (recorded by Mark and Luke as an outside reading, neither adopted nor rejected). Other readings take Mark 13:24-27 as still future. The Matthew analyst notes that Russell is not in the library and was not read.
+- **What would settle it.** The concept study of the coming of the Son of Man (and of the day of the LORD) across the Gospels, Acts, the letters and Revelation, with its timeline, as the instructions direct; and the word studies of παρουσία, ἔρχομαι and γενεά. **Citation needed:** Russell, *The Parousia*, is not in the library (Mark, Matthew).
+- **Related.** R03-102 (the cosmic signs); R03-138 (Mark 9:1 and the transfiguration); R03-115 (the coming of Jesus in John); R03-190 (the nearness in Revelation); R03-002 (1 Thess 2:16).
+
+### R03-102. The darkened sun and falling stars (Matt 24:29; Mark 13:24-25): literal, or the prophets' figure for judgement in history
+
+- **Books and records.** Matthew H-04 (Matt.P3.reading.07; Matt.P3.image.18; Matt.24.29a>P3-L1 to Isa 13:10; Matt.24.29a>L0 to Isa 34:4); Mark Mark.P3.H-04 (in part).
+- **Positions.** *Both analysts:* the wording is that of Isa 13:10 (Babylon) and Isa 34:4 (Edom), where it describes judgement on nations in history; Matthew sets it "immediately after the tribulation of those days" and with the Son of Man's coming on the clouds (Dan 7:13). The wording alone does not settle whether it is figurative, as in Isaiah for the fall of kingdoms, or literal (Rev 6:12-13).
+- **What would settle it.** The image study of the darkened sun and the falling stars across the Prophets and Revelation.
+
+### R03-103. "The least of these my brothers" (Matt 25:40)
+
+- **Books and records.** Matthew H-05; Matt.P3.ref.30; Matt.P3.ws.21; Matt.25.31b>L2, L9.
+- **Positions.** The book's own usage favours the disciples: Jesus' brothers are those who do the Father's will (12:49-50) and the disciples (28:10); the "little ones" are disciples (10:42; 18:6, 10, 14); receiving a disciple with a cup of water is rewarded (10:40-42); the judged are "all the nations", distinct from the brothers. The text does not exclude a wider reference to all who are in need.
+- **What would settle it.** The concept study of brotherhood in Jesus and of the judgement of the nations.
+
+### R03-104. ταύτῃ τῇ πέτρᾳ (Matt 16:18)
+
+- **Books and records.** Matthew H-06; Matt.P3.image.10; Matt.P3.ws.07; Matt.16.17a>L1.
+- **Positions.** The wordplay Πέτρος / πέτρα is deliberate. The building image is that of 7:24-25, the house on the rock of Jesus' words. The wording does not decide whether the rock is Peter, his confession (16:16), or Jesus himself (21:42).
+- **What would settle it.** The concept study of the church and its foundation, with 1 Cor 3:11, Eph 2:20 and 1 Pet 2:4-8.
+
+### R03-105. The ἔθνος of Matt 21:43, and whether πάντα τὰ ἔθνη (24:14; 25:32; 28:19) includes Israel
+
+- **Books and records.** Matthew H-07; Matt.P3.ws.18; Matt.P3.ref.23, ref.24; Matt.P3.struct.30.
+- **Positions.** In 21:43 a people is defined by bearing the kingdom's fruit, set against the chief priests and Pharisees (21:45). The book limits the mission to Israel during the ministry (10:5-6; 15:24) and widens it to all nations after the resurrection (28:19). Whether "all the nations" includes Israel is not stated.
+- **What would settle it.** The concept study of Israel and the nations across the New Testament.
+- **Related.** R03-057; R03-152; R03-153.
+
+### R03-106. Ναζωραῖος κληθήσεται (Matt 2:23)
+
+- **Books and records.** Matthew H-08; Matt.P3.title.11; Matt.P3.ws.24; Matt.2.22a.
+- **Positions.** No Old Testament text has the word. The plural "through the prophets" may point to a theme. The candidates are נֵצֶר (Isa 11:1), נָזִיר (Judg 13:5), and the despised one; none is settled (Matt 26:69-71, the Nazarene beside the Galilean).
+- **What would settle it.** **Citation needed:** evidence of a first-century Hebrew or Aramaic wordplay on נֵצֶר or נָזִיר.
+
+### R03-107. Matt 27:9-10: "Jeremiah the prophet" for words closest to Zech 11:12-13
+
+- **Books and records.** Matthew H-09 (Matt.P3.reading.11; Matt.27.9a>L0 to Zech 11:13; Matt.27.9a>L1 to Jer 32:9; Matt.27.9a>L4 to Jer 18:2). Outside my set, the same matter: Jeremiah Jer.P3.H-16 (Jer.18.1b, Jer.19.1a, Jer.32.6b) and Zechariah H-Zech-06 (Zech.11.4b; Zech.P3.reading.6).
+- **Positions.** All three analysts record the attribution and do not harmonise it. The quoted words are closest to Zech 11:12-13 (thirty pieces of silver, the price set on one, "cast it to the potter", the house of the LORD). The potter's house, the buying of a field and the valley that becomes a burial place come from Jeremiah (18:1-4; 19:1-13, with 19:6, 11; 32:6-15). Matthew and Jeremiah note that Matthew may be joining the two under the name of the greater prophet; the text does not say so.
+- **What would settle it.** The link family of composite citations across the New Testament (compare Mark 1:2-3, R03-A13), and the council's decision on how a link records a citation that joins two books under one name.
+
+### R03-108. "Zechariah son of Barachiah" (Matt 23:35)
+
+- **Books and records.** Matthew H-10 (Matt.P3.ref.25; Matt.23.34a). Outside my set, the same matter: 2 Chronicles 2Chr.P3.handed.06 (2Chr.P3.reading.06; 2Chr.P3.ref.09) and Zechariah H-Zech-07 (Zech.1.1a; 2Chr.24.20a). Related: Ezra Ezra.ho.10 (Zechariah "son of Iddo" in Ezra 5:1; 6:14 and "son of Berechiah son of Iddo" in Zech 1:1).
+- **Positions.** All three analysts record the difference and do not identify the two men. 2 Chr 24:20-22 tells of Zechariah son of Jehoiada, stoned in the court of the house of the LORD; the place, the killing in the house and the requiring of blood fit "between the sanctuary and the altar", and he is the last murder in the Hebrew canon's order. Zech 1:1 names the prophet Zechariah son of Berechiah (בֶּן־בֶּרֶכְיָה), whose patronymic Matthew gives. Luke 11:51 has no patronymic.
+- **What would settle it.** The referent study of the persons named Zechariah, with the order of the Hebrew canon; the council's handling of a conflict between two books, recorded and not harmonised. **Citation needed** (2 Chronicles): the textual evidence of Matthew and its early readers.
+
+### R03-109. Binding and loosing (Matt 16:19; 18:18) and the future perfect periphrasis
+
+- **Books and records.** Matthew H-11; Matt.P3.expr.13; Matt.16.17a>L2; Matt.18.18a>L0.
+- **Positions.** In 18:15-18 the context is a brother who sins and refuses correction, so binding and loosing there concern sin held or released in the gathered church. The grammar ἔσται δεδεμένον does not settle whether heaven has already decided or will ratify (16:19; 18:15-20; Isa 22:22).
+- **What would settle it.** The word study of δέω / λύω with the Jewish usage of the period. **Citation needed:** a source on rabbinic usage of "bind" and "loose" for forbidding and permitting.
+
+### R03-110. The third set of fourteen generations (Matt 1:17)
+
+- **Books and records.** Matthew H-14; Matt.P3.struct.32; Matt.1.2b.
+- **Positions.** The narrator states three fourteens. The third has thirteen names after Jechoniah if Jechoniah is counted in the second. The text does not settle the count, and no harmonisation is recorded (1:11-17).
+- **What would settle it.** A structure study of the genealogy with 1 Chr 3.
+
+### R03-111. ἐπιούσιος (Matt 6:11; Luke 11:3) and βιάζεται (Matt 11:12)
+
+- **Books and records.** Matthew H-15 (Matt.P3.ws.02, ws.03; for ws.14, τοῦ πονηροῦ, see R03-014). Outside my set, the same word: Luke Luke.P3.H-16 (in part: ἐπιούσιος at 11:3, Luke.P3.ws.03).
+- **Positions.** ἐπιούσιος: the derivation is undecided (Matthew); the evidence found in the library is stated in each record (Luke). βιάζεται: passive or middle is undecided, and the context leans hostile (LSJ; Abbott-Smith).
+- **What would settle it.** The word studies. **Citation needed:** the Aramaic behind the Lord's Prayer for ἐπιούσιος (Matthew); papyri and writings of the period, for example Moulton-Milligan (Luke).
+
+### R03-112. Matthew's agreement with the Alexandrian text of Zech 13:7 (Matt 26:31)
+
+- **Books and records.** Matthew H-16; Matt.26.31b>L0; running log step 2, item 6.
+- **Positions.** Rahlfs prints πατάξατε τοὺς ποιμένας (plural) and does not have the Alexandrian reading in its main text. Pass 2 reports that Alexandrinus reads πάταξον τὸν ποιμένα καὶ διασκορπισθήσονται τὰ πρόβατα τῆς ποίμνης, close to Matthew; that report is not verified from a library source. Matthew's first person πατάξω agrees with no form.
+- **What would settle it.** **Citation needed:** the Göttingen Twelve Prophets apparatus, or a transcription of Codex Alexandrinus.
+- **Related.** R03-130 (Mark's πατάξω and the agency of God).
+
