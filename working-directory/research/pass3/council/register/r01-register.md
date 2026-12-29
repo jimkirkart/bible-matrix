@@ -1693,3 +1693,45 @@ Nahum records gathered into earlier entries: Nah.P3.handed.6 (r01-054).
 - **Books and records.** Nahum: Nah.P3.handed.10 (the Jeremiah queue: Jer.30.8a, Jer.30.12a, Jer.13.24a, Jer.50.17a; Nah.P3.reading.6).
 - **Positions.** Five sayings of Jer 30:5-17 share wording with Nahum, two of them (30:8; 30:12) found nowhere else; probably Jeremiah takes up Nahum's words against Assyria for YHWH's dealing with Zion, and reverses the incurable wound (30:17) (the Nahum analyst). The direction holds under either date of Nahum (r01-239), both being earlier than Jeremiah.
 - **What would settle it.** The Jeremiah analyst, from the later end.
+
+---
+
+## Micah
+
+Micah records gathered into earlier entries: H-Mic-01 (r01-016), H-Mic-06 and H-Mic-07 (r01-154), H-Mic-08 (r01-234), H-Mic-11 (r01-199).
+
+### r01-247. The breaker and the king of Mic 2:13
+
+- **Books and records.** Micah: H-Mic-02 (Mic.2.12a; referents.jsonl).
+- **Positions.** (1) The king is YHWH: «מַלְכָּם לִפְנֵיהֶם» stands in parallel with «וַיהוָה בְּרֹאשָׁם», and 4:7 «וּמָלַךְ יְהוָה עֲלֵיהֶם» (the analyst's reading). (2) A human king going before YHWH's flock: possible, and 5:1-3 announces a ruler who shepherds in the strength of YHWH. The breaker («הַפֹּרֵץ») is not named; Gen 38:29 («פֶּרֶץ») is not shown to be in view.
+- **What would settle it.** The concept study of YHWH as shepherd-king and of the ruler, reading the parallel structures across the prophets.
+
+### r01-248. «וּמוֹצָאֹתָיו מִקֶּדֶם מִימֵי עוֹלָם» (Mic 5:1), and «מוֹשֵׁל בְּיִשְׂרָאֵל» in 2 Chr 7:18
+
+- **Books and records.** Micah: H-Mic-03 (Mic.4.14a; Mic.P3.sense.7; readings.jsonl; Matt.2.3a; John.7.40a). Outside this set, related and named: 2Chr.P3.handed.10 (2 Chr 7:18 «מוֹשֵׁל בְּיִשְׂרָאֵל» and Mic 5:1; 2Chr.7.17a>L2 removed), which names the Micah analyst's view. Related: r01-112 (the Bethlehem district of Josh 15:59a).
+- **Positions.** On Mic 5:1: (1) the ancient origin of David's line in Bethlehem: within Micah «מִימֵי עוֹלָם» and «מִימֵי קֶדֶם» point to Israel's past (7:14, 20); (2) a going out before time: the Targum takes it of the Messiah's name spoken of old; later Scripture reads the ruler as the Christ (Matt 2:6; John 7:42), and whether it discloses a going out before time from this verse is for the concept study. The Micah analyst keeps both. On 2 Chr 7:18: Chronicles changes the wording of Kings (1 Kgs 9:5 «מֵעַל כִּסֵּא יִשְׂרָאֵל») to the phrase of Micah's promise; whether the change is an echo is not shown (the 2 Chronicles analyst). The Micah records give no view on 2 Chr 7:18.
+- **What would settle it.** The concept study of the ruler from Bethlehem and of "days of old", reading every place where later Scripture takes up Mic 5:1; for 2 Chr 7:18, the Micah analyst's view (in the re-reading) and the use of the phrase elsewhere.
+
+### r01-249. "She who is in labour" (Mic 5:2)
+
+- **Books and records.** Micah: H-Mic-04 (Mic.4.14a, Mic.4.9a, Isa.7.10a). Related: r01-253 (Isa 7:14).
+- **Positions.** (1) Daughter Zion, as in 4:9-10 «כַּיּוֹלֵדָה»; the birth ends the time of being given up (the analyst's reading within Micah). (2) The ruler's mother: possible, the birth being set next to his coming out. The relation to Isa 7:14 («הָעַלְמָה הָרָה וְיֹלֶדֶת בֵּן») is an observation, not a link: the wording is not shared beyond «ילד», and the direction between Isaiah and Micah is not shown. The Revelation analyst removed its link from Rev 12:2 to Mic 4:10.
+- **What would settle it.** The concept study of Zion in labour, with Isa 66:7-9 and Rev 12:2.
+
+### r01-250. «שִׁמְעוּ עַמִּים כֻּלָּם»: Mic 1:2 and Micaiah son of Imlah (1 Kgs 22:28; 2 Chr 18:27)
+
+- **Books and records.** Micah: H-Mic-05 (Mic.1.2b; 1Kgs.P3.L.121). Outside this set: 1Kgs.P3.H-07 (1 Kings links 22.24a; text-critical record); 2Chr.P3.handed.11 (2Chr.18.23a>L0 removed). Related: r01-205 (1Kgs.P3.H-01, the direction of inbound links from Micah to 1 Kings). Member r02 may enter the same matter from the Kings end.
+- **Positions.** The words are the same; 1 Kings is later in writing, so a link points from 1 Kings to Micah, which the 1 Kings analyst has made (Micah). The clause is lacking in the Greek of 3 Kingdoms 22:28 (Rahlfs ends at «οὐκ ἐλάλησεν κύριος ἐν ἐμοί»): the 1 Kings analyst keeps the Masoretic text and leaves open whether the clause belongs to the book or was added from Micah; the Micah analyst takes no position on it. The 2 Chronicles analyst asks whether the Kings narrator gives Micaiah son of Imlah the opening words of Micah of Moresheth, and removed the Chronicles link.
+- **What would settle it.** A text-critical ruling on 1 Kgs 22:28; a council ruling on whether a clause missing from the Greek may carry a link; the 1 Kings and Micah analysts on the narrator's intent.
+
+### r01-251. Mic 7:8, 11, 14 and Amos 9:11
+
+- **Books and records.** Micah: H-Mic-09 (Mic.7.7a, Mic.7.11a, Amos.9.11a, Mic.P3.L.40).
+- **Positions.** The Micah analyst removed the Pass 2 observation link: «כִּי נָפַלְתִּי קָמְתִּי» (7:8), «יוֹם לִבְנוֹת גְּדֵרָיִךְ» (7:11) and «כִּימֵי עוֹלָם» (7:14) together answer Amos 9:11 «אָקִים אֶת־סֻכַּת דָּוִיד הַנֹּפֶלֶת וְגָדַרְתִּי ... כִּימֵי עוֹלָם», but the wording is split over three passages and each element is common, so it is not judged a link.
+- **What would settle it.** The concept study of restoration after the fall, reading the combination across the prophets.
+
+### r01-252. The sense of «הַצְנֵעַ» (Mic 6:8)
+
+- **Books and records.** Micah: H-Mic-10 (Mic.6.6a; Mic.P3.sense.1).
+- **Positions.** "Humbly" or "carefully, attentively". The early witnesses differ: the Targum reads "modest", the Greek "ready"; the Greek of Sirach renders related wording "with exactness" (16:25; 32:3); compare Prov 11:2. The analyst judged the manner of the walk to be without display, holding what both share.
+- **What would settle it.** The word study of «צנע». **Citation needed:** the Hebrew of Ben Sira and the Qumran occurrences, not in the library.
