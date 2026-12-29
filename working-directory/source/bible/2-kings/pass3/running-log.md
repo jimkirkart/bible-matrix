@@ -43,3 +43,7 @@ Read: pass2/work/notes.md (whole), pass2/work/outbound-notes.jsonl (whole), pass
 18. Defect in the preparation at 25.3. The English line of prep/plain.md for 25.3 renders "in the fourth month", which is not in the Hebrew line («בְּתִשְׁעָה לַחֹדֶשׁ»); the gloss appears to follow Jer 52:6. Recorded in corrections.jsonl; the Hebrew is read as it stands.
 
 1 entry queued on this book in `queue.jsonl` (phase "Pass 3 book reading (Jonah)"), on the passage 2Kgs.14.25a: a link to Jonah 1:1 naming the same prophet, יוֹנָה בֶן־אֲמִתַּי. The Jonah analyst removed the inbound link Jonah.1.1a>L0 at the Jonah end because 2 Kings is the later text (Jonah links.jsonl Jonah.P3.L.001). Found in Pass 3 step 4 (2026-12-29, jonah-analyst).
+
+## 2026-12-29 · from the Pass 3 analyst of Ezekiel (ezekiel-analyst), step 4: the links
+
+2 entries queued on this book in `queue.jsonl` (phase "Pass 3 book reading (Ezekiel)"), both on the passage 2Kgs.25.1a. The first is the parallel record of the day the siege began (2 Kgs 25:1 with Ezek 24:1-2). The second is the blinding of Zedekiah and his removal to Babylon (2 Kgs 25:7), the event Ezek 12:13 foretold. The matrix held both relations at the Ezekiel end, pointing to this book (Ezek.24.1a>L0, Ezek.12.8b>L1). The reference of facts places 2 Kings later than Ezekiel, so I removed both links at the Ezekiel end (ezekiel/pass3/links.jsonl). The judgement of the links from this end is left to this book's analyst.

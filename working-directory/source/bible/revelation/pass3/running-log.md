@@ -68,3 +68,6 @@ Read after my own step 1 notes were written: `pass2/work/notes.md`, `pass2/work/
 ## 2026-12-29 · from the Pass 3 analyst of Zechariah (zechariah-analyst), step 4
 
 1. **Queued (queue.jsonl).** Rev 11:4 «αἱ ἐνώπιον τοῦ κυρίου τῆς γῆς ἑστῶτες» takes up Zech 4:14 «הָעֹמְדִים עַל־אֲדוֹן כָּל־הָאָרֶץ», the angel's interpretation of the two olive trees. Rev.11.3a>L0 reaches only Zech 4:3. I found nothing else to queue on Revelation. Its links to Zech 1:8; 6:2-3 (the horses), 4:2, 10 (the lamps and eyes) and 12:10 (ἐξεκέντησαν) agree with what I read at the Zechariah end.
+## 2026-12-29 · from the Pass 3 analyst of Ezekiel (ezekiel-analyst), step 4: the links
+
+1 entry queued on this book in `queue.jsonl` (phase "Pass 3 book reading (Ezekiel)"), on the passage Rev.4.2b. It proposes a link from the four likenesses of Rev 4:7 (lion, calf, man, flying eagle) to the four faces of Ezek 1:10, whose Rahlfs wording has μόσχος. Revelation's links already join Rev 4 to Ezek 1:26-28 and 10:12; the faces are not joined. I also record two findings for this book's reading. Rev 1:15 «ὡς φωνὴ ὑδάτων πολλῶν» and Rev 18:1 «ἡ γῆ ἐφωτίσθη ἐκ τῆς δόξης αὐτοῦ» agree with the Hebrew of Ezek 43:2 («כְּקוֹל מַיִם רַבִּים», «וְהָאָרֶץ הֵאִירָה מִכְּבֹדוֹ»), not with Rahlfs. Rahlfs has «ὡς φωνὴ διπλασιαζόντων πολλῶν» and «ἐξέλαμπεν». The judgement is this book's analyst's.
