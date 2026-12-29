@@ -99,3 +99,13 @@ Notes on judgements made in this step:
 - Neh 2.10 has the words of 4.1 ("וַיֵּרַע לָהֶם רָעָה גְדֹלָה"), said of Israel's enemies displeased at Israel's good. The wording is an idiom (also Neh 13.8), and I make no link; the observation is handed on.
 - Readings: the first-hearers field and the later-Scripture field are kept apart in every record. The outside readings (Josephus, Tobit, 3 Maccabees) are recorded in read.11 with the source, what it says, and the test against the wording.
 - Usage evidence from writings outside Scripture: Tob 3:6 (BA) uses the comparison "λυσιτελεῖ μοι ἀποθανεῖν ἢ ζῆν" in a prayer for death, as the Greek of Jonah 4.3 has "καλὸν τὸ ἀποθανεῖν με ἢ ζῆν με". This shows the form of the wish in Greek Jewish prayer; it decides nothing about Jonah.
+
+## Step 4. The links
+
+Each existing link in which Jonah is the later text, or which joins two places of Jonah, was read at both ends; each far passage was read once in its context (Exod 32:7-14; 34:1-9; Deut 21:1-9; Ps 31; 42; 69:1-16; 120; 18:1-20; 3; 1 Kgs 19:1-8; 2 Kgs 14:23-29; Joel 2:12-17; Jer 18:1-12; 26:1-6; Gen 4:1-16; 10:8-12; 18:16-19:29), and the Greek of Jonah in the CCAT Rahlfs text.
+
+Result (`links.jsonl`, 30 records): 9 links hold; 5 completed or corrected (Ps 42:8, Ps 120:1, Ps 31:23, Ps 69:2-3 completed; Exod 32:12 far-end verse corrected; Exod 34:6 kind corrected to "adapted quotation", which makes 6 with that one); 8 removed (2 Kgs 14:25, Joel 2:13, Joel 2:14, Joel 2:17, 1 Kgs 19:4 twice, Jer 18:8 for direction; Ps 18:5-7 as not shown); 6 added (Deut 21:8, and five within the book); 9 observations recorded as not links.
+
+Queued on later books (with a line in each running log): Joel 2 (two links, if the Joel analyst, now at work, has not made them), 2 Kings 1 (the prophet named), 1 Kings 1 (Jonah 4:3), Jeremiah 2 (to be judged; my position is observation), Psalms 1 (removal of Ps.3.8a>L0).
+
+Later books' links into Jonah that I checked and found present: Matt 12:40 (Matt.12.38a>L0), Matt 12:41 (Matt.12.41a>L0), Matt 8:24 (Matt.8.23a>L0), Mark 4:35-41 (Mark.4.35b>L2), Luke 11:30, 32 (Luke.11.29b>L0, L3), Acts 27:18 (Acts.27.18a>L0; I disagree, handed on), 1 Kgs 19:4 (1Kgs.P3.L.141), and the Lamentations 3 links (Lam.3.7a, Lam.3.55a; Lamentations is not yet read). Matt 16:4 names Jonah only ("τὸ σημεῖον Ἰωνᾶ") and has no wording at the Jonah end beyond the name, so no link is missing there.

@@ -41,3 +41,5 @@ Read: pass2/work/notes.md (whole), pass2/work/outbound-notes.jsonl (whole), pass
 17. Distinction on 24.14 and 24.16 (ten thousand; seven thousand and one thousand). Pass 2 lists it as a difficulty; I keep it so and do not harmonise.
 
 18. Defect in the preparation at 25.3. The English line of prep/plain.md for 25.3 renders "in the fourth month", which is not in the Hebrew line («בְּתִשְׁעָה לַחֹדֶשׁ»); the gloss appears to follow Jer 52:6. Recorded in corrections.jsonl; the Hebrew is read as it stands.
+
+1 entry queued on this book in `queue.jsonl` (phase "Pass 3 book reading (Jonah)"), on the passage 2Kgs.14.25a: a link to Jonah 1:1 naming the same prophet, יוֹנָה בֶן־אֲמִתַּי. The Jonah analyst removed the inbound link Jonah.1.1a>L0 at the Jonah end because 2 Kings is the later text (Jonah links.jsonl Jonah.P3.L.001). Found in Pass 3 step 4 (2026-12-29, jonah-analyst).
