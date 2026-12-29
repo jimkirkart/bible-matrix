@@ -1204,3 +1204,51 @@ Pass 3 concept council, "Merging the concepts" (brief `instructions/pass3/BRIEF-
 7. **Books.** Ezekiel.
 8. **Merged records.** Ezek.concept.41.
 9. **Open disagreements.** None.
+
+### G05-100. No comforter (en menahem)
+
+1. **Name.** No comforter (en menahem).
+2. **Description.** "She weeps bitterly in the night, and her tears are on her cheeks; among all her lovers she has no comforter; all her friends have dealt treacherously with her; they have become her enemies" (Lam 1:2).
+3. **Original terms.** en-lah menahem, "she has no comforter" (Lam 1:2, 9, 17, 21); menahem meshiv nafshi, "a comforter who restores my soul" (Lam 1:16); ma ashveh-lakh va'anahamekh, "what can I liken to you, that I may comfort you?" (Lam 2:13); mi yirpa'-lakh, "who can heal you?" (Lam 2:13).
+4. **Includes and excludes.** Includes: the refrain of Lam 1, Zion without comfort from lovers, friends or anyone; the poet's question how to comfort her whose breach is great as the sea (Lam 2:13). Excludes: YHWH's compassion (G05-043), which the book names apart (3:22, 32); the healing of the wound in Jeremiah (G05-051), which answers the question "who can heal you?" in other words (Jer 30:13, 17).
+5. **Belongs to.** None. Related to G05-081 and G05-051.
+6. **Contains.** None.
+7. **Books.** Lamentations.
+8. **Merged records.** Lam.P3.CON05.
+9. **Open disagreements.** None. Lam.P3.H01 records that Isaiah answers questions that Lamentations asks ("who will comfort you?", Isa 51:19), and that the wording does not show the direction; this bears on links, not on the entry.
+
+### G05-101. Hope and silent waiting for the salvation of YHWH
+
+1. **Name.** Hope and silent waiting for the salvation of YHWH.
+2. **Description.** "It is good that one should hope and wait in silence for the salvation of YHWH" (Lam 3:26).
+3. **Original terms.** tohelet, "hope, expectation" (Lam 3:18); yahal, "wait, hope" (Lam 3:21, 24, 26); qavah, "wait for" (Lam 3:25); dumam, "in silence"; teshu`at YHWH, "the salvation of YHWH"; helqi YHWH, "YHWH is my portion" (Lam 3:24); tiqvah, "hope" (Lam 3:29); zo't ashiv el-libbi `al-ken ohil, "this I bring back to my heart; therefore I hope" (Lam 3:21).
+4. **Includes and excludes.** Includes: the hope lost (Lam 3:18) and recovered by remembering YHWH's steadfast love (Lam 3:21-24); the goodness of waiting quietly (Lam 3:25-26); the "perhaps there is hope" of the one who puts his mouth in the dust (Lam 3:29); the vain watching for a nation that could not save (Lam 4:17). Excludes: Jeremiah's "there is hope for your future" (Jer 31:17), held in G05-051 as part of the restoration promised.
+5. **Belongs to.** None. Related to G05-042 (3:21-23 founds the hope on the steadfast love).
+6. **Contains.** G05-102 (bearing YHWH's yoke in silence).
+7. **Books.** Lamentations.
+8. **Merged records.** Lam.P3.CON09.
+9. **Open disagreements.** Ezek 37:11 ve'avedah tiqvatenu and Lam 3:18 avad nitshi vetohalti share the words of lost hope; the direction is not shown (Lam.P3.H10), as recorded under G05-053.
+
+#### G05-102. Bearing YHWH's yoke in silence
+
+1. **Name.** Bearing YHWH's yoke in silence.
+2. **Description.** "It is good for a man that he bear the yoke in his youth" (Lam 3:27).
+3. **Original terms.** `ol, "yoke"; nasa', "bear"; yeshev badad veyiddom ki natal `alav, "let him sit alone and be silent, for he has laid it on him" (Lam 3:28); yitten lemakkehu lehi, "let him give his cheek to the one who strikes him" (Lam 3:30); nisqad `ol pesha`ai, "the yoke of my transgressions is bound" (Lam 1:14).
+4. **Includes and excludes.** Includes: the yoke of Zion's transgressions bound by YHWH's hand (Lam 1:14); the yoke borne in youth, in silence, with the mouth in the dust and the cheek given to the striker (Lam 3:27-30). Excludes: the yoke of the king of Babylon in Jeremiah (G05-016). The two are related: both are YHWH's judgement accepted, with life or hope beyond it (Jer 27:12 vihyu; Lam 3:29 ulay yesh tiqvah). They are not merged, because Jeremiah names a political submission commanded by a prophet and Lamentations a personal bearing taught as wisdom.
+5. **Belongs to.** G05-101 (the same dumam, Lam 3:26, 28).
+6. **Contains.** None.
+7. **Books.** Lamentations.
+8. **Merged records.** Lam.P3.CON11.
+9. **Open disagreements.** None.
+
+### G05-103. Weeping and prayer poured out before the Lord
+
+1. **Name.** Weeping and prayer poured out before the Lord.
+2. **Description.** "Arise, cry out in the night, at the beginning of the watches; pour out your heart like water before the face of the Lord; lift your hands to him for the life of your children, who faint for hunger at the head of every street" (Lam 2:19).
+3. **Original terms.** bakhah, "weep"; dim`ah, "tear"; `eni yordah mayim, "my eye runs down with water" (Lam 1:16; 3:48); shifkhi khammayim libbekh, "pour out your heart like water"; nasa' kappayim, "lift the hands" (Lam 2:19; 3:41); tsa`aq, "cry"; qara', "call" (Lam 3:55); shiwwa`, "cry for help" (Lam 3:8, 56).
+4. **Includes and excludes.** Includes: Zion's weeping and the poet's (Lam 1:16; 2:11, 18; 3:48-51); the call to pour out the heart in prayer (Lam 2:18-19; 3:41); the cry from the pit and YHWH's hearing (Lam 3:55-57). Excludes: the prophet's weeping in Jeremiah (G05-034), a related picture (Jer 8:23); intercession by a prophet for the people (G05-033); prayer toward the house (G05-075).
+5. **Belongs to.** None. Related to G05-044 (the plea that YHWH see).
+6. **Contains.** None.
+7. **Books.** Lamentations.
+8. **Merged records.** Lam.P3.CON18.
+9. **Open disagreements.** None.
