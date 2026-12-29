@@ -223,3 +223,123 @@ The questions are taken in the order of the share file: first the eighteen cross
 **Change to the list.** None to the units. The relation is to be recorded as overlapping at Acts 15:8-9 with Rom 3:22; 10:12; the placement of U0673 beneath U0672, now tagged disputed, is not supported as containment for the parts of U0673 that concern repute and judgement (Gal 2:6; Rom 2:11).
 
 ## Part 2. Questions within the units of the share
+
+### Q19. U0343 and U0096
+
+**Question.** Is the ruler from Bethlehem Ephrathah who shepherds in the strength of YHWH (U0343, Micah) the same concept as YHWH's anointed king of David's line (U0096)? The question is raised by g05's doubt (G05-057 with g04.27.1: "it could be judged the same idea") and by g10's note.
+
+**Entries and records.** U0343 merges Mic.P3.concept.4 (g04.27.1); U0096 merges eleven records from Psalms to 2 Timothy, among them Jer.P3.concept.17 and Ezek.concept.23 (G05-057) and Matt.P3.concept.07 (g10 E36). Passages read: Mic 4:14; 5:1-4; 1 Sam 17:12; 2 Sam 5:2; Jer 23:5; Ezek 34:23-24; Matt 2:6.
+
+**Options and support.** One concept: g05's doubt; Micah's ruler is the coming shepherd-ruler of Jer 23:5 and Ezek 34:23, and Matt 2:6 quotes Mic 5:1, 3 of the Christ, the son of David. Two concepts, U0343 narrower: g04 (its entry is one part of g10 E36, and of g02.E090); g05 itself judged G05-057 broader. Two concepts, related: g10 (Matthew's identification is later disclosure; the Micah entry is read as its hearers understood it).
+
+**Decision and reason.** Two concepts, U0343 the narrower. Micah's own wording points to David's line without naming David: the town is the one from which David came (Mic 5:1 with 1 Sam 17:12), and the ruler «וְעָמַד וְרָעָה» (5:3), David's commission «אַתָּה תִרְעֶה אֶת־עַמִּי» (2 Sam 5:2), as Ezekiel's «עַבְדִּי דָוִיד הוּא יִרְעֶה אֹתָם» (34:23). Matt 2:6 quotes Mic 5:1, 3 and joins it to the Christ. So the ruler belongs to the idea of U0096. But Micah develops what U0096 does not hold as such: the ruler's goings out «מִקֶּדֶם מִימֵי עוֹלָם», the town too small among the clans, the time until she who is in labour has borne, and the ruler who «יִהְיֶה זֶה שָׁלוֹם» (5:1-4). A particular form with its own features is narrower. What the first hearers of Micah could see and what Matthew discloses remain to be kept apart in the concept study.
+
+**Change to the list.** None to the units. The relation of U0343 beneath U0096, now tagged disputed, is supported by this reading.
+
+### Q20. U0344: whether the Isaiah record is the same idea as the Nahum and Habakkuk records
+
+**Question.** U0344 merges three records under g04.29.1. Is the Isaiah record, named for Assyria, the same idea as the others, or a particular form to be written beneath?
+
+**Entries and records.** Nah.P3.concept.8, Isa.P3.CON27, Hab.P3.concept.6 (g04.29.1). Passages read: Isa 10:5-7, 12, 15; 47:6; Hab 1:6, 11-12; 2:8; Nah 1:12.
+
+**Options and support.** One concept: the Isaiah record itself includes the pattern by which YHWH uses a proud power and then judges it, and applies it to Babylon; the Nahum and Habakkuk records both name Isa 10:5-15 as the same idea. Two (the Isaiah record beneath): its name and most of its passages are of Assyria alone.
+
+**Decision and reason.** One concept; the unit is not divided. The idea is shown alike in the three books: YHWH sends the nation («שֵׁבֶט אַפִּי ... אֲשַׁלְּחֶנּוּ», Isa 10:5-6; «לְמִשְׁפָּט שַׂמְתּוֹ», Hab 1:12), the nation's own heart seeks another end (Isa 10:7; Hab 1:6, 11), and YHWH then visits its pride (Isa 10:12, 15, the axe that boasts over the one who hews with it; Hab 1:11 «וְאָשֵׁם זוּ כֹחוֹ לֵאלֹהוֹ») and ends the affliction (Nah 1:12). That the Isaiah record is named for Assyria does not make it a second idea, since Isaiah himself applies the same pattern to Babylon: «קָצַפְתִּי עַל־עַמִּי ... וָאֶתְּנֵם בְּיָדֵךְ לֹא־שַׂמְתְּ לָהֶם רַחֲמִים» (47:6).
+
+**Change to the list.** None.
+
+### Q21. U0345: whether "the proud city" and "Babylon the great" are one concept
+
+**Question.** U0345 joins the admitted entry g04.29.2 (the proud city, which reaches Nineveh) with three entries of Babylon by name (g04.29.2.2, G05-077, g12.E57). Is the unit one concept, or is the proud city a broader concept with Babylon beneath it?
+
+**Entries and records.** Isa.P3.CON28 (g04.29.2.2), Jer.P3.concept.30 (G05-077), Rev.P3.CON11 (g12.E57); g04.29.2 merges no record of its own. Passages read: Isa 21:9; 47:6-10; Jer 50:29; 51:6, 8; Zeph 2:15; Rev 18:2, 4, 6-7.
+
+**Options and support.** One concept: the texts join the cities by the boast (Zeph 2:15 repeats Isa 47:8 word for word of Nineveh; Rev 18:7 takes up the same boast), and Revelation takes up Isaiah and Jeremiah on Babylon. Two, broader and narrower: g04 first wrote g04.29.2 broader than g04.29.2.2; the writer left the question open.
+
+**Decision and reason.** One concept; the unit is not divided. The idea the text returns to and connects is the great city that says in its heart that there is none besides it and is brought down by YHWH, and the text names it Babylon throughout: Revelation takes up the fall (Rev 18:2 from Isa 21:9 and Jer 51:8), the call to come out (Rev 18:4 from Jer 51:6, 45), the repayment as she has done (Rev 18:6 from Jer 50:29) and the boast of the widow (Rev 18:7 from Isa 47:7-8). The proud city as something wider than Babylon rests on one passage, Zeph 2:15, where the prophet puts Babylon's boast in Nineveh's mouth; that is the text taking up the boast for another city, not a second, broader idea that the authors develop. Zeph 2:15 therefore stands within the one concept as the place where the boast is taken up for Nineveh, and its standing as the inward saying is also held in U0348. The admitted part of the entry remains under the director's review as before.
+
+**Change to the list.** None to the unit. Its Description may say plainly that the concept is the proud city that the texts name Babylon, with its boast taken up once for Nineveh (Zeph 2:15).
+
+### Q22. U0351 and U0390
+
+**Question.** Are the former things and the new things (U0351, Isaiah) and God reveals mysteries (U0390, Daniel) one idea, as the g04 member's question in both entries asks?
+
+**Entries and records.** U0351 merges Isa.P3.CON05 (g04.32); U0390 merges Dan.P3.concept.3 (g04.68). Passages read: Isa 41:21-29; 42:9; 46:10; 48:6; Dan 2:20-22, 27-28, 47.
+
+**Options and support.** One: both set the God who makes known what will be against those who cannot, the idols (Isa 41:22-23) and the wise of Babylon (Dan 2:27-28). Two: no record joins them, and Isaiah's concept turns on the fulfilment of what was declared beforehand, Daniel's on the revealing of what is hidden.
+
+**Decision and reason.** Two concepts. Each text makes God's knowledge of what will be a proof that he is God (Isa 41:23 «וְנֵדְעָה כִּי אֱלֹהִים אַתֶּם»; Dan 2:47 «אֱלָהֲכוֹן הוּא אֱלָהּ אֱלָהִין ... וְגָלֵה רָזִין»), but the ideas differ, and neither book takes up the other. Isaiah's idea is the former things declared beforehand that have now come, and the new things announced before they spring up (42:9; 46:10; 48:6): it rests on the sequence of declaration and fulfilment. Daniel's idea is the disclosure of what is hidden, «עַמִּיקָתָא וּמְסַתְּרָתָא» (2:22), the king's dream itself as well as its meaning, the writing on the wall, the visions explained, and wisdom given to his servants (1:17; 2:21), with the words sealed until the end. The common ground is a theme that the reader draws, not a connection the texts make.
+
+**Change to the list.** None.
+
+### Q23. U0352: whether the prophet's word of YHWH and the apostles' gospel, and the New Testament entries among themselves, are one concept
+
+**Question.** U0352 was joined by agreed merges, but g04 and g09 judged g04.33 and g09 7 related but distinct, g10 judged E89 and g04.33 related but distinct, g07 judged g07.E34 and g12.E18 related but distinct, and g10 judged E89 related but distinct from four other entries. Is the unit one concept?
+
+**Entries and records.** Isa.P3.CON06 (g04.33); Jas.P3.concept.13, 1Pet.P3.concept.9 (g07.E34); Gal.P3.K001 (g08.E86); 1Thess.P3.concept.11, 2Thess.P3.concept.23 (g09 7); Phil.P3.C.026, Col.concept.28 (g10 E89); Mark.P3.concept.gospel (g11.044); 2Tim.P3.CN15, Titus.concept.20 (g12.E18). Passages read: Isa 2:3; 40:6-8; 55:10-11; 66:2; 1 Pet 1:23-25; 1 Thess 2:13; 2 Thess 3:1; Col 1:5-6; Gal 1:6-9; 2 Tim 2:9; Mark 1:14-15.
+
+**Options and support.** One concept: 1 Pet 1:24-25 quotes Isa 40:6-8 and adds «τοῦτο δέ ἐστιν τὸ ῥῆμα τὸ εὐαγγελισθὲν εἰς ὑμᾶς»; the other pairs were judged the same idea by the other side; the writer found the text itself joins Isaiah's word to the gospel. Two or more: g04.33 is YHWH's word from Zion, g09 7 the apostles' gospel received as God's word; the New Testament entries differ in aspect (the word that begets and abides, that bears fruit and grows, that is entrusted to the apostle, the one gospel against another).
+
+**Decision and reason.** One concept; the unit is not divided. The text gives the identification twice. 1 Pet 1:25 says that the word of Isa 40:8 that stands for ever is the word preached as the gospel to the readers. And the apostles name the gospel by the prophets' own name for YHWH's word, «λόγον θεοῦ», received «οὐ λόγον ἀνθρώπων» (1 Thess 2:13), «ὁ λόγος τοῦ κυρίου» that runs (2 Thess 3:1), «ὁ λόγος τοῦ θεοῦ οὐ δέδεται» (2 Tim 2:9), «ἐν τῷ λόγῳ τῆς ἀληθείας τοῦ εὐαγγελίου» (Col 1:5). The differences the members name are aspects of the one word, each held in its own book: it begets (Jas 1:18; 1 Pet 1:23), bears fruit and grows (Col 1:6, as Isaiah's word waters and makes the earth bear, 55:10-11, though Colossians does not cite Isaiah), is entrusted and not bound (2 Tim 1:11; 2:9), is one and admits no other (Gal 1:6-9). The specification allows a concept to hold such forms, and the narrower U0871 (the word of God grows) already stands beneath it. What the first hearers of Isaiah could understand and what 1 Peter discloses are to be kept apart in the concept study, as the writer noted. The separate question whether the gospel as the content of Jesus' proclamation (Mark 1:14-15) is nearer U0771 is not a question of this unit's unity and is not decided here.
+
+**Change to the list.** None.
+
+### Q24. U0352: whether the two records of g10 E89 speak of one idea
+
+**Question.** g10 E89 merges Phil.P3.C.026 and Col.concept.28 and leaves open whether they speak of one idea.
+
+**Entries and records.** Phil.P3.C.026; Col.concept.28. Passages read: Phil 1:14; 2:16; Col 1:5-6, 25; 3:16; 4:3.
+
+**Options and support.** One: both speak of the gospel as "the word" that is held, spoken and gives life or bears fruit. Two: the Philippians record states the word of life once and the word spoken once and leans on other Scripture for the idea; the Colossians record is defined by the word bearing fruit and growing.
+
+**Decision and reason.** One idea. Both letters use "the word" absolutely for the gospel the apostle and his helpers speak: «τὸν λόγον λαλεῖν» (Phil 1:14) and «λαλῆσαι τὸ μυστήριον ... ἵνα ἀνοίξῃ ὁ θεὸς ἡμῖν θύραν τοῦ λόγου» (Col 4:3), «λόγον ζωῆς» (Phil 2:16) and «ἐν τῷ λόγῳ τῆς ἀληθείας τοῦ εὐαγγελίου» (Col 1:5). That Philippians states it briefly does not make it a second idea; the brevity bears on how much of the concept Philippians shows, not on whether it is the same. Both belong to U0352 as decided in Q23. The sense of «ἐπέχοντες» in Phil 2:16 (holding fast or holding out) stays open, as the record leaves it.
+
+**Change to the list.** None.
+
+### Q25. U0356 and U0388
+
+**Question.** Is Micah's purge of false trusts (U0356) the same idea as Zephaniah's undivided allegiance, rival worship cut off (U0388), as g04's question in both entries asks?
+
+**Entries and records.** U0356 merges Mic.P3.concept.19 (g04.36.1); U0388 merges Zeph.P3.concept.5 (g04.63). Passages read: Mic 5:9-13; Zeph 1:4-6; 2:11.
+
+**Options and support.** One: the same act of cutting off from YHWH's people what they serve beside him («וְהִכְרַתִּי», Mic 5:9-12; Zeph 1:4). Two: the Zephaniah record speaks of worship and oath, the Micah record of every false trust, horses and fortresses included; g04 kept them apart.
+
+**Decision and reason.** Two concepts. The verb is common and YHWH is its subject in both, but what is cut off, and why, differs. Micah cuts off from Israel's midst everything it relied on beside YHWH, horses, chariots, cities and fortresses as well as sorceries and images, so that «לֹא־תִשְׁתַּחֲוֶה עוֹד לְמַעֲשֵׂה יָדֶיךָ» (5:9-13): the idea is false trust, military and cultic together. Zephaniah cuts off the remnant of Baal, the idol-priests, the worshippers of the host of heaven and «הַנִּשְׁבָּעִים לַיהוָה וְהַנִּשְׁבָּעִים בְּמַלְכָּם» (1:4-5), and then makes the nations bow to YHWH (2:11): the idea is allegiance divided between YHWH and another god, in worship and oath. They overlap only in the cutting off of idol worship.
+
+**Change to the list.** None.
+
+### Q26. U0358 and U0551
+
+**Question.** Is the righteous living by his faithfulness (U0358, Habakkuk) the same idea as faith (U0551)? g08 judged its entry broader but called it "a real question, kept open rather than settled by the quotation" whether Paul's and Hebrews' πίστις is the same idea as Habakkuk's אֱמוּנָה; g04 judged them related but distinct.
+
+**Entries and records.** U0358 merges Hab.P3.concept.1 (g04.36.3); U0551 merges Jas.P3.concept.21, Luke.P3.concept.05, Gal.P3.K006, Heb.P3.C.019, John.P3.concept.09 and Mark.P3.concept.faith. Passages read: Hab 2:3-4; Rom 1:17; Gal 3:11; Heb 10:37-39.
+
+**Options and support.** One: three New Testament passages quote Hab 2:4 as a statement of faith. Two, U0358 narrower (g08). Two, related (g04): in Habakkuk «אֱמוּנָה» is the steadfast holding of the righteous to YHWH and his word through the coming judgement, and Habakkuk does not speak of being counted righteous.
+
+**Decision and reason.** Two concepts, U0358 the narrower. Hebrews quotes Hab 2:3-4 together, the coming one who will not delay and the righteous who lives by faith and does not shrink back (Heb 10:37-39), and so reads «אֱמוּנָה» in Habakkuk's own setting of waiting for the vision: the same steadfast holding that U0358 names, now as πίστις. Galatians and Romans take the same verse up for righteousness by faith (Gal 3:11; Rom 1:17), which Habakkuk does not state. The text therefore places Habakkuk's idea within faith, and U0551's own Description already says "by which ... the righteous live". But U0358 is not the same as U0551: faith as believing into Christ, faith reckoned for righteousness, and faith working through love are not in Habakkuk. What Habakkuk's hearers could understand and what Galatians and Romans disclose are to be kept apart.
+
+**Change to the list.** None to the units. The relation of U0358 beneath U0551 is supported by this reading, beside its recorded place.
+
+### Q27. U0363: whether the Spirit of YHWH in the prophets and the Holy Spirit in the Gospels are one concept
+
+**Question.** U0363 was joined by agreed merges, but four pairs within it were judged related but distinct by one member (g04.39 with g11.025; G05-098 with g11.025; g06.54 with G05-098; g11.025 with g06.54). Is the unit one concept?
+
+**Entries and records.** Isa.P3.CON14 (g04.39); Ezek.concept.17 (G05-098); Zech.P3.concept.13 (g06.54); Neh.concept.15, Luke.P3.concept.22 (g07.E14); John.P3.concept.17, Mark.P3.concept.spirit (g11.025). Passages read: Isa 11:2; 44:3; 61:1; 63:10-11; Ezek 36:27; Hag 2:5; Zech 4:6; 7:12; Neh 9:20, 30; Luke 4:18; John 1:32-33; 14:26.
+
+**Options and support.** One: every other pair was judged the same idea by both members; the text names one Spirit throughout, and Luke 4:18 reads Isa 61:1 of Jesus. Two or more: the reservations name the Spirit on Jesus and the Paraclete (g11.025), the Spirit giving life (G05-098), the Spirit standing among the people for the work (g06.54).
+
+**Decision and reason.** One concept; the unit is not divided. The text itself names one Spirit: «רוּחַ יְהוָה», «רוּחִי», «רוּחַ קָדְשׁוֹ» (Isa 63:10-11) in the prophets, «רוּחֲךָ הַטּוֹבָה» given in the wilderness and testifying by the prophets (Neh 9:20, 30; Zech 7:12 «בְּרוּחוֹ בְּיַד הַנְּבִיאִים»), and «πνεῦμα κυρίου» read from Isa 61:1 of Jesus (Luke 4:18), the Spirit that rests on him as on the shoot of Jesse (Isa 11:2; John 1:32-33), and the Holy Spirit whom the Father sends (John 14:26). The members' reservations concern which works of the Spirit each book shows, inward gift, building, prophecy, resting on one person, the Paraclete; they are forms of one concept, as the writer found. The narrower concepts already beneath it (U0364, U0622 and others) carry the particular forms.
+
+**Change to the list.** None.
+
+### Q28. U0364 and U0363
+
+**Question.** The Acts record merged in U0364 (g11.026) leaves open whether the promise of the Father, the Spirit poured out, is narrower than the Holy Spirit or one concept with it. Should U0364 be merged into U0363?
+
+**Entries and records.** U0364 merges Joel.P3.concept.10 (g04.39.1) and Acts.P3.concept.02 (g11.026). Passages read: Num 11:29; Joel 3:1-2; Isa 44:3; Luke 24:49; Acts 1:4-5; 2:16-18, 33.
+
+**Options and support.** One: the outpouring is the gift of the one Spirit. Two, U0364 narrower: the Acts record itself excludes the Spirit's other works; the agreed relation places U0364 beneath U0363.
+
+**Decision and reason.** Two concepts, U0364 the narrower. The outpouring is a particular promise that the text develops as its own idea and fulfils at a time: «אֶשְׁפּוֹךְ אֶת־רוּחִי עַל־כָּל־בָּשָׂר» (Joel 3:1-2), the wish of Num 11:29 granted to all, sons and daughters, servants and maidservants; named «τὴν ἐπαγγελίαν τοῦ πατρός» (Luke 24:49; Acts 1:4); declared fulfilled, «τοῦτό ἐστιν τὸ εἰρημένον διὰ τοῦ προφήτου Ἰωήλ» (Acts 2:16), and poured out by the exalted Jesus (2:33). A promise given, waited for and fulfilled, with its own words, is a narrower concept within the Spirit of YHWH; merging it would lose its timeline, which the concept study is to record.
+
+**Change to the list.** None. The agreed placement of U0364 beneath U0363 stands.
