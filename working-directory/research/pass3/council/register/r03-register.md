@@ -336,3 +336,136 @@ Ordered by the earliest book of my set that hands each matter on, in the order o
 - **Positions.** Undecided between "be shaken" and "be beguiled". For "shaken": the context (στηρίξαι 3:2; στήκετε 3:8). For "beguiled": the literal "fawn". The word is not in the Septuagint.
 - **What would settle it.** **Citation needed**: lexical evidence for the passive of σαίνω in Hellenistic Greek (for example LSJ, the papyri).
 
+## 2 Thessalonians
+
+### R03-010. The restrainer, the man of lawlessness, the apostasy and the temple of God (2 Thess 2:3-7)
+
+- **Books and records.** 2 Thessalonians H-04; 2Thess.2.1b, 2Thess.2.5b; 2Thess.P3.ref.12-15; the books named: Daniel, Ezekiel, 1 John, Revelation.
+- **Positions.** The text does not establish the identities; the readers knew them from Paul's oral teaching (2:5-6 ἔτι ὢν πρὸς ὑμᾶς ταῦτα ἔλεγον ὑμῖν ... τὸ κατέχον οἴδατε), which Scripture does not record. No identification is recorded. The descriptions are taken from Dan 11:36 and Ezek 28:2, and the destruction from Isa 11:4. Outside readings that identify them are to be recorded as such, not as settlement.
+- **What would settle it.** Nothing within Scripture, unless the concept study of the opponent before the end finds later Scripture that names them.
+- **Related.** R03-013.
+
+### R03-011. "Our God and Saviour / Lord Jesus Christ": one person or two (2 Thess 1:12; 2 Pet 1:1; Titus 2:13)
+
+- **Books and records.** 2 Thessalonians H-05 (2Thess.1.11a; 2Thess.P3.title.5); 2 Peter H-2Pet-08 (2Pet.1.1a; 2Pet.P3.title.2; it names Titus.handon.2); Titus Titus.handon.2 (Titus.2.11a; Titus.title.6; Titus.ref.God, Titus.ref.JesusChrist; it names 2 Pet 1:1, 1:11). The records cite one another and ask for one rule on the construction (article, noun, καί, noun, name).
+- **Positions.**
+  1. *2 Thess 1:12 (κατὰ τὴν χάριν τοῦ θεοῦ ἡμῶν καὶ κυρίου Ἰησοῦ Χριστοῦ):* two persons, by the book's own usage (1:1, 1:2 and 2:16 name God the Father and the Lord Jesus Christ side by side); κύριος Ἰησοῦς Χριστός functions as a fixed title that may stand without its own article. The analyst holds the question open.
+  2. *2 Pet 1:1 (τοῦ θεοῦ ἡμῶν καὶ σωτῆρος Ἰησοῦ Χριστοῦ):* one person, Jesus Christ called our God and Saviour. Support: one article governs both nouns; the same construction in 1:11, 2:20, 3:2 and 3:18 (τοῦ κυρίου ἡμῶν καὶ σωτῆρος Ἰησοῦ Χριστοῦ) names one person by common consent; the doxology of 3:18 gives glory to Jesus Christ. Against: 1:2 distinguishes "God and Jesus our Lord".
+  3. *Titus 2:13:* undecided; the evidence within Scripture weighs toward one person, but it is not resolved by preference. Support: one article governs θεοῦ καὶ σωτῆρος, and ἡμῶν follows the second noun; 2 Pet 1:1 and 1:11; Titus gives σωτήρ to Christ (1:4; 3:6); the ἐπιφάνεια is Christ's elsewhere (1 Tim 6:14; 2 Tim 1:10; 4:1, 8). Against: Titus elsewhere distinguishes θεός from Christ (1:1, 4; 3:4-6); a reading with Christ in apposition to τῆς δόξης is possible.
+- **What would settle it.** A word study of the construction across the Pauline letters, 2 Peter and Koine, and the concept council's decision, with agreement between the 2 Peter and Titus analysts. **Citation needed** (Titus): Hellenistic inscriptions using "great god and saviour" of rulers (a corpus of Ptolemaic and Roman-era inscriptions; none is in the library).
+- **Related.** R03-051 (θεός in Rom 9:5); outside my set, Heb.P3.H.003 (Heb 1:8) and H-1Jn-11 (1 John 5:20) ask about other passages.
+
+### R03-012. ἀπαρχήν or ἀπ’ ἀρχῆς (2 Thess 2:13)
+
+- **Books and records.** 2 Thessalonians H-06; 2Thess.2.13a; 2Thess.P3.image.6; 2Thess.P3.ws.29.
+- **Positions.** The records follow the edition (ἀπαρχήν, marked ⸀) and mark the image of firstfruits as dependent on the reading. Abbott-Smith s.v. ἀπαρχή notes the alternative.
+- **What would settle it.** **Citation needed**: textual evidence from the SBLGNT apparatus and the manuscripts (a textual commentary or apparatus, not in the library for 2 Thessalonians). See R03-A15 for the rule.
+
+### R03-013. Whether later Scripture takes up 2 Thess 2:1-12 (1 John 2:18; 4:3; Rev 13:13-14; 19:20; 2 Pet 3:15-17)
+
+- **Books and records.** 2 Thessalonians H-07 (2Thess.2.1b, 2Thess.2.9b; Rev.13.13a, inbound link; 2Pet.3.14a; 1 John 2:18). Outside my set, the same question from the later end: 1 John H-1Jn-12 (the relation of "antichrist is coming" and "many antichrists" to 2 Thess 2:3-12 and Revelation 13).
+- **Positions.**
+  1. *2 Thessalonians:* none of these takes up the wording of 2 Thessalonians in a way the text demonstrates, so no later disclosure is recorded. The ideas coincide (an opponent of God coming before the end and already at work; deceiving signs; Paul's letters on the day misused); these are concepts for the council. The inbound link from Revelation is queued for review.
+  2. *1 John:* the text holds the singular foretold figure and the many present ones together without explaining their relation (2:18, 22; 4:3). Whether 2 Thessalonians is earlier depends on the date of 1 John, which the reference does not settle; Revelation overlaps 1 John.
+  3. *2 Peter* (H-2Pet-07, R03-021) agrees that no link from 2 Pet 3:15-16 to 2 Thessalonians is shown.
+- **What would settle it.** The concept study of the opponent before the end, reading these passages in the order of writing.
+- **Related.** R03-010; R03-021.
+
+### R03-014. ἀπὸ τοῦ πονηροῦ: the evil one or evil (2 Thess 3:3; Matt 6:13; 5:37)
+
+- **Books and records.** 2 Thessalonians H-09 (2Thess.3.3a; 2Thess.P3.ws.37); Matthew H-15 (in part: the gender of τοῦ πονηροῦ in 6:13 and 5:37; Matt.P3.ws.14).
+- **Positions.**
+  1. *2 Thess 3:3:* undecided. The masculine is favoured by 2:9 (Satan) and by the personal πονηρῶν ἀνθρώπων of 3:2; the neuter is possible by Ps 121:7 φυλάξει σε ἀπὸ παντὸς κακοῦ.
+  2. *Matt 6:13:* most probably masculine, "the evil one" (Matt 13:19, 38).
+- **What would settle it.** The word study of ὁ πονηρός / τὸ πονηρόν with ἀπό across Scripture.
+
+### R03-015. ἀπὸ προσώπου τοῦ κυρίου (2 Thess 1:9): separation or source
+
+- **Books and records.** 2 Thessalonians H-10; 2Thess.1.5b; 2Thess.P3.expr.3; 2Thess.P3.ws.38; Isaiah.
+- **Positions.** Separation is the plainer sense; source is possible. Isa 2:10-21, the source of the phrase, has flight from the presence (Isa 2:10, 19, 21 Rahlfs).
+- **What would settle it.** The concept study of the judgement (what eternal ruin consists in), and the word study of ἀπὸ προσώπου.
+
+## 2 Peter
+
+### R03-016. The order of 2 Peter and Jude, and the direction of their shared wording
+
+- **Books and records.** 2 Peter H-2Pet-01 (2Pet.1.12a>L0, 2Pet.2.1a>L0, 2Pet.2.4b>L4, L5, 2Pet.2.11b>L1, L2, L3, 2Pet.2.17a>L0, L1, 2Pet.3.1a>L0; the inbound links from Jude; Jude queue.jsonl; it names 2Cor.HO1). Outside my set, the same matter: Jude H-Jude-02 (Jude.P3.links.parallels: Jude.1.3b>L0, 5a>L4, 5a>L5, 8b>L0, 8b>L1, 11a>L5, 12a>L1, 12a>L2, 14b>L1, 17a>L0, 17a>L1) and Jude H-Jude-09 (the record 2Pet.3.17a → Jude.1.24a).
+- **Positions.**
+  1. *2 Peter:* the relation is real and the wording at both ends exact. The analyst leans to Jude as the later text but does not hold the direction demonstrated and lists none of these links as holding. For Jude later: Jude 17-18 asks the hearers to remember words "spoken beforehand by the apostles of our Lord Jesus Christ" and gives them as Ἐπ’ ἐσχάτου χρόνου ἔσονται ἐμπαῖκται κατὰ τὰς ἑαυτῶν ἐπιθυμίας πορευόμενοι, which is 2 Pet 3:3 in substance and in much of its wording; 2 Pet 3:2 speaks of "the commandment ... through your apostles"; 2 Peter foretells (2:1 ἔσονται; 2:3 ἐμπορεύσονται; 3:3 ἐλεύσονται) what Jude reports as come (Jude 4 παρεισέδυσαν). Against: Jude's "apostles" are plural and may refer to spoken teaching; 2 Peter mixes present tenses with the future (2:10-22); each has examples the other lacks (Jude: Enoch, Michael, the wilderness, Cain, Korah; 2 Peter: the flood, Lot); which shortened or widened the other cannot be shown from the wording.
+  2. *Jude:* neither text names or quotes the other; the ranges overlap (Jude AD 30 to open; 2 Peter AD 50-68); the parallels are kept without direction and not counted among the links that hold. Jude 17-18 "were saying" and 2 Pet 3:3 "will come" can each be read as earlier or later.
+  3. *Jude H-Jude-09:* the record 2Pet.3.17a → Jude.1.24a ("repetition") shares only καὶ νῦν καὶ εἰς in a doxological formula, too little to show that one text uses the other; a common doxological form (Rom 16:27; Gal 1:5; 1 Pet 4:11), not a link. The record belongs to 2 Peter and was not changed.
+- **What would settle it.** A reasoned order of writing for Jude and 2 Peter set in the reference of facts by the council, or an agreed reading of Jude 17-18 as citing 2 Pet 3:3, or a joint judgement of the two analysts. For H-Jude-09, the 2 Peter analyst's judgement on the record.
+- **Related.** R03-A02; R03-A09.
+
+### R03-017. ἰδίας ἐπιλύσεως (2 Pet 1:20): the prophet's own interpretation or the reader's
+
+- **Books and records.** 2 Peter H-2Pet-03; 2Pet.1.19a; 2Pet.P3.sense.11; 2Pet.P3.corr.1.
+- **Positions.** 1. *The prophet's own* (the analyst's lean): 1:21 gives as ground that prophecy was not brought by the will of man, which speaks of origin; γίνεται (1:20) and ἠνέχθη (1:21) speak of how prophecy came about. 2. *The reader's own:* 3:16 condemns the twisting of Scripture by readers, which gives this reading a place in the letter. The claim and synopsis keep the text's words.
+- **What would settle it.** A study of ἐπίλυσις and ἐπιλύω in Greek of the period (Mark 4:34 "he explained"), and of the logical relation of 1:20 to 1:21.
+
+### R03-018. τὰ στοιχεῖα (Gal 4:3, 9; Col 2:8, 20; 2 Pet 3:10, 12)
+
+- **Books and records.** 2 Peter H-2Pet-04 (2Pet.3.10a, 2Pet.3.11a, 2Pet.P3.sense.21, 2Pet.3.11a>L2; it names Gal.P3.H004); Colossians Col.ho.3 (Col.ws.13; links Col.L.d2, Col.L.d3; the Galatians word-senses). Outside my set, the same word and question: Galatians Gal.P3.H004 (Gal.P3.W026; Gal.P3.S010), which names the Colossians and 2 Peter places.
+- **Positions.**
+  1. *Galatians:* undecided between elementary principles, physical elements, and the heavenly bodies or powers associated with them. Galatians joins them to the service of "beings that by nature are not gods" and to the calendar (4:8-10), which favours the third or a form of the first joined to the calendar. LSJ s.v. στοιχεῖον lists Gal 4:3 "so perh." under the heavenly bodies.
+  2. *Colossians:* undecided between elementary principles, physical elements and spiritual powers. Within Colossians the phrase stands with human tradition (2:8) and decrees (2:20-22), which favours principles of the world order; the powers of 2:10, 15 keep the third sense open. Wis 7:17; 19:18; 4 Macc 12:13 have physical elements (read in the library's Septuagint).
+  3. *2 Peter:* open between physical elements and heavenly bodies. The heavenly bodies agree with the link to Isa 34:4 (the host of heaven dissolving) and with the place of the word between the heavens and the earth (3:10 heavens, elements, earth; 3:12 heavens, elements). The sense "elementary principles" has no support in this context.
+- **What would settle it.** The word study of στοιχεῖον across the three books, and the concept study of the powers. **Citation needed:** for spiritual powers, Testament of Solomon 8:2; 18:1 (named by Colossians) and the tier-6 reading of Heiser and others (named by Galatians), not in the library; for heavenly bodies, usage in Greek writings of the period (named by 2 Peter).
+
+### R03-019. "The second letter" (2 Pet 3:1) and 1 Peter
+
+- **Books and records.** 2 Peter H-2Pet-05 (2Pet.3.1a>L2, 2Pet.1.1a>L0, 1Pet.1.1a>L0, 1-peter queue.jsonl). Outside my set, the same matter: 1 Peter H-1Pet-01 (the order of 1 Peter and 2 Peter) and H-1Pet-13 (whether 2 Pet 3:2 refers back to 1 Pet 1:10-12).
+- **Positions.**
+  1. *2 Peter and 1 Peter agree:* 2 Peter is later than 1 Peter, and the "first" letter is 1 Peter, by the testimony of Scripture: 2 Pet 3:1 names itself the second letter to the same hearers, and the only other letter under the name "Peter, apostle of Jesus Christ" is 1 Peter (1 Pet 1:1 / 2 Pet 1:1; the shared greeting 1 Pet 1:2 / 2 Pet 1:2; Noah's eight, 1 Pet 3:20 / 2 Pet 2:5). The greeting link is completed at 2Pet.1.1a>L0, and 1Pet.1.1a>L0 is removed. Against (stated by 2 Peter): 3:1 says both letters "remind" them of the prophets and apostles, which some find a poor description of 1 Peter; 1 Peter does remind them of the prophets (1:10-12) and of the Lord's word (1:25).
+  2. *1 Peter H-1Pet-13:* that 2 Pet 3:2 refers back to 1 Pet 1:10-12 is possible, not demonstrated; both join the prophets and those who preached to "you"; proposed to the 2 Peter analyst.
+- **What would settle it.** The council's confirmation that the text's own statement of sequence fixes the direction, and a matching entry in the reference of facts; the 2 Peter analyst's judgement on 3:2.
+
+### R03-020. "The fathers" (2 Pet 3:4)
+
+- **Books and records.** 2 Peter H-2Pet-06; 2Pet.3.3a.
+- **Positions.** Open between the patriarchs of Israel and the first generation of believers. The analyst leans to the patriarchs: "since the beginning of creation" and the following appeal to creation and flood set the scoffers' claim in the whole of history; in the New Testament οἱ πατέρες without qualifier is used of Israel's fathers (Rom 9:5; Heb 1:1; John 6:58). The other reading would make the complaint one about the death of the first believers before the coming.
+- **What would settle it.** Further study of the usage in the New Testament and the apostolic fathers. **Citation needed:** 1 Clement 23 (a similar scoffing), not read from the library.
+
+### R03-021. Paul's letters in 2 Pet 3:15-16, "the other Scriptures", and the scope of πᾶσα γραφή (2 Tim 3:16)
+
+- **Books and records.** 2 Peter H-2Pet-07 (2Pet.3.14a; 2Pet.3.14a>L2, removed; 2Pet.P3.sense.31; it names 2Tim.P3.H04, 2 Thessalonians H-07, 1Tim.ho.3); 2 Timothy 2Tim.P3.H04 (2Tim.3.16a, 2Tim.3.14a, 2Tim.P3.WS25, WS26; it names 1Tim.5.17a and 2Pet.3.14a). The two records cite each other on what "Scripture" covers.
+- **Positions.**
+  1. *2 Peter:* no single letter is shown by "wrote to you". The hearers are in Asia Minor (1 Pet 1:1, by R03-019); letters of Paul to that region (Galatians, Ephesians, Colossians) or to all the churches are possible. ἐν πάσαις ταῖς ἐπιστολαῖς says Paul wrote of these things (the day, patience, holy living) in all his letters. Romans has μακροθυμία with μετάνοια (Rom 2:4) but was written to Rome. "The other Scriptures" at least include the prophets of 1:19-21 and 3:2. No link to 2 Thessalonians is shown (agreeing with 2 Thessalonians H-07).
+  2. *2 Timothy:* θεόπνευστος is more naturally predicate (two adjectives joined by καί in a verbless clause are predicates elsewhere in these letters: 1 Tim 1:15; 4:4). "Every Scripture" includes at least the ἱερὰ γράμματα of 3:15; whether it includes apostolic writing is not shown in 2 Timothy itself. 1 Tim 5:18 places a saying in the wording of Luke 10:7 beside Deut 25:4 under λέγει γὰρ ἡ γραφή (R03-159); 2 Pet 3:16 places Paul's letters with "the other Scriptures".
+- **What would settle it.** For 2 Peter, the council's decision on how to link a reference to a body of writings that names none. For both, the concept study of Scripture, reading every use of γραφή and γραφαί in the order of writing, with the word study of θεόπνευστος.
+- **Related.** R03-013; R03-159.
+
+### R03-022. The angels who sinned (2 Pet 2:4), the δόξαι (2:10-11), Jude 6, the spirits in prison (1 Pet 3:19-20) and Gen 6:1-4
+
+- **Books and records.** 2 Peter H-2Pet-09 (2Pet.2.4b, 2Pet.2.11b, 2Pet.P3.sense.16, sense.17, 2Pet.2.4b>L6, 2Pet.2.4b>L4 to Jude 6). Outside my set, the same matter: Jude H-Jude-05 (Jude 6-7; Jude.P3.ref.11, sense.4, sense.5, obs.10, reading.3); 1 Peter H-1Pet-05 (1 Pet 3:19; 4:6); Genesis Gen.P3.H.004 (the sons of God and the Nephilim, Gen 6:1-4). Related: Numbers Num.P3.H.008 (the Nephilim of Num 13:33).
+- **Positions.**
+  1. *2 Peter:* not decided. 2 Peter names no time or sin of the angels. The order angels, flood, Sodom is chronological in the other two members, which places the angels' sin before the flood and agrees with Gen 6:1-4, but the text does not say so; no link to Gen 6:1-4 is made. 1 Enoch 10:4-6, 12 (read only in English) has angels bound in darkness until judgement. Heiser's work on Gen 6 (tier 6) was not consulted.
+  2. *Jude:* the angels did not keep their position and left their dwelling, and the cities sinned "in the same way as these" by going after other flesh. The identification with the sons of God of Gen 6:2 is the reading of 1 Enoch 6-16 and T. Naphtali 3:5; it is consistent with Jude's wording but not established by it. No link to Gen 6 was made.
+  3. *1 Peter:* at 3:19, spirit-beings who disobeyed in Noah's days are favoured over human dead (the plural πνεύματα used absolutely; ψυχαί for humans at 3:20; πορευθείς at 3:19 and 3:22 framing the unit with the subjected powers; the parallels in 2 Pet 2:4-5 and Jude 6). What was proclaimed is unstated; Christ's victory (3:22) fits it best. At 4:6, those who heard the gospel while alive and have since died are favoured. The two places are kept apart.
+  4. *Genesis:* three readings of בְּנֵי הָאֱלֹהִים are proposed: heavenly beings, the line of Seth, and rulers. In Job 1:6; 2:1; 38:7 the phrase denotes heavenly beings. Whether the Nephilim are their offspring is not stated plainly (וְגַם אַחֲרֵי־כֵן).
+- **What would settle it.** A reading of Gen 6:1-4, 1 Pet 3:19-20, Jude 6 and 2 Pet 2:4 together by the council, with the Second Temple reception recorded as usage; the concept study of the spirit-powers and their judgement across Scripture (Gen 6; Ps 82; Isa 24:21-22; 2 Pet 2; Jude; Rev 20), as 1 Peter proposes. **Citation needed:** Heiser, *The Unseen Realm*; Augustine, Letter 164; Selwyn; Dalton (named by 1 Peter; not in the library); the Greek of 1 Enoch where it is read only in English.
+
+### R03-023. The reading and sense of εὑρεθήσεται (2 Pet 3:10)
+
+- **Books and records.** 2 Peter H-2Pet-12; 2Pet.3.10a; 2Pet.P3.sense.22.
+- **Positions.** The edition's εὑρεθήσεται, read as "will be found out (before God's judgement)", with 3:14 αὐτῷ εὑρεθῆναι, whose verb is judicial. The variants (κατακαήσεται and others) were not examined in a critical apparatus in the library.
+- **What would settle it.** **Citation needed:** the apparatus of NA28 or the Editio Critica Maior of the Catholic Letters; then the council's decision on the text (see R03-A15).
+
+### R03-024. σπεύδοντας (2 Pet 3:12): "hastening" the day or "eagerly desiring" it
+
+- **Books and records.** 2 Peter H-2Pet-13; 2Pet.3.11a; 2Pet.P3.sense.23.
+- **Positions.** Open. *Hastening* (the analyst's lean): 3:9 (the delay waits for repentance) and the transitive construction. *Eagerly desiring:* the pairing with προσδοκῶντας supports an attitude.
+- **What would settle it.** **Citation needed:** Greek usage of σπεύδω with an accusative of a thing awaited.
+
+### R03-025. The punctuation and sense of 2 Pet 1:19
+
+- **Books and records.** 2 Peter H-2Pet-15; 2Pet.1.19a; 2Pet.P3.sense.10; 2Pet.P3.reading.2.
+- **Positions.** Both senses of βεβαιότερον ("made firmer" or "firmer") are kept. The analyst reads ἐν ταῖς καρδίαις ὑμῶν with the rising of the morning star, as the edition punctuates, and φωσφόρος as Christ at his coming, the day in which the morning star rises (the day of the Lord, 3:10, 12; 3:18 "the day of eternity"). The other construal joins "in your hearts" with "you do well to attend". Num 24:17 and Mal 3:20 share only the common verb of rising (observation).
+- **What would settle it.** The council's reading of 1:19 with 3:10-18.
+
+### R03-026. The subject of 2 Pet 2:20-22: the false teachers or those they bait
+
+- **Books and records.** 2 Peter H-2Pet-16; 2Pet.2.20a; 2Pet.2.17a.
+- **Positions.** Open. *Those who are baited:* the γάρ of 2:20 joins it to 2:18-19, and ἀποφυγόντες (2:20) takes up ἀποφεύγοντας (2:18). *The teachers:* ἡττῶνται (2:20) takes up 2:19 "by what one is overcome", said of the teachers. The synopsis is written so as not to decide it.
+- **What would settle it.** A grammatical reading of 2:18-22 by the council.
+
