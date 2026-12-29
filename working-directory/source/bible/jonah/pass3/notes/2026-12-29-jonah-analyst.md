@@ -113,3 +113,7 @@ Later books' links into Jonah that I checked and found present: Matt 12:40 (Matt
 ## Step 5. The sense of the words the links rest on
 
 `word-senses.jsonl`, 20 records. Undecided and kept so: הֵיטֵב (4:4, 4:9) and חֶסֶד in 2:9. Probable, not certain: חֲרִישִׁית (4:8). Two words occur only in Jonah (קִיקָיוֹן, קְרִיאָה), and one only here in Hebrew (עשׁת hitpael); for עשׁת the Aramaic of Dan 6:4 shows the usage. For טַעַם ('decree', 3:7) the Aramaic of Ezra and Daniel shows the usage. The Greek variants at 1:9 (δοῦλος) and 3:4 (three days) are recorded with the Hebrew read as it stands. Writings outside Scripture consulted for usage: Tobit 3:6 (BA) for the form of the wish to die (expr.36). The project holds Tobit in Greek (CCAT Rahlfs); I read the Greek.
+
+## Step 6. Synopses
+
+`synopses.jsonl`, 24 records: 13 passages, 6 sections, 4 chapters (each chapter coincides in range with a section, and its synopsis is the section's), and the book. Each is appended as a new version; the Pass 2 versions stay in `pass2/work/synopses.json` and the matrix. The synopses keep the undecided "הַהֵיטֵב" in Hebrew (Jonah.4.1a) or describe it as "a question about his anger", so as not to decide it. The one-sentence synopsis of the book in the light of the whole belongs to the synthesis phase and is not written here.
