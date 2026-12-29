@@ -632,3 +632,129 @@ Numbers records gathered into earlier entries: Num.P3.H.001 (r01-016), Num.P3.H.
 - **Books and records.** Numbers: Num.P3.H.016; Num.24.3b; Num.P3.reading.06.
 - **Positions.** The Greek reads «ἐξελεύσεται ἄνθρωπος ἐκ τοῦ σπέρματος αὐτοῦ» and «ἡ Γωγ βασιλεία αὐτοῦ» where the Hebrew has water from the buckets and «מֵאֲגַג». The matrix follows the Hebrew; the Greek reading is recorded, because it bears on how the oracle was read before the New Testament (compare 24:17 Rahlfs «ἄνθρωπος»; Ezek 38-39).
 - **What would settle it.** The concept study of the promised ruler records the Greek reading with the Hebrew.
+
+---
+
+## Deuteronomy
+
+Deuteronomy records gathered into earlier entries: Deut.ho.1 (r01-016), Deut.ho.2 (r01-040), Deut.ho.3 (r01-025), Deut.ho.4 (r01-079), Deut.ho.6 (r01-080), Deut.ho.24 (r01-026).
+
+### r01-088. "Not with our fathers did YHWH make this covenant" (Deut 5:3)
+
+- **Books and records.** Deuteronomy: Deut.ho.5; running-log.md item 2.
+- **Positions.** «לֹא אֶת־אֲבֹתֵינוּ כָּרַת יְהוָה אֶת־הַבְּרִית הַזֹּאת»: the fathers are (1) the patriarchs, as «אֲבֹתֵינוּ» means in 4:31, 37; 7:8, 12; 8:18; 26:3, 7, 15; 29:12; or (2) the Horeb generation. Both readings are open and not exclusive.
+- **What would settle it.** A study of «אָבוֹת» in the Torah.
+
+### r01-089. The ark made by Moses before the second ascent (Deut 10:1-3) and the ark made by Bezalel (Exod 37:1)
+
+- **Books and records.** Deuteronomy: Deut.ho.7; links.jsonl (10:1 to Exod 34:1).
+- **Positions.** Deut 10:3 «וָאַעַשׂ אֲרוֹן עֲצֵי שִׁטִּים» has Moses make the ark before he goes up; Exod 37:1 has Bezalel make it. Recorded, not harmonised.
+- **What would settle it.** The Exodus analyst's reading (not handed on by Exodus) and the council. Bears on r01-028 (who wrote on the second tablets).
+
+### r01-090. The Passover of Deut 16:2-7 and of Exod 12:5, 9
+
+- **Books and records.** Deuteronomy: Deut.ho.8; expressions.jsonl; 2 Chr 35:13 (incoming link).
+- **Positions.** Deuteronomy has the Passover of the flock and the herd («צֹאן וּבָקָר», 16:2) and "you shall cook it" («וּבִשַּׁלְתָּ», 16:7); Exodus has a lamb or kid (12:5) not boiled but roasted (12:9). Recorded, not harmonised. 2 Chr 35:13 joins the two («וַיְבַשְּׁלוּ הַפֶּסַח בָּאֵשׁ כַּמִּשְׁפָּט»).
+- **What would settle it.** The council on the feasts.
+
+### r01-091. "The Levitical priests, all the tribe of Levi" (Deut 18:1) and the priests and Levites of Numbers
+
+- **Books and records.** Deuteronomy: Deut.ho.9; titles.jsonl; referents.jsonl.
+- **Positions.** Deuteronomy names the priests by their tribe (17:9; 18:1; 21:5; 24:8; 27:9; 31:9), and 18:6-8 lets any Levite serve at the chosen place. Whether the book knows the distinction of priests and Levites in Numbers (3-4; 18) is not settled by the book alone. Recorded.
+- **What would settle it.** The council, with the Numbers and Chronicles analysts.
+
+### r01-092. The tithe of Deut 14:22-29 and the tithe of Num 18:21-24
+
+- **Books and records.** Deuteronomy: Deut.ho.10; expressions.jsonl.
+- **Positions.** Deuteronomy's tithe is eaten by the giver at the chosen place (14:23), with a third-year tithe for the Levite, sojourner, fatherless and widow (14:28-29; 26:12); in Numbers the tithe is given to the Levites (18:21). Recorded, not harmonised.
+- **What would settle it.** The council.
+
+### r01-093. "There will be no poor among you" (Deut 15:4) and "the poor will never cease" (15:11)
+
+- **Books and records.** Deuteronomy: Deut.ho.11; links.jsonl Deut.L.new (15:11 to 15:4, tension).
+- **Positions.** The first is conditional on obedience (15:5); the second states what will be. Both stand. Jesus takes up 15:11 (Mark 14:7; Matt 26:11; John 12:8).
+- **What would settle it.** Nothing beyond the record; handed on for the concept of the poor.
+
+### r01-094. Ammon and Moab did not meet Israel with bread and water (Deut 23:5), and the Moabites sold food (2:29)
+
+- **Books and records.** Deuteronomy: Deut.ho.12; running-log.md item 5.
+- **Positions.** The verbs differ («קִדְּמוּ», to come to meet, against selling, 2:28-29); the tension is softened but not removed.
+- **What would settle it.** The council.
+
+### r01-095. "He was king in Jeshurun" (Deut 33:5): YHWH or Moses
+
+- **Books and records.** Deuteronomy: Deut.ho.13; titles.jsonl; referents.jsonl.
+- **Positions.** «וַיְהִי בִישֻׁרוּן מֶלֶךְ»: (1) YHWH, with 33:26 «אֵין כָּאֵל יְשֻׁרוּן»; (2) Moses, named in 33:4 just before. Undecided.
+- **What would settle it.** The council on the kingship of YHWH.
+
+### r01-096. Deut 28:69: heading of 29-30 or subscription of 5-28
+
+- **Books and records.** Deuteronomy: Deut.ho.14; structure.jsonl; running-log.md item 1.
+- **Positions.** «אֵלֶּה דִבְרֵי הַבְּרִית»: (1) the heading of what follows; (2) the subscription of what precedes. Undecided; compare 1:1; 4:44-45; 29:1.
+- **What would settle it.** A study of the headings of the book.
+
+### r01-097. «לְמַעַן סְפוֹת הָרָוָה אֶת־הַצְּמֵאָה» (Deut 29:18)
+
+- **Books and records.** Deuteronomy: Deut.ho.15; word-senses.jsonl.
+- **Positions.** An undecided idiom (the watered and the thirsty swept away together; or the one adding to the other). No position is chosen.
+- **What would settle it.** Comparative evidence. **Citation needed:** no source in the library.
+
+### r01-098. The order of return and the circumcision of the heart (Deut 30:1-10)
+
+- **Books and records.** Deuteronomy: Deut.ho.16; readings.jsonl; concepts.jsonl.
+- **Positions.** The text states Israel's return first (30:2) and YHWH's circumcision of the heart after (30:6), and gives the heart as the means of love; the book itself says YHWH had not given the heart (29:3). Which is the ground of the other is left to the council.
+- **What would settle it.** The council on the new heart, with Jer 31-32 and Ezek 36.
+
+### r01-099. The speaker of Deut 32:28-31
+
+- **Books and records.** Deuteronomy: Deut.ho.17; corrections.jsonl.
+- **Positions.** Undecided between YHWH and the singer (Moses); 32:31 «צוּרֵנוּ», "our Rock", bears on it.
+- **What would settle it.** The council, or a later reading of the Song.
+
+### r01-100. One prophet or an office of prophets (Deut 18:15-18)
+
+- **Books and records.** Deuteronomy: Deut.ho.18; readings.jsonl; referents.jsonl.
+- **Positions.** The book supports both: (1) an office, from the setting against the diviners (18:9-14); (2) one prophet, from the singular «נָבִיא» and 34:10, "no prophet like Moses has yet arisen", which keeps a singular fulfilment open. The New Testament reads it of Jesus (Acts 3:22; 7:37; John 1:21; 6:14).
+- **What would settle it.** The council, keeping the first hearers apart from the New Testament reading.
+
+### r01-101. Ruth the Moabite and Deut 23:4
+
+- **Books and records.** Deuteronomy: Deut.ho.19; links.jsonl (24.19a>L3 removed). Ruth: H-Ruth-05; Ruth 1:16; 2:10; 4:10-11; readings Ruth.P3.reading.11.
+- **Positions.** «לֹא־יָבֹא עַמּוֹנִי וּמוֹאָבִי בִּקְהַל יְהוָה» (Deut 23:4), and a Moabite woman entering Israel and the line of David. Both analysts make no link: the relation is a matter of the concept of the assembly, not of shared words (Deuteronomy); Ruth does not cite the law or explain how a Moabite woman is received, and its analyst makes no claim either way (Ruth). Outside readings that the law concerns men only, or the assembly and not marriage, are rabbinic and later and were not read.
+- **What would settle it.** A concept study of the foreigner joined to YHWH's people across Scripture (Deut 23; Isa 56:3-7; Ezra 9-10; Neh 13:1-3; Ruth), with the Ruth analyst. **Citation needed:** the rabbinic readings named, if they are to be recorded as outside readings.
+
+### r01-102. "YHWH has said to you, you shall never return that way again" (Deut 17:16): which earlier word is quoted
+
+- **Books and records.** Deuteronomy: Deut.ho.20; links.jsonl Deut.17.16b>L0; 28:68.
+- **Positions.** Undecided; Exod 14:13 is the nearest, without the same words; Num 14:3-4 is named. Compare r01-061 (Lev 10:3) and r01-233 (Hos 8:13; 9:3; 11:5), which take up the return to Egypt.
+- **What would settle it.** The council.
+
+### r01-103. «מֵרִבְבֹת קֹדֶשׁ» and «אֵשְׁדָּת» (Deut 33:2), and the law given through angels
+
+- **Books and records.** Deuteronomy: Deut.ho.21; word-senses.jsonl Deut.ws.11, ws.12; readings.jsonl. Outside this set: Gal.P3.H013 (the tradition that the law was given through angels, Gal 3:19; Acts 7:53; Heb 2:2, and its ground in the Greek of Deut 33:2).
+- **Positions.** The Deuteronomy analyst leaves both words undecided (33:2; 32:51; Rahlfs 33:2; Jude 14). The Galatians analyst holds that Gal 3:19, Acts 7:53 and Heb 2:2 draw independently on one tradition whose nearest written ground is Rahlfs 33:2 «ἄγγελοι μετ’ αὐτοῦ», which the Hebrew lacks.
+- **What would settle it.** An edition of the Qumran text of Deut 33:2 (Deuteronomy); a link family for the tradition, and Jewish reception of it (tier 5) (Galatians). **Citation needed:** both.
+
+### r01-104. «עֶרְוַת דָּבָר» (Deut 24:1): its scope
+
+- **Books and records.** Deuteronomy: Deut.ho.22; word-senses.jsonl.
+- **Positions.** Undecided; not confined to sexual sin, since the same phrase is used of uncleanness in the camp (23:15). Jesus' teaching is named (Matt 5:31-32; 19:3-9; Mark 10:2-12).
+- **What would settle it.** The council on marriage and divorce. **Citation needed:** the Mishnah, Gittin 9:10 (not in the library).
+
+### r01-105. Whose vine in Deut 32:32
+
+- **Books and records.** Deuteronomy: Deut.ho.23; readings.jsonl.
+- **Positions.** (1) The enemies' vine; (2) Israel's. Undecided (32:31-33).
+- **What would settle it.** The council.
+
+### r01-106. The order of Deuteronomy 12-26 and the ten words
+
+- **Books and records.** Deuteronomy: Deut.ho.25; structure.jsonl; running-log.md item 3.
+- **Positions.** That 12-26 follows the order of the ten words is an outside reading (S. A. Kaufman), which the analyst finds supported plainly only for 12-13 and 16:18-18:22.
+- **What would settle it.** The source in the library and the council. **Citation needed:** Kaufman (not in the library).
+
+### r01-107. Queue entries written on later books, awaiting the later analysts
+
+- **Books and records.** Deuteronomy: Deut.ho.26 (entries on Joshua, Judges, 1 Samuel, 2 Kings, Nehemiah, Psalms, Jeremiah, Ezekiel, Hosea, Malachi; links.jsonl, action "removed (points to a later book)"). Habakkuk: H-Hab-15 (entries on Jeremiah (5), Daniel (3), Lamentations (1), Acts (1)).
+- **Positions.** Each entry proposes a link from the later passage to the earlier book, with wording at both ends; the analyst's judgement is given in each entry, and the later analyst decides.
+- **What would settle it.** The analysts of the later books, in Pass 3 or in the recursive re-reading. Nothing is for the council unless an entry is disputed.
