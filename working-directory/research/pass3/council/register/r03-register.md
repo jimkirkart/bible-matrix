@@ -807,3 +807,101 @@ Ordered by the earliest book of my set that hands each matter on, in the order o
 - **Positions.** The sense is "to sum up, gather into one" (Rom 13:9). The letter's repeated naming of Christ as head makes a play on the word possible, but the text does not make it.
 - **What would settle it.** The word study of ἀνακεφαλαιόω; root history may not decide it (specification of meaning).
 
+## Philippians
+
+### R03-078. "The name above every name" (Phil 2:9)
+
+- **Books and records.** Philippians Phil.P3.H.007; Isaiah 45:23; Phil.P3.E.015; Phil.P3.WS.024; Phil.P3.RD.002.
+- **Positions.** 1. *κύριος* (the analyst's judgement): the word that stands for the divine name in the Greek Old Testament, because the confession is κύριος Ἰησοῦς Χριστός and the words are those Isaiah gives to the one God (LXX Isa 45:23; Isa 42:8). 2. *"Jesus":* supported by the wording of 2:10, ἐν τῷ ὀνόματι Ἰησοῦ.
+- **What would settle it.** The concept study of the name of God, with the evidence of the Greek Old Testament and the reception of the passage in the early writers.
+
+### R03-079. The opponents of Phil 1:28, 3:2 and 3:18-19: one group or more
+
+- **Books and records.** Philippians Phil.P3.H.008; Phil.P3.T.016; Phil.P3.WS.009, WS.010, WS.039.
+- **Positions.** The text names three: those who oppose (ἀντικείμενοι, 1:28); the dogs, evil workers and mutilation (3:2); the enemies of the cross (3:18). The answer "we are the circumcision" shows that the second group insists on circumcision. The text does not show that the three are one group, and the analyst does not identify them. On the answer depends the sense of κοιλία at 3:19 (food laws or appetite) (Rom 16:18).
+- **What would settle it.** The concept council, reading the opponents across Galatians, Romans, 2 Corinthians and Philippians.
+
+### R03-080. Senses left undecided in Philippians
+
+- **Books and records.** Philippians Phil.P3.H.009; Phil.P3.WS.001 (ἁρπαγμός), WS.005 (ἐπέχω), WS.017 (ἐγγύς), WS.019 (σύζυγος), WS.026 (πραιτώριον; see R03-A03), WS.029 (πίστις Χριστοῦ; see R03-053), WS.038 (πνεῦμα at 1:27), WS.039 (κοιλία; see R03-079).
+- **Positions.** Each is recorded with the open senses and the reason the text does not decide between them.
+- **What would settle it.** The word studies, with the period writings named in each record. Several are marked **citation needed** in the records themselves, because the library holds no copy.
+
+### R03-081. Isaiah 53 behind Phil 2:7, Mark 10:45 and 14:24
+
+- **Books and records.** Philippians Phil.P3.H.010 (Isa 52:13-53:12; Phil.P3.L.025; Phil.P3.WS.004); Mark Mark.P3.H-06 (Mark.10.41a>L2). Related outside my set: 1 Peter H-1Pet-12 (the kind of the link from 1 Pet 2:24 to Isa 53:5; R03-A11); 1 Corinthians 1Cor.P3.H07 (Isa 53 at 1 Cor 15:3; R03-029).
+- **Positions.**
+  1. *Philippians:* the link to Isaiah's servant was upgraded to a probable allusion on the Greek wording (the servant exalted, ὑψωθήσεται; handed over to death; the many). The proposal that ἐκένωσεν renders the Hebrew הֶעֱרָה ("poured out", Isa 53:12) is not supported by the Greek Old Testament, which reads παρεδόθη εἰς θάνατον ἡ ψυχὴ αὐτοῦ, and the link does not rest on it.
+  2. *Mark:* removed as a link; kept as an observation. Mark 10:45 shares only ψυχὴ αὐτοῦ and πολλῶν with Isa 53:12 Greek; λύτρον and ἀντί are not in Isaiah 53. The verb παραδίδωμι (Isa 53:6, 12 Greek; Mark 9:31; 10:33) and "for many" (14:24) agree with the servant, but the wording does not show that Mark takes up the chapter.
+- **What would settle it.** The link family on the servant of Isaiah, comparing every place where the New Testament takes up Isa 53, and a concept study of the servant and of ransom that reads Isaiah 53 and the passion sayings together.
+
+### R03-082. Partition theories of Philippians
+
+- **Books and records.** Philippians Phil.P3.H.011; Phil.P3.S.001, S.002, S.013.
+- **Positions.** *The analyst:* the letter is read as one. The frame of 1:3-11 and 4:10-20 (partnership, φρονέω, the day, the glory of God), the frame of 1:27 and 4:1-3 (στήκετε, συναθλέω), and the pattern of 2:6-11 repeated in 3:7-21 bind the parts. *Partition* (critical scholarship, tier 6) is argued from the abrupt turn at 3:1-2; no named source was read in this pass.
+- **What would settle it.** The council, with the tier-6 scholarship read and weighed under the source hierarchy. **Citation needed:** a named critical source arguing partition.
+
+### R03-083. Clement of Phil 4:3
+
+- **Books and records.** Philippians Phil.P3.H.013; Phil 4:3; referents.
+- **Positions.** The text names a Clement among Paul's fellow workers at Philippi and says no more. Identification with Clement of Rome is a claim of later writers (Origen and Eusebius, tier 4) and is not established by the text; the referent is left unidentified beyond the letter.
+- **What would settle it.** The register of referents, with the early writers read. **Citation needed:** Origen and Eusebius at the places concerned (no copy read in this pass).
+
+## Colossians
+
+### R03-084. "The holy ones in the light" (Col 1:12)
+
+- **Books and records.** Colossians Col.ho.2; Col.ws.2; Col.ref.19.
+- **Positions.** Undecided between the believers and the angels. Elsewhere in Colossians ἅγιοι are believers (1:2, 4, 22, 26; 3:12). Jewish writings speak of a lot with the holy ones, meaning angels. "In the light" fits either.
+- **What would settle it.** A reading of the Qumran texts and of Acts 26:18 and Eph 1:18 (τῆς κληρονομίας αὐτοῦ ἐν τοῖς ἁγίοις) by the concept council for the concept of inheritance. **Citation needed:** 1QS 11:7-8 (not in the library).
+- **Related.** R03-004; R03-091.
+
+### R03-085. "What is lacking of the afflictions of Christ" (Col 1:24)
+
+- **Books and records.** Colossians Col.ho.4; Col.ws.8; Col.L.new.7 (2 Cor 1:5-6).
+- **Positions.** Undecided. The text excludes a lack in the reconciling death (1:20-22). Open: (a) the afflictions belonging to Christ's people, of which Paul takes up his share (2 Cor 1:5-6 uses "the sufferings of Christ" of what overflows to the apostle for the church); (b) an appointed measure of affliction before the end, resting on a Jewish expectation of woes before the end.
+- **What would settle it.** A study of θλῖψις and πάθημα across Paul's letters. **Citation needed:** the sources for the expected afflictions before the end.
+
+### R03-086. Whose "body of the flesh" is put off, and what "the circumcision of Christ" is (Col 2:11)
+
+- **Books and records.** Colossians Col.ho.5; Col.ws.10; Col.exp.11, Col.exp.20; Col.rd.4.
+- **Positions.** Undecided between the believer's fleshly self put off in union with Christ (3:9 uses ἀπεκδυσάμενοι of the believers) and Christ's own body put off in his death (1:22 uses the same phrase of Christ's body, with αὐτοῦ).
+- **What would settle it.** A ruling for the concept "circumcision without hands", read with Rom 2:29, Phil 3:3 and Deut 30:6.
+
+### R03-087. "The letter from Laodicea" (Col 4:16)
+
+- **Books and records.** Colossians Col.ho.6; Colossians referents (second letter); Ephesians.
+- **Positions.** Undecided. The text names a letter, to be read at Colossae, that comes from Laodicea. The proposals (Ephesians as a circular letter; a lost letter) are outside readings. The absence of ἐν Ἐφέσῳ in some witnesses of Eph 1:1 is a matter of textual evidence not examined in this pass.
+- **What would settle it.** The textual evidence of Eph 1:1 and a ruling on the relation of Ephesians to Colossians (R03-A04). **Citation needed:** an apparatus for Eph 1:1.
+
+### R03-088. Col 1:15-20 and Prov 8:22-31
+
+- **Books and records.** Colossians Col.ho.9 (Colossians notes, steps 1 and 4; Proverbs). Outside my set, the same matter from the earlier end: Proverbs H-Prov-02 (Prov.8.22b; Prov.P3.reading.6; Prov.P3.obs.41; Prov.P3.sense.8, 9, 11; it names Col 1:15-17; John 1:1-3; Rev 3:14; 1 Cor 1:24, 30; Col 2:3; Heb 1:2-3).
+- **Positions.**
+  1. *Colossians:* observation only, not a link. The two passages share the idea of one present at and active in creation (Prov 8:22 ἀρχήν, 8:30), and Col 1:18 calls the Son ἀρχή; Col 2:3 places all wisdom in Christ (Col 2:3 does take up Prov 2:4-6, link Col.L.new.6). But the shared words are common, and the wording does not demonstrate that Paul takes up Proverbs 8.
+  2. *Proverbs:* the New Testament speaks of Christ in terms that Prov 8 uses of Wisdom (present at creation, the beginning of God's way, through whom all was made); no New Testament text quotes Prov 8 by formula; the relation is held as an observation. Prov 8 sets Wisdom before the works and not among them; the LXX ἔκτισέν με narrows קָנָנִי to "created". It sets רֵאשִׁית דַּרְכּוֹ (8:22) beside ἡ ἀρχὴ τῆς κτίσεως τοῦ θεοῦ (Rev 3:14) and πρωτότοκος πάσης κτίσεως (Col 1:15).
+- **What would settle it.** The concept study of Wisdom and creation and of the Son, reading the New Testament ends together, with Wis 7:25-26 (εἰκών) read as a writing of the period, and a word study of קנה and κτίζω in this context.
+- **Related.** R03-090 (Rev 3:14).
+
+### R03-089. The practice opposed in Col 2:18
+
+- **Books and records.** Colossians Col.ho.10; Col.ws.15, ws.16, ws.17, ws.18; Col.ref.22, ref.24.
+- **Positions.** Undecided. Each of the three expressions (θέλων ἐν ταπεινοφροσύνῃ; θρησκεία τῶν ἀγγέλων; ἃ ἑόρακεν ἐμβατεύων) has more than one sense supported by evidence, and the combination admits either worship offered to angels or a claim to share in the angels' worship in visions. θέλω ἐν: 1 Kgdms 18:22; 2 Kgdms 15:26; 3 Kgdms 10:9. ἐμβατεύω: Josh 19:49; 2 Macc 2:30; LSJ (inscriptions of Notium and Iasus). θρησκεία with the genitive: no deciding parallel in the library.
+- **What would settle it.** A concept study of angels in Paul's letters. **Citation needed:** sources on Jewish and Phrygian practice of the period.
+
+### R03-090. Whether Rev 3:14 (ἡ ἀρχὴ τῆς κτίσεως τοῦ θεοῦ) takes up Col 1:15, 18
+
+- **Books and records.** Colossians Col.ho.11 (the Revelation queue, Rev.3.14a candidate; Colossians readings).
+- **Positions.** A candidate only, queued on Revelation. Rev 3:14 is addressed to Laodicea, which Col 2:1 and 4:13-16 name, and it combines ἀρχή with κτίσις; but the wording is short and the words are common (Col 1:15 πρωτότοκος πάσης κτίσεως; 1:18 ἀρχή).
+- **What would settle it.** The Revelation analyst's evaluation from the later end.
+- **Note of the register.** On branch pass3 as I read it (2026-12-29), `revelation/pass3/queue.jsonl` holds no entry that names Colossians or Rev 3:14. The Revelation running log (item 4) records links to New Testament letters removed where the wording is that of a saying of Jesus or of the Old Testament, with Col 1:18 among its examples; it does not say whether that removal answers this candidate. The candidate is therefore not yet shown to have reached the Revelation analyst.
+- **Related.** R03-088.
+
+### R03-091. Whether Acts 26:18 takes up Col 1:12-14
+
+- **Books and records.** Colossians Col.ho.12 (the Acts queue, Acts.26.16a candidate; Col.rd.12; removed link Col.L.r2).
+- **Positions.** A candidate only, queued on Acts. Five elements stand together in one sentence in each text: darkness, light, authority, forgiveness of sins, a lot among the holy (Acts: τοῖς ἡγιασμένοις). The order differs, but the cluster is more than shared words. Acts is later.
+- **What would settle it.** The Acts analyst's evaluation from the later end.
+- **Note of the register.** `acts/pass3/queue.jsonl` holds an entry proposing that the relation be recorded from Acts 26:18 to Ephesians and Colossians ("the closer far end is Col 1:12-14"), with the kind "parallel of the same speaker reported by another author, or observation". It awaits the re-reading of Acts.
+- **Related.** R03-084.
+
