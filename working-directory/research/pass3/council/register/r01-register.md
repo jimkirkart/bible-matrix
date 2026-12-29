@@ -1511,3 +1511,51 @@ Jonah records gathered into earlier entries: Jonah.P3.H-02 and Jonah.P3.H-06 (r0
 - **Books and records.** Jonah: Jonah.P3.H-20 (Jonah.P3.expr.23).
 - **Positions.** Undecided: (1) a superlative, "an exceedingly great city"; (2) great in God's reckoning (Gen 10:9; 23:6; Ps 36:7; 80:11).
 - **What would settle it.** The word study of «אֱלֹהִים» as a mark of degree.
+
+---
+
+## Amos
+
+Amos records gathered into earlier entries: H-Amos-01 (r01-016), H-Amos-02 and H-Amos-03 (r01-054), H-Amos-04 (r01-196), H-Amos-12 (r01-151); and, gathered into a later entry, H-Amos-13 (r01-234).
+
+### r01-222. The darkening at noon (Amos 8:9) and the darkness at the crucifixion
+
+- **Books and records.** Amos: H-Amos-05 (Amos.8.9a). Matt 27:45; Mark 15:33; Luke 23:44.
+- **Positions.** No New Testament text quotes Amos 8:9-10. Joining the darkness at noon with mourning for an only son (8:10 «כְּאֵבֶל יָחִיד») is a reading of later interpreters; Irenaeus is said to make it, but the library does not hold the text and the analyst has not read it. Recorded as an open question, not a link.
+- **What would settle it.** A source in the library for the patristic reading; the Gospel analysts' judgement whether the Gospels allude to Amos. **Citation needed:** Irenaeus (the passage said to join Amos 8:9 to the crucifixion).
+
+### r01-223. 2 Kgs 14:25-27 and Amos 6:14
+
+- **Books and records.** Amos: H-Amos-06 (Amos.6.12a; Amos.6.12a>L0 removed for wrong direction; 2 Kgs 14:25-27).
+- **Positions.** 2 Kgs 14:25 has Jeroboam restore Israel's border «מִלְּבוֹא חֲמָת עַד־יָם הָעֲרָבָה»; Amos 6:14 names the same limits for the oppression YHWH will bring («מִלְּבוֹא חֲמָת עַד־נַחַל הָעֲרָבָה»); 2 Kgs 14:26-27 says YHWH saw Israel's affliction and had not said he would blot out Israel's name, which may answer Amos's message. Kings is later, so the relation, if any, runs from Kings to Amos (the Amos analyst).
+- **What would settle it.** The 2 Kings analyst's judgement whether 2 Kgs 14:25-27 takes up Amos 6:14 and the visions.
+
+### r01-224. The sense of «אֲנָךְ» (Amos 7:7-8)
+
+- **Books and records.** Amos: H-Amos-07 (Amos.P3.sense.1; Amos.P3.corr.5).
+- **Positions.** Undecided between (1) tin (the gloss; compare Akkadian annaku) and (2) plumb line (the tradition); the Greek has «ἀδάμας». A single occurrence. The meaning of the vision does not depend on it: the end of YHWH's passing by.
+- **What would settle it.** A lexical source in the library on Akkadian annaku and the Hebrew word. **Citation needed:** a lexicon or study of «אֲנָךְ».
+
+### r01-225. The sense of «גְּאוֹן יַעֲקֹב» (Amos 8:7)
+
+- **Books and records.** Amos: H-Amos-08 (Amos.P3.sense.6; Amos.8.4b>L2).
+- **Positions.** (1) Jacob's pride, as the same phrase in 6:8. (2) A title of YHWH, since YHWH swears by himself (6:8) and by his holiness (4:2). Undecided.
+- **What would settle it.** A council judgement on whether a phrase can have two senses in one book.
+
+### r01-226. The tense of Amos 5:25-26, and Stephen's citation in Acts 7:42-43
+
+- **Books and records.** Amos: H-Amos-09 (Amos.5.25a; Amos.P3.reading.5; Amos.P3.sense.12). Outside this set: Acts.P3.H-20 (Acts.7.42a and its link to Amos 5:25-27). Related, from Acts and not gathered (a different verse): Acts.P3.H-19 (James's citation of Amos 9:11-12 in Acts 15:16-18 follows the Greek "that the rest of men may seek the Lord" where the Hebrew reads "possess the remnant of Edom"; it names the Amos analyst).
+- **Positions.** The Hebrew leaves open whether 5:26 is past (in the wilderness) or future (into exile); Acts reads it as past idolatry in the wilderness, following the Greek; the concept council should not build on either tense for Amos itself (the Amos analyst). The Acts analyst records that Stephen's citation differs from the Greek: «προσκυνεῖν αὐτοῖς» added, «ἐπέκεινα Βαβυλῶνος» for "beyond Damascus", and «Ῥαιφάν», marked as a variant in the edition; "Babylon" answers the exile that came; the reason is not stated by the text.
+- **What would settle it.** Each analyst names the other: the Amos analyst names the Acts analyst's record of how Acts reads it, and the Acts analyst names the Amos analyst. Both records are now before the council; no further evidence is named.
+
+### r01-227. The tense of Amos 7:14 («לֹא־נָבִיא אָנֹכִי»)
+
+- **Books and records.** Amos: H-Amos-10 (Amos.P3.sense.13).
+- **Positions.** Undecided between "I am not" and "I was not"; "I was not" is favoured by 7:15 and the Greek.
+- **What would settle it.** None in the text (the analyst); to be left undecided unless the standing council rules.
+
+### r01-228. The sieve of Amos 9:9: which part is kept
+
+- **Books and records.** Amos: H-Amos-11 (Amos.P3.sense.10; Amos.P3.image.20).
+- **Positions.** Decided with doubt: the stone («צְרוֹר», compare 2 Sam 17:13) is kept in the sieve, and the sinners do not escape (9:10); the preservation of the house of Jacob rests on 9:8, not on the image. No other reading is recorded.
+- **What would settle it.** Further occurrences of «צְרוֹר» or a lexical source in the library.
