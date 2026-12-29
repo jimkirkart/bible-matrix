@@ -35,3 +35,17 @@ Earlier notes read in full after my own first reading: `pass2/work/notes.md` (Pa
 14. **Leviathan and the adversary.** Pass 2 records Behemoth and Leviathan as "creatures made by God; whether a known animal is meant is open". I agree, and draw a distinction for the readings in the light of later Scripture: Isaiah 27:1 (Leviathan the fleeing serpent, punished «בַּיּוֹם הַהוּא») and Revelation 12:9; 20:2 (the dragon, the ancient serpent, Satan) disclose a further sense that later Scripture gives to the sea-serpent figure. I record that disclosure apart from what the first hearers could understand, and I do not say that the book of Job identifies Leviathan with «הַשָּׂטָן».
 
 15. **Signatures in the reference of facts.** The Pass 2 notes predate the rule. I verified the fact for Job and recorded the verification in my notes. I did not write into the facts file, because my brief limits my writing to the book's folder; the conflict is handed on.
+
+## Step 3 and step 4 (2026-12-29, job-analyst)
+
+16. **Links that pointed from Job to later books.** Of the 195 outgoing links in the matrix, 48 pointed from Job to books the reference of facts places after Job (Zechariah, 1 Chronicles, Jeremiah, Hosea, Psalms of David, Asaph and of the return, Amos, Isaiah, Lamentations, Proverbs, Habakkuk, Ruth, Micah). I removed them from Job. Where the relation holds and the later book has no link of its own, I queued it to that book (26 queue entries in nine books). Where the later book already holds the relation (Lamentations, Zechariah, Ruth, Isa 58:13, Prov 3:5), nothing is queued. Where the shared words are a fixed pair or a common figure (נִין וָנֶכֶד; jackals and ostriches; clothing of righteousness; clapping and hissing; the circle of the earth), the link is removed and not queued.
+
+17. **Links to Genesis-Deuteronomy and to undated Psalms.** These books overlap Job in the reference of facts. The text does not show who took up whom. Sixteen links of this kind are held as parallels without direction. I do not decide the direction from a supposed history of the text; the matter is handed on.
+
+18. **Internal links labelled "observation".** Pass 2 recorded many internal links and called them "observation" in the argument. I hold those that join exact words (about a hundred) and remove fourteen that share no words or only a common word; the relations of thought among the removed ones go to concepts, images or observations.
+
+19. **New internal links.** I added thirteen: the largest group joins the LORD's speeches to Job's first speech (3:8-10, 18 with 38:8, 39:7, 40:25, 41:10), and the others join the epilogue to the prologue and to the dialogue (42:3-4 quoting 38:2-3 and 40:7; 42:8 «פָּנָיו אֶשָּׂא» with 13:8; 42:11 with 2:11; 42:12 with 1:10; 42:17 with 14:1; 40:8 with 9:20; 41:26 with 40:11; 38:2 with 35:16).
+
+20. **Romans 11:35.** No link from Romans to Job 41:3 exists in the matrix although Paul's words render Job 41:3 (in the Hebrew form; the Greek of Rahlfs differs). Queued to Romans.
+
+21. **1 Corinthians 3:19 and Job 42:7.** I keep the distinction from point 8: Paul cites Eliphaz's sentence as Scripture; the verdict of 42:7 is on what the friends said of God in their case against Job. Recorded as a reading (Job.P3.reading.3) and handed on.
