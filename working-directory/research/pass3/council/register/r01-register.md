@@ -850,3 +850,63 @@ Joshua records gathered into earlier entries: Josh.P3.handed.1 (r01-003), Josh.P
 - **Positions.** A link points from the later text to the earlier. Each of these links is held at the earlier end and points to a later book. The analysts of the later books hold that the relations, where they hold, stand at the later end (Ruth: Ruth.2.14b>L0, Ruth.4.3a>L0 completed, Deut 24:19 an observation; Nehemiah: completed or added; Obadiah: Obad.P3.L.new01), and that the links at the earlier end should be removed or reversed. Esther judges the Daniel links a shared custom (a law of Media and Persia not altered), not a link. 1 Chronicles judges the Job link an observation at most. None wrote to the earlier book's queue, because their briefs direct queue entries only to later books.
 - **What would settle it.** The analysts of the earlier books (Leviticus, Deuteronomy, Psalms, Job, Daniel, Obadiah), the link family, or the recursive re-reading. The Psalms analyst has finished, so the Obadiah analyst names the re-reading of Psalms.
 - **Changes requested.** Remove or reverse at the earlier end: Deut.34.9a, Deut.2.24a, Deut.4.44b, Deut.3.12b, Deut.1.22a, Deut.4.37a, Lev.23.9a (to Joshua); Lev.19.9a, Lev.25.25a (two links), Deut.24.19a (to Ruth); Ps.22.28a>L0 (to Obadiah); and, from the records outside this set, Lev.25.39a, Deut.28.45a, Deut.29.1b, Dan.9.3a, Dan.9.11b, Dan.9.15a, Obad.1.19a (to Nehemiah), Dan.6.6a>L0, Dan.6.15a>L0 (to Esther), Job.2.1a>L2 (to 1 Chronicles).
+
+---
+
+## Judges
+
+Judges records gathered into earlier entries: Judg.P3.H03 (r01-016; its second part at r01-125), Judg.P3.H06 (r01-114), Judg.P3.H07 (r01-118), Judg.P3.H10 (r01-003), Judg.P3.H13 (r01-054), Judg.P3.H15 and Judg.P3.H16 (r01-110).
+
+### r01-122. «וַתִּקְצַר נַפְשׁוֹ בַּעֲמַל יִשְׂרָאֵל» (Judg 10:16)
+
+- **Books and records.** Judges: Judg.P3.H01; Judg.10.15a; Judg.P3.WS02; Judg.P3.CON07.
+- **Positions.** (1) YHWH could bear Israel's misery no longer and was moved to save: compassion, as in 2:18 (the analyst's reading); the object is «עָמָל», distress, not sin. (2) Impatience or weariness with Israel itself, as the same idiom means in Zech 11:8 (and impatience in Judg 16:16; Num 21:4); Rahlfs B and A have "his soul was shortened / he grew faint-hearted".
+- **What would settle it.** A word study of «קצר נפש» across its occurrences, and the concept council's judgement of whether YHWH's compassion here answers repentance or distress.
+
+### r01-123. What Jephthah did to his daughter (Judg 11:30-40)
+
+- **Books and records.** Judges: Judg.P3.H02; Judg.11.29b, Judg.11.34a, Judg.11.39a; Judg.P3.RD09; Judg.P3.WS05, Judg.P3.WS06.
+- **Positions.** (1) He offered her as a burnt offering: the text says he did to her the vow he had vowed (11:39 «וַיַּעַשׂ לָהּ אֶת־נִדְרוֹ אֲשֶׁר נָדָר»), and the vow named a burnt offering (11:31 «וְהַעֲלִיתִהוּ עוֹלָה»); the analyst does not record another meaning as the text's. (2) She was devoted to perpetual virginity: an outside reading, which notes that she mourns her virginity, not her death (11:37-38); the analyst read no source for it. Heb 11:32 names Jephthah among the faithful and does not mention the vow.
+- **What would settle it.** Reading the outside sources, and a ruling of the concept council on how "vow" and "burnt offering" relate in this passage. **Citation needed:** the earliest Jewish or patristic writer who gives the reading of perpetual virginity (for example David Kimchi on 11:31).
+
+### r01-124. Jerusalem taken and burned by Judah (Judg 1:8) and held by the Jebusites (1:21; 19:11-12)
+
+- **Books and records.** Judges: Judg.P3.H04; Judg.1.8a, Judg.1.21a. Josh 15:63; 2 Sam 5:6-9. Related: r01-113, r01-114.
+- **Positions.** Both notices stand: 1:8 tells a raid that struck and burned the city («וַיִּלְכְּדוּ אוֹתָהּ ... וְאֶת־הָעִיר שִׁלְּחוּ בָאֵשׁ»); 1:21 tells that Benjamin did not dispossess the Jebusites; 19:12 calls it «עִיר נָכְרִי». The text does not say that Judah held the city.
+- **What would settle it.** A ruling on the history of the city from the books of Joshua and Samuel.
+
+### r01-125. Jonathan's grandfather in Judg 18:30: Manasseh or Moses, and the suspended nun
+
+- **Books and records.** Judges: Judg.P3.H05; Judg.18.30a; Judg.P3.S14; Judg.P3.R27; and the second part of Judg.P3.H03 (the record's statement that the nun is written suspended, which the analyst could not verify).
+- **Positions.** The project's text reads «בֶּן־מְנַשֶּׁה». Gershom is Moses' son (Exod 2:22; 18:3), and Rahlfs A reads «υἱοῦ Μωυσῆ», so the text probably means Moses' grandson; Rahlfs B reads «υἱὸς Μανασση». The analyst does not decide. The record (of authorship) says the nun is written suspended; neither prep/plain.md, pass2/prep/edition/Judg.tsv, nor the macula-hebrew WLC file in the library (JDG 18:30!11) marks it. 18:31 sets the image beside the time of Shiloh, which may bear on which captivity «עַד־יוֹם גְּלוֹת הָאָרֶץ» means (compare Ps 78:60-61; 1 Sam 4:21-22).
+- **What would settle it.** An edition of the Leningrad Codex that shows the raised letters (the OSHB XML or a facsimile), and a text-critical judgement. **Citation needed.**
+
+### r01-126. Why YHWH sent Israel against Benjamin and let it fall twice (Judg 20:18-25)
+
+- **Books and records.** Judges: Judg.P3.H08; Judg.20.18a, Judg.20.22a, Judg.20.26a.
+- **Positions.** The text gives no reason. Israel asked who should go first, not whether to go (20:18 «מִי יַעֲלֶה־לָּנוּ בַתְּחִלָּה»); its second question adds "my brother" (20:23); only after weeping, fasting and offerings before the ark does YHWH promise victory (20:28). The analyst records only what the text shows.
+- **What would settle it.** The concept council, in its study of inquiring of YHWH and of judgement on the whole people.
+
+### r01-127. The voice of Judg 21:15, "for YHWH had made a breach in the tribes of Israel"
+
+- **Books and records.** Judges: Judg.P3.H09; Judg.21.13a; running log item 3.
+- **Positions.** The clause stands in the narrator's sentence as the reason for the people's grief. It states (1) the narrator's judgement or (2) the people's view (compare their question in 21:3, "why has this happened in Israel"). Left open.
+- **What would settle it.** The concept council, with the study of YHWH's rule over Israel's own acts.
+
+### r01-128. Chemosh named as the god of the king of Ammon (Judg 11:24)
+
+- **Books and records.** Judges: Judg.P3.H11; Judg.11.23a; Judg.P3.R35.
+- **Positions.** Chemosh is Moab's god (Num 21:29; 1 Kgs 11:7, 33) and Milcom Ammon's (1 Kgs 11:5). Jephthah speaks to the king of Ammon about land that had been Moab's and Sihon's (11:15-18, 25); naming Chemosh may answer a claim to Moabite land, but the text does not say so.
+- **What would settle it.** Historical sources outside Scripture. **Citation needed.**
+
+### r01-129. Who "seeks an occasion" in Judg 14:4
+
+- **Books and records.** Judges: Judg.P3.H12; Judg.14.4a; Judg.P3.WS03; Judg.P3.C02.
+- **Positions.** «כִּי מֵיְהוָה הִיא» gives the matter's origin; «הוּא» is not named. (1) YHWH, most likely; (2) Samson, which the text allows.
+- **What would settle it.** A grammatical judgement in the word studies of «תֹּאֲנָה» (hapax) and the verb «אנה» (2 Kgs 5:7).
+
+### r01-130. Obscure words in the Song of Deborah and the accounts (Judg 5:2, 5, 7, 11; 7:3; 20:43)
+
+- **Books and records.** Judges: Judg.P3.H14; Judg.P3.WS07, WS08, WS09, WS18, WS17.
+- **Positions.** «פְּרָעוֹת» (5:2), «פְרָזוֹן» (5:7, 11), «זֶה סִינַי» (5:5), «וְיִצְפֹּר מֵהַר הַגִּלְעָד» (7:3) and «מְנוּחָה» (20:43) are recorded as uncertain, with the senses the text allows and the readings of Rahlfs B and A. None is the basis of a concept.
+- **What would settle it.** The word studies, with Semitic writings of the period. **Citation needed.**
