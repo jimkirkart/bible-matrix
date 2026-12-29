@@ -57,3 +57,9 @@ I read the earlier notes after my own step 1 notes were written. They are: `pass
 22. **Senses recorded.** Thirty-one words and phrases. Three are left undecided with both readings stated: the holy ones of the Most High (7:18-27), the evening-mornings of 8:14 (days or offerings), and 'many will run to and fro' (12:4). 'Seven' in 9:24-27 is a seven of years, because 10:2-3 adds «יָמִים» when it means weeks of days. 'Like a son of man' is a likeness, not a title, in 7:13.
 
 23. **Outside reading.** For «עִיר» the later usage of 1 Enoch ('the Watchers of heaven') was read only in Charles's English translation in the library. It is recorded as evidence of usage, not as a link, and it decides nothing.
+
+## Step 6: synopses (2026-12-29)
+
+24. **New versions.** A new version is written for all 138 passages, the 20 sections of Pass 2 and one proposed subsection (Dan.S4d, 2:46-49), the 12 chapters, and the book: 172 records in synopses.jsonl. Each keeps Pass 2's text as previous_version. Pass 2's versions stay in pass2/work/synopses.json and the matrix.
+
+25. **Changes of substance.** The synopsis of 4:1-3 no longer says the wise men fail (that is 4:4). The synopsis of 6:4-5 no longer uses 6:6. In 7:11 Daniel watches 'because of' the great words; the beast is not said to be killed because of them. In 7:27 the pronoun 'his' is kept as the text has it. In 8:23-25 the king 'destroys' the people of the holy ones (not 'corrupts'), and 'prince of princes' is not capitalised. In 9:24-27 the seven and sixty-two sevens are given without deciding the division, the subject of 'make strong' is left unnamed, and the abomination is not said to 'stand'. In 11:9 the king of the north returns to his land; the text does not say his campaign fails. In 12:4 'run to and fro' is held open.
