@@ -410,3 +410,145 @@ Each section is headed by the units concerned and gives the question, the entrie
 
 **Change to the list.** None.
 
+## Part 2. The within-unit share, U0001 to U0061
+
+### D01-30. U0001 (within the unit): whether Job's record is the same concept as those of Genesis and the Psalms
+
+**Question.** Whether Job.P3.concept.8 (God's power and wisdom in creation) speaks of the same concept as Gen.P3.C.001 and Ps.P3.CON13 in g01-001.
+
+**Entries and records.** g01-001 merges Gen.P3.C.001, Exod.P3.CON26, Job.P3.concept.8 and Ps.P3.CON13. The Job record defines its concept by God's power and wisdom beyond man's search, and excludes "creation as a ground of the friends' rule of reward".
+
+**Options and support.**
+1. One concept: Job 38:4 «בְּיָסְדִי־אָרֶץ» and Ps 104:5 «יָסַד־אֶרֶץ»; the bound set to the sea (Job 38:8-11 «וָאֶשְׁבֹּר עָלָיו חֻקִּי ... עַד־פֹּה תָבוֹא»; Ps 104:9 «גְּבוּל־שַׂמְתָּ בַּל־יַעֲבֹרוּן»); wisdom in the making (Job 28:23-27; Ps 104:24).
+2. Two concepts: the Job record's idea is the power and wisdom beyond man's knowing, set against the friends' use of creation; the Genesis record's is creation by God's word.
+
+**Decision and reason.** One concept. The Job record gathers the same works of the same Maker (the founding of the earth, the bounding of the sea, the heavens, the stars, the creatures) and names them in the same words as the Psalms; Amos takes up Job's hymn in its own words (Amos 4:13 «וְדֹרֵךְ עַל־בָּמֳתֵי אָרֶץ» with Job 9:8 «וְדוֹרֵךְ עַל־בָּמֳתֵי יָם»; Amos 5:8 «עֹשֵׂה כִימָה וּכְסִיל» with Job 9:9). What the Job record excludes is a use of creation by the friends, not another idea of creation; the emphasis on what passes man's search is the form the idea takes in Job, which the entry records.
+
+**Change to the list.** None.
+
+### D01-31. U0001 (within the unit): whether Exod.P3.CON26 shows the concept
+
+**Question.** Whether the Exodus record "Creation taken up" belongs to God the Maker, or only echoes Gen 1-2 in passages that belong rather to the blessing of fruitfulness (U0003) and the dwelling (U0039).
+
+**Entries and records.** Exod.P3.CON26, in g01-001: Exod 1:7; 4:11; 10:21-23; 14:21-22; 20:11; 31:17; 39:32, 43; 40:33.
+
+**Options and support.**
+1. It belongs: Exod 20:11 «כִּי שֵׁשֶׁת־יָמִים עָשָׂה יְהוָה אֶת־הַשָּׁמַיִם וְאֶת־הָאָרֶץ אֶת־הַיָּם» and 31:17 name the six days of making as the ground of the Sabbath; the sea made dry land (14:21) recalls the dividing of the waters.
+2. It is in part only echo: Exod 1:7 and 39:43 echo Gen 1:28 and 1:31 without naming creation.
+
+**Decision and reason.** The record belongs to U0001. Exod 20:11 and 31:17 state the Maker of heaven, earth and sea in the words of the creed of the Psalms and of Jonah (Ps 146:6; Jonah 1:9), and the record is merged on them. The echoes of Gen 1:28 in Exod 1:7 and of Gen 1:31 in Exod 39:43 do not divide the record: they are passages that the concept study weighs for U0003 and U0039, since the wording at both ends gives them, and the record itself says that the Sabbath and the dwelling are grounded in creation.
+
+**Change to the list.** None. The concept study of U0001 is to weigh Exod 1:7 with U0003 and Exod 39:32, 43; 40:33 with U0039.
+
+### D01-32. U0001 (within the unit): the Jonah and Amos records, and g03-maker with g01-001
+
+**Question.** Whether Jonah.P3.concept.06 and Amos.P3.concept.15 (g03-maker) are one concept, and whether g03-maker is one concept with g01-001.
+
+**Entries and records.** g03-maker merges the two records; g01 and g03 judged g03-maker and g01-001 "same idea", g01 noting that g03-maker adds the hymns "YHWH is his name" and g03 that it adds YHWH's commanding the creatures (Jonah 4:6-8) and the setting of the hymns beside judgment.
+
+**Options and support.**
+1. One concept: Jonah 1:9 «אֲשֶׁר־עָשָׂה אֶת־הַיָּם וְאֶת־הַיַּבָּשָׁה» and Amos 9:6 «הַקֹּרֵא לְמֵי־הַיָּם ... וַאֲגֻדָּתוֹ עַל־אֶרֶץ יְסָדָהּ» are the same Maker of sea and land, and both books set him as the one from whom there is no escape.
+2. Two concepts: Amos' hymns end with the formula «יְהוָה שְׁמוֹ», which Jonah lacks; Jonah's is the Maker commanding creatures in a story.
+
+**Decision and reason.** One concept. Both records confess YHWH as Maker of the sea and the dry land, in the words of Gen 1:9-10 and Ps 95:5 «אֲשֶׁר־לוֹ הַיָּם וְהוּא עָשָׂהוּ וְיַבֶּשֶׁת יָדָיו יָצָרוּ», and Amos' hymns take up Job's (D01-30). The formula of the name belongs to the name of YHWH (U0051), with which the hymns are related; the commanding of the creatures in Jonah is the Maker ruling what he made, which g01-001 also holds ("he sustains and rules what he made"). The added elements are forms of the one idea.
+
+**Change to the list.** None.
+
+### D01-33. U0004 and U0114: God's rest on the seventh day and the Sabbath of Israel
+
+**Question.** Whether God's rest (U0004, Gen.P3.C.030) and the Sabbath (U0114) are one concept.
+
+**Entries and records.** g01-004 (Gen 2:1-3); U0114 merges Exod.P3.CON17 (g01-115), Jer.P3.concept.26 and Ezek.concept.45 (G05-026), Neh.concept.19 and Luke.P3.concept.48 (g07.E18).
+
+**Options and support.**
+1. One concept: Exod 20:11 takes up Gen 2:3 in its own words, «וַיָּנַח בַּיּוֹם הַשְּׁבִיעִי עַל־כֵּן בֵּרַךְ יְהוָה אֶת־יוֹם הַשַּׁבָּת וַיְקַדְּשֵׁהוּ», as 31:17 «וּבַיּוֹם הַשְּׁבִיעִי שָׁבַת וַיִּנָּפַשׁ».
+2. Two concepts: Genesis states God's rest once and does not command it of man; Exodus gives God's rest as the ground («עַל־כֵּן», «כִּי») of the command, which is a relation between two ideas.
+
+**Decision and reason.** Two concepts, the first the ground of the second. The text itself states the relation: because God rested and blessed and hallowed the seventh day (Gen 2:3), therefore Israel keeps the Sabbath (Exod 20:11; 31:17). The Sabbath is a commandment, a sign between YHWH and Israel and an everlasting covenant (31:13, 16-17), profaned and kept (Jer 17; Ezek 20; Neh 13; Luke 6), which is not said of God's rest. A ground and what rests on it are two concepts with a stated relation.
+
+**Change to the list.** None. The relation (U0114 grounded in U0004, Exod 20:11; 31:17) is for the concept studies.
+
+### D01-34. U0004 and U0105: God's rest on the seventh day and YHWH's rest in Ps 95:11
+
+**Question.** Whether YHWH's rest of Ps 95:11 (U0105) is the same rest as God's rest of Gen 2:2-3.
+
+**Entries and records.** g01-004 (Gen.P3.C.030); g01-106 (Ps.P3.CON24). Hebrews joins Gen 2:2 and Ps 95:11 (Heb 4:3-7), in g08.E122 (U0685).
+
+**Options and support.**
+1. One concept: Heb 4:3-5 reads "my rest" of Ps 95:11 as the rest of the seventh day, from the finished works.
+2. Two concepts: in the Psalms the rest is the land and YHWH's resting place in Zion, with another word (מְנוּחָה: Ps 95:11; 132:8, 14 «זֹאת־מְנוּחָתִי עֲדֵי־עַד»; Deut 12:9), while Genesis has «וַיִּשְׁבֹּת».
+
+**Decision and reason.** Two concepts. For the first hearers of the Psalms, YHWH's rest is the land and his resting place, which the wilderness generation was sworn not to enter; Genesis' is God's ceasing from his work. Hebrews joins them and says what Ps 95:11 meant in the light of Gen 2:2; that is later disclosure, recorded apart and not read back into the Psalms' first hearers. The concept that Hebrews forms by joining them is U0685, which stands related to both; it does not make U0004 and U0105 one.
+
+**Change to the list.** None.
+
+### D01-35. U0007 and U0009: death, and Sheol and the hope of redemption from death
+
+**Question.** Whether U0009 (Sheol, and the hope of redemption from death) belongs to death (U0007) as one concept, or is a concept of its own.
+
+**Entries and records.** g01-007 (Gen.P3.C.005: death as the sanction of the command, the refrain «וַיָּמֹת», the fathers gathered to their people); g01-009 (Job.P3.concept.10, Ps.P3.CON12).
+
+**Options and support.**
+1. One concept: Ps 49:16 «כִּי יִקָּחֵנִי» and 73:24 «וְאַחַר כָּבוֹד תִּקָּחֵנִי» use the verb of Gen 5:24 «כִּי־לָקַח אֹתוֹ אֱלֹהִים», as the Psalms record states.
+2. Two concepts: Genesis does not speak of a hope beyond death; the hope, the question whether the dead rise (Job 14:12-14; Ps 88:11) and God's ransoming from the hand of Sheol (Ps 49:16) are an idea that Job and the Psalms return to and connect.
+
+**Decision and reason.** Two concepts. The hope of redemption from Sheol is an idea with its own words and its own connections (the ransom from the hand of Sheol, Ps 49:16 and Hos 13:14; the question of Job 14), and it is not stated in the Genesis record of death. The verb of Gen 5:24 in the Psalms joins the two as related; it is a link to be recorded, not a ground for one concept. The list already places U0009 beneath U0007, which states the relation.
+
+**Change to the list.** None.
+
+### D01-36. U0011 (within the unit): the duty laid on man not to repay evil
+
+**Question.** Whether the duty of Prov 20:22; 24:17-18, 29; 25:21-22 (not to repay evil, not to gloat, to do good to the enemy), which the Proverbs record holds within g03-repayment, belongs to the concept of the deed returned on the doer or is a concept of its own; g02 wrote that, if g03-repayment is divided, its "wait for YHWH" part is the same idea as g02.E054 (U0166).
+
+**Entries and records.** g03-repayment (Prov.P3.concept.13, Obad.P3.CON03, Hos.P3.concept.20), in U0011.
+
+**Options and support.**
+1. Within the concept: the duty rests on YHWH's repaying in the same words. Prov 24:29 «אַל־תֹּאמַר כַּאֲשֶׁר עָשָׂה־לִי כֵּן אֶעֱשֶׂה־לּוֹ אָשִׁיב לָאִישׁ כְּפָעֳלוֹ» forbids man to say what 24:12 says of YHWH, «וְהֵשִׁיב לְאָדָם כְּפָעֳלוֹ»; 20:22 «אַל־תֹּאמַר אֲשַׁלְּמָה־רָע קַוֵּה לַיהוָה»; 25:22 «וַיהוָה יְשַׁלֶּם־לָךְ».
+2. A concept of its own: Obadiah and Hosea speak only of YHWH's act, and the duty laid on man is the idea of g02.E054 (vengeance belongs to YHWH).
+
+**Decision and reason.** Not divided. The Proverbs text defines the duty by the concept: man is not to repay because repaying belongs to YHWH, and it uses YHWH's own formula to forbid it (24:12, 29). The duty is the concept's consequence for man, not another idea. Its nearness to U0166, where vengeance belongs to YHWH and man waits, is already recorded: the second stage agreed U0166 narrower than U0011.
+
+**Change to the list.** None.
+
+### D01-37. U0011 (within the unit): whether g01-011 is a literary pattern of Genesis or the same concept
+
+**Question.** Whether g01-011 (Gen.P3.C.007, judgment told in the words of the offence) is the same concept as the deed returned on the doer, or a literary pattern of Genesis.
+
+**Entries and records.** g04 wrote that g01-011 is drawn from the narrator's choice of words and that a reader may hold it a literary pattern; g03 that the two may be one idea seen from two sides or g01-011 narrower.
+
+**Options and support.**
+1. One concept: Genesis shows in its accounts what Obadiah states: the corrupters are destroyed with the same verb (Gen 6:11-13 «וַתִּשָּׁחֵת ... מַשְׁחִיתָם»), the builders who would not be scattered are scattered (11:4, 8 «פֶּן־נָפוּץ ... וַיָּפֶץ»), and Gen 9:6 states the measure «שֹׁפֵךְ דַּם הָאָדָם בָּאָדָם דָּמוֹ יִשָּׁפֵךְ».
+2. A literary pattern only: the correspondence lies in the narrator's wording.
+
+**Decision and reason.** One concept. By the specification, a concept may be shown in an account without being named; Genesis shows God's judgment answering the deed in the deed's own terms, and states the principle in 9:6, which Obadiah's «כַּאֲשֶׁר עָשִׂיתָ יֵעָשֶׂה לָּךְ» (Obad 15) and Prov 24:12 state as YHWH's way. The narrator's wording is the means by which the idea is shown, not a different idea.
+
+**Change to the list.** None.
+
+### D01-38. U0012 (within the unit): life for life, and innocent blood that fills the city
+
+**Question.** Whether the law of the shedder of blood (g01-012; Lev 24; Num 35) and innocent blood that fills the land or the city (g02.E064, G05-085, g03-innocent) are one concept, the unit being held by a chain of agreed judgements while g01 and g05 judged g01-012 and G05-085 "related but distinct" and g01 and g03 judged g01-012 and g03-innocent so.
+
+**Entries and records.** g01-012 (Lev.P3.concept.26, Num.P3.C.025); g02.E064 (Deut.concept.39, 2Sam.concept.9); g03-innocent (Jonah.P3.concept.18); G05-085 (Jer.P3.concept.32, Ezek.concept.35, 2Kgs.P3.concept.18). Also G05-086 (in U0011), which g05 wrote the council may judge one with this strand.
+
+**Options and support.**
+1. One concept. The law ties the shedder's death to the land's guilt: «כִּי הַדָּם הוּא יַחֲנִיף אֶת־הָאָרֶץ וְלָאָרֶץ לֹא־יְכֻפַּר לַדָּם אֲשֶׁר שֻׁפַּךְ־בָּהּ כִּי־אִם בְּדַם שֹׁפְכוֹ» (Num 35:33), and Deuteronomy calls the same blood «דָּם נָקִי» that is on the land until it is purged (Deut 19:10, 13; 21:8-9). Kings names Manasseh's innocent blood filling Jerusalem, which YHWH would not pardon (2 Kgs 21:16; 24:4 «וְלֹא־אָבָה יְהוָה לִסְלֹחַ»), the land's guilt left without its atonement; Jeremiah warns of innocent blood on the city (Jer 26:15); the sailors fear that it will be laid on them (Jonah 1:14 «וְאַל־תִּתֵּן עָלֵינוּ דָּם נָקִיא»).
+2. Two concepts: life for life is a law administered by Israel; the city filled with blood is the guilt of a people judged in history.
+
+**Decision and reason.** One concept. The authors return to one idea, that blood shed defiles the land and lies on those among whom it is shed until it is answered by the blood of the shedder or purged, and that unanswered it brings judgment. Num 35:33 joins the law of the shedder to the land's guilt, Deuteronomy names that guilt "innocent blood", and Kings and Jeremiah speak of the same innocent blood unanswered in the city. That the law is administered by men and the guilt judged by YHWH is a difference of setting within the idea. Jonah 1:14 is a single use within it, as g02 and g05 noted. G05-086, the innocent blood removed from David's house (1 Kgs 2:31 «וַהֲסִירֹתָ דְּמֵי חִנָּם»), speaks of this idea also, but is joined to U0011 by agreed judgements and by 1 Kgs 2:32-33, which returns the blood on Joab's head; it stays there with its relation to this unit.
+
+**Change to the list.** None.
+
+### D01-39. U0012 (within the unit): the Leviticus and Numbers records
+
+**Question.** Whether Lev.P3.concept.26 and Num.P3.C.025 speak of one idea.
+
+**Entries and records.** g01-012 merges both.
+
+**Options and support.**
+1. One idea: both rest on the death of the slayer, in the same words (Lev 24:17 «מוֹת יוּמָת»; Num 35:16-18, 31 «מוֹת יוּמַת הָרֹצֵחַ»), and both take up Gen 9:5-6.
+2. Two: Leviticus states a measure of judgment for life and for injury (24:19-20 «כַּאֲשֶׁר עָשָׂה כֵּן יֵעָשֶׂה לּוֹ ... עַיִן תַּחַת עַיִן»), while Numbers states the pollution of the land by blood and its atonement (35:33-34), which joins it to the dwelling and to atonement.
+
+**Decision and reason.** One idea. Both records gather the life required for the life taken, in the words of Gen 9:5-6, and both state that no substitute is accepted (Lev 24:21; Num 35:31 «וְלֹא־תִקְחוּ כֹפֶר לְנֶפֶשׁ רֹצֵחַ»). Leviticus' measure for injury and Numbers' pollution of the land are the forms each book gives the idea; the measure for injury relates the unit to U0011, and the pollution to U0039 and U0173, as the list already records.
+
+**Change to the list.** None.
+
