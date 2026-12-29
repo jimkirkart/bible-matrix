@@ -238,7 +238,7 @@ Member d09. Share: /home/user/scratch/council-joint/decide-d09.json (cross-unit 
 - One concept. Adoption as sons through Christ, with the Spirit crying Abba, and heirship, in the same words: Gal 4:5-7 «ἵνα τὴν υἱοθεσίαν ἀπολάβωμεν ... κρᾶζον· Αββα ὁ πατήρ ... εἰ δὲ υἱός, καὶ κληρονόμος διὰ θεοῦ»; Rom 8:15-17 «ἐλάβετε πνεῦμα υἱοθεσίας ἐν ᾧ κράζομεν· Αββα ὁ πατήρ ... εἰ δὲ τέκνα, καὶ κληρονόμοι»; Eph 1:5. (g10, whose doubt is that E12 includes the adoption still awaited, Rom 8:23, which Galatians does not state.)
 - Two concepts, U0773 narrower. U0627 holds, beyond adoption, sonship through faith (Gal 3:26), the children of God of 1 John and the sons of Hebrews. (g08.)
 
-**Decision and reason.** One concept. The record merged in U0627 is the Galatians record alone; what g08 adds beyond it (begetting, the sons of Hebrews) stands in U0627 only as narrower concepts in its Contains field, not as its own records. The Galatians record and the Romans record state one idea in the same words by the same author: God gives sonship (υἱοθεσία) through his Son, the Spirit given cries "Abba, Father", and the son is heir (Gal 4:5-7; Rom 8:15-17). Rom 8:14 "as many as are led by the Spirit of God, these are sons of God" is the sonship of Gal 3:26 "you are all sons of God through faith in Christ Jesus", so the sonship through faith that g08 names as wider is in Romans too. The adoption still awaited (Rom 8:23) is the end of the same sonship, as Rom 8:17, 21 join the children's heirship to the glory to come; that Galatians does not state the awaited side bounds the Galatians record, it does not make another idea. Whether U0627, so merged, contains U0536 (being begotten of God) is the within-unit question taken up in section 64.
+**Decision and reason.** One concept. The record merged in U0627 is the Galatians record alone; what g08 adds beyond it (begetting, the sons of Hebrews) stands in U0627 only as narrower concepts in its Contains field, not as its own records. The Galatians record and the Romans record state one idea in the same words by the same author: God gives sonship (υἱοθεσία) through his Son, the Spirit given cries "Abba, Father", and the son is heir (Gal 4:5-7; Rom 8:15-17). Rom 8:14 "as many as are led by the Spirit of God, these are sons of God" is the sonship of Gal 3:26 "you are all sons of God through faith in Christ Jesus", so the sonship through faith that g08 names as wider is in Romans too. The adoption still awaited (Rom 8:23) is the end of the same sonship, as Rom 8:17, 21 join the children's heirship to the glory to come; that Galatians does not state the awaited side bounds the Galatians record, it does not make another idea. Whether U0627, so merged, contains U0536 (being begotten of God) is the within-unit question taken up in the section on U0627 and U0536 below.
 
 **Change to the list.** Merge U0773 into U0627. The merged unit takes the name "Sonship to God (υἱοὶ θεοῦ, τέκνα θεοῦ): adoption as sons (υἱοθεσία), children and heirs of God". Merged records add `Rom.P3.concept.10` and `Eph.P3.C002` (g10.E12); Books add Romans and Ephesians in the order of writing; Original terms add πνεῦμα υἱοθεσίας, κληρονόμοι θεοῦ, συγκληρονόμοι Χριστοῦ, προορίσας ἡμᾶς εἰς υἱοθεσίαν, υἱοὶ θεοῦ ζῶντος; Includes add the adoption awaited, the redemption of the body (Rom 8:23), and the note on Israel's adoption (Rom 9:4). U0773's relations "belongs to U0622" and "belongs to U0584", each recorded by g10.E12, are carried to the merged unit. The disputed relation between U0627 and U0773 is removed; U0773's places at 155.4.9, 267.6 and 294.5 are removed.
 
@@ -255,4 +255,158 @@ Member d09. Share: /home/user/scratch/council-joint/decide-d09.json (cross-unit 
 **Decision and reason.** One concept. The Passover of Exod 12 is one ordinance with two parts, the lamb slain and eaten with no bone broken (Exod 12:5-6, 46) and the seven days of unleavened bread with the leaven put away from the houses on the first day (12:15). 1 Corinthians takes up both parts in one sentence and gives the lamb as the ground of the other: "purge out the old leaven ... for (καὶ γάρ) our Passover, Christ, has been sacrificed; therefore let us keep the feast" (1 Cor 5:7-8). John takes up the lamb part by citation: Jesus dies at the Preparation of the Passover and the Scripture of the unbroken bone is fulfilled in him (John 19:14, 36), and he is named "the Lamb of God" (1:29); 1 Peter speaks of the blood "as of a lamb without blemish and without spot" (1 Pet 1:19), the Passover lamb's mark (Exod 12:5 «שֶׂה תָמִים»). The idea the authors return to is Christ's death as the Passover; the purging of the leaven in 1 Corinthians is that Passover kept by his people, drawn by Paul from the same ordinance, and g09's own record states that the concept stands only because other Scripture names Christ the lamb (U0706, (a)). g11's ground, that U0706 is about the church's unleavened life, describes the consequence Paul draws, not a different idea of the Passover. The concept therefore holds both: Christ sacrificed as the Passover lamb, and the feast his people keep.
 
 **Change to the list.** Merge U0706 into U0865. The merged unit takes the name "Christ our Passover (τὸ πάσχα ἡμῶν ἐτύθη Χριστός), the Lamb of God: Jesus' death as the Passover lamb's, and the feast kept without the old leaven". Merged records add `1Cor.P3.CON17` (g09.5.2); Books add 1 Corinthians, before John in the order of writing; Original terms add ἐκκαθάρατε τὴν παλαιὰν ζύμην, ἄζυμοι, ἑορτάζωμεν; Includes add 1 Cor 5:6-8 and its exclusion of leaven as a proverb of influence in general. Belongs to: U0864 (The death of the Son on the cross) [recorded: g11.083; g11.082] and U0065 (the holiness of God's people) [recorded: g09.5.2]. U0706's Open disagreement (a) and U0865's (a), (b) and (d) are carried over; U0706's place at 48.8 is removed and the merged unit is named under U0065 with a reference to its entry.
+
+## 19. U0579 and U0587 (the righteous one condemned and declared innocent; Christ as example and sin-bearer)
+
+**Question.** Whether U0579 (The righteous one condemned and declared innocent) and U0587 (Christ as example and sin-bearer: the Servant of Isaiah 53) are one concept. The question stands in the Open disagreements of both units (U0579, g07.E92 a; U0587, second item).
+
+**Entries and records.** U0579 merges g07.E92 (`Luke.P3.concept.45`); U0587 merges g07.E103 (`1Pet.P3.concept.17`). g07 kept them apart. No other member judged the pair.
+
+**Options and support.**
+- One concept. Both take up Isa 53 for the passion, and both name Christ righteous and sinless: Luke 22:37 cites Isa 53:12 «Καὶ μετὰ ἀνόμων ἐλογίσθη», and the centurion says «Ὄντως ὁ ἄνθρωπος οὗτος δίκαιος ἦν» (23:47); 1 Pet 2:22 tells the passion in the words of Isa 53:9 «ὃς ἁμαρτίαν οὐκ ἐποίησεν οὐδὲ εὑρέθη δόλος ἐν τῷ στόματι αὐτοῦ», and 3:18 names him «δίκαιος ὑπὲρ ἀδίκων».
+- Two concepts. Luke's record centres on the innocence declared against the condemnation; 1 Peter's on the sin-bearing and the example. (g07.)
+
+**Decision and reason.** Two concepts, related. Luke (41) states again and again one thing: the one condemned is innocent. Pilate finds no cause three times (23:4, 14, 22), Herod finds nothing worthy of death (23:15), the criminal says he did nothing amiss (23:41), the centurion calls him righteous (23:47), and he is counted with the lawless as Scripture said (22:37). Luke cites from Isa 53:12 only the line "he was counted with the transgressors", not the line that follows, "he bore the sin of many". 1 Peter (42) states what Luke does not: that he bore our sins in his body on the tree, the righteous for the unrighteous, to bring us to God, and that his patient suffering is an example to follow (1 Pet 2:21, 24; 3:18). Both rest on the Servant's innocence (Isa 53:9), and 1 Pet 2:22-23 touches the same innocence; but each author connects his own idea through his book, Luke the innocence declared and 1 Peter the vicarious bearing and the example, and neither states the other's. The shared use of Isa 53 is a relation for the link families and the concept studies, not one concept.
+
+**Change to the list.** No merge. Each unit records the other under Includes and excludes as related, with the wording at both ends (Luke 22:37; 23:47; 1 Pet 2:22; 3:18; Isa 53:9, 12). The open question in both units is recorded as decided.
+
+## 20. U0579 and U0546 (the righteous one condemned; "ye condemned, ye killed the righteous one", Jas 5:6)
+
+**Question.** Whether "the righteous one" condemned and killed in Jas 5:6, now within U0546 (The righteousness of God in James), is the righteous one condemned of U0579, so that the place belongs to that concept (U0579, g07.E92 b).
+
+**Entries and records.** U0579 merges g07.E92 (`Luke.P3.concept.45`); U0546 merges g07.E55 (`Jas.P3.concept.38`), which includes "the righteous one condemned (5:6)". g07 kept them apart; the James record does not identify the righteous one.
+
+**Options and support.**
+- One concept. James uses the singular with the article and the verbs of a trial and a killing, «κατεδικάσατε, ἐφονεύσατε τὸν δίκαιον» (Jas 5:6); Acts uses "the Righteous One" of Jesus in the same pairing of denial or betrayal and murder (Acts 3:14 «τὸν ἅγιον καὶ δίκαιον ἠρνήσασθε»; 7:52 «τοῦ δικαίου οὗ νῦν ὑμεῖς προδόται καὶ φονεῖς ἐγένεσθε»).
+- Two concepts. The setting of Jas 5:1-6 is the woe on the rich who defraud the labourers (5:4) and live in luxury (5:5); the righteous one condemned there is the righteous poor man whom the rich oppress, and "he does not resist you" is present. (g07, keeping them apart.)
+
+**Decision and reason.** Kept open. The question turns on whom James means by τὸν δίκαιον, and the text does not establish it. The immediate context points to the righteous poor man under the rich (5:4-6), and the present "he does not resist you" fits a man still before them; the singular with the article and the verbs of trial and killing are those that Acts uses of Jesus, and James writes as the servant of the Lord Jesus Christ (1:1). By the specification of meaning, where the text does not establish identity it is left open and not forced. Since the concept of U0579 is defined by its referent, the righteous one whose innocence is declared at his condemnation, the place cannot be assigned to it until the referent is settled.
+
+**Change to the list.** None. Jas 5:6 stays within U0546. The question is recorded in both units as open, and the identity of τὸν δίκαιον in Jas 5:6 is named for the register of referents (to be handed on with the James records); if it is settled as Jesus, Jas 5:6 is to be added to U0579 as a place.
+
+## 21. U0580 and U0547 (eternal life; the inheritance and the heirs according to promise)
+
+**Question.** Whether "inherit eternal life" in Luke (10:25; 18:18, 30), within U0580 (Eternal life: life in the age to come, possessed now, promised and inherited), is the same concept as U0547 (The inheritance (κληρονομία) and the heirs according to promise) (U0580, g07.E94, from g07.E56 b).
+
+**Entries and records.** U0580 merges g07.E94 (`Luke.P3.concept.47`), g08.E01, g11.004 and g12.E13; U0547 merges g07.E56, g08.E46 and g10.E13. g07 kept them apart.
+
+**Options and support.**
+- One concept. The same verb, κληρονομέω, with life as its object, and life in the age to come (Luke 10:25 «τί ποιήσας ζωὴν αἰώνιον κληρονομήσω»; 18:18, 30).
+- Two concepts. Luke's record centres on the two ages and the life of the age to come; the inheritance is the promised possession, by promise and not by law or descent, with the kingdom, the crown and the share of the holy ones as its content. (g07.)
+
+**Decision and reason.** Two concepts, related, which the text joins in one expression. Eternal life is the life of the age to come (Luke 18:30 «ἐν τῷ αἰῶνι τῷ ἐρχομένῳ ζωὴν αἰώνιον»); the inheritance is the manner in which God gives what he has promised to his children. The texts join them as object and manner: "inherit eternal life" (Luke 10:25; 18:18; Matt 19:29), and "heirs according to the hope of eternal life" (Titus 3:7, within U0580's own Titus record). The inheritance has other objects in the texts (the kingdom, Jas 2:5; Matt 25:34; Gal 5:21; the blessing, 1 Pet 3:9; the incorruptible inheritance kept in heaven, 1 Pet 1:4), and eternal life is spoken of without inheritance (as possessed now, 1 John 5:12-13; John 3:36). Each idea is returned to in its own terms and the two meet in the expression. That is the relation of two concepts that the text connects, not one concept.
+
+**Change to the list.** No merge. The relation between U0580 and U0547 is recorded in both units as related, with the expression that joins them (κληρονομέω with ζωὴ αἰώνιος, Luke 10:25; 18:18; κληρονόμοι κατ’ ἐλπίδα ζωῆς αἰωνίου, Titus 3:7). The open question in U0580 is recorded as decided.
+
+## 22. U0583, U0525 and U0569 (a broader concept "the house of God"?)
+
+**Question.** Whether the spiritual house of 1 Peter (in U0583, The temple of God and the spiritual house: God dwelling in his people), the pledge not to forsake the house of God (U0525) and the temple as God's house (U0569) speak of one concept, "the house of God", so that a broader concept should join them (U0583, g07.E99 with g07.E17).
+
+**Entries and records.** U0583 merges g07.E99, g09.5.1 and g10.E57; U0525 merges g07.E17 (`Neh.concept.17`); U0569 merges g07.E82, g10.E115 and g11.041. No book analyst compiled a concept "the house of God", and g07 did not admit one.
+
+**Options and support.**
+- One concept above the three. The same name, "the house of God" (בֵּית אֱלֹהֵינוּ, Neh 10:40; ὁ οἶκος τοῦ θεοῦ, Matt 12:4; John 2:16 "my Father's house"; 1 Pet 4:17 «ἀπὸ τοῦ οἴκου τοῦ θεοῦ»; 1 Tim 3:15), and 1 Pet 4:17 takes up the sanctuary of Ezek 9:6, where judgment begins.
+- Three concepts. The records speak of the house in different respects: the people's pledge to provide for it (Neh 10:40; 13:11); the temple in Jerusalem as the place of God's acts, cleansed, judged and foretold to fall (U0569); the people themselves as the house (1 Pet 2:5; Eph 2:21-22). (g07.)
+
+**Decision and reason.** Three concepts; no broader concept is admitted. The shared name "house of God" does not make one concept: in Nehemiah it is the building whose service the people pledge to supply (Neh 10:40 «וְלֹא נַעֲזֹב אֶת־בֵּית אֱלֹהֵינוּ»), in the Gospels the temple of stone, cleansed and judged (Mark 11:15-17; 13:2), and in 1 Peter the people built as living stones into a spiritual house (1 Pet 2:5 «οἰκοδομεῖσθε οἶκος πνευματικός»). The texts do connect them in particular places (the temple replaced, Mark 14:58; the people as God's temple, 1 Cor 3:16; 2 Cor 6:16; Eph 2:21; the judgment beginning from the house of God, 1 Pet 4:17 with Ezek 9:6), but those connections are already the matter of other relations in the list: the broader concepts that hold the house and the dwelling exist as U0040 (Zion and the place YHWH chose for his name: the city and the house of YHWH), to which U0525 and U0569 are placed, and U0039 (YHWH dwelling in the midst of his people), whose relation to U0583 is a cross-unit question of another share. A further broader entry would add nothing the records and the text show beyond those.
+
+**Change to the list.** None. No entry is admitted. The open question in U0583 is recorded as decided, with the reason.
+
+## 23. U0583 with U0827 and U0569 (the temple of God in his people; "on this rock I will build my assembly"; the temple destroyed and built in three days)
+
+**Question.** Whether Matt 16:18 (in U0827, On this rock I will build my assembly) and Matt 26:61 (in U0569, The temple: God's house ... and the temple not made with hands) take up the same idea as U0583 (The temple of God and the spiritual house: God dwelling in his people), a question g10.E57 left to the joint merge, which did not merge them (U0583, g10.E57).
+
+**Entries and records.** U0583 merges g07.E99 (`1Pet.P3.concept.11`), g09.5.1 (`1Cor.P3.CON06`, `2Cor.CO13`) and g10.E57 (`Eph.P3.C015`); U0827 merges g10.E107 (`Matt.P3.concept.31`); U0569 includes Matt 26:61 by g10.E115 (`Matt.P3.concept.22`).
+
+**Options and support.**
+- One concept. The verb of building with Christ as builder and the community as what is built (Matt 16:18 «ἐπὶ ταύτῃ τῇ πέτρᾳ οἰκοδομήσω μου τὴν ἐκκλησίαν»), as in 1 Pet 2:5 «οἰκοδομεῖσθε οἶκος πνευματικός» and Eph 2:20-22 «ἐποικοδομηθέντες ... συνοικοδομεῖσθε εἰς κατοικητήριον τοῦ θεοῦ»; and a temple destroyed and built in three days (Matt 26:61), "another not made with hands" (Mark 14:58), set beside the people as God's temple (1 Cor 3:16).
+- Two concepts. Matthew does not call the assembly a temple or a dwelling of God; the temple saying of 26:61 is about the temple and Jesus, and John says he spoke of his body (John 2:21).
+
+**Decision and reason.** Two concepts in each case. The idea of U0583 is God dwelling in his people, so that they are his temple and house (1 Cor 3:16; 2 Cor 6:16; Eph 2:21-22; 1 Pet 2:5). Matt 16:18 speaks of Christ building his assembly on the rock, against which the gates of Hades will not prevail, with the keys of the kingdom; it shares the image of building but states nothing of a temple or of God's dwelling, and its own concept is the founding and authority of the assembly. Matt 26:61 and Mark 14:58 speak of a temple destroyed and raised in three days, and the only text that says what it means identifies it with his body (John 2:21), not with the people; no text joins that saying to the people as temple. The relations are real in the image (οἰκοδομέω; ναός), and they are recorded as observations for the concept studies, but the wording does not show one idea.
+
+**Change to the list.** No merge. U0583 names U0827 and U0569 under Includes and excludes as lying near, with the wording at both ends (Matt 16:18; 26:61; Mark 14:58; John 2:21; 1 Pet 2:5; Eph 2:20-22), as observations, not relations of broader and narrower. The open question in U0583 is recorded as decided.
+
+## 24. U0584 (God's choosing and calling): the call of the apostle to his office
+
+**Question.** Whether the call of an apostle to his office (1 Cor 1:1 «κλητὸς ἀπόστολος»; Rom 1:1; Gal 1:15) is the same concept as God's calling of his people, within U0584, or a second concept beside it (U0584, g09 8, Bounds: the 2 Thessalonians and 2 Peter records exclude the calling to an office; the 1 Corinthians record includes it).
+
+**Entries and records.** U0584 merges g07.E100 (`1Pet.P3.concept.13`), g09 8 (`1Thess.P3.concept.12`, `2Thess.P3.concept.10`, `2Pet.P3.concept.2`, `1Cor.P3.CON22`) and g10 E15 (`Rom.P3.concept.12`, `Eph.P3.C001`); by section 8 above, U0907 is to be merged into it.
+
+**Options and support.**
+- One concept. Paul sets the two callings side by side in the same words at the head of two letters: «Παῦλος κλητὸς ἀπόστολος ... τῇ ἐκκλησίᾳ τοῦ θεοῦ ... κλητοῖς ἁγίοις» (1 Cor 1:1-2); «κλητὸς ἀπόστολος ... ἐν οἷς ἐστε καὶ ὑμεῖς κλητοὶ Ἰησοῦ Χριστοῦ ... κλητοῖς ἁγίοις» (Rom 1:1, 6-7). In Galatians God is the one "who called you in the grace of Christ" (1:6) and the one who set Paul apart from his mother's womb "and called me through his grace" (1:15). The same God, the same verb, the same grace.
+- Two concepts. The call to the office has its own end, "that I might preach him among the Gentiles" (Gal 1:16), and its own setting apart (Rom 1:1 «ἀφωρισμένος εἰς εὐαγγέλιον θεοῦ»); the calling of the people is to salvation, holiness and glory (2 Thess 2:13-14; 1 Pet 5:10; 2 Pet 1:10). Two of the four g09 records exclude the call to office.
+
+**Decision and reason.** Kept open. The text joins the two callings in wording and sets them in the same sentences, which is good ground for one concept; but it also gives the apostle's calling its own end and its own setting apart, which none of the records for the calling of the people name, and the records themselves divide. Paul's pairing in Rom 1:1, 6-7 and 1 Cor 1:1-2 can be read as one calling of God given to different ends, or as two callings named alike; the words alone do not decide which, and the specification of meaning forbids making a concept of a shared word. The question is left for the concept study of U0584, which is to read the calling of prophets (Jer 1:5, which Gal 1:15 recalls; Isa 49:1) in the order of writing before deciding.
+
+**Change to the list.** None. The bounds question in U0584 stays open, with the places named above recorded beside it.
+
+## 25. U0584: God's purpose before the ages and his calling in time
+
+**Question.** Whether God's purpose by election willed before the ages (with foreknowing and destining, Rom 8:29-30; Eph 1:4-5, 11), held by g10 E15, is the same concept as his calling in time, held by g07.E100 and g09 8, or a broader concept (U0584, writer's note on reach).
+
+**Entries and records.** As in section 24. g07.E100 is the calling alone, in 1 Peter; g09 8 choosing and calling; g10 E15 the purpose by election before the ages. Every pair of the three was judged one idea by the members.
+
+**Options and support.**
+- One concept. Paul joins purpose and calling in one chain, «τοῖς κατὰ πρόθεσιν κλητοῖς οὖσιν ... οὓς προώρισεν, τούτους καὶ ἐκάλεσεν» (Rom 8:28-30), and in one clause, «τοῦ ... καλέσαντος κλήσει ἁγίᾳ ... κατὰ ἰδίαν πρόθεσιν καὶ χάριν, τὴν δοθεῖσαν ἡμῖν ἐν Χριστῷ Ἰησοῦ πρὸ χρόνων αἰωνίων» (2 Tim 1:9). 1 Peter joins the chosen to God's foreknowledge (1:1-2) and the calling (2:9; 5:10); 2 Thessalonians the choosing "from the beginning" to the calling through the gospel (2:13-14).
+- Two concepts, or one broader. The purpose before the ages is God's will before time; the calling is his act in time through the gospel. 1 Peter and the Thessalonian letters name no purpose before the ages.
+
+**Decision and reason.** One concept, not divided. Wherever the texts name God's purpose or choosing before time, they name the calling in time as its carrying out, in the same sentence: Rom 8:28-30, Eph 1:4-5, 11 with 1:18 (the hope of his calling), 2 Thess 2:13-14, 2 Tim 1:9. The idea the authors return to is one: God chooses his people and calls them. The texts that name only the calling (1 Pet 2:9; 5:10) give it the same author and end, and 1 Pet 1:1-2 grounds the chosen in God's foreknowledge, so they do not stand apart. The difference between the entries is one of how much of the one act each record names, not of two ideas.
+
+**Change to the list.** None to the merge; the writer's note in U0584 is recorded as answered (one concept, the purpose before the ages and the calling in time being its two sides as the texts join them).
+
+## 26. U0585 and U0556 (good conduct before outsiders; God's visitation of his people)
+
+**Question.** Whether "the day of visitation" on which the Gentiles glorify God (1 Pet 2:12, ἐν ἡμέρᾳ ἐπισκοπῆς) is the same concept as God's visitation of his people in Luke, U0556 (U0585, from g07.E65).
+
+**Entries and records.** U0585 merges g07.E101 (`1Pet.P3.concept.14`), g11.113 (`1Tim.con.21`) and g12.E46 (`Titus.concept.16`); U0556 merges g07.E65. g07 kept them apart.
+
+**Options and support.**
+- One concept. The same noun of God's coming, with glorifying God at it: 1 Pet 2:12 «δοξάσωσι τὸν θεὸν ἐν ἡμέρᾳ ἐπισκοπῆς»; Luke 7:16 «ἐδόξαζον τὸν θεὸν ... Ἐπεσκέψατο ὁ θεὸς τὸν λαὸν αὐτοῦ»; Luke 19:44 «τὸν καιρὸν τῆς ἐπισκοπῆς σου». The expression is Isa 10:3 (יוֹם פְּקֻדָּה, LXX ἡμέρᾳ τῆς ἐπισκοπῆς).
+- Two concepts. 1 Peter's concept is the good conduct of believers among slandering Gentiles; the day of visitation is only the time at which the onlookers glorify God, and it is future, while Luke's visitation is come (1:68, 78; 7:16).
+
+**Decision and reason.** Two concepts. The idea of U0585 is the conduct of God's people before those outside, good and above reproach, so that God's word is not blasphemed and onlookers glorify God; that is what the three records return to (1 Pet 2:12, 15; 3:16; 1 Tim 3:7; 5:14; 6:1; Titus 2:5, 8, 10). The day of visitation in 1 Pet 2:12 is a phrase within that idea, naming when the glorifying takes place; it is not what 1 Peter develops. God's visitation is a concept of its own, whose places are Luke's and Isaiah's. Whether 1 Pet 2:12 is also a place of U0556, as one occurrence of God's visitation named by the expression of Isa 10:3, is a question of the reach of U0556, not of whether U0585 and U0556 are one; it is left to the concept study of U0556, which should read Isa 10:3, Luke 19:44 and 1 Pet 2:12 together.
+
+**Change to the list.** No merge. U0585 names U0556 under Includes and excludes as lying near through 1 Pet 2:12 and Isa 10:3. The open question in U0585 is recorded as decided; the place 1 Pet 2:12 is named for the concept study of U0556.
+
+## 27. U0585 with U0551 and U0221 (good conduct before outsiders; faith shown in what it does; wisdom shown by good conduct)
+
+**Question.** Whether good conduct before outsiders belongs with James's faith shown in what it does (U0551) and conduct shown by works (Jas 3:13, within U0221) (U0585, g07.E101).
+
+**Entries and records.** U0585 as in section 26; U0551 and U0221 hold the James records named. g07 kept them apart.
+
+**Options and support.**
+- One concept. The same words: «δειξάτω ἐκ τῆς καλῆς ἀναστροφῆς τὰ ἔργα αὐτοῦ ἐν πραΰτητι σοφίας» (Jas 3:13) and «τὴν ἀναστροφὴν ὑμῶν ἐν τοῖς ἔθνεσιν ἔχοντες καλήν, ἵνα ... ἐκ τῶν καλῶν ἔργων ἐποπτεύοντες δοξάσωσι τὸν θεόν» (1 Pet 2:12).
+- Two concepts. James asks who is wise and lets him show it by his conduct; the conduct shows the reality of wisdom (3:13-18) and of faith (2:14-26). 1 Peter and the letters to Timothy and Titus speak of conduct seen by outsiders, so that they glorify God and the word is not blasphemed.
+
+**Decision and reason.** Two concepts. The words "good conduct" and "works" are shared, but they serve different ideas. In James the conduct is the evidence of what is within, wisdom from above or faith that lives, and the onlooker is not in view; in 1 Peter, 1 Timothy and Titus the conduct is directed to the onlooker, who slanders, is put to shame, or glorifies God (1 Pet 2:12, 15; 3:16; Titus 2:8). A shared phrase alone does not make a concept.
+
+**Change to the list.** No merge. The open question in U0585 is recorded as decided.
+
+## 28. U0586 and U0541 ("submit yourselves therefore to God", Jas 4:7)
+
+**Question.** Whether "submit yourselves to God" (Jas 4:7, ὑποτάγητε οὖν τῷ θεῷ), now within U0541 (The devil, Satan, the adversary, and his rule against God's), belongs to U0586 (Subjection in the orders God has set, for the Lord's sake) (U0586, g07.E102).
+
+**Entries and records.** U0586 merges g07.E102 (`1Pet.P3.concept.15`), g10 E62 (`Eph.P3.C025`, `Col.concept.26`) and g12.E45 (`Titus.concept.15`). g07 kept Jas 4:7 apart.
+
+**Options and support.**
+- One concept. The same verb, ὑποτάσσω, and 1 Peter's closing exhortation runs in the order of Jas 4:6-10: subjection (1 Pet 5:5 «ὑποτάγητε πρεσβυτέροις»), Prov 3:34 quoted in the same Greek (Jas 4:6; 1 Pet 5:5), humbling under God and his lifting up (Jas 4:10; 1 Pet 5:6), and the devil resisted (Jas 4:7; 1 Pet 5:8-9).
+- Two concepts. James's subjection is to God himself, against the devil and the friendship of the world (4:4-7); U0586's subjection is to human orders, rulers, masters, husbands, elders, for the Lord's sake.
+
+**Decision and reason.** Two concepts. U0586 is subjection within the orders God has set among men, each grounded in the Lord (1 Pet 2:13 «διὰ τὸν κύριον»; Eph 5:21-6:9; Titus 2:1-10; 3:1). Jas 4:7 is submission to God himself, set against resisting the devil and joined to drawing near to God, cleansing and humbling; it names no human order. The parallel of 1 Pet 5:5-9 with Jas 4:6-10 is real and is recorded, but in 1 Peter the subjection to the elders (5:5) is a human order, while the humbling under God's mighty hand (5:6) is the matter that James's "submit to God" speaks of; 1 Peter keeps the two in sequence, not as one. The parallel is for the concept study of humility and of resisting the devil.
+
+**Change to the list.** No merge. U0586 names Jas 4:7 under Includes and excludes as excluded, with the parallel of Jas 4:6-10 and 1 Pet 5:5-9 recorded as an observation for the concept studies. The open question is recorded as decided.
+
+## 29. U0586 and U0784 (subjection in the orders God has set; "there is no power but of God")
+
+**Question.** Whether U0784 (There is no power but of God, Rom 13:1-7) is the same concept as U0586, narrower than it, or a concept beside it (U0586, joint stage: g07 "own is broader", g12 "own is broader", g10 "related but distinct" in both pairs; U0784, Belongs to U0586, disputed).
+
+**Entries and records.** U0586 as in section 28; U0784 merges g10 E33 (`Rom.P3.concept.21`).
+
+**Options and support.**
+- U0784 narrower beneath U0586 (g07, g12). Rom 13:1 «Πᾶσα ψυχὴ ἐξουσίαις ὑπερεχούσαις ὑποτασσέσθω» and 13:3-4 are 1 Pet 2:13-14 «εἴτε ἡγεμόσιν ὡς δι’ αὐτοῦ πεμπομένοις εἰς ἐκδίκησιν κακοποιῶν ἔπαινον δὲ ἀγαθοποιῶν»; Titus 3:1 «ἀρχαῖς ἐξουσίαις ὑποτάσσεσθαι» uses Rom 13:1's words. Subjection to rulers is one of the orders U0586 holds.
+- Related but distinct (g10). U0784 is the governing authority itself, appointed by God, as his servant; U0586 is subjection in every order, of which the governors are one. 1 Pet 2:13 calls the order "a human institution" (ἀνθρωπίνῃ κτίσει), where Rom 13:1 says the authorities are appointed by God.
+
+**Decision and reason.** Two concepts; U0784 is narrower than U0586 and is placed beneath it. Rom 13:1-7 is the same command as 1 Pet 2:13-14 and Titus 3:1, with the same verb, the same pair of punishing evil and praising good, and the same ruling powers; and Paul grounds it in God's ordering in words that name the very idea of U0586: «αἱ δὲ οὖσαι ὑπὸ θεοῦ τεταγμέναι εἰσίν ... ὁ ἀντιτασσόμενος τῇ ἐξουσίᾳ τῇ τοῦ θεοῦ διαταγῇ ἀνθέστηκεν» (13:1-2), with «ὑποτάσσεσθαι ... διὰ τὴν συνείδησιν» (13:5). That the authority is God's servant is the ground Romans gives for the subjection; 1 Peter's ground, "for the Lord's sake" and "as sent by him" (2:13-14), is the same in substance though it calls the institution human. U0784's description itself includes the believers' subjection and rendering what is due. The narrower concept, the governing authority from God and subjection to it, is one order within subjection in the orders God has set. The difference in wording between Rom 13:1 and 1 Pet 2:13 is recorded, not harmonised: Romans states the appointment by God, 1 Peter the human institution submitted to for the Lord.
+
+**Change to the list.** No merge. U0784 is placed beneath U0586 (relation "own is narrower" for U0784), the disputed tag on its Belongs to field being replaced by the council's decision when approved. The difference between Rom 13:1 and 1 Pet 2:13 is recorded in both units.
 
