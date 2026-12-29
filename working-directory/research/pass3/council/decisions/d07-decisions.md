@@ -154,3 +154,145 @@ The order of writing is that of `facts/order-of-writing.json`. Where it matters 
 **Decision and reason.** Two concepts. Question 8 merges U0523 into U0336, so this pair falls under question 9 and is decided by the same reason. In addition, no passage joins Neh 6 to 2 Peter or 2 Corinthians. The hire is common to both, but the text does not connect them, and a shared mark found by the reader does not make one concept.
 
 **Change to the list.** None beyond questions 8 and 9.
+
+### 11. U0104 (The stone rejected by the builders, set by YHWH at the head of the corner) and U0872 (The stone which the builders rejected is become the head of the corner)
+
+**Question.** g01 (for g01-105) and g07 (for g07.E73), both in U0104, judged g11.095 (U0872) the same idea; g11 judged it related but distinct from g01-105 and narrower than g07.E73. Are the units one concept or two?
+
+**Entries and records.** U0104: Ps.P3.CON23 (g01-105); 1Pet.P3.concept.10 (g07.E73). U0872: Mark.P3.concept.rejected-stone (g11.095).
+
+**Options and support.**
+- One concept. Mark 12:10-11 «Λίθον ὃν ἀπεδοκίμασαν οἱ οἰκοδομοῦντες, οὗτος ἐγενήθη εἰς κεφαλὴν γωνίας· παρὰ κυρίου ἐγένετο αὕτη» quotes Ps 118:22-23 «אֶבֶן מָאֲסוּ הַבּוֹנִים הָיְתָה לְרֹאשׁ פִּנָּה מֵאֵת יְהוָה הָיְתָה זֹּאת». 1 Pet 2:7 quotes the same verse in the same Greek of Christ. Mark joins the verb to the Son of Man (8:31 ἀποδοκιμασθῆναι), as 1 Pet 2:4 does (ἀποδεδοκιμασμένον). (g01's and g07's support.)
+- Two concepts, or U0872 narrower. The psalm's idea is the one delivered at the gate of YHWH's house; Mark reads the verse of the killed son. Mark's one text lies within 1 Peter's three. (g11's support.)
+
+**Decision and reason.** One concept. The members already joined the Psalm and 1 Peter in U0104 on the shared verse. Mark quotes that verse in the same words, of the same rejection by men and setting by the Lord, and joins it by the same verb to the Son of Man's rejection. Mark's text is not a narrower form with a development of its own; it is one more place where the text takes up the same idea. The difference between what the psalm's first hearers could understand and the reading of the verse of Christ is recorded apart, as the instructions direct, within the one concept.
+
+**Change to the list.** Merge U0872 into U0104. U0104 keeps its name. Merged records add Mark.P3.concept.rejected-stone (g11.095). Books: Psalms, 1 Peter, Mark. Includes add Mark 8:31; 12:10-11. U0872's disputed relation to U0571 and its open question (a) (whether the record belongs with g11.094) are carried to U0104. Remove the disputed containment of U0872 beneath U0104.
+
+### 12. U0104 (The stone rejected by the builders) and U0357 (The stone in Zion)
+
+**Question.** g07 judged g07.E73 (U0104) and g04.36.2 (U0357) the same idea; g04 judged its own entry narrower. Are they one concept or two?
+
+**Entries and records.** U0104: as in question 11. U0357: Isa.P3.CON31 (g04.36.2).
+
+**Options and support.**
+- One concept. 1 Pet 2:6 «Ἰδοὺ τίθημι ἐν Σιὼν λίθον ἀκρογωνιαῖον ἐκλεκτὸν ἔντιμον» quotes Isa 28:16, and 2:8 «λίθος προσκόμματος καὶ πέτρα σκανδάλου» quotes Isa 8:14. 1 Peter joins both to Ps 118:22 in one stone. (g07's support.)
+- Two concepts, U0357 narrower or beside. In Isaiah the stone of stumbling is YHWH himself (8:14 «וְהָיָה לְמִקְדָּשׁ וּלְאֶבֶן נֶגֶף וּלְצוּר מִכְשׁוֹל לִשְׁנֵי בָתֵּי יִשְׂרָאֵל»). In 28:16 the stone laid in Zion is the one on which "he who believes shall not make haste" (הַמַּאֲמִין לֹא יָחִישׁ). Isaiah speaks of no rejection by builders, and the Isaiah record places the stone within trust in YHWH (U0099). (g04's support.)
+
+**Decision and reason.** Two concepts. Read as Isaiah's first hearers could understand it, U0357 is YHWH as sanctuary and stumbling-stone, and the tried stone in Zion on which faith rests. That idea belongs, as its record says, to trust in YHWH. The rejection by builders and the setting at the head of the corner is not in Isaiah. 1 Peter joins the three stone texts and reads them of Christ. That is later Scripture's disclosure of Isa 8:14 and 28:16, and it is recorded as such. It does not make Isaiah's idea the idea of the psalm. For the same reason U0357 is not placed beneath U0104: the narrower relation would read 1 Peter's joining back into Isaiah.
+
+**Change to the list.** Record a relation between U0104 and U0357 by 1 Pet 2:6-8 (Isa 28:16; 8:14), as later Scripture's joining of the stone texts. Rom 9:33 stays as handed on (H-1Pet-03). Remove the disputed containment of U0357 beneath U0104; U0357 stays beneath U0099. No unit is merged.
+
+### 13. U0059 (Signs and wonders, and believing) and U0844 (Signs, and wonders and signs, done by God through Jesus and his servants)
+
+**Question.** g11 judged g11.020 (U0844) and g01-060 (U0059) the same idea; g01 judged them related but distinct. Are the units one concept or two?
+
+**Entries and records.** U0059: Exod.P3.CON08 (g01-060). U0844: John.P3.concept.12 and Acts.P3.concept.29 (g11.020).
+
+**Options and support.**
+- One concept. God gives signs through the one he sends so that the people may believe that he is sent, and the people refuse to believe after many signs. Exod 4:5 «לְמַעַן יַאֲמִינוּ כִּי־נִרְאָה אֵלֶיךָ יְהוָה», 4:8-9 and 14:31 «וַיַּאֲמִינוּ בַּיהוָה וּבְמֹשֶׁה עַבְדּוֹ». Num 14:11 «לֹא־יַאֲמִינוּ בִי בְּכֹל הָאֹתוֹת אֲשֶׁר עָשִׂיתִי בְּקִרְבּוֹ». John 20:30-31 «ταῦτα δὲ γέγραπται ἵνα πιστεύητε». John 12:37 «τοσαῦτα δὲ αὐτοῦ σημεῖα πεποιηκότος ἔμπροσθεν αὐτῶν οὐκ ἐπίστευον εἰς αὐτόν». Acts 2:22 says Jesus was «ἀποδεδειγμένον ἀπὸ τοῦ θεοῦ ... σημείοις οἷς ἐποίησεν δι’ αὐτοῦ ὁ θεός». Acts 7:36 «ποιήσας τέρατα καὶ σημεῖα ἐν γῇ Αἰγύπτῳ» names Moses' signs in the same pair. (g11's support.)
+- Two concepts. U0844 is God's attesting of Jesus, within which Acts 7:36 names the signs of Exodus. John's sign also reveals glory (2:11), which Exodus does not say of the signs. (g01's support.)
+
+**Decision and reason.** One concept. The text connects the two. Acts names Moses' "wonders and signs" (7:36) in the same pair, from Deuteronomy (6:22 «אוֹתֹת וּמֹפְתִים»), by which God attests Jesus (2:22) and his servants (14:3). In Exodus the signs are given so that the people will believe that YHWH appeared to Moses (4:5): they attest the one sent. Acts 2:22 says the same of Jesus. John's purpose, "that you may believe", and his record of unbelief after many signs (12:37), are those of Exod 4:5-9 and Num 14:11. That John's sign also reveals glory is a feature of John's development of the one idea. The question within U0844, whether the Johannine sign and the Lukan "wonders and signs" are one concept or two, is kept open there as recorded and passes to the merged unit.
+
+**Change to the list.** Merge U0059 and U0844 into one unit. Name: Signs and wonders done by God through the one he sends, that they may believe (אֹתֹת וּמוֹפְתִים; σημεῖα, τέρατα καὶ σημεῖα; לְמַעַן יַאֲמִינוּ, Exod 4:5; ἵνα πιστεύητε, John 20:31). Merged records: Exod.P3.CON08 (g01-060); John.P3.concept.12 and Acts.P3.concept.29 (g11.020). Books: Exodus, John, Acts. Both units' open matters are carried over: Num.P3.C.005 and murmuring (U0062); Abram's believing (U0028); John 4:48 and the two sides of the Johannine and Lukan signs.
+
+### 14. U0127 (YHWH's love and choice of his people, not for its merit) and U0295 (You only have I known: election that brings reckoning)
+
+**Question.** g02 judged g02.E003 (U0127) and g03's entry 47 (U0295) the same idea; g03 judged them related but distinct, allowing that its entry may be narrower. Are they one concept or two?
+
+**Entries and records.** U0127: Deut.concept.3 (g02.E003); Mal.concept.1 (g06.15). U0295: Amos.P3.concept.4 (g03-known).
+
+**Options and support.**
+- One concept. Amos 3:2 «רַק אֶתְכֶם יָדַעְתִּי מִכֹּל מִשְׁפְּחוֹת הָאֲדָמָה» names YHWH's choice of Israel out of all the peoples of the ground in the words of Deut 7:6 «בְּךָ בָּחַר יְהוָה ... מִכֹּל הָעַמִּים אֲשֶׁר עַל־פְּנֵי הָאֲדָמָה» and Deut 10:15 «רַק בַּאֲבֹתֶיךָ חָשַׁק יְהוָה ... וַיִּבְחַר בְּזַרְעָם ... מִכָּל־הָעַמִּים». Amos grounds it in the exodus and the land (2:9-10), as Deut 7:8 does. Deuteronomy also refuses Israel any merit (7:7; 9:4-6). (g02's support.)
+- Two concepts. Amos's centre is that the choice is the ground of reckoning, «עַל־כֵּן אֶפְקֹד עֲלֵיכֶם אֵת כָּל־עֲוֺנֹתֵיכֶם», and that the exodus by itself is no privilege (9:7 «הֲלוֹא אֶת־יִשְׂרָאֵל הֶעֱלֵיתִי מֵאֶרֶץ מִצְרַיִם וּפְלִשְׁתִּיִּים מִכַּפְתּוֹר»). (g03's support.)
+
+**Decision and reason.** One concept. Amos speaks of the same choice in the words of Deuteronomy: "only" (רַק), "from all" the peoples or families "of the ground" (הָאֲדָמָה). The verb differs (יָדַע for בָּחַר), and different words may name one concept where the text shows one idea, as it does here. Amos's "therefore I will visit" draws from the choice a consequence that Deuteronomy also knows: the choice is not for merit (9:4-6) and is joined to the charge to keep the commandments (7:9-11). Amos 3:2 and 9:7 frame the oracles of one book, and they do not develop a second idea of election. They state the same election, turned against the false confidence that it shelters from judgement. The question within U0295, whether YHWH's knowing of Israel in Hos 13:5 is the same idea, passes to the merged unit and stays open.
+
+**Change to the list.** Merge U0295 into U0127. Name: YHWH's love and choice of his people, not for its merit: "you only have I known" (Amos 3:2). Merged records add Amos.P3.concept.4 (g03-known). Books: Deuteronomy, Amos, Malachi. Original terms add יָדַע and «רַק אֶתְכֶם יָדַעְתִּי מִכֹּל מִשְׁפְּחוֹת הָאֲדָמָה». Includes add Amos 2:9-11; 3:2; 9:7 and the consequence «עַל־כֵּן אֶפְקֹד». The disputed placement beneath U0456 is unchanged.
+
+### 15. U0230 (Wealth and its limits) and U0530 (Wealth as a rival master, and treasure in heaven)
+
+**Question.** g03 judged g03-wealth (U0230) and g11.079 (in U0530) the same idea; g11 judged them related but distinct. Are the units one concept or two?
+
+**Entries and records.** U0230: Eccl.P3.concept.17 and Prov.P3.concept.17 (g03-wealth). U0530: Luke.P3.concept.25 (g07.E30); Matt.P3.concept.35 (g10.E74); Mark.P3.concept.riches and 1Tim.con.23 (g11.079).
+
+**Options and support.**
+- One concept. 1 Tim 6:7 «οὐδὲν γὰρ εἰσηνέγκαμεν εἰς τὸν κόσμον, ὅτι οὐδὲ ἐξενεγκεῖν τι δυνάμεθα» says what Eccl 5:14 says: «עָרוֹם יָשׁוּב ... וּמְאוּמָה לֹא־יִשָּׂא בַעֲמָלוֹ». 1 Tim 6:17 «μηδὲ ἠλπικέναι ἐπὶ πλούτου ἀδηλότητι» stands with Prov 11:28 «בּוֹטֵחַ בְּעָשְׁרוֹ הוּא יִפֹּל» and 23:5. It names God, who gives richly for enjoyment, as Eccl 5:18 does. 1 Tim 6:6 stands with Prov 15:16. (g03's support.)
+- Two concepts. U0230 holds wealth also as YHWH's blessing (Prov 10:22 «בִּרְכַּת יְהוָה הִיא תַעֲשִׁיר») and as the fruit of diligence. U0530's centre is wealth set against God as a rival master (Matt 6:24 «οὐ δύνασθε θεῷ δουλεύειν καὶ μαμωνᾷ»), the hardness for the rich of entering the kingdom (Mark 10:23-25), and treasure in heaven. (g11's support.)
+
+**Decision and reason.** Two concepts, which overlap. The limits of wealth are shared: it is not carried out at death, it is uncertain and not to be trusted, and it is less than the fear of YHWH or godliness. But the two concepts are not one. U0230 is the wisdom of wealth as God's gift with its limits. U0530 is wealth as a master that competes with God for service, and the call to lay up treasure in heaven. Wisdom does not state the first of these, and the Gospels do not state the blessing of wealth. The likeness of 1 Tim 6:7 to Eccl 5:14 is recorded as an observation of shared wording in thought; no passage of 1 Timothy cites Ecclesiastes or Proverbs.
+
+**Change to the list.** Record a relation of overlap between U0230 and U0530, at 1 Tim 6:6-7, 17 against Eccl 5:14, 18 and Prov 11:28; 15:16; 23:4-5, as an observation. No unit is merged.
+
+### 16. U0391 (Faithfulness under foreign rule) and U0879 (We ought to obey God rather than men)
+
+**Question.** g04 judged g04.69 (U0391) and g11.102 (U0879) the same idea; g11 judged them related but distinct. Are they one concept or two?
+
+**Entries and records.** U0391: Dan.P3.concept.5 (g04.69). U0879: Acts.P3.concept.19 (g11.102).
+
+**Options and support.**
+- One concept. In both, God's servants refuse a ruler's command that would set them against God, while honouring the rulers in all else. Dan 3:18 «דִּי לאלהיך לָא־איתינא פָלְחִין וּלְצֶלֶם דַּהֲבָא דִּי הֲקֵימְתָּ לָא נִסְגֻּד» (written form) and 6:11 stand beside Acts 5:29 «Πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις» and 4:19. (g04's support.)
+- Two concepts. Daniel's refusals concern worship, food and prayer under foreign kings. Acts' concerns the command to keep silent, given by the Jewish council, and its record also holds Gamaliel's "fighters against God" (5:39), Peter's not hindering God (11:17) and Paul's obedience to the vision (26:19). (g11's support.)
+
+**Decision and reason.** Two concepts. The likeness of shape is real, but the text does not connect the two. Acts does not take up Daniel's words, and no passage joins them. The specification excludes a concept made by the analyst's grouping of passages that share a shape. The ideas also differ in what they hold. Daniel's is faithfulness in worship and purity under foreign rule. Acts' is the apostles' obedience to God's command to speak, joined in Acts to the theme of not fighting God.
+
+**Change to the list.** None. The likeness may be recorded under each unit as an observation, not as a relation of the concepts.
+
+### 17. U0595 (Hope: the hope of the Lord's appearing and of glory) and U0689 (Hope: the better hope that enters within the veil)
+
+**Question.** g08 judged g08.E127 (U0689) the same idea as g10 E27 (in U0595; g10 judged related but distinct) and as g09 4.1 (in U0595; g09 judged its own narrower). Are the units one concept or two?
+
+**Entries and records.** U0595: 1John.P3.concept.3 (g08.E03); 1Thess.P3.concept.07 (g09 4.1); Rom.P3.concept.11 and Col.concept.9 (g10 E27). U0689: Heb.P3.C.022 (g08.E127).
+
+**Options and support.**
+- One concept. Both are the believer's sure expectation of what God has promised, unseen and laid up or entered into heaven, held fast with endurance and set against having none. Heb 6:18-19 «κρατῆσαι τῆς προκειμένης ἐλπίδος· ἣν ὡς ἄγκυραν ἔχομεν τῆς ψυχῆς ... εἰσερχομένην εἰς τὸ ἐσώτερον τοῦ καταπετάσματος»; 10:23 «κατέχωμεν τὴν ὁμολογίαν τῆς ἐλπίδος ἀκλινῆ». Against these, Col 1:5 «τὴν ἐλπίδα τὴν ἀποκειμένην ὑμῖν ἐν τοῖς οὐρανοῖς»; Col 1:23 «μὴ μετακινούμενοι ἀπὸ τῆς ἐλπίδος τοῦ εὐαγγελίου»; Rom 8:24-25 «ἐλπὶς δὲ βλεπομένη οὐκ ἔστιν ἐλπίς ... δι’ ὑπομονῆς ἀπεκδεχόμεθα»; 1 Thess 1:3; 4:13 «οἱ μὴ ἔχοντες ἐλπίδα». (g08's support.)
+- Two concepts, or U0595 narrower. Hebrews' hope enters within the veil where Jesus went as forerunner (6:19-20) and is the better hope by which we draw near to God (7:19), while U0595 names its object as the glory and the Lord's appearing. (g10's and g09's support.)
+
+**Decision and reason.** One concept. The authors use the one word for the one stance toward the one future, and they connect it by the same marks: held fast and not moved from (Heb 3:6; 10:23; Col 1:23), unseen (Heb 11:1; Rom 8:24-25), with endurance (Heb 6:11-12; Rom 8:25; 1 Thess 1:3), and set against those who have none (1 Thess 4:13). Hebrews also sets hope in the triad of faith, hope and love (10:22-24), as 1 Thess 1:3; 5:8 and Col 1:4-5 do, which is the broader concept U0703 to which U0595 belongs. The anchor within the veil and the better hope than the law are Hebrews' own development of the one hope, not a second idea. U0595 itself already joins hope whose object is named differently (the appearing in 1 John, the glory in Romans and Colossians).
+
+**Change to the list.** Merge U0689 into U0595. Name: Hope (ἐλπίς): the hope set before us, laid up in heaven, of the Lord's appearing and of glory. Merged records add Heb.P3.C.022 (g08.E127). Books: 1 John, Hebrews, 1 Thessalonians, Romans, Colossians. Original terms add ἡ προκειμένη ἐλπίς, ἄγκυρα τῆς ψυχῆς and κρείττων ἐλπίς. U0595's Belongs to (U0703 [recorded]; U0542 [disputed]) stands. Remove U0689's containment of U0595. U0689's open matter (a), on Gal 5:5, is carried over.
+
+### 18. U0678 (Birth, and the formation of Christ in believers (ὠδίνω)) and U0819 (My child, whom I begot in my bonds)
+
+**Question.** g08 judged g08.E109 (U0678) and g10 E95 (U0819) the same idea; g10 judged them related but distinct. Are they one concept or two?
+
+**Entries and records.** U0678: Gal.P3.K036 (g08.E109). U0819: Phlm.P3.concept.06 (g10 E95).
+
+**Options and support.**
+- One concept. Both name the apostle's bringing believers to life in Christ as a parent's giving birth, with τέκνα: Gal 4:19 «τέκνα μου, οὓς πάλιν ὠδίνω μέχρις οὗ μορφωθῇ Χριστὸς ἐν ὑμῖν»; Phlm 10 «τοῦ ἐμοῦ τέκνου, ὃν ἐγέννησα ἐν τοῖς δεσμοῖς»; 1 Cor 4:15 «ἐν γὰρ Χριστῷ Ἰησοῦ διὰ τοῦ εὐαγγελίου ἐγὼ ὑμᾶς ἐγέννησα». (g08's support.)
+- Two concepts. U0678 also holds the birth according to the flesh and through promise, the barren one's children and the Jerusalem above as mother (Gal 4:23-29), which are not the apostle's parenthood. (g08's own doubt and g10's support.)
+
+**Decision and reason.** Two concepts, which overlap at Gal 4:19. The apostle's parenthood is one idea that Paul returns to and connects in his own wording (1 Cor 4:14-15; Gal 4:19; Phlm 10, 19; 1 Thess 2:7, 11), and Gal 4:19 belongs to it. But U0678's record compiles chiefly another idea: the two kinds of birth, κατὰ σάρκα and δι’ ἐπαγγελίας or κατὰ πνεῦμα (Gal 4:23, 29), and the Jerusalem above as mother (4:26-27). Paul joins the two by the verb ὠδίνω (4:19, 27), and that joining is recorded, but it does not make the birth through promise the apostle's begetting. The record is one, and it cannot be divided, so it stays in U0678.
+
+**Change to the list.** Record a relation of overlap between U0678 and U0819, at Gal 4:19 against Phlm 10 and 1 Cor 4:15. Name Gal 4:19 in U0819's Includes as a passage of that concept. No unit is merged.
+
+## Part two: the questions within units
+
+### 19. U0428 (The shepherd and the flock: the shepherds who fail, and the shepherd YHWH gives): whether the unit holds the shepherd YHWH gives
+
+**Question.** The members joined G05-063 and g06.63. G05-063 writes the one shepherd, "my servant David" (Ezek 34:23), apart, in G05-057 (U0096). g06.63 holds within itself the shepherd YHWH appoints, rejected and valued at thirty silver (Zech 11:4-14), and YHWH's shepherd struck (13:7). Does the one concept hold the shepherd YHWH gives, or only the failing shepherds and YHWH's own shepherding?
+
+**Entries and records.** Jer.P3.concept.18 and Ezek.concept.22 (G05-063); Zech.P3.concept.21 (g06.63).
+
+**Options and support.**
+- The unit holds the shepherd YHWH gives. Jeremiah's record already holds the shepherds YHWH raises: Jer 23:4 «וַהֲקִמֹתִי עֲלֵיהֶם רֹעִים וְרָעוּם» and 3:15. Zechariah takes up the shepherd-and-flock wording of Jeremiah and Ezekiel. Zech 10:3 «עַל־הָרֹעִים חָרָה אַפִּי ... כִּי־פָקַד יְהוָה צְבָאוֹת אֶת־עֶדְרוֹ» answers Jer 23:2 «הִנְנִי פֹקֵד עֲלֵיכֶם». In Zech 11:16, «הִנֵּה־אָנֹכִי מֵקִים רֹעֶה בָּאָרֶץ הַנִּכְחָדוֹת לֹא־יִפְקֹד ... וְהַנִּשְׁבֶּרֶת לֹא יְרַפֵּא», YHWH raises a shepherd in the words of the failing shepherds of Ezek 34:4. In Zech 11:4-14 and 13:7 the shepherd YHWH gives is rejected and struck.
+- The unit holds only the failing shepherds and YHWH's shepherding; the shepherd given is a concept apart, as G05-063's placing of "my servant David" in G05-057 suggests.
+
+**Decision and reason.** One concept; the unit is not divided, and it holds the shepherd YHWH gives. In all three books, the giving or raising of a shepherd over the flock is part of the one figure of YHWH's flock and its shepherds (Jer 23:4; Ezek 34:23 «וַהֲקִמֹתִי עֲלֵיהֶם רֹעֶה אֶחָד»; Zech 11:4-16). Zechariah develops it with wording that answers Jeremiah's and Ezekiel's. "My servant David" as the one shepherd is also a form of YHWH's anointed king (U0096). That is a relation, not a reason to take the shepherd given out of this concept. Whether the shepherd struck in Zech 13:7 is the good shepherd of 11:4-14 or the worthless one of 11:15-17 is a question of referent, handed on (H-Zech-08), and is not decided here.
+
+**Change to the list.** None to the unit's records. The Open disagreement "within the unit" is closed by this decision: the shepherd YHWH gives belongs to U0428. U0428's relation to U0096 at Ezek 34:23-24 is recorded as related.
+
+### 20. U0440 (Judgement according to sin and ways: YHWH righteous in it): the merge of the Ezekiel and Lamentations records
+
+**Question.** g05 brought the merge to the project director's judgement. The Lamentations record names sin as the cause of the judgement and YHWH as righteous; the Ezekiel record names the measure of the recompense. Do the two records speak of one concept?
+
+**Entries and records.** Ezek.concept.5 and Lam.P3.CON04 (G05-091).
+
+**Options and support.**
+- One concept. Each text holds both halves. Lam 1:22 «וְעוֹלֵל לָמוֹ כַּאֲשֶׁר עוֹלַלְתָּ לִי עַל כָּל־פְּשָׁעָי» measures what was done to Zion by her transgressions, and 3:40 «נַחְפְּשָׂה דְרָכֵינוּ» calls the people to search their ways. Ezekiel answers the people's charge «לֹא יִתָּכֵן דֶּרֶךְ אֲדֹנָי» with YHWH's rightness: «הֲלֹא דַרְכֵיכֶם לֹא יִתָּכֵנוּ» (18:25); «אִישׁ כִּדְרָכָיו אֶשְׁפּוֹט אֶתְכֶם» (33:20). (g05's support.)
+- Two concepts. The Lamentations record is the people's confession that YHWH is righteous (1:18 «צַדִּיק הוּא יְהוָה כִּי פִיהוּ מָרִיתִי»). The Ezekiel record is YHWH's own judgement by ways (7:3 «וּשְׁפַטְתִּיךְ כִּדְרָכָיִךְ»; 9:10 «דַּרְכָּם בְּרֹאשָׁם נָתָתִּי»).
+
+**Decision and reason.** One concept; the unit is not divided. The two books speak of the one judgement on Jerusalem from its two sides, YHWH's word and the people's confession. Each also holds the other side in its own words: Lamentations measures the judgement by the transgressions, and Ezekiel defends YHWH's rightness against the charge that his way is not right. What the confession holds beyond this, the act of confessing with the fathers' sin, is the matter of U0394 and U0442, decided elsewhere.
+
+**Change to the list.** None. The note brought for the director's judgement is answered: the merge stands.
