@@ -186,3 +186,7 @@ Queued at other books: Jeremiah (5), Daniel (3), Isaiah (1), Lamentations (1, ne
 Written to `word-senses.jsonl` (21). The judgement that matters most is אֱמוּנָה at 2:4: steadfastness, the righteous one's firm holding to YHWH and his word through the delay. I read the Jewish Greek usage of πίστις/πιστός in Sirach, 1 Maccabees, Wisdom and the Psalms of Solomon (Rahlfs, CCAT; Greek only in the project) before stating it. They show faithfulness proved in testing and waiting, said both of man and of God. They do not decide the passage. Two senses are left undecided: «יָרוּץ» (2:2) and «עֻפְּלָה» (2:4). The Qumran commentary on Habakkuk is not in the library and is unread; no claim is made from it.
 
 Correction to my step 4 note: the links completed or corrected number ten, not nine (Hab.2.4a>L0, Hab.2.12a>L0, Hab.2.12a>L3, Hab.2.18a>L0, Hab.3.3a>L0, Hab.3.8b>L0, Hab.3.8b>L1, Hab.3.16b>L0, Hab.3.16b>L1, Hab.3.16b>L2).
+
+## Step 6. Synopses
+
+Written to `synopses.jsonl`: 17 passages, 5 sections and the book (23). Each record keeps the Pass 2 synopsis as `previous_version`; the earlier versions are not overwritten. Each synopsis names only the concepts I compile in step 8. I rewrote sentences that put a clause before the subject (the concessive of 3:17, the causal of 2:8) so that the subject comes first.
