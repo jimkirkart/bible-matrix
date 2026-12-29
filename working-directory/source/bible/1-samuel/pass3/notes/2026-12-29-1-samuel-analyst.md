@@ -214,3 +214,25 @@ David blesses YHWH for sending her, blesses her discernment (25:33 וּבָרו�
 ## Step 2. The earlier notes
 
 I read the Pass 2 reading notes, the Pass 1 audit findings and the authorship audit after my own reading was written. The disagreements and distinctions are entered in `running-log.md` (14 entries). The main one corrects my own note: the likeness between 30:24-25 and Num 31:27 is of principle, not of wording, and is an observation, not a link.
+
+## Step 3. Structure, expressions, titles, images, referents, readings
+
+Recorded from the step 1 notes after a second reading of the places concerned: 22 structure records (the 13 design points of the whole-book section, with the play on כבד, the Ebenezer and Aphek frames, the sign of one day, the outcome of Samuel's last word, and the double account of David's coming to Saul), 60 expressions, 13 titles, 10 images, 44 referents and 18 readings. Each reading keeps apart what the first hearers could understand and what later Scripture discloses. Where the matrix linked a fixed expression, an image or a referent, the record is made here and the link is removed in step 4.
+
+## Step 4. Links
+
+Every link in the matrix was read at both ends: 204 hold (174 within the book, 30 to earlier books), 16 are completed or corrected (mostly the far verse), 68 are removed as observations, expressions, images, referents or structure (one merged into another link), 27 are removed from this end because they belong to the later book (20 stand there or were judged there; 7 are queued), and 2 are removed with the direction undecided. Eight links are added (five found in my reading, three queued by the Judges analyst). Queue entries were written on 2 Samuel, 1 Kings, 1 Chronicles, Jeremiah and Psalms, and on Leviticus, Numbers and Deuteronomy for incoming copies that point the wrong way. See running log 15 for the correction of the basis of direction.
+
+## Step 5. Word-senses
+
+21 words and expressions whose sense a link, expression or concept rests on. The Greek of 1 Reigns (Rahlfs, CCAT lxxmorph, in the library) was consulted as the translation of the same culture nearest in time, and its renderings are recorded with each judgement. Where it differs from the Hebrew (3:13; 10:12; 15:29; 18:10-11 absent) the difference is recorded and not adopted. No other source was consulted; where a sense needs more than the context and the Greek, the record says so (10:12 "citation needed").
+
+## Step 6. Synopses
+
+A new version for each of the 252 passages, the 24 Pass 2 sections and the book, and the one-sentence synopsis of the book in the whole. I kept the Pass 2 sections: my reading found no boundary to move. Two passage synopses received a second version in step 7 (running log 16).
+
+## Step 7. Corrections and matters handed on; the reference of facts
+
+Corrections: 9 records (claims of 28.8a, 15.29a, 13.1a; the kind of 31.1a>L1; far verses; wrong-direction incoming copies; my own two synopses). Handed on: 13 matters.
+
+The reference of facts, row 10 (1 Samuel: 1050 BC to open; basis Scripture), was checked against the text. The latest event narrated is the death of Saul (31:6). The narrator writes after the events (9:9 "formerly in Israel"; 5:5; 6:18; 30:25 "to this day") and after the kings of Judah began (27:6 "Ziklag belongs to the kings of Judah to this day"). No end of the time of writing is fixed by the book. The entry agrees with the text. I do not sign it: the brief limits my writing to the book's folder, and the signature is handed on (1Sam.ho.2).
