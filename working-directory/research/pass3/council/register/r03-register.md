@@ -1043,3 +1043,176 @@ Ordered by the earliest book of my set that hands each matter on, in the order o
 - **What would settle it.** **Citation needed:** the Göttingen Twelve Prophets apparatus, or a transcription of Codex Alexandrinus.
 - **Related.** R03-130 (Mark's πατάξω and the agency of God).
 
+## John
+
+### R03-113. χάριν ἀντὶ χάριτος (John 1:16)
+
+- **Books and records.** John H-01; John.1.16a; John expressions (1:16); John.P3.ws.06.
+- **Positions.** Undecided between "grace in place of grace" (the grace through Jesus Christ succeeding the grace given in the law, 1:17) and "grace upon grace" (accumulation). ἀντί normally means "in place of"; 1:17 (ὅτι ὁ νόμος διὰ Μωϋσέως ἐδόθη, ἡ χάρις καὶ ἡ ἀλήθεια διὰ Ἰησοῦ Χριστοῦ ἐγένετο) sets the two gifts side by side without a word of opposition.
+- **What would settle it.** A ruling of the concept council on grace and the law across John, Paul and Hebrews, with the lexicon entry for ἀντί.
+
+### R03-114. The "gods" of Ps 82:6 cited at John 10:34-36
+
+- **Books and records.** John H-04 (John.10.34a; referents θεοί, 10:34). Outside my set, the same matter from the earlier end: Psalms Ps.P3.H06 (Ps.P3.R07; Ps.P3.WS13; Ps.82.8a>N1; Ps.P3.RD11; it names Deut.ho.2).
+- **Positions.**
+  1. *John:* the text identifies them only as those "to whom the word of God came" (10:35). Outside readings: Heiser (tier 6) reads Ps 82 of the divine council (members of the heavenly host); other readers take them as Israel's judges, or Israel at Sinai. Not read from the library.
+  2. *Psalms:* heavenly beings, the gods to whom the nations were allotted (Deut 32:8-9 in the reading of 4QDeutj and the LXX; Deut 4:19), judged for unjust rule and sentenced to die like man (82:1 בַּעֲדַת־אֵל; 82:6 בְּנֵי עֶלְיוֹן; 82:7 כְּאָדָם תְּמוּתוּן; 82:8; 89:6-8; Rahlfs θεῶν). Jesus' argument in John 10:34-36 is recorded beside this reading and does not settle the referent for the first hearers. Heiser's reading agrees and is recorded as illumination, not authority.
+  3. *Human judges* (or Israel at Sinai): the other reading named by both records.
+- **What would settle it.** The council's study of the divine council and the Deuteronomy 32 worldview across Scripture (Deut 32; Job 1-2; 1 Kgs 22:19; Ps 29; 89; Dan 7; 10), with Ps 82 read in its own context and the text of Deut 32:8 (R03-031). **Citation needed:** Heiser's work (not in the library; John), and an edition of 4QDeutj (R03-031).
+
+### R03-115. The coming of Jesus in John (14:3; 14:18-23; 16:16-22; 21:22-23)
+
+- **Books and records.** John H-06; John.14.1a, John.14.18a, John.16.16a, John.21.20a.
+- **Positions.** The book distinguishes a coming that the disciples see after "a little while" (16:16, fulfilled in 20:19-20), a dwelling of the Father and the Son with the believer (14:23), and a coming "until I come" (21:22) left unexplained. 14:3 (πάλιν ἔρχομαι καὶ παραλήμψομαι ὑμᾶς) is not tied by the text to any one of these. Outside reading (tier 8): Russell, *The Parousia*, places the coming of 21:22 within the life of the disciple; not read from the library.
+- **What would settle it.** The concept study of the coming of the Son across the Gospels, the letters and Revelation. **Citation needed:** Russell, *The Parousia*.
+- **Related.** R03-101.
+
+### R03-116. "The Father is greater than I" (John 14:28)
+
+- **Books and records.** John H-07; John.14.28a.
+- **Positions.** Within the book the Son is sent and the Father sends (5:23, 30; 13:16), and the Son is one with the Father (10:30) and is God (1:1; 20:28). The text does not state in what respect the Father is greater.
+- **What would settle it.** The concept study of the Father and the Son.
+
+### R03-117. The day and hour of the crucifixion (John 18:28; 19:14, 31) against Mark 14:12 and 15:25
+
+- **Books and records.** John H-08; John.18.28a, John.19.13a; the links to Mark (parallel accounts).
+- **Positions.** John places the trial before the Passover meal (18:28) on the day of Preparation of the Passover, "about the sixth hour" (19:14). Mark places the meal before the arrest and the crucifixion at the third hour (14:12; 15:25, 42). Not settled within John, and not harmonised.
+- **What would settle it.** The synthesis of the Gospels, with the Mark and Luke analysts' records.
+
+### R03-118. John 21 and the "we" of 21:24
+
+- **Books and records.** John H-10; John.21.24a; structure (20:30-31; 21:24-25); the 3 John queue (3 John 1:12).
+- **Positions.** 20:30-31 closes the book; chapter 21 opens with μετὰ ταῦτα and closes again (21:24-25). The "we" who attest the disciple's witness are not named. The text does not show whether chapter 21 is by the same hand (19:35; 3 John 12).
+- **What would settle it.** The reference of facts and the authorship notes, with the 1-3 John analysts' records.
+- **Related.** R03-A02 (John H-22, John 21:24 and 3 John 12).
+
+### R03-119. The sequence at John 14:31 and chapters 15-17
+
+- **Books and records.** John H-11; John.14.30a; John.S3.
+- **Positions.** The text does not say where chapters 15-17 are spoken after ἐγείρεσθε, ἄγωμεν ἐντεῦθεν (14:31) and before 18:1. The matrix order is kept; no structural claim is made.
+- **What would settle it.** No ruling is needed within the book; recorded so that the synthesis does not assume a setting.
+
+### R03-120. The subject of "he has blinded their eyes" (John 12:40) and of "he saw his glory" (12:41)
+
+- **Books and records.** John H-12; John.12.37a; John.12.37a>L1; added link John.12.37a>P3-L2 (Isa 6:1-3).
+- **Positions.** In 12:40 the subject of τετύφλωκεν is God, by the sense of Isa 6:10 as John gives it; the text does not name him. In 12:41 αὐτοῦ refers to Jesus by the context (12:37, 42 εἰς αὐτόν). The link to Isa 6:1-3 is recorded on that reading.
+- **What would settle it.** The concept study of the glory of God seen.
+
+### R03-121. ἐκάθισεν (John 19:13): Pilate sat, or he seated Jesus
+
+- **Books and records.** John H-13; John.19.13a; John.P3.ws.25; John.P3.corr.06.
+- **Positions.** Undecided; both are grammatical. Outside reading: Justin and the Gospel of Peter tell of Jesus seated on a judgement seat; not read from the library.
+- **What would settle it.** A lexical ruling, with the early readings read. **Citation needed:** Justin (First Apology) and the Gospel of Peter at the places concerned.
+
+### R03-122. παρέδωκεν τὸ πνεῦμα (John 19:30)
+
+- **Books and records.** John H-17; John.19.28a.
+- **Positions.** Either "he gave up his spirit" (died) or "he handed over the Spirit". The verb is the book's word for handing over (18:30, 35; 19:16); 7:39 ties the giving of the Spirit to the glorification; 20:22 records the giving. The synopsis keeps "gave up his spirit".
+- **What would settle it.** The concept study of the Spirit in John.
+
+### R03-123. The construal of John 8:25 (Τὴν ἀρχὴν ὅ τι καὶ λαλῶ ὑμῖν;)
+
+- **Books and records.** John H-18; John.8.25a.
+- **Positions.** Undecided: "what I have told you from the beginning", or "why do I speak to you at all?". The edition prints it as a question, with a variant sign at ὅ τι.
+- **What would settle it.** A lexical ruling on τὴν ἀρχήν as an adverb.
+
+### R03-124. ἀγαπάω and φιλέω in John 21:15-17
+
+- **Books and records.** John H-19; John.21.15a; John.P3.ws.15.
+- **Positions.** The analyst leans to variation of style: both verbs are used of the Father's love for the Son (3:35; 5:20) and of Jesus' love for Lazarus (11:3, 5, 36); Peter is grieved at the third asking, not at a change of verb. The other reading (a difference of sense between the verbs) is the open alternative.
+- **What would settle it.** The word study of love.
+
+### R03-125. ἐμβριμάομαι (John 11:33, 38)
+
+- **Books and records.** John H-20; John.11.33a, John.11.38a; John.P3.ws.16.
+- **Positions.** Undecided between indignation and deep inward groaning. Elsewhere the verb denotes a stern charge or indignation (Mark 1:43; 14:5; Dan 11:30 LXX, Old Greek).
+- **What would settle it.** The word study, with usage of the period read from the library.
+
+### R03-126. κατέλαβεν (John 1:5)
+
+- **Books and records.** John H-21; John.1.3a; John.P3.ws.02; John.P3.corr.04.
+- **Positions.** Undecided between "overcame" and "grasped" (1:5; 1:10-11; 12:35).
+- **What would settle it.** The word study.
+
+### R03-127. The boundaries of the speeches in John 3:10-21 and 3:27-36
+
+- **Books and records.** John H-23; John.3.16a, John.3.18a, John.3.19a, John.3.31a, John.3.34a.
+- **Positions.** The text does not mark where Jesus' words to Nicodemus end, or where John's words end. The matrix gives the speaker with "or readers"; the synopses report the content without assigning a new speaker.
+- **What would settle it.** No ruling is needed for meaning; the synthesis should not assume either boundary.
+
+## Mark
+
+### R03-128. One occasion or two (Mark 10:41-45 and Luke 22:24-27; Mark 11:15-17 and John 2:13-17)
+
+- **Books and records.** Mark Mark.P3.H-02; Mark.10.41a>L1, Mark.11.15b>L4.
+- **Positions.** Neither text shows whether Luke 22:24-27 tells the same occasion as Mark 10:41-45 (Luke sets the dispute at the supper), or whether John 2:13-17 tells the same clearing of the temple as Mark 11:15-17 (John sets it at the first Passover of the ministry, with other words). Both are kept as cross-references; Mark's own order is not changed.
+- **What would settle it.** A reading of the four Gospels together by the council or the link families.
+- **Related.** R03-A06.
+
+### R03-129. The fuller sense of ἐγώ εἰμι (Mark 6:50; 14:62) and the name of Exod 3:14
+
+- **Books and records.** Mark Mark.P3.H-07 (Mark.P3.sense.09; Mark.6.45b>P3-L1). Outside my set, the same matter from the earlier end: Exodus Exod.P3.H02 (Exod.P3.T01; Exod.P3.WS01; Exod.3.13b), which names the later use of ἐγώ εἰμι (John 8:58 and elsewhere).
+- **Positions.**
+  1. *Mark:* in 6:50 the plain sense is "it is I". The setting is God's walking on the sea and passing by (Job 9:8, 11), and the words are God's self-designation in the Greek of Isa 43:10 and 51:12 and Exod 3:14. Whether Mark means that fuller sense is perceived but not shown by the wording.
+  2. *Exodus:* "I will be" and "I am" are both held for אהיה אשר אהיה: the context (3:12 "I will be with you"; Gen 26:3; 31:3) gives a presence promised; the Greek (ἐγώ εἰμι ὁ ὤν) takes it as being.
+- **What would settle it.** A word study of ἐγώ εἰμι across the Greek Old Testament and the Gospels, and of היה in the first person with God as speaker.
+
+### R03-130. The passive "handed over" and the agency of God (Mark 9:31; 10:33; 14:21, 41)
+
+- **Books and records.** Mark Mark.P3.H-09; Mark.P3.sense.19; Mark.P3.struct.16.
+- **Positions.** The passives of παραδίδωμι leave the agent unnamed; the narrative names human agents (Judas, the chief priests, Pilate). 14:21 ("goes as it is written"), 14:27 ("I will strike the shepherd") and 14:36 (the cup from the Father) show that God's purpose stands behind the handing over; they do not state that God is the agent of the passive. Zech 13:7 Hebrew has the imperative הַךְ; Mark has πατάξω, first person, God speaking.
+- **What would settle it.** A concept study of handing over and of God's purpose in the death of the Son.
+- **Related.** R03-112.
+
+### R03-131. Abiathar at Mark 2:26
+
+- **Books and records.** Mark Mark.P3.H-11 (Mark.2.23a>L0). Outside my set, the same matter: 1 Samuel 1Sam.ho.3 (the Mark links on 1Sam.21.5a; 1Sam.ref.25, ref.26; 1Sam.rd.10).
+- **Positions.** Both analysts record the difference and do not harmonise it. Mark names the high priest Abiathar (ἐπὶ Ἀβιαθὰρ ἀρχιερέως); 1 Sam 21:2 names the priest Ahimelech, and Abiathar is his son (22:20; also 23:6; 30:7). Matthew and Luke do not name the priest. ἐπί with the genitive can mean "in the time of" or "at the passage about" (compare Mark 12:26 ἐπὶ τοῦ βάτου); both analysts record this as a possible reading with its basis.
+- **What would settle it.** A ruling on how the matrix records a conflict between two texts of Scripture on a name, and the council's reading of Mark 2:26.
+
+### R03-132. Herodias' first husband (Mark 6:17) and Josephus
+
+- **Books and records.** Mark Mark.P3.H-12; Mark.6.17b; Josephus (outside source).
+- **Positions.** Mark says Herodias was the wife of Herod's brother Philip. Josephus says she was married to Herod, son of Herod the Great by Mariamne the daughter of Simon, and that her daughter Salome married Philip the tetrarch; he also gives Herod's motive for John's death as fear of sedition, and names Machaerus as the place. The conflict is recorded, not harmonised: a lower tier does not overrule Scripture. Josephus was read in English only (Whiston, *Antiquities* 18.5.1-4, https://www.gutenberg.org/files/2848/2848-h/2848-h.htm); Whiston's "[Philip]" after "Herod" in 18.5.4 is the translator's bracket, not Josephus' word.
+- **What would settle it.** The council's ruling on recording conflicts with historical writers. **Citation needed:** the Greek text of Josephus, *Antiquities* 18.5 (not in the library).
+
+### R03-133. Mary the mother of James and Joses (Mark 15:40, 47; 16:1) and the brothers of Jesus (6:3)
+
+- **Books and records.** Mark Mark.P3.H-13; Mark.15.40a, Mark.15.42b, Mark.16.1b, Mark.6.1b; Matthew; John.
+- **Positions.** 15:40 "Mary the mother of James the younger and Joses", 15:47 "Mary of Joses" and 16:1 "Mary of James" are taken as one woman. 6:3 names Jesus' brothers James and Joses. Whether this Mary is the mother of those brothers is not shown and is left open in the referents; Mark does not say that the women at the cross include Jesus' mother.
+- **What would settle it.** The register of referents across the Gospels (John 19:25).
+
+### R03-134. Psalm 22 at Mark 15:34: the opening cry, or the whole psalm
+
+- **Books and records.** Mark Mark.P3.H-16; Mark.15.33b>L0, Mark.15.21b>L0, Mark.15.29a>L1.
+- **Positions.** Mark quotes the first verse; he also tells the division of garments (22:19) and the wagging heads (22:8) in the psalm's words. The psalm moves from forsakenness to deliverance and the praise of the nations (22:23-32). Whether Mark means the cry alone or the whole psalm to be heard is perceived, not stated.
+- **What would settle it.** A concept study of the righteous sufferer across the Psalms and the Gospels.
+
+### R03-135. The centurion's υἱὸς θεοῦ (Mark 15:39)
+
+- **Books and records.** Mark Mark.P3.H-17; Mark.P3.sense.18.
+- **Positions.** For the book the words confess Jesus as the Son of God, by the σχίζω frame (1:10-11; 15:38-39) and the voice at 1:11, with the anarthrous predicate before the verb. What the speaker himself meant is not stated.
+- **What would settle it.** The concept study of the Son of God.
+
+### R03-136. ἀπέχει (Mark 14:41) and ἐπιβαλών (14:72)
+
+- **Books and records.** Mark Mark.P3.H-18; Mark.P3.sense.01, sense.02.
+- **Positions.** Both senses are undecided (see the word-senses records); the meaning of each scene does not depend on the choice. Abbott-Smith s.vv.; papyrus receipts as reported there.
+- **What would settle it.** The word study. **Citation needed:** the papyri (Moulton-Milligan) consulted from a local copy (see R03-A20).
+
+### R03-137. The young man (νεανίσκος) of Mark 14:51-52 and 16:5
+
+- **Books and records.** Mark Mark.P3.H-19; Mark.14.51a, Mark.16.1b.
+- **Positions.** The same noun is used of the young man who flees naked, leaving his linen cloth, and of the young man in a white robe in the tomb (νεανίσκος only at 14:51 and 16:5; σινδών 14:51-52 and 15:46; στολὴ λευκή 16:5). A relation between them is perceived from the noun and the garments; it is not shown, and no claim is made.
+- **What would settle it.** Nothing within the text; recorded so that the observation is not lost.
+
+### R03-138. Mark 9:1 (Luke 9:27; Matt 16:28) and the transfiguration
+
+- **Books and records.** Mark Mark.P3.H-20 (Mark.9.1b, Mark.9.2b; it names Matthew, Luke and 2 Peter). Outside my set, the same matter: Luke Luke.P3.H-04 (Luke.9.27a, Luke.9.28b). Matthew H-03 asks the same of Matt 16:28 (R03-101).
+- **Positions.**
+  1. *Mark:* Mark places "some standing here will not taste death until they see the kingdom of God having come with power" directly before "after six days" and the transfiguration. Whether the transfiguration is the seeing promised, or a foretaste of a later coming in power (13:26 "with great power and glory"), is not settled by the text.
+  2. *Luke:* Luke joins the saying to the transfiguration "about eight days after these sayings"; the kingdom is also seen as present in Jesus (11:20; 17:21) and as coming (21:31). Not decided.
+  3. *Matthew:* 16:28 is followed by 17:1-9; the book does not say whether it refers to the transfiguration, the resurrection and 28:18, the events of AD 70, or a coming not yet.
+- **What would settle it.** The concept study of the kingdom of God, with its timeline.
+- **Related.** R03-101; R03-A06 (2 Pet 1:16-18 and the transfiguration).
+
