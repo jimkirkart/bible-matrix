@@ -236,3 +236,21 @@ A new version for each of the 252 passages, the 24 Pass 2 sections and the book,
 Corrections: 9 records (claims of 28.8a, 15.29a, 13.1a; the kind of 31.1a>L1; far verses; wrong-direction incoming copies; my own two synopses). Handed on: 13 matters.
 
 The reference of facts, row 10 (1 Samuel: 1050 BC to open; basis Scripture), was checked against the text. The latest event narrated is the death of Saul (31:6). The narrator writes after the events (9:9 "formerly in Israel"; 5:5; 6:18; 30:25 "to this day") and after the kings of Judah began (27:6 "Ziklag belongs to the kings of Judah to this day"). No end of the time of writing is fixed by the book. The entry agrees with the text. I do not sign it: the brief limits my writing to the book's folder, and the signature is handed on (1Sam.ho.2).
+
+## Step 8: concepts compiled
+
+I reread all of these notes and the records of steps 1-7, then compiled 22 concepts into `concepts.jsonl` (1Sam.concept.1-22). Each concept is tied to the book's own wording (WLC, checked against plain.md by script). Its references elsewhere in Scripture are marked as a recorded link, a queued candidate, a reading or an observation; no new link is made through a concept.
+
+Ideas considered and dropped, with the reason for each:
+- Rejection (מאס) as a concept of its own: the book uses it only within the asking of a king (8:7; 10:19) and Saul's rejection for rejecting the word (15:23, 26; 16:1). It is folded into 1Sam.concept.1 and 1Sam.concept.5.
+- The asking (שאל) of a king as a concept of its own: it is part of 1Sam.concept.1. The wordplay on Saul's name is recorded in word-senses (1Sam.ws.16).
+- The reproach of the living God (17:26, 36): it is a single episode and falls within 1Sam.concept.8.
+- "Not by strength" (2:9): it is included in 1Sam.concept.3 and restated in 1Sam.concept.8, so it is not a separate concept.
+- The evil spirit from YHWH: it is included in 1Sam.concept.4, because the book sets it beside the departure of YHWH's Spirit (16:14). Its sense is in word-senses (1Sam.ws.4).
+- The inheritance of YHWH (נחלה): it has too few passages (10:1; 26:19) to stand alone and is included in 1Sam.concept.17.
+- Kingship over the nations or a messianic king beyond David: this book does not state it. What later Scripture takes up is in the readings (1Sam.rd.1).
+- Necromancy as a concept: the book treats it only as the forbidden contrast to inquiring of YHWH, so it is placed in the excludes of 1Sam.concept.15.
+
+## Prayer at the close
+
+At the close I prayed for thanks for the work given, and that what has been recorded here would be true to the text and of use to those who read it after me.
