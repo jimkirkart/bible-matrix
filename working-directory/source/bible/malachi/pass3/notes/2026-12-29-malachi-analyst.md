@@ -176,3 +176,13 @@ Notes made while recording:
 - Num 25:11 «וְלֹא־כִלִּיתִי אֶת־בְּנֵי־יִשְׂרָאֵל» and Mal 3:6 «וְאַתֶּם בְּנֵי־יַעֲקֹב לֹא כְלִיתֶם»: observation.
 - Deut 4:10 joins Horeb, fear and the teaching of children: matter of Mal 3:22-24 (recorded in Mal.rd.16, not as a separate link).
 - Isa 62:4 (the land no longer called «שְׁמָמָה» but «חֶפְצִי־בָהּ», «כִּי־חָפֵץ יְהוָה בָּךְ») and Mal 3:12 «אֶרֶץ חֵפֶץ» with 1:3 «שְׁמָמָה»: to be weighed at step 4.
+
+## Step 4. Links
+
+Recorded in `links.jsonl` (52 records): one list of 7 links that hold; 26 completed; 1 removed; 24 added. Every far end was read in its context in the compact text of its book, and the wording at both ends was checked against the edition by script (wording only).
+
+Far passages read, with the notes kept for each link that reaches them: Gen 25:19-26; Exod 19:3-6; 20:12; 23:20-23; 32:7-8, 25-29; Lev 19:11-13; 22:17-25; Num 6:22-27; 25:6-13; Deut 4:9-14; 7:1-8; 9:12; 10:17; 15:19-21; 24:1-4, 14-17; 27:19; 28:12, 20; 32:5-6; 33:8-11; Josh 1:6-7; 1 Kgs 18:36-37; 2 Kgs 2:11; Ps 113:1-4; Prov 2:16-17; 5:15-18; Isa 30:18; 40:3; 43:22-24; 62:1-4; Jer 33:19-22; Ezek 35:1-9; Joel 2:11; 3:3-5; 4:19; Obad 1-4, 17-18; Zech 1:2-6; 7:8-14; 9:1; 12:1; 13:7-9. New Testament ends of incoming links: Rom 9:10-13; Matt 11:10, 14; 17:10-13; Mark 1:2-3; 9:11-13; Luke 1:17, 76; 7:27; John 1:19-21.
+
+Judgements not made links (observations): Deut 7:8 (love; shared אהב only); Isa 5:20 (evil called good); Ps 47:3 (great king; Psalms overlaps); Exod 17:14 and 32:32 (book of remembrance); Zech 14:11 (חֵרֶם only); Num 25:11 / Mal 3:6 (כלה); Hag 2:11 (Torah from the priests) and Hag 1:13 (the title messenger of YHWH); Ezra 9-10, Neh 10, 13 (same practices, overlapping books); Job 21:15 and Ps 73:13 (futility of serving God); Nah 1:6 (who can stand); Isa 1:25 (refining); Prov 22:23 (קבע only); Gen 25:23 (the oracle, joined to Malachi only in Rom 9:12-13); 2 Kgs 2:11; Jer 46:21 (expression only). Each is a matter of shared word, shared matter or shared expression without wording that demonstrates that Malachi takes the text up.
+
+Nothing queued on another book at this step. I prepared an entry asking the Joel analyst to remove the reversed copy of Mal.L.a3 (Joel.4.18b → Mal 1:3); on pulling I found that the Joel analyst had already removed it at the Joel end (joel/pass3/running-log.md, entry 2), so I withdrew my entry before pushing it.
