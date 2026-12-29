@@ -428,3 +428,30 @@ Every sentence is meant to put its subject first. I checked the drafts for sente
 Nine corrections (Ps.P3.C01-C09) are recorded in corrections.jsonl. They correct speaker, addressee and claim fields of the Pass 2 records at 2.7a, 72.1a, 82.1a, 89.20a, 90.1a, 95.7c, 110.1a, 110.4a and 127.1a. Each one gives the original wording on which it rests.
 
 Twenty-eight matters (Ps.P3.H01-H28) are handed on in handed-on.jsonl. The order-of-writing facts for Psalms were used as given and not signed (H02). The brief confines my writing to this folder, and the coordinator reports that a correction on signing is coming. The Deuteronomy handed-on file has no record on 32.43, so H27 names the Deuteronomy pass3 folder in general.
+
+## Step 8: concepts for the council
+
+I reread the notes from step 1 onward and compiled 26 concepts in concepts.jsonl (Ps.P3.CON01-CON26). Each record gives the name in the text's own terms, what it includes and excludes, the passages with the wording and the basis (names / describes / shows), how the author takes it up, its connections to the other concepts, the other Scripture with the wording at the far end, and what it contains or belongs to. Containment: CON01 (YHWH reigns) contains CON15 (YHWH above the gods). CON03 (the anointed son) contains CON04 (the covenant with David) and CON05 (the priest after Melchizedek).
+
+Ideas from my notes that I no longer judge to be concepts of their own:
+
+- «Arise, YHWH» (3.8; 7.7; 9.20; 10.12): a fixed form of address in the laments, not an idea. It is left to the expressions.
+- «Where is your God?» (42.4, 11; 79.10; 115.2): a taunt, recorded within CON25 (the righteous sufferer). It does not stand alone.
+- Who may dwell on YHWH's mountain (15; 24.3-6): included in CON06 (Zion) and CON08 (the two ways), which between them hold it. It is not separate.
+- Inheriting the land (37): included in CON08, where it is the end of the righteous way.
+- YHWH's march from Sinai to Zion (68.8-9, 18): stated in one psalm, and the taking up of Judg 5.4-5 is already recorded as a link. I find no further development in the book that would make it a concept.
+- YHWH's victory over the sea (74.13-17; 89.10-11; 93.3-4): included in CON01 as the ground of the throne. It is not separate.
+- The man who fears YHWH (112; 128): included in CON08.
+- The righteous king (72; 101): included in CON03.
+- Rescue from distress for all who cry (107): included in CON02, whose refrain the psalm carries.
+- Blessing of Israel for the nations (67): included in CON14.
+- The word of YHWH refined (12.7; 18.31): two verses, a predicate of the torah and the promise, included in CON07.
+- Theophany in the storm (18.8-16; 29): an image and a form, recorded in images and links, not a concept of the book.
+- Ps 58.2 read as addressed to the gods (by emending אֵלֶם to אֵלִם): left out of CON15, because the MT does not give it, and a concept is not to be built on an emendation.
+- Reward according to righteousness (18.21-25): the protest of loyalty, included in the excludes of CON11 and in CON08. It is not separate.
+
+The concepts_named fields of the synopses are left empty. The council assigns concepts to passages, and the passages of each concept are listed in concepts.jsonl itself.
+
+## Closing prayer
+
+At the close I prayed that God's name be hallowed in this work, that any error in it be found and corrected and nothing in His word be altered, and I gave thanks for His word in the Psalms, in the name of Jesus.
