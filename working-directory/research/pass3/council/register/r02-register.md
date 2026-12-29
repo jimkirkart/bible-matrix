@@ -579,3 +579,164 @@ The register of the matters handed on to the concept council by the analysts of 
 - **Positions.** Read as past: YHWH heard, drew near, pleaded the cause and redeemed. The precative reading ("hear", "draw near") is recorded (Lam.P3.H13).
 - **Support.** 3:55 «קָרָאתִי»; 3:56 «שָׁמָעְתָּ»; 3:57 «קָרַבְתָּ ... אָמַרְתָּ»; 3:58 «רַבְתָּ ... גָּאַלְתָּ»; 3:59 «שָׁפְטָה» (imperative).
 - **What would settle it.** A study of the precative perfect in Hebrew poetry (citation needed).
+
+## 1 Kings
+
+### R02-064. When Jonah was written, and the direction of its links with 1 and 2 Kings (Jonah 4:8 and 1 Kings 19:4)
+
+- **Books and records.** 1 Kings 1Kgs.P3.H-01 (links 19.4a>Jonah 4.8; inbound links from Jonah, Micah and Isaiah); Jonah Jonah.P3.H-01. Rule: R02-002, R02-005.
+- **The matter.** Jonah 4:8 repeats Elijah's wish («טוֹב מוֹתִי מֵחַיָּי»; 1 Kgs 19:4 «טוֹב אָנֹכִי מֵאֲבֹתָי»). The reference of facts gives Jonah 793-753 BC on the basis "Scripture", earlier than 1 Kings (561-538 BC), and its own note says that 2 Kgs 14:25 dates the prophet, not the writing of the book. The events of 1 Kings come first.
+- **Positions.**
+  1. Follow the order of writing, not of events: a link from 1 Kings to an earlier-written book (Jonah, Micah, Isaiah) may stand though the events of 1 Kings come first; inbound links from those books to 1 Kings (Jonah 4:8 to 1 Kgs 19:4; Mic 1:2 to 1 Kgs 22:28; Isa 6:1 to 1 Kgs 22:19) run against the order of writing and were not queued (1Kgs.P3.H-01).
+  2. Follow the reference: Jonah is earlier than 1 Kings, 2 Kings and Joel, and the links run from those books to Jonah; but the book is a third-person narrative with no superscription, so whether its entry should stand as "Scripture" is a question (Jonah.P3.H-01).
+- **Support.** The reference of facts, "Books where the testimony is unclear": "Jonah. 2 Kings 14:25 dates the prophet Jonah, not the writing of the book."
+- **What would settle it.** A council ruling on whether a narrative book that names no writer is dated by the time of the prophet it narrates, and so whether the reference's entry for Jonah should stand as "Scripture" or be marked otherwise (Jonah.P3.H-01); a ruling on whether a link runs by the order of writing in every case (1Kgs.P3.H-01).
+
+### R02-065. The condition in the promise to David
+
+- **Books and records.** 1 Kings 1Kgs.P3.H-03 (links 2.1b, 8.25a, 9.4a); 1 Chronicles 1Chr.handon.2 (17:13-14; 22:13; 28:7, 9; links 1Chr.17.10a; concepts; reading 1Chr.read.1). Related: R02-092 (the omission of 2 Sam 7:14b).
+- **The matter.** 1 Kgs 2:4, 8:25 and 9:4-5 state the promise with "if", on the throne "of Israel"; 2 Sam 7:14-16 states the lasting kindness without condition; 1 Chr 17:13-14 has no condition and omits 2 Sam 7:14b, while 1 Chr 28:7 adds "if he is strong to do my commandments".
+- **Positions.**
+  1. Both statements are recorded and not harmonised; the book itself shows both, for the ten tribes are torn away and a lamp remains in Jerusalem for David's sake (11:36; 15:4) (1Kgs.P3.H-03).
+  2. The text of Chronicles sets both side by side and does not reconcile them (1Chr.handon.2).
+- **Support.** 1 Kgs 2:4 «אִם־יִשְׁמְרוּ בָנֶיךָ אֶת־דַּרְכָּם»; Ps 132:12 «אִם־יִשְׁמְרוּ בָנֶיךָ בְּרִיתִי»; Ps 89:31-38 joins chastening to an oath that does not fail; 2 Chr 6:16; 7:17-22.
+- **What would settle it.** The concept council, comparing 2 Sam 7, 1 Kgs 2:4, 8:25, 9:4-5, 1 Chr 17, 22, 28, 2 Chr 6-7, Ps 89 and Ps 132 together.
+
+### R02-066. "Hear, all peoples" (1 Kings 22:28; 2 Chronicles 18:27) and Micah 1:2
+
+- **Books and records.** 1 Kings 1Kgs.P3.H-07 (links 22.24a); 2 Chronicles 2Chr.P3.handed.11 (links 2Chr.18.23a>L0, removed); Micah H-Mic-05. Rule: R02-009.
+- **The matter.** «שִׁמְעוּ עַמִּים כֻּלָּם» stands word for word in 1 Kgs 22:28 (and 2 Chr 18:27), spoken by Micaiah son of Imlah, and in Mic 1:2, the opening of Micah of Moresheth. The Greek of 3 Kingdoms 22:28 lacks the clause.
+- **Positions.**
+  1. Keep the Masoretic text, which is the edition; leave open whether the clause belongs to the book or was added from Micah, which is earlier in writing (1Kgs.P3.H-07).
+  2. A question for Kings: whether the Kings narrator gives Micaiah the opening words of Micah (2Chr.P3.handed.11).
+  3. The words are the same and 1 Kings is later in writing, so a link points from 1 Kings to Micah, as the 1 Kings analyst made it; whether the clause was added to Kings from Micah is a matter of the text of Kings (H-Mic-05).
+- **Support.** Rahlfs, CCAT 14.1Kings.mlxx, which ends the verse at «οὐκ ἐλάλησεν κύριος ἐν ἐμοί».
+- **What would settle it.** A text-critical ruling on 1 Kgs 22:28, and a council ruling on whether a clause missing from the Greek may carry a link (1Kgs.P3.H-07; R02-009).
+
+### R02-067. The count of the tribes (1 Kings 11:31-36; 12:20-21)
+
+- **Books and records.** 1 Kings 1Kgs.P3.H-05 (links 12.18a/12.21a; structure; 2 Chr 11:1, 12).
+- **The matter.** Twelve pieces; ten given to Jeroboam and "one tribe" left (11:31-32, 36); "none followed the house of David but the tribe of Judah alone" (12:20); Rehoboam musters "all the house of Judah and the tribe of Benjamin" (12:21).
+- **Positions.** The counts are given as they stand: ten and one make eleven of twelve, and Benjamin appears beside Judah only at 12:21. "One tribe" may name the tribe kept for David's sake, beside Judah, but the text does not say so (1Kgs.P3.H-05).
+- **Support.** 11:32; 12:20 «זוּלָתִי שֵׁבֶט־יְהוּדָה לְבַדּוֹ»; 12:21 «וְאֶת־שֵׁבֶט בִּנְיָמִן».
+- **What would settle it.** The concept council on "the tribe for David's sake", with the Chronicles analysts.
+
+### R02-068. The agent of judgement who is himself judged: Baasha (1 Kings 16:7) and Jehu (2 Kings 10:30; Hosea 1:4)
+
+- **Books and records.** 1 Kings 1Kgs.P3.H-06 (links 16.5a); 2 Kings H-04 (matrix inbound from Hos.1.4a to 2Kgs.10.1a; 2Kgs.10.28a); Hosea H-Hos-02.
+- **The matter.** Baasha is judged both for being like the house of Jeroboam and "because he struck it", though his striking fulfilled YHWH's word (15:29; 16:7). 2 Kgs 10:30 has YHWH say that Jehu did well in doing to Ahab's house all that was in his heart; Hos 1:4 has YHWH visit the blood of Jezreel on the house of Jehu.
+- **Positions.**
+  1. The text holds both: YHWH's word comes to pass by Baasha, and Baasha answers for the blood; neither is softened (1Kgs.P3.H-06).
+  2. Recorded, not harmonised; 2 Kings itself also says Jehu did not keep YHWH's law with all his heart (10:31) (2 Kings H-04; H-Hos-02).
+  3. The agent of judgement who goes beyond his commission, or acts for himself, is himself judged (H-Hos-02, comparing 1 Kgs 16:7).
+- **Support.** 1 Kgs 15:29 «כִּדְבַר יְהוָה»; 16:7 «וְעַל אֲשֶׁר־הִכָּה אֹתוֹ»; 2 Kgs 10:30-31; Hos 1:4 «וּפָקַדְתִּי אֶת־דְּמֵי יִזְרְעֶאל עַל־בֵּית יֵהוּא».
+- **What would settle it.** The concept council, comparing Isa 10:5-15, Hos 1:4, 1 Kgs 16:7 and 2 Kgs 10:30-31; the Hosea analyst's reading of Hos 1:4 (2 Kings H-04).
+
+### R02-069. The place of the dogs (1 Kings 21:19; 22:38; 2 Kings 9:25-26)
+
+- **Books and records.** 1 Kings 1Kgs.P3.H-08 (links 22.37a; queue 2Kgs.9.30b).
+- **The matter.** 21:19 says "in the place where the dogs licked the blood of Naboth" (Jezreel); 22:38 has the dogs lick Ahab's blood at the pool of Samaria "according to the word of YHWH"; 21:29 defers the evil to his son's days; 2 Kgs 9:25-26 casts Joram's body on Naboth's plot.
+- **Positions.** Not decided whether 22:38 fulfils 21:19 in part, in a looser sense of "place", or whether the full word falls on Joram in Jezreel; the narrator calls 22:38 a fulfilment (1Kgs.P3.H-08).
+- **Support.** 21:19 «בִּמְקוֹם אֲשֶׁר לָקְקוּ הַכְּלָבִים»; 22:38 «עַל בְּרֵכַת שֹׁמְרוֹן»; 21:29 «בִּימֵי בְנוֹ אָבִיא הָרָעָה עַל־בֵּיתוֹ».
+- **What would settle it.** The 2 Kings analyst on 2 Kgs 9:25-26, and the council on the fulfilment of prophetic words.
+
+### R02-070. "You have turned their heart back" (1 Kings 18:37)
+
+- **Books and records.** 1 Kings 1Kgs.P3.H-09 (word-senses 1Kgs.P3.ws.20; concept "the heart turned").
+- **Positions.** Left open. אֲחֹרַנִּית elsewhere means "backward" (Gen 9:23; 1 Sam 4:18; 2 Kgs 20:10), which favours YHWH's hand in their straying; the context of the prayer, that the people may know, favours "back" to YHWH. The Greek «ἔστρεψας τὴν καρδίαν τοῦ λαοῦ τούτου ὀπίσω» is as open as the Hebrew (1Kgs.P3.H-09).
+- **Support.** 18:37 «וְאַתָּה הֲסִבֹּתָ אֶת־לִבָּם אֲחֹרַנִּית»; Rahlfs, CCAT 14.1Kings.mlxx.
+- **What would settle it.** The word study of אֲחֹרַנִּית and of סבב in the hiphil with לֵב.
+
+### R02-071. The length of the drought: "in the third year" (1 Kings 18:1) and "three years and six months" (Luke 4:25; James 5:17)
+
+- **Books and records.** 1 Kings 1Kgs.P3.H-10 (readings); James H-Jas-06 (links Jas.P3.link.h6, Jas.5.13b>L1; readings Jas.P3.reading.14); Luke Luke.P3.H-19 (Luke.4.25a).
+- **Positions.**
+  1. Recorded, not harmonised: 18:1 counts the third year from a point the text does not fix (after the stay at the brook, or from the oath of 17:1); Luke and James give the whole length; the text does not say they conflict (1Kgs.P3.H-10; Luke.P3.H-19).
+  2. The shared number of James and Luke is a fact about the tradition of the event, not a sign that one text takes up the other (H-Jas-06).
+- **Support.** 1 Kgs 17:1 "these years"; 18:1 «בַּשָּׁנָה הַשְּׁלִישִׁית» (Rahlfs «ἐν τῷ ἐνιαυτῷ τῷ τρίτῳ»); Luke 4:25 «ἐπὶ ἔτη τρία καὶ μῆνας ἕξ»; Jas 5:17 «ἐνιαυτοὺς τρεῖς καὶ μῆνας ἕξ».
+- **What would settle it.** A reading of the Kings narrative for when the third year is counted from; any first-century witness to the span (citation needed: none found in the library) (H-Jas-06; Luke.P3.H-19); the Luke and James analysts and the council (1Kgs.P3.H-10).
+
+### R02-072. Abiathar listed as priest (1 Kings 4:4) after his removal (2:27)
+
+- **Books and records.** 1 Kings 1Kgs.P3.H-11 (structure 4.1a; 2 Sam 8:17; 20:25).
+- **Positions.** The list may record the officials of the whole reign, or be an older list; the text does not say (1Kgs.P3.H-11).
+- **Support.** 2:27 «וַיְגָרֶשׁ שְׁלֹמֹה אֶת־אֶבְיָתָר»; 4:4 «וְצָדוֹק וְאֶבְיָתָר כֹּהֲנִים».
+- **What would settle it.** A study of the official lists (2 Sam 8:16-18; 20:23-26; 1 Kgs 4:1-6).
+
+### R02-073. The levy "from all Israel" (1 Kings 5:27) and "of the sons of Israel Solomon made no slave" (9:22)
+
+- **Books and records.** 1 Kings 1Kgs.P3.H-12 (expressions; structure; 2 Chr 8:9; concept "the yoke", 12:4).
+- **Positions.** The text distinguishes מַס (levy, 5:27) from מַס־עֹבֵד (slave levy, 9:21) and עֶבֶד; but 12:4, 18 show that Israel felt the levy as a hard yoke, and the man over the מַס is the one they stone. Recorded, not resolved (1Kgs.P3.H-12).
+- **Support.** 5:27 «וַיַּעַל הַמֶּלֶךְ שְׁלֹמֹה מַס מִכָּל־יִשְׂרָאֵל»; 9:21 «לְמַס־עֹבֵד»; 9:22 «וּמִבְּנֵי יִשְׂרָאֵל לֹא־נָתַן שְׁלֹמֹה עָבֶד»; 11:28 «לְכָל־סֵבֶל בֵּית יוֹסֵף».
+- **What would settle it.** The word study of מַס and סֵבֶל.
+
+### R02-074. Maacah, mother of Abijam and of Asa (1 Kings 15:2, 10) and Micaiah (2 Chronicles 13:2)
+
+- **Books and records.** 1 Kings 1Kgs.P3.H-13 (referents; 2 Chr 11:20-22; 13:2; 15:16).
+- **Positions.** Recorded. 15:13 shows Maacah as queen mother (גְּבִירָה) in Asa's reign, which may explain the name in 15:10 as grandmother; the text does not say (1Kgs.P3.H-13).
+- **Support.** 15:2 and 15:10 «וְשֵׁם אִמּוֹ מַעֲכָה בַּת־אֲבִישָׁלוֹם»; 2 Chr 13:2 «וְשֵׁם אִמּוֹ מִיכָיָהוּ בַת־אוּרִיאֵל».
+- **What would settle it.** The 2 Chronicles analyst.
+
+### R02-075. The war of Rehoboam and Jeroboam repeated in Abijam's notice (1 Kings 15:6)
+
+- **Books and records.** 1 Kings 1Kgs.P3.H-14 (structure, the refrain of war).
+- **Positions.** Recorded as it stands; it may mark that the war of the fathers continued through Abijam's days; the text does not explain it (1Kgs.P3.H-14).
+- **Support.** 14:30 «כָּל־הַיָּמִים»; 15:6 «וּמִלְחָמָה הָיְתָה בֵין־רְחַבְעָם וּבֵין יָרָבְעָם», «כָּל־יְמֵי חַיָּיו»; 15:7 names Abijam and Jeroboam.
+- **What would settle it.** A text-critical ruling (citation needed: a critical apparatus of 1 Kgs 15:6, not in the library).
+
+### R02-076. The commission to anoint Hazael, Jehu and Elisha (1 Kings 19:15-17)
+
+- **Books and records.** 1 Kings 1Kgs.P3.H-15 (links 19.19a; 2 Kgs 8:7-15; 9:1-10).
+- **Positions.** The commission is fulfilled through Elijah's successor; 1 Kings leaves the anointings undone; Elijah calls Elisha by casting his mantle (19:19), and Hazael and Jehu are taken up by Elisha and his disciple (1Kgs.P3.H-15).
+- **Support.** 19:16 «וְאֶת־אֱלִישָׁע בֶּן־שָׁפָט מֵאָבֵל מְחוֹלָה תִּמְשַׁח לְנָבִיא תַּחְתֶּיךָ»; 19:19 «וַיַּשְׁלֵךְ אַדַּרְתּוֹ אֵלָיו».
+- **What would settle it.** The 2 Kings analyst on whether 2 Kgs 8-9 marks the fulfilment of 19:15-17.
+
+### R02-077. Nothing in the ark but the two tablets (1 Kings 8:9), and Hebrews 9:4
+
+- **Books and records.** 1 Kings 1Kgs.P3.H-16 (links 8.9a; Exod 16:33-34; Num 17:25; Hebrews). Related, the same verse of Hebrews: R02-247.
+- **Positions.** Recorded, not harmonised. 8:9 describes the ark at Solomon's dedication; Exod 16:34 and Num 17:25 place the jar and the rod "before the testimony"; Heb 9:4 describes the furnishing of the first tabernacle (1Kgs.P3.H-16).
+- **Support.** 8:9 «אֵין בָּאָרוֹן רַק שְׁנֵי לֻחוֹת הָאֲבָנִים»; Heb 9:4 «ἐν ᾗ στάμνος χρυσῆ ἔχουσα τὸ μάννα».
+- **What would settle it.** The Hebrews analyst and the council.
+
+### R02-078. "To this day" in 1 Kings and the date of its writing
+
+- **Books and records.** 1 Kings 1Kgs.P3.H-19 (reference of facts; the authorship record; 2 Kgs 25).
+- **The matter.** The notes "to this day" (8:8; 9:13, 21; 10:12; 12:19) speak of things standing while the book, dated 561-538 BC, was written after the destruction of the house (586 BC): the poles of the ark "are there to this day" (8:8).
+- **Positions.** The note shows that the author took up an earlier written source and kept its words, as the book says of its sources (11:41; 14:19, 29). This does not set aside the date of the book; it bears on how the reference describes the book's writing (1Kgs.P3.H-19).
+- **Support.** 8:8 «וַיִּהְיוּ שָׁם עַד הַיּוֹם הַזֶּה»; 11:41 «סֵפֶר דִּבְרֵי שְׁלֹמֹה»; 14:19 «סֵפֶר דִּבְרֵי הַיָּמִים לְמַלְכֵי יִשְׂרָאֵל».
+- **What would settle it.** The authorship record and whoever keeps the reference of facts (under the amended rule, an analyst who verifies the entry may correct its description).
+
+### R02-079. Solomon's stalls of horses: 40,000 (1 Kings 5:6) and 4,000 (2 Chronicles 9:25)
+
+- **Books and records.** 1 Kings 1Kgs.P3.H-20 (referents, readings 5.6a). Related: R02-088 (numbers of the parallel accounts).
+- **Positions.** Recorded as the edition gives them; neither is corrected (1Kgs.P3.H-20).
+- **Support.** 1 Kgs 5:6 «אַרְבָּעִים אֶלֶף אֻרְוֺת סוּסִים»; 2 Chr 9:25 «אַרְבַּעַת אֲלָפִים אֻרְיוֹת סוּסִים»; 1 Kgs 10:26 has 1,400 chariots and 12,000 horsemen, and 2 Chr 9:25 has 12,000 horsemen.
+- **What would settle it.** A text-critical ruling and the 2 Chronicles analyst.
+
+### R02-080. Jeroboam in the assembly at Shechem (1 Kings 12:2-3) and called to the assembly (12:20)
+
+- **Books and records.** 1 Kings 1Kgs.P3.H-21 (structure 12.1a, 12.18a). Rule: R02-009.
+- **Positions.** Recorded within the account, not harmonised. In Rahlfs 12:2 is absent and 12:3 reads "the people spoke to King Rehoboam", with no Jeroboam; the Greek tells of Jeroboam's return in its added section 12:24a-z, which the analyst did not read in full. The Greek sits more easily with 12:20 than the Hebrew of 12:2-3 does (1Kgs.P3.H-21).
+- **Support.** 12:3 «ויבאו (ketiv) יָרָבְעָם וְכָל־קְהַל יִשְׂרָאֵל»; 12:20 «כִּי־שָׁב יָרָבְעָם»; Rahlfs, CCAT 14.1Kings.mlxx.
+- **What would settle it.** A text-critical ruling; a full reading of 3 Kingdoms 12:24a-z from the library copy.
+
+### R02-081. "This day; and what? even now" (1 Kings 14:14)
+
+- **Books and records.** 1 Kings 1Kgs.P3.H-22 (word-senses).
+- **Positions.** Read as Ahijah pressing the time: the king YHWH raises is near, already at hand; the sense is uncertain (1Kgs.P3.H-22).
+- **Support.** «זֶה הַיּוֹם וּמֶה גַּם־עָתָּה» stands at the end of the sentence with no verb.
+- **What would settle it.** A study of the syntax (citation needed: a grammar or commentary, not in the library).
+
+### R02-082. YHWH sends a lying spirit into the mouth of Ahab's prophets (1 Kings 22:19-23)
+
+- **Books and records.** 1 Kings 1Kgs.P3.H-23 (referents, the spirit; readings 22.19a; concept "the true and the false prophet"). Related: R02-049 (Ezek 14:9, held as an observation at Ezekiel).
+- **Positions.** The text says it plainly and it is not softened: YHWH decrees Ahab's fall, and Micaiah discloses the decree to Ahab, so that the king hears the truth and goes up anyway. Which spirit (הָרוּחַ, with the article) stands before YHWH is left open (1Kgs.P3.H-23).
+- **Support.** 22:22 «וְהָיִיתִי רוּחַ שֶׁקֶר בְּפִי כָּל־נְבִיאָיו»; 22:23 «וַיהוָה דִּבֶּר עָלֶיךָ רָעָה».
+- **What would settle it.** The concept council, with Ezek 14:9, Job 1-2 and 2 Thess 2:11. See also R02-086 (the adversary of 1 Chr 21:1).
+
+### R02-083. "And he saw" or "and he feared" (1 Kings 19:3)
+
+- **Books and records.** 1 Kings 1Kgs.P3.H-24 (word-senses 1Kgs.P3.ws.21).
+- **Positions.** The Masoretic vowels read «וַיַּרְא», "he saw"; the Greek of 3 Kingdoms 19:3 reads «ἐφοβήθη», "he feared", as וַיִּרָא; the consonants allow both. The edition's reading is kept and the other recorded (1Kgs.P3.H-24).
+- **Support.** 19:3 «וַיַּרְא וַיָּקָם וַיֵּלֶךְ אֶל־נַפְשׁוֹ»; Rahlfs, CCAT 14.1Kings.mlxx.
+- **What would settle it.** The word study and a text-critical ruling.
