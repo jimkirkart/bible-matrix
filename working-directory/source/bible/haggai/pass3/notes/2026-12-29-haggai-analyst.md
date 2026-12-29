@@ -129,3 +129,9 @@ Far ends read in their own context, from the compact texts: Deut 28:15-40; Deut 
 Direction. Haggai is 520 BC by the reference of facts, Scripture basis. I verified it against the text (1:1, 1:15, 2:10: second year of Darius). Where the reference leaves the order to the analyst (Psalms, Jeremiah, 1 Chronicles, Zechariah), I judged it from the texts, and each judgement is in the link's direction field. I did not sign the reference of facts (Hag.ho.1).
 
 Queued on later books: Zechariah (3), 1 Chronicles (1), Matthew (2).
+
+Correction to the step 4 note above (appended, not overwritten): the seven removed links are five for direction (Hag.1.12b>L0 and Hag.2.1b>L1 to Ezra; Hag.2.1b>L2 to 1 Chronicles; Hag.2.1b>L4 and Hag.2.15b>L2 to Zechariah) and two turned into observations (Hag.1.3a>L2, 2 Sam 7:2; Hag.2.20b>L4, Jer 51:20-21).
+
+## Step 5. Senses
+
+`word-senses.jsonl`: 20 records, 3 of them undecided (כָּבוֹד in 2:3, 7, 9; יֻסַּד in 2:18; וָמָעְלָה). Writings of the same period consulted: Sir 49:11 and 17:22 (for חוֹתָם / σφραγίς) and 1 Esd 6:1-2 and 7:3 (for the setting), all from the Greek in the CCAT Rahlfs files of the library. The project holds only the Greek of Sirach, and I weigh it accordingly. No word in Haggai needed a writing outside the library.
