@@ -1193,3 +1193,57 @@ Ecclesiastes records gathered into earlier entries: H-Eccl-01 (r01-016), H-Eccl-
 - **Books and records.** Ecclesiastes: H-Eccl-13; Eccl.7.23a, Eccl.8.16a, Eccl.12.13a. Job 28:12-28.
 - **Positions.** Observation (the analyst): both books say that man cannot find wisdom («וְהַחָכְמָה מֵאַיִן תִּמָּצֵא», Job 28:12; «עָמֹק עָמֹק מִי יִמְצָאֶנּוּ», Eccl 7:24) and both end in the fear of God (Job 28:28 «הֵן יִרְאַת אֲדֹנָי הִיא חָכְמָה»; Eccl 12:13). The wording differs; the shared design is not shown to be a taking up (link.r15 removed).
 - **What would settle it.** The concept council (the fear of God; wisdom that man cannot find).
+
+---
+
+## Song of Songs
+
+Song of Songs record gathered into an earlier entry: H-Song-01 (r01-016).
+
+### r01-173. Whether Song 7:11 «וְעָלַי תְּשׁוּקָתוֹ» intends Gen 3:16
+
+- **Books and records.** Song of Songs: H-Song-03; Song.7.11a>L2; Song.P3.reading.3; Song.P3.sense.1; genesis/pass3 Gen.P3.WS.008.
+- **Positions.** A link of low certainty (the analyst): the wording shows the rare word, the same construction and the same relation of persons, with the direction of desire reversed and no rule; the noun occurs only at Gen 3:16, 4:7 and Song 7:11. The wording does not show the author's purpose, and whether «תְּשׁוּקָה» was a common word cannot be judged from three occurrences.
+- **What would settle it.** The word study of «תְּשׁוּקָה» with the non-biblical Hebrew evidence; the council's judgement on the concept of desire between man and woman. **Citation needed:** later Hebrew usage of the noun (not in the library).
+
+### r01-174. The direction of the relations between the Song and Proverbs, and between Proverbs and the undated Psalms 104 and 111
+
+- **Books and records.** Song of Songs: H-Song-02 (Song.4.8a>L1, Song 4:11 / Prov 5:3; Song.4.12a>L0, Song 4:12-15 / Prov 5:15-19; Song.8.5b>L1, Song 8:6-7 / Prov 6:30-35; Prov.P3.links.parallels). Proverbs: H-Prov-04 (Prov.P3.links.parallels; Prov.1.7a>L0, Prov.9.10a>L1 with Ps 111:10; Prov.8.22b>L6 with Ps 104:9; Prov.7.6b>L0 with Song 4:14). Related: r01-175 (whether Prov 7:17 and Song 4:14 is a link at all); r01-054 (the undated psalms).
+- **Positions.** Both analysts hold the relations without direction. Both books stand under Solomon's name (Prov 1:1; Song 1:1), the reference lets them overlap, and neither names or quotes the other. In the Song the honeyed lips and the spring belong to the bride; in Proverbs the honeyed lips belong to the strange woman and the spring to the wife; the wealth of a house and jealousy stand in both, applied to opposite cases. The Song analyst notes that Proverbs reads as if it sorts the Song's images into the true and the counterfeit, and the Song as if it fills out the wife of Prov 5:18-19, and that neither impression is evidence. Ps 104 and Ps 111 have no heading that dates them (1:7 and Ps 111:10 «רֵאשִׁית ... יִרְאַת יְהוָה»; 8:29 and Ps 104:9 on the sea's bound).
+- **What would settle it.** A ruling of the standing council on how a relation between two books of the same named author with overlapping dates is directed (Song), or textual evidence of dependence; an order of writing for the unheaded psalms and the Song in the reference of facts (Proverbs).
+
+### r01-175. Prov 7:17 and Song 4:14: a link or a shared list of perfumes
+
+- **Books and records.** Song of Songs: H-Song-05; proverbs/pass3 links (Prov.P3.links.parallels; Prov.7.6b>L0); Song.P3.obs.9. Proverbs: the relation as held in H-Prov-04 (accounted at r01-174).
+- **Positions.** (1) Not a link (the Song analyst): «מֹר», «אֲהָלוֹת / אֲהָלִים» and «קִנָּמוֹן» are a set of costly perfumes, found also in Ps 45:9 and in part in Exod 30:23; the contexts differ (the adulteress's bed; the bride as a garden), and neither shows a taking up. (2) A parallel without direction, the wording being specific (the Proverbs analyst).
+- **What would settle it.** The link family analysts' judgement, or the standing council if they disagree; the ruling on stock expressions (r01-154) bears on it.
+
+### r01-176. Whether God is named in the Song («שַׁלְהֶבֶתְ יָה», 8:6)
+
+- **Books and records.** Song of Songs: H-Song-04; Song.P3.sense.5; Song.P3.ref.14; Song.8.5b.
+- **Positions.** The edition prints two words, and «יָה» is the short divine name (Exod 15:2; Ps 118:14). (1) God is named: the book's one general statement about love would then call love's flame the flame of YHWH, and its jealousy would stand beside YHWH's (Deut 4:24; Song.P3.obs.4). (2) «יָה» is a superlative ("a mighty flame"), as divine names serve in Ps 36:7; 80:11. The Greek reads «φλόγες αὐτῆς». Undecided.
+- **What would settle it.** The word study of «יָה» and of the superlative use of divine names; a decision of the council whether concepts may be linked through this place.
+
+### r01-177. What later Scripture discloses of the Song as a whole; the allegorical readings; and whether human marriage and the covenant relation are one concept
+
+- **Books and records.** Song of Songs: H-Song-06 (the book synopsis; Song.P3.reading.1-2; Hos 2:18-22; Isa 54:5; 62:4-5; Jer 2:2; Ezek 16:8-14; Matt 9:15; John 3:29; 2 Cor 11:2; Eph 5:25-32; Rev 19:7-9; 21:2; authorship/Song.json; 2 Esd 5:24-26); H-Song-10 (the formula of belonging and the covenant formula; Song.P3.expr.4; Song.P3.obs.10; Lev 26:12; Hos 2:25; Jer 31:33). Related: r01-178 (Hos 14:5-9), r01-244 (the harlot-city), r01-230 (Gomer).
+- **Positions.** The Song's wording reads as the love of a man and a woman, a bride and her bridegroom; nothing in the book marks it as a figure of YHWH and Israel or of Christ and the church. Later Scripture speaks of those in the language of marriage but does not quote the Song; it takes up the Song's words at most at Hos 14:5-9 and Rev 3:20, both of low certainty. The analyst therefore records later disclosure only at those two passages and does not read the allegory back into the book. The allegorical readings (Jewish from the Mishnah and Targum on; Christian from Hippolytus and Origen on; 2 Esd 5:24-26) are outside readings. The formula of belonging («דּוֹדִי לִי וַאֲנִי לוֹ», with the two-sided «לְ») is like the covenant formula in form only, without its words.
+- **What would settle it.** The council's merging of the concept "bride and bridegroom" across books: whether the Song's human marriage and the covenant marriage of the prophets and the New Testament are one concept, or a general concept with particular forms; and whether "mutual belonging" is one concept across the human and the covenant relation. If they are one, that decision, not this book, would carry the later disclosure to the Song. (This is a question of the list, which other members merge.)
+
+### r01-178. Hos 14:5-9 and the Song
+
+- **Books and records.** Song of Songs: H-Song-07; Hos.14.5a>L2; hosea/pass3/queue.jsonl (entry of 2026-12-29 from the Song analyst); Song.P3.reading.2.
+- **Positions.** An allusion of low certainty, held at the Hosea end, the Song-end duplicate removed: two whole phrases («ישב ב+צלו»; «רֵיחַ ... לְבָנוֹן») with the lily, the fruit and the vine in four verses. The Hosea analyst did not hand it on.
+- **What would settle it.** The Hosea analyst's reading of the cluster from Hosea's side (in the re-reading).
+
+### r01-179. Who the beloved is: the king, Solomon, a shepherd
+
+- **Books and records.** Song of Songs: H-Song-08; Song.P3.ref.2, Song.P3.ref.3; Song.P3.title.9.
+- **Positions.** The text names Solomon as the bridegroom of the procession (3:11), calls the beloved king in her speech (1:4, 12; 7:6) and shepherd in images (1:7; 2:16; 6:2), and at the close sets Solomon apart from the speaker (8:11-12). Readings that make (1) two men of these (a king and a shepherd lover) or (2) one man are outside readings. The text does not decide, perhaps by design.
+- **What would settle it.** The referent studies. **Citation needed:** the outside readings named.
+
+### r01-180. Isa 5:1, the song of the beloved's vineyard
+
+- **Books and records.** Song of Songs: H-Song-09; Song.P3.obs.1; isaiah/pass3 (Isa.5.1a).
+- **Positions.** Observation, not a link (the Song analyst): «שִׁירַת דּוֹדִי לְכַרְמוֹ» uses the Song's word for the lover, and «כֶּרֶם הָיָה לְ» is a set opening (1 Kgs 21:1). If Isaiah takes up the Song's love-song form, the link belongs at the Isaiah end. The Isaiah analyst did not hand it on.
+- **What would settle it.** The Isaiah analyst's reading.
