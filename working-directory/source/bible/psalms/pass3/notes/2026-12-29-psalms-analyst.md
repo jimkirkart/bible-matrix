@@ -392,3 +392,23 @@ The reference of facts sets Psalms from 1446 BC to an open end, so it overlaps e
 Most of the removals are duplicates: the same link entered twice, or entered at a passage that does not hold the words, as at 107.43, 132.10 and 7.11. Some are stock formulas or idioms that do not show one text taking up another (42.2, 79.11, 78.40, 89.29, 100.5). The thanksgiving refrain in Jer 33.11 is the temple's song, and Jeremiah cites it as such. Ps 136.1 keeps its link as a formula. Ps 100.5 does not have the formula's wording, and its link is removed.
 
 The added links are the narrative headings that the matrix lacked: 51.2, 52.2, 54.2 and 60.2. To these I added 8.7 with Gen 1.26-28, 78.70-71 with 2 Sam 7.8, and 82.8 with Deut 32.8-9.
+
+## Step 5: the sense of the words
+
+I recorded 22 word senses, each where a link, a reading or a title rests on the meaning of a word. I checked each against the LXX (Rahlfs, CCAT in the source library) and, where useful, against TBESH.
+
+At several points the Greek construal is the wording that the New Testament takes up:
+- 2.9: ποιμανεῖς for תְּרֹעֵם.
+- 8.6: ἀγγέλους.
+- 16.10: διαφθοράν.
+- 40.7: Hebrews reads σῶμα, where Rahlfs has ὠτία.
+- 102.24: ἀπεκρίθη.
+- 104.4.
+- 110.4: τάξιν.
+
+In each case I state the Hebrew sense for the first hearers. I record the Greek beside it and do not harmonise the two. Where a matter is still open, I hand it on.
+
+Three sources are not in the library, and each is marked "citation needed":
+- 5/6ḤevPs at 22.17.
+- The Targum at 68.19.
+- The Ugaritic rpum at 88.11.
