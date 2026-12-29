@@ -142,3 +142,20 @@ New versions written for the 19 passages, the 12 sections and the book (synopses
 14 corrections (corrections.jsonl): the boundary of 3.1a/3.5a and the two claims that follow from it; the speaker of four passages where one voice was named for two (1.7a, 1.14b, 2.4a, 2.8a) and the addressee of 3.8a; the link removals; the Pass 2 book sentence 'in the whole', which merged the peoples of 3:9 with the remnant of 3:12; the Pass 2 synopsis of S3 ('brought to bow'); the Pass 2 synopsis of 1.7a; and the note of Zeph.3.11a>L0. 12 matters handed on (handed-on.jsonl), among them the signature of the fact and the direction of the links that rest on disputed dates.
 
 Correction to my step 5 note: ten word-sense records, not nine, are marked undecided (the list given there has ten).
+
+## Step 8: reread of the notes and compilation of concepts
+
+I reread these notes from the start, the running-log entries 1 to 17, and every record file. The reread changes none of the records. The reading still holds: the book has three movements (1:2-18; 2:1-3:8; 3:9-20), the refrain at 1:18 and 3:8 closes the two movements of judgment, and «בַּיּוֹם הַהוּא» at 3:11 and 3:16 turns the day of wrath into the day of the remnant.
+
+concepts.jsonl holds 21 concepts: the day of YHWH; jealousy as consuming fire; judgment as the undoing of creation; wealth cannot deliver; undivided allegiance; seeking YHWH and turning back; the humble and afflicted; the remnant; pride judged; the saying in the heart; refusal of correction; YHWH in the midst; YHWH the King of Israel; gathering and restoration of fortunes; the curse and restoration of the covenant; the nations' worship; Israel made a name and praise; calling on and taking refuge in the name; YHWH's righteousness and justice; YHWH rejoicing over his people; shame and reproach removed.
+
+Ideas dropped or folded in, and why:
+- "The word of YHWH" (1:1; «נְאֻם־יְהוָה» at 1:2, 1:3, 1:10, 2:9, 3:8, 3:20): dropped as a concept of this book. It is the formula of a prophetic book, and the book says nothing about the word itself. It is recorded under structure and expressions.
+- "YHWH's visitation" (פָּקַד, 1:8, 1:9, 1:12, 2:7, 3:7): folded in. Its use divides into punishment, under the day of YHWH, and gracious attention at 2:7, under gathering and restoration. The same verb cuts both ways, and that is recorded in word-senses. I did not set it up as a concept of its own.
+- "YHWH's sacrifice and the consecrated guests" (1:7-8): folded into the day of YHWH as an image (images.jsonl). It is a single image, not an idea the book develops.
+- "The gods of the earth made lean" (2:11) as a concept of the divine council: dropped. The text names the gods only once. Heiser, who would be the source here, is not in the library (citation needed). The verse is kept under undivided allegiance.
+- "Zion's joy" (3:14): folded into YHWH's rejoicing, with which the book pairs it by the root רנן. It is also set against the pride of 2:15 under pride judged.
+- "The nations' judgment by their order around Judah" (2:4-15): a matter of structure, not a concept (structure.jsonl).
+- "Purified speech / one shoulder" (3:9): folded into the nations' worship of YHWH, with the Babel reversal marked as probable.
+
+Closing prayer: I prayed in thanks for the reading of Zephaniah, asking that what I have recorded stay faithful to what the text says, and that its errors be found and corrected by those who read it after me.
