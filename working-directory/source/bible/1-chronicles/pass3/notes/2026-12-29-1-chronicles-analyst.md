@@ -186,3 +186,22 @@ While checking the spans of links.jsonl against the passage ranges, I found that
 corrections.jsonl holds 12 records. Two correct claims of the matrix (11.1a, the subject of the anointing; 26.17a, the numbers at the parbar). The others restate, for the record of corrections, the field changes made in links.jsonl. I checked the Pass 1 audit finding on 8.29a; the matrix had already corrected the divergence note, so I add nothing.
 
 handed-on.jsonl holds 14 matters. The most important are the direction of relations with the Psalms and with Ezra, Nehemiah and Haggai; the condition of 28:7 beside the promise of 17; שָׂטָן in 21:1; the father of Zerubbabel and the Greek of 17:14 and 29:23; and the signatures on the reference of facts, which I did not add because my assignment lets me write only in this folder.
+
+## Step 8. Concepts for the council
+
+I reread all my notes and records before compiling concepts.jsonl. It holds 17 concepts, each with its terms in the text's own words, what it includes and excludes, every passage of 1 Chronicles with its basis, how the author takes it up, other Scripture, and its relations (contains / related).
+
+Ideas from my step 1 list that I no longer judge to be concepts, and why:
+- "The genealogical record of the people." It is a form and a structure of the book (1Chr.struct.1, 1Chr.struct.2), not an idea the text names. What the genealogies teach is held in concepts 2, 3, 5 and 13.
+- "Exile and return." The text names the exile, and its cause, as unfaithfulness (concept 2). The return is shown in 9:2-34 but not named, and the stirring of kings belongs to concept 16. I do not make a separate concept.
+- "The tabernacle and the temple (pattern, free-will gifts)." Contained in concept 6 (the house of YHWH), with the willing gifts in concept 11. The relation to the tabernacle is a structure (1Chr.struct.9).
+- "The promise to the fathers (land, multiplication)." Kept, but named in the text's terms as the covenant with the fathers (concept 17).
+- "YHWH's help." Not in my step 1 list; added from the step 5 word study of עָזַר (concept 14).
+
+From the earlier notes I included only what my own reading confirms. The Pass 2 topic labels "kinship" and "anointing" are not nouns of the text in a concept sense, and I did not add them.
+
+word-senses.jsonl: one record appended (20:3 וַיָּשַׂר), which handed-on.jsonl named and step 5 had not recorded. It now holds 19 records.
+
+## Closing
+
+At the close of the book I prayed that God would forgive what I have misread, keep the records from adding to or taking from His word, and use the work to make His name and His Son known, in the name of Jesus and with thanksgiving.
