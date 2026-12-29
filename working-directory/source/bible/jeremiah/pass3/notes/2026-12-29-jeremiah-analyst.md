@@ -429,3 +429,16 @@ I read all 318 outbound links of the matrix and every proposal in `pass3/queue.j
 - **Added.** 41 links are added. Of these, 28 come from the queues: Judges, Deuteronomy (four), Psalms 7 and 31, Proverbs (six), Nahum (two), Obadiah (three), Micah (three), 1 Samuel, Job (two) and Habakkuk (two). The other 13 I found in the reading: Deut 29.3 at 5.21, Hos 4.2 at 7.9, Deut 5.12-14 at 17.22, Hos 10.12 at 4.3, Hos 3.5 at 30.9, Isa 44.2 and Exod 34.7 at 30.10-11, Mic 5.1 at 30.21, Gen 22.17 at 33.22, Amos 2.5 at 17.27, Amos 9.7 at 47.4, Isa 2.2 at 51.44, Isa 28.16 at 51.26 and Isa 13.17 at 51.11.
 - **Observations.** Nine queued proposals are judged observations, each with its reason: Prov 1.24 at 7.13, Nah 2.12 at 50.17, Jonah 3.10 at 18.8, Jonah 3.8 at 26.3, Obad 1.16 at 49.12, Obad 1.4 at 49.22, Job 21.7 at 12.1, Hab 1.8 at 4.13 and Hab 2.12 at 22.13. For Obad 1.16 the Obadiah analyst asked for my reading of 49.12. I read "those whose sentence was not to drink" by 25.29: the drinking begins at the city called by YHWH's name, so Judah drank first. That is handed on.
 - **Queued on later books.** I checked the later books' matrices and Pass 3 records for links to Jeremiah. Almost every New Testament use of Jeremiah is already held at the later end: Matt 2.18; 21.13; 23.38; Mark 11.17; Luke 19.46; 22.20; 1 Cor 1.31; 2 Cor 3.3, 6; 10.17; Heb 8; 10; Rev 14.8, 10; 15.3-4; 18.4, 6, 20-23. Two are missing, and I queued them on Revelation: Rev 2.23 → Jer 17.10, and Rev 18.5 → Jer 51.9. The Old Testament books that take up Jeremiah (Daniel, Ezra, Chronicles, Haggai, Zechariah, Nehemiah) already hold their links. Ezekiel and Lamentations overlap Jeremiah, so I queue nothing on them. The parallels of Ezek 16 and 23 to Jer 3, Ezek 13.10 to Jer 6.14 and Ezek 34 to Jer 23 are observations.
+
+Ten more proposals were queued after I first evaluated the queue: six from Hosea, three from Amos and one from Joel. I judged them before closing step 4.
+
+- Three of the Hosea proposals I had already added from my own reading: Hos 10.12 at 4.3, Hos 4.2 at 7.9 and Hos 3.5 at 30.9.
+- The rest are added as links (Jer.P3.L.257-263):
+  - Hos 8.8 at 22.28 and at 48.38;
+  - Hos 2.16-17 at 2.2, possible, judged together with Jeremiah's other uses of Hosea in chapters 2-4;
+  - Amos 9.13-14 at 30.3;
+  - Amos 9.4 and 9.15 at 24.6;
+  - Amos 8.10 at 6.26, possible;
+  - Joel 4.16 and 4.2 at 25.30-31, possible, beside the Amos 1.2 link that holds.
+
+The final count for step 4 is 112 links that hold, 144 completed, 23 corrected, 39 removed, 48 added and 9 observations.
