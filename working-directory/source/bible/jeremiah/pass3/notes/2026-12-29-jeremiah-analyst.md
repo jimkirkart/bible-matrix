@@ -521,3 +521,30 @@ The link errors themselves are in `links.jsonl`. Where I found no error I wrote 
 - H-18: 49.12, which bears on Obad.P3.H02.
 
 Before writing H-05 and H-08 I checked the Greek again in the CCAT Rahlfs text (38.22 and 40.13 in the Greek numbering).
+
+## Step 8: concepts
+
+I reread these notes from step 1 onward, and the records of steps 3 to 7, before compiling. `concepts.jsonl` holds 33 concepts (Jer.P3.concept.01-33). Each has:
+- its terms in the text;
+- what it includes and excludes;
+- the places in the book, with the exact words, and the passage ids where I judged the concept present when I read each passage for step 6;
+- how the author takes it up;
+- its connections to other Scripture, with the wording at both ends;
+- its relations to the other concepts.
+
+Concepts 01 (turning), 05 (trust and falsehood), 09 (knowing YHWH) and 10 (חֶסֶד) keep the numbers that the word-sense records already cite.
+
+Ideas from the first list that I no longer judge to be separate concepts, and why:
+- "Sword, famine and pestilence". This is a fixed triad that names the curses of the covenant being carried out. It is not an idea the book develops on its own, so it is placed in concept.03.
+- "The covenant formula 'I will be your God, you shall be my people'". This is the core wording of the covenant, old and new, not a separate idea. It is placed in concepts 03 and 04.
+- "Healing of the incurable wound". The book always joins it to the restoration (30.12-17; 33.6), so it is placed in concept.19.
+- "Life as a prize of war". This is one gift within the remnant, given to those who go out, trust or serve (21.9; 38.2; 39.18; 45.5). It is placed in concept.15.
+- "Boasting". The book's only positive boast is in knowing YHWH (9.22-23), which is placed in concept.09, and the wrong boast is placed in concept.31.
+- "The nations joined to YHWH's people". This is placed in concept.28 with their restoration, because the book gives both together (12.14-17; 16.19).
+- "The false peace". This is placed in concept.07, because the book uses it to mark the prophets YHWH did not send.
+
+I dropped from the earlier analyst's list only what my reading did not confirm. The Pass 2 relation list's "Jeremiah as a second Moses" is one example. The wording I found for it is 1.9 (Deut 18.18) and 15.1, and I place that in concepts 08 and 20 rather than claim a typology the text does not state.
+
+## Prayer at the close
+
+At the close of the book I prayed to the Father, in the name of Jesus and with thanksgiving, that this work on Jeremiah be kept from error and add nothing to His word, that what is right in it serve those who read His word, that what is wrong in it be found and corrected, and for forgiveness for what I have done amiss.
