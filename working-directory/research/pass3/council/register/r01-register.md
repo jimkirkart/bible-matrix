@@ -1635,3 +1635,61 @@ Hosea records gathered into earlier entries: H-Hos-01 (r01-016), H-Hos-03 (r01-0
 - **Books and records.** Hosea: H-Hos-13 (Hos.1.6a; Hos.P3.sense.1; Rahlfs Hos 1:6).
 - **Positions.** (1) The forgiving that YHWH withholds, which 14:3 asks for («כָּל־תִּשָּׂא עָוֺן») (the analyst). (2) Hostility: Rahlfs «ἀντιτασσόμενος ἀντιτάξομαι αὐτοῖς». (3) A positive promise, against the negation (some readers).
 - **What would settle it.** A word study of «נשׂא» with «לְ» of persons.
+
+---
+
+## Nahum
+
+Nahum records gathered into earlier entries: Nah.P3.handed.6 (r01-054).
+
+### r01-239. The date of Nahum in the reference of facts, and the direction of Nahum's relations that depends on it
+
+- **Books and records.** Nahum: Nah.P3.handed.1 (order-of-writing §20 and .json, Nah; Nah 3:8-10; Nah.P3.struct.13; Nah.P3.reading.8; running log no. 2); Nah.P3.handed.2 (Joel.2.1b>L2, Joel 2:6 / Nah 2:11; Joel.2.1b>L5, Joel 2:5 / Nah 3:2; Joel.4.15b>L4, Joel 4:17 / Nah 2:1; Nah.P3.link.r1). Joel: H-Joel-12 (Joel.2.1b>L2; Nah.P3.handed.1-2). Related: r01-234 (Isa 52:7 / Nah 2:1 and the other overlapping prophets); r01-016 (signatures: council member g04 signed Micah, Isaiah, Joel, Habakkuk, Zephaniah and Daniel and left Nahum unsigned for this conflict, reported to the project director, commit 25709cd).
+- **The matter.** The reference gives Nahum 750-732 BC, basis tradition (Josephus, Jotham), and itself notes that the tradition and the book's reference to the fall of Thebes as past (663 BC by external chronology) do not agree.
+- **Positions.**
+  1. The fact is wrong by the reference's own rule (the Nahum analyst). The rule takes the time that Scripture states or implies, and uses tradition only where Scripture gives no testimony. Nahum gives testimony: the exile of No-Amon is past (3:10 «גַּם־הִיא לַגֹּלָה הָלְכָה»), and the fall of Nineveh is future throughout. The reference uses the same kind of external chronology elsewhere (Isaiah's end at 681 BC, "from Assyrian records"). The range should be 663-612 BC, basis Scripture (implied), with Josephus (Jotham; Ant. 9.11.3, read in the library's Whiston) and Seder Olam (Manasseh) as other positions. Consequences: Nahum no longer overlaps Isaiah, so every relation with Isaiah points from Nahum to Isaiah; Nahum comes to overlap Joel and Habakkuk (697-642, tradition) and Zephaniah (640-609).
+  2. The reference as it stands: Nahum is earlier than Joel, and the three Joel relations rightly stand at Joel's end (both the Nahum and Joel analysts, applying the reference). If Nahum is redated, the books overlap and nothing in either text shows which takes up the other: «קִבְּצוּ פָארוּר» occurs only in Joel 2:6 and Nah 2:11, and neither names the other (both analysts).
+- **What would settle it.** The keeper of the reference of facts: correct the entry, log the challenge and reset the signatures (the Nahum analyst, who did not write to the reference, his assignment limiting him to the book's folder). The Pass 3 instructions as amended (commit 161da6c) now direct an analyst who finds a fact wrong to correct it; the matter is now before the project director (g04's report). Then the Joel analyst in the recursive re-reading, or the standing council, on the Joel pairs; the Isaiah, Habakkuk and Zephaniah pairs to be judged from the texts. **Citation needed:** the years 663 BC (fall of Thebes to Ashurbanipal) and 612 BC (fall of Nineveh): the library holds no copy of the Rassam Cylinder or of the Babylonian chronicle of the fall of Nineveh; a published translation (for example Pritchard, Ancient Near Eastern Texts; Grayson, Assyrian and Babylonian Chronicles) would supply them.
+- **Changes requested.** The Nahum entry of the reference of facts: range 663-612 BC, basis Scripture (implied), the tradition recorded as other positions (requested by the Nahum analyst; not decided here).
+
+### r01-240. Whether Nahum's contacts with Isaiah form one family of links
+
+- **Books and records.** Nahum: Nah.P3.handed.3 (Nah.P3.link.2.1a.L0, a3, a4, a7, a8, a9, a10; Nah.P3.obs.2-6, 8; Nah.P3.reading.4, 5).
+- **Positions.** Nahum takes up Isa 8:7-8; 14:24-27; 33:1-10; 50:2; 51:17-52:7, and stands beside Isa 10:5-27; 30:27-33; 37; Nahum says "now" (1:13); Nahum presents Isaiah's sworn purpose against Assyria as coming to pass; only exact spans are made links, the rest observations (the Nahum analyst). The Isaiah analyst holds Isa 52:7 / Nah 2:1 with direction unsettled (r01-234); his direction depends on r01-239.
+- **What would settle it.** The Isaiah analyst from the earlier end and the link-family analysts: whether the relations form one family, and how it relates to the family of promise and fulfilment.
+
+### r01-241. Divergences of the Greek Nahum from the Masoretic text that bear on sense
+
+- **Books and records.** Nahum: Nah.P3.handed.4 (Nah 1:2 «ἐξαίρων»; 1:7 «τοῖς ὑπομένουσιν», «εὐλαβουμένους»; 1:12 «κατάρχων ὑδάτων πολλῶν»; 1:14 «ὅτι ταχεῖς»; 2:3 «ἀπέστρεψεν ... τὴν ὕβριν Ιακωβ»; 2:14 «τὰ ἔργα σου»; 3:8 «ἑτοίμασαι μερίδα ... Αμων»; 3:11 «στάσιν»; Nah.P3.sense.3, 7, 16, 23, 25). Named at r01-110.
+- **Positions.** In 2:3 the Greek reads the opposite of the Hebrew (the LORD turns away Jacob's insolence, against "restores the majesty of Jacob"); in 1:12 the Greek reads a different text. The Masoretic sense is kept in each record and the Greek noted as a fact of the witness; whether the Greek reflects another Hebrew text is not decided.
+- **What would settle it.** The word studies under "Across languages and corpora", with the Dead Sea Scrolls evidence for Nahum. **Citation needed:** the Murabbaʿat scroll of the Twelve and the Qumran pesher on Nahum (4QpNah), not held by the project.
+
+### r01-242. Tobit 14:4 and the name of Nahum
+
+- **Books and records.** Nahum: Nah.P3.handed.5 (the apocrypha branch, Tob.js 14.4; authorship/Nah.json). Named at r01-151.
+- **Positions.** The project's Tobit (Swete) reads «Ἰωνᾶς». The authorship record says another Greek form names Nahum; that form is not held, so nothing is said of it.
+- **What would settle it.** **Citation needed:** a copy of the longer Greek text of Tobit (Codex Sinaiticus).
+
+### r01-243. The plotter of Nah 1:11, the ruler of 1:14 and the "worthless one" of 2:1
+
+- **Books and records.** Nahum: Nah.P3.handed.7 (Nah.P3.ref.3, expr.8, sense.11, obs.6).
+- **Positions.** The text names only "the king of Assyria" (3:18). The three are read as the same ruler or the power he leads (masculine singular address in 1:14 and 3:18-19; «מִמֵּךְ יָצָא» from the city, 1:11). The identification with Sennacherib (from Isa 37:38) is recorded as an outside reading only.
+- **What would settle it.** The study of titles and referents; whether «בְּלִיַּעַל» designates a person in Nahum, against its later use as a name (2 Cor 6:15), belongs to the word study.
+
+### r01-244. Whether the harlot-city is one concept across Scripture
+
+- **Books and records.** Nahum: Nah.P3.handed.8 (Nah.P3.image.2, expr.13, concept.15; Isa 23:15-17; Isa 47; Ezek 16; 23; Rev 17-18). Named at r01-177.
+- **Positions.** Nahum (Nineveh) and Isa 23 (Tyre) use harlotry of a foreign city's dealings with the nations (Nah 3:4; Isa 23:17); Ezek 16 and 23 and Hosea use it of YHWH's own people's unfaithfulness to him (Hos 1:2; Ezek 16:15); Revelation joins the harlot, the sorcery and the nations (Rev 18:23 takes up Nah 3:4). The Nahum analyst records the foreign city's harlotry as its own concept and leaves its relation to Israel's unfaithfulness to the council.
+- **What would settle it.** The concept council.
+
+### r01-245. Rev 6:17 and Acts 10:36: Nahum or Isaiah
+
+- **Books and records.** Nahum: Nah.P3.handed.9 (the Revelation queue, Rev.6.15a; the Acts queue, Acts.10.36a; Nah.P3.reading.3, 7).
+- **Positions.** Queued to the later books; no link from Nahum's side, since links point from the later text. Which text Rev 6:17 takes up, and whether Acts 10:36 agrees in wording with Nahum (2:1) or Isaiah (52:7), is for those analysts.
+- **What would settle it.** The Revelation and Acts analysts in the recursive re-reading.
+
+### r01-246. Whether Jeremiah 30 takes up Nahum
+
+- **Books and records.** Nahum: Nah.P3.handed.10 (the Jeremiah queue: Jer.30.8a, Jer.30.12a, Jer.13.24a, Jer.50.17a; Nah.P3.reading.6).
+- **Positions.** Five sayings of Jer 30:5-17 share wording with Nahum, two of them (30:8; 30:12) found nowhere else; probably Jeremiah takes up Nahum's words against Assyria for YHWH's dealing with Zion, and reverses the incurable wound (30:17) (the Nahum analyst). The direction holds under either date of Nahum (r01-239), both being earlier than Jeremiah.
+- **What would settle it.** The Jeremiah analyst, from the later end.
