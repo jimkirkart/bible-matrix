@@ -174,3 +174,16 @@ Later Scripture takes up the book in these places as far as I can see by reading
 18. The king, rulers and the counsel of submission (8:2-5; 10:4-7, 16-20).
 19. The words of the wise given by one shepherd (12:9-12).
 20. Companionship (4:9-12): stated once; is it taken up elsewhere? (test).
+
+## Step 3. The new layer (notes)
+
+Read the Greek of Ecclesiastes from the CCAT Rahlfs text in the library (`lxxmorph/32.Qoheleth.mlxx`), with a small converter from Beta Code kept in my scratch folder. Wording quoted in the records was checked against the edition by script (substring check only, under Unicode canonical equivalence).
+
+Recorded: 18 structure findings, 22 expressions, 6 titles, 15 images, 13 referents and 12 readings. Points decided in this step:
+- The enjoyment refrain runs to 11:7-12:1 (the Pass 2 list ends at 9:7); the refrain 'what will be after him' includes 7:14.
+- «תַּחַת הַשָּׁמֶשׁ» occurs 29 times in 27 verses, with «תַּחַת הַשָּׁמָיִם» three times; counted by location script, each use read.
+- 5:5 «כִּי שְׁגָגָה הִיא» is the formula of Num 15:25 («כִּי־שְׁגָגָה הִוא»), by which the priest makes atonement for inadvertent sin. This bears on «הַמַּלְאָךְ» (favouring the priest) and is recorded as a link at step 4.
+- The image of the stillborn who has not seen the sun is shared with Ps 58:9 (headed «לְדָוִד») and Job 3:16; both earlier; recorded as links at step 4.
+- Ps 144:4 (headed «לְדָוִד») shares four words with 6:12; recorded as a link at step 4.
+- 7:29 and Gen 1-6: the wording «עָשָׂה הָאֱלֹהִים אֶת־הָאָדָם» is close to Gen 5:1 and 6:6, and «חִשְּׁבֹנוֹת» shares the root of «מַחְשְׁבֹת» in Gen 6:5. I judge that the wording does not demonstrate the taking up clearly enough for a link, and record an observation.
+- The identity of Qohelet with Solomon is recorded as implied, not named (Eccl.P3.ref.2).
