@@ -129,3 +129,27 @@ Written: structure.jsonl (14), expressions.jsonl (58), titles.jsonl (22), images
 The Greek of 2 Esdras was read in the library (CCAT Rahlfs, `19.2Esdras.mlxx`) at the places where the Hebrew is in question: 14:17 (= Neh 4:17) has no equivalent of אִישׁ שִׁלְחוֹ הַמָּיִם; 19:6 (= 9:6) begins καὶ εἶπεν Εσδρας; 19:17 (= 9:17) reads ἐν Αἰγύπτῳ for בְּמִרְיָם and θεὸς ἐλεήμων for אֱלוֹהַּ סְלִיחוֹת; 18:8 (= 8:8) reads καὶ ἐδίδασκεν Εσδρας καὶ διέστελλεν ἐν ἐπιστήμῃ κυρίου for מְפֹרָשׁ וְשׂוֹם שֶׂכֶל; 18:10 (= 8:10) reads ὅτι ἐστὶν ἰσχὺς ὑμῶν without "the joy of YHWH"; 20:1 (= 10:1) renders אֲמָנָה by πίστιν and וּבְכָל־זֹאת by ἐν πᾶσι τούτοις; 15:13 (= 5:13) τὴν ἀναβολήν μου ἐξετίναξα; 19:15 (= 9:15) ἄρτον ἐξ οὐρανοῦ ἔδωκας αὐτοῖς.
 
 The boundary of 7:72 is corrected (Neh.str.11): 7:72b opens chapter 8.
+
+## Steps 4-7 (records written)
+
+Step 4, links.jsonl (51 records). 78 links hold as they stand; 27 are held because their far ends (Ezra, Chronicles, Malachi) overlap Nehemiah in the reference of facts and the direction cannot be judged from the texts (Neh.L.pending; handed on, Neh.ho.1). 23 links are completed or corrected: 11 change kind to explicit citation, explicit reference to the ordinance or unmarked quotation, because the text says it cites (1:8; 8:14-15, 18; 10:35, 37; 13:1). 13 are removed, each with its reason: shared names, places, stock phrases and observations are not links. 11 links are added, among them 1:11 to 1 Kgs 8:50 and Gen 43:14, 9:17 to Num 14:18-19, 9:32 and 10:30 to Dan 9:4 and 9:11, 9:2 to Lev 26:40, and 9:35-36 to Deut 28:47-48. Six incoming links from earlier books (Leviticus, Deuteronomy, Daniel) point the wrong way, and one from Obadiah is false. They are recorded in Neh.L.incoming and handed on (Neh.ho.2). No queue entry was written in another book's queue: the brief directs one only on a later book that takes up this book, and no such link was found missing or wrong. John and Acts have been read at their own ends and agree.
+
+Step 5, word-senses.jsonl (20). Senses left undecided: מְפֹרָשׁ (8:8), the genitive of חֶדְוַת יְהוָה (8:10), וּבְכָל־זֹאת (10:1), אֲדֹנֵיהֶם (3:5), and the clause of 4:17. The Greek was read at 6:16, 8:8, 8:10, 9:17 and 10:1.
+
+Step 6, synopses.jsonl: 117 passages, 19 sections and the book. A second version of Neh.7.66a was appended. The first version named horses and mules, taken from the English. The Hebrew of 7:68 has camels and donkeys only (corrections Neh.corr.7).
+
+Step 7, corrections.jsonl (8) and handed-on.jsonl (13). The facts of the order of writing are not signed (Neh.ho.3). I verified the date of Nehemiah from 2:1, 5:14 and 13:6. The rule of the facts asks the verifier to sign, but the brief limits my writing to this book's folder. I did not write in facts/.
+
+## Step 8. Concepts compiled
+
+All notes reread. concepts.jsonl holds 23 concepts (Neh.concept.1-23).
+
+Ideas from step 1 that are not kept as concepts of their own:
+- "Prayer joined to action" (2:4; 4:3) is Nehemiah's practice, shown in the account. The text never names it or connects its occurrences as an idea, so it would be my own grouping. The places are kept under "God hears the prayer of his servants" (Neh.concept.7).
+- "Slavery in the land" is not separate. The text joins it to the service of God (9:35-36, after Deut 28:47-48), so it is kept within "Servants of God, and slaves of kings" (Neh.concept.21).
+- "Unfaithfulness (מַעַל)" is not separate. The text uses it at 1:8 and 13:27, both times of the cause of judgment by marriage and disobedience, so it is kept within Neh.concept.20 and Neh.concept.2.
+- "The holy city repopulated" is a narrative of chapter 11, not an idea that the text returns to. The idea it returns to is the city God chose for his name (1:9; 11:1, 18), which is kept as Neh.concept.23.
+
+## Prayer at the close
+
+At the close of the book I prayed to the Father, in the name of Jesus and with thanksgiving. I gave thanks for the book and the work, asked that every error in these records be found and corrected and that nothing in them alter His word, and asked forgiveness for my faults in the work.
