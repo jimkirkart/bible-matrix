@@ -469,3 +469,96 @@ Ordered by the earliest book of my set that hands each matter on, in the order o
 - **Positions.** Open. *Those who are baited:* the γάρ of 2:20 joins it to 2:18-19, and ἀποφυγόντες (2:20) takes up ἀποφεύγοντας (2:18). *The teachers:* ἡττῶνται (2:20) takes up 2:19 "by what one is overcome", said of the teachers. The synopsis is written so as not to decide it.
 - **What would settle it.** A grammatical reading of 2:18-22 by the council.
 
+## 1 Corinthians
+
+### R03-027. The command of silence (1 Cor 14:34-35) against women praying and prophesying (11:5), and the unnamed law of 14:34
+
+- **Books and records.** 1 Corinthians 1Cor.P3.H05; 1Cor.14.34a; 1Cor.11.4a.
+- **Positions.** Left as a tension that the letter does not resolve. 11:5 assumes that a woman prays and prophesies in the gathering; 14:34 says she is not permitted to speak. The text names no passage for ὁ νόμος (καθὼς καὶ ὁ νόμος λέγει); Gen 3:16 is often proposed but is not cited. The placement of 14:34-35 varies in some witnesses.
+- **What would settle it.** A study of λαλεῖν in chapter 14, and of the textual witnesses for 14:34-35. **Citation needed:** the critical apparatus (NA28 or the SBLGNT apparatus for 1 Corinthians, not in the library).
+
+### R03-028. Μὴ ὑπὲρ ἃ γέγραπται (1 Cor 4:6)
+
+- **Books and records.** 1 Corinthians 1Cor.P3.H06; 1Cor.4.6a; 1Cor.P3.E37; 1Cor.P3.WS19.
+- **Positions.** Scripture, most likely the citations of 1:19-3:20 against human wisdom and boasting. Support: γέγραπται always introduces Scripture in the letter.
+- **What would settle it.** A study of the phrase in the concept study of Scripture as the measure.
+
+### R03-029. κατὰ τὰς γραφάς (1 Cor 15:3-4): which Scriptures
+
+- **Books and records.** 1 Corinthians 1Cor.P3.H07 (1Cor.15.3b>L3 to Isa 53; 1Cor.15.3b>L4 to Hos 6:2; 1Cor.P3.WS20). Outside my set, the same matter from the earlier end: Hosea H-Hos-11 (Hos.6.1a; Hos.P3.reading.7; 1Cor.15.3b>L4).
+- **Positions.**
+  1. *1 Corinthians:* the Scriptures as a whole; Isa 53 and Hos 6:2 held as allusions of low certainty. No text is cited; the wording shared with Isa 53:5 LXX is διὰ τὰς ἁμαρτίας ἡμῶν, and with Hos 6:2 τῇ ἡμέρᾳ τῇ τρίτῃ.
+  2. *Hosea:* an observation at the Hosea end. The people's words speak of revival after two days and raising on the third (בַּיּוֹם הַשְּׁלִישִׁי יְקִמֵנוּ; Rahlfs ἐν τῇ ἡμέρᾳ τῇ τρίτῃ ἀναστησόμεθα); Paul does not quote it, and the wording beyond the day does not show that "according to the Scriptures" points here.
+- **What would settle it.** The concept study of Christ's death and resurrection according to the Scriptures, and of the resurrection on the third day.
+- **Related.** R03-A13; R03-081 (Isaiah 53).
+
+### R03-030. The rulers of this age (1 Cor 2:6, 8), the ruler of the authority of the air (Eph 2:2), and the ruler of this world (John 12:31; 14:30; 16:11)
+
+- **Books and records.** 1 Corinthians 1Cor.P3.H08 (1Cor.2.6a; 1Cor.P3.R16; 1Cor.P3.WS13); Ephesians Eph.P3.HO006 (Eph.2.1a; Eph.P3.WS015); John H-05 (John.12.31a, John.14.30a, John.16.8a; referents). Each asks for the concept study of the powers.
+- **Positions.**
+  1. *1 Cor 2:6, 8:* at least the human rulers who crucified Jesus (2:8); whether also spiritual powers the text does not say (15:24, every ἀρχή abolished).
+  2. *Eph 2:2:* αἰών is temporal ("the course of this world"), as everywhere else in the letter (1:21; 2:7). τοῦ πνεύματος is genitive, not accusative like τὸν ἄρχοντα; it stands in apposition to τῆς ἐξουσίας or names the spirit over which the ruler rules; the text does not settle which (6:12).
+  3. *John:* within the book the ruler of this world is the devil or Satan of 8:44 and 13:2, 27 by function; the text does not name him so in these verses. The casting out is tied to the hour of the lifting up (νῦν, 12:31).
+- **What would settle it.** The concept study of the powers (read with 1 John 5:19 and Rev 12:9-10 for John), and the word study of αἰών.
+
+### R03-031. The "so-called gods" (1 Cor 8:5; 10:20) and the gods of the nations
+
+- **Books and records.** 1 Corinthians 1Cor.P3.H09 (1Cor.8.4a, 1Cor.10.14b; 1Cor.P3.R19; 1Cor.P3.WS22). Outside my set, the same question at other places: Exodus Exod.P3.H13 (the gods of Egypt); Deuteronomy Deut.ho.2 (the text of 32:8) and Deut.ho.3 (God of gods beside "there is none besides him"); Zephaniah H-Zeph-08 (the gods of the earth, 2:11). Related: R03-114 (the "gods" of Ps 82:6 at John 10:34).
+- **Positions.**
+  1. *1 Corinthians:* 8:5 concedes that men have many gods and lords; 10:20 says the sacrifices go to demons (Deut 32:17 LXX taken up). The text does not say the gods are nothing in every sense. Heiser's reading (the gods as real lesser beings) is a tier-6 reading not read.
+  2. *Exodus:* the book speaks of the gods as judged and powerless before YHWH and does not say what they are.
+  3. *Deuteronomy:* the text of 32:8 is undecided (WLC בני ישראל; Rahlfs ἀγγέλων θεοῦ; 4QDeutj בני אלהים); "God of gods" (10:17) is taken as a superlative of supremacy that does not grant the other gods the nature of God (32:17 לא אלה; 32:21 בלא אל).
+  4. *Zephaniah:* the text names כָּל־אֱלֹהֵי הָאָרֶץ as objects of YHWH's action and does not say whether they are beings or idols.
+- **What would settle it.** The concept study of the gods of the nations, with Deut 32:8-9, 17 and Ps 82. **Citation needed:** M. S. Heiser, *The Unseen Realm* (not in the library); an edition of 4QDeutj (named by Deuteronomy).
+
+### R03-032. ἐξουσία on the head, and "because of the angels" (1 Cor 11:10)
+
+- **Books and records.** 1 Corinthians 1Cor.P3.H10; 1Cor.11.7a; 1Cor.P3.WS11.
+- **Positions.** Open. ἐξουσία elsewhere in the letter is one's own right; the context is the covering.
+- **What would settle it.** A study of ἐξουσία ἐπί and of angels present at worship.
+
+### R03-033. Baptism on behalf of the dead (1 Cor 15:29)
+
+- **Books and records.** 1 Corinthians 1Cor.P3.H11; 1Cor.15.29a.
+- **Positions.** Open. Paul argues from the practice without approving or explaining it; the text gives only the practice and the argument.
+- **What would settle it.** **Citation needed:** evidence of the practice outside the text (none in the library).
+
+### R03-034. The man and the virgin (1 Cor 7:36-38)
+
+- **Books and records.** 1 Corinthians 1Cor.P3.H12; 1Cor.7.36a; 1Cor.P3.C03; 1Cor.P3.WS14, WS15.
+- **Positions.** Open: a betrothed man, or a father or guardian. The deciding words are γαμίζω and ὑπέρακμος.
+- **What would settle it.** A word study of γαμίζω in Greek of the period.
+
+### R03-035. Twenty-three thousand (1 Cor 10:8) against twenty-four thousand (Num 25:9)
+
+- **Books and records.** 1 Corinthians 1Cor.P3.H13 (1Cor.10.6a>L1; Num.25.6a). Outside my set, the same matter: Numbers Num.P3.H.007 (Num.25.6a; 1Cor.10.6a, incoming; Num.P3.reading.11).
+- **Positions.** Both analysts record the difference and do not harmonise it. Num 25:9 gives 24,000 in the Hebrew and in Rahlfs; 1 Cor 10:8 gives 23,000 who fell in one day.
+- **What would settle it.** The council's rule for how the matrix shows a number that differs between an earlier text and a later text that takes it up.
+
+### R03-036. Hos 13:14, cited in 1 Cor 15:55: promise or threat
+
+- **Books and records.** 1 Corinthians 1Cor.P3.H15 (1Cor.15.54a>L0; Hos.13.14a). Outside my set, the same matter: Hosea H-Hos-10 (Hos.13.14a; Hos.P3.sense.11, sense.12; Hos.P3.reading.4).
+- **Positions.**
+  1. *1 Corinthians:* Paul reads it as promise; the Hebrew context (13:12-16) can be read as threat (אֱהִי; the close נֹחַם יִסָּתֵר מֵעֵינָי).
+  2. *Hosea:* both readings are recorded. The book's movement holds both the sentence (13:15-14:1) and the ransom (11:8-9; 14:5). In context the question fits the following נֹחַם יִסָּתֵר מֵעֵינָי. Paul reads the promise, in a Greek form (Rahlfs ῥύσομαι ... λυτρώσομαι), of the resurrection.
+- **What would settle it.** The concept study of ransom from death, recording what the first hearers could understand apart from what 1 Corinthians discloses.
+
+### R03-037. Theodotion at Isa 25:8 (κατεπόθη ὁ θάνατος εἰς νῖκος, 1 Cor 15:54)
+
+- **Books and records.** 1 Corinthians 1Cor.P3.H16; 1Cor.15.54a>P3-L1.
+- **Positions.** Paul agrees with the Hebrew in sense and not with Rahlfs; his agreement with Theodotion is reported but unread.
+- **What would settle it.** **Citation needed:** F. Field, *Origenis Hexaplorum quae supersunt*, at Isa 25:8, or the Göttingen Isaiah apparatus (neither in the library).
+
+### R03-038. Unmarked quotations of the Corinthians' own words (1 Cor 6:12, 13a; 7:1b; 8:1, 4)
+
+- **Books and records.** 1 Corinthians 1Cor.P3.H18; 1Cor.6.12a, 1Cor.7.1a, 1Cor.8.1a, 1Cor.8.4a; 1Cor.P3.C01, C02.
+- **Positions.** Likely, not demonstrated. The text marks 1:12, 3:4 and 15:12 as their words and does not mark these.
+- **What would settle it.** The council's rule for unmarked quotations.
+
+### R03-039. κεφαλή in 1 Cor 11:3
+
+- **Books and records.** 1 Corinthians 1Cor.P3.H19; 1Cor.11.2a; 1Cor.P3.WS10.
+- **Positions.** Open: authority, source, or both. For source: 11:8-9 (origin). For authority: 11:4-5 (honour).
+- **What would settle it.** The concept study of headship, with Eph 5:23 and Col 1:18.
+- **Related.** R03-077 (ἀνακεφαλαιώσασθαι, Eph 1:10).
+
