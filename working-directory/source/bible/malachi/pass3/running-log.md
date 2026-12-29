@@ -30,3 +30,4 @@ Read after my own first reading (notes/2026-12-29-malachi-analyst.md, step 1): `
 - 2026-12-29 malachi-analyst: step 5 done, word-senses.jsonl 21 records (15 judged, 2 judged with doubt, 4 undecided or partly undecided).
 - 2026-12-29 malachi-analyst: step 6 done, 37 synopsis versions appended (22 passages, 10 sections, 3 chapters, book, book in the whole).
 - 2026-12-29 malachi-analyst: step 7 done, corrections.jsonl 8, handed-on.jsonl 11. Entry 13 above: no queue entry was made on Joel; the Joel analyst had already removed the reversed link.
+- 2026-12-29 malachi-analyst: step 8 done, concepts.jsonl 24 concepts; ideas left out recorded in the notes with reasons. Closing prayer recorded. Book complete.

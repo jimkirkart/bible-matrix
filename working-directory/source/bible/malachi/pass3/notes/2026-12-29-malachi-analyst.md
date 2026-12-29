@@ -202,3 +202,19 @@ corrections.jsonl, 8 records: the missing sections (S8-S10 added); the claim of 
 handed-on.jsonl, 11 records: ho.1 signatures on the facts; ho.2 Ps 113 direction; ho.3 Ezra/Nehemiah/Esther; ho.4 the messenger, the Lord, the messenger of the covenant and Elijah (John 1:21); ho.5 the text of 2:15-16 (4QXIIa citation needed); ho.6 3:16 and 3:13-15; ho.7 1:11; ho.8 מלאכי name or title; ho.9 1 Pet 2:9 and Luke 1:78; ho.10 love/hate and Rom 9; ho.11 names of link kinds.
 
 Correction to my own running-log entry 13: I wrote that I would queue the removal of the reversed Joel link. I did not queue it, because the Joel analyst had already removed it (see step 4 above).
+
+## Step 8: concepts for the council
+
+I reread these notes from step 1 onward, the running log, and every record file before compiling. concepts.jsonl holds 24 concepts: (1) YHWH's love for Jacob: election; (2) the honour and fear of YHWH's name; (3) the greatness of the name among the nations, YHWH the great king; (4) the acceptable offering; (5) YHWH as Father and Creator; (6) the covenant with Levi and the priest as messenger; (7) faithfulness to covenant and its betrayal (בגד); (8) marriage as covenant with YHWH as witness; (9) the justice of God questioned and answered; (10) the messenger sent before YHWH; (11) the Lord's coming to his temple; (12) refining and purification; (13) the day of YHWH; (14) the distinction between righteous and wicked; (15) YHWH's unchangeableness; (16) return to YHWH; (17) curse and blessing, the tithe; (18) the treasured possession; (19) the fear of YHWH and the God-fearers; (20) the book of remembrance; (21) remember the Torah of Moses; (22) Elijah before the day, the turning of hearts; (23) serving God; (24) the word of YHWH through his messenger. Every synopsis concept name is assigned to one of these (names_used_in_synopses).
+
+Ideas left out, each with its reason:
+- The judgment on Edom as a concept of its own: in Malachi it serves only as the proof of YHWH's love; recorded inside concept 1.
+- A play on Jacob's name in קבע (3:8): the Greek's πτερνίζω reflects עקב, but the Hebrew wording does not show a play; recorded as an observation in Mal.ws.9.
+- The Persian governor (1:8): a fact of the period, not an idea the book returns to.
+- The priestly blessing turned to curse: an instance within curse and blessing (concept 17) and the covenant with Levi (concept 6), not a separate concept.
+- Holiness of the people (2:11) and turning from iniquity (2:6): each stated once, contained in concepts 7 and 16.
+- The ban (3:24) and righteousness as vindication (3:20): contained in the day of YHWH (concept 13).
+- The disputation form: a feature of design (Mal.str.1), not an idea of meaning.
+- The 'one' of 2:15: its sense is not established (Mal.ho.5), so no concept rests on it.
+
+Closing prayer: I gave thanks to the Lord for His word in Malachi, asked that He keep from this work every error that would misrepresent His meaning and that He use it to make His love and His coming known, in the name of Jesus.
