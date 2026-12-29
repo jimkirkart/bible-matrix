@@ -149,7 +149,7 @@ Records written: structure.jsonl (17), expressions.jsonl (26), titles.jsonl (13)
 
 ## Step 4. Links (notes)
 
-Every existing link in which the Song is the later text was read at both ends (32 passages; 29 links at the Song end). Results in links.jsonl:
+Every existing link in which the Song is the later text was read at both ends (32 passages; 34 links at the Song end). Results in links.jsonl:
 
 - 25 internal links hold (listed in Song.P3.links.hold).
 - Completed: Song.4.16a>L0 (retyped from «repetition»: 5:1 tells what became of the locked garden of 4:12); Song.7.11a>L2 → Gen 3:16 (kept at low certainty, justification limited to what the wording shows); Song.4.8a>L1 → Prov 5:3, Song.4.12a>L0 → Prov 5:15, Song.8.5b>L1 → Prov 6:31 (held without direction; Proverbs and the Song overlap in the reference of facts and both stand under Solomon's name).
@@ -159,3 +159,9 @@ Every existing link in which the Song is the later text was read at both ends (3
 - Queued on Hosea (hosea/pass3/queue.jsonl): keep Hos.14.5a>L2 as an allusion of low certainty, with spans at both ends.
 - Not queued: Isa 5:1 (observation; agreed with Pass 2); Rev 3:20 (the Revelation analyst's completed link holds, and I agree); the observations of the John and Ephesians analysts (John 20:15; 12:3; Eph 5:27), which I read at the Song end and agree are not links.
 - Far passages read for these links, each once in context: Gen 2:8-3:16 and 4:7; Exod 3:8; 30:23; 32:27; Deut 4:24; Judg 3:16; 1 Kgs 11:3; 21:1; Ps 45; Prov 5:1-23; 6:30-35; 7:4, 17; 31:28-29; Isa 5:1-7; Hos 14:5-10; Jer 31:20; Rev 3:20; Luke 12:36.
+
+## Step 5. Senses (notes)
+
+word-senses.jsonl holds 18 records: each word or phrase on which a link, expression, concept or synopsis rests, or whose sense is obscure. Decided: תְּשׁוּקָה (longing that turns toward her; no mastery in the Song), דֹּדִים (love expressed in caresses), הָאַהֲבָה (love itself, with a will of its own), לִבַּבְתִּנִי, קִנְאָה (love's ardent, exclusive claim), דֶּגֶל (banner), כֶּרֶם (figurative of herself), אַפִּרְיוֹן / פַּרְדֵּס. Left undecided with the evidence on each side: אַהֲבָה at 3:10 (love or leather), שַׁלְהֶבֶתְ יָה, the oath by gazelles and does (the Greek's «δυνάμεσιν» shows the sound of «צְבָאוֹת» heard as "hosts"), עֵת הַזָּמִיר, הַשּׁוּלַמִּית, מַחֲנָיִם, 6:12, תַּלְפִּיּוֹת, בְּרַח, בְדַבְּרוֹ. The Greek of 1:2, 1:4, 4:10 and 7:13 («μαστοί») reads a different vocalisation of דֹּדִים and is recorded as a divergence of the version.
+
+The step 4 note first said "29 links"; the count is 34 (25 + 5 + 4), corrected in place.
