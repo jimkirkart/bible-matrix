@@ -250,3 +250,10 @@ Later Scripture that I know takes up Zechariah:
 - 14:5 «גֵּיא־הָרַי ... וְנַסְתֶּם»: the Greek reads «φραχθήσεται», "it will be stopped up" (from «נִסְתַּם»). I check this at step 5. «עִמָּךְ»: the Greek has «μετ᾽ αὐτοῦ».
 - 14:6 «יְקָרוֹת יקפאון»: obscure; the ketiv and the qere differ.
 - The mourning of Hadad-rimmon (12:11): the text does not say what it was.
+
+## Step 3: structure, expressions, titles, images, referents, readings
+
+- structure.jsonl (16): section Zech.S15 widened to 12:1-13:9, so that the shepherd and the refined third (13:7-9) close the first unit of the second burden. The word to Zerubbabel (4:6b-10a) is recorded inside the lampstand vision. Two inclusios are recorded: 8:9 and 8:13 «תֶּחֱזַקְנָה יְדֵיכֶם», and 10:6 and 10:12 «וְגִבַּרְתִּי».
+- expressions.jsonl (43), titles.jsonl (15), images.jsonl (29), referents.jsonl (21), readings.jsonl (10).
+- I checked every quoted span with a script against text.md and the CCAT Greek. The script found words only; every judgement was made by reading.
+- Approximate Julian dates and the Assyrian name of Hadrach are cited from knowledge and were not read in the library. The records say so.
