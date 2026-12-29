@@ -155,3 +155,18 @@ Later texts that take Habakkuk up: Acts 13:41 (1:5, from the Greek «ἴδετε
 - YHWH (1:5-11; 2:2-20) speaks in 1:5 to plural hearers: the prophet's people. They "will not believe" what is told. The first hearers of the book were Judahites who heard that YHWH was raising the Chaldeans against them; the text does not say they were told the year.
 - The nations (2:6-20) are given the woes to speak: the plundered speak the doom of the plunderer.
 - The first hearers could understand 2:4 as the promise of life to the one who holds firm to YHWH's word through the coming invasion: survival and continued life through the judgement, set against the proud man who is never satisfied. Later Scripture (Rom 1:17; Gal 3:11; Heb 10:38) takes the clause up of the righteousness that is by faith in Christ and of the life that it brings, and Heb 10:37 of the coming one who will not delay. These are recorded as what later Scripture discloses (readings.jsonl), apart from what the first hearers understood.
+
+## Step 2. Earlier notes read
+
+Recorded in `running-log.md` (thirteen entries). The main points: I confirm Pass 2's two open structural observations (Isa 21:1-10; Ps 18) as findings of design; I extend the Ps 77 relation beyond 3:10-15; I make the Gen 1:26 relation of 1:14 a link; I remove the links that leave Habakkuk for the later books Daniel and Jeremiah and queue them at the later ends; I keep the Deut 27:8 link against the Deuteronomy analyst's view.
+
+## Step 3. The new layer
+
+Written to `structure.jsonl` (10), `expressions.jsonl` (31), `titles.jsonl` (14), `images.jsonl` (17), `referents.jsonl` (19), `readings.jsonl` (13). Every quotation of the Hebrew in the span fields was checked by script against `prep/plain.md` of the book concerned; the script checks wording only.
+
+What I judged in this step, in brief:
+- The design rests on the text's own markers: two headings, the dialogue, the five «הוֹי», the frame «שָׁמַעְתִּי». The reversals joined by the same word (struct.3) are recorded only where the second use reverses the first.
+- The comparisons with Isa 21, Ps 77 and Ps 18 are recorded as design, and linked only where the words are exact.
+- The close of the book (3:16-19) shows 2:3-4 lived (struct.6). The text does not say so; the sequence and the opposite verbs (כזב / כחשׁ; חכה / נוח) show it. I record that this rests on the arrangement.
+- The salvation of the anointed (3:13) and the God of my salvation (3:18) are fixed expressions of the Psalms; I record them as expressions and do not link them to any single psalm.
+- Referents left open: the anointed (3:13), the city of the woes (2:8, 12, 17), Cushan (3:7), pestilence and plague (3:5), the temple (2:20), whether the oppressor is the king or the nation.
