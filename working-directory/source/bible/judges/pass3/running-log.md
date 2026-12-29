@@ -43,3 +43,8 @@ Read after my own step 1 notes were written: `pass2/work/notes.md`, `pass2/work/
 3. **Direction with Joshua.** The reference of facts lets Joshua and Judges overlap. I take Judges as the later text, because it opens after Joshua's death (1.1) and retells Josh 24.28-31 at 2.6-9. Judg.18.27a>L1 → Josh 19.47 (the capture of Laish/Leshem) is held as a parallel account. Which text is the later in that one place is not settled by either, and I hand it on (Judg.P3.H06).
 4. **Queued on later books.** 1 Samuel: 9.16 → Judg 13.5; 28.16 → Judg 16.20; 31.4 → Judg 9.54. 2 Samuel: 3.18 → Judg 13.5 (low). Jeremiah: 2.28 → Judg 10.14. Hebrews: 11.32, for Gideon, Samson and Jephthah, as was done for Barak. Luke: 1.42 and Judg 5.24, left for that analyst to judge; I record it only as an observation.
 5. **Considered and not added.** Judg 18.24 «אֶת־אֱלֹהַי אֲשֶׁר־עָשִׂיתִי לְקַחְתֶּם» and Gen 31.30 «לָמָּה גָנַבְתָּ אֶת־אֱלֹהָי» share only 'my gods' and the taking of household gods. A shared word does not make a link. Judg 1.15 «בְּרָכָה» and Josh 15.19 are already held. Luke 1.15 and Judg 13.4: Luke's analyst judged that it fits no single source, and I leave that judgement standing.
+
+## 2026-12-29 · from the Pass 3 analyst of Judges (judges-analyst): answers to the queue on this book
+
+1. **Leviticus analyst, Judg.2.1b → Lev 26.44.** I agree. The link is already recorded from this end as Judg.2.1b>P3-L1 (allusion, moderate), with the same wording at both ends. Nothing further is needed.
+2. **Deuteronomy analyst, Judg.10.11b → Deut 32.37-38.** I agree, and the analyst has withdrawn the entry. The link is recorded as Judg.10.11b>P3-L1 (allusion, moderate).
