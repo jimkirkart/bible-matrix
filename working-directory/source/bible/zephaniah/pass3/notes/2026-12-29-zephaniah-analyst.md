@@ -136,3 +136,9 @@ Every far end was read in its own context in the compact texts before the link w
 ## Step 6. Synopses (2026-12-29)
 
 New versions written for the 19 passages, the 12 sections and the book (synopses.jsonl, 32 records), each with the Pass 2 version beside it as the previous version. The synopses of Zeph.3.1a and Zeph.3.5a follow the corrected ranges (3.1-3.5; 3.6-3.7). The concept names in the records are those compiled in step 8. The chapter synopses of the matrix are not units of the brief and are not rewritten. The one-sentence synopsis of the book in the light of the whole belongs to the synthesis.
+
+## Step 7. Corrections and matters handed on (2026-12-29)
+
+14 corrections (corrections.jsonl): the boundary of 3.1a/3.5a and the two claims that follow from it; the speaker of four passages where one voice was named for two (1.7a, 1.14b, 2.4a, 2.8a) and the addressee of 3.8a; the link removals; the Pass 2 book sentence 'in the whole', which merged the peoples of 3:9 with the remnant of 3:12; the Pass 2 synopsis of S3 ('brought to bow'); the Pass 2 synopsis of 1.7a; and the note of Zeph.3.11a>L0. 12 matters handed on (handed-on.jsonl), among them the signature of the fact and the direction of the links that rest on disputed dates.
+
+Correction to my step 5 note: ten word-sense records, not nine, are marked undecided (the list given there has ten).
