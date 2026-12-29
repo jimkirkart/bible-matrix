@@ -552,3 +552,213 @@ Each section is headed by the units concerned and gives the question, the entrie
 
 **Change to the list.** None.
 
+### D01-40. U0014 (within the unit): the Galatians and Hebrews records, and g02.E006
+
+**Question.** Whether the merge of Gal.P3.K013 and Heb.P3.C.007 in g08.E95 holds, and whether g02.E006 (the oath to the fathers), which g02 judged narrower than g01-014 and g08 judged "related but distinct" from g08.E95, is the same idea as the rest of the unit.
+
+**Entries and records.** U0014 merges g01-014 (Gen.P3.C.009, Exod.P3.CON03), g02.E006 (Deut.concept.4), g06.35 (1Chr.concept.17) and g08.E95 (Gal.P3.K013, Heb.P3.C.007).
+
+**Options and support.**
+1. One concept. Galatians and Hebrews speak of the same promise to Abraham, its fixity and the inheritance it gives: «τῷ δὲ Ἀβραὰμ ἐρρέθησαν αἱ ἐπαγγελίαι» and the covenant ratified beforehand that the law does not annul (Gal 3:16-18); «Τῷ γὰρ Ἀβραὰμ ἐπαγγειλάμενος ὁ θεός ... ὤμοσεν καθ’ ἑαυτοῦ» and the unchangeableness of his counsel to the heirs of the promise (Heb 6:13-18), quoting Gen 22:17. g02.E006 is the same promise sworn: «אֶת־הָאָרֶץ אֲשֶׁר נִשְׁבַּע יְהוָה לַאֲבֹתֵיכֶם לְאַבְרָהָם לְיִצְחָק וּלְיַעֲקֹב» (Deut 1:8) has the formula of Exod 33:1 in g01-014.
+2. Division: Galatians compiles promise and inheritance apart and names the Spirit as the promise, Hebrews names the rest and the city; g02.E006 is the oath's working in the gift of the land, without the blessing of the nations.
+
+**Decision and reason.** One concept, not divided. Both letters quote or name the promise spoken to Abraham and argue from its standing before and beyond the law or the earthly possession; what each says the promise reaches (the Spirit, Gal 3:14; the heavenly city, Heb 11:16) is later disclosure of the one promise, recorded apart from what Genesis' hearers could understand. g02.E006 holds two of the promise's three parts, the land and the seed, sworn to the same fathers in the same formula; holding fewer parts of one promise does not make it a second idea.
+
+**Change to the list.** None.
+
+### D01-41. U0017 (within the unit): the Genesis and Psalms records
+
+**Question.** Whether Gen.P3.C.010 (the families of the earth blessed in the chosen) and Ps.P3.CON14 (the nations' praise of YHWH and their coming to worship him) are one concept.
+
+**Entries and records.** g01-017 merges both.
+
+**Options and support.**
+1. One concept: the Psalms take up the promise in its own words: «וְיִתְבָּרְכוּ בוֹ כָּל־גּוֹיִם» (Ps 72:17), the stem and subject of «וְהִתְבָּרֲכוּ בְזַרְעֲךָ כֹּל גּוֹיֵי הָאָרֶץ» (Gen 22:18); «כָּל־מִשְׁפְּחוֹת גּוֹיִם» (Ps 22:28) with «כֹּל מִשְׁפְּחֹת הָאֲדָמָה» (Gen 12:3; 28:14); and the nobles of the peoples gathered as «עַם אֱלֹהֵי אַבְרָהָם» (Ps 47:10).
+2. Two concepts: Genesis speaks of the nations blessed, the Psalms of their praise, bowing and worship, which they join also to YHWH's kingship and Zion.
+
+**Decision and reason.** One concept. The Psalms themselves connect the nations' turning and worship to the promise to Abraham, three times and in Genesis' words; the nations blessed and the nations turning to YHWH are the same hope seen in promise and in its fulfilment. That the Psalms also join it to the kingship and to Zion records its relations, which the list keeps.
+
+**Change to the list.** None.
+
+### D01-42. U0018 and U0072: the fathers' sojourning and the sojourner of the law
+
+**Question.** Whether the fathers' sojourning (U0018, Gen.P3.C.026) and the sojourner (U0072, Exod.P3.CON19) are one concept.
+
+**Entries and records.** g01-018; g01-073.
+
+**Options and support.**
+1. One concept: Gen 15:13 «כִּי־גֵר יִהְיֶה זַרְעֲךָ בְּאֶרֶץ לֹא לָהֶם» is the ground of «כִּי־גֵרִים הֱיִיתֶם בְּאֶרֶץ מִצְרָיִם» (Exod 22:20; 23:9); Gen 23:4 «גֵּר־וְתוֹשָׁב אָנֹכִי» and Lev 25:23 «כִּי־גֵרִים וְתוֹשָׁבִים אַתֶּם עִמָּדִי» use the same pair.
+2. Two concepts: the Genesis record joins sojourning to the grave in the land and the hope of return; the law of the sojourner is Israel's duty to the stranger among it.
+
+**Decision and reason.** Two concepts. The text uses Israel's own sojourning as the ground of the law («וְאַתֶּם יְדַעְתֶּם אֶת־נֶפֶשׁ הַגֵּר כִּי־גֵרִים הֱיִיתֶם», Exod 23:9), which is a relation between the two: what Israel was is the reason for what it must do to the one who is now what it was. U0072 is the stranger among Israel and the duty to him; U0018 is the fathers' life as strangers in the promised land, their grave and their hope. Lev 25:23 takes up the pair of Gen 23:4 for Israel before YHWH in his land, which relates U0018 also to U0111 (D01-43).
+
+**Change to the list.** None.
+
+### D01-43. U0020 and U0111: the land that YHWH gives, and the land is YHWH's
+
+**Question.** Whether U0020 and U0111 are one concept.
+
+**Entries and records.** U0020 merges g01-020 (Num.P3.C.011) and g02.E007 (Deut.concept.5, Josh.P3.concept.1, Judg.P3.CON20); U0111 is g01-112 (Lev.P3.concept.13).
+
+**Options and support.**
+1. One concept: Lev 25:2, 38 «לָתֵת לָכֶם אֶת־אֶרֶץ כְּנַעַן» use the wording of the gift.
+2. Two concepts: the Leviticus record is about YHWH's ownership of the land, which cannot be sold in perpetuity (25:23 «כִּי־לִי הָאָרֶץ»), its defilement and its vomiting out of its inhabitants (18:24-30), its sabbaths (25:1-7; 26:34-35); U0020 is the gift sworn to the fathers, its division by lot and its possession.
+
+**Decision and reason.** Two concepts. Leviticus states that the land given remains YHWH's, and draws from that its own laws (no sale in perpetuity, the jubilee, the sabbaths of the land, the land's own judgment on defilement), which the gift and the inheritance do not state. The giver's ownership and his gift are related, and Lev 25:38 joins them, but the authors develop each in its own terms.
+
+**Change to the list.** None.
+
+### D01-44. U0020 and U0132: whether Judg.P3.CON20 belongs to the land given or to the dispossession of the nations
+
+**Question.** Whether the Judges record "the land and the inheritance, and its incomplete possession", merged in U0020 by g02.E007, belongs rather with g02.E011 (U0132, dispossessing the nations, and the nations that remain), where its central passages (Judg 1:19-36) would sit.
+
+**Entries and records.** Judg.P3.CON20 (terms נַחֲלָה, גּוֹרָל, לֹא הוֹרִישׁ, לָרֶשֶׁת אֶת־הָאָרֶץ, לָמַס); U0132 is Josh.P3.concept.13.
+
+**Options and support.**
+1. U0020: the record's name, its terms of inheritance and lot, and its passages of the gift (Judg 2:6 «אִישׁ לְנַחֲלָתוֹ לָרֶשֶׁת אֶת־הָאָרֶץ»; 11:24; 18:1; 21:17, 23).
+2. U0132: its central passages are the failure to drive out, in the very words of U0132's name: Judg 1:28 «וְהוֹרֵישׁ לֹא הוֹרִישׁוֹ» is Josh 17:13, with forced labour (לָמַס) in place of dispossession, as Josh 16:10; 17:13.
+
+**Decision and reason.** The record speaks of both concepts, and the text of Judges joins them (the inheritance given, and not possessed because the peoples were not driven out). It stays merged in U0020, where its name and its terms place it, and its passages of the failure to drive out (Judg 1:19-36; 2:20-23) speak of the concept of U0132. Neither unit is divided.
+
+**Change to the list.** No merge or division. Judg.P3.CON20 is named also in the Merged records of U0132, for Judg 1:19-36 and 2:20-23, as the list already does for records that speak of two units.
+
+### D01-45. U0024 and U0062: Ps.P3.CON19, Israel's history of rebellion and YHWH's remembering of his covenant
+
+**Question.** Whether Ps.P3.CON19 should be merged with the covenant kept, broken and remembered (U0024) rather than with murmuring, testing and rebellion (U0062, g01-063), where g01 placed it.
+
+**Entries and records.** Ps.P3.CON19 in g01-063 (U0062).
+
+**Options and support.**
+1. With U0024: Ps 106:6 «חָטָאנוּ עִם־אֲבוֹתֵינוּ» and 106:45 «וַיִּזְכֹּר לָהֶם בְּרִיתוֹ» follow the order of Lev 26:40-42, confession of the fathers' iniquity and then remembrance.
+2. With U0062: the record defines its concept by Israel's response to YHWH's deeds, and its wording is that of the wilderness (Ps 78:17-41; 95:8-10; 106:13-33, testing, provoking, murmuring, not believing).
+
+**Decision and reason.** It stays in U0062. The Psalms record's idea, by its own definition and by the great part of its passages, is Israel's rebellion in the face of YHWH's deeds, told in the words of the wilderness (Ps 78:18, 41 «וַיְנַסּוּ־אֵל»; 106:25 «וַיֵּרָגְנוּ»). The remembrance of the covenant (106:45) and the faithlessness to it (78:37 «וְלֹא נֶאֶמְנוּ בִּבְרִיתוֹ») are the places where it touches the covenant; they are passages for the concept study of the covenant with Israel (D01-01 (b), into which U0024 goes by D01-02) and of U0023, not a ground for moving the record.
+
+**Change to the list.** None. The concept study of the covenant with Israel (or U0024, if D01-02 is not approved) is to weigh Ps 106:45 and 78:37.
+
+### D01-46. U0025 and U0465: the covenant with David, and the kingdom of YHWH in the hand of David's sons
+
+**Question.** Whether g06.30 (U0465), which g06 wrote the joint merge may bring together with the covenant with David, is the same concept as U0025.
+
+**Entries and records.** U0025 merges g01-026 (Ps.P3.CON04), g02.E108 (2Sam.concept.1), G05-056 (1Kgs.P3.concept.02) and g06.31 (1Chr.concept.5). U0465 is g06.30 (1Chr.concept.4, 2Chr.P3.concept.07). The 1 Chronicles record of the promise (g06.31) does not use "covenant"; 2 Chronicles does (13:5; 21:7), and those verses are held in g06.30.
+
+**Options and support.**
+1. One concept: 2 Chr 13:5 «נָתַן מַמְלָכָה לְדָוִיד עַל־יִשְׂרָאֵל לְעוֹלָם לוֹ וּלְבָנָיו בְּרִית מֶלַח» and 21:7 «לְמַעַן הַבְּרִית אֲשֶׁר כָּרַת לְדָוִיד ... לָתֵת לוֹ נִיר וּלְבָנָיו» are the covenant with David; and 1 Chr 17:14 is the promise itself.
+2. Two concepts: U0465's idea is that the kingdom and the throne are YHWH's own, in which David's son is set: «וְהַעֲמַדְתִּיהוּ בְּבֵיתִי וּבְמַלְכוּתִי» (1 Chr 17:14), «לָשֶׁבֶת עַל־כִּסֵּא מַלְכוּת יְהוָה» (28:5), Solomon on «כִּסֵּא יְהוָה» (29:23), "yours is the kingdom" (29:11); the list places it beneath YHWH's kingship (U0093).
+
+**Decision and reason.** Two concepts, which overlap. The Chronicler develops, in his own words and repeatedly, the idea that the kingdom over Israel is YHWH's and that David's son sits on YHWH's throne; that is not the promise of a seed, house and throne as such, but the claim that the throne promised is YHWH's own. The covenant with David is one of the things the Chronicler joins to it, and the two verses that name the covenant (2 Chr 13:5; 21:7) speak of U0025's concept.
+
+**Change to the list.** No merge. 2Chr.P3.concept.07 is named also in the Merged records of U0025, for 2 Chr 13:5 and 21:7, with 2 Chronicles added to its books.
+
+### D01-47. U0027 (within the unit): oaths of promise and oaths of judgment, and the oaths "near it"
+
+**Question.** Whether God's oath in Genesis (a promise of blessing), in Amos (judgment) and in Hebrews is one concept, and whether the oaths that g01-028 names as "near it" (Num 14:21, 28; Ps 95:11; Ps 89:4, 36; 132:11; Ps 110:4) belong to it.
+
+**Entries and records.** U0027 merges g01-028 (Gen.P3.C.012), g03-oath (Amos.P3.concept.28) and g08.E116 (Heb.P3.C.006). g01 judged g01-028 narrower than g08.E116, and noted that g03 may judge Genesis and Amos two forms of one wider concept; g03 and g08 judged the concept, God's self-binding oath, one in both; g03 wrote that the oaths of judgment belong (Ps 89:36 «בְקָדְשִׁי»; Amos 4:2 «בְּקָדְשׁוֹ»), and g08 that Hebrews holds all three.
+
+**Options and support.**
+1. One concept: God swears by himself in the same words in blessing and in judgment, «בִּי נִשְׁבַּעְתִּי» (Gen 22:16) and «נִשְׁבַּע אֲדֹנָי יְהוִה בְּנַפְשׁוֹ» (Amos 6:8), by his holiness in both (Amos 4:2; Ps 89:36); Hebrews joins the oath to Abraham (6:13-17, quoting Gen 22:16-17), the oath in anger (3:11, 18, quoting Ps 95:11) and the oath of the priesthood (7:20-21, quoting Ps 110:4) under one idea, that God binds himself so that his word cannot change.
+2. Division: the concept defined by what is sworn, promise or judgment; or the Genesis concept held to the oath to Abraham and to what an oath binds among men.
+
+**Decision and reason.** One concept, not divided. The idea that the authors return to is God's binding of himself by his own life, self or holiness, and Hebrews states what it is for: "the unchangeableness of his counsel" (6:17-18). What is sworn varies, and each content has its own concept (the land and seed, U0014; the throne, U0025; the priesthood; the judgment of the wilderness generation, U0063), to which the oath stands related. The oaths "near it" are God's oaths in the same terms and belong to this concept as passages, while the records that hold them stay in their own units. Men's oaths in Genesis (21:23-24; 24:3; 47:31) show what an oath binds and are kept in the entry as its record keeps them.
+
+**Change to the list.** None. The concept study of U0027 is to gather the oaths of Num 14:21, 28; Ps 89:4, 36; 95:11; 110:4; 132:11 as passages of the concept.
+
+### D01-48. U0028 and U0059: Abram's believing and Israel's believing after the signs
+
+**Question.** Whether Abram's believing (U0028, Gen.P3.C.013) is one concept with Israel's believing after the signs (U0059, Exod.P3.CON08).
+
+**Entries and records.** g01-029; g01-060.
+
+**Options and support.**
+1. One concept: the same expression with YHWH as object: «וְהֶאֱמִן בַּיהוָה» (Gen 15:6), «וַיַּאֲמִינוּ בַּיהוָה וּבְמֹשֶׁה עַבְדּוֹ» (Exod 14:31), «לֹא־יַאֲמִינוּ בִי» (Num 14:11).
+2. Two concepts: the Genesis record joins believing to righteousness reckoned and to obedience, and Abram believes a word of promise without signs; the Exodus record makes believing the purpose of the signs (Exod 4:5 «לְמַעַן יַאֲמִינוּ»), and unbelief the refusal of them (Num 14:11 «בְּכֹל הָאֹתוֹת»).
+
+**Decision and reason.** Two concepts. The verb is one, and both belong to the broader concept of faith and unbelief (U0551), as the list already records for U0028. But the authors develop two different ideas with it: a promise believed and reckoned as righteousness, which later Scripture takes up as such (Rom 4:3; Gal 3:6; Jas 2:23), and belief called out by the signs YHWH does, refused in the wilderness. The shared verb makes them related forms of the broader concept, not one.
+
+**Change to the list.** None.
+
+### D01-49. U0028 and U0123: Abraham's obedience and doing all that YHWH commanded
+
+**Question.** Whether the obedience of g01-029 is one concept with "as YHWH commanded Moses" (U0123), since Gen 6:22, among the record's places, has the formula of Exod 39:32; 40:16; Num 1:54.
+
+**Entries and records.** g01-029; U0123 merges g01-124 (Num.P3.C.026) and g02.E022 (Josh.P3.concept.9).
+
+**Options and support.**
+1. One concept: «וַיַּעַשׂ נֹחַ כְּכֹל אֲשֶׁר צִוָּה אֹתוֹ אֱלֹהִים כֵּן עָשָׂה» (Gen 6:22) and «כְּכֹל אֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה כֵּן עָשׂוּ» (Exod 39:32) are one formula.
+2. Two concepts: g01-029's obedience is Abraham's hearing of YHWH's voice, joined to his faith and named the reason of the oath (Gen 22:16-18 «עֵקֶב אֲשֶׁר שָׁמַעְתָּ בְּקֹלִי»; 26:5); U0123 is the narrator's fixed formula of exact compliance with commands given through Moses.
+
+**Decision and reason.** Two concepts. The record's idea is the obedience of faith in Abraham, and its centre is not the formula. Gen 6:22 is the one place where the formula of U0123 stands in the record, and in that verse the two meet; the verse is a passage for the concept study of U0123 to weigh. It does not join the concepts.
+
+**Change to the list.** None. The concept study of U0123 is to weigh Gen 6:22 (and 7:5).
+
+### D01-50. U0028 and U0078: Abraham's fear of God
+
+**Question.** Whether the fear of God in g01-029 (Gen 22:12) belongs rather to the fear of God (U0078).
+
+**Entries and records.** g01-029; U0078 (whose merged records include Job.P3.concept.1).
+
+**Options and support.**
+1. To U0078: «כִּי־יְרֵא אֱלֹהִים אַתָּה» (Gen 22:12) and «וִירֵא אֱלֹהִים» (Job 1:1) use the same words.
+2. To U0028: in Gen 22 the fear of God is the verdict on the obedience tested, «וְלֹא חָשַׂכְתָּ אֶת־בִּנְךָ», which the record joins to faith.
+
+**Decision and reason.** Gen 22:12 speaks of the concept of U0078: the angel names Abraham by the same description that Job 1:1, 8 gives Job, and the fear of God is an idea the authors return to under that name. The verse stays in g01-029's record, because there it is the verdict on the obedience of faith; it is also a passage of U0078. No unit is divided or merged.
+
+**Change to the list.** None. The concept study of U0078 is to weigh Gen 22:12.
+
+### D01-51. U0031 (within the unit): Zephaniah's calling on the name and taking refuge in the name; the altars
+
+**Question.** Whether Zephaniah's taking refuge in the name (Zeph 3:12), which the Zephaniah record keeps with the calling on the name in one concept, belongs here or to refuge in YHWH (U0099); and whether, as g04 noted, the altars of Genesis are a different centre from the calling as worship.
+
+**Entries and records.** U0031 merges g01-032 (Gen.P3.C.015) and g04.55 (Joel.P3.concept.11, Zeph.P3.concept.18).
+
+**Options and support.**
+1. Here: the Zephaniah record keeps calling (3:9 «לִקְרֹא כֻלָּם בְּשֵׁם יְהוָה») and refuge (3:12 «וְחָסוּ בְּשֵׁם יְהוָה») in one concept.
+2. To U0099: «חָסָה» with YHWH or his name is the verb of refuge in YHWH (Ps 2:12; Nah 1:7).
+
+**Decision and reason.** The unit stands as one concept, and Zeph 3:12 speaks also of U0099. The calling on the name is worship directed to YHWH by his name, whether at an altar (Gen 12:8; 13:4; 26:25), by the remnant in the day of YHWH (Joel 3:5) or by the peoples given a pure lip (Zeph 3:9); the altars are the place of that calling in Genesis, not a different idea. The refuge in the name is another act, named by its own verb, which belongs to the concept of refuge; Zephaniah sets the two side by side in one passage.
+
+**Change to the list.** None. The concept study of U0099 is to weigh Zeph 3:12.
+
+### D01-52. U0033 (within the unit): the ranking above sacrifice, or what is ranked; the three records of g03-sacrifice
+
+**Question.** Whether the concept is the ranking of something above sacrifice or what is ranked (g04 wrote that if the content is the idea, the entries would be related but distinct); whether the Proverbs, Amos and Hosea records of g03-sacrifice are one concept; and whether the rash vow, atonement by loyalty and mercy for confession, which the Proverbs record includes, lie within it.
+
+**Entries and records.** U0033 merges g01-034 (Ps.P3.CON16), g03-sacrifice (Prov.P3.concept.30, Amos.P3.concept.11, Hos.P3.concept.15) and g04.23 (Mic.P3.concept.9).
+
+**Options and support.**
+1. One concept, the ranking: the authors state one preference in one form, taken from 1 Sam 15:22 «הִנֵּה שְׁמֹעַ מִזֶּבַח טוֹב»: «כִּי חֶסֶד חָפַצְתִּי וְלֹא־זָבַח» (Hos 6:6), «עֲשֹׂה צְדָקָה וּמִשְׁפָּט נִבְחָר לַיהוָה מִזָּבַח» (Prov 21:3), «עוֹלָה לֹא תִרְצֶה» with the broken spirit (Ps 51:18-19), the offerings refused and justice asked (Amos 5:21-24), and the question of the offerings answered by «עֲשׂוֹת מִשְׁפָּט וְאַהֲבַת חֶסֶד» (Mic 6:6-8).
+2. Several concepts, by content: listening, loyalty, justice, thanksgiving and a broken spirit differ, and the Hosea record places its concept under knowledge of God and chesed.
+
+**Decision and reason.** One concept, the ranking, not divided. The text's own testimony is the ranking: in each passage YHWH sets something he desires over offerings, in a form the later passages take from the earlier. What is set above sacrifice differs from passage to passage, and those contents are concepts of their own (hearing, U0139; loyalty, U0198; justice, U0254; the knowledge of God, U0308), to which this concept stands related. The Proverbs record's rash vow (Prov 20:25), atonement by loyalty and truth (16:6) and mercy for confession (28:13) do not set anything over sacrifice in their wording; they lie near the concept and are for the concept study to weigh, and they do not divide the record.
+
+**Change to the list.** None.
+
+### D01-53. U0033 and U0228: not sacrifice, and God in heaven and man on earth (Eccl 4:17)
+
+**Question.** Whether Eccl 4:17-5:6 (U0228, g03-heaven) belongs, wholly or in part, to U0033.
+
+**Entries and records.** U0228 is Eccl.P3.concept.15.
+
+**Options and support.**
+1. To U0033: «וְקָרוֹב לִשְׁמֹעַ מִתֵּת הַכְּסִילִים זָבַח» (Eccl 4:17) takes up 1 Sam 15:22 «הִנֵּה שְׁמֹעַ מִזֶּבַח טוֹב», the verse behind Hos 6:6 and Prov 21:3.
+2. Its own concept: the record's centre is the distance of God in heaven from man on earth (5:1 «כִּי הָאֱלֹהִים בַּשָּׁמַיִם וְאַתָּה עַל־הָאָרֶץ»), which governs the whole approach to the house: hearing, few words, paying vows.
+
+**Decision and reason.** Two concepts. Eccl 4:17 is a statement of U0033's ranking in the words of 1 Sam 15:22 and speaks of that concept; but the section as a whole is governed by its own idea, stated as its reason («עַל־כֵּן יִהְיוּ דְבָרֶיךָ מְעַטִּים», 5:1), and that idea is not the ranking. The verse belongs to both; the units stay apart.
+
+**Change to the list.** None. The concept study of U0033 is to weigh Eccl 4:17.
+
+### D01-54. U0034 (within the unit): the acceptable offering in Leviticus and in Malachi
+
+**Question.** Whether g06.92's addition, that acceptance depends on both gift and giver (Mal 2:13, refused for the faithless husband), divides it from g01-035, which excludes acceptance by merit of the offerer apart from the prescribed offering.
+
+**Entries and records.** U0034 merges g01-035 (Lev.P3.concept.7) and g06.92 (Mal.concept.4).
+
+**Options and support.**
+1. One concept: Malachi takes up the law of acceptance in its own words: the blind and the lame (Mal 1:8 «עִוֵּר ... פִּסֵּחַ», after Lev 22:22 «עַוֶּרֶת ... לֹא־תַקְרִיבוּ»), «וּמִנְחָה לֹא־אֶרְצֶה מִיֶּדְכֶם» (Mal 1:10) and «וְלָקַחַת רָצוֹן מִיֶּדְכֶם» (2:13) with «לֹא לְרָצוֹן יִהְיֶה לָכֶם» (Lev 22:20).
+2. Division: Malachi makes the giver's faithfulness a condition of acceptance, which Leviticus does not state.
+
+**Decision and reason.** One concept, not divided. Leviticus too withdraws acceptance for the people's unfaithfulness, «וְלֹא אָרִיחַ בְּרֵיחַ נִיחֹחֲכֶם» (Lev 26:31), which g01-035 holds as the withdrawal; Malachi's refusal of the offering of the faithless is that withdrawal applied, in Leviticus' own terms of acceptance (רָצָה, רָצוֹן). The two books speak of the same acceptance before YHWH and its withdrawal.
+
+**Change to the list.** None.
+
