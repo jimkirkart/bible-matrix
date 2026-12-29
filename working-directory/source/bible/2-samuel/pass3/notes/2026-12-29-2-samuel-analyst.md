@@ -179,3 +179,7 @@ Sirach 2:18 (read from the apocrypha-pseudepigrapha branch with git show, nothin
 ## Step 6. Synopses
 
 synopses.jsonl holds 159 records: 141 passages, 16 sections (S1, S1a-c, S2, S2a-d, S3, S3a-e, S4), the book, and the one-sentence synopsis of the book in the light of the whole. The Pass 2 versions stay where they are (pass2/work/synopses.json and the matrix); these are new versions, not overwrites. Each synopsis says what the unit discloses of YHWH and of man; where later Scripture takes up the unit, the synopsis names the place and says what it discloses. I kept the first hearers' understanding and the later disclosure in separate sentences. Each synopsis names only concepts its own text shows (concepts_named).
+
+## Step 7. Corrections and matters handed on
+
+corrections.jsonl holds 16 records: three verified links lost from the matrix and restored; duplicates and a misplaced span; three far-end verses wrong or missing; non-plain kinds; the null notes of all 23 Pass 2 structure records; the status of the chiasm of 21-24 and of the Hushai placing; the scope of the Pass 2 "inclusio of chs 1 and 22"; and my own error in running-log entry 1. handed-on.jsonl holds 16 matters, listed in the final report. One fix in this step: titles.jsonl 2Sam.tit.11 pointed to readings 2Sam.rd.2 for Heb 1:5; the right record is 2Sam.rd.1. I rewrote the record in place because the file is my own work from this run and has not been reviewed.
