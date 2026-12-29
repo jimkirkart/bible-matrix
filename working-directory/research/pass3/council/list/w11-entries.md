@@ -2,13 +2,13 @@
 
 Pass 3 concept council, last stage. Writer w11, 2026-12-29. The entries follow the order of the batch file `batch-w11.json`. Each entry states one unit: a first-stage entry, or a group of first-stage entries that both members judged "same idea". Other units are named under Belongs to, Contains and Open disagreements by their identifier and by the name of the first-stage entry in that unit that the relation concerns (each unit outside this batch is named in the list by its own writer, who may name it otherwise). First-stage entries are cited as member and identifier (for example g09:18, g10:E86, g11.105, g12.E43). No disagreement is decided here.
 
-### U0725. Death as sleep
+### U0725. Death as sleep (οἱ κοιμώμενοι, "those who sleep")
 
 1. **Name**: Death as sleep (οἱ κοιμώμενοι, "those who sleep").
 2. **Description**: The death of believers is spoken of as sleep, because they will rise and live with the Lord (1 Thess 4:13-15; 5:10).
 3. **Original terms**: κοιμάομαι (koimaomai, "fall asleep"); οἱ κοιμώμενοι, οἱ κοιμηθέντες (hoi koimōmenoi, hoi koimēthentes, "those who sleep, those who have fallen asleep"); καθεύδω (katheudō, "sleep", 1 Thess 5:10).
-4. **Includes and excludes**: Includes 1 Thess 4:13-15; 5:10. Excludes moral sleep (1 Thess 5:6-7), a different figure with the same verb καθεύδω.
-5. **Belongs to**: None recorded. The first-stage entry notes that it is answered by the resurrection (1 Thess 4:16), without recording a broader concept.
+4. **Includes and excludes**: Includes 1 Thess 4:13-15; 5:10. Excludes moral sleep (1 Thess 5:6-7), a different figure with the same verb καθεύδω. The first-stage entry notes that the sleep is answered by the resurrection (1 Thess 4:16), without recording a broader concept.
+5. **Belongs to**: U0377 (Death swallowed up, and the dead who awake from the dust; g04.49) [one member: g09:18].
 6. **Contains**: None.
 7. **Books**: 1 Thessalonians.
 8. **Merged records**: 1Thess.P3.concept.24 (g09:18).
@@ -16,14 +16,14 @@ Pass 3 concept council, last stage. Writer w11, 2026-12-29. The entries follow t
    - From g09:18: the same use stands in 1 Cor 7:39; 11:30; 15:6, 18, 20, 51 and 2 Pet 3:4 ("οἱ πατέρες ἐκοιμήθησαν"), but no record of those books compiled it, so the Books field names 1 Thessalonians only. The record notes that the use is also recorded as an expression; whether it is a concept or an expression is left open.
    - With U0377 (Death swallowed up, and the dead who awake from the dust; g04.49): g09 judged its entry narrower: g04.49 is the dead who sleep in the dust awaking, and its own entry is death spoken of as sleep because of the rising, with the dead named sleepers who will wake at both ends ("περὶ τῶν κοιμωμένων", 1 Thess 4:13; "οὕτως καὶ ὁ θεὸς τοὺς κοιμηθέντας διὰ τοῦ Ἰησοῦ ἄξει σὺν αὐτῷ", 4:14; "וְרַבִּים מִיְּשֵׁנֵי אַדְמַת־עָפָר יָקִיצוּ", Dan 12:2; "הָקִיצוּ וְרַנְּנוּ שֹׁכְנֵי עָפָר", Isa 26:19). Its doubt: g04.49 includes those who wake to reproach (Dan 12:2), while its sleepers are believers only, and its records do not take up Daniel. g04 did not judge the pair.
 
-### U0726. Thanksgiving to God and unceasing prayer for one another
+### U0726. Unceasing prayer for one another, with thanksgiving (ἀδιαλείπτως προσεύχεσθε; ἐν παντὶ τῇ προσευχῇ καὶ τῇ δεήσει μετ’ εὐχαριστίας)
 
 1. **Name**: Unceasing prayer for one another, with thanksgiving (ἀδιαλείπτως προσεύχεσθε; ἐν παντὶ τῇ προσευχῇ καὶ τῇ δεήσει μετ’ εὐχαριστίας).
 2. **Description**: The apostles pray without ceasing and give thanks to God always for the church, for its faith, knowledge and walk, and the church, commanded to pray and give thanks as God's will, prays persevering and watchful for the apostles and for the course of the word, bringing every request to God, who answers with his peace, his presence and his gifts (1 Thess 1:2; 5:17-18, 25; 2 Thess 3:1; Phil 1:3-4, 9, 19; 4:6-7; Col 1:3, 9; 4:2-4, 12; Phlm 4, 22).
 3. **Original terms**: προσεύχομαι / προσευχή (proseuchomai / proseuchē, "pray / prayer"); δέησις (deēsis, "supplication"); εὐχαριστέω (eucharisteō, "give thanks"); εὐχαριστεῖν ὀφείλομεν (eucharistein opheilomen, "we ought to give thanks"); μετ’ εὐχαριστίας (met’ eucharistias, "with thanksgiving"); ἀδιαλείπτως (adialeiptōs, "unceasingly"); πάντοτε (pantote, "always"); προσεύχεσθε περὶ ἡμῶν (proseuchesthe peri hēmōn, "pray for us"); προσκαρτερέω (proskartereō, "persevere"); γρηγοροῦντες ἐν αὐτῇ (grēgorountes en autē, "watching in it"); ἀγωνιζόμενος ἐν ταῖς προσευχαῖς (agōnizomenos en tais proseuchais, "striving in prayers", Col 4:12); ἡ εἰρήνη τοῦ θεοῦ (hē eirēnē tou theou, "the peace of God"); ὁ θεὸς τῆς εἰρήνης (ho theos tēs eirēnēs, "the God of peace"); διὰ τῶν προσευχῶν ὑμῶν χαρισθήσομαι ὑμῖν (dia tōn proseuchōn hymōn charisthēsomai hymin, "through your prayers I will be granted to you", Phlm 22).
 4. **Includes and excludes**: Includes the apostles' thanks and prayer for the church and the church's prayer for the apostles and for the word's course (1 Thess 1:2; 2:13; 3:9-10; 5:17-18, 25; 2 Thess 1:3, 11; 2:13; 3:1, which takes up 1 Thess 5:25), prayer for the opening of a door for the word (Col 4:3), and the peace of God that guards hearts and thoughts (Phil 4:7). Excludes thanksgiving to men; prayer as a single act; prayer as a means of manipulating outcomes or as a work that compels God; prayer to angels or powers; peace as the absence of conflict only. Lies near U0818 (Thanksgiving; g10:E94), which the Colossians analyst compiled apart. The two entries differ in what they include: g09:21 holds thanksgiving and prayer as one idea, while g10:E86 holds the prayer and leaves thanksgiving to E94 (see Open disagreements).
-5. **Belongs to**: None recorded in the first-stage entries or by agreement.
-6. **Contains**: None recorded.
+5. **Belongs to**: U0520 (Prayer to God who hears and gives; g07.E08, g08.E67, g11.074) [disputed: g09:21].
+6. **Contains**: U0818 (Thanksgiving; g10:E94) [disputed: g09:21].
 7. **Books**: 1 Thessalonians, 2 Thessalonians, Philippians, Colossians, Philemon.
 8. **Merged records**: 1Thess.P3.concept.30, 2Thess.P3.concept.22 (g09:21); Phil.P3.C.023, Col.concept.27, Phlm.P3.concept.18 (g10:E86).
 9. **Open disagreements**:
@@ -33,19 +33,20 @@ Pass 3 concept council, last stage. Writer w11, 2026-12-29. The entries follow t
    - With U0520, concerning g10:E86 and g07.E08: g10 judged related but distinct: both are prayer to God who hears and gives (Jas 1:5-6; 5:13-18; Luke 11:9-13; 18:1 "πρὸς τὸ δεῖν πάντοτε προσεύχεσθαι"; Phil 4:6; Col 4:2), but g07.E08 is prayer and God's hearing as a whole and E86 the mutual prayer of apostle and church and God's answer with his peace; its doubt: Jas 5:16 ("εὔχεσθε ὑπὲρ ἀλλήλων") is mutual prayer as in E86, and g07.E08 may be judged broader. g07 judged the same idea: Phil 4:6 ("ἐν παντὶ τῇ προσευχῇ καὶ τῇ δεήσει ... τὰ αἰτήματα ὑμῶν γνωριζέσθω πρὸς τὸν θεόν") and Col 4:2 name prayer to God who answers, made in every condition and persevering, as Jas 5:13, Luke 18:1 and 21:36; its doubt: E86 centres prayer for one another with thanksgiving, g07.E08 asking God who gives, and E86 may be judged narrower.
    - With U0520, concerning g10:E86 and g11.074: g10 judged related but distinct: both are the church's persevering prayer with thanksgiving, with the same verb προσκαρτερέω (Acts 1:14; 1 Tim 2:1; Col 4:2; Phil 4:6), but g11.074 is prayer as a whole, including Jesus' own, and E86 prayer for one another; g11.074 may be judged broader. g11 judged the same idea: prayer for one another with thanksgiving, persevering and watchful (Col 4:2; Phil 4:6), against prayers and thanksgivings for all (1 Tim 2:1), watching and praying (Mark 14:38) and the church praying for Peter (Acts 12:5).
 
-### U0727. Joy
+### U0727. Joy; "rejoice in the Lord always" (χαίρετε ἐν κυρίῳ πάντοτε)
 
 1. **Name**: Joy; "rejoice in the Lord always" (χαίρετε ἐν κυρίῳ πάντοτε).
 2. **Description**: Joy given by the Holy Spirit in affliction, the apostle's joy in the church before God and at the coming, and joy commanded to the church always, shared between apostle and church and grounded in the Lord, the gospel and the church rather than in circumstances (1 Thess 1:6; 2:19-20; 3:9; 5:16; Phil 1:4, 18, 25; 2:2, 17-18; 3:1; 4:1, 4, 10).
 3. **Original terms**: χαρά (chara, "joy"); χαίρω (chairō, "rejoice"); συγχαίρω (synchairō, "rejoice with"); χαίρετε ἐν κυρίῳ (chairete en kyriō, "rejoice in the Lord"); χαρὰ καὶ στέφανός μου (chara kai stephanos mou, "my joy and crown").
 4. **Includes and excludes**: Includes joy in affliction given by the Spirit (1 Thess 1:6), joy joined to suffering (Phil 2:17), the apostles' joy in the church (1 Thess 2:19-20; 3:9; Phil 4:1) and joy commanded always (1 Thess 5:16; Phil 4:4). Excludes ease or the absence of suffering; joy grounded in circumstances; pleasure apart from the Lord. Lies near: Col 1:24 ("I rejoice in my sufferings", in g10:E44), Phlm 7 ("I had much joy", in g10:E22) and Rom 5:3 (boasting in afflictions, in g10:E27), each recorded in other entries.
-5. **Belongs to**: None recorded.
-6. **Contains**: U0597 (Joy made full, and joy over children walking in the truth; g08.E05), by agreement of g08 and g09 (g09:22 broader than g08.E05). g08 also judged g08.E05 narrower than g10:E84, which g10 judged related but distinct (see Open disagreements).
+5. **Belongs to**: None.
+6. **Contains**: U0597 (Joy made full, and joy over children walking in the truth; g08.E05) [agreed].
 7. **Books**: 1 Thessalonians, Philippians.
 8. **Merged records**: 1Thess.P3.concept.31 (g09:22); Phil.P3.C.009 (g10:E84).
 9. **Open disagreements**:
    - From g09:22: joy in affliction recurs in 2 Cor 6:10; 7:4; 8:2 within other records; no 2 Corinthians record compiled it.
    - With U0597 (Joy made full, and joy over children walking in the truth; g08.E05), concerning g10:E84: g08 judged its entry narrower: Phil 2:2 ("πληρώσατέ μου τὴν χαρὰν ἵνα τὸ αὐτὸ φρονῆτε") and 4:1 ("χαρὰ καὶ στέφανός μου, οὕτως στήκετε ἐν κυρίῳ") are the apostle's joy made full by the believers' faithfulness, as 2 John 12 and 3 John 4, and E84 is broader, joy in the Lord in every state (Phil 4:4); its doubt: its entry includes joy made full in meeting face to face (2 John 12), which Philippians does not state. g10 judged related but distinct: both are the apostle's joy in the church, made full, with the same "fill my joy" (1 John 1:4; 2 John 4; 3 John 4; Phil 2:2; 4:1), but g08.E05 is joy over children walking in truth and E84 joy in the Lord in every state; its doubt: Phil 2:2 makes the joy full by the church's one mind, 2 John 4 by its walking in truth.
+   - On the agreed relation with U0597: g09 judged g09:22 broader than g08.E05 and g08 judged g08.E05 narrower; for the pair g10:E84 and g08.E05 the members judged differently, as stated above.
 
 ### U0728. Being established (στηρίζω): made firm, and the unstable
 
@@ -53,156 +54,160 @@ Pass 3 concept council, last stage. Writer w11, 2026-12-29. The entries follow t
 2. **Description**: Believers are made firm in faith and in the truth by the apostles' ministry and by the faithful Lord, who establishes and guards them, so that they stand and are not shaken or carried away, while the unstable are baited and fall (1 Thess 3:2-3, 13; 2 Thess 2:17; 3:3; 2 Pet 1:12; 2:14; 3:16-17).
 3. **Original terms**: στηρίζω (stērizō, "establish, make firm"); στήκετε ἐν κυρίῳ (stēkete en kyriō, "you stand in the Lord"); πιστὸς δέ ἐστιν ὁ κύριος, ὃς στηρίξει ὑμᾶς καὶ φυλάξει (pistos de estin ho kyrios, hos stērixei hymas kai phylaxei, "the Lord is faithful, who will establish and guard you"); κατευθύνειν τὰς καρδίας (kateuthynein tas kardias, "to direct the hearts"); βέβαιος (bebaios, "firm"); στηριγμός / ἀστήρικτος (stērigmos / astēriktos, "firm footing / unstable"); σαίνεσθαι (sainesthai, "to be shaken").
 4. **Includes and excludes**: Includes 1 Thess 3:2-3, 8, 13; 2 Thess 2:15, 17; 3:3, 5, which take up 1 Thess 3:2, 11, 13 and 5:24; 2 Pet 1:10, 12, 19; 2:14; 3:16-17. Excludes firmness of human resolve alone; bodily or social security; the readers' own standing as an act apart from the Lord's establishing (the 2 Thessalonians record excludes 2:15 "στήκετε" as their response).
-5. **Belongs to**: None recorded.
-6. **Contains**: None recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: 1 Thessalonians, 2 Thessalonians, 2 Peter.
 8. **Merged records**: 1Thess.P3.concept.36, 2Thess.P3.concept.15, 2Pet.P3.concept.28 (g09:26).
 9. **Open disagreements**:
    - From g09:26: the placement of 2Thess.P3.concept.15, whose name begins "The faithfulness of the Lord"; g09 merged it here and not into U0713 (The faithfulness of God; g09:8.1, g12.E17). Kept open.
    - From g09:26: the merge across authors, 2 Peter (στηρίζω, βέβαιος, ἀστήρικτος) with 1 and 2 Thessalonians. 1 Cor 1:8 and 2 Cor 1:21 ("βεβαιώσει"; "ὁ βεβαιῶν") are in no record of this concept.
 
-### U0729. Not repaying evil for evil
+### U0729. Not repaying evil for evil (μή τις κακὸν ἀντὶ κακοῦ τινι ἀποδῷ)
 
 1. **Name**: Not repaying evil for evil (μή τις κακὸν ἀντὶ κακοῦ τινι ἀποδῷ).
 2. **Description**: Believers do not retaliate but always pursue what is good toward one another and toward all (1 Thess 5:15).
 3. **Original terms**: κακὸν ἀντὶ κακοῦ ἀποδιδόναι (kakon anti kakou apodidonai, "to repay evil for evil"); τὸ ἀγαθὸν διώκετε (to agathon diōkete, "pursue the good").
 4. **Includes and excludes**: Includes 1 Thess 5:15, a command stated in the same words in Rom 12:17 and 1 Pet 3:9. Excludes God's just repayment (1 Thess 4:6; 2 Thess 1:6), which is his.
-5. **Belongs to**: U0011 (Judgment that matches the sin; g01-011, g02.E055, g03 `g03-repayment`, g04.11, G05-086), by agreement of g03 and g09: g03 judged `g03-repayment` broader, the bar on repaying evil being a part of YHWH's returning each man's deed on him (Prov 20:22; 24:29), and g09 judged its entry narrower. Both members record the doubt that 1 Thess 5:15 does not ground the bar in YHWH's repaying, as Prov 20:22 does, so that the two may be judged related but distinct; the first-stage entry itself excludes God's repayment (see Open disagreements).
-6. **Contains**: None recorded.
+5. **Belongs to**: U0011 (Judgment that matches the sin; g01-011, g02.E055, g03 `g03-repayment`, g04.11, G05-086) [agreed]; U0067 (Love of neighbour as oneself, and love of enemies; g01-068, g07.E37, g08.E10, g11.031) [one member: g09:27].
+6. **Contains**: None.
 7. **Books**: 1 Thessalonians.
 8. **Merged records**: 1Thess.P3.concept.38 (g09:27).
 9. **Open disagreements**:
    - From g09:27: stated once in the five books of g09; 1 Cor 4:12-13 ("λοιδορούμενοι εὐλογοῦμεν") and 1 Cor 6:7 are in no record of this concept.
    - Writer's note, not dividing anything: the agreed relation to U0011 sets this command under God's repaying in kind, while the first-stage entry excludes God's just repayment from the concept and both judging members doubt the ground; the relation stands as agreed and the doubt is recorded for the project director.
-   - With U0067 ("You shall love your neighbour as yourself"; g01-068, g07.E37, g08.E10, g11.031): g09 judged its entry narrower than g07.E37: love of neighbour and of enemies includes not returning evil for evil, with κακὸν ἀντὶ κακοῦ and ἀποδίδωμι at both ends ("ὁρᾶτε μή τις κακὸν ἀντὶ κακοῦ τινι ἀποδῷ", 1 Thess 5:15; "μὴ ἀποδιδόντες κακὸν ἀντὶ κακοῦ ἢ λοιδορίαν ἀντὶ λοιδορίας", 1 Pet 3:9; "ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν", Luke 6:27). Its doubt: Rom 12:17 has the same words, but no g10 entry holds it. g07 did not judge the pair.
+   - With U0067 (Love of neighbour as oneself, and love of enemies; g01-068, g07.E37, g08.E10, g11.031): g09 judged its entry narrower than g07.E37: love of neighbour and of enemies includes not returning evil for evil, with κακὸν ἀντὶ κακοῦ and ἀποδίδωμι at both ends ("ὁρᾶτε μή τις κακὸν ἀντὶ κακοῦ τινι ἀποδῷ", 1 Thess 5:15; "μὴ ἀποδιδόντες κακὸν ἀντὶ κακοῦ ἢ λοιδορίαν ἀντὶ λοιδορίας", 1 Pet 3:9; "ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν", Luke 6:27). Its doubt: Rom 12:17 has the same words, but no g10 entry holds it. g07 did not judge the pair.
+   - On the agreed relation with U0011: g03 judged `g03-repayment` broader, the bar on repaying evil being a part of YHWH's returning each man's deed on him (Prov 20:22; 24:29), and g09 judged its entry narrower. Both members record the doubt that 1 Thess 5:15 does not ground the bar in YHWH's repaying, as Prov 20:22 does, so that the two may be judged related but distinct.
 
-### U0730. Lawlessness (ἀνομία): its mystery and the man of lawlessness
+### U0730. The mystery of lawlessness and the man of lawlessness (τὸ μυστήριον τῆς ἀνομίας; ὁ ἄνθρωπος τῆς ἀνομίας)
 
 1. **Name**: The mystery of lawlessness and the man of lawlessness (τὸ μυστήριον τῆς ἀνομίας; ὁ ἄνθρωπος τῆς ἀνομίας).
 2. **Description**: Lawlessness is already at work in hidden form and will be embodied in one man, revealed in his own time after the apostasy and the removal of what restrains, who comes by the working of Satan, opposes and exalts himself above every god, and whom the Lord Jesus destroys at his coming (2 Thess 2:3-9).
 3. **Original terms**: ἀνομία (anomia, "lawlessness"); ὁ ἄνθρωπος τῆς ἀνομίας (ho anthrōpos tēs anomias, "the man of lawlessness"); τὸ μυστήριον τῆς ἀνομίας (to mystērion tēs anomias, "the mystery of lawlessness"); ὁ ἄνομος (ho anomos, "the lawless one"); ἡ ἀποστασία (hē apostasia, "the apostasy"); τὸ κατέχον, ὁ κατέχων (to katechon, ho katechōn, "what restrains, he who restrains").
 4. **Includes and excludes**: Includes 2 Thess 2:3-9, with Isa 11:4. Excludes the disorderly walk of 2 Thess 3:6-11 (a different word and fault), and any identification of the figure, the restrainer or the temple (handed on, 2Thess H-04).
-5. **Belongs to**: None recorded.
-6. **Contains**: U0434 (Exalting oneself above every god and declaring oneself God; g09:29.1), from the Contains field of g09:29.
+5. **Belongs to**: None.
+6. **Contains**: U0434 (Exalting oneself above every god and declaring oneself God; g09:29.1) [recorded: g09:29]; U0349 (The arrogant ruler; g04.29.5) [disputed: g04.29.5].
 7. **Books**: 2 Thessalonians.
 8. **Merged records**: 2Thess.P3.concept.06 (g09:29).
 9. **Open disagreements**:
    - From g09:29: whether later Scripture takes it up (1 John 2:18, 22; 4:3; Rev 13; 19:20) is handed on (2Thess H-07). 2 Cor 6:14 "ἀνομία" is in no record of this concept.
    - With U0349 (The arrogant ruler; g04.29.5): g09 judged the same idea: both are the last ruler who sets himself against God, exalts himself above every god, and is ended by God's own act ("ὁ ἀντικείμενος καὶ ὑπεραιρόμενος ἐπὶ πάντα λεγόμενον θεὸν ἢ σέβασμα", 2 Thess 2:4; "ὃν ὁ κύριος Ἰησοῦς ἀνελεῖ τῷ πνεύματι τοῦ στόματος αὐτοῦ", 2:8; "וְיִתְרוֹמֵם וְיִתְגַּדֵּל עַל־כָּל־אֵל", Dan 11:36), and its record names Dan 11:36 as the source of 2 Thess 2:4; its doubt: its entry centres on lawlessness already at work as a mystery and embodied in one man, g04.29.5 on the ruler of Daniel's visions, leaving open whether the three are one (H-Dan-06), and its entry has the restrainer (2:6-7), which Daniel does not. g04 judged its entry narrower: 2 Thess 2:4 is within g09:29, the man of lawlessness whom the Lord destroys at his coming, as Dan 8:25 ("וּבְאֶפֶס יָד יִשָּׁבֵר"), while g09:29 also holds the mystery of lawlessness already at work, which Daniel does not have.
 
-### U0731. The Lord glorified in his saints, and they in him
+### U0731. The Lord glorified in his saints, and they in him (ἐνδοξασθῆναι ἐν τοῖς ἁγίοις αὐτοῦ ... καὶ ὑμεῖς ἐν αὐτῷ)
 
 1. **Name**: The Lord glorified in his saints, and they in him (ἐνδοξασθῆναι ἐν τοῖς ἁγίοις αὐτοῦ ... καὶ ὑμεῖς ἐν αὐτῷ).
 2. **Description**: At his coming the Lord Jesus is glorified in his saints and marvelled at in all who believed, his name is glorified in them and they in him, and they are called to obtain his glory (2 Thess 1:10-12; 2:14).
 3. **Original terms**: ἐνδοξασθῆναι ἐν τοῖς ἁγίοις αὐτοῦ (endoxasthēnai en tois hagiois autou, "to be glorified in his saints"); θαυμασθῆναι (thaumasthēnai, "to be marvelled at"); ὅπως ἐνδοξασθῇ τὸ ὄνομα τοῦ κυρίου ... ἐν ὑμῖν, καὶ ὑμεῖς ἐν αὐτῷ (hopōs endoxasthē to onoma tou kyriou ... en hymin, kai hymeis en autō, "that the name of the Lord be glorified in you, and you in him"); περιποίησις δόξης (peripoiēsis doxēs, "obtaining of glory").
 4. **Includes and excludes**: Includes 2 Thess 1:9-12; 2:14; 3:1, with Ps 88:8 and 67:36 LXX and Isa 66:5. Excludes any glory of the lawless one, and human boasting.
-5. **Belongs to**: None recorded.
-6. **Contains**: None recorded.
+5. **Belongs to**: U0845 (Glory and glorification; g11.021) [disputed: g09:31].
+6. **Contains**: None.
 7. **Books**: 2 Thessalonians.
 8. **Merged records**: 2Thess.P3.concept.11 (g09:31).
 9. **Open disagreements**:
    - From g09:31: whether this entry and U0764 (The glory of the Lord beheld with unveiled face, and the change into his image; g09:64.2, record 2Cor.CO6) are one concept, the believers' share in the Lord's glory. For one: 2 Thess 1:12 "καὶ ὑμεῖς ἐν αὐτῷ" and 2 Cor 3:18 "μεταμορφούμεθα ἀπὸ δόξης εἰς δόξαν". For two: the 2 Thessalonians record places the glory at the coming, while the 2 Corinthians record places it in the present and excludes the future glory of 2 Cor 4:17. Who "his holy ones" are (1:10) is handed on (2Thess H-11).
    - With U0845 (Glory and glorification; g11.021): g09 judged its entry narrower: g11.021 is glory and glorification of the Father and the Son and given to the disciples, its own one part, the Son glorified in those who are his and they given glory at both ends (2 Thess 1:10, 12; "καὶ δεδόξασμαι ἐν αὐτοῖς", John 17:10; "κἀγὼ τὴν δόξαν ἣν δέδωκάς μοι δέδωκα αὐτοῖς", 17:22); its doubt: its entry sets it at the coming, John in the hour and in the disciples now, and if time is the mark the relation is related but distinct. g11 judged related but distinct: the same mutual glory of the Lord and his own, but g09:31 is placed at the coming and g11.021 in the hour of the cross and the return to the Father; it allows that the director may prefer "own is broader".
 
-### U0732. God's grace moving the gift for the saints, and equality
+### U0732. The grace of God given in the churches, and equality (ἡ χάρις τοῦ θεοῦ ἡ δεδομένη ἐν ταῖς ἐκκλησίαις; ἰσότης)
 
 1. **Name**: The grace of God given in the churches, and equality (ἡ χάρις τοῦ θεοῦ ἡ δεδομένη ἐν ταῖς ἐκκλησίαις; ἰσότης).
 2. **Description**: God's grace given to the churches turns poverty into generosity, after the grace of the Lord Jesus who became poor, so that the gift for the saints makes equality and overflows in thanks and glory to God (2 Cor 8:1-9:15).
 3. **Original terms**: ἡ χάρις τοῦ θεοῦ ἡ δεδομένη ἐν ταῖς ἐκκλησίαις (hē charis tou theou hē dedomenē en tais ekklēsiais, "the grace of God given in the churches"); κοινωνία τῆς διακονίας (koinōnia tēs diakonias, "sharing in the service"); ἰσότης (isotēs, "equality"); ἁπλότης (haplotēs, "generosity, singleness"); ἱλαρὸς δότης (hilaros dotēs, "a cheerful giver"); εὐλογία (eulogia, "blessing, bountiful gift").
 4. **Includes and excludes**: Includes 2 Cor 8:1-9:15, with Exod 16:18 at 8:15 and Ps 111:9 LXX at 9:9, and the instruction of 1 Cor 16:1-4. Excludes giving under compulsion or as extortion (2 Cor 9:5, 7), and Paul's refusal of support from Corinth (2 Cor 11:7-11).
-5. **Belongs to**: U0594 (The grace (χάρις) of God and of the Lord Jesus Christ; g09:32 with g07.E110, g08.E69, g10:E09, g11.053, g12.E36), as g09 placed it beneath its entry 32: 2 Cor 8:1 "τὴν χάριν τοῦ θεοῦ τὴν δεδομένην" has the wording of 1 Cor 1:4 "τῇ χάριτι τοῦ θεοῦ τῇ δοθείσῃ", and the record makes the three senses of χάρις in chapters 8-9 one movement. The book analyst's record names no broader concept; the placement is the member's.
-6. **Contains**: None recorded.
+5. **Belongs to**: U0594 (The grace (χάρις) of God and of the Lord Jesus Christ; g09:32 with g07.E110, g08.E69, g10:E09, g11.053, g12.E36) [recorded: g09:32.1].
+6. **Contains**: None.
 7. **Books**: 2 Corinthians.
 8. **Merged records**: 2Cor.CO15 (g09:32.1).
-9. **Open disagreements**: None recorded.
+9. **Open disagreements**:
+   - The placement beneath U0594 is the member's, written in the Belongs to field of g09:32.1 ("by this member"): 2 Cor 8:1 "τὴν χάριν τοῦ θεοῦ τὴν δεδομένην" has the wording of 1 Cor 1:4 "τῇ χάριτι τοῦ θεοῦ τῇ δοθείσῃ", and the record makes the three senses of χάρις in chapters 8-9 one movement. The book analyst's record names no broader concept.
+   - With U0782 (The willing good, not by compulsion; g10:E29): g09 and g10 both judged g09:32.1 and g10:E29 related but distinct, as stated under U0782; the units stay separate.
 
-### U0733. God's power and his precious promises
+### U0733. The divine power and the precious and greatest promises (ἡ θεία δύναμις; τὰ τίμια καὶ μέγιστα ἐπαγγέλματα)
 
-1. **Name**: The divine power and the precious and very great promises (ἡ θεία δύναμις; τὰ τίμια καὶ μέγιστα ἐπαγγέλματα).
+1. **Name**: The divine power and the precious and greatest promises (ἡ θεία δύναμις; τὰ τίμια καὶ μέγιστα ἐπαγγέλματα).
 2. **Description**: God's divine power has given all things for life and godliness, and his promises: that believers come to share the divine nature, that the Lord will come, and that there will be new heavens and a new earth (2 Pet 1:3-4; 3:4, 9, 13).
-3. **Original terms**: ἡ θεία δύναμις (hē theia dynamis, "the divine power"); τὰ τίμια καὶ μέγιστα ἐπαγγέλματα (ta timia kai megista epangelmata, "the precious and very great promises"); ἐπαγγελία (epangelia, "promise"); θείας κοινωνοὶ φύσεως (theias koinōnoi physeōs, "sharers of divine nature").
+3. **Original terms**: ἡ θεία δύναμις (hē theia dynamis, "the divine power"); τὰ τίμια καὶ μέγιστα ἐπαγγέλματα (ta timia kai megista epangelmata, "the precious and greatest promises"); ἐπαγγελία (epangelia, "promise"); θείας κοινωνοὶ φύσεως (theias koinōnoi physeōs, "sharers of divine nature").
 4. **Includes and excludes**: Includes 2 Pet 1:3-4; 3:4, 9, 13, and the sharing in the divine nature of 1:4 as the purpose of the promises. Excludes human promises, such as the false teachers' promise of freedom (2:19), set against God's; and becoming God or divine in substance, which 1:4 does not say.
-5. **Belongs to**: None recorded.
-6. **Contains**: None recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: 2 Peter.
 8. **Merged records**: 2Pet.P3.concept.3, 2Pet.P3.concept.4 (g09:34).
 9. **Open disagreements**:
    - From g09:34: 2Pet.P3.concept.4 ("sharing in the divine nature") is merged here and not written as an entry of its own, because it is stated once (1:4), the letter returns only to its opposite (φθορά), and the other Scripture its record cites is observation only; a single statement is part of a concept, not a concept. Kept open.
    - From g09:34: God's promises in 2 Cor 1:20 and 7:1 are in U0713 (The faithfulness of God; g09:8.1, record 2Cor.CO8, with g12.E17). Whether the promises are one concept with God's faithfulness is kept open.
 
-### U0734. Escape from the corruption (φθορά) that is in the world through desire
+### U0734. Escaping the corruption that is in the world through desire (ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς)
 
 1. **Name**: Escaping the corruption that is in the world through desire (ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς).
 2. **Description**: The world's corruption through desire, with its defilements, which believers have escaped, which masters the false teachers as its slaves and destroys them, and into which some who escaped are entangled again (2 Pet 1:4; 2:10, 12, 18-20).
 3. **Original terms**: φθορά, φθείρω (phthora, phtheirō, "corruption, to corrupt"); ἀποφεύγω (apopheugō, "escape"); μίασμα, μιασμός (miasma, miasmos, "defilement").
 4. **Includes and excludes**: Includes 2 Pet 1:4; 2:10, 12, 18-20. Excludes physical decay as such, and the end of the world by fire. The φθορά of 1 Cor 15:42, 50 (the perishable body) is a different idea and in no record of this concept.
-5. **Belongs to**: None recorded.
-6. **Contains**: U0735 (Freedom promised, and slavery to corruption; g09:35.1); U0658 (Turning back after knowing the way; g09:35.2), from the Contains field of g09:35.
+5. **Belongs to**: None.
+6. **Contains**: U0735 (Freedom promised, and slavery to corruption; g09:35.1) [recorded: g09:35]; U0658 (Turning back after knowing the way; g09:35.2) [recorded: g09:35].
 7. **Books**: 2 Peter.
 8. **Merged records**: 2Pet.P3.concept.5 (g09:35).
 9. **Open disagreements**: None recorded.
 
-### U0735. Freedom promised, and slavery to corruption
+### U0735. Freedom promised by slaves of corruption (ἐλευθερίαν ... ἐπαγγελλόμενοι, αὐτοὶ δοῦλοι ὑπάρχοντες τῆς φθορᾶς)
 
 1. **Name**: Freedom promised by slaves of corruption (ἐλευθερίαν ... ἐπαγγελλόμενοι, αὐτοὶ δοῦλοι ὑπάρχοντες τῆς φθορᾶς).
 2. **Description**: The false teachers promise freedom while they are themselves slaves of corruption, for a man is enslaved to whatever overcomes him (2 Pet 2:19-20).
-3. **Original terms**: ἐλευθερία (eleutheria, "freedom"); δοῦλοι τῆς φθορᾶς (douloi tēs phthoras, "slaves of corruption"); ᾧ γάρ τις ἥττηται, τούτῳ δεδούλωται (hō gar tis hēttētai, toutō dedoulōtai, "by what one is overcome, to that he is enslaved").
+3. **Original terms**: ἐλευθερία (eleutheria, "freedom"); δοῦλοι τῆς φθορᾶς (douloi tēs phthoras, "slaves of corruption"); ᾧ γάρ τις ἥττηται, τούτῳ καὶ δεδούλωται (hō gar tis hēttētai, toutō kai dedoulōtai, "by what one is overcome, to that he is also enslaved").
 4. **Includes and excludes**: Includes 2 Pet 2:19-20, set against Peter the slave of Jesus Christ (1:1) and the Master who bought them (2:1). Excludes the believers' service of God as δοῦλοι (2 Pet 1:1); the freedom of the believer in 1 Cor 6:12; 9:1, 19, and the freedom of the Spirit in 2 Cor 3:17, which are other entries.
-5. **Belongs to**: U0734 (Escape from the corruption (φθορά) that is in the world through desire; g09:35): the record 2Pet.P3.concept.6 belongs to 2Pet.P3.concept.5.
-6. **Contains**: None recorded.
+5. **Belongs to**: U0734 (Escape from the corruption (φθορά) that is in the world through desire; g09:35) [recorded: g09:35.1].
+6. **Contains**: None.
 7. **Books**: 2 Peter.
 8. **Merged records**: 2Pet.P3.concept.6 (g09:35.1).
 9. **Open disagreements**: None recorded.
 
-### U0736. Growth: supplying faith with virtue
+### U0736. Supplying in faith excellence (ἐπιχορηγήσατε ἐν τῇ πίστει ὑμῶν τὴν ἀρετήν), and growing in grace and knowledge
 
 1. **Name**: Supplying in faith excellence (ἐπιχορηγήσατε ἐν τῇ πίστει ὑμῶν τὴν ἀρετήν), and growing in grace and knowledge.
 2. **Description**: Believers, given all things by God, are to supply in their faith with all diligence excellence, knowledge, self-control, endurance, godliness, brotherly affection and love, so that they are fruitful, do not stumble and grow in grace and knowledge (2 Pet 1:5-10; 3:14, 18).
 3. **Original terms**: ἐπιχορηγέω (epichorēgeō, "supply"); σπουδή, σπουδάζω (spoudē, spoudazō, "diligence, be diligent"); ἀρετή (aretē, "excellence"); ἐγκράτεια (enkrateia, "self-control"); αὐξάνω (auxanō, "grow"); οὐκ ἀργοὺς οὐδὲ ἀκάρπους (ouk argous oude akarpous, "not idle nor unfruitful").
 4. **Includes and excludes**: Includes 2 Pet 1:5-10; 3:14, 18. Excludes any means of earning the gift: the gift is given first (1:3-4) and the entrance is supplied by God (1:11).
-5. **Belongs to**: None recorded.
-6. **Contains**: None recorded.
+5. **Belongs to**: None.
+6. **Contains**: U0909 (Self-control; g12.E44) [one member: g09:36].
 7. **Books**: 2 Peter.
 8. **Merged records**: 2Pet.P3.concept.7 (g09:36).
 9. **Open disagreements**:
    - From g09:36: the growth of faith and love in 2 Thess 1:3 ("ὑπεραυξάνει ... πλεονάζει") and "περισσεύητε μᾶλλον" in 1 Thess 4:1, 10 are in other entries; whether growth is one concept across the books is kept open.
    - With U0909 (Self-control; g12.E44): g09 judged its entry broader: g12.E44 is self-control, its own growth through a chain of virtues of which self-control is one ("σωφρόνως καὶ δικαίως καὶ εὐσεβῶς ζήσωμεν", Titus 2:12; "ἐν δὲ τῇ γνώσει τὴν ἐγκράτειαν, ἐν δὲ τῇ ἐγκρατείᾳ τὴν ὑπομονήν", 2 Pet 1:6). Its doubt: g12.E44's word is σωφροσύνη and its own ἐγκράτεια, both mastery of desire; if the words are held as two ideas, the relation is related but distinct. g12 did not judge the pair.
 
-### U0737. Godliness and ungodliness (εὐσέβεια, ἀσέβεια)
+### U0737. Godliness (εὐσέβεια), and ungodliness (ἀσέβεια)
 
 1. **Name**: Godliness (εὐσέβεια), and ungodliness (ἀσέβεια).
 2. **Description**: Godliness is the reverence toward God that orders the whole of life, which his power provides for, the grace of God trains for and the truth and sound teaching accord with, and which fits those who await the day, set against ungodliness and the ungodly on whom his judgements fall, and against those who take godliness as a means of gain (2 Pet 1:3, 6; 3:7, 11; 1 Tim 2:2; 3:16; 4:7-8; 6:3, 5-6; Titus 1:1; 2:12).
-3. **Original terms**: εὐσέβεια, εὐσεβής (eusebeia, eusebēs, "godliness, godly"); εὐσεβῶς (eusebōs, "godly"); εὐσεβέω (eusebeō, "show godliness", 1 Tim 5:4); θεοσέβεια (theosebeia, "reverence for God", 1 Tim 2:10); ἡ κατ’ εὐσέβειαν διδασκαλία (hē kat’ eusebeian didaskalia, "the teaching that accords with godliness"); πορισμός (porismos, "gain"); ἀσέβεια, ἀσεβής (asebeia, asebēs, "ungodliness, ungodly").
-4. **Includes and excludes**: Includes 2 Pet 1:3, 6; 2:5-6, 9; 3:7, 11, with Gen 18:23-25; godliness learned by training, shown first toward one's own household, with promise of the life now and to come, and the teaching that accords with it, and its counterfeit as gain (1 Tim 2:2; 3:16; 4:7-8; 5:4; 6:3, 5-6, 11); the truth according to godliness and grace training us to renounce ungodliness and live godly in the present age (Titus 1:1; 2:12). Excludes religious practice as such and outward piety or religious form without the life (compare Titus 1:16), and bodily training, which profits little (1 Tim 4:8). Lies near, in 2 Timothy, which compiled no concept of godliness: the form of godliness whose power is denied (3:5, g12.E26), living godly and persecuted (3:12, g12.E09) and the advance into ungodliness (2:16, g12.E20). The entries differ in what they hold of ungodliness: g09:37 holds godliness and ungodliness with the judgement on the ungodly as one concept; g11.105 holds godliness only; g12.E43 names ungodliness as what grace trains us to renounce.
-5. **Belongs to**: None recorded.
-6. **Contains**: U0842 (The mystery of the faith and of godliness; g11.016), from the Contains field of g11.105 (the analyst's placement; written there under g11.014).
+3. **Original terms**: εὐσέβεια, εὐσεβής (eusebeia, eusebēs, "godliness, godly"); εὐσεβῶς (eusebōs, "godly"); εὐσεβέω (eusebeō, "show godliness", 1 Tim 5:4); θεοσέβεια (theosebeia, "reverence for God", 1 Tim 2:10); ἡ κατ’ εὐσέβειαν διδασκαλία (hē kat’ eusebeian didaskalia, "the teaching that is according to godliness"); πορισμός (porismos, "gain"); ἀσέβεια, ἀσεβής (asebeia, asebēs, "ungodliness, ungodly").
+4. **Includes and excludes**: Includes 2 Pet 1:3, 6; 2:5-6, 9; 3:7, 11, with Gen 18:23-25; godliness learned by training, shown first toward one's own household, with promise of the life now and to come, and the teaching that is according to it, and its counterfeit as gain (1 Tim 2:2; 3:16; 4:7-8; 5:4; 6:3, 5-6, 11); the truth according to godliness and grace training us to renounce ungodliness and live godly in the present age (Titus 1:1; 2:12). Excludes religious practice as such and outward piety or religious form without the life (compare Titus 1:16), and bodily training, which profits little (1 Tim 4:8). Lies near, in 2 Timothy, which compiled no concept of godliness: the form of godliness whose power is denied (3:5, g12.E26), living godly and persecuted (3:12, g12.E09) and the advance into ungodliness (2:16, g12.E20). The entries differ in what they hold of ungodliness: g09:37 holds godliness and ungodliness with the judgement on the ungodly as one concept; g11.105 holds godliness only; g12.E43 names ungodliness as what grace trains us to renounce.
+5. **Belongs to**: None.
+6. **Contains**: U0842 (The mystery of the faith and of godliness; g11.016) [recorded: g11.105].
 7. **Books**: 2 Peter, 1 Timothy, Titus.
 8. **Merged records**: 2Pet.P3.concept.8 (g09:37); 1Tim.con.4 (g11.105); Titus.concept.13 (g12.E43).
 9. **Open disagreements**:
    - From g11.105: the record overlaps U0653 (The family and household of God; g11.068) and U0530 (Riches, contentment, and the true life; g11.079), as its analyst states. Acts 3:12 and 10:2 use the same word group, not compiled as an Acts concept.
+   - The placement of U0842 beneath this unit is the book analyst's, recorded in the Contains field of g11.105; g11 wrote g11.016 under g11.014 (U0647).
 
-### U0738. Righteousness (δικαιοσύνη)
+### U0738. Righteousness (δικαιοσύνη); the way of righteousness
 
 1. **Name**: Righteousness (δικαιοσύνη); the way of righteousness.
 2. **Description**: The righteousness of our God and Saviour by which faith was received, the way of righteousness, the righteous kept through judgement, and the righteousness that dwells in the new heavens and new earth (2 Pet 1:1; 2:5, 7-8, 21; 3:13).
 3. **Original terms**: δικαιοσύνη (dikaiosynē, "righteousness"); δίκαιος (dikaios, "righteous"); ἡ ὁδὸς τῆς δικαιοσύνης (hē hodos tēs dikaiosynēs, "the way of righteousness"); δικαιοσύνης κῆρυξ (dikaiosynēs kēryx, "herald of righteousness").
 4. **Includes and excludes**: Includes 2 Pet 1:1; 2:5, 7-8, 21; 3:13. Excludes righteousness earned as ground of the gift, and "δίκαιον ἡγοῦμαι" (1:13), ordinary "right".
-5. **Belongs to**: None recorded.
-6. **Contains**: None recorded.
+5. **Belongs to**: None.
+6. **Contains**: U0771 (The righteousness of God (δικαιοσύνη θεοῦ); g10:E01) [one member: g09:38].
 7. **Books**: 2 Peter.
 8. **Merged records**: 2Pet.P3.concept.9 (g09:38).
 9. **Open disagreements**:
    - From g09:38: "δικαιοσύνη θεοῦ" is also in 2 Cor 5:21, in U0766 (Christ made sin for us, so that we become the righteousness of God in him; g09:66.1), and 2 Pet 1:1 has "ἐν δικαιοσύνῃ τοῦ θεοῦ ἡμῶν". Whether these are one concept is kept open; g09 did not merge them, because the 2 Peter record is a general record of righteousness and the 2 Corinthians record is of one exchange.
    - With U0771 (The righteousness of God (δικαιοσύνη θεοῦ); g10:E01): g09 judged its entry broader: E01 is God's righteousness revealed in the gospel, by which he justifies the one who believes, and its own entry is righteousness in several parts, the first of which is the righteousness of God by which faith was received, with δικαιοσύνη θεοῦ and πίστις at both ends ("τοῖς ἰσότιμον ἡμῖν λαχοῦσιν πίστιν ἐν δικαιοσύνῃ τοῦ θεοῦ ἡμῶν", 2 Pet 1:1; "Νυνὶ δὲ χωρὶς νόμου δικαιοσύνη θεοῦ πεφανέρωται", Rom 3:21-22). Its doubt: 2 Pet 1:1 may mean God's fairness in giving equal faith rather than the righteousness that justifies, and then the relation is related but distinct; its entry also holds the way of righteousness and the righteousness that dwells in the new creation, which E01 does not. g10 did not judge the pair.
 
-### U0739. Jesus Christ, the one Lord, named with the one God
+### U0739. One God the Father and one Lord Jesus Christ (εἷς θεὸς ὁ πατήρ ... καὶ εἷς κύριος Ἰησοῦς Χριστός); every tongue confesses that Jesus Christ is Lord, to the glory of God the Father
 
 1. **Name**: One God the Father and one Lord Jesus Christ (εἷς θεὸς ὁ πατήρ ... καὶ εἷς κύριος Ἰησοῦς Χριστός); every tongue confesses that Jesus Christ is Lord, to the glory of God the Father.
 2. **Description**: Jesus Christ is confessed as the one Lord through whom all things are, together with the one God the Father, named God and Saviour, called upon by name and given glory for ever, and God has given him the name above every name, so that every knee should bow and every tongue confess, in the words Isaiah gives to the one God, that Jesus Christ is Lord, to the glory of God the Father (1 Cor 8:4-6; 12:3; 2 Pet 1:1-2; 3:18; Phil 2:9-11; 3:20-21).
 3. **Original terms**: εἷς θεὸς ὁ πατήρ ... καὶ εἷς κύριος Ἰησοῦς Χριστός (heis theos ho patēr ... kai heis kyrios Iēsous Christos, "one God the Father ... and one Lord Jesus Christ"); ὁ θεὸς ἡμῶν καὶ σωτὴρ Ἰησοῦς Χριστός (ho theos hēmōn kai sōtēr Iēsous Christos, "our God and Saviour Jesus Christ"); ὁ κύριος ἡμῶν καὶ σωτήρ (ho kyrios hēmōn kai sōtēr, "our Lord and Saviour"); Κύριος Ἰησοῦς (Kyrios Iēsous, "Jesus is Lord"); ἐπικαλεῖσθαι τὸ ὄνομα τοῦ κυρίου (epikaleisthai to onoma tou kyriou, "to call on the name of the Lord"); δεσπότης (despotēs, "master"); τὸ ὄνομα τὸ ὑπὲρ πᾶν ὄνομα (to onoma to hyper pan onoma, "the name above every name"); πᾶν γόνυ κάμψῃ (pan gony kampsē, "every knee should bow"); ἐξομολογέομαι (exomologeomai, "confess openly"); κύριος Ἰησοῦς Χριστός (kyrios Iēsous Christos, "Jesus Christ is Lord"); εἰς δόξαν θεοῦ πατρός (eis doxan theou patros, "to the glory of God the Father"); ὑποτάξαι αὑτῷ τὰ πάντα (hypotaxai hautō ta panta, "to subject all things to himself", Phil 3:21).
 4. **Includes and excludes**: Includes 2 Pet 1:1-2, 11; 2:1, 20; 3:2, 18; 1 Cor 1:2; 8:4-6, from Deut 6:4; 12:3, 5; the Lord of glory (1 Cor 2:8, U0740); the confession of Isa 45:23 given its content, "Jesus Christ is Lord" (Phil 2:10-11; Rom 14:11 cites the same verse of God's judgement); the subjecting of all things of Ps 8:7 (Phil 3:21). Excludes whether the so-called gods exist (1Cor.P3.H09); the title Saviour given to the Father alone, which 2 Peter does not give; a lordship that rivals or replaces God the Father; a confession made only by believers. Lies near Eph 1:21 ("above every name that is named") and Eph 1:22 (the same Ps 8:7).
-5. **Belongs to**: U0590 (Christ raised and seated at God's right hand, above every power; g10:E50), as g10 placed E51, shown by the passages (the exaltation above every name and the subjecting of all things, Phil 2:9; 3:21; Eph 1:21-22); and U0803 (The glory of God as the end of all: the praise of his glory; g10:E69), as the Philippians record places it. g09:39 records no broader concept. See Open disagreements.
-6. **Contains**: U0740 (The crucified is the Lord of glory; g09:39.1), from the Contains field of g09:39.
+5. **Belongs to**: U0590 (Christ raised and seated at God's right hand, above every power; g10:E50) [disputed: g10:E51]; U0803 (The glory of God as the end of all: the praise of his glory; g10:E69) [recorded: g10:E51].
+6. **Contains**: U0740 (The crucified is the Lord of glory; g09:39.1) [recorded: g09:39].
 7. **Books**: 2 Peter, 1 Corinthians, Philippians.
 8. **Merged records**: 2Pet.P3.concept.10, 1Cor.P3.CON15 (g09:39); Phil.P3.C.007 (g10:E51).
 9. **Open disagreements**:
@@ -211,73 +216,76 @@ Pass 3 concept council, last stage. Writer w11, 2026-12-29. The entries follow t
    - From g10:E51: which name is "the name" (Phil 2:9) is handed on (Phil H-07).
    - From g10:E51: whether it belongs to U0590 (g10:E50): its record places it only under the glory of God (U0803, g10:E69); the relation to E50 rests on the shared wording, not on the record.
    - From g10:E51: the worship of Jesus in Matthew (U0832, The worship (προσκυνέω) of Jesus; g10:E118) lies near and is not merged.
+   - The placements beneath U0590 and U0803 are those of the Belongs to field of g10:E51: E50 "shown by the passages" (the exaltation above every name and the subjecting of all things, Phil 2:9; 3:21; Eph 1:21-22), and E69 for the Philippians record. g09:39 records no broader concept.
+   - With U0590, concerning g11.086 (Jesus at the right hand of God, made Lord and Christ), which U0590 holds with g10:E50: g09 judged g09:39 and g11.086 related but distinct: both name Jesus Lord by God's act ("Κύριος Ἰησοῦς", 1 Cor 12:3; "καὶ κύριον αὐτὸν καὶ χριστὸν ἐποίησεν ὁ θεός", Acts 2:36), but g11.086 is Jesus at God's right hand, made Lord and Christ (Ps 110:1), and g09:39 his lordship named with the one God; g11 did not judge that pair. g10 and g11 both judged g10:E51 and g11.086 related but distinct: both are God's exalting Jesus and making him Lord (Acts 2:36; "διὸ καὶ ὁ θεὸς αὐτὸν ὑπερύψωσεν", Phil 2:9-11), but g11.086 is the seat at the right hand and E51 the confession of his lordship; g10's doubt: in its file E51 belongs to E50, which is the same idea as g11.086; g11's doubt: a reader could take them as one exaltation concept, and the right hand is absent from Phil 2. Because members judged an entry of U0590 related but distinct from the entries of this unit, the placement recorded by g10:E51 is written as disputed.
 
-### U0740. The crucified is the Lord of glory
+### U0740. The Lord of glory (ὁ κύριος τῆς δόξης)
 
 1. **Name**: The Lord of glory (ὁ κύριος τῆς δόξης).
 2. **Description**: The one whom the rulers of this age crucified is the Lord to whom glory belongs (1 Cor 2:8).
 3. **Original terms**: ὁ κύριος τῆς δόξης (ho kyrios tēs doxēs, "the Lord of glory").
-4. **Includes and excludes**: Includes 1 Cor 2:8. Excludes the glory of creatures (1 Cor 15:40-41) and of man (11:7).
-5. **Belongs to**: U0747 (The word of the cross: Christ crucified, God's wisdom and power, which the world counts folly; g09:48): 1Cor.P3.CON36 belongs to CON01. U0739 (Jesus Christ, the one Lord, named with the one God; g09:39): its record's connections name the one Lord (CON15), and g09 placed it beneath its entry 39.
-6. **Contains**: None recorded.
+4. **Includes and excludes**: Includes 1 Cor 2:8. Its record belongs to the word of the cross (1Cor.P3.CON36 belongs to CON01), and its connections name the one Lord (CON15), beneath whose entry g09 placed it. Excludes the glory of creatures (1 Cor 15:40-41) and of man (11:7).
+5. **Belongs to**: U0747 (The word of the cross: Christ crucified, God's wisdom and power, which the world counts folly; g09:48) [recorded: g09:39.1]; U0739 (Jesus Christ, the one Lord, named with the one God; g09:39) [recorded: g09:39.1].
+6. **Contains**: None.
 7. **Books**: 1 Corinthians.
 8. **Merged records**: 1Cor.P3.CON36 (g09:39.1).
 9. **Open disagreements**:
    - From g09:39.1: stated once (2:8). The phrase is not in the Greek Old Testament; the record rests on Ps 24:7-10 (the LORD the king of glory) and Jas 2:1. Who the rulers of this age are is handed on (1Cor.P3.H08).
 
-### U0741. Reminder and remembering, and forgetting
+### U0741. Reminder (ὑπόμνησις) and remembering, against forgetting (λήθη)
 
 1. **Name**: Reminder (ὑπόμνησις) and remembering, against forgetting (λήθη).
 2. **Description**: The apostle reminds the believers of what they know, before his death, so that they remember the words of the prophets and the commandment of the apostles, against the fault of forgetting (2 Pet 1:9, 12-15; 3:1-2, 5, 8).
 3. **Original terms**: ὑπομιμνῄσκω, ὑπόμνησις (hypomimnēskō, hypomnēsis, "remind, reminder"); μνήμη, μνησθῆναι (mnēmē, mnēsthēnai, "remembrance, to remember"); λήθη, λανθάνω (lēthē, lanthanō, "forgetting, to escape notice").
 4. **Includes and excludes**: Includes 2 Pet 1:9, 12-15; 3:1-2, 5, 8. Excludes memory of past events for their own sake.
-5. **Belongs to**: None recorded.
-6. **Contains**: None recorded.
+5. **Belongs to**: None.
+6. **Contains**: None.
 7. **Books**: 2 Peter.
 8. **Merged records**: 2Pet.P3.concept.12 (g09:40).
 9. **Open disagreements**:
    - From g09:40: 2 Thess 2:5 ("οὐ μνημονεύετε"), 1 Cor 4:17 ("ἀναμνήσει"), 11:2 and 11:24-25 ("εἰς τὴν ἐμὴν ἀνάμνησιν") speak of remembering within other records; whether one concept joins them is kept open.
 
-### U0742. The way (ἡ ὁδός) of truth and of righteousness
+### U0742. The way (ἡ ὁδός): the way of the Lord, the way of truth and of righteousness, and the Way
 
 1. **Name**: The way (ἡ ὁδός): the way of the Lord, the way of truth and of righteousness, and the Way.
 2. **Description**: The way that John prepares for the Lord is the way Jesus walks to Jerusalem with his followers, "the way of the Lord" becomes the name of the community of disciples, its manner of life and teaching, the way of salvation and of worship of the fathers' God, and the way of truth and of righteousness, the life and teaching handed on, is reviled because of the false teachers and abandoned by those who turn back (Mark 1:2-3; 10:32, 52; Acts 9:2; 18:25; 19:9, 23; 24:14; 2 Pet 2:2, 15, 21).
 3. **Original terms**: ἡ ὁδὸς κυρίου (hē hodos kyriou, "the way of the Lord"); ἐν τῇ ὁδῷ (en tē hodō, "on the way"); ἡ ὁδός (hē hodos, "the Way"); ὁδὸς σωτηρίας (hodos sōtērias, "a way of salvation"); αἵρεσις (hairesis, "sect", set against the Way); ἡ ὁδὸς τῆς ἀληθείας (hē hodos tēs alētheias, "the way of truth"); εὐθεῖα ὁδός (eutheia hodos, "the straight way"); ἡ ὁδὸς τῆς δικαιοσύνης (hē hodos tēs dikaiosynēs, "the way of righteousness").
 4. **Includes and excludes**: Includes, in Mark, the way prepared (Isa 40:3; Mal 3:1; Exod 23:20), Jesus' journey to Jerusalem and his death, following on the way, and God's way taught truly (12:14); in Acts, the name of the community and its manner of life and teaching, which opponents call a sect and Paul calls the worship of the God of the fathers, joined to Mark by the expression (Mark 1:3; Acts 18:25; 13:10); in 2 Peter, the way of truth, the straight way and the way of righteousness (2:2, 15, 21). Excludes plain roads and journeys (Mark 2:23; 4:4; Acts 8:26; 9:17) unless joined to the journey; "the ways of life" (Acts 2:28) except as the Psalm's wording; and the way of Balaam (2 Pet 2:15), its opposite.
-5. **Belongs to**: None recorded. See Open disagreements on the Acts analyst's loose placement under the name of Jesus.
-6. **Contains**: U0575 (Following Jesus: the call, the cross and leaving all; g11.059), from the Contains field of g11.058 (Mark.P3.concept.way contains it).
+5. **Belongs to**: U0869 (The name of Jesus; g11.088) [disputed: g11.088].
+6. **Contains**: U0575 (Following Jesus: the call, the cross and leaving all; g11.059) [recorded: g11.058].
 7. **Books**: 2 Peter, Mark, Acts.
 8. **Merged records**: 2Pet.P3.concept.19 (g09:42); Mark.P3.concept.way, Acts.P3.concept.18 (g11.058).
 9. **Open disagreements**:
    - From g09:42: "τὰς ὁδούς μου τὰς ἐν Χριστῷ" (1 Cor 4:17) and "καθ’ ὑπερβολὴν ὁδόν" (1 Cor 12:31) are in no record of this concept.
    - From g11.058: one concept or two. In Mark the way is the Lord's path that Jesus walks; in Acts the Way is the community's name and life. g11 merged them on the shared expression "the way of the Lord" and the setting of John's baptism (Acts 18:25); that they are two concepts sharing a phrase is kept open.
-   - From g11.058: the Acts analyst places Acts.P3.concept.18 "only loosely" beneath the name of Jesus (U0869, The name of Jesus; g11.088); g11 did not adopt that placement and recorded it.
+   - From g11.058: the Acts analyst places Acts.P3.concept.18 "only loosely" beneath the name of Jesus (U0869, The name of Jesus; g11.088); g11 did not adopt that placement and recorded it (g11.058), while the Contains field of g11.088 names it. Because the record places it there and the member did not adopt the placement, it is written under Belongs to as disputed.
 
-### U0743. Creation and judgement by the word of God
+### U0743. By the word of God (τῷ τοῦ θεοῦ λόγῳ) the heavens and the earth were formed, and by the same word (τῷ αὐτῷ λόγῳ) they are "kept in store, reserved unto fire"
 
-1. **Name**: By the word of God (τῷ τοῦ θεοῦ λόγῳ) the heavens and the earth were formed, and by the same word (τῷ αὐτῷ λόγῳ) they are stored up for fire.
-2. **Description**: By God's word the heavens and the earth were formed out of water and through water, the world of that time was destroyed by water, and by the same word the present heavens and earth are stored up for fire, kept for the day of judgement (2 Pet 2:5; 3:5-7).
-3. **Original terms**: τῷ τοῦ θεοῦ λόγῳ (tō tou theou logō, "by the word of God"); τῷ αὐτῷ λόγῳ (tō autō logō, "by the same word"); ἐξ ὕδατος καὶ δι’ ὕδατος (ex hydatos kai di’ hydatos, "out of water and through water"); κατακλυσθείς (kataklystheis, "flooded"); τεθησαυρισμένοι πυρί (tethēsaurismenoi pyri, "stored up for fire").
+1. **Name**: By the word of God (τῷ τοῦ θεοῦ λόγῳ) the heavens and the earth were formed, and by the same word (τῷ αὐτῷ λόγῳ) they are "kept in store, reserved unto fire".
+2. **Description**: By God's word the heavens and the earth were formed out of water and through water, the world of that time was destroyed by water, and by the same word the present heavens and earth are kept in store for fire, kept for the day of judgement (2 Pet 2:5; 3:5-7).
+3. **Original terms**: τῷ τοῦ θεοῦ λόγῳ (tō tou theou logō, "by the word of God"); τῷ αὐτῷ λόγῳ (tō autō logō, "by the same word"); ἐξ ὕδατος καὶ δι’ ὕδατος (ex hydatos kai di’ hydatos, "out of water and through water"); κατακλυσθείς (kataklystheis, "flooded"); τεθησαυρισμένοι πυρί (tethēsaurismenoi pyri, "treasured up for fire").
 4. **Includes and excludes**: Includes 2 Pet 2:5; 3:5-7, with Gen 1:6-9; 7:21-23; Ps 33:6-7; Isa 66:15-16. Excludes a world that continues of itself, the scoffers' claim (3:4).
-5. **Belongs to**: None recorded.
-6. **Contains**: None recorded.
+5. **Belongs to**: None.
+6. **Contains**: U0001 (God the maker of heaven and earth, who creates by his word; g01-001 with g03 `g03-maker`) [disputed: g09:43].
 7. **Books**: 2 Peter.
 8. **Merged records**: 2Pet.P3.concept.23 (g09:43).
 9. **Open disagreements**:
    - With U0001 (God the maker of heaven and earth, who creates by his word; g01-001 with g03 `g03-maker`): g09 judged its entry broader: g01-001 is God the maker of heaven and earth by his word, and its own is creation and judgement by that same word, which contains it, with creation by the word and out of water at both ends ("οὐρανοὶ ἦσαν ἔκπαλαι καὶ γῆ ἐξ ὕδατος καὶ δι’ ὕδατος συνεστῶσα τῷ τοῦ θεοῦ λόγῳ", 2 Pet 3:5; "בִּדְבַר יְהוָה שָׁמַיִם נַעֲשׂוּ", Ps 33:6; Gen 1:9); its doubt: g01-001 includes the Psalms that take up Gen 1 in its wording, and its own adds that the same word keeps the present heavens and earth for fire (3:7). g01 judged related but distinct: 2 Pet 3:5 with Gen 1:6-9 and Ps 33:6 is God who creates by his word, but g09:43 joins creation and judgement by the same word (3:6-7) and is named by both, while g01-001 is creation; it allows that "own is narrower" is defensible for the creation strand.
 
-### U0744. The Lord's patience for repentance
+### U0744. The Lord is patient (μακροθυμεῖ), not willing that any perish but that all come to repentance
 
 1. **Name**: The Lord is patient (μακροθυμεῖ), not willing that any perish but that all come to repentance.
 2. **Description**: The Lord is not slow about his promise but patient, not willing that any perish but that all come to repentance, so that his patience is to be counted salvation and his time is not man's (2 Pet 3:8-9, 15).
 3. **Original terms**: μακροθυμέω, μακροθυμία (makrothymeō, makrothymia, "be patient, patience"); οὐ βραδύνει (ou bradynei, "is not slow"); εἰς μετάνοιαν χωρῆσαι (eis metanoian chōrēsai, "to come to repentance"); μία ἡμέρα παρὰ κυρίῳ ὡς χίλια ἔτη (mia hēmera para kyriō hōs chilia etē, "one day with the Lord is as a thousand years").
 4. **Includes and excludes**: Includes 2 Pet 3:8-9, 15, with Ps 90:4 and Ezek 33:11. Excludes indifference or inability to judge, and slowness "as some count slowness". The patience delays the day (3:9-10) and does not cancel the judgement (3:7).
-5. **Belongs to**: U0555 (Repentance and turning; g07.E64, g07.E96, g10:E108, g12.E22), by agreement of g09 and g12: g12.E22 is repentance called for and given by God, with time given to repent, and its own entry the Lord's patience that waits for repentance, with time given for repentance at both ends ("μακροθυμεῖ εἰς ὑμᾶς ... πάντας εἰς μετάνοιαν χωρῆσαι", 2 Pet 3:9; "ἔδωκα αὐτῇ χρόνον ἵνα μετανοήσῃ", Rev 2:21). With g07.E64, within the same unit, g07 and g09 agreed that the two are related but distinct (the Lord's patience against repentance itself, Luke 13:3).
-6. **Contains**: None recorded.
+5. **Belongs to**: U0555 (Repentance and turning; g07.E64, g07.E96, g10:E108, g12.E22) [agreed]; U0052 (The name proclaimed: compassionate and gracious, slow to anger, great in steadfast love, forgiving and not clearing the guilty; g01-053, g03 `g03-name`, g04.01) [disputed: g09:44].
+6. **Contains**: None.
 7. **Books**: 2 Peter.
 8. **Merged records**: 2Pet.P3.concept.25 (g09:44).
 9. **Open disagreements**:
    - With U0052 (The name proclaimed: compassionate and gracious, slow to anger, great in steadfast love, forgiving and not clearing the guilty; g01-053, g03 `g03-name`, g04.01), three pairs judged alike. g09 judged its entry narrower than each: the name proclaimed is slow to anger, and the Lord's patience for repentance is one part of it, אֶרֶךְ אַפַּיִם and μακροθυμία naming the same slowness to anger (Exod 34:6; "καὶ τὴν τοῦ κυρίου ἡμῶν μακροθυμίαν σωτηρίαν ἡγεῖσθε", 2 Pet 3:15), joined to the turning of men at both ends ("וְשׁוּבוּ אֶל־יְהוָה אֱלֹהֵיכֶם כִּי־חַנּוּן וְרַחוּם הוּא אֶרֶךְ אַפַּיִם", Joel 2:13; Jonah 4:11); its doubt: its records name Ps 90:4 and Ezek 33:11, not Exod 34:6, so the relation rests on the one attribute. g01, g03 and g04 each judged related but distinct: g01, because g09:44 is patience for repentance before the day (Greek μακρόθυμος for אֶרֶךְ אַפַּיִם); g03, because g09:44 is patience delaying the day, against YHWH's patience for repentance in Jonah 4:2, 11; g04, because 2 Peter does not quote the proclamation, its idea is the delay of the day for repentance, and the link is one word (μακρόθυμος, Exod 34:6 LXX; Joel 2:13 LXX).
+   - On the agreed relation with U0555: g09 and g12 agreed: g12.E22 is repentance called for and given by God, with time given to repent, and g09:44 the Lord's patience that waits for repentance, with time given for repentance at both ends ("μακροθυμεῖ εἰς ὑμᾶς ... πάντας εἰς μετάνοιαν χωρῆσαι", 2 Pet 3:9; "ἔδωκα αὐτῇ χρόνον ἵνα μετανοήσῃ", Rev 2:21). With g07.E64, within the same unit, g07 and g09 agreed that the two are related but distinct (the Lord's patience against repentance itself, Luke 13:3).
 
 ### U0745. New heavens and a new earth, in which righteousness dwells
 
