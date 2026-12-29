@@ -343,3 +343,147 @@ The questions are taken in the order of the share file: first the eighteen cross
 **Decision and reason.** Two concepts, U0364 the narrower. The outpouring is a particular promise that the text develops as its own idea and fulfils at a time: «אֶשְׁפּוֹךְ אֶת־רוּחִי עַל־כָּל־בָּשָׂר» (Joel 3:1-2), the wish of Num 11:29 granted to all, sons and daughters, servants and maidservants; named «τὴν ἐπαγγελίαν τοῦ πατρός» (Luke 24:49; Acts 1:4); declared fulfilled, «τοῦτό ἐστιν τὸ εἰρημένον διὰ τοῦ προφήτου Ἰωήλ» (Acts 2:16), and poured out by the exalted Jesus (2:33). A promise given, waited for and fulfilled, with its own words, is a narrower concept within the Spirit of YHWH; merging it would lose its timeline, which the concept study is to record.
 
 **Change to the list.** None. The agreed placement of U0364 beneath U0363 stands.
+
+### Q29. U0366: whether the two records of g07.E66 (Luke and 1 Peter) are one concept
+
+**Question.** g07.E66 merges Luke.P3.concept.10 and 1Pet.P3.concept.8 and leaves open whether they are one concept: Luke's record is Israel's awaited deliverance, 1 Peter's the redemption of the hearers from the conduct of their fathers.
+
+**Entries and records.** Luke.P3.concept.10; 1Pet.P3.concept.8 (g07.E66), in U0366 with Isa.P3.CON16 (g04.41). Passages read: Isa 41:14; 44:22-23; 52:3; Luke 1:68; 2:38; 21:28; 24:21, 26; 1 Pet 1:18-19.
+
+**Options and support.** One: the same verb (λυτρόομαι) of God's deliverance of his people; Luke joins the hope of redemption (24:21) to the Christ's suffering (24:26), as 1 Peter joins redemption to his blood. Two: Luke's record is Israel's awaited national deliverance (21:28; Acts 1:6), 1 Peter's the redemption of the hearers from their futile conduct.
+
+**Decision and reason.** One concept; the record pair is not divided. Both books name the same act of God by the same word: «ἐποίησεν λύτρωσιν τῷ λαῷ αὐτοῦ» (Luke 1:68), «λύτρωσιν Ἰερουσαλήμ» (2:38), «ὁ μέλλων λυτροῦσθαι τὸν Ἰσραήλ» (24:21), and «ἐλυτρώθητε» (1 Pet 1:18). Luke answers the disappointed hope of 24:21 with the necessity of the Christ's suffering (24:26), and 1 Peter names that suffering as the price, «οὐ φθαρτοῖς, ἀργυρίῳ ἢ χρυσίῳ ... ἀλλὰ τιμίῳ αἵματι» (1:18-19), in the terms of Isa 52:3 «וְלֹא בְכֶסֶף תִּגָּאֵלוּ». The difference of object (Israel, the hearers) is not a difference of idea, since 1 Peter addresses its hearers as God's people in Israel's own terms (2:9-10). Whether Luke's awaited redemption includes a national deliverance not yet given (Luke 21:28; Acts 1:6) is for the concept study's timeline, not a reason to divide.
+
+**Change to the list.** None.
+
+### Q30. U0368 and U0326
+
+**Question.** Are the comfort of Zion (U0368, Isaiah) and no comforter for the fallen (U0326, Nahum and Lamentations) one idea seen from its two sides, as the g04 member's question asks?
+
+**Entries and records.** U0368 merges Isa.P3.CON19 (g04.43); U0326 merges Nah.P3.concept.16 (g04.12) and Lam.P3.CON05 (G05-100). Passages read: Nah 3:7; Isa 40:1-2; 49:13; 51:12, 19; Lam 1:2, 9, 16-17, 21.
+
+**Options and support.** One: Isa 51:19 has the words of Nah 3:7 «מִי יָנוּד לָךְ ... מִי אֲנַחֲמֵךְ», and the Isaiah record names Zion's lack of a comforter (51:19; 54:11). Two: the Nahum record speaks of the one judged and left without comfort, the Isaiah record of YHWH's comfort after judgement; the text sets them as opposites; g04 kept them apart.
+
+**Decision and reason.** Two concepts, set against each other. The text joins them as lack and answer: Zion has none to grieve for her or comfort her (Isa 51:19; Lam 1:2, 9, 16-17, 21 «אֵין מְנַחֵם»), and YHWH answers «אָנֹכִי אָנֹכִי הוּא מְנַחֶמְכֶם» (Isa 51:12; 40:1). But U0326 holds Nineveh, which has no comforter and receives none (Nah 3:7); its idea is the desolation of a city judged, which in Nineveh's case is never answered. An idea and its answer that the text keeps as opposites, and one of which reaches where the other does not, are two concepts. The relation is that U0368 answers U0326 for Zion.
+
+**Change to the list.** None to the units. The relation is to be recorded as contrary, U0368 answering U0326 for Zion (Isa 51:12, 19).
+
+### Q31. U0371: whether walking in the light (g08.E06) is the same idea as light and darkness in Isaiah and John
+
+**Question.** U0371 was joined by agreed merges, but g08 judged g08.E06 narrower than g04.46. Is the unit one concept?
+
+**Entries and records.** Isa.P3.CON25 (g04.46); 1John.P3.concept.5 (g08.E06); John.P3.concept.07 (g11.007). Passages read: Isa 2:5; 9:1; 50:10; 60:1-3, 19; 1 John 1:5-7; 2:8-11; John 1:4-5; 8:12; 12:35-36.
+
+**Options and support.** One: g04 and every other pair. Narrower: g08 (Isa 2:5 and 9:1 are the walking in light that g08.E06 is, but g04.46 also holds the servant as light to the nations and YHWH as Zion's everlasting light; no record of 1 John cites Isaiah).
+
+**Decision and reason.** One concept; the unit is not divided. Walking in the light is not a second idea beside light and darkness: Isaiah himself has it, «לְכוּ וְנֵלְכָה בְּאוֹר יְהוָה» (2:5), «אֲשֶׁר הָלַךְ חֲשֵׁכִים וְאֵין נֹגַהּ לוֹ» (50:10), and the people walking in darkness who see a great light (9:1); John has «ὁ ἀκολουθῶν ἐμοὶ οὐ μὴ περιπατήσῃ ἐν τῇ σκοτίᾳ» (8:12) and «περιπατεῖτε ὡς τὸ φῶς ἔχετε» (12:35); 1 John has «ἐὰν δὲ ἐν τῷ φωτὶ περιπατῶμεν» (1:7) and «ἐν τῇ σκοτίᾳ περιπατεῖ» (2:11). The walk answers the light in all three books. That 1 John grounds it in «ὁ θεὸς φῶς ἐστιν» (1:5) is the letter's own form of the one idea. The separate question whether the unit is a concept or an image (item 1 of its Open disagreements) is not a question of one or two and is not decided here.
+
+**Change to the list.** None.
+
+### Q32. U0371 and U0641
+
+**Question.** Are walking in the light (in U0371, g08.E06) and walking in the truth (U0641, g08.E64) one concept, as g08's question asks?
+
+**Entries and records.** U0641 merges 2John.P3.concept.02 and 3John.P3.concept.08 (g08.E64). Passages read: 1 John 1:5-7; 2 John 4, 6; 3 John 3-4.
+
+**Options and support.** One: 1 John 1:6 sets walking in the darkness beside not doing the truth, and the 2 and 3 John records cite 1 John 1:6-7 as the same idea elsewhere. Two: the light is grounded in what God is and is set against darkness; the truth is what believers know and that abides in them, and 2 and 3 John never name light.
+
+**Decision and reason.** Two concepts, which are related. 1 John 1:6 does put the two side by side: to walk in the darkness is to lie and «οὐ ποιοῦμεν τὴν ἀλήθειαν». But it puts them side by side as two descriptions, not one; and where the elder speaks of walking in the truth (2 John 4; 3 John 3-4) he joins it to the commandment received from the Father and to love (2 John 4-6) and to the truth that abides in us (2 John 2), with no word of light or darkness. The light is set against darkness and grounded in God's being light; the truth is the content known and held. Each letter develops its own.
+
+**Change to the list.** None to the units. The relation is to be recorded as related, at 1 John 1:6.
+
+### Q33. U0377: whether the prophets' promise and the New Testament resurrection grounded in Jesus' are one concept
+
+**Question.** U0377 was joined by agreed merges, but g07, g09 and g10 judged pairs of the prophets' entry (g04.49) with New Testament entries related or narrower. Is the unit one concept?
+
+**Entries and records.** Isa.P3.CON32, Dan.P3.concept.14 (g04.49); Luke.P3.concept.46 (g07.E93); 1Thess.P3.concept.21, 1Cor.P3.CON09 (g09 1.2); Phil.P3.C.015, Matt.P3.concept.33 (g10 E81); Mark.P3.concept.resurrection, Acts.P3.concept.16 (g11.065); 2Tim.P3.CN11 (g12.E15). Passages read: Isa 25:8; 26:19; Dan 12:2; 1 Cor 15:20-23, 54; John 5:28-29; Luke 20:35-36.
+
+**Options and support.** One: the agreed merges; 1 Cor 15:54 cites Isa 25:8 as the word fulfilled in the raising of the dead; the writer found the unit not divided. Two: the first hearers of Isaiah and Daniel could not see Jesus' resurrection as the ground (g09, g10); Luke does not cite Isaiah or Daniel (g07).
+
+**Decision and reason.** One concept; the unit is not divided. Paul states that when the dead are raised incorruptible «τότε γενήσεται ὁ λόγος ὁ γεγραμμένος· Κατεπόθη ὁ θάνατος εἰς νῖκος» (1 Cor 15:54), naming Isa 25:8 «בִּלַּע הַמָּוֶת לָנֶצַח» as the word of that event; and John 5:28-29 speaks of all in the tombs coming out, some to a resurrection of life and some to one of judgement, the two ends of Dan 12:2. The New Testament thus says that its resurrection of the dead is what the prophets spoke of. The members' objection is about knowledge, not about the idea: the first hearers could not know that Jesus' resurrection would be its ground. The rule is to record that disclosure apart, not to divide the concept by it.
+
+**Change to the list.** None.
+
+### Q34. U0377: whether the two records of g04.49 (Isaiah and Daniel) speak of one idea
+
+**Question.** g04.49 merges Isa.P3.CON32 and Dan.P3.concept.14 and leaves open whether they speak of one idea.
+
+**Entries and records.** Isa.P3.CON32; Dan.P3.concept.14. Passages read: Isa 25:8; 26:19; 66:24; Dan 12:2.
+
+**Options and support.** One: the Daniel record links Dan 12:2 to Isa 26:19 (Dan.12.2a>L1: «הָקִיצוּ ... עָפָר» and «יָקִיצוּ ... עָפָר») and to Isa 66:24 (דֵרָאוֹן), and the Isaiah record names Dan 12:2 as taking it up. Two: the Isaiah record's concept is first the end of death itself (25:8), Daniel's the awaking of many to two ends; Isa 65:20 is handed on.
+
+**Decision and reason.** One idea. Daniel takes up Isaiah's words: «הָקִיצוּ וְרַנְּנוּ שֹׁכְנֵי עָפָר» (Isa 26:19) becomes «וְרַבִּים מִיְּשֵׁנֵי אַדְמַת־עָפָר יָקִיצוּ» (Dan 12:2), with the same verb and the same dust, and «לְדִרְאוֹן עוֹלָם» takes the rare word of Isa 66:24. A later text that takes up an earlier one in its own words and adds the two ends is developing the same idea. The end of death (Isa 25:8) and the dead who awake (26:19) stand together within Isaiah's one passage (chapters 25-26). Isa 65:20 remains handed on (Isa.P3.H09).
+
+**Change to the list.** None.
+
+### Q35. U0377: whether Jesus' own resurrection and the believers' resurrection are one concept (g10 E81)
+
+**Question.** g10 E81 merges Matt.P3.concept.33 (centred on Jesus' resurrection) and Phil.P3.C.015 (centred on the believers' resurrection and transformation), and leaves open whether they are one concept.
+
+**Entries and records.** Matt.P3.concept.33; Phil.P3.C.015 (g10 E81). Passages read: Matt 27:52-53; Phil 3:10-11, 21; 1 Cor 15:20-23; Acts 4:2; 26:23.
+
+**Options and support.** One: Matthew joins them (22:31-32; 27:52-53) and Philippians joins them (3:10-11, 21). Two: each record is centred on one of the two.
+
+**Decision and reason.** One concept. The text makes Jesus' resurrection the first of the resurrection of the dead, not a separate idea: «Χριστὸς ἐγήγερται ἐκ νεκρῶν, ἀπαρχὴ τῶν κεκοιμημένων» and «ἕκαστος δὲ ἐν τῷ ἰδίῳ τάγματι· ἀπαρχὴ Χριστός, ἔπειτα οἱ τοῦ Χριστοῦ» (1 Cor 15:20, 23); the apostles proclaim «ἐν τῷ Ἰησοῦ τὴν ἀνάστασιν τὴν ἐκ νεκρῶν» (Acts 4:2) and the Christ «πρῶτος ἐξ ἀναστάσεως νεκρῶν» (26:23). Philippians joins the power of his resurrection to the hope of attaining the resurrection from the dead (3:10-11) and to the body conformed to his body of glory (3:21), and Matthew sets the saints raised beside his rising (27:52-53). That the two records are centred on different parts of one idea is a matter of emphasis. Phil 1:23, being with Christ at death, which the letter does not join to the resurrection, stays outside, as E81 records.
+
+**Change to the list.** None.
+
+### Q36. U0377: whether "the hope of Israel, the promise to the fathers" is the same concept as the resurrection of the dead (g11.065)
+
+**Question.** g11.065 leaves open whether the hope of Israel and the promise to the fathers in Acts is the same concept as the resurrection of the dead, or a broader concept (the promise) whose content is the resurrection.
+
+**Entries and records.** Acts.P3.concept.16 (g11.065). Passages read: Acts 13:32-34; 23:6; 26:6-8, 23; 28:20.
+
+**Options and support.** One: Acts 26:6-8 and 23:6 join them as one. Two: Acts 13:32-33 speaks of the promise fulfilled in Jesus' raising, so that the promise is the broader idea and the resurrection its content.
+
+**Decision and reason.** In Acts the hope is the resurrection, and it belongs within this concept; the promise to the fathers is a concept of its own (U0014), which Acts joins to it. Paul names his charge «περὶ ἐλπίδος καὶ ἀναστάσεως νεκρῶν» (23:6), and in 26:6-8 moves without a break from «ἐπ’ ἐλπίδι τῆς εἰς τοὺς πατέρας ἡμῶν ἐπαγγελίας» to «εἰ ὁ θεὸς νεκροὺς ἐγείρει»: the hope that the twelve tribes hope to attain is that God raises the dead. «Ἡ ἐλπὶς τοῦ Ἰσραήλ» (28:20) is that hope. In 13:32-33 the promise to the fathers is said to be fulfilled «ἀναστήσας Ἰησοῦν»; there the promise is wider than the resurrection, since Paul also cites Ps 2:7 and Isa 55:3, and it is the promise of U0014 that is fulfilled. So "the hope of Israel" in Acts is not a second concept beside the resurrection; "the promise to the fathers" is, and the two are related at Acts 13:32-33 and 26:6-8.
+
+**Change to the list.** None to the units. The relation of U0377 with U0014 (the promise to the fathers) is to be recorded at Acts 13:32-33; 26:6-8.
+
+### Q37. U0379 and U0337
+
+**Question.** Should YHWH's people and inheritance before the nations (U0379; g04.53 in it) be merged with the inheritance seized and lost, and the people as YHWH's inheritance (U0337; g04.22 in it), as the g04 member's question asks?
+
+**Entries and records.** U0337 merges Mic.P3.concept.8 (g04.22) and 1Kgs.P3.concept.29 (G05-055). Passages read: Joel 2:17; 4:2; Mic 2:2; 7:14, 18; Deut 32:9.
+
+**Options and support.** One: both name Israel as YHWH's «נַחֲלָה» (Joel 2:17; 4:2; Mic 7:14, 18). Two: the Micah record's concept is first the land inheritance seized and lost, Joel's the people's standing before the nations; g04 kept them apart.
+
+**Decision and reason.** Two concepts, which overlap. The people as YHWH's inheritance is in both, in the same word (Joel 2:17 «וְאַל־תִּתֵּן נַחֲלָתְךָ לְחֶרְפָּה»; 4:2 «עַמִּי וְנַחֲלָתִי יִשְׂרָאֵל»; Mic 7:14 «צֹאן נַחֲלָתֶךָ»; 7:18; Deut 32:9). But U0337's idea is first the family inheritance in the land, coveted and seized by the powerful (Mic 2:2 «וְאִישׁ וְנַחֲלָתוֹ»; 1 Kgs 21:3), and U0379's is the reproach that falls on YHWH's people before the nations and on YHWH with them, and its return and removal. The word נַחֲלָה is shared; the ideas are not.
+
+**Change to the list.** None to the units. The relation is to be recorded as overlapping at Joel 2:17; 4:2 with Mic 7:14, 18.
+
+### Q38. U0379 and U0257
+
+**Question.** Is the derision of the passers-by and the joy of the enemies over the fallen (in U0257, G05-081) the same idea as the reproach strand of g07.E05 (in U0379), as g05's note asks ("the council may judge its entry one with the reproach strand of g07.E05")?
+
+**Entries and records.** U0257 merges Obad.P3.CON11 (g03-gloating) and Lam.P3.CON20 (G05-081). Passages read: Obad 12; Lam 2:15-16; 3:61-64; Neh 2:19; 3:33-36.
+
+**Options and support.** One (g05's note): the reproach of fallen Jerusalem before the nations is shared (Lam 3:61; 5:1; Neh 1:3; 2:17; 3:36). Broader (g07): g07.E05 holds the reproach, the prayer for its return and its removal, while G05-081 is the derision itself and excludes its recompense. Two, related (g05's judgement).
+
+**Decision and reason.** Two concepts, which overlap. The mockery of ruined Jerusalem by its neighbours is one thing in both books, and the prayer that answers it is in the same form: «שָׁמַעְתָּ חֶרְפָּתָם יְהוָה ... תָּשִׁיב לָהֶם גְּמוּל» (Lam 3:61, 64) and «שְׁמַע אֱלֹהֵינוּ כִּי־הָיִינוּ בוּזָה וְהָשֵׁב חֶרְפָּתָם אֶל־רֹאשָׁם» (Neh 3:36). But U0257's idea is the gloating itself as a wrong done over anyone's fall, forbidden to Edom (Obad 12) and to the wise (Prov 24:17-18) as well as suffered by Zion; and U0379's idea is the reproach of YHWH's own people as a reproach to him, with its return and its removal. Neither is wholly within the other.
+
+**Change to the list.** None to the units. The relation is to be recorded as overlapping at Lam 3:61-64 with Neh 3:33-36; the placement of U0257 beneath U0379, now tagged disputed, is not supported as containment.
+
+### Q39. U0380 and U0274
+
+**Question.** Is YHWH restoring the majesty of Jacob (U0380, Nahum) the same idea as the restoring of fortunes (U0274)? g04 wrote that "a reader may take them for one".
+
+**Entries and records.** U0380 merges Nah.P3.concept.12 (g04.56.1); U0274 merges Obad.P3.CON08, Amos.P3.concept.23, Joel.P3.concept.12, Zeph.P3.concept.14 and Jer.P3.concept.19. Passages read: Nah 2:3; Amos 6:8; 9:14; Jer 30:3.
+
+**Options and support.** One: the same act, YHWH's turning back of his people's loss, with «שׁוּב» of YHWH. Two (g04): Nahum's object is the majesty of Jacob, not the fortunes, and it is stated as the reason for Nineveh's fall; the same noun in Amos 6:8 «מְתָאֵב אָנֹכִי אֶת־גְּאוֹן יַעֲקֹב» is pride abhorred.
+
+**Decision and reason.** Kept open. The answer depends on the sense of «כִּי שָׁב יְהוָה אֶת־גְּאוֹן יַעֲקֹב» (Nah 2:3), which the text does not settle: if שָׁב here means that YHWH restores Jacob's majesty, the verse states the act of U0274 in other words (with a different object), and would be one idea with it in a single statement; if it means that YHWH turns back, or has turned away, the pride of Jacob, in the sense that «גְּאוֹן יַעֲקֹב» has in Amos 6:8, the verse is not about restoration at all. The Nahum record reads the first and does not settle it beyond its own reading; the verse is stated once, and nothing in Nahum takes it up again to decide it. The question belongs to the word study of the expression שׁוּב with גָּאוֹן, and it is to be decided there.
+
+**Change to the list.** None now. If the word study settles the sense as "restore", U0380 is to be placed beneath U0274 as a statement of the same act; if it settles it otherwise, U0380 stands apart from U0274.
+
+### Q40. U0384: whether the Habakkuk and Daniel records of the appointed time and the end are one concept
+
+**Question.** g04.58 merges Hab.P3.concept.3 and Dan.P3.concept.10 and leaves open whether they are one concept.
+
+**Entries and records.** Hab.P3.concept.3; Dan.P3.concept.10. Passages read: Hab 2:2-3; Dan 8:17, 19; 10:14; 11:27, 35; 12:4, 9.
+
+**Options and support.** One: the Habakkuk record says Daniel takes up the appointed time of the end, and the Daniel record holds links to Hab 2:3 and says the refrain uses Habakkuk's words. Two: Habakkuk's concept is the vision given and fixed to its time, Daniel's the end set for the course of history.
+
+**Decision and reason.** One concept. Daniel's refrain is Habakkuk's sentence taken up: «כִּי עוֹד חָזוֹן לַמּוֹעֵד וְיָפֵחַ לַקֵּץ» (Hab 2:3) and «כִּי לְמוֹעֵד קֵץ» (Dan 8:19), «כִּי־עוֹד חָזוֹן לַיָּמִים» (10:14), «כִּי־עוֹד קֵץ לַמּוֹעֵד» (11:27), «כִּי־עוֹד לַמּוֹעֵד» (11:35). The vision written and fixed to its time in Habakkuk (2:2-3) is in Daniel the vision for the time of the end, sealed until then (8:17; 12:4, 9). The difference the record names, a vision fixed to its time against the end set for history, is the later book developing the earlier book's idea, which is the mark of one concept.
+
+**Change to the list.** None.
