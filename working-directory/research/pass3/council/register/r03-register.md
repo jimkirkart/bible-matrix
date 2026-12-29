@@ -1,0 +1,338 @@
+# Dispute register of council member r03
+
+Pass 3 concept council, "The dispute register" (brief `instructions/pass3/BRIEF-concept-council.md`). Member r03, 2026-12-29.
+
+## Scope and how this register is made
+
+- **Books.** The matters in the `pass3/handed-on.jsonl` of these books, in the order of writing given by the reference of facts (`facts/order-of-writing.md`): 1 Thessalonians, 2 Thessalonians, 2 Peter, 1 Corinthians, 2 Corinthians, Romans, Ephesians, Philippians, Colossians, Philemon, Matthew, John, Mark, Acts, 1 Timothy, 2 Timothy, Titus, Revelation. These files hold 300 handed-on records.
+- **Gathering.** Where one matter is handed on by more than one book, the records are gathered into one entry, and every book and record concerned is named, also where the book lies outside my set. A record outside my set is named in an entry only where I have read that record in full and it hands on the same matter. Where an outside record touches the matter but asks a different question, it is named as a related record and is not gathered.
+- **What each entry gives.** The matter; the books and records concerned; each position with its support, as the records state it; and what would settle it. Where a source would settle the matter, the source is named and the entry is marked **citation needed**.
+- **What this register does not do.** It decides nothing. Following the brief, the standing council decides each matter after the list of concepts is approved. Positions are given as the analysts hold them. Where I checked a fact that bears on a matter, such as whether a file or a reading exists, the entry says what I checked and where, under "Note of the register". That note records evidence and is not a decision.
+- **Changes queued.** The brief says that where a change to a book's records follows from the list, the register names the passage and the change, and the change is queued for the recursive re-reading. The list of concepts is not yet approved, so no change follows from it yet. This register queues no change.
+- **Identifiers.** Entries R03-A01 to R03-A21 are matters of procedure, of link kinds and directions, of the edition and of the reference of facts that run across many books. Entries R03-001 onward are matters of reading. They are ordered by the earliest book of my set that hands them on, in the order of writing. Every handed-on record of my books is listed in `r03-accounting.jsonl` with the entry it is gathered into.
+- **Form of reference.** A record is named by its book and its identifier as the book's `handed-on.jsonl` gives it, for example "Philemon H-01". Several books use the same short identifiers (H-01, H-02, ...), so the book is always named with them.
+
+---
+
+# Part A. Matters that run across many books
+
+### R03-A01. Signatures on the reference of facts
+
+- **Matter.** Analysts verified the fact for their book in `facts/order-of-writing.json` but did not append a signature. Each says that the brief limited their writing to the book's folder.
+- **Handed on by (my books).** 1 Thessalonians 1Thess.P3.handed.9; 2 Thessalonians H-02; 2 Peter H-2Pet-11; 1 Corinthians 1Cor.P3.H01; 2 Corinthians 2Cor.HO15; Romans Rom.P3.handed.18; Ephesians Eph.P3.HO001; Philippians Phil.P3.H.001; Philemon H-11; Titus Titus.handon.7.
+- **Handed on by (other books, same matter).** James H-Jas-01; Luke Luke.P3.H-12 (also the fact that the Old Testament precedes the New); 1 Peter H-1Pet-02; 1 John H-1Jn-16; 2 John H-08; 3 John H-06 (also a quoted rendering); Jude H-Jude-04; Galatians Gal.P3.H017; Hebrews Heb.P3.H.002. In the Old Testament: Gen.P3.H.016; Exod.P3.H03; H-Job-01; Ps.P3.H02; H-Lev-01; Num.P3.H.001; Deut.ho.1; Josh.P3.handed.4; 1Sam.ho.2; 2Sam.ho.1; H-Ruth-01; H-Eccl-01; H-Song-01; H-Prov-01; Obad.P3.H09; Jonah.P3.H-14; H-Amos-01; H-Hos-01; H-Mic-01; Isa.P3.H01; H-Joel-01; H-Hab-01; H-Zeph-01; H-Dan-21; Jer.P3.H-15; Ezek.ho.1; Lam.P3.H03; 1Kgs.P3.H-02; 2 Kings H-05; 1Chr.handon.1; 2Chr.P3.handed.01; Hag.ho.1; H-Zech-01; H-Esth-06; Mal.ho.1; Ezra.ho.2; Neh.ho.3. (Judg.P3.H03, Nah.P3.handed.1 and Revelation Rev.P3.H01 concern the date itself; see R03-183 for Revelation.)
+- **What each analyst verified (my books).** 1 Thessalonians: the relative time from the text (3:6 Ἄρτι; 2:17; 3:1; 2:2), in agreement with Acts 16-18; the absolute years rest on the Gallio inscription, which was not read. 2 Thessalonians: 2 Thessalonians after 1 Thessalonians (2:15; 3:10-12 recalling 1 Thess 4:11; 3:17). 2 Peter: the entry AD 50-68 by tradition, checked against the documents it names. 1 Corinthians: nothing against AD 53-55 (16:8; 3:6; 16:1-4). 2 Corinthians: consistent with AD 55-57 (8:10; 9:2; 1:16; 13:1). Romans: consistent with AD 55-58 (15:19-29; 16:1, 22-23). Ephesians: Paul named and a prisoner (1:1; 3:1; 4:1; 6:20); place not named. Philippians: in bonds, praetorium, Caesar's household (1:7, 13; 4:22). Philemon: Paul a prisoner, release expected; the years rest on the record's reckoning of Acts, not on Philemon. Titus: author named (1:1); setting not narrated in Acts (1:5; 3:12); years by the tradition reported by Jerome.
+- **Positions.**
+  1. The analysts' position (all records): the fact was verified and found right, but the brief confined their writing to the book's folder, so no signature was written. They ask that the agent entitled to write in `facts/` append the signature, or that they be told how to sign.
+  2. Micah (H-Mic-01) states the question as a conflict between the instructions to sign and the rule that the analyst writes only in the book's folder.
+- **What would settle it.** The procedural question is answered by the Pass 3 instructions as they now stand on branch pass3 (section "Reference of facts", commit 161da6c of 2026-12-29 15:31 UTC, after these records were written): "The analyst writes each signature and each correction in the reference, notwithstanding any limit that the brief sets on where else to write." What remains is the signatures themselves. Each is to be written by an analyst who has verified the fact, with date, time (UTC) and analyst identifier, in the fact's own list `signatures`. The council cannot sign on another analyst's behalf without verifying the fact itself. For 1 Thessalonians the absolute years still rest on the Gallio inscription, unread: **citation needed** (an edition of the Delphi inscription of Gallio, tier 2).
+- **Related.** R03-A03 (the place of writing of Philippians bears on its date and order); R03-183 (the date of Revelation); R03-195 (the identity of John).
+
+### R03-A02. Links between books whose order of writing the reference of facts leaves open: the general rule
+
+- **Matter.** The reference of facts gives many New Testament books overlapping ranges and leaves the direction of a link between them to the analysts (`order-of-writing.md`, "The rule"). Where the texts do not show which is later, how is the relation to be recorded?
+- **Handed on by (my books).** 1 Thessalonians 1Thess.P3.handed.10 (James, Luke 21:34-36, 1 Pet 3:9); 2 Corinthians 2Cor.HO1 (Galatians, 1 Peter, James, Hebrews, Jude, 2 Peter, Luke); Titus Titus.handon.1 (Titus with 1-2 Timothy; also R03-A05); 1 Timothy 1Tim.P3.ho.1 (1 Timothy with Titus and 1 Peter; also R03-A05); John H-22 (John 21:24 and 3 John 12); Revelation Rev.P3.H02 (Revelation and John, ἐξεκέντησαν of Zech 12:10).
+- **Handed on by (other books, same matter).** James H-Jas-02 (James and 1 Peter); Luke Luke.P3.H-01 (Luke 21:34-36 and 1 Thess 5:1-3); 1 Peter H-1Pet-03; 1 John H-1Jn-02; 2 John H-01; 3 John H-02; Galatians Gal.P3.H010; Hebrews Heb.P3.H.018. The same question for Old Testament pairs is handed on in Exod.P3.H01, H-Job-07, H-Lev-04, Isa.P3.H02, Jer.P3.H-01, 1Sam.ho.1, 1Kgs.P3.H-01, H-Hos-09, H-Mic-08, H-Joel-13, H-Hab-07, H-Zeph-02, Lam.P3.H01, Ezek.ho.18, Ezra.ho.1, Neh.ho.1, Hag.ho.11, Mal.ho.3, Obad.P3.H01, Jonah.P3.H-01 and H-Ruth-03, and for particular pairs in many other records of those books.
+- **Positions.**
+  1. *Hold each relation once, at one end, with the direction recorded as undecided or "not fixed".* Ephesians (Eph.P3.HO002, through R03-A04), Colossians, Philemon, Titus, 1 Timothy, Acts (Acts.P3.H-14), Luke, James, 1 Peter, 2 John, 3 John and Revelation (Rev.P3.H02, which kept its link to John 19:37 without deciding which is later). Support: the reference of facts makes the books overlap; no text names or quotes the other. 1 Timothy adds that most of its parallels with Titus are now recorded twice in opposite directions and asks that each be recorded once.
+  2. *Make no link from the end that may be earlier; record observations only, and leave the direction to the analyst of the other book.* 1 Thessalonians (to James, Luke, 1 Peter); 2 Corinthians (no link treats either book of an overlapping pair as earlier); Hebrews (Heb.P3.H.018 holds observations, not links, with Colossians and James). Support: a link points from the later text to the earlier, and the texts do not show which is later.
+  3. *Narrow the order in the reference of facts.* 2 Corinthians and Galatians ask for a fact added with its sources; the Romans analyst asks the same (R03-A03). Support: the instruction that a missing fact is established from sources and added.
+  4. John H-22: the direction between John 21:24 and 3 John 12 (καὶ οἴδαμεν / οἶδας ὅτι ἡ μαρτυρία ... ἀληθής ἐστιν) is not shown; the 3 John analyst's judgement is awaited. 3 John H-02 keeps its links with the direction open.
+- **What would settle it.** A rule of the standing council or of the link families for relations between books whose order is not given: for example one record, at one end, with a kind that does not imply direction, or a narrower order added to the reference of facts with its sources. The instructions ("Links") say only that a link points in the order of writing as the reference gives it, and the reference leaves overlapping pairs to the analysts.
+- **Related.** R03-A03, R03-A04, R03-A05 (particular orders); R03-A06 (parallel accounts in the Gospels); R03-A08 (words of Jesus); R03-016 (2 Peter and Jude).
+
+### R03-A03. The relative order of Romans, 1-2 Corinthians, Galatians and Philippians, and the place of writing of Philippians
+
+- **Matter.** Whether Romans, 2 Corinthians and Galatians are earlier than Philippians; whether Romans is later than 1-2 Corinthians; and whether Philippians was written at Rome, Caesarea or Ephesus.
+- **Handed on by.** Romans Rom.P3.handed.10; Philippians Phil.P3.H.002 and Phil.P3.H.003; Galatians Gal.P3.H010 (outside my set, same matter for Galatians); 2 Corinthians 2Cor.HO1 (for its pairs; see R03-A02).
+- **Records concerned.** Rom.15.25a>L0, Rom.15.25a>P3.24, Rom.15.17a>P3.23; removed Rom.11.1a>L4 and Rom.16.17a>L1; Phil.P3.L.031, L.032, L.035, L.036, L.039-L.046, L.050, L.052-L.054, L.059-L.061; word-senses Phil.P3.WS.026 (πραιτώριον); the "other positions" of the Philippians fact (an Ephesian imprisonment, AD 53-55).
+- **Positions.**
+  1. *Philippians analyst:* Romans, 2 Corinthians and Galatians are earlier than Philippians. Support: Rom 15:25-32 plans the journey to Jerusalem while Paul is free; 2 Corinthians and Galatians are written while he travels free; Philippians is written in bonds that, on the testimony of the reference, follow the arrest of Acts 21 (Phil 1:7, 13; Acts 21:33).
+  2. *Romans analyst:* Romans is later than 1-2 Corinthians, by the collection (Rom 15:25-26 against 1 Cor 16:1-4 and 2 Cor 8-9) and by Rom 15:24 against 2 Cor 10:16. The order with Galatians, Philippians, James, 1 Peter and Luke is undecided, because the ranges overlap (Romans 55-58; Philippians 57-62). The Romans and Philippians analysts agree on the removals of Rom.11.1a>L4 and Rom.16.17a>L1, which were removed on kind, not on direction. They differ on whether the order is settled.
+  3. *Galatians analyst:* both positions in the reference place Galatians before Romans and the prison letters, but the reference lists them as overlapping, so direction was not used as the ground of any removal.
+  4. *On the place of writing (Philippians analyst):* Rome is the reading the text most readily bears, but the text does not name the place. πραιτώριον (1:13) may name the guard or a governor's residence (Acts 23:35 τῷ πραιτωρίῳ τοῦ Ἡρῴδου); "those of Caesar's household" (4:22) were imperial slaves and freedmen, who served in provinces as well as in Rome. On the Ephesian hypothesis Romans, 2 Corinthians and Galatians would be later than Philippians, and the links completed from Philippians to them would point the wrong way.
+- **What would settle it.** A decision on the relative order, written into the reference of facts with its sources, and every affected link direction checked. The order depends on the place of writing. **Citation needed**: a tier 2 or 3 source on members of Caesar's household serving outside Rome (the Philippians record names P. R. C. Weaver, *Familia Caesaris*, not in the library).
+- **Related.** R03-A07 (Phil.P3.H.005, the reverse-direction duplicates on 2 Corinthians).
+
+### R03-A04. Links between the letters of one sending: Ephesians, Colossians, Philemon (with Philippians and 1 Peter)
+
+- **Matter.** How to hold links between Ephesians, Colossians and Philemon, which the texts show to be of one sending, and between these and Philippians and 1 Peter, when neither the texts nor the reference give their order.
+- **Handed on by.** Ephesians Eph.P3.HO002; Colossians Col.ho.1 (also Hebrews and 1 Peter); Philemon H-02; Philippians Phil.P3.H.004 (also 1 Timothy).
+- **Records concerned.** Ephesians links.jsonl (26 completed parallels); Colossians links Col.L.pending (16 ids); Philemon links to Col 1:3; 4:9, 10, 12, 14, 17 and Eph 1:15; Phil.P3.L.055 (Phil.2.9a>L2 to Eph 1:21) and its reverse duplicate Eph.1.20a>L6.
+- **Positions.** All four records agree that no direction can be fixed. Support: Tychicus is sent with nearly the same words (Eph 6:21-22; Col 4:7-8); Onesimus is sent back (Phlm 1:12; Col 4:9); the household code (Eph 5:22-6:9; Col 3:18-4:1) and Eph 4:22-24 / Col 3:9-10 are close; the reference gives Ephesians, Philippians, Colossians and Philemon AD 57-62. They differ in the form proposed:
+  1. *Ephesians:* hold each relation once, at one end, with the direction "undecided"; where the other book also holds it, one of the pair must go.
+  2. *Colossians:* hold the links without a direction.
+  3. *Philemon:* record the links with no direction; distinctive sequences of one sending (Phlm 1:4-5 with Col 1:3-4 and Eph 1:15-16) are kept as links (see R03-A09).
+  4. *Philippians:* the Eph 1:21 link was completed with its direction left open; Eph.1.20a>L6 duplicates it in the other direction, and one of the two is to be removed once the order is decided.
+- **What would settle it.** A rule of the council or of the link families for parallels of one sending: one record, at one end, with the direction stated as undecided.
+- **Related.** R03-A02; R03-A09; R03-087 (the letter from Laodicea).
+
+### R03-A05. The letters to Timothy and Titus: their order among themselves, and against Acts, Matthew and 1 Peter
+
+- **Matter.** Which of 1 Timothy, 2 Timothy and Titus is later, and whether Acts and Matthew were written before or after 2 Timothy, where the events and words they record are earlier.
+- **Handed on by.** Titus Titus.handon.1; 1 Timothy 1Tim.P3.ho.1 (Titus and 1 Peter); 2 Timothy 2Tim.P3.H03 (Acts and Matthew); Acts Acts.P3.H-14 (Matthew, Mark, John, 1 Peter, 2 Timothy; and Mark 16:18 with Acts 28:3-6).
+- **Records concerned.** 1Tim.links.titus (10 links), 1Tim.2.8a>L0, 1Tim.3.16a>N1; Titus.1.1a>L1, Titus.1.10a>L0, Titus.1.12a>L0, Titus.2.3a>L0, Titus.3.8a, Titus.3.8a>L0, Titus.1.5b>N1; 1Pet.3.1a; 2Tim.2.11a>L0 (Matt 10:33); 2Tim.3.10a>L0, L1 (Acts 14:19; 13:50); 2Tim.4.6a>L2 (Acts 20:24); Acts.16.1a, Acts.20.22a, Acts.20.25a; the Acts links to Matthew, Mark, John, 1 Peter and 2 Timothy held with direction not fixed.
+- **Positions.**
+  1. *Titus and 1 Timothy:* the texts do not decide which of the three letters is later; the reference gives all three AD 62-68 by tradition; none names or quotes another. The parallels (Titus 1:5-9 with 1 Tim 3:1-7; Titus 3:9-11 with 2 Tim 2:23; Titus 1:14 with 1 Tim 1:4 and 2 Tim 4:4) are repetitions of the same author's instructions, not citations. Most of the 1 Timothy-Titus relations are recorded twice in opposite directions.
+  2. *2 Timothy:* the events of Acts are earlier than the situation of 2 Tim 4:6-8 (Acts ends with Paul under guard in Rome, 28:30), and Matt 10:33 records a saying spoken before either text; that shows that the events are earlier, not that the books were. The links from 2 Timothy to the earlier events and words are recorded, with the order of the writings stated as not settled. (For 2 Timothy's position that Romans, Titus, Colossians, Philippians, Philemon and 1 Timothy are earlier than 2 Timothy, see R03-A07.)
+  3. *Acts:* no direction can be fixed with Matthew, Mark, John, 1 Peter and 2 Timothy; only Luke is fixed as earlier (Acts 1:1). No link rests on Mark 16:9-20 alone, which the project's text prints in double brackets.
+- **What would settle it.** A decision of the standing council on how to record links where the events are earlier but the order of the writings is not settled, and on a kind that does not imply direction (Titus asks for this); or a narrower order in the reference of facts.
+- **Related.** R03-A02; R03-A07; R03-A16 (Mark 16:9-20); R03-144 (the setting of 2 Timothy against the end of Acts); R03-159 (1 Tim 5:18 and Luke).
+
+### R03-A06. Parallel accounts: accounts of the same event or saying in the Gospels, Acts and the letters
+
+- **Matter.** Whether two accounts of one event or saying, where neither cites the other, are links in the Pass 3 sense; what their direction is; and how they are kept.
+- **Handed on by (my books).** Matthew H-01 (354 links typed "parallel account"); Mark Mark.P3.H-01 (299 records); John H-16; Acts Acts.P3.H-16 (the use of the kind); 2 Corinthians 2Cor.HO3 (Acts' narrative of events told in the letter); 2 Peter H-2Pet-02 (2 Pet 1:16-18 and the Synoptic transfiguration; 2 Pet 2:20 and the saying of the returning spirit); 1 Timothy 1Tim.P3.ho.2 (1 Tim 6:13 and the trial before Pilate).
+- **Handed on by (other books, same matter).** Luke Luke.P3.H-01 (323 links); Zechariah H-Zech-13 (in part: "parallel account" where the two texts do not report one event).
+- **Records concerned.** Matt.P3.links.parallel-accounts; Mark.P3.links.parallel-accounts; John links.jsonl ("parallel account" links kept and corrected; reclassified where the events differ: Luke 7:38; Mark 1:11; Matt 18:18); 2 Corinthians removals 2Cor.1.18b>L0, 2Cor.2.12a>L0, 2Cor.11.22b>L0, L1, 2Cor.11.30b>L1 and readings 2Cor.RD22, RD23; Acts.9.23a>P3-L0, Acts.14.19a>P3-L0, Acts.16.22a>L0, Acts.18.4a>P3-L1, Acts.20.1a>P3-L0; 2Pet.1.16a>L0, L1, L2; 2Pet.2.20a>L1, L2; Mark.P3.H-20; 1Tim.6.11b>L0, 1Tim.6.11b>L3, John.18.36a.
+- **Positions.**
+  1. *Keep them as cross-references between accounts, without direction; Mark's priority is not assumed* (Matthew, Mark, Luke). A parallel account is a second testimony to the same event or saying, not a later author taking up an earlier text; the Gospels overlap in the reference of facts and none names or quotes another.
+  2. *Keep them as links where the wording corresponds, with no direction asserted beyond the order of writing; reclassify where the events differ* (John).
+  3. *Restrict the kind to accounts of the same event:* places that share teaching are "repetition"; places that tell like events at different times are "allusion" or observation (Acts). Pass 2 used the kind more widely.
+  4. *A later narrative of the same event that takes up no words of the letter is a relation of referents and events, not a link* (2 Corinthians, against the Acts analyst, who holds the five Acts records as links from the Acts end). The only shared words are those any account of the event would use (ῥαβδίζω, Μακεδονία, Damascus, the wall).
+  5. *2 Peter:* the links from 2 Pet 1:16-18 to the transfiguration accounts are held: 2 Peter reports what Peter heard on the mountain and refers to the event, not to a written Gospel. Its form (ὁ υἱός μου ὁ ἀγαπητός μου οὗτός ἐστιν, εἰς ὃν ἐγὼ εὐδόκησα) agrees with Matt 17:5 in εὐδόκησα and differs from all three in order and in εἰς ὅν. The reference gives 2 Peter AD 50-68, Matthew 60-68, Mark 60-, Luke 30-64.
+  6. *1 Timothy:* the kind for 1 Tim 6:13 is "names the event narrated": it refers to an event that all four Gospels narrate and shares John's verb μαρτυρέω, without showing that it takes up John's wording. Pass 2 typed it callback; the John analyst typed it allusion.
+  7. *Zechariah:* "parallel account" should not be used where the two texts do not report one event.
+- **What would settle it.** A ruling of the link families and the standing council for the four Gospels and Acts together: whether parallel accounts are links, what their direction is, and how they are kept (Matthew and Mark ask for one ruling for all four Gospels; 2 Peter asks for a link type without direction, or a link to the event's earliest written account).
+- **Related.** R03-A02; R03-A08; R03-128 (one occasion or two).
+
+### R03-A07. Links that point from the earlier text to the later, and duplicates awaiting removal at the far end
+
+- **Matter.** Records held by one book that point the wrong way by the order of writing, or duplicate a relation already held in the right direction at the other end, or rest on a formula or a name only, and which the other book's analyst has asked to be removed or reversed.
+- **Handed on by (my books).** 2 Timothy 2Tim.P3.H08 (inbound links from earlier books); Titus Titus.handon.6 (inbound links judged wrong in direction or basis); Philippians Phil.P3.H.005 (reverse duplicates on 2 Corinthians); Colossians Col.ho.7 (the incoming "formula" link from 2 Thess 3:17).
+- **Related records outside my set (same kind of request, other books).** Joshua Josh.P3.handed.17; Ruth H-Ruth-04 and H-Ruth-06; 2 Kings H-03; Nehemiah Neh.ho.2; Esther H-Esth-03; 1 Chronicles 1Chr.handon.13; Jude H-Jude-09 (the record 2Pet.3.17a → Jude.1.24a; see R03-016).
+- **The records named.**
+  - 2 Timothy: Rom.16.3a; Titus.1.1a, Titus.3.3a, Titus.3.8a, Titus.3.9a, Titus.1.12a; Col.4.7a; Phil.1.21a, Phil.2.17a (already removed by the Philippians analyst); Phlm.1.23a; 1Tim.1.1a, 1Tim.4.11b, 1Tim.6.3a, 1Tim.6.11b, 1Tim.3.1b, 1Tim.4.1b, 1Tim.2.1b, 1Tim.4.6b, 1Tim.5.19a; Acts.16.1a, Acts.20.22a, Acts.20.25a; Jas.1.12a; 1Pet.4.1a.
+  - Titus: Gal.1.1b → Titus 2:14 (duplicates Titus.2.11a>L6); Eph.2.1a → Titus 3:3, Eph.2.8a → Titus 3:5, Eph.5.25a → Titus 2:14 (duplicate Titus.3.3a>L0, L1 and Titus.2.11a>L7); Col.4.7a → Titus 3:12 and Acts.18.24a → Titus 3:13 (a personal name only; see R03-A10); Acts.2.32a → Titus 3:6 (a real relation of content, direction undecided); 1Tim.3.1b, 1Tim.4.6b, 2Tim.2.11a → Titus 3:8 (the formula πιστὸς ὁ λόγος only, to be occurrences of the expression Titus.expr.14); 2Tim.3.12a → Titus 2:12 (a common pair of words, judged not a link).
+  - Philippians: 2Cor.11.7a>L1 (to Phil 4:14) and 2Cor.11.22b>L4 (to Phil 3:4), which the same relations held on Philippians (Phil.3.4a>L2, Phil.4.14a>L1) replace. The Romans, Galatians and Philemon analysts have already removed their duplicates (Rom.11.1a>L4, Rom.16.17a>L1, Gal.1.13a>L1, Phlm.1.23a>L4).
+  - Colossians: the link at 2Thess.3.17a to Col 4:18 should point from Col 4:18 to 2 Thess 3:17 and carry a type other than "formula"; Colossians added it from its own end (Col.L.new.12; Col.corr.8).
+- **Positions.**
+  1. *The requesting analysts:* these records point the wrong way or rest on a formula or name, and should be removed or reversed at the far end. 2 Timothy holds that Romans, Titus, Colossians, Philippians, Philemon and 1 Timothy are earlier than 2 Timothy (running log item 1; 2 Tim 4:6-8; 1 Tim 3:14; 4:13; Titus 3:12; Phil 1:25; 2:24; Phlm 22; Col 4:14 and Phlm 24 against 2 Tim 4:10). Titus holds Galatians earlier than Titus (Galatians AD 49-57) and the Ephesians links wrong "on the reference's own bases".
+  2. *The positions of the far-end analysts* are not stated in these records, except where they have already acted (Philippians removed Phil.1.21a and Phil.2.17a; Romans, Galatians and Philemon removed their duplicates). The order of the letters to Timothy and Titus among themselves is itself undecided in Titus.handon.1 and 1Tim.P3.ho.1 (R03-A05), which bears on the 1 Timothy and Titus records that 2 Timothy names.
+  3. *Philippians and 2 Corinthians:* the direction depends on R03-A03.
+- **What would settle it.** The analysts of the books that hold the records, in the recursive re-reading, or the council; then the link families. For the Philippians-2 Corinthians pair, the decision of R03-A03. For the 1 Timothy-Titus-2 Timothy records, the decision of R03-A05.
+- **Note of the register.** Philippians H.005 says that the 2 Corinthians analyst "has not yet written a links file". On branch pass3 as I read it (2026-12-29), `2-corinthians/pass3/links.jsonl` exists and records both 2Cor.11.7a>L1 and 2Cor.11.22b>L4 with the action "removed", for the reason that Philippians is later and the Philippians end holds the relation. The part of Phil.P3.H.005 that concerns those two records is therefore already answered by the 2 Corinthians analyst; the order on which both rest is still the matter of R03-A03.
+
+### R03-A08. Letters and the words of Jesus recorded in Gospels written later or in overlapping years
+
+- **Matter.** How to record a relation between a letter that presupposes or carries a word of Jesus and a Gospel, later or overlapping in the order of writing, that records the same word. A link from the Gospel to the letter would say that the Gospel takes up the letter; a link from the letter to the Gospel would point against the order of writing.
+- **Handed on by (my books).** 1 Thessalonians 1Thess.P3.handed.6 (4:15-5:6 and Matt 24, Luke 12 and 21); 2 Thessalonians H-01 (2:1-12 and Matt 24, Mark 13, Luke 21); Matthew H-02 (Matt 24 and 2 Thess 2) and H-18 (Matt 19:6 / 1 Cor 7:10; Matt 26:26 / 1 Cor 11:23-24; Matt 17:20 / 1 Cor 13:2); Mark Mark.P3.H-03 (Mark 13 and 2 Thess 2; Mark 7:7-8 and Col 2:8, 22; Mark 14:22-24 and 1 Cor 11:23-25); 1 Corinthians 1Cor.P3.H02 (1 Corinthians and Luke: 9:12; 11:23; 15:3); 2 Peter H-2Pet-10 (2 Pet 1:14 and John 21:18-19); 2 Timothy 2Tim.P3.H03 (in part: 2 Tim 2:12 and Matt 10:33; see R03-A05).
+- **Handed on by (other books, same matter).** Luke Luke.P3.H-02 (Luke 22:19-20 and 1 Cor 11:23-25); 2 John H-02 (2 John 4-6 and John 13:34; 15:12; 14:16-17); James H-Jas-05 (Jas 5:12 and Matt 5:34-37); 1 Peter H-1Pet-04 (1 Pet 3:14; 4:13-14 and Matt 5:10-12); 1 John H-1Jn-01.
+- **Records concerned (my books).** 1Thess.4.13b, 1Thess.5.1b; Matt.24.29a, Matt.24.42a; Luke.12.39a, Luke.21.34a; 2Thess.2.1b, 2Thess.2.9b; Matt.24.3a, 24.6a, 24.23a; Mark.13.5b; Matt.P3.links.2thess-queue; Matt.P3.links.1cor-queue; 1Cor.7.10a>L1, 1Cor.11.23b>L4, 1Cor.13.1a>L0 (removed); Mark.13.5b>L2, Mark.7.1b>L2, Mark.4.13a>L2, Mark.14.22a>L3; 1Cor.9.12a>L0, 1Cor.11.23b>L0, 1Cor.15.3b>L1; 2Pet.1.12a, 2Pet.1.12a>L1 (removed).
+- **The wording the records give.** θροέομαι occurs only in Matt 24:6, Mark 13:7 and 2 Thess 2:2; μή τις ὑμᾶς πλανήσῃ (Matt 24:4) beside μή τις ὑμᾶς ἐξαπατήσῃ (2 Thess 2:3); σημεῖα καὶ τέρατα that deceive (Matt 24:24; 2 Thess 2:9-11); ἐπισυνάξουσιν / ἐπισυναγωγῆς; οὔπω τὸ τέλος and Luke 21:9 δεῖ γὰρ ταῦτα γενέσθαι πρῶτον beside 2 Thess 2:3 πρῶτον. 1 Thess 4:15 ἐν λόγῳ κυρίου; 5:2 αὐτοὶ γὰρ ἀκριβῶς οἴδατε. 1 Cor 7:10 and 11:23 name the Lord as the source. Luke 22:19 and 1 Cor 11:24 share τοῦτο ποιεῖτε εἰς τὴν ἐμὴν ἀνάμνησιν.
+- **Positions.**
+  1. *No link; record an observation* (2 Thessalonians, Matthew, Mark, 1 Thessalonians "from this end"). Support: the Gospels do not show that they take up the letters, and the order of writing forbids a link from the letter to the later Gospel. Both texts rest on the Lord's word (1 Thess 4:15; 2 Thess 2:5, 15; 1 Cor 11:23).
+  2. *Link from the letter to the Gospel's record of the word, with the direction resting on the time of the spoken word, not of the book* (2 John, agreeing with the John analyst's John.P3.reading.26; 1 John keeps its links pointing from 1 John to the Gospels' record of the words, without judging the order of the books). Support: the letter refers to the commandment as heard "from the beginning" (2 John 4-6; 1 John 2:7, 24; 3:11; 4:21).
+  3. *Hold the link without direction* (1 Peter for Matt 5:10-12; Luke and 1 Corinthians for Luke 22 / 1 Cor 11, kept at the 1 Corinthians end with direction unsettled; James holds only Jas 5:12 / Matt 5:34-37 as a link, other places sharing common words only).
+  4. *2 Peter 1:14 and John 21:18-19:* observation only. The event is plausibly the same, but 2 Peter cites a word of the Lord to Peter, not John's account; there is no shared wording (ταχινή does not appear in John 21), and the books overlap.
+- **What would settle it.** A ruling of the standing council (with the link families) on how a letter that presupposes Jesus' teaching is related to a later or overlapping Gospel that records it: a link to the passage, to the saying as an event, a relation of both to the spoken word, or an observation. Several records ask for the rule to be one for the whole matrix.
+- **Related.** R03-A02; R03-A05; R03-A06.
+
+### R03-A09. The same author's wording in two letters: restatement, formula, or expression
+
+- **Matter.** Whether wording that one author uses in two letters (a restated teaching, a recalled fact, a fixed formula of greeting, oath, blessing or closing, a declared practice and its later instance) is a textual link or a lexicon record of the author's usage; and if a link, under what kind and in what direction.
+- **Handed on by (my books).** 1 Thessalonians 1Thess.P3.handed.11; 2 Thessalonians H-03 (2 Thess 3:13 / Gal 6:9) and H-08 (the autograph greeting, 2 Thess 3:17 with 1 Cor 16:21, Col 4:18, Gal 6:11, Phlm 19; μὴ συναναμίγνυσθαι, 2 Thess 3:14 with 1 Cor 5:9, 11); 1 Corinthians 1Cor.P3.H03 and 1Cor.P3.H04 (the answer to 2 Thessalonians H-08); 2 Corinthians 2Cor.HO2; Romans Rom.P3.handed.11; Philippians Phil.P3.H.006; Philemon H-01; Colossians Col.ho.7 (in part: no link is typed "formula"); Titus Titus.handon.6 (in part: πιστὸς ὁ λόγος).
+- **Handed on by (other books, same matter).** Galatians Gal.P3.H011; 2 John H-03; 3 John H-01; 2 Kings H-08 (removal of links sharing only a refrain or formula).
+- **Records concerned.** 2Thess links to 1Thess (typed repetition or callback); 1Cor.15.51a>L0; 1Cor.15.9b>L0; Rom.13.11a>L1, Rom.12.17a>L2; 2Thess.3.13b>L0 (removed); Gal.6.9a; 2Thess.3.17a>L0, L1 and 2Thess.3.14a>L1 (removed); 1Cor.16.19a, 1Cor.5.9a; Col.4.18a; Gal.6.11a; Gal.1.13a>L0 (removed by the Galatians analyst); the Philippians links typed "restatement by the same author"; 2Cor.5.16a>L0, 2Cor.9.6a>L1, 2Cor.12.19a>L1 and the 2 Corinthians removals to Romans, Ephesians, Philippians, Colossians; Rom.5.9a>L0, Rom.14.7a>L0, Rom.14.10a>L1, Rom.15.17a>L1; Rom.3.19a>L1, Rom.4.1a>L1, Rom.6.5a>L0, Rom.10.4a>L1; Phil.P3.L.002-L.013, Phil.P3.L.041, Phil.P3.E.001, E.002, E.039; Gal.6.14a>L2, Gal.6.7a>L0; Eph.1.11a>L1; Phlm.1.1a>L0, L2; 1.4a>L2; 1.8a>L1, L2; 1.17a>L0, L1; 1.23a>L1, L4; 2John.1.12a>L0, L1 (removed); 3John.1.1a>L0, 1.2a>L0, 1.13a>L0 (removed), 3John.1.12a>L0 (removed).
+- **Positions.**
+  1. *Not a link where the letters go to different churches; record the wording as an expression with all its occurrences* (Galatians; 2 Corinthians; Philemon; 2 John; 3 John; 2 Thessalonians for 3:13 / Gal 6:9 and for the autograph greeting and μὴ συναναμίγνυσθαι; 1 Corinthians for those two, withdrawing its earlier proposal, running log item 18). Support: neither text takes up the other; neither church could read the other letter; the brief says that sharing a word or a sense does not by itself make a link, and the specification that sharing a sense does not make a textual link. 2 Corinthians adds: *a repetition to the same church (1 Corinthians to 2 Corinthians) is a link*, since the hearers knew the earlier words. Philemon adds: *distinctive sequences of letters of one sending are kept as links* (Phlm 1:4-5 with Col 1:3-4 and Eph 1:15-16). 3 John adds: *a teaching restated (3 John 11 / 1 John 3:6-10) is kept as a link.*
+  2. *A link of the kind "restatement by the same author" where the author restates a teaching or fact in a distinctive stretch of the same wording; remove links resting only on a fixed formula and record the formula as an expression* (Romans; Philippians; 1 Corinthians, which removed the holy kiss, the conditional ἀνάθεμα and the autograph greeting and kept restatements of content). Support: the same fact or teaching in the same words; it is not a citation, and the later readers need not have read the earlier letter.
+  3. *A distinct kind "the same author takes up and develops his earlier teaching", kept apart from "repetition"* (1 Thessalonians), for 1 Cor 15:51-52 (adding the change of the living to 1 Thess 4:15-17) and Rom 13:11-14 (developing the night and day of 1 Thess 5:4-8).
+  4. *A declared practice and its later instance* (2 Thess 3:17 and 1 Cor 16:21): not a link (2 Thessalonians and 1 Corinthians agree); 1 Cor 5:9 refers to an earlier letter to Corinth. Colossians asks that the 2 Thess 3:17 / Col 4:18 relation be recorded from Col 4:18 and not typed "formula" (R03-A07).
+  5. *Titus:* the links from 1 Tim 3:1, 4:9 and 2 Tim 2:11 to Titus 3:8 rest on the formula πιστὸς ὁ λόγος alone and should be occurrences of the expression (Titus.expr.14).
+- **What would settle it.** A ruling of the link families or the standing council on the kind "restatement by the same author" (and on any distinct kind for development of one's own teaching), applied to the whole matrix so that the letters of Paul and of John are treated alike.
+- **Related.** R03-A04; R03-A07; R03-A11.
+
+### R03-A10. Relations that rest only on a shared personal name
+
+- **Matter.** Whether a relation between two books that rests only on a shared personal name (Tychicus, Onesimus, Aristarchus, Mark, Epaphras, Luke, Demas, Archippus, Apollos) is a link or belongs only to the register of referents.
+- **Handed on by.** Colossians Col.ho.8; Titus Titus.handon.6 (in part: Col.4.7a → Titus 3:12; Acts.18.24a → Titus 3:13); 2 Timothy 2Tim.P3.H08 (in part: inbound links that rest only on a shared person, recorded as referents instead).
+- **Records concerned.** Colossians referents.jsonl and links r1-r8; the Philemon links retyped "names the same person(s)"; the Acts queue entries on Acts.20.4a and Acts.27.1a; Col.4.7a; Acts.18.24a.
+- **Positions.**
+  1. *Not a link; a name joins referents, and the register of referents holds every place each person is named* (Colossians, Titus, 2 Timothy). Support: the brief's statement that sharing a word does not by itself make a link; neither text takes up the other's words. The Acts analyst removed Acts.20.4a>L0 and Acts.27.1a>L0 as "a shared name only" (Acts running log item 23).
+  2. *A link of the kind "names the same person(s)"* (the Philemon analyst's retyping, as Colossians reports it).
+- **What would settle it.** A ruling of the council on the kind of record for name-only relations, applied to every book.
+
+### R03-A11. Names of the kinds of link
+
+- **Matter.** The instructions ask each link to name its kind in the plainest words and leave the reconciliation of names to the link families, with disputes to the standing council. Particular disputes of kind are handed on.
+- **Handed on by (my books).** Mark Mark.P3.H-05 (Dan 7:13 at Mark 13:26 and 14:62: allusion or quotation); 1 Timothy 1Tim.P3.ho.2 (in part, see R03-A06); Acts Acts.P3.H-16 (in part, see R03-A06).
+- **Handed on by (other books, same matter).** Zechariah H-Zech-13 ("repetition" between books, "structural", "parallel account"); Malachi Mal.ho.11 (a fixed list of kinds); Ruth H-Ruth-08 (kinds for laws taken up); 1 Peter H-1Pet-12 (1 Pet 2:24 / Isa 53:5: quotation, against the Isaiah analyst's allusion).
+- **Positions (Mark 13:26; 14:62).** The Mark analyst keeps "allusion": four words agree with Theodotion (μετὰ τῶν νεφελῶν τοῦ οὐρανοῦ), but they are woven into Jesus' own sentence with Ps 110:1 without a mark of citation. The Daniel analyst asked that "quotation" be considered (Pass 2 argument of Mark.14.55b>L1).
+- **Positions (the general question).** Zechariah uses "repetition" only within one book, "unmarked quotation" for words taken word for word between books without a formula, "allusion" for a taken-up phrase or scene, and "back-reference" where a book names earlier prophets or a known event. Malachi wrote each kind as a short description and did not invent a fixed list; the matrix uses "callback", "allusion", "repetition", "quotation".
+- **What would settle it.** The link families' single list of kinds, with a rule for an unmarked phrase of four or more words (Mark) and for adapted quotations (1 Peter), and the standing council where they disagree.
+- **Related.** R03-A06; R03-A09; R03-081 (Isaiah 53).
+
+### R03-A12. Relations shown in only one form of the Old Testament text, or on sense alone across languages
+
+- **Matter.** How to record a relation whose wording agrees only with the Hebrew against the Greek, or only with a Greek text that differs from the edition's Hebrew or Aramaic, or only in sense across languages.
+- **Handed on by.** 1 Corinthians 1Cor.P3.H20 (the rock that was Christ, 10:4, and the Rock of Deut 32); Mark Mark.P3.H-22 (Isa 63:19 Hebrew behind Mark 1:10); 1 Timothy 1Tim.P3.ho.11 (Dan 4:37 Old Greek; Prov 30:8 Greek); Revelation Rev.P3.H19 (Rev 22:20 and Μαράνα θά in 1 Cor 16:22).
+- **Records concerned.** 1Cor.10.1a>L2, L3; 1Cor.P3.WS23; Mark.P3.sense.22; 1Tim.rd.17; 1Tim.6.6b>N1; Rev.22.20a>L3 (removed); 1Cor.P3.E28; 1 Corinthians running log item 14.
+- **Positions.**
+  1. *1 Corinthians:* an observation, not a link. The Song names God הַצּוּר, but Rahlfs renders θεός, so Paul's wording does not show the Rock; 10:20 and 10:22 do take up Deut 32:17, 21.
+  2. *Mark:* an observation, not a link. The Hebrew prays that God would tear the heavens and come down (לוּא־קָרַעְתָּ שָׁמַיִם יָרַדְתָּ); in Mark the heavens are torn and the Spirit comes down; the Greek has another verb (ἐὰν ἀνοίξῃς τὸν οὐρανόν), and Mark gives no other signal.
+  3. *1 Timothy:* where the Greek renders the same verse (Prov 30:8 τὰ αὐτάρκη), a link, recording that it agrees with the Greek only; where the Greek is a text not found in the edition (the Old Greek of Dan 4), an observation only. Support: the specification requires a link to record which wording a quotation agrees with, and exact words of the edition at both ends.
+  4. *Revelation and 1 Corinthians:* the Revelation analyst removed Rev.22.20a>L3: Paul writes an Aramaic phrase and Revelation a Greek imperative with a vocative, so no word is the same at both ends, and nothing in 22:20 points to the letter. The 1 Corinthians analyst holds that 22:20 is the same prayer in Greek. Both positions are on record.
+- **What would settle it.** A rule of the standing council on links shown only in the Hebrew, on links resting on a Greek text other than the edition's, and on whether a cross-language link may be made on sense alone; for Μαράνα θά, also the 1 Corinthians analyst's decision on the division (μαράνα θά or μαρὰν ἀθά). For the division, Didache 10:6 is named by 1 Corinthians as a witness not in the library: **citation needed** (a Greek text of the Didache).
+
+### R03-A13. Composite citations, and citations of Scripture that name no passage or whose wording no text has
+
+- **Matter.** How a link records a citation that joins several texts under one heading or name; and how to record "it is written" or "the Scripture" where no passage is named, or where no extant text has the words cited.
+- **Handed on by.** Mark Mark.P3.H-15 (Mark 1:2-3 under "Isaiah the prophet") and Mark.P3.H-10 (9:13 and 14:21 "as it is written of him"); John H-03 (7:38 "as the Scripture said"), H-09 (20:9) and H-15 (5:46 "Moses wrote of me"; 8:56 Abraham saw); Romans Rom.P3.handed.15 (ἐκ Σιών in 11:26); Ephesians Eph.P3.HO010 (the source of 5:14); 1 Corinthians 1Cor.P3.H14 (the source of the wording of 2:9).
+- **Records concerned.** Mark.1.2b>L0, L1, L2; Mark.9.11a>P3-L1; John.7.37a>L0, L2, L3; John.P3.ws.08; John.20.8a; John.5.45a, John.8.56x and removed links John.5.45a>L1, John.8.56x>L0; removed link Rom.11.25a>L2 (kept as observation); Eph.5.11a; 1Cor.2.9a>L0, L1.
+- **Positions.**
+  1. *Mark 1:2-3:* the three sources and the heading are recorded as they stand: Exod 23:20 Greek word for word in the first clause, Mal 3:1 Hebrew in the second, Isa 40:3 Greek in the third. The analyst takes the name to point to the main text, Isaiah, whose "way of the Lord" governs the book, and records this as a judgement.
+  2. *Mark 9:13 and 14:21:* 9:13 is linked to 1 Kgs 19:2, 10 as the Scripture of what men sought to do to Elijah (the analyst's own identification); 14:21 names no text (Ps 41:10 stands in the same scene, 14:18).
+  3. *John 7:38:* the agent of "out of his belly" is undecided (the edition's punctuation favours the believer, the narrator's gloss in 7:39 suits Jesus as source); no single passage is quoted; Isa 44:3, Zech 14:8 and Ps 78:16, 20 hold as links by wording or sense.
+  4. *John 20:9; 5:46; 8:56:* no passage is named; the single-passage links were removed; Deut 18:15-18, Gen 22 and Gen 18 are candidates not shown by the wording.
+  5. *Romans 11:26:* undecided whether Paul's ἐκ Σιών reflects Ps 13:7 (ἐκ Σιων) or another text; Isa 59:20 reads ἕνεκεν Σιων (LXX) and לְצִיּוֹן (MT).
+  6. *Ephesians 5:14:* no Greek Scripture has the words; the nearest are Isa 26:19, 60:1, 51:17 and 52:1; no link is held. διὸ λέγει introduces Scripture in 4:8, so the formula alone does not decide.
+  7. *1 Corinthians 2:9:* an explicit citation, probably composite (Isa 64:3 with Isa 65:16-17); no extant text agrees exactly.
+- **What would settle it.** The link families' reading of joined citations and of "it is written" without a named text across the New Testament (Mark, John, Romans), and a council decision on citations of unknown source (Ephesians). For Eph 5:14 and 1 Cor 2:9, a source of the period with the same words would settle the source: **citation needed** (none is in the library).
+- **Related.** R03-107 (Matt 27:9-10, Jeremiah and Zechariah); R03-076 (Eph 4:8 and Ps 68:19); R03-029 (κατὰ τὰς γραφάς, 1 Cor 15:3-4).
+
+### R03-A14. Writings outside the canon that share wording with the New Testament
+
+- **Matter.** How the matrix records wording that a New Testament book shares with the Apocrypha or Pseudepigrapha, and a New Testament quotation of such a writing, given that these writings are never linked as Scripture.
+- **Handed on by.** Ephesians Eph.P3.HO018 (Eph 6:11-17 and Wis 5:17-20); Matthew H-17 (Sir 51:23-27 at 11:28-30; Wis 2:13-18 at 27:43; 1 Enoch 62:5 and 69:29 at 19:28 and 25:31; 1 Macc 1:54 at 24:15). Outside my set, the same question: Jude H-Jude-11 (Jude 14-15 quotes words found in 1 Enoch 1:9; Michael and the body of Moses in Jude 9).
+- **Records concerned.** Eph.6.10a, Eph.6.14a; Matt.P3.ws.25-ws.28; Jude.P3.link.c2.
+- **Positions.**
+  1. *Ephesians and Matthew:* recorded only as evidence of usage, as the brief directs; no link is made, and no claim is made that the New Testament text takes up the writing. Wisdom gives the Lord πανοπλία, the breastplate of righteousness and the helmet of judgement from Isa 59:17; Ephesians shares πανοπλία and the image. The date of the Parables of Enoch is not settled.
+  2. *Jude:* the matrix has no field that says plainly that a New Testament text quotes a non-canonical writing; Jude's words were recorded in outside-reading fields and linked to Deut 33:2.
+- **What would settle it.** A ruling of the council on how writings outside the canon are used in the concept studies (Matthew), the later study of the Apocrypha in their own right (Ephesians), and a decision on a matrix field for quotations of non-canonical writings kept apart from links (Jude). For the date of the Parables of Enoch: **citation needed** (a critical introduction to 1 Enoch).
+
+### R03-A15. Textual variants that bear on meaning: how they are recorded
+
+- **Matter.** The edition (SBLGNT) marks variants at places where a link, title or sense rests on one reading. How is such a record kept: kept, marked, or doubled?
+- **Handed on by.** John H-02 (1:18 μονογενὴς θεός / ὁ μονογενὴς υἱός; 1:34 ὁ ἐκλεκτός / ὁ υἱός; 20:31 πιστεύητε / πιστεύσητε); Mark Mark.P3.H-14 (1:1 without υἱοῦ θεοῦ) and Mark.P3.H-21 (1:41 ὀργισθείς / σπλαγχνισθείς; 7:19 καθαρίζων / καθαρίζον); Acts Acts.P3.H-23 (11:20; 12:25; 13:18; 16:12; and the absent verses 8:37, 15:34, 24:7, 28:29, for which see also R03-A16); 1 Timothy 1Tim.P3.ho.9 (3:16 Ὅς / θεός; 6:13 ζῳογονοῦντος); Revelation Rev.P3.H11 (15:3 αἰώνων / ἐθνῶν; 21:3 λαοί / λαός).
+- **Records concerned.** John.1.18a, John.1.32a>L1, John.20.30a, John.P3.title.05, title.08; Mark.1.1a; Mark.P3.sense.04, sense.17; Acts.11.19a, 12.25a, 13.16b, 16.11a; 1Tim.3.16a, 1Tim.6.11b, 1Tim.exp.15, 1Tim.tit.11; Rev.P3.T06, Rev.21.3a>L5, Rev.P3.C01.
+- **Positions.** Every record reads the edition's text and records the variant without building on the other reading. Particulars: the link John.1.32a>L1 to Isa 42:1 depends on ἐκλεκτός, and the title θεός at 1:18 on μονογενὴς θεός; the variant at 20:31 bears on whether the book is written to bring to faith or to keep in faith. Mark's design does not depend on υἱοῦ θεοῦ at 1:1 (God calls Jesus Son at 1:11 and 9:7; the centurion at 15:39). At 1 Tim 3:16 the six clauses can be said only of Christ, so the reading does not change the referent; the reading of the variant at 6:13 is not shown in the project's text. Revelation follows αἰώνων and λαοί; λαοί agrees with Zech 2:15.
+- **What would settle it.** A project decision, for the project director, on how variants that the edition marks or does not print are recorded, and whether a link or title that rests on one reading is kept, marked or doubled. For each place, the apparatus of the edition: **citation needed** for those books whose apparatus is not in the library (the library holds the SBLGNT text and apparatus of Romans only, as listed in its index; 1 Timothy names the SBLGNT apparatus as needed).
+- **Related.** R03-A16; R03-A17; R03-012 (2 Thess 2:13); R03-023 (2 Pet 3:10); R03-027 (1 Cor 14:34-35); R03-141 (Acts 20:28).
+
+### R03-A16. Passages that the edition omits or prints in double brackets
+
+- **Matter.** How the matrix treats passages that the fixed edition omits (John 7:53-8:11; Acts 8:37, 15:34, 24:7, 28:29) or prints within double brackets (Mark 16:9-20, the shorter ending; in Luke 22:43-44, 23:34a, 24:51b, 24:52a), and passages whose attestation is in question (Luke 22:19b-20, 24:12).
+- **Handed on by.** Mark Mark.P3.H-08 (16:8 and 16:9-20); John H-14 (7:53-8:11); Acts Acts.P3.H-23 (in part: the absent verses) and Acts.P3.H-14 (in part: no link resting on Mark 16:18 alone). Outside my set, the same question: Luke Luke.P3.H-11.
+- **Records concerned.** Mark.16.8b, Mark.16.9a, Mark.16.12a, Mark.16.14b, Mark.16.19a, Mark.P3.struct.29; John structure.jsonl (no passages between John.7.50a and John.8.12a); Acts.8.36a, Acts.15.30a, Acts.24.1b, Acts.28.25a; Luke.22.19a, 22.39b, 23.34a, 24.12a, 24.50a.
+- **Positions.** *Mark:* the endings were read and recorded as the edition prints them, with their own synopses, and not drawn on for the design of the book, whose own design ends at 16:8 (16:9 begins with a new subject; Mary Magdalene is introduced again as if new). *John:* the edition omits 7:53-8:11 and the matrix gives it no records; none is made in Pass 3. *Acts:* the absent verses receive no records. *Luke:* the bracketed text is read and every finding that rests on it is marked.
+- **What would settle it.** A decision of the project (for the project director) on how Scripture printed in double brackets, and passages that the edition omits, are treated in the matrix. For Luke, a textual analyst with the apparatus: **citation needed** (the SBLGNT apparatus for Luke, not in the library).
+
+### R03-A17. Romans 16:25-27, absent from the project's text of Romans
+
+- **Matter.** The doxology Rom 16:25-27 is not in the project's text of Romans, which ends at 16:24. Where does it stand, and can links be made to it?
+- **Handed on by.** Romans Rom.P3.handed.01; 2 Timothy 2Tim.P3.H07 (2 Tim 1:9-10 and Rom 16:25-26); Titus Titus.handon.4 (Titus 1:2-3 and Rom 16:25-26).
+- **Records concerned.** Rom.P3.corr.01, Rom.P3.struct.01, Rom.P3.struct.12; 2Tim.1.8b, 2Tim.P3.E07; Titus.obs.2; Romans pass3/prep/plain.md and text.md (ending at 16:24).
+- **Positions.**
+  1. *Romans:* the analyst reads the doxology as part of the book at 16:25-27, "as the assignment directs"; it closes the frame opened at 1:1-5. The SBLGNT apparatus gives it at 16:25-27 as the reading of WH, Tregelles and NA28, and at 14:24-26 as the reading of RP; the SBLGNT text omits it.
+  2. *2 Timothy:* the relation of 2 Tim 1:9-10 (πρὸ χρόνων αἰωνίων ... φανερωθεῖσαν δὲ νῦν) to Rom 16:25-26 (χρόνοις αἰωνίοις σεσιγημένου, φανερωθέντος δὲ νῦν) cannot be linked because the matrix has no passage for Rom 16:25-27, "which the SBLGNT prints". Romans is earlier than 2 Timothy.
+  3. *Titus:* the relation of Titus 1:2-3 to Rom 16:25-26 cannot be made a link until the far-end words stand in the fixed edition. In the library's macula-greek SBLGNT data the last verse of Romans is 16:24 and σεσιγημένου does not occur; whether the printed SBLGNT includes the doxology needs a citation from the edition itself.
+- **What would settle it.** The project director's decision on how the fixed edition treats Rom 16:25-27, with the SBLGNT text and apparatus as source; then the Romans analyst or the council records the two links.
+- **Note of the register.** The library holds the SBLGNT text and apparatus of Romans (index lines 127-128, downloaded by the Romans analyst on 2026-12-28). I read both. The text (`LogosBible/SBLGNT/master/data/sblgnt/text/Rom.txt`) ends at 16:24, with Ἡ χάρις ... ὑμῶν in variant marks and Ἀμήν, and has no 16:25-27. The apparatus (`.../sblgntapp/text/Rom.txt`, at Romans 16:24) gives the wording of 16:25-27 as the reading of WH, Treg and NA28. This bears out the Romans record's report and the Titus record's finding. It does not bear out the statement in 2Tim.P3.H07 that the SBLGNT prints 16:25-27 in its text. The citation that Titus asks for is therefore in the library.
+
+### R03-A18. Passage boundaries and passage identifiers
+
+- **Matter.** Whether Pass 3 changes passage boundaries and identifiers where an analyst finds that the text divides otherwise.
+- **Handed on by.** 2 Peter H-2Pet-14 (2:10b as the start of a passage; 3:10 as part of 3:8-10); Matthew H-12 (19:1 to stand alone, as 11:1 and 13:53 do) and H-13 (whether the fifth discourse begins at 23:1 or 24:1). Outside my set, the same question: Zephaniah H-Zeph-10 (Zeph.3.5a now begins at 3:6).
+- **Records concerned.** 2Pet.2.4b, 2Pet.2.11b, 2Pet.3.8a, 2Pet.3.10a, 2Pet.P3.struct.21, struct.22, 2Pet.P3.corr.4, corr.5; Matt.P3.struct.34, Matt.P3.corr.01, Matt.19.1a, Matt.S22, Matt.S23; Matt.P3.struct.02, Matt.S25, Matt.S26.
+- **Positions.** *2 Peter:* both boundaries proposed (2:10a closes the conditional sentence begun in 2:4; 2:10b starts a new list with an asyndetic predicate; 3:10 ἥξει δέ answers 3:4 with 3:8-9); the existing ids were kept in every record and synopses written for the existing units. *Matthew:* split so that 19:1 stands alone. For 23:1 or 24:1, the closing formula (26:1) does not settle it; 23:1 is addressed to the crowds and disciples in the temple, 24:1-3 changes place and hearers; the matrix keeps chapter 23 as its own section, which the analyst leaves. *Zephaniah:* identifiers kept, so an identifier may no longer name its first verse.
+- **What would settle it.** A decision of the council, or of the keepers of the matrix, on whether Pass 3 changes passage boundaries and identifiers; for Matthew's discourses, the structure study of Matthew or the council.
+
+### R03-A19. The project's speaker-class labels
+
+- **Matter.** Whether a speaker class (such as "apostle") is applied where the text does not give the title.
+- **Handed on by.** Philippians Phil.P3.H.012 (Paul does not call himself an apostle in Philippians; 1:1 δοῦλοι Χριστοῦ Ἰησοῦ). Outside my set, the same question: Hebrews Heb.P3.H.001 (the class "apostle" for the unnamed author, who by 2:3 received the message from those who heard the Lord); Numbers Num.P3.H.015 (the class "prophet" for Balaam, whom Numbers never calls נָבִיא, while 2 Pet 2:16 calls him προφήτης).
+- **Records concerned.** All passages of Philippians (speaker field); Phil.P3.CORR.001.
+- **Positions.** *Philippians:* the speaker of 1:1-2 was corrected to name both senders; the type of the other passages was left unchanged, since it may be a label of the project's own. Contrast Rom 1:1; 1 Cor 1:1; 2 Cor 1:1; Gal 1:1. *Hebrews* and *Numbers* hold that the label should follow what the text calls the speaker, and ask the council to decide the label.
+- **What would settle it.** A rule of the council for speaker types: whether a class names what the text calls the speaker or what the speaker does.
+
+### R03-A20. Sources to be added to the library
+
+- **Matter.** Places where an analyst made no claim because the source that would decide it is not in the library.
+- **Handed on by.** 1 Corinthians 1Cor.P3.H17 (Pseudo-Philo, *Biblical Antiquities* 10.7, and Tosefta Sukkah 3.11-13 for the following rock, 10:4; Menander's *Thais* for 15:33; Didache 10.6 for Μαράνα θά, 16:22); Philemon H-12 (ἀπέχω as a receipt formula, Phlm.P3.ws.14; ἐλλογάω in documents, Phlm.P3.ws.17; the pronunciation of χρηστός / Χριστός, Phlm.P3.struct.11; Ignatius, *To the Ephesians* 1.3, Phlm.P3.ref.09).
+- **Records concerned.** 1Cor.10.1a, 1Cor.15.33a, 1Cor.16.22a; Phlm.P3.ws.14, ws.17, struct.11, ref.09.
+- **Positions.** No claim either way is made at any of these places (both records).
+- **What would settle it.** **Citation needed**: Pseudo-Philo, *Liber Antiquitatum Biblicarum* 10.7; Tosefta Sukkah 3.11-13; Menander, *Thais* (fragment); the Didache in Greek; J. H. Moulton and G. Milligan, *The Vocabulary of the Greek Testament* (public domain, named by Philemon); a Greek text of Ignatius, *To the Ephesians*. Each is to be downloaded under the rule for web sources and read.
+- **Related.** Many entries of Part B mark their own sources as citation needed.
+
+### R03-A21. Queue files named by one analyst and not found by another
+
+- **Matter.** Bookkeeping between books' queues.
+- **Handed on by.** 1 Corinthians 1Cor.P3.H21 (the 2 Thessalonians analyst's running-log entries name queue entries in `1-corinthians/pass3/queue.jsonl`; no such file existed at step 4); 2 Corinthians 2Cor.HO16 (two queue entries placed on Ephesians already answered by the Ephesians analyst: Eph.1.3a>L0 removed, Eph.1.11a>L1 completed).
+- **Positions.** *1 Corinthians:* the questions were answered from 2 Thessalonians' handed-on.jsonl (H-08; see 1Cor.P3.H04 in R03-A09). *2 Corinthians:* nothing more is needed unless the class question (R03-A09) changes the outcome.
+- **What would settle it.** For 1 Corinthians, the 2 Thessalonians analyst pushes the queue file, or confirms that its handed-on.jsonl holds the same matters. For Ephesians, the recursive re-reading marks the entries as answered.
+- **Note of the register.** On branch pass3 as I read it (2026-12-29), `1-corinthians/pass3/queue.jsonl` does not exist. The matters that the 2 Thessalonians analyst raised with 1 Corinthians are in 2 Thessalonians H-08, which this register gathers in R03-A09.
+
+---
+
+# Part B. Matters of reading
+
+Ordered by the earliest book of my set that hands each matter on, in the order of writing. Each entry names every book that hands the matter on.
+
+## 1 Thessalonians
+
+### R03-001. θεοδίδακτοι (1 Thess 4:9) and Isa 54:13: link or observation
+
+- **Books and records.** 1 Thessalonians 1Thess.P3.handed.1; 1Thess.4.9b>P3.L1; Isa.54.11a; John.6.45 (later); the Pass 2 outbound note to Isa.54.11a (observation).
+- **Positions.** 1. *Link (allusion), with its doubt stated* (the 1 Thessalonians analyst). Support: the compound is formed from the two words of Isa 54:13 in Rahlfs (διδακτοὺς θεοῦ) and is first attested here; the promise concerns all the children of restored Zion; John 6:45 shows the verse read as a promise of God's teaching in the new age. 2. *Observation*, as Pass 2 recorded it. Support stated against the link: one compound word only.
+- **What would settle it.** A word study of θεοδίδακτος and διδακτὸς θεοῦ, and the concept study of God's teaching of his people (Isa 54:13; Jer 31:33-34; John 6:45; 1 John 2:27), judging whether Paul's other new compounds point to texts.
+
+### R03-002. εἰς τέλος and the aorist ἔφθασεν (1 Thess 2:16)
+
+- **Books and records.** 1 Thessalonians 1Thess.P3.handed.2; 1Thess.2.13b; 1Thess.P3.expr.10; 1Thess.P3.sense.6; Matt 23:36 (later) and Luke 21:23 (overlapping).
+- **Positions.** The sense of εἰς τέλος is undecided between "fully" and "at last"; "until the end" is the weakest. The aorist states the judgement as having come; whether it points to a past event or to the certainty of a judgement begun is not shown. Support: T. Levi 6:11 (Charles 1908) has the identical clause of a completed judgement on Shechem; Matt 23:36 ἥξει ταῦτα πάντα ἐπὶ τὴν γενεὰν ταύτην (later) places the judgement on that generation.
+- **What would settle it.** The concept study of wrath, reading its timeline across Scripture (including Matt 23:36; 24; Luke 21:20-24), and the word study of εἰς τέλος.
+- **Related.** R03-101 (the time sayings in Matthew, Mark and Luke).
+
+### R03-003. "The Jews" of 1 Thess 2:14-16, and whether the passage is part of the letter
+
+- **Books and records.** 1 Thessalonians 1Thess.P3.handed.3; 1Thess.2.13b; 1Thess.P3.ref.11; `authorship/1Thess.json` (the interpolation hypothesis of critical scholarship).
+- **Positions.** 1. *The analyst:* the participles of 2:15-16 restrict the referent to those who did the acts named, in the context of Judea; the passage is part of the text, since the edition prints it without a variant affecting its presence. Support: tier 1 (the text as established) outranks tier 6 (critical scholarship). 2. *The interpolation hypothesis* (critical scholarship, tier 6): recorded as a conflict, not harmonised.
+- **What would settle it.** The council's ruling on how the referent of a group named with restrictive participles is recorded, and the concept study of the killing of the prophets.
+
+### R03-004. "All his holy ones" at the coming of the Lord (1 Thess 3:13; 2 Thess 1:10)
+
+- **Books and records.** 1 Thessalonians 1Thess.P3.handed.4 (1Thess.3.11a>L0; Zech.14.1b; 1Thess.P3.title.18; 2Thess.1.5b; Deut 33:2-3; Jude 14); 2 Thessalonians H-11 (2Thess.1.5b; 2Thess.P3.title.15; 1 Thess 3:13; Zech 14:5; Ps 89:8; Ps 68:36). The two records cite each other.
+- **Positions.** Both analysts hold the referent open between angels, believers, or both.
+  1. *Heavenly holy ones:* Zech 14:5 (πάντες οἱ ἅγιοι μετ’ αὐτοῦ) and Deut 33:2-3 use "holy ones" of heavenly beings; the psalm sources of 2 Thess 1:10 (Ps 89:8; 68:36) allow it; 2 Thess 1:7 has angels.
+  2. *Believers:* 1 Thess 4:14 says God will bring the dead "with him"; in 2 Thess 1:10 the parallel ἐν πᾶσιν τοῖς πιστεύσασιν favours the believers.
+- **What would settle it.** The concept study of the coming of the Lord, the referent study of "holy ones" with the coming of the Lord across Scripture, and the word study of substantival ἅγιοι in the Septuagint and the New Testament.
+- **Related.** R03-084 (Col 1:12, "the holy ones in the light"); outside my set, H-Dan-07 (the holy ones of the Most High) and Deut.ho.21 (Deut 33:2 מרבבת קדש) touch the same word but ask other questions.
+
+### R03-005. τὸ ἑαυτοῦ σκεῦος κτᾶσθαι (1 Thess 4:4): body or wife
+
+- **Books and records.** 1 Thessalonians 1Thess.P3.handed.5; 1Thess.4.3b; 1Thess.P3.expr.18; 1Thess.P3.sense.11-12; 1 Pet 3:7.
+- **Positions.** Undecided. 1. *Wife:* κτάομαι "acquire" (Sir 36:24 Rahlfs ὁ κτώμενος γυναῖκα); 1 Pet 3:7 uses σκεῦος of the wife. 2. *Body:* "each of you" without limit; 2 Cor 4:7.
+- **What would settle it.** The word studies of σκεῦος and κτάομαι, reading every occurrence.
+- **Related.** Outside my set, 1 Peter H-1Pet-07 asks in what respect the wife is the "weaker vessel" (1 Pet 3:7), a different question on the same passage.
+
+### R03-006. κύριος where the text does not say whether God or the Lord Jesus is meant
+
+- **Matter.** At several places the referent of κύριος (God, or the Lord Jesus) is not stated by the text.
+- **Handed on by (my books).** 1 Thessalonians 1Thess.P3.handed.7 (4:6 ἔκδικος κύριος; 1Thess.4.3b; 1Thess.P3.title.3, title.10); 2 Timothy 2Tim.P3.H12 (1:18 and 2:19; 2Tim.1.15a, 2Tim.2.19a, 2Tim.P3.WS09, 2Tim.P3.T12); Acts Acts.P3.H-07 (1:24 Σὺ κύριε καρδιογνῶστα πάντων; Acts.1.23a; titles κύριος, καρδιογνώστης).
+- **Handed on by (other books, same question at their own places).** James H-Jas-17; 1 Peter H-1Pet-10 (2:13); Jude H-Jude-03 (Jude 9, 14); Hebrews Heb.P3.H.020 (12:14).
+- **Positions.**
+  1. *1 Thess 4:6:* undecided. For Jesus: κύριος alone in this letter otherwise designates Jesus; 2 Thess 1:8 gives the vengeance to the Lord Jesus. For God: 4:7-8 speak of God; Ps 93:1 Rahlfs ὁ θεὸς ἐκδικήσεων κύριος.
+  2. *2 Tim 1:18 and 2:19:* open. At 2:19 the Hebrew of Num 16:5 has יְהוָה and the LXX ὁ θεός; Paul writes κύριος, and 2:22 "those who call on the Lord" is used of Christ in Rom 10:9-13. At 1:18 δῴη αὐτῷ ὁ κύριος εὑρεῖν ἔλεος παρὰ κυρίου may name two persons or repeat one. At 4:8 and 4:14 the Lord is Christ the judge (4:1).
+  3. *Acts 1:24:* open. Jesus chose the apostles (1:2 οὓς ἐξελέξατο), which favours Jesus; καρδιογνώστης is said of God in 15:8.
+- **What would settle it.** The study of the title κύριος in the New Testament (Paul's letters; prayer in Acts), the concept study of the Lord as avenger and judge, and the council's handling of Old Testament texts with יהוה that the New Testament applies to Christ (2 Timothy).
+- **Related.** R03-043 (the Lord and the Spirit, 2 Cor 3:16-18).
+
+### R03-007. "Our letter" (2 Thess 2:15): is it 1 Thessalonians?
+
+- **Books and records.** 1 Thessalonians 1Thess.P3.handed.8; 1Thess.5.25a; 2Thess.2.15a; 1Thess.P3.reading.15.
+- **Positions.** Not shown (the 1 Thessalonians analyst). Support: 2 Thess 2:15 δι’ ἐπιστολῆς ἡμῶν; 1 Thess 5:27 commands its own reading; 2 Thess 2:2 warns of a letter "as from us". The 2 Thessalonians analyst, in verifying the order (2 Thessalonians H-02, R03-A01), reads 2:15 as a letter by which they were taught and 1 Thessalonians as naming no earlier letter, but does not hand on an identification.
+- **What would settle it.** The 2 Thessalonians analyst's reading of 2:2, 2:15 and 3:17.
+
+### R03-008. Εἰρήνη καὶ ἀσφάλεια (1 Thess 5:3) as a Roman political slogan
+
+- **Books and records.** 1 Thessalonians 1Thess.P3.handed.12; 1Thess.P3.expr.29.
+- **Positions.** No claim either way. The text gives only an unnamed "they". An outside reading identifies the phrase with Roman imperial propaganda (pax et securitas).
+- **What would settle it.** **Citation needed**: a first-century source (inscription, coin or writer) using the phrase, under tier 2 or 3 of the source hierarchy.
+
+### R03-009. The sense of σαίνεσθαι (1 Thess 3:3)
+
+- **Books and records.** 1 Thessalonians 1Thess.P3.handed.13; 1Thess.P3.sense.9.
+- **Positions.** Undecided between "be shaken" and "be beguiled". For "shaken": the context (στηρίξαι 3:2; στήκετε 3:8). For "beguiled": the literal "fawn". The word is not in the Septuagint.
+- **What would settle it.** **Citation needed**: lexical evidence for the passive of σαίνω in Hellenistic Greek (for example LSJ, the papyri).
+
