@@ -34,3 +34,10 @@ Earlier notes read after my own first reading: `pass2/work/notes.md` (Pass 2 ana
 ## Entries queued by the Amos analyst (Pass 3, 2026-12-29)
 
 1 entry queued on this book in `queue.jsonl` (phase "Pass 3 book reading (Amos)"). Each gives the wording at both ends and the position of the Amos analyst, and leaves the judgement to this book's analyst. They concern places where this book takes up Amos and the matrix lacks the link, or where Amos removed a link that pointed from Amos to this later book. The Amos analyst's records are in `amos/pass3/links.jsonl`.
+
+## Isaiah analyst, Pass 3 (2026-12-29), step 4: additions to this log
+
+10. Amending entry 1 of this log. On evaluating the link queued by the Psalms analyst (Isa.63.10a → Ps.51.12a), I find that «רוּחַ קָדְשׁ־» with a possessive suffix stands only at Ps 51.13 and Isa 63.10-11, each of the Spirit's presence with God's people, and I accept the link (Isa.63.10a>P3-L1). The link to Ps 78.40 (both verbs מרה and עצב) is kept as well, with its direction unsettled.
+11. Pass 2 typed fourteen links «formula». Each is retyped by reading in links.jsonl (refrain, heading, repeated guarantee, self-declaration, the patriarch's name for God, the overthrow of Sodom).
+12. Pass 2 held 58 links that point from Isaiah to books later by the reference of facts (2 Kings, 1 Kings, Jeremiah, Lamentations, Ezekiel, Zechariah, Zephaniah) and one to Habakkuk. All are removed for direction. Where the later end already holds the relation, nothing is queued; seven relations to Ezekiel and one to 2 Kings (20.12-13) are queued on those books.
+13. Links between Isaiah and Hosea, Micah, Joel, 1 Samuel and the psalms without a dating heading are kept with their direction stated as unsettled (Isa.P3.H02), in agreement with the Hosea, Micah, Joel, 1 Samuel and Psalms analysts.
