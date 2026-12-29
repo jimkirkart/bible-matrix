@@ -915,3 +915,73 @@ The other matters of 2 Chronicles are gathered into R02-001 (2Chr.P3.handed.01),
 - **Books and records.** 2 Chronicles 2Chr.P3.handed.12 (referent 2Chr.P3.ref.07).
 - **Positions.** The ark was set in its place under Solomon (5:7); 35:3 orders it put in the house; the text does not say where it had been (2Chr.P3.handed.12).
 - **What would settle it.** Not settled by the text; any account from outside it is lower in the source hierarchy and may only illuminate.
+
+## Haggai
+
+The other matters of Haggai are gathered into R02-001 (Hag.ho.1) and R02-089 (Hag.ho.2).
+
+### R02-104. The founding of the house: Haggai 2:18 (with Zechariah 4:9; 8:9) and Ezra 3:10; 5:16
+
+- **Books and records.** Haggai Hag.ho.3 (Hag.2.15b; word sense Hag.ws.16); Ezra Ezra.ho.3 (referents; links).
+- **The matter.** Haggai sets "the day the temple was founded" beside the twenty-fourth of the ninth month of Darius' second year (2:18); Zech 4:9 says Zerubbabel's hands founded the house; Ezra 3:8-10 narrates a founding under Cyrus, by Zerubbabel and Jeshua; Ezra 5:16 says Sheshbazzar laid the foundations. Ezra does not say that Sheshbazzar and Zerubbabel are one man.
+- **Positions.**
+  1. Undecided. If יסד can mean restarting the building on the earlier foundation, the accounts agree; if it means only the first laying, they are two accounts in tension. Haggai's own text (1:4 "this house lies desolate"; 2:15 "before stone was laid on stone") speaks as though no building stood in 520 (Hag.ho.3).
+  2. Open. Both men are leaders at the return (Ezra 1:8, 11; 2:2); the vessels are given to Sheshbazzar (1:8; 5:14); the elders of 5:16 speak to a Persian official and may name the man named in Cyrus' decree. Nothing in the text settles it, and it should be recorded as the text gives it (Ezra.ho.3).
+- **What would settle it.** A word study of יסד across its occurrences, especially in Ezra, Chronicles and Zechariah, and the Ezra analyst's reading of Ezra 3:10-4:5 (Hag.ho.3).
+
+### R02-105. «כָּבוֹד» in Haggai 2:3, 7, 9: splendour, or the glory of YHWH's presence
+
+- **Books and records.** Haggai Hag.ho.4 (Hag.ws.5; Hag.2.6b>L0 to 1 Kgs 8:11; Hag.concept.10).
+- **Positions.** Undecided; both are supported, and both may be meant (Hag.ho.4).
+- **Support.** For splendour, 2:8 (silver and gold) and Isa 60:13; for presence, 2:7 "I will fill", with YHWH as subject, and 1 Kgs 8:11 / Exod 40:34.
+- **What would settle it.** The word study of כָּבוֹד and the concept study of the glory of YHWH in his house.
+
+### R02-106. «חֶמְדַּת כָּל־הַגּוֹיִם» (Haggai 2:7): things or a person
+
+- **Books and records.** Haggai Hag.ho.5 (Hag.exp.12; Hag.ws.7).
+- **Positions.** Things, the nations' treasures. The personal reading is an outside reading (the Vulgate, «desideratus») and is not adopted (Hag.ho.5).
+- **Support.** The plural verb «וּבָאוּ»; 2:8; the use of חֶמְדָּה for treasured vessels.
+- **What would settle it.** The council may keep the outside reading on record as tested and not adopted.
+
+### R02-107. The referent of "this people ... this nation" (Haggai 2:14)
+
+- **Books and records.** Haggai Hag.ho.6 (Hag.ref.8; Hag.str.8; Hag.img.5).
+- **Positions.** The returned Judeans themselves. A reading of them as another people (the Samaritans) exists in scholarship; it has not been read (citation needed), and the wording does not support it (Hag.ho.6).
+- **Support.** 1:2 uses «הָעָם הַזֶּה» of the Judeans; «מַעֲשֵׂה יְדֵיהֶם» (2:14) is taken up in 2:17 as «מַעֲשֵׂה יְדֵיכֶם», addressed to the hearers.
+- **What would settle it.** Reading the scholarly argument for the other reading from a source in the library (none held; citation needed).
+
+### R02-108. Textual matters of Haggai: 1:15 with 2:1; 2:5a lacking in the Greek; the Greek pluses at 2:9 and 2:14
+
+- **Books and records.** Haggai Hag.ho.7 (Hag.str.2; Hag.exp.10; notes, step 3; Hag.L.a2, Hag.2.1b>L3). Rule: R02-009.
+- **Positions.** The Masoretic Text, the fixed edition, is followed and the Greek recorded. Rahlfs lacks 2:5a and adds pluses at 2:9 and 2:14; the plus at 2:14 has the wording of Amos 5:10 (Hag.ho.7).
+- **What would settle it.** For the word studies and the link families: whether a link from 2:5a, which the Greek lacks, should be marked as resting on the Hebrew alone (R02-009).
+
+### R02-109. Two Matthew links to Haggai
+
+- **Books and records.** Haggai Hag.ho.8 (running log 8, 9); Matthew Matt.1.2b>L4, Matt.28.16b>P3-L1; Matthew queue.jsonl, the entries of 2026-12-29.
+- **Positions.** Neither is shown by wording particular to Haggai; both should be observations, or their far ends should be moved (Hag.ho.8). The queue entries set out the case.
+- **What would settle it.** The Matthew analyst's re-reading, or the council if the two analysts disagree.
+
+### R02-110. The promise to Zerubbabel (Haggai 2:23): the person, the line, or both
+
+- **Books and records.** Haggai Hag.ho.9 (Hag.2.20b; Hag.rd.4; Hag.concept.15). Related: R02-022 (Jer 22:24-30).
+- **Positions.** Undecided. The text names Zerubbabel himself and gives no time for «בַּיּוֹם הַהוּא». The reversal of Jer 22:24 concerns a line («הוּא וְזַרְעוֹ», Jer 22:28, 30), and Ps 78:70 concerns David; the text's own addressee is the man. Later Scripture names Zerubbabel in the line of Jesus (Matt 1:12-13; Luke 3:27) but neither cites the promise nor states its fulfilment (Hag.ho.9).
+- **What would settle it.** The concept study of YHWH's chosen servant of David's line, read in the order of writing, with Zech 3:8, 4:6-10 and 6:12-13.
+
+### R02-111. Haggai 2:9 and Jeremiah 14:13: peace "in this place"
+
+- **Books and records.** Haggai Hag.ho.10 (Hag.L.obs.7).
+- **Positions.** Observation only. The wording «אֶתֵּן ... שָׁלוֹם ... בַּמָּקוֹם הַזֶּה» is shared, in the first person, but the text does not show that Haggai answers Jeremiah's report of the false prophets; the speakers differ (false prophets claiming YHWH's word, and YHWH himself) (Hag.ho.10).
+- **What would settle it.** The link families: whether the phrase belongs to a family of promises of peace in "this place" (Jer 7:3, 7; 14:13; 33:6-9).
+
+### R02-112. The direction of the links between Haggai and Zechariah
+
+- **Books and records.** Haggai Hag.ho.11 (Hag.L.r5, Hag.L.r6; Zechariah queue.jsonl, the entries of 2026-12-29; Zech.8.9b>L0-L2). Rule: R02-002.
+- **Positions.** Zechariah is later, and the links between them point from Zechariah to Haggai: Zech 1:1 dates Zechariah's first word to the eighth month of Darius' second year, after Hag 1:1 and 2:1, and Zech 8:9 looks back to the words of the prophets "on the day" of the founding (Hag.ho.11).
+- **What would settle it.** The Zechariah analyst's reading (the Zechariah records hand on no contrary position).
+
+### R02-113. «מִן־הַיּוֹם הַזֶּה וָמָעְלָה» (Haggai 2:15, 18): forward or backward
+
+- **Books and records.** Haggai Hag.ho.12 (Hag.exp.17; Hag.ws.17).
+- **Positions.** Undecided: forward, as in 1 Sam 16:13 and 30:25 and in 2:19; backward, by the context of 2:15-17 (Hag.ho.12).
+- **What would settle it.** The word study of מַעְלָה with מִן and a time.
