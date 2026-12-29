@@ -1148,3 +1148,66 @@ The other matters of Malachi are gathered into R02-001 (Mal.ho.1), R02-007 (Mal.
 - **Positions.** Election and rejection shown in history, with both elements: the choice of Jacob and the lasting judgement on Edom. Paul reads the choice as made before the brothers were born or had done good or evil (Mal.ho.10).
 - **Support.** Mal 1:4 «וְהָעָם אֲשֶׁר־זָעַם יְהוָה עַד־עוֹלָם»; Gen 29:31 «כִּי־שְׂנוּאָה לֵאָה»; Rom 9:11 «μήπω γὰρ γεννηθέντων».
 - **What would settle it.** A council judgement on the concept of election, with the Romans and Genesis analysts.
+
+## Ezra
+
+The other matters of Ezra are gathered into R02-001 (Ezra.ho.2), R02-090 (Ezra.ho.1, with R02-097 and R02-018) and R02-104 (Ezra.ho.3).
+
+### R02-135. "The king of Assyria" (Ezra 6:22)
+
+- **Books and records.** Ezra Ezra.ho.4 (referents; synopses Ezra.6.19b).
+- **Positions.** The phrase stands in the text for the Persian king (Darius) and is recorded as the text has it; it may name the ruler of the lands of the former Assyrian empire, as the one who now holds what Assyria held (Ezra.ho.4).
+- **Support.** Ezra 6:22 «וְהֵסֵב לֵב מֶלֶךְ־אַשּׁוּר עֲלֵיהֶם»; Neh 9:32 «מִימֵי מַלְכֵי אַשּׁוּר עַד הַיּוֹם הַזֶּה» joins the Assyrian kings to the present oppressors.
+- **What would settle it.** Not to be harmonised; a later analyst of Nehemiah may compare Neh 9:32.
+
+### R02-136. Which Artaxerxes (Ezra 4:7-23; 7:1)
+
+- **Books and records.** Ezra Ezra.ho.5 (referents; reference of facts).
+- **Positions.** The book places Ezra "after these things" (7:1) and in the seventh year of Artaxerxes (7:7-8); the reference gives 458 BC, that is Artaxerxes I, and is followed. Ezra 4:7-23 is placed under the same king by its letter, before Ezra's return or after it, which the text does not say (Ezra.ho.5).
+- **Support.** Ezra 7:1, 7-8; Neh 2:1 (the twentieth year of Artaxerxes) with Neh 8 and 12:26, 36 placing Ezra in Nehemiah's time.
+- **What would settle it.** The reference of facts as it stands; the record asks nothing further for this pass.
+
+### R02-137. The pointing «אֲדֹנָי» in Ezra 10:3
+
+- **Books and records.** Ezra Ezra.ho.6 (word-senses Ezra.ws.15; pass1 audit Ezra-01).
+- **Positions.** Undecided between "the Lord" and "my lord" (Ezra) (Ezra.ho.6).
+- **Support.** The pointing; the parallel "those who tremble at the command of our God".
+- **What would settle it.** A judgement on the pointing by those who study the Masoretic tradition (citation needed).
+
+### R02-138. «עָמְדוּ עַל־זֹאת» (Ezra 10:15)
+
+- **Books and records.** Ezra Ezra.ho.7 (word-senses Ezra.ws.16).
+- **Positions.** Undecided between opposition and oversight; «אַךְ» marks an exception, and עָמַד עַל can mean either (Ezra.ho.7).
+- **What would settle it.** Not settled by the text.
+
+### R02-139. The last clause of Ezra 10:44
+
+- **Books and records.** Ezra Ezra.ho.8 (word-senses Ezra.ws.27; corrections Ezra.corr.2).
+- **Positions.** Undecided; the matrix claim is corrected to say so. The verb שׂים is not used of bearing elsewhere (Ezra.ho.8).
+- **What would settle it.** A study of the textual witnesses, with 1 Esdras as an outside reading, not Scripture.
+
+### R02-140. The totals of Ezra 1:9-11 and 2:64
+
+- **Books and records.** Ezra Ezra.ho.9 (referents; Neh 7:66).
+- **Positions.** Recorded as the text has them: the vessels counted (2,499) against the total 5,400; the sum of the list against 42,360. Not resolved or harmonised (Ezra.ho.9).
+- **Support.** Ezra 1:11 «כָּל־כֵּלִים ... חֲמֵשֶׁת אֲלָפִים וְאַרְבַּע מֵאוֹת»; 2:64.
+- **What would settle it.** Not settled by the text; to be kept as recorded. Related: R02-088 (numbers in parallel accounts).
+
+### R02-141. Zechariah "son of Iddo" (Ezra 5:1; 6:14) and "son of Berechiah son of Iddo" (Zechariah 1:1)
+
+- **Books and records.** Ezra Ezra.ho.10 (referents; Zechariah).
+- **Positions.** Recorded: Ezra names Zechariah by his grandfather, a common use of בַּר / בֶּן; not a contradiction to be harmonised (Ezra.ho.10).
+- **Support.** Zech 1:1, 7; Neh 12:4, 16 (Iddo among the priests of the return).
+- **What would settle it.** The Zechariah analyst's record of the referent. Related: R02-017.
+
+### R02-142. The kind of the relation between Nehemiah 9:33 and Ezra 9:13, 15
+
+- **Books and records.** Ezra Ezra.ho.11 (Nehemiah queue.jsonl, the first entry of the Ezra analyst; pass2 Ezra outbound notes). Rule: R02-007.
+- **Positions.** (1) A link, an allusion from Nehemiah to Ezra: Neh 9:33 joins the two phrases of Ezra's prayer in one sentence, in a prayer of the same assembly (the Pass 3 Ezra analyst); (2) an observation (Pass 2) (Ezra.ho.11).
+- **What would settle it.** The Nehemiah analyst's judgement from the later end. (The Nehemiah handed-on records do not take up this entry.)
+
+### R02-143. The identifiers of the added links in Ezra's records
+
+- **Books and records.** Ezra Ezra.ho.12 (readings; links).
+- **Positions.** readings.jsonl (step 3) names the added links Ezra.L.new.1-10; links.jsonl gives the same links the identifiers Ezra.L.a1-a10, in the same order, and each added record says which "new" name it carries. Recorded so that a reader can map one to the other (Ezra.ho.12).
+- **What would settle it.** Nothing; the record asks no decision. It is entered because every handed-on matter is gathered into the register.
