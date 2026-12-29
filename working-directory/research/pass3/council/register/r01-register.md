@@ -458,3 +458,99 @@ Psalms record gathered into an earlier entry: Ps.P3.H02 (r01-016).
 - **Books and records.** Psalms: Ps.P3.H28; synopses.jsonl Ps.149.5a; readings.jsonl Ps.P3.RD27.
 - **Positions.** «לַעֲשׂוֹת בָּהֶם מִשְׁפָּט כָּתוּב» may be (1) the torah's judgement on the nations of Canaan (Deut 7:1-2), or (2) prophetic decrees against the nations. Later Scripture gives the sword to the Word (Rev 19:11-21) and says the saints will judge the world (1 Cor 6:2). The text does not say that Israel wields the sword apart from God's judgement (Deut 32:41-43). Unsettled.
 - **What would settle it.** The council's concept study of the judgement of the nations.
+
+---
+
+## Leviticus
+
+Leviticus records gathered into earlier entries: H-Lev-01 (r01-016), H-Lev-04 (r01-017).
+
+### r01-061. The source of YHWH's saying quoted by Moses in Lev 10:3
+
+- **Books and records.** Leviticus: H-Lev-02; Lev.10.3a>L0 (holds). Exod 29:43-44; 19:22.
+- **Positions.** «הוּא אֲשֶׁר־דִּבֶּר יְהוָה לֵאמֹר בִּקְרֹבַי אֶקָּדֵשׁ וְעַל־פְּנֵי כָל־הָעָם אֶכָּבֵד» introduces a saying of YHWH not found in those words earlier. (1) Moses quotes a word not recorded. (2) Moses sums up Exod 19:22 («וְגַם הַכֹּהֲנִים הַנִּגָּשִׁים אֶל־יְהוָה יִתְקַדָּשׁוּ») and 29:43-44 (the Niphal of «קדשׁ» with «כָּבוֹד» and the priests). The analyst keeps the link to Exod 29:43 as the nearest earlier word.
+- **What would settle it.** The link family or the concept study of YHWH's being sanctified (Niphal of «קדשׁ»). The same question of a cited word not recorded earlier is handed on at Deut 17:16 (r01-102) and 1 Sam 2:30 (r01-137).
+
+### r01-062. «עֲזָאזֵל» (Lev 16:8, 10, 26) and the «שְׂעִירִם» of 17:7
+
+- **Books and records.** Leviticus: H-Lev-03; Lev.P3.ref.19, Lev.P3.ref.20; Lev.P3.sense.8, Lev.P3.sense.9; running log item 5.
+- **Positions.** (1) A personal name of a being of the wilderness. Support: the parallel lots «לַיהוָה / לַעֲזָאזֵל»; 17:7 forbids sacrifice to the goat-beings in the next chapter. (2) A term for the goat's going away or for the place (the Greek «τῷ ἀποπομπαίῳ», the one sent away). The text offers nothing to Azazel; the goat carries the iniquities away (16:21-22). Undecided. 1 Enoch's Asael is an outside reading, not used to decide.
+- **What would settle it.** The word study of «עֲזָאזֵל», with the writings of the same cultures weighed by the source hierarchy; the concept study of the removal of iniquity.
+
+### r01-063. The place of Leviticus 27 after the colophon of 26:46
+
+- **Books and records.** Leviticus: H-Lev-05; Lev.P3.struct.27; Lev.S6.
+- **Positions.** Chapter 27 has its own colophon (27:34) and follows the closing formula of 26:46; its subject (vows, consecrations, tithes) is not tied by wording to 26. The analyst describes the placement as an observation, not as a design. No other position is named.
+- **What would settle it.** The synthesis of the Pentateuch, comparing the close of Numbers (36:13) and the placing of laws after closings elsewhere.
+
+### r01-064. «מִמָּחֳרַת הַשַּׁבָּת» (Lev 23:11, 15, 16)
+
+- **Books and records.** Leviticus: H-Lev-06; Lev.P3.expr.29; Lev.23.9a, Lev.23.15a. Josh 5:11.
+- **Positions.** (1) The weekly sabbath within the feast. Support: 23:15-16 «שֶׁבַע שַׁבָּתוֹת תְּמִימֹת ... הַשַּׁבָּת הַשְּׁבִיעִת». (2) The first day of Unleavened Bread as a day of rest. Support: Josh 5:11 «מִמָּחֳרַת הַפֶּסַח». Undecided; the later history of the reckoning is an outside reading.
+- **What would settle it.** The word study of «שַׁבָּת» and the writings of the period.
+
+### r01-065. «חֻקַּת עוֹלָם» in Leviticus and the later statements that the ordinances were until a time of reformation
+
+- **Books and records.** Leviticus: H-Lev-07; Lev.P3.expr.6; Lev.P3.reading.5, Lev.P3.reading.13, Lev.P3.reading.14.
+- **Positions.** «עוֹלָם» in Leviticus states duration without a stated end (3:17; 16:29-34; 23:14). Later Scripture says the ordinances of the tent were imposed "until a time of reformation" (Heb 9:10) and were a shadow (Col 2:16-17; Heb 10:1). The analyst has not altered the sense of «עוֹלָם» in the light of Hebrews and Colossians, and records the later disclosure separately.
+- **What would settle it.** The concept council on the covenant and the law, and the concept study on what is "perpetual".
+
+### r01-066. The speaker of Lev 7:35-36
+
+- **Books and records.** Leviticus: H-Lev-08; Lev.7.35a.
+- **Positions.** (1) YHWH continues the speech begun in 7:28, naming himself in the third person as he often does. (2) The narrator comments (the matrix's present reading, not corrected). Open. 7:37-38 is clearly a colophon.
+- **What would settle it.** A study of the speech frames of the Priestly law.
+
+### r01-067. The sense of «קֶרִי» (Lev 26:21-41)
+
+- **Books and records.** Leviticus: H-Lev-09; Lev.P3.expr.26; Lev.P3.sense.4.
+- **Positions.** (1) Hostility, favoured: 26:21 with «וְלֹא תֹאבוּ לִשְׁמֹעַ לִי»; 26:28 «בַּחֲמַת־קֶרִי». (2) Heedlessness, chance, possible: the root «קרה»; the Greek «πλάγιοι».
+- **What would settle it.** The word study on «קֶרִי» and the root «קרה».
+
+### r01-068. The sense of «בִּקֹּרֶת» (Lev 19:20)
+
+- **Books and records.** Leviticus: H-Lev-10; Lev.P3.sense.6; Lev.19.20a.
+- **Positions.** (1) Inquiry; (2) penalty. Undecided. A hapax; root «בקר»; the Greek «ἐπισκοπή».
+- **What would settle it.** The word study, with the legal writings of the same cultures.
+
+### r01-069. «לֹא תַעֲמֹד עַל־דַּם רֵעֶךָ» (Lev 19:16)
+
+- **Books and records.** Leviticus: H-Lev-11; Lev.P3.expr.18; Lev.19.15a.
+- **Positions.** (1) Do not stand idle while your neighbour's life is in danger. (2) Do not rise against your neighbour's life; the parallel with slander in the same verse and the Greek «οὐκ ἐπισυστήσῃ ἐφ᾽ αἷμα» favour it. Undecided.
+- **What would settle it.** The word study of «עָמַד עַל».
+
+### r01-070. Whether "live" in Lev 18:5 means life in the land, or more
+
+- **Books and records.** Leviticus: H-Lev-12; Lev.P3.sense.11; Lev.P3.reading.9.
+- **Positions.** Leviticus sets life against cutting off and expulsion from the land (18:24-29) and says no more. Ezekiel (20:11), Nehemiah, Luke (10:28) and Paul take up the clause; Paul uses it of the righteousness of the law (Rom 10:5; Gal 3:12). The analyst keeps the sense in Leviticus to what Leviticus states, and records the later use apart.
+- **What would settle it.** The concept study on life and the law.
+
+### r01-071. The subject of «וַיַּעַשׂ» in Lev 16:34b
+
+- **Books and records.** Leviticus: H-Lev-13; Lev.16.32a; Lev.P3.corr.3.
+- **Positions.** The subject is unnamed: (1) Aaron, (2) Moses, or (3) a note that the statute was kept. The Greek reads a future passive, «ποιηθήσεται καθάπερ συνέταξεν κύριος», which takes the clause as part of the statute and not as a report.
+- **What would settle it.** Comparison with the other fulfilment notices of the book (8:4; 16:34; 24:23).
+
+### r01-072. Which persons may be devoted in Lev 27:29
+
+- **Books and records.** Leviticus: H-Lev-14; Lev.27.28a.
+- **Positions.** Leviticus does not say. 27:28-29 distinguishes what a man devotes of his own (27:28) from a person who "is devoted" (passive, 27:29). Exod 22:19 and Deut 13:16 speak of devoting to destruction those who worship other gods. The analyst holds that 27:29 is not a licence for a private vow to kill.
+- **What would settle it.** The concept study on «חֵרֶם».
+
+### r01-073. «נָקַב» with the Name (Lev 24:11, 16): to pronounce, or to curse
+
+- **Books and records.** Leviticus: H-Lev-15; Lev.P3.expr.35; Lev.24.10a, Lev.24.13a.
+- **Positions.** (1) To pronounce the Name (the Greek «ἐπονομάσας», naming). (2) To curse it (Num 23:8 «מָה אֶקֹּב»). Undecided; the offence is joined with cursing in both verses («וַיִּקֹּב ... אֶת־הַשֵּׁם וַיְקַלֵּל»).
+- **What would settle it.** The word study on «נקב».
+
+### r01-074. Which altar is meant in Lev 16:18
+
+- **Books and records.** Leviticus: H-Lev-16; Lev.16.15a; Lev.16.15a>L0 (holds, to Exod.30.7a).
+- **Positions.** «וְיָצָא אֶל־הַמִּזְבֵּחַ אֲשֶׁר לִפְנֵי־יְהוָה»: (1) the incense altar, on whose horns Exod 30:10 commands yearly atonement; (2) the altar of burnt offering, to which Aaron "goes out". Undecided; the link to Exod 30:10 is kept as a callback to the yearly atonement of the horns, without deciding.
+- **What would settle it.** The concept study on the sanctuary and its altars.
+
+### r01-075. Whether «ἀρσενοκοίτης» (1 Cor 6:9; 1 Tim 1:10) was formed from the Greek of Lev 18:22 and 20:13
+
+- **Books and records.** Leviticus: H-Lev-17; Lev.P3.reading.10.
+- **Positions.** Likely from the wording of the Greek Lev 20:13 «μετὰ ἄρσενος κοίτην» (the analyst), but not stated in Scripture.
+- **What would settle it.** The New Testament word study, with the Greek writings of the period.
