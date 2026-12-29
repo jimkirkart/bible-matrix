@@ -143,3 +143,20 @@ Correction to the step 4 note above (appended, not overwritten): the seven remov
 ## Step 7. Corrections and matters handed on
 
 `corrections.jsonl`: 9 records. Two speaker fields (Hag.1.1a, Hag.2.10b), one claim (Hag.2.15b), the S3 section note, the structure notes, three target verses of links, and the chapter-1 note. `handed-on.jsonl`: 12 matters. Two second versions of synopses were appended (Hag.2.15b, Hag.S3), because my first versions made the 24th of the ninth month and the day of the founding one day, which the text does not state. One second version of Hag.str.2 was appended (on the Greek arrangement of 1:15), and the running log has a corresponding correction (entry 16).
+
+## Step 8. Concepts compiled for the council
+
+I reread all my notes from step 1 to step 7 and compiled 19 concepts in `concepts.jsonl`. Containment: concept 1 (the house) contains 2 (the house before one's own houses) and 10 (its glory); 3 (the curse of futility) contains 19 (the work of the hands) and is reversed by 4 (blessing from this day); 6 (Yahweh's presence) contains 18 (the charge to be strong and work); 14 (the shaking) contains 17 (the overthrow of the kingdoms). Every concept from my first list (1.4) is either compiled or dropped below.
+
+Ideas I no longer judge to be concepts:
+- **The time to build (עֵת, 1:2, 1:4).** It is the people's word turned back on them inside one passage. The book does not return to it after 1:4, and I found no other Scripture that takes it up as Haggai uses it (Eccl 3:3 is a general saying). Recorded as an expression (Hag.exp.2).
+- **The fear of Yahweh (1:12) and "do not fear" (2:5).** Each is a single statement in Haggai with a different sense (reverent submission; discouragement removed). The first belongs within concept 8 (obedience), and the second within concept 18 (the charge).
+- **The word of Yahweh by the hand of the prophet.** It is not separate from concept 8, so it is merged there.
+- **Yahweh's pleasure in the house (1:8 «וְאֶרְצֶה־בּוֹ»).** Stated once. I found no later text in Haggai or elsewhere that clearly takes it up as Haggai uses it, so it is left out. It is kept with concept 10 by «וְאֶכָּבְדָה».
+- **The returning of Jeremiah's false peace (Jer 14:13 / Hag 2:9).** An observation only (Hag.ho.10), not a concept.
+
+No idea from an earlier analyst's notes was taken in without my own reading confirming it. The Pass 2 notes list no concepts.
+
+## Prayer at the close
+
+I prayed at the close, in the name of Jesus, with thanksgiving for the book of Haggai and for the work, asking forgiveness for any error I have brought into these records, and asking that they be corrected where they are wrong and serve the understanding of Yahweh's word.
