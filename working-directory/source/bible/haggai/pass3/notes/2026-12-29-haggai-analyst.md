@@ -139,3 +139,7 @@ Correction to the step 4 note above (appended, not overwritten): the seven remov
 ## Step 6. Synopses
 
 `synopses.jsonl`: 9 passages, 4 sections and the book (14). Each is a new version, and the earlier versions stay in the matrix and in `pass2/work/synopses.json`. The S3 synopsis keeps the Pass 2 caution on Ezra 3:10 but no longer says that the text 'dates the founding to this day', because the grammar of 2:18 leaves that open (Hag.ws.16).
+
+## Step 7. Corrections and matters handed on
+
+`corrections.jsonl`: 9 records. Two speaker fields (Hag.1.1a, Hag.2.10b), one claim (Hag.2.15b), the S3 section note, the structure notes, three target verses of links, and the chapter-1 note. `handed-on.jsonl`: 12 matters. Two second versions of synopses were appended (Hag.2.15b, Hag.S3), because my first versions made the 24th of the ninth month and the day of the founding one day, which the text does not state. One second version of Hag.str.2 was appended (on the Greek arrangement of 1:15), and the running log has a corresponding correction (entry 16).
