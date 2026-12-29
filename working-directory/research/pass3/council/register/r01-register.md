@@ -1049,3 +1049,71 @@ Judges records gathered into earlier entries: Judg.P3.H03 (r01-016; its second p
 - **Positions.** All four analysts hold that these are not links of Scripture, under the Pass 3 instructions: the Apocrypha are consulted as writings of the same cultures and periods, and their retellings are outside readings. What each shows: Sir 2:18 «ἐμπεσούμεθα εἰς χεῖρας Κυρίου καὶ οὐκ εἰς χεῖρας ἀνθρώπων» is evidence of reception and usage of 2 Sam 24:14; Sir 1:9 (the Lord himself created wisdom) shows how LXX Prov 8:22 «κύριος ἔκτισέν με» was read in the second century BC; Wis 2:1-9 shows that Ecclesiastes' language (portion, shadow, no remembrance; «ὅτι αὕτη ἡ μερὶς ἡμῶν», 2:9) could be read as a counsel of godless pleasure, while Ecclesiastes binds enjoyment to God's gift and judgement (2:24-26; 11:9); Tob 2:6 «καὶ ἐμνήσθην τῆς προφητείας Ἀμώς» is an early witness that Amos 8:10 was read as prophecy fulfilled in the exile.
 - **What would settle it.** A council decision on how the Pass 2 relations from the Sirach end are retyped or removed (Proverbs); otherwise nothing beyond recording them for the word studies and as outside readings, and the later study of the Apocrypha as the instructions set out.
 - **Changes requested.** The Pass 2 relations recorded from the Sirach end to Proverbs to be retyped or removed (H-Prov-06); these are held on the apocrypha-pseudepigrapha branch, to which no agent of this pass writes.
+
+---
+
+## Ruth
+
+Ruth records gathered into earlier entries: H-Ruth-01 (r01-016), H-Ruth-05 (r01-101), H-Ruth-06 (r01-121).
+
+### r01-152. Readings of Ruth that bear on meaning: 4:5 ketiv and qere, 4:4, 3:15
+
+- **Books and records.** Ruth: H-Ruth-02; Ruth.P3.sense.12; corrections Ruth.P3.corr.10.
+- **Positions.** 4:5 ketiv «קניתי» ("I acquire") and qere «קָנִיתָה» ("you acquire"): both recorded as undecided. 4:4 «וְאִם־לֹא יִגְאַל» (third person; some witnesses second person) and 3:15 «וַיָּבֹא הָעִיר» (masculine; some witnesses feminine): the edition is followed; the variants are reported in the Pass 2 notes and audit from memory of the versions, and no apparatus was read.
+- **What would settle it.** A reading of the apparatus (BHS or BHQ Ruth, the Greek and the Targum) by whoever is responsible for the text of the matrix; the council rule on ketiv and qere (r01-033). **Citation needed:** the BHS or BHQ apparatus.
+
+### r01-153. The direction of relations between Ruth and the books that overlap it
+
+- **Books and records.** Ruth: H-Ruth-03; Ruth.P3.links.parallels; links removed Ruth.2.8b>L0, Ruth.3.6a>L1, Ruth.3.10a>L1, Ruth.4.3a>L1, Ruth.4.13a>L1.
+- **Positions.** Ruth's range (1040 BC to open) overlaps 1 Samuel (17:12 with Ruth 1:2; 1:8), 1 Chronicles (2:10-15 with Ruth 4:19-22), Psalms (91:4), Proverbs (12:4; 31:10), Ezekiel (16:8) and Jeremiah (32:7-8). The analyst holds the two genealogical and designational parallels without direction and keeps the idioms as shared expressions; Ruth 4:7 shows Ruth written after the custom had lapsed, which does not place it before or after any of these books. The texts name none of one another.
+- **What would settle it.** A judgement of the standing council on whether any of these relations can be given a direction from the texts; the concept studies may show whether an idiom (refuge under wings; the woman of worth) is taken up by one text from another. The same general question stands at r01-017, r01-054 and r01-131.
+
+### r01-154. Links that rest on a stock idiom or a fixed pair of words
+
+- **Books and records.** Ruth: H-Ruth-04 (Prov.12.4a to Ruth.3.10a, repetition of «אֵשֶׁת חַיִל»; Job.27.1a to Ruth.1.19a, Shaddai with the Hiphil of «מרר»). Micah: H-Mic-06 (Job 30:29 with Mic 1:8, jackals and ostriches; Lam 3:58 with Mic 7:9, pleading the case); H-Mic-07 (the pair «לְשַׁמָּה ... לִשְׁרֵקָה», Mic 6:16, and Jeremiah, for example 19:8; 25:9). Outside this set, the same question: 2 Kings H-08 (removal of links that share only a refrain or formula, «הִנְנִי מֵבִיא רָעָה», and the high-places refrain). Related: r01-174 (Prov 7:17 and Song 4:14, a set of perfumes).
+- **Positions.** Each analyst holds that a shared stock expression without shown dependence is recorded as an expression, not as a link, unless the later text takes up a particular earlier instance. The Ruth analyst removed the links at the Ruth end and recorded the expressions (Ruth.P3.expr.9, 13), noting also that the Job link points from an earlier text (Job, 1446-1406 BC by tradition) to a later one and the Proverbs link lies between overlapping books. The Micah analyst judges that the Job and Lamentations links do not show a taking-up of Micah, the pairs recurring (Isa 34:13; 43:20; Ps 43:1; Jer 50:34); and that Mic 6:16 is the first occurrence of «שַׁמָּה ... שְׁרֵקָה» in the order of writing, but the pair became a fixed curse expression and no Jeremiah passage shows Micah's context, so no link is queued.
+- **What would settle it.** A ruling of the link families for the whole matrix on shared idioms and formulas (2 Kings, Ruth, Micah); the Job and Proverbs analysts' readings (Ruth).
+- **Changes requested.** The links Prov.12.4a and Job.27.1a (to Ruth), and the Job 30:29 and Lam 3:58 links (to Micah), to be removed or retyped at their ends if the ruling holds.
+
+### r01-155. The link from 1 Sam 22:3 to Ruth 4:17
+
+- **Books and records.** Ruth: H-Ruth-07 (1Sam.22.3a to Ruth.4.16a, repetition: «וַיֹּאמֶר אֶל־מֶלֶךְ מוֹאָב» / «עוֹבֵד הוּא אֲבִי־יִשַׁי אֲבִי דָוִד»).
+- **Positions.** No words are shared. A reader of Ruth may read David's entrusting of his parents to the king of Moab as fitting his Moabite descent, but 1 Samuel does not say so. The Ruth analyst judges it not a link, at most an observation; the 1 Samuel matrix holds it as a link.
+- **What would settle it.** The 1 Samuel analyst (who did not hand it on).
+- **Changes requested.** The link 1Sam.22.3a to Ruth.4.16a to be retyped as an observation.
+
+### r01-156. Names of the kinds of link for the laws taken up in Ruth
+
+- **Books and records.** Ruth: H-Ruth-08 (Ruth.2.14b>L0 "the law of gleaning kept and exceeded"; Ruth.4.3a>L0 "the law of redemption kept"; Ruth.4.5a>L0, Ruth.4.9a>L0 "the law of the brother's duty taken up").
+- **Positions.** The analyst named the kinds in plain words for what the text does: a narrative showing a law kept, extended or exceeded. These may belong to one family with other narratives that show a law of Moses carried out.
+- **What would settle it.** The link family analysts, who reconcile the names; the standing council only if they cannot agree.
+
+### r01-157. The referent of «שְׁמוֹ» in Ruth 4:14
+
+- **Books and records.** Ruth: H-Ruth-09; Ruth.P3.link.a4; Ruth.P3.expr.32.
+- **Positions.** (1) The redeemer just named, the child, as 4:15 continues of him (most likely); (2) YHWH (possible). Rahlfs reads «τὸ ὄνομά σου» (Naomi's). The link to Deut 25:10 rests on the Hebrew form and holds under either Hebrew referent.
+- **What would settle it.** The word study of «קָרָא שֵׁם», and the text analyst for the Greek.
+
+### r01-158. The legal line and the line of descent (Ruth 4:10, 17, 21)
+
+- **Books and records.** Ruth: H-Ruth-10; structure Ruth.P3.struct.9.
+- **Positions.** Obed raises Mahlon's name on his inheritance (4:10) and is counted as Boaz's son (4:21). The book holds both without explaining how, and the analyst records the tension as the text's own. Matt 1:5 follows the line of descent (Boaz, Obed of Ruth).
+- **What would settle it.** The concept study of raising up the name of the dead (Gen 38; Num 27; Deut 25; Ruth 4).
+
+### r01-159. Luke 3:32 «Ἰωβήλ» and Ruth's «עוֹבֵד» (Obed); Luke 3:36 Kainam
+
+- **Books and records.** Ruth: H-Ruth-11; Ruth.P3.ref.11. Outside this set: Luke.P3.H-17 (Luke.3.23a; links Luke.3.23a>L1, L2), which also hands on «Καϊνάμ» (Luke 3:36) with the Greek of Gen 11:12-13 against the Hebrew (the Genesis analyst did not hand that on).
+- **Positions.** SBLGNT reads «τοῦ Ἰωβήλ» at Luke 3:32; Ruth's Hebrew and Rahlfs give Obed (Ωβηδ) (Ruth 4:21-22). Both analysts record it and decide nothing.
+- **What would settle it.** A textual analyst (of the Greek New Testament and of the Greek Genesis for Kainam).
+
+### r01-160. Later usage of the root «עגן» (Ruth 1:13 «תֵּעָגֵנָה»)
+
+- **Books and records.** Ruth: H-Ruth-12; Ruth.P3.sense.15.
+- **Positions.** The Targum (read in the library) supports the sense "remain bound and unmarried". The later Hebrew «עֲגוּנָה» would confirm the usage but was not read.
+- **What would settle it.** A reading of the Mishnah usage by the word study. **Citation needed:** the Mishnah, tractates Gittin and Yevamot.
+
+### r01-161. Ruth's «חֶסֶד» and the redeemer, and the broader concepts of YHWH as «גֹּאֵל»
+
+- **Books and records.** Ruth: H-Ruth-13; concepts Ruth.P3.concept.1, Ruth.P3.concept.2. Related: r01-031 (the redeemer of Job 19:25).
+- **Positions.** Ruth does not call YHWH a «גֹּאֵל»; it shows human redeemers and blesses YHWH for providing one (4:14; 2:20; 3:9). Isaiah calls YHWH Israel's «גֹּאֵל» (41:14; 43:14; 44:6, 24; 47:4) and in 54:4-8 joins widowhood, husband, redeemer and the «חֶסֶד» of YHWH; Job 19:25 and the «חֶסֶד» of YHWH in the Psalms are named. Isaiah overlaps Ruth in the reference and does not name Ruth. The analyst records the relation for the council, not as a teaching of Ruth.
+- **What would settle it.** The concept council, merging the records of redemption and «חֶסֶד» (a matter of the list, which this member does not merge).
