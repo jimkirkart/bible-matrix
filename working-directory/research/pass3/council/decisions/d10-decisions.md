@@ -274,3 +274,187 @@ The six units of this group are taken pair by pair, as the share gives them. The
 **Decision and reason.** One concept. The same author states the same idea in the same order of thought: grace or a gift given to each one, by measure or as the giver wills, in one body, for its building up, with apostles, prophets and teachers named first (1 Cor 12:4-11, 27-28; Eph 4:4-16). The differences that g10 names are found within 1 Corinthians itself. There the gifts are tied to the Spirit, the Lord and God in turn (12:4-6 «τὸ δὲ αὐτὸ πνεῦμα ... ὁ αὐτὸς κύριος ... ὁ αὐτὸς θεός»), and there too the gifts are persons set in the church (12:28 «οὓς μὲν ἔθετο ὁ θεὸς ἐν τῇ ἐκκλησίᾳ πρῶτον ἀποστόλους, δεύτερον προφήτας, τρίτον διδασκάλους»). So they do not divide the idea between the two letters. Romans states the same idea between them, in the words of both: «ἔχοντες δὲ χαρίσματα κατὰ τὴν χάριν τὴν δοθεῖσαν ἡμῖν διάφορα» in the one body (Rom 12:4-6). What Ephesians adds, the citation of Ps 68:19 and the giving by the ascended Christ, is that letter's own development of the one concept, and the concept study records it so.
 
 **Change to the list.** U0708 and U0797 are merged into one unit, named "The gifts given to each for the building up of the one body: the gifts (χαρίσματα) of the one Spirit, and the gifts of the ascended Christ (ἔδωκεν δόματα τοῖς ἀνθρώποις)". It merges 1Cor.P3.CON24 (g09.6.2) and Eph.P3.C026 (g10.E63). Its Books are 1 Corinthians, Ephesians. It keeps U0708's relations (Belongs to U0622 [recorded: g09.6.2]; Contains U0891 [disputed: g09.6.2, g11.116]). Its Includes field names Rom 12:4-8 and 1 Pet 4:10 as places that no record of this unit compiles, the first being within the Romans records of U0594 and U0779.
+
+## Part two: the questions within the units of the share (U0644-U0724)
+
+The questions below are those of the Open disagreements of the units U0644 to U0724 that ask whether the unit, or the unit and another unit, speaks of one concept or of two, and that no cross-unit question of the twelve shares covers (one-or-two.json). They are taken in the order of the units. The questions of those Open disagreements that were not taken up, and why, are listed at the end of this file.
+
+#### Question 19. U0647 (The faith once delivered: what was received from the beginning, handed on and held): the merge of the 2 John and Jude records
+
+**Question.** Whether what was had and heard from the beginning in 2 John and the faith once for all delivered to the saints in Jude are one concept (U0647 (a); g08.E73 (a)).
+
+**Entries and records.** 2John.P3.concept.15 ("What was heard from the beginning as the standard": 2 John 5, 6, 9) and Jude.P3.concept.4 ("the faith once for all delivered": Jude 3, 20), merged by g08 as g08.E73 and now in U0647 with 2Thess.P3.concept.16 and 1Cor.P3.CON28 (g09.7.1.1) and 1Tim.con.8 (g11.014).
+
+**Options and support.**
+- One concept. The 2 John record itself names Jude 3 and Gal 1:6-9 as the same idea elsewhere, and both texts set what was received at the first against those who leave it or slip in: «πᾶς ὁ προάγων καὶ μὴ μένων ἐν τῇ διδαχῇ τοῦ Χριστοῦ θεὸν οὐκ ἔχει» (2 John 9); «παρεισέδυσαν γάρ τινες ἄνθρωποι» (Jude 4) (g08.E73; 2John.P3.concept.15).
+- Two concepts. In 2 John "from the beginning" is bound to the commandment of love (5-6 «ἣν εἴχομεν ἀπ’ ἀρχῆς, ἵνα ἀγαπῶμεν ἀλλήλους»), while Jude's faith delivered is the content of the faith (g08.E73).
+
+**Decision and reason.** One concept; the merge holds. What joins the two records is not the content received but its standing: a thing given once at the first, which remains the measure and must not be left for something new. 2 John makes that point by "not a new commandment, but the one we had from the beginning" (5) and by setting against it the one who goes ahead (9); Jude makes it by «ἅπαξ παραδοθείσῃ» against those who slipped in (3-4), and by recalling the words spoken before by the apostles (17). In the same author's other letter, what was heard from the beginning is both the commandment (1 John 2:7 «ἡ ἐντολὴ ἡ παλαιά ἐστιν ὁ λόγος ὃν ἠκούσατε»; 3:11) and the word that must abide against those who deny the Son (2:24 «ὃ ἠκούσατε ἀπ’ ἀρχῆς, ἐν ὑμῖν μενέτω»), so "from the beginning" is not limited to the commandment of love. The difference of content is recorded in the unit's Includes field, which already holds both.
+
+**Change to the list.** None. The merge stands, and question (a) of U0647 is closed.
+
+#### Question 20. U0647 and U0648 (The teaching of the Christ (ἡ διδαχὴ τοῦ Χριστοῦ))
+
+**Question.** Whether the teaching of the Christ in 2 John is one concept with what was heard from the beginning (now U0647), or narrower than it (U0648 (b)).
+
+**Entries and records.** U0648 merges 2John.P3.concept.09 (g08.E74), placed by g08 beneath g08.E73.
+
+**Options and support.**
+- One concept. 1 John 2:24 uses the same verb of abiding of what was heard from the beginning (μενέτω; μενεῖτε) that 2 John 9 uses of the teaching (ὁ μένων ἐν τῇ διδαχῇ) (g08.E74).
+- Narrower and apart. The 2 John record keeps them apart, and its structure record calls their tie a contrast of thought (struct.06) (g08.E74).
+
+**Decision and reason.** Two concepts, U0648 narrower than U0647, as g08 placed it. The teaching of the Christ has a content of its own, named in the passage: the confession of Jesus Christ coming in flesh (2 John 7), with its own outcomes, having the Father and the Son or not having God (9), and its own rule of conduct, not to receive into the house one who does not bring it (10). U0647 holds that teaching among other things received at the first: the commandment, the tradition handed on by word and letter, the faith contended for. The shared verb of abiding shows that the teaching is one of the things that must remain from the beginning, which is the relation of a narrower concept to a broader one.
+
+**Change to the list.** None. U0648 stays beneath U0647; question (b) of U0648 is closed as placed.
+
+#### Question 21. U0649 (Witness borne to a man's walk, and the true testimony) and God's attestation of the elders in Hebrews 11 (within U0551)
+
+**Question.** Whether the witness borne to Gaius and Demetrius in 3 John and God's attestation of the elders by faith in Hebrews 11 are one concept.
+
+**Entries and records.** U0649 merges 3John.P3.concept.02 (g08.E75). The attestation of Heb 11:2, 4-5, 39 is inside g08.E40 (U0551, Faith). No record joins them.
+
+**Options and support.**
+- One concept. The same verb in the same form names a person attested: «Δημητρίῳ μεμαρτύρηται ὑπὸ πάντων καὶ ὑπὸ αὐτῆς τῆς ἀληθείας» (3 John 12); «μεμαρτύρηται εὐαρεστηκέναι τῷ θεῷ» (Heb 11:5); «ἐν ταύτῃ γὰρ ἐμαρτυρήθησαν οἱ πρεσβύτεροι» (11:2).
+- Two concepts. In 3 John men who have seen a brother's walk bear witness to it before the church, to commend him (3, 6, 12); in Hebrews God bears witness to the faith of those of old, «μαρτυροῦντος ἐπὶ τοῖς δώροις αὐτοῦ τοῦ θεοῦ» (11:4), and the attestation is God's approval of faith (11:5-6) (g08.E75, which did not merge them).
+
+**Decision and reason.** Two concepts. The same verb does not make one concept. The witness of 3 John is borne by the brothers, by all, by the truth and by the elder, to a man's truth and love, so that he may be received and sent on; it is commendation within the churches. The attestation of Hebrews 11 is borne by God, through faith, to men of old who pleased him, and Hebrews makes it part of its account of faith (11:2, 6, 39). Neither author takes up the other. The text shows the idea of 3 John elsewhere, in men "of good report" commended by the brothers or by all (Acts 6:3; 16:2; 1 Tim 3:7; 5:10 «ἐν ἔργοις καλοῖς μαρτυρουμένη»); those places belong with U0649 and are not compiled by any record. Hebrews 11 does not.
+
+**Change to the list.** No units are merged. U0649's Includes field names Acts 6:3; 10:22; 16:2; 22:12; 1 Tim 3:7; 5:10 as places of the same idea that no record compiles, for its concept study; Heb 11:2, 4-5, 39 are named in its Includes and excludes field as near it and outside it.
+
+#### Question 22. U0650 (The Name (τὸ ὄνομα)) and the name in 1 John and Hebrews (within U0603 and U0626)
+
+**Question.** Whether the Name for whose sake the brothers went out (3 John 7) is one concept with the name of the Son in 1 John (2:12; 3:23; 5:13, inside U0603 and U0626) and with "his name" in Heb 6:10 and 13:15 (U0650 (b)).
+
+**Entries and records.** U0650 merges 3John.P3.concept.04 (g08.E76) and is agreed beneath U0869, the name of Jesus (Acts, g11.088). The 3 John record cites 1 John 2:12; 3:23; 5:13 as the same idea elsewhere. The 1 John and Hebrews records do not compile the name as a concept. Whose name 3 John 7 means is handed on (3 John H-04).
+
+**Options and support.**
+- One concept, on the 3 John record's own citations, and on the name standing for the person as made known in each place: «ἵνα πιστεύσωμεν τῷ ὀνόματι τοῦ υἱοῦ αὐτοῦ Ἰησοῦ Χριστοῦ» (1 John 3:23); «τοῖς πιστεύουσιν εἰς τὸ ὄνομα τοῦ υἱοῦ τοῦ θεοῦ» (5:13).
+- Two concepts, since the 1 John and Hebrews records do not compile the name, and the places lie inside other concepts (g08.E76).
+
+**Decision and reason.** Partly decided. Where 1 John speaks of believing in the name of the Son (3:23; 5:13), it speaks of the same idea that U0650 and U0869 hold, the name as the person of the Son made known, in whom one believes and for whom one acts; Acts uses the very phrase of 3 John 7 of the apostles' suffering for the name of Jesus (Acts 5:41 «ὑπὲρ τοῦ ὀνόματος», after 5:40 «ἐπὶ τῷ ὀνόματι τοῦ Ἰησοῦ»). These places are not a second concept; they are uses of this one inside units that are about other things (sin and its forgiveness, U0603; confession, U0626), and no unit is merged. For 1 John 2:12 («διὰ τὸ ὄνομα αὐτοῦ») and Heb 6:10 and 13:15 («εἰς τὸ ὄνομα αὐτοῦ»; «ὁμολογούντων τῷ ὀνόματι αὐτοῦ»), the text read here does not decide: in Hebrews "his name" is God's, and whether the Name of 3 John 7 is God's or Christ's is the handed-on question 3 John H-04. Those places are kept open.
+
+**Change to the list.** No units are merged. U0650's Includes field names 1 John 3:23 and 5:13 as places of the same idea, and 1 John 2:12, Heb 6:10 and 13:15 as places whose belonging is kept open, pending 3 John H-04.
+
+#### Question 23. U0653 (Brothers: the believers as one family of God): the merge of the Philemon and Matthew records
+
+**Question.** Whether the Philemon record (Phlm.P3.concept.04) and the Matthew record (Matt.P3.concept.30), merged by g10 as E103, speak of one idea (U0653 (c)).
+
+**Entries and records.** g10.E103 (a): for, both make those who belong to the Lord one family of brothers and sisters, not by natural kinship (Phlm 16; Matt 12:49-50), and the Philemon record names Matt 23:8; against, the Matthew record is defined by Jesus' own family and by doing the Father's will, the Philemon record by the believers' kinship with one another and its claims.
+
+**Options and support.** As stated in g10.E103 (a).
+
+**Decision and reason.** One concept; the merge holds. Matthew does not speak only of Jesus' own family. In 23:8-9 Jesus tells the disciples «πάντες δὲ ὑμεῖς ἀδελφοί ἐστε», grounding their kinship with one another in one Teacher and one Father in heaven, which is the kinship of believers with one another that the Philemon record holds, and which the Philemon record itself names. Matthew joins the two forms: those who do the Father's will are Jesus' brother, sister and mother (12:49-50), the risen Jesus calls the disciples "my brothers" (28:10), and they are brothers to one another (23:8). Philemon's "a brother beloved ... both in the flesh and in the Lord" (16) is that kinship with its claims. The difference between kinship with Jesus and kinship with one another is a difference of aspect within one idea.
+
+**Change to the list.** None. Question (c) of U0653 is closed.
+
+#### Question 24. U0653: the merge of the Mark and 1 Timothy records
+
+**Question.** Whether the Mark record (Mark.P3.concept.family) and the 1 Timothy record (1Tim.con.3), merged by g11 as g11.068, are one concept or two, the new family and the ordered household (U0653 (d)).
+
+**Entries and records.** g11.068: Mark sets the family of God against natural kin (3:21, 31-35; 13:12); 1 Timothy orders the church as a household and binds believers to provide for their own kin (5:4, 8). The member merged them on the shared kinship words used of God's people (Mark 3:35; 10:30; 1 Tim 5:1-2; 6:2).
+
+**Options and support.**
+- One concept, on the kinship words used of God's people at both ends.
+- Two concepts: the new family (Mark) and the ordered household (1 Timothy).
+
+**Decision and reason.** One concept; the merge holds. The kinship that Mark names is the kinship that 1 Timothy orders. Mark gives the new family its members, «ἀδελφός μου καὶ ἀδελφὴ καὶ μήτηρ» (3:35), received a hundredfold now, «ἀδελφοὺς καὶ ἀδελφὰς καὶ μητέρας καὶ τέκνα» (10:30); 1 Timothy tells Timothy to treat the members of the church as fathers, brothers, mothers and sisters (5:1-2), calls believing masters brothers (6:2), and names the church God's household (3:15). The ordering of the household is the conduct that belongs to the family, not another idea. What 1 Timothy says of a believer's duty to his own natural kin (5:4, 8) is not this concept's content, since the unit excludes natural kinship as its ground; it lies in godliness toward one's own house (U0737, as the list notes), and is recorded there.
+
+**Change to the list.** None to the units. U0653's Includes and excludes field names 1 Tim 5:4, 8 as near it and outside it, belonging to U0737.
+
+#### Question 25. U0655 (now merged into U0522 by question 11): mercy as the ground of salvation and mercy found on that day
+
+**Question.** Whether God's mercy as the ground on which he saved (Titus 3:5, merged by g12 into g12.E36, U0594) and the mercy found from the Lord on that day (2 Tim 1:18) are one concept (U0655 (b); g12.E33).
+
+**Entries and records.** 2Tim.P3.CN33 (g12.E33), which left the question for the joint merge; Titus 3:5 in g12.E36 (U0594, The grace of God).
+
+**Options and support.**
+- One concept. Both are the mercy of God toward his own, named by the same word in letters of the same author: «κατὰ τὸ αὐτοῦ ἔλεος ἔσωσεν ἡμᾶς» (Titus 3:5); «δῴη αὐτῷ ὁ κύριος εὑρεῖν ἔλεος παρὰ κυρίου ἐν ἐκείνῃ τῇ ἡμέρᾳ» (2 Tim 1:18).
+- Two concepts. Titus 3:5 is a past saving act, set with kindness, grace and justification (3:4-7), and the record of Titus places it within grace; 2 Tim 1:18 is mercy asked for the day of judgement.
+
+**Decision and reason.** One concept. The mercy in which God saved and the mercy to be found on that day are God's one mercy at two times, as the merged concept of question 11 already holds it: in Luke the mercy of God is in his coming to save (1:72, 78), and in Jude it is awaited to eternal life (21). The same author says of himself «ἠλεήθην» (1 Tim 1:13, 16), of mercy shown in the past, and prays for mercy in the future (2 Tim 1:16, 18). Titus 3:5 belongs to this concept as well as to the grace of God (U0594), since Titus 3:4-7 joins kindness, mercy and grace in one sentence; that is an overlap of two concepts, not a reason to divide the mercy.
+
+**Change to the list.** No units are merged. Titus 3:5 and 1 Tim 1:13, 16 are named in the Includes field of the merged mercy unit (question 11), and the overlap with U0594 at Titus 3:4-7 is recorded.
+
+#### Question 26. U0658 (Falling away) and U0604 (Sin unto death and sin not unto death)
+
+**Question.** Whether the sin unto death of 1 John 5:16 (U0604) is the wilful sin after knowing the truth of Heb 10:26, within U0658 (U0658 (b)).
+
+**Entries and records.** U0658 merges Heb.P3.C.023 (g08.E84), 2Pet.P3.concept.20 (g09.35.2) and 1Tim.con.9 (g11.015). U0604 merges 1John.P3.concept.13 (g08.E16). g08 noted the question without making it a relation; no record joins them.
+
+**Options and support.**
+- One concept. Both name a sin for which there is no remedy: «ἔστιν ἁμαρτία πρὸς θάνατον· οὐ περὶ ἐκείνης λέγω ἵνα ἐρωτήσῃ» (1 John 5:16); «ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία» (Heb 10:26).
+- Two concepts. 1 John draws a distinction between two kinds of sin of a brother and limits the prayer for him, and gives no account of what the sin unto death is (the book record excludes any list; H-1Jn-10). Hebrews describes the turning away of those who have received the knowledge of the truth, who tread the Son of God underfoot (10:29), within its warnings of falling away.
+
+**Decision and reason.** Kept open. Hebrews says what its sin is: the deliberate refusal, after knowledge, of the Son, the blood of the covenant and the Spirit of grace (10:26-29; with 6:4-6). 1 John says that there is a sin unto death and does not say what it is. To decide that John's sin is the sin of Hebrews would supply what John does not state, and to decide that it is not would be equally unsupported; the nearness of John's opponents who went out and deny the Son (1 John 2:19, 22) is a possible reading, not a statement of the text. The text does not decide the matter, and both options are kept.
+
+**Change to the list.** None. The question is kept open under U0658 and U0604, with both options and their support, for the concept studies of both units and for the handed-on matter H-1Jn-10.
+
+#### Question 27. U0663 (The law: its purpose, its period, its weakness and its fulfilment) and the law in Hebrews (within U0682 and U0683)
+
+**Question.** Whether the law of Galatians (and Romans, merged in U0663) and the law of which Hebrews speaks (7:19; 10:1, inside g08.E117, U0682, and g08.E119, U0683) are one concept (U0663 (b)).
+
+**Entries and records.** U0663 merges Gal.P3.K008 (g08.E90) and Rom.P3.concept.16 (g10.E20). No Hebrews record compiles the law as its own concept; g08 left the question for the council.
+
+**Options and support.**
+- One concept. Hebrews speaks of the law's weakness, its period and its giving way to what God gives in Christ: «ἀθέτησις μὲν γὰρ γίνεται προαγούσης ἐντολῆς διὰ τὸ αὐτῆς ἀσθενὲς καὶ ἀνωφελές, οὐδὲν γὰρ ἐτελείωσεν ὁ νόμος» (7:18-19); «δικαιώματα σαρκὸς μέχρι καιροῦ διορθώσεως ἐπικείμενα» (9:10); «σκιὰν γὰρ ἔχων ὁ νόμος τῶν μελλόντων ἀγαθῶν» (10:1).
+- Two concepts. Hebrews treats the law as the order of the Levitical priesthood and its sacrifices (7:11-12, 28), a matter of shadow and of perfection, which no Hebrews record compiles as the law; Galatians treats it as added because of transgressions, a custodian, and the curse (g08.E90).
+
+**Decision and reason.** One concept. The unit's own name gives the four things that Hebrews also says of the law. Its purpose and period: added until the seed came, a custodian until faith (Gal 3:19, 23-25), and ordinances imposed until the time of reformation (Heb 9:10). Its weakness: it could not give life (Gal 3:21), it was weak through the flesh (Rom 8:3 «ἐν ᾧ ἠσθένει»), it was set aside for its weakness and uselessness and made nothing perfect (Heb 7:18-19). Its fulfilment in what God gives in the Son (Gal 3:24-25; Heb 7:19, 28; 10:1). Hebrews draws the matter through the priesthood and the sacrifices, as Galatians draws it through the promise and the curse; these are different arguments about one thing, the law given for a time and unable to bring to the end God intended. The Hebrews places lie inside units of other concepts, the perfection (U0682) and the true tent (U0683), and those units stay as they are.
+
+**Change to the list.** No units are merged. U0663's Includes field names Heb 7:11-12, 18-19, 28; 9:10; 10:1 as places of the concept that its study reads, and its Books field adds Hebrews. U0663's relations to U0682 and U0683 are recorded as overlaps at those verses.
+
+#### Question 28. U0668 (The two covenants and the two Jerusalems) and U0687 (The city God has prepared: the heavenly and new Jerusalem)
+
+**Question.** Whether the Jerusalem above of Gal 4:26 and the heavenly Jerusalem, the city God has prepared (Heb 11:10, 16; 12:22; 13:14; Rev 21), are one concept (U0668 (b); U0687 (a)).
+
+**Entries and records.** U0668 merges Gal.P3.K028 (g08.E97); U0687 merges Heb.P3.C.018 (g08.E124) and Rev.P3.CON12 (g12.E59). g08 did not merge them; no record joins them.
+
+**Options and support.**
+- One concept. Both set a heavenly Jerusalem against the earthly, and both tie it to Sinai set against it: «Ἁγὰρ Σινᾶ ὄρος ἐστὶν ... συστοιχεῖ δὲ τῇ νῦν Ἰερουσαλήμ ... ἡ δὲ ἄνω Ἰερουσαλὴμ ἐλευθέρα ἐστίν, ἥτις ἐστὶν μήτηρ ἡμῶν» (Gal 4:25-26); «οὐ γὰρ προσεληλύθατε ψηλαφωμένῳ ... ἀλλὰ προσεληλύθατε Σιὼν ὄρει καὶ πόλει θεοῦ ζῶντος, Ἰερουσαλὴμ ἐπουρανίῳ» (Heb 12:18, 22).
+- Two concepts. No record joins them (g08.E97). Galatians' Jerusalem is one figure in an allegory of two covenants, two women and two sons; Hebrews' and Revelation's city is prepared by God and sought, and comes down (g08.E124; g12.E59).
+
+**Decision and reason.** The Jerusalem above and the heavenly Jerusalem are one idea, while U0668 as a whole remains its own concept. In both letters a Jerusalem that is above, or heavenly, is set against Sinai and against the present earthly order, and believers belong to it now: in Galatians she is "our mother" (4:26), in Hebrews they "have come" to her (12:22). The same structure of Sinai against Zion in heaven appears at both ends, and Revelation's city coming down out of heaven from God (21:2, 10) is the same city. But U0668 is more than that city: its concept is the two covenants figured by two women, two sons and two cities, with slavery and freedom (Gal 4:21-31), which U0687 does not hold. The decision is therefore an overlap at Gal 4:25-26, not a merge of the two units.
+
+**Change to the list.** No units are merged. Gal 4:26 is named in U0687's Includes field as a place of the heavenly Jerusalem, and Galatians is added to its Books. The relation of U0668 and U0687 is recorded as an overlap at Gal 4:25-26, with Heb 12:18-22 named as the place where the same contrast of Sinai and the heavenly Jerusalem is drawn.
+
+#### Question 29. U0672 (Jew and Gentile one people in Christ) and U0653 (Brothers: the believers as one family of God)
+
+**Question.** Whether the believers as one family (U0653, g08.E79, 3 John) belong to the concept of the one people of Jew and Gentile in Christ (U0672 (c)).
+
+**Entries and records.** U0672 merges Gal.P3.K022 (g08.E101) and Rom.P3.concept.14, Eph.P3.C012 and Col.concept.14 (g10.E42). g08.E101 notes that both name the believers as one household or kinship (Gal 6:10; 3 John 5, 15), but 3 John does not speak of Jew and Gentile; g08 did not merge them.
+
+**Options and support.**
+- One concept, on the household and kinship named at both ends (Gal 6:10 «πρὸς τοὺς οἰκείους τῆς πίστεως»; Eph 2:19 «συμπολῖται τῶν ἁγίων καὶ οἰκεῖοι τοῦ θεοῦ»; 3 John 5, 15).
+- Two concepts. U0672's centre is that the distinction between Jew and Gentile is removed and the two are made one (Gal 3:28; Eph 2:14-16), which 3 John and the other records of U0653 do not speak of (g08.E101).
+
+**Decision and reason.** Two concepts, which overlap. The idea of U0672 is the making one of two peoples, with "no distinction" and "the two made one" as its words; the idea of U0653 is the kinship of all who belong to the Lord, with the claims of brothers on one another, whatever their origin. Ephesians joins them in one verse, where the Gentiles made one with Israel are named members of God's household (2:19), and Galatians sets "all one in Christ Jesus" beside "sons of God" (3:26-28) and later names the household of faith (6:10). Those places belong to both concepts. Elsewhere the two are apart: 3 John, Matthew 12:49-50 and 1 Timothy 5:1-2 speak of the family without Jew and Gentile, and Eph 2:14-16 and Rom 3:22 speak of the two made one without the words of kinship.
+
+**Change to the list.** No units are merged. The relation of U0672 and U0653 is recorded as an overlap at Gal 3:26-28; 6:10 and Eph 2:19.
+
+#### Question 30. U0674 (The periods of God's dealing) with U0611 (The last hour) or with the end of the days and the world to come in Hebrews (U0686)
+
+**Question.** Whether the periods of God's dealing in Galatians belong together, as God's appointed times, with the last hour of 1 John and Jude (U0611) or with Hebrews' end of the days and the world to come (U0686) (U0674 (b)).
+
+**Entries and records.** U0674 merges Gal.P3.K025 (g08.E103). U0611 merges g08.E25 (1 John, Jude). U0686 merges g08.E123 (Hebrews). No record joins them.
+
+**Options and support.**
+- One concept. Heb 9:10 names a time set for the ordinances of the first covenant, «μέχρι καιροῦ διορθώσεως», as Gal 3:19 names the time of the law, «ἄχρις οὗ ἔλθῃ τὸ σπέρμα»; and Heb 1:2 «ἐπ’ ἐσχάτου τῶν ἡμερῶν τούτων» and 9:26 «ἐπὶ συντελείᾳ τῶν αἰώνων» name the time of the Son's coming, as Gal 4:4 «τὸ πλήρωμα τοῦ χρόνου» does (g08.E103).
+- Two concepts. No record joins them (g08.E103). U0611 is the last hour known by the many antichrists (1 John 2:18); U0686 is the world and the good things to come, tasted now and not yet seen.
+
+**Decision and reason.** U0674 is a concept apart from U0611 and from U0686 as wholes, and the places of Hebrews that name God's appointed periods belong to U0674. The last hour of 1 John is recognised by the opponents foretold for it (2:18 «ὅθεν γινώσκομεν ὅτι ἐσχάτη ὥρα ἐστίν»), which is not the ordering of the times of law and faith; no wording joins it to Galatians. U0686's centre is the coming world itself (Heb 2:5; 6:5; 13:14), not the succession of periods. But Hebrews also states the idea of U0674 in its own words: a former time in which God spoke in the prophets and ordinances lay on the people until a set time, and the end of the days, the consummation of the ages, in which he spoke in a Son and the Son was manifested once (1:1-2; 9:10, 26). That is the same idea as Galatians' time under the law until faith came and the fullness of time in which God sent his Son.
+
+**Change to the list.** No units are merged. U0674's Includes field names Heb 1:1-2; 9:10, 26 as places of the concept, and its Books field adds Hebrews. No relation is recorded between U0674 and U0611.
+
+#### Question 31. U0675 (The Father who sent the Son) and the sending of the Son in 1 John (within U0542 and U0598)
+
+**Question.** Whether the sending of the Son in 1 John (4:9-10, 14), compiled inside the manifestation of the Son (U0542, g08.E02) and the love of God (U0598, g08.E07), is this concept (U0675 (a)).
+
+**Entries and records.** U0675 merges Gal.P3.K026 (g08.E104) and John.P3.concept.03 (g11.047). The 1 John records compile the sending under other heads.
+
+**Options and support.**
+- One concept. Both name the Father's sending of his Son with a purpose of life or redemption: «ἐξαπέστειλεν ὁ θεὸς τὸν υἱὸν αὐτοῦ ... ἵνα τοὺς ὑπὸ νόμον ἐξαγοράσῃ» (Gal 4:4-5); «τὸν υἱὸν αὐτοῦ τὸν μονογενῆ ἀπέσταλκεν ὁ θεὸς εἰς τὸν κόσμον ἵνα ζήσωμεν δι’ αὐτοῦ» (1 John 4:9); 4:10, 14 (g08.E104).
+- Two concepts. The 1 John records compile the sending under the manifestation of the Son and under God's love (g08.E104).
+
+**Decision and reason.** One concept. 1 John states the very idea of U0675, in the verb and the form of John's Gospel: the Father sent the Son into the world, that we might live through him, as propitiation for our sins, as Saviour of the world (1 John 4:9-10, 14; John 3:17 «οὐ γὰρ ἀπέστειλεν ὁ θεὸς τὸν υἱὸν εἰς τὸν κόσμον ἵνα κρίνῃ τὸν κόσμον, ἀλλ’ ἵνα σωθῇ ὁ κόσμος δι’ αὐτοῦ»). That 1 John states it in the setting of God's love (4:9-10 «ἐν τούτῳ ἐφανερώθη ἡ ἀγάπη τοῦ θεοῦ») does not make it another concept: the sending is the act in which the love is shown, and the passage belongs to both concepts. The units in which the 1 John places now lie are about other things, and stay as they are.
+
+**Change to the list.** No units are merged. U0675's Includes field names 1 John 4:9-10, 14 as places of the concept, and its Books field adds 1 John. The relation of U0675 to U0598 is recorded as an overlap at 1 John 4:9-10.
