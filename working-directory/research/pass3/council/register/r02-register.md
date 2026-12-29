@@ -985,3 +985,61 @@ The other matters of Haggai are gathered into R02-001 (Hag.ho.1) and R02-089 (Ha
 - **Books and records.** Haggai Hag.ho.12 (Hag.exp.17; Hag.ws.17).
 - **Positions.** Undecided: forward, as in 1 Sam 16:13 and 30:25 and in 2:19; backward, by the context of 2:15-17 (Hag.ho.12).
 - **What would settle it.** The word study of מַעְלָה with מִן and a time.
+
+## Zechariah
+
+The other matters of Zechariah are gathered into R02-001 (H-Zech-01), R02-005 (H-Zech-14), R02-007 (H-Zech-13), R02-016 (H-Zech-06), R02-017 (H-Zech-07), R02-018 (H-Zech-04, H-Zech-05) and R02-096 (H-Zech-02).
+
+### R02-114. Hadad-rimmon in the plain of Megiddo (Zechariah 12:11)
+
+- **Books and records.** Zechariah H-Zech-03 (Zech.12.10b>L3; referents Zech.P3.ref.14; 2Chr.35.20a; 2Kgs.23.29a).
+- **The matter.** The mourning in Jerusalem is compared with the mourning of Hadad-rimmon in the plain of Megiddo.
+- **Positions.** Two readings, the relation kept as an observation (H-Zech-03): (1) the mourning for Josiah, killed at Megiddo, which 2 Chr 35:25 says became a custom of laments; (2) the name of a god: Rimmon is the god of Damascus (2 Kgs 5:18), and Hadad a Syrian divine and royal name (1 Kgs 15:18 «בֶּן־הֲדַד»). The direction between 2 Chronicles and Zechariah is open; 2 Kings is earlier but records no mourning.
+- **Support.** 2 Chr 35:24-25 «וְכָל־יְהוּדָה וִירוּשָׁלִַם מִתְאַבְּלִים עַל־יֹאשִׁיָּהוּ».
+- **What would settle it.** Evidence from material remains or early writers for a place Hadad-rimmon near Megiddo, or for a rite of that name (citation needed).
+
+### R02-115. The shepherd struck in Zechariah 13:7
+
+- **Books and records.** Zechariah H-Zech-08 (Zech.13.7a, Zech.11.4b, Zech.11.15a; readings Zech.P3.reading.2; structure Zech.P3.struct.10).
+- **The matter.** Whether the shepherd struck is the good shepherd of 11:4-14 or the worthless shepherd of 11:15-17.
+- **Positions.** He is YHWH's own shepherd, the man who is YHWH's fellow, whose striking leads to the refining of a people who are YHWH's; the worthless shepherd is never called YHWH's fellow (H-Zech-08).
+- **Support.** 13:7 «רֹעִי ... גֶּבֶר עֲמִיתִי»; 13:9 «עַמִּי הוּא»; Matt 26:31 and Mark 14:27 apply the verse to Jesus.
+- **What would settle it.** The concept council's study of the shepherd in Zechariah, with Ezek 34 and the Gospel uses. (The record states one position; the other reading, the worthless shepherd, is named as the alternative it rejects.)
+
+### R02-116. The pierced one of Zechariah 12:10
+
+- **Books and records.** Zechariah H-Zech-09 (Zech.12.10b; readings Zech.P3.reading.1; John.19.31a; Rev.1.7a>L2). Related: Revelation Rev.P3.H03.
+- **The matter.** The edition reads «אֵלַי» ("to me whom they pierced"), a minority reading «אֵלָיו»; the Greek of Rahlfs reads «κατωρχήσαντο» ("they danced in triumph"), where John 19:37 has «ἐξεκέντησαν».
+- **Positions.** The edition's «אֵלַי» is read: YHWH speaks, the pierced one is joined to the speaker, and he is mourned in the third person. John and Revelation follow the Hebrew sense "pierced", not the Greek of Rahlfs (H-Zech-09).
+- **Support.** The edition's text; Num 25:8 and Zech 13:3 for «דָּקַר».
+- **What would settle it.** A reading of the textual evidence for 12:10 from a source in the library (citation needed for the minority reading «אֵלָיו»: the apparatus of BHS, not in the library), and the council's study of the pierced one.
+
+### R02-117. The crown and the Branch (Zechariah 6:11-14)
+
+- **Books and records.** Zechariah H-Zech-10 (Zech.6.9b; readings Zech.P3.reading.5; word-senses Zech.P3.sense.8, 9). Related: Isaiah Isa.P3.H07 (צֶמַח יְהוָה in Isa 4:2).
+- **The matter.** Whether the Branch is Zerubbabel; whether «וְהָיָה כֹהֵן עַל־כִּסְאוֹ» makes one person or two; who "the two" are.
+- **Positions.** Not settled. The text does not name the Branch; in 3:8 he is still to come; the crown is set on the priest; 6:13 may join king and priest in one person, and the Greek makes two (H-Zech-10).
+- **Support.** Zech 3:8 «הִנְנִי מֵבִיא»; 4:9 Zerubbabel builds; 6:12-13 the Branch builds and rules; Rahlfs 6:13 «ὁ ἱερεὺς ἐκ δεξιῶν αὐτοῦ».
+- **What would settle it.** The council's study of the Branch, kingship and priesthood across Jeremiah, Zechariah and the New Testament (Heb 7).
+
+### R02-118. The one sent in Zechariah 2:12-15, 4:9 and 6:15
+
+- **Books and records.** Zechariah H-Zech-11 (Zech.2.10a, Zech.2.14a, Zech.4.8a, Zech.6.9b; readings Zech.P3.reading.3).
+- **Positions.** Open. In 4:9 and 6:15 the prophet is the one sent. In 2:12-15 the speaker who comes and dwells in Zion and is sent by YHWH of hosts is hard to take as the prophet (H-Zech-11).
+- **Support.** The same formula in four places; 2:12 «אַחַר כָּבוֹד שְׁלָחַנִי»; 2:14-15 «וְשָׁכַנְתִּי בְתוֹכֵךְ ... כִּי־יְהוָה צְבָאוֹת שְׁלָחַנִי אֵלָיִךְ».
+- **What would settle it.** The concept council's study of the one sent by YHWH and of YHWH's dwelling among his people.
+
+### R02-119. The date of Zechariah 9-14 in the reference of facts
+
+- **Books and records.** Zechariah H-Zech-12 (reference of facts, the Zechariah entry; referents Zech.P3.ref.12).
+- **The matter.** Zech 1:1, 1:7 and 7:1 date chapters 1-8 only (520-518 BC). Chapters 9-14 carry no date, and the reference itself lists Zechariah among "Books where the testimony is unclear".
+- **Positions.** The book's heading (1:1) covers the whole as the word to Zechariah, so 9-14 is treated as part of the book with the book's range; the mention of «יָוָן» (9:13) does not date the passage (H-Zech-12).
+- **What would settle it.** A decision by whoever keeps the reference of facts on whether an undated part of a dated book is given the book's range.
+
+### R02-120. Zechariah 3:2 and Jude 9: "the LORD rebuke you"
+
+- **Books and records.** Zechariah H-Zech-15 (Zech.3.1b; readings Zech.P3.reading.4; Jude.1.9a). Related: R02-015 (the tradition of Michael and the body of Moses), R02-223 (κύριος in Jude 9).
+- **The matter.** The edition names YHWH as the speaker of «יִגְעַר יְהוָה בְּךָ» (3:2), in a scene where the angel of YHWH presides. Jude 9 gives the same words to Michael in a different dispute.
+- **Positions.** No ground at the Zechariah end to change the Jude link (H-Zech-15).
+- **Support.** Rahlfs «ἐπιτιμήσαι κύριος ἐν σοί»; Jude 9 «Ἐπιτιμήσαι σοι κύριος».
+- **What would settle it.** The Jude analyst's reading of Jude 9 and its source.
