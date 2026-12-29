@@ -190,3 +190,7 @@ Nothing queued on another book at this step. I prepared an entry asking the Joel
 ## Step 5: word-senses
 
 21 records in word-senses.jsonl. Judged: love/hate of 1:2-3 (election shown in history; both setting aside and lasting judgment on Edom); גאל II 'defile'; בגד as breach of covenant; ברית of marriage (YHWH witness, cf. Gen 31:50, Prov 2:17); סגלה; חמל 'spare'; צדקה (3:3 rightness of offering; 3:20 vindication); חרם; האדון = YHWH; טהר; תורה (priestly teaching and Moses' law, one thing from two sides); שׁוב (3:18 auxiliary 'again'); מעשׂר/תרומה; קבע 'rob' (on Prov 22:23 alone; LXX πτερνίζω reflects עקב, observation only). Judged with doubt: תַּנּוֹת 'jackals' (LXX δόματα); כנפים = rays. Undecided: מלאכי in 1:1 (name or title); 1:11 time reference; 2:16 שׂנא שׁלח (MT vs LXX; 4QXIIa citation needed); identity of מלאך הברית; זרע אלהים. Every Hebrew quotation in other books was checked against their prep/text.md; every Greek quotation against the CCAT Rahlfs file.
+
+## Step 6: synopses
+
+37 new versions appended to synopses.jsonl: 22 passages, 10 sections (S1-S7 of the matrix and the new S8 1:1, S9 1:2-5, S10 3:6-12), 3 chapters, the book, and the book in the whole of Scripture. Earlier versions are kept in pass2/work/synopses.json and prep/matrix.md. Changes in substance from Pass 2: 1:11 no longer asserts a present tense; 2:13-16 states both readings of 2:16; 3:1 does not decide whether the Lord and the messenger of the covenant are one; 1:1 does not decide name or title; each synopsis states what the unit discloses of God and of man.
