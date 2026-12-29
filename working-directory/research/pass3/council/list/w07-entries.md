@@ -844,3 +844,176 @@ Pass 3 concept council, last stage: writing the one list (brief `instructions/pa
    - Kept open by g06 under g06.51: whether this is the same idea as Zechariah's removal of iniquity and cleansing (g06.51, unit U0411). For: in both YHWH himself makes clean, and in both the priesthood is cleansed (Zech 3:4; Mal 3:3, wᵉṭihar ʾet-bᵉnê-lēwî). Against: Zechariah speaks of iniquity removed and a fountain for sin and impurity, Malachi of metal refined by fire and cloth washed by lye so that the offering becomes acceptable; the images and the ends differ. g06 kept them apart.
    - The Malachi analyst links Mal 3:2-3 to Zech 13:9, where the remnant is refined like silver and tested like gold; that refining is in the remnant entry (g06.45, unit U0302), and it may be judged that the refining of Zech 13:9 and of Mal 3:3 is one concept, apart from the remnant.
 
+### U0487. The distinction between righteous and wicked
+
+1. **Name.** "You will see the distinction between the righteous and the wicked, between one who serves God and one who does not serve him" (Mal 3:18).
+2. **Description.** On his day YHWH will show the difference between the righteous and the wicked, between the one who serves him and the one who does not, which the people said he does not make (Mal 3:15, 18-21).
+3. **Original terms.** בֵּין צַדִּיק לְרָשָׁע, bên ṣaddîq lᵉrāšāʿ, "between righteous and wicked" (3:18); בֵּין עֹבֵד אֱלֹהִים לַאֲשֶׁר לֹא עֲבָדוֹ, bên ʿōḇēḏ ʾĕlōhîm laʾăšer lōʾ ʿăḇāḏô, "between one who serves God and one who has not served him" (3:18); זֵדִים, zēḏîm, "the arrogant" (3:15, 19); עֹשֵׂה רִשְׁעָה, ʿōśēh rišʿâ, "doer of wickedness" (3:15, 19).
+4. **Includes and excludes.** Includes: the terms of the complaint (Mal 3:15) returning in the judgement (3:19), and the treading down of the wicked (3:21). Excludes: a distinction by birth or nation; a distinction seen only in this life's prosperity.
+5. **Belongs to.** U0268 (g03 28. the day of YHWH), as g06.69 records it under g06.66; U0509 (g06.97. The justice of God questioned and answered), as g06.69 records it (both by the Malachi records). Agreed: U0248 (g03 16.2. the righteous and the wicked and their outcome), by g03 16.2, which g03 judged broader and g06 judged broader (Prov 10:3-28; 11:7, 31; 24:20 and Mal 3:18-21: the distinction shown on YHWH's day is one part of the outcome g03 names in this life and at the end). For g04.59 in the same unit, see Open disagreements.
+6. **Contains.** U0488 (g06.70. Serving God), as g06.69 records it.
+7. **Books.** Malachi.
+8. **Merged records.** Mal.concept.14 (g06.69).
+9. **Open disagreements.**
+   - With U0087 (g01-088. The two ways, and the end of the wicked): g06 judged own narrower (Ps 73:3, 13, 17 אָבִינָה לְאַחֲרִיתָם: the scandal that the wicked prosper, resolved in their end; Mal 3:15; 2:17 make the same complaint, answered when YHWH shows the distinction on his day, 3:18-19; doubt: g01-088 is built on Job and the Psalms and includes the friends' teaching that the wicked perish in this life, while g06.69 excludes a distinction seen only in prosperity). g01 judged related but distinct (g06.69 is the distinction shown on YHWH's day, answering Mal 3:14-15; g01-088 the two ways, Ps 1:6; 73:17-20).
+   - With U0248, for g04.59 (The righteous and the wicked): g06 judged related but distinct (Hab 1:13 לָמָּה תַבִּיט בּוֹגְדִים תַּחֲרִישׁ בְּבַלַּע רָשָׁע צַדִּיק מִמֶּנּוּ and Mal 2:17; 3:15 make the same complaint, answered by the distinction, 3:18; but Habakkuk's wicked is the oppressor who swallows the righteous, Malachi's the arrogant within the people who prosper, and g04.59 has no day of distinction). g04 judged own broader (Mal 3:18, answering 3:15, with Hab 1:13: g06.69 is the distinction between the two shown on YHWH's day; doubt: g06.69's centre is the day, g04.59's the pair of men).
+
+### U0488. Serving God
+
+1. **Name.** "It is vain to serve God" (šāwʾ ʿăḇōḏ ʾĕlōhîm); "his son who serves him" (bᵉnô hāʿōḇēḏ ʾōṯô).
+2. **Description.** Serving YHWH is keeping his charge as a son serves his father; the people call it futile, and YHWH makes it the mark of those he spares on his day (Mal 3:14, 17-18).
+3. **Original terms.** שָׁוְא עֲבֹד אֱלֹהִים, šāwʾ ʿăḇōḏ ʾĕlōhîm, "it is vain to serve God" (3:14); כִּי שָׁמַרְנוּ מִשְׁמַרְתּוֹ, kî šāmarnû mišmartô, "that we have kept his charge" (3:14); עַל־בְּנוֹ הָעֹבֵד אֹתוֹ, ʿal-bᵉnô hāʿōḇēḏ ʾōṯô, "on his son who serves him" (3:17); עֹבֵד אֱלֹהִים, ʿōḇēḏ ʾĕlōhîm, "one who serves God" (3:18).
+4. **Includes and excludes.** Includes: the complaint's word (Mal 3:14) answered in 3:17-18. Excludes: service for profit (3:14, mah-beṣaʿ).
+5. **Belongs to.** U0487 (g06.69. The distinction between righteous and wicked), as g06.70 records it (the Malachi record).
+6. **Contains.** None.
+7. **Books.** Malachi.
+8. **Merged records.** Mal.concept.23 (g06.70).
+9. **Open disagreements.**
+   - Whether the God-fearers of Mal 3:16 are the speakers of the complaint is handed on (Mal.ho.6).
+
+### U0489. Holiness and uncleanness, and how they pass
+
+1. **Name.** "Ask the priests for instruction" (šᵉʾal-nāʾ ʾet-hakkōhănîm tôrâ): does holiness pass, does uncleanness pass? (Hag 2:11-14).
+2. **Description.** By the Law's teaching, holiness passes only by direct contact with the holy while uncleanness spreads, and Haggai applies the priests' ruling to the standing of the people and their offerings before YHWH (Hag 2:11-14).
+3. **Original terms.** שְׁאַל־נָא אֶת־הַכֹּהֲנִים תּוֹרָה, šᵉʾal-nāʾ ʾet-hakkōhănîm tôrâ, "ask the priests for instruction" (2:11); הֲיִקְדָּשׁ, hăyiqdāš, "does it become holy?" (2:12); הֲיִטְמָא ... יִטְמָא, hăyiṭmāʾ ... yiṭmāʾ, "does it become unclean? ... it becomes unclean" (2:13); וַאֲשֶׁר יַקְרִיבוּ שָׁם טָמֵא הוּא, waʾăšer yaqrîḇû šām ṭāmēʾ hûʾ, "and what they offer there is unclean" (2:14).
+4. **Includes and excludes.** Includes: the priests asked in their office (Lev 10:10-11), the answers resting on Lev 6:20, Num 19:22 and Lev 22:4, and the ruling turned on the people (Hag 2:14). Excludes: moral purity as separate from the cult: the text applies the cultic terms to the people "before me" without naming a moral cause.
+5. **Belongs to.** U0064 (g01-065. Holiness), as g06.72 records it under g06.71 (Holy to YHWH); the placement is g06's (see Open disagreements). Agreed: U0107 (g01-108. Clean and unclean, and distinguishing between them), by g01-108, which g01 judged broader and g06 judged broader (Lev 10:10-11 and Num 19:22 וְכֹל אֲשֶׁר־יִגַּע־בּוֹ הַטָּמֵא יִטְמָא with Hag 2:11-13). For G05-095 in the same unit, see Open disagreements.
+6. **Contains.** None.
+7. **Books.** Haggai.
+8. **Merged records.** Hag.concept.13 (g06.72).
+9. **Open disagreements.**
+   - g06 notes that the placement under g06.71 is its own; the Haggai record names relations only (to the work of the hands and to the house).
+   - The referent of "this people ... this nation" in Hag 2:14 is handed on (Hag.ho.6).
+   - With U0107, for G05-095 (Holy and common: the distinction kept or effaced): g06 judged own narrower (Ezek 44:23 וְאֶת־עַמִּי יוֹרוּ בֵּין קֹדֶשׁ לְחֹל ... יוֹדִעֻם and 22:26; Hag 2:11-13, the priests asked for torah and answering on holy and unclean, is that teaching in act; doubt: G05-095 is the distinction kept or effaced, Haggai's point the passing of uncleanness and its application to the people). g05 judged related but distinct (Ezek 44:23 and Hag 2:11-14, resting on Lev 10:10-11: the priests' teaching of holy and unclean in both, but g06.72's idea is how they pass and its application to the people; doubt: could be judged own broader).
+
+### U0490. The one sent by YHWH of hosts
+
+1. **Name.** "And you will know that YHWH of hosts has sent me" (wîḏaʿtem kî-YHWH ṣᵉḇāʾôt šᵉlāḥānî).
+2. **Description.** The speaker whom YHWH of hosts has sent will be known as sent when YHWH's word is fulfilled (Zech 2:12-15; 4:9; 6:15).
+3. **Original terms.** וִידַעְתֶּם כִּי־יְהוָה צְבָאוֹת שְׁלָחָנִי, wîḏaʿtem kî-YHWH ṣᵉḇāʾôt šᵉlāḥānî, "and you will know that YHWH of hosts has sent me" (2:13; 4:9; 6:15); אַחַר כָּבוֹד שְׁלָחַנִי אֶל־הַגּוֹיִם, ʾaḥar kāḇôḏ šᵉlāḥanî ʾel-haggôyim, "after glory he sent me to the nations" (2:12).
+4. **Includes and excludes.** Includes: the refrain of the visions, which ties the fulfilment of the word to the vindication of the one sent (Zech 2:13, 15; 4:9; 6:15). Excludes: an identification of the one sent in Zech 2:12-15 beyond what the text says. Malachi's messenger sent before YHWH (g06.98, unit U0510) uses the same verb of sending and lies near it; g06 did not join them.
+5. **Belongs to.** None.
+6. **Contains.** None.
+7. **Books.** Zechariah.
+8. **Merged records.** Zech.P3.concept.29 (g06.75).
+9. **Open disagreements.**
+   - The identity of the one sent is open (H-Zech-11): in Zech 4:9 and 6:15 the prophet is the one sent; in 2:12-15 the one who comes and dwells in Zion's midst and is sent by YHWH of hosts is hard to take as the prophet.
+   - With U0336 (g04.21. True and false prophecy), for G05-032 (Prophets YHWH sent and prophets he did not send): g06 judged own narrower (Jer 28:9 בְּבֹא דְּבַר הַנָּבִיא יִוָּדַע הַנָּבִיא אֲשֶׁר־שְׁלָחוֹ יְהוָה בֶּאֱמֶת and Zech 2:13, 15; 4:9; 6:15: the one sent known as sent when the word comes to pass, the same test in the same verbs; doubt: G05-032's centre is false prophets YHWH did not send, and in Zech 2:12-15 the speaker is not plainly the prophet; if he is the messenger of YHWH, the relation is to g01-038 rather than to prophecy). g05 judged related but distinct (the test by fulfilment is the shared point, but g06.75 is the speaker sent by YHWH of hosts, not set against unsent prophets).
+
+### U0491. The turning about
+
+1. **Name.** "It was turned about" (wᵉnahăp̄ôḵ hûʾ, Esth 9:1).
+2. **Description.** The day appointed for the destruction of the Jews was turned into the day of their mastery over those who hated them, and the month was turned for them from sorrow to joy, in a reversal that the book builds by telling its second half in the words of its first with the roles exchanged (Esth 9:1, 22).
+3. **Original terms.** וְנַהֲפוֹךְ הוּא, wᵉnahăp̄ôḵ hûʾ, "and it was turned about" (9:1); וְהַחֹדֶשׁ אֲשֶׁר נֶהְפַּךְ לָהֶם מִיָּגוֹן לְשִׂמְחָה, wᵉhaḥōḏeš ʾăšer nehpaḵ lāhem miyyāḡôn lᵉśimḥâ, "and the month that was turned for them from sorrow to joy" (9:22).
+4. **Includes and excludes.** Includes: the reversal named twice, in the passive (Esth 9:1, 22), and the narrated reversals the book sets in pairs: the decree and the counter-decree, the ring, the honour, the tree, the mastery. Excludes: any statement of who turned it, which the text does not make. The Esther record notes Jer 31:13 and Ps 30:12, where YHWH turns mourning, as observations only.
+5. **Belongs to.** None.
+6. **Contains.** U0492 (g06.77. The plan returned on the planner's head); U0493 (g06.78. Mourning turned to joy); both as g06.76 records them.
+7. **Books.** Esther.
+8. **Merged records.** Esth.P3.concept.1 (g06.76).
+9. **Open disagreements.**
+   - Whether the turning about and "from another place" (Esth 4:14) speak of God, in a book whose Hebrew does not name him, is handed on (H-Esth-01).
+
+### U0492. The plan returned on the planner's head
+
+1. **Name.** "His evil plan that he had devised against the Jews shall return on his own head" (yāšûḇ maḥăšaḇtô hārāʿâ ... ʿal-rōʾšô, Esth 9:25).
+2. **Description.** Haman's plan against the Jews returns on him: he gives the honour he devised for himself to Mordecai, falls before the Jewess, and is hanged with his sons on the tree he made (Esth 5:14; 7:10; 9:25).
+3. **Original terms.** יָשׁוּב מַחֲשַׁבְתּוֹ הָרָעָה אֲשֶׁר־חָשַׁב עַל־הַיְּהוּדִים עַל־רֹאשׁוֹ, yāšûḇ maḥăšaḇtô hārāʿâ ʾăšer-ḥāšaḇ ʿal-hayyᵉhûḏîm ʿal-rōʾšô, "his evil plan that he planned against the Jews shall return on his head" (9:25); חָשַׁב, ḥāšaḇ, "plan, devise"; הָעֵץ, hāʿēṣ, "the tree, the gallows" (5:14; 7:10; 9:25).
+4. **Includes and excludes.** Includes: the plan's return stated in the king's letter as the narrator reports it (Esth 9:25) and given as the reason for the feast's name (9:26), with the narrated return (5:14; 6:6-11; 7:8-10). Excludes: the Jews' defence, which the text does not call a return of their plan. Ps 7:17 is noted by the Esther record as an observation only.
+5. **Belongs to.** U0491 (g06.76. The turning about), as g06.77 records it (the Esther record: it is a form of it). Agreed: U0011 (g01-011. Judgment that matches the sin), by g03 21 (the deed returns on the doer: YHWH repays), which g03 judged broader and g06 judged broader (Obad 15 גְּמֻלְךָ יָשׁוּב בְּרֹאשֶׁךָ; Prov 26:27 כֹּרֶה־שַּׁחַת בָּהּ יִפֹּל, a saying that names no agent, with Esth 9:25; 7:10). g01 judged g01-011 related but distinct, and g05 and g06 judged G05-086 (blood returned on the head, 1 Kgs 2:32) related but distinct. For g02.E055 and g04.11 in the same unit, see Open disagreements.
+6. **Contains.** None.
+7. **Books.** Esther.
+8. **Merged records.** Esth.P3.concept.2 (g06.77).
+9. **Open disagreements.**
+   - With U0011, for g02.E055 (God repays in kind: requital on the head of the one who did it): g06 judged related but distinct (Judg 9:57 הֵשִׁיב אֱלֹהִים בְּרֹאשָׁם and Esth 9:25; 5:14; 7:10 may be read as one requital in kind, but g02.E055 names God as the one who returns it and Esther does not, and g02.E055 is built on narrated cases in Judges and 2 Samuel). g02 judged same idea (Esth 9:25 is the expression of Judg 9:57 and 1 Sam 25:39; Haman hanged on the tree he made is evil returned in the form of the evil; doubt: Esther names no agent).
+   - With U0011, for g04.11 (The deed returned on the doer: the plunderer plundered): g06 judged related but distinct (Hab 2:8 כִּי אַתָּה שַׁלּוֹתָ גּוֹיִם רַבִּים יְשָׁלּוּךָ and Esth 9:25; but g04.11 is YHWH's judgement of the oppressor nation, Esther's case one man's plot with no agent named). g04 judged own broader (Esth 9:25 has the verb and the "head" of Obad 15 and Joel 4:4, one case of the deed returned on the doer, Hab 2:8, 16; doubt: g04.11's return is YHWH's judgement, Hab 2:16 כּוֹס יְמִין יְהוָה, and the book's silence about God leaves open whether g06.77 is the same judgement or a narrated reversal).
+
+### U0493. Mourning turned to joy
+
+1. **Name.** "From sorrow to joy and from mourning to a good day" (miyyāḡôn lᵉśimḥâ ûmēʾēḇel lᵉyôm ṭôḇ, Esth 9:22).
+2. **Description.** The great mourning, fasting, weeping and lament of the Jews under the decree is answered by light, gladness, joy and feasting, and the reversal is fixed as a yearly feast (Esth 4:1-3, 16; 8:16-17; 9:17-22).
+3. **Original terms.** אֵבֶל גָּדוֹל ... וְצוֹם וּבְכִי וּמִסְפֵּד, ʾēḇel gāḏôl ... wᵉṣôm ûḇᵉḵî ûmispēḏ, "great mourning ... and fasting and weeping and lament" (4:3); אוֹרָה וְשִׂמְחָה וְשָׂשֹׂן וִיקָר, ʾôrâ wᵉśimḥâ wᵉśāśōn wîqār, "light and gladness and joy and honour" (8:16); מִשְׁתֶּה וְיוֹם טוֹב, mišteh wᵉyôm ṭôḇ, "a feast and a good day" (8:17; 9:19); מִיָּגוֹן לְשִׂמְחָה וּמֵאֵבֶל לְיוֹם טוֹב, "from sorrow to joy and from mourning to a good day" (9:22).
+4. **Includes and excludes.** Includes: the mourning (Esth 4:1-3, 16) and the joy that answers it (8:16-17; 9:17-19, 22), named as a reversal in 9:22 and fixed as a yearly feast. Excludes: the king's feasts of chapter 1.
+5. **Belongs to.** U0491 (g06.76. The turning about), as g06.78 records it (the Esther record: it is its form for the Jews).
+6. **Contains.** None.
+7. **Books.** Esther.
+8. **Merged records.** Esth.P3.concept.5 (g06.78).
+9. **Open disagreements.**
+   - Whether this is the same idea as Zechariah's fasting turned to feasting (g06.61, unit U0481): kept open by g06; see U0481.
+   - The fasts of Esth 9:31 are handed on (H-Esth-05).
+
+### U0494. The decree of destruction against the Jews
+
+1. **Name.** "To destroy, to kill and to annihilate all the Jews" (lᵉhašmîḏ lahărōḡ ûlᵉʾabbēḏ).
+2. **Description.** Haman's plan against the people becomes a written and sealed decree published to every province, which Esther names before the king and which the counter-decree answers (Esth 3:6-15; 7:4; 8:3-13).
+3. **Original terms.** לְהַשְׁמִיד לַהֲרֹג וּלְאַבֵּד, lᵉhašmîḏ lahărōḡ ûlᵉʾabbēḏ, "to destroy, to kill and to annihilate" (3:13; 7:4); וַיְבַקֵּשׁ הָמָן לְהַשְׁמִיד, wayᵉḇaqqēš hāmān lᵉhašmîḏ, "and Haman sought to destroy" (3:6); כְּתָב, kᵉṯāḇ, "writing"; דָּת, dāṯ, "law, decree".
+4. **Includes and excludes.** Includes: the three verbs repeated at each stage: plan, decree, plea, counter-decree (Esth 3:6, 13; 7:4; 8:11). Excludes: the decree against Vashti (1:19), which is of another kind.
+5. **Belongs to.** None.
+6. **Contains.** None.
+7. **Books.** Esther.
+8. **Merged records.** Esth.P3.concept.3 (g06.79).
+9. **Open disagreements.** None.
+
+### U0495. Relief and deliverance for the Jews
+
+1. **Name.** "Relief and deliverance will arise for the Jews from another place" (rewaḥ wᵉhaṣṣālâ ... mimmāqôm ʾaḥēr, Esth 4:14).
+2. **Description.** The deliverance of the Jews, of which Mordecai is sure before the danger is met, is sought by Esther's plea and carried out when the Jews stand for their lives, and the book narrates it without naming its source (Esth 4:14; 7:3-4; 8:11; 9:16).
+3. **Original terms.** רֶוַח וְהַצָּלָה יַעֲמוֹד לַיְּהוּדִים מִמָּקוֹם אַחֵר, rewaḥ wᵉhaṣṣālâ yaʿămôḏ layyᵉhûḏîm mimmāqôm ʾaḥēr, "relief and deliverance will arise for the Jews from another place" (4:14); וְעָמֹד עַל־נַפְשָׁם, wᵉʿāmōḏ ʿal-nap̄šām, "and to stand for their lives" (9:16; compare 8:11).
+4. **Includes and excludes.** Includes: Mordecai's assurance (Esth 4:14), the plea (7:3-4; 8:3-6), and the standing for their lives (8:11; 9:16). Excludes: any naming of its source: the text leaves it unnamed.
+5. **Belongs to.** None.
+6. **Contains.** None.
+7. **Books.** Esther.
+8. **Merged records.** Esth.P3.concept.4 (g06.80).
+9. **Open disagreements.**
+   - Whether "from another place" speaks of God is handed on (H-Esth-01); Gen 45:7 is an observation only (H-Esth-02).
+
+### U0496. Rest from enemies
+
+1. **Name.** "They rested from their enemies" (wᵉnôaḥ mēʾōyᵉḇêhem).
+2. **Description.** After the fighting the Jews rested from their enemies on the fourteenth and fifteenth of Adar, and the days of that rest are kept as feasts (Esth 9:16-18, 22).
+3. **Original terms.** וְנוֹחַ מֵאֹיְבֵיהֶם, wᵉnôaḥ mēʾōyᵉḇêhem, "and resting from their enemies" (9:16); כַּיָּמִים אֲשֶׁר־נָחוּ בָהֶם הַיְּהוּדִים מֵאוֹיְבֵיהֶם, kayyāmîm ʾăšer-nāḥû ḇāhem hayyᵉhûḏîm mēʾôyᵉḇêhem, "as the days on which the Jews rested from their enemies" (9:22).
+4. **Includes and excludes.** Includes: the rest that gives the days their date and reason (Esth 9:16-18, 22). Excludes: any naming of a giver of the rest: the text names none.
+5. **Belongs to.** None.
+6. **Contains.** None.
+7. **Books.** Esther.
+8. **Merged records.** Esth.P3.concept.6 (g06.81).
+9. **Open disagreements.**
+   - Kept open by g06: whether this belongs with the rest given by YHWH (g06.18, unit U0131). For: the same expression, rest from enemies (1 Chr 22:9 wahănîḥôtî lô mikkol-ʾôyᵉḇāyw), of the same state of the people after danger; Deut 25:19 joins rest from enemies to the blotting out of Amalek, and Esther sets Haman the Agagite against Mordecai (g06.84, unit U0499). Against: Esther names no giver, which is the defining mark of g06.18; the Esther analyst removed the link to Deut 25:19 and records it as an observation only. g06 kept them apart.
+
+### U0497. The days of Purim remembered in every generation
+
+1. **Name.** "These days are remembered and kept in every generation" (nizkārîm wᵉnaʿăśîm bᵉḵol-dôr wāḏôr).
+2. **Description.** The days established by Mordecai's letter, taken on by the Jews, named after the lot, confirmed by the second letter and Esther's command, are kept every year in every generation (Esth 9:20-32).
+3. **Original terms.** פּוּרִים עַל־שֵׁם הַפּוּר, pûrîm ʿal-šēm happûr, "Purim, after the name of the lot" (9:26); וְהַיָּמִים הָאֵלֶּה נִזְכָּרִים וְנַעֲשִׂים בְּכָל־דּוֹר וָדוֹר, "and these days are remembered and kept in every generation" (9:28); קִיֵּם, qiyyēm, "establish, confirm" (9:21, 27, 29, 31, 32).
+4. **Includes and excludes.** Includes: the establishing of the days with which the book ends its account (Esth 9:20-32). Excludes: the fasts of 9:31, whose relation to Purim is a comparison.
+5. **Belongs to.** None.
+6. **Contains.** None.
+7. **Books.** Esther.
+8. **Merged records.** Esth.P3.concept.7 (g06.82).
+9. **Open disagreements.** None.
+
+### U0498. The writing that cannot be revoked
+
+1. **Name.** "Written in the laws of Persia and Media, so that it does not pass away" (wᵉlōʾ yaʿăḇôr).
+2. **Description.** The law of Persia and Media is written so that it does not pass away and a sealed writing in the king's name cannot be revoked, so that Haman's decree requires a second writing, and at the close the same permanence belongs to the keeping of Purim (Esth 1:19; 8:8; 9:27-28).
+3. **Original terms.** וְיִכָּתֵב בְּדָתֵי פָרַס־וּמָדַי וְלֹא יַעֲבוֹר, wᵉyikkāṯēḇ bᵉḏāṯê p̄āras-ûmāḏay wᵉlōʾ yaʿăḇôr, "and let it be written in the laws of Persia and Media, and it will not pass away" (1:19); כִּי־כְתָב אֲשֶׁר־נִכְתָּב בְּשֵׁם־הַמֶּלֶךְ ... אֵין לְהָשִׁיב, kî-ḵᵉṯāḇ ʾăšer-niḵtāḇ bᵉšēm-hammeleḵ ... ʾên lᵉhāšîḇ, "for a writing written in the king's name ... cannot be revoked" (8:8); וְלֹא יַעֲבוֹר לִהְיוֹת עֹשִׂים, wᵉlōʾ yaʿăḇôr lihyôṯ ʿōśîm, "and it will not pass away that they keep" (9:27).
+4. **Includes and excludes.** Includes: the irrevocable writing that makes the decree impossible to undo (Esth 8:8) and the remembrance of Purim taken up in the same words (9:27-28). Excludes: the common writing of letters.
+5. **Belongs to.** None.
+6. **Contains.** None.
+7. **Books.** Esther.
+8. **Merged records.** Esth.P3.concept.8 (g06.83).
+9. **Open disagreements.**
+   - The links from Dan 6:9 are handed on (H-Esth-03).
+
+### U0499. Mordecai of Kish and Haman the Agagite
+
+1. **Name.** "A son of Kish, a Benjaminite" (ben-qîš ʾîš yᵉmînî) and "Haman the Agagite" (hāʾăḡāḡî) (Esth 2:5; 3:1).
+2. **Description.** The book sets against each other the man of the line of Kish and the bearer of the name of Agag, opening with the words of Samuel's sentence on Saul (the royal rank given to "her companion who is better than she") and closing with the Jews' refusal of plunder (Esth 1:19; 2:5; 3:1; 9:10, 15-16).
+3. **Original terms.** בֶּן־קִישׁ אִישׁ יְמִינִי, ben-qîš ʾîš yᵉmînî, "son of Kish, a Benjaminite" (2:5); הָאֲגָגִי, hāʾăḡāḡî, "the Agagite" (3:1); צֹרֵר הַיְּהוּדִים, ṣōrēr hayyᵉhûḏîm, "the enemy of the Jews" (3:10; 8:1; 9:10, 24); לִרְעוּתָהּ הַטּוֹבָה מִמֶּנָּה, lirʿûṯāh haṭṭôḇâ mimmennâ, "to her companion who is better than she" (1:19); וּבַבִּזָּה לֹא שָׁלְחוּ אֶת־יָדָם, ûḇabbizzâ lōʾ šālᵉḥû ʾet-yāḏām, "but on the plunder they did not lay their hand" (9:10, 15, 16).
+4. **Includes and excludes.** Includes: the two genealogies named at the entry of each man (Esth 2:5; 3:1), taken from 1 Sam 9:1 and 15:8; the opening words taken from 1 Sam 15:28 (Esth 1:19); the refusal of plunder (9:10, 15, 16), whose relation to 1 Sam 15 is an observation only. Excludes: the name Amalek, which Esther does not use; the reading that Haman is an Amalekite by descent, which is an outside reading (Josephus).
+5. **Belongs to.** None.
+6. **Contains.** None.
+7. **Books.** Esther.
+8. **Merged records.** Esth.P3.concept.9 (g06.84).
+9. **Open disagreements.**
+   - g06 notes that the entry lies close to the persons of the book (referents); g06 kept it as a concept because the book takes up the idea of 1 Samuel 15 (the kingdom given to a better neighbour; the plunder) in its own wording.
+
