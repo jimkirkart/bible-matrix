@@ -180,3 +180,9 @@ Read after step 1: Pass 1 speakers and audit findings; the authorship record and
 synopses.jsonl holds 234 new versions: 213 passages, 20 sections (1Chr.S1-S20, as the matrix holds them) and the book. Each is written in plain sentences, subject first, and says what the unit discloses of God and of man. The genealogical passages are given short synopses; I did not add meaning to bare lists. Where a list carries a comment of the author (2:3, 2:7, 4:9-10, 5:1-2, 5:20-22, 5:25-26, 5:41, 6:16-17, 6:34, 7:21-23, 9:1, 9:20), the synopsis states it. Where the text is ambiguous (15:22 מַשָּׂא; 20:3 וַיָּשַׂר; 28:12 בָרוּחַ), the synopsis does not settle it.
 
 While checking the spans of links.jsonl against the passage ranges, I found that five records from step 4 named the wrong 1 Chronicles passage for their near span (23.28a>L1, L2; 5.30a>L0; 29.9a>L0; 22.9a>N1), and that 14.8a>L1 and the added 14:17 link named 1Chr.14.13a where 14:12 is in 1Chr.14.8a and 14:17 is its own passage 1Chr.14.17a. I corrected links.jsonl (the added link is now 1Chr.14.17a>N1). The earlier version is in the history of the branch.
+
+## Step 7. Corrections and matters handed on
+
+corrections.jsonl holds 12 records. Two correct claims of the matrix (11.1a, the subject of the anointing; 26.17a, the numbers at the parbar). The others restate, for the record of corrections, the field changes made in links.jsonl. I checked the Pass 1 audit finding on 8.29a; the matrix had already corrected the divergence note, so I add nothing.
+
+handed-on.jsonl holds 14 matters. The most important are the direction of relations with the Psalms and with Ezra, Nehemiah and Haggai; the condition of 28:7 beside the promise of 17; שָׂטָן in 21:1; the father of Zerubbabel and the Greek of 17:14 and 29:23; and the signatures on the reference of facts, which I did not add because my assignment lets me write only in this folder.
