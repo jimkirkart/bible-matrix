@@ -1940,3 +1940,144 @@ The other matters of Galatians are gathered into R02-003 (Gal.P3.H010), R02-006 
 - **Books and records.** Galatians Gal.P3.H019 (link Gal.4.28a>L1; Gen 21:9 Rahlfs παίζοντα, Hebrew מְצַחֵק).
 - **Positions.** Paul reads the episode as persecution; Genesis does not describe it so. The record keeps Paul's reading and does not explain it from later Jewish tradition without a source (Gal.P3.H019).
 - **What would settle it.** A source of the tier of Jewish reception in the library (citation needed).
+
+## Hebrews
+
+The other matters of Hebrews are gathered into R02-012 (Heb.P3.H.001, H.017, H.024), R02-008 (H.011, H.019) and R02-003 (H.018). The signature part of Heb.P3.H.002 is in R02-001.
+
+### R02-243. The upper bound of the date of Hebrews in the reference of facts (AD 68)
+
+- **Books and records.** Hebrews Heb.P3.H.002 (facts/order-of-writing.json, Heb; authorship/Heb.json). Related: R02-001, R02-003.
+- **The matter.** The reference of facts gives Hebrews AD 49-68 (tradition). The analyst used it to direct every link (Old Testament earlier; Revelation, AD 81-96, later).
+- **Positions.** The text gives no datable event: it shows a second generation (2:3), a former persecution without martyrdom (10:32-34; 12:4), and Timothy released (13:23). The earliest external witness in the authorship record, 1 Clement, is itself dated "traditionally c. AD 96", which gives only an upper limit near AD 96. The bound AD 68 is therefore narrower than the evidence in the authorship record; if Hebrews could be as late as the 90s, Revelation would overlap it, and the direction between them would be judged from the texts (Heb.P3.H.002). No record holds the opposite position. The reference itself states the ground of its bounds (read by the council member, not part of the record): the tradition that Paul wrote the book, reckoned "within Paul's ministry with Timothy, from Timothy's joining him (Acts 16:1-3, about AD 49-50 ...) to Paul's death (Jerome, AD 67/68)"; the bound AD 68 therefore stands or falls with the Pauline tradition, which Heb.P3.H.001 does not assume for the speaker label (R02-012).
+- **Support.** Heb 2:3; 10:32-34; 12:4; 13:23; authorship/Heb.json (1 Clement, c. AD 96).
+- **What would settle it.** A review of the upper bound of Hebrews with its sources by the agent entitled to write in `facts/` (under the amended instructions, the analyst who verifies); a signature only by an analyst who has verified it (Heb.P3.H.002). The date of 1 Clement (citation needed: the source of "c. AD 96" is not named in the record).
+
+### R02-244. Heb 1:8 «Ὁ θρόνος σου ὁ θεός» and Ps 45:7-8 (vocative or nominative)
+
+- **Books and records.** Hebrews Heb.P3.H.003 (Heb.1.5b; Ps 45:7 / LXX 44:7; Heb.P3.title.07); Psalms Ps.P3.H09 (word-senses Ps.P3.WS09; titles Ps.P3.T24; readings Ps.P3.RD08).
+- **Positions.**
+  1. Two readings: vocative ("Your throne, O God, is for ever"), addressing the Son as God; or nominative ("God is your throne for ever"). The frame πρὸς δὲ τὸν υἱόν and the parallel κύριε in 1:10, also addressed to the Son, favour the vocative; the grammar allows both (Heb.P3.H.003).
+  2. At the Psalm end the vocative is judged. The tension between a king called God (45:7) and a God who anoints him ("God, your God", 45:8) is the text's own; it is recorded and not resolved; Heb 1:8-9 discloses it of the Son (Ps.P3.H09).
+- **Support.** Ps 45:7 «כִּסְאֲךָ אֱלֹהִים עוֹלָם וָעֶד»; 45:8 «מְשָׁחֲךָ אֱלֹהִים אֱלֹהֶיךָ»; Rahlfs Ps 44:7 «ὁ θρόνος σου ὁ θεός»; Heb 1:8, 10.
+- **What would settle it.** A study of the nominative-for-vocative ὁ θεός in the Greek Psalms and of the parallel address in 1:10, in the concept study of the Son's titles (Heb.P3.H.003); the council's concept study of the king as son of God and God's representative (Ps 2:7; 89:27-28; 110:1; Isa 9:5) (Ps.P3.H09).
+
+### R02-245. The text of Heb 2:9: χωρὶς θεοῦ or χάριτι θεοῦ
+
+- **Books and records.** Hebrews Heb.P3.H.004 (Heb.2.5b). Rule: R02-010.
+- **Positions.** The fixed edition (pass3/prep/plain.md; pass2/prep/edition/Heb.tsv) reads «ὅπως ⸀χωρὶς θεοῦ ὑπὲρ παντὸς γεύσηται θανάτου», with the variant mark at χωρίς; Pass 1 (audit Heb-01) took it as confirmed by the morphology; Pass 2 notes name the other reading χάριτι θεοῦ. The two give different senses ("apart from God"; "by the grace of God"). The analyst quotes only the undisputed words of 2:9, leaves the verse out of the concept "the grace of God", and does not decide (Heb.P3.H.004).
+- **What would settle it.** The project's policy on variants where the fixed edition's reading is disputed (R02-010), and a check of the edition's apparatus at 2:9 (citation needed).
+
+### R02-246. The impossibility of renewing to repentance (Heb 6:4-6)
+
+- **Books and records.** Hebrews Heb.P3.H.005 (Heb.6.4b, 10.26b, 12.14a).
+- **Positions.** The text states the impossibility («ἀδύνατον ... πάλιν ἀνακαινίζειν εἰς μετάνοιαν»), and 10:26-31 and 12:17 say the same in other words. Whether those described had received salvation, or only its gifts, is not stated; 6:9 distinguishes the hearers ("better things ... belonging to salvation"). The warning is recorded as the text gives it, with no doctrine supplied (Heb.P3.H.005).
+- **What would settle it.** The concept study of apostasy and perseverance, reading every warning of the book together.
+
+### R02-247. The θυμιατήριον of Heb 9:4 and its place
+
+- **Books and records.** Hebrews Heb.P3.H.006 (Heb.9.1b; Heb.P3.ref.55; Heb.P3.WS.028). Related: R02-077 (1 Kgs 8:9 and Heb 9:4).
+- **Positions.** Undecided between censer (the only sense in the Greek Old Testament) and the altar of incense, whose place before the veil (Exod 30:6) Hebrews would then assign to the inner tent with ἔχουσα. The Hebrew of 1 Kgs 6:22 says the altar "belonged to the inner sanctuary" (אֲשֶׁר־לַדְּבִיר), which may explain ἔχουσα (Heb.P3.H.006).
+- **Support.** Heb 9:4; Exod 30:1-6; Lev 16:12-13; 1 Kgs 6:22; 2 Chr 26:19; Ezek 8:11.
+- **What would settle it.** The word study, with the Greek usage of Philo and Josephus (citation needed: Philo, Quis rerum divinarum heres 226; Josephus, Antiquities 3.147).
+
+### R02-248. "Daily" (καθ’ ἡμέραν) at Heb 7:27 against the yearly Day of Atonement
+
+- **Books and records.** Hebrews Heb.P3.H.007 (Heb.7.26a, 10.11b).
+- **Positions.** Hebrews says the high priests offer daily first for their own sins and then for the people's; the order is that of Lev 16 (yearly). Sir 45:14 speaks of offerings twice every day, and Lev 6:13 LXX (MT 6:20) of the daily offering of Aaron and his sons; Hebrews may join the daily offerings and the yearly order. Not settled (Heb.P3.H.007).
+- **Support.** Heb 7:27; 10:11; Lev 16:6, 11, 15; Lev 6:13 LXX; Sir 45:14.
+- **What would settle it.** A concept study of the priesthood in Hebrews reading 5:1-3, 7:27, 9:7, 9:25 and 10:11 together.
+
+### R02-249. The subject of Heb 11:11: Abraham or Sarah
+
+- **Books and records.** Hebrews Heb.P3.H.008 (Heb.11.11a; Heb.P3.ref.26). Rule: R02-010.
+- **Positions.** SBLGNT reads «Πίστει καὶ αὐτῇ Σάρρᾳ δύναμιν εἰς καταβολὴν σπέρματος ἔλαβεν». With the dative, Abraham is the subject ("with Sarah herself"), and καταβολὴ σπέρματος is the father's part; with a nominative Sarah, she is the subject. In 11:12 "from one" (ἀφ’ ἑνός, masculine) and "him as good as dead" point to Abraham. The matrix claim leaves both open, and so does the analyst (Heb.P3.H.008).
+- **What would settle it.** The council, with the grammar of καταβολὴ σπέρματος and the text-critical evidence (citation needed).
+
+### R02-250. Which departure Heb 11:27 means
+
+- **Books and records.** Hebrews Heb.P3.H.009 (Heb.11.27a; Heb.P3.ref.37).
+- **Positions.** Either Moses' flight to Midian (Exod 2:15), where Exodus says he feared (2:14), or the exodus (Exod 12-14). Hebrews says he did not fear the king's wrath and places the event before the Passover (11:28) (Heb.P3.H.009).
+- **Support.** Heb 11:27-28; Exod 2:14-15; 10:28-29; 12:31-41.
+- **What would settle it.** The concept study of faith in Hebrews 11 with the Exodus narrative.
+
+### R02-251. The referent of αὐτήν in Heb 12:17: the repentance or the blessing
+
+- **Books and records.** Hebrews Heb.P3.H.010 (Heb.12.14a).
+- **Positions.** Esau sought "it" with tears: the repentance (μετανοίας, the nearer noun) or the blessing (τὴν εὐλογίαν). Gen 27:34, 38 has him seek the blessing with weeping (Heb.P3.H.010).
+- **What would settle it.** The council, on the grammar and on Genesis.
+
+### R02-252. «διὰ πνεύματος αἰωνίου» (Heb 9:14): the Holy Spirit or Christ's own spirit
+
+- **Books and records.** Hebrews Heb.P3.H.012 (Heb.9.11b; Heb.P3.ref.12; Heb.P3.CORR.009).
+- **Positions.** Undecided. Hebrews names the Holy Spirit with ἅγιον elsewhere (2:4; 3:7; 9:8; 10:15, 29); here it uses αἰώνιος, which it also uses of redemption (9:12), inheritance (9:15) and covenant (13:20) (Heb.P3.H.012).
+- **What would settle it.** The concept study of the Spirit in Hebrews.
+
+### R02-253. The source and text form of Heb 1:6: Deut 32:43 (Greek), the Odes, or Ps 97:7
+
+- **Books and records.** Hebrews Heb.P3.H.013 (Heb.1.5b>L3); Psalms Ps.P3.H27 (synopses Ps.97.7a; hebrews/pass3; deuteronomy/pass3/handed-on.jsonl, which, as read, hands on no record on 32:43). Rule: R02-009.
+- **Positions.**
+  1. Hebrews' wording agrees with Odes 2:43 (with the article) and with the two clauses of Rahlfs' Deut 32:43 combined; the Masoretic text has no counterpart; Ps 96:7 LXX is related. The cited form is Greek; whether Hebrews cites Deuteronomy or the Odes form of the Song is not decided (Heb.P3.H.013).
+  2. The wording «καὶ προσκυνησάτωσαν αὐτῷ πάντες ἄγγελοι θεοῦ» stands in the longer Greek of Deut 32:43; Ps 96:7 LXX «προσκυνήσατε αὐτῷ πάντες οἱ ἄγγελοι αὐτοῦ» is less close but shares the thought (Ps.P3.H27).
+- **Support.** Rahlfs Deut 32:43; Odes 2:43; Rahlfs Ps 96:7; Ps 97:7 «הִשְׁתַּחֲווּ־לוֹ כָּל־אֱלֹהִים»; 4QDeut(q) (citation needed).
+- **What would settle it.** The link families, with the Qumran evidence for Deut 32:43 (Heb.P3.H.013); the Hebrews analyst's evaluation, now given in Heb.P3.H.013 (Ps.P3.H27).
+
+### R02-254. "The reproach of the Christ" (Heb 11:26)
+
+- **Books and records.** Hebrews Heb.P3.H.014 (Heb.11.23a; Heb.11.23a>L4; Heb.P3.WS.037).
+- **Positions.** Undecided between the reproach of Jesus the Christ, which Moses is said to have borne in advance, and the reproach of God's anointed people, as in Ps 88:51-52 LXX ("the reproach of your servants ... of your anointed"). 13:13 takes up the expression of Jesus (Heb.P3.H.014).
+- **What would settle it.** The concept study of reproach and of the Christ in Hebrews.
+
+### R02-255. The form and source of Heb 13:5, "I will never leave you nor forsake you"
+
+- **Books and records.** Hebrews Heb.P3.H.015 (Heb.13.5a>L0, L1); Joshua Josh.P3.handed.13. Rule: R02-009.
+- **Positions.**
+  1. The form is in no Rahlfs passage; it combines the two verbs of Deut 31:6 (ἀνῇ, ἐγκαταλίπῃ) in the first person, as in Gen 28:15 and the Hebrew of Josh 1:5. Philo, Conf. 166, is reported to have the same form (Heb.P3.H.015).
+  2. The promise is given to Joshua in Josh 1:5 («לֹא אַרְפְּךָ וְלֹא אֶעֶזְבֶךָּ») and Deut 31:8, and to the people in Deut 31:6. Hebrews applies it in the second person singular, which fits Josh 1:5 and Deut 31:8 better than 31:6; the Greek matches none of the Rahlfs texts word for word (Josh.P3.handed.13).
+- **Support.** Deut 31:6, 8; Josh 1:5; Gen 28:15; 1 Chr 28:20 (WLC, Rahlfs, SBLGNT).
+- **What would settle it.** The Greek text of Philo, De confusione linguarum 166 (citation needed: not in the library) (Heb.P3.H.015); the Hebrews analyst and the link family (Josh.P3.handed.13).
+
+### R02-256. Ps 40:7: σῶμα (Hebrews) against ὠτία (Rahlfs) and "ears" (Hebrew)
+
+- **Books and records.** Hebrews Heb.P3.H.016 (Heb.10.1b>L0; Heb.P3.reading.20); Psalms Ps.P3.H13 (word-senses Ps.P3.WS11; readings Ps.P3.RD06). Rule: R02-009.
+- **Positions.**
+  1. Hebrews cites σῶμα and builds 10:10 on it. Rahlfs prints ὠτία, against the great uncials, which Swete prints. Whether Hebrews follows a Greek text that already read σῶμα, or itself gives the reading, is not settled by Hebrews (Heb.P3.H.016).
+  2. The Hebrew sense is the opened, obedient ear («אָזְנַיִם כָּרִיתָ לִּי»); Rahlfs «ὠτία δὲ κατηρτίσω μοι»; Hebrews reads σῶμα, as do the major uncials. The difference is recorded (Ps.P3.H13).
+- **What would settle it.** The apparatus of the Göttingen Psalms at Ps 39:7 LXX (citation needed: not in the library) (both records); the link families.
+
+### R02-257. The referent of τὸν κύριον in Heb 12:14
+
+- **Books and records.** Hebrews Heb.P3.H.020 (Heb.12.14a; Heb.P3.ref.01).
+- **Positions.** "Without which no one will see the Lord": God (the citations of 12:5-6) or Jesus (2:3; 7:14; 13:20). The text does not decide (Heb.P3.H.020).
+- **What would settle it.** The concept study of seeing God.
+
+### R02-258. διαθήκη at Heb 9:16-17: covenant or testament
+
+- **Books and records.** Hebrews Heb.P3.H.021 (Heb.9.15b; Heb.P3.WS.025).
+- **Positions.** Undecided; the argument of 9:15-22 turns on the death that puts the διαθήκη in force (Heb.P3.H.021).
+- **What would settle it.** The word study of διαθήκη in Greek legal usage and the Greek Old Testament.
+
+### R02-259. "The first tent" (Heb 9:8) and "the greater and more perfect tent" (9:11)
+
+- **Books and records.** Hebrews Heb.P3.H.022 (Heb.9.1b, 9.11b; Heb.P3.ref.50, ref.51).
+- **Positions.** At 9:8 "the first tent" may be the outer room or the whole earthly sanctuary; at 9:11 "through the greater tent" may name the place Christ passed through or the means. The text settles neither (Heb.P3.H.022).
+- **Support.** Heb 8:2; 9:2-8, 11, 24; 10:20.
+- **What would settle it.** The concept study of the heavenly sanctuary.
+
+### R02-260. The leaders of Heb 13:7, 17, 24
+
+- **Books and records.** Hebrews Heb.P3.H.023 (Heb.13.7a, 13.17a, 13.22a; Heb.P3.ref.48, ref.49).
+- **Positions.** Probably two groups: former leaders whose course is ended (13:7 ἐλάλησαν, ἔκβασιν) and present leaders (13:17, 24); the text does not say so in one sentence (Heb.P3.H.023).
+- **What would settle it.** The referent study of the leaders.
+
+### R02-261. ὑπόστασις at Heb 3:14 and 11:1
+
+- **Books and records.** Hebrews Heb.P3.H.025 (Heb.P3.WS.003; Heb.11.1a>L0, removed).
+- **Positions.** Undecided among confidence, substance (reality given in advance), and assurance or title; at 1:3 the sense "being" is judged (Heb.P3.H.025).
+- **What would settle it.** The word study of ὑπόστασις with the Greek Old Testament and papyri (citation needed).
+
+### R02-262. Senses in Hebrews that the matrix claims had resolved, kept open
+
+- **Books and records.** Hebrews Heb.P3.H.026 (Heb.P3.WS.004 (1:6), WS.006 (1:7), WS.020 (5:7), WS.027 (6:2), WS.032 (12:28), WS.033 (4:13), WS.035 (2:7, 9), WS.036 (12:1)).
+- **Positions.** Each is kept open in the word-sense records with its reason; the matrix claims had stated them as resolved (Heb.P3.H.026).
+- **What would settle it.** The word studies of each.
