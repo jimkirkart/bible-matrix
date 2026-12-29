@@ -342,3 +342,162 @@ The register of the matters handed on to the concept council by the analysts of 
   2. Undecided. Reading Judah has the better support from later Scripture (Jer 49:12; Lam 4:21-22; compare Isa 51:17-23) and from the figurative drinking of the nations in the same verse; reading Edom keeps the addressee of 1:2-15 and has the Targum (Obad.P3.H02).
 - **Support.** Jer 49:12 «הִנֵּה אֲשֶׁר־אֵין מִשְׁפָּטָם לִשְׁתּוֹת הַכּוֹס שָׁתוֹ יִשְׁתּוּ»; Jer 25:29 «כִּי הִנֵּה בָעִיר אֲשֶׁר נִקְרָא־שְׁמִי עָלֶיהָ אָנֹכִי מֵחֵל לְהָרַע».
 - **What would settle it.** The Obadiah analyst's reading and the council's judgement; the concept study of the cup (Obad.P3.H02).
+
+## Ezekiel
+
+### R02-034. "The thirtieth year" (Ezekiel 1:1)
+
+- **Books and records.** Ezekiel Ezek.ho.2 (notes on 1:1; structure Ezek.str.6).
+- **The matter.** The book's other dates count from Jehoiachin's exile, and 1:2 equates the thirtieth year with the fifth of that exile. The text does not say what the thirty years count from.
+- **Positions.** Undecided: the prophet's age, or another era; no claim is made (Ezek.ho.2).
+- **Support.** Ezek 1:1 «בִּשְׁלֹשִׁים שָׁנָה»; 1:2 «הִיא הַשָּׁנָה הַחֲמִישִׁית לְגָלוּת הַמֶּלֶךְ יוֹיָכִין».
+- **What would settle it.** Evidence of an era counted from 623/622 BC, or a decision that the number is the priest's age (citation needed: a study of the date).
+
+### R02-035. Ezekiel 5:7 against 11:12: did Jerusalem act by the judgements of the nations?
+
+- **Books and records.** Ezekiel Ezek.ho.3 (links Ezek.11.5b>L1).
+- **The matter.** The two verses say the opposite in the same words, with and without «לֹא».
+- **Positions.** Both are recorded and not harmonised. A possible reading, which the text does not state: 5:7 says Israel did not even keep the standard of the nations, and 11:12 that it took the nations' ways instead of YHWH's (Ezek.ho.3).
+- **Support.** 5:7 «וּכְמִשְׁפְּטֵי הַגּוֹיִם אֲשֶׁר סְבִיבוֹתֵיכֶם לֹא עֲשִׂיתֶם»; 11:12 «וּכְמִשְׁפְּטֵי הַגּוֹיִם אֲשֶׁר סְבִיבוֹתֵיכֶם עֲשִׂיתֶם». Some Hebrew manuscripts and the Syriac lack «לֹא» at 5:7 (citation needed).
+- **What would settle it.** An apparatus of 5:7 (citation needed), and the council's reading.
+
+### R02-036. The identity of «דנאל» (Ezekiel 14:14, 20; 28:3)
+
+- **Books and records.** Ezekiel Ezek.ho.4 (referents Ezek.ref.5; word-senses Ezek.ws.5); Daniel H-Dan-17.
+- **The matter.** Ezekiel names Daniel with Noah and Job, in the spelling without yod, and calls the king of Tyre "wiser than Daniel".
+- **Positions.**
+  1. Undecided. He is named with figures of the ancient world; Jub 4:20 knows an antediluvian Danel (English only in the library); the book of Daniel spells its hero «דָּנִיֵּאל», a younger contemporary of Ezekiel. The sense of 14:14 does not depend on the identity (Ezek.ho.4).
+  2. Not decided. Ezek 28:3, "no hidden thing is hidden from you", fits Daniel's book, but the words differ from Dan 4:6 (H-Dan-17).
+- **Support.** Ezek 14:14, 20; 28:3; Dan 1:6; Jub 4:20; the Ugaritic Aqhat text (citation needed).
+- **What would settle it.** An edition of the Ugaritic text in the library (citation needed), the authorship record's handling of the spelling, and the council's judgement.
+
+### R02-037. "Statutes that were not good" (Ezekiel 20:25-26)
+
+- **Books and records.** Ezekiel Ezek.ho.5 (synopses Ezek.20.25a; links Ezek.20.25a>L0).
+- **The matter.** YHWH says he gave Israel statutes that were not good and judgements by which they could not live, and defiled them in their gifts when they made every firstborn pass through.
+- **Positions.** Read as judicial: YHWH gave over a people who rejected his life-giving statutes (20:11, 13, 21) to statutes by which they could not live. This is a reading; the text does not say whether these statutes are the nations' customs, a misreading of Exod 13:12 / 22:28, or something else (Ezek.ho.5).
+- **Support.** 20:11 «אֲשֶׁר יַעֲשֶׂה אוֹתָם הָאָדָם וָחַי בָּהֶם» against 20:25 «וּמִשְׁפָּטִים לֹא יִחְיוּ בָּהֶם»; 20:26 «בְּהַעֲבִיר כָּל־פֶּטֶר רָחַם»; Exod 13:12 «וְהַעֲבַרְתָּ כָל־פֶּטֶר־רֶחֶם לַיהוָה».
+- **What would settle it.** The council's study of the concept of judicial hardening (Ps 81:13; Rom 1:24-28).
+
+### R02-038. The righteous and the wicked cut off (Ezekiel 21:8-9), beside chapters 9 and 18
+
+- **Books and records.** Ezekiel Ezek.ho.6 (synopses Ezek.21.6a; concept "each one's own way").
+- **The matter.** 21:8-9 says YHWH will cut off from the land the righteous and the wicked; chapter 9 marks those who grieve and spares them; chapter 18 judges each by his own way.
+- **Positions.** The three are recorded without harmonising: 21:8-9 speaks of the sword on the land as a whole, chapter 18 of who lives and who dies before YHWH, chapter 9 of those marked. Rahlfs 21:8 reads «ἄδικον καὶ ἄνομον», which removes the tension (Ezek.ho.6).
+- **Support.** 21:8 «וְהִכְרַתִּי מִמֵּךְ צַדִּיק וְרָשָׁע»; 9:4-6; 18:20.
+- **What would settle it.** The council's study of the concept of corporate and individual judgement.
+
+### R02-039. Ezekiel 21:32 «עַד־בֹּא אֲשֶׁר־לוֹ הַמִּשְׁפָּט» and Genesis 49:10 «עַד כִּי־יָבֹא שִׁילֹה»
+
+- **Books and records.** Ezekiel Ezek.ho.7 (readings, Gen 49:10 with 21:32); Genesis Gen.P3.H.005.
+- **The matter.** Whether Ezek 21:32 takes up Gen 49:10, and so whether it bears on the sense of «שִׁילֹה».
+- **Positions.**
+  1. 21:32 takes up Gen 49:10, reading שילה as «שֶׁלּוֹ» ("whose it is"), with «לוֹ ... וּנְתַתִּיו». The link is probable, not clear, because the sense of «שִׁילֹה» is itself disputed (Ezek.ho.7).
+  2. Undecided among a name or title, "he to whom it belongs", the place Shiloh, and "tribute to him"; the Greek and Ezek 21:32 support "he to whom it belongs"; every reading but the place gives a person who receives the obedience of the peoples (Gen.P3.H.005).
+- **Support.** Gen 49:10 (WLC «שִׁילוֹ»); Ezek 21:32; Rahlfs Gen 49:10 «ἕως ἂν ἔλθῃ τὰ ἀποκείμενα αὐτῷ».
+- **What would settle it.** The word study of שילה; the council's decision whether Ezek 21:32 is a link (it would be queued on Ezekiel) and how far the reading may be carried into the concept of the coming king (Gen.P3.H.005).
+
+### R02-040. Ezekiel 28:12-19: who is addressed, the readings of 28:14 and 28:16, and the stones of 28:13
+
+- **Books and records.** Ezekiel Ezek.ho.8 (titles Ezek.tit.12; word-senses Ezek.ws.4; links Ezek.L.new.21; readings). Related, a different text: Isaiah Isa.P3.H08 (the later reading of הֵילֵל in Isa 14:12 as Satan).
+- **The matter.** In the Masoretic Text the king of Tyre is the cherub («אַתְּ־כְּרוּב»); in Rahlfs he is set with the cherub, and in 28:16 the cherub drives him out. The Greek of 28:13 lists twelve stones, as on the breastpiece (Exod 28:17-20); the Masoretic Text lists nine.
+- **Positions.** The text and the readings are recorded and none adopted. The reading that the passage describes Satan is an outside reading (later writers and apologetics); Heiser reads it of a divine being in the council (citation needed: not in the library) (Ezek.ho.8).
+- **Support.** 28:14 «אַתְּ־כְּרוּב מִמְשַׁח הַסּוֹכֵךְ»; 28:16 «וָאַבֶּדְךָ כְּרוּב הַסֹּכֵךְ»; Rahlfs 28:13-16 «μετὰ τοῦ χερουβ», «ἤγαγέν σε τὸ χερουβ».
+- **What would settle it.** The council's study of the concept of the fall in pride, with the Christian writers to AD 300 on 28:12-19 (citation needed).
+
+### R02-041. Tyre never rebuilt (Ezekiel 26:14) and no wages from Tyre (29:18)
+
+- **Books and records.** Ezekiel Ezek.ho.9 (synopses Ezek.26.7a, Ezek.29.17a).
+- **The matter.** 26:12-14 foretells the plunder of Tyre and that it will not be rebuilt; 29:17-20, the latest date in the book, records that Nebuchadrezzar's army received no wages from Tyre.
+- **Positions.** Recorded, not harmonised: the prophet records that the siege did not yield what 26:12 foretold, and the text itself joins the two oracles. The many nations of 26:3, like waves of the sea, are the agent of the final ruin beyond Nebuchadrezzar (26:7-11) (Ezek.ho.9).
+- **Support.** 26:3-5, 12, 14; 29:18 «וְשָׂכָר לֹא־הָיָה לוֹ וּלְחֵילוֹ מִצֹּר».
+- **What would settle it.** The council's study of the concept of prophecy and its fulfilment; the history of Tyre (citation needed).
+
+### R02-042. «רֹאשׁ» in Ezekiel 38:2-3; 39:1: chief, or the people Rosh
+
+- **Books and records.** Ezekiel Ezek.ho.10 (word-senses Ezek.ws.6; corrections Ezek.corr.2).
+- **Positions.** Read "chief", because the text names Meshech and Tubal elsewhere (27:13; 32:26) and never Rosh, and the Hebrew uses «רֹאשׁ» for a chief; Rahlfs reads a name (Ezek.ho.10). The question stays open.
+- **Support.** 38:2 «נְשִׂיא רֹאשׁ מֶשֶׁךְ וְתֻבָל»; Rahlfs «ἄρχοντα Ρως».
+- **What would settle it.** A study of the Masoretic accentuation of 38:2 (citation needed).
+
+### R02-043. The prophets of Ezekiel 38:17
+
+- **Books and records.** Ezekiel Ezek.ho.11 (synopses Ezek.38.17a). Related: Numbers Num.P3.H.016 (Rahlfs Num 24:7, "Gog" for "Agag"); Joel H-Joel-06 (the northerner of Joel 2:20).
+- **The matter.** YHWH asks whether Gog is the one of whom he spoke by his servants the prophets of Israel, who prophesied in those days for years. No earlier prophet names Gog.
+- **Positions.** Undecided. Possible texts are the foe from the north (Jer 4-6), Joel 2:20 «הַצְּפוֹנִי», Isa 66, and Num 24:7 in Rahlfs («Γωγ»); no link is made (Ezek.ho.11).
+- **Support.** 38:17 «בְּיַד עֲבָדַי נְבִיאֵי יִשְׂרָאֵל הַנִּבְּאִים בַּיָּמִים הָהֵם שָׁנִים».
+- **What would settle it.** The link family analysts' study of the foe from the north.
+
+### R02-044. «פִּגְרֵי מַלְכֵיהֶם» (Ezekiel 43:7, 9): corpses or memorial stones
+
+- **Books and records.** Ezekiel Ezek.ho.12 (synopses Ezek.43.6a).
+- **Positions.** Undecided. «פֶּגֶר» is a corpse in Ezekiel (6:5) and Lev 26:30; a sense of memorial offering or stela has been proposed (citation needed). The text joins the word to «בָּמוֹתָם» (43:7), which some read «בְּמוֹתָם», "in their death" (Ezek.ho.12).
+- **Support.** 43:7 «וּבְפִגְרֵי מַלְכֵיהֶם בָּמוֹתָם»; 43:9; Lev 26:30.
+- **What would settle it.** A lexicon (citation needed), and the word study.
+
+### R02-045. The house of Ezekiel 40-48: a plan to be built, or a vision of YHWH's dwelling
+
+- **Books and records.** Ezekiel Ezek.ho.13 (synopses Ezek.S5, Ezek.43.10a; structure Ezek.str.13).
+- **The matter.** The text calls it a vision («בְּמַרְאוֹת אֱלֹהִים», 40:2); it commands that the plan be shown so that Israel be ashamed and keep its statutes (43:10-11); it gives no command to build the house.
+- **Positions.** Both features are recorded. Its relation to the second temple, to Rev 21-22 and to John 2:21 is left to the council (Ezek.ho.13).
+- **Support.** 40:2; 43:10-11 «וְיִשְׁמְרוּ אֶת־כָּל־צוּרָתוֹ ... וְעָשׂוּ אוֹתָם»; Rev 21:22.
+- **What would settle it.** The council's study of the concept of YHWH's dwelling.
+
+### R02-046. The prince of Ezekiel 44-46 and David of 34:23-24 and 37:24-25
+
+- **Books and records.** Ezekiel Ezek.ho.14 (word-senses Ezek.ws.15; titles Ezek.tit.6, Ezek.tit.8).
+- **Positions.** Undecided. The prince of 44-46 offers a sin offering for himself (45:22), has sons (46:16) and is warned against oppression (45:8-9; 46:18); the text does not name him David. David is called «נָשִׂיא» and «מֶלֶךְ» in 37:24-25 (Ezek.ho.14).
+- **Support.** 34:24; 37:24-25; 44:3; 45:22; 46:16-18.
+- **What would settle it.** The council's study of the concept of the Davidic ruler.
+
+### R02-047. The differences between Ezekiel 40-48 and the Torah
+
+- **Books and records.** Ezekiel Ezek.ho.15 (links Ezek.46.4a>L*, Ezek.46.13a>L0, L1, Ezek.44.22a>*; synopses Ezek.S5.2).
+- **The matter.** The new-moon offering differs from Num 28:11; the daily offering is one lamb in the morning only, against two in Exod 29:38 and Num 28:3-4; priests may marry only virgins or a priest's widow (44:22), a rule Lev 21:7, 14 gives only for the high priest; the altar has steps (43:17), against Exod 20:26; there is no high priest, no ark and no Day of Atonement, and the sanctuary is purified in the first and seventh months (45:18-20).
+- **Positions.** Recorded, not harmonised (Ezek.ho.15).
+- **Support.** 43:17 «וּמַעֲלֹתֵהוּ פְּנוֹת קָדִים»; Exod 20:26 «וְלֹא־תַעֲלֶה בְמַעֲלֹת עַל־מִזְבְּחִי»; 46:6; Num 28:11; 46:13; Num 28:4; 44:22; Lev 21:14.
+- **What would settle it.** The council's study of the law of the house; the rabbinic discussion (b. Shabbat 13b, citation needed) is a later reading.
+
+### R02-048. The land without Transjordan (Ezekiel 47:15-20) and the new order of the tribes (48)
+
+- **Books and records.** Ezekiel Ezek.ho.16 (links Ezek.47.15a>L0).
+- **The matter.** The eastern border is the Jordan, so Reuben, Gad and half Manasseh receive land west of it; the tribes lie in equal strips; Judah is north of the holy portion and Benjamin south; the sons of the handmaids lie at the extremes. The text gives no reasons.
+- **Positions.** Recorded (Ezek.ho.16).
+- **Support.** 47:18 «וְאֵת הַיַּרְדֵּן ... מִגְּבוּל עַל־הַיָּם הַקַּדְמוֹנִי»; 47:14 «אִישׁ כְּאָחִיו»; 48:1-29.
+- **What would settle it.** The council.
+
+### R02-049. Ezekiel 43:5 and 44:4 word for word with 1 Kings 8:10-11, and the other relations with Kings
+
+- **Books and records.** Ezekiel Ezek.ho.17 (links Ezek.10.1a>L1, Ezek.44.4a>L2, Ezek.43.1a>L6, Ezek.41.1a>L0-L1, Ezek.14.9a>L0). Related: R02-082 (1 Kgs 22:19-23 and Ezek 14:9).
+- **The matter.** The reference of facts places Kings (561-538 BC) after Ezekiel (593-571 BC), so no link to Kings stands on Ezekiel; yet Ezek 44:4 agrees word for word with 1 Kgs 8:11.
+- **Positions.** Kings may be quoting a temple source that Ezekiel also knew; the texts do not show the direction. The 1 Kgs 6 dimensions and the enticing spirit of 1 Kgs 22 are observations; the 2 Kgs 25 relations were queued on 2 Kings (Ezek.ho.17).
+- **Support.** Ezek 44:4 «וְהִנֵּה מָלֵא כְבוֹד־יְהוָה אֶת־בֵּית יְהוָה»; 1 Kgs 8:11 «כִּי־מָלֵא כְבוֹד־יְהוָה אֶת־בֵּית יְהוָה»; Ezek 14:9 «פִּתֵּיתִי»; 1 Kgs 22:20-22.
+- **What would settle it.** The link family analysts' judgement on sources shared by an earlier and a later book.
+
+### R02-050. Ezekiel 16:50 «כַּאֲשֶׁר רָאִיתִי» and 39:26 «וְנָשׂוּ אֶת־כְּלִמָּתָם»
+
+- **Books and records.** Ezekiel Ezek.ho.19 (notes on 16:50; 39:26).
+- **Positions.** At 16:50 WLC and Rahlfs read "as I saw" («καθὼς εἶδον»); a reading "as you saw" is reported in some manuscripts (citation needed). At 39:26 «וְנָשׂוּ» is read as "they will bear" (נשא) or "they will forget" (נשה); the analyst reads "bear", with 16:54 and 36:7 (Ezek.ho.19).
+- **Support.** 16:50; 39:26; 16:54 «לְמַעַן תִּשְׂאִי כְלִמָּתֵךְ».
+- **What would settle it.** An apparatus of both verses (citation needed).
+
+### R02-051. "The face of the cherub" (Ezekiel 10:14) where 1:10 has the face of the ox
+
+- **Books and records.** Ezekiel Ezek.ho.20 (links Ezek.10.9a>L1).
+- **Positions.** Recorded, not resolved: 10:15, 20 identify the cherubim with the living creatures; 10:14 names the first face "the face of the cherub", where 1:10 has «פְּנֵי־שׁוֹר»; Rahlfs lacks 10:14 (Ezek.ho.20).
+- **Support.** 10:14; 1:10; 10:22 «וּדְמוּת פְּנֵיהֶם הֵמָּה הַפָּנִים אֲשֶׁר רָאִיתִי עַל־נְהַר־כְּבָר».
+- **What would settle it.** The council.
+
+### R02-052. The opened mouth of Ezekiel 29:21 (571 BC) against 24:27 and 33:22 (585 BC)
+
+- **Books and records.** Ezekiel Ezek.ho.21 (word-senses Ezek.ws.9; structure Ezek.str.4).
+- **Positions.** Recorded. The dumbness ended when the fugitive came (33:22); 29:21 promises «פִּתְחוֹן־פֶּה» again when Israel's horn sprouts. The phrase may mean boldness to speak, vindicated by the fulfilment, rather than an end of dumbness; the text does not say (Ezek.ho.21).
+- **Support.** 24:27; 29:21; 33:22.
+- **What would settle it.** The council.
+
+### R02-053. Whose sword is addressed in Ezekiel 21:33-37
+
+- **Books and records.** Ezekiel Ezek.ho.22 (corrections Ezek.corr.5).
+- **Positions.** Undecided: the sword of Babylon, told to return to its sheath and be judged in its own land, or the sword of Ammon, told it will not prevail (Ezek.ho.22).
+- **Support.** 21:35 «הָשַׁב אֶל־תַּעְרָהּ בִּמְקוֹם אֲשֶׁר־נִבְרֵאת».
+- **What would settle it.** The council.
