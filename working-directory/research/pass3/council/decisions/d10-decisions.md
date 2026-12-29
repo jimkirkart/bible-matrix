@@ -1,0 +1,276 @@
+# Decisions of standing council member d10: one concept or two
+
+[SUMMARY]
+
+## Part one: the cross-unit questions
+
+### Group 1. Hardening, and understanding given (U0058, U0355, U0576, U0724, U0838, U0870)
+
+The six units of this group are taken pair by pair, as the share gives them. The pairs depend on one another, so the decisions are read together: the decision on U0355 and U0838 (question 2) governs the relation of the other units to the hardening of Isaiah 6.
+
+#### Question 1. U0058 (The hardening of the heart) and U0355 (Hardening and its reversal)
+
+**Question.** Whether Pharaoh's hardened heart in Exodus and the hardening of YHWH's people in Isaiah's commission are one concept or two.
+
+**Entries and records.** U0058 merges Exod.P3.CON07 (g01-059). U0355 merges Isa.P3.CON09 (g04.35). g01 judged the pair "same idea"; g04 judged it "related but distinct" (joint/g01-relations.jsonl; joint/g04-relations.jsonl).
+
+**Options and support.**
+- One concept. Both are a heart that YHWH hardens so that it does not heed, and both use the verb כבד: Exod 10:1 «כִּי־אֲנִי הִכְבַּדְתִּי אֶת־לִבּוֹ»; Isa 6:10 «הַשְׁמֵן לֵב־הָעָם הַזֶּה וְאָזְנָיו הַכְבֵּד». Both also speak of man's own hardening beside God's (Exod 8:11 «וְהַכְבֵּד אֶת־לִבּוֹ»; Isa 63:17 «תַּקְשִׁיחַ לִבֵּנוּ מִיִּרְאָתֶךָ»). Later Scripture takes the two up in one argument: Rom 9:17-18 draws from Pharaoh «ὃν δὲ θέλει σκληρύνει», and Rom 11:7-8 says of Israel «οἱ δὲ λοιποὶ ἐπωρώθησαν», with the words of Isa 29:10. 1 Sam 6:6 «כַּאֲשֶׁר כִּבְּדוּ מִצְרַיִם וּפַרְעֹה אֶת־לִבָּם» takes Pharaoh's hardening up as a pattern for others (g01-059).
+- Two concepts. Exodus develops its own idea: Pharaoh's heart made strong, heavy and hard as YHWH said, so that he does not let the people go, so that the signs are multiplied, YHWH is glorified over Pharaoh and Egypt knows that he is YHWH (Exod 4:21; 7:3; 10:1; 14:4 «וְאִכָּבְדָה בְּפַרְעֹה ... וְיָדְעוּ מִצְרַיִם כִּי־אֲנִי יְהוָה»). Isaiah's idea is the dulling of YHWH's own people to his word, laid on the prophet's commission, «פֶּן־יִרְאֶה בְעֵינָיו ... וָשָׁב וְרָפָא לוֹ» (6:10), with its reversal in the day when the deaf hear and the eyes of the blind see (29:18; 35:5), which Exodus lacks (g04.35).
+
+**Decision and reason.** Two concepts. Each book develops its own form with its own subject, purpose and outcome: in Exodus the hardening of a foreign king serves the signs and YHWH's glory over him, and it ends at the sea; in Isaiah the hardening of YHWH's own people is the judgement of the prophet's word, set with a turning that it prevents and with a promised opening of eyes and ears. The shared verb and the shared agent show that both are forms of one broader idea, God's hardening of the heart, and later Scripture discloses that broader idea when it joins them (Rom 9:17-18 with 11:7-8, 25; 1 Sam 6:6 takes up Pharaoh's hardening as a warning). That broader idea joins two concepts; it does not make them one. The specification of meaning keeps a general idea and each particular form that the text develops as concepts of their own.
+
+**Change to the list.** No units are merged. The relation of U0058 and U0355 is recorded as related, both being forms of God's hardening of the heart, with Rom 9:17-18; 11:7-8 and 1 Sam 6:6 as the places that join them. No broader concept is added by this decision; whether one should be admitted is a matter for the concept studies of these units to report.
+
+#### Question 2. U0355 (Hardening and its reversal) and U0838 (Hardening of heart: those who see and do not perceive, who hear and do not understand, as Isaiah foretold)
+
+**Question.** Whether Isaiah's hardening and its reversal, and the hardening that Mark, John and Acts describe in Isaiah's words, are one concept or two.
+
+**Entries and records.** U0355 merges Isa.P3.CON09 (g04.35). U0838 merges John.P3.concept.23, Mark.P3.concept.hardening and Acts.P3.concept.22 (g11.008). g11 judged the pair "same idea"; g04 judged its own entry broader.
+
+**Options and support.**
+- One concept. The three later books cite Isa 6:9-10 and say that it is the thing Isaiah spoke: John 12:38-40 «ἵνα ὁ λόγος Ἠσαΐου τοῦ προφήτου πληρωθῇ ... Τετύφλωκεν αὐτῶν τοὺς ὀφθαλμοὺς καὶ ἐπώρωσεν αὐτῶν τὴν καρδίαν»; Acts 28:25-27 «Καλῶς τὸ πνεῦμα τὸ ἅγιον ἐλάλησεν διὰ Ἠσαΐου ... ἐπαχύνθη γὰρ ἡ καρδία τοῦ λαοῦ τούτου»; Mark 4:12, the words of Isa 6:9-10 with «μήποτε ἐπιστρέψωσιν». Mark uses the same words of the disciples (8:17-18 «πεπωρωμένην ἔχετε τὴν καρδίαν ὑμῶν; ὀφθαλμοὺς ἔχοντες οὐ βλέπετε καὶ ὦτα ἔχοντες οὐκ ἀκούετε;») (g11.008).
+- Two concepts, with g04.35 broader. Isaiah's concept holds also the reversal (29:18; 32:3-4; 35:5), which the Mark and Acts records do not state; and g11.008 holds the disciples' failure to perceive (Mark 6:52; 8:17-18), which is not the judgement of the prophet's commission (g04.35, its doubt).
+
+**Decision and reason.** One concept. The later authors do not merely use like words: they say that what they describe is the word Isaiah spoke, fulfilled (John 12:38-40; Acts 28:25; Matthew also, 13:14 «ἀναπληροῦται αὐτοῖς ἡ προφητεία Ἠσαΐου»). The text itself therefore returns to the one idea and connects its occurrences, which is what the specification of meaning requires of a concept. The reversal does not divide it. Isaiah sets the opening of blind eyes and deaf ears in the same words as the hardening (6:10; 29:18; 35:5), and the turning that the hardening prevents is named at both ends (Isa 6:10 «וָשָׁב»; Mark 4:12 «ἐπιστρέψωσιν»; John 12:40 «στραφῶσιν»; Acts 28:27). Mark's use of the same words of the disciples is Mark's own application of the idea, and belongs to it as a use that the concept study must read in its place; it does not make a second concept. Isaiah's words are read first as the prophet's hearers could understand them, the judgement of the people of his day, and what John, Mark and Acts disclose of them is recorded apart, as the instructions direct.
+
+**Change to the list.** U0355 and U0838 are merged into one unit, named "Hardening of the heart and its reversal: «הַשְׁמֵן לֵב־הָעָם הַזֶּה» (Isa 6:10); seeing without perceiving and hearing without understanding, as Isaiah foretold". It merges Isa.P3.CON09 (g04.35), John.P3.concept.23, Mark.P3.concept.hardening and Acts.P3.concept.22 (g11.008). Its Books are Isaiah, John, Mark, Acts, in the order of the reference. It takes the relations of both units: Belongs to U0371, U0829 and U0571 [recorded: g11.008], and U0724 and U0777 [disputed, as now recorded for U0355]. The relation between the two former units (U0838 beneath U0355) is removed. The relations of the merged unit to U0576 and to U0724 are stated in questions 3, 4 and 6.
+
+#### Question 3. U0355 (Hardening and its reversal) and U0576 (Hidden from them, and given to understand)
+
+**Question.** Whether Isaiah's hardening and the giving or hiding of understanding in Matthew and Luke are one concept or two.
+
+**Entries and records.** U0355 as above. U0576 merges Luke.P3.concept.41 (g07.E89) and Matt.P3.concept.16 (g10.E105). g04 judged g04.35 and g10.E105 "same idea"; g10 judged them "related but distinct".
+
+**Options and support.**
+- One concept. Matthew cites Isa 6:9-10 in full as fulfilled (13:14-15), and sets against it the hearing given (13:16 «ὑμῶν δὲ μακάριοι οἱ ὀφθαλμοὶ ὅτι βλέπουσιν»), as Isaiah sets the hearing of the deaf against the hardening (29:18) (g04.35).
+- Two concepts. g10.E105's centre is the dividing of those to whom it is given to know the mysteries of the kingdom from those to whom it is not given (Matt 13:11 «ὑμῖν δέδοται γνῶναι ... ἐκείνοις δὲ οὐ δέδοται»), and the Father's hiding from the wise and revealing to infants (11:25) and to Peter (16:17). g07.E89's centre is the disciples' not understanding what Jesus said until the risen Jesus opened their mind (Luke 18:34; 24:45). Isaiah's concept is the judgement on the people's heart (g10.E105).
+
+**Decision and reason.** Two concepts, which overlap in one saying. In the saying on the parables (Matt 13:11-15; Luke 8:10; and Mark 4:11-12, which is in the hardening unit) the text joins the two: the hardening of "them" in Isaiah's words is one side, and the gift to "you" to know the mysteries is the other. Outside that saying, U0576 speaks of something the hardening does not name. Luke says of the disciples that the saying was hidden from them (9:45 «ἦν παρακεκαλυμμένον ἀπ’ αὐτῶν»; 18:34 «ἦν τὸ ῥῆμα τοῦτο κεκρυμμένον ἀπ’ αὐτῶν»), with no word of the heart and no judgement, and it ends when the risen Jesus opens their mind (24:45 «διήνοιξεν αὐτῶν τὸν νοῦν τοῦ συνιέναι τὰς γραφάς»). Matthew's revealing to infants and to Peter is the Father's gift (11:25; 16:17). The centre of U0576 is understanding as God's gift or God's withholding; the centre of the hardening is the dulled heart of a people, lest they turn. The two are related, and the saying on the parables belongs to both.
+
+**Change to the list.** No units are merged. The relation between the merged hardening unit (question 2) and U0576 is recorded as an overlap at Matt 13:11-16, Mark 4:11-12 and Luke 8:10, the places where the text sets the gift of knowing against the hardening of Isa 6:9-10. The disputed "contains" relations now recorded between U0576, U0355 and U0838 are replaced by that overlap.
+
+#### Question 4. U0355 and U0838 (merged by question 2) and U0576: the pair U0576 and U0838
+
+**Question.** Whether the hardening in Isaiah's words in Mark, John and Acts (g11.008) and U0576 are one concept or two.
+
+**Entries and records.** g11 judged g11.008 and g10.E105 "same idea": Matt 13:15 has the citation of Acts 28:27 in the same Greek and the saying of Mark 4:11-12 with the same division. g10 judged E105 broader: it holds the citation as one side of the division, with the gift of knowing as the other; its doubt is that the John and Acts uses are not in E105 (joint/g11-relations.jsonl; joint/g10-relations.jsonl).
+
+**Options and support.** As in question 3: one concept on the shared citation and the shared division; or two, U0576 being the dividing gift of understanding, of which the hardening is one side. g11's own doubt is that E105 holds the Father's revealing to infants and the fruitful hearing of the word, which g11 records under other entries (g11.062; g11.043).
+
+**Decision and reason.** Two concepts, overlapping at the saying on the parables, for the reason given in question 3. g11's own doubt confirms it: what U0576 holds beyond the citation (Matt 11:25; 13:23; 16:17; Luke 18:34; 24:45) is not hardening, and g11 itself compiles those things apart. Because U0838 is now merged with U0355, this pair and question 3 are one relation of the merged unit to U0576.
+
+**Change to the list.** As in question 3. No further change.
+
+#### Question 5. U0576 (Hidden from them, and given to understand) and U0870 (Remembering and understanding after the glorification)
+
+**Question.** Whether John's notices that the disciples remembered and understood after Jesus was raised and glorified, and Luke's not understanding until the risen Jesus opened their mind, are one concept or two.
+
+**Entries and records.** U0870 merges John.P3.concept.32 (g11.092). U0576 merges g07.E89 (Luke) and g10.E105 (Matthew). g07 judged g07.E89 and g11.092 "same idea"; g11 judged g11.092 narrower than g07.E89.
+
+**Options and support.**
+- One concept. Both are the disciples' not understanding at the time, resolved after the resurrection: John 12:16 «ταῦτα οὐκ ἔγνωσαν αὐτοῦ οἱ μαθηταὶ τὸ πρῶτον, ἀλλ’ ὅτε ἐδοξάσθη Ἰησοῦς τότε ἐμνήσθησαν»; 2:22; and Luke 18:34, resolved by 24:8 «καὶ ἐμνήσθησαν τῶν ῥημάτων αὐτοῦ» and 24:45 (g07.E89).
+- Two concepts, John's narrower. In John understanding comes by remembering and by the Spirit who reminds (14:26), in Luke by the risen Jesus who opens the mind; and g07.E89 holds also Jerusalem's blindness (19:42) and the revealing to infants, which g11.092 excludes (g11.092; the doubt of g07.E89).
+
+**Decision and reason.** Two concepts, U0870 narrower than U0576. Both members agree that John's idea lies within what U0576 holds, and they differ only on whether it is the whole of it. It is not: U0576 also holds the hiding from the wise and the revealing to infants (Matt 11:25; Luke 10:21), the division of the parables (Matt 13:11) and Jerusalem's blindness (Luke 19:42), none of which John's notices state. Within that, John develops a form of his own, the disciples' later remembering of what Jesus said and of what was written, which the Spirit would bring about (John 2:22; 12:16; 14:26), and the book is written from that remembering. Luke's 24:8 «ἐμνήσθησαν» shows that the two forms are near; the concept study of U0870 records Luke 24:8, 45 as its nearest places.
+
+**Change to the list.** No units are merged. U0870 is placed beneath U0576 as narrower: the relation now recorded as disputed becomes agreed.
+
+#### Question 6. U0724 (The mind (νόημα) hardened, blinded and corrupted, or brought into captivity to the obedience of Christ) and U0838 (merged with U0355 by question 2)
+
+**Question.** Whether the hardening and blinding of the mind in 2 Corinthians is one concept with the hardening in Isaiah's words.
+
+**Entries and records.** U0724 merges 2Cor.CO20 (g09.16.2). g11 judged g11.008 and g09.16.2 "same idea"; g09 judged its own entry broader (joint/g09-relations.jsonl; joint/g11-relations.jsonl). The disagreement of U0724 (c), between g09.16.2 and g04.35, bears on the same question, since the two units are now one.
+
+**Options and support.**
+- One concept. The same verbs of the same act on the mind and the eyes: 2 Cor 3:14 «ἀλλὰ ἐπωρώθη τὰ νοήματα αὐτῶν»; 4:4 «ἐτύφλωσεν τὰ νοήματα τῶν ἀπίστων»; John 12:40 «Τετύφλωκεν αὐτῶν τοὺς ὀφθαλμοὺς καὶ ἐπώρωσεν αὐτῶν τὴν καρδίαν»; and a turning that removes it (2 Cor 3:16 «ἡνίκα δὲ ἐὰν ἐπιστρέψῃ πρὸς κύριον, περιαιρεῖται τὸ κάλυμμα»; John 12:40 «στραφῶσιν») (g11.008).
+- Two concepts. U0724 is a contest for the mind through the whole letter: Satan's designs (2:11), the minds of the church in danger of being corrupted as Eve was deceived (11:3), and every thought taken captive to the obedience of Christ (10:5). The one who blinds in 4:4 is «ὁ θεὸς τοῦ αἰῶνος τούτου», not God, as in Isaiah's commission (g09.16.2; g04.35, its doubt).
+
+**Decision and reason.** Two concepts, which overlap at 2 Cor 3:14-16 and 4:4. In those verses Paul speaks of the hardening: Israel's minds hardened, a veil on their heart at the reading of Moses until this day, removed when one turns to the Lord, and the minds of the unbelieving blinded so that they do not see the light of the gospel. The verbs and the turning are those of the hardening concept (question 2), and the places belong to it. But U0724 as a whole is something else: it is built on what happens to the mind in a contest with Satan, and its other places (2:11; 10:5; 11:3) are not hardening. g11 itself states that "the merge holds for 3:14 and 4:4, and the rest of 16.2 lies outside g11.008". Whether U0724 is a concept at all, or only the record of a word, is the separate question U0724 (a), which is not one of one concept or two and is not decided here.
+
+**Change to the list.** No units are merged. The relation between U0724 and the merged hardening unit is recorded as an overlap at 2 Cor 3:14-16 and 4:4, and those places are named in the merged unit's Includes field as places its concept study reads. The disputed "contains" relations now recorded from U0724 to U0355 and U0838 are replaced by that overlap.
+
+### Group 2. The nations and those of the nations who turn to YHWH (U0017, U0178, U0283, U0333)
+
+#### Question 7. U0017 (The families of the earth blessed in the chosen, and the nations turning to YHWH) and U0333 (The nations come to YHWH, join him and worship him)
+
+**Question.** Whether the blessing of the families of the earth in Abraham, with the Psalms' call to the nations, and the prophets' promise that the nations will come to YHWH and join him, are one concept or two.
+
+**Entries and records.** U0017 merges Gen.P3.C.010 and Ps.P3.CON14 (g01-017). U0333 merges Isa.P3.CON22 and Zeph.P3.concept.16 (g04.20.1) and Zech.P3.concept.8 (g06.49). g06 judged g06.49 and g01-017 "same idea"; g01 judged its own entry broader. U0333 is already agreed beneath U0017.
+
+**Options and support.**
+- One concept. The Psalms strand of U0017 is the nations turning and coming to worship: Ps 22:28 «וְיָשֻׁבוּ אֶל־יְהוָה כָּל־אַפְסֵי־אָרֶץ וְיִשְׁתַּחֲווּ לְפָנֶיךָ כָּל־מִשְׁפְּחוֹת גּוֹיִם»; 86:9 «כָּל־גּוֹיִם אֲשֶׁר עָשִׂיתָ יָבוֹאוּ וְיִשְׁתַּחֲווּ לְפָנֶיךָ»; 87:4-6. This is what Zechariah promises: «וְנִלְווּ גוֹיִם רַבִּים אֶל־יְהוָה בַּיּוֹם הַהוּא וְהָיוּ לִי לְעָם» (2:15); 8:20-23; 14:16 (g06.49).
+- Two concepts, U0017 broader. U0017 joins the nations' turning to the promise that all the families of the earth will be blessed in Abraham and his seed (Gen 12:3; 22:18; 26:4; Ps 72:17 «וְיִתְבָּרְכוּ בוֹ כָּל־גּוֹיִם»), which the prophets' entries do not name; g06's own doubt says so (g01-017; g06.49).
+
+**Decision and reason.** Two concepts, U0333 narrower than U0017, as the list already places it. Both members agree that the prophets' promise lies within U0017; they differ only on whether it is the whole. It is not, because U0017 holds the blessing of the families of the earth in the chosen line, a promise sworn to the fathers and shown in the Genesis narratives (Gen 30:27; 39:5; 47:7), which the prophets' entries do not state. Within it, the prophets develop a form of their own: the nations come to YHWH's mountain and house in Zion, are taught, call on his name, join themselves to him and are named his people (Isa 2:2-3; 56:6-7; Zeph 3:9; Zech 2:15; 8:20-23). Later Scripture joins the strands (Rom 15:9-12 sets Ps 18:50 and 117:1 beside Isa 11:10, which U0333 holds; Gal 3:8 takes up Gen 12:3), which shows that they belong together under the broader concept, not that they are one.
+
+**Change to the list.** None. U0333 stays beneath U0017 as agreed.
+
+#### Question 8. U0178 (Those of the nations who hear of YHWH and come, and are given a place among his people) and U0283 (Gentiles who turn to YHWH and fear him)
+
+**Question.** Whether the foreigners who hear of YHWH and come in Joshua, Ruth and 1 Kings, and the sailors and Ninevites who fear YHWH and believe in Jonah, are one concept or two.
+
+**Entries and records.** U0178 merges Josh.P3.concept.19 and Ruth.P3.concept.10 (g02.E072) and 1Kgs.P3.concept.10 (G05-067). U0283 merges Jonah.P3.concept.04 (g03-gentiles). g03 judged g03-gentiles and g02.E072 "same idea", and g02 judged them "related but distinct"; G05 judged G05-067 and g03-gentiles "same idea", and g03 judged them "related but distinct" (joint/g02-, g03- and g05-relations.jsonl).
+
+**Options and support.**
+- One concept. People of the nations hear of YHWH, confess or fear him, and live: Rahab hears and confesses «כִּי יְהוָה אֱלֹהֵיכֶם הוּא אֱלֹהִים בַּשָּׁמַיִם מִמַּעַל וְעַל־הָאָרֶץ מִתָּחַת» (Josh 2:11) and is kept alive (6:25 «הֶחֱיָה»); Solomon prays that the foreigner who hears of YHWH's name and comes be heard, «לְמַעַן יֵדְעוּן כָּל־עַמֵּי הָאָרֶץ אֶת־שְׁמֶךָ לְיִרְאָה אֹתְךָ» (1 Kgs 8:41-43); the sailors «וַיִּירְאוּ ... יִרְאָה גְדוֹלָה אֶת־יְהוָה» (Jonah 1:16), and the Ninevites «וַיַּאֲמִינוּ ... בֵּאלֹהִים» (3:5) and are spared (g03-gentiles; G05-067).
+- Two concepts. g02.E072 has the foreigner given a place in Israel (Josh 6:25 «וַתֵּשֶׁב בְּקֶרֶב יִשְׂרָאֵל»; Ruth 1:16), and G05-067 the foreigner coming to pray toward the house; Jonah's Gentiles stay in their places and turn where they are, and the Jonah record sets them against the prophet (g02.E072; g03-gentiles, its doubts).
+
+**Decision and reason.** One concept. The idea at both ends is the same: people of the nations hear of YHWH, and on that hearing fear him, confess him or believe him, and are spared. The verb of fearing YHWH in 1 Kgs 8:43 is the verb of Jonah 1:16; the hearing that leads to coming in Josh 2:10-11 and 1 Kgs 8:42; 10:1 is the hearing of Jonah 1:9-10; 3:4-5. What follows the coming differs within U0178 itself, since its two entries already differ on it (the place in Israel in g02.E072; the prayer and blessing in G05-067), and the list keeps that difference in the Includes field without dividing the unit; Jonah's sailors and city are a third form of the same idea. Later Scripture joins the two units' places directly: Jesus sets the men of Nineveh who repented at Jonah's preaching beside the queen of the South who came to hear Solomon's wisdom, as witnesses against this generation (Matt 12:41-42 «ὅτι μετενόησαν εἰς τὸ κήρυγμα Ἰωνᾶ ... ὅτι ἦλθεν ἐκ τῶν περάτων τῆς γῆς ἀκοῦσαι τὴν σοφίαν Σολομῶνος»; Luke 11:31-32); the queen's coming is in U0178 (1 Kgs 10:1-9). That is the text returning to one idea in both places.
+
+**Change to the list.** U0178 and U0283 are merged into one unit, named "Those of the nations who hear of YHWH and turn to him: they fear him, believe him and come, and are spared or given a place among his people". It merges Josh.P3.concept.19 and Ruth.P3.concept.10 (g02.E072), 1Kgs.P3.concept.10 (G05-067) and Jonah.P3.concept.04 (g03-gentiles). Its Books are Joshua, Ruth, Jonah, 1 Kings, in the order of the reference. Its Includes field keeps the three forms apart (given a place in Israel; coming to pray toward the house and blessing YHWH; turning in their own place and spared), and names Matt 12:41-42 and Luke 11:31-32 as the later places that join them. It keeps the relations of U0178 (Belongs to U0125 and U0040 [recorded: G05-067]; U0333 [disputed]), and the overlaps that U0283 names with U0078 and U0161.
+
+#### Question 9. U0178 (merged with U0283 by question 8) and U0333 (The nations come to YHWH, join him and worship him)
+
+**Question.** Whether the foreigners of the narratives who come to YHWH and the nations whom the prophets promise will come and join him are one concept or two.
+
+**Entries and records.** g02 judged g02.E072 and g06.49 "same idea": Zech 2:15 and 9:7 are people of the nations joined to YHWH and made part of his people, as Ruth 1:16 and Josh 6:25. g06 judged them "related but distinct": g02.E072 is individuals given a place in Israel in the narratives, g06.49 the nations' joining on YHWH's day. g04.20.1 records U0178 beneath U0333, and the relation is disputed.
+
+**Options and support.**
+- One concept, on the joining and the place among his people at both ends (Ruth 1:16 «עַמֵּךְ עַמִּי»; Zech 2:15 «וְהָיוּ לִי לְעָם»), and because Isaiah speaks of the single foreigner who joins himself to YHWH and is not separated from his people (Isa 56:3 «בֶּן־הַנֵּכָר הַנִּלְוָה אֶל־יְהוָה»), and of the house of prayer for all peoples (56:7), which takes up Solomon's prayer for the foreigner at the house (1 Kgs 8:41-43).
+- Two concepts. The prophets' concept is the nations as nations, in the coming days, at YHWH's mountain (Isa 2:2 «בְּאַחֲרִית הַיָּמִים ... וְנָהֲרוּ אֵלָיו כָּל־הַגּוֹיִם»; Zech 2:15 «בַּיּוֹם הַהוּא»), while the narratives tell of particular persons in Israel's past (g06.49).
+
+**Decision and reason.** Two concepts, U0178 narrower than U0333. The text does connect them: Isa 56:3-7 takes up the foreigner of Solomon's prayer and promises him a place in YHWH's house and among his people, so that the narrative form belongs within the prophets' wider idea. But the prophets' concept has its own content that the narratives do not state: all the nations, in the latter days, streaming to the mountain to be taught, serving with one shoulder, named YHWH's people (Isa 2:2-4; 19:23-25; Zeph 3:9; Zech 2:15; 8:20-23). The narrative books develop their own form: particular foreigners who hear of YHWH's deeds, are kept alive, and are joined or come to pray (Josh 2:9-14; Ruth 1:16; 1 Kgs 8:41-43). A general idea and a particular form that the text develops are each concepts, with the relation recorded. 1 Kgs 8:43 gives the particular coming its purpose in the general one, «לְמַעַן יֵדְעוּן כָּל־עַמֵּי הָאָרֶץ אֶת־שְׁמֶךָ».
+
+**Change to the list.** No units are merged. The merged unit of question 8 is placed beneath U0333: the relation now recorded as disputed becomes the decided relation, with Isa 56:3-7 and 1 Kgs 8:43 as its places.
+
+### Group 3. The mercy of God (U0052, U0522, U0655)
+
+#### Question 10. U0052 (The name proclaimed: merciful and gracious, slow to anger, abundant in lovingkindness and truth, forgiving, and by no means clearing the guilty) and U0522 (The mercy of God, and mercy shown)
+
+**Question.** Whether the name proclaimed at Sinai and quoted through the Old Testament, and the mercy of God and the mercy his people show, are one concept or two.
+
+**Entries and records.** U0052 merges Exod.P3.CON21, Ps.P3.CON02 and Num.P3.C.007 (g01-053), Jonah.P3.concept.01 (g03-name), Nah.P3.concept.1 and Joel.P3.concept.3 (g04.01). U0522 merges Neh.concept.12 and Luke.P3.concept.13 (g07.E12). g03 judged g03-name and g07.E12 "same idea"; g07 judged its own entry broader. U0052 is already agreed beneath U0522.
+
+**Options and support.**
+- One concept. Nehemiah confesses the name in the words of Exod 34:6, «וְאַתָּה אֱלוֹהַּ סְלִיחוֹת חַנּוּן וְרַחוּם אֶרֶךְ־אַפַּיִם וְרַב־וחסד וְלֹא עֲזַבְתָּם» (Neh 9:17; 9:31), as Jonah does (4:2): the name confessed and shown in act toward the undeserving (g03-name).
+- Two concepts, g07.E12 broader. g07.E12 holds also the mercy God's children are to show (Luke 6:36 «γίνεσθε οἰκτίρμονες καθὼς ὁ πατὴρ ὑμῶν οἰκτίρμων ἐστίν»; 10:37), the compassion of Jesus and the cries for mercy, which the name does not state (g07.E12; the doubt of g03-name says the same).
+
+**Decision and reason.** Two concepts, U0052 within U0522, as the list already places it. The name proclaimed is a particular form that the text itself develops: one fixed confession, given by YHWH at Sinai (Exod 34:6-7), pleaded by Moses (Num 14:17-18) and quoted or applied, often word for word, by the Psalms, Joel, Jonah, Nahum and Nehemiah. It also holds the half «וְנַקֵּה לֹא יְנַקֶּה» (Exod 34:7; Nah 1:3), which is not mercy. U0522 is God's mercy and the mercy shown by those who are his, of which the confessed name is one form. Nehemiah 9:17 and 31, which are in U0522, are places of the proclaimed name as well, and belong to both units.
+
+**Change to the list.** No units are merged. U0052 stays beneath U0522 as agreed. Neh 9:17, 31 are named in U0052's Includes field as places where the proclamation is quoted, so that both concept studies read them.
+
+#### Question 11. U0522 (The mercy of God, and mercy shown) and U0655 (Mercy (ἔλεος): received from the Lord, awaited and shown)
+
+**Question.** Whether the mercy of God and the mercy his people show in Nehemiah and Luke, and the mercy received, awaited and shown in Jude and 2 Timothy, are one concept or two.
+
+**Entries and records.** U0522 as above. U0655 merges Jude.P3.concept.3 (g08.E81) and 2Tim.P3.CN33 (g12.E33). g08 judged g08.E81 and g07.E12 "same idea"; g07 judged its own entry broader, with the doubt that Jude's mercy is awaited at the end, «εἰς ζωὴν αἰώνιον», and may be a distinct idea of the end (joint/g07- and g08-relations.jsonl).
+
+**Options and support.**
+- One concept. At both ends God's mercy is received and his people are to show it: Jude 2 «ἔλεος ὑμῖν ... πληθυνθείη»; 21 «προσδεχόμενοι τὸ ἔλεος τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ»; 22-23 «οὓς μὲν ἐλεᾶτε ... οὓς δὲ ἐλεᾶτε ἐν φόβῳ»; against Luke 1:50 «τὸ ἔλεος αὐτοῦ εἰς γενεὰς καὶ γενεὰς τοῖς φοβουμένοις αὐτόν»; 6:36; 10:37 «Ὁ ποιήσας τὸ ἔλεος μετ’ αὐτοῦ ... ποίει ὁμοίως» (g08.E81).
+- Two concepts, U0655 narrower or distinct. Jude's and 2 Timothy's mercy is awaited and found at the end (Jude 21; 2 Tim 1:18 «εὑρεῖν ἔλεος παρὰ κυρίου ἐν ἐκείνῃ τῇ ἡμέρᾳ»), while g07.E12 is mercy in God's acts in Israel's history and in the coming of salvation (g07.E12, its doubt).
+
+**Decision and reason.** One concept. U0655 holds the same three things that U0522 holds: mercy given by God and wished or prayed for his people (Jude 2; 2 Tim 1:2, 16; Luke 1:50, 54), mercy that his people must show to others (Jude 22-23; Luke 6:36; 10:37), and mercy in God's coming to save (Jude 21; Luke 1:72, 78 «διὰ σπλάγχνα ἐλέους θεοῦ ἡμῶν, ἐν οἷς ἐπισκέψεται ἡμᾶς ἀνατολὴ ἐξ ὕψους»). That Jude and 2 Timothy set the mercy at the last day does not make another idea: other Scripture joins the mercy shown now to the mercy found at the judgement in one saying (Matt 5:7 «μακάριοι οἱ ἐλεήμονες, ὅτι αὐτοὶ ἐλεηθήσονται»; Jas 2:13 «κατακαυχᾶται ἔλεος κρίσεως»), which is what 2 Tim 1:16-18 also does when it prays mercy on that day for the one who showed kindness. The time of the mercy belongs to the concept's timeline, which the concept study records. U0522 is wider in its books, not in its idea.
+
+**Change to the list.** U0655 is merged into U0522. The merged unit is named "The mercy of God, received, awaited and shown (raḥămîm; ἔλεος, ἐλεέω, οἰκτίρμων)". It merges Neh.concept.12 and Luke.P3.concept.13 (g07.E12), Jude.P3.concept.3 (g08.E81) and 2Tim.P3.CN33 (g12.E33). Its Books are Nehemiah, Luke, Jude, 2 Timothy, in the order of the reference. Its Includes field adds the places of U0655 (Jude 2, 21-23; 2 Tim 1:2, 16, 18) and names mercy at the last day as part of the concept. It takes the relations of both units: Contains U0052 [agreed] and U0847 [agreed]; U0656 and U0657 [recorded: g08.E81]; U0185, U0279 and U0418 [disputed, as now recorded]; and the contrary relation with U0644 [disputed: g08.E70, g12.E33], unchanged. The disputed relation "U0522 contains U0655" is removed. The open questions of U0655 (a), (b) and (e) are carried to the merged unit; (b) is decided in question 25 below.
+
+### Group 4. The day of YHWH (U0268, U0299, U0542)
+
+#### Question 12. U0268 (The day of YHWH) and U0299 (YHWH will no longer pass by: the end has come)
+
+**Question.** Whether the end that has come on Israel, when YHWH will no longer pass by, and the day of YHWH are one concept or two.
+
+**Entries and records.** U0268 merges Obad.P3.CON04 and Amos.P3.concept.17 (g03-day), Isa.P3.CON26, Joel.P3.concept.1 and Zeph.P3.concept.1 (g04.47), Lam.P3.CON02 and Ezek.concept.30 (G05-047), Zech.P3.concept.24 and Mal.concept.13 (g06.66). U0299 merges Amos.P3.concept.19 (g03-end). g03 judged g03-end and G05-047 "same idea"; g05 judged its own entry broader.
+
+**Options and support.**
+- One concept. Ezekiel takes up the end of Amos and makes it the coming of the day: «קֵץ בָּא בָּא הַקֵּץ הֵקִיץ אֵלָיִךְ» (Ezek 7:6), with the sound of Amos's «קַיִץ ... הַקֵּץ» (Amos 8:1-2), and then «בָּא הָעֵת קָרוֹב הַיּוֹם» (7:7) and «הִנֵּה הַיּוֹם» (7:10). Amos itself follows the end at once with «בַּיּוֹם הַהוּא» (8:3, 9) (g03-end).
+- Two concepts, the day broader. U0299 is the end of YHWH's forbearance toward his own people, stated in the two visions with the same clause «לֹא־אוֹסִיף עוֹד עֲבוֹר לוֹ» (Amos 7:8; 8:2) and limited by 9:8; the day of YHWH reaches the nations and the whole earth, with darkness, escape and deliverance (G05-047).
+
+**Decision and reason.** Two concepts, U0299 narrower than U0268. The text joins them: Amos sets "that day" immediately after the end (8:2-3, 9), and Ezekiel takes up Amos's end, with its play of sound, as the coming of the day (Ezek 7:2-12). That shows the end to be part of the day, not the whole of it. Amos develops a form of his own, with its own words: YHWH, who has passed over his people's offences, will pass over them no longer (the two uses of עבר, Amos 5:17; 7:8; 8:2), and the end is not the utter destruction of the house of Jacob (9:8). The day of YHWH is wider in its objects (the nations, Babylon, Edom, Egypt, the whole earth) and in its content (darkness, the cup, escape on Zion, the sending of Elijah).
+
+**Change to the list.** No units are merged. U0299 is placed beneath U0268: the relation now recorded as disputed becomes the decided relation, with Amos 8:2-3 and Ezek 7:2-12 as its places.
+
+#### Question 13. U0268 (The day of YHWH) and U0542 (The coming of the Lord Jesus: his parousia, revelation and appearing, and the day of the Lord)
+
+**Question.** Whether the day of YHWH of the prophets and the coming of the Lord Jesus, called the day of the Lord, are one concept or two.
+
+**Entries and records.** U0268 as above. U0542 merges seventeen book records through seven first-stage entries (g07.E50, g08.E02, g09.1, g10.E32, g11.038, g12.E11, g12.E64). g03 judged g03-day and g09.1 "same idea"; g09 judged its own entry narrower. g04 and g06 judged their entries and g09.1 "related but distinct" (U0542, Open disagreements (b)).
+
+**Options and support.**
+- One concept. The New Testament calls the day of the Lord's coming by the prophets' name and in their words: «ἡμέρα κυρίου ὡς κλέπτης ἐν νυκτὶ οὕτως ἔρχεται» (1 Thess 5:2); 2 Thess 1:9-10 «ἀπὸ προσώπου τοῦ κυρίου καὶ ἀπὸ τῆς δόξης τῆς ἰσχύος αὐτοῦ ... ἐν τῇ ἡμέρᾳ ἐκείνῃ», which is the Greek of Isa 2:10-11 (CCAT: «ἀπὸ προσώπου τοῦ φόβου κυρίου καὶ ἀπὸ τῆς δόξης τῆς ἰσχύος αὐτοῦ ... ἐν τῇ ἡμέρᾳ ἐκείνῃ»); Acts 2:20, quoting Joel 3:4; 1 Thess 3:13 «ἐν τῇ παρουσίᾳ τοῦ κυρίου ἡμῶν Ἰησοῦ μετὰ πάντων τῶν ἁγίων αὐτοῦ», the words of Zech 14:5 «וּבָא יְהוָה אֱלֹהַי כָּל־קְדֹשִׁים עִמָּךְ» (g03-day; g09.1).
+- Two concepts, U0542 narrower. The prophets' day is YHWH's own act on his people, the nations and the earth, including days already come (Lam 1:12; 2:22; Ezek 13:5); the New Testament concept is the coming of the Lord Jesus, with what the letters join to it (the raising of the dead, the gathering, the waiting and watching), which is a particular form (g09.1).
+- Two concepts only related. The prophets' hearers could not know the day as the coming of Jesus; the identification is later disclosure, and the concepts are kept apart (g04.47; g06.66).
+
+**Decision and reason.** Two concepts, U0542 narrower than U0268. The New Testament authors do not merely borrow the name: they say that the coming of the Lord Jesus is the day the prophets spoke of, in the prophets' own words (2 Thess 1:9-10 with Isa 2:10-11; 1 Thess 3:13 with Zech 14:5; Acts 2:20 with Joel 3:4). The text therefore places the coming within the day of YHWH. But the two are not one concept. The prophets' day holds days that the prophets themselves say have come (Lam 2:22 «בְּיוֹם אַף־יְהוָה»; Ezek 13:5), on particular nations and cities, which the New Testament does not take up as the coming of Jesus; and the New Testament develops its own content, the person who comes (the Lord Jesus, the Son of Man), his parousia, revelation and appearing, the resurrection and gathering joined to it, and the church's waiting. The identification of the day with the coming of the Lord Jesus is what later Scripture discloses; it is recorded apart from what the prophets' first hearers could understand, and it is not read back into them.
+
+**Change to the list.** No units are merged. U0542 is placed beneath U0268: the relation now recorded as disputed becomes the decided relation. The relation carries a note that it rests on later Scripture's disclosure (1 Thess 5:2; 2 Thess 1:7-10 with Isa 2:10-21; Acts 2:20 with Joel 3:1-5; 1 Thess 3:13 with Zech 14:5; 2 Pet 3:10-12), recorded apart from the first hearers' understanding.
+
+### Group 5. YHWH's jealousy (U0162, U0317)
+
+#### Question 14. U0162 (YHWH a jealous God, a consuming fire) and U0317 (YHWH's jealousy as fire that consumes the earth)
+
+**Question.** Whether YHWH's jealousy, the consuming fire of Deuteronomy, and the fire of his jealousy that consumes the whole earth in Zephaniah are one concept or two.
+
+**Entries and records.** U0162 merges Deut.concept.23 (g02.E049), Nah.P3.concept.2 (g04.02), Ezek.concept.33 and 2Kgs.P3.concept.17 (G05-007). U0317 merges Zeph.P3.concept.2 (g04.02.2). g04 judged g04.02.2 and g02.E049 "same idea"; g02 judged its own entry broader. U0317 is already agreed beneath U0162.
+
+**Options and support.**
+- One concept. Zephaniah takes up Deuteronomy: «כִּי יְהוָה אֱלֹהֶיךָ אֵשׁ אֹכְלָה הוּא אֵל קַנָּא» (Deut 4:24) and «הֵם קִנְאוּנִי בְלֹא־אֵל ... כִּי־אֵשׁ קָדְחָה בְאַפִּי ... וַתֹּאכַל אֶרֶץ» (32:21-22) stand behind «וּבְאֵשׁ קִנְאָתוֹ תֵּאָכֵל כָּל־הָאָרֶץ» (Zeph 1:18; 3:8): jealousy roused by rival worship, burning as fire that devours the earth (g04.02.2).
+- Two concepts, U0162 broader. Zephaniah's refrain is one form of the jealousy U0162 holds, widened to the whole earth on the day of YHWH; U0162 also holds the jealousy that works the rescue of a remnant and the restoring of his people (2 Kgs 19:31; Ezek 39:25) (g02.E049; g04.02.2, its doubt).
+
+**Decision and reason.** Two concepts, U0317 narrower than U0162, as the list already places it. Both members agree that Zephaniah's refrain lies within YHWH's jealousy; g04 itself writes its record beneath g04.02. U0162 holds more than the consuming fire: YHWH's jealousy for his holy name in restoring Israel (Ezek 39:25 «וְקִנֵּאתִי לְשֵׁם קָדְשִׁי») and the zeal that brings out a remnant (2 Kgs 19:31). Zephaniah develops a form of its own, the fire of jealousy that closes both movements of judgement and consumes the whole earth on YHWH's day, after the naming of rival gods (Zeph 1:4-5, 18; 3:8). That form is joined to the day of YHWH (U0268), as U0317's own Belongs to field records, which U0162 as a whole is not.
+
+**Change to the list.** None. U0317 stays beneath U0162 as agreed.
+
+### Group 6. God and not man; YHWH who does not change (U0280, U0512)
+
+#### Question 15. U0280 (God and not man, the Holy One in your midst) and U0512 (YHWH's unchangeableness)
+
+**Question.** Whether Hosea's "for I am God and not man, the Holy One in your midst" and Malachi's "for I am YHWH, I change not" are one concept or two.
+
+**Entries and records.** U0280 merges Hos.P3.concept.9 (g03-godnotman). U0512 merges Mal.concept.15 (g06.100). g03 judged the pair "same idea"; g06 did not judge it.
+
+**Options and support.**
+- One concept. In both YHWH's own nature is the ground on which his sinful people are not destroyed: «לֹא אָשׁוּב לְשַׁחֵת אֶפְרָיִם כִּי אֵל אָנֹכִי וְלֹא־אִישׁ» (Hos 11:9); «כִּי אֲנִי יְהוָה לֹא שָׁנִיתִי וְאַתֶּם בְּנֵי־יַעֲקֹב לֹא כְלִיתֶם» (Mal 3:6) (g03-godnotman).
+- Two concepts. Malachi grounds it in YHWH's not changing, Hosea in his being God and not man and holy in their midst (the doubt of g03-godnotman). Malachi's statement answers "who can endure?" (3:2), recalls the love of 1:2 and grounds the call to return (3:7) (g06.100).
+
+**Decision and reason.** Two concepts. The two sayings share an outcome, that the people are not destroyed, but they ground it differently, and the text does not join them. Hosea's ground is the contrast between God and man in the act of anger: his heart turns within him and his compassions are kindled (11:8 «נֶהְפַּךְ עָלַי לִבִּי יַחַד נִכְמְרוּ נִחוּמָי»), and he will not execute the heat of his anger as a man would; it is his holiness in the midst of his people that spares them. Malachi's ground is that YHWH does not change: his purpose and love toward Jacob stand as they stood (1:2), though Jacob's sons have not changed from their fathers' sin (3:7). The antithesis of God and man elsewhere goes the other way from Hosea's (Num 23:19 «לֹא אִישׁ אֵל וִיכַזֵּב וּבֶן־אָדָם וְיִתְנֶחָם»; 1 Sam 15:29), which shows that the bare contrast does not carry one idea. No wording links Mal 3:6 to Hos 11:9, and neither book takes the other up. The two are related, both being grounds in YHWH himself for the sparing of a sinful people; that relation is recorded, and is not a merge.
+
+**Change to the list.** No units are merged. A relation "related: both ground the sparing of a sinful people in YHWH himself (Hos 11:9; Mal 3:6)" is recorded between U0280 and U0512, as an observation, not as a link.
+
+### Group 7. Prayer (U0520, U0726)
+
+#### Question 16. U0520 (Prayer to God who hears and gives) and U0726 (Unceasing prayer for one another, with thanksgiving)
+
+**Question.** Whether prayer to God who hears and gives, and the unceasing prayer and thanksgiving of the apostles and the churches for one another, are one concept or two.
+
+**Entries and records.** U0520 merges Neh.concept.7, Jas.P3.concept.5 and Luke.P3.concept.30 (g07.E08), 1John.P3.concept.29 (g08.E67), Mark.P3.concept.prayer, Acts.P3.concept.30 and 1Tim.con.17 (g11.074). U0726 merges 1Thess.P3.concept.30 and 2Thess.P3.concept.22 (g09.21), Phil.P3.C.023, Col.concept.27 and Phlm.P3.concept.18 (g10.E86). g07 judged g07.E08 and g10.E86 "same idea", and g10 "related but distinct"; g11 judged g11.074 and g09.21 "same idea", and g09 judged its own entry narrower; g11 judged g11.074 and g10.E86 "same idea", and g10 "related but distinct".
+
+**Options and support.**
+- One concept. Both are prayer to God who answers, made in every condition and persevering: Phil 4:6 «ἐν παντὶ τῇ προσευχῇ καὶ τῇ δεήσει ... τὰ αἰτήματα ὑμῶν γνωριζέσθω πρὸς τὸν θεόν»; Col 4:2 «τῇ προσευχῇ προσκαρτερεῖτε, γρηγοροῦντες ἐν αὐτῇ»; against Luke 18:1 «πάντοτε προσεύχεσθαι αὐτοὺς καὶ μὴ ἐγκακεῖν»; Jas 5:13; and 1 Tim 2:1 «δεήσεις, προσευχάς, ἐντεύξεις, εὐχαριστίας ὑπὲρ πάντων ἀνθρώπων»; Acts 1:14 with the same verb προσκαρτερέω (g07.E08; g11.074).
+- Two concepts, U0726 narrower. U0726 is the prayer of apostle and church for one another, joined to thanksgiving and answered with God's peace; U0520 is prayer and God's hearing as a whole, including Jesus' own prayer and the house of prayer (g09.21; g10.E86).
+
+**Decision and reason.** Two concepts, U0726 narrower than U0520. Every member who judged the pair places U0726 within prayer as a whole, or allows that a reader may (the doubts of g07.E08 and g10.E86). The question is only whether it is the whole, and it is not: U0520 holds prayer in Nehemiah, the prayer Jesus taught and his own prayer at the decisive moments of his life, the house of prayer for all nations, and the asking in faith of James. Within it the letters develop a form of their own, with its own pattern: the apostle's report that he gives thanks and prays without ceasing for the church (1 Thess 1:2; Phil 1:3-4; Col 1:3, 9; Phlm 4), and his request that the church pray for him and for the course of the word (1 Thess 5:25; 2 Thess 3:1; Col 4:3; Phlm 22), with 2 Thess 3:1 taking up 1 Thess 5:25. That pattern returns from letter to letter and is connected by the text; it is a concept within the broader one.
+
+**Change to the list.** No units are merged. U0726 is placed beneath U0520: the relation now recorded as disputed becomes the decided relation.
+
+### Group 8. Imitation (U0630, U0716)
+
+#### Question 17. U0630 (Imitation of the good) and U0716 (Imitation (μιμηταί): of God, of Christ and of the apostle)
+
+**Question.** Whether the command of 3 John 11 to imitate the good and not the evil, and the imitation of God, of Christ and of the apostles in Paul's letters, are one concept or two.
+
+**Entries and records.** U0630 merges 3John.P3.concept.06 (g08.E48). U0716 merges 1Thess.P3.concept.15 and 1Cor.P3.CON30 (g09.11), Eph.P3.C022 and Phil.P3.C.021 (g10.E61), and 2Tim.P3.CN21 (g12.E24). g08 judged g08.E48 and g10.E61 "same idea", and g10 "related but distinct"; g08 judged g08.E48 and g09.11 "same idea", and g09 judged its own entry narrower.
+
+**Options and support.**
+- One concept. The same verb group for taking the conduct of others as one's pattern (3 John 11 «μὴ μιμοῦ τὸ κακὸν ἀλλὰ τὸ ἀγαθόν»; 1 Thess 1:6; 2:14), set, as in Phil 3:17-18, between the bad example (Diotrephes, 3 John 9-10) and the good (Demetrius, attested by all, 12), with marking those who walk well and refusing the bad pattern (g08.E48).
+- Two concepts. 3 John's object is the good as seen in persons, U0716's God, Christ and the apostle (Eph 5:1; 1 Cor 11:1); and whether 3 John 11 is a concept at all, or a single statement, is open (g10.E61; the doubt of g08.E48). g09 places imitation of the apostles as they imitate Christ within imitation of the good, as one case of it (g09.11).
+
+**Decision and reason.** One concept. At both ends the idea is the same act: to take the conduct seen in another as the pattern of one's own, and to refuse the bad pattern. 3 John does not speak of the good in the abstract; it sets the command between two named men, one to be refused and one borne witness to, so that "the good" is the good as seen in a person, which is what Paul asks when he says «σκοπεῖτε τοὺς οὕτω περιπατοῦντας καθὼς ἔχετε τύπον ἡμᾶς» and warns of those who walk otherwise (Phil 3:17-18). The objects named differ (God, Christ, the apostle, the churches of Judaea, those who through faith inherit the promises, Heb 6:12; 13:7), but the authors use one verb group of one act, and the difference of object is a difference within the concept, which U0716 already holds (God in Eph 5:1, the apostle in 1 Cor 11:1, the churches in 1 Thess 2:14). The ground 3 John gives, «ὁ ἀγαθοποιῶν ἐκ τοῦ θεοῦ ἐστιν», is kept with it as its relation to origin and belonging (U0629). Neither concept is broader as a whole; they are one.
+
+**Change to the list.** U0630 is merged into U0716. The merged unit is named "Imitation (μιμέομαι, μιμηταί): of God, of Christ, of the apostles, and of the good seen in others". It merges 3John.P3.concept.06 (g08.E48), 1Thess.P3.concept.15 and 1Cor.P3.CON30 (g09.11), Eph.P3.C022 and Phil.P3.C.021 (g10.E61), and 2Tim.P3.CN21 (g12.E24). Its Books are 3 John, 1 Thessalonians, 1 Corinthians, Ephesians, Philippians, 2 Timothy, in the order of the reference. Its Includes field adds 3 John 11, with the good and the bad example of 3 John 9-12, and names Heb 6:12 and 13:7 as places no record compiles. It takes U0630's relation "Belongs to U0629 [recorded: g08.E48]" and U0716's "Contains U0900 [recorded: g12.E24]". The disputed relation between the two former units is removed. The open question of U0716 (a), whether imitation of God and of the apostle are one concept, is decided in question 50 below.
+
+### Group 9. The gifts given to each (U0708, U0797)
+
+#### Question 18. U0708 (The gifts (χαρίσματα) of the one Spirit, to profit withal) and U0797 (He gave gifts unto men: grace given to every one according to the measure of the gift of Christ)
+
+**Question.** Whether the gifts of the one Spirit in 1 Corinthians and the gifts of the ascended Christ in Ephesians are one concept or two.
+
+**Entries and records.** U0708 merges 1Cor.P3.CON24 (g09.6.2). U0797 merges Eph.P3.C026 (g10.E63). g09 judged the pair "same idea"; g10 judged it "related but distinct".
+
+**Options and support.**
+- One concept. Both are the gifts given to each member of the church for building up the one body, with apostles and prophets among them: «ἑκάστῳ δὲ δίδοται ἡ φανέρωσις τοῦ πνεύματος πρὸς τὸ συμφέρον» (1 Cor 12:7); «Ἑνὶ δὲ ἑκάστῳ ἡμῶν ἐδόθη ἡ χάρις κατὰ τὸ μέτρον τῆς δωρεᾶς τοῦ Χριστοῦ» (Eph 4:7); 1 Cor 12:28 and Eph 4:11-12 (g09.6.2).
+- Two concepts. The giver is named differently (the one Spirit, 1 Cor 12:11; God, 12:28; the ascended Christ, Eph 4:8-11), and Ephesians names its gifts persons, while 1 Corinthians names them manifestations of the Spirit (g10.E63; the doubt of g09.6.2).
+
+**Decision and reason.** One concept. The same author states the same idea in the same order of thought: grace or a gift given to each one, by measure or as the giver wills, in one body, for its building up, with apostles, prophets and teachers named first (1 Cor 12:4-11, 27-28; Eph 4:4-16). The differences that g10 names are found within 1 Corinthians itself. There the gifts are tied to the Spirit, the Lord and God in turn (12:4-6 «τὸ δὲ αὐτὸ πνεῦμα ... ὁ αὐτὸς κύριος ... ὁ αὐτὸς θεός»), and there too the gifts are persons set in the church (12:28 «οὓς μὲν ἔθετο ὁ θεὸς ἐν τῇ ἐκκλησίᾳ πρῶτον ἀποστόλους, δεύτερον προφήτας, τρίτον διδασκάλους»). So they do not divide the idea between the two letters. Romans states the same idea between them, in the words of both: «ἔχοντες δὲ χαρίσματα κατὰ τὴν χάριν τὴν δοθεῖσαν ἡμῖν διάφορα» in the one body (Rom 12:4-6). What Ephesians adds, the citation of Ps 68:19 and the giving by the ascended Christ, is that letter's own development of the one concept, and the concept study records it so.
+
+**Change to the list.** U0708 and U0797 are merged into one unit, named "The gifts given to each for the building up of the one body: the gifts (χαρίσματα) of the one Spirit, and the gifts of the ascended Christ (ἔδωκεν δόματα τοῖς ἀνθρώποις)". It merges 1Cor.P3.CON24 (g09.6.2) and Eph.P3.C026 (g10.E63). Its Books are 1 Corinthians, Ephesians. It keeps U0708's relations (Belongs to U0622 [recorded: g09.6.2]; Contains U0891 [disputed: g09.6.2, g11.116]). Its Includes field names Rom 12:4-8 and 1 Pet 4:10 as places that no record of this unit compiles, the first being within the Romans records of U0594 and U0779.
