@@ -698,3 +698,198 @@ These entries are part of the one list of concepts. Each entry is one unit of th
    - With U0159 (Scattering among the nations and gathering home; g02.E046): g05 judged G05-001 narrower, the return in exile being within g02.E046 in the same words (Deut 4:30; 30:1-2; 1 Kgs 8:47-48; Lam 3:21, 40), and only partly, since G05-001 also holds the call to turn before the judgement falls (Jer 25:5; 26:3; 36:3); g02 did not judge the pair, but g02 itself places g02.E048, in this unit, beneath g02.E046.
    - The writer's reading: the five entries rest on the verb šûḇ with YHWH as the one turned to and the evil way or foreign gods as what is turned from, and Mal 3:7 repeats Zech 1:3, Joel 2:12 and 1 Sam 7:3 take up Deut 30:2, 10, Jer 25:5 and 2 Kgs 17:13 and Ezek 33:11 share "from your evil ways", and Jonah 3:9 and Joel 2:14 share "who knows, he may turn"; the unit stands. The two questions that remain are those the members raised: whether YHWH's answering turning is part of the concept, and whether the Gentile city's turning is the same as the covenant people's return.
 
+### U0162. YHWH a jealous God, a consuming fire
+
+1. **Name**: "A jealous God" (אֵל קַנָּא, ʾēl qannāʾ, Deut 4:24; 5:9; 6:15; אֵל קַנּוֹא, ʾēl qannôʾ, Nah 1:2); "a consuming fire" (אֵשׁ אֹכְלָה, Deut 4:24); "and I will be jealous for my holy name" (וְקִנֵּאתִי לְשֵׁם קָדְשִׁי, Ezek 39:25).
+2. **Description**: YHWH is zealous for his exclusive claim on what is his, so that his jealousy is roused by other gods and images and burns against those who turn to them and against the power that opposes him, and is spent in judgement, and the same zeal works the rescue of a remnant and the restoring of his people for his holy name.
+3. **Original terms**: ʾēl qannāʾ (אֵל קַנָּא, Deut 4:24; 5:9; 6:15; Exod 20:5; 34:14); ʾēl qannôʾ (אֵל קַנּוֹא, Nah 1:2); ʾēš ʾōḵəlâ (אֵשׁ אֹכְלָה, "a consuming fire", Deut 4:24); yaqniʾuhû bəzārîm (יַקְנִאֻהוּ בְּזָרִים, "they made him jealous with strangers", Deut 32:16); qinʾâ (קִנְאָה, "jealousy, zeal"); qinnēʾ (קִנֵּא, "be jealous"); semel haqqinʾâ (סֵמֶל הַקִּנְאָה, "the image of jealousy", Ezek 8:3); qinʾaṯ YHWH taʿăśeh-zzōʾṯ (קִנְאַת יְהוָה תַּעֲשֶׂה־זֹּאת, "the zeal of YHWH will do this", 2 Kgs 19:31); bəqinʾāṯî la-YHWH (בְּקִנְאָתִי לַיהוָה, "my zeal for YHWH", 2 Kgs 10:16); qannōʾ qinnēʾṯî (קַנֹּא קִנֵּאתִי, "I have been very zealous", 1 Kgs 19:10); wayqannəʾû ʾōṯô (וַיְקַנְאוּ אֹתוֹ, "they provoked him to jealousy", 1 Kgs 14:22).
+4. **Includes and excludes**: Includes Deut 4:23-24; 5:8-9; 6:14-15; 32:16, 21; YHWH's jealousy as the Torah states it against other gods (Exod 20:5; 34:14) and as Nahum turns it against the power that plots against him (Nah 1:2), with its narrower forms beneath; YHWH's jealousy roused by idols and spent in judgement (Ezek 5:13; 8:3; 16:38, 42); his jealousy for his holy name in restoring (Ezek 39:25); the zeal of YHWH that brings out a remnant from Jerusalem (2 Kgs 19:31). Excludes envy of an equal or between men, human jealousy, and jealousy without love. The entries differ on human zeal for YHWH: G05-007 includes it (Jehu, 2 Kgs 10:16; Elijah, 1 Kgs 19:10, held in 1Kgs.P3.concept.18), while g04.02 excludes it (the zeal of a man for YHWH, Num 25:11, 13, is related but is not YHWH's jealousy). This difference is not decided here.
+5. **Belongs to**: U0077 (Idolatry, and whoring after other gods), from G05-007 (G05-004). g04.02 names none, and records that the Nahum analyst's "the character of the LORD" is not admitted (see U0052; g04.01).
+6. **Contains**: U0316 (YHWH's zeal for his land and pity on his people) and U0317 (YHWH's jealousy as fire that consumes the earth), by agreed relation and from g04.02 (g04.02.1; g04.02.2).
+7. **Books**: Deuteronomy, Nahum, Ezekiel, 2 Kings.
+8. **Merged records**: Deut.concept.23 (g02.E049); Nah.P3.concept.2 (g04.02); Ezek.concept.33, 2Kgs.P3.concept.17 (G05-007).
+9. **Open disagreements**:
+   - From g02.E049: none; Josh 24:19 «אֵל־קַנּוֹא הוּא» is held in g02.E078 (U0064, Holiness), whose record joins jealousy to holiness.
+   - From g04.02: whether Joel's zeal for the land (g04.02.1, now U0316) belongs to this concept. For: the same verb with YHWH as subject and the same exclusive claim on what is his ("my land", Joel 1:6; 4:2), acting against those who wrong it. Against: the Joel analyst excludes jealousy against his people (the sense of Exod 20:5), since the zeal is for (לְ) the land; the construction and the object may mark a different idea.
+   - From G05-007: whether Jehu's zeal is approved: 2 Kgs 10:30 has YHWH say that Jehu did well, and 10:31 that he did not walk in the law with all his heart, while Hos 1:4 visits "the blood of Jezreel" on his house (2 Kings H-04, recorded and not harmonised); the entry does not decide it.
+   - With U0317 (YHWH's jealousy as fire that consumes the earth; g04.02.2): g04 judged it the same idea as g02.E049 (Deut 4:24; 32:21-22 taken up in Zeph 1:18; 3:8 «וּבְאֵשׁ קִנְאָתוֹ תֵּאָכֵל כָּל־הָאָרֶץ»), with the doubt that Zephaniah widens the fire to the whole earth and that g04 writes it beneath g04.02; g02 judged g02.E049 broader, the fire being one form of the jealousy. The agreed relation places U0317 beneath this unit.
+   - With U0316, for g06.46 (YHWH's jealousy for Zion): g04 judged g04.02 broader (Zech 1:14; 8:2, which g04 writes as g04.02.1 with Joel 2:18), and g05 judged G05-007 broader (Zech 1:14 with 2 Kgs 19:31 and Ezek 39:25), noting that g06.46 excludes YHWH's jealousy against his own people for idolatry; g06 judged both pairs related but distinct: g04.02 is the broader exclusive claim, and G05-007 holds jealousy in judgement on his own people and human zeal for him, while only its restoring part (Ezek 39:25; 2 Kgs 19:31) is the same idea as g06.46.
+
+### U0163. No image: YHWH heard, not seen
+
+1. **Name**: "You saw no form, only a voice" (וּתְמוּנָה אֵינְכֶם רֹאִים זוּלָתִי קוֹל, Deut 4:12); no carved image (פֶּסֶל, pesel).
+2. **Description**: Israel may make no image of YHWH or of any creature for worship, because at Horeb it heard a voice and saw no form, and the worship of the host of heaven is forbidden.
+3. **Original terms**: ûṯəmûnâ ʾênəḵem rōʾîm zûlāṯî qôl (Deut 4:12); kî lōʾ rəʾîṯem kol-təmûnâ (כִּי לֹא רְאִיתֶם כָּל־תְּמוּנָה, "for you saw no form", 4:15); pesel (פֶּסֶל, "carved image"); massēḵâ (מַסֵּכָה, "cast image", 27:15).
+4. **Includes and excludes**: Includes Deut 4:12-25; 5:8; 27:15. Excludes art as such, and the visible theophany of fire and cloud.
+5. **Belongs to**: none recorded.
+6. **Contains**: none recorded.
+7. **Books**: Deuteronomy.
+8. **Merged records**: Deut.concept.24 (g02.E050).
+9. **Open disagreements**:
+   - From g02.E050: none; Worship and priesthood of man's making (U0183; g02.E082) is related: both records cite Deut 27:15 «אָרוּר הָאִישׁ אֲשֶׁר יַעֲשֶׂה פֶסֶל וּמַסֵּכָה», which Judg 17:3 takes up in «פֶּסֶל וּמַסֵּכָה».
+   - With U0077 (Idolatry, and whoring after other gods; g01-078): g01 judged g01-078 broader, since it includes the command against making an image (Exod 20:4) and the calf as its breach (Exod 32:4), and g02.E050 is that command as Deuteronomy grounds it, while allowing that the ground (a voice heard, no form seen) is not in g01-078; g02 judged them related but distinct: g01-078 is idolatry and whoring after other gods, g02.E050 the ban on any image grounded on "you saw no form".
+
+### U0164. The nations and their gods; the allotment of the nations
+
+1. **Name**: "Other gods" (אֱלֹהִים אֲחֵרִים, ʾĕlōhîm ʾăḥērîm); "when the Most High gave the nations their inheritance" (בְּהַנְחֵל עֶלְיוֹן גּוֹיִם, Deut 32:8).
+2. **Description**: The gods of the nations, which Israel has not known and which YHWH did not allot to it, are allotted to the peoples while YHWH takes Jacob as his portion, and they are called demons and no-gods.
+3. **Original terms**: ʾĕlōhîm ʾăḥērîm (Deut 29:25); ʾăšer ḥālaq YHWH ʾĕlōheḵā ʾōṯām ləḵōl hāʿammîm (אֲשֶׁר חָלַק יְהוָה אֱלֹהֶיךָ אֹתָם לְכֹל הָעַמִּים, "which YHWH your God allotted to all the peoples", Deut 4:19); bəhanḥēl ʿelyôn gôyim (Deut 32:8); kî ḥēleq YHWH ʿammô (כִּי חֵלֶק יְהוָה עַמּוֹ, "for YHWH's portion is his people", 32:9); yizbəḥû laššēḏîm lōʾ ʾĕlōah (יִזְבְּחוּ לַשֵּׁדִים לֹא אֱלֹהַּ, "they sacrificed to demons, not God", 32:17); bəlōʾ-ʾēl (בְלֹא־אֵל, "with a no-god", 32:21).
+4. **Includes and excludes**: Includes Deut 4:19; 29:25; 32:8-9, 17, 21. Excludes the nations' gods as true gods, and the nations as outside YHWH's rule.
+5. **Belongs to**: none recorded.
+6. **Contains**: none recorded.
+7. **Books**: Deuteronomy.
+8. **Merged records**: Deut.concept.25 (g02.E051).
+9. **Open disagreements**: From g02.E051: the text of Deut 32:8 (WLC «בְּנֵי יִשְׂרָאֵל»; Rahlfs «ἀγγέλων θεοῦ»; the Qumran reading «בְּנֵי אֱלֹהִים», citation needed) is handed on as Deut.ho.2, with Heiser's reading of the divine council recorded by the analyst as a tier-6 reading, not adopted. Related: g02.E073 (U0077), whose Judges record shows the gods unable to save (Judg 10:14) or defend themselves (6:31). The batch file gives no disagreement.
+
+### U0165. Devotion to destruction (חֵרֶם)
+
+1. **Name**: The ban; the devoted thing (חֵרֶם, ḥērem); "you shall utterly devote them to destruction" (הַחֲרֵם תַּחֲרִים, Deut 7:2; 20:17).
+2. **Description**: What is devoted is given over wholly to YHWH, the peoples of the land and an apostate town by destruction and the precious metals to his treasury, and whoever takes of it becomes devoted himself.
+3. **Original terms**: haḥărēm taḥărîm (Deut 7:2; 20:17); ḥērem (חֵרֶם, "devoted thing", Deut 7:26; 13:18; Josh 6:17-18; 7:1, 11-15); heḥĕrîm (הֶחֱרִים, "devote to destruction", Deut 2:34; Josh 2:10; 10:40; 11:12, 20); kî hāyû ləḥērem (כִּי הָיוּ לְחֵרֶם, "for they have become devoted", Josh 7:12).
+4. **Includes and excludes**: Includes Deut 2:34; 7:2, 26; 13:13-19; 20:16-18; Josh 2:10; 6:17-19, 25; 7:1, 11-15, 24-25; 10:40; 11:12, 20; 22:20; the contagion by which Israel is treated as Jericho; Rahab of the devoted city, who lives. Excludes war for plunder, plunder YHWH permits (Josh 8:2, 27; 11:14), and the distant cities to which peace is offered first (Deut 20:10-15).
+5. **Belongs to**: U0122 (Holy war and devoting to destruction), by agreed relation.
+6. **Contains**: U0143 (Amalek: its deed remembered, its memory blotted out, and the ban on it; entered in full by g02 under g02.E023, now U0142), from g02.E052.
+7. **Books**: Deuteronomy, Joshua.
+8. **Merged records**: Deut.concept.26, Josh.P3.concept.11 (g02.E052).
+9. **Open disagreements**: none recorded by g02.E052; related: Israel become like Canaan, and treated as Canaan (U0191; g02.E093), where Israel devotes an Israelite city (Judg 21:11 «תַּחֲרִימוּ»), and the breach of faith (U0137; g02.E017). The batch file gives no disagreement.
+
+### U0166. Vengeance belongs to YHWH: his judging and repaying
+
+1. **Name**: "Vengeance and recompense are mine" (לִי נָקָם וְשִׁלֵּם, Deut 32:35); "YHWH is avenging" (נֹקֵם יְהוָה, Nah 1:2, three times); "may YHWH judge between me and you" (יִשְׁפֹּט יְהוָה בֵּינִי וּבֵינֶךָ, 1 Sam 24:13).
+2. **Description**: Vengeance and recompense are YHWH's, who as judge requites wrong on his adversaries and enemies and avenges the blood of his servants, so that his servant does not avenge himself or save himself by his own hand, but leaves YHWH to judge between him and his enemy and to repay.
+3. **Original terms**: lî nāqām wəšillēm (Deut 32:35); kî ḏam-ʿăḇāḏāyw yiqqôm (כִּי דַם־עֲבָדָיו יִקּוֹם, "he avenges the blood of his servants", Deut 32:43); nōqēm (נֹקֵם, "avenging", Nah 1:2); nāqām (נָקָם, "vengeance"); nôṭēr (נוֹטֵר, "keeping, maintaining wrath", Nah 1:2); ləṣārāyw, ləʾōyəḇāyw (לְצָרָיו, לְאֹיְבָיו, "to his adversaries, to his enemies", Nah 1:2); yišpōṭ YHWH bênî ûḇêneḵā (1 Sam 24:13); wəyāḏî lōʾ ṯihyeh-bāḵ (וְיָדִי לֹא תִהְיֶה־בָּךְ, "but my hand shall not be against you", 24:13); wəhôšēaʿ yāḏəḵā lāḵ (וְהוֹשֵׁעַ יָדְךָ לָךְ, "and saving yourself by your own hand", 25:26); wəʾeṯ rāʿaṯ nāḇāl hēšîḇ YHWH bərōʾšô (וְאֶת רָעַת נָבָל הֵשִׁיב יְהוָה בְּרֹאשׁוֹ, "YHWH returned Nabal's evil on his head", 25:39); wa-YHWH yāšîḇ lāʾîš ʾeṯ-ṣiḏqāṯô (וַיהוָה יָשִׁיב לָאִישׁ אֶת־צִדְקָתוֹ, "YHWH repays each man his righteousness", 26:23).
+4. **Includes and excludes**: Includes Deut 32:35-43 (vengeance on his adversaries, and judgement and compassion for his people when their strength is gone, 32:36); 1 Sam 24:13, 16; 25:26, 31-39; 26:10, 23; YHWH's striking of Nabal; bloodguilt avoided; Nahum's threefold statement (Nah 1:2). Excludes private revenge, which the Torah forbids within Israel (Lev 19:18); refusal to fight in war (David fights YHWH's battles); and the vengeance YHWH commands (Amalek, 1 Sam 15:2-3), while g04.03 includes human agents of judgement only where the text names the vengeance as YHWH's.
+5. **Belongs to**: U0011 (Judgment that matches the sin) and U0217 (the judgment of God), by agreed relation. g04.03 leaves its broader concept open: the Nahum analyst names "the justice of the LORD", and whether the concept belongs to justice and righteousness (U0254; g04.18) is kept open (see below).
+6. **Contains**: U0011 (Judgment that matches the sin; it holds g02.E055, God repays in kind), from g02.E054.
+7. **Books**: Deuteronomy, 1 Samuel, Nahum.
+8. **Merged records**: Deut.concept.31, 1Sam.concept.13 (g02.E054); Nah.P3.concept.3 (g04.03).
+9. **Open disagreements**:
+   - U0011 is given both as agreed broader and, through g02.E055, as contained; the two placements rest on different pairs and are left open.
+   - From g02.E054: none between its records (the 1 Samuel record names Deut 32:35 among the passages elsewhere); the 1 Samuel record joins to this concept David's refusal to put forth his hand against YHWH's anointed, which is also held in g02.E089 (U0096).
+   - From g04.03: whether the concept belongs to justice and righteousness (U0254; g04.18), as recorded there.
+   - With U0217 (the judgment of God), for g10's E03 (The wrath of God and the day of judgement according to works): g10 judged its entry broader, since Rom 12:19 quotes Deut 32:35 (Ἐμοὶ ἐκδίκησις, ἐγὼ ἀνταποδώσω) as the ground of not avenging oneself, one part of the wrath and judgement of God; g02 judged them related but distinct: Rom 12:19 states g02.E054's idea exactly, but E03 is broader in another direction, and this is later disclosure.
+   - Judged by g05 only, and not in the writer's batch: g05 judged G05-086 (U0011, Blood returned on the head) narrower than g02.E054 (1 Kgs 2:32 with 1 Sam 25:39 «הֵשִׁיב יְהוָה בְּרֹאשׁוֹ» and Deut 32:35): blood returned by YHWH is one form of his repaying. g02 did not judge the pair.
+   - The writer's reading: Nah 1:2 and 1 Sam 24-26 both stand on Deut 32:35, 41, 43, so the unit stands; g02.E054 is centred on the servant leaving vengeance to YHWH, g04.03 on YHWH's own requital of his adversaries, and both are in Deut 32:35-43.
+
+### U0167. Justice without partiality
+
+1. **Name**: "You shall not regard faces in judgement" (לֹא־תַכִּירוּ פָנִים בַּמִּשְׁפָּט, Deut 1:17); "justice, justice you shall pursue" (צֶדֶק צֶדֶק תִּרְדֹּף, Deut 16:20); partiality (προσωπολημψία, Jas 2:1).
+2. **Description**: Those who judge must judge righteously, without regard of faces and without bribes, because judgement is God's and God himself shows no partiality, so that a matter stands only on two or three witnesses, and receiving the face of the rich and dishonouring the poor in the assembly makes men judges with evil thoughts and is sin, a transgression of the law.
+3. **Original terms**: lōʾ-ṯakkîrû p̄ānîm bammišpāṭ (Deut 1:17; 16:19); kî hammišpāṭ lēʾlōhîm hûʾ (כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא, "for the judgement is God's", Deut 1:17); ʾăšer lōʾ-yiśśāʾ p̄ānîm wəlōʾ yiqqaḥ šōḥaḏ (אֲשֶׁר לֹא־יִשָּׂא פָנִים וְלֹא יִקַּח שֹׁחַד, "who does not lift faces nor take a bribe", Deut 10:17); ṣeḏeq ṣeḏeq tirdōp̄ (Deut 16:20); ʿal-pî šənê ʿēḏîm (עַל־פִּי שְׁנֵי עֵדִים, "on the word of two witnesses", Deut 19:15); prosōpolēmpsia (προσωπολημψία, "partiality, receiving of faces", Jas 2:1); prosōpolēmpteō (προσωπολημπτέω, "show partiality", 2:9); diekrithēte en heautois (διεκρίθητε ἐν ἑαυτοῖς, "you made distinctions among yourselves", 2:4); kritai dialogismōn ponērōn (κριταὶ διαλογισμῶν πονηρῶν, "judges with evil thoughts", 2:4).
+4. **Includes and excludes**: Includes Deut 1:16-17; 10:17-18; 16:18-20; 17:8-13; 19:15-21; Jas 2:1-4, 9, with the term formed from the Law's λαμβάνειν πρόσωπον (Lev 19:15) and God's impartiality (Deut 10:17), and the wisdom from above that is ἀδιάκριτος (Jas 3:17). Excludes judgement by one witness, mercy to the murderer (Deut 19:13), and right judgement between guilty and innocent, which is not partiality.
+5. **Belongs to**: U0254 (justice and righteousness), by agreed relation.
+6. **Contains**: U0168 (Purge the evil from your midst), from g02.E056.
+7. **Books**: Deuteronomy, James.
+8. **Merged records**: Deut.concept.32 (g02.E056); Jas.P3.concept.18 (g07.E40).
+9. **Open disagreements**:
+   - From g02.E056: none; the king's justice (U0190; g02.E091) is related.
+   - From g07.E40: none; God who judges ἀπροσωπολήμπτως (1 Pet 1:17) is within g07.E41 (U0217, the judgment of God).
+   - With U0673 (The impartiality of God, πρόσωπον οὐ λαμβάνει; g08.E102): g02 judged g02.E056 broader, since Gal 2:6 «πρόσωπον θεὸς ἀνθρώπου οὐ λαμβάνει» is God's impartiality in the idiom of Deut 10:17, which g02.E056 holds as the ground of the judges' impartiality; g08 judged them related but distinct: the source idiom is Deuteronomy's, but g02.E056's concept is just judgement in Israel, g08.E102's God's own impartiality.
+   - Judged by g04 only, and not in the writer's batch: g04 judged g04.18 (U0254) broader than g02.E056, Deut 16:19 being the justice of judges without bribe or partiality whose perversion g04.18 includes (Mic 3:11; 7:3; Isa 1:23), noting that g02.E056 includes the rule of two or three witnesses, which g04.18 does not touch. g02 did not judge the pair; the agreed relation of the units agrees with it.
+
+### U0168. Purge the evil from your midst
+
+1. **Name**: "You shall purge the evil from your midst" (וּבִעַרְתָּ הָרָע מִקִּרְבֶּךָ, Deut 13:6; 17:7).
+2. **Description**: Israel puts away guilt from the people by the judgement of the guilty, so that the evil, or innocent blood, does not remain on Israel, and all Israel hears and fears.
+3. **Original terms**: ûḇiʿartā hāraʿ miqqirbeḵā (Deut 13:6; 17:7; 19:19; 21:21; 22:21-24; 24:7); ûḇiʿartā ḏam-hannāqî (וּבִעַרְתָּ דַּם־הַנָּקִי, "you shall purge the innocent blood", 19:13; 21:9); wəḵol-yiśrāʾēl yišməʿû wəyirāʾûn (וְכָל־יִשְׂרָאֵל יִשְׁמְעוּ וְיִרָאוּן, "and all Israel shall hear and fear", 13:12; 21:21).
+4. **Includes and excludes**: Includes Deut 13:6, 12; 17:7, 12-13; 19:13, 19-20; 21:9, 21; 22:21-24; 24:7. Excludes vengeance by private hand, and punishment of the innocent (24:16).
+5. **Belongs to**: from g02.E057: U0167 (Justice without partiality; the record: part of it) and U0012 (Life for life; it holds g02.E064, innocent blood and bloodguilt on the land, by the variant «וּבִעַרְתָּ דַּם הַנָּקִי», 19:13; 21:9).
+6. **Contains**: none recorded.
+7. **Books**: Deuteronomy.
+8. **Merged records**: Deut.concept.16 (g02.E057).
+9. **Open disagreements**:
+   - From g02.E057: none; the record names Judg 20:13 and 2 Sam 4:11 as places that take it up.
+   - With U0065 ("You shall be holy, for I YHWH your God am holy"), for g09's entry 5 (Holiness, ἁγιασμός: God making his people holy): g09 judged its entry broader, since it includes the church's removal of the evil man, which Paul gives in the words of Deuteronomy's formula (1 Cor 5:13 «ἐξάρατε τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν», Deut 17:7 LXX); g02 judged them related but distinct: g02.E057 is Israel's purging by judgement of the guilty, and in 1 Corinthians the removal is from the church's fellowship, not by death; both note that the formula is the same and the act differs, and that this is later disclosure.
+
+### U0169. Rejoicing before YHWH
+
+1. **Name**: "You shall rejoice before YHWH your God" (וּשְׂמַחְתֶּם לִפְנֵי יְהוָה אֱלֹהֵיכֶם, Deut 12:12).
+2. **Description**: Israel is commanded to rejoice before YHWH at the chosen place, with household, Levite, sojourner and poor, in all the good YHWH has given, and the curse falls on those who did not serve YHWH with joy.
+3. **Original terms**: ûśmaḥtem lip̄nê YHWH ʾĕlōhêḵem (Deut 12:12; 16:11); wəhāyîṯā ʾaḵ śāmēaḥ (וְהָיִיתָ אַךְ שָׂמֵחַ, "and you shall be altogether joyful", 16:15); bəśimḥâ (בְּשִׂמְחָה, "with joy", 28:47).
+4. **Includes and excludes**: Includes Deut 12:7, 12, 18; 14:26; 16:11, 14-15; 26:11; 27:7; 28:47. Excludes joy in the nations' feasts, and joy in wealth as one's own.
+5. **Belongs to**: none recorded.
+6. **Contains**: none recorded.
+7. **Books**: Deuteronomy.
+8. **Merged records**: Deut.concept.35 (g02.E060).
+9. **Open disagreements**:
+   - None recorded by g02.E060.
+   - With U0460 (Joy given by YHWH in his worship; g06.22): g02 judged the same idea, the rejoicing at the feasts in the house (2 Chr 30:21) being the command of Deut 16:11, 14 at the place YHWH chooses, with the doubt that g06.22 is joy given by YHWH (Ezra 6:22 «כִּי שִׂמְּחָם יְהוָה»; Neh 12:43) and g02.E060 joy commanded; g06 judged them related but distinct for that reason, while noting that Deut 16:15 grounds the joy in YHWH's blessing.
+
+### U0170. The brother: the fellow Israelite, not to be oppressed or enslaved
+
+1. **Name**: "Your brother" (אָחִיךָ, ʾāḥîḵā, Deut 15:2-12); "our flesh is as the flesh of our brothers" (כִּבְשַׂר אַחֵינוּ בְּשָׂרֵנוּ, Neh 5:5).
+2. **Description**: The fellow member of God's people is the brother, of one flesh, and the law of release, lending, the servant, the lost animal, the king and the prophet chosen from among the brothers, and the punished man who must not be degraded, are shaped by brotherhood, so that loans on pledge, seizure of land and sale of a brother into slavery are forbidden.
+3. **Original terms**: ʾāḥîḵā (אָחִיךָ, "your brother"); miqqereḇ ʾaḥeḵā (מִקֶּרֶב אַחֶיךָ, "from among your brothers", Deut 17:15; 18:15); kî ʾāḥîḵā hûʾ (כִּי אָחִיךָ הוּא, "for he is your brother", of Edom, 23:8); ʾaḥênû (אַחֵינוּ, "our brothers", Neh 5:1, 5, 8); kiḇśar ʾaḥênû bəśārēnû (Neh 5:5); maššāʾ (מַשָּׁא, "loan on pledge, exaction", Neh 5:7, 10); māḵar (מָכַר, "sell", 5:8); qānâ (קָנָה, "buy back", 5:8).
+4. **Includes and excludes**: Includes Deut 15:2-12; 17:15, 20; 18:15; 22:1-4; 23:8, 20; 24:7; 25:3; Neh 5:1-13 (the redemption of a sold brother, 5:8; the release of debts, 5:10-12) and 10:32, with the argument from Lev 25 and Deut 15. Excludes the foreigner (Deut 15:3; 23:21), who is treated differently, kinship by blood only within a family, and charity as a matter of choice.
+5. **Belongs to**: none recorded.
+6. **Contains**: U0171 (Raising up the name of the dead on his inheritance) and U0172 (The brotherhood of the tribes, and its breaking), from g02.E061.
+7. **Books**: Deuteronomy, Nehemiah.
+8. **Merged records**: Deut.concept.38 (g02.E061); Neh.concept.9 (g07.E11).
+9. **Open disagreements**:
+   - From g07.E11: whether the cry of the defrauded labourers (U0529; g07.E29; Jas 5:4) and the oppression of the brothers by the rich (Jas 2:6) are the same concept. For: Neh 5:1 "the great cry (צַעֲקַת) of the people against their brothers", the rich of the same people, beside Jas 5:4 (κράζει; αἱ βοαί) and 2:6 (καταδυναστεύουσιν). Against: the texts rest on different laws (Lev 25; Deut 15 against Lev 19:13; Deut 24:14-15), James does not name the oppressors brothers (H-Jas-10), and neither text takes up the other. Kept apart.
+   - With U0407 (Release, dərôr, proclaimed and betrayed; G05-018): g07 judged the same idea, since Jer 34:9, 14 (taking up Deut 15:12) forbid holding a Judahite brother as a slave as Neh 5:5, 8 do, and in both the release is bound by a solemn act (Jer 34:8; Neh 5:12-13), with the doubt that G05-018 is centred on the covenant broken and YHWH's "release to the sword" (Jer 34:17); g05 did not judge the pair.
+   - With U0153 (The release in the seventh year; g02.E039): g07 judged g07.E11 broader, since Neh 10:32 joins the fallow of Exod 23:11 with the release of the debt of Deut 15:2, which with Neh 5:10-11 is one part of g07.E11, noting that g02.E039 also makes the year of release the time of the reading of the Torah; g02 did not judge the pair.
+   - With U0092 (Provision for the poor and the brother who grows poor; g01-093): g01 judged the same idea, the duty not to exact interest from or enslave a brother who grows poor (Lev 25:35-37, 39-43; Neh 5:5, 7-8, 10), noting that Lev 25:39-43 is in g01-116 and g01-057 rather than g01-093; g07 judged them related but distinct: g01-093 is provision for the poor by offerings, gleanings and support, g07.E11 the forbidding of oppression of the brother by debt and slavery.
+
+### U0171. Raising up the name of the dead on his inheritance
+
+1. **Name**: "To raise up the name of the dead on his inheritance" (לְהָקִים שֵׁם־הַמֵּת עַל־נַחֲלָתוֹ, Ruth 4:5, 10); "shall stand on the name of his dead brother" (יָקוּם עַל־שֵׁם אָחִיו הַמֵּת, Deut 25:6).
+2. **Description**: When a man dies without a son, his brother, or in Ruth his redeemer, takes the widow so that a son stands on the dead man's name and the name is not blotted out from Israel or cut off from his brothers and the gate of his town, and refusal brings shame.
+3. **Original terms**: yāqûm ʿal-šēm ʾāḥîw hammēṯ (Deut 25:6); wəlōʾ-yimmāḥeh šəmô miyyiśrāʾēl (וְלֹא־יִמָּחֶה שְׁמוֹ מִיִּשְׂרָאֵל, "that his name be not blotted out of Israel", 25:6); yāḇām (יָבָם, "husband's brother", 25:5, 7); ləhāqîm šēm-hammēṯ ʿal-naḥălāṯô (Ruth 4:5, 10); wəlōʾ-yikkārēṯ šēm-hammēṯ (וְלֹא־יִכָּרֵת שֵׁם־הַמֵּת, "that the name of the dead be not cut off", Ruth 4:10); lōʾ-yiḇneh ʾeṯ-bêṯ ʾāḥîw (לֹא־יִבְנֶה אֶת־בֵּית אָחִיו, "will not build up his brother's house", Deut 25:9).
+4. **Includes and excludes**: Includes Deut 25:5-10; Ruth 1:11-13 (Naomi reasons from the duty); 3:13; 4:5-6, 10, 14, 17; the refusal of the duty (Deut 25:7-10; Ruth 4:6); the names called in blessing. Excludes marriage for the living brother's gain, remembrance by monument or fame without an heir, and the redemption of land without the widow, taken by itself.
+5. **Belongs to**: from g02.E062: U0170 (The brother; the Deuteronomy record), U0115 (Redemption and release in the jubilee; it holds g02.E105, redemption, as the Ruth record places it) and U0200 (Building the house: a man's line continued; Deut 25:9 «לֹא־יִבְנֶה אֶת־בֵּית אָחִיו», which Ruth 4:11 answers).
+6. **Contains**: none recorded.
+7. **Books**: Deuteronomy, Ruth.
+8. **Merged records**: Deut.concept.42, Ruth.P3.concept.3 (g02.E062).
+9. **Open disagreements**: From g02.E062: (1) the Ruth record says the book takes up Deut 25:5-10 and "shows the law's intent achieved by one who is not a brother"; whether the act in Ruth is the brother's duty of Deut 25 or a distinct duty of the redeemer that takes up its intent is kept open. (2) H-Ruth-10: how the legal line (Obed raises Mahlon's name, Ruth 4:10) stands with the line of descent (Obed counted as Boaz's son, 4:21). The batch file gives no other disagreement.
+
+### U0172. The brotherhood of the tribes, and its breaking
+
+1. **Name**: "Against the sons of Benjamin my brother" (עִם־בְּנֵי בִנְיָמִן אָחִי, Judg 20:23, 28): the tribes as brothers.
+2. **Description**: The tribes of Israel are brothers who go up together, and the book shows their brotherhood broken, in refusals to come, in quarrels, and at last in all Israel as one man against Benjamin and in grief over a tribe cut off.
+3. **Original terms**: ʾāḥîw (אָחִיו, "his brother", Judg 1:3); ʿim-bənê ḇinyāmin ʾāḥî (Judg 20:23, 28); kəʾîš ʾeḥāḏ (כְּאִישׁ אֶחָד, "as one man", 20:1, 8, 11); nigdaʿ hayyôm šēḇeṭ ʾeḥāḏ miyyiśrāʾēl (נִגְדַּע הַיּוֹם שֵׁבֶט אֶחָד מִיִּשְׂרָאֵל, "one tribe is cut off from Israel today", 21:6).
+4. **Includes and excludes**: Includes Judg 1:3; 5:14-18, 23; 8:1-9, 15-17; 12:1-6; 15:9-13; 19:29-21:23. Excludes the kin-loyalty of Shechem to Abimelech (9:3), which the record calls the counterfeit of brotherhood.
+5. **Belongs to**: from g02.E063: U0170 (The brother; g02's own placement, since Judg 20:23, 28 and 21:6 call Benjamin "brother" as Deuteronomy calls the fellow Israelite) and U0191 (Israel become like Canaan, and treated as Canaan; the Judges record).
+6. **Contains**: none recorded.
+7. **Books**: Judges.
+8. **Merged records**: Judg.P3.CON22 (g02.E063).
+9. **Open disagreements**: From g02.E063: the placement under U0170 is g02's, not the Judges record's; the director may judge the brotherhood of tribes a distinct concept. The batch file gives no other disagreement.
+
+### U0173. YHWH's atonement for innocent blood and for his land
+
+1. **Name**: "Atone for your people Israel, whom you redeemed, YHWH" (כַּפֵּר לְעַמְּךָ יִשְׂרָאֵל אֲשֶׁר־פָּדִיתָ יְהוָה, Deut 21:8); "and he atones for his land, his people" (וְכִפֶּר אַדְמָתוֹ עַמּוֹ, Deut 32:43).
+2. **Description**: YHWH forgives his people for blood they cannot clear, when asked at the unsolved killing, and atones for his land and people at the end of the Song.
+3. **Original terms**: kappēr ləʿammaḵā yiśrāʾēl ʾăšer-pāḏîṯā YHWH (Deut 21:8); wəkipper ʾaḏmāṯô ʿammô (Deut 32:43).
+4. **Includes and excludes**: Includes Deut 21:8; 32:43. Excludes atonement by the people's own act alone.
+5. **Belongs to**: U0012 (Life for life: the shedder of man's blood answers with his own; it holds g02.E064, innocent blood and bloodguilt on the land), from g02.E065.
+6. **Contains**: none recorded.
+7. **Books**: Deuteronomy.
+8. **Merged records**: Deut.concept.47 (g02.E065).
+9. **Open disagreements**:
+   - From g02.E065: none; related are 2 Sam 21:3 «וּבַמָּה אֲכַפֵּר» (in g02.E064, U0012) and YHWH entreated for the land at the altar (U0185; g02.E085).
+   - With U0074 (Atonement; g01-075): g01 judged g01-075 broader, atonement in general by blood and offering, with Num 35:33 «וְלָאָרֶץ לֹא־יְכֻפַּר לַדָּם» using the same verb for the land, while allowing that in Deut 21:8 the atonement is asked of YHWH by prayer, not made at the altar; g02 judged them related but distinct for that reason: g01-075 is atonement by blood and offering through the priest (Lev 17:11), g02.E065 YHWH asked to atone for blood the people cannot clear, with the heifer's neck broken but no altar.
+
+### U0174. Refuge for the one who kills without intent
+
+1. **Name**: The towns of refuge (עָרֵי הַמִּקְלָט, ʿārê hammiqlāṭ, Josh 20:2).
+2. **Description**: Israel appoints towns of refuge where one who has killed without intent may flee from the avenger of blood until he stands before the congregation, open to Israel and to the sojourner.
+3. **Original terms**: ʿārê hammiqlāṭ (Josh 20:2); makkēh-nep̄eš bišḡāḡâ (מַכֵּה־נֶפֶשׁ בִּשְׁגָגָה, "one who strikes a person unintentionally", Josh 20:3, 9); biḇlî-ḏaʿaṯ (בִּבְלִי־דַעַת, "without knowing", Josh 20:3; Deut 19:4); gōʾēl haddām (גֹּאֵל הַדָּם, "the avenger of blood", Josh 20:3, 5, 9); ʿaḏ ʿomḏô lip̄nê hāʿēḏâ (עַד עָמְדוֹ לִפְנֵי הָעֵדָה, "until he stands before the congregation", 20:6, 9).
+4. **Includes and excludes**: Includes Josh 20:1-9 and the towns named again among the Levitical towns (21:13, 21, 27, 32, 38), with the law of Deut 4:41-43 and 19:1-13 that Deut.concept.39 holds. Excludes deliberate murder. Near it: the manslayer without intent of Num 35 (U0119, The high hand).
+5. **Belongs to**: U0012 (Life for life), by agreed relation and from g02.E066 (g02.E064); U0021 (YHWH as the priests' portion and inheritance; it holds g02.E009), from g02.E066, since the Joshua record makes the towns of refuge Levitical.
+6. **Contains**: none recorded.
+7. **Books**: Joshua.
+8. **Merged records**: Josh.P3.concept.26 (g02.E066).
+9. **Open disagreements**: none recorded by g02.E066, and the batch file gives none.
+
+### U0175. The assembly of YHWH
+
+1. **Name**: The assembly of YHWH (קְהַל יְהוָה, qəhal YHWH, Deut 23:2-9).
+2. **Description**: The assembly of YHWH is a body whose boundaries YHWH sets, excluding some for ever, Ammon and Moab among them, and admitting Edom and Egypt in the third generation.
+3. **Original terms**: qəhal YHWH (Deut 23:2-9); lōʾ-yāḇōʾ ... biqhal YHWH (לֹא־יָבֹא ... בִּקְהַל יְהוָה, "shall not enter the assembly of YHWH", 23:2-4).
+4. **Includes and excludes**: Includes Deut 23:2-9, with the grounds in what the nations did to Israel and in YHWH's love (23:5-6) and in brotherhood and sojourning (23:8). Excludes the nation as a race only, and the camp.
+5. **Belongs to**: none recorded.
+6. **Contains**: none recorded.
+7. **Books**: Deuteronomy.
+8. **Merged records**: Deut.concept.40 (g02.E067).
+9. **Open disagreements**: From g02.E067: Deut.ho.19 and H-Ruth-05: how Ruth the Moabite, who joins YHWH's people (U0178; g02.E072), stands with Deut 23:4. Neither analyst shows a link between the passages; the Ruth record says the book does not raise the question. Kept open. The batch file gives no other disagreement.
+
