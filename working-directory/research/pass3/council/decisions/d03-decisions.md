@@ -369,7 +369,7 @@ The Open disagreements of all 67 units of the share were read. The questions tak
 **Entries and records.** As in question 24.
 
 **Options and support.**
-1. One concept: one title of Exod 19:5 (סְגֻלָּה; λαὸς περιούσιος in the Greek of Exod 19:5) and one claim of God on a people as his own, which the later texts take up in the same words: «וְהָיוּ לִי ... סְגֻלָּה» (Mal 3:17); «καθαρίσῃ ἑαυτῷ λαὸν περιούσιον» (Titus 2:14); and 1 Pet 2:9-10 gives the names and cites Hos 2:25, «οἵ ποτε οὐ λαὸς νῦν δὲ λαὸς θεοῦ».
+1. One concept: one title of Exod 19:5 (סְגֻלָּה; in the Greek of Exod 19:5, Rahlfs, read in the CCAT text of the project's library, «ἔσεσθέ μοι λαὸς περιούσιος ἀπὸ πάντων τῶν ἐθνῶν») and one claim of God on a people as his own, which the later texts take up in the same words: «וְהָיוּ לִי ... סְגֻלָּה» (Mal 3:17); «καθαρίσῃ ἑαυτῷ λαὸν περιούσιον» (Titus 2:14); and 1 Pet 2:9-10 gives the names and cites Hos 2:25, «οἵ ποτε οὐ λαὸς νῦν δὲ λαὸς θεοῦ».
 2. Three concepts, or one title with three referents: the bearers differ, and the first hearers of Deuteronomy could not know the later bearers.
 
 **Decision and reason.** One concept. The later authors do not use the title of a different idea; they say who bears it, and 1 Pet 2:9-10 states the transfer in so many words. Who bears the title is the development of the one concept, which the concept study records in the order of writing, with what the first hearers of each book could understand kept apart from what later Scripture discloses. A title, as the specification directs, is also studied as a title, apart from the concept.
@@ -389,4 +389,144 @@ The Open disagreements of all 67 units of the share were read. The questions tak
 **Decision and reason.** U0337 holds two concepts, and one of them is one concept with U0130. The family inheritance of land, allotted by lot, held from the fathers, coveted and seized, is one idea from Joshua to Micah and Kings (Mic 2:5 takes up Josh 18:10 in its own words). The people as YHWH's own inheritance is a different idea under the same word, which the text joins to the exodus (Deut 9:29; 1 Kgs 8:51), not to the lot.
 
 **Change to the list.** U0337 is divided. (a) Its strand of the land inheritance is merged with U0130: name "The inheritance (נַחֲלָה): the land allotted by lot before YHWH, held from the fathers, and seized" («וַיַּשְׁלֵךְ לָהֶם יְהוֹשֻׁעַ גּוֹרָל ... לִפְנֵי יְהוָה», Josh 18:10; «נַחֲלַת אֲבֹתַי», 1 Kgs 21:3); records Josh.P3.concept.2 (g02.E008), and Mic.P3.concept.8 (g04.22) and 1Kgs.P3.concept.29 (G05-055) for Mic 2:2-5, 10; 1 Kgs 8:36; 12:16; 21:3-4; Books Joshua, Micah, 1 Kings; Belongs to U0020 (agreed) and U0422 (disputed, as G05-055 records); Contains U0021. (b) U0337 keeps the strand of the people as YHWH's inheritance: name "The people as YHWH's inheritance" («כִּי־עַמְּךָ וְנַחֲלָתְךָ הֵם», 1 Kgs 8:51; «צֹאן נַחֲלָתֶךָ», Mic 7:14), with Mic 7:14, 18; 1 Kgs 8:51, 53 and the same two records named for those passages. Whether (b) is one concept with U0379 (YHWH's people and inheritance before the nations) is not in this share and is named for the director.
+
+### 28. U0131 (Rest round about and peace given by YHWH): the merge of 1 Chronicles and Haggai
+
+**Question.** g06.18 asks the director's judgement on its merge of 1Chr.concept.7 and Hag.concept.12: whether Haggai's peace in the place of the house is the same idea as the rest and peace of 1 Chronicles.
+
+**Entries and records.** U0131 merges Josh.P3.concept.4, Judg.P3.CON26 (g02.E010), 1Kgs.P3.concept.24 (G05-039), 1Chr.concept.7 and Hag.concept.12 (g06.18).
+
+**Options and support.**
+1. One idea: «וְשָׁלוֹם וָשֶׁקֶט אֶתֵּן עַל־יִשְׂרָאֵל בְּיָמָיו הוּא־יִבְנֶה בַיִת לִשְׁמִי» (1 Chr 22:9-10) and «וּבַמָּקוֹם הַזֶּה אֶתֵּן שָׁלוֹם» (Hag 2:9): YHWH gives peace, with the same verb, joined to the house; and Zechariah, speaking of the same time, names the want of peace before the founding as «וְלַיּוֹצֵא וְלַבָּא אֵין־שָׁלוֹם מִן־הַצָּר» (Zech 8:10), peace from the adversary, as rest is from enemies (Deut 12:10; 1 Chr 22:9).
+2. Two ideas: Haggai does not use מְנוּחָה, and the want that Haggai describes is drought and blight (Hag 1:10-11; 2:16-17), not enemies.
+
+**Decision and reason.** One idea; the merge stands. 1 Chr 22:9 itself joins rest from enemies round about to the peace YHWH gives, and Hag 2:9 promises that peace, with the same verb, at the house; the contemporary word of Zech 8:10 shows that the want of peace before the founding included the adversary. The drought and blight of Haggai are held in U0282 and U0478 (question 18), not in this record.
+
+**Change to the list.** None.
+
+### 29. U0131 (Rest round about and peace given by YHWH) and U0496 (Rest from enemies)
+
+**Question.** g06.18 asks whether Esther's rest from enemies (Esth.P3.concept.6, g06.81, U0496) belongs to U0131.
+
+**Entries and records.** U0496 merges Esth.P3.concept.6 (g06.81); its entry excludes any naming of a giver, "the text names none".
+
+**Options and support.**
+1. One concept: Esther uses the wording of the rest from enemies, «וְנוֹחַ מֵאֹיְבֵיהֶם» (Esth 9:16) and «כַּיָּמִים אֲשֶׁר־נָחוּ בָהֶם הַיְּהוּדִים מֵאוֹיְבֵיהֶם» (9:22), as Deut 12:10 «וְהֵנִיחַ לָכֶם מִכָּל־אֹיְבֵיכֶם מִסָּבִיב» and Josh 21:44.
+2. Two concepts: U0131 is the rest that YHWH gives, as he promised (Josh 21:44; 1 Kgs 8:56 «אֲשֶׁר נָתַן מְנוּחָה לְעַמּוֹ ... כְּכֹל אֲשֶׁר דִּבֵּר»); Esther names no giver, and its rest follows the Jews' own fighting and gives the date of a feast.
+
+**Decision and reason.** Kept open. The wording of Esther is that of the rest from enemies, but the concept of U0131 is defined by the giver, and Esther does not say whether the rest of Adar is the rest YHWH gives; the text leaves that unsaid, and the council cannot supply it. Neither option is shown by the wording alone.
+
+**Change to the list.** None. U0496 stays a unit, and the question stays under the Open disagreements of U0131 and U0496 with both options.
+
+### 30. U0132 (Dispossessing the nations, and the nations that remain) and U0020 (The land that YHWH gives)
+
+**Question.** g02.E011 leaves open whether the Judges record Judg.P3.CON20, merged by g02 into U0020 because it covers the gift, the lots and the failure, belongs rather in U0132, where its central passages (Judg 1:19-36) would sit.
+
+**Entries and records.** U0020 merges Num.P3.C.011 (g01-020), Deut.concept.5, Josh.P3.concept.1 and Judg.P3.CON20 (g02.E007). U0132 merges Josh.P3.concept.13 (g02.E011). The Judges record names among its terms «נַחֲלָה», «גּוֹרָל», «לֹא הוֹרִישׁ» and «לָמַס».
+
+**Options and support.**
+1. U0132: Judg 1:28 «וַיָּשֶׂם אֶת־הַכְּנַעֲנִי לָמַס וְהוֹרֵישׁ לֹא הוֹרִישׁוֹ» repeats Josh 17:13 «וַיִּתְּנוּ אֶת־הַכְּנַעֲנִי לָמַס וְהוֹרֵשׁ לֹא הוֹרִישׁוֹ», which is in U0132; and Judg 2:3, 21 «לֹא־אוֹסִיף לְהוֹרִישׁ ... מִן־הַגּוֹיִם אֲשֶׁר־עָזַב יְהוֹשֻׁעַ» is the nations that remain.
+2. U0020: the record also holds YHWH's gift of the land, the tribes' lots and the inheritance (Judg 2:6 «אִישׁ לְנַחֲלָתוֹ לָרֶשֶׁת אֶת־הָאָרֶץ»; 11:12-27; 18:1; 21:23).
+
+**Decision and reason.** The record speaks of two concepts. Its failure to dispossess and the nations left (Judg 1:19-36; 2:1-3, 20-23) are the idea of U0132, in the very words of Joshua; its gift and inheritance of the land are the idea of U0020. The record cannot be divided, so it stays where it is merged and is named by the other unit for its passages.
+
+**Change to the list.** U0132's Includes add Judg 1:19-36; 2:1-3, 20-23, naming Judg.P3.CON20 (g02.E007) for them; its Books add Judges. The record stays merged in U0020.
+
+### 31. U0137 (Breach of faith (maʿal) toward YHWH, and the guilt it brings on the whole people): guilt
+
+**Question.** g06.02 asks whether guilt (ʾašmâ), which the Ezra record joins to maʿal, is a concept of its own.
+
+**Entries and records.** U0137 merges Josh.P3.concept.12 (g02.E017), Ezek.concept.13 (G05-019), 1Chr.concept.2, 2Chr.P3.concept.05 and Ezra.concept.13 (g06.02).
+
+**Options and support.**
+1. One concept with the breach: the text names the guilt as what the breach brings, in the same sentence: «אַתֶּם מְעַלְתֶּם ... לְהוֹסִיף עַל־אַשְׁמַת יִשְׂרָאֵל» (Ezra 10:10), and the guilt offering for it «וַאֲשֵׁמִים אֵיל־צֹאן עַל־אַשְׁמָתָם» (10:19) in the terms of Lev 5:15 «נֶפֶשׁ כִּי־תִמְעֹל מַעַל ... וְהֵבִיא אֶת־אֲשָׁמוֹ».
+2. A concept of its own: guilt grows "to the heavens" (Ezra 9:6-7) and is confessed for the generations, apart from the act of maʿal.
+
+**Decision and reason.** One concept, as the unit stands. In the records and passages of this unit, guilt is the burden that the breach brings on the whole people, which is what the unit's name says; Ezra 10:10, 19 and Lev 5:15 join the two words to one act. Whether a concept of guilt in general (ʾāšām beyond the breach of faith) runs through Scripture is not shown by the records of this share and is not decided here.
+
+**Change to the list.** None.
+
+### 32. U0137 (Breach of faith (maʿal) toward YHWH) and U0506 (Faithfulness to covenant and its betrayal (bāḡaḏ))
+
+**Question.** g06.02 asks whether Malachi's betrayal (bāḡaḏ; Mal.concept.7, g06.94, U0506) names the same breach in another word.
+
+**Entries and records.** U0137 as in question 31. U0506 merges Mal.concept.7 (g06.94).
+
+**Options and support.**
+1. One concept: the same deed is named by both words. Ezra 10:10 «אַתֶּם מְעַלְתֶּם וַתֹּשִׁיבוּ נָשִׁים נָכְרִיּוֹת» and Mal 2:11 «בָּגְדָה יְהוּדָה ... כִּי חִלֵּל יְהוּדָה קֹדֶשׁ יְהוָה ... וּבָעַל בַּת־אֵל נֵכָר»; and Malachi's "profaned the holy thing of YHWH" is the trespass on holy things that defines maʿal (Lev 5:15 «מִקָּדְשֵׁי יְהוָה»).
+2. Two concepts: bāḡaḏ in Mal 2:10-16 is the betrayal of those bound by covenant before YHWH, a man against his brother (2:10) and against the wife of his covenant (2:14), as well as against YHWH; maʿal is the breach of trust toward YHWH and his holy things, which brings his act on the whole people.
+
+**Decision and reason.** Two concepts, which meet at one deed. The two words name the marriages to foreign wives alike (Ezra 9-10; Mal 2:11), but the concepts are not one: Malachi's betrayal reaches to brother and wife, which maʿal in these records does not, and maʿal carries the guilt of the whole people and its offering, which Malachi does not state.
+
+**Change to the list.** None to the units. The concept studies of U0137 and U0506 record their meeting at Mal 2:11 with Ezra 9:1-2; 10:10.
+
+### 33. U0139 (Hearing YHWH's voice and doing his word, and rebellion against his mouth): the merge of G05-024
+
+**Question.** g05 marks its own merge (Jer.P3.concept.24, 1Kgs.P3.concept.22, Ezek.concept.9) as needing the director's judgement, because Ezekiel's record names a people («בֵּית מְרִי») and the others an act.
+
+**Entries and records.** U0139 merges Deut.concept.8 (g02.E019) and the three records of G05-024.
+
+**Options and support.**
+1. One concept: the name of the people is the act it does. «כִּי בֵּית מְרִי הֵמָּה» is set beside «אִם־יִשְׁמְעוּ וְאִם־יֶחְדָּלוּ» (Ezek 2:5, 7), and «אָזְנַיִם לָהֶם לִשְׁמֹעַ וְלֹא שָׁמֵעוּ כִּי בֵּית מְרִי הֵם» (12:2); the root is that of «יַעַן כִּי מָרִיתָ פִּי יְהוָה» (1 Kgs 13:21), «וַתַּמְרוּ אֶת־פִּי יְהוָה» (Deut 1:43; 9:23) and «כִּי פִיהוּ מָרִיתִי» (Lam 1:18).
+2. Two concepts: a people characterised by a name, and the act of not hearing.
+
+**Decision and reason.** One concept; the merge stands. Ezekiel defines the "house of rebellion" by its not hearing (12:2), and charges the prophet not to be rebellious "like the rebellious house" but to hear (2:8); the name is the act become the people's character, in the root that Deuteronomy and Kings use for the act.
+
+**Change to the list.** None.
+
+### 34. U0140 (The book of the Torah of Moses): the merge of Malachi and Ezra
+
+**Question.** g06.103 asks the director's judgement on its merge of Mal.concept.21 and Ezra.concept.6: the Malachi record's concept is the call to remember the law and the priests' teaching of it, the Ezra record's the doing of worship "as it is written".
+
+**Entries and records.** U0140 merges Deut.concept.37, Josh.P3.concept.8 (g02.E020), 2Kgs.P3.concept.10 (G05-028), Mal.concept.21 and Ezra.concept.6 (g06.103).
+
+**Options and support.**
+1. One concept: both name the Torah of Moses as what YHWH gave and commanded: «זִכְרוּ תּוֹרַת מֹשֶׁה עַבְדִּי אֲשֶׁר צִוִּיתִי אוֹתוֹ בְחֹרֵב ... חֻקִּים וּמִשְׁפָּטִים» (Mal 3:22); «כַּכָּתוּב בְּתוֹרַת מֹשֶׁה אִישׁ־הָאֱלֹהִים» (Ezra 3:2); «בְּתוֹרַת מֹשֶׁה אֲשֶׁר־נָתַן יְהוָה» (7:6); and Ezra's purpose «לִדְרוֹשׁ אֶת־תּוֹרַת יְהוָה וְלַעֲשֹׂת וּלְלַמֵּד בְּיִשְׂרָאֵל חֹק וּמִשְׁפָּט» (7:10) has Malachi's pair of words and the teaching.
+2. The Ezra record narrower: the doing of worship as it is written.
+
+**Decision and reason.** One concept; the merge stands. Ezra 7:10 joins the doing and the teaching of the Torah of Moses in the very pair «חֹק וּמִשְׁפָּט» that Mal 3:22 gives, and both rest on Deuteronomy's "statutes and judgements" taught and done (Deut 4:5). Worship "as it is written" is one of the things the remembered and taught Torah orders.
+
+**Change to the list.** None.
+
+### 35. U0140 (The book of the Torah of Moses) and U0070 (Approach to the holy)
+
+**Question.** g06.103 asks whether the 1 Chronicles ark record (1Chr.concept.9, g06.19, now in U0070) belongs to U0140.
+
+**Entries and records.** U0070 merges Lev.P3.concept.8, Num.P3.C.002 (g01-071) and 1Chr.concept.9 (g06.19), and stands beneath U0140 as recorded by g06.19 and g06.103.
+
+**Options and support.**
+1. U0140: the ark is carried «כַּאֲשֶׁר צִוָּה מֹשֶׁה כִּדְבַר יְהוָה» (1 Chr 15:15), and the offerings are made «וּלְכָל־הַכָּתוּב בְּתוֹרַת יְהוָה» (16:40).
+2. U0070: the record's idea is the ordered approach to YHWH's presence at the ark, and its danger: «כִּי־לֹא דְרַשְׁנֻהוּ כַּמִּשְׁפָּט» (15:13) with the breaking out of 13:11.
+
+**Decision and reason.** Two concepts, as the units stand. The record's centre is the approach to the holy and its guard, which joins it to the Leviticus and Numbers records of U0070; doing it "as Moses commanded" is the relation of that concept to the Torah of Moses, which the list already records by placing U0070 beneath U0140.
+
+**Change to the list.** None to the units. U0140's Includes add 1 Chr 15:15; 16:40 as passages of doing "as it is written", naming 1Chr.concept.9 (g06.19) for them; the record stays merged in U0070.
+
+### 36. U0150 (YHWH gives, or sells, into the hand) and U0020 (The land that YHWH gives)
+
+**Question.** The Joshua record of the land (Josh.P3.concept.1, in U0020) counts the oracle "I have given it into your hand" as part of the gift of the land, "not a separate concept", while the Judges record (Judg.P3.CON04, g02.E034) makes the giving into the hand a concept of its own.
+
+**Entries and records.** U0150 merges Judg.P3.CON04 (g02.E034). U0020 as in question 30.
+
+**Options and support.**
+1. Part of the gift of the land: «רְאֵה נָתַתִּי בְיָדְךָ אֶת־יְרִיחוֹ» (Josh 6:2) and «כִּי בְיָדְךָ נְתַתִּים» (10:8) are said of the conquest of the land.
+2. A concept of its own: YHWH decides the outcome of battle by giving one side into the hand of the other, and he does so against Israel as well as for it, where no gift of land is in view: «וַיִּתְּנֵם בְּיַד־שֹׁסִים ... וַיִּמְכְּרֵם בְּיַד אוֹיְבֵיהֶם» (Judg 2:14); «כִּי בְיַד־אִשָּׁה יִמְכֹּר יְהוָה אֶת־סִיסְרָא» (4:9); «כִּי נְתַתִּיו בְּיָדֶךָ» (7:9); «וַתִּתְּנֵם בְּיַד צָרֵיהֶם» (Neh 9:27).
+
+**Decision and reason.** Two concepts. The giving into the hand is said of battles that have nothing to do with the gift of the land, and of Israel given into its enemies' hand; it is therefore not a part of the gift of the land, though the oracles of Joshua apply it to the conquest. Those oracles are passages of U0150.
+
+**Change to the list.** U0150 stays a unit. Its Includes add Josh 6:2; 8:1; 10:8 (and the like oracles of the conquest), naming Josh.P3.concept.1 (g02.E007) for them; its Books add Joshua. The record stays merged in U0020.
+
+### 37. U0152 (Saviours whom YHWH raises and gives his people): Obadiah 21
+
+**Question.** The writer of the list asks whether the text shows the authors returning to one idea in Judges and Obadiah 21, or two uses of the same words; the Obadiah record keeps the tie to the judges as an observation, not a link.
+
+**Entries and records.** U0152 merges Judg.P3.CON05 (g02.E036) and Obad.P3.CON10 (g03's entry 31.1).
+
+**Options and support.**
+1. One idea: saviours given by YHWH who judge, under his kingship. «וַיָּקֶם יְהוָה שֹׁפְטִים וַיּוֹשִׁיעוּם» (Judg 2:16), «וַיָּקֶם יְהוָה מוֹשִׁיעַ» (3:9), with YHWH's rule (8:23), against «וְעָלוּ מוֹשִׁעִים בְּהַר צִיּוֹן לִשְׁפֹּט אֶת־הַר עֵשָׂו וְהָיְתָה לַיהוָה הַמְּלוּכָה» (Obad 21); Neh 9:27 names the judges with Obadiah's plural, «תִּתֵּן לָהֶם מוֹשִׁיעִים».
+2. Two uses of common words: Obadiah names no judges and cites no passage of Judges; his saviours are to come and they "judge" Mount Esau, executing judgement on another people, while the judges "judge Israel".
+
+**Decision and reason.** Kept open. The pairing of saviours and judging under YHWH's kingship is in both books, but these are common words, Obadiah gives no sign that he takes up the judges, and the verb שׁפט may bear a different sense in Obad 21 than in Judg 2:16-18, which is for the word study. The text, as read, does not decide whether Obadiah returns to the idea of the judges.
+
+**Change to the list.** None. The question stays under U0152's Open disagreements with both options, and the sense of שׁפט in Obad 21 against Judg 2:16-18 is named for the word study.
 
