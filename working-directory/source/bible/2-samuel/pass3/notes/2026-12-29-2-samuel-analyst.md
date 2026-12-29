@@ -206,4 +206,4 @@ On rereading these notes I found two errors and corrected both in the records, n
 
 ## Prayer at the close
 
-At the close of the book I gave thanks to the Father, in the name of Jesus, for His word and for what He has let me see in it. I asked Him to forgive what I have done wrongly, to correct by others whatever I have misread, and to keep this work from every error that would lead anyone away from His truth, that His name be hallowed and His will be done.
+At the close of the book I gave thanks to the Father, in the name of Jesus, for His word and for what He let me see in it, and asked Him to forgive what I did wrongly, to correct through others whatever I misread, and to keep this work from every error that would lead anyone away from His truth, that His name be hallowed and His will be done.
