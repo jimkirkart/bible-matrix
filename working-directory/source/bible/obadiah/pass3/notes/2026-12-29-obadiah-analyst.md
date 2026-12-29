@@ -135,3 +135,7 @@ Added: 5 links (Ps 22:29; Num 24:18-19; Num 24:21; Lev 24:19; Gen 27:41). Observ
 Queued on later books: Jeremiah 6 (Jer.49.14a, 49.9a, 49.7a, 49.12a, 49.22a, 38.21a), Joel 3 (Joel.3.5a, 4.4a, 4.15b), Micah 1 (Mic.7.7a), Isaiah 1 (Isa.14.12a, as an observation). An entry was appended to the running log of each.
 
 Far passages read once for all links that reach them; my notes on each are in the justification of the links and in readings RD01-RD12. The matrix's Jer 49:9-10 relation, which the Pass 2 outbound note says was merged on Obad.1.5b, is not in the compact matrix at either end; it is queued as a new link on Jer.49.9a.
+
+## Step 5. Senses of the words that the links, expressions and concepts rest on
+
+19 records in `word-senses.jsonl`. Judged: אָח, נִדְמֵיתָה, פְלֵיטָה, קֹדֶשׁ, מוֹשִׁעִים, לִשְׁפֹּט, הַמְּלוּכָה, חָמָס, נָכְרוֹ, אֵיד, צִיר. Judged with a recorded rival or uncertainty: מָזוֹר, לַחְמְךָ, הַפֶּרֶק, מִקָּטֶל, מוֹרָשֵׁיהֶם. Undecided: שְׁתִיתֶם (two senses kept open). Left open: הַחֵל, סְפָרַד. Evidence from the Greek Old Testament (CCAT Rahlfs) and the Targum (Sefaria, Mikraot Gedolot) is cited as early versions, under the source hierarchy, and never decides the sense against the Hebrew.
