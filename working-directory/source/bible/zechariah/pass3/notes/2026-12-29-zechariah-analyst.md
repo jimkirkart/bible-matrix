@@ -277,3 +277,7 @@ Later Scripture that I know takes up Zechariah:
 
 - corrections.jsonl (14): speakers (3.6a, 4.8a, 5.1a, 5.5b); the singular «וְיָדַעְתָּ» at 4:9; who is valued at 11:13; «אֵלַי» at 12:10; «עֲמִיתִי» at 13:7; the chapter 13 summary; the empty Pass 2 inclusio notes; the range of S15; the target verses of five links; the kinds of four links; the book's "renewed covenant".
 - handed-on.jsonl (15), H-Zech-01 to H-Zech-15. H-Zech-01 records the verification of the facts entry. I did not sign it in the facts file.
+
+## Sources: a correction to steps 3 and 5
+
+- When I reread the brief, I found that I had stated some things from memory without a source in the library. I have now looked each one up in the library index. The tiqqun sopherim at 2:12 is now cited from Bullinger, Figures of Speech (1898), in the local copy. For the rest the library has nothing. Each of those places now says "citation needed" and names the source that would settle it: Parker and Dubberstein for the Julian dates; the Assyrian annals for Hadrach; the BHS apparatus for «אֵלָיו» at 12:10; the Peshitta for 11:13. I dropped the claim about the Syriac at 3:2. In its place I cite the Rahlfs Greek, which I read.
