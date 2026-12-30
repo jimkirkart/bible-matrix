@@ -72,3 +72,5 @@ Quotations: `checkquotes.py` on the corrected file found all 84 «…» segments
 Questions kept open: none of my part as a whole. U0891 (a) stays open, as both member files keep it (M8).
 
 Noted, outside my file: d12 question 21 cites "`reconcile-r2.md`, m14 (f)" for the item of d09 question 9 and U0849. That item is m13 (f) of my file. d05 question 50's note cites "`reconcile-r2.md`, m14 (h)", which is m13 (h). These are the members' files, and I have not changed them.
+
+After the third pull (d04, d07 and reconcile-r3 changed): d04 question 11 had corrected the stale sentence that M6 superseded. M6 now says so and supersedes nothing. The other sentences of my file that name d04, d07 and reconcile-r3 were checked again: d07 19, 24, 27 and 30, and r3 M11 and M12, still state what my file says of them.

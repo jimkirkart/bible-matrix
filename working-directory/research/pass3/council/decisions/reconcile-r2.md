@@ -48,11 +48,11 @@ Decision: two concepts, U0593 beneath U0067, as `d09-decisions.md` section 38 de
 
 **Sections that decide it.** `d04-decisions.md`, question 11; `d06-decisions.md`, Q46.
 
-**Reading and decision.** The correction removed the conflict. d06 Q46 now leaves U0411 undivided, keeps both its records and its place beneath U0445, names nothing in U0074, and leaves Ezek 43-45 to the pair decided in d04 question 11. So both files now keep the unit whole, with the overlap at Ezek 43:18-27 and 45:15-20. One sentence in d04 question 11 still says that d06 Q46 "divides the unit at Ezek 43:18-27 and 45:17-20", which describes Q46 as it stood before the correction.
+**Reading and decision.** The correction removed the conflict. d06 Q46 now leaves U0411 undivided, keeps both its records and its place beneath U0445, names nothing in U0074, and leaves Ezek 43-45 to the pair decided in d04 question 11. So both files now keep the unit whole, with the overlap at Ezek 43:18-27 and 45:15-20. d04 question 11 has since corrected its last sentence. It now states d06 Q46 "as it now stands": U0411 undivided, with the place of Ezek 43:18-27 and 45:15-20 left to the pair.
 
 **Change to the list.** As `d04-decisions.md` question 11 directs. There is no change to the units. The Open disagreements of U0074 and U0411 record two concepts, which overlap where Ezek 43:18-27 and 45:15-20 take up Exod 29:37 and Lev 16 in their wording. d06 Q46's reading of those passages (an act of priests and prince, by blood, in the words of the sanctuary's atonement) is recorded for the concept studies. Ezek.concept.38 is not named in U0074.
 
-**Sections superseded.** In `d04-decisions.md` question 11, the last sentence of the Change to the list ("d06's question Q46 … divides the unit at Ezek 43:18-27 and 45:17-20"), which no longer describes Q46.
+**Sections superseded.** None. The sentence of `d04-decisions.md` question 11 that this section first superseded has been corrected by its member and now describes Q46 as it stands.
 
 ---
 
