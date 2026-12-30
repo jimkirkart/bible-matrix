@@ -125,13 +125,13 @@ d08's first note needed restating. It said that the placement rests on later Scr
 
 ## 8. U0626, U0722, U0612 and U0688: the Jude record and Jude 20-21 (d09 51; d10 37; with d11 22)
 
-**Question.** d09 51 takes Jude.P3.concept.7 out of U0626 and merges it into U0722. d10 37 describes d09 51 as moving the record into U0612. Its change says that if d09 51 is approved, "Jude 20-21 is read with U0612 and not with U0626". d09 51 says that d10 37 reads Jude 20-21 within U0626 by way of this record, and that its own change enlarges U0722, whose pair with U0753 d11 22 decides. (v5, m23, and the sentences that join the three sections.)
+**Question.** d09 51 takes Jude.P3.concept.7 out of U0626 and merges it into U0722. d10 37, as first written, described d09 51 as moving the record into U0612, and its change said that if d09 51 is approved, "Jude 20-21 is read with U0612 and not with U0626". d09 51, as first written, said that d10 37 reads Jude 20-21 within U0626 by way of this record; it says that its own change enlarges U0722, whose pair with U0753 d11 22 decides. As corrected after the second review, d09 51 and d10 37 both state the decision of this section and name it. (v5, m23, and the sentences that join the three sections.)
 
 **Sections that decide it.** d09 51; d10 37; d11 22, with d10 53, as decided in `reconcile-r2.md`, m9 (c).
 
 **Reading and decision.** d09 51 stands, and d10 37's conditional sentence is withdrawn.
 
-No file contests d09 51's own decision. d10 37 rests, as it says, on Hebrews and on 1 and 2 John, and it does not depend on where the Jude record stands. Its conditional sentence describes d09 51 as it stood before its correction. d09 51 now merges the record into U0722, which stays beneath U0626 [agreed] and beneath U0612 [recorded]. So under either outcome the Jude denial stays beneath U0626.
+No file contests d09 51's own decision. d10 37 rests, as it says, on Hebrews and on 1 and 2 John, and it does not depend on where the Jude record stands. Its conditional sentence described d09 51 as it stood before its correction. d09 51 now merges the record into U0722, which stays beneath U0626 [agreed] and beneath U0612 [recorded]. So under either outcome the Jude denial stays beneath U0626.
 
 Jude 20-21 is in no record of U0626, U0612 or U0722. Jude.P3.concept.7 holds Jude 4, «τὸν μόνον δεσπότην καὶ κύριον ἡμῶν Ἰησοῦν Χριστὸν ἀρνούμενοι», and Jude 8. Jude 20-21 is held in other Jude records: Jude.P3.concept.1 (keeping and being kept, in U0654), Jude.P3.concept.2 (the love of God, in U0598) and Jude.P3.concept.4 (the faith once delivered, in U0647). It enters the question of U0688 only as g08's support for the option of one concept. So d10 37's last sentence states a change that neither the text nor the records support.
 
@@ -139,7 +139,7 @@ As to d11 22: the 2 Peter record and the Jude record share «δεσπότην ..
 
 **Change to the list.** d09 51's change stands. From d10 37: the relation of U0688 and U0626 is recorded as related, as d10 37 states, and nothing is recorded of Jude 20-21. If d09 51 is approved, the relation of U0722 to U0753 is stated at 2 Pet 2:1 only, and Jude 4 is not named in U0753. Record check for d09 51: Jude.P3.concept.7 leaves U0626 and is merged in U0722. U0626 keeps 1John.P3.concept.19, 2John.P3.concept.06 and 2John.P3.concept.08. U0722 holds Jude.P3.concept.7 and 2Pet.P3.concept.17, and it stands beneath U0626 and U0612. No record is left unplaced, and no circle arises, since neither U0626 nor U0612 stands beneath U0722.
 
-**Sections superseded.** In d10 37: in its Change to the list, the sentence "If d09-decisions.md section 51 is approved, Jude 20-21 is read with U0612 and not with U0626"; and in its Entries and records, the words "merged into U0612", which are to read "merged into U0722". d09 51 is not superseded.
+**Sections superseded.** This section superseded, in d10 37, the sentence of its Change to the list "If d09-decisions.md section 51 is approved, Jude 20-21 is read with U0612 and not with U0626", and the words of its Entries and records "merged into U0612", to read "merged into U0722". d10 37, as corrected after the second review, has withdrawn the sentence and now says that the record is merged into U0722, naming this section; nothing in d10 37 now remains to be superseded. d09 51 is not superseded.
 
 ## 9. U0823, U0631, U0771 and U0662: the open item U0823 (a) (d11 8; d12 24)
 
@@ -175,7 +175,7 @@ Matthew's righteousness is done: «τὴν δικαιοσύνην ὑμῶν μ�
 
 **Sections that decide it.** d09 59; d11 2.
 
-**Reading and decision.** The two files agree. Both hold the opposition of flesh and Spirit within U0622, with U0623 the narrower concept (d11 2: "U0623 is the narrower one, as g08 judged"; d09 59: U0623 is "a narrower concept within U0622"). d09 59 keeps the Romans record in U0622 and names Rom 8:4-13 as the place where U0622 meets U0623, which agrees with d11 2's reading of U0622's own Description. The Spirit strand of U0891 is v7's M8 and is not taken up here.
+**Reading and decision.** The two files agree. Both hold the opposition of flesh and Spirit within U0622, with U0623 the narrower concept (d11 2: "U0623 is the narrower one, as g08 judged"; d09 59, as corrected after the second review: d11 section 2 "decides that pair as two concepts with U0623 the narrower", and U0623 "stays named within U0622 as the list and d11 section 2 have it"). d09 59 keeps the Romans record in U0622 and names Rom 8:4-13 as the place where U0622 meets U0623, which agrees with d11 2's reading of U0622's own Description. The Spirit strand of U0891 is v7's M8 and is not taken up here.
 
 **Change to the list.** None from this section.
 
@@ -183,7 +183,7 @@ Matthew's righteousness is done: «τὴν δικαιοσύνην ὑμῶν μ�
 
 ## 12. U0662 and U0631: the open item U0662 (b) (d10 Part three; d09; d11 8; d12 24; with d04 8)
 
-**Question.** U0662 (b) keeps open "The relation to doing righteousness in 1 John (U0631, g08.E49) is kept open under that entry (g08.E89)". d10's Part three says that this item is covered by a cross-unit pair with U0631 in d09's share. d09 has no section on U0631. In `one-or-two.json`, U0631 stands only with U0823, which is in d11's share. d04 question 8 merges U0662 with U0552 into one entry, so the item now belongs to that merged entry.
+**Question.** U0662 (b) keeps open "The relation to doing righteousness in 1 John (U0631, g08.E49) is kept open under that entry (g08.E89)". d10's Part three, as first written, said that this item is covered by a cross-unit pair with U0631 in d09's share. d09 has no section on U0631. In `one-or-two.json`, U0631 stands only with U0823, which is in d11's share. d04 question 8 merges U0662 with U0552 into one entry, so the item now belongs to that merged entry.
 
 **Sections that decide it.** d10 Part three. No section decides the item itself. d11 8, d12 24 and d04 8 bear on it.
 
@@ -197,11 +197,11 @@ The merge of d04 8 brings into the entry James's «ἐξ ἔργων δικαι�
 
 **Change to the list.** In the entry that d04 question 8 forms from U0552 and U0662 (d04 8 does not state which of the two numbers it keeps; this change applies under either number), the open item carried from U0662 (b) is closed as decided: two concepts. Its relation to the unit that holds 1John.P3.concept.22 (U0631, or U0823 if d11 8 is approved, since d11 8 merges U0631 into U0823) is to be recorded by the concept studies. If d04 8 is not approved, the same holds of U0662 (b) in U0662. No record moves, and nothing is placed.
 
-**Sections superseded.** In d10 Part three, in the line "Covered by a cross-unit question in another share", the words "U0662 (b) and U0684 (the pairs with U0631 and U0632, d09)", which become "U0684 (the pair with U0632, d09 section 54)".
+**Sections superseded.** This section superseded, in d10 Part three, in the line "Covered by a cross-unit question in another share", the words "U0662 (b) and U0684 (the pairs with U0631 and U0632, d09)", to read "U0684 (the pair with U0632, d09 section 54)". d10 Part three, as corrected after the second review, now reads so, and says that U0662 (b) is not covered by a pair of d09 and that this section decides it; nothing in it now remains to be superseded.
 
 ## 13. U0825, U0912 and U0548: the kingdom of the Son in Col 1:13 (d02 72; d12 20)
 
-**Question.** d02 72 decides U0825 and U0912 to be two concepts that overlap. It shows Col.concept.12 in U0548 for Col 1:13b and 4:11, on the ground that U0912 is "now one" with U0548 by d02 70. d12 20 keeps U0912 as a unit of its own beneath U0093, and it names d02 72. The conflict depends on v7 M4, which `reconcile-r1.md`, section 4, has decided: U0912 is merged into U0548, which keeps its number, and the Change to the list of d12 20 is superseded.
+**Question.** d02 72 decides U0825 and U0912 to be two concepts that overlap. It shows Col.concept.12 in U0548 for Col 1:13b and 4:11, on the ground that U0912 is "now one" with U0548 by d02 70. d12 20 decided that U0912 stays as a unit of its own beneath U0093, and it names d02 72; as corrected after the second review, d12 20 states that this change is superseded by `reconcile-r1.md`, section 4. The conflict depends on v7 M4, which `reconcile-r1.md`, section 4, has decided: U0912 is merged into U0548, which keeps its number, and the Change to the list of d12 20 is superseded.
 
 **Sections that decide it.** d02 72; d12 20, with d02 70 and `reconcile-r1.md`, section 4.
 
