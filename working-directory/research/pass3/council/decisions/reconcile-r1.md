@@ -1,8 +1,8 @@
 # Reconciliation r1: conflicts M1-M4 and m1-m7 of audit v7, and the conflict of method between d03 and d04
 
-I took up twelve conflicts: the four major conflicts M1, M2, M3 and M4 of `v7.md`, the seven minor conflicts m1 to m7, and the conflict of method that `v2.md` names between d03 questions 7 and 12 and d04 questions 1, 10 and 12. The members' corrections removed none of them wholly. They removed part of three. In M2, d03 question 4 no longer merges U0482 into U0096. In m1, d03 and d04 now agree on Josh 10:12-14 and on 1 Sam 7:8-9. In the conflict of method, d04 questions 1, 10 and 12 no longer say that the instructions require two concepts. I decided all twelve on what remained. In none of them did the text leave the conflict itself undecided. Two questions inside the decisions are kept open because the text does not settle them: who the Branch of Zechariah designates (M2); and whether the removal of 1 Cor 5:13 and the withdrawal of 2 Thess 3 are two degrees of one discipline (m7). In the conflict of method, whether U0105 and U0685 are one concept is conflict M10, which `reconcile-r3.md` decides (the merge kept); this file does not decide it and states its change for each outcome (see that section).
+I took up twelve conflicts: the four major conflicts M1, M2, M3 and M4 of `v7.md`, the seven minor conflicts m1 to m7, and the conflict of method that `v2.md` names between d03 questions 7 and 12 and d04 questions 1, 10 and 12. The members' corrections removed none of them wholly. They removed part of three. In M2, d03 question 4 no longer merges U0482 into U0096. In m1, d03 and d04 now agree on Josh 10:12-14 and on 1 Sam 7:8-9. In the conflict of method, d04 questions 1, 10 and 12 no longer say that the instructions require two concepts. I decided all twelve on what remained. In none of them did the text leave the conflict itself undecided. Two questions inside the decisions are kept open because the text does not settle them: who the Branch of Zechariah designates (M2); and whether the removal of 1 Cor 5:13 and the withdrawal of 2 Thess 3 are two degrees of one discipline (m7). For each, the change each answer would make is stated in its section; neither merges or divides a unit or moves a record. In the conflict of method, whether U0105 and U0685 are one concept is conflict M10, which `reconcile-r3.md` decides (the merge kept); this file does not decide it and states its change for each outcome (see that section).
 
-This file was corrected after the second review (`s4.md` and `s5.md`). The sentences that name the other reconcile files state them as they stand at commit 4a3dae7.
+This file was corrected after the second review (`s4.md` and `s5.md`), and again after the third check (`t1.md` N1 and n8, `t2.md` M-1 and its test 6). Where a sentence names another file, it states that file as it stands after that correction; where a sentence speaks of words the other file first gave and has since removed, it says so ("first", "now").
 
 The files were read at commit 4ce904b of branch pass3, after every member's correction. Hebrew and Aramaic are quoted from `text.md` (WLC with OSHB), and Greek from `text.md` (SBLGNT), compared after Unicode NFC normalisation. English renderings are my own literal ones, or the KJV where named.
 
@@ -63,7 +63,7 @@ d06 argues that U0379 holds more than the people's sense: the reproach in Nehemi
 - Mic.P3.concept.8: Mic 2:2, 4, 5 and 10, four of its six passages;
 - 1Kgs.P3.concept.29: 1 Kgs 8:36; 12:16; 21:3, 4, four of its six passages.
 
-Each is therefore merged in the land unit, and named in U0379 for its people's passages. This follows d03's ground that "a record is not divided by the council".
+Each is therefore merged in the land unit, and named in U0379 for its people's passages. So each record stays whole in one unit. d03 question 27 first gave as a ground that "a record is not divided by the council"; those words are not in it now, and this reading rests on the records' own passages.
 
 **Change to the list.**
 - *U0337 is merged into U0130.* U0337 is removed as a unit.
@@ -100,9 +100,9 @@ Each is therefore merged in the land unit, and named in U0379 for its people's p
 
 **Sections that decide it.** d03 questions 3 and 4; d07 questions 22 and 23.
 
-**Reading and decision.** The first half has been removed by d03's correction. d03 question 4 now decides "Two units: U0482 is not merged into U0096 ... None to the units". So the Branch, merged into U0096 by d03 question 3, and the king who comes (U0482) are no longer one unit. That agrees with d07 question 23. d07 question 23 still says that d03 "merges both U0466 and U0482 into U0096". That sentence no longer describes d03.
+**Reading and decision.** The first half has been removed by d03's correction. d03 question 4 now decides "Two units: U0482 is not merged into U0096 ... None to the units". So the Branch, merged into U0096 by d03 question 3, and the king who comes (U0482) are no longer one unit. That agrees with d07 question 23. d07 question 23 first said that d03 "merges both U0466 and U0482 into U0096"; it now states d03 as it stands: d03 question 3 merges U0466 into U0096, and d03 question 4 keeps U0482 a unit of its own, with its placement beneath U0096 left disputed.
 
-The second half remains. d03 question 3 adds to U0096's Includes "the exclusion of an identification with Zerubbabel or Joshua, which the text does not make". d07 question 22 keeps "the identity of the referent ... open and handed on (Hag.ho.9; H-Zech-10)".
+The second half remained when this section was written. d03 question 3 first added to U0096's Includes "the exclusion of an identification with Zerubbabel or Joshua, which the text does not make"; it now carries the question who the Branch designates into U0096's Open disagreements, as this section directs. d07 question 22 keeps "the identity of the referent ... open and handed on (Hag.ho.9; H-Zech-10)".
 
 The text does not settle who the Branch is, either way.
 - YHWH tells Joshua and his companions «כִּי־הִנְנִי מֵבִיא אֶת־עַבְדִּי צֶמַח» (Zech 3:8): the Branch is still to come, and he is not named.
@@ -123,11 +123,12 @@ The relations of d07 then restate against U0096:
 - *U0096* (with U0466 merged in, as d03 question 3 sets out):
   - The Includes do not carry the clause excluding an identification with Zerubbabel or Joshua.
   - In its place, Open disagreements state that who the Branch designates (Zerubbabel, Joshua, or one still to come in Zech 3:8), and whether Zech 6:13 speaks of one person or two, is a question of referent that the text does not settle (H-Zech-10; Hag.ho.9). It is kept open.
+  - The change each answer would make. Since the referent is kept apart from the concept, no answer merges or divides a unit, moves a record or adds a placement. Whichever referent the re-reading of H-Zech-10 and Hag.ho.9 finds (Zerubbabel, Joshua, or one still to come), and whether Zech 6:13 is found to speak of one person or two, the answer is stated in U0096's Includes as whom the title designates in Zechariah, kept apart from what the title means, and the item is removed from its Open disagreements. The answer bears on U0482's open item, whether the king who comes and the Branch are one figure, as support there, and does not decide it.
 - *Relation between U0457 and U0096:* "related" at Zech 3:8; 4:9; 6:12-13 with Hag 2:23, recorded in both entries, with the identity of the referent kept open.
 - *U0482:* the open question of its placement beneath U0096 stays [disputed], as d03 question 4 leaves it. The ground of d07 question 23 (צַדִּיק, Jer 23:5; Zech 9:9) is added to that item. No separate relation of U0466 to U0482 is recorded, since U0466 is no longer a unit.
 - *Accounting.* No record moves: Zech.P3.concept.12 is in U0096 by d03 question 3, Zech.P3.concept.19 in U0482, and Hag.concept.15 in U0457. No placement is added, so no circle arises.
 
-**Sections superseded.** In the Change to the list of d03 question 3, the words "and the exclusion of an identification with Zerubbabel or Joshua, which the text does not make". The Change to the list of d07 question 22 (restated above against U0096). The Change to the list of d07 question 23 (restated above), with its sentence on d03 question 4.
+**Sections superseded.** Nothing of d03 question 3 is now superseded: its Change first held the words "and the exclusion of an identification with Zerubbabel or Joshua, which the text does not make", and it now states H-Zech-10 as this section directs. The Change to the list of d07 question 22 (restated above against U0096). The Change to the list of d07 question 23 (restated above); d07 question 23 now states this restatement itself.
 
 ---
 
@@ -185,7 +186,7 @@ U0524 now stands beneath U0515 [disputed: g07.E16 with g06.105]. That placement 
   Every record of the three units is placed, the named record stands in two related units, and no circle arises, since U0394 is not beneath U0524.
 - *Dependence on another part:* none. The pairs U0100/U0394 and U0100/U0515 are decided in d08 and are not in conflict.
 
-**Sections superseded.** The Change to the list of d07 question 45. In the Change to the list of d08 "U0394 and U0515", the sentence "U0515's relation to U0524 is carried into the merged entry as it stands (disputed)" and the closing sentence on d07. The rest of d08's change stands.
+**Sections superseded.** The Change to the list of d07 question 45. In the Change to the list of d08 "U0394 and U0515", the sentence that first read "U0515's relation to U0524 is carried into the merged entry as it stands (disputed)" and the closing sentence on d07; d08 has since replaced both with a statement of this section's change, and nothing of d08's change as it now reads is superseded.
 
 ---
 
@@ -195,7 +196,7 @@ U0524 now stands beneath U0515 [disputed: g07.E16 with g06.105]. That placement 
 
 **Sections that decide it.** d02 question 70; d12 question 20; d11 question 30 (and, for U0548 and U0093, d02 question 63, which no conflict touches).
 
-**Reading and decision.** The two decisions answer different pairs. d12 question 20 compares U0912 with U0093 only, and says of the pair with U0548 that it is "covered elsewhere and is not touched". No file argues that U0912 and U0548 are two concepts. The conflict is therefore about the consequence: whether U0912 can stay beneath U0093 once it is one with U0548.
+**Reading and decision.** The two decisions answer different pairs. d12 question 20 compares U0912 with U0093 only. It first said of the pair with U0548 that it is "covered elsewhere and is not touched"; it now accepts the merge that d02 question 70 makes and this section holds. No file argues that U0912 and U0548 are two concepts. The conflict is therefore about the consequence: whether U0912 can stay beneath U0093 once it is one with U0548.
 
 The text makes U0912 one concept with U0548. 2 Timothy's kingdom is Christ's kingdom:
 - joined to his appearing: «καὶ τὴν ἐπιφάνειαν αὐτοῦ καὶ τὴν βασιλείαν αὐτοῦ» (2 Tim 4:1);
@@ -211,7 +212,7 @@ Paul names one inheritance «ἐν τῇ βασιλείᾳ τοῦ Χριστο�
 
 d12's reading is that the kingdom of Christ is a particular form of God's reign, shared with his Christ (Rev 11:15 «τοῦ κυρίου ἡμῶν καὶ τοῦ χριστοῦ αὐτοῦ»; 12:10; 3:21), and so narrower than U0093. That reading does not set U0912 apart from U0548. It holds equally of U0548, the kingdom of God and of Christ. After the merge it bears on the placement of U0548 beneath U0093. d02 question 63 keeps that placement disputed and records the two units as related. d12's reading is support for the option "narrower" in that dispute. Deciding the dispute is not in my part, since d02 question 63 is in no conflict.
 
-d11's two placements beneath U0912 follow, by d11's own words ("both placements beneath U0912 in this section follow that decision"), to the unit that holds 2Tim.P3.CN27, which is U0548.
+d11's two placements beneath U0912 follow to the unit that holds 2Tim.P3.CN27, which is U0548. d11 question 30 first said so in the words "both placements beneath U0912 in this section follow that decision"; it now states each placement as becoming a placement beneath U0548 by this section, and as staying beneath U0912 if the merge is not approved.
 
 **Change to the list.**
 - *U0912 is merged into U0548*, as d02 question 70 sets out: 2Tim.P3.CN27 (g12.E51) merged in U0548, 2 Timothy added to its Books, and 2 Tim 2:12; 4:1, 18 added to its Includes. U0912 is removed as a unit.
@@ -222,12 +223,12 @@ d11's two placements beneath U0912 follow, by d11's own words ("both placements 
 - *U0804:* its placement beneath U0912 [recorded: g12.E52] becomes a placement beneath U0548 [recorded: g12.E52, through g12.E51's Contains], on the ground d11 question 30 gives (2Tim.P3.CN13 and 2 Tim 2:12, with 2Tim.P3.CN27 and 2 Tim 4:1, 18). Its placement beneath U0667 is unchanged.
 - *The new unit of d11 question 30*, "A kingdom and priests to God (βασιλεία, ἱερεῖς): the reign of the redeemed": the place beneath U0912 that d11 question 30 records from it [recorded: g12.E52] becomes a placement beneath U0548 [recorded: g12.E52]. It is a placement, which sets the new unit beneath U0548 in the list's order, and not a plain relation: the merge changes only the unit above it, not the kind of relation, as for U0804. (The new unit's own Name contains βασιλεία, and its passages join the reign of the redeemed to Christ's reign: «ἐβασίλευσαν μετὰ τοῦ χριστοῦ ⸀χίλια ἔτη», Rev 20:4.)
 - *Dependence on another part.* That unit exists only if d11 question 30 stands against d03 question 25 (conflict m17, another reconciler's part). `reconcile-r3.md` m17 decides it: Rev.P3.CON05 is taken out of U0804 into a unit of its own, as d11 30 states, and is named in U0128 for Rev 1:6; 5:10.
-  - If Rev.P3.CON05 stands as its own unit, as `reconcile-r3.md` m17 decides, the placement goes as just stated. That file's m17, at commit 4a3dae7, describes this outcome as "a relation to the merged unit, as the decision on M4 states for every placement beneath U0912". This section states a placement, not a relation, and that is the change to be made (second review `s4.md`, Major 1, under which `reconcile-r3.md` corrects its sentence).
+  - If Rev.P3.CON05 stands as its own unit, as `reconcile-r3.md` m17 decides, the placement goes as just stated. That file's m17 first described this outcome as "a relation to the merged unit, as the decision on M4 states for every placement beneath U0912". It now states it as this section does: the new unit's place beneath U0912 becomes a placement beneath U0548 [recorded: g12.E52], and stays beneath U0912 only if the merge of U0912 into U0548 is not approved.
   - If it stays in U0804, U0804's placement beneath U0548 covers it.
   - If it is merged or named elsewhere, the placement beneath U0548 goes with Rev.P3.CON05 to whatever unit holds it as its own concept. If that unit already stands beneath U0548 or contains it, the placement is not added.
 - *Accounting.* 2Tim.P3.CN27 is in U0548, and no record is left unplaced. No circle arises: U0548 stands beneath U0093 (disputed) and U0093 beneath U0125, and neither of these is beneath U0804, U0667 or the new unit.
 
-**Sections superseded.** The Change to the list of d12 question 20 ("None. U0912 stays beneath U0093"). In d11 question 30, the bullet "the place beneath U0912 (the kingdom of Christ), which g12.E52 recorded" and the sentence "U0804's place beneath U0912 stays", both restated above against U0548. In d02 question 70, the words "its placements beneath U0093 and U0548 lapse", restated above: the placement beneath U0548 lapses, and the placement beneath U0093 is carried as support in U0548's disputed placement.
+**Sections superseded.** The Change to the list of d12 question 20 as first written ("None. U0912 stays beneath U0093"); d12 question 20 now quotes that change as superseded by this section. In d11 question 30, the bullet that first read "the place beneath U0912 (the kingdom of Christ), which g12.E52 recorded" and the sentence that first read "U0804's place beneath U0912 stays"; d11 question 30 now restates both against U0548, as above, and nothing of it as it now reads is superseded. In d02 question 70, the words "its placements beneath U0093 and U0548 lapse", restated above: the placement beneath U0548 lapses, and the placement beneath U0093 is carried as support in U0548's disputed placement.
 
 ---
 
@@ -250,8 +251,8 @@ The two files define the concepts alike, by what is asked of YHWH. Inquiry asks 
 This is a plea from distress, made in the manner the merged cry unit holds (the weeping and the prayer poured out before the Lord of U0448). The Joshua record itself calls it "Joshua's lament before the ark". d04 places it at the edge because YHWH answers with a command (7:10 «קֻם לָךְ»). But both files agree that the answer is common to both concepts and does not decide which concept a passage belongs to. The passage lacks the verb of the cry, so it is named as shown in narrative, not as named by the verb.
 
 **Change to the list.**
-- *U0181, or the merged inquiry unit that d03 question 13 forms of U0181 and U0403 (under the number that decision keeps, which it does not name):* the Includes no longer name Josh 7:6-10 and 1 Sam 7:9. They keep Josh 10:14, marked as lying at the edge of inquiry and the cry.
-- *The merged cry unit of d03 question 8 (U0044 with U0186 and U0448, under the number that decision keeps, which it does not name):*
+- *U0181, the merged inquiry unit that d03 question 13 forms of U0181 and U0403 (d03 question 13 names U0181 as the number that stands):* the Includes no longer name Josh 7:6-10 and 1 Sam 7:9. They keep Josh 10:14, marked as lying at the edge of inquiry and the cry.
+- *The merged cry unit of d03 question 8 (U0044 with U0186 and U0448; d03 question 8 names U0044 as the number that stands):*
   - Includes add 1 Sam 7:8-9 (named by the verb זעק) and Josh 7:6-10 (shown in narrative, a lament from distress before the ark), and name Josh 10:12-14 as at its edge.
   - Merged records name Josh.P3.concept.28 for Josh 7:6-10 and 1Sam.concept.15 for 1 Sam 7:8-9. Both stay merged in U0181.
   - Books add Joshua and 1 Samuel.
@@ -259,7 +260,7 @@ This is a plea from distress, made in the manner the merged cry unit holds (the 
 - The first item of U0181 and item 1 of U0186 are marked decided.
 - *Accounting.* No record moves, and no placement is added.
 
-**Sections superseded.** In the Decision and reason of d04 question 23, the sentence "Its distress stands near the cry, and its answer, a word for action, near inquiry, so it too lies at the edge of both." The Change to the list of d04 question 23 (its treatment of Josh 7:6-10 and its naming in U0186 standing alone). d03 question 52 stands, restated above for each outcome of d03 question 8.
+**Sections superseded.** In the Decision and reason of d04 question 23, the sentence that first read "Its distress stands near the cry, and its answer, a word for action, near inquiry, so it too lies at the edge of both." The Change to the list of d04 question 23 as first given (its treatment of Josh 7:6-10 and its naming in U0186 standing alone). d04 question 23 now reports that sentence as what it had held, states this section's decision and change as standing, and is not superseded as it now reads. d03 question 52 stands, restated above for each outcome of d03 question 8.
 
 ---
 
@@ -275,7 +276,7 @@ d10 weighed U0178, and the text supports its merge.
 - *The same idea in the same words.* Rahab hears and confesses YHWH «אֱלֹהִים בַּשָּׁמַיִם מִמַּעַל וְעַל־הָאָרֶץ מִתָּחַת» (Josh 2:11). The sailors hear Jonah confess «אֶת־יְהוָה אֱלֹהֵי הַשָּׁמַיִם אֲנִי יָרֵא אֲשֶׁר־עָשָׂה אֶת־הַיָּם וְאֶת־הַיַּבָּשָׁה» (Jonah 1:9), and then «וַיִּירְאוּ הָאֲנָשִׁים יִרְאָה גְדוֹלָה אֶת־יְהוָה» (1:16). Solomon asks that the foreigner who hears YHWH's name be heard, «לְמַעַן יֵדְעוּן כָּל־עַמֵּי הָאָרֶץ אֶת־שְׁמֶךָ לְיִרְאָה אֹתְךָ» (1 Kgs 8:43), with the same verb. Nineveh «וַיַּאֲמִינוּ ... בֵּאלֹהִים» (Jonah 3:5) and is spared (3:10).
 - *Later Scripture joins the two units' places.* Jesus sets the men of Nineveh «ὅτι μετενόησαν εἰς τὸ κήρυγμα Ἰωνᾶ» beside the queen of the South «ὅτι ἦλθεν ἐκ τῶν περάτων τῆς γῆς ἀκοῦσαι τὴν σοφίαν Σολομῶνος» (Matt 12:41-42). The queen's coming is in U0178 (1 Kgs 10:1 «שֹׁמַעַת אֶת־שֵׁמַע שְׁלֹמֹה לְשֵׁם יְהוָה»).
 
-What d05 found to be the book's own, the Gentiles' response set against the fleeing prophet, is how Jonah gives the idea. It is not a second idea. It is kept in the merged Includes as Jonah's form. d05's closing of U0283's first item (not dissolved into U0078 and U0161) is not undone by the merge, and d10's carrying of that item as open is superseded by it.
+What d05 found to be the book's own, the Gentiles' response set against the fleeing prophet, is how Jonah gives the idea. It is not a second idea. It is kept in the merged Includes as Jonah's form. d05's closing of U0283's first item (not dissolved into U0078 and U0161) is not undone by the merge. d10 question 8 first carried that item as open; it now closes it ("is closed, not carried"), as this section does.
 
 On the name, d03 question 51 and d10 question 8 give different names, and both cannot stand. d03's name ("hear of YHWH's name and come to him") was written before Jonah was joined. Nineveh does not come: it believes and turns where it is. d10's name covers the three forms. It keeps d03's correction that the place given among the people is one form, not the concept.
 
@@ -286,12 +287,12 @@ On the name, d03 question 51 and d10 question 8 give different names, and both c
   - Books: Joshua, Ruth, Jonah, 1 Kings.
   - Description: as d03 question 51 corrects it, with the forms widened to three (given a place in Israel; coming to pray and bless; turning in their own place and spared).
   - Includes: as d10 sets out, with Matt 12:41-42 and Luke 11:31-32 as the places that join them, and Jonah's form set against the fleeing prophet (Jonah 1:6 with 3:9; 4:11).
-  - Belongs to: U0125 and U0040 [recorded: G05-067], as U0178 has them; and U0333, which the list records as [disputed] and d10 question 9 decides ("The merged unit of question 8 is placed beneath U0333", its tag to be set when the project director approves it, with 1 Kgs 8:43 as its place). That placement is d10 question 9's, which is in no conflict in my part, and it is not changed here.
+  - Belongs to: U0125 and U0040 [recorded: G05-067], as U0178 has them. U0333, which the list records as [disputed], is not carried as a placement: d10 question 9, as it now stands, decides "Two concepts, related; the merged unit is not placed beneath U0333", removes the disputed placement on both sides (from U0178's Belongs to, from U0333's Contains, and the naming of U0178 beneath U0333 at 5.1.2.1.1), and records the merged unit and U0333 in both entries as related, with 1 Kgs 8:41-43 against Isa 56:6-7 and 2:2-3 as the place where they are nearest. That decision is d10 question 9's, which is in no conflict in my part, and this file follows it.
   - Overlaps: with U0078 at Jonah 1:16 and with U0161 at Jonah 3:5-10, as d05 records them. The relation of U0078 to U0283 at Jonah 1:16 that d02 question 23 records is this same overlap, and it is recorded once, between U0078 and U0178.
   - Open disagreements: U0283's first item is closed (d05 question 29: not dissolved). U0178's items on its merge (d03 question 50) and on "given a place" (d03 question 51) are closed.
-- *Accounting.* Four records in one unit, U0178. No circle arises: U0283 had no placement, and U0178's are carried as stated, none of U0125, U0040 or U0333 standing beneath U0178.
+- *Accounting.* Four records in one unit, U0178. No circle arises: U0283 had no placement, and U0178's placements are carried as stated, neither U0125 nor U0040 standing beneath U0178.
 
-**Sections superseded.** The Change to the list of d05 question 29 ("None; U0283 stands"). Its decision, that U0283 is not dissolved into U0078 and U0161, stands. The Name given in the Change to the list of d03 question 51. In d10 question 8, the carrying of U0283's open disagreement as open.
+**Sections superseded.** The Change to the list of d05 question 29 ("None; U0283 stands"). Its decision, that U0283 is not dissolved into U0078 and U0161, stands. The Name given in the Change to the list of d03 question 51. Nothing of d10 question 8 is superseded: it first carried U0283's open disagreement as open, and it now reads that the item "is closed, not carried".
 
 ---
 
@@ -352,7 +353,7 @@ D01-31 does not conflict with this. Its direction is that the concept study of U
 
 **Sections that decide it.** D01-53; d04 question 38.
 
-**Reading and decision.** Both files decide that Eccl 4:17, «וְקָרוֹב לִשְׁמֹעַ מִתֵּת הַכְּסִילִים זָבַח», states U0033's ranking in the words of 1 Sam 15:22 «הִנֵּה שְׁמֹעַ מִזֶּבַח טוֹב». Both also decide that U0228 stays a concept of its own, governed by «כִּי הָאֱלֹהִים בַּשָּׁמַיִם וְאַתָּה עַל־הָאָרֶץ» (Eccl 5:1). d04 names the verse in U0033's Includes now and leaves the record to the re-reading. D01-53 leaves the verse to the concept study. By the rule set out at the head of this file, the verse is named now, together with the record that holds it and its book.
+**Reading and decision.** Both files decide that Eccl 4:17, «וְקָרוֹב לִשְׁמֹעַ מִתֵּת הַכְּסִילִים זָבַח», states U0033's ranking in the words of 1 Sam 15:22 «הִנֵּה שְׁמֹעַ מִזֶּבַח טוֹב». Both also decide that U0228 stays a concept of its own, governed by «כִּי הָאֱלֹהִים בַּשָּׁמַיִם וְאַתָּה עַל־הָאָרֶץ» (Eccl 5:1). d04 named the verse in U0033's Includes now and first left the record to the re-reading. D01-53's change first left the verse to the concept study. Both now state this section's change as superseding what they first gave. By the rule set out at the head of this file, the verse is named now, together with the record that holds it and its book.
 
 **Change to the list.**
 - *U0033:*
@@ -362,7 +363,7 @@ D01-31 does not conflict with this. Its direction is that the concept study of U
 - The rest of d04 question 38's change stands: U0228 related to U0033 at Eccl 4:17, not related to U0292, and related to U0177 at Eccl 5:3-4, with U0177's Includes naming Eccl 5:3-4 as near it.
 - *Accounting.* No record moves, and no placement is added.
 
-**Sections superseded.** The Change to the list of D01-53 ("None. The concept study of U0033 is to weigh Eccl 4:17"). In the Change to the list of d04 question 38, the sentence "Adding it to the records that hold that concept is for the recursive re-reading", in so far as it leaves the record unnamed in the list.
+**Sections superseded.** The Change to the list of D01-53 ("None. The concept study of U0033 is to weigh Eccl 4:17"). In the Change to the list of d04 question 38, the sentence that first read "Adding it to the records that hold that concept is for the recursive re-reading", in so far as it left the record unnamed in the list; d04 question 38 now states this section's change in its place, and nothing of it as it now reads is superseded.
 
 ---
 
@@ -392,7 +393,7 @@ Because D01-13 merges U0140 with U0098, every change written against U0140 is ma
   - Belongs to: the placement beneath U0140 (or beneath the merged entry of U0098 and U0140, if D01-13 is approved) stays [recorded: g06.19, g06.103], with the ground "the ordered approach is done as Moses commanded and as it is written (1 Chr 15:15; 16:40)".
   - The bullet from g06.19 is removed from Open disagreements, as decided: two concepts (d02 question 52; d03 question 35).
   - The writer's note on 2 Sam 6 is replaced as d02 question 52 directs.
-- *The merged entry of D01-13, under the number that decision keeps, which it does not name (or U0140, if D01-13 is not approved):*
+- *The merged entry of D01-13, U0098, the number that D01-13 names as standing (or U0140, if D01-13 is not approved):*
   - Includes add 1 Chr 15:15; 16:40 as passages of doing "as it is written".
   - Merged records name 1Chr.concept.9 (g06.19) for them, merged in U0070.
   - Books add 1 Chronicles.
@@ -426,6 +427,9 @@ So the place of the practice is 5:9-11, and 5:12-13 is where 1 Corinthians joins
   - Merged records name 1Cor.P3.CON26 for 1 Cor 5:9-11, merged in U0065.
   - Books: 2 Thessalonians, 1 Corinthians.
   - Open disagreements item (a) is restated: the withdrawal is one practice (decided); whether the removal of 1 Cor 5:13 and the admonition of 2 Thess 3:15 are degrees of one discipline or two practices is kept open, since the text does not say.
+  - The change each option of that open item would make. Neither merges or divides a unit, moves a record or adds a placement, and the overlap with U0065 at 1 Cor 5:9-11 and the relation to U0168 stand under both:
+    - if they are two degrees of one discipline, item (a) is closed and U0720's Includes state the removal of 1 Cor 5:2, 13 as the graver degree of the same discipline, still held in U0065 and U0168;
+    - if they are two practices, item (a) is closed and U0720's Excludes name the removal of 1 Cor 5:2, 13 as another practice, held in U0065 and U0168, beside the exclusion of counting the brother an enemy (2 Thess 3:15).
 - *U0065:* its bullet on the matter is removed.
 - *Relations:* U0720 overlaps U0065 at 1 Cor 5:9-11, recorded in both entries. U0720 is related to U0168 (d02).
 - *Accounting.* No record moves, and no placement is added.
@@ -456,12 +460,12 @@ Applied to the five questions:
 - *d04 question 12, after correction:* "that can be done within one concept or between two, and it does not decide the question. The decision rests on the wording". This accords with the rule.
 - *d04 question 10:* it rests on the wording, that the laments over the silence of the dead are not the resurrection of the dead. It adds that merging "would read the disclosure back into Job and the Psalms". Under the rule that clause does not hold: a disclosure recorded apart within one concept is not read back. The clause is withdrawn. The decision stands on its ground in the wording.
 - *d03 question 7:* it rests on the wording. The prophets join the failing shepherds and YHWH's own shepherding in one oracle (Jer 23:1-4; Ezek 34:1-16), and the Gospels cite these passages and name the shepherd. Its sentence on the instruction, that the disclosure "does not make a second concept", is point 1 of the rule. This accords with the rule.
-- *d03 question 12:* its reason rests on the instruction. It says that g01's ground for two concepts "is exactly that distinction, which belongs inside the record of the concept". Under the rule that reason does not decide the question. The question is decided by the wording alone: whether Hebrews, quoting Ps 95:7-11 (Heb 3:7-11) and expounding «Εἰ εἰσελεύσονται εἰς τὴν κατάπαυσίν μου» (4:3, 5) to the conclusion «ἄρα ἀπολείπεται σαββατισμὸς τῷ λαῷ τοῦ θεοῦ» (4:9), says what the rest of Ps 95:11 is, or takes the psalm's words for an idea of its own.
+- *d03 question 12:* its reason as first written rested on the instruction. It said that g01's ground for two concepts "is exactly that distinction, which belongs inside the record of the concept". Under the rule that reason does not decide the question. d03 question 12 has since removed those sentences, and it now decides "One concept, by the wording", on Hebrews' exposition of Ps 95:7-11, which accords with the rule. The question is decided by the wording alone: whether Hebrews, quoting Ps 95:7-11 (Heb 3:7-11) and expounding «Εἰ εἰσελεύσονται εἰς τὴν κατάπαυσίν μου» (4:3, 5) to the conclusion «ἄρα ἀπολείπεται σαββατισμὸς τῷ λαῷ τοῦ θεοῦ» (4:9), says what the rest of Ps 95:11 is, or takes the psalm's words for an idea of its own.
 
-Whether U0105 and U0685 are one concept is conflict M10 of `v7.md`, which falls to another reconciler. `reconcile-r3.md` M10 decides it: d03 question 12 stands, and U0105 and U0685 are one concept, on Hebrews' exposition of the words of Ps 95:7-11 (Heb 3:7-11; 4:3-9). That reason rests on the wording, as the rule above requires. Its closing sentence "d03 12 is not superseded" concerns its own decision. The sentences of d03 question 12's reason named below are superseded by this section, and the merge stands on the reason that `reconcile-r3.md` M10 gives. I do not decide M10, and I state the change for each outcome:
+Whether U0105 and U0685 are one concept is conflict M10 of `v7.md`, which falls to another reconciler. `reconcile-r3.md` M10 decides it: d03 question 12 stands, and U0105 and U0685 are one concept, on Hebrews' exposition of the words of Ps 95:7-11 (Heb 3:7-11; 4:3-9). That reason rests on the wording, as the rule above requires. Its sentence that d03 12 "is not superseded by this decision" concerns its own decision. The sentences of d03 question 12's reason as first written, named below, were superseded by this section; d03 question 12 now rests on the wording, as M10 does, and the merge stands on that reason. I do not decide M10, and I state the change for each outcome:
 - *If M10 keeps the merge,* as `reconcile-r3.md` M10 decides, d03 question 12's Change to the list stands. Its reason is the reading of the wording, as M10 states it. The Psalms' rest (the land and YHWH's resting place) and Hebrews' reading of it (God's own rest from his works, remaining "today", not given by Joshua, Heb 4:8) are recorded apart in the Includes, as d03 writes.
 - *If M10 kept them apart* (if the director did not approve `reconcile-r3.md` M10), the disclosure is recorded in the relation "takes up" between U0685 and U0105, with the wording at both ends (Heb 3:7-11; 4:3-9 against Ps 95:7-11). Each unit's Includes keeps its own reading. U0681 stays beneath U0105 as agreed.
 
 **Change to the list.** None to any unit in this section. For the director, the rule stated above applies to every question of one concept or two where later Scripture takes up an earlier passage.
 
-**Sections superseded.** In the Decision and reason of d03 question 12, the sentences from "the instructions direct that this disclosure" to "which belongs inside the record of the concept". Its change is left to M10, which `reconcile-r3.md` decides, as stated above. In the Decision and reason of d04 question 10, the words "and would read the disclosure back into Job and the Psalms". The changes of d03 question 7 and d04 questions 1, 10 and 12 are not superseded.
+**Sections superseded.** In the Decision and reason of d03 question 12 as first written, the sentences from "the instructions direct that this disclosure" to "which belongs inside the record of the concept"; they are not in d03 question 12 now, and nothing of it as it now reads is superseded. Its change is left to M10, which `reconcile-r3.md` decides, as stated above. In the Decision and reason of d04 question 10, the words "and would read the disclosure back into Job and the Psalms". The changes of d03 question 7 and d04 questions 1, 10 and 12 are not superseded.
