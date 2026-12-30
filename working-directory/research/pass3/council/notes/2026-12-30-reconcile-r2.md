@@ -45,3 +45,28 @@ Nothing in my part. The director's approval of each change.
 ## Prayer at the close
 
 At the close I prayed in secret with thanksgiving for the work, asking that only what is true be carried forward from it into the list and that any error in it be found and corrected, in the name of Jesus.
+
+## Correction after the second review
+
+Assignment: `/home/user/tools/council/correct2-r2.md`. Clone brought up to date with `git pull --rebase origin pass3` before beginning and again before committing. Read: `/home/user/scratch/review-second/s4.md` and `s5.md` in full; the entries that name `reconcile-r2.md` (s4 Minors 3 to 7; s5 item 3); D01-17 and D01-18; d11 section 2 and d12 question 22; d03 question 14, d06 Q25 and d02 question 58; the list's entries for U0282, U0338, U0116 (place only), U0475, U0067 and U0593; the relations files for every pair of the entries of U0282 with those of U0338, U0116 and U0404, for g06.52 with g04.63, and for the entries of U0067 with those of U0593 (identifiers normalised, g08's "g09:4.3.1." read as 4.3.1); and the passages Lev 26:18-28; Deut 28:22; Zeph 1:4-5; 3:1-8; Mic 5:11-13; Zech 13:2; 1 Thess 3:12; 4:9; 1 Pet 2:17.
+
+Prayer: at the start and at the close of this correction I prayed in secret, in words not written here, that God's name be hallowed in the work, for wisdom to read his word faithfully and to bring no error into it, and with thanksgiving, in the name of Jesus.
+
+Findings, whether each held, and what I changed:
+1. s4 Minor 3 (opening count). Held: m13 (h) and m14 (g) decide nothing. The count now reads 21 decided and 2 stated for each outcome of another part (35 = 12 removed + 21 decided + 2 stated for each outcome).
+2. s4 Minor 4 (M5, no tag). Held. The placement is tagged [decided: council, reconcile-r2 M5]. Also, as the correction assignment directs, the section now states every member's judgement on the pair as the relations files and the list record them: g08's first-stage placement in the other direction, g11's and g09's "related but distinct", and g07's keeping apart. No member judged U0593 narrower than U0067. Each is answered from the text (Lev 19:34; Matt 5:44; 1 Thess 3:12; 4:9; 1 Pet 2:17). The decision stands. For consistency, m14 (f)'s "tagged by this decision" is now written [decided: council, reconcile-r2 m14 (f)].
+3. s4 Minor 5 and s5 item 3 (M7 written against U0338 and U0116, which D01-17 and D01-18 merge). Held. M7's change is now stated for each outcome. If D01-17 and D01-18 are approved, U0116's number survives (D01-18's wording), and U0282's two placements become one placement beneath the merged U0116. I did not adopt the auditors' suggested tag "[agreed, carried from U0338]". The list's [agreed] rests on one pair only (g04.25 with g06.56), and on the merged unit g03, g04 and g05 judged other pairs "related but distinct". I decided the placement by reading Lev 26:18, 21, 23-24 and 27-28, where the law names the strokes as correction and their refusal within its curses, together with Amos 4:9 and Deut 28:22. It is tagged [decided: council, reconcile-r2 M7], every judgement is stated as an earlier view, and the Zephaniah doubt (3:6-7) is recorded for the concept study. U0478 is carried beneath the merged U0116 [recorded: g06.55]. D01-18's "and their relations" is added to the sections superseded, so far as it would keep the two placements side by side.
+4. s4 Minor 6 (M8, stale wording left standing). Held. The sentence of d11 section 2 that says d12 question 22 "decides the same open item", and the last sentence of d12 question 22's Change, are now named under Sections superseded, to be read as "also keeps it open".
+5. s4 Minor 7 (m13 (g), the basis under the outcome in which d03 question 14 is not approved). Held. In that outcome the basis of the U0356 relation is Mic 5:12-13 with Zeph 1:4-5, as d06 Q25 gives it. A second relation is stated between U0475 and the Zephaniah unit at Zech 13:2 with Zeph 1:4 (the cutting off of the names of rival worship), on the wording and on g06's judgement of g06.52 with g04.63; g04 did not judge that pair. The section also notes that d03 question 14 names no surviving number.
+
+No finding naming my file failed to hold. s5 items 31 and 32 (English from modern translations) name no phrase of my file; a search found none of those phrases in it.
+
+Sentences naming other files (step 3), checked against the files as they now stand after the pull (d05, d07, d08, d09, d10 and reconcile-r1 changed during this correction):
+- m13 (h) now states that `reconcile-r1.md` section 1 decides M1 by merging U0337 into U0130 (number U0130), and the change on that outcome.
+- m14 (g) now states that `reconcile-r3.md` M11 finds that d12 question 4's merge of U0811 into U0561 stands (number U0561), and the change on that outcome.
+- m10 now names the surviving numbers U0694 (d09 section 3 now says so) and U0550 (d09 sections 1-2).
+- The other sentences that name member files were checked against the changed sections (d05 27, 28, 33, 47, 50, 51; d07 19, 24, 27, 30; d08 on U0550 and U0659 and on U0553 and U0588; d09 6, 9, 32, 38; d10 34, 48, 49, 53) and still state them truly. The phrases I supersede are still present in those sections.
+
+Quotations: `checkquotes.py` on the corrected file found all 84 «…» segments in `text.md` after NFC normalisation. English quoted from the KJV is named.
+
+Questions kept open: none of my part as a whole. U0891 (a) stays open, as both member files keep it (M8).
