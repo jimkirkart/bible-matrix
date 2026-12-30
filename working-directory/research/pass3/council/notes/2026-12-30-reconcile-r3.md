@@ -56,7 +56,7 @@ Entries naming my file, and what I did:
 
 Not naming my file, checked: s5 items 31 and 32 (English that follows modern translations): my file has none of the phrases named, and no other such phrase. s5's test 5 lists `reconcile-r3.md` m17 among the kept-open questions that state their changes; the changes are now stated more fully.
 
-Sentences naming other files, brought to their present state: d07 13 (M9: it now states M9's treatment and names M9 as superseding its first sentence, so only that first wording is superseded); `reconcile-r1.md` section 4 (m17) and section 12 (M10); d05 14, which keeps U0114's number (m15, pair 1). d07 27's tag [recorded: g06.36] agrees with M12.
+Sentences naming other files, brought to their present state: d12 20 (m17: it now accepts `reconcile-r1.md` section 4, so the outcome in which U0912 stands is stated as the merge not being approved); d07 13 (M9: it now states M9's treatment and names M9 as superseding its first sentence, so only that first wording is superseded); `reconcile-r1.md` section 4 (m17) and section 12 (M10); d05 14, which keeps U0114's number (m15, pair 1). d07 27's tag [recorded: g06.36] agrees with M12.
 
 Findings that did not hold: none.
 
