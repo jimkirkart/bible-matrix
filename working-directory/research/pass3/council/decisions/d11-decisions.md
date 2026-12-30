@@ -102,7 +102,7 @@ I read, in the order of writing: Num 11:16-17, 25-29; 27:18; Judg 14:6; 1 Sam 10
 - U0364 is placed beneath U0622. The list now names it there as disputed (155.4.1). U0364 is then written in full once, under U0363 (155.3), and named beneath U0622 with a reference, as the list does for a concept with two broader concepts.
 - U0623 is placed beneath U0622. The list now names it there as disputed (155.4.5, 293). Its entry is written beneath 155.4 with U0624 beneath it, and its place at the top of the list (293) is removed.
 - U0891 beneath U0622 [agreed] stands.
-- U0364's disputed placement beneath U0120 (60.2) and U0891's disputed placement beneath U0708 (155.4.7.1) are not pairs of this section and stay as the list records them. U0708 is merged with U0797 by `d10-decisions.md`, question 18, and that disputed placement then stands against the merged unit.
+- U0364's disputed placement beneath U0120 (60.2) and U0891's disputed placement beneath U0708 (155.4.7.1) are not pairs of this section and stay as the list records them. `d10-decisions.md`, question 18, merges U0797 into U0708, and the number U0708 stands, so that disputed placement stands against U0708 as merged.
 
 None of these placements makes a circle: U0363 belongs to no unit of this group, and U0622, U0364, U0623 and U0891 contain none of U0363, U0120 or U0622. The open item U0364 (1) is answered: beneath, not merged.
 
@@ -586,7 +586,7 @@ I read, in the order of writing: 1 Cor 12:4-11, 28; Rom 3:24; 5:15-17; 6:23; 11:
 
 Moving either record would carry its other passages into a concept they do not speak of.
 
-**Change to the list.** None to the units. Rom.P3.concept.06 stays in U0594, Rom.P3.concept.19 stays in U0779, and the open item is closed. Rom 12:3-8 is to be named, as a passage that speaks the idea, with the same author's measure of grace and the differing gifts, in the Includes of the unit that holds U0797. `d10-decisions.md`, question 18, merges U0708 and U0797 into one unit, which keeps U0708's relations, and its Includes already name Rom 12:4-8 as a place no record of the unit compiles. If that merge is approved, the change here is that the naming in the merged unit's Includes reads Rom 12:3-8, so that the measure of 12:3 («ἑκάστῳ ὡς ὁ θεὸς ἐμέρισεν μέτρον πίστεως») is named with it. If it is not approved, Rom 12:3-8 is named in U0797's Includes. Romans should not be added to the Books, because no Romans record compiles the idea.
+**Change to the list.** None to the units. Rom.P3.concept.06 stays in U0594, Rom.P3.concept.19 stays in U0779, and the open item is closed. Rom 12:3-8 is to be named, as a passage that speaks the idea, with the same author's measure of grace and the differing gifts, in the Includes of the unit that holds U0797. `d10-decisions.md`, question 18, merges U0797 into U0708, the number U0708 standing, and every change written against U0797 applies to U0708; its Includes already name Rom 12:4-8 as a place no record of the unit compiles. If that merge is approved, the change here is made in U0708: the naming in its Includes reads Rom 12:3-8, so that the measure of 12:3 («ἑκάστῳ ὡς ὁ θεὸς ἐμέρισεν μέτρον πίστεως») is named with it. If it is not approved, Rom 12:3-8 is named in U0797's Includes. Romans should not be added to the Books, because no Romans record compiles the idea.
 
 ## 29. U0798, U0799: the unity of the Spirit, and standing firm in one spirit
 
@@ -652,7 +652,7 @@ With the records divided this way, both open questions resolve. The death in que
 - Record these relations from the new unit:
   - "takes up" Exod 19:6. Whether the new unit belongs beneath U0128 stays open, as the list hands it on.
   - "lies near" U0804, at the reign with Christ (2 Tim 2:12; Rev 3:21; 20:4-6).
-  - the place that g12.E52 recorded beneath U0912 (the kingdom of Christ). By `reconcile-r1.md`, M4, which supersedes this item, U0912 is merged into U0548, and this place becomes a place beneath U0548 [recorded: g12.E52].
+  - the place that g12.E52 recorded beneath U0912 (the kingdom of Christ). By `reconcile-r1.md`, M4, which supersedes this item, U0912 is merged into U0548, and this place becomes a placement beneath U0548 [recorded: g12.E52], the number U0548 standing. If the merge of U0912 into U0548 is not approved, the place stays beneath U0912.
   - Whether the record is named in U0128 for Rev 1:6; 5:10 is decided in `d03-decisions.md`, question 25 (U0128 and U0804), which treats the same record.
 - 2Tim.P3.CN13 stays in U0804. In U0804:
   - **Books:** Revelation is removed.
@@ -661,7 +661,7 @@ With the records divided this way, both open questions resolve. The death in que
   - **Includes:** "Christ's making his people a kingdom and priests to God (Rev 1:6; 5:10; Exod 19:6); their reign on the earth, with Christ for the thousand years, and for ever (Rev 5:10; 20:4-6; 22:5); the promise of authority over the nations and a seat on Christ's throne (Rev 2:26-27; 3:21)" go to the new unit.
   - **Excludes:** "the reign of God himself (U0093 ...; g12.E50)" and "the authority given to the beast and the ten kings", which belong to the Revelation record, go to the new unit.
   - **Open disagreements:** the two items from g12.E52 on the time of the reign and on the death with Christ are closed by this decision; the item on the first resurrection (Rev.P3.H08) goes with the new unit.
-- U0804's place beneath U0912 rests on the ground that 2Tim.P3.CN27 names the reign in his kingdom (2 Tim 4:1, 18). Whether U0912 stands as a unit was decided differently in `d02-decisions.md`, question 70, and `d12-decisions.md`, question 20. `reconcile-r1.md`, M4, which supersedes this item, decides it: U0912 is merged into U0548, and U0804's place beneath U0912 becomes a place beneath U0548 [recorded: g12.E52, through g12.E51's Contains], on the same ground. U0804's place beneath U0667 is unchanged. `reconcile-r3.md`, m17, confirms the taking of Rev.P3.CON05 out of U0804 into its own unit as this section states it, names the record also in U0128 for Rev 1:6; 5:10 as `d03-decisions.md`, question 25, states, and keeps open, with both options, whether the new unit stands beneath U0128.
+- U0804's place beneath U0912 rests on the ground that 2Tim.P3.CN27 names the reign in his kingdom (2 Tim 4:1, 18). Whether U0912 stands as a unit was decided differently in `d02-decisions.md`, question 70, and `d12-decisions.md`, question 20. `reconcile-r1.md`, M4, which supersedes this item, decides it: U0912 is merged into U0548, and U0804's place beneath U0912 becomes a placement beneath U0548 [recorded: g12.E52, through g12.E51's Contains], on the same ground, the number U0548 standing; if that merge is not approved, the place stays beneath U0912. U0804's place beneath U0667 is unchanged. `reconcile-r3.md`, m17, confirms the taking of Rev.P3.CON05 out of U0804 into its own unit as this section states it, names the record also in U0128 for Rev 1:6; 5:10 as `d03-decisions.md`, question 25, states, and keeps open, with both options, whether the new unit stands beneath U0128.
 
 ## 31. U0806: serving God and mammon, greed that is idolatry, and the belly as god
 
