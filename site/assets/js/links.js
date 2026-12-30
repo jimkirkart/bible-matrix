@@ -23,6 +23,9 @@ const STY=`
 #lkps.in .lkpsl em{color:#1b8a8a}#lkps.out .lkpsl em{color:#c0392b}
 
 #main.lkph{padding:0!important}
+/* while the margins hold the timeline (assets/js/timeline.js), they hold no links */
+#lkg{transition:opacity .25s,visibility .25s}body.tlon #lkg{opacity:0;visibility:hidden}body.tlon .lkbox{display:none}
+#main.lkph [data-lkri]{transition:box-shadow .25s}body.tlon #main.lkph [data-lkri]{box-shadow:none}
 .lkchip{display:inline-flex;gap:6px;margin-left:6px;padding:1px 7px;border:1px solid #c9cfdf;border-radius:10px;background:#fff;font:600 12px 'Source Sans 3',sans-serif;vertical-align:2px;cursor:pointer}
 .lkchip .ci{color:#1b8a8a;font-style:normal}.lkchip .co{color:#c0392b;font-style:normal}
 h2 .lkchip{vertical-align:6px}
@@ -155,7 +158,7 @@ function phoneDraw(main){const sv=document.getElementById('lkg');if(sv)sv.remove
 let SW=null,PS=null;
 function rowAt(t){const e=t.closest&&t.closest('#main [data-lkri]');return e?ROWS[+e.dataset.lkri]:null}
 function shove(r,x,anim){for(const e of r.els){e.style.transition=anim?'transform .25s ease':'none';e.style.transform=x?`translateX(${x}px)`:''}}
-document.addEventListener('touchstart',ev=>{if(!PHONE()||ev.touches.length!==1)return;if(ev.target.closest('#lkps'))return;const r=rowAt(ev.target);
+document.addEventListener('touchstart',ev=>{if(OFFL||!PHONE()||ev.touches.length!==1)return;if(ev.target.closest('#lkps'))return;const r=rowAt(ev.target);
  if(PS&&(!r||r!==PS.r)){closePS();SWAL=Date.now();return}if(!r)return;const t=ev.touches[0];SW={r,x0:t.clientX,y0:t.clientY,dx:0,h:null,base:PS&&PS.r===r?PS.off:0}},{passive:true});
 document.addEventListener('touchmove',ev=>{if(!SW)return;const t=ev.touches[0],dx=t.clientX-SW.x0,dy=t.clientY-SW.y0;
  if(SW.h===null){if(Math.abs(dx)<8&&Math.abs(dy)<8)return;SW.h=Math.abs(dx)>Math.abs(dy)*1.2;if(!SW.h){SW=null;return}}
@@ -193,7 +196,7 @@ function draw(){const main=document.getElementById('main');if(!main||!ROWS.lengt
  G=innerWidth>=1000?Math.round(Math.min(230,Math.max(170,innerWidth*.16))):40;main.style.setProperty('--lkg',G+'px');
  let sv=document.getElementById('lkg');if(!sv){sv=document.createElementNS(SV,'svg');sv.id='lkg';main.append(sv)}
  const W=main.clientWidth,H=main.scrollHeight;sv.setAttribute('height',H);sv.style.height=H+'px';
- const MR=main.getBoundingClientRect(),EXL=Math.max(0,Math.min(34,MR.left-6)),DL0=Math.max(Math.round(G*.6),G-56);let dl=DL0;const wide=G>=100,RH=22,RE=17,dr=W-Math.round(G*.6),act=PIN>=0?PIN:-1,hov=PIN>=0?-1:(EXP>=0?EXP:SEL);
+ const MR=main.getBoundingClientRect(),EXL=lkEdge(MR.left),DL0=Math.max(Math.round(G*.6),G-56);let dl=DL0;const wide=G>=100,RH=22,RE=17,dr=W-Math.round(G*.6),act=PIN>=0?PIN:-1,hov=PIN>=0?-1:(EXP>=0?EXP:SEL);
  const fromId=FROM&&FROM.startsWith('P:')?FROM.slice(2):null;let fromBooks=null;
  if(FROM&&!fromId){try{const fu=fromHash(FROM);fromBooks=new Set(fu.b?[fu.b]:fu.t==='corp'?GB(fu.k):fu.t==='test'?TESTS.find(t=>t[0]===fu.k)[2].flatMap(GB):[])}catch(_){}}
  let h=`<defs><marker id="lkai" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0L10,5L0,10z" fill="${IN}"/></marker><marker id="lkao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0L10,5L0,10z" fill="${OUT}"/></marker></defs>`;
@@ -209,7 +212,7 @@ function draw(){const main=document.getElementById('main');if(!main||!ROWS.lengt
    const SL=Math.max(4,Math.floor(rh/RH)),K=N.length<=SL?N.length:SL-1,NS=Math.min(N.length,SL);let y0=t+Math.max(0,(rh-NS*RH)/2);
    let V=show.length,FT=0,FB=0;if(ex){const mt=main.getBoundingClientRect().top,vt=-mt+56,vb=-mt+innerHeight-12,wantH=Math.max(NS*RH,Math.min(N.length*RH,(innerHeight-150)*.8));FB=Math.min(vb,y0+N.length*RH+8);FB=Math.max(FB,y0+NS*RH+8);FT=FB-y0<8*RH?Math.min(y0-26,FB-wantH-30):y0-26;FT=Math.max(FT,Math.min(y0-26,vt));const dx0=isL?dl:dr,e0=isL?G-4:W-G+4;SCR={n:N.length,y0,ft:FT+24,fb:FB-2,max:Math.max(0,y0+N.length*RH-(FB-6)),isL,ay,dx:dx0,ex0:e0,m:(dx0+e0)/2,fx:isL?6:W-G+2,fw:G-8};PX=Math.max(0,Math.min(PX,SCR.max));PXT=PX;per=N.length}
    const an=ex&&!NOANIM;
-   if(ex){const mr=main.getBoundingClientRect(),ext=Math.round(isL?Math.max(0,Math.min(34,mr.left-6)):Math.max(0,Math.min(34,innerWidth-mr.right-16))),fx=isL?6-ext:W-G+2,fw=G-8+ext,mw=Math.max(...N.map(n=>lkMeasure(n.label+(n.count!=null?' '+n.count:'')))),fits=isL?(dl-8-mw>=fx+10):(dr+8+mw<=fx+fw-10),bx=isL?fx+3:fx+fw-6;FR+=`<defs><clipPath id="lkclip"><rect x="${fx}" y="${FT+24}" width="${fw}" height="${FB-FT-26}"/></clipPath></defs><rect class="lkframe${an?' xtra':''}" x="${fx}" y="${FT}" width="${fw}" height="${FB-FT}" rx="8"/>`;{const bl=G-4-(isL?0:16),br=W-G+4+(isL?16:0),bt=t-4,bb=t+rh+4;FR+=`<path class="lkfuse${an?' xtra':''}" d="${rpoly(isL?[[fx,FT],[bl,FT],[bl,bt],[br,bt],[br,bb],[bl,bb],[bl,FB],[fx,FB]]:[[fx+fw,FT],[br,FT],[br,bt],[bl,bt],[bl,bb],[br,bb],[br,FB],[fx+fw,FB]],8)}"/>`}if(SCR.max>0)FR+=`<rect id="lkbar" class="lkbar" x="${bx}" y="${FT+26}" width="3" height="20" rx="1.5"/>`;
+   if(ex){const mr=main.getBoundingClientRect(),ext=Math.round(isL?lkEdge(mr.left):Math.max(0,Math.min(34,innerWidth-mr.right-16))),fx=isL?6-ext:W-G+2,fw=G-8+ext,mw=Math.max(...N.map(n=>lkMeasure(n.label+(n.count!=null?' '+n.count:'')))),fits=isL?(dl-8-mw>=fx+10):(dr+8+mw<=fx+fw-10),bx=isL?fx+3:fx+fw-6;FR+=`<defs><clipPath id="lkclip"><rect x="${fx}" y="${FT+24}" width="${fw}" height="${FB-FT-26}"/></clipPath></defs><rect class="lkframe${an?' xtra':''}" x="${fx}" y="${FT}" width="${fw}" height="${FB-FT}" rx="8"/>`;{const bl=G-4-(isL?0:16),br=W-G+4+(isL?16:0),bt=t-4,bb=t+rh+4;FR+=`<path class="lkfuse${an?' xtra':''}" d="${rpoly(isL?[[fx,FT],[bl,FT],[bl,bt],[br,bt],[br,bb],[bl,bb],[bl,FB],[fx,FB]]:[[fx+fw,FT],[br,FT],[br,bt],[bl,bt],[bl,bb],[br,bb],[br,FB],[fx+fw,FB]],8)}"/>`}if(SCR.max>0)FR+=`<rect id="lkbar" class="lkbar" x="${bx}" y="${FT+26}" width="3" height="20" rx="1.5"/>`;
     HD=`<text class="colh${an?' xtra':''}" x="${isL?G-12:W-G+12}" y="${FT+17}" text-anchor="${isL?'end':'start'}">${LAB[D]} · ${total}</text>`;HD+=`<a class="lkexp${an?' xtra':''}" href="${esc(graphHref(r.u))}"><title>Open the full graph of ${esc(nm(r.u))}</title><text x="${isL?fx+12:fx+fw-12}" y="${FT+17}" text-anchor="${isL?'start':'end'}">Expand ⤢</text></a>`;
     const x0=isL?4-ext:W-G,x1=isL?G:W+ext;const yb=FB;if(ri!==act){XREG={x0,x1,y0:Math.min(FT,t-4),y1:Math.max(FB,t+rh+4)}}REGION=REGION||{x0:1e9,x1:-1e9,y0:1e9,y1:-1e9};REGION.x0=Math.min(REGION.x0,x0);REGION.x1=Math.max(REGION.x1,x1);REGION.y0=Math.min(REGION.y0,FT,t-16);REGION.y1=Math.max(REGION.y1,yb,t+rh+8)}
    if(faint){const e0=isL?G-4:W-G+4,e1=isL?G-30:W-G+30;paths+=`<path class="l rest" stroke="${isL?IN:OUT}" d="M${e0},${ay} L${e1},${ay}"/>`;continue}
@@ -242,11 +245,15 @@ function inRegion(p){const R=REGION;if(!R)return false;const pad=24;return p.x>=
 function barY(){const b=document.getElementById('rdbar'),v=document.querySelector('.vhead');let y=b?b.getBoundingClientRect().bottom:0;if(v){const r=v.getBoundingClientRect();if(r.top<=y+2)y=Math.max(y,r.bottom)}return y}
 function bandAt(p){if(p.bar)return -1;const z=ZONES.find(z=>p.y>=z.y0&&p.y<=z.y1);return z?z.ri:-1}
 let BUSY=0;
+// the margins hold either the links or the timeline; whatever is open here closes when the timeline takes its turn
+window.lkShow=on=>{if(on===!OFFL)return;OFFL=!on;closePS();SW=null;if(on)return;calm();clearTimeout(BUSY);BUSY=0;const was=EXP>=0||XS||PIN>=0||SEL>=0;XS=null;EXP=PIN=SEL=-1;FROM=null;if(was)setTimeout(()=>{if(OFFL)draw()},250)};
+// where the toggle between the two stands, at the left edge: an open list ends beside it
+const lkEdge=l=>Math.min(34,l+6-(innerWidth>=1280?60:28));
 function leave(sel,fn){const x=document.querySelectorAll(sel);if(!x.length){fn();return}for(const e of x)e.classList.add('leave');BUSY=setTimeout(()=>{BUSY=0;fn()},170)}
 const XT='#lkg .xtra',XB='#lkg .xtra,.lkbox',ALL='#lkg .rowg.exp .lkn,#lkg .rowg.exp path.l,#lkg .rowg.exp .ah,#lkg .colh,.lkbox';
 // An open list is held while the pointer is on it, on its row or on its graph button (which shows as soon as the row is hovered), with a margin round each. On the way to
 // the button (inside the cone from where the pointer left to the button) other rows wait as well; anywhere else they answer at once.
-let PT=null,LAST=null,NEAR=1e9,DUE=0,BOX=-1;
+let OFFL=false,PT=null,LAST=null,NEAR=1e9,DUE=0,BOX=-1;
 const within=(p,x0,y0,x1,y1,m)=>p.x>=x0-m&&p.x<=x1+m&&p.y>=y0-m&&p.y<=y1+m;
 function btnRect(){const a=document.querySelector('.lkbox a'),m=document.getElementById('main');if(!a||!m)return null;const r=a.getBoundingClientRect(),o=m.getBoundingClientRect();return{x0:r.left-o.left,y0:r.top-o.top,x1:r.right-o.left,y1:r.bottom-o.top}}
 function inCone(p,o,b){const m=14,C=[[b.x0-m,b.y0-m],[b.x1+m,b.y0-m],[b.x1+m,b.y1+m],[b.x0-m,b.y1+m]],sd=(u,v)=>(p.x-v[0])*(u[1]-v[1])-(u[0]-v[0])*(p.y-v[1]),O=[o.x,o.y];
@@ -257,7 +264,7 @@ function held(p){const o=isOpen();if(o<0||p.bar)return false;const b=btnRect();
 function calm(){clearTimeout(CLOSE);CLOSE=0;NEAR=1e9}
 function wait(ms){const t=performance.now()+ms;clearTimeout(CLOSE);DUE=t;CLOSE=setTimeout(()=>{CLOSE=0;NEAR=1e9;if(BUSY||PIN>=0||(EXP<0&&!XS))return;const p=PT&&mainPt(PT);if(p&&held(p))return;
  const to=()=>{const q=PT&&mainPt(PT);return q&&q.x>=0&&q.x<=q.W?bandAt(q):-1};const go=()=>{XS=null;EXP=GROW=to();draw()};if(!XS&&to()>=0)go();else leave(XS?XB:ALL,go)},ms)}
-document.addEventListener('pointermove',ev=>{if(ev.pointerType&&ev.pointerType!=='mouse')return;PT={clientX:ev.clientX,clientY:ev.clientY};if(typeof OV!=='undefined'&&OV)return;if(G<100||!ROWS.length||PIN>=0||BUSY)return;const p=mainPt(ev);if(!p)return;
+document.addEventListener('pointermove',ev=>{if(ev.pointerType&&ev.pointerType!=='mouse')return;PT={clientX:ev.clientX,clientY:ev.clientY};if(typeof OV!=='undefined'&&OV)return;if(OFFL||G<100||!ROWS.length||PIN>=0||BUSY)return;const p=mainPt(ev);if(!p)return;
  const ri=(p.x>=0&&p.x<=p.W)?bandAt(p):-1,D=p.x<G?'in':p.x>p.W-G?'out':null,o=isOpen();
  if(held(p)){calm();LAST=p;if(ri!==o||!D||!ROWS[ri][D].length)return;if(!XS){XS={ri,D};draw()}else if(D!==XS.D&&!(XREG&&within(p,XREG.x0,XREG.y0,XREG.x1,XREG.y1,16)))leave(XT,()=>{XS={ri,D};draw()});return}
  if(o>=0){const b=btnRect(),z=ZONES[o],edge=z&&p.y>=z.y0-14&&p.y<=z.y1+14,cone=b&&LAST&&inCone(p,LAST,b),way=edge||cone,ms=ri<0?350:!XS?(way?150:0):way?300:60;

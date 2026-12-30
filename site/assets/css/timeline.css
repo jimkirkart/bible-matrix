@@ -5,16 +5,13 @@
 #tline .ln{stroke:#9aa0ad;stroke-width:2}#tline .tk{stroke:#9aa0ad;stroke-width:1.5}#tline .ty{fill:var(--mute);font-size:12px}
 #tline .tie{stroke:var(--c);stroke-width:1.3;opacity:.28}#tline circle{fill:var(--c);opacity:.6}
 #tline .back{opacity:.35}#tline .on .tie{stroke-width:2;opacity:.9}#tline .fan{fill:var(--c);opacity:.1}#tline .sp{stroke:var(--c);stroke-width:5;stroke-linecap:round}
-/* the names of the links stay legible where a tie passes behind them */
-#lkg .lkn text{paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
 #tchip{position:fixed;left:0;top:0;z-index:3;display:flex;gap:12px;padding:1px 8px;background:#fff;border:1px solid #c3c9dc;border-radius:10px;font-size:13px;line-height:18px;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .15s}
 #tchip.on{opacity:1}#tchip b{font-weight:600;color:var(--c)}
 @media (max-width:760px){#tline .ty{font-size:8.5px}#tchip.two{flex-direction:column;gap:0}#tline .sp{stroke-width:3.4}#tchip{font-size:12px;line-height:16px;gap:8px;padding:0 6px}}
-/* the head of the line, which expands and minimizes it */
-#thead{position:fixed;left:0;top:0;z-index:2;display:flex;flex-direction:column;align-items:center;gap:3px;padding:3px 6px 5px;border:1px solid #c3c9dc;border-radius:8px;background:#fff;color:var(--acc);font:600 12px/15px 'Source Sans 3',sans-serif;cursor:pointer;touch-action:manipulation}
-#thead{transition:opacity .2s}#thead.under{opacity:0;pointer-events:none}#thead[hidden]{display:none}#thead:hover{background:#eef0f6}
-#thead svg{width:12px;height:8px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .5s}#thead.on svg{transform:rotate(180deg)}
-/* in a narrow margin the word stands upright; the area that can be pressed is wider than what is drawn */
-@media (max-width:1279px){#thead{padding:7px 2px;gap:5px}#thead span{writing-mode:vertical-rl;transform:rotate(180deg)}#thead svg{width:10px}#thead::after{content:'';position:absolute;inset:-6px -8px}}
-@media (max-width:760px){#thead{border-left:0;border-radius:0 6px 6px 0;padding:6px 0;width:12px;font-size:11px;line-height:11px}#thead svg{width:9px}#thead::after{inset:-6px -12px -6px 0}}
-@media (prefers-reduced-motion:reduce){#thead svg{transition:none}}
+/* the toggle between the links and the timeline, from which the line is drawn: the one that shows is filled */
+#thead{position:fixed;left:0;top:0;z-index:2;display:flex;flex-direction:column;width:56px;padding:0;overflow:hidden;border:1px solid var(--acc);border-radius:7px;background:#fff;color:var(--acc);font:600 12px/15px 'Source Sans 3',sans-serif;text-align:center;cursor:pointer;touch-action:manipulation}
+#thead[hidden]{display:none}#thead span{padding:4px 0;transition:background .3s,color .3s}
+#thead:not(.on) span:first-child,#thead.on span:last-child{background:var(--acc);color:#fff}#thead:hover:not(.on) span:last-child,#thead.on:hover span:first-child{background:#e4e8f4}
+/* in a narrow margin the words stand upright; on a phone the area that can be pressed is wider than what is drawn */
+@media (max-width:1279px){#thead{width:22px}#thead span{writing-mode:vertical-rl;padding:7px 0;line-height:20px}}
+@media (max-width:760px){#thead{width:12px;border-width:1px 1px 1px 0;border-radius:0 6px 6px 0;font-size:11px;overflow:visible}#thead span{line-height:11px;padding:6px 0}#thead span:first-child{border-radius:0 5px 0 0}#thead span:last-child{border-radius:0 0 5px 0}#thead::after{content:'';position:absolute;inset:-6px -14px -6px 0}}
