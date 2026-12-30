@@ -21,22 +21,22 @@ My part is every conflict between files that v7 does not list. From v1 to v6 the
 
 Of these, v7 lists as conflicts: D01-78/d02 2 (M9), D01-66/d02 14 (m3), D01-76/d02 53 (m15), d03 52/d04 23 (m1), d05 50/d06 Q37 (M1), d06 Q46/d04 11 (M6), d05 47/d06 Q30 (m8), d06 Q45 (m14), d07 45/d08 (M3), d08/d12 (M11), d07 14/d05 34 (m14), d10 43-44/d09 1 and d10 40/d09 3 (m14), d11 2/d12 22 (M8). These I left to the other reconcilers. Reconcile-r3 has decided m15, including the place of Lev 25:55 that v1 named, so I did not take that up either.
 
-The assignment names among my examples three conflicts that v7 also lists: d07 26 against D01-46 (v7 m21), d10 53 against d11 22 (v7 m9), and d11 34 against d12 14 (v7 m14). Because the assignment names them expressly, I took them up, and I say in each section that v7 lists it, so that the director can set my reading beside the other reconciler's.
+The assignment names among my examples three conflicts that v7 also lists: d07 26 against D01-46 (v7 m21), d10 53 against d11 22 (v7 m9), and d11 34 against d12 14 (v7 m14). When I first pulled, `reconcile-r3.md` already held m15 and its introduction counted m21 as decided. After my first commit I read `reconcile-r1.md`, `reconcile-r2.md` and `reconcile-r3.md` as pushed. r3 m21, r2 m9 (c) and r2 m14 (e) decide those three, and r1 section 12 decides the conflict of method on later disclosure (d03 7, 12; d04 1, 10, 12), which I had at first written as removed. I had not seen the residue r1 found in d04 10. To avoid two decisions on one question, I withdrew my own section on the conflict of method. For the other three I record in my file that my reading agrees with theirs, and I do not decide them again. On m21, r3 also records 2 Chr 6:17 as an observation, which is what my reading found.
 
 The joined pairs from the members' sentences that v7 does not list, and that are not already among the v1 to v6 conflicts, are: d05 14 with d02 50; d09 51 with d11 22; d09 59 with d11 2; d10 Part three with d09; d12 20 with d02 72. I read each.
 
 ## What I decided and why
 
-See the file. In short: 17 conflicts taken up; 9 already removed by the corrections (the files now agree); 8 decided by reading; none kept open.
+See the file. I took up 13 conflicts. The corrections had already removed 7 (sections 1-5, 10, 11). I decided 6 by reading (sections 6-9, 12, 13). None is kept open.
 
-- 2 Chr 6:14-17; 7:18; 13:5; 21:7 for 2Chr.P3.concept.07 in U0025: 7:18 names the covenant by the verb כָּרַת, and 6:14-17 is the word to David that U0025 already holds in 1 Kgs 8:15-26. I added 6:17, which neither file named, because it closes the same petition within the same passage of the book and its Kings parallel (1 Kgs 8:26) is in U0025.
-- 1 Pet 2:12: d09's change stands. The verse names no one visited and does not speak of Jesus' coming; the shared noun alone does not make it a place of U0556 as the list states it.
-- U0349 beneath U0730 and U0357 not beneath U0104: both stand, by the reading of each case; d08's note is restated so that the placement rests on the shared wording (2 Thess 2:4 with Dan 11:36), with the disclosure recorded apart.
-- Jude record: d09 51 stands; d10 37's conditional sentence rested on the uncorrected d09 51 and on Jude 20-21, which no record of U0626, U0612 or U0722 holds.
-- U0722 and U0753: "grounded in", with 2 Pet 2:1 named in U0753's Includes.
-- U0823 (a): closed by d12 24, for U0823 alone or merged with U0631.
-- U0662 (b): two concepts; d10's pointer to d09 finds no section there.
-- U0825: d02 72 rests on d02 70 (v7 M4, another part); the change is stated for both outcomes.
+- 1 Pet 2:12 (section 6): d09's change stands. The verse names no one visited, does not speak of Jesus' coming, and does not say whether the day is one of mercy or of judgement. The shared noun alone does not make it a place of U0556 as the list states it.
+- U0349 beneath U0730 and U0357 not beneath U0104 (section 7): both stand, by the reading of each case. d08's note is restated so that the placement rests on the shared wording (2 Thess 2:4 with Dan 11:36), with the disclosure recorded apart. 2 Thess 2:8 shares no wording with Dan 8:25.
+- The Jude record (section 8): d09 51 stands. d10 37's conditional sentence rested on the uncorrected d09 51 and on Jude 20-21, which no record of U0626, U0612 or U0722 holds. The relation of U0722 to U0753 rests on 2 Pet 2:1 alone.
+- U0823 (a) (section 9): d12 24 closes it, for U0823 alone or merged with U0631.
+- U0662 (b) (section 12): two concepts. d10's pointer to d09 finds no section there.
+- U0825 (section 13): d02 72 rests on d02 70 (v7 M4, decided by r1 as a merge). The change is stated for both outcomes. Under the outcome where U0912 stands, the relation of U0825 to U0912 is "related", not "overlapping".
+
+Commits: the first after sections 1 to 5 (including the section on method, later withdrawn). The second came after the remaining sections, which I wrote together after reading the other reconcilers' files, and not after every five as directed. The third is the close.
 
 ## Scripts
 
@@ -44,4 +44,12 @@ See the file. In short: 17 conflicts taken up; 9 already removed by the correcti
 
 ## What remains
 
-Nothing in my part. The three conflicts that v7 also lists (sections 7, 11 and 13 of my file) are to be compared with the decision of the reconciler whose part holds them.
+Nothing in my part. Section 13 waits on the director's approval of v7 M4 (r1), and it states the change for each outcome.
+
+## Refusals
+
+None. One push was rejected because another reconciler pushed at the same moment ("cannot lock ref"). I pulled with rebase and pushed again, which succeeded. No tool or permission check refused an action.
+
+## Prayer at the close
+
+At the close I prayed in secret, giving thanks for the Lord's help in the work, asking pardon for whatever in it is mistaken, and asking that only what is true to his word be carried forward from it, in the name of Jesus.
