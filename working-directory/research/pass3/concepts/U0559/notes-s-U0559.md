@@ -47,3 +47,41 @@ As the coordinator directed, the Luke 24:27 quotation in my U0576 record is left
   - The Old Testament books are used as earlier than every New Testament book, by the canon fact (order.canon_fact, 10 analysts).
   - I do not use the dates of Micah (9, not signed by me) or Jude (8, not signed by me).
 - No fact is signed in this study.
+
+## Stage 2: the passages
+
+- 128 passages are counted (record section 2). The merged records hold 46 of them: the 45 in the passage lists, with Rom 16:25-27 (Rom.16.25a), which the Romans record holds through Rom.P3.corr.01. The other 82 get a concept link.
+- 5 of the held passages are marked: Mark 8:31; 13:7; 13:10 (H4, for jim), and Luke 1:1 and 1 Cor 4:6 (H5). They stay counted and marked (decisions-review2-d08, rule 6(a)).
+- 23 passages stand at the boundary (B1-B23): 11 in the New Testament on open readings or the open bound, and 12 in the Old Testament held at the bound (H12).
+- M1: Luke 23:46, named by the Includes, fails the test and gets no line (H13).
+- I chose two tests (T1 fulfilment, T2 what Scripture is) and applied them alike to every candidate. The candidate list (335 lines) was made by a script that finds words only; every passage was read and judged by me.
+- Checks: every quotation in the record and in handed-on.jsonl was found in the edition it names (the two quotations from the SBLGNT apparatus, Rom 16:26 and Mark 15:28, were checked in the apparatus by hand). The SBLGNT marks in every Greek quotation agree with plain.md. canon.py found every reference; the pid of each passage was taken from pid.py.
+- I corrected in the record: the pid of M1 (Luke.23.46a), three references to D7 that should read D2, and the marks in Acts 13:40 and in the form «ἵνα πληρωθῇ τὸ ῥηθὲν».
+
+## Stage 3: sources
+
+- SBLGNT text and apparatus (library); WLC (OSHB) text, with Ketiv/Qere checked by kq.py for the Hebrew quoted.
+- Apocrypha from the apocrypha-pseudepigrapha branch by git show only: the Sirach prologue and 2 Esd 14:22 (usage only).
+- Josephus, Jewish War 6.5.4, Whiston's translation, already in the library (www.gutenberg.org/files/2850/).
+- Not in the library, and not fetched: Josephus, Against Apion 1.37-41, and 1QpHab. Both are marked citation needed. The commentaries on the open readings (H2, H3, H5, H10, H14) are marked citation needed.
+- No modern copyrighted translation is quoted.
+
+## Stage 4: matrix and queue
+
+- 105 lines were queued in 24 queues:
+  - 82 concept links. 38 of them, in Acts (23), Hebrews (9), Galatians (4), 2 Corinthians (1) and Revelation (1), are subject to H1;
+  - 23 held concept links for B1-B23, each naming its matter (H6-H12).
+- No link between passages was queued (record section 7).
+- git diff shows additions only (105 lines, 0 deletions), and every line in every queue reads as JSON.
+- handed-on.jsonl: H1-H17.
+- There were no refusals by a tool or by a permission check.
+- The U0576 record's quotation of Luke 24:27, which lacks its marks, is left to the next council review, as the coordinator directed. I did not change it.
+
+## Next
+
+- U0680 (God who speaks) is waiting. U0559 overlaps it (d12, question 17), and my H12 (the Old Testament witness) and H15 (the placement) wait on it. So I advise U0680 next.
+- U0785, U0786 and U0787 are waiting and are contained in U0559; their passages here (Matt 1:22; 2:15; 8:17; 12:17) are counted for the formula only.
+
+## Close
+
+- At the close I prayed in thanks that what was written beforehand was written for our instruction, and that what I have held and handed on would be settled by those given to judge it.
