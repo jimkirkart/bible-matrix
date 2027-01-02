@@ -97,3 +97,37 @@ None.
 H1-H9 are sound. Each gives the passages, the options with their wording, the study's own reading and what would settle it. None is closed in the record. H1 carries the entry's open disagreement (c), and H2 carries (b). H6 rightly hands on the two merged passages that fail the study's tests (Gal 1:1; 1:16) instead of dropping them (R2-d08 rule 6(a)). H9 hands on the Books, and the eight lines outside them name it (R2-d07 rule 5).
 
 **Count for U0675:** corrections 1; readings added 0; register entries 0.
+
+---
+
+## U0274. Restoration: YHWH restores the fortunes of his people
+
+**What I read.**
+- The entry (concept list 115.3.3, named again at 201.2.3), with its five open disagreements.
+- `concepts/U0274/record.md` (77 entries, sections 1-14), `notes-s-U0274.md` and `handed-on.jsonl` (HO-U0274-01 to -11), in full.
+- The 63 queue lines of phase "concept study U0274": 61 concept links in 10 books (42 of them outside the Books, each naming HO-U0274-02), and 2 lines for the cross-language record (Deut 30:3; Jer 33:26, 48:47, 49:6).
+- In Hebrew, with context: Deut 30:1-5; Obad 17-21; Amos 9:11-15; Hos 2:23-25; 6:11-7:1; 11:10-11; Mic 7:8-14; Joel 4:1-8, 18-21; Zeph 2:7; 3:14-20; Jer 23:3-8; 29:10-14; 30:1-3, 12-18; 31:4-5, 15-17, 23-28, 38-40; 32:15, 37-44; 33:6-13, 26; 46:26; 48:47; 49:1-6, 39; 50:19; Ezek 16:53-55; 29:13-14; 36:8-12, 24-36; 37:11-14, 21-25; 39:25-28; Isa 14:1-2; 19:22; 44:26-28; 49:8, 19-20; 60:10, 21; 61:4-7; 65:8-9, 17-22; Zech 1:12-17; 8:4-13; 10:6; 14:10-11; Dan 9:2, 25; Ps 14:7; 53:7; 85:2; 102:14-17; 126:1-4; 147:2; Job 42:10; Lam 2:14.
+- In Rahlfs: Deut 30:3; Jer 36:14 (MT 29:14); Jer 30:17-21 (the Ammon oracle, which ends without the restoration, as the record says); Jer 31:44; Jer 25:19; Jer 40:11; Dan 9:25 (OG); Hos 6:11; Job 42:10.
+- The reference of facts, Ps (its notes place Ps 126 "after the return of 538 BC"); the library's INDEX.md, for the Targum.
+
+The quotations stand in the edition. The Ketiv is given as WLC writes it and the Qere beside it (Ps 85:2; 126:4; Joel 4:1; Zeph 2:7; Jer 29:14; 33:26; 49:39; Ezek 39:25; Isa 60:21; Lam 2:14; Neh 1:9). The forms the check did not find are the Qere and citation forms, and they stand as the record gives them. Every queued span lies within its passage. The tests are stated and applied to each entry in its own words. The gathering passages, whose place the entry leaves open, are held without lines, in every book alike. The contained concepts are handled by d01 rule 5 and R2-d07 rule 1: Hos 11:11, Isa 65:21-22, Ezek 37:14 and Zech 8:12 are linked only for the act this concept adds. The direction of each take-up in section 9 rests on the reference where the books do not overlap, and on Dan 9:2 for Daniel and Jeremiah, where they do. The record calls no formula a link (d10 rule 2). The two cross-language lines are sound: Rahlfs lacks the expression where the record says. The signatures were checked one per analyst (notes, 09:16).
+
+### Plainly wrong (corrected)
+
+1. **The psalms set at the position of the book** (section 2, opening; section 10, "Psalms (the book at position 4)"). The assignment directs that each psalm be placed by heading or content, "never at the position of the book of Psalms". The record sets all eight first, before Deuteronomy. Yet its own section 10 gives Ps 102 after a destruction of Zion, and Ps 126 and 147 at or after a return. Ps 126:1, «בְּשׁוּב יְהוָה אֶת־שִׁיבַת צִיּוֹן הָיִינוּ כְּחֹלְמִים», cannot stand before Deuteronomy. Corrected and marked in both places. Ps 14, 53 and 69 stand in David's lifetime, after Deuteronomy. Ps 102, 126 and 147 stand after a destruction or return that the text does not name, and Ps 85 has no placement, so their places among the prophets are unsettled. The rows of the table are left in their order, with the correction above them. No count, direction or queued line depends on this (section 9 draws no direction between a psalm and another book).
+2. **Three counted entries that do not meet test A** (section 1: "A passage is counted when its wording meets all three tests"). The table marks Q30 Joel 4:7, Q39 Jer 30:12 and Q43 Jer 31:17 "B, C". Joel 4:7 «הִנְנִי מְעִירָם מִן־הַמָּקוֹם» and Jer 31:16-17 «וְשָׁבוּ בָנִים לִגְבוּלָם» are a bringing back with no act of A2, the kind the record holds in Held 1. Jer 30:12 is the wound, healed in another passage (30:17). All three are held by merged records, so they stay in the count, and no line is needed. I marked them in section 3 as counted by the merged record alone (R2-d08 rule 6(a); the assignment's point "record any passage you count that does not meet them"). If the council decides HO-U0274-03 so that the bringing home is within the concept, Q30 and Q43 meet A.
+
+### Left open by the text (readings added)
+
+1. **The Targum on «שׁוּב שְׁבוּת»** (section 8; HO-U0274-11). The record says no Targum was read, and it marks "citation needed" only for verses whose Targum the library lacks (Jer 29:14; 30:3; Amos 9:14; Ps 126). That is right as far as it goes. But the library holds Targum Jonathan on Jer 32-33 and Ezek 16 and 39. There the noun is rendered «גָלוּת» throughout, even where the Hebrew object is the land: Jer 33:11, «אֲרֵי אָתֵיב יַת גָלוּת אַרְעָא». I added this as a tier-5 witness to the reading "captivity", beside the Greek and against the Hebrew uses where no captivity is named. It is for the word study.
+2. **Hos 6:11 in the Targum** (Held 2; HO-U0274-04). «אַף לְהוֹן יִמְטֵי חוֹבִין בַּאֲתָבוּתִי גַלְוַת עַמִי». The Targum reads the harvest as judgement for sins and keeps the clause with 6:11. I added this as an outside reading and tested it against the wording, which names no sin. The passage stays held.
+
+### Other findings (dispute register)
+
+None. I weighed one likeness and found it sound. Jer 33:12-13 is counted, though the record holds Jer 50:19 and 23:3, saying that "their pasture and increase are not the Description's settling". In 33:12-13 the waste place «מֵאֵין־אָדָם» and «בְּכָל־עָרָיו» is inhabited again by shepherds, which is the land resettled. In 50:19 and 23:3 the people are a flock brought back to its fold. The test is applied alike. Section 11 marks "citation needed" for BDB, which the library holds. Since the record makes no claim from it, nothing is wrong in its content.
+
+### Handed-on matters
+
+HO-U0274-01 to -11 are sound. Each gives the passages, each option with its support, and what would settle it. HO-01 joins the earlier handings-on without repeating their decision. HO-02 hands on the Books, and every line outside them names it. HO-03 carries the entry's open disagreements on the gathering. HO-04 to -06 are open readings held without links. HO-07 to -09 are bounds, held. HO-10 gives evidence on the entry's open items without closing them. HO-11 is for the word study.
+
+**Count for U0274:** corrections 2; readings added 2; register entries 0.

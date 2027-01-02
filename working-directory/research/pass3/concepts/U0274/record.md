@@ -45,6 +45,8 @@ Not counted (section 7):
 
 The entries are in the order of writing (section 10), with the psalms first at the book's place. (H) marks a passage held by a merged record. Every other passage has a concept link queued (section 14). The words are WLC (OSHB).
 
+- Corrected in review 3 by d01, 2027-01-02: the psalms do not stand first, at the book's place (position 4). The assignment directs that each psalm be placed by its heading or content, with the basis stated, never at the position of the book of Psalms, and section 10 itself gives grounds that set several of them far later. Ps 126 tells the return of Zion as past («בְּשׁוּב יְהוָה אֶת־שִׁיבַת צִיּוֹן הָיִינוּ כְּחֹלְמִים», 126:1), so it cannot stand before Deuteronomy in the order of writing. The reference of facts places it "after the return of 538 BC, with no stated end" (`facts/order-of-writing.json`, Ps, notes). The placements are restated in section 10. The rows of the table are left in their earlier order. No count, link or queued line depends on the order of the psalms, since no direction is given between a psalm and another book (section 9).
+
 | Entry | Passage | Words | Basis | Tests | Matrix passage | Note |
 |---|---|---|---|---|---|---|
 | Q01 | Ps 14:7 | «בְּשׁוּב יְהוָה שְׁבוּת עַמּוֹ» | named | A1, B, C | Ps.14.7a | Wish that YHWH restore his people's fortunes; heading «לַמְנַצֵּחַ לְדָוִד». |
@@ -148,6 +150,11 @@ The entries are in the order of writing (section 10), with the psalms first at t
   - Jer 23:8 («וְיָשְׁבוּ עַל־אַדְמָתָם») and Ezek 36:28 («וִישַׁבְתֶּם בָּאָרֶץ») are counted for the dwelling.
 - **B.** The nations counted are those the Includes or the Jeremiah record take in: Moab, Ammon, Elam, Egypt (Jer 46:26; Ezek 29:14), and Sodom and Samaria (Ezek 16:53). The healing of Egypt (Isa 19:22) and the return of the uprooted neighbours (Jer 12:15) are held (HO-U0274-09). They are not in the Includes, and they are in other words.
 - **C** is met in every counted entry. The basis is stated in the notes of section 2 where the loss stands outside the verse.
+- Corrected in review 3 by d01, 2027-01-02: three counted entries do not meet A, and section 1's statement that "a passage is counted when its wording meets all three tests" is not true of them. The table marks them "B, C" only. All three are held by a merged record, so they stay in the count at their places, marked as counted by the merged record alone (R2-d08 rule 6(a)). No concept link is queued for them, and none is needed.
+  - Q30, Joel 4:7 (Joel.4.4a, H): «הִנְנִי מְעִירָם מִן־הַמָּקוֹם אֲשֶׁר־מְכַרְתֶּם אֹתָם שָׁמָּה». This is a bringing back with no act of A2, the kind of passage that section 6 holds in Held 1.
+  - Q39, Jer 30:12 (Jer.30.12a, H): «אָנוּשׁ לְשִׁבְרֵךְ נַחְלָה מַכָּתֵךְ». This is the wound, whose healing stands in another passage (30:17, Jer.30.16a, Q40).
+  - Q43, Jer 31:17 (Jer.31.15a, H): «וְיֵשׁ־תִּקְוָה לְאַחֲרִיתֵךְ נְאֻם־יְהוָה וְשָׁבוּ בָנִים לִגְבוּלָם», with 31:16 «וְשָׁבוּ מֵאֶרֶץ אוֹיֵב». This is a return with no act of A2, of Held 1's kind.
+  Whether a bringing home is itself within the concept is handed on (HO-U0274-03). If the council decides that it is, Q30 and Q43 meet A with the passages of Held 1.
 - **Contained concepts** (d01 rule 5; d11 S4):
   - Ezek 37:14 shows U0312 (made alive). Hos 11:11 shows U0275 (the return from Egypt). Isa 65:17-25 shows U0382 (65:19). Zech 8:12 names «שְׁאֵרִית», for U0302.
   - Each is counted here only for its own words of the act this concept adds: the settling on the land, the settling in houses, the building and planting, the possessing.
@@ -242,6 +249,11 @@ Tier 1 against tier 1. Each divergence is recorded, not harmonised.
   Jer 49:39 is present, as Rahlfs 25:19 «ἀποστρέψω τὴν αἰχμαλωσίαν Αιλαμ». Rahlfs 40:11 (MT 33:11) renders «ἀποστρέψω πᾶσαν τὴν ἀποικίαν τῆς γῆς ἐκείνης κατὰ τὸ πρότερον».
 - **Job 42:10.** Rahlfs has «ὁ δὲ κύριος ηὔξησεν τὸν Ιωβ». There is no restoring of fortunes or captivity.
 - **The sense of «שְׁבוּת».** The Greek «αἰχμαλωσία» / «ἀποικία» narrows the noun to "captivity". The Hebrew uses it where no captivity is named: Job 42:10; Jer 30:18 ("the tents of Jacob"); Jer 33:11 ("the land"); Ezek 16:53 (Sodom). Jer.P3.ws.05 judges the sense "fortunes". The entry's Original terms keep both. Its Excludes set aside "a return of captives only". The word study is named in HO-U0274-11. No count here rests on the sense, since every A1 passage is counted by the entry's own Name.
+- **The Targum on «שׁוּב שְׁבוּת».** Added in review 3 by d01, 2027-01-02. The library holds Targum Jonathan on Hosea 6, Jeremiah 32-33 and Ezekiel 16 and 39 (INDEX.md, `sources/www.sefaria.org/api/texts/Targum_Jonathan_on_<book>.<chapter>/index.json`; Aramaic, Mikraot Gedolot, public domain). This is tier 5, an early version, read from the Aramaic. It witnesses how the expression was read in Jewish reception, and it decides nothing.
+  - It renders the noun by «גָלוּת», "exile", throughout: Jer 33:7 «וַאֲתֵיב יַת גָלוּת יְהוּדָה וְיַת גָלוּת יִשְׂרָאֵל»; 33:26 «אֲרֵי אֲתֵיב יַת גָלוּתְהוֹן»; 32:44 «אֲרֵי אֲתֵיב יַת גַלְוַתְהוֹן»; Ezek 39:25 «כְּעַן אֲתֵיב יַת גָלוּת יַעֲקֹב».
+  - It does so even where the Hebrew object is «הָאָרֶץ»: Jer 33:11 «אֲרֵי אָתֵיב יַת גָלוּת אַרְעָא». At Ezek 16:53 it turns Sodom's and Samaria's fortunes into their people returned («וְאָתִיב יַת עַמְהֶן לְהֶן»), and Jerusalem's into «וְאָתֵיב גָלוּת עַמִיךְ בֵּינֵיהוֹן».
+  - So the Targum agrees with the Greek «αἰχμαλωσία» / «ἀποικία» in reading "captivity", against the sense "fortunes" that Jer.P3.ws.05 judges. The Hebrew's own uses where no captivity is named (Job 42:10; Jer 30:18; 33:11; Ezek 16:53) stand against that reading, as recorded above. This is for the word study (HO-U0274-11).
+- **Hos 6:11, the Targum.** Added in review 3 by d01, 2027-01-02. Targum Jonathan reads «אַף דְבֵית יְהוּדָה שְׁרִיאוּ לְאַסְנָאָה חוֹבֵיהוֹן אַף לְהוֹן יִמְטֵי חוֹבִין בַּאֲתָבוּתִי גַלְוַת עַמִי». It takes the harvest as judgement on Judah's sins («חוֹבִין»), reckoned "when I bring back the exile of my people", and joins the clause to 6:11, not to 7:1. This is an outside reading of one of the two open questions of Held 2, recorded with its source and tested against the wording. The Hebrew «שָׁת קָצִיר לָךְ» names no sin and no judgement, so the Targum supplies what the verse does not say. The passage stays held (HO-U0274-04).
 - **Zech 10:6**: section 6, Held 3.
 - **Dan 9:25.** Rahlfs (the Old Greek) reads «καὶ γνώσῃ καὶ διανοηθήσῃ καὶ εὐφρανθήσῃ καὶ εὑρήσεις προστάγματα ἀποκριθῆναι καὶ οἰκοδομήσεις Ιερουσαλημ πόλιν κυρίῳ». It keeps the building.
 
@@ -275,6 +287,7 @@ No new link is queued.
 ## 10. Timeline (order of writing)
 
 - **Psalms** (the book at position 4). None is placed earlier or later in a link here.
+  - Corrected in review 3 by d01, 2027-01-02: the psalms are placed as the bullets below give their grounds, not at position 4 (see the correction under section 2). Ps 14, 53 and 69 stand in David's lifetime by their headings, after Deuteronomy (position 7). Ps 102 stands after a destruction of Zion, and Ps 126 and 147 at or after a return to Zion. The text does not name which destruction or which return, so their place among the prophets is unsettled, and no direction is drawn from it. Ps 85 tells a restoring of Jacob as past and gives nothing more, so its place is unsettled. Reason: the assignment's point ("Place each psalm by its heading or its content, with the basis stated, never at the position of the book of Psalms"), and d01 rule 3.
   - Ps 14, 53 and 69: the headings «לְדָוִד» place them in David's lifetime. Their content, the restoring wished for (14:7; 53:7) or the cities of Judah built (69:36), is then a prayer of that time.
   - Ps 85: the heading «לַמְנַצֵּחַ לִבְנֵי־קֹרַח מִזְמוֹר» gives no time. The content tells a restoring of Jacob as past. Which restoring is unsettled.
   - Ps 102: the heading «תְּפִלָּה לְעָנִי» gives no time. The content, Zion's stones in the dust (102:15), places it after a destruction.
