@@ -390,7 +390,7 @@ Each link was looked up in the matrix, in the book's Pass 3 `links.jsonl` (holds
 
 ## 11. Matrix tested and changes queued
 
-The matrix was tested for every counted passage (section 7). Changes queued (phase "concept study U0063"): 23 lines in 9 books.
+The matrix was tested for every counted passage (section 7). Changes queued (phase "concept study U0063"): 23 lines in 8 books.
 - **22 concept links**, one for each counted passage not held by a merged record.
   - **5 stand**, because they lie within the Books or Includes: Num.14.11a, Num.14.24a, Num.14.26b, Num.14.36a, Heb.3.16a.
   - **17 are held in the line itself** until the council decides U0063.H5 (the scope beyond the Books): Deut.1.29a, Deut.1.34a, Deut.1.39a, Deut.2.13b, Josh.5.2b, Josh.14.6b, Ps.95.7c, Ps.78.32a, Ezek.20.11b, Ps.106.24a, Heb.3.7a, Heb.3.12a, Heb.4.1b, 1Cor.10.1a, 1Cor.10.6a, 1Cor.10.11a, John.6.47a. If the council decides the concept reaches a passage, its link is made; if not, it is not made. This follows review 2 (review-2-d04; decisions-review1-d07 R4; decisions-review1-d04 R5). Ps.95.7c, Heb.3.7a and Heb.3.12a also wait on U0105, and Ps.106.24a on U0062 and H6.

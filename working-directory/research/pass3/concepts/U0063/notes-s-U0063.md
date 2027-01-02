@@ -38,3 +38,31 @@ I prayed that the Father's name be hallowed in this study and His will be done i
 - **Stage 3 (links).** I wrote lk063.py. It checks the matrix; every Pass 3 record form, including holds lists under `ids` or `links` and records whose `from` is "ref (pid)"; added links into the passage; and the queue.
   - lk571.py had not shown the holds lists, so I checked them again with lk063.py. The U0572 finding on Deut.2.13b stands: it has no record in Deuteronomy's links.jsonl.
 - **Stage 4 (same-period writings).** Josephus, Antiquities 3.15.1-2 (Whiston; library gutenberg 2848), read in the library copy.
+- **Stage 5 (record and handed-on).**
+  - Wrote record.md (13 sections) and handed-on.jsonl (U0063.H1-H6, with ho063.py).
+  - I first placed Heb 3:12 in Heb.3.7a. The passage ids show Heb 3:12-15 is its own passage, Heb.3.12a, so I counted it separately (T4, T5) and renumbered passages 20-26. The count became 26.
+  - Before keeping them, I checked these quotations against the editions: Ps 90:1, 7; Rom 11:20-22 (the SBLGNT marks «⸂ὑψηλὰ φρόνει⸃» added); Jude 16; Lev 26:33; Deut 28:64; Num 1:47, 49; 26:62; 1 Chr 16:35-36.
+- **Stage 6 (queue).** Built q063.py and checked every span against the book's plain.md (chk063.py; no "PART:" marker, no bad span). Appended 23 lines in 8 books:
+  - 5 concept links within the Books or Includes, which stand;
+  - 17 concept links beyond the Books, each held in its own line on U0063.H5;
+  - 1 line recording Deut.1.34a>L0 as the same link as Deut.L.new.4.
+  - Verified: 0 deletions in any queue, every changed queue parses, 23 lines with the phase.
+
+## Result
+
+- **Passages: 26.**
+  - By book: Numbers 7, Deuteronomy 4, Joshua 2, Psalms 3, Ezekiel 1, Jude 1, Hebrews 4, 1 Corinthians 3, John 1.
+  - 4 are held by the merged records. 3 held passages fail the tests and are recorded apart: Num.20.1a, Num.20.22b, Num.33.37a (H4).
+  - 22 are not held. 5 lie within the Books or Includes and 17 beyond.
+- **Weak:** Num.14.11a, Num.14.36a, Josh.14.6b, Ps.78.32a, John.6.47a.
+- **Finding.** Num.P3.C.008 names Num 14:29 among its passages, but its passage_ids lack Num.14.26b. A concept link is queued.
+- **Matters handed on:** U0063.H1-H6. None is closed in the record.
+- **Facts:** none signed. Every book cited already carries a signature of analyst A13.
+- **Refusals:** none.
+- **Closely related waiting concept:** U0105, YHWH's rest and hearing his voice today.
+  - Its entry says it takes up U0063, and it holds Ps 95:7-11 and Heb 3:7-4:11. Four passages counted here (Ps.95.7c, Heb.3.7a, Heb.3.12a, Heb.4.1b) wait on it through H5.
+  - U0062 (murmuring, testing and rebellion) is also near (H3; Ps 106).
+
+## Prayer at the close
+
+I gave thanks to the Father for His word and for the work given to finish, asked Him to forgive what I have done amiss in it and to correct by others what I have misread, and asked that what is true in it serve His people, in the name of Jesus.
