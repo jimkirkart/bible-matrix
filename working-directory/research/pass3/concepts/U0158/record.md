@@ -423,7 +423,7 @@ Every link cited was looked up in the book's matrix, in its Pass 3 link records 
 
 ## 13. Changes queued and matters handed on
 
-**Queued** (append-only, phase "concept study U0158"). The script `queue_u0158.py`, kept in the scratch folder, checks every section id and span against the matrix and the text before appending.
+**Queued** (append-only, phase "concept study U0158"): 16 lines in 7 books' queues (Exodus 4, Psalms 1, Deuteronomy 2, Nehemiah 1, Luke 3, 1 Corinthians 2, Matthew 3). The script `queue_u0158.py`, kept in the scratch folder, checked every section id and span against the matrix and the text before appending.
 - **Concept links to U0158** for every section of a counted passage that no merged record holds. Deut.concept.20 holds Deut.2.1b, Deut.6.16a, Deut.8.2b, Deut.8.11b and Deut.13.2b.
 
 **Handed on** (handed-on.jsonl):

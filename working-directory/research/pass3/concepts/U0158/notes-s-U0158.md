@@ -60,3 +60,46 @@ I prayed that God's name be hallowed in this work. I asked for wisdom to read, a
   - James has 9 signatures, and its date rests on tradition only. I cite Jas 1:13 only as the text's limit, not in the order, so it is not signed.
   - The canon fact has 10 signatures.
   - No fact was signed.
+
+## Stage 4: writing the record
+
+- **The count.** The record counts 14 passages: 11 in the Old Testament and 3 in the New (Luke 4, 1 Cor 10, Matt 4). Seven of them are counted with a qualification: passages 3, 6, 8, 10, 12, 13 and 14.
+- **What is listed apart and not counted:**
+  - the passages held by the contained concepts U0080 and U0133;
+  - the open group of the leading and keeping in the wilderness, 17 passages, handed on;
+  - the examined passages that were not admitted, each with its reason.
+- **Checking the quotations.**
+  - Every Hebrew and New Testament quotation was checked with qchk4.py against plain.md.
+  - The Greek Old Testament quotations, and those from Wisdom and Judith, were checked against the whole CCAT text with qlxx.py.
+  - Philo's words were checked in the First1KGreek file.
+- **Corrections made while checking:**
+  - Exod 15:25 LXX reads «αὐτὸν»;
+  - an English phrase had been set in guillemets;
+  - the manuscript reading ἐτροφοφόρησεν at Acts 13:18 is reported only, so it is no longer quoted as an edition's text;
+  - two cross-references gave the wrong passage numbers.
+- **A link I nearly proposed.** While drafting, I meant to propose a link Luke 4:12 → Deut 6:16. Before queueing it, I looked it up in the Luke Pass 3 link records and found it held there as Luke.4.9b>L1, completed; my first read of the matrix had stopped short of that line. The proposal was withdrawn, and the record cites the link as held.
+- **Deut 6:16 → Exod 17:7.** This link is Deut.L.new.21, added in Pass 3 with the matrix's L0 merged into it. lstat.py did not find it under the matrix id, so I found it by hand.
+
+## Stage 5: matters handed on
+
+handed-on.jsonl has five items:
+1. the leading and keeping in the wilderness (the open group; a concept possibly missing from the list);
+2. Jesus' testing in the wilderness (Matt 4; Luke 4) and the entry's Excludes;
+3. the subject of Exod 15:25b;
+4. the relation of U0158 to U0063 (the two namings of the forty years);
+5. the entry's Books and Includes.
+Two findings are recorded but not handed on, because the entry's decisions and Excludes already cover them:
+- F3, Massah and Meribah;
+- F4, πειράζω for testing and for tempting.
+
+## Stage 6: the queue
+
+- queue_u0158.py was run with --check and passed.
+- After a pull, 16 concept links were appended, for the sections of the counted passages that Deut.concept.20 does not hold. No link is proposed.
+- The first push was refused because the branch had moved: the remote reported "cannot lock ref". I pulled again. That pull conflicted in the Luke and Matthew queues, where another study had appended at the same time.
+- I resolved the conflict by keeping every line from both sides. The Luke queue went from 184 to 187 lines and the Matthew queue from 218 to 221, exactly our three lines each. Both files were parsed again as JSON, and then the rebase was continued and pushed.
+- The closely related concept still waiting is U0133, the nations left to test Israel. It is rank 1 in the second group and is contained in U0158. Its passages, Judg 2:22 and 3:1, 4, use the very wording of the wilderness test in Deut 8:2 («לְנַסּוֹת ... הֲשֹׁמְרִים ... אִם־לֹא», «לָדַעַת הֲיִשְׁמְעוּ»). They carry that test from the wilderness into the land.
+
+## Prayer at the close
+
+At the close I gave thanks for the work. I asked that what was recorded of YHWH's leading, testing and feeding of his people be true to his word, that nothing be added to it, and that the matters left open be weighed rightly by those who take them up, in the name of Jesus.
