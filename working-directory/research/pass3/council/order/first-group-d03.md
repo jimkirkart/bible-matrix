@@ -209,3 +209,112 @@ Reason: The concept is the human heart as the seat of turning to or from God, se
 Selected.
 Passages: Exod 4:22, taken up in Hos 11:1, «כֹּה אָמַר יְהוָה בְּנִי בְכֹרִי יִשְׂרָאֵל» ("thus says YHWH: Israel is my son, my firstborn"); Hos 11:1 «וּמִמִּצְרַיִם קָרָאתִי לִבְנִי» ("and out of Egypt I called my son"); Hos 11:3 «וְאָנֹכִי תִרְגַּלְתִּי לְאֶפְרַיִם ... וְלֹא יָדְעוּ כִּי רְפָאתִים» ("and I, I taught Ephraim to walk ... and they did not know that I had healed them"); Mal 1:6 «וְאִם־אָב אָנִי אַיֵּה כְבוֹדִי ... אָמַר יְהוָה צְבָאוֹת» ("and if I am a father, where is my honour? ... says YHWH of hosts"); with Deut 32:6 «הֲלוֹא־הוּא אָבִיךָ קָּנֶךָ» ("is he not your father who acquired you?"), in the Song that YHWH gives Moses to teach (31:19).
 Reason: In Hosea and Malachi YHWH himself declares that he is Israel's father and tells what he did as father, a declaration of who he is to his people and of why he acts toward them.
+
+### U0157. YHWH father to David's son
+
+Selected.
+Passages: 2 Sam 7:14-15 «אֲנִי אֶהְיֶה־לּוֹ לְאָב וְהוּא יִהְיֶה־לִּי לְבֵן ... וְחַסְדִּי לֹא־יָסוּר מִמֶּנּוּ כַּאֲשֶׁר הֲסִרֹתִי מֵעִם שָׁאוּל» ("I will be to him a father, and he will be to me a son ... and my kindness will not depart from him as I removed it from Saul"), YHWH's word to David by Nathan (7:4-5).
+Reason: The concept rests wholly on YHWH's own word declaring what he will be to David's son and that his kindness will not depart, a statement of who he is to him and of why he acts toward him.
+
+### U0158. The wilderness: testing, humbling and provision
+
+Undecided.
+Passages: Exod 16:4 «הִנְנִי מַמְטִיר לָכֶם לֶחֶם מִן־הַשָּׁמָיִם ... לְמַעַן אֲנַסֶּנּוּ הֲיֵלֵךְ בְּתוֹרָתִי אִם־לֹא» ("behold, I am raining bread from heaven for you ... so that I may test them, whether they will walk in my law or not"), YHWH to Moses; Deut 8:2-3 «לְמַעַן עַנֹּתְךָ לְנַסֹּתְךָ לָדַעַת אֶת־אֲשֶׁר בִּלְבָבְךָ ... לְמַעַן הוֹדִעֲךָ כִּי לֹא עַל־הַלֶּחֶם לְבַדּוֹ יִחְיֶה הָאָדָם כִּי עַל־כָּל־מוֹצָא פִי־יְהוָה יִחְיֶה הָאָדָם» ("in order to humble you, to test you, to know what was in your heart ... in order to make you know that man does not live by bread alone, but man lives by everything that goes out of the mouth of YHWH"), Moses' words.
+Reason: For selection, the concept is the stated purpose of YHWH's leading, given by YHWH himself at Exod 16:4 and at length by Moses in Deut 8; against it, the chief passages are Moses' words and not God's own, and the purpose stated is the testing of Israel's heart rather than a declaration of who God is.
+
+### U0159. Scattering among the nations and gathering home: exile, return and the new exodus
+
+Selected.
+Passages: Ezek 20:33-34, 38 «חַי־אָנִי נְאֻם אֲדֹנָי יְהוִה אִם־לֹא בְּיָד חֲזָקָה וּבִזְרוֹעַ נְטוּיָה וּבְחֵמָה שְׁפוּכָה אֶמְלוֹךְ עֲלֵיכֶם ... וְקִבַּצְתִּי אֶתְכֶם מִן־הָאֲרָצוֹת ... וִידַעְתֶּם כִּי־אֲנִי יְהוָה» ("as I live, says the Lord YHWH, surely with a strong hand and an outstretched arm and with wrath poured out I will be king over you ... and I will gather you from the lands ... and you will know that I am YHWH"); Jer 16:14-15 «וְלֹא־יֵאָמֵר עוֹד חַי־יְהוָה אֲשֶׁר הֶעֱלָה אֶת־בְּנֵי יִשְׂרָאֵל מֵאֶרֶץ מִצְרָיִם כִּי אִם־חַי־יְהוָה אֲשֶׁר הֶעֱלָה אֶת־בְּנֵי יִשְׂרָאֵל מֵאֶרֶץ צָפוֹן» ("and it will no longer be said, 'as YHWH lives who brought up the sons of Israel from the land of Egypt', but 'as YHWH lives who brought up the sons of Israel from the land of the north'"); Zech 10:6, 8 «כִּי רִחַמְתִּים ... כִּי אֲנִי יְהוָה אֱלֹהֵיהֶם וְאֶעֱנֵם ... אֶשְׁרְקָה לָהֶם וַאֲקַבְּצֵם כִּי פְדִיתִים» ("for I have compassion on them ... for I am YHWH their God and I will answer them ... I will whistle for them and gather them, for I have redeemed them").
+Reason: The gathering is declared in YHWH's own words, which give as its ground his kingship, his compassion, his redemption and his being YHWH their God, and Jer 16:14-15 renews the oath by his name; against it stand Moses' address (Deut 4; 28-30) and Nehemiah's prayer, which carry much of the scattering, and this was a hard case.
+
+### U0922. The exodus as the pattern of YHWH's redemption: the new exodus and the way
+
+Selected.
+Passages: Mic 6:4 «כִּי הֶעֱלִתִיךָ מֵאֶרֶץ מִצְרַיִם וּמִבֵּית עֲבָדִים פְּדִיתִיךָ» ("for I brought you up from the land of Egypt, and from the house of slaves I redeemed you"), YHWH's own case against his people; Isa 43:16, 19, 21 «כֹּה אָמַר יְהוָה הַנּוֹתֵן בַּיָּם דָּרֶךְ ... הִנְנִי עֹשֶׂה חֲדָשָׁה ... עַם־זוּ יָצַרְתִּי לִי תְּהִלָּתִי יְסַפֵּרוּ» ("thus says YHWH, who makes a way in the sea ... behold, I am doing a new thing ... this people I formed for myself; they will tell my praise").
+Reason: YHWH names himself by the exodus (the one who brought up, who makes a way in the sea) and states the purpose of the new going out, his praise; the prophet's and the people's words (Isa 48:20-21; 52:12; 63:11-14) answer these declarations.
+
+### U0160. YHWH hides his face from his people, and hides it no more
+
+Selected.
+Passages: Deut 31:17-18 «וְהִסְתַּרְתִּי פָנַי מֵהֶם ... וְאָנֹכִי הַסְתֵּר אַסְתִּיר פָּנַי בַּיּוֹם הַהוּא עַל כָּל־הָרָעָה אֲשֶׁר עָשָׂה כִּי פָנָה אֶל־אֱלֹהִים אֲחֵרִים» ("and I will hide my face from them ... and I will surely hide my face on that day for all the evil that it has done, for it turned to other gods"), YHWH to Moses; Ezek 39:25 «וְרִחַמְתִּי כָּל־בֵּית יִשְׂרָאֵל וְקִנֵּאתִי לְשֵׁם קָדְשִׁי» ("and I will have compassion on all the house of Israel and be jealous for my holy name"); Ezek 39:28-29 «וְיָדְעוּ כִּי אֲנִי יְהוָה אֱלֹהֵיהֶם ... וְלֹא־אַסְתִּיר עוֹד פָּנַי מֵהֶם אֲשֶׁר שָׁפַכְתִּי אֶת־רוּחִי עַל־בֵּית יִשְׂרָאֵל» ("and they will know that I am YHWH their God ... and I will not hide my face from them any more, for I have poured out my spirit on the house of Israel").
+Reason: The concept rests on YHWH's own words saying why he hides his face and why he will hide it no more, the latter grounded in his compassion, his holy name and his being known as YHWH their God; Mic 3:4 is the prophet's application.
+
+### U0161. Turning back to God and repentance, with the fruit it bears
+
+Undecided.
+Passages: Ezek 33:11 «חַי־אָנִי נְאֻם אֲדֹנָי יְהוִה אִם־אֶחְפֹּץ בְּמוֹת הָרָשָׁע כִּי אִם־בְּשׁוּב רָשָׁע מִדַּרְכּוֹ וְחָיָה שׁוּבוּ שׁוּבוּ» ("as I live, says the Lord YHWH, I have no pleasure in the death of the wicked, but that the wicked turn from his way and live; turn, turn"); Zech 1:3 «שׁוּבוּ אֵלַי נְאֻם יְהוָה צְבָאוֹת וְאָשׁוּב אֲלֵיכֶם» ("return to me, says YHWH of hosts, and I will return to you"); Mal 3:7 «שׁוּבוּ אֵלַי וְאָשׁוּבָה אֲלֵיכֶם אָמַר יְהוָה צְבָאוֹת» ("return to me and I will return to you, says YHWH of hosts").
+Reason: For selection, YHWH's own call and oath (Ezek 18:23, 32; 33:11; Zech 1:3; Mal 3:7) declare why he calls, his pleasure in the life of the one who turns, and how he answers; against it, the concept is the human turning, and the greater part of its passages are the prophets', the narrators' and the New Testament's accounts and calls.
+
+### U0162. YHWH a jealous God, a consuming fire
+
+Selected.
+Passages: Exod 34:14 «כִּי יְהוָה קַנָּא שְׁמוֹ אֵל קַנָּא הוּא» ("for YHWH, whose name is Jealous, is a jealous God"); Exod 20:5 (Deut 5:9) «כִּי אָנֹכִי יְהוָה אֱלֹהֶיךָ אֵל קַנָּא» ("for I, YHWH your God, am a jealous God"); Ezek 5:13 «וְיָדְעוּ כִּי־אֲנִי יְהוָה דִּבַּרְתִּי בְּקִנְאָתִי» ("and they will know that I, YHWH, have spoken in my jealousy"); Ezek 39:25 «וְקִנֵּאתִי לְשֵׁם קָדְשִׁי» ("and I will be jealous for my holy name"); with Deut 4:24 «כִּי יְהוָה אֱלֹהֶיךָ אֵשׁ אֹכְלָה הוּא אֵל קַנָּא» ("for YHWH your God is a consuming fire, a jealous God"), Moses' word, and Nah 1:2.
+Reason: The concept is YHWH's jealousy as he himself declares it in the ten words and in the words that name him "Jealous", and as he states it as the ground of his judging and restoring in Ezekiel.
+
+### U0163. No image: YHWH heard, not seen
+
+Undecided.
+Passages: Deut 4:12 «וַיְדַבֵּר יְהוָה אֲלֵיכֶם מִתּוֹךְ הָאֵשׁ קוֹל דְּבָרִים אַתֶּם שֹׁמְעִים וּתְמוּנָה אֵינְכֶם רֹאִים זוּלָתִי קוֹל» ("and YHWH spoke to you from the midst of the fire; you were hearing the sound of words, but no form were you seeing, only a voice"); Deut 4:15 «כִּי לֹא רְאִיתֶם כָּל־תְּמוּנָה בְּיוֹם דִּבֶּר יְהוָה אֲלֵיכֶם בְּחֹרֵב» ("for you saw no form on the day YHWH spoke to you at Horeb"); Deut 5:8-9, the second word, spoken by YHWH to the assembly, «כִּי אָנֹכִי יְהוָה אֱלֹהֶיךָ אֵל קַנָּא» ("for I, YHWH your God, am a jealous God").
+Reason: For selection, the concept rests on YHWH's speaking directly to the people at Horeb and on his own second word with its self-declaration; against it, the concept is the prohibition of images and its ground as Moses draws it (Deut 4:12-25; 27:15), which declares what Israel must not make rather than who God is.
+
+### U0164. The nations and their gods; the allotment of the nations
+
+Not selected.
+Reason: The concept is the gods allotted to the nations, set out in Moses' words and the Song's narration (Deut 4:19; 29:25; 32:8-9, 17); YHWH's word at 32:21 states how he answers Israel's provocation, which belongs to his jealousy (U0162), and the concept does not rest on it.
+
+### U0165. Devotion to destruction (חֵרֶם)
+
+Not selected.
+Reason: The passages are the laws and narratives of the ban (Deut 7; 13; 20; Josh 6-7), which declare what Israel must devote, not who God is or why he acts.
+
+### U0166. Vengeance belongs to YHWH: his judging and repaying
+
+Selected.
+Passages: Deut 32:35 «לִי נָקָם וְשִׁלֵּם לְעֵת תָּמוּט רַגְלָם» ("vengeance is mine, and recompense, for the time their foot slips"), YHWH speaking in the Song; Deut 32:40-41 «כִּי־אֶשָּׂא אֶל־שָׁמַיִם יָדִי וְאָמַרְתִּי חַי אָנֹכִי לְעֹלָם אִם־שַׁנּוֹתִי בְּרַק חַרְבִּי ... אָשִׁיב נָקָם לְצָרָי וְלִמְשַׂנְאַי אֲשַׁלֵּם» ("for I lift up my hand to heaven and say, as I live for ever, when I whet my flashing sword ... I will return vengeance to my adversaries and repay those who hate me").
+Reason: The concept rests on YHWH's own declaration, under oath by his life, that vengeance and recompense are his; David's words in 1 Sam 24-26 and Nah 1:2 confess the same of him.
+
+### U0167. Justice without partiality
+
+Not selected.
+Reason: The concept is the duty of Israel's judges and of James' hearers not to show partiality; God's impartiality, its ground, is stated in Moses' words (Deut 10:17) and not in God's own declaration, and the concept does not rest on it.
+
+### U0168. Put the evil away from among you
+
+Not selected.
+Reason: The passages are the refrain of the laws of judgement in Deuteronomy, which declare what Israel must do with the guilty, not who God is.
+
+### U0170. The brother: the fellow Israelite, not to be oppressed or enslaved
+
+Not selected.
+Reason: The passages are laws and acts concerning the fellow Israelite (Deut 15; 22; 24; Neh 5), not God's statements of who he is or why he acts.
+
+### U0171. Raising up the name of the dead on his inheritance
+
+Not selected.
+Reason: The passages are the law of the levirate (Deut 25:5-10) and its working in Ruth, not God's speech.
+
+### U0172. The brotherhood of the tribes, and its breaking
+
+Not selected.
+Reason: The passages are the narratives of the tribes' relations in Judges, not God's speech.
+
+### U0173. YHWH's atonement for innocent blood and for his land
+
+Not selected.
+Reason: Deut 21:8 is the elders' prayer and 32:43 the Song's closing call to praise, which speak of YHWH's atoning in men's words and not in his own declaration.
+
+### U0174. Refuge for the one who kills without intent
+
+Not selected.
+Reason: The passages are the law and appointment of the towns of refuge (Josh 20; Deut 19), not God's statement of who he is or why he acts.
+
+### U0175. The assembly of YHWH
+
+Not selected.
+Reason: Deut 23:2-9 is the law of admission to the assembly; its ground in YHWH's love (23:6) is stated by Moses, and the law declares who may enter, not who God is.
+
+### U0176. Moses the servant of YHWH, and Joshua his successor
+
+Not selected.
+Reason: YHWH's words in the concept (Num 27:18-23; Josh 1:1-5; 3:7) name and commission Joshua and promise his presence with him, and the concept is the succession of leaders, not God's declaration of himself.
