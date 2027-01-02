@@ -164,3 +164,57 @@ None. The matters that the reading raises (the reach beyond Jeremiah and Ps 89, 
 **Count for U0412:** corrections 3; readings added 1; register entries 0.
 
 ---
+
+## U0634. Judgment written of beforehand
+
+**Rules in force.** The record, notes, handed-on matters and 56 queue lines were committed at 08:31 on 2027-01-02 (f707f607), before most review-2 decisions (08:20-09:04). The assignment lacked the later points. The study is judged by the rules of review 1. At 08:50 the same analyst, writing as s-U0634 at the start of U0635 (b88c1d3f), appended a "Dated correction" and 48 hold lines under the review-2 rules. These are judged here by those rules.
+
+**What was read.**
+- Entry 217.4.1.9, with its Includes and Excludes, its contained units U0063, U0635, U0443 and U0620, and the named entry at 224.1.1.7.
+- The record (477 lines) in full, with the dated correction.
+- The notes in full, and handed-on H1-H8.
+- All 104 queue lines of phase "concept study U0634" in 29 books: 51 concept links, 5 readings and observations, and 48 hold lines.
+- Every «» quotation in the record, notes and handed-on, checked by script:
+  - Hebrew and Greek NT against the compact text (NT with SBLGNT marks);
+  - the Greek OT against CCAT Rahlfs (Deut 29:19; 31:21; Isa 30:8; Jer 25:13; Lam 2:17; Zech 1:6; Ps 149:9; Dan 9:11, 13 in both Greek texts).
+- In the original: 2 Pet 3:1-7; Jude 5, 11, 13.
+- The reference of facts for the 28 books used, counted by analyst as each stood before commits 11883f65 and 85f47bf6.
+
+**General judgement.** A wide and careful study. Its three tests are stated and applied to each of 51 passages. It states a qualification wherever a test is met only in part (1 John 2:18; Jude 11; 2 Cor 13:2; Matt 24; Mark 13).
+- It keeps Isa 65:6 out because counting it would rest on an open reading (D7). It counts Ps 149:9, whose referent is open but whose count does not rest on it.
+- It applies the Excludes to the prophecies of Judas and hands the question on.
+- Every Hebrew and New Testament quotation stands in the edition with its marks, and the Ketiv and Qere are given.
+- The dated correction applies the later rules soundly to Jude 11 and to the 47 links outside Jude. Its one doubtful step is where it lets 2 Pet 3:1-7 stand as a whole (register rv3-d04-007).
+
+### Plainly wrong (corrected)
+
+1. **Dan 9:11, 13 in the Greek (P09).** The record quotes "Rahlfs", but the wording quoted is the Theodotion text, and the proper name is printed in lower case. The Old Greek differs at 9:13 («κατὰ τὰ γεγραμμένα ἐν διαθήκῃ Μωσῆ»). **Changed:** a note under P09 naming both texts, under decisions-review1-d10 rule 9. No queue line carries it.
+2. **The count of signatures (notes).** Counted by analyst, as the study says it counted:
+   - 2 Chronicles, Luke and Acts held ten signatures by nine analysts, not ten analysts, and were left unsigned.
+   - Amos, Hosea and Zechariah already held ten by ten analysts when s-U0634 signed them (08:08 and 08:18).
+
+   **Changed:** a note in the notes. The reference of facts was not touched; the matter is in rv3-d04-008.
+
+### Left open by the text (readings added)
+
+None. The readings the text leaves open (D1-D13) are recorded, with support from the wording and the lexicons.
+
+### Other findings (register)
+
+- **rv3-d04-007.** 2Pet.3.3a and 2Pet.3.5a are left standing. The own words of 3:5-7 do not say "written or spoken beforehand", and Jude 13, which is like it, is not counted for that reason.
+- **rv3-d04-008.** The signatures given and not given in the reference of facts.
+
+**Handed-on matters.** H1-H8 are sound. Each states the matter and the study's position, and none closes a matter of the list:
+- H1 rightly carries the scope, with Jude 8-13 and U0637.
+- H4 adds outside readings to the Jude analyst's H-Jude-11 without repeating it.
+- H7 states both readings of the Excludes.
+
+**Under the later rules.**
+- The dated correction already holds Jude 11 (S4) and the 47 links outside Jude (decisions-review2-d07 rule 5).
+- Section 7 records the Jude-2 Peter direction as unsettled, with its basis (decisions-review2-d07 rule 6).
+- Ps 149 is not placed, there being no heading or datable content.
+- Nothing further would change, except the matter of rv3-d04-007 and the unverified measure of the three facts at nine analysts (d04 R7).
+
+**Count for U0634:** corrections 2; readings added 0; register entries 2.
+
+---

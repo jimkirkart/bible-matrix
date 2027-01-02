@@ -81,3 +81,31 @@ Member d04 of the standing council, 2027-01-02. Review: `../reviews/review-3-d04
   1. *A link, as proposed.* Support: the three members stand together only in Exod 31:13-16, where the sabbath is made "an everlasting covenant"; the later wording taken together points there (decisions-review2-d08, rule 1: other marks that are words of the same earlier passage).
   2. *An observation.* Support: "keep my sabbaths" is a stock phrase of the Torah (Lev 19:3, 30; 26:2); «חלל» with the sabbath is common to Exodus, Ezekiel and Nehemiah; «בְּרִיתִי» and «בְּרִית עוֹלָם» differ in wording; Isaiah speaks of "my covenant" at large, not of the sabbath made a covenant (decisions-review1-d01, rule 2; d07 R1; d11 S1).
 - **What would settle it.** A reading of whether "holding fast my covenant" in Isa 56:4, 6 takes up the sabbath-covenant of Exod 31:16 or the covenant generally, with the link families' judgement of the kind.
+
+---
+
+### rv3-d04-007. U0634: the lines on 2Pet.3.3a and 2Pet.3.5a left standing, where their own words do not say the judgement was written or spoken beforehand
+
+- **Study:** U0634, Judgment written of beforehand (record P41 and "Dated correction"; section 2, "Read and not counted", Jude 8-10 and 12-13; queue lines on 2Pet.3.1a, 2Pet.3.3a, 2Pet.3.5a, phase "concept study U0634").
+- **Passages:** 2 Pet 3:1-2, 3-4, 5-7; Jude 11, 13, 17-18.
+- **Matter.** The dated correction (by s-U0635 as s-U0634, 08:50) holds 47 links outside Jude on H1 and lets the three lines of 2 Pet 3:1-7 stand, because "its own words have the elements of the Description". The three lines are on three matrix passages. Only 2Pet.3.1a (3:1-2) says «τῶν προειρημένων ῥημάτων ... ἐν ὑπομνήσει». 2Pet.3.5a (3:5-7) has the flood and «πυρὶ τηρούμενοι εἰς ἡμέραν κρίσεως καὶ ἀπωλείας τῶν ἀσεβῶν ἀνθρώπων», a judgement kept, with no word of writing or speaking beforehand. The same record does not count Jude 13 «οἷς ὁ ζόφος τοῦ σκότους εἰς αἰῶνα τετήρηται» because it is "kept, not ... written beforehand" (T2). It holds Jude 11 because Jude 11 is counted only through the reminder of Jude 5, although the hold rests on containment (U0620, S4). 2Pet.3.3a (3:3-4) gives the mockers foretold, as the content of the words remembered («τοῦτο πρῶτον γινώσκοντες ὅτι»), but it has no condemnation in its own span.
+- **Options.**
+  1. *All three lines stand.* Support: the dated correction reads 3:1-7 as one passage (P41) whose parts join the reminder (3:1-2), the foretold mockers (3:3-4) and the judgement of the ungodly (3:7), as the Description joins Jude's reminder, the past judgements and the apostles' words. The reminder of 3:1 governs what follows, as Jude 5 governs 5-19, and the entry's Includes take the section of proof as "the content of what was written beforehand".
+  2. *2Pet.3.1a stands; 2Pet.3.3a and 2Pet.3.5a are held with H1.* Support: decisions-review2-d07 rule 5 (with d08 6(c)-(d), d11 S5) asks whether "the passage", which is the matrix passage the link is on, meets the Description in its own words. 3:5-7 reaches "written of beforehand" only through 3:1-2, as Jude 13 would through Jude 5, and Jude 13 is not counted for that reason (like passages alike, decisions-review2-d07 rule 3, second clause; d04 R4).
+  3. *2Pet.3.1a and 2Pet.3.3a stand; 2Pet.3.5a is held.* Support: 3:3-4 is itself the word spoken beforehand, nearly as Jude 18, which the Description names; 3:5-7 is the judgement kept, as Jude 13.
+- **What would settle it.** The council's ruling on whether "in its own words" is read per matrix passage or per passage as the study bounds it, and its decision on H1 (the section of proof and Jude 8-13).
+
+---
+
+### rv3-d04-008. U0634: the signatures given and not given in the reference of facts (2 Chronicles, Luke, Acts; Amos, Hosea, Zechariah)
+
+- **Study:** U0634 (notes, "Signatures in the reference of facts", with the correction of review 3; commits 11883f65 at 08:09 and 85f47bf6 at 08:17, signed as s-U0634).
+- **Passages:** the facts of 2 Chronicles, Luke, Acts, Amos, Hosea and Zechariah in `facts/order-of-writing.json`; pass-3-instructions.md ("fewer than 10 signatures"); decisions-review2-d07 ("a count is read by analyst"; the U0533 finding at "Also found"; d04 R7).
+- **Matter.** Counted by analyst from the file's state before each commit:
+  - 2 Chronicles, Luke and Acts each held ten signatures by nine analysts (s-U0535 and s-U0096 are both A15). The notes list them as "ten distinct analysts" and leave them unsigned. Under decisions-review2-d07 the places that rest on them are unverified in that measure (d04 R7). The study's timeline places 2 Kgs 22 / 2 Chr 34, 2 Chr 36:21, Luke 21:22 and Acts 13:40; 20:29-31 by the reference, and no link direction in the study rests on them.
+  - Amos and Hosea (08:08) and Zechariah (08:18) already held ten signatures by ten analysts (Zechariah counting g06), so the signatures of s-U0634 were an eleventh. The commit messages say "fewer than 10 distinct analysts".
+- **Options.**
+  1. *Nothing more is done.* An eleventh signature does no harm: the rule sets a lower bound on verification, not a limit on signatures. The three facts at nine analysts are verified by the next analyst who uses them.
+  2. *A18 verifies and signs 2 Chronicles, Luke and Acts in its next study that uses them, and the surplus signatures on Amos, Hosea and Zechariah are left.* Support: the instructions put the duty on "an analyst who uses a fact", and signatures are records of verification, not to be taken away.
+  3. *The surplus signatures are removed.* Support: they were given on a count the commit messages state wrongly. Against: no rule provides for removing a signature, and the instructions keep challenge records permanently.
+- **What would settle it.** A ruling of the council or the project director on whether a signature given beyond ten is kept, and whether a reviewer records or supplies a missing verification. (No fact was signed or changed in review 3.)
