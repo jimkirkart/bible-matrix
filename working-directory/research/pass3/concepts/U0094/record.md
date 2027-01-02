@@ -234,6 +234,7 @@ The order follows `working-directory/facts/order-of-writing.json`, with signatur
 - **(q) Zeph 2:11.** «כִּי רָזָה» (he makes lean) against Rahlfs «καὶ ἐξολεθρεύσει» (he will destroy).
 - **(r) Dan 11:36.** The Greek translation «καὶ ἐπὶ τὸν θεὸν τῶν θεῶν ἔξαλλα λαλήσει» has the clause; Theodotion «καὶ μεγαλυνθήσεται ἐπὶ πάντα θεὸν καὶ λαλήσει ὑπέρογκα» lacks "the God of gods". The count rests on the Hebrew.
 - **(s) Ps 58:2.** «אֵלֶם» against Rahlfs «εἰ ἀληθῶς ἄρα» (U0094.H8).
+- **(t) Deut 4:7 «אֱלֹהִים קְרֹבִים»: "gods so near" or "a God so near".** Added in review 3 by d06, 2027-01-02. The record renders "What great nation has gods so near to it as YHWH our God" (passage 19). The wording leaves the number open. (a) Plural, "gods near to it": the plural adjective «קְרֹבִים» agrees with «אֱלֹהִים» as a plural, and the nations' gods are set beside YHWH. (b) Singular in sense, "a god (or God) so near to it": «אֱלֹהִים» takes a plural adjective also where one God is meant (Deut 5:26 «אֱלֹהִים חַיִּים»; Josh 24:19 «אֱלֹהִים קְדֹשִׁים הוּא»), and Rahlfs reads the singular, «ᾧ ἐστιν αὐτῷ θεὸς ἐγγίζων αὐτοῖς ὡς κύριος ὁ θεὸς ἡμῶν». On either reading the deity of another nation is what YHWH is compared with, so the count under T1 and the queued concept link (Deut.4.5b) stand on both; the rendering of passage 19 is the reading (a).
 
 ## 9. Textual notes gathered
 
