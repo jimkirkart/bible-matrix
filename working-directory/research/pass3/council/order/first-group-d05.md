@@ -109,3 +109,107 @@ Reason: For selection, the Amos passage is YHWH's own first-person statement tha
 
 Not selected.
 Reason: The concept is the means by which YHWH's word comes to the people; where He speaks of it Himself (Amos 2:11; Hos 12:11; Zech 1:4-6) He states that He raised, spoke and sent, and the statement of His motive, «כִּי־חָמַל עַל־עַמּוֹ» (2 Chr 36:15), is the chronicler's (see the notes).
+
+### U0286. YHWH reveals his counsel to his servants the prophets («כִּי אִם־גָּלָה סוֹדוֹ אֶל־עֲבָדָיו הַנְּבִיאִים»)
+
+Not selected.
+Reason: Amos 3:7 is the prophet's statement, in his chain of questions (3:3-8), of how the Lord acts, and not the Lord's own word of Himself.
+
+### U0287. The word silenced and withdrawn («לֹא תִּנָּבְאוּ»; «רָעָב ... לִשְׁמֹעַ אֵת דִּבְרֵי יְהוָה»)
+
+Not selected.
+Reason: The concept is Israel's silencing of the prophets (Amos 2:12; 7:10-17) and the famine of the word sent in answer (8:11-12), a charge and a sentence that declare nothing of who YHWH is.
+
+### U0288. Deliverance from perishing belongs to YHWH («יְשׁוּעָתָה לַיהוָה»; «וְלֹא נֹאבֵד»)
+
+Not selected.
+Reason: The confession «יְשׁוּעָתָה לַיהוָה» (Jonah 2:10) and the hopes of 1:6 and 3:9 are spoken by Jonah, the captain and the king, not by God.
+
+### U0289. The three days and nights in the fish: the sign of Jonah («שְׁלֹשָׁה יָמִים וּשְׁלֹשָׁה לֵילוֹת»)
+
+Not selected.
+Reason: Jonah 2:1 is narrative, and the sign of Matt 12:39-40 is Jesus' word about Jonah, not a statement of who God is or why He acts.
+
+### U0290. Anger at YHWH's mercy to others («וַיֵּרַע אֶל־יוֹנָה רָעָה גְדוֹלָה וַיִּחַר לוֹ»; «הַהֵיטֵב חָרָה לָךְ»)
+
+Not selected.
+Reason: The concept is the prophet's anger (Jonah 4:1, 9); YHWH's questions and His answer (4:4, 10-11) are held in U0278, which is selected.
+
+### U0291. The prophet's wish to die («קַח־נָא אֶת־נַפְשִׁי מִמֶּנִּי כִּי טוֹב מוֹתִי מֵחַיָּי»)
+
+Not selected.
+Reason: Jonah 4:3, 8 and 1 Kgs 19:4 are the prophets' own words to God.
+
+### U0292. Sacrifice and vows paid by those YHWH delivered («וַיִּזְבְּחוּ־זֶבַח לַיהוָה וַיִּדְּרוּ נְדָרִים»; «שַׁלְּמִי נְדָרָיִךְ»)
+
+Not selected.
+Reason: The passages (Jonah 1:16; 2:10; Nah 2:1) tell of the worship that the delivered offer, in narrative, prayer and the prophet's call.
+
+### U0293. The hope that God may spare («אוּלַי יִתְעַשֵּׁת הָאֱלֹהִים לָנוּ»; «מִי־יוֹדֵעַ יָשׁוּב וְנִחַם הָאֱלֹהִים»)
+
+Not selected.
+Reason: The "perhaps" and "who knows" (Jonah 1:6; 3:9) are spoken by the Gentile captain and king, not by God.
+
+### U0294. A city's evil comes before YHWH, and its overthrow is announced («כִּי־עָלְתָה רָעָתָם לְפָנָי»; «וְנִינְוֵה נֶהְפָּכֶת»)
+
+Undecided.
+Passages: Jonah 1:2 «קוּם לֵךְ אֶל־נִינְוֵה הָעִיר הַגְּדוֹלָה וּקְרָא עָלֶיהָ כִּי־עָלְתָה רָעָתָם לְפָנָי» "arise, go to Nineveh, the great city, and cry against it, for their evil has come up before me"; against it, Jonah 3:4 «עוֹד אַרְבָּעִים יוֹם וְנִינְוֵה נֶהְפָּכֶת» "yet forty days and Nineveh is overthrown", the prophet's proclamation, and 3:10, the narrator.
+Reason: For selection, the concept's first passage is YHWH's own word giving why He sends the prophet and acts against the city («כִּי־עָלְתָה רָעָתָם לְפָנָי»); against it, the reason given is the city's evil, and the rest of the concept is the prophet's announcement and the narrator's account of its withdrawal.
+
+### U0295. You only have I known: election that brings reckoning («רַק אֶתְכֶם יָדַעְתִּי מִכֹּל מִשְׁפְּחוֹת הָאֲדָמָה»)
+
+Selected.
+Passages: Amos 3:1-2 «עַל כָּל־הַמִּשְׁפָּחָה אֲשֶׁר הֶעֱלֵיתִי מֵאֶרֶץ מִצְרַיִם ... רַק אֶתְכֶם יָדַעְתִּי מִכֹּל מִשְׁפְּחוֹת הָאֲדָמָה עַל־כֵּן אֶפְקֹד עֲלֵיכֶם אֵת כָּל־עֲוֺנֹתֵיכֶם» "against the whole family which I brought up from the land of Egypt ... you only have I known of all the families of the ground; therefore I will visit upon you all your iniquities"; Amos 9:7 «הֲלוֹא כִבְנֵי כֻשִׁיִּים אַתֶּם לִי בְּנֵי יִשְׂרָאֵל נְאֻם־יְהוָה הֲלוֹא אֶת־יִשְׂרָאֵל הֶעֱלֵיתִי מֵאֶרֶץ מִצְרַיִם» "are you not like the sons of the Cushites to me, sons of Israel? declares YHWH. Did I not bring up Israel from the land of Egypt?"
+Reason: YHWH speaks directly to Israel, declaring what He is to it ("you only have I known") and, with «עַל־כֵּן», why He will visit its iniquities.
+
+### U0296. Transgression upon transgression («עַל־שְׁלֹשָׁה פִּשְׁעֵי ... וְעַל־אַרְבָּעָה לֹא אֲשִׁיבֶנּוּ»)
+
+Not selected.
+Reason: The refrain (Amos 1:3; 2:4, 6) is YHWH's oracle, but what the concept holds is the full measure of the peoples' crimes, a charge against them rather than a statement of who He is (see the notes).
+
+### U0297. YHWH, judge of all the nations («כֹּה אָמַר יְהוָה עַל־שְׁלֹשָׁה פִּשְׁעֵי ... וְשִׁלַּחְתִּי אֵשׁ»; «רִיב לַיהוָה בַּגּוֹיִם»)
+
+Selected.
+Passages: Amos 9:7 «הֲלוֹא אֶת־יִשְׂרָאֵל הֶעֱלֵיתִי מֵאֶרֶץ מִצְרַיִם וּפְלִשְׁתִּיִּים מִכַּפְתּוֹר וַאֲרָם מִקִּיר» "did I not bring up Israel from the land of Egypt, and the Philistines from Caphtor, and Aram from Kir?"; Jer 25:29, 31 «כִּי חֶרֶב אֲנִי קֹרֵא עַל־כָּל־יֹשְׁבֵי הָאָרֶץ נְאֻם יְהוָה צְבָאוֹת ... כִּי רִיב לַיהוָה בַּגּוֹיִם נִשְׁפָּט הוּא לְכָל־בָּשָׂר» "for I am calling a sword upon all the inhabitants of the earth, declares YHWH of hosts ... for YHWH has a case with the nations; he enters into judgement with all flesh"; Jer 12:14-16 «כֹּה אָמַר יְהוָה עַל־כָּל־שְׁכֵנַי הָרָעִים ... אָשׁוּב וְרִחַמְתִּים ... וְנִבְנוּ בְּתוֹךְ עַמִּי» "thus says YHWH concerning all my evil neighbours ... I will again have compassion on them ... and they shall be built up in the midst of my people"; Amos 1:3-4 «כֹּה אָמַר יְהוָה ... וְשִׁלַּחְתִּי אֵשׁ» "thus says YHWH ... and I will send fire".
+Reason: The concept is YHWH as judge of every people, and it rests on His own words declaring that He moved the nations in their migrations, calls the sword on all the earth's inhabitants and enters into judgement with all flesh: a declaration of who He is over the nations.
+
+### U0298. YHWH sends among the nations and summons them to war against a nation («וְצִיר בַּגּוֹיִם שֻׁלָּח»)
+
+Not selected.
+Reason: Obad 1 reports the envoy sent among the nations and their summons to war, which tells the means of His judgement and not who He is or why He acts.
+
+### U0299. YHWH will no longer pass by: the end has come («בָּא הַקֵּץ אֶל־עַמִּי יִשְׂרָאֵל לֹא־אוֹסִיף עוֹד עֲבוֹר לוֹ»)
+
+Not selected.
+Reason: YHWH's words to Amos (Amos 7:8; 8:2) announce that His forbearance is at an end and the end has come, an announcement of what He will now do, without a statement of who He is or why.
+
+### U0300. YHWH passes through in judgement («כִּי־אֶעֱבֹר בְּקִרְבְּךָ אָמַר יְהוָה»)
+
+Not selected.
+Reason: Amos 5:17 is YHWH's announcement of His act, "for I will pass through your midst", with no declaration of who He is or why He acts.
+
+### U0301. Exile: removal from YHWH's presence and from the land («גָּלֹה יִגְלֶה מֵעַל אַדְמָתוֹ»; «הֵסִיר ... מֵעַל פָּנָיו»)
+
+Not selected.
+Reason: The passages announce or narrate the exile as the penalty of the covenant (Amos 7:11, 17; 1 Kgs 9:6-7; 2 Kgs 17:18-23), and the reasons they give are the people's sins.
+
+### U0302. The remnant («שְׁאֵרִית»; «פְּלֵיטָה»)
+
+Not selected.
+Reason: The concept is the people whom YHWH leaves (Amos 9:8; Mic 2:12; Zeph 3:12), and His words announce that He will leave and gather them; the ground stated in 2 Kgs 19:31, «קִנְאַת יְהוָה תַּעֲשֶׂה־זֹּאת», is incidental to it (see the notes).
+
+### U0303. An escaped remnant on Mount Zion («וּבְהַר צִיּוֹן תִּהְיֶה פְלֵיטָה»)
+
+Not selected.
+Reason: Obad 17 promises an escape on Mount Zion and declares nothing of who YHWH is or why He acts.
+
+### U0304. Mourning that YHWH brings («וְהָפַכְתִּי חַגֵּיכֶם לְאֵבֶל»)
+
+Not selected.
+Reason: The passages (Amos 5:1-2, 16-17; 8:3, 10) are the lament and YHWH's announcement that He will turn feasts to mourning, which tell the effect of His judgement, not who He is.
+
+### U0305. The covenant as marriage: YHWH the husband of his people, and her harlotry («אִישִׁי»; «וְאֵרַשְׂתִּיךְ לִי לְעוֹלָם»)
+
+Selected.
+Passages: Hos 2:18 «וְהָיָה בַיּוֹם־הַהוּא נְאֻם־יְהוָה תִּקְרְאִי אִישִׁי וְלֹא־תִקְרְאִי־לִי עוֹד בַּעְלִי» "and it shall be on that day, declares YHWH, you shall call me 'my husband', and no longer call me 'my Baal'"; Hos 2:21-22 «וְאֵרַשְׂתִּיךְ לִי לְעוֹלָם וְאֵרַשְׂתִּיךְ לִי בְּצֶדֶק וּבְמִשְׁפָּט וּבְחֶסֶד וּבְרַחֲמִים וְאֵרַשְׂתִּיךְ לִי בֶּאֱמוּנָה וְיָדַעַתְּ אֶת־יְהוָה» "and I will betroth you to me for ever, and I will betroth you to me in righteousness and in justice and in steadfast love and in compassion, and I will betroth you to me in faithfulness, and you shall know YHWH"; Ezek 16:8 «וָאֶשָּׁבַע לָךְ וָאָבוֹא בִבְרִית אֹתָךְ נְאֻם אֲדֹנָי יְהוִה וַתִּהְיִי לִי» "and I swore to you and entered into a covenant with you, declares the Lord YHWH, and you became mine".
+Reason: YHWH Himself declares what He is to His people, her husband, and names the righteousness, justice, steadfast love, compassion and faithfulness in which He binds her to Himself.
