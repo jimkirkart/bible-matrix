@@ -36,7 +36,7 @@ Standing council of the Pass 3 concept council. Member d07, 2027-01-02. Studies 
 
 ### rv3-d07-004. Lines queued under the rules of review 1 that the rules of review 2 would hold
 
-- **Studies:** U0389, U0340, U0055, U0040, U0355 (assigned before the rules of review 2 were decided). The lines concerned are named in each study's section of the review, under "Under the later rules". In U0340 they are Deut.26.16b and Ezek.16.8a (HO-U0340-03), Jer.33.6a (HO-U0340-04) and Isa.62.6a (the reading added in review 3). In U0040 they are Ps.138.1a and Ps.93.5a (the readings D13 and D14 added in review 3, rv3-d07-009).
+- **Studies:** U0389, U0340, U0055, U0040, U0355 (assigned before the rules of review 2 were decided). The lines concerned are named in each study's section of the review, under "Under the later rules". In U0340 they are Deut.26.16b and Ezek.16.8a (HO-U0340-03), Jer.33.6a (HO-U0340-04) and Isa.62.6a (the reading added in review 3). In U0040 they are Ps.138.1a and Ps.93.5a (the readings D13 and D14 added in review 3, rv3-d07-009). In U0355 they are the concept links the study makes subject to U0355.H2 on passages the entry's Description, "of YHWH's people", does not reach (Rom.1.21a, Eph.4.17a), and those on which H4 turns (Matt.13.16a, Luke.10.23a, Luke.24.13b, Luke.24.25a, Luke.24.28a), held naming those items.
 - **Matter:** Under the rules of review 1 these concept-link lines stand as queued: they are lines within the entry's reach that wait for the project director (decisions-review1-d01, rv1-d09-001). Under the rules of review 2, agreed by three or more members (decisions-review2-d07, rules 3 and 5; decisions-review2-d08, rule 6 (c)), a concept link whose count rests on a reading still open, or on a widening of the entry that is handed on, is held, naming the matter. My assignment directs that each study be judged by the rules in force when it was written and that the change the later rules would make be recorded apart, so I appended no hold line.
 - **Options:**
   1. *Leave the lines as queued.* The re-reading begins only when every other phase is done (phase 7). By then the council will have decided the handed-on matters, and each line will be applied or withdrawn with its decision.
@@ -100,4 +100,17 @@ Standing council of the Pass 3 concept council. Member d07, 2027-01-02. Studies 
   1. *The city's ruin by YHWH's act shows the concept* (D01-60; Lam 4:12 echoing the belief that no foe would enter Jerusalem). Then T2 should be restated to name the city as well as the house, and the lines stand.
   2. *The city's wall and foundations as such do not,* like its rebuilding. Then append lines withdrawing the links on Lam.2.8a and Lam.4.11a, and add them to section 12.
 - **What would settle it:** a decision on whether the entry's exclusion of "the city's rebuilding as such" extends to the city's ruin as such.
+
+### rv3-d07-011. U0355: Q-L2 (Zech 7:11 → Isa 6:10) queued as a link, where O1 keeps a closer agreement as an observation
+
+- **Study:** U0355 (A14). Section 7 and section 11, Q-L2, a line in `source/bible/zechariah/queue.jsonl` (Zech.7.8b → Isa.6.8a, allusion, possible); section 12, O1.
+- **Matter:**
+  - Q-L2 joins «וְאָזְנֵיהֶם הִכְבִּידוּ מִשְּׁמוֹעַ» (Zech 7:11) to «וְאָזְנָיו הַכְבֵּד ... וּבְאָזְנָיו יִשְׁמָע» (Isa 6:10). The two share three words: the organ, the Hiphil of כבד and שׁמע. The line gives as its ground the shared words and Zech 7:12 «בְּיַד הַנְּבִיאִים הָרִאשֹׁנִים», which names no prophet and no book.
+  - O1 declines a link between Isa 6:9-10 and Deut 29:3, which share heart, eyes and ears with knowing, seeing and hearing. It says "the words are common, and no text joins the two except Rom 11:8".
+  - No text joins Zech 7:11 to Isa 6:10 either. So the test of a link against an observation is applied differently to the two pairs (d04 R4).
+  - The direction of Q-L2 is sound (the books do not overlap), and its spans stand exact.
+- **Options:**
+  1. *Three shared words with a reference to the former prophets are a basis for a possible allusion.* Then Q-L2 stands, and O1 should be reconsidered on the same test, as should Jer 5:21 → Deut 29:3 (Jer.5.20a>P3-L1), which the Jeremiah analyst already linked.
+  2. *Shared common words without a text that joins them are an observation.* Then the line Q-L2 is withdrawn by an appended line, and the pair is recorded beside O1.
+- **What would settle it:** a reading of the two pairs by the same test, whichever it is.
 

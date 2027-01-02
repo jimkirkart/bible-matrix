@@ -236,3 +236,56 @@ I judged H1 to H13 sound.
 ### Count
 
 U0040: corrections 2; readings added 2 (D13, D14); register entries 3 (rv3-d07-008, -009, -010), and an addition to -004.
+
+## U0355. Hardening of the heart and its reversal; seeing without perceiving and hearing without understanding, as Isaiah foretold
+
+Analyst A14 (s-U0355), clone study-10. Assigned at 08:06 with only the points of review 1, committed at 08:24, before any decision of review 2 was pushed in full. It is judged by the rules of review 1. It already counts signatures once per analyst, which is review 2's rule 7.
+
+### What I read
+
+- The entry, concept list 65.2, with its seven open disagreements.
+- The record in full, the notes and the six lines of `handed-on.jsonl`.
+- The 35 queue lines: 32 concept links, Q-L1, Q-L2 and Q-C1.
+- The script found every one of the 32 concept-link spans exact. The 54 passages divide as the record says, 22 held and 32 queued.
+- All 54 passages read in the original, with the boundary passages of section 12 that bear on the tests: O1, O3, O6, O9, O12 and O17.
+- The Ketiv and Qere of Isa 29:11, 42:20 and 56:10 in the OSHB files, as the header gives them.
+- The Greek of Isa 6:10, 29:10, Deut 29:3 and Ps 118:70 in CCAT Rahlfs, and Wis 2:21-22 and Sir 20:29 on the branch. All stand as quoted.
+- Each link of section 7 in `pass3/links.jsonl`: held, completed, corrected or removed as the record says. Matt.13.16a>L0 is a parallel-account record, as the record calls it.
+- The signatures: every fact the study uses was verified by its analyst, under this study's identifier or an earlier one.
+
+### Plainly wrong (corrected)
+
+1. **Section 1, "The New Testament".** The record says that the Gospels, Acts and Paul "use Isaiah's words in four ways", and then lists passages, several outside those books, that do not use Isaiah's words. This contradicts the record's own section 4 ("in other words") and O17. I corrected it to name which passages take up Isaiah's wording (those linked in section 7).
+2. **Section 2, item 28.** 2 Cor 3:16 is called an allusion to Exod 34:34. The Pass 3 link 2Cor.3.12b>L1 is an adapted quotation.
+3. **Section 2, item 35.** The question whether Matthew takes up Isa 35:5 is given to the entry's open disagreement 1. That disagreement is the relation to U0576, and the header records it as decided.
+
+No queue line rests on any of the three.
+
+### Left open by the text (reading added)
+
+None. The readings the study needs (D1-D3) are recorded. The open question of Isa 35:5, the body or knowledge, is met by the study's own T2, which requires the same words of the people's blindness in the same book.
+
+### Other findings (dispute register)
+
+- **rv3-d07-011.** Q-L2 (Zech 7:11 → Isa 6:10) is queued as a link on three shared words. O1 keeps Isa 6:9-10 / Deut 29:3, with more shared words, as an observation, because "the words are common, and no text joins the two". No text joins the pair of Q-L2 either (d04 R4).
+
+### Under the later rules
+
+- **Rule 5 (the Books field does not bound the concept), with decisions-review2-d08 rule 6 (c).** A concept link outside the Books stands where the passage meets the entry's Description, Includes and Excludes. The Description is of "YHWH's people".
+  - Rom 1:21 (men in general) and Eph 4:18 (the nations) are beyond it. Their lines would be held, naming U0355.H2, which already hands the widening on.
+  - The lines on which H4 turns (the overlap with U0576) would be held likewise.
+  - These are added to rv3-d07-004.
+- **Rule 4 (the true ground is stated).** The record already does this for the five passages it counts without their meeting T1 (Isa 63:17; Mark 3:5; 10:5; Acts 19:9; 28:24). All five are held by merged records, and none carries a line.
+- **Rule 7.** Already applied.
+
+### The handed-on matters
+
+I judged H1 to H6 sound.
+- H2 hands on both the books and the widening beyond the Description. Its second option names the Description.
+- H3 rightly takes the five held passages that fail T1 to the council instead of unlinking them. They are in the matrix through the merged records, and a study does not remove them on its own test.
+- H6 is the entry's open disagreement 7, read with 2 Cor 4:4.
+- None repeats a matter the council has decided. Q-C1 carries out d12, question 23, and is sound: John 9:25 «τυφλὸς ὢν ἄρτι βλέπω» is the giving of sight.
+
+### Count
+
+U0355: corrections 3; readings added 0; register entries 1 (rv3-d07-011), and an addition to -004.
