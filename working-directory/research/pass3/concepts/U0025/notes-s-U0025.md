@@ -26,3 +26,39 @@ Analyst: s-U0025 (Claude Opus 5.5, session_01HfwHj4BumnbFN7CxF5Buta), clone stud
 - The Targums in the library (INDEX.md lines 233, 236, 263): Targum Jonathan of 2 Sam 7:12-16; the Targum of Psalms at 89:4-5, 21, 29, 37, 52 and 132:11, 17. At Ps 89:4 the Targum reads «גְזַרֵית קְיָם לְאַבְרָהָם בְּחִירִי קַיְמִית לְדָוִד עַבְדִי» (Abraham in the first half); at 2 Sam 7:14 «וְהוּא יְהֵי לִי דָמֵי כְּבַר» ("like a son"); at Ps 132:17 «אַצְמַח מְלַךְ יַקִיר לְבֵית דָוִד». Read as witnesses of reading, tier below the text.
 - The writings of the period, for usage only (CCAT, library copy): Sir 45:25; 47:11, 22; 1 Macc 2:57; PsSol 17:4, 21.
 - INDEX.md was checked before any source was called absent: CCAT lxxmorph (line 41), BDB (line 164), the SBLGNT apparatus files and the Targums are present. No entry for Swete was found under "swete", "archive.org" or "septuagint" in this clone's copy of the index at this reading; the review says Swete is in the library, so the record does not call it absent, and the Greek is cited from Rahlfs (CCAT) only.
+
+## Stage 2: the reading and the record
+
+- The tests T1-T4 of what counts and what is not counted were set before the assignment of verses (record, Method 2) and applied to every verse read, including every verse the entry and its merged records name.
+- The assignment is in scratch (/home/user/scratch/study-01/u025/assign.txt; rows.json with the Pass 2 passage of each verse). Result: 102 passages (153 verses) counted in 22 books; 9 passages left open (the entry or its merged records include them, the tests do not count them); 38 passages (40 verses) read and not counted.
+- Counted passages that do not meet the tests: none. Passages of the entry that do not meet them are listed in record section 2b and handed on (H05, H06, H09), not closed.
+- Matters on which the entry, a book record or the council left a question open, and on which my reading favours one answer, are recorded with every reading and handed on, not closed: the placement with U0096 (my reading: neither beneath the other; H01), the Branch (H11), the lamp boundary (H07), 2 Kgs 25:27-30 (H10), the condition (H04).
+- Every Hebrew and Greek span of the Bible was matched by script to plain.md; the Greek of Rahlfs, the Targums and the SBLGNT apparatus were checked by hand against the library files. Ketiv forms are given as printed and marked: 2 Sam 22:51 «מגדיל»; Ps 18:51 «מגדל»; Ps 89:29 «אשמור»; 1 Kgs 2:24 «ויושיביני»; 1 Kgs 8:26 «דבריך»; Jer 22:4 «ועבדו»; Jer 33:26 «אשוב»; Isa 9:6 «לםרבה» (final mem in the middle of the word). A check for mixed scripts found none.
+- In checking, 2 Chr 9:8 was first placed as not counted; it was then counted (T3) because Hiram's like word (1 Kgs 5:21) was counted, and 1 Kgs 10:9 and 2 Chr 2:11 were added for the same reason. Rahlfs 2 Sam 23:5 was found to end with «ὅτι οὐ μὴ βλαστήσῃ ὁ παράνομος», and the record says so.
+- Commit 18368e0d: record.md and handed-on.jsonl (U0025.H01-H13).
+
+## Stage 3: the queue
+
+- Before queuing, each counted passage was checked in the five merged records (the books' concepts.jsonl), and each link in the book's prep/matrix.md, pass3/links.jsonl and queue.jsonl. No queue held a U0025 line before this study.
+- 71 lines in 22 books: 66 concept links, 1 missing link (Acts.13.23a → 2 Sam 7:12), 4 readings (D01 twice, D02, D07). Matters already recorded by the books were not queued again (record section 11). Each file was checked to parse and to end with a newline; the diff was additions only.
+- Commit ef1cfc7c.
+
+## Stage 4: the reference of facts
+
+- Of the dated books used, only Haggai (6) and 2 Timothy (8) had fewer than 10 signatures. Haggai's basis was verified against the text (Hag 1:1; 2:10, 20, all "in the second year of Darius"; Ezra 5:1; 6:14) and signed (commit d19df93f). 2 Timothy was not signed: its signatures include s-U0217, a study by this same analyst, and a second signature by me would not be an independent one.
+
+## Concepts waiting on which this reading bears directly
+
+- **U0465** (the kingdom of YHWH in the hand of David's sons; waiting, item 75): Chronicles' counted verses (1 Chr 17:14; 28:5; 29:23; 2 Chr 9:8; 13:5, 8) and H03. This is the closest.
+- **U0412** (permanence pledged by the order of creation; item 65): Ps 89:37-38; Jer 33:20-26, with the absence of Jer 33:14-26 from the Greek.
+- **U0234** (the booth of David raised; item 38): Amos 9:11; Acts 15:16-17.
+- **U0201, U0131, U0427, U0457** (in the group files, not yet in the order of studies): H02; the rest of 2 Sam 7:11; "as David his father"; H09.
+- **U0423** (item 181) and **U0040** (item 7): Ps 89:39-52; Ps 132.
+
+## A lapse in the earlier study U0198, noted and not acted on
+
+- The first review asks that a concept link be queued for every counted passage that no merged record holds. In U0198 I did not queue links for the passages of group B (held in U0418, U0052, U0519, U0138). This is outside the present assignment and is reported, not corrected here.
+
+## Prayer at the close
+
+- 2027-01-02: prayed, giving thanks that the LORD has kept his word to David and has raised up from his seed the Saviour, Jesus, and that his kingdom has no end. I asked that whatever in this study is not of him be corrected by those who review it, and that it serve the hallowing of his name, in the name of Jesus.
