@@ -89,6 +89,7 @@ YHWH does not rebuke the anger. He reasons with it from the angry man's own pity
 - «καὶ πρὸς οὐδεμίαν αὐτῶν ἐπέμφθη Ἠλίας εἰ μὴ εἰς Σάρεπτα τῆς Σιδωνίας πρὸς γυναῖκα χήραν» (4:26).
 - «καὶ οὐδεὶς αὐτῶν ἐκαθαρίσθη, εἰ μὴ Ναιμὰν ὁ Σύρος» (4:27).
 - «καὶ ἐπλήσθησαν πάντες θυμοῦ ἐν τῇ συναγωγῇ ἀκούοντες ταῦτα» (4:28).
+- Decided in review 2 by d05, 2027-01-02 (rv2-d11-002, option b): P05 stays counted, and it is reached through Luke.4.28a alone. The concept link on Luke.4.25a is withdrawn. Luke 4:26-27 names the mercy to the widow of Sarepta and to Naaman, which is the object of the anger (test 2), set out in Jesus' words before the anger. Its own words name no anger, and the speech (4:23-27) does not name it either; the narrator names it in 4:28. So d07 R3 (a verse within a speech that names the concept) does not reach it. A passage is linked only where it shows the concept itself (d01 rule 4; d04 R1; rule 2 of decisions-review2-d05). The object set out before the act is counted with the account and not linked of itself. A correcting line is appended to luke/queue.jsonl. Jonah 4:10-11 (P04) is not touched: the entry itself includes YHWH's answer there. The earlier wording is kept.
 
 The wrath falls on the hearing of God's mercy to Gentiles in Israel's own Scripture (1 Kgs 17; 2 Kgs 5). They cast him out of the city to throw him down (4:29). The act shows the anger as Jonah's flight did. U0577 (Israel first, and light to all the nations) and U0571 (the prophets rejected) read the same verses.
 
@@ -143,6 +144,7 @@ The parable of the kingdom of heaven (20:1) ends with the householder's question
 - «διεκρίνοντο πρὸς αὐτὸν οἱ ἐκ περιτομῆς λέγοντες ὅτι Εἰσῆλθες πρὸς ἄνδρας ἀκροβυστίαν ἔχοντας καὶ συνέφαγες αὐτοῖς» (11:2-3).
 - «ἐγὼ τίς ἤμην δυνατὸς κωλῦσαι τὸν θεόν;» (11:17).
 - «ἀκούσαντες δὲ ταῦτα ἡσύχασαν καὶ ἐδόξασαν τὸν θεὸν λέγοντες· Ἄρα καὶ τοῖς ἔθνεσιν ὁ θεὸς τὴν μετάνοιαν εἰς ζωὴν ἔδωκεν» (11:18).
+- Decided in review 2 by d05, 2027-01-02 (rv2-d11-002, option b): P12 stays counted, and it is reached through Acts.11.1a alone. The concept link on Acts.11.18a is withdrawn. Acts 11:18 is the outcome that ends the objection: «ἡσύχασαν καὶ ἐδόξασαν τὸν θεὸν». It names the gift of repentance to the nations, with no contention or anger, and it does not take up the concept's words (d07 R3). Mercy to the nations alone is not this concept (d01 rule 4; d04 R1; rule 2 of decisions-review2-d05). A correcting line is appended to acts/queue.jsonl. Peter's question (11:17) and the outcome stay counted as test 3 within P12. The earlier wording is kept.
 
 The only counted passage where the objection yields and ends in praise. Test 1 is met by the contention shown. The text does not name anger, so the basis is "shown". The charge is the charge of Luke 15:2, «συνεσθίει αὐτοῖς» / «συνέφαγες αὐτοῖς». Recorded as an observation, not a link.
 
@@ -184,6 +186,7 @@ They heard him "up to this word". The word that turned them is the Lord's sendin
 - **Matt 18:23-35.** «οὐκ ἔδει καὶ σὲ ἐλεῆσαι τὸν σύνδουλόν σου, ὡς κἀγὼ σὲ ἠλέησα;» (18:33). The refusal to show mercy oneself, not anger at mercy shown; fails test 1.
 - **Acts 21:27-30; Gal 2:11-14.** The charge of bringing Greeks into the temple (a false charge, 21:29). Peter's withdrawal for fear of those of the circumcision. Neither is anger at mercy named or shown; fail test 1.
 - **Deut 32:21.** Taken up by Rom 10:19 (P10); not counted of itself (P10 and section 7).
+- **Acts 15:1-11** (Acts.15.1a; Acts.15.3a; Acts.15.6a; Acts.15.10a). Decided in review 2 by d05, 2027-01-02 (rv2-d11-003): not read in this record before. It is not closed: it stands as undetermined, neither counted nor set apart, with its two readings in D7, and is handed on (H5, joined to the border, H3). No concept link is queued while it is open.
 
 ## 4. Words and expressions that express the concept
 
@@ -283,6 +286,11 @@ The text gives both words in 10:19 (from Deut 32:21) and only παραζηλόω
 - (b) Test 3 is not met, as the study judged of P14: the text states no answer or judgement against the anger.
 Under (b) P05 and P15 are counted only in part, like P14. Left open with D5 (H3 covers the border).
 
+**D7. Acts 15:1-11 and the tests** (*Decided in review 2 by d05, 2027-01-02*, rv2-d11-003). The text admits two readings, and neither is closed here.
+- (a) It belongs with P12. Those from Judea set a condition on the nations' salvation itself: «Ἐὰν μὴ περιτμηθῆτε τῷ ἔθει τῷ Μωϋσέως, οὐ δύνασθε σωθῆναι» (15:1). Contention is shown, «γενομένης δὲ στάσεως καὶ ζητήσεως οὐκ ὀλίγης» (15:2), «πολλῆς δὲ ζητήσεως γενομένης» (15:7), as P12 counts «διεκρίνοντο» (11:2). Peter answers with what God did for the nations, «δοὺς τὸ πνεῦμα τὸ ἅγιον καθὼς καὶ ἡμῖν, καὶ οὐθὲν διέκρινεν μεταξὺ ἡμῶν τε καὶ αὐτῶν» (15:8-9), as in 11:17 «τὴν ἴσην δωρεάν», and with a question, «τί πειράζετε τὸν θεόν» (15:10). He ends with the grace by which both are saved, «καθ’ ὃν τρόπον κἀκεῖνοι» (15:11).
+- (b) It lies outside. In 11:2-3 the objection is against the nations' reception («Εἰσῆλθες πρὸς ἄνδρας ἀκροβυστίαν ἔχοντας»). In 15 the reception is not opposed: the nations' turning brings «χαρὰν μεγάλην πᾶσι τοῖς ἀδελφοῖς» (15:3), and those of 15:5 are believers («πεπιστευκότες») who ask what the received must keep («δεῖ περιτέμνειν αὐτοὺς παραγγέλλειν τε τηρεῖν τὸν νόμον Μωϋσέως»). The στάσις of 15:2 is that of Paul and Barnabas with those from Judea («τῷ Παύλῳ καὶ τῷ Βαρναβᾷ πρὸς αὐτούς»), not a resentment shown against God's mercy. On this reading test 2 is not met, and test 1 is met only as debate.
+- The two places are alike in their elements (contention, the nations, Peter's answer from God's gift), so rule 3 of decisions-review2-d05 would send Acts 15 with P12. But whether they are alike in the object of the contention is the very question the text leaves open. If (a), a concept link is queued on Acts.15.1a (15:1-2), and Acts is outside the entry's Books (rule 6). It then stands or falls with P12 on whether contention meets test 1. Handed on (H5).
+
 ## 10. Changes queued
 
 Concept links, one for each matrix passage of a counted passage that the merged record does not hold (Jonah.P3.concept.12 holds Jonah.4.1a and Jonah.4.5a):
@@ -309,6 +317,8 @@ Concept links, one for each matrix passage of a counted passage that the merged 
 
 Seventeen lines in six queues (jonah 2, luke 6, 1-thessalonians 1, romans 2, matthew 1, acts 5). No link is added, removed or retyped.
 
+*Decided in review 2 by d05, 2027-01-02 (rv2-d11-002):* the lines on Luke.4.25a and Acts.11.18a are withdrawn by correcting lines appended to luke/queue.jsonl and acts/queue.jsonl (phase "review 2 of the concept studies, decision by d05"). The accounts P05 and P12 stay counted, reached through Luke.4.28a and Acts.11.1a. No line is queued on Acts 15 while D7 is open (rv2-d11-003; H5). The earlier wording is kept.
+
 These links were looked up in the matrix, the links.jsonl and the queue.jsonl of their books:
 - Jonah.P3.L.obs.03 (Jonah 4:4 / Gen 4:6-7) stands as an observation;
 - Rom.10.18a>L1 and Rom.11.11a>L1 to Deut 32:21 are held by the Romans reading (Rom.P3.links.hold).
@@ -320,6 +330,7 @@ In `handed-on.jsonl`:
 - H2. The sense of «הַהֵיטֵב» (D2; Jonah.P3.H-04).
 - H3. The border of the concept: theodicy complaints, Ezek 18 and 33, Luke 7 and 9, Num 11, and the reading of test 3 in Acts 17 (D3, D5).
 - H4. παραζηλόω in Rom 10-11 and its place in the concept (D4).
+- H5. Acts 15:1-11: whether it meets the tests with P12 (D7). Added in review 2 by d05, 2027-01-02 (rv2-d11-003).
 
 ## 12. A waiting concept on which this reading bears
 
