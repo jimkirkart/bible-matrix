@@ -40,3 +40,30 @@ See the final section of these notes, written when the signatures were made.
 ## Work record
 
 - 2027-01-02 02:10-02:20 UTC. Read the assignment, brief, instructions, specification, entry, decisions and book records. Prayed. Located the occurrences.
+- 2027-01-02 02:20-02:28 UTC. Read every located verse in context; assigned each to A, B or excluded; wrote the record, sections 1-6; committed and pushed (8c25e2f).
+- 2027-01-02 02:28-02:31 UTC. Consulted BDB (בְּרִית) and Abbott-Smith (διαθήκη) in the library; corrected two internal references of the record; verified and signed the reference of facts (below).
+- 2027-01-02 02:31-02:39 UTC. Read the books of the period (Sirach, 1-2 Maccabees, Wisdom, Psalms of Solomon) in the project's Greek; investigated each divergent reading in the text and settled what the text settles (D1, D4, D6, D7, D9, D12, D13); re-tested the matrix links; wrote the record, sections 7-16; wrote handed-on.jsonl (11 lines); appended 21 queue lines in nine books.
+
+## Corrections (added; the lines above are left as written)
+
+- In "Method as carried out", the matrix findings are in the record, section 12 (not section 9).
+- The reading of D9 moved Prov 2:17 from group B (B8) to the excluded list (the marriage covenant with YHWH as witness, U0508). The counts are therefore A 88, B 185, C 24, all passages 297; excluded 53 (48 covenants between men, treaties and figurative uses; 5 false hits). The locating script's 302 verses are each assigned once (checked by script after the move).
+- The false hits are five, not four: Exod 1:15, 1:19, 2:7, Jer 2:22, Mal 3:2.
+
+## Reference of facts
+
+Pulled before signing; signed at 02:31 UTC and pushed at once (commit "s-U0013: signatures in the reference of facts").
+
+Signed, after verifying in the Hebrew and Greek text each Scripture statement the basis cites, because my links and timeline turn on their order: Gen, Exod, Lev (Exod 24:4; Deut 31:9; Lev 1:1; 27:34), Judg (17:6; 1:21; 18:30), 2Sam (1 Chr 29:29; 1 Sam 27:6), Ps (90:1; 137:1), Isa (1:1; 30:8; 37:38), Hos (1:1), Jer (1:1; 36:4; 51:64; 52:31), Ezek (1:2-3; 29:17), Lam (4:20), Zech (1:1; 7:1), Luke (Acts 1:1; Luke 24:51), Heb (2:3; 13:23; and Eusebius, Church History 6.14.2-4, read in the library's copy, for the tradition of Clement and the presbyter). The years in each entry are the record's reckonings and I checked them only for agreement with those statements.
+
+Not signed: the canon fact (it already had ten signatures when I pulled); Deut, 1Kgs, 2Kgs, 1Chr, Neh, Dan, Mal, Acts, Gal, Rom, Eph and the rest, which I used only through the canon fact or in ways no direction turns on (for example, every New Testament book's take-up of the Old Testament is fixed by the canon fact alone).
+
+## Matters that bear on waiting concepts
+
+U0027 (God's oath) is the waiting concept nearest to this study: the text keeps oath and covenant side by side in every form of the covenant with the fathers (Gen 22:16 with 26:3; Deut 7:8, 12; Ps 105:8-9; Luke 1:72-73; Heb 6:13-18) and in the covenant with Noah (Isa 54:9). The oath study should read the record's sections 7.3 and 9.
+
+## Prayer at the close
+
+At the close of the study I prayed in thanksgiving for the Lord's faithfulness to his covenant, asking forgiveness for any error in this record, that nothing false be brought into his word through it, that the council be given wisdom in the matters handed on, and that the work serve his name, in the name of Jesus.
+
+Closed 2027-01-02 02:39 UTC.
