@@ -152,8 +152,10 @@ B1-B3 rest on an open reading or on a widening of the entry, and B4-B6 on an ope
   - John 12:16 to 2:22 (John.12.14a>L2, structural);
   - John 14:29 to 13:19 (John.14.28a>L1, repetition).
   Each of these is in the matrix, and the Pass 3 link records hold them as completed. No change is needed.
+  - Corrected in review 3 by d01, 2027-01-02: not all five are "completed". In `john/pass3/links.jsonl`, John.14.25a>L0, John.20.8a>L0 and John.14.28a>L1 are completed records. John.14.25a>L1 and John.12.14a>L2 stand in the record of links that hold as they stand (John.P3.links.holds). Earlier wording kept above. Either way each link stands, and no change is needed. No queue line is affected.
 - Luke 24:6-8 to the sayings it recalls: Luke 9:22 (Luke.24.1b>L0), 18:33 (L1) and 9:44 (L2). These hold as they stand.
 - Acts 11:16 to Acts 1:5 (Acts.11.15a>L0, quotation).
+  - Corrected in review 3 by d01, 2027-01-02: "quotation" is the kind in the matrix. The Pass 3 record in `acts/pass3/links.jsonl` corrected Acts.11.15a>L0 and retyped it "explicit citation", on Peter's «ἐμνήσθην δὲ τοῦ ῥήματος ⸀τοῦ κυρίου». Earlier wording kept. No queue line is affected.
 - Across books, recorded as observations only:
   - **Luke 24:6-8 and John 2:22; 12:16.** The same verb is used of the same time, after the rising, but no wording in John points to Luke's text, and the ranges overlap. Observation; no direction.
   - **Acts 11:16 and Luke 24:6-8; 22:61.** Luke and Acts use the same form, the remembering of the Lord's word with ὡς. The wording points to no one earlier text, because it fits both Luke 24:6 and 22:61. Observation (decisions-review1-d01, rule 4).
@@ -179,6 +181,10 @@ B1-B3 rest on an open reading or on a widening of the entry, and B4-B6 on an ope
   - (b) It is the giving that U0576 holds, and U0870 is John's form of its own, with the Spirit as agent. The council's wording (d10, question 5) gives Luke 24:8, 45 as "nearest places".
   The record keeps both.
 - **D5. The agent.** The narrator names none in 2:22, 12:16 and 20:9. The promises name the Spirit (14:26; 16:13). Luke names the two men at the tomb (24:6) and the risen Jesus (24:45). The record leaves the agent of the narrator's notices as the text leaves it.
+- **D6. What the other disciple believed in John 20:8** (passage 5). Added in review 3 by d01, 2027-01-02. «καὶ εἶδεν καὶ ἐπίστευσεν· οὐδέπω γὰρ ᾔδεισαν τὴν γραφὴν ὅτι δεῖ αὐτὸν ἐκ νεκρῶν ἀναστῆναι». The verb has no object, and the clause with «γὰρ» gives a reason.
+  - (a) He believed that Jesus was risen, from what he saw of the cloths (20:6-7). The «γὰρ» clause says that this believing came from the sight and not yet from the Scripture. Support: «ἐπίστευσεν» used absolutely of faith elsewhere in John (for example 1:50; 4:53), and the care given to what was seen (20:5-7).
+  - (b) He believed what Mary had said, «Ἦραν τὸν κύριον ἐκ τοῦ μνημείου» (20:2). The «γὰρ» clause explains why they did not yet believe more, and 20:10 has them go home. Support: «γὰρ» giving the reason for a lack, and no word of the rising in 20:8-10 until 20:9 says they did not yet know it.
+  - On (a) the passage meets T2 in its own words. On (b) T2 is met only by the time the narrator's «οὐδέπω» looks to. The passage is counted on the Description's authority («John 20:9»), as section 1 says, and is held by the merged record, so the count does not turn on the reading. Citation needed: commentaries on John 20:8 (none is indexed in the library).
 
 ## 9. Textual notes gathered
 

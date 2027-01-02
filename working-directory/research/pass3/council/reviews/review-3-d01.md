@@ -214,3 +214,36 @@ Under the rules of review 2, the study would change in these ways:
 H1-H10 are sound. Each quotes its passages as the edition prints them, apart from the Ketiv of H10 (correction 5), and each states its options with support and what would settle them. None is closed in the record. H1 hands on the Books, with the near passages. It should be read with U0013's Includes, which list the same Isaiah covenant texts and Isa 56:4-6 (rv3-d01-005). H2 and H3 rest on the apparatus as the library prints it. H4 and H5 carry the entry's open disagreements 3b and Heb.P3.WS.025. H6 rightly leaves U0409's placement to the council. H7 gives the wording at both ends for the links not made. H10 gives the texts' own dates without closing the direction. The analyst's report, in these notes, of two lapses in its own U0412 is for the reviewer of U0412 and is not tested here.
 
 **Count for U0408:** corrections 5; readings added 1; register entries 3.
+
+---
+
+## U0870. Remembering and understanding after the glorification (ἐμνήσθησαν)
+
+**What I read.**
+- The entry (concept list 217.7.1), with the U0576 entry (217.7) and the words of d10 question 5 and d12 question 31.
+- `concepts/U0870/record.md` (10 passages, B1-B7, M1, O1-O9), `notes-s-U0870.md` and `handed-on.jsonl` (H1-H9), in full. The U0576 record where it treats Luke 24:8 and the John passages (section 2b).
+- The 11 queue lines of phase "concept study U0870" (john 6, luke 4, acts 1): 5 concept links and 6 held.
+- In Greek, with context: John 2:13-22; 7:39; 8:27-28; 10:6; 12:12-16; 13:6-7, 18-19, 28, 31; 14:7-9, 16, 20, 25-29; 15:20; 16:1-33; 17:9; 20:1-10; Luke 9:44-45; 18:34; 22:61; 24:1-12, 25-32, 44-45; Acts 1:5; 11:15-17; Mark 14:72; Matt 26:75; 27:63; 1 John 2:20, 27. In Hebrew: Ps 69:1, 10; Zech 9:9. The SBLGNT apparatus at every verse section 9 cites, where it stands as the record gives it.
+- The link records the record names, in the matrix and in `john`, `luke` and `acts/pass3/links.jsonl`.
+- 2 Esdras 14:22, 40, Sir 39:6-7 and Wis 9:17 in the apocrypha branch (the branch's Swete is corrected where the digitized text has misprints, and the record quotes it as corrected).
+
+The quotations stand in the edition, with the SBLGNT marks. Every queued span lies within its passage. Each held line names its hand-on. The study applies the rules of reviews 1 and 2, and it states them. It links the passages to the narrower concept U0870 and not a second time to U0576 (R2-d07 rule 1). It holds the passages that rest on an open reading (R2-d07 rule 3). It states the widening of the Books and hands it on for jim (R2-d07 rule 5). It keeps Mark 14:72, which the entry names but which fails T2, marked in the count and recommends the change (d08 rule 6(a)). Its outside claims are sourced from the branch or marked "citation needed" (1QpHab, the commentaries on John). No link between passages is queued, and the observations across the overlapping books draw no direction.
+
+### Plainly wrong (corrected)
+
+1. **Section 7: link states misreported.** The record said that the five links within John "the Pass 3 link records hold ... as completed". Three are completed records (John.14.25a>L0, John.20.8a>L0, John.14.28a>L1). John.14.25a>L1 and John.12.14a>L2 stand in John.P3.links.holds, the links that hold as they stand. The record also gave Acts.11.15a>L0 as "quotation", the matrix's kind, where the Pass 3 record corrected and retyped it "explicit citation". Corrected and marked. Each link stands either way, and no queue line is affected.
+
+### Left open by the text (readings added)
+
+1. **D6. What the other disciple believed at John 20:8** (passage 5). «καὶ εἶδεν καὶ ἐπίστευσεν» has no object, and «οὐδέπω γὰρ ᾔδεισαν τὴν γραφὴν» gives a reason. He may have believed that Jesus was risen, from what he saw of the cloths, or he may have believed Mary's report of 20:2, with 20:9 explaining why they did not yet believe more. The count does not turn on it, because the passage is counted on the Description's authority and is held by the merged record. I recorded both readings, with "citation needed" for commentaries.
+
+### Other findings (dispute register)
+
+- **rv3-d01-007.** John 16:16-23 is not weighed. It meets T1 in the disciples' words (16:18 «οὐκ οἴδαμεν τί λαλεῖ»). Whether it meets T2 turns on 16:23 «ἐμὲ οὐκ ἐρωτήσετε οὐδέν»: no more questions, because they will understand, or no requests, because they will ask the Father. The study's own search term «ἐν ἐκείνῃ τῇ ἡμέρᾳ» stands in the verse.
+- **rv3-d01-008 (for the list).** Luke 24:6-8 is counted and linked to U0870. But d10 question 5 names Luke 24:8 with 18:34 and 24:45 as the Luke side on which the placement rests, and calls Luke 24:8, 45 U0870's "nearest places". The U0576 study held Luke 24:8 back to U0870. If the decision's words put the verse in U0576's Luke form, it now carries no link to the concept it belongs to.
+
+### Handed-on matters
+
+H1-H9 are sound. Each gives the passages with their wording, the options with support, and what would settle them. H1 and H5 are rightly marked for jim. H8 records the U0870 side of U0576.H6 without closing it. B7 (John 16:25) therefore has no line for either concept. That is not the held line that R2-d07 rule 3 speaks of, but the passage is neither counted nor set apart, and it is handed on. Which concept a held line would name is the matter itself. H9 covers Luke 24:25-27, 32 and 44-45 but not 24:6-8, which is rv3-d01-008. The analyst's report, in these notes, of a missing mark in its U0576 record (Luke 24:27) is for the reviewer of U0576. I checked it against the edition, and the edition does print «⸀διερμήνευσεν ... ⸀ἑαυτοῦ».
+
+**Count for U0870:** corrections 1; readings added 1; register entries 2.
