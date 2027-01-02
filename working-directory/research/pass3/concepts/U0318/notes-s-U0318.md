@@ -76,3 +76,33 @@ Clone /home/user/analysts/study-01, branch pass3. Assignment: /home/user/tools/s
 - Q01 concurs with the Nahum analyst's line on Rev.6.15a and gives the evidence for and against; it does not replace that line.
 - Jonah had no queue.jsonl, and it was created.
 - Before appending, every existing queue.jsonl was checked to end with a newline. All lines were checked as valid JSON. The diff holds only appended lines.
+
+## Stage 5: the reference of facts
+
+- The record uses the order of writing for 44 books. Of those, 13 facts had fewer than 10 signatures and had not been signed by this analyst under an earlier identifier. Each was verified and then signed (commit 731d21a3, pulled before writing and pushed at once).
+- Scripture-based facts, verified from plain.md:
+  - Num (33:2; Deut 31:9; Mark 12:26; the years from 1 Kgs 6:1, as for Exod);
+  - Josh (24:26; 15:63 with 2 Sam 5:6-7);
+  - Jonah (1:1; 2 Kgs 14:23-25);
+  - Mic (1:1; Jer 26:18; Mic 3:12);
+  - Ezra (7:7-8, 27-28; 10:17).
+- Tradition-based facts, verified from the library copies:
+  - Job: Bava Batra 14b, "Moses wrote his own book ... and the book of Job";
+  - Obad: Seder Olam Rabbah 20 «חזון עבדיה ... אימתי היתה מלחמה זו, בימי אמציה»;
+  - Joel and Hab: Seder Olam Rabbah 20 «יואל ונחום וחבקוק נתנבאו בימי מנשה»;
+  - Nah: Josephus, Antiquities 9.11.3, Whiston, Gutenberg 2848, Nahum in the reign of Jotham;
+  - Mal: Targum Jonathan on Malachi 1:1 «דְיִתְקְרֵי שְׁמֵיהּ עֶזְרָא סַפְרָא»;
+  - Heb: Eusebius, Church History 6.14.2-4, Clement and "the blessed presbyter";
+  - John: Irenaeus, Against Heresies 3.1.1 (Ephesus) and 3.3.4 (until the times of Trajan).
+- For each fact, the years given are the record's own reckoning of the reigns named. Those reckonings agree with the facts already signed for the same reigns (Hos, Isa, Amos, 1-2 Kgs).
+- The 31 facts this analyst had already signed as s-U0166 or s-U0217 were not signed again as s-U0318. One reader's verification should not be counted more than once.
+- The Seder Olam text sets Nahum too in the days of Manasseh, where the Nahum fact follows Josephus (Jotham). The fact records the Seder Olam position among its other positions, so nothing was changed.
+
+## The related concept still waiting
+
+- U0052 (The name proclaimed: merciful and gracious, slow to anger ...; item 23 of the order of studies, first group, waiting). In the entry's own passage, Nah 1:3 "long of anger and great in power, and by no means clearing the guilty" stands between the wrath (1:2) and the question (1:6). The slowness of anger is the limit of this concept in almost every book (record section 1; Exod 34:6; Num 14:18; Joel 2:13; Jonah 4:2; Neh 9:17; Ps 86:15; 103:8; 145:8; Rom 9:22). U0319's open question also turns on U0052 (H1). This study has read the passages where the two stand together.
+- The units beneath U0318, U0419, U0269 and U0319, are of later groups and have not been assigned. This record has read their passages as part of the wrath of YHWH, and the matters it found on them are in H1.
+
+## Prayer at the close
+
+- 2027-01-02: prayed in thanks for the word read, that what is recorded of God's wrath be true to the text and neither softened nor added to, that the reviewer and the council be given wisdom in the matters handed on, and that all who read it flee from the wrath to come to Jesus, who delivers from it, in the name of Jesus.
