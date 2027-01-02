@@ -93,3 +93,45 @@ HO-U0535-01 to 04 are sound. HO-U0535-01 rightly reopens the removed link Jas.4.
 Corrections: 3. Readings added: 1. Register entries: 1.
 
 ---
+## U0417. The sentence on a royal house («הִנְנִי מֵבִיא רָעָה אֶל־בֵּית יָרָבְעָם», 1 Kgs 14:10)
+
+**What was read.** The record (sections 1-13), `notes-s-U0417.md`, `handed-on.jsonl` (U0417.H1-H3), the entry (concept-list.md 79.2.6) and the 23 lines of the phase "concept study U0417" in the queues of Amos, Hosea, 1 Kings, 2 Kings and 2 Chronicles. In the original, all 23 passages in context (Amos 7:7-17; Hos 1:2-5; 1 Kgs 14:1-20; 15:25-30; 16:1-13; 21:17-29; 22:34-38; 2 Kgs 9:1-37; 10:1-31; 14:26, 29; 15:8-12; 21:10-15; 2 Chr 22:1-10), and the passages read as observations (1 Sam 2:27-36; 3:11-14; 25:22, 34; Deut 32:36; 2 Chr 21:12-19; Jer 22:18-19, 30; 36:30-31). In Rahlfs: 3 Kgdms 12:24g-n (in place of MT 14:1-20, which Rahlfs lacks from 14:1 to 14:20); 16:3; 4 Kgdms 9:8. Every place of «מַשְׁתִּין», of «עָצוּר וְעָזוּב» and of «הִנְנִי / הִנֵּה ... מֵבִיא» with רָעָה in the 66 books was located and read.
+
+Of 131 quotations, every span stands in the text as quoted, except two slash-joined or root forms and the qere noted below. The ketiv and qere notes of section 9 agree with the text (1 Kgs 21:21, 29; 2 Kgs 9:25, 37). The Greek notes agree with the CCAT text (16:3 «ἐξεγείρω ὀπίσω Βαασα»; 4 Kgdms 9:8 «καὶ ἐκ χειρὸς ὅλου τοῦ οἴκου Αχααβ»). The statements on «מַשְׁתִּין בְּקִיר» (four places in the sentences, and otherwise only 1 Sam 25:22, 34) hold by location. The record keeps the order of writing: Amos and Hosea precede Kings, and no link is drawn from them to Kings. Its one proposed link (2 Kgs 10:30 → 9:7) is within the book, from the later verse to the earlier, with words at both ends. Its outside sources (Sirach 48:6, 8; Josephus in Whiston's English) are named as outside readings and usage, with "citation needed" for the Greek of Josephus and for the ancient Near Eastern practice. Its queued lines are sound.
+
+### Plainly wrong (corrected)
+
+1. **Section 3, «הִנְנִי מֵבִיא רָעָה אֶל/עַל».** The list of its places omitted Jer 11:11 «הִנְנִי מֵבִיא אֲלֵיהֶם רָעָה», which has the same words in the order of 1 Kgs 21:21. It also omitted the forms with "all the evil" (Jer 19:15; 35:17; 39:16), and it set 1 Kgs 21:29 among the places of the form, though 21:29 reads «אָבִיא הָרָעָה» without «הִנְנִי מֵבִיא». Corrected by a note, with the earlier list kept. The record's statement that only at 1 Kgs 14:10 and 21:21 is the object a royal house still holds. No queued line carries the list.
+2. **Section 3, the deferral.** The form «לֹא־אָבִיא» is the qere, though the record says that it quotes the ketiv as printed, and passage 13 gives the ketiv «לֹא־אבי». Marked. No queued line is affected: the line on 1Kgs.21.27a quotes the ketiv.
+
+### Left open by the text (readings added)
+
+1. **D5, 1 Kgs 14:14 «זֶה הַיּוֹם וּמֶה גַּם־עָתָּה».** The record renders these words literally and states no sense. They bear on the timeline. One reading makes "this day" the day on which the sentence begins, in the child's death (14:12, 17). The other takes «זֶה» as pointing to the king already at hand. The cutting off itself comes only in Nadab's second year (14:20; 15:25-29). Added, with the support for each. The Greek has no counterpart (3 Kgdms 12:24g-n lacks the clause).
+
+### Other findings (register)
+
+None. Two matters were weighed and not entered, because the study has handed them on. First, 2 Kgs 21:10-13 is counted, though the reading (a) of D3 that the count follows names only dynasties of Israel; H3 carries the question whether Jerusalem measured by Ahab's house belongs. Second, Amos 7:10-11 is counted, though Amaziah's report names the king and not the house; D4 and H3 carry it.
+
+### Handed-on matters
+
+U0417.H1-H3 are sound. H1 joins the entry's open disagreement to 1Kgs.P3.H-06 and 2Kgs H-04 and adds the reading (c) of 1 Kgs 16:7 «וְעַל אֲשֶׁר־הִכָּה אֹתוֹ» ("him", Nadab), which the suffix allows. H2 is a real tension of the text (Samaria in 22:38 against "the place where the dogs licked Naboth's blood" in 21:19), and it is handed to the council rather than harmonised. H3 rightly asks whether the concept holds as the list states it (Books: 1 Kings only), and it is marked as such.
+
+### Count for U0417
+
+Corrections: 2. Readings added: 1. Register entries: 0.
+
+---
+
+## Counts
+
+| Study | Corrections | Readings added | Register entries |
+|---|---|---|---|
+| U0801 | 3 | 1 | 1 (rv1-d09-001, for the list) |
+| U0052 | 1 | 0 | 1 (rv1-d09-002) |
+| U0535 | 3 | 1 | 1 (rv1-d09-003, for the list) |
+| U0417 | 2 | 1 | 0 |
+| **Total** | **9** | **3** | **3** |
+
+Queue lines appended (phase "review 1 of the concept studies"): 2, one in `luke/queue.jsonl` (Luke.12.4a) and one in `james/queue.jsonl` (Jas.4.11a). No existing queue line was changed or deleted.
+
+The most serious finding of this review is not one of the corrections, which are all small. It is the question of boundary in rv1-d09-001 and rv1-d09-003. In two studies the record takes in passages that its own stated tests would leave out: general passages of YHWH's provision in U0801, and the passages on the Son as judge in U0535. If the council takes the narrower option, the lines queued for those passages must be corrected before the word studies and link families use them.
