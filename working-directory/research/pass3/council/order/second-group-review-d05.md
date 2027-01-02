@@ -126,3 +126,117 @@ Member's judgement: strong.
 Review: confirmed.
 Rank: 2.
 Reason: The sanctified are made complete "by one offering" (Heb 10:14), which follows the offering of 10:10-12 that U0606 holds, and the Son made complete is appointed by the word of the oath (7:28, after 7:20-21, which U0027 holds); neither entry holds the verses of perfection themselves, and no relation places it beneath them.
+
+### U0683. The true tent and its copy and shadow (ἡ σκηνὴ ἡ ἀληθινή)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The copy is the tent made "according to the pattern" shown to Moses (Heb 8:5 quoting Exod 25:40), a verse U0039 holds with Exod 25:8-9 as YHWH's dwelling among his people, and Christ entered the true one through his own blood (Heb 9:12, held by U0606); the central passage is in the words of U0039.
+
+### U0684. Drawing near to God with confidence through the way Jesus opened (προσέρχομαι)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The way is opened "by the blood of Jesus ... through the veil, that is, his flesh" (Heb 10:19-20), drawn from the one offering of 10:10-12 that U0606 holds; U0606 does not hold 10:19-22 itself, and no relation joins them.
+
+### U0687. The city God has prepared: the heavenly and new Jerusalem
+
+Member's judgement: strong.
+Review: partial.
+Reason: The council decided (d05-decisions.md, section 6) that it overlaps U0039 only at Rev 21:3 and that its centre, the city God prepared and the bride, is not held by U0039; its placements are beneath U0686 and U0745, neither of the first group, and the patriarchs' search for the city (Heb 11:10-16; 12:22; 13:14) is read without a first-group concept.
+
+### U0691. Acceptable service of God: the sacrifices that please him
+
+Member's judgement: strong.
+Review: partial.
+Reason: The council removed the placement of U0606 beneath it and left the two only related (d10-decisions.md, question 38), and its overlap with U0583 is at 1 Pet 2:5 alone; the cleansed conscience of Heb 9:14 grounds the Hebrews strand, but Rom 12:1; 15:16 and Phil 2:17; 4:18 are read without a first-group concept, U0522 not holding Rom 12:1.
+
+### U0692. The angels as servants, below the Son (οἱ ἄγγελοι)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The entry sets the angels against the Son (U0565), and its central passage, Heb 1:4-14, is within the passage U0565 holds (Heb 1:2-13), God's own words to the Son, "You are my Son" (1:5) and "Sit at my right hand" (1:13, held also by U0590).
+
+### U0693. The better things that God gives in the Son (κρείττων)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: Every better thing is given in the Son, beginning with the Son better than the angels (Heb 1:4, within U0565's passage), and the better covenant rests on the oath (7:20-22, held by U0027); the entry has no relation to the first group and its other places (6:9; 10:34; 11:16, 35) are not first-group passages.
+
+### U0694. Holy and blameless before God: kept and presented without blame at the Lord's coming
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: It is placed directly beneath U0584 [recorded: g10.E16], and the council decided that the choosing before the foundation of the world (Eph 1:4, held by U0584) is the ground of the idea (d09-decisions.md, section 3); it overlaps U0550 at Jude 24-25.
+
+### U0698. Sons of light: once darkness, now light in the Lord
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: U0371 contains it [agreed], and U0371's entry holds its passages, Eph 5:8 and 1 Thess 5:5.
+
+### U0700. The measure of sins filled before judgement
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: It is placed directly beneath U0217 [recorded: g09.2.1], and its one passage takes up God's own word to Abram that the iniquity of the Amorites is not yet full (Gen 15:16), the measure God waits for before he judges.
+
+### U0701. Eternal destruction from the face of the Lord
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The destruction of 2 Thess 1:9 stands within the passage that U0217 holds, the righteous judgement of God, his repaying and his vengeance (1:5-9), so it is not read apart from God's judgement; its placement beneath U0217 is [disputed], so it does not meet rank 1.
+
+### U0705. Love (ἀγάπη)
+
+Member's judgement: strong.
+Review: partial.
+Reason: U0606 stands in its Contains field, so U0606 is a part of this concept, not a concept it rests on; the council decided that its centre is God's love and his people's answering love, with U0598 and U0593 as its narrower concepts (d10-decisions.md, question 46), neither of the first group, and the love of one another and of God (1 Cor 8; 13; Rom 12:9-13:10; Phlm) is read without a first-group concept.
+
+### U0711. The apostles' eyewitness testimony and the commandment of the Lord through them
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: Its central passage, the apostles who heard the Father's voice on the holy mountain (2 Pet 1:16-18), holds the words of U0712, «Ὁ υἱός μου ὁ ἀγαπητός μου οὗτός ἐστιν» (1:17), which name that concept; U0712 is contained in it [recorded].
+
+### U0713. The faithfulness of God (πιστὸς ὁ θεός)
+
+Member's judgement: partial.
+Review: partial.
+Reason: It is placed beneath U0584 [recorded: g09.8.1], but the entry keeps that placement open in (a) and the council decided that faithfulness is a character of God named in many settings without calling or promise (d10-decisions.md, question 49); 1 Cor 10:13, 2 Cor 1:18-20 and 2 Tim 2:13 are read without U0584.
+
+### U0714. Counted worthy of the kingdom of God and of the calling
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: It is placed directly beneath U0584 [recorded: g09.8.2], and its passages count God's people worthy "of the calling" (2 Thess 1:11), taking up 1 Thess 2:12, which U0584 holds.
+
+### U0715. God's comfort (παράκλησις) in affliction
+
+Member's judgement: partial.
+Review: partial.
+Reason: Its placement is beneath U0561 and the council decided that it takes up the comfort of Zion (U0368) at 2 Cor 7:6, neither of the first group; "the Father of mercies" (2 Cor 1:3) touches U0522 without U0522 holding it.
+
+### U0718. Walking worthily: of God, of the calling and of the Lord
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The description measures the whole walk by "God who calls" (1 Thess 2:12, held by U0584; Eph 4:1), and the walk in love as Christ gave himself (Eph 5:2, held by U0606) and as light (5:8, held by U0371) is part of it; no relation places it beneath a first-group concept.
+
+### U0721. Testing and approval (δοκιμάζω, δόκιμος)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: Its central passage, «θεῷ τῷ δοκιμάζοντι τὰς καρδίας ἡμῶν» (1 Thess 2:4), says in Greek what U0106 holds of God in Ps 7:10 and Prov 17:3, and the entry stands in a relation with U0106 that each member judged the other way; both placements are [disputed] and U0106 names 1 Thess 2:4 only in its notes, so it is rank 2.
