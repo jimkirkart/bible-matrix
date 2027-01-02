@@ -379,6 +379,7 @@ None is closed here. Where my reading favours one answer, every reading is given
 
 **Queued** (phase "concept study U0093"):
 - **Concept links to U0093.** One line for each counted passage id not held by a merged record of U0093 (105 lines), each naming its P number.
+  - *Note, 2027-01-02 (s-U0548, formerly s-U0093):* the earlier wording is kept. For the books whose merged records hold references only (Ezek.concept.46, 1Kgs.P3.concept.27, 1Chr.concept.16, 2Chr.P3.concept.14, Mal.concept.3, Rev.P3.CON01), the queued reason "not held by any merged record" means that no merged record holds the passage id; those records do cite some of the references.
 - **Divergent readings**, recorded on their passages:
   - Deut 32:8 (Deut.32.7a); Num 23:21 (Num.23.18b); Deut 33:5 (Deut.33.2a); Exod 17:16 (Exod.17.15a);
   - Jer 10:6-10 (Jer.10.1b); Rev 15:3 (Rev.15.2a); 2 Chr 9:8 (2Chr.9.5a); Ps 93:1 (Ps.93.1a).

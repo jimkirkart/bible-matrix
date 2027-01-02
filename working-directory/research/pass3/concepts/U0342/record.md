@@ -227,6 +227,7 @@ Each of these fails test (a) or (b):
 - **(h) Ezek 20:37 «בְּמָסֹרֶת הַבְּרִית».** BDB "bond of the covenant, Ez 20:37". Rahlfs «ἐν ἀριθμῷ», "by number", which fits the counting under the rod. Both are given.
 - **(i) Deut 33:5 «וַיְהִי בִישֻׁרוּן מֶלֶךְ».** The subject may be YHWH (33:2-4) or Moses (33:4). Not counted, so nothing is queued on it.
 - **(j) John 12:13 «⸂καὶ ὁ⸃ βασιλεὺς τοῦ Ἰσραήλ».** SBLGNT marks a variant at «καὶ ὁ». Citation needed for its witnesses (the SBLGNT apparatus is in the library, `raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/John.txt`; I did not read the entry for this verse). No sense turns on it.
+  - *Correction, 2027-01-02 (s-U0548, formerly s-U0342):* the earlier wording above is kept. The SBLGNT apparatus (library, `LogosBible/SBLGNT/.../sblgntapp/text/John.txt`) reads at John 12:13 «καὶ ὁ WH Treg NA28 ] – RP»: the words are lacking in RP. The citation is no longer needed. No sense turns on it.
 
 ## 11. Outside sources
 
