@@ -1,0 +1,50 @@
+# Review 3 of the concept studies: member d02
+
+Pass 3, phase 4, "Review of the concept studies (part of phase 4)". Standing council member d02, 2027-01-02. This is the third review. d02's share is seven studies, none of which d02 took part in writing: U0058, U0828, U0517, U0107, U0409, U0560 and U0056. They are set out below in that order.
+
+Tested against: the Pass 3 instructions (phase 4; "How Scripture is read"; "Review of the concept studies"; "Links"), `BRIEF-concept-study.md`, `specification-of-meaning.md`, `BRIEF-concept-council.md`, and the rules in force when each study was written. U0058, U0107 and U0828 were written under the rules of review 1 (`council/register/decisions-review1-d01.md`, `-d04.md`, `-d07.md`, `-d10.md`; decided about 05:45). U0409, U0056, U0517 and U0560 were written after the decisions of review 2 (`decisions-review2-d02.md`, `-d05.md`, `-d07.md`, `-d08.md`, `-d11.md`, with d07's consolidation at their head) and are judged by them. What the later rules would change in the earlier studies is set out separately, under "Under the later rules". Each study's entry is its section of `council/concept-list.md`. Texts read: `source/bible/<book>/pass3/prep/plain.md` (WLC/OSHB; SBLGNT), the matrix and `pass3/links.jsonl` of the books concerned, the SBLGNT apparatus in `sources/texts/translations-and-variants/variants/sblgntapp/`, the Greek Old Testament from the CCAT morphological text of Rahlfs, and the Targum files from Sefaria in the source library. Scripts (in `/home/user/scratch/council-g02/`, outside the repository) printed verses, located every quoted Hebrew and Greek word in the edition, pointed and unpointed, checked every queued span and passage id against plain.md and matrix.md, and dumped each study's queue lines. The scripts judged nothing; every finding below rests on reading.
+
+Register entries are in `council/register/review3-d02.md`. Notes: `council/notes/2027-01-02-d02-review-3.md`. Queue lines added in this review carry the phase "review 3 of the concept studies". Every note added to a record begins "Corrected in review 3 by d02" or "Added in review 3 by d02", with the date and the reason, and keeps the earlier wording.
+
+---
+
+## U0058. The hardening of the heart
+
+Analyst A14 (s-U0058), written 07:27-07:33. Judged by the rules of review 1.
+
+### What I read
+
+- The entry (concept list 24), the record in full (40 passages in 17 books, sections 1-13), the notes, `handed-on.jsonl` (H1-H6) and the 23 queue lines of phase "concept study U0058" in their books.
+- In the original, every counted passage: Exod 4:21; 7:3-4, 13-14, 22; 8:11, 15, 28; 9:7, 12, 34-35; 10:1, 20, 27; 11:10; 13:15; 14:4, 8, 17; Job 9:4; Ps 95:7-11; Deut 2:30; Josh 11:20; 1 Sam 6:6; Prov 28:14; Isa 63:17; Dan 5:20; Ezek 2:4; 3:7-9; 2 Chr 36:13; Zech 7:11-12; Heb 3:7-15; 4:7; Rom 2:5; 9:17-18; Matt 19:8; Mark 10:5; 16:14; Acts 19:9.
+- Of those set aside: the stiff neck (Exod 32:9; Deut 10:16; 2 Kgs 17:14; Jer 7:26; Neh 9:16-17), Isa 6:10 and its quotations, John 12:40, Rom 11:7, 25, 2 Cor 3:14, Eph 4:18; and, not named by the record, Isa 48:4 and Jer 5:3.
+- The Greek of Exod 8:11; 10:1; 13:15; 14:8; Deut 2:30; Ezek 2:4; 3:7; Zech 7:12; 4 Kgdms 2:10, and Daniel OG (which has no 5:20), in Rahlfs.
+- The outside writings the record uses: Josephus (the library's Whiston text), Jubilees 48:15-17, Sirach 3:26 and 16:10 and 1 Esd 1:46 (read from the apocrypha-pseudepigrapha branch with `git show`).
+
+Every quotation stands in the edition as quoted. The only words not found are the Qere of Dan 5:21 and the RP reading «ἐξ ὑμῶν τις» at Heb 3:13, both marked as such in the record. Every queued span stands in plain.md, and every passage id covers its verse. The links the record names (Deut.2.30a>L0, Josh.11.19a>L0, 1Sam.L.new.3, 1Sam.6.4a>L0, Ps.95.7c>L0, Heb.3.7a>L0, Heb.3.12a>L0, Heb.4.1b>L1, Rom.9.17a>L0 and L1) stand in the matrix or in `pass3/links.jsonl` as the record states them, and each joins the words it names at both ends. The facts: the record's note that Job has seven signatures and that A14 had signed it already as s-U0252 is true, so no signature was owed. The claim that קשׁח stands only at Isa 63:17 and Job 39:16 is true of the Hebrew text.
+
+### Plainly wrong (corrected)
+
+1. **The placement of Ps 95 and the direction of Ps 95:8 → Exod 17:7.** The record says "Ps 95 has no Hebrew heading ... The record does not date the psalm more closely than the collection", and section 7 states "Ps 95:8 takes up Exod 17:7" with no basis of direction. Psalms and Exodus overlap in the reference of facts. The rule in force is that a psalm is placed by its heading or its content, with the basis stated (d01 rule 3), and that events told as past are a basis of direction (d07 R2). Ps 95 tells the wilderness as past: «אֲשֶׁר נִסּוּנִי אֲבוֹתֵיכֶם» (95:9), «אַרְבָּעִים שָׁנָה אָקוּט בְּדוֹר» (95:10), the oath (95:11). The content places the psalm after the forty years and gives the direction the record states; the record gave neither. **Changed:** a dated note after the Order of writing and under the section 7 line, keeping the earlier wording, with the Greek heading and Heb 4:7 «ἐν Δαυὶδ λέγων μετὰ τοσοῦτον χρόνον» kept apart as what the Greek and the later text say. **Queued:** one line in `psalms/queue.jsonl` on Ps.95.7c recording the basis of the direction of Ps.95.7c>L0; the link itself is unchanged. The concept line on Ps.95.7c is not made wrong by this.
+
+### Left open by the text (readings added)
+
+1. **Exod 13:15, «כִּי־הִקְשָׁה פַרְעֹה לְשַׁלְּחֵנוּ».** The record counts it as the hardening "described". The words also bear the idiom "made it hard (was loath) to send us", with the Hiphil and an infinitive, as in 2 Kgs 2:10 «הִקְשִׁיתָ לִשְׁאוֹל» and Gen 35:17 «בְהַקְשֹׁתָהּ בְּלִדְתָּהּ». The Greek renders Exod 13:15 «ἐσκλήρυνεν ... ἐξαποστεῖλαι» and 4 Kgdms 2:10 «ἐσκλήρυνας τοῦ αἰτήσασθαι» alike, so it does not decide. Added to section 8 as D4, with "citation needed" for a lexicon or commentary. Nothing is corrected: the passage is counted on its wording under review-1 rules, and the reading does not make the count plainly wrong.
+
+### Other findings (dispute register)
+
+1. **rv3-d02-001.** Isa 48:4 «כִּי קָשֶׁה אָתָּה» and Jer 5:3 «חִזְּקוּ פְנֵיהֶם מִסֶּלַע» meet T1 in its "described" form as the record states it, but are neither counted nor recorded as read. Options: count them (with H2), or record them beside the excluded stiff neck.
+
+### The matters the study handed on
+
+H1-H6 are sound and are not repeated. H2 (the reach of the concept beyond Pharaoh) is the largest: the entry's Description is of Pharaoh, and the record counts 19 passages outside Exodus, each queued "subject to U0058.H2". H4 (the overlap with U0105 at Ps 95 and Hebrews) and H5 (the agent in Exodus) are rightly left open. The queued link Q-L1 (Ezek 3:7 → 2:4, repetition within the book, «חִזְקֵי־לֵב» / «וּקְשֵׁי־לֵב») joins words at both ends and runs from the later verse to the earlier.
+
+### The other queue lines
+
+The 22 concept lines and Q-L1 are sound under the rules of review 1: each names its span, its test and the matters it is subject to.
+
+### Under the later rules
+
+- Review-2 rule 5 (d07): lines that rest on widening the Description, or on an open bound, are held. The Description names Pharaoh. Of the 22 concept lines, those on Exod 13:15 and 1 Sam 6:6 and Rom 9:18 meet it in their own words; the other 19 (Job 9:4; Ps 95:8; Deut 2:30; Josh 11:20; Prov 28:14; Isa 63:17; Dan 5:20; Ezek 2:4; 3:7; 2 Chr 36:13; Zech 7:12; Heb 3:8, 13; 4:7; Rom 2:5; Matt 19:8; Mark 10:5; 16:14; Acts 19:9) rest on H2 and would be held until it is decided. The lines already say so.
+- Review-2 rule 3: with the reading D4 open, the line on Exod.13.14a would be held.
+
+**Count for U0058: corrections 1; readings added 1; register entries 1.**
