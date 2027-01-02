@@ -69,3 +69,21 @@ Before the work I prayed that God's name be hallowed in this study of the shephe
 - **Cyrus** («רֹעִי», Isa 44:28) is considered and not taken in. He is called YHWH's shepherd, but he is not set over YHWH's people as their king.
 - **The Good Shepherd.** John 10:11-16, Heb 13:20 and 1 Pet 2:25 and 5:4 name Jesus the shepherd but not the king. They are recorded as related (U0103), with the reason.
 - **The rod of iron.** Rev 2:27, 12:5 and 19:15 are taken in: they use ποιμαίνω of the king of Ps 2:9, who shepherds the nations.
+
+## Result
+
+- **Record:** `record.md`, with 20 entries in the order of writing. 18 are counted; Nah 3:18 and Zech 11:16-17 are recorded but not counted.
+- **Open matters**, answered from the text in record section 12:
+  - U0189 belongs beneath U0103 (confirmed).
+  - U0343 belongs beneath U0189 (agrees with the U0343 study).
+  - U0189 belongs beneath U0187 (confirmed).
+- **Handed on:** none. `handed-on.jsonl` is left empty on purpose.
+- **Queued:** 4 lines, phase "concept study U0189": 3 in 2-samuel and 1 in 1-kings.
+- **Facts of writing:**
+  - Signed Nahum. Before signing I checked Nah 1:1 and 3:8-10 against the text, and the Josephus testimony against Whiston's Antiquities in the library (9.11, "How Jotham ... And What Things Nahum Prophesied"; 9.11.3, read).
+  - Every other book used already held ten signatures.
+- **Library:** nothing was fetched.
+
+## Prayer at the close
+
+At the close I prayed, giving thanks to God for the Shepherd-King He has given His people, who had compassion on the sheep without a shepherd, asking forgiveness for whatever in this study fell short of His word, and asking Him to keep His flock, in the name of Jesus.
