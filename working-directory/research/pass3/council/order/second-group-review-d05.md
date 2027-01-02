@@ -240,3 +240,128 @@ Member's judgement: strong.
 Review: confirmed.
 Rank: 2.
 Reason: Its central passage, «θεῷ τῷ δοκιμάζοντι τὰς καρδίας ἡμῶν» (1 Thess 2:4), says in Greek what U0106 holds of God in Ps 7:10 and Prov 17:3, and the entry stands in a relation with U0106 that each member judged the other way; both placements are [disputed] and U0106 names 1 Thess 2:4 only in its notes, so it is rank 2.
+
+## The judgements of d12 (`second-group-d12.md`)
+
+### U0823. Doing righteousness and the will of the Father: he that doeth righteousness is righteous, even as he is righteous
+
+Member's judgement: partial.
+Review: partial.
+Reason: U0824 stands in its Contains field, so it is a part of this concept and not a concept it rests on, and its placement is beneath U0548, not of the first group; the doing of righteousness as the mark of belonging to God (1 John 2:29; 3:7, 10; Matt 5:20; 7:21) is read from its own passages.
+
+### U0825. He delivered us out of the authority of darkness and removed us into the kingdom of the Son of his love (ἐρρύσατο ἡμᾶς ἐκ τῆς ἐξουσίας τοῦ σκότους καὶ μετέστησεν εἰς τὴν βασιλείαν τοῦ υἱοῦ τῆς ἀγάπης αὐτοῦ)
+
+Member's judgement: strong.
+Review: partial.
+Reason: Every placement the council left open for it (d12 question 26) is beneath a concept outside the first group (U0548, U0698, U0541, U0794) or none, and its recorded overlap with light is with U0698, not U0371, whose entry does not hold Col 1:12-13; Acts 26:18 and 1 Pet 2:9 (the latter held by U0584) are named only for the concept study to test. The act of Col 1:12-14, deliverance and transfer by God, is read from the passage itself.
+
+### U0826. I will put my Spirit upon him (θήσω τὸ πνεῦμά μου ἐπ’ αὐτόν)
+
+Member's judgement: strong.
+Review: partial.
+Reason: It is placed beneath U0363, the Spirit of YHWH [agreed], and U0548, neither of the first group; the Father's voice stands with the Spirit at the baptism (Matt 3:16-17) and the Isaian words of 12:18 are a link U0712 names, but the Spirit in the conception, the wilderness, the casting out of demons, the blasphemy and the baptismal formula (Matt 1:18-20; 4:1; 12:28-32; 28:19) is read without a first-group concept.
+
+### U0827. On this rock I will build my assembly (ἐπὶ ταύτῃ τῇ πέτρᾳ οἰκοδομήσω μου τὴν ἐκκλησίαν); the keys of the kingdom
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: It is placed directly beneath the authority of Jesus (U0574) [recorded: g10 E107], and the keys and the binding and loosing are authority he gives (Matt 16:19; 18:18), answering the confession the Father revealed (16:16-17, in U0576).
+
+### U0832. They worshipped him (προσεκύνησαν αὐτῷ)
+
+Member's judgement: strong.
+Review: partial.
+Reason: The council decided that it and U0739 are two concepts, related, and that "neither passage takes up the other" (d12 question 29); U0125 does not hold Matt 4:10 (Deut 6:13), and the worship given to Jesus (Matt 2:11; 14:33; 28:9, 17) is read within Matthew, whose own open question (a) is whether 2:11 means the worship due to God.
+
+### U0833. The Word (ὁ λόγος), who was with God and was God, through whom all was made, and who became flesh
+
+Member's judgement: strong.
+Review: partial.
+Reason: U0815 and U0835 stand in its Contains field, so the entry is the broader and does not rest on them, and it has no placement; U0001 does not hold John 1:3 nor U0039 and U0845 John 1:14, and the entry leaves the Word's relation to God's creative speech to the concept study. The prologue (John 1:1-3, 14) is read from its own words, with creation and the tent behind it but not in any first-group entry.
+
+### U0836. Living water (ὕδωρ ζῶν)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: It is placed directly beneath U0580 [recorded: g11.005], whose name holds the water of life, and the water becomes "a spring of water leaping up into eternal life" (John 4:14).
+
+### U0840. God raised Jesus from the dead (ὁ θεὸς ἀνέστησεν; ἤγειρεν ἐκ νεκρῶν)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: Its passages prove the raising from God's own words, «τὰ ὅσια Δαυὶδ τὰ πιστά» (Acts 13:34, from Isa 55:3, which U0096 holds) and "You are my Son" (13:33), and run into the exaltation at the right hand (2:32-36, held by U0590) and the appointed judge (17:31, held by U0217); its placements are beneath U0377 and U0578, not of the first group, and the centre, "you killed, God raised", is not itself a first-group passage.
+
+### U0847. The compassion of Jesus (σπλαγχνίζομαι)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: It is placed directly beneath U0522 [agreed] and beneath U0103 [recorded: g11.028], and its first passage grounds the compassion in the shepherd's words, "as sheep not having a shepherd" (Mark 6:34).
+
+### U0850. Jesus' word fulfilled as he said (καθὼς εἶπεν)
+
+Member's judgement: strong.
+Review: partial.
+Reason: The entry names no relation to U0117, and its only decided relation is an overlap with U0870 (d12 question 31); the fulfilments it gathers, the colt, the room, the betrayer, Peter's denial, the going before to Galilee (Mark 11:2-6; 14:13-30, 72; 16:7), are read from Mark, and only 14:27 (Zech 13:7, U0103) and the John places named for testing reach a first-group concept.
+
+### U0854. I received mercy (ἠλεήθην): mercy to the first of sinners
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: It is placed directly beneath U0550 [recorded: g11.054], and its one passage is the sentence "Christ Jesus came into the world to save sinners" (1 Tim 1:15-16), which U0550 holds, with the mercy that U0522 holds at 1 Tim 1:13, 16.
+
+### U0855. The commandment of God (ἡ ἐντολὴ τοῦ θεοῦ) and the tradition of men (ἡ παράδοσις τῶν ἀνθρώπων)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The commandment of God that the tradition voids is the fifth word quoted (Mark 7:10), the commandments named to the rich man are the ten words (10:19), which U0135 holds in Deut 5:6-22, and the first commandment is the Shema (12:29), which U0125 holds in Mark; its central passages are the words of those concepts.
+
+### U0856. The cup (τὸ ποτήριον)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The cup of the supper is «τὸ αἷμά μου τῆς διαθήκης τὸ ἐκχυννόμενον ὑπὲρ πολλῶν» (Mark 14:24), a verse U0606 holds in its description and its original terms, and the cup of suffering is asked of "Abba, Father" (14:36), which U0565 holds in Mark.
+
+### U0857. Honour (τιμή)
+
+Member's judgement: partial.
+Review: partial.
+Reason: Its placement is beneath U0653, not of the first group; the honour of God in the doxologies (1 Tim 1:17; 6:16) touches U0196 and lies also in U0886, but the ordered honour of widows, elders and masters (5:3, 17; 6:1) is read without a first-group concept.
+
+### U0858. Clean and unclean (καθαρίζω, κοινόω, ἀκάθαρτος): "to the pure all things are pure" (πάντα καθαρὰ τοῖς καθαροῖς)
+
+Member's judgement: partial.
+Review: partial.
+Reason: It has no placement, and only Titus 2:14, a verse U0606 holds, reaches a first-group concept; defilement from the heart and the cleansing of the leper and of foods (Mark 1:40-45; 7:14-23; Titus 1:15) are read from their own passages.
+
+### U0861. Fear (φόβος) and amazement before the acts of God, and the fear of the Lord
+
+Member's judgement: partial.
+Review: partial.
+Reason: The council decided that its idea is the fear before God's acts that becomes the church's walk in the fear of the Lord (d12 question 33); Mark 4:41 and 9:6-7 stand at acts of U0005 and U0712, but U0005 holds the sea powers of Job, not Mark, and the fear at the tomb and in Acts (Mark 16:8; Acts 2:43; 5:5, 11; 9:31) is read without a first-group concept.
+
+### U0862. The elect: those whom God has chosen
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The elect are those «οὓς ἐξελέξατο» (Mark 13:20), defined by God's choosing, which is the content of U0584 ("his choosing and calling ... according to election"); its placement beneath U0584 is [disputed] and its recorded one is beneath U0128, not of the first group, so it does not meet rank 1.
+
+### U0864. The death of the Son on the cross
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The death is told as the death of the Son, ending in the centurion's confession (Mark 15:39), which U0565 holds in Mark; U0846 stands in its Contains field and gives no dependence, and its only placement is beneath U0560 (one member), so it is rank 2.
+
+### U0865. Christ our Passover, the Lamb of God: Jesus' death as the Passover lamb's, and the feast kept without the old leaven
+
+Member's judgement: strong.
+Review: partial.
+Reason: The council decided that it and U0606 stay separate concepts (d09 section 45), and U0055 holds the bringing out of Egypt (Exod 6:6; 20:2; Deut 5:6; 15:15) but not the Passover ordinance of Exod 12 that this unit reads; its placements are beneath U0864 and U0065, not of the first group, and Christ's death as the Passover (1 Cor 5:6-8; John 1:29; 19:14, 36) is read with Exod 12 alone.
