@@ -53,3 +53,24 @@ Each entry gives the study, the passages, the matter, each option with its suppo
   1. Bring the field into line with the counted passages of the study once the council has accepted them. Support: the field tells a reader where the concept stands.
   2. Keep the field as the books of the merged records, and say so in the list's head. Support: the study's counting is still under review (for example rv2-d01-003 and HO-U0093-01..08).
 - **What would settle it.** A ruling by the council, for the list as a whole, on what the Books field records. The same matter arises for U0548 (rv2-d01-006).
+
+---
+
+### rv2-d01-005. U0548: whether Rom 5:17 meets test (c), the reign of his people
+
+- **Study.** U0548, the kingdom of God. Record, section 2, test (c); section 9, Rom 5:14, 17, 21; 6:12 (not counted; the reason for 5:17 is corrected in this review, U0548 correction 1); P038; P121.
+- **Passages.** Rom 5:17 «οἱ τὴν περισσείαν τῆς χάριτος καὶ τῆς δωρεᾶς τῆς δικαιοσύνης λαμβάνοντες ἐν ζωῇ βασιλεύσουσιν διὰ τοῦ ἑνὸς Ἰησοῦ Χριστοῦ.»; 1 Cor 4:8 «χωρὶς ἡμῶν ἐβασιλεύσατε· καὶ ὄφελόν γε ἐβασιλεύσατε, ἵνα καὶ ἡμεῖς ὑμῖν συμβασιλεύσωμεν» (P038, counted under (c)); Rev 20:4 «καὶ ἔζησαν καὶ ἐβασίλευσαν μετὰ τοῦ χριστοῦ ⸀χίλια ἔτη» (P121, counted under (c)).
+- **Matter.** Test (c) counts a passage that "names the reign of his people with him or in his kingdom". The study counts 1 Cor 4:8, Rev 20:4, 6 and Rev 22:5 «καὶ βασιλεύσουσιν εἰς τοὺς αἰῶνας τῶν αἰώνων» (P122) under (c), though none of them names the kingdom. It sets Rom 5:17 apart because "the wording does not name the kingdom", a ground that those passages also lack. Rom 5:17 names a future reigning of those who receive grace, «διὰ τοῦ ἑνὸς Ἰησοῦ Χριστοῦ». It does not say "with him". The study does not hand this on (d04 R4: a study applies its own test alike).
+- **Options.**
+  1. Count Rom 5:17 under (c), basis "described". Support: «βασιλεύσουσιν» with a personal subject among God's people, as at 2 Tim 2:12 and Rev 5:10; 20:6; 22:5, which the study counts under (c). It is future, as Rev 20:6 and 22:5 are.
+  2. Keep it set apart, with the ground restated. Support: in Rom 5 the verb is set against death's reign (5:14, 17a) and sin's (5:21). "Reigning in life" may be the rhetorical opposite of death's dominion, not a share in the kingdom. It is "through" Christ, not "with" him, where test (c) says "with him or in his kingdom".
+- **What would settle it.** A reading by the council of Rom 5:12-21 against the (c) passages of the record, and a ruling on whether test (c) requires "with him" or "in his kingdom" in the wording.
+
+---
+
+### rv2-d01-006. U0548: the Books field of the entry leaves out six books in which the study counts passages (for the list)
+
+- **Study.** U0548. Concept list 217, field 7 (Books); record, section 3 (P001-P122).
+- **Passages.** The counted passages in John (P089-P091: John 3:3, 5; 18:36), Romans (P043, Rom 14:17), Galatians (P033, Gal 5:21), Ephesians (P044, Eph 5:5), 2 Thessalonians (P036, 2 Thess 1:5) and Hebrews (P034, Heb 1:8).
+- **Matter.** The entry's Books field names Luke, 1 Thessalonians, 2 Peter, 1 Corinthians, Colossians, Matthew, Mark, Acts, 2 Timothy and Revelation. The study counts passages in six more books. HO-U0548-06 hands on the sense of the John passages, not the field. The same matter is entered for U0093 (rv2-d01-004).
+- **Options and what would settle it.** As at rv2-d01-004: one ruling by the council for the list on what the Books field records.

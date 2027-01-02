@@ -149,3 +149,41 @@ HO-U0093-01..08 are sound. Each names its passages by id, quotes the wording cor
 - HO-U0093-08 should be read together with rv2-d01-003.
 
 **Count for U0093: corrections 4; readings added 0; register entries 2.**
+
+## U0548. The kingdom of God, the kingdom of heaven, the kingdom of God and of Christ
+
+**What I read.**
+- The entry (concept list 217).
+- `concepts/U0548/record.md` (122 passages, sections 1-13), `notes-s-U0548.md` and `handed-on.jsonl` (HO-U0548-01..08), in full.
+- The 107 queue lines of phase "concept study U0548" in 13 books, with their spans against the passage ranges of the matrices.
+- In Greek: each counted passage at the verses cited. I checked every quotation against the edition by script and read the verse wherever the check did not find it. I read the context more widely where a finding turned on it: Rom 5:12-21 and 6:12; Rev 20:4-6; 22:5; 1 Cor 4:8; Mark 1:15; Matt 18:8-9.
+- The SBLGNT apparatus at each place of section 10. Each reading stands in the file as the record gives it.
+
+The quotations stand in the edition, except the two accents corrected below. The lemma forms of section 4 are marked as lemmas. Every queued span lies within its passage. The tests (a)-(d) of section 2 are named at each passage. The passages set apart in section 9 are set apart on stated grounds, tested against the wording.
+
+### Plainly wrong (corrected)
+
+1. **Section 9, Rom 5:17: the reason misstated.** The record sets apart Rom 5:14, 17, 21; 6:12 because "'reign' here is the reign of a power over men". That holds for death (5:14, 17a), sin (5:21; 6:12) and grace (5:21). But in 5:17 the subject of «βασιλεύσουσιν» is «οἱ τὴν περισσείαν τῆς χάριτος ... λαμβάνοντες», people who receive grace, and they reign. A note is added beneath the line, and the earlier wording is kept. The first ground, that the wording does not name the kingdom, stands. Whether 5:17 should be counted is not settled here (rv2-d01-005).
+2. **Two accents at the end of quotations** (section 7, Mark 1:15; section 9, Matt 18:8-9). «Πεπλήρωται ὁ καιρός» and «εἰσελθεῖν εἰς τὴν ζωήν» are the edition's «καιρὸς» and «ζωὴν», since a word followed by more words keeps the grave accent. Both were corrected from the edition and marked.
+
+### Left open by the text (readings added)
+
+None. The open readings are stated in section 10 and in the handed-on matters.
+
+### Other findings (dispute register)
+
+- **rv2-d01-005.** Rom 5:17 is set apart for not naming the kingdom, yet test (c) counts 1 Cor 4:8, Rev 20:4, 6 and 22:5, which do not name it either (d04 R4).
+- **rv2-d01-006 (for the list).** The entry's Books field leaves out six books in which the study counts passages.
+
+### The matters the study handed on
+
+HO-U0548-01..08 are sound. Each names its passages by id, quotes the wording correctly, and states both options with their support.
+- HO-U0548-01 and -02, on the relation to U0093 and U0389, are the same matters as HO-U0093-02 on the U0093 side. The council should decide them together.
+- HO-U0548-03 rightly waits on -02, as the council decided.
+- HO-U0548-08 (Matt 11:12; Luke 16:16; 17:21) keeps the senses of «βιάζεται» and «ἐντὸς ὑμῶν» open, as the text leaves them.
+
+**Count for U0548: corrections 2; readings added 0; register entries 2.**
+
+## Totals
+
+**Four studies: corrections 11 (U0198 3, U0115 2, U0093 4, U0548 2); readings added 1 (U0198); register entries 6 (rv2-d01-001 to -006, two of them for the list).** Queue lines appended in phase "review 2 of the concept studies": 3 (one in `ezekiel/queue.jsonl`, two in `revelation/queue.jsonl`).
