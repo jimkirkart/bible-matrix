@@ -106,3 +106,105 @@ Reason: Ruth 2:12 and 3:9 are Boaz's blessing and Ruth's request, words of men a
 
 Not selected.
 Reason: The passages (Ruth 1:6-22; 2:6; 4:15) are narration and the words of Naomi, Ruth and the women.
+
+### U0205. YHWH the giver
+
+Not selected.
+Reason: That YHWH gives bread, rest and conception is said by the narrator (Ruth 1:6; 4:13) and wished in the blessings of men (1:9; 4:11-12), and God does not speak.
+
+### U0206. "The hand of YHWH is gone out against me": complaint and its answer
+
+Not selected.
+Reason: The passages are Naomi's complaint and the blessings of Naomi and the women (Ruth 1:13, 20-21; 2:20; 4:14), words of men about YHWH.
+
+### U0207. Blessing in YHWH's name, and its answer
+
+Not selected.
+Reason: The blessings are spoken by the people of the book to one another (Ruth 1:8-9; 2:4, 12, 19-20; 3:10; 4:11-14), and their answers are told by the narrator.
+
+### U0208. Rest in a husband's house
+
+Not selected.
+Reason: Ruth 1:9; 3:1, 18 are Naomi's wish and counsel, and 4:13 is narration.
+
+### U0209. All is breath (הֲבֵל הֲבָלִים ... הַכֹּל הָבֶל)
+
+Not selected.
+Reason: The verdict is Qohelet's on life under the sun (Eccl 1:2; 12:8), not God's word about Himself.
+
+### U0210. No gain under the sun (מַה־יִּתְרוֹן)
+
+Not selected.
+Reason: The question and its answer are Qohelet's (Eccl 1:3; 2:11, 13).
+
+### U0211. Toil (עָמָל)
+
+Not selected.
+Reason: The passages are Qohelet's observations of man's labour (Eccl 1:3; 2:18-24; 4:4-8; 5:14-17).
+
+### U0212. Joy in one's portion as the gift of God
+
+Not selected.
+Reason: That joy is God's gift is Qohelet's observation, counsel and command (Eccl 2:24; 3:13; 5:17-18; 9:7-9), not God's own word.
+
+### U0213. One event to all (מִקְרֶה אֶחָד)
+
+Not selected.
+Reason: The one event is Qohelet's observation of death (Eccl 2:14-16; 3:19-20; 9:2-3).
+
+### U0214. Pride brought low and humility given grace: YHWH alone exalted
+
+Selected.
+Passages: Obad 3-4 «זְדוֹן לִבְּךָ הִשִּׁיאֶךָ ... מִשָּׁם אוֹרִידְךָ נְאֻם־יְהוָה», "the presumption of your heart has deceived you ... from there I will bring you down, the utterance of YHWH" (again Jer 49:16); Isa 57:15 «כִּי כֹה אָמַר רָם וְנִשָּׂא שֹׁכֵן עַד וְקָדוֹשׁ שְׁמוֹ מָרוֹם וְקָדוֹשׁ אֶשְׁכּוֹן וְאֶת־דַּכָּא וּשְׁפַל־רוּחַ», "for thus says the high and lifted up One, who dwells for ever, and Holy is his name: in the high and holy place I dwell, and with the crushed and lowly of spirit"; Jer 13:9 «כֹּה אָמַר יְהוָה כָּכָה אַשְׁחִית אֶת־גְּאוֹן יְהוּדָה», "Thus says YHWH: so will I ruin the pride of Judah"; Zeph 2:8-10 «שָׁמַעְתִּי חֶרְפַּת מוֹאָב ... חַי־אָנִי נְאֻם יְהוָה צְבָאוֹת ... זֹאת לָהֶם תַּחַת גְּאוֹנָם», "I have heard the reproach of Moab ... as I live, the utterance of YHWH of hosts ... this shall they have for their pride"; Isa 2:11, the prophet's oracle, «וְנִשְׂגַּב יְהוָה לְבַדּוֹ בַּיּוֹם הַהוּא», "and YHWH alone shall be exalted in that day".
+Reason: In Obadiah, Jeremiah, Zephaniah and Isaiah YHWH Himself declares that He brings down the proud and why, and names Himself the High and Holy One who dwells with the lowly; the Proverbs, Daniel, James and 1 Peter records state the same in the words of men and do not alter that the concept is carried by God's own statements.
+
+### U0215. Wise in his own eyes (חָכָם בְּעֵינָיו)
+
+Not selected.
+Reason: The passages are sayings and counsel of Proverbs about a man's view of himself (Prov 3:7; 26:12; 28:26).
+
+### U0216. Luxury and ease that do not grieve over Joseph's ruin
+
+Not selected.
+Reason: The concept is carried by the prophet's woe describing the leaders (Amos 6:1-7, 13), and YHWH's oath at 6:8 («מְתָאֵב אָנֹכִי אֶת־גְּאוֹן יַעֲקֹב», "I abhor the pride of Jacob") is a single answer to it whose matter is held in U0214.
+
+### U0217. The judgement of God, and of Christ, according to works
+
+Undecided.
+Passages: Rev 22:12-13 «Ἰδοὺ ἔρχομαι ταχύ, καὶ ὁ μισθός μου μετ’ ἐμοῦ, ἀποδοῦναι ἑκάστῳ ὡς τὸ ἔργον ἐστὶν αὐτοῦ. ἐγὼ τὸ Ἄλφα καὶ τὸ Ὦ», "Behold, I am coming quickly, and my reward is with me, to give to each as his work is. I am the Alpha and the Omega"; John 5:22, 27, Jesus' words, «οὐδὲ γὰρ ὁ πατὴρ κρίνει οὐδένα, ἀλλὰ τὴν κρίσιν πᾶσαν δέδωκεν τῷ υἱῷ ... καὶ ἐξουσίαν ἔδωκεν αὐτῷ κρίσιν ποιεῖν», "for the Father judges no one, but has given all judgement to the Son ... and he gave him authority to do judgement"; Matt 25:31-34, the Son of Man's account of his own judging, «τότε ἐρεῖ ὁ βασιλεὺς», "then the King will say"; Heb 10:30, God's word quoted, «Ἐμοὶ ἐκδίκησις, ἐγὼ ἀνταποδώσω ... Κρινεῖ κύριος τὸν λαὸν αὐτοῦ», "Vengeance is mine, I will repay ... The Lord will judge his people".
+Reason: For: the words in Revelation, John and Matthew are the judge's own declaration of who he is and why he acts, and Hebrews cites God's own word. Against: almost all the concept's twenty records are the words of Qohelet (Eccl 3:17; 12:14, «כִּי אֶת־כָּל־מַעֲשֶׂה הָאֱלֹהִים יָבִא בְמִשְׁפָּט») and of the apostles (Rom 2:6; Acts 17:31), and whether the words of Jesus of himself are to be counted as God's own statements under this test is a question the test does not settle and that I do not settle by theology.
+
+### U0218. The work of God that man cannot find out
+
+Not selected.
+Reason: The passages are Qohelet's observations that man cannot find out God's work (Eccl 3:11, 14; 6:12; 8:17; 11:5).
+
+### U0219. The appointed time (עֵת, זְמָן)
+
+Not selected.
+Reason: The poem of the times and its sequel are Qohelet's (Eccl 3:1-11; 9:11-12).
+
+### U0220. Remembrance and forgetting
+
+Not selected.
+Reason: The forgetting observed and the remembering commanded are Qohelet's words (Eccl 1:11; 2:16; 9:5; 11:8; 12:1).
+
+### U0221. Wisdom: given by God, and set against folly
+
+Not selected.
+Reason: The passages are the teaching and sayings of Proverbs, the speech of Wisdom personified, Qohelet's weighing of wisdom, James's letter and Jesus' sayings of God's wisdom (Prov 2:6; 8; Eccl 2:13; Jas 1:5; 3:13-18; Luke 7:35; 11:49), and none of them is God declaring who He is or why He acts.
+
+### U0222. The words of the wise (דִּבְרֵי חֲכָמִים)
+
+Not selected.
+Reason: The passages are the epilogue's account of the sayings of the wise (Eccl 9:17; 10:12; 12:9-12).
+
+### U0223. The simple, the fool and the scoffer
+
+Not selected.
+Reason: The passages are Wisdom's call and the sayings of Proverbs about kinds of men (Prov 1:22; 9:7; 19:25; 21:24; 26:1-12).
+
+### U0224. The limits of wisdom and the sufficiency of God's word
+
+Not selected.
+Reason: The passages are Agur's confession and the sayings of Proverbs (Prov 20:9; 21:30; 25:2; 30:1-6), which speak of God's word and of God but are not God's own statements.
