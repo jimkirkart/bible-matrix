@@ -44,3 +44,28 @@
   - No link joins John 18:32 to 12:33.
 - **Apparatus** read for every counted verse.
 - **Scratch.** /home/user/scratch/study-01/u846/ (tools copied from u828).
+
+## Stage 2: the record and the matters handed on (2027-01-02)
+
+- **Written.** record.md and handed-on.jsonl (U0846.H01-H06).
+- **Counts.**
+  - 12 passages are counted, 16 verses, in 3 books: Mark 4 (5 verses), Matthew 3 (5), John 5 (6). The merged John record holds 3.
+  - 16 passages (19 verses) are held at the boundary, with no link:
+    - Luke's announcements (H01);
+    - the handing over alone (H02);
+    - the ransom (H04);
+    - the grain (H05);
+    - Heb 2:9 (H06).
+  - 22 entries were read and not counted.
+- **Tests.** T1 (announced) and T2 (lifted up in John) were applied to every passage. Every counted passage meets one of them in its own words, or with the speech it stands in.
+  - John 12:32 has the title in its speech (12:23, 34).
+  - John 18:32 repeats the gloss of 12:33.
+- **Decisions of placement.**
+  - Mark 9:31 and 10:33-34, with Matthew's parallels, are counted for the killing and rising they state. The handing over in them is said to rest on H02.
+  - Matt 26:2 is held, because its death is only the end of the handing over.
+  - Mark 9:9, Matt 17:9 and Matt 12:40 (what follows the death only) are treated alike and not counted.
+  - Matt 16:21 is not counted, because the title is not in its own words (d05 rule 2).
+- **Span checks.**
+  - NT Greek: checked against plain.md with gchk.py. Marks are put back where they stand, and spans across verses are split with " ... ". The spans the checker does not find are Rahlfs or the apparatus, each checked by hand with lxxa.py and app.py.
+  - Hebrew: normalised with fix_text (no misses).
+- **Psalms.** Ps 22 is placed by its heading «מִזְמוֹר לְדָוִד»; Ps 118 by the book's range (no heading).
