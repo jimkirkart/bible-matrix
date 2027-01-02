@@ -93,3 +93,40 @@ H01-H10 are sound. H04 (Dan 7:13, individual or collective) is the ground on whi
 - d02 and d05 (review 2) on an author's recurring clause: the link Luke.17.22a → Luke.9.18b would be doubtful, being Luke's own formula repeated rather than a taking up; it would be recorded as an observation.
 
 **Count for U0828: corrections 1; readings added 0; register entries 1.**
+
+---
+
+## U0517. Servants of God, and slaves of kings in the land
+
+Analyst A07 (s-U0517), written 09:13-09:22, with the full list of points. Judged by the rules of review 2.
+
+### What I read
+
+- The entry (concept list 198), the record in full (21 passages: 13 counted, 8 undetermined and held), the notes, `handed-on.jsonl` (H01-H08) and the 7 queue lines of phase "concept study U0517" (4 concept lines, 1 reading, 2 corrections).
+- In the original: Deut 28:45-48; Judg 3:7-8, 12-14; Jer 5:18-19; 17:1-4; 2 Chr 12:5-8; 36:20; Ezra 4:13, 20; 5:11-12; 9:6-15; 10:10-11; Neh 1:10; 2:19-20; 5:1-18; 9:32-37; Lev 25:39-47.
+- The merged records Ezra.concept.19 (Ezra 9.8a, 9.10b) and Neh.concept.21 (1.10a, 2.19a, 5.1a, 9.32a, 9.36a), which agree with the record's "held" column.
+- The LXX of Neh 5:18 (2 Esdr 15:18) for the reading line.
+
+Every quotation stands in the edition as quoted. Every queued span stands in plain.md and every passage id covers its verse. The two correction lines are right: Ezra.L.c14 is the correction of Ezra.3.1b>L5 and the Joshua relation is Ezra.10.10a>L0 and L2; the 9:36 span of Neh.L.new.10 does stand in Neh.9.36a, outside its from-passage Neh.9.32a. The link Neh.L.new.10 joins «לֹא עֲבָדוּךָ», «הִנֵּה אֲנַחְנוּ הַיּוֹם עֲבָדִים» to Deut 28:47-48 «לֹא־עָבַדְתָּ», «וְעָבַדְתָּ אֶת־אֹיְבֶיךָ», from the later text to the earlier.
+
+### Plainly wrong (corrected)
+
+None.
+
+### Left open by the text (readings added)
+
+None. D01-D04 cover what the text leaves open.
+
+### Other findings (dispute register)
+
+1. **rv3-d02-003.** Concept lines on Ezra.9.6a (Ezra 9:6-7) and Neh.5.6a (Neh 5:6-8), whose blocks hold no form of עבד, against the study's test that requires one and its treatment of Ezra 9:13-14 (counted with the speech, no line). The lines may stand on the Includes (Ezra 9:7) and on «הַנִּמְכָּרִים» as the word of the sold brother (Neh 5:8; Lev 25:39), so this is not corrected.
+
+### The matters the study handed on
+
+H01-H08 are sound. H05 (Neh 9:16-17 for U0056) was tested in the review of U0056 below and holds: it is corrected there. H03 (six passages before the exile held) and H07 (Books) are rightly handed on; the Deuteronomy line names H07 and the Includes name Deut 28:47-48, so it stands under review-2 rule 5.
+
+### The other queue lines
+
+The reading line on Neh.5.17a (D03, «הָעֲבֹדָה», with Rahlfs «ἡ δουλεία») and the lines on Ezra.5.11a and Deut.28.45a are sound.
+
+**Count for U0517: corrections 0; readings added 0; register entries 1.**
