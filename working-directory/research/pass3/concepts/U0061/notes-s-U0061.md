@@ -44,3 +44,14 @@
 ## U0060 addendum
 
 Under the second review's rule on Books (d08 rule 6 (b)), the U0060 study counted passages beyond its entry's Books without handing on the widening. A dated note and HO-U0060-06 are added to it.
+
+## Queue and hand-on
+
+- 36 concept links queued, all JSON checked: Exodus 5, Numbers 1, Deuteronomy 4, Joshua 2, Judges 2, Isaiah 1, Jeremiah 1, Ezekiel 3, 1 Kings 3, 2 Kings 4, 2 Chronicles 3, Malachi 1, Ezra 4, Nehemiah 1, Psalms 1.
+- handed-on.jsonl has HO-U0061-01 to -05. HO-U0060-06 was appended to the U0060 handed-on file.
+- Every «» quotation of the record (202) and the notes, and all 36 queue spans, were located by script in the edition texts; none is missing.
+- No web source was fetched. No tool or permission check refused an action.
+
+## Close
+
+- Prayer at the close: I prayed in secret, giving thanks that the Lord who called Israel out from the ways of the nations has in Christ called a people out of every nation, and asking that this record hold only what his word says.
