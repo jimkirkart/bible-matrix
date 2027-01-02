@@ -291,3 +291,5 @@ Handed on (handed-on.jsonl):
 - HO-U0060-05: choosing (Deut 7:6; 14:2) and setting apart.
 
 Facts: every fact used already has ten signatures; none is signed.
+
+Dated note, 2027-01-02, by s-U0061 (the same analyst as s-U0060). This note was added under the second review's rule on Books (d08 rule 6 (b); d05 rule 6). The widening of the Books that section 12 (b) records was not handed on. It is now handed on as HO-U0060-06 (for jim). The earlier wording above is kept.
