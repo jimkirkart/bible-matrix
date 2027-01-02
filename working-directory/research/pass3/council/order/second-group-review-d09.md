@@ -131,3 +131,135 @@ Member's judgement: strong.
 Review: confirmed.
 Rank: 1.
 Reason: It stands directly beneath U0429 [recorded: G05-053], whose «אֲנִי אָמִית וַאֲחַיֶּה» (Deut 32:39) the entry says Hos 6:2 takes up, and Hos 6:2 completes «כִּי הוּא טָרָף וְיִרְפָּאֵנוּ» (6:1), the name verse of U0310.
+
+### U0313. Forgetting YHWH after being filled («וַיִּשְׂבָּעוּ שָׂבְעוּ וַיָּרָם לִבָּם עַל־כֵּן שְׁכֵחוּנִי»)
+
+Member's judgement: strong.
+Review: partial.
+Reason: The concept is decided beneath U0145 as one form of Deuteronomy's command to remember (d08, "U0145 and U0313"), and its centre, the heart lifted in plenty that forgets (Hos 13:6, fulfilling Deut 8:12-14), is read with that command; the giver of U0309 (Hos 2:10), the wife of U0305 (2:15) and the knowing of U0295 (13:5) bear on single passages.
+
+### U0318. The wrath of YHWH, before which no one can stand («לִפְנֵי זַעְמוֹ מִי יַעֲמוֹד»)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The description rests on Nah 1:2, the wrath that YHWH "keeps for his enemies", and that verse, «אֵל קַנּוֹא וְנֹקֵם יְהוָה ... וְנוֹטֵר הוּא לְאֹיְבָיו», is the name of U0166 and of U0162; the placement beneath U0217 is disputed, so rank 2.
+
+### U0319. Wrath and mercy: in wrath remember mercy («בְּרֹגֶז רַחֵם תִּזְכּוֹר»)
+
+Member's judgement: strong.
+Review: partial.
+Reason: Neither this entry nor U0279 names the other, the question whether it belongs to U0052 is kept open with the Habakkuk record saying its wording is "not linked" to Exod 34 (its nearest wording is Ps 77:10), and the plea of Hab 3:2 is read within U0318, beneath which it stands; the compassion asked for is U0279's idea, which makes the dependence partial.
+
+### U0321. YHWH's coming as warrior, at which creation gives way («אֱלוֹהַ מִתֵּימָן יָבוֹא»; «וּבָא יְהוָה אֱלֹהַי כָּל־קְדֹשִׁים עִמָּךְ»)
+
+Member's judgement: partial.
+Review: partial.
+Reason: The coming in storm and fire before which creation quakes (Nah 1:3-5; Hab 3:3-15; Zech 14:3-5) is read with U0148 and U0268; the titles in Hab 3:3 (U0064) and Nah 1:3 (U0052) are strands.
+
+### U0322. The salvation of YHWH's anointed («לְיֵשַׁע אֶת־מְשִׁיחֶךָ»)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: It stands directly beneath U0096 [agreed], and the anointed whom YHWH goes out to save (Hab 3:13, with Ps 18:51; 20:7; 28:8) is read with that concept.
+
+### U0324. The herald of good news of peace («רַגְלֵי מְבַשֵּׂר מַשְׁמִיעַ שָׁלוֹם»)
+
+Member's judgement: strong.
+Review: partial.
+Reason: Only Isa 52:7 gives the news as «מָלַךְ אֱלֹהָיִךְ», and U0093 does not hold that verse; the herald of the entry's first name (Nah 2:1) announces the end of Assyria's passing through Judah, and Isa 40:9 and 61:1 announce the coming God and the freeing of the poor, so the figure of the herald is read by itself, with the kingship as one strand of its news.
+
+### U0329. Sheep scattered on the mountains with no one to gather them («נָפֹשׁוּ עַמְּךָ עַל־הֶהָרִים וְאֵין מְקַבֵּץ»)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: It stands directly beneath U0103 [agreed], and its passages (Num 27:17; 1 Kgs 22:17; Ezek 34:5-6; Matt 9:36) are the flock without its shepherd that U0103 holds.
+
+### U0330. YHWH's lawsuit against his people, turned to his pleading of their case («רִיב לַיהוָה עִם־עַמּוֹ»; «עַד אֲשֶׁר יָרִיב רִיבִי»)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The case is argued from YHWH's saving acts in his own words, «כִּי הֶעֱלִתִיךָ מֵאֶרֶץ מִצְרַיִם וּמִבֵּית עֲבָדִים פְּדִיתִיךָ» (Mic 6:4), the bringing out of the house of slaves that U0055 names, and the description says it is "argued from his saving acts"; the entry has no placement and U0055 does not itself list Mic 6:4, so rank 2.
+
+### U0332. The nations before YHWH, the Lord of the whole earth («שִׁמְעוּ עַמִּים כֻּלָּם»; «לַאֲדוֹן כָּל־הָאָרֶץ»)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The concept is the standing of all peoples under YHWH as «אֲדוֹן כָּל־הָאָרֶץ» (Mic 4:13), the title of Ps 97:5, within the psalms of his reign that U0093 includes (Ps 93-99), and it cannot be read without that rule over all the kingdoms; its placement is beneath U0369 (disputed), so rank 2.
+
+### U0333. The nations come to YHWH, join him and worship him («וְנָהֲרוּ אֵלָיו כָּל־הַגּוֹיִם»; «וְנִלְווּ גוֹיִם רַבִּים אֶל־יְהוָה»)
+
+Member's judgement: strong.
+Review: partial.
+Reason: The entry stands beneath U0017 [agreed], U0332, U0040 and U0369, none of the first group, and its centre, the nations streaming to the mountain to be taught (Isa 2:2-4; Mic 4:1-2), is read without a first-group concept; the grounds the entry names in YHWH's presence and kingship are those of Zechariah only (Zech 2:15; 8:23; 14:16), and U0125 does not hold Isa 45:22.
+
+### U0334. YHWH's judgement of the nations for what they did to his people: their deed returned on their head («אָשִׁיב גְּמֻלְכֶם בְּרֹאשְׁכֶם»)
+
+Member's judgement: strong.
+Review: partial.
+Reason: The entry places the recompense as the idea of U0011 [agreed], "in the very expression of Obad 15 and Judg 9:57 (Joel 4:4, 7)", with its own ground in the injury to YHWH's inheritance (d06, question Q2); U0166 stands beside it beneath U0011, not above it, and the formula of U0054 closing the Ezek 25 oracles is a strand.
+
+### U0339. The nation from afar of the covenant curse («מֵרָחוֹק יָבֹאוּ יָעֻפוּ כְּנֶשֶׁר»)
+
+Member's judgement: partial.
+Review: partial.
+Reason: The nation is the curse of Deut 28:49-52, held in U0116, beneath which the concept stands [agreed]; U0921 is reached only through U0116, and the Chaldeans of Hab 1:6-8 are read with U0116 and U0344.
+
+### U0341. YHWH's deeds of old as the measure of what he will do («מִימֵי קֶדֶם»; «פָּעָלְךָ בְּקֶרֶב שָׁנִים חַיֵּיהוּ»)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: Its central passage, Mic 7:14-20, is held in U0052 at 7:18-20 with the oath to the fathers, and the deeds remembered are the going out of Egypt (7:15, U0055); it cannot be read without them, but it has no placement above it (U0922 stands beneath it) and Mic 7:14 and Hab 3:2 are not the words of a first-group concept, so rank 2.
+
+### U0342. YHWH King of Israel, shepherd of the gathered flock («מֶלֶךְ יִשְׂרָאֵל יְהוָה בְּקִרְבֵּךְ»; «רְעֵה עַמְּךָ בְשִׁבְטֶךָ»)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: It stands directly beneath U0103 [decided: d03, question 6], whose shepherd strand is its own (Mic 7:14), and its name verse Zeph 3:15 is in U0039's name field.
+
+## The judgements of d11
+
+### U0731. The Lord glorified in his saints, and they in him (ἐνδοξασθῆναι ἐν τοῖς ἁγίοις αὐτοῦ ... καὶ ὑμεῖς ἐν αὐτῷ)
+
+Member's judgement: strong.
+Review: partial.
+Reason: Its one placement, beneath U0845, is disputed (g09:31), and U0845 is the Son glorified in his death and return to the Father, the hour of John; the mutual glorifying at the coming (2 Thess 1:10-12) is read from 2 Thessalonians itself, and 2 Thess 2:14 (U0584) is one passage.
+
+### U0733. The divine power and the precious and greatest promises (ἡ θεία δύναμις; τὰ τίμια καὶ μέγιστα ἐπαγγέλματα)
+
+Member's judgement: partial.
+Review: partial.
+Reason: The gift of all things for life and godliness and the promises of 2 Pet 1:3-4 are read by themselves; 2 Pet 3:9, U0744's central verse, and 1:3 (U0584) are passages among several, and the entry's one named ground is U0713, not of the first group.
+
+### U0740. The Lord of glory (ὁ κύριος τῆς δόξης)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: It stands directly beneath U0739 [recorded: g09:39.1], and U0739 itself includes "the Lord of glory (1 Cor 2:8, U0740)" among its passages, so its one verse is read within the confession of the one Lord.
+
+### U0741. Reminder (ὑπόμνησις) and remembering, against forgetting (λήθη)
+
+Member's judgement: partial.
+Review: partial.
+Reason: The apostle's reminding and the fault of forgetting (2 Pet 1:9, 12-15; 3:1-2) are read by themselves; only what is not to be forgotten in 3:8 leads into U0744's verse 3:9.
+
+### U0743. By the word of God (τῷ τοῦ θεοῦ λόγῳ) the heavens and the earth were formed, and by the same word (τῷ αὐτῷ λόγῳ) they are "kept in store, reserved unto fire"
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The centre, the heavens and the earth formed «τῷ τοῦ θεοῦ λόγῳ» (2 Pet 3:5, with Gen 1:6-9 and Ps 33:6), is God's making by his word that U0001 holds in the account of the six days; note that the entry records U0001 beneath itself (Contains, disputed), not above, so no placement gives rank 1.
+
+### U0745. New heavens and a new earth (καινοὶ οὐρανοὶ καὶ γῆ καινή); "Behold, I make all things new" (ἰδοὺ καινὰ ποιῶ πάντα)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: It stands directly beneath U0353 [agreed], and its central passage is the word of the one on the throne, «Ἰδοὺ καινὰ ποιῶ πάντα ... ἐγὼ τὸ Ἄλφα καὶ τὸ Ὦ» (Rev 21:5-6), the self-naming of U0920.
