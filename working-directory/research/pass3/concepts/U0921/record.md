@@ -238,7 +238,7 @@ Rev 11:19: the ark of "his covenant" is seen in the heavenly temple at the sound
 
 ### Count
 
-Passages counted: 111 (the entries of section 7; the numbering P001-P126 has gaps, P007 and P039 are cross-references only, and P080 is excluded and recorded for the merged record), and the group G1 of 44 occurrences of the designation of the ark, of which 4 (Deut 10:8; Josh 8:33; Jer 3:16; Heb 9:4) fall within passages counted above. The exact list is in section 7 (the index of passages).
+Passages counted: 110 (the entries of section 7; the numbering P001-P126 has gaps, P007 and P039 are cross-references only, and P080 is excluded and recorded for the merged record), and the group G1 of 44 occurrences of the designation of the ark, of which 4 (Deut 10:8; Josh 8:33; Jer 3:16; Heb 9:4) fall within passages counted above. The exact list is in section 7 (the index of passages).
 
 ---
 
@@ -371,7 +371,7 @@ Places where a later text takes the concept up from an earlier one (both passage
 
 Exodus: P001 (3:12), P002 (6:7), P003 (19:3-8), P004 (20:1-3), P005 (20:6), P006 (23:32-33), P008 (24:3-8), P009 (24:12; 31:18), P010 (31:12-17), P011 (32:15-19), P012 (34:1, 10, 27-28), P013 (34:12, 15), P014 (34:29). Psalms: P015 (25:10), P016 (44:18-21), P017 (50:5, 7, 16-18), P018 (78:5-10), P019 (78:36-38), P020 (103:17-18), P021 (106:43-46), P022 (111:9). Leviticus: P023 (2:13), P024 (24:8), P025 (26:9-13), P026 (26:14-15), P027 (26:25), P028 (26:40-45). Deuteronomy: P029 (4:9-14), P030 (4:23), P031 (4:25-31), P032 (5:2-5), P033 (7:2), P034 (7:9-12), P035 (9:7-17), P036 (10:1-5, 8), P037 (17:2-5), P037a (26:16-19; 27:9-10), P037b (27:11-26), P038a (28:69), P038b (29:8-14), P038c (29:19-27), P038d (31:9, 16-21, 24-26), P038e (33:9). Joshua: P039a (7:11, 15), P039b (8:30-35), P039c (23:16), P039d (24:14-27). Judges: P038 (2:1-3), P040 (2:20-22), P040a (6:8-10), P040b (20:27). Amos: P055 (2:4). Hosea: P057 (1:9; 2:1), P058 (2:16-25), P059 (4:1-2, 6), P060 (6:7), P061 (8:1-2), P062 (12:10; 13:4-6). Daniel: P072 (9:4-14), P072a (11:28, 30, 32). Jeremiah: P067 (7:22-24), P068 (11:1-11), P070 (14:19-21), P071 (22:8-9), P073 (31:31-32), P074 (34:8-22), P075 (3:16). Ezekiel: P076 (16:8, 59-63), P077 (20:10-12, 35-38), P078 (44:6-7). Kings: P063 (1 Kgs 8:9, 21), P064 (8:23), P065 (8:50-53), P066 (11:9-11), P069 (19:10, 14), P079 (2 Kgs 11:17), P081 (17:7-23, 34-41), P082 (18:12), P083 (22:11-13), P084 (23:1-3, 21). Chronicles: P090 (2 Chr 5:10; 6:11), P091 (6:14), P092 (15:9-15), P092a (23:16), P092b (29:10), P092c (34:29-33). Haggai: P094 (2:4-5). Zechariah: P093 (9:11). Malachi: P104 (2:10-11), P105 (3:22). Ezra: P100 (10:3). Nehemiah: P101 (1:5-9), P102 (9:13-18), P103 (9:32-34; 10:1, 30). New Testament: P107 (Gal 3:10), P108 (Gal 3:17-19), P109 (Gal 4:24-25), P110 (Heb 8:6-13), P111 (Heb 9:1-4, 15-22), P112 (Heb 10:28-29), P112a (Heb 12:18-21), P113 (1 Cor 10:6-7), P114 (2 Cor 3:3), P115 (2 Cor 3:6-16), P116 (Rom 9:25-26), P117 (Rom 9:4), P118 (1 Pet 2:9-10), P120 (Acts 7:38-41, 53), P124 (Matt 26:28), P126 (Mark 14:24). Recorded for the merged record and excluded: P080 (2 Kgs 13:23). Group: G1, the designation of the ark (44 occurrences).
 
-Total: 111 passages counted (the entries above, P080 excluded), and the group G1. (The numbering has gaps; the count is of entries, not numbers.)
+Total: 110 passages counted (the entries above, P080 excluded), and the group G1. (The numbering has gaps; the count is of entries, not numbers.)
 
 ---
 
