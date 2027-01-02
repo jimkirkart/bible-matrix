@@ -1,0 +1,50 @@
+# Review 2 of the concept studies: member d05
+
+Pass 3 instructions, phase 4, "Review of the concept studies (part of phase 4)"; `BRIEF-concept-council.md`, "The standing council" and "How you work". Assignment: `/home/user/tools/council/review2-d05.md`. This is the second review, taken when one hundred studies were finished; it covers the 44 studies finished since the first. Member d05 took no part in writing any of the four studies reviewed here.
+
+Studies reviewed: U0111, U0130, U0541, U0476. Date: 2027-01-02. Notes: `../notes/2027-01-02-d05-review-2.md`. Register entries: `../register/review2-d05.md`.
+
+How the studies were tested. Each record was read in full, with its notes, its handed-on matters, its entry in `concept-list.md` and its lines of the phase "concept study U…" in the books' `queue.jsonl`. Each study was tested against the text, the concept-study brief, the specification of meaning, the rules stated at the head of the four decision files of review 1 (d01 rules 1-6, d04 R1-R8, d07 R1-R5, d10 rules 1-11), and the points from the first review that its assignment carried. The passages were read in the original, in each book's `pass3/prep/plain.md` (WLC/OSHB; SBLGNT), and the Greek Old Testament in the library copy of the CCAT text of Rahlfs. A script in `/home/user/scratch/council-g05/rv2/` located each quoted span of Hebrew and Greek, printed verses, and listed unpointed Hebrew words (possible Ketiv); every span it could not find was then read by me in the text, and every judgement below was made by reading. Each link the record calls held, removed or missing was looked up in the book's `prep/matrix.md`, its `pass3/links.jsonl` and its `queue.jsonl`.
+
+---
+
+## U0111. The land is YHWH's
+
+**What was read.** The record (sections 1-11), `notes-s-U0111.md`, `handed-on.jsonl` (U0111.H01 to H04), the entry (concept-list.md section 53), and the 46 lines of the phase "concept study U0111" in 17 books' queues (4 link lines, 3 note and record lines, 39 concept links; every span of the 39 was located in the verse it names). In the original, each of the 43 passages with its context (Exod 15:17; 23:10-11; Lev 18:24-30; 19:29; 20:22-24; 25:1-38; 26:32-45; Num 35:33-34; Deut 11:10-12; 21:22-23; 24:1-4; 32:43; Josh 22:19; 1 Sam 26:19; Ps 10:16; 39:13; 60:8-10; 108:8-10; Hos 9:3; Isa 8:6-10; 14:25; Joel 1:6; 2:18; 4:2; Jer 2:7; 3:1-9; 12:14-15; 16:18; Ezek 36:5, 13-20; 38:16; 46:16-18; 48:13-14; Ps 106:38; 1 Kgs 21:3; 1 Chr 29:14-15; 2 Chr 7:20; 36:21; Zech 2:16; Ps 85:2; Ezra 9:11-12; Neh 10:32; Ps 119:19), and of those set apart Exod 9:29; 19:5; Deut 10:14; 21:1-9; Ps 24:1; Gen 23:4; 2 Sam 14:7, 16; 20:19; 21:1-14; Isa 24:5-6; for the direction of the queued links Exod 19:1; 40:17; Lev 1:1; 25:1; 26:46; Num 33:38, 50; 35:1; 36:13; Deut 1:3; 31:22; 32:48. In Rahlfs: every Greek span of the record (Exod 19:5; Lev 18:25, 28; 20:22; 25:23, 35; 26:34; Deut 32:43; Ps 9:37; 38:13; Hos 9:3; 1 Chr 29:15). In `links.jsonl`: every link the record names as held (Lev.25.1a>L0, Lev.P3.link.a7, Ps.39.13a>L0, Ps.106.34a>L3, 1Chr.29.13a>L0 and >N1, Jer.P3.L.036, Ezek.36.16a>L0, Ezek.46.16a>L0, Ezek.48.13a>L0-L1, Ezra.9.10b>L3 (Ezra.L.c10), Neh.10.32a>L0, 2Chr.36.20a>L2) and every link it queues as missing (none is made in the matrix, the Pass 3 links or the queues; Deut.32.43a>L1 was removed by the Deuteronomy analyst, as the line says).
+
+The study is careful. Its statement of the concept is drawn clause by clause from Lev 18, 25 and 26, and its findings are in the text's own words: the reason clause «כִּי־לִי הָאָרֶץ» that matches Exod 19:5, the pair «גֵר וְתוֹשָׁב» given to Israel before YHWH and to the poor brother before Israel (Lev 25:23, 35), and "my land" in the prophets. Every Greek span stands as quoted in Rahlfs. It brings nothing from outside the text (no source below tier 1 is used), it places each psalm by its words and says that no finding rests on the placing, and it keeps what the first hearers of Leviticus heard apart from the absence of any New Testament statement of the land's ownership in these words. The count (43 passages in 18 books; 35 outside Leviticus; 39 concept lines) is right. The study verified the Ezra fact and signed it; it used the other facts as the reference gives them.
+
+### Plainly wrong (corrected)
+
+1. **Finding 3, Jer 12:14.** Quoted «הַנַּחֲלָה אֲשֶׁר־הִנְחַלְתִּי»; the WLC reads «בַּנַּחֲלָה», as P27 quotes it. Corrected.
+2. **Section 3, Lev 25:30.** Quoted «לִצְמִיתֻת»; the WLC reads «לַצְּמִיתֻת», as section 1 quotes it. Corrected.
+3. **"Read and set apart", Ezek 36:13.** Quoted «אֹכֶלֶת אָדָם אַתְּ», the Qere as if it were the text; the WLC writes the Ketiv «אתי». Corrected to «אתי» (Ketiv; Qere «אַתְּ»).
+4. **Ketiv not marked, Ps 85:2 and Ezek 48:14.** «שבות» (Ps 85:2; Qere «שְׁבִית») is quoted five times and «יעבור» (Ezek 48:14; Qere «יַעֲבִיר») once, unpointed as the WLC writes them, with no mark. Marked at P33 and P40, the P40 mark naming the other places (d07 R5).
+5. **Section 5, pairs 3 and 4, and the reasons of Q01 and Q02: direction between overlapping books.** The queue lines give the direction of Lev 25:23 → Exod 19:5 and Deut 32:43 → Num 35:33 as "earlier in the reference of facts". The reference gives Exodus and Leviticus, and Numbers and Deuteronomy, overlapping ranges, and its rule is that it does not decide the direction between them; the council's rules (d01 rule 3, d04 R6, d07 R2, d10 rule 10) require a basis from the texts. The texts give one: Exod 19:1-5 is spoken on the arrival at Sinai, and Leviticus from the tent set up in the second year (Lev 1:1; Exod 40:17), its law given «בְּהַר סִינַי» (Lev 25:1; 26:46); Num 35 is among the commands of the plains of Moab after the fifth month of the fortieth year (Num 33:38; 35:1; 36:13), and Deuteronomy is spoken from the eleventh month (Deut 1:3), the song written «בַּיּוֹם הַהוּא» (31:22). A note of correction was added after section 5, and correcting lines appended to `leviticus/queue.jsonl` (Lev.25.23a) and `deuteronomy/queue.jsonl` (Deut.32.43a). The directions stand.
+6. **Passage numbers in three queue reasons.** The record's passages were renumbered before it was committed (the notes say so), and three queue lines kept the earlier numbers: 2Chr.7.19a cites "P39" (the passage is P37), Jer.2.4a "P28" (P25), Jer.16.16a "P31" (P28). A re-reader following them would open the wrong passage. Correcting lines appended to `2-chronicles/queue.jsonl` and `jeremiah/queue.jsonl` (2).
+
+Queue lines appended: 5 (leviticus 1, deuteronomy 1, 2-chronicles 1, jeremiah 2).
+
+Not corrected: the pair «גֵר וְתוֹשָׁב» (finding 2; section 3; H03) is cited as a pair of words, not quoted from a verse; every verse is quoted with its own pointing («גֵּר וְתוֹשָׁב», Lev 25:35).
+
+### Left open by the text (readings added)
+
+1. **O8, "the inheritance of YHWH" in 1 Sam 26:19 and 2 Sam 14:16; 20:19; 21:3.** The study counts 1 Sam 26:19 as the land (P17) and sets the three verses of 2 Samuel apart as the people (U0379). The text leaves each open, and the passages do not divide as the record divides them: «מֵהִסְתַּפֵּחַ בְּנַחֲלַת יְהוָה» is "from joining myself to the inheritance of YHWH" (the verb of joining a company, Isa 14:1), while 2 Sam 14:16 «לְהַשְׁמִיד ... מִנַּחֲלַת אֱלֹהִים» has the construction the study counts at 1 Sam 26:19 and stands beside «הַיּוֹרֵשׁ» and «עַל־פְּנֵי הָאֲדָמָה» (14:7); 20:19 is said of a city, and 21:3 «וּבָרְכוּ אֶת־נַחֲלַת יְהוָה» stands in a famine that ends «וַיֵּעָתֵר אֱלֹהִים לָאָרֶץ» (21:14). Added as O8; a note queued on 1Sam.26.17a.
+
+Queue lines appended: 1 (1-samuel).
+
+### Other findings (register)
+
+1. **rv2-d05-001.** Q02 (Deut 32:43 → Num 35:33) and Q04 (Jer 16:18 → Lev 18:27) rest on one shared verb root or on common words; Deut 21:1-9 stands as near to Deut 32:43 as Num 35:33 does. Link or observation, under the council's rule on links.
+2. **rv2-d05-002.** Isa 8:8 is counted as "named" on a reading the record keeps open (O3); within Isaiah the land is YHWH's only if Immanuel is YHWH, which Matt 1:23 discloses.
+3. **rv2-d05-003.** Deut 11:10-12 and Ps 119:19 do not meet the study's own stated test (the land named YHWH's, or its rest, defilement or sale), while the study sets apart Gen 23:4 and 1 Pet 2:11 for the same lack.
+
+### Handed-on matters
+
+U0111.H01 to H04 are sound, and none is repeated in the register. H01 (the Books and Includes) rests on the study's own count and states both options fairly; it will be affected by rv2-d05-002 and -003, which bear on three of its passages. H02 (the whole earth as YHWH's, Exod 19:5; Ps 24:1; 1 Cor 10:26) is properly a matter for the list: no entry holds it, and the clause «כִּי־לִי (כָּל־)הָאָרֶץ» is shared word for word. H03 (U0072, the sojourner) answers what the entry says was "not taken up" with the wording of Lev 25:23, 35, and does not close it. H04 (the land defiled by blood and by ways, against U0012 and U0444) names the passages on both sides and the entry's own note on Num 35:33-34.
+
+### Count for U0111
+
+Corrections: 6. Readings added: 1. Register entries: 3.
+
+---
