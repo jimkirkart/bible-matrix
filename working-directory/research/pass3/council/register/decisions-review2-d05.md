@@ -106,3 +106,48 @@ Each rule is stated once, with its reason, and applied alike to every entry of t
 - **Decision.** Not closed (rule 7). Ps 50:20 is neither counted nor set apart. It stands as undetermined, and the reading is handed on.
 - **Reason.** Each reading has its wording. Blood kin rests on the parallel «בְּבֶן־אִמְּךָ». The fellow member of the covenant rests on the setting of 50:16, where the one rebuked is «הָרָשָׁע» who takes «בְּרִיתִי» on his lips. The study counts Jer 9:3 on the second kind of reading with kinship "not excluded" (D02), so setting Ps 50:20 apart on the first alone was a resolution by preference. If it is counted, the psalm is placed by its heading «מִזְמוֹר לְאָסָף».
 - **Changed.** `concepts/U0170/record.md`: notes at D01 and in "Read and set apart". `concepts/U0170/handed-on.jsonl`: U0170.H08 (the same reading as d02's U0170.H07). No queue line.
+
+---
+
+## Register review2-d07 (member d07; studies U0117, U0116, U0064, U0070)
+
+### rv2-d07-001. U0117: the links of the Ezekiel formula «אֲנִי יְהוָה דִּבַּרְתִּי וְעָשִׂיתִי», retyped rather than weighed
+
+- **Decision.** Option 2 (rule 1). The three links Ezek.22.13a>L0, Ezek.36.33a>L1 and Ezek.37.11a>L0 are not retyped. They are removed as textual links, and the four places are recorded under the expression, with an observation.
+- **Reason.** The formula is Ezekiel's own seal on oracles about different subjects: the cedar and the lowly tree (17:24), Jerusalem's blood (22:14), the land rebuilt (36:36) and the dry bones (37:14). The shorter «אֲנִי יְהוָה דִּבַּרְתִּי» stands in many more places (5:13, 15, 17; 21:22, 37; 26:14; 30:12; 34:24), and «דִּבַּרְתִּי בָּאָה וְעָשִׂיתִי» stands in 24:14. Nothing in 22:14 or 36:36 points to 17:24 beyond the formula. Option 3's marks are real, but 37:14 keeps the subject of 36:24-28, and that relation is already held in a link of its own, Ezek.37.11a>L1 (37:14 «וְנָתַתִּי רוּחִי בָכֶם» → 36:27 «וְאֶת־רוּחִי אֶתֵּן בְּקִרְבְּכֶם»). The formula link adds only the formula. Retyping a forbidden kind by reading means weighing the relation, not renaming it. The study treats «לֹא נָפַל דָּבָר» the same way (O6). The passages stay counted; their concept links rest on the expression, not on these textual links.
+- **Changed.** `concepts/U0117/record.md`: note at Q-C2 (for Q-C1 and Q-C2). `ezekiel/queue.jsonl`: lines on Ezek.22.13a, Ezek.36.33a and Ezek.37.11a.
+
+### rv2-d07-002. U0117 (for the list): passages of the entry's Includes set aside without handing on (Ezra 1:2-11; 3:10-11)
+
+- **Decision.** For jim: I recommend no change to the entry. Ezra 1:2-11 is counted as the Includes state, and concept links are queued on the passages whose own words carry the fulfilment. Ezra 3:10-11 is not closed (rule 7). It stands as undetermined, with both readings recorded, and is handed on.
+- **Reason.**
+  - Ezra 1:1 frames the account as the completing of the word through Jeremiah. Ezra 1:5 repeats the stirring that 1:1 names as the means («לְכֹל הֵעִיר הָאֱלֹהִים אֶת־רוּחוֹ»; held, Ezra.1.5a>L0). Ezra 1:7-11 tells the vessels brought up in the verb of Jer 27:22, «הַכֹּל הֶעֱלָה שֵׁשְׁבַּצַּר» / «וְהַעֲלִיתִים» (held allusion, Ezra.1.7b>L4). So these passages show the word come to pass in the account (rule 2). The study gave no reason for leaving them out, and it reads the Includes as the list gives them (d07 R4).
+  - Ezra 3:11 reports at the founding of the house the very cry that Jer 33:11 foretells for the house of YHWH, «הוֹדוּ ... כִּי־טוֹב ... כִּי־לְעוֹלָם חַסְדּוֹ», and the Ezra analyst holds it as a fulfilment (Ezra.L.a2). Against that, the narrator ties the song to David's order («עַל־יְדֵי דָּוִיד», 3:10), and the refrain is the common one (1 Chr 16:34, 41; 2 Chr 5:13; 7:3; Ps 106:1; 107:1; 118:1; 136). The text admits both readings, and the study closed the matter by its own reading.
+- **Changed.** `concepts/U0117/record.md`: notes at passage 199 and at O17. `concepts/U0117/handed-on.jsonl`: U0117.H6. `ezra/queue.jsonl`: concept links on Ezra.1.5a and Ezra.1.7b. No line on Ezra.3.10a while the reading is open.
+
+### rv2-d07-003. U0116: test B applied unevenly to "what YHWH spoke" through the prophets (2 Kgs 17:7-23)
+
+- **Decision.** Option 1 (rule 3, with rule 6). 2 Kgs 17:7-23 is counted under test B, and concept links are queued. The relation to U0301 (item 4, F7) stays open.
+- **Reason.** The passage has every element of test B as written:
+  - the evil sent: «וַיְסִרֵם מֵעַל פָּנָיו» (17:18; cf. 17:20);
+  - its ground in the rejected law and covenant: «וַיִּמְאֲסוּ אֶת־חֻקָּיו וְאֶת־בְּרִיתוֹ» (17:15); «וַיַּעַזְבוּ אֶת־כָּל־מִצְוֺת» (17:16);
+  - the evil named as what YHWH spoke: «כַּאֲשֶׁר דִּבֶּר בְּיַד כָּל־עֲבָדָיו הַנְּבִיאִים» (17:23), where that word was a warning to keep «כְּכָל־הַתּוֹרָה» (17:13).
+  The study counts 2 Kgs 24:2-4, Jer 40:2-3 and Zech 1:2-6 on the same kind of naming, so its exclusion here applied a narrower test at one passage only. Option 2 would rewrite the test after the count. A passage may meet the tests of two related concepts, so counting it does not decide item 4. 2 Kings lies outside the entry's Books, as 2 Kgs 22 and 24 already do. The widening is handed on in item 8, and the lines stand (rule 6).
+- **Changed.** `concepts/U0116/record.md`: notes at "Examined and not admitted" (2 Kgs 17:7-23) and at F7. `2-kings/queue.jsonl`: concept links on 2Kgs.17.13a, 2Kgs.17.16a and 2Kgs.17.21a.
+
+### rv2-d07-004. U0064: second concept links on passages of the contained U0128 (rule 5 of review 1)
+
+- **Decision.** Option 3 (rule 5). None of the six passages gets a second link to U0064. The queued lines on Deut.7.6b, Deut.14.1a, Deut.14.21a, Deut.26.16b, Deut.28.7a and 1Pet.2.9a are not applied, and the study counts the passages apart, as passages of U0128.
+- **Reason.** "A holy people to YHWH your God" is U0128's own form. Its Original terms give «עַם קָדוֹשׁ» with exactly Deut 7:6; 14:2, 21; 26:19; 28:9. Its Description is God setting a people apart "to himself", and its Includes name these verses and 1 Pet 2:9. So the «לַיהוָה» of these verses belongs to U0128's form. It is not the «קֹדֶשׁ לַיהוָה» of U0064's name, which the entry gives for things set apart (Exod 28:36; Ezra 8:28; Zech 14:20-21). What U0064 names beyond U0128 is YHWH's own holiness and the holiness he sets on places, times and things. None of the six has either in its own words. Option 2 would give a second link for the same words that U0128 names, which rule 5 exists to prevent. Exod 19:5-6 stays as the merged record Exod.P3.CON15 holds it, and the list names Exod 19:6 in U0064's Includes. No removal is queued.
+- **Changed.** `concepts/U0064/record.md`: note at T3. `deuteronomy/queue.jsonl`: five lines; `1-peter/queue.jsonl`: one line. Each line corrects the study's line and asks for a U0128 link where none holds the passage.
+
+### rv2-d07-005. U0070 (for the list): the new cart of 1 Chr 13:7, included and excluded in the same entry
+
+- **Decision.** For jim: I recommend option 1. P059 keeps 1 Chr 13:7. I recommend that the exclusion be worded: "Excludes worship devised by man's zeal as a form of the approach (the new cart of 1 Chr 13:7 stands in the concept only as its breach, named in 15:13)".
+- **Reason.** The Includes name 1 Chr 13 and 15 "as a contrast joined by pereṣ", and the text itself draws the contrast between the cart and the shoulder:
+  - «בַּכָּתֵף יִשָּׂאוּ» (Num 7:9);
+  - «לֹא לָשֵׂאת אֶת־אֲרוֹן הָאֱלֹהִים כִּי אִם־הַלְוִיִּם» (1 Chr 15:2);
+  - «כִּי־לֹא דְרַשְׁנֻהוּ כַּמִּשְׁפָּט» (15:13);
+  - «בִּכְתֵפָם בַּמֹּטוֹת» (15:15).
+  Option 2 would cut from the account the first term of the contrast that the Includes name. The exclusion is kept in its purpose, to keep out man-devised worship as a way of approach. The study did not hand the matter on, and this entry stands as its handing-on (d04 R5).
+- **Changed.** `concepts/U0070/record.md`: note at "What the entry excludes". No queue line.
