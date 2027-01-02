@@ -35,3 +35,24 @@ Judgements that shaped the reading, with their basis, are in the record. Two tha
 1. Deuteronomy, Jeremiah, Leviticus and the Psalms join the covenant of Horeb to the oath to the fathers (Deut 7:12; 29:11-12; Jer 11:4-5; Lev 26:42-45). The study keeps the covenant of Horeb as its object and records each join as a relation to U0013/U0014/U0023, with the wording, instead of drawing the fathers' covenant into it.
 2. Where a passage names "the covenant" and the text does not show which covenant, the passage is recorded as undecided (section 9 of the record) or set aside (section 10), never counted in by preference.
 
+
+## Stages 3 to 5: the record written (2027-01-02)
+
+- `record.md` holds 110 passages (index in its section 7) and the group G1 (44 occurrences of the designation of the ark). Numbering P001-P126 has gaps; P007 and P039 are cross-references only; P080 (2 Kgs 13:23) is recorded for the merged record and excluded.
+- Words and expressions: section 4 (32 items). Timeline: section 5. Relations: section 6 (23 items). Divergent readings: section 9 (D1-D15). Not included, with reasons: section 10.
+- Matrix testing was done with `/home/user/scratch/study-04/ml.py <book> ch.v [filter]`; links found holding are cited by id in section 6. Links Galatians 3:10 and Romans 9:25-26 were not re-tested.
+- To resume: reread sections 9 and 13 of the record and `handed-on.jsonl`; nothing of the reading is left undone.
+
+## Stage 6: handed on, queued, facts (2027-01-02)
+
+- `handed-on.jsonl`: 9 matters, H-U0921-01 to 09.
+- Queue: 23 lines appended (phase "concept study U0921") to psalms (6), jeremiah (4), 2-kings (1), galatians (1), acts (1), 2-corinthians (1), exodus (1), joshua (1), judges (3), deuteronomy (2), daniel (2). Passage ids were checked against each book's `pass3/prep/matrix.md`. Script: `/home/user/scratch/study-04/q.py` (do not run again: it appends).
+- Facts: signatures (2027-01-02, 02:32 UTC) on Exod, Lev, Num, Deut, Josh, Judg, Ps, 1Kgs, 2Kgs, 2Chr, Ezra, Neh, Hos, Amos, Jer, Ezek, Dan, Hag, Zech and order.canon_fact, after reading each basis verse. Not signed (tradition-based; only their place after the Old Testament was used): Mal, Heb, 1Pet, Matt, Mark, Rev, and the other New Testament books. The first signing commit (fe17593) rewrote the file with two-space indentation; commit 01c036e restored the one-space indentation, so the net change is the signatures alone.
+
+## Next concept
+
+U0471 (the covenant word of the exodus, Hag 2:5), waiting at number 9 in the order of studies: it lies beneath U0921, and its passage (Hag 2:4-5 with 1 Kgs 8:9 and Exod 34:27) was read here, with the absence of Hag 2:5a from the Greek. U0013, U0023, U0135, U0305 and U0413 are already being studied.
+
+## Prayer at the close
+
+Prayed in thanks for the reading, and that what is recorded here may be true to the text and that any error in it be found and corrected by the reviews.
