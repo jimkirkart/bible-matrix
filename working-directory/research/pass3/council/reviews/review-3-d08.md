@@ -256,3 +256,52 @@ None. The open matters (the agent of the passive, John 19:11, 16, Matt 26:24) ar
 **Handed-on matters.** H01-H05 are sound. H01 names the widening of the Books that the 34 lines rest on. H02 and H03 join open matters already held in Mark and John. H04 rightly leaves the placement under U0560 to d12 question 28, and H05 joins U0828.H05. The reading of the Excludes "Betrayal as Judas' act only" as a way of reading, not a set of passages, is not handed on. It follows both merged records, which already hold Judas' passages, and the Excludes' own reason ("the passive and 'as it is written' set it within God's purpose"), so I judge it sound and do not enter it.
 
 **Count for U0788:** corrections 0; readings added 0; register entries 1.
+
+---
+
+## U0394. Confession of sin, the people's and the fathers', with God declared righteous
+
+Analyst s-U0394 (A07). Committed 09:41-09:45 on 2027-01-02, under the rules of reviews 1 and 2 (its notes record reading the rules at the head of every decision file of both reviews).
+
+**What I read.**
+- The study: record.md (all sections), notes-s-U0394.md, handed-on.jsonl (U0394.H01-H09), and its 15 queue lines (12 concept lines, 3 reading lines). Each passage id was checked by script against the book's matrix, and the span it names printed.
+- In plain.md: Dan 9:5, 9-10; Ezra 9:6-7; Neh 1:6-7; 9:2; Ps 106:35-36 (the quotations that cross a verse break or carry a ketiv).
+- The Greek Old Testament (CCAT): Dan 6:11-12 (OG), Dan 6:11 (Theodotion), 2 Esdr 10:11, Ps 78:8, Bar 1:15-17.
+- The links of section 5 in the books' links.jsonl: Lev.P3.link.r70-r73, Ezra.L.r19, Neh.L.new.5, 7, 8, Dan.P3.link.a1, a2; and the dates of Lev, 1 Kgs, 2 Chr, Dan, Jer, Lam, Ps, Ezra and Neh in facts/order-of-writing.json.
+- The rules of decisions-review2-d05 (rules 1-7) and the agreed rules of decisions-review2-d07.
+
+**What holds.**
+- Every Hebrew, Aramaic and Greek quotation stands in plain.md or the CCAT text as quoted. The quotations of Dan 9:9-10 and Ps 106:35-36 run across the verse break as the text does. The ketiv of Dan 9:5 «והרשענו» is printed as the edition has it, with the qere marked.
+- The counts agree with section 2: 12 lines + 12 held + 15 counted with their prayer = 39; with 3 undetermined and 3 held-but-failing, 45.
+- The 12 concept lines match the "line" rows and their books. The 7 lines outside Daniel, Ezra and Nehemiah name H09 (agreed rule 5). Lev 26:40, 1 Kgs 8:47 and 2 Chr 6:37 are named in the entry's own decision (d08 "U0100 and U0394"). Jer 3:25, 14:20, Lam 1:18 and Ps 106:6 meet the Description in their own words.
+- Blocks within a prayer are counted with it and get no line, as decisions-review2-d05 rule 2 directs.
+- The open readings (D01-D03) give no link (agreed rule 3). Ezra 10:11, which a merged record holds, stays counted with its reading marked open (d02 rule 5). The study rightly does not treat Dan 6:11 and Ezra 10:11 alike, because the charge of maʿal stands in Ezra 10:10 and no sin stands at Dan 6:11.
+- The held passages that fail are kept and marked, with no removal queued (d08 rule 6(a)).
+- Directions hold:
+  - Daniel (605-530 BC) and Ezra (from 458) do not overlap, so Ezra 9:7 → Dan 9:7 and Neh → Dan stand by the order of writing.
+  - Daniel against 1 Kings (561-538) and Ps 106 against 1 Kings are rightly left unfixed (H07).
+  - 2 Chr → 1 Kgs is given on events told as past (agreed rule 6).
+- Baruch is read only for its usage and said not to be Scripture. The Aramaic sense argued without a lexicon is marked "citation needed".
+- The first hearers are kept apart from the New Testament texts of section 8, none of which is counted.
+- A small point that needs no change: P01's verse column gives Lev 26:40-42, while the passage Lev.26.40a runs 26:40-45. The line names the passage by id, and the verses given lie within it.
+
+### Plainly wrong (corrected)
+
+None.
+
+### Left open by the text (readings added)
+
+None. The place where test (a) is given without the fathers is a matter of how the test is applied, not of what the text leaves open, so it goes to the register.
+
+### Other findings (register)
+
+- **rv3-d08-007.** Dan 9:20 («וּמִתְוַדֶּה חַטָּאתִי וְחַטַּאת עַמִּי יִשְׂרָאֵל») is given test (a, e), and its queue line states that basis. Neh 1:6 is given test (a) and listed in section 3 among "the fathers joined to 'we'". Neither names the fathers' sin: Dan 9:20 names Daniel's and the people's, and Neh 1:6 names «וַאֲנִי וּבֵית־אָבִי». Both meet test (e) in their own words, so no count changes, but the stated ground is not test (a) as the study words it.
+
+**Handed-on matters.** H01-H09 are sound, and each gives its options with support.
+- H04 rightly hands on the departure from the Includes (Neh 13:18) rather than closing it (d05 rule 7).
+- H06 sends the failing held passages for jim.
+- H09 names the widening of the Books.
+
+I found no matter for the list that the study has not handed on.
+
+**Count for U0394:** corrections 0; readings added 0; register entries 1.

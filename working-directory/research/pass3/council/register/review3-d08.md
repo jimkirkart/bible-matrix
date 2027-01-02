@@ -80,3 +80,16 @@ Each entry is a finding of the review that is neither plainly wrong nor a readin
   1. *Count Acts 27:1 under T3.* Paul is a prisoner handed to a Roman officer, in the same custody as 28:17, which began with the handing over foretold at 21:11 «ὑπὲρ τοῦ ὀνόματος τοῦ κυρίου Ἰησοῦ» (21:13). *Support:* T3's "prisons, rulers"; the like case of 12:4.
   2. *Keep it set apart, and state the true ground as T3's "for Jesus' name".* Acts 27:1 gives no cause and names no one who hands Paul over for the name; it is a handing from one guard to another. *Support:* the wording of 27:1; T3's last words. The same ground would then have to be tested at 12:4 and 28:17.
 - **What would settle it.** The council's reading of T3's "for Jesus' name": whether it must stand in the passage's own words, or may be given by the account it belongs to (Acts 21:11-13; 12:1-3).
+
+---
+
+### rv3-d08-007. U0394: test (a) given at Dan 9:20 and Neh 1:6, where the fathers' sin is not named
+
+- **Study.** U0394, Confession of sin, the people's and the fathers', with God declared righteous (`concepts/U0394/record.md`, section 1 "Tests", section 2 rows P11 and P37, section 3 "The fathers joined to 'we'"; daniel/queue.jsonl line 105).
+- **Passages.** Dan 9:20 (Dan.9.20a) «וּמִתְוַדֶּה חַטָּאתִי וְחַטַּאת עַמִּי יִשְׂרָאֵל»; Neh 1:6 (Neh.1.5a) «וּמִתְוַדֶּה עַל־חַטֹּאות בְּנֵי־יִשְׂרָאֵל אֲשֶׁר חָטָאנוּ לָךְ וַאֲנִי וּבֵית־אָבִי חָטָאנוּ».
+- **The matter.** Test (a) is "the people's sin confessed together with their fathers' sin", with blocks of a prayer that joins the two counted with the prayer. Dan 9:20 is the narrative after the prayer, not a block of it, and names the confessor's and the people's sin only. Neh 1:6 names the sons of Israel, the speaker and «בֵּית־אָבִי». Both meet test (e) («וּמִתְוַדֶּה», the confession told as made), and Neh 1:5-7 is held by Neh.concept.11, so neither count changes. What is in question is the ground the record and the Dan.9.20a queue line state (decisions-review1-d04, R4; decisions-review2-d07, rule 4).
+- **Options.**
+  1. *State the ground as test (e) alone* for Dan 9:20, and for Neh 1:6 unless «בֵּית־אָבִי» is read as the fathers. Remove Neh 1:6 from the list of "the fathers joined to 'we'" in section 3. *Support:* the wording of both verses; «בֵּית־אָב» as the living household (Ezra 2:59 «בֵּית־אֲבוֹתָם»; Neh 7:61).
+  2. *Keep test (a) at Dan 9:20, as told of the prayer as a whole.* Dan 9:20 reports the confession of 9:4-19, which joins the people's and the fathers' sin (9:8, 16). *Support:* the rule of blocks in test (a); d05 rule 2 ("a verse within a speech that names the concept shows it with that speech"). For this option, the narrative has to be read as within the speech.
+  3. *Keep test (a) at Neh 1:6, reading «בֵּית־אָבִי» as the fathers' line, whose sin reaches back to Moses' day* (1:7 «אֲשֶׁר צִוִּיתָ אֶת־מֹשֶׁה»). *Support:* the expression names the line of descent; 1:7 confesses a breach of what was commanded from the beginning.
+- **What would settle it.** The council's reading of test (a)'s rule of blocks (whether it reaches a narrative verse after the prayer), and of «בֵּית־אָבִי» in Neh 1:6. If option 1 is taken, a correcting queue line to daniel line 105 on its stated basis.
