@@ -57,6 +57,7 @@ The order is that of the reference of facts (`facts/order-of-writing.md`). The P
 ### Deuteronomy
 
 - **P12. Deut 11:10-12** (Deut.11.10a). «אֶרֶץ אֲשֶׁר־יְהוָה אֱלֹהֶיךָ דֹּרֵשׁ אֹתָהּ תָּמִיד עֵינֵי יְהוָה אֱלֹהֶיךָ בָּהּ מֵרֵשִׁית הַשָּׁנָה וְעַד אַחֲרִית שָׁנָה». Described. "A land YHWH your God looks after; the eyes of YHWH your God are on it always". Not the word of ownership; the land as under YHWH's own care, watered from heaven and not by the foot, as Egypt is.
+  - *Decided in review 2 by d11, 2027-01-02 (register rv2-d05-003).* Set apart, not counted. The verse names YHWH's care for the land («דֹּרֵשׁ אֹתָהּ תָּמִיד עֵינֵי יְהוָה אֱלֹהֶיךָ בָּהּ»), and none of the marks of the study's test (the land called YHWH's, its rest, defilement or not being sold); the study applies its test alike (d04 R4). It belongs with the land given (U0020). The concept link on Deut.11.10a is not to be made (line appended to deuteronomy).
 - **P13. Deut 21:22-23** (Deut.21.22a). «וְלֹא תְטַמֵּא אֶת־אַדְמָתְךָ אֲשֶׁר יְהוָה אֱלֹהֶיךָ נֹתֵן לְךָ נַחֲלָה». Named (the land defiled).
 - **P14. Deut 24:1-4** (Deut.24.1a). «כִּי־תוֹעֵבָה הִוא לִפְנֵי יְהוָה וְלֹא תַחֲטִיא אֶת־הָאָרֶץ אֲשֶׁר יְהוָה אֱלֹהֶיךָ נֹתֵן לְךָ נַחֲלָה». Named. An "abomination before YHWH" that makes the land sin. Jer 3:1 takes it up (linked).
 - **P15. Deut 32:43** (Deut.32.43a). «כִּי דַם־עֲבָדָיו יִקּוֹם וְנָקָם יָשִׁיב לְצָרָיו וְכִפֶּר אַדְמָתוֹ עַמּוֹ». Named ("his land"). YHWH avenges the blood of his servants and makes atonement for his land, his people. LXX (Rahlfs) «καὶ ἐκκαθαριεῖ κύριος τὴν γῆν τοῦ λαοῦ αὐτοῦ» ("the Lord will cleanse the land of his people"). The atonement of the land by blood answers Num 35:33 «וְלָאָרֶץ לֹא־יְכֻפַּר לַדָּם ... כִּי־אִם בְּדַם שֹׁפְכוֹ». Not linked (queued, Q02).
@@ -68,6 +69,7 @@ The order is that of the reference of facts (`facts/order-of-writing.md`). The P
 ### 1 Samuel
 
 - **P17. 1 Sam 26:19** (1Sam.26.17a). «כִּי־גֵרְשׁוּנִי הַיּוֹם מֵהִסְתַּפֵּחַ בְּנַחֲלַת יְהוָה לֵאמֹר לֵךְ עֲבֹד אֱלֹהִים אֲחֵרִים». Named. To be driven from "the inheritance of YHWH" is to be told to serve other gods.
+  - *Decided in review 2 by d11, 2027-01-02 (register rv2-d05-004).* Held, not counted, while the referent of «נַחֲלַת יְהוָה» is open (O8): the same construct in 2 Sam 14:16; 20:19; 21:3 is placed otherwise by this study, U0130 and U0379, and the four are treated alike until the word study of נַחֲלָה assigns the sense at each (d10 rule 11; rule S2 of the decisions of review 2 by d11). The concept link on 1Sam.26.17a is held (line appended to 1-samuel); handed on as U0111.H06. Joel 4:2 «וְאֶת־אַרְצִי חִלֵּקוּ» (in P24) stays counted here for «אַרְצִי», and is counted in U0130 for the dividing.
 
 ### Psalms of David (placed in David's time by their superscriptions)
 
@@ -82,6 +84,7 @@ The order is that of the reference of facts (`facts/order-of-writing.md`). The P
 ### Isaiah
 
 - **P22. Isa 8:8** (Isa.8.5a). «וְהָיָה מֻטּוֹת כְּנָפָיו מְלֹא רֹחַב־אַרְצְךָ עִמָּנוּ אֵל». Named; reading open. The land is "your land, Immanuel". Whether «עִמָּנוּ אֵל» is the child of 7:14 addressed, or a cry "God with us" (8:10), is open (O3).
+  - *Decided in review 2 by d11, 2027-01-02 (register rv2-d05-002).* Held, not counted, while O3 is open: within Isaiah the verse names the land of the one addressed, and it is YHWH's land only on a reading of «עִמָּנוּ אֵל» that the text leaves open (7:14; 8:10); that Immanuel is God is what Matt 1:23 discloses, and it is not read back. The concept link queued on Isa.8.5a is held (line appended to isaiah), and the question is handed on (U0111.H05). Rule S2 of the decisions of review 2 by d11.
 - **P23. Isa 14:25** (Isa.14.24a). «לִשְׁבֹּר אַשּׁוּר בְּאַרְצִי וְעַל־הָרַי אֲבוּסֶנּוּ». Named. Assyria broken "in my land, on my mountains".
 
 ### Joel
@@ -139,6 +142,7 @@ The order is that of the reference of facts (`facts/order-of-writing.md`). The P
 ### A psalm with no date of its own
 
 - **P43. Ps 119:19** (Ps.119.17a). «גֵּר אָנֹכִי בָאָרֶץ אַל־תַּסְתֵּר מִמֶּנִּי מִצְוֺתֶיךָ». Described. A sojourner "in the land". No link; see section 8.
+  - *Decided in review 2 by d11, 2027-01-02 (register rv2-d05-003).* Set apart, not counted. «גֵּר אָנֹכִי בָאָרֶץ» has no «עִמָּךְ» and does not name the land as YHWH's; it stands as Gen 23:4 stands, which this study sets apart for that lack (d04 R4), and belongs with sojourning (U0018). The concept link on Ps.119.17a is not to be made (line appended to psalms).
 
 ### The passages that most plainly show the concept
 
@@ -158,6 +162,8 @@ Lev 25:23 (P07), Lev 18:24-28 (P03), Lev 26:34-35, 43 (P09, P10), with 2 Chr 36:
 - The land given as promise and possession (U0020), where the text does not say "mine" or name its rest, defilement or sale.
 
 43 passages in 18 books (Exodus 2, Leviticus 8, Numbers 1, Deuteronomy 4, Psalms 6, Joshua 1, 1 Samuel 1, Hosea 1, Isaiah 2, Joel 1, Jeremiah 4, Ezekiel 5, 1 Kings 1, 1 Chronicles 1, 2 Chronicles 2, Zechariah 1, Ezra 1, Nehemiah 1). Of these, 35 are outside the entry's one book (H01).
+
+*Decided in review 2 by d11, 2027-01-02 (register rv2-d05-002, -003, -004).* The count becomes 39 passages counted in 17 books (Exodus 2, Leviticus 8, Numbers 1, Deuteronomy 3, Psalms 5, Joshua 1, Hosea 1, Isaiah 1, Joel 1, Jeremiah 4, Ezekiel 5, 1 Kings 1, 1 Chronicles 1, 2 Chronicles 2, Zechariah 1, Ezra 1, Nehemiah 1), 31 outside Leviticus. Deut 11:10-12 (P12) and Ps 119:19 (P43) are set apart; Isa 8:8 (P22) and 1 Sam 26:19 (P17) are held while the readings they need are open (U0111.H05, H06). The count above is kept as the study wrote it.
 
 ## 3. Words and expressions that express the concept (provisional, for the word studies)
 
@@ -262,6 +268,8 @@ Appended to the book queues with phase "concept study U0111". Link lines:
 - Q02 deuteronomy, Deut.32.43a: add a link to Num 35:33 (Num.35.33a), kind repetition.
 - Q03 jeremiah, Jer.2.4a: add a link to Lev 18:25-28 (Lev.18.24a), kind: the law's words turned on Israel.
 - Q04 jeremiah, Jer.16.16a: add a link to Lev 18:27-28 (Lev.18.24a), naming Jer 2:7 and Lev 19:29 in the note.
+
+*Decided in review 2 by d11, 2027-01-02 (register rv2-d05-001).* Q02 and Q04 are not to be made as links; each is recorded as an observation with the wording at both ends. Q02: Deut 32:43 «וְכִפֶּר אַדְמָתוֹ עַמּוֹ» shares with Num 35:33 only the root כפר with blood, the land being «אֲדָמָה» and «אֶרֶץ»; Deut 21:1-9 joins the same root, the blood, the people and «הָאֲדָמָה» (21:1, 8), so the wording does not point to Num 35:33 alone. Q04: Jer 16:18 shares with Lev 18:27 only «תּוֹעֵבָה» and «אֶרֶץ», with other verbs (חלל, מלא); «מלא» with the land stands also in Lev 19:29 and Ezra 9:11. The thought shared is recorded; it does not show that Jeremiah or the Song takes up those words (rule S1 of the decisions of review 2 by d11; d01 rule 2, d07 R1, d10 rule 1). Q03 stands. Lines answering the study's lines and d05's correcting lines were appended to deuteronomy (Deut.32.43a) and jeremiah (Jer.16.16a).
 
 Notes and record lines:
 
