@@ -468,7 +468,9 @@ Handed on within H1.
 Tested and held: 2Sam.7.14b>L0; Ps.89.20a>L2, L3; 1Chr.17.10a>L2, L3 (as observation); 1Chr.28.6a>L0; Luke.1.30a>L1; Heb.1.5b>L0, L2; Heb.5.1b>L2; Matt.3.16a>L2; Mark.1.9b>L0; Rom.1.1b>L0 (as observation); Rev.1.4a>L1.
 
 Changes queued (phase "concept study U0157"), each in the book's `queue.jsonl`:
-- Concept links to U0157 on the passages P01-P22, with their spans and bases (22 passages; 32 passage ids).
+45 lines in all, in 12 books: 2-samuel 3, psalms 8, 1-kings 3, 1-chronicles 6, luke 4, hebrews 3, 2-corinthians 2, romans 1, matthew 1, mark 1, acts 5, revelation 8.
+- Concept links to U0157 on the passages P01-P22, with their spans and bases (22 passages; 31 passage ids).
+- Ps.2.7a>L0: correct the Argument on the rod (the son's rod in Ps 2:9, YHWH's rod on the son in 2 Sam 7:14); the direction is handed on (H5).
 - Ps.89.29a>L1: state both spans (the rod and blows of 89:33 with 7:14, and the kindness of 89:34 with 7:15) in Note and Argument.
 - 1Chr.22.9a>L2: give the wording of 1 Chr 22:10 at the later end.
 - 1Chr.28.6a>L1, L2: give the wording of 1 Chr 28:6 at the later end, and record that 28:6 is David's report of God's word with בָּחַר.
