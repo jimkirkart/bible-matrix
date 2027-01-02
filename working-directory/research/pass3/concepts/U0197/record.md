@@ -75,6 +75,7 @@ What each statement concerns is fixed by its context:
 
 The order is that of the reference of facts (order.sequence): Gen, Ps, Num, 1 Sam; then Heb, Rom.
 - The reference places Psalms as a book. Ps 110 is headed «לְדָוִד מִזְמוֹר» (110:1), so it cannot be older than David. It is listed where the book stands, and no argument in this record rests on its place.
+  - [Corrected in review 2 by d10, 2027-01-02: the record listed P002 Ps 110:4 before P003 Num 23:19 while stating that the psalm cannot be older than David. The standing council's rule (decisions of review 1, d01 rule 3; d07 R2) is that a psalm is placed by its heading or content where the text gives ground, with the basis stated. By its heading Ps 110 stands after Numbers (Num 1445-1406 BC in the reference; David's reign follows the judges and Saul, 1 Sam 16:13; 2 Sam 5:4). Read P002 after P003 and in the period of David. Its place against 1 Samuel is not fixed: the reference gives 1 Samuel an open range from 1050 BC that overlaps a psalm of David's time, and neither text names the other. No argument of the record changes, since no link joins Ps 110:4 to Numbers or 1 Samuel.]
 
 8 passage entries are counted, in 6 books. 3 of them (1 Sam 15:11, 29, 35) are held by the merged record 1Sam.concept.19. A concept link is queued for each of the other five. Gen 6:6-7 runs over two matrix passages, so a line is queued on each: 6 lines in all.
 
@@ -141,6 +142,7 @@ The order is that of the reference of facts (order.sequence): Gen, Ps, Num, 1 Sa
 - **Jer 42:10.** «כִּי נִחַמְתִּי אֶל־הָרָעָה אֲשֶׁר עָשִׂיתִי לָכֶם».
   - A past act of YHWH is the object, but it is introduced as "the evil" with אֶל, in U0185's form. It grounds the promise to build and plant, not the undoing of what he made. It fails test A and is counted in U0185 (P021 there).
   - The border is handed on (item 5).
+- **YHWH easing himself (Isa 1:24; Ezek 5:13), and Isa 57:6.** [Corrected in review 2 by d10, 2027-01-02: three verses with YHWH as subject of niphal or hithpael נחם are among the 37 with God as subject counted in "How the passages were found", but were not listed here, though section 1 says that each passage read and not counted is listed with the test it fails. They are: Isa 1:24 «הוֹי אֶנָּחֵם מִצָּרַי וְאִנָּקְמָה מֵאוֹיְבָי»; Ezek 5:13 «וַהֲנִחוֹתִי חֲמָתִי בָּם וְהִנֶּחָמְתִּי»; Isa 57:6 «הַעַל אֵלֶּה אֶנָּחֵם». In Isa 1:24 and Ezek 5:13 the verb stands beside vengeance and the spending of wrath (BDB's niphal sense "ease oneself, by taking vengeance", section 11). In Isa 57:6 it is a question over the offerings poured out to the idols, with no כִּי clause of a past act of YHWH and no general ground. All three fail test A (no past act of his own regretted) and test B (no negated relenting said as a general statement). Not counted.]
 - **Hos 13:14.** «נֹחַם יִסָּתֵר מֵעֵינָי».
   - The noun נֹחַם (BDB: "sorrow, repentance") is hidden from YHWH's eyes. The verse has no verb and no general ground, and its sense, judgement or promise, is open (U0279, handed-on 7). Not counted.
 - **Statements of an unchanging word or counsel without a relenting word.** These fail test B because no relenting word is negated. They are related (U0117, U0252), not counted, and handed on (item 4).
@@ -157,6 +159,7 @@ The order is that of the reference of facts (order.sequence): Gen, Ps, Num, 1 Sa
 - **The withdrawal of a good spoken, without נחם:** 1 Sam 2:30 and 13:13-14. They fail test A because they have no regret word. They are read in section 1 and section 9 as the book's own way of speaking of a good withdrawn.
 - **Human regret and repentance.**
   - Hebrew: Gen 24:67; 27:42; 37:35; 38:12; Exod 13:17; Judg 21:6, 15; 2 Sam 13:39; Job 42:6; Ps 77:3; 119:52; Jer 8:6; 31:15, 19; Ezek 14:22; 31:16; 32:31.
+  - [Corrected in review 2 by d10, 2027-01-02: the heading names regret and repentance only, but most of the Hebrew verses listed have a human subject being comforted or refusing comfort, or consoling himself: Gen 24:67 «וַיִּנָּחֵם יִצְחָק אַחֲרֵי אִמּוֹ»; 27:42 «מִתְנַחֵם לְךָ לְהָרְגֶךָ»; 37:35 «וַיְמָאֵן לְהִתְנַחֵם»; 38:12; 2 Sam 13:39; Ps 77:3; 119:52; Jer 31:15; Ezek 14:22; 31:16; 32:31. Regret or repentance is the sense in Exod 13:17; Judg 21:6, 15; Job 42:6; Jer 8:6; 31:19. The heading is to be read "Human subjects: regret, repentance, and being comforted". None is counted, as before.]
   - Greek: μεταμέλομαι in Matt 21:29, 32; 27:3; 2 Cor 7:8; and ἀμεταμέλητος in 2 Cor 7:10.
   - They give usage only (section 3). None is counted.
 - **Nothing in the New Testament says that God regrets.** The New Testament takes up only the not relenting (P007, P008).
@@ -231,7 +234,7 @@ Provisional judgements for the word studies:
 - **The removal of Saul, in later texts.** None of these uses the regret word. They take up the event, not the regret, and are recorded here because they show how later Scripture speaks of what 15:11, 35 regretted.
   - 2 Sam 7:15 «כַּאֲשֶׁר הֲסִרֹתִי מֵעִם שָׁאוּל»: 2Sam.7.14b>L0, corrected in Pass 3 (2Sam.L.c3) to point to 1 Sam 16:14, the departure of the spirit. It does not point to 15:11.
   - 1 Chr 10:13-14 (1Chr.10.13a>L1 → 1 Sam 13:13; >L3 → 15:23; >L4 → 28:17, completed in Pass 3): the cause is named as Saul's unfaithfulness, and the act as YHWH's turning of the kingdom to David.
-  - Acts 13:21-22 (Acts.13.16b>L4 → 1 Sam 13:14, quotation, corrected in Pass 3): «μεταστήσας αὐτόν».
+  - Acts 13:21-22 (Acts.13.16b>L4 → 1 Sam 13:14, quotation, corrected in Pass 3): «μεταστήσας αὐτόν». [Corrected in review 2 by d10, 2027-01-02: "quotation" is the link's former kind. The Pass 3 record (acts/pass3/links.jsonl, Acts.13.16b>L4) retyped it to "explicit citation (mixed quotation)".]
   - 1 Kgs 11:29-31 (1Kgs.11.29a>L1 → 1 Sam 15:28, callback, holds): the tearing of a kingdom in the same words.
   - 2Sam.3.6a>L0 → 1 Sam 15:28 was removed in Pass 3 (2Sam.L.r3).
 
@@ -254,6 +257,11 @@ Provisional judgements for the word studies:
   - At 15:29 Targum Jonathan expands the verse with a plea it puts in Saul's mouth, that he repent and be forgiven and his sons reign, and with the answer that the decree is already given. At Num 23:19 Onqelos sets man's word, spoken falsely, against God's word.
   - This shows how Jewish reception read the two sides: as YHWH's "turning back in his Memra" from his act, and his not turning back from what he has said or decreed. It does not decide what the Hebrew means.
 - **F. 1 Sam 19:24, in the second half of 1Sam.ho.9.** MT «וַיִּתְנַבֵּא גַם־הוּא לִפְנֵי שְׁמוּאֵל» against Rahlfs «καὶ ἐπροφήτευσεν ἐνώπιον αὐτῶν» ("before them"). Section 9 reads it.
+- **G. «נֵצַח יִשְׂרָאֵל» (1 Sam 15:29).** [Added in review 2 by d10, 2027-01-02.] The record renders the name "the Glory of Israel". The sense of נֵצַח here is left open by the text, and it bears on the ground of the not relenting.
+  - (i) Eminence or glory: 1 Chr 29:11 sets «וְהַנֵּצַח» among YHWH's attributes, «הַגְּדֻלָּה וְהַגְּבוּרָה וְהַתִּפְאֶרֶת וְהַנֵּצַח וְהַהוֹד».
+  - (ii) Enduring or perpetuity, "the Enduring One of Israel": the noun's common use is duration, «לָנֶצַח» (Isa 57:16 «וְלֹא לָנֶצַח אֶקְּצוֹף»; Isa 34:10 «לְנֵצַח נְצָחִים»; Ps 13:2 «עַד־אָנָה יְהוָה תִּשְׁכָּחֵנִי נֶצַח»), and Lam 3:18 «אָבַד נִצְחִי וְתוֹחַלְתִּי מֵיְהוָה» uses it of endurance. On this reading the name itself states the ground of 15:29, that he does not change.
+  - (iii) Targum Jonathan's «מָרֵי נִצְחָנֵיה דְיִשְׂרָאֵל» (section 3) takes it as victory (tier 5, an outside reading).
+  - BDB (library copy, section 11, entry n.et.ab) gives for נֵצַח "eminence, enduring, everlasting, perpetuity", which covers (i) and (ii); the abridged copy names no verse. Rahlfs has no counterpart (reading A). The wording does not decide between (i) and (ii).
 
 ## 9. Findings on the open questions of the entry
 
@@ -268,6 +276,7 @@ Provisional judgements for the word studies:
   - Where 1 Samuel speaks of a good once spoken and now withdrawn, it does so without נחם (2:30; 13:13-14). When it uses נחם (15:11, 35), its object is the making of Saul king.
   - Both Gen 6:6 and 1 Sam 15:35 join the regret to grief: «וַיִּתְעַצֵּב אֶל־לִבּוֹ», and Samuel's mourning, which YHWH takes up in 16:1.
   - 1 Samuel never cites Jer 18. Its first hearers could not have read 15:11 by Jer 18:10, which is later in the reference of facts.
+    - [Corrected in review 2 by d10, 2027-01-02: the reference of facts does not place Jer 18 after 1 Samuel. It gives 1 Samuel the range 1050 BC with an open end (1 Sam 27:6 presupposes the divided kingdom) and Jeremiah 605 BC with an open end, and it lists the pair 1Sam-Jer among the overlapping pairs, for which "this reference does not decide" the direction (order.rule; decisions of review 1, d07 R2, d10 rule 10). The support of this reading is to be read as: 1 Samuel does not cite Jer 18 and does not use its form (עַל + the good spoken, in the future); whether the first hearers of the book of 1 Samuel had Jeremiah's words is not decided by the reference, and the texts give no basis either way. Those who heard the events of 1 Sam 15 in Saul's day plainly did not. The same sentence in handed-on item 1 is corrected by an appended line in handed-on.jsonl.]
   - On this reading nothing in the list changes.
 - **The study's reading inclines to two concepts.** The inclination rests on the form, and on 1 Samuel's own way of speaking of the good withdrawn. It is recorded here and not decided. Item 1 gives the options in full.
 
