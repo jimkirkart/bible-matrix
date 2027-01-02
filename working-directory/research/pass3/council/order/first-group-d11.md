@@ -108,3 +108,119 @@ Passages:
 - Ezek 33:11 (WLC): «חַי־אָנִי נְאֻם אֲדֹנָי יְהוִה אִם־אֶחְפֹּץ בְּמוֹת הָרָשָׁע כִּי אִם־בְּשׁוּב רָשָׁע מִדַּרְכּוֹ וְחָיָה», "As I live, declares the Lord YHWH, I have no delight in the death of the wicked, but in the wicked turning from his way and living": God's oath declaring why He acts (link held by 2Pet.P3.concept.25).
 - 2 Pet 3:9 (SBLGNT): «ἀλλὰ μακροθυμεῖ εἰς ὑμᾶς, μὴ βουλόμενός τινας ἀπολέσθαι ἀλλὰ πάντας εἰς μετάνοιαν χωρῆσαι», "but he is patient toward you, not willing that any should perish but that all should come to repentance".
 Reason: The centre of the concept, that the Lord does not will the perishing of any but their repentance, is God's own sworn declaration of His will in Ezek 33:11, which 2 Pet 3:9 takes up in its wording; the Exod 34:6 relation stays an observation and the selection does not rest on it.
+
+### U0745. New heavens and a new earth (καινοὶ οὐρανοὶ καὶ γῆ καινή); "Behold, I make all things new" (ἰδοὺ καινὰ ποιῶ πάντα)
+
+Selected.
+Passages:
+- Isa 65:17 (WLC): «כִּי־הִנְנִי בוֹרֵא שָׁמַיִם חֲדָשִׁים וָאָרֶץ חֲדָשָׁה», "For behold, I am creating new heavens and a new earth": God's own declaration (explicit citation in 2 Pet 3:13).
+- Rev 21:5-6 (SBLGNT): «Καὶ εἶπεν ὁ καθήμενος ἐπὶ τῷ θρόνῳ· Ἰδοὺ καινὰ ποιῶ πάντα ... ἐγὼ τὸ Ἄλφα καὶ τὸ Ὦ, ἡ ἀρχὴ καὶ τὸ τέλος», "And the one seated on the throne said, Behold, I make all things new ... I am the Alpha and the Omega, the beginning and the end".
+Reason: The concept is named in words that God Himself speaks from the throne, joined at once to His declaration of who He is (Rev 21:5-6), and its 2 Peter part is God's promise in His own first-person words (Isa 65:17; 66:22).
+
+### U0748. Power is brought to completion in weakness (ἡ γὰρ δύναμις ἐν ἀσθενείᾳ τελεῖται)
+
+Selected.
+Passages:
+- 2 Cor 12:8-9 (SBLGNT): «τρὶς τὸν κύριον παρεκάλεσα ... καὶ εἴρηκέν μοι· Ἀρκεῖ σοι ἡ χάρις μου· ἡ γὰρ δύναμις ἐν ἀσθενείᾳ τελεῖται», "three times I called on the Lord ... and he has said to me, My grace is enough for you, for power is brought to completion in weakness".
+Reason: The name and centre of the concept are the Lord's own answer to Paul, which the 2 Corinthians record calls the centre of the letter's boast (2Cor.CO3), and in which He states how and why He acts, His power completed in weakness; that the word is spoken by the Lord Christ to one man is recorded in the notes as a point the council may weigh.
+
+### U0749. Building up (οἰκοδομή): "let all things be done unto edifying" (πάντα πρὸς οἰκοδομὴν γινέσθω)
+
+Not selected.
+Reason: The passages are Paul's teaching on building up the church (1 Cor 3; 8; 10; 14), not God's own statement.
+
+### U0750. The authority the Lord gave for building up and not for tearing down (ἡ ἐξουσία ... εἰς οἰκοδομὴν καὶ οὐκ εἰς καθαίρεσιν)
+
+Not selected.
+Reason: The passages are Paul's words on the authority the Lord gave him (2 Cor 10:8; 13:10), reported by Paul, with no word of God quoted.
+
+### U0752. The body is for the Lord, and the Lord for the body (τὸ δὲ σῶμα ... τῷ κυρίῳ, καὶ ὁ κύριος τῷ σώματι)
+
+Not selected.
+Reason: The passages are Paul's teaching on the body and sexual conduct (1 Cor 6:12-20; 7), not God's own statement.
+
+### U0753. Ye are bought with a price (ἠγοράσθητε γὰρ τιμῆς)
+
+Not selected.
+Reason: The passages are Paul's statements that the believers were bought (1 Cor 6:20; 7:23; 2 Pet 2:1), not God's own declaration.
+
+### U0754. Adam and Christ: in Adam ... in Christ (ἐν τῷ Ἀδὰμ ... ἐν τῷ Χριστῷ); the last Adam (ὁ ἔσχατος Ἀδάμ); a type of the one to come (τύπος τοῦ μέλλοντος)
+
+Not selected.
+Reason: The passages are Paul's argument on Adam and Christ (Rom 5:12-21; 1 Cor 15:21-49), with Gen 2:7 and 5:3, which are narrative, not God's own declaration.
+
+### U0755. The last enemy to be brought to nothing is death (ἔσχατος ἐχθρὸς καταργεῖται ὁ θάνατος)
+
+Undecided.
+Passages:
+- Hos 13:14 (WLC): «מִיַּד שְׁאוֹל אֶפְדֵּם מִמָּוֶת אֶגְאָלֵם אֱהִי דְבָרֶיךָ מָוֶת אֱהִי קָטָבְךָ שְׁאוֹל», "From the hand of Sheol I will ransom them, from death I will redeem them; where are your plagues, O death? where is your sting, O Sheol?": God speaking in the first person.
+- 1 Cor 15:54-55 (SBLGNT): «τότε γενήσεται ὁ λόγος ὁ γεγραμμένος· Κατεπόθη ὁ θάνατος εἰς νῖκος. ποῦ σου, θάνατε, τὸ νῖκος; ποῦ σου, θάνατε, τὸ κέντρον;», "then shall come to pass the word that is written, Death is swallowed up in victory. Where, O death, is your victory? Where, O death, is your sting?"; Isa 25:8 (WLC): «בִּלַּע הַמָּוֶת לָנֶצַח ... כִּי יְהוָה דִּבֵּר», "he has swallowed up death for ever ... for YHWH has spoken".
+Reason: For selection: the last enemy's end is stated in 1 Cor 15:54-55 in words God Himself speaks in Hos 13:14 and that Isa 25:8 says YHWH has spoken. Against: the concept is built on Paul's verb καταργέω over many objects, and whether it holds one concept is open (d11, section 23); Isa 25:8 is the prophet's word about God, and Hos 13:14 stands beside «נֹחַם יִסָּתֵר מֵעֵינָי», "compassion is hidden from my eyes", so that it may be read as a threat and not as God's declaration of His purpose, which the concept study must weigh.
+
+### U0756. The Lord's supper (κυριακὸν δεῖπνον): the sharing in the blood and body of Christ, and the new covenant in his blood
+
+Selected.
+Passages:
+- 1 Cor 11:23-25 (SBLGNT): «Ἐγὼ γὰρ παρέλαβον ἀπὸ τοῦ κυρίου ... Τοῦτό μού ἐστιν τὸ σῶμα τὸ ὑπὲρ ὑμῶν ... Τοῦτο τὸ ποτήριον ἡ καινὴ διαθήκη ἐστὶν ἐν τῷ ἐμῷ αἵματι», "For I received from the Lord ... This is my body which is for you ... This cup is the new covenant in my blood": the Lord's own words to his disciples.
+- Jer 31:31, 33 (WLC): «הִנֵּה יָמִים בָּאִים נְאֻם־יְהוָה וְכָרַתִּי ... בְּרִית חֲדָשָׁה ... וְהָיִיתִי לָהֶם לֵאלֹהִים וְהֵמָּה יִהְיוּ־לִי לְעָם», "Behold, days are coming, declares YHWH, when I will cut ... a new covenant ... and I will be their God and they shall be my people" (link held by 1Cor.P3.CON18).
+Reason: The centre of the concept is the words the Lord spoke at the supper, received from him and handed on, in which he states why he gives his body and blood ("for you", "the new covenant in my blood"), and they take up God's own declaration of the new covenant (Jer 31:31-33); the selection rests on reading the Lord Jesus' words as God's speaking to His people (Heb 1:1-2; John 12:49), which the notes record.
+
+### U0757. "All things are lawful unto me" (Πάντα μοι ἔξεστιν), and the right (ἐξουσία) given up for others; conscience
+
+Not selected.
+Reason: The passages are Paul's teaching on rights and conscience (1 Cor 6; 8-10), not God's own statement.
+
+### U0758. The mystery (μυστήριον) hidden from the ages and now made known
+
+Not selected.
+Reason: The passages are the apostles' account of the mystery God has made known (1 Cor 2:7; Rom 16:25-26; Eph 3; Col 1:26-27; 1 Tim 3:16), words about God's purpose and not God's own statement of it.
+
+### U0759. "Ye are Christ's; and Christ is God's" (ὑμεῖς δὲ Χριστοῦ, Χριστὸς δὲ θεοῦ); "that God may be all in all" (ἵνα ᾖ ὁ θεὸς πάντα ἐν πᾶσιν)
+
+Not selected.
+Reason: The passages are Paul's teaching on the order of belonging and the end (1 Cor 3:21-23; 11:3; 15:24-28), with Ps 8:7, the psalmist's words, not God's own declaration.
+
+### U0760. The fashion of this world passeth away (παράγει γὰρ τὸ σχῆμα τοῦ κόσμου τούτου); the time is short
+
+Not selected.
+Reason: The passages are Paul's words on the passing age (1 Cor 7:29-31; 10:11), not God's own statement.
+
+### U0761. They twain shall be one flesh (ἔσονται οἱ δύο εἰς σάρκα μίαν): what God hath joined together (ὃ ὁ θεὸς συνέζευξεν)
+
+Undecided.
+Passages:
+- Mark 10:6, 9 (SBLGNT): «ἀπὸ δὲ ἀρχῆς κτίσεως ἄρσεν καὶ θῆλυ ἐποίησεν αὐτούς ... ὃ οὖν ὁ θεὸς συνέζευξεν ἄνθρωπος μὴ χωριζέτω», "but from the beginning of creation he made them male and female ... what therefore God has joined together, let man not separate": Jesus' words to the Pharisees.
+Reason: For selection: the words of Jesus, which the text presents as God speaking to His people (Heb 1:1-2), declare what God did from the beginning and that it is God who joins the two. Against: the words are a ruling on divorce, a command on man's conduct that names God's act only as its ground, and the rest of the concept (1 Cor 6:16; 7) is Paul's instruction, with Gen 2:24, which is not spoken by God in Genesis.
+
+### U0762. Always bearing about in the body the dying of Jesus, that the life also of Jesus might be made manifest (τὴν νέκρωσιν τοῦ Ἰησοῦ ... ἵνα καὶ ἡ ζωὴ τοῦ Ἰησοῦ ... φανερωθῇ); God who raises the dead
+
+Not selected.
+Reason: The passages are Paul's account of the apostles' sufferings and trust in God who raises the dead (2 Cor 1:8-10; 4:7-14), with the psalmist's words (Ps 116:10; 118:17-18), not God's own declaration.
+
+### U0763. The Lord is that Spirit (ὁ δὲ κύριος τὸ πνεῦμά ἐστιν); where the Spirit of the Lord is, there is liberty
+
+Not selected.
+Reason: The passages are Paul's words on the Lord and the Spirit (2 Cor 3:16-18), adapting the narrative of Exod 34:34, not God's own statement.
+
+### U0764. Beholding with unveiled face the glory of the Lord, we are being changed into the same image (ἀνακεκαλυμμένῳ προσώπῳ τὴν δόξαν κυρίου κατοπτριζόμενοι τὴν αὐτὴν εἰκόνα μεταμορφούμεθα)
+
+Not selected.
+Reason: The passages are Paul's teaching on beholding the Lord's glory (2 Cor 3:7-4:6); the one word of God within them, «ἐκ σκότους φῶς λάμψει» (4:6), is recalled as God's creative command, not as a declaration of who He is or why He acts.
+
+### U0765. Reconciliation (καταλλαγή): God reconciling the world to himself in Christ; reconciled to God through the death of his Son, having made peace through the blood of his cross
+
+Undecided.
+Passages:
+- 2 Cor 6:2 (SBLGNT): «λέγει γάρ· Καιρῷ δεκτῷ ἐπήκουσά σου καὶ ἐν ἡμέρᾳ σωτηρίας ἐβοήθησά σοι», "For he says, In an acceptable time I heard you, and in a day of salvation I helped you", from Isa 49:8 (WLC): «כֹּה אָמַר יְהוָה בְּעֵת רָצוֹן עֲנִיתִיךָ וּבְיוֹם יְשׁוּעָה עֲזַרְתִּיךָ», "Thus says YHWH: in a time of favour I have answered you, in a day of salvation I have helped you".
+- 2 Cor 5:20 (SBLGNT): «ὡς τοῦ θεοῦ παρακαλοῦντος δι’ ἡμῶν· δεόμεθα ὑπὲρ Χριστοῦ, καταλλάγητε τῷ θεῷ», "as though God were appealing through us: we beg on behalf of Christ, be reconciled to God".
+Reason: For selection: the 2 Corinthians passage sets the reconciliation in God's own word of Isa 49:8, which He speaks in the first person, and says that God Himself appeals to the people through the apostles. Against: the appeal is made through ambassadors, not spoken by God directly; Isa 49:8 is addressed to the servant and gives the time of salvation, not the reconciliation itself; and the rest of the concept (Rom 5; Eph 2; Col 1) is the apostles' teaching about God's act.
+
+### U0766. He hath made him to be sin for us, who knew no sin; that we might be made the righteousness of God in him (τὸν μὴ γνόντα ἁμαρτίαν ὑπὲρ ἡμῶν ἁμαρτίαν ἐποίησεν, ἵνα ἡμεῖς γενώμεθα δικαιοσύνη θεοῦ ἐν αὐτῷ)
+
+Not selected.
+Reason: The passages are Paul's statement of what God did in Christ (2 Cor 5:21; 3:9), words about God and not God's own declaration.
+
+### U0767. Grief according to God works repentance to salvation (ἡ γὰρ κατὰ θεὸν λύπη μετάνοιαν εἰς σωτηρίαν ἀμεταμέλητον ἐργάζεται)
+
+Not selected.
+Reason: The passages are Paul's words on grief that works repentance (2 Cor 7:8-12), not God's own statement.
