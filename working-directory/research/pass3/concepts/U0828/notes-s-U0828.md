@@ -54,3 +54,24 @@ Assignment: /home/user/tools/studies/U0828.md, read in full, including its secti
 - **Writings of the period** (apocrypha-pseudepigrapha branch, read with git show only). Both are English translations only:
   - 1 Enoch 46:1-4; 48:2; 62:5-14; 63:11; 69:26-29; 70:1; 71:14-17 (Charles);
   - 2 Esdras 13:1-3, 25-26, 32, 51-52 (KJV Apocrypha).
+
+## Stage 2: the record and the matters handed on (2027-01-02)
+
+- **Written.** record.md and handed-on.jsonl (U0828.H01-H10).
+- **Counts.**
+  - 72 passages are counted, 80 verses, in 5 books.
+    - T1: Matthew 25 passages (28 verses), Luke 22 (25), Mark 13 (13), John 11 (12).
+    - T2: Daniel 1 passage (2 verses).
+  - 4 are left open and not counted: Acts 7:56; Heb 2:6; Rev 1:13; 14:14.
+  - 25 were read and not counted.
+- **Tests.** Every counted passage meets T1 or T2, and none fails them.
+  - Two T1 verses are reports of Jesus' own saying by others: Luke 24:7 (the men at the tomb) and John 12:34 (the crowd). The record states this at each.
+- **Psalms.** Each psalm is placed by its heading or content, with the basis stated in the heading of its group (Ps 8, 144: David; Ps 80: Asaph, with the other reading of the heading; Ps 146: no heading, no time in its content).
+- **Links.** The status of every link named was taken from links.jsonl in every form it uses. The list records "Mark.P3.links.holds", "Matt.P3.links.holds", "Rev.P3.links.hold" and Luke's "holds" were read as holds.
+  - The check found a link held that I had first taken for an observation: Rev.1.7a>L1 → Matt 24:30. The record was written with it held (section 6, O2).
+- **Span checks.**
+  - Hebrew and Aramaic: fix_text; no misses.
+  - NT Greek: gchk.py and gfix.py in the scratch folder.
+    - The marks of variation were put back where they stand within a span, including a mark standing just before a span's first word (Luke 22:22 «⸂ὅτι»; Matt 16:13 «⸀Τίνα»; Mark 14:21 «⸀ὅτι»; John 3:15 «⸂ἐν αὐτῷ⸃»; Matt 25:32 «⸀συναχθήσονται»).
+    - The spans that the checker does not find in plain.md are Rahlfs, the apparatus, or lists of forms. Each was checked by hand.
+- **Russell, The Parousia** (library, INDEX line 22), read at lines 2325-2345, 4805-4830 and 7337-7372 for D02.
