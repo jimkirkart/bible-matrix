@@ -348,7 +348,7 @@ Every matrix link named in sections 2 and 7 was read at both ends. They hold as 
    - 1 Kings: 1Kgs.14.7a, 1Kgs.14.12a, 1Kgs.14.14a, 1Kgs.14.17a, 1Kgs.16.7a, 1Kgs.16.8a, 1Kgs.21.17a, 1Kgs.21.27a, 1Kgs.22.37a.
    - 2 Kings: 2Kgs.9.4b, 2Kgs.9.21a, 2Kgs.9.30b, 2Kgs.10.6a, 2Kgs.10.10a, 2Kgs.10.15a, 2Kgs.10.28a, 2Kgs.15.8a, 2Kgs.21.10a.
    - 2 Chronicles: 2Chr.22.7a.
-   That is 22 lines. The lines outside 1 Kings are marked as subject to H3, and Hos.1.4a and 2Kgs.10.28a as subject to H1.
+   That is 22 lines. The lines outside 1 Kings are marked as subject to H3; Hos.1.4a, 1Kgs.16.7a and 2Kgs.10.28a as subject to H1; and 1Kgs.21.17a, 1Kgs.22.37a and 2Kgs.9.21a as subject to H2.
 
 Noted, not queued:
 - 2 Kgs 21:13 «מִשְׁקֹלֶת בֵּית אַחְאָב» and 2 Kgs 10:11 (one name shared; the relation is not demonstrated by wording).
