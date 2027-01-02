@@ -42,7 +42,7 @@ Before the work I prayed in secret that God's name be hallowed in this study of 
 
 ## Result
 
-- 74 passages counted (P01-P74), 22 divergent readings recorded, 12 open matters answered in section 12.
+- 74 passages counted (P01-P74), 22 divergent readings recorded, 10 open matters taken up in section 12.
 - Queued: 74 lines in 21 book queues (58 concept links, 6 link lines, 10 readings). Commit 650c455e.
 - Handed on: HO-U0103-01 (U0847 overlaps, not contained), HO-U0103-02 (H-Zech-08).
 - Facts signed: 1Pet and Jude (commit ca16d25d).
