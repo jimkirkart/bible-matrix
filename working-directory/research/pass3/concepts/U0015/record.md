@@ -24,6 +24,7 @@ No modern copyrighted translation is quoted. The English renderings are my own.
 **Order of writing**
 
 The order follows `working-directory/facts/order-of-writing.json`. Ruth had nine signatures and Galatians eight. I verified both and signed them (the notes give the verification). Every other book whose place I use had ten.
+*Decided in review 2 by d07, 2027-01-02 (the entries on signatures that d08 left to a secretary; `council/register/decisions-review2-d07.md`).* The earlier wording is kept. Signatures in the reference are counted once for each analyst, as `facts/analysts-of-the-concept-studies.md` lists the identifiers of each; no signature is deleted or marked, and no fact is challenged, since none is found wrong (Pass 3 instructions, "Reference of facts"). For this study (rv2-d03-011): by that list s-U0305 is analyst A12 and s-U0015 is analyst A16, so the two are different analysts, though the register found them in one clone; Ruth holds 10 signatures by 10 analysts (two of them council identifiers, council-g02 and d02, which the list does not cover), and nothing remains to be done. s-U0583 and s-U0001 are of A16, as the study's notes treat them; 1 Peter, signed by both, now holds 11 signatures by 10 analysts.
 
 | Book | Date in the reference | Position |
 |---|---|---|

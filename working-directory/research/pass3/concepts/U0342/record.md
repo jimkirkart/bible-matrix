@@ -34,6 +34,7 @@ I found these passages by reading. I started from the entry, its records, the pa
 ## 3. The passages, in the order of writing
 
 The order follows the reference of facts:
+*Decided in review 2 by d07, 2027-01-02 (the entries on signatures that d08 left to a secretary; `council/register/decisions-review2-d07.md`).* The earlier wording is kept. Signatures in the reference are counted once for each analyst, as `facts/analysts-of-the-concept-studies.md` lists the identifiers of each; no signature is deleted or marked, and no fact is challenged, since none is found wrong (Pass 3 instructions, "Reference of facts"). For this study (rv2-d12-004): the identifiers s-U0535, s-U0096, s-U0482, s-U0343 and s-U0342 are one analyst (A05). Counted by analyst, of the facts this study orders by, Micah holds 11 signatures by 8 analysts, Matthew 12 by 9 and John 12 by 9; Exodus, Psalms, Isaiah, Zephaniah, Jeremiah, Ezekiel, Luke (11 by 10) and Revelation (13 by 11) stand at ten or more. The places that rest on Micah, Matthew and John rest on facts not yet verified by ten analysts (decisions-review1-d04, R7) until an analyst other than A05 who uses them verifies and signs; A05 cannot add a further verification to them.
 
 - Exodus: from 1446 BC.
 - Psalms: a collection from 1446 BC, with no end date. Ps 95 is ascribed to David in Heb 4:7 «ἐν Δαυὶδ». Ps 74 and 80 are headed לְאָסָף.

@@ -129,3 +129,101 @@ The rules of review 1 (decisions-review1-d01 rules 1-6, d04 R1-R8, d07 R1-R5, d1
 - **Changed.** `concepts/U0548/record.md`: note in section 13. No queue line.
 
 **Register review2-d01:** 6 entries, all decided. rv2-d01-004 and rv2-d01-006 are recommendations for jim. rv2-d01-002 and rv2-d01-003 are not closed and are handed on (U0115.H06; HO-U0093-09). rv2-d01-005 hands on a sense to the word study (HO-U0548-09). U0198.H10 is decided with rv2-d01-001. None of the six entries concerns signatures.
+
+---
+
+## A second matter: the register review2-d02, decided twice
+
+Because of a fault in the assignments, the register `review2-d02.md` was decided twice in this round, by d02 (`decisions-review2-d02.md`) and by d05 (`decisions-review2-d05.md`). The two agree on every entry except one row of rv2-d02-003. That row is decided here, and **this decision stands over both**. The other entries of that register stay as decided.
+
+### rv2-d02-003, the row Ps 136:7-9 → Gen 1:16 (Ps.136.4a>L0)
+
+- **The two decisions.**
+  - d02 records the direction as unsettled. Its reason: Ps 136 "tells events of Moses' days, within Genesis' range".
+  - d05 gives the direction from the psalm's content, with a caution. Its reason: 136:17-22 sets the psalm "no earlier than the end of the range of Genesis".
+- **Decision.** d05's row, under rule 6. The link's direction, Ps 136:7-9 → Gen 1:16, has a basis in the psalm's content. The caution that the two ranges meet at one year is recorded with it.
+- **Reason.**
+  - What the psalm tells as past:
+    - it sings the creation in the words of Gen 1:16 («אֶת־הַשֶּׁמֶשׁ לְמֶמְשֶׁלֶת בַּיּוֹם ... אֶת־הַיָּרֵחַ וְכוֹכָבִים לְמֶמְשְׁלוֹת בַּלָּיְלָה», 136:8-9);
+    - then the exodus and the wilderness;
+    - then the striking of Sihon and Og, and the gift of their land «נַחֲלָה לְיִשְׂרָאֵל עַבְדּוֹ» (136:17-22).
+  - The Law sets that striking in the fortieth year: «בְּאַרְבָּעִים שָׁנָה ... אַחֲרֵי הַכֹּתוֹ אֵת סִיחֹן מֶלֶךְ הָאֱמֹרִי ... וְאֵת עוֹג מֶלֶךְ הַבָּשָׁן» (Deut 1:3-4). It sets the gift of their land by Moses in the same year (Num 32:33).
+  - The reference gives Genesis 1446-1406 BC, the years of Moses. The events the psalm tells as past therefore fall in the last year of Genesis' range, and the psalm stands no earlier than the close of that range.
+  - d02's "within Genesis' range" is true only of that one year. Read with the reference, the opposite direction would put Genesis after its own range.
+  - So the texts give a basis, which rule 6 (d02 rule 2, d05 rule 4, d08 rule 2) requires, and events told as past are such a basis by the words of all three. The basis is stated with its limit: the psalm is not earlier than Genesis, and the two ranges meet at that year.
+  - The psalm's next lines speak of a later low estate («שֶׁבְּשִׁפְלֵנוּ זָכַר לָנוּ ... וַיִּפְרְקֵנוּ מִצָּרֵינוּ», 136:23-24) but do not date it. They are not made the basis.
+  - The facts used are Genesis, Psalms and Deuteronomy. Counted by analyst, each holds ten signatures by ten analysts, so none needed signing.
+- **Changed.**
+  - `concepts/U0001/record.md`: note of d07 after the notes of d02 and d05 in section 7.
+  - Queue: `psalms`, Ps.136.4a. The line states that d05's line at this passage is the one to apply, and that d02's line there is superseded for this row only.
+
+### The matters handed on twice
+
+Both decisions handed on the same two matters. Each later handed-on line now records that it is the same matter as the earlier one. A field `same_matter_as` was added to each. No line was appended, and nothing was removed.
+- `concepts/U0185/handed-on.jsonl`, item 8 (d05): the same matter as item 7 (d02), Ps 106:23 joined to item 4.
+- `concepts/U0170/handed-on.jsonl`, U0170.H08 (d05): the same matter as U0170.H07 (d02), the sense of «אָחִיךָ» in Ps 50:20.
+
+---
+
+## A third matter: the entries on signatures that d08 left to a secretary
+
+The section "Reference of facts" governs these entries:
+- an analyst who uses a fact with fewer than 10 signatures verifies it and signs;
+- an analyst who finds a fact wrong corrects it and logs a challenge;
+- signatures and challenge records are never deleted;
+- each fact keeps its signatures in its own list "and nowhere else".
+
+Since the entries were written, `facts/analysts-of-the-concept-studies.md` lists the identifiers of each analyst, and a signature counts once for each analyst. Under rule 7:
+- nothing in the reference is to be deleted, marked or challenged, since no fact is found wrong;
+- a count is read by analyst;
+- where a fact stands below ten analysts, what remains is that the next analyst who uses it, and has not signed it, verifies it and signs.
+
+The section lets a council member sign only a fact it uses. The facts these entries concern are not used by any decision here, so d07 signed nothing. The counts below were read from the reference as it stood at this decision, 2027-01-02, after a pull.
+
+### rv2-d03-004. U0533 (and U0106): one analyst's two signatures on the same facts
+
+- **Finding.** s-U0106 and s-U0533 are one analyst, A06, so their two signatures on each fact count as one.
+  - Ecclesiastes holds 7 signatures by 6 analysts.
+  - Lamentations holds 11 by 10, and so stands at ten analysts. Nothing remains for it.
+- **What remains.** For Ecclesiastes, the next analyst outside those six who uses the fact verifies and signs it (option 2 in substance, without any mark in the reference, which the section does not provide for).
+- **Also found.** U0533's record gives five further facts as "at ten". Counted by analyst, they stand below ten: 1 Kings (8 analysts), 2 Samuel (9), 2 Chronicles (9), Matthew (9) and John (9). The places that rest on them are unverified in that measure (d04 R7) until they are verified.
+- **Changed.** `concepts/U0533/record.md`: note of d07 in section 15.
+
+### rv2-d03-011. U0015 (and U0305): one clone's two signatures on Ruth
+
+- **Finding.** By the list, s-U0305 is analyst A12 and s-U0015 is analyst A16. The register found them in one clone, but they are two analysts. Ruth holds 10 signatures by 10 analysts, so nothing remains to be done. Option 1 stands on the list's ground, not on the identifier.
+- **The other facts the entry names.**
+  - 1 Corinthians, 2 Corinthians and Ephesians each stand at ten analysts or more.
+  - 1 Peter, signed by s-U0583 and s-U0001 (both A16), holds 11 signatures by 10 analysts.
+- **Changed.** `concepts/U0015/record.md`: note of d07 under "Order of writing".
+
+### rv2-d12-004. Signatures in the reference of facts given by one analyst under several study names
+
+- **Finding.** Option 1 in substance: each analyst is counted once. No mark is made in the reference, since the list of analysts now serves that purpose and the section keeps signatures "in its own list ... and nowhere else".
+- **Counted by the list, facts with repeated signatures that stand below ten analysts** (Habakkuk and Ecclesiastes stood below ten on any count):
+  - 1 Samuel: 11 signatures by 9 analysts.
+  - 2 Samuel: 12 by 9.
+  - 1 Kings: 10 by 8.
+  - 2 Chronicles: 10 by 9.
+  - Micah: 11 by 8.
+  - Habakkuk: 9 by 8.
+  - Matthew: 12 by 9.
+  - John: 12 by 9.
+  - Ecclesiastes: 7 by 6.
+- **Facts with repeated signatures that still stand at ten analysts or more:** Joshua, Proverbs, Lamentations, Hosea, Amos, Zechariah, Mark, Luke, Acts, Romans, 1 Corinthians, 2 Corinthians, Philippians, Hebrews, 1 Peter and Revelation.
+- **The entry's account of the clones.** The entry took study-04's identifiers as one analyst. The list divides them among three analysts:
+  - A06: s-U0106, s-U0801, s-U0533, s-U0512;
+  - A20: s-U0921, s-U0471, s-U0484;
+  - A18: s-U0744, s-U0700, s-U0443, s-U0634, s-U0635.
+  - So U0744's signatures stand.
+  - U0700's ground for not signing 1 Thessalonians, that it had signed it as s-U0106, does not hold. A18 has since signed it as s-U0634. The fact holds 7 signatures by 7 analysts.
+- **What remains.** For each fact below ten analysts, the next analyst who uses it, and whose identifiers have not signed it, verifies it independently and signs. A05 cannot add a further verification to the facts it has signed.
+  - No study record's statement "at ten" is corrected by this decision beyond the notes below.
+  - d04 R7 marks the places that rest on such a fact as unverified until it is verified.
+- **Handed on, to the agent that assigns the work:**
+  - that the assignments of the studies direct signatures to be counted by the list of analysts, as the list itself states;
+  - that the facts named above are below ten analysts;
+  - that the list covers only identifiers of concept studies. The council identifiers in the reference (council-g01, -g02, -g04, -g05, -g08, -g10, -g11, -g12, g06, d02, d06, d10) are not assigned to analysts in it, so whether any two of them are one agent is not recorded. On Ruth and Daniel, for example, council-g02 with d02, and council-g04 with d06 and d02, are counted as separate analysts here.
+- **Changed.** Notes of d07 in `concepts/U0342/record.md` (section 3), `concepts/U0700/record.md` and `concepts/U0744/record.md` (each at "The order follows the reference of facts").
+
+**Totals.** Register review2-d01: 6 entries decided, 2 of them for jim. Register review2-d02: 1 row decided, standing over both earlier decisions, and 2 later handed-on lines marked as the same matter as the earlier ones. Entries left by d08 to a secretary: 3 decided as findings under "Reference of facts". Nothing was written in the reference, and the remaining work is handed on.
