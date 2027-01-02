@@ -36,7 +36,7 @@ Entries found by d08 in review 1 (2027-01-02). d08 does not decide them. Other m
 - **Matter:** The study records the relation as an "observation; the same verb with a different object" (P14). It also queues it as a link, "repetition, to be weighed" (section 11). One record holds two judgements of the same relation.
 - **Options:**
   - **(a) Observation.** Support: the only shared word is «προορίζω». Its object differs (adoption / conformity to the Son's image). The brief says that a relation the wording does not demonstrate is recorded as an observation and never as a link.
-  - **(b) Link (repetition).** Support: in both, God destines believers to a standing defined by the Son. In Eph 1:5 it is adoption «διὰ Ἰησοῦ Χριστοῦ»; in Rom 8:29 it is conformity to «τοῦ υἱοῦ αὐτοῦ», so that he is firstborn among brothers. Both are set within God's choosing (Eph 1:4; Rom 8:28-30 «κατὰ πρόθεσιν ... ἐκάλεσεν»). «προορίζω» occurs only in Paul, Acts 4:28 and 1 Cor 2:7, so the shared verb is rare.
+  - **(b) Link (repetition).** Support: in both, God destines believers to a standing defined by the Son. In Eph 1:5 it is adoption «διὰ Ἰησοῦ Χριστοῦ»; in Rom 8:29 it is conformity to «τοῦ υἱοῦ αὐτοῦ», so that he is firstborn among brothers. Both are set within God's choosing (Eph 1:4; Rom 8:28-30 «κατὰ πρόθεσιν ... ἐκάλεσεν»). «προορίζω» occurs in the New Testament only at Acts 4:28 and in Paul (Rom 8:29-30; 1 Cor 2:7; Eph 1:5, 11), so the shared verb is rare.
 - **What would settle it:** the link families' judgement whether the shared verb, with a shared idea but different words for the standing, demonstrates a take-up. If (b), the direction must also be judged (rv1-d08-003).
 
 ---
@@ -57,3 +57,28 @@ Entries found by d08 in review 1 (2027-01-02). d08 does not decide them. Other m
   - **(a) Later → earlier by a reading of the texts** (for example, whether Eph 1:5 presupposes the teaching of Gal 4:4-5 as already given to the readers; or, for Luke and Matthew, which form of the saying is the later). The study records none.
   - **(b) No directed link; record the relation as parallel within one author** (Ephesians with Galatians and Romans), or **as parallel accounts** (Luke and Matthew). Support: the reference's overlap; the study's own second option in H4 for the like case.
 - **What would settle it:** the link families' or the standing council's ruling on how a link between overlapping books is directed, applied to these pairs. The same ruling would answer U0627.H4.
+
+---
+
+## rv1-d08-004. Isa 63:16 and Deut 32:6: callback or observation
+
+- **Study:** U0156 (YHWH the Father of his people), record sections 7 and 11. Queued on Isa.63.15a.
+- **Passages:**
+  - Isa 63:16 «כִּי־אַתָּה אָבִינוּ ... אַתָּה יְהוָה אָבִינוּ גֹּאֲלֵנוּ מֵעוֹלָם שְׁמֶךָ»;
+  - Isa 64:7 «וְעַתָּה יְהוָה אָבִינוּ אָתָּה ... וְאַתָּה יֹצְרֵנוּ»;
+  - Deut 32:6 «הֲלוֹא־הוּא אָבִיךָ קָּנֶךָ הוּא עָשְׂךָ וַיְכֹנְנֶךָ».
+- **Matter:**
+  - The Isaiah book analyst held Isa.63.15a>L4 in Pass 3 as a link, kind "callback" (isaiah/pass3/links.jsonl, Isa.P3.links.hold).
+  - The study treats it as an observation and queues "keep as observation". In substance it proposes that the book analyst's link be made an observation.
+  - Review 1 corrected the study's statement of the link's state. The judgement between the two readers is not the reviewer's to decide.
+- **Options:**
+  - **(a) Callback (link), as the Isaiah analyst held it.** Support:
+    - the people's confession «אָבִינוּ» answers the Song's question «הֲלוֹא־הוּא אָבִיךָ»;
+    - in Isa 64:7 the father is also the maker («יֹצְרֵנוּ»), as in Deut 32:6 («עָשְׂךָ»);
+    - Isa 63:11-14 has just recalled the days of Moses.
+  - **(b) Observation, as the study judges.** Support:
+    - the only word shared is «אָב» with a suffix;
+    - the verbs of making differ (עשׂה, כון / יצר);
+    - no phrase is shared;
+    - "father" of YHWH with the people is said in several books (Jer 3:4, 19; 31:9; Mal 1:6; 2:10), so the noun alone does not point to Deut 32:6.
+- **What would settle it:** a decision by reading whether Isa 63:7-64:11 marks the Song as its source at this point, beyond the noun. The link family of the father and maker (Deut 32:6 with Isa 64:7 and Mal 2:10; the study also queues Mal.2.10a → Deut 32:6 to be weighed) is the place to decide the three together.

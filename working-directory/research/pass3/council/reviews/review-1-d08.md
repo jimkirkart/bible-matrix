@@ -218,3 +218,81 @@ None needs the register.
 - **H4 is sound as a matter.** Its first option, "by the reference's positions", is not a basis the reference allows (correction 2). The council should read the option with that in view.
 
 **Count, U0627:** corrections 2; readings added 2; register entries 2.
+
+---
+
+## U0156. YHWH the Father of his people, who made, carried and disciplines his son
+
+**What I read.**
+- The study: record.md, notes-s-U0156.md, handed-on.jsonl (H1-H5), and the 52 queue lines of phase "concept study U0156". I read all 13 of the lines that are not concept links in full.
+- The entry: concept-list.md, section 66.
+- In the original (plain.md):
+  - Exod 4:22-23;
+  - Deut 1:31, 8:2-6, 14:1-2, 32:5-6 and 32:17-20;
+  - Ps 73:15 and 103:13;
+  - Hos 2:1, 11:1-4 and 11:8-11, 13:13;
+  - Isa 1:2-4, 30:1, 30:9, 43:6-7, 45:9-11, 63:7-9, 63:15-16 and 64:7;
+  - Jer 3:4-5, 3:14, 3:19, 3:22, 4:22, 31:9 and 31:18-20;
+  - Mal 1:6, 2:10 and 3:17;
+  - 1 Chr 29:10, 18;
+  - Heb 12:5-11; 2 Cor 6:18; Rom 9:4, 24-26; Phil 2:15; Matt 2:15; John 8:41-42.
+- In Rahlfs, every Greek Old Testament quotation of the record:
+  - Exod 4:22-23;
+  - Deut 1:31, 8:5, 14:1, 32:6, 32:8, 32:18-20 and 32:43;
+  - Ps 72:15 and 102:13;
+  - Hos 11:1, 11:3-4, 11:10 and 13:13;
+  - Isa 1:2, 30:1, 30:9, 43:6, 45:11, 63:8, 63:16 and 64:7;
+  - Jer 3:4, 3:14, 3:19, 3:22 and 4:22;
+  - Jer 38:9, 38:18 and 38:20;
+  - Mal 1:6, 2:10 and 3:17;
+  - Prov 3:11-12;
+  - 1 Chr 29:10, 18.
+- Swete, Prov 3:11-12.
+- The Targum copies in the library (Jonathan on Jer 3, Isa 63 and Mal 1; Onkelos on Deut 32) at the verses quoted.
+- The Pass 3 `links.jsonl` of Hosea, Isaiah, Jeremiah, Deuteronomy, Proverbs, Malachi, Matthew, Philippians, John, Hebrews and Romans, for every link the record cites.
+
+**What holds.**
+- Every Hebrew and Greek New Testament quotation stands in the edition as quoted.
+- Every Rahlfs quotation stands as quoted, and every Targum quotation I checked (Jer 3:4, 19; Isa 63:16; Mal 1:6; Onkelos Deut 32:5-6) stands in the library copies.
+- The textual notes of section 9 that I checked are exact:
+  - Exod 4:23 «τὸν λαόν μου»;
+  - Hos 11:1 «τὰ τέκνα αὐτοῦ»;
+  - Isa 45:11 the daughters added;
+  - Mal 3:17 «αἱρετιῶ»;
+  - Jer 38:20 the statement;
+  - Prov 3:12, where Rahlfs has «παιδεύει» and Swete «ἐλέγχει», as the record says;
+  - Heb 12:5, which adds «μου».
+- The first hearers and the later disclosure are kept apart throughout (P01, P10, P28, P30). The record does not harmonise Rom 9:4 with 9:26, and it does not read Matt 2:15 back into Hosea.
+- The claims from outside Scripture are sourced or marked "citation needed" (4QDeut, 1QIsa(a), the commentaries for D2, D3 and D7).
+- The queued corrections hold:
+  - Heb.12.4b>L2 names Deut 8:4 as its target, and the span it quotes is Deut 8:5;
+  - John.8.41x>L0's matrix Note reads «εἰς». The John book analyst's Pass 3 record already has «εἷς», so the line queued on it only brings the Note into line.
+
+### Plainly wrong (corrected)
+
+1. **Sections 7 and 11, Isa.63.15a>L4: "as observation", "keep as observation".**
+   - The Isaiah book analyst held this link in Pass 3 as a callback ("links that hold as they stand").
+   - The study's line therefore proposes a change of kind against the book analyst, not a "keep".
+   - Corrected in the record. Queued on Isa.63.15a: a line correcting the U0156 line, keeping its spans and target verse.
+   - The judgement itself is entered in the register (rv1-d08-004).
+
+### Left open by the text (readings added)
+
+1. **D8, 1 Chr 29:10 «יְהוָה אֱלֹהֵי יִשְׂרָאֵל אָבִינוּ».**
+   - The study reads "our father" of Israel (Jacob) and sets the verse aside.
+   - Rahlfs has the nominative «ὁ πατὴρ ἡμῶν» with «κύριε ὁ θεός», the one addressed, against the genitive «τῶν πατέρων ἡμῶν» of 29:18. This supports reading "our father" of YHWH.
+   - Added with both supports. Queued on 1Chr.29.10a: no concept link while the reading is open.
+
+### Other findings (register)
+
+- rv1-d08-004: Isa 63:16 / Deut 32:6, callback or observation.
+
+### Handed-on matters
+
+- **H1 to H5 are sound.** Each states options with the text's support.
+  - H1: the Isaiah and Jeremiah passages do call YHWH father and the people his sons.
+  - H2: Hos 11:10 and 13:13 indeed do not say whose sons.
+  - H3: the two readings of Mal 2:10 stand, and the second is rightly marked "citation needed".
+- D8 (1 Chr 29:10) bears on H1 if reading (b) is taken.
+
+**Count, U0156:** corrections 1; readings added 1; register entries 1.

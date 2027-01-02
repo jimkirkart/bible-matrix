@@ -416,6 +416,14 @@ The record does not choose. P10 stands on 11:1-3 and 11:4a, which are plain.
 
 **D7. Prov 3:12b and Heb 12:6.** The Masoretic text «וּכְאָב אֶת־בֵּן יִרְצֶה» ("and as a father the son he delights in"); the LXX «μαστιγοῖ δὲ πάντα υἱὸν ὃν παραδέχεται» ("and he scourges every son whom he receives"), which Hebrews quotes. The Greek does not have "as a father" (the same consonants can be read as a verb, "and he causes pain"; the reading is known to me but I have no source in the library: citation needed, a lexicon or commentary on Proverbs). Recorded for U0089; it bears here because Hebrews draws the father from Deut 8:5 where the Greek of Prov 3:12 lacks it.
 
+**D8. Whose is "our father" in 1 Chr 29:10 «בָּרוּךְ אַתָּה יְהוָה אֱלֹהֵי יִשְׂרָאֵל אָבִינוּ מֵעוֹלָם וְעַד־עוֹלָם».** *Added in review 1 by d08, 2027-01-02.* Section 12 reads "our father" of Israel (Jacob) and sets the verse aside. Two readings are open:
+- **(a) Israel (Jacob), "the God of Israel our father".** Support: the word order, and 29:18 in the same prayer: «יְהוָה אֱלֹהֵי אַבְרָהָם יִצְחָק וְיִשְׂרָאֵל אֲבֹתֵינוּ», where Israel is among "our fathers".
+- **(b) YHWH, "blessed are you, YHWH, God of Israel, our father, from everlasting to everlasting".** Support:
+  - Rahlfs 1 Chr 29:10 «εὐλογητὸς εἶ κύριε ὁ θεὸς Ισραηλ ὁ πατὴρ ἡμῶν ἀπὸ τοῦ αἰῶνος καὶ ἕως τοῦ αἰῶνος». The nominative «ὁ πατὴρ ἡμῶν» stands with «κύριε ὁ θεός», the one addressed. It is not a genitive with «Ισραηλ», whereas 29:18 has the genitive «τῶν πατέρων ἡμῶν».
+  - The words that follow, «מֵעוֹלָם וְעַד־עוֹלָם», are said of the one who is blessed.
+
+On (b) the verse would be a passage of this concept, named, in David's prayer before the assembly. It would also bear on U0157, whose bearer David is. The Hebrew does not decide. The Greek is a witness to reading (b) and does not decide the Hebrew. The passage is not counted while the matter stays open.
+
 ---
 
 ## 9. Textual notes gathered
@@ -476,6 +484,7 @@ Changes queued (phase "concept study U0156"), each in the book's `queue.jsonl`:
 - Deut.32.19a>L1: add Note and Argument with the wording at both ends («בָּנָיו וּבְנֹתָיו», «בָּנִים לֹא־אֵמֻן בָּם» / «הֲלוֹא־הוּא אָבִיךָ», with 32:5 «בָּנָיו»).
 - Prov.3.11a>L1: add the Proverbs span to the Note («מוּסַר יְהוָה בְּנִי ... וּכְאָב אֶת־בֵּן יִרְצֶה»).
 - Isa.63.15a>L4: keep as observation, and give both spans and the target verse (Deut 32:6, within Deut.32.5a): the noun "father" of YHWH with the people, without a shared phrase.
+  - *Corrected in review 1 by d08, 2027-01-02.* The link is not now an observation. The Isaiah book analyst held Isa.63.15a>L4 in Pass 3 as a link of kind "callback", among the "links that hold as they stand" (`isaiah/pass3/links.jsonl`, Isa.P3.links.hold). The matrix Note gives it as "New link with doubt: callback". So this study's line does not "keep" an observation. It changes a link the book analyst held into an observation. The same applies to the words "(L4, as observation)" under "Tested and held" above and "(observation; Isa.63.15a>L4)" in section 7. The study's judgement, that only the noun "father" is shared, is a disagreement with the book analyst. It is entered in the register (rv1-d08-004). A queue line states the correction.
 - Added links to be weighed (each with both spans): Isa.1.4a → Deut 32:5 (Deut.32.5a), allusion («בָּנִים מַשְׁחִיתִים» / «שִׁחֵת לוֹ ... בָּנָיו», with the summons of heaven and earth already linked at Isa.1.2a>P3-L1); Jer.31.18a → Deut 8:5 (Deut.8.2b), allusion or observation («יִסַּרְתַּנִי וָאִוָּסֵר» with «הֲבֵן יַקִּיר לִי אֶפְרַיִם» / «כַּאֲשֶׁר יְיַסֵּר אִישׁ אֶת־בְּנוֹ»); Mal.2.10a → Deut 32:6 (Deut.32.5a), allusion or observation («הֲלוֹא אָב אֶחָד ... הֲלוֹא אֵל אֶחָד בְּרָאָנוּ» / «הֲלוֹא־הוּא אָבִיךָ ... הוּא עָשְׂךָ»; the merged record Mal.concept.5 names a link Mal.L.a4 to Deut 32:6 which the matrix does not hold at Mal.2.10a); Jer.3.19a → Jer 3:4 (Jer.3.1a), repetition («אָבִי תקראו־לִי» / «קראתי לִי אָבִי»); Jer.3.21b → Jer 3:14 (Jer.3.14b), repetition («שׁוּבוּ בָּנִים שׁוֹבָבִים», word for word).
 - Deut.concept.19 and Hos.P3.concept.6: widen elsewhere_in_scripture to the passages of this record in Isaiah, Jeremiah and the Psalms (Deut.concept.19), and record that Hos 11:10 and 13:13 do not say whose sons are meant (Hos.P3.concept.6; H2).
 
@@ -495,7 +504,7 @@ In all: 52 lines in 14 books (exodus 1, deuteronomy 8, psalms 2, proverbs 1, hos
 - Ps 27:10 «כִּי־אָבִי וְאִמִּי עֲזָבוּנִי וַיהוָה יַאַסְפֵנִי»; Ps 68:6 «אֲבִי יְתוֹמִים»: YHWH in a father's place for the one forsaken and for orphans; not the people. Observation (U0801 or another).
 - Prov 3:11-12: the father's discipline of the son of the teacher (U0089); section 5 and D7.
 - Jer 2:27 «אֹמְרִים לָעֵץ אָבִי אַתָּה וְלָאֶבֶן אַתְּ ילדתני» ("who say to the wood, 'my father are you', and to the stone, 'you bore me'"): the false father. It shows the concept by contrast (the same words «אָבִי אַתָּה» and ילד), but it is not said of YHWH. Observation; it bears on the Excludes (physical or made fathers).
-- 1 Chr 29:10 «יְהוָה אֱלֹהֵי יִשְׂרָאֵל אָבִינוּ»: "our father" stands after "Israel" and, by the word order, is most plainly read of Israel (Jacob) as the people's father, not of YHWH. Observation.
+- 1 Chr 29:10 «יְהוָה אֱלֹהֵי יִשְׂרָאֵל אָבִינוּ»: "our father" stands after "Israel" and, by the word order, is most plainly read of Israel (Jacob) as the people's father, not of YHWH. Observation. *See D8, added in review 1 by d08: the Greek reads "our father" of the Lord.*
 - Gen 6:2; Deut 32:8 (LXX); Job 1:6; Ps 82:6: the sons of God of the council. Excluded.
 - Matt 17:17; Luke 9:41; Acts 2:40: «γενεὰ ... διεστραμμένη» or «γενεὰ ... σκολιά» from Deut 32:5, without the son words. Observation.
 - Matt 6:9 «Πάτερ ἡμῶν» with Isa 63:16 «אָבִינוּ» (LXX «πατὴρ ἡμῶν»): shared words, no marked take-up. Observation (U0800, U0801).
