@@ -213,3 +213,75 @@ Reason: The passages are the psalmists' calls to sing a new song, not God's own 
 
 Not selected.
 Reason: The concept is the posture of the one who waits, in prayer, prophecy and lament; YHWH's answer at Hab 2:3 («אִם־יִתְמַהְמָהּ חַכֵּה־לוֹ כִּי־בֹא יָבֹא», "if it tarries, wait for it, for it will surely come") is a command to wait with a promise of the vision, not a declaration of who He is.
+
+### U0103. The shepherd and the flock: YHWH the shepherd of his people, the shepherds who fail, and the one shepherd he gives
+
+Selected.
+Passages: Ezek 34:10-11 «כֹּה־אָמַר אֲדֹנָי יְהוִה הִנְנִי אֶל־הָרֹעִים וְדָרַשְׁתִּי אֶת־צֹאנִי מִיָּדָם ... כִּי כֹּה אָמַר אֲדֹנָי יְהוִה הִנְנִי־אָנִי וְדָרַשְׁתִּי אֶת־צֹאנִי וּבִקַּרְתִּים» ("Thus says the Lord YHWH: Behold, I am against the shepherds, and I will require my flock from their hand ... For thus says the Lord YHWH: Behold, I, I myself, will seek my flock and search them out"); Ezek 34:15-16 «אֲנִי אֶרְעֶה צֹאנִי וַאֲנִי אַרְבִּיצֵם נְאֻם אֲדֹנָי יְהוִה אֶת־הָאֹבֶדֶת אֲבַקֵּשׁ וְאֶת־הַנִּדַּחַת אָשִׁיב» ("I myself will shepherd my flock, and I myself will make them lie down, declares the Lord YHWH; the lost I will seek, and the strayed I will bring back"); Ezek 34:23 «וַהֲקִמֹתִי עֲלֵיהֶם רֹעֶה אֶחָד» ("and I will raise up over them one shepherd"). The Johannine «Ἐγώ εἰμι ὁ ποιμὴν ὁ καλός» (John 10:11) is Jesus' own word; the selection does not rest on it.
+Reason: The concept is YHWH as the shepherd of His people, and in its passages He declares it Himself: He names Himself the one who seeks, gathers, feeds and binds up His flock, states why He acts against the shepherds (they fed themselves and not the flock, 34:10), and says that He Himself will raise up the one shepherd.
+
+### U0104. The stone rejected by the builders, set by YHWH at the head of the corner
+
+Not selected.
+Reason: The concept is the rejected stone set at the head of the corner, spoken in the thanksgiving of the one delivered (Ps 118:22-23) and read of Christ by Peter and by Jesus; God's own word at Isa 28:16 enters only as 1 Peter joins it, and its subject is the stone.
+
+### U0105. YHWH's rest, and hearing his voice today: the rest that remains for the people of God
+
+Selected.
+Passages: Ps 95:8-11 «אַל־תַּקְשׁוּ לְבַבְכֶם כִּמְרִיבָה ... אֲשֶׁר נִסּוּנִי אֲבוֹתֵיכֶם בְּחָנוּנִי גַּם־רָאוּ פָעֳלִי אַרְבָּעִים שָׁנָה אָקוּט בְּדוֹר וָאֹמַר עַם תֹּעֵי לֵבָב הֵם וְהֵם לֹא־יָדְעוּ דְרָכָי אֲשֶׁר־נִשְׁבַּעְתִּי בְאַפִּי אִם־יְבֹאוּן אֶל־מְנוּחָתִי» ("Do not harden your heart as at Meribah ... when your fathers tested me, tried me, though they had seen my work. Forty years I loathed that generation, and I said: They are a people who go astray in heart, and they have not known my ways; so that I swore in my anger: they shall not enter my rest"); Heb 4:3 «καθὼς εἴρηκεν· Ὡς ὤμοσα ἐν τῇ ὀργῇ μου, Εἰ εἰσελεύσονται εἰς τὴν κατάπαυσίν μου» ("as he has said: As I swore in my anger, they shall not enter my rest").
+Reason: The concept's centre is God's own speech, addressed to the people "today", in which He names the rest as His ("my rest"), tells what He saw and said of the fathers, and gives the reason of His oath (they went astray in heart and did not know His ways); Hebrews quotes it as what God "has said".
+
+### U0106. YHWH sees, searches, tests and weighs the heart
+
+Selected.
+Passages: 1 Sam 16:7 «וַיֹּאמֶר יְהוָה אֶל־שְׁמוּאֵל אַל־תַּבֵּט אֶל־מַרְאֵהוּ ... כִּי מְאַסְתִּיהוּ כִּי לֹא אֲשֶׁר יִרְאֶה הָאָדָם כִּי הָאָדָם יִרְאֶה לַעֵינַיִם וַיהוָה יִרְאֶה לַלֵּבָב» ("And YHWH said to Samuel: Do not look at his appearance ... for I have rejected him; for it is not as man sees: man sees what is before the eyes, but YHWH sees the heart"); Exod 16:4 «לְמַעַן אֲנַסֶּנּוּ הֲיֵלֵךְ בְּתוֹרָתִי אִם־לֹא» ("so that I may test them, whether they will walk in my law or not").
+Reason: The concept is YHWH's own seeing and testing of the heart, and in its passages He states it Himself, as the reason for His rejecting Eliab (He sees the heart, not the appearance) and as the purpose of the manna (to test the people); most of its other passages confess the same of Him in the words of psalmists, sages and prophets.
+
+### U0107. Clean and unclean, holy and common, and distinguishing between them
+
+Not selected.
+Reason: The passages are ordinances of clean and unclean and the priests' charge to distinguish and teach (Lev 10:10; Ezek 44:23), not statements by God of who He is or why He acts.
+
+### U0108. Impurity of death and its cleansing
+
+Not selected.
+Reason: The passages are the ordinances and cases of uncleanness by the dead and of the water of impurity, not God's own statements of who He is.
+
+### U0109. The life is in the blood; blood is not eaten
+
+Not selected.
+Reason: The concept is the prohibition of blood and its ground; God's words "I have given it to you on the altar to make atonement for your lives" (Lev 17:11) state the purpose He gave the blood, but the concept's matter is the blood and the rule, not who God is (recorded as a hard case in the notes).
+
+### U0110. Cutting off from the people
+
+Undecided.
+Passages: Lev 17:10 «וְנָתַתִּי פָנַי בַּנֶּפֶשׁ הָאֹכֶלֶת אֶת־הַדָּם וְהִכְרַתִּי אֹתָהּ מִקֶּרֶב עַמָּהּ» ("and I will set my face against the person who eats the blood, and I will cut him off from among his people"); Lev 20:3 «וַאֲנִי אֶתֵּן אֶת־פָּנַי בָּאִישׁ הַהוּא וְהִכְרַתִּי אֹתוֹ מִקֶּרֶב עַמּוֹ כִּי מִזַּרְעוֹ נָתַן לַמֹּלֶךְ לְמַעַן טַמֵּא אֶת־מִקְדָּשִׁי וּלְחַלֵּל אֶת־שֵׁם קָדְשִׁי» ("and I myself will set my face against that man and cut him off from among his people, because he has given of his seed to Molech, so as to defile my sanctuary and to profane my holy name").
+Reason: For selection, the concept's name holds God's own "I will cut him off", and at Lev 20:3 He states why He acts: the offence defiles His sanctuary and profanes His holy name. Against it, the concept is a penalty of the law, most often stated in the passive formula «וְנִכְרְתָה הַנֶּפֶשׁ הַהִוא» ("that person shall be cut off") attached to particular offences, and its matter is the penalty rather than a declaration of who God is.
+
+### U0111. The land is YHWH's
+
+Selected.
+Passages: Lev 25:23 «וְהָאָרֶץ לֹא תִמָּכֵר לִצְמִתֻת כִּי־לִי הָאָרֶץ כִּי־גֵרִים וְתוֹשָׁבִים אַתֶּם עִמָּדִי» ("and the land shall not be sold in perpetuity, for the land is mine; for you are sojourners and settlers with me"); Lev 18:24-25 «כִּי בְכָל־אֵלֶּה נִטְמְאוּ הַגּוֹיִם אֲשֶׁר־אֲנִי מְשַׁלֵּחַ מִפְּנֵיכֶם וַתִּטְמָא הָאָרֶץ וָאֶפְקֹד עֲוֺנָהּ עָלֶיהָ» ("for by all these the nations that I am sending away before you defiled themselves, and the land became defiled, and I visited its iniquity upon it"); Lev 20:23-24 «כִּי אֶת־כָּל־אֵלֶּה עָשׂוּ וָאָקֻץ בָּם ... וַאֲנִי אֶתְּנֶנָּה לָכֶם לָרֶשֶׁת אֹתָהּ ... אֲנִי יְהוָה אֱלֹהֵיכֶם אֲשֶׁר־הִבְדַּלְתִּי אֶתְכֶם מִן־הָעַמִּים» ("for they did all these things, and I loathed them ... and I will give it to you to possess ... I am YHWH your God, who has set you apart from the peoples").
+Reason: The concept is YHWH's ownership of the land, declared in His own words as the reason of the law of the land ("for the land is mine"), with His own statement of why He drives out its peoples and gives it to Israel, and His naming of Himself as the God who set them apart.
+
+### U0112. The appointed times of YHWH and his sabbaths
+
+Not selected.
+Reason: The passages are the calendar of the appointed times and the command to keep the sabbaths, and the declarations within them (Lev 23:43, "that your generations may know that I made the sons of Israel dwell in booths ... I am YHWH your God") give the ground of one feast without making the concept a declaration of who God is (recorded as a hard case in the notes).
+
+### U0113. The Passover, its memorial and the teaching of the children
+
+Undecided.
+Passages: Exod 12:11-13 «פֶּסַח הוּא לַיהוָה וְעָבַרְתִּי בְאֶרֶץ־מִצְרַיִם בַּלַּיְלָה הַזֶּה ... וּבְכָל־אֱלֹהֵי מִצְרַיִם אֶעֱשֶׂה שְׁפָטִים אֲנִי יְהוָה וְהָיָה הַדָּם לָכֶם לְאֹת ... וְרָאִיתִי אֶת־הַדָּם וּפָסַחְתִּי עֲלֵכֶם» ("it is YHWH's Passover. And I will pass through the land of Egypt this night ... and on all the gods of Egypt I will execute judgements: I am YHWH. And the blood shall be a sign for you ... and I will see the blood and pass over you"); Exod 12:14 «וְהָיָה הַיּוֹם הַזֶּה לָכֶם לְזִכָּרוֹן» ("and this day shall be for you a memorial").
+Reason: For selection, the concept's name and first passage are God's own words, given to be spoken to all the congregation (12:3), in which He names Himself and states what He will do that night and why the blood is a sign. Against it, the concept's matter is the rite, its memorial and the teaching of the children, set out in ordinance and in Moses' instruction (12:21-27; 13:3-16), and God's self-declaration there belongs to His judgement on Egypt, which the rite remembers.
+
+### U0114. The sabbath: remembered and hallowed, a sign between YHWH and Israel, made for man, profaned or kept
+
+Selected.
+Passages: Exod 20:8-11 «זָכוֹר אֶת־יוֹם הַשַּׁבָּת לְקַדְּשׁוֹ ... כִּי שֵׁשֶׁת־יָמִים עָשָׂה יְהוָה אֶת־הַשָּׁמַיִם וְאֶת־הָאָרֶץ ... וַיָּנַח בַּיּוֹם הַשְּׁבִיעִי עַל־כֵּן בֵּרַךְ יְהוָה אֶת־יוֹם הַשַּׁבָּת וַיְקַדְּשֵׁהוּ» ("Remember the sabbath day, to keep it holy ... for in six days YHWH made the heavens and the earth ... and rested on the seventh day; therefore YHWH blessed the sabbath day and made it holy"), among the words spoken to the people from heaven (Exod 20:1, 22); Exod 31:13, 17 «כִּי אוֹת הִוא בֵּינִי וּבֵינֵיכֶם לְדֹרֹתֵיכֶם לָדַעַת כִּי אֲנִי יְהוָה מְקַדִּשְׁכֶם ... כִּי־שֵׁשֶׁת יָמִים עָשָׂה יְהוָה ... וּבַיּוֹם הַשְּׁבִיעִי שָׁבַת וַיִּנָּפַשׁ» ("for it is a sign between me and you throughout your generations, that you may know that I am YHWH who makes you holy ... for in six days YHWH made ... and on the seventh day he rested and was refreshed"); Ezek 20:12 «וְגַם אֶת־שַׁבְּתוֹתַי נָתַתִּי לָהֶם לִהְיוֹת לְאוֹת בֵּינִי וּבֵינֵיהֶם לָדַעַת כִּי אֲנִי יְהוָה מְקַדְּשָׁם» ("and also my sabbaths I gave them, to be a sign between me and them, that they might know that I am YHWH who makes them holy").
+Reason: The sabbath is given in God's own words, spoken directly to the people from heaven, with His own act of creation and rest as its ground, and He declares it the sign between Himself and Israel whose purpose is that they know that He is YHWH who makes them holy; the later passages (Jeremiah, Nehemiah, the Gospels) apply a day whose meaning God Himself has declared.
+
+### U0115. The kinsman-redeemer, redemption and release in the jubilee
+
+Not selected.
+Reason: The concept is the office of the next of kin and the law of the jubilee, set out in ordinance and told in Ruth; God's declaration at the close of the law (Lev 25:55, "for the sons of Israel are servants to me ... whom I brought out of the land of Egypt: I am YHWH your God") grounds the release but is not what the concept is about (recorded as a hard case in the notes).
