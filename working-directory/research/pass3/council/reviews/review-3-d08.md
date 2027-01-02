@@ -219,3 +219,40 @@ None. The open matters I found are in item 2 and section 8.
 **Handed-on matters.** Items 1-2 are sound. Item 1 rightly treats Luke 15:29-31 as resting on the referent of a parable and on widening the Books. I found no matter for the list that the study has not handed on, apart from the Exodus passage in rv3-d08-005.
 
 **Count for U0488:** corrections 0; readings added 0; register entries 1.
+
+---
+
+## U0788. The Son of Man is handed over; handing over (παραδίδωμι)
+
+Analyst s-U0788 (A09). Committed 09:16-09:17 on 2027-01-02, under the rules of reviews 1 and 2 (its notes record reading the rules at the head of decisions-review2-d07).
+
+**What I read.**
+- The study: record.md (all sections), notes-s-U0788.md, handed-on.jsonl (U0788.H01-H05), and its 50 queue lines (matthew 13, luke 10, john 16, acts 6, romans 3, 1-corinthians 1, 2-corinthians 1). Each passage id was checked by script against the book's matrix, and the span it names printed.
+- The entry: concept-list.md 222.6, with the merged records as the record cites them (Matt.P3.concept.24; Mark.P3.concept.handing-over).
+- The SBLGNT apparatus at every verse where the record cites one: Matt 10:19; 27:2; Mark 13:9, 11, 12; 14:10, 11; Luke 22:4, 6, 22; John 19:11; 1 Cor 11:23.
+- In plain.md: Acts 27:1; 28:17-20; and the counted and set-apart verses of section 2 where the quotation check reported a miss.
+
+**What holds.**
+- Every quotation stands in plain.md as quoted; the misses of the quotation check were all readings of the apparatus (RP), given as such, and each is cited correctly.
+- The counts agree with the lists: 48 + 2 + 11 = 61 passages; by book 16 + 14 + 11 + 10 + 6 + 2 + 1 + 1 = 61; 15 held by the merged records and 46 needing a link; 34 of the 46 in books outside Matthew and Mark (Luke 10, John 14, Acts 6, Romans 2, 1 and 2 Corinthians 1 each).
+- The 46 link lines and 4 reading lines match section 11, every passage id exists, and the 34 lines outside the Books name H01, as agreed rule 5 of review 2 allows.
+- The links between the Gospels are not queued, and the links held within and across books are given with the direction the texts state (Acts 1:1 for Luke to Acts).
+- The open reading of John 19:30 is held with John H-17 and given no concept link (agreed rule 3).
+- Gal 2:20 and Eph 5:2, 25 are left to U0606, as the entry places them.
+- 1 Pet 2:23 is rightly set apart: on every reading the handing over is to God who judges.
+
+### Plainly wrong (corrected)
+
+None.
+
+### Left open by the text (readings added)
+
+None. The open matters (the agent of the passive, John 19:11, 16, Matt 26:24) are given as D01-D05.
+
+### Other findings (register)
+
+- **rv3-d08-006.** Acts 27:1 is set apart as "a transfer of custody, not a handing over into the power of persecutors", while Acts 12:4 («παραδοὺς τέσσαρσιν τετραδίοις στρατιωτῶν φυλάσσειν αὐτόν») and Acts 28:17 are counted under T3. T3 does not name persecutors, so the study's stated ground is not its test.
+
+**Handed-on matters.** H01-H05 are sound. H01 names the widening of the Books that the 34 lines rest on. H02 and H03 join open matters already held in Mark and John. H04 rightly leaves the placement under U0560 to d12 question 28, and H05 joins U0828.H05. The reading of the Excludes "Betrayal as Judas' act only" as a way of reading, not a set of passages, is not handed on. It follows both merged records, which already hold Judas' passages, and the Excludes' own reason ("the passive and 'as it is written' set it within God's purpose"), so I judge it sound and do not enter it.
+
+**Count for U0788:** corrections 0; readings added 0; register entries 1.

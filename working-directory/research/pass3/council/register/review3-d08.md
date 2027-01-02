@@ -68,3 +68,15 @@ Each entry is a finding of the review that is neither plainly wrong nor a readin
   2. *The passage does not show the concept as the Description states it*, because the Description joins the son's service to the people's verdict and YHWH's sparing on his day (Mal 3:14, 17-18), and a study may not widen it (rule 6(d)); the record should state that ground, and test A be read with the Description. *Support:* the Description's single sentence; the study's "Limits" paragraph.
   3. *It is U0056's only*, with the relation to U0488 recorded as an observation (as Mal.concept.23 records it). *Support:* Exod.P3.CON06 holds it; Exod 4:23 is of the release from Egypt, not of service weighed against gain.
 - **What would settle it.** The council's reading of test A against the Description, and of Exod 4:22-23 in its own words; with item 1 of the study's handed-on file.
+
+---
+
+### rv3-d08-006. U0788: Acts 27:1 set apart on a ground that is not test T3
+
+- **Study.** U0788, The Son of Man is handed over; handing over (`concepts/U0788/record.md`, Tests T3; section 2, "Read, not counted"; notes, stage 2).
+- **Passages.** Acts 27:1 (Acts.27.1a) «παρεδίδουν τόν τε Παῦλον καί τινας ἑτέρους δεσμώτας ἑκατοντάρχῃ»; compared with Acts 12:4 (Acts.12.1a) «παραδοὺς τέσσαρσιν τετραδίοις στρατιωτῶν φυλάσσειν αὐτόν» and Acts 28:17 (Acts.28.17a) «δέσμιος ἐξ Ἱεροσολύμων παρεδόθην εἰς τὰς χεῖρας τῶν Ῥωμαίων», both counted under T3.
+- **The matter.** T3 counts passages where the disciples "are said to be handed over, or are handed over, to councils, synagogues, prisons, rulers or death, for Jesus' name". The record sets Acts 27:1 apart because it is "the transfer of custody for the voyage, not a handing over into the power of persecutors". T3 does not name persecutors, and Acts 12:4, which it counts, is also a handing over of a prisoner to soldiers to guard. The ground on which 27:1 falls is not the study's test (decisions-review1-d04, R4; decisions-review2-d07, rule 4). Neither 27:1 nor 28:17-20 names Jesus in its own words; 28:20 gives «ἕνεκεν ... τῆς ἐλπίδος τοῦ Ἰσραὴλ».
+- **Options.**
+  1. *Count Acts 27:1 under T3.* Paul is a prisoner handed to a Roman officer, in the same custody as 28:17, which began with the handing over foretold at 21:11 «ὑπὲρ τοῦ ὀνόματος τοῦ κυρίου Ἰησοῦ» (21:13). *Support:* T3's "prisons, rulers"; the like case of 12:4.
+  2. *Keep it set apart, and state the true ground as T3's "for Jesus' name".* Acts 27:1 gives no cause and names no one who hands Paul over for the name; it is a handing from one guard to another. *Support:* the wording of 27:1; T3's last words. The same ground would then have to be tested at 12:4 and 28:17.
+- **What would settle it.** The council's reading of T3's "for Jesus' name": whether it must stand in the passage's own words, or may be given by the account it belongs to (Acts 21:11-13; 12:1-3).
