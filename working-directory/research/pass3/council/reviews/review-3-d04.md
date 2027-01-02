@@ -132,3 +132,35 @@ None. The open readings the passages raise (the ground of the command, D2; the G
 **Count for U0114:** corrections 4; readings added 0; register entries 1.
 
 ---
+
+## U0412. Permanence pledged by the order of creation: Israel, David and the Levites
+
+**Rules in force.** Begun 07:26, closed 07:34 on 2027-01-02, before any decision of review 2 (08:20 onward). Its assignment carried only the points of review 1 (compared with U0488.md: it lacks the points on psalms, overlapping books, marks in Greek quotations, links on open readings, containment, links outside the Books and passages within accounts). It is judged by the rules of review 1 (decisions-review1-d01, d04, d07, d10); what the rules of review 2 would change is stated apart. Taken up by A16 after U0015 (recorded in the notes).
+
+**What was read.** Entry 157 (named also at 4.4.4 and 4.7), with its five open disagreements and d06 Q48. Record (235 lines), notes, handed-on H1-H7. In the original: Jer 31:31-37; 33:14-26; 35:19; Ps 89:1-9, 20-38, 39-52; 72:5, 7, 17; 102:26-29; 119:89-91; 148:6; Isa 51:6; 54:9-10; 66:22; Gen 8:22; 9:8-17; Deut 11:21; 1 Kgs 2:4; Num 25:13; Mal 2:4-5; Heb 7:12, 24; Matt 5:18; 24:35. Rahlfs (CCAT) at Ps 88; Isa 54:10; Jer 38:35-37; 40-41; Sir 45:15, 24; the Apocrypha branch (Sir.js) for Sir 45:15, 24. The four queue lines of the phase; the links of section 7 in the Jeremiah, Isaiah and Psalms records. The reference of facts for Psalms, Isaiah, Jeremiah.
+
+**General judgement.** A careful, compact study that keeps every disagreement of the entry open and hands each on (H2-H7) with the readings supported from the wording; it records the absence of Jer 33:14-26 from the Greek without a judgement of which text is earlier, and gives no direction between Ps 89 and Jer 33 where the reference lets them overlap. Its quotations stand in the edition, with the Ketiv and Qere of Jer 33:26 and Ps 89:29 given, save three faults below.
+
+### Plainly wrong (corrected)
+
+1. **Ps 89:3, «בַּשָּׁמַיִם» (section 1).** The word does not stand in the verse; it reads «שָׁמַיִם תָּכִן אֱמוּנָתְךָ בָהֶם». **Changed:** a note in section 1.
+2. **Greek New Testament quoted without its marks (Editions; section 12, Matt 24:35).** The record states that its quotations leave out the apparatus signs; decisions-review1-d10, rule 9 (in force) requires the span exactly as the edition stands, marks included. Matt 24:35 reads «⸀παρελεύσεται» in the edition. **Changed:** notes in Editions and section 12. No queue line carries it.
+3. **The tags of the disputed placements (section 5).** The record tags the placement beneath U0013 "[disputed: G05-012]" and beneath U0025 "[disputed: G05-056]"; the entry tags both "[disputed: G05-025]". **Changed:** notes in section 5.
+
+### Left open by the text (readings added)
+
+1. **Ps 89:3, the heavens and the faithfulness (section 8, D4).** The record reads the pledge as set in the heavens as their measure (test 2). The text also admits the heavens as the place where YHWH's faithfulness is praised in the assembly of the holy ones (89:6-7), not the fixed order made a measure, which the psalm states only at 89:30, 37-38. The count of Ps 89:2-5 rests on it.
+
+### Other findings (register)
+
+None. The matters that the reading raises (the reach beyond Jeremiah and Ps 89, the Levites, the Greek, the condition, the two placements, "the two families") are already handed on, in H1-H7.
+
+**Handed-on matters.** All seven are sound and supported from the wording; none closes what the entry leaves open, and H5 rightly leaves the relation of Jer 33 and Ps 89 undirected.
+
+**Under the later rules** (decisions of review 2, and the points of U0488.md):
+- *The psalm's place.* Ps 89 stands in the record at the position of the book of Psalms. Under the later point ("never at the position of the book of Psalms"), its place would be recorded from its heading (Ethan the Ezrahite, 89:1) and content (the throne cast down and the covenant renounced, 89:39-45, told as past), and, since these point two ways, left unsettled, with the basis stated. Under decisions-review1-d01, rule 3, in force, the book's place stands where the text gives no single ground, and nothing in the count or in any link rests on it.
+- *Lines on the extent.* The lines on Ps.89.2a, Isa.54.9a and Isa.66.22a rest on H1 (the extent beyond the entry's Jeremiah and Ps 89:30, 37-38, with measures other than "the fixed order of sun, moon and stars": the heavens of Ps 89:3, the oath of Noah, the new heavens). Under decisions-review2-d07, rule 5 with d08 rule 6(c) and d11 S5 they would be held with H1; Ps.89.2a would be held also because its count rests on the open reading D4 (decisions-review2-d07, rule 3). The record says they "stand or fall with U0412.H1"; the lines themselves do not say held. No line was appended, since the rules in force (review 1) did not settle between letting such lines stand (rv1-d09-001) and holding them (rv1-d01-001).
+
+**Count for U0412:** corrections 3; readings added 1; register entries 0.
+
+---

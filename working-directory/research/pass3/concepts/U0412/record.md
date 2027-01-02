@@ -20,6 +20,7 @@ I took this study up directly after U0015, as the same analyst; the notes give t
   - Rahlfs Jer 40 = MT Jer 33.
   - I also read Swete (`working-directory/sources/texts/swete-pass2/`) at every Greek verse named here, and it agrees with Rahlfs in substance.
 - **New Testament:** SBLGNT (each book's `pass3/prep/plain.md`). Quotations leave out the edition's apparatus signs.
+  - *Corrected in review 3 by d04, 2027-01-02:* a span is quoted exactly as the edition stands, marks included (decisions-review1-d10, rule 9, in force when this record was written). The one quotation affected is Matt 24:35 (section 12), which the edition prints «ὁ οὐρανὸς καὶ ἡ γῆ ⸀παρελεύσεται, οἱ δὲ λόγοι μου οὐ μὴ παρέλθωσιν». The other Greek New Testament quotations of the record have no mark within their spans.
 
 No modern copyrighted translation is quoted. The English renderings are my own.
 
@@ -48,7 +49,7 @@ The open end of the Psalms overlaps Isaiah and Jeremiah, so the order does not s
 - that David will not lack a son on his throne, nor the Levitical priests a man before him (Jer 33:17-22);
 - that the seed of Jacob and of David will not be rejected (Jer 33:25-26), against those who say he has rejected "the two families" (33:24).
 
-Jeremiah calls day and night «בְּרִיתִי הַיּוֹם ... בְּרִיתִי הַלָּיְלָה» (33:20) and «בְרִיתִי יוֹמָם וָלָיְלָה חֻקּוֹת שָׁמַיִם וָאָרֶץ» (33:25). The same form, with the same measure, is spoken for David's seed and throne in Ps 89: «כִּימֵי שָׁמָיִם» (89:30), «כַשֶּׁמֶשׁ נֶגְדִּי כְּיָרֵחַ יִכּוֹן עוֹלָם» (89:37-38), with the faithfulness set «בַּשָּׁמַיִם» (89:3). Isaiah gives it with the oath of Noah as pattern (54:9-10), and with the new heavens and earth as measure (66:22).
+Jeremiah calls day and night «בְּרִיתִי הַיּוֹם ... בְּרִיתִי הַלָּיְלָה» (33:20) and «בְרִיתִי יוֹמָם וָלָיְלָה חֻקּוֹת שָׁמַיִם וָאָרֶץ» (33:25). The same form, with the same measure, is spoken for David's seed and throne in Ps 89: «כִּימֵי שָׁמָיִם» (89:30), «כַשֶּׁמֶשׁ נֶגְדִּי כְּיָרֵחַ יִכּוֹן עוֹלָם» (89:37-38), with the faithfulness set «בַּשָּׁמַיִם» (89:3). *Corrected in review 3 by d04, 2027-01-02: «בַּשָּׁמַיִם» does not stand in Ps 89:3; the verse reads «שָׁמַיִם תָּכִן אֱמוּנָתְךָ בָהֶם» ("the heavens: you establish your faithfulness in them"). Read the words of the edition. Reason: the quotation must stand in the edition as quoted.* Isaiah gives it with the oath of Noah as pattern (54:9-10), and with the new heavens and earth as measure (66:22).
 
 **What it includes.** The two tests are stated in the notes and applied to every passage:
 - **Test 1, named:** 6 passages (Ps 89:29-38; Isa 66:22; Jer 31:35-37; 33:17-18 with 33:20-21; 33:19-22; 33:23-26).
@@ -128,8 +129,8 @@ Each entry gives the passage, the test it meets, the words as the edition prints
 
 ## 5. Relations to other concepts
 
-- **Beneath U0013** (the covenant) [disputed: G05-012; by d01, D01-01, the concept list places U0412 there]: U0412.H6. g05 judged the pair "related but distinct" and noted that Gen 8:22 does not name it a covenant, and that Jeremiah does not cite Gen 8:22. The Genesis order of day and night (Gen 8:22) and the covenant after the flood (Gen 9:8-17) stand behind Jer 33:20, 25 and Isa 54:9. U0013's study queued an observation (not a link) from Jer 33:20, 25 to Gen 8:22. The link Isa.54.9a>L0 → Gen 9:11 holds.
-- **Beneath U0025** (the covenant with David) [disputed: G05-056]. U0025's entry includes Ps 89:4-5, 20-38, the verses of this unit's two Ps 89 passages. By d06 Q48 the two are distinct concepts that overlap at Jer 33:20-21, 25-26 and Ps 89:30, 37-38, and the placement keeps its tag: U0412.H5. U0025's study counted Jer 33:17, 21-22, 26 and Ps 89:37-38.
+- **Beneath U0013** (the covenant) [disputed: G05-012; *corrected in review 3 by d04, 2027-01-02: the entry tags this placement [disputed: G05-025], the merged record itself; G05-012 is not named in the entry*; by d01, D01-01, the concept list places U0412 there]: U0412.H6. g05 judged the pair "related but distinct" and noted that Gen 8:22 does not name it a covenant, and that Jeremiah does not cite Gen 8:22. The Genesis order of day and night (Gen 8:22) and the covenant after the flood (Gen 9:8-17) stand behind Jer 33:20, 25 and Isa 54:9. U0013's study queued an observation (not a link) from Jer 33:20, 25 to Gen 8:22. The link Isa.54.9a>L0 → Gen 9:11 holds.
+- **Beneath U0025** (the covenant with David) [disputed: G05-056]. *Corrected in review 3 by d04, 2027-01-02: the entry tags this placement [disputed: G05-025]; G05-056 is g05's entry for the promise to David, named in the entry's open disagreement 5 as the record judged against, not the tag of the placement.* U0025's entry includes Ps 89:4-5, 20-38, the verses of this unit's two Ps 89 passages. By d06 Q48 the two are distinct concepts that overlap at Jer 33:20-21, 25-26 and Ps 89:30, 37-38, and the placement keeps its tag: U0412.H5. U0025's study counted Jer 33:17, 21-22, 26 and Ps 89:37-38.
 - **U0424** (the condition on the throne), excluded by the entry: U0412.H4.
 - **U0015** (the seed). My U0015 study counted Jer 31:35-37 and 33:23-26, and Isa 66:22.
 - **U0512** (YHWH's unchangeableness), U0418 (steadfast love that does not end) and U0001 (the Maker). Their studies queued links on the same verses. This unit is the particular form, the created order as pledge.
@@ -167,6 +168,8 @@ Each link was looked up in the matrix, the book's `pass3/links.jsonl` and its `q
   - David and the Levites: 33:21-22, the two named in the preceding word.
 - **D2. The pledge to the Levites and the priesthood changed** (U0412.H2). Jer 33:18 reads «וְלַכֹּהֲנִים הַלְוִיִּם לֹא־יִכָּרֵת אִישׁ מִלְּפָנָי מַעֲלֶה עוֹלָה ... כָּל־הַיָּמִים». Heb 7:12 reads «μετατιθεμένης γὰρ τῆς ἱερωσύνης». Both are recorded, not harmonised.
 - **D3. The condition** (U0412.H4). Ps 89:31-35 sets the chastening of the sons who forsake the law beside the covenant not profaned: «וּפָקַדְתִּי בְשֵׁבֶט פִּשְׁעָם ... וְחַסְדִּי לֹא־אָפִיר מֵעִמּוֹ ... לֹא־אֲחַלֵּל בְּרִיתִי». 1 Kgs 2:4 states the throne with «אִם־יִשְׁמְרוּ בָנֶיךָ». Jer 33:17 states it without a condition.
+
+- **D4. Ps 89:3, the heavens and the faithfulness.** *Added in review 3 by d04, 2027-01-02.* The record counts Ps 89:2-5 by test 2, reading «שָׁמַיִם תָּכִן אֱמוּנָתְךָ בָהֶם» as the pledge set in the heavens, as sure as they are. The text admits another reading: the heavens are the place where YHWH's faithfulness is established and praised, in the assembly of the holy ones (89:6 «וְיוֹדוּ שָׁמַיִם פִּלְאֲךָ יְהוָה אַף־אֱמוּנָתְךָ בִּקְהַל קְדֹשִׁים»; 89:7 «כִּי מִי בַשַּׁחַק יַעֲרֹךְ לַיהוָה»), not the fixed order of creation made the measure of the pledge, which the psalm states only at 89:30, 37-38. Support for the record's reading: 89:3 sets «עוֹלָם חֶסֶד יִבָּנֶה» beside the heavens, and 89:4-5 follow with the oath to David «עַד־עוֹלָם»; 89:38 names «וְעֵד בַּשַּׁחַק נֶאֱמָן». Support for the other: 89:3 has no "as" or "if" and names no sun, moon or ordinance; 89:6-9 make the heavens the company that praises. The count of Ps 89:2-5 rests on this reading (U0412.H1).
 
 ## 9. Textual notes gathered
 
@@ -210,7 +213,7 @@ Each link was looked up in the matrix, the book's `pass3/links.jsonl` and its `q
   - Ps 102:26-29 «הֵמָּה יֹאבֵדוּ וְאַתָּה תַעֲמֹד ... וְזַרְעָם לְפָנֶיךָ יִכּוֹן»: the servants' seed established, but spoken in the psalmist's prayer;
   - Isa 51:6 «כִּי־שָׁמַיִם כֶּעָשָׁן נִמְלָחוּ ... וִישׁוּעָתִי לְעוֹלָם תִּהְיֶה»;
   - Matt 5:18 «ἕως ἂν παρέλθῃ ὁ οὐρανὸς καὶ ἡ γῆ, ἰῶτα ἓν ἢ μία κεραία οὐ μὴ παρέλθῃ ἀπὸ τοῦ νόμου»;
-  - Matt 24:35 «ὁ οὐρανὸς καὶ ἡ γῆ παρελεύσεται, οἱ δὲ λόγοι μου οὐ μὴ παρέλθωσιν».
+  - Matt 24:35 «ὁ οὐρανὸς καὶ ἡ γῆ παρελεύσεται, οἱ δὲ λόγοι μου οὐ μὴ παρέλθωσιν». *Corrected in review 3 by d04, 2027-01-02: the edition prints «⸀παρελεύσεται» (see Editions).*
   - These are near in form, but the pledge is not to Israel, David or the Levites (U0412.H1).
 - **The formula without creation:**
   - Jer 35:19 «לֹא־יִכָּרֵת אִישׁ לְיוֹנָדָב בֶּן־רֵכָב» (excluded by the merged record);
