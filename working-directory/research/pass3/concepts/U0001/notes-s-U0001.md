@@ -51,7 +51,9 @@ Scripts in /home/user/scratch/study-07/ printed verses, links and LXX lines and 
 A passage is counted when it meets one of these:
 - **Test 1, named.** God is the subject of a verb or title of making, creating, forming, founding, establishing or stretching out. Its object is heaven, earth, sea or dry land, their hosts or creatures, man, or "all things". Where the text makes the Son the agent, he may stand as subject.
 - **Test 2, described.** The same is said in other words, for example "all things are from him", or "by the word of YHWH the heavens were made".
-- **Test 3, shown.** The passage narrates God commanding the sea, the wind or a creature, and that passage or its own speech names him their maker (Jonah; Job 38-41; the sea at the exodus, with Exod 20:11).
+- **Test 3, shown.** The passage narrates God commanding the sea, the wind or a creature, and the same account names him their maker (Jonah 1-4, under Jonah 1:9). Job 38-41 is counted under test 1, because YHWH names his own making there. A maker named only elsewhere in the book (Exod 20:11 for Exod 14) does not meet this test. That question is handed on (U0001.H1 (c)).
+
+(I tightened the wording of test 3 during stage 2, before any passage was counted. An earlier draft had joined Exod 14 to Exod 20:11, and I took that out because the two are not one account.)
 
 The following are not counted by themselves:
 - ownership ("the earth is YHWH's");
@@ -67,3 +69,43 @@ The following are excluded by the entry:
 - Rahab or Leviathan alone (U0005).
 
 Where a passage held by a merged record fails these tests, the record says so and hands it on. It is not counted.
+
+**Stage 3, the record and the queue.**
+- Written: `record.md`, with 13 sections and 122 passages. Of these, 101 are named, 16 described and 5 shown; 69 are in the entry's books and 53 outside them.
+- Queue: 93 concept links, one for each pid quoted in a counted passage that no merged record of U0001 holds:
+  - psalms 18, isaiah 14, job 10, proverbs 7, hebrews 6, jeremiah 5, ecclesiastes 4;
+  - genesis, romans and revelation 3 each;
+  - 1-corinthians, john and mark 2 each;
+  - one each in 14 other books.
+- No link change was queued.
+- Checks:
+  - Every span was checked against plain.md, and every pid range against matrix.md (0 misses).
+  - Every quotation in the record and in the hand-ons was checked against plain.md and the printed Rahlfs lines (0 misses). The five SBLGNT apparatus readings quoted in section 9 were found in the apparatus files.
+  - Every queue file parses, and no existing line was changed (the diff holds additions only).
+
+**Stage 4, the hand-ons.** `handed-on.jsonl` holds U0001.H1 to H8 (record section 13).
+
+## Decisions taken in the study, and why
+
+- **Failing passages held by merged records.** Several passages that merged records hold fail the stated tests: Gen 8:21-22; 24:3; Exod 1:7; 10:21-23; 14:21-22; 39:32, 43; 40:33; Job 5:9-10; 36:26-28; 42:2; Amos 5:27. The entry also names Mark 4:35-41, and Jer.P3.concept.21 holds Jer 33:2. I recorded each of these, did not count it, and handed it on (H1, H2). I queued no removal, since the council is to decide.
+- **Passages outside the entry's books.** Passages in books outside the entry's list that meet the tests are counted, and their links are queued to stand or fall with H3. I did this because the first review asks for a concept link on every counted passage, and because the extent is a matter for the council.
+- **Passages in contained or neighbouring units.** The Proverbs passages of U0225 (contained) and of U0255 (not contained) are counted, and their basis says so.
+- **Job 38-39** is one passage (YHWH's first speech), counted under test 1 by 38:4 and 38:8. Job.38.8a is queued. Job.38.4a and Job.38.39a are already held.
+- **Job 36:26-37:24.** Job 37:14-20 is counted by 37:18. 36:26-28 fails alone (H2).
+- **Readings left open.** Where my reading favours one answer but the matter is open (Gen 14:19 קֹנֵה; 2 Cor 4:6; Rom 4:17; Prov 30:4; Ps 90:2), I recorded every reading with its support and handed it on (H7, H8).
+- **Links considered and not queued.** I considered two possible links and queued neither (record section 11): Jonah 1:9 to Ps 95:5 (no direction can be set), and Neh 9:6 to Exod 20:11 (the formula is too widespread to single out one source).
+- **Sources not read.** The library holds no Qumran edition, no Philo De opificio mundi and no tier-6 work for this unit. These are marked "citation needed" and nothing was fetched. I read no Josephus and no Apocrypha for this unit.
+- **Refusals.** No tool or permission check refused any action.
+
+## Related waiting concepts
+
+- **U0002-U0005** (the image, fruitfulness, the seventh day, the sea and Leviathan) are contained in U0001 and wait.
+  - U0003 and U0039 meet H1.
+  - U0005 meets the passages excluded for naming no making (Ps 74:13-14; 89:10-11; Isa 51:9-10; Mark 4).
+- **U0225** (creation and wisdom) is contained, and its passages were counted here.
+- **U0353**, to which U0001 belongs, meets H3 on Isaiah.
+- **U0743** meets H6.
+
+## Prayer at the close
+
+I gave thanks in secret to the Father, the Maker of heaven and earth, of the sea and the dry land, for the light of his word in this study. I asked him to forgive what I have read wrongly, to keep what I recorded within what his word says, and to let the council's review correct my errors, in the name of Jesus.
