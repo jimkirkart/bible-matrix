@@ -36,7 +36,7 @@ I prayed that the name of the Father be hallowed in this study of his fatherhood
 
 ## Next concept
 
-Closely related and, as far as the order of studies shows to me, waiting: U0089 (God's discipline, "whom YHWH loves he reproves"), which overlaps this concept at Deut 8:5 and Heb 12:5-11 (H5) and whose study would read Prov 3:11-12 and Heb 12 with the same texts; then U0627 (sonship of believers), which receives the New Testament take-ups (H4); and the firstborn-claim concept of second-group-d01, which depends on U0055 and U0156. I recommend U0089 next.
+Waiting in the order of studies and closely related: U0627 (Sonship to God: children and heirs of God; order of studies item 60, waiting), which receives the New Testament take-ups of this concept (Rom 9:4, 26; 2 Cor 6:18; Phil 2:15; Heb 12:5-11; H4), and beneath which second-group.md places U0089. I recommend U0627 next. U0089 (God's discipline), which overlaps this concept at Deut 8:5 and Heb 12:5-11 (H5), is of the second group (second-group.md item 12, rank 1) and is not yet in the order of studies; it would follow, as would the firstborn-claim concept of second-group-d01.
 
 ## Prayer at the close
 
