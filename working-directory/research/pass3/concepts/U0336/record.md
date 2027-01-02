@@ -371,6 +371,7 @@ Each passage below carries the test it meets. Section 2 ends with the passages h
 90. **Zech.10.1a** (Zech 10:2). T1.
     - «וְהַקּוֹסְמִים חָזוּ שֶׁקֶר וַחֲלֹמוֹת הַשָּׁוא יְדַבֵּרוּ».
     - Diviners, not named prophets (H3).
+    - *Corrected in review 2 by d08, 2027-01-02.* By the record's own statement, Zech 10:2 does not meet T1 as T1 is stated ("names prophets who speak falsehood ..."). The verse names «הַתְּרָפִים» and «הַקּוֹסְמִים», not prophets, and it meets no other test. It is counted here only if U0336.H3 is answered for the diviners, so it belongs with the passages that meet none of the tests by themselves (compare H5). The study's concept-link line on Zech.10.1a waits on H3. A line saying so is appended to `zechariah/queue.jsonl`.
 91. **Zech.13.2b** (Zech 13:2-6). T1.
     - «וְגַם אֶת־הַנְּבִיאִים וְאֶת־רוּחַ הַטֻּמְאָה אַעֲבִיר מִן־הָאָרֶץ» (13:2);
     - «לֹא תִחְיֶה כִּי שֶׁקֶר דִּבַּרְתָּ בְּשֵׁם יְהוָה» (13:3);
@@ -436,6 +437,7 @@ Each passage below carries the test it meets. Section 2 ends with the passages h
      - «καὶ ἐκ τοῦ στόματος τοῦ ψευδοπροφήτου πνεύματα ⸂τρία ἀκάθαρτα⸃».
 113. **Rev.19.19a** (Rev 19:19-21). T1.
      - «ὁ ψευδοπροφήτης ὁ ποιήσας τὰ σημεῖα ἐνώπιον αὐτοῦ, ἐν οἷς ἐπλάνησεν» (19:20).
+     - *Corrected in review 2 by d08, 2027-01-02.* The SBLGNT prints «⸂μετ’ αὐτοῦ ὁ⸃ ψευδοπροφήτης ὁ ποιήσας τὰ σημεῖα ἐνώπιον αὐτοῦ, ἐν οἷς ἐπλάνησεν». The article before ψευδοπροφήτης stands inside the variant unit, and the quotation above drops it from the unit and leaves out the marks. The queued span («ψευδοπροφήτης ὁ ποιήσας τὰ σημεῖα ἐνώπιον αὐτοῦ,») stands in the edition as quoted and needs no change.
 114. **Rev.20.7a** (Rev 20:7-10). T1.
      - «ὅπου καὶ τὸ θηρίον καὶ ὁ ψευδοπροφήτης» (20:10).
 
@@ -460,6 +462,7 @@ They are counted above because the records hold them, and each serves as the set
   - «לֹא־אֱלֹהִים שְׁלָחוֹ» (Neh 6:12).
   - LXX «οὐκ ἀπέστειλα», «οὐκ ἀπέσταλκεν».
 - **Without word or command:** «לֹא־דִבַּרְתִּי» (Jer 23:21; Ezek 13:7), «וַיהוָה לֹא דִבֵּר» (Ezek 22:28), «לֹא צִוִּיתִים» (Jer 14:14; 23:32; 29:23), «אֲשֶׁר לֹא־צִוִּיתִיו» (Deut 18:20).
+  - *Corrected in review 2 by d08, 2027-01-02.* Two forms are not as the edition prints them. Ezek 13:7 reads «וַאֲנִי לֹא דִבַּרְתִּי», without the maqqef of Jer 23:21 «לֹא־דִבַּרְתִּי». Jer 29:23 reads «אֲשֶׁר לוֹא צִוִּיתִם», not «לֹא צִוִּיתִים».
 - **Falsehood in the name:** «שֶׁקֶר ... בִּשְׁמִי» (Jer 14:14; 23:25; 27:15; 29:9, 21, 23; Zech 13:3); «נִבְּאוּ בַבַּעַל» (Jer 2:8; 23:13).
 - **Vanity, lies and whitewash:** «שָׁוְא» (Ezek 12:24; 13:6-9, 23; 22:28; Lam 2:14; Zech 10:2); «כָּזָב» (Ezek 13:6-9, 19; 22:28; Mic 2:11 «כִּזֵּב»); «תָפֵל» (Ezek 13:10-15; 22:28; Lam 2:14).
 - **The own heart:**
@@ -482,6 +485,7 @@ They are counted above because the records hold them, and each serves as the set
   - Greek «ἀπὸ τῶν καρπῶν αὐτῶν ἐπιγνώσεσθε», «δοκιμάζετε», «διακρίνω/διάκρισις».
 - **The refusal:** «אַל־תַּטִּפוּ» (Mic 2:6); «לֹא תִּנָּבְאוּ» (Amos 2:12; 7:13, 16); «דַּבְּרוּ־לָנוּ חֲלָקוֹת» (Isa 30:10).
 - **Greek names:** «ψευδοπροφήτης» (LXX Jer 6:13; 33:7 [MT 26:7]; 34:9 [27:9]; 35:1 [28:1]; 36:8 [29:8]; Zech 13:2; NT passim); «ψευδόχριστοι»; «προφῆτις» (Rev 2:20).
+  - *Corrected in review 2 by d08, 2027-01-02.* The list is incomplete. Rahlfs (CCAT) also reads «ψευδοπροφῆται»/«ψευδοπροφήτας» at Jer 33:8, 11, 16 (MT 26:8, 11, 16) and 36:1 (MT 29:1). See D6.
 
 ---
 
@@ -667,6 +671,10 @@ Each link points from the later text to the earlier. Each was looked up in the m
 
 The Hebrew leaves the judgement to the context («הַנָּבִיא» of Hananiah as of Jeremiah, Jer 28:1, 5). The Greek makes it in the word. The New Testament uses the Greek word. Recorded; no harmonizing.
 
+*Corrected in review 2 by d08, 2027-01-02.* The list above is incomplete. The CCAT Rahlfs text has «ψευδοπροφ-» in ten places: Jer 6:13; 33:7, 8, 11, 16 (MT 26:7, 8, 11, 16); 34:9 (MT 27:9); 35:1 (MT 28:1); 36:1, 8 (MT 29:1, 8); and Zech 13:2. Each time the Hebrew has «נְבִאִים»/«נְבִיאִים» or «הַנָּבִיא».
+- At 33:8 and 33:11 the Greek names as false prophets the prophets who seize Jeremiah and call for his death (MT 26:8, 11). At 33:16 it names them so where the princes acquit him (MT 26:16). Both are passages counted here (Jer.26.7a, T4; Jer.26.16a, T3), and D10 records what follows from them.
+- At 36:1 (MT 29:1) the Greek names as false prophets the prophets of the exile to whom the letter is sent.
+
 **D7. Amos 7:14.**
 - «לֹא־נָבִיא אָנֹכִי וְלֹא בֶן־נָבִיא אָנֹכִי» has no verb. Readings: present ("I am no prophet", denying the guild for bread of 7:12) or past ("I was no prophet", before YHWH took him, 7:15). LXX «οὐκ ἤμην προφήτης».
 - Zech 13:5 uses the same words on the lips of a prophet who disowns prophecy (Zech.13.2b>L3).
@@ -681,6 +689,12 @@ The Hebrew leaves the judgement to the context («הַנָּבִיא» of Hanani
 - The records differ on whether prophecy in another god's name belongs here.
 - Recorded; handed on (H3).
 
+**D10. The prophets of Jer 26: refusers of the sent word, or false prophets.** *Added in review 2 by d08, 2027-01-02.*
+- «וַיִּתְפְּשׂוּ אֹתוֹ הַכֹּהֲנִים וְהַנְּבִאִים וְכָל־הָעָם לֵאמֹר מוֹת תָּמוּת» (Jer 26:8); «וַיֹּאמְרוּ הַכֹּהֲנִים וְהַנְּבִאִים אֶל־הַשָּׂרִים ... מִשְׁפַּט־מָוֶת לָאִישׁ הַזֶּה» (26:11).
+- (a) The record's reading, T4. The Hebrew calls them only «הַנְּבִאִים», and what they do in Jer 26 is to refuse the sent word and seek the death of the one who speaks it. Chapter 26 gives no word of theirs in YHWH's name.
+- (b) T1 as well. Rahlfs names them «οἱ ψευδοπροφῆται» (33:8, 11, 16). In the book's own setting, the prophets of Jerusalem in Jehoiakim's and Zedekiah's days are those who prophesy falsehood in YHWH's name («שֶׁקֶר הַנְּבִאִים נִבְּאִים בִּשְׁמִי», Jer 14:14; «כִּי שֶׁקֶר הֵם נִבְּאִים לָכֶם», 27:14), and 26:7 comes within that setting.
+- The Hebrew of Jer 26 does not settle which reading is meant. Both readings leave the passage counted; they differ only in the test it meets.
+
 ---
 
 ## 9. Textual notes gathered
@@ -693,6 +707,15 @@ The Hebrew leaves the judgement to the context («הַנָּבִיא» of Hanani
   - Jer 29:23 «הו ידע»;
   - Jer 37:19 «ואיו»;
   - Lam 2:14 «שביתך».
+  - *Corrected in review 2 by d08, 2027-01-02.* The qere is held in the library. Macula Hebrew (`raw.githubusercontent.com/Clear-Bible/macula-hebrew/main/WLC/tsv/macula-hebrew.tsv`, listed in INDEX.md) gives the qere in the Leningrad text for each form, and d07 R5 (review 1) asks for it to be marked. The qere readings, with the cantillation left out:
+    - Jer 14:14 «ואלול ותרמות» (Qere «וֶאֱלִיל וְתַרְמִית»);
+    - Jer 23:18 «דברי» (Qere «דְּבָרוֹ»);
+    - Jer 26:18 «מיכיה» (Qere «מִיכָה»);
+    - Jer 28:1 «בשנת» (Qere «בַּשָּׁנָה»);
+    - Jer 29:23 «הו ידע» (Qere «הַיּוֹדֵעַ»);
+    - Jer 37:19 «ואיו» (Qere «וְאַיֵּה»);
+    - Lam 2:14 «שביתך» (Qere «שְׁבוּתֵךְ»).
+    - "Citation needed" is withdrawn for the qere.
 - **Jer 23:26.** «תַּרְמִת לִבָּם» is pointed; Jer 14:14 has the ketiv «ותרמות».
 - **Zech 10:2 «הַשָּׁוא».** Printed as the edition prints it, without the qamets of «שָׁוְא» elsewhere.
 - **Ezek 13:16 «שָׁלֹם»** (defective) beside «שָׁלוֹם» in 13:10.
@@ -720,6 +743,11 @@ The Greek of the books outside the Hebrew canon (CCAT) was searched for «ψευ
   - Usage: the sent prophet is awaited and is recognised as «πιστός».
 
 No writing outside the library was consulted. Josephus on the false prophets of the war was not read: citation needed (Josephus, Jewish War 6.285-288; not in the library index).
+
+*Corrected in review 2 by d08, 2027-01-02.* Josephus' Jewish War is in the library in Whiston's English (`sources/www.gutenberg.org/files/2850/2850-h/2850-h.htm`, INDEX.md). The Greek was not read, and the evidence is weighed as a translation (tier 3).
+- War 6.5.2 (6.285-287): "A false prophet was the occasion of these people's destruction, who had made a public proclamation in the city that very day, that God commanded them to get upon the temple, and that there they should receive miraculous signs of their deliverance. Now there was then a great number of false prophets suborned by the tyrants to impose on the people, who denounced this to them, that they should wait for deliverance from God."
+- War 2.13.5 (2.261-262): "an Egyptian false prophet ... was a cheat, and pretended to be a prophet also".
+- Usage only: in the first century the false prophet is one who promises deliverance in God's name, with signs, and who is hired ("suborned"). These are the marks the texts name (Jer 14:13; 23:17; Neh 6:12; Matt 24:24). Josephus does not decide any passage. "Citation needed" is withdrawn.
 
 ---
 
