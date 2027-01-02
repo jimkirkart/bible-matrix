@@ -316,3 +316,67 @@ Reason: For: the testimony is built on the Father's own declaration from heaven,
 Selected.
 Passages: 2 Pet 1:17-18, «λαβὼν γὰρ παρὰ θεοῦ πατρὸς τιμὴν καὶ δόξαν φωνῆς ἐνεχθείσης αὐτῷ τοιᾶσδε ὑπὸ τῆς μεγαλοπρεποῦς δόξης· Ὁ υἱός μου ὁ ἀγαπητός μου οὗτός ἐστιν, εἰς ὃν ἐγὼ εὐδόκησα— καὶ ταύτην τὴν φωνὴν ἡμεῖς ἠκούσαμεν ἐξ οὐρανοῦ ἐνεχθεῖσαν σὺν αὐτῷ ὄντες ἐν τῷ ἁγίῳ ὄρει», "for having received from God the Father honour and glory, a voice of this kind having been borne to him by the Majestic Glory: This is my Son, my beloved, in whom I have been well pleased; and this voice we heard borne from heaven, being with him on the holy mountain".
 Reason: The concept is God the Father's own declaration, spoken from heaven in the first person («μου», «ἐγώ») and heard by the apostles, naming the Son His beloved and declaring Himself His Father and His delight in Him; it is a declaration of God spoken directly to men.
+
+### U0713. The faithfulness of God (πιστὸς ὁ θεός)
+
+Not selected.
+Reason: The passages state who God is («πιστὸς ὁ θεός», "God is faithful"; «ἀρνήσασθαι γὰρ ἑαυτὸν οὐ δύναται», "for he cannot deny himself") but in the words of Paul (1 Thess 5:24; 1 Cor 1:9; 10:13; 2 Cor 1:18-20; 2 Tim 2:13), not in God's own.
+
+### U0714. Counted worthy of the kingdom of God and of the calling
+
+Not selected.
+Reason: The passages are Paul's statements and prayers (2 Thess 1:5, 11; 1 Thess 2:12), in which God does not speak.
+
+### U0715. God's comfort (παράκλησις) in affliction
+
+Not selected.
+Reason: The passages are Paul's blessing and account of God's comfort (2 Cor 1:3-7; 7:4-13), and the words of Isaiah they recall (Isa 49:13; 40:1; 51:12) are taken up by allusion only or named as observations, not quoted as God's.
+
+### U0716. Imitation: of God, of Christ, of the apostles, and of the good seen in others
+
+Not selected.
+Reason: The passages are the apostles' charges to imitate (3 John 11; 1 Thess 1:6; 1 Cor 11:1; Eph 5:1; Phil 3:17; 2 Tim 3:10), in which God does not speak.
+
+### U0717. Pleasing God, not men
+
+Not selected.
+Reason: The passages are Paul's account of his aim and his charge (1 Thess 2:4, 15; 4:1), in which God does not speak.
+
+### U0718. Walking worthily: of God, of the calling and of the Lord
+
+Not selected.
+Reason: The passages are Paul's charges about the walk (1 Thess 2:12; 4:1, 12; Eph 4:1; 5:2-15; Col 1:10; 2:6), in which God does not speak.
+
+### U0719. Walking in order: working with one's own hands and eating one's own bread
+
+Not selected.
+Reason: The passages are Paul's charges and example (1 Thess 4:11-12; 2 Thess 3:6-13), in which God does not speak.
+
+### U0720. Withdrawal from a brother who walks in disorder, and admonition of him as a brother
+
+Not selected.
+Reason: The passages are Paul's charge to the church (2 Thess 3:6, 14-15), in which God does not speak.
+
+### U0721. Testing and approval (δοκιμάζω, δόκιμος)
+
+Not selected.
+Reason: The passages are Paul's words about God's testing and the church's (1 Thess 2:4-5; 5:21; 2 Cor 2:9; 10:18; 13:3-7); the Lord's own words of Jer 17:10 and 11:20, which the record names, are not quoted or taken up in them.
+
+### U0722. Denying the only Master and Lord, the Master that bought them
+
+Not selected.
+Reason: The passages are Jude's and 2 Peter's description of the ungodly (Jude 4, 8; 2 Pet 2:1), in which God does not speak.
+
+### U0723. The way of Balaam
+
+Not selected.
+Reason: The passages are 2 Peter's description of the false teachers by Balaam's example (2 Pet 2:13, 15-16), and the texts of Numbers they take up are named for Balaam's wage and rebuke, not for a word of God.
+
+### U0724. The mind (νόημα) hardened, blinded and corrupted, or brought into captivity to the obedience of Christ
+
+Not selected.
+Reason: The passages are Paul's statements (2 Cor 2:11; 3:14; 4:4; 10:5; 11:3), in which God does not speak.
+
+## Count
+
+Of the 72 concepts of this share: 3 selected (U0680, U0681, U0712); 12 undecided (U0653, U0658, U0665, U0666, U0673, U0675, U0687, U0692, U0699, U0700, U0705, U0711); 57 not selected.
