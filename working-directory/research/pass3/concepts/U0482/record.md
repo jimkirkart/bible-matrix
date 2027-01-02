@@ -22,6 +22,9 @@ Input: the approved entry (concept-list.md 176) with its six open disagreements;
 
 **What the first hearers could understand, kept apart from later disclosure.**
 - *The first hearers.* They heard of a king of their own to come to Jerusalem. He would not be the chariot-riding king of the last kings of David's house (Jer 17:25; 22:4). He would come on a donkey, as Judah's ruler and Israel's judges rode, and his peace would reach the nations.
+
+*Decided in review 1 by d10, 2027-01-02 (rv1-d03-005):* the sentence above on the chariot-riding kings rests on the link to Jer 17:25; 22:4. That link is decided to be made (section 5, item 8), so the sentence may stand, read in this way. Hearers who had the words of "the former prophets" (Zech 1:4; 7:7, 12) could hear in Zech 9:9-10 the contrast with the kings whom Jeremiah promised would come in by the gates riding in chariot and on horses. What Zech 9:9-10 itself says is that the king comes riding a donkey, and that YHWH cuts off the chariot and the horse. The sentence does not rest on Mic 4:8 or Ps 33:16-17, which are observations.
+
 - *The later disclosure.* The New Testament names who he is: Jesus of Nazareth, the son of David (Matt 21:9). The disciples understood it "only when Jesus was glorified" (John 12:16). The New Testament also discloses that this king weeps over the city that does not know "the things that make for peace" (Luke 19:41-42), and that he is rejected and killed before his reign (Matt 21:38-42; 23:37-39).
 
 ## 2. The text of the name
@@ -129,6 +132,12 @@ Each with the wording at both ends; the link points from the later to the earlie
 6. **Zech 9:9-10 → Mic 4:8.** «יָבוֹא לָךְ ... בַּת יְרוּשָׁלִַם ... וּמָשְׁלוֹ» / «עָדֶיךָ תֵּאתֶה וּבָאָה הַמֶּמְשָׁלָה הָרִאשֹׁנָה ... לְבַת־יְרוּשָׁלִָם». The dominion that comes to daughter Jerusalem. Allusion, possible; proposed (queued).
 7. **Zech 9:9-10 → Ps 33:16-17.** «מַלְכֵּךְ ... נוֹשָׁע ... וְסוּס» / «אֵין־הַמֶּלֶךְ נוֹשָׁע ... שֶׁקֶר הַסּוּס לִתְשׁוּעָה». Allusion, possible; proposed (queued).
 8. **Zech 9:9-10 → Jer 22:4 (and 17:25).** «יָבוֹא ... וְרֹכֵב עַל־חֲמוֹר ... וְהִכְרַתִּי־רֶכֶב ... וְסוּס» / «וּבָאוּ ... מְלָכִים ... רֹכְבִים בָּרֶכֶב וּבַסּוּסִים». Contrastive allusion, possible; proposed (queued). Section 12, matter 2.
+
+*Decided in review 1 by d10, 2027-01-02 (rv1-d03-005):*
+- **Item 8 (Jer 22:4 with 17:25): the link is made, kind allusion (contrastive), certainty possible, as the study proposed.** Only these two places in Jeremiah and Zech 9:9-10 join a king (מְלָכִים / מַלְכֵּךְ) who comes (בוא) into Jerusalem riding (רכב), with chariot (רֶכֶב) and horse (סוּס). In Jeremiah the kings come riding in chariot and on horses. In Zechariah the king comes riding a donkey, and chariot and horse are cut off. The cluster is found together nowhere else, and the foils (Ps 20:8; Hos 1:7; Isa 31:1) have the horses and chariots but no king coming in riding. So the wording shows what Zechariah does with Jeremiah's words: it announces a king to come whose entry is not that of the kings promised on David's throne. *Direction:* the reference of facts gives Jeremiah an open end (because of ch. 52), so it overlaps Zechariah, and the direction is judged from the texts. Jer 22:1-4 and 17:19-25 are spoken to a reigning «מֶלֶךְ יְהוּדָה הַיֹּשֵׁב עַל־כִּסֵּא דָוִד» and his servants entering the gates, so they belong to the time before the exile (Jer 1:3). Zech 9:9-10 announces a king to come when none reigns, in a book whose dated oracles begin in the second year of Darius (Zech 1:1) and which names "the former prophets" (1:4; 7:7, 12). The link runs Zech → Jer.
+- **Item 6 (Mic 4:8) and item 7 (Ps 33:16-17): not links, observations.** The shared words are common ones: בוא, the address to daughter Zion and daughter Jerusalem, and a word of the root משׁל with Micah; מֶלֶךְ, נוֹשָׁע and סוּס over two verses with the psalm. Words of the same kind stand in the foils, which the study rightly does not link, and the address pair stands also in Zeph 3:14, which is linked on its own wording. A certainty of "possible" does not make a link out of words the wording does not show to be taken up.
+Queued on Zech.9.9a (zechariah/queue.jsonl). Items 6-8 above are kept as written.
+
 9. **Matt 21:5 → Zech 9:9 and Isa 62:11.** Quotation, combined: «Εἴπατε τῇ θυγατρὶ Σιών» is Rahlfs Isa 62:11 «εἴπατε τῇ θυγατρὶ σιων»; the rest is Zech 9:9 (Matt.21.4a>L0, L1).
 10. **John 12:15 → Zech 9:9 and Zeph 3:16.** Quotation, combined: «Μὴ φοβοῦ, θυγάτηρ Σιών» answers Hebrew Zeph 3:16 «אַל־תִּירָאִי צִיּוֹן» (Rahlfs there reads «θάρσει σιων»), then Zech 9:9 (John.12.14a>L0, L1). Isa 40:9 «אַל־תִּירָאִי» to the herald of Zion is possible as well; Zeph 3:16 is closer, because it names Zion and stands beside «מֶלֶךְ יִשְׂרָאֵל».
 11. **Matt 21:9; Mark 11:9; Luke 19:38; John 12:13 → Ps 118:25-26.** Quotation: «Εὐλογημένος ὁ ἐρχόμενος ἐν ὀνόματι κυρίου» is Rahlfs 117:26. «Ὡσαννά» transliterates «הוֹשִׁיעָה נָּא» (118:25).
@@ -205,6 +214,9 @@ None was needed to decide any reading; every decision rests on the wording in th
 ## 12. The entry's open matters, investigated
 
 1. **Is the king of Zech 9:9-10 of David's house? If so, U0482 goes beneath U0096.** Yes: U0482 goes beneath U0096. (Added in review 1 by d03, 2027-01-02: this answer is one of two readings; see section 10 (e).) The support, read again in this study:
+
+*Decided in review 1 by d10, 2027-01-02 (rv1-d03-004), for jim: recommended, not applied.* The answer above is the study's reading. It does not close the matter, because the entry and the council left it open, and only the standing council decides it, with the project director's approval for the change to the list. The recommendation to jim: place U0482 beneath U0096, and record in the entry that the placement rests on what later Scripture says of Zech 9:9. Matt 21:4-9, 15 says the entry happened to fulfil the prophet's word and names the rider «τῷ υἱῷ Δαυίδ». Mark 11:9-10 joins his coming to «ἡ ἐρχομένη βασιλεία τοῦ πατρὸς ἡμῶν Δαυίδ». John 12:13-16 joins «ὁ βασιλεὺς τοῦ Ἰσραήλ» to the quotation and says the disciples understood "when Jesus was glorified". The Old Testament wording (Ps 72:8 word for word; Gen 49:11) points to the promises of the king of Judah and of the king's son, and does not name David. So reading (e) stays open for what the first hearers could understand, and the entry should say so. The three members' judgements on U0096 (g10 E36, g11.036, g01-097) are one question, since the three records are merged in U0096, and they stay recorded as the earlier views.
+
    - (i) He is Zion's own king, «מַלְכֵּךְ» to daughter Zion and daughter Jerusalem. Zion is the seat of YHWH's anointed king (Ps 2:6 «מַלְכִּי עַל־צִיּוֹן»).
    - (ii) His rule is stated in the clause of Ps 72:8, word for word, the psalm of "the king's son" closed as "the prayers of David the son of Jesse" (72:20).
    - (iii) He rides the colt of Gen 49:11, the blessing of Judah's sceptre.
@@ -239,3 +251,6 @@ zechariah (6):
 - Proposed new links from Zech.9.9a to Mic 4:8, to Ps 33:16-17, and to Jer 22:4 with 17:25.
 
 Handed on: none. Every open matter was settled from the wording. The only reading left undecided (one animal or two) is recorded, and it does not bear on the concept.
+
+*Decided in review 1 by d10, 2027-01-02:* "Every open matter was settled from the wording" is the study's judgement. The placement beneath U0096 was not the study's to settle, and it is recommended to jim in rv1-d03-004 (section 12, matter 1). The identity of the king and the Branch stays open (reading (f)). Of the three new links proposed at certainty "possible", the link to Jer 22:4 with 17:25 is to be made, and Mic 4:8 and Ps 33:16-17 are observations (rv1-d03-005; section 5).
+

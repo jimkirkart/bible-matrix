@@ -80,6 +80,9 @@ Context read: 23:1-36, with 23:16-22 (the oath by the altar and the gift) and 23
 
 How it shows the concept. Jesus, in his own words, ranks mercy among the heavier things of the law (τὰ βαρύτερα, a comparative), above a tithe the law also requires, and states that both are to be done («ταῦτα ... κἀκεῖνα»). The text's own testimony is a ranking with the lesser duty kept. The same opponents as at 9:11 and 12:2 are addressed. The matrix records a callback to 9:13 (Matt.23.23a>L0, «τὴν κρίσιν καὶ τὸ ἔλεος καὶ τὴν πίστιν» / «Ἔλεος θέλω καὶ οὐ θυσίαν»); the study accepts it: the book returns to the same word in the same ranking against the same hearers. The tithe stands where sacrifice stood in the citation: an offering the law commands, set beneath mercy.
 
+*Decided in review 1 by d10, 2027-01-02 (rv1-d03-003):* the callback Matt.23.23a>L0 (Matt 23:23 → Matt 9:13) does not hold as a link, and is recorded as an observation. The two ends share the one word ἔλεος. Matt 23:23 does not cite Hos 6:6, and it marks no return to 9:13: it has no «μάθετε τί ἐστιν» and no «Ἔλεος θέλω». Its ranking is another form, the weightier and the lighter with both to be done («ταῦτα ἔδει ποιῆσαι κἀκεῖνα μὴ ἀφιέναι»), where the citation has «καὶ οὐ». And the wording does not single out 9:13 rather than 12:7. The likeness of hearers and of ranking is a relation the reader perceives. The text does not demonstrate it, and this is the standard the study itself applies to the pair at Matt.23.23a>L1 (handed-on item 4). The passage stays counted in the concept, on its own basis ("states it in other words"). That is a link of the passage to the concept, and it needs no textual link to 9:13. Queued on Matt.23.23a (matthew/queue.jsonl). The earlier wording above is kept.
+
+
 Textual note. The SBLGNT apparatus gives «τὸ ἔλεος» (WH, Treg, NA28) against «τὸν ἔλεον» (RP), the masculine form that the LXX uses at Mic 6:8 («ἀγαπᾶν ἔλεον») and Hos 12:7 («ἔλεον καὶ κρίμα»). The sense is not affected.
 
 Parallel. Luke 11:42 has the same woe with a different pair: «παρέρχεσθε τὴν κρίσιν καὶ τὴν ἀγάπην τοῦ θεοῦ· ταῦτα δὲ ἔδει ποιῆσαι κἀκεῖνα μὴ παρεῖναι» ("you pass by justice and the love of God; these you ought to have done and those not to pass by"). Mercy is not named in Luke's form. Luke 11:41, just before, says «τὰ ἐνόντα δότε ἐλεημοσύνην, καὶ ἰδοὺ πάντα καθαρὰ ὑμῖν ἐστιν» ("give as alms the things within, and behold, all things are clean to you"), against the washing of the outside of the cup (11:39). Luke's woe is not admitted as a passage of this concept, because it names love of God and not mercy; Luke 11:41 is recorded as related (section 5).
@@ -172,6 +175,9 @@ Each relation is recorded with the wording at both ends.
 - Matt 9:13 «Ἔλεος θέλω καὶ οὐ θυσίαν» from Hos 6:6 «כִּי חֶסֶד חָפַצְתִּי וְלֹא־זָבַח» / LXX «ἔλεος θέλω καὶ οὐ θυσίαν». Quotation, marked (Matt.9.10a>L0, as corrected in Pass 3). The wording agrees with the Hebrew and with Rahlfs.
 - Matt 12:7 «Ἔλεος θέλω καὶ οὐ θυσίαν» from Hos 6:6, the same. Quotation, marked (Matt.12.1b>P3-L3). The wording agrees with the Hebrew and with Rahlfs, as at 9:13 (the link records only the LXX span; queued).
 - Matt 23:23 «τὴν κρίσιν καὶ τὸ ἔλεος καὶ τὴν πίστιν» from Matt 9:13 «Ἔλεος θέλω καὶ οὐ θυσίαν». The book's own return (Matt.23.23a>L0, callback).
+
+*Decided in review 1 by d10, 2027-01-02 (rv1-d03-003):* this take-up is recorded as an observation, not a link; see passage 4.
+
 - Hos 6:6 «חָפַצְתִּי ... וְלֹא־זָבַח ... מֵעֹלוֹת» from 1 Sam 15:22 «הַחֵפֶץ לַיהוָה בְּעֹלוֹת וּזְבָחִים ... מִזֶּבַח טוֹב». Allusion, probable (Hos.P3.link.c5). This is the earlier text that Hos 6:6 takes up; 1 Sam 15:22 is not a passage of U0824 (it is U0142).
 - Not established: Matt 23:23 from Mic 6:8 (Matt.23.23a>L1; handed-on item 4).
 
@@ -239,6 +245,9 @@ Each is used only for language and custom. None decides the meaning of a passage
 - Matt.9.10a>L0 → Hos 6:6 (quotation): holds. The prep matrix still shows the Pass 2 note that the Greek reads «ἢ θυσίαν»; it is corrected in Matthew corrections corr.02 and links.jsonl line 61. The study checked the CCAT text: Rahlfs reads «διότι ἔλεος θέλω καὶ οὐ θυσίαν». The same outdated note appears as the inbound note on Hos.6.4a in the Hosea prep matrix; it is the same record and is corrected by corr.02.
 - Matt.12.1b>P3-L3 → Hos 6:6 (quotation, marked): holds. It records only the LXX span and does not state which wording the quotation agrees with, as the specification requires ("the link records which wording the quotation agrees with"). Queued: add the WLC span and the statement that it agrees with both.
 - Matt.23.23a>L0 → Matt 9:13 (callback): holds.
+
+*Decided in review 1 by d10, 2027-01-02 (rv1-d03-003):* Matt.23.23a>L0 is to be retyped as an observation, with the reason logged (passage 4; queued on Matt.23.23a).
+
 - Matt.23.23a>L1 → Mic 6:8 (allusion): not demonstrated by the wording as a link to Micah in particular; handed on (item 4), not queued.
 - Hos.6.4a>L0 → 1 Sam 15:22: holds as corrected in Pass 3 (Hos.P3.link.c5, allusion, probable).
 - Concept links: Hos.6.4a is not linked to U0824 by any merged record; queued. Matt.9.10a, Matt.12.1b and Matt.23.23a are held by Matt.P3.concept.12.
