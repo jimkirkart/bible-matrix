@@ -421,7 +421,9 @@ The matrix was tested in each book's `pass3/prep/matrix.md` and against the late
 1. Add a link, Mark 8:37 → Ps 49:8-9 (T3), on Mark.8.34b.
 2. Add a link, Matt 16:26 → Ps 49:8-9 (T3), on Matt.16.24a.
 3. Add a link, Rev 14:3-4 → Rev 5:9 (section 7, no. 15), on Rev.14.1b.
-4. Link each counted passage to concept U0606, with its span and basis (the passages of section 2), one line on each passage in its book's queue.
+4. Link each counted passage to concept U0606, with its span and basis (the passages of section 2): 81 lines, one for each matrix passage id that holds a counted passage (some counted passages run over two or three ids: Isa 53:4-12, Rom 5:6-10, John 10:11-18, John 11:50-52 with 18:14, Rev 5:6-12).
+
+In all, 84 lines were appended: isaiah 2, luke 1, 1-peter 4, 1-john 4, galatians 5, hebrews 14, 1-thessalonians 1, 2-peter 1, 1-corinthians 7, 2-corinthians 3, romans 8, ephesians 4, colossians 1, matthew 4, john 10, mark 4, acts 1, 1-timothy 1, titus 1, revelation 8.
 
 **Not queued, and why.** The Isaiah 53 links of Matthew and the removed link of Mark (D1) are handed on, not changed. The double link Titus 2:14 ↔ 1 Tim 2:6 (section 7, no. 3) waits on the direction the Titus analyst handed on. Rom 14:15 → 1 Cor 8:11 is an observation (section 7, no. 12). Mark 10:45 → Exod 21:30 / 30:12 is an observation at the level of the expression (T2).
 
