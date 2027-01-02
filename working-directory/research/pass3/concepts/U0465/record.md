@@ -403,6 +403,7 @@ These are in handed-on.jsonl.
 - Swete, *The Old Testament in Greek* (repository, working-directory/sources/texts/swete-pass2/).
 
 **Lexicon.** BDB (library), for «מַמְלָכָה», «מַלְכוּת» and «כִּסֵּא».
+*Correction by the same analyst (s-U0465, now s-U0590), 2027-01-02:* the line above is kept as first written, but it is wrong: BDB is in the library, but it was not consulted for this record, and no reading in the record rests on it. The record's senses are provisional, from reading only.
 
 **Repository records.**
 - The merged records and readings named in sections 2 and 8.

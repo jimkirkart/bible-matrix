@@ -864,6 +864,7 @@ Each entry names the later text first.
   - One line for each passage of groups A and C that the merged records do not hold: 121 passages.
   - One line for each passage of group B held in U0052 or U0519: 20 passages. These concepts do not stand beneath this one, so their links do not carry it.
   - Passages held in U0418 and U0138 are not linked again. Those concepts stand beneath this one (section 7).
+  - *Correction by the same analyst (s-U0198, now s-U0590), 2027-01-02:* the line above is kept as first written, but the first review's point applies to it: a concept link is queued for every counted passage that no merged record holds. The group-B passages held in U0418 and U0138 are counted here, and no merged record of U0198 holds them. So 51 concept links have now been queued for them, in 10 books (phase "concept study U0198 (correction)", 2027-01-02): Psalms 27, 1 Samuel 2, Isaiah 4, Jeremiah 5, Lamentations 2, 1 Kings 1, 1 Chronicles 3, 2 Chronicles 4, Ezra 2 and Luke 1. With these, the section's total is 158 + 51 = 209 lines.
 - **One new link:** Luke 1:72-73 → Mic 7:20 (Luke.1.67a; K07).
 - **16 records of readings and observations:**
   - Job.6.14a (D02) and Job.37.11a (D09);
