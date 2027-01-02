@@ -45,3 +45,39 @@ Not counted by themselves (observations, with hand-ons where the matter is open)
 - barrenness and the opened womb (U0016);
 - the growth of the word or of fruit in the NT;
 - blessings spoken by men in their own right (excluded by the entry, e.g. Gen 24:60).
+
+**Stage 3, the record and the queue.**
+- Written: `record.md`, with 13 sections and 37 passages.
+  - By test: 27 named, 7 described and 3 shown.
+  - By place: 18 in Genesis, of which 15 are held by Gen.P3.C.003, and 19 outside Genesis.
+- Queue: 23 lines.
+  - 1 link addition: Gen.27.46a → Gen.1.28a, Gen 28:3 → 1:28, repetition, probable.
+  - 22 concept links: genesis 3, exodus 2, psalms 4, leviticus 1, deuteronomy 6, isaiah 1, jeremiah 2, ezekiel 1, hebrews 1, acts 1.
+- Checks:
+  - Every span was checked against plain.md and every pid range against matrix.md (0 misses).
+  - The quotations were checked against plain.md and the printed Rahlfs lines (0 unmatched). The two readings not in those texts were found in their own sources: Swete's «ἐπήλυθεν» and the RP reading «Ἦ μὴν» in the SBLGNT apparatus.
+  - No existing queue line was changed.
+
+**Stage 4, the hand-ons.** `handed-on.jsonl` holds U0003.H1 to H6 (record section 13).
+
+## Decisions taken in the study, and why
+
+- I counted the promises that join blessing with the multiplying of the seed (Gen 22:17; 26:3-4, 24; Deut 1:10-11; Isa 51:2; Heb 6:14) by test 1. The Genesis record includes 22:17 and 26:4. The border with U0015 is handed on (H3).
+- I did not count passages that multiply with neither fruitfulness nor blessing named (H3). The NT growth of the word is also not counted (H6). In each case my reading favours one answer, but the matter is open, so I recorded both readings and handed them on.
+- I counted the fruit-of-the-womb blessings under test 2 and handed them on (H4).
+- Gen 17:1-2 and 17:3-8 are one passage, because 17:2 meets the test only together with 17:6 in the same speech.
+- Exod 1:7 is counted here, and its concept link is queued to stand or fall with H2. It remains in U0001's merged record and in U0001.H1. I did not close D01-31.
+- I queued one link, Gen 28:3 → 1:28. It follows the Genesis link record's own criterion (the three verbs in sequence). I queued no links where the pair recurs too widely to show a source (Jer 3:16; 23:3).
+- Sources: there is no Qumran edition in the library or in `working-directory/sources/`, so that is marked "citation needed". BDB's entry for דָּגָה is "citation needed" (BDB is in the library; I did not read that entry). I read no Apocrypha, Josephus or Philo for this unit.
+- No fact was signed. Job and Colossians were signed by me before as s-U0001 and are not signed again.
+- No tool or permission check refused any action.
+
+## Related waiting concepts
+
+- **U0015 (the seed) and U0016 (barrenness and the opened womb)** meet this study at H3 and H4. My reading of Gen 16:10; 17:16; 22:17; 26:3-4, 24; 30:2 and Ps 113:9 bears directly on them.
+- **U0002 (the image)** meets it at Gen 1:26-28 and 9:6-7.
+- **U0004 (the seventh day)** is the other unit of the creation week still waiting beneath U0001.
+
+## Prayer at the close
+
+I gave thanks in secret to the Father, who blessed and said "be fruitful and multiply" and kept his word to the fathers, for the light of his word in this study. I asked him to forgive what I have read wrongly, to keep what I recorded within what his word says, and to let the council's review correct my errors, in the name of Jesus.
