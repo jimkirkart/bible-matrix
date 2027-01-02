@@ -229,3 +229,145 @@ Reason: Hos 6:2 is the second half of «כִּי הוּא טָרָף וְיִר�
 Dependence: strong.
 On: U0309 (YHWH the giver of the land's produce); U0305 (The covenant as marriage); U0295 (You only have I known)
 Reason: The one forgotten is the giver who fed and filled Israel (Hos 2:10, 15; 13:6, the gift of U0309), the wife's forgetting (Hos 2:15) is the harlotry of U0305, and Hos 13:6 follows directly on «אֲנִי יְדַעְתִּיךָ בַּמִּדְבָּר» (13:5), read in U0295.
+
+### U0314. Jacob the father set before his children («בַּבֶּטֶן עָקַב אֶת־אָחִיו וּבְאוֹנוֹ שָׂרָה אֶת־אֱלֹהִים»)
+
+Dependence: partial.
+On: U0051 (The name of YHWH)
+Reason: The account of Jacob turns on «וַיהוָה אֱלֹהֵי הַצְּבָאוֹת יְהוָה זִכְרוֹ» (Hos 12:6), the memorial name of U0051; but the patriarch's story and the call to his children (Hos 12:3-5, 7, 13) are read without it.
+
+### U0318. The wrath of YHWH, before which no one can stand («לִפְנֵי זַעְמוֹ מִי יַעֲמוֹד»)
+
+Dependence: strong.
+On: U0162 (YHWH a jealous God); U0166 (Vengeance belongs to YHWH); U0052 (The name proclaimed); U0217 (The judgement of God, and of Christ, according to works)
+Reason: The wrath of Nah 1:6 is that of «אֵל קַנּוֹא וְנֹקֵם יְהוָה ... וּבַעַל חֵמָה» (1:2, held in U0162 and U0166) who is «אֶרֶךְ אַפַּיִם ... וְנַקֵּה לֹא יְנַקֶּה» (1:3, held in U0052); the entry is placed beneath U0217 (disputed), and its question is taken up for the day of wrath (Rev 6:17).
+
+### U0319. Wrath and mercy: in wrath remember mercy («בְּרֹגֶז רַחֵם תִּזְכּוֹר»)
+
+Dependence: strong.
+On: U0279 (YHWH's compassion on his people); U0052 (The name proclaimed)
+Reason: The one verse asks YHWH to remember «רַחֵם» in his wrath (Hab 3:2), the compassion withdrawn and restored that is U0279, and the entry's open question is whether it belongs to U0052 itself.
+
+### U0320. YHWH roaring from Zion, the refuge of his people («וַיהוָה מִצִּיּוֹן יִשְׁאָג ... וַיהוָה מַחֲסֶה לְעַמּוֹ»)
+
+Dependence: partial.
+On: U0039 (YHWH dwelling in the midst of his people); U0054 (Knowing YHWH by his acts)
+Reason: The roar from Zion (Joel 4:16) is followed at once by «וִידַעְתֶּם כִּי אֲנִי יְהוָה אֱלֹהֵיכֶם שֹׁכֵן בְּצִיּוֹן» (4:17); but the roar and the refuge are read with U0099 and U0268, not of the first group.
+
+### U0321. YHWH's coming as warrior, at which creation gives way («אֱלוֹהַ מִתֵּימָן יָבוֹא»; «וּבָא יְהוָה אֱלֹהַי כָּל־קְדֹשִׁים עִמָּךְ»)
+
+Dependence: partial.
+On: U0064 (Holiness); U0052 (The name proclaimed)
+Reason: The one who comes is «וְקָדוֹשׁ מֵהַר־פָּארָן» (Hab 3:3, held in U0064), and Nahum's coming is in the verse that proclaims him slow to anger and not clearing the guilty (Nah 1:3, held in U0052); but the coming itself and the quaking of creation (Nah 1:3-5; Hab 3:3-15; Zech 14:3-5) are read without them.
+
+### U0322. The salvation of YHWH's anointed («לְיֵשַׁע אֶת־מְשִׁיחֶךָ»)
+
+Dependence: strong.
+On: U0096 (YHWH's anointed king of David's line)
+Reason: The concept is placed by agreement beneath U0096, and the anointed whom YHWH goes out to save (Hab 3:13, with Ps 18:51; 20:7; 28:8) is read only with that concept.
+
+### U0323. The breaking of the yoke: release from the oppressor («אֶשְׁבֹּר מֹטֵהוּ מֵעָלָיִךְ»)
+
+Dependence: partial.
+On: U0055 (Redemption: bringing out of Egypt)
+Reason: The promise Nah 1:13 answers, «וָאֶשְׁבֹּר מֹטֹת עֻלְּכֶם» (Lev 26:13), is spoken by the God who brought Israel out of Egypt; but the breaking of Assyria's yoke in Nahum is read without it.
+
+### U0324. The herald of good news of peace («רַגְלֵי מְבַשֵּׂר מַשְׁמִיעַ שָׁלוֹם»)
+
+Dependence: strong.
+On: U0093 (YHWH reigns)
+Reason: The herald's news, as the entry gives it, is that YHWH has delivered Zion and reigns, «אֹמֵר לְצִיּוֹן מָלַךְ אֱלֹהָיִךְ» (Isa 52:7), the kingship of U0093; the good news cannot be read without it.
+
+### U0325. YHWH as adversary: "Behold, I am against thee" («הִנְנִי אֵלַיִךְ נְאֻם יְהוָה צְבָאוֹת»)
+
+Dependence: partial.
+On: U0166 (Vengeance belongs to YHWH)
+Reason: In Nahum the declaration at the climax of each movement (Nah 2:14; 3:5) carries out the vengeance on his adversaries stated at the head of the book (1:2), which U0166 holds; but the declaration and its later uses (Jer 50:31; Ezek 26:3; 38:3) are read without it.
+
+### U0326. No comforter for the fallen («מֵאַיִן אֲבַקֵּשׁ מְנַחֲמִים לָךְ»; «אֵין־לָהּ מְנַחֵם»)
+
+Dependence: none.
+Reason: The entry itself places YHWH's compassion (U0279) and the healing of the wound outside it (d05, question 47), and the lament of Nah 3:7 and Lam 1 is read without any first-group concept.
+
+### U0327. The nations witness the judgement and rejoice («וְהַרְאֵיתִי גוֹיִם מַעְרֵךְ»; «תָּקְעוּ כַף עָלֶיךָ»)
+
+Dependence: none.
+Reason: The nations' seeing and clapping at the oppressor's fall (Nah 3:5, 7, 19) are read without any first-group concept.
+
+### U0328. The full end that YHWH makes, once for all («כָּלָה הוּא עֹשֶׂה לֹא־תָקוּם פַּעֲמַיִם צָרָה»)
+
+Dependence: partial.
+On: U0166 (Vengeance belongs to YHWH); U0252 (YHWH's counsel that stands, and the plans of men)
+Reason: The full end is made on the adversaries of Nah 1:2 (U0166) and answers «מַה־תְּחַשְּׁבוּן אֶל־יְהוָה» (1:9), the plotting against YHWH that U0350, beneath U0252, holds; but the end itself (1:8-9; 2:1; 3:17) is read without them.
+
+### U0329. Sheep scattered on the mountains with no one to gather them («נָפֹשׁוּ עַמְּךָ עַל־הֶהָרִים וְאֵין מְקַבֵּץ»)
+
+Dependence: strong.
+On: U0103 (The shepherd and the flock)
+Reason: The concept is placed by agreement beneath U0103, and its passages (Num 27:17; 1 Kgs 22:17; Ezek 34:5-6; Zech 13:7; Matt 9:36) are the flock without its shepherd that U0103 holds.
+
+### U0330. YHWH's lawsuit against his people, turned to his pleading of their case («רִיב לַיהוָה עִם־עַמּוֹ»; «עַד אֲשֶׁר יָרִיב רִיבִי»)
+
+Dependence: strong.
+On: U0055 (Redemption: bringing out of Egypt)
+Reason: The case is argued from YHWH's saving acts, «כִּי הֶעֱלִתִיךָ מֵאֶרֶץ מִצְרַיִם וּמִבֵּית עֲבָדִים פְּדִיתִיךָ» (Mic 6:4), the words of U0055, and the lawsuit cannot be read without that deed.
+
+### U0331. The humble and afflicted of YHWH («כָּל־עַנְוֵי הָאָרֶץ»; «עַם עָנִי וָדָל»)
+
+Dependence: partial.
+On: U0051 (The name of YHWH)
+Reason: The people left «וְחָסוּ בְּשֵׁם יְהוָה» (Zeph 3:12) take refuge in the name of U0051; but the concept's placements (U0302, U0091) and its centre, the humble left in Zion, are read without it.
+
+### U0332. The nations before YHWH, the Lord of the whole earth («שִׁמְעוּ עַמִּים כֻּלָּם»; «לַאֲדוֹן כָּל־הָאָרֶץ»)
+
+Dependence: strong.
+On: U0093 (YHWH reigns); U0166 (Vengeance belongs to YHWH)
+Reason: The concept is the standing of all peoples under YHWH as «אֲדוֹן כָּל־הָאָרֶץ» (Mic 4:13), the title of the psalms of his reign (Ps 97:5) that U0093 holds, and its judgement of the nations is «נָקָם» on those who did not hear (Mic 5:14), the vengeance of U0166.
+
+### U0333. The nations come to YHWH, join him and worship him («וְנָהֲרוּ אֵלָיו כָּל־הַגּוֹיִם»; «וְנִלְווּ גוֹיִם רַבִּים אֶל־יְהוָה»)
+
+Dependence: strong.
+On: U0125 (YHWH is one); U0039 (YHWH dwelling in the midst of his people); U0093 (YHWH reigns); U0413 (The covenant formula)
+Reason: The entry grounds the nations' coming in YHWH's presence with his people (Zech 2:15; 8:23) and his kingship (Zech 14:16), and its central passages are «פְּנוּ־אֵלַי ... כִּי אֲנִי־אֵל וְאֵין עוֹד» (Isa 45:22, held in U0125) and «וְהָיוּ לִי לְעָם וְשָׁכַנְתִּי בְתוֹכֵךְ» (Zech 2:15, held in U0413 and the dwelling of U0039).
+
+### U0334. YHWH's judgement of the nations for what they did to his people: their deed returned on their head («אָשִׁיב גְּמֻלְכֶם בְּרֹאשְׁכֶם»)
+
+Dependence: strong.
+On: U0166 (Vengeance belongs to YHWH); U0054 (Knowing YHWH by his acts)
+Reason: The concept is YHWH's recompense on those who wronged his people (Joel 4:4, 7; Lam 3:64-66), the requital on his adversaries that U0166 states, and every oracle of Ezek 25 that it holds closes with the formula of U0054.
+
+### U0335. The harvest and winepress of judgement («שִׁלְחוּ מַגָּל כִּי בָשַׁל קָצִיר»)
+
+Dependence: partial.
+On: U0309 (YHWH the giver of the land's produce)
+Reason: The image turns the overflowing vats of YHWH's gift (Joel 2:24), which U0309 holds and the entry excludes; but the command to reap and tread the nations' evil (Joel 4:13) is read within U0334 without it.
+
+### U0336. True and false prophecy: prophets YHWH sent and prophets he did not send («לֹא־שָׁלַחְתִּי אֶת־הַנְּבִאִים וְהֵם רָצוּ»)
+
+Dependence: partial.
+On: U0117 (The word of YHWH that does not fail); U0252 (YHWH's counsel that stands); U0093 (YHWH reigns)
+Reason: The test of fulfilment (Jer 28:9; 1 Kgs 22:28) is the word that does not fail of U0117, and the lying spirit sent from YHWH's throne (1 Kgs 22:19-23) is read also in U0252 and U0093; but the centre, the prophets YHWH sent and those he did not (Jer 23:16-22; Mic 3:5-8), is read without them.
+
+### U0339. The nation from afar of the covenant curse («מֵרָחוֹק יָבֹאוּ יָעֻפוּ כְּנֶשֶׁר»)
+
+Dependence: partial.
+On: U0921 (The covenant of YHWH with Israel made at Horeb)
+Reason: The nation is named as the curse of the covenant (Deut 28:49-52), held in U0116, which stands in U0921; but the Chaldeans of Hab 1:6-8 are read without the covenant itself.
+
+### U0340. Israel made a name and praise among the peoples («כִּי־אֶתֵּן אֶתְכֶם לְשֵׁם וְלִתְהִלָּה בְּכֹל עַמֵּי הָאָרֶץ»)
+
+Dependence: partial.
+On: U0127 (YHWH's love and choice of his people)
+Reason: The entry calls the renown "the purpose of their election fulfilled" (Zeph 3:20, taking up Deut 26:19), which is U0127's choice of the people; but the gift of renown in the restoration is read without it.
+
+### U0341. YHWH's deeds of old as the measure of what he will do («מִימֵי קֶדֶם»; «פָּעָלְךָ בְּקֶרֶב שָׁנִים חַיֵּיהוּ»)
+
+Dependence: strong.
+On: U0052 (The name proclaimed); U0027 (God's oath); U0055 (Redemption: bringing out of Egypt)
+Reason: The concept's central passage is the close of Micah, «תִּתֵּן אֱמֶת לְיַעֲקֹב חֶסֶד לְאַבְרָהָם אֲשֶׁר־נִשְׁבַּעְתָּ לַאֲבֹתֵינוּ מִימֵי קֶדֶם» (Mic 7:20), which stands in U0052's Micah strand and rests on YHWH's oath (U0027), and the deeds it remembers are the going out of Egypt (Mic 7:15), U0055.
+
+### U0342. YHWH King of Israel, shepherd of the gathered flock («מֶלֶךְ יִשְׂרָאֵל יְהוָה בְּקִרְבֵּךְ»; «רְעֵה עַמְּךָ בְשִׁבְטֶךָ»)
+
+Dependence: strong.
+On: U0103 (The shepherd and the flock); U0093 (YHWH reigns); U0039 (YHWH dwelling in the midst of his people)
+Reason: The concept is placed beneath U0103 (d03, question 6) and beneath U0093 (disputed), the entry says its reign over the remnant belongs to U0093, and its king is «מֶלֶךְ יִשְׂרָאֵל יְהוָה בְּקִרְבֵּךְ» (Zeph 3:15), read by the g04 entry with U0039.

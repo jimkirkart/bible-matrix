@@ -13,3 +13,25 @@ I prayed that the Lord would keep me reading His word and not my own scheme, so 
 - "Strong" where the entry's description or placement, or the passages the concept centres on, are the first-group concept's own words or stand under it; "partial" where only some passages or relations lie in a first-group concept; "none" otherwise.
 
 U0037 and U0490, named in the assignment, are not in share w05 (U0265 to U0342), so I did not judge them here; the member whose share holds each judges it.
+
+## Concepts on which the test was hard to apply
+
+- U0268 (The day of YHWH): the day is announced mostly in the prophets' words and could be read as an event alone; I judged it strong because the entry places U0317 beneath it and Zephaniah's day, a central strand, is the fire of YHWH's jealousy, so the study of the day needs that concept. A reader who weighs Amos 5:18-20 and Isa 13 as the centre would judge partial.
+- U0272 (Prepare to meet thy God): one verse whose "thy God" is declared only in the next verse (Amos 4:13). Judged strong because the entry's own description names the Maker of 4:13; against it, the summons could be read within U0268 and U0282.
+- U0274 (Restoration): many passages lie in first-group concepts (U0310, U0279, U0162), but the restoring of fortunes in Obadiah, Amos and Joel does not need them; partial, near the line.
+- U0289 (The sign of Jonah): the Jonah half stands alone, the Matthew half needs U0828. Judged strong because the concept is named by the sign.
+- U0297 (YHWH, judge of all the nations): YHWH's rule over the nations (U0093) underlies the whole, but the oracles can be read as sentences; partial, near the line.
+- U0301 (Exile): strong rests on the entry's definition of exile as the covenant's penalty; the U0921 placement is one member's and the U0116 placement is to a concept beneath U0921, not to U0921 itself.
+- U0303 (An escaped remnant on Mount Zion): Joel 3:5's calling on the name could make it strong; I judged partial because Obad 17 and the remnant are its centre.
+- U0313 (Forgetting YHWH after being filled): its placement is beneath U0145, not of the first group; strong rests on the one forgotten being the giver of U0309 and the husband of U0305, and on Hos 13:5-6.
+- U0319 (In wrath remember mercy): the Habakkuk record says its wording is not linked to Exod 34, which weighs against U0052; I judged strong on U0279, whose compassion (רחם) is what the verse asks for.
+- U0321 (YHWH's coming as warrior): I looked for the mastery of the sea in U0005, but U0005 does not hold Hab 3 or Nah 1, so only the titles in U0064 and U0052 remain; partial.
+- U0339 and U0307: both rest on the covenant; U0307 stands directly beneath U0921 and is read in the words of the covenant condition, so strong; U0339 reaches the covenant only through U0116, so partial.
+
+## Counts
+
+Strong 29; partial 23; none 12; 64 concepts.
+
+## Prayer at the end
+
+I gave thanks that the Lord has spoken of Himself plainly enough for the rest of His word to be read in that light, and prayed that the studies that follow would read every passage as He gave it, in the name of Jesus.
