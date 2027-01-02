@@ -300,7 +300,7 @@ Reason: The question "shall it be holy?" (Hag 2:12) concerns holy flesh set apar
 
 Dependence: strong.
 On: U0117 (The word of YHWH that does not fail); U0039 (YHWH dwelling in the midst of his people); U0413 (The covenant formula); U0458 (YHWH chooses Jerusalem again), in part.
-Reason: The refrain ties the knowing of the one sent to the fulfilment of the word (Zech 4:9; 6:15), and in 2:12-16 it stands between "I will dwell in the midst of thee", "many nations ... shall be my people" and "shall choose Jerusalem again"; the text leaves unclear who speaks (H-Zech-11), which changes the first group but not this dependence, since under either reading the refrain cannot be read without these concepts.
+Reason: The refrain ties the knowing of the one sent to the fulfilment of the word (Zech 4:9; 6:15), and in 2:12-16 it stands between "I will dwell in the midst of thee", "many nations ... shall be my people" and "shall choose Jerusalem again"; the text leaves unclear who speaks (H-Zech-11), which bore on the first selection but not on this dependence: under either reading the refrain cannot be read without these concepts.
 
 ### U0491. The turning about
 
@@ -345,7 +345,7 @@ Reason: The irrevocable law of Persia and Media (Esth 1:19; 8:8; 9:27) is read f
 ### U0499. Mordecai of Kish and Haman the Agagite
 
 Dependence: none.
-Reason: The opposition of the line of Kish and the Agagite takes up 1 Sam 9 and 15 (Esth 2:5; 3:1), whose kingdom given to a better neighbour is U0426's and not a first-group concept.
+Reason: The opposition of the line of Kish and the Agagite takes up 1 Sam 9 and 15 (Esth 1:19; 2:5; 3:1), and no first-group concept is needed to read it.
 
 ### U0500. Those who joined themselves to the Jews
 
@@ -459,3 +459,35 @@ Reason: The example of the righteous man's prayer is Elijah, at whose prayer "th
 Dependence: strong.
 On: U0921 (The covenant of YHWH with Israel made at Horeb: kept by him, transgressed by Israel, renewed).
 Reason: The pledge "to walk in God's law, which was given by Moses the servant of God" (Neh 10:30), entered after the confession of Neh 9 that retells Sinai, and Ezra's "let us make a covenant with our God" (Ezra 10:3) are the people's side of the renewal that U0921 names; the entry is placed, disputed, beneath U0921.
+
+### U0525. Not forsaking the house of God
+
+Dependence: strong.
+On: U0021 (YHWH as the priests' and Levites' portion and inheritance); U0921 (The covenant of YHWH with Israel made at Horeb), in part.
+Reason: What the pledge not to forsake the house binds is the first-fruits, the offerings and the tithes for the priests and the Levites who minister (Neh 10:36-40), and its breach is that "the portions of the Levites had not been given them" (13:10-13), the gifts and tithes given in place of land that U0021 holds.
+
+### U0526. Complete and lacking nothing
+
+Dependence: partial.
+On: U0533 (The Father of lights and his good gifts).
+Reason: The perfect gift is "every good gift and every perfect gift ... from the Father of lights" (Jas 1:17), the centre of U0533, and the lack is supplied by asking of God who gives (1:4-5); faith completed by works and the man who does not stumble in word (2:22; 3:2) are read without it.
+
+### U0527. The double-souled man
+
+Dependence: strong.
+On: U0533 (The Father of lights and his good gifts).
+Reason: The double-souled man is defined against "God, that giveth to all men liberally (ἁπλῶς), and upbraideth not" (Jas 1:5-8), the giver of U0533, and the central passage cannot be read without that God who gives simply.
+
+### U0528. The poor to whom the kingdom is given
+
+Dependence: strong.
+On: U0096 (YHWH's anointed king of David's line: ... the Christ); U0584 (The calling of God: his choosing and calling ... according to election).
+Reason: Luke's good news to the poor is the mission of the one anointed, "he hath anointed me to preach the gospel to the poor" (Luke 4:18), which U0096 holds, and the answer to John "art thou he that should come?" (7:19-22); James's centre is "Hath not God chosen the poor of this world ... heirs of the kingdom" (Jas 2:5), the choosing of U0584.
+
+### U0037. The messenger of YHWH, and the seeing of God
+
+(Judged here because the brief names it with U0490; its entry is in `list/w01-entries.md`.)
+
+Dependence: strong.
+On: U0036 (YHWH with his people and his chosen servant: "I will be with you"); U0027 (God's oath: "By myself have I sworn"); U0921 (The covenant of YHWH with Israel made at Horeb).
+Reason: The entry is placed beneath U0036, whose messenger of Exod 23:20-23 it names beside it; the messenger's words in its own passages are "By myself have I sworn, saith YHWH" (Gen 22:15-18), the oath of U0027, and "I will never break my covenant with you" (Judg 2:1), which U0921 holds.
