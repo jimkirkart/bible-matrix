@@ -59,3 +59,43 @@ None. The matters for the list that the reading raises (the border of the concep
 record.md: introduction (count), P06 (correction), section 4 (חוּס עַל), section 8 (Tobit), section 9 (D8 added), section 10 (note). Queue lines appended: joel (Joel.1.15a, Joel.1.19a, Joel.2.21a).
 
 ---
+
+## 3. U0290. Anger at YHWH's mercy to others («וַיֵּרַע אֶל־יוֹנָה רָעָה גְדוֹלָה וַיִּחַר לוֹ»; «הַהֵיטֵב חָרָה לָךְ»)
+
+**What I read.** The entry (concept list 109, containing U0291); record.md whole (15 counted passages, sections 1-12, D1-D5); notes-s-U0290.md; handed-on.jsonl (U0290.H1-H4); the 17 queue lines with phase "concept study U0290". The passages counted, in WLC and SBLGNT, with their context: Jonah 1:1-3; 3:9-4:11; Luke 4:16-30; 5:27-32; 15; 19:1-10; 1 Thess 2:13-16; Rom 10:16-11:15 (with Deut 32:21); Matt 20:1-16; Acts 11:1-18; 13:42-52; 17:1-12; 22:17-24. The Rahlfs text of Jonah 4:1-9, Gen 4:5-6, Gen 34:7 and 2 Esdr 15:6, and the library's Targum Jonathan on Jonah 4 (Sefaria) at every place quoted. To test the claim that λυπέω renders חרה only in Gen 4:5-6; 34:7; Neh 5:6 and Jonah 4, I listed by script the 87 verses of the verb in the OSHB morphology (lemma 2734) and printed the Greek of those that have a form of λυπ-: the other two (2 Sam 13:21; Gen 45:5) have λυπ- for another word of the verse, so the claim holds. Of the passages set aside I read Gen 4:3-16; Num 11:26-29; Ps 37:1, 7; Mal 2:17; Ezek 18:21-32; Luke 7:36-50; 9:51-56; 13:10-17; Matt 9:10-13; 18:23-35; and, at the border, Acts 5:16-17 and 15:1-11. I checked the Jonah and Romans Pass 3 link records (Jonah.P3.L.obs.03, Jonah.4.1a>L4, Rom.10.18a>L1, Rom.11.11a>L1), the library copy of the Gallio inscription article used for the 1 Thessalonians signature, and the signatures of the facts used.
+
+**General judgement.** A full study that states its tests and keeps its border open. Its Hebrew and New Testament quotations stand in the edition, save three short Greek quotations given with an acute for the edition's grave (corrected below); the Rahlfs and Targum quotations stand in the library files. What Rom 10:19 and 11:11-14 disclose of Deut 32:21 is kept apart from what the first hearers of the song could understand; the observations of form (the unanswered appeal of Luke 15:32 and Matt 20:15; καύσων in Matt 20:12 and LXX Jonah 4:8) are rightly not made links. Josephus is recorded as an outside reading and tested; the one claim about interpreters is marked "citation needed". The 1 Thessalonians signature is sound, with its source entered in the library before use; Jonah was rightly not signed again. The four handed-on matters are sound and not closed: H1 (Gen 4:6-7) and H2 («הַהֵיטֵב») are open readings with their evidence, and H3 (the border) and H4 (παραζηλόω) are rightly left to the council.
+
+### Plainly wrong (corrected)
+
+1. **P04, Jonah 4:10-11: basis "named, in YHWH's answer".** The record defines "named" as the text naming the anger or grumbling; 4:10-11 names no anger, and its own test 1 at P04 is "the angry one addressed, «אַתָּה»". The passage is counted, as the entry includes "the argument of 4:10-11", as YHWH's answer (test 3), and meets test 1 only through 4:9. *Changed:* a correction at P04, recording the basis "shown" and the passage as meeting test 1 only in part. *Queued:* jonah/queue.jsonl, one line correcting the basis of the Jonah.4.10a link.
+2. **P09, 1 Thess 2:14-16: basis "described".** The record defines only "named" and "shown", and test 1 is met by an act, the hindering; the queued line already gives "basis: shown". *Changed:* a correction at P09. No queue line is required.
+3. **Three Greek quotations not as printed** (P08 «ἁμαρτωλῷ ἀνδρὶ»; P12 «διεκρίνοντο πρὸς αὐτὸν»; P14 «πλῆθος πολὺ»): the record gave an acute where the edition prints the grave. *Changed:* each quotation, marked. The queued spans are as printed.
+
+### Left open by the text (readings added)
+
+1. **D6, test 3 at Luke 4:25-30 (P05) and Acts 22:21-22 (P15).** The study flags P14 (Acts 17:4-5) as the place where test 3 is weakest, but P05 and P15 stand in the same case: the words set against the anger come before it and provoke it (Luke 4:24-27; Acts 22:21), and what follows is narrative (Luke 4:30), not an answer or a stated judgement. (a) The account sets God's purpose against the anger, and test 3 is met. (b) As the study judged of P14, the text states no answer, and the passages meet test 3 only in part. Added as D6.
+
+### Other findings (register)
+
+1. **rv2-d11-002.** Luke.4.25a and Acts.11.18a carry concept links though the verses show only the mercy to others or the end of the objection, not the anger, which stands in the next passage of the same account (Luke.4.28a, Acts.11.1a), also linked. The council's rules bear on this in different directions (d01 rule 4; d07 R3).
+2. **rv2-d11-003.** Acts 15:1-11 is neither counted nor set aside in the record, though it appears to meet the study's three tests as Acts 11:1-18 (P12) does: dissension over the Gentile believers (15:2, 7), God's gift to them "as to us" (15:8-9), and Peter's question «τί πειράζετε τὸν θεόν» (15:10).
+
+### What I changed
+
+record.md: P04, P08, P09, P12, P14, section 9 (D6 added). Queue line appended: jonah (Jonah.4.10a). Register entries rv2-d11-002 and rv2-d11-003.
+
+---
+
+## Counts
+
+| Study | Corrections | Readings added | Register entries |
+|---|---|---|---|
+| U0512 | 4 | 1 | 1 (rv2-d11-001, for the list) |
+| U0278 | 4 | 1 | 0 |
+| U0290 | 3 | 1 | 2 (rv2-d11-002, rv2-d11-003) |
+| Total | 11 | 3 | 3 |
+
+Queue lines appended (phase "review 2 of the concept studies"): numbers 1, jeremiah 2, joel 3, jonah 1; 7 in all. No existing queue line was changed or deleted.
+
+The most serious finding of the review: in U0278, three concept links were queued on verses of Joel that name only the beasts (1:18, 1:20, 2:22), with the basis "named", although none of them has the words the study calls "named" or shows God's pity in its own words, and 2:22 is provision, which the study itself sets aside. They are withdrawn by appended lines. Close to it: in U0512, spans at Num 23:19 and Jer 33:21, 26 that leave out the negation or the condition, so that the span alone says the reverse of the concept.

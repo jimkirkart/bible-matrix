@@ -82,6 +82,8 @@ Jonah still waits for the overthrow: that is the anger at the mercy, continued. 
 
 YHWH does not rebuke the anger. He reasons with it from the angry man's own pity for a thing. The book ends on the question and gives no answer from Jonah (Jonah.P3.struct.10). The pity is U0278. The entry includes "the argument of 4:10-11" in this concept. The merged record's passages do not hold Jonah.4.10a; a concept link is queued.
 
+*Corrected in review 2 by d11, 2027-01-02.* The basis "named, in YHWH's answer" is wrong by this record's own definition (section 2: "named": the text names the anger or grumbling). Jonah 4:10-11 names no anger; it names Jonah's pity for the plant ("אַתָּה חַסְתָּ") and YHWH's for the city. Test 1 is met here only through 4:9, where the anger is named, and the passage is counted as YHWH's answer (test 3), which the entry includes. Its basis is "shown": the answer within the account of the anger (4:1-11). This is recorded as a passage that meets test 1 only in part. A correcting line for the queued basis is appended to jonah/queue.jsonl (phase "review 2 of the concept studies"); the span and the concept are unchanged.
+
 **P05. Luke 4:25-30** (Luke.4.25a; Luke.4.28a; basis: named).
 - Tests: 1, «ἐπλήσθησαν πάντες θυμοῦ»; 2, the mercy of God by Elijah and Elisha to a Sidonian widow and a Syrian leper, set above Israel; 3, the narrator: «αὐτὸς δὲ διελθὼν διὰ μέσου αὐτῶν ἐπορεύετο» (4:30), after Jesus' own word «οὐδεὶς προφήτης δεκτός ἐστιν ἐν τῇ πατρίδι αὐτοῦ» (4:24).
 - «καὶ πρὸς οὐδεμίαν αὐτῶν ἐπέμφθη Ἠλίας εἰ μὴ εἰς Σάρεπτα τῆς Σιδωνίας πρὸς γυναῖκα χήραν» (4:26).
@@ -107,13 +109,15 @@ The parallels Matt 9:11 and Mark 2:16 ask the same question without naming the g
 The parables answer the grumbling of 15:2, and the chapter states their point twice: joy in heaven over one sinner who repents (15:7, 10). The elder son refuses to go in. The father goes out to him, as YHWH reasoned with Jonah, and answers in his own terms. The elder son says "your son", «ὁ υἱός σου οὗτος»; the father answers "your brother", «ὁ ἀδελφός σου οὗτος». The parable ends without the son's answer. The entry names 15:28-32 as "the idea and not a link"; this study agrees. No wording of Jonah is taken up, and the like ending on an unanswered appeal is recorded as an observation (section 7).
 
 **P08. Luke 19:7-10** (Luke.19.1b; basis: named).
-- Tests: 1, «διεγόγγυζον»; 2, Jesus lodging with Zacchaeus, «ἁμαρτωλῷ ἀνδρί»; 3, Jesus' word.
+- Tests: 1, «διεγόγγυζον»; 2, Jesus lodging with Zacchaeus, «ἁμαρτωλῷ ἀνδρὶ» (*corrected in review 2 by d11, 2027-01-02*: the edition prints the grave accent, and the quotation is given as printed); 3, Jesus' word.
 - «καὶ ἰδόντες πάντες διεγόγγυζον λέγοντες ὅτι Παρὰ ἁμαρτωλῷ ἀνδρὶ εἰσῆλθεν καταλῦσαι» (19:7).
 - «ἦλθεν γὰρ ὁ υἱὸς τοῦ ἀνθρώπου ζητῆσαι καὶ σῶσαι τὸ ἀπολωλός» (19:10).
 
 The grumblers are «πάντες». The answer names the grumbled-at man «υἱὸς Ἀβραάμ» (19:9), the same kinship the father asserts in 15:32.
 
 **P09. 1 Thess 2:14-16** (1Thess.2.13b; basis: described).
+
+*Corrected in review 2 by d11, 2027-01-02.* The basis is "shown", not "described". This record defines only two bases, "named" and "shown" (section 2), and test 1 is met here by an act, the hindering («κωλυόντων»), which is how the record defines "shown". The queued line (1-thessalonians/queue.jsonl, phase "concept study U0290") already gives "basis: shown", and stands.
 - Tests: 1, the hindering, an act (the hostility is named, «πᾶσιν ἀνθρώποις ἐναντίων»); 2, the salvation of the nations; 3, the judgement stated: «ἔφθασεν δὲ ἐπ’ αὐτοὺς ἡ ὀργὴ εἰς τέλος».
 - «κωλυόντων ἡμᾶς τοῖς ἔθνεσιν λαλῆσαι ἵνα σωθῶσιν, εἰς τὸ ἀναπληρῶσαι αὐτῶν τὰς ἁμαρτίας πάντοτε» ("hindering us from speaking to the nations that they may be saved, so as always to fill up their sins", 2:16).
 
@@ -135,7 +139,7 @@ Paul reads the jealousy and anger that God's favour to "a no-people" provokes in
 The parable of the kingdom of heaven (20:1) ends with the householder's questions, as Jonah ends with YHWH's. The grumblers bore «τὸν καύσωνα», the burning heat. Jonah fainted under the sun and the east wind (4:8, «רוּחַ קָדִים חֲרִישִׁית»; LXX «πνεύματι καύσωνος»). Recorded as an observation only: the Greek word is shared with LXX Jonah 4:8, but the text does not show that Matthew has Jonah in view. «ὁ ὀφθαλμός σου πονηρός» is the Hebrew idiom of the grudging eye (Deut 15:9 «וְרָעָה עֵינְךָ»; Prov 28:22). The entry names 20:15 as "the idea and not a link"; this study agrees.
 
 **P12. Acts 11:1-3, 17-18** (Acts.11.1a; Acts.11.18a; basis: shown).
-- Tests: 1, «διεκρίνοντο πρὸς αὐτόν», the contention; 2, that the nations received the word and Peter ate with them; 3, Peter's account and question, and the outcome.
+- Tests: 1, «διεκρίνοντο πρὸς αὐτὸν», the contention (*corrected in review 2 by d11, 2027-01-02*: the edition prints the grave accent, and the quotation is given as printed); 2, that the nations received the word and Peter ate with them; 3, Peter's account and question, and the outcome.
 - «διεκρίνοντο πρὸς αὐτὸν οἱ ἐκ περιτομῆς λέγοντες ὅτι Εἰσῆλθες πρὸς ἄνδρας ἀκροβυστίαν ἔχοντας καὶ συνέφαγες αὐτοῖς» (11:2-3).
 - «ἐγὼ τίς ἤμην δυνατὸς κωλῦσαι τὸν θεόν;» (11:17).
 - «ἀκούσαντες δὲ ταῦτα ἡσύχασαν καὶ ἐδόξασαν τὸν θεὸν λέγοντες· Ἄρα καὶ τοῖς ἔθνεσιν ὁ θεὸς τὴν μετάνοιαν εἰς ζωὴν ἔδωκεν» (11:18).
@@ -150,7 +154,7 @@ The only counted passage where the objection yields and ends in praise. Test 1 i
 The answer sets the Gentiles' joy (13:48 «ἔχαιρον») against the jealousy. It is queued on Acts.13.42a, where the jealousy stands.
 
 **P14. Acts 17:4-5** (Acts.17.5a; basis: named).
-- Tests: 1, «ζηλώσαντες»; 2, «τῶν τε σεβομένων Ἑλλήνων πλῆθος πολύ» persuaded (17:4); 3, the judgement stated by the narrative: the brothers send Paul away, and the word goes on to Berea (17:10-12).
+- Tests: 1, «ζηλώσαντες»; 2, «τῶν τε σεβομένων Ἑλλήνων πλῆθος πολὺ» (*corrected in review 2 by d11, 2027-01-02*: the edition prints the grave accent, and the quotation is given as printed) persuaded (17:4); 3, the judgement stated by the narrative: the brothers send Paul away, and the word goes on to Berea (17:10-12).
 - «ζηλώσαντες δὲ οἱ Ἰουδαῖοι καὶ προσλαβόμενοι τῶν ἀγοραίων ἄνδρας τινὰς πονηροὺς ... ἐθορύβουν τὴν πόλιν» (17:5).
 
 Test 3 is the weakest here: the narrative sets the going on of the word against the jealousy but states no word of judgement. The passage is counted, with this stated. A reader may hold that test 3 is not met (D5).
@@ -271,6 +275,13 @@ Read as (a), the concept is anger at God's sparing, forgiving or receiving those
 The text gives both words in 10:19 (from Deut 32:21) and only παραζηλόω in 11:11, 14. P10 is counted on 10:19, where anger is named. Under (b), 11:11-14 states God's purpose to turn the provoked jealousy into salvation. Recorded; handed on with H4.
 
 **D5. Acts 17:4-5 and test 3.** The narrative states no judgement on the jealousy; it shows the word going on to Berea. Counted with this stated. A reader may hold that test 3 is not met. Recorded here; not handed on separately (H3 covers the border).
+
+**D6. Test 3 at Luke 4:25-30 (P05) and Acts 22:21-22 (P15)** (*Added in review 2 by d11, 2027-01-02*). The study flags P14 as the place where test 3 is weakest. P05 and P15 stand in the same case and are not flagged.
+- At P05 the words set against the anger are Jesus' own words before it (4:24-27), which provoke it, and the narrator's «αὐτὸς δὲ διελθὼν διὰ μέσου αὐτῶν ἐπορεύετο» (4:30). No answer, question or stated judgement follows the wrath of 4:28.
+- At P15 the Lord's word «ἐγὼ εἰς ἔθνη μακρὰν ἐξαποστελῶ σε» (22:21) is what the crowd hears before it cries out (22:22, «Ἤκουον δὲ αὐτοῦ ἄχρι τούτου τοῦ λόγου»). It is not set against the cry after it.
+- (a) Test 3 is met. The account itself sets God's purpose (the sending, the mercy to the Sidonian widow and Naaman) against the anger, and the one rejected goes on unharmed (Luke 4:30) or is taken from the crowd into the barracks and not scourged (Acts 22:24-29).
+- (b) Test 3 is not met, as the study judged of P14: the text states no answer or judgement against the anger.
+Under (b) P05 and P15 are counted only in part, like P14. Left open with D5 (H3 covers the border).
 
 ## 10. Changes queued
 
