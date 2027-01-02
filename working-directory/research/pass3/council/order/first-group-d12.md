@@ -18,9 +18,8 @@ Reason: Col 1:12-13 is Paul's thanksgiving about the Father's act («ὃς ἐρ
 
 ### U0826. I will put my Spirit upon him (θήσω τὸ πνεῦμά μου ἐπ’ αὐτόν)
 
-Selected.
-Passages: Matt 12:17-18 «ἵνα πληρωθῇ τὸ ῥηθὲν διὰ Ἠσαΐου τοῦ προφήτου λέγοντος· Ἰδοὺ ὁ παῖς μου ὃν ᾑρέτισα, ὁ ἀγαπητός μου εἰς ὃν εὐδόκησεν ἡ ψυχή μου· θήσω τὸ πνεῦμά μου ἐπ’ αὐτόν, καὶ κρίσιν τοῖς ἔθνεσιν ἀπαγγελεῖ» ("that what was spoken through Isaiah the prophet might be fulfilled, saying: Behold my servant whom I chose, my beloved in whom my soul was well pleased; I will put my Spirit upon him, and he will proclaim judgement to the nations"), from YHWH's word in Isa 42:1 «הֵן עַבְדִּי אֶתְמָךְ־בּוֹ בְּחִירִי רָצְתָה נַפְשִׁי נָתַתִּי רוּחִי עָלָיו מִשְׁפָּט לַגּוֹיִם יוֹצִיא» ("behold my servant, I uphold him, my chosen, my soul delights; I have put my Spirit upon him; judgement to the nations he will bring out"). In the context of Matt 3:16, which the record cites, the voice from the heavens speaks at 3:17 «Οὗτός ἐστιν ὁ υἱός μου ὁ ἀγαπητός, ἐν ᾧ εὐδόκησα» ("This is my Son, the beloved, in whom I was well pleased").
-Reason: The concept is named for God's own first-person word, in which He declares whom He has chosen, in whom He delights, and what He does and to what end (θήσω τὸ πνεῦμά μου ... καὶ κρίσιν ... ἀπαγγελεῖ); the other passages (Matt 12:28, 31-32; 28:19) are Jesus' words and do not bear the selection.
+Not selected.
+Reason: The concept is the Spirit on Jesus from his conception through his works (Matt 1:18, 20; 3:16; 4:1; 12:28, 31-32; 28:19), and God's word of Isa 42:1 in Matt 12:18 («θήσω τὸ πνεῦμά μου ἐπ’ αὐτόν») announces the servant and the Spirit put on him, an office announced in God's words, not the concept's declaration of who God is or why He acts.
 
 ### U0827. On this rock I will build my assembly (ἐπὶ ταύτῃ τῇ πέτρᾳ οἰκοδομήσω μου τὴν ἐκκλησίαν); the keys of the kingdom
 
@@ -29,9 +28,9 @@ Reason: Matt 16:18-19 and 18:18-20 are Jesus' promise and commission to Peter an
 
 ### U0828. The Son of Man (ὁ υἱὸς τοῦ ἀνθρώπου)
 
-Undecided.
-Passages: Mark 2:10 «ἵνα δὲ εἰδῆτε ὅτι ἐξουσίαν ἔχει ὁ υἱὸς τοῦ ἀνθρώπου ἐπὶ τῆς γῆς ἀφιέναι ἁμαρτίας» ("that you may know that the Son of Man has authority on earth to forgive sins"), against 2:7 «τίς δύναται ἀφιέναι ἁμαρτίας εἰ μὴ εἷς ὁ θεός;» ("who can forgive sins except one, God?"); Mark 10:45 «ὁ υἱὸς τοῦ ἀνθρώπου οὐκ ἦλθεν διακονηθῆναι ἀλλὰ διακονῆσαι καὶ δοῦναι τὴν ψυχὴν αὐτοῦ λύτρον ἀντὶ πολλῶν» ("the Son of Man did not come to be served but to serve and to give his life a ransom for many"); Mark 14:62 «Ἐγώ εἰμι, καὶ ὄψεσθε τὸν υἱὸν τοῦ ἀνθρώπου ἐκ δεξιῶν καθήμενον τῆς δυνάμεως» ("I am, and you will see the Son of Man seated at the right of the Power"); John 3:13 «οὐδεὶς ἀναβέβηκεν εἰς τὸν οὐρανὸν εἰ μὴ ὁ ἐκ τοῦ οὐρανοῦ καταβάς, ὁ υἱὸς τοῦ ἀνθρώπου» ("no one has gone up into heaven except the one who came down out of heaven, the Son of Man").
-Reason: For: the passages are Jesus' own declarations of who he is and why he came, and the text presents his words as the Father's (John 12:49 «ὁ πέμψας με πατὴρ αὐτός μοι ἐντολὴν δέδωκεν τί εἴπω», "the Father who sent me has himself given me command what to say"; 14:10), so that they may be God's own statements. Against: the test names God's own statements, the speaker is the Son whom the text keeps distinct from the Father (John 14:28), and the title names him as the one who comes before the Power, not as God declaring Himself; whether the Son's self-declarations meet the test is one question for the whole council (see the notes).
+Selected.
+Passages: Mark 2:10 «ἵνα δὲ εἰδῆτε ὅτι ἐξουσίαν ἔχει ὁ υἱὸς τοῦ ἀνθρώπου ἐπὶ τῆς γῆς ἀφιέναι ἁμαρτίας» ("that you may know that the Son of Man has authority on earth to forgive sins"), against 2:7 «τίς δύναται ἀφιέναι ἁμαρτίας εἰ μὴ εἷς ὁ θεός;» ("who can forgive sins except one, God?"); Mark 10:45 «καὶ γὰρ ὁ υἱὸς τοῦ ἀνθρώπου οὐκ ἦλθεν διακονηθῆναι ἀλλὰ διακονῆσαι καὶ δοῦναι τὴν ψυχὴν αὐτοῦ λύτρον ἀντὶ πολλῶν» ("for the Son of Man did not come to be served but to serve and to give his life a ransom for many"); Mark 14:62 «Ἐγώ εἰμι, καὶ ὄψεσθε τὸν υἱὸν τοῦ ἀνθρώπου ἐκ δεξιῶν καθήμενον τῆς δυνάμεως καὶ ἐρχόμενον μετὰ τῶν νεφελῶν τοῦ οὐρανοῦ» ("I am, and you will see the Son of Man seated at the right of the Power and coming with the clouds of heaven"); John 3:13 «οὐδεὶς ἀναβέβηκεν εἰς τὸν οὐρανὸν εἰ μὴ ὁ ἐκ τοῦ οὐρανοῦ καταβάς, ὁ υἱὸς τοῦ ἀνθρώπου» ("no one has gone up into heaven except the one who came down out of heaven, the Son of Man").
+Reason: The concept is Jesus' own designation of himself, which the entry says no one else uses of him, and its passages are his declarations of who he is and why he came (ἦλθεν ... δοῦναι τὴν ψυχὴν αὐτοῦ λύτρον); under the first reading of the test these are counted among God's own statements.
 
 ### U0831. Blessed is whoever is not caused to stumble in me (μακάριός ἐστιν ὃς ἐὰν μὴ σκανδαλισθῇ ἐν ἐμοί)
 
@@ -50,21 +49,20 @@ Reason: John 1:1-3, 14 is the evangelist's statement about the Word («Ἐν ἀ
 
 ### U0835. ἐγώ εἰμι ("I am")
 
-Undecided.
+Selected.
 Passages: John 8:24 «ἐὰν γὰρ μὴ πιστεύσητε ὅτι ἐγώ εἰμι, ἀποθανεῖσθε ἐν ταῖς ἁμαρτίαις ὑμῶν» ("for unless you believe that I am, you will die in your sins"); 8:28 «τότε γνώσεσθε ὅτι ἐγώ εἰμι, καὶ ἀπ’ ἐμαυτοῦ ποιῶ οὐδέν, ἀλλὰ καθὼς ἐδίδαξέν με ὁ πατὴρ ταῦτα λαλῶ» ("then you will know that I am, and from myself I do nothing, but as the Father taught me, these things I speak"); 8:58 «πρὶν Ἀβραὰμ γενέσθαι ἐγὼ εἰμί» ("before Abraham came to be, I am"); 13:19 «ἵνα πιστεύσητε ὅταν γένηται ὅτι ἐγώ εἰμι» ("that you may believe, when it happens, that I am"); 18:6 «ὡς οὖν εἶπεν αὐτοῖς· Ἐγώ εἰμι, ἀπῆλθον εἰς τὰ ὀπίσω καὶ ἔπεσαν χαμαί» ("when he said to them, I am, they went backward and fell to the ground"); taking up YHWH's word in Isa 43:10 «לְמַעַן תֵּדְעוּ וְתַאֲמִינוּ לִי וְתָבִינוּ כִּי־אֲנִי הוּא» ("so that you may know and believe me and understand that I am he").
-Reason: For: the words are the self-designation with which YHWH declares Himself in Isaiah, the hearers take them as a claim to God's place (8:59), and Jesus says that what he speaks is what the Father taught him (8:28), so that this is the strongest case in the share for a declaration of God Himself. Against: the speaker is Jesus, and the test names God's own statements; counting the Son's words as God's own is the one question that decides this concept and the others marked Undecided, and it should be settled once by the council.
+Reason: The concept is Jesus' declaration of who he is in the words with which YHWH declares Himself in Isaiah, and he says that what he speaks the Father taught him (8:28); under the first reading of the test these words are God's own statements, and the declaration is the concept itself.
 
 ### U0836. Living water (ὕδωρ ζῶν)
 
-Undecided.
-Passages: John 4:10 «Εἰ ᾔδεις τὴν δωρεὰν τοῦ θεοῦ καὶ τίς ἐστιν ὁ λέγων σοι· Δός μοι πεῖν, σὺ ἂν ᾔτησας αὐτὸν καὶ ἔδωκεν ἄν σοι ὕδωρ ζῶν» ("if you knew the gift of God, and who it is that says to you, Give me to drink, you would have asked him and he would have given you living water"); 4:14 «τὸ ὕδωρ ὃ δώσω αὐτῷ γενήσεται ἐν αὐτῷ πηγὴ ὕδατος ἁλλομένου εἰς ζωὴν αἰώνιον» ("the water that I will give him will become in him a spring of water leaping up into eternal life"); 7:37 «Ἐάν τις διψᾷ ἐρχέσθω πρός με καὶ πινέτω» ("if anyone thirsts, let him come to me and drink").
-Reason: For: Jesus speaks directly to the woman and to the crowd, declaring who it is that speaks and what he gives, and the text presents his words as the Father's (John 12:49-50). Against: the speaker is the Son, not the Father, and the concept is the gift of the Spirit that the narrator explains (7:39); the same class question as U0835 decides it.
+Not selected.
+Reason: The concept is the gift of living water that Jesus promises and the narrator names as the Spirit (John 4:10-14; 7:37-39), a promise and a gift rather than a declaration of who God is or why He acts, and the words «τίς ἐστιν ὁ λέγων σοι» (4:10) only ground the offer.
 
 ### U0837. The bread (ὁ ἄρτος): the loaves Jesus gives, and the bread of life that is his flesh, his body
 
-Undecided.
-Passages: John 6:32 «οὐ Μωϋσῆς δέδωκεν ὑμῖν τὸν ἄρτον ἐκ τοῦ οὐρανοῦ, ἀλλ’ ὁ πατήρ μου δίδωσιν ὑμῖν τὸν ἄρτον ἐκ τοῦ οὐρανοῦ τὸν ἀληθινόν» ("not Moses has given you the bread out of heaven, but my Father gives you the true bread out of heaven"); 6:35 «Ἐγώ εἰμι ὁ ἄρτος τῆς ζωῆς» ("I am the bread of life"); 6:38 «καταβέβηκα ἀπὸ τοῦ οὐρανοῦ οὐχ ἵνα ποιῶ τὸ θέλημα τὸ ἐμὸν ἀλλὰ τὸ θέλημα τοῦ πέμψαντός με» ("I have come down from heaven not to do my will but the will of him who sent me"); 6:51 «ὁ ἄρτος δὲ ὃν ἐγὼ δώσω ἡ σάρξ μού ἐστιν ὑπὲρ τῆς τοῦ κόσμου ζωῆς» ("and the bread that I will give is my flesh, for the life of the world").
-Reason: For: in John the passages are Jesus' declarations of who he is, of what the Father does and of why he came, words the text presents as the Father's (12:49-50). Against: the speaker is the Son, and the Mark record is narrative (Mark 6:41-52; 8:14-21) and the words of the supper; the same class question as U0835 decides it.
+Selected.
+Passages: John 6:32 «οὐ Μωϋσῆς δέδωκεν ὑμῖν τὸν ἄρτον ἐκ τοῦ οὐρανοῦ, ἀλλ’ ὁ πατήρ μου δίδωσιν ὑμῖν τὸν ἄρτον ἐκ τοῦ οὐρανοῦ τὸν ἀληθινόν» ("not Moses has given you the bread out of heaven, but my Father gives you the true bread out of heaven"); 6:35 «Ἐγώ εἰμι ὁ ἄρτος τῆς ζωῆς» ("I am the bread of life"); 6:38 «καταβέβηκα ἀπὸ τοῦ οὐρανοῦ οὐχ ἵνα ποιῶ τὸ θέλημα τὸ ἐμὸν ἀλλὰ τὸ θέλημα τοῦ πέμψαντός με» ("I have come down from heaven not to do my will but the will of him who sent me"); 6:51 «ἐγώ εἰμι ὁ ἄρτος ὁ ζῶν ὁ ἐκ τοῦ οὐρανοῦ καταβάς ... καὶ ὁ ἄρτος δὲ ὃν ἐγὼ δώσω ἡ σάρξ μού ἐστιν ὑπὲρ τῆς τοῦ κόσμου ζωῆς» ("I am the living bread that came down out of heaven ... and the bread that I will give is my flesh, for the life of the world").
+Reason: The entry's concept is Jesus giving himself as bread, and at its centre (John 6:26-58, to which John joins the loaves, 6:26) stand his declarations of who he is, of what the Father gives and of the Father's will for which he came, which the first reading of the test counts as God's own statements; the Markan feedings are narrative and do not bear the selection.
 
 ### U0839. Testimony to them (εἰς μαρτύριον αὐτοῖς)
 
@@ -73,9 +71,8 @@ Reason: Mark 1:44; 6:11; 13:9 are Jesus' instructions about evidence set before 
 
 ### U0840. God raised Jesus from the dead (ὁ θεὸς ἀνέστησεν; ἤγειρεν ἐκ νεκρῶν)
 
-Undecided.
-Passages: Acts 13:33-34 «ταύτην ὁ θεὸς ἐκπεπλήρωκεν ... ἀναστήσας Ἰησοῦν, ὡς καὶ ἐν τῷ ψαλμῷ γέγραπται τῷ δευτέρῳ· Υἱός μου εἶ σύ, ἐγὼ σήμερον γεγέννηκά σε. ὅτι δὲ ἀνέστησεν αὐτὸν ἐκ νεκρῶν μηκέτι μέλλοντα ὑποστρέφειν εἰς διαφθοράν, οὕτως εἴρηκεν ὅτι Δώσω ὑμῖν τὰ ὅσια Δαυὶδ τὰ πιστά» ("this God has fulfilled ... having raised Jesus, as also in the second psalm it is written: My son you are; I today have begotten you. And that he raised him from the dead, no more to return to corruption, thus he has said: I will give you the holy things of David, the faithful ones"), giving God's words in Ps 2:7 and Isa 55:3.
-Reason: For: in the words Paul cites, God Himself speaks (εἴρηκεν; Δώσω), and Paul sets them as God's own word of why He raised Jesus and in what sense. Against: the concept's passages are the apostles' proclamation that God raised Jesus (Acts 2:24; 3:15; 4:10; 5:30; 10:40; 17:31), and God's words appear only as Scripture cited in that proclamation, so that the concept is not constituted by God's own statement as U0824 and U0826 are.
+Not selected.
+Reason: The concept is the apostles' proclamation that God raised Jesus (Acts 2:24; 3:15; 4:10; 5:30; 10:40; 13:30-37; 17:31), and God's words that Paul cites as His (Ps 2:7; Isa 55:3 in Acts 13:33-34, «οὕτως εἴρηκεν ὅτι Δώσω») only ground that proclamation as promises fulfilled, so that the concept is not itself God's declaration.
 
 ### U0841. The good confession (ἡ καλὴ ὁμολογία)
 
@@ -85,14 +82,14 @@ Reason: 1 Tim 6:12-13 speaks of Timothy's confession and of Christ's witness bef
 ### U0845. Glory and glorification (δόξα, δοξάζω): the Son glorified in his death and return to the Father
 
 Selected.
-Passages: John 12:28 «πάτερ, δόξασόν σου τὸ ὄνομα. ἦλθεν οὖν φωνὴ ἐκ τοῦ οὐρανοῦ· Καὶ ἐδόξασα καὶ πάλιν δοξάσω» ("Father, glorify your name. Then came a voice out of heaven: I have both glorified it and will glorify it again"), with 12:30 «Οὐ δι’ ἐμὲ ἡ φωνὴ αὕτη γέγονεν ἀλλὰ δι’ ὑμᾶς» ("not for my sake has this voice come but for yours").
-Reason: The Father speaks from heaven, in the first person, of what He has done and will do for His own name, and Jesus tells the crowd that the voice came for them, so that the passage is both God's declaration of why He acts and a word He speaks directly to the people; the rest of the concept's passages are the evangelist's and the Son's words.
+Passages: John 12:28 «πάτερ, δόξασόν σου τὸ ὄνομα. ἦλθεν οὖν φωνὴ ἐκ τοῦ οὐρανοῦ· Καὶ ἐδόξασα καὶ πάλιν δοξάσω» ("Father, glorify your name. Then came a voice out of heaven: I have both glorified it and will glorify it again"), with 12:30 «Οὐ δι’ ἐμὲ ἡ φωνὴ αὕτη γέγονεν ἀλλὰ δι’ ὑμᾶς» ("not for my sake has this voice come but for yours"); 12:23 «Ἐλήλυθεν ἡ ὥρα ἵνα δοξασθῇ ὁ υἱὸς τοῦ ἀνθρώπου» ("the hour has come that the Son of Man may be glorified"); 13:31-32 «Νῦν ἐδοξάσθη ὁ υἱὸς τοῦ ἀνθρώπου, καὶ ὁ θεὸς ἐδοξάσθη ἐν αὐτῷ· εἰ ὁ θεὸς ἐδοξάσθη ἐν αὐτῷ, καὶ ὁ θεὸς δοξάσει αὐτὸν ἐν αὐτῷ, καὶ εὐθὺς δοξάσει αὐτόν» ("now the Son of Man has been glorified, and God has been glorified in him; if God has been glorified in him, God also will glorify him in himself, and at once will glorify him").
+Reason: The Father speaks from heaven, in the first person, of what He has done and will do for His own name, and Jesus says the voice came for the crowd; with Jesus' words of why the Father acts in the hour (12:23; 13:31-32), which the first reading of the test counts among God's own statements, God's glorifying of His name and of the Son is what the concept is about; the evangelist's words (1:14) do not bear the selection.
 
 ### U0846. The Son of Man must suffer and be lifted up
 
-Undecided.
+Selected.
 Passages: John 3:14-15 «οὕτως ὑψωθῆναι δεῖ τὸν υἱὸν τοῦ ἀνθρώπου, ἵνα πᾶς ὁ πιστεύων ἐν αὐτῷ ἔχῃ ζωὴν αἰώνιον» ("so must the Son of Man be lifted up, that everyone who believes in him may have eternal life"); 8:28 «Ὅταν ὑψώσητε τὸν υἱὸν τοῦ ἀνθρώπου, τότε γνώσεσθε ὅτι ἐγώ εἰμι» ("when you lift up the Son of Man, then you will know that I am"); 12:32 «κἀγὼ ἐὰν ὑψωθῶ ἐκ τῆς γῆς, πάντας ἑλκύσω πρὸς ἐμαυτόν» ("and I, if I am lifted up from the earth, will draw all to myself"); Mark 8:31 «δεῖ τὸν υἱὸν τοῦ ἀνθρώπου πολλὰ παθεῖν ... καὶ μετὰ τρεῖς ἡμέρας ἀναστῆναι» ("the Son of Man must suffer many things ... and after three days rise").
-Reason: For: these are Jesus' own statements of why he must die and to what end, joined at 8:28 to the «ἐγώ εἰμι» of U0835, and the text presents his words as the Father's. Against: the speaker is the Son, and the test names God's own statements; the same class question as U0835 decides it.
+Reason: The concept is Jesus' own declaration that he must die and rise and to what end (δεῖ; ἵνα ... ἔχῃ ζωὴν αἰώνιον; πάντας ἑλκύσω), a necessity and purpose that lie in God and not in what men do, and under the first reading of the test his words are counted among God's own statements.
 
 ### U0847. The compassion of Jesus (σπλαγχνίζομαι)
 
@@ -101,15 +98,15 @@ Reason: Mark 6:34; 8:2; 9:22 narrate and name Jesus' compassion; the passages ar
 
 ### U0848. The true vine (ἡ ἄμπελος ἡ ἀληθινή)
 
-Undecided.
+Selected.
 Passages: John 15:1-2 «Ἐγώ εἰμι ἡ ἄμπελος ἡ ἀληθινή, καὶ ὁ πατήρ μου ὁ γεωργός ἐστιν· πᾶν κλῆμα ἐν ἐμοὶ μὴ φέρον καρπὸν αἴρει αὐτό, καὶ πᾶν τὸ καρπὸν φέρον καθαίρει αὐτὸ ἵνα καρπὸν πλείονα φέρῃ» ("I am the true vine, and my Father is the vinedresser; every branch in me not bearing fruit he takes away, and every one bearing fruit he cleanses, that it may bear more fruit").
-Reason: For: Jesus declares who he is and who the Father is and why the Father cuts and cleanses, in words the text presents as the Father's (14:10, 24). Against: the speaker is the Son, and the test names God's own statements; the same class question as U0835 decides it.
+Reason: The concept is Jesus' declaration of who he is and who the Father is, and of why the Father cuts and cleanses (ἵνα καρπὸν πλείονα φέρῃ), which the first reading of the test counts among God's own statements.
 
 ### U0849. The mystery of the kingdom (τὸ μυστήριον τῆς βασιλείας τοῦ θεοῦ): the hidden made manifest
 
-Undecided.
-Passages: Mark 4:11-12 «Ὑμῖν τὸ μυστήριον δέδοται τῆς βασιλείας τοῦ θεοῦ· ἐκείνοις δὲ τοῖς ἔξω ἐν παραβολαῖς τὰ πάντα γίνεται, ἵνα βλέποντες βλέπωσι καὶ μὴ ἴδωσιν, καὶ ἀκούοντες ἀκούωσι καὶ μὴ συνιῶσιν, μήποτε ἐπιστρέψωσιν καὶ ἀφεθῇ αὐτοῖς» ("to you the mystery of the kingdom of God has been given; but to those outside all things come in parables, so that seeing they may see and not perceive, and hearing they may hear and not understand, lest they turn and it be forgiven them"), in the words of YHWH's charge in Isa 6:9-10 «לֵךְ וְאָמַרְתָּ לָעָם הַזֶּה שִׁמְעוּ שָׁמוֹעַ וְאַל־תָּבִינוּ ... פֶּן־יִרְאֶה בְעֵינָיו ... וָשָׁב וְרָפָא לוֹ» ("go and say to this people: hear indeed, but do not understand ... lest it see with its eyes ... and turn and be healed"); and 4:22 «οὐ γάρ ἐστιν κρυπτὸν ἐὰν μὴ ἵνα φανερωθῇ» ("for nothing is hidden except that it may be made manifest").
-Reason: For: the passages state why God gives and hides (ἵνα ... μήποτε; ἵνα φανερωθῇ), and 4:12 is in the words God spoke to Isaiah of His own purpose. Against: Mark gives those words as Jesus' own, without naming them as God's, and the rest of the concept is the silence commands in the narrative (1:34, 44; 3:12; 5:43; 8:30; 9:9); whether it is selected turns on the class question of U0835 and on whether an unmarked use of God's words counts as His statement.
+Selected.
+Passages: Mark 4:11-12 «Ὑμῖν τὸ μυστήριον δέδοται τῆς βασιλείας τοῦ θεοῦ· ἐκείνοις δὲ τοῖς ἔξω ἐν παραβολαῖς τὰ πάντα γίνεται, ἵνα βλέποντες βλέπωσι καὶ μὴ ἴδωσιν, καὶ ἀκούοντες ἀκούωσι καὶ μὴ συνιῶσιν, μήποτε ἐπιστρέψωσιν καὶ ἀφεθῇ αὐτοῖς» ("to you the mystery of the kingdom of God has been given; but to those outside all things come in parables, so that seeing they may see and not perceive, and hearing they may hear and not understand, lest they turn and it be forgiven them"); 4:22 «οὐ γάρ ἐστιν κρυπτὸν ἐὰν μὴ ἵνα φανερωθῇ, οὐδὲ ἐγένετο ἀπόκρυφον ἀλλ’ ἵνα ἔλθῃ εἰς φανερόν» ("for nothing is hidden except that it may be made manifest, nor has anything come to be secret but that it may come into the open").
+Reason: The entry states the concept as God's gift of the mystery and the purpose of hiding, that the hidden be made manifest, and these are Jesus' words of why God gives and hides (δέδοται; ἵνα ... ἵνα φανερωθῇ), a purpose in God, counted by the first reading of the test among God's own statements; the silence commands (1:34, 44; 3:12; 5:43; 8:30; 9:9) follow that purpose and do not bear the selection.
 
 ### U0850. Jesus' word fulfilled as he said (καθὼς εἶπεν)
 
@@ -118,9 +115,9 @@ Reason: The passages narrate that things happen as Jesus foretold (Mark 11:2-6; 
 
 ### U0851. I and the Father are one (ἐγὼ καὶ ὁ πατὴρ ἕν ἐσμεν); the Father is in me and I in the Father
 
-Undecided.
-Passages: John 10:30 «ἐγὼ καὶ ὁ πατὴρ ἕν ἐσμεν» ("I and the Father are one"), heard as 10:33 «σὺ ἄνθρωπος ὢν ποιεῖς σεαυτὸν θεόν» ("you, being a man, make yourself God"); 10:38 «ἵνα γνῶτε καὶ γινώσκητε ὅτι ἐν ἐμοὶ ὁ πατὴρ κἀγὼ ἐν τῷ πατρί» ("that you may know and keep knowing that the Father is in me and I in the Father"); 14:9-10 «ὁ ἑωρακὼς ἐμὲ ἑώρακεν τὸν πατέρα ... τὰ ῥήματα ἃ ἐγὼ λέγω ὑμῖν ἀπ’ ἐμαυτοῦ οὐ λαλῶ, ὁ δὲ πατὴρ ἐν ἐμοὶ μένων ποιεῖ τὰ ἔργα αὐτοῦ» ("he who has seen me has seen the Father ... the words that I say to you I do not speak from myself, but the Father, abiding in me, does his works"); 5:23 «ἵνα πάντες τιμῶσι τὸν υἱὸν καθὼς τιμῶσι τὸν πατέρα» ("that all may honour the Son as they honour the Father").
-Reason: For: Jesus declares who the Father is in relation to him and why the Father acts through him, and in 14:10 he says that his words are the Father's doing, so that the passages may be God's own declaration of Himself. Against: the speaker is the Son, and the test names God's own statements; with U0835 this is the strongest case of the class question, which the council should decide once.
+Selected.
+Passages: John 10:30 «ἐγὼ καὶ ὁ πατὴρ ἕν ἐσμεν» ("I and the Father are one"), heard as 10:33 «σὺ ἄνθρωπος ὢν ποιεῖς σεαυτὸν θεόν» ("you, being a man, make yourself God"); 10:38 «ἵνα γνῶτε καὶ γινώσκητε ὅτι ἐν ἐμοὶ ὁ πατὴρ κἀγὼ ἐν τῷ πατρί» ("that you may know and keep knowing that the Father is in me and I in the Father"); 14:10 «τὰ ῥήματα ἃ ἐγὼ λέγω ὑμῖν ἀπ’ ἐμαυτοῦ οὐ λαλῶ, ὁ δὲ πατὴρ ἐν ἐμοὶ μένων ποιεῖ τὰ ἔργα αὐτοῦ» ("the words that I say to you I do not speak from myself, but the Father, abiding in me, does his works"); 5:23 «ἵνα πάντες τιμῶσι τὸν υἱὸν καθὼς τιμῶσι τὸν πατέρα» ("that all may honour the Son as they honour the Father").
+Reason: The concept is Jesus' declaration of who he is with the Father and of the Father acting in him, which the first reading of the test counts among God's own statements, and it is the declaration itself.
 
 ### U0854. I received mercy (ἠλεήθην): mercy to the first of sinners
 
@@ -129,15 +126,13 @@ Reason: 1 Tim 1:13-16 is Paul's account of the mercy he received, in his own wor
 
 ### U0855. The commandment of God (ἡ ἐντολὴ τοῦ θεοῦ) and the tradition of men (ἡ παράδοσις τῶν ἀνθρώπων)
 
-Selected.
-Passages: Mark 7:9-10 «Καλῶς ἀθετεῖτε τὴν ἐντολὴν τοῦ θεοῦ ... Μωϋσῆς γὰρ εἶπεν· Τίμα τὸν πατέρα σου καὶ τὴν μητέρα σου» ("well you set aside the commandment of God ... for Moses said: Honour your father and your mother"), and 7:13 «ἀκυροῦντες τὸν λόγον τοῦ θεοῦ τῇ παραδόσει ὑμῶν» ("making void the word of God by your tradition"); 10:19 «τὰς ἐντολὰς οἶδας· Μὴ φονεύσῃς, Μὴ μοιχεύσῃς, Μὴ κλέψῃς, Μὴ ψευδομαρτυρήσῃς, Μὴ ἀποστερήσῃς, Τίμα τὸν πατέρα σου καὶ τὴν μητέρα» ("you know the commandments: do not murder, do not commit adultery, do not steal, do not bear false witness, do not defraud, honour your father and mother"). These are the words of which Deut 5:22 says «אֶת־הַדְּבָרִים הָאֵלֶּה דִּבֶּר יְהוָה אֶל־כָּל־קְהַלְכֶם בָּהָר מִתּוֹךְ הָאֵשׁ» ("these words YHWH spoke to all your assembly on the mountain out of the fire"), with Deut 5:4 «פָּנִים בְּפָנִים דִּבֶּר יְהוָה עִמָּכֶם» ("face to face YHWH spoke with you"), and Exod 20:12 «כַּבֵּד אֶת־אָבִיךָ וְאֶת־אִמֶּךָ».
-Reason: The concept is God's commandment, which Jesus names "the commandment of God" and "the word of God" and quotes in the words that God spoke directly to the assembly at Sinai; that is the third kind the test names. The first and second commandments (Mark 12:29-31, the Shema and Lev 19:18) and the purpose from creation (10:6-9) are Moses' words and God's act, and do not bear the selection.
+Not selected.
+Reason: The commandments Jesus names «τὴν ἐντολὴν τοῦ θεοῦ» (Mark 7:9-13; 10:19) are God's words spoken at Sinai, but they are commands, and the concept is the commandment of God set against the tradition of men, not a declaration of who God is or why He acts.
 
 ### U0856. The cup (τὸ ποτήριον)
 
-Undecided.
-Passages: Mark 14:24 «Τοῦτό ἐστιν τὸ αἷμά μου τῆς διαθήκης τὸ ἐκχυννόμενον ὑπὲρ πολλῶν» ("this is my blood of the covenant, which is poured out for many"); 10:38 «δύνασθε πιεῖν τὸ ποτήριον ὃ ἐγὼ πίνω» ("can you drink the cup that I drink?"); 14:36 «Αββα ὁ πατήρ, πάντα δυνατά σοι· παρένεγκε τὸ ποτήριον τοῦτο ἀπ’ ἐμοῦ· ἀλλ’ οὐ τί ἐγὼ θέλω ἀλλὰ τί σύ» ("Abba, Father, all things are possible to you; take this cup from me; but not what I will, but what you will").
-Reason: For: at the supper Jesus declares why his blood is poured out, and the class question of U0835 would bring that in. Against: the speaker is the Son, 14:36 is his prayer to the Father, and the concept is the cup he drinks rather than a declaration of who God is; even under the wider reading it is a weaker case than U0835 or U0851.
+Not selected.
+Reason: The concept is the cup the Son drinks and the cup of the supper (Mark 10:38-39; 14:23-24, 36); Jesus' word «τὸ ἐκχυννόμενον ὑπὲρ πολλῶν» (14:24) names what the cup is, and 14:36 is his prayer, so that the concept is not a declaration of who God is or why He acts.
 
 ### U0857. Honour (τιμή)
 
@@ -181,9 +176,8 @@ Reason: Mark 13:14-20 is Jesus' prophecy of the abomination and the tribulation 
 
 ### U0867. The bridegroom (ὁ νυμφίος) taken away
 
-Undecided.
-Passages: Mark 2:19-20 «Μὴ δύνανται οἱ υἱοὶ τοῦ νυμφῶνος ἐν ᾧ ὁ νυμφίος μετ’ αὐτῶν ἐστιν νηστεύειν; ... ἐλεύσονται δὲ ἡμέραι ὅταν ἀπαρθῇ ἀπ’ αὐτῶν ὁ νυμφίος» ("can the sons of the bride-chamber fast while the bridegroom is with them? ... but days will come when the bridegroom is taken away from them").
-Reason: For: Jesus names himself as the bridegroom, a declaration of who he is, and the class question of U0835 would bring it in. Against: the speaker is the Son, the saying answers a question about fasting, and the text does not itself join the figure to YHWH's naming of Himself as Israel's husband; even under the wider reading it is a weak case.
+Not selected.
+Reason: Mark 2:19-20 is Jesus' answer about fasting, in which the bridegroom is a figure spoken in the third person to say when the disciples will fast; the concept is the time of his being taken away, not a declaration of who he is.
 
 ### U0868. Jesus the servant (ὁ παῖς) of God
 
@@ -192,9 +186,8 @@ Reason: Acts 3:13, 26; 4:27, 30 are Peter's preaching and the church's prayer na
 
 ### U0869. The name of Jesus (τὸ ὄνομα Ἰησοῦ Χριστοῦ)
 
-Undecided.
-Passages: Acts 2:17, 21 «Καὶ ἔσται ἐν ταῖς ἐσχάταις ἡμέραις, λέγει ὁ θεός ... καὶ ἔσται πᾶς ὃς ἐὰν ἐπικαλέσηται τὸ ὄνομα κυρίου σωθήσεται» ("and it will be in the last days, says God ... and it will be that everyone who calls on the name of the Lord will be saved"), applied by Peter to Jesus (2:36, 38); and 9:15-16 «εἶπεν δὲ πρὸς αὐτὸν ὁ κύριος· Πορεύου, ὅτι σκεῦος ἐκλογῆς ἐστίν μοι οὗτος τοῦ βαστάσαι τὸ ὄνομά μου ... ἐγὼ γὰρ ὑποδείξω αὐτῷ ὅσα δεῖ αὐτὸν ὑπὲρ τοῦ ὀνόματός μου παθεῖν» ("and the Lord said to him: Go, for this man is a chosen vessel to me to bear my name ... for I will show him how much he must suffer for my name").
-Reason: For: the first passage of the record is God's own word (λέγει ὁ θεός) about calling on the name of the Lord, and in 9:15-16 the Lord himself speaks directly of "my name", which touches "the proclamation of His name". Against: the concept is the apostles' use of the name and their preaching in it (Acts 3:6, 16; 4:7-12; 16:18; 19:13-17), Joel's words are cited within Peter's sermon, and the Lord of 9:15 is the risen Jesus, so that the selection would rest on the class question of U0835.
+Not selected.
+Reason: The concept is the apostles' use of the name of Jesus in baptism, healing, preaching and suffering (Acts 2:38; 3:6, 16; 4:7-12; 5:41; 16:18; 19:13-17); God's word in Joel cited by Peter (2:17-21) and the Lord's word to Ananias (9:15-16) ground that use, and the concept is not itself God's declaration of His name.
 
 ### U0870. Remembering and understanding after the glorification (ἐμνήσθησαν)
 
@@ -390,10 +383,10 @@ Reason: The passages are the plagues as the seer describes them (Rev 8:7-12; 16:
 ### U0919. "The words of the prophecy of this book" (οἱ λόγοι τῆς προφητείας τοῦ βιβλίου τούτου) and "the testimony of Jesus" (ἡ μαρτυρία Ἰησοῦ)
 
 Not selected.
-Reason: The concept is the book as the words of prophecy, to be read and kept (Rev 1:1-3; 19:10; 22:10, 18-19), in the words of John, the angel and the one who testifies; the warning of 22:18-19 concerns the book and is not a declaration of who God is or why He acts, and the speaker there is Jesus (22:16, 20), which would raise the class question of U0835 only for words about the book.
+Reason: The concept is the book as the words of prophecy, to be read and kept (Rev 1:1-3; 19:10; 22:10, 18-19), in the words of John, the angel and the one who testifies; the warning of 22:18-19 concerns the book and is not a declaration of who God is or why He acts; Jesus speaks there (22:16, 20), but his words concern the book and do not make the concept a declaration of who he is.
 
 ### U0920. "Who is and who was and who is coming" (ὁ ὢν καὶ ὁ ἦν καὶ ὁ ἐρχόμενος); "Alpha and Omega, the first and the last"
 
 Selected.
 Passages: Rev 1:8 «Ἐγώ εἰμι τὸ Ἄλφα καὶ τὸ Ὦ, λέγει κύριος, ὁ θεός, ὁ ὢν καὶ ὁ ἦν καὶ ὁ ἐρχόμενος, ὁ παντοκράτωρ» ("I am the Alpha and the Omega, says the Lord, God, the one who is and who was and who is coming, the Almighty"); Rev 21:5-6 «Καὶ εἶπεν ὁ καθήμενος ἐπὶ τῷ θρόνῳ· Ἰδοὺ καινὰ ποιῶ πάντα ... Γέγοναν. ἐγὼ τὸ Ἄλφα καὶ τὸ Ὦ, ἡ ἀρχὴ καὶ τὸ τέλος. ἐγὼ τῷ διψῶντι δώσω ἐκ τῆς πηγῆς τοῦ ὕδατος τῆς ζωῆς δωρεάν» ("and the one seated on the throne said: Behold, I make all things new ... They have come to pass. I am the Alpha and the Omega, the beginning and the end. I will give to the one who thirsts from the spring of the water of life freely"). The name takes up Exod 3:14 (LXX «ἐγώ εἰμι ὁ ὤν») and Isa 44:6 «אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן» ("I am first and I am last"), YHWH's own words; Christ says the same of himself at Rev 1:17 «ἐγώ εἰμι ὁ πρῶτος καὶ ὁ ἔσχατος» and 22:13.
-Reason: The Lord God speaks in the first person and declares His name and who He is (λέγει κύριος, ὁ θεός), and the one on the throne declares what He does and will give; these are God's declarations of Himself and the proclamation of His name. Christ's use of the titles (1:17; 22:13) is left to the class question of U0835 and does not bear the selection.
+Reason: The Lord God speaks in the first person and declares His name and who He is (λέγει κύριος, ὁ θεός), and the one on the throne declares what He does and will give; these are God's declarations of Himself and the proclamation of His name. Christ's use of the same titles of himself (1:17 «ἐγώ εἰμι ὁ πρῶτος καὶ ὁ ἔσχατος»; 22:13), counted by the first reading of the test among God's own statements, belongs to the same concept.
