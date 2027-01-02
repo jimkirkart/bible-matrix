@@ -41,3 +41,38 @@ All six are sound and none is repeated in the register. Item 1 (the Includes and
 The 46 queue lines were read against the record. Their spans stand in the text as quoted, they point from the later text to the earlier, and they agree with the record, except for the three matters entered in the register (rv1-d12-001 to 003). The correction of the study made no queued line wrong, and no line was appended to any queue for U0021.
 
 **Count for U0021:** corrections 3; readings added 1; register entries 3.
+
+---
+
+## U0305. The covenant as marriage: YHWH the husband of his people, and her harlotry
+
+**Entry:** 248.1.5 of `concept-list.md` (named also at 4.3.11). **Study:** `research/pass3/concepts/U0305/` (record.md, notes-s-U0305.md, handed-on.jsonl with M1-M5); 117 queue lines, phase "concept study U0305", in 26 books.
+
+**What I read.** The entry; the record, notes and handed-on matters in full; all 117 queue lines (the 14 that are not concept links in full, and the 103 concept links each tested by script that its span stands in the verse it names, and read for its basis). Printed and read in context: Hos 2:4; Jer 3:4; Ruth 3:9; Ezek 16:22, 43; Isa 54:5-6, 10; 61:10; Judg 2:17, 20; John 3:26-30; Gal 4:27. Every other Hebrew and Greek New Testament quotation of the record was located in its verse and read as quoted. LXX (CCAT), printed and read: Hos 2:1, 16, 18, 25; 3:3; Deut 24:2, 4; Jer 3:1; 38:32; Isa 54:1, 6; 62:4-5; Ezek 16:38, 42; 23:25; the other LXX, Wisdom and Baruch quotations were located in CCAT. Outside readings checked against the library: the Targum Jonathan to Hosea 2 and the Targum to Ruth 3:9 (the Aramaic quoted stands in the library files); J. Stuart Russell, The Parousia, pp. 488-489 (library OCR text).
+
+The study is thorough. It keeps the first hearers' understanding apart from later disclosure at the passages where later Scripture takes them up (for example Exod 34:15; Gal 4:27; Rom 9:25), records its outside readings as such and tests Russell's against the wording, and marks "citation needed" wherever no source was read (BDB on בָּעַל with בְּ; the Göttingen apparatus on Jer 31:32; Origen). Its links point from the later text to the earlier, and its four new links (Ezek 16:17-19 → Hos 2:10; Ezek 16:39 → Hos 2:5; Ezek 16:51-52 → Jer 3:11; Ezek 23:11 → Jer 3:7-8) join shared words at both ends. The count of 129 named and 113 counted passages adds up by book.
+
+### Plainly wrong (corrected)
+
+1. **Section 4, timeline, first entry.** The record said that Deut 31:16 is presented by the text "as spoken to Moses before his death and fulfilled in the land: Judg 2:17; 8:27, 33; and in Hosea, Jeremiah and Ezekiel". None of these passages states Deut 31:16 fulfilled, and the brief's timeline records what the text says was fulfilled. Changed to say that no later text states it as fulfilled, and that the same words are said of Israel in the land (Judg 2:17; 8:27, 33; with Judg 2:20, the covenant transgressed) and by the prophets; marked with the reason and the earlier wording. Nothing queued depends on it.
+2. **Section 2, passage 79 (Rom 7:3), and section 3, G8.** The record gave Rahlfs Hos 3:3 as having the phrase «γένηται ἀνδρὶ ἑτέρῳ». CCAT Rahlfs Hos 3:3 reads «οὐδὲ μὴ γένῃ ἀνδρὶ ἑτέρῳ», second person. Corrected in passage 79 with a note at G8. The queued line on Rom.7.1a says "the same Greek phrase stands in Rahlfs Jer 3:1 and Hos 3:3"; a line correcting it was appended to `romans/queue.jsonl` (phase "review 1 of the concept studies"). The proposal of a link to Deut 24:2 is not affected.
+3. **Section 2, passage 54, and section 7, observations: Ruth 3:9.** The record quoted «וּפָרַשְׂתָּ כְנָפֶךָ עַל־אֲמָתֶךָ»; the edition reads «עַל־אֲמָתְךָ». Corrected in both places, marked. No queue line quotes it.
+
+### Left open by the text (reading added)
+
+1. **D16, John 3:29: who is the bride.** The record (passage 85) reads those coming to Jesus (3:26) as the bride that the bridegroom has. Added: the passage may name no bride at all beyond the figure; 3:29 is framed as a general truth of a wedding, and its point is the friend's joy and lessening (3:29-30). Support for the record's reading: 3:26 gives the occasion. Both stand.
+
+### Other findings (dispute register)
+
+- **rv1-d12-004.** The record says in section 5 that harlotry passages without the husband "are U0306 only", yet counts them among the 113 passages of U0305 and queues a U0305 concept link on each. Options in the register: count and link them to U0305; link them to U0306 only; or mark them in the count.
+- **rv1-d12-005.** Passage 91 states as later disclosure ("the city whom Isaiah called the wife of YHWH ... is the new Jerusalem, and her husband is the Lamb") what the record's own D12 and M2 keep open; Revelation does not cite Isa 54:5 or 62:4-5.
+
+### The study's handed-on matters
+
+All five are sound and none is repeated. M1 (U0305 and U0921: one covenant under two figures) rests on Jer 31:32 and Ezek 16:8, 59-60 and fairly gives the option it finds unsupported; it joins H-U0921-05 and is not a new matter. M2 (the New Testament passages and the Books field) is a real matter for the list; D12 and rv1-d12-005 bear on it. M3 (Gomer; the woman of Hos 3:1) fairly reports that the later prophets differ on the youth of the marriage. M4 (the great harlot of Revelation 17-18) gives both identifications with the wording, and tests Russell's claim (that the name harlot is "utterly inappropriate and inapplicable to Rome", library copy p. 489) against Nah 3:4 and Isa 23:15-17. M5 (Jer 31:32 and the Greek) is sound and properly marks what a source would settle as citation needed.
+
+### Queued changes
+
+The 117 lines agree with the record; every span of the 103 concept links stands in the verse named. One queued line was made wrong in one detail by correction 2 and is corrected by an appended line (`romans/queue.jsonl`, Rom.7.1a). The concept links on harlotry-only passages are the matter of rv1-d12-004.
+
+**Count for U0305:** corrections 3; readings added 1; register entries 2.

@@ -40,3 +40,28 @@ Each entry gives the study, the passages, the matter, each option with its suppo
   2. An observation only. Support: Paul introduces the matter as common knowledge («οὐκ οἴδατε»), cites no text, and the shared words (eat, altar) are general to sacrifice.
   3. An observation, and the passage held as related only, because Paul may speak of temple service generally and not of Israel's priests alone. Support: the setting is food offered in idol temples (1 Cor 8:10 «ἐν εἰδωλείῳ»; 10:20-21); «τὰ ἱερὰ ἐργαζόμενοι» and «ἐκ τοῦ ἱεροῦ» name no God; against it, 1 Cor 10:18 names Israel's altar with «κοινωνοὶ τοῦ θυσιαστηρίου», and 9:8-9 has just cited the law of Moses.
 - **What would settle it.** Reading 1 Cor 9:7-14 in the setting of chapters 8-10, with LXX Num 18:1-10 and Deut 18:1-3, against the rule that a link joins exact words at both ends. Option 3 bears also on the study's handed-on item 1 (whether 1 Cor 9:13-14 belongs to the concept), which is not repeated here.
+
+---
+
+## U0305. The covenant as marriage: YHWH the husband of his people, and her harlotry
+
+### rv1-d12-004. Passages of harlotry without the husband: counted and linked to U0305, or U0306 only
+
+- **Study.** U0305 (`research/pass3/concepts/U0305/record.md`, section 2 (the entries marked "Harlotry"), section 2 "Count", section 5 ("Contains U0306"), section 9 (a)). Queue lines of phase "concept study U0305" with the basis "harlotry against YHWH (the wife's side, shared with the contained U0306)".
+- **Passages.** Among them: Exod 34:15-16; Lev 17:7; 20:5-6; Num 14:33; 15:39; 25:1-3; Deut 31:16; Judg 2:17; 8:27, 33; Ps 73:27; 106:39; Hos 4:10-19; 5:3-4; 9:1; Mic 1:7; Ezek 6:9; 20:30; 43:7-9; 1 Chr 5:25; 2 Chr 21:11, 13; with, in the New Testament, Jas 4:4; Matt 12:39; 16:4; Mark 8:38.
+- **Matter.** The record's section 5 says of these passages: "where he [the husband] is not [named beside them], they are U0306 only". Its section 2 nevertheless counts them among the 113 passages of U0305, and section 9 (a) queues a concept link to U0305 on each. The record is at odds with itself, and the count of the concept's passages depends on which statement holds. The specification (Concepts) links a passage to a concept "only where the passage itself shows the concept".
+- **Options.**
+  1. Count and link them to U0305. Support: the concept as the list names it includes "her harlotry"; U0305 contains U0306 [agreed]; the Torah's harlotry after other gods stands beside YHWH's jealousy and the covenant (Exod 34:14-16; Deut 31:16), the terms the prophets later make a marriage; the verb זָנָה with «מִתַּחַת» (Hos 4:12) already carries the wife's idiom.
+  2. Link them to U0306 only, and count in U0305 only the passages that name the husband, the wife, the betrothal, the divorce or the wife's adultery in relation to YHWH (the record's own "Marriage named"), with those that the text joins to them in the same passage. Support: the record's section 5; the record's own first-hearers note at Exod 34:15 ("YHWH is not named husband"); the specification's rule above; U0306 is a concept of its own in the list.
+  3. Keep the links but mark them in the count as belonging to U0306 and reaching U0305 through the containment, so that the count of U0305 can be read both ways.
+- **What would settle it.** The council's reading of the harlotry passages against the definition of U0305 and of U0306, and its rule for passages of a narrower concept held within a broader one.
+
+### rv1-d12-005. Passage 91 (Rev 21:2, 9-10): a disclosure stated as the text's, where the record keeps it open (D12)
+
+- **Study.** U0305 (record section 2 passage 91; section 8 D12; handed-on M2, option 3).
+- **Passages.** Rev 21:2, 9-10; Isa 61:10; Isa 54:5-6; 62:4-5; Gal 4:26-27.
+- **Matter.** Passage 91 records: "What later Scripture discloses: the city whom Isaiah called the wife of YHWH, married and delighted in (Isa 54:5; 62:4-5), and whom he likened to an adorned bride (61:10), is the new Jerusalem, and her husband is the Lamb." The record's own D12 keeps open whether Revelation gives to the Lamb the husband's place of Isa 54 and 62, or whether its marriage is its own figure related to the prophets by the bride simile only; and M2 states that "no New Testament passage cites Isa 54:5, 62:5 or Hos 2:18-22".
+- **Options.**
+  1. Keep the sentence as a disclosure. Support: Rev 21:9-10 names the bride "the holy city Jerusalem"; Rev 21:2 takes up Isa 61:10; Gal 4:26-27 cites Isa 54:1 of "the Jerusalem above".
+  2. Restate the sentence as reading D12 (a), and record as disclosure only what the wording takes up: the adorned bride of Isa 61:10 (Rev 21:2) and the barren one of Isa 54:1 (Gal 4:27). Support: the brief records as disclosure what later Scripture says of a passage; Revelation does not cite Isa 54:5 or 62:4-5, and in Isa 61:10 the one adorned is the speaker, not named the city.
+- **What would settle it.** The council's decision of M2 (the relation of the New Testament passages to U0305), read with Rev 21:2, 9-10 and Isa 61:10; 62:1-5.
