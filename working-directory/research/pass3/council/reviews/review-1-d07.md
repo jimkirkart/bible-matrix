@@ -75,3 +75,66 @@ None were handed on. As the study wrote the record, the placements are matters f
 Corrections 1; readings added 2; register entries 2.
 
 ---
+
+## U0609. Once for all, against repetition
+
+### What I read
+
+- **The study.** The entry (concept-list.md 4.6.8.1.3). The record, the notes and the five handed-on matters (U0609.H1-H5). The twelve queue lines of phase "concept study U0609" (hebrews 10, 1-peter 1, romans 1).
+- **In Greek (SBLGNT):**
+  - Heb 6:6; 7:27; 9:7, 12, 25-28; 10:1-3, 10-14, 17-18, 26;
+  - 1 Pet 3:14, 17-18, 22; Rom 6:9-10; 2 Cor 11:25.
+- **In Hebrew:** Lev 6:13-15; 9:7; 16:34; Zech 3:9.
+- **In Rahlfs:** Lev 6:13; 9:7; 16:34; Exod 29:38; 30:10; 1 Kgdms 26:8; Job 40:5; Ps 88:36.
+- **Writings of the period.** Sir 45:14 and 3 Macc 1:11, read from the branch apocrypha-pseudepigrapha with `git show FETCH_HEAD`; nothing was written to that branch.
+- **Apparatus.** The SBLGNT apparatus of Jude 5, for the NA27 reading the record gives.
+- **Links.** The Hebrews links the record says hold: Heb.9.11b>L4, Heb.9.23b>L2, Heb.10.11b>L5 and Heb.10.26b>L6, together with the links of Heb.10.1b.
+
+### How the study stands
+
+This is a careful study.
+- **Quotations.** Every Greek, Hebrew and Rahlfs quotation I checked stands as quoted. That includes Sir 45:14 «θυσίαι αὐτοῦ ὁλοκαρπωθήσονται καθʼ ἡμέραν ἐνδελεχῶς δίς» and 3 Macc 1:11 «καὶ τούτῳ κατʼ ἐνιαυτὸν ἅπαξ».
+- **Writings of the period.** It uses them for usage only.
+- **Outside sources.** It cites each one with its place. Where a source was not in the library it marks "citation needed": Philo, and the punctuation of the editions.
+- **A refusal.** It records a refusal and did not work around it.
+- **First hearers and later disclosure.** The question hardly arises, because every passage counted is in the New Testament. Its reading of the Old Testament institutions as the sources Hebrews sets against the once, not as passages of the concept, is sound.
+- **The Old Testament's own wording.** The record keeps the law's "for ever" (חֻקַּת עוֹלָם) beside Hebrews' "until a time of setting right" and harmonises neither (D4). That is as the brief requires.
+- **Queue lines.** The eleven concept-link lines each name an exact span and a basis.
+- **The new link.** The link Heb 10:10 → Heb 7:27 joins the same adverb of the same offering, points from the later verse to the earlier, and is sound. I checked that Heb.10.1b has no link to Heb 7:27.
+- **No direction set.** The study does not set a direction between 1 Peter and Hebrews, whose dates overlap in the reference. It hands the matter on instead, which is right.
+
+### Plainly wrong (corrected)
+
+None.
+
+### Left open by the text (reading added)
+
+1. **1 Pet 3:18 «Χριστὸς ἅπαξ περὶ ἁμαρτιῶν ἔπαθεν»** (record section 8, D6).
+   - The record says that Peter does not state in words that the suffering is not repeated, "the adverb itself says so".
+   - The study's own evidence shows ἅπαξ used of a once that recurs («ἅπαξ τοῦ ἐνιαυτοῦ», Heb 9:7, from Lev 16:34) and of a bare single event («ἅπαξ ἐλιθάσθην», 2 Cor 11:25). The idiom it cites adds the denial in words where it is meant («ἅπαξ καὶ οὐ δευτερώσω», 1 Kgdms 26:8).
+   - So whether 1 Pet 3:18 itself says "against repetition", or only "once", is left open. The passage stays in class A on either reading.
+   - The reading bears on H3 (whether 1 Peter is added to Books).
+
+### Other findings (dispute register)
+
+None.
+
+### Other remarks, not findings
+
+- **Lev 9:7 in Rahlfs (record section 7, T2).** The record quotes «ἐξίλασαι περὶ σεαυτοῦ ... καὶ ποίησον τὰ δῶρα τοῦ λαοῦ». The words left out are «καὶ τοῦ οἴκου σου»: the Greek makes the priest atone "for yourself and your house", where the Hebrew has «בַּעַדְךָ וּבְעַד הָעָם», "for yourself and for the people". The excerpt is accurate and the point made from it stands on the Hebrew. The analyst of H1 may wish to see the difference.
+- **Section 2, the class count.** The count says "R 2 on their own (nos. 3, 6)", but no. 6 is class R with C. The total of 11 is right.
+
+### Handed-on matters
+
+All five are sound.
+- **H1 ("daily" at Heb 7:27).** It carries on Heb.P3.H.007 with the evidence this study gathered. Against reading (b) it states that none of the witnesses says the daily offering was "for his own sins".
+- **H2 (εἰς τὸ διηνεκές at 10:12).** It is a true matter of syntax.
+- **H3 (Books and Original terms).** It is a list matter, properly handed on.
+- **H4 (1 Pet 3:18 and Heb 9:26-28).** It rests on an overlap the reference leaves open. One piece of its support needs care. It says "ἅπαξ with πάσχω of Christ stands only in these two places", but in Heb 9:26 πάσχω is joined to πολλάκις, in the impossible alternative, and ἅπαξ is joined to πεφανέρωται. The council should read that support with this in mind.
+- **H5 (Zech 3:9 "in one day").** It is a relation the analyst perceives but the wording does not show. Handing it on rather than linking it is right.
+
+### Count for U0609
+
+Corrections 0; readings added 1; register entries 0.
+
+---

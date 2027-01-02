@@ -174,6 +174,12 @@ I do not settle it. The concept stands in any reading: the once is set against a
 
 **D5. 1 Pet 3:18: ἔπαθεν or ἀπέθανεν.** Recorded at no. 1; no effect on the concept.
 
+**D6. Added in review 1 by d07, 2027-01-02. 1 Pet 3:18: does ἅπαξ by itself say "not repeated"?**
+- **The study's reading (no. 1).** Peter does not say in words that the suffering is not repeated, but "the adverb itself says so". The study cites LSJ's range for ἅπαξ: "once, once only, once for all".
+- **The other reading.** ἅπαξ by itself says "one time". It does not by itself deny a repetition. The study's own evidence shows the adverb used of a "once" that recurs: «ἅπαξ τοῦ ἐνιαυτοῦ» (Heb 9:7, from Lev 16:34 and Exod 30:10 LXX). It is used of a single event with no claim about the future in «ἅπαξ ἐλιθάσθην» (2 Cor 11:25). And the Greek idiom the study cites adds the denial in words where it is meant: «ἅπαξ καὶ οὐ δευτερώσω» (1 Kgdms 26:8); «ἐπὶ δὲ τῷ δευτέρῳ οὐ προσθήσω» (Job 40:5). On this reading, in 1 Pet 3:18 the "once" sets Christ's one suffering for sins, finished and followed by his being made alive and going into heaven (3:18, 22), beside the readers' suffering, which continues (3:14, 17). That the suffering is "once for all", never to be repeated, is then drawn from the context and from Hebrews, not from the adverb.
+- **Support for the study's reading.** LSJ gives "once for all" among the senses. In 1 Pet 3:18 the "once" is of a suffering «περὶ ἁμαρτιῶν», the matter of which Hebrews says it cannot be repeated (Heb 9:26). And «δίκαιος ὑπὲρ ἀδίκων, ἵνα ὑμᾶς προσαγάγῃ τῷ θεῷ» states a suffering complete in its purpose.
+- **Effect.** On either reading 1 Pet 3:18 states the once of Christ's suffering for sins (class A). What changes is whether 1 Peter itself states "against repetition", which bears on H3 (whether 1 Peter is added to the entry's Books). The sense of ἅπαξ here is for the word study of ἅπαξ.
+
 ---
 
 ## 9. Textual notes gathered
