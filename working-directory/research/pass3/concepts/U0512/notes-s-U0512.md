@@ -4,7 +4,7 @@ Analyst: s-U0512. Clone: /home/user/analysts/study-04, branch pass3. Date: 2027-
 
 ## Why this concept was taken up after U0533
 
-The same analyst finished the study of U0533 (the Father of lights and his good gifts) just before, as s-U0533. U0533 was selected on Jas 1:17 beside Mal 3:6 (first-group-d08.md). Mal 3:6 «כִּי אֲנִי יְהוָה לֹא שָׁנִיתִי» is the name of this concept. That study read Jas 1:17 «παρ’ ᾧ οὐκ ἔνι παραλλαγὴ ἢ τροπῆς ἀποσκίασμα», Ps 102:26-28, Rom 11:29 and the Greek of Mal 3:6 («οὐκ ἠλλοίωμαι»). It handed the overlap with U0512 to the council as H-U0533-03, and it named U0512 as the closely related waiting concept. The coordinator then assigned U0512 to this clone (study-04), at the analyst's request. U0512 is therefore a study of its own, taken up because the reading of U0533 ended at its centre.
+The same analyst finished the study of U0533 (the Father of lights and his good gifts) just before, as s-U0533. U0533 was selected on Jas 1:17 beside Mal 3:6 (first-group-d08.md). Mal 3:6 «כִּי אֲנִי יְהוָה לֹא שָׁנִיתִי» is the name of this concept. That study read Jas 1:17 «παρ’ ᾧ οὐκ ἔνι παραλλαγὴ ἢ τροπῆς ἀποσκίασμα», Ps 102:26-28, Rom 11:29 and the Greek of Mal 3:6 («οὐκ ἠλλοίωμαι»). It handed the overlap with U0512 to the council as H-U0533-03, and it named U0512 as the closely related waiting concept. The coordinator then assigned U0512 to this clone (study-04), at the analyst's request. U0512 is therefore a study of its own, taken up because the reading of U0533 ended at its centre.
 
 ## Prayer at the start
 
@@ -35,10 +35,10 @@ I prayed, in the name of Jesus and with thanksgiving, that the Father's name be 
    - Also, Jas.5.7b>L0 had already been completed with the Rahlfs wording (Jas.P3.link.k4), so the U0533 line on its note is redundant.
    - Both are corrected by appended queue lines and by an addendum to the U0533 record and notes. No line or reviewer's change was rewritten.
 4. Facts. Malachi (tradition, 6 signatures) was verified and signed at 05:42 UTC (commit 52a52b04). The verification read:
-   - Mal 1:1 «בְּיַד מַלְאָכִי»;
+   - Mal 1:1 «בְּיַד מַלְאָכִי»;
    - Mal 1:8 «לְפֶחָתֶךָ»;
    - Mal 3:22-24;
-   - the Targum Jonathan on Mal 1:1 in the library: «בְּיַד מַלְאֲכֵי דְיִתְקְרֵי שְׁמֵיהּ עֶזְרָא סַפְרָא».
+   - the Targum Jonathan on Mal 1:1 in the library: «בְּיַד מַלְאֲכֵי דְיִתְקְרֵי שְׁמֵיהּ עֶזְרָא סַפְרָא».
    These agree with the stated basis. The years are the record's reckoning, as it says.
    James (6) was not signed: this analyst already signed it as s-U0533 today, and a second signature by the same analyst under another study name would not be a further verification.
 5. Record, handed-on matters (ho512.py, run once) and queue lines (q512.py, run once after every passage id was checked against the matrix headings).
