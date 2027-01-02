@@ -93,7 +93,7 @@ Each entry gives the passage, the test it meets, the words as the edition prints
 9. **Gen 26:2-5** (named). 26:3-4 «וַאֲבָרְכֶךָּ ... וְהִרְבֵּיתִי אֶת־זַרְעֲךָ כְּכוֹכְבֵי הַשָּׁמַיִם» (WLC). To Isaac: I will bless you, and I will multiply your seed as the stars. [held by the merged record: Gen.26.2b] Hand-on: U0003.H3.
 10. **Gen 26:22** (named). 26:22 «כִּי־עַתָּה הִרְחִיב יְהוָה לָנוּ וּפָרִינוּ בָאָרֶץ» (WLC). Isaac names Rehoboth: YHWH has made room for us, and we shall be fruitful in the land. [held by the merged record: Gen.26.18a]
 11. **Gen 26:24** (named). 26:24 «וּבֵרַכְתִּיךָ וְהִרְבֵּיתִי אֶת־זַרְעֲךָ» (WLC). At Beersheba YHWH appears to Isaac: I will bless you and multiply your seed for Abraham my servant's sake. [concept link queued: Gen.26.23a] Hand-on: U0003.H3.
-12. **Gen 28:3** (named). 28:3 «וְאֵל שַׁדַּי יְבָרֵךְ אֹתְךָ וְיַפְרְךָ וְיַרְבֶּךָ וְהָיִיתָ לִקְהַל עַמִּים» (WLC). Isaac asks of El Shaddai that he bless Jacob, make him fruitful and multiply him; not a blessing of men in their own right. [held by the merged record: Gen.27.46a]
+12. **Gen 28:3** (named). *(Review 2 by d03, 2027-01-02: whether the queued link 28:3 → 1:28 stands, when the sequence is found also in 1:22; 9:1; 17:20 and 28:3-4 names the blessing of Abraham, is entered in the dispute register, rv2-d03-007.)* 28:3 «וְאֵל שַׁדַּי יְבָרֵךְ אֹתְךָ וְיַפְרְךָ וְיַרְבֶּךָ וְהָיִיתָ לִקְהַל עַמִּים» (WLC). Isaac asks of El Shaddai that he bless Jacob, make him fruitful and multiply him; not a blessing of men in their own right. [held by the merged record: Gen.27.46a]
 13. **Gen 35:11** (named). 35:11 «אֲנִי אֵל שַׁדַּי פְּרֵה וּרְבֵה גּוֹי וּקְהַל גּוֹיִם יִהְיֶה מִמֶּךָּ» (WLC). At Bethel God says to Jacob: I am El Shaddai; be fruitful and multiply; a nation and an assembly of nations from you. [held by the merged record: Gen.35.11a]
 14. **Gen 41:52** (named). 41:52 «כִּי־הִפְרַנִי אֱלֹהִים בְּאֶרֶץ עָנְיִי» (WLC). Joseph names Ephraim: God has made me fruitful in the land of my affliction. [held by the merged record: Gen.41.50a]
 15. **Gen 47:27** (shown). 47:27 «וַיִּפְרוּ וַיִּרְבּוּ מְאֹד» (WLC). Israel in Goshen: they were fruitful and multiplied greatly; the narrator's statement of fulfilment. [held by the merged record: Gen.47.27a]
@@ -104,7 +104,7 @@ Each entry gives the passage, the test it meets, the words as the edition prints
 ### Exodus (1446-1406 BC, Moses)
 
 19. **Exod 1:7** (shown). 1:7 «וּבְנֵי יִשְׂרָאֵל פָּרוּ וַיִּשְׁרְצוּ וַיִּרְבּוּ וַיַּעַצְמוּ בִּמְאֹד מְאֹד וַתִּמָּלֵא הָאָרֶץ אֹתָם» (WLC). The sons of Israel were fruitful, swarmed, multiplied, grew strong, and the land was filled with them: the verbs of Gen 1:20-22, 28 and 47:27 as fulfilment. The merged record of U0001 (Exod.P3.CON26) holds the passage; U0001.H1 hands it on. [concept link queued: Exod.1.6a] Hand-on: U0003.H2.
-20. **Exod 23:29-30** (named). 23:30 «מְעַט מְעַט אֲגָרְשֶׁנּוּ מִפָּנֶיךָ עַד אֲשֶׁר תִּפְרֶה וְנָחַלְתָּ אֶת־הָאָרֶץ» (WLC). YHWH will drive out the nations little by little, until Israel is fruitful and inherits the land. [concept link queued: Exod.23.27a] Hand-on: U0003.H2.
+20. **Exod 23:29-30** (named). *(Review 2 by d03, 2027-01-02: a second reading of «עַד אֲשֶׁר תִּפְרֶה» is added in section 8; whether the passage is counted while 23:25-26 is not is entered in the dispute register, rv2-d03-008.)* 23:30 «מְעַט מְעַט אֲגָרְשֶׁנּוּ מִפָּנֶיךָ עַד אֲשֶׁר תִּפְרֶה וְנָחַלְתָּ אֶת־הָאָרֶץ» (WLC). YHWH will drive out the nations little by little, until Israel is fruitful and inherits the land. [concept link queued: Exod.23.27a] Hand-on: U0003.H2.
 
 ### Psalms (from 1446 BC, open; a collection)
 
@@ -152,14 +152,14 @@ Each entry gives the passage, the test it meets, the words as the edition prints
 - **פָּרָה**, qal, "be fruitful":
   - the imperative «פְּרוּ» (Gen 1:22, 28; 9:1, 7) and «פְּרֵה» (35:11);
   - the perfect consecutive «וּפָרוּ» (Gen 8:17; Jer 23:3; Ezek 36:11) and «וּפְרִיתֶם» (Jer 3:16);
-  - the imperfect «וַיִּפְרוּ» (Gen 47:27), «פָּרוּ» (Exod 1:7) and «תִּפְרֶה» (Exod 23:30);
+  - the imperfect «וַיִּפְרוּ» (Gen 47:27) and «תִּפְרֶה» (Exod 23:30), and the perfect «פָּרוּ» (Exod 1:7). [Corrected in review 2 by d03, 2027-01-02: the record listed «פָּרוּ» (Exod 1:7) among the imperfect forms; it is the qal perfect, third person plural, standing before the consecutive imperfects «וַיִּשְׁרְצוּ וַיִּרְבּוּ וַיַּעַצְמוּ».]
   - «וּפָרִינוּ» (Gen 26:22).
 - **פָּרָה**, hiphil, "make fruitful", with God as subject: «וְהִפְרֵתִי» (Gen 17:6); «וְהִפְרֵיתִי» (17:20; Lev 26:9); «וְיַפְרְךָ» (28:3); «הִפְרַנִי» (41:52); «מַפְרְךָ» (48:4); «וַיֶּפֶר» (Ps 105:24). The adjective is «פֹּרִיָּה» (Ps 128:3).
 - **רָבָה**, qal "multiply" (paired as above), and hiphil "make many" with God as subject (Gen 17:2, 20; 22:17; 26:4, 24; 28:3; 48:4; Lev 26:9; Deut 1:10; 7:13; Isa 51:2; Ezek 36:11).
 - **The pair in sequence with בֵּרַךְ**, "bless": Gen 1:22, 28; 9:1; 17:20; 28:3; 48:3-4.
 - **The fruit of the womb blessed or made to abound:** «פְּרִי־בִטְנְךָ» (Deut 7:13; 28:4, 11; 30:9); «פְּרִי הַבָּטֶן» (Ps 127:3); «בִּרְכֹת שָׁדַיִם וָרָחַם» (Gen 49:25).
 - **Other words:**
-  - «וְיִדְגּוּ לָרֹב», "let them grow into a multitude" (Gen 48:16; its sense is to be weighed in the word study: citation needed, BDB entry דָּגָה);
+  - «וְיִדְגּוּ לָרֹב», "let them grow into a multitude" (Gen 48:16; its sense is to be weighed in the word study; BDB gives "[דָּגָה] vb. multiply, increase (intr.)", with Gn 48:16 as its one place: F. Brown, S. R. Driver and C. A. Briggs, *A Hebrew and English Lexicon of the Old Testament*, p. 185, entry d.ak.aa in the OpenScriptures XML of the library, `sources/raw.githubusercontent.com/openscriptures/HebrewLexicon/master/BrownDriverBriggs.xml`; it agrees with the rendering above) [Corrected in review 2 by d03, 2027-01-02: the record marked this "citation needed, BDB entry דָּגָה", but BDB is in the library; the citation is brought up to date under d10 rule 7.];
   - the name «אֶפְרָיִם» explained by «הִפְרַנִי» (Gen 41:52).
 - **Greek:**
   - Rahlfs renders the pair as «αὐξάνεσθε καὶ πληθύνεσθε» (Gen 1:22, 28; 8:17; 9:1), «αὐξάνου καὶ πληθύνου» (35:11) and «ηὐξήθησαν καὶ ἐπληθύνθησαν» (Gen 47:27; Exod 1:7). The hiphil פרה alone becomes αὐξάνω (Gen 17:6; 41:52).
@@ -171,7 +171,7 @@ The text presents the blessing as spoken at one time and fulfilled at another.
 
 | Spoken or made | To whom | What the text says was fulfilled, and when | Left open |
 |---|---|---|---|
-| Creation, the fifth and sixth days (Gen 1:22, 28) | the creatures; man, male and female | The earth is filled before the flood (6:1 «כִּי־הֵחֵל הָאָדָם לָרֹב»; observation: the verb רבב without blessing) | — |
+| Creation, the fifth and sixth days (Gen 1:22, 28) | the creatures; man, male and female | Man begins to multiply on the face of the ground before the flood (6:1 «כִּי־הֵחֵל הָאָדָם לָרֹב עַל־פְּנֵי הָאֲדָמָה»; observation: the verb רבב without blessing); the earth the text says is filled is filled with violence (6:11 «וַתִּמָּלֵא הָאָרֶץ חָמָס») [Corrected in review 2 by d03, 2027-01-02: the record said "the earth is filled" at 6:1; 6:1 says only that man began to multiply, and the one filling of the earth before the flood that the text states is with violence, 6:11.] | — |
 | After the flood (8:17; 9:1, 7) | the creatures; Noah and his sons | From them the whole earth was peopled (9:19 «וּמֵאֵלֶּה נָפְצָה כָל־הָאָרֶץ»; observation) and the nations spread (10:32) | — |
 | Abraham, with the covenant (17:2, 6) | Abram | Kings and nations from him (17:6). The text names the nations of Ishmael and Esau (25:12-18; 36) and Israel in Egypt (47:27) | the "nations" and "kings" in full |
 | Ishmael (17:20) | Ishmael | "Twelve princes" (25:16 «שְׁנֵים־עָשָׂר נְשִׂיאִם לְאֻמֹּתָם»), the same words as 17:20 | — |
@@ -242,6 +242,7 @@ I record these disclosures apart from what the first hearers of Genesis could un
 - **Isa 51:2.** MT «וַאֲבָרְכֵהוּ וְאַרְבֵּהוּ»; Rahlfs «καὶ εὐλόγησα αὐτὸν καὶ ἠγάπησα αὐτὸν καὶ ἐπλήθυνα αὐτόν». The Greek adds "and I loved him" (Swete the same).
 - **Heb 6:14.** SBLGNT «πληθύνων πληθυνῶ σε». Rahlfs Gen 22:17 «πληθύνων πληθυνῶ τὸ σπέρμα σου», MT «אֶת־זַרְעֲךָ». Hebrews has "you" where Genesis has "your seed". I record this and do not harmonize it. The opening is «Εἰ μὴν» (WH Treg NA28) against «Ἦ μὴν» (RP, and Rahlfs Gen 22:17 «ἦ μὴν»).
 - **Gen 26:22.** MT «וּפָרִינוּ בָאָרֶץ»; Rahlfs «καὶ ηὔξησεν ἡμᾶς ἐπὶ τῆς γῆς». The Greek makes the Lord the subject ("he increased us").
+- **Exod 23:30, the clause «עַד אֲשֶׁר תִּפְרֶה».** Added in review 2 by d03, 2027-01-02. The text leaves open how the clause bears on the concept. (a) As the record reads it: YHWH's driving out is measured to the fruitfulness he gives, and the verse names the blessing (support: the context's promise «וּבֵרַךְ אֶת־לַחְמְךָ וְאֶת־מֵימֶיךָ» and «לֹא תִהְיֶה מְשַׁכֵּלָה וַעֲקָרָה בְּאַרְצֶךָ ... אֲמַלֵּא», 23:25-26; Deut 7:13-14, where the same promise is joined to «וּבֵרַךְ פְּרִי־בִטְנְךָ»). (b) The clause only marks the time ("until you have increased"), as the reason of 23:29 «פֶּן־תִּהְיֶה הָאָרֶץ שְׁמָמָה וְרַבָּה עָלֶיךָ חַיַּת הַשָּׂדֶה» shows: the land must not lie empty before Israel is many enough to hold it; the verse itself names neither blessing nor God as the giver of the increase (support: the words of 23:29-30; «תִּפְרֶה» is qal, with Israel as subject, not the hiphil with God as subject of Gen 17:6, 20; 28:3). See the register, rv2-d03-008.
 
 No Qumran text was read: the library and `working-directory/sources/` hold no Dead Sea Scrolls edition. I make no claim about the Qumran witnesses of these passages: citation needed, from the DJD editions of the Genesis, Leviticus and Jeremiah scrolls.
 
@@ -253,7 +254,7 @@ No Qumran text was read: the library and `working-directory/sources/` hold no De
 
 ## 10. Writings of the same cultures and periods (usage only; never Scripture)
 
-- I did not read the Apocrypha and Pseudepigrapha for this unit (the branch was not fetched). No word in the counted passages is rare or obscure in a way that depends on their usage. The exception is «וְיִדְגּוּ» (Gen 48:16), whose usage outside Scripture I did not read: citation needed (a lexicon entry, BDB דָּגָה, for the Hebrew, and the Greek renderings).
+- I did not read the Apocrypha and Pseudepigrapha for this unit (the branch was not fetched). No word in the counted passages is rare or obscure in a way that depends on their usage. The exception is «וְיִדְגּוּ» (Gen 48:16), whose usage outside Scripture I did not read: citation needed (the Greek renderings). [Corrected in review 2 by d03, 2027-01-02: the lexicon entry for the Hebrew is now cited in section 3 (BDB p. 185, "multiply, increase (intr.)", Gn 48:16 only); the usage outside Scripture remains unread.]
 - I read no Josephus or Philo for this unit. The library holds no Philo treatise on Gen 1:28 that I found in `INDEX.md`, and I make no claim from either writer.
 - No tier-6 work was used.
 

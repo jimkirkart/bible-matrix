@@ -67,3 +67,30 @@ H-U0533-01 to -06 are sound and none is repeated here. H-01 states the question 
 U0252.H1-H5 are sound and none is repeated here. H1 (U0559) gives the δεῖ passages with and without Scripture accurately. H2 (U0093) quotes Dan 4:32 and 2 Chr 21:16 as they stand and states both placements. H3 (the will of God) states fairly why Luke 22:42 and 1 Pet 3:17; 4:19 are not counted. H4 lists the four passages the study counted against its own tests, which is what the first review asked; rv2-d03-005 asks whether Prov 27:1 belongs with them. H5 (the Books field) rests on passages that meet the tests in their own wording. The matters the record leaves with the council without handing on again (D1, D2 with H-U0533-05, D3 with U0185 and U0117.H1, and Jer.P3.H-01) are indeed with the council.
 
 **Count for U0252:** corrections 2; readings added 3; register entries 2.
+
+## U0003. The blessing of fruitfulness: "be fruitful and multiply"
+
+**What I read.** The concept-list entry with its open disagreement (g01-003); the study's record (37 passages in 12 books), notes and six handed-on matters (U0003.H1-H6); its 23 queue lines in 10 books (22 concept links and one link addition, Gen.27.46a → Gen.1.28a). In the original with their context: Gen 1:20-31; 6:1, 11; 8:15-17; 9:1-7, 19; 16:10; 17:1-8, 16, 19-20; 22:15-18; 24:60; 26:2-5, 18-24; 27:46-28:4, 14; 30:2; 35:9-12; 41:50-52; 47:27; 48:3-4, 13-16; 49:22-26; Exod 1:6-12, 20; 23:20-33; 32:13; Lev 26:9; Deut 1:10-11; 6:3; 7:1, 12-14, 22; 8:1; 28:3-11, 63; 30:5, 9, 15-16; Ps 105:23-24; 107:38; 113:9; 127:3; 128:3-4; Isa 48:19; 51:1-2; 54:1; 60:22; Jer 3:16; 23:3; 29:6; 30:19; Ezek 36:8-11; 37:26; Heb 6:13-15; Acts 6:7; 7:17; 12:24. The Greek of Gen 1:28; 22:17; 26:22; 35:11; 41:52; Exod 1:7; Isa 51:2; Ezek 36:11 in CCAT; BDB's entry דָּגָה in the library; the Genesis, Exodus and Acts link records for the links the record names.
+
+**Checks.** Every Hebrew and Greek span of the record stands in plain.md or CCAT as quoted; the one piece found nowhere is Swete's OCR «ἐπήλυθεν», which the record cites as a fault. The 22 link identifiers the record cites exist, and the removals and additions it reports (Gen.17.3a>L1 removed; Acts.7.17a>P3-L0 added; Ezek.36.8a>L0 held) are as stated. First hearers are kept apart from the disclosures of Ps 105, Isa 51, Heb 6 and Acts 7 (section 7). The facts of Job and Colossians, signed earlier by the same analyst as s-U0001, were not signed again, as the first review asked.
+
+### Plainly wrong (corrected)
+
+1. **Section 3, the forms of פָּרָה.** «פָּרוּ» (Exod 1:7) was listed among "the imperfect" forms; it is the qal perfect, before the consecutive imperfects «וַיִּשְׁרְצוּ וַיִּרְבּוּ וַיַּעַצְמוּ». Corrected. No queue line carries it.
+2. **Section 4, timeline.** "The earth is filled before the flood (6:1 ...)": 6:1 says that man began to multiply on the face of the ground; the filling the text states before the flood is with violence (6:11 «וַתִּמָּלֵא הָאָרֶץ חָמָס»). Corrected to what the verses say. No queue line carries it.
+3. **Sections 3 and 10, "citation needed, BDB entry דָּגָה".** BDB is in the library (OpenScriptures XML, p. 185: "multiply, increase (intr.)", Gn 48:16 its one place). The citation is brought up to date under d10 rule 7; it agrees with the record's rendering. The usage outside Scripture and the Greek renderings stay marked "citation needed".
+
+### Left open by the text (readings added)
+
+1. **Exod 23:30 «עַד אֲשֶׁר תִּפְרֶה» (passage 20), section 8.** (a) The record's reading, that the verse names the blessing; (b) the clause marks only the time, as 23:29 gives the reason, with Israel as subject of the qal and no blessing or giver named. Added with the support of each.
+
+### Other findings (dispute register)
+
+1. **rv2-d03-007.** The queued link Gen 28:3 → 1:28 rests on the sequence bless-fruitful-multiply, which also stands in 1:22; 9:1; 17:20, while 28:3-4 names its nearer source in words (El Shaddai and the hiphil forms of 17:1-6; "the blessing of Abraham", 28:4). A line is queued on Gen.27.46a asking that the link wait.
+2. **rv2-d03-008.** Exod 23:30 is counted as "named", while Exod 23:25-26 (YHWH's blessing; none miscarrying or barren), the same promise as Deut 7:14, which is counted in passage 27, is neither counted nor recorded as an observation (d04 R4). A line is queued on Exod.23.27a asking that the concept link wait.
+
+### The study's handed-on matters
+
+U0003.H1-H6 are sound and none is repeated here. H1 carries the entry's open disagreement (g01-003) without closing it. H2 asks the extent beyond Genesis, and the study rightly makes each link beyond Genesis stand or fall with it; rv2-d03-008 adds a question within H2, not a repeat of it. H3 (multiplying without blessing, U0015 and U0014), H4 (the fruit of the womb, U0016), H5 (the prophets' promise) and H6 (the NT growth of the word) each give the passages and both placements. One small point: the record does not read the Apocrypha for «וְיִדְגּוּ», and says so.
+
+**Count for U0003:** corrections 3; readings added 1; register entries 2.
