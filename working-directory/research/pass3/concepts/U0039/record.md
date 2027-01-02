@@ -64,7 +64,7 @@ Where two books overlap in the reference, I judge the order from the texts and g
 - The name put in the house (U0040), where the text speaks of the name and not of YHWH's dwelling. The boundary is at Deut 12:5 (D4).
 
 **How the entry stands against the text.** The entry's core holds: the dwelling has its own verb (שָׁכַן), its own place (the sanctuary, the camp, the land, Zion), its own conditions of purity, and its own promise "for ever". Three findings go beyond the entry.
-- The text itself names the purpose of the exodus as the dwelling (Exod 29:46), and it joins the dwelling to the covenant formula in seven places: Exod 29:45; Lev 26:11-12; Ezek 37:27; Zech 2:15; 2 Cor 6:16; Rev 21:3; and Jub 1.16 (usage only). See the relation to U0413 in section 5.
+- The text itself names the purpose of the exodus as the dwelling (Exod 29:46), and it joins the dwelling to the covenant formula in six places of Scripture: Exod 29:45; Lev 26:11-12; Ezek 37:27; Zech 2:15; 2 Cor 6:16; Rev 21:3. Jub 1.16 joins them too, as usage only. (Corrected in review 1 by d11, 2027-01-02: the record counted Jubilees among seven places of "the text"; Jubilees is not Scripture, and section 5 rightly gives six.) See the relation to U0413 in section 5.
 - The text joins "in the midst" and "with" as one reality in several places: Num 14:42-43; Ps 46:6, 8; 2 Sam 7:6-7; Hag 2:4-5; Rev 21:3. This bears on the open placement beneath U0036 (H1).
 - The entry lists Num 16:3 under Includes and also under Excludes (H4).
 
@@ -310,7 +310,7 @@ What this bears on:
 
 **42. Deut 7:21 (Deut.7.17a). Named.** «לֹא תַעֲרֹץ מִפְּנֵיהֶם כִּי־יְהוָה אֱלֹהֶיךָ בְּקִרְבֶּךָ אֵל גָּדוֹל וְנוֹרָא».
 - The presence in the midst is the ground of not fearing the nations.
-- Later: Zeph 3:16-17 takes it up: «אַל־תִּירָאִי ... יְהוָה אֱלֹהַיִךְ בְּקִרְבֵּךְ גִּבּוֹר» (link Zeph.3.14a>L3, completed, holds). The ground given to the people before the conquest is given to Zion after the judgement.
+- Later: Zeph 3:16-17 takes it up: «אַל־תִּירָאִי ... יְהוָה אֱלֹהַיִךְ בְּקִרְבֵּך גִּבּוֹר» (link Zeph.3.14a>L3, completed, holds). (Corrected in review 1 by d11, 2027-01-02: WLC Zeph 3:17 reads «בְּקִרְבֵּך» without the final shewa; the quotation had «בְּקִרְבֵּךְ», the form of 3:15.) The ground given to the people before the conquest is given to Zion after the judgement.
 
 **43. Deut 23:15 (Deut.23.10b). Named.** «כִּי יְהוָה אֱלֹהֶיךָ מִתְהַלֵּךְ בְּקֶרֶב מַחֲנֶךָ לְהַצִּילְךָ ... וְהָיָה מַחֲנֶיךָ קָדוֹשׁ וְלֹא־יִרְאֶה בְךָ עֶרְוַת דָּבָר וְשָׁב מֵאַחֲרֶיךָ».
 - YHWH walks in the midst of the war camp, so the camp must be holy, or he will turn away.
@@ -414,7 +414,7 @@ What this bears on:
 **63. Zeph 3:15 (Zeph.3.14a). Named.** «מֶלֶךְ יִשְׂרָאֵל יְהוָה בְּקִרְבֵּךְ לֹא־תִירְאִי רָע עוֹד».
 - After the judgement: "The King of Israel, YHWH, is in your midst." It takes up Isa 12:6 (link, holds). U0342 is shared.
 
-**64. Zeph 3:17 (Zeph.3.14a). Named.** «יְהוָה אֱלֹהַיִךְ בְּקִרְבֵּךְ גִּבּוֹר יוֹשִׁיעַ יָשִׂישׂ עָלַיִךְ בְּשִׂמְחָה».
+**64. Zeph 3:17 (Zeph.3.14a). Named.** «יְהוָה אֱלֹהַיִךְ בְּקִרְבֵּך גִּבּוֹר יוֹשִׁיעַ יָשִׂישׂ עָלַיִךְ בְּשִׂמְחָה». (Corrected in review 1 by d11, 2027-01-02: WLC reads «בְּקִרְבֵּך» without the final shewa; the quotation had «בְּקִרְבֵּךְ».)
 - The mighty one who saves is in her midst, rejoicing over her. It takes up Deut 7:21 and Isa 62:5 (links Zeph.3.14a>L3 and >L1, completed, hold).
 
 ### Jeremiah (605 BC to open)

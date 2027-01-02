@@ -1,0 +1,15 @@
+# Register of review 1 of the concept studies: member d11
+
+Member d11, 2027-01-02. Findings of review 1 that are neither plainly wrong nor a reading left open by the text. Each entry gives the study, the passages, the matter, each option with its support, and what would settle it. The review is `council/reviews/review-1-d11.md`.
+
+---
+
+## rv1-d11-001. U0039: passages counted and linked under the entry's exclusion of the presence "in the heavens or the temple named apart from the people"
+
+- **Study:** U0039, YHWH dwelling in the midst of his people: "that I may dwell among them".
+- **Passages:** Isa 33:5 (passage 56, Isa.33.2a, isaiah queue line 70); Heb 8:2-5 with 9:11, 24 (passage 88, Heb.8.1b and Heb.9.11b, hebrews queue lines 25-26); Matt 23:21 (passage 93, Matt.23.16b, matthew queue line 20); Rev 13:6 (passage 100, Rev.13.5a, revelation queue line 48).
+- **Matter:** The entry in the concept list excludes "YHWH's presence in the heavens or the temple named apart from the people". The record's own list of exclusions (section 2) omits this one, and its list of inclusions names "God's dwelling in the temple while it stood (Matt 23:21)" and "the heavenly tent (Heb 8:2, 5)". The study counts the five passages and queues concept links for them without saying why the exclusion does not apply. Matt 23:21 «ἐν τῷ κατοικοῦντι αὐτόν» names the one who dwells in the temple, and no people is named. Rev 13:6 «τὴν σκηνὴν αὐτοῦ, τοὺς ἐν τῷ οὐρανῷ σκηνοῦντας» names the tent in heaven and those who tent in heaven. Heb 8:2 «τῆς σκηνῆς τῆς ἀληθινῆς, ἣν ἔπηξεν ὁ κύριος» is the heavenly tent. Isa 33:5 «כִּי שֹׁכֵן מָרוֹם» places the dwelling on high, though «מִלֵּא צִיּוֹן» follows.
+- **Option (a): keep them, as later disclosure of the dwelling, and say so in the record.** Support: Heb 8:5 quotes the pattern of Exod 25:40, which the concept includes, so the heavenly tent is disclosed as what the earthly dwelling copied. The entry includes the confession that heaven is his dwelling place and the house is where he hears (1 Kgs 8:27-30). Rev 13:6 may read the tent as his people (Rev 7:15; 21:3 use σκηνόω of God with his people). Isa 33:5 joins the height to Zion in the same verse.
+- **Option (b): exclude them, and withdraw the concept links or move them to the concepts that hold them.** Support: the entry's words. Matt 23:21 is held by U0569 (the temple), which has its own queued link at matthew queue line 84. The heavenly tent of Hebrews and the heavenly tent of Revelation name no dwelling among a people in those verses.
+- **Option (c): a division by passage.** Keep Isa 33:5 and Heb 8:5 (where Zion and the pattern of the earthly dwelling are named), and exclude Matt 23:21, Heb 9:11, 24 and Rev 13:6.
+- **What would settle it:** a reading by the council of each of the five verses against the entry's exclusion. If (b) or (c) is chosen, queue lines withdrawing the links are needed; if (a), the record's exclusions and the entry should be brought into agreement. For the list: the entry's exclusion may need to be restated if (a) is chosen.

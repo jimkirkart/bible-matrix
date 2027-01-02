@@ -31,3 +31,30 @@ None.
 ### What I changed
 
 record.md: section 6 (D26), section 10 (H13), section 14 (V8 added), section 16. No queue lines.
+
+---
+
+## 2. U0039. YHWH dwelling in the midst of his people: "that I may dwell among them"
+
+**What I read.** The entry (concept list 9.3, with its placement at 20); record.md whole (103 counted passages, sections 1-10 and the handed-on list H1-H5); the study's notes; handed-on.jsonl; the 79 queue lines with phase "concept study U0039". I checked the Hebrew and Greek quotations against WLC and SBLGNT, and the Greek Old Testament claims against CCAT.
+
+**General judgement.** A full study, with its basis well marked. Its LXX claims hold: κατασκηνόω in the verses listed, κατοικέω in Isa 57:15 and Ps 131, ἐμπεριπατέω in Lev 26:12 and Deut 23:15, ἐν μέσῳ in the verses listed, «θήσω τὴν διαθήκην μου» at Lev 26:11, and ἐπικληθήσομαι at Exod 29:45-46. The queued links point from the later text to the earlier and join words found at both ends. The handed-on matters H1-H5 are sound: H1 and D13 rightly hand on the "with" passages (Num 23:21; Zech 8:23; 10:5) and their placement against U0036; H4 (Num 16:3 in both Includes and Excludes of the entry) is a real fault in the entry. I leave the "possible" link Ezek 48:35 to 35:10 as the study gives it.
+
+### Plainly wrong (corrected)
+
+1. **Section 1: "seven places", with Jubilees counted among them.** The record says "the text itself ... joins the dwelling to the covenant formula in seven places", and the seventh is Jub 1.16, marked "usage only". Jubilees is not Scripture, and section 5 gives six places. *Changed:* six places of Scripture, with Jub 1.16 named apart as usage.
+2. **Passage 64 and the later take-up in the notes on Deut 7:21: Zeph 3:17 quoted with the form of 3:15.** WLC Zeph 3:17 reads «בְּקִרְבֵּך» without the final shewa; the record had «בְּקִרְבֵּךְ» twice. *Changed:* both quotations, as one correction.
+
+No queue line is made wrong by these corrections.
+
+### Left open by the text (readings added)
+
+None.
+
+### Other findings (register)
+
+1. **rv1-d11-001.** The study counts and links five passages (Isa 33:5; Heb 8:2-5; 9:11, 24; Matt 23:21; Rev 13:6) that fall under the entry's exclusion of "YHWH's presence in the heavens or the temple named apart from the people", and its own list of exclusions leaves that exclusion out. Options: keep them as later disclosure, exclude them, or divide by passage. For the list.
+
+### What I changed
+
+record.md: section 1, the Deut 7:21 take-up note, passage 64. Register entry rv1-d11-001. No queue lines.
