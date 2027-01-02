@@ -38,3 +38,33 @@ I read all eleven (U0606.H1-H11), and each is sound. H2 is borne out by the pass
 - Section 2 says that two passages are "the counterpart" and puts Matt 16:26 in a class it calls "O-related (the counterpart)", a class that the study's own list of classes does not define. The record is clear enough as it stands, and the brief is not broken.
 
 **Count for U0606:** corrections 4; readings added 1; register entries 1.
+
+---
+
+## 2. U0413. The covenant formula: "they shall be my people, and I will be their God"
+
+**What I read.** The entry (concept list 4.6.5, with 4.3.12 and the places where U0128 and U0921 name it). I read the whole of record.md (sections 1-13), notes-s-U0413.md, the seven matters of handed-on.jsonl, and all 59 lines with phase "concept study U0413". In the original I read the 59 counted passages, with their contexts: Gen 17:1-8; Exod 6:2-9; 29:42-46; Ps 33:12; 50:1, 7; 81:1, 9-14; 95:1-11; 144:1, 15; Lev 11:44-45; 22:31-33; 25:35-38; 26:3-13, 40-45; Num 15:37-41; Deut 4:20; 7:6; 14:2; 26:16-19; 27:9-10; 28:9; 29:9-14; 1 Sam 12:20-22; 2 Sam 7:22-26; Hos 1:9; 2:1-3, 21-25; Isa 40:1; 51:15-16; Jer 7:21-24; 11:1-10; 13:11; 24:5-7; 30:18-22; 31:1, 31-34; 32:36-41; Ezek 11:17-21; 14:9-11; 34:23-31; 36:22-28; 37:21-28; 2 Kgs 11:17; 1 Chr 17:20-22; 2 Chr 23:16; Zech 2:14-16; 8:1-8; 10:6; 13:7-9; 1 Pet 2:9-10; Heb 8:6-13; 11:13-16; 2 Cor 6:14-7:1; Rom 9:22-26; Acts 15:13-18; Titus 2:11-14; Rev 21:1-7. Of the passages set aside (section 12), I read Gen 28:20-22; Exod 3:6, 15; 19:5-6; Ruth 1:16; Ps 100:3; Isa 63:8; Rom 11:1-2; Heb 4:7-9. Of the Greek I read Rahlfs Deut 26:17-18; 1 Sam 12:22; Isa 51:16; Jer 37:20-24 (to confirm that 30:22 MT has no counterpart); Zech 2:15. I read Jubilees 1.15-17, 1.23-25 and 2.19 on the branch apocrypha-pseudepigrapha, without changing anything. I also read the link record Heb.P3.link.09 and the wording of the ten queued lines that are not plain concept links.
+
+**General judgement.** This is a careful and well-bounded study. Its 238 distinct quoted spans all stand in the text as quoted. The only spans my script could not find are the study's own schematic patterns with "/" and the variants it marks as RP or NA28. It keeps what the first hearers could understand apart from what later Scripture discloses (Gen 17, Exod 6, Lev 26, Hos 2, Ezek 37). It marks the label "covenant formula" as modern scholarship with "citation needed" and does not let it decide a passage (D10). It reads Jubilees only for usage and says that the project holds it only in translation. I checked its dated-oracle argument for Jeremiah and Ezekiel. Ezek 8:1 (the sixth year) falls before Jer 32:1 (Zedekiah's tenth year), and Ezek 33:21 falls after it, as the study says. I checked its Greek statements at Jer 37:22, Isa 51:16, Zech 2:15, Deut 26:17-18 and 1 Sam 12:22, and all hold. Its queued links join exact words at both ends and point from the later text to the earlier. The pairs 2 Kgs 11:17 / Deut 27:9 share the words «לְעָם לַיהוָה», which stand nowhere else but 2 Chr 23:16. Every concept link's verse lies in its passage.
+
+### Plainly wrong (corrected)
+
+1. **Section 2, the note on the Psalms: "the psalms cited here carry no date of their own."** The text shows otherwise. Ps 50:1 and 81:1 are headed «לְאָסָף», and Asaph is David's appointed singer (1 Chr 16:7). Ps 144:1 is headed «לְדָוִד». Heb 4:7 places Ps 95:7 «ἐν Δαυὶδ ... μετὰ τοσοῦτον χρόνον». The reference gives Psalms an open range that overlaps the Torah, and under its rule such an order is judged from the texts. By the texts, these psalms are later than Leviticus and Deuteronomy, where the study sets them before. *Changed:* a correction note in the record states this. The passages were not moved, and the note says that their place in section 2 is not their order of writing. No link or queued line rests on the order, so nothing was queued.
+
+### Left open by the text (readings added)
+
+1. **D11, Deut 26:18 «כַּאֲשֶׁר דִּבֶּר־לָךְ».** The study says the phrase points to "Exod 19:5 or Deut 7:6 and 14:2", but it queues a callback to Exod 19:5 only. Deut 7:6 and 14:2 have «לִהְיוֹת לוֹ לְעַם סְגֻלָּה» word for word, while Exod 19:5 is YHWH's own speech but lacks «לְעַם». Readings (a) Exod 19:5, (b) Deut 7:6 and 14:2, and (c) both were added, each with its support. The queued line is not wrong under any of them, so it was not corrected.
+
+### Other findings (register)
+
+1. **rv1-d10-002.** Heb 11:16 is counted as a half of the formula, while Exod 3:6 and 15, whose words it takes up, are excluded as a name of God. The study gives no reason for the difference.
+
+### Its handed-on matters
+
+I read all seven (U0413.H1-H7), and all are sound. H1 (for the list) is borne out: the paired words are the content of the promise before the exodus (Exod 6:7), of Horeb and Moab (Lev 26:12; Deut 29:12; Jer 11:3-4) and of the new covenant (Jer 31:33). The entry's Books field (Ezekiel, Zechariah) is plainly too narrow, but that is a change to the list and goes to the project director through H1. The unit H1 proposes, U0013 (the covenant, בְּרִית), stands in the list at section 4. H2 and H3 put the right boundary questions, with support on both sides. H4 is a real open reading. Its option (b) rests on Exod 3:14, a reading the study draws from the wording and does not cite from a scholar. It is sound as the study states it. H7 is sound. I repeat none of them.
+
+### Minor observations (no action)
+
+- The queued callback Lev 26:45 → Exod 6:6-7 rests on «הוֹצֵאתִי ... לֵאלֹהִים». That phrase recurs in Lev 11:45, 22:33 and 25:38 and Num 15:41. The stronger shared word is Exod 6:5 «וָאֶזְכֹּר אֶת־בְּרִיתִי» against Lev 26:42, 45 «וְזָכַרְתִּי», which the span does not include. The link is exact at both ends as queued. The link families may want to widen its span to 6:5.
+
+**Count for U0413:** corrections 1; readings added 1; register entries 1.
