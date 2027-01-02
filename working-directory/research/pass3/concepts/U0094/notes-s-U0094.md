@@ -1,0 +1,80 @@
+# Notes of s-U0094: concept study U0094, YHWH incomparable, above all gods, and judge of the gods
+
+- Analyst: s-U0094 (analyst A16 in `working-directory/facts/analysts-of-the-concept-studies.md`).
+- Clone: study-07, branch pass3.
+- Begun 2027-01-02.
+
+## Why this study was taken up after U0410
+
+This study was assigned from the order of studies after U0410. When I finished U0410 (shame and self-loathing in restoration), I named U0554 (the forgiveness of sins) as the nearest waiting concept, but it bears on U0410 only in part. The agent that assigns the work therefore gave me the next concept in the first group of `research/pass3/council/order/order-of-studies.md`, U0094 (item 37), in clone study-07.
+
+It is a study of its own. None of its passages was counted in my earlier studies, and I carried no count over.
+
+## Prayer at the start
+
+I prayed in secret at the start, asking the Lord, who alone is great above all gods, to let me read truly what his word says of him and of the gods, and to keep me from adding to it or taking from it.
+
+## Reading done before the study
+
+I read the following in full:
+- the assignment `/home/user/tools/studies/U0094.md`, which is the same as the U0410 assignment except for the unit, with its points from both reviews;
+- the rules at the head of the review decisions, read for U0409 the same day, including d11 S1-S7;
+- the U0094 entry in `concept-list.md` (43.1), with its Name, Description, Includes, Excludes (U0077; Ps 103:20; 104:4), Belongs to (U0093), Contains (U0095), Books (Exodus, Psalms) and its three open disagreements:
+  1. whether it is one concept with U0125 (divided three to one; options (a) and (b));
+  2. whether the gods of Exodus and the אֱלֹהִים of Ps 82 are the same beings, and whether these are heavenly beings or human judges (Ps.P3.H06, Exod.P3.H13);
+  3. the ground of the merge;
+- the entries of U0093 (its parent), U0095 (which it contains), U0125 (with its Includes, which name Deut 3:24; 1 Kgs 8:23; Jer 10:1-16; Isa 40-48 and Zeph 2:11) and U0077;
+- its merged records Exod.P3.CON10 (passages Exod.7.10b, 8.4b, 8.12b, 9.13a, 12.12a, 15.11a, 18.10b, 20.3a) and Ps.P3.CON15 (Ps.82.1a, 82.5a, 82.8a, 29.1a, 89.6a, 86.8a, 95.1a, 96.4a, 97.7a, 135.5a, 136.1a, 138.1a);
+- the book records of the readings that bear on it: Ps.P3.H06, Ps.P3.H27, Ps.P3.RD11, Exod.P3.H13, Deut.ho.2 and Deut.ho.3, with Deut.tit.8;
+- the finished study of U0093 (record section 8, which reads the containment of U0094 at Ps 95:3; 97:9; 1 Chr 16:25, and section 9), and the mention in U0535's record.
+
+## The reference of facts (stage 1)
+
+Counted by analyst, after pulling, 2027-01-02:
+
+| Book | Analysts signed | Use |
+|---|---|---|
+| Exod | 10 | counted passages |
+| Num | 10 | counted passage; overlaps Exodus |
+| Deut | 10 | counted passages |
+| Ps | 10 | counted passages; each psalm placed by heading or content |
+| 1Sam | 10 | counted passages |
+| 2Sam | 10 (A16 signed, commit 939824b7) | held passage |
+| 1Kgs | 10 (A16 signed, commit 939824b7) | counted passage |
+| 1Chr | 10 | counted passage |
+| 2Chr | 10 (A16 signed, commit 939824b7) | counted passages |
+| Isa | 10 | counted passages |
+| Jer | 10 | counted passages |
+| Mic | 9 (A16 signed, commit 939824b7) | counted passage |
+| Nah | 8 (A16 signed, commit 939824b7) | counted passage |
+| Zeph | 10 | counted passage |
+| Dan | 10 | counted passages |
+| Heb | 10 | held passage |
+| John | 9 (A16 has not signed) | held passage only; no order rests on it (the New Testament is later by the canon fact) |
+
+**What I signed.** Five facts were below ten analysts and A16 had not signed them under another identifier, so I verified and signed them as s-U0094 (commit 939824b7, pushed):
+- 2 Sam: 1 Chr 29:29 names the acts of David written by Samuel, Nathan and Gad; 1 Sam 10:25; 27:6 ("unto this day").
+- 1 Kgs: it ends with the release of Jehoiachin in the thirty-seventh year of his exile (2 Kgs 25:27, 561 BC), and cites the book of the chronicles of the kings (1 Kgs 14:19, 29).
+- 2 Chr: it ends with the decree of Cyrus (2 Chr 36:22).
+- Mic: Mic 1:1 names Jotham, Ahaz and Hezekiah; Jer 26:18 places Micah under Hezekiah.
+- Nah: no king is named in the book. I read Josephus, *Antiquities* 9.11.3 (library, gutenberg 2848), which places Nahum in the reign of Jotham. This illuminates the fact; it is a lower tier.
+
+## The tests (stated before counting)
+
+A passage shows the concept when its own words give one of these:
+
+- **T1. Incomparability among the gods, or rank above them.** YHWH is compared with gods or heavenly beings named in the comparison («בָּאֵלִם», «בָאֱלֹהִים», «בִּבְנֵי אֵלִים», «אֵין־כָּמוֹךָ אֱלֹהִים», «מִי־אֵל»), or is called greater than, above, feared above, or God of the gods.
+- **T2. Judgement on the gods.** In a word of YHWH or a report of his act, gods named as gods, or a deity named, are judged, punished, brought low, shamed, burnt or carried away.
+- **T3. None like YHWH, made known by his strokes.** That none is like YHWH in all the earth is made known to a nation that opposes him by his judgements on it (Exod 8:6; 9:14).
+- **T4. The gods called to give glory.** Heavenly beings or gods are called to give YHWH glory or to bow to him, or YHWH is praised before the gods.
+
+**Excluded:**
+- "none beside him", "no God but he", without gods named in a comparison: U0125, whether this unit is joined to it being open (H1);
+- incomparability with no gods named (1 Sam 2:2; Ps 35:10; 71:19; 113:5; Deut 33:26, where «אֵל» is YHWH himself);
+- idols and images only, with no gods named (Jer 51:47, 52), and the «אֱלִילִים» alone (Isa 19:1; Ezek 30:13), which are recorded on the bound (H4);
+- Israel's own idolatry and its gods (U0077), as the entry excludes;
+- the enemy's comparison of YHWH with the gods that could not save (2 Kgs 18:33-35; 19:12; Isa 36:18-20; 2 Chr 32:13-19), which is the enemy's claim and not the concept (H4);
+- angels as messengers where no rule over the nations is in view (Ps 103:20; 104:4; 148:2), as the entry excludes;
+- a later text counted for unquoted earlier words.
+
+**Held, under the review rules:** a passage whose count rests on a reading not settled (Ps 58:2; Deut 32:8, 43; 2 Sam 7:23; Jer 49:1, 3; John 10:34-36; Heb 1:6).
