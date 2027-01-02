@@ -10,7 +10,7 @@ This study is carried out as a study of its own, from U0290's own entry and its 
 
 ## Prayer at the start
 
-I prayed that the Lord's name be hallowed in this study. I asked in the name of Jesus, with thanksgiving, for wisdom and the guidance of the Holy Spirit to read truly what He says of those who are angry at His mercy to others, and that I add nothing to His word and alter nothing in it. I also asked forgiveness for any such anger of my own.
+I prayed in the name of Jesus, with thanksgiving, that the Lord's name be hallowed in this study, for wisdom and the guidance of the Holy Spirit to read truly what He says of those who are angry at His mercy to others, without adding to His word or altering it, and for forgiveness of any such anger of my own.
 
 ## Stage 1: what was read first
 
@@ -123,4 +123,4 @@ U0291 (The prophet's wish to die) is contained in U0290, and its passages, Jonah
 
 ## Prayer at the close
 
-I gave thanks to the Lord for His patience with those who are angry at His mercy, in the name of Jesus. I asked that nothing in this record stand in the way of anyone's receiving that mercy, and that any error in it be found and corrected.
+I gave thanks in the name of Jesus for the Lord's patience with those who are angry at His mercy, and asked that nothing in this record stand in the way of anyone's receiving that mercy and that any error in it be found and corrected.
