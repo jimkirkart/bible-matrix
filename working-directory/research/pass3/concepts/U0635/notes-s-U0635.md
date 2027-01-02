@@ -66,3 +66,7 @@ U0635 was taken up after U0634 because U0634 (Judgment written of beforehand) co
 ## Prayer at the close
 
 I prayed in thanks for the work given, and that what was left open here may be judged rightly by those who take it up.
+
+## Note after the closing prayer (2027-01-02)
+
+The pull before the push brought the decisions of d07 (`council/register/decisions-review2-d07.md`, commit 81860f93). The record was read again against them and a dated note was appended to it (rules 3, 5, 6 and 7). No count changed, and no queue line was changed. The U0634 hold lines of b88c1d3f were read against rule 5. They hold the links outside Jude because the U0634 Description names Jude's reminder, which those passages do not meet as the list states it, and that agrees with rule 5. During the rebase, six queue files (1-corinthians, 1-peter, 2-peter, genesis, isaiah, matthew) conflicted with lines appended upstream. Every line from both sides was kept, and the diff against upstream shows insertions only.

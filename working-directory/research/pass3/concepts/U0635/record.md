@@ -190,3 +190,11 @@ None is found. Jude 6 and 2 Pet 2:4 say the same thing in part with the same wor
 
 - **U0637** (Darkness kept for ever), waiting at rank 1. It is joined to U0635 by ζόφος and τηρέω (Jude 13 with Jude 6; 2 Pet 2:17 with 2:4), and this study has read those passages, the custody under gloom and its keeping.
 - U0654 (keeping) and U0541 (the devil) are related (section 5).
+
+## Dated note (2027-01-02, by the same analyst, after the pull that brought `council/register/decisions-review2-d07.md`)
+
+The decisions of d07 (commit 81860f93) came in while this record was being pushed. The study was read again against its rules:
+- **Rule 3** (a passage that fails the concept on every reading is set apart, and no hold is needed). Section 2, H-b, says of 1 Pet 3:19-20 that T3 "is not in the passage's own words". To state the ground exactly: whether T3 is met turns on a reading too, namely whether «ἐν φυλακῇ» is a custody kept for judgement, with the flood of 3:20 as the judgement on their disobedience, or only the place of the dead. The passage names no judgement for them in words. So the passage turns on open readings of «πνεύμασιν» and of «ἐν φυλακῇ». It does not fail on every reading, and it stays held (H2). Isa 24:21-22 (H-a) turns on the reading of «צְבָא הַמָּרוֹם» and stays held. Every passage read and not counted in section 2 fails at least one test on every reading, and none is held.
+- **Rule 5** (the Books field does not bound the concept). No link outside Jude and 2 Peter is queued; H5 stands as the handing-on of the field.
+- **Rule 6** (direction from events told as past). Jude's range is open at its end ("AD 30 to open"), so no event told as past in 2 Peter can place it after the end of Jude's range; no direction is given (section 7; H7).
+- **Rule 7** (signatures counted once for each analyst). The Job signature (c9422018) was made when Job had nine distinct analysts and none from A18. It agrees with the rule.
