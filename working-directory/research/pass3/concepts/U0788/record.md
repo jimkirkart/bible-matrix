@@ -566,7 +566,7 @@ Concept study by s-U0788 (analyst A09), 2027-01-02. Brief: working-directory/ins
 
 ## 11. Changes queued
 
-The queue has 50 lines in 8 books, with the phase "concept study U0788" and analyst s-U0788, appended only.
+The queue has 50 lines in 7 books (matthew 13, luke 10, john 16, acts 6, romans 3, 1-corinthians 1, 2-corinthians 1; none in Mark, whose passages the merged record holds), with the phase "concept study U0788" and analyst s-U0788, appended only.
 
 - **Concept links (46).** One line for each counted passage that no merged record holds. The 34 lines in books outside the entry's Books name H01.
 - **Readings (4).**

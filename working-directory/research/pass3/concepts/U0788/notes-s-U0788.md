@@ -51,3 +51,16 @@
   - NT Greek: spans of 2a checked against plain.md by data.py/chk.py (0 misses). The whole record was checked with gchk.py, with marks put back. The spans not found are the apparatus, Rahlfs, or lists, each checked by hand.
   - Hebrew: fix_text, no misses.
 - **Psalms.** Ps 41 is placed by its heading «מִזְמוֹר לְדָוִד».
+
+## Stage 3: the queue (2027-01-02)
+
+- **Lines appended.** 50 lines in 7 books: matthew 13, luke 10, john 16, acts 6, romans 3, 1-corinthians 1, 2-corinthians 1. Phase "concept study U0788", analyst s-U0788. Append only; every file parses.
+  - No line in Mark, since the merged record holds every Mark passage.
+  - Before writing, no line of this phase existed. The one earlier line naming U0788, in mark/queue.jsonl, is another study's.
+- **What the lines are.**
+  - 46 concept links. The 34 lines outside the Books name U0788.H01.
+  - 4 readings: Rom.8.31a (D01, added to Mark.P3.H-09), Matt.26.20b (D03), John.19.8a (D04), John.19.13a (D05).
+- **Checks.**
+  - The link spans were checked against plain.md, verse by verse.
+  - The Rahlfs words in the reading lines (Isa 53:6) were checked by hand with lxxa.py.
+- **Record.** The count in section 11 was corrected to 7 books before commit.
