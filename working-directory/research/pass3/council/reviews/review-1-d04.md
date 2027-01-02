@@ -72,3 +72,33 @@ H1 to H4 are sound. H1 (Rom 8 and the Gospel sayings lie outside the entry's one
 The 19 lines are sound in passage, span and basis. One point is noted, not entered: the study queues concept links to U0628 on the Gospel passages (Matt.12.46a, Matt.28.8a, Mark.3.31a, Luke.8.19a, John.20.17a) and widens Heb.P3.C.025's elsewhere_in_scripture with them, while H1 and H2 leave open whether they belong to U0628, to U0653, or to both. That is what the brief directs (queue every change the findings require; hand on what cannot be settled), but the re-reading should apply those lines after the council's decision on H1 and H2, and correct them if it goes otherwise.
 
 **Count for U0628:** corrections 1; readings added 0; register entries 0.
+
+---
+
+## U0583. The temple of God and the spiritual house: God dwelling in his people
+
+**What was read.** Entry 20.5 (concept-list.md, line 2442; named again at 48.5). Record, notes, handed-on.jsonl (U0583.H1 to H7). All 26 counted passages in the original: Exod 19:5-6; Ps 114:1-2, 7; Lev 26:11-12; Num 12:6-8; Isa 52:11; Ezek 9:6; 37:26-28; 1 Pet 2:4-10; 4:17; Heb 3:1-6; 10:19-22; 1 Cor 3:9-17; 6:18-20; 14:24-25; 2 Cor 6:14-7:1; Rom 8:9-11; Eph 2:19-22; 3:16-19; 4:11-16; John 14:2-3, 16-17, 23; 1 Tim 3:14-15; 2 Tim 1:14; Rev 3:12; 13:6; 21:2-3, 9-22. Of those set aside: Jer 2:3; 1 Sam 2:35; 1 Chr 17:14; Zech 6:11-15; Isa 56:7; and the observations of section 12 where they bear on the boundary. The Greek Old Testament in CCAT Rahlfs at every place the record quotes it (Exod 15:17; 19:6; 25:8; Ps 113:2; Lev 26:11-12; Ezek 9:6; 37:27; Isa 28:16; 45:14; 56:7; 1 Sam 2:35; 1 Chr 17:14; Zech 6:11, 15), and the same-period writings it cites (2 Macc 5:19; 14:35; Wis 9:8; Tob 13:11, 17; 14:5, BA text). Philo, Legum Allegoriae 3, and Josephus, Jewish War (Whiston), in the library, at the places cited. The SBLGNT apparatus for every textual note (1 Pet 2:5; 1 Cor 3:16; 2 Cor 6:16; Eph 2:21; Heb 3:6; Rev 13:6). The 26 queue lines of the phase in 14 books, and the two Ephesians link candidates.
+
+**General judgement.** A full and careful study. For each Old Testament passage the first hearers' understanding (the tent in the camp, YHWH's household under Moses, the bearers of the vessels, the sanctuary in Ezekiel's vision) is stated apart from what 2 Corinthians, Hebrews and 1 Peter disclose. Every quotation checked stands in the edition it names; every textual note agrees with the library's apparatus; every outside writing is in the library at the place cited, or is marked "citation needed" (the Qumran Community Rule; further places in Philo; a fuller apparatus for Rev 13:6). Outside writings are used for usage only, and the Josephus reading of Eph 2:14 is kept as an outside reading (D8). The two uniqueness claims on which the queued Ephesians links rest were checked: συναρμολογέω occurs in the New Testament only at Eph 2:21 and 4:16, and μονή only at John 14:2, 23. The record is frank where it turns the relation over (Rev 21:22) and does not join what the text leaves apart.
+
+### Plainly wrong (corrected)
+
+1. **Section 5, relations: the overlap with U0628 was not named.** The approved entry of U0628 includes "his house (Heb 3:6; 10:21)", and this record counts the same passages (passages 10, 11) and reads them with the same open points (its D6 is U0628's D2). A relation shown by the approved list itself is missing from the record. Added to section 5 as an overlap, marked as corrected. The matter for the list is already handed on by the U0628 study (U0628.H3), so it is not repeated here or in the register. No queue line is needed.
+
+### Left open by the text (readings added)
+
+1. **D2 (c), 1 Pet 2:5 «οἶκος πνευματικός».** The record gives (a) a house of the Spirit and (b) a house not of stone. The text leaves open also (c) a household, a priestly house built for God, "for a holy priesthood": in 1 Sam 2:35 God raises a faithful priest and says «καὶ οἰκοδομήσω αὐτῷ οἶκον πιστόν» (Hebrew «וּבָנִיתִי לוֹ בַּיִת נֶאֱמָן»), the same three terms (build, house, priest) together; and Hebrews uses οἶκος of God's household of persons. Against it: the living stones and the stone laid in Zion keep the image of a building. The record already has 1 Sam 2:35 as an observation (section 12) but did not weigh it as a reading of 1 Pet 2:5. Added as "Added in review 1 by d04".
+
+### Other findings (register)
+
+None.
+
+### The handed-on matters
+
+H1 to H7 are sound and well supported. H1 (the entry's four books do not hold the concept as the text has it) is the weightiest; the passages it names were read and do name or describe the concept. H3 (Eph 4:29 names no house; οἰκοδομή there is benefit) holds by reading of «πρὸς οἰκοδομὴν τῆς χρείας». H2's inclusion of Ps 114:2 as a counted passage rests on reading (a) of D1; the record says so plainly, and the council should weigh H2 with that in view. The study does not hand on the overlap with U0628; that matter stands as U0628.H3.
+
+### The queue lines
+
+The 26 lines are sound. The two Ephesians link candidates (Eph 4:16 to 2:21; Eph 3:17 to 2:20, 22) join exact words at both ends within one letter and state their basis; they are marked "probable" and left to the re-reading, which is right. The concept links on Ps.114.1a and on the passages described without the word "temple" (Rom.8.9a, 2Tim.1.13a, John.14.*, 1Cor.14.20b, Rev.13.5a) depend on H1, H2, H6 and H7, and should be applied only as the council decides them.
+
+**Count for U0583:** corrections 1; readings added 1; register entries 0.

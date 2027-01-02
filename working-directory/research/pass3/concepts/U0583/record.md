@@ -299,6 +299,7 @@ The text presents a promise made at one time and stated as given at another.
 - **Related to U0569**, the temple of stone and the temple not made with hands. The texts join them as contrast (Acts 7:48; 17:24) or by the body of Christ (John 2:21). The decision of d09 section 22 stands: no broader concept "house of God" is admitted. See observations in section 12.
 - **Lies near U0827**, "on this rock I will build my assembly" (Matt 16:18), by the verb οἰκοδομέω and the assembly (d09 section 23). Matt 16:18 names no temple and no dwelling. The reading found nothing that joins it to this unit.
 - **Overlaps U0687**, the city God has prepared, at Rev 3:12 (the name of the new Jerusalem) and Rev 21:2-3, 9-22.
+- **Overlaps U0628**, the sons whom the Son brings to glory: his brothers and the house of God, at Heb 3:1-6 and 10:21, which U0628's entry includes ("his house (Heb 3:6; 10:21)") and which this record counts (passages 10, 11). [Corrected in review 1 by d04, 2027-01-02: the record's relations did not name this overlap, though the approved entry of U0628 holds the same two passages; the U0628 study handed it to the standing council as U0628.H3.]
 - **Related to U0413**, the covenant formula, at 2 Cor 6:16 («ἔσομαι αὐτῶν θεός, καὶ αὐτοὶ ἔσονταί μου λαός»), where the formula is part of the promise that makes the people the temple.
 - **Related to U0557**, Israel's names given, at 1 Pet 2:9-10.
 - **Related to U0156 and U0157** at 2 Cor 6:18.
@@ -355,6 +356,7 @@ The text presents a promise made at one time and stated as given at another.
 - (a) A house of the Spirit. The letter speaks of the sanctification of the Spirit (1:2) and the Spirit resting on the hearers (4:14), and the sacrifices are also «πνευματικὰς».
 - (b) A house not made of stone, spiritual as against material. The stones are "living" («λίθοι ζῶντες»).
 - The two are not exclusive. The text gives no definition.
+- (c) Added in review 1 by d04, 2027-01-02. «οἶκος» as a household, a priestly house, built for God: "you are being built as a spiritual house, for a holy priesthood". Support: the same three words stand together in 1 Sam 2:35, where God raises a faithful priest and says «καὶ οἰκοδομήσω αὐτῷ οἶκον πιστόν» (CCAT Rahlfs; Hebrew «וּבָנִיתִי לוֹ בַּיִת נֶאֱמָן»), a priestly line that God "builds"; the purpose «εἰς ἱεράτευμα ἅγιον» names what the house is for; and Hebrews, in the same years, uses «οἶκος» of God's household of persons (Heb 3:2-6, passage 10). This record lists 1 Sam 2:35 among its observations (section 12) but not as a reading of 1 Pet 2:5. Against: the living stones (2:4-5) and the stone laid in Zion (2:6-7) keep the image of a building, and 2:5 names no line of descent. The text does not decide between (a), (b) and (c); (c) is not exclusive of (a).
 
 **D3. 1 Pet 2:5 «οἰκοδομεῖσθε».** The form is indicative ("you are being built") or imperative ("be built"). The participle «προσερχόμενοι» and the statements of 2:9 ("you are") favour the indicative. The text does not mark the mood.
 
