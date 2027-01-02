@@ -54,7 +54,7 @@ The text holds together two statements and does not reconcile them. Num 23:19 an
 
 ## 2. The passages, in the order of writing
 
-The order follows the reference of facts (`facts/order-of-writing.json`, order.sequence): Job (3), Psalms (4), Numbers (6), 1 Samuel (10), 2 Samuel (11), Hosea (19), Isaiah (22), Jeremiah (27), 1 Chronicles (32), 2 Peter (51), Romans (54). Psalms stands where the reference places the book as a whole. Job and 2 Peter had fewer than ten signatures; both were verified and signed (notes).
+The order follows the reference of facts (`facts/order-of-writing.json`, order.sequence): Job (3), Psalms (4), Numbers (6), 1 Samuel (10), 2 Samuel (11), Hosea (19), Isaiah (22), Jeremiah (27), 1 Chronicles (32), 2 Peter (51), Romans (54). Psalms stands where the reference places the book as a whole. [Corrected in review 2 by d04, 2027-01-02: the reference gives Psalms an open range, and a psalm is placed by its heading or content where the text gives ground (rule 3 of decisions-review1-d01). Ps 50 is headed «מִזְמוֹר לְאָסָף» (50:1), which the text places in David's day (1 Chr 16:5, 7), after Numbers and before Hosea; Ps 90, taken up at 2 Pet 3:8, is headed «תְּפִלָּה לְמֹשֶׁה» (90:1); Ps 103, set beside Isa 55:9 in section 7, is headed «לְדָוִד» (103:1). The statements in P02 and in section 7 that the reference does not fix the order of Ps 50 against Hosea, or of Ps 103 against Isaiah, are true of the reference; the headings give a basis from the text that the record did not weigh. Both relations are observations, so no link or count depends on it. The order of the list is kept as written.] Job and 2 Peter had fewer than ten signatures; both were verified and signed (notes).
 
 Each passage is given with:
 - its matrix passage;
@@ -66,6 +66,8 @@ Each passage is given with:
 What the first hearers could understand, and what later Scripture discloses, are kept apart in section 7.
 
 12 passage entries are counted, in 11 books. One is held by the merged record (Hos 11:9).
+
+[Corrected in review 2 by d04, 2027-01-02: the entry's Includes name Hos 11:9 with Num 23:19, 1 Sam 15:29 and Isa 55:8-9, and its Books field names Hosea only. The other eight entries (P01 Job 10:4-7, P02 Ps 50:21, P05 2 Sam 24:14, P08 Jer 3:1, 12, P09 Jer 14:9, P10 1 Chr 21:13, P11 2 Pet 3:8-9, P12 Rom 3:3-4) are counted on the study's reading of the scope, which it rightly hands on (H2). A study does not close what the entry leaves out: it records its reading and hands the matter on (decisions-review1-d07, R4; decisions-review1-d04, R5), and a concept link that rests on a handed-on matter is held until the council decides (as with 2Kgs.11.1a, rv1-d02-003). The eight concept links queued by the study are therefore held until H2 is decided, by lines appended to the queues of job, psalms, 2-samuel, jeremiah (two), 1-chronicles, 2-peter and romans. The readings of the eight passages stand in this record as the study's reading.]
 
 **P01. Job 10:4-7** (Job.10.1a; basis: named, in a question of Job). «הַעֵינֵי בָשָׂר לָךְ אִם־כִּרְאוֹת אֱנוֹשׁ תִּרְאֶה הֲכִימֵי אֱנוֹשׁ יָמֶיךָ אִם־שְׁנוֹתֶיךָ כִּימֵי גָבֶר כִּי־תְבַקֵּשׁ לַעֲוֺנִי וּלְחַטָּאתִי תִדְרוֹשׁ עַל־דַּעְתְּךָ כִּי־לֹא אֶרְשָׁע» ("Have you eyes of flesh? Do you see as a man sees? Are your days as the days of a man, or your years as a man's days, that you seek out my iniquity and search for my sin, though you know that I am not guilty?").
 - T1: flesh, man (אֱנוֹשׁ), man (גֶּבֶר) set against God.
@@ -189,7 +191,7 @@ Each of these was read in context. Each sets God and man side by side but fails 
 
 These are provisional judgements for the word studies.
 
-- **The contrast named, with אֵל for God.** Where the contrast names God with a noun, the noun is אֵל, in the statements about God and in the inverse ones alike:
+- **The contrast named, with אֵל for God.** Where the contrast names God with a noun, the noun is אֵל, in the statements about God and in the inverse ones alike [Corrected in review 2 by d04, 2027-01-02: this holds only where the contrast is a predication, "God and not man" or "man and not God". Where the contrast is drawn otherwise the text names God by YHWH: «בְיַד־יְהוָה ... וּבְיַד־אָדָם» (2 Sam 24:14; 1 Chr 21:13, P05, P10, both counted as "named"), and «וְאַתָּה בְקִרְבֵּנוּ יְהוָה» after «כְּאִישׁ» (Jer 14:9, P09). The observation is for the word studies and changes no count]:
   - «לֹא אִישׁ אֵל» (Num 23:19);
   - «כִּי אֵל אָנֹכִי וְלֹא־אִישׁ» (Hos 11:9);
   - «אָדָם וְלֹא־אֵל» (Isa 31:3; Ezek 28:2, 9).
@@ -217,14 +219,14 @@ These are provisional judgements for the word studies.
   - «διότι θεὸς ἐγώ εἰμι καὶ οὐκ ἄνθρωπος» (Hos 11:9);
   - «οὐχ ὡς ἄνθρωπος ὁ θεὸς» (Num 23:19);
   - «ὅτι οὐχ ὡς ἄνθρωπός ἐστιν τοῦ μετανοῆσαι αὐτός» (1 Sam 15:29).
-  Only the Greek of Num 23:19 adds «ὡς». Judith 8:16 uses it (section 10).
+  Only the Greek of Num 23:19 adds «ὡς». Judith 8:16 uses it (section 10). [Corrected in review 2 by d04, 2027-01-02: the sentence is not right as it stands. The Greek of 1 Sam 15:29, quoted just above, also has «ὡς» («ὅτι οὐχ ὡς ἄνθρωπός ἐστιν»). The Greek of Num 23:19 and of 1 Sam 15:29 says that God is not *as* a man; that of Hos 11:9 («θεὸς ἐγώ εἰμι καὶ οὐκ ἄνθρωπος») has no «ὡς», as the Hebrew has none in any of the three.]
 
 ## 4. Timeline
 
 - **Num 23:19-20**, in the plains of Moab, at the end of the wilderness. The blessing stands, as the text later says: «וְלֹא אָבִיתִי לִשְׁמֹעַ לְבִלְעָם וַיְבָרֶךְ בָּרוֹךְ אֶתְכֶם» (Josh 24:10; with Deut 23:6 and Neh 13:2, read in U0022).
 - **1 Sam 15:29**, at Gilgal. The word is «קָרַע יְהוָה אֶת־מַמְלְכוּת יִשְׂרָאֵל מֵעָלֶיךָ הַיּוֹם וּנְתָנָהּ לְרֵעֲךָ» (15:28). The text states its fulfilment: «וַיַּעַשׂ יְהוָה לוֹ כַּאֲשֶׁר דִּבֶּר בְּיָדִי וַיִּקְרַע יְהוָה אֶת־הַמַּמְלָכָה מִיָּדֶךָ וַיִּתְּנָהּ לְרֵעֲךָ לְדָוִד» (1 Sam 28:17).
 - **2 Sam 24:14 and 1 Chr 21:13**, David's reign. The ground is confirmed in the same account (2 Sam 24:16; 1 Chr 21:15).
-- **Hos 11:9**, in the eighth century, before the fall of Samaria (Hos 1:1, the kings named).
+- **Hos 11:9**, in the eighth century, before the fall of Samaria (Hos 1:1, the kings named). [Corrected in review 2 by d04, 2027-01-02: Hos 1:1 does not show "before the fall of Samaria": it names the kings of Judah down to «יְחִזְקִיָּה», in whose sixth year Samaria was taken («בִּשְׁנַת־שֵׁשׁ לְחִזְקִיָּה ... נִלְכְּדָה שֹׁמְרוֹן», 2 Kgs 18:10). What places the word before the fall is the speech itself, which speaks of Assyria's rule and the sword in Ephraim's cities as still to come («וְאַשּׁוּר הוּא מַלְכּוֹ ... וְחָלָה חֶרֶב בְּעָרָיו», 11:5-6).]
   - Announced together: judgement (11:5-6: Assyria his king, the sword in his cities), no destruction like Admah's (11:8-9), and the homecoming of the sons from Egypt and Assyria (11:10-11).
   - What the text says was fulfilled: Hosea narrates no fulfilment. The fall of Samaria and the exile to Assyria are narrated in 2 Kgs 17:6, which does not cite Hos 11. What the text leaves open: when and how the sons are settled in their houses (11:11). Zech 10:6-10 speaks of bringing Ephraim back from Egypt and Assyria; the matrix holds that relation as an observation (Zech.10.6b → Hos.11.10a), and no text says that Hos 11:11 is fulfilled.
   - 14:5 «כִּי שָׁב אַפִּי מִמֶּנּוּ» states the anger turned away within the book's closing promise. It is given as the ground of the healing, with no time stated.
@@ -267,7 +269,7 @@ These are provisional judgements for the word studies.
 ## 7. Places where a later text takes the concept up from an earlier one
 
 - **Num 23:19 → 1 Sam 15:29.** 1Sam.15.29a>L0, repetition, holds. The wording: «לֹא אִישׁ אֵל וִיכַזֵּב וּבֶן־אָדָם וְיִתְנֶחָם» / «לֹא יְשַׁקֵּר וְלֹא יִנָּחֵם כִּי לֹא אָדָם הוּא לְהִנָּחֵם».
-  - What 1 Samuel discloses: the ground that kept the blessing on Israel also keeps the judgement on Saul.
+  - What 1 Samuel discloses: the ground that kept the blessing on Israel also keeps the judgement on Saul. [Corrected in review 2 by d04, 2027-01-02: 1 Sam 15:29 takes up the words of Num 23:19 for its own subject and does not say what Numbers meant. By rule 6 of decisions-review1-d01 this is recorded as a taking up, in the later text's words: Samuel says of the rejection of Saul «לֹא יְשַׁקֵּר וְלֹא יִנָּחֵם כִּי לֹא אָדָם הוּא לְהִנָּחֵם». The same holds below for "What Jeremiah discloses" (Jer 3:1 sets the law of Deut 24:1-4 beside YHWH's call to return) and "What 2 Peter discloses" (2 Pet 3:8 uses the words of Ps 90:4 to explain the delay of the promise). Each is to be read as a statement of what the later text does with the earlier words, as the record itself words it for Hos 11:9 ("What Hosea does with it"). No count or link changes.]
   - The first hearers of Numbers heard it only of Israel's blessing.
 - **Num 23:19 → Hos 11:9.** Hos.11.8a>L1, allusion, holds in Hos.P3.links.hold. The matrix argument says "probable, not shown". The wording at both ends: «לֹא אִישׁ אֵל» / «כִּי אֵל אָנֹכִי וְלֹא־אִישׁ»; «וְיִתְנֶחָם» / «נִחוּמָי» (11:8).
   - What Hosea does with it: in both places the contrast is the ground on which Israel is not destroyed. In Numbers it keeps Israel from the curse another seeks; in Hosea it keeps Ephraim from YHWH's own anger.
@@ -332,7 +334,7 @@ These are provisional judgements for the word studies.
 - BDB (openscriptures XML, library): the entries עִיר I and קָדוֹשׁ, used for the language only.
 - The Targums and Philo named in section 10.
 - The macula-hebrew and macula-greek tables, used to locate words only.
-- The web was used only to download three files into the library: Targum Jonathan on Hosea 11, Philo's Quod deus, and the SBLGNT apparatus of 2 Peter. Each was entered in the index. No request was refused.
+- The web was used only to download three files into the library: Targum Jonathan on Hosea 11, Philo's Quod deus, and the SBLGNT apparatus of 2 Peter. Each was entered in the index. No request was refused. [Corrected in review 2 by d04, 2027-01-02: Targum Jonathan on Hosea 11 was already in the library before this study (`sources/www.sefaria.org/api/texts/Targum_Jonathan_on_Hosea.11/index.json`, downloaded 2027-01-02 03:23 by s-U0156, INDEX.md). The rule on web sources is that a source already in the library is read from its local copy and never fetched again; the study fetched it again into the same path, and the index now has two rows for the one address. The Aramaic quoted in section 10 agrees with the file as it stands. Philo's Quod deus and the apparatus of 2 Peter were new to the library.]
 - No commentary or lexicon decided anything.
 
 ## 12. The matrix tested

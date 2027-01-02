@@ -46,3 +46,39 @@ HO-U0103-01 to 04 are sound. HO-U0103-01 (U0847 overlaps U0103 at Mark 6:34 and 
 The 74 lines of the phase are sound in their passages and spans except the three corrected above (Matt.26.55a, Matt.10.5a, Ps.80.2a), each answered by an appended line. The concept links on Exod.15.12a, Isa.56.3a, Jer.12.7a, Ezek.36.37a and Matt.25.31b, and the standing of John.10.7a>L1, wait on the register entries; the lines on Rev.2.26a, Rev.12.5a and Rev.19.14a wait on HO-U0103-04, as the study itself says.
 
 **Count for U0103:** corrections 5; readings added 2; register entries 4.
+
+---
+
+## U0280. God and not man, the Holy One in your midst («כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ»)
+
+**What was read.** Entry 21.1.2.2.1.2 (concept-list.md, line 2585), with its naming at 28.9 beneath U0064 and the parent U0279. Record (377 lines), notes, handed-on.jsonl (H1 to H5). The twelve counted passages in the original: Job 10:1-7; Ps 50:16-23; Num 23:18-20; 1 Sam 15:10-35; 2 Sam 24:10-17; Hos 11:1-12:1 (with 1:1; 5:14; 13:14; 14:5); Isa 55:6-11; Jer 3:1-14; 14:1-12; 1 Chr 21:13-15; 2 Pet 3:3-10; Rom 3:1-4. Of those set aside: 1 Sam 16:7; Job 9:32-33; Isa 31:3; Ezek 28:2, 9; Ps 78:38-39; 103:11-14; Isa 57:15-18; Mic 7:18; Isa 46:9; Mal 3:6; Exod 33:3, 5; Deut 6:15; Josh 24:19. CCAT Rahlfs for every Greek Old Testament quotation (all found, with Judith 8:16 and Sirach 2:18), and the Targum Jonathan file of Hosea 11 in the library. The links named in section 12 in the matrix and the Pass 3 link records of Hosea, 1 Samuel, 1 Chronicles, Jeremiah, 2 Peter and Romans. The 13 queue lines of the phase in 11 books. INDEX.md for the three files the study says it downloaded. The reference of facts for Job, 2 Peter and Psalms, and 2 Kgs 18:10 for the date of the fall of Samaria.
+
+**General judgement.** An exact study. Every quotation of Scripture stands in the edition as quoted, with the Ketiv of 2 Sam 24:14 marked; every Greek Old Testament quotation was found in CCAT; the Targum of Hos 11:9 agrees with the library's file. The study keeps the first hearers apart from later texts, reads the Targums and Philo as outside readings and tests them against the wording, and states its own tests of what counts (T1 to T3) and applies them openly, recording every passage it sets aside with the test it fails. It hands on its reading of the open disagreement with U0064 (H1) and of the scope (H2) and placement (H3) of the concept instead of closing them. The faults are of statement, not of reading: two claims in section 3 that the study's own quotations contradict, the date basis of Hos 11:9, the wording "discloses" for take-ups, the placing of the psalms, a re-fetch of a source already in the library, and concept links queued on passages whose scope is still before the council.
+
+### Plainly wrong (corrected)
+
+1. **Section 3, "Only the Greek of Num 23:19 adds «ὡς»".** The Greek of 1 Sam 15:29, quoted a few lines above, also has it («ὅτι οὐχ ὡς ἄνθρωπός ἐστιν»). Corrected: Num 23:19 and 1 Sam 15:29 have «ὡς» in the Greek; Hos 11:9 does not. No queue line carries the claim.
+2. **Section 3, "Where the contrast names God with a noun, the noun is אֵל".** That holds of the predications "God and not man" and "man and not God" (Num 23:19; Hos 11:9; Isa 31:3; Ezek 28:2, 9), not of the contrast as the study counts it: 2 Sam 24:14 and 1 Chr 21:13 set «בְיַד־יְהוָה» against «וּבְיַד־אָדָם», and Jer 14:9 names «יְהוָה» after «כְּאִישׁ», all counted as "named". Corrected by restricting the statement. No count changes.
+3. **Section 4, Hos 11:9 dated "before the fall of Samaria (Hos 1:1, the kings named)".** Hos 1:1 names «יְחִזְקִיָּה», in whose sixth year Samaria fell (2 Kgs 18:10), so it does not give that basis. The speech itself does (11:5-6, Assyria's rule and the sword still to come). Corrected.
+4. **Section 7, "What 1 Samuel discloses", "What Jeremiah discloses", "What 2 Peter discloses".** 1 Sam 15:29, Jer 3:1 and 2 Pet 3:8 take up Num 23:19, Deut 24:1-4 and Ps 90:4 for their own subjects and do not say what the earlier texts meant. By rule 6 of decisions-review1-d01 these are recorded as take-ups in the later text's words, as the study itself does for Hosea ("What Hosea does with it"). Corrected by a note; no link or count changes.
+5. **Section 2, the psalms placed at the book's position.** By rule 3 of decisions-review1-d01 a psalm is placed by its heading or content. Ps 50 is headed «מִזְמוֹר לְאָסָף», Ps 90 «תְּפִלָּה לְמֹשֶׁה», Ps 103 «לְדָוִד». The study's statements that the reference does not fix the order of Ps 50 against Hosea and of Ps 103 against Isaiah are true of the reference, but the headings give a basis from the text that it did not weigh. Both relations are observations, so nothing is queued. Corrected by a note.
+6. **Section 11, the sources "downloaded into the library".** Targum Jonathan on Hosea 11 was already in the library (downloaded 03:23 by s-U0156; INDEX.md), and the study fetched it again into the same path, contrary to the rule on web sources; the index now has two rows for the one address. The quotation agrees with the file. Corrected by a note in the record. The index was not changed: it belongs to the library, and the duplicate row is reported here.
+7. **Concept links queued beyond the entry (section 2; queues of eight passages).** The entry's Includes name Hos 11:9, Num 23:19, 1 Sam 15:29 and Isa 55:8-9, and its Books name Hosea. The study counts eight more passages on its own reading of the scope and hands that reading on (H2), as it should; but it queued concept links on all eight as though the matter were closed. A study records its reading of what lies beyond the entry and hands it on (decisions-review1-d07, R4; -d04, R5), and a link that rests on a handed-on matter is held until it is decided (rv1-d02-003, 2Kgs.11.1a). Corrected by a note in section 2, and one line appended to each of the eight queues (Job.10.1a, Ps.50.16a, 2Sam.24.10b, Jer.3.1a, Jer.14.7a, 1Chr.21.13a, 2Pet.3.8a, Rom.3.3a) holding the study's line until H2 is decided. The study's readings of the eight passages are kept in the record.
+
+### Left open by the text (readings added)
+
+None. The points the text leaves open (readings A to G; whom «קְדוֹשִׁים» designates in Hos 12:1; the tension of נחם) are recorded with their support.
+
+### Other findings (register)
+
+1. **rv2-d04-005.** Job 10:4-6 and 2 Pet 3:8-9 are counted though the difference they name is of sight and time, which the study's T3 excludes when it sets aside 1 Sam 16:7 and Job 9:32; and in Job 10 the contrast is the premise of Job's complaint, not the stated ground of God's act (T2).
+
+### The handed-on matters
+
+H1 to H5 are sound: each names its passages, gives the options with the wording that supports them and says what would settle it. H1 (the relation to U0064, judged by one member only) and H2 (scope; Books names Hosea only) are matters for the list and well founded. H3 rightly notes that the placement beneath U0279 fits the passages of mercy but not those of the word that stands. H4 (Hos 11:9 and Deut 6:15) states fairly that each shared element is common; the queue line on Hos.11.8a is framed as a proposal for the Hosea analyst, which agrees with H4. H5 joins U0185 item 3 and U0197. None is repeated in the register.
+
+### The queue lines
+
+The 13 lines are sound in passages, spans and wording. The two lines on Hos.11.8a are proposals, consistent with the record. The eight concept links named in correction 7 are held by appended lines; those on Num.23.18b, 1Sam.15.29a and Isa.55.6a, which the entry's Includes name, stand.
+
+**Count for U0280:** corrections 7; readings added 0; register entries 1.
