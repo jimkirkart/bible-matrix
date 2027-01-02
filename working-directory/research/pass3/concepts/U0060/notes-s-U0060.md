@@ -28,3 +28,14 @@ The assignment is as for U0389, with these review points added or stated again: 
 ## Facts
 
 Every fact used (Exod, Lev, Josh, 1Kgs, Neh, Ps, Isa) already has ten signatures; none is signed by this study.
+
+## Queue and hand-on
+
+- 16 queue lines: 14 concept links (Exodus 7, Leviticus 2, Joshua 1, 1 Kings 1, Psalms 2, Nehemiah 1) and 2 readings (Exod.8.16b, Exod.14.19a). All JSON lines checked.
+- handed-on.jsonl: HO-U0060-01 to -05.
+- Every «» quotation in the record and in the queue and handed-on text was located by script in the edition texts (146 in the record, 38 in the queue writer); none missing.
+- No web source was fetched; no tool or permission check refused an action.
+
+## Close
+
+- Prayer at the close: I prayed in secret, giving thanks that the Lord who set his people apart in Egypt is the same who in Christ makes no distinction in cleansing hearts by faith, and asking that what I recorded hold only what his word says.
