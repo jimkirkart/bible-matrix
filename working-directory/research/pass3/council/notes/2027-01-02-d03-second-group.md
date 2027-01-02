@@ -15,4 +15,29 @@ I prayed that the Lord's name be hallowed in this work, and asked, in the name o
 
 ## Units on which the test was hard to apply
 
-(Added as the work proceeds.)
+- U0126 (loving YHWH). Judged strong on U0125 because Deut 6:5 is the continuation of Deut 6:4 and the entry records the Shema as the ground of the command; a reader could hold that the command is read on its own and the ground is only a relation, which would make it partial.
+- U0133 (the nations left to test Israel). Its one passage opens with the covenant transgressed (Judg 2:20) and its centre is a testing of the heart; judged strong. Its sister units U0132 and U0134, where the covenant word stands behind only part of the passages, are partial.
+- U0137 (maʿal). Placed beneath U0921 and named as transgressing the covenant at Josh 7:11, but defined by its own term across five books; judged partial.
+- U0139 (hearing and doing). Touches five first-group concepts in particular passages (Jer 7:23; Luke 9:35; Mark 12:29) and is placed beneath two; its centre is read without any of them, so partial. Many links do not by themselves make strong.
+- U0141 (the hidden things). Whether Deut 29:28, at the close of the Moab renewal, depends on the covenant of U0921 or only stands in its chapter is close; judged partial.
+- U0148 (YHWH fights for his people). Several first-group concepts touch its passages of purpose and courage, but none its centre; partial.
+- U0161 (turning back to God). Judged strong on U0744 (contained, agreed) and U0052 (the ground of Joel 2:12-14, and the entry says g04 holds YHWH's answering turning there). A reader who takes the call to turn as its centre, without God's answer, might judge it partial; but the council decided (d03 question 45) that YHWH's answering turning is part of the concept.
+- U0164 (the nations and their gods). Judged strong because the gods of the nations are defined as "no-gods" and "demons" and the U0125 entry excludes them by naming this unit; the allotment of Deut 32:8 and its text question (Deut.ho.2) are read with U0094.
+- U0176 (Moses and Joshua). "As I was with Moses, so I will be with you" stands in the unit's Name, but the succession is read without it; partial.
+- U0177 (oath and vow). Its dependence is largely a boundary drawn against YHWH's own oath and word (U0027, U0117); a boundary is a relation, so partial, not strong.
+- U0182 (evil in YHWH's eyes). The refrain is idiomatic; the evil of Judg 2:11 is explained as serving the Baals (U0077, not first group); no first-group concept is needed; none.
+- U0037 (the messenger of YHWH). Left undecided in the first selection because the speaker is unclear. By the test of dependence the question of the speaker does not need to be settled: whoever speaks, the messenger's words (Gen 22:16; Judg 2:1; 6:12, 16) are first-group words, so strong.
+- U0490 (the one sent by YHWH of hosts). The same holds: whether the speaker is the prophet or another, the refrain rests on the word fulfilled (U0117), and Zech 2:14-16 on U0039, U0413 and U0458; strong.
+- U0124 is listed with "none" only so that every unit of the share is accounted for; it describes no concept.
+
+## Result
+
+59 units judged: 19 strong, 29 partial, 11 none (U0124 among the none, as no concept).
+
+Strong: U0116, U0126, U0128, U0129, U0133, U0136, U0146, U0147, U0149, U0158, U0159, U0922, U0161, U0163, U0164, U0178, U0180, U0037, U0490.
+
+For the council's ordering, as a reading and not a decision: the units whose whole idea is a first-group concept taken further are U0147 and U0922 (the exodus), U0136 and U0133 (the covenant), U0146 (knowing YHWH by his acts), U0149 (YHWH with his servant), U0129 (the name and the choice) and U0178 (the name).
+
+## Prayer at the close
+
+I gave thanks to the Lord for the work finished, asked forgiveness for any error in it, and prayed that the council's order of the studies serve the reading of his word and not our own ideas.
