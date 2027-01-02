@@ -232,3 +232,118 @@ Reason: Jesus suffered without the gate "that he might sanctify the people throu
 Dependence: strong.
 On: U0583, The temple of God and the spiritual house; U0606, Christ's giving of himself; U0522, The mercy of God.
 Reason: The entry overlaps with U0583 at 1 Pet 2:5 and records its relation to U0606: the service is made possible by the blood of Christ that cleanses the conscience (Heb 9:14, held by U0606) and is offered through him (Heb 13:15), and Rom 12:1 grounds it «διὰ τῶν οἰκτιρμῶν τοῦ θεοῦ».
+
+### U0692. The angels as servants, below the Son (οἱ ἄγγελοι)
+
+Dependence: strong.
+On: U0565, The Son of God: the Father and the Son; U0157, YHWH father to David's son; U0590, Christ seated at the right hand of God.
+Reason: The angels are defined against the Son (Heb 1:4-14), and the chapter is God's own words to the Son, "You are my Son" and "I will be to him a father" (Heb 1:5, whose bearing U0157 records) and "Sit at my right hand" (1:13, held by U0590); the entry cannot be read without those concepts.
+
+### U0693. The better things that God gives in the Son (κρείττων)
+
+Dependence: strong.
+On: U0565, The Son of God; U0027, God's oath; U0606, Christ's giving of himself.
+Reason: Every better thing is given in the Son (Heb 1:4), the better covenant rests on the oath sworn to the priest for ever (Heb 7:20-22, which U0027 holds), and the better sacrifices and the blood that speaks better than Abel's (9:23; 12:24) are Christ's self-giving; the concept cannot be read without them.
+
+### U0694. Holy and blameless before God: kept and presented without blame at the Lord's coming
+
+Dependence: strong.
+On: U0584, The calling of God; U0550, Salvation from God, and God our Saviour.
+Reason: The entry is recorded beneath U0584, and the choosing before the foundation of the world (Eph 1:4, held by U0584) is stated as the ground of the idea; it overlaps with U0550 at Jude 24-25, where the one who keeps and presents is «μόνῳ θεῷ σωτῆρι ἡμῶν».
+
+### U0695. Christ the firstfruits (ἀπαρχή) of them that are asleep
+
+Dependence: none.
+Reason: Its broader concept is the resurrection of the dead (U0377), not of the first group, and 1 Cor 15:20, 23 is read without a first-group concept.
+
+### U0696. The tent and the building from God: the mortal swallowed up of life
+
+Dependence: none.
+Reason: The earthly tent and the building from God (2 Cor 5:1-8) are read within the letter and beside the resurrection (U0377), without a first-group concept.
+
+### U0697. Gathered to the Lord, and with him for ever
+
+Dependence: none.
+Reason: The gathering at the coming (1 Thess 4:14, 17; 2 Thess 2:1) belongs beneath the coming of the Lord (U0542), not of the first group, and is read without a first-group concept.
+
+### U0698. Sons of light: once darkness, now light in the Lord
+
+Dependence: strong.
+On: U0371, Light and darkness.
+Reason: The entry is agreed narrower within U0371, whose entry holds Eph 5:8 and 1 Thess 5:5, so its centre, the believers' passing from darkness to light, is a form of that concept and cannot be read without it.
+
+### U0699. Watchfulness (γρηγορέω) for the coming of the Lord
+
+Dependence: partial.
+On: U0217, The judgement of God, and of Christ, according to works.
+Reason: The entry is recorded beneath U0217 for the parables of the servants, the virgins and the talents, which end in the master's reckoning (Matt 24:45-25:30); its centre, watching because the hour of the coming is not known, lies beneath the coming (U0542) and is read without U0217.
+
+### U0700. The measure of sins filled before judgement
+
+Dependence: strong.
+On: U0217, The judgement of God, and of Christ, according to works.
+Reason: Its only relation is beneath U0217, and its passage takes up God's own word to Abram that the iniquity of the Amorites is not yet full (Gen 15:16), the measure God waits for before judging, so it cannot be read apart from God's judgement.
+
+### U0701. Eternal destruction from the face of the Lord
+
+Dependence: strong.
+On: U0217, The judgement of God, and of Christ, according to works; U0166, Vengeance belongs to YHWH.
+Reason: The destruction is the end of those God judges (2 Thess 1:9), in a passage that U0217 holds (the righteous judgement of God, 1:5, and the repaying of 1:6), and it is stated as God "giving vengeance" (διδόντος ἐκδίκησιν, 1:8), the idea of Deut 32:35 that U0166 holds.
+
+### U0703. Faith, love and hope
+
+Dependence: none.
+Reason: The triad (1 Thess 1:3; Col 1:4-5; Phlm 5) is read with faith, love and hope, none of which is of the first group.
+
+### U0705. Love (ἀγάπη)
+
+Dependence: strong.
+On: U0606, Christ's giving of himself; U0675, The Father who sent the Son; U0565, The Son of God: the Father and the Son.
+Reason: The entry makes God's love the source and measure of his people's love, and God's love is shown in giving and sending his Son (John 3:16; Rom 5:8) and in the Father's love for the Son (John 3:35; 17:24); U0606 stands in its Contains field, so its source side cannot be read without those concepts.
+
+### U0707. The Spirit who reveals God; the spiritual and the natural (ψυχικός) man
+
+Dependence: partial.
+On: U0576, Hidden from them, and given to understand.
+Reason: The wisdom hidden and revealed to those who have the Spirit, which the wise of the world count folly (1 Cor 2:7-14), is the idea of the Father's hiding and revealing that U0576 holds (Matt 11:25; 16:17), but no record joins them, and the passage is read within 1 Corinthians.
+
+### U0708. The gifts given to each for the building up of the one body: the gifts of the one Spirit, and the gifts of the ascended Christ
+
+Dependence: partial.
+On: U0590, Christ seated at the right hand of God, exalted above every power.
+Reason: The gifts of Ephesians are those of the ascended Christ (Eph 4:8-10, with Ps 68:19), which U0590 holds; the gifts of the Spirit in 1 Corinthians, the centre of the entry, are read without it.
+
+### U0709. The Spirit given as pledge (ἀρραβών) and seal
+
+Dependence: none.
+Reason: The pledge and seal of 2 Cor 1:21-22 and 5:5 stand beneath the Spirit God has given (U0622), not of the first group, and are read without a first-group concept.
+
+### U0710. Obedience to the gospel and to the apostles' word
+
+Dependence: partial.
+On: U0166, Vengeance belongs to YHWH; U0217, The judgement of God, and of Christ.
+Reason: Those who do not obey the gospel meet God's vengeance at the Lord's coming (2 Thess 1:8), which rests on U0166 and U0217; the obedience to the apostles' word (3:4, 6, 14) is read without them.
+
+### U0711. The apostles' eyewitness testimony and the commandment of the Lord through them
+
+Dependence: strong.
+On: U0712, The beloved Son, named by the Father.
+Reason: U0712 stands in its Contains field, and what the apostles witnessed is the Father's voice naming his beloved Son on the holy mountain (2 Pet 1:16-18), so the central passage cannot be read without it.
+
+### U0713. The faithfulness of God (πιστὸς ὁ θεός)
+
+Dependence: partial.
+On: U0584, The calling of God.
+Reason: The entry is recorded beneath U0584 because 1 Thess 5:24 and 1 Cor 1:9 join God's faithfulness to his calling, but its own open disagreement (a) notes that 1 Cor 10:13, 2 Cor 1:18-20 and 2 Tim 2:13 state the faithfulness without calling, and the centre is read from those.
+
+### U0714. Counted worthy of the kingdom of God and of the calling
+
+Dependence: strong.
+On: U0584, The calling of God.
+Reason: The entry is recorded beneath U0584, and its passages count God's people worthy "of the calling" (2 Thess 1:11), taking up "God who calls you into his own kingdom and glory" (1 Thess 2:12), places U0584 holds; the concept cannot be read without that calling.
+
+### U0715. God's comfort (παράκλησις) in affliction
+
+Dependence: partial.
+On: U0522, The mercy of God; U0279, YHWH's compassion (רחם) on his people.
+Reason: The God of all comfort is named also "the Father of mercies" (2 Cor 1:3), and 2 Cor 7:6 takes up Isa 49:13, where YHWH's comfort is joined to his compassion on his afflicted; the centre, comfort in the apostles' affliction overflowing through Christ to others (1:4-5), is read without those concepts.
