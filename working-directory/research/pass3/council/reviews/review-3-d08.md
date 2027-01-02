@@ -95,3 +95,50 @@ Analyst s-U0110 (A11). Finished 2027-01-02, under the rules of reviews 1 and 2 (
 **Handed-on matters.** H01-H06 are sound. Each states its passages, options with support and what would settle it. H05 (the entry's Original terms give «וְהִכְרַתִּי» at Lev 23:30, where the edition reads «וְהַאֲבַדְתִּי») is a finding for the list and is right. H02 is the study's largest matter: eleven held links rest on it. The records of this file carry their number in the field "item", not "id"; that does not hinder them. I found no matter for the list that the study has not handed on.
 
 **Count for U0110:** corrections 1; readings added 1; register entries 1.
+
+---
+
+## U0063. The oath, the forty years and the death of the unbelieving generation
+
+Analyst s-U0063 (A13). The record and its queue lines were committed at 08:19-08:20 on 2027-01-02, before the first decision file of review 2 (08:20:49). The study cites the rules of review 1 and the practice of review-2-d04, not the decisions of review 2. I judge it against the rules of review 1 and the points from the first review in its assignment, and record apart what the later rules would change.
+
+**What I read.**
+- The study: record.md, notes-s-U0063.md, handed-on.jsonl (U0063.H1-H6), and its 23 queue lines of phase "concept study U0063" (numbers 4, deuteronomy 5, joshua 2, psalms 3, ezekiel 1, hebrews 4, 1-corinthians 3, john 1).
+- The entry: concept-list.md 5.2 (with its repeats at 27.1 and 135.6.1.2.1).
+- In the original (plain.md): Num 14:11-12, 20-23; John 6:49-50, 58; and every quoted span of the record in place, by script and by reading where a span is in doubt.
+- The Greek Old Testament (CCAT): Num 14:11-12.
+- The Pass 3 link records of deuteronomy, for Deut.1.34a>L0 and Deut.L.new.4 in every form the file uses; the matrix at Deut.1.34a.
+- The reference of facts: the dates of Jude, Hebrews, 1 Corinthians, John, Joshua, Ezekiel.
+
+**What holds.**
+- Every Hebrew and Greek quotation stands in plain.md or the CCAT text as quoted, apart from the one below. The SBLGNT marks are kept inside the spans of Jude 5 and 1 Cor 10. The Ketiv «וילונו» (Num 14:36) is marked. The apparatus entries are quoted as the library prints them.
+- The tests T1-T5 are set down before the count, and the exclusion of Moses' and Aaron's sentence is kept apart.
+- The gap in Num.P3.C.008 (Num.14.26b, the centre of the Includes, missing from its passage_ids) is found, and a concept link is queued. I checked the record: Num 14:29 is named in its passages but 14.26b is not in its passage_ids.
+- Deut.1.34a>L0 has no Pass 3 record in any form in `deuteronomy/pass3/links.jsonl` and no earlier queue line, and Deut.L.new.4 joins the same two ends. The queued line asking the keeper to keep one is sound.
+- The held passages that fail the tests (Miriam and Aaron) are kept at their place, marked, and handed on (H4); nothing is dropped.
+- Psalms are placed by heading or content with the basis stated (Ps 95 on the Greek heading, with the Hebrew's silence recorded in D3; Ps 78 by heading and content; Ps 106 by content, with 1 Chr 16:35-36 in D5).
+- No link is drawn between Jude, Hebrews and 1 Corinthians, which overlap in the reference (H2).
+- Josephus is cited with tier and library path, as testimony only.
+
+### Plainly wrong (corrected)
+
+1. **Section 2 (the Levites) and section 4 (Sinai): «כָּל־פְּקֻדֵיכֶם» (Num 14:29).** The edition reads «וְכָל־פְּקֻדֵיכֶם»: the quoted form, with the dagesh of the initial כּ, does not stand there, and the conjunction is left out without a mark. Passage 4 quotes the verse rightly.
+   - Corrected in the record at both places.
+   - No queue line quotes it.
+
+### Left open by the text (readings added)
+
+1. **D8, John 6:49.** The study counts it by T3 as the death of the wilderness generation. The text also admits the death of all the fathers who ate the manna, set against the life of the one who eats the bread from heaven (6:50, 58), with no sentence or unbelief named; «ἐν τῇ ἐρήμῳ» stands with the eating. On that reading it fails T3 and falls under the Excludes (the whole people). Added as D8. Its concept link is already held with H5.
+
+### Other findings (register)
+
+- **rv3-d08-003.** Num 14:11-12 is counted "by T5 through that link" (Jude 5), and its concept link is queued to stand. A passage is not linked on the ground of a later text alone (decisions-review1-d07, R3). Options: the link stands on the passage's own words; no link of its own (counted with the account of Num 14); or held on an open reading.
+
+**Under the later rules** (review 2, which the study did not have):
+- Decisions-review2-d07, rule 5 (four members agree): a concept link outside the Books stands where the passage meets the Description, Includes and Excludes as the list states them. Of the 17 links the study holds with H5, those whose own words meet the Description and that the entry does not place elsewhere would stand as queued: Deut 1:34-38, 1:39-40, 2:13-16; Josh 5:2-7; Ezek 20:11-17 (with its D4); 1 Cor 10:1-5, 10:11-13. Ps 95:7-11, Heb 3:7-11, 3:12-15 and 4:1-11 (which the entry places in U0105) and Ps 106:24-27 (in U0062) would stay held, as would those the study marks "weakly" (Josh 14:6-12; Ps 78:32-33; John 6:47-50) and Deut 1:29-33, whose T5 rests on the next block. The widening of the Books would be recommended for jim (rule 5; decisions-review2-d08, rule 6(b)-(c)). Nothing is changed here; the held lines stand until the council decides H5.
+- Decisions-review2-d07, rule 3: a count that turns on an open reading is held. This bears on John 6:49 (D8), whose line is already held, and on option 3 of rv3-d08-003.
+- Decisions-review2-d02, rule 3, and the assignment's point "Count a passage within an account ... only where its own words meet the test": this bears on Num 14:11-12 (rv3-d08-003) and on Num 14:36-38 (T3 "weakly", the plague on the spies, which the study says "is not the forty years' sentence"); the latter I leave as the study counts it, since T3 admits death in the wilderness told as fulfilment.
+
+**Handed-on matters.** H1-H6 are sound and carry their options and support. H5 is the largest: it holds 17 lines. H2 rightly keeps Jude and Hebrews without direction. I found no matter for the list that the study has not handed on.
+
+**Count for U0063:** corrections 1; readings added 1; register entries 1.

@@ -109,7 +109,7 @@ In Jude a people once saved out of Egypt is afterwards destroyed for unbelief: �
 - **Num.20.1a** (Num 20:1). «וַתָּמָת שָׁם מִרְיָם וַתִּקָּבֵר שָׁם». Miriam dies at Kadesh. No ground or sentence is named.
 - **Num.20.22b** (Num 20:22-29). «כִּי לֹא יָבֹא אֶל־הָאָרֶץ … עַל אֲשֶׁר־מְרִיתֶם אֶת־פִּי לְמֵי מְרִיבָה» (20:24). Aaron's exclusion is for Meribah, a different ground.
 - **Num.33.37a** (Num 33:37-39). «וַיָּמָת שָׁם בִּשְׁנַת הָאַרְבָּעִים לְצֵאת בְּנֵי־יִשְׂרָאֵל מֵאֶרֶץ מִצְרַיִם» (33:38). Aaron's death is dated in the fortieth year. The date names the span, not the sentence.
-- The Levites were not counted among the sons of Israel («לֹא הָתְפָּקְדוּ בְּתוֹכָם», Num 1:47; 26:62). The sentence of 14:29 falls on «כָּל־פְּקֻדֵיכֶם».
+- The Levites were not counted among the sons of Israel («לֹא הָתְפָּקְדוּ בְּתוֹכָם», Num 1:47; 26:62). The sentence of 14:29 falls on «כָּל־פְּקֻדֵיכֶם». *Corrected in review 3 by d08, 2027-01-02.* The edition reads «וְכָל־פְּקֻדֵיכֶם» (Num 14:29), with the conjunction and without the dagesh of the quoted form; the quotation «כָּל־פְּקֻדֵיכֶם» does not stand in the edition. Reason: the assignment, "Quote every Hebrew and Greek word exactly as the edition prints it, marking ... any omission". The earlier wording is kept. No queue line quotes it.
 
 ### Deuteronomy (1406 BC)
 
@@ -275,7 +275,7 @@ In Jude a people once saved out of Egypt is afterwards destroyed for unbelief: �
 
 ## 4. Timeline
 
-1. **Sinai.** The counting from twenty years upward (Num 1; 14:29 «כָּל־פְּקֻדֵיכֶם»).
+1. **Sinai.** The counting from twenty years upward (Num 1; 14:29 «כָּל־פְּקֻדֵיכֶם»). *Corrected in review 3 by d08, 2027-01-02.* The edition reads «וְכָל־פְּקֻדֵיכֶם» (Num 14:29), with the conjunction and without the dagesh of the quoted form; the quotation «כָּל־פְּקֻדֵיכֶם» does not stand in the edition. Reason: the assignment, "Quote every Hebrew and Greek word exactly as the edition prints it, marking ... any omission". The earlier wording is kept. No queue line quotes it.
 2. **Kadesh.** The unbelief (Num 14:11; Deut 1:32), and the oath and sentence (Num 14:21-35; Deut 1:34-40). The spies die by plague (14:37).
 3. **The thirty-eight years from Kadesh to the brook Zered** (Deut 2:14). In their course Miriam dies (Num 20:1), and Aaron dies in the fortieth year (Num 33:38). These are held, not counted.
 4. **The plains of Moab.** The second count: not a man left but Caleb and Joshua (Num 26:64-65). The warning to Reuben and Gad (Num 32:8-15). Moses' retelling (Deut 1:34-40; 2:14-16).
@@ -371,6 +371,8 @@ Each link was looked up in the matrix, in the book's Pass 3 `links.jsonl` (holds
 - **D5. The setting of Ps 106:47-48.** It is placed in the exile by its content. 1 Chr 16:35-36 sets it in David's time: «וְקַבְּצֵנוּ וְהַצִּילֵנוּ מִן־הַגּוֹיִם».
 - **D6. Num 14:16.** The Hebrew reads «וַיִּשְׁחָטֵם בַּמִּדְבָּר»; LXX reads «κατέστρωσεν αὐτοὺς ἐν τῇ ἐρήμῳ». 1 Cor 10:5 «κατεστρώθησαν … ἐν τῇ ἐρήμῳ» has the Greek verb. In Numbers the words are what the nations would say if YHWH killed the people. In 1 Corinthians they are the event.
 - **D7. Jude 5.** «Ἰησοῦς» (NA28, SBLGNT) against «κύριος» (WH, Treg) and «ὁ κύριος» (NIV, RP). «ὑμᾶς ἅπαξ» (NA28, RP) against «ἅπαξ ὑμᾶς» (NIV), «ἅπαξ» (WH, Treg), «ὑμᾶς» (NA27) and NA27's «ὁ κύριος ἅπαξ». H1.
+- **D8. John 6:49.** *Added in review 3 by d08, 2027-01-02.* Passage 26 counts John 6:49 by T3 ("that generation ... dies ... in the wilderness"), with the book's link John.6.47a>L2 → Num 14:35. The text leaves another reading open. (a) The study's: the fathers who died are the wilderness generation of Num 14:35, whose death Jesus names. Support: «ἐν τῇ ἐρήμῳ» and the link the John analyst completed. (b) The death of all the fathers who ate the manna, set against the life of the one who eats the bread from heaven, with no sentence and no unbelief named. Support: «ἐν τῇ ἐρήμῳ» stands with «ἔφαγον ... τὸ μάννα» inside one variation unit («⸂ἐν τῇ ἐρήμῳ τὸ μάννα⸃»), not with «ἀπέθανον»; 6:50 «ἵνα τις ἐξ αὐτοῦ φάγῃ καὶ μὴ ἀποθάνῃ» and 6:58 «οὐ καθὼς ἔφαγον οἱ ⸀πατέρες καὶ ἀπέθανον· ὁ τρώγων τοῦτον τὸν ἄρτον ⸀ζήσει εἰς τὸν αἰῶνα» set death against life for ever; and the fathers who ate the manna include those who entered the land, so that on this reading the saying is of the whole people, which the entry's Excludes set outside the concept. On reading (b) the passage fails T3 and falls under the Excludes. Its concept link (john/queue.jsonl, line 108) is already queued as held with H5; it rests on reading (a) as well.
+
 
 ---
 
