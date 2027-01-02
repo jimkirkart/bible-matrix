@@ -106,6 +106,8 @@ The count also excludes two items within entries:
 - Jer 23:1-2 (the shepherds who fail), which is counted to U0103.
 - Ps 28:9, which is held for matter 1. Its anointed is in 28:8.
 
+> **Corrected in review 1 by d07, 2027-01-02.** The two lists above do not match the entries. The count of 18 is right, but the two whole entries not counted are entry 2 (Ps 28:9, held for matter 1) and entry 11 (Nah 3:18). Zech 11:16-17 is not an entry of its own: it stands within entry 16 with Zech 13:7, which is counted. So the items set aside within entries are Jer 23:1-2 (entry 12) and Zech 11:16-17 (entry 16). Reason: entry 2 is headed "Ps 28:9" alone and entry 16 is headed "Zech 11:16-17; 13:7" (section 3). The count itself is unchanged.
+
 ## 4. The passages that most plainly show the concept
 
 - 2 Sam 5:2; 7:7-8.
@@ -203,6 +205,20 @@ In the order of writing:
 - The study records the two readings side by side. On either reading, the office of shepherding YHWH's people was given by YHWH before David, to those who judged Israel.
 
 (c) **2 Sam 5:2, written text and read text.** The written text is «הייתה מוציא והמבי»; the read text is «הָיִיתָ הַמּוֹצִיא וְהַמֵּבִיא», as 1 Chr 11:2 has. This is a matter of spelling; the sense is the same.
+
+(d) **Added in review 1 by d07, 2027-01-02. What "the one who led out and brought in" (2 Sam 5:2) refers to.**
+- **The study's reading.** The words take up Num 27:17 «וַאֲשֶׁר יוֹצִיאֵם וַאֲשֶׁר יְבִיאֵם» (section 5, item 1; queued on 2Sam.5.1a).
+- **The other reading.** In their immediate context the tribes speak of the past: «גַּם־אֶתְמוֹל גַּם־שִׁלְשׁוֹם בִּהְיוֹת שָׁאוּל מֶלֶךְ עָלֵינוּ אַתָּה הייתה מוציא והמבי אֶת־יִשְׂרָאֵל». Samuel has already told of that time: «וַיְשִׂמֵהוּ לוֹ שַׂר־אָלֶף וַיֵּצֵא וַיָּבֹא לִפְנֵי הָעָם» (1 Sam 18:13) and «כִּי־הוּא יוֹצֵא וָבָא לִפְנֵיהֶם» (18:16). On this reading the clause recalls David's leading of Israel in war under Saul, and the pair is the common one for a leader in war (Deut 31:2; Josh 14:11). That is the same ground the study gives for setting aside 1 Sam 8:20 as a link (section 5, item 3).
+- **Support for the study's reading.** 2 Sam 5:2 has the causative pair (הַמּוֹצִיא וְהַמֵּבִיא), as Num 27:17 has (יוֹצִיאֵם ... יְבִיאֵם), where 1 Sam 18:13, 16 have the simple pair. Num 27:17 and 2 Sam 5:2 (with 1 Chr 11:2) join the pair to shepherding; 1 Sam 18:13, 16 do not.
+- **Support for the other reading.** The clause is dated by its own words to Saul's reign, and the book itself narrates the going out and coming in it recalls.
+- **Not exclusive.** Both readings can stand: the clause can recall 1 Sam 18 and also be worded after Num 27:17. The text does not decide how much weight the allusion bears.
+
+(e) **Added in review 1 by d07, 2027-01-02. The rod of iron: "shepherd" or "break" (Rev 12:5; 19:15; Ps 2:9).**
+- **The study's reading.** Revelation shows the king shepherding the nations, after Rahlfs Ps 2:9 «ποιμανεῖς αὐτοὺς ἐν ῥάβδῳ σιδηρᾷ» (section 3, item 20).
+- **The Hebrew.** The Masoretic text of Ps 2:9 reads «תְּרֹעֵם בְּשֵׁבֶט בַּרְזֶל כִּכְלִי יוֹצֵר תְּנַפְּצֵם». As pointed, the verb is from רעע, "you shall break them", which the second half repeats ("you shall dash them in pieces like a potter's vessel"). The Greek reads the same consonants as רעה, "shepherd". The record does not state this.
+- **Support for "shepherd" in Revelation.** Revelation uses ποιμαίνω, the verb of Matt 2:6 and of the Greek 2 Sam 5:2, and 7:17 uses it of the Lamb who shepherds his own (ποιμανεῖ αὐτούς).
+- **Support for "rule in judgement" or "break".** In Rev 19:15 the verb stands between «ἵνα ἐν αὐτῇ πατάξῃ τὰ ἔθνη» and «πατεῖ τὴν ληνὸν τοῦ οἴνου τοῦ θυμοῦ», and in Rev 2:27 it is followed by «ὡς τὰ σκεύη τὰ κεραμικὰ συντρίβεται». Its objects are the nations, not "my people". On this reading the verb carries the sense of the Hebrew of Ps 2:9, and these passages show the king's rule over the nations in judgement, not his shepherding of YHWH's people.
+- **Left open.** Which sense ποιμαίνω has in Revelation is for the word study of ποιμαίνω. Whether these passages belong to the concept is entered in the dispute register (rv1-d07-001).
 
 ## 11. Outside sources and writings of the period
 
