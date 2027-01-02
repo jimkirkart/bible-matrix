@@ -398,3 +398,56 @@ Member's judgement: strong.
 Review: confirmed.
 Rank: 2.
 Reason: The powers are defined in the name by their place toward Christ, created in him (Col 1:16, which U0815 includes), under him «ὑπεράνω πάσης ἀρχῆς καὶ ἐξουσίας» (Eph 1:21, within U0590's Eph 1:20-22) and disarmed at the cross (Col 2:15); the placement is beneath U0792, so rank 2.
+
+### U0795. The church, the body of Christ: ye are the body of Christ, and members in particular; he is the head of the body
+
+Member's judgement: partial.
+Review: partial.
+Reason: The body with many members (1 Cor 12:12-27) is read by itself, and the entry says the head is "a development within the one idea"; Eph 1:22-23 (U0590), the temple of Eph 2:21 (U0583) and the one bread of 1 Cor 10:16-17 are strands, and the placement is beneath U0792.
+
+### U0798. The unity of the Spirit: one body, one Spirit, one Lord, one God and Father of all; that they may be one
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The unit is recorded as grounded in U0851 at John 17:21-22, «ἵνα ὦσιν ἓν καθὼς ἡμεῖς ἕν», and its Ephesians centre grounds the unity in «εἷς κύριος ... εἷς θεὸς καὶ πατὴρ πάντων» (Eph 4:5-6), the confession of U0739; the grounding is expressly "not a placement" (d02, section 73), so rank 2.
+
+### U0800. God the Father (ὁ θεὸς καὶ πατήρ): the Father of our Lord Jesus Christ, out of whom every fatherhood is named
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The concept is God as «ὁ θεὸς καὶ πατὴρ τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ» (Eph 1:3), and the entry excludes "the Father apart from the Son", so it cannot be read without the Father and the Son of U0565; U0801 stands beneath it (Contains), which does not count for it, and it has no placement, so rank 2.
+
+### U0804. Buried with him, raised with him, made alive with him, seated with him (συνετάφημεν ... συνηγέρθητε ... συνεζωοποίησεν ... συνεκάθισεν); if we died with him we shall live with him, if we endure we shall reign with him
+
+Member's judgement: strong.
+Review: partial.
+Reason: The centre, baptism into Christ's death and life with him (Rom 6:3-11; Col 2:12-13), is read with U0667 (in Christ), beneath which it stands (disputed), and with U0548; only the seating with him (Eph 2:6; Col 3:1) takes up U0590's words, and the dying with him is death to sin, not U0606's death "for us".
+
+### U0923. A kingdom and priests to God (βασιλεία, ἱερεῖς): the reign of the redeemed
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The description grounds the kingdom and priests in Christ "who loosed his people from their sins by his blood and bought them for God" (Rev 1:5-6; 5:9-10), the ransom of U0606, and the title is YHWH's word at Sinai, «מַמְלֶכֶת כֹּהֲנִים» (Exod 19:6); the placement is beneath U0548, so rank 2.
+
+### U0807. He which hath begun a good work in you will perform it (ὁ ἐναρξάμενος ἐν ὑμῖν ἔργον ἀγαθὸν ἐπιτελέσει)
+
+Member's judgement: strong.
+Review: partial.
+Reason: The entry records only that it "lies near" U0584, with no placement, and its centre, God's beginning and completing the good work and his working of the willing and the working (Phil 1:6; 2:12-13), is read from Philippians; the εὐδοκία it shares with Eph 1:5, 9 is a likeness of wording.
+
+### U0813. Whose names are in the book of life (ὧν τὰ ὀνόματα ἐν βίβλῳ ζωῆς)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: It stands directly beneath U0580 [agreed], into which the book of life was joined (d12, question 14), and its passages include YHWH's word «מִי אֲשֶׁר חָטָא־לִי אֶמְחֶנּוּ מִסִּפְרִי» (Exod 32:33).
+
+### U0816. Put off the old man, put on the new man (ἀπεκδυσάμενοι τὸν παλαιὸν ἄνθρωπον ... ἐνδυσάμενοι τὸν νέον / τὸν καινὸν ἄνθρωπον), created according to God and renewed after the image of the Creator
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: It stands directly beneath U0815 [recorded: g10:E91], which holds its central verse, «κατ’ εἰκόνα τοῦ κτίσαντος» (Col 3:10), in its own description and original terms.
