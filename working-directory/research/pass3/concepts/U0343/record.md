@@ -116,7 +116,7 @@ Number of passages: 20 entries. 18 are counted as passages of the concept or of 
    - «ἐκ σοῦ γὰρ ἐξελεύσεται ἡγούμενος» / «מִמְּךָ לִי יֵצֵא לִהְיוֹת מוֹשֵׁל».
    - «ὅστις ποιμανεῖ τὸν λαόν μου τὸν Ἰσραήλ» is Rahlfs 2 Sam 5:2 «σὺ ποιμανεῖς τὸν λαόν μου τὸν ισραηλ», with «ἡγούμενον» there.
    - Matthew thus reads Mic 5:3 «וְרָעָה» by the words of David's commission.
-2. **John 7:42 → Mic 5:1 with 2 Sam 7:12 and 1 Sam 17:12.** Back-reference: «ἐκ τοῦ σπέρματος Δαυίδ» / «אֶת־זַרְעֲךָ»; «ἀπὸ Βηθλέεμ τῆς κώμης ὅπου ἦν Δαυίδ» / «מִבֵּית לֶחֶם יְהוּדָה» (1 Sam 17:12).
+2. **John 7:42 → Mic 5:1 with 2 Sam 7:12 and 1 Sam 17:12.** Back-reference: «ἐκ τοῦ σπέρματος Δαυίδ» / «אֶת־זַרְעֲךָ»; «ἀπὸ Βηθλέεμ τῆς κώμης ὅπου ἦν Δαυίδ» / «מִבֵּית לֶחֶם יְהוּדָה» (1 Sam 17:12). [Decided in review 1 by d04, 2027-01-02 (rv1-d06-008): the matrix has no link from John 7:42 to 1 Sam 17:12, and none is proposed. The link that stands is John.7.40a>L2 → 1 Sam 16:1 «יִשַׁי בֵּית־הַלַּחְמִי» (john/pass3/links.jsonl, completed as "citation (by the crowd)", with the span «τῆς κώμης ὅπου ἦν Δαυίδ»). The record names that link in place of 17:12. "The village where David was" names the town of David's family without marking one verse: 1 Sam 16:1, 4; 17:12, 15 and 20:6 («בֵּית־לֶחֶם עִירוֹ») all state it. 1 Sam 17:12 is therefore an observation beside L2, not a further link.]
 3. **Mic 5:1 → 1 Sam 17:12.** Allusion (Mic.4.14a>L1): «בֵּית־לֶחֶם אֶפְרָתָה» / «אֶפְרָתִי ... מִבֵּית לֶחֶם יְהוּדָה».
 4. **Mic 5:1-3 → 2 Sam 5:2.** Allusion (Mic.5.3a>P3.8, recorded "possible"): «לִהְיוֹת מוֹשֵׁל בְּיִשְׂרָאֵל ... וְרָעָה» / «אַתָּה תִרְעֶה אֶת־עַמִּי אֶת־יִשְׂרָאֵל וְאַתָּה תִּהְיֶה לְנָגִיד». The study judges it probable: the office (ruler over Israel) and the verb (shepherd) are both David's commission, and Matthew joins the two texts (item 1). Queued.
 5. **Mic 5:3 → 1 Sam 2:10.** Proposed allusion, possible: «וְרָעָה בְּעֹז יְהוָה ... עַד־אַפְסֵי־אָרֶץ» / «יָדִין אַפְסֵי־אָרֶץ וְיִתֶּן־עֹז לְמַלְכּוֹ».
@@ -202,12 +202,14 @@ The Micah record names Targum Jonathan at Mic 5:1 (H-Mic-03). This study did not
    - g02's objection, that U0189 is David and the king's office and U0343 a promised ruler, shows only that U0343 is a narrower, particular instance, which is what "beneath" records.
    - Matt 2:6 writes 2 Sam 5:2 into the quotation of Mic 5:1.
    - The dispute can be closed as "recorded".
+   - *Decided in review 1 by d04, 2027-01-02 (rv1-d06-007, for the list):* the sentence above is the study's reading, not a closing. The placement beneath U0189 stays disputed until the standing council decides and the project director approves. d04 recommends option (a), U0343 beneath U0189 as well as beneath U0096 (a concept may belong to more than one broader concept; specification, "Concepts"). Mic 5:1-3 gives the ruler U0189's commission in its words: «מוֹשֵׁל בְּיִשְׂרָאֵל» and «וְעָמַד וְרָעָה בְּעֹז יְהוָה» against 2 Sam 5:2 «אַתָּה תִרְעֶה אֶת־עַמִּי אֶת־יִשְׂרָאֵל וְאַתָּה תִּהְיֶה לְנָגִיד». Matt 2:6 writes «ὅστις ποιμανεῖ τὸν λαόν μου τὸν Ἰσραήλ» into the quotation. That U0343 is a promised ruler makes it a narrower instance, which is what "beneath" records (g02.E090's objection).
 3. **Mic 2:13 (H-Mic-02): is the king YHWH or a king beside him?** YHWH.
    - The clause «וַיַּעֲבֹר מַלְכָּם לִפְנֵיהֶם וַיהוָה בְּרֹאשָׁם» is a parallel pair, in which the second line names the king of the first.
    - Micah's next use of the verb is «וּמָלַךְ יְהוָה עֲלֵיהֶם» (4:7). In 2:12 the gatherer is YHWH («אָסֹף אֶאֱסֹף»).
    - Rahlfs' «ὁ δὲ κύριος ἡγήσεται αὐτῶν» does not change the pairing.
    - 2:13 therefore belongs to U0342, and is excluded from U0343. The human ruler of 5:1-3 is the one who shepherds «בְּעֹז יְהוָה», under that King.
    - The reading of 2:13 as a human king beside YHWH is kept as divergent.
+   - *Decided in review 1 by d04, 2027-01-02 (rv1-d06-007):* H-Mic-02 is not closed. Who "their king" of Mic 2:13 is turns on what the passage means, and the text admits both readings: YHWH, as in this matter, or a human king with YHWH at the head, as in section 10 (e). Both are recorded with their support. The matter is handed on to the standing council as HO-U0343-02. The study's line at Mic.2.12a, "H-Mic-02 may be closed", is already answered by d06's appended line, which keeps the matter open. 2:13 stays excluded from the count until the matter is decided.
 4. **The sense of «וּמוֹצָאֹתָיו מִקֶּדֶם מִימֵי עוֹלָם» (H-Mic-03).**
    - *What Micah's own words show: an ancient origin.* The ruler's origins go back to ancient days, to the line and town of David:
      - Micah uses «כִּימֵי עוֹלָם» and «מִימֵי קֶדֶם» of Israel's past (7:14, 20);
