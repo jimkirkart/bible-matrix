@@ -38,3 +38,15 @@ Pulled first; the review 3 corrections stand and were not touched: U0675 (d01: t
 
 - `handed-on.jsonl`: H1-H11, written by `/home/user/scratch/study-03/u0565_h.py` from text I composed; every line parses; its Greek spans pass `strict.py`.
 - Queue: 145 lines appended by `/home/user/scratch/study-03/u0565_q.py` to 16 books' `queue.jsonl`: 135 concept links (27 in the Books: Luke 5, Matthew 21, Mark 1; 108 outside the field: John 65, 1 John 13, Romans 6, Revelation 6, Acts 3, 2 Corinthians 3, 1 Corinthians 2, Ephesians 2, Galatians 2, 2 John 2, Colossians 2, 1 Peter 1, 1 Thessalonians 1, each naming H1) and 10 span corrections to the merged records (Luke 5, Matthew 3, Mark 2). The diff is 145 additions, 0 deletions; every queue file parses; the only spans `strict.py` flags in the added lines are the earlier wordings being corrected.
+
+## Reference of facts
+
+Signed 2John (s-U0565, 2027-01-02 11:10; commit dcb84e87), after verifying it from the library: Irenaeus, Against Heresies 3.16.8 (newadvent 0103316) quotes 2 John 7-8 as the words of the Lord's disciple "in his Epistle already mentioned", and Against Heresies 3.3.4 (newadvent 0103303) gives John at Ephesus until the times of Trajan, the end of the range 30-117. The fact now stands at 3 analysts. Not signed: John (A10 signed as s-U0196), 1John (A10 signed as s-U0675), Col and 1Thess (not verified; their positions are not used in the record). The other books used stand at 10 or more analysts.
+
+## Next concept
+
+U0851 (I and the Father are one; the Father is in me and I in the Father), number 83, waiting, beneath this entry: it is the waiting concept on which this reading bears most directly (record, section 12).
+
+## Prayer at the close
+
+I prayed in secret at the close, giving thanks for the work and for the Son whom the Father has given, asking forgiveness for any error in it and that none should stand in the reading of his word, and asking wisdom for the council in the matters handed on, in the name of Jesus.
