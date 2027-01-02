@@ -4,7 +4,7 @@ Analyst: s-U0107 (Claude Opus 5.5). Date: 2027-01-02. Clone: /home/user/analysts
 
 ## Why U0107 was taken up after U0070
 
-This analyst finished U0070 (Approach to the holy) as s-U0070. Its final message named U0107 as the waiting concept on which that reading bore most directly: the description of U0107 rests on Lev 15:31 («וְלֹא יָמֻתוּ בְּטֻמְאָתָם בְּטַמְּאָם אֶת־מִשְׁכָּנִי»), which stands in U0070's Includes and was counted there, and the U0070 study had read the passages of the approach in uncleanness (Lev 12:4; 15:31; 22:3; Num 5:2-3; 9:6-13; 19:13, 20; 2 Chr 23:19; 30:17-20) and handed on their relation to U0107 (U0070 H09). The coordinator then assigned U0107. Each passage is read again here for this concept, with its own tests; the U0070 and U0064 records are used for what they found, not as decisions. Facts signed as s-U0280 (Job, 2 Peter) and as s-U0064 (Joel, Habakkuk, Malachi, 1 John, 1 Timothy) are not signed again; s-U0070 signed none.
+This analyst finished U0070 (Approach to the holy) as s-U0070. Its final message named U0107 as the waiting concept on which that reading bore most directly: the description of U0107 rests on Lev 15:31 («וְלֹא יָמֻתוּ בְּטֻמְאָתָם בְּטַמְּאָם אֶת־מִשְׁכָּנִי»), which stands in U0070's Includes and was counted there, and the U0070 study had read the passages of the approach in uncleanness (Lev 12:4; 15:31; 22:3; Num 5:2-3; 9:6-13; 19:13, 20; 2 Chr 23:19; 30:17-20) and handed on their relation to U0107 (U0070 H09). The coordinator then assigned U0107. Each passage is read again here for this concept, with its own tests; the U0070 and U0064 records are used for what they found, not as decisions. Facts signed as s-U0280 (Job, 2 Peter) and as s-U0064 (Joel, Habakkuk, Malachi, 1 John, 1 Timothy) are not signed again; s-U0070 signed none.
 
 ## Prayer at the start
 
@@ -41,8 +41,8 @@ The tests are stated in the record, section 1: T1 the state named (clean or uncl
 ## Facts
 
 Three books with fewer than ten signatures were signed, after reading each testimony against the text (commit 0f8479e2, 08:03 UTC):
-- Ecclesiastes (970-931 BC): 1:1 «דִּבְרֵי קֹהֶלֶת בֶּן־דָּוִד מֶלֶךְ בִּירוּשָׁלִָם» and 1:12 «אֲנִי קֹהֶלֶת הָיִיתִי מֶלֶךְ עַל־יִשְׂרָאֵל בִּירוּשָׁלִָם» say what the testimony quotes; the narrator speaks of Qoheleth in the third person and in the past in 12:9-10 («וְיֹתֵר שֶׁהָיָה קֹהֶלֶת חָכָם»). The testimony rightly says the text does not name Solomon. Signatures now 6.
-- Haggai (520 BC): 1:1, 1:15, 2:10 name «בִּשְׁנַת שְׁתַּיִם לְדָרְיָוֶשׁ» and 2:1, 2:20 stand within it; Ezra 5:1 and 6:14 name Haggai's prophesying. Signatures now 9.
+- Ecclesiastes (970-931 BC): 1:1 «דִּבְרֵי קֹהֶלֶת בֶּן־דָּוִד מֶלֶךְ בִּירוּשָׁלִָם» and 1:12 «אֲנִי קֹהֶלֶת הָיִיתִי מֶלֶךְ עַל־יִשְׂרָאֵל בִּירוּשָׁלִָם» say what the testimony quotes; the narrator speaks of Qoheleth in the third person and in the past in 12:9-10 («וְיֹתֵר שֶׁהָיָה קֹהֶלֶת חָכָם»). The testimony rightly says the text does not name Solomon. Signatures now 6.
+- Haggai (520 BC): 1:1, 1:15, 2:10 name «בִּשְׁנַת שְׁתַּיִם לְדָרְיָוֶשׁ» and 2:1, 2:20 stand within it; Ezra 5:1 and 6:14 name Haggai's prophesying. Signatures now 9.
 - Titus (AD 62-68, tradition): 1:1 names Paul, 1:4 Titus, 1:5 «ἀπέλιπόν σε ἐν Κρήτῃ», 3:12 Nicopolis, as the testimony says; the years rest on the tradition the testimony names, which the text neither gives nor contradicts. Signatures now 6.
 Colossians (6) and Galatians (9) were not signed, for this study does not use them as counted books. Books signed before by this analyst (Job, 2 Peter; Joel, Habakkuk, Malachi, 1 John, 1 Timothy) were not signed again.
 
