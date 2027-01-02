@@ -133,6 +133,7 @@ Psalm 136, with no date by heading or content:
 - **1 Kgs 8:53 takes up Lev 20:26.**
   - Wording: «הִבְדַּלְתָּם לְךָ ... כַּאֲשֶׁר דִּבַּרְתָּ בְּיַד מֹשֶׁה» / «וָאַבְדִּל אֶתְכֶם מִן־הָעַמִּים לִהְיוֹת לִי».
   - Link status: held (1Kgs.8.52a>L0 → Lev.20.26, back-reference). The text itself points back, in «כַּאֲשֶׁר דִּבַּרְתָּ בְּיַד מֹשֶׁה».
+  - Corrected in review 3 by d03, 2027-01-02. The link was corrected in the Pass 3 reading of 1 Kings (1-kings/pass3/links.jsonl, 1Kgs.P3.L.052, "corrected (kind retyped; spans set)"): its kind is now "citation", certainty "certain", and its earlier end now names Lev 20:24 «אֲשֶׁר־הִבְדַּלְתִּי אֶתְכֶם מִן־הָעַמִּים» beside Lev 20:26. The words "back-reference" above give the Pass 2 kind printed in the matrix. Reason: the Pass 3 link record supersedes the matrix (decisions-review1-d04, R8; the first point of the assignment). No queue line is needed: the link already stands so.
 - **Observations (no link queued).**
   - Lev 20:24, 26 «מִן־הָעַמִּים» and Exod 33:16 «מִכָּל־הָעָם אֲשֶׁר עַל־פְּנֵי הָאֲדָמָה» name the same act with different verbs. No wording is shared beyond the preposition.
   - Deut 7:6 and 14:2 «מִכֹּל הָעַמִּים אֲשֶׁר עַל־פְּנֵי הָאֲדָמָה» share the phrase of Exod 33:16, but they name choosing («בָּחַר»). Exodus and Deuteronomy overlap in the reference of facts, and no text gives a direction, so the relation is recorded as an observation only.
@@ -141,12 +142,14 @@ Psalm 136, with no date by heading or content:
   - It takes up Exod 12:23 («וְלֹא יִתֵּן הַמַּשְׁחִית») and 14:29 and names both sides.
   - It gives the acts to faith. God is not named as the one acting, so it is not counted (section 9 C).
   - What Hebrews discloses is that the sparing came to those who kept the Passover by faith. The first hearers of Exodus heard of the blood as the sign YHWH would see (12:13).
+  - Corrected in review 3 by d03, 2027-01-02. Heb 11:28 reads «πίστει πεποίηκεν τὸ πάσχα καὶ τὴν πρόσχυσιν τοῦ αἵματος, ἵνα μὴ ὁ ὀλοθρεύων τὰ πρωτότοκα θίγῃ αὐτῶν». The verb is singular, and its subject is Moses, the subject of 11:23-27. Hebrews gives the keeping of the Passover and the sprinkling of the blood to Moses' faith, with the purpose that the destroyer should not touch "them", the firstborn of Israel. It gives the crossing of the sea to the faith of those who crossed («πίστει διέβησαν», 11:29). It does not say that the sparing came to "those who kept the Passover by faith". Reason: what later Scripture discloses is stated in the later text's own words (decisions-review1-d01, rule 6), and the sentence above gives to the people the faith that 11:28 gives to Moses. No queue line carries the sentence.
 - **Later Scripture: "no distinction".**
   - Acts 15:9 «καὶ ⸀οὐθὲν διέκρινεν μεταξὺ ἡμῶν τε καὶ αὐτῶν, τῇ πίστει καθαρίσας τὰς καρδίας αὐτῶν» (apparatus: «οὐθὲν» WH Treg NA28; «οὐδὲν» RP).
   - Rom 3:22 «οὐ γάρ ἐστιν διαστολή» and Rom 10:12 «οὐ γάρ ἐστιν διαστολὴ Ἰουδαίου τε καὶ Ἕλληνος».
   - Eph 2:14 «τὸ μεσότοιχον τοῦ φραγμοῦ λύσας».
   - These do not take up the wording of Exodus. Rom 3:22 and 10:12 use «διαστολή», the Greek of Exod 8:19. They state that in the cleansing of hearts by faith, in sin and in the Lord's riches, God makes no distinction between Jew and Gentile.
   - This is what later Scripture discloses. The first hearers of Exodus, Leviticus and 1 Kings heard of a distinction between Israel and the peoples. No text of the Old Testament counted here says it would end.
+  - Corrected in review 3 by d03, 2027-01-02. The first sentence of the point above is withdrawn. The record says itself that these passages "do not take up the wording of Exodus". Apart from the one word «διαστολή», which Rom 3:22 and 10:12 share with the Greek of Exod 8:19 (an observation, not a link), none of them names or quotes a counted passage, and none says what the distinction of Exodus, Leviticus or 1 Kings meant. They state, for their own subject, that God makes no distinction between Jew and Gentile in the cleansing of hearts by faith (Acts 15:9), among those who believe (Rom 3:22), and in the one Lord rich to all who call on him (Rom 10:12), and that the dividing wall is broken down (Eph 2:14). Whether they bear on this concept as its later end or reach is a reading, not a disclosure the texts state; it is recorded in section 10 (f). Reason: decisions-review1-d01, rule 6 ("Where it uses the earlier words for its own subject ... and does not say that the earlier text meant this, the record states the taking up in the later text's words; whether it discloses the meaning or the reach of the earlier passage is recorded as a reading with its support"). The rest of the point stands. No queue line carries it.
   - These passages are relations (U0672, U0673), not counted passages.
 
 ## 6. The plainest passages
@@ -245,6 +248,10 @@ These have the structure of Exod 12:13, 23 (a sign, and the destroyer kept from 
   - P10 is counted on «וַיָּבֹא בֵּין ... וּבֵין» and «וְלֹא־קָרַב זֶה אֶל־זֶה», not on this clause (HO-U0060-04).
 - **(d) Josh 24:7.** The Greek has «νεφέλην καὶ γνόφον ἀνὰ μέσον ἡμῶν καὶ ἀνὰ μέσον τῶν αἰγυπτίων» where the Hebrew has «מַאֲפֵל בֵּינֵיכֶם». The Greek adds "cloud" and the first person plural.
 - **(e) Ps 4:4 «הִפְלָה».** Whether any Hebrew witnesses read «הִפְלִיא»: citation needed (a critical apparatus of the Psalms, not held). The passage is not counted (section 9 B).
+- **(f) Added in review 3 by d03, 2027-01-02. Acts 15:9; Rom 3:22; 10:12; Eph 2:14 and the distinction of this concept.**
+  - Reading 1: they bear on this concept as its later end or reach. Support: Acts 15:9 «οὐθὲν διέκρινεν μεταξὺ ἡμῶν τε καὶ αὐτῶν» states in its own words a distinction God no longer makes between Israel and the nations, the two sides of conditions 2 and 3; Rom 10:12 «οὐ γάρ ἐστιν διαστολὴ Ἰουδαίου τε καὶ Ἕλληνος» uses the noun of the Greek of Exod 8:19; Eph 2:14-15 speaks of the two made one.
+  - Reading 2: they are relations of other units (U0672, U0673), and they disclose nothing of the passages counted here. Support: none of them names God's setting his people apart from the peoples, or quotes a counted passage; Acts 15:9 speaks of the cleansing of hearts, Rom 3:22 of the righteousness of God to all who believe, Rom 10:12 of the Lord's riches to all who call; one shared Greek word is an observation (decisions-review1-d01, rule 2).
+  - Not decided. No link or concept link rests on either reading.
 
 ## 11. Outside sources
 
