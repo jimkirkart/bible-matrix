@@ -118,3 +118,64 @@ HO-U0340-01 to -06 are sound: each gives its passages, options with support and 
 
 U0340: corrections 0; readings added 1; register entries 3 (rv3-d07-001, -002, -003; -003 is shared with U0055).
 
+---
+
+## U0055. Redemption: bringing out of Egypt, the house of slaves
+
+Analyst A07 (s-U0055), clone study-06. Written under the rules of review 1. The record already applies most of the decisions of review 2 that were pushed while it was written: decisions-review2-d02 rules 2, 3 and 7, and decisions-review2-d08 rules 1 and 3 to 6.
+
+### What I read
+
+- The entry (concept-list.md, 139.1), with its five open disagreements; the merged records Exod.P3.CON04 (nine passage ids) and Deut.concept.12 (six references); the named record Lev.P3.concept.16.
+- The record (200 passages in 25 books), the notes, U0055.H01 to H14, and the 178 queue lines of phase "concept study U0055" (173 concept lines and 5 reading lines). A script compared the passages of the concept lines with the rows of section 2 marked "concept line queued": they are the same 173.
+- In Hebrew, the span verse of every counted passage, with its context where the test turned on it. At greater length: Gen 15:13-14; 46:3-4; 48:21; 50:24-25; Exod 3:7-22; 6:1-8; 10:1-2; 12:40-51; 13:3-19; 14:10-31; 15:1-21; 19:4; 20:2; 29:46; 32:1-23; Num 14:13-23; 16:13; 33:1-4; Deut 1:27-30; 4:20, 34; 7:8, 19; 21:8; 24:18-22; 28:60, 68; 29:1-2, 24; 34:11; Josh 9:9; 24:5-6; Judg 10:11-12; 1 Sam 4:8; 6:6; Ps 74:2, 13; 78:42-43; 81:6; 105:26-45; 106:1, 6-21, 47-48; 1 Chr 16:7-36; Hos 11:1, 5; 12:10; 13:4; Isa 63:10-14; Jer 7:22 (with its ketiv).
+- In Greek: Acts 7:6-7, 34-36, 40; 13:17; Heb 3:16; 8:9; Jude 5; Matt 2:15.
+- Every link of section 5 in the book's `prep/matrix.md`, `pass3/links.jsonl` and `queue.jsonl`, with the removed links the record names. A script printed, for each, the action and the kind that `links.jsonl` records.
+- The signatures of the facts of the 25 books, counted by analyst with the analysts file as it stood when the study was written and as it stands now.
+
+Every span of the 173 concept lines stands in its verse, and Jer 7:22 marks its ketiv and qere. Five of them are in another Unicode order of marks (rv3-d07-003). The tests (a) to (d) are stated before the count and applied with care. The record gives the passages set apart for each exclusion by name. It keeps what the first hearers could understand apart from the New Testament's retelling, and Matt 2:15 is held and handed on, not counted (D09). It brings nothing from outside the text. Its one source from outside Scripture (Eusebius, for the fact of Jude) is in the library. The nine passages whose count turns on an open reading have no line and are handed on (D01 to D07).
+
+Under the analysts file as it then stood (which counted s-U0535 as a separate analyst A15 until 08:48), the facts of 1 Samuel, Hebrews and Acts stood at ten analysts when the study used them. By the file as corrected they stood at nine. Each has since been signed by another analyst and now stands at ten or more. Nothing remains to verify, and nothing is changed.
+
+### Plainly wrong (corrected)
+
+1. **Num 14:19 (P076) counted under test (a)** (section 2; Num.14.17a).
+   - The verse is «וְכַאֲשֶׁר נָשָׂאתָה לָעָם הַזֶּה מִמִּצְרַיִם וְעַד־הֵנָּה», "as you have borne with this people from Egypt until now". God's act is forgiving, and «מִמִּצְרַיִם וְעַד־הֵנָּה» is a phrase of time. The record itself uses this verse, at D07, as its example of "a phrase of time".
+   - Nothing in the passage (14:17-19) names the bringing out. The bringing up is in 14:13 (P075), which stays counted.
+   - Rule: the points of the first review (apply your own tests to every passage you count); decisions-review1-d04, R4.
+   - Changed: a note after the Numbers table sets P076 apart, and the counts in section 2 and section 9 are restated: 189 counted, 172 concept lines.
+   - Queue: one line in `numbers/queue.jsonl` (Num.14.17a) withdrawing the concept link.
+2. **The Kind column of section 5 gives the former kinds of links that Pass 3 retyped** (section 5).
+   - In sixteen rows the record gives the matrix's kind where the book's `links.jsonl` records the kind the Pass 3 reading set. Among them are five Exodus links of the kind "formula" (Exod.13.14a>L0, Exod.20.2a>L0, Exod.29.43a>L0, Exod.29.43a>L2, Exod.33.1a>L1), a kind the Pass 3 instructions forbid and that the Exodus analyst retyped. The others are 1Kgs.8.14a>L0 ("citation"), Amos.2.9a>L1 ("allusion"), Deut.17.16b>L0, Deut.34.10a>L1, Ezek.20.5b>L1, Heb.8.7b>L0 and L1 ("explicit citation"), Isa.63.10a>L1 and L2, Josh.24.2b>L11 and Josh.4.21a>L0.
+   - Rule: the points of the first review (the matrix alone does not show the changes of the Pass 3 reading); "Links" ("No link is typed 'formula'").
+   - Changed: a note after the table gives the Pass 3 kind of each. It also gives the nearer spans of Isa.63.10a>L1 and L2 (Isa 63:10 and 63:13, where the row says 63:11).
+   - Queue: none.
+3. **The direction of Isa 63:10 → Ps 78:40 stated on a basis the record itself rejects** (section 5, Isa.63.10a>L1).
+   - The row directs the link from Isaiah to Ps 78 because Ps 78 "is placed by its heading ... in David's time, before Isaiah". Section 1 says that the heading «לְאָסָף» gives "the earliest placement, not a fixed one". The Isaiah analyst records the direction as "Unsettled".
+   - Rule: decisions-review1-d01, rule 3; d07 R2; d04 R3.
+   - Changed: a note after the table; the direction is to be read as not fixed by the texts.
+   - Queue: none. The Isaiah record already holds it unsettled. The row for Isa.63.10a>L2 (→ Ps 106:9) rests on 1 Chr 16 and is entered in the register (rv3-d07-007).
+
+### Left open by the text (reading added)
+
+None. The readings the text leaves open at the study's passages are already in section 7 (D01 to D10). Judg 10:11-12 has no verb in 10:11 («הֲלֹא מִמִּצְרַיִם»), and «וָאוֹשִׁיעָה» in 10:12 may govern it. On either reading YHWH saved Israel from Egypt, so the count does not turn on it, and no reading was added.
+
+### Other findings (dispute register)
+
+1. **rv3-d07-005.** Gen 48:21 («וְהֵשִׁיב», without Egypt named) and Hos 11:1 («קָרָאתִי») are counted under test (a), whose verbs they do not use, and the record does not say so.
+2. **rv3-d07-006.** Test (b), "limited to the judgments the text sets as means", is applied to five passages that name what God did in Egypt without setting it as the means of the bringing out (Num 14:22; Deut 1:30; 29:1; Josh 9:9; 1 Sam 4:8).
+3. **rv3-d07-007.** Ps 105 and 106 are placed as wholes in David's day by 1 Chr 16, which gives only some of their verses, and on that ground Isa 63:13 → Ps 106:9 is directed where the Isaiah record holds it unsettled.
+4. **rv3-d07-003** (with U0340). Five spans (Num.16.12a, Judg.10.11b, Ps.77.17a, Ps.78.40a, Ps.114.3a) are in another Unicode order of marks from the edition.
+
+### Under the later rules
+
+The record already follows the rules of review 2 that bear on it: no concept link on an open reading (rule 3 of decisions-review2-d07); lines outside the Books stand, with the Books handed on (rule 5; H11); passages within an account and retellings counted for their own words; the contained U0056's own verses not linked again (rule 1). The later rules would change nothing further. Its lines are not among those named in rv3-d07-004.
+
+### The handed-on matters
+
+U0055.H01 to H14 are sound. Each gives its passages, every option with its support, and what would settle it. H04, H07 and H09 are rightly joined to the book matters they repeat (H-Hos-08, H-Jude-01, Gen.P3.H.009 and Exod.P3.H06) and do not restate them. H11 (Books) and H14 (Exod 13:11-13 held by CON04 but failing the tests) are marked for the project director, as the council's rules direct. H13 asks the same question of 1 Chr 16 that rv3-d07-007 asks of Isa.63.10a>L2, and the two should be decided together.
+
+### Count
+
+U0055: corrections 3; readings added 0; register entries 4 (rv3-d07-005, -006, -007, and -003 shared with U0340).
+

@@ -91,6 +91,7 @@ Books follow `facts/order-of-writing.md`. The psalms are placed as stated in sec
 - held by a merged record but failing the tests in its own words.
 
 In all: 200 passages are listed in 25 books.
+- *Corrected in review 3 by d07, 2027-01-02:* P076 (Num 14:19) is set apart (see the note after the Numbers table). The counts below become: 199 passages in the concept; 189 counted; 172 counted with a concept line queued; 14 held; 3 with their accounts; 9 undetermined; 1 held failing the tests.
 - 190 are counted.
   - 173 are counted with a concept line queued.
   - 14 are counted and held by Exod.P3.CON04 or Deut.concept.12.
@@ -205,6 +206,8 @@ The six Leviticus passages named for Lev.P3.concept.16 are counted and have conc
 | P084 | Num.24.3b | Num 24:8 | «אֵל מוֹצִיאוֹ מִמִּצְרַיִם כְּתוֹעֲפֹת רְאֵם לוֹ» | a | named in Balaam's oracle: God brings him out of Egypt | counted; concept line queued (section 9) |
 | P085 | Num.33.1a | Num 33:1 | «אֵלֶּה מַסְעֵי בְנֵי־יִשְׂרָאֵל אֲשֶׁר יָצְאוּ מֵאֶרֶץ מִצְרַיִם לְצִבְאֹתָם בְּיַד־מֹשֶׁה וְאַהֲרֹן» | a | named: the journeys of Israel who went out by the hand of Moses and Aaron (33:1-2) | counted; concept line queued (section 9) |
 | P086 | Num.33.3a | Num 33:4 | «וּמִצְרַיִם מְקַבְּרִים אֵת אֲשֶׁר הִכָּה יְהוָה בָּהֶם כָּל־בְּכוֹר וּבֵאלֹהֵיהֶם עָשָׂה יְהוָה שְׁפָטִים» | b | shown in an account: YHWH struck the firstborn and judged Egypt's gods (33:3-4) | counted; concept line queued (section 9) |
+
+*Corrected in review 3 by d07, 2027-01-02.* **P076 (Num.14.17a, Num 14:19) does not meet test (a) and is not counted.** Its words are «סְלַח־נָא לַעֲוֺן הָעָם הַזֶּה כְּגֹדֶל חַסְדֶּךָ וְכַאֲשֶׁר נָשָׂאתָה לָעָם הַזֶּה מִמִּצְרַיִם וְעַד־הֵנָּה», "as you have borne with (forgiven) this people from Egypt until now". God's act in the verse is bearing with or forgiving (נשׂא), not bringing out, delivering, saving, redeeming or taking, and «מִמִּצְרַיִם וְעַד־הֵנָּה» is a phrase of time. The record itself reads it so: at D07 (section 7) it gives Num 14:19 as the example of "a phrase of time" in setting Hos 12:10 and 13:4 at the boundary. Nothing else in the passage (Num 14:17-19, Moses' plea in the words of the proclaimed name) names the deed; the bringing up is named in the passage before (Num 14:13, P075, counted). Set apart, with the reason: "God's forgiving since Egypt, a phrase of time; the deed is not named (test (a))". Its use as a basis of direction in section 5 ("events told as past: Num 14:19") is not affected, since the verse does tell the going out as past. The counts change: 199 passages listed as standing in the concept (200 read; P076 set apart); 189 counted; 172 counted with a concept line queued; Numbers 11 concept lines. A line withdrawing the concept link is appended to `numbers/queue.jsonl` (phase "review 3 of the concept studies"). Reason: the points of the first review ("Apply your own stated tests of what counts to every passage you count"); decisions-review1-d04, R4 (a study applies its own test alike).
 
 ### Deuteronomy
 
@@ -653,6 +656,22 @@ Removed links, checked in the forms the books' records use, are not listed:
 | P200 | Acts.13.16b>L0 | Acts 13:17 | P012 | Exod.6.6b | Exod 6:6 | allusion | held (hold list) | order of writing (the books do not overlap) |
 | P200 | Acts.13.16b>L1 | Acts 13:17 | P088 | Deut.1.29a | Deut 1:30 | allusion | held (hold list) | order of writing (the books do not overlap) |
 
+*Corrected in review 3 by d07, 2027-01-02.* **The Kind column gives the matrix's former kind where the book analyst gave the link a new kind in Pass 3.** For the rows below, `pass3/links.jsonl` of the book records the kind the Pass 3 reading set, and the record gives the former one. Five of them are of the kind "formula", which the Pass 3 instructions forbid ("No link is typed 'formula': an existing link of that type is retyped by reading"); the Exodus analyst retyped each. The kinds to be read are:
+- Exod.13.14a>L0: "repeats the form of the child's question and the father's answer" (not "formula").
+- Exod.20.2a>L0: "repeats the naming of Egypt as the house of slaves" (not "formula").
+- Exod.29.43a>L0: "repeats the promise "I will be their God" and the knowing that he brought them out" (not "formula").
+- Exod.29.43a>L2: "repeats the self-naming of the first word" (not "formula").
+- Exod.33.1a>L1: "repeats the promise of the land of the peoples, flowing with milk and honey" (not "formula").
+- 1Kgs.8.14a>L0 (1Kgs.P3.L.036): "citation" (not "back-reference").
+- Amos.2.9a>L1 (Amos.P3.link.k1): "allusion" (not "repetition").
+- Deut.17.16b>L0: "the word recalled"; Deut.34.10a>L1: "within the book: the signs recalled"; Ezek.20.5b>L1: "the oath recalled".
+- Heb.8.7b>L0 and Heb.8.7b>L1: "explicit citation" (not "quotation").
+- Isa.63.10a>L1: "shared confession of the wilderness rebellion"; Isa.63.10a>L2: "shared recital of the crossing of the sea" (not "repetition"). Their nearer spans are at Isa 63:10 («וְהֵמָּה מָרוּ וְעִצְּבוּ») and 63:13 («מוֹלִיכָם בַּתְּהֹמוֹת»), not 63:11.
+- Josh.24.2b>L11: "the promise declared kept"; Josh.4.21a>L0: "the LORD's act named as the same" (not "callback").
+The other rows agree with the Pass 3 records. Reason: the points of the first review ("look the link up both in the book's matrix ... and in the book's Pass 3 link records ... the matrix alone does not show those changes"); "Links". No queue line is required: the Pass 3 kinds already stand in the books' records.
+
+*Corrected in review 3 by d07, 2027-01-02.* **The direction of Isa.63.10a>L1 (Isa 63:10 → Ps 78:40) is not fixed by the texts.** The row gives as its basis that Ps 78 "is placed by its heading ... in David's time, before Isaiah". But section 1 says of the heading «לְאָסָף» that "the heading gives David's time as the earliest placement, not a fixed one", since the sons of Asaph served after David (2 Chr 29:30; Ezra 2:41). An earliest placement cannot set the psalm before Isaiah. The Isaiah analyst records the direction of this link as "Unsettled: the psalm's heading does not date it, and the reference of facts sets Psalms from 1446 BC to an open end, overlapping Isaiah (Isa.P3.H02; Ps.P3.H22)". The direction of this row is to be read as "not fixed by the texts: the heading of Ps 78 gives only an earliest placement; the Isaiah record holds it unsettled". The row for Isa.63.10a>L2 (→ Ps 106:9), which rests on 1 Chr 16:34-36, is entered in the register of review 3 (rv3-d07-007) and not changed here. Reason: decisions-review1-d01, rule 3, and d07 R2 (a direction between overlapping books only on a basis the texts give); d04 R3 (one record, one judgement). No queue line is required: the Isaiah record already holds the direction unsettled.
+
 ## 6. Timeline
 
 The sequence the texts give, with the passages of section 2:
@@ -743,6 +762,7 @@ No matter below is closed by this study. Each is handed on (section 10).
 
 All lines carry the phase "concept study U0055". In all, 178 lines were appended to 25 books' `queue.jsonl`:
 - **173 concept lines**: one for each passage in section 2 whose Standing reads "counted; concept line queued". Each has the block, the verse, the exact span and the basis.
+  - *Corrected in review 3 by d07, 2027-01-02:* the line on Num.14.17a (P076) is withdrawn by a line of phase "review 3 of the concept studies" in `numbers/queue.jsonl`; 172 concept lines stand.
 - **5 reading lines**, which record readings and choose none:
   - Jer.7.21a: mark the ketiv of Jer 7:22 in Jer.P3.read.11 (section 3).
   - Hos.12.10a and Hos.13.4a: the Greek verb «ἀνήγαγόν σε» (D07).
