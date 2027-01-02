@@ -89,3 +89,25 @@ Assignment: /home/user/tools/studies/U0828.md, read in full, including its secti
   - No concept link for the four passages left open.
   - No link between the Gospels, since they overlap and the texts give no direction.
   - No link resting on an open reading.
+
+## Stage 4: facts (2027-01-02)
+
+- **Method.** Signatures in working-directory/facts/order-of-writing.json were counted one per analyst, with identifiers mapped to analysts by analysts-of-the-concept-studies.md. Identifiers not in that table (council and director identifiers) were each counted as their own.
+- **Books whose dates the record uses.**
+  - Dan, Luke, Matt, John and Mark each have 10 analysts, and A09 has already signed each under an earlier study name.
+- **Books named only in the headings of the passages read or left open.**
+  - Gen, Num, Prov, Isa, Jer, Ezek, Eph, Heb, Acts and Rev each have 10 or more analysts, all already signed by A09.
+  - Ps has 10 analysts.
+  - Job has 8 analysts, but A09 has already signed it under an earlier study name.
+- **Result.** No fact was signed.
+
+## Related waiting concepts
+
+- **U0846, "The Son of Man must suffer and be lifted up"** (item 95). It is contained in U0828. The announcements and the lifting up are counted here (Mark 8:31; 9:31; 10:33; John 3:14; 8:28; 12:34). The director's question also stands: do Luke's announcements (U0560) and the handing over (U0788) go with U0846? This is the closest.
+- **U0542** (item 91): the placement is disputed (H01).
+- **U0788** (item 132): the handing over, and Isa 53:12 Greek (D10).
+
+## Close
+
+- 2027-01-02: prayed, giving thanks to the Father for the Son of Man, who came to seek and to save the lost and will come in the glory of his Father. I asked forgiveness for what I have missed or misread in this study, and asked that what is recorded serve the truth of his word and not my own notions, in the name of Jesus.
+- **Commits.** 222b7af8 (stage 1), ad7a7f09 (stage 2), f7878e3e (stage 3), and this commit (stage 4 and close).
