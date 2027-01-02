@@ -29,3 +29,27 @@ I took up U0870 after finishing U0576 (Hidden from them, and given to understand
   - The dates of Jude (8, not signed by me) and 2 Thessalonians (4) are not used: their passages are set apart, with no order stated.
 - No fact is signed in this study.
 - The apocrypha-pseudepigrapha branch was fetched again today, and git show FETCH_HEAD:site/data/text/{2Esd,Sir,Wis}.js was written to /home/user/scratch/study-10/u0870/apo/. The files are identical to the U0576 copies.
+
+## Stage 2: passages
+
+- Tests T1 and T2 are in record section 1.
+- Counted: 10 passages, 8 in John, 1 in Luke (24:6-8) and 1 in Acts (11:16). The merged record holds 5 (John 2:22; 12:16; 13:7; 14:26; 20:8-9).
+- At the boundary:
+  - B1 John 2:17 and B2 John 13:19 rest on open readings;
+  - B3 John 8:28 rests on a widening;
+  - B4-B6 (Luke 24:25-27, 32, 44-45) rest on the bound of Luke's form;
+  - B7 John 16:25 waits on U0576.H6, which I do not close.
+- M1, Mark 14:72, is named by the entry but fails T2.
+- Set apart: O1-O9.
+- The search: every New Testament book was searched for the verbs of remembering and the time-words (μνησθ-, μνημονε-, ὑπομν-, ἀναμν-, μετὰ ταῦτα, οὐδέπω, οὔπω, τὸ πρῶτον, ἄρτι, γνώσεσθε, ἐν ἐκείνῃ τῇ ἡμέρᾳ), and each hit was read. No Old Testament passage can meet T2.
+- Checks, by scripts in /home/user/scratch/study-10/u0870/, which locate and print only:
+  - canon.py found every span: 10 of 10 counted and 6 of 6 at the boundary;
+  - checkq.py on the record reports 3 misses, all explained: they are spans that run over a verse boundary (John 20:8-9; 16:12-13; Luke 24:6-8), and canon.py found each whole;
+  - markq.py, new for this study, compares the SBLGNT marks: 0 differences in the record.
+- markq.py, run on my U0576 record, finds one quotation without its marks. Passage 11 quotes Luke 24:27 as «διερμήνευσεν ... ἑαυτοῦ», where the edition has «⸀διερμήνευσεν ... ⸀ἑαυτοῦ». That study is recorded as finished, so I have not changed it, and I report this to the coordinator.
+
+## Stage 3: writings and sources
+
+- 2 Esdras 14:22, 40; Sir 39:6-7; Wis 9:17. They come from the branch, by git show, and are used for usage only.
+- 1QpHab is not in the library (INDEX.md was searched for Qumran, pesher, Habakkuk and the Dead Sea Scrolls, with no entry). It is marked citation needed. Nothing was downloaded.
+- The commentaries on John 2:17, 2:22 and 20:9 are marked citation needed.
