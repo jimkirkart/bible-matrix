@@ -26,3 +26,13 @@ Review: `../reviews/review-1-d05.md`. Date: 2027-01-02.
   1. *U0921 only (the study).* Support: 2:2 gives the command of Exod 34:12; 2:20 «עָבְרוּ ... אֶת־בְּרִיתִי אֲשֶׁר צִוִּיתִי אֶת־אֲבוֹתָם».
   2. *U0921 and U0013, as a joining passage.* Support: the pledge follows at once on the land "which I swore to your fathers" (2:1); the verse it takes up, Lev 26:44, stands between 26:42 (the covenant with Jacob, Isaac and Abraham) and 26:45 (the covenant of the first ones).
 - **What would settle it.** A decision of the standing council by reading Judg 2:1-5 and 2:20-3:6, taken with HO-U0013-01 (the Deuteronomy passages "sworn to your fathers"), which turns on the same question.
+
+### rv1-d05-003. U0036: whether Neh 9:12, 19 are passages of the concept
+
+- **Study.** U0036, YHWH with his people and his chosen servant: "I will be with you" (`research/pass3/concepts/U0036/record.md`, section 3, the pillar; section 12).
+- **Passages.** Neh 9:12 «וּבְעַמּוּד עָנָן הִנְחִיתָם יוֹמָם וּבְעַמּוּד אֵשׁ לַיְלָה לְהָאִיר לָהֶם אֶת־הַדֶּרֶךְ»; Neh 9:19 «וְאַתָּה בְּרַחֲמֶיךָ הָרַבִּים לֹא עֲזַבְתָּם בַּמִּדְבָּר אֶת־עַמּוּד הֶעָנָן לֹא־סָר מֵעֲלֵיהֶם ... לְהַנְחֹתָם בְּהַדֶּרֶךְ»; with Exod 13:21-22; Deut 1:33; Isa 63:9-14 (counted by the study).
+- **Matter.** The study lists Neh 9:12, 19 among the words of the concept (section 3, the pillar) but sets them aside as "described take-ups of Exod 13:21, read and not counted separately" (section 12). It counts other described take-ups of the same pillar (Deut 1:30-33; Isa 63:9-14; Isa 52:12). Neh 9:19 also has the verb of the concept's "not leaving" (עזב, as in Gen 28:15; Deut 31:6, 8; Josh 1:5; 1 Kgs 8:57).
+- **Options.**
+  1. *Leave them uncounted (the study).* Support: they retell Exod 13:21-22 without adding to it; the brief counts passages that show the concept, and a retelling may be held with its source.
+  2. *Count them as described, with a concept link queued on Neh 9:12 and 9:19.* Support: «לֹא עֲזַבְתָּם» with «לֹא־סָר» is the concept's own pair of not leaving and not withdrawing (Exod 13:22 «לֹא־יָמִישׁ»); the study counts Isa 63:9-14, which takes up the same events in the same way.
+- **What would settle it.** A decision of the standing council on how retellings of the wilderness presence are counted, applied alike to Neh 9, Ps 78:14, Ps 105:39 and Ps 99:7.

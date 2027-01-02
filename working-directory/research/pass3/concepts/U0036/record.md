@@ -109,7 +109,7 @@ The same words are spoken:
    - "YHWH is not in your midst" (14:42) and "YHWH will not be with you" (14:43) are said of the going up to battle.
    - Meanwhile "the ark of the covenant of YHWH and Moses did not move from the midst of the camp" (14:44).
    - So the text tells YHWH's being "in the midst" on the way apart from the ark's place in the camp.
-   - The LXX renders בְּקִרְבְּכֶם in 14:42 with «μεθ’ ὑμῶν» and עִמָּכֶם in 14:43 with «ἐν ὑμῖν». In Exod 33:3; 34:9; Deut 1:42; Josh 7:12 and 22:31 it renders the "in the midst" of the way with «μετά».
+   - The LXX renders בְּקִרְבְּכֶם in 14:42 with «μεθ’ ὑμῶν» and עִמָּכֶם in 14:43 with «ἐν ὑμῖν». In Exod 33:3; 34:9; Deut 1:42 and Josh 22:31 it renders the "in the midst" of the way with «μετά». [Corrected in review 1 by d05, 2027-01-02: the record listed Josh 7:12 here; the Hebrew of Josh 7:12 has «לִהְיוֹת עִמָּכֶם», not an "in the midst" form, so its «μεθ’ ὑμῶν» renders עִם and is no instance. Section 9 gives the list rightly]
    - The dwelling texts, by contrast, have «ἐν ὑμῖν» and «ἐν μέσῳ» (Exod 25:8; Lev 26:11-12; Joel 2:27).
    - This bears on H1.
 3. **U0785.** The entry's relations do not include the New Testament "God with us" (Matt 1:23; 18:20; 28:20). That is U0785, placed only beneath U0559 (H2).
@@ -252,7 +252,7 @@ The matrix passage id is given in brackets. Where a later text takes the passage
 
 48. **Josh 1:5 (Josh.1.3b). Named.** «כַּאֲשֶׁר הָיִיתִי עִם־מֹשֶׁה אֶהְיֶה עִמָּךְ לֹא אַרְפְּךָ וְלֹא אֶעֶזְבֶךָּ».
     - This is the formula of succession: the presence "as with Moses", and "I will not fail you or leave you" in the first person.
-    - The links to Deut 31:6 and Deut 11:25 hold.
+    - The links to Deut 31:6 and Deut 11:25 hold. [Corrected in review 1 by d05, 2027-01-02: the Joshua analyst re-pointed Josh.1.3b>L0 in this pass from Deut 31:6 to Deut 31:8 («הוּא יִהְיֶה עִמָּךְ לֹא יַרְפְּךָ וְלֹא יַעַזְבֶךָּ»), the word spoken to Joshua himself (`joshua/pass3/links.jsonl`); the link holds with that target, and the mention of Josh.1.3b>L0 under passage 44 (Deut 31:3-6) belongs under passage 45 (Deut 31:8)]
     - Later: Josh 3:7; 6:27; 1 Sam 20:13; 1 Kgs 1:37 (queued change 6); 1 Chr 28:20; Heb 13:5.
 49. **Josh 1:9 (Josh.1.6b). Named.** «חֲזַק וֶאֱמָץ אַל־תַּעֲרֹץ וְאַל־תֵּחָת כִּי עִמְּךָ יְהוָה אֱלֹהֶיךָ בְּכֹל אֲשֶׁר תֵּלֵךְ». Links to Deut 31 hold.
 50. **Josh 1:17 (Josh.1.16a). Named, as the people's condition.** «רַק יִהְיֶה יְהוָה אֱלֹהֶיךָ עִמָּךְ כַּאֲשֶׁר הָיָה עִם־מֹשֶׁה». Later: 1 Sam 20:13 (1Sam.L.new.5, holds) and 1 Kgs 1:37 (queued change 6).
@@ -266,6 +266,8 @@ The matrix passage id is given in brackets. Where a later text takes the passage
 56. **Josh 22:31 (Josh.22.30a). Named, confirmed.** «הַיּוֹם יָדַעְנוּ כִּי־בְתוֹכֵנוּ יְהוָה אֲשֶׁר לֹא־מְעַלְתֶּם בַּיהוָה הַמַּעַל הַזֶּה».
     - LXX «ὅτι μεθ’ ἡμῶν κύριος».
     - Shared with U0039.
+
+56a. **Josh 14:12 (Josh.14.6b). Named.** «אוּלַי יְהוָה אוֹתִי וְהוֹרַשְׁתִּים כַּאֲשֶׁר דִּבֶּר יְהוָה». Caleb, asking for the hill country of the Anakim: "perhaps YHWH will be with me, and I shall dispossess them, as YHWH spoke". The construction is that of Jer 20:11 «וַיהוָה אוֹתִי» (passage 88, D7), with the preposition written «אוֹתִי»; LXX (B) «ἐὰν οὖν κύριος μετ’ ἐμοῦ ᾖ» reads it as "with me". The presence is the ground of success in war, in the words of the formula. [Added in review 1 by d05, 2027-01-02: the passage shows the concept in its own words and was not recorded or listed among the passages read; the Joshua record Josh.P3.concept.6 does not carry it, so a concept link is queued. With it the count is 141 passages, 119 in the Old Testament.]
 
 ### Judges (1050 BC to open)
 
@@ -340,8 +342,8 @@ The matrix passage id is given in brackets. Where a later text takes the passage
 86. **Jer 1:19 (Jer.1.17a). Named.** «וְנִלְחֲמוּ אֵלֶיךָ וְלֹא־יוּכְלוּ לָךְ כִּי־אִתְּךָ אֲנִי» (link to 1:8, holds).
 87. **Jer 15:20 (Jer.15.19a). Named.** «כִּי־אִתְּךָ אֲנִי לְהוֹשִׁיעֲךָ וּלְהַצִּילֶךָ». The promise of the call is renewed after the prophet's complaint (link, holds).
 88. **Jer 20:11 (Jer.20.11a). Named, confessed.** «וַיהוָה אוֹתִי כְּגִבּוֹר עָרִיץ». The form «אוֹתִי» is read as "with me", and LXX «κύριος μετ’ ἐμοῦ» agrees (D7).
-89. **Jer 30:11 (Jer.30.10a). Named.** «וְאַתָּה אַל־תִּירָא עַבְדִּי יַעֲקֹב ... כִּי־אִתְּךָ אֲנִי ... לְהוֹשִׁיעֶךָ». The matrix holds no link to Isa 44:2, although its parallel, 46:27-28, holds one (queued change 10).
-90. **Jer 42:11 (Jer.42.10a). Named.** «אַל־תִּירְאוּ מִפְּנֵי מֶלֶךְ בָּבֶל ... כִּי־אִתְּכֶם אֲנִי לְהוֹשִׁיעַ אֶתְכֶם». The promise to the remnant, on the condition that they stay in the land (42:10, 13-16).
+89. **Jer 30:11 (Jer.30.10a). Named.** «וְאַתָּה אַל־תִּירָא עַבְדִּי יַעֲקֹב ... כִּי־אִתְּךָ אֲנִי ... לְהוֹשִׁיעֶךָ». The matrix holds no link to Isa 44:2, although its parallel, 46:27-28, holds one (queued change 10). [Corrected in review 1 by d05, 2027-01-02: the Jeremiah analyst had already added this link in this pass (`jeremiah/pass3/links.jsonl`, Jer.30.10a → Isa 44:2, «אַל־תִּירָא עַבְדִּי יַעֲקֹב», allusion), so queued change 10 asks for a link that exists; a correcting line is queued]
+90. **Jer 42:11 (Jer.42.10a). Named.** «אַל־תִּירְאוּ מִפְּנֵי מֶלֶךְ בָּבֶל ... כִּי־אִתְּכֶם אָנִי לְהוֹשִׁיעַ אֶתְכֶם» [Corrected in review 1 by d05, 2027-01-02: the record had «אֲנִי»; the WLC of Jer 42:11 has the pausal «אָנִי»]. The promise to the remnant, on the condition that they stay in the land (42:10, 13-16).
 91. **Jer 46:28 (Jer.46.27a). Named.** «כִּי אִתְּךָ אָנִי» (links to 30:10 and Isa 44:1, hold).
 
 ### 1 Kings (561-538 BC)
@@ -373,7 +375,7 @@ The matrix passage id is given in brackets. Where a later text takes the passage
 
 104. **2 Chr 1:1 (2Chr.1.1a). Named.** «וַיהוָה אֱלֹהָיו עִמּוֹ וַיְגַדְּלֵהוּ לְמָעְלָה».
 105. **2 Chr 13:12 (2Chr.13.10a). Named.** «וְהִנֵּה עִמָּנוּ בָרֹאשׁ הָאֱלֹהִים וְכֹהֲנָיו». Abijah: God is with us at our head, in war.
-106. **2 Chr 15:2, 9 (2Chr.15.1a; 2Chr.15.8a). Named, conditional.** «יְהוָה עִמָּכֶם בִּהְיוֹתְכֶם עִמּוֹ וְאִם־תִּדְרְשֻׁהוּ יִמָּצֵא לָכֶם וְאִם־תַּעַזְבֻהוּ יַעֲזֹב אֶתְכֶם ... כִּי־רָאֹתָם כִּי־יְהוָה אֱלֹהָיו עִמּוֹ».
+106. **2 Chr 15:2, 9 (2Chr.15.1a; 2Chr.15.8a). Named, conditional.** «יְהוָה עִמָּכֶם בִּהְיוֹתְכֶם עִמּוֹ וְאִם־תִּדְרְשֻׁהוּ יִמָּצֵא לָכֶם וְאִם־תַּעַזְבֻהוּ יַעֲזֹב אֶתְכֶם ... בִּרְאֹתָם כִּי־יְהוָה אֱלֹהָיו עִמּוֹ». [Corrected in review 1 by d05, 2027-01-02: the record had «כִּי־רָאֹתָם»; the WLC of 2 Chr 15:9 reads «בִּרְאֹתָם»]
     - The presence answers the people's being "with him".
     - The links to 1 Chr 28:9 and Deut 4:29 hold.
 107. **2 Chr 17:3 (2Chr.17.1a). Named.** «וַיְהִי יְהוָה עִם־יְהוֹשָׁפָט כִּי הָלַךְ בְּדַרְכֵי דָּוִיד אָבִיו».
@@ -396,6 +398,7 @@ The matrix passage id is given in brackets. Where a later text takes the passage
 115. **Hag 2:4-5 (Hag.2.1b). Named.** «וַחֲזַק כָּל־עַם הָאָרֶץ ... וַעֲשׂוּ כִּי־אֲנִי אִתְּכֶם ... אֶת־הַדָּבָר אֲשֶׁר־כָּרַתִּי אִתְּכֶם בְּצֵאתְכֶם מִמִּצְרַיִם וְרוּחִי עֹמֶדֶת בְּתוֹכְכֶם אַל־תִּירָאוּ».
     - The charge (U0149) is grounded on the presence. The presence is grounded on the word cut at the exodus, with the Spirit in their midst.
     - The links to 1:13, Ezra 3:12, 1 Kgs 8:9 and Zech 8:9 hold. The direction of the 1 Chr 28:20 link is handed on.
+    - *Corrected in review 1 by d05, 2027-01-02.* The line above is not true of the links as this pass holds them. In `haggai/pass3/links.jsonl` the Haggai analyst removed Hag.2.1b>L1 (→ Ezra 3:12), L2 (→ 1 Chr 28:20) and L4 (→ Zech 8:9) for direction, each relation being held at the later end (Hag.L.r3, r4, r5), since Ezra and Zechariah are later than Haggai and a link points from the later text to the earlier; L0 (→ Hag 1:13) and L3 (→ 1 Kgs 8:9) hold. The Haggai analyst also added Hag.L.a1, Hag 2:4 → Josh 1:5, 9 («כַּאֲשֶׁר הָיִיתִי עִם־מֹשֶׁה אֶהְיֶה עִמָּךְ»; «חֲזַק וֶאֱמָץ ... כִּי עִמְּךָ יְהוָה אֱלֹהֶיךָ»), the charge grounded on the presence, which is a take-up of this concept (added to section 7), and Hag.L.a2 → Exod 34:27.
     - Queued change 12 adds Isa 63:11.
     - Shared with U0039 (H1).
 
@@ -484,7 +487,7 @@ The matrix passage id is given in brackets. Where a later text takes the passage
     - The links to Lev 26:11, Ezek 37:27 and Zech 2:14 hold.
     - Shared with U0039 (H1).
 
-**Count: 140 passages: 118 in the Old Testament and 22 in the New.**
+**Count: 140 passages: 118 in the Old Testament and 22 in the New.** [Corrected in review 1 by d05, 2027-01-02: 141 passages, 119 in the Old Testament and 22 in the New, with Josh 14:12 (passage 56a).]
 
 ---
 
@@ -605,7 +608,7 @@ The matrix passage id is given in brackets. Where a later text takes the passage
 | Exod 34:9 | Exod 33:3 | holds |
 | Deut 1:42 | Num 14:42 | holds |
 | Deut 20:1 | Deut 7:21 | holds |
-| Josh 1:5 | Deut 31:6 | holds |
+| Josh 1:5 | Deut 31:6 | holds [Corrected in review 1 by d05, 2027-01-02: the link Josh.1.3b>L0 now points to Deut 31:8, re-pointed by the Joshua analyst; see passage 48] |
 | Josh 1:9 | Deut 31:6, 7, 8, 23 | hold |
 | Josh 3:7; 6:27; 7:12 | Josh 1:5 | hold |
 | Judg 6:13 | Exod 17:7 | new, possible (queued change 4) |
@@ -621,13 +624,14 @@ The matrix passage id is given in brackets. Where a later text takes the passage
 | Isa 52:12 | Exod 13:21 | holds |
 | Isa 63:9 | Exod 33:14; Deut 1:31 | hold |
 | Jer 1:19 | Jer 1:8 | holds |
-| Jer 30:10-11 | Isa 44:2 | new, probable (queued change 10) |
+| Jer 30:10-11 | Isa 44:2 | new, probable (queued change 10) [Corrected in review 1 by d05, 2027-01-02: already added by the Jeremiah analyst in this pass; holds] |
 | Jer 46:27-28 | Jer 30:10; Isa 44:1 | hold |
 | 1 Chr 22:11 | Deut 31:8; Josh 1:7 | hold |
 | 1 Chr 28:20 | Deut 31:6; Josh 1:5 | hold |
 | 1 Chr 28:20 / Hag 2:4 | the one or the other | direction handed on (1Chr.handon.6; Hag.ho.2) |
 | 2 Chr 32:7-8 | 2 Kgs 6:16 | holds |
 | Hag 2:4 | Hag 1:13 | holds |
+| Hag 2:4 | Josh 1:5, 9 | Hag.L.a1, added by the Haggai analyst; holds [Added in review 1 by d05, 2027-01-02: missing from this table; see passage 115] |
 | Hag 2:5 | Isa 63:11 | new, probable (queued change 12) |
 | Luke 1:28 | Judg 6:12 | new, possible (queued change 5) |
 | Heb 13:5 | Deut 31:6; Josh 1:5 | explicit citations, hold |
@@ -691,6 +695,8 @@ The text gives only the chariots as the reason. Left open.
 
 The verse has both prepositions. Both are recorded.
 
+**D13. Exod 3:12, what the sign is.** *Added in review 1 by d05, 2027-01-02.* Passage 16 reads "the sign is the worship at the mountain". The text leaves open what «וְזֶה־לְּךָ הָאוֹת» points to. (a) Forward: the sign is the worship «תַּעַבְדוּן אֶת־הָאֱלֹהִים עַל הָהָר הַזֶּה», which follows in the same verse after «בְּהוֹצִיאֲךָ אֶת־הָעָם מִמִּצְרַיִם». (b) Backward: the sign is what Moses has before him, the bush that burns and is not consumed (3:2-3) or the promise «כִּי־אֶהְיֶה עִמָּךְ» itself, of which «כִּי אָנֹכִי שְׁלַחְתִּיךָ» is the content, so that the sign is given now and the worship at the mountain is its fulfilment. For (b): «זֶה» can point to what precedes, and the signs YHWH gives Moses next, in 4:1-9, are given at once to confirm the sending («לְמַעַן יַאֲמִינוּ», 4:5). For (a): the clause of the worship follows at once, and the sign at the mountain is fulfilled when Israel serves God there (Exod 19-24). Both are recorded; the concept's reading of 3:12, "I will be with you" as the answer to "Who am I?", does not depend on it.
+
 **D11. Gen 21:20** (H3).
 
 **D12. Heb 13:5: which text is cited.** Handed on already (Josh.P3.handed.13). Section 9 adds the Greek data.
@@ -752,7 +758,7 @@ All are read from the library's CCAT Rahlfs.
 7. 1-kings, 1Kgs.8.57a: add a link to Josh.1.3b (1 Kgs 8:57 «כַּאֲשֶׁר הָיָה עִם־אֲבֹתֵינוּ אַל־יַעַזְבֵנוּ» / Josh 1:5 «כַּאֲשֶׁר הָיִיתִי עִם־מֹשֶׁה ... וְלֹא אֶעֶזְבֶךָּ»). Allusion, possible.
 8. 2-kings, 2Kgs.18.5a: add a link to 1Sam.18.12a (2 Kgs 18:7 «וְהָיָה יְהוָה עִמּוֹ בְּכֹל אֲשֶׁר־יֵצֵא יַשְׂכִּיל» / 1 Sam 18:14 «וַיְהִי דָוִד לְכָל־דָּרְכָו מַשְׂכִּיל וַיהוָה עִמּוֹ»). Allusion, probable.
 9. isaiah, Isa.41.8a: add a link to Gen.26.23a (Isa 41:10 «אַל־תִּירָא כִּי עִמְּךָ־אָנִי» / Gen 26:24 «אַל־תִּירָא כִּי־אִתְּךָ אָנֹכִי»). Allusion, probable.
-10. jeremiah, Jer.30.10a: add a link to Isa.44.1a (Jer 30:10 «וְאַתָּה אַל־תִּירָא עַבְדִּי יַעֲקֹב» / Isa 44:2 «אַל־תִּירָא עַבְדִּי יַעֲקֹב»), as its parallel Jer 46:27 holds. Allusion, probable.
+10. jeremiah, Jer.30.10a: add a link to Isa.44.1a (Jer 30:10 «וְאַתָּה אַל־תִּירָא עַבְדִּי יַעֲקֹב» / Isa 44:2 «אַל־תִּירָא עַבְדִּי יַעֲקֹב»), as its parallel Jer 46:27 holds. Allusion, probable. [Corrected in review 1 by d05, 2027-01-02: the link is already added in `jeremiah/pass3/links.jsonl`; nothing remains to do, and a correcting line is queued]
 11. matthew, Matt.1.22a: add a link to Isa.8.5a (Matt 1:23 «Μεθ’ ἡμῶν ὁ θεός» / Isa 8:8 «עִמָּנוּ אֵל», LXX «μεθ’ ἡμῶν ὁ θεός»). Allusion, probable.
 12. haggai, Hag.2.1b: add a link to Isa.63.10a (Hag 2:5 «וְרוּחִי עֹמֶדֶת בְּתוֹכְכֶם» / Isa 63:11 «הַשָּׂם בְּקִרְבּוֹ אֶת־רוּחַ קָדְשׁוֹ»). Both set the Spirit in the midst of the people of the exodus. Allusion, probable.
 13. **Concept links to U0036**, one line per passage, for each passage not carried by the six merged records (97 lines; with the 12 above, 109 lines in 31 books' queues; the queues of Ruth and Ezra did not exist and were begun by these lines):

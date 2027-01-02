@@ -42,3 +42,39 @@ HO-U0013-01 to 11 are sound. Each states a question the text does not settle, gi
 Corrections: 6. Readings added: 2. Register entries: 2.
 
 ---
+
+## U0036. YHWH with his people and his chosen servant: "I will be with you"
+
+**What was read.** The record (sections 1-13), `notes-s-U0036.md`, `handed-on.jsonl` (U0036.H1 to H3), the entry (concept-list.md section 9, with 9.1), and the 109 lines of the phase "concept study U0036" in 31 books' queues (12 link changes and 97 concept links; every span of the 97 was located in the verse it names). In the original, every one of the 140 passages the record counts, with its context where a judgement turns on it (Gen 26; 28; 31; 39; Exod 3:1-4:16; 13:21-14:24; 17:7; 23:20-23; 33:1-34:9; 40:36-38; Num 14:9-14, 39-45; Deut 1:29-42; 7:21; 20:1-4; 31:3-23; Josh 1; 3:7-10; 7:10-12; 14:6-12; 22:31; Judg 1:19-22; 2:18; 6:11-16; 1 Sam 16-20; 2 Sam 5; 7; 1 Kgs 1:37; 8:57; Isa 7:14; 8:8-10; 41:8-10; 43:1-5; 63:9-14; Jer 1:6-19; 20:11; 30:10-11; 42:10-16; 46:27-28; 2 Chr 15:1-9; 32:7-8; 35:21-22; Hag 1:12-2:5; Zech 8:23; Neh 9:12, 19; and the New Testament passages). In Rahlfs: every Greek span of the record (Exod 17:7; 33:3, 5, 14, 16; 34:9; Num 14:14, 42-43; 23:21; Deut 1:42; 31:6, 8; Josh 1:5; 3:10; 7:12; 14:12; 22:31; Judg 6:12 in both texts; Ps 22:4; 45:8; 90:15; Isa 7:14; 8:8, 10; 41:10; 43:5; 45:14; Jer 20:11; Hag 1:13; Zech 8:23; 1 Chr 28:20; Gen 28:15). In `links.jsonl`: every link the record says holds and every link it queues.
+
+The study is thorough and its boundary against U0039 (the dwelling) and the reverse direction (man walking with God) is well drawn and kept in the record's own terms. Every Greek span stands as quoted in Rahlfs and the SBLGNT. Outside sources are limited to the library's Rahlfs, the SBLGNT apparatus and Jerome (for a fact signature), each cited.
+
+### Plainly wrong (corrected)
+
+1. **Section 1, finding 2 (Num 14:42-44).** The record listed Josh 7:12 among the places where the LXX renders the "in the midst" of the way with μετά. Josh 7:12 has «לִהְיוֹת עִמָּכֶם»; its μεθ’ ὑμῶν renders עִם. Removed from the list with the mark of correction (section 9 has the list rightly).
+2. **Passage 90, Jer 42:11.** Quoted «אֲנִי»; the WLC has the pausal «אָנִי». Corrected.
+3. **Passage 106, 2 Chr 15:9.** Quoted «כִּי־רָאֹתָם»; the WLC reads «בִּרְאֹתָם». Corrected.
+4. **Passage 115, Hag 2:4-5.** The record says the links to Ezra 3:12 and Zech 8:9 hold. In `haggai/pass3/links.jsonl` the Haggai analyst removed both, and the link to 1 Chr 28:20, for direction (Hag.L.r3-r5): Ezra and Zechariah are later than Haggai, and the Links rule requires a link to point from the later text to the earlier. The record also missed the Haggai analyst's added link Hag 2:4 → Josh 1:5, 9 (Hag.L.a1), which is a take-up of this concept. A note of correction was added at passage 115 and the row added to section 7.
+5. **Passage 89 and queued change 10 (Jer 30:10 → Isa 44:2).** The record says the matrix holds no such link; the Jeremiah analyst had already added it in this pass. Marked in the record, in section 7 and section 11, and a correcting line appended to `jeremiah/queue.jsonl`.
+6. **Passage 48, Josh 1:5.** The record says the link to Deut 31:6 holds; the Joshua analyst re-pointed Josh.1.3b>L0 to Deut 31:8, the word spoken to Joshua himself. Marked at passage 48 and in section 7.
+7. **Josh 14:12, omitted.** «אוּלַי יְהוָה אוֹתִי וְהוֹרַשְׁתִּים» is the concept in its own words, in the construction the study itself counts at Jer 20:11 (D7), and the LXX reads «ἐὰν οὖν κύριος μετ’ ἐμοῦ ᾖ». It is neither counted nor among the passages read. Added as passage 56a, the count corrected to 141 (119 Old Testament), and a concept link queued on Josh.14.6b (the Joshua record does not carry the verse).
+
+Queue lines appended: 2 (joshua 1, jeremiah 1).
+
+### Left open by the text (readings added)
+
+1. **D13, Exod 3:12, what the sign is.** The record reads the sign as the worship at the mountain. The text leaves open that «וְזֶה־לְּךָ הָאוֹת» points back, to the bush or to the promise itself, with the worship as its fulfilment. Added with the support for each.
+
+### Other findings (register)
+
+1. **rv1-d05-003.** Whether Neh 9:12, 19 are counted: the study lists them among the words of the concept but does not count them, while it counts other retellings of the same pillar; Neh 9:19 has the concept's «לֹא עֲזַבְתָּם».
+
+### Handed-on matters
+
+U0036.H1 to H3 are sound. H1 (the placement of U0039) does what the entry asked: it weighs Num 14:42-44 with Exod 33:3, 5 and states both options with wording; its LXX list is right (it does not repeat the error of section 1). H2 (U0785, Emmanuel) rightly shows that the list relates the Matthean "God with us" to no entry of this concept. H3 (Gen 21:20) rightly states the disagreement between the entry and the Genesis record. None is repeated in the register.
+
+### Count for U0036
+
+Corrections: 7. Readings added: 1. Register entries: 1.
+
+---
