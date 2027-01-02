@@ -113,3 +113,119 @@ Reason: Israel's silencing of the prophets and the famine of hearing (Amos 2:12;
 Dependence: partial.
 On: U0278 (YHWH's pity for the great city); U0052 (The name proclaimed)
 Reason: The entry says the confession is "tested when he delivers Nineveh" (Jonah 3:9; 4:1-2), which is U0278 and the name named in Jonah 4:2; but the confession «יְשׁוּעָתָה לַיהוָה» (Jonah 2:10) and the rescue of the sailors and of Jonah are read without them.
+
+### U0289. The three days and nights in the fish: the sign of Jonah («שְׁלֹשָׁה יָמִים וּשְׁלֹשָׁה לֵילוֹת»)
+
+Dependence: strong.
+On: U0828 (The Son of Man)
+Reason: The concept is named by the sign of Jonah, and that sign is given in Jesus' words «οὕτως ἔσται ὁ υἱὸς τοῦ ἀνθρώπου ἐν τῇ καρδίᾳ τῆς γῆς τρεῖς ἡμέρας καὶ τρεῖς νύκτας» (Matt 12:40), a saying of U0828; the half in Jonah 2:1 is read alone, but what the entry says later Scripture takes up cannot be.
+
+### U0290. Anger at YHWH's mercy to others («וַיֵּרַע אֶל־יוֹנָה רָעָה גְדוֹלָה וַיִּחַר לוֹ»; «הַהֵיטֵב חָרָה לָךְ»)
+
+Dependence: strong.
+On: U0052 (The name proclaimed); U0278 (YHWH's pity for the great city)
+Reason: Jonah's anger is at the character he names, «כִּי אַתָּה אֵל־חַנּוּן וְרַחוּם אֶרֶךְ אַפַּיִם וְרַב־חֶסֶד וְנִחָם עַל־הָרָעָה» (Jonah 4:2, in U0052), and YHWH's questioning of it closes on «וַאֲנִי לֹא אָחוּס עַל־נִינְוֵה» (4:11), which is U0278; the concept cannot be read without both.
+
+### U0291. The prophet's wish to die («קַח־נָא אֶת־נַפְשִׁי מִמֶּנִּי כִּי טוֹב מוֹתִי מֵחַיָּי»)
+
+Dependence: partial.
+On: U0052 (The name proclaimed); U0278 (YHWH's pity for the great city)
+Reason: The first wish (Jonah 4:3, «וְעַתָּה») follows directly on the naming of YHWH's character (4:2), and the second leads into YHWH's pity (4:8-11); but the wish itself, with Elijah's (1 Kgs 19:4), is read without them.
+
+### U0292. Sacrifice and vows paid by those YHWH delivered («וַיִּזְבְּחוּ־זֶבַח לַיהוָה וַיִּדְּרוּ נְדָרִים»; «שַׁלְּמִי נְדָרָיִךְ»)
+
+Dependence: none.
+Reason: The worship of the rescued (Jonah 1:16; 2:10; Nah 2:1) is read without any first-group concept.
+
+### U0293. The hope that God may spare («אוּלַי יִתְעַשֵּׁת הָאֱלֹהִים לָנוּ»; «מִי־יוֹדֵעַ יָשׁוּב וְנִחַם הָאֱלֹהִים»)
+
+Dependence: strong.
+On: U0052 (The name proclaimed)
+Reason: The entry defines the hope against Jonah's certain knowledge of YHWH's character (Jonah 4:2), and the same «מִי יוֹדֵעַ יָשׁוּב וְנִחָם» of Joel 2:14 is held within U0052, whose proclamation (Joel 2:13) grounds it; the "perhaps" cannot be read apart from the name it hopes in.
+
+### U0294. A city's evil comes before YHWH, and its overthrow is announced («כִּי־עָלְתָה רָעָתָם לְפָנָי»; «וְנִינְוֵה נֶהְפָּכֶת»)
+
+Dependence: partial.
+On: U0052 (The name proclaimed)
+Reason: The withdrawal of the overthrow when the city turns (Jonah 3:10) is held in U0052 as the name shown before it is named; but YHWH's notice of the city's evil and the announcement (1:2; 3:4) are read without it.
+
+### U0296. Transgression upon transgression («עַל־שְׁלֹשָׁה פִּשְׁעֵי ... וְעַל־אַרְבָּעָה לֹא אֲשִׁיבֶנּוּ»)
+
+Dependence: none.
+Reason: The full measure of crimes and the sentence not revoked (Amos 1:3-2:6; 4:4; 5:12) are read from the fixed form of the oracles, and the entry has no relation to a first-group concept.
+
+### U0297. YHWH, judge of all the nations («כֹּה אָמַר יְהוָה עַל־שְׁלֹשָׁה פִּשְׁעֵי ... וְשִׁלַּחְתִּי אֵשׁ»; «רִיב לַיהוָה בַּגּוֹיִם»)
+
+Dependence: partial.
+On: U0093 (YHWH reigns); U0295 (You only have I known)
+Reason: YHWH's rule over the nations' migrations and his raising of one nation against another (Amos 9:7; 6:14) lie within U0093's rule over all the kingdoms, and Amos 9:7 is also a passage of U0295; but the oracles on the nations and Jeremiah's judgement of all flesh (Amos 1:3-2:3; Jer 25:31; 46-51) are read as YHWH's sentences without them.
+
+### U0298. YHWH sends among the nations and summons them to war against a nation («וְצִיר בַּגּוֹיִם שֻׁלָּח»)
+
+Dependence: none.
+Reason: The one verse of Obad 1, with Jer 49:14, and its placements beneath U0297 and U0270 are read without any first-group concept.
+
+### U0299. YHWH will no longer pass by: the end has come («בָּא הַקֵּץ אֶל־עַמִּי יִשְׂרָאֵל לֹא־אוֹסִיף עוֹד עֲבוֹר לוֹ»)
+
+Dependence: partial.
+On: U0052 (The name proclaimed)
+Reason: The end is the end of YHWH's forbearance, his passing over offences, which U0052 holds in Micah's «וְעֹבֵר עַל־פֶּשַׁע» (Mic 7:18) and in his slowness to anger; but the visions and their refrain (Amos 7:8; 8:2) are read within the day of YHWH (U0268) without it.
+
+### U0300. YHWH passes through in judgement («כִּי־אֶעֱבֹר בְּקִרְבְּךָ אָמַר יְהוָה»)
+
+Dependence: strong.
+On: U0060 (Distinction: God sets his people apart); U0055 (Redemption: bringing out of Egypt)
+Reason: The one verse's sense, as the entry gives it, is that YHWH passes through Israel as he passed through Egypt on the Passover night, so that Israel stands where Egypt stood; that night is the distinction of U0060 (Exod 12:13, which it holds) and the bringing out of U0055, and the verse cannot be read without them.
+
+### U0301. Exile: removal from YHWH's presence and from the land («גָּלֹה יִגְלֶה מֵעַל אַדְמָתוֹ»; «הֵסִיר ... מֵעַל פָּנָיו»)
+
+Dependence: strong.
+On: U0921 (The covenant of YHWH with Israel made at Horeb); U0279 (YHWH's compassion on his people)
+Reason: The entry defines exile as the penalty of the covenant, carried out because Israel rejected "his statutes and his covenant" (2 Kgs 17:15-23), and is placed beneath U0921 (one member) and beneath U0116, which stands in U0921; the withholding of exile for a time (2 Kgs 13:23) is held in U0279.
+
+### U0302. The remnant («שְׁאֵרִית»; «פְּלֵיטָה»)
+
+Dependence: strong.
+On: U0162 (YHWH a jealous God); U0052 (The name proclaimed); U0064 (Holiness)
+Reason: The entry's central passages give the remnant's ground in first-group concepts: «קִנְאַת יְהוָה תַּעֲשֶׂה־זֹּאת» (2 Kgs 19:31, held in U0162), the pardoned remnant of his inheritance (Mic 7:18, held in U0052), and the remnant called holy and the holy seed (Isa 4:3; 6:13; Ezra 9:2, held in U0064).
+
+### U0303. An escaped remnant on Mount Zion («וּבְהַר צִיּוֹן תִּהְיֶה פְלֵיטָה»)
+
+Dependence: partial.
+On: U0051 (The name of YHWH)
+Reason: Joel 3:5, which the entry says discloses who the escaped are, names those who call on the name of YHWH, the idea of U0051; but Obad 17 and the placement beneath U0302 are read without it.
+
+### U0304. Mourning that YHWH brings («וְהָפַכְתִּי חַגֵּיכֶם לְאֵבֶל»)
+
+Dependence: none.
+Reason: The lament and wailing after judgement (Amos 5:1-2, 16-17; 6:10; 8:3, 10) are read without any first-group concept.
+
+### U0306. Harlotry as unfaithfulness to YHWH («כִּי־זָנֹה תִזְנֶה הָאָרֶץ מֵאַחֲרֵי יְהוָה»; «אֶתְנַן זוֹנָה»)
+
+Dependence: strong.
+On: U0305 (The covenant as marriage); U0309 (YHWH the giver of the land's produce)
+Reason: The concept is placed beneath U0305 by agreement and is named by the words of a wife's unfaithfulness to YHWH her husband (Hos 1:2); the harlot's hire it names is the produce Israel credited to the Baals (Hos 2:7, 10; 9:1), which U0309 holds.
+
+### U0307. Rejecting the Torah of YHWH («עַל־מָאֳסָם אֶת־תּוֹרַת יְהוָה וְחֻקָּיו לֹא שָׁמָרוּ»)
+
+Dependence: strong.
+On: U0921 (The covenant of YHWH with Israel made at Horeb)
+Reason: The entry stands beneath U0921 and reads Amos 2:4 in the wording of the covenant condition, «וְאִם־בְּחֻקֹּתַי תִּמְאָסוּ ... לְהַפְרְכֶם אֶת־בְּרִיתִי» (Lev 26:15); the rejection is of the Torah of that covenant.
+
+### U0308. Knowing God («דַּעַת אֱלֹהִים»; citation forms «יָדַע אֶת־יְהוָה», «γινώσκειν τὸν θεόν», «ἐπίγνωσις»)
+
+Dependence: strong.
+On: U0054 (Knowing YHWH by his acts); U0309 (YHWH the giver of the land's produce); U0125 (YHWH is one); U0295 (You only have I known); U0413 (The covenant formula)
+Reason: The entry records U0309 and U0054 (disputed) beneath it, the council has set it beside U0125 and U0054 as overlapping concepts (d05, question 42; d12, question 11), its Hosea passages rest on YHWH's knowing of Israel (Hos 13:4-5, read in U0295), and the knowledge promised to all stands in the new covenant of «וְהָיִיתִי לָהֶם לֵאלֹהִים» (Jer 31:33-34, held in U0413).
+
+### U0312. Made alive and raised: the third day and the dry bones («בַּיּוֹם הַשְּׁלִישִׁי יְקִמֵנוּ»; «הֲתִחְיֶינָה הָעֲצָמוֹת הָאֵלֶּה»)
+
+Dependence: strong.
+On: U0310 (YHWH strikes and heals); U0429 (Life and death in YHWH's hand); U0054 (Knowing YHWH by his acts)
+Reason: Hos 6:2 is the second half of «כִּי הוּא טָרָף וְיִרְפָּאֵנוּ» (6:1), which U0310 holds, and takes up «אֲנִי אָמִית וַאֲחַיֶּה» (Deut 32:39) of U0429, under which the entry is placed; the vision of the bones closes with «וִידַעְתֶּם כִּי־אֲנִי יְהוָה» (Ezek 37:6, 13-14), the formula of U0054.
+
+### U0313. Forgetting YHWH after being filled («וַיִּשְׂבָּעוּ שָׂבְעוּ וַיָּרָם לִבָּם עַל־כֵּן שְׁכֵחוּנִי»)
+
+Dependence: strong.
+On: U0309 (YHWH the giver of the land's produce); U0305 (The covenant as marriage); U0295 (You only have I known)
+Reason: The one forgotten is the giver who fed and filled Israel (Hos 2:10, 15; 13:6, the gift of U0309), the wife's forgetting (Hos 2:15) is the harlotry of U0305, and Hos 13:6 follows directly on «אֲנִי יְדַעְתִּיךָ בַּמִּדְבָּר» (13:5), read in U0295.
