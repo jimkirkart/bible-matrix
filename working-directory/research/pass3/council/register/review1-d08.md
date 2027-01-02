@@ -24,3 +24,36 @@ Entries found by d08 in review 1 (2027-01-02). d08 does not decide them. Other m
     - Isaiah speaks of Tyre's trade with the kingdoms, not of a vow in the house of YHWH;
     - «קֹדֶשׁ» is not «תּוֹעֲבָה» negated but a different statement. The reversal is the reader's contrast, not something the wording demonstrates.
 - **What would settle it:** a decision by reading whether Isa 23:18 gives any sign, beyond «אֶתְנַן», that it answers the law (the words «בֵּית יְהוָה», «נֶדֶר» or «תּוֹעֵבָה» do not occur in Isa 23:15-18). The link family of the harlot's hire (Mic 1:7 → Deut 23:19) would be the place to weigh it.
+
+---
+
+## rv1-d08-002. Eph 1:5 and Rom 8:29: observation or link
+
+- **Study:** U0627 (Sonship to God), record P14 and section 11. Queued on Eph.1.3a.
+- **Passages:**
+  - Eph 1:5 «προορίσας ἡμᾶς εἰς υἱοθεσίαν διὰ Ἰησοῦ Χριστοῦ εἰς αὐτόν»;
+  - Rom 8:29 «ὅτι οὓς προέγνω, καὶ προώρισεν συμμόρφους τῆς εἰκόνος τοῦ υἱοῦ αὐτοῦ, εἰς τὸ εἶναι αὐτὸν πρωτότοκον ἐν πολλοῖς ἀδελφοῖς».
+- **Matter:** The study records the relation as an "observation; the same verb with a different object" (P14). It also queues it as a link, "repetition, to be weighed" (section 11). One record holds two judgements of the same relation.
+- **Options:**
+  - **(a) Observation.** Support: the only shared word is «προορίζω». Its object differs (adoption / conformity to the Son's image). The brief says that a relation the wording does not demonstrate is recorded as an observation and never as a link.
+  - **(b) Link (repetition).** Support: in both, God destines believers to a standing defined by the Son. In Eph 1:5 it is adoption «διὰ Ἰησοῦ Χριστοῦ»; in Rom 8:29 it is conformity to «τοῦ υἱοῦ αὐτοῦ», so that he is firstborn among brothers. Both are set within God's choosing (Eph 1:4; Rom 8:28-30 «κατὰ πρόθεσιν ... ἐκάλεσεν»). «προορίζω» occurs only in Paul, Acts 4:28 and 1 Cor 2:7, so the shared verb is rare.
+- **What would settle it:** the link families' judgement whether the shared verb, with a shared idea but different words for the standing, demonstrates a take-up. If (b), the direction must also be judged (rv1-d08-003).
+
+---
+
+## rv1-d08-003. The direction of links between overlapping books, where the study gives no basis
+
+- **Study:** U0627, section 11 (links queued on Eph.1.3a) and section 11 "Tested and held" (Luke.6.27b>L0).
+- **Passages:**
+  - Eph 1:5 → Gal 4:5 (Eph AD 57-62 / Gal AD 49-57, overlapping at 57);
+  - Eph 1:5 → Rom 8:29 (Eph AD 57-62 / Rom AD 55-58);
+  - Luke 6:35-36 → Matt 5:43-45 (Luke.6.27b>L0, "parallel account"; Luke AD 30-64 / Matt AD 60-68).
+- **Matter:**
+  - The rule of the reference of facts says that where two books overlap, the reference does not decide the direction of a link: the analyst judges it from the texts and records the basis.
+  - The study hands on the Galatians-Romans direction (H4).
+  - For the two Ephesians links it gives no basis.
+  - It holds Luke.6.27b>L0 without remarking that the two books overlap.
+- **Options for each pair:**
+  - **(a) Later → earlier by a reading of the texts** (for example, whether Eph 1:5 presupposes the teaching of Gal 4:4-5 as already given to the readers; or, for Luke and Matthew, which form of the saying is the later). The study records none.
+  - **(b) No directed link; record the relation as parallel within one author** (Ephesians with Galatians and Romans), or **as parallel accounts** (Luke and Matthew). Support: the reference's overlap; the study's own second option in H4 for the like case.
+- **What would settle it:** the link families' or the standing council's ruling on how a link between overlapping books is directed, applied to these pairs. The same ruling would answer U0627.H4.

@@ -148,3 +148,73 @@ None needs the register.
 - **U0306.M3:** sound. Its support from «מִתַּחַת» with Num 5:19 («תַּחַת אִישֵׁךְ») stands in the text.
 
 **Count, U0306:** corrections 2; readings added 1; register entries 1.
+
+---
+
+## U0627. Sonship to God: children and heirs of God
+
+**What I read.**
+- The study: record.md, notes-s-U0627.md, handed-on.jsonl (H1-H4), and the 37 queue lines of phase "concept study U0627" in 12 books. I read all 8 of the lines that are not concept links in full.
+- The entry: concept-list.md 137.4.6, with its open disagreements.
+- In the original (plain.md):
+  - Luke 6:35-36 and 20:34-36;
+  - 1 John 3:1-2, 3:10 and 5:1-2;
+  - Gal 3:26-29, 4:1-7 and 4:21-31;
+  - Heb 2:10-13 and 12:5-8;
+  - 2 Cor 6:18;
+  - Rom 8:14-30, 9:6-9 and 9:24-26;
+  - Eph 1:3-5 and 5:1;
+  - Phil 2:15;
+  - Matt 5:9 and 5:44-45;
+  - John 1:12-13 and 11:51-52;
+  - Titus 3:5-7;
+  - Rev 21:7.
+- In Rahlfs: Gen 21:10, 12; 2 Sam 7:14; Deut 32:5; Hos 2:1; Sir 4:10; Wis 2:13, 2:16, 5:5 and 18:13; PsSol 17:27; 3 Macc 6:28 and 7:6.
+- Jubilees 1:23-25 on the branch apocrypha-pseudepigrapha (read only).
+- The SBLGNT apparatus files in the library for Romans 8 and Galatians 4.
+- The Pass 3 `links.jsonl` of Luke, Matthew, 1 John, John, Galatians, Hebrews, 2 Corinthians, Romans, Philippians and Revelation, for every link the record cites.
+- The reference of facts, with its order and its rule on overlapping books.
+
+**What holds.**
+- Every Greek quotation of the New Testament stands in the SBLGNT as quoted.
+- Every Rahlfs quotation stands as quoted, including "identical" for Hos 2:1 / Rom 9:26 («ἐκεῖ κληθήσονται υἱοὶ θεοῦ ζῶντος») and the differences listed for Gen 21:10 / Gal 4:30.
+- The apparatus readings of section 9 that I checked (Rom 8:14, 8:23; Gal 4:7, 4:28) are as recorded.
+- Every matrix link the record cites is in the state the record gives it. Gal.4.6a>L0 and L1 are removed; the others stand or are completed or corrected.
+- The claims that υἱοθεσία occurs only in Paul, that «Αββα» stands only in Mark 14:36, Rom 8:15 and Gal 4:6, and that John and 1 John never call believers υἱοὶ θεοῦ hold by reading.
+- The boundary with U0536 is kept as the entry directs, and the first hearers of Galatians are kept apart (P07).
+- Outside sources are cited with their library copies or marked "citation needed" (Gaius; a commentary on Romans 8:19; Philo and Josephus).
+
+### Plainly wrong (corrected)
+
+1. **Section 10, Jubilees 1:23-25.**
+   - The project holds Jubilees only in English (`Jub.js` has no original text). The instructions require the record to say so and to weigh the evidence accordingly, and the record did neither.
+   - Corrected: the note now says it is Charles's English, and that it is no evidence for the Greek phrases. The words quoted stand at 1:23-24.
+   - No queue change is needed: nothing in the books rests on it.
+2. **Section 11: the direction of the added links.**
+   - The record says the Romans → Galatians direction "follows the reference's positions", and gives no basis for the two Ephesians links.
+   - The reference's own rule says that where books overlap it decides no direction. Ephesians overlaps both Galatians and Romans.
+   - Corrected: the record states the overlap and the rule.
+   - Queued: ephesians Eph.1.3a, a line that the two links are not to be made until their direction is judged with a basis.
+   - The judgement of direction is entered in the register (rv1-d08-003). For Galatians and Romans it is already handed on (H4).
+
+### Left open by the text (readings added)
+
+1. **D6, Heb 2:10 «ἀγαγόντα».**
+   - The participle may refer to God (the subject of «τελειῶσαι») or agree with «τὸν ἀρχηγόν» (the leader who brings the sons). P09 took only the first.
+   - Added, with its bearing on U0628.
+2. **D7, Titus 3:5-7.**
+   - P24 counts it for "the heir", and the study's own rule puts heirs without son words in U0547.
+   - The inclusion can also rest on the regeneration of 3:5 (U0536, beneath this concept).
+   - Added, with both bases. Queued on Titus.3.3a.
+
+### Other findings (register)
+
+- rv1-d08-002: Eph 1:5 / Rom 8:29, recorded by the study both as an observation and as a link.
+- rv1-d08-003: the direction of the links between overlapping books where no basis is given (Eph → Gal, Eph → Rom; Luke.6.27b>L0).
+
+### Handed-on matters
+
+- **H1, H2 and H3 are sound.** The passages they name call believers sons or children of God in the words of the concept: 2 Cor 6:18 «εἰς υἱοὺς καὶ θυγατέρας»; Phil 2:15 «τέκνα θεοῦ»; Rev 21:7 «ἔσται μοι υἱός»; Luke 6:35 and 20:36; Matt 5:9, 45.
+- **H4 is sound as a matter.** Its first option, "by the reference's positions", is not a basis the reference allows (correction 2). The council should read the option with that in view.
+
+**Count, U0627:** corrections 2; readings added 2; register entries 2.

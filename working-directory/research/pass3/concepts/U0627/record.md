@@ -331,6 +331,18 @@ The Greek allows both; Rom 8:15-16 gives the Spirit as the Spirit "of adoption" 
 
 **D5. Who are "the sons of God" whom the creation awaits (Rom 8:19).** The text: those who have the firstfruits of the Spirit and await the adoption (8:23), the children of 8:16, 21. An outside reading that the phrase also recalls the heavenly sons of God is known to me; I have no source in the library: citation needed (a commentary on Romans). Not supported by the wording of 8:14-23, which uses the phrase of believers.
 
+**D6. Who brings the many sons to glory (Heb 2:10).** *Added in review 1 by d08, 2027-01-02.* P09 reads "God leads 'many sons' to glory". The Greek allows two readings:
+- **(a) God.** «ἔπρεπεν γὰρ αὐτῷ, δι' ὃν τὰ πάντα ... ἀγαγόντα»: the accusative participle is the subject of the infinitive «τελειῶσαι», and «αὐτῷ» is God, for whom all things exist.
+- **(b) The leader.** «ἀγαγόντα» agrees with «τὸν ἀρχηγὸν τῆς σωτηρίας αὐτῶν», "the leader who brings many sons to glory". «ἀρχηγός» is a word of leading, and 2:11-13 continues with the Son and his brothers.
+
+The text does not decide. Either way the many are "sons" and are brought to glory, so the passage stays in the concept. What changes is whether God or the Son is the one who brings the sons. This bears on U0628.
+
+**D7. Titus 3:5-7: a passage of this concept, or of U0547.** *Added in review 1 by d08, 2027-01-02.* P24 counts Titus 3:7 «κληρονόμοι γενηθῶμεν» "for the heir". By the record's own rule (section 3, no. 5; section 5, U0547), heirs named without the son words belong to U0547. Titus 3:5-7 has no son word. The two readings:
+- **(a) This concept.** Support: the heirship follows «διὰ λουτροῦ παλιγγενεσίας» (3:5). That is the regeneration the entry of U0536 names, and U0536 stands beneath this concept. So the heirs of 3:7 are those God has begotten again.
+- **(b) U0547, related here.** Support: the words of sonship («υἱός», «τέκνον», «υἱοθεσία») are absent, and the record's rule for U0547 then applies.
+
+The text does not state that the heirs are sons. The record does not choose.
+
 ---
 
 ## 9. Textual notes gathered
@@ -363,6 +375,7 @@ From the SBLGNT apparatus in the library (`sources/raw.githubusercontent.com/Log
 - **Psalms of Solomon 17:27** (CCAT `37.PsSol.mlxx`): «πάντες υἱοὶ θεοῦ εἰσιν αὐτῶν», the people of the restored king. Usage only.
 - **3 Maccabees 6:28; 7:6** (CCAT `26.3Macc.mlxx`): the Jews are «τοὺς υἱοὺς τοῦ παντοκράτορος ἐπουρανίου θεοῦ ζῶντος» ("the sons of the almighty heavenly living God"), whom God shields "as a father for sons". Usage only: the phrase "sons of the living God" (Hos 2:1; Rom 9:26) used of Israel in the diaspora.
 - **Jubilees 1:23-25** (Charles 1913, branch apocrypha-pseudepigrapha): "I will be their Father and they shall be My children ... called children of the living God" (read for U0156). Usage only.
+  - *Corrected in review 1 by d08, 2027-01-02.* The project holds Jubilees only in an English translation (`site/data/text/Jub.js` on the branch apocrypha-pseudepigrapha gives the English with no original text). The instructions require that this be said and that the evidence be weighed accordingly. The words quoted are Charles's English, not the wording of the original. They show at most that the idea of God as Father and the people as "children of the living God" was current. They are no evidence for the Greek phrase «υἱοὶ θεοῦ ζῶντος» or «τέκνα θεοῦ». The words quoted stand at 1:23-24.
 - **Roman adoption** (tier 2 and 3): the law of adoption in Paul's time is not in the library: citation needed (Gaius, Institutes 1.97-107; or a lexicon). No claim is made about it (D2).
 - **Philo and Josephus** (tier 3): not read for this study; citation needed (where they use υἱοθεσία or "sons of God", a concordance would show).
 - **Irenaeus, Against Heresies 3.16.3 and 3.19.1** (tier 4; library copies `sources/www.newadvent.org/fathers/0103316.htm`, `0103319.htm`, the 1885 translation): Irenaeus quotes Gal 4:4-5 "that we might receive the adoption" (3.16.3), and says "the Son of God became the Son of man, that man, having been taken into the Word, and receiving the adoption, might become the son of God" (3.19.1). He also reads Ps 82:6 ("you are all sons of the Highest") of "those who have not received the gift of adoption". An outside reading, which joins adoption to the incarnation; tested against the wording: Gal 4:4-5 joins the adoption to the sending of the Son born of a woman, as Irenaeus says; the "taking into the Word" is his own.
@@ -383,6 +396,8 @@ Changes queued (phase "concept study U0627"), each in the book's `queue.jsonl`:
   - Rom.9.6a → Gal 4:28 (Gal.4.28a), repetition: «τὰ τέκνα τῆς ἐπαγγελίας» / «κατὰ Ἰσαὰκ ἐπαγγελίας τέκνα»; direction as above.
   - Eph.1.3a → Gal 4:5 (Gal.4.4a), repetition: «προορίσας ἡμᾶς εἰς υἱοθεσίαν διὰ Ἰησοῦ Χριστοῦ» / «ἵνα τὴν υἱοθεσίαν ἀπολάβωμεν».
   - Eph.1.3a → Rom 8:29 (Rom.8.28a), repetition: «προορίσας ἡμᾶς εἰς υἱοθεσίαν» / «προώρισεν συμμόρφους τῆς εἰκόνος τοῦ υἱοῦ αὐτοῦ».
+  - *Corrected in review 1 by d08, 2027-01-02.* The record gives no basis for the direction of the two Ephesians links. In the reference of facts, Ephesians (AD 57-62) overlaps Galatians (AD 49-57) and Romans (AD 55-58). The reference's rule says that where two books overlap, it does not decide the direction of a link: the analyst judges it from the texts and records the basis. The same holds for Romans → Galatians, where the record says "the direction follows the reference's positions". Positions are only the reference's way of listing; they decide no direction. So none of the four added links has a recorded basis for its direction. The direction of the Ephesians links is entered in the register (rv1-d08-003). The Galatians-Romans direction is already handed on (H4).
+  - *Noted in review 1 by d08:* P14 records the Eph 1:5 / Rom 8:29 relation as an "observation; the same verb with a different object", and this section queues the same relation as a link. The record holds both judgements of one relation. This is entered in the register (rv1-d08-002).
 - Rom.9.6a>L0: close "unverified": Rom 9:7 agrees word for word with Rahlfs Gen 21:12.
 - Gal.P3.K016, Rom.P3.concept.10, Eph.P3.C002: widen elsewhere_in_scripture to the passages of this record outside each book (Gal.P3.K016 names Exod 4:22, Hos 11:1, Mark 14:36, Rom 8:14-17, John 1:12; none names 2 Cor 6:18, Phil 2:15, Rev 21:7, Luke 6:35 or 20:36).
 - Matt.5.3b: the concept link for Matt 5:9 is queued with the note that the entry places it "near but outside" (H2).
