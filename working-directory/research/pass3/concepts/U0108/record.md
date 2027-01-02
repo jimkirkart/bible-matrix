@@ -240,3 +240,7 @@ Matters left open in this record, for the text does not decide them: the reading
 - U0113 (The Passover, its memorial and the teaching of the children), second group, rank 1, waiting (place 18): Num 9:6-14.
 - U0489 (Holiness and uncleanness, and how they pass), second group, rank 1, waiting (place 83): Num 19:14-16, 22; Hag 2:12-13.
 - U0444 (The defiled sanctuary and land), second group, rank 2, waiting (place 183): Ezek 9:7; 43:7-9; Deut 21:23; Ezek 39.
+
+## Dated note (2027-01-02, by the same analyst, writing as s-U0108 at the start of the study U0110)
+
+H01 of this study is answered in principle by the rules of review 2 on a second concept link for a passage of a contained concept (decisions-review2-d11 S4; decisions-review2-d05 rule 5; decisions-review2-d02 rule 4; decisions-review2-d08 rule 7). By those rules, and by the reading of section 13 and H01, hold lines were appended on the fifteen U0107 lines on passages that show only this unit (see the dated correction at the end of `concepts/U0107/record.md`). The council may revise that reading. This record is otherwise unchanged.
