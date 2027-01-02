@@ -63,3 +63,15 @@ Each entry gives the study, the passages, the matter, each option with its suppo
   1. The line stands, with its span widened to include 2:11-12 (the priests asked for torah; holy flesh), so that it shows what U0107 names beyond U0489 and U0108: the priests' teaching of the holy and the unclean (Lev 10:10-11; Ezek 44:23). A line replacing the span would be queued.
   2. The line is held with H02: the passage's words are U0489's matter, how holiness and uncleanness pass, and it reaches U0107 through the agreed containment (d01 rule 5).
 - **What would settle it.** The decision of H02; and, if the line stands, a span that stands in the block and shows the ground (as review 2 required of a block's line, d11 S7).
+
+---
+
+### rv3-d02-006. U0107: concept lines queued on the nineteen passages counted "by comparison" while H06 is open
+
+- **Study.** U0107. Record section 1 ("Nineteen are counted by comparison, where the wording uses the law's state or means of sin or of the city ... and are handed on together (H06)"); the entry's Excludes ("sin as such, for uncleanness is not itself sin in the text"); section 11 (a concept line on each).
+- **Passages.** Ps 51:9 «תְּחַטְּאֵנִי בְאֵזוֹב וְאֶטְהָר»; Isa 6:5-7; 30:22; 64:5 «וַנְּהִי כַטָּמֵא כֻּלָּנוּ»; Ezek 7:19-20; 24:11-13; 36:25-29; 37:23; Lam 1:8-9, 17; Zech 3:3-5; 13:1; Mal 3:3; Luke 11:37-41; Heb 10:22; Eph 5:25-27; Matt 23:25-28; John 13:10-11; Acts 15:7-9.
+- **Matter.** The study hands on whether these belong to the concept (H06) and still queues a concept line on each. That handing on is sound and is not repeated. The matter here is the lines. The entry excludes sin as such, and in several of these passages the state or means is said of sin, or set in a simile whose standard is the concept itself (Isa 64:5 «כַטָּמֵא»; Lam 1:17 «לְנִדָּה»), which is an observation under d04 R1. A link is not made while the reading it needs is open (d10 rule 3), and a record does not close what the entry excludes (d07 R4).
+- **Options.**
+  1. The lines stand, subject to H06. Support: each passage has the law's words of clean, unclean, cleansing or impurity in its own wording (T1, T2), and the matter is handed on in the record. Against it: the queue lines themselves do not name H06, so a reader of the queue would apply them without knowing the matter is open.
+  2. The lines are held until H06 is decided, and Isa 64:5 and Lam 1:17, whose wording is a simile with the concept as standard, are recorded as observations. Support: d04 R1; d07 R4; d10 rule 3; and, later, review-2 rule 5 (lines resting on an open bound are held).
+- **What would settle it.** The decision of H06; and a reading of each of the nineteen for whether the state is named of a thing or person, or only used as the standard of a likeness.

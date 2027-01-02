@@ -158,10 +158,11 @@ None. D01-D16 cover what the text leaves open.
 
 1. **rv3-d02-004.** The other U0107 lines on the sanctuary defiled (Ezek 23:38-39; Lev 20:3; Jer 7:30; 32:34; 2 Chr 36:14; Ps 79:1) under the containment of U0444: whether their words show what U0107 adds («חִלֵּל», "which he had hallowed", the nations' act), and whether U0444 reaches outside Ezekiel.
 2. **rv3-d02-005.** The line on Hag.2.10b, kept by the analyst's correction on the ground "the holy and the unclean set side by side", has the span of 2:13 only, which shows U0108's «טְמֵא־נֶפֶשׁ» and U0489's passing; the ground is in 2:11-12.
+3. **rv3-d02-006.** The nineteen concept lines on the passages counted "by comparison", queued while H06 is open and the entry excludes "sin as such".
 
 ### The matters the study handed on
 
-H01-H11 are sound. H02 (U0489 and Hag 2:11-14) is rightly open, and rv3-d02-005 concerns only the line. H05 (scope outside Leviticus and Ezekiel; U0444 against the exclusion of the land) and H06 (the nineteen passages counted by comparison with sin) are the largest: the nineteen are counted on T1 or T2 where the text sets uncleanness beside sin in one wording (for example Ezek 36:25 «וּטְהַרְתֶּם מִכֹּל טֻמְאוֹתֵיכֶם וּמִכָּל־גִּלּוּלֵיכֶם»), which is not a comparison whose standard is the concept (d04 R1), so counting them is within the rules of review 1 while the matter is open. H10 (thin wording, for example Eccl 9:2 «וְלַטָּהוֹר וְלַטָּמֵא») is rightly handed on. The analyst's correction of 08:59 is sound in the fifteen lines it holds; of the lines it keeps, Ezek.43.6a (the wall, 43:8) and Num.5.1b (three sources sent out) show what U0107 adds, and Hag.2.10b is rv3-d02-005.
+H01-H11 are sound. H02 (U0489 and Hag 2:11-14) is rightly open, and rv3-d02-005 concerns only the line. H05 (scope outside Leviticus and Ezekiel; U0444 against the exclusion of the land) and H06 (the nineteen passages counted by comparison with sin) are the largest: the nineteen are counted where the wording uses the law's state or means of cleansing of sin or of the city (for example Ps 51:9 «תְּחַטְּאֵנִי בְאֵזוֹב וְאֶטְהָר»; Ezek 36:25 «וּטְהַרְתֶּם מִכֹּל טֻמְאוֹתֵיכֶם וּמִכָּל־גִּלּוּלֵיכֶם»). Most name the state in their own words rather than set it as the standard of a simile, so counting them is not plainly contrary to d04 R1, and the handing on is sound. The lines queued on them while H06 is open are a separate matter (rv3-d02-006). H10 (thin wording, for example Eccl 9:2 «וְלַטָּהוֹר וְלַטָּמֵא») is rightly handed on. The analyst's correction of 08:59 is sound in the fifteen lines it holds; of the lines it keeps, Ezek.43.6a (the wall, 43:8) and Num.5.1b (three sources sent out) show what U0107 adds, and Hag.2.10b is rv3-d02-005.
 
 ### The other queue lines
 
@@ -172,4 +173,4 @@ The remaining concept lines are sound in span and passage id; their standing und
 - Review-2 rule 5 (d07) with d08 6(c) and d11 S5: lines that rest on widening the Description or on an open bound are held. The lines outside Leviticus and Ezekiel that rest on H05, the nineteen lines of H06 and the lines of H10 would be held.
 - d05 rule 5 (review 2): wording that the narrower entry gives as its own is the narrower's. U0489's Name is "how they pass"; the line on Hag.2.10b would be held. The lines of rv3-d02-004 whose words are U0444's Original terms (Ezek 23:38; Jer 7:30; 32:34) would be held.
 
-**Count for U0107: corrections 1; readings added 0; register entries 2.**
+**Count for U0107: corrections 1; readings added 0; register entries 3.**
