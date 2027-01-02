@@ -69,3 +69,32 @@ U0465.H01-H08 are sound in what they hand on. H01 and H02 are the entry's own op
 ### Count for U0465
 
 Corrections: 1. Readings added: 1. Register entries: 2.
+
+---
+
+## U0590. Christ seated at the right hand of God, exalted above every power
+
+**What was read.** The record (sections Editions to 13), `notes-s-U0590.md`, `handed-on.jsonl` (U0590.H01-H14), the entry (concept-list.md 224.1, with its placements at 314.1 and 222.1.10), the 30 lines of the phase "concept study U0590" in 12 books' queues, and the matrix, the Pass 3 links record and the queue at each link section 6 names. In the original, every verse of sections 2a, 2b and 2c in its verse, and in their passages: Ps 8:1-10; 68:18-19; 110:1-7; Dan 7:9-27; Luke 20:41-44; 22:66-70; 24:50-53; Acts 1:1-11; 2:29-36; 5:30-31; 7:54-56; Rom 8:31-34; 1 Cor 15:23-28; Eph 1:19-23; 4:7-10; Phil 2:9-11; 3:20-21; Col 2:8-10; 3:1; Heb 1:3-13; 2:5-9; 7:25-26; 8:1; 10:12-13; 12:2; 1 Pet 3:18-22; Matt 22:41-46; 26:62-64; 28:16-18; Mark 12:35-37; 14:55-62; Rev 3:20-21; 5:6, 13; 7:13-17; 12:5; 22:1-3. In Rahlfs: Ps 109:1, 5; 8:7; 67:19; 117:16; 3 Kgdms 2:19; Dan 7:13-14 (Old Greek and Theodotion); Isa 42:1; 52:13; 1 Esd 4:29; Wis 9:4. In Swete: Ps 109:1, 5; 8:7; 67:19; Dan 7:13-14. The Targum of Psalms at 68:19. The SBLGNT apparatus, library copy, at Phil 2:9 and 3:21.
+
+Every span of Scripture in the record and its queue lines stands in the compact text, in the verse cited (237 checked). Every span of Rahlfs, Swete, the Targum and the apparatus stands in the library or repository copy as quoted. The counts of 2a re-tally to the record's own figures (T1 24, T2 22, T3 12, T4 5; 43 passages).
+
+### Plainly wrong (corrected)
+
+1. **Ps 8:7 and Ps 68:19 counted and linked by T4 alone.** Their own wording gives man's dominion over the beasts (Ps 8:5-9) and God's going up on high (Ps 68:19, «יָהּ אֱלֹהִים»); neither names a seat, a right hand, the powers or one beside God. Their bearing on the concept is stated only by 1 Cor 15:27, Eph 1:22, Heb 2:6-8 and Eph 4:8-10, which are counted. Under d07 R3 they are recorded as later disclosure and not linked. Corrected in Counts, Method (T4), section 2a and section 11; two lines appended to psalms/queue.jsonl (Ps.8.6a, Ps.68.16a). Counts become 41 passages, 61 verses, T4 3, 22 links not held; still 14 books.
+2. **"The library copy lacks Philippians"** (Editions; section 13). The library now holds `Phil.txt` (added 2027-01-02 by s-U0467, INDEX.md line 150), and it gives the readings the record gives at Phil 2:9 and 3:21. Brought up to date under d10 rule 7. No queue line is needed.
+
+### Left open by the text (readings added)
+
+1. **D15, Dan 7:13-14: one figure, or the holy ones?** Daniel's own interpretation gives the kingdom and the dominion to «קַדִּישֵׁי עֶלְיוֹנִין» (7:18, 22, 27), with the words of 7:14 («וְכֹל ... לֵהּ יִפְלְחוּן», 7:27). The record read 7:13-14 only of the figure. The readings are: (a) a figure, (b) the holy ones, (c) both. The Gospels' use is kept apart as later disclosure.
+
+### Other findings (register)
+
+1. **rv2-d09-006.** Dan 7:13-14 is counted by the same T4, and names no seat. Whether its dominion given beside God's throne shows the concept in its own words, or only through Matt 26:64, Mark 14:62 and Matt 28:18, is for the council (d04 R4, applying R3 alike). It is not corrected here, because the passage's own wording does show an exaltation over all peoples.
+
+### Handed-on matters
+
+U0590.H01-H14 are sound in what they hand on. H01, H02 and H05 are the entry's own placements. H03 rightly follows council decision d09 section 34 on 1 Pet 3:19-20. H04 and H06 give the test's bounds with the wording of each passage (Acts 10:36; Eph 2:6; John 3:13; 1 Tim 3:16). H07, H08, H10-H13 are real questions of reading, each with its support in the text. H14 records the editions' differences without weighing them, as it should. H09 (the Books field) still lists Ps 8:7 and Ps 68:19 among the passages; after correction 1 Psalms is counted by Ps 110:1 alone, which does not change the books it names. Considered, no finding: Ps 110:1 counted by T4 (its own words give the seat); Luke 24:51 (T3, the second volume tells the same taking up, Acts 1:2, and joins it to the right hand, Acts 2:33-34); Heb 7:26 and the queued back-reference Heb 8:1 → 7:26 (8:1 «τοιοῦτον ἔχομεν ἀρχιερέα» takes up 7:26 «Τοιοῦτος ... ἀρχιερεύς», with «τῶν οὐρανῶν» / «ἐν τοῖς οὐρανοῖς»); the Revelation passages by T2; the link Matt.28.16b>L13, whose "to" field says Dan 7:13 while its span is at 7:14, already corrected by the Matthew analyst.
+
+### Count for U0590
+
+Corrections: 2. Readings added: 1. Register entries: 1.

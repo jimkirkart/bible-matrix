@@ -16,7 +16,7 @@ Concept study record, Pass 3. Analyst s-U0590, 2027-01-02. Clone study-01, branc
 ## Editions
 
 - **Hebrew and Aramaic.** WLC with OSHB, from each book's pass3/prep/plain.md. Ketiv is quoted as printed.
-- **Greek New Testament.** SBLGNT, from plain.md. Quotations keep the edition's letters and its marks of variation (⸀, ⸂ ⸃, [ ], ⟦ ⟧) as printed. Where a variant bears on a reading, the readings of the SBLGNT apparatus are cited by their sigla. The apparatus was read in the repository copy (`working-directory/sources/texts/translations-and-variants/variants/sblgntapp/`), which holds every book read here. The library copy (`sources/raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/`) lacks Philippians.
+- **Greek New Testament.** SBLGNT, from plain.md. Quotations keep the edition's letters and its marks of variation (⸀, ⸂ ⸃, [ ], ⟦ ⟧) as printed. Where a variant bears on a reading, the readings of the SBLGNT apparatus are cited by their sigla. The apparatus was read in the repository copy (`working-directory/sources/texts/translations-and-variants/variants/sblgntapp/`), which holds every book read here. The library copy (`sources/raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/`) lacks Philippians. *Corrected in review 2 by d09, 2027-01-02:* the library copy now holds Philippians (`Phil.txt`, added 2027-01-02 by s-U0467, library INDEX.md line 150). At Phil 2:9 and 3:21 it gives the readings this record gives (D08). *Reason:* standing council rule 7 of d10 (a review may bring a citation up to date).
 - **Greek Old Testament.** The CCAT morphological text of Rahlfs (library, `sources/ccat.sas.upenn.edu/gopher/text/religion/biblical/lxxmorph/`), transliterated from betacode by the analyst with breathings and accents. For Daniel, both the Old Greek and Theodotion are read. Swete's edition (repository, `working-directory/sources/texts/swete-pass2/`) was read at Ps 109:1, 5; 8:7; 67:19 and Dan 7:13-14 (Old Greek and Theodotion). It agrees with Rahlfs at Ps 109:1 and 8:7 and in the Old Greek of Dan 7:13-14. It differs at Ps 67:19, where it reads «ἀναβὰς εἰς ὕψος» (Rahlfs «ἀνέβης»), and at Theodotion Dan 7:13, where it reads «καὶ προσήχθη αὐτῷ» (Rahlfs «καὶ ἐνώπιον αὐτοῦ προσηνέχθη»). At Ps 109:5 the repository file ends the verse «βασι.», which is cut short.
 - **Targum.** The Targum of Psalms at 68:19 (Sefaria, library, INDEX.md line 252). No Targum of Ps 110, Ps 8 or Daniel is in the library's INDEX.md: citation needed (tier 5).
 
@@ -39,6 +39,7 @@ Concept study record, Pass 3. Analyst s-U0590, 2027-01-02. Clone study-01, branc
      - he shares God's own throne.
    - **T3, shown.** The text tells of his going up, being taken up or being received into heaven, or his being caught up to God's throne, where the same book joins that going to the seat or the throne. The same book includes the two volumes of Luke and Acts (Acts 1:1-2). In 1 Peter, the going of 3:19 is framed with the going into heaven of 3:22 by the one participle «πορευθεὶς». 1 Pet 3:19-20 is counted by that frame and by the standing council's decision that the proclamation stays within this concept (d09, section 34). Whether the two goings are one journey is left open (D04).
    - **T4, taken up.** An Old Testament text that later Scripture quotes or takes up by its wording for the seat or the exaltation: Ps 110:1; Ps 8:7; Ps 68:19; Dan 7:13-14. What the first hearers could understand is recorded apart from what the later text discloses.
+     - *Corrected in review 2 by d09, 2027-01-02:* under R3 (register/decisions-review1-d07.md) this test counts an Old Testament text only where its own wording also shows the seat or the exaltation. Ps 8:7 and Ps 68:19 do not, and are recorded as later disclosure (section 2a). Whether Dan 7:13-14 meets it is for the council (register review2-d09, rv2-d09-006).
    - **Not counted.**
      - A title of lordship alone, where neither the seat nor the powers are named (Acts 10:36; Rom 14:9). This belongs to U0739.
      - The believers seated with him (Eph 2:6). This belongs to U0804.
@@ -66,6 +67,8 @@ Concept study record, Pass 3. Analyst s-U0590, 2027-01-02. Clone study-01, branc
 | Read, not counted (2c) | | 23 |
 
 The counted passages lie in 14 books. Old Testament: Psalms, Daniel. New Testament: Luke, Hebrews, 1 Peter, 1 Corinthians, Romans, Ephesians, Colossians, Philippians, Matthew, Mark, Acts, Revelation. The entry names six of them (H09).
+
+*Corrected in review 2 by d09, 2027-01-02.* Ps 8:7 and Ps 68:19 are no longer counted (section 2a). The counts become: counted 41 passages, 61 verses; T1 24, T2 22, T3 12, T4 3 (Ps 110:1; Dan 7:13-14); held by a merged record 19; not held 22. The counted passages still lie in 14 books, since Psalms keeps Ps 110:1. *Reason:* each was counted by T4 alone, because later texts take it up, and its own wording shows neither the seat nor the one seated. Standing council rule R3 (register/decisions-review1-d07.md): a passage whose bearing on the concept is stated only by a later text is not linked on that ground alone; the later text is counted and the earlier passage is recorded as what it discloses. The earlier figures in the table are kept as the study wrote them.
 
 ## 1. The concept as the text shows it
 
@@ -114,10 +117,13 @@ The text says both that all things have been subjected (Eph 1:22, aorist; 1 Pet 
 
 ### 2a. Counted (43 passages, 63 verses)
 
+*Corrected in review 2 by d09, 2027-01-02: 41 passages, 61 verses; see the note under Counts.*
+
 #### Psalms (from 1446 BC, range open)
 
 - **Ps 8:7** (Ps.8.6a). T4 taken up. «תַּמְשִׁילֵהוּ בְּמַעֲשֵׂי יָדֶיךָ כֹּל שַׁתָּה תַחַת־רַגְלָיו»: man (8:5 «אֱנוֹשׁ ... וּבֶן־אָדָם») set over the works of God's hands, all things under his feet; Rahlfs «πάντα ὑπέταξας ὑποκάτω τῶν ποδῶν αὐτοῦ». First hearers: the dominion given to man at creation (Gen 1:26-28). Taken up of Christ in 1 Cor 15:27; Eph 1:22; Heb 2:6-8, with Ps 110:1 beside it in each.
 - **Ps 68:19** (Ps.68.16a). T4 taken up. «עָלִיתָ לַמָּרוֹם שָׁבִיתָ שֶּׁבִי לָקַחְתָּ מַתָּנוֹת בָּאָדָם»: God (68:18-19, «יָהּ אֱלֹהִים») goes up on high with captives and receives gifts among men; Rahlfs Ps 67:19 «ἀνέβης εἰς ὕψος ᾐχμαλώτευσας αἰχμαλωσίαν ἔλαβες δόματα ἐν ἀνθρώπῳ». Taken up in Eph 4:8 of Christ's going up, with «ἔδωκεν» for «לָקַחְתָּ» (D05).
+  - *Corrected in review 2 by d09, 2027-01-02.* Ps 8:7 and Ps 68:19 are not counted, and their concept links are withdrawn (queue, psalms, Ps.8.6a and Ps.68.16a). The earlier wording of the two entries is kept above. *Reason:* Ps 8:5-9 gives the dominion of «אֱנוֹשׁ ... וּבֶן־אָדָם» over the works of God's hands, «צֹנֶה וַאֲלָפִים כֻּלָּם וְגַם בַּהֲמוֹת שָׂדָי» (8:8); it names no seat, no right hand and no powers. Ps 68:19 is said of «יָהּ אֱלֹהִים» going up on high; it names no one beside God. Their bearing on Christ's seat and exaltation is stated only by 1 Cor 15:27, Eph 1:22, Heb 2:6-8 and Eph 4:8-10, which are counted. Under R3 (register/decisions-review1-d07.md) the two psalms are recorded as what those texts disclose, apart from what their first hearers could understand (section 1 already does so), and they are not linked on that ground. The links from the later texts to them (section 6) stand.
 - **Ps 110:1** (Ps.110.1a). T4 taken up. «נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי עַד־אָשִׁית אֹיְבֶיךָ הֲדֹם לְרַגְלֶיךָ»: YHWH's word to the one David calls «אֲדֹנִי», to sit at YHWH's right hand until YHWH makes his enemies the stool of his feet; 110:2 «רְדֵה בְּקֶרֶב אֹיְבֶיךָ» rules in the midst of them. Rahlfs Ps 109:1 «κάθου ἐκ δεξιῶν μου ἕως ἂν θῶ τοὺς ἐχθρούς σου ὑποπόδιον τῶν ποδῶν σου». First hearers: a king of David's house installed by YHWH beside himself, his enemies subdued by YHWH (section 1). Quoted in Matt 22:44; Mark 12:36; Luke 20:42-43; Acts 2:34-35; Heb 1:13; taken up in the words of the other T1 passages.
 
 #### Daniel (605-530 BC)
@@ -517,6 +523,11 @@ Each link was checked in the book's prep/matrix.md, pass3/links.jsonl and queue.
   - (a) In Dan 7:13 the one like a son of man comes «וְעַד־עַתִּיק יוֹמַיָּא», that is, to God. So the coming joined to the seat would be his coming to God, seen "from now" (Matt 26:64 «ἀπ’ ἄρτι»).
   - (b) The coming from heaven at the end (Matt 24:30; Acts 1:11).
   - The Matthew analyst handed on the time of the coming (Matt.P3 H-03). Recorded here; not decided (H08).
+- **D15. Dan 7:13-14: one figure, or the holy ones?** *Added in review 2 by d09, 2027-01-02.* The text of Daniel itself gives two answers, and neither is closed here.
+  - (a) A figure apart from the people: «כְּבַר אֱנָשׁ אָתֵה» comes with the clouds and is brought before the Ancient of Days (7:13), and the dominion is given «וְלֵהּ» (7:14). Thrones are set (7:9, O4). The Gospels take the words up of the Son of Man at the right hand (Matt 26:64; Mark 14:62).
+  - (b) The holy ones, whom the vision stands for: the interpretation gives the kingdom to them, «וִיקַבְּלוּן מַלְכוּתָא קַדִּישֵׁי עֶלְיוֹנִין» (7:18), and «יְהִיבַת לְעַם קַדִּישֵׁי עֶלְיוֹנִין» (7:27), with «וְכֹל שָׁלְטָנַיָּא לֵהּ יִפְלְחוּן» (7:27) as in 7:14.
+  - (c) Both: a figure who receives the kingdom and the people who receive it with him (7:22 «וּמַלְכוּתָא הֶחֱסִנוּ קַדִּישִׁין»; compare Rev 3:21, O6).
+  - What the first hearers could understand is (a), (b) or (c) from Daniel alone; the Gospels' use is later disclosure. Bears on rv2-d09-006.
 
 ## 9. Observations (perceived from the text; not links)
 
@@ -568,6 +579,7 @@ The queue has 30 lines in 12 books, with the phase "concept study U0590" and ana
   - 1 Pet 3:19-20: 1Pet.P3.reading.14 and H-1Pet-05 already hold the readings.
   - Eph 4:8 and the Targum: Eph.P3.RD004 holds it.
   - No link was found wrong, so no removal is queued.
+- *Corrected in review 2 by d09, 2027-01-02.* Two lines of review 2 are appended to psalms/queue.jsonl, withdrawing the concept links on Ps.8.6a and Ps.68.16a (section 2a). The concept links not held by a merged record become 22, and Psalms 1 (Ps.110.1a). The lines of the study are kept as written.
 
 ## 12. Matters handed on
 
@@ -593,7 +605,7 @@ No matter is closed in this record. D01 is recorded under the framework of the s
 ## 13. Sources
 
 - **Hebrew and Aramaic.** WLC (OSHB), as the project holds it in plain.md.
-- **Greek New Testament.** SBLGNT, as the project holds it in plain.md. The SBLGNT apparatus (repository, `working-directory/sources/texts/translations-and-variants/variants/sblgntapp/`; the library copy lacks Philippians) was read at every counted verse.
+- **Greek New Testament.** SBLGNT, as the project holds it in plain.md. The SBLGNT apparatus (repository, `working-directory/sources/texts/translations-and-variants/variants/sblgntapp/`; the library copy lacks Philippians) was read at every counted verse. *Corrected in review 2 by d09, 2027-01-02:* the library copy now holds Philippians (see Editions).
 - **Greek Old Testament.**
   - Rahlfs (CCAT, library) at Ps 109:1, 5; 8:7; 67:19; 15:8; 117:16; 79:18; 44:10; 3 Kgdms 2:19; Dan 7:13-14 (Old Greek and Theodotion); Isa 42:1; 52:13.
   - Swete (repository, `working-directory/sources/texts/swete-pass2/`) at Ps 109:1, 5; 8:7; 67:19; Dan 7:13-14.
