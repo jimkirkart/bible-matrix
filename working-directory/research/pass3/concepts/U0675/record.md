@@ -159,7 +159,9 @@ The order is the reference's (`facts/order-of-writing.json`); Luke, 1 John, Gala
 - The Spirit: the sending of the Spirit by the Father (Gal 4:6; John 14:26) and by the Son (held). The list's concepts of the Spirit were not searched beyond this entry's Includes; the bound is handed on (H7).
 - **U0868 / U0787** (the servant): at Acts 3:26 (B05).
 
-**Plainest passages:** Gal 4:4-6 (Q09-Q10); John 3:17 (Q14); 5:30 (Q20); 6:38 (Q24); 12:49 (Q46); 17:18 (Q60); 20:21 (Q64); 1 John 4:14 (Q06).
+**Plainest passages:** Gal 4:4-6 (Q09-Q10); John 3:17 (Q14); 5:30 (Q20); 6:38 (Q23); 12:49 (Q44); 17:18 (Q57); 20:21 (Q61); 1 John 4:14 (Q06).
+
+- Corrected in review 3 by d01, 2027-01-02: four of the numbers pointed to other passages of section 2. John 6:38 is Q23 (Q24 is 6:39), 12:49 is Q44 (Q46 is 14:10), 17:18 is Q57 (Q60 is 17:25), and 20:21 is Q61 (section 2 has no Q64). Earlier wording: "6:38 (Q24); 12:49 (Q46); 17:18 (Q60); 20:21 (Q64)". The passages named are unchanged. No queue line is affected.
 
 ## 6. Where a later text takes the concept up from an earlier one
 

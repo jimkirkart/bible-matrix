@@ -694,6 +694,12 @@ In Malachi, the book of remembrance (3:16) looks to «לַיּוֹם אֲשֶׁ�
 - The LXX renderings are given in sections 2 and 4.
 - Lower tiers:
   - No Targum of the Former Prophets or of Malachi is held in the library for these verses. INDEX.md and `working-directory/sources/` were checked. A reading of Targum Jonathan on 1 Sam 2:30 and Mal 1:6 is "citation needed (Targum Jonathan, e.g. Sefaria's Aramaic text)".
+    - Corrected in review 3 by d01, 2027-01-02. The library does hold Targum Jonathan on Malachi 1 (INDEX.md: `sources/www.sefaria.org/api/texts/Targum_Jonathan_on_Malachi.1/index.json`, downloaded 2027-01-02 03:25, before this study began), and on 1 Samuel 15 (`Targum_Jonathan_on_I_Samuel.15`, 03:58). Malachi 2 and 3 were added at 08:40 (`Targum_Jonathan_on_Malachi.2`, `.3`). No copy of Targum Jonathan on 1 Samuel 2 is in the index, so the "citation needed" stands for 1 Sam 2:30. The earlier wording is kept above. Reason: a source in the library is read from its copy, and "citation needed" marks only that no source is available ("Web sources"; decisions-review1-d10, rule 7). What the copies show, as outside readings of tier 5 (Aramaic: Mikraot Gedolot, public domain), read from the Aramaic:
+      - Mal 1:6: «אִם כְּאָב אֲנָא אָן דְאַתּוּן מִיַקְרוּן קֳדָמַי ... לְכוֹן כַּהֲנַיָא דִמְבַסְרִין עַל שְׁמִי». The pair is kept as honour (יקר) and contempt (בסר).
+      - Mal 2:9: «וְאַף אֲנָא יְהַבֵית יַתְכוֹן בְּסִירִין וְחַלָשִׁין לְכָל עַמָא». The answer uses the same root as 1:6, so the Targum too gives the despisers made despised in one word.
+      - Mal 2:2: «לְמִתַּן יְקָרָא לִשְׁמִי». It adds «דְחַלְתִּי» to what is to be set on the heart («וְאִם לָא תְשַׁווּן דְחַלְתִּי עַל לִבָּא»). This joins honour and fear, as the Hebrew does at 1:6.
+      - Mal 1:11: «וּבְכָל עִדַן דְאַתּוּן עָבְדִין רְעוּתִי אֲנָא אֲקַבֵּל צְלוֹתְכוֹן ... וּצְלוּתְכוֹן כְּקוּרְבַּן דְכֵי קֳדָמַי». The Targum reads the pure offering as Israel's prayer, in the present, "whenever you do my will". This is an outside reading bearing on D5. It is recorded and tested against the wording: the Hebrew names «מִנְחָה טְהוֹרָה» brought «בַּגּוֹיִם», and it says nothing of prayer or of Israel. It decides nothing.
+      - 1 Sam 15:30: «כְּעַן יַקְרֵינִי כְּעַן קֳדָם סָבֵי עַמִי». The Targum renders the same request for honour with יקר.
   - Swete's Greek Old Testament (`working-directory/sources/texts/swete-pass2/`) was not needed beyond CCAT, because no reading here turns on a difference between them.
   - No reading of the later tiers is relied on.
 
