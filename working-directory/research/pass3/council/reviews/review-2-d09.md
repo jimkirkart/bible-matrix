@@ -40,3 +40,32 @@ U0025.H01-H13 are sound. Each states a real question with wording on each side a
 ### Count for U0025
 
 Corrections: 4. Readings added: 1. Register entries: 3.
+
+---
+
+## U0465. The kingdom of YHWH and his throne, in the hand of David's sons
+
+**What was read.** The record (sections Editions to 13), `notes-s-U0465.md`, `handed-on.jsonl` (U0465.H01-H08), the entry (concept-list.md 43.7, line 3705, with its Open disagreements and the council's decision D01-46 quoted there), the entry of the parent U0093 (its Includes), the merged records 1Chr.concept.4 and 2Chr.P3.concept.07, and the 13 lines of the phase "concept study U0465" in 6 books' queues. In the original: 1 Kgs 1:46-48; 2:10-25; 10:8-9; 1 Chr 10:13-14; 12:24; 14:1-2; 16:31; 17:10-14; 28:4-7; 29:10-25; 2 Chr 6:14-16, 40-42; 7:17-18; 9:5-8; 10:15; 11:1-4; 13:4-18; 20:5-6; 21:5-7; 22:10-23:3; 36:22-23; 2 Sam 3:10; 5:12; 7:16; Judg 8:22-23; 1 Sam 8:7; 12:12; Ps 2:6; 45:7; 89:16-21; 110:1; Obad 21; Isa 66:1; Jer 3:17; Ezek 43:7; Luke 1:32-33; 22:28-30; Acts 2:29-36; 1 Cor 15:24; Eph 5:5; Matt 25:31; Heb 1:5-8; 12:2; Rev 3:7, 20-21; 5:5-6; 7:13-17; 11:15; 12:5, 10; 22:1-3, 16. In Rahlfs: 1 Chr 17:14; 28:5; 29:11, 23; 2 Chr 9:8; 13:5, 8; Ps 44:7; 88:19; PsSol 17:1, 3, 4, 21, 34, 46. In Swete (repository): 1 Chr 17:14; 28:5; 29:23; 2 Chr 9:8; 13:5, 8. The Targum of Psalms at 89:19. The SBLGNT apparatus at Heb 1:8, Rev 11:15 and 22:1. The matrix and the Pass 3 links records at the seven links of section 6.
+
+Every span of Scripture in the record stands in the compact text, in the verse cited or in one the entry marks. The span of 1 Chr 29:11-12 runs over two verses, and the record says so. Every span of Rahlfs, Swete, the Psalms of Solomon, the Targum and the apparatus stands in the library or repository file as quoted, including Swete's «ἔδωκεν βασιλέα» (2 Chr 13:5), «Δαυεὶδ» and «πρόσαωπον» (13:8), which the record gives as the file prints them. The counts (18 passages; T1 6, T2 4, T3 5, T4 7 verses; 9 held, 9 queued) agree with section 2a. The nine passages held by the merged records were checked, and a concept link is queued for each of the others. The links of section 6 exist and hold in the Pass 3 records. 2Chr.9.5a>L2 ends at 1 Chr 29:22, in the same passage as 29:23, which the record names. The record keeps what Chronicles' hearers could understand apart from what Revelation says (section 1), records its judgement on the order of Samuel, Kings and Chronicles with its basis (section 5), marks the Targum of Chronicles and of Ps 45 "citation needed", and brings in no outside reading. The BDB correction of section 13 was made by the analyst himself. The study closes none of the entry's open matters: the placements with U0025 and U0425, the nine passages the entry includes that its tests do not count, and the Greek of Chronicles are all handed on.
+
+### Plainly wrong (corrected)
+
+1. **1 Chr 28:4 counted by T1 "named".** «וַיִּבְחַר יְהוָה ... בִּי ... לִהְיוֹת לְמֶלֶךְ עַל־יִשְׂרָאֵל לְעוֹלָם» does not call the kingdom or throne YHWH's, which is what the Method's T1 requires. It does not meet T2 or T3 either. The record itself calls the verse "the ground on which 28:5 calls the throne YHWH's". *Changed:* the entry in section 2a, where the verse is now read as the setting of 28:5, and a note under Counts (T1 5 verses, 21 verses in all; 18 passages, unchanged). No queue line: 1Chr.28.4a is held by 1Chr.concept.4 and the study queued nothing on it.
+
+### Left open by the text (readings added)
+
+1. **D09, 1 Kgs 2:15: whose testimony is "from YHWH it was his".** The record reads the verse as the text showing YHWH's disposal of the kingdom against the elder's claim. The other reading is that the words are Adonijah's concession inside a renewed claim to the kingdom. Its support: 2:15 opens «כִּי־לִי הָיְתָה הַמְּלוּכָה»; Solomon's reading of the request is «וְשַׁאֲלִי־לוֹ אֶת־הַמְּלוּכָה» (2:22) and «כִּי בְנַפְשׁוֹ דִּבֶּר» (2:23); Solomon's own ground (2:24) speaks of David's throne, not YHWH's. The record's support, 2:24, is set beside it. Added as D09, "Added in review 2 by d09".
+
+### Other findings (register)
+
+1. **rv2-d09-004.** 1 Kgs 2:15 is counted by T3, while 1 Chr 10:14; 12:24; 2 Chr 10:15; 11:4 are set aside because they "show the kingdom at YHWH's disposal but do not call it his". 1 Kgs 2:15 has the same verb and ground (d04 R4). Its link is queued. The entry names it nowhere.
+2. **rv2-d09-005 (for the list).** The seven passages of Revelation are counted by T4 and linked, though the record finds that no wording joins them to Chronicles (O3), and the parent U0093 already includes Rev 11:15 and 22:1, 3. The question is whether U0465 reaches into Revelation at all. It is not the Books field (H08) or the passages set aside (H07).
+
+### Handed-on matters
+
+U0465.H01-H08 are sound in what they hand on. H01 and H02 are the entry's own open placements, and H01 rightly records that D01-46 decided "two concepts, which overlap" without settling the placement. H03 (Ps 45:7 with Heb 1:8) and H04 (Ps 89:19) are real questions of reading, each with its wording; the study counts neither verse. H05 keeps the nine passages of the entry that the tests do not count, and does not drop them. H06 is a text-critical question the study records without weighing. H07 and H08 are sound, but together they do not reach the question entered as rv2-d09-005. H03's option (c) ("your throne is like God's") is marked "citation needed" and has no support from the wording; it should be weighed as such. None of the eight is repeated in the register.
+
+### Count for U0465
+
+Corrections: 1. Readings added: 1. Register entries: 2.

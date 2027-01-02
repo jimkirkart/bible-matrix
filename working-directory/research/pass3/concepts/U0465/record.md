@@ -52,6 +52,8 @@ Also read where they bear on it: the finished studies of U0025 (by this analyst)
 
 The counted passages lie in four books: 1 Kings, 1 Chronicles, 2 Chronicles and Revelation. The entry's Books field names two of them (H08).
 
+[Corrected in review 2 by d09, 2027-01-02. Counted verses: T1 named 5 (1 Chr 28:4 is not counted; see section 2a), T2 4, T3 5, T4 7; all counted passages 18, verses **21**. The table above is kept as the earlier statement. See review-2-d09.md.]
+
 The matters left open are in sections 2b, 2c and 10. The matters handed to the standing council are in `handed-on.jsonl` (U0465.H01-H08, section 12). The changes queued are in section 11.
 
 ## 1. The concept as the text shows it
@@ -105,7 +107,7 @@ U0465 is the idea that the kingdom and throne of David's sons are YHWH's own. Th
 #### 1 Chronicles (from 538 BC, range open)
 
 - **1Chr 17:14** (1Chr.17.10a). T1 named. YHWH's word through Nathan: «וְהַעֲמַדְתִּיהוּ בְּבֵיתִי וּבְמַלְכוּתִי עַד־הָעוֹלָם וְכִסְאוֹ יִהְיֶה נָכוֹן עַד־עוֹלָם»: the son set "in my house and in my kingdom", where 2 Sam 7:16 has «בֵּיתְךָ וּמַמְלַכְתְּךָ». Rahlfs «ἐν οἴκῳ μου καὶ ἐν βασιλείᾳ αὐτοῦ»; Swete the same, printed «ἐν οἴκῳ μου καὶ ἐν βασιλεία αὐτοῦ» (D01).
-- **1Chr 28:4** (1Chr.28.4a). T1 named. In the same speech: «וַיִּבְחַר יְהוָה ... בִּי ... לִהְיוֹת לְמֶלֶךְ עַל־יִשְׂרָאֵל לְעוֹלָם ... וּבִבְנֵי אָבִי בִּי רָצָה לְהַמְלִיךְ»: YHWH chose David and made him king; the ground on which 28:5 calls the throne YHWH's.
+- **1Chr 28:4** (1Chr.28.4a). T1 named. In the same speech: «וַיִּבְחַר יְהוָה ... בִּי ... לִהְיוֹת לְמֶלֶךְ עַל־יִשְׂרָאֵל לְעוֹלָם ... וּבִבְנֵי אָבִי בִּי רָצָה לְהַמְלִיךְ»: YHWH chose David and made him king; the ground on which 28:5 calls the throne YHWH's. [Corrected in review 2 by d09, 2027-01-02: not counted; read as the setting of 28:5 in a counted passage. Reason: the verse does not call the kingdom or throne YHWH's, so it does not meet T1 as the Method states it ("The kingdom or throne held by David or a son of David is called YHWH's"); it is YHWH's choice of David to be king over Israel, with no "for YHWH" (T2) and no claim set against it (T3). This record itself calls it "the ground on which 28:5 calls the throne YHWH's". The passage 1Chr.28.4a stays counted by 28:5. The first review's points ask that a study apply its own tests to every passage it counts. No queue line is needed: the passage is held by the merged record 1Chr.concept.4 and no line was queued on it.]
 - **1Chr 28:5** (1Chr.28.4a). T1 named. David: «וַיִּבְחַר בִּשְׁלֹמֹה בְנִי לָשֶׁבֶת עַל־כִּסֵּא מַלְכוּת יְהוָה עַל־יִשְׂרָאֵל»: the throne of the kingdom of YHWH over Israel; the Greek keeps it («ἐπὶ θρόνου βασιλείας κυρίου»).
 - **1Chr 29:11** (1Chr.29.10a). T2 described. David's blessing: «לְךָ יְהוָה הַמַּמְלָכָה וְהַמִּתְנַשֵּׂא לְכֹל לְרֹאשׁ»: the kingdom is YHWH's, confessed at the making of Solomon king (29:1, 19, 22-23). The Greek has no word for the kingdom here («ἀπὸ προσώπου σου ταράσσεται πᾶς βασιλεὺς καὶ ἔθνος», D03).
 - **1Chr 29:12** (1Chr.29.10a). T2 described. «וְאַתָּה מוֹשֵׁל בַּכֹּל ... וּבְיָדְךָ לְגַדֵּל וּלְחַזֵּק לַכֹּל», taken up at 29:25 «וַיְגַדֵּל יְהוָה אֶת־שְׁלֹמֹה».
@@ -348,6 +350,7 @@ Dates are those of the reference of facts.
   
   Each could be read as the concept taken up: the throne David's son holds is God's to give, or stands at God's right hand. The tests do not count them, because the throne is not there called God's, or David's line is not named in the book. Handed on (H07).
 - **D08. Ps 45:7 and Ps 89:19.** See section 2c, H03, H04.
+- **D09. 1 Kgs 2:15: whose testimony is "from YHWH it was his".** (Added in review 2 by d09, 2027-01-02.) (a) The study's reading (T3): the text shows the kingship disposed of by YHWH against the elder's claim, in the words of the claimant himself, «וַתִּסֹּב הַמְּלוּכָה וַתְּהִי לְאָחִי כִּי מֵיְהוָה הָיְתָה לּוֹ». Support: Solomon answers with the same ground, «חַי־יְהוָה אֲשֶׁר הֱכִינַנִי ויושיביני עַל־כִּסֵּא דָּוִד אָבִי» (2:24, Ketiv «ויושיביני»), so the book confirms what Adonijah owns. (b) The words are Adonijah's concession within a request that the narrative presents as a renewed claim to the kingdom, so the verse shows the claim by right persisting, and the statement that the kingship was "from YHWH" is the speaker's, not the narrator's. Support: Adonijah opens with his own right, «כִּי־לִי הָיְתָה הַמְּלוּכָה וְעָלַי שָׂמוּ כָל־יִשְׂרָאֵל פְּנֵיהֶם לִמְלֹךְ» (2:15); Solomon reads the request as such, «וְשַׁאֲלִי־לוֹ אֶת־הַמְּלוּכָה כִּי הוּא אָחִי הַגָּדוֹל מִמֶּנִּי» (2:22), and «כִּי בְנַפְשׁוֹ דִּבֶּר אֲדֹנִיָּהוּ אֶת־הַדָּבָר הַזֶּה» (2:23). On (b) the verse's testimony to YHWH's disposal stands only through 2:24, which speaks of David's throne and the house promised (U0025) and does not call the kingdom YHWH's. The text leaves open how far the narrator makes Adonijah's words his own. It bears on the count of 1Kgs.2.13a (register rv2-d09-004).
 
 ## 9. Observations (perceived from the text; not links)
 
