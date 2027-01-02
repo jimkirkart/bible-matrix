@@ -123,8 +123,8 @@ When Ahab does the ḥesed that the "kings of ḥesed" were known for (1 Kgs 20:
 ### The New Testament
 
 - Jesus quotes Hos 6:6 twice in the Greek form «Ἔλεος θέλω καὶ οὐ θυσίαν». He applies it to his eating with sinners (Matt 9:13) and to the hungry disciples (12:7).
-- He names «τὴν κρίσιν καὶ τὸ ἔλεος καὶ τὴν πίστιν» as the weightier things of the law (Matt 23:23, linked to Mic 6:8).
-- The lawyer names the Samaritan «ὁ ποιήσας τὸ ἔλεος μετ’ αὐτοῦ», the Greek Old Testament's form of עשה חסד עם, and Jesus says «ποίει ὁμοίως» (Luke 10:37).
+- He names «τὴν κρίσιν καὶ ⸂τὸ ἔλεος⸃ καὶ τὴν πίστιν» as the weightier things of the law (Matt 23:23, linked to Mic 6:8). [Corrected in review 2 by d01, 2027-01-02: quoted as SBLGNT prints it; the record had «τὴν κρίσιν καὶ τὸ ἔλεος καὶ τὴν πίστιν». Reason: quotations stand as the edition prints them, marks and capitals included.]
+- The lawyer names the Samaritan «Ὁ ποιήσας τὸ ἔλεος μετ’ αὐτοῦ» [Corrected in review 2 by d01, 2027-01-02: quoted as SBLGNT prints it; the record had «ὁ ποιήσας τὸ ἔλεος μετ’ αὐτοῦ». Reason: quotations stand as the edition prints them, marks and capitals included.], the Greek Old Testament's form of עשה חסד עם, and Jesus says «ποίει ὁμοίως» (Luke 10:37).
 - Zechariah says that God has come «ποιῆσαι ἔλεος μετὰ τῶν πατέρων ἡμῶν», remembering the oath to Abraham (Luke 1:72-73, in the words of Mic 7:20). The neighbours hear that the Lord has magnified his ἔλεος "with" Elizabeth (Luke 1:58).
 - Acts joins «τὰ ὅσια Δαυὶδ» (Isa 55:3, Hebrew «חַסְדֵי דָוִד») to «τὸν ὅσιόν σου» (Ps 16:10, Hebrew «חֲסִידְךָ») and applies both to Jesus raised (Acts 13:34-37; 2:27).
 - James: «ἡ γὰρ κρίσις ἀνέλεος τῷ μὴ ποιήσαντι ἔλεος» (Jas 2:13).
@@ -261,6 +261,7 @@ Every passage is cited with its Pass 2 passage id. The passages follow the order
 - **2Sam 9:7** (2Sam.9.1b). Human ḥesed. «כִּי עָשֹׂה אֶעֱשֶׂה עִמְּךָ חֶסֶד בַּעֲבוּר יְהוֹנָתָן אָבִיךָ». Land restored and a place at the king's table always. Merged record.
 - **2Sam 10:2** (2Sam.10.1a). Human ḥesed. «אֶעֱשֶׂה־חֶסֶד עִם־חָנוּן בֶּן־נָחָשׁ כַּאֲשֶׁר עָשָׂה אָבִיו עִמָּדִי חֶסֶד». Ḥesed returned to a son for the father's. Refused and shamed (10:3-4). Merged record.
 - **2Sam 15:20** (2Sam.15.19a). YHWH's ḥesed. «שׁוּב וְהָשֵׁב אֶת־אַחֶיךָ עִמָּךְ חֶסֶד וֶאֱמֶת». David wishes ḥesed and truth on Ittai; the verb is not written, and the Greek does not render the words. Ittai answers with an oath of loyalty (15:21).
+  - *Corrected in review 2 by d01, 2027-01-02.* The earlier wording is kept above. The Greek does render the words. Rahlfs (CCAT 13.2Sam) ends 2 Kgdms 15:20 «καὶ κύριος ποιήσει μετὰ σοῦ ἔλεος καὶ ἀλήθειαν», "and the Lord will do ἔλεος and truth with you". So the Greek supplies both the subject and the verb that the Hebrew leaves unwritten, and it has the idiom ποιεῖν ἔλεος μετά of 2 Sam 2:6. Reason: the statement that the Greek does not render the words is contradicted by the Greek text in the library. Whose ḥesed the Hebrew means is added as a divergent reading (D15).
 - **2Sam 16:17** (2Sam.16.15a). Human ḥesed. «זֶה חַסְדְּךָ אֶת־רֵעֶךָ לָמָּה לֹא־הָלַכְתָּ אֶת־רֵעֶךָ». Absalom taunts Hushai with ḥesed to his friend forsaken. Hushai's loyalty is in fact kept to David (15:32-37).
 - **2Sam 21:7** (2Sam.21.1b). Without the word. «וַיַּחְמֹל הַמֶּלֶךְ עַל־מְפִי־בֹשֶׁת ... עַל־שְׁבֻעַת יְהוָה אֲשֶׁר בֵּינֹתָם בֵּין דָּוִד וּבֵין יְהוֹנָתָן». Shown in the account: the ḥesed sworn in 1 Sam 20:14-15 is kept by sparing Jonathan's son. The word here is חמל and the ground is the oath; held also in U0138 and U0177.
 - **2Sam 22:26** (2Sam.22.26a). The verb. «עִם־חָסִיד תִּתְחַסָּד». The parallel of Ps 18:26.
@@ -548,7 +549,7 @@ These verses contain a form of the root but were not counted, each for the reaso
 
 #### Proverbs (from 970 BC, range open)
 
-- **Prov 2:8** (Prov.2.1b). Designation. «וְדֶרֶךְ חסידו יִשְׁמֹר». A designation.
+- **Prov 2:8** (Prov.2.1b). Designation. «וְדֶרֶךְ חסידו יִשְׁמֹר» (ketiv; qere «חֲסִידָיו», plural, as at 1 Sam 2:9). A designation. [Corrected in review 2 by d01, 2027-01-02: the ketiv was not marked. Reason: the first review's point requires ketiv and qere to be marked; the record marks them at 1 Sam 2:9 and Ps 59:11 and not here.]
 - **Prov 14:34** (Prov.14.34b). Another word or a name. «וְחֶסֶד לְאֻמִּים חַטָּאת». The homonym "reproach", set against צְדָקָה that exalts. Another word (D: see divergent readings).
 
 #### Jonah (793-753 BC)
@@ -658,6 +659,7 @@ These verses contain a form of the root but were not counted, each for the reaso
 - **ἔλεος** renders חֶסֶד in most places:
   - Gen 24:49; 39:21; 40:14; Josh 2:12, 14; Judg 1:24; 8:35;
   - 1 Sam 15:6; 20:8, 14, 15; 2 Sam 2:5, 6; 3:8; 7:15; 9:1, 3 («ἔλεος θεοῦ»), 7; 10:2; 16:17; 22:51;
+  - *Added in review 2 by d01, 2027-01-02:* also 2 Sam 15:20, «καὶ κύριος ποιήσει μετὰ σοῦ ἔλεος καὶ ἀλήθειαν», where the Greek supplies subject and verb (see under 2 Sam 15:20 in section 2a). It was left out of this list because the record had said the Greek does not render the words.
   - Ruth 1:8; 2:20; 3:10; Job 6:14; 10:12; 37:13;
   - Hos 2:21; 4:1; 6:4, 6; 12:7; Mic 6:8; 7:18, 20; Isa 16:5; Zech 7:9;
   - 3 Kgdms 21:31; 2 Chr 24:22; 32:32; 2 Esdr 23:14, 22; Theodotion Dan 1:9.
@@ -681,7 +683,7 @@ These verses contain a form of the root but were not counted, each for the reaso
 
 In each place below, that ἔλεος carries ḥesed's sense is a judgement:
 - «Ἔλεος θέλω καὶ οὐ θυσίαν» (Matt 9:13; 12:7), quoting Hos 6:6 in agreement with both the Hebrew and the Greek (U0824). The judgement rests on the quotation.
-- «τὴν κρίσιν καὶ τὸ ἔλεος καὶ τὴν πίστιν» (Matt 23:23), linked to Mic 6:8 (Matt.23.23a>L1). It rests on the link.
+- «τὴν κρίσιν καὶ ⸂τὸ ἔλεος⸃ καὶ τὴν πίστιν» (Matt 23:23), linked to Mic 6:8 (Matt.23.23a>L1). It rests on the link. [Corrected in review 2 by d01, 2027-01-02: quoted as SBLGNT prints it; the record had «τὴν κρίσιν καὶ τὸ ἔλεος καὶ τὴν πίστιν». Reason: quotations stand as the edition prints them, marks and capitals included.]
 - «ποιεῖν ἔλεος μετά» (Luke 1:72; 10:37), the Greek Old Testament's form of עשה חסד עם. It rests on the construction.
 - «ἐμεγάλυνεν κύριος τὸ ἔλεος αὐτοῦ μετ’ αὐτῆς» (Luke 1:58), the Hebrew idiom of Gen 19:19 «וַתַּגְדֵּל חַסְדְּךָ אֲשֶׁר עָשִׂיתָ עִמָּדִי». It rests on the construction and on 1:72.
 - «τῷ μὴ ποιήσαντι ἔλεος» (Jas 2:13). It rests on ποιεῖν ἔλεος, the Greek form of עשה חסד, and on the passage on the neighbour of Lev 19:18 (2:8).
@@ -749,7 +751,7 @@ Each entry names the later text first.
   - What Acts discloses: the ḥesed promised to David is given in the raising of the ḥasid whom God did not give to see corruption. That ḥasid is not David, who "saw corruption" (13:36), but Jesus (13:37).
   - Ps 16:10 could be heard by its first hearers of the psalmist kept from death. The disclosure is kept apart.
 - **K09. Jer 3:12 from Ps 103:8-9.** The link Jer.3.11a>L1 exists. «כִּי־חָסִיד אֲנִי ... לֹא אֶטּוֹר לְעוֹלָם» and «וְרַב־חָסֶד» (103:8) with «לֹא־לָנֶצַח יָרִיב וְלֹא לְעוֹלָם יִטּוֹר» (103:9): YHWH's ḥesed as the ground of not keeping anger for ever. The same thought is in Mic 7:18 (observation O01).
-- **K10. 1 Pet 1:24 from Isa 40:6.** A quotation (1Pet.1.22a>L0), in the Greek «πᾶσα δόξα αὐτῆς». The New Testament takes up the verse without the word ḥesed (D13).
+- **K10. 1 Pet 1:24 from Isa 40:6.** A quotation (1Pet.1.22a>L0), in the Greek «πᾶσα δόξα ⸀αὐτῆς» [Corrected in review 2 by d01, 2027-01-02: quoted as SBLGNT prints it; the record had «πᾶσα δόξα αὐτῆς». Reason: quotations stand as the edition prints them, marks and capitals included.]. The New Testament takes up the verse without the word ḥesed (D13).
 - **K11. Prov 3:3 from Deut 6:8.** The binding on the neck and heart (Prov.P3.sense.32). The ḥesed and truth are bound as the commandments are.
 
 ## 7. Relations to other concepts
@@ -764,6 +766,7 @@ Each entry names the later text first.
   - Handed on (H6). U0418 is the same analyst's study; the judgement there and here is recorded together so that the council sees both.
 - **Contains U0138 (Jonathan and David) [disputed].** The reading supports the placement beneath this concept:
   - What Jonathan asks in the covenant of YHWH is called ḥesed four times (1 Sam 20:8, 14, 15).
+    - *Corrected in review 2 by d01, 2027-01-02.* The earlier wording is kept above. The noun stands three times in these verses, once in each: «וְעָשִׂיתָ חֶסֶד עַל־עַבְדֶּךָ» (20:8), «חֶסֶד יְהוָה» (20:14), «אֶת־חַסְדְּךָ» (20:15). And 20:8 is David's request to Jonathan, not Jonathan's: David asks Jonathan for ḥesed "for you have brought your servant into a covenant of YHWH with you". So what is asked within the covenant is called ḥesed three times, asked once by David (20:8) and twice by Jonathan (20:14-15). Reason: the count and the speaker are plain in 1 Sam 20:1-15. U0198.H3 carries the same slip ("What Jonathan asks ... three times (1 Sam 20:8, 14, 15)"); its count is right and its speaker is not. Neither changes the option the study hands on.
   - Its keeping is called ḥesed three times (2 Sam 9:1, 3, 7).
   - The bond is sworn before YHWH and reaches the house «עַד־עוֹלָם», as ḥesed reaches the house elsewhere (Josh 2:12; Ruth 1:8).
   - U0138 is one bond between two men, so it is a particular form of this concept, as the text develops it in two books.
@@ -829,6 +832,10 @@ Each entry names the later text first.
   - Not counted. Queued for the word study.
 - **D13. The Greek where it lacks ḥesed.** Hos 10:12 «εἰς καρπὸν ζωῆς», and Isa 40:6 «πᾶσα δόξα ἀνθρώπου», followed by 1 Pet 1:24. Whether the Greek read another Hebrew text is not weighed. Queued.
 - **D14. Prov 16:6 and the entry's note on U0033.** Whether ḥesed that atones ranks ḥesed above offering (U0033) is not stated by the verse. No sacrifice is named. Recorded, with U0824's list.
+- **D15. 2 Sam 15:20 «שׁוּב וְהָשֵׁב אֶת־אַחֶיךָ עִמָּךְ חֶסֶד וֶאֱמֶת»: whose ḥesed.** *Added in review 2 by d01, 2027-01-02.* The record counts the verse as YHWH's ḥesed. The Hebrew writes no subject and no verb for «חֶסֶד וֶאֱמֶת», so it can be read in two ways.
+  - (a) YHWH's, a wish: "(may YHWH do) ḥesed and truth (with you)". Support: David's words to the men of Jabesh, «וְעַתָּה יַעַשׂ־יְהוָה עִמָּכֶם חֶסֶד וֶאֱמֶת» (2 Sam 2:6), use the same pair with YHWH as subject. The Greek supplies both the subject and the verb: «καὶ κύριος ποιήσει μετὰ σοῦ ἔλεος καὶ ἀλήθειαν» (Rahlfs 2 Kgdms 15:20).
+  - (b) David's own, or Ittai's: the pair describes how Ittai is sent back, or how he is to deal with his brothers, "take back your brothers with you in ḥesed and truth". Support: the words follow at once on the commands «שׁוּב וְהָשֵׁב», and nothing in the Hebrew names YHWH. David is releasing a foreigner who came "yesterday" (15:19-20) from a bond of service, and ḥesed is done within such bonds (2 Sam 3:8; 16:17). Ittai answers with an oath of loyalty to David (15:21).
+  - The Hebrew does not settle it. In either reading the verse names ḥesed within a bond, so the concept link queued on 2Sam.15.19a stands. Its basis "YHWH's חֶסֶד" is reading (a). Not queued.
 
 ## 9. Observations (perceived from the text; not links)
 
