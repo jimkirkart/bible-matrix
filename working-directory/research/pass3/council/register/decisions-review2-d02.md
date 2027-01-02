@@ -151,3 +151,62 @@ These rules bear on entries of the same kinds in the other nine registers of rev
   - Spirit: the study's own mark of T1, YHWH the subject of the Hiphil of עור with «רוּחַ» as object; 51:11 «הֵעִיר יְהוָה אֶת־רוּחַ מַלְכֵי מָדַי» of the same act against the same city; and the «זָרִים» of 51:2, who are persons.
   - The study closed the question by following the synopsis, which decisions-review1-d01, rule 1 and d10 rule 11 do not allow.
 - **Changed.** `concepts/U0467/record.md`: notes at D5 and O11. `concepts/U0467/handed-on.jsonl`: U0467.H9. No queue line.
+
+---
+
+## Register review2-d10 (6 entries; studies U0197, U0379, U0381)
+
+### rv2-d10-001. U0197: the kind of 1Sam.15.29a>L0, "repetition", where the later text changes the words
+
+- **Decision.** Option 2, under rule 9. The link stands, and its kind is "allusion" in the matrix's present names, with the application stated in the justification.
+- **Reason.** 1 Sam 15:29 keeps the saying's form: a denial of lying, a denial of relenting, and the ground "not a man". It keeps the relenting verb. But it does not repeat the words: «יְשַׁקֵּר» for «וִיכַזֵּב», «אָדָם» for «אִישׁ ... בֶּן־אָדָם», niphal for hithpael. What it does with the saying is to apply to a sentence of judgement on a king what Numbers says of a blessing (Num 23:20). "Repetition" would tell the reader that the words recur, and they do not. The link families remain free to reconcile the name across the matrix.
+- **Changed.** `concepts/U0197/record.md`: notes in sections 7 and 12. Queue: `1-samuel`, 1Sam.15.29a (retype to allusion).
+
+### rv2-d10-002. U0379: Jer 12:7-9 counted while the sense of «נַחֲלָתִי» is open, and other passages of the same open sense not counted
+
+- **Decision.** Option 2, under rule 5. Jer 12:7-9 is held at the boundary, not counted, and its concept link is held. It goes the same way as Ps 68:10, 1 Sam 26:19, 2 Sam 20:19 and Jer 50:11, which stay uncounted and are not set aside. The sense at all five is handed on to the word study of נַחֲלָה (HO-U0379-05).
+- **Reason.** The study's own reading is the best for the people's sense: at 12:8 the inheritance raises its voice against YHWH, and in 12:7 it is «יְדִדוּת נַפְשִׁי» given into the enemies' hand. But the record itself says the passage moves between people and land: «בֵּיתִי» (12:7), and «כַּרְמִי ... חֶלְקָתִי» laid waste (12:10). The council has divided the one word into two concepts (reconcile-r1, M1), so which concept the passage shows turns on that sense. A record may not call it settled (d01 rule 1), and no concept link is applied while it is open (rule 5; d10 rule 11). Option 3 would count passages of the land's sense in the people's concept, against M1.
+- **Changed.** `concepts/U0379/record.md`: notes at Q43 and in section 12. `concepts/U0379/handed-on.jsonl`: HO-U0379-05. Queue: `jeremiah`, Jer.12.7a (the line held until the word study).
+
+### rv2-d10-003. U0379: Rom 11:1-2 counted under test A "in the words of Ps 94:14", where the same Greek words are those of 1 Sam 12:22
+
+- **Decision.** Option 2, under rule 4. Rom 11:1-2 is not counted in U0379, and its concept link is withdrawn. It is recorded as an observation beside Ps 94:14, and its place with U0129 is left to HO-U0379-01.
+- **Reason.** Paul's words are «οὐκ ἀπώσατο ὁ θεὸς τὸν λαὸν αὐτοῦ ὃν προέγνω». They name the people not cast off. They name no inheritance, and no reproach before the nations, which is the entry's Description. They are word for word the first half of both Rahlfs Ps 93:14 and 1 Kgdms 12:22. The inheritance stands only in the psalm's second half, which Paul does not quote. Counting the passage under test A credits it with words it does not have. The Romans analyst's two links (L2, L3) are not touched.
+- **Changed.** `concepts/U0379/record.md`: note at the reading added in section 9. Queue: `romans`, Rom.11.1a (the U0379 line withdrawn).
+
+### rv2-d10-004. U0379: passages named in the entry from records merged in U0130 are treated as held, and no U0379 link is queued for them
+
+- **Decision.** Option 2, as rule 7. Four lines are queued, linking Mic.7.14a, Mic.7.18a, 1Kgs.8.46b and 1Kgs.8.52a to U0379.
+- **Reason.** The entry names Mic 7:14, 18 and 1 Kgs 8:51, 53 for this concept, and the study counts them. The records that hold them, Mic.P3.concept.8 and 1Kgs.P3.concept.29, are merged in U0130, so they carry their passages to U0130. Nothing in the instructions or the entry carries the naming into the matrix as a link to U0379, and the re-reading makes only the changes written to the queues. A missing line loses a link that the entry itself names. A line that proves redundant harms nothing the re-reading cannot see. The wording of each passage shows the concept: «עַמְּךָ ... נַחֲלָתֶךָ» (Mic 7:14), «לִשְׁאֵרִית נַחֲלָתוֹ» (7:18), «עַמְּךָ וְנַחֲלָתְךָ» (1 Kgs 8:51), «לְנַחֲלָה» (8:53).
+- **Changed.** `concepts/U0379/record.md`: note in section 14. Queue: `micah`, Mic.7.14a and Mic.7.18a; `1-kings`, 1Kgs.8.46b and 1Kgs.8.52a.
+- **For the agent that starts the re-reading.** Rule 7 bears on every entry with a "Named for passages" clause. Only U0379 is in these registers.
+
+### rv2-d10-005. U0381 (for the list): test A widened to those who trust and wait, with an overlap with U0102 that is neither recorded nor handed on
+
+- **Decision.** Option 2, by passage, under rules 4 and 6.
+  - Not counted: Ps 22:5-6, 25:3, 34:6-7 and 37:18-19 and Rom 5:5. They are recorded as related passages of U0102, and their lines are held.
+  - Counted: Isa 49:23, Rom 9:33, Rom 10:11 and 1 Pet 2:6, whose lines stand.
+- **Reason.**
+  - The Description is of the shame of YHWH's people, taken away by him, with the promise that they shall never be ashamed.
+  - In the five passages set aside no shame of the people exists or is removed. The speaker is a company defined by its trust, waiting or looking, which is U0102's Description word for word ("with the promise that those who wait for him will not be put to shame"). The study's widening of test A to that company is its own, and it did not hand it on (d07 R4).
+  - Isa 49:23 is different. «לֹא־יֵבֹשׁוּ קוָֹי» is said to Zion in the oracle of her restoration, after her bereavement and exile (49:14-21). Rom 9:33, 10:11 and 1 Pet 2:6 are the Isa 28:16 promise that the entry names at Rom 10:11-13.
+- **Changed.** `concepts/U0381/record.md`: note at test A. Queue: `psalms`, Ps.22.4a, Ps.25.1a, Ps.34.5a, Ps.37.16a, and `romans`, Rom.5.3a. Each line holds the study's line and says to withdraw it unless the project director enlarges the entry.
+- **For jim.** d02 recommends the following:
+  1. U0381's entry is not enlarged to the company of those who trust and wait. That promise is U0102's.
+  2. The entries of U0381 and U0102 record that they are related and overlap at Isa 49:23.
+  3. U0381's Books add Isaiah and Romans, which its Includes already name (Isa 25:8; 54:4; Rom 10:11-13), and 1 Peter for 1 Pet 2:6, the same promise of Isa 28:16.
+
+### rv2-d10-006. U0381: Joel 1:11-12 counted under B2 while the reading of «הֹבִישׁוּ» is open, as "settled by reading"
+
+- **Decision.** Option 2, under rule 5. Joel 1:11-12 stays counted, with the reading recorded as open. The B2 pairing is stated as resting on reading shame in 1:11 or 1:12, and the sense is handed on to the word studies of בּוֹשׁ and יָבֵשׁ (HO-U0381-06).
+- **Reason.** The entry names Joel 1:11-12 and gives «הֹבִישׁוּ» as "they are put to shame". The merged record holds it. A study cannot drop it (d07 R4), and no line is at stake. The text, though, leaves the sense open in each verse. Rahlfs reads shame at 1:12 and the edition's morphology at 1:11, and 1:10 and 1:12a are of drying. A record may not call this settled (d01 rule 1). What rests on the reading, the pairing with 2:26-27 and the shame of failed labour, is said to rest on it.
+- **Changed.** `concepts/U0381/record.md`: note in section 12. `concepts/U0381/handed-on.jsonl`: HO-U0381-06. No queue line.
+
+---
+
+## Counts
+
+- `review2-d02`: 11 entries decided. None for jim. Handed on: U0185 item 7 (with item 4), U0170.H07.
+- `review2-d06`: 5 entries decided. None for jim. Handed on: U0350.H5, U0467.H9.
+- `review2-d10`: 6 entries decided. One for jim: rv2-d10-005. Handed on: HO-U0379-05, HO-U0381-06.
+- Left to the secretary: none (no entry of the three registers concerns signatures in the reference of facts).

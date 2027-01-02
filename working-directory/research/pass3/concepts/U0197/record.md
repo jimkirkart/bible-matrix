@@ -223,6 +223,7 @@ Provisional judgements for the word studies:
 ## 7. Places where a later text takes the concept up from an earlier one
 
 - **Num 23:19 → 1 Sam 15:29.** 1Sam.15.29a>L0, repetition, holds in 1Sam.L.holds.
+  [Decided in review 2 by d02, 2027-01-02 (rv2-d10-001): the link stands; its kind is not "repetition". 1 Sam 15:29 does not repeat the words of Num 23:19: the verb of lying is «יְשַׁקֵּר», not «וִיכַזֵּב», the contrast is «לֹא אָדָם הוּא», not «לֹא אִישׁ ... וּבֶן־אָדָם», and the relenting verb is niphal, not hithpael. It takes up the saying in partly other words, with its form (a denial of lying, a denial of relenting, the ground "not a man"), and applies to a sentence of judgement on a king what Numbers says of a blessing (Num 23:20 «וּבֵרֵךְ וְלֹא אֲשִׁיבֶנָּה»). In the matrix's present kinds that is an allusion, and the justification states the application, as the study already does in section 1. A line in `1-samuel/queue.jsonl` asks the 1 Samuel analyst to retype it; the link families reconcile the name across the matrix. The earlier wording is kept.]
   - The wording: «לֹא אִישׁ אֵל וִיכַזֵּב וּבֶן־אָדָם וְיִתְנֶחָם» / «לֹא יְשַׁקֵּר וְלֹא יִנָּחֵם כִּי לֹא אָדָם הוּא לְהִנָּחֵם».
   - What 1 Samuel discloses: the denial first spoken of a blessing is applied to a sentence of judgement on a king.
 - **Gen 6:6 and 1 Sam 15:11.** The prep matrix link 1Sam.15.10a>L0 → Gen 6:5 (repetition) was removed in Pass 3, with the reason "the same verb in different matters" (1Sam.L.r.33). It is now an observation.
@@ -325,6 +326,7 @@ Each link was looked up in the prep matrix, the book's Pass 3 links.jsonl and it
 
 These hold:
 - 1Sam.15.29a>L0 → Num 23:19 (repetition) and 1Sam.15.29a>L1 → 1 Sam 15:11 (repetition): in 1Sam.L.holds. The wording agrees at both ends (sections 1 and 7).
+  [Decided in review 2 by d02, 2027-01-02: 1Sam.15.29a>L0 is to be retyped "allusion" (see section 7; rv2-d10-001). 1Sam.15.29a>L1 is not in question.]
 - 1Sam.15.34a>L0 → 15:11 (structural) and 1Sam.15.34a>L1 → 15:29 (repetition): in 1Sam.L.holds. The narrator's «וַיהוָה נִחָם» frames 15:29 with 15:11.
 - Ps.110.4a>L0 → Gen 14:18 (callback): in Ps.P3.links.hold.
 - Heb.7.20a>L0 → Ps 110:4 (explicit citation, completed) and Heb.6.13b>L2 → Ps 110:4 (allusion, holds).
