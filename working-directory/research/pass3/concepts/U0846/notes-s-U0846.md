@@ -69,3 +69,18 @@
   - NT Greek: checked against plain.md with gchk.py. Marks are put back where they stand, and spans across verses are split with " ... ". The spans the checker does not find are Rahlfs or the apparatus, each checked by hand with lxxa.py and app.py.
   - Hebrew: normalised with fix_text (no misses).
 - **Psalms.** Ps 22 is placed by its heading «מִזְמוֹר לְדָוִד»; Ps 118 by the book's range (no heading).
+
+## Stage 3: the queue (2027-01-02)
+
+- **Lines appended.** 13 lines in 3 books (mark 6, matthew 3, john 4), phase "concept study U0846", analyst s-U0846. Append only; the diff has no removed line, and every file parses. No earlier line named U0846.
+  - **9 concept links:**
+    - Mark.8.31a, Mark.9.11a, Mark.9.30a, Mark.10.32a (d02 rule 7);
+    - Matt.17.10a, Matt.17.22a, Matt.20.17a, each naming U0846.H03;
+    - John.12.34a, John.18.31a.
+  - **1 link:** John.18.31a → John.12.31a (18:32 repeats 12:33).
+  - **3 readings:** John.12.31a (D01, D05), Mark.9.11a (D03), Mark.8.31a (D04).
+- **Spans checked.** The spans of the concept links were checked against each book's plain.md by a locating script, block by block with " ... ". The Rahlfs and apparatus words in the reading lines were checked by hand (lxxa.py, app.py).
+- **Not queued.**
+  - No concept link for the 16 passages held at the boundary.
+  - No link between the Gospels.
+  - No link for the observations O1-O5.
