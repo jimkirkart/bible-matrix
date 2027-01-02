@@ -186,7 +186,7 @@ Reason: The passages are Jude's description of the dreamers (Jude 8, 10).
 ### U0615. Shepherds who feed themselves
 
 Not selected.
-Reason: The concept is Jude's charge (Jude 12); God's oracle against the shepherds of Israel (Ezek 34:2, 10), from which the words come, is cited for the wording and stands with the failing shepherds of another unit, not as a passage of this concept.
+Reason: The concept is Jude's charge (Jude 12); God's oracle against the shepherds of Israel (Ezek 34:2, 10), from which the words come, is cited for the wording and belongs to U0103 (the shepherd and the flock), beneath which this unit stands, not to this concept's own passages.
 
 ### U0616. Promise without fruit
 
@@ -196,7 +196,7 @@ Reason: The passages are Jude's images of the ungodly (Jude 12-13).
 ### U0617. Grumbling
 
 Not selected.
-Reason: The concept is Jude's mark of the ungodly (Jude 16); God's complaint against the murmuring congregation (Num 14:27 «אֲשֶׁר הֵמָּה מַלִּינִים עָלָי») is named only as a comparison in the joint stage, where it was judged a distinct concept.
+Reason: The concept is Jude's mark of the ungodly (Jude 16); God's complaint against the murmuring congregation (Num 14:27 «אֲשֶׁר הֵמָּה מַלִּינִים עָלָי») is named only in the joint-stage comparison with U0062, whose passages it belongs to.
 
 ### U0618. Partiality for gain
 
@@ -207,3 +207,107 @@ Reason: The passage is Jude's charge (Jude 16), and Deut 10:17, cited as an obse
 
 Not selected.
 Reason: The passages are Jude's description of those who cause divisions (Jude 19, with 10).
+
+### U0620. The way of Cain, the error of Balaam, the gainsaying of Korah
+
+Not selected.
+Reason: The passage is Jude's woe on the ungodly (Jude 11), not a word of God.
+
+### U0621. The anointing from the Holy One: taught by God
+
+Not selected.
+Reason: That God teaches His people is stated by the apostles (1 John 2:20, 27; 1 Thess 4:9), and God's promise "all your children shall be taught of YHWH" (Isa 54:13 «וְכָל־בָּנַיִךְ לִמּוּדֵי יְהוָה») is held only as a link with its doubt and as an observation, by the council's decision (d09 section 50).
+
+### U0622. The Spirit God has given to his people, dwelling in them, against the flesh
+
+Not selected.
+Reason: The gift of the Spirit is stated by the apostles (1 John 3:24; Gal 4:6; 1 Thess 4:8; Rom 8:9; Eph 1:13); God's own promise «וְנָתַתִּי רוּחִי בָכֶם» ("and I will put my spirit in you", Ezek 37:14), whose wording 1 Thess 4:8 takes up, belongs to U0363, above this unit, not to this concept's passages.
+
+### U0623. Flesh against Spirit
+
+Not selected.
+Reason: The passages are Paul's teaching (Gal 5:16-17, 24; 3:3; 6:8), in which God does not speak.
+
+### U0624. The fruit of the Spirit and the works of the flesh
+
+Not selected.
+Reason: The lists are Paul's (Gal 5:19-23), not a word of God.
+
+### U0625. Praying in the Holy Spirit
+
+Not selected.
+Reason: The passage is Jude's exhortation (Jude 20-21).
+
+### U0626. The confession of Jesus as the Christ, the Son of God, come in flesh, and its denial
+
+Not selected.
+Reason: The confession and its denial are the apostle's teaching (1 John 2:22-23; 4:2-3, 15; 2 John 7, 9); God's testimony concerning His Son (1 John 5:9-10) is named, but its content is given in the apostle's words (5:11), not as God's speech.
+
+### U0627. Sonship to God: children and heirs of God
+
+Selected.
+Passages: Rom 9:25-26 (record Rom.P3.concept.10, passage Rom.9.25a, wording "Rom 9:26"), «ὡς καὶ ἐν τῷ Ὡσηὲ λέγει· Καλέσω τὸν οὐ λαόν μου λαόν μου ... καὶ ἔσται ἐν τῷ τόπῳ οὗ ἐρρέθη αὐτοῖς· Οὐ λαός μου ὑμεῖς, ἐκεῖ κληθήσονται υἱοὶ θεοῦ ζῶντος» ("as he says also in Hosea: I will call the not-my-people my people ... and in the place where it was said to them, you are not my people, there they shall be called sons of the living God"), the subject of λέγει being God (9:22-24); in Hosea, God's words «וְאָמַרְתִּי לְלֹא־עַמִּי עַמִּי־אַתָּה» ("and I will say to Not-my-people, you are my people", Hos 2:25) and «יֵאָמֵר לָהֶם בְּנֵי אֵל־חָי» ("it shall be said to them, sons of the living God", Hos 2:1), within the oracle in which God speaks (Hos 1:9).
+Reason: The concept is sonship by God's act, not by nature, and in a passage its Romans record cites God Himself declares that act: He calls those who were not His people His people and names them sons of the living God.
+
+### U0628. The sons whom the Son brings to glory: his brothers and the house of God
+
+Undecided.
+Passages: Heb 2:11-13 (record Heb.P3.C.025, wording at 2:11 and 2:13), «οὐκ ἐπαισχύνεται ἀδελφοὺς αὐτοὺς καλεῖν, λέγων· Ἀπαγγελῶ τὸ ὄνομά σου τοῖς ἀδελφοῖς μου, ἐν μέσῳ ἐκκλησίας ὑμνήσω σε· καὶ πάλιν· Ἐγὼ ἔσομαι πεποιθὼς ἐπ’ αὐτῷ· καὶ πάλιν· Ἰδοὺ ἐγὼ καὶ τὰ παιδία ἅ μοι ἔδωκεν ὁ θεός» ("he is not ashamed to call them brothers, saying: I will proclaim your name to my brothers, in the midst of the assembly I will sing your praise; and again: I will put my trust in him; and again: behold, I and the children whom God has given me"), from Ps 22:23 and Isa 8:17-18.
+Reason: For selection, the concept rests on the Son's own declaration of who his brothers are, in which he proclaims God's name, in a letter that says God has spoken in the Son (Heb 1:2) and addresses the Son as God (1:8); against it, the speaker is the Son, speaking to God and about God in the words of the psalmist and of Isaiah, and the test, which names God's own statements, does not itself say whether such words are counted as God's.
+
+### U0629. Origin and belonging: being of God, of the truth, of the world, of the devil
+
+Not selected.
+Reason: The passages are the apostle's teaching on who is of God and who of the devil (1 John 3:8, 10; 4:4-6; 3 John 11), not a word of God.
+
+### U0632. Boldness before him
+
+Not selected.
+Reason: The passages are the apostle's statements about boldness before God (1 John 2:28; 3:21; 4:17; 5:14).
+
+### U0633. Judgment left to the Lord
+
+Not selected.
+Reason: The words «Ἐπιτιμήσαι σοι κύριος» ("may the Lord rebuke you", Jude 9) are the archangel's and Jude 15 is Enoch's prophecy, and God's «Ἐμοὶ ἐκδίκησις» ("vengeance is mine", Heb 10:30) is noted in the entry as related but joined by no record.
+
+### U0634. Judgment written of beforehand
+
+Not selected.
+Reason: The judgement foretold is in Jude's words, Enoch's prophecy and the apostles' words (Jude 4-5, 14, 17), not in a statement of God.
+
+### U0635. The angels who sinned, kept for judgment
+
+Not selected.
+Reason: The passages are Jude's and Peter's statements of God's past judgement (Jude 6; 2 Pet 2:4), in which God does not speak.
+
+### U0637. Darkness kept for ever
+
+Not selected.
+Reason: The passages are Jude's images of the ungodly's end (Jude 13, with 6).
+
+### U0638. Overcoming and conquering
+
+Selected.
+Passages: Rev 21:7 (record Rev.P3.CON03, passage Rev.21.5a, wording "Rev 21.7"), spoken by «ὁ καθήμενος ἐπὶ τῷ θρόνῳ» (21:5), who has just said «ἐγὼ τὸ Ἄλφα καὶ τὸ Ὦ, ἡ ἀρχὴ καὶ τὸ τέλος» (21:6): «ὁ νικῶν κληρονομήσει ταῦτα, καὶ ἔσομαι αὐτῷ θεὸς καὶ αὐτὸς ἔσται μοι υἱός» ("the one who conquers shall inherit these things, and I will be his God and he shall be my son").
+Reason: In a passage the entry and its Revelation record cite, God Himself, speaking from the throne, declares who He is and what He will be to the one who conquers; the 1 John passages are the apostle's, and the promises of the seven messages (Rev 2:7; 3:21) are not needed for the selection.
+
+### U0639. The defeat of the devil and the freeing from the fear of death
+
+Not selected.
+Reason: The purpose of the Son's death is stated by the writer to the Hebrews and by the apostle (Heb 2:14-15; 1 John 3:8), not by God.
+
+### U0640. The truth, and the lie
+
+Undecided.
+Passages: John 14:6 (record John.P3.concept.24), «Ἐγώ εἰμι ἡ ὁδὸς καὶ ἡ ἀλήθεια καὶ ἡ ζωή· οὐδεὶς ἔρχεται πρὸς τὸν πατέρα εἰ μὴ δι’ ἐμοῦ» ("I am the way and the truth and the life; no one comes to the Father except through me"); John 18:37 (same record), «ἐγὼ εἰς τοῦτο γεγέννημαι καὶ εἰς τοῦτο ἐλήλυθα εἰς τὸν κόσμον, ἵνα μαρτυρήσω τῇ ἀληθείᾳ» ("for this I have been born and for this I have come into the world, that I may bear witness to the truth").
+Reason: For selection, the concept rests in part on Jesus' own declaration that he is the truth and of why he came; against it, the speaker is Jesus, and the test, which names God's own statements, does not itself say whether his words are counted as such, while the other passages, including «ὁ ἀψευδὴς θεός» ("God who does not lie", Titus 1:2), are the apostles' words about God.
+
+### U0641. Walking in the truth
+
+Not selected.
+Reason: The passages are the elder's words (2 John 4, 6; 3 John 3-4), and the commandment received from the Father is named there but not given as God's speech.
+
+### U0642. Fellow workers for the truth
+
+Not selected.
+Reason: The one passage is the elder's exhortation (3 John 8).
