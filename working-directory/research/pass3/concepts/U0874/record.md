@@ -285,7 +285,7 @@ The reference makes Isaiah's dates end before Daniel's and Jeremiah's begin. It 
 | Acts 4:24 | Exod 20:11 | the same / LXX «ἐποίησεν κύριος τὸν οὐρανὸν καὶ τὴν γῆν καὶ τὴν θάλασσαν καὶ πάντα τὰ ἐν αὐτοῖς» | Acts.4.23a>L0, allusion, holds |
 | Acts 7:41 | Exod 32:4 | «ἐμοσχοποίησαν» / the calf made | Acts.7.39a>L0, L1, hold |
 | Acts 7:47-48 | 1 Kgs 8:27 (2 Chr 6:18) | «Σολομῶν δὲ οἰκοδόμησεν αὐτῷ οἶκον. ἀλλ’ οὐχ ὁ ὕψιστος ἐν χειροποιήτοις κατοικεῖ» / LXX 3 Kgdms 8:27 «εἰ ἀληθῶς κατοικήσει ὁ θεὸς μετὰ ἀνθρώπων ἐπὶ τῆς γῆς ... ὁ οἶκος οὗτος ὃν ᾠκοδόμησα» | none: an added link is queued (allusion, probable) |
-| Acts 7:49-50 | Isa 66:1-2 | «Ὁ οὐρανός μοι θρόνος, ἡ δὲ γῆ ὑποπόδιον τῶν ποδῶν μου· ποῖον οἶκον οἰκοδομήσετέ μοι ... οὐχὶ ἡ χείρ μου ἐποίησεν ταῦτα πάντα;» / LXX «ὁ οὐρανός μοι θρόνος ἡ δὲ γῆ ὑποπόδιον τῶν ποδῶν μου ποῖον οἶκον οἰκοδομήσετέ μοι ... πάντα γὰρ ταῦτα ἐποίησεν ἡ χείρ μου» | Acts.7.48a>L0, quotation, holds |
+| Acts 7:49-50 | Isa 66:1-2 | «Ὁ οὐρανός μοι θρόνος, ἡ δὲ γῆ ὑποπόδιον τῶν ποδῶν μου· ποῖον οἶκον οἰκοδομήσετέ μοι ... οὐχὶ ἡ χείρ μου ἐποίησεν ταῦτα πάντα;» / LXX «ὁ οὐρανός μοι θρόνος ἡ δὲ γῆ ὑποπόδιον τῶν ποδῶν μου ποῖον οἶκον οἰκοδομήσετέ μοι ... πάντα γὰρ ταῦτα ἐποίησεν ἡ χείρ μου» | Acts.7.48a>L0, explicit citation (retyped in the Acts link record from "quotation"), holds. *Corrected in review 2 by d06, 2027-01-02*: the earlier wording was "quotation, holds"; acts/pass3/links.jsonl records the link as "corrected", kind "explicit citation" |
 | Acts 14:15 | Exod 20:11; Ps 146:6 | «ὃς ἐποίησεν τὸν οὐρανὸν καὶ τὴν γῆν καὶ τὴν θάλασσαν καὶ πάντα τὰ ἐν αὐτοῖς» / LXX Exod 20:11 as above (the finite verb) | Acts.14.14a>L0, L1, allusion, hold |
 | Acts 14:17 | Jer 5:24 | «ὑετοὺς διδοὺς καὶ καιροὺς» / LXX «τὸν διδόντα ἡμῖν ὑετὸν πρόιμον καὶ ὄψιμον κατὰ καιρὸν» | Acts.14.16a>L0, allusion (corrected), holds |
 | Acts 17:24-25 | Isa 42:5 | «ὁ θεὸς ὁ ποιήσας τὸν κόσμον ... διδοὺς πᾶσι ζωὴν καὶ πνοὴν» / LXX «ὁ θεὸς ὁ ποιήσας τὸν οὐρανὸν ... καὶ διδοὺς πνοὴν τῷ λαῷ» | Acts.17.24a>L1, allusion, holds |
@@ -316,7 +316,8 @@ Places that share wording but where I claim no taking up (observations, section 
   - A reading "sons of God" in a Qumran manuscript is reported in scholarship. Citation needed: no Dead Sea Scrolls edition of Deuteronomy (4QDeut^j) is in the library.
   - The reading that the nations were allotted to divine beings is M. S. Heiser's (tier 6). Citation needed: his writings are not in the library.
   - Acts 17:26 says God made the nations from one and fixed the bounds of their dwelling. It names neither sons of God nor angels. The link Acts.17.26a>L0 holds on the words for nations and bounds, whichever reading of Deut 32:8 is right. So the entry's exclusion holds. The conflict between MT and LXX is recorded, not harmonized.
-- **D5. The Greek forms of Dan 5:4, 23.** OG 5:4 «ηὐλόγουν τὰ εἴδωλα τὰ χειροποίητα αὐτῶν». OG 5:23 «ᾐνέσατε πάντα τὰ εἴδωλα τὰ χειροποίητα τῶν ἀνθρώπων καὶ τῷ θεῷ τῷ ζῶντι οὐκ εὐλογήσατε». Th follows the MT list of metals and has «τὸν θεόν οὗ ἡ πνοή σου ἐν χειρὶ αὐτοῦ». OG names the idols χειροποίητα and the true God "living". Th keeps the breath. Each Greek form has one half of what Acts 17:24-25 joins. This is a fact about the versions, and I draw nothing from it.
+- **D5. The Greek forms of Dan 5:4, 23.** OG 5:4 «ηὐλόγουν τὰ εἴδωλα τὰ χειροποίητα αὐτῶν». OG 5:23 «ᾐνέσατε πάντα τὰ εἴδωλα τὰ χειροποίητα τῶν ἀνθρώπων καὶ τῷ θεῷ τῷ ζῶντι οὐκ εὐλογήσατε». Th follows the MT list of metals and has «τὸν θεόν οὗ ἡ πνοή σου ἐν χειρὶ αὐτοῦ». OG names the idols χειροποίητα and the true God "living", and it keeps the breath in another word: OG 5:23 goes on «καὶ τὸ πνεῦμά σου ἐν τῇ χειρὶ αὐτοῦ». Th keeps the breath in the word πνοή, and has no χειροποίητα. So OG has both halves of what Acts 17:24-25 joins (with πνεῦμα, not πνοή), and Th has the breath only. This is a fact about the versions, and I draw nothing from it.
+  - *Corrected in review 2 by d06, 2027-01-02.* Earlier wording: "OG names the idols χειροποίητα and the true God 'living'. Th keeps the breath. Each Greek form has one half of what Acts 17:24-25 joins." Reason: the CCAT Rahlfs text of OG Dan 5:23 reads «... καὶ τῷ θεῷ τῷ ζῶντι οὐκ εὐλογήσατε καὶ τὸ πνεῦμά σου ἐν τῇ χειρὶ αὐτοῦ ...», so the OG does not lack the breath. No queue line carries the statement, and none is needed.
 - **D6. Jer 10 in the LXX.** The LXX of 10:1-16 lacks 10:6-8 and 10:10, and it places 10:9 after 10:4 (Rahlfs, CCAT). The confession «הוּא־אֱלֹהִים חַיִּים» (10:10) is therefore absent in the Greek. The passage stands here on the MT. 10:11 «θεοί οἳ τὸν οὐρανὸν καὶ τὴν γῆν οὐκ ἐποίησαν ἀπολέσθωσαν» is present in both.
 
 ---
@@ -355,7 +356,7 @@ These are read for usage only. They are not Scripture, and they get no passage, 
 **Links tested and found to hold** (wording checked at both ends)
 - Acts.4.23a>L0 (Exod 20:11), L1 (Ps 146:6).
 - Acts.7.39a>L0, L1 (Exod 32:1, 4).
-- Acts.7.48a>L0 (Isa 66:1), quotation.
+- Acts.7.48a>L0 (Isa 66:1), explicit citation (retyped so in the Acts link record). *Corrected in review 2 by d06, 2027-01-02*: the earlier wording was "quotation"; acts/pass3/links.jsonl records the link as corrected to the kind "explicit citation" ("Retyped to 'explicit citation'. explicit citation Isa 66.1-2"). No queue line is needed.
 - Acts.14.14a>L0-L3.
 - Acts.14.16a>L0 (Jer 5:24, as corrected).
 - Acts.17.24a>L0-L2.
