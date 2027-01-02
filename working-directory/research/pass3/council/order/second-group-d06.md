@@ -235,3 +235,122 @@ Reason: Its linked passages rest on first-group concepts: Num 14:21, where YHWH 
 Dependence: partial.
 On: U0064 Holiness; U0509 The justice of God questioned and answered.
 Reason: The second complaint is made from YHWH's holiness, "O YHWH my God, mine Holy One ... thou art of purer eyes than to behold evil" (Hab 1:12-13, which U0064 includes), and the whole complaint is God's justice questioned and waited on for an answer, the idea that U0509 records from Malachi; the first cry (1:2-4) can be read by itself.
+
+### U0387. YHWH in his holy temple: silence before him
+
+Dependence: strong.
+On: U0064 Holiness; U0039 YHWH dwelling in the midst of his people.
+Reason: The silence is commanded because YHWH is «בְּהֵיכַל קָדְשׁוֹ» (Hab 2:20), a verse U0064 includes, set against the dumb idols (2:18-19); and at Zech 2:17 the same cry follows "I will dwell in the midst of thee" (2:14-15), so the central passage cannot be read without his holiness and his dwelling.
+
+### U0389. The everlasting kingdom
+
+Dependence: strong.
+On: U0093 YHWH reigns; U0828 The Son of Man.
+Reason: The kingdom God sets up is related to U0093 at Dan 7:27, where it is called God's own everlasting kingdom (d02 section 62), and it is given to "one like the son of man" coming with the clouds (Dan 7:13-14), whose words Jesus takes for himself at his trial (Matt 26:64; Mark 14:62), so its central passages cannot be read without those two concepts; the link to the reign without end of David's son (Isa 9:6, U0096) is left open by the entry.
+
+### U0390. God reveals mysteries
+
+Dependence: partial.
+On: U0351 The former things and the new things; U0094 YHWH incomparable, above all gods; U0849 The mystery of the kingdom.
+Reason: The council kept it apart from U0351, though each makes God's knowledge of what will be a proof that he is God (d06 Q22); Nebuchadnezzar's confession "your God is a God of gods ... and a revealer of secrets" (Dan 2:47) joins it to U0094, and the Gospels' μυστήριον is the same word for the hidden made known; the centre, the God in heaven who reveals (Dan 2:19-23, 28), can be read without them.
+
+### U0391. Faithfulness under foreign rule
+
+Dependence: partial.
+On: U0135 The ten words.
+Reason: The refusal to serve or worship any god but their own before the image (Dan 3:12, 18, 28) is the keeping of the first and second words; the rest, the refusal of defilement and the prayer under the decree (1:8; 6:11), can be read without it.
+
+### U0392. The sanctuary desolated and put right
+
+Dependence: partial.
+On: U0439 For the sake of his name; U0053 Profaning and sanctifying YHWH's holy name.
+Reason: Daniel's prayer for the desolate sanctuary asks "for the Lord's sake ... for thine own sake, O my God: for thy city and thy people are called by thy name" (Dan 9:17-19), and the vessels profaned at Belshazzar's feast (5:2-4, 23) touch the profaning of what is holy to him; the desolation and the promise of the visions (8:11-14; 11:31; 12:11) can be read without them.
+
+### U0393. The heavenly princes
+
+Dependence: none.
+Reason: The watchers, Gabriel, the princes of Persia and Greece and Michael (Dan 4:10, 14; 10:13, 20-21; 12:1) are read from Daniel's visions without a first-group concept.
+
+### U0394. Confession of sin, the people's and the fathers', with God declared righteous
+
+Dependence: strong.
+On: U0440 Judgement according to sin and ways: YHWH righteous in it; U0023 YHWH remembers his covenant; U0439 For the sake of his name; U0052 The name proclaimed.
+Reason: The confession's central verdict "righteousness belongeth unto thee" (Dan 9:7, 14; Neh 9:33) is the idea of U0440, with which the entry is related in the list; Lev 26:40-42, from which its name is taken, ends "then will I remember my covenant"; Daniel asks mercy "for thine own sake" (Dan 9:19); and Neh 9:17, 31 confesses the proclaimed name.
+
+### U0395. The wise
+
+Dependence: partial.
+On: U0576 Hidden from them, and given to understand.
+Reason: The closing word of the wise, "none of the wicked shall understand; but the wise shall understand" (Dan 12:10), is understanding given set against not understanding; the wise who teach, are refined and shine (11:33-35; 12:3) can be read without it.
+
+### U0396. The book of God's record
+
+Dependence: partial.
+On: U0217 The judgement of God, and of Christ, according to works.
+Reason: The books opened when the court sits (Dan 7:10), which Rev 20:12 takes up for the judgement according to works, depend on that concept; the book in which the delivered are written (Dan 12:1; Exod 32:32) can be read without it.
+
+### U0397. The watchman and the blood required
+
+Dependence: partial.
+On: U0440 Judgement according to sin and ways.
+Reason: The warning the watchman gives is that the wicked "shall die in his iniquity" and the righteous who turns "shall die in his sin" (Ezek 3:18-21; 33:8-9), which is the judgement by one's ways that U0440 holds from Ezek 18 and 33; the charge and the prophet's accountability can be read without it.
+
+### U0398. Humbling oneself before YHWH, and his answer
+
+Dependence: partial.
+On: U0310 YHWH strikes and heals; U0054 Knowing YHWH by his acts.
+Reason: YHWH's word at the dedication answers humbling with "I will ... forgive their sin, and will heal their land" (2 Chr 7:13-14), after he has shut the heavens and sent the locust, and Manasseh's humbling ends "then Manasseh knew that YHWH he was God" (33:13); the humbling and the deferral of the evil in Kings (1 Kgs 21:29; 2 Kgs 22:19) can be read without them.
+
+### U0399. Idols and abominations: the idols in the heart and the abominations of the nations
+
+Dependence: partial.
+On: U0413 The covenant formula; U0054 Knowing YHWH by his acts; U0106 YHWH sees, searches, tests and weighs the heart.
+Reason: YHWH's answer to the idols in the heart is that he will "take the house of Israel in their own heart" (Ezek 14:5), that "ye shall know that I am YHWH" (14:8), and that "they may be my people, and I may be their God" (14:11); the abominations of the nations in Kings (2 Kgs 16:3; 17:8; 21:2) can be read without them.
+
+### U0400. The sin of Jeroboam, "which he sinned and which he made Israel sin"
+
+Dependence: partial.
+On: U0055 Redemption: bringing out of Egypt, the house of slaves; U0135 The ten words; U0117 The word of YHWH that does not fail.
+Reason: Jeroboam's calves are proclaimed "thy gods, O Israel, which brought thee up out of the land of Egypt" (1 Kgs 12:28), a sin against the God of the exodus and his words, and the fall traced to it came "as he had said by all his servants the prophets" (2 Kgs 17:23); the formula by which the kings are judged can be read without them.
+
+### U0401. YHWH or Baal: "If YHWH is God, go after him"
+
+Dependence: strong.
+On: U0125 YHWH is one; U0054 Knowing YHWH by his acts.
+Reason: The choice «אִם־יְהוָה הָאֱלֹהִים» (1 Kgs 18:21) is recorded beneath U0125, whose entry holds the confession it draws out, "YHWH, he is the God" (18:39); and Elijah's prayer is "let it be known this day that thou art God in Israel ... that this people may know that thou art YHWH God" (18:36-37).
+
+### U0402. The high places: worship outside the place YHWH chose
+
+Dependence: partial.
+On: U0051 The name of YHWH.
+Reason: The people sacrificed on the high places "because there was no house built unto the name of YHWH" (1 Kgs 3:2), so the reason given for them turns on the house for his name; the formula of the kings of Judah and the removals (2 Kgs 18:4; 23:8) can be read without it.
+
+### U0405. The enemy from the north: Babylon YHWH's servant, and the yoke that brings life
+
+Dependence: strong.
+On: U0093 YHWH reigns; U0001 God the Maker of heaven and earth.
+Reason: YHWH gives the lands into the hand of "Nebuchadnezzar my servant" on the ground "I have made the earth, the man and the beast ... and have given it unto whom it seemed meet unto me" (Jer 27:5-6), so the central passage cannot be read without the Maker who gives the kingdoms as he rules.
+
+### U0406. Seventy years
+
+Dependence: strong.
+On: U0117 The word of YHWH that does not fail; U0252 YHWH's counsel that stands.
+Reason: The entry is agreed beneath U0117: the seventy years are the term after which YHWH will "perform my good word toward you" (Jer 29:10), fulfilled "that the word of YHWH by the mouth of Jeremiah might be accomplished" (2 Chr 36:21-22; Ezra 1:1), and the next verse names "the thoughts that I think toward you" (Jer 29:11).
+
+### U0407. Release (deror) proclaimed and betrayed
+
+Dependence: strong.
+On: U0921 The covenant of YHWH with Israel made at Horeb; U0055 Redemption: bringing out of Egypt, the house of slaves; U0053 Profaning and sanctifying YHWH's holy name.
+Reason: YHWH's charge cannot be read without them: "I made a covenant with your fathers in the day that I brought them forth out of the land of Egypt, out of the house of bondmen" (Jer 34:13), the covenant cut "in the house which is called by my name", and "ye turned and polluted my name" (34:15-16).
+
+### U0408. The new and everlasting covenant
+
+Dependence: strong.
+On: U0013 The covenant (בְּרִית); U0921 The covenant of YHWH with Israel made at Horeb; U0413 The covenant formula; U0606 Christ's giving of himself for us.
+Reason: It is agreed beneath U0013, is defined against the covenant of the exodus that they broke (Jer 31:32), holds "I will be their God, and they shall be my people" (31:33), and in Hebrews is inaugurated by the blood of Christ (Heb 9:15-20; 10:16-19); none of its centre can be read without them.
+
+### U0409. The new heart and new spirit
+
+Dependence: strong.
+On: U0413 The covenant formula; U0439 For the sake of his name.
+Reason: Both passages that give the new heart end with its purpose, "that they may walk in my statutes ... and they shall be my people, and I will be their God" (Ezek 11:19-20; 36:26-28), and the gift of Ezek 36 is done "not for your sakes ... but for mine holy name's sake" (36:22, 32).
