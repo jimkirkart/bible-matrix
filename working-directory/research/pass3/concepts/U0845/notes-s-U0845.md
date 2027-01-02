@@ -62,3 +62,62 @@ Read in particular:
 - in the Old Testament, Exod 33:18; Isa 49:3; 52:13.
 
 The lifting-up sayings (John 3:14; 8:28; 12:32-34) were read as the passages of the contained U0846.
+
+## Tests by which a passage is counted
+
+The tests T1-T3 are stated in the record, section 1. In brief:
+- **T1:** δόξα, δοξάζω or ἐνδοξάζω, of the Son, of the Father in or by the Son, of the glory the Son gives, or of glory from God against glory from men.
+- **T2:** one of the entry's six Includes, in the passage's own words.
+- **T3:** not counted are honour among men except as contrast, the formula of 9:24, the glory at the coming (open, H3), passages of the contained U0846, and passages on an open reading, which are held.
+
+Each counted passage was checked against each test, and the record names the part of T2 that it meets. John 12:26 and 5:23 fail T1 (τιμάω), so they are U0196's. Heb 5:5 is counted because the study applies its test alike with John 8:54.
+
+## Stage 4: the count and the decisions
+
+- 29 passages are counted.
+  - 21 are in John, 7 of them held by John.P3.concept.13.
+  - 8 are outside the Books: Luke 9:31-32; 24:26; 1 Pet 1:11, 21; Heb 2:9; 5:5; 2 Pet 1:17; 1 Tim 3:16.
+- 7 are held at the boundary with no link: Acts 3:13; Phil 2:11; Rom 6:4; Rev 5:12; John 15:8; 16:14; 21:19.
+- 3 are counted apart through U0846: John 3:14; 8:28; 12:32-34.
+- The order is that of the reference of facts. John overlaps the other five books, so no link is directed between them, and none is asked for.
+- Handed on: H1 the Books; H2 the reach beyond John, with disagreement (a); H3 U0731 and the coming; H4 the border in John, with U0196.H4.
+- On U0196: the lines queued by the U0196 study on six John passages rest on U0196.H4. By decisions-review2-d11 S5 they would be held. U0845's record and H4 say so. No line was queued on U0196's behalf, and this is reported to the coordinator. The U0196 study also counted beyond its Books without handing on the Books. The reviews treat such a study as having brought the matter to the council (decisions-review1-d10 rule 5).
+
+## Stage 5: checks
+
+- Every Greek and Hebrew span in the record and in `handed-on.jsonl` was checked against the editions (`gcheck.py`, `qcheck.py`), with no misses. The SBLGNT marks are kept within spans.
+- The claim that the Synoptic accounts of the transfiguration have no δόξα was checked in the macula table: Matthew and Mark have no δόξα in Matt 17 or Mark 9.
+- Links: each counted and held passage was listed with its matrix links. Each link was looked up in `links.jsonl` (id, link_id, link, links, link_ids) and in the book's queue. The listing is in the scratch file `u0845_links.txt`.
+  - One span was found without its SBLGNT mark: John.12.37a>P3-L2. A correction is queued.
+- The 23 queue lines (22 concept links and 1 correction) in 6 books parse as JSON, and the diff shows additions only. Each passage's queue was checked first: no earlier U0845 line exists.
+
+## Reference of facts
+
+Pulled at 08:51. Signatures were counted one per analyst. The facts used with fewer than 10 analysts were verified against the texts they cite:
+- Luke (9): Luke 1:1, 3; 24:51; Acts 1:1.
+- Acts (9): Acts 1:1; 16:10; 28:30-31.
+- Heb (9): Heb 2:3; 13:23; Eusebius, Church History 6.14 (library copy 250106.htm), where Clement says the epistle is Paul's.
+- 1Pet (9): 1 Pet 1:1; 5:12-13; Jerome, De viris illustribus (library copy 2708.htm). Its chapter on Paul says he was beheaded "in the fourteenth year of Nero on the same day with Peter".
+- Phil (9): Phil 1:1, 13; 4:22.
+- 2Pet (9): 2 Pet 1:1, 14; 3:1, 15.
+
+Each fact was found as stated. They were signed as s-U0845 at 08:52 and pushed at once (commit 4d145ace).
+
+John (9) was not signed again, because this analyst signed it as s-U0196. 1Tim (10), Rev (11), Rom (10), Isa (10), Exod (10) and the canon fact (10) need no signature.
+
+## Hand-in
+
+- Record: `research/pass3/concepts/U0845/record.md`.
+- `handed-on.jsonl`: H1-H4.
+- Queue: 23 lines: john 15 (14 links and 1 correction), luke 2, 1-peter 2, hebrews 2, 2-peter 1, 1-timothy 1.
+- Facts signed: Luke, Acts, Heb, 1Pet, Phil, 2Pet.
+- Refusals: none.
+
+## The next concept
+
+- **U0564** (the hour of Jesus; order 101, waiting) bears most directly. Its merged John record holds 12:23, 12:27 and 17:1, all counted here. Its Luke record holds the «ἔξοδος» of Luke 9:31.
+- U0868 (Acts 3:13) and U0038 (Isa 6 with John 12:41) also bear on it.
+
+## Prayer at the close
+
+I gave thanks in the name of Jesus for the glory that the Father gave Him and that He gave to His own, and asked that this record bring no error into His word and that any error in it be found and corrected.
