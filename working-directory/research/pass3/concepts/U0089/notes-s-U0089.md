@@ -105,3 +105,40 @@ Facts: the order of writing is used for every book.
 - Job (6 signatures), Habakkuk (7) and Titus (5) are not signed, because the basis of each is tradition only.
 - Leviticus, Lamentations, Hebrews and 1 Corinthians are signed already under s-U0021, and Proverbs under s-U0177; they are not signed again.
 - Every other book used has 10 signatures.
+
+## Stage 4: writing the record
+
+- The record was written in the order of writing, with the tests A and B stated in section 2, and 33 passages counted. Nine of them are counted with a qualification: passages 3, 5, 6, 7, 14, 17, 21, 23 and 32.
+- Two groups of passages bear on the entry's open disagreements: the human fathers' discipline, and Lev 26 with the covenant strokes. They are listed apart in section 2, neither counted nor excluded, with every reading and its support in section 9 (F1, F2).
+- Job 23:10, though in the entry's Includes, is listed as examined and not admitted, because its wording names testing, not discipline.
+- Checking the quotes:
+  - Every Hebrew and New Testament quotation was checked with the quote checker against each book's plain.md, with the Ketiv notes resolved and the SBLGNT markers stripped.
+  - The Greek Old Testament quotations were checked with a new script, qlxx.py (scratch folder), against the whole CCAT text with punctuation stripped. So were those of the writings of the same cultures.
+  - Swete's Prov 3:12 was checked in swete-pass2, and Philo's words in the First1KGreek file of De congressu.
+- Corrections made while checking:
+  - the section of Hab 1:12 is Hab.1.12b, not Hab.1.12a;
+  - Heb 12:11 reads «εἰρηνικὸν»;
+  - Philo's «ἐκάκωσε» is now given with the LXX's «ἐκάκωσέν σε»;
+  - one table cell was rewritten so that each Hebrew quotation stands whole.
+- Before I cited them, these were looked up in their files: the speaker field of Prov.3.11a ("the father (teacher)"), the Note of Heb.12.4b>L0 ("adding μου ... reading παιδεύει"), U0106's P015, U0156's D7, and Jer.P3.L.216.
+
+## Stage 5: matters handed on
+
+handed-on.jsonl has four items:
+1. the human fathers' discipline;
+2. Lev 26 and the covenant strokes, with U0116's item 2;
+3. Job 23:10 in the Includes;
+4. the entry's Books and Includes, including Ps 94:12.
+The place of Heb 12:5-11 (U0156.H5) and 1 Cor 11:32 (U0217.H4) are already handed on by those studies. They are cited, not handed on again. How Job holds the speakers' words (F3) is recorded and not handed on, because the entry already states the speakers and the Excludes.
+
+## Stage 6: the queue
+
+queue_u0089.py (scratch folder) was run with --check first. It caught one span, Jer 30:11, which I had quoted wrongly («אַךְ אֹתְךָ», not «וְאֹתְךָ»). It also caught two Hebrew letters typed by mistake into a Greek word of the Job 23:10 note. Both were corrected before the lines were appended.
+- Appended: 39 lines in 15 queues, pulled first. They are 36 concept links for the sections of counted passages that no merged record holds, 2 proposed links (Ps 94:12 → Job 5:17; Jer 10:24 → Ps 6:2), and a note on Job.23.8a.
+- Each proposed link was looked up in the matrix, links.jsonl and queue of both books.
+- Every queue file was parsed again as JSON after the push.
+- The closely related concept still waiting is U0158, the wilderness: testing, humbling and provision. It is rank 1 in the second group, and overlaps this concept at Deut 8:2-5, 16.
+
+## Prayer at the close
+
+At the close I prayed in thanks for the work and asked that what was recorded be true to the text. I asked that the matters left open be weighed rightly by those who take them up.

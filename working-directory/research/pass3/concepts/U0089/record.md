@@ -276,7 +276,8 @@ These are provisional judgements for the word studies. Two senses are left to th
 9. **U0087 (the punishment of the wicked): the boundary.** Jer 30:11, 16; 46:28; 10:24-25; 1 Cor 11:32 «ἵνα μὴ σὺν τῷ κόσμῳ κατακριθῶμεν».
 10. **U0161 (turning back to God): related.** The end of the discipline is turning (Job 33:17; 36:10; Jer 31:18; Lam 3:40; Rev 3:19).
 11. **U0221 (Wisdom) and U0394 (confession): related** (Prov 1:23-30; Job 33:27; Ps 32).
-12. **U0665 / U0144 (the curse borne by another) and the servant's suffering (Isa 53:5): related, not the same.** The discipline of our peace is on him.
+12. **U0158 (the wilderness: testing, humbling and provision): overlapping at Deut 8:2-5, 16, still waiting in the order of studies.** Deut 8 joins the humbling and testing of the forty years (U0158) to the father's discipline (8:5, here). This study counts Deut 8:2-5, 16 for 8:5 and 8:16, and leaves the testing and provision of the wilderness to U0158.
+13. **U0665 / U0144 (the curse borne by another) and the servant's suffering (Isa 53:5): related, not the same.** The discipline of our peace is on him.
 
 ## 6. Plainest passages
 
@@ -407,7 +408,7 @@ Every link cited was looked up in the book's matrix, in its Pass 3 link records 
 
 ## 13. Changes queued and matters handed on
 
-**Queued** (append-only, phase "concept study U0089"). The script `queue_u0089.py`, in the scratch folder, checks every section id and span before appending.
+**Queued** (append-only, phase "concept study U0089"): 39 lines in 15 books' queues (36 concept links, 2 proposed links, 1 note). The script `queue_u0089.py`, in the scratch folder, checked every section id and span against the matrix and the text before appending.
 - Concept links to U0089 for every section of a counted passage that no merged record holds. The merged records hold Job.5.17a, Job.33.19a, Job.36.8a, Job.36.13a, Prov.3.11a and Heb.12.4b, and the book records hold Job.23.8a, which is not counted.
 - Two proposed links: Ps.94.12a → Job.5.17a, and Jer.10.22a → Ps.6.2a (section 12).
 - A note on Job.23.8a: it is in the entry's Includes but not counted by this study (handed-on item 3).
