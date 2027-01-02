@@ -394,6 +394,7 @@ These are provisional judgements for the word studies:
   - Jude 7: «ἐκπορνεύσασαι καὶ ἀπελθοῦσαι ὀπίσω σαρκὸς ἑτέρας» ("having committed fornication and gone after other flesh").
   - 2 Pet 2:7-8: «τῆς τῶν ἀθέσμων ἐν ἀσελγείᾳ ἀναστροφῆς» ("the conduct of the lawless in licentiousness"), «ἀνόμοις ἔργοις» ("lawless works").
   - Outside Scripture (section 10): pride (Sir 16:8; 3 Macc 2:5; Josephus), inhospitality to strangers (Wis 19:14; Josephus), and fornication and uncleanness (Jubilees 16:5; 20:5; Testaments).
+    *Corrected in review 3 by d06, 2027-01-02:* Josephus also belongs under the third head. In Whiston's English, Antiquities 1.11.1 joins "and abused themselves with Sodomitical practices" to the hatred of strangers, in the same sentence (section 10, corrected). The earlier wording is kept above.
   - Readings:
     - (a) The texts name different sides of one sin, each for its own hearers. Ezekiel compares Jerusalem's pride and neglect of the poor; Jude compares the intruders' defiling of the flesh.
     - (b) Ezekiel's list is the root, and Gen 19 and Jude name its fruit. «תוֹעֵבָה» in Ezek 16:50 may be read of the deed of Gen 19.
@@ -454,6 +455,10 @@ These are provisional judgements for the word studies:
   - (a) The narrator sets Gibeah forth as a new Sodom by the words of Gen 19:4-8 alone, so the measure is shown without being named (U0191, "Gibeah as Sodom").
   - (b) A retelling that shares the wording, with no comparison stated. This is the study's reading on T1 and T2.
   - Recorded and handed on (H3).
+- **D13. «כְּמַהְפֵּכַת אֱלֹהִים», "as God's overthrow" (Amos 4:11; Isa 13:19; Jer 50:40).** *Added in review 3 by d06, 2027-01-02.* The record renders the fixed form "as God's overthrow of Sodom and Gomorrah" throughout. In Amos 4:11 the form stands in YHWH's own first-person speech: «הָפַכְתִּי בָכֶם כְּמַהְפֵּכַת אֱלֹהִים אֶת־סְדֹם וְאֶת־עֲמֹרָה ... נְאֻם־יְהוָה» ("I overthrew among you as the overthrow of אֱלֹהִים, Sodom and Gomorrah ... says YHWH"). The text leaves it open how אֱלֹהִים is read.
+  - (a) אֱלֹהִים is the one who overthrew: "as God overthrew Sodom and Gomorrah". For this: «אֶת־» marks the cities as the object of the noun of action. The account has God as the subject of the same act: «וַיְהִי בְּשַׁחֵת אֱלֹהִים אֶת־עָרֵי הַכִּכָּר ... בַּהֲפֹךְ אֶת־הֶעָרִים» ("when God destroyed the cities of the plain ... when he overthrew the cities", Gen 19:29). Deut 29:22 has «אֲשֶׁר הָפַךְ יְהוָה». Rahlfs reads God as subject in all three places: «καθὼς κατέστρεψεν ὁ θεὸς» (Amos 4:11; Jer 27:40), «ὃν τρόπον κατέστρεψεν ὁ θεὸς» (Isa 13:19). On this reading YHWH speaks of himself in the third person, and his own act is set as the standard.
+  - (b) אֱלֹהִים marks the overthrow as exceedingly great, "a mighty overthrow". The noun is then joined to another noun as in «עִיר־גְּדוֹלָה לֵאלֹהִים» ("a city great to God", Jonah 3:3) and «נְשִׂיא אֱלֹהִים» ("a prince of God", Gen 23:6), where a reading of degree is also possible. For this: the third person in YHWH's first-person speech in Amos 4:11. Citation needed for the grammatical category; it would come from a Hebrew grammar, which this review does not cite.
+  - On either reading the overthrow of Sodom is the measure, and the passages are counted either way. The reading bears on section 3 (the fixed form) and on whether the form names God as the agent. Nothing is queued. It is entered for the word study of מַהְפֵּכָה.
 
 ## 9. Findings on the open disagreements and questions of the entry
 
@@ -496,6 +501,7 @@ These writings are not Scripture. Each shows how the words were used, and the re
   - "the Sodomites grew proud, on account of their riches and great wealth; they became unjust towards men, and impious towards God ... they hated strangers";
   - God "determined to punish them for their pride".
   - This names pride, riches and hatred of strangers, with the attack on the guests told after.
+  - *Corrected in review 3 by d06, 2027-01-02.* The statement above does not give all that the passage names. In the library copy (`sources/www.gutenberg.org/files/2848/2848-h/2848-h.htm`, Antiquities 1.11.1) the sentence quoted does not end at "they hated strangers". It goes on: "they hated strangers, and abused themselves with Sodomitical practices. God was therefore much displeased at them, and determined to punish them for their pride". The quotation as given is exact. But the summary leaves out a naming that stands in the same sentence, and this study exists to record the namings of Sodom's sin unharmonised (D1). **Changed:** read the summary as "This names pride, riches, hatred of strangers and (in Whiston's English) 'Sodomitical practices', with the attack on the guests told after". The evidence is still weighed as a translation, and the Greek is still citation needed. D1's list of outside namings is corrected to match. No queued line or handed-on matter cites Josephus, so no queue line is appended. The earlier wording is kept above.
 - No text of Philo on Sodom is held in the library (INDEX.md was checked; the Philo treatises held are Legum Allegoriae, Quod deus, De confusione, De migratione, De congressu and De vita Mosis). Nothing is claimed of Philo.
 
 ## 11. Outside sources

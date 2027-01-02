@@ -128,3 +128,87 @@ None. I weighed one matter and found no ground for an entry: the record says tha
 **Handed-on matters.** Items 1-5 are sound. Each gives the passages, the options with their wording, and what would settle it. Item 2 rightly sends the force of «רַק» in Judg 3:2 to the word study (d10 rule 11) and does not correct the matrix claim until then. Item 3 keeps MT, the two Greek texts and the Targum apart. Item 5 asks the council whether the order of events told is a basis of direction, which is a matter the council's rules leave to it. I found no matter for the list.
 
 **Count for U0133:** corrections 0; readings added 0; register entries 0.
+
+---
+
+## U0443. Sodom set forth as the measure and example of sin and of overthrow
+
+**Rules in force:** review 1. The study was assigned at 07:19 and finished at 07:38, before the decision files of review 2 were committed. The assignment carries the old point set.
+
+**What was read.** The record (`concepts/U0443/record.md`, 22 passages counted in 14 books), `notes-s-U0443.md`, `handed-on.jsonl` (H1-H12), the entry (concept list 161.5, with 217.4.1.9.2 and 224.1.1.4), and the study's 35 queue lines in 15 books. The queue lines were found with `grep -h '"concept study U0443"' */queue.jsonl`, and every span stands in its passage.
+
+In the original I read:
+- Gen 10:19; 13:10-13; 14:2, 8; 18:20-21; 19:4-8, 24-29;
+- Deut 29:21-27; 32:28-32;
+- Judg 19:22-25;
+- Amos 4:6-11;
+- Hos 11:8-9;
+- Isa 1:7-10; 3:9; 13:19-20;
+- Zeph 2:9;
+- Jer 20:16; 23:14; 49:18; 50:40;
+- Ezek 16:44-58;
+- Lam 4:6;
+- Jonah 3:3-4;
+- Luke 10:12; 17:26-33;
+- Matt 10:15; 11:23-24;
+- Rom 9:29;
+- 2 Pet 2:4-10;
+- Jude 5-8, 22-23;
+- Rev 11:8.
+
+Every Hebrew and New Testament quotation stands in the compact texts. Every Rahlfs quotation stands in the CCAT text at the place given: Deut 29:22; 32:32; Amos 4:11; Hos 11:8; Isa 1:7, 9, 10; 3:9; 13:19; Zeph 2:9; Jer 20:16; 23:14; 27:40; 30:12; Ezek 16:48-49; Lam 4:6; Gen 19:5; Judg 19:22 in both B and A; Wis 10:6-7; 19:14, 17; Sir 16:8; 3 Macc 2:5. This includes Rom 9:29 against Rahlfs Isa 1:9, «σπέρμα».
+
+I also checked the outside writings in the library copies:
+- Jubilees 16:5-6, 9; 20:5-6; 22:22; 36:10, on the apocrypha branch;
+- the OCR of Charles's Testaments for T. Levi 14:6, T. Naph 3:4, T. Ash 7:1 and T. Benj 9:1;
+- Whiston's Josephus, Antiquities 1.11.1.
+
+The links the record reports I checked against the matrix spans and the reference of facts. The ranges that meet are Luke/Matthew, Jude/2 Peter and Ezekiel/Lamentations; the record links none of these pairs with a direction.
+
+**General judgement.** A large and well-ordered study.
+- Its three tests are stated and applied. The three passages that meet a test only with a qualification are named at their places (Deut 32:32; Hos 11:8; Jer 20:16).
+- Where a reading is open, the record shows that the passage is counted on every reading (D2, D4, D6, D8, D9). So no queued link closes what the text leaves open (d01 rule 1; d10 rule 3).
+- It keeps the namings of Sodom's sin unharmonised, as the entry directs.
+- It keeps what Jude, 2 Peter and the Gospels disclose apart from what the hearers of Deuteronomy, the prophets and Lamentations could understand (section 4).
+- It proposes no link on the shared name alone (Isa 1:9-10).
+- The outside writings are kept in section 10 as outside readings, and their evidence is weighed as translation where the library holds only English. The one place that needs an emendation says "citation needed" (D3).
+- The signature statement of section 2 was already corrected by its own analyst in a dated correction (writing as s-U0634). I checked that correction against the analysts file, and it is right.
+
+### Plainly wrong
+
+1. **Section 10, Josephus, and D1's list of outside namings** (corrected in the record). The record quotes Antiquities 1.11.1 up to "they hated strangers" and sums it up as naming "pride, riches and hatred of strangers". In the library copy the same sentence goes on, "and abused themselves with Sodomitical practices", before "God ... determined to punish them for their pride". The quotation itself is exact. But the summary, and D1's list of outside namings, leave out a naming in the sentence quoted, in the study whose first open disagreement is how Sodom's sin is named. **Changed:**
+   - the summary now gives the whole sentence's namings, still weighed as Whiston's English;
+   - D1 adds Josephus under the third head.
+   No queue line or handed-on matter cites Josephus, so none is appended. Both corrections are marked "Corrected in review 3 by d06, 2027-01-02", and the earlier wording is kept.
+
+### Left open by the text
+
+1. **«כְּמַהְפֵּכַת אֱלֹהִים»** (Amos 4:11; Isa 13:19; Jer 50:40), added as D13. The record renders it "as God's overthrow" throughout. In Amos 4:11 the form stands in YHWH's first-person speech («הָפַכְתִּי ... כְּמַהְפֵּכַת אֱלֹהִים ... נְאֻם־יְהוָה»). The text leaves open two readings:
+   - God is the one who overthrew (Gen 19:29 «בְּשַׁחֵת אֱלֹהִים ... בַּהֲפֹךְ אֶת־הֶעָרִים»; Rahlfs «κατέστρεψεν ὁ θεὸς» in all three);
+   - the noun marks degree, as may be read in Jonah 3:3 and Gen 23:6. The grammatical category is marked "citation needed".
+   The passages are counted either way, and nothing is queued.
+
+### Other findings (register)
+
+1. **rv3-d06-004**, test T1 applied to Luke 17:32 and to Jude 23. The record counts Luke.17.31a (17:31-33) on Lot's wife alone, reaching across the matrix boundary to 17:29. It does not count Jude.1.22b (Jude 23) because "Sodom is not named". It gives no ground for the difference, and the rule in force is that a study applies its test alike (d04 R4). The options are: both as they stand, with the ground stated; Luke.17.31a held at the boundary with H11; or Jude 23 counted.
+
+Weighed and not entered:
+- The concept links on Ezek.16.53b and Deut.32.32a. The Ezekiel span is 16:56, not the excluded restoration. The Deuteronomy link is counted on both readings of D2, so neither closes a list matter (d04 R5).
+- Section 3's list of the verb הָפַךְ leaves out Amos 4:11 «הָפַכְתִּי». The list is provisional and says so.
+
+**Under the later rules.**
+- The signature count is by analyst (decisions-review2-d07 rule 7), which the analyst's own dated correction already applies.
+- The Books field does not bound the concept (d07 rule 5), so the 14 books counted stand, and H1 need ask only whether the field is widened.
+- Jude 23, an Includes passage, is kept and marked with a queued observation line, as d08 rule 6 (a) asks.
+- The passages counted "either way" meet d07 rule 3, because the open reading does not decide whether the concept is there.
+- The Jude / 2 Peter parallels remain held without direction. Neither letter tells as past an event that places it after the other (d07 rule 6).
+- Under the later rules rv3-d06-004 is sharpened: d07 rule 4 asks for the true ground to be stated, and d11 S6-S7 ask that a block be reached through the passage that holds the words.
+
+**Handed-on matters.** H1-H12 are sound.
+- Each names its passages, the options with their wording, and what would settle it.
+- H4 rightly does not undo the entry's exclusion of Ezek 16:53, and shows from 16:54 why it is in question.
+- H5 and H10 keep Deut.ho.23 and Lam.P3.RD07 with the book readings they come from.
+- H11 should be read with rv3-d06-004, which puts Luke 17:32 beside it.
+- I found no further matter for the list.
+
+**Count for U0443:** corrections 1 (marked at two places in the record); readings added 1; register entries 1.
