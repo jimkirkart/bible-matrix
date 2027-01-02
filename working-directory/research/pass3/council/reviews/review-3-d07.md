@@ -289,3 +289,49 @@ I judged H1 to H6 sound.
 ### Count
 
 U0355: corrections 3; readings added 0; register entries 1 (rv3-d07-011), and an addition to -004.
+
+## U0487. The distinction between righteous and wicked
+
+Analyst A02 (s-U0487), clone study-12. Assigned at 09:07 with the points of review 2, and judged by the rules of both reviews.
+
+### What I read
+
+- The entry, concept list 38.4, with U0488 (38.4.1) and U0087.
+- The record in full, the notes and the four items of `handed-on.jsonl`.
+- There are no queue lines: all three counted passages are held by Mal.concept.14.
+- Every Hebrew and Greek quotation of sections 1 to 8, checked against `plain.md`. All stand as quoted.
+- The Greek of Mal 3:15-21 and Ezek 21:8-9 in CCAT Rahlfs. The Targum of Mal 3:14-21 in the library's Sefaria text.
+- The Ketiv and Qere of Ezek 9:4-5 in the OSHB file. All stand as the record gives them.
+- The links of section 7 in `pass3/links.jsonl`: Mal.L.holds, Mal.L.a17, 2Pet.P3.obs.1 and obs.9, Esth.2.21a>L0 and the two Matthew links to Daniel 12. Each stands as the record says.
+- I also read, as boundary passages, Ps 73:11-20, Zeph 1:12-2:3, Job 21:14-15, 30, Eccl 8:11-14 and Jer 12:1.
+
+### Plainly wrong (corrected)
+
+1. **Section 1 ("Limits"), section 5 and F1.** The record states that "No other passage of Scripture joins the two elements the Description names", and concludes that the concept is "Malachi's alone". The notes show that only a chosen set of passages was read, with no search for the people's saying elsewhere. I corrected the claim in the three places to "among the passages read", and named three passages not read that come near both elements: Ps 73, Zeph 1:12-2:3 and Job 21:15.
+
+### Left open by the text (reading added)
+
+None. The readings of «זֵדִים», 3:17, 3:18, 3:21 and Ezek 21:8 are recorded. The sense of «וְשַׁבְתֶּם» is recorded, and rightly not handed on, since the count does not turn on it.
+
+### Other findings (dispute register)
+
+- **rv3-d07-012 (for the list).** The passages that may meet the Description outside Malachi are to be read before item 1 is decided.
+
+### Under the rules of review 2
+
+- The study applies them.
+- Rule 5: it counts nothing outside the Description and hands the widening on.
+- Rule 7: it counts signatures once per analyst. Malachi, Daniel, Matthew, Ezekiel, Isaiah, Genesis and Psalms are at ten or more. It marks Ecclesiastes (6) and Obadiah (then 4) as unverified where it mentions them, and no count or direction of its own rests on them.
+- Rule 6: the direction of Mal.L.a17 rests on the Obadiah fact. The record rightly marks it unverified and does not re-judge the link.
+- Mal 2:17 is "held at the boundary". By the study's test B it fails, because its words do not return in 3:18-21. So under rule 3 it would strictly be set apart, not held. But the study hands on (item 2) whether test B states the Description rightly, and the passage carries no line. I judged it sound as a matter handed on, not as a reading held.
+
+### The handed-on matters
+
+I judged items 1 to 4 sound.
+- Item 1 is for jim if the Description is widened. It should be read with rv3-d07-012.
+- Item 3 keeps the tension of Ezek 21:8 MT and LXX and of Eccl 9:2 unharmonised, as "How Scripture is read" requires.
+- Item 4 rightly keeps the Greek «ἀλλογενεῖς» apart from the entry's exclusion, without weighing it.
+
+### Count
+
+U0487: corrections 1; readings added 0; register entries 1 (rv3-d07-012).

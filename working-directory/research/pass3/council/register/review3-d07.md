@@ -114,3 +114,19 @@ Standing council of the Pass 3 concept council. Member d07, 2027-01-02. Studies 
   2. *Shared common words without a text that joins them are an observation.* Then the line Q-L2 is withdrawn by an appended line, and the pair is recorded beside O1.
 - **What would settle it:** a reading of the two pairs by the same test, whichever it is.
 
+
+### rv3-d07-012. U0487: the Description's two elements looked for only in the passages the study chose to read (for the list)
+
+- **Study:** U0487 (A02). Record section 1 ("Limits"), section 5 and F1, corrected in review 3 to bound the claim to the passages read. Handed-on item 1.
+- **Matter:**
+  - The study's finding that the concept "is Malachi's alone" rests on the claim that no other passage joins the people's saying that God makes no difference to the distinction shown. But the notes list the passages read, and no search was made for the saying.
+  - Passages not read come near both elements:
+    - Ps 73: «וְאָמְרוּ אֵיכָה יָדַע־אֵל» (73:11) and «אַךְ־רִיק זִכִּיתִי לְבָבִי» (73:13), in words close to Mal 3:14 «שָׁוְא עֲבֹד אֱלֹהִים». Then «אָבִינָה לְאַחֲרִיתָם» (73:17) and the wicked brought to ruin (73:18-20).
+    - Zeph 1:12 «הָאֹמְרִים בִּלְבָבָם לֹא־יֵיטִיב יְהוָה וְלֹא יָרֵעַ», followed by the day (1:14) and «אוּלַי תִּסָּתְרוּ בְּיוֹם אַף־יְהוָה» for the humble (2:3).
+    - Job 21:15 «מַה־שַׁדַּי כִּי־נַעַבְדֶנּוּ וּמַה־נּוֹעִיל», the saying of the wicked, with Job's own denial of the distinction in 21:30 «כִּי לְיוֹם אֵיד יֵחָשֶׂךְ רָע».
+  - I do not judge whether any of them meets the Description. Ps 73 has no "day". Zeph 1:12 denies that YHWH acts at all, and 2:3 names only one party. Job 21 is a speech in dispute.
+  - But the finding that bears on item 1, and on the entry's open disagreements with U0087 (g01-088; g04.59), stands on a reading that did not look.
+- **Options:**
+  1. *The council reads these passages with item 1,* and decides whether the Description is met outside Malachi.
+  2. *The list records that the denial answered on the day is found only in Malachi among the passages read,* and the entry's Description stands. The passages above are recorded as examined, with the reason each fails.
+- **What would settle it:** a reading of Ps 73, Zeph 1:12-2:3 and Job 21 against tests A and B of the study, before item 1 is decided.

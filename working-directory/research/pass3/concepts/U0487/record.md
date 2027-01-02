@@ -22,7 +22,7 @@ The words of the denial return in the judgement: «זֵדִים» and «עֹשֵ
 **What the concept is.** It is a distinction that YHWH shows, on "the day that I make" (3:17, 21), between two kinds of people, named by their conduct toward him. It is not named by birth or nation, and it is not a distinction seen now in prosperity: the present is what the people complain of. Both exclusions are the entry's, and the text bears them out. The distinction answers the people's denial.
 
 **Limits.**
-- The Description and the merged record name Mal 3:15, 18-21. No other passage of Scripture joins the two elements the Description names: the distinction shown on YHWH's day, and the people's saying that he does not make it.
+- The Description and the merged record name Mal 3:15, 18-21. No other passage of Scripture joins the two elements the Description names: the distinction shown on YHWH's day, and the people's saying that he does not make it. [Corrected in review 3 by d07, 2027-01-02: the record states this of all Scripture, but the study read only the passages listed in its notes (stages 1-2), and no search was made for the people's saying elsewhere. Some passages not read join a saying that serving God is vain, or that God does not act, to the end of the wicked seen or the faithful spared. Ps 73:11-13 «וְאָמְרוּ אֵיכָה יָדַע־אֵל» and «אַךְ־רִיק זִכִּיתִי לְבָבִי», with 73:17 «אָבִינָה לְאַחֲרִיתָם». Zeph 1:12 «הָאֹמְרִים בִּלְבָבָם לֹא־יֵיטִיב יְהוָה וְלֹא יָרֵעַ», with the day of 1:14 and 2:3 «אוּלַי תִּסָּתְרוּ בְּיוֹם אַף־יְהוָה». Job 21:15 «מַה־שַׁדַּי כִּי־נַעַבְדֶנּוּ וּמַה־נּוֹעִיל». Whether any of them meets the Description is not judged here (register rv3-d07-012). Read the claim as: "Among the passages read, none joins the two elements."]
 - Passages elsewhere that show a separation of righteous and wicked at God's judgement without that denial are recorded in section 2. Whether they belong here is a widening of the Description, and it is handed on (item 1).
 
 **First hearers and later disclosure.** The first hearers were told they would see the difference «בַּיּוֹם אֲשֶׁר אֲנִי עֹשֶׂה». No later text takes up Mal 3:18-21 in wording that points to it. The observations of 2 Peter on Mal 3:19-20 (2Pet.P3.obs.1, obs.9) are not links. Later Scripture speaks of a separation at the end in its own words (Matt 13:49 «ἀφοριοῦσιν τοὺς πονηροὺς ἐκ μέσου τῶν δικαίων»; Matt 25:32 «ἀφορίσει αὐτοὺς ἀπ’ ἀλλήλων»). Those passages take up Daniel 12, not Malachi (held links Matt.13.36b>L0 → Dan 12:3; Matt.25.31b>L11 → Dan 12:2). They are recorded as related passages, not as disclosure of Malachi.
@@ -93,7 +93,7 @@ The people's denial is spoken now (3:13-15). YHWH hears (3:16). The distinction 
 
 ## 5. Relations
 
-- **Beneath U0087 (agreed), U0268 and U0509 (recorded).** The text bears out each place: the two kinds of men and their end (U0087), the day (U0268), and the answer to the denial (U0509). The entry's open disagreements on how U0487 stands with U0087 (g01-088; g04.59) are recorded and not decided here. What this study adds bears on them: no passage outside Malachi has the denial, so the distinction answering the denial is Malachi's own (item 1).
+- **Beneath U0087 (agreed), U0268 and U0509 (recorded).** The text bears out each place: the two kinds of men and their end (U0087), the day (U0268), and the answer to the denial (U0509). The entry's open disagreements on how U0487 stands with U0087 (g01-088; g04.59) are recorded and not decided here. What this study adds bears on them: no passage outside Malachi has the denial, so the distinction answering the denial is Malachi's own (item 1). [Corrected in review 3 by d07, 2027-01-02: among the passages read; see section 1, "Limits".]
 - **Contains U0488 (Serving God).**
 - **U0217 (judgement according to works).** The separation at the judgement by works (Matt 25:31-46) lies near it; it is not counted here.
 
@@ -121,7 +121,7 @@ Mal 3:18 «וְשַׁבְתֶּם וּרְאִיתֶם בֵּין צַדִּיק
 
 ## 9. Findings
 
-- **F1.** The concept, as the entry states it, is Malachi's alone: the distinction shown on YHWH's day as the answer to the people's denial. The separation at the end without the denial (Daniel 12; Matthew 13; 25) is recorded, and whether to widen the concept to it is handed on (item 1).
+- **F1.** The concept, as the entry states it, is Malachi's alone: the distinction shown on YHWH's day as the answer to the people's denial. [Corrected in review 3 by d07, 2027-01-02: "Malachi's alone" holds only among the passages read; see the correction in section 1, "Limits", and register rv3-d07-012.] The separation at the end without the denial (Daniel 12; Matthew 13; 25) is recorded, and whether to widen the concept to it is handed on (item 1).
 - **F2.** Whether Mal 2:17 belongs to the denial is open (item 2).
 - **F3.** Ezek 21:8-9 (MT) and Eccl 9:2 stand in tension with Mal 3:18 and are recorded without harmonising (item 3).
 - **F4.** The Greek «ἀλλογενεῖς» at 3:19 is recorded (item 4).
