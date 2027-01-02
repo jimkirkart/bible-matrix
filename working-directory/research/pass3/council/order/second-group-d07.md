@@ -346,3 +346,116 @@ Reason: The irrevocable law of Persia and Media (Esth 1:19; 8:8; 9:27) is read f
 
 Dependence: none.
 Reason: The opposition of the line of Kish and the Agagite takes up 1 Sam 9 and 15 (Esth 2:5; 3:1), whose kingdom given to a better neighbour is U0426's and not a first-group concept.
+
+### U0500. Those who joined themselves to the Jews
+
+Dependence: none.
+Reason: The peoples who made themselves Jews and joined themselves to them (Esth 8:17; 9:27) are read from Esther, which does not say they turned to YHWH.
+
+### U0501. Favour at a foreign court
+
+Dependence: none.
+Reason: Esther's favour and Mordecai's rise (Esth 2:9-17; 8:2) are narrated with no giver named, and the possible relation is to U0467, which is not of the first group.
+
+### U0502. Honour and greatness given by the king
+
+Dependence: none.
+Reason: The honour and greatness given by the king (Esth 1:4; 6:3-11; 10:2-3) are read from Esther alone.
+
+### U0503. Keeping silent and speaking at such a time
+
+Dependence: none.
+Reason: The charge not to keep silent and its fulfilment (Esth 4:14; 7:4) are read from Esther alone.
+
+### U0504. Esther's people and kindred
+
+Dependence: none.
+Reason: The pair "her people and her kindred" (Esth 2:10, 20; 4:8; 7:3-4; 8:6) is read from Esther alone.
+
+### U0505. The record written before the king
+
+Dependence: none.
+Reason: The record in the king's chronicles (Esth 2:23; 6:1-2; 10:2) is read from Esther, and its likeness to the book of remembrance is an observation only.
+
+### U0506. Faithfulness to covenant and its betrayal (bāḡaḏ)
+
+Dependence: strong.
+On: U0156 (YHWH the Father of his people); U0127 (YHWH's love and choice of his people, not for its merit); U0013 (The covenant: YHWH binds himself by covenant), in part.
+Reason: The charge opens on its ground, "Have we not all one father? hath not one God created us?" (Mal 2:10), which U0156 holds, and the betrayal is profaning "the holiness of YHWH which he loved" (2:11), which U0127 holds; the covenants betrayed are covenants of the one God (2:4-5, 10, 14).
+
+### U0507. The covenant with Levi, the covenant of the priesthood, and its purity
+
+Dependence: strong.
+On: U0196 (The honour owed to YHWH and his name); U0013 (The covenant: YHWH binds himself by covenant); U0021 (YHWH as the priests' and Levites' portion and inheritance), in part.
+Reason: The covenant with Levi is set within the charge that the priests despise YHWH's name: "he feared me, and was afraid before my name" (Mal 2:5) against "therefore have I also made you contemptible" (2:9), which U0196 holds (Mal 1:6-2:9), and it is YHWH's own covenant, "my covenant" (2:4-5).
+
+### U0508. Marriage as covenant, with YHWH as witness
+
+Dependence: partial.
+On: U0156 (YHWH the Father of his people); U0305 (The covenant as marriage), in part.
+Reason: The charge of Mal 2:13-16 stands within the passage grounded on "one father ... one God" (2:10), and it follows the marriage with "the daughter of a strange god" (2:11), the harlotry of U0305, but the marriage covenant with YHWH as witness (2:14) is read in its own words.
+
+### U0510. The messenger sent before YHWH
+
+Dependence: strong.
+On: U0509 (The justice of God questioned and answered); U0036 (YHWH with his people and his chosen servant), in part.
+Reason: The messenger is sent to prepare the way of YHWH's own coming, which is the first answer to "Where is the God of judgment?" (Mal 2:17-3:1), and its words take up "Behold, I send an Angel before thee, to keep thee in the way" (Exod 23:20), held in U0036.
+
+### U0511. Elijah sent before the day of YHWH, who comes first and restores: the turning of hearts, and the forerunner's fate
+
+Dependence: strong.
+On: U0846 (The Son of Man must suffer and be lifted up); U0828 (The Son of Man); U0509 (The justice of God questioned and answered), in part.
+Reason: Mark's half of the entry is Jesus' answer, "Elias verily cometh first, and restoreth all things; and how it is written of the Son of man, that he must suffer many things, and be set at nought" (Mark 9:12), which sets Elijah's fate beside the suffering of the Son of Man; Malachi's half closes the book whose complaint and answer U0509 holds.
+
+### U0513. The book of remembrance
+
+Dependence: strong.
+On: U0509 (The justice of God questioned and answered); U0156 (YHWH the Father of his people).
+Reason: The book is written as YHWH's answer to the complaint that serving God is vain (Mal 3:14-16), the second answer U0509 holds, and what it secures is "they shall be mine ... and I will spare them, as a man spareth his own son" (3:17).
+
+### U0514. The law of God as the wisdom of God
+
+Dependence: none.
+Reason: The naming of the law in Ezra's hand as the wisdom of his God (Ezra 7:10, 14, 25) is read from the king's letter, and it is placed beneath the torah (U0098), which is not of the first group.
+
+### U0516. Opposition to the work, and its overturning
+
+Dependence: partial.
+On: U0252 (YHWH's counsel that stands, and the plans of men); U0117 (The word of YHWH that does not fail).
+Reason: The counsellors hired "to frustrate their purpose" (Ezra 4:5) and the inquiry turned to provide for the work are the human counsel overturned of U0252, and the finishing "according to the commandment of the God of Israel" (6:14) is held in U0117; the opposition itself (Ezra 4) is read without them.
+
+### U0517. Servants of God, and slaves of kings in the land
+
+Dependence: partial.
+On: U0055 (Redemption: bringing out of Egypt, the house of slaves); U0418 (YHWH's steadfast love that does not end), in part.
+Reason: "thy servants and thy people, whom thou hast redeemed by thy great power, and by thy strong hand" (Neh 1:10) takes up the redemption from the house of slaves, and the reviving in bondage is "mercy unto us in the sight of the kings of Persia" (Ezra 9:9); the centre, slavery under kings in the land given to the fathers (Ezra 9:7-9; Neh 9:35-37), is read without them.
+
+### U0518. God remembers: his word, his servant for good, the wicked against them
+
+Dependence: partial.
+On: U0023 (YHWH remembers his covenant); U0418 (YHWH's steadfast love that does not end), in part.
+Reason: The first prayer asks God to remember the word to Moses (Neh 1:8-9), the word of Lev 26 and Deut 30 in which YHWH remembers his covenant, and the last pleas rest on "the greatness of thy mercy" (13:22); the remembering of the servant and of the wicked (5:19; 6:14; 13:29, 31) is read without them.
+
+### U0519. God who keeps covenant and steadfast love, and remembers his covenant
+
+Dependence: strong.
+On: U0013 (The covenant: YHWH binds himself by covenant); U0921 (The covenant of YHWH with Israel made at Horeb); U0023 (YHWH remembers his covenant); U0027 (God's oath: "By myself have I sworn").
+Reason: The entry is placed beneath U0013 and contains U0023; Nehemiah's self-naming of God, «שֹׁמֵר הַבְּרִית וָחֶסֶד» (Neh 1:5; 9:32), is Deut 7:9, which U0921 holds, and Luke's "to remember his holy covenant; the oath which he sware to our father Abraham" (Luke 1:72-73) is the covenant and the oath of those concepts.
+
+### U0520. Prayer to God who hears and gives
+
+Dependence: partial.
+On: U0533 (The Father of lights and his good gifts); U0801 (Thy Father which seeth in secret shall reward thee: the heavenly Father's care); U0039 (YHWH dwelling in the midst of his people), in part.
+Reason: The asking of God "that giveth to all men liberally" (Jas 1:5) and of the Father who gives good things and the Holy Spirit to those who ask (Luke 11:9-13) overlaps U0533 and the Father's care, and "thou heardest them from heaven" (Neh 9:27) takes up 1 Kgs 8; but prayer at the turning points of the people's life is read through the whole range of its passages without a first-group concept.
+
+### U0521. The prayer of faith
+
+Dependence: partial.
+On: U0309 (YHWH the giver of the land's produce, withheld and restored); U0429 (Life and death in YHWH's hand), in part.
+Reason: The example of the righteous man's prayer is Elijah, at whose prayer "the heaven gave rain, and the earth brought forth her fruit" (Jas 5:17-18; 1 Kgs 17-18), but the elders' prayer over the sick and the Lord who raises him (Jas 5:14-16) can be read without a first-group concept.
+
+### U0524. The people's binding pledge under oath to walk in God's law
+
+Dependence: strong.
+On: U0921 (The covenant of YHWH with Israel made at Horeb: kept by him, transgressed by Israel, renewed).
+Reason: The pledge "to walk in God's law, which was given by Moses the servant of God" (Neh 10:30), entered after the confession of Neh 9 that retells Sinai, and Ezra's "let us make a covenant with our God" (Ezra 10:3) are the people's side of the renewal that U0921 names; the entry is placed, disputed, beneath U0921.
