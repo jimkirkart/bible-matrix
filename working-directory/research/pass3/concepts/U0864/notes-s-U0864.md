@@ -53,3 +53,27 @@
   - T1 follows the Mark record's start at the demand and the sentence. The mockery before the sentence and the onlookers alone are not counted (H03).
   - T2 needs the cross, the tree, or the burial (H05).
   - Luke 23:34 is counted for the garments, not for the marked saying (D03).
+
+## Stage 3: the queue (2027-01-02)
+
+- **Appended** 54 concept-link lines, phase "concept study U0864", one for each counted passage not held by Mark.P3.concept.death-of-jesus, in 14 books: Luke 12, Matthew 11, John 11, Acts 6, 1 Corinthians 4, Galatians 2, and one each in Mark, 2 Corinthians, Ephesians, Philippians, Colossians, Hebrews, 1 Peter and Revelation.
+- **Checks.** The spans were checked against plain.md before writing. No earlier line names these passages with U0864. git diff shows 54 lines added and none removed, and every queue file parses.
+- **Not queued.** No link for the passages held at the boundary, or for the passages that show only U0846's or U0865's ground. No direction link.
+
+## Stage 4: facts (2027-01-02)
+
+- Signatures are counted per analyst in facts/order-of-writing.json: Matthew 11, Mark 11, Luke 10, John 10, Acts 11, 1 Corinthians 10, 2 Corinthians 10, Galatians 10, Ephesians 10, Philippians 10, Hebrews 11, 1 Peter 10, Revelation 12.
+- Colossians has 7, and A09 has already signed it under an earlier study name, so it is not signed again (decisions-review2-d07 rule 7).
+- Of the earlier texts recorded: Psalms 10, Isaiah 10, Deuteronomy 10, Amos 11, Zechariah 11, Exodus 10, Numbers 10.
+- No fact needed a signature, and none was written.
+
+## Close (2027-01-02)
+
+- **A closely related waiting concept.** From order-of-studies.md:
+  - U0840 (God raised Jesus from the dead; item 221, rank 2, waiting) follows the burial at once, in the same accounts (Mark 16:6 «τὸν ἐσταυρωμένον· ἠγέρθη»; 1 Cor 15:3-4; Acts 13:29-30).
+  - U0587 (Christ as example and sin-bearer; item 191, waiting) holds 1 Pet 2:21-25, counted here at 2:24 for the tree.
+- **Refusals.** None.
+
+## Prayer at the close
+
+- 2027-01-02: prayed, giving thanks to the Father for the Son, who died on the cross and was buried, and asking forgiveness for any error in this study, and that what is true in it serve his people, in the name of Jesus.
