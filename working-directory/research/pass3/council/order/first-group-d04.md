@@ -208,3 +208,107 @@ Reason: The passages are Wisdom's call and the sayings of Proverbs about kinds o
 
 Not selected.
 Reason: The passages are Agur's confession and the sayings of Proverbs (Prov 20:9; 21:30; 25:2; 30:1-6), which speak of God's word and of God but are not God's own statements.
+
+### U0225. Creation and wisdom in the order of the world
+
+Not selected.
+Reason: The passages are the teacher's sayings and Wisdom's own speech about the making of the world (Prov 3:19-20; 6:6-8; 8:22-31; 30:24-28), not God's statements of Himself.
+
+### U0226. YHWH destroys the wisdom of the wise
+
+Undecided.
+Passages: Obad 8 «הֲלוֹא בַּיּוֹם הַהוּא נְאֻם־יְהוָה וְהַאֲבַדְתִּי חֲכָמִים מֵאֱדוֹם וּתְבוּנָה מֵהַר עֵשָׂו», "Shall it not be in that day, the utterance of YHWH, that I will destroy the wise out of Edom and understanding out of the mount of Esau?"; Jer 49:7 «כֹּה אָמַר יְהוָה צְבָאוֹת הַאֵין עוֹד חָכְמָה בְּתֵימָן», "Thus says YHWH of hosts: Is there no more wisdom in Teman?".
+Reason: For: every passage of the concept is YHWH's own word in the first person, declaring His own act. Against: the words declare what He will do to Edom's wise men and give no statement of who He is or of why He acts (Obad 7, the allies' deceit, is told of men), so they may be a declaration of judgement rather than of Himself.
+
+### U0227. Dust and spirit
+
+Not selected.
+Reason: The question and statement of the spirit's return are Qohelet's (Eccl 3:20-21; 12:7).
+
+### U0228. God in heaven and man on earth
+
+Not selected.
+Reason: «כִּי הָאֱלֹהִים בַּשָּׁמַיִם וְאַתָּה עַל־הָאָרֶץ» (Eccl 5:1) and the counsel around it (4:17-5:6) are Qohelet's counsel to man about his approach to God, not God's own statement.
+
+### U0229. Oppression of the poor, and all the oppressions that are done under the sun
+
+Undecided.
+Passages: Amos 2:6-7 «כֹּה אָמַר יְהוָה עַל־שְׁלֹשָׁה פִּשְׁעֵי יִשְׂרָאֵל וְעַל־אַרְבָּעָה לֹא אֲשִׁיבֶנּוּ עַל־מִכְרָם בַּכֶּסֶף צַדִּיק ... לְמַעַן חַלֵּל אֶת־שֵׁם קָדְשִׁי», "Thus says YHWH: for three transgressions of Israel, and for four, I will not turn it back, because they sold the righteous for silver ... so as to profane my holy name"; Amos 8:7 «נִשְׁבַּע יְהוָה בִּגְאוֹן יַעֲקֹב אִם־אֶשְׁכַּח לָנֶצַח כָּל־מַעֲשֵׂיהֶם», "YHWH has sworn by the pride of Jacob: I will never forget any of their deeds"; Amos 4:2 «נִשְׁבַּע אֲדֹנָי יְהוִה בְּקָדְשׁוֹ», "the Lord YHWH has sworn by his holiness".
+Reason: For: in Amos YHWH Himself, speaking to the people, names the oppression of the poor as the reason He will not turn back His judgement, and swears by His holiness. Against: what these words declare is the people's wrong, not who YHWH is; the Ecclesiastes record, half of the concept, is Qohelet's observation (Eccl 4:1, «וָאֶרְאֶה אֶת־כָּל־הָעֲשֻׁקִים», "and I saw all the oppressions"); and 4:1 and 8:4-6 of Amos are the prophet's charge.
+
+### U0230. Wealth and its limits
+
+Not selected.
+Reason: The passages are Qohelet's observations and the sayings of Proverbs about wealth (Eccl 5:9-6:2; Prov 10:22; 11:4, 28; 23:4-5).
+
+### U0231. The sluggard and diligence
+
+Not selected.
+Reason: The passages are sayings of Proverbs (Prov 6:6-11; 10:4-5; 26:13-16).
+
+### U0232. Surety (עָרַב)
+
+Not selected.
+Reason: The passages are the teacher's warnings in Proverbs (Prov 6:1-5; 11:15; 17:18; 20:16; 22:26-27).
+
+### U0233. The king and his rule
+
+Not selected.
+Reason: The passages are the counsel of Qohelet and the sayings of Proverbs about the human king (Eccl 8:2-4; 10:4, 16-20; Prov 16:10-15; 21:1; 24:21).
+
+### U0234. Raising the fallen booth of David
+
+Undecided.
+Passages: Amos 9:11-12 «בַּיּוֹם הַהוּא אָקִים אֶת־סֻכַּת דָּוִיד הַנֹּפֶלֶת וְגָדַרְתִּי אֶת־פִּרְצֵיהֶן וַהֲרִסֹתָיו אָקִים וּבְנִיתִיהָ כִּימֵי עוֹלָם ... נְאֻם־יְהוָה עֹשֶׂה זֹּאת», "In that day I will raise up the booth of David that is fallen, and wall up its breaches, and raise up its ruins, and build it as in the days of old ... the utterance of YHWH who does this".
+Reason: For: the concept rests on YHWH's own first-person promise, signed with His name as the doer, and 9:12 gives its purpose («לְמַעַן»). Against: what the promise declares is the house of David raised, not who YHWH is, and its answer to 5:2 («אֵין מְקִימָהּ», "there is none to raise her") is the prophet's lament; the concept may be a promise that depends on the first group rather than one of its declarations.
+
+### U0235. The nations called by YHWH's name
+
+Selected.
+Passages: Amos 9:12 «וְכָל־הַגּוֹיִם אֲשֶׁר־נִקְרָא שְׁמִי עֲלֵיהֶם נְאֻם־יְהוָה עֹשֶׂה זֹּאת», "and all the nations over whom my name is called, the utterance of YHWH who does this".
+Reason: The concept's one passage is YHWH's own word about His name, declaring in the first person the nations over whom it is called as His own; the judgement is hard, as its only wording stands within the promise of U0234, and is recorded in the notes.
+
+### U0236. Love (אַהֲבָה) between a man and a woman
+
+Not selected.
+Reason: The Song's words of love are spoken by the lovers and the daughters of Jerusalem (Song 1:2; 2:7; 8:6-7), and God does not speak in the book.
+
+### U0237. Love not roused before it pleases
+
+Not selected.
+Reason: The charge is the woman's to the daughters of Jerusalem (Song 2:7; 3:5; 8:4).
+
+### U0238. Love strong as death, unquenchable and not for sale
+
+Not selected.
+Reason: Song 8:6-7, 11-12 are the lovers' words about their love.
+
+### U0240. Mutual belonging
+
+Not selected.
+Reason: The refrain is the woman's (Song 2:16; 6:3; 7:11).
+
+### U0241. Seeking and finding the one whom the soul loves
+
+Not selected.
+Reason: The search is told by the woman and answered by the daughters (Song 3:1-4; 5:6-8; 6:1-3).
+
+### U0242. The beauty of the beloved and its praise
+
+Not selected.
+Reason: The praise is spoken by the lovers and by others of them (Song 1:15-16; 4:1-7; 5:10-16; 6:4-9; 7:7).
+
+### U0243. The one beloved above all others
+
+Not selected.
+Reason: The words are the lovers' (Song 2:2-3; 5:10; 6:8-9).
+
+### U0244. Bride and bridegroom, the wedding and its joy
+
+Not selected.
+Reason: The wedding and the bride are spoken of by the Song's voices (Song 3:6-11; 4:8-5:1), not by God.
+
+### U0245. The bride kept for her beloved alone and given to him
+
+Not selected.
+Reason: The images of the garden, spring and vineyard are spoken by the man and the woman (Song 1:6; 4:12-16; 8:10-12).
