@@ -95,3 +95,69 @@ The 54 queue lines were read against the record. The spans of the 43 concept lin
 **Count for U0744:** corrections 2; readings added 0; register entries 3 (rv2-d12-005 to -007).
 
 ---
+
+## U0700. The measure of sins filled before judgement
+
+**Entry:** 224.1.1.11 of `concept-list.md`. **Study:** `research/pass3/concepts/U0700/` (record.md, notes-s-U0700.md, handed-on.jsonl with H1-H8); 31 queue lines, phase "concept study U0700", in 12 books. The study was taken up by the U0744 analyst directly after U0744, and the notes say why.
+
+**What I read.** The entry (224.1.1.11, with U0217 above it); the record, notes and handed-on matters in full; all 31 queue lines (the 15 that are not concept links in full; the 16 concept links each checked by script that its span stands in its verses, and read for its basis). In Hebrew and Aramaic, printed and read in context: Gen 15:13-16; Amos 1:3; 2:4-10; Joel 4:12-14; Dan 8:19-23; Ezra 9:6-7, 13-14; 1 Kgs 21:26; and the Hebrew of the passages read and not counted as the record quotes them, each located in its verse. In Greek: 1 Thess 2:14-16; Matt 23:29-36; Rev 14:14-20; 18:4-8; Rom 1:24-32. Rahlfs (CCAT), printed and read: Dan 8:23 (OG and Th); every other Rahlfs, Wisdom and 2 Maccabees quotation was located. Outside sources checked in the library: Targum Onkelos Gen 15:16 (Sefaria copy; the quotation stands, with the bold mark on the last word left out, as the record says). The links named were looked up in the links records (1Thess.2.13b>L0-L1, Rev.14.14a>L0, Rev.14.17a>L0, Rev.18.4a>L2, Matt.23.29a>L3, Amos.1.3a>L0). The signature lists of the books used were read in the reference.
+
+Every Hebrew, Aramaic and Greek quotation of the record stands in the text as quoted, with the Ketiv forms marked. Every Rahlfs and Apocrypha quotation stands in CCAT. The Testament of Levi clause is given as the book record gives it, and the Jubilees and 4 Ezra evidence is weighed as translation only, as the record says. The study keeps what the first hearers of Gen 15:16 could understand apart from Paul's taking up. It states that no passage says who determines when the measure is full, and supplies nothing there. Its links point from the later text to the earlier, it proposes none the wording does not show, and it records the relations of Matt 23 with 1 Thess 2, Dan 8:23 with 1 Thess 2:16, and Rev 18:5 with Ezra 9:6 as observations. It signed no fact, and it gives as its reason that it had signed 1 Thessalonians under an earlier study name.
+
+### Plainly wrong (corrected)
+
+1. **Section 2 and section 9: the number of books.** The record says "9 passages are counted, in 7 books" and "The study counts passages in seven books". The nine passages stand in eight books: Genesis, Amos, Joel, Daniel, Ezra, 1 Thessalonians, Matthew and Revelation, as the record's own order and the second option of H1 list them. I corrected both places, keeping the earlier wording, with a note that the same count in H1's matter is to be read as 8. The line queued on 1Thess.2.13b carries the wrong count to the merged record, so a correcting line was appended to `1-thessalonians/queue.jsonl` (phase "review 2 of the concept studies"), keeping the earlier line.
+2. **Section 7, first item (1 Thess 2:16 ← Gen 15:16).** The record stated as what later Scripture discloses of Gen 15:16 that "the principle God stated of the Amorites is applied to those of Abraham's own seed". Paul does not cite Gen 15:16. He does not say that it states a principle, or that it meant a people other than the Amorite. He names those he speaks of «ὑπὸ τῶν Ἰουδαίων, τῶν καὶ τὸν κύριον ἀποκτεινάντων ...», and the book hands their identity on (1Thess.P3.handed.3). I restated the item in Paul's words and added the question of disclosure as D12 (below), keeping the earlier wording. Reason: d01 rule 6. No queued line depends on the sentence. Nothing was queued.
+
+### Left open by the text (reading added)
+
+1. **Section 8, D12: what 1 Thess 2:16 discloses of Gen 15:16.**
+   - (a) It discloses a way of God's judging that is not of the Amorite alone. Support: Paul gives its words to another people; Matt 23:32; Amos 2:9-10; 1 Kgs 21:26; 2 Kgs 21:11.
+   - (b) Paul uses its words for his own subject, and Gen 15:16 speaks of the Amorite alone, at Abram's time. Support: there is no mark of citation; no text says Gen 15:16 meant another people; Amos and 1 Kings do not use the words of fullness.
+   - The standing of the concept does not rest on (a), because Matt 23:32 states the measure in its own words.
+
+### Other findings (dispute register)
+
+- **rv2-d12-008.** P02 (Amos 1:3-2:8) is counted "on (a)" of the open reading D1. Gen 18:21, Dan 9:24 and Ezek 21:30 are set aside by the rule the notes state: "B was not taken as met where the fullness rests on an open reading" (d04 R4; d01 rule 1; d10 rule 11).
+- **rv2-d12-009.** P05 (Ezra 9:6-7) is counted, though the text joins the judgement to the iniquities as their cause and not to a measure reached as its time. Rom 1:29 is set aside under C for the same reason.
+- **rv2-d12-010.** P08 (Rev 14:17-20) is counted, though it meets B only through Joel 4:13, which it takes up (d01 rule 4). This is the same question as rv2-d12-001.
+
+Tested and not entered:
+- P04 (Dan 8:23) is held by the entry's Includes. Its referent and whether what comes is judgement on the transgressors are handed on (H4).
+- P09 (Rev 18:5) meets B by «ἄχρι τοῦ οὐρανοῦ». It stands beside Jer 51:9, whose subject differs, and the record says so.
+- The grain harvest of Rev 14:14-16 and Rev 6:11 are rightly left with their open readings (D6, D9).
+
+### The study's handed-on matters
+
+All eight are sound and none is repeated in the register.
+- H1 (the scope and the Books field) gives the narrow, the study's and the wider options. Its count of "7 books" is to be read as 8 (correction 1).
+- H2 (U0296 and the graded saying) and H3 (U0335 and Rev 14:17-20) are real matters of overlap and containment for the list. Register entries rv2-d12-008 and -010 ask a different question: how the study's own test is applied meanwhile.
+- H4 (Dan 8:23), H5 (Dan 9:24, with its Ketiv and Qere) and H6 (Rev 6:11) each give the readings with their wording.
+- H7 answers U0744's H7 from this side.
+- H8 gives the three readings of the filling (D3) and closes none.
+
+### Queued changes
+
+I read the 31 queue lines against the record. The spans of the 16 concept links stand in their verses, and each names its basis. The 15 lines of readings and observations leave their matters open. I corrected the line on 1Thess.2.13b by an appended line (correction 1). The concept links on the eight Amos passages, Ezra.9.6a and Rev.14.17a are entered in the register (rv2-d12-008 to -010). No other queued line is made wrong.
+
+**Count for U0700:** corrections 2; readings added 1; register entries 3 (rv2-d12-008 to -010).
+
+---
+
+## Summary
+
+| Study | Corrections | Readings added | Register entries |
+|---|---|---|---|
+| U0342 | 2 | 1 | 4 (rv2-d12-001 to -004) |
+| U0744 | 2 | 0 | 3 (rv2-d12-005 to -007) |
+| U0700 | 2 | 1 | 3 (rv2-d12-008 to -010) |
+| Total | 6 | 2 | 10 |
+
+- **Queue lines appended:** 1, on 1Thess.2.13b in `1-thessalonians/queue.jsonl`.
+- **The most serious finding:** rv2-d12-004, for the reference of facts.
+  - Two analysts signed the same facts under several study names, in some 25 facts, most of them standing at ten signatures.
+  - So a later analyst will take those facts as verified ten times when fewer than ten analysts have verified them.
+- **Among the studies themselves:** the U0744 and U0700 analyst does not apply its own rule on open readings alike.
+  - It counts Dan 4:24-26 and Amos 1-2 on one reading of an open question.
+  - It sets Mal 3:6-7, Gen 18:21, Dan 9:24 and Ezek 21:30 aside because their counting would rest on one such reading (rv2-d12-005, -008).
+- **Across the three studies:** each stated as later disclosure what the later text does not say of the earlier, and each was restated under d01 rule 6.

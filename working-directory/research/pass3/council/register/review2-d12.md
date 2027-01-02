@@ -86,3 +86,39 @@ Each entry gives the study, the passages, the matter, each option with its suppo
   1. Ps 90:4 stays in the Includes, counted and linked. Support: 2 Pet 3:8 takes up 90:4 (2Pet.3.8a>L0, held) and makes it the ground of «οὐ βραδύνει»; the entry names it.
   2. Ps 90:4 is recorded in the entry as the passage 2 Pet 3:8 takes up, what 2 Peter discloses of it being kept apart; the concept link on Ps.90.3a is withdrawn by an appended line when the list is changed. Support: d07 R3; the study's own reading that the psalm says nothing of patience.
 - **What would settle it.** The council's decision, brought to the project director as a change to the entry's Includes if option 2 is taken.
+
+---
+
+## U0700. The measure of sins filled before judgement
+
+### rv2-d12-008. Amos 1:3-2:8 counted on one reading of an open question, while Gen 18:21, Dan 9:24 and Ezek 21:30 are set aside for resting on one
+
+- **Study.** U0700 (`research/pass3/concepts/U0700/record.md`, P02; D1; section 2, read and not counted; notes, "The tests and how they were applied"). Queue lines in `amos/queue.jsonl` on Amos.1.3a, 1.6a, 1.9a, 1.11a, 1.13a, 2.1a, 2.4a, 2.6a (concept links) and on Amos.1.3a (D1).
+- **Passages.** Amos 1:3-2:8; Gen 18:20-21; Dan 9:24; Ezek 21:30, 34; 35:5; Prov 30:15-31; Job 5:19.
+- **Matter.** The study's test B requires that "the wording states that their sin reaches, or has not yet reached, a fullness, a measure or a limit". Its notes state the rule applied: "B was not taken as met where the fullness rests on an open reading (Gen 18:21; Dan 9:24; Ezek 21:30)", and "A graded number of transgressions (Amos 1-2) was taken as meeting B, on the book analyst's reading". D1 records three readings of «עַל־שְׁלֹשָׁה ... וְעַל־אַרְבָּעָה»: (a) a measure filled and passed (the Amos record); (b) only "many transgressions", as the graded form is used elsewhere for lists (Prov 30:15-31; Job 5:19); (c) the fourth as the last that decides. It says "The study counts P02 on (a)". The council's rules: a study applies its own test alike (d04 R4); a record does not close what the text leaves open (d01 rule 1); a boundary that turns on an open sense is handed to the word study, and passages with the same wording are treated alike meanwhile (d10 rule 11).
+- **Options.**
+  1. P02 stays counted and linked, as the study has it. Support: the Amos analyst's reading (Amos.P3.expr.1); each oracle joins the graded number to «לֹא אֲשִׁיבֶנּוּ» and the fire; the book analyst's reading is a record of the pass, not the study's own preference.
+  2. P02 is set with the passages read and not counted until D1 (and H2) is decided, as Gen 18:21, Dan 9:24 and Ezek 21:30 are, and the eight concept links are corrected by appended lines. Support: the study's own rule in its notes; the graded saying names no fullness, measure or limit in its words; D1 (b) has the usage of Prov 30 and Job 5:19.
+  3. All four counted on their first readings, each with the other readings recorded.
+- **What would settle it.** The council's decision on H2 (U0296 and the sense of the graded saying), with the rule of B applied alike to Amos 1-2, Gen 18:21, Dan 9:24 and Ezek 21:30.
+
+### rv2-d12-009. Ezra 9:6-7 and the study's test C
+
+- **Study.** U0700 (record P05; notes, table of tests). Queue line in `ezra/queue.jsonl` on Ezra.9.6a.
+- **Passages.** Ezra 9:6-7, 13-14; Rom 1:24-32; Gen 15:16.
+- **Matter.** Test C requires that "the text joins that fullness to the time of God's judgement: the judgement does not yet come because the measure is not full (Gen 15:16), or it comes when it is full". In Ezra 9:7 the judgement already suffered is joined to the iniquities as their cause: «וּבַעֲוֺנֹתֵינוּ נִתַּנּוּ אֲנַחְנוּ ... בְּיַד מַלְכֵי הָאֲרָצוֹת». The guilt "grown up to the heavens" (9:6) is the present state of the confessing people, after the judgement, and no time of judgement is fixed by it. The study sets Rom 1:29 aside under C because the fullness there is joined "not to a time of judgement but to the handing over already under way". d04 R4: a study applies its own test alike.
+- **Options.**
+  1. Counted, as the study has it. Support: «גָדְלָה עַד לַשָּׁמָיִם» and «מִימֵי אֲבֹתֵינוּ ... עַד הַיּוֹם הַזֶּה» give a measure grown across generations; the judgement of 9:7 came on it; 9:13-14 asks whether a further sin will bring the end «עַד־כַּלֵּה לְאֵין שְׁאֵרִית».
+  2. Not counted; recorded with the passages read and not counted as failing C, with its tie to Rev 18:5 («ἄχρι τοῦ οὐρανοῦ») kept as the observation the study already makes. Support: the wording joins the judgement to the iniquities as cause, not to the reaching of a measure as its time; the study's handling of Rom 1:29.
+- **What would settle it.** Reading Ezra 9:6-15 against test C as the study states it, applied alike with Rom 1:29.
+
+### rv2-d12-010. Rev 14:17-20 counted though it meets test B only through Joel 4:13
+
+- **Study.** U0700 (record P08; section 7). Queue line in `revelation/queue.jsonl` on Rev.14.17a.
+- **Passages.** Rev 14:17-20; Joel 4:12-14; Rev 14:14-16.
+- **Matter.** The study says that Rev 14:17-20 "does not meet B by itself", because "Revelation does not name their sin here", and counts it "because the image it takes up is the image of P03". The council's rule is that a passage is linked to a concept, and counted, only where it shows the concept itself (d01 rule 4; d04 R1), and the study's tests require all three of A, B and C. The handed-on H3 asks whether Rev 14:17-20 belongs to U0335 only, and whether U0335 is contained in U0700. It does not ask whether a passage that meets B only through the passage it takes up is counted in U0700. The same question is entered for U0342 (rv2-d12-001).
+- **Options.**
+  1. Counted, as the study has it. Support: the held links Rev.14.17a>L0 and Rev.14.14a>L0 join the sickle, the ripeness and the winepress to Joel 4:13, where the fullness is grounded on «כִּי רַבָּה רָעָתָם»; the image carries its ground with it; the winepress is «τοῦ θυμοῦ τοῦ θεοῦ».
+  2. Not counted; recorded as the place where Revelation takes up Joel 4:13 (section 7), the concept link corrected by an appended line. Support: «ὅτι ἤκμασαν αἱ σταφυλαὶ αὐτῆς» names ripeness and no sin; the study's own tests; d01 rule 4.
+  3. Decided with H3: if U0335 is contained in U0700, the passage reaches U0700 through the containment and is linked to U0335 only (d01 rule 5).
+- **What would settle it.** The council's reading of Rev 14:17-20 against test B and d01 rule 4, with its decision on H3.
