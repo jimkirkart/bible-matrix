@@ -142,7 +142,7 @@ Each entry gives the reference, the wording, the basis and how it shows the conc
 - **P008. Ps 102:26-28.** «הֵמָּה יֹאבֵדוּ וְאַתָּה תַעֲמֹד וְכֻלָּם כַּבֶּגֶד יִבְלוּ כַּלְּבוּשׁ תַּחֲלִיפֵם וְיַחֲלֹפוּ וְאַתָּה־הוּא וּשְׁנוֹתֶיךָ לֹא יִתָּמּוּ» ("they will perish, but you stand; they will all wear out like a garment; like clothing you change them and they are changed; but you are he, and your years do not end"). Rahlfs 101:27-28: «ἀλλάξεις αὐτοὺς καὶ ἀλλαγήσονται· σὺ δὲ ὁ αὐτὸς εἶ».
   - *Described.*
   - The heavens and the earth that God made are changed. He is the same. Observation: this is the contrast Jas 1:17 draws between the Father of the lights and variation, but the words differ (ἀλλάσσω against παραλλαγή).
-  - Taken up: Heb 1:10-12, matrix link Heb.1.5b>L6 (quotation). What Hebrews discloses: it says the words "to the Son" (1:8), and repeats «ὁ αὐτός» of Jesus Christ (13:8). Hebrews does not take them up of the Father's giving.
+  - Taken up: Heb 1:10-12, matrix link Heb.1.5b>L6 (quotation; *(Corrected in review 2 by d03, 2027-01-02: completed in Pass 3 as "explicit citation", hebrews/pass3/links.jsonl)*). What Hebrews discloses: it says the words "to the Son" (1:8), and repeats «ὁ αὐτός» of Jesus Christ (13:8). Hebrews does not take them up of the Father's giving.
   - Overlap with U0512.
 - **P009. Ps 103:8.** «רַחוּם וְחַנּוּן יְהוָה אֶרֶךְ אַפַּיִם וְרַב־חָסֶד». Rahlfs 102:8: «οἰκτίρμων καὶ ἐλεήμων ὁ κύριος».
   - *Named* (the formula of Exod 34:6).
@@ -150,7 +150,7 @@ Each entry gives the reference, the wording, the basis and how it shows the conc
 - **P010. Ps 136:7-9, 25-26.** «לְעֹשֵׂה אוֹרִים גְּדֹלִים כִּי לְעוֹלָם חַסְדּוֹ אֶת־הַשֶּׁמֶשׁ לְמֶמְשֶׁלֶת בַּיּוֹם ... אֶת־הַיָּרֵחַ וְכוֹכָבִים לְמֶמְשְׁלוֹת בַּלָּיְלָה» (136:7-9); «נֹתֵן לֶחֶם לְכָל־בָּשָׂר כִּי לְעוֹלָם חַסְדּוֹ הוֹדוּ לְאֵל הַשָּׁמָיִם» (136:25-26). Rahlfs 135:7: «τῷ ποιήσαντι φῶτα μεγάλα μόνῳ»; 135:25: «ὁ διδοὺς τροφὴν πάσῃ σαρκί».
   - *Described.*
   - One psalm praises "the God of heaven" (136:26) as the maker of the great lights and the giver of bread to all flesh. It grounds each line in his steadfast love for ever.
-  - Link candidate: Jas 1:17 «τοῦ πατρὸς τῶν φώτων» → Ps 136:7, Rahlfs «τῷ ποιήσαντι φῶτα μεγάλα» (allusion, possible). The plural «φῶτα» of the heavenly bodies stands, in the Greek Old Testament books of the library, here and at Jer 4:23 («οὐκ ἦν τὰ φῶτα αὐτοῦ», of the heaven). James does not mark a take-up (D5; section 13).
+  - Link candidate: Jas 1:17 «τοῦ πατρὸς τῶν φώτων» → Ps 136:7, Rahlfs «τῷ ποιήσαντι φῶτα μεγάλα» (allusion, possible). *(Review 2 by d03, 2027-01-02: whether one shared word, however rare, makes this link is entered in the dispute register, rv2-d03-001; a line is queued on Jas.1.13b asking that the link wait for the council's decision.)* The plural «φῶτα» of the heavenly bodies stands, in the Greek Old Testament books of the library, here and at Jer 4:23 («οὐκ ἦν τὰ φῶτα αὐτοῦ», of the heaven). James does not mark a take-up (D5; section 13).
 - **P011. Ps 145:8-9, 15-16.** «חַנּוּן וְרַחוּם יְהוָה ... טוֹב־יְהוָה לַכֹּל וְרַחֲמָיו עַל־כָּל־מַעֲשָׂיו» (145:8-9); «וְאַתָּה נוֹתֵן־לָהֶם אֶת־אָכְלָם בְּעִתּוֹ פּוֹתֵחַ אֶת־יָדֶךָ» (145:15-16). Rahlfs 144:9: «χρηστὸς κύριος τοῖς σύμπασιν».
   - *Described* (David).
   - The formula of the name is followed by "good to all" and by the giving of food to all in its season. Observation: Jas 1:5 «τοῦ διδόντος θεοῦ πᾶσιν». U0801 records 145:15-16 for the Father's care.
@@ -167,10 +167,10 @@ Each entry gives the reference, the wording, the basis and how it shows the conc
 - **P013. Prov 2:6.** «כִּי־יְהוָה יִתֵּן חָכְמָה מִפִּיו דַּעַת וּתְבוּנָה». Rahlfs: «ὅτι κύριος δίδωσιν σοφίαν καὶ ἀπὸ προσώπου αὐτοῦ γνῶσις καὶ σύνεσις».
   - *Described.*
   - YHWH gives wisdom, to the son who seeks it (2:1-5).
-  - Link candidate: Jas 1:5 «αἰτείτω παρὰ τοῦ διδόντος θεοῦ ... σοφίας» → Prov 2:6 «κύριος δίδωσιν σοφίαν» (allusion, possible; section 13). The verb and the noun are shared, and the setting of seeking wisdom is shared (2:3-4). It is a common statement, so the link is possible only.
-- **P014. Prov 3:34.** «אִם־לַלֵּצִים הוּא־יָלִיץ ולעניים יִתֶּן־חֵן» ("toward the scorners he scorns, but to the humble he gives grace"). Rahlfs: «κύριος ὑπερηφάνοις ἀντιτάσσεται ταπεινοῖς δὲ δίδωσιν χάριν».
+  - Observation (no link): Jas 1:5 «αἰτείτω παρὰ τοῦ διδόντος θεοῦ ... σοφίας» with Prov 2:6 «κύριος δίδωσιν σοφίαν». The verb and the noun are shared, and the setting of seeking wisdom is shared (2:3-4). *(Corrected in review 2 by d03, 2027-01-02: the record queued this as a link candidate (allusion, possible) while calling it "a common statement". The same verb and noun stand in Dan 2:21 (Theodotion «διδοὺς σοφίαν»), which the record holds as an observation only (P016). By the standing council's rules a certainty of "possible" does not make a link of common words that stand as much in passages the study does not link (decisions-review1-d10, rule 4; d04 R4; d07 R1). Earlier wording: "Link candidate: ... (allusion, possible; section 13). ... It is a common statement, so the link is possible only." A correcting line is queued on Jas.1.5a and Prov.2.1b.)*
+- **P014. Prov 3:34.** «אִם־לַלֵּצִים הוּא־יָלִיץ ולעניים יִתֶּן־חֵן» (Ketiv «ולעניים», Qere «וְלַעֲנָוִים») *(Corrected in review 2 by d03, 2027-01-02: the Ketiv was quoted without the Qere; the Qere is added as the OSHB gives it, by the council's rule on Ketiv and Qere (decisions-review1-d07, R5).)* ("toward the scorners he scorns, but to the humble he gives grace"). Rahlfs: «κύριος ὑπερηφάνοις ἀντιτάσσεται ταπεινοῖς δὲ δίδωσιν χάριν».
   - *Named* (he gives grace).
-  - Taken up: Jas 4:6 and 1 Pet 5:5, quotations (matrix Jas.4.4a>L0; 1Pet.5.5a>L0), in the Greek form with «ὁ θεός» for «κύριος».
+  - Taken up: Jas 4:6 and 1 Pet 5:5, quotations (matrix Jas.4.4a>L0; 1Pet.5.5a>L0), in the Greek form with «ὁ θεός» for «κύριος». *(Corrected in review 2 by d03, 2027-01-02: in Pass 3 the James analyst retyped Jas.4.4a>L0 as "explicit citation" («διὸ λέγει», Jas.P3.link.c6); 1Pet.5.5a>L0 holds as a quotation.)*
   - What James discloses: the grace given to the humble is "greater grace" (4:6), and it grounds the commands to submit to God and draw near to him (4:7-10).
 - **P015. Prov 10:22.** «בִּרְכַּת יְהוָה הִיא תַעֲשִׁיר וְלֹא־יוֹסִף עֶצֶב עִמָּהּ» ("the blessing of YHWH, it makes rich, and he adds no sorrow with it"). Rahlfs: «εὐλογία κυρίου ἐπὶ κεφαλὴν δικαίου· αὕτη πλουτίζει, καὶ οὐ μὴ προστεθῇ αὐτῇ λύπη ἐν καρδίᾳ».
   - *Described.*
@@ -178,7 +178,7 @@ Each entry gives the reference, the wording, the basis and how it shows the conc
 
 ### Daniel (Scripture, 605-530 BC)
 
-- **P016. Dan 2:20-23.** «יָהֵב חָכְמְתָא לְחַכִּימִין» ("he gives wisdom to the wise", 2:21); «ונהירא עִמֵּהּ שְׁרֵא» ("and the light dwells with him", 2:22); «דִּי חָכְמְתָא וּגְבוּרְתָא יְהַבְתְּ לִי» ("for you have given me wisdom and might", 2:23). Theodotion: «διδοὺς σοφίαν τοῖς σοφοῖς» (2:21); «καὶ τὸ φῶς μετ’ αὐτοῦ ἐστιν» (2:22).
+- **P016. Dan 2:20-23.** «יָהֵב חָכְמְתָא לְחַכִּימִין» ("he gives wisdom to the wise", 2:21); «ונהירא עִמֵּהּ שְׁרֵא» (Ketiv «ונהירא», Qere «וּנְהוֹרָא»; "and the light dwells with him", 2:22) *(Corrected in review 2 by d03, 2027-01-02: the Ketiv was quoted without the Qere; added as the OSHB gives it.)*; «דִּי חָכְמְתָא וּגְבוּרְתָא יְהַבְתְּ לִי» ("for you have given me wisdom and might", 2:23). Theodotion: «διδοὺς σοφίαν τοῖς σοφοῖς» (2:21); «καὶ τὸ φῶς μετ’ αὐτοῦ ἐστιν» (2:22).
   - *Described* (Daniel's blessing after the mystery was revealed in answer to prayer, 2:18-19).
   - God gives wisdom to the one who asked. Light is with him. He also "changes times and seasons" («מְהַשְׁנֵא עִדָּנַיָּא וְזִמְנַיָּא», 2:21).
   - Observation: Jas 1:5, 17 join the same three: wisdom given to the one who asks, light, and God's relation to change. In Daniel, God changes the times. In James, there is no variation with God. No text marks a take-up.
@@ -215,7 +215,7 @@ Each entry gives the reference, the wording, the basis and how it shows the conc
 - **P030. Jas 1:5-8.** «αἰτείτω παρὰ τοῦ διδόντος θεοῦ πᾶσιν ἁπλῶς καὶ μὴ ὀνειδίζοντος, καὶ δοθήσεται αὐτῷ· αἰτείτω δὲ ἐν πίστει, μηδὲν διακρινόμενος ... μὴ γὰρ οἰέσθω ὁ ἄνθρωπος ἐκεῖνος ὅτι λήμψεταί τι παρὰ τοῦ κυρίου».
   - *Named* (the book record: "God who gives").
   - God is named by a participle of giving, «τοῦ διδόντος θεοῦ». His giving is to all, «ἁπλῶς», and without reproach.
-  - The man who doubts is «δίψυχος» (1:8) and receives nothing. The text opposes him to the one who asks in faith, not to the giver. The text sets «ἁπλῶς» of God against «δίψυχος» and «διακρινόμενος» of man (D4).
+  - The man who doubts is «δίψυχος» (1:8) and receives nothing. The text opposes him to the one who asks in faith, not to the giver. On reading (a) of D4, «ἁπλῶς» of God stands against «δίψυχος» and «διακρινόμενος» of man; on reading (b) it does not *(Corrected in review 2 by d03, 2027-01-02: the record stated as what the text does the contrast on which only reading (a) of its own D4 rests, while D4 leaves the sense open. Earlier wording: "The text sets «ἁπλῶς» of God against «δίψυχος» and «διακρινόμενος» of man (D4).")*
   - RP reads «οὐκ ὀνειδίζοντος» for «μὴ ὀνειδίζοντος» (apparatus).
   - Matrix link Jas.1.5a>L0 → Matt 7:7 (allusion): its direction is for the link families (section 13). Overlap with U0520 and U0221.
 - **P031. Jas 1:13-15.** «μηδεὶς πειραζόμενος λεγέτω ὅτι Ἀπὸ θεοῦ πειράζομαι· ὁ γὰρ θεὸς ἀπείραστός ἐστιν κακῶν, πειράζει δὲ αὐτὸς οὐδένα· ἕκαστος δὲ πειράζεται ὑπὸ τῆς ἰδίας ἐπιθυμίας».
@@ -319,7 +319,7 @@ Each entry gives the reference, the wording, the basis and how it shows the conc
 - **P050. John 4:10.** «Εἰ ᾔδεις τὴν δωρεὰν τοῦ θεοῦ ... σὺ ἂν ᾔτησας αὐτὸν καὶ ἔδωκεν ἄν σοι ὕδωρ ζῶν».
   - *Named* (the gift of God).
   - Had she known the gift of God, she would have asked and he would have given.
-  - The giver in the verse is Jesus («αὐτόν»). The gift is «ἡ δωρεὰ τοῦ θεοῦ». Recorded for the joining of gift, asking and giving. U0520 and U0363 overlap.
+  - The giver in the verse is Jesus («αὐτόν»). The gift is «τὴν δωρεὰν τοῦ θεοῦ» *(Corrected in review 2 by d03, 2027-01-02: the record quoted «ἡ δωρεὰ τοῦ θεοῦ», a nominative the verse does not have.)*. Recorded for the joining of gift, asking and giving. U0520 and U0363 overlap.
 
 ### Acts (Scripture, AD 62-64)
 
@@ -340,7 +340,9 @@ Each entry gives the reference, the wording, the basis and how it shows the conc
 - 20 in the Old Testament (P001-P020), in 11 books: Genesis 1, Exodus 1, Job 2, Psalms 7, Ecclesiastes 1, Proverbs 3, Daniel 1, Jeremiah 1, 1 Kings 1 (with the parallel 2 Chr 1:11-12 cited within it), 1 Chronicles 1, Malachi 1.
 - 23 in the New Testament (P030-P052), in 11 books: James 7, Luke 2, 1 Peter 2, 1 John 1, 2 Peter 1, 1 Corinthians 1, Romans 3, Matthew 2, John 2, Acts 1, 1 Timothy 1.
 
-The numbers P021-P029 are not used. Entries whose relation to James is marked "observation" are included because each states the concept in its own words; the relation to James is recorded as an observation and not as a link.
+The numbers P021-P029 are not used.
+
+*(Review 2 by d03, 2027-01-02: whether every counted entry meets the record's own tests of what counts (section 11 sets aside Isa 60:19-20, Num 23:19, 1 Sam 15:29, Heb 13:8, 2 Cor 9:15 and Eph 2:8 on grounds that also hold of P041, P008 and P044) is entered in the dispute register as rv2-d03-002; whether P001, P003, P010 and P017 are counted and linked while H-U0533-01 asks whether they belong, as rv2-d03-003. The double signature of two facts by the analyst of this study under two study names (section 15) is rv2-d03-004. Nothing in the count is changed by the review.)* Entries whose relation to James is marked "observation" are included because each states the concept in its own words; the relation to James is recorded as an observation and not as a link.
 
 ---
 
@@ -351,14 +353,14 @@ Greek:
 2. **δίδωμι** with God as subject and, as object, wisdom, grace or good: Jas 1:5 (passive «δοθήσεται»); 4:6 (twice); Prov 2:6 and 3:34 in the Greek; Ps 83:12 («χάριν ... δώσει»), 84:13 in the Greek; Matt 7:11; Luke 11:13; John 3:27 («δεδομένον ... ἐκ τοῦ οὐρανοῦ»). Hebrew **נָתַן** with YHWH or God as subject: Gen 1:17; Prov 2:6; 3:34; Ps 84:12; 85:13; 136:25; 145:15; Eccl 2:26; 5:18; 1 Kgs 3:12-13; 5:9; Jer 31:35. Aramaic **יְהַב**: Dan 2:21, 23.
 3. **δόσις**, "giving, gift" (Jas 1:17), and **δώρημα**, "gift" (Jas 1:17; Rom 5:16, the only two New Testament occurrences). LSJ calls δώρημα rare in prose. **δόμα**, "gift": Matt 7:11; Luke 11:13; Rahlfs Eccl 3:13; 5:18 «δόμα θεοῦ» for **מַתַּת אֱלֹהִים**. **δωρεά**: John 4:10; Rom 5:15, 17. **δωρέομαι**: 2 Pet 1:3-4.
 4. **Expression: πᾶσα δόσις ἀγαθὴ καὶ πᾶν δώρημα τέλειον**, "every good giving and every perfect gift" (Jas 1:17). For the expression studies: whether the two members are one idea doubled or two (a giving and a thing given) is not decided here. Citation needed: it is sometimes said that the words scan as verse. No source in the library was read for this, and a commentary on James would supply it. No claim is made.
-5. **ἄνωθεν** with a verb of descent, "from above", of what God gives: Jas 1:17 «ἄνωθέν ἐστιν, καταβαῖνον»; 3:15, 17 «ἄνωθεν κατερχομένη», «ἡ ἄνωθεν σοφία». Compare **ἐκ τοῦ οὐρανοῦ** (John 3:27) and **οὐρανόθεν** (Acts 14:17).
+5. **ἄνωθεν** with a verb of descent, "from above", of what God gives: Jas 1:17 «ἄνωθέν ἐστιν, καταβαῖνον»; 3:15, 17 «ἄνωθεν κατερχομένη», «ἡ δὲ ἄνωθεν σοφία» *(Corrected in review 2 by d03, 2027-01-02: the record omitted «δὲ» from 3:17 without marking it.)*. Compare **ἐκ τοῦ οὐρανοῦ** (John 3:27) and **οὐρανόθεν** (Acts 14:17).
 6. **Title: ὁ πατὴρ τῶν φώτων**, "the Father of the lights" (Jas 1:17), once. For the title study: its referent is God. Its sense (father as maker or origin of the heavenly lights, or in another sense) is open (D5). Usage in Scripture of "father" for the origin of a thing of the heavens: Job 38:28 «הֲיֵשׁ־לַמָּטָר אָב», Rahlfs «τίς ἐστιν ὑετοῦ πατήρ» (D12). **φῶτα** of the heavenly bodies in the Greek Old Testament: Rahlfs Ps 135:7; Jer 4:23. No writing of the period in the library was found to use the title (the Greek books of the CCAT text were searched by script for φώτων).
 7. **Titles: ὁ θεὸς καὶ πατήρ** (Jas 1:27) and **ὁ κύριος καὶ πατήρ** (Jas 3:9, RP «θεόν»). Compare «ὁ θεὸς καὶ πατὴρ τοῦ κυρίου ἡμῶν» (1 Pet 1:3). U0800 holds the titles of the Father.
 8. **παραλλαγή**, "variation" (Jas 1:17, once in the New Testament). LSJ gives "change of position, movement", used of the sun's apparent motion (Strabo), and an astrological sense of one heavenly body passing beyond another. In the Greek Old Testament it occurs only in 4 Kgdms 9:20 «ἐν παραλλαγῇ», of Jehu's driving (the Hebrew is בְשִׁגָּעוֹן). That is a different sense.
 9. **τροπή**, "turning" (Jas 1:17, once), in **τροπῆς ἀποσκίασμα**. Greek Old Testament usage of the turnings of the heavens and of the sun: Deut 33:14 «ἡλίου τροπῶν»; Job 38:33 «τροπὰς οὐρανοῦ» (for חֻקּוֹת, "ordinances"); Wis 7:18 «τροπῶν ἀλλαγὰς καὶ μεταβολὰς καιρῶν» (usage only). **ἀποσκίασμα** (once): LSJ "shadow", citing Jas 1:17 as "a shadow cast by turning" (D7).
 10. **ἀπείραστος κακῶν** (Jas 1:13, once). LSJ gives "incapable of being tempted" for this place, and "without experience", "untried" elsewhere (D1). It is not in the Greek Old Testament books of the library (located by script).
 11. **πειράζω** of God: denied by James (1:13, "he tempts no one"). It is stated in Rahlfs Gen 22:1 «ὁ θεὸς ἐπείραζεν τὸν Αβρααμ» and Deut 8:2, 16 «ἐκπειράσῃ σε», rendering נִסָּה. It is asked against in Matt 6:13 and Luke 11:4 «μὴ εἰσενέγκῃς ἡμᾶς εἰς πειρασμόν» (D2). U0863 holds the word.
-12. **ἁπλῶς** (Jas 1:5, once in the New Testament). LSJ gives "singly", "simply, plainly", "openly, frankly", "in good faith". In the Greek Old Testament: Prov 10:9 «ὁ πορευόμενος ἁπλῶς» (for בַּתֹּם, "in integrity"); Wis 16:27; 2 Macc 6:6. Its relation to **ἁπλότης** in the sense of liberality (2 Cor 8:2; 9:11, 13) is for the word study (D4).
+12. **ἁπλῶς** (Jas 1:5, once in the New Testament). LSJ gives "singly", "simply, plainly", "openly, frankly", "in good faith". In the Greek Old Testament: Prov 10:9 «ὃς πορεύεται ἁπλῶς» (for בַּתֹּם, "in integrity") *(Corrected in review 2 by d03, 2027-01-02: the CCAT text of Rahlfs reads «ὃς πορεύεται ἁπλῶς πορεύεται πεποιθώς»; the record had «ὁ πορευόμενος ἁπλῶς», which stands nowhere in the Greek Old Testament.)*; Wis 16:27; 2 Macc 6:6. Its relation to **ἁπλότης** in the sense of liberality (2 Cor 8:2; 9:11, 13) is for the word study (D4).
 13. **μὴ ὀνειδίζων**, "not reproaching" (Jas 1:5), of the giver. Usage of reproach that goes with a gift: Sir 18:15-18; 20:15; 41:25 in Rahlfs' numbering (section 12).
 14. **χάρις** given by God to the humble: Jas 4:6; 1 Pet 5:5 (Prov 3:34); **ὁ θεὸς πάσης χάριτος** (1 Pet 5:10). Hebrew **חֵן** given: Prov 3:34; Ps 84:12. U0594 holds χάρις.
 15. **πολύσπλαγχνος** (Jas 5:11, once; LSJ has only Jas 5:11; not in the Greek Old Testament books of the library) with **οἰκτίρμων** (Jas 5:11; Luke 6:36; Rahlfs Exod 34:6; Ps 102:8; 110:4; 144:8; Joel 2:13; Jonah 4:2). Hebrew **רַחוּם**. U0052 and U0522 hold the formula.
@@ -368,7 +370,7 @@ Greek:
 Hebrew and Aramaic, in addition:
 18. **מְאֹרֹת / אוֹרִים**, the lights made by God (Gen 1:14-16; Ps 136:7). Rahlfs has φωστῆρες in Genesis and φῶτα in the Psalm.
 19. **מַתַּת אֱלֹהִים**, "the gift of God" (Eccl 3:13; 5:18).
-20. **Expression: נִהוֹרָא עִמֵּהּ שְׁרֵא**, "the light dwells with him" (Dan 2:22). Compare **עִמְּךָ מְקוֹר חַיִּים** (Ps 36:10).
+20. **Expression: ונהירא עִמֵּהּ שְׁרֵא** (Ketiv; Qere «וּנְהוֹרָא»), "and the light dwells with him" (Dan 2:22). *(Corrected in review 2 by d03, 2027-01-02: the record gave «נִהוֹרָא», a form the edition does not have: the Ketiv is «ונהירא», with the conjunction, and the Qere «וּנְהוֹרָא».)* Compare **עִמְּךָ מְקוֹר חַיִּים** (Ps 36:10).
 
 ---
 
@@ -430,12 +432,12 @@ In the New Testament:
 
 | Later | Earlier | Wording at both ends | What the later discloses |
 |---|---|---|---|
-| Jas 4:6; 1 Pet 5:5 | Prov 3:34 | «Ὁ θεὸς ὑπερηφάνοις ἀντιτάσσεται ταπεινοῖς δὲ δίδωσιν χάριν» / Rahlfs «κύριος ὑπερηφάνοις ἀντιτάσσεται ταπεινοῖς δὲ δίδωσιν χάριν»; «ולעניים יִתֶּן־חֵן» | The grace is "greater grace" (Jas 4:6) and grounds submitting to God and drawing near (4:7-10). Matrix links exist. |
+| Jas 4:6; 1 Pet 5:5 | Prov 3:34 | «Ὁ θεὸς ὑπερηφάνοις ἀντιτάσσεται ταπεινοῖς δὲ δίδωσιν χάριν» / Rahlfs «κύριος ὑπερηφάνοις ἀντιτάσσεται ταπεινοῖς δὲ δίδωσιν χάριν»; «ולעניים יִתֶּן־חֵן» (Ketiv; Qere «וְלַעֲנָוִים», added in review 2 by d03, 2027-01-02, as at P014) | The grace is "greater grace" (Jas 4:6) and grounds submitting to God and drawing near (4:7-10). Matrix links exist. |
 | Jas 5:11 | Exod 34:6 | «οἰκτίρμων» / Rahlfs «οἰκτίρμων καὶ ἐλεήμων»; «רַחוּם וְחַנּוּן» | The name proclaimed is seen in the end the Lord gave Job. Matrix link exists. |
 | Jas 5:11 | Job 42:10-12 | «τὸ τέλος κυρίου εἴδετε» / «וַיהוָה בֵּרַךְ אֶת־אַחֲרִית אִיּוֹב» | The end shows that the Lord is compassionate. Matrix links exist. |
 | Heb 1:10-12 | Ps 102:26-28 | «σὺ δὲ ὁ αὐτὸς εἶ» / Rahlfs 101:28 «σὺ δὲ ὁ αὐτὸς εἶ»; «וְאַתָּה־הוּא» | Said to the Son. Matrix link exists. |
 | Jas 1:17 (candidate) | Ps 136:7 | «τοῦ πατρὸς τῶν φώτων» / Rahlfs 135:7 «τῷ ποιήσαντι φῶτα μεγάλα»; «לְעֹשֵׂה אוֹרִים גְּדֹלִים» | If taken up, the maker of the great lights, whose love is for ever, is the Father with whom there is no variation. Possible only (D5). |
-| Jas 1:5 (candidate) | Prov 2:6 | «αἰτείτω παρὰ τοῦ διδόντος θεοῦ ... σοφίας» / Rahlfs «κύριος δίδωσιν σοφίαν»; «כִּי־יְהוָה יִתֵּן חָכְמָה» | If taken up, the wisdom the son seeks in Proverbs is given to any who ask in faith. Possible only. |
+| Jas 1:5 (observation; corrected in review 2 by d03, 2027-01-02, see P013) | Prov 2:6 | «αἰτείτω παρὰ τοῦ διδόντος θεοῦ ... σοφίας» / Rahlfs «κύριος δίδωσιν σοφίαν»; «כִּי־יְהוָה יִתֵּן חָכְמָה» | Not a link: common words that stand also in Dan 2:21. Earlier: "If taken up, the wisdom the son seeks in Proverbs is given to any who ask in faith. Possible only." |
 
 Observations only (the wording does not demonstrate a link):
 - Jas 1:17 with Mal 3:6; Ps 102:26-28; Gen 1:14-18; Jer 31:35-36; Ps 36:10; Dan 2:22; 1 John 1:5;
@@ -488,6 +490,7 @@ Observations only (the wording does not demonstrate a link):
   Two readings are supported:
   - (a) James's «πειράζει ... οὐδένα» means enticing to sin. The text itself defines it by 1:14-15: desire that drags away, entices and bears sin. That is another thing from the testing of Gen 22 and Deut 8, which the texts give a good end (Deut 8:16; Jas 1:2-4, 12).
   - (b) One word, one sense. The passages then stand in tension, and the text does not resolve it.
+  - (c) *Added in review 2 by d03, 2027-01-02.* «πειράζει δὲ αὐτὸς οὐδένα» with the emphatic «αὐτός»: God does not himself tempt, while the text elsewhere gives the tempting to another agent whom God permits or under whom he sets the trial. Support: Job 1:12 and 2:6, where YHWH gives Job into the Satan's hand («הִנֵּה כָל־אֲשֶׁר־לוֹ בְּיָדֶךָ»; «הִנּוֹ בְיָדֶךָ»); 1 Chr 21:1 «וַיַּעֲמֹד שָׂטָן ... וַיָּסֶת אֶת־דָּוִיד» beside 2 Sam 24:1, where YHWH is the subject of the same verb; Matt 4:1 «ἀνήχθη εἰς τὴν ἔρημον ὑπὸ τοῦ πνεύματος, πειρασθῆναι ὑπὸ τοῦ διαβόλου», where the Spirit leads and the devil tempts. Against it: Gen 22:1 «וְהָאֱלֹהִים נִסָּה אֶת־אַבְרָהָם» and Deut 8:2, 16 name God alone as the one who tests, with no other agent, so that (c) does not reach them, and there (a) or (b) must still answer. Recorded beside (a) and (b); not decided. Queued on Jas.1.13b and Matt.4.1a.
 
   James uses πειρασμός in 1:2, 12 of trials to be counted joy and endured, and πειράζω in 1:13-14 of enticement by desire, in the same chapter. Recorded, not resolved. Handed on with D3 (H-U0533-05).
 - **D3. Evil from YHWH** against Jas 1:13, 17:
@@ -587,7 +590,7 @@ No commentary was used. Citation needed: a commentary on James for the claimed v
 
 - **james:**
   - Jas.1.13b: link candidate Jas 1:17 → Ps 136:7 (D5); observations Mal 3:6, Gen 1:14-18, Ps 102:26-28, Jer 31:35-36; D1, D2, D3, D5, D7, D10; usage Sir 15:11-12; record concept U0533.
-  - Jas.1.5a: link candidate Jas 1:5 → Prov 2:6. The direction of L0 (→ Matt 7:7) is not shown by the texts (the reference records the books as overlapping; D13). D4; usage Sir 18:15-18; 20:15; 41:25; observations 1 Kgs 3:5-13 and Dan 2:21-23; record concept U0533.
+  - Jas.1.5a: link candidate Jas 1:5 → Prov 2:6 (corrected in review 2 by d03, 2027-01-02: an observation, not a link; see P013; correcting lines queued on Jas.1.5a and Prov.2.1b). The direction of L0 (→ Matt 7:7) is not shown by the texts (the reference records the books as overlapping; D13). D4; usage Sir 18:15-18; 20:15; 41:25; observations 1 Kgs 3:5-13 and Dan 2:21-23; record concept U0533.
   - Jas.1.26a, Jas.3.9a, Jas.3.13b: record concept U0533.
   - Jas.4.4a: D8; record concept U0533.
   - Jas.5.7b: note on L0, giving the Rahlfs wording (the note cites Swete); record concept U0533.
