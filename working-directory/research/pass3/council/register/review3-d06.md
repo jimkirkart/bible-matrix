@@ -52,3 +52,18 @@ Entries of review 3 (2027-01-02) by d06 that are neither a plain correction nor 
   2. *Luke.17.31a at the boundary with Jude 23.* Support: T1 is a test of the cities, not of persons in the account, and neither passage names them within its own span. On this option a line in the luke queue holds the concept link on Luke.17.31a with H11. P16 is read as counted on Luke.17.26b, and the count stays at 22 passages.
   3. *Jude 23 counted with Luke 17:32.* Support: the context of the letter names Sodom and "eternal fire" (verse 7), and the entry includes "the fire that returns in Jude 23". On this option H11 is decided for counting, and a concept link is queued on Jude.1.22b.
 - **What would settle it:** A reading of Luke 17:28-33 and Jude 7, 22-23 against T1, by members other than d06, deciding whether T1 is met per matrix passage or per counted passage, and by what ground. The decision then confirms or holds the queued line on Luke.17.31a, and answers H11 with it.
+
+## rv3-d06-005. U0637: Job 15 and 20 held on open readings, while the record's own bound would set them apart on every reading
+
+- **Study:** U0637, Darkness kept for ever (`research/pass3/concepts/U0637/record.md`, section 1, the tests and the sentence after them; section 2, H-a, H-b, H-c; section 13; `handed-on.jsonl` H1, H2).
+- **Passages:**
+  - Job 20:26-29 (Job.20.24a): «כָּל־חֹשֶׁךְ טָמוּן לִצְפּוּנָיו» and «זֶה חֵלֶק־אָדָם רָשָׁע מֵאֱלֹהִים». It has no «לְעוֹלָם» or like word, and no angels.
+  - Job 15:20-23, 30 (Job.15.20a, Job.15.27a): «כִּי־נָכוֹן בְּיָדוֹ יוֹם־חֹשֶׁךְ»; «לֹא־יָסוּר מִנִּי־חֹשֶׁךְ». It has no angels.
+  - Compared: 2 Pet 2:17 with 2:4 (2Pet.2.17a), held because "for ever" stands only in RP.
+- **Matter:** Section 1 states as settled that "a passage outside Jude is linked only where its own words meet" the Description's "for ever" and "the same gloom under which the angels are kept" (d07 rule 5). Job 20:26 meets neither on any reading of D4 or D5. Job 15 meets the second on none. On that statement, both fail on every reading, and the rule is that "a passage that fails the concept on every reading is set apart, and no hold is needed" (decisions-review2-d07, rule 3, last sentence).
+  Yet the record holds them at the boundary, with held lines in the job queue, on D4 and D5 (what is laid up; within life or beyond; the friends' speech), which are readings of Job's text. At H-a the same record treats the bound itself as undecided: whether "for ever" and "like wandering stars" bound the concept is H1. So the Job holds rest in truth on H1, which H2 does not name. Its "what would settle it" asks only for a reading of Job.
+- **Options:**
+  1. *Set apart.* Support: the record's own statement of the bound in section 1, and d07 rule 3 (last sentence). The description is not widened (d07 rule 4; d08 rule 6 (d)). On this option lines in the job queue release the two held passages as observations. H2 is withdrawn, and D4 and D5 stay recorded.
+  2. *Held with H1 as well as on D4 and D5.* Support: the bound is undecided, as H-a says, and like readings go alike (d07 rule 3). On this option section 1's sentence is to be read as the question of H1, not as a settled bound. H2 names H1, and its matter is decided only after H1.
+  3. *As the record stands.* Support: the readings of Job are open in their own right, and a hold costs nothing.
+- **What would settle it:** The council's decision on U0637.H1 (whether "for ever" and the angels' gloom bound the concept), and then a reading of Job 15:20-30 and 20:26 against the bound as decided, by members other than d06. The decision confirms or releases the held lines on Job.20.24a, Job.15.20a and Job.15.27a by appended lines.

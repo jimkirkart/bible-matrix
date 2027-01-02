@@ -71,6 +71,14 @@ Positions from `facts/order-of-writing.md`: Job 3; Psalms 4 (each psalm placed b
 - **Rev 16:10 (Rev.16.10a)**: «καὶ ἐγένετο ἡ βασιλεία αὐτοῦ ἐσκοτωμένη». A plague of darkness; nothing kept.
 - **Jude 7 (Jude.1.5a)**: «πρόκεινται δεῖγμα πυρὸς αἰωνίου δίκην ὑπέχουσαι». The fire: excluded by the entry.
 
+*Corrected in review 3 by d06, 2027-01-02.* The heading of section 2 says that the passages set apart "are listed by book in the order of their first position", and that "each psalm [is] placed below by heading or content". The list does not keep either statement.
+- Isaiah (position 22) stands before Hosea (19) and Nahum (20).
+- Daniel (26) stands after Jeremiah (27) and Lamentations (29).
+- Jude (46) stands last, after Hebrews (48), Matthew (59) and Revelation (66).
+- Ps 35 is given no place, though its heading «לְדָוִד» (35:1) places it in David's day. The rule in force is that "a psalm is placed by its heading or content" (decisions-review1-d01, rule 3).
+
+**Changed:** read the list in this order: Job; Ps 49 and Ps 107 (not placed more nearly than the collection); 1 Samuel; Ps 35 (David's day, by its heading); Proverbs; Hosea; Nahum; Isaiah; Daniel; Jeremiah; Lamentations; Jude 7; Hebrews; Matthew; Revelation. No count, link, direction or queue line rests on this order, so none is appended. The earlier order is kept above.
+
 ## 3. Words and expressions that express the concept
 
 - **ζόφος** (Jude 6, 13; 2 Pet 2:4, 17; Heb 12:18): deep gloom. It is not in the Greek Old Testament (Jude.P3.sense.6). In Jude and 2 Peter it is the gloom of custody and of the end.

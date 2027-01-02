@@ -212,3 +212,84 @@ Weighed and not entered:
 - I found no further matter for the list.
 
 **Count for U0443:** corrections 1 (marked at two places in the record); readings added 1; register entries 1.
+
+---
+
+## U0637. Darkness kept for ever
+
+**Rules in force:** review 1 and review 2. The study was written after the decision files of review 2 were committed, and it names d07's rules 1-7 as applied.
+
+**What was read.** The record (`concepts/U0637/record.md`: 1 passage counted, 3 held at the boundary, 19 set apart), `notes-s-U0637.md`, `handed-on.jsonl` (H1-H5), the entry (concept list 217.4.1.10, with the Excludes of the neighbouring entries that name U0637), and the study's 7 queue lines in 6 books.
+
+In the original I read:
+- Jude 4-16;
+- 2 Pet 2:1-17;
+- Job 15:20-30; 18:18; 20:24-29; 21:30; 38:15; 42:7;
+- Ps 35:1, 6; 49:17-21; 107:10-14;
+- 1 Sam 2:9;
+- Prov 4:19; 20:20;
+- Isa 8:22;
+- Hos 9:17;
+- Nah 1:8;
+- Jer 23:11-12;
+- Lam 3:6;
+- Dan 12:2-3;
+- Heb 12:18;
+- Matt 8:12; 22:13; 25:30;
+- Rev 16:10.
+
+In the CCAT text I read:
+- Job 15:30 and 20:26;
+- Ps 48:20;
+- Hos 9:17;
+- Nah 1:8;
+- Jer 23:12;
+- Lam 3:6;
+- Wis 17:2, 20 (Swete 17:21); 18:4;
+- Tob 14:10 (BA).
+
+Every Hebrew, New Testament and Rahlfs quotation stands as quoted. I confirmed that ζόφος is absent from the CCAT Greek Old Testament.
+
+I also checked:
+- the SBLGNT apparatus of 2 Pet 2:17, «σκότους WH Treg NA28 ] + εἰς αἰῶνα RP»;
+- the branch's 1 Enoch at 10:5; 18:15; 21:10; 46:6; 63:6; 88:1; 103:8; 108:14;
+- Charles 1912 (OCR) for 1 En 18:15, 21:6 and 21:10, and the note on 18:15 ("ἀστέρες πλανῆται of Jude 13 recall this verse");
+- the library's Whiston War (2850).
+
+**General judgement.** A careful, compact study. It applies the rules of both reviews.
+- It counts only Jude 13 with Jude 6, which the merged record holds, and queues no new link.
+- It holds 2 Pet 2:17 at the boundary, naming the variant «εἰς αἰῶνα» and the bound of the Description. It does not widen the test to take it in (d07 rules 3-5).
+- It gives no direction between Jude and 2 Peter, and states the reason from the reference: Jude's range is open at its end, so d07 rule 6 cannot apply.
+- It keeps the Enoch reading of the wandering stars as an outside reading (D2; H3) and does not make it the sense of Jude.
+- It marks citation needed for the Targum of Job, a full BDB, the Greek of Josephus and the fathers.
+- The set-apart passages each give the test they fail.
+
+### Plainly wrong
+
+1. **The order of the set-apart list in section 2** (corrected in the record). The heading says the list follows "the order of their first position" and that each psalm is placed by heading or content. But:
+   - Isaiah (22) stands before Hosea (19) and Nahum (20);
+   - Daniel (26) stands after Jeremiah and Lamentations;
+   - Jude (46) stands last;
+   - Ps 35, headed «לְדָוִד», is given no place (d01 rule 3).
+   **Changed:** the right order is given beneath the list. Nothing rests on it, so no queue line is appended. This finding is slight, but the record's statement is plainly not kept.
+
+### Left open by the text
+
+None found beyond what the record keeps open (D1-D6).
+
+### Other findings (register)
+
+1. **rv3-d06-005**, the Job holds. Section 1 states as settled that a passage outside Jude must meet "for ever" and "the same gloom under which the angels are kept". Job 20:26 meets neither on any reading, and Job 15 lacks the second on every reading. By the record's own statement, and by d07 rule 3 (last sentence), they would be set apart with no hold. Yet they are held on readings of Job. H-a shows that the bound itself is undecided (H1), so the Job holds rest in truth on H1, which H2 does not name. The options are: set apart; held with H1 named; or as the record stands.
+
+**Under the rules of review 1** (also in force): nothing further. No concept link is queued on an open reading, and the 2 Pet 2:17 line is held.
+
+**Handed-on matters.** H1, H3, H4 and H5 are sound.
+- H1 sets out the three options, with the apparatus and the entry's Name, and asks for the council's decision on the bound.
+- H3 keeps the Enoch reading apart from Jude.P3.sense.16.
+- H4 rightly waits for the study of U0701.
+- H5 follows H-2Pet-01.
+- H2 is sound in what it states, but incomplete: its matter also turns on H1 (rv3-d06-005).
+
+I found no matter for the list.
+
+**Count for U0637:** corrections 1; readings added 0; register entries 1.
