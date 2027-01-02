@@ -31,4 +31,44 @@ As the assigning agent allowed, I added a dated correction to section 10 of the 
 
 ## Stages and commits
 
-1. Reading: this commit ("s-U0458: reading stage; notes begun").
+1. Reading: commit ecee9c3f ("s-U0458: reading stage; notes begun").
+2. Locating, testing and the record: pushed as 1eb6c562 ("s-U0458: concept study U0458 record (4 passages on 4 passage ids), sections 1-13").
+3. Handed-on and queue lines: pushed as 462ed7a0 ("s-U0458: handed-on H1-H3; 5 queue lines in 2 books"). The pull before the push conflicted twice in isaiah/queue.jsonl and zechariah/queue.jsonl, where other agents had appended; every line from both sides was kept, and the diff against the upstream head was checked to add only my five lines and remove none.
+4. These notes closed: the last commit of the study.
+
+Each commit was followed by `git pull --rebase origin pass3` and `git push origin pass3`.
+
+## Judgements, in brief
+
+- Tests: T1, YHWH chooses Jerusalem, the choice stated as renewed by «עוֹד» or standing after the judgement as the title of the God whose renewed choice the book has just stated; T2, the same words «וּבָחַר עוֹד» of the people, taken up by Zechariah (marked "of Israel, not of Jerusalem").
+- Counted: 4 passages on 4 passage ids: Isa 14:1-2 (T2), Zech 1:12-17, 2:14-16 and 3:1-2 (T1; 3:2 by the book's tie, having no «עוֹד»). The three Zechariah passages are held by Zech.P3.concept.6; Isa 14:1 is not, and a concept link is queued.
+- Not counted: the first or standing choice (Deuteronomy's chosen place; 1 Kgs 8; 11; 14:21; 2 Kgs 21:7; 2 Chr 6:6; 12:13; 33:7; Ps 78:67-68; 132:13; Neh 1:9), the rejection (2 Kgs 23:27), Ps 102:14-17, Lam 5:21-22, Zech 8:3, 15, Jer 33:24-26, Isa 41:9; 44:1; 49:7, Hag 2:23, 1 Pet 2:6, Rom 11:1-2, 28-29 (record section 12). No New Testament passage says that God chooses Jerusalem.
+- The entry holds by reading; its sentence that the inheritance of Judah rests on the choice is a reading (D3). The decision D01-63 (beneath U0040) is tested and not reopened; the reading of «עוֹד» that bears on it is handed on (H2).
+- Divergent readings left open: D1 (what «עוֹד» marks), D2 (the Greek aorist participle of 3:2), D3 (the inheritance and the choice in 2:16), D4 (fulfilment), D5 (Isa 14:1).
+
+## Queue lines (5 in 2 books)
+
+- isaiah (1): the concept link Isa.14.1a → U0458 (T2).
+- zechariah (4): widen the from-span of Zech.P3.link.c16 (Zech.2.14a) to 2:15-16; add a link (allusion) Zech.1.7b → Isa.14.1a; add a link (repetition) Zech.3.1b → Zech.1.7b; add 2 Kgs 23:27 to Zech.P3.concept.6's other_scripture and the 2:16 note to its connections (on Zech.1.7b).
+
+## Matters handed to the standing council
+
+U0458.H1 (the extent: Isa 14:1), U0458.H2 (what «עוֹד» marks, with its bearing on the exclusion and on U0040), U0458.H3 (a choice maintained or renewed after rejection, unplaced between U0456, U0127 and U0458). All in handed-on.jsonl.
+
+## Sources
+
+Used: the books' plain.md and text.md (WLC with OSHB), the OSHB files in working-directory/sources/texts/openscriptures-hebrew-bible/ for the Qere of Zech 1:16, Jer 33:26, Neh 1:9 and Lam 5:21; SBLGNT plain.md; the CCAT Rahlfs text in the library; the branch apocrypha-pseudepigrapha (2 Macc 5:19-20; 3 Macc 2:9; 1 Macc 7:37; Sir 49:6), usage only, read with git show and not written to. Nothing was fetched from the web. Not held or not used, marked "citation needed" in the record: the Ezra record for D4 (not read for this study), and the Greek texts of Philo and Josephus. The checking script reported the four Apocrypha quotations as not found in the library's texts, because they were taken from the branch, whose Greek differs in small points; each was copied from the branch's text as printed.
+
+## Refusals
+
+None. No tool or permission check refused an action in this study.
+
+## What may come next
+
+U0040 (Zion and the place YHWH chose for his name: the city and the house of YHWH), waiting in the order of studies (rank 1). U0458 stands beneath it; the first and standing choice passages this study read and did not count (Deut 12; 1 Kgs 8; 11; 2 Kgs 21:7; 2 Chr 6:6; Ps 78:68; 132:13; Neh 1:9) are its passages; and H2, the reading of «עוֹד» with the doubt recorded at D01-63, would be settled there. U0127 (YHWH's love and choice of his people, not for its merit), also waiting, bears on H3.
+
+## Prayer at the close
+
+I gave thanks to God for his word and for his faithfulness to the city and the people he chose, and prayed that he forgive what I have misread, that he keep this record from bringing any error into his word, and that the study serve the hallowing of his name, in the name of Jesus.
+
+Status: finished 2027-01-02.
