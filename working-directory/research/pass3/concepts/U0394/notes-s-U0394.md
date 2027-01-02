@@ -28,6 +28,6 @@ The coordinator left my U0517 finding H05 (Neh 9:16-17 for U0056) to the next co
    - Ezra 9-10; Neh 1:4-11; 9:1-37; 13:15-18;
    - Jer 3:21-25; 14:7-9, 19-22; 16:10-12; Lam 1:18-22; 3:40-47; 5:1-22;
    - Ps 79; Ps 106; Zech 1:2-6.
-6. Every Old Testament verse with a form of התודה, or with «חָטָאנוּ», «הֶעֱוִינוּ», «הִרְשַׁעְנוּ» or «פָשַׁעְנוּ». There were 37 hits, in `/home/user/scratch/study-06/c394-hits.txt`. For each, the script marked whether "fathers", "righteous" or "shame" stand within three verses; I read each in context.
+6. Every Old Testament verse with a form of התודה, or with «חָטָאנוּ», «הֶעֱוִינוּ», «הִרְשָׁעְנוּ» or «פָשַׁעְנוּ». There were 37 hits, in `/home/user/scratch/study-06/c394-hits.txt`. For each, the script marked whether "fathers", "righteous" or "shame" stand within three verses; I read each in context.
 7. Rahlfs, in the library's CCAT text: 2 Esdr 10:11; Dan 6:11 (OG and Th); Ps 78:8; and Baruch 1:15-17 and 2:6, read for their usage.
 8. Macula Hebrew, for the qere of Dan 9:5.
