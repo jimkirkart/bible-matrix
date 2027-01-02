@@ -115,3 +115,120 @@ Reason: The entry records an overlap with U0550 at 1 Cor 1:18, 21, where the wor
 Dependence: strong.
 On: U0584, The calling of God; U0606, Christ's giving of himself; U0803, To the praise of his glory.
 Reason: Its central passage, Eph 1:3-14, is the frame of God's choosing before the foundation of the world (1:4, in U0584), of redemption through his blood (1:7, in U0606), and of the refrain «εἰς ἔπαινον δόξης αὐτοῦ» (1:6, 12, 14, in U0803), so "in him" there cannot be read without those concepts.
+
+### U0668. The two covenants and the two Jerusalems
+
+Dependence: strong.
+On: U0921, The covenant of YHWH with Israel made at Horeb; U0013, The covenant (בְּרִית): YHWH binds himself by covenant; U0305, The covenant as marriage.
+Reason: One of the two covenants is "from Mount Sinai" (Gal 4:24-25), the covenant that U0921 holds, set against the covenant of promise, so the entry cannot be read without the covenants of the first group; the barren woman's many children (Gal 4:27) are Isa 54:1, spoken to Zion whose Maker is her husband (Isa 54:5), the figure of U0305.
+
+### U0669. Freedom and slavery (ἐλευθερία, δουλεία)
+
+Dependence: partial.
+On: U0606, Christ's giving of himself (redemption); U0055, Redemption: bringing out of Egypt, the house of slaves.
+Reason: The entry names redemption (U0606) as related, and the freedom Christ gives answers the redemption of those under law (Gal 4:5) and the pattern of the house of slaves (U0055); the centre, freedom against the yoke of the law and the elements, is read within Galatians without them.
+
+### U0670. The elements of the world and the beings that are not gods
+
+Dependence: partial.
+On: U0125, YHWH is one; U0094, YHWH incomparable, above all gods.
+Reason: Gal 4:8-9 sets "those that by nature are no gods" against knowing God and being known by him, which rests on God's oneness and incomparability; the centre, enslavement under the elements and the calendar (4:3, 9-10), is read without them.
+
+### U0671. Circumcision displaced in Christ (περιτομή)
+
+Dependence: none.
+Reason: The entry names no relation, and its passages (Gal 2:3; 5:2-6, 11; 6:12-15) set circumcision against Christ and faith within the letter's own argument, without a first-group concept.
+
+### U0672. Jew and Gentile one people in Christ: the two made one, no distinction
+
+Dependence: strong.
+On: U0125, YHWH is one; U0606, Christ's giving of himself; U0583, The temple of God and the spiritual house.
+Reason: Paul grounds "no distinction" in God's oneness («εἴπερ εἷς ὁ θεός», Rom 3:29-30, as in Gal 3:20, which U0125 holds), and the two are made one "by the blood of Christ" (Eph 2:13) and built into a holy temple, a dwelling of God in the Spirit (Eph 2:20-22, held by U0583), so the central passages cannot be read without those concepts.
+
+### U0673. The impartiality of God (πρόσωπον οὐ λαμβάνει): no distinction, Gentile hearts cleansed by faith
+
+Dependence: partial.
+On: U0217, The judgement of God, and of Christ, according to works; U0106, YHWH sees, searches, tests and weighs the heart.
+Reason: The impartiality is stated in judging (Rom 2:11, following Rom 2:6, which U0217 holds), and in Acts 15:8-9 the God who knows the heart cleanses the Gentiles' hearts, which is the idea of U0106; the centre, God's not receiving the face of a man (Gal 2:6; Acts 10:34), is a statement of his character that is read on its own.
+
+### U0674. The periods of God's dealing: before faith, under the law, the fullness of time
+
+Dependence: strong.
+On: U0675, The Father who sent the Son; U0680, God who speaks.
+Reason: The fullness of time is the time when «ἐξαπέστειλεν ὁ θεὸς τὸν υἱὸν αὐτοῦ» (Gal 4:4), the very passage of U0675, and the periods in Hebrews are those of God who spoke in the prophets and now in a Son (Heb 1:1-2), the passage of U0680; the entry cannot be read without the two.
+
+### U0676. Persecution of those born according to the Spirit (διώκω)
+
+Dependence: none.
+Reason: The persecution of Gal 1:13, 23; 4:29; 5:11; 6:12 is read from the letter and from its broader concept of suffering (U0561), not from a first-group concept.
+
+### U0677. New creation (καινὴ κτίσις) in Christ
+
+Dependence: strong.
+On: U0353, Creation and new creation; U0351, The former things and the new things; U0371, Light and darkness.
+Reason: The entry records that it takes up U0353, with Isa 43:18-19 («הִנְנִי עֹשֶׂה חֲדָשָׁה») in 2 Cor 5:17 at both ends, which is also the word of the former and the new things (U0351), and God's new creating is stated as the God who said "light shall shine out of darkness" (2 Cor 4:6); the concept cannot be read without those concepts.
+
+### U0678. Birth, and the formation of Christ in believers (ὠδίνω)
+
+Dependence: partial.
+On: U0627, Sonship to God: children and heirs of God.
+Reason: The birth "according to the Spirit" and "through promise" (Gal 4:23, 28-29) overlaps with begotten of God (U0536), which the open disagreement places under sonship to God (U0627); the centre, the apostle's labour until Christ is formed in the Galatians (4:19), is read without it.
+
+### U0679. Zeal for the traditions of the fathers, which persecuted the church (ζηλωτής)
+
+Dependence: none.
+Reason: Paul's former zeal (Gal 1:13-14) is read without any first-group concept; the zeal of Phinehas is named only as its pattern.
+
+### U0681. "Today": the time in which God's voice is heard (σήμερον)
+
+Dependence: strong.
+On: U0680, God who speaks.
+Reason: The entry is recorded beneath U0680, and its passage is the "today" in which God's own voice is heard (Ps 95:7 in Heb 3:7, 15; 4:7, spoken by the Holy Spirit, 3:7), so it cannot be read without God's present speaking.
+
+### U0682. Perfection: being brought by God to the appointed end (τελειόω)
+
+Dependence: strong.
+On: U0027, God's oath; U0606, Christ's giving of himself; U0157, YHWH father to David's son.
+Reason: The Son made complete for ever is appointed by "the word of the oath" (Heb 7:28, after 7:20-21, which U0027 holds), the sanctified are made complete "by one offering" (Heb 10:14, following 10:10-12 in U0606), and the Son made complete is the one addressed "You are my Son" (Heb 5:5, 8-9); the central passages cannot be read without them.
+
+### U0683. The true tent and its copy and shadow (ἡ σκηνὴ ἡ ἀληθινή)
+
+Dependence: strong.
+On: U0039, YHWH dwelling in the midst of his people; U0606, Christ's giving of himself.
+Reason: The earthly tent is the sanctuary made "according to the pattern" shown to Moses (Heb 8:5 quoting Exod 25:40), which U0039 holds with Exod 25:8-9 as YHWH's dwelling among them, and Christ entered the true one "through his own blood" (Heb 9:12), which U0606 holds; the copy and the true cannot be read without them.
+
+### U0684. Drawing near to God with confidence through the way Jesus opened (προσέρχομαι)
+
+Dependence: strong.
+On: U0606, Christ's giving of himself; U0039, YHWH dwelling in the midst of his people.
+Reason: The way into the holy places is opened "by the blood of Jesus", through the veil, his flesh (Heb 10:19-20), following the one offering of 10:10-14 that U0606 holds, and the approach is to the sanctuary of God's dwelling; the centre of the entry is that opened way.
+
+### U0686. The world and the good things to come (ἡ οἰκουμένη ἡ μέλλουσα)
+
+Dependence: partial.
+On: U0580, Eternal life; U0590, Christ seated at the right hand of God.
+Reason: The entry records a relation to U0580, eternal life being the life of the coming age, and the world to come is subjected to man in Jesus, now crowned (Heb 2:5-9); the coming order itself (Heb 6:5; 9:11; 13:14) is read without them.
+
+### U0687. The city God has prepared: the heavenly and new Jerusalem
+
+Dependence: strong.
+On: U0039, YHWH dwelling in the midst of his people; U0413, The covenant formula; U0305, The covenant as marriage.
+Reason: The entry overlaps with U0039 at Rev 21:3 («ἡ σκηνὴ τοῦ θεοῦ μετὰ τῶν ἀνθρώπων ... αὐτοὶ λαοὶ αὐτοῦ ἔσονται»), which takes up the covenant formula of U0413, and the city is prepared "as a bride adorned for her husband" (Rev 21:2); Heb 11:16 gives the ground in God: he is not ashamed to be called their God, for he prepared them a city.
+
+### U0688. Holding fast the confession and the hope to the end (κατέχειν)
+
+Dependence: partial.
+On: U0628, The sons whom the Son brings to glory: his brothers and the house of God.
+Reason: Holding fast is the condition of being God's house, "whose house we are" (Heb 3:6), a verse U0628 holds; the centre, continuance to the end in the confession and hope (Heb 10:23), is read without it.
+
+### U0690. The reproach of Christ, borne without the camp (ὁ ὀνειδισμὸς τοῦ Χριστοῦ)
+
+Dependence: partial.
+On: U0606, Christ's giving of himself.
+Reason: Jesus suffered without the gate "that he might sanctify the people through his own blood" (Heb 13:12), which is Christ's self-giving; the reproach borne by him and by those who go out to him (11:26; 13:13) is read without it.
+
+### U0691. Acceptable service of God: the sacrifices that please him
+
+Dependence: strong.
+On: U0583, The temple of God and the spiritual house; U0606, Christ's giving of himself; U0522, The mercy of God.
+Reason: The entry overlaps with U0583 at 1 Pet 2:5 and records its relation to U0606: the service is made possible by the blood of Christ that cleanses the conscience (Heb 9:14, held by U0606) and is offered through him (Heb 13:15), and Rom 12:1 grounds it «διὰ τῶν οἰκτιρμῶν τοῦ θεοῦ».
