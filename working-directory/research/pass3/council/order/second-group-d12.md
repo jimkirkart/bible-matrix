@@ -118,3 +118,118 @@ Reason: Two of the Markan scenes are fear at acts of first-group concepts: «Τ�
 Dependence: strong.
 On: U0584 The calling of God; U0828 The Son of Man; U0550 Salvation from God.
 Reason: The elect are defined by God's choosing, «διὰ τοὺς ἐκλεκτοὺς οὓς ἐξελέξατο» (Mark 13:20), the idea of U0584, beneath which the entry places the unit; they are gathered by the Son of Man's angels (13:26-27, U0828) and are to obtain «τῆς σωτηρίας τῆς ἐν Χριστῷ Ἰησοῦ» (2 Tim 2:10, U0550).
+
+### U0863. Testing (πειράζω, πειρασμός)
+
+Dependence: none.
+Reason: The five uses (Mark 1:13; 8:11; 10:2; 12:15; 14:38) are Satan's and men's testing of Jesus and the disciples' prayer, read from Mark's words and from U0541, which is not in the first group.
+
+### U0864. The death of the Son on the cross
+
+Dependence: strong.
+On: U0846 The Son of Man must suffer and be lifted up; U0565 The Son of God: the Father and the Son.
+Reason: The entry contains U0846, and the account it gathers ends in the centurion's «Ἀληθῶς οὗτος ὁ ἄνθρωπος υἱὸς θεοῦ ἦν» (Mark 15:39), so that the death is read as that of the Son (U0565).
+
+### U0865. Christ our Passover, the Lamb of God: Jesus' death as the Passover lamb's, and the feast kept without the old leaven
+
+Dependence: strong.
+On: U0606 Christ's giving of himself for us and for our sins; U0055 Redemption: bringing out of Egypt, the house of slaves.
+Reason: 1 Cor 5:7 «τὸ πάσχα ἡμῶν ἐτύθη Χριστός» is Christ's sacrificial death, which the entry relates to U0606, and the whole unit reads that death through the Passover ordinance of the night of the bringing out of Egypt (Exod 12:15, 21, 46, U0055).
+
+### U0866. The abomination of desolation (τὸ βδέλυγμα τῆς ἐρημώσεως) and the great tribulation
+
+Dependence: partial.
+On: U0584 The calling of God.
+Reason: The shortening of the days «διὰ τοὺς ἐκλεκτοὺς οὓς ἐξελέξατο» (Mark 13:20) rests on God's choosing (U0584); the centre, the sign, the flight and the tribulation with Daniel's words (13:14-19), is read without a first-group concept.
+
+### U0867. The bridegroom (ὁ νυμφίος) taken away
+
+Dependence: partial.
+On: U0305 The covenant as marriage: YHWH the husband of his people.
+Reason: Jesus naming himself the bridegroom of those with him (Mark 2:19) takes the figure in which YHWH is the husband of his people (U0305); the centre, the veiled word that he will be taken away (2:20), is read from the saying itself.
+
+### U0868. Jesus the servant (ὁ παῖς) of God
+
+Dependence: strong.
+On: U0590 Christ seated at the right hand of God; U0096 YHWH's anointed king of David's line; U0051 The name of YHWH.
+Reason: The entry places the unit beneath U0590; the servant is glorified by «ὁ θεὸς Ἀβραὰμ καὶ ὁ θεὸς Ἰσαὰκ καὶ ὁ θεὸς Ἰακώβ» (Acts 3:13, the name of Exod 3:15, U0051), and he is «τὸν ἅγιον παῖδά σου Ἰησοῦν, ὃν ἔχρισας» (4:27), the Anointed of Ps 2 cited in 4:25-26 (U0096).
+
+### U0869. The name of Jesus (τὸ ὄνομα Ἰησοῦ Χριστοῦ)
+
+Dependence: strong.
+On: U0051 The name of YHWH; U0550 Salvation from God; U0574 The authority of Jesus.
+Reason: The name of Jesus answers Joel's «ὃς ἂν ἐπικαλέσηται τὸ ὄνομα κυρίου σωθήσεται» (Acts 2:21, 38; 22:16, U0051), salvation is in no other name (4:12, U0550), and the entry sets the name beside U0574 under the question «ἐν ποίῳ ὀνόματι» (4:7).
+
+### U0870. Remembering and understanding after the glorification (ἐμνήσθησαν)
+
+Dependence: strong.
+On: U0576 Hidden from them, and given to understand; U0845 Glory and glorification.
+Reason: The entry places the unit beneath U0576 (decided), and its passages mark the understanding «ὅτε ἐδοξάσθη Ἰησοῦς» (John 12:16), the glorification of U0845.
+
+### U0871. The word of God grows (ὁ λόγος τοῦ θεοῦ ηὔξανεν)
+
+Dependence: none.
+Reason: The summaries of Acts (6:7; 12:24; 19:20; 28:31) are read from their own words and from U0352, which is not in the first group.
+
+### U0875. Men taken for gods, and the glory that belongs to God alone
+
+Dependence: strong.
+On: U0874 The Creator who does not dwell in houses made with hands; U0001 God the Maker of heaven and earth; U0196 The honour owed to YHWH and his name.
+Reason: The entry places the unit beneath U0874, and at Lystra the refusal of worship turns to «θεὸν ζῶντα ὃς ἐποίησεν τὸν οὐρανὸν καὶ τὴν γῆν» (Acts 14:15, U0001); Herod is struck «ἀνθ’ ὧν οὐκ ἔδωκεν τὴν δόξαν τῷ θεῷ» (12:23), the honour owed to God (U0196).
+
+### U0876. Answer from the creation: instruction grounded in what God made
+
+Dependence: strong.
+On: U0874 The Creator who does not dwell in houses made with hands; U0001 God the Maker of heaven and earth.
+Reason: The entry places the unit beneath U0874, and every answer rests on God as maker and giver: the order of the first man and woman, every creature of God good (1 Tim 4:4), and God «τοῦ ζῳογονοῦντος τὰ πάντα» (6:13), which is U0001.
+
+### U0877. Boldness (παρρησία) in speaking the word
+
+Dependence: partial.
+On: U0874 The Creator who does not dwell in houses made with hands; U0096 YHWH's anointed king of David's line; U0252 YHWH's counsel that stands, and the plans of men.
+Reason: The boldness is asked in a prayer to «Δέσποτα, σὺ ὁ ποιήσας τὸν οὐρανὸν καὶ τὴν γῆν» (Acts 4:24, a passage of U0874) that reads the rulers' plot through Ps 2 (4:25-27, U0096) and God's counsel (4:28, U0252); the other passages of boldness (9:27; 13:46; 19:8; 28:31) are read without a first-group concept.
+
+### U0878. Nothing deserving death or chains (Οὐδὲν θανάτου ἢ δεσμῶν ἄξιον, Acts 26:31): the innocence of the accused witnesses before the rulers
+
+Dependence: none.
+Reason: The verdicts of the authorities (Acts 16:37; 18:15; 23:29; 25:25; 26:31-32; 28:18) are read from the narrative alone.
+
+### U0879. We ought to obey God rather than men (Πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις)
+
+Dependence: partial.
+On: U0590 Christ seated at the right hand of God.
+Reason: The apostles' answer goes on to say what God has done, «τοῦτον ὁ θεὸς ἀρχηγὸν καὶ σωτῆρα ὕψωσεν τῇ δεξιᾷ αὐτοῦ» (Acts 5:30-31, U0590); the principle itself and Gamaliel's warning (4:19; 5:29, 39) are read without it.
+
+### U0880. Having all things in common (εἶχον ἅπαντα κοινά): no one in need among them
+
+Dependence: none.
+Reason: The summaries, Barnabas, Ananias and Sapphira and the relief sent to Judea (Acts 2:44-45; 4:32-5:11; 11:29) are read from the narrative and the words of Deut 15:4, in no first-group concept.
+
+### U0882. Sound teaching (ἡ ὑγιαίνουσα διδασκαλία), and the teaching that differs from it
+
+Dependence: partial.
+On: U0640 The truth, and the lie; U0550 Salvation from God.
+Reason: The turning from sound teaching is «ἀπὸ μὲν τῆς ἀληθείας τὴν ἀκοὴν ἀποστρέψουσιν, ἐπὶ δὲ τοὺς μύθους» (2 Tim 4:3-4), in the words of U0640, and the teaching is "the teaching of God our Saviour" (Titus 2:10, U0550); the centre, the one author's figure of healthy teaching against a sick one, is read from its own passages.
+
+### U0883. The law is good, if a man use it lawfully (καλὸς ὁ νόμος ἐάν τις αὐτῷ νομίμως χρῆται)
+
+Dependence: strong.
+On: U0135 The ten words.
+Reason: The law said to be good is laid down for those named in a list that the entry includes as running in the order of the commandments (1 Tim 1:9-10, «πατρολῴαις καὶ μητρολῴαις, ἀνδροφόνοις, πόρνοις ... ψεύσταις, ἐπιόρκοις»), so that the law cannot be read without the ten words.
+
+### U0884. A good conscience (συνείδησις ἀγαθή)
+
+Dependence: none.
+Reason: The four uses (1 Tim 1:5, 19; 3:9; 4:2) are read from the letter's own words, joined to faith and to no first-group concept.
+
+### U0886. The only God, King of the ages (ὁ βασιλεὺς τῶν αἰώνων, μόνος θεός)
+
+Dependence: strong.
+On: U0093 YHWH reigns; U0125 YHWH is one; U0815 The invisible God seen and made known in the Son.
+Reason: The entry states that its record is named also in U0093 for the titles of kingship (1 Tim 1:17a; 6:15) and overlaps U0125 at «μόνῳ θεῷ» and «μόνος δυνάστης»; the God «ἀοράτῳ» whom «εἶδεν οὐδεὶς ἀνθρώπων» (1:17; 6:16) is the invisible God of U0815.
+
+### U0887. Good works (ἔργα ἀγαθά, καλὰ ἔργα): ready to every good work
+
+Dependence: partial.
+On: U0606 Christ's giving of himself for us and for our sins; U0550 Salvation from God.
+Reason: In Titus the ground of good works is Christ who «ἔδωκεν ἑαυτὸν ... ἵνα ... καθαρίσῃ ἑαυτῷ λαὸν περιούσιον, ζηλωτὴν καλῶν ἔργων» (Titus 2:14, U0606), and the entry excludes works as the ground of salvation (3:5, U0550); the good works asked in 1 Timothy and 2 Timothy are read without them.
