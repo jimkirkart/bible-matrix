@@ -33,7 +33,7 @@ The text shows the concept in four ways:
 What the text itself ties to the keeping. This bears on the entry's exclusion and is set out in section 8.
 - The formula names those to whom God keeps the covenant: «לְאֹהֲבָיו וּלְשֹׁמְרֵי מִצְוֺתָיו», "to those who love him and keep his commandments" (Deut 7:9; Dan 9:4; Neh 1:5; from Exod 20:6 and Deut 5:10), or «לַעֲבָדֶיךָ הַהֹלְכִים לְפָנֶיךָ בְּכָל־לִבָּם», "to your servants who walk before you with all their heart" (1 Kgs 8:23; 2 Chr 6:14).
 - Deut 7:12 states the keeping as following obedience: «וְהָיָה עֵקֶב תִּשְׁמְעוּן ... וְשָׁמַר יְהוָה אֱלֹהֶיךָ לְךָ אֶת־הַבְּרִית וְאֶת־הַחֶסֶד אֲשֶׁר נִשְׁבַּע לַאֲבֹתֶיךָ», "and because you listen ... YHWH your God will keep for you the covenant and the steadfast love which he swore to your fathers".
-- The same chapter grounds the exodus in the keeping of the oath, not in any merit: «לֹא מֵרֻבְּכֶם ... כִּי מֵאַהֲבַת יְהוָה אֶתְכֶם וּמִשָּׁמְרוֹ אֶת־הַשְּׁבֻעָה», "not because you were more numerous ... but because YHWH loved you and kept the oath" (7:7-8).
+- The same chapter grounds the exodus in the keeping of the oath, not in any merit: «לֹא מֵרֻבְּכֶם ... כִּי מֵאַהֲבַת יְהוָה אֶתְכֶם וּמִשָּׁמְרוּ אֶת־הַשְּׁבֻעָה», "not because you were more numerous ... but because YHWH loved you and kept the oath" (7:7-8).
 - The prayers that use the formula are prayed by those who confess they have not kept the commandments (Dan 9:5; Neh 1:6-7; 9:33-34). In Neh 9:32 the qualifying clause is left out.
 - Ps 89:31-35 says that when David's sons forsake the law, YHWH will punish, "but my steadfast love I will not break off from him ... I will not profane my covenant".
 
@@ -45,7 +45,7 @@ What the text excludes, by its own wording:
 
 ## 2. The passages, in the order of writing
 
-The order is that of the reference of facts. Psalms are placed by their superscriptions or content, with the basis stated.
+The order is that of the reference of facts. Psalms are placed by their superscriptions or content, with the basis stated. [Corrected in review 1 by d05, 2027-01-02: two places do not follow the reference of facts. Daniel (position 26, from 605 BC) stands before Jeremiah (position 27, from 605 BC, range open), so passage 13 belongs before passage 12; and Romans (position 54, AD 55-58) stands before Acts (position 62, AD 62-64), so passages 24-25 belong before passages 22-23. The numbers are kept so that the references to them hold; the order of writing is as stated here]
 
 ### Passage 1. Exodus 20:6, with Deuteronomy 5:10 (Exod.20.4b; Deut.5.7a). Describes it in other words.
 
@@ -61,9 +61,9 @@ YHWH proclaims his name. נָצַר ("keep, guard") stands where Deut 7:9 has ש
 
 ### Passage 3. Deuteronomy 7:7-9, 12 (Deut.7.6b; Deut.7.9a; Deut.7.12a). Names it.
 
-«כִּי מֵאַהֲבַת יְהוָה אֶתְכֶם וּמִשָּׁמְרוֹ אֶת־הַשְּׁבֻעָה אֲשֶׁר נִשְׁבַּע לַאֲבֹתֵיכֶם הוֹצִיא יְהוָה אֶתְכֶם ... וְיָדַעְתָּ כִּי־יְהוָה אֱלֹהֶיךָ הוּא הָאֱלֹהִים הָאֵל הַנֶּאֱמָן שֹׁמֵר הַבְּרִית וְהַחֶסֶד לְאֹהֲבָיו וּלְשֹׁמְרֵי מצותו לְאֶלֶף דּוֹר»: "because YHWH loved you and kept the oath which he swore to your fathers, YHWH brought you out ... and you shall know that YHWH your God, he is God, the faithful God, who keeps the covenant and the steadfast love to those who love him and keep his commandments, to a thousand generations" (7:8-9). Verse 12 is quoted in section 1.
+«כִּי מֵאַהֲבַת יְהוָה אֶתְכֶם וּמִשָּׁמְרוּ אֶת־הַשְּׁבֻעָה אֲשֶׁר נִשְׁבַּע לַאֲבֹתֵיכֶם הוֹצִיא יְהוָה אֶתְכֶם ... וְיָדַעְתָּ כִּי־יְהוָה אֱלֹהֶיךָ הוּא הָאֱלֹהִים הָאֵל הַנֶּאֱמָן שֹׁמֵר הַבְּרִית וְהַחֶסֶד לְאֹהֲבָיו וּלְשֹׁמְרֵי מצותו לְאֶלֶף דּוֹר»: "because YHWH loved you and kept the oath which he swore to your fathers, YHWH brought you out ... and you shall know that YHWH your God, he is God, the faithful God, who keeps the covenant and the steadfast love to those who love him and keep his commandments, to a thousand generations" (7:8-9). Verse 12 is quoted in section 1.
 
-Moses speaks in the plains of Moab. This is the first place where the formula stands. What the text shows:
+Moses speaks in the plains of Moab. This is the first place where the formula stands. [Corrected in review 1 by d05, 2027-01-02: the record quoted Deut 7:8 as «וּמִשָּׁמְרוֹ» here, in section 1 and in section 5 (item 10); the WLC in plain.md reads «וּמִשָּׁמְרוּ». Corrected in all three places, and a correcting line is queued for the concept link on Deut.7.6b] What the text shows:
 - It ranks and explains. The exodus is not because of their number (7:7). It is because of YHWH's love and his keeping of the oath (7:8). Israel is then to know him by a name: the faithful God who keeps covenant and steadfast love (7:9).
 - The covenant kept is the one sworn to the fathers (7:8, 12), the promise of Gen 15:18 and 22:16-17.
 - The same verb (שָׁמַר) is used of God keeping and of Israel keeping, in 7:9, 11 and 12. The text sets the two keepings side by side: 7:11 «וְשָׁמַרְתָּ אֶת־הַמִּצְוָה»; 7:12 «וּשְׁמַרְתֶּם ... וְשָׁמַר יְהוָה».
@@ -95,7 +95,7 @@ David speaks his last words. The passive participle שְׁמֻרָה, "kept", is
 
 «כָּל־אָרְחוֹת יְהוָה חֶסֶד וֶאֱמֶת לְנֹצְרֵי בְרִיתוֹ וְעֵדֹתָיו», "all the paths of YHWH are steadfast love and truth, to those who keep his covenant and his testimonies" (25:10). «וְחֶסֶד יְהוָה מֵעוֹלָם וְעַד־עוֹלָם עַל־יְרֵאָיו ... לְשֹׁמְרֵי בְרִיתוֹ», "and the steadfast love of YHWH is from everlasting to everlasting on those who fear him ... to those who keep his covenant" (103:17-18).
 
-Both psalms are headed «לְדָוִד». They state the recipient clause of the formula in the psalm's own words: God's steadfast love to those who keep his covenant. The verb of keeping has men as its subject here, so the verses are admitted only as the other side of the formula. The matrix link Ps.103.15a>L0 to Exod 20:6 is accepted. Luke 1:50 takes up Ps 103:17 (matrix link from Luke.1.46a, accepted).
+Both psalms are headed «לְדָוִד». They state the recipient clause of the formula in the psalm's own words: God's steadfast love to those who keep his covenant. The verb of keeping has men as its subject here, so the verses are admitted only as the other side of the formula. The matrix link Ps.103.15a>L0 to Exod 20:6 is accepted. Luke 1:50 stands beside Ps 103:17 (observation) [Corrected in review 1 by d05, 2027-01-02: the record had "Luke 1:50 takes up Ps 103:17 (matrix link from Luke.1.46a, accepted)"; the Luke analyst removed Luke.1.46a>L1 → Ps 103:17 in this pass ("a usual pairing in the Psalms", `luke/pass3/links.jsonl`) and kept it as an observation].
 
 ### Passage 8. Psalm 89:2-5, 29, 34-35, 50 (Ps.89.2a; Ps.89.29a; Ps.89.47a). Names it.
 
@@ -138,7 +138,7 @@ Jeremiah prays after buying the field. He joins:
 - the clause of Exod 20:5-6, steadfast love to thousands and the iniquity of the fathers;
 - the title of Deut 10:17, «הָאֵל הַגָּדֹל הַגִּבֹּר».
 
-In the same chapter YHWH answers with «וְכָרַתִּי לָהֶם בְּרִית עוֹלָם אֲשֶׁר לֹא־אָשׁוּב מֵאַחֲרֵיהֶם לְהֵיטִיבִי אוֹתָם», "and I will cut with them an everlasting covenant, that I will not turn back from them, to do them good" (32:40). In the matrix the links Jer.32.16b>L0-L4 have the target verse None. Their targets are queued to be filled.
+In the same chapter YHWH answers with «וְכָרַתִּי לָהֶם בְּרִית עוֹלָם אֲשֶׁר לֹא־אָשׁוּב מֵאַחֲרֵיהֶם לְהֵיטִיבִי אוֹתָם», "and I will cut with them an everlasting covenant, that I will not turn back from them, to do them good" (32:40). In the matrix the links Jer.32.16b>L0-L4 have the target verse None. Their targets are queued to be filled. [Corrected in review 1 by d05, 2027-01-02: the Jeremiah analyst had already set the targets and spans of all five in this pass (Jer.P3.L.175-179, `jeremiah/pass3/links.jsonl`: Exod 20:5, Exod 34:7, Deut 10:17, Gen 18:14, Deut 26:8), the targets the study proposes; queued change 2 asks for what is done, and a correcting line is queued]
 
 ### Passage 13. Daniel 9:4 (Dan.9.3a). Names it.
 
@@ -198,12 +198,12 @@ The text thus shows the formula prayed by those who have not kept the commandmen
 «καὶ τὸ ἔλεος αὐτοῦ εἰς γενεὰς καὶ γενεὰς τοῖς φοβουμένοις αὐτόν», "and his mercy is to generations and generations, to those who fear him" (1:50). «ἀντελάβετο Ἰσραὴλ παιδὸς αὐτοῦ, μνησθῆναι ἐλέους, καθὼς ἐλάλησεν πρὸς τοὺς πατέρας ἡμῶν, τῷ Ἀβραὰμ καὶ τῷ σπέρματι αὐτοῦ εἰς τὸν αἰῶνα», "he has helped Israel his servant, to remember mercy, as he spoke to our fathers" (1:54-55).
 
 Mary speaks.
-- 1:50 states the steadfast love to generations for those who fear him. It takes up Ps 103:17 (matrix from Luke.1.46a, accepted) and stands with the "thousand generations" of Deut 7:9 (observation).
+- 1:50 states the steadfast love to generations for those who fear him. It stands beside Ps 103:17 (an observation; the link Luke.1.46a>L1 was removed by the Luke analyst in this pass) [Corrected in review 1 by d05, 2027-01-02: the record had "It takes up Ps 103:17 (matrix from Luke.1.46a, accepted)"] and stands with the "thousand generations" of Deut 7:9 (observation).
 - 1:54-55 states the mercy remembered as spoken to the fathers. It takes up Mic 7:20 and Ps 98:3 (see the U0023 record, passage 17).
 
 ### Passage 21. Luke 1:72-73 (Luke.1.67a). Names it. In the entry.
 
-«ποιῆσαι ἔλεος μετὰ τῶν πατέρων ἡμῶν καὶ μνησθῆναι διαθήκης ἁγίας αὐτοῦ, ὅρκον ὃν ὤμοσεν πρὸς Ἀβραάμ», "to do mercy with our fathers and to remember his holy covenant, the oath which he swore to Abraham".
+«ποιῆσαι ἔλεος μετὰ τῶν πατέρων ἡμῶν καὶ μνησθῆναι διαθήκης ἁγίας αὐτοῦ, ὅρκον ὃν ὤμοσεν πρὸς Ἀβραὰμ» [Corrected in review 1 by d05, 2027-01-02: the record had «Ἀβραάμ»; the SBLGNT of 1:73 has «Ἀβραὰμ», the verse running on], "to do mercy with our fathers and to remember his holy covenant, the oath which he swore to Abraham".
 
 Zechariah prophesies. The two infinitives give the purpose of the visitation (1:68-69). They join steadfast love (ποιῆσαι ἔλεος, the Hebrew idiom «עָשָׂה חֶסֶד עִם») and the covenant, as the formula of Deut 7:9 joins them. The remembering is U0023 (record, passage 18). The covenant kept is the oath to Abraham, and its content is deliverance and service (1:74-75). U0519 and U0023 hold this passage together.
 
@@ -264,10 +264,10 @@ Hebrew:
    - Neh 1:5 has «וָחֶסֶד» without the article.
    - Its forms: with «לְאֹהֲבָיו וּלְשֹׁמְרֵי מִצְוֺתָיו» (Deut 7:9; Dan 9:4; Neh 1:5); with «לַעֲבָדֶיךָ הַהֹלְכִים לְפָנֶיךָ בְּכָל־לִבָּם» (1 Kgs 8:23; 2 Chr 6:14); without a recipient clause (Neh 9:32).
    - The finite form with לְ: «וְשָׁמַר יְהוָה ... לְךָ אֶת־הַבְּרִית וְאֶת־הַחֶסֶד» (Deut 7:12).
-2. שָׁמַר חֶסֶד לְ + person, "keep steadfast love for": 1 Kgs 3:6; Ps 89:29 (with «בְּרִיתִי נֶאֱמֶנֶת לוֹ»).
+2. שָׁמַר חֶסֶד לְ + person, "keep steadfast love for": 1 Kgs 3:6; Ps 89:29 (with «וּבְרִיתִי נֶאֱמֶנֶת לוֹ») [Corrected in review 1 by d05, 2027-01-02: the record had «בְּרִיתִי», a cut within the word that changes its pointing; the WLC reads «וּבְרִיתִי»].
 3. נֹצֵר חֶסֶד לָאֲלָפִים: Exod 34:7. עֹשֶׂה חֶסֶד לַאֲלָפִים: Exod 20:6; Deut 5:10; Jer 32:18. Deut 7:9 explains «לַאֲלָפִים» as «לְאֶלֶף דּוֹר».
 4. שָׁמַר אֶת־הַשְּׁבֻעָה, "keep the oath": Deut 7:8. הֵקִים אֶת־הַדָּבָר, "establish the word": Neh 9:8; Deut 9:5.
-5. הָאֵל הַנֶּאֱמָן, "the faithful God": Deut 7:9. With the same root: בְּרִית נֶאֱמֶנֶת (Ps 89:29); חַסְדֵי דָוִד הַנֶּאֱמָנִים (Isa 55:3); יֵאָמֶן נָא דְּבָרְךָ (1 Kgs 8:26).
+5. הָאֵל הַנֶּאֱמָן, "the faithful God": Deut 7:9. With the same root: בְּרִית נֶאֱמֶנֶת (Ps 89:29); חַסְדֵי דָוִד הַנֶּאֱמָנִים (Isa 55:3); יֵאָמֶן נָא דבריך (1 Kgs 8:26) [Corrected in review 1 by d05, 2027-01-02: the record gave the pointed qere «דְּבָרְךָ»; plain.md has the ketiv «דבריך», as passage 15 quotes it].
 6. The negated departure of steadfast love: חַסְדִּי לֹא־יָסוּר (2 Sam 7:15); לֹא־אָסִיר (1 Chr 17:13); לֹא־אָפִיר (Ps 89:34); לֹא־יָמוּשׁ (Isa 54:10).
 7. The title: אֵל גָּדוֹל וְנוֹרָא / הָאֵל הַגָּדוֹל (הַגִּבּוֹר) וְהַנּוֹרָא (Deut 7:21; 10:17; Dan 9:4; Neh 1:5; 4:8; 9:32); הָאֵל הַגָּדוֹל הַגִּבּוֹר (Jer 32:18). The title is to be studied as a title, as the specification of meaning directs, apart from this concept.
 8. בְּרִית ... שְׁמֻרָה, "a covenant ... kept" (passive): 2 Sam 23:5.
@@ -311,7 +311,7 @@ Greek:
 ## 5. Relations to other concepts
 
 1. **Contains U0023**, YHWH remembers his covenant [agreed]. Confirmed by reading. Ps 105:8 states the remembering «לְאֶלֶף דּוֹר», the words of Deut 7:9's keeping. Luke 1:72 joins "to do mercy" and "to remember the covenant". The two concepts share Luke 1:72-73 and Ps 106:45.
-2. **Contains U0159**, Scattering and gathering [recorded: g07.E03]. The text connects them only through U0023 and Neh 1:5-9: the keeper of covenant is asked to remember the word of scattering and gathering. U0159 is not itself the keeping of covenant; it is one field in which the keeping is asked for. The study finds the relation to be "related, through U0023 at Lev 26:42-45; Deut 4:27-31; Neh 1:5-9", not containment. Handed on (item 4).
+2. **Contains U0159**, Scattering and gathering [recorded: g07.E02] [Corrected in review 1 by d05, 2027-01-02: the record had "g07.E03"; the entry gives g07.E02]. The text connects them only through U0023 and Neh 1:5-9: the keeper of covenant is asked to remember the word of scattering and gathering. U0159 is not itself the keeping of covenant; it is one field in which the keeping is asked for. The study finds the relation to be "related, through U0023 at Lev 26:42-45; Deut 4:27-31; Neh 1:5-9", not containment. Handed on (item 4).
 3. **Contains U0394**, Confession of sin, the people's and the fathers' [recorded: g07.E02]. The formula is followed by confession in every prayer that uses it (Dan 9:4-5; Neh 1:5-7; 9:32-34). The text joins them as name and response within one prayer. It does not make confession a part of the keeping. The study finds the relation to be "related: the formula opens the confession", not containment. Handed on (item 4).
 4. **Belongs to U0013**, The covenant [disputed; D01-05 decided: two concepts, placement as recorded]. Confirmed: this is a title and act of God concerning his covenant.
 5. **Related to U0014**, The promise to the fathers [D01-08: two concepts]. The covenant kept in Deut 7:8, 12; Neh 9:8; Mic 7:20; Luke 1:72-73; Acts 3:25 is that promise.
@@ -319,7 +319,7 @@ Greek:
 7. **Related to U0418** (steadfast love that does not end) and **U0052** (the name proclaimed). They overlap at Exod 34:6-7 («נֹצֵר חֶסֶד לָאֲלָפִים») and at Isa 54:10.
 8. **Related to U0026**, The covenant of peace. It overlaps at Isa 54:10.
 9. **Related to U0408**, The new and everlasting covenant [d07 q41]. Luke 22:20. Also Jer 32:40 and Isa 55:3 (everlasting covenant), where the everlasting covenant is the keeping of steadfast love to David (Isa 55:3) or God's not turning back from doing good (Jer 32:40).
-10. **Related to U0027**, God's oath. Deut 7:8 «וּמִשָּׁמְרוֹ אֶת־הַשְּׁבֻעָה»; Luke 1:73.
+10. **Related to U0027**, God's oath. Deut 7:8 «וּמִשָּׁמְרוּ אֶת־הַשְּׁבֻעָה»; Luke 1:73.
 11. **Related to U0127**, YHWH's love and choice of his people, not for its merit. Deut 7:7-8 grounds the keeping of the oath in YHWH's love, "not because you were more numerous".
 12. **Related to U0518** by the one verb (d07 q40), as the list records.
 13. **Related to the title "the great and awesome God"**, which is to be studied as a title. The list has it as part of this concept's name. See item 2 of the matters handed on.
@@ -343,10 +343,10 @@ Links (the wording shows them; all are accepted from the matrix unless marked):
 3. Ps 89:31-34 takes up 2 Sam 7:14-15 (Ps.89.29a>L1). 1 Chr 17:13 / Ps 89:34 (from 1Chr.17.10a).
 4. Ps 105:8 takes up Deut 7:9 («לְאֶלֶף דּוֹר»). Queued by the U0023 study.
 5. 1 Kgs 8:23 takes up Deut 7:9 (inbound to Deut.7.9a). 2 Chr 6:14 repeats 1 Kgs 8:23.
-6. Jer 32:18 takes up Exod 20:5-6 and Deut 10:17 (Jer.32.16b>L0, L2, whose targets are queued to be filled).
+6. Jer 32:18 takes up Exod 20:5-6 and Deut 10:17 (Jer.32.16b>L0, L2) [Corrected in review 1 by d05, 2027-01-02: the record had "whose targets are queued to be filled"; the Jeremiah analyst set them in this pass, Jer.P3.L.175, 177].
 7. Dan 9:4 takes up Deut 7:9 (Dan.9.3a>L0).
-8. Neh 1:5 takes up Deut 7:9 and Dan 9:4 (Neh.1.5a>L0, L1). Neh 4:8 takes up Deut 7:21 (Neh.4.7a>L1). Neh 9:32 takes up Deut 10:17 and Neh 1:5 (Neh.9.32a>L0, L1). Dan 9:4 / Neh 9:32 (Dan.9.3a>L1).
-9. Luke 1:50 takes up Ps 103:17. Luke 1:55 takes up Mic 7:20 (Luke.1.51a>L0).
+8. Neh 1:5 takes up Deut 7:9 and Dan 9:4 (Neh.1.5a>L0, L1). Neh 4:8 takes up Deut 7:21 (Neh.4.7a>L1). Neh 9:32 takes up Deut 10:17 and Neh 1:5 (Neh.9.32a>L0, L1). Dan 9:4 / Neh 9:32: held from the Nehemiah end (Neh.9.32a>L1) [Corrected in review 1 by d05, 2027-01-02: the record had "(Dan.9.3a>L1)"; the Daniel analyst removed that link for direction, since Nehemiah is later than Daniel, the reverse being held by the Nehemiah analyst (`daniel/pass3/links.jsonl`)].
+9. Luke 1:55 takes up Mic 7:20 (Luke.1.51a>L0). [Corrected in review 1 by d05, 2027-01-02: the record also had "Luke 1:50 takes up Ps 103:17"; that link, Luke.1.46a>L1, was removed by the Luke analyst and is now an observation, listed below]
 10. Acts 13:34 quotes Isa 55:3 (Acts.13.34a>L0), in the Greek Old Testament's form.
 11. Acts 3:25 quotes Gen 22:18 (Acts.3.24a>L0).
 
@@ -354,6 +354,7 @@ Observations:
 - Rom 15:8-9 (ἀλήθεια, ἔλεος, the promises of the fathers) beside Mic 7:20.
 - Rom 11:28 (beloved for the sake of the fathers) beside Deut 7:8.
 - Luke 1:50 ("to generations and generations") beside Deut 7:9 ("to a thousand generations").
+- Luke 1:50 beside Ps 103:17 («וְחֶסֶד יְהוָה ... עַל־יְרֵאָיו»), kept as an observation by the Luke analyst (Luke.1.46a>L1 removed). [Corrected in review 1 by d05, 2027-01-02]
 - The "God is faithful" sayings of Paul and Hebrews beside LXX Deut 7:9 «θεὸς πιστός».
 - Neh 9:32's omission of the recipient clause, set against Neh 1:5 and Dan 9:4.
 
@@ -381,6 +382,13 @@ Observations:
 3. **Acts 3:25-26; Rom 11:28-29; 15:8-9.** (a) Within the concept, described in other words: God's acting on the covenant or promises with the fathers, as fulfilled or as still holding. (b) Within U0014 (the promise to the fathers) only: the verb "keep" and the word steadfast love are absent, except that Rom 15:9 has ἔλεος, and the passages state the promise and its fulfilment.
 4. **Neh 4:8; Deut 7:21; 10:17; Jer 32:18 (the title).** (a) Within the concept, because the list names it by the title joined to the formula. (b) A title to be studied as a title: the specification of meaning keeps a title apart from any concept associated with it. Neh 4:8 and Deut 7:21; 10:17 hold no keeping of covenant.
 5. **Ps 25:10; 103:17-18.** (a) Within the concept, as its recipient clause in the psalm's words. (b) Outside it: the subject of the keeping there is men.
+6. **Neh 9:32, the formula without the recipient clause.** [Added in review 1 by d05, 2027-01-02] The record (section 1; reading 1 (a)) gives weight to the omission. The text leaves its weight open.
+   (a) The omission is meant: those who confess a history of not keeping (9:16-30, 33-34) leave out "to those who love him and keep his commandments". Support: 9:31 «וּבְרַחֲמֶיךָ הָרַבִּים»; 9:33 «וַאֲנַחְנוּ הִרְשָׁעְנוּ».
+   (b) The omission carries no weight of its own: the formula stands as a name in the address, and the prayer turns at once to its petition «אַל־יִמְעַט לְפָנֶיךָ». Support: Neh 1:5 keeps the clause «לְאֹהֲבָיו וּלְשֹׁמְרֵי מִצְוֺתָיו» in a prayer that confesses in the same breath «וְלֹא־שָׁמַרְנוּ אֶת־הַמִּצְוֺת» (1:7), as Dan 9:4-5 does; so confession of not keeping does not require the clause to be left out. Neh 9:32 lengthens the title instead, with «הַגִּבּוֹר» of Deut 10:17.
+7. **Isa 55:3 «חַסְדֵי דָוִד הַנֶּאֱמָנִים».** [Added in review 1 by d05, 2027-01-02] The record reads the phrase as the steadfast love promised to David. The construct leaves open whose steadfast love it is.
+   (a) YHWH's steadfast love shown to David. Support: 2 Sam 7:15 «וְחַסְדִּי לֹא־יָסוּר מִמֶּנּוּ»; Ps 89:50 «אַיֵּה חֲסָדֶיךָ הָרִאשֹׁנִים אֲדֹנָי נִשְׁבַּעְתָּ לְדָוִד», the same plural of YHWH's acts sworn to David; and «הַנֶּאֱמָנִים» with Ps 89:29 «נֶאֱמֶנֶת».
+   (b) David's own acts of steadfast love, remembered for his house. Support: the plural is used of a king's own faithful deeds, «וַחֲסָדָיו» of Hezekiah (2 Chr 32:32) and of Josiah (35:26); 2 Chr 6:42 «זָכְרָה לְחַסְדֵי דָּוִיד עַבְדֶּךָ» asks God to remember them (itself open to both readings). On this reading the passage shows the concept only through the covenant made of them.
+   Either way the passage speaks of the everlasting covenant for the hearers; Acts 13:34 «τὰ ὅσια Δαυὶδ τὰ πιστά» does not decide the genitive.
 
 ## 9. Findings on the entry
 
@@ -399,7 +407,7 @@ Observations:
 
 Changes queued, phase "concept study U0519":
 1. Psalms, Ps.89.29a: add a link to Deut 7:9 (Deut.7.9a).
-2. Jeremiah, Jer.32.16b: fill the target verses of L0-L4.
+2. Jeremiah, Jer.32.16b: fill the target verses of L0-L4. [Corrected in review 1 by d05, 2027-01-02: already done by the Jeremiah analyst (Jer.P3.L.175-179); a correcting line is queued]
 3. Concept links to U0519, with their basis, on: Exod.20.4b, Exod.34.5b, Deut.7.6b, Deut.7.9a, Deut.7.12a, 2Sam.7.14b, 2Sam.23.5a, Ps.25.8a, Ps.103.15a, Ps.89.29a, Ps.89.47a, Mic.7.18a, Isa.54.9a, Isa.55.1a, Jer.32.16b, Dan.9.3a, 1Kgs.3.6a, 1Kgs.8.22a, 2Chr.6.14a, Luke.1.46a, Acts.3.24a, Acts.13.30a, Acts.13.34a, Rom.11.28a, Rom.15.7b.
 
 Matters handed to the standing council (`handed-on.jsonl`):

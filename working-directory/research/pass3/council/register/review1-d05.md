@@ -56,3 +56,13 @@ Review: `../reviews/review-1-d05.md`. Date: 2027-01-02.
   1. *Leave the wording.* Support: the infinitive is the same stem and person; the phrase stands in the setting of three of the four.
   2. *Narrow the wording when the queue is answered:* "Ezek 20:41; 28:25; 39:27 have «וְנִקְדַּשְׁתִּי» with בְּ of the people, and 36:23 the infinitive «בְּהִקָּדְשִׁי בָכֶם»; 'my holy name' stands in the setting of 20:41, 36:23 and 39:27." Support: the words of the verses.
 - **What would settle it.** The analyst who answers the queued O01 lines, reading the five verses.
+
+### rv1-d05-006. U0519 (with U0053): how a study places a psalm in the order of writing
+
+- **Study.** U0519, God who keeps covenant and steadfast love, and remembers his covenant (`research/pass3/concepts/U0519/record.md`, section 2, opening; passages 7-8); compared with U0053 (`research/pass3/concepts/U0053/record.md`, Method).
+- **Passages.** Ps 25:10 and 103:17-18 (headed «לְדָוִד»); Ps 89:29, 34-35, 50 (headed «מַשְׂכִּיל לְאֵיתָן הָאֶזְרָחִי», lamenting the casting off of the anointed, 89:39-46); Ps 74:7 (the sanctuary already burned).
+- **Matter.** The reference of facts gives Psalms "from 1446 BC, range open" (position 4). U0519 places each psalm by its superscription or content, after 2 Samuel, and queues a link Ps 89:29 → Deut 7:9 on that ground. U0053 places Ps 74 first, by the book's position, and says so, although the psalm speaks of the sanctuary burned. The Psalms analyst placed single psalms by their headings where the text gives ground (e.g. Ps.7.7a>L0) and left the direction unsettled where it does not (Ps.1.1a>L1). The studies do not follow one rule, and the direction of links queued from or to a psalm depends on it.
+- **Options.**
+  1. *Place each psalm by its heading or content within the open range, stating the basis (U0519; the Psalms analyst).* Support: the range is open; Ps 89:39-46 and Ps 74:3-8 speak of events later than Deuteronomy; the superscriptions are part of the received text.
+  2. *Place every psalm at the book's position, and treat direction as unsettled where a psalm meets a later book (U0053).* Support: the brief takes the order of writing from the reference of facts, which dates the book, not the psalm.
+- **What would settle it.** A ruling of the standing council on the Psalms within the order of writing, or a fact for single psalms added to the reference of facts by the verification that reads it.

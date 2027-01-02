@@ -116,3 +116,42 @@ U0053.H1 to H4 are sound. H1 (the Books field) is borne out: the passages stand 
 Corrections: 5. Readings added: 2. Register entries: 2.
 
 ---
+
+## U0519. God who keeps covenant and steadfast love, and remembers his covenant
+
+**What was read.** The record (sections 1-11), `notes-s-U0519.md`, `handed-on.jsonl` (items 1 to 6), the entry (concept-list.md section 201, with 4.8 and 201.1), and the 27 lines of the phase "concept study U0519" in 18 books' queues (2 link changes and 25 concept links; every span of the 25 was located in the verses it names, one with a wrong vowel, below). In the original, each of the 25 passages with its context, and the passages examined and not admitted; in Rahlfs, every Greek Old Testament span (Dan 9:4 in both the Old Greek and Theodotion, 3 Kgdms 8:23, 2 Esd 11:5; 19:32, Ps 88:29, Isa 55:3); the study's search of the whole CCAT text for διαθήκη with ἔλεος and for θεὸς πιστός was run again and gives the places it names. Each link the record names was looked up in the books' `pass3/links.jsonl` and `prep/matrix.md`.
+
+The study is strong. Its central finding, that the entry's exclusion ("covenant-keeping that depends on Israel's faithfulness") does not match the formula's own recipient clause, is drawn from the words of Deut 7:9, 12; 1 Kgs 8:25 and Ps 89:31-35, set out on both sides and handed on, not decided. It keeps what the first hearers could know apart from what Acts 13:34 discloses (passage 11), and it uses no outside source but Rahlfs. Its notes record that a commit of fact signatures made by script was refused by a permission check, and that the analyst removed them and did not pursue it. The placing of single psalms by their headings is stated with its basis and agrees with the Psalms analyst's practice; it differs from U0053 (register rv1-d05-006).
+
+### Plainly wrong (corrected)
+
+1. **Deut 7:8, three places and one queued line.** Quoted «וּמִשָּׁמְרוֹ»; the WLC reads «וּמִשָּׁמְרוּ» (the same slip as in U0013). Corrected in section 1, passage 3 and section 5; a correcting line queued on Deut.7.6b.
+2. **Passage 21, Luke 1:73.** Quoted «Ἀβραάμ»; the SBLGNT has «Ἀβραὰμ», the verse running on. Corrected.
+3. **Section 3, item 2, Ps 89:29.** Quoted «בְּרִיתִי», a cut within the word that changes its pointing; the WLC has «וּבְרִיתִי». Corrected.
+4. **Section 3, item 5, 1 Kgs 8:26.** Gave the pointed qere «דְּבָרְךָ»; plain.md has the ketiv «דבריך», as passage 15 quotes it. Corrected.
+5. **Passages 7 and 20, section 7 item 9, and a queued basis: Luke 1:50 → Ps 103:17.** The record gives the link as accepted; the Luke analyst removed Luke.1.46a>L1 in this pass and kept it as an observation. Marked at the three places, added to the observations, and a correcting line queued on Luke.1.46a.
+6. **Passage 12, sections 7 and 11, and queued change 2: Jer.32.16b>L0-L4.** The record says their targets are blank and queues them; the Jeremiah analyst had already set all five (Jer.P3.L.175-179), with the targets the study proposes. Marked, and a correcting line queued on Jer.32.16b.
+7. **Section 7, item 8: Dan.9.3a>L1 (Dan 9:4 / Neh 9:32).** Removed by the Daniel analyst for direction; the relation is held from Nehemiah. Marked.
+8. **Section 5, item 2.** The relation to U0159 is cited "[recorded: g07.E03]"; the entry has g07.E02. Corrected.
+9. **Section 2, the order of writing.** The record says its order is the reference of facts', but sets Jeremiah (position 27) before Daniel (26) and Acts (62) before Romans (54). Marked at the head of section 2; the passage numbers are kept so that references to them hold.
+
+Queue lines appended: 5 (deuteronomy 1, luke 1, jeremiah 1, nehemiah 1, isaiah 1).
+
+### Left open by the text (readings added)
+
+1. **Reading 6, Neh 9:32 without the recipient clause.** The record gives the omission weight (section 1; reading 1 (a)). The text leaves it open: Neh 1:5 keeps the clause in a prayer that confesses in 1:7 «וְלֹא־שָׁמַרְנוּ אֶת־הַמִּצְוֺת», as Dan 9:4-5 does, so confession does not require the omission. Queued on Neh.9.32a.
+2. **Reading 7, Isa 55:3 «חַסְדֵי דָוִד».** YHWH's steadfast love shown to David (2 Sam 7:15; Ps 89:50), or David's own acts of steadfast love (2 Chr 6:42; «וַחֲסָדָיו», 2 Chr 32:32; 35:26). Queued on Isa.55.1a.
+
+### Other findings (register)
+
+1. **rv1-d05-006.** How a study places a psalm in the order of writing: U0519 by heading or content, U0053 by the book's position.
+
+### Handed-on matters
+
+Items 1 to 6 are sound. Item 1 is the study's main finding and states both sides with the words of each. Item 2 rightly applies the specification's rule on titles to Neh 4:8 and Deut 7:21; 10:17. Item 3 (Luke 22:29) rests on what the verse says and does not say. Item 4 gives the reason, from the passages, why U0159 and U0394 are related and not contained. Item 5 lists the additions. Item 6 rightly ties Acts 3:25-26 and Rom 11:28-29; 15:8-9 to the D01-08 boundary with U0014. Item 1 would be strengthened by reading 6 added here, since one of its supports for keeping the exclusion is the omission in Neh 9:32.
+
+### Count for U0519
+
+Corrections: 9. Readings added: 2. Register entries: 1.
+
+---
