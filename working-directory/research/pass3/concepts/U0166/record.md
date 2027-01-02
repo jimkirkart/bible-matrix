@@ -415,9 +415,9 @@ Each with its kind and the passages that show it.
 - **Q08** nahum, Nah.1.2b: record observation O01.
 - **Q09** deuteronomy, Deut.32.32a: record the divergent reading D09 with the outside reading of Targum Onqelos; Deut.32.36a: record D07.
 - **Q10** 1-samuel, 1Sam.24.9a: record observation O02.
-- **Q11** one line for each book in which a passage of this concept stands: link each passage listed to concept U0166 with the basis stated in section 2 of this record.
+- **Q11** in each of the 33 books in which a passage of this concept stands, one line for each link of a passage to concept U0166 (134 lines), with the span as plain.md gives it and the basis stated in section 2 of this record.
 
-## 12. Matters handed to the standing council (handed-on.jsonl)
+## 12. Matters handed to the standing council (handed-on.jsonl, ids U0166.H1-H5)
 
 - **H01.** The relation of U0166 to U0011 and to U0217: the reading shows overlap, not containment in either direction.
 - **H02.** The servant's side of U0166 (not avenging oneself, leaving it to YHWH) is held also in U0011 (by the standing council's decision D01-36, as "the concept's consequence for man") and in U0729; the same passages (Prov 20:22; 24:29; 25:21-22; Rom 12:17-21) stand in three concepts.
