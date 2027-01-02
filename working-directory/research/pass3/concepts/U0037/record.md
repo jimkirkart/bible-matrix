@@ -291,7 +291,7 @@ Each entry below is a word spoken and its fulfilment, as the text states it.
 - **U0041** (the face of God). Gen 32:31 is a passage of both units (D01-57). The passages that speak of seeing God without a messenger (Exod 24:10-11; 33:20; Isa 6:5; John 1:18; 12:41) are handed on: H4.
 - **U0510** (the messenger sent before YHWH) holds Mal 3:1 with the wording of Exod 23:20. Overlap at Mal 3:1 and its Gospel take-ups: H4.
 - **U0692** (the angels as servants, below the Son) holds Acts 7:38, 53; Gal 3:19; Heb 2:2, the law given through messengers. These are related, and are not counted here beyond Acts 7:38 (D14).
-- **U0490** (the one sent by YHWH of hosts). Zech 2:12-13 «כִּי כֹה אָמַר יְהוָה צְבָאוֹת אַחַר כָּבוֹד שְׁלָחַנִי ... כִּי הִנְנִי מֵנִיף אֶת־יָדִי עֲלֵיהֶם וִידַעְתֶּם כִּי־יְהוָה צְבָאוֹת שְׁלָחָנִי» is a speaker sent by YHWH of hosts who speaks YHWH's acts in the first person. This is the same pairing of sending and first-person speech that this unit holds, in the same book as Zech 1 and 3. This is related, and is not counted here (see the final report).
+- **U0490** (the one sent by YHWH of hosts). Zech 2:12-13 «כִּי כֹה אָמַר יְהוָה צְבָאוֹת אַחַר כָּבוֹד שְׁלָחַנִי ... כִּי הִנְנִי מֵנִיף אֶת־יָדִי עֲלֵיהֶם ... וִידַעְתֶּם כִּי־יְהוָה צְבָאוֹת שְׁלָחָנִי» (*corrected in review 1 by d01, 2027-01-02: the quotation had left out «וְהָיוּ שָׁלָל לְעַבְדֵיהֶם» of Zech 2:13 without a mark of omission; the mark is added, and nothing else is changed*) is a speaker sent by YHWH of hosts who speaks YHWH's acts in the first person. This is the same pairing of sending and first-person speech that this unit holds, in the same book as Zech 1 and 3. This is related, and is not counted here (see the final report).
 - **U0027** (God's oath): Gen 22:16 «בִּי נִשְׁבַּעְתִּי נְאֻם־יְהוָה» is spoken by the messenger.
 - **U0921** (the covenant at Horeb): Judg 2:1 «לֹא־אָפֵר בְּרִיתִי אִתְּכֶם לְעוֹלָם» is spoken by the messenger.
 - **U0051** (the name of YHWH): «כִּי שְׁמִי בְּקִרְבּוֹ» (Exod 23:21) and the withheld name (Gen 32:30; Judg 13:18). This is related.
@@ -466,6 +466,11 @@ Each take-up is given as the later text → the earlier text, with the wording a
 **D16. Isa 9:5.** MT «וַיִּקְרָא שְׁמוֹ פֶּלֶא יוֹעֵץ»; LXX «καὶ καλεῖται τὸ ὄνομα αὐτοῦ μεγάλης βουλῆς ἄγγελος». The Greek makes the child's name "messenger". Recorded as a fact of the texts. Justin, Dialogue 126, uses the Greek title ("the Angel of great counsel"). Isa 9:5 is not counted here.
 
 ---
+
+**D17. Gen 48:15-16. Added in review 1 by d01 (2027-01-02).** The record reads the three descriptions as one subject of one blessing (section 2, passage 9; section 6, item 5) and lists 48:15-16 among the places where the hearer names the messenger God (D1 (a)). The text leaves another reading open.
+- (a) The three stand in apposition, without a conjunction, «הָאֱלֹהִים אֲשֶׁר הִתְהַלְּכוּ אֲבֹתַי לְפָנָיו ... הָאֱלֹהִים הָרֹעֶה אֹתִי ... הַמַּלְאָךְ הַגֹּאֵל אֹתִי מִכָּל־רָע יְבָרֵךְ», and name one who blesses. This is the record's reading.
+- (b) Jacob names God twice and then names the messenger God sent, and asks a blessing of both, with the verb in the singular. Hebrew can set a singular verb after more than one subject: «שֶׁמֶן וּקְטֹרֶת יְשַׂמַּח־לֵב» (Prov 27:9). On this reading Jacob joins the messenger to God in the blessing but does not name him God. In the book, YHWH sends his messenger before the servant (24:7, 40), and the messenger of God who speaks to Jacob in the dream says «אָנֹכִי הָאֵל בֵּית־אֵל» (31:11-13). Both readings can claim the book's earlier passages.
+- The lack of a conjunction favours (a). The singular verb does not decide between them, and the LXX singular «εὐλογήσαι» follows the Hebrew. Neither reading changes the passage's place in the concept; reading (b) would take 48:15-16 out of the list in D1 (a) and out of section 6, item 5 as a plain case.
 
 ## 9. Textual notes gathered
 
