@@ -4,6 +4,8 @@ Analyst: s-U0130. Date: 2027-01-02. Branch: pass3. Clone: study-02.
 
 Editions: WLC (OSHB) for Hebrew, SBLGNT for Greek, CCAT Rahlfs for the Greek Old Testament where it is compared. Positions in the order of writing come from the reference of facts (facts/order-of-writing.json). Psalms headed לְדָוִד are placed with David (after Judges), as the first review of U0020 directed; Ps 78 (לְאָסָף), 105 and 125 stay with the collection.
 
+[Corrected in review 2 by d05, 2027-01-02: the order of Ps 78, 105 and 125. The record sets P03-P05 at the book's place (position 4, from 1446 BC), before Leviticus. The rule of the standing council is that a psalm is placed by its heading or its content where the text gives ground, and stands at the book's place only where the text gives none (d01 rule 3; review 1, d02, on Ps 78 in U0317). The content of each gives ground. Ps 78 tells the choice of «הַר צִיּוֹן» and of David «מִמִּכְלְאֹת צֹאן» to shepherd Israel as past (78:68-72), so it is no earlier than David's reign. Ps 105 tells the gift of the nations' lands as past («וַיִּתֵּן לָהֶם אַרְצוֹת גּוֹיִם», 105:44), so it is no earlier than the entry, and 1 Chr 16:7-22 gives its first fifteen verses as sung on the day David first appointed Asaph to give thanks. Ps 125 names «כְּהַר־צִיּוֹן» and «יְרוּשָׁלִַם» as the place of YHWH's people (125:1-2), so it is no earlier than David's taking of Zion (2 Sam 5:7). P03-P05 are to be read with the Psalms of David (after 2 Samuel), or later, not before Leviticus; the numbers are kept so that the queue lines that cite them hold. No finding and no queue line rests on their order.]
+
 ## 1. Summary
 
 - **Passages**: 85 entries, in which the concept's words stand in 155 matrix passages (blocks). 11 of those are held by the merged records (Josh.P3.concept.2, Mic.P3.concept.8, 1Kgs.P3.concept.29); for the other 144 a link to the concept is queued.
@@ -25,7 +27,7 @@ A passage is counted when its wording names or shows one of these:
 
 A passage is not counted when the inheritance is only the land given to the people as a whole in the formula of the gift (U0020), the people as YHWH's inheritance (U0379), Levi's portion (U0021, contained beneath this concept), a figure of reward or lot without the land, family wealth not tied to land, a lot cast for something other than land, a boundary not tied to inheritance or the fathers, the land of another nation, or YHWH's own inheritance as his land or house (section 7).
 
-Each counted passage was tested against these four and meets at least one; section 3 gives which. No counted passage was found that does not meet them.
+Each counted passage was tested against these four and meets at least one; section 3 gives which. No counted passage was found that does not meet them. [Corrected in review 2 by d05, 2027-01-02: section 3 records three counted passages that meet none of the four and are counted by the entry's inclusion only: P20, P72, P80.]
 
 ## 2. The passages
 
@@ -129,14 +131,16 @@ Test numbers as in section 1 (1 division, 2 holding, 3 keeping, 4 seizure and lo
 | 1, 2 | P01, P13, P30, P33, P35, P38 |
 | 1, 2, 3 | P34 |
 | 1, 4 | P55, P60, P62, P68 |
-| 2 | P02, P05, P10 (denied), P20, P24, P26, P32, P39, P41, P43, P44, P51, P61, P63, P77, P84 |
+| 2 | P02, P05, P10 (denied), P24, P26, P32, P39, P41, P43, P44, P51, P61, P63, P77, P84 |
 | 2, 3 | P08, P12 |
 | 3 | P06, P07, P09, P16, P45, P49, P53, P67, P79 |
 | 3, 4 | P21, P54, P69, P74 |
 | 4 | P19, P22, P46, P47, P48, P50, P56, P57, P58, P59, P64, P65, P66, P71, P73, P75, P76, P81, P82, P83 |
-| entry only | P72, P80 |
+| entry only | P20 [moved here in review 2 by d05], P72, P80 |
 
 **Counted passages that do not meet the tests**: P72 (1 Kgs 8:36) and its parallel P80 (2 Chr 6:27). «אֲשֶׁר־נָתַתָּה לְעַמְּךָ לְנַחֲלָה» names the land given to the whole people as an inheritance, which by the study's own tests is the formula of U0020. They are counted because the entry includes 1 Kgs 8:36 by name and the merged record 1Kgs.P3.concept.29 holds it (1Kgs.8.35a); 2 Chr 6:27 is counted with it as its parallel, and its link is queued on that ground only. Whether such passages belong here or only in U0020 follows the matter handed on as HO-U0130-01.
+
+[Corrected in review 2 by d05, 2027-01-02: P20, Deut 12:9, was set under test 2 (the holding). «אֶל־הַמְּנוּחָה וְאֶל־הַנַּחֲלָה אֲשֶׁר־יְהוָה אֱלֹהֶיךָ נֹתֵן לָךְ» names the inheritance that YHWH gives to the whole people, the formula of the gift that the study's own first class of exclusions assigns to U0020 (section 7, class 1), where it sets the very next verse, Deut 12:10 «בָּאָרֶץ אֲשֶׁר־יְהוָה אֱלֹהֵיכֶם מַנְחִיל אֶתְכֶם», among the passages not counted. Like P72 and P80, it is counted because the entry includes it by name (with the law Mic 2:10 takes up, Mic.P3.L.5). It is moved to the row "entry only", and its queued link on Deut.12.8a stands on that ground only; a note was appended to `deuteronomy/queue.jsonl`. The question of such passages follows HO-U0130-01.]
 
 **Held by the merged records but not counted by this study** (no change is queued; each stays where the council put it):
 - Josh.13.14a (Josh 13:14, 33: Levi has no inheritance; U0021, contained beneath U0130).
@@ -198,6 +202,7 @@ Test numbers as in section 1 (1 division, 2 holding, 3 keeping, 4 seizure and lo
 - Josh 18:6, 10: Rahlfs «ἔναντι κυρίου», agreeing with MT; Josh 14:1 Rahlfs «κατεκληρονόμησεν».
 - Acts 13:19 (SBLGNT apparatus): «καὶ Treg NA28 RP ] – WH; κατεκληρονόμησεν WH Treg NA28 ] + αὐτοῖς RP». The quoted words stand in every edition named.
 - Deut 32:8 (not counted; HO-U0130-04): MT «לְמִסְפַּר בְּנֵי יִשְׂרָאֵל» against Rahlfs «κατὰ ἀριθμὸν ἀγγέλων θεοῦ».
+- **"The inheritance of YHWH / of God" in 1 Sam 26:19 and 2 Sam 14:16** (Added in review 2 by d05, 2027-01-02). The record reads P47 «מֵהִסְתַּפֵּחַ בְּנַחֲלַת יְהוָה» as David's own share and P49 «מִנַּחֲלַת אֱלֹהִים» as the heir's holding (tests 4 and 3). The text leaves two other readings open, each with its support. (a) YHWH's own land, the reading the study of U0111 gives to 1 Sam 26:19 (U0111 P17): the genitive is YHWH's, and to be driven from it is to be told «לֵךְ עֲבֹד אֱלֹהִים אֲחֵרִים», as to go out of YHWH's land is to be where other gods are served; this study's own class 9 of exclusions (section 7) sets 2 Sam 20:19 «נַחֲלַת יְהוָה» there. (b) YHWH's people, the reading the study gives to 2 Sam 21:3 (class 2): «הִסְתַּפֵּחַ» is to join oneself to a company (Isa 14:1 «וְנִסְפְּחוּ עַל־בֵּית יַעֲקֹב»), and in 2 Sam 14:16 the son would be destroyed from among the people of God. For the study's reading: in 2 Sam 14:7 the son is «הַיּוֹרֵשׁ», the heir whose loss leaves her husband no name or remnant «עַל־פְּנֵי הָאֲדָמָה», and David in 1 Sam 26:19 is driven from the land of his portion. The word study of «נַחֲלָה» and the boundary with U0111 and U0379 would settle it (register rv2-d05-004).
 - Ketiv and Qere: Ruth 4:5 «קניתי» (Ketiv) and 2 Kgs 9:25 «שלשה» (Ketiv) lie outside the quoted words; in 2 Sam 14:7 the Ketiv «שום» lies outside the quoted words, of which only «וְנַשְׁמִידָה גַּם אֶת־הַיּוֹרֵשׁ» is given. Josh 22:19 is quoted as the edition prints it.
 
 ## 9. Relations and take-ups
@@ -232,6 +237,21 @@ Every relation below was checked in the book's matrix, its `pass3/links.jsonl` a
 Gen 48 (1); Ps 78, 105, 125 (the collection, 4); Lev 25, 27 (5); Num 16-36 (6); Deut (7); Josh (8); Judg (9); 1 Sam (10); 2 Sam (11); Ps 37, 60, 108 (with David); Ruth (12); Prov 22-23 (15); Amos (18); Hos (19); Mic (21); Isa (22); Joel (23); Zeph (25); Jer (27); Ezek (28); Lam (29); 1 Kgs (30); 2 Kgs (31); 1 Chr (32); 2 Chr (33); Neh (39); Acts (62).
 
 The concept's course in the text: fixed in Jacob's blessing of Joseph's sons (Gen 48:5-6); framed as law (Lev 25; Num 26-27; 33-36; Deut 19:14); carried out by lot at Shiloh (Josh 13-19); kept and threatened in the histories (Judg 21; Ruth 4; 1 Kgs 21); defended by the prophets against the seizers (Isa 5:8; Hos 5:10; Mic 2); lost (Lam 5:2; Jer 17:4); promised again (Isa 49:8; Jer 12:15; 32; Ezek 45-48); taken up again after the return (Neh 5; 11:3, 20); recalled (Acts 13:19).
+
+### 10a. Timeline: what the text presents as spoken at one time and fulfilled at another
+
+[Added in review 2 by d05, 2027-01-02. The brief (method 5; "What you hand in") requires the timeline "where the text presents something as spoken, promised or made at one time and fulfilled at another". Section 10 gives the order of writing and the concept's course, but not these. Each item below is one the text itself presents as spoken and then done, in its own words; the times are those the text gives.]
+
+| Spoken, promised or commanded | Said fulfilled | What the text leaves open |
+|---|---|---|
+| YHWH to Moses: the land divided by lot to the tribes (Num 26:52-56; 33:54; 34:13); Joshua named to allot it (Deut 1:38 «כִּי־הוּא יַנְחִלֶנָּה אֶת־יִשְׂרָאֵל»; 3:28; 31:7) | Josh 14:2 «בְּגוֹרַל נַחֲלָתָם כַּאֲשֶׁר צִוָּה יְהוָה בְּיַד־מֹשֶׁה»; 19:51 «וַיְכַלּוּ מֵחַלֵּק אֶת־הָאָרֶץ» | Josh 13:1-7 and 23:4 allot "the land that remains" and the nations left in it, not yet taken (Josh.P3.handed.8, joined by HO-U0020-03) |
+| Moses' oath to Caleb in the wilderness (Josh 14:9, recalling Num 14:24; Deut 1:36) | Josh 14:13-14 «וַיִּתֵּן אֶת־חֶבְרוֹן לְכָלֵב ... לְנַחֲלָה עַד הַיּוֹם הַזֶּה», forty-five years after the word (14:10) | — |
+| YHWH's word on the daughters of Zelophehad (Num 27:7 «נָתֹן תִּתֵּן לָהֶם אֲחֻזַּת נַחֲלָה בְּתוֹךְ אֲחֵי אֲבִיהֶם»), with the law of Num 36:6-9 | Josh 17:4 «וַיִּתֵּן לָהֶם אֶל־פִּי יְהוָה נַחֲלָה בְּתוֹךְ אֲחֵי אֲבִיהֶן»; Num 36:10-12 | — |
+| Moses' word to Gad, Reuben and half Manasseh, on condition of crossing armed (Num 32:20-22, 29) | Josh 22:4 «לְכוּ לָכֶם לְאָהֳלֵיכֶם אֶל־אֶרֶץ אֲחֻזַּתְכֶם אֲשֶׁר נָתַן לָכֶם מֹשֶׁה»; 13:8 | — |
+| Joshua's own portion «עַל־פִּי יְהוָה» (Josh 19:50) | the same verse | the word of YHWH it obeys is not quoted in the text |
+| YHWH's word by Elijah on Ahab in Naboth's field (1 Kgs 21:19), put off to his son's days (21:29) | 2 Kgs 9:25-26 «וְשִׁלַּמְתִּי לְךָ בַּחֶלְקָה הַזֹּאת נְאֻם־יְהוָה ... הַשְׁלִכֵהוּ בַּחֶלְקָה כִּדְבַר יְהוָה», of Joram; 1 Kgs 22:38 of Ahab himself, in Samaria, «כִּדְבַר יְהוָה» | how 1 Kgs 22:38 (Samaria) and 2 Kgs 9:25-26 (Naboth's plot) answer the one word of 21:19 the text does not say |
+| Micah's sentence: no one to cast the line by lot in YHWH's assembly (Mic 2:4-5) | not said fulfilled | open |
+| The desolate inheritances allotted again (Isa 49:8); each returned to his inheritance (Jer 12:15); fields bought again in the land (Jer 32:15, 43-44); the land divided again by tribes, with the stranger (Ezek 47:13-48:29) | Neh 11:3, 20 and 1 Chr 9:2 tell the returned dwelling «אִישׁ בַּאֲחֻזָּתוֹ», but the text does not say that these words were fulfilled in them | open; the division of Ezek 47-48 is not told as done |
 
 ## 11. Outside sources
 

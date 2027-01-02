@@ -48,3 +48,37 @@ U0111.H01 to H04 are sound, and none is repeated in the register. H01 (the Books
 Corrections: 6. Readings added: 1. Register entries: 3.
 
 ---
+
+## U0130. The inheritance (נַחֲלָה): the land allotted by lot before YHWH, held from the fathers, and seized
+
+**What was read.** The record (sections 1-14), `notes-s-U0130.md`, `handed-on.jsonl` (HO-U0130-01 to 04), the entry (concept-list.md 5.1.5.2, with U0020 at 5.1.5 and the entries of U0021, U0379 and U0422 where they touch it), and the 144 lines of the phase "concept study U0130" in 25 books' queues. The 144 lines are one for each block of the passage table not marked (H), and no other (checked both ways); every span of the 144 was located in the verses it names. The counts of section 1 (85 entries; 155 blocks, 11 held; 68 named, 14 described, 3 shown in an account) and of section 14 by book agree with the table and the queues. In the original, each of the 85 entries with its context, giving most time to those whose placement turns on a test (Gen 48:5-6, 22; Ps 78:55, 68-72; 105:9-11, 44; 125:1-3; Lev 25; 27:16-24; Num 26:52-56; 27:1-11; 32; 33:54; 34; 36; Deut 1:38; 3:12-28; 5:21; 12:9-10; 19:14; 27:17; 29:7; 31:7; 33:23; Josh 1; 11:23; 12-19; 22; 23:4; 24:28-32; Judg 1:3; 2:6-9; 18:1; 21:17-24; 1 Sam 8:14; 26:19; 2 Sam 9:7; 14:7, 16; 16:4; 19:30; 20:1, 19; 21:1-14; Ps 37:18; 60:8; Ruth 4; Prov 22:28; 23:10; Amos 7:17; Hos 5:10; Mic 2; Isa 5:8; 49:8; 58:14; Joel 4:2-3; Zeph 2:7; Jer 6:12; 8:10; 12:14-15; 17:4; 32; Ezek 45-48; Lam 5:2; 1 Kgs 8:36; 12:16; 21; 22:38; 2 Kgs 8:1-6; 9:21-26; 1 Chr 9:2; 16:7-18; 28:8; 2 Chr 6:27; 10:16; Neh 2:20; 5; 11:3, 20; Acts 13:19), and of the classes not counted Deut 4:21; 12:10; 32:8-9; Ps 16:5-6; Jer 12:7-10; Zech 2:16. In Rahlfs: every Greek span of section 8 (Deut 19:14; 32:8; Mic 2:4-5; Amos 7:17; Prov 23:10; 3 Kgdms 20:3, 19; Josh 14:1; 18:6, 10 in the B text). The SBLGNT apparatus of Acts at 13:19 (library copy) and the outside writings at their library paths: Josephus, Ant. 8.13.8 (Whiston), Targum Jonathan on Joshua 18:6, 8, 10 (Sefaria), and Sirach 46:1, 9 in the Swete text of the apocrypha branch (read with `git show FETCH_HEAD`, nothing written). In `links.jsonl`: every relation of section 9 (1Kgs.P3.L.108; Mic.2.1a>L0; Mic.P3.L.3, L.5, L.20, L.21; Prov.P3.link.a7, a8; Hos.5.10a>L0, L1; 1Kgs.12.16a>L0; 2Kgs.9.21a>L0; Ruth.4.5a>L0; Ruth.4.3a>L0, L1; Jer.P3.L.174, L.058; Ezek.46.16a>L0; Ezek.45.6a>L0 with Lev.P3.link.r46; Ezek.47.13a>L1; Josh.P3.link.a23; Josh.24.32a>L2), and the line in `acts/queue.jsonl` that queues Acts 13:19 → Josh 14:1.
+
+The study is thorough and its tests are stated plainly. Every Hebrew and Greek span stands in the text as quoted, and its Ketiv notes are right. Every relation it calls held, added or queued stands so in the Pass 3 links and the queues, so it rightly queues no relation line, and it names the U0020 study's redundant line without changing it. Its outside sources are cited with tier and library path, tested against the wording (Josephus lacks the oath of 1 Kgs 21:3), and decide nothing; Sirach 46:1 is quoted as Swete prints it («κληρονομήσῃ»; Rahlfs reads «κατακληρονομήσῃ»). It keeps the two ideas of the one word apart as the council decided, and its section 3 says openly which counted passages meet none of its tests. It signed the facts of Ruth and Joel after verifying them and did not sign again those it had signed under earlier names.
+
+### Plainly wrong (corrected)
+
+1. **The order of Ps 78, 105 and 125 (P03-P05; section 10).** The record sets them at the book's place, position 4, before Leviticus. The council's rule (d01 rule 3; review 1 by d02 on Ps 78 in U0317) places a psalm by its heading or content where the text gives ground. Ps 78 tells the choice of Zion and of David as past (78:68-72); Ps 105 tells the gift of the nations' lands as past (105:44), and 1 Chr 16:7-22 gives it as sung in David's day; Ps 125 names Mount Zion and Jerusalem (125:1-2). None can stand before Leviticus. A marked note after the line on editions states where they are to be read; the numbering is kept, and no finding or queue line rests on the order.
+2. **P20, Deut 12:9, under test 2.** «אֶל־הַמְּנוּחָה וְאֶל־הַנַּחֲלָה אֲשֶׁר־יְהוָה אֱלֹהֶיךָ נֹתֵן לָךְ» is the inheritance given to the whole people, which the study's own class 1 assigns to U0020; it sets the next verse, 12:10, in that class. Like P72 and P80, the verse is counted only because the entry names it. Moved to the row "entry only" with a note, the sentence of section 1 that says no counted passage fails the tests marked, and a note appended on Deut.12.8a.
+3. **No timeline.** The brief requires one wherever the text presents something as spoken at one time and fulfilled at another, and this concept has several that the text marks in its own words: the lot commanded and done «כַּאֲשֶׁר צִוָּה יְהוָה בְּיַד־מֹשֶׁה» (Josh 14:2; 19:51); Moses' oath to Caleb and its keeping (Josh 14:9-14); the daughters' inheritance «אֶל־פִּי יְהוָה» (Josh 17:4 with Num 27:7); the eastern tribes' holding (Josh 22:4 with Num 32); Elijah's word on Naboth's field and its fulfilment «כִּדְבַר יְהוָה» (1 Kgs 21:19, 29; 22:38; 2 Kgs 9:25-26); and the promises the text leaves open (Mic 2:4-5; Isa 49:8; Jer 12:15; 32:15, 43-44; Ezek 47-48). Section 10 gives only the order of writing and the course. Section 10a was added, marked, with what the text leaves open in each.
+
+Queue lines appended: 1 (deuteronomy).
+
+### Left open by the text (readings added)
+
+1. **"The inheritance of YHWH / of God" in 1 Sam 26:19 and 2 Sam 14:16 (section 8).** The study reads them as David's share and the heir's holding. The text leaves open YHWH's own land (the U0111 study's reading of 1 Sam 26:19, and this study's own class 9 for 2 Sam 20:19) and YHWH's people (the study's class 2 for 2 Sam 21:3). Added with the support of each, and notes queued on 1Sam.26.17a and 2Sam.14.12b.
+
+Queue lines appended: 2 (1-samuel, 2-samuel).
+
+### Other findings (register)
+
+1. **rv2-d05-004.** The construct «נַחֲלַת יְהוָה / אֱלֹהִים» (1 Sam 26:19; 2 Sam 14:16; 20:19; 21:3) and Joel 4:2 "my land" are counted, excluded or placed elsewhere by U0130 and U0111 in ways that do not apply either study's exclusions alike; the boundary between U0111, U0130 and U0379 at these words is for the council.
+
+### Handed-on matters
+
+HO-U0130-01 to 04 are sound, and none is repeated in the register. HO-U0130-01 (the lot in U0020 or U0130, with 1 Kgs 8:36 and 2 Chr 6:27) states both options with wording and does not close the matter, though the study says where its reading leans. It should be read as covering also the other counted passages that name the land as the whole people's portion: P20 (Deut 12:9), P04 and P78 (Ps 105:11 = 1 Chr 16:18, «חֶבֶל נַחֲלַתְכֶם» promised to the fathers) and P79 (1 Chr 28:8). HO-U0130-02 (beneath U0422) rightly carries the disputed placement with the passages on both sides. HO-U0130-03 joins U0021's item 2 and adds that Ps 16:5-6 has the allotment's words; it is properly not counted. HO-U0130-04 (Deut 32:8) is a fair matter for the list, with the Masoretic and Greek readings of the verse's close set beside each other and not harmonized.
+
+### Count for U0130
+
+Corrections: 3. Readings added: 1. Register entries: 1.
+
+---
