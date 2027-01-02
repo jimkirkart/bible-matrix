@@ -50,3 +50,39 @@ Each entry gives the study, the passages, the matter, each option with its suppo
   1. Count each analyst once: mark the repeated signatures in the reference as not further verifications (in a record beside them, the lines being kept), so that the facts below ten independent verifications are verified and signed by analysts who have not yet signed them.
   2. Count the signatures as they stand: each study name is an analyst's identifier, and the rule of the reference names "the analyst's identifier".
 - **What would settle it.** The council's reading of "an analyst who uses a fact with fewer than 10 signatures verifies it independently" (Pass 3 instructions, "Reference of facts") with the first review's point, and, if option 1 is taken, a record in the reference made as the instructions direct for it.
+
+---
+
+## U0744. The Lord is patient (μακροθυμεῖ), not willing that any perish but that all come to repentance
+
+### rv2-d12-005. Dan 4:24-26 counted on one reading of an open question, while Mal 3:6-7 is set aside for resting on one
+
+- **Study.** U0744 (`research/pass3/concepts/U0744/record.md`, P08; D8; section 2, "Other passages", Mal 3:6-7). Queue lines in `daniel/queue.jsonl` on Dan.4.24a and Dan.4.25a (concept links) and on Dan.4.24a (D8).
+- **Passages.** Dan 4:24-26 (Aramaic); Rahlfs Dan Th 4:27, OG 4:27; Mal 3:6-7.
+- **Matter.** The study's T1 requires that the one who is patient be God. In Dan 4:24 the speaker is Daniel, and «הֵן תֶּהֱוֵא אַרְכָה לִשְׁלֵוְתָךְ» is a hope for a lengthening of the king's ease. T1 is met "only through the account": the twelve months of 4:26 read as God's patience. D8 keeps open whether the twelve months are God's patience (a) or only the time of fulfilment (b), and the record says P08 "is counted on (a), with (b) recorded". The same study does not count Mal 3:6-7 "because its counting would rest on one reading of an open question" (the sense of «לֹא כְלִיתֶם»). The council's rules: a study applies its own test alike (d04 R4); a record does not close what the text leaves open (d01 rule 1); no link while the reading it needs is open (d10 rule 3, stated for links between passages).
+- **Options.**
+  1. P08 stays counted and linked, as the study has it. Support: Theodotion reads the clause «ἴσως ἔσται μακρόθυμος τοῖς παραπτώμασίν σου ὁ θεός», with the word of 2 Pet 3:9; the account sets a stated interval between the warning and the stroke; the reading (b) is recorded.
+  2. P08 is set with the passages read and not counted until D8 is decided, as Mal 3:6-7 is, and the two concept links are corrected by appended lines. Support: the study's own handling of Mal 3:6-7; the Aramaic names no patience of God, and the Old Greek «ἵνα ἐπιείκεια δοθῇ σοι καὶ πολυήμερος γένῃ» makes the lengthening the king's; d04 R4.
+  3. Both Dan 4:24-26 and Mal 3:6-7 counted on their first readings, each with the other reading recorded.
+- **What would settle it.** The council's reading of D8, with the rule applied alike to Dan 4:24-26 and Mal 3:6-7.
+
+### rv2-d12-006. Luke 13:1-9: whether the tests T1 and T2 are met within the passage
+
+- **Study.** U0744 (record P18; notes, table of tests). Queue lines in `luke/queue.jsonl` on Luke.13.1b and Luke.13.6a.
+- **Passages.** Luke 13:1-5; 13:6-9.
+- **Matter.** The study counts P18 with "T1 yes (13:3, 5)" and "E1 E2 E3". In 13:3, 5 Jesus says «ἐὰν μὴ μετανοῆτε πάντες ὁμοίως ἀπολεῖσθε»: a call to repent (E3, by the study's application "a call to turn spoken by God or his messenger"), with perishing as the outcome. No patience, sparing or will against perishing is said there. The year given and the sparing (E1, E2) stand in the parable: the owner says «ἔκκοψον αὐτήν» and the vinedresser asks «ἄφες αὐτὴν καὶ τοῦτο τὸ ἔτος». The record itself says "The parable does not name who is patient ... The text leaves unsaid whom each figure stands for." So the elements that would make T2 are in the mouth of a figure whom the text does not identify, and T1 is met by the saying that holds one element only. The points from the first review ask a study to record any passage it counts that does not meet its own tests.
+- **Options.**
+  1. Counted, as the study has it. Support: «Ἔλεγεν δὲ ταύτην τὴν παραβολήν» (13:6) joins the parable to the saying of 13:3, 5 (T3, "saying and parable"), and the owner who seeks fruit and grants the year stands, in the setting of the call to repent, for God's dealing with those addressed.
+  2. Counted with a note that it meets T1 and T2 only through a reading of the parable's figures that the text leaves open, and that reading recorded as a divergent reading. Support: the record's own sentence on the figures; the first review's point.
+  3. Not counted; 13:1-5 stays with the call to repent (U0161) and 13:6-9 is recorded as a relation. Support: T1 as the study states it ("God ... or Christ, in his own dealing with sinners") is not met by the wording of the parable.
+- **What would settle it.** Reading Luke 13:1-9 against T1 and T2 as the study states them, and the council's reading of whether the parable's figures are identified by the text.
+
+### rv2-d12-007. Ps 90:3-4 counted and linked though it meets T2 only through 2 Pet 3:8 (for the list)
+
+- **Study.** U0744 (record P02; section 7, item 2; handed-on H6 on 90:3). Queue line in `psalms/queue.jsonl` on Ps.90.3a (concept link).
+- **Passages.** Ps 90:1-13; 2 Pet 3:8-9.
+- **Matter.** The entry's Includes name "Ps 90:4". The study counts Ps 90:3-4 "because the entry names it and because Peter makes it a part of the concept", and says it "does not meet T2 by itself": in the psalm the verse sets God's eternity against man's brevity and "says nothing of patience". The council's rule: "A passage whose bearing on the concept is stated only by a later text is not linked on that ground alone. The later text is counted, and the earlier passage is recorded as what the later text discloses, apart from what its first hearers could understand" (d07 R3). A study reads the entry's Includes as the list gives them and does not drop them (d07 R4), so the study could not settle this itself. H6 concerns only the sense of «שׁוּבוּ» in 90:3, not this matter.
+- **Options.**
+  1. Ps 90:4 stays in the Includes, counted and linked. Support: 2 Pet 3:8 takes up 90:4 (2Pet.3.8a>L0, held) and makes it the ground of «οὐ βραδύνει»; the entry names it.
+  2. Ps 90:4 is recorded in the entry as the passage 2 Pet 3:8 takes up, what 2 Peter discloses of it being kept apart; the concept link on Ps.90.3a is withdrawn by an appended line when the list is changed. Support: d07 R3; the study's own reading that the psalm says nothing of patience.
+- **What would settle it.** The council's decision, brought to the project director as a change to the entry's Includes if option 2 is taken.

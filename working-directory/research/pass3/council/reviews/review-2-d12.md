@@ -45,3 +45,53 @@ The 29 queue lines were read against the record. The spans of the 20 concept lin
 **Count for U0342:** corrections 2; readings added 1; register entries 4 (rv2-d12-001 to -004).
 
 ---
+
+## U0744. The Lord is patient (μακροθυμεῖ), not willing that any perish but that all come to repentance
+
+**Entry:** 217.1.7 of `concept-list.md` (named also at 21.1.5). **Study:** `research/pass3/concepts/U0744/` (record.md, notes-s-U0744.md, handed-on.jsonl with H1-H9); 54 queue lines, phase "concept study U0744", in 19 books.
+
+**What I read.** The entry (217.1.7 and 21.1.5, with the entries of U0161 and U0052 beside it); the record, notes and handed-on matters in full; all 54 queue lines (the 11 that are not concept links in full; the 43 concept links each checked by script that its span stands in its verses, and read for its basis). In Hebrew and Aramaic, printed and read in context: Ps 90:1-13; Dan 4:24-26; Neh 9:16-17, 29-31; Nah 1:3; 1 Sam 2:22-25; Mal 3:6-7; and the Hebrew of P01-P17 as the record quotes it, each quotation located in its verse and read in its chapter. In Greek: 2 Pet 3:1-18; Luke 13:1-9; Rom 2:3-5; 10:21; and every other New Testament passage the record counts, as quoted. Rahlfs (CCAT): every quotation of the record was located, among them Ps 77:38; Isa 30:18; 48:9; Jer 18:7; Ezek 18:23, 32; 33:11; 2 Chr 36:15; 2 Esdr 19:30; Dan Th and OG 4:27; Sir 5:4-7; 18:11-13; 35:19; Wis 11:23; 12:10, 19-20; 2 Macc 6:14; Prayer of Manasseh 7-8. Outside sources checked in the library: 1 Clement 7:5-8:5 (First1KGreek XML, downloaded by this study and entered in INDEX.md); Targum Onkelos Gen 6:3 and Targum Jonathan Jonah 4:2 (Sefaria copies); the BDB XML. The links named were looked up in the links records, among them 2Pet.3.8a>L0 and >L1 (2Pet.P3.link.15, "completed and kept as allusion").
+
+Every Hebrew, Aramaic and Greek quotation of the record stands in the text as quoted, with the Ketiv forms marked as the study says (Dan 4:24; Neh 9:17; Nah 1:3; 2 Kgs 17:13; Lam 3:32); Rom 10:21 is quoted with a lower-case «ὅλην» where SBLGNT begins the quotation «Ὅλην», and no sense turns on it. Every Rahlfs, Sirach, Wisdom and 2 Maccabees quotation stands in CCAT; the 1 Clement and Targum quotations stand in the library copies. The study keeps the first hearers apart from later disclosure in section 7. It records the Targums, 1 Clement and Justin as outside readings and tests them against the wording. Its tests T1-T3 are stated and set out passage by passage in the notes. Its links point from the later text to the earlier, it proposes no link the wording does not show, and it looked up every link in the matrix, the links record and the queue. It signed the facts of Jonah, Nahum, Joel, Habakkuk, 1 Peter, 2 Peter and 1 Timothy after checking that it had not signed them under its earlier study names. Its notes record as a slip a request made to a site before the download of 1 Clement, with nothing from it kept.
+
+### Plainly wrong (corrected)
+
+1. **Section 7, item 1 (2 Pet 3:9 ← Ezek 33:11).** The record stated as what 2 Peter discloses that "the delay of the day is the oath at work, and it reaches «πάντας»". Whom «πάντας» means is open in the record's own D1 and handed on as H3, and Ezek 33:11 is spoken to «בֵּית יִשְׂרָאֵל». A record may not state as disclosure what its own readings keep open (d01 rule 6). The clause on the reach was withdrawn as a statement of disclosure. The taking up is stated in 2 Peter's words, with the negated «βούλομαι» of Rahlfs Ezek 33:11 (2Pet.3.8a>L1), and the earlier wording is kept. The first sentence, that the Lord's will is the reason the day has not yet come, is what 2 Pet 3:9 itself says, and it stands. No queued line depends on the clause; nothing queued.
+2. **Section 11, "citation needed" for D6 (Isa 30:18).** The record said BDB is in the library "as a guide only". The library holds BDB itself (the openscriptures XML, in INDEX.md since 2026-12-23), and the first review's points named it. Its entry for חָכָה (p. 314) gives the Piel senses "wait, tarry" and "wait for, long for", which answer D6's readings (a) and (b). It gives no verse references and says nothing of the purpose infinitive, so the citation for Isa 30:18 is still needed. The record now says so, keeping the earlier wording (d10 rule 7). D6 stays open; nothing queued.
+
+### Left open by the text (reading added)
+
+None. The matters the text leaves open are already recorded as D1-D12.
+
+### Other findings (dispute register)
+
+- **rv2-d12-005.** P08 (Dan 4:24-26) is counted "on (a)" of the open reading D8, though the speaker is Daniel and T1 is met only by that reading, while Mal 3:6-7 is not counted "because its counting would rest on one reading of an open question" (d04 R4; d01 rule 1).
+- **rv2-d12-006.** P18 (Luke 13:1-9) is counted with T1 met by 13:3, 5, which hold only the call to repent. The patience and the sparing are in the parable, whose figures the record itself says the text leaves unidentified (first review's point on applying one's own tests).
+- **rv2-d12-007 (for the list).** Ps 90:3-4 is counted and linked because the entry names it, though the study finds it meets T2 only through 2 Pet 3:8. That is d07 R3's case of a passage whose bearing is stated only by a later text.
+
+Tested and not entered:
+- The persistent sending is counted as E1 only where the text joins it to pity or to bearing. On that ground Jer 44:4-6, 22 and 2 Chr 36:15-16 are counted, and Jer 7:13, 25; 25:3-7; 35:15 and 2 Kgs 17:13-14 are set aside. The record states the distinction, and the notes' shorter statement of the application is read with it.
+- The concept link on Jer.44.20a (44:22) rests on «לָשֵׂאת», the bearing named, and not only on H9.
+- Section 7, items 5 and 6 (Joel, Nehemiah), state what the later text does with the earlier in its own words.
+- Ps 78 is placed where the reference places the Psalms. Its content (78:68-72, David chosen) gives only a lower bound, and no link rests on its place.
+- The widening of the concept to 30 passages in 18 books, beyond the entry's Includes, is handed on as H2 and is not repeated. The queued concept links stand until the council decides, as in rv1-d09-001.
+
+### The study's handed-on matters
+
+All nine are sound and none is repeated in the register.
+- H1 (the placement beneath U0052) gives both options with their wording and marks the study's inclination without closing the matter.
+- H2 (the scope and Books field) states the tests and the groups read and not counted, and fairly gives the narrow and the wide options.
+- H3 (whom «πάντας» means) gives its readings, and weighs 1 Clement as an outside reading below Scripture.
+- H4 and H8 are addenda to the 2 Peter analyst's H-2Pet-07 and H-2Pet-13, and they say so.
+- H5 (Luke 18:7) gives three readings and names Sirach as usage only.
+- H6 (Ps 90:3) gives both senses of «שׁוּבוּ».
+- H7 (the reasons for the delay) is answered from the other side by U0700's H7.
+- H9 (the end of the patience) is rightly put as a possible concept missing from the list, and it states that the list was not searched for it.
+
+### Queued changes
+
+The 54 queue lines were read against the record. The spans of the 43 concept links stand in their verses, and each names its basis and elements. The 11 lines of readings and addenda leave their matters open and name the outside readings as such. The concept links on Dan.4.24a, Dan.4.25a, Luke.13.1b, Luke.13.6a and Ps.90.3a are entered in the register (rv2-d12-005 to -007). The corrections made no queued line wrong, and no line was appended for U0744.
+
+**Count for U0744:** corrections 2; readings added 0; register entries 3 (rv2-d12-005 to -007).
+
+---
