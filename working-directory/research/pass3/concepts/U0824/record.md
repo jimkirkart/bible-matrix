@@ -126,15 +126,15 @@ Each was read in context. None is admitted, for the reason given.
 
 Provisional judgements for the word studies. Each sense is the study's reading of these passages, to be tested by the word study.
 
-- חֶסֶד (Hos 6:6). In Hosea: the loyalty owed within the covenant bond, toward YHWH and the neighbour (4:1-2; 6:4; 12:7), here what YHWH desires above sacrifice. Agrees with the Hosea record Hos.P3.sense.4.
+- חֶסֶד (Hos 6:6). In Hosea: the loyalty owed within the covenant bond, toward YHWH and the neighbour (4:1-2; 6:4; 12:7), here what YHWH desires above sacrifice. Agrees with the Hosea record Hos.P3.sense.4. (Added in review 1 by d03, 2027-01-02: the direction of the ḥesed is one of three readings; see section 8 F.)
 - חָפֵץ, qal perfect first person «חָפַצְתִּי» (Hos 6:6): YHWH's desire or delight. The same verb frames the ranking in 1 Sam 15:22 («הַחֵפֶץ לַיהוָה»), Ps 40:7; 51:18 and Isa 1:11.
 - «וְלֹא» in «חֶסֶד חָפַצְתִּי וְלֹא־זָבַח»: a negation that the parallel line «מֵעֹלוֹת» shows to rank. Recorded as the expression "A I desire and not B", with the reading of its force given in section 8, reading A.
-- «מִן» comparative in «וְדַעַת אֱלֹהִים מֵעֹלוֹת» (Hos 6:6b), with «מִזֶּבַח» in 1 Sam 15:22 and Prov 21:3: "more than".
+- «מִן» comparative in «וְדַעַת אֱלֹהִים מֵעֹלוֹת» (Hos 6:6b), with «מִזֶּבַח» in 1 Sam 15:22 and «מִזָּבַח» in Prov 21:3: "more than". (*Corrected in review 1 by d03, 2027-01-02*: the line gave the one form «מִזֶּבַח» for both verses; Prov 21:3 reads the pausal «מִזָּבַח».)
 - ἔλεος (Hos 6:6 LXX; Matt 9:13; 12:7; 23:23). In Matthew's citation and woe: mercy that men are to show, here to sinners at table (9:13), to the hungry guiltless in judgement (12:7), and among the weightier things of the law (23:23). The word study will need to decide whether this is one sense with the LXX ἔλεος for חֶסֶד, or whether Matthew's application is a use of the same sense in new settings (the specification: "No Greek word is assumed to carry the sense of the Hebrew word it renders").
 - θέλω (Hos 6:6 LXX; Matt 9:13; 12:7), rendering חָפֵץ: God's willing. In LXX Ps 39:7 and 50:18 the same rendering (Heb 10:5, 8 «οὐκ ἠθέλησας»).
 - θυσία (Hos 6:6 LXX; Matt 9:13; 12:7), rendering זֶבַח.
 - The expression «Ἔλεος θέλω καὶ οὐ θυσίαν» (Matt 9:13; 12:7; LXX Hos 6:6 with «διότι»). One expression with one wording in three places; the sense of the whole is a ranking of mercy above sacrifice spoken in God's first person.
-- The citation formulas «μάθετε τί ἐστιν» (9:13) and «εἰ ἐγνώκειτε τί ἐστιν» (12:7): they mark the words as a known text whose meaning the hearers lack. Whether «πορευθέντες ... μάθετε» is a fixed teaching formula of the period: citation needed (a source on rabbinic formulas of the first century would supply it; none is in the library; nothing is claimed).
+- The citation formulas «μάθετε τί ἐστιν» (9:13) and «εἰ δὲ ἐγνώκειτε τί ἐστιν» (12:7) (*corrected in review 1 by d03, 2027-01-02*: the second formula stood as «εἰ ἐγνώκειτε τί ἐστιν», without the δὲ that the SBLGNT of Matt 12:7 has and that the record itself quotes in sections 2 and 5): they mark the words as a known text whose meaning the hearers lack. Whether «πορευθέντες ... μάθετε» is a fixed teaching formula of the period: citation needed (a source on rabbinic formulas of the first century would supply it; none is in the library; nothing is claimed).
 - «τὰ βαρύτερα τοῦ νόμου» (Matt 23:23): the weightier things of the law, a comparative ranking within the law; with «ταῦτα ἔδει ποιῆσαι κἀκεῖνα μὴ ἀφιέναι», the ranking with the lesser kept.
 - For the bridge of languages: the LXX of Prov 16:6 (15:27a) renders חֶסֶד by ἐλεημοσύνη ("almsgiving, mercy shown"), and Sirach and Tobit use ἐλεημοσύνη beside sacrifice (section 10). This bears on how ἔλεος for חֶסֶד could be heard in Matthew's period; it is recorded for the word study and decides nothing here.
 
@@ -200,6 +200,12 @@ D. What the citation supports in Matt 12:7.
 Each reading has the wording cited. The text gives all these grounds in one answer and does not rank them. Left open.
 
 E. The cry "have mercy" in the Includes. See section 1 and handed-on item 1.
+
+F. Toward whom the ḥesed of Hos 6:6 is owed, as Hosea's hearers could hear it. (Added in review 1 by d03, 2027-01-02.) Sections 2 and 3 record "toward YHWH and toward the neighbour" as one finding; the text leaves the weight open between three readings.
+- Toward YHWH chiefly: Israel's loyalty to the God of the bond. Support: the verse's own parallel «וְדַעַת אֱלֹהִים»; 6:4 «וְחַסְדְּכֶם כַּעֲנַן־בֹּקֶר» answers the people's words of return to YHWH (6:1-3 «לְכוּ וְנָשׁוּבָה אֶל־יְהוָה»; «וְנֵדְעָה נִרְדְּפָה לָדַעַת אֶת־יְהוָה»); the next verse names the breach as against YHWH (6:7 «עָבְרוּ בְרִית שָׁם בָּגְדוּ בִי»); the betrothal of 2:21-22 joins «וּבְחֶסֶד» to «וְיָדַעַתְּ אֶת־יְהוָה».
+- Toward the neighbour chiefly: faithful kindness among the people. Support: 4:1-2, where the absence of ḥesed is shown in «אָלֹה וְכַחֵשׁ וְרָצֹחַ וְגָנֹב וְנָאֹף»; 6:8-9 «עֲקֻבָּה מִדָּם», «דֶּרֶךְ יְרַצְּחוּ־שֶׁכְמָה»; 12:7 «חֶסֶד וּמִשְׁפָּט שְׁמֹר», ḥesed kept with justice; Matthew's application to men (9:13; 12:7) and the outside reading of Avot de-Rabbi Natan 4 (section 10), which are later and do not decide what Hosea's hearers heard.
+- Both at once, one loyalty shown to YHWH and in the bond with one another, as the record holds. Support: 4:1 sets «אֵין־חֶסֶד» between «אֵין־אֱמֶת» and «אֵין־דַּעַת אֱלֹהִים» and then lists crimes against the neighbour; 12:7 sets «חֶסֶד וּמִשְׁפָּט שְׁמֹר» between «בֵּאלֹהֶיךָ תָשׁוּב» and «וְקַוֵּה אֶל־אֱלֹהֶיךָ».
+The text names no object of «חֶסֶד» in 6:6. The word study of חֶסֶד (U0198) will weigh it; it bears on reading B, for Matthew's application to sinners and the hungry is nearer the second and third readings than the first.
 
 ## 9. Findings on the open questions of the entry
 

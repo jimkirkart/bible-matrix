@@ -85,3 +85,28 @@ None found.
 HO-U0027-01 to -08 are sound and are not repeated. -01 (later texts naming as sworn) rests on passages that read as stated (Deut 4:21 with Num 20:12; 2 Sam 3:9; Isa 54:9 with Gen 9:11; Judg 2:15). -02 is the Books question. -03 (Ezek 20:23 and Ps 106:26-27) and -08 (Amos 4:2 and Ps 89:36) turn on the open date of the Psalms, as stated. -04 (the sworn curse) and -05 (the messenger's oath, Dan 12:7; Rev 10:6) are true boundaries. -06 fairly asks whether Josh 9:19-20 and 2 Sam 21:1-7 show what an oath binds as plainly as Genesis. -07 joins H-Amos-03.
 
 **Count for U0027:** corrections 0; readings added 1; register entries 2.
+
+## U0824. I will have mercy, and not sacrifice
+
+**What I read.** The entry (concept-list.md 8.1.2, with 21.1.2.3 and 217.9.5 where it is also named); the study's record (four passages: Hos 6:6; Matt 9:13; 12:7; 23:23; Mic 6:6-8 and Zech 7:4-10 held open), notes and six handed-on matters; its two queue lines (hosea Hos.6.4a; matthew Matt.12.1b). In the original with their context: Hos 2:21-22; 4:1-2; 5:4-6; 6:1-11; 8:11-13; 10:12; 12:7; 1 Sam 15:22; Prov 21:3; Ps 40:7; 51:18; Isa 1:11; Mic 6:6-8; Zech 7:4-10; Matt 5:7, 20, 23-24; 9:9-13, 27; 12:1-8; 15:22; 20:30-34; 23:13-24; Luke 10:37; 11:42. The Greek of Hos 2:21; 4:1; 6:4, 6; 10:12; 12:7; Mic 6:8; Zech 7:9; Ps 39:7; 50:18; Prov 15:27a; Sir 3:30; 35:2, 6; Tob 4:11 (BA); Dan 3:39 in CCAT. Targum Jonathan to Hos 6:6, Mishnah Avot 1:2 and Avot de-Rabbi Natan A 4 in the library copies (Sefaria), where the Aramaic and Hebrew quoted stand word for word. The matrix entries of Matt.9.10a, Matt.12.1b, Matt.23.23a and Hos.6.4a.
+
+**Checks.** Every Hebrew and Greek quotation stands in plain.md, CCAT or the library copy as quoted, except the two corrected below (and «ὁ ποιήσας τὸ ἔλεος μετ’ αὐτοῦ», Luke 10:37, a difference of capital only). The link ids cited exist. The statements about the Greek renderings (ἔλεος for חֶסֶד in Hosea except 10:12; θέλω in LXX Ps 39:7 and 50:18; no ἰατρός in LXX Hosea, ἰάσεται at 6:1) are true of the CCAT text. The record keeps what Hosea's hearers could understand apart from what Jesus discloses in applying the word (passages 1 to 3), and section 4 rightly declines to call Matthew's citation a fulfilment. Outside readings are from the library, tested against the wording and marked as not followed; their dates are marked "citation needed".
+
+### Plainly wrong (corrected)
+
+1. **Section 3, the citation formula of Matt 12:7.** It was quoted as «εἰ ἐγνώκειτε τί ἐστιν»; the SBLGNT has «εἰ δὲ ἐγνώκειτε τί ἐστιν», as the record itself quotes it in sections 2 and 5. Corrected in the record with the earlier wording kept. No queue line quotes it.
+2. **Section 3, the comparative מִן.** The form «מִזֶּבַח» was given for both 1 Sam 15:22 and Prov 21:3; Prov 21:3 reads «מִזָּבַח». Corrected in the record. No queue line quotes it.
+
+### Left open by the text (readings added)
+
+1. **F, toward whom the ḥesed of Hos 6:6 is owed.** Sections 2 and 3 record as a finding that Hosea's ḥesed is owed "toward YHWH and toward the neighbour". Hos 6:6 names no object. The verse's parallel «וְדַעַת אֱלֹהִים», the return to YHWH of 6:1-4 and «בָּגְדוּ בִי» (6:7) point to YHWH; 4:1-2, 6:8-9 and 12:7 point to the neighbour; 4:1 and 12:7 can be read of one loyalty to both. Added as reading F with the three readings and their support, with a pointer at the word-sense line for חֶסֶד; queued on Hos.6.4a. It bears on reading B (what Matthew's ἔλεος is against Hosea's חֶסֶד).
+
+### Other findings (dispute register)
+
+1. **rv1-d03-003.** Whether the within-book callback Matt.23.23a>L0 (Matt 23:23 → 9:13), which the study confirms and builds on, holds on the one shared word ἔλεος, when the same study hands on Matt.23.23a>L1 because a shared pair does not single out Micah.
+
+### The study's handed-on matters
+
+The six items are sound and are not repeated. Item 1 (the cry "have mercy" not admitted) agrees with the reading of Matt 9:27 and 20:30-34 and with U0522, which holds the cries in Luke. Item 2 (the relation to U0198) applies D01-52 to the narrower concept fairly and gives both readings. Item 3 (Mic 6:6-8; Zech 7:4-10) turns on how narrowly d05 q4 defines the concept, as stated. Item 4 is sound; the same standard bears on rv1-d03-003. Item 5 rightly declines to build a containment on the shared root θέλ-. Item 6 is the Books and Original terms question, here with a concept whose first passage stands in a book the entry does not name.
+
+**Count for U0824:** corrections 2; readings added 1; register entries 1.
