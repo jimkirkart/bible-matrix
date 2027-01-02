@@ -213,3 +213,111 @@ Reason: The passages (Amos 5:1-2, 16-17; 8:3, 10) are the lament and YHWH's anno
 Selected.
 Passages: Hos 2:18 «וְהָיָה בַיּוֹם־הַהוּא נְאֻם־יְהוָה תִּקְרְאִי אִישִׁי וְלֹא־תִקְרְאִי־לִי עוֹד בַּעְלִי» "and it shall be on that day, declares YHWH, you shall call me 'my husband', and no longer call me 'my Baal'"; Hos 2:21-22 «וְאֵרַשְׂתִּיךְ לִי לְעוֹלָם וְאֵרַשְׂתִּיךְ לִי בְּצֶדֶק וּבְמִשְׁפָּט וּבְחֶסֶד וּבְרַחֲמִים וְאֵרַשְׂתִּיךְ לִי בֶּאֱמוּנָה וְיָדַעַתְּ אֶת־יְהוָה» "and I will betroth you to me for ever, and I will betroth you to me in righteousness and in justice and in steadfast love and in compassion, and I will betroth you to me in faithfulness, and you shall know YHWH"; Ezek 16:8 «וָאֶשָּׁבַע לָךְ וָאָבוֹא בִבְרִית אֹתָךְ נְאֻם אֲדֹנָי יְהוִה וַתִּהְיִי לִי» "and I swore to you and entered into a covenant with you, declares the Lord YHWH, and you became mine".
 Reason: YHWH Himself declares what He is to His people, her husband, and names the righteousness, justice, steadfast love, compassion and faithfulness in which He binds her to Himself.
+
+### U0306. Harlotry as unfaithfulness to YHWH («כִּי־זָנֹה תִזְנֶה הָאָרֶץ מֵאַחֲרֵי יְהוָה»; «אֶתְנַן זוֹנָה»)
+
+Not selected.
+Reason: The concept is the people's unfaithfulness (Hos 1:2; 4:12; 5:4; Mic 1:7), named in YHWH's word to Hosea and in the prophets' oracles as the charge against them, not a statement of who He is (see the notes).
+
+### U0307. Rejecting the Torah of YHWH («עַל־מָאֳסָם אֶת־תּוֹרַת יְהוָה וְחֻקָּיו לֹא שָׁמָרוּ»)
+
+Not selected.
+Reason: Amos 2:4 is YHWH's oracle, but the concept is Judah's rejection of His instruction, given there as the charge, and it declares the people's sin rather than who He is (see the notes).
+
+### U0308. Knowing God («דַּעַת אֱלֹהִים»; citation forms «יָדַע אֶת־יְהוָה», «γινώσκειν τὸν θεόν», «ἐπίγνωσις»)
+
+Selected.
+Passages: Jer 9:23 «כִּי אִם־בְּזֹאת יִתְהַלֵּל הַמִּתְהַלֵּל הַשְׂכֵּל וְיָדֹעַ אוֹתִי כִּי אֲנִי יְהוָה עֹשֶׂה חֶסֶד מִשְׁפָּט וּצְדָקָה בָּאָרֶץ כִּי־בְאֵלֶּה חָפַצְתִּי נְאֻם־יְהוָה» "but in this let him who boasts boast, that he understands and knows me, that I am YHWH who does steadfast love, justice and righteousness on the earth, for in these I delight, declares YHWH"; Hos 6:6 «כִּי חֶסֶד חָפַצְתִּי וְלֹא־זָבַח וְדַעַת אֱלֹהִים מֵעֹלוֹת» "for I desire steadfast love and not sacrifice, and the knowledge of God more than burnt offerings"; Jer 31:34 «כִּי־כוּלָּם יֵדְעוּ אוֹתִי לְמִקְטַנָּם וְעַד־גְּדוֹלָם נְאֻם־יְהוָה כִּי אֶסְלַח לַעֲוֺנָם» "for they shall all know me, from the least of them to the greatest, declares YHWH, for I will forgive their iniquity"; Hos 2:22 «וְאֵרַשְׂתִּיךְ לִי בֶּאֱמוּנָה וְיָדַעַתְּ אֶת־יְהוָה» "and I will betroth you to me in faithfulness, and you shall know YHWH".
+Reason: The Old Testament passages on which the concept rests are YHWH's own words saying what it is to know Him, "that I am YHWH who does steadfast love, justice and righteousness", what He delights in, and why all shall know Him ("for I will forgive"); the New Testament passages (Gal 4:9; 2 Pet 1:2; Phil 3:8; 1 John 2:3) are the apostles' words and do not by themselves meet the test.
+
+### U0309. YHWH the giver of the land's produce, withheld and restored («כִּי אָנֹכִי נָתַתִּי לָהּ הַדָּגָן וְהַתִּירוֹשׁ וְהַיִּצְהָר»)
+
+Selected.
+Passages: Hos 2:10 «וְהִיא לֹא יָדְעָה כִּי אָנֹכִי נָתַתִּי לָהּ הַדָּגָן וְהַתִּירוֹשׁ וְהַיִּצְהָר וְכֶסֶף הִרְבֵּיתִי לָהּ וְזָהָב עָשׂוּ לַבָּעַל» "and she did not know that it was I who gave her the grain and the new wine and the oil, and multiplied silver for her, and gold, which they made for Baal"; Joel 2:19 «וַיַּעַן יְהוָה וַיֹּאמֶר לְעַמּוֹ הִנְנִי שֹׁלֵחַ לָכֶם אֶת־הַדָּגָן וְהַתִּירוֹשׁ וְהַיִּצְהָר ... וְלֹא־אֶתֵּן אֶתְכֶם עוֹד חֶרְפָּה בַּגּוֹיִם» "and YHWH answered and said to his people, Behold, I am sending you the grain and the new wine and the oil ... and I will no more make you a reproach among the nations".
+Reason: The concept rests on YHWH's own declaration that He, and not Baal, is the giver («כִּי אָנֹכִי נָתַתִּי»), and on His answer spoken directly to His people, with its purpose, that they be no more a reproach.
+
+### U0310. YHWH strikes and heals («כִּי הוּא טָרָף וְיִרְפָּאֵנוּ»; «נָגֹף וְרָפוֹא»)
+
+Selected.
+Passages: Hos 14:5 «אֶרְפָּא מְשׁוּבָתָם אֹהֲבֵם נְדָבָה כִּי שָׁב אַפִּי מִמֶּנּוּ» "I will heal their turning away, I will love them freely, for my anger has turned from him"; Hos 11:3 «וְאָנֹכִי תִרְגַּלְתִּי לְאֶפְרַיִם ... וְלֹא יָדְעוּ כִּי רְפָאתִים» "and I taught Ephraim to walk ... and they did not know that I healed them"; Hos 5:14-15 «אֲנִי אֲנִי אֶטְרֹף וְאֵלֵךְ ... עַד אֲשֶׁר־יֶאְשְׁמוּ וּבִקְשׁוּ פָנָי» "I, I will tear and go away ... until they bear their guilt and seek my face"; with Hos 6:1 «כִּי הוּא טָרָף וְיִרְפָּאֵנוּ» "for he has torn and he will heal us", the people's words that answer 5:14.
+Reason: The concept rests on YHWH's own words that He is the one who tears and heals, with His purpose (that they seek His face, Hos 5:15) and His reason (His anger turned, His free love, 14:5); the heading verse (Hos 6:1) and the Isaiah and Nahum passages say the same of Him in other voices.
+
+### U0312. Made alive and raised: the third day and the dry bones («בַּיּוֹם הַשְּׁלִישִׁי יְקִמֵנוּ»; «הֲתִחְיֶינָה הָעֲצָמוֹת הָאֵלֶּה»)
+
+Undecided.
+Passages: Ezek 37:13-14 «וִידַעְתֶּם כִּי־אֲנִי יְהוָה בְּפִתְחִי אֶת־קִבְרוֹתֵיכֶם ... וְנָתַתִּי רוּחִי בָכֶם וִחְיִיתֶם ... וִידַעְתֶּם כִּי־אֲנִי יְהוָה דִּבַּרְתִּי וְעָשִׂיתִי נְאֻם־יְהוָה» "and you shall know that I am YHWH, when I open your graves ... and I will put my spirit in you and you shall live ... and you shall know that I, YHWH, have spoken and have done it, declares YHWH" (with 37:6); against it, Hos 6:2 «יְחַיֵּנוּ מִיֹּמָיִם בַּיּוֹם הַשְּׁלִישִׁי יְקִמֵנוּ וְנִחְיֶה לְפָנָיו» "he will revive us after two days; on the third day he will raise us up, and we shall live before him", the people's words.
+Reason: For selection, the Ezekiel half is YHWH's word to the dead bones, whose stated purpose is that they know that He is YHWH who has spoken and done it; against it, the Hosea half, from which the concept takes its first name, is the people's confidence spoken of Him, and Ezekiel's vision is chiefly the announcement of an act.
+
+### U0313. Forgetting YHWH after being filled («וַיִּשְׂבָּעוּ שָׂבְעוּ וַיָּרָם לִבָּם עַל־כֵּן שְׁכֵחוּנִי»)
+
+Not selected.
+Reason: Hos 13:6 is YHWH's word, but the concept is Israel's forgetting, the charge against it; the self-declaration of Hos 13:4 stands before it and is not what this concept holds (see the notes).
+
+### U0314. Jacob the father set before his children («בַּבֶּטֶן עָקַב אֶת־אָחִיו וּבְאוֹנוֹ שָׂרָה אֶת־אֱלֹהִים»)
+
+Not selected.
+Reason: The concept is the patriarch's life as told by the prophet (Hos 12:3-5, 13); the proclamation of the name in 12:6, «וַיהוָה אֱלֹהֵי הַצְּבָאוֹת יְהוָה זִכְרוֹ», stands within it but is not what the concept holds.
+
+### U0316. YHWH's zeal for his land and his jealousy for Zion («וַיְקַנֵּא יְהוָה לְאַרְצוֹ»; «קִנֵּאתִי לְצִיּוֹן קִנְאָה גְדוֹלָה»)
+
+Selected.
+Passages: Zech 1:14-16 «כֹּה אָמַר יְהוָה צְבָאוֹת קִנֵּאתִי לִירוּשָׁלִַם וּלְצִיּוֹן קִנְאָה גְדוֹלָה ... לָכֵן כֹּה־אָמַר יְהוָה שַׁבְתִּי לִירוּשָׁלִַם בְּרַחֲמִים» "thus says YHWH of hosts, I am jealous for Jerusalem and for Zion with a great jealousy ... therefore thus says YHWH, I have returned to Jerusalem with compassion"; Zech 8:2-3 «קִנֵּאתִי לְצִיּוֹן קִנְאָה גְדוֹלָה וְחֵמָה גְדוֹלָה קִנֵּאתִי לָהּ ... שַׁבְתִּי אֶל־צִיּוֹן וְשָׁכַנְתִּי בְּתוֹךְ יְרוּשָׁלִָם» "I am jealous for Zion with great jealousy, and with great heat I am jealous for her ... I have returned to Zion and will dwell in the midst of Jerusalem"; Joel 2:18 «וַיְקַנֵּא יְהוָה לְאַרְצוֹ וַיַּחְמֹל עַל־עַמּוֹ» "and YHWH was jealous for his land and had pity on his people", the prophet's words, followed by YHWH's answer (2:19).
+Reason: YHWH declares His own jealousy for Zion and, with «לָכֵן», gives it as the reason He returns to Jerusalem with compassion.
+
+### U0317. YHWH's jealousy as fire that consumes the earth («בְּאֵשׁ קִנְאָתוֹ תֵּאָכֵל כָּל־הָאָרֶץ»)
+
+Selected.
+Passages: Zeph 3:8 «לָכֵן חַכּוּ־לִי נְאֻם־יְהוָה לְיוֹם קוּמִי לְעַד כִּי מִשְׁפָּטִי לֶאֱסֹף גּוֹיִם ... לִשְׁפֹּךְ עֲלֵיהֶם זַעְמִי כֹּל חֲרוֹן אַפִּי כִּי בְּאֵשׁ קִנְאָתִי תֵּאָכֵל כָּל־הָאָרֶץ» "therefore wait for me, declares YHWH, for the day I rise up to the prey, for my decision is to gather nations ... to pour out on them my indignation, all the heat of my anger, for in the fire of my jealousy all the earth shall be consumed"; Zeph 1:18 «וּבְאֵשׁ קִנְאָתוֹ תֵּאָכֵל כָּל־הָאָרֶץ» "and in the fire of his jealousy all the earth shall be consumed", the prophet's words.
+Reason: In Zeph 3:8 YHWH Himself names His jealousy and states, with a double «כִּי», why He gathers the nations and pours out His anger.
+
+### U0318. The wrath of YHWH, before which no one can stand («לִפְנֵי זַעְמוֹ מִי יַעֲמוֹד»)
+
+Undecided.
+Passages: Nah 1:2-3 «אֵל קַנּוֹא וְנֹקֵם יְהוָה נֹקֵם יְהוָה וּבַעַל חֵמָה ... יְהוָה אֶרֶךְ אַפַּיִם וּגְדוֹל־כֹּחַ וְנַקֵּה לֹא יְנַקֶּה» "a jealous and avenging God is YHWH; YHWH avenges and is a master of wrath ... YHWH is slow to anger and great in power, and he will by no means acquit"; Nah 1:6 «לִפְנֵי זַעְמוֹ מִי יַעֲמוֹד וּמִי יָקוּם בַּחֲרוֹן אַפּוֹ» "before his indignation who can stand, and who can rise up in the heat of his anger?"
+Reason: For selection, Nah 1:2-3 proclaims who YHWH is in the words of the name proclaimed at Sinai (Exod 34:6-7, "slow to anger ... by no means acquit"), the proclamation of His name that the test names; against it, the speaker is the prophet, not YHWH, and the concept (His wrath that none can withstand, 1:6) is stated of Him in the third person.
+
+### U0319. Wrath and mercy: in wrath remember mercy («בְּרֹגֶז רַחֵם תִּזְכּוֹר»)
+
+Not selected.
+Reason: Hab 3:2 is the prophet's prayer to YHWH, not YHWH's word.
+
+### U0320. YHWH roaring from Zion, the refuge of his people («וַיהוָה מִצִּיּוֹן יִשְׁאָג ... וַיהוָה מַחֲסֶה לְעַמּוֹ»)
+
+Not selected.
+Reason: Joel 4:16 and 2:11 speak of YHWH in the third person, in the prophet's voice; His own declaration that follows (Joel 4:17) is held in U0273, which is selected (see the notes).
+
+### U0321. YHWH's coming as warrior, at which creation gives way («אֱלוֹהַ מִתֵּימָן יָבוֹא»; «וּבָא יְהוָה אֱלֹהַי כָּל־קְדֹשִׁים עִמָּךְ»)
+
+Not selected.
+Reason: The passages (Nah 1:3-5; Hab 3:3-15; Zech 14:3-5) describe YHWH's coming in the prophet's hymn, prayer and oracle, in the third or second person, and are not His own statements.
+
+### U0322. The salvation of YHWH's anointed («לְיֵשַׁע אֶת־מְשִׁיחֶךָ»)
+
+Not selected.
+Reason: Hab 3:13 is the prophet's prayer addressed to YHWH.
+
+### U0323. The breaking of the yoke: release from the oppressor («אֶשְׁבֹּר מֹטֵהוּ מֵעָלָיִךְ»)
+
+Not selected.
+Reason: Nah 1:12-13 is YHWH's word, but it announces His act of release ("I will break his yoke") without declaring who He is or why He acts.
+
+### U0324. The herald of good news of peace («רַגְלֵי מְבַשֵּׂר מַשְׁמִיעַ שָׁלוֹם»)
+
+Not selected.
+Reason: The concept is the herald (Nah 2:1; Isa 52:7), and the message «מָלַךְ אֱלֹהָיִךְ» is the herald's and the prophet's, not God's own statement.
+
+### U0325. YHWH as adversary: "Behold, I am against thee" («הִנְנִי אֵלַיִךְ נְאֻם יְהוָה צְבָאוֹת»)
+
+Selected.
+Passages: Nah 2:14 «הִנְנִי אֵלַיִךְ נְאֻם יְהוָה צְבָאוֹת וְהִבְעַרְתִּי בֶעָשָׁן רִכְבָּהּ» "behold, I am against you, declares YHWH of hosts, and I will burn her chariots in smoke"; Nah 3:5 «הִנְנִי אֵלַיִךְ נְאֻם יְהוָה צְבָאוֹת וְגִלֵּיתִי שׁוּלַיִךְ עַל־פָּנָיִךְ» "behold, I am against you, declares YHWH of hosts, and I will lift up your skirts over your face".
+Reason: The concept is YHWH's own first-person declaration of Himself toward the city, "behold, I am against you", by which He claims the judgement as His own; it is a declaration of Himself, though of His stance toward an enemy rather than of His name or character.
+
+### U0326. No comforter for the fallen («מֵאַיִן אֲבַקֵּשׁ מְנַחֲמִים לָךְ»; «אֵין־לָהּ מְנַחֵם»)
+
+Not selected.
+Reason: The passages (Nah 3:7; Lam 1:2, 9, 17, 21) describe the desolation of the fallen city in the prophet's and the poet's words.
+
+### U0327. The nations witness the judgement and rejoice («וְהַרְאֵיתִי גוֹיִם מַעְרֵךְ»; «תָּקְעוּ כַף עָלֶיךָ»)
+
+Not selected.
+Reason: The concept is the nations' seeing and rejoicing (Nah 3:5, 7, 19), the effect of the judgement, not a statement of who YHWH is or why He acts.
