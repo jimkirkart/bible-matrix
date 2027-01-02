@@ -108,3 +108,108 @@ Reason: The concept is the office, garments and consecration of Aaron and his so
 
 Not selected.
 Reason: The passages are the sufferer's own cries and laments in Job and the Psalms, and God's one word among them (Job 2:3) speaks of Job's integrity, not of who God is or why He acts.
+
+### U0083. One who stands for man before God: arbiter, witness, redeemer
+
+Not selected.
+Reason: The passages are Job's longing for an arbiter, witness and redeemer and Elihu's messenger, spoken by men about one who would stand between man and God, not God's own statements.
+
+### U0084. The trial with God: "I would set my case before him"
+
+Not selected.
+Reason: The concept is Job's pleading of his case as a lawsuit with God; YHWH's words in it (Job 40:2, 8 «הַאַף תָּפֵר מִשְׁפָּטִי תַּרְשִׁיעֵנִי לְמַעַן תִּצְדָּק», "will you even annul my judgement, condemn me so that you may be justified?") are questions that answer the suit, and the concept's matter is the contender's case, not a declaration of who God is.
+
+### U0085. Comfort and the comforters
+
+Not selected.
+Reason: The passages are the friends' consolation, Job's answer to it and his kin's comfort, with no word of God.
+
+### U0086. Speaking rightly of God
+
+Undecided.
+Passages: Job 42:7-8 «חָרָה אַפִּי בְךָ וּבִשְׁנֵי רֵעֶיךָ כִּי לֹא דִבַּרְתֶּם אֵלַי נְכוֹנָה כְּעַבְדִּי אִיּוֹב ... כִּי אִם־פָּנָיו אֶשָּׂא לְבִלְתִּי עֲשׂוֹת עִמָּכֶם נְבָלָה» ("My anger burns against you and your two friends, for you have not spoken of me what is right, as my servant Job has ... for his face I will lift up, so as not to deal with you according to folly"); Job 38:2 «מִי זֶה מַחְשִׁיךְ עֵצָה בְמִלִּין בְּלִי־דָעָת» ("Who is this who darkens counsel by words without knowledge?").
+Reason: For selection, the concept's name and its verdict are God's own words, spoken directly to Eliphaz, in which He states why His anger burns and why He will spare the friends (He will accept Job's prayer). Against it, what those words judge is the speech of men about God, and they declare what is right to say of Him rather than who He is; the concept's other passages are Job's charges and confession (13:4-12; 42:3).
+
+### U0087. The righteous and the wicked, their two ways and their end: "the way of the wicked shall perish"
+
+Not selected.
+Reason: The concept is the teaching of the two ways and their end in wisdom, psalm and lament, and YHWH's words from the storm among its passages (Job 38:13-15; 40:11-13) answer Job about the wicked without making the concept God's declaration of Himself.
+
+### U0088. The righteousness of man before God: "Can mortal man be righteous before God?"
+
+Not selected.
+Reason: The question is asked and pressed by Eliphaz, Job, the friends and Elihu, and YHWH's one question in it (Job 40:8) turns it back on Job; the concept is man's standing, not a declaration by God of who He is.
+
+### U0089. God's discipline: "whom YHWH loves he reproves"
+
+Not selected.
+Reason: The statements that God disciplines those He loves are made by the wisdom teacher (Prov 3:11-12), by Eliphaz and Elihu, and by the writer of Hebrews expounding Proverbs, not by God in His own voice.
+
+### U0090. Blessing given, taken and restored: "YHWH gave, and YHWH hath taken away"
+
+Not selected.
+Reason: The passages are Job's blessing of YHWH's name in loss and the narrator's account of the restoration, not God's own statements.
+
+### U0091. The afflicted and needy, whom YHWH hears and defends
+
+Not selected.
+Reason: The concept is carried by the prayers and confessions of the afflicted and by Elihu and Job; God's own word of why He rises (Ps 12:6 «מִשֹּׁד עֲנִיִּים מֵאַנְקַת אֶבְיוֹנִים עַתָּה אָקוּם יֹאמַר יְהוָה», "because of the plundering of the afflicted, because of the groaning of the needy, now I will arise, says YHWH") stands once among them and does not make the concept's passages His own declarations (recorded as a hard case in the notes).
+
+### U0092. Provision for the poor: "if your brother grows poor"; the sojourner, the fatherless and the widow; "open your hand"
+
+Not selected.
+Reason: The concept is the law's provision for the poor, and its one declaration of who YHWH is (Deut 10:17-18, "God of gods ... who does justice for the fatherless and the widow and loves the sojourner") is Moses' word, not God's own.
+
+### U0093. YHWH reigns: the kingship, throne and rule of YHWH over all
+
+Selected.
+Passages: Mal 1:14 «כִּי מֶלֶךְ גָּדוֹל אָנִי אָמַר יְהוָה צְבָאוֹת וּשְׁמִי נוֹרָא בַגּוֹיִם» ("for a great King am I, says YHWH of hosts, and my name is feared among the nations"); Mal 1:11 «כִּי־גָדוֹל שְׁמִי בַּגּוֹיִם אָמַר יְהוָה צְבָאוֹת» ("for great is my name among the nations, says YHWH of hosts"); Ezek 20:33 «חַי־אָנִי נְאֻם אֲדֹנָי יְהוִה אִם־לֹא בְּיָד חֲזָקָה וּבִזְרוֹעַ נְטוּיָה וּבְחֵמָה שְׁפוּכָה אֶמְלוֹךְ עֲלֵיכֶם» ("As I live, declares the Lord YHWH, surely with a strong hand and an outstretched arm and with wrath poured out I will be king over you"), spoken to the elders of Israel; Ezek 43:7 «אֶת־מְקוֹם כִּסְאִי ... אֲשֶׁר אֶשְׁכָּן־שָׁם בְּתוֹךְ בְּנֵי־יִשְׂרָאֵל לְעוֹלָם» ("the place of my throne ... where I will dwell in the midst of the sons of Israel for ever"); Dan 4:28-29 «קָל מִן־שְׁמַיָּא נְפַל ... עַד דִּי־תִנְדַּע דִּי־שַׁלִּיט עִלָּיָא בְּמַלְכוּת אֲנָשָׁא וּלְמַן־דִּי יִצְבֵּא יִתְּנִנַּהּ» ("a voice fell from heaven ... until you know that the Most High rules in the kingdom of men and gives it to whom he will").
+Reason: The concept is YHWH's kingship, and among its passages He declares it Himself: He names Himself a great King whose name is feared among the nations, swears by His own life that He will reign over His people, names the place of His throne, and by a voice from heaven states why He humbles the king of Babylon.
+
+### U0094. YHWH incomparable, above all gods, and judge of the gods: "Who is like you among the gods, YHWH?"
+
+Selected.
+Passages: Exod 9:14 «כִּי בַּפַּעַם הַזֹּאת אֲנִי שֹׁלֵחַ אֶת־כָּל־מַגֵּפֹתַי ... בַּעֲבוּר תֵּדַע כִּי אֵין כָּמֹנִי בְּכָל־הָאָרֶץ» ("for this time I am sending all my plagues ... so that you may know that there is none like me in all the earth"); Exod 12:12 «וּבְכָל־אֱלֹהֵי מִצְרַיִם אֶעֱשֶׂה שְׁפָטִים אֲנִי יְהוָה» ("and on all the gods of Egypt I will execute judgements: I am YHWH"); Ps 82:6-7 «אֲנִי־אָמַרְתִּי אֱלֹהִים אַתֶּם וּבְנֵי עֶלְיוֹן כֻּלְּכֶם אָכֵן כְּאָדָם תְּמוּתוּן» ("I said, You are gods, sons of the Most High all of you; nevertheless like man you shall die"). Within the entry, Exod 15:11 (the song) and 18:11 (Jethro) confess His incomparability in the words of men.
+Reason: The concept is YHWH's incomparability and His judgement of the gods, and in its passages He declares it Himself: He names the purpose of the plagues, that Pharaoh may know there is none like Him, says "I am YHWH" over His judgement on the gods of Egypt, and pronounces sentence on the gods in His council.
+
+### U0095. The council of the sons of God, and the adversary
+
+Not selected.
+Reason: The concept is the heavenly assembly and the adversary's place in it, told in the narrative of Job 1-2 and named by Eliphaz (15:8, 15); YHWH's words there are addressed to the adversary about Job and do not make the concept a declaration of who He is.
+
+### U0096. YHWH's anointed king of David's line: "his anointed", the son of David, the Christ
+
+Undecided.
+Passages: Ps 2:6-7 «וַאֲנִי נָסַכְתִּי מַלְכִּי עַל־צִיּוֹן הַר־קָדְשִׁי ... יְהוָה אָמַר אֵלַי בְּנִי אַתָּה אֲנִי הַיּוֹם יְלִדְתִּיךָ» ("But I have set my king on Zion, my holy mountain ... YHWH said to me: You are my son; I today have begotten you"); Ps 89:35-36 «לֹא־אֲחַלֵּל בְּרִיתִי וּמוֹצָא שְׂפָתַי לֹא אֲשַׁנֶּה אַחַת נִשְׁבַּעְתִּי בְקָדְשִׁי אִם־לְדָוִד אֲכַזֵּב» ("I will not profane my covenant, and what has gone out of my lips I will not change; once I have sworn by my holiness: I will not lie to David"); Jer 23:5 «הִנֵּה יָמִים בָּאִים נְאֻם־יְהוָה וַהֲקִמֹתִי לְדָוִד צֶמַח צַדִּיק» ("Behold, days are coming, declares YHWH, when I will raise up for David a righteous Branch"); Mark 1:11 «καὶ φωνὴ ἐγένετο ἐκ τῶν οὐρανῶν· Σὺ εἶ ὁ υἱός μου ὁ ἀγαπητός, ἐν σοὶ εὐδόκησα» ("and a voice came out of the heavens: You are my beloved Son; in you I am well pleased").
+Reason: For selection, the concept is declared in God's own words, from the decree of Ps 2 to the voice from heaven, and in them He names Himself the king's Father ("my son") and states His own faithfulness, sworn by His holiness, as the reason the line will stand. Against it, the subject of those words and of the concept is the anointed king, not who God is, and the concept's passages are largely the king's psalms, the prophets' promises and the Gospels' narrative of Jesus.
+
+### U0097. A priest for ever after the order of Melchizedek
+
+Undecided.
+Passages: Ps 110:4 «נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק» ("YHWH has sworn and will not relent: You are a priest for ever after the manner of Melchizedek"); Heb 7:21 «διὰ τοῦ λέγοντος πρὸς αὐτόν· Ὤμοσεν κύριος, καὶ οὐ μεταμεληθήσεται» ("through the one who says to him: The Lord has sworn and will not change his mind").
+Reason: For selection, the concept rests on God's own oath, spoken to the king, in which He binds Himself not to relent. Against it, the oath's subject is the priest and his order, and the concept's matter, expounded in Hebrews, is the priesthood of Jesus, not who God is or why He acts.
+
+### U0098. The torah of YHWH given by the hand of Moses: written in the book, read and taught, meditated day and night, delighted in and done as it is written
+
+Not selected.
+Reason: The concept is the written Torah, its reading, teaching, meditation and keeping, spoken of by psalmists, narrators, Moses and James; God's own word in it (Mal 3:22, "remember the Torah of Moses my servant") commands remembrance and is not a declaration of who He is.
+
+### U0099. Refuge and trust in YHWH: "blessed are all they that take refuge in him"; "trust in YHWH with all thine heart"
+
+Not selected.
+Reason: The concept is the human act of taking refuge and trusting, confessed and taught by psalmists, sages and prophets, and God's own words among its passages (Ps 91:14-16; Isa 7:9; Jer 17:5-8; Hos 13:4) ground or call for that trust without making the concept a declaration of who He is (recorded as a hard case in the notes).
+
+### U0100. Confession of sin and YHWH's forgiveness: "I will confess my transgressions unto YHWH"
+
+Not selected.
+Reason: The passages are the confessions and prayers of the sinner, the king and the people, and the word of forgiveness at 2 Sam 12:13 is Nathan's report ("YHWH has put away your sin"), not God's own statement.
+
+### U0101. The new song
+
+Not selected.
+Reason: The passages are the psalmists' calls to sing a new song, not God's own statements.
+
+### U0102. Waiting and hoping for YHWH and for what he has spoken
+
+Not selected.
+Reason: The concept is the posture of the one who waits, in prayer, prophecy and lament; YHWH's answer at Hab 2:3 («אִם־יִתְמַהְמָהּ חַכֵּה־לוֹ כִּי־בֹא יָבֹא», "if it tarries, wait for it, for it will surely come") is a command to wait with a promise of the vision, not a declaration of who He is.
