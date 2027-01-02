@@ -1,0 +1,34 @@
+# Dispute register of review 3: member d01
+
+Standing council, Pass 3, phase 4, "Review of the concept studies". Member d01, 2027-01-02. Assignment: `/home/user/tools/council/review3-d01.md`. These are the findings of d01's review of seven studies (U0196, U0675, U0274, U0105, U0408, U0559, U0870) that were neither plainly wrong nor left open by the text. d01 decides none of them. Each is to be decided by other members of the standing council. Entries marked "for the list" would change the approved concept list, and any change is for the project director. The review itself is `../reviews/review-3-d01.md`.
+
+Rules are cited as in the decision files: "d01 rule n", "d04 Rn", "d07 Rn", "d10 rule n" for review 1 (`decisions-review1-*.md`), and "R2-d07 rule n" for the rules of review 2 as `decisions-review2-d07.md` states those that three or more members agreed on.
+
+---
+
+## rv3-d01-001. U0196: Rom 1:24 (P47) counted for the answer of dishonour, where the study's T1 asks for God as the object
+
+- **Study:** U0196 (record, P46-P47, section 1 T1; queue line on Rom.1.24a).
+- **Passages:** Rom 1:21-25; compare Mal 2:9 (P41) and 1 Sam 2:30.
+- **Matter:** The study's T1 admits a passage where "the text names honour or glory given, owed or withheld, or despising, with YHWH as the object, or his name, his word, his oath, his holy things, or the Father or the Son". Rom 1:24 names «τοῦ ἀτιμάζεσθαι τὰ σώματα αὐτῶν ἐν ⸀αὐτοῖς»: the object of the dishonour is their bodies, and God is the one who gives them over. The record itself says that the reciprocity "is a reading of the study". The passage Rom.1.24a does not hold 1:21-23 (which is Rom.1.21a, P46, counted and linked apart).
+- **Option 1 (count and link, as queued):** the concept as the entry names it includes the answer in kind, «וּבֹזַי יֵקָלּוּ» (1 Sam 2:30), and the entry includes Mal 2:9, whose object is the priests made despised. Rom 1:24 gives the answer with «⸀Διὸ» after «οὐχ ὡς θεὸν ἐδόξασαν» (1:21) and «ἤλλαξαν τὴν δόξαν τοῦ ἀφθάρτου θεοῦ» (1:23), and the Greek of 1 Sam 2:30 gives the answer as «ἀτιμωθήσεται», of the same family as «ἀτιμάζεσθαι».
+- **Option 2 (not linked in its own right):** the passage's own words do not name honour owed to God (specification, "Concepts"; d01 rule 4; d07 R3: a passage that reverses or ends a concept is linked only where it takes up the concept's own words). «ἀτιμάζεσθαι τὰ σώματα» is not the word of 1:21 (ἐδόξασαν), and the bearing of 1:24 on the concept is stated by the study's reading of «Διὸ». It is recorded with P46 as the answer stated in the same argument, and its line is held.
+- **What would settle it:** a ruling on whether the study's T1 reaches the answering act where its own object is not God (the case of Mal 2:9, which the entry names, and of Rom 1:24, which it does not), applied alike to both (d04 R4).
+
+## rv3-d01-002. U0196: the Books and the Description widened and not handed on (for the list)
+
+- **Study:** U0196 (record, sections 1-2 and 10; handed-on H3, H4).
+- **Passages:** the 46 counted passages outside 1 Samuel and Malachi, in Leviticus, Numbers, Deuteronomy, 2 Samuel, Psalms, Proverbs, Isaiah, Daniel, Jeremiah, Ezekiel, 1-2 Chronicles, Haggai, Luke, 1 Corinthians, Romans, John, Acts and Revelation; for the Description, among them 2 Sam 12:9-10, Prov 14:31, Dan 5:23, Rom 1:21, 1 Cor 6:20 and Rev 14:7.
+- **Matter:** The entry's Books are 1 Samuel and Malachi. Its Description says that the honour "is given or withheld in what is offered him and in how his priests serve and speak in his name". The study counts passages in eighteen other books, and many of them concern neither offering nor priests (the word of YHWH despised by David, the poor man's Maker, the king's breath, the body bought with a price). The study hands on the border in part (H3: YHWH getting honour by his acts, the holy day, ascriptions, lip honour; H4: the Son), but it does not hand on the widening of the Books, nor the reach of the Description beyond offering and priesthood.
+- **Option 1 (the lines stand; widen the Books):** the Description's clause on offering and priests describes where the merged records found the concept, and the Includes already reach beyond it (1 Sam 6:5, the Philistines told to give glory; 15:30, Saul). The rule of 1 Sam 2:30 is general («מְכַבְּדַי ... וּבֹזַי»). The passages meet the Name and the reciprocity in their own words. The Books are widened (**for jim**) (R2-d07 rule 5).
+- **Option 2 (the Description is widened, and the lines that rest on it wait):** the Description ties the concept to offering and priesthood. Passages outside that rest on a widening of the Description that the study made by its own tests (T1-T2) and did not hand on (d07 R4; R2-d07 rule 5 last sentence and d08's rule 6(c)-(d) of review 2). Their lines are held until the council decides and the project director approves.
+- **What would settle it:** a reading by the council of the Description against the Name and the Includes, and a recommendation to the project director on the Books (and, if needed, the Description).
+
+## rv3-d01-003. U0196: lines on passages whose place the study itself hands on (under the later rules)
+
+- **Study:** U0196 (record P01, P24, P49, P51-P53, P56; handed-on H3, H4). The study was written under the rules of review 1 (its assignment, `/home/user/tools/studies/U0196.md`, has the points of the first review only).
+- **Passages:** Lev 10:3 (Lev.10.3a), Isa 58:13-14 (Isa.58.13a), Rev 4:11 (Rev.4.8b): H3, the border; John 5:23 (John.5.21a), 8:49-50 (John.8.48x), 8:54 (John.8.52x), 12:26 (John.12.25a): H4, the Son.
+- **Matter:** The study counts these passages and queues concept links on them, and it also hands on whether they belong to the concept at all (H3's options; H4's option "left to U0845, with U0196 ending at the Father"). Under the rules in force when it was written, the lines may stand: d01 let the lines of a study that reached beyond its entry stand until the project director decides (rv1-d09-001), while d04 held such lines (U0571, U0280, U0180). The rules of review 2 settle it the other way: "Hold the link, naming the handed-on matter, if it rests on widening the entry or on a bound of the concept that is still open" (R2-d07 rules 3 and 5; d08's rule 6(c); d11 S5).
+- **Option 1:** the lines stand as queued, since the study was judged under the rules of review 1 and a line that names no open matter was not then required to wait.
+- **Option 2:** hold lines are appended now on these seven passages, naming H3 and H4, so that the re-reading does not make the links before the council decides. The re-reading begins only when every other phase has finished, so a hold loses nothing.
+- **What would settle it:** a ruling on whether the rules of review 2 are applied by appended hold lines to lines queued before they were decided.

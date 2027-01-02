@@ -542,7 +542,8 @@ There are **58 counted passages**:
 
 - Span: «Φοβήθητε τὸν ⸀θεὸν καὶ δότε αὐτῷ δόξαν, ὅτι ἦλθεν ἡ ὥρα τῆς κρίσεως αὐτοῦ» (SBLGNT).
 - T1: δοῦναι δόξαν, a command, beside the fear (the pair of Mal 1:6).
-- T2: (b) the ground: the hour of his judgement, and «τῷ ποιήσαντι τὸν οὐρανὸν».
+- T2: (b) the ground: the hour of his judgement, and «⸂τῷ ποιήσαντι⸃ τὸν οὐρανὸν».
+  - Corrected in review 3 by d01, 2027-01-02: the quotation is given with the SBLGNT's marks, as the edition prints it (Rev 14:7 «προσκυνήσατε ⸂τῷ ποιήσαντι⸃ τὸν οὐρανὸν»). Earlier wording: «τῷ ποιήσαντι τὸν οὐρανὸν». Reason: the Greek New Testament is quoted with the SBLGNT's variation marks where they stand within the span (the study's assignment; decisions-review1-d10, rule 9). The span of the queued line is not affected; its basis is corrected by an appended line in `revelation/queue.jsonl`.
 
 **P58. Rev 16:9** (Rev.16.8a; not held by a merged record of U0196: concept link queued)
 
@@ -588,7 +589,8 @@ Lev 10:3 is counted (P01), because there the honour is owed by the priests who d
 - Judg 13:17: «וְכִבַּדְנוּךָ», to the messenger taken for a man.
 - Num 22:17, 37; 24:11: Balak's honour, and «מְנָעֲךָ יְהוָה מִכָּבוֹד». This is honour among men. It is not set against honour of YHWH in the words.
 - Dan 11:38: «וְלֶאֱלֹהַּ מָעֻזִּים ... יְכַבֵּד». The object is a false god.
-- Acts 5:41: «ὑπὲρ τοῦ ὀνόματος ἀτιμασθῆναι». The apostles are dishonoured for the name.
+- Acts 5:41: «ὑπὲρ τοῦ ὀνόματος⸃ ἀτιμασθῆναι». The apostles are dishonoured for the name.
+  - Corrected in review 3 by d01, 2027-01-02: the quotation keeps the closing mark of the variation unit that the SBLGNT closes within it (Acts 5:41 «⸂κατηξιώθησαν ὑπὲρ τοῦ ὀνόματος⸃ ἀτιμασθῆναι»). Earlier wording: «ὑπὲρ τοῦ ὀνόματος ἀτιμασθῆναι». Reason: as at P57 (decisions-review1-d10, rule 9). No queue line is affected.
 
 **Calls, narratives and ascriptions without ground or answer** (T2 not met; T3). The border with the counted Rev 4:11, 14:7 and 16:9 is handed on in H3.
 - Josh 7:19: «שִׂים־נָא כָבוֹד לַיהוָה ... וְתֶן־לוֹ תוֹדָה». This is honour given by confession. The answer in 7:25 is to the deed, not to the honour. It is taken up in John 9:24, «Δὸς δόξαν τῷ θεῷ» (the link John.9.24a>L0 → Josh 7:19 holds).
@@ -708,6 +710,10 @@ In Malachi, the book of remembrance (3:16) looks to «לַיּוֹם אֲשֶׁ�
 - **D7. 2 Sam 12:10 and 2 Sam 6:22 with 1 Sam 2:30.** The readings are set out in H1.
 - **D8. The border of the concept**: YHWH getting honour by his acts; honour of his holy day; ascriptions; lip honour; Ps 91:15. The readings are set out in H3.
 - **D9. The Son.** See H4.
+- **D10. The placement of Ps 50 (P13, P14).** Added in review 3 by d01, 2027-01-02.
+  - (a) In David's day, as section 2 places it: the heading «מִזְמוֹר לְאָסָף» (50:1), with Asaph set over the singers by David (1 Chr 16:5, 7) and «דִבְרֵי דָוִיד וְאָסָף הַחֹזֶה» (2 Chr 29:30).
+  - (b) Not placed by the heading alone. The same heading stands over psalms that tell the sanctuary's ruin as past: «מִזְמוֹר לְאָסָף אֱלֹהִים בָּאוּ גוֹיִם בְּנַחֲלָתֶךָ טִמְּאוּ אֶת־הֵיכַל קָדְשֶׁךָ שָׂמוּ אֶת־יְרוּשָׁלִַם לְעִיִּים» (Ps 79:1), and «לְאָסָף» also heads Ps 74. So «לְאָסָף» can name the singers of Asaph's line as well as Asaph himself, and it does not by itself set a psalm in Asaph's lifetime. Ps 50 names Zion (50:2) and nothing that places it more closely. On this reading Ps 50 has no placement from its heading or content, and its position in the order is unsettled.
+  - The placement bears only on the order of P13 and P14 in section 2. The record gives no direction and queues no link between Ps 50 and another book, so neither reading changes a count or a queued line.
 
 ## 10. Changes queued
 
