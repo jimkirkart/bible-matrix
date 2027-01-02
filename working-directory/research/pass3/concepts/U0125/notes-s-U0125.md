@@ -112,12 +112,12 @@ A passage shows the concept when its own words give one of these.
 - "he is the God" («הוּא הָאֱלֹהִים», «אַתָּה־הוּא הָאֱלֹהִים»), or "YHWH is God" confessed or to be known;
 - he is first and last;
 - God is one, stated of God himself: «יְהוָה אֶחָד», «εἷς ὁ θεός», «εἷς θεός»;
-- he is the only (true) God: «μόνος θεός», «τοῦ μόνου θεοῦ», «τὸν μόνον ἀληθινὸν θεόν».
+- he is the only (true) God: «μόνῳ θεῷ», «τοῦ μόνου θεοῦ», «τὸν μόνον ἀληθινὸν θεὸν».
 
 Where "one" says only that many share one father or one maker, the passage is not counted under T1.
 
 **T2. The gods denied as gods.** The passage calls the gods of the nations, or made gods, one of the following:
-- not gods, «לֹא אֱלֹהִים», «בְּלֹא אֱלֹהִים», «οὐκ εἰσὶν θεοί»;
+- not gods, «לֹא אֱלֹהִים», «בְּלֹא אֱלֹהִים», «οὐκ εἰσὶν θεοὶ»;
 - nothings, «אֱלִילִים»;
 - the work of men's hands, said of gods («אֱלֹהִים», «אֵל»);
 - or it says of the gods that they perish or pass away before YHWH.
