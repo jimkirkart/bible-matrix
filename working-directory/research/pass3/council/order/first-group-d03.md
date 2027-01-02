@@ -1,4 +1,4 @@
-Share: the entries of `list/w03-entries.md`, units U0116 to U0182 and U0922 (68 units; U0124 is not a concept).
+Share: the entries of `list/w03-entries.md` (units U0116 to U0182, with U0922): 68 entries, of which U0140, U0169 and U0179 are withdrawn and skipped, and U0124 describes no concept; 65 units follow.
 
 ### U0116. Blessing and curse, life and death, set before Israel by YHWH's statutes, and the curse written in the law of Moses carried out
 
@@ -318,3 +318,29 @@ Reason: Deut 23:2-9 is the law of admission to the assembly; its ground in YHWH'
 
 Not selected.
 Reason: YHWH's words in the concept (Num 27:18-23; Josh 1:1-5; 3:7) name and commission Joshua and promise his presence with him, and the concept is the succession of leaders, not God's declaration of himself.
+
+### U0177. The oath sworn by the name of YHWH and the vow made to him bind those who make them
+
+Not selected.
+Reason: The concept is the binding of men's oaths and vows (Num 30; Josh 2; 9; Judg 11; 21), and YHWH's own oath is excluded from it, so its passages are not God's statements of himself.
+
+### U0178. Those of the nations who hear of YHWH and turn to him: they fear him, believe him and come, and are spared or given a place among his people
+
+Not selected.
+Reason: The concept is the response of Rahab, the Gibeonites, Ruth, Hiram, the queen of Sheba, the sailors and Nineveh, told by the narrators and in men's words; YHWH's word at Jonah 4:10-11 states why he spares Nineveh, but the concept does not rest on it.
+
+### U0180. The prophet like Moses, and the testing of prophets
+
+Undecided.
+Passages: Deut 18:18-19 «נָבִיא אָקִים לָהֶם מִקֶּרֶב אֲחֵיהֶם כָּמוֹךָ וְנָתַתִּי דְבָרַי בְּפִיו ... וְהָיָה הָאִישׁ אֲשֶׁר לֹא־יִשְׁמַע אֶל־דְּבָרַי אֲשֶׁר יְדַבֵּר בִּשְׁמִי אָנֹכִי אֶדְרֹשׁ מֵעִמּוֹ» ("a prophet I will raise up for them from among their brothers, like you, and I will put my words in his mouth ... and the man who will not listen to my words which he speaks in my name, I will require it of him"), YHWH's word to Moses at Horeb, given in answer to the people's asking not to hear his voice again (18:16-17).
+Reason: For selection, the concept rests on YHWH's own word declaring how he will speak to his people after the words he spoke directly to them at Horeb; against it, what the word declares is the prophet and the test of prophets, and the rest of the concept (Deut 13:2-6; 34:10; Acts 3:22-23; 7:37) is Moses', the narrator's and the apostles' words.
+
+### U0181. Inquiring of YHWH, and his answer or silence, and inquiring of other gods
+
+Not selected.
+Reason: The passages are accounts of Israel's leaders asking YHWH and of his answers or silence (Judges, 1 Samuel, 2 Kings), which declare the practice of inquiry, not who God is or why he acts.
+
+### U0182. Doing evil in YHWH's eyes; each doing what is right in his own eyes
+
+Not selected.
+Reason: The passages are the narrator's formulas of Judges (2:11; 17:6; 21:25 and the like), not God's speech.
