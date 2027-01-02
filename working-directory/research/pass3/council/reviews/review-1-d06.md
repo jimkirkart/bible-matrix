@@ -139,3 +139,20 @@ Findings fall under three headings: **plainly wrong** (corrected in the record, 
 **Handed-on matters.** HO-U0343-01 (the sense of Mic 5:1b) is sound. It gives both options with the wording for each. It says plainly that no later text takes up the clause and that Matthew leaves it out. It names what would settle the matter, which is the rule for the first hearers and later disclosure. Its fields differ from the other studies' lines ("analyst" for "by", no "concept", "what_would_settle_it"), which the register's reader should allow for. Matter 5 (the woman in labour) is rightly recorded as the study's reading and not handed on again, since it belongs to the concept of Zion in labour. The six queued lines have correct passage ids and spans, and their links point from later to earlier. The certainty raised at Mic.5.3a>P3.8 rests on the office and the verb together, with Matt 2:6 joining the two texts, and that is sound.
 
 **Count for U0343:** corrections 2; readings added 2; register entries 2.
+
+---
+
+## Totals
+
+| Study | Corrections | Readings added | Register entries |
+|---|---|---|---|
+| U0106 | 1 | 1 | 1 |
+| U0569 | 1 | 1 | 1 |
+| U0096 | 3 | 3 | 1 |
+| U0022 | 3 | 1 | 3 |
+| U0343 | 2 | 2 | 2 |
+| All | 10 | 8 | 8 |
+
+Queue lines appended in review 1 by d06: revelation 1 (U0106), numbers 1 (U0022), micah 1 (U0343). No existing queue line was changed or deleted.
+
+The most serious finding of this review is a pattern found in three studies: U0096, U0022 and U0343 (rv1-d06-003, -004, -007). Each answers the list's open disagreements about where a unit stands, or a book's handed-on matter, with a single reading. Each says that the dispute "can be closed", or closes it, and does not hand it on, so the council would not see the disputes as open. In U0096 this touches nine placements. It also left three open referents without their other readings, which review 1 has added.
