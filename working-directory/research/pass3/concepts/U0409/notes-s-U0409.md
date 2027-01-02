@@ -79,3 +79,50 @@ The entry's Description gives the concept as the heart and spirit YHWH gives his
 - O-a: a passage in another concept's entry or record (U0155, U0363, U0408, U0467, U0816, U0100).
 - O-b: a later text that takes up the wording without stating the gift.
 - O-c: a passage of the opposite, the hardened heart, which the gift answers.
+
+## Stages 2 to 4
+
+- **Reading.** I read every passage in the WLC, with Ketiv and Qere from the OSHB XML. The counted passages have none; Jer 32:1 has Ketiv בשנת, Qere בַּשָּׁנָה. I read Rahlfs at each Old Testament verse, and Swete at Ezek 11:19; 18:31; 36:26 and Jer 24:7; 39:39. I read the SBLGNT text and marks at 2 Cor 3:3, 6; John 3:5; Eph 4:22-24; Titus 3:5; Rom 2:29; 7:6. From the `apocrypha-pseudepigrapha` branch I read Baruch 2:30-35 and Jubilees 1:20-25, by `git show FETCH_HEAD:<path>` only.
+- **Library.** The index held no Targum of Ezekiel 11 or 36, nor of Jeremiah 32. I downloaded Targum Jonathan on Ezekiel 11, Ezekiel 36 and Jeremiah 32 from the Sefaria API in full: three files, each answered 200. I entered them in `INDEX.md` and read the rows again eleven seconds after writing them. The rows are there. No request was refused.
+- **Searches.** Scripts located words only:
+  - לב חדש, רוח חדשה, לב אחד, לב בשר, לב האבן, לב אחר, לב טהור;
+  - נתן/אתן with לב;
+  - the Greek καρδία καινή, πνεῦμα καινόν, σαρκίναις, ἀνανεόω, ἀνακαινόω.
+  
+  Every passage found was read and judged by me.
+- **Matrix.** I looked up every counted passage and every observation with links in the matrix, in links.jsonl in every form, and in the queues (`lk2.py`). No line named U0409.
+- **Counted:** 5 passages (test 1: 4; test 2: 1). Queued: 5 concept links (Jeremiah 2, naming H1; Ezekiel 3). Held: none. Hand-ons: H1-H6.
+- **Checks:**
+  - queue spans against plain.md, and passage id ranges against matrix.md: 0 misses;
+  - record quotations: 129 checked, 0 unmatched;
+  - hand-on quotations: 41 checked, 0 unmatched.
+- **By-products** in `/home/user/scratch/study-07/`: p409.py, q409.py, ho409.py, chk409.py, lxxq409.txt, cnt.py (it counts analysts per book from the list).
+
+## Decisions taken in the study, and why
+
+1. **What "held by a merged record" means.** Ezek.concept.16 names the three verses in `passages_in_book` but has no `passage_ids`. As in the practice of other studies (for example U0063 on Num.14.26b), a passage is held only where the record's passage ids carry it. So I queued links on all three Ezekiel blocks.
+2. **The Jeremiah passages.** They are held by Jer.P3.concept.06, which is a record of U0155, not of U0409. The containment rule of the second review stops a second link only where a passage shows a concept contained in this one. Here the relation is the reverse: U0155 contains U0409. And the passages show what U0409 adds, the heart given. Their lines stand outside the Books under d11 S5 and name H1. I did not count them as resting on widening the entry, since the Includes already name them.
+3. **Jer 32:37-41 over two blocks.** The gift stands in Jer.32.39a. Under d11 S7 only that block is linked, and the passage's extent is named.
+4. **36:27 excluded, span 36:26 alone.** The entry excludes it. The merged record's contrary wording is handed on (H4) rather than harmonized.
+5. **Not counted: 1 Sam 10:9, Ps 51:12, 2 Chr 30:12, Deut 30:6.** They fail test 1 as written, lacking either the people or the restoration, or the giving of a heart. Whether the concept reaches them is a bound still open (with U0467.H6), so I counted none and handed the matter on (H3).
+6. **Later texts not counted.** Under the rule that a later text is counted for its own words, 2 Cor 3:3 does not count. It names hearts of flesh, but not the heart given or made new. John 3:5, Eph 4:23-24, Titus 3:5 and Rom 7:6 do not state the gift or the call in their own words either (H6).
+7. **One/another heart.** No count rests on the reading, so nothing is held for it. The reading is handed on (H5) because the entry's term rests on it.
+8. **No new link queued.** Jeremiah and Ezekiel overlap and the relations not linked share only common words. The direction of the two existing Ezekiel-Jeremiah links remains U0408.H10.
+
+## My study of U0408 under the rules of the second review (not corrected here)
+
+Reading the second-review rules again for this study, I see places in my U0408 record and queue lines that the reviewers may wish to examine. I did not change them, because they belong to a finished study:
+- The Matthew and Mark concept lines of U0408 (Matt.26.26b, Mark.14.22a) name U0408.H2, the reading of the covenant in the cup-word, which is open. Under the new exception, a passage whose count rests on an open reading gets no link and should be held.
+- The Luke line (Luke.22.19a) names U0408.H3, the attestation of Luke 22:19b-20, also open. The same applies.
+- The Ezekiel 11 and 36 lines of U0408 name U0408.H6, the disputed placement. The containment exception does not apply, because the list does not record U0409 as contained in U0408. But the count under U0408's test 2 may rest on the open bound of that unit.
+- The four Isaiah lines and the Romans line name U0408.H1, the extent of the unit beyond its Books. Under d11 S5 they may stand only if each passage meets the Description in its own words, not if they rest on widening the entry.
+
+## Related waiting concepts
+
+- **U0410 (shame and self-loathing in restoration)**, rank 1, waiting. It is the closest. Its passages follow the gift in the same speeches: Ezek 36:31-32 «וּזְכַרְתֶּם אֶת־דַּרְכֵיכֶם הָרָעִים ... וּנְקֹטֹתֶם בִּפְנֵיכֶם», in the block after 36:24-28. It also has 16:60-63 and 20:43, whose covenant and restoration I read in U0408 and here. Its Description turns on the order "after, not before" the restoration, which I recorded in the timeline.
+- **U0816 (put off the old man, put on the new man)**, rank 1, waiting. It bears on H6 (Eph 4:23-24; Col 3:10).
+- **U0100** (confession and forgiveness; Ps 51:12) and **U0677** (new creation) are rank 2, waiting, and less close.
+
+## Prayer at the close
+
+I prayed in secret at the close, giving thanks to the Lord who promises to take away the heart of stone and give a heart of flesh, and asking that what I have recorded be true to his word and that what I could not settle be settled by those he has set to judge it.
