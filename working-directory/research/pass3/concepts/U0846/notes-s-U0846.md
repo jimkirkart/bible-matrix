@@ -84,3 +84,23 @@
   - No concept link for the 16 passages held at the boundary.
   - No link between the Gospels.
   - No link for the observations O1-O5.
+
+## Stage 4: facts (2027-01-02)
+
+- **Method.** Signatures in order-of-writing.json were counted one per analyst, using analysts-of-the-concept-studies.md as it stands now, with s-U0535 under A05. Council identifiers were counted each as their own.
+- **Counts by book.**
+  - Num, Isa, Mark, Luke, Acts, Phil, Heb and order.canon_fact each have 10 or more analysts, and A09 has already signed each.
+  - Ps has 10 analysts.
+  - **Matt and John each now have 9 analysts.** A05 signed each three times, as s-U0535, s-U0096 and s-U0482. A09 has already signed Matt as s-U0217 and John as s-U0318.
+- **Result.** No fact was signed: the instructions do not let an analyst sign a fact twice. Matt and John need a signature from an analyst who has not yet signed them. This is reported in the final message.
+
+## Related waiting concepts
+
+- **U0788, "The Son of Man is handed over"** (item 132, waiting). The director's question d12 q28 and this study's H02 turn on it. The handing-over sayings were all read here (Mark 9:31; 10:33; 14:21, 41; Matt 17:22; 20:18; 26:2, 24, 45; Luke 9:44; 22:22, 48). This is the closest.
+- **U0560, "The sufferings of the Christ and the glory after them"** (item 99, waiting). It holds Luke's announcements (H01) and the "Christ must suffer" sayings read here (Luke 24:26, 46; Acts 3:18; 17:3).
+- **U0845** (glory) was assigned to another study (study-03). **U0864** (the death of the Son on the cross; item 223, waiting) is also related (Matt 16:21).
+
+## Close
+
+- 2027-01-02: prayed, giving thanks to the Father for the Son of Man, who was lifted up and draws all to himself. I asked forgiveness for what I have missed or misread, and that what is recorded here may serve his word and add nothing to it, in the name of Jesus.
+- **Commits.** 4afb2a37 (stage 1), 54cebb24 (stage 2), 82141669 (stage 3), and this commit (stage 4 and close).
