@@ -472,7 +472,7 @@ Each passage: number, reference, passage identifier, span (edition), basis, what
 - **P309. Matt 6:9** (Matt.6.9a). «Πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς· ἁγιασθήτω τὸ ὄνομά σου,» (SBLGNT). Basis: named. "Our Father in heaven, may your name be hallowed": the first petition asks God to do what Ezek 36:23 says he will do, sanctify his name (no link in the matrix; not recorded as a take-up). Later Scripture and links: Luke 11:2 has the same petition. Status: not yet linked to the concept; link queued (section 11).
 - **P310. Matt 21:9** (Matt.21.6a). «Εὐλογημένος ὁ ἐρχόμενος ἐν ὀνόματι κυρίου» (SBLGNT). Basis: named. The crowds at the entry cry the words of Ps 118:26 to the Son of David. Later Scripture and links: Quotes Ps 118:26 (Matt.21.6a>P3-L1, added). Status: not yet linked to the concept; link queued (section 11).
 - **P311. Matt 23:39** (Matt.23.37a). «Εὐλογημένος ὁ ἐρχόμενος ἐν ὀνόματι κυρίου.» (SBLGNT). Basis: named. As Luke 13:35. Later Scripture and links: Quotes Ps 118:26 (Matt.23.37a>L0, corrected). Status: not yet linked to the concept; link queued (section 11).
-- **P312. Matt 28:19** (Matt.28.16b). «εἰς τὸ ὄνομα τοῦ πατρὸς καὶ τοῦ υἱοῦ καὶ τοῦ ἁγίου πνεύματος,» (SBLGNT). Basis: named. The nations are to be baptized "into the name (singular) of the Father and of the Son and of the Holy Spirit": one name for the three. Later Scripture and links: none found in the links of the books. Status: not yet linked to the concept; link queued (section 11).
+- **P312. Matt 28:19** (Matt.28.16b). «εἰς τὸ ὄνομα τοῦ πατρὸς καὶ τοῦ υἱοῦ καὶ τοῦ ἁγίου πνεύματος,» (SBLGNT). Basis: named. The nations are to be baptized "into the name (singular) of the Father and of the Son and of the Holy Spirit": one name for the three. (Added in review 1 by d03, 2027-01-02: that the singular says one name for the three is one of two readings; see D12.) Later Scripture and links: none found in the links of the books. Status: not yet linked to the concept; link queued (section 11).
 
 ### John (AD 60-117, tradition)
 - **P313. John 5:43** (John.5.41a). «ἐγὼ ἐλήλυθα ἐν τῷ ὀνόματι τοῦ πατρός μου καὶ οὐ λαμβάνετέ με·» (SBLGNT). Basis: named. Jesus has come "in the name of my Father", and they do not receive him. Later Scripture and links: none found in the links of the books. Status: not yet linked to the concept; link queued (section 11).
@@ -661,6 +661,7 @@ Each reading is stated with its support; none is decided here except where the t
   - to pronounce, name: the Greek «ὀνομάσας», «ὀνομάζων δὲ τὸ ὄνομα κυρίου θανάτῳ θανατούσθω»; Philo reads it so, holding the naming worse than the cursing (De vita Mosis 2.203-208); the Mishnah holds the blasphemer not liable until he pronounces the Name explicitly (m. Sanhedrin 7:5).
   
   The text itself joins the act to cursing; the second reading is the Greek and its reception. P099, P100.
+  - *Added in review 1 by d03 (2027-01-02):* a third reading, that נקב here is reviling in which the name itself is uttered, the two being one act and not two. Support: 24:11 joins «וַיִּקֹּב ... אֶת־הַשֵּׁם» to «וַיְקַלֵּל» in one report, and 24:15-16 sets «כִּי־יְקַלֵּל אֱלֹהָיו» and «וְנֹקֵב שֵׁם־יְהוָה» side by side. The Mishnah cited above under the second reading speaks of the reviler («הַמְגַדֵּף אֵינוֹ חַיָּב עַד שֶׁיְּפָרֵשׁ אֶת הַשֵּׁם»), and the substitute wording the witnesses use in court («יַכֶּה יוֹסֵי אֶת יוֹסֵי») is a curse, so it joins the uttering of the name to the reviling rather than setting the uttering apart (m. Sanhedrin 7:5, library copy `sources/www.sefaria.org/api/texts/Mishnah_Sanhedrin.7.5/index.json`, read in its Hebrew). Of the witnesses cited, Philo alone sets the naming apart from the cursing and ranks it higher («τοῦ καταρᾶσθαι χεῖρον τὸ ὀνομάζειν ὑπείληφας», De vita Mosis 2.203, library copy named in section 13). The text does not decide between the readings.
 - **D05. Deut 12:5, 11 "to put his name there", "to make his name dwell there".**
   - YHWH is present at the place in his name, while he himself is in heaven: 1 Kgs 8:27-30, 43 sets the name in the house and YHWH hearing "in heaven, the place of your dwelling";
   - the name marks the place as his own, as a name is "called over" what one owns (the same passages use «נִקְרָא שֵׁם עַל» of the house, Jer 7:10; 1 Kgs 8:43);
@@ -690,6 +691,10 @@ Each reading is stated with its support; none is decided here except where the t
   - to profane it by the theft;
   - to swear falsely by it, as the Greek reads «καὶ ὀμόσω τὸ ὄνομα τοῦ θεοῦ».
   P135.
+- **D12. Matt 28:19 «εἰς τὸ ὄνομα τοῦ πατρὸς καὶ τοῦ υἱοῦ καὶ τοῦ ἁγίου πνεύματος».** *Added in review 1 by d03 (2027-01-02).* What the singular «τὸ ὄνομα» says:
+  - one name borne by the Father, the Son and the Holy Spirit: the noun is singular and governs all three genitives (P312; O12);
+  - a singular noun over coordinated genitives, which of itself does not say that the three bear one name. Support: Luke 9:26 «ἐν τῇ δόξῃ αὐτοῦ καὶ τοῦ πατρὸς καὶ τῶν ἁγίων ἀγγέλων» sets one singular noun over the Son, the Father and the holy angels, and the text does not make the angels share one glory with the Father; Matt 28:19 names the three and does not say which name, or what the name is. A Greek grammar on the article and noun with coordinated genitives would inform the construction (citation needed; none is in the library).
+  The text leaves it open. P312, with O12, which states the first reading as its heading.
 
 ## 9. Observations (perceived from the text; not links)
 
