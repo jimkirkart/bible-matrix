@@ -67,3 +67,46 @@ H1-H10 are sound. Each rests on wording correctly quoted, and each states its op
 H10 (passages of U0052 and U0519 linked to U0198 as well) should be decided with rv2-d01-001 and with d01 rule 4 ("one member or word of a formula that another concept holds as a whole, is not a basis").
 
 **Count for U0198: corrections 3; readings added 1; register entries 1.**
+
+---
+
+## U0115. The kinsman-redeemer, redemption and release in the jubilee
+
+**What I read.**
+- The entry (concept list 55, with U0171 at 55.1).
+- `concepts/U0115/record.md` (36 passages, sections 1-9), `notes-s-U0115.md` and `handed-on.jsonl` (U0115.H01-H05), in full.
+- The 24 queue lines of phase "concept study U0115" in 8 books, and the Leviticus analyst's line in `ruth/pass3/queue.jsonl`.
+- In Hebrew: Lev 25:1-55 and 27:1-34 in full; Ruth 2:19-4:17; Num 5:5-10; 36:1-9; Jer 32:6-15; 34:8-22; Ezek 7:10-13; 11:14-17; 46:16-18; Isa 61:1-3; Neh 5:1-13; and the passages the record sets apart, enough of them to judge its line (Exod 21:2-8; Deut 15:12; Isa 58:6; Prov 23:10-11 with 22:22-23 and Jer 50:34; 1 Kgs 16:11).
+- In Greek: Luke 4:16-21.
+- The Greek Old Testament readings the record cites, in Rahlfs (Lev 25:10, 25; Num 5:8; Ruth 2:20; 4:4, 5, 14; Ezek 7:12-13; 11:15; Jer 39:7-8).
+- The link records named in section 5: Isa.61.1a>P3-L1, Neh.L.new.9, Jer.P3.L.174, Ezek.46.16a>L0 and Ruth.4.3a>L0. Each stands as the record says.
+
+All the quotations stand in the edition. The quotations that the strict check did not find are of two kinds:
+- those that run over a verse break;
+- the ketiv/qere forms, which the record marks as its Editions section says («ketiv ⟨qere: …⟩»).
+The word counts of section 3 were checked by reading. They are right for גֹּאֵל, for גְּאֻלָּה and for the verb in Ruth 3:13; 4:4, 6. Every queued span lies within its passage. The tests of section 1 are applied to every passage in section 2, and the passages within the entry's range that fail them are set apart and handed on (H04), as the first review's point requires. Isa 61:1-2 and Luke 4:18-21 keep the first hearers apart from what Luke 4:21 says was fulfilled. The outside readings of Josephus (English only, and said to be so) and Tobit are recorded and tested against the wording, and they are not followed. The signature for Ruth is the analyst's first under any of its study names.
+
+### Plainly wrong (corrected)
+
+1. **Q01, the link Ezek 7:13 → Lev 25:27-28** (section 5; D09; section 9).
+   - The study queued a link (allusion) from Ezek.7.10a to Lev.25.25a. Its record says that the reading it rests on is open (D09 (a) against (b)).
+   - The council's d10 rule 3: "Where a link would rest on one reading of a passage that the text leaves open, the link is not made while the reading is open. The relation is recorded as an observation beside the divergent reading."
+   - The two ends also share only the common words «מִמְכָּר» and שׁוּב. No run of words or mark of citation points to Lev 25 in particular (d01 rule 2).
+   - Corrected: Q01 is withdrawn by a line appended to `ezekiel/queue.jsonl`. The line asks for an observation with the wording at both ends and both readings. The record is marked at P32, in the table of section 5, at D09 and at Q01. The earlier wording is kept.
+2. **Section 3, the Qal of גאל: Lev 25:33 missing.** «וַאֲשֶׁר יִגְאַל מִן־הַלְוִיִּם» stands in a counted passage (P06). It is the one Qal of the chapter that the list of the verb's uses leaves out. Added and marked, and who its subject is was left to the word study. No queue line is needed.
+
+### Left open by the text (readings added)
+
+None. The record states each open reading with its support (D01-D14).
+
+### Other findings (dispute register)
+
+- **rv2-d01-002.** Ezek 7:10-13 is counted, and linked to the concept, on reading D09 (a). The record keeps that reading open and does not hand it on (d01 rules 1 and 4).
+
+### The matters the study handed on
+
+H01-H05 are sound. Each states its passages in words correctly quoted, and gives both options.
+- H02 should be read with d01 rule 4 ("a concept is never read into a word simply because the word occurs"). The study counts Jer 34:8-20 by the word «דְּרוֹר» alone ("the word only"). The release kept there is the seventh year's (34:14, from Deut 15:12), and the record says so. Whether the words of Lev 25:10, taken up by Jeremiah (the held link Jer.34.8a>L0), bring the passage into this concept is part of what H02 asks. So it is not entered again.
+- H03 (Prov 23:10-11) rightly leaves the referent of «גֹּאֲלָם» open, against U0255.
+
+**Count for U0115: corrections 2; readings added 0; register entries 1.**

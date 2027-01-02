@@ -218,7 +218,7 @@ Thirty-six passages are counted in eight books. The test each passage meets is g
 - **P32. Ezek 7:10-13** (Ezek.7.10a; not merged).
   - Text: «הַקּוֹנֶה אַל־יִשְׂמָח וְהַמּוֹכֵר אַל־יִתְאַבָּל ... כִּי הַמּוֹכֵר אֶל־הַמִּמְכָּר לֹא יָשׁוּב וְעוֹד בַּחַיִּים חַיָּתָם» ("let the buyer not rejoice nor the seller mourn ... for the seller shall not return to what was sold, though they be yet alive", 7:12-13).
   - Described (b). Returning to what was sold is what the jubilee gives: «וְהָיָה מִמְכָּרוֹ ... עַד שְׁנַת הַיּוֹבֵל וְיָצָא בַּיֹּבֵל וְשָׁב לַאֲחֻזָּתוֹ» (Lev 25:28). In the day of wrath there will be no such return.
-  - The reading is open (section 7, D09). No link is held, and one is queued (Q01).
+  - The reading is open (section 7, D09). No link is held, and one is queued (Q01). *Corrected in review 2 by d01, 2027-01-02: Q01 is withdrawn, and the relation is an observation (section 9).*
   - LXX differs: «ὁ κτώμενος πρὸς τὸν πωλοῦντα οὐκέτι μὴ ἐπιστρέψῃ» ("the buyer shall no more return to the seller").
 - **P33. Ezek 11:14-16** (Ezek.11.14a; not merged).
   - Text: «בֶּן־אָדָם אַחֶיךָ אַחֶיךָ אַנְשֵׁי גְאֻלָּתֶךָ וְכָל־בֵּית יִשְׂרָאֵל כֻּלֹּה אֲשֶׁר אָמְרוּ לָהֶם יֹשְׁבֵי יְרוּשָׁלִַם רַחֲקוּ מֵעַל יְהוָה לָנוּ הִיא נִתְּנָה הָאָרֶץ לְמוֹרָשָׁה» (11:15).
@@ -288,6 +288,7 @@ Each was read in context. None meets the tests of section 1, or the entry exclud
   - Of the kinsman: Lev 25:25, 48-49; Ruth 3:13 (×4); 4:4 (×5), 6 (×3).
   - Of the seller himself: Lev 25:26, 49.
   - Of the one who vowed: Lev 27:13, 15, 19, 20, 31.
+  - *Added in review 2 by d01, 2027-01-02:* of a Levite's house, Lev 25:33 «וַאֲשֶׁר יִגְאַל מִן־הַלְוִיִּם» (in P06). It was missing from this list. The verse is in a counted passage and uses the Qal of the verb for the redemption of a house; whether its subject is the Levite or another who buys back from the Levites is for the word study.
   - Niphal «יִגָּאֵל» / «נִגְאָל»: Lev 25:30, 49, 54; 27:20, 27, 28, 33.
   - The Ketiv «לגאול־לִי» / qere «לִגְאָל־לִי» is at Ruth 4:6.
 - **«גֹּאֵל», the kinsman with the right**: Lev 25:25, 26; Num 5:8; Ruth 2:20; 3:9, 12 (×2); 4:1, 3, 6, 8, 14.
@@ -366,7 +367,7 @@ Links point from the later text to the earlier. Each was checked in the matrix, 
 | Jer 32:7-8 (Jer.32.6b) | Lev 25:25 | «כִּי לְךָ מִשְׁפַּט הַגְּאֻלָּה לִקְנוֹת» / «וּבָא גֹאֲלוֹ הַקָּרֹב אֵלָיו וְגָאַל» | held, Jer.P3.L.174; span of Lev 25:49 to be added (Q03) |
 | Jer 34:8 (Jer.34.8a) | Lev 25:10 | «לִקְרֹא לָהֶם דְּרוֹר» / «וּקְרָאתֶם דְּרוֹר» | held, Jer.34.8a>L0 |
 | Jer 34:14 (Jer.34.12a) | Deut 15:12 | «מִקֵּץ שֶׁבַע שָׁנִים תְּשַׁלְּחוּ» / «וּבַשָּׁנָה הַשְּׁבִיעִת תְּשַׁלְּחֶנּוּ» | held, Jer.34.12a>L0 (U0407) |
-| Ezek 7:13 (Ezek.7.10a) | Lev 25:27-28 | «כִּי הַמּוֹכֵר אֶל־הַמִּמְכָּר לֹא יָשׁוּב» / «וְהָיָה מִמְכָּרוֹ ... וְשָׁב לַאֲחֻזָּתוֹ» | missing; queued (Q01), reading open (D09) |
+| Ezek 7:13 (Ezek.7.10a) | Lev 25:27-28 | «כִּי הַמּוֹכֵר אֶל־הַמִּמְכָּר לֹא יָשׁוּב» / «וְהָיָה מִמְכָּרוֹ ... וְשָׁב לַאֲחֻזָּתוֹ» | missing; queued (Q01), reading open (D09). *Corrected in review 2 by d01, 2027-01-02: an observation, not a link; Q01 withdrawn (section 9).* |
 | Ezek 46:17 (Ezek.46.16a) | Lev 25:10 | «עַד־שְׁנַת הַדְּרוֹר וְשָׁבַת לַנָּשִׂיא» / «וּקְרָאתֶם דְּרוֹר ... וְשַׁבְתֶּם» | held, Ezek.46.16a>L0 |
 | Neh 5:8 (Neh.5.6a) | Lev 25:47-48 | «קָנִינוּ אֶת־אַחֵינוּ ... הַנִּמְכָּרִים לַגּוֹיִם» / «וְנִמְכַּר לְגֵר תּוֹשָׁב ... אֶחָד מֵאֶחָיו יִגְאָלֶנּוּ» | held, Neh.L.new.9 |
 | Luke 4:18-19 (Luke.4.16b) | Isa 61:1-2 | «κηρύξαι αἰχμαλώτοις ἄφεσιν ... κηρύξαι ἐνιαυτὸν κυρίου δεκτόν» / LXX «κηρύξαι αἰχμαλώτοις ἄφεσιν ... καλέσαι ἐνιαυτὸν κυρίου δεκτὸν» | held, Luke.4.16b>L2 |
@@ -418,6 +419,7 @@ Links point from the later text to the earlier. Each was checked in the matrix, 
   - (a) The jubilee's return of the sold holding will not come. Support: the words «מִמְכָּר» and «שׁוּב» of Lev 25:27-28, in a priest-prophet who uses Leviticus throughout. This is the study's reading, and it is why the passage is counted.
   - (b) The seller will not live to recover his sale, because all perish alike. Support: «וְעוֹד בַּחַיִּים חַיָּתָם» and «כִּי חָרוֹן אֶל־כָּל־הֲמוֹנָהּ» (7:12), without a word of the jubilee.
   - LXX «ὁ κτώμενος πρὸς τὸν πωλοῦντα οὐκέτι μὴ ἐπιστρέψῃ» differs from both. The link is queued with both readings (Q01).
+  - *Corrected in review 2 by d01, 2027-01-02:* the link is withdrawn while the reading is open, and the relation to Lev 25:27-28 stands as an observation with the wording above (section 9, Q01). Whether the passage is counted on reading (a) is entered in the dispute register (rv2-d01-002).
 - **D10. Ezek 11:15 «אַנְשֵׁי גְאֻלָּתֶךָ».**
   - MT: "the men of your redemption", the kin who share Ezekiel's right of redemption.
   - LXX (Rahlfs): «οἱ ἄνδρες τῆς αἰχμαλωσίας σου», "the men of your captivity".
@@ -449,6 +451,7 @@ Appended to the book queues with phase "concept study U0115".
 
 Link and record lines:
 - **Q01** ezekiel, Ezek.7.10a: add a link (allusion) to Lev 25:27-28 (Lev.25.25a), with readings D09 (a) and (b) and the LXX.
+  - *Corrected in review 2 by d01, 2027-01-02.* The earlier wording is kept above. Q01 is withdrawn by a line appended to `ezekiel/queue.jsonl` (phase "review 2 of the concept studies"), and the relation is recorded as an observation. Reasons: (1) the link rests on reading D09 (a), which the record itself keeps open. The council's rule is that "where a link would rest on one reading of a passage that the text leaves open, the link is not made while the reading is open" (decisions-review1-d10, rule 3). (2) The two ends share only the common words «מִמְכָּר» and שׁוּב, and no run of words or mark of citation points to Lev 25 in particular (decisions-review1-d01, rule 2; d10, rule 1).
 - **Q02** ezekiel, Ezek.11.14a: a word-sense note on «אַנְשֵׁי גְאֻלָּתֶךָ» (11:15), the kin of the right of redemption, with the LXX reading «τῆς αἰχμαλωσίας σου» (D10).
 - **Q03** jeremiah, Jer.32.6b: add to Jer.P3.L.174 the span Lev 25:49 «אוֹ־דֹדוֹ אוֹ בֶן־דֹּדוֹ יִגְאָלֶנּוּ» beside Jer 32:8-9 «חֲנַמְאֵל בֶּן־דֹּדִי».
 - **Q04** jeremiah, Jer.32.6b: record the Greek of LXX Jer 39:7-8 (D11).
