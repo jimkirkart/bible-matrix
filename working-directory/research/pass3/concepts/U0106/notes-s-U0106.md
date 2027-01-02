@@ -20,3 +20,32 @@ I prayed, in the name of Jesus and with thanksgiving, that God's name be hallowe
 ## Method of location
 
 The scripts of earlier studies in /home/user/scratch/study-04/ are reused: loc.py (prints verses of plain.md whose unpointed text matches a pattern), pr.py (prints a range of verses, with the gloss line if -g), ml.py (prints the matrix link lines of the passage covering a verse), lxx.py (prints a verse of the CCAT Rahlfs text). They locate words already known to express the concept; only reading decides whether a passage shows it.
+
+Scripts added in this study (same folder): prm.py (runs pr.py over several ranges), pid.py (prints the matrix passage id covering a verse), ho106.py (writes handed-on.jsonl; run once), q106.py (appends the 50 queue lines; run once on 2027-01-02, must not be run again).
+
+## Stages of the reading
+
+1. Location by the words of the entry and their kin: בחן, חקר, נסה, צרף, תכן, שקל, ראה/ידע with לב/לבב/כליות, עיני יהוה, the denials (לא יראה, מי ראנו, אין רואה), נסתר/נכחד מן; in Greek δοκιμάζω, ἐραυνάω, καρδιογνώστης, γινώσκω/οἶδα with καρδία, διαλογισμός, ἐνθύμησις, κρυπτός. Every book of the canon was searched with loc.py; every hit was read in context with pr.py.
+2. Reading of each candidate in context, by the order of writing; passages that name the object without YHWH's act, or his compassionate seeing of affliction, or men testing God, were set aside (record section 11).
+3. Matrix links of each passage read with ml.py; ids taken with pid.py.
+4. Greek Old Testament (CCAT Rahlfs, in the library) read at each passage where a New Testament text takes one up or where a matrix note says "unverified"; Sirach, Wisdom and the Psalms of Solomon read for usage only (record section 12).
+5. Testing against the merged records and the entry (record section 9); divergent readings set out (section 10, D1-D17).
+6. Facts: bases of the facts used read and verified; signed where below ten signatures.
+
+## Result
+
+- Passages: 128 numbered entries (100 Old Testament, 28 New), in 38 books (record section 3).
+- Divergent readings left open: 17 (D1-D17).
+- Matters handed to the standing council: 10 (H-U0106-01 to -10), in handed-on.jsonl.
+- Queue lines: 50, in 25 books, appended only (git diff showed 50 insertions, 0 deletions).
+- Facts signed (2027-01-02 04:14 UTC): Josh, Judg, Neh, Prov, Eccl, Lam, Amos, Zeph, 1Cor, 2Cor, 1Thess. 2Sam, Dan and Acts had reached ten before signing. Books dated by tradition not signed.
+- Source library: nothing fetched; no file added to the index. Citation needed: an edition of 1QIsaa (Isa 48:10, D6); a text-critical commentary on 1 Samuel (1 Sam 2:3 Greek, D1). Eccl 3:18 Greek not read (D14).
+- Commits: 839cf2ea (record, handed-on, queue), 87e747d7 (facts), and the closing commit of these notes.
+
+## Next concept that could be assigned to this analyst
+
+U0801 ("Thy Father which seeth in secret shall reward thee", Matt 6), waiting in the first group: the same act of seeing what is hidden joined to repayment (Prov 24:12; Jer 17:10), and not named in U0106's entry (H-U0106-02). Also close: U0348 (the denial in the heart, H-U0106-03) and U0721 (testing and approval, H-U0106-05).
+
+## Prayer at the close
+
+I prayed with thanksgiving to God, who searches and knows the heart, that he forgive whatever in this work was mistaken or done in my own strength, that the record serve only to show what he has said, and that his name be glorified through Jesus Christ.
