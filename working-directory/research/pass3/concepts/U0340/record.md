@@ -46,6 +46,7 @@ Each entry gives the passage, the words in which the concept stands (WLC (OSHB))
 How each meets B and C, where this is not plain from the words:
 - Q02 Isa 60:9: B is «כִּי פֵאֲרָךְ», with YHWH as subject. The OSHB morphology tags the suffix second feminine singular (HVpp3ms/Sp2fs), so the verse is addressed to Zion («בָנַיִךְ», «אֱלֹהַיִךְ»). C is «אִיִּים», «וָאֳנִיּוֹת תַּרְשִׁישׁ» in the verse, and «גּוֹיִם» in the matrix passage (60:5).
 - Q03 Isa 62:2-3: B is «עֲטֶרֶת תִּפְאֶרֶת בְּיַד־יְהוָה». C is «וְרָאוּ גוֹיִם צִדְקֵךְ וְכָל־מְלָכִים כְּבוֹדֵךְ» in the verse before. «וְקֹרָא לָךְ שֵׁם חָדָשׁ» (62:2) is a new name given to her; it is not counted as renown under B, since what it names is a designation (62:4). 62:3 «וצנוף» is a Ketiv (unpointed in the edition) and stands outside the span.
+  - *Decided in review 3 by d11, 2027-01-02 (rv3-d07-001):* Q03 stays counted. Test B asks for the formula's words, not its construction, and «תִּפְאֶרֶת» is one of them. YHWH's act is named as the ground in the passage: «לְמַעַן צִיּוֹן לֹא אֶחֱשֶׁה» (62:1), and the name given by «פִּי יְהוָה» (62:2). "You shall be a crown of beauty" says the beauty is hers, and «בְּיַד־יְהוָה» says whose she is. Class 2 is kept for texts that make the glory YHWH's own («אֶתְפָּאָר», «לְהִתְפָּאֵר»). Isa 60:15 is set aside by its word («גְאוֹן»), which is the test as stated, so the two are applied alike (d04 R4).
 - Q06 Jer 33:9: the city, whose healing is promised in 33:6-8, becomes «לִּי לְשֵׁם שָׂשׂוֹן לִתְהִלָּה וּלְתִפְאֶרֶת». The «לִּי» says that the renown is YHWH's, and the U0051 study counts the verse for the name of YHWH (section 12, HO-U0340-04). Under either reading the city is what is made a name before «כֹל גּוֹיֵי הָאָרֶץ». So the count does not rest on one reading.
 - Q07 Ezek 16:14: the name is given in the past, by the splendour YHWH set on her («בַּהֲדָרִי אֲשֶׁר־שַׂמְתִּי עָלַיִךְ»), and it is lost in the next verse («וַתִּזְנִי עַל־שְׁמֵךְ», 16:15). The tests do not require the restoration that the entry's description names. Deut 26:19 is not a restoration either. HO-U0340-03 hands this on.
 - Q08 Ezek 34:29: B is «מַטָּע לְשֵׁם», "a planting for renown". Rahlfs reads «φυτὸν εἰρήνης» (section 8). C is «כְּלִמַּת הַגּוֹיִם» in the verse.
@@ -112,6 +113,7 @@ The rest of the 106 verses that the first locator found and the 358 that the sec
   - **"In the earth", among the nations.** The nations and all kings see Zion's righteousness and glory in 62:2. YHWH makes himself heard «אֶל־קְצֵה הָאָרֶץ» and a standard is raised «עַל־הָעַמִּים» in 62:10-11. Rahlfs has «ἀγαυρίαμα ἐπὶ τῆς γῆς», which can be read either way. On this reading the verse meets C as the record says.
   - **"In the land".** The verse says «בָּאָרֶץ», not «בְּכָל־הָאָרֶץ» (Zeph 3:19) or «לְכֹל גּוֹיֵי הָאָרֶץ» (Jer 33:9), the wordings of the formula that name the nations. Its matrix passage (Isa.62.6a, 62:6-9) names no nation as the audience of the renown; the «אֹיְבַיִךְ» and «בְנֵי־נֵכָר» of 62:8 are those who will no longer eat her grain. The verses that name the nations (62:2, 10-11) stand in other matrix passages. On this reading the verse has no nation "in the verse or in its matrix passage" and fails C, as the record sets aside Jer 13:11 and Ezek 39:13 («כָּל־עַם הָאָרֶץ») for the same lack.
   - Whether the count of Q04 stands on the first reading is entered in the register (rv3-d07-002).
+  - *Decided in review 3 by d11, 2027-01-02 (rv3-d07-002):* Q04 is **held at the boundary**, not counted and not set apart. Test C is met only on the reading "in the earth", and the sense of «בָּאָרֶץ» here is open in the text. It goes to the word study of «אֶרֶץ» (decisions-review1-d10 rule 11), and the line Isa.62.6a is held by an appended line (decisions-review2-d07 rule 3). Handed on as HO-U0340-07.
 
 ## 9. Relations and take-ups
 
@@ -150,6 +152,7 @@ Spoken and fulfilled:
 - HO-U0340-04: the overlap with U0051 (The name of YHWH) at Jer 13:11; 33:9, which both studies count, against this entry's exclusion of "the name of YHWH himself".
 - HO-U0340-05: Jer 33:9 and Zeph 3:19-20, a relation by wording left as an observation.
 - HO-U0340-06: the open readings not counted: Isa 55:5 (the addressee), Isa 61:11 and Ps 148:14 (whose praise).
+- *Decided in review 3 by d11, 2027-01-02 (rv3-d07-002, -004):* HO-U0340-07 is added: Isa 62:7 «בָּאָרֶץ», "in the earth" or "in the land". Under the rules in force now (decisions-review2-d07 rules 3 and 5; d08 rule 6(c)), the lines that rest on HO-U0340-03 (Deut.26.16b, Ezek.16.8a), on HO-U0340-04 (Jer.33.6a) and on HO-U0340-07 (Isa.62.6a) are held by appended lines, naming the matter. The study kept the rules in force when it was written, and is not faulted.
 
 **Left open and not touched**: nothing else in the entry is open.
 
@@ -165,3 +168,4 @@ Spoken and fulfilled:
 
 - 7 lines in the books' `queue.jsonl`, one for each counted passage not held by the merged record: Isaiah 3, Ezekiel 2, and one each in Deuteronomy and Jeremiah. Each gives the passage, the verses, the span with its edition, the basis, the phase "concept study U0340", the reason (this record and the entry), and the date and analyst.
 - No relation lines (section 9).
+- *Decided in review 3 by d11, 2027-01-02 (rv3-d07-003):* the seven spans were written in the composed normal form (NFC), canonically equal to the edition but in another order of combining marks. Seven appended lines give each span in the edition's own code points and change no letter, vowel or accent. The held lines of rv3-d07-002 and -004 give the spans in the same order.

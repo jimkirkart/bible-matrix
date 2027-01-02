@@ -57,6 +57,7 @@ The concept holds as the list states it. The study adds these findings:
 The tests were written from the entry before the count. Two refinements came from reading, and both are applied alike to every passage:
 - the acquiring (קנה, Exod 15:16) and the goods given (Exod 3:21) were added to (a);
 - (b) was limited to the judgments the text sets as means.
+  - *Decided in review 3 by d11, 2027-01-02 (rv3-d07-006; the earlier wording is kept above):* the refinement is read by what the study states it set aside: plague accounts "whose own words name neither the bringing out nor the judgment as done for Israel". So (b) counts a text that names what God did in or to Egypt, as a whole, as his deed for Israel or against Egypt, or the deed at the sea. It sets aside the plagues told only as steps of the demand and the hardening (U0056, U0058). So Num 14:22 (P077), Deut 29:1 (P115), Josh 9:9 (P120) and 1 Sam 4:8 (P128) stay counted, and Exod 10:2, Deut 34:11 and Ps 105:27 go alike. Deut 1:30 (P088) is different: «כְּכֹל אֲשֶׁר עָשָׂה אִתְּכֶם בְּמִצְרַיִם» is the standard of a comparison said of another deed, YHWH's fighting in the land. It falls in the study's own class "used only as the standard of a comparison" (decisions-review2-d08 rule 3), and is set apart and kept as an observation. Its line is withdrawn.
 
 Not counted:
 - **Time phrases with Israel as subject**, such as "since the day they went out of Egypt". God is not named as actor in them. Passages set apart for this reason: Exod 13:18; 14:8; Num 1:1; 9:1; 11:20; 22:5, 11; 26:4; 32:11; 33:38; Deut 4:45; 9:7; 11:10; 16:6; 23:5; 24:9; 25:17; 29:15; Josh 5:4-6; 24:32; Judg 11:13, 16; 19:30; 1 Sam 15:2, 6; 1 Kgs 6:1; 8:9; 2 Kgs 21:15; 2 Chr 5:10; 20:10; Jer 7:25; Hag 2:5; Heb 11:22, 29; 1 Cor 10:1-2. Where God is the actor ("since the day I brought them up", 1 Sam 8:8; 2 Sam 7:6; 1 Kgs 8:16; Jer 11:7), the passage is counted.
@@ -79,6 +80,7 @@ Not counted:
   - The sons of Asaph served on after David (2 Chr 29:30; Ezra 2:41), so the heading gives David's time as the earliest placement, not a fixed one.
   - Ps 74:7 «שִׁלְחוּ בָאֵשׁ מִקְדָּשֶׁךָ» may set that psalm later. Its passages are undetermined in any case (D02).
 - Ps 105 and 106 are placed in David's day by 1 Chr 16:8-22 and 16:34-36, which give their words as sung «בַּיּוֹם הַהוּא» (16:7). Ps 106:47 «וְקַבְּצֵנוּ מִן־הַגּוֹיִם» stands also in 1 Chr 16:35, so it does not by itself set the psalm after the exile.
+  - *Decided in review 3 by d11, 2027-01-02 (rv3-d07-007; the earlier wording is kept above):* 1 Chr 16 places only the words it gives: Ps 105:1-15 (16:8-22) and Ps 106:1, 47-48 (16:34-36). The rest of each psalm has no heading, and its content gives no time, so it is not placed. P145-P149 (Ps 105:27, 37, 43; 106:10, 21) are to be read as placed with the psalms whose time is open, though they stand in the table below, and no link direction rests on their place (decisions-review1-d01 rule 3; d07 R2).
 - Ps 66, 114, 135 and 136 have no heading that places them. Their content gives only a lower bound: the crossing of the sea and the river (66:6; 114:3), and the house of YHWH in Jerusalem (135:2, 21). They are listed apart in section 2, and no link direction is drawn from their place.
 
 ## 2. Passages, in the order of writing
@@ -109,6 +111,8 @@ The six Leviticus passages named for Lev.P3.concept.16 are counted and have conc
 | P002 | Gen.46.2a | Gen 46:4 | «אָנֹכִי אֵרֵד עִמְּךָ מִצְרַיְמָה וְאָנֹכִי אַעַלְךָ גַם־עָלֹה» | a | promised: I will go down with you to Egypt and I will surely bring you up; the referent is open (D01) | undetermined; concept link held (D01) |
 | P003 | Gen.48.21a | Gen 48:21 | «וְהָיָה אֱלֹהִים עִמָּכֶם וְהֵשִׁיב אֶתְכֶם אֶל־אֶרֶץ אֲבֹתֵיכֶם» | a | promised: God will be with them and bring them back to the land of their fathers | counted; concept line queued (section 9) |
 | P004 | Gen.50.24a | Gen 50:24 | «וֵאלֹהִים פָּקֹד יִפְקֹד אֶתְכֶם וְהֶעֱלָה אֶתְכֶם מִן־הָאָרֶץ הַזֹּאת אֶל־הָאָרֶץ» | a | promised: God will visit them and bring them up from this land to the land sworn to the fathers (50:24-25) | counted; concept line queued (section 9) |
+
+*Decided in review 3 by d11, 2027-01-02 (rv3-d07-005; the earlier wording is kept above):* **P003, Gen 48:21, is not counted.** «וְהֵשִׁיב אֶתְכֶם אֶל־אֶרֶץ אֲבֹתֵיכֶם» names neither a verb of test (a) nor Egypt, the house of slaves, or Egypt's hand, and the setting of the speech is no basis (decisions-review1-d01 rule 4). The act named is the return to the land. The test is applied as stated and not widened (decisions-review2-d07 rule 4). The passage stays in the timeline as the promise at the going down (section 6). Its relations (Gen.50.24a>L1; Josh.24.2b>L13) stand as recorded. The line Gen.48.21a is withdrawn by an appended line.
 
 ### Exodus
 
@@ -245,6 +249,8 @@ The six Leviticus passages named for Lev.P3.concept.16 are counted and have conc
 | P116 | Deut.29.21a | Deut 29:24 | «עָזְבוּ אֶת־בְּרִית יְהוָה אֱלֹהֵי אֲבֹתָם אֲשֶׁר כָּרַת עִמָּם בְּהוֹצִיאוֹ אֹתָם מֵאֶרֶץ מִצְרָיִם» | a | named as ground of the judgement: they forsook the covenant made when he brought them out | counted; concept line queued (section 9) |
 | P117 | Deut.34.10a | Deut 34:11 | «לְכָל־הָאֹתוֹת וְהַמּוֹפְתִים אֲשֶׁר שְׁלָחוֹ יְהוָה לַעֲשׂוֹת בְּאֶרֶץ מִצְרָיִם לְפַרְעֹה וּלְכָל־עֲבָדָיו וּלְכָל־אַרְצוֹ» | b | named: the signs and wonders YHWH sent Moses to do in Egypt (34:10-12) | counted; concept line queued (section 9) |
 
+*Decided in review 3 by d11, 2027-01-02 (rv3-d07-006):* **P088, Deut 1:30, is set apart** as the standard of a comparison (section 1, test (b)). It is kept as an observation of how the deed was recalled, and the line Deut.1.29a is withdrawn by an appended line. The held link Acts.13.16b>L1 (section 5) is not touched. P077, P115 and the other passages of (b) stay counted.
+
 ### Joshua
 
 | No. | Passage | Verse | Span (WLC (OSHB)) | Test | What the text does | Standing |
@@ -321,6 +327,12 @@ The six Leviticus passages named for Lev.P3.concept.16 are counted and have conc
 | P157 | Hos.12.10a | Hos 12:10 | «וְאָנֹכִי יְהוָה אֱלֹהֶיךָ מֵאֶרֶץ מִצְרָיִם» | a | named: I am YHWH your God from the land of Egypt; the sense of the phrase without a verb is open (D07) | undetermined; concept link held (D07) |
 | P158 | Hos.12.13a | Hos 12:14 | «וּבְנָבִיא הֶעֱלָה יְהוָה אֶת־יִשְׂרָאֵל מִמִּצְרָיִם» | a | named: by a prophet YHWH brought Israel up from Egypt (12:13-14) | counted; concept line queued (section 9) |
 | P159 | Hos.13.4a | Hos 13:4 | «וְאָנֹכִי יְהוָה אֱלֹהֶיךָ מֵאֶרֶץ מִצְרָיִם וֵאלֹהִים זוּלָתִי לֹא תֵדָע וּמוֹשִׁיעַ אַיִן בִּלְתִּי» | a | named as ground of the claim: no god but me, no saviour beside me; the sense of the phrase without a verb is open (D07) | undetermined; concept link held (D07) |
+
+*Decided in review 3 by d11, 2027-01-02 (rv3-d07-005; the earlier wording is kept above):* **P155, Hos 11:1, is undetermined**, and its concept link is held, as P157 and P159 (D07) are. The count turns on a reading the text leaves open (D12).
+- (a) "Out of Egypt I called my son": a call out of Egypt, which is God's act of bringing out as the study applies test (a) to D07 (the act named, whatever the verb).
+- (b) "From Egypt on I called to my son": «מִמִּצְרַיִם» a phrase of time, as in 12:10 and 13:4 «מֵאֶרֶץ מִצְרָיִם», and the calling is the one continued in 11:2 «קָרְאוּ לָהֶם».
+
+The line Hos.11.1a is held by an appended line, and the matter is handed on (H15, joined to H06). Matt 2:15 stays as recorded (D09).
 
 ### Micah
 
@@ -672,6 +684,8 @@ The other rows agree with the Pass 3 records. Reason: the points of the first re
 
 *Corrected in review 3 by d07, 2027-01-02.* **The direction of Isa.63.10a>L1 (Isa 63:10 → Ps 78:40) is not fixed by the texts.** The row gives as its basis that Ps 78 "is placed by its heading ... in David's time, before Isaiah". But section 1 says of the heading «לְאָסָף» that "the heading gives David's time as the earliest placement, not a fixed one", since the sons of Asaph served after David (2 Chr 29:30; Ezra 2:41). An earliest placement cannot set the psalm before Isaiah. The Isaiah analyst records the direction of this link as "Unsettled: the psalm's heading does not date it, and the reference of facts sets Psalms from 1446 BC to an open end, overlapping Isaiah (Isa.P3.H02; Ps.P3.H22)". The direction of this row is to be read as "not fixed by the texts: the heading of Ps 78 gives only an earliest placement; the Isaiah record holds it unsettled". The row for Isa.63.10a>L2 (→ Ps 106:9), which rests on 1 Chr 16:34-36, is entered in the register of review 3 (rv3-d07-007) and not changed here. Reason: decisions-review1-d01, rule 3, and d07 R2 (a direction between overlapping books only on a basis the texts give); d04 R3 (one record, one judgement). No queue line is required: the Isaiah record already holds the direction unsettled.
 
+*Decided in review 3 by d11, 2027-01-02 (rv3-d07-007):* **the direction of Isa.63.10a>L2 (Isa 63:13 → Ps 106:9; row P163) is not fixed by the texts.** 1 Chr 16 gives Ps 106:1, 47-48, not 106:9, so it does not place the verse of the link before Isaiah. The row is to be read as "not fixed by the texts: 1 Chr 16 places only the verses it gives; the Isaiah record holds it unsettled", as the Isaiah record has it (decisions-review1-d04 R3).
+
 ## 6. Timeline
 
 The sequence the texts give, with the passages of section 2:
@@ -729,6 +743,10 @@ No matter below is closed by this study. Each is handed on (section 10).
   - (a) The verb of the formula is understood: "who brought you out" (Exod 20:2). Support: LXX «ἀνήγαγόν σε ἐκ γῆς Αἰγύπτου» in both verses. The held links Hos.12.10a>L0 and Hos.13.4a>L1 run to Exod 20:2.
   - (b) A phrase of time: "your God since the land of Egypt", as «מִמִּצְרַיִם וְעַד־הֵנָּה» in Num 14:19.
   - Reading lines are queued (section 9; H06).
+- **D12. Hos 11:1 «וּמִמִּצְרַיִם קָרָאתִי לִבְנִי»** (P155). *Added in review 3 by d11, 2027-01-02 (rv3-d07-005).*
+  - (a) A call out of Egypt: counted under (a). Support: LXX (Rahlfs) «ἐξ Αἰγύπτου μετεκάλεσα τὰ τέκνα αὐτοῦ»; Matt 2:15 «Ἐξ Αἰγύπτου ἐκάλεσα τὸν υἱόν μου»; 11:1a «כִּי נַעַר יִשְׂרָאֵל וָאֹהֲבֵהוּ», the beginning of the people.
+  - (b) A phrase of time, "from Egypt on I called to my son": not counted. Support: Hosea's «מֵאֶרֶץ מִצְרָיִם» of time beside «אָנֹכִי יְהוָה אֱלֹהֶיךָ» (12:10; 13:4, D07); «קָרְאוּ לָהֶם» (11:2), the calls that Israel left.
+  - Held, with the line on Hos.11.1a (H15, joined to H06).
 - **D08. Jude 5 «⸀Ἰησοῦς»** (P193, counted).
   - SBLGNT, with NA28: Ἰησοῦς. WH and Treg: κύριος. NIV and RP: ὁ κύριος. NA27: ὁ κύριος ἅπαξ (the SBLGNT apparatus).
   - The count does not turn on the reading: on every reading the Lord saved a people out of Egypt.
@@ -769,6 +787,8 @@ All lines carry the phase "concept study U0055". In all, 178 lines were appended
   - Deut.21.1b: the Greek addition «ἐκ γῆς Αἰγύπτου» (D05).
   - Ps.81.2a: the Greek «ἐξελθεῖν αὐτὸν ἐκ γῆς Αἰγύπτου» and the subject of «בְּצֵאתוֹ» (D03).
 - **No new link.** No line rests on a reading this record keeps open. The nine undetermined passages have no concept line.
+- *Decided in review 3 by d11, 2027-01-02 (rv3-d07-003):* the spans of five concept lines (Num.16.12a, Judg.10.11b, Ps.77.17a, Ps.78.40a, Ps.114.3a) were written in the composed normal form (NFC), canonically equal to the edition but in another order of marks. Five appended lines give them in the edition's own code points. No word changes.
+- *Decided in review 3 by d11, 2027-01-02 (rv3-d07-005, -006):* the line on Gen.48.21a is withdrawn, and the line on Deut.1.29a is withdrawn. The line on Hos.11.1a is held (D12, H15).
 
 Concept lines by book:
 - exodus 53, deuteronomy 24, psalms 16, numbers 12, jeremiah 9, leviticus 6;
@@ -790,6 +810,8 @@ These are in `handed-on.jsonl`, with every option and its support:
 - H12: the overlaps with U0922, U0159, U0147, U0275, U0517 and U0072.
 - H13: the direction of the held link Ps.106.6a>L0 → 1Kgs.8.46b.
 - H14 = D11, for jim.
+- H15 = D12 (Hos 11:1), joined to H06. *Added in review 3 by d11, 2027-01-02.*
+- *Decided in review 3 by d11, 2027-01-02 (rv3-d07-007):* for H13, 1 Chr 16 gives no ground for the date of Ps 106:6-12, so the direction of Ps.106.6a>L0 is not fixed by that text. H13 stays with the council as handed on.
 
 ## 11. Sources used
 

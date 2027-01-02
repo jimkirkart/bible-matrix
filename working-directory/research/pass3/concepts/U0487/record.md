@@ -70,6 +70,11 @@ These passages show a separation of righteous and wicked, or of the faithful and
 - **Gen 18:23-25.** «הַאַף תִּסְפֶּה צַדִּיק עִם־רָשָׁע»; «וְהָיָה כַצַּדִּיק כָּרָשָׁע חָלִלָה לָּךְ». Abraham pleads that the judge of all the earth will not treat the righteous as the wicked. The distinction is asked of YHWH at the judgement of Sodom, not denied by the people. Mal.concept.14 records it as an observation.
 - **Exod 11:7 and the plagues.** «לְמַעַן תֵּדְעוּן אֲשֶׁר יַפְלֶה יְהוָה בֵּין מִצְרַיִם וּבֵין יִשְׂרָאֵל». A distinction by nation, which the entry excludes.
 - **Mal 3:16 (Mal.3.16a).** «וַיִּכָּתֵב סֵפֶר זִכָּרוֹן לְפָנָיו לְיִרְאֵי יְהוָה». One group is written down, and the wicked are not named. It fails A. Who speaks in 3:16 is open (Mal.ho.6; U0509 item 6).
+- *Decided in review 3 by d11, 2027-01-02 (rv3-d07-012): three passages examined at the council's reading and not admitted.* None meets tests A and B as the study states them.
+  - **Ps 73:11-20.** «וְאָמְרוּ אֵיכָה יָדַע־אֵל» (73:11) and «אַךְ־רִיק זִכִּיתִי לְבָבִי» (73:13) come near the denial of Mal 3:14. But no day is named, and the end of the wicked is perceived by the psalmist in the sanctuary («אָבִינָה לְאַחֲרִיתָם», 73:17), not shown by YHWH to the ones who denied. It fails A and B.
+  - **Zeph 1:12-2:3.** «לֹא־יֵיטִיב יְהוָה וְלֹא יָרֵעַ» (1:12) denies that YHWH acts at all, and the words of the denial do not return on the day. Each block names one party: the day on the complacent (1:12-18), and the humble who may be hidden («אוּלַי», 2:3). It fails A and B.
+  - **Job 21:15, 30.** The saying of the wicked is reported within Job's dispute, and Job's own denial of the distinction (21:30) is not answered by a day shown by YHWH. It fails A and B.
+  - The finding that the concept is shown only in Malachi stands for the passages read, now including these three. Item 1 stays open, **for jim**.
 
 ### Passages in tension, recorded and not harmonised
 

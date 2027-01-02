@@ -418,6 +418,10 @@ For the other 32 a concept link is queued in the book's queue.jsonl, one line ea
 
 In all, 35 lines are queued: 32 concept links, Q-L1, Q-L2 and Q-C1.
 
+*Decided in review 3 by d11, 2027-01-02 (rv3-d07-004):* under the rules in force now (decisions-review2-d07 rules 3 and 5; d08 rule 6(c)), the concept links that rest on a matter handed on are held by appended lines, naming it. On U0355.H2, these are Rom.1.21a and Eph.4.17a, which are beyond the Description's "YHWH's people": men in general, and the nations. On U0355.H4 they are Matt.13.16a, Luke.10.23a, Luke.24.13b, Luke.24.25a and Luke.24.28a. The study kept the rules in force when it was written, and is not faulted.
+
+*Decided in review 3 by d11, 2027-01-02 (rv3-d07-011):* Q-L2 stands. The Hiphil of כבד with the ears stands only at Isa 6:10 «וְאָזְנָיו הַכְבֵּד» and Zech 7:11 «וְאָזְנֵיהֶם הִכְבִּידוּ»; Isa 59:1 «וְלֹא־כָבְדָה אָזְנוֹ מִשְּׁמוֹעַ» is the Qal, of YHWH's own ear. It is borne on the same matter: Zech 7:12 names the words sent «בְּיַד הַנְּבִיאִים הָרִאשֹׁנִים». O1 stays an observation: heart, eyes and ears with knowing, seeing and hearing stand together in several places (Deut 29:3; Jer 5:21; eyes and ears in Ezek 12:2), so the wording does not point to one passage. One test, two results (decisions-review1-d10 rule 1; decisions-review2-d08 rule 1). A line on Zech.7.8b records the basis.
+
 ## 12. Passages read and not included as passages (observations)
 
 - **O1.** Isa 6:9-10 and Deut 29:3 both name heart, eyes and ears with knowing, seeing and hearing. No link is proposed: the words are common, and no text joins the two except Rom 11:8, which joins Deut 29:3 to Isa 29:10.

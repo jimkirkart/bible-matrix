@@ -49,7 +49,7 @@ The rules below are stated only where none of those answers an entry, or where t
    - *Reason:* decisions-review2-d11 S7 ("by itself or as part of the account or speech that names it"); decisions-review1-d07 R3 with decisions-review2-d05 rule 2 (a passage within an account is linked for its own words); d04 R4 (a study's test applied alike).
    - *Governs:* rv3-d04-007; rv3-d04-002 (Luke 9:31-32).
 4. **R-D. A psalm placed by a later text.**
-   - The rule: a later text that gives a psalm's words to a speaker or an occasion places the words it gives. The placement is recorded as resting on that later text, and as later disclosure if the text is in the New Testament. The rest of the psalm is placed by its own heading or content, or left unplaced.
+   - The rule: a later text that gives a psalm's words to a speaker or an occasion places the words it gives. The placement is recorded as resting on that later text, and as later disclosure if the text is in the New Testament. The rest of the psalm is placed by its own heading or content, or left unplaced. Content that joins other verses to the words placed, by naming the same persons as those words, is content in this sense (Ps 2:2, 6, 10).
    - *Reason:* decisions-review1-d01 rule 3 (heading or content); d07 R2 ("a heading or statement that places a text"); d10 rule 6 (a placement may rest on later disclosure if it says so). The later text states what it quotes, not the whole psalm.
    - *Governs:* rv3-d07-007, -008.
 5. **R-E. A link between passages on shared wording.**
@@ -191,3 +191,178 @@ Withdrawn by its reviewer. No decision.
 - **Changed.** `concepts/U0065/record.md`: a note at C40 and C41. No queue line.
 
 ---
+
+## Register review3-d07 (member d07; studies U0340, U0055, U0040, U0355, U0487, U0701)
+
+### rv3-d07-001. U0340: Isa 62:2-3 (Q03) counted under test B
+
+- **Decision.** Option 1. Q03 stays counted, and its line Isa.62.1a stands, with its span corrected under rv3-d07-003.
+- **Reason.**
+  - Test B asks for "the words ... of the formula", and «תִּפְאֶרֶת» is one of them. The construction «לְ ... לְתִפְאֶרֶת» is not among its conditions.
+  - YHWH's act is named as the ground in the passage: «לְמַעַן צִיּוֹן לֹא אֶחֱשֶׁה» (62:1), the new name «אֲשֶׁר פִּי יְהוָה יִקֳּבֶנּוּ» (62:2). The nations and kings see her glory (62:2).
+  - "You shall be a crown of beauty" says the beauty is hers, and «בְּיַד־יְהוָה» says whose she is. Class 2 is kept for the texts that make the glory YHWH's own («אֲשֶׁר־בְּךָ אֶתְפָּאָר», 49:3; «לְהִתְפָּאֵר», 60:21; 61:3).
+  - Isa 60:15 is set aside by its word («גְאוֹן»), which is the test as stated. So the two are applied alike (d04 R4; decisions-review2-d07 rule 4), and option 2's "both or neither" does not arise.
+- **Changed.** `concepts/U0340/record.md`, section 3: a note at Q03. No queue line for this entry.
+
+### rv3-d07-002. U0340: Isa 62:7 (Q04) counted under test C on «בָּאָרֶץ»
+
+- **Decision.** Option 2. Q04 is held at the boundary, and the line Isa.62.6a is held. The reading is handed on as HO-U0340-07.
+- **Reason.**
+  - Test C is met only if «בָּאָרֶץ» is "in the earth". The verse lacks «כָּל», and its matrix passage names no nation as the audience. On the other reading, "in the land", it fails as Jer 13:11 and Ezek 39:13 fail.
+  - The sense is open in the text, and it goes to the word study (decisions-review1-d10 rule 11). Under decisions-review2-d07 rule 3 the line waits.
+  - Option 3 would decide the sense by the study's test, which is not the council's to do while the word is open.
+- **Changed.**
+  - `concepts/U0340/record.md`: a note in section 8, and one in section 12.
+  - `concepts/U0340/handed-on.jsonl`: HO-U0340-07.
+  - Queue line appended: `isaiah` Isa.62.6a (held, span in the edition's order).
+
+### rv3-d07-003. U0340 and U0055: spans written in another Unicode order of marks
+
+- **Decision.** Option 2 (R-F). Twelve lines are appended, one for each span, giving it in the edition's own code points. The studies are not at fault: each span has the same letters, vowels and accents as the edition.
+- **Reason.**
+  - Decisions-review1-d10 rule 9 asks for the span "exactly as the edition stands in the project's text". The re-reading places each span by finding it in the verse.
+  - Option 1 leaves that finding to a normalising step, which nothing in the project's rules provides.
+  - The correction changes no word.
+- **How I checked.** A script looked up each word of the twelve spans in the edition, comparing in NFC, and took the edition's own form. It confirmed that every corrected span stands as written in `plain.md`. For Ps.78.40a the span runs over 78:42-43, and each part was found.
+- **Changed.**
+  - Correcting lines appended:
+    - `deuteronomy` Deut.26.16b;
+    - `isaiah` Isa.60.4a, Isa.62.1a, Isa.62.6a;
+    - `jeremiah` Jer.33.6a;
+    - `ezekiel` Ezek.16.8a, Ezek.34.25b;
+    - `numbers` Num.16.12a;
+    - `judges` Judg.10.11b;
+    - `psalms` Ps.77.17a, Ps.78.40a, Ps.114.3a.
+  - The held lines of rv3-d07-002 and -004 give the spans in the same order.
+  - Notes in U0340 section 14 and U0055 section 9.
+
+### rv3-d07-004. Lines queued under the rules of review 1 that the rules of review 2 would hold
+
+- **Decision.** Option 2 (R-B). The lines named are held by appended lines, each naming its matter. The studies are not faulted.
+- **Reason.** See R-B. This agrees with d09 rule 1 (rv3-d01-003, -006; rv3-d05-002, -003) and d10 rule 2 (rv3-d03-001), so the queue states one standard.
+- **Changed.** Held lines appended:
+  - *U0340:*
+    - `deuteronomy` Deut.26.16b and `ezekiel` Ezek.16.8a (HO-U0340-03);
+    - `jeremiah` Jer.33.6a (HO-U0340-04);
+    - Isa.62.6a, under rv3-d07-002.
+  - *U0040:* Ps.138.1a and Ps.93.5a, under rv3-d07-009.
+  - *U0355:*
+    - `romans` Rom.1.21a and `ephesians` Eph.4.17a (U0355.H2: the Description's "YHWH's people");
+    - `matthew` Matt.13.16a and `luke` Luke.10.23a, Luke.24.13b, Luke.24.25a, Luke.24.28a (U0355.H4).
+  - *U0389:* no line is queued on the matters concerned, so nothing changes.
+  - Notes in U0340 section 12 and U0355 section 11.
+
+### rv3-d07-005. U0055: Gen 48:21 (P003) and Hos 11:1 (P155) counted under test (a)
+
+- **Decision.** Gen 48:21 under option 3, Hos 11:1 held at the boundary.
+  - **Gen 48:21 is not counted** under (a), and its line Gen.48.21a is withdrawn. It stays in the timeline as the promise, with its relations (Gen 50:24; Josh 24:6).
+  - **Hos 11:1 is undetermined**, and its line Hos.11.1a is held, alike with Hos 12:10 and 13:4 (D07). The readings are recorded as D12 and handed on as U0055.H15, joined to H06.
+- **Reason.**
+  - *Gen 48:21.* «וְהֵשִׁיב אֶתְכֶם אֶל־אֶרֶץ אֲבֹתֵיכֶם» names the return to the land, not a bringing out of Egypt. Egypt, the house of slaves and Egypt's hand are not named, and the setting of the speech is no basis (decisions-review1-d01 rule 4). The test is applied as stated (decisions-review2-d07 rule 4).
+  - *Hos 11:1.* The study applies (a) to the act named, not to a closed list of verbs: it holds Hos 12:10 and 13:4, which have no verb, as open. Read so, Hos 11:1 meets (a) if «וּמִמִּצְרַיִם קָרָאתִי לִבְנִי» is a call out of Egypt (LXX «ἐξ Αἰγύπτου μετεκάλεσα»; Matt 2:15). It fails if «מִמִּצְרַיִם» is a phrase of time, "from Egypt on I called to my son", as Hosea uses «מֵאֶרֶץ מִצְרָיִם» in 12:10 and 13:4, with the calling continued in 11:2 «קָרְאוּ לָהֶם». The text leaves both open, and like readings go alike (decisions-review2-d07 rule 3).
+  - Option 2 would widen the test by the analyst's reading, which the council does not do.
+- **Changed.**
+  - `concepts/U0055/record.md`: notes after the Genesis and Hosea tables; D12 in section 7; H15 in section 10.
+  - `concepts/U0055/handed-on.jsonl`: U0055.H15.
+  - Queue lines appended: `genesis` Gen.48.21a (withdrawn) and `hosea` Hos.11.1a (held).
+
+### rv3-d07-006. U0055: test (b) applied to passages that name the signs in Egypt
+
+- **Decision.** Option 1 for Num 14:22, Deut 29:1, Josh 9:9 and 1 Sam 4:8, whose lines stand. Another option for Deut 1:30: it is set apart as the standard of a comparison, and its line Deut.1.29a is withdrawn.
+- **Reason.**
+  - *How the refinement reads.* It is read by what the study states it set aside: plague accounts "whose own words name neither the bringing out nor the judgment as done for Israel". So (b) counts a text that names what God did in or to Egypt, as a whole, as his deed, and it sets aside the plagues told only as steps of the demand and the hardening.
+    - Num 14:22 «אֹתֹתַי אֲשֶׁר־עָשִׂיתִי בְמִצְרַיִם», Deut 29:1 «אֵת כָּל־אֲשֶׁר עָשָׂה יְהוָה ... בְּאֶרֶץ מִצְרַיִם», Josh 9:9 and 1 Sam 4:8 «הַמַּכִּים אֶת־מִצְרַיִם» each name God's deed against Egypt as a whole.
+    - Exod 10:2, Deut 34:11 and Ps 105:27 go alike (d04 R4).
+  - *Deut 1:30.* «הוּא יִלָּחֵם לָכֶם כְּכֹל אֲשֶׁר עָשָׂה אִתְּכֶם בְּמִצְרַיִם» makes the deed in Egypt the standard of another deed, YHWH's fighting in the land. That is the study's own class, "the exodus used only as the standard of a comparison said of another deed" (decisions-review2-d08 rule 3; so d10 rule 3 of review 3). It is kept as an observation.
+- **Changed.** `concepts/U0055/record.md`: a note at test (b) in section 1, and one after the Deuteronomy table. Queue line appended: `deuteronomy` Deut.1.29a (withdrawn).
+
+### rv3-d07-007. U0055: Ps 105 and 106 placed by 1 Chr 16, and the direction of Isa.63.10a>L2
+
+- **Decision.** Option 2 (R-D).
+  - Only the verses 1 Chr 16 gives are placed: Ps 105:1-15 and Ps 106:1, 47-48.
+  - The direction of Isa.63.10a>L2 (Isa 63:13 → Ps 106:9) is "not fixed by the texts", as the Isaiah record has it.
+  - For H13: 1 Chr 16 gives no ground for the date of Ps 106:6-12. H13 stays with the council as the study handed it on.
+- **Reason.**
+  - 1 Chr 16 joins parts of three psalms (105; 96; 106), so it gives selections, not whole psalms. A selection places only what it gives (decisions-review1-d01 rule 3; d07 R2).
+  - The study's record and the Isaiah record are brought to one judgement (d04 R3).
+- **Changed.** `concepts/U0055/record.md`: a note at the placement of the psalms in section 1, one after the note on Isa.63.10a>L1 in section 5, and one in section 10 (H13). No queue line.
+
+### rv3-d07-008. U0040: Ps 2 placed by Acts 4:25 and Ps 132 by 2 Chr 6:41-42
+
+- **Decision.** Option 1, within R-D.
+  - Ps 2 is placed in David's time on Acts 4:25, marked as later disclosure. Acts gives 2:1-2 to David, and 2:6 and 2:10 are joined to those verses by the psalm's own content.
+  - Ps 132 is placed by its content, no earlier than David's son (132:10-11). 2 Chr 6:41-42 agrees for 132:8-10.
+- **Reason.**
+  - A statement of Scripture that a psalm's words were spoken by David is a statement that places a text (d07 R2). Where it is in the New Testament, the placement says it rests on later disclosure (d10 rule 6).
+  - The anointed of 2:2 is the king of 2:6, and the kings of 2:2 are addressed in 2:10. That is content that places the verses with 2:1-2. In 1 Chr 16, by contrast, the verses given are a selection, with no such tie.
+  - No link direction and no concept link rests on either place.
+- **Changed.** `concepts/U0040/record.md`: a note in the header on the psalms, and notes at timeline items 3 and 4. No queue line.
+
+### rv3-d07-009. U0040: Ps 138:2 and Ps 93:5 counted on «הֵיכַל» and «בַּיִת»
+
+- **Decision.** Option 1 of the register in substance: D13 and D14 are open. Rows P46 and P339 are held at the boundary, their lines Ps.138.1a and Ps.93.5a are held, and D13 and D14 are joined to H7 as U0040.H14.
+- **Reason.**
+  - Ps 138:2 «אֶשְׁתַּחֲוֶה אֶל־הֵיכַל קָדְשְׁךָ» has the words of Jonah 2:5, 8, which the study holds open in D4.
+  - Ps 93:5 sets «לְבֵיתְךָ» beside the throne «נָכוֹן ... מֵאָז» (93:2) and YHWH «בַּמָּרוֹם» (93:4).
+  - Like readings go alike (decisions-review2-d07 rule 3).
+- **Changed.**
+  - `concepts/U0040/record.md`: a note after the table of Part A, and one at D14 in section 8; H14 in section 13.
+  - `concepts/U0040/handed-on.jsonl`: U0040.H14.
+  - Queue lines appended: `psalms` Ps.138.1a and Ps.93.5a (held).
+
+### rv3-d07-010. U0040: Lam 2:8-9 and 4:11-12 counted under T2
+
+- **Decision.** Option 2. Both are not counted, and the lines Lam.2.8a and Lam.4.11a are withdrawn. They are recorded in section 12 as the city's ruin where the text does not call the city YHWH's.
+- **Reason.**
+  - T2 as stated names the house, and T1 requires Zion to be called his. «חוֹמַת בַּת־צִיּוֹן» (2:8) and «וַיַּצֶּת־אֵשׁ בְּצִיּוֹן וַתֹּאכַל יְסוֹדֹתֶיהָ» (4:11) do neither.
+  - The council does not widen the study's test (decisions-review2-d07 rule 4).
+  - The ruin of the city as his is reached through Lam 2:15 and the U0431 passages (H4).
+- **Changed.** `concepts/U0040/record.md`: a note after the table of Part A, and one in section 12. Queue lines appended: `lamentations` Lam.2.8a and Lam.4.11a (withdrawn).
+
+### rv3-d07-011. U0355: Q-L2 (Zech 7:11 → Isa 6:10) queued as a link, where O1 stays an observation
+
+- **Decision.** Q-L2 stands, and O1 stays an observation (R-E).
+- **Reason.**
+  - The Hiphil of כבד with the ears stands only at Isa 6:10 «וְאָזְנָיו הַכְבֵּד» and Zech 7:11 «וְאָזְנֵיהֶם הִכְבִּידוּ». Isa 59:1 «וְלֹא־כָבְדָה אָזְנוֹ» is the Qal, of YHWH's ear.
+  - It is borne on the same matter: Zech 7:12 names the words sent «בְּיַד הַנְּבִיאִים הָרִאשֹׁנִים».
+  - O1's heart, eyes and ears with knowing, seeing and hearing stand together in several places (Deut 29:3; Jer 5:21; and, eyes and ears, Ezek 12:2). So, close as Isa 6 and Deut 29 are in sense, the wording does not point to one passage.
+  - One test, two results.
+- **Changed.** `concepts/U0355/record.md`, section 11: a note. Queue line appended: `zechariah` Zech.7.8b, giving the basis.
+
+### rv3-d07-012. U0487: the Description's two elements looked for only in the passages read (for the list)
+
+- **Decision.** Option 2, after the reading option 1 asks for. The three passages are recorded as examined and not admitted, with the reason each fails. **For jim:** the Description and the Books stand as far as these passages go. Item 1 (the separation without the denial) remains open for the director.
+- **Reason.**
+  - *Ps 73.* No day is named. The end of the wicked is perceived by the psalmist in the sanctuary («אָבִינָה לְאַחֲרִיתָם», 73:17), not shown by YHWH to those who denied. It fails A and B.
+  - *Zeph 1:12-2:3.* «לֹא־יֵיטִיב יְהוָה וְלֹא יָרֵעַ» denies that YHWH acts at all, and the words of the denial do not return on the day. Each block names one party, and the humble are only "perhaps" hidden («אוּלַי», 2:3). It fails A and B.
+  - *Job 21:15, 30.* The saying and the denial of the distinction stand within Job's dispute, and no day shown by YHWH answers them. It fails A and B.
+- **Changed.** `concepts/U0487/record.md`, section 2, "Examined and not admitted": a note. No queue line, and no handed-on line, since item 1 already holds the matter.
+
+### rv3-d07-013. U0701: Ps 9:4-7 linked on "for ever" said of a past overthrow
+
+- **Decision.** Option 2. P5 is held at the boundary, and the line Ps.9.4a is held, naming D3. D3 is handed on as H5, joined to H2.
+- **Reason.**
+  - The Description is of "the end of those whom God judges": a destruction that is itself eternal.
+  - In Ps 9:6-7 the "for ever" is said of the name blotted out («שְׁמָם מָחִיתָ לְעוֹלָם וָעֶד») and of the ruins («תַּמּוּ חֳרָבוֹת לָנֶצַח»). The verbs are perfects, told as done.
+  - Read as its first hearers heard it, on reading D3 (a), the psalm gives a past overthrow whose effect lasts. It meets the Description only on reading (b), the final end of the judged, toward which 9:8-9 («וַיהוָה לְעוֹלָם יֵשֵׁב ... וְהוּא יִשְׁפֹּט־תֵּבֵל בְּצֶדֶק») leans but does not decide.
+  - So the study's "stands on either reading" does not hold, and the count waits on D3 (decisions-review2-d07 rule 3).
+  - H2 (the Books, for jim) waits on it.
+- **Changed.** `concepts/U0701/record.md`: notes at P5 and in section 13. `concepts/U0701/handed-on.jsonl`: H5. Queue line appended: `psalms` Ps.9.4a (held).
+
+---
+
+## Summary
+
+- **Entries decided.** review3-d04: 9, with rv3-d04-008 withdrawn. review3-d07: 13.
+- **For jim.**
+  - rv3-d04-004 (U0174: word the "Near it" clause as an overlap with U0119 at Num 35:11, 15, 22-25, and add Numbers to the Books).
+  - rv3-d07-012 (U0487: the Description and the Books stand as far as Ps 73, Zeph 1:12-2:3 and Job 21 go; item 1 is open).
+  - The Books matters these decisions leave with the director: U0845.H1, U0174.H01, U0701.H2.
+- **Handed on.**
+  - U0509 items 7 and 8;
+  - U0845.H5;
+  - U0174.H04 and H05;
+  - HO-U0340-07;
+  - U0055.H15;
+  - U0040.H14;
+  - U0701.H5.
