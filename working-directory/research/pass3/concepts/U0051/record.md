@@ -644,17 +644,17 @@ Passages that stand side by side with no link in the books are recorded as obser
 Each reading is stated with its support; none is decided here except where the text decides it.
 
 - **D01. Exod 6:3 «וּשְׁמִי יְהוָה לֹא נוֹדַעְתִּי לָהֶם».** The question the standing council handed on to this study (D01-68):
-  - the name itself was not known to the fathers. Support: the plain wording "by my name YHWH I was not known to them"; El Shaddai is named as the name by which he appeared (Gen 17:1; 35:11). Outside Scripture, modern critical scholarship reads the verse so, as evidence of distinct sources (citation needed; none in the library);
+  - the name itself was not known to the fathers. Support: the plain wording "by my name YHWH I was not known to them"; El Shaddai is named as the name by which he appeared (Gen 17:1; 35:11). How modern critical scholarship reads the verse is not recorded here: no such source is in the library (citation needed, from a critical commentary on Exodus, tier 6);
   - the name was known as a word, but not in the meaning that the acts of 6:6-8 would give it. Support: the fathers use the name in Genesis (Gen 15:7 "I am YHWH who brought you out of Ur"; 28:13; Gen 4:26; 12:8), and 6:7 ("you shall know that I am YHWH") gives the knowing that the verse speaks of. The Greek «οὐκ ἐδήλωσα αὐτοῖς» ("I did not make it plain to them") reads the verb as a making plain. Josephus says God declared to Moses "his holy name, which had never been discovered to men before" (Ant. 2.12.4), which takes the first reading.
   
   The verb נוֹדַעְתִּי (niphal, "I made myself known") and the setting favour the second; the first is the plain sense of the words taken alone. P005, P006.
 - **D02. Exod 23:21 «כִּי שְׁמִי בְּקִרְבּוֹ».** How the name is "in" the messenger:
-  - the messenger is YHWH's own presence, since he can forgive or not forgive (he "will not bear your transgression") and his voice is YHWH's (23:22, "if you listen to his voice and do all that I speak"). Outside Scripture, a reading of the messenger as YHWH visible is held by Heiser and others (citation needed; not in the library);
+  - the messenger is YHWH's own presence, since he can forgive or not forgive (he "will not bear your transgression") and his voice is YHWH's (23:22, "if you listen to his voice and do all that I speak"). Whether Heiser or others read the messenger so is not recorded here: no such source is in the library (citation needed, tier 6);
   - the messenger bears YHWH's authority as an envoy bears his master's name. Support: he is "sent" (23:20), and in 33:2-3 YHWH distinguishes the messenger from his own going up.
   P011.
 - **D03. Exod 3:14 «אֶהְיֶה אֲשֶׁר אֶהְיֶה».**
   - "I will be what (or who) I will be": the imperfect, as in 3:12 «כִּי־אֶהְיֶה עִמָּךְ»; a promise of presence whose content is shown in act;
-  - "I am who I am", being itself: the Greek «ἐγώ εἰμι ὁ ὤν», and "ὁ ὢν ἀπέσταλκέν με"; Philo reads the name of being so (citation needed for the place in Philo; De vita Mosis 1.75 was not read).
+  - "I am who I am", being itself: the Greek «ἐγώ εἰμι ὁ ὤν», and "ὁ ὢν ἀπέσταλκέν με"; whether Philo reads Exod 3:14 so is not recorded here, since the place was not read (citation needed, from Philo, De vita Mosis book 1).
   P003.
 - **D04. Lev 24:11, 16 «וַיִּקֹּב ... אֶת־הַשֵּׁם», «וְנֹקֵב שֵׁם־יְהוָה».** Two readings of נקב:
   - to blaspheme, revile: it is joined to "and cursed" (וַיְקַלֵּל, 24:11), and 24:15 speaks of "whoever curses his God";
@@ -664,7 +664,7 @@ Each reading is stated with its support; none is decided here except where the t
 - **D05. Deut 12:5, 11 "to put his name there", "to make his name dwell there".**
   - YHWH is present at the place in his name, while he himself is in heaven: 1 Kgs 8:27-30, 43 sets the name in the house and YHWH hearing "in heaven, the place of your dwelling";
   - the name marks the place as his own, as a name is "called over" what one owns (the same passages use «נִקְרָא שֵׁם עַל» of the house, Jer 7:10; 1 Kgs 8:43);
-  - outside Scripture: a "name theology" of Deuteronomy, the name replacing the presence, and the reply that the phrase is an ownership formula, are held in modern scholarship (citation needed; not in the library).
+  - what modern scholarship says of these phrases is not recorded here: no such source is in the library (citation needed, from a critical study of Deuteronomy, tier 6).
   P106, P107, P227.
 - **D06. Mic 6:9 «וְתוּשִׁיָּה יִרְאֶה שְׁמֶךָ».** The vowels read "and wisdom sees your name"; the Greek «καὶ σώσει φοβουμένους τὸ ὄνομα αὐτοῦ» reads "fear" (יִרְאֵי). P146.
 - **D07. Jas 2:7; 5:14: whose name?**
