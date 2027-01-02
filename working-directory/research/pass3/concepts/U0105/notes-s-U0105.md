@@ -30,3 +30,26 @@ I prayed that the Father's name be hallowed in this study and His will be done i
   - I read every candidate in its passage.
 - **Stage 3 (links).** I checked links with lk063.py for every counted and held passage.
 - **Stage 4 (same-period writings).** None read; nothing claimed.
+- **Stage 5 (record and handed-on).** Wrote record.md (13 sections) and handed-on.jsonl (U0105.H1-H5, with ho105.py).
+  - I checked these quotations against the editions before keeping them: Matt 11:28-29; Rev 14:13 (with its SBLGNT marks); Jer 6:16.
+  - I replaced a Mishnah reference that I had written from memory with "citation needed".
+- **Stage 6 (queue).** Built q105.py, and chk105.py found every span exact. Appended 31 lines in 13 books:
+  - 6 concept links that stand: Heb.3.12a within the Books; 5 outside, naming H3;
+  - 22 held lines for B1 on H2;
+  - 3 held lines for B2 on H1.
+  - Verified: no deletions, every changed queue parses, 31 lines with the phase, no "PART:" marker.
+
+## Result
+
+- **Passages: 13.** 7 are held by the merged records and 6 are not. None fails the tests, and none is weak.
+- **Held at the boundary:** 25 (B1: 22; B2: 3).
+- **Matters handed on:** H1-H5. None is closed.
+- **Facts:** none signed (all books already carry A13). **Refusals:** none.
+- **Closely related waiting concepts:**
+  - U0004, the seventh day: God's rest (waiting, rank 1). H1 can be settled only with it.
+  - U0681, "Today" (waiting), which U0105 contains.
+  - U0020 (finished) bears on H2.
+
+## Prayer at the close
+
+I gave thanks to the Father for His word and for the work given to finish, asked Him to forgive what I have done amiss in it and to correct by others what I have misread, and asked that what is true in it serve His people, in the name of Jesus.
