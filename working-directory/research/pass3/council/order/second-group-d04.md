@@ -112,3 +112,122 @@ Reason: The council decided that it overlaps U0309 at Ruth 1:1, 6 with Hos 2:10 
 
 Dependence: none.
 Reason: Naomi's complaint and the book's answer in blessing (Ruth 1:13, 20-21; 4:14) are read within Ruth, and the entry names no concept above or beside it.
+
+### U0207. Blessing in YHWH's name, and its answer
+
+Dependence: none.
+Reason: The blessings spoken by men and their answer within the account (Ruth 1:8-9; 2:12, 19-20; 4:11-14) are read within Ruth, and the entry names no first-group concept.
+
+### U0208. Rest in a husband's house
+
+Dependence: none.
+Reason: The rest wished and given in marriage (Ruth 1:9; 3:1, 18; 4:13) is read within Ruth, beneath U0207, which is not of the first group.
+
+### U0209. All is breath (הֲבֵל הֲבָלִים ... הַכֹּל הָבֶל)
+
+Dependence: none.
+Reason: Qohelet's verdict on life under the sun is read within Ecclesiastes, and the entry names no first-group concept.
+
+### U0210. No gain under the sun (מַה־יִּתְרוֹן)
+
+Dependence: none.
+Reason: The question of gain and its answer (Eccl 1:3; 2:11, 13) are read within Ecclesiastes, beneath U0209.
+
+### U0211. Toil (עָמָל)
+
+Dependence: none.
+Reason: Toil and its fruit under the sun (Eccl 1:3; 2:18-24; 4:4-8; 5:14-17) is read within Ecclesiastes, and the entry names no first-group concept.
+
+### U0212. Joy in one's portion as the gift of God
+
+Dependence: partial.
+On: U0217 The judgement of God, and of Christ, according to works.
+Reason: The refrain ends in a command bound to judgement, "God will bring thee into judgment" (Eccl 11:9), a passage of U0217; the gift of the portion itself (2:24; 3:13; 5:17-18; 9:7-9) is read within Ecclesiastes.
+
+### U0213. One event to all (מִקְרֶה אֶחָד)
+
+Dependence: none.
+Reason: Death as the one end of all (Eccl 2:14-16; 3:19-20; 9:2-3) is read within Ecclesiastes with Gen 3:19, and its relation is to U0007, which is not of the first group.
+
+### U0214. Pride brought low and humility given grace: YHWH alone exalted
+
+Dependence: partial.
+On: U0093 YHWH reigns; U0064 Holiness of YHWH; U0280 God and not man, the Holy One in your midst.
+Reason: Some of its passages stand in first-group concepts: the throne high and lifted up (Isa 6:1) and Nebuchadnezzar's humbling to know that the Most High rules (Dan 4) in U0093, and the High One who dwells with the crushed (Isa 57:15) in U0064 and U0280; but its centre, human pride brought down and the humble given grace (Prov 16:18; Obad 3-4; Isa 2:11-17; Jas 4:6), is read without them.
+
+### U0215. Wise in his own eyes (חָכָם בְּעֵינָיו)
+
+Dependence: partial.
+On: U0106 YHWH sees, searches, tests and weighs the heart.
+Reason: The man pure in his own eyes is weighed by YHWH (Prov 16:2; 21:2), passages of U0106; the centre, the man who will not receive correction (Prov 3:7; 26:12; 28:26), is read within Proverbs.
+
+### U0216. Luxury and ease that do not grieve over Joseph's ruin
+
+Dependence: partial.
+On: U0027 God's oath: "By myself have I sworn".
+Reason: YHWH's oath by himself that he loathes the pride of Jacob (Amos 6:8) is a passage of U0027; the woe on the complacent leaders (Amos 6:1-7, 13) is read without it.
+
+### U0218. The work of God that man cannot find out
+
+Dependence: partial.
+On: U0252 YHWH's counsel that stands, and the plans of men.
+Reason: The council decided the two related at Prov 20:24 and 27:1 (with Eccl 8:7; 10:14), where man's not knowing is stated within U0252; the centre, God's whole and fixed work that man cannot find out (Eccl 3:11, 14; 8:17), is read within Ecclesiastes.
+
+### U0219. The appointed time (עֵת, זְמָן)
+
+Dependence: partial.
+On: U0217 The judgement of God, and of Christ, according to works.
+Reason: The time is joined to judgement at Eccl 3:17 and 8:6, which are passages of U0217 ("God shall judge the righteous and the wicked, for there is a time there"); the poem of the times and man's not knowing his time (3:1-11; 9:11-12) are read without it.
+
+### U0220. Remembrance and forgetting
+
+Dependence: none.
+Reason: Men forgotten and the command to remember one's Creator (Eccl 1:11; 2:16; 9:5; 11:8; 12:1) are read within Ecclesiastes, and its recorded relation is to U0145, which is not of the first group.
+
+### U0221. Wisdom: given by God, and set against folly
+
+Dependence: partial.
+On: U0533 The Father of lights and his good gifts; U0001 God the Maker of heaven and earth.
+Reason: Wisdom asked of God who gives to all (Jas 1:5) stands also in U0533, and the wisdom by which YHWH founded the earth (Prov 3:19-20) is held through U0225, which it contains and which stands beneath U0001; the centre, wisdom as God's gift set against folly, is read without them.
+
+### U0222. The words of the wise (דִּבְרֵי חֲכָמִים)
+
+Dependence: none.
+Reason: The epilogue's account of the words of the wise (Eccl 12:9-12) is read within Ecclesiastes; "one Shepherd" (12:11) is not taken up by U0103 or any first-group concept.
+
+### U0223. The simple, the fool and the scoffer
+
+Dependence: none.
+Reason: The kinds of men who refuse wisdom (Prov 1:22; 9:7-9; 19:25; 21:24; 26:1-12) are read within Proverbs, beneath U0221.
+
+### U0224. The limits of wisdom and the sufficiency of God's word
+
+Dependence: none.
+Reason: Agur's confession and the refined word (Prov 30:1-6) with Prov 20:9; 21:30; 25:2 are read within Proverbs and Deut 4:2; the entry's relations are to U0218, U0221, U0099 and U0251, none of the first group.
+
+### U0225. Creation and wisdom in the order of the world
+
+Dependence: strong.
+On: U0001 God the Maker of heaven and earth, of the sea and the dry land.
+Reason: The council decided that this concept is a narrower form of U0001, the Maker making the world by wisdom (Prov 3:19-20; 8:22-31), and it stands beneath U0001 by the members' agreement; its centre cannot be read without the concept of the Maker.
+
+### U0226. YHWH destroys the wisdom of the wise
+
+Dependence: none.
+Reason: The wise men destroyed out of Edom (Obad 7-8; Jer 49:7) are read within Obadiah, and its placements (U0221, U0666) are not of the first group.
+
+### U0227. Dust and spirit
+
+Dependence: none.
+Reason: Dust returning to the earth and the spirit to God (Eccl 3:20-21; 12:7, with Gen 2:7; 3:19) is read with U0008 and U0007, which are not of the first group.
+
+### U0228. God in heaven and man on earth
+
+Dependence: none.
+Reason: The counsel of few words, hearing and vows (Eccl 4:17-5:6) is read with its recorded relations to U0033 and U0177, which are not of the first group.
+
+### U0229. Oppression of the poor, and all the oppressions that are done under the sun
+
+Dependence: partial.
+On: U0217 The judgement of God, and of Christ, according to works.
+Reason: Ecclesiastes places the oppression seen at the place of judgement under God's judging (Eccl 3:16-17, where 3:17 is a passage of U0217); the oppression itself and Amos's charge (Amos 2:6-8; 4:1; 5:11-12; 8:4-6) are read without it.
