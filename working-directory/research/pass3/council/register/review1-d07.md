@@ -66,3 +66,34 @@ Entries marked **for the list** concern whether the concept holds as the list st
   - The identification of the servant of 11:11 with Jeroboam is made by 11:31 «וְנָתַתִּי לְךָ», which is already linked to 11:11 (1Kgs.11.29a>L0).
   - The relation is one the reader perceives from the narrative order. The wording, one common noun, does not demonstrate it. The matrix rules say that such a relation is recorded as an observation.
 - **What would settle it.** The standing council's reading of 1 Kgs 11:11-31 as a whole, under "Links" and the matrix rule on observations. The link family analysts' practice for within-book repetition on a single designation also bears on it.
+
+---
+
+### rv1-d07-004. U0166: the Greek of Deut 32:43 against Rev 19:2 (queued Q01)
+
+- **Study.** U0166, Vengeance belongs to YHWH: his judging and repaying (record section 6, no. 12; section 11, Q01; the queue line on Rev.19.1a).
+- **Passages.** Rev 19:2; Deut 32:43; 2 Kgs 9:7; Rev 6:10.
+- **Matter.** The study queues, for the Revelation analyst to consider, a link from Rev 19:2 «ἐξεδίκησεν τὸ αἷμα τῶν δούλων αὐτοῦ ἐκ χειρὸς αὐτῆς» to Deut 32:43 «כִּי דַם־עֲבָדָיו יִקּוֹם», with the 2 Kings analyst's contrary view. The line weighs the Hebrew only. The Greek that the study reads elsewhere bears on the choice and is not given in the line:
+  - Deut 32:43 in the Greek (CCAT Rahlfs) reads «ὅτι τὸ αἷμα τῶν υἱῶν αὐτοῦ ἐκδικᾶται», "sons", not "servants".
+  - 4 Kgdms 9:7 (CCAT Rahlfs) reads «καὶ ἐκδικήσεις τὰ αἵματα τῶν δούλων μου τῶν προφητῶν ... ἐκ χειρὸς Ιεζαβελ».
+  The question is whether the line, as the Revelation analyst will read it, states the evidence fairly.
+- **Option 1: the line stands as queued (the study).**
+  - Rev 19:2 agrees with the Hebrew of Deut 32:43 in "servants" and in the third person «αὐτοῦ».
+  - The setting of praise (Deut 32:43 «הַרְנִינוּ גוֹיִם»; Rev 19:1 «Ἁλληλουϊά») is shared.
+  - The line is framed as "consider", and the analyst of Revelation judges.
+- **Option 2: the Revelation analyst should have the Greek before him as well.**
+  - Rev 19:2 agrees with the Greek of 4 Kgdms 9:7 in δούλων, in ἐκδικέω with «τὸ αἷμα / τὰ αἵματα», and in «ἐκ χειρός», against the Greek of Deut 32:43 («υἱῶν», passive «ἐκδικᾶται»).
+  - This adds to the 2 Kings analyst's point («מִיַּד אִיזָבֶל»). It does not decide against Deut 32:43, because Revelation does not always follow the Greek.
+  - This is evidence for the analyst's judgement, not a correction, since the line is not wrong in what it states.
+- **What would settle it.** The Revelation analyst's re-reading of Rev 19:1-2, with both Greek texts and the Hebrew before him.
+
+---
+
+### rv1-d07-005. U0166: an unbalanced variant mark in a queued span (Acts.7.57a)
+
+- **Study.** U0166 (record P106; the queue line on Acts.7.57a, phase "concept study U0166").
+- **Passages.** Acts 7:60.
+- **Matter.** The queued span is «Κύριε, μὴ στήσῃς αὐτοῖς ⸂ταύτην τὴν ἁμαρτίαν». plain.md reads «Κύριε, μὴ στήσῃς αὐτοῖς ⸂ταύτην τὴν ἁμαρτίαν⸃». The span keeps the opening mark of the SBLGNT variation unit and drops the closing mark. The words are right.
+- **Option 1: apply the span as queued.** The words match plain.md, and the analyst who applies the line can balance the mark.
+- **Option 2: the applying analyst gives the span with both marks, or with neither, as the matrix's practice for SBLGNT marks in spans requires.** An unbalanced mark in a stored span may break a later check that compares spans with plain.md.
+- **What would settle it.** The matrix practice for SBLGNT variation marks in spans, applied by the Acts analyst.

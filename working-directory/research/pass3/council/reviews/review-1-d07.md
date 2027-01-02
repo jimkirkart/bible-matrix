@@ -262,3 +262,77 @@ All six are sound.
 Corrections 1; readings added 1; register entries 0.
 
 ---
+
+## U0166. Vengeance belongs to YHWH: his judging and repaying
+
+### What I read
+
+- The entry (concept-list.md 3.1.2). The record in full (112 passages, sections 1-13), the notes, and the handed-on file (H1-H5).
+- The 145 queue lines of phase "concept study U0166", in 33 books: 134 links of passages to the concept, and 11 lines for Q01-Q10. I checked by script that the span of every one of the 134 link lines stands in its verse in plain.md (the script only locates and prints). I read the 11 other lines in full.
+- In Hebrew, among others: Gen 4:15, 24; 50:19; Lev 19:18; Deut 32:35-43; 1 Sam 14:24; 18:25; 24:13; 26:10; 2 Sam 3:39; 1 Kgs 2:5-9, 32, 44; 2 Kgs 9:7; 15:12; 1 Chr 10:14; 2 Chr 24:22; Ps 7:5; 79:10; 94:1; 99:8; 137:8; Prov 20:22; 24:29; Isa 61:2; 66:15; Jer 5:9; 9:8; 51:56; Hos 9:7; Joel 4:21; Nah 1:2.
+- In Greek (SBLGNT): Luke 11:50-51; 18:7-8; 21:22; Acts 7:23-39, 51, 57-60; Rom 12:17-21; 2 Thess 1:6-10; Heb 10:26-31; Rev 6:9-11; 19:1-2.
+- In the Greek Old Testament (CCAT Rahlfs): Gen 4:15, 24; Deut 32:35, 43; 4 Kgdms 9:7; 2 Chr 24:22; Ps 7:5; 68:23; 93:1; 98:8; 134:14; Prov 20:9c; Hos 1:4; 2:15; 4:9; 8:13; 9:7, 9; 12:3; Joel 4:21; Amos 3:2, 14; Zeph 1:8, 9, 12; Isa 61:2; 66:15; Jer 5:9, 29; 9:8; Sir 35:14-21.
+- The reference of facts for Deuteronomy and 2 Thessalonians; the Deuteronomy readings file (Deut.rd.10, 11), to see that Q09 adds and does not repeat.
+- Not checked: the Aramaic of Targum Onqelos (the study's download), and BDB.
+
+### How the study stands
+
+A large and careful study. The count of 112 passages holds. The queued spans all stand in their verses. The links of section 6 run later to earlier, with wording at both ends. First hearers are kept apart from later disclosure (D07 is a model of it). Outside witnesses are marked as reception only, and "citation needed" is given where the library has no source. Four faults of detail, one of them in the reading of a verse.
+
+### Plainly wrong (corrected)
+
+1. **Acts 7:25 (P105).**
+   - The record says that "Moses supposed God was giving salvation by his hand".
+   - In «ἐνόμιζεν δὲ συνιέναι τοὺς ἀδελφοὺς ὅτι ὁ θεὸς διὰ χειρὸς αὐτοῦ δίδωσιν σωτηρίαν αὐτοῖς, οἱ δὲ οὐ συνῆκαν» the ὅτι-clause belongs to συνιέναι. Moses supposed that his brothers understood, and they did not.
+   - I corrected the paraphrase. The queued link on Acts.7.23a (span in 7:24) is not made wrong and stands. No queue line was needed.
+2. **Jer 5:9 and 9:8 in the list of ἐκδικέω for פקד (section 4).**
+   - In both verses the Greek has «οὐκ ἐπισκέψομαι» for the "visit" of the first line, and «οὐκ ἐκδικήσει ἡ ψυχή μου» for «תִתְנַקֵּם», which is נקם. So does 5:29.
+   - The other verses of the list do have ἐκδικέω for פקד; I read each.
+   - H04 does not rest on Jeremiah, and no queue line carries the error.
+3. **Sir 35:19 (section 4 and D15).** The Greek quoted runs to 35:20 in the library's edition («ἕως ἂν συντρίψῃ ... ἐκδίκησιν» is 35:20). The reference should read 35:19-20.
+4. **Ps 7:5 Greek (D02).** The library's edition reads «ἀποπέσοιν», not «ἀποπέσοιμι».
+
+Corrections 2-4 are of detail. None changes a reading or a queued line.
+
+### Left open by the text (reading added)
+
+1. **Acts 7:25 (record D18).**
+   - The study reads the salvation by Moses' hand as Moses' supposition only, and the vengeance of 7:24 as a human act, since God sends him only at the bush (7:34-35).
+   - The other reading: Stephen states the content as true and faults the brothers for not understanding (7:25 «οἱ δὲ οὐ συνῆκαν»; 7:35 «ὃν ἠρνήσαντο ... τοῦτον ὁ θεὸς ... ἀπέσταλκεν»; 7:39 «ἀπώσαντο»; 7:51). On that reading the vengeance of 7:24 is, in Stephen's telling, God's saving by Moses' hand.
+   - This bears directly on H05 (the boundary of human agents), so I added it.
+
+### Other findings (dispute register)
+
+1. **rv1-d07-004.** The queued Q01 (Rev 19:2 → Deut 32:43) weighs the Hebrew only. The Greek of Deut 32:43 reads «τῶν υἱῶν αὐτοῦ ἐκδικᾶται», while 4 Kgdms 9:7 reads «ἐκδικήσεις τὰ αἵματα τῶν δούλων μου ... ἐκ χειρὸς Ιεζαβελ», close to Rev 19:2. The Revelation analyst should have both before him.
+2. **rv1-d07-005.** The span queued on Acts.7.57a keeps the opening SBLGNT variation mark ⸂ and drops the closing ⸃.
+
+### Other remarks, not findings
+
+- **O10.** "The first leaves the requiring to YHWH, the second asks that the sin not stand" names Acts 7:60 first and 2 Chr 24:22 second, but "the first" must mean Zechariah, first in time. P106 states it plainly. The reader should take O10 by P106.
+- **T08.** Josephus is named as the witness to consult and not read, with "citation needed" for any detail. This is properly done.
+
+### Handed-on matters
+
+All five are sound.
+- **H1.** The overlap with U0011 and U0217. It is well supported by passages on each side that lack the other concept.
+- **H2.** The servant's side, held in three concepts.
+- **H3.** The pleading of the cause. This is for the list, and it is properly handed on.
+- **H4.** ἐκδικέω for נקם and פקד. It rests on Hos 9:7, which holds. It is not touched by correction 2.
+- **H5.** The Includes and Excludes at Num 31. The reading D18, which I added, bears on the Acts 7:24 member of it.
+
+### Count for U0166
+
+Corrections 4; readings added 1; register entries 2.
+
+---
+
+## Totals
+
+| Study | Corrections | Readings added | Register entries |
+|---|---|---|---|
+| U0189 | 1 | 2 | 2 |
+| U0609 | 0 | 1 | 0 |
+| U0426 | 1 | 0 | 1 |
+| U0157 | 1 (with 1 queue line) | 1 | 0 |
+| U0166 | 4 | 1 | 2 |
+| **All** | **7** | **5** | **5** |
