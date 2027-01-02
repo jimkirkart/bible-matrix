@@ -133,3 +133,30 @@ HO-U0128-01 to -05 are sound. HO-01 (the Books, for jim) rests on passages whose
 Corrections: 3. Readings added: 0. Register entries: 0.
 
 ---
+## U0430. Living waters going out from YHWH's house and from Jerusalem
+
+**What was read.** The record (sections 1-13), `notes-s-U0430.md`, `handed-on.jsonl` (U0430.H1-H4), the entry (concept-list.md 20.4, with U0039 at 20, U0273 at 42.7 and its Excludes), and the 3 lines of the phase "concept study U0430" (joel, ezekiel, revelation; every span located in its verse). In the original: Joel 4:15-21; Ezek 43:1-7; 47:1-12; Zech 13:1; 14:6-11; Rev 21:2-6, 10, 22; 22:1-2, 17; Gen 2:9-14; Isa 33:20-21; Ps 1:3; 36:6-10; 46:5-6; 87:7; Jer 2:13; 17:12-13; John 7:37-39; 4:10-14. In Rahlfs: every Greek span (Joel 4:18; Ezek 47:1, 12; Zech 14:8; Ps 45:5; Isa 33:21). The Ketiv and Qere of Ezek 47:8, 10, 11, 12 in the OSHB files (all four as the record gives them). In `links.jsonl`: Zech.P3.link.c128 and c129, Rev.22.1a>L0-L2, Ezek.47.1b>L0, John.7.37a>L0, L4. The signatures of the facts used (ten or more analysts each).
+
+The study is careful and its test is plain. It counts the three prophets by their shared verb and the source in YHWH's house or city, keeps the passages where a river of the city is named without its going out at the boundary with a handed-on bound, and holds John 7:38 on the open reading of «ἐκ τῆς κοιλίας αὐτοῦ». It rightly queues a link on Joel 4:18, named by the Includes but held by a record merged in U0273 (d02 rule 7), and on Ezek 47:1-6, which the Ezekiel record does not hold. Every span and every Ketiv note stands as the edition prints it; the Greek renderings and the outside writings are weighed for usage and decide nothing. Each psalm is placed by its heading, or its time is left open, and nothing rests on the place.
+
+### Plainly wrong (corrected)
+
+None.
+
+### Left open by the text (readings added)
+
+None. The readings the text leaves open (John 7:38; Ps 36:9-10 and 87:7; the entry's question whether this is an image or a concept) are recorded in D1-D3 and H1-H3.
+
+### Other findings (register)
+
+1. **rv3-d05-005.** Rev 22:1-2 is counted and linked under a test that adds "throne" to the Description's "house ... or Jerusalem"; the passage's own words give the throne, and its place in the city and the temple of God and the Lamb are stated in 21:2, 10, 22. The study hands on the Books (H4), not the Description.
+
+### Handed-on matters
+
+U0430.H1-H4 are sound. H1 (rivers and springs of the city or the house with no going out stated) gives the four passages and the two that may be figures, and treats them alike. H2 is joined to the John record's H-03 and does not close it. H3 carries the entry's open disagreement with the study's reading and leaves it open. H4 (the Books, for jim) is right for Joel, which the Includes name; for Revelation it stands with rv3-d05-005.
+
+### Count for U0430
+
+Corrections: 0. Readings added: 0. Register entries: 1.
+
+---
