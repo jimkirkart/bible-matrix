@@ -82,3 +82,35 @@ H1 to H5 are sound: each names its passages, gives the options with the wording 
 The 13 lines are sound in passages, spans and wording. The two lines on Hos.11.8a are proposals, consistent with the record. The eight concept links named in correction 7 are held by appended lines; those on Num.23.18b, 1Sam.15.29a and Isa.55.6a, which the entry's Includes name, stand.
 
 **Count for U0280:** corrections 7; readings added 0; register entries 1.
+
+---
+
+## U0180. The prophet like Moses, and the testing of prophets
+
+**What was read.** Entry 79.3 (concept-list.md, line 5718), with its naming at 79.6.2 beneath U0571 and the parent U0285. Record (514 lines), notes, handed-on.jsonl (H1 to H7). The 36 counted passages in the original, and the passages considered and not counted (John 4:25; 5:45-47; 1:45; 7:52; Lev 23:29; Num 11:29; 22:38; 23:5, 16; 1 Sam 3:19-21; 9:6; Isa 59:21; Mal 3:22-23; Luke 7:16; 24:19; Acts 7:22; Matt 21:11; Acts 3:24; Rev 19:20; Exod 4:10-12). Every New Testament quotation against SBLGNT, and every apparatus entry the record gives against the SBLGNT apparatus in the library (Luke 9:35; Heb 3:2; Matt 17:5; 24:24; John 1:25; 7:52; 12:49; Mark 9:7; 13:22; Acts 3:22, 23; 7:35, 37; Rev 13:13, 14): all agree. Every Greek Old Testament quotation against CCAT Rahlfs (all exact), and the three Swete readings (D1, D3, D5) against the Swete file. The links named in section 7 in the matrix and in the Pass 3 link records of Deuteronomy, Jeremiah, 1 Kings, Zechariah, Hosea, Luke, Hebrews, Matthew, John, Mark, Acts, Revelation, 1 Samuel, 2 Peter and 1 Corinthians. The 34 queue lines of the phase in 14 books. The reference of facts for the order of the 14 books.
+
+**General judgement.** A careful and well-ordered study. The quotations stand in the editions as quoted, with the apparatus given at each New Testament passage and the ketiv of Jer 14:14 marked. The tests are set down before counting, and the study records the passages it counts only weakly and those it considered and set aside, with the test each fails. It keeps Moses' hearers apart from the naming in Acts, as the entry directs, and words the take-ups in the later texts' own terms (Acts' naming of Jesus is Acts' own statement, rule 6 of decisions-review1-d01). Its report of the Pass 3 link records is exact except in two places. The one serious fault is the same as in U0280: 27 concept links queued beyond the entry's Books while the scope is handed on.
+
+### Plainly wrong (corrected)
+
+1. **Passage 36 and section 7, "The link to Deut 13:2 holds" (Rev 13:13-14).** The Revelation record completes Rev.13.13a>L2 as an "allusion of low certainty", from Rev 13:14 to Deut 13:2-3; it does not hold. The passage meets T3 only by that link and belongs among the passages the study counts weakly, as its own practice requires (decisions-review1-d04, R4). Corrected in the record, and the basis of the queued concept link corrected by a line appended to `revelation/queue.jsonl`.
+2. **Section 7 and observation 6, John.4.25a>L1 "holds".** The John record gives it as completed, with its far span at Deut 18:18 alone and the note "Moderate" in its justification. Corrected; the judgement that John 4:25 does not meet T1 is unchanged. No queue line carries it.
+3. **Concept links queued beyond the entry (section 2; 27 queue lines).** The entry's Books are Deuteronomy and Acts, and its Includes Deut 13:2-6; 18:15-22; 34:10; Acts 3:22-23; 7:37 "with Moses as the type, a rejected ruler and redeemer". The study rightly hands on its reading of the scope (H5) and of the tests (H2), but it queued concept links on 27 passages outside those books as though the matter were closed. Corrected as in U0280 (decisions-review1-d07, R4; -d04, R5; rv1-d02-003): a note in section 2 and one line appended for each of the 27 (Exod.4.13b, Exod.7.1a, Exod.20.18b, Exod.33.7b, Num.12.4a, Hos.12.13a, Jer.1.4b, Jer.14.13a, Jer.23.25a, Jer.28.5a, Jer.28.15b, Jer.29.29a, 1Kgs.22.24a, Zech.13.2b, Luke.9.28b, Heb.3.1b, Matt.17.1b, Matt.24.23a, John.1.19a, John.1.24a, John.6.14a, John.7.40a, John.12.47a, John.12.49a, Mark.9.2b, Mark.13.21a, Rev.13.13a), holding each until H5 is decided, and for the ten T3 passages until H2 is decided as well (Hos.12.13a also on H4). The links on Deut.5.23a, Deut.5.28a and Acts.7.35a, which lie within the Books (Acts 7:35 answers the Includes' «ἄρχοντα καὶ λυτρωτὴν»), stand.
+
+### Left open by the text (readings added)
+
+None. The points the text leaves open (D1 to D9, with whom "the prophet" of John 1:25 and 7:40 names, and the entry's include and exclude of Deut 13:2-6) are recorded with their support.
+
+### Other findings (register)
+
+1. **rv2-d04-006.** Jer 1:9 is counted under T1 and Isa 59:21, which has «דְבָרַי ... בְּפִיךָ» and the Greek verb of Deut 18:18, is not; the study does not say which part of T1 Isa 59:21 fails (decisions-review1-d04, R4).
+
+### The handed-on matters
+
+H1 to H7 are sound. H1 (one prophet or an office), H2 (the testing as a concept of its own, with D9 and U0336.H2), H5 (scope) and H6 (placement under U0571) are matters for the list and rightly not closed. H3 (1 Samuel) carries over the entry's open item and adds Acts 3:24 and Sir 46:15 as readings, not as authority. H4 fairly records that Hos 12:14 is counted by its own wording while its links were removed, and that Deut.concept.27 still names it; the tension between T2 ("Moses named or called a prophet") and the study's exclusion of a passage that shares only «נָבִיא» with Deut 18 is within H4 and is not repeated. H7 (Deut 18:18 and Exod 4:15) is well framed, with the Balaam, Isaiah and Jeremiah parallels. None is repeated in the register.
+
+### The queue lines
+
+The 34 lines are sound in passages, spans and wording, and the added link Jer 14:14 → Deut 18:20 points from the later text to the earlier and joins the words that carry it («בִּשְׁמִי ... לֹא צִוִּיתִים» / «בִּשְׁמִי אֵת אֲשֶׁר לֹא־צִוִּיתִיו»). The completion of Deut.18.20b>L0 and the two notes on links that point into their own passages are proposals for the book analyst, as the record says. The 27 concept links named in correction 3 are held by appended lines, and the basis of the line on Rev.13.13a is corrected.
+
+**Count for U0180:** corrections 3; readings added 0; register entries 1.
