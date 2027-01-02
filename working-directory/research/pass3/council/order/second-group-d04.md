@@ -231,3 +231,121 @@ Reason: The counsel of few words, hearing and vows (Eccl 4:17-5:6) is read with 
 Dependence: partial.
 On: U0217 The judgement of God, and of Christ, according to works.
 Reason: Ecclesiastes places the oppression seen at the place of judgement under God's judging (Eccl 3:16-17, where 3:17 is a passage of U0217); the oppression itself and Amos's charge (Amos 2:6-8; 4:1; 5:11-12; 8:4-6) are read without it.
+
+### U0230. Wealth and its limits
+
+Dependence: none.
+Reason: Wealth as God's gift with its limits (Eccl 5:9-6:2; Prov 10:22; 11:4; 23:4-5) is read within the two books, and its relations (U0264, U0313, U0530, U0375) are not of the first group.
+
+### U0231. The sluggard and diligence
+
+Dependence: none.
+Reason: The sluggard and the diligent (Prov 6:6-11; 10:4-5; 26:13-16) are read within Proverbs, beneath U0230.
+
+### U0232. Surety (עָרַב)
+
+Dependence: none.
+Reason: The warnings against surety (Prov 6:1-5; 11:15; 17:18; 20:16; 22:26-27) are read within Proverbs, and its relation to U0820 is not to a first-group concept.
+
+### U0233. The king and his rule
+
+Dependence: partial.
+On: U0187 YHWH the king of Israel; U0252 YHWH's counsel that stands; U0093 YHWH reigns.
+Reason: It contains U0187 by g03's field; "the king's heart is in the hand of YHWH" (Prov 21:1) is a passage of U0252; and YHWH's own kingship (U0093) is named beside it as the kingship kept apart; but the human king and the subject's conduct before him (Eccl 8:2-4; 10:4, 20; Prov 16:10-15; 24:21) are read without them.
+
+### U0234. Raising the fallen booth of David
+
+Dependence: strong.
+On: U0096 YHWH's anointed king of David's line; U0187 YHWH the king of Israel.
+Reason: The raising of David's fallen booth (Amos 9:11) is the promise to David's house kept after judgement (2 Sam 7:12-16), and Amos 9:11 is itself a passage of U0096, beneath which the entry stands (disputed) and to which it is related at Hos 3:5 and Jer 30:9; it is also placed beneath U0187.
+
+### U0235. The nations called by YHWH's name
+
+Dependence: strong.
+On: U0051 The name of YHWH; also U0096 YHWH's anointed king, through U0234.
+Reason: Its one passage, "all the nations over whom my name is called" (Amos 9:12), is a passage of U0051, beneath which it stands (disputed), and the phrase is that of Deut 28:10, the name of YHWH called over his own; the nations are possessed by the restored house of David (U0234), whose promise is held in U0096.
+
+### U0236. Love (אַהֲבָה) between a man and a woman
+
+Dependence: none.
+Reason: The love of the Song is read within the Song; the entry excludes love of God and names no concept above it.
+
+### U0237. Love not roused before it pleases
+
+Dependence: none.
+Reason: The refrain of the daughters' oath (Song 2:7; 3:5; 8:4) is read within the Song.
+
+### U0238. Love strong as death, unquenchable and not for sale
+
+Dependence: none.
+Reason: The council decided that YHWH's jealousy (U0162) is a second concept on either reading of «שַׁלְהֶבֶתְיָה» (Song 8:6), so Song 8:6-7, 11-12 are read within the Song.
+
+### U0240. Mutual belonging
+
+Dependence: none.
+Reason: The council decided that the refrain (Song 2:16; 6:3; 7:11) shares only its reciprocal grammar with the covenant formula (U0413, U0921), so the lovers' belonging is read within the Song and beneath U0761, which is not of the first group.
+
+### U0241. Seeking and finding the one whom the soul loves
+
+Dependence: none.
+Reason: The night searches (Song 3:1-4; 5:6-8; 6:1-3) are read within the Song; the council decided that Hosea's seeking of YHWH is another concept.
+
+### U0242. The beauty of the beloved and its praise
+
+Dependence: none.
+Reason: The praise of the beloved's beauty (Song 1:15-16; 4:1-7; 5:10-16; 6:4-9; 7:7) is read within the Song.
+
+### U0243. The one beloved above all others
+
+Dependence: none.
+Reason: The one beloved set above the many (Song 2:2-3; 5:10; 6:8-9) is read within the Song.
+
+### U0244. Bride and bridegroom, the wedding and its joy
+
+Dependence: partial.
+On: U0305 The covenant as marriage.
+Reason: The council recorded a relation to U0305 through the image of marriage (Prov 2:17, a passage of U0305; Hos 1:2; 3:1); the wedding and the bride of the Song (3:6-5:1) are read within the Song.
+
+### U0245. The bride kept for her beloved alone and given to him
+
+Dependence: none.
+Reason: The locked garden and own vineyard (Song 1:6; 4:12-16; 8:10-12) are read within the Song, and its relation is to U0263, which is not of the first group.
+
+### U0246. Desire (תְּשׁוּקָה) between man and woman
+
+Dependence: none.
+Reason: Desire named and shown in the Song (7:11; 2:3; 5:16) is read within the Song and Gen 3:16.
+
+### U0247. The strange woman and adultery
+
+Dependence: partial.
+On: U0305 The covenant as marriage.
+Reason: Adultery as the forgetting of "the covenant of her God" (Prov 2:17) is a passage that U0305 also holds; the strange woman and her way to death (Prov 2; 5; 6:20-35; 7; 9:13-18) are read within Proverbs.
+
+### U0249. The ways of YHWH: the righteous walk in them, the transgressors stumble
+
+Dependence: none.
+Reason: The closing word of Hosea (14:10) is read with Hosea and Prov 10:29, and its placement is beneath U0087, which is not of the first group.
+
+### U0250. Speech and its power
+
+Dependence: none.
+Reason: The power of the tongue (Prov 10; 12; 18:21; 26:20-28; Jas 3:1-12) is read within Proverbs and James, and no first-group concept is named.
+
+### U0251. Man made upright, and no one righteous
+
+Dependence: partial.
+On: U0106 YHWH sees, searches, tests and weighs the heart.
+Reason: It is placed beneath U0106 on the saying "who can say, I have made my heart clean?" (Prov 20:9), a passage of U0106; Qohelet's statements of man made upright who sought many devices (Eccl 7:20, 29; 8:11; 9:3) are read without it.
+
+### U0253. The lot that falls on the one at fault
+
+Dependence: strong.
+On: U0252 YHWH's counsel that stands, and the plans of men.
+Reason: The Jonah text does not say that YHWH directed the lot, and the only passage in the entry that states an idea of the lot is Prov 16:33, the close of the frame held in U0252, beneath which the entry stands; without U0252 the entry is a custom told once (Jonah 1:7, 12).
+
+### U0254. Justice and righteousness
+
+Dependence: partial.
+On: U0096 YHWH's anointed king of David's line; U0054 Knowing YHWH by his acts, U0125 YHWH is one and U0418 YHWH's steadfast love (at Jer 9:23); U0039 YHWH dwelling in the midst of his people (at Zeph 3:5).
+Reason: The king of David's line who judges in righteousness (Isa 9:6; Jer 23:5) is held in U0096, and YHWH's own justice, which the council decided belongs to the concept, rests on Jer 9:23 and Zeph 3:5, passages of those first-group concepts; but the centre, justice and righteousness required of the people and their rulers (Amos 5:7, 24; Mic 6:8; Prov 11:1; Jer 22:3), is read without them. The entry excludes U0440 and U0166.
