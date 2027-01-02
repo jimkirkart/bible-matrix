@@ -33,7 +33,7 @@ Clone /home/user/analysts/study-11, branch pass3. Assignment: /home/user/tools/s
 
 ## Stages 6-8: handed in
 
-- Record and handed-on matters (U0053.H1-H4) committed fe4af24a; queue: 68 lines in 17 books (37 links, 10 divergent readings on 14 passage lines, 6 observations on 17 passage lines), committed 48ff42da, only additions.
+- Record and handed-on matters (U0053.H1-H4) committed fe4af24a; queue: 68 lines in 17 books (37 links, 10 divergent readings in 13 lines, 6 observations in 18 lines), committed 48ff42da, only additions.
 - Facts: the books used were checked after a pull. 1 Peter had five signatures and none by this reader; its testimony was verified (1 Pet 1:1; 5:12-13 and John 21:18-19 in SBLGNT; Jerome, De viris illustribus 1, in the library: Peter martyred in the fourteenth year of Nero) and signed as s-U0053, pushed at once (a6f5f0a9). Proverbs, Malachi, James and 1 Timothy, which have fewer than ten signatures, were already signed by this reader as s-U0051 and were not signed again. The other books have ten.
 - Related waiting concept: U0436 (Gog), the one unit the list places beneath U0053, whose sanctifying passages (Ezek 38:16, 23; 39:7, 27) were read here and whose containment is handed on (H3). U0439 (for the sake of his name) is next closest (Ezek 20; 36; Isa 48; H2).
 
