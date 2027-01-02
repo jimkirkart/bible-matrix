@@ -165,7 +165,7 @@ Idols or images alone, with no god named, are not counted.
   - a critical commentary on Deuteronomy (the syntax of Deut 6:4);
   - Mishnah Berakhot;
   - the Nash papyrus.
-- **Searches.** Scripts located words only («לבדו», «אין עוד», «זולתי», «מבלעדי», «לא אלהים», «אלילים», «אחד», «μόνος», «εἷς»). Every passage found was read and judged by me.
+- **Searches.** Scripts located words only (search patterns, without vowels: «לבדו», «אין עוד», «זולתי», «מבלעדי», «לא אלהים», «אלילים», «אחד», «μόνος», «εἷς»). Every passage found was read and judged by me.
 - **Matrix.** I looked up every counted and held passage in the matrix, in links.jsonl in every form and in the queues (`lk2.py`). No line named U0125. Every taking-up link the passages need is already present, including Isa.43.8a>P3-L1 to Deut 32:39 and Isa.44.24a>P3-L1 to Job 9:8. So no link addition is queued. The links resting only on a stock phrase are recorded as observations (rv3-d06-002): Jude 25 with 1 Tim 1:17; Mal 2:10 with Deut 6:4; Acts 19:26 with Deut 4:28.
 - **Counted:** 85 passages. 18 are held by the unit's merged records by id; 67 are linked.
 - **Held:** 1 passage on a reading, Rom 16:25-27 (H8). 13 passages are held by merged records and fail the tests as written; they are recorded and handed on (H3, H4).
@@ -176,7 +176,7 @@ Idols or images alone, with no god named, are not counted.
   - record quotations: 271 checked, 0 unmatched, against plain.md and the Greek, Aramaic, apparatus and lexicon lines read for this study (`lxxq125.txt`);
   - hand-on quotations: 80 checked, 0 unmatched;
   - queue-line quotations: 101 checked, 0 unmatched;
-  - notes quotations: 20 checked, 0 unmatched.
+  - notes quotations: 32 checked, 0 unmatched. The six Hebrew search patterns under "Searches" are consonantal patterns, not quotations of the text.
 - **By-products** in `/home/user/scratch/study-07/`: p125.py, q125.py, ho125.py, chk125.py, mk125.py, lxxq125.txt, and the record parts rec125-head.md, sec2-125.md and rec125-tail.md.
 
 ## Decisions taken in the study, and why
