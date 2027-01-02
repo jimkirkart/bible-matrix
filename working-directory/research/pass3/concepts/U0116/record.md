@@ -26,7 +26,7 @@ The text shows the concept in these terms.
 - **No one else's curse is in it.** The curse hired from outside is turned: «וַיַּהֲפֹךְ יְהוָה אֱלֹהֶיךָ לְּךָ אֶת־הַקְּלָלָה לִבְרָכָה» (Deut 23:6; U0022). This concept is YHWH's own curse on his people.
 - **YHWH does not reject them to the end.** «וְאַף־גַּם־זֹאת בִּהְיוֹתָם בְּאֶרֶץ אֹיְבֵיהֶם לֹא־מְאַסְתִּים וְלֹא־גְעַלְתִּים לְכַלֹּתָם לְהָפֵר בְּרִיתִי אִתָּם» (Lev 26:44). Lamentations ends on the question: «כִּי אִם־מָאֹס מְאַסְתָּנוּ» (Lam 5:22).
 
-What the text excludes, by its own wording and by the entry: blessing or curse by any other power (Deut 23:6; Neh 13:2); judgement on nations outside the covenant (but see Isa 24:5-6, item 7 of section 13); the seventy sevens of Dan 9:24; the new covenant (U0408), which the text sets apart: «לֹא כַבְּרִית אֲשֶׁר כָּרַתִּי אֶת־אֲבוֹתָם» (Jer 31:32).
+What the text excludes, by its own wording and by the entry: blessing or curse by any other power (Deut 23:6; Neh 13:2); judgement on nations outside the covenant (but see Isa 24:5-6, item 6 of section 13); the seventy sevens of Dan 9:24; the new covenant (U0408), which the text sets apart: «לֹא כַבְּרִית אֲשֶׁר כָּרַתִּי אֶת־אֲבוֹתָם» (Jer 31:32).
 
 ## 2. The passages, in the order of writing
 
@@ -143,7 +143,7 @@ The tribes stand «לְבָרֵךְ אֶת־הָעָם עַל־הַר גְּרִ
 «ועשית (Ketiv; Qere וְעָשִׂיתִי) אוֹתָךְ כַּאֲשֶׁר עָשִׂית אֲשֶׁר־בָּזִית אָלָה לְהָפֵר בְּרִית» ("I will do with you as you have done, who despised the curse-oath, to break the covenant", 16:59); «וְזָכַרְתִּי אֲנִי אֶת־בְּרִיתִי אוֹתָךְ בִּימֵי נְעוּרָיִךְ» (16:60; Ezek.16.59b>L1 → Lev 26:42, completed). The אָלָה despised is the covenant's sworn curse (compare Ezek 17:19, Zedekiah's oath, U0177).
 
 ### Passage 35. Ezekiel 18:5-32; 33:10-20 (Ezek.18.5a; Ezek.18.21a; Ezek.18.30a; Ezek.33.10a; Ezek.33.17a). Names it (A), for each one.
-«בְּחֻקּוֹתַי יְהַלֵּךְ וּמִשְׁפָּטַי שָׁמַר לַעֲשׂוֹת אֱמֶת צַדִּיק הוּא חָיֹה יִחְיֶה» (18:9; Ezek.18.5a>L2 → Lev 18:5, completed); «וְהָרָשָׁע כִּי יָשׁוּב מִכָּל־חטאתו (Ketiv; Qere חַטֹּאתָיו) ... וְשָׁמַר אֶת־כָּל־חֻקּוֹתַי ... חָיֹה יִחְיֶה לֹא יָמוּת» (18:21); «וְלָמָּה תָמֻתוּ בֵּית יִשְׂרָאֵל ... וְהָשִׁיבוּ וִחְיוּ» (18:31-32); «אֲנַחְנוּ נְמַקִּים» (33:10; Ezek.33.10a>L3 → Lev 26:39). Counted with a qualification (below; item 8 of section 13).
+«בְּחֻקּוֹתַי יְהַלֵּךְ וּמִשְׁפָּטַי שָׁמַר לַעֲשׂוֹת אֱמֶת צַדִּיק הוּא חָיֹה יִחְיֶה» (18:9; Ezek.18.5a>L2 → Lev 18:5, completed); «וְהָרָשָׁע כִּי יָשׁוּב מִכָּל־חטאתו (Ketiv; Qere חַטֹּאתָיו) ... וְשָׁמַר אֶת־כָּל־חֻקּוֹתַי ... חָיֹה יִחְיֶה לֹא יָמוּת» (18:21); «וְלָמָּה תָמֻתוּ בֵּית יִשְׂרָאֵל ... וְהָשִׁיבוּ וִחְיוּ» (18:31-32); «אֲנַחְנוּ נְמַקִּים» (33:10; Ezek.33.10a>L3 → Lev 26:39). Counted with a qualification (below; item 7 of section 13).
 
 ### Passage 36. Ezekiel 20:11-26 (Ezek.20.11b; Ezek.20.18b). Names it (A, B).
 «וָאֶתֵּן לָהֶם אֶת־חֻקּוֹתַי ... אֲשֶׁר יַעֲשֶׂה אוֹתָם הָאָדָם וָחַי בָּהֶם» (20:11; Ezek.L.new.2 → Lev 18:5), repeated at 20:13 and 20:21 (Ezek.20.18b>L3, a quotation); «גַּם־אֲנִי נָשָׂאתִי אֶת־יָדִי לָהֶם בַּמִּדְבָּר לְהָפִיץ אֹתָם בַּגּוֹיִם וּלְזָרוֹת אוֹתָם בָּאֲרָצוֹת» (20:23; Ezek.20.18b>L4 → Lev 26:33). The scattering is sworn in the wilderness (the sworn curse, item 1 of section 13).
@@ -231,7 +231,7 @@ The Chronicler's form of passages 39-40, with the links recorded in 2 Chronicles
 - Passage 2 (Ps 119:21): the cursed are "the arrogant" within Israel, not the people as a whole. Counted under A (the curse named, with its condition).
 - Passage 22 (Amos 5:11): the ground named is the wrong done to the poor, which the law forbids; the verse does not name the law or covenant. The curse is told in the law's words (held link), and Amos 2:4 names the despised law for Judah. Counted under B on that basis.
 - Passage 29 (Jer 21:8-10): the condition is going out to the Chaldeans, not keeping the statutes. The form is Deut 30:15 (held link); the way of life is now obedience to YHWH's word through the prophet. Counted under A.
-- Passage 35 (Ezek 18; 33): life and death for each person, not for the people in the land. Counted under A; handed on (item 8 of section 13).
+- Passage 35 (Ezek 18; 33): life and death for each person, not for the people in the land. Counted under A; handed on (item 7 of section 13).
 - Passage 38 (Lam 4:10): the Pass 3 link to Deut 28:56 was removed. Lam 4:10 is counted because the merged record holds it and Lam 2:20 (held link) shows the same curse; by itself 4:10 does not meet the wording requirement of test B.
 - Passage 53 (Mal 3:22-24): the ban is threatened on the land, the law of Moses is named, but the condition is the turning of hearts, not a statute. Counted under A.
 - Passage 57 (Neh 10:30): the people take the curse on themselves by their own act. Counted under A as the law's curse accepted; whose curse it is stays open (item 1 of section 13).
@@ -244,7 +244,7 @@ The Chronicler's form of passages 39-40, with the links recorded in 2 Chronicles
 - Ps 106:40-46: anger and the covenant remembered, in the wording of Judg 2 and Lev 26:45 («וַיִּזְכֹּר לָהֶם בְּרִיתוֹ וַיִּנָּחֵם כְּרֹב חסדו (Ketiv; Qere חֲסָדָיו)»), but no curse is named as the law's. U0023.
 - 2 Kgs 6:24-29: the siege of Samaria and the eating of a son, in the words of Deut 28:53 (2Kgs.6.24a>L0, holds). The account does not ground it in the breach of the law (2 Kgs 6:33 says only that the evil is from YHWH). Fails test B; related.
 - 2 Kgs 17:7-23: the exile of Israel, grounded in the rejected statutes and covenant («וַיִּמְאֲסוּ אֶת־חֻקָּיו וְאֶת־בְּרִיתוֹ», 17:15) and fulfilled «כַּאֲשֶׁר דִּבֶּר בְּיַד כָּל־עֲבָדָיו הַנְּבִיאִים» (17:23). It names the prophets' word, not the law's curse, and no link to the law's sanctions is recorded for it. Kept in U0301 (removal from YHWH's presence); the entry leaves the relation open (item 4 of section 13).
-- Isa 24:5-6: «עַל־כֵּן אָלָה אָכְלָה אֶרֶץ» for breaking «בְּרִית עוֹלָם». The earth and its dwellers, not Israel; handed on (item 7 of section 13).
+- Isa 24:5-6: «עַל־כֵּן אָלָה אָכְלָה אֶרֶץ» for breaking «בְּרִית עוֹלָם». The earth and its dwellers, not Israel; handed on (item 6 of section 13).
 - Amos 4:6-11; Hag 1:5-11; 2:15-19: the strokes sent and not returned from, and the blessing "from this day", belong to U0282, U0478 and U0479 (beneath this unit, reconcile-r2 M7). Not counted twice.
 - Jer 5:15-17; Hab 1:5-8: the nation from afar of Deut 28:49 (Jer.P3.L.041; Hab.1.5b link): U0339, beneath this unit. Not counted twice.
 - Jer 17:5-8: «אָרוּר הַגֶּבֶר אֲשֶׁר יִבְטַח בָּאָדָם ... בָּרוּךְ הַגֶּבֶר אֲשֶׁר יִבְטַח בַּיהוָה». Blessing and curse on trust, not on the statutes. Related.
@@ -352,7 +352,7 @@ The Chronicler's form of passages 39-40, with the links recorded in 2 Chronicles
 **F3. The doubt on U0282 at Zeph 3:6-7 (left to the study).** «הִכְרַתִּי גוֹיִם נָשַׁמּוּ פִּנּוֹתָם ... אָמַרְתִּי אַךְ־תִּירְאִי אוֹתִי תִּקְחִי מוּסָר וְלֹא־יִכָּרֵת מְעוֹנָהּ כֹּל אֲשֶׁר־פָּקַדְתִּי עָלֶיהָ». The readings:
 - (a) The strokes in Zeph 3:6-7 are YHWH's judgements on other nations, meant as a lesson to Jerusalem. On this reading the verses are not the curse of the covenant sent on Israel, and Zephaniah's part in U0282 rests on other verses. Support: 3:6 names «גוֹיִם», and 3:7 speaks of Jerusalem taking correction from them.
 - (b) The clause «כֹּל אֲשֶׁר־פָּקַדְתִּי עָלֶיהָ» may be read "all that I have appointed against her", so that the correction includes what YHWH laid on Jerusalem itself. Support: the verb פקד with על is used of visiting punishment on the one named (as in Zeph 1:8, 9, 12 «וּפָקַדְתִּי עַל»).
-The text allows both. Not closed here; handed on (item 6).
+The text allows both. Not closed here; handed on (item 5).
 
 **F4. The sworn curse of the covenant: God's oath or the people's (HO-U0027-04, still open).** The readings, with their support:
 - (a) YHWH's own sanction. Deut 29:11 «וּבְאָלָתוֹ», "his curse"; 29:13 «אָנֹכִי כֹּרֵת ... אֶת־הָאָלָה הַזֹּאת»; Judg 2:15 «וְכַאֲשֶׁר נִשְׁבַּע יְהוָה לָהֶם»; Ezek 20:23 «נָשָׂאתִי אֶת־יָדִי ... לְהָפִיץ אֹתָם»; Dan 9:11 «הָאָלָה וְהַשְּׁבֻעָה אֲשֶׁר כְּתוּבָה» is "written", that is, set by God.
@@ -368,7 +368,7 @@ My reading favours (c), but the entry and the U0027 study leave it open; recorde
 
 **F8. U0159 (scattering and gathering) disputed.** The gathering is the reversal of one curse (Deut 30:3-4; Neh 1:9); Zephaniah's restoration is YHWH's act without the condition stated (Zeph 3:19-20), while Deut 4:29; 30:2 states it. The council found g04's "broader" to match and left the placement disputed. Nothing in this study changes that; recorded, not handed on again.
 
-**F9. The entry's Books and Includes are incomplete.** The concept is named or described by its own wording in Psalms, Joshua, Judges, 1 Samuel, Amos, Hosea, Isaiah, 1-2 Kings, 2 Chronicles, Ezra and Nehemiah, and taken up in Luke, Galatians (U0665), Romans and Revelation. Handed to the council (item 9).
+**F9. The entry's Books and Includes are incomplete.** The concept is named or described by its own wording in Psalms, Joshua, Judges, 1 Samuel, Amos, Hosea, Isaiah, 1-2 Kings, 2 Chronicles, Ezra and Nehemiah, and taken up in Luke, Galatians (U0665), Romans and Revelation. Handed to the council (item 8).
 
 ## 10. Writings of the same cultures
 
@@ -401,10 +401,9 @@ My reading favours (c), but the entry and the U0027 study leave it open; recorde
 2. The discipline of Lev 26 and U0089 (F5).
 3. The placement beneath U0921 (F6).
 4. U0301 and 2 Kgs 17:7-23 (F7).
-5. (not used)
-6. Zeph 3:6-7 and U0282 (F3).
-7. Isa 24:5-6: the curse that devours the earth for the broken everlasting covenant.
-8. Ezek 18; 33: life and death for each one by the statutes.
-9. The entry's Books and Includes (F9).
+5. Zeph 3:6-7 and U0282 (F3).
+6. Isa 24:5-6: the curse that devours the earth for the broken everlasting covenant.
+7. Ezek 18; 33: life and death for each one by the statutes.
+8. The entry's Books and Includes (F9).
 
 **Left open** (recorded, not closed): F3 to F8; whose blessings are cursed in Mal 2:2 (HO-U0022-05, already handed on by the U0022 study); Deut 27:4 (citation needed).
