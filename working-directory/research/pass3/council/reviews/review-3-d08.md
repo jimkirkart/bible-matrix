@@ -182,3 +182,40 @@ None beyond those the record already gives (section 8) and hands on (HO-U0382-05
 **Handed-on matters.** HO-U0382-01 to -08 are sound. -01 joins the same placement question of U0381 and U0340; -07 goes rightly to the word study of «יַחֲרִישׁ». -08 records overlaps the list does not, and the Isa.62.1a link rests on it as decisions-review2-d08, rule 7 allows. I found no matter for the list that the study has not handed on.
 
 **Count for U0382:** corrections 1; readings added 0; register entries 1.
+
+---
+
+## U0488. Serving God
+
+Analyst s-U0488 (A02). Committed 09:35 on 2027-01-02, under the rules of reviews 1 and 2 (it cites d02 rule 5 and S1, S2, S5).
+
+**What I read.**
+- The study: record.md, notes-s-U0488.md, handed-on.jsonl (items 1-2). It queued no line.
+- The entry: concept-list.md 38.4.1; the merged record Mal.concept.23.
+- In the original (plain.md): Mal 1:6; 3:13-18; Exod 4:22-23; Job 21:14-15; Luke 15:29-31.
+- The Greek Old Testament (CCAT): Mal 3:14, 16, 17, 18.
+- Targum Jonathan on Malachi 3 (library, Sefaria): 3:14, 17, 18.
+
+**What holds.**
+- Every Hebrew, Greek and Aramaic quotation stands in plain.md, the CCAT text or the library's Targum as quoted, with the SBLGNT mark kept outside the Luke span where it stands.
+- Both counted passages are held by Mal.concept.23, so no concept link is needed, and none is queued.
+- The first hearers are kept apart; the study claims no later take-up where the wording shows none, and records Luke 15:29-31 and Job 21:15 as observations, held and handed on (item 1).
+- The LXX «αἱρετιῶ» for «וְחָמַלְתִּי» and «ἱκέται» for «קְדֹרַנִּית» are recorded as divergences, not weighed.
+- Who speaks Mal 3:14 is left open with the book's Mal.ho.6 (item 2), and the Description's "the people call it futile" is said to turn on it.
+- "Citation needed" is marked for the Persian-period texts and early Christian writers.
+
+### Plainly wrong (corrected)
+
+None.
+
+### Left open by the text (readings added)
+
+None. The open matters I found are in item 2 and section 8.
+
+### Other findings (register)
+
+- **rv3-d08-005.** Exod 4:22-23 («שַׁלַּח אֶת־בְּנִי וְיַעַבְדֵנִי») meets test A as the study states it (serving named with "the son who serves his father"), but is set aside because it has "neither the futility nor the day". That reads A as conjunctive. Options: hold its link on a widening; state the Description as the true ground; leave it to U0056.
+
+**Handed-on matters.** Items 1-2 are sound. Item 1 rightly treats Luke 15:29-31 as resting on the referent of a parable and on widening the Books. I found no matter for the list that the study has not handed on, apart from the Exodus passage in rv3-d08-005.
+
+**Count for U0488:** corrections 0; readings added 0; register entries 1.
