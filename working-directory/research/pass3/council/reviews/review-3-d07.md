@@ -388,3 +388,17 @@ I judged H1 to H4 sound.
 ### Count
 
 U0701: corrections 2; readings added 0; register entries 1 (rv3-d07-013).
+
+## Summary
+
+| Study | Analyst | Rules | Corrections | Readings added | Register entries | Most serious finding |
+|---|---|---|---|---|---|---|
+| U0389 | A05 | review 1 | 3 | 0 | 0 | A disclosure stated that the record's own readings keep open (d01 rule 6) |
+| U0340 | A01 | review 1 | 0 | 1 | 3 (001, 002, 003) | Isa 62:2-3 and 62:7 counted under tests whose words they do not carry |
+| U0055 | A07 | review 1 | 3 | 0 | 4 (003, 005, 006, 007) | Num 14:19 (P076) counted with a concept link, against the study's own reading D07; link withdrawn |
+| U0040 | A08 | review 1 | 2 | 2 | 3 (008, 009, 010) | Ps 138:2 and 93:5 counted on «הֵיכָל» and «בַּיִת», which the study holds open in D4 |
+| U0355 | A14 | review 1 | 3 | 0 | 1 (011) | Section 1 says passages use Isaiah's words that do not; link against observation tested unalike (Q-L2, O1) |
+| U0487 | A02 | reviews 1 and 2 | 1 | 0 | 1 (012) | The concept declared "Malachi's alone" without a search for the denial elsewhere (Ps 73; Zeph 1:12; Job 21:15) |
+| U0701 | A18 | reviews 1 and 2 | 2 | 0 | 1 (013) | Ps 9:4-7 linked where the count may turn on D3 (a past overthrow or the final end) |
+
+In all: 14 corrections, 3 readings added, 13 register entries (rv3-d07-001 to -013). The lines that the rules of review 2 would hold in the five earlier studies are gathered in rv3-d07-004. One queue line was appended, in review 3, to `source/bible/numbers/queue.jsonl` (Num.14.17a, U0055).
