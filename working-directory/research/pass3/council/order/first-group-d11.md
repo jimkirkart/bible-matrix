@@ -224,3 +224,123 @@ Reason: The passages are Paul's statement of what God did in Christ (2 Cor 5:21;
 
 Not selected.
 Reason: The passages are Paul's words on grief that works repentance (2 Cor 7:8-12), not God's own statement.
+
+### U0768. Not he that commendeth himself is approved, but whom the Lord commendeth (οὐ γὰρ ὁ ἑαυτὸν συνιστάνων, ἐκεῖνός ἐστιν δόκιμος, ἀλλὰ ὃν ὁ κύριος συνίστησιν)
+
+Not selected.
+Reason: The passages are Paul's words on commendation (2 Cor 3:1-3; 10:12-18), not God's own statement.
+
+### U0769. The church joined to Christ as to one husband and presented to him holy
+
+Undecided.
+Passages:
+- 2 Cor 11:2 (SBLGNT): «ζηλῶ γὰρ ὑμᾶς θεοῦ ζήλῳ, ἡρμοσάμην γὰρ ὑμᾶς ἑνὶ ἀνδρὶ παρθένον ἁγνὴν παραστῆσαι τῷ Χριστῷ», "For I am jealous for you with God's jealousy, for I betrothed you to one husband, to present you as a pure virgin to Christ".
+- Exod 20:5 (WLC): «כִּי אָנֹכִי יְהוָה אֱלֹהֶיךָ אֵל קַנָּא», "for I, YHWH your God, am a jealous God"; Isa 54:5 (WLC): «כִּי בֹעֲלַיִךְ עֹשַׂיִךְ יְהוָה צְבָאוֹת שְׁמוֹ», "for your husband is your Maker, YHWH of hosts is his name"; Hos 2:21 (WLC): «וְאֵרַשְׂתִּיךְ לִי לְעוֹלָם», "and I will betroth you to me for ever" (observations in 2Cor.CO22 and Eph.P3.C024).
+Reason: For selection: the 2 Corinthians record rests, as the entry says, on God's own declarations that He is a jealous God (Exod 20:5, spoken to the people at Sinai), that His name is YHWH of hosts who is His people's husband (Isa 54:5), and that He will betroth her to Himself (Hos 2:21-22). Against: those places are recorded as observations, not links, and the standing council passed them to the concept study to be tested (d12, question 19); the concept's own passages (2 Cor 11:2-3; Eph 5:22-33) are Paul's words.
+
+### U0770. According to the flesh (κατὰ σάρκα), set against the power of God: "walking in the flesh we do not war according to the flesh"
+
+Not selected.
+Reason: The passages are Paul's words on walking and warring according to the flesh (2 Cor 1:12-17; 10:2-4), not God's own statement.
+
+### U0771. The righteousness of God (δικαιοσύνη θεοῦ) revealed in the gospel
+
+Not selected.
+Reason: The passages are Paul's statement that God's righteousness is revealed (Rom 1:17; 3:21-26), and the word of God it cites, Hab 2:4 «וְצַדִּיק בֶּאֱמוּנָתוֹ יִחְיֶה» ("and the righteous by his faithfulness shall live"), says how the righteous live, not who God is or why He acts.
+
+### U0772. All under sin (πάντες ὑφ’ ἁμαρτίαν): sin that reigns in death, and man dead in trespasses and sins
+
+Not selected.
+Reason: The passages are Paul's account of all under sin (Rom 3:9-23; 5:12-21; Eph 2:1-3), with the psalmist's and the prophet's words (Ps 14; Isa 59:7-8), not God's own declaration.
+
+### U0774. Be filled by the Spirit (πληροῦσθε ἐν πνεύματι): the worship of the church
+
+Not selected.
+Reason: The passages are Paul's command on the church's worship (Eph 5:18-20), not God's own statement.
+
+### U0776. Children of God unblemished (ἄμωμα) in the midst of a generation crooked and perverted (τέκνα θεοῦ ἄμωμα μέσον γενεᾶς σκολιᾶς καὶ διεστραμμένης)
+
+Not selected.
+Reason: The passages are Paul's exhortation (Phil 1:10; 2:15-16), with Deut 32:5 from the song Moses speaks and Dan 12:3 from the angel's words, not God's own declaration of Himself.
+
+### U0777. Israel: God's word has not failed (οὐχ οἷον δὲ ὅτι ἐκπέπτωκεν ὁ λόγος τοῦ θεοῦ): remnant, hardening and salvation
+
+Selected.
+Passages:
+- Rom 11:4 (SBLGNT): «ἀλλὰ τί λέγει αὐτῷ ὁ χρηματισμός; Κατέλιπον ἐμαυτῷ ἑπτακισχιλίους ἄνδρας», "But what does the divine answer say to him? I have kept for myself seven thousand men", from 1 Kgs 19:18 (WLC): «וְהִשְׁאַרְתִּי בְיִשְׂרָאֵל שִׁבְעַת אֲלָפִים», "and I will leave in Israel seven thousand".
+- Rom 11:26-27 (SBLGNT): «Ἥξει ἐκ Σιὼν ὁ ῥυόμενος ... καὶ αὕτη αὐτοῖς ἡ παρ’ ἐμοῦ διαθήκη, ὅταν ἀφέλωμαι τὰς ἁμαρτίας αὐτῶν», "The deliverer will come from Zion ... and this is my covenant with them, when I take away their sins", from Isa 59:20-21 (WLC): «וַאֲנִי זֹאת בְּרִיתִי אוֹתָם אָמַר יְהוָה», "and as for me, this is my covenant with them, says YHWH".
+- Rom 9:9 (SBLGNT): «ἐπαγγελίας γὰρ ὁ λόγος οὗτος· Κατὰ τὸν καιρὸν τοῦτον ἐλεύσομαι καὶ ἔσται τῇ Σάρρᾳ υἱός», "for this is the word of promise: at this time I will come, and Sarah shall have a son".
+Reason: The two parts on which Paul's answer rests, the remnant and the salvation of all Israel, are each given in God's own first-person words (1 Kgs 19:18; Isa 59:20-21), and the question itself is whether God's own word has failed (Rom 9:6, 9); those words state what God does with His people and why.
+
+### U0778. A shadow of things to come, but the body is Christ's (σκιὰ τῶν μελλόντων, τὸ δὲ σῶμα τοῦ Χριστοῦ)
+
+Not selected.
+Reason: The passages are Paul's words on the shadow and the body (Col 2:16-17), not God's own statement.
+
+### U0779. Receive one another (προσλαμβάνεσθε ἀλλήλους), as Christ also received you
+
+Not selected.
+Reason: The passages are Paul's command to receive one another (Rom 14:1; 15:7; Phlm 17), not God's own statement.
+
+### U0780. Receive him as me (προσλαβοῦ αὐτὸν ὡς ἐμέ): the one sent received as the sender
+
+Not selected.
+Reason: The passages are Paul's request for Onesimus (Phlm 12, 17); Jesus' words in Matt 10:40 are named as other Scripture to which the record claims no link.
+
+### U0781. For love's sake I rather appeal (διὰ τὴν ἀγάπην μᾶλλον παρακαλῶ)
+
+Not selected.
+Reason: The passage is Paul's appeal to Philemon (Phlm 8-10), not God's own statement.
+
+### U0782. Not as by compulsion but of free will (μὴ ὡς κατὰ ἀνάγκην ... ἀλλὰ κατὰ ἑκούσιον)
+
+Not selected.
+Reason: The passages are Paul's words on consent (Phlm 14), not God's own statement.
+
+### U0783. The hearts of the saints refreshed (τὰ σπλάγχνα τῶν ἁγίων ἀναπέπαυται)
+
+Not selected.
+Reason: The passages are Paul's words on the refreshing of the saints (Phlm 7, 20), not God's own statement.
+
+### U0784. There is no power but of God (οὐ γὰρ ἔστιν ἐξουσία εἰ μὴ ὑπὸ θεοῦ)
+
+Not selected.
+Reason: The passage is Paul's teaching on governing authority (Rom 13:1-7), and the places named as other Scripture are Wisdom's speech (Prov 8:15-16), Daniel's praise (Dan 2:21) and the watchers' decree (Dan 4:14 MT), not God's own declaration.
+
+### U0785. Emmanuel, God with us (Ἐμμανουήλ, μεθ’ ἡμῶν ὁ θεός)
+
+Selected.
+Passages:
+- Matt 1:23 (SBLGNT): «καὶ καλέσουσιν τὸ ὄνομα αὐτοῦ Ἐμμανουήλ· ὅ ἐστιν μεθερμηνευόμενον Μεθ’ ἡμῶν ὁ θεός», "and they shall call his name Emmanuel, which is, translated, God with us", from the sign the Lord gives Ahaz (Isa 7:10, 14, WLC: «וַיּוֹסֶף יְהוָה דַּבֵּר אֶל־אָחָז ... לָכֵן יִתֵּן אֲדֹנָי הוּא לָכֶם אוֹת ... וְקָרָאת שְׁמוֹ עִמָּנוּ אֵל», "and YHWH spoke again to Ahaz ... therefore the Lord himself will give you a sign ... and she shall call his name Immanuel").
+- Matt 28:20 (SBLGNT): «καὶ ἰδοὺ ἐγὼ μεθ’ ὑμῶν εἰμι πάσας τὰς ἡμέρας», "and behold, I am with you all the days"; Matt 18:20: «ἐκεῖ εἰμι ἐν μέσῳ αὐτῶν», "there I am in their midst".
+- Exod 3:12 (WLC): «כִּי־אֶהְיֶה עִמָּךְ», "surely I will be with you"; Hag 1:13 (WLC): «אֲנִי אִתְּכֶם נְאֻם־יְהוָה», "I am with you, declares YHWH" (named in Matt.P3.concept.04).
+Reason: The concept is a name that declares who God is with His people, given in the sign the Lord speaks to Ahaz, and it is answered by Jesus' own "I am with you" spoken directly to the disciples, in the words God speaks to Moses and to the people (Exod 3:12; Hag 1:13).
+
+### U0786. Out of Egypt have I called my son (Ἐξ Αἰγύπτου ἐκάλεσα τὸν υἱόν μου): Jesus as Israel
+
+Selected.
+Passages:
+- Matt 2:15 (SBLGNT): «ἵνα πληρωθῇ τὸ ῥηθὲν ὑπὸ κυρίου διὰ τοῦ προφήτου λέγοντος· Ἐξ Αἰγύπτου ἐκάλεσα τὸν υἱόν μου», "that what was spoken by the Lord through the prophet might be fulfilled, saying, Out of Egypt I called my son".
+- Hos 11:1 (WLC): «כִּי נַעַר יִשְׂרָאֵל וָאֹהֲבֵהוּ וּמִמִּצְרַיִם קָרָאתִי לִבְנִי», "When Israel was a child I loved him, and out of Egypt I called my son".
+Reason: The name of the concept is God's own word, which Matthew calls spoken by the Lord, and in Hosea it states why He acted: He loved Israel and called His son out of Egypt; the temptation answers from Deut 6-8 are Moses' words and are not the ground of the selection.
+
+### U0787. My servant (ὁ παῖς μου), who took our weaknesses and will proclaim justice to the nations
+
+Selected.
+Passages:
+- Matt 12:18 (SBLGNT): «Ἰδοὺ ὁ παῖς μου ὃν ᾑρέτισα, ὁ ἀγαπητός μου εἰς ὃν εὐδόκησεν ἡ ψυχή μου· θήσω τὸ πνεῦμά μου ἐπ’ αὐτόν, καὶ κρίσιν τοῖς ἔθνεσιν ἀπαγγελεῖ», "Behold my servant whom I chose, my beloved in whom my soul is well pleased; I will put my Spirit upon him, and he will proclaim justice to the nations".
+- Isa 42:1 (WLC): «הֵן עַבְדִּי אֶתְמָךְ־בּוֹ בְּחִירִי רָצְתָה נַפְשִׁי נָתַתִּי רוּחִי עָלָיו מִשְׁפָּט לַגּוֹיִם יוֹצִיא», "Behold my servant, whom I uphold, my chosen, in whom my soul delights; I have put my Spirit upon him; he will bring forth justice to the nations".
+Reason: The concept is named and chiefly stated in God's own declaration of His servant, in which He says whom He has chosen, what He does for him and why (Isa 42:1-4, cited in Matt 12:18-21, with the words of the voice at the baptism); Matt 8:17 cites Isa 53:4, which is not God's speech, and is not the ground of the selection.
+
+### U0788. The Son of Man is handed over (ὁ υἱὸς τοῦ ἀνθρώπου παραδίδοται); handing over (παραδίδωμι)
+
+Undecided.
+Passages:
+- Matt 26:24 (SBLGNT): «ὁ μὲν υἱὸς τοῦ ἀνθρώπου ὑπάγει καθὼς γέγραπται περὶ αὐτοῦ, οὐαὶ δὲ τῷ ἀνθρώπῳ ἐκείνῳ δι’ οὗ ὁ υἱὸς τοῦ ἀνθρώπου παραδίδοται», "the Son of Man goes as it is written of him, but woe to that man through whom the Son of Man is handed over".
+- Mark 9:31 (SBLGNT): «Ὁ υἱὸς τοῦ ἀνθρώπου παραδίδοται εἰς χεῖρας ἀνθρώπων, καὶ ἀποκτενοῦσιν αὐτόν», "The Son of Man is handed over into the hands of men, and they will kill him".
+Reason: For selection: the passages are Jesus' own words to his disciples, which the text presents as God speaking to His people (Heb 1:1-2), and "as it is written of him" sets the handing over within God's purpose. Against: the words announce what men will do to the Son of Man rather than declare who God is or why He acts, and whether God is the agent of the passive is handed on (Mark.P3.H-09), so that the reason of God's acting is not stated in them.
+
+### U0790. My bonds in Christ (οἱ δεσμοί μου ἐν Χριστῷ): imprisonment for Christ and the gospel, and the gospel's advance through it
+
+Not selected.
+Reason: The passages are Paul's account of his bonds and the gospel's advance (Phil 1:12-18; Phlm 9-13), not God's own statement.
