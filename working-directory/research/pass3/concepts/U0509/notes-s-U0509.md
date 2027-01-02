@@ -25,3 +25,18 @@ I prayed that God's name be hallowed in this work, and asked for wisdom to read,
 - **Links** (matrix, pass3/links.jsonl, queue.jsonl; scratch u0509_sids.txt, u0509_mx.txt): Mal.3.5a>L0 → Mal 2:17 (completed, Mal.L.c15); Mal.3.13a>L0 → Mal 3:10 (completed, Mal.L.c19); Mal.3.17a>L1 → Mal 3:14 and Mal.3.19a>L0 → Mal 3:15 (hold, Mal.L.holds); Mal.2.17a>L0 → Isa 43:24 (completed, Mal.L.c8); Mal.2.17a → Isa 30:18 (added, Mal.L.a10); Ezek.9.8a>L0 → Ezek 8:12 (completed); Ezek.33.17a>L0, >L1 → Ezek 18:25, 30 (matrix). 2Pet.3.3a>L1 → Jer 17:15 was **removed** in Pass 3 (2Pet.P3.link.37, in a "link" field; lstat.py missed it). No queue line names U0509.
 - **Facts:** Mal, Zeph, Ezek, Isa, Jer, Ps, Gen, Amos: 10 or more distinct analysts. Hab 9, 2Pet 9, Job 8, Luke 9, Mic 9: fewer than 10; none signed by me; nothing in the count is ordered by them (they are held or set aside), and the places that mention their order are marked unverified. Jer's range is open at the end ("to": none), so Jer and Mal overlap; no direction is given between them.
 
+## Stage 3: judging and writing
+
+- **Tests.** A (the charge quoted, within a speech of YHWH that answers it), B (YHWH's answer in its own words, in the same speech), C (later Scripture taking up an A/B passage in wording that points to it). Applied to every passage read.
+- **Counted: 10 passages.** Zeph 1:12-13 (Zeph.1.12a, A+B); Ezek 8:12 (Ezek.8.7a, A); Ezek 9:9-10 (Ezek.9.8a, A+B); Mal 2:17 (A), 3:1-4 (B), 3:5 (B), 3:13-15 (A), 3:16 (B, reading open: link held, Mal.ho.6 / item 6), 3:17-18 (B), 3:19-21 (B, through the contained U0487; no link, S4). No passage meets C.
+- **Held at the boundary (no link):** Ezek 18:25-30; 33:17-20 (item 2); Isa 5:18-24; 2 Pet 3:3-10 (item 3); Jer 5:12-14 (item 4); Hab 1:2-4, 12-13 / 2:1-4; Jer 12:1-4, 14; Job 9:22-24; 21; 24; 40:8-12; Rev 6:10-11 (item 5).
+- **Set aside:** Ps 73:11-18; Ps 10:11, 13; Ps 94:7-11; Isa 40:27-31; Job 22:13; Rom 3:5-6; 9:14; Gen 18:25; Eccl 8:11; Amos 9:10; Mic 3:11; Jer 17:15; Luke 18:7-8; Mal 3:6-12; Mal 1:2; 2:14; 3:7-8.
+- **Quotation checks:** every Hebrew quotation (split at " / " and "...") found in plain.md (qchk4.py); every Greek OT quotation found in CCAT (qlxx.py); every Greek NT quotation found in plain.md with its SBLGNT marks; every Aramaic quotation found in the Targum files.
+- **Queued:** 4 concept links (queue_u0509.py, checked with --check: sections exist, spans within them): zephaniah Zeph.1.12a; ezekiel Ezek.8.7a, Ezek.9.8a; malachi Mal.3.1a.
+- **Handed on:** 6 items.
+- **Facts:** none signed. No place in the count is ordered by a fact with fewer than 10 analysts.
+- **Memory:** none used.
+
+## Prayer at the close
+
+I gave thanks to God for his word, that he hears the words spoken against him and answers with his coming in justice, and asked that what is wrong in this work be corrected and what is right serve his truth, in the name of Jesus.
