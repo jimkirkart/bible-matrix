@@ -119,7 +119,7 @@ Each entry gives the passage, the words in which the concept stands (WLC (OSHB);
 | P82 | Neh 2:20 | «וְלָכֶם אֵין־חֵלֶק וּצְדָקָה וְזִכָּרוֹן בִּירוּשָׁלִָם» | named | Neh.2.19a | no portion in Jerusalem |
 | P83 | Neh 5:1-5, 9-13 | «וּשְׂדֹתֵינוּ וּכְרָמֵינוּ לַאֲחֵרִים ... הָשִׁיבוּ נָא לָהֶם כְּהַיּוֹם שְׂדֹתֵיהֶם כַּרְמֵיהֶם זֵיתֵיהֶם וּבָתֵּיהֶם ... נָשִׁיב וּמֵהֶם לֹא נְבַקֵּשׁ» | shown in an account | Neh.5.1a, Neh.5.9a, Neh.5.12a | fields lost to brothers and restored |
 | P84 | Neh 11:3, 20 | «יָשְׁבוּ אִישׁ בַּאֲחֻזָּתוֹ בְּעָרֵיהֶם ... אִישׁ בְּנַחֲלָתוֹ» | named | Neh.11.3a, Neh.11.19a | each in his holding after the return |
-| P85 | Acts 13:19 | «κατεκληρονόμησεν τὴν γῆν αὐτῶν» | named | Acts.13.16b | the allotment recalled by Paul |
+| P85 | Acts 13:19 | «κατεκληρονόμησεν τὴν γῆν αὐτῶν» (*Corrected in review 2 by d05, 2027-01-02:* «⸀κατεκληρονόμησεν τὴν γῆν αὐτῶν», as SBLGNT prints it, d10 rule 9; line queued on Acts.13.16b) | named | Acts.13.16b | the allotment recalled by Paul |
 
 ## 3. The tests applied to each passage
 
