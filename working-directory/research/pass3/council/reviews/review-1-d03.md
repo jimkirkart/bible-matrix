@@ -30,3 +30,33 @@ None entered in the register. Two matters were weighed and found sound:
 U0051.H1-H4 are sound. H1 (Books fields) is the same question as U0318.H1 and U0217.H1, and the passages it cites show the name in the books it names. H2 rests on passages that do use the name (Deut 12:5, 11; Ezek 20:9; 36:22; 1 Sam 12:22; Deut 6:13; 10:8; Jer 14:14-15) and states fairly the matter of each unit that is not the name. H3 cites John 17:11-12, Phil 2:9-11, Acts 2:21, 36, Rom 10:9-13 and Rev 14:1 accurately. H4 (Exod 6:3) gives both readings with their support; the record's D01 leans to the second on the verb and the setting but does not decide, which matches H4. Josephus, Ant. 2.12.4 reads as the record quotes it.
 
 **Count for U0051:** corrections 0; readings added 2; register entries 0.
+
+## U0522. The mercy of God, received, awaited and shown
+
+**What I read.** The entry (concept-list.md section 203, with 203.1-203.8); the study's record (118 passage entries in 40 books), notes and nine handed-on items; its 112 queue lines. In the original with their context: Exod 33:18-34:7; Ps 111-112; Hos 1:6-2:25; Isa 49:14-15; 54:7-10; Dan 9:9, 18; Neh 9:16-33; 13:22; Lam 3:22-32; Zech 7:9; Luke 1:50-78; 6:35-36; 10:33-37; Jas 2:13; 5:11; Jude 21-23; Rom 9:15-25; 11:30-32; Matt 18:23-35; Mark 1:41; 5:19-20; 1 Tim 1:13-16; 2 Tim 1:16-18; 4:8; Titus 3:5; of those read and not admitted, Gen 43:30; Prov 12:10; Matt 16:22; Heb 10:28; Zech 3:2; and, for the boundary of the search, Rev 3:17 and 1 Cor 15:19. For the readings: 2 Sam 3:14; Mic 7:8. The Greek of Gen 43:14; Exod 33:19; 34:6; Deut 13:18; Hos 2:25; Ps 111:4 (LXX); Sir 2:7, 11, 18; 18:13; Wis 11:23; Pss Sol 14:9 in CCAT.
+
+**Checks.** The record's Hebrew and Greek quotations stand in plain.md or in CCAT as quoted, except the two corrected below; the ten link identifiers it cites exist; each take-up is stated from the later text to the earlier, and what the first hearers of Exod 33:19 and Hos 1-2 heard is kept apart from what Rom 9 and 1 Pet 2:10 disclose (section 7). The concept links are one line per matrix passage; the Rom.9.25a>L0 line states the Rahlfs wording correctly (CCAT Hos 2:25 «καὶ ἐλεήσω τὴν Οὐκ-ἠλεημένην καὶ ἐρῶ τῷ Οὐ-λαῷ-μου λαός μου εἶ σύ»). Outside sources (SBLGNT apparatus, the period writings) are from the library; what was not read is marked "citation needed".
+
+### Plainly wrong (corrected)
+
+1. **Section 2, "Read and not admitted", the absence of the family in Revelation.** The record said no occurrence of the family stands in John, Revelation, 1-2 Thessalonians, 2 Peter or 3 John. The adjective ἐλεεινός, of the same root, stands in Rev 3:17 «ὁ ταλαίπωρος καὶ ἐλεεινὸς» (and in 1 Cor 15:19); it was missing from the lemma list of the search. Both were read: "pitiable", of a human state, not God's mercy. Corrected: Revelation removed from the list of books without the family, the two verses recorded as read and not admitted. No queue line is required (nothing admitted, no passage changed).
+2. **Section 3, רַחוּם "used of God alone in every passage read".** The same section lists Ps 112:4 "(of the upright man)", and P018 reads it so: the record contradicted itself. Corrected to "used of God in every passage read, except Ps 112:4 if the triad there is said of the upright man", with a pointer to reading G. No queue line is required by the correction itself.
+3. **Section 4, 2 Tim 4:8.** Quoted «ὁ δίκαιος κριτής, ἐν ἐκείνῃ τῇ ἡμέρᾳ»; the SBLGNT has «ἐν ἐκείνῃ τῇ ἡμέρᾳ, ὁ δίκαιος κριτής». Corrected to the order of the text. No queue line carries the quotation.
+4. **Section 10, Sir 2:7.** Quoted «οἱ φοβούμενοι κύριον ἀναμείνατε τὸ ἔλεος αὐτοῦ»; the CCAT text has «οἱ φοβούμενοι τὸν κύριον ...». Corrected. No queue line carries the quotation.
+
+Each correction is marked in the record with "Corrected in review 1 by d03", the date and the reason, and keeps the earlier wording.
+
+### Left open by the text (readings added)
+
+1. **G, Ps 112:4 (P018).** The record says the triad «חַנּוּן וְרַחוּם וְצַדִּיק» is said of the upright man. The verse names no subject; the triad is the formula said of YHWH in 111:4, and YHWH is the light in darkness in Mic 7:8; against that, Ps 112 is about the man throughout and gives him the words Ps 111 gives YHWH (111:3; 112:3, 5). Both readings added with their support; queued on Ps.112.4a.
+2. **H, Hos 2:21 (P031).** The record says the compassion is "a bride-price God gives". With ארש the בְּ marks a price in 2 Sam 3:14, but the same verse opens «לְעוֹלָם» and 2:22 has «בֶּאֱמוּנָה», which read as the manner of the bond. Both readings added; queued on Hos.2.21a.
+
+### Other findings
+
+None entered in the register. Weighed and found sound: Prov 28:13 is admitted with the giver unnamed, and the record says so (P027); Matt 9:13; 12:7; 23:23 stand both here (P111) and in U0824, an overlap the record names.
+
+### The study's handed-on matters
+
+The nine items are sound and none is repeated here. Item 1 (Books field) is the common question of Books fields. Item 3 states honestly that חֶסֶד, חנן and חוס were read only where רחם stands; the search boundary that this review found for ἐλεεινός is of the same kind, and the correction above records it. Items 4-7 restate the entry's open placements with the reading's evidence; item 8 (whether the mercy asked of Jesus is named as God's mercy) rests on Mark 5:19-20 and Luke 8:39, which read as the record quotes them; items 2 and 9 keep open what the record did not admit.
+
+**Count for U0522:** corrections 4; readings added 2; register entries 0.
