@@ -1,0 +1,109 @@
+Share of member d01: the units of `research/pass3/council/list/w01-entries.md` (U0001 to U0061, with U0921; U0024 withdrawn, joined into U0921).
+
+### U0001. God the Maker of heaven and earth, of the sea and the dry land
+
+Selected.
+Passages: Job 38:1, 4, YHWH answering Job out of the storm and declaring himself the one who founded the earth: «וַיַּעַן־יְהוָה אֶת־אִיּוֹב מִן הַסְּעָרָה וַיֹּאמַר ... אֵיפֹה הָיִיתָ בְּיָסְדִי־אָרֶץ» ("and YHWH answered Job out of the storm and said ... where were you when I founded the earth?"), with the whole speech to 41:26. Exod 20:11, in the words God spoke to the people from the mountain (20:1), giving his making of all things as the reason of his blessing the Sabbath: «כִּי שֵׁשֶׁת־יָמִים עָשָׂה יְהוָה אֶת־הַשָּׁמַיִם וְאֶת־הָאָרֶץ ... עַל־כֵּן בֵּרַךְ יְהוָה אֶת־יוֹם הַשַּׁבָּת» ("for in six days YHWH made the heavens and the earth ... therefore YHWH blessed the Sabbath day"). Jer 27:5, named in the entry: «אָנֹכִי עָשִׂיתִי אֶת־הָאָרֶץ ... בְּכֹחִי הַגָּדוֹל» ("I, I made the earth ... by my great power"). Amos 4:13, the name proclaimed over the Maker: «יוֹצֵר הָרִים וּבֹרֵא רוּחַ ... יְהוָה אֱלֹהֵי־צְבָאוֹת שְׁמוֹ» ("former of mountains and creator of wind ... YHWH God of hosts is his name").
+Reason: In YHWH's own speeches (Job 38-41; Exod 20:11; Jer 27:5) God declares himself the Maker and gives his making as the reason of what he does, and Amos proclaims his name over it; the concept rests on those words as well as on the narrative and the hymns.
+
+### U0002. The image and likeness of God in man
+
+Not selected.
+Reason: God's own words here (Gen 1:26; 9:6) state what man is and ground the requirement of man's blood, and the concept rests on what man is, not on a declaration by God of who he is (a hard case: see the notes).
+
+### U0003. The blessing of fruitfulness: "be fruitful and multiply"
+
+Not selected.
+Reason: The passages are God's words of blessing and command, which state what he gives; the self-declaration that opens two of them (Gen 17:1; 35:11 «אֲנִי אֵל שַׁדַּי») introduces the blessing and is not what the concept holds.
+
+### U0004. The seventh day: God's rest
+
+Not selected.
+Reason: Gen 2:1-3, the whole of the concept, is the narrator's account of God's rest, not words God speaks (his word on it, Exod 20:11, is in U0114 and U0001).
+
+### U0005. The sea, Leviathan and the powers God masters
+
+Selected.
+Passages: Job 40:15, YHWH's second speech: «הִנֵּה־נָא בְהֵמוֹת אֲשֶׁר־עָשִׂיתִי עִמָּךְ» ("behold now Behemoth, which I made with you"); Job 41:2-3, YHWH declaring himself above the creature none can rouse: «וּמִי הוּא לְפָנַי יִתְיַצָּב מִי הִקְדִּימַנִי וַאֲשַׁלֵּם תַּחַת כָּל־הַשָּׁמַיִם לִי־הוּא» ("and who is he that can stand before me? who has come before me, that I should repay? under the whole heavens, it is mine"); Job 38:8-11, YHWH setting the bound of the sea: «וָאָשִׂים בְּרִיחַ וּדְלָתָיִם וָאֹמַר עַד־פֹּה תָבוֹא וְלֹא תֹסִיף» ("and I set bar and doors and said: thus far you shall come and no further").
+Reason: The centre of the concept (Job 38:8-11; 40:15-41:26) is YHWH's own speech, in which he declares the powers his making and himself their master and owner of all under heaven; the passages of Job's and the friends' speeches stand beside it.
+
+### U0006. The curse
+
+Not selected.
+Reason: Most of the curses are spoken by men (Noah, Isaac, Jacob, Lamech), and God's own (Gen 3:14, 17; 4:11; 8:21; 12:3) are sentences and promises that name the offence and the penalty, not statements of who he is.
+
+### U0007. Death, and being gathered to one's people
+
+Not selected.
+Reason: The passages are the narrative of death and burial and God's command and sentence (Gen 2:17; 3:19), which declare what befalls man, not who God is or why he acts.
+
+### U0008. Man is breath, dust and a passing shadow
+
+Not selected.
+Reason: The passages are the words of Job, his friends and the psalmists about man's frailty before God, not God's own words.
+
+### U0009. Sheol, and the hope of redemption from death
+
+Undecided.
+Passages: Hos 13:14, YHWH's first person: «מִיַּד שְׁאוֹל אֶפְדֵּם מִמָּוֶת אֶגְאָלֵם אֱהִי דְבָרֶיךָ מָוֶת אֱהִי קָטָבְךָ שְׁאוֹל נֹחַם יִסָּתֵר מֵעֵינָי» ("from the hand of Sheol I will ransom them [or: shall I ransom them?], from death I will redeem them [or: shall I redeem them?]; where are your plagues, O death? where is your sting, O Sheol? compassion is hidden from my eyes"); Hos 7:13: «וְאָנֹכִי אֶפְדֵּם וְהֵמָּה דִּבְּרוּ עָלַי כְּזָבִים» ("and I, I would redeem them, but they have spoken lies against me").
+Reason: For selection, the description itself rests on YHWH's own word of his will to ransom from Sheol (Hos 13:14; 7:13), which is a statement of what he purposes. Against, the sense of Hos 13:14 is open (a promise, or a question within the sentence of death, as the entry and H-Hos-10 keep), and the rest of the concept is the laments and hope of Job and the psalmists, not God's words.
+
+### U0010. Sin and the evil heart
+
+Not selected.
+Reason: God's words in the concept (Gen 4:7; 6:7; 8:21) declare what sin and man's heart are, and the rest is narrative and the confessions of men; none is a declaration by God of himself.
+
+### U0011. The deed returned on the doer: judgment that matches the sin
+
+Not selected.
+Reason: The passages are narratives, proverbs and sentences on particular offenders, and where YHWH speaks (Hos 4:6; Obad 15; 2 Sam 12:10-12) he pronounces judgment in the measure of the offence, which states the sin and its penalty rather than declaring who he is (a hard case: see the notes).
+
+### U0012. Innocent blood, and life for life: the shedder of blood answers with his own
+
+Not selected.
+Reason: The concept rests on the laws of bloodshed and the narratives and oracles of blood shed; the self-declaration that grounds the law (Num 35:34 «כִּי אֲנִי יְהוָה שֹׁכֵן בְּתוֹךְ בְּנֵי יִשְׂרָאֵל») is a ground that belongs to YHWH's dwelling (U0039), not the matter of this concept (a hard case: see the notes).
+
+### U0013. The covenant (בְּרִית): YHWH binds himself by covenant
+
+Selected.
+Passages: Gen 9:9, 15: «וַאֲנִי הִנְנִי מֵקִים אֶת־בְּרִיתִי אִתְּכֶם ... וְזָכַרְתִּי אֶת־בְּרִיתִי» ("and I, behold, I establish my covenant with you ... and I will remember my covenant"); Gen 17:1, 7: «אֲנִי־אֵל שַׁדַּי ... וַהֲקִמֹתִי אֶת־בְּרִיתִי בֵּינִי וּבֵינֶךָ ... לִהְיוֹת לְךָ לֵאלֹהִים וּלְזַרְעֲךָ אַחֲרֶיךָ» ("I am El Shaddai ... and I will establish my covenant between me and you ... to be God to you and to your seed after you"); Isa 54:10: «וְחַסְדִּי מֵאִתֵּךְ לֹא־יָמוּשׁ וּבְרִית שְׁלוֹמִי לֹא תָמוּט אָמַר מְרַחֲמֵךְ יְהוָה» ("but my lovingkindness shall not depart from you, and my covenant of peace shall not be moved, says YHWH, your compassionate one"); Isa 42:6, 8: «אֲנִי יְהוָה קְרָאתִיךָ בְצֶדֶק ... וְאֶתֶּנְךָ לִבְרִית עָם ... אֲנִי יְהוָה הוּא שְׁמִי» ("I am YHWH, I have called you in righteousness ... and I will give you as a covenant of the people ... I am YHWH, that is my name").
+Reason: The concept is YHWH binding himself, and its passages are his own first-person words, in which he declares himself (El Shaddai, YHWH, "your compassionate one") and states what he will be to those he binds himself to: "to be God to you".
+
+### U0921. The covenant of YHWH with Israel made at Horeb: kept by him, transgressed by Israel, renewed
+
+Selected.
+Passages: Exod 20:1-2, the words God spoke to the people: «וַיְדַבֵּר אֱלֹהִים אֵת כָּל־הַדְּבָרִים הָאֵלֶּה לֵאמֹר אָנֹכִי יְהוָה אֱלֹהֶיךָ אֲשֶׁר הוֹצֵאתִיךָ מֵאֶרֶץ מִצְרַיִם מִבֵּית עֲבָדִים» ("and God spoke all these words, saying: I am YHWH your God, who brought you out of the land of Egypt, out of the house of slaves"); Deut 5:4: «פָּנִים בְּפָנִים דִּבֶּר יְהוָה עִמָּכֶם בָּהָר מִתּוֹךְ הָאֵשׁ» ("face to face YHWH spoke with you on the mountain out of the midst of the fire"); Exod 19:4-5: «אַתֶּם רְאִיתֶם אֲשֶׁר עָשִׂיתִי לְמִצְרָיִם וָאֶשָּׂא אֶתְכֶם עַל־כַּנְפֵי נְשָׁרִים וָאָבִא אֶתְכֶם אֵלָי ... כִּי־לִי כָּל־הָאָרֶץ» ("you have seen what I did to Egypt, and I bore you on eagles' wings and brought you to myself ... for all the earth is mine"); Lev 26:44-45: «לְהָפֵר בְּרִיתִי אִתָּם כִּי אֲנִי יְהוָה אֱלֹהֵיהֶם ... לִהְיֹת לָהֶם לֵאלֹהִים אֲנִי יְהוָה» ("to break my covenant with them, for I am YHWH their God ... to be God to them: I am YHWH").
+Reason: The covenant of Horeb is made in the words God speaks directly to the people, which open with his declaration of himself and of his act, and he gives his own name as the reason he does not break it (Lev 26:44).
+
+### U0014. The promise to the fathers: land, seed and blessing, given by covenant and sworn by oath
+
+Selected.
+Passages: Gen 15:7: «אֲנִי יְהוָה אֲשֶׁר הוֹצֵאתִיךָ מֵאוּר כַּשְׂדִּים לָתֶת לְךָ אֶת־הָאָרֶץ הַזֹּאת» ("I am YHWH who brought you out of Ur of the Chaldeans to give you this land"); Gen 26:24: «אָנֹכִי אֱלֹהֵי אַבְרָהָם אָבִיךָ אַל־תִּירָא כִּי־אִתְּךָ אָנֹכִי» ("I am the God of Abraham your father; do not fear, for I am with you"); Gen 28:13: «אֲנִי יְהוָה אֱלֹהֵי אַבְרָהָם אָבִיךָ וֵאלֹהֵי יִצְחָק הָאָרֶץ ... לְךָ אֶתְּנֶנָּה» ("I am YHWH, the God of Abraham your father and the God of Isaac; the land ... to you I will give it"); Exod 3:15: «יְהוָה אֱלֹהֵי אֲבֹתֵיכֶם אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב ... זֶה־שְּׁמִי לְעֹלָם» ("YHWH, the God of your fathers, the God of Abraham, the God of Isaac and the God of Jacob ... this is my name for ever"); Exod 6:2-3: «אֲנִי יְהוָה וָאֵרָא אֶל־אַבְרָהָם ... בְּאֵל שַׁדָּי וּשְׁמִי יְהוָה לֹא נוֹדַעְתִּי לָהֶם» ("I am YHWH; and I appeared to Abraham ... as El Shaddai, but by my name YHWH I was not made known to them").
+Reason: The promise is spoken in God's own declarations of himself to the fathers and to Moses, in which he names himself the God of Abraham, Isaac and Jacob and gives that name as the ground of what he will do.
+
+### U0015. The seed
+
+Not selected.
+Reason: The passages are God's promises whose content is the offspring and its line, and where he declares himself with the seed (Gen 17:7) the declaration belongs to the covenant (U0013).
+
+### U0016. Barrenness and the opened womb: the barren woman and the son YHWH gives
+
+Undecided.
+Passages: Gen 18:13-14, YHWH speaking to Abraham: «וַיֹּאמֶר יְהוָה אֶל־אַבְרָהָם ... הֲיִפָּלֵא מֵיְהוָה דָּבָר לַמּוֹעֵד אָשׁוּב אֵלֶיךָ ... וּלְשָׂרָה בֵן» ("and YHWH said to Abraham ... is any thing too wonderful for YHWH? at the appointed time I will return to you ... and Sarah shall have a son").
+Reason: For selection, at the centre of the first account YHWH speaks of himself, that nothing is too wonderful for him, as the ground of the son he gives. Against, the rest of the concept is narrative, the words of the women and of the messenger, and prayer, and the concept's matter is the barren woman and the son rather than God's declaration of himself.
+
+### U0017. The families of the earth blessed in the chosen, and the nations turning to YHWH
+
+Not selected.
+Reason: God's promises here (Gen 12:3; 22:18; 26:4; 28:14) state what the nations will receive in the chosen, and the Psalms are calls to praise; neither is a declaration by God of himself.
+
+### U0018. Sojourning, the grave in the land, and the hope of return
+
+Not selected.
+Reason: The passages are narrative and the charges of Jacob and Joseph, with God's word of the sojourn (Gen 15:13-16) foretelling what the seed will undergo, not declaring who he is.
+
+### U0019. Kings from Abraham's body, the sceptre from Judah and the star from Jacob
+
+Not selected.
+Reason: The passages are God's promises of kings, Jacob's blessing and Balaam's oracle, which foretell the ruler to come and do not declare who God is or why he acts.
+
