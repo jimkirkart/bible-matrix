@@ -216,3 +216,103 @@ Reason: Both halves of the concept, the Creator of all and the God who does not 
 
 Not selected.
 Reason: Acts 10:25-26; 12:22-23; 14:11-15; 28:6 narrate men taken for gods, the apostles' refusals and the narrator's account of Herod's death; God does not speak in them.
+
+### U0876. Answer from the creation: instruction grounded in what God made
+
+Not selected.
+Reason: 1 Tim 2:13-14; 4:3-5; 6:7, 13, 17 are Paul's instruction grounded in what God made, in his own words about God; God does not speak in them.
+
+### U0877. Boldness (παρρησία) in speaking the word
+
+Not selected.
+Reason: The passages narrate and pray for the witnesses' boldness in speaking (Acts 4:13, 29, 31; 9:27; 13:46; 28:31); they are men's speech and prayer, not God's statement.
+
+### U0878. Nothing deserving death or chains (Οὐδὲν θανάτου ἢ δεσμῶν ἄξιον, Acts 26:31): the innocence of the accused witnesses before the rulers
+
+Not selected.
+Reason: Acts 16:37; 18:15; 23:29; 25:25; 26:31-32; 28:18 are the findings of rulers and Paul's own defence; God does not speak in them.
+
+### U0879. We ought to obey God rather than men (Πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις)
+
+Not selected.
+Reason: The concept is the witnesses' obedience to God rather than men (Acts 4:19; 5:29, 39; 11:17; 23:5; 26:19); the heavenly vision that Paul obeyed (26:14-18) and the angel's command (5:20) are cited in it only as what was obeyed, and the passages are men's words.
+
+### U0880. Having all things in common (εἶχον ἅπαντα κοινά): no one in need among them
+
+Not selected.
+Reason: Acts 2:44-45; 4:32-37; 5:1-11; 11:29; 20:35 narrate the believers' sharing and Peter's and Paul's words about it; God does not speak in them.
+
+### U0882. Sound teaching (ἡ ὑγιαίνουσα διδασκαλία), and the teaching that differs from it
+
+Not selected.
+Reason: The passages are Paul's charges about sound teaching and the teaching that differs from it (1 Tim 1:3-11; 4:1-6; 6:3-5; 2 Tim 1:13; 4:3; Titus 1:9; 2:1); they are apostolic instruction, not God's statement of Himself.
+
+### U0883. The law is good, if a man use it lawfully (καλὸς ὁ νόμος ἐάν τις αὐτῷ νομίμως χρῆται)
+
+Not selected.
+Reason: 1 Tim 1:7-10 is Paul's statement about the law and its lawful use; it names the order of the commandments but does not give God's words, and God does not speak in it.
+
+### U0884. A good conscience (συνείδησις ἀγαθή)
+
+Not selected.
+Reason: 1 Tim 1:5, 19; 3:9; 4:2 are Paul's words about a good conscience; God does not speak in them.
+
+### U0886. The only God, King of the ages (ὁ βασιλεὺς τῶν αἰώνων, μόνος θεός)
+
+Not selected.
+Reason: 1 Tim 1:17 and 6:15-16 («ὁ μακάριος καὶ μόνος δυνάστης ... ὁ μόνος ἔχων ἀθανασίαν») are Paul's doxologies, which say much of who God is but are spoken by a man to God's honour, not by God of Himself.
+
+### U0887. Good works (ἔργα ἀγαθά, καλὰ ἔργα): ready to every good work
+
+Not selected.
+Reason: The passages are Paul's charges about good works and his statement of Christ's purpose to cleanse a people zealous of them (1 Tim 2:10; 5:10; 6:18; Titus 2:14; 3:8; 2 Tim 3:17); God does not speak in them.
+
+### U0888. Quietness (ἡσυχία)
+
+Not selected.
+Reason: 1 Tim 2:2, 11-12 are Paul's instructions on prayer and learning in quietness; God does not speak in them.
+
+### U0889. The living God (θεὸς ζῶν)
+
+Not selected.
+Reason: 1 Tim 3:15 and 4:10 are Paul's words naming the church the household of the living God and God the Saviour of all; they are spoken of God by a man, not by God.
+
+### U0891. The gift of God, which is in thee (τὸ χάρισμα τοῦ θεοῦ, ὅ ἐστιν ἐν σοί), given with the laying on of hands; prophecy, and the Holy Spirit dwelling in us
+
+Not selected.
+Reason: 1 Tim 1:18; 4:14 and 2 Tim 1:6-7, 14 are Paul's words about the gift given to Timothy and the prophecies spoken over him, whose words the text does not give; God's own statement is not among the passages.
+
+### U0892. The faith received in the household and from teachers
+
+Not selected.
+Reason: 2 Tim 1:5 and 3:14-15 are Paul's words about the faith Timothy received from his household and teachers; God does not speak in them.
+
+### U0893. Refusing foolish disputes and empty talk, and warning, rebuking and refusing those who teach falsely or divide
+
+Not selected.
+Reason: 2 Tim 2:14, 16, 23-25 and Titus 1:9-13; 3:9-10 are Paul's charges to refuse disputes and rebuke false teachers; God does not speak in them.
+
+### U0894. For the sake of shameful gain (αἰσχροῦ κέρδους χάριν)
+
+Not selected.
+Reason: Titus 1:7, 11 are Paul's words about greed for shameful gain; God does not speak in them.
+
+### U0895. Confessing Christ and not denying him; his answering confession or denial (ὁμολογέω, ἀρνέομαι)
+
+Not selected.
+Reason: The concept is the believer's confession or denial of Christ and his answer to it, in Paul's faithful saying (2 Tim 2:12) and in the messages (Rev 3:5, 8); Christ's promise there («ὁμολογήσω τὸ ὄνομα αὐτοῦ ἐνώπιον τοῦ πατρός μου», Rev 3:5) is a promise to the one who conquers and not a declaration of who God is or why He acts, and God the Father does not speak.
+
+### U0896. Not ashamed (Μὴ οὖν ἐπαισχυνθῇς, 2 Tim 1:8) of the gospel, of the testimony of the Lord and of his prisoner
+
+Not selected.
+Reason: 2 Tim 1:8, 12, 16; 2:15 are Paul's charge and example of not being ashamed; God does not speak in them.
+
+### U0897. They will advance further into ungodliness (ἐπὶ πλεῖον γὰρ προκόψουσιν ἀσεβείας), but they will not advance further
+
+Not selected.
+Reason: 2 Tim 2:16; 3:9, 13 are Paul's words on the course of error and its limit; God does not speak in them.
+
+### U0898. "The Lord knoweth them that are his" (ἔγνω κύριος τοὺς ὄντας αὐτοῦ), and "let every one that nameth the name of the Lord depart from unrighteousness"
+
+Not selected.
+Reason: 2 Tim 2:19 gives the seal «Ἔγνω κύριος τοὺς ὄντας αὐτοῦ» in the words of Num 16:5, where Moses speaks to Korah («בֹּקֶר וְיֹדַע יְהוָה אֶת־אֲשֶׁר־לוֹ», "in the morning YHWH will make known who are his"); the words are Moses' and Paul's about God, not God's own.
