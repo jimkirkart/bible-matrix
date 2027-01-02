@@ -60,3 +60,28 @@ None entered in the register. Weighed and found sound: Prov 28:13 is admitted wi
 The nine items are sound and none is repeated here. Item 1 (Books field) is the common question of Books fields. Item 3 states honestly that חֶסֶד, חנן and חוס were read only where רחם stands; the search boundary that this review found for ἐλεεινός is of the same kind, and the correction above records it. Items 4-7 restate the entry's open placements with the reading's evidence; item 8 (whether the mercy asked of Jesus is named as God's mercy) rests on Mark 5:19-20 and Luke 8:39, which read as the record quotes them; items 2 and 9 keep open what the record did not admit.
 
 **Count for U0522:** corrections 4; readings added 2; register entries 0.
+
+## U0027. God's oath: "By myself have I sworn"
+
+**What I read.** The entry (concept-list.md section 5, with 5.1) and decisions D01-07 and D01-47 as the entry states them; the study's record (154 passages: group A 122, B 18, C 14; 14 undetermined; 146 excluded), notes and eight handed-on matters; its 22 queue lines in six books. In the original with their context: Gen 12:7; 15:18; 21:23-31; 22:15-18; 24:3-9; 26:3-5; 50:24-25; Exod 6:8; 32:13; Num 14:20-35; Deut 1:34-35; 4:21, 31; 7:8, 12; 9:5; 29:11-13; Josh 21:43-45; 1 Sam 3:14; 2 Sam 3:9; Ps 89:4, 35-36; 95:11; 105:9-10; 110:4; 132:11; Amos 4:2; 6:8; 8:7; Isa 45:23; 54:9; Jer 11:3-5; 22:5; 44:26; 51:14; Ezek 17:16-19; 20:5-6, 15, 23; 33:11; Luke 1:72-73; Acts 2:30; Rom 14:11; Phil 2:10-11; Heb 3:11-4:5; 6:13-18; 7:20-28; of those excluded or undetermined, Dan 12:7; Rev 10:6; Isa 5:9; 22:14; Exod 17:16; Hab 3:9. The Greek of Gen 22:16-17; Exod 6:8; 32:13; Deut 32:40; Amos 4:2; 6:8; 8:7; Isa 14:24; 45:23; 49:18; Jer 22:5; 28:14 (51:14); Ezek 17:19; Sir 44:21; Wis 12:21; 18:6; Bar 2:34; 4 Macc 5:29 in CCAT. Philo, Legum Allegoriae 3.203 and 3.207 in the library copy (First1KGreek tlg0018.tlg002), where the words quoted stand. The matrix entries of Gen.24.5a, Jer.11.1a and Jer.51.11a.
+
+**Checks.** Every Hebrew and Greek quotation stands in plain.md or in CCAT as quoted (Greek case and accent differences only). Each take-up in section 15 runs from the later text to the earlier. The record keeps the first hearers apart from the later disclosure where a later text names as sworn what an earlier text gave without an oath word (F1), and hands that question on. The repairs of broken link targets (Q4, Q6-Q11) name targets that the notes of the links already give; Jer.11.1a>L0 and >L1 do read "None (Deut.4.15b)" and "None (Deut.27.26a)" in the matrix. Outside sources are from the library or marked "citation needed".
+
+### Plainly wrong
+
+None found.
+
+### Left open by the text (readings added)
+
+1. **D9, Gen 24:7.** The record answers in two ways which oath Abraham names: the oath of 22:16 (group A1; Q2) and the word of 12:7 named sworn (F1; HO-U0027-01). The words after «לֵאמֹר» are 12:7 word for word; 22:16 is the only oath of God to Abraham recorded before; 15:18 has the same words of the land in the covenant rite. Added as D9 with the three readings and their support; queued on Gen.24.5a beside the study's Q2 line.
+
+### Other findings (dispute register)
+
+1. **rv1-d03-001.** Whether the link queued as Q2 (Gen 24:7 → Gen 22:16, on the verb «נִשְׁבַּע» alone) should be made. A line is queued on Gen.24.5a asking that it wait for the council's decision.
+2. **rv1-d03-002.** Whether the link queued as Q5 (Jer 51:14 → Amos 6:8, "repetition", the only two oaths «בְּנַפְשׁוֹ») is a link or an observation: its justification does not say what Jeremiah means by Amos's words, and the same study records the parallel pair of oaths «בְּקָדְשׁוֹ» (Amos 4:2; Ps 89:36) as an observation. A line is queued on Jer.51.11a asking that it wait for the council's decision.
+
+### The study's handed-on matters
+
+HO-U0027-01 to -08 are sound and are not repeated. -01 (later texts naming as sworn) rests on passages that read as stated (Deut 4:21 with Num 20:12; 2 Sam 3:9; Isa 54:9 with Gen 9:11; Judg 2:15). -02 is the Books question. -03 (Ezek 20:23 and Ps 106:26-27) and -08 (Amos 4:2 and Ps 89:36) turn on the open date of the Psalms, as stated. -04 (the sworn curse) and -05 (the messenger's oath, Dan 12:7; Rev 10:6) are true boundaries. -06 fairly asks whether Josh 9:19-20 and 2 Sam 21:1-7 show what an oath binds as plainly as Genesis. -07 joins H-Amos-03.
+
+**Count for U0027:** corrections 0; readings added 1; register entries 2.
