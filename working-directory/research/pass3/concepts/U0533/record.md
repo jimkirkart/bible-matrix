@@ -106,6 +106,7 @@ Each entry gives the reference, the wording, the basis and how it shows the conc
   - God makes the lights and "gives" (נָתַן) them in the heaven to give light on the earth. They mark seasons, days and years, and God sees that it is good.
   - First hearers: the lights are God's works, set in their places by him, and good.
   - The book record names Gen 1:14-18 as an observation for the title "Father of lights". Whether Jas 1:17 speaks of these lights is open (D5). The Greek word here is φωστῆρες, not φῶτα.
+  - *(Decided in review 2 by d08, 2027-01-02, rv2-d03-003: P001 is placed as undetermined until the standing council decides H-U0533-01, whether the Old Testament statements of God as maker and giver of the lights belong to the concept or bear only on the title. A record does not count a passage as belonging while it hands on whether it belongs (decisions-review2-d08, rule 4). The concept link queued on it is held until that decision; the passage stays in this section with its reading. The earlier wording is kept.)*
 
 ### Exodus (Scripture, 1446-1406 BC)
 
@@ -121,6 +122,7 @@ Each entry gives the reference, the wording, the basis and how it shows the conc
   - *Described* (YHWH's speech from the storm).
   - The questions make YHWH the one who brings the rain, the dew and the stars in their seasons (38:31-32), and who knows and sets the ordinances of the heavens. The word "father" stands here for the origin of a thing of the heavens.
   - The Greek of 38:33 renders חֻקּוֹת ("ordinances") by «τροπάς» ("turnings"), the word of Jas 1:17 «τροπῆς». That is a fact of the Greek. It does not show that James took it up (section 4; D5, D12).
+  - *(Decided in review 2 by d08, 2027-01-02, rv2-d03-003: P003 is placed as undetermined until the standing council decides H-U0533-01, whether the Old Testament statements of God as maker and giver of the lights belong to the concept or bear only on the title. A record does not count a passage as belonging while it hands on whether it belongs (decisions-review2-d08, rule 4). The concept link queued on it is held until that decision; the passage stays in this section with its reading. The earlier wording is kept.)*
 - **P004. Job 42:10-12.** «וַיֹּסֶף יְהוָה אֶת־כָּל־אֲשֶׁר לְאִיּוֹב לְמִשְׁנֶה» ("and YHWH added all that Job had, double", 42:10); «וַיהוָה בֵּרַךְ אֶת־אַחֲרִית אִיּוֹב מֵרֵאשִׁתוֹ» ("and YHWH blessed the latter end of Job more than his beginning", 42:12). Rahlfs: «ἔδωκεν δὲ ὁ κύριος διπλᾶ ὅσα ἦν ἔμπροσθεν Ιωβ».
   - *Shown.*
   - Taken up: Jas 5:11 «τὸ τέλος κυρίου εἴδετε», by the matrix links Jas.5.7b>L1, L2 (back-reference).
@@ -144,6 +146,7 @@ Each entry gives the reference, the wording, the basis and how it shows the conc
   - The heavens and the earth that God made are changed. He is the same. Observation: this is the contrast Jas 1:17 draws between the Father of the lights and variation, but the words differ (ἀλλάσσω against παραλλαγή).
   - Taken up: Heb 1:10-12, matrix link Heb.1.5b>L6 (quotation; *(Corrected in review 2 by d03, 2027-01-02: completed in Pass 3 as "explicit citation", hebrews/pass3/links.jsonl)*). What Hebrews discloses: it says the words "to the Son" (1:8), and repeats «ὁ αὐτός» of Jesus Christ (13:8). Hebrews does not take them up of the Father's giving.
   - Overlap with U0512.
+  - *(Decided in review 2 by d08, 2027-01-02, rv2-d03-002: the test the study states for this strand (section 2, Includes) is God's unchangeableness as the ground of his giving. Ps 102:26-28 sets the God who remains against the heavens he made (102:26 «וּמַעֲשֵׂה יָדֶיךָ שָׁמָיִם»), and 102:29 makes his being the same the ground that the children of his servants dwell and their seed is established. Num 23:19-20, set aside in section 11, has the same join in its own words: «לֹא אִישׁ אֵל וִיכַזֵּב ... וּבֵרֵךְ וְלֹא אֲשִׁיבֶנָּה», the God who does not lie or repent has blessed, and the blessing cannot be turned back. Applied alike, the test does not part the two: both join unchangeableness to what God gives, and 1 Sam 15:29 and Heb 13:8 join it to no gift. Whether this strand belongs to U0533 or to U0512 is the matter of H-U0533-03, which the study handed on, so the pair is decided with it: P008 is placed as undetermined, its concept link on Ps.102.24a held, and Num 23:19-20 is added to H-U0533-03 (handed-on H-U0533-07). The earlier wording is kept.)*
 - **P009. Ps 103:8.** «רַחוּם וְחַנּוּן יְהוָה אֶרֶךְ אַפַּיִם וְרַב־חָסֶד». Rahlfs 102:8: «οἰκτίρμων καὶ ἐλεήμων ὁ κύριος».
   - *Named* (the formula of Exod 34:6).
   - The book record names it for the same formula. U0052 and U0522 hold it. Recorded here only as the nearest wording to Jas 5:11 «ὁ κύριος καὶ οἰκτίρμων».
@@ -151,6 +154,8 @@ Each entry gives the reference, the wording, the basis and how it shows the conc
   - *Described.*
   - One psalm praises "the God of heaven" (136:26) as the maker of the great lights and the giver of bread to all flesh. It grounds each line in his steadfast love for ever.
   - Link candidate: Jas 1:17 «τοῦ πατρὸς τῶν φώτων» → Ps 136:7, Rahlfs «τῷ ποιήσαντι φῶτα μεγάλα» (allusion, possible). *(Review 2 by d03, 2027-01-02: whether one shared word, however rare, makes this link is entered in the dispute register, rv2-d03-001; a line is queued on Jas.1.13b asking that the link wait for the council's decision.)* The plural «φῶτα» of the heavenly bodies stands, in the Greek Old Testament books of the library, here and at Jer 4:23 («οὐκ ἦν τὰ φῶτα αὐτοῦ», of the heaven). James does not mark a take-up (D5; section 13).
+  - *(Decided in review 2 by d08, 2027-01-02, rv2-d03-003: P010 as it concerns 136:7-9 is placed as undetermined until H-U0533-01 is decided, and the concept link on Ps.136.4a is held; 136:25-26 (Ps.136.23a, God the giver of bread to all flesh) is not touched by that matter and stands.)*
+  - *(Decided in review 2 by d08, 2027-01-02, rv2-d03-001: the link candidate Jas 1:17 → Ps 136:7 is not made. The two ends share one word, the plural φῶς of the heavenly bodies (Rahlfs 135:7; the Hebrew has «אוֹרִים», not the «מְאֹרֹת» of Gen 1:14-16). The other marks in Jas 1:17 («παραλλαγή», «τροπῆς») are not words of Ps 136, and Jas 1:5 «τοῦ διδόντος θεοῦ πᾶσιν» stands twelve verses away from the span and answers Rahlfs 135:25 «ὁ διδοὺς τροφὴν πάσῃ σαρκί» only in the common verb and «πᾶς», which stand as much in Ps 145:15-16. So the wording does not point to this psalm alone, and James names no maker but a Father. The relation is recorded as an observation, with the wording at both ends as above (decisions-review2-d08, rule 1). It may be weighed again if the title study of «ὁ πατὴρ τῶν φώτων» and H-U0533-01 find that the title itself points to Ps 136. The earlier wording above is kept.)*
 - **P011. Ps 145:8-9, 15-16.** «חַנּוּן וְרַחוּם יְהוָה ... טוֹב־יְהוָה לַכֹּל וְרַחֲמָיו עַל־כָּל־מַעֲשָׂיו» (145:8-9); «וְאַתָּה נוֹתֵן־לָהֶם אֶת־אָכְלָם בְּעִתּוֹ פּוֹתֵחַ אֶת־יָדֶךָ» (145:15-16). Rahlfs 144:9: «χρηστὸς κύριος τοῖς σύμπασιν».
   - *Described* (David).
   - The formula of the name is followed by "good to all" and by the giving of food to all in its season. Observation: Jas 1:5 «τοῦ διδόντος θεοῦ πᾶσιν». U0801 records 145:15-16 for the Father's care.
@@ -189,6 +194,7 @@ Each entry gives the reference, the wording, the basis and how it shows the conc
   - *Described* (YHWH's word after the promise of the new covenant, 31:31-34).
   - YHWH gives the lights, and their fixed ordinances pledge that Israel will not cease.
   - Observation: the giver of the lights and the constancy of what he has fixed stand together, as in Jas 1:17. No text marks a take-up.
+  - *(Decided in review 2 by d08, 2027-01-02, rv2-d03-003: P017 is placed as undetermined until the standing council decides H-U0533-01, whether the Old Testament statements of God as maker and giver of the lights belong to the concept or bear only on the title. A record does not count a passage as belonging while it hands on whether it belongs (decisions-review2-d08, rule 4). The concept link queued on it is held until that decision; the passage stays in this section with its reading. The earlier wording is kept.)*
 
 ### 1 Kings (Scripture, 561-538 BC)
 
@@ -273,6 +279,7 @@ Each entry gives the reference, the wording, the basis and how it shows the conc
   - *Described.*
   - God is light with no darkness in him. Observation: Jas 1:17 speaks of the Father "of the lights" with whom there is no «ἀποσκίασμα» ("shadow"). The ideas lie near each other, but the words differ, and no text marks a take-up (D5).
   - U0371 holds the verse.
+  - *(Decided in review 2 by d08, 2027-01-02, rv2-d03-002: P041 is not counted. By the study's own test in section 11, which sets aside Isa 60:19-20 because «God is the light, not the Father of the lights who gives», 1 John 1:5 goes the same way: it says that God is light and that no darkness is in him, and it names no giving, no gift and no lights of which he is Father. Both passages are kept as observations with Jas 1:17 for D5 and as passages of U0371. The concept link on 1John.1.5b is withdrawn by an appended line. The count in section 3 becomes 42 numbered entries, 22 in the New Testament, in 21 books (1 John 0). The earlier wording is kept.)*
 
 ### 2 Peter (tradition, AD 50-68)
 
@@ -294,6 +301,7 @@ Each entry gives the reference, the wording, the basis and how it shows the conc
   - *Named* (δώρημα, δωρεά).
   - God's gift of righteousness is set against the one man's trespass and its death, as Jas 1:15-17 sets the Father's gift against sin and death.
   - «δώρημα» stands in the New Testament only here and at Jas 1:17 (located by script). U0594 holds the passage as grace. It is recorded here for the word and the contrast only.
+  - *(Decided in review 2 by d08, 2027-01-02, rv2-d03-002: P044 is not counted. The study counts it, in its own words, "for the word and the contrast only"; a concept is never read into a word because the word occurs (specification, "Concepts"). The passage names «ἡ χάρις τοῦ θεοῦ καὶ ἡ δωρεὰ ἐν χάριτι» and the gift of righteousness, which is the grace the study's section 2 excludes "except where God is named as the giver in this concept's terms", and it sets aside 2 Cor 9:15 and Eph 2:8 on that ground. Rom 5:15-17 names none of those terms (to all, from above, unchanging, no evil) and goes with them, to U0594. The rarity of «δώρημα» (Rom 5:16; Jas 1:17) is kept as an observation for the word study. The concept link on Rom.5.15a is withdrawn by an appended line. With P041, the count becomes 41 numbered entries in 21 books, 21 of them in the New Testament, in 10 books (Romans 2). The earlier wording is kept.)*
 - **P045. Rom 8:32.** «ὅς γε τοῦ ἰδίου υἱοῦ οὐκ ἐφείσατο ... πῶς οὐχὶ καὶ σὺν αὐτῷ τὰ πάντα ἡμῖν χαρίσεται;».
   - *Described.*
   - The giver of the Son gives all things with him. U0801 records it for the "how much more".
@@ -343,6 +351,8 @@ Each entry gives the reference, the wording, the basis and how it shows the conc
 The numbers P021-P029 are not used.
 
 *(Review 2 by d03, 2027-01-02: whether every counted entry meets the record's own tests of what counts (section 11 sets aside Isa 60:19-20, Num 23:19, 1 Sam 15:29, Heb 13:8, 2 Cor 9:15 and Eph 2:8 on grounds that also hold of P041, P008 and P044) is entered in the dispute register as rv2-d03-002; whether P001, P003, P010 and P017 are counted and linked while H-U0533-01 asks whether they belong, as rv2-d03-003. The double signature of two facts by the analyst of this study under two study names (section 15) is rv2-d03-004. Nothing in the count is changed by the review.)* Entries whose relation to James is marked "observation" are included because each states the concept in its own words; the relation to James is recorded as an observation and not as a link.
+
+*(Decided in review 2 by d08, 2027-01-02: after rv2-d03-002, P041 and P044 are not counted, so 41 numbered entries are counted, in 21 books (Old Testament 20, in 11 books; New Testament 21, in 10 books, without 1 John; Romans 2). P008 (rv2-d03-002, with H-U0533-03) and P001, P003, P010 for 136:7-9, and P017 (rv2-d03-003, with H-U0533-01) are placed as undetermined, their concept links held. The signatures of section 15 (rv2-d03-004) are left to the council's secretary.)*
 
 ---
 
@@ -437,6 +447,7 @@ In the New Testament:
 | Jas 5:11 | Job 42:10-12 | «τὸ τέλος κυρίου εἴδετε» / «וַיהוָה בֵּרַךְ אֶת־אַחֲרִית אִיּוֹב» | The end shows that the Lord is compassionate. Matrix links exist. |
 | Heb 1:10-12 | Ps 102:26-28 | «σὺ δὲ ὁ αὐτὸς εἶ» / Rahlfs 101:28 «σὺ δὲ ὁ αὐτὸς εἶ»; «וְאַתָּה־הוּא» | Said to the Son. Matrix link exists. |
 | Jas 1:17 (candidate) | Ps 136:7 | «τοῦ πατρὸς τῶν φώτων» / Rahlfs 135:7 «τῷ ποιήσαντι φῶτα μεγάλα»; «לְעֹשֵׂה אוֹרִים גְּדֹלִים» | If taken up, the maker of the great lights, whose love is for ever, is the Father with whom there is no variation. Possible only (D5). |
+| Jas 1:17 (observation; Decided in review 2 by d08, 2027-01-02, rv2-d03-001) | Ps 136:7 | as in the row above | Not a link: one shared word, and the other marks of Jas 1:17 are not words of the psalm. The row above is kept as the study wrote it. |
 | Jas 1:5 (observation; corrected in review 2 by d03, 2027-01-02, see P013) | Prov 2:6 | «αἰτείτω παρὰ τοῦ διδόντος θεοῦ ... σοφίας» / Rahlfs «κύριος δίδωσιν σοφίαν»; «כִּי־יְהוָה יִתֵּן חָכְמָה» | Not a link: common words that stand also in Dan 2:21. Earlier: "If taken up, the wisdom the son seeks in Proverbs is given to any who ask in faith. Possible only." |
 
 Observations only (the wording does not demonstrate a link):
@@ -542,10 +553,13 @@ Observations only (the wording does not demonstrate a link):
 - **Gen 22:1; Deut 8:2, 16; 2 Sam 24:1 with 1 Chr 21:1; Matt 6:13; Luke 11:4; 1 Cor 10:13.** These are recorded in D2. They concern God's testing. They state nothing of the giver of good and bear on the concept only through Jas 1:13.
 - **Isa 45:7; Lam 3:38; Job 1:21; 2:10.** Recorded in D3. Job 1:21 «יְהוָה נָתַן וַיהוָה לָקָח» names YHWH as giver, but with taking, and is for D3. The matrix links Jas 5:11 to it (Jas.5.7b>L3).
 - **Num 23:19; 1 Sam 15:29; Heb 6:17-18; 13:8.** God does not lie or repent; the unchangeable counsel; Jesus Christ the same. These are U0512. They state no giving.
+  - *(Decided in review 2 by d08, 2027-01-02, rv2-d03-002: Num 23:19 is read with 23:20, where the unchanging God's blessing cannot be turned back. It is not counted here and not left aside either: it goes with Ps 102:26-28 to H-U0533-03 (H-U0533-07). 1 Sam 15:29, Heb 6:17-18 and 13:8 stay aside: they join unchangeableness to a word, a counsel or a person, not to a gift.)*
 - **Isa 60:19-20 with Rev 21:23; 22:5.** YHWH as everlasting light in place of sun and moon. This is U0371 and the new creation. God is the light, not the Father of the lights who gives. Not included.
+  - *(Decided in review 2 by d08, 2027-01-02, rv2-d03-002: the same ground sets aside 1 John 1:5 (P041); see there.)*
 - **Ps 19:2-7** (the heavens tell the glory of God; the sun in its circuit). No word of giving or of the Father. Not included.
 - **Jas 2:5; 2:19; 5:17-18.** God chose the poor rich in faith; God is one; "the heaven gave rain" after Elijah's prayer. 5:18 «ὁ οὐρανὸς ὑετὸν ἔδωκεν» does not name God as giver, and it is U0520's. Not included.
 - **Eph 1:3; 2:8; 2 Cor 9:15; 1 Pet 4:10.** Blessing, the gift of God as grace, God's indescribable gift, the manifold grace of God. These are U0594, grace. They name gifts, but not the giver in this concept's terms (to all, from above, unchanging, no evil). Not included.
+  - *(Decided in review 2 by d08, 2027-01-02, rv2-d03-002: the same ground sets aside Rom 5:15-17 (P044); see there.)*
 - **Luke 15:20; John 3:16; 1 John 3:1.** Love given, and the Father's compassion in a parable. U0565, U0627 and U0801 hold them.
 - **Deut 33:14; Wis 7:18.** Usage of τροπή only (section 4).
 
