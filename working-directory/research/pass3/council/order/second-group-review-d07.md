@@ -136,3 +136,142 @@ Member's judgement: strong.
 Review: confirmed.
 Rank: 2.
 Reason: The central passage, Deut 6:5 «וְאָהַבְתָּ אֵת יְהוָה אֱלֹהֶיךָ בְּכָל־לְבָבְךָ», is the consequence of Deut 6:4, which U0125 names as the ground of Israel's love, so it cannot be read without U0125; but the relation is recorded as related (d02 section 13), the unit is placed beneath U0067, and Deut 6:5 is not a passage of U0125.
+
+### U0128. A holy people, a kingdom of priests and a holy nation, God's treasured possession
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The title is given because YHWH chose the people (Deut 7:6; 14:2 «וּבְךָ בָּחַר יְהוָה לִהְיוֹת לוֹ לְעַם סְגֻלָּה»), so the possession cannot be read without U0127, and the unit is placed beneath U0064 [agreed] and U0127 [recorded: g02.E004, g06.16].
+
+### U0129. YHWH will not forsake his people, for his great name's sake
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: Its one verse gives two first-group grounds, «בַּעֲבוּר שְׁמוֹ הַגָּדוֹל» and «כִּי הוֹאִיל יְהוָה לַעֲשׂוֹת אֶתְכֶם לוֹ לְעָם» (1 Sam 12:22), the name (U0051, U0439) and the choice not for merit (U0127), beneath which the unit is placed [recorded: g02.E005].
+
+### U0133. The nations left to test Israel
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: Its whole passage opens with YHWH's word «יַעַן אֲשֶׁר עָבְרוּ הַגּוֹי הַזֶּה אֶת־בְּרִיתִי» (Judg 2:20), a passage of U0921, and the description states the leaving of the nations as following that breach; the testing «הֲשֹׁמְרִים הֵם אֶת־דֶּרֶךְ יְהוָה» (2:22) is the form of Deut 8:2, which U0106 holds.
+
+### U0136. Witnesses against Israel to the covenant
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: Every witness of the unit testifies to the covenant and against its breach (Deut 4:23-26; 31:16-28; Josh 24:22-27), so none of its passages is read without U0921, beneath which it is placed [recorded: g02.E016].
+
+### U0137. Breach of faith (maʿal) toward YHWH, and the guilt it brings on the whole people
+
+Member's judgement: partial.
+Review: partial.
+Reason: The concept is defined by its own term, a breach of trust toward YHWH, in passages that do not name the covenant (Josh 22:16-20; 2 Chr 26:16; Ezra 9:2-7); only Achan's deed is called transgressing «בְּרִיתִי» (Josh 7:11), and the placement beneath U0921 is a relation that reaches part of the passages, not the centre.
+
+### U0139. Hearing the word of YHWH and doing it, and rebellion against his mouth
+
+Member's judgement: partial.
+Review: partial.
+Reason: The centre, hearing the word and doing it (Deut 4:1-2; 30:11-14; 32:47; Ezek 2:5-7; Luke 8:21; Jas 1:22-25), is read in its own passages; the first-group concepts touch it at Jer 7:23, Luke 9:35 and Mark 12:29 and in its placements beneath U0921 and U0117, none of which is needed to read the centre.
+
+### U0141. The hidden things and the revealed
+
+Member's judgement: partial.
+Review: partial.
+Reason: Deut 29:28 closes the renewal in Moab held in U0921, and "all the words of this Torah" are that covenant's words, but the saying «הַנִּסְתָּרֹת לַיהוָה אֱלֹהֵינוּ וְהַנִּגְלֹת לָנוּ» and the near commandment of Deut 30:11-14 are read in their own words; the unit is placed beneath U0139, not beneath a first-group concept.
+
+### U0146. Memorial and the children's question
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The memorial is set up so that the children are told what YHWH did and «לְמַעַן דַּעַת כָּל־עַמֵּי הָאָרֶץ אֶת־יַד יְהוָה» (Josh 4:22-24), a passage of U0054, beneath which the unit is placed [recorded: g02.E029]; the heaps and stones of Josh 22 and 24 are lesser strands.
+
+### U0147. The crossing of the Jordan as the sea repeated
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The crossing is told «כַּאֲשֶׁר עָשָׂה יְהוָה אֱלֹהֵיכֶם לְיַם־סוּף» (Josh 4:23), followed by the Passover, so the concept has no centre apart from the exodus of U0055, beneath which it is placed [recorded: g02.E031].
+
+### U0148. YHWH fights for his people and saves them from the hand of their enemies: the battle is YHWH's
+
+Member's judgement: partial.
+Review: partial.
+Reason: The centre, YHWH going before his people and fighting for them (Deut 1:30; 20:4; Josh 10:14; 2 Chr 20:15-17), is read in its own passages and stands beneath U0122, not a first-group concept; the purpose "that all the earth may know" (1 Sam 17:46; 2 Kgs 19:19) and the presence that grounds courage (Deut 31:6-8) touch U0125, U0054 and U0036 only in those places.
+
+### U0149. The charge to be strong and courageous, and not to fear
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The ground of every charge is YHWH's presence, «כִּי עִמְּךָ יְהוָה אֱלֹהֶיךָ בְּכֹל אֲשֶׁר תֵּלֵךְ» (Josh 1:9; Hag 2:4), and the entry excludes self-reliance for that reason; Josh 1:9 and Hag 2:4 are passages of U0036, beneath which the unit is placed [recorded: g02.E033, g06.27].
+
+### U0158. The wilderness: testing, humbling and provision
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The centre is YHWH's testing «לָדַעַת אֶת־אֲשֶׁר בִּלְבָבְךָ» (Deut 8:2), and U0106 holds every testing passage of the unit (Exod 15:25; 16:4; 20:20; Deut 8:2, 16; 13:4; d02 question 44), so its central passages are the words of a first-group concept; Deut 8:5 is the father's discipline of U0156.
+
+### U0159. Scattering among the nations and gathering home: exile, return and the new exodus
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The return is named in place of the exodus (Jer 16:14-15 «וְלֹא־יֵאָמֵר עוֹד חַי־יְהוָה אֲשֶׁר הֶעֱלָה ... מֵאֶרֶץ מִצְרָיִם») and the scattering answers the broken covenant that YHWH does not forget (Deut 4:25-31), so it cannot be read without U0055 and U0921; but it is placed beneath U0519 and U0274, not a first-group concept, and only Deut 4:31 of its central passages is held in U0921.
+
+### U0922. The exodus as the pattern of YHWH's redemption: the new exodus and the way
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The concept is the exodus taken as the pattern, grounded in YHWH's «כִּי הֶעֱלִתִיךָ מֵאֶרֶץ מִצְרַיִם וּמִבֵּית עֲבָדִים פְּדִיתִיךָ» (Mic 6:4; Isa 51:9-11; 63:11-14), and cannot be read without U0055; but it is placed beneath U0341 and U0918, not a first-group concept, and its passages are not among those of U0055.
+
+### U0161. Turning back to God and repentance, with the fruit it bears
+
+Member's judgement: strong.
+Review: partial.
+Reason: The call to turn and its fruit are read in their own words across the prophets and the New Testament (1 Sam 7:3; Hos 14:2-5; Jer 25:4-5; Ezek 18:30-32; Zech 1:3; Luke 3:8; Acts 2:38); the proclaimed name grounds the call only at Joel 2:13 «כִּי־חַנּוּן וְרַחוּם הוּא», and U0744 is placed beneath this unit [agreed], so its dependence runs from U0744 to U0161, not the reverse.
+
+### U0163. No image: YHWH heard, not seen
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The ban is the second of the ten words (Deut 5:8, U0135), grounded in the voice at Horeb where YHWH declared his covenant (Deut 4:12-13), and it closes «כִּי יְהוָה אֱלֹהֶיךָ אֵשׁ אֹכְלָה הוּא אֵל קַנָּא» (4:24), a passage of U0162. The unit is no longer waiting: it was assigned on 2027-01-02 to study-06, taken up by s-U0135 (`order-of-studies.md`), and does not need a place in the second group.
+
+### U0164. The nations and their gods; the allotment of the nations
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The gods of the nations are named in YHWH's own word «הֵם קִנְאוּנִי בְלֹא־אֵל» (Deut 32:21, with 32:16), passages of U0162, and "no-god" and «לַשֵּׁדִים לֹא אֱלֹהַ» (32:17) are read only with the one God of U0125, whose entry excludes them by naming this unit.
+
+### U0176. Moses the servant of YHWH, and Joshua his successor
+
+Member's judgement: partial.
+Review: partial.
+Reason: The succession rests in part on «כַּאֲשֶׁר הָיִיתִי עִם־מֹשֶׁה אֶהְיֶה עִמָּךְ» (Josh 1:5; 3:7), passages of U0036, but the naming, charge, commissioning and spirit of wisdom of Joshua (Num 27:18-23; Deut 31:7-8, 23; 34:9) are read in their own passages, and no relation places the unit beneath a first-group concept.
+
+### U0177. The oath sworn by the name of YHWH and the vow made to him bind those who make them
+
+Member's judgement: partial.
+Review: partial.
+Reason: The oath binds because it is sworn «בַּיהוָה אֱלֹהֵי יִשְׂרָאֵל» (Josh 9:19), the swearing by the name that U0051 holds, but the rule that a man's given word binds him (Num 30:3; Josh 9:15-20; Judg 11:30-39) is read in its own passages, and YHWH's own oath and word (U0027, U0117) are drawn only as its bounds.
+
+### U0178. Those of the nations who hear of YHWH and turn to him: they fear him, believe him and come, and are spared or given a place among his people
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The concept is defined as the foreigner who hears of YHWH's name and deeds and comes for his name's sake (1 Kgs 8:41-43; Josh 9:9), and Rahab's confession (Josh 2:9-11) is a passage of U0054; the unit is placed beneath U0125 [recorded: G05-067].
+
+### U0180. The prophet like Moses, and the testing of prophets
+
+Member's judgement: strong.
+Review: partial.
+Reason: The promise «נָבִיא אָקִים לָהֶם ... וְנָתַתִּי דְבָרַי בְּפִיו» (Deut 18:15-19) and its fulfilment named in Acts 3:22-23; 7:37 are read in their own words and beneath U0285, which is not of the first group (its placement beneath U0680 is disputed); the test by the word that does not come to pass (Deut 18:21-22) meets U0117 only at that point, and "hear him" (Mark 9:7) is named only in an open disagreement.
