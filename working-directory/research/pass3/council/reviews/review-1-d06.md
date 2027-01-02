@@ -84,3 +84,31 @@ Findings fall under three headings: **plainly wrong** (corrected in the record, 
 
 **Count for U0096:** corrections 3; readings added 3; register entries 1.
 
+
+---
+
+## U0022. The blessing of YHWH that no curse can reverse
+
+**What was read.** The record (`concepts/U0022/record.md`: 76 verses of the concept in groups A-F, 21 of observation), `notes-s-U0022.md`, `handed-on.jsonl` (HO-U0022-01 to -05), the entry (concept-list 5.1.6, with g01-022), and the 11 queue lines of the study (numbers 5, deuteronomy 5, psalms 1). In the original I read Num 6:22-27; 22:1-24:25; 31:8, 16; Gen 12:2-3; 13:16; 27:27-38; 49:9; Deut 7:8; 10:8; 18:5; 21:5; 23:4-7; Josh 24:9-10; Judg 11:25; Neh 13:1-3; Mic 6:5; Mal 1:9; 2:2; Ps 109:17, 28; 128:5; 134:3; 1 Kgs 22:13-14; Luke 24:50-51; Heb 12:15-17 and 6:1, 6. In the CCAT Rahlfs text I read Num 6:23; 23:10, 20; Deut 23:6; Josh 24:10 (text B); Lev 9:22 and Tobit 13:14 (text BA). I located every quotation of the record in the compact texts or in the CCAT text. The Philo quotations are not in either, so I read them in the library's Greek of De vita Mosis, with their section numbers (1.278, 283, 286, 291, 295); all are exact. I read Josephus, Ant. 4.6.2-3, in the library's English. I checked the passage ids and the present state of every link named in section 13 against the matrix. I also counted the groups, and the counts agree with the lists.
+
+**General judgement.** This is a sound and careful study. Its quotations are exact. It keeps what Numbers shows apart from what Deuteronomy, Joshua, 2 Peter and Jude disclose later (F5), and says so each time. It gives "citation needed" for the Targums and the Deir Alla texts rather than claiming anything from them. It holds the entry's exclusion of Peor by the text (Num 31:16). Its queued links join exact words at both ends and point from the later text to the earlier. Where the order of writing does not decide the direction, it judges it from the text itself (Q9). My findings are small. In two places the record says more than the text shows or than its own order of writing allows. One queued note is wrong in a detail of grammar. One divergent reading was missing.
+
+### Plainly wrong
+
+1. **Gen 12:3 said to be "shown kept" in Num 22-24** (section 5). The record said: "This is the promise that Num 22-24 shows kept: Balak, who wants Israel cursed, gains only its blessing." Numbers has no wording of Gen 12:3 (its oracle repeats Gen 27:29) and shows no curse on Balak. The record itself says the text claims no fulfilment (section 15; F6). **Changed**, with a dated note. No queue line rests on it.
+2. **Gen 12:3 listed among the "later texts"** that use «קלל» (section 12). Genesis stands before Numbers in the order of writing. **Changed**, with a dated note.
+3. **"In the same words" / "in the same forms" (section 1; the Q3 queue line).** Num 24:9 answers 22:6 with the same two verbs, ברך and ארר, but not in the same forms. 22:6 has «מְבֹרָךְ» and «יוּאָר», 24:9 has «בָרוּךְ» and «אָרוּר». The record's "in the same words" is loose. The queued note's "in the same forms" is wrong. **Changed** in the record, and **a line appended** to `source/bible/numbers/queue.jsonl` (Num.24.3b, phase "review 1 of the concept studies") that corrects the note of the Q3 line and leaves its spans standing. The existing line is not touched.
+
+### Left open by the text
+
+1. **Heb 12:17, what Esau could not find** (added as D8). The record reads the verse as the blessing that could not be recovered, in line with Isaac's «גַּם־בָּרוּךְ יִהְיֶה» (Gen 27:33). The Greek leaves open whose «μετάνοια» is meant, and what «αὐτήν» refers to. (a) The change of mind is Isaac's, or it lies in the matter, and Esau sought the blessing with tears (Gen 27:34, 38). (b) It is Esau's own repentance, as the exhortation of 12:15-16 and the use of «μετάνοια» in Heb 6:1, 6 support. On (b), the verse does not bear on irreversibility. Both readings are in the record with their support.
+
+### Other findings (register)
+
+1. **rv1-d06-004 (for the list).** F1 settles the entry's open disagreement g01-022 (U0022 beneath U0014) and hands nothing on. The reading is sound, but closing an open disagreement is for the council.
+2. **rv1-d06-005.** The record cites 1 Kgs 22:13-14 as a matrix link to Num 22:38. The link 1Kgs.22.13a>L0 has a passage id as its target and no words at either end, and no queue line repairs it.
+3. **rv1-d06-006.** Two small matters of consistency: Num 6:22 is neither counted nor excluded, though section 2 says the entry's verses are all kept; and HO-U0022-04 counts the Greek «ἐν Ιακωβ» as support for one side, though D3 rightly says it decides nothing.
+
+**Handed-on matters.** HO-U0022-01 (the priestly blessing) is sound. It is a true finding about the list, with both options and their support, and it rightly notes that none of the twenty verses speaks of a curse. HO-U0022-02 (Num 23:20) is sound, and it marks its outside evidence "citation needed". HO-U0022-03 and -05 are sound. HO-U0022-04 is sound in substance, except for the point in rv1-d06-006. The settled matters D4 (Josh 24:9 with Judg 11:25) and D6 (recorded) are rightly settled by the texts quoted. D5 rests Josephus on a general citation (Ant. 4.6.2-6). The library's English (4.6.3) has God "displeased at [the] second trial", which bears the record's summary out. The queue lines Q1-Q9 are sound in their passage ids, their spans and their direction, apart from the note corrected above.
+
+**Count for U0022:** corrections 3; readings added 1; register entries 3.

@@ -42,3 +42,25 @@ Entries of review 1 (2027-01-02) by d06 that are neither a plain correction nor 
 - **Options:** For each of the nine placements there are two options. One is the study's reading, with the wording that section 12 gives for it. The other is the list's present record, with the judgements of the members set out in the entry's open disagreements (concept-list 222.1, item 9). For U0482 the second option is set out in divergent reading (j), added in review 1: Zech 9:9-10 names no David, no throne and no house of David.
 - **What would settle it:** A decision by the standing council on each placement, by reading the passages named. Each change to the list then goes to the project director for approval.
 
+
+## rv1-d06-004. U0022: the entry's open disagreement settled in the record and not handed on (for the list)
+
+- **Study:** U0022, the blessing of YHWH that no curse can reverse (`research/pass3/concepts/U0022/record.md`, section 11, F1; section 19).
+- **Passages:** Num 22:12; 23:10; 24:9 with Gen 27:29; 49:9; 13:16; Deut 23:6 with Deut 7:8; Deut 11:26-28; 28; 30:19 (U0116).
+- **Matter:** The entry (concept-list 5.1.6) carries an open disagreement, g01-022: does U0022 belong beneath U0014 (the promise to the fathers) or to a broader concept of blessing and curse? F1 answers "beneath U0014" and says "No matter is handed on". The reading is well argued from the wording: the oracles speak the fathers' blessing in their own words, and U0116 differs in kind because there the curse is YHWH's own. But an open disagreement in the list is for the standing council to close, not the study, and this is the same pattern as rv1-d06-003. It is entered so that the council can close it.
+- **Options:** (a) Close g01-022 with the study's reading: U0022 beneath U0014, with U0116 and U0006 related. (b) Keep the list's present record until the council has read the passages, with the judgements of the members set out in g01-022.
+- **What would settle it:** A decision of the standing council by reading the passages named.
+
+## rv1-d06-005. U0022: a link the record cites whose target is a passage id and which has no block (1Kgs.22.13a>L0)
+
+- **Study:** U0022 (`record.md`, section 12, the bullet on «לֹא אוּכַל לַעֲבֹר אֶת־פִּי יְהוָה»).
+- **Passages:** 1 Kgs 22:14 «כִּי אֶת־אֲשֶׁר יֹאמַר יְהוָה אֵלַי אֹתוֹ אֲדַבֵּר»; Num 22:38 «הַדָּבָר אֲשֶׁר יָשִׂים אֱלֹהִים בְּפִי אֹתוֹ אֲדַבֵּר».
+- **Matter:** The record says that 1 Kgs 22:13-14 and 2 Chr 18:13 take up Num 22:38 "(matrix links)". The 2 Chronicles link (2Chr.18.12a>L1 → Num.22.38) is well formed. The Kings link reads "**1Kgs.22.13a>L0** → Num.22.36a (Num.22.36a) · allusion". Its target is a passage id, not a verse, and it carries only a note, not the words at both ends. No queue line in any book repairs it. The study tested the links of its passages (section 13) and did not list this one, tested or defective.
+- **Options:** Repair the target to Num.22.38 (Num.22.36a), with the spans «אֹתוֹ אֲדַבֵּר» at both ends and the fuller spans above. Or leave it for the 1 Kings re-reading.
+- **What would settle it:** A queue line in the 1 Kings queue, from whoever takes up the Kings passage or Num 22:38.
+
+## rv1-d06-006. U0022: two smaller matters of consistency
+
+- **Study:** U0022 (`record.md`, sections 2, 4 and 16, D3; `handed-on.jsonl`, HO-U0022-04).
+- **Matter:** (1) Section 2 says the entry includes Num 6:22-27 and that "the reading keeps all of these". Group B counts Num 6:23-27 only, and 6:22 («וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹר») is neither counted nor listed as excluded in section 10. Leaving out the speech formula is sound, but the record should say so. (2) D3 says that the Greek «ἐν Ιακωβ» "does not decide it". HO-U0022-04 lists "the Greek «ἐν Ιακωβ»" as support for the option "in Jacob". The Greek preposition is as open as the Hebrew, so the handed-on line should not count it for one side.
+- **What would settle it:** The study's author, or the word study that takes up HO-U0022-04, amends the wording. Neither changes a count of the concept or a queued line.
