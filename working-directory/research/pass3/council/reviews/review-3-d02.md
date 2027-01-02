@@ -130,3 +130,46 @@ H01-H08 are sound. H05 (Neh 9:16-17 for U0056) was tested in the review of U0056
 The reading line on Neh.5.17a (D03, «הָעֲבֹדָה», with Rahlfs «ἡ δουλεία») and the lines on Ezra.5.11a and Deut.28.45a are sound.
 
 **Count for U0517: corrections 0; readings added 0; register entries 1.**
+
+---
+
+## U0107. Clean and unclean, holy and common, and distinguishing between them
+
+Analyst A11 (s-U0107), written 07:53-08:04, with the old points. Corrected at 08:59 by the same analyst, writing as s-U0110 (15 hold lines on U0108's passages). Judged by the rules of review 1; the analyst's correction is judged by the rules it cites.
+
+### What I read
+
+- The entry (concept list 50) and the entries of the units it contains (U0489, U0108, U0444, U0445, U0114), with U0064 above it; the record in full (198 passages in 40 books), the notes, `handed-on.jsonl` (H01-H11), the dated correction, and the 218 queue lines (203 concept links and the 15 hold lines).
+- In the original: every Ezekiel passage counted (P111-P133), Hag 2:10-19, Zech 13:1-2; 14:20-21, Lev 10:10-11; 11:43-47; 15:31; 20:3, 25; Num 5:1-4; 19; Deut 26:12-14; Jer 7:30; 32:34; Ps 79:1; 2 Chr 29:15-19; 36:14; Eccl 9:2; Mark 7:19; Acts 10:15; Titus 1:15; and the passages named in H06 and H10.
+- The merged records Lev.P3.concept.4 and Ezek.concept.12, and the merged record of U0489 (Hag.concept.13).
+- The facts: A11 signed Ecclesiastes, Haggai and Titus at 08:03; no earlier identifier of A11 had signed them, so the signatures are proper.
+
+Every Hebrew and Greek quotation stands in the edition as quoted, and every Ketiv and Qere is marked. The words not found by script are the Targum, LXX and apocrypha quotations, which I checked by hand where the count rests on them (Ezek 42:20, D08). Every queued span stands in plain.md; the "out of range" results of the passage-id script on 2Chr.29.15a, Num.6.9a and Matt.23.27a come from references to whole passages that run over two blocks, and each span stands in the id it names.
+
+### Plainly wrong (corrected)
+
+1. **Ezek 5:11 (P112) linked to U0107 as well as lying wholly in the contained U0444.** The record writes "In the entry's Contains under U0444" and queues a U0107 line. The passage's words, «יַעַן אֶת־מִקְדָּשִׁי טִמֵּאת בְּכָל־שִׁקּוּצַיִךְ וּבְכָל־תּוֹעֲבֹתָיִךְ», are U0444's Original terms and Includes, and show nothing U0107 names beyond them. The rule in force: a passage that shows only the narrower concept reaches the broader through the containment and gets no second link (d01 rule 5). The analyst's own later correction applied the same rule to another recorded containment (U0108). **Changed:** a dated note at P112 and a dated correction at the end of the record, keeping the earlier wording. **Queued:** a hold line on Ezek.5.11a in `ezekiel/queue.jsonl`. The other passages counted for the sanctuary defiled are not corrected (rv3-d02-004).
+
+### Left open by the text (readings added)
+
+None. D01-D16 cover what the text leaves open.
+
+### Other findings (dispute register)
+
+1. **rv3-d02-004.** The other U0107 lines on the sanctuary defiled (Ezek 23:38-39; Lev 20:3; Jer 7:30; 32:34; 2 Chr 36:14; Ps 79:1) under the containment of U0444: whether their words show what U0107 adds («חִלֵּל», "which he had hallowed", the nations' act), and whether U0444 reaches outside Ezekiel.
+2. **rv3-d02-005.** The line on Hag.2.10b, kept by the analyst's correction on the ground "the holy and the unclean set side by side", has the span of 2:13 only, which shows U0108's «טְמֵא־נֶפֶשׁ» and U0489's passing; the ground is in 2:11-12.
+
+### The matters the study handed on
+
+H01-H11 are sound. H02 (U0489 and Hag 2:11-14) is rightly open, and rv3-d02-005 concerns only the line. H05 (scope outside Leviticus and Ezekiel; U0444 against the exclusion of the land) and H06 (the nineteen passages counted by comparison with sin) are the largest: the nineteen are counted on T1 or T2 where the text sets uncleanness beside sin in one wording (for example Ezek 36:25 «וּטְהַרְתֶּם מִכֹּל טֻמְאוֹתֵיכֶם וּמִכָּל־גִּלּוּלֵיכֶם»), which is not a comparison whose standard is the concept (d04 R1), so counting them is within the rules of review 1 while the matter is open. H10 (thin wording, for example Eccl 9:2 «וְלַטָּהוֹר וְלַטָּמֵא») is rightly handed on. The analyst's correction of 08:59 is sound in the fifteen lines it holds; of the lines it keeps, Ezek.43.6a (the wall, 43:8) and Num.5.1b (three sources sent out) show what U0107 adds, and Hag.2.10b is rv3-d02-005.
+
+### The other queue lines
+
+The remaining concept lines are sound in span and passage id; their standing under H05, H06 and H10 is with those matters.
+
+### Under the later rules
+
+- Review-2 rule 5 (d07) with d08 6(c) and d11 S5: lines that rest on widening the Description or on an open bound are held. The lines outside Leviticus and Ezekiel that rest on H05, the nineteen lines of H06 and the lines of H10 would be held.
+- d05 rule 5 (review 2): wording that the narrower entry gives as its own is the narrower's. U0489's Name is "how they pass"; the line on Hag.2.10b would be held. The lines of rv3-d02-004 whose words are U0444's Original terms (Ezek 23:38; Jer 7:30; 32:34) would be held.
+
+**Count for U0107: corrections 1; readings added 0; register entries 2.**
