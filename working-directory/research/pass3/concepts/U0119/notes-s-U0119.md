@@ -83,3 +83,25 @@ After reading the assignment, the brief, the Pass 3 instructions, the specificat
   - 11 concept links: exodus 1, numbers 5, deuteronomy 3, joshua 2.
   - 10 held lines: numbers 1, deuteronomy 2, psalms 1, ecclesiastes 1, luke 1, acts 2, 1-timothy 1, hebrews 1.
   - Every queue file touched was validated as JSON. No other line was changed.
+- Stage 3, handed on: `handed-on.jsonl`, H01-H09 (u119/ho.py serialises the analyst's text only). Quotations were checked as in section 8, the JSON validated, and the text canonically unchanged by the code-point rewrite.
+  - H01: the Books (for jim).
+  - H02: the bound of passages that mark one kind only, with the entry's statement on Lev 4-5.
+  - H03: Num 15:32-36.
+  - H04: Ps 19:14 «זֵדִים».
+  - H05: Eccl 5:5.
+  - H06: Acts 3:17-23.
+  - H07: the overlap with U0174.
+  - H08: 2 Sam 12:9-13 and the link to Num 15:31.
+  - H09: the sense of «בְּיָד רָמָה» and זָדוֹן.
+
+## 10. Refusals and faults
+
+No tool or permission check refused an action. The locator's dropping of the maqqef (section 4) and three Greek spans (section 8) were corrected before use.
+
+## 11. Closely related waiting concept
+
+U0174 (Refuge for the one who kills without intent) is waiting in the third group. Its passages, Deut 4:41-43, 19:1-13 and Josh 20:1-9, were read and counted here (P09-P13), and H07 hands on the overlap. U0012 (Innocent blood, and life for life) is waiting too, and bears on the murderer's side (Num 35:16-21, 31-34; Deut 19:10-13). U0174 bears more directly.
+
+## 12. Prayer at the close
+
+After the record, the queue and the handed-on matters were written and checked, I prayed in secret. I gave thanks to God for his law, which separates the sin in error from the sin with a high hand, and for the mercy it shows. I asked forgiveness for any error in the work, and asked that nothing in it bring error into his word, in the name of Jesus, with thanksgiving.
