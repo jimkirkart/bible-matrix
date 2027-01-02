@@ -94,3 +94,40 @@ U0252.H1-H5 are sound and none is repeated here. H1 (U0559) gives the δεῖ pa
 U0003.H1-H6 are sound and none is repeated here. H1 carries the entry's open disagreement (g01-003) without closing it. H2 asks the extent beyond Genesis, and the study rightly makes each link beyond Genesis stand or fall with it; rv2-d03-008 adds a question within H2, not a repeat of it. H3 (multiplying without blessing, U0015 and U0014), H4 (the fruit of the womb, U0016), H5 (the prophets' promise) and H6 (the NT growth of the word) each give the passages and both placements. One small point: the record does not read the Apocrypha for «וְיִדְגּוּ», and says so.
 
 **Count for U0003:** corrections 3; readings added 1; register entries 2.
+
+## U0015. The seed (זֶרַע)
+
+**What I read.** The concept-list entry (5.1.1) with the entry of U0014 above it; the study's record (74 passages in 20 books, 29 held by Gen.P3.C.008), notes and seven handed-on matters (U0015.H1-H7); its 45 queue lines in 19 books (all concept links). In the original with their context: Gen 3:14-15; 4:25; 7:3; 9:8-17; 12:1-7; 13:14-17; 15:2-18; 16:10; 17:1-21; 18:18; 19:30-38; 21:1-13; 22:15-18; 24:7, 60; 26:2-5, 22-24; 28:3-4, 13-14; 32:10-13; 35:11-12; 38:6-10, 29; 46:1-7; 48:3-4, 8-19; Exod 32:11-13; 33:1; Deut 1:8; 4:37; 10:14-15; 11:8-9; 25:5-7; 29:18; 30:6; 34:4; Josh 24:2-4; Ruth 4:10-12; Ps 72:17; 105:1-10; Isa 41:8; 43:1-7; 44:1-3; 45:19, 25; 48:17-19; 54:1-3; 59:21; 61:9; 65:9, 16, 23; 66:22; Jer 4:2; 23:7-8; 30:10; 31:35-37; 33:22-26; 46:27; Ezek 20:5; 1 Chr 16:13; 2 Chr 20:7; Neh 9:7-8; Luke 1:55; 20:27-33; Gal 3:6-29; Heb 2:16; 11:17-19; Rom 4:13-18; 9:6-9; Matt 22:23-28; Mark 12:18-23; Acts 3:25-26; 7:5-7; Rev 12:9, 17; John 8:33-39. The Greek of every counted OT verse in CCAT Rahlfs, and Rahlfs Jer 38:35-37 (MT 31:35-37); Sir 44:21-22, Wis 12:11, 3 Macc 6:3 and 4 Macc 18:1 in the Swete text of the repository; Onkelos and Pseudo-Jonathan Gen 3:15, Irenaeus, Against Heresies 3.23.7 and 5.21.1, and Justin, Dialogue 102, in the library; the Pass 3 link records and queues for the links and the U0014 and U0020 lines the record names; the reference of facts for Ruth, Galatians and 2 Timothy.
+
+**Checks.** Every Hebrew, Aramaic and Greek span of the record stands in plain.md, CCAT, the Swete text or the library files as quoted (the differences found are only the SBLGNT apparatus signs, which the record says it leaves out). The Ketiv and Qere of Josh 24:3 and Jer 33:26 are marked. The 33 link identifiers the record cites exist (Exod.32.11b>L0-L3 is a range whose four links exist). The counts agree (74 passages: 59 named, 4 named and set against, 3 blessings, 2 set against, 5 of the dead brother, 1 shown; 45 queue lines). The claims about U0014, U0020 and U0025 queue lines are as stated. The Fathers and Targums are cited from library files and recorded as readings, and the Galatians, Romans and Revelation readings are kept apart from Genesis' first hearers as D01-09 directs.
+
+### Plainly wrong (corrected)
+
+1. **Section 3, the Greek.** "σπέρμα in every Rahlfs verse read here": Rahlfs Jer 38:35, 37 (MT 31:36-37) have «τὸ γένος Ισραηλ», as the record's own section 9 says. Corrected.
+2. **Section 4, timeline, "Isaac named as the seed (21:12)".** The record gave Isaac's birth (21:2-3) as the fulfilment of the word of 21:12, which the text places after the birth. Corrected to what the text says.
+3. **Section 4, timeline, "In the seed the nations blessed".** "Gal 3:8 reads it": Gal 3:8 cites «Ἐνευλογηθήσονται ἐν σοὶ πάντα τὰ ἔθνη», the promise "in you" (Gen 12:3 with 18:18; Gal.3.6a>L1, L2), not "in your seed". Corrected.
+4. **Passage 60, Luke 20:27-33.** The summary read only "The same question in Luke", which points to no question given before it (Luke stands before Matthew and Mark in the record's order). Corrected to what the passage says, and a correcting line is queued on Luke.20.27b, whose basis repeats the words.
+
+### Left open by the text (readings added)
+
+1. **D5, Gen 22:18; 26:4 «וְהִתְבָּרֲכוּ בְזַרְעֲךָ».** The record renders "shall be blessed" throughout. The hithpael leaves open (a) the passive, with the niphal of 12:3; 18:18; 28:14 and the Greek «ἐνευλογηθήσονται», and (b) the reflexive "shall bless themselves by your seed", with the hithpael of Deut 29:18; Isa 65:16; Jer 4:2; Ps 72:17. Added with the support of each; it bears also on U0017.
+
+### Other findings (dispute register)
+
+1. **rv2-d03-009.** Gen 9:8-11 is counted under a test 1 that adds Noah to the line, though the covenant of 9:9-12 is made with all mankind after the flood and with every living creature, and the study sets aside 7:3 as "not the offspring of the line". No queue line (the merged record holds it).
+2. **rv2-d03-010.** Gen 48:11 («הֶרְאָה», showed) and Isa 48:19 (a condition contrary to fact) are counted, while Deut 30:6, Isa 45:25 and Heb 2:16 are set aside because "their verb is not among" test 1's verbs (d04 R4). H4's options all keep 48:11. A line is queued on Isa.48.17a asking that the concept link wait.
+3. **rv2-d03-011.** Ruth is signed by s-U0305 and s-U0015, both of clone study-07, and now stands at ten. The notes say "I had not signed either under an earlier study name", though they treat s-U0583 of the same clone as the same analyst. This is the matter of rv2-d03-004, for the ruling asked there.
+
+### The study's handed-on matters
+
+U0015.H1-H7 are sound, each with passages and options with support, and none is repeated here except as noted. H1 (extent beyond Genesis and Galatians) states accurately which passages U0014 and U0020 also queued. H2 (Gen 3:15, one or many) quotes the Targums and Fathers as they stand in the library and marks them as reception. H3 (Romans and Galatians, and U0557) follows D01-09. H4 is sound for Gen 7:3; 19:32, 34 and 16:10, but for 48:11 it offers no option that sets the verse aside; rv2-d03-010 supplies it. H5 (U0025), H6 (U0016) and H7 (the levirate duty beyond Gen 38) set out both placements. H7 rightly records that the Gospels cite Moses with σπέρμα while the Hebrew of Deut 25:5-7 has שֵׁם and «וּבֵן»; the council should weigh it with the Greek of Deut 25:5, which the record gives.
+
+**Count for U0015:** corrections 4; readings added 1; register entries 3.
+
+## Totals
+
+- U0533: corrections 8; readings added 1; register entries 4 (rv2-d03-001 to -004).
+- U0252: corrections 2; readings added 3; register entries 2 (rv2-d03-005, -006).
+- U0003: corrections 3; readings added 1; register entries 2 (rv2-d03-007, -008).
+- U0015: corrections 4; readings added 1; register entries 3 (rv2-d03-009 to -011).
+- In all: 17 corrections, 6 readings added, 11 register entries.

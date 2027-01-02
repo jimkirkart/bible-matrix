@@ -85,3 +85,34 @@ Entered by d03, 2027-01-02, from review 2 of the concept studies (research/pass3
   2. Keep 23:30 alone as counted. Support: it has the verb פָּרָה, and 23:25-26 has neither פָּרָה nor רָבָה; then Deut 7:14's part of passage 27 should be judged by the same standard.
   3. Record 23:30 as an observation (the verb without blessing, as the record does for Gen 6:1 and Exod 1:12), and 23:25-26 with the womb passages of H4. Support: reading (b) of section 8.
 - **What would settle it:** the council's decisions on U0003.H2 and H4, with a statement of whether a verb of increase in a temporal clause, without blessing named, meets the test "named". The review has queued a line asking that the link at Exod.23.27a wait.
+
+## rv2-d03-009. U0015: Noah's seed counted under test 1
+
+- **Study:** U0015 (The seed), record passage 3 (Gen 9:8-11, "named"), held by Gen.P3.C.008 (Gen.9.8a); the notes' statement of test 1 ("the woman; Seth; Noah; Abraham, Isaac, Jacob and Israel"); H4 (Gen 7:3 not counted).
+- **Passages:** Gen 9:9-12 «וַאֲנִי הִנְנִי מֵקִים אֶת־בְּרִיתִי אִתְּכֶם וְאֶת־זַרְעֲכֶם אַחֲרֵיכֶם וְאֵת כָּל־נֶפֶשׁ הַחַיָּה אֲשֶׁר אִתְּכֶם ... וּבֵין כָּל־נֶפֶשׁ חַיָּה אֲשֶׁר אִתְּכֶם לְדֹרֹת עוֹלָם»; against Gen 7:3 «לְחַיּוֹת זֶרַע עַל־פְּנֵי כָל־הָאָרֶץ».
+- **Matter:** The entry's description runs "from the seed of the woman ... through Seth, to the seed of Abraham named in Isaac", and its Includes does not name Gen 9. The merged record adds 9:9, and the study's test 1 adds Noah to the line. But in 9:9-12 the seed after Noah is all mankind after the flood, and the covenant is made in the same words with every living creature (9:10, 12) and all flesh (9:11). No line is chosen out of others, and none is set against another. The study sets aside Gen 7:3 because the seed there "is not the offspring of the line", yet the seed of the creatures stands in the same covenant at 9:10. The study hands on 7:3 and 19:32, 34 (H4), but not 9:9.
+- **Options:**
+  1. Count 9:8-11 as the study does. Support: Noah stands in the line of Seth (Gen 5:3-29); God makes a covenant with his seed, one of test 1's verbs; the merged record holds the verse.
+  2. Record 9:9 as the seed of all mankind in the covenant with every creature, and add it to H4 with 7:3. Support: 9:10-12, 15-17; the entry's description, which names no covenant with Noah; the study's own ground for setting 7:3 aside.
+- **What would settle it:** the council's decision of U0015.H4, with a statement of whether test 1's "line" takes in the covenant with Noah and all flesh.
+
+## rv2-d03-010. U0015: test 1's verbs applied unequally (Gen 48:11; Isa 48:19)
+
+- **Study:** U0015, record passages 28 (Gen 48:11) and 43 (Isa 48:19), both "named"; section 12 ("God's act on the seed, not among test 1's verbs": Deut 30:6; Isa 45:25; Heb 2:16); H1 and H4.
+- **Passages:** Gen 48:11 «וְהִנֵּה הֶרְאָה אֹתִי אֱלֹהִים גַּם אֶת־זַרְעֶךָ»; Isa 48:18-19 «לוּא הִקְשַׁבְתָּ לְמִצְוֺתָי ... וַיְהִי כַחוֹל זַרְעֶךָ»; Deut 30:6 «וּמָל יְהוָה אֱלֹהֶיךָ אֶת־לְבָבְךָ וְאֶת־לְבַב זַרְעֶךָ»; Isa 45:25 «בַּיהוָה יִצְדְּקוּ וְיִתְהַלְלוּ כָּל־זֶרַע יִשְׂרָאֵל»; Heb 2:16 «σπέρματος Ἀβραὰμ ἐπιλαμβάνεται».
+- **Matter:** Test 1 requires that God "promises, gives, appoints, names, chooses, blesses, multiplies, makes a covenant with, gives the land to, keeps, gathers or saves that seed". The study sets aside Deut 30:6, Isa 45:25 and Heb 2:16 because "their verb is not among its verbs", though in Deut 30:6 YHWH, and in Heb 2:16 the one who shared flesh and blood (2:14), is the subject of an act on the seed. Yet it counts Gen 48:11, where God "showed" Jacob Joseph's seed, "on the reading that God's showing is his giving" (H4). It also counts Isa 48:19, a condition contrary to fact («לוּא», 48:18): the seed would have been as the sand had Israel heeded, with no act of God on the seed among the verbs. The council's rule d04 R4: "A study applies its own test alike." H4 names 48:11, but all its options keep the verse, so the hand-on does not set out the other reading.
+- **Options:**
+  1. Widen test 1 to any act of God on the seed named in the passage, and count Deut 30:6 and Heb 2:16 with Gen 48:11 (Isa 45:25 and Isa 48:19 remain to be judged). Support: each names an act on the line's seed by YHWH or, in Heb 2:16, by the Son (2:14).
+  2. Keep test 1's list and apply it alike: set aside Gen 48:11 and Isa 48:19 as observations. Support: the study's own ground for Deut 30:6, Isa 45:25 and Heb 2:16.
+  3. Keep the count, and state why "showed" and the unreal condition meet the list. Support: that the gift of the seed is what Jacob sees (48:9 «אֲשֶׁר־נָתַן־לִי אֱלֹהִים בָּזֶה»), and that Isa 48:19 measures the seed by the word Jacob pleads, «כְּחוֹל הַיָּם» (Gen 32:13; Isa.48.17a>L0 holds).
+- **What would settle it:** the council's statement of test 1 for this unit, applied alike to the five passages, with the decisions of U0015.H1 and H4. The review has queued a line asking that the concept link at Isa.48.17a wait.
+
+## rv2-d03-011. U0015 (and U0305): one clone's two signatures on Ruth
+
+- **Study:** U0015, record "Order of writing" ("Ruth had nine signatures and Galatians eight. I verified both and signed them") and notes, Stage 1 ("I had not signed either under an earlier study name"); the reference of facts, working-directory/facts/order-of-writing.json, entry Ruth.
+- **Passages:** none; the fact of Ruth (Ruth 4:7, 17, 22).
+- **Matter:** The assignments of U0001, U0003, U0015, U0305, U0583 and others give one clone, /home/user/analysts/study-07. The list of signatures of Ruth holds s-U0305 (2027-01-02 02:20) and s-U0015 (07:05), and with them Ruth stands at ten. The U0015 notes treat s-U0583 as the same analyst ("I signed it before as s-U0583, and by the review's rule I do not sign it again") but not s-U0305. The same clone's signatures stand twice or three times on other facts (1 Cor, 2 Cor, Eph: s-U0305 and s-U0583; 1 Pet: s-U0305, s-U0583 and s-U0001), which belong to studies outside this review. This is the matter of rv2-d03-004 in another clone; it is entered here because it touches U0015's own signature and its own statement.
+- **Options:**
+  1. Leave the signatures and count them as they stand. Support: each study verified the fact afresh; the reference counts signatures by identifier; whether s-U0305 was the same analyst is not stated in the record.
+  2. Count the signatures of one clone as one verification, and record beside Ruth that s-U0305 and s-U0015 are one clone, so that Ruth stands at nine and the next analyst verifies and signs it. Support: the first review's point, that a signature counts an independent verification; the notes' own treatment of s-U0583.
+- **What would settle it:** the ruling asked for in rv2-d03-004, from the council or from the agent that assigns the work, which knows which analyst ran which study, applied to every fact where this occurs.
