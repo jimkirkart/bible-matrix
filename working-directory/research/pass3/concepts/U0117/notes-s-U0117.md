@@ -82,7 +82,7 @@ Every other book used already had ten signatures.
   - H5: Lam.P3.H09 continued.
 - **Left open, already with the council**: D3, the place of Ahab's blood (U0417.H2); the direction between 2 Chr 36:22-23 and Ezra 1:1-3 (2Chr.P3.handed.04; Ezra.ho.1).
 - **Refusals**: none. No tool or permission check refused an action.
-- **Review corrections**: the pulls during this study brought council reviews of other studies. None of the records I wrote was changed in a way I had to act on, and nothing of the reviewers' was altered.
+- **Review corrections**: the pulls during this study brought the council's first reviews of the four records I wrote before: U0425 (98df73ae), U0426 (31ec2806), U0417 (fda2547d) and U0424 (f3bdac07). As directed, their corrections were left in place. Nothing of the reviewers' was altered.
 
 ## Concept advised next
 
