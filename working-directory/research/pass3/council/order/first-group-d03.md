@@ -2,9 +2,8 @@ Share: the entries of `list/w03-entries.md` (units U0116 to U0182, with U0922): 
 
 ### U0116. Blessing and curse, life and death, set before Israel by YHWH's statutes, and the curse written in the law of Moses carried out
 
-Undecided.
-Passages: Lev 26:13 «אֲנִי יְהוָה אֱלֹהֵיכֶם אֲשֶׁר הוֹצֵאתִי אֶתְכֶם מֵאֶרֶץ מִצְרַיִם» ("I am YHWH your God who brought you out of the land of Egypt"); Lev 26:44 «לֹא־מְאַסְתִּים ... לְהָפֵר בְּרִיתִי אִתָּם כִּי אֲנִי יְהוָה אֱלֹהֵיהֶם» ("I will not reject them ... to break my covenant with them, for I am YHWH their God"); Jer 11:3-4 «אָרוּר הָאִישׁ אֲשֶׁר לֹא יִשְׁמַע אֶת־דִּבְרֵי הַבְּרִית הַזֹּאת» ("cursed is the man who does not hear the words of this covenant"), spoken by YHWH; Mal 2:2 «וְשִׁלַּחְתִּי בָכֶם אֶת־הַמְּאֵרָה» ("and I will send the curse among you"); against these, Deut 11:26 and 30:15-19 «רְאֵה נָתַתִּי לְפָנֶיךָ הַיּוֹם אֶת־הַחַיִּים ... וְאֶת־הַמָּוֶת» ("see, I have set before you today life ... and death") are Moses' words, and Dan 9:11-13 and Lam 2:17 are human confession and lament.
-Reason: For selection, the sanctions of Lev 26, Jer 11 and Mal 2-3 are YHWH's own speech saying why he blesses and curses, and Lev 26:13, 44-45 ground it in "I am YHWH your God"; against it, what these words chiefly declare is the two outcomes set before Israel for its conduct, and much of the concept rests on Moses' address and on the later confession that the curse has come.
+Not selected.
+Reason: The concept is the blessing and curse set before Israel and carried out, outcomes that lie in Israel's conduct, and YHWH's "I am YHWH your God" (Lev 26:13, 44-45) grounds those sanctions rather than being what the concept is about, while Deut 11 and 30 are Moses' words and Dan 9 and Lam 2 human confession.
 
 ### U0117. The word of YHWH that does not fail: spoken, and fulfilled as he spoke
 
@@ -66,15 +65,13 @@ Reason: In Malachi and Hosea YHWH himself declares his love as the ground of his
 
 ### U0128. A holy people, a kingdom of priests and a holy nation, God's treasured possession
 
-Undecided.
-Passages: Exod 19:4-6 «אַתֶּם רְאִיתֶם אֲשֶׁר עָשִׂיתִי לְמִצְרָיִם וָאֶשָּׂא אֶתְכֶם עַל־כַּנְפֵי נְשָׁרִים וָאָבִא אֶתְכֶם אֵלָי ... וִהְיִיתֶם לִי סְגֻלָּה מִכָּל־הָעַמִּים כִּי־לִי כָּל־הָאָרֶץ» ("you have seen what I did to Egypt, and I carried you on eagles' wings and brought you to myself ... and you will be my treasured possession among all the peoples, for all the earth is mine"); Mal 3:17 «וְהָיוּ לִי אָמַר יְהוָה צְבָאוֹת לַיּוֹם אֲשֶׁר אֲנִי עֹשֶׂה סְגֻלָּה» ("and they will be mine, says YHWH of hosts, on the day that I make, a treasured possession").
-Reason: For selection, Exod 19:4-6 are words YHWH gives to be spoken to the people, declaring what he did and his claim on all the earth, and Mal 3:17 is his own word; against it, what these words declare is chiefly who the people are to him, and the rest of the concept rests on Moses' and the apostles' words (Deut 7:6; 14:2; Titus 2:14; 1 Pet 2:9).
+Not selected.
+Reason: The concept is what the people are to YHWH, a status announced in his words at Exod 19:4-6 and Mal 3:17 and otherwise in Moses' and the apostles' words, not his declaration of who he is or why he acts.
 
 ### U0129. YHWH will not forsake his people, for his great name's sake
 
-Undecided.
-Passages: 1 Sam 12:22 «כִּי לֹא־יִטֹּשׁ יְהוָה אֶת־עַמּוֹ בַּעֲבוּר שְׁמוֹ הַגָּדוֹל כִּי הוֹאִיל יְהוָה לַעֲשׂוֹת אֶתְכֶם לוֹ לְעָם» ("for YHWH will not forsake his people for the sake of his great name, for it pleased YHWH to make you a people for himself").
-Reason: For selection, the passage states why YHWH acts, for his great name and his good pleasure; against it, the words are Samuel's address to the people, not a word of YHWH himself, and the concept's other passages (1 Sam 10:1; 26:19) are men's words.
+Not selected.
+Reason: The one passage that states why YHWH acts, "for his great name's sake" (1 Sam 12:22), is Samuel's word about YHWH, which the text does not present as YHWH's, and the concept's other passages (1 Sam 10:1; 26:19) are also men's words.
 
 ### U0130. The inheritance (נַחֲלָה): the land allotted by lot before YHWH, held from the fathers, and seized
 
@@ -93,9 +90,8 @@ Reason: The concept is the dispossession and Israel's failure to complete it, to
 
 ### U0133. The nations left to test Israel
 
-Undecided.
-Passages: Judg 2:20-22 «יַעַן אֲשֶׁר עָבְרוּ הַגּוֹי הַזֶּה אֶת־בְּרִיתִי ... גַּם־אֲנִי לֹא אוֹסִיף לְהוֹרִישׁ אִישׁ מִפְּנֵיהֶם ... לְמַעַן נַסּוֹת בָּם אֶת־יִשְׂרָאֵל הֲשֹׁמְרִים הֵם אֶת־דֶּרֶךְ יְהוָה» ("because this nation has transgressed my covenant ... I also will no longer drive out anyone before them ... in order to test Israel by them, whether they will keep the way of YHWH").
-Reason: For selection, the concept rests on YHWH's own word giving the reason and purpose of his act; against it, the reason given lies in Israel's breach and the purpose is a test of Israel, so that the words declare Israel's case rather than who God is, and 3:1-4 is the narrator's.
+Not selected.
+Reason: YHWH's word at Judg 2:20-22 grounds his act in Israel's breach of his covenant («יַעַן אֲשֶׁר עָבְרוּ»), a reason that lies in what men have done, and its purpose is the trial of Israel's conduct, so the concept is Israel's testing and not a declaration of God himself.
 
 ### U0134. The snare
 
@@ -165,9 +161,8 @@ Reason: The passages are the narrative of the crossing and Joshua's explanation 
 
 ### U0148. YHWH fights for his people and saves them from the hand of their enemies: the battle is YHWH's
 
-Undecided.
-Passages: 2 Kgs 19:34 «וְגַנּוֹתִי אֶל־הָעִיר הַזֹּאת לְהוֹשִׁיעָהּ לְמַעֲנִי וּלְמַעַן דָּוִד עַבְדִּי» ("and I will defend this city, to save it, for my own sake and for the sake of David my servant"); 2 Chr 20:15 «כֹּה־אָמַר יְהוָה לָכֶם אַתֶּם אַל־תִּירְאוּ ... כִּי לֹא לָכֶם הַמִּלְחָמָה כִּי לֵאלֹהִים» ("thus says YHWH to you: do not fear ... for the battle is not yours but God's"); against these, Deut 20:4 «כִּי יְהוָה אֱלֹהֵיכֶם הַהֹלֵךְ עִמָּכֶם לְהִלָּחֵם לָכֶם» ("for YHWH your God is the one who goes with you to fight for you") and most of the concept are Moses', Joshua's, David's and the narrators' words.
-Reason: For selection, YHWH's own word declares that he saves "for my own sake" and that the battle is his, a statement of why he acts; against it, the concept rests mostly on men's words and on the accounts of the battles, and God's own declarations are few within it.
+Not selected.
+Reason: YHWH's own words "for my own sake" (2 Kgs 19:34) and "the battle is God's" (2 Chr 20:15) stand within a concept that rests chiefly on Moses', Joshua's, David's and the narrators' words and accounts of the battles, so God's declaration is not at the centre of its passages.
 
 ### U0149. The charge to be strong and courageous, and not to fear
 
@@ -214,37 +209,32 @@ Reason: In Hosea and Malachi YHWH himself declares that he is Israel's father an
 
 Selected.
 Passages: 2 Sam 7:14-15 «אֲנִי אֶהְיֶה־לּוֹ לְאָב וְהוּא יִהְיֶה־לִּי לְבֵן ... וְחַסְדִּי לֹא־יָסוּר מִמֶּנּוּ כַּאֲשֶׁר הֲסִרֹתִי מֵעִם שָׁאוּל» ("I will be to him a father, and he will be to me a son ... and my kindness will not depart from him as I removed it from Saul"), YHWH's word to David by Nathan (7:4-5).
-Reason: The concept rests wholly on YHWH's own word declaring what he will be to David's son and that his kindness will not depart, a statement of who he is to him and of why he acts toward him.
+Reason: The concept rests wholly on YHWH's own word declaring what he will be to David's son and that his kindness will not depart; though spoken as a promise, the concept is that declaration itself, of who he is to him and of why he acts toward him.
 
 ### U0158. The wilderness: testing, humbling and provision
 
-Undecided.
-Passages: Exod 16:4 «הִנְנִי מַמְטִיר לָכֶם לֶחֶם מִן־הַשָּׁמָיִם ... לְמַעַן אֲנַסֶּנּוּ הֲיֵלֵךְ בְּתוֹרָתִי אִם־לֹא» ("behold, I am raining bread from heaven for you ... so that I may test them, whether they will walk in my law or not"), YHWH to Moses; Deut 8:2-3 «לְמַעַן עַנֹּתְךָ לְנַסֹּתְךָ לָדַעַת אֶת־אֲשֶׁר בִּלְבָבְךָ ... לְמַעַן הוֹדִעֲךָ כִּי לֹא עַל־הַלֶּחֶם לְבַדּוֹ יִחְיֶה הָאָדָם כִּי עַל־כָּל־מוֹצָא פִי־יְהוָה יִחְיֶה הָאָדָם» ("in order to humble you, to test you, to know what was in your heart ... in order to make you know that man does not live by bread alone, but man lives by everything that goes out of the mouth of YHWH"), Moses' words.
-Reason: For selection, the concept is the stated purpose of YHWH's leading, given by YHWH himself at Exod 16:4 and at length by Moses in Deut 8; against it, the chief passages are Moses' words and not God's own, and the purpose stated is the testing of Israel's heart rather than a declaration of who God is.
+Not selected.
+Reason: The stated purpose of the wilderness is given chiefly in Moses' words (Deut 8:2-5, 16), which the text does not present as YHWH's, and YHWH's own word at Exod 16:4 states a purpose of testing Israel's walk, so the concept is the wilderness trial and not God's declaration of himself.
 
 ### U0159. Scattering among the nations and gathering home: exile, return and the new exodus
 
-Selected.
-Passages: Ezek 20:33-34, 38 «חַי־אָנִי נְאֻם אֲדֹנָי יְהוִה אִם־לֹא בְּיָד חֲזָקָה וּבִזְרוֹעַ נְטוּיָה וּבְחֵמָה שְׁפוּכָה אֶמְלוֹךְ עֲלֵיכֶם ... וְקִבַּצְתִּי אֶתְכֶם מִן־הָאֲרָצוֹת ... וִידַעְתֶּם כִּי־אֲנִי יְהוָה» ("as I live, says the Lord YHWH, surely with a strong hand and an outstretched arm and with wrath poured out I will be king over you ... and I will gather you from the lands ... and you will know that I am YHWH"); Jer 16:14-15 «וְלֹא־יֵאָמֵר עוֹד חַי־יְהוָה אֲשֶׁר הֶעֱלָה אֶת־בְּנֵי יִשְׂרָאֵל מֵאֶרֶץ מִצְרָיִם כִּי אִם־חַי־יְהוָה אֲשֶׁר הֶעֱלָה אֶת־בְּנֵי יִשְׂרָאֵל מֵאֶרֶץ צָפוֹן» ("and it will no longer be said, 'as YHWH lives who brought up the sons of Israel from the land of Egypt', but 'as YHWH lives who brought up the sons of Israel from the land of the north'"); Zech 10:6, 8 «כִּי רִחַמְתִּים ... כִּי אֲנִי יְהוָה אֱלֹהֵיהֶם וְאֶעֱנֵם ... אֶשְׁרְקָה לָהֶם וַאֲקַבְּצֵם כִּי פְדִיתִים» ("for I have compassion on them ... for I am YHWH their God and I will answer them ... I will whistle for them and gather them, for I have redeemed them").
-Reason: The gathering is declared in YHWH's own words, which give as its ground his kingship, his compassion, his redemption and his being YHWH their God, and Jer 16:14-15 renews the oath by his name; against it stand Moses' address (Deut 4; 28-30) and Nehemiah's prayer, which carry much of the scattering, and this was a hard case.
+Not selected.
+Reason: YHWH's declarations of his kingship, compassion and redemption (Ezek 20:33-38; Zech 10:6-8; Jer 16:14-15) ground the sentence of scattering and the promise of gathering, which are what the concept is about, and much of the scattering is carried in Moses' and Nehemiah's words.
 
 ### U0922. The exodus as the pattern of YHWH's redemption: the new exodus and the way
 
-Selected.
-Passages: Mic 6:4 «כִּי הֶעֱלִתִיךָ מֵאֶרֶץ מִצְרַיִם וּמִבֵּית עֲבָדִים פְּדִיתִיךָ» ("for I brought you up from the land of Egypt, and from the house of slaves I redeemed you"), YHWH's own case against his people; Isa 43:16, 19, 21 «כֹּה אָמַר יְהוָה הַנּוֹתֵן בַּיָּם דָּרֶךְ ... הִנְנִי עֹשֶׂה חֲדָשָׁה ... עַם־זוּ יָצַרְתִּי לִי תְּהִלָּתִי יְסַפֵּרוּ» ("thus says YHWH, who makes a way in the sea ... behold, I am doing a new thing ... this people I formed for myself; they will tell my praise").
-Reason: YHWH names himself by the exodus (the one who brought up, who makes a way in the sea) and states the purpose of the new going out, his praise; the prophet's and the people's words (Isa 48:20-21; 52:12; 63:11-14) answer these declarations.
+Not selected.
+Reason: The concept is the exodus taken as the pattern of the new going out, a promised act of redemption, and YHWH's naming of himself by the exodus (Mic 6:4; Isa 43:16) grounds that promise and his case, while much of the concept (Isa 11:16; 35; 51:9-11; 63:11-14) is the prophet's and the people's words.
 
 ### U0160. YHWH hides his face from his people, and hides it no more
 
-Selected.
-Passages: Deut 31:17-18 «וְהִסְתַּרְתִּי פָנַי מֵהֶם ... וְאָנֹכִי הַסְתֵּר אַסְתִּיר פָּנַי בַּיּוֹם הַהוּא עַל כָּל־הָרָעָה אֲשֶׁר עָשָׂה כִּי פָנָה אֶל־אֱלֹהִים אֲחֵרִים» ("and I will hide my face from them ... and I will surely hide my face on that day for all the evil that it has done, for it turned to other gods"), YHWH to Moses; Ezek 39:25 «וְרִחַמְתִּי כָּל־בֵּית יִשְׂרָאֵל וְקִנֵּאתִי לְשֵׁם קָדְשִׁי» ("and I will have compassion on all the house of Israel and be jealous for my holy name"); Ezek 39:28-29 «וְיָדְעוּ כִּי אֲנִי יְהוָה אֱלֹהֵיהֶם ... וְלֹא־אַסְתִּיר עוֹד פָּנַי מֵהֶם אֲשֶׁר שָׁפַכְתִּי אֶת־רוּחִי עַל־בֵּית יִשְׂרָאֵל» ("and they will know that I am YHWH their God ... and I will not hide my face from them any more, for I have poured out my spirit on the house of Israel").
-Reason: The concept rests on YHWH's own words saying why he hides his face and why he will hide it no more, the latter grounded in his compassion, his holy name and his being known as YHWH their God; Mic 3:4 is the prophet's application.
+Not selected.
+Reason: The hiding of YHWH's face and its end are a sentence and a promise announced in his words (Deut 31:17-18; Ezek 39:23-29), the hiding grounded in Israel's turning to other gods and its end in his compassion and holy name, so the declaration grounds the sentence and promise rather than being the concept itself.
 
 ### U0161. Turning back to God and repentance, with the fruit it bears
 
-Undecided.
-Passages: Ezek 33:11 «חַי־אָנִי נְאֻם אֲדֹנָי יְהוִה אִם־אֶחְפֹּץ בְּמוֹת הָרָשָׁע כִּי אִם־בְּשׁוּב רָשָׁע מִדַּרְכּוֹ וְחָיָה שׁוּבוּ שׁוּבוּ» ("as I live, says the Lord YHWH, I have no pleasure in the death of the wicked, but that the wicked turn from his way and live; turn, turn"); Zech 1:3 «שׁוּבוּ אֵלַי נְאֻם יְהוָה צְבָאוֹת וְאָשׁוּב אֲלֵיכֶם» ("return to me, says YHWH of hosts, and I will return to you"); Mal 3:7 «שׁוּבוּ אֵלַי וְאָשׁוּבָה אֲלֵיכֶם אָמַר יְהוָה צְבָאוֹת» ("return to me and I will return to you, says YHWH of hosts").
-Reason: For selection, YHWH's own call and oath (Ezek 18:23, 32; 33:11; Zech 1:3; Mal 3:7) declare why he calls, his pleasure in the life of the one who turns, and how he answers; against it, the concept is the human turning, and the greater part of its passages are the prophets', the narrators' and the New Testament's accounts and calls.
+Not selected.
+Reason: The concept is the human turning to God and its fruit, and YHWH's call and oath (Ezek 18:23, 32; 33:11; Zech 1:3; Mal 3:7) ground a call addressed to men, while most of its passages are the prophets', narrators' and New Testament's accounts and calls.
 
 ### U0162. YHWH a jealous God, a consuming fire
 
@@ -254,9 +244,8 @@ Reason: The concept is YHWH's jealousy as he himself declares it in the ten word
 
 ### U0163. No image: YHWH heard, not seen
 
-Undecided.
-Passages: Deut 4:12 «וַיְדַבֵּר יְהוָה אֲלֵיכֶם מִתּוֹךְ הָאֵשׁ קוֹל דְּבָרִים אַתֶּם שֹׁמְעִים וּתְמוּנָה אֵינְכֶם רֹאִים זוּלָתִי קוֹל» ("and YHWH spoke to you from the midst of the fire; you were hearing the sound of words, but no form were you seeing, only a voice"); Deut 4:15 «כִּי לֹא רְאִיתֶם כָּל־תְּמוּנָה בְּיוֹם דִּבֶּר יְהוָה אֲלֵיכֶם בְּחֹרֵב» ("for you saw no form on the day YHWH spoke to you at Horeb"); Deut 5:8-9, the second word, spoken by YHWH to the assembly, «כִּי אָנֹכִי יְהוָה אֱלֹהֶיךָ אֵל קַנָּא» ("for I, YHWH your God, am a jealous God").
-Reason: For selection, the concept rests on YHWH's speaking directly to the people at Horeb and on his own second word with its self-declaration; against it, the concept is the prohibition of images and its ground as Moses draws it (Deut 4:12-25; 27:15), which declares what Israel must not make rather than who God is.
+Not selected.
+Reason: The concept is the prohibition of images and its ground as Moses draws it (Deut 4:12-25; 27:15), and the self-declaration of the second word (Deut 5:9) grounds a command rather than being what the concept is about.
 
 ### U0164. The nations and their gods; the allotment of the nations
 
@@ -331,9 +320,8 @@ Reason: The concept is the response of Rahab, the Gibeonites, Ruth, Hiram, the q
 
 ### U0180. The prophet like Moses, and the testing of prophets
 
-Undecided.
-Passages: Deut 18:18-19 «נָבִיא אָקִים לָהֶם מִקֶּרֶב אֲחֵיהֶם כָּמוֹךָ וְנָתַתִּי דְבָרַי בְּפִיו ... וְהָיָה הָאִישׁ אֲשֶׁר לֹא־יִשְׁמַע אֶל־דְּבָרַי אֲשֶׁר יְדַבֵּר בִּשְׁמִי אָנֹכִי אֶדְרֹשׁ מֵעִמּוֹ» ("a prophet I will raise up for them from among their brothers, like you, and I will put my words in his mouth ... and the man who will not listen to my words which he speaks in my name, I will require it of him"), YHWH's word to Moses at Horeb, given in answer to the people's asking not to hear his voice again (18:16-17).
-Reason: For selection, the concept rests on YHWH's own word declaring how he will speak to his people after the words he spoke directly to them at Horeb; against it, what the word declares is the prophet and the test of prophets, and the rest of the concept (Deut 13:2-6; 34:10; Acts 3:22-23; 7:37) is Moses', the narrator's and the apostles' words.
+Not selected.
+Reason: YHWH's word at Deut 18:18-19 announces an office, the prophet he will raise, and the test of prophets, which is what the concept is about, and the rest of it (Deut 13:2-6; 34:10; Acts 3:22-23; 7:37) is Moses', the narrator's and the apostles' words.
 
 ### U0181. Inquiring of YHWH, and his answer or silence, and inquiring of other gods
 
