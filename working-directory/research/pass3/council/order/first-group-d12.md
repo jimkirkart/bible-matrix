@@ -110,3 +110,109 @@ Reason: For: Jesus declares who he is and who the Father is and why the Father c
 Undecided.
 Passages: Mark 4:11-12 «Ὑμῖν τὸ μυστήριον δέδοται τῆς βασιλείας τοῦ θεοῦ· ἐκείνοις δὲ τοῖς ἔξω ἐν παραβολαῖς τὰ πάντα γίνεται, ἵνα βλέποντες βλέπωσι καὶ μὴ ἴδωσιν, καὶ ἀκούοντες ἀκούωσι καὶ μὴ συνιῶσιν, μήποτε ἐπιστρέψωσιν καὶ ἀφεθῇ αὐτοῖς» ("to you the mystery of the kingdom of God has been given; but to those outside all things come in parables, so that seeing they may see and not perceive, and hearing they may hear and not understand, lest they turn and it be forgiven them"), in the words of YHWH's charge in Isa 6:9-10 «לֵךְ וְאָמַרְתָּ לָעָם הַזֶּה שִׁמְעוּ שָׁמוֹעַ וְאַל־תָּבִינוּ ... פֶּן־יִרְאֶה בְעֵינָיו ... וָשָׁב וְרָפָא לוֹ» ("go and say to this people: hear indeed, but do not understand ... lest it see with its eyes ... and turn and be healed"); and 4:22 «οὐ γάρ ἐστιν κρυπτὸν ἐὰν μὴ ἵνα φανερωθῇ» ("for nothing is hidden except that it may be made manifest").
 Reason: For: the passages state why God gives and hides (ἵνα ... μήποτε; ἵνα φανερωθῇ), and 4:12 is in the words God spoke to Isaiah of His own purpose. Against: Mark gives those words as Jesus' own, without naming them as God's, and the rest of the concept is the silence commands in the narrative (1:34, 44; 3:12; 5:43; 8:30; 9:9); whether it is selected turns on the class question of U0835 and on whether an unmarked use of God's words counts as His statement.
+
+### U0850. Jesus' word fulfilled as he said (καθὼς εἶπεν)
+
+Not selected.
+Reason: The passages narrate that things happen as Jesus foretold (Mark 11:2-6; 14:13-16, 27-30, 72; 16:7), with his saying that his words will not pass away (13:31); they are fulfilments of his predictions, not a declaration of who God is or why He acts.
+
+### U0851. I and the Father are one (ἐγὼ καὶ ὁ πατὴρ ἕν ἐσμεν); the Father is in me and I in the Father
+
+Undecided.
+Passages: John 10:30 «ἐγὼ καὶ ὁ πατὴρ ἕν ἐσμεν» ("I and the Father are one"), heard as 10:33 «σὺ ἄνθρωπος ὢν ποιεῖς σεαυτὸν θεόν» ("you, being a man, make yourself God"); 10:38 «ἵνα γνῶτε καὶ γινώσκητε ὅτι ἐν ἐμοὶ ὁ πατὴρ κἀγὼ ἐν τῷ πατρί» ("that you may know and keep knowing that the Father is in me and I in the Father"); 14:9-10 «ὁ ἑωρακὼς ἐμὲ ἑώρακεν τὸν πατέρα ... τὰ ῥήματα ἃ ἐγὼ λέγω ὑμῖν ἀπ’ ἐμαυτοῦ οὐ λαλῶ, ὁ δὲ πατὴρ ἐν ἐμοὶ μένων ποιεῖ τὰ ἔργα αὐτοῦ» ("he who has seen me has seen the Father ... the words that I say to you I do not speak from myself, but the Father, abiding in me, does his works"); 5:23 «ἵνα πάντες τιμῶσι τὸν υἱὸν καθὼς τιμῶσι τὸν πατέρα» ("that all may honour the Son as they honour the Father").
+Reason: For: Jesus declares who the Father is in relation to him and why the Father acts through him, and in 14:10 he says that his words are the Father's doing, so that the passages may be God's own declaration of Himself. Against: the speaker is the Son, and the test names God's own statements; with U0835 this is the strongest case of the class question, which the council should decide once.
+
+### U0854. I received mercy (ἠλεήθην): mercy to the first of sinners
+
+Not selected.
+Reason: 1 Tim 1:13-16 is Paul's account of the mercy he received, in his own words; God does not speak in the passages.
+
+### U0855. The commandment of God (ἡ ἐντολὴ τοῦ θεοῦ) and the tradition of men (ἡ παράδοσις τῶν ἀνθρώπων)
+
+Selected.
+Passages: Mark 7:9-10 «Καλῶς ἀθετεῖτε τὴν ἐντολὴν τοῦ θεοῦ ... Μωϋσῆς γὰρ εἶπεν· Τίμα τὸν πατέρα σου καὶ τὴν μητέρα σου» ("well you set aside the commandment of God ... for Moses said: Honour your father and your mother"), and 7:13 «ἀκυροῦντες τὸν λόγον τοῦ θεοῦ τῇ παραδόσει ὑμῶν» ("making void the word of God by your tradition"); 10:19 «τὰς ἐντολὰς οἶδας· Μὴ φονεύσῃς, Μὴ μοιχεύσῃς, Μὴ κλέψῃς, Μὴ ψευδομαρτυρήσῃς, Μὴ ἀποστερήσῃς, Τίμα τὸν πατέρα σου καὶ τὴν μητέρα» ("you know the commandments: do not murder, do not commit adultery, do not steal, do not bear false witness, do not defraud, honour your father and mother"). These are the words of which Deut 5:22 says «אֶת־הַדְּבָרִים הָאֵלֶּה דִּבֶּר יְהוָה אֶל־כָּל־קְהַלְכֶם בָּהָר מִתּוֹךְ הָאֵשׁ» ("these words YHWH spoke to all your assembly on the mountain out of the fire"), with Deut 5:4 «פָּנִים בְּפָנִים דִּבֶּר יְהוָה עִמָּכֶם» ("face to face YHWH spoke with you"), and Exod 20:12 «כַּבֵּד אֶת־אָבִיךָ וְאֶת־אִמֶּךָ».
+Reason: The concept is God's commandment, which Jesus names "the commandment of God" and "the word of God" and quotes in the words that God spoke directly to the assembly at Sinai; that is the third kind the test names. The first and second commandments (Mark 12:29-31, the Shema and Lev 19:18) and the purpose from creation (10:6-9) are Moses' words and God's act, and do not bear the selection.
+
+### U0856. The cup (τὸ ποτήριον)
+
+Undecided.
+Passages: Mark 14:24 «Τοῦτό ἐστιν τὸ αἷμά μου τῆς διαθήκης τὸ ἐκχυννόμενον ὑπὲρ πολλῶν» ("this is my blood of the covenant, which is poured out for many"); 10:38 «δύνασθε πιεῖν τὸ ποτήριον ὃ ἐγὼ πίνω» ("can you drink the cup that I drink?"); 14:36 «Αββα ὁ πατήρ, πάντα δυνατά σοι· παρένεγκε τὸ ποτήριον τοῦτο ἀπ’ ἐμοῦ· ἀλλ’ οὐ τί ἐγὼ θέλω ἀλλὰ τί σύ» ("Abba, Father, all things are possible to you; take this cup from me; but not what I will, but what you will").
+Reason: For: at the supper Jesus declares why his blood is poured out, and the class question of U0835 would bring that in. Against: the speaker is the Son, 14:36 is his prayer to the Father, and the concept is the cup he drinks rather than a declaration of who God is; even under the wider reading it is a weaker case than U0835 or U0851.
+
+### U0857. Honour (τιμή)
+
+Not selected.
+Reason: 1 Tim 1:17; 5:3, 17; 6:1, 16 are Paul's doxologies and charges about honour; the honour is given to God, not spoken by Him.
+
+### U0858. Clean and unclean (καθαρίζω, κοινόω, ἀκάθαρτος): "to the pure all things are pure" (πάντα καθαρὰ τοῖς καθαροῖς)
+
+Not selected.
+Reason: The passages are Jesus' teaching on defilement from the heart, the narrator's remark on foods and the cleansing of the leper (Mark 1:40-45; 7:14-23), and Paul's teaching (Titus 1:15; 2:14); none is a declaration by God of Himself.
+
+### U0861. Fear (φόβος) and amazement before the acts of God, and the fear of the Lord
+
+Not selected.
+Reason: The passages narrate the fear that falls on people when God acts (Mark 4:41; 16:8; Acts 2:43; 5:5, 11; 9:31; 19:17); they record men's response, not God's words.
+
+### U0862. The elect: those whom God has chosen
+
+Not selected.
+Reason: The passages speak of those whom God has chosen, in Jesus' prophecy (Mark 13:20, 22, 27), in Paul's words (2 Tim 2:10) and in the elder's greeting (2 John 1, 13); the one statement of why the Lord acts («διὰ τοὺς ἐκλεκτοὺς οὓς ἐξελέξατο ἐκολόβωσεν τὰς ἡμέρας», Mark 13:20) is Jesus' word about the elect, and the concept is the people chosen, not God's declaration of Himself.
+
+### U0863. Testing (πειράζω, πειρασμός)
+
+Not selected.
+Reason: Mark 1:13; 8:11; 10:2; 12:15; 14:38 narrate the testing of Jesus by Satan and by men and his charge to pray; God does not speak in them.
+
+### U0864. The death of the Son on the cross
+
+Not selected.
+Reason: Mark 15:24-46 narrates the crucifixion, the mockery, Jesus' cry to God in the words of Ps 22:2 and the centurion's confession; the cry is a prayer to God, not God's statement.
+
+### U0865. Christ our Passover, the Lamb of God: Jesus' death as the Passover lamb's, and the feast kept without the old leaven
+
+Not selected.
+Reason: The passages are Paul's teaching (1 Cor 5:6-8), the Baptist's naming of the Lamb (John 1:29) and the evangelist's narrative and citation (John 18:28; 19:14, 36); God does not speak in them.
+
+### U0866. The abomination of desolation (τὸ βδέλυγμα τῆς ἐρημώσεως) and the great tribulation
+
+Not selected.
+Reason: Mark 13:14-20 is Jesus' prophecy of the abomination and the tribulation and his charge to flee; it is not a declaration by God of who He is, and its word of why the Lord shortens the days is judged under U0862.
+
+### U0867. The bridegroom (ὁ νυμφίος) taken away
+
+Undecided.
+Passages: Mark 2:19-20 «Μὴ δύνανται οἱ υἱοὶ τοῦ νυμφῶνος ἐν ᾧ ὁ νυμφίος μετ’ αὐτῶν ἐστιν νηστεύειν; ... ἐλεύσονται δὲ ἡμέραι ὅταν ἀπαρθῇ ἀπ’ αὐτῶν ὁ νυμφίος» ("can the sons of the bride-chamber fast while the bridegroom is with them? ... but days will come when the bridegroom is taken away from them").
+Reason: For: Jesus names himself as the bridegroom, a declaration of who he is, and the class question of U0835 would bring it in. Against: the speaker is the Son, the saying answers a question about fasting, and the text does not itself join the figure to YHWH's naming of Himself as Israel's husband; even under the wider reading it is a weak case.
+
+### U0868. Jesus the servant (ὁ παῖς) of God
+
+Not selected.
+Reason: Acts 3:13, 26; 4:27, 30 are Peter's preaching and the church's prayer naming Jesus God's servant, and 8:32-35 reads the prophet's words of Isa 53:7-8, which describe the servant and are not God's first-person words; no passage is God's own statement.
+
+### U0869. The name of Jesus (τὸ ὄνομα Ἰησοῦ Χριστοῦ)
+
+Undecided.
+Passages: Acts 2:17, 21 «Καὶ ἔσται ἐν ταῖς ἐσχάταις ἡμέραις, λέγει ὁ θεός ... καὶ ἔσται πᾶς ὃς ἐὰν ἐπικαλέσηται τὸ ὄνομα κυρίου σωθήσεται» ("and it will be in the last days, says God ... and it will be that everyone who calls on the name of the Lord will be saved"), applied by Peter to Jesus (2:36, 38); and 9:15-16 «εἶπεν δὲ πρὸς αὐτὸν ὁ κύριος· Πορεύου, ὅτι σκεῦος ἐκλογῆς ἐστίν μοι οὗτος τοῦ βαστάσαι τὸ ὄνομά μου ... ἐγὼ γὰρ ὑποδείξω αὐτῷ ὅσα δεῖ αὐτὸν ὑπὲρ τοῦ ὀνόματός μου παθεῖν» ("and the Lord said to him: Go, for this man is a chosen vessel to me to bear my name ... for I will show him how much he must suffer for my name").
+Reason: For: the first passage of the record is God's own word (λέγει ὁ θεός) about calling on the name of the Lord, and in 9:15-16 the Lord himself speaks directly of "my name", which touches "the proclamation of His name". Against: the concept is the apostles' use of the name and their preaching in it (Acts 3:6, 16; 4:7-12; 16:18; 19:13-17), Joel's words are cited within Peter's sermon, and the Lord of 9:15 is the risen Jesus, so that the selection would rest on the class question of U0835.
+
+### U0870. Remembering and understanding after the glorification (ἐμνήσθησαν)
+
+Not selected.
+Reason: John 2:22; 12:16; 13:7; 20:9 are the evangelist's remarks on the disciples' later understanding, and 14:26 is Jesus' promise of the Spirit's reminding; none is God's declaration of who He is or why He acts.
+
+### U0871. The word of God grows (ὁ λόγος τοῦ θεοῦ ηὔξανεν)
+
+Not selected.
+Reason: Acts 6:7; 12:24; 19:20 and the other passages are the narrator's summaries of the growth of the word; God does not speak in them.
+
+### U0874. The Creator (ὁ ποιήσας τὸν οὐρανὸν καὶ τὴν γῆν) who does not dwell in houses made with hands
+
+Selected.
+Passages: Acts 7:48-50 «ἀλλ’ οὐχ ὁ ὕψιστος ἐν χειροποιήτοις κατοικεῖ· καθὼς ὁ προφήτης λέγει· Ὁ οὐρανός μοι θρόνος, ἡ δὲ γῆ ὑποπόδιον τῶν ποδῶν μου· ποῖον οἶκον οἰκοδομήσετέ μοι, λέγει κύριος, ἢ τίς τόπος τῆς καταπαύσεώς μου; οὐχὶ ἡ χείρ μου ἐποίησεν ταῦτα πάντα;» ("but the Most High does not dwell in things made with hands; as the prophet says: Heaven is my throne, and the earth the footstool of my feet; what house will you build me, says the Lord, or what is the place of my rest? Did not my hand make all these things?"), from Isa 66:1-2 «כֹּה אָמַר יְהוָה הַשָּׁמַיִם כִּסְאִי וְהָאָרֶץ הֲדֹם רַגְלָי אֵי־זֶה בַיִת אֲשֶׁר תִּבְנוּ־לִי ... וְאֶת־כָּל־אֵלֶּה יָדִי עָשָׂתָה» ("thus says YHWH: the heavens are my throne and the earth my footstool; where is the house that you would build for me? ... and all these my hand has made").
+Reason: Both halves of the concept, the Creator of all and the God who does not dwell in houses made with hands, are declared here by God Himself in the first person (λέγει κύριος; כֹּה אָמַר יְהוָה), and Stephen rests his word on it; the other passages (Acts 4:24; 14:15-17; 17:24-29) are the church's prayer and Paul's preaching of the same truth and do not bear the selection.
+
+### U0875. Men taken for gods, and the glory that belongs to God alone
+
+Not selected.
+Reason: Acts 10:25-26; 12:22-23; 14:11-15; 28:6 narrate men taken for gods, the apostles' refusals and the narrator's account of Herod's death; God does not speak in them.
