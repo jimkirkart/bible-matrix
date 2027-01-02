@@ -113,3 +113,118 @@ Reason: The unit is agreed beneath U0353 and holds U0580; its central passage is
 Dependence: partial.
 On: U0583 (The temple of God and the spiritual house); U0217 (The judgement of God, and of Christ, according to works)
 Reason: Building up as the measure of freedom and gifts (1 Cor 8; 10; 14) reads by itself, but God's building of 1 Cor 3:9-17 passes into «ναὸς θεοῦ ἐστε» (3:16), a passage of U0583, and the work tested by fire (3:13-15) is the testing of works in U0217.
+
+### U0750. The authority the Lord gave for building up and not for tearing down (ἡ ἐξουσία ... εἰς οἰκοδομὴν καὶ οὐκ εἰς καθαίρεσιν)
+
+Dependence: none.
+Reason: The apostle's authority given by the Lord for building up and not for tearing down (2 Cor 10:8; 13:10) is read from its own passages and from U0749, not of the first group.
+
+### U0752. The body is for the Lord, and the Lord for the body (τὸ δὲ σῶμα ... τῷ κυρίῳ, καὶ ὁ κύριος τῷ σώματι)
+
+Dependence: partial.
+On: U0583 (The temple of God and the spiritual house: God dwelling in his people); U0606 (Christ's giving of himself for us and for our sins)
+Reason: The body's belonging to the Lord in its conduct (1 Cor 6:12-18; 7:4, 34) reads by itself, but its ground in 6:19-20, «τὸ σῶμα ὑμῶν ναὸς τοῦ ἐν ὑμῖν ἁγίου πνεύματός ἐστιν ... ἠγοράσθητε γὰρ τιμῆς», is a passage of U0583 and rests on the purchase that U0606 holds.
+
+### U0753. Ye are bought with a price (ἠγοράσθητε γὰρ τιμῆς)
+
+Dependence: strong.
+On: U0606 (Christ's giving of himself for us and for our sins: the ransom, the blood of the covenant, redemption); U0366 (YHWH the Redeemer: redemption awaited and accomplished)
+Reason: The concept is the purchase itself, «ἠγοράσθητε γὰρ τιμῆς» (1 Cor 6:20; 7:23), with ἀπολύτρωσις (1:30) and «τὸν ἀγοράσαντα αὐτοὺς δεσπότην» (2 Pet 2:1); the price and the buyer are not named in these verses, and they cannot be read without the ransom and redemption of U0606 and the price that U0366 names from 1 Pet 1:18-19.
+
+### U0754. Adam and Christ: in Adam ... in Christ (ἐν τῷ Ἀδὰμ ... ἐν τῷ Χριστῷ); the last Adam (ὁ ἔσχατος Ἀδάμ); a type of the one to come (τύπος τοῦ μέλλοντος)
+
+Dependence: partial.
+On: U0580 (Eternal life); U0606 (Christ's giving of himself for us and for our sins); U0353 (Creation and new creation)
+Reason: The two heads, the one man's trespass and the one man's obedience (Rom 5:12-21; 1 Cor 15:21-22), can be read in their own passages, but the end of the one man's work, «εἰς ζωὴν αἰώνιον» (Rom 5:21), is U0580's, the obedience of the one is the self-giving of U0606, and the first man made a living soul (1 Cor 15:45, Gen 2:7) is a passage of creation.
+
+### U0755. The last enemy to be brought to nothing is death (ἔσχατος ἐχθρὸς καταργεῖται ὁ θάνατος)
+
+Dependence: strong.
+On: U0590 (Christ seated at the right hand of God, exalted above every power); U0748 (Power is brought to completion in weakness); U0093 (YHWH reigns)
+Reason: The central passage, 1 Cor 15:24-27, brings death to nothing within Christ's reign «ἄχρι οὗ θῇ πάντας τοὺς ἐχθροὺς ὑπὸ τοὺς πόδας αὐτοῦ» and «πάντα γὰρ ὑπέταξεν ὑπὸ τοὺς πόδας αὐτοῦ» (Ps 110:1; 8:7), the words on which U0590 stands, and ends in the kingdom handed to God the Father; the other place of καταργέω, God choosing the things that are not «ἵνα τὰ ὄντα καταργήσῃ» (1:28), is a passage of U0748.
+
+### U0756. The Lord's supper (κυριακὸν δεῖπνον): the sharing in the blood and body of Christ, and the new covenant in his blood
+
+Dependence: strong.
+On: U0606 (Christ's giving of himself for us and for our sins: the ransom, the blood of the covenant, redemption); U0837 (The bread: the loaves Jesus gives, and the bread of life that is his flesh, his body); U0013 (The covenant: YHWH binds himself by covenant); U0484 (The blood of the covenant, and the prisoners of hope)
+Reason: The supper stands on the word over the cup, «τοῦτο τὸ ποτήριον ἡ καινὴ διαθήκη ἐστὶν ἐν τῷ ἐμῷ αἵματι» (1 Cor 11:25), which the council recorded as overlapping U0606's "blood of the covenant ... given in the cup", and on the bread that is his body; the new covenant in blood (with Exod 24:8) cannot be read without the covenant and the blood of the covenant of the first group, and the proclaiming of "the death of the Lord" (11:26) is U0606's.
+
+### U0757. "All things are lawful unto me" (Πάντα μοι ἔξεστιν), and the right (ἐξουσία) given up for others; conscience
+
+Dependence: partial.
+On: U0739 (One God the Father and one Lord Jesus Christ)
+Reason: The believer's right limited by the brother's conscience is read from its own passages, but its argument in 1 Cor 8:7-13 turns on the knowledge stated just before, «εἷς θεὸς ὁ πατὴρ ... καὶ εἷς κύριος Ἰησοῦς Χριστός» (8:4-6), which is U0739's central passage, and "the weak brother for whom Christ died" (8:11) touches U0606.
+
+### U0758. The mystery (μυστήριον) hidden from the ages and now made known
+
+Dependence: strong.
+On: U0584 (The calling of God); U0777 (Israel: God's word has not failed); U0576 (Hidden from them, and given to understand); U0849 (The mystery of the kingdom: the hidden made manifest); U0815 (The invisible God seen and made known in the Son)
+Reason: The mystery is God's purpose hidden before the ages and now made known, recorded as related to U0584 at Eph 3:9-11 «κατὰ πρόθεσιν τῶν αἰώνων» and at 2 Tim 1:9-10, and to U0576 and U0777 by the council's decision (d08); one of its central contents, the hardening in part until the fullness of the Gentiles (Rom 11:25), is the centre of U0777, its relation to U0849 is left open, and 1 Tim 3:16 «ὃς ἐφανερώθη ἐν σαρκί» is God made known in the Son.
+
+### U0759. "Ye are Christ's; and Christ is God's" (ὑμεῖς δὲ Χριστοῦ, Χριστὸς δὲ θεοῦ); "that God may be all in all" (ἵνα ᾖ ὁ θεὸς πάντα ἐν πᾶσιν)
+
+Dependence: strong.
+On: U0590 (Christ seated at the right hand of God, exalted above every power); U0565 (The Son of God: the Father and the Son); U0739 (One God the Father and one Lord Jesus Christ)
+Reason: The ordered belonging ends in 1 Cor 15:24-28, where all things are put under the Son's feet (Ps 110:1; 8:7, the words of U0590) and «αὐτὸς ὁ υἱὸς ὑποταγήσεται τῷ ὑποτάξαντι αὐτῷ τὰ πάντα, ἵνα ᾖ ὁ θεὸς πάντα ἐν πᾶσιν», the Son and the Father of U0565; «Χριστὸς δὲ θεοῦ» (3:23) and «κεφαλὴ δὲ τοῦ Χριστοῦ ὁ θεός» (11:3) cannot be read apart from the one God the Father and one Lord of U0739.
+
+### U0760. The fashion of this world passeth away (παράγει γὰρ τὸ σχῆμα τοῦ κόσμου τούτου); the time is short
+
+Dependence: none.
+Reason: The passing of the form of this world and the shortened time (1 Cor 7:29-31), with the rulers of this age passing away, are read from 1 Corinthians' own passages, and no relation of the entry is to a first-group concept.
+
+### U0761. They twain shall be one flesh (ἔσονται οἱ δύο εἰς σάρκα μίαν): what God hath joined together (ὃ ὁ θεὸς συνέζευξεν)
+
+Dependence: partial.
+On: U0001 (God the Maker of heaven and earth, of the sea and the dry land)
+Reason: The one flesh and God's joining are grounded in creation, «ἀπὸ δὲ ἀρχῆς κτίσεως ἄρσεν καὶ θῆλυ ἐποίησεν αὐτούς» (Mark 10:6, with Gen 1:27; 2:24), God's making that U0001 holds; the teaching on marriage, divorce and singleness in 1 Cor 7 is read by itself.
+
+### U0762. Always bearing about in the body the dying of Jesus, that the life also of Jesus might be made manifest (τὴν νέκρωσιν τοῦ Ἰησοῦ ... ἵνα καὶ ἡ ζωὴ τοῦ Ἰησοῦ ... φανερωθῇ); God who raises the dead
+
+Dependence: strong.
+On: U0748 (Power is brought to completion in weakness); U0429 (Life and death in YHWH's hand: he sustains his servant and gives life); U0606 (Christ's giving of himself for us and for our sins)
+Reason: The central passage, 2 Cor 4:7-11, is framed by «ἵνα ἡ ὑπερβολὴ τῆς δυνάμεως ᾖ τοῦ θεοῦ καὶ μὴ ἐξ ἡμῶν» (4:7), and 13:4, «ἐσταυρώθη ἐξ ἀσθενείας, ἀλλὰ ζῇ ἐκ δυνάμεως θεοῦ», both passages of U0748, and the trust in «τῷ θεῷ τῷ ἐγείροντι τοὺς νεκρούς» (1:9) is the God who makes alive of U0429; the entry names Christ's death for all (U0606) as its ground.
+
+### U0763. The Lord is that Spirit (ὁ δὲ κύριος τὸ πνεῦμά ἐστιν); where the Spirit of the Lord is, there is liberty
+
+Dependence: partial.
+On: U0739 (One God the Father and one Lord Jesus Christ); U0921 (The covenant of YHWH with Israel made at Horeb)
+Reason: The centre, «ὁ δὲ κύριος τὸ πνεῦμά ἐστιν» (2 Cor 3:17), is read from the passage and from U0408, beneath which it stands, but who "the Lord" is to whom one turns, taken from Moses before YHWH in Exod 34:34, touches the confession of the one Lord, and the veil lies on the reading of the old covenant (3:14), the covenant at Horeb.
+
+### U0764. Beholding with unveiled face the glory of the Lord, we are being changed into the same image (ἀνακεκαλυμμένῳ προσώπῳ τὴν δόξαν κυρίου κατοπτριζόμενοι τὴν αὐτὴν εἰκόνα μεταμορφούμεθα)
+
+Dependence: strong.
+On: U0815 (The invisible God seen and made known in the Son); U0921 (The covenant of YHWH with Israel made at Horeb); U0135 (The ten words); U0371 (Light and darkness); U0845 (Glory and glorification)
+Reason: The concept stands on the glory on Moses' face when he came down with the tablets (2 Cor 3:7-13, Exod 34:29-35), which cannot be read without the covenant of Horeb and the ten words "engraved in letters on stones", and on its answer in 4:4-6, «Χριστοῦ, ὅς ἐστιν εἰκὼν τοῦ θεοῦ» and «ὁ θεὸς ὁ εἰπών· Ἐκ σκότους φῶς λάμψει ... τῆς δόξης τοῦ θεοῦ ἐν προσώπῳ Χριστοῦ», the Son as image of God (U0815) and God's light against darkness (U0371).
+
+### U0765. Reconciliation (καταλλαγή): God reconciling the world to himself in Christ; reconciled to God through the death of his Son, having made peace through the blood of his cross
+
+Dependence: strong.
+On: U0606 (Christ's giving of himself for us and for our sins); U0565 (The Son of God: the Father and the Son); U0550 (Salvation from God)
+Reason: Reconciliation is a concept of its own, but its central passages give its means as Christ's death, «διὰ τοῦ θανάτου τοῦ υἱοῦ αὐτοῦ» (Rom 5:10), «εἰρηνοποιήσας διὰ τοῦ αἵματος τοῦ σταυροῦ αὐτοῦ» (Col 1:20) and «ὑπὲρ ἡμῶν ἁμαρτίαν ἐποίησεν» (2 Cor 5:21), which the council recorded as the relation to U0606 at 2 Cor 5:14-15, 21 and Rom 5:10; 2 Cor 6:2 overlaps U0550.
+
+### U0766. He hath made him to be sin for us, who knew no sin; that we might be made the righteousness of God in him (τὸν μὴ γνόντα ἁμαρτίαν ὑπὲρ ἡμῶν ἁμαρτίαν ἐποίησεν, ἵνα ἡμεῖς γενώμεθα δικαιοσύνη θεοῦ ἐν αὐτῷ)
+
+Dependence: strong.
+On: U0606 (Christ's giving of himself for us and for our sins)
+Reason: The one verse of the concept, «τὸν μὴ γνόντα ἁμαρτίαν ὑπὲρ ἡμῶν ἁμαρτίαν ἐποίησεν» (2 Cor 5:21), is Christ given for us and for our sins, the idea of U0606, and it cannot be read without it (the open question sin or sin offering, 2Cor.HO8, lies within that reading).
+
+### U0767. Grief according to God works repentance to salvation (ἡ γὰρ κατὰ θεὸν λύπη μετάνοιαν εἰς σωτηρίαν ἀμεταμέλητον ἐργάζεται)
+
+Dependence: none.
+Reason: The grief according to God that works repentance (2 Cor 7:8-12) is read from its own passages in the church's discipline; the entry names 2 Pet 3:9 (U0744) only as another place where repentance is named, not as a ground.
+
+### U0768. Not he that commendeth himself is approved, but whom the Lord commendeth (οὐ γὰρ ὁ ἑαυτὸν συνιστάνων, ἐκεῖνός ἐστιν δόκιμος, ἀλλὰ ὃν ὁ κύριος συνίστησιν)
+
+Dependence: none.
+Reason: The commendation by the Lord and not by oneself (2 Cor 3:1-3; 10:12-18) is read from 2 Corinthians' own passages, and no relation of the entry is to a first-group concept.
+
+### U0769. The church joined to Christ as to one husband and presented to him holy
+
+Dependence: strong.
+On: U0305 (The covenant as marriage: YHWH the husband of his people, and her harlotry); U0162 (YHWH a jealous God, a consuming fire); U0606 (Christ's giving of himself for us and for our sins)
+Reason: The church betrothed to one husband with «θεοῦ ζήλῳ» (2 Cor 11:2) takes up the covenant as marriage and the jealousy of God for his own, and cannot be read without them; in Eph 5:25 the husband is Christ who «ἠγάπησεν τὴν ἐκκλησίαν καὶ ἑαυτὸν παρέδωκεν ὑπὲρ αὐτῆς», a passage of U0606.
+
+### U0770. According to the flesh (κατὰ σάρκα), set against the power of God: "walking in the flesh we do not war according to the flesh"
+
+Dependence: none.
+Reason: Walking and warring according to the flesh, set against God's grace and power (2 Cor 1:12, 17; 10:2-4), is read from its own passages; the power of God in 10:4 is not there the power made complete in weakness of U0748.
