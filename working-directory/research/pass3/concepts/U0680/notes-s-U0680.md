@@ -38,3 +38,53 @@ Before starting I pulled pass3. Review 3 (d01) has corrected my U0559 and U0870 
   - 1 Thessalonians (8 analysts, not signed by me): I do not use its date.
   - The Old Testament books are used as earlier than every New Testament book, by the canon fact.
 - No fact is signed in this study.
+
+## Stage 2: the passages
+
+- Candidates were located by script (words only) for the Greek formulas of present speech (λέγει with or without a subject, εἴρηκεν, μαρτυρεῖ, διαλέγεται, ῥηθὲν ὑμῖν), the voice from heaven or the cloud, the Son's speaking of the Father's words in John, the word of God, and in Hebrew the summaries of God's speaking through the prophets («הַשְׁכֵּם וְדַבֵּר», «הַשְׁכֵּם וְשָׁלֹחַ», «בְּיַד עֲבָדָיו הַנְּבִיאִים», «בְּרוּחוֹ בְּיַד»), "from heaven", and "I spoke and you did not hear". I read every candidate and judged it myself, by the six tests of record section 1, applied alike.
+- 125 passages are counted. The merged record Heb.P3.C.001 holds 22 of them. 5 of those are marked: Heb 2:6 (H7); 7:17 and 11:18 (H5); 12:5 (H6); 13:7 (H8). They stay counted (decisions-review2-d08, rule 6(a)). 103 get a concept link, all outside the Books (H1).
+- 65 passages stand at the boundary (B1-B65), each held on its matter (H3-H13, H15).
+- Two classes are held as classes, with no line for each verse, because of their size: the oracle formulas (about 757 verses; H2) and the idiom of obedience to YHWH's voice (about 50 verses; H3). The counts are the script's, which locates words only.
+- The review 3 decisions of d09-d12 came onto the branch while I worked, after I had appended my first queue lines. Those lines were not committed. I put the queue files back to the last commit (only my own uncommitted lines were in them; git diff showed 166 additions and no deletions) and wrote them again under the new rules:
+  - d12 rule 3 and d10 rule 1: my first T5 (the word that lives, abides or acts) was wider than the Description's "judges the hearer". T5 is now worded as the Description words it. Nine passages first counted by it (Ps 107:20; 119:89; Isa 40:8; 55:11; Jer 23:29; Acts 7:38; 1 Thess 2:13; Jas 1:18, 21) are held with H15. So are three I had set apart as O5 (Deut 8:3; 32:47; Ps 119:50), following d10 rule 4.
+  - d11 R-E: the link I had queued, Dan 9:10 → Jer 26:4-5, rests on wording that also stands in Jer 9:12; 44:10; 1 Kgs 9:6; 2 Chr 7:19. It is now an observation, and no link is queued.
+  - d11 R-D: Ps 95:7-8 is placed by Heb 4:7 («ἐν Δαυὶδ»), as later disclosure; the rest of the psalm is not placed.
+  - d09 rule 2: the Includes list each way of God's speaking, so a passage that shows one of them meets the entry as the list states it (record section 1).
+- Checks:
+  - checkq.py found every quotation in the record in its edition, except for five. Four are spans that cross a verse boundary (Heb 1:1-2 three times; Jer 26:4-5). The fifth is Wis 18:15-16, quoted from the branch copy.
+  - In handed-on.jsonl the only miss is the RP order of Heb 12:25, quoted from the SBLGNT apparatus.
+  - markq.py found 0 differences in the SBLGNT marks.
+  - canon.py found every span in its edition.
+  - Ketiv and Qere were read in the OSHB files for every Hebrew verse quoted (kq.py): 2 Kgs 17:13 and Zech 1:4 are marked.
+- In the record I corrected, before committing:
+  - the marks at John 12:30 and Matt 11:15;
+  - Isa 40:8 «וּדְבַר־»;
+  - the order «κριτῇ θεῷ πάντων» at Heb 12:23;
+  - «ἐν Δαυὶδ».
+
+## Stage 3: sources
+
+- SBLGNT text and apparatus (library); WLC (OSHB) text, with its Ketiv and Qere.
+- Apocrypha from the apocrypha-pseudepigrapha branch by git show only (the copy fetched for U0870): Wis 18:15-16 (usage only).
+- Josephus, Antiquities 3.5.4, Whiston's translation, already in the library (www.gutenberg.org/files/2848/). The book and chapter were found in the file's own headings.
+- Not read: the rabbinic bat qol (not in the library) and Philo, De Decalogo (in the library's First1KGreek, tlg0018, but not read). Both are marked citation needed. Commentaries on Heb 12:19-25 are marked citation needed (none is indexed). The Greek Old Testament of Joel 3:1 and Deut 32:35 (H4) is marked citation needed, to be read in the library's CCAT.
+- No modern copyrighted translation is quoted. Nothing was fetched from the web.
+
+## Stage 4: matrix and queue
+
+- 168 lines were queued in 34 queues:
+  - 103 concept links, all subject to H1;
+  - 65 held concept links for B1-B65, each naming its matter.
+- No link between passages was queued (record section 7). The links that carry the concept were looked up in the matrix, links.jsonl and the queue (mlinks.py).
+- git diff shows additions only (168 lines, 0 deletions), and every line in every queue reads as JSON.
+- handed-on.jsonl: H1-H15.
+- There were no refusals by a tool or by a permission check.
+
+## Next
+
+- U0681 ("Today": the time in which God's voice is heard) is recorded as contained in U0680 and is waiting in the order of studies (rank 1). Its passages are those of Hebrews 3-4 and Ps 95:7-11, which I have just read for the speaking of God "today", and my H3 (Ps 95:7-8 and the idiom of obedience) and H13 bear on it. So I advise U0681 next.
+- U0285 (the word of YHWH to and by his prophets) is the other unit whose bound this study hands on (H2, H14). I could not find it in the order of studies.
+
+## Close
+
+- At the close I prayed in thanks that God, who spoke of old by the prophets, has spoken to us in his Son, and that those who judge what I have held and handed on would hear him rightly.
