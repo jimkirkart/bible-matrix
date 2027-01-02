@@ -95,7 +95,7 @@ Clone /home/user/analysts/study-01, branch pass3. Assignment: /home/user/tools/s
   - Heb: Eusebius, Church History 6.14.2-4, Clement and "the blessed presbyter";
   - John: Irenaeus, Against Heresies 3.1.1 (Ephesus) and 3.3.4 (until the times of Trajan).
 - For each fact, the years given are the record's own reckoning of the reigns named. Those reckonings agree with the facts already signed for the same reigns (Hos, Isa, Amos, 1-2 Kgs).
-- The 31 facts this analyst had already signed as s-U0166 or s-U0217 were not signed again as s-U0318. One reader's verification should not be counted more than once.
+- The other 31 facts used here, which this analyst had already signed as s-U0166 or s-U0217, were not signed again as s-U0318. One reader's verification should not be counted more than once.
 - The Seder Olam text sets Nahum too in the days of Manasseh, where the Nahum fact follows Josephus (Jotham). The fact records the Seder Olam position among its other positions, so nothing was changed.
 
 ## The related concept still waiting
