@@ -425,7 +425,7 @@ On what Scripture is (T2):
   - (a) Through the Scripture that ordains the tent and the yearly entry (9:1-7, with Exod 26 and Lev 16). The Spirit speaks in what is written, as Hebrews says elsewhere in these words: «καθὼς λέγει τὸ πνεῦμα τὸ ἅγιον» (3:7); «μαρτυρεῖ δὲ ἡμῖν καὶ τὸ πνεῦμα τὸ ἅγιον» (10:15). On this reading S1 is met.
   - (b) Through the ordinance itself, the arrangement and its practice. Support: «τοῦτο» points back to the arrangement and the entering told in the present (9:6-7 «εἰσίασιν»), and 9:9 calls the tent «παραβολὴ εἰς τὸν καιρὸν τὸν ἐνεστηκότα». No word of writing or speaking stands in 9:6-10. On this reading S1 is not met in the verse's own words.
   - The count rests on reading (a). Whether it is therefore held is entered in the register of review 3 (rv3-d01-012).
-  - Decided in review 3 by d09, 2027-01-02 (rv3-d01-012): the reading is open. Hebrews' usage elsewhere (3:7; 10:15) weighs for (a), but there the verbs are of saying and witness and a citation follows; here «δηλοῦντος» has as its object what «τοῦτο» points back to, the arrangement and the entering (9:6-7), and 9:9 calls the tent «παραβολή». The passage is held (passage 116), and the reading is handed on as U0559.H19.
+  - Decided in review 3 by d09, 2027-01-02 (rv3-d01-012): the reading is open. Hebrews' usage elsewhere (3:7; 10:15) weighs for (a), but there the verbs are of saying and witness and a citation follows; here «δηλοῦντος» has as its object what «τοῦτο» points back to, the arrangement and the entering (9:6-7), and 9:9 calls the tent «παραβολὴ». The passage is held (passage 116), and the reading is handed on as U0559.H19.
 
 ## 9. Textual notes gathered
 

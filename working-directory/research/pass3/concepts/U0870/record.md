@@ -191,7 +191,7 @@ B1-B3 rest on an open reading or on a widening of the entry, and B4-B6 on an ope
 
 - **D7. «ἐμὲ οὐκ ἐρωτήσετε οὐδέν» (John 16:23; B8).** Added in review 3 by d09, 2027-01-02 (rv3-d01-007).
   - (a) "You will question me about nothing": in that day they will understand, and will need to ask him nothing. Support: the same verb of their wish to question him about this saying (16:19 «ἔγνω Ἰησοῦς ὅτι ἤθελον αὐτὸν ἐρωτᾶν»); the disciples' answer «οὐ χρείαν ἔχεις ἵνα τίς σε ἐρωτᾷ» (16:30). On this reading the passage meets T2.
-  - (b) "You will make no request of me": in that day they will ask the Father in his name. Support: «ἄν τι αἰτήσητε τὸν πατέρα» in the same verse, and 16:26 «ἐν τῷ ὀνόματί μου αἰτήσεσθε»; ἐρωτάω of request in 14:16; 16:26; 17:9. On this reading no later understanding is named, and the passage fails T2, as O1 does.
+  - (b) "You will make no request of me": in that day they will ask the Father in his name. Support: «⸂ἄν τι⸃ αἰτήσητε τὸν πατέρα» in the same verse, and 16:26 «ἐν τῷ ὀνόματί μου αἰτήσεσθε»; ἐρωτάω of request in 14:16; 16:26; 17:9. On this reading no later understanding is named, and the passage fails T2, as O1 does.
   - The wording admits both; the count turns on it (decisions-review2-d07 rule 3). Handed on (U0870.H10), with U0576.H6 and H8. Citation needed: commentaries on John 16:23 (none is indexed in the library).
 
 ## 9. Textual notes gathered

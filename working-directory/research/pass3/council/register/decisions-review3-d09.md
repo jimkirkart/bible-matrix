@@ -25,7 +25,7 @@ Rules of the first two reviews applied here, and not restated: on a link or an o
 
 - **Decision.** Option 1. Rom 1:24 stays counted, and its concept link on Rom.1.24a stands as queued. The true ground is stated in the record. The passage shows the answer in kind that the Name states, and it is joined by its own words to the honour withheld. It does not rest on T1's list of objects.
 - **Reason.**
-  - The Name of the entry is two-sided: «כִּי־מְכַבְּדַי אֲכַבֵּד וּבֹזַי יֵקָלּוּ». Its Description ends "and makes despised those who despise him". Its Includes name "the despisers made despised (2:9 answering 1:6)". So the answer in kind is part of the concept as the list states it. In that answer the object is the despiser, not YHWH. Mal 2:9 «נָתַתִּי אֶתְכֶם נִבְזִים וּשְׁפָלִים» is the entry's own case.
+  - The Name of the entry is two-sided: «כִּי־מְכַבְּדַי אֲכַבֵּד וּבֹזַי יֵקָלּוּ». Its Description ends "and makes despised those who despise him". Its Includes name "the despisers made despised (2:9 answering 1:6)". So the answer in kind is part of the concept as the list states it. In that answer the object is the despiser, not YHWH. Mal 2:9 «נָתַתִּי אֶתְכֶם נִבְזִים וּשְׁפָלִים» is the entry's own case.
   - d07 R3 links a passage that ends a concept "only where it takes up the concept's own words". Rom 1:24 does so. «⸀Διὸ» ties the giving over to «οὐχ ὡς θεὸν ἐδόξασαν» (1:21) and «ἤλλαξαν τὴν δόξαν τοῦ ἀφθάρτου θεοῦ» (1:23). The answer is named «τοῦ ἀτιμάζεσθαι τὰ σώματα αὐτῶν», dishonour for the glory withheld. The same verb family gives the answer of 1 Sam 2:30 in the Greek («ἀτιμωθήσεται»). By decisions-review2-d05 rule 2, the outcome of an account is linked where "its own words carry the concept's act with what distinguishes the concept". What distinguishes this concept is the reciprocity, and it stands in the verse's own words.
   - Whether «ἀτιμάζεσθαι» is passive ("that their bodies be dishonoured") or middle ("that they dishonour their bodies among themselves") does not change the count. On either reading the dishonour is what God gave them over to, because they did not glorify him.
   - Option 2 would set aside a passage whose own words carry the Name's second half. That would narrow the entry by the study's T1, which d04 R4 and decisions-review2-d07 rule 4 do not allow. Mal 2:9, whose object is also the one answered, goes the same way (d04 R4). It is counted and held by the merged record, and nothing changes for it.
@@ -36,9 +36,9 @@ Rules of the first two reviews applied here, and not restated: on a link or an o
 
 - **Decision (rule 2; recommended to jim, not applied).** Option 1, with the holds of rv3-d01-003. The lines on passages that meet the Name and the rest of the Description in their own words stand under decisions-review2-d07 rule 5. I recommend that the Books be widened to the books where such passages stand: Leviticus, Numbers, Deuteronomy, 2 Samuel, Psalms, Proverbs, Isaiah, Daniel, Jeremiah, Ezekiel, 1 Chronicles, 2 Chronicles, Haggai, Luke, 1 Corinthians, Romans, Acts and Revelation, with John on the decision of U0196.H4. I also recommend that the Description be worded so that it does not read as bounded by offering and priesthood. For example: "is given or withheld in acts, chiefly in what is offered him and in how his priests serve and speak in his name". That wording is the director's to choose.
 - **Reason.**
-  - The clause "in what is offered him and in how his priests serve and speak in his name" is not kept to by the rest of the entry. The Includes name 1 Sam 6:5, where the Philistines are told «וּנְתַתֶּם לֵאלֹהֵי יִשְׂרָאֵל כָּבוֹד», 15:30 (Saul, as contrast) and Mal 3:16, 20 (those who fear his name). None of these is offering or priesthood.
-  - The council's decision recorded in the entry (d04 question 26; d02 section 24) defines the concept "by the pair honour and despise (כבד / בזה) and its reciprocity". The Name states the rule in general terms: «מְכַבְּדַי ... וּבֹזַי».
-  - So by rule 2 the clause describes where the merged records found the concept. It does not bound it. Passages whose own words have the pair, and the honour owed or withheld with the answer or the ground, are within the entry as the list states it. Examples are 2 Sam 12:9-10 («בָּזִיתָ אֶת־דְּבַר יְהוָה ... כִּי בְזִתָנִי» with «לֹא־תָסוּר חֶרֶב»), Prov 14:31 «וּמְכַבְּדוֹ חֹנֵן אֶבְיוֹן», Dan 5:23 «לָא הַדַּרְתָּ», Rom 1:21 and 1 Cor 6:20 «δοξάσατε δὴ τὸν θεὸν ἐν τῷ σώματι ⸀ὑμῶν» with its ground «ἠγοράσθητε γὰρ τιμῆς».
+  - The clause "in what is offered him and in how his priests serve and speak in his name" is not kept to by the rest of the entry. The Includes name 1 Sam 6:5, where the Philistines are told «וּנְתַתֶּם לֵאלֹהֵי יִשְׂרָאֵל כָּבוֹד», 15:30 (Saul, as contrast) and Mal 3:16, 20 (those who fear his name). None of these is offering or priesthood.
+  - The council's decision recorded in the entry (d04 question 26; d02 section 24) defines the concept "by the pair honour and despise (כבד / בזה) and its reciprocity". The Name states the rule in general terms: «מְכַבְּדַי ... וּבֹזַי».
+  - So by rule 2 the clause describes where the merged records found the concept. It does not bound it. Passages whose own words have the pair, and the honour owed or withheld with the answer or the ground, are within the entry as the list states it. Examples are 2 Sam 12:9-10 («בָּזִיתָ אֶת־דְּבַר יְהוָה ... כִּי בְזִתָנִי» with «לֹא־תָסוּר חֶרֶב»), Prov 14:31 «וּמְכַבְּדוֹ חֹנֵן אֶבְיוֹן», Dan 5:23 «לָא הַדַּרְתָּ», Rom 1:21 and 1 Cor 6:20 «δοξάσατε δὴ τὸν θεὸν ἐν τῷ σώματι ⸀ὑμῶν» with its ground «ἠγοράσθητε γὰρ τιμῆς».
   - The study counts beyond the Books without handing them on. The register entry stands as the handing-on (decisions-review2-d07 rule 5, last sentence; d10 rule 5).
   - Option 2 is not taken. The widening it names was not made by the study's tests but is in the entry itself. The passages whose place the study does hand on (H3, H4) are held under rule 1 (rv3-d01-003). So no line rests on a widening that is not in the entry.
 - **Changed.** `concepts/U0196/record.md`: note at section 1, after the tests. The concept list was not changed.
@@ -47,8 +47,8 @@ Rules of the first two reviews applied here, and not restated: on a link or an o
 
 - **Decision.** Option 2, under rule 1, for eight lines. Hold lines are appended on Isa.58.13a and Rev.4.8b, naming U0196.H3, and on the six Johannine passages P49-P54 (John.5.21a, John.5.41a, John.8.48x, John.8.52x, John.12.25a, John.12.42a), naming U0196.H4. The line on Lev.10.3a stands.
 - **Reason.**
-  - H3 puts in question the place of Isa 58:13-14 (option 3: U0114 only, since the object of «וְכִבַּדְתּוֹ» is the sabbath) and of Rev 4:11 ("or all ascriptions fall to U0857"). Its settle asks whether the concept includes "honour of his holy things". The two lines rest on that open bound, and rule 1 holds them.
-  - Lev 10:3 stays counted on every option of H3. Option 1 counts it as honour owed by «בִּקְרֹבַי», the priests who draw near. Option 2 counts Exod 14:4 with it. So its line does not rest on H3, and it stands (rule 1, second sentence; the passage meets the Description, the priests who draw near, under rule 2 and decisions-review2-d07 rule 5).
+  - H3 puts in question the place of Isa 58:13-14 (option 3: U0114 only, since the object of «וְכִבַּדְתּוֹ» is the sabbath) and of Rev 4:11 ("or all ascriptions fall to U0857"). Its settle asks whether the concept includes "honour of his holy things". The two lines rest on that open bound, and rule 1 holds them.
+  - Lev 10:3 stays counted on every option of H3. Option 1 counts it as honour owed by «בִּקְרֹבַי», the priests who draw near. Option 2 counts Exod 14:4 with it. So its line does not rest on H3, and it stands (rule 1, second sentence; the passage meets the Description, the priests who draw near, under rule 2 and decisions-review2-d07 rule 5).
   - H4 asks whether "the Johannine passages belong to U0196, as the study counts them (P49-P54), or to U0845". That covers the four lines the register names, and also P50 (John 5:44) and P54 (John 12:43), which H4 lists (5:41-44; 12:42-43) and which the study counts as contrast. Like passages go alike (d04 R4). The six are held, naming H4.
 - **Changed.** `concepts/U0196/record.md`: note in section 11, after H4. Queue: 8 lines (isaiah 1, revelation 1, john 6).
 
@@ -57,9 +57,9 @@ Rules of the first two reviews applied here, and not restated: on a link or an o
 - **Decision.** Option 2, in the form the rules of the council give it. The second sentence is part of test 1b. Isa 54:9-10, Isa 59:20-21 and Rom 11:25-27 do not meet 1b as the study states it, and no other test of the study counts them. They are not set apart, because on one reading they show the concept. They stand at the boundary, neither counted nor set apart, and their three concept links (Isa.54.9a, Isa.59.21a, Rom.11.25a) are held, naming U0408.H1 (and U0408.H7 for Rom 11:27).
 - **Reason.**
   - The test is read as the study wrote it, before counting (decisions-review2-d07 rule 4; d04 R4). Its second sentence gives two alternatives: "YHWH says he will make, establish or give it, or the people are joined to him in it". The second alternative exists only to admit Jer 50:5, which has no verb of making. That shows the sentence was written as a condition. A description would not need an alternative.
-  - Isa 54:10 «וּבְרִית שְׁלוֹמִי לֹא תָמוּט» says the covenant shall not be moved. The oath of 54:9 («כֵּן נִשְׁבַּעְתִּי מִקְּצֹף עָלַיִךְ») is sworn against wrath, and the verse does not say that YHWH makes the covenant. Isa 59:21 «וַאֲנִי זֹאת בְּרִיתִי אוֹתָם» declares what the covenant is. Rom 11:27 quotes it. None says that YHWH will make, establish or give the covenant, or that the people are joined to him in it. Test 2 (the inward gift) is not met either. 59:21 has «רוּחִי אֲשֶׁר עָלֶיךָ», upon, not within, and Rom 11:27 names the taking away of sins, which test 2 does not list.
+  - Isa 54:10 «וּבְרִית שְׁלוֹמִי לֹא תָמוּט» says the covenant shall not be moved. The oath of 54:9 («כֵּן נִשְׁבַּעְתִּי מִקְּצֹף עָלַיִךְ») is sworn against wrath, and the verse does not say that YHWH makes the covenant. Isa 59:21 «וַאֲנִי זֹאת בְּרִיתִי אוֹתָם» declares what the covenant is. Rom 11:27 quotes it. None says that YHWH will make, establish or give the covenant, or that the people are joined to him in it. Test 2 (the inward gift) is not met either. 59:21 has «רוּחִי אֲשֶׁר עָלֶיךָ», upon, not within, and Rom 11:27 names the taking away of sins, which test 2 does not list.
   - The council does not widen the test to keep the count (rule 4). Option 1 would read the second sentence out of the test.
-  - The three do not fail the concept on every reading. Isa 54:10 names «בְּרִית שְׁלוֹמִי», and the Description names the covenant "of peace". Ezekiel joins his «בְּרִית שָׁלוֹם» to it (Ezek.L.new.30). Rom 11:27 joins «ἡ παρ’ ἐμοῦ διαθήκη» to «ὅταν ἀφέλωμαι τὰς ἁμαρτίας αὐτῶν», the forgiveness of Jer 31:34. Whether Isaiah's covenant of restoration is the new covenant is the question H1 already hands on (its option (b) gives "the other Isaiah passages to the units of Zion's restoration"). So under decisions-review2-d07 rule 3 the passages stand at the boundary and their links are held. They are not withdrawn.
+  - The three do not fail the concept on every reading. Isa 54:10 names «וּבְרִית שְׁלוֹמִי», and the Description names the covenant "of peace". Ezekiel joins his «בְּרִית שָׁלוֹם» to it (Ezek.L.new.30). Rom 11:27 joins «ἡ παρ’ ἐμοῦ διαθήκη» to «ὅταν ἀφέλωμαι τὰς ἁμαρτίας αὐτῶν», the forgiveness of Jer 31:34. Whether Isaiah's covenant of restoration is the new covenant is the question H1 already hands on (its option (b) gives "the other Isaiah passages to the units of Zion's restoration"). So under decisions-review2-d07 rule 3 the passages stand at the boundary and their links are held. They are not withdrawn.
   - The passages counted by 1b with the verb (Isa 55:3; 61:8; Jer 32:40; 50:5; Ezek 16:60; 34:25; 37:26) are not touched. The line on Isa 55:3 is held on its own ground (rv3-d01-006). The study's count falls by three, to the boundary.
 - **Changed.** `concepts/U0408/record.md`: notes at passages 1, 3 and 29. Queue: 3 lines (isaiah 2, romans 1).
 
@@ -67,9 +67,9 @@ Rules of the first two reviews applied here, and not restated: on a link or an o
 
 - **Decision.** Not closed: it turns on what "my covenant" means in Isa 56:4, 6, and the text admits more than one reading. Isa 56:1-8 is placed at the boundary of U0408. It is neither counted nor set apart, and no line is queued. The three readings are recorded in the record (D7), and the matter is handed on as U0408.H11, to be decided with H1 and with rv3-d04-006 (U0114, the same verses).
 - **Reason.**
-  - By the words, the passage meets parts of test 1b. It has «בִּבְרִיתִי», those «הַנִּלְוִים עַל־יְהוָה» (the verb of Jer 50:5 «וְנִלְווּ אֶל־יְהוָה»), and the setting of restoration: «כִּי־קְרוֹבָה יְשׁוּעָתִי לָבוֹא» (56:1) and «מְקַבֵּץ נִדְחֵי יִשְׂרָאֵל» (56:8).
-  - Which covenant is meant the text does not say. The holding fast stands beside the keeping of the sabbath (56:2, 4, 6). That supports the covenant of Sinai, of which the sabbath is «בְּרִית עוֹלָם» (Exod 31:16), and the study excludes that covenant "in itself". The setting after 55:3 «וְאֶכְרְתָה לָכֶם בְּרִית עוֹלָם» supports the covenant of restoration just promised. The entry of U0013 names it as Isaiah's own form, "the covenant held by foreigners (56:4-6)".
-  - Each option of the register rests on one of these readings, so none is closed here (d01 rule 1; decisions-review2-d07 rule 3). Like passages go alike. Jer 50:5 has «בְּרִית עוֹלָם» and the return (50:4), and so has what Isa 56:4-6 lacks in its own words. It stays counted.
+  - By the words, the passage meets parts of test 1b. It has «בִּבְרִיתִי», those «הַנִּלְוִים עַל־יְהוָה» (the verb of Jer 50:5 «וְנִלְווּ אֶל־יְהוָה»), and the setting of restoration: «כִּי־קְרוֹבָה יְשׁוּעָתִי לָבוֹא» (56:1) and «מְקַבֵּץ נִדְחֵי יִשְׂרָאֵל» (56:8).
+  - Which covenant is meant the text does not say. The holding fast stands beside the keeping of the sabbath (56:2, 4, 6). That supports the covenant of Sinai, of which the sabbath is «בְּרִית עוֹלָם» (Exod 31:16), and the study excludes that covenant "in itself". The setting after 55:3 «וְאֶכְרְתָה לָכֶם בְּרִית עוֹלָם» supports the covenant of restoration just promised. The entry of U0013 names it as Isaiah's own form, "the covenant held by foreigners (56:4-6)".
+  - Each option of the register rests on one of these readings, so none is closed here (d01 rule 1; decisions-review2-d07 rule 3). Like passages go alike. Jer 50:5 has «בְּרִית עוֹלָם» and the return (50:4), and so has what Isa 56:4-6 lacks in its own words. It stays counted.
 - **Changed.** `concepts/U0408/record.md`: D7 added in section 8, and H11 listed in section 13. `concepts/U0408/handed-on.jsonl`: U0408.H11. No queue line.
 
 ### rv3-d01-006. U0408: lines on passages whose place the study itself hands on (under the later rules)
@@ -148,9 +148,95 @@ Rules of the first two reviews applied here, and not restated: on a link or an o
 - **Decision.** Option 2. Reading D9 is open, so Heb 9:6-10 stands at the boundary, neither counted nor set apart. A hold line is appended on Heb.9.1b, naming U0559.H19, which hands on D9.
 - **Reason.**
   - S1 is met only if the Spirit signifies through what is written (D9 (a)). Hebrews' usage supports (a): «καθὼς λέγει τὸ πνεῦμα τὸ ἅγιον» (3:7); «μαρτυρεῖ δὲ ἡμῖν καὶ τὸ πνεῦμα τὸ ἅγιον» (10:15). But in those places the verb is a verb of saying or witness, and a citation follows.
-  - In 9:8 the verb is «δηλοῦντος», and «τοῦτο» points back to the arrangement and the entering told in the present (9:6-7 «τούτων δὲ οὕτως κατεσκευασμένων ... εἰσίασιν»). 9:9 calls the tent itself «παραβολή». No word of writing or speaking stands in 9:6-10. That is the support of (b).
+  - In 9:8 the verb is «δηλοῦντος», and «τοῦτο» points back to the arrangement and the entering told in the present (9:6-7 «Τούτων δὲ οὕτως κατεσκευασμένων ... εἰσίασιν»). 9:9 calls the tent itself «παραβολὴ». No word of writing or speaking stands in 9:6-10. That is the support of (b).
   - The wording admits both, so the count rests on a reading the text leaves open (decisions-review2-d07 rule 3). The usage of Hebrews elsewhere weighs for (a), but it does not close (b) in this verse (d01 rule 1).
   - The passage stays held by Heb.P3.C.009 for U0408 (H4). That is another concept and is not touched.
 - **Changed.** `concepts/U0559/record.md`: note at passage 116 and at D9. `concepts/U0559/handed-on.jsonl`: U0559.H19. Queue: 1 line (hebrews).
 
 **Register review3-d01:** 12 entries, all decided. rv3-d01-002, rv3-d01-008 and rv3-d01-009 are recommendations for jim. rv3-d01-005, rv3-d01-007 and rv3-d01-012 are not closed and are handed on (U0408.H11; U0870.H10; U0559.H19), and rv3-d01-009 hands on U0559.H18. Queue lines appended: 27.
+
+## Register review3-d05 (member d05; studies U0458, U0291, U0430, U0635, U0159)
+
+### rv3-d05-001. U0458: the queued link Zech 3:2 → Zech 1:17, typed "repetition", on the collocation «בחר» with Jerusalem
+
+- **Decision.** The link is withdrawn. A withdrawal line is appended on Zech.3.1b, and the relation is recorded in the study as an observation, with the wording at both ends.
+- **Reason.**
+  - The shared words are the verb with its object: Zech 3:2 «הַבֹּחֵר בִּירוּשָׁלִָם» and Zech 1:17 «וּבָחַר עוֹד בִּירוּשָׁלִָם», and 2:16 has the same words. This collocation stands for the first or the standing choice in several places (1 Kgs 11:13; 2 Kgs 21:7; 2 Chr 6:6; 33:7). The earlier end is two verses of one book, not one text (decisions-review1-d01 rule 2; d10 rule 1; decisions-review2-d02 rule 1).
+  - The stated ground is "the promised choosing taken up as YHWH's title". That reads the participle, which has no «עוֹד», as the renewed choice. The record keeps that reading open (P4; D2). No link is made while the reading it needs is open (d10 rule 3).
+  - "Repetition" is also the wrong kind, since 3:2 does not repeat 1:17 (decisions-review2-d02 rule 9).
+  - Zech 3:2 stays counted for U0458, since the Description and the Includes name it.
+- **Changed.** `concepts/U0458/record.md`: note in section 11. Queue: 1 line (zechariah).
+
+### rv3-d05-002. U0458: the concept link queued on Isa 14:1 while the study hands on whether it belongs (H1)
+
+- **Decision.** The link is held. A hold line is appended on Isa.14.1a, naming U0458.H1, and the project director's approval of any change to the list is also needed.
+- **Reason.** The object in Isa 14:1 is Israel: «וּבָחַר עוֹד בְּיִשְׂרָאֵל». The Name and the Description are of Jerusalem. So the passage belongs only if the entry is widened, and that is the matter H1 hands on. Under rule 1, a line that rests on a matter the study hands on is held (decisions-review2-d07 rule 5; d08 rule 6(c)).
+- **Changed.** `concepts/U0458/record.md`: note at P1. Queue: 1 line (isaiah).
+
+### rv3-d05-003. U0291: three concept links for the wish to have died at birth (form (c)), while the study hands on whether form (c) belongs (H2)
+
+- **Decision.** Job.3.11a, Job.3.20a and Job.10.18a are held by appended lines naming U0291.H2. The span of Job.3.20a, at 3:21, is kept. Jer.20.14a and the other lines stand.
+- **Reason.**
+  - Under rule 1, the rules of review 2 govern these lines, although the study was written under the rules of review 1. The three lines of form (c) rest on H2 (decisions-review2-d07 rules 3 and 5; d08 rule 6(c)).
+  - Jer.20.14a stands because the Includes name Jer 20:14-18. It stays whatever H2 decides (d08 rule 6(a)).
+  - The block of Job.3.20a belongs to the speech of 3:3-26, which names the wish at 3:11. In 3:24-26 Job applies to himself the longing of 3:20-23. So the span at 3:21 is within the passage's own words on that reading (d07 R3; decisions-review2-d11 S7).
+- **Changed.** `concepts/U0291/record.md`: note on the entry, and notes at P01 and P04. Queue: 3 lines (job).
+
+### rv3-d05-004. U0291: the Books field records Jonah only (for the list) — **for jim**
+
+- **Decision.** Recommended to the project director: the Books read Numbers, 1 Kings, Job, Jeremiah, Jonah.
+- **Reason.**
+  - The Description names 1 Kgs 19:4. The Includes name Num 11:15, Jer 20:14-18 and Job 6:8-9.
+  - The study counts in five books and did not hand the Books on. The register entry therefore stands as the handing-on (decisions-review2-d07 rule 5; d10 rule 5).
+  - Job stands on 6:8-9 and 7:15, whatever H2 decides for Job 3 and 10:18.
+  - The lines that lie within the Description and the Includes stand.
+- **Changed.** `concepts/U0291/record.md`: note in section 10. No queue line.
+
+### rv3-d05-005. U0430: Rev 22:1-2 counted and linked under a test that adds "throne" to the Description's "house ... or Jerusalem"
+
+- **Decision.** Option (a). The link on Rev.22.1a stands. T1's "throne" does not widen the entry here. The Books go to the project director with H4, already handed on.
+- **Reason.**
+  - In Rev 22:1-2 the river runs «ἐν μέσῳ τῆς πλατείας αὐτῆς», in the street of the city that the vision has named «Ἰερουσαλὴμ καινὴν» (21:2, 10). That city is the one subject of the vision from 21:9. The throne the river goes out from stands in that city (22:3 «ἐν αὐτῇ ἔσται»), and its temple is God and the Lamb (21:22).
+  - So the water goes out from God's dwelling in Jerusalem and gives life and healing, as the Description states: «ὕδατος ζωῆς»; «εἰς θεραπείαν τῶν ἐθνῶν».
+  - The entry's own Includes name Rev 22:1.
+  - Under rule 2 the Description is not widened. The line stands outside the Books under decisions-review2-d07 rule 5.
+- **Changed.** `concepts/U0430/record.md`: note after "How the entry stands". No queue line.
+
+### rv3-d05-006. U0635: Isa 24:21-22 held at the boundary, though the study's own T2 and the Description's past judgement fail on every reading
+
+- **Decision.** Option (b). The passage is set apart as an observation of U0635. A line correcting the held line on Isa.24.21a is appended. H3 stays with the council as a matter of the concept's bound.
+- **Reason.**
+  - T2 asks for "their custody or keeping now". The Description's keeping is "the first of his past judgments".
+  - Every verb of 24:21-22 is of the time to come: «יִפְקֹד», «וְאֻסְּפוּ», «וְסֻגְּרוּ», «יִפָּקֵדוּ». On every reading of «צְבָא הַמָּרוֹם» the custody is foretold, not present or past, and no sin of the host is named.
+  - A passage that fails the concept on every reading is set apart, not held (decisions-review2-d07 rules 3 and 4).
+  - This agrees with decisions-review3-d10 rule 4. It differs from rule 1's holds, where the count turns on an open matter.
+- **Changed.** `concepts/U0635/record.md`: notes at H-a and D6. Queue: 1 line (isaiah).
+
+### rv3-d05-007. U0159: passages that name only a land, or stand in U0301's Includes, linked unlike one another
+
+- **Decision.** Option (a). The links on Lev.26.40a and 1Kgs.14.14a stand as queued. Deut 29:27 and Jer 16:13 are reached through U0301. 1 Kgs 8:46-50 stays held with HO-U0159-06.
+- **Reason.**
+  - Each link stands on the ground given by the passage's own words (decisions-review2-d07 rule 1, with the containment [disputed] governing as the list states it).
+  - Lev 26:41-44 names what this unit names beyond U0301: the confession and the humbled heart in the land of the enemies, and YHWH's not rejecting them there (26:40-44). That is the turning the Description joins to the scattering.
+  - 1 Kgs 14:15 has the scattering verb «וְזֵרָם», the verb of Lev 26:33 and of test A1. That verb is this unit's term, not U0301's. "Beyond the River" is a land not theirs (A1).
+  - Deut 29:27 and Jer 16:13 name only the casting out of the land, which is U0301's matter.
+  - The lines are alike in the rule, and they differ in the words of the passages.
+- **Changed.** `concepts/U0159/record.md`: note at the paragraph on the links. No queue line.
+
+### rv3-d05-008. U0159: the return narrated, counted at Ezra 2:1, not counted at Ezra 1, and held at Jer 40:11-12 and 43:5
+
+- **Decision.** Option (b).
+  - Ezra 1:5-11 is counted under A2 and B. Concept links are queued on Ezra.1.5a (1:5) and Ezra.1.7b (1:11).
+  - Ezra 1:1-4 is counted with the account and reached through its linked blocks. It stays held for U0559 (B22).
+  - 2 Chr 36:22-23 stays an observation.
+  - Ezra 2:1 stands.
+  - Jer 40:11-12 and 43:5 stay held with HO-U0159-10.
+- **Reason.**
+  - The study's stated ground for not counting Ezra 1 is not its test (decisions-review2-d07 rule 4). A2 counts "the going out from Babylon and the return narrated".
+  - Ezra 1 narrates the return, with YHWH's act in its own words: «הֵעִיר יְהוָה אֶת־רוּחַ כֹּרֶשׁ» (1:1); «לְכֹל הֵעִיר הָאֱלֹהִים אֶת־רוּחוֹ לַעֲלוֹת» (1:5); «עִם הֵעָלוֹת הַגּוֹלָה מִבָּבֶל לִירוּשָׁלִָם» (1:11). That the going up is to build does not take it out of A2.
+  - The blocks linked are those whose own words narrate the going up (decisions-review2-d11 S7; decisions-review2-d05 rule 2).
+  - Ezra 2:1 is the same list, in the same words, as Neh 7:6, which the Includes name (d11 S6).
+  - Jer 40:11-12 is not like Ezra 2:1. It is a movement of refugees in the time of the fall, reversed at 43:5-7. Whether it is a gathering at all is the open question of HO-U0159-10.
+- **Changed.** `concepts/U0159/record.md`: note on the Ezra 1:1-5 observation and at item 8 (Jer 40). Queue: 2 lines (ezra).
+
+**Register review3-d05:** 8 entries, all decided. rv3-d05-004 is a recommendation for jim. The Books of U0430 (rv3-d05-005) go to the director only through H4, which is already handed on. No new matter is handed on. Queue lines appended: 8. The decisions agree with decisions-review3-d10 rules 2 and 4, which d10 decided on register d03.

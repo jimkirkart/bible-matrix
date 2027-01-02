@@ -11,6 +11,7 @@ Concept study of Pass 3, phase 4. Analyst: s-U0291. Date: 2027-01-02. Clone: stu
 
 **The entry**
 - The approved entry is 109.1 in `research/pass3/council/concept-list.md`. It belongs to U0290 [recorded: g03-wishdie]. It contains nothing and has no open disagreements.
+  - Decided in review 3 by d09, 2027-01-02 (rv3-d05-004, for jim, `council/register/decisions-review3-d09.md`): the entry's Books field reads Jonah only, while its Description names 1 Kgs 19:4 and its Includes name Num 11:15, Jer 20:14-18 and Job 6:8-9. The study counts in five books and did not hand the Books on; the register entry stands as the handing-on (decisions-review2-d07 rule 5; d10 rule 5). Recommended to the project director: the Books read Numbers, 1 Kings, Job, Jeremiah, Jonah (Job standing on 6:8-9 and 7:15 whatever H2 decides for Job 3 and 10:18). The lines within the Description and Includes stand.
 - It includes:
   - the two statements (Jonah 4:3, 8);
   - "the man who gave thanks for his life brought up from the pit (2:7) asking for death";
@@ -80,6 +81,7 @@ The reference was also used for the following:
 Nine passages are counted, in five books. Two are held by the merged record (P06, P07).
 
 **P01. Job 3:1-26** (Job.3.11a; Job.3.20a). Basis: named, form (c), with (b) applied to himself.
+- Decided in review 3 by d09, 2027-01-02 (rv3-d05-003): the concept links on Job.3.11a and Job.3.20a are held until the council decides U0291.H2 (whether form (c), the wish to have died at birth, belongs to the concept). A hold line is appended for each. The span of Job.3.20a (3:21) is kept: the block stands in the speech of 3:3-26, which names the wish at 3:11, and Job applies the longing of 3:20-23 to himself in 3:24-26 (d07 R3; decisions-review2-d11 S7).
 - How it meets the tests: (1) «עַבְדִּי אִיּוֹב» (1:8); (2c) 3:11; (3) his suffering (3:24-26).
 - «לָמָּה לֹּא מֵרֶחֶם אָמוּת מִבֶּטֶן יָצָאתִי וְאֶגְוָע» ("why did I not die from the womb, come out of the belly and perish?", 3:11)
 - «כִּי־עַתָּה שָׁכַבְתִּי וְאֶשְׁקוֹט יָשַׁנְתִּי אָז יָנוּחַ לִי» ("for now I would have lain down and been quiet; I would have slept; then there would be rest for me", 3:13)
@@ -110,6 +112,7 @@ The comparison by «מִן», death rather than "my bones" (that is, his bodily 
 - LXX 7:15 reads the verse differently: «ἀπαλλάξεις ἀπὸ πνεύματός μου τὴν ψυχήν μου ἀπὸ δὲ θανάτου τὰ ὀστᾶ μου» ("you will release my soul from my spirit, and my bones from death"). This is recorded in D3.
 
 **P04. Job 10:18-22** (Job.10.18a). Basis: named, form (c), addressed to God.
+- Decided in review 3 by d09, 2027-01-02 (rv3-d05-003): the concept link on Job.10.18a is held until the council decides U0291.H2. A hold line is appended.
 - How it meets the tests: (1); (2c); (3) «נָקְטָה נַפְשִׁי בְּחַיָּי» ("my soul loathes my life", 10:1).
 - «וְלָמָּה מֵרֶחֶם הֹצֵאתָנִי אֶגְוַע וְעַיִן לֹא־תִרְאֵנִי» ("and why did you bring me out of the womb? I would have perished, and no eye would have seen me", 10:18)
 - «כַּאֲשֶׁר לֹא־הָיִיתִי אֶהְיֶה מִבֶּטֶן לַקֶּבֶר אוּבָל» ("as though I had not been I would be, carried from the belly to the grave", 10:19)
@@ -378,6 +381,8 @@ These are concept links, one for each matrix passage of a counted passage that t
 | 1-kings | 1Kgs.19.4a | 1 Kgs 19:4 «וַיִּשְׁאַל אֶת־נַפְשׁוֹ לָמוּת וַיֹּאמֶר רַב עַתָּה יְהוָה קַח נַפְשִׁי» | P09 |
 
 That is eight lines in four queues (job 5, numbers 1, jeremiah 1, 1-kings 1). No link is added, removed or retyped.
+
+Decided in review 3 by d09, 2027-01-02 (rv3-d05-003): under decisions-review3-d09 rule 1, the rules of review 2 govern these lines, though the study was written under the rules of review 1. The three lines of form (c) in Job (Job.3.11a, Job.3.20a, Job.10.18a) rest on H2, which the study hands on, and are held by appended lines (decisions-review2-d07 rules 3 and 5; d08 rule 6(c)). Jer.20.14a stands: the Includes name Jer 20:14-18, and it is not dropped whatever H2 decides (d08 rule 6(a)). The other lines lie within the Description and Includes and stand. The earlier wording is kept above.
 
 These links were looked up in the matrix, the links.jsonl and the queue files of their books, and hold as recorded:
 - Jonah.4.5a>L0;
