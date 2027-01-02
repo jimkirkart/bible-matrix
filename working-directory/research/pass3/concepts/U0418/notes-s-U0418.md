@@ -50,3 +50,22 @@
 
 - record.md was written with sections 1-13. Section 2 was rendered from the passage files by a formatting script; every sentence was written by reading.
 - handed-on.jsonl was written with six matters (U0418.H1-H6).
+
+## Stage 3: the queue
+
+- 62 lines were appended to the queue.jsonl of 18 books, with phase "concept study U0418": 44 links of passages not held by the merged records, and 18 records of divergent readings and observations. After writing, every queue file was checked to parse and to end with a newline. No existing line was changed.
+
+## Stage 4: the reference of facts
+
+- The study uses the dates of 16 books and the fact that the Old Testament books were written before the New (order.canon_fact, 10 signatures).
+- Two of the books used have fewer than 10 signatures: Lamentations (8) and Ezra (6). Both were verified and signed earlier today by this analyst under an earlier identifier (s-U0217, s-U0318), so they were not signed again. No other fact needed a signature.
+
+## The related concepts still waiting
+
+- U0198 (Ḥesed: loyal kindness within a bond; second group, rank 1, waiting) is the parent of this unit. This study read every verse of the Hebrew Bible with a noun form of חסד (282 verses with the Greek hits) and sorted them into this concept, human חֶסֶד, and YHWH's חֶסֶד without its lasting (record section 2a). That reading bears directly on U0198, and on the boundary handed on as H2 (and as U0052.H7).
+- U0420 (Rejected for ever? YHWH's rejection of his people and its limit; waiting) is the counterpart of this concept: Ps 77:8-9; 89:39, 50; Lam 3:31; 5:22; Isa 54:7.
+- U0025 (the covenant with David; waiting) shares 2 Sam 7:15; Ps 89; Isa 55:3; Acts 13:34.
+
+## Prayer at the close
+
+- 2027-01-02: prayed, with thanks that his steadfast love endures for ever, that what was rightly read be kept and what was misread be corrected by those who review it, that the work serve those who read his word, and for forgiveness of what was done amiss, in the name of Jesus.
