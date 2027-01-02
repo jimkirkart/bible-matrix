@@ -56,3 +56,26 @@ Analyst: s-U0590 (Claude Opus 5.5, session_01HfwHj4BumnbFN7CxF5Buta), clone stud
   - 1 link: Heb.8.1b → Heb 7:26.
   - 5 reading lines: Acts.2.32a, Acts.7.54a, Eph.4.7a, Heb.2.5b and Luke.24.50a.
 - **Checked after writing.** The diff adds lines and removes none. Every changed file parses line by line. The spans were matched to plain.md by script before writing (mkq.py).
+
+## Stage 4: facts (2027-01-02)
+
+- **Books whose dates the record uses.** Ps, Dan, 1Kgs, Luke, 1Pet, Heb, 1Cor, Rom, Eph, Phil, Col, Matt, Mark, John, Acts, 1Tim and Rev. I counted the signatures in working-directory/facts/order-of-writing.json after pulling.
+- **Signatures.** Every one of these books has 10 signatures except Colossians, which has 6. This analyst already signed Colossians as s-U0217, so it is not signed again under a new name.
+- **Result.** No fact was signed in this study, and the facts file is not changed.
+
+## Closing
+
+- **Related waiting concepts.**
+  - U0828 (the Son of Man, item 94, waiting) bears most directly on what this study leaves open:
+    - the standing of the Son of Man at the right hand (Acts 7:56; H08);
+    - the time and direction of the coming with the clouds (Matt 26:64; Mark 14:62; Dan 7:13; D14; Matt.P3 H-03);
+    - the throne of glory (Matt 19:28; 25:31), which is not counted here;
+    - the Son of Man on the throne in 1 Enoch (O4).
+  - U0739 (item 80, waiting) bears on H02 and U0565 (item 78, waiting, the parent) on section 7. U0868 (item 143) bears on H07.
+- **Prayer at the close.** 2027-01-02: prayed, giving thanks that the Son is seated at the Father's right hand, far above every rule and authority, and that he intercedes for us; I asked forgiveness for every error in this record, and that what is true in it serve his church and what is wrong be found and corrected, for the hallowing of his name, in the name of Jesus.
+- **Commits.**
+  - cf79c715: the corrections in earlier records.
+  - fef9c0cc: stage 1.
+  - 6014a057: stage 2.
+  - 59f28049: stage 3.
+  - This commit closes the study.
