@@ -14,17 +14,17 @@ Selected by the standing council on 2 January 2027, in the files `first-group-d0
 6. U0135. The ten words: assigned 2027-01-02, study-06; finished 2027-01-02
 7. U0305. The covenant as marriage: YHWH the husband of his people, and her harlotry («אִישִׁי»; «וְאֵרַשְׂתִּיךְ לִי לְעוֹלָם»): assigned 2027-01-02, study-07; finished 2027-01-02
 8. U0413. The covenant formula: "they shall be my people, and I will be their God": assigned 2027-01-02, study-08; finished 2027-01-02
-9. U0471. The covenant word of the exodus: assigned 2027-01-02, study-04
-10. U0096. YHWH's anointed king of David's line: "his anointed", the son of David, the Christ: assigned 2027-01-02, study-05
-11. U0157. YHWH father to David's son: assigned 2027-01-02, study-09
-12. U0425. "For the sake of David my servant", and the lamp in Jerusalem: assigned 2027-01-02, study-10
-13. U0606. Christ's giving of himself for us and for our sins: the ransom, the blood of the covenant, redemption: assigned 2027-01-02, study-11
-14. U0027. God's oath: "By myself have I sworn": assigned 2027-01-02, study-02
-15. U0021. YHWH as the priests' and Levites' portion and inheritance: assigned 2027-01-02, study-12
-16. U0022. The blessing of YHWH that no curse can reverse: waiting
-17. U0824. I will have mercy, and not sacrifice (Ἔλεος θέλω καὶ οὐ θυσίαν): waiting
-18. U0036. YHWH with his people and his chosen servant: "I will be with you": waiting
-19. U0039. YHWH dwelling in the midst of his people: "that I may dwell among them": assigned 2027-01-02, study-08
+9. U0471. The covenant word of the exodus: assigned 2027-01-02, study-04; finished 2027-01-02
+10. U0096. YHWH's anointed king of David's line: "his anointed", the son of David, the Christ: assigned 2027-01-02, study-05; finished 2027-01-02
+11. U0157. YHWH father to David's son: assigned 2027-01-02, study-09; finished 2027-01-02
+12. U0425. "For the sake of David my servant", and the lamp in Jerusalem: assigned 2027-01-02, study-10; finished 2027-01-02
+13. U0606. Christ's giving of himself for us and for our sins: the ransom, the blood of the covenant, redemption: assigned 2027-01-02, study-11; finished 2027-01-02
+14. U0027. God's oath: "By myself have I sworn": assigned 2027-01-02, study-02; finished 2027-01-02
+15. U0021. YHWH as the priests' and Levites' portion and inheritance: assigned 2027-01-02, study-12; finished 2027-01-02
+16. U0022. The blessing of YHWH that no curse can reverse: assigned 2027-01-02, study-02
+17. U0824. I will have mercy, and not sacrifice (Ἔλεος θέλω καὶ οὐ θυσίαν): assigned 2027-01-02, study-03
+18. U0036. YHWH with his people and his chosen servant: "I will be with you": assigned 2027-01-02, study-08
+19. U0039. YHWH dwelling in the midst of his people: "that I may dwell among them": assigned 2027-01-02, study-08; finished 2027-01-02
 20. U0106. YHWH sees, searches, tests and weighs the heart: waiting
 21. U0583. The temple of God and the spiritual house: God dwelling in his people: waiting
 22. U0051. The name of YHWH: waiting
@@ -52,8 +52,8 @@ Selected by the standing council on 2 January 2027, in the files `first-group-d0
 44. U0429. Life and death in YHWH's hand: he sustains his servant and gives life: waiting
 45. U0127. YHWH's love and choice of his people, not for its merit: waiting
 46. U0295. You only have I known: election that brings reckoning («רַק אֶתְכֶם יָדַעְתִּי מִכֹּל מִשְׁפְּחוֹת הָאֲדָמָה»): waiting
-47. U0156. YHWH the Father of his people, who made, carried and disciplines his son: waiting
-48. U0162. YHWH a jealous God, a consuming fire: waiting
+47. U0156. YHWH the Father of his people, who made, carried and disciplines his son: assigned 2027-01-02, study-09
+48. U0162. YHWH a jealous God, a consuming fire: assigned 2027-01-02, study-06
 49. U0316. YHWH's zeal for his land and his jealousy for Zion («וַיְקַנֵּא יְהוָה לְאַרְצוֹ»; «קִנֵּאתִי לְצִיּוֹן קִנְאָה גְדוֹלָה»): waiting
 50. U0317. YHWH's jealousy as fire that consumes the earth («בְּאֵשׁ קִנְאָתוֹ תֵּאָכֵל כָּל־הָאָרֶץ»): waiting
 51. U0117. The word of YHWH that does not fail: spoken, and fulfilled as he spoke: waiting
@@ -72,7 +72,7 @@ Selected by the standing council on 2 January 2027, in the files `first-group-d0
 64. U0371. Light and darkness: waiting
 65. U0439. For the sake of his name: the holy name: waiting
 66. U0440. Judgement according to sin and ways: YHWH righteous in it: waiting
-67. U0484. The blood of the covenant, and the prisoners of hope: waiting
+67. U0484. The blood of the covenant, and the prisoners of hope: assigned 2027-01-02, study-04
 68. U0512. YHWH's unchangeableness: waiting
 69. U0522. The mercy of God, received, awaited and shown: waiting
 70. U0533. The Father of lights and his good gifts: waiting
@@ -84,7 +84,7 @@ Selected by the standing council on 2 January 2027, in the files `first-group-d0
 76. U0590. Christ seated at the right hand of God, exalted above every power: waiting
 77. U0785. Emmanuel, God with us (Ἐμμανουήλ, μεθ’ ἡμῶν ὁ θεός): waiting
 78. U0565. The Son of God: the Father and the Son: waiting
-79. U0217. The judgement of God, and of Christ, according to works: assigned 2027-01-02, study-01
+79. U0217. The judgement of God, and of Christ, according to works: assigned 2027-01-02, study-01; finished 2027-01-02
 80. U0739. One God the Father and one Lord Jesus Christ (εἷς θεὸς ὁ πατήρ ... καὶ εἷς κύριος Ἰησοῦς Χριστός); every tongue confesses that Jesus Christ is Lord, to the glory of God the Father: waiting
 81. U0675. The Father who sent the Son (and the Spirit of his Son): waiting
 82. U0815. The invisible God seen and made known in the Son: waiting
@@ -117,9 +117,16 @@ The members judged these undecided because the text leaves unclear who speaks. T
 
 Each of these was taken up by the analyst named, under the paragraph of the Pass 3 instructions that lets an analyst who finishes a study take up next a waiting concept on which the reading just done bears directly. Each is removed from the group in which it would otherwise stand.
 
-- U0519. God who keeps covenant and steadfast love, and remembers his covenant: assigned 2027-01-02, study-03, taken up by s-U0023, which found that the entry contains U0023 and shares Luke 1:72-73 and the wording of Deut 7:9 with it
-- U0163. No image: YHWH heard, not seen: assigned 2027-01-02, study-06, taken up by s-U0135, whose reading of Deut 4:9-24 and 5:4-26 is the scene and the wording of U0163's passages
-- U0306. Harlotry as unfaithfulness to YHWH: assigned 2027-01-02, study-07, taken up by s-U0305, which contains it [agreed] and whose passages were almost all read in that study
+- U0519. God who keeps covenant and steadfast love, and remembers his covenant: assigned 2027-01-02, study-03; finished 2027-01-02, taken up by s-U0023, which found that the entry contains U0023 and shares Luke 1:72-73 and the wording of Deut 7:9 with it
+- U0163. No image: YHWH heard, not seen: assigned 2027-01-02, study-06; finished 2027-01-02, taken up by s-U0135, whose reading of Deut 4:9-24 and 5:4-26 is the scene and the wording of U0163's passages
+- U0306. Harlotry as unfaithfulness to YHWH: assigned 2027-01-02, study-07; finished 2027-01-02, taken up by s-U0305, which contains it [agreed] and whose passages were almost all read in that study
+
+- U0318. The wrath of YHWH, before which no one can stand («לִפְנֵי זַעְמוֹ מִי יַעֲמוֹד»): assigned 2027-01-02, study-01, taken up by s-U0217, which gathered the evidence on the placement of U0318 beneath U0217 and read the day-of-wrath passages the two share
+- U0482. The king who comes: assigned 2027-01-02, study-05, taken up by s-U0096, whose reading of Zech 9:9-10 with Ps 72:8, Jer 23:5 and Gen 49:11 bears directly on it
+- U0345. The proud city that says "I am, and there is none besides me", harlot and sorceress that seduces the nations, brought down; the fall of Babylon: assigned 2027-01-02, study-07, taken up by s-U0306, whose reading of Isa 23, Nah 3 and Rev 17-18 bears directly on it
+- U0424. The condition: "if your sons keep their way, to walk before me": assigned 2027-01-02, study-10, taken up by s-U0425, since the same speeches hold both (1 Kgs 11:36-38; 15:4-5; Ps 132:12, 17)
+- U0609. Once for all, against repetition: assigned 2027-01-02, study-11, taken up by s-U0606, which contains it and whose passages (Heb 7:27; 9:12, 25-28; 10:10-14) were read in that study
+- U0525. Not forsaking the house of God: assigned 2027-01-02, study-12, taken up by s-U0021, which read its passages (Neh 10:36-40; 12:44-47; 13:10-13)
 
 ## The second group
 
