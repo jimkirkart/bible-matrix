@@ -67,3 +67,12 @@ Clone /home/user/analysts/study-01, branch pass3. Assignment: /home/user/tools/s
   - H3, U0344;
   - H4, the overlaps with U0268, U0297, U0162 and U0702;
   - H5, the anger of Jesus.
+
+## Stage 4: the queue
+
+- 237 lines in 44 books, phase "concept study U0318", written by mkq.py:
+  - 206 lines link to U0318 each passage of section 2 not held by Nah.P3.concept.4;
+  - 31 lines are the other changes Q01-Q17 of record section 11, on 30 passages.
+- Q01 concurs with the Nahum analyst's line on Rev.6.15a and gives the evidence for and against; it does not replace that line.
+- Jonah had no queue.jsonl, and it was created.
+- Before appending, every existing queue.jsonl was checked to end with a newline. All lines were checked as valid JSON. The diff holds only appended lines.
