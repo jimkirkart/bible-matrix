@@ -102,3 +102,34 @@ H1 to H7 are sound and well supported. H1 (the entry's four books do not hold th
 The 26 lines are sound. The two Ephesians link candidates (Eph 4:16 to 2:21; Eph 3:17 to 2:20, 22) join exact words at both ends within one letter and state their basis; they are marked "probable" and left to the re-reading, which is right. The concept links on Ps.114.1a and on the passages described without the word "temple" (Rom.8.9a, 2Tim.1.13a, John.14.*, 1Cor.14.20b, Rev.13.5a) depend on H1, H2, H6 and H7, and should be applied only as the council decides them.
 
 **Count for U0583:** corrections 1; readings added 1; register entries 0.
+
+---
+
+## U0023. YHWH remembers his covenant
+
+**What was read.** Entry 201.1 (concept-list.md, line 10265; named at 4.2 and 200.1). Record, notes, handed-on.jsonl (items 1 to 9). All 18 counted passages and the one held open, in the original: Gen 9:9-17; Exod 2:23-25; 6:2-8; 32:11-14; Lev 26:9, 15, 33, 40-46; Deut 4:23-31; 9:5, 25-27; Ps 105:5-10, 42-44; 111:4-9; Jer 14:10-12, 19-21; 15:1; Ezek 16:8, 22, 43, 59-63; 2 Kgs 13:4-5, 23; 17:20; Ps 74:18-22; Ps 106:4-7, 19-23, 43-47; Luke 1:49-55, 67-79; 1 Chr 16:14-17. Of those set aside: Deut 7:9; Hos 8:13; Jer 33:20-26; Acts 7:34; Rom 11:27-29; and a search, by reading the hits, of every verse where זכר and «בְּרִית עוֹלָם» stand within a few verses of each other. The Greek in CCAT Rahlfs at every place the record quotes it (Gen 9:15-16; 26:3; Exod 2:24; 6:5; 32:13; Lev 26:42, 44-45; Deut 4:31; 9:27; 4 Kgdms 13:23; 1 Chr 16:14-15; Ps 73:20; 97:1, 3; 104:8-9, 42; 105:45; 110:5; Jer 14:21; Ezek 16:60), and 1 Macc 4:10; 2 Macc 1:2; 8:15; Ps. Sol. 10:4. The SBLGNT apparatus at Luke 1:78 and Acts 7:34. The 20 queue lines of the phase in 9 books.
+
+**General judgement.** A thorough and disciplined study. It finds the concept where the text itself repeats the fixed expression (God as subject of זָכַר with בְּרִית as object) and connects its places, and it shows that connection passage by passage (Exod 6:5 from 2:24; Lev 26:42 from Exod 2:24; Ezek 16:60 from Lev 26; Luke 1:72-73 from Ps 105). It keeps what the first hearers of Exodus, Leviticus and Ezekiel could understand apart from what Ps 106 and Luke 1 disclose, and it does not read Luke's fulfilment back into Leviticus. Where the entry asked the council a question (2 Kgs 13:23; Exod 32:13; Deut 9:27; Ps 74:20), the study gives a provisional answer with the other reading and hands it on. The Ketiv notes (Ezek 16:22, 43 «זכרתי»; Ps 106:45 «חסדו») agree with the text. The Greek quotations and the same-period writings are all as quoted in CCAT, and the one lexicon used (BDB) is in the library and used after the reading, as a comparison. The queued removals of Lev.26.40a>L3 and L5 are right: they point from Leviticus to later books.
+
+### Plainly wrong (corrected)
+
+1. **Passage 13 (Ezek 16:60), last sentence, and section 7, observation.** The record said that זכר with «בְּרִית עוֹלָם» "occurs elsewhere only in Gen 9:16", and that Ezek 16:60 and Gen 9:16 are "the only two places that join the verb and the expression". Ps 105:8-10, the record's own passage 9, joins them in one sentence («זָכַר לְעוֹלָם בְּרִיתוֹ ... לְיִשְׂרָאֵל בְּרִית עוֹלָם»), with 1 Chr 16:15-17, and there the everlasting covenant is the covenant remembered; in Ezek 16:60 «בְּרִית עוֹלָם» is the object of «וַהֲקִמוֹתִי», which the record's ellipsis («וְזָכַרְתִּי ... בְּרִית עוֹלָם») left out. Both places corrected, with the earlier wording kept. No queue line or handed-on matter rests on the claim.
+2. **Section 2, passages not admitted: Acts 7:34.** The record quoted «τοῦ στεναγμοῦ αὐτῶν ἤκουσα», the reading of NA28 and RP; the SBLGNT, the record's stated edition, reads «αὐτοῦ» (WH, Treg), of «τοῦ λαοῦ μου». Corrected. The observation is unchanged.
+
+### Left open by the text (readings added)
+
+None. The open points (2 Kgs 13:23; the second «אֶת» of Ps 105:42; the persons and the oath in Exod 32:13 and Deut 9:27; Ps 74:20; which covenant in Ps 106:45, 111:5 and Jer 14:21; the covenant in Ezek 16:60; 1 Chr 16:15; "until now"; Exod 6:5 in the Greek) are all recorded with their support.
+
+### Other findings (register)
+
+None.
+
+### The handed-on matters
+
+Items 1 to 9 are sound. Each states passages and options with the wording. Item 1 (the entry's four books against nine found by reading) is well founded; every added passage was read and shows the concept on the basis the record states. Item 6 (the entry's "Contains: U0921" is an overlap, not containment) holds: Lev 26:45 and Ezek 16:60 are the only places where the covenant remembered is that of the going out, and U0921 holds much besides. Item 7 (Gen 9:15-16 has no cry or affliction, so it is not U0044 as U0044 is defined) holds by reading Gen 9:12-17. The handed-on lines carry no "id" field, only "item"; they are cited in this review by item number. None is repeated in the register.
+
+### The queue lines
+
+The 20 lines are sound. The new links each join exact words at both ends and point from the later text to the earlier, or, where the reference of facts leaves the order of the Psalms open, leave the direction to the Psalms re-reading (Ps 111:5 with 105:8). The link Ps 105:8 to Deut 7:9 rests on «לְאֶלֶף דּוֹר» with the covenant, which occurs only there and in 1 Chr 16:15 (checked), and the study gives the psalm's narrated conquest as its ground for the direction. No line is made wrong by the corrections.
+
+**Count for U0023:** corrections 2; readings added 0; register entries 0.
