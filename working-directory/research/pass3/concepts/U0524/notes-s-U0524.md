@@ -60,3 +60,16 @@ Key reasoning: the "curse and oath" of Neh 10:30 is the sanction written in the 
 - 1 Macc 2:27 «πᾶς ὁ ζηλῶν τῷ νόμῳ καὶ ἱστῶν διαθήκην» (standing to the covenant; a later take-up in words, not a pledge under oath).
 - Josephus, Ant. 11.5.4 (Whiston, library copy): Ezra made the heads swear, with no word of covenant; Ant. 11.5.6-8, Nehemiah's account, has no pledge, oath or sabbath at all (searched; tithes only as Nehemiah's "constitutions").
 - Qumran (the oath of entry into the covenant in the Community Rule and the Damascus Document): not in the library; citation needed (from an edition of 1QS 5 and CD 15-16). No claim made.
+
+## Stage 7: record, matters handed on, changes queued, facts
+
+- record.md written: 14 passages admitted (parallels counted once), passages examined and not admitted listed; every Hebrew and Greek quotation located in the plain texts with qchk2.py and qchk3.py (the LXX quotations checked against lxx.py output). A reading after the first draft found Ezek 17:13 «וַיָּבֵא אֹתוֹ בְּאָלָה», the same idiom as Neh 10:30; recorded as an observation. I removed from the draft a claim about the laws behind Neh 5 that I had not checked.
+- handed-on.jsonl: 4 matters (the placement beneath U0921; the entry's Includes and Books and the reading of "under oath"; the wording of the exclusion of God's covenant; the relation to U0177).
+- Queue: 31 lines (exodus 2, deuteronomy 5, joshua 3, jeremiah 3, 2-kings 2, 2-chronicles 5, ezra 4, nehemiah 7): 26 concept links, 2 proposed links (Neh 10:30 → Deut 29:11; Neh 5:13 → Deut 27:26), 3 notes.
+- Facts used: Exodus, Deuteronomy, Joshua, Daniel, Jeremiah, 2 Kings, 2 Chronicles, Ezra, Nehemiah. Exodus, Deuteronomy, Jeremiah, 2 Kings and 2 Chronicles already have 10 signatures. I signed Joshua and Nehemiah earlier today as s-U0021 and Ezra as s-U0525, so I did not sign them again. I verified Daniel's basis (Dan 1:1; 7:1; 10:1; 12:4; Matt 24:15) and went to sign it, but after the pull it had 10 signatures, so I added none.
+- Left open: Josh 24:25 "statute and ordinance"; LXX Neh 10:30 "they cursed them"; the direction between Ezra 10:3 and 2 Chr 29:10; Qumran (citation needed).
+- Concepts to take up next, closely related and not yet studied: U0177 (the oath by the name of YHWH and the vow), which handed-on item 4 bears on; and U0114 (the sabbath), which U0524 contains.
+
+## Prayer at the close
+
+I gave thanks to God for his word and for the help given in this study, and asked that whatever is in error in it be corrected and that the Lord's name be hallowed through it, in the name of Jesus.
