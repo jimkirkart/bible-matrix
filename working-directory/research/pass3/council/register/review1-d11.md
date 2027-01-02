@@ -13,3 +13,13 @@ Member d11, 2027-01-02. Findings of review 1 that are neither plainly wrong nor 
 - **Option (b): exclude them, and withdraw the concept links or move them to the concepts that hold them.** Support: the entry's words. Matt 23:21 is held by U0569 (the temple), which has its own queued link at matthew queue line 84. The heavenly tent of Hebrews and the heavenly tent of Revelation name no dwelling among a people in those verses.
 - **Option (c): a division by passage.** Keep Isa 33:5 and Heb 8:5 (where Zion and the pattern of the earthly dwelling are named), and exclude Matt 23:21, Heb 9:11, 24 and Rev 13:6.
 - **What would settle it:** a reading by the council of each of the five verses against the entry's exclusion. If (b) or (c) is chosen, queue lines withdrawing the links are needed; if (a), the record's exclusions and the entry should be brought into agreement. For the list: the entry's exclusion may need to be restated if (a) is chosen.
+
+---
+
+## rv1-d11-002. U0522 (found while reviewing U0279): the same unmarked Qere at 2 Sam 24:14
+
+- **Study:** U0522, The mercy of God, received, awaited and shown (not in my share); found while reviewing U0279.
+- **Passages:** 2 Sam 24:14 (U0522 record, P026; 2-samuel/queue.jsonl line 36, phase "concept study U0522").
+- **Matter:** The U0522 record and its queued span quote «כִּי־רַבִּים רַחֲמָיו» at 2 Sam 24:14. WLC writes the Ketiv «רחמו» there, with the Qere «רַחֲמָיו». I corrected the same quotation in U0279 (P014) and queued a correcting line for the U0279 span. The U0522 line is not mine to correct, because the correction belongs to that study's reviewer.
+- **Options:** (a) the reviewer of U0522 corrects P026 and appends a correcting line for 2-samuel line 36, giving «רחמו» with the Qere marked; (b) the council holds that quoting the Qere unmarked is acceptable, and then the U0279 correction and its queue line are withdrawn. Support for (a): the brief requires quotations to stand in the edition as quoted, and WLC writes «רחמו» unpointed. Support for (b): none found in the brief or the specification.
+- **What would settle it:** the reviewer of U0522 reading 2 Sam 24:14 in WLC.

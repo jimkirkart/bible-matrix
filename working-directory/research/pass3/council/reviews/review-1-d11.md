@@ -58,3 +58,30 @@ None.
 ### What I changed
 
 record.md: section 1, the Deut 7:21 take-up note, passage 64. Register entry rv1-d11-001. No queue lines.
+
+---
+
+## 3. U0279. YHWH's compassion (רחם) on his people: withdrawn, restored, and his grief
+
+**What I read.** The entry (concept list, beneath U0052, with its includes and excludes); record.md whole (62 counted passages, sections 1-13); the study's notes; handed-on.jsonl (8 items); the 54 queue lines with phase "concept study U0279". I checked the quotations against WLC, SBLGNT and the Rahlfs text in CCAT.
+
+**General judgement.** A careful study that keeps the people's plea, YHWH's answer and the prophet's own grief apart. The Rahlfs quotations hold. Its claim that Ezek 39:25 is the only רחם of compassion in Ezekiel holds. The eight handed-on items are sound; item 3 (whether grief caused by the people's rebellion belongs to the concept) is a real open matter and is rightly handed on. I considered the basis "named" for Rom 9:25-26 (P061), where Paul's word is ἀγαπάω and not ἐλεέω; section 3 lists ἀγαπάω in Rom 9:25 among the words that take up Hosea's רחם, so the basis follows the study's own list and I leave it.
+
+### Plainly wrong (corrected)
+
+1. **P014, 2 Sam 24:14: the Qere given as the text.** WLC writes the Ketiv «רחמו»; the record quoted «רַחֲמָיו» unmarked. *Changed:* the quotation gives «רחמו» with the Qere marked. *Queued:* 2-samuel/queue.jsonl, a line correcting the span of the U0279 link on 2Sam.24.10b. The same fault in U0522 is register entry rv1-d11-002.
+2. **P042, Jer 31:18: «הֲשִׁבֵנִי».** WLC writes «הֲשִׁיבֵנִי». *Changed:* the quotation. No queued span holds it.
+3. **Section 2, excluded passages, Jer 4:19: «אוחולה».** WLC writes the Ketiv «אחולה». *Changed:* the quotation. The passage is excluded and has no queue line.
+4. **P003 and the link on Ps.78.40a: basis "named" for a span with no word of compassion.** The span «יַעֲצִיבוּהוּ בִּישִׁימוֹן» is grief without the root, which the study itself defines as "described" (head of section 2). *Changed:* a note at P003. *Queued:* psalms/queue.jsonl, a line correcting the basis of the Ps.78.40a link to "described" and holding the link until the council rules on handed-on item 3.
+
+### Left open by the text (readings added)
+
+None.
+
+### Other findings (register)
+
+1. **rv1-d11-002.** The same unmarked Qere at 2 Sam 24:14 stands in the U0522 record and in its queued span (2-samuel line 36). For the reviewer of U0522.
+
+### What I changed
+
+record.md: P003, P014, P042, the excluded Jer 4:19. Queue lines appended: psalms (Ps.78.40a), 2-samuel (2Sam.24.10b). Register entry rv1-d11-002.
