@@ -105,3 +105,108 @@ Reason: For: Paul grounds the preaching of the cross as God's power on a word th
 
 Not selected.
 Reason: The passages are Paul's statements of what God has done in Christ and of the believer's life in him (Gal 2:20; 3:26-29; Eph 1:3-13; 2:6-22; Phlm 8-23), men's words about God's acts, not God's own.
+
+### U0668. The two covenants and the two Jerusalems
+
+Not selected.
+Reason: The concept is Paul's figure of the two women (Gal 4:24-27); the word of Isa 54:1 that he quotes calls the barren one to rejoice over her many children and declares neither who God is nor why He acts.
+
+### U0669. Freedom and slavery (ἐλευθερία, δουλεία)
+
+Not selected.
+Reason: The passages are Paul's argument and charge to the Galatians (Gal 2:4; 4:1-9, 22-31; 5:1, 13), in which God does not speak.
+
+### U0670. The elements of the world and the beings that are not gods
+
+Not selected.
+Reason: The passages are Paul's description of the Galatians' former service (Gal 4:3, 8-10), not a word of God.
+
+### U0671. Circumcision displaced in Christ (περιτομή)
+
+Not selected.
+Reason: The passages are Paul's argument (Gal 2:3; 5:2-6, 11; 6:12-15), in which God does not speak.
+
+### U0672. Jew and Gentile one people in Christ: the two made one, no distinction
+
+Not selected.
+Reason: The oneness of Jew and Gentile is stated by Paul (Gal 3:28; Rom 3:22, 29; 10:12; Eph 2:11-22; Col 3:11); the one word of God among its passages (Gen 12:3 in Gal 3:8) declares the blessing of the nations in Abraham, which is judged under U0665, and the other Scripture quoted in Rom 15:9-12 is the words of David, Moses and Isaiah about the nations.
+
+### U0673. The impartiality of God (πρόσωπον οὐ λαμβάνει): no distinction, Gentile hearts cleansed by faith
+
+Undecided.
+Passages: Acts 10:15, the voice to Peter, «καὶ φωνὴ πάλιν ἐκ δευτέρου πρὸς αὐτόν· Ἃ ὁ θεὸς ἐκαθάρισεν σὺ μὴ κοίνου», "and a voice again a second time to him: What God has cleansed, do not you call common", which Peter reads of persons in 10:28, «κἀμοὶ ὁ θεὸς ἔδειξεν μηδένα κοινὸν ἢ ἀκάθαρτον λέγειν ἄνθρωπον», "and to me God has shown that I should call no man common or unclean".
+Reason: For: the Acts record rests the concept on the voice from heaven, which Peter answers as the Lord (10:14 κύριε) and which declares God's own act of cleansing as the reason for Peter's conduct. Against: the voice speaks of the food in the vision and of God in the third person, and the impartiality itself is stated by men, by Peter (10:34-35; 15:9, 11) and by Paul (Gal 2:6), whose wording takes up Moses' words of Deut 10:17, not a word spoken by God.
+
+### U0674. The periods of God's dealing: before faith, under the law, the fullness of time
+
+Not selected.
+Reason: The passages are Paul's account of the times of the promise, the law and the sending of the Son (Gal 3:17-25; 4:1-7), a man's words about God's acts.
+
+### U0675. The Father who sent the Son (and the Spirit of his Son)
+
+Undecided.
+Passages: John 6:38 (Jesus to the crowd at Capernaum), «ὅτι καταβέβηκα ἀπὸ τοῦ οὐρανοῦ οὐχ ἵνα ποιῶ τὸ θέλημα τὸ ἐμὸν ἀλλὰ τὸ θέλημα τοῦ πέμψαντός με», "for I have come down from heaven not that I may do my own will but the will of the one who sent me"; John 12:49-50, «ὅτι ἐγὼ ἐξ ἐμαυτοῦ οὐκ ἐλάλησα, ἀλλ’ ὁ πέμψας με πατὴρ αὐτός μοι ἐντολὴν δέδωκεν τί εἴπω καὶ τί λαλήσω ... ἃ οὖν ἐγὼ λαλῶ, καθὼς εἴρηκέν μοι ὁ πατήρ, οὕτως λαλῶ», "for I did not speak from myself, but the Father who sent me, he has given me a commandment, what I should say and what I should speak ... what I speak, then, as the Father has told me, so I speak"; also John 4:34; 5:19; 20:21.
+Reason: For: the John passages are the Son's own declaration of who he is and why he acts (he came down from heaven to do the will of the one who sent him), spoken to the people, and the text itself says that what he speaks the Father has told him to speak (John 12:49-50), as Hebrews says that God "has spoken to us in a Son" (Heb 1:2, ἐλάλησεν ἡμῖν ἐν υἱῷ). Against: the Galatians passages are Paul's statements about God's sending (Gal 1:1, 4, 16; 4:4-6), the Son speaks of the Father in the third person, and whether the words of Jesus count as "God's own statements" under the test is a question the test does not itself answer and that the council must settle once for every share, not concept by concept.
+
+### U0676. Persecution of those born according to the Spirit (διώκω)
+
+Not selected.
+Reason: The passages are Paul's account of persecution, his own and that of the church (Gal 1:13, 23; 4:29; 5:11; 6:12, 17), in which God does not speak.
+
+### U0677. New creation (καινὴ κτίσις) in Christ
+
+Not selected.
+Reason: The concept is stated by Paul (Gal 6:15; 2 Cor 5:17; Eph 2:10, 15; 4:24); the word of God he quotes in 2 Cor 4:6 («Ἐκ σκότους φῶς λάμψει», "out of darkness light shall shine") is the command of creation, by which Paul names God, and Isa 43:18-19 is only taken up by allusion.
+
+### U0678. Birth, and the formation of Christ in believers (ὠδίνω)
+
+Not selected.
+Reason: The passages are Paul's figure of his own labour and of the two births (Gal 4:19, 23-29), and the word of Isa 54:1 quoted there declares neither who God is nor why He acts.
+
+### U0679. Zeal for the traditions of the fathers, which persecuted the church (ζηλωτής)
+
+Not selected.
+Reason: The passage is Paul's account of his former life (Gal 1:13-14), not a word of God.
+
+### U0680. God who speaks: in the prophets, in the Son, in Scripture today, from heaven
+
+Selected.
+Passages: Heb 1:1-2, «πάλαι ὁ θεὸς λαλήσας τοῖς πατράσιν ἐν τοῖς προφήταις ἐπ’ ἐσχάτου τῶν ἡμερῶν τούτων ἐλάλησεν ἡμῖν ἐν υἱῷ», "God, having spoken of old to the fathers in the prophets, at the last of these days has spoken to us in a Son"; Heb 3:7-11, «καθὼς λέγει τὸ πνεῦμα τὸ ἅγιον· ... οὐκ ἔγνωσαν τὰς ὁδούς μου· ὡς ὤμοσα ἐν τῇ ὀργῇ μου· Εἰ εἰσελεύσονται εἰς τὴν κατάπαυσίν μου», "as the Holy Spirit says ... they did not know my ways; as I swore in my anger, They shall not enter into my rest"; Heb 10:15-17, «μαρτυρεῖ δὲ ἡμῖν καὶ τὸ πνεῦμα τὸ ἅγιον ... Αὕτη ἡ διαθήκη ἣν διαθήσομαι πρὸς αὐτοὺς ... λέγει κύριος, διδοὺς νόμους μου ἐπὶ καρδίας αὐτῶν ... καὶ τῶν ἁμαρτιῶν αὐτῶν καὶ τῶν ἀνομιῶν αὐτῶν οὐ μὴ μνησθήσομαι ἔτι», "and the Holy Spirit also bears witness to us ... This is the covenant which I will covenant with them ... says the Lord, giving my laws upon their hearts ... and their sins and their lawless deeds I will remember no more"; Heb 12:25-26, «Βλέπετε μὴ παραιτήσησθε τὸν λαλοῦντα ... νῦν δὲ ἐπήγγελται λέγων· Ἔτι ἅπαξ ἐγὼ σείσω οὐ μόνον τὴν γῆν ἀλλὰ καὶ τὸν οὐρανόν», "see that you do not refuse the one who speaks ... and now he has promised, saying, Yet once I will shake not only the earth but also the heaven".
+Reason: The concept is God's own speaking to the people, and its passages are, in Hebrews' own terms, the present speech of God and of the Holy Spirit to the hearers, in which He declares His covenant, His forgiveness, His oath and His promise. It meets the test in all three of its forms: God's declarations of Himself, His words to the people, and His speaking as the subject of the passages.
+
+### U0681. "Today": the time in which God's voice is heard (σήμερον)
+
+Selected.
+Passages: Heb 3:7-11, «Διό, καθὼς λέγει τὸ πνεῦμα τὸ ἅγιον· Σήμερον ἐὰν τῆς φωνῆς αὐτοῦ ἀκούσητε, μὴ σκληρύνητε τὰς καρδίας ὑμῶν ... οὗ ἐπείρασαν οἱ πατέρες ὑμῶν ἐν δοκιμασίᾳ καὶ εἶδον τὰ ἔργα μου ... διὸ προσώχθισα τῇ γενεᾷ ταύτῃ ... ὡς ὤμοσα ἐν τῇ ὀργῇ μου», "therefore, as the Holy Spirit says: Today, if you hear his voice, do not harden your hearts ... where your fathers tested [me] by proving and saw my works ... therefore I was angered with this generation ... as I swore in my anger"; Heb 4:7, «πάλιν τινὰ ὁρίζει ἡμέραν, Σήμερον, ἐν Δαυὶδ λέγων μετὰ τοσοῦτον χρόνον», "again he appoints a certain day, Today, saying in David after so long a time".
+Reason: The "today" is named in words that Hebrews gives as the Holy Spirit's own speech to the hearers, in which God speaks of His works, His anger, His oath and His rest and says why He acted against the fathers (they always went astray and did not know His ways); and 4:7 makes God the one who appoints the day. The concept is carried by those words.
+
+### U0682. Perfection: being brought by God to the appointed end (τελειόω)
+
+Not selected.
+Reason: The passages are the author's statements of what God did in the Son and what the law could not do (Heb 2:10; 5:9; 7:11, 19, 28; 10:1, 14; 11:40; 12:2, 23); the word of the oath named in 7:28 is not itself among them.
+
+### U0683. The true tent and its copy and shadow (ἡ σκηνὴ ἡ ἀληθινή)
+
+Not selected.
+Reason: The passages are the author's statements about the two tents (Heb 8:2, 5; 9:1-11, 23-24; 10:1), and the word of God quoted in 8:5 («ποιήσεις πάντα κατὰ τὸν τύπον», "you shall make all things according to the pattern") is an instruction to Moses, declaring neither who God is nor why He acts.
+
+### U0684. Drawing near to God with confidence through the way Jesus opened (προσέρχομαι)
+
+Not selected.
+Reason: The passages are the author's exhortation and argument (Heb 4:16; 7:19, 25; 10:19-22; 12:18-24), and the words quoted from Sinai in 12:20 are a command, not a declaration of who God is.
+
+### U0686. The world and the good things to come (ἡ οἰκουμένη ἡ μέλλουσα)
+
+Not selected.
+Reason: The passages are the author's statements (Heb 2:5; 6:5; 9:11; 10:1; 13:14), and the Scripture quoted at 2:6-8 is a man's words to God (Ps 8), not God's own.
+
+### U0687. The city God has prepared: the heavenly and new Jerusalem
+
+Undecided.
+Passages: Rev 21:3, «καὶ ἤκουσα φωνῆς μεγάλης ἐκ τοῦ θρόνου λεγούσης· Ἰδοὺ ἡ σκηνὴ τοῦ θεοῦ μετὰ τῶν ἀνθρώπων, καὶ σκηνώσει μετ’ αὐτῶν, καὶ αὐτοὶ λαοὶ αὐτοῦ ἔσονται, καὶ αὐτὸς ὁ θεὸς μετ’ αὐτῶν ἔσται», "and I heard a great voice from the throne saying, Behold, the tent of God is with men, and he will tent with them, and they will be his peoples, and God himself will be with them".
+Reason: For: the Revelation record makes the city the dwelling of God with His peoples, and Rev 21:3 proclaims from the throne who God will be to them and why the city comes down (that He may dwell with them), in the words of His own promise (Lev 26:11-12; Ezek 37:27, named under Open disagreements). Against: the voice from the throne is not named as God's (He who sits on the throne first speaks at 21:5, which this entry does not cite), it speaks of God in the third person, and the Hebrews passages, which are the greater part of the concept, are the author's words (Heb 11:10, 16; 12:22; 13:14).
+
+### U0688. Holding fast the confession and the hope to the end (κατέχειν)
+
+Not selected.
+Reason: The passages are the author's exhortation to the hearers (Heb 3:6, 14; 4:14; 6:11, 18; 10:23, 35), in which God does not speak.
