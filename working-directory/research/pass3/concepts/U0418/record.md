@@ -229,6 +229,7 @@ Fifty-one passages in sixteen books, in the order of writing. "Held" means that 
 - **2 Chr 1:8.** The parallel of 1 Kgs 3:6, without "and you have kept for him". At the boundary.
 - **2 Chr 6:42** «זָכְרָה לְחַסְדֵי דָּוִיד עַבְדֶּךָ». It has the phrase of Isa 55:3, but with its sense disputed (D04). It is not counted.
 - **Isa 63:7-15** is counted (P033). **Neh 9:31** and **Jer 30:11** ("I will not make a full end of you") are the overlap with U0522 and U0052. They name compassion and not חֶסֶד, so they are not counted here (section 7).
+  - *Decided in review 1 by d04, 2027-01-02 (rv1-d01-002):* Neh 9:17 (Neh.9.16a) is counted here, as a passage shared with U0052; Neh 9:31 stays where it is. The earlier line above set Neh 9:17 aside with U0052 as "YHWH's חֶסֶד named without its lasting in view". But Neh 9:17 has the two elements for which the study counts Ezra 9:9 (P048): YHWH's חֶסֶד, and his not forsaking the people at the moment of their rebellion. «וְאַתָּה אֱלוֹהַּ סְלִיחוֹת חַנּוּן וְרַחוּם אֶרֶךְ־אַפַּיִם וְרַב־וחסד וְלֹא עֲזַבְתָּם» comes after the fathers "appointed a head to return to their slavery" (9:17) and before the calf (9:18). So the study's own third test (the חֶסֶד "withdrawn or questioned in a way that the text sets against its lasting") admits it, as it admits Ezra 9:9. That the verse quotes the proclaimed name (U0052) does not keep it out, because this record already counts the passages it shares with U0052 in both concepts, each for its own member (section 7, U0052). Neh 9:31 names «רַחֲמֶיךָ» and not חֶסֶד. It stays set aside with Jer 30:11 by the study's own rule, which is applied alike to both. Queued: a concept link on Neh.9.16a (nehemiah/queue.jsonl, phase "review 1 of the concept studies, decision by d04"). Section 4, «לֹא־עָזַב», is to read: Gen 24:27; Ezra 9:9; Neh 9:17 (of God).
 - **New Testament: mercy named without its lasting.**
   - 1 Tim 1:2; 2 Tim 1:2, 16, 18; 2 John 3; Jude 2; Gal 6:16: the greetings and blessings (U0644, U0522).
   - Matt 9:13; 12:7: Hos 6:6 (U0824).
@@ -262,7 +263,7 @@ Fifty-one passages in sixteen books, in the order of writing. "Held" means that 
   - לַאֲלָפִים: Exod 20:6; 34:7; Deut 5:10; Jer 32:18. לְאֶלֶף דּוֹר: Deut 7:9.
   - לַבְּקָרִים: Lam 3:23, of the compassions. בַבֹּקֶר: Ps 90:14; 92:3.
 - **Negated ending or removal:**
-  - לֹא־עָזַב: Gen 24:27; Ezra 9:9 (of God).
+  - לֹא־עָזַב: Gen 24:27; Ezra 9:9 (of God). [Decided in review 1 by d04, 2027-01-02: add Neh 9:17 «וְרַב־וחסד וְלֹא עֲזַבְתָּם»; see section 2a.]
   - לֹא־יָסוּר: 2 Sam 7:15. לֹא אָסִיר: 1 Chr 17:13. לֹא־הֵסִיר: Ps 66:20.
   - לֹא־אָפִיר: Ps 89:34. לֹא־יָמוּשׁ: Isa 54:10.
   - לֹא תָמְנוּ / לֹא־כָלוּ: Lam 3:22 (D06). לֹא יִזְנַח לְעוֹלָם: Lam 3:31.
