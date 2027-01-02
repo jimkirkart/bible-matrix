@@ -58,6 +58,7 @@ Basis: N (named) for test (a); D (described) for tests (b) and (c). The span mus
 - 7 further passages stay in the record at their place, marked, because the Includes name them or a merged record holds them but their own words do not meet the tests.
 - 15 passages are held at the boundary, with no link: 3 in the Old Testament (Num 23:9; Isa 52:11; Esth 3:8) and 12 in the New Testament.
 - *Corrected in review 3 by d03, 2027-01-02.* The figures above were 49 counted and 36 queued. With C46 moved to the account (see C46), they are 48 counted, 13 held by a merged record and 35 queued.
+- *Decided in review 3 by d10, 2027-01-02 (rv3-d03-006):* with C41 counted with the account and C44 read as a marked passage (M8), the figures are 46 passages counted, 12 held by a merged record and 34 queued; 8 passages are marked. The earlier figures are kept above.
 
 Each entry gives the passage id, the verses, the test(s), the basis and the status.
 
@@ -123,6 +124,7 @@ Ezekiel (position 28):
 - **C21. Ezek.11.5b, Ezek 11:12.** Test (b), D; queued. «וּכְמִשְׁפְּטֵי הַגּוֹיִם אֲשֶׁר סְבִיבוֹתֵיכֶם עֲשִׂיתֶם».
 - **C22. Ezek.20.32b, Ezek 20:32.** Test (b), D; queued. «נִהְיֶה כַגּוֹיִם כְּמִשְׁפְּחוֹת הָאֲרָצוֹת לְשָׁרֵת עֵץ וָאָבֶן», answered «הָיוֹ לֹא תִהְיֶה».
 - **C23. Ezek.23.28a, Ezek 23:30.** Test (b), D; queued. «בִּזְנוֹתֵךְ אַחֲרֵי גוֹיִם עַל אֲשֶׁר־נִטְמֵאת בְּגִלּוּלֵיהֶם». The woman is Jerusalem by 23:4.
+  - *Decided in review 3 by d10, 2027-01-02 (rv3-d03-006):* counted under test (c), not (b). The span names no practice as the nations' (test (b)), and the study sets Judg 2:12 aside on that ground (section 9 C). It names Jerusalem's whoring after the nations, «בִּזְנוֹתֵךְ אַחֲרֵי גוֹיִם», which is union with them reported with condemnation, and gives the ground in its own words, «עַל אֲשֶׁר־נִטְמֵאת בְּגִלּוּלֵיהֶם», their gods. The concept link stands; an appended line in ezekiel/queue.jsonl restates its basis as test (c). The earlier wording is kept above.
 
 1 Kings (position 30):
 
@@ -161,6 +163,7 @@ Ezra (position 38):
 - **M5. Ezra.10.7b, Ezra 10:8.** Named in the Includes, not held; marked. «וְהוּא יִבָּדֵל מִקְּהַל הַגּוֹלָה» is separation from the assembly of the exile as a penalty, not separation from the peoples.
 - **C40. Ezra.10.10a, Ezra 10:10-11.** Tests (a) and (c), N; held. «אַתֶּם מְעַלְתֶּם וַתֹּשִׁיבוּ נָשִׁים נָכְרִיּוֹת» and «וְהִבָּדְלוּ מֵעַמֵּי הָאָרֶץ וּמִן־הַנָּשִׁים הַנָּכְרִיּוֹת».
 - **C41. Ezra.10.18a, Ezra 10:18-19.** Test (c), D; queued. «אֲשֶׁר הֹשִׁיבוּ נָשִׁים נָכְרִיּוֹת» and «וַיִּתְּנוּ יָדָם לְהוֹצִיא נְשֵׁיהֶם וַאֲשֵׁמִים אֵיל־צֹאן עַל־אַשְׁמָתָם».
+  - *Decided in review 3 by d10, 2027-01-02 (rv3-d03-006):* counted with the account of Ezra 10, with no link of its own, as Ezra 10:16-17 and 10:44 are (option 2). Test (c) requires that the span give the text's own ground, and section 2 states the grounds the test admits. The list is the test as the study states it, and the council does not widen it (decisions-review2-d07, rule 4; so also the correction at C46). Ezra 10:19 names the guilt and its offering, «וַאֲשֵׁמִים אֵיל־צֹאן עַל־אַשְׁמָתָם», and none of the listed grounds. The unfaithfulness «מְעַלְתֶּם» stands in 10:10, another passage id (C40, counted), and the joining of the guilt offering to «מַעַל» is the law's (Lev 5:15), not this span's. The concept link queued on Ezra.10.18a is withdrawn by an appended line in ezra/queue.jsonl. The earlier wording is kept above.
 - Ezra 10:16-17 (Ezra.10.16a) and 10:44 (Ezra.10.44a) are counted with the account, with no link. Their own words state no ground, and 10:16 «וַיִּבָּדְלוּ» is the setting apart of men for the inquiry.
 
 Nehemiah (position 39):
@@ -170,6 +173,7 @@ Nehemiah (position 39):
 - **C42. Neh.9.1a, Neh 9:2.** Test (a), N; held. «וַיִּבָּדְלוּ זֶרַע יִשְׂרָאֵל מִכֹּל בְּנֵי נֵכָר».
 - **C43. Neh.10.29a, Neh 10:29.** Test (a), N; held. «וְכָל־הַנִּבְדָּל מֵעַמֵּי הָאֲרָצוֹת אֶל־תּוֹרַת הָאֱלֹהִים».
 - **C44. Neh.10.31a, Neh 10:31.** Test (c), D; held. «וַאֲשֶׁר לֹא־נִתֵּן בְּנֹתֵינוּ לְעַמֵּי הָאָרֶץ וְאֶת־בְּנֹתֵיהֶם לֹא נִקַּח לְבָנֵינוּ». The ground is the pledge «לָלֶכֶת בְּתוֹרַת הָאֱלֹהִים» (10:30), in the same pledge.
+  - *Decided in review 3 by d10, 2027-01-02 (rv3-d03-006):* its own words do not meet test (c): the ground the record names, «לָלֶכֶת בְּתוֹרַת הָאֱלֹהִים», stands in 10:30, in another passage id (Neh.10.29a, counted as C43), and the Law is not among the grounds test (c) lists. The passage is named in the Includes (Neh 10:29-31) and held by Neh.concept.20, so it is not dropped (decisions-review2-d08, rule 6 (a)). It is to be read as a marked passage, M8, with M1-M7, and its matter goes with HO-U0061-03 (for jim). No queue line is needed: no link was queued for it. The earlier wording is kept above.
 - **C45. Neh.13.1a, Neh 13:3.** Test (a), N; held. «וַיַּבְדִּילוּ כָל־עֵרֶב מִיִּשְׂרָאֵל».
 - **C46. Neh.13.23a, Neh 13:25.** Test (c), D; queued.
   - «אִם־תִּתְּנוּ בְנֹתֵיכֶם לִבְנֵיהֶם וְאִם־תִּשְׂאוּ מִבְּנֹתֵיהֶם לִבְנֵיכֶם», with Nehemiah's contending and curses as the condemnation.
@@ -224,6 +228,7 @@ All are held links (matrix or `links.jsonl`). Directions are given only where th
 - **Neh 13:1 quotes Deut 23:4** (Neh.13.1a>L0, corrected to explicit citation). Basis: «וְנִמְצָא כָּתוּב בּוֹ» in the book of Moses.
 - **Neh 13:26 takes up 1 Kgs 11:1** (Neh.13.26a>L0, back-reference). Basis: it names Solomon's sin as past.
 - **1 Kgs 11:2 takes up Josh 23:12** (1Kgs.11.1a>L0, allusion). Wording: «לֹא־תָבֹאוּ בָהֶם וְהֵם לֹא־יָבֹאוּ בָכֶם» / «וּבָאתֶם בָּהֶם וְהֵם בָּכֶם». Basis: 1 Kgs 11:2 names the words as YHWH's earlier saying. The books do not overlap.
+- *Decided in review 3 by d10, 2027-01-02 (rv3-d03-007):* **1 Kgs 8:53 cites Lev 20:24, 26** (1Kgs.8.52a>L0, corrected in the Pass 3 reading of 1 Kings as 1Kgs.P3.L.052: kind "citation", certainty "certain"). Wording: «כִּי־אַתָּה הִבְדַּלְתָּם לְךָ לְנַחֲלָה מִכֹּל עַמֵּי הָאָרֶץ כַּאֲשֶׁר דִּבַּרְתָּ בְּיַד מֹשֶׁה עַבְדֶּךָ» / «וָאַבְדִּל אֶתְכֶם מִן־הָעַמִּים לִהְיוֹת לִי» (20:26) and «אֲשֶׁר־הִבְדַּלְתִּי אֶתְכֶם מִן־הָעַמִּים» (20:24). Basis of direction: the text marks the citation, «כַּאֲשֶׁר דִּבַּרְתָּ בְּיַד מֹשֶׁה». Both ends are counted (C24; C08 and C09). Added because this section states that it lists the held links between the counted passages, and the link stands. No queue line is needed.
 - **Judg 2:2 takes up Exod 34:12 and Deut 7:2** (Judg.2.1b>L0, L1, corrected to explicit citation). Basis: «וָאֹמַר».
 - **Judg 3:6 and Neh 10:31 take up Deut 7:3 and Exod 34:16** (callback and allusion).
 - **Josh 23:12-13 repeats Deut 7:3, Exod 23:33 and Num 33:55** (Josh.23.12a>L0, L1, L2).

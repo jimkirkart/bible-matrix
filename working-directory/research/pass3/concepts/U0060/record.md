@@ -60,11 +60,14 @@ Exodus (order-of-writing position 2):
   - «וַיָּבֹא בֵּין מַחֲנֵה מִצְרַיִם וּבֵין מַחֲנֵה יִשְׂרָאֵל» and «וְלֹא־קָרַב זֶה אֶל־זֶה כָּל־הַלָּיְלָה».
   - God acts by «מַלְאַךְ הָאֱלֹהִים» and «עַמּוּד הֶעָנָן» (14:19), in which YHWH goes before them (13:21 «וַיהוָה הֹלֵךְ לִפְנֵיהֶם יוֹמָם בְּעַמּוּד עָנָן»).
   - It is counted on the presence standing between the camps. It is not counted on «וַיְהִי הֶעָנָן וְהַחֹשֶׁךְ וַיָּאֶר אֶת־הַלָּיְלָה», whose reading is open (section 10 (c)).
+  - *Decided in review 3 by d10, 2027-01-02 (rv3-d03-001):* the count stands, on the wording the passage itself gives: «וַיָּבֹא בֵּין מַחֲנֵה מִצְרַיִם וּבֵין מַחֲנֵה יִשְׂרָאֵל» with «וְלֹא־קָרַב זֶה אֶל־זֶה». God's presence, by his messenger and the pillar, comes between the two peoples in the frame «בֵּין ... וּבֵין» of the entry's Name (11:7), and the Description's last element is the presence that makes Israel distinct (33:16). The concept link stands as queued. That the entry's Includes should name Exod 14:19-20 is recommended to the project director (for jim); see section 12 (c).
 - **P11. Exod.14.29a, Exod 14:29-30.** D; test (b); not held.
   - «וּבְנֵי יִשְׂרָאֵל הָלְכוּ בַיַּבָּשָׁה בְּתוֹךְ הַיָּם» and «וַיּוֹשַׁע יְהוָה בַּיּוֹם הַהוּא אֶת־יִשְׂרָאֵל מִיַּד מִצְרָיִם וַיַּרְא יִשְׂרָאֵל אֶת־מִצְרַיִם מֵת עַל־שְׂפַת הַיָּם».
   - Both peoples are in the one sea: the waters return on Egypt, and Israel is on dry ground within it.
+  - *Decided in review 3 by d10, 2027-01-02 (rv3-d03-001):* this crossing passage is held at the boundary, neither counted nor set apart, and its concept link is held by an appended line until the project director decides the Includes (for jim). See section 12 (c). The earlier wording is kept above.
 - **P12. Exod.15.19a, Exod 15:19.** D; test (b); not held.
   - «כִּי בָא סוּס פַּרְעֹה בְּרִכְבּוֹ וּבְפָרָשָׁיו בַּיָּם וַיָּשֶׁב יְהוָה עֲלֵהֶם אֶת־מֵי הַיָּם וּבְנֵי יִשְׂרָאֵל הָלְכוּ בַיַּבָּשָׁה בְּתוֹךְ הַיָּם».
+  - *Decided in review 3 by d10, 2027-01-02 (rv3-d03-001):* this crossing passage is held at the boundary, neither counted nor set apart, and its concept link is held by an appended line until the project director decides the Includes (for jim). See section 12 (c). The earlier wording is kept above.
 - **P13. Exod.33.12b, Exod 33:16.** N; test (a); held.
   - «הֲלוֹא בְּלֶכְתְּךָ עִמָּנוּ וְנִפְלֵינוּ אֲנִי וְעַמְּךָ מִכָּל־הָעָם אֲשֶׁר עַל־פְּנֵי הָאֲדָמָה».
   - The niphal has God's going with them as its means. Moses asks for it, and YHWH grants it in 33:17.
@@ -81,6 +84,7 @@ Joshua (position 8):
 - **P16. Josh.24.2b, Josh 24:7.** D; test (b); not held.
   - «וַיָּשֶׂם מַאֲפֵל בֵּינֵיכֶם וּבֵין הַמִּצְרִים וַיָּבֵא עָלָיו אֶת־הַיָּם וַיְכַסֵּהוּ».
   - This is YHWH's message (24:2 «כֹּה־אָמַר יְהוָה»). The darkness stands between the two peoples, and the sea is brought on the one.
+  - *Decided in review 3 by d10, 2027-01-02 (rv3-d03-001):* the count stands under test (b), as described, and its concept link stands as queued: YHWH set the darkness «בֵּינֵיכֶם וּבֵין הַמִּצְרִים», the frame of the Name (Exod 11:7) and of Exod 14:20, which it takes up (Josh.24.2b>L4). It is not counted under test (a). The construction «שׂים ... בֵּין ... וּבֵין» is the language's ordinary way of setting anything between two things (Gen 30:36, a three days' journey; Exod 40:30, the basin; Josh 8:12, an ambush; 1 Sam 7:12, a stone). In Exod 8:19 the term of distinguishing is its object «פְדֻת», not the construction. That the Includes should name Josh 24:7 is recommended to the project director (for jim), with the Books (HO-U0060-06).
 
 1 Kings (position 30):
 
@@ -92,6 +96,7 @@ Psalm 106, placed by its content:
 - **P18. Ps.106.6a, Ps 106:9-11.** D; test (b); not held.
   - «וַיּוֹלִיכֵם בַּתְּהֹמוֹת כַּמִּדְבָּר» and «וַיְכַסּוּ־מַיִם צָרֵיהֶם אֶחָד מֵהֶם לֹא נוֹתָר».
   - "Them" are «אֲבוֹתֵינוּ בְמִצְרַיִם» (106:7). Both are in the one deep.
+  - *Decided in review 3 by d10, 2027-01-02 (rv3-d03-001):* this crossing passage is held at the boundary, neither counted nor set apart, and its concept link is held by an appended line until the project director decides the Includes (for jim). See section 12 (c). The earlier wording is kept above.
   - Placement: the psalm has no heading that names an author or occasion. Its content asks to be gathered from the nations (106:47 «וְקַבְּצֵנוּ מִן־הַגּוֹיִם»), so it is placed at or after the scattering among the nations. 1 Chr 16:35 sets nearly the same words («וְקַבְּצֵנוּ וְהַצִּילֵנוּ מִן־הַגּוֹיִם») in David's day. Both are recorded, and the placement is not closed (section 7).
 
 Nehemiah (position 39):
@@ -99,12 +104,14 @@ Nehemiah (position 39):
 - **P19. Neh.9.9a, Neh 9:11.** D; test (b); not held.
   - «וְהַיָּם בָּקַעְתָּ לִפְנֵיהֶם וַיַּעַבְרוּ בְתוֹךְ־הַיָּם בַּיַּבָּשָׁה וְאֶת־רֹדְפֵיהֶם הִשְׁלַכְתָּ בִמְצוֹלֹת».
   - God is addressed. The pursuers are Pharaoh's people (9:10).
+  - *Decided in review 3 by d10, 2027-01-02 (rv3-d03-001):* this crossing passage is held at the boundary, neither counted nor set apart, and its concept link is held by an appended line until the project director decides the Includes (for jim). See section 12 (c). The earlier wording is kept above.
 
 Psalm 136, with no date by heading or content:
 
 - **P20. Ps.136.10a, Ps 136:14-15.** D; test (b); not held.
   - «וְהֶעֱבִיר יִשְׂרָאֵל בְּתוֹכוֹ» and «וְנִעֵר פַּרְעֹה וְחֵילוֹ בְיַם־סוּף».
   - Placement: the psalm has no heading. Its content gives only a lower bound, after the gift of the land (136:21-22 «נַחֲלָה לְיִשְׂרָאֵל עַבְדּוֹ»). It is listed last for that reason, not at the position of the book of Psalms.
+  - *Decided in review 3 by d10, 2027-01-02 (rv3-d03-001):* this crossing passage is held at the boundary, neither counted nor set apart, and its concept link is held by an appended line until the project director decides the Includes (for jim). See section 12 (c). The earlier wording is kept above.
 
 ## 4. Words
 
@@ -277,6 +284,11 @@ These have the structure of Exod 12:13, 23 (a sign, and the destroyer kept from 
   - Ps 106:9-11; 136:14-15;
   - Neh 9:11.
   The sea passages are counted because they meet test (b) in the same way as the plague passages. Both peoples are under the one stroke in the one place, and the span states that it reached the one and not the other. This is recorded so that the council may see that the count has grown; it rests on the tests, not on an open reading.
+  - *Decided in review 3 by d10, 2027-01-02 (register entry rv3-d03-001).* The widening of the Includes that this point records was not handed on, so the register entry stands as the handing on (decisions-review1-d10, rule 5). The decision divides the sea passages (the entry's option 3):
+    - Exod 14:19-20 (P10) and Josh 24:7 (P16) stand, counted, and their concept links stand. In their own words God's presence, or the darkness he set, comes "between" Egypt and Israel, in the frame «בֵּין ... וּבֵין» of the Name (Exod 11:7) and of 8:19 and 9:4, and the Description ends with the presence that makes Israel distinct (33:16). Josh 24:7 is counted under test (b), not (a) (note at P16).
+    - Exod 14:29-30 (P11), 15:19 (P12), Ps 106:9-11 (P18), Neh 9:11 (P19) and Ps 136:14-15 (P20) are held at the boundary, neither counted nor set apart, and their concept links are held by appended lines (exodus, psalms and nehemiah queues) until the project director decides. They meet the concept only by the study's own test (b), "both under one stroke in one place". The authors who tell of the crossing name it otherwise: saving (Exod 14:13, 30 «וַיּוֹשַׁע»; Ps 106:8, 10), YHWH's fighting for Israel (Exod 14:14, 25), his dividing and casting down (Neh 9:11; Ps 136:13-15). None of them uses a term of distinguishing or the frame «בֵּין ... וּבֵין». A study does not widen the entry's Description or Includes by its own test (decisions-review1-d07, R4; decisions-review2-d08, rule 6 (c)-(d)).
+    - Recommended to the project director (for jim): the Includes add Exod 12:27; 14:19-20; Josh 24:7 (with Lev 20:24, 26 and 1 Kgs 8:53, which meet the Description's "distinct from every people" in their own words); the crossing passages are not added, and stay in this record as related passages of the deliverance at the sea.
+    - Under the rules of the standing council as they stand at this decision, a link that rests on a widening of the Includes is held whether or not the study handed the widening on, and the handing on of the Books (HO-U0060-06) does not answer it: the Books and the reach of the concept are two questions (decisions-review2-d07, rule 5; d08, rule 6 (c)). The count becomes 15 passages counted and 5 held at the boundary; 9 concept links stand as queued and 5 are held. The earlier wording is kept above.
 
 ## 13. Changes queued and matters handed on
 

@@ -157,6 +157,7 @@ The books are taken in the order of the reference of facts (`facts/order-of-writ
 - **P16. Matt 16:21** (Matt.16.21a; new; outside the Books). T1 (b). «ὅτι δεῖ αὐτὸν ⸂εἰς Ἱεροσόλυμα ἀπελθεῖν⸃ καὶ πολλὰ παθεῖν».
   - "He must go away to Jerusalem and suffer." Jerusalem is named as the place where he must go.
   - This is Luke 13:33's δεῖ with the place, said by Matthew. U0846 reads the passage for the suffering.
+  - *Decided in review 3 by d10, 2027-01-02 (rv3-d03-005):* set apart from the count (option 2), and recorded as read and not counted. T1 (b) requires that the passage name the going to Jerusalem "while he is on the way", and the condition governs both of its alternatives, "the goal of his journey" and "the place where he must go": the sentence sets "while he is on the way" before both. At 16:21 Jesus is in the district of Caesarea Philippi (16:13). Matthew next places him in Galilee (17:22 «Συστρεφομένων δὲ αὐτῶν ἐν τῇ Γαλιλαίᾳ»), and the going from Galilee begins at 19:1 «μετῆρεν ἀπὸ τῆς Γαλιλαίας». The passage fails T1 (b) as stated, and it meets no other test. The council does not widen a study's test to save a count (decisions-review2-d07, rule 4). The verse stands in U0846 on the same side (set aside there by its T1; rv3-d03-002), and it is a passage of U0560, whose line is not touched. The concept link queued on Matt.16.21a is withdrawn by an appended line in matthew/queue.jsonl. P17 (Matt 20:17-18), which is on the way in its own words, stands. The count of section 3 falls by one. The earlier wording is kept above.
 - **P17. Matt 20:17-18** (Matt.20.17a; new; outside the Books). T1 (b).
   - 20:17: «⸂Καὶ ἀναβαίνων ὁ⸃ Ἰησοῦς εἰς Ἱεροσόλυμα».
   - 20:18: «Ἰδοὺ ἀναβαίνομεν εἰς Ἱεροσόλυμα, καὶ ὁ υἱὸς τοῦ ἀνθρώπου παραδοθήσεται».
@@ -177,11 +178,13 @@ The books are taken in the order of the reference of facts (`facts/order-of-writ
   - The hearers ask whether he will go to the dispersion (7:35-36), so they misunderstand.
 - **P23. John 8:14** (John.8.13x; new). T3. «ὅτι οἶδα πόθεν ἦλθον καὶ ποῦ ὑπάγω».
   - He knows where he came from and where he is going; they do not.
+  - *Decided in review 3 by d10, 2027-01-02 (rv3-d03-004):* held at the boundary with U0564.H2, neither counted nor set apart, its concept link held by an appended line. See the note at P25.
   - 13:3 states the same pair with its terms named («ἀπὸ θεοῦ ἐξῆλθεν καὶ πρὸς τὸν θεὸν ὑπάγει»). Here the passage is counted for its own words, which name his going with its end known to him.
 - **P24. John 8:20** (John.8.19x; new). T2. «καὶ οὐδεὶς ἐπίασεν αὐτόν, ὅτι οὔπω ἐληλύθει ἡ ὥρα αὐτοῦ». The second use of the same clause as 7:30. The merged record lists 8:20 in its account but not as a passage.
 - **P25. John 8:21-22** (John.8.21a; new). T3. «Ἐγὼ ὑπάγω καὶ ζητήσετέ με, καὶ ἐν τῇ ἁμαρτίᾳ ὑμῶν ἀποθανεῖσθε· ὅπου ἐγὼ ὑπάγω ὑμεῖς οὐ δύνασθε ἐλθεῖν».
   - He names his own departure.
   - The Jews ask «Μήτι ἀποκτενεῖ ἑαυτὸν» (8:22), so the hearers misread the going as death by his own hand.
+  - *Decided in review 3 by d10, 2027-01-02 (rv3-d03-004):* held at the boundary with U0564.H2, neither counted nor set apart, and its concept link is held by an appended line in john/queue.jsonl; so also P23 (John 8:14). The second limb of T3 is read within the bound the entry gives, "his going to the Father" (Name) and "his passing to the Father" (Description). A going named without its end meets the concept where the passage, or the speech it stands in, names the end (decisions-review1-d07, R3; decisions-review2-d05, rule 2; d11 S8). In John 8 neither speech does. 8:13-18 names "the Father who sent me" as witness (8:16-18), not as the end of the going, and 8:21-30 names him who sent him (8:26, 29) and "I am from above" (8:23), not the going to him. 8:21 says again, with «πάλιν», the saying of 7:33-34, which names the end; but a passage is not counted for the words of the earlier passage it takes up (decisions-review2-d08, rule 3), and P22 is counted for 7:33 itself. That John's bare «ὑπάγω» means the going to the Father rests on other speeches of the book (7:33; 13:3; 16:5, 10), so the count of these two rests on the second limb reaching beyond the Description's words, which is a matter of the Includes that H2 hands on. The links are held with it (decisions-review2-d02, rule 6; d08, rule 6 (c)). The earlier wording is kept above.
 - **P26. John 12:23** (John.12.23a; merged). T2. «Ἐλήλυθεν ἡ ὥρα ἵνα δοξασθῇ ὁ υἱὸς τοῦ ἀνθρώπου».
   - The hour "has come", on the coming of the Greeks (12:20-22).
   - U0845 counts the passage for the glory.
@@ -194,8 +197,10 @@ The books are taken in the order of the reference of facts (`facts/order-of-writ
 - **P29. John 13:3** (John.13.2a; new). T3. «καὶ ὅτι ἀπὸ θεοῦ ἐξῆλθεν καὶ πρὸς τὸν θεὸν ὑπάγει». He came out from God and goes to God.
 - **P30. John 13:33** (John.13.33a; new). T3. «τεκνία, ἔτι μικρὸν μεθ’ ὑμῶν εἰμι· ζητήσετέ με, καὶ καθὼς εἶπον τοῖς Ἰουδαίοις ὅτι Ὅπου ⸂ἐγὼ ὑπάγω⸃ ὑμεῖς οὐ δύνασθε ἐλθεῖν».
   - The saying to the Jews is now said to the disciples.
+  - *Decided in review 3 by d10, 2027-01-02 (rv3-d03-004):* the count and the link stand (option 1 for this passage). The passage stands in the farewell speech (13:31-14:31), whose own words name the end of the going: «ἐν τῇ οἰκίᾳ τοῦ πατρός μου» (14:2), «οὐδεὶς ἔρχεται πρὸς τὸν πατέρα εἰ μὴ δι’ ἐμοῦ» (14:6), «ἐγὼ πρὸς τὸν πατέρα πορεύομαι» (14:12), «πορεύομαι πρὸς τὸν πατέρα» (14:28). A verse within a speech that names the concept shows it with that speech (decisions-review1-d07, R3), and its own words carry the concept's act, his going away with its time, «ἔτι μικρὸν» (decisions-review2-d05, rule 2).
   - The passage names its own earlier saying, and it is linked to 8:21 and 7:34 (section 6).
 - **P31. John 13:36** (John.13.36a; new). T3. «Κύριε, ποῦ ὑπάγεις; ⸀ἀπεκρίθη Ἰησοῦς· Ὅπου ὑπάγω οὐ δύνασαί μοι νῦν ἀκολουθῆσαι, ⸂ἀκολουθήσεις δὲ ὕστερον⸃». Peter cannot follow now, but will follow later.
+  - *Decided in review 3 by d10, 2027-01-02 (rv3-d03-004):* the count and the link stand, as at P30. Peter's question and Jesus' answer stand within the farewell speech, which goes on without a break to 14:2-6 and names the Father there.
 - **P32. John 14:2-4** (John.14.1a; new). T3.
   - 14:2: «ἐν τῇ οἰκίᾳ τοῦ πατρός μου μοναὶ πολλαί εἰσιν· εἰ δὲ μή, εἶπον ἂν ὑμῖν ⸀ὅτι πορεύομαι ἑτοιμάσαι τόπον ὑμῖν».
   - 14:4: «καὶ ὅπου ἐγὼ ὑπάγω οἴδατε ⸂τὴν ὁδόν⸃».
@@ -203,6 +208,7 @@ The books are taken in the order of the reference of facts (`facts/order-of-writ
   - Thomas does not know where he is going (14:5). 14:6 names the Father («οὐδεὶς ἔρχεται πρὸς τὸν πατέρα εἰ μὴ δι’ ἐμοῦ»).
 - **P33. John 14:12** (John.14.12a; new). T3. «ὅτι ἐγὼ πρὸς τὸν ⸀πατέρα πορεύομαι». The greater works of those who believe follow from his going.
 - **P34. John 14:19** (John.14.18a; new). T3. «ἔτι μικρὸν καὶ ὁ κόσμος με οὐκέτι θεωρεῖ». The world will see him no more.
+  - *Decided in review 3 by d10, 2027-01-02 (rv3-d03-004):* the count and the link stand, as at P30. The verse stands between 14:12 and 14:28 in the same speech, and its own words name his departure with its time, «ἔτι μικρὸν ... οὐκέτι». Luke 13:34-35 is not a like case (note in section 3b).
 - **P35. John 14:28** (John.14.28a; new). T3. «Ὑπάγω καὶ ἔρχομαι πρὸς ὑμᾶς. εἰ ἠγαπᾶτέ με ἐχάρητε ἄν, ⸀ὅτι πορεύομαι πρὸς τὸν πατέρα».
   - The going and the coming are said together.
   - The sense of «ὁ ⸀πατὴρ μείζων μού ἐστιν» is handed on in John H-07 and is not taken up here.
@@ -256,6 +262,7 @@ The books are taken in the order of the reference of facts (`facts/order-of-writ
 - 14 are held by the merged records: Luke P01-P06, P08 and P11; John P19, P21, P26-P28 and P40.
 - 35 get new concept links: 3 in Luke, 19 in John, and 13 outside the entry's Books.
 - The 13 outside the Books are in Matthew (3), Mark (2), Acts (3), 1 Peter, Hebrews (2), Ephesians and 1 Timothy. Acts 1:2 and 1:11 are named by the Includes.
+- *Decided in review 3 by d10, 2027-01-02 (rv3-d03-004, rv3-d03-005):* P16 (Matt 16:21) is set apart, and P23 (John 8:14) and P25 (John 8:21-22) stand at the boundary with H2, their links held. The total becomes 46 passages counted, 14 held by the merged records and 32 with new concept links standing (3 in Luke, 17 in John, 12 outside the Books, Matthew now 2), with 2 more held at the boundary (section 3a is to be read with them). The earlier figures are kept above.
 
 **No passage of the Old Testament is counted.** The concept is the appointed going of Jesus, and no Old Testament text names it in its own words. Old Testament usage that bears on its words is recorded in section 8.
 
@@ -297,6 +304,7 @@ Each of these passages counts on one reading and not on another. The matter is h
 - Luke 9:22; 9:44; 17:25; 24:7: the passion foretold without the journey or the departure (U0846, U0788). In these verses «δεῖ» governs the suffering, not the going.
 - Luke 12:50: «βάπτισμα δὲ ἔχω βαπτισθῆναι, καὶ πῶς συνέχομαι ἕως ⸀ὅτου τελεσθῇ». An end he is pressed toward, in the image of a baptism. It names neither the departure, the journey nor the hour.
 - Luke 13:34-35: the city that kills the prophets (U0570). Its words of Jesus' absence («οὐ μὴ ⸂ἴδητέ με⸃») do not name his going.
+  - *Decided in review 3 by d10, 2027-01-02 (rv3-d03-004):* it stays set aside. Its words name the city's not seeing him until the acclamation, «ἕως ⸂ἥξει ὅτε⸃ εἴπητε», not his departure or its time; and the speech it stands in (13:31-35) names the going to Jerusalem to be killed there (13:33, counted under T1), not the going to the Father, so T3 is not met by the speech either. John 14:19 differs on both points (note at P34).
 - Luke 19:29-44: the approach and the arrival; the goal is reached and no longer set ahead.
 - Luke 22:14: «ὅτε ἐγένετο ἡ ὥρα», the hour of the meal. The passage gives it no further sense in its own words.
 - Luke 22:15: «πρὸ τοῦ με παθεῖν». The suffering only.
