@@ -340,3 +340,116 @@ Reason: The rulers and authorities are defined by their place toward Christ: cre
 Dependence: partial.
 On: U0590 (Christ seated at the right hand of God, exalted above every power); U0583 (The temple of God and the spiritual house); U0837 (The bread: the bread of life that is his flesh, his body); U0606 (Christ's giving of himself for us and for our sins)
 Reason: The body with many members (1 Cor 12:12-27) is read by itself, but the head of the body in Eph 1:22-23, «αὐτὸν ἔδωκεν κεφαλὴν ὑπὲρ πάντα τῇ ἐκκλησίᾳ, ἥτις ἐστὶν τὸ σῶμα αὐτοῦ», is the close of U0590's passage, the body merges with the temple at Eph 2:21 (U0583), and the one bread and the cup of 1 Cor 10:16-17 touch U0837 and U0606.
+
+### U0796. Live as citizens worthy of the gospel of Christ (ἀξίως τοῦ εὐαγγελίου τοῦ Χριστοῦ πολιτεύεσθε), for the state to which we belong is in the heavens (ἡμῶν γὰρ τὸ πολίτευμα ἐν οὐρανοῖς ὑπάρχει)
+
+Dependence: partial.
+On: U0550 (Salvation from God, and God our Saviour, with Christ Jesus our Saviour); U0739 (One God the Father and one Lord Jesus Christ)
+Reason: Living as citizens worthy of the gospel (Phil 1:27) reads by itself, but the heavenly state «ἐξ οὗ καὶ σωτῆρα ἀπεκδεχόμεθα κύριον Ἰησοῦν Χριστόν» (Phil 3:20-21) is a passage of both U0550 and U0739.
+
+### U0798. The unity of the Spirit: one body, one Spirit, one Lord, one God and Father of all; that they may be one
+
+Dependence: strong.
+On: U0851 (I and the Father are one); U0739 (One God the Father and one Lord Jesus Christ); U0125 (YHWH is one); U0103 (The shepherd and the flock)
+Reason: The unit is recorded as grounded in U0851 at John 17:21-22, «ἵνα ὦσιν ἓν καθὼς ἡμεῖς ἕν», and its Ephesians centre grounds the unity in «εἷς κύριος ... εἷς θεὸς καὶ πατὴρ πάντων» (Eph 4:5-6), the one Lord and one God and Father of U0739 and the oneness of God of U0125; the one flock of John 10:16 and the gathering of 11:52 are held also in U0103.
+
+### U0800. God the Father (ὁ θεὸς καὶ πατήρ): the Father of our Lord Jesus Christ, out of whom every fatherhood is named
+
+Dependence: strong.
+On: U0565 (The Son of God: the Father and the Son); U0739 (One God the Father and one Lord Jesus Christ); U0801 (Thy Father which seeth in secret shall reward thee: the heavenly Father's care); U0803 (To the praise of his glory: the glory of God the Father as the end of all); U0627 (Sonship to God)
+Reason: The concept is God as «ὁ θεὸς καὶ πατὴρ τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ» and «εἷς θεὸς καὶ πατὴρ πάντων» (Eph 1:3; 4:6), which cannot be read without the Father and the Son (U0565) and the one God the Father (U0739); it contains U0801, and "the Father of glory" (1:17) and the adoption of 1:5 stand in the passages of U0803 and U0627.
+
+### U0802. The whole armour of God (ἡ πανοπλία τοῦ θεοῦ)
+
+Dependence: partial.
+On: U0093 (YHWH reigns); U0096 (YHWH's anointed king of David's line)
+Reason: The believers' standing against the devil (Eph 6:10-18) is read from its passage, but its pieces are taken from the armour that YHWH puts on when he acts alone (Isa 59:16-17) and that the shoot of Jesse wears (Isa 11:5), with the feet of the one who tells Zion «מָלַךְ אֱלֹהָיִךְ» (Isa 52:7), so that where the armour comes from touches U0093 and U0096.
+
+### U0804. Buried with him, raised with him, made alive with him, seated with him (συνετάφημεν ... συνηγέρθητε ... συνεζωοποίησεν ... συνεκάθισεν); if we died with him we shall live with him, if we endure we shall reign with him
+
+Dependence: strong.
+On: U0590 (Christ seated at the right hand of God, exalted above every power); U0606 (Christ's giving of himself for us and for our sins); U0580 (Eternal life)
+Reason: The entry states its own centre as "what God worked in Christ (Eph 1:20) worked in those in Christ (Eph 2:5-6)": «συνήγειρεν καὶ συνεκάθισεν ἐν τοῖς ἐπουρανίοις» cannot be read without «καθίσας ἐν δεξιᾷ αὐτοῦ ἐν τοῖς ἐπουρανίοις» of U0590, nor Col 3:1 without «οὗ ὁ Χριστός ἐστιν ἐν δεξιᾷ τοῦ θεοῦ καθήμενος»; the dying with him rests on his death for us (U0606), and the living with him touches U0580.
+
+### U0923. A kingdom and priests to God (βασιλεία, ἱερεῖς): the reign of the redeemed
+
+Dependence: strong.
+On: U0606 (Christ's giving of himself for us and for our sins); U0921 (The covenant of YHWH with Israel made at Horeb); U0093 (YHWH reigns)
+Reason: The making of a kingdom and priests is grounded in the ransom, «τῷ ... λύσαντι ἡμᾶς ἐκ τῶν ἁμαρτιῶν ἡμῶν ἐν τῷ αἵματι αὐτοῦ» (Rev 1:5-6) and «ὅτι ἐσφάγης καὶ ἠγόρασας τῷ θεῷ ἐν τῷ αἵματί σου» (5:9-10), which cannot be read without U0606; its title is YHWH's word at Horeb, «מַמְלֶכֶת כֹּהֲנִים» (Exod 19:6), and the entry draws its boundary against the reign of God himself (U0093).
+
+### U0805. We are the circumcision (ἡμεῖς γάρ ἐσμεν ἡ περιτομή): a circumcision not made with hands (περιτομὴ ἀχειροποίητος)
+
+Dependence: none.
+Reason: The circumcision not made with hands (Phil 3:2-7; Col 2:11-13) is read from its own passages and from U0804, beneath which it stands, which is not of the first group.
+
+### U0806. Ye cannot serve God and mammon (οὐ δύνασθε θεῷ δουλεύειν καὶ μαμωνᾷ): greed that is idolatry; whose god is the belly
+
+Dependence: partial.
+On: U0125 (YHWH is one: YHWH alone is God, and there is none beside him); U0162 (YHWH a jealous God, a consuming fire)
+Reason: The rival master, wealth, greed or the belly, is read in its own passages, but the naming of greed as «εἰδωλολατρία» (Col 3:5; Eph 5:5) measures it against the God who alone is to be served and who is jealous of other gods.
+
+### U0807. He which hath begun a good work in you will perform it (ὁ ἐναρξάμενος ἐν ὑμῖν ἔργον ἀγαθὸν ἐπιτελέσει)
+
+Dependence: strong.
+On: U0584 (The calling of God: his choosing and calling, by his own purpose and grace given in Christ Jesus before eternal times, according to election)
+Reason: The entry's open relation is whether it belongs to U0584, and its centre, «ὁ θεὸς γάρ ἐστιν ὁ ἐνεργῶν ἐν ὑμῖν καὶ τὸ θέλειν καὶ τὸ ἐνεργεῖν ὑπὲρ τῆς εὐδοκίας» (Phil 2:13) with the good work begun and completed (1:6), is God's working of his purpose and good pleasure that U0584 holds (Eph 1:5, 9, 11), so that it cannot be placed or read without it.
+
+### U0808. I am strong for all things in the one who empowers me (πάντα ἰσχύω ἐν τῷ ἐνδυναμοῦντί με): learned contentment
+
+Dependence: partial.
+On: U0803 (To the praise of his glory: the glory of God the Father as the end of all)
+Reason: Paul's learned contentment in the one who strengthens him (Phil 4:11-13) reads by itself, but the close, «ὁ δὲ θεός μου πληρώσει πᾶσαν χρείαν ὑμῶν κατὰ τὸ πλοῦτος αὐτοῦ ἐν δόξῃ» (4:19-20), is a passage of U0803.
+
+### U0809. Your fellowship in the gospel (ἡ κοινωνία ὑμῶν εἰς τὸ εὐαγγέλιον): partners and fellow workers
+
+Dependence: none.
+Reason: The fellowship in the gospel, partners and fellow workers (Phil 1:5, 7; 4:14-15; Phlm), is read from its own passages and relations, none of them to a first-group concept.
+
+### U0810. Let this mind be in you, which was also in Christ Jesus (τοῦτο φρονεῖτε ἐν ὑμῖν ὃ καὶ ἐν Χριστῷ Ἰησοῦ)
+
+Dependence: partial.
+On: U0739 (One God the Father and one Lord Jesus Christ); U0851 (I and the Father are one)
+Reason: The mind of humility that looks to others (Phil 2:2-4) reads by itself, but it takes its content from Christ «ὃς ἐν μορφῇ θεοῦ ὑπάρχων οὐχ ἁρπαγμὸν ἡγήσατο τὸ εἶναι ἴσα θεῷ» (2:6-8), which runs on into the name above every name of U0739 (2:9-11) and states the equality with God that U0851 records.
+
+### U0812. What things were gain to me, those I counted loss for Christ (ἅτινα ἦν μοι κέρδη, ταῦτα ἥγημαι διὰ τὸν Χριστὸν ζημίαν)
+
+Dependence: none.
+Reason: Paul's reckoning of gain as loss for the surpassing worth of knowing Christ (Phil 3:7-8) is read from its own passage and from U0810, not of the first group.
+
+### U0813. Whose names are in the book of life (ὧν τὰ ὀνόματα ἐν βίβλῳ ζωῆς)
+
+Dependence: strong.
+On: U0580 (Eternal life: life in the age to come, given in the Son, possessed now, promised and inherited; the tree and the water of life)
+Reason: The unit is agreed beneath U0580, into which the book of life (U0917) was joined, and its passages, «ὧν τὰ ὀνόματα ἐν βίβλῳ ζωῆς» (Phil 4:3) with Rev 3:5; 20:12, 15; 21:27 and YHWH's word «מִי אֲשֶׁר חָטָא־לִי אֶמְחֶנּוּ מִסִּפְרִי» (Exod 32:33), cannot be read without the life that the book records.
+
+### U0814. The enemies of the cross of Christ (οἱ ἐχθροὶ τοῦ σταυροῦ τοῦ Χριστοῦ)
+
+Dependence: none.
+Reason: The enemies of the cross (Phil 3:18-19) are read from their passage as the counter-image of the mind of Christ and the heavenly state, and no relation of the entry is to a first-group concept.
+
+### U0816. Put off the old man, put on the new man (ἀπεκδυσάμενοι τὸν παλαιὸν ἄνθρωπον ... ἐνδυσάμενοι τὸν νέον / τὸν καινὸν ἄνθρωπον), created according to God and renewed after the image of the Creator
+
+Dependence: strong.
+On: U0815 (The invisible God seen and made known in the Son); U0353 (Creation and new creation)
+Reason: The unit is recorded beneath U0815, which holds its central verse, «τὸν νέον τὸν ἀνακαινούμενον εἰς ἐπίγνωσιν κατ’ εἰκόνα τοῦ κτίσαντος αὐτόν» (Col 3:10); the new man "created according to God" (Eph 4:24) cannot be read without the image of the Creator and the new creation.
+
+### U0817. After the tradition of men (κατὰ τὴν παράδοσιν τῶν ἀνθρώπων), and not after Christ; commandments of men (ἐντάλματα / ἐντολαὶ ἀνθρώπων)
+
+Dependence: none.
+Reason: Human tradition and the commandments of men (Col 2:8, 16-23; Titus 1:14) are read from their own passages, grounded in the fullness of Col 2:9-10 (U0793, not of the first group) and in Isa 29:13.
+
+### U0818. Giving thanks to God the Father (εὐχαριστοῦντες τῷ θεῷ πατρί)
+
+Dependence: partial.
+On: U0371 (Light and darkness); U0565 (The Son of God); U0627 (Sonship to God)
+Reason: The constant return of thanks in Colossians reads by itself, but the thanks of Col 1:12-13 are given «τῷ πατρὶ τῷ ἱκανώσαντι ὑμᾶς εἰς τὴν μερίδα τοῦ κλήρου τῶν ἁγίων ἐν τῷ φωτί, ὃς ἐρρύσατο ἡμᾶς ἐκ τῆς ἐξουσίας τοῦ σκότους ... εἰς τὴν βασιλείαν τοῦ υἱοῦ τῆς ἀγάπης αὐτοῦ», which takes up light and darkness, the Son and the inheritance of the children.
+
+### U0819. My child, whom I begot in my bonds (τοῦ ἐμοῦ τέκνου, ὃν ἐγέννησα ἐν τοῖς δεσμοῖς)
+
+Dependence: none.
+Reason: Paul's fatherhood of the one he brought to faith (Phlm 10, 19) is read from Philemon and the places it names; the entry names adoption by God (U0627) only to exclude it as a different idea.
+
+### U0820. Put that on mine account; I will repay it (τοῦτο ἐμοὶ ἐλλόγα ... ἐγὼ ἀποτίσω)
+
+Dependence: none.
+Reason: Paul's pledge to pay what Onesimus owes (Phlm 18-19) is read from Philemon alone, and the entry refuses to make it an image of Christ's act.
