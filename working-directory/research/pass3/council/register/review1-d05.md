@@ -66,3 +66,14 @@ Review: `../reviews/review-1-d05.md`. Date: 2027-01-02.
   1. *Place each psalm by its heading or content within the open range, stating the basis (U0519; the Psalms analyst).* Support: the range is open; Ps 89:39-46 and Ps 74:3-8 speak of events later than Deuteronomy; the superscriptions are part of the received text.
   2. *Place every psalm at the book's position, and treat direction as unsettled where a psalm meets a later book (U0053).* Support: the brief takes the order of writing from the reference of facts, which dates the book, not the psalm.
 - **What would settle it.** A ruling of the standing council on the Psalms within the order of writing, or a fact for single psalms added to the reference of facts by the verification that reads it.
+
+### rv1-d05-007. U0316: whether one shared construction or one shared word makes a link
+
+- **Study.** U0316, YHWH's zeal for his land and his jealousy for Zion (`research/pass3/concepts/U0316/record.md`, section 1, findings 1 and 3; section 5, items 1 and 3; section 9, Q01, Q02).
+- **Passages.** Zech 1:14 «קִנֵּאתִי לִירוּשָׁלִַם וּלְצִיּוֹן» / Joel 2:18 «וַיְקַנֵּא יְהוָה לְאַרְצוֹ»; Ezek 36:5 «אֲשֶׁר נָתְנוּ־אֶת־אַרְצִי לָהֶם לְמוֹרָשָׁה» / Joel 4:2 «וְאֶת־אַרְצִי חִלֵּקוּ».
+- **Matter.** The study queues two links between books as "repetition". The first rests on the verb קנא (Piel) with לְ and YHWH as subject, a construction the study finds in four verses only (Joel 2:18; Ezek 39:25; Zech 1:14; 8:2), with the plea and answer around it; the Zechariah analyst had weighed the same pair and kept it as an observation (Zech.P3.concept.2). The second rests on «אַרְצִי» in YHWH's mouth, with the theme of nations taking the land. The Psalms analyst removed Ps.79.11a>L0 on the ground that a shared stock phrase is not a link.
+- **Options.**
+  1. *Add both links.* Support: the construction is rare (four verses) and stands in the same order of plea, jealousy, pity and answer; in Ezek 36:5 and Joel 4:2 the same first-person claim on the land grounds judgement on the nations.
+  2. *Keep both as observations.* Support: a link joins exact words to exact words with a justification of what the later author means by taking them up; one verb with its preposition, or one word, with a shared theme, may be kinship of idea rather than taking-up; the Zechariah analyst's judgement.
+  3. *Add the first, keep the second as an observation.* Support: the construction of the first is rare; «אַרְצִי» of YHWH is not (Jer 2:7; 16:18; Isa 14:25; Ezek 38:16).
+- **What would settle it.** The analysts who answer the queue of Zechariah and Ezekiel, by reading both contexts; the link family analysts for the measure of shared wording a link needs.

@@ -155,3 +155,53 @@ Items 1 to 6 are sound. Item 1 is the study's main finding and states both sides
 Corrections: 9. Readings added: 2. Register entries: 1.
 
 ---
+
+## U0316. YHWH's zeal for his land and his jealousy for Zion
+
+**What was read.** The record (sections 1-11), `notes-s-U0316.md`, `handed-on.jsonl` (U0316.H01 to H03), the entry (concept-list.md section 67.1, beneath 67, U0162), and the 5 lines of the phase "concept study U0316" in 4 books' queues. In the original, each of the 16 passages with its context, the passages read and set apart, and the construction «קִנֵּא לְ» with YHWH as subject (the four verses the study names); in Rahlfs, every Greek span (Isa 26:11; 63:15; Joel 1:6; 2:17-18; 4:2; Ezek 36:5-6; 39:25; Zech 1:14, 16; 8:2), all of which stand as quoted. Each link the record names was looked up in the books' `pass3/links.jsonl` and `prep/matrix.md`.
+
+The study is exact and well bounded. Its findings are read from the text: the construction, the sequence of jealousy against his own and then for his own (Ezek 16:42 → 39:25; Ps 79:5-6), and the meeting of "my land" with the fire of jealousy in Ezek 36:5-6. It keeps the first hearers of Joel and Zechariah apart from the later disclosure of 2 Cor 11:2, uses no source outside Scripture, and does not decide the speaker of Joel 1:6-7, which the text does not show. Unlike the other studies, it read the Pass 3 links for most books; the two slips below are in Psalms and Isaiah.
+
+### Plainly wrong (corrected)
+
+1. **Section 1, finding 1.** The record says the Greek renders all four verses "with «ζηλόω» and a direct object"; its own quotation of LXX Ezek 39:25 («ζηλώσω διὰ τὸ ὄνομα») and section 3 («ζηλόω διά») show otherwise. Corrected.
+2. **P01, Isa 9:6.** Quoted the first word as the pointed qere «לְמַרְבֵּה»; plain.md has the ketiv «לםרבה». Corrected.
+3. **Section 7, O1, Joel 1:7.** Quoted «תְּאֵנָתִי», a cut within the word that changes its pointing; the WLC has «וּתְאֵנָתִי» (as H03 quotes it). Corrected.
+4. **Section 8, observation 1, Deut 32:9.** Quoted «יְהוָה»; plain.md points the name «יְהֹוָה» there. Corrected.
+5. **P07 and section 5, item 4, and queued line Q03: Ps 79:10 → Joel 2:17.** The record gives the link as held; the Psalms analyst removed Ps.79.11a>L0 as a stock question. Marked, and a correcting line queued on Joel.2.18a.
+6. **Section 5, item 6: Isa.37.30a>L0.** Removed by the Isaiah analyst for direction; the parallel is held from the 2 Kings end (2Kgs.19.29a>P3-L1). Marked.
+7. **Queued line Q01, Zech.1.7b → Joel 2:18.** The line gives only the plea and the answer, which share no words, and no words at the ends of the link. A correcting line gives them (Zech 1:14 «קִנֵּאתִי לִירוּשָׁלִַם וּלְצִיּוֹן» / Joel 2:18 «וַיְקַנֵּא יְהוָה לְאַרְצוֹ»). Marked in section 9.
+8. **Queued line Q02, Ezek.36.5a → Joel 4:2.** The line pairs Ezek 36:5 with the words of Joel 2:18, not of the passage it points to. A correcting line gives the words of the record's own section 5 (Ezek 36:5 «אֲשֶׁר נָתְנוּ־אֶת־אַרְצִי לָהֶם לְמוֹרָשָׁה» / Joel 4:2 «וְאֶת־אַרְצִי חִלֵּקוּ»). Marked in section 9.
+
+Queue lines appended: 4 (zechariah 1, ezekiel 1, joel 1, 2-corinthians 1).
+
+### Left open by the text (readings added)
+
+1. **O6, 2 Cor 11:2 «θεοῦ ζήλῳ».** P16 reads the jealousy as God's own, worked through the apostle. The genitive leaves open that it is Paul's own jealousy, of God's kind: the verb is first person, and he is jealous for a bride he gave to another, Christ. Added with the support for each; queued on 2Cor.11.1a.
+
+### Other findings (register)
+
+1. **rv1-d05-007.** Whether the construction «קִנֵּא לְ» (Q01) or the one word «אַרְצִי» (Q02) is enough for a link between books, where the Zechariah analyst kept the first as an observation.
+
+### Handed-on matters
+
+U0316.H01 to H03 are sound. H01 gathers the entry's three open disagreements and brings the study's evidence without deciding them; its evidence of sequence (Ezek 16:42 → 39:25) bears on them directly. H02 rightly names the passages beyond the entry's books and notes which U0162's entry already holds. H03 answers H-Joel-09 as far as the text allows and says where it stops.
+
+### Count for U0316
+
+Corrections: 8. Readings added: 1. Register entries: 1.
+
+---
+
+## Counts for the review
+
+| Study | Corrections | Readings added | Register entries |
+|---|---|---|---|
+| U0013 | 6 | 2 | 2 |
+| U0036 | 7 | 1 | 1 |
+| U0053 | 5 | 2 | 2 |
+| U0519 | 9 | 2 | 1 |
+| U0316 | 8 | 1 | 1 |
+| Total | 35 | 8 | 7 |
+
+The most serious finding of the review is common to four of the five studies: they tested the links against `prep/matrix.md` and did not read, or did not fully read, the book analysts' actions in `pass3/links.jsonl`, written before the studies. So they call holding links that were removed (chiefly for direction) or re-pointed, and they queue changes already made: in U0013, eleven of its 21 queued changes. The same cause accounts for most corrections in U0036, U0053 and U0519 and two in U0316. For the list and the briefs: the brief of the concept study could require, before any link is called holding or any link change is queued, a lookup of the link's id in both files.
