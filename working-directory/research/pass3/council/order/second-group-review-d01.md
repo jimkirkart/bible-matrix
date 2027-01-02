@@ -173,3 +173,116 @@ Reason: The unit is placed beneath U0094 by a [recorded] relation, but the entry
 Member's judgement: partial.
 Review: confirmed.
 Reason: The calendar of Lev 23 is read as a calendar; the holiness of the convocations and the reason of the booths (Lev 23:43, a passage of U0055) are parts, and the strong dependence lies in the units it contains (U0113, U0114), which are judged in their own right.
+
+## second-group-d04.md
+
+### U0184. The Spirit of YHWH speaking by the anointed
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The unit stands beneath U0096 by a [recorded] relation (U0096 contains it), and the speaker of its one passage, «מְשִׁיחַ אֱלֹהֵי יַעֲקֹב» (2 Sam 23:1), is a passage U0096 includes, so that the word spoken «רוּחַ יְהוָה דִּבֶּר־בִּי» (23:2) is the word of YHWH's anointed.
+
+### U0185. YHWH relents of the evil (נחם על הרעה)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: Its central passages, Jonah 3:10 and 4:2, are passages U0052 includes as the naming of the proclaimed name and its being shown before it is named, and Deut 32:36 is held in U0166's record; the placements beneath U0052 and U0522 are disputed, so the rank rests on the passages.
+
+### U0189. The king as shepherd and leader of YHWH's people
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The unit stands beneath U0103 by an [agreed] relation and beneath U0187 by a [recorded] one, and its name passage, «אַתָּה תִרְעֶה אֶת־עַמִּי» (2 Sam 5:2), is YHWH's shepherding of his own flock through the king he appoints, which U0103 describes "through David chosen from the sheepfolds".
+
+### U0197. YHWH's regret, and his not relenting
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The entry is the tension the text sets between 1 Sam 15:11, 35 and «וְלֹא יִנָּחֵם כִּי לֹא אָדָם הוּא לְהִנָּחֵם» (15:29), and 15:29, a name passage of the unit, is a passage U0280 names for its antithesis of God and man.
+
+### U0198. Ḥesed (חסד): loyal kindness within a bond
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The unit stands beneath U0052 by a [recorded] relation and contains U0418 [agreed], so that YHWH's ḥesed, which the entry holds with man's, cannot be read without them.
+
+### U0201. The sure house
+
+Member's judgement: strong.
+Review: partial.
+Reason: The confirmation on which the unit rests, «וְנֶאְמַן בֵּיתְךָ» (2 Sam 7:16), is the promise to David that U0096 excludes and holds apart in U0025, which is not of the first group; of the first-group passages only 1 Sam 2:35 (in U0096) stands in the entry, and there the sure house is the faithful priest's, with the anointed named only as the one before whom he walks, so the centre is read without a first-group concept.
+
+### U0225. Creation and wisdom in the order of the world
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The unit stands beneath U0001 by an [agreed] relation, and its name passage, «יְהוָה בְּחָכְמָה יָסַד־אָרֶץ» (Prov 3:19), is the Maker's founding of the earth, the idea of U0001 in Proverbs' form.
+
+### U0234. Raising the fallen booth of David
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The raising of David's fallen house (Amos 9:11) is what U0096's description holds, "the king of David's line whom YHWH promises and raises after the judgement of David's house", and the unit stands beneath U0187 by a [recorded] relation; Amos 9:11 itself is not among the passages U0096 includes, against the member's reason, and the placement beneath U0096 is disputed.
+
+### U0235. The nations called by YHWH's name
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: Its one passage, «וְכָל־הַגּוֹיִם אֲשֶׁר־נִקְרָא שְׁמִי עֲלֵיהֶם» (Amos 9:12), is a passage U0051 includes and describes, the name "called over Israel and over the nations he claims".
+
+### U0253. The lot that falls on the one at fault
+
+Member's judgement: strong.
+Review: partial.
+Reason: The centre of the entry, the sailors' lot that falls on Jonah and his confession (Jonah 1:7, 12), is read without a first-group concept, and the entry says "the Jonah text does not say that YHWH directed the lot"; only Prov 16:33 «וּמֵיְהוָה כָּל־מִשְׁפָּטוֹ», a passage of U0252, and the placement beneath U0252 depend on one. That the entry is thin without Prov 16:33 is a question of whether it is a concept, not of its dependence.
+
+### U0258. Visitation of iniquity
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: Its name passage, «רַק אֶתְכֶם יָדַעְתִּי ... עַל־כֵּן אֶפְקֹד עֲלֵיכֶם אֵת כָּל־עֲוֺנֹתֵיכֶם» (Amos 3:2), is the name passage of U0295, whose description makes the election the reason of the visitation.
+
+### U0188. The king under the Torah
+
+Member's judgement: partial.
+Review: confirmed.
+Reason: The unit stands beneath U0187 by a [recorded] relation, but Deut 17:14-15 is not among U0187's passages, and the centre, the law of the king and Solomon's breach of it point by point (Deut 17:16-20; 1 Kgs 10:26-11:4), is read from Deuteronomy and Kings.
+
+### U0200. Building the house: a man's line continued
+
+Member's judgement: partial.
+Review: confirmed.
+Reason: Its own passages (Ruth 4:11-12, with Gen 16:2; 30:3; Deut 25:9) are the building of a man's house by descendants, read without a first-group concept; YHWH's building of a house for the man he chooses reaches U0096 only through U0201 and U0025.
+
+### U0202. The line of Perez to David
+
+Member's judgement: partial.
+Review: confirmed.
+Reason: The genealogy of Ruth 4:12, 17-22 is read within Ruth and Genesis, and the entry excludes kingship as an office; only the later genealogies (Matt 1:1) stand in U0096.
+
+### U0214. Pride brought low and humility given grace: YHWH alone exalted
+
+Member's judgement: partial.
+Review: confirmed.
+Reason: Isa 6:1, Dan 4 and Isa 57:15 stand in U0093 and U0064, but the centre, the pride of man, people and city brought low and the humble given grace (Prov 16:18; Obad 3-4; Jas 4:6), is read without them, and none of its placements is beneath a first-group concept.
+
+### U0254. Justice and righteousness
+
+Member's judgement: partial.
+Review: confirmed.
+Reason: The king who judges in righteousness (Isa 9:6; Jer 23:5, U0096) and YHWH's own justice (Jer 9:23, U0418; Zeph 3:5, U0039) are parts of the entry, but its centre is the justice required of the people and their rulers (Amos 5:7, 24; Mic 6:8; Prov 11:1), read without a first-group concept.
+
+### U0255. YHWH the Maker and Redeemer of the poor
+
+Member's judgement: partial.
+Review: confirmed.
+Reason: The titles "his Maker" (Prov 14:31) and "their Redeemer" (Prov 23:11) touch U0001 and U0366, but U0001 holds the making of heaven and earth and U0366 Isaiah's and the New Testament's Redeemer, not the maker of the poor man or the redeemer who pleads the orphan's field; the centre, YHWH's identifying himself with the poor, is read within Proverbs, and the unit is placed beneath U0091, U0254 and U0437, none of the first group.
