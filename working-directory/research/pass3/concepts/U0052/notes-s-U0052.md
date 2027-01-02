@@ -34,3 +34,28 @@
 - Before writing the record the clone was brought up to date, and the queues were searched for lines naming U0052. One line was found, from the study of U0519 (God who keeps covenant and steadfast love, finished): it links Exod 34:7 to U0519, overlapping U0052. The record of U0519 was read. It holds the Deuteronomic form «שֹׁמֵר הַבְּרִית וְהַחֶסֶד». So the three passages that have the form alone (1 Kgs 8:23; 2 Chr 6:14; Neh 1:5), which had been counted at stage 1, were moved to the boundary and left to U0519. Deut 7:9-10, Dan 9:4 and Neh 9:32 stay counted, because there the form is joined to the repaying, to the compassion and pardons, or to the quotation of the name. The count is now 46 passages in 18 books (1 Kings dropped), 20 of them held by the merged records and 26 not held.
 - record.md was written, with sections 1-13. The passages of section 2 were rendered from the passage files by a script that only formats; every sentence was written by reading.
 - handed-on.jsonl was written, with eight matters (U0052.H1-H8).
+
+## Stage 3: the queue
+
+- 51 lines were appended to the queue.jsonl of 19 books, with phase "concept study U0052": 26 links of passages not held by the merged records, and 25 records of divergent readings and observations (record section 11). The queue files were checked after writing: every line parses and every file ends with a newline. No existing line was changed.
+- No line changes a pass 3 decision. The lines on Joel 4:21 (the removed link Joel.4.18b>L8) and John 1:14 (the link John.1.14a>L0 reclassified as an observation) record the reading only, and John 1:14 is handed on (U0052.H8).
+
+## Stage 4: the reference of facts
+
+- The study uses the dates of 18 books (record section 2) and the fact that the Old Testament books were written before the New (order.canon_fact, 10 signatures).
+- Of the books used, the following have fewer than 10 signatures: Jonah (2), Nahum (3), Joel (5), Lamentations (7), Nehemiah (8) and James (3). The first five were verified and signed earlier today by this analyst under an earlier identifier (s-U0318 or s-U0217), so they were not signed again.
+- James was verified independently and signed (04:10 UTC). The checks:
+  - Jas 1:1, Acts 15:13, 23 and Gal 1:19 were read in SBLGNT.
+  - Josephus, Antiquities 20.9.1 (20.200), was read in Whiston's translation in the library: Festus was dead and Albinus on the road when Ananus had "the brother of Jesus, who was called Christ, whose name was James" stoned.
+  - Eusebius, Church History 2.23 (the martyrdom of James) and 3.25 (the letter among the disputed writings), were read in the NPNF translation in the library.
+  - The range (AD 30-62, tradition) follows from these, and its place in the sequence (first of the New Testament, before Luke, AD 30-64) follows the rule.
+
+## The related concepts still waiting
+
+- The next concept waiting in the order of studies is item 24, U0418 (YHWH's steadfast love that does not end). It is closely related: the entry places U0198 and U0418 beneath this unit, and the name's «רַב־חֶסֶד» and «נֹצֵר חֶסֶד לָאֲלָפִים» stand in its passages (Lam 3:22; Ps 103:17; 136; Isa 54:10). The Psalms' חֶסֶד refrains that this study left to U0198 (H7) bear on it.
+- Item 25, U0279 (YHWH's compassion), is also waiting. Its placement beneath this unit was left open for this study, and it is handed on as H3.
+- Items 27 and 28, U0278 and U0744, and in the second group U0185 and U0198, are waiting as well. Each has a placement handed on (H2, H4, H5, H7).
+
+## Prayer at the close
+
+- 2027-01-02: prayed, with thanks for the name YHWH proclaimed and for his patience, that what was rightly read be kept and what was misread be corrected by those who review it, that the study serve those who will read the name in his word, and for forgiveness of what was done amiss, in the name of Jesus.
