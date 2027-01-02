@@ -6,25 +6,25 @@ This file is kept by the agent that assigns the work of the pass, as the Pass 3 
 
 Selected by the standing council on 2 January 2027, in the files `first-group-d01.md` to `first-group-d12.md` beside this one, each with the passages on which the selection rests. The concepts are taken in the order of the approved list.
 
-1. U0166. Vengeance belongs to YHWH: his judging and repaying: assigned 2027-01-02, study-01
-2. U0013. The covenant (בְּרִית): YHWH binds himself by covenant: assigned 2027-01-02, study-02
-3. U0023. YHWH remembers his covenant: assigned 2027-01-02, study-03
-4. U0921. The covenant of YHWH with Israel made at Horeb: kept by him, transgressed by Israel, renewed: assigned 2027-01-02, study-04
-5. U0535. One Lawgiver and Judge: assigned 2027-01-02, study-05
-6. U0135. The ten words: assigned 2027-01-02, study-06
-7. U0305. The covenant as marriage: YHWH the husband of his people, and her harlotry («אִישִׁי»; «וְאֵרַשְׂתִּיךְ לִי לְעוֹלָם»): assigned 2027-01-02, study-07
-8. U0413. The covenant formula: "they shall be my people, and I will be their God": assigned 2027-01-02, study-08
-9. U0471. The covenant word of the exodus: waiting
-10. U0096. YHWH's anointed king of David's line: "his anointed", the son of David, the Christ: waiting
-11. U0157. YHWH father to David's son: waiting
-12. U0425. "For the sake of David my servant", and the lamp in Jerusalem: waiting
-13. U0606. Christ's giving of himself for us and for our sins: the ransom, the blood of the covenant, redemption: waiting
-14. U0027. God's oath: "By myself have I sworn": waiting
-15. U0021. YHWH as the priests' and Levites' portion and inheritance: waiting
+1. U0166. Vengeance belongs to YHWH: his judging and repaying: assigned 2027-01-02, study-01; finished 2027-01-02
+2. U0013. The covenant (בְּרִית): YHWH binds himself by covenant: assigned 2027-01-02, study-02; finished 2027-01-02
+3. U0023. YHWH remembers his covenant: assigned 2027-01-02, study-03; finished 2027-01-02
+4. U0921. The covenant of YHWH with Israel made at Horeb: kept by him, transgressed by Israel, renewed: assigned 2027-01-02, study-04; finished 2027-01-02
+5. U0535. One Lawgiver and Judge: assigned 2027-01-02, study-05; finished 2027-01-02
+6. U0135. The ten words: assigned 2027-01-02, study-06; finished 2027-01-02
+7. U0305. The covenant as marriage: YHWH the husband of his people, and her harlotry («אִישִׁי»; «וְאֵרַשְׂתִּיךְ לִי לְעוֹלָם»): assigned 2027-01-02, study-07; finished 2027-01-02
+8. U0413. The covenant formula: "they shall be my people, and I will be their God": assigned 2027-01-02, study-08; finished 2027-01-02
+9. U0471. The covenant word of the exodus: assigned 2027-01-02, study-04
+10. U0096. YHWH's anointed king of David's line: "his anointed", the son of David, the Christ: assigned 2027-01-02, study-05
+11. U0157. YHWH father to David's son: assigned 2027-01-02, study-09
+12. U0425. "For the sake of David my servant", and the lamp in Jerusalem: assigned 2027-01-02, study-10
+13. U0606. Christ's giving of himself for us and for our sins: the ransom, the blood of the covenant, redemption: assigned 2027-01-02, study-11
+14. U0027. God's oath: "By myself have I sworn": assigned 2027-01-02, study-02
+15. U0021. YHWH as the priests' and Levites' portion and inheritance: assigned 2027-01-02, study-12
 16. U0022. The blessing of YHWH that no curse can reverse: waiting
 17. U0824. I will have mercy, and not sacrifice (Ἔλεος θέλω καὶ οὐ θυσίαν): waiting
 18. U0036. YHWH with his people and his chosen servant: "I will be with you": waiting
-19. U0039. YHWH dwelling in the midst of his people: "that I may dwell among them": waiting
+19. U0039. YHWH dwelling in the midst of his people: "that I may dwell among them": assigned 2027-01-02, study-08
 20. U0106. YHWH sees, searches, tests and weighs the heart: waiting
 21. U0583. The temple of God and the spiritual house: God dwelling in his people: waiting
 22. U0051. The name of YHWH: waiting
@@ -84,7 +84,7 @@ Selected by the standing council on 2 January 2027, in the files `first-group-d0
 76. U0590. Christ seated at the right hand of God, exalted above every power: waiting
 77. U0785. Emmanuel, God with us (Ἐμμανουήλ, μεθ’ ἡμῶν ὁ θεός): waiting
 78. U0565. The Son of God: the Father and the Son: waiting
-79. U0217. The judgement of God, and of Christ, according to works: waiting
+79. U0217. The judgement of God, and of Christ, according to works: assigned 2027-01-02, study-01
 80. U0739. One God the Father and one Lord Jesus Christ (εἷς θεὸς ὁ πατήρ ... καὶ εἷς κύριος Ἰησοῦς Χριστός); every tongue confesses that Jesus Christ is Lord, to the glory of God the Father: waiting
 81. U0675. The Father who sent the Son (and the Spirit of his Son): waiting
 82. U0815. The invisible God seen and made known in the Son: waiting
@@ -112,6 +112,14 @@ The members judged these undecided because the text leaves unclear who speaks. T
 
 - U0037. The messenger of YHWH, and the seeing of God
 - U0490. The one sent by YHWH of hosts
+
+## Concepts of later groups taken up by an analyst
+
+Each of these was taken up by the analyst named, under the paragraph of the Pass 3 instructions that lets an analyst who finishes a study take up next a waiting concept on which the reading just done bears directly. Each is removed from the group in which it would otherwise stand.
+
+- U0519. God who keeps covenant and steadfast love, and remembers his covenant: assigned 2027-01-02, study-03, taken up by s-U0023, which found that the entry contains U0023 and shares Luke 1:72-73 and the wording of Deut 7:9 with it
+- U0163. No image: YHWH heard, not seen: assigned 2027-01-02, study-06, taken up by s-U0135, whose reading of Deut 4:9-24 and 5:4-26 is the scene and the wording of U0163's passages
+- U0306. Harlotry as unfaithfulness to YHWH: assigned 2027-01-02, study-07, taken up by s-U0305, which contains it [agreed] and whose passages were almost all read in that study
 
 ## The second group
 
