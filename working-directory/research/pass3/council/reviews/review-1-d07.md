@@ -138,3 +138,59 @@ All five are sound.
 Corrections 0; readings added 1; register entries 0.
 
 ---
+
+## U0426. The kingdom torn from the king and given to his servant
+
+### What I read
+
+- **The study.** The entry (concept-list.md 4.4.7). The record, the notes and the five handed-on matters (U0426.H1-H5). The 23 queue lines of phase "concept study U0426" in seven books.
+- **In Hebrew:**
+  - 1 Sam 15:27-28; 28:17;
+  - 2 Sam 3:10; 7:15;
+  - 1 Kgs 11:11, 26, 30-31, 34-35; 12:15, 24; 14:8;
+  - 2 Kgs 2:12; 17:21;
+  - 1 Chr 10:14; 12:24; 2 Chr 10:15; 13:6;
+  - Hos 2:2; 8:4; Isa 7:17; Prov 23:21; Esth 1:19.
+- **In Rahlfs:** 1 Kgdms 15:27-28; 3 Kgdms 11:11, 32, 34, 39 (absent, as the record says); 4 Kgdms 17:21; Sir 47:21, 23.
+- **Links.** The matrix links the record rests on: 1Kgs.11.29a>L0 and L1, 1Sam.28.15a>L0 and Acts.13.16b>L4.
+
+### How the study stands
+
+- **Quotations.** Every Hebrew, Greek and Aramaic-free quotation I checked stands in the text as given. I did not check the Targum quotations against the library copies.
+- **Variants.** The Greek variants are reported accurately: Saul seizing Samuel's robe at 15:27; «δύο σκῆπτρα» at 3 Kgdms 11:32; 11:39 absent; «ὅτι πλὴν Ισραηλ» at 17:21.
+- **The order of the books.** The record keeps to the reference. It notes that Hosea and Ezekiel stand before Kings, so they speak of the event and do not take up the Kings account as text. That is exactly the care the instructions ask for.
+- **Outside readings.** Josephus and Sirach are recorded as outside readings, with their tier, and the Greek of Josephus is marked "citation needed".
+- **The queued link 1 Kgs 11:11 → 1 Sam 15:28.** It points from the later text to the earlier. Its exact words share the verb, the object, «מֵעָלֶיךָ» and the giving to another. It is sound.
+- **The concept-link lines.** They name exact spans and their basis, and the Saul lines are marked as subject to H1.
+
+### Plainly wrong (corrected)
+
+1. **Record section 2, "Count".** The record says "Twenty-three passages are counted. Seven of them concern Saul". The notes repeat "the seven Saul passages". But ten passages concern Saul:
+   - nos. 1-4 (1 Samuel);
+   - nos. 5-7 (2 Samuel);
+   - nos. 17-18 (1 Chronicles);
+   - no. 23 (Acts 13:21-22).
+
+   These are the ten the study's own H1 lists, and the queue marks their eleven lines as subject to H1. I added a marked correction below the count. The total of 23 is unchanged, and no queue line is affected.
+
+### Left open by the text (reading added)
+
+None.
+
+### Other findings (dispute register)
+
+1. **rv1-d07-003.** The queued link 1 Kgs 11:26 → 1 Kgs 11:11 joins the two verses by the one common noun עֶבֶד. The study declines to link on one shared verb or root elsewhere (2 Sam 12:8 with 1 Sam 15:28; 2 Chr 10:15 with 1 Chr 10:14). The identification of the servant is made by 11:31, which is already linked to 11:11. Whether this link should stand, or be recorded as an observation, is for other members.
+
+### Handed-on matters
+
+All five are sound and properly framed.
+- **H1.** Whether Saul's case belongs to the concept. It is a true matter for the list: the sentence form is shared word for word, and 2 Sam 7:15 names the comparison.
+- **H2 and H3.** Readings the text leaves open.
+- **H4.** The division undone (Hos 2:2; Isa 11:13; Ezek 37:22). A possible missing concept, with its alternatives.
+- **H5.** Daniel's kingdoms and Matt 21:43. A possible broader concept, recorded as observations, not links, because the wording does not show dependence.
+
+### Count for U0426
+
+Corrections 1; readings added 0; register entries 1.
+
+---

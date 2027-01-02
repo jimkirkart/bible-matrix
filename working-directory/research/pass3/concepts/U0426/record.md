@@ -75,6 +75,8 @@ Within a book, passages are taken in the book's order. Where a passage takes up 
 
 **Count.** Twenty-three passages are counted. Seven of them concern Saul. The entry names 1 Kings only, so whether Saul's case belongs to this concept is handed on (H1). The passages of the reversal (Hos 2:2; Ezek 37:15-24) and of foreign kingdoms (Daniel) are observations (section 12; H4, H5).
 
+> **Corrected in review 1 by d07, 2027-01-02.** The number of Saul passages is ten, not seven. They are passages 1-7 (1 Samuel 4, 2 Samuel 3), 17 and 18 (1 Chr 10:13-14; 12:24) and 23 (Acts 13:21-22). Every one of them concerns Saul's kingdom taken and given to David, and all ten are listed under U0426.H1, whose passages are exactly these ten with 1 Kgs 11:11 and 11:29-31. The queue already marks the eleven lines of these ten passages as subject to H1 (1 Sam 15:23 and 15:27-28 have a line each), so no queue line is changed. The total of twenty-three is unchanged.
+
 ### 1 Samuel (from 1050 BC)
 
 **1. 1 Sam 13:13-14 (1Sam.13.13a). Named: Saul's kingdom will not stand; another is appointed.**

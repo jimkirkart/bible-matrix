@@ -47,3 +47,22 @@ Entries marked **for the list** concern whether the concept holds as the list st
   - g02's view: the two are related but distinct.
   - On U0343, g04 itself noted that U0343 is a promised ruler "with goings out from of old, great to the ends of the earth" (Mic 5:1, 3). That is more than the office of 2 Sam 5:2.
 - **What would settle it.** The standing council's reading of the passages named, under the entry's two open disagreements. Any change to the list goes to the project director.
+
+### rv1-d07-003. U0426: the queued link 1 Kgs 11:26 → 1 Kgs 11:11 rests on one common noun
+
+- **Study.** U0426, The kingdom torn from the king and given to his servant. See record section 7, item 6, and section 11, item 2. The line is queued in `1-kings/queue.jsonl` on 1Kgs.11.26a.
+- **Passages.** 1 Kgs 11:11, 26-28; compare 2 Sam 12:8 with 1 Sam 15:28, which the study sets aside.
+- **Matter.** The study queues a new link, with kind repetition and certainty probable:
+  - from 1 Kgs 11:26 «עֶבֶד לִשְׁלֹמֹה וַיָּרֶם יָד בַּמֶּלֶךְ»;
+  - to 1 Kgs 11:11 «וּנְתַתִּיהָ לְעַבְדֶּךָ».
+
+  The two ends share only the noun עֶבֶד, which is common. Elsewhere the study declines to link on a single shared word: it sets aside 2 Sam 12:8 with 1 Sam 15:28 because they share "one verb", and 2 Chr 10:15 with 1 Chr 10:14 because they share "one root". The question is whether this link should stand.
+- **Option 1: the link stands (the study).**
+  - The narrator introduces Jeroboam by that noun at once after YHWH's sentence "I will give it to your servant" (11:11). Only the account of Hadad and Rezon (11:14-25) comes between.
+  - The narrator then gives the reason he "lifted a hand" (11:27-28) and the prophecy that names him the receiver (11:29-31).
+  - 2 Chr 13:6 «יָרָבְעָם בֶּן־נְבָט עֶבֶד שְׁלֹמֹה» takes up the same designation, and 2Chr.13.4a>L2 links it to 1 Kgs 11:26.
+- **Option 2: an observation, not a link.**
+  - Jeroboam's title is the ordinary designation of a royal official.
+  - The identification of the servant of 11:11 with Jeroboam is made by 11:31 «וְנָתַתִּי לְךָ», which is already linked to 11:11 (1Kgs.11.29a>L0).
+  - The relation is one the reader perceives from the narrative order. The wording, one common noun, does not demonstrate it. The matrix rules say that such a relation is recorded as an observation.
+- **What would settle it.** The standing council's reading of 1 Kgs 11:11-31 as a whole, under "Links" and the matrix rule on observations. The link family analysts' practice for within-book repetition on a single designation also bears on it.
