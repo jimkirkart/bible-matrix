@@ -13,6 +13,7 @@ I took up this study directly after U0412; the notes give the reason. It is a st
     - Ezek 16:59, Ketiv ועשית, Qere וְעָשִׂ֥יתִי;
     - Ezek 37:22, Ketiv יהיה, Qere יִֽהְיוּ.
   - Jer 33:8, an observation, has Ketiv לכול, Qere לְכָל.
+  - Corrected in review 3 by d01, 2027-01-02: Ezek 37:22 is not in a counted passage. The counted passage is Ezek 37:26-28 (passage 13); 37:22 stands in the context it cites (37:24-25 are named, 37:22 is not). In the counted passages the OSHB marks one Ketiv, at Ezek 16:59. Earlier wording kept above: "In the counted passages there are two", with Ezek 37:22 as the second. Reason: the OSHB XML marks `x-ketiv` at Jer 33:8, Ezek 16:59 and Ezek 37:22 among the verses named here, and none in the other counted verses. No queue line is affected.
   - Omissions within a quotation are marked " ... ".
 - **Greek New Testament:** SBLGNT, quoted with its variation marks where they stand within the span. The readings of the marks are from the SBLGNT apparatus in the project library (`raw.githubusercontent.com/LogosBible/SBLGNT/master/data/sblgntapp/text/`).
 - **Greek Old Testament:**
@@ -116,6 +117,7 @@ Each entry gives the passage, the test it meets, the words as the edition prints
 21. **Heb 10:26-31** (named (test 1c)). 10:29 «τὸ αἷμα τῆς διαθήκης κοινὸν ἡγησάμενος ἐν ᾧ ἡγιάσθη» (SBLGNT). Of the one who has trampled the Son of God and counted common the blood of the covenant by which he was sanctified: the covenant in the blood of the Son (10:19, 29). [held by the merged record: Heb.10.26b]
 22. **Heb 12:18-24** (named (test 1a, 1c)). 12:24 «καὶ διαθήκης νέας μεσίτῃ Ἰησοῦ, καὶ αἵματι ῥαντισμοῦ κρεῖττον λαλοῦντι παρὰ τὸν Ἅβελ» (SBLGNT). You have not come to the mountain that burned (Sinai) but to Mount Zion, and to Jesus the mediator of a new covenant, and to the sprinkled blood that speaks better than Abel. [held by the merged record: Heb.12.18b]
 23. **Heb 13:20-21** (named (test 1b, 1c)). 13:20 «ἐν αἵματι διαθήκης αἰωνίου, τὸν κύριον ἡμῶν Ἰησοῦν» (SBLGNT). The God of peace who brought up from the dead the great shepherd of the sheep by the blood of an eternal covenant, our Lord Jesus. [held by the merged record: Heb.13.20a] Hand-on: U0408.H7.
+    - Corrected in review 3 by d01, 2027-01-02: Heb 13:20 meets test 1c, and it does not meet test 1b as the notes state it. Test 1b asks for a covenant "between YHWH and his people in the time of their restoration after judgement" which "YHWH says he will make, establish or give", or in which the people are joined to him. Heb 13:20-21 names «ἐν αἵματι διαθήκης αἰωνίου» in a blessing; it names no restoration after judgement and no making, establishing or joining. The word αἰώνιος alone is not test 1b, as section 3 itself says of «בְּרִית עוֹלָם». Earlier wording kept above: "(named (test 1b, 1c))". The passage stays counted, by test 1c (the blood is that of «τὸν κύριον ἡμῶν Ἰησοῦν»). The count is unchanged, and no queue line is affected (the passage is held by Heb.P3.C.009).
 
 ### 1 Corinthians (AD 53-55; position 52)
 
@@ -281,6 +283,11 @@ Each link was looked up in the matrix, in the book's `pass3/links.jsonl` (in eve
   - (a) The everlasting covenant is the covenant with David opened to all who come. Support: «חַסְדֵי דָוִד הַנֶּאֱמָנִים», and the links to 2 Sam 23:5 and 7:15.
   - (b) It is the covenant of the restoration that Ezekiel joins to David (37:24-26), and so this unit's.
 - **D5. Heb 9:16-17: covenant or testament** (U0408.H5). «ὅπου γὰρ διαθήκη, θάνατον ἀνάγκη φέρεσθαι τοῦ διαθεμένου». The sense is undecided in Heb.P3.WS.025, and the entry leaves it open.
+- **D6. Who is addressed in Isa 59:21** (passage 3). Added in review 3 by d01, 2027-01-02. The covenant is «בְּרִיתִי אוֹתָם», with them, in the plural. Its content is spoken to one addressee in the singular: «רוּחִי אֲשֶׁר עָלֶיךָ וּדְבָרַי אֲשֶׁר־שַׂמְתִּי בְּפִיךָ לֹא־יָמוּשׁוּ מִפִּיךָ וּמִפִּי זַרְעֲךָ». The text does not say who the "you" is. Readings:
+  - (a) The people of 59:20, «וּלְשָׁבֵי פֶשַׁע בְּיַעֲקֹב», addressed as one, with its seed after it. Support: «אוֹתָם» names them, and the promise runs to «זַרְעֲךָ וּמִפִּי זֶרַע זַרְעֲךָ», the generations of a people.
+  - (b) One figure, on whom the Spirit rests and in whose mouth YHWH has put his words: the servant or the anointed speaker. Support: the change from «אוֹתָם» to «עָלֶיךָ»; Isa 42:1 «נָתַתִּי רוּחִי עָלָיו»; 51:16 «וָאָשִׂים דְּבָרַי בְּפִיךָ»; 61:1 «רוּחַ אֲדֹנָי יְהוִה עָלָי».
+  - (c) The Redeemer who comes to Zion (59:20 «וּבָא לְצִיּוֹן גּוֹאֵל»). Support: he is the one figure named in the verse before. Against it, the Redeemer is YHWH's own coming in 59:16-20, and YHWH is the speaker of 59:21.
+  - The count does not turn on it, since the covenant is with «אוֹתָם» on every reading (test 1b). It bears on what the covenant gives, and on Rom 11:26-27, which quotes only «καὶ αὕτη αὐτοῖς ἡ παρ’ ἐμοῦ διαθήκη» and joins Isa 27:9 in place of the rest.
 
 ## 9. Textual notes gathered
 
@@ -290,6 +297,8 @@ Each link was looked up in the matrix, in the book's `pass3/links.jsonl` (in eve
 - «συντελέσω ἐπὶ τὸν οἶκον» for «διαθήσομαι τῷ οἴκῳ»;
 - «ἐποίησα» for «διεθέμην»;
 - «διδοὺς νόμους μου ... ἐπιγράψω» for «διδοὺς δώσω νόμους μου ... γράψω».
+
+- Corrected in review 3 by d01, 2027-01-02: Heb 8:8-10 differs from Rahlfs in more than these three places. Heb 8:8, 9 and 10 each read «λέγει κύριος» where Rahlfs Jer 38:31, 32 and 33 read φησιν κυριος (CCAT, as my conversion prints it, without accents; Swete also «φησὶν Κύριος»). Heb 8:8 also reads «καὶ ἐπὶ τὸν οἶκον Ἰούδα» for και τω οικω ιουδα, which goes with the first difference listed, and Heb 8:9 writes «κἀγὼ» for και εγω. Earlier wording kept above: "Heb 8:8-10 differs from Rahlfs in three places". Reason: the SBLGNT and the CCAT text read side by side. The comparison bears on which Greek Hebrews follows, and Hebrews still agrees with the Greek against the MT at 31:32 (section 7). No queue line is affected.
 
 Heb 10:16 sets «ἐπὶ καρδίας αὐτῶν» before «ἐπὶ ⸂τὴν διάνοιαν⸃ αὐτῶν». Heb 10:17 adds «καὶ τῶν ἀνομιῶν αὐτῶν». The apparatus gives «μνησθήσομαι WH Treg NA28 ] μνησθῶ RP».
 
@@ -325,6 +334,15 @@ This shows that "everlasting covenant" did not by itself mark the new covenant.
 **Jubilees 1:22-23** (held only in R. H. Charles's English translation, so weighed as such): "I will circumcise the foreskin of their heart and the foreskin of the heart of their seed, and I will create in them a holy spirit". This is the inward gift without the word covenant.
 
 I read no Targum, Philo, Josephus or Church father for this unit, and make no claim on them. Citation needed: Targum Jonathan on Jer 31:31-34 and Ezek 36:26.
+
+- Corrected in review 3 by d01, 2027-01-02. The library's index lists Targum Jonathan on Jeremiah 31 (`sources/www.sefaria.org/api/texts/Targum_Jonathan_on_Jeremiah.31/index.json`), downloaded 2027-01-02 03:23, before this study was begun (08:16). So "citation needed" was not true of Jer 31:31-34. Targum Jonathan on Ezekiel 11 and 36 and on Jeremiah 32 entered the library at 08:55, after the study was finished (08:24), and I bring them up to date under d10 rule 7. The earlier wording is kept above. I read the Aramaic (Mikraot Gedolot, public domain; compared after Unicode normalisation with the tags removed). Outside readings of tier 5, usage only and never Scripture:
+  - Jer 31:31 «קַיָמָא חַדְתָּא», the new covenant, with «וְאֶגְזַר», the verb of cutting a decree or covenant.
+  - Jer 31:32 «וַאֲנָא אִתְרְעֵיתִי בְהוֹן» for MT «וְאָנֹכִי בָּעַלְתִּי בָם»: "and I took pleasure in them". This is a third rendering beside MT and the Greek «ἠμέλησα». It bears on the matter already handed on (H-U0921-09; U0305.M5) and closes nothing.
+  - Jer 31:33 «אֶתֵּן יַת אוֹרַיְתִי בִּמְעֵיהוֹן וְעַל לִבְּהוֹן אֶכְתְּבִינָא», the law within and on the heart, as the MT. It bears on D1 (H8) only as a witness that the Aramaic keeps «אוֹרַיְתִי».
+  - Jer 31:34 «לְמִדַע דַחַלְתִּי», "to know the fear of me", for «יֵדְעוּ אוֹתִי».
+  - Jer 32:39 «לִבָּא חַד וְאוֹרַח חַד», agreeing with MT «לֵב אֶחָד וְדֶרֶךְ אֶחָד» against the Greek «καρδίαν ἑτέραν» (section 9). It is a witness to the Hebrew as the MT reads it, and it is not the critical edition or Qumran text for which "citation needed" stands in section 9.
+  - Ezek 36:26 «לֵב דָחֵיל וְרוּחַ דְחִילָא» ("a fearing heart and a fearing spirit") for «לֵב חָדָשׁ וְרוּחַ חֲדָשָׁה», and Ezek 11:19 «לֵב דְחִיל וְרוּחַ דְחִילָא» for «לֵב אֶחָד וְרוּחַ חֲדָשָׁה»; Ezek 36:26 «לִבָּא דְרַשִׁיעָא דְהוּא תַקִיף כְּאַבְנָא» ("the wicked heart that is hard as stone") for «לֵב הָאֶבֶן»; Ezek 36:27 «רוּחַ קוּדְשִׁי», "my holy spirit", for «רוּחִי». These bear on the border with U0409 (H6) and on the Greek's «καρδίαν ἑτέραν» at Ezek 11:19, and close nothing.
+  - "Citation needed" stands for the Damascus Document, DJD and the Göttingen Septuagint, none of which the index lists. No queue line is affected.
 
 ## 11. The matrix tested, and the changes queued
 
@@ -404,6 +422,7 @@ These lines stand or fall with hand-ons:
 - **H8.** Letter and Spirit (D1).
 - **H9.** Galatians 3:15-17 and 4:24 (entry, open disagreement 3a).
 - **H10.** The direction of the links between Ezekiel and Jeremiah, books that overlap.
+  - Corrected in review 3 by d01, 2027-01-02: U0408.H10 quotes Jer 32:1 as «בשנת הָעֲשִׂרִית לְצִדְקִיָּהוּ». «בשנת» is the Ketiv, and the OSHB gives the Qere «בַּשָּׁנָה». Under d07 R5 the Qere is marked: «בשנת» (Qere «בַּשָּׁנָה») «הָעֲשִׂרִית לְצִדְקִיָּהוּ». The hand-on itself is not changed, and this note serves for it. No queue line is affected.
 
 Open disagreement 2 of the entry (the Levites, and Jer 33:14-26 not in the Greek) is already handed on at U0412.H2 and U0412.H3, with Jer.P3.H-07 and H-08. I add nothing to it.
 

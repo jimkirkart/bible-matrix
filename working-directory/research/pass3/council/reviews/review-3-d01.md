@@ -167,3 +167,50 @@ None.
 H1-H5 are sound. H1 carries the entry's open disagreement on U0004. H2 is a real bound: the Includes give the first hearers' rest "with Deut 12:9", and Hebrews says Joshua did not give it (4:8) where Josh 21:44 says YHWH gave rest. H3 hands on the Books. H4 joins U0063.H5 and does not repeat it. H5 leaves the direction unsettled where the books overlap. One handed-on line (H3) carries the misquotation corrected above. The correction in the record serves for it.
 
 **Count for U0105:** corrections 3; readings added 1; register entries 0.
+
+---
+
+## U0408. The new and everlasting covenant
+
+**What I read.**
+- The entry (concept list 4.6, with 4.6.2 and the twelve open disagreements), and the entries of U0409 (65.3) and U0013 (for its Includes of Isaiah's covenant forms).
+- `concepts/U0408/record.md` (31 passages, sections 1-13), `notes-s-U0408.md` and `handed-on.jsonl` (H1-H10), in full.
+- The 11 queue lines of phase "concept study U0408" (isaiah 4, ezekiel 2, and one each in luke, 1-corinthians, romans, matthew and mark).
+- The merged records Jer.P3.concept.04, Ezek.concept.20, Heb.P3.C.009 and 2Cor.CO4 (passages and passage ids), and the link records the record names (Ezek.L.new.30, 31; 1Cor.11.23b>L3, L4 removed; Heb.13.20a>L1 removed; Ezek.11.17b>L1 "direction undetermined"; Jer.32.39a>P3-L2; Isa.55.1a>P3-L1; 2Cor.3.1a>L3 corrected). Each stands as the record says.
+- In Hebrew, with context: Isa 24:5; 42:1, 6; 49:8; 51:16; 54:7-10; 55:1-5; 56:1-8; 59:16-21; 61:1, 4-9; Jer 24:5-7; 31:31-34; 32:1, 37-41; 33:8; 50:4-5; Ezek 11:17-20; 16:59-63; 34:23-31; 36:24-28; 37:21-28; Exod 31:16. The OSHB XML for every Ketiv in the counted verses.
+- In Greek: Luke 22:19-20; Heb 7:20-22; 8:1-13; 9:1-22; 10:11-18, 26-31; 12:18-24; 13:20-21; 1 Cor 11:23-26; 2 Cor 3:1-18; Rom 11:25-27; Matt 26:26-29; Mark 14:22-25; the SBLGNT apparatus at Matt 26:28, Mark 14:24, Luke 22:19-20, Heb 7:22 and 10:17. In Rahlfs (CCAT) and Swete: Jer 38:31-34; 39:39-40; 27:5; Ezek 11:19; 16:60; 34:25; 36:26; 37:26; Isa 27:9; 54:10; 55:3; 59:20-21; Sir 17:12; 44:18. Jubilees 1:23 in Charles's English (the apocrypha branch).
+- Targum Jonathan on Jer 31, 32 and Ezek 11, 36 (library; see correction 4).
+
+The Hebrew and Greek quotations stand in the edition, with the SBLGNT marks kept where they stand within a span. The readings ascribed to Swete against Rahlfs at Jer 38:33-34 and Ezek 34:25 are as the two texts print them. Every queued span lies within its passage. The record keeps what the first hearers could understand (section 4, "What was spoken") apart from what the New Testament says was fulfilled, and it draws no direction between the overlapping books of Ezekiel and Jeremiah, though the texts' own dates would favour one (H10). The count adds up: 26 named and 5 described, of which 20 are held by merged records and 11 are queued. The signature on Hebrews is in the reference.
+
+### Plainly wrong (corrected)
+
+1. **The header: a Ketiv placed in a counted passage where none stands.** The header said that the counted passages hold two Ketiv, Ezek 16:59 and 37:22. Ezek 37:22 is not in a counted passage: the study counts Ezek 37:26-28. The OSHB marks one Ketiv in the counted verses, at Ezek 16:59. Corrected and marked. No queue line is affected.
+2. **Heb 13:20 (passage 23): counted by a test it does not meet.** The record gave "test 1b, 1c". Test 1b asks for a covenant in the restoration after judgement, which YHWH says he will make, establish or give, or in which the people are joined to him. Heb 13:20-21 is a blessing that names «ἐν αἵματι διαθήκης αἰωνίου» and none of these. The word αἰώνιος alone is not 1b, as the record's own section 3 says of «בְּרִית עוֹלָם». The passage stays counted by 1c. The count is unchanged, and no queue line is affected (it is held by Heb.P3.C.009).
+3. **Section 9: Heb 8:8-10 said to differ from Rahlfs "in three places".** It differs in more. Heb 8:8, 9 and 10 read «λέγει κύριος» where Rahlfs Jer 38:31-33 reads φησιν κυριος (so Swete, «φησὶν Κύριος»). Heb 8:8 has «καὶ ἐπὶ τὸν οἶκον Ἰούδα», and 8:9 has «κἀγὼ». Corrected and marked. The record's point, that Hebrews follows the Greek at 31:32, stands.
+4. **Section 10: a source said not to be held that the library holds.** The record marked Targum Jonathan on Jer 31:31-34 "citation needed". The index lists it, downloaded at 03:23 that day, before the study began at 08:16. The Targum on Ezekiel 11 and 36 and on Jeremiah 32 entered at 08:55, after the study, and I brought them up to date under d10 rule 7. I read the Aramaic and recorded what it shows as tier-5 usage: «קַיָמָא חַדְתָּא» (Jer 31:31); «וַאֲנָא אִתְרְעֵיתִי בְהוֹן» for «בָּעַלְתִּי בָם» (31:32), a third rendering beside MT and the Greek, bearing on the matter already handed on (H-U0921-09); «לְמִדַע דַחַלְתִּי» (31:34); «לִבָּא חַד» at Jer 32:39, with the MT against the Greek «καρδίαν ἑτέραν»; and at Ezek 11:19 and 36:26-27 the fearing heart, the wicked heart "hard as stone", and «רוּחַ קוּדְשִׁי» (bearing on H6). The earlier wording is kept. No queue line is affected.
+5. **U0408.H10: a Ketiv quoted without its Qere.** The hand-on quotes Jer 32:1 «בשנת הָעֲשִׂרִית לְצִדְקִיָּהוּ». «בשנת» is the Ketiv, with Qere «בַּשָּׁנָה» (d07 R5). I added the correction in the record at section 13. The hand-on itself is not changed, and the record's note serves for it. No queue line is affected.
+
+### Left open by the text (readings added)
+
+1. **D6. Who is addressed in Isa 59:21** (passage 3). The covenant is «בְּרִיתִי אוֹתָם», but what it gives is spoken to one "you": «רוּחִי אֲשֶׁר עָלֶיךָ וּדְבָרַי אֲשֶׁר־שַׂמְתִּי בְּפִיךָ». The "you" may be the people of 59:20, addressed as one, with its seed after it. It may be one figure with the Spirit upon him and YHWH's words in his mouth (42:1; 51:16; 61:1). Or it may be the Redeemer of 59:20. I recorded all three with their support. The count does not turn on it (the covenant is «אוֹתָם» on every reading). It bears on what Rom 11:27 leaves out when it quotes the verse.
+
+### Other findings (dispute register)
+
+- **rv3-d01-004.** Test 1b says that "YHWH says he will make, establish or give" the covenant, "or the people are joined to him in it". Isa 54:10, 59:21 and Rom 11:27, counted by it, have none of these. The question is whether that sentence is part of the test.
+- **rv3-d01-005.** Isa 56:4-6, «וּמַחֲזִיקִים בִּבְרִיתִי» with «הַנִּלְוִים עַל־יְהוָה» and «מְקַבֵּץ נִדְחֵי יִשְׂרָאֵל», meets the words of test 1b. The study does not weigh it, although U0013's Includes list it beside the four Isaiah passages the study counts. It may instead be Sinai's covenant, kept by the sabbath, and so excluded.
+- **rv3-d01-006.** Six lines whose place the study itself hands on (Isa 55:3 with D4; Matt 26:28 and Mark 14:24, H2; Luke 22:20, H3; Ezek 11:19-20 and 36:26-27, H6) are queued, not held. This is to be decided with rv3-d01-003.
+
+### Under the later rules
+
+Under the rules of review 2, the study would change in these ways:
+- The six lines of rv3-d01-006 would be held, each naming its matter (R2-d07 rule 3). For Ezekiel 11 and 36 this follows also from R2-d07 rule 1: U0409's placement beneath U0408 is only disputed ("named here, not placed"), so the passages are linked by what their own words show, and whether words without «בְּרִית» show this concept is the open matter H6.
+- The Isaiah lines on 54:10, 59:21 and 61:8 and the Romans line would stand under R2-d07 rule 5 while the widening of the Books waits on jim (H1), unless rv3-d01-004 is decided for option 2.
+- R2-d07 rule 6 (events told as past as a basis for direction) does not decide H10. The dates there are headings of the words (Ezek 8:1; Jer 32:1), which d07 R2 of review 1 already counts as a basis. The study weighed them and handed the matter on.
+- The containment rule (d01 rule 5, in force in review 1) changes nothing. The queued passages that show U0554 (Matt 26:28; Rom 11:27) or U0608 (the cup-words) name the covenant in their own words, which is what U0408 adds.
+
+### Handed-on matters
+
+H1-H10 are sound. Each quotes its passages as the edition prints them, apart from the Ketiv of H10 (correction 5), and each states its options with support and what would settle them. None is closed in the record. H1 hands on the Books, with the near passages. It should be read with U0013's Includes, which list the same Isaiah covenant texts and Isa 56:4-6 (rv3-d01-005). H2 and H3 rest on the apparatus as the library prints it. H4 and H5 carry the entry's open disagreements 3b and Heb.P3.WS.025. H6 rightly leaves U0409's placement to the council. H7 gives the wording at both ends for the links not made. H10 gives the texts' own dates without closing the direction. The analyst's report, in these notes, of two lapses in its own U0412 is for the reviewer of U0412 and is not tested here.
+
+**Count for U0408:** corrections 5; readings added 1; register entries 3.
