@@ -456,3 +456,59 @@ Reason: The passages are Paul's exhortation on the mind of Christ (Phil 2:2-8), 
 
 Not selected.
 Reason: The passages are Paul's account of counting gain as loss (Phil 3:7-8), not God's own statement.
+
+### U0813. Whose names are in the book of life (ὧν τὰ ὀνόματα ἐν βίβλῳ ζωῆς)
+
+Selected.
+Passages:
+- Exod 32:33 (WLC): «וַיֹּאמֶר יְהוָה אֶל־מֹשֶׁה מִי אֲשֶׁר חָטָא־לִי אֶמְחֶנּוּ מִסִּפְרִי», "And YHWH said to Moses, Whoever has sinned against me, him I will blot out of my book".
+- Rev 3:5 (SBLGNT): «καὶ οὐ μὴ ἐξαλείψω τὸ ὄνομα αὐτοῦ ἐκ τῆς βίβλου τῆς ζωῆς, καὶ ὁμολογήσω τὸ ὄνομα αὐτοῦ ἐνώπιον τοῦ πατρός μου», "and I will not blot his name out of the book of life, and I will confess his name before my Father".
+Reason: Exod 32:33 and Rev 3:5, named as passages of the concept (d11, section 34), are God's own word to Moses and the risen Christ's word to the church, each stating on what ground He keeps or blots a name from His book; Phil 4:3 itself is Paul's word and states the idea only once.
+
+### U0814. The enemies of the cross of Christ (οἱ ἐχθροὶ τοῦ σταυροῦ τοῦ Χριστοῦ)
+
+Not selected.
+Reason: The passages are Paul's description of the enemies of the cross (Phil 1:28; 3:18-19), not God's own statement.
+
+### U0815. The invisible God seen and made known in the Son
+
+Selected.
+Passages:
+- John 14:9-10 (SBLGNT): «ὁ ἑωρακὼς ἐμὲ ἑώρακεν τὸν πατέρα ... τὰ ῥήματα ἃ ἐγὼ λέγω ὑμῖν ἀπ’ ἐμαυτοῦ οὐ λαλῶ, ὁ δὲ πατὴρ ἐν ἐμοὶ μένων ποιεῖ τὰ ἔργα αὐτοῦ», "he who has seen me has seen the Father ... the words that I say to you I do not speak from myself, but the Father who dwells in me does his works"; John 12:45: «καὶ ὁ θεωρῶν ἐμὲ θεωρεῖ τὸν πέμψαντά με», "and he who beholds me beholds the one who sent me".
+- Exod 33:20 (WLC): «לֹא תוּכַל לִרְאֹת אֶת־פָּנָי כִּי לֹא־יִרְאַנִי הָאָדָם וָחָי», "You cannot see my face, for man shall not see me and live" (named in John.P3.concept.02).
+Reason: The John part of the concept is Jesus' own declaration, spoken directly to his disciples and to the crowd, of who he is and who the Father is, with the text's own statement that his words are the Father's (John 14:10; 12:49), set against God's own word that no man sees His face and lives (Exod 33:20); Col 1:15 and John 1:18 are the apostle's and the evangelist's words and do not bear the selection.
+
+### U0816. Put off the old man, put on the new man (ἀπεκδυσάμενοι τὸν παλαιὸν ἄνθρωπον ... ἐνδυσάμενοι τὸν νέον / τὸν καινὸν ἄνθρωπον), created according to God and renewed after the image of the Creator
+
+Not selected.
+Reason: The passages are Paul's commands to put off the old man and put on the new (Eph 4:22-32; Col 3:5-14); the image after which man is renewed takes up Gen 1:26-27, but the concept's words are Paul's commands to believers, not God's declaration of who He is or why He acts.
+
+### U0817. After the tradition of men (κατὰ τὴν παράδοσιν τῶν ἀνθρώπων), and not after Christ; commandments of men (ἐντάλματα / ἐντολαὶ ἀνθρώπων)
+
+Not selected.
+Reason: The passages are Paul's warnings against human tradition (Col 2:8-23; Titus 1:14-16), which take from God's word in Isa 29:13 only its phrase for the commandments of men, not what God declares there of why He acts (29:14).
+
+### U0818. Giving thanks to God the Father (εὐχαριστοῦντες τῷ θεῷ πατρί)
+
+Not selected.
+Reason: The passages are Paul's thanksgiving and his commands to give thanks (Col 1:3, 12; 3:15-17), words addressed to God, not God's own statement.
+
+### U0819. My child, whom I begot in my bonds (τοῦ ἐμοῦ τέκνου, ὃν ἐγέννησα ἐν τοῖς δεσμοῖς)
+
+Not selected.
+Reason: The passages are Paul's words on Onesimus as his child (Phlm 10, 19), not God's own statement.
+
+### U0820. Put that on mine account; I will repay it (τοῦτο ἐμοὶ ἐλλόγα ... ἐγὼ ἀποτίσω)
+
+Not selected.
+Reason: The passage is Paul's pledge to pay Onesimus's debt (Phlm 18-19), not God's own statement.
+
+### U0821. Once ... but now: the former life before Christ and the change God has made, remembered as the ground of conduct; for we too were once ...
+
+Not selected.
+Reason: The passages are the apostles' contrast of the former life and the present (Phlm 11; Titus 3:3-5; Eph 2; Col 1:21-22), words about God's saving act and not God's own declaration.
+
+### U0822. In time past to thee unprofitable, but now profitable to thee and to me (τόν ποτέ σοι ἄχρηστον νυνὶ δὲ σοὶ καὶ ἐμοὶ εὔχρηστον)
+
+Not selected.
+Reason: The passages are Paul's words on Onesimus made useful (Phlm 11, 13), not God's own statement.
