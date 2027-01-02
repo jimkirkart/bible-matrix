@@ -2,7 +2,7 @@
 
 Standing council, Pass 3, phase 4, "Review of the concept studies". Member d10, 2027-01-02. Assignment: `tools/council/review1-d10.md`. I took part in writing none of the four studies reviewed here.
 
-Each study was tested against the text, the concept study brief (`instructions/pass3/BRIEF-concept-study.md`) and the specification of meaning. I read its entry in `council/concept-list.md`, its record, notes and `handed-on.jsonl`, and its lines in the books' `queue.jsonl`. I read the passages it counts in the original (SBLGNT, WLC with OSHB, and CCAT Rahlfs for the Greek Old Testament), and enough of the passages it set aside to judge where its boundary falls. A script of my own in `/home/user/scratch/council-g10/rv1/` located every quoted span «...» of each record and each queued line in the compact texts and in CCAT Rahlfs, and listed the spans it could not find. A second script checked that the verse of each queued concept link lies within its matrix passage. These scripts locate and print only. Every judgement below is made by reading.
+Each study was tested against the text, the concept study brief (`instructions/pass3/BRIEF-concept-study.md`) and the specification of meaning. I read its entry in `council/concept-list.md`, its record, notes and `handed-on.jsonl`, and its lines in the books' `queue.jsonl`. I read the passages it counts in the original (SBLGNT, WLC with OSHB, and CCAT Rahlfs for the Greek Old Testament), and enough of the passages it set aside to judge where its boundary falls. A script of my own in `/home/user/scratch/council-g10/rv1/` located every quoted span «...» of each record and each queued line in the compact texts and in CCAT Rahlfs, and listed the spans it could not find. A second script checked that the verse of each queued concept link lies within its matrix passage. From U0163 on, a third compared the pointing and accents of each span with the edition, and a fourth printed each matrix link a study names with its Pass 3 state in the books' `links.jsonl`. These scripts locate and print only. Every judgement below is made by reading.
 
 Findings are given under the three headings of the assignment. Each correction is marked in the study's record with the words "Corrected in review 1 by d10", the date and the reason. Each divergent reading added is marked "Added in review 1 by d10". Register entries are in `council/register/review1-d10.md`.
 
@@ -100,3 +100,43 @@ None. The study already records the readings the text leaves open (D01-D09). I f
 I read all seven (U0163.H01-H07), and all are sound. H02 (for the list, the Books field) is borne out by the passages counted. H01 rests on the wording the study quotes (Exod 20:3-5, where «לָהֶם» has no nearer noun than the images and the other gods). H04 and H05 put the boundary questions rightly. The text does not settle them, and the study does not claim it does. H06 rests on an exact point of Greek wording (εἶδος in LXX Num 12:8, not Deut 4:12), which I confirmed in Rahlfs. H07 is a textual matter that the library cannot settle, as the study says.
 
 **Count for U0163:** corrections 5 (the two pointing corrections counted as one); readings added 0; register entries 1.
+
+---
+
+## 4. U0424. The condition: "if your sons keep their way, to walk before me"
+
+**What I read.** The entry (concept list section 4.4.5, beneath U0025), with the places where the list names U0424 under U0025, U0412 and U0425. I read the whole of record.md (sections 1-13), notes-s-U0424.md, the six matters of handed-on.jsonl, the 17 lines with phase "concept study U0424", and the merged book record 1Kgs.P3.concept.03. In the original I read the 23 counted passages, with their contexts: Ps 89:20-38, 50; 132:11-18; Jer 17:19-27; 22:1-9, 24-30; 33:14-26; 36:29-31; 1 Kgs 2:1-4; 3:14; 6:11-13; 8:22-26, 34; 9:1-9; 11:9-13, 29-39; 14:7-10; 2 Kgs 21:7-8; 1 Chr 17:11-14; 22:11-13; 28:5-9; 2 Chr 6:16; 7:17-22; 33:7-8. Of the earlier texts and the passages set aside, I read 2 Sam 7:10, 12-16 and Isa 7:9. In Rahlfs I read Ps 88:31-34; 131:12; 3 Kgdms 2:3-4; 3:14; 6:10-15; 8:25; 9:4-7; 11:38-40; 12:24a, g-n, t (the addition searched for David's name, and Ahijah's oracle read); 14:21-31 (no 14:1-20 stands); 4 Kgdms 21:8; 2 Chr 7:18; and Isa 7:9. I read the Pass 3 state of every matrix link the study names in the books' `links.jsonl`. I did not re-read Josephus or the Psalms of Solomon beyond checking that the Greek spans of the latter stand in CCAT.
+
+**General judgement.** This is a careful study. It keeps the word recorded in 2 Sam 7, which has no condition on the throne, apart from the conditional citations of it in Kings. It does not harmonise the two, and it hands the question to the council with the three readings the text supports (D1, H1). It separates the condition from the lamp (U0425) by the speeches that hold both. It reads Jer 33:17 only as the counter-text. It orders Psalms, Jeremiah and Kings by the reference and draws no link between books that overlap. It signed the four facts it used that lacked ten signatures. Its quotations stand in the edition, with one exception of pointing, corrected below. Four things are plainly wrong. The most serious is in section 7: it names links that do not carry the words it says they carry. As a result, the one verse on which the entry's second disagreement turns (1 Chr 28:7) has no link to the promise it reports.
+
+### Plainly wrong (corrected)
+
+1. **Section 7, no. 9: links named for words they do not join, and a missing link.** The study says 1 Chr 28:7 takes up "2 Sam 7:13 / 1 Chr 17:12" by 1Chr.28.6a>L1-L2. Those links join 28:6 «אֲנִי אֶהְיֶה־לּוֹ לְאָב» to 1 Chr 17:13 and 2 Sam 7:14, as the matrix notes show and as the 1 Chronicles line already queued on the passage sets their later end. The words of 28:7, «וַהֲכִינוֹתִי אֶת־מַלְכוּתוֹ», stand word for word in 1 Chr 17:11 and no link carries them. *Changed:* a correction note in section 7 (also covering passage 18). I queued a link 1Chr.28.6a → 1Chr.17.10a (back-reference, probable) in 1-chronicles/queue.jsonl. Its direction follows from the text: David reports the words as said to him («וַיֹּאמֶר לִי», 28:6).
+2. **Passage 22: a removed link stated as holding.** The record says 2Chr.7.19a>L3 (→ Jer 22:6) "was read and holds, Chronicles being later than Jeremiah". The 2 Chronicles analyst removed it in Pass 3 and kept it as an observation, because the form comes to Chronicles from 1 Kgs 9:8-9 and Deut 29:23-25. The wording of 2 Chr 7:22 bears the removal out: it follows 1 Kgs 9:9, with the exodus clause, where Jer 22:9 has «בְּרִית יְהוָה» and no exodus clause. The study names the other removals of the same book (2Chr.7.17a>L2, L3) but missed this one. *Changed:* a correction note. No queued line depends on it.
+3. **Section 1: "the only other record" of a conditional word to David.** The study says Ps 132:12 is the only record of such a word besides the Kings citations. But 1 Chr 28:6-7 is David's own report of a word said to him, with the condition «אִם־יֶחֱזַק». The study itself counts it (passage 18) and cites it so in D1 (a). *Changed:* a correction note.
+4. **Passage 14: a quotation whose pointing differs from the edition.** 1 Kgs 11:39 «וַאֲעַנֶּה» stands for the edition's «וַאעַנֶּה». *Changed:* the quotation follows the edition, with its note.
+
+### Left open by the text (readings added)
+
+1. **D6. Which word 2 Kgs 21:7-8 recalls, and what its "only if" governs.** The study reads 2 Kgs 21:8 as the narrator widening the restriction of 1 Kgs 8:25 to Israel in the land (passage 16; section 7, no. 6). The wording supports two other readings as well. One is YHWH's answer to Solomon: 2 Kgs 21:7 takes up 1 Kgs 9:3 (the house and the name for ever), and 21:8 «מִן־הָאֲדָמָה אֲשֶׁר נָתַתִּי לַאֲבוֹתָם» matches 9:7, where the land already depends on "you and your sons". The other is the word to David about Israel's place (2 Sam 7:10 «וְלֹא־יֹסִיפוּ»), though that one is weakly supported. The link the study queued on «רַק אִם־יִשְׁמְרוּ» stands on any of the three.
+
+### Other findings (register)
+
+1. **rv1-d10-004.** The LXX (Rahlfs) has no 1 Kgs 11:39 and no 14:1-20, and section 9 does not say so. D2 (a) and U0424.H2 rest partly on 11:39 "not all the days", and passage 15 stands in 14:7-10.
+
+### Its handed-on matters
+
+I read all six (U0424.H1-H6), and all are sound. H1 and H3 carry the entry's two open disagreements with the passages and the exact wording on each side, and they ask the council for the reading the entry itself requests. H2 is sound, with the note of rv1-d10-004. H4 (the entry's Books and Includes narrower than the text) is borne out by the passages counted. I located the wording it names (for example «רַק אִם־יִשְׁמְרוּ» in 1 Kgs 8:25, 2 Kgs 21:8, 2 Chr 6:16 and 33:8, and in no other place). Because it concerns the list, its change goes to the project director. H5 rightly leaves the boundary open, and the three concept-link lines that depend on it say so. H6 is rightly left as an observation: the shared wording is one root, and Rahlfs at Isa 7:9 («οὐδὲ μὴ συνῆτε») does not keep it. The study's queued lines are sound. Each span stands exactly in the edition, and each concept link's verse lies within its passage. The new link 2Kgs.21.7a → 1Kgs.8.25a joins the exact words «רַק אִם־יִשְׁמְרוּ». Its direction is argued from the text (21:7 names the word said "to David and to Solomon his son"), not from the reference, where 1 and 2 Kings share one range.
+
+**Count for U0424:** corrections 4; readings added 1; register entries 1.
+
+---
+
+## Counts
+
+| Study | Corrections | Readings added | Register entries |
+|---|---|---|---|
+| U0606 | 4 | 1 | 1 (rv1-d10-001) |
+| U0413 | 2 | 1 | 1 (rv1-d10-002) |
+| U0163 | 5 | 0 | 1 (rv1-d10-003) |
+| U0424 | 4 | 1 | 1 (rv1-d10-004) |
