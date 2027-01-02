@@ -79,3 +79,7 @@ After reading the assignment, the brief, the Pass 3 instructions, the specificat
 
 - Counted: 13 (P01-P13). Boundary: 10 (B01-B10). Set apart and near: as in record section 5. Observations: O01-O11. Readings left open: D01-D07. Handed on: H01-H09.
 - Stage 1, reading and record: commit after this note.
+- Stage 2, queue: 21 lines appended (u119/genq.py copies the spans from the record and judges nothing).
+  - 11 concept links: exodus 1, numbers 5, deuteronomy 3, joshua 2.
+  - 10 held lines: numbers 1, deuteronomy 2, psalms 1, ecclesiastes 1, luke 1, acts 2, 1-timothy 1, hebrews 1.
+  - Every queue file touched was validated as JSON. No other line was changed.
