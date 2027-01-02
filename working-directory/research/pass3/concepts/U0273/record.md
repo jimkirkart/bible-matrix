@@ -57,6 +57,13 @@ A passage within an account or prophecy is linked for its own words (d02 rule 3;
 
 P8's "held" is by the Joel record, which holds Joel.4.18b for 4:18 and 4:20; the entry excludes 4:18 and includes 4:20.
 
+*Decided in review 3 by d10, 2027-01-02 (rv3-d06-006):* **P9 (Jer 31:38-40) is held at the boundary** with H1 and D8, neither counted nor set apart (option 2). The concept link queued on Jer.31.38a is held by an appended line in jeremiah/queue.jsonl.
+- First, the count rests on a reading the text leaves open. On D8 (a) the city rebuilt is holy; on D8 (b) the holiness is said of the valley and fields, and the city's holiness only by extension. A count that turns on an open reading stands at the boundary (decisions-review2-d07, rule 3).
+- Second, on either reading the passage's own words lack what the entry's Description and the council's limit name (d05, question 9). They have no Zion, no mountain, no dwelling, and no strangers: «לֹא־יִנָּתֵשׁ וְלֹא־יֵהָרֵס» answers YHWH's own plucking up and overthrowing (31:28), not a profanation by strangers. So the passage belongs only on the reading of T2 that admits a restoring "whether or not the exclusion of strangers is stated". That reading reaches beyond the limit, as the bound handed on in H1 does (decisions-review2-d07, rule 5; d08, rule 6 (c); decisions-review3-d10, rule 1).
+- The passages with «הַר קָדְשִׁי» in a restoring that the study holds in C1 (Isa 27:13; Ezek 20:40; Jer 31:23) have more of the Description than Jer 31:40, and they are held. The same measure is applied to both (decisions-review1-d04, R4).
+- Option 3 is not taken. U0064 counts the verse as holiness derived from YHWH («קֹדֶשׁ לַיהוָה»), and the two concepts overlap without a containment (d08 rule 7). So whether the verse is also U0273's is not settled by U0064's count; it waits on H1 and D8.
+- The counts become 9 passages counted, with 53 passage ids held. H8 names Jeremiah only if H1 and D8 are decided for the count. The earlier wording is kept above.
+
 ### Part B. Passages counted apart
 
 None. U0273 contains no other concept.
@@ -233,6 +240,7 @@ Jer 31:40 has no matrix link bearing on this concept from its side; the matrix h
     - the sentence begins with the list of those places.
   - Rahlfs (Jer 38:40) has «ἁγίασμα τῷ κυρίῳ καὶ οὐκέτι οὐ μὴ ἐκλίπῃ καὶ οὐ μὴ καθαιρεθῇ ἕως τοῦ αἰῶνος», with singular verbs and without the valley of corpses and ashes. It does not decide the matter.
   - On (a), P9 says that the city rebuilt is holy. On (b), it says that the unclean places around the city are made holy, and it states Jerusalem's own holiness only by extension. P9's count and the concept link queued on Jer.31.38a rest on this reading, and on the bound in register entry rv3-d06-006. Nothing is queued by this reading itself.
+  - *Decided in review 3 by d10, 2027-01-02 (rv3-d06-006):* D8 is handed on (U0273.H11), and P9 is held at the boundary until it and H1 are decided (note after the table of Part A).
 
 ---
 

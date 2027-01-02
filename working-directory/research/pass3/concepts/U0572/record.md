@@ -125,6 +125,7 @@ A concept link is queued for every counted passage not held (section 11).
     - «הַדּוֹר אַתֶּם רְאוּ דְבַר־יְהוָה» (2:31).
     - "O generation", addressed in rebuke, with the people's refusal «רַדְנוּ לוֹא־נָבוֹא עוֹד אֵלֶיךָ».
     - LXX lacks «הַדּוֹר אַתֶּם» (D2). There is no adjective of reproach; the rebuke is the sentence's own.
+    - *Decided in review 3 by d10, 2027-01-02 (rv3-d06-003):* set aside, as the test stands (option 1). T2 counts a generation "called" evil, adulterous, sinful, faithless, crooked, perverse, rebellious or "of his wrath", and the record itself says that no word of reproach is joined to «הַדּוֹר» here. The passage meets neither T1 (the forms the test names are «הַדּוֹר הַזֶּה» and «הַדּוֹר זוּ») nor T3 (no sentence bound to the generation in 2:29-31). It fails on every reading, so it is set apart and no hold is needed (decisions-review2-d07, rule 3, last sentence). The council does not widen T2 to "described in a verb" to keep it (decisions-review2-d07, rule 4), and the study sets Judg 2:10 aside on the same ground (observation 2). The two stay together as observations for U0572.H5. If the council, deciding H5, widens the test to a generation described by its deeds, both are to be read again by that measure. The concept link queued on Jer.2.29a is withdrawn by an appended line in jeremiah/queue.jsonl; the hold line for H5 is answered by it. The earlier wording is kept above.
 11. **Jer.7.29a** (Jer 7:29). Not held. T2, T3.
     - «כִּי מָאַס יְהוָה וַיִּטֹּשׁ אֶת־דּוֹר עֶבְרָתוֹ»;
     - LXX «ὅτι ἀπεδοκίμασεν κύριος καὶ ἀπώσατο τὴν γενεὰν τὴν ποιοῦσαν ταῦτα».
@@ -232,6 +233,7 @@ If the council decides that the concept reaches a passage, its link is made; if 
 **Counted passages that meet a test only weakly:**
 - Ps.12.7a: «הַדּוֹר זוּ» may be a kind of men (D4).
 - Jer.2.29a: it has no word of reproach joined to «הַדּוֹר»; the reproach is in the sentence.
+- *Decided in review 3 by d10, 2027-01-02 (rv3-d06-003):* Jer 2:29-31 is set aside (note at passage 10). The count becomes 30 passages counted (9 in the Old Testament, Jeremiah 1), with Ps 12:8 undetermined. The earlier wording is kept above.
 - Phil.2.14a: the generation is not Israel (H4).
 
 **Considered and not counted** (section 12):

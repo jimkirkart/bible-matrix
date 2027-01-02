@@ -124,3 +124,94 @@ Rules of the earlier reviews applied as they stand: decisions-review2-d07, rule 
 - **Changed.** `concepts/U0061/record.md`: a note in section 5. No queue line is needed.
 
 **Register review3-d03:** 7 entries decided. Three carry recommendations for jim: rv3-d03-001 (the Includes of U0060), rv3-d03-004 (with U0564.H2) and rv3-d03-006 (Neh 10:31, with HO-U0061-03). Nothing was handed on as a matter of meaning: no entry of this register turned on a reading that the text leaves open.
+
+---
+
+## Register review3-d06 (member d06; studies U0094, U0572, U0443, U0637, U0273)
+
+### rv3-d06-001. U0094: Jer 49:3 counted on a reading of «מַלְכָּם» that the text leaves open
+
+- **Decision.** Option 2; not closed (decisions-review2-d07, rule 3). Jer 49:3 stands at the boundary, neither counted nor set apart, and its concept link is held. The reading is handed on as U0094.H9, to be decided with the Jeremiah referent record Jer.P3.ref.10.
+- **Reason.** The text admits both readings, each with its wording.
+  - *For the god:* 48:7 says the same sentence of Chemosh («וְיָצָא כמיש בַּגּוֹלָה כֹּהֲנָיו וְשָׂרָיו»), and 49:3 has «כֹּהֲנָיו». The Greek reads «Μελχομ» (Rahlfs 30:17, 19), and 1 Kgs 11:5, 33 name «מִלְכֹּם» the god of the Ammonites.
+  - *For the king:* the fixed edition points «מַלְכָּם», "their king". Amos 1:15, the words Jeremiah takes up (Jer.49.3a>L0), has «מַלְכָּם» go into exile «הוּא וְשָׂרָיו», a king with his princes. I read the Greek of Amos 1:15 in the CCAT text, «καὶ πορεύσονται οἱ βασιλεῖς αὐτῆς ἐν αἰχμαλωσίᾳ οἱ ἱερεῖς αὐτῶν καὶ οἱ ἄρχοντες αὐτῶν», so priests stand beside human kings and do not alone make the one who goes a god.
+  - A book record that states one referent does not close a reading the text leaves open (decisions-review1-d01, rule 1). The study's own notes list Jer 49:1, 3 among the passages held on an unsettled reading, and the count now agrees with them.
+  - The link Jer.49.3a>L0 to Amos 1:15 stands on the run of words shared at both ends, whichever the reading. Only its justification states one reading as settled, and the Jeremiah analyst is asked to record it as open.
+- **Changed.**
+  - `concepts/U0094/record.md`: notes at passage 35, at section 8 (n) and at the count. The count becomes 40 counted and 7 held.
+  - `concepts/U0094/handed-on.jsonl`: U0094.H9.
+  - Queue: `jeremiah`, Jer.49.3a (the U0094 link held) and Jer.49.1a (the referent record and the justification of Jer.P3.L.201 to record the reading as open).
+
+### rv3-d06-002. U0094: links reported as standing whose wording is one name or a stock comparison
+
+- **Decision.** A distinction within the four, under rule 5 and the rule on links of reviews 1 and 2. It is not the register's option 3.
+  - Exod 18:11 → 15:11 and Exod 15:11 → 9:14 are observations.
+  - Mic 7:18 → Exod 15:11 and Jer 50:2 → Isa 46:1 stand.
+- **Reason.**
+  - *Exod 18:11 → 15:11.* The two verses share no word but «יְהוָה». The gods are «אֵלִם» in one and «הָאֱלֹהִים» in the other; the comparison is «כָמֹכָה» in one and «מִן» in the other. The matrix argument itself says the connection rests on theme, and a shared claim is an observation.
+  - *Exod 15:11 → 9:14.* The ends share the comparison «כָּמוֹ» with a suffix, the stock form of the claim that none is like YHWH (the study's own section 12 lists 1 Sam 2:2; Ps 35:10; 71:19; 113:5; Deut 33:26). Within the plagues the claim stands also at 8:6 «כִּי־אֵין כַּיהוָה אֱלֹהֵינוּ», so the wording does not point to 9:14 alone.
+  - *Mic 7:18 → Exod 15:11.* The stock question «מִי־אֵל כָּמוֹךָ» is joined in the same prayer by other words of the Song: the wonders of the going out from Egypt (7:15 «כִּימֵי צֵאתְךָ מֵאֶרֶץ מִצְרָיִם אַרְאֶנּוּ נִפְלָאוֹת», with 15:11 «עֹשֵׂה פֶלֶא») and the depths of the sea (7:19 «בִּמְצֻלוֹת יָם», with 15:5 «יָרְדוּ בִמְצוֹלֹת»). These marks are themselves words of the earlier passage, and taken together they stand only there (decisions-review2-d08, rule 1). The Micah analyst's reason already names them.
+  - *Jer 50:2 → Isa 46:1.* The register's statement that the one shared word is the name is not quite right. The ends share «בֵּל» and the idols brought low, «הֹבִישׁוּ עֲצַבֶּיהָ» / «הָיוּ עֲצַבֵּיהֶם». Outside Jeremiah, Bel is named only at Isa 46:1, and the name with the idols stands at these two places only, on the same matter, Babylon's gods brought down at its fall. By rule 5 the name is a mark, and with the second word the wording points to the one earlier passage. The book record's justification names only Bel, so it is to be restated.
+  - Direction: Isaiah (740-681 BC) and Jeremiah (from 605 BC) do not overlap in the reference of facts. Micah and Exodus do not overlap either.
+- **Changed.**
+  - `concepts/U0094/record.md`: a note at section 7, before the observations. The table's words "stands" are to be read with it.
+  - Queue: `exodus`, Exod.18.10b and Exod.15.11a (each to be recorded as an observation in the re-reading); `jeremiah`, Jer.50.2a (the justification to name both words).
+  - No line is needed for Micah.
+
+### rv3-d06-003. U0572: Jer 2:29-31 counted under T2, whose wording it does not have
+
+- **Decision.** Option 1. Jer 2:29-31 is set aside as the test stands, and recorded as an observation with Judg 2:10 for U0572.H5. The concept link is withdrawn by an appended line.
+- **Reason.**
+  - T2 counts a generation "called" by a word of reproach. The record says itself that no word of reproach is joined to «הַדּוֹר» in 2:31.
+  - The passage meets neither T1 (whose forms are «הַדּוֹר הַזֶּה» and «הַדּוֹר זוּ») nor T3. So it fails on every reading, is set apart, and needs no hold (decisions-review2-d07, rule 3).
+  - Option 2 would widen the test to save a count (rule 4).
+  - Option 3 would leave to H5 a passage that fails the study's own tests whatever H5 decides. If the council, deciding H5, widens T2 to a generation described by its deeds, Jer 2:31 and Judg 2:10 are to be read again by that measure, and the record says so.
+- **Changed.**
+  - `concepts/U0572/record.md`: notes at passage 10 and at the list of weak counts. The count becomes 30 counted, with Ps 12:8 undetermined.
+  - Queue: `jeremiah`, Jer.2.29a.
+
+### rv3-d06-004. U0443: test T1 applied to Luke 17:32 and to Jude 23
+
+- **Decision.** Option 1, with the true ground stated (decisions-review2-d07, rule 4).
+  - Luke.17.31a stays linked, as a block of the speech that names the concept (decisions-review2-d11, S7).
+  - Jude 23 stays at the boundary with H11, on the open reading of its fire.
+  - No queue line changes.
+- **Reason.**
+  - Jesus' one speech of Luke 17:22-37 names Sodom and its overthrow at 17:29, «ᾗ δὲ ἡμέρᾳ ἐξῆλθεν Λὼτ ἀπὸ Σοδόμων, ἔβρεξεν πῦρ καὶ θεῖον». In the block of 17:31-33, 17:32 «μνημονεύετε τῆς γυναικὸς Λώτ» names one who perished in that overthrow (Gen 19:26 «וַתַּבֵּט אִשְׁתּוֹ מֵאַחֲרָיו וַתְּהִי נְצִיב מֶלַח»; held link Luke.17.31a>L0). She is set before the disciples as the example of turning back (17:31).
+  - So T1's "plainly meant by the words of their overthrow" is met in the block, with the speech (decisions-review1-d07, R3). T1 is met per block, as S7 directs, and the queued span stands in the block.
+  - Jude 22-23 stands in the charge of 20-23, not in the examples of 5-7. Whether its fire is the eternal fire of verse 7 or the burning of Zech 3:2 and Amos 4:11 («כְּאוּד מֻצָּל מִשְׂרֵפָה», itself said after the overthrow of Sodom) is a reading the text leaves open. That, and not only the absence of Sodom's name, is the ground.
+  - Because the entry names Jude 23, it stays in the record at the boundary and is not dropped (decisions-review2-d08, rule 6 (a)). H11 is sound and is not decided here.
+- **Changed.** `concepts/U0443/record.md`: notes at P16 and at Jude 23.
+
+### rv3-d06-005. U0637: Job 15 and 20 held on open readings, while the record's own bound would set them apart on every reading
+
+- **Decision.** Option 2, under rule 4. Job 20:26-29 and Job 15:20-23, 30 stay held, naming H1 as well as D4 and D5. Section 1's sentence on "for ever" and the angels' gloom is to be read as the question of H1, not as a settled bound. H2 is joined to H1 and decided after it (U0637.H6).
+- **Reason.**
+  - On the bound as section 1 states it, the Job passages would fail on every reading. But the record itself keeps that bound open (H-a; H1: whether "for ever" and the other words of Jude 13 bound the concept).
+  - The angels' gloom goes with the same question, since the Description joins it to Jude 13 in one sentence.
+  - Setting the passages apart now would decide H1 by the back door, and a link is held while the reach of the concept is in question (decisions-review2-d11, S5).
+  - If H1 is decided for the bound, the Job passages are set apart on every reading, and H2 falls away for them. If it is decided against, they wait on D4 and D5.
+  - This differs from rv3-d05-006 (U0635, another member's). There, what the passage fails is the study's own T2, which is not before the council.
+- **Changed.**
+  - `concepts/U0637/record.md`: notes at section 1 and at H-b and H-c.
+  - `concepts/U0637/handed-on.jsonl`: H6.
+  - Queue: `job`, Job.20.24a, Job.15.20a and Job.15.27a (each held line names H1 beside H2).
+
+### rv3-d06-006. U0273: Jer 31:40 counted, with its link unheld, outside the Books, on a test wider than the Description
+
+- **Decision.** Option 2, under decisions-review2-d07 rules 3 and 5 and rule 1.
+  - P9 (Jer 31:38-40) is held at the boundary with H1 and D8, and its concept link is held by an appended line.
+  - D8 is handed on as U0273.H11.
+  - H8 names Jeremiah only if H1 and D8 are decided for the count.
+  - The U0064 and U0040 lines on the passage are not touched.
+- **Reason.**
+  - The count rests on a reading the text leaves open (D8, added in the review). On (a) the city rebuilt is holy. On (b) the holiness is said of the valley and fields, and the city's holiness only by extension.
+  - On either reading the passage names no Zion, no mountain, no dwelling and no strangers. «לֹא־יִנָּתֵשׁ וְלֹא־יֵהָרֵס» answers YHWH's own plucking up and overthrowing (31:28), not a profanation by strangers. So the passage belongs only on the reading of T2 that admits a restoring "whether or not the exclusion of strangers is stated". That reading reaches beyond the limit the council decided (d05, question 9), which is the bound handed on in H1.
+  - The passages of C1 with «הַר קָדְשִׁי» in a restoring (Isa 27:13; Ezek 20:40; Jer 31:23) have more of the Description and are held, and the same measure is applied to both (decisions-review1-d04, R4).
+  - Option 3 is not taken. U0064 and U0273 overlap without a containment, so U0064's count does not decide whether the verse is also U0273's (decisions-review2-d08, rule 7).
+- **Changed.**
+  - `concepts/U0273/record.md`: notes after the table of Part A and at D8. The count becomes 9 counted, with 53 passage ids held.
+  - `concepts/U0273/handed-on.jsonl`: U0273.H11.
+  - Queue: `jeremiah`, Jer.31.38a.
+
+**Register review3-d06:** 6 entries decided. Matters of meaning handed on: U0094.H9 (Jer 49:3 «מַלְכָּם»), U0273.H11 (Jer 31:40, with H1), and U0637.H6 (H2 joined to H1). None of these entries changes the concept list, so none carries a recommendation for jim; rv3-d06-006 bears on U0273.H8 (the Books), which is already for jim.
