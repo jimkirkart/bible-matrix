@@ -11,7 +11,7 @@ The names of the 848 concepts of `concept-list.md`, in its order; U0124 and the 
   - 2.4 U0227. Dust and spirit (named, not placed: judged by one member only; see 93 (U0227))
 - 3 U0010. Sin and the evil heart
   - 3.1 U0011. The deed returned on the doer: judgment that matches the sin
-    - 3.1.1 U0012. Innocent blood, and life for life: the shedder of blood answers with his own (named, not placed: disputed; see 100.2 (U0012))
+    - 3.1.1 U0012. Innocent blood, and life for life: the shedder of blood answers with his own (named, not placed: disputed; see 100.1 (U0012))
     - 3.1.2 U0166. Vengeance belongs to YHWH: his judging and repaying
       - 3.1.2.1 U0011. The deed returned on the doer: judgment that matches the sin (named, not placed: disputed; see 3.1 (U0011))
     - 3.1.3 U0257. Rejoicing and derision over another's fall
@@ -40,41 +40,41 @@ The names of the 848 concepts of `concept-list.md`, in its order; U0124 and the 
       - 4.3.2.4 U0514. The law of God as the wisdom of God
       - 4.3.2.5 U0535. One Lawgiver and Judge
     - 4.3.3 U0116. Blessing and curse, life and death, set before Israel by YHWH's statutes, and the curse written in the law of Moses carried out
-      - 4.3.3.1 U0407. Release (deror) proclaimed and betrayed
-      - 4.3.3.2 U0139. Hearing the word of YHWH and doing it, and rebellion against his mouth
-        - 4.3.3.2.1 U0123. Doing all that YHWH commanded Moses (named, not placed: disputed; see 19 (U0123))
-        - 4.3.3.2.2 U0098. The torah of YHWH given by the hand of Moses: written in the book, read and taught, meditated day and night, delighted in and done as it is written (see 4.3.2 (U0098))
-        - 4.3.3.2.3 U0141. The hidden things and the revealed
-        - 4.3.3.2.4 U0142. To listen is better than sacrifice
-          - 4.3.3.2.4.1 U0143. Amalek: its deed remembered, its memory blotted out, and the ban on it
-        - 4.3.3.2.5 U0282. Returning to YHWH refused under his strokes and his correction («וְלֹא־שַׁבְתֶּם עָדַי נְאֻם־יְהוָה») (named, not placed: judged by one member only; see 4.3.3.6 (U0282))
-      - 4.3.3.3 U0144. Accursed of God, hanged on a tree
-      - 4.3.3.4 U0159. Scattering among the nations and gathering home: exile, return and the new exodus (named, not placed: disputed; see 201.2 (U0159))
-      - 4.3.3.5 U0137. Breach of faith (maʿal) toward YHWH, and the guilt it brings on the whole people
-      - 4.3.3.6 U0282. Returning to YHWH refused under his strokes and his correction («וְלֹא־שַׁבְתֶּם עָדַי נְאֻם־יְהוָה»)
-        - 4.3.3.6.1 U0477. The work of the hands under curse and blessing
-      - 4.3.3.7 U0301. Exile: removal from YHWH's presence and from the land («גָּלֹה יִגְלֶה מֵעַל אַדְמָתוֹ»; «הֵסִיר ... מֵעַל פָּנָיו»)
-        - 4.3.3.7.1 U0302. The remnant («שְׁאֵרִית»; «פְּלֵיטָה»)
-          - 4.3.3.7.1.1 U0303. An escaped remnant on Mount Zion («וּבְהַר צִיּוֹן תִּהְיֶה פְלֵיטָה»)
-          - 4.3.3.7.1.2 U0331. The humble and afflicted of YHWH («כָּל־עַנְוֵי הָאָרֶץ»; «עַם עָנִי וָדָל»)
-        - 4.3.3.7.2 U0275. Return to Egypt and the new exodus («מִצְרַיִם יָשׁוּבוּ»; «וְהֹלַכְתִּיהָ הַמִּדְבָּר»)
-          - 4.3.3.7.2.1 U0159. Scattering among the nations and gathering home: exile, return and the new exodus (named, not placed: disputed; see 201.2 (U0159))
-          - 4.3.3.7.2.2 U0276. The wilderness of the beginning («כַּעֲנָבִים בַּמִּדְבָּר מָצָאתִי יִשְׂרָאֵל»)
-      - 4.3.3.8 U0339. The nation from afar of the covenant curse («מֵרָחוֹק יָבֹאוּ יָעֻפוּ כְּנֶשֶׁר»)
-      - 4.3.3.9 U0340. Israel made a name and praise among the peoples («כִּי־אֶתֵּן אֶתְכֶם לְשֵׁם וְלִתְהִלָּה בְּכֹל עַמֵּי הָאָרֶץ»)
-      - 4.3.3.10 U0405. The enemy from the north: Babylon YHWH's servant, and the yoke that brings life
-        - 4.3.3.10.1 U0406. Seventy years
+      - 4.3.3.1 U0139. Hearing the word of YHWH and doing it, and rebellion against his mouth
+        - 4.3.3.1.1 U0123. Doing all that YHWH commanded Moses (named, not placed: disputed; see 19 (U0123))
+        - 4.3.3.1.2 U0098. The torah of YHWH given by the hand of Moses: written in the book, read and taught, meditated day and night, delighted in and done as it is written (see 4.3.2 (U0098))
+        - 4.3.3.1.3 U0141. The hidden things and the revealed
+        - 4.3.3.1.4 U0142. To listen is better than sacrifice
+          - 4.3.3.1.4.1 U0143. Amalek: its deed remembered, its memory blotted out, and the ban on it
+        - 4.3.3.1.5 U0282. Returning to YHWH refused under his strokes and his correction («וְלֹא־שַׁבְתֶּם עָדַי נְאֻם־יְהוָה») (named, not placed: judged by one member only; see 4.3.3.5 (U0282))
+      - 4.3.3.2 U0144. Accursed of God, hanged on a tree
+      - 4.3.3.3 U0159. Scattering among the nations and gathering home: exile, return and the new exodus (named, not placed: disputed; see 201.2 (U0159))
+      - 4.3.3.4 U0137. Breach of faith (maʿal) toward YHWH, and the guilt it brings on the whole people
+      - 4.3.3.5 U0282. Returning to YHWH refused under his strokes and his correction («וְלֹא־שַׁבְתֶּם עָדַי נְאֻם־יְהוָה»)
+        - 4.3.3.5.1 U0477. The work of the hands under curse and blessing
+      - 4.3.3.6 U0301. Exile: removal from YHWH's presence and from the land («גָּלֹה יִגְלֶה מֵעַל אַדְמָתוֹ»; «הֵסִיר ... מֵעַל פָּנָיו»)
+        - 4.3.3.6.1 U0302. The remnant («שְׁאֵרִית»; «פְּלֵיטָה»)
+          - 4.3.3.6.1.1 U0303. An escaped remnant on Mount Zion («וּבְהַר צִיּוֹן תִּהְיֶה פְלֵיטָה»)
+          - 4.3.3.6.1.2 U0331. The humble and afflicted of YHWH («כָּל־עַנְוֵי הָאָרֶץ»; «עַם עָנִי וָדָל»)
+        - 4.3.3.6.2 U0275. Return to Egypt and the new exodus («מִצְרַיִם יָשׁוּבוּ»; «וְהֹלַכְתִּיהָ הַמִּדְבָּר»)
+          - 4.3.3.6.2.1 U0159. Scattering among the nations and gathering home: exile, return and the new exodus (named, not placed: disputed; see 201.2 (U0159))
+          - 4.3.3.6.2.2 U0276. The wilderness of the beginning («כַּעֲנָבִים בַּמִּדְבָּר מָצָאתִי יִשְׂרָאֵל»)
+      - 4.3.3.7 U0339. The nation from afar of the covenant curse («מֵרָחוֹק יָבֹאוּ יָעֻפוּ כְּנֶשֶׁר»)
+      - 4.3.3.8 U0340. Israel made a name and praise among the peoples («כִּי־אֶתֵּן אֶתְכֶם לְשֵׁם וְלִתְהִלָּה בְּכֹל עַמֵּי הָאָרֶץ»)
+      - 4.3.3.9 U0405. The enemy from the north: Babylon YHWH's servant, and the yoke that brings life
+        - 4.3.3.9.1 U0406. Seventy years
+      - 4.3.3.10 U0407. Release (deror) proclaimed and betrayed
       - 4.3.3.11 U0478. Blessing from this day
       - 4.3.3.12 U0479. YHWH the giver of rain
     - 4.3.4 U0135. The ten words
     - 4.3.5 U0136. Witnesses against Israel to the covenant
-    - 4.3.6 U0139. Hearing the word of YHWH and doing it, and rebellion against his mouth (see 4.3.3.2 (U0139))
-    - 4.3.7 U0137. Breach of faith (maʿal) toward YHWH, and the guilt it brings on the whole people (see 4.3.3.5 (U0137))
+    - 4.3.6 U0139. Hearing the word of YHWH and doing it, and rebellion against his mouth (see 4.3.3.1 (U0139))
+    - 4.3.7 U0137. Breach of faith (maʿal) toward YHWH, and the guilt it brings on the whole people (see 4.3.3.4 (U0137))
     - 4.3.8 U0138. The covenant and kindness between Jonathan and David
-    - 4.3.9 U0301. Exile: removal from YHWH's presence and from the land («גָּלֹה יִגְלֶה מֵעַל אַדְמָתוֹ»; «הֵסִיר ... מֵעַל פָּנָיו») (named, not placed: judged by one member only; see 4.3.3.7 (U0301))
+    - 4.3.9 U0301. Exile: removal from YHWH's presence and from the land («גָּלֹה יִגְלֶה מֵעַל אַדְמָתוֹ»; «הֵסִיר ... מֵעַל פָּנָיו») (named, not placed: judged by one member only; see 4.3.3.6 (U0301))
     - 4.3.10 U0307. Rejecting the Torah of YHWH («עַל־מָאֳסָם אֶת־תּוֹרַת יְהוָה וְחֻקָּיו לֹא שָׁמָרוּ»)
     - 4.3.11 U0305. The covenant as marriage: YHWH the husband of his people, and her harlotry («אִישִׁי»; «וְאֵרַשְׂתִּיךְ לִי לְעוֹלָם») (named, not placed: disputed; see 248.1.5 (U0305))
-    - 4.3.12 U0413. The covenant formula: "they shall be my people, and I will be their God"
+    - 4.3.12 U0413. The covenant formula: "they shall be my people, and I will be their God" (named, not placed: disputed; see 4.6.5 (U0413))
     - 4.3.13 U0471. The covenant word of the exodus
     - 4.3.14 U0524. The people's binding pledge under oath to walk in God's law (named, not placed: disputed; see 199 (U0524))
   - 4.4 U0025. The covenant with David: YHWH's promise of a seed, a house and a throne for ever
@@ -95,7 +95,7 @@ The names of the 848 concepts of `concept-list.md`, in its order; U0124 and the 
     - 4.6.4 U0411. Cleansing and atonement; removal of iniquity and cleansing from sin
       - 4.6.4.1 U0356. YHWH cuts off from his people's midst what they trusted and served beside him
         - 4.6.4.1.1 U0306. Harlotry as unfaithfulness to YHWH («כִּי־זָנֹה תִזְנֶה הָאָרֶץ מֵאַחֲרֵי יְהוָה»; «אֶתְנַן זוֹנָה»)
-    - 4.6.5 U0413. The covenant formula: "they shall be my people, and I will be their God" (see 4.3.12 (U0413))
+    - 4.6.5 U0413. The covenant formula: "they shall be my people, and I will be their God"
     - 4.6.6 U0554. The forgiveness of sins (ἄφεσις ἁμαρτιῶν)
       - 4.6.6.1 U0606. Christ's giving of himself for us and for our sins: the ransom, the blood of the covenant, redemption (named, not placed: disputed; see 4.6.8.1 (U0606))
     - 4.6.7 U0668. The two covenants and the two Jerusalems (named, not placed: disputed; see 5.1.9 (U0668))
@@ -134,7 +134,7 @@ The names of the 848 concepts of `concept-list.md`, in its order; U0124 and the 
 - 7 U0031. Calling on the name of YHWH
 - 8 U0032. Sacrifice and the substitute
   - 8.1 U0033. Not sacrifice but what YHWH desires: YHWH ranks thanksgiving, obedience, justice and loyalty above offerings
-    - 8.1.1 U0142. To listen is better than sacrifice (see 4.3.3.2.4 (U0142))
+    - 8.1.1 U0142. To listen is better than sacrifice (see 4.3.3.1.4 (U0142))
     - 8.1.2 U0824. I will have mercy, and not sacrifice (Ἔλεος θέλω καὶ οὐ θυσίαν)
   - 8.2 U0034. The acceptable offering: acceptance before YHWH and the soothing aroma, and their withdrawal
     - 8.2.1 U0035. Without blemish (see 4.3.2.2.1 (U0035))
@@ -245,7 +245,7 @@ The names of the 848 concepts of `concept-list.md`, in its order; U0124 and the 
 - 41 U0091. The afflicted and needy, whom YHWH hears and defends
   - 41.1 U0092. Provision for the poor: "if your brother grows poor"; the sojourner, the fatherless and the widow; "open your hand" (named, not placed: disputed; see 49 (U0092))
   - 41.2 U0255. YHWH the Maker and Redeemer of the poor
-  - 41.3 U0331. The humble and afflicted of YHWH («כָּל־עַנְוֵי הָאָרֶץ»; «עַם עָנִי וָדָל») (see 4.3.3.7.1.2 (U0331))
+  - 41.3 U0331. The humble and afflicted of YHWH («כָּל־עַנְוֵי הָאָרֶץ»; «עַם עָנִי וָדָל») (see 4.3.3.6.1.2 (U0331))
 - 42 U0040. Zion and the place YHWH chose for his name: the city and the house of YHWH
   - 42.1 U0038. The glory of YHWH: seen, filling his dwelling, departing and returning (see 9.2 (U0038))
   - 42.2 U0039. YHWH dwelling in the midst of his people: "that I may dwell among them" (named, not placed: disputed; see 20 (U0039))
@@ -302,7 +302,7 @@ The names of the 848 concepts of `concept-list.md`, in its order; U0124 and the 
   - 48.1 U0061. Separation from the nations and their practices
   - 48.2 U0067. "Thou shalt love thy neighbour as thyself" (see 4.3.2.1 (U0067))
   - 48.3 U0068. Revering father and mother, and honouring the aged
-  - 48.4 U0168. Put the evil away from among you (named, not placed: disputed; see 100.2.2 (U0168))
+  - 48.4 U0168. Put the evil away from among you (named, not placed: disputed; see 100.1.2 (U0168))
   - 48.5 U0583. The temple of God and the spiritual house: God dwelling in his people (see 20.5 (U0583))
   - 48.6 U0694. Holy and blameless before God: kept and presented without blame at the Lord's coming
     - 48.6.1 U0776. Children of God unblemished (ἄμωμα) in the midst of a generation crooked and perverted (τέκνα θεοῦ ἄμωμα μέσον γενεᾶς σκολιᾶς καὶ διεστραμμένης)
@@ -343,7 +343,7 @@ The names of the 848 concepts of `concept-list.md`, in its order; U0124 and the 
       - 59.1.6.1 U0255. YHWH the Maker and Redeemer of the poor (see 41.2 (U0255))
     - 59.1.7 U0450. The heavenly host and opened eyes
   - 59.2 U0165. Devotion to destruction (חֵרֶם)
-    - 59.2.1 U0143. Amalek: its deed remembered, its memory blotted out, and the ban on it (see 4.3.3.2.4.1 (U0143))
+    - 59.2.1 U0143. Amalek: its deed remembered, its memory blotted out, and the ban on it (see 4.3.3.1.4.1 (U0143))
 - 60 U0176. Moses the servant of YHWH, and Joshua his successor
 - 61 U0177. The oath sworn by the name of YHWH and the vow made to him bind those who make them
 - 62 U0125. YHWH is one: YHWH alone is God, and there is none beside him
@@ -358,7 +358,7 @@ The names of the 848 concepts of `concept-list.md`, in its order; U0124 and the 
       - 62.3.3.1 U0215. Wise in his own eyes (חָכָם בְּעֵינָיו)
       - 62.3.3.2 U0216. Luxury and ease that do not grieve over Joseph's ruin
       - 62.3.3.3 U0344. The rod of YHWH's anger: the nation he sends against his people and then judges
-        - 62.3.3.3.1 U0339. The nation from afar of the covenant curse («מֵרָחוֹק יָבֹאוּ יָעֻפוּ כְּנֶשֶׁר») (see 4.3.3.8 (U0339))
+        - 62.3.3.3.1 U0339. The nation from afar of the covenant curse («מֵרָחוֹק יָבֹאוּ יָעֻפוּ כְּנֶשֶׁר») (see 4.3.3.7 (U0339))
       - 62.3.3.4 U0345. The proud city that says "I am, and there is none besides me", harlot and sorceress that seduces the nations, brought down; the fall of Babylon
       - 62.3.3.5 U0347. The strength that is made a god
       - 62.3.3.6 U0348. The saying in the heart that denies YHWH (named, not placed: disputed; see 149 (U0348))
@@ -391,7 +391,7 @@ The names of the 848 concepts of `concept-list.md`, in its order; U0124 and the 
   - 63.2 U0129. YHWH will not forsake his people, for his great name's sake
   - 63.3 U0295. You only have I known: election that brings reckoning («רַק אֶתְכֶם יָדַעְתִּי מִכֹּל מִשְׁפְּחוֹת הָאֲדָמָה»)
 - 64 U0145. Remember, do not forget
-  - 64.1 U0143. Amalek: its deed remembered, its memory blotted out, and the ban on it (see 4.3.3.2.4.1 (U0143))
+  - 64.1 U0143. Amalek: its deed remembered, its memory blotted out, and the ban on it (see 4.3.3.1.4.1 (U0143))
   - 64.2 U0146. Memorial and the children's question (see 62.1.1 (U0146))
   - 64.3 U0313. Forgetting YHWH after being filled («וַיִּשְׂבָּעוּ שָׂבְעוּ וַיָּרָם לִבָּם עַל־כֵּן שְׁכֵחוּנִי»)
 - 65 U0155. The heart before God: circumcised or stubborn, whole or far from him; out of the heart come evil thoughts
@@ -428,9 +428,9 @@ The names of the 848 concepts of `concept-list.md`, in its order; U0124 and the 
     - 79.1.1 U0026. The covenant of peace and of perpetual priesthood (see 31.2 (U0026))
   - 79.2 U0117. The word of YHWH that does not fail: spoken, and fulfilled as he spoke
     - 79.2.1 U0116. Blessing and curse, life and death, set before Israel by YHWH's statutes, and the curse written in the law of Moses carried out (see 4.3.3 (U0116))
-    - 79.2.2 U0139. Hearing the word of YHWH and doing it, and rebellion against his mouth (see 4.3.3.2 (U0139))
+    - 79.2.2 U0139. Hearing the word of YHWH and doing it, and rebellion against his mouth (see 4.3.3.1 (U0139))
     - 79.2.3 U0131. Rest round about and peace given by YHWH (see 4.4.2 (U0131))
-    - 79.2.4 U0406. Seventy years (see 4.3.3.10.1 (U0406))
+    - 79.2.4 U0406. Seventy years (see 4.3.3.9.1 (U0406))
     - 79.2.5 U0416. Plucking up and planting: the two works of YHWH
     - 79.2.6 U0417. The sentence on a royal house
   - 79.3 U0180. The prophet like Moses, and the testing of prophets
@@ -499,18 +499,18 @@ The names of the 848 concepts of `concept-list.md`, in its order; U0124 and the 
   - 99.1 U0232. Surety (עָרַב) (see 96.2 (U0232))
   - 99.2 U0540. Oaths: let your yea be yea
 - 100 U0254. Justice and righteousness
-  - 100.1 U0407. Release (deror) proclaimed and betrayed (named, not placed: disputed; see 4.3.3.1 (U0407))
-  - 100.2 U0012. Innocent blood, and life for life: the shedder of blood answers with his own
-    - 100.2.1 U0011. The deed returned on the doer: judgment that matches the sin (named, not placed: disputed; see 3.1 (U0011))
-    - 100.2.2 U0168. Put the evil away from among you
-    - 100.2.3 U0173. YHWH's atonement for innocent blood and for his land (named, not placed: disputed; see 71 (U0173))
-    - 100.2.4 U0174. Refuge for the one who kills without intent (see 5.1.5.1.1 (U0174))
-  - 100.3 U0167. Justice without partiality
-    - 100.3.1 U0168. Put the evil away from among you (see 100.2.2 (U0168))
-    - 100.3.2 U0673. The impartiality of God (πρόσωπον οὐ λαμβάνει): no distinction, Gentile hearts cleansed by faith (named, not placed: disputed; see 217.8.2 (U0673))
-  - 100.4 U0190. The justice and righteousness of the king (see 97.1.4 (U0190))
-  - 100.5 U0255. YHWH the Maker and Redeemer of the poor (see 41.2 (U0255))
-  - 100.6 U0256. Justice in the gate
+  - 100.1 U0012. Innocent blood, and life for life: the shedder of blood answers with his own
+    - 100.1.1 U0011. The deed returned on the doer: judgment that matches the sin (named, not placed: disputed; see 3.1 (U0011))
+    - 100.1.2 U0168. Put the evil away from among you
+    - 100.1.3 U0173. YHWH's atonement for innocent blood and for his land (named, not placed: disputed; see 71 (U0173))
+    - 100.1.4 U0174. Refuge for the one who kills without intent (see 5.1.5.1.1 (U0174))
+  - 100.2 U0167. Justice without partiality
+    - 100.2.1 U0168. Put the evil away from among you (see 100.1.2 (U0168))
+    - 100.2.2 U0673. The impartiality of God (πρόσωπον οὐ λαμβάνει): no distinction, Gentile hearts cleansed by faith (named, not placed: disputed; see 217.8.2 (U0673))
+  - 100.3 U0190. The justice and righteousness of the king (see 97.1.4 (U0190))
+  - 100.4 U0255. YHWH the Maker and Redeemer of the poor (see 41.2 (U0255))
+  - 100.5 U0256. Justice in the gate
+  - 100.6 U0407. Release (deror) proclaimed and betrayed (named, not placed: disputed; see 4.3.3.10 (U0407))
   - 100.7 U0437. YHWH the advocate and redeemer of the wronged (see 59.1.6 (U0437))
   - 100.8 U0438. Wisdom given by God to judge: "a hearing heart" (see 92.7 (U0438))
   - 100.9 U0480. Truth, justice and mercy required
@@ -535,7 +535,7 @@ The names of the 848 concepts of `concept-list.md`, in its order; U0124 and the 
 - 112 U0294. A city's evil comes before YHWH, and its overthrow is announced («כִּי־עָלְתָה רָעָתָם לְפָנָי»; «וְנִינְוֵה נֶהְפָּכֶת»)
 - 113 U0281. Seeking YHWH («דָּרַשׁ / בִּקֵּשׁ אֶת־יְהוָה»), and forsaking him or turning back from him
   - 113.1 U0099. Refuge and trust in YHWH: "blessed are all they that take refuge in him"; "trust in YHWH with all thine heart" (see 9.5 (U0099))
-  - 113.2 U0137. Breach of faith (maʿal) toward YHWH, and the guilt it brings on the whole people (see 4.3.3.5 (U0137))
+  - 113.2 U0137. Breach of faith (maʿal) toward YHWH, and the guilt it brings on the whole people (see 4.3.3.4 (U0137))
   - 113.3 U0181. Inquiring of YHWH, and his answer or silence, and inquiring of other gods (see 62.6 (U0181))
   - 113.4 U0161. Turning back to God and repentance, with the fruit it bears (named, not placed: disputed; see 217.1 (U0161))
   - 113.5 U0398. Humbling oneself before YHWH, and his answer
@@ -555,8 +555,8 @@ The names of the 848 concepts of `concept-list.md`, in its order; U0124 and the 
     - 115.3.2 U0271. The brother wronged: Esau's violence to his brother Jacob («מֵחֲמַס אָחִיךָ יַעֲקֹב») (see 14.1 (U0271))
     - 115.3.3 U0274. Restoration: YHWH restores the fortunes of his people («וְשַׁבְתִּי אֶת־שְׁבוּת עַמִּי יִשְׂרָאֵל»)
       - 115.3.3.1 U0159. Scattering among the nations and gathering home: exile, return and the new exodus (named, not placed: disputed; see 201.2 (U0159))
-      - 115.3.3.2 U0302. The remnant («שְׁאֵרִית»; «פְּלֵיטָה») (see 4.3.3.7.1 (U0302))
-      - 115.3.3.3 U0275. Return to Egypt and the new exodus («מִצְרַיִם יָשׁוּבוּ»; «וְהֹלַכְתִּיהָ הַמִּדְבָּר») (see 4.3.3.7.2 (U0275))
+      - 115.3.3.2 U0302. The remnant («שְׁאֵרִית»; «פְּלֵיטָה») (see 4.3.3.6.1 (U0302))
+      - 115.3.3.3 U0275. Return to Egypt and the new exodus («מִצְרַיִם יָשׁוּבוּ»; «וְהֹלַכְתִּיהָ הַמִּדְבָּר») (see 4.3.3.6.2 (U0275))
       - 115.3.3.4 U0312. Made alive and raised: the third day and the dry bones («בַּיּוֹם הַשְּׁלִישִׁי יְקִמֵנוּ»; «הֲתִחְיֶינָה הָעֲצָמוֹת הָאֵלֶּה»)
       - 115.3.3.5 U0380. YHWH restores the majesty of Jacob (named, not placed: disputed; see 128 (U0380))
       - 115.3.3.6 U0381. Shame and reproach removed
@@ -582,7 +582,7 @@ The names of the 848 concepts of `concept-list.md`, in its order; U0124 and the 
     - 121.3.3 U0268. The day of YHWH («יוֹם־יְהוָה»; «בַּיּוֹם הַהוּא»)
       - 121.3.3.1 U0269. The cup of YHWH's wrath: the drink of judgement («כּוֹס חֲמָתוֹ»; «וְשָׁתוּ וְלָעוּ») (see 3.1.4 (U0269))
       - 121.3.3.2 U0270. YHWH's judgement on Edom («חֲזוֹן עֹבַדְיָה כֹּה־אָמַר אֲדֹנָי יְהוִה לֶאֱדוֹם») (see 115.3 (U0270))
-      - 121.3.3.3 U0303. An escaped remnant on Mount Zion («וּבְהַר צִיּוֹן תִּהְיֶה פְלֵיטָה») (see 4.3.3.7.1.1 (U0303))
+      - 121.3.3.3 U0303. An escaped remnant on Mount Zion («וּבְהַר צִיּוֹן תִּהְיֶה פְלֵיטָה») (see 4.3.3.6.1.1 (U0303))
       - 121.3.3.4 U0234. Raising the fallen booth of David (see 97.1.5 (U0234))
       - 121.3.3.5 U0272. Prepare to meet thy God («הִכּוֹן לִקְרַאת־אֱלֹהֶיךָ יִשְׂרָאֵל»)
       - 121.3.3.6 U0299. YHWH will no longer pass by: the end has come («בָּא הַקֵּץ אֶל־עַמִּי יִשְׂרָאֵל לֹא־אוֹסִיף עוֹד עֲבוֹר לוֹ»)
@@ -639,7 +639,7 @@ The names of the 848 concepts of `concept-list.md`, in its order; U0124 and the 
 - 134 U0351. The former things and the new things
 - 135 U0352. The word of YHWH, the word of God: the gospel
   - 135.1 U0117. The word of YHWH that does not fail: spoken, and fulfilled as he spoke (see 79.2 (U0117))
-  - 135.2 U0139. Hearing the word of YHWH and doing it, and rebellion against his mouth (named, not placed: disputed; see 4.3.3.2 (U0139))
+  - 135.2 U0139. Hearing the word of YHWH and doing it, and rebellion against his mouth (named, not placed: disputed; see 4.3.3.1 (U0139))
   - 135.3 U0924. Those who tremble at YHWH's word
   - 135.4 U0536. Begotten of God: new birth, birth from above, and the children of God; the washing of regeneration and renewing of the Holy Spirit
   - 135.5 U0660. Revelation as God's act of disclosure (ἀποκάλυψις)
@@ -805,8 +805,8 @@ The names of the 848 concepts of `concept-list.md`, in its order; U0124 and the 
     - 201.2.1 U0160. YHWH hides his face from his people, and hides it no more (see 9.4.1 (U0160))
     - 201.2.2 U0161. Turning back to God and repentance, with the fruit it bears (named, not placed: disputed; see 217.1 (U0161))
     - 201.2.3 U0274. Restoration: YHWH restores the fortunes of his people («וְשַׁבְתִּי אֶת־שְׁבוּת עַמִּי יִשְׂרָאֵל») (see 115.3.3 (U0274))
-    - 201.2.4 U0301. Exile: removal from YHWH's presence and from the land («גָּלֹה יִגְלֶה מֵעַל אַדְמָתוֹ»; «הֵסִיר ... מֵעַל פָּנָיו») (named, not placed: disputed; see 4.3.3.7 (U0301))
-    - 201.2.5 U0339. The nation from afar of the covenant curse («מֵרָחוֹק יָבֹאוּ יָעֻפוּ כְּנֶשֶׁר») (named, not placed: judged by one member only; see 4.3.3.8 (U0339))
+    - 201.2.4 U0301. Exile: removal from YHWH's presence and from the land («גָּלֹה יִגְלֶה מֵעַל אַדְמָתוֹ»; «הֵסִיר ... מֵעַל פָּנָיו») (named, not placed: disputed; see 4.3.3.6 (U0301))
+    - 201.2.5 U0339. The nation from afar of the covenant curse («מֵרָחוֹק יָבֹאוּ יָעֻפוּ כְּנֶשֶׁר») (named, not placed: judged by one member only; see 4.3.3.7 (U0339))
   - 201.3 U0394. Confession of sin, the people's and the fathers', with God declared righteous
 - 202 U0520. Prayer to God who hears and gives
   - 202.1 U0044. The cry of the afflicted to YHWH, and his seeing, hearing and answer (named, not placed: disputed; see 12 (U0044))
@@ -841,7 +841,7 @@ The names of the 848 concepts of `concept-list.md`, in its order; U0124 and the 
     - 217.1.1 U0185. YHWH relents of the evil (נחם על הרעה) (named, not placed: judged by one member only; see 42.4 (U0185))
     - 217.1.2 U0293. The hope that God may spare («אוּלַי יִתְעַשֵּׁת הָאֱלֹהִים לָנוּ»; «מִי־יוֹדֵעַ יָשׁוּב וְנִחַם הָאֱלֹהִים») (named, not placed: disputed; see 111 (U0293))
     - 217.1.3 U0281. Seeking YHWH («דָּרַשׁ / בִּקֵּשׁ אֶת־יְהוָה»), and forsaking him or turning back from him (named, not placed: disputed; see 113 (U0281))
-    - 217.1.4 U0282. Returning to YHWH refused under his strokes and his correction («וְלֹא־שַׁבְתֶּם עָדַי נְאֻם־יְהוָה») (see 4.3.3.6 (U0282))
+    - 217.1.4 U0282. Returning to YHWH refused under his strokes and his correction («וְלֹא־שַׁבְתֶּם עָדַי נְאֻם־יְהוָה») (see 4.3.3.5 (U0282))
     - 217.1.5 U0397. The watchman and the blood required (see 131.4 (U0397))
     - 217.1.6 U0398. Humbling oneself before YHWH, and his answer (named, not placed: disputed; see 113.5 (U0398))
     - 217.1.7 U0744. The Lord is patient (μακροθυμεῖ), not willing that any perish but that all come to repentance
@@ -1047,7 +1047,7 @@ The names of the 848 concepts of `concept-list.md`, in its order; U0124 and the 
   - 255.4 U0883. The law is good, if a man use it lawfully (καλὸς ὁ νόμος ἐάν τις αὐτῷ νομίμως χρῆται) (named, not placed: disputed; see 135.6.1.4.2 (U0883))
 - 256 U0665. Curse and blessing (κατάρα, εὐλογία)
   - 256.1 U0017. The families of the earth blessed in the chosen, and the nations turning to YHWH (named, not placed: disputed; see 5.1.2 (U0017))
-  - 256.2 U0144. Accursed of God, hanged on a tree (named, not placed: disputed; see 4.3.3.3 (U0144))
+  - 256.2 U0144. Accursed of God, hanged on a tree (named, not placed: disputed; see 4.3.3.2 (U0144))
 - 257 U0666. The cross of Christ: Christ crucified preached, a stumbling block and folly, God's power and wisdom, in which alone one boasts, and the believer crucified with him
   - 257.1 U0226. YHWH destroys the wisdom of the wise (see 92.6 (U0226))
   - 257.2 U0740. The Lord of glory (ὁ κύριος τῆς δόξης)
@@ -1203,7 +1203,7 @@ The names of the 848 concepts of `concept-list.md`, in its order; U0124 and the 
       - 322.2.1.1 U0054. Knowing YHWH by his acts: "you shall know that I am YHWH" (named, not placed: disputed; see 62.1 (U0054))
       - 322.2.1.2 U0033. Not sacrifice but what YHWH desires: YHWH ranks thanksgiving, obedience, justice and loyalty above offerings (see 8.1 (U0033))
       - 322.2.1.3 U0309. YHWH the giver of the land's produce, withheld and restored («כִּי אָנֹכִי נָתַתִּי לָהּ הַדָּגָן וְהַתִּירוֹשׁ וְהַיִּצְהָר»)
-        - 322.2.1.3.1 U0282. Returning to YHWH refused under his strokes and his correction («וְלֹא־שַׁבְתֶּם עָדַי נְאֻם־יְהוָה») (named, not placed: disputed; see 4.3.3.6 (U0282))
+        - 322.2.1.3.1 U0282. Returning to YHWH refused under his strokes and his correction («וְלֹא־שַׁבְתֶּם עָדַי נְאֻם־יְהוָה») (named, not placed: disputed; see 4.3.3.5 (U0282))
         - 322.2.1.3.2 U0479. YHWH the giver of rain (see 4.3.3.12 (U0479))
 - 323 U0814. The enemies of the cross of Christ (οἱ ἐχθροὶ τοῦ σταυροῦ τοῦ Χριστοῦ)
 - 324 U0817. After the tradition of men (κατὰ τὴν παράδοσιν τῶν ἀνθρώπων), and not after Christ; commandments of men (ἐντάλματα / ἐντολαὶ ἀνθρώπων)
