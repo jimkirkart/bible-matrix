@@ -50,3 +50,13 @@ No fact was signed in this study. Each book used has ten or more distinct analys
 - Matters handed on: H01-H08.
 - Library rows added: 3 (Sefaria Mishnah Oholot 1, Maaser Sheni 5, Parah 3).
 - Refusals by a tool or a permission check: none.
+
+## Stages
+
+1. Record and notes begun (commit 3a8393be).
+2. 19 concept links of U0108 queued in eight books (commit d82cb741), built by scratch u108/genq108.py from the record's spans, each line checked as JSON and its passage found in the book's matrix.
+3. Eight matters handed on (handed-on.jsonl, H01-H08), with these notes completed.
+
+## Prayer at the close
+
+I prayed at the close of the study with thanksgiving for the work given, asking that what is recorded here be true to God's word and serve its right reading, that its errors be found and corrected, and that the name of the Lord be hallowed, in the name of Jesus.
