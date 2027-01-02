@@ -32,3 +32,30 @@ Each study was tested against the text (WLC with OSHB, SBLGNT, CCAT Rahlfs), the
 record.md: section 3 (head of the Psalms; P004; P009), section 5, section 6 (U0185), section 8 (correction row), section 10 (D10 added). Queue lines appended: numbers (Num.23.18b), jeremiah (Jer.33.19a, Jer.33.23a). Register entry rv2-d11-001.
 
 ---
+
+## 2. U0278. YHWH's pity for the great city, its persons and its cattle («וַאֲנִי לֹא אָחוּס עַל־נִינְוֵה הָעִיר הַגְּדוֹלָה»)
+
+**What I read.** The entry (concept list 106, named at 21.1.3); record.md whole (6 counted passages, sections 1-12, D1-D7); notes-s-U0278.md; handed-on.jsonl (U0278.H1-H5); the 9 queue lines with phase "concept study U0278". The passages counted, in WLC, with their context: Jonah 1-4 whole; Gen 6:5-9:17; Ps 36; Joel 1:13-2:27; and the Rahlfs text at each place quoted (Gen 8:21; Ps 35:7; 144:9; Jonah 3:3, 4, 7, 10; 4:10, 11; Joel 2:17, 18, 22; Tobit 14:4, 8, 11-15 in both Greek forms). Of the passages set aside I read every verse of חוס (checked against the OSHB morphology), Ezek 9:4-10; 20:17; Ps 145:8-16; Gen 18:20-33; 19:16; Nah 3:7, 19; Zeph 2:13-15; Matt 12:41; Luke 11:30-32; 13:34; 19:41-44; Rom 8:32; 2 Pet 2:4-6; 1 Cor 9:9-10. I checked the Jonah, Joel and Matthew Pass 3 link records (Jonah.P3.L.014, Jonah.P3.L.obs.02, Jonah.4.10a>L0, Joel.P3.link.a1, a2, a4, Matt.12.41a>L0), the library copies of the Targum (Sefaria) and of Whiston's Josephus (Ant. 9.10.2), the records of U0052, U0185 and U0279 where the study cites them, and the signatures of the facts used.
+
+**General judgement.** A careful and honest study. Its tests are stated and applied, and Ps 145:8-9 was taken out when the tests were applied to the draft. Every Hebrew and New Testament quotation stands in the edition, with the Ketiv of Ezek 9:5 and Job 38:41 marked; every Rahlfs quotation stands in CCAT; the Targum stands in the library file; the Josephus claim holds in Whiston. It keeps the first hearers' understanding (section 7) apart from what Matt 12:41 and Luke 11:30-32 disclose, and says that those texts take up the city's turning, not the pity. Tobit and Josephus are recorded as outside readings and tested against the wording; the one claim it could not support (how interpreters took the idiom of 4:11) is marked "citation needed". The link judgements hold: Jonah.P3.L.obs.02 (Joel 2:17 / Jonah 4:11) is rightly left an observation. The Nahum signature is sound, and Jonah and Joel were rightly not signed again. The five handed-on matters are sound and not closed: H1 (placement under U0052) and H3 (the חוס passages on his people, with Joel) are open disagreements of the list and of U0279; H2 (the idiom of 4:11 and 3:3) is a real open reading; H4 (the border) and H5 (U0570) are rightly left to the council.
+
+### Plainly wrong (corrected)
+
+1. **"24 occurrences in 23 verses" of חוס (introduction).** The record's own list (section 3, A, with Jonah 4:10-11 and Joel 2:17) names 24 verses, and the OSHB morphology has the verb once in each. *Changed:* a note giving 24 in 24. No judgement rests on it.
+2. **Section 4: «עַיִן» "always" with חוס in Ezekiel, and Ezek 24:14 among the places of «תָחוֹס עֵינִי».** Ezek 24:14 «לֹא־אֶפְרַע וְלֹא־אָחוּס וְלֹא אֶנָּחֵם» has the plain verb with no «עַיִן», as has Jer 13:14 «לֹא־אֶחְמוֹל וְלֹא־אָחוּס». *Changed:* a note naming the places of the fixed expression (Ezek 5:11; 7:4, 9; 8:18; 9:10, with 9:5 and 16:5 of others) and the two without it. This bears on the word study's question whether the expression with «עַיִן» is separate; no queue line carries the claim.
+3. **Section 8: Tobit 14:15 "heard of before Tobit's death".** Tobit dies at 14:11; it is Tobias who dies at 14:14 and who, in both Greek forms, hears of the destruction of Nineveh before his death (14:15, B «και ηκουσεν πριν η αποθανειν αυτον την απωλειαν νινευη»). *Changed:* a note at the place.
+4. **Three concept links queued for P06 on verses that name only the beasts: Joel.1.15a (1:18), Joel.1.19a (1:20), Joel.2.21a (2:22).** Each was queued with the basis "named (the beasts under the pity of 2:17-18, 22)". By the record's own definition, "named" is the verb or the pair the entry names; none of the three has either. None shows in its own words God pitying or sparing: 1:18 and 1:20 are the beasts' distress, the setting of the plea of 2:17, and the object of «חוּסָה» and «וַיַּחְמֹל» (2:17-18) is his people. A passage is linked only where it shows the concept itself, and its context is not a basis (specification, "Concepts"; decisions-review1-d01.md rule 4; decisions-review1-d04.md R1). Joel 2:22 gives its reason as «כִּי דָשְׁאוּ נְאוֹת מִדְבָּר», the feeding of the beasts, which the record itself sets aside as provision (section 3, C); the study's test is applied alike (decisions-review1-d04.md R4). *Changed:* a correction at P06 and in section 10. *Queued:* joel/queue.jsonl, three lines withdrawing the three links. The links at Joel.2.15a and Joel.2.18a stand, and whether Joel 2:17-18 belongs to the concept stays handed on (H3); the beast verses remain the evidence for that reading, as context.
+
+### Left open by the text (readings added)
+
+1. **D8, whose words Joel 2:21-24 are.** P06 takes the word to the beasts (2:22) as "his answer", YHWH's. (a) The answer of 2:19 runs to 2:27, in the first person before and after (2:19-20, 25-27). (b) 2:21-24 are the prophet's words, since they name YHWH in the third person (2:21 «כִּי־הִגְדִּיל יְהוָה לַעֲשׂוֹת»; 2:23). Added as D8.
+
+### Other findings (register)
+
+None. The matters for the list that the reading raises (the border of the concept, its placement under U0052, the passages on his people, U0570) are handed on by the study as H1, H3, H4 and H5, and are not repeated.
+
+### What I changed
+
+record.md: introduction (count), P06 (correction), section 4 (חוּס עַל), section 8 (Tobit), section 9 (D8 added), section 10 (note). Queue lines appended: joel (Joel.1.15a, Joel.1.19a, Joel.2.21a).
+
+---

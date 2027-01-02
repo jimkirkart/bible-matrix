@@ -13,6 +13,7 @@ The approved entry is at 106 of `research/pass3/council/concept-list.md`, named 
 
 How the passages were found:
 - The verb of the entry's name, חוס, was listed by the macula-hebrew table: 24 occurrences in 23 verses. Every verse was printed and read in context.
+  - *Corrected in review 2 by d11, 2027-01-02.* 24 occurrences in 24 verses, not 23: the list in section 3, A and in Jonah 4:10-11 and Joel 2:17 names 24 verses, and the OSHB morphology (lemma 2347) has the verb once in each of them. No judgement of the study rests on the count.
 - The pair the entry names, אָדָם with בְּהֵמָה, was located in 58 verses by a script. Each was read for whether God spares or keeps the persons and the beasts, or strikes them.
 - The verb beside חוס, חמל, was read where God is its subject.
 - Other passages were read by knowledge of the text: YHWH's concern for his creatures, the sparing of a city, the later fate of Nineveh, and the places where later Scripture names Nineveh.
@@ -106,6 +107,12 @@ In the same call to fast (1:14 «קַדְּשׁוּ־צוֹם»; 2:15-16, with �
 
 The reference of facts places Joel (697-642 BC, tradition) after Jonah. Joel takes up Jonah's words elsewhere in the same unit: Joel 2:13 quotes the five-member name of Jonah 4:2, and Joel 2:14 the words of the king's hope in Jonah 3:9 (Joel.P3.link.a1, a2). The verb «חוּסָה» (2:17) against «אָחוּס» (Jonah 4:11) is held as an observation only, not a link: Jonah.P3.L.014 removed the Pass 2 link, Jonah.P3.L.obs.02 keeps it as an observation, and Joel.P3.link.a2 agrees. This study agrees, because «חוּס עַל» of YHWH is the ordinary construction (section 3, A) and Joel gives no sign of Jonah 4:11. Not held by the merged record (which names Joel 2:17 only as a connection); concept links are queued on the five passages.
 
+*Corrected in review 2 by d11, 2027-01-02.* Three of the five concept links queued for P06 are wrong and are withdrawn by appended queue lines (phase "review 2 of the concept studies"): Joel.1.15a (1:18 «מַה־נֶּאֶנְחָה בְהֵמָה נָבֹכוּ עֶדְרֵי בָקָר»), Joel.1.19a (1:20 «גַּם־בַּהֲמוֹת שָׂדֶה תַּעֲרוֹג אֵלֶיךָ») and Joel.2.21a (2:22 «אַל־תִּירְאוּ בַּהֲמוֹת שָׂדַי»). Reasons:
+- Each was queued with the basis "named", which by this record's own definition (section 2: "the verb or the pair the entry names") none of them has: each names the beasts alone, without חוס or חמל and without the pair אָדָם with בְּהֵמָה.
+- None shows in its own words God pitying, sparing or keeping (tests 1 and 3). Joel 1:18 and 1:20 show the beasts' distress for want of pasture and water; they are the setting of the plea of 2:17. The queued basis "the beasts under the pity of 2:17-18" is supplied from the context: the object of «חוּסָה» and «וַיַּחְמֹל» in 2:17-18 is «עַמֶּךָ» / «עַמּוֹ». A passage is linked to a concept only where it shows the concept itself, and the context of a passage is not a basis (specification, "Concepts"; decisions-review1-d01.md rule 4; decisions-review1-d04.md R1).
+- Joel 2:22 gives its reason as «כִּי דָשְׁאוּ נְאוֹת מִדְבָּר» ("for the pastures of the wilderness have sprouted"). That is the feeding of the beasts, which this record sets aside from the concept as provision (section 3, C: "test 3 fails: feeding, not sparing"). The study's test is applied alike (decisions-review1-d04.md R4).
+The links at Joel.2.15a (2:17) and Joel.2.18a (2:18) stand. Whether Joel 2:17-18 belongs to the concept at all, since its object is his people and it meets test 2 only through the beasts named before and after, remains open as the study handed it on (H3); 1:18-20 and 2:22 remain the evidence for that reading, as context. P06 is still one counted passage.
+
 ## 3. Passages read and not counted
 
 Each is given with the test it fails.
@@ -142,7 +149,7 @@ Each is given with the test it fails.
 
 Provisional judgements for the word studies.
 
-- **חוּס עַל** (qal, with עַל of the object): "to pity, spare; to feel concern for someone or something, so as not to let it be lost" (Jonah.P3.ws.05). Of YHWH, affirmed: Jonah 4:11; asked: Joel 2:17. Of Jonah, the lesser term: Jonah 4:10. With «עַיִן» as subject, in the fixed expression «תָחוֹס עֵינִי»: Ezek 20:17 (given) and the withheld places (section 3, A). LXX φείδομαι in Jonah 4:10, 11 and Joel 2:17. Whether the expression with «עַיִן» is a separate expression from the plain verb is for the word study. It is always «עַיִן» in Deuteronomy and Ezekiel, and never in Jonah or Joel.
+- **חוּס עַל** (qal, with עַל of the object): "to pity, spare; to feel concern for someone or something, so as not to let it be lost" (Jonah.P3.ws.05). Of YHWH, affirmed: Jonah 4:11; asked: Joel 2:17. Of Jonah, the lesser term: Jonah 4:10. With «עַיִן» as subject, in the fixed expression «תָחוֹס עֵינִי»: Ezek 20:17 (given) and the withheld places (section 3, A). LXX φείδομαι in Jonah 4:10, 11 and Joel 2:17. Whether the expression with «עַיִן» is a separate expression from the plain verb is for the word study. It is always «עַיִן» in Deuteronomy and Ezekiel, and never in Jonah or Joel. *Corrected in review 2 by d11, 2027-01-02:* not always in Ezekiel. Ezek 24:14 «לֹא־אֶפְרַע וְלֹא־אָחוּס וְלֹא אֶנָּחֵם» has the plain verb with YHWH as subject and no «עַיִן», as has Jer 13:14 «לֹא־אֶחְמוֹל וְלֹא־אָחוּס»; so Ezek 24:14 and Jer 13:14 are not among the withheld places of the fixed expression «תָחוֹס עֵינִי», which are Ezek 5:11; 7:4, 9; 8:18; 9:10 (with 9:5 and 16:5 of others). The expression with «עַיִן» stands in every occurrence in Deuteronomy, and in Ezekiel in every one but 24:14. The earlier sentence is kept.
 - **חָמַל עַל**: "to pity, spare". Of YHWH on his people: Joel 2:18 «וַיַּחְמֹל עַל־עַמּוֹ». LXX renders it φείδομαι in Joel 2:18. Paired with חוס in the negations (Ezek 5:11; Jer 13:14).
 - **הָאָדָם וְהַבְּהֵמָה** / **אָדָם־וּבְהֵמָה**, "man and beast", with a verb of keeping: Jonah 3:7, 8 (the decree, with 4:11 «אָדָם ... וּבְהֵמָה רַבָּה»); Ps 36:7 «אָדָם־וּבְהֵמָה תוֹשִׁיעַ». The pair is common in judgement (section 3, B); it expresses the concept only with a verb of sparing or saving.
 - **וּבְהֵמָה רַבָּה**: "and many cattle" (Jonah 4:11), only here in YHWH's mouth.
@@ -218,6 +225,7 @@ These take up the city's turning (Jonah 3:5, 8, 10; link Matt.12.41a>L0 holds) a
   - The B text (Swete, on the branch apocrypha-pseudepigrapha; CCAT 22.TobitBA) names Jonah: «ὅτι πέπεισμαι ὅσα ἐλάλησεν Ιωνας ὁ προφήτης περὶ Νινευη ὅτι καταστραφήσεται» (14:4).
   - The S text (CCAT 23.TobitS) names Nahum: «ὅτι πιστεύω ἐγὼ τῷ ῥήματι τοῦ θεοῦ ἐπὶ Νινευη ἃ ἐλάλησεν Ναουμ» (14:4).
   - Both end with the destruction of Nineveh heard of before Tobit's death (14:15).
+  - *Corrected in review 2 by d11, 2027-01-02.* It is Tobias, the son, who hears of the destruction of Nineveh before his death, not Tobit. Tobit dies at 14:11 (B «εξελιπεν αυτου η ψυχη επι τησ κλινησ»); Tobias dies at 14:14, and 14:15 follows: B «και ηκουσεν πριν η αποθανειν αυτον την απωλειαν νινευη»; S «και ειδεν και ηκουσεν προ του αποθανειν αυτον την απωλειαν νινευη» (CCAT 22.TobitBA, 23.TobitS, cited unaccented as the files give them). The outside reading stands as recorded otherwise.
 
   This is an outside reading. In the B text, the overthrow announced in Jonah 3:4 still stood after the sparing of 3:10 and would be fulfilled later. Tested against the wording of Jonah: the book says the evil was not done (3:10) and gives no later date, so the reading goes beyond what Jonah says. The S text's "Nahum" agrees with the later Scripture of section 6. The two Greek texts disagree on the prophet; the disagreement is recorded, not harmonised. What it shows of the culture: Jewish readers of the Hellenistic period held Jonah's sparing of Nineveh and its later fall together. Weighed as a writing of the same cultures and periods, below every tier of Scripture; the project holds the Greek of both forms.
 - **Josephus, Antiquities 9.10.2** (Whiston's English translation only, library copy; weighed as a translation). The retelling ends with Jonah preaching that the city would soon lose the dominion of Asia, and returning. It has no turning of the city, no sparing and nothing of chapter 4. An outside reading that omits the concept entirely. The text of Jonah gives what Josephus leaves out.
@@ -271,6 +279,11 @@ Gen 18:20-33 would be admitted under a reading that takes the concept as "YHWH's
 
 **D7. The placement beneath U0052** (the entry's open disagreement; U0052's H4). The readings and their support are in section 5. The study's reading leans to overlap. The verb and the object of 4:11 are not the name's, and Ps 36:7 and Gen 8:21 state the same without the name. Jonah 4:2 and Ps 145:8-9 show that the text sets the two side by side. Not closed. Handed on (H1).
 
+**D8. Whose words Joel 2:21-24 are** (*Added in review 2 by d11, 2027-01-02*). P06 says "the first word of his answer after the land is to the beasts", taking 2:22 as YHWH's. The text admits two readings.
+- (a) YHWH's answer runs on from 2:19 «וַיַּעַן יְהוָה וַיֹּאמֶר לְעַמּוֹ» to 2:27, and 2:21-24 are within it. Support: the answer is in the first person before and after (2:19-20 «הִנְנִי שֹׁלֵחַ», «אַרְחִיק»; 2:25 «וְשִׁלַּמְתִּי», «אֲשֶׁר שִׁלַּחְתִּי בָּכֶם»; 2:27 «וַאֲנִי יְהוָה אֱלֹהֵיכֶם»), and «שָׂדַי» (2:22) may be read "my field".
+- (b) 2:21-24 are the prophet's words between two parts of YHWH's answer. Support: YHWH is named in the third person: «כִּי־הִגְדִּיל יְהוָה לַעֲשׂוֹת» (2:21), «גִּילוּ וְשִׂמְחוּ בַּיהוָה אֱלֹהֵיכֶם כִּי־נָתַן לָכֶם» (2:23); «שָׂדַי» is also read as a poetic form of "field".
+Under (b) the word to the beasts is not in YHWH's answer. Either way it is a word of feeding (2:22 «כִּי דָשְׁאוּ נְאוֹת מִדְבָּר»), not of sparing (see the correction at P06). Left open.
+
 ## 10. Changes queued
 
 Concept links, one for each counted passage that the merged record does not hold (Jonah.P3.concept.11 holds Jonah.3.5a and Jonah.4.10a):
@@ -287,7 +300,7 @@ Concept links, one for each counted passage that the merged record does not hold
 | joel | Joel.2.18a | Joel 2:18 «וַיַּחְמֹל עַל־עַמּוֹ» | P06 |
 | joel | Joel.2.21a | Joel 2:22 «אַל־תִּירְאוּ בַּהֲמוֹת שָׂדַי» | P06 |
 
-Nine lines in four queues. No link is added, removed or retyped. The observation Jonah.P3.L.obs.02 (Joel 2:17 / Jonah 4:11) stands as the Jonah and Joel analysts left it. It was checked in the Jonah matrix, links.jsonl and queue.jsonl, and in the Joel links.jsonl and queue.jsonl.
+Nine lines in four queues. No link is added, removed or retyped. *Corrected in review 2 by d11, 2027-01-02:* the concept links at Joel.1.15a, Joel.1.19a and Joel.2.21a are withdrawn by appended lines (see P06); six of the nine stand. The observation Jonah.P3.L.obs.02 (Joel 2:17 / Jonah 4:11) stands as the Jonah and Joel analysts left it. It was checked in the Jonah matrix, links.jsonl and queue.jsonl, and in the Joel links.jsonl and queue.jsonl.
 
 ## 11. Matters handed to the standing council
 
