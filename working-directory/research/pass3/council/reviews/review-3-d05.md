@@ -40,3 +40,36 @@ U0458.H1-H3 are sound, and none is repeated in the register except as the ground
 Corrections: 1. Readings added: 0. Register entries: 2.
 
 ---
+## U0291. The prophet's wish to die («קַח־נָא אֶת־נַפְשִׁי מִמֶּנִּי כִּי טוֹב מוֹתִי מֵחַיָּי»)
+
+**What was read.** The record (sections 1-12), `notes-s-U0291.md`, `handed-on.jsonl` (U0291.H1-H4), the entry (concept-list.md 109.1, with U0290 at 109), and the 8 lines of the phase "concept study U0291" (job 5, numbers 1, jeremiah 1, 1-kings 1; every span located in the verse it names, and every block checked against matrix.md). In the original, each counted passage with its context: Job 1:8; 3:1-26; 6:2-10; 7:11-16; 10:1, 18-22; 42:7; Num 11:10-17; Jonah 2:7; 4:1-11; Jer 1:5; 20:7-18; 1 Kgs 19:1-18; and of those set apart Jonah 1:12; Job 14:13; Jer 8:3; 15:10, 15; Gen 27:46; 30:1; Judg 16:28-30; Eccl 2:17; 4:2-3; Phil 1:20-26; 2 Cor 5:8; Mark 14:34-36; Rom 11:2-5. A search of the Hebrew for «נַפְשׁוֹ לָמוּת» confirms that «וַיִּשְׁאַל אֶת־נַפְשׁוֹ לָמוּת» stands only in 1 Kgs 19:4 and Jonah 4:8 (Judg 5:18 and 16:16 have other verbs). In Rahlfs: every Greek span of the record (Job 3:11; 6:9; 7:15; Num 11:15; Jonah 4:3, 8, 9; 3 Kgdms 19:4; Sir 30:17; 37:2; Tob 3:6, 10, 15 in both texts). The Ketiv and Qere of Job 10:20 and 1 Kgs 19:4 in the OSHB files. The signatures of the facts used, counted by analyst.
+
+The study is careful and its findings are in the text's own words: the three expressions of the wish, the one expression shared word for word by Jonah and Elijah, and YHWH's answers in the narratives, rightly kept as an observation. Every span stands as quoted, the LXX divergences of Job 6:9 and 7:15 are recorded without being counted, and its outside readings decide nothing. It signed Job after verifying it. Its finding that the concept does not hold beneath U0290 outside Jonah (H1) is made plainly and handed on.
+
+### Plainly wrong (corrected)
+
+1. **P04, the Qere of Job 10:20.** Given as «וַחֲדָל שִׁית» (from the macula table); the fixed edition's Qere is «וַחֲדָל וְשִׁית» (OSHB, Job.xml). Corrected by a marked note; the notes (lines 60 and 106) carry the same form and are left as written, as notes are never overwritten.
+2. **Section 2, the Jonah fact.** The study did not sign the Jonah date "because an earlier study of this clone signed it" (s-U0522). A signature counts one verification for each analyst, not for each clone (`facts/analysts-of-the-concept-studies.md`): s-U0522 is of A19, and this analyst (A10) had not signed. The fact had six signatures by six analysts when the study used it for the order of its passages and for the direction of the Elijah-Jonah link. Under decisions-review1-d04, R7 the places that rest on it are marked "unverified" in a note beneath the line; no count or queue line rests on it. (The notes of s-U0278 and s-U0290, not of this share, give the same ground; they are named here for the member who reviews them.)
+
+Queue lines appended: 0.
+
+### Left open by the text (readings added)
+
+1. **D6, what Jer 20:14-18 discloses of Job 3.** Section 7 states as Jeremiah's disclosure that Job's lament "is one that a faithful servant may speak in anguish, and ... not a renunciation of God". Jeremiah takes up Job's words for his own lament (Jer.P3.L.236, L.237) but says nothing of what Job's words meant or whether they were rightly spoken; that they were not a renunciation is what Job itself says (6:10; 42:7). Added as D6 with both readings (decisions-review1-d01, rule 6).
+
+### Other findings (register)
+
+1. **rv3-d05-003.** The concept links on Job.3.11a, Job.3.20a and Job.10.18a rest on form (c), the wish to have died at birth, whose belonging the study hands on (H2); Job 3 and 10:18 are not in the Includes. The span on Job.3.20a (3:21) speaks of others. Under the rules in force the practice was divided; under the later rules the three lines are held.
+2. **rv3-d05-004 (for the list).** The Books field reads "Jonah", while the entry's Description and Includes and the study's count stand in Job, Numbers, Jeremiah and 1 Kings; the study does not hand on the Books (d10 rule 5).
+
+Under the later rules: the three lines of rv3-d05-003 would be held; the links on Num.11.10b, Job.6.8a, Job.7.11a, Jer.20.14a and 1Kgs.19.4a stand within the Description and Includes (decisions-review2-d07 rule 5; d08 rule 6 (a)-(b)), with the Books recommended for jim (rv3-d05-004).
+
+### Handed-on matters
+
+U0291.H1-H4 are sound. H1 (U0291 beneath U0290) states from the entry's own Includes that the wish rises from anger at mercy in Jonah only, and does not close the placement. H2 (the bounds) gives each border passage with its wording. H3 (the direction of 1 Kgs 19:4 and Jonah 4:3, 8) is sound as a question, though the reference of facts gives the two books ranges that do not overlap (1 Kings 561-538 BC; Jonah 793-753 BC, the latter unverified by this study, correction 2), so the order of writing is given and the question is only whether the relation is a link or an observation. H4 (1 Kgs 19 and Num 11) keeps an observation as an observation.
+
+### Count for U0291
+
+Corrections: 2. Readings added: 1. Register entries: 2.
+
+---

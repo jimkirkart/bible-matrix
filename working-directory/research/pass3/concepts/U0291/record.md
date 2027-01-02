@@ -74,6 +74,7 @@ The order is from the reference of facts (order.sequence): Job (3), Numbers (6),
 The reference was also used for the following:
 - **Job** had 7 signatures. It was verified from Baba Bathra 14b, whose Aramaic reads «מֹשֶׁה כָּתַב סִפְרוֹ וּפָרָשַׁת בִּלְעָם וְאִיּוֹב» (library copy), and signed at 07:27 UTC.
 - **Jonah** (5) is not signed, because an earlier study of this clone signed it (notes).
+  - [Corrected in review 3 by d05, 2027-01-02, the wording kept. The ground is not the rule. A signature counts one verification for each analyst, not for each clone (`facts/analysts-of-the-concept-studies.md`); s-U0522 belongs to analyst A19, and this study's analyst (A10: s-U0278, s-U0290, s-U0291) had not signed the Jonah fact. When this study was written the fact had six signatures by six analysts (s-U0318, s-U0522, s-U0117, s-U0001, s-U0744, s-U0572). The study uses it for the place of Jonah in the order above and for the direction of the link between 1 Kgs 19:4 and Jonah 4:3, 8 (P09, section 7, D5, H3). Under the council's rule (decisions-review1-d04, R7) those places are marked: **the date of Jonah used here is unverified** by this study, until an analyst who uses the fact verifies it and signs. No count or queue line rests on it.]
 - Numbers, Jeremiah and 1 Kings have 10 signatures.
 
 Nine passages are counted, in five books. Two are held by the merged record (P06, P07).
@@ -112,7 +113,7 @@ The comparison by «מִן», death rather than "my bones" (that is, his bodily 
 - How it meets the tests: (1); (2c); (3) «נָקְטָה נַפְשִׁי בְּחַיָּי» ("my soul loathes my life", 10:1).
 - «וְלָמָּה מֵרֶחֶם הֹצֵאתָנִי אֶגְוַע וְעַיִן לֹא־תִרְאֵנִי» ("and why did you bring me out of the womb? I would have perished, and no eye would have seen me", 10:18)
 - «כַּאֲשֶׁר לֹא־הָיִיתִי אֶהְיֶה מִבֶּטֶן לַקֶּבֶר אוּבָל» ("as though I had not been I would be, carried from the belly to the grave", 10:19)
-- 10:20 «הֲלֹא־מְעַט יָמַי יחדל ישית מִמֶּנִּי». The Ketiv is יחדל ישית; the Qere is וַחֲדָל שִׁית ("cease, and turn from me").
+- 10:20 «הֲלֹא־מְעַט יָמַי יחדל ישית מִמֶּנִּי». The Ketiv is יחדל ישית; the Qere is וַחֲדָל שִׁית ("cease, and turn from me"). [Corrected in review 3 by d05, 2027-01-02, the wording kept: the Qere in the fixed edition (OSHB, `sources/texts/openscriptures-hebrew-bible/Job.xml`, Job 10:20) is «וַחֲדָל וְשִׁית», with the conjunction on the second word as on the first; the rendering "cease, and turn from me" renders that Qere.]
 
 Job repeats the lament of 3:11, now to God. The Job record holds this as a repetition (Job.10.18a>L0 → Job 3:11). The text itself returns to the idea within the book.
 
@@ -355,6 +356,11 @@ Handed on (H2).
 The reading bears on the reason for the flight that leads to the wish, not on the wish. Recorded; not handed on, since the word study of ראה and ירא will meet it.
 
 **D5. The direction of the link between 1 Kgs 19:4 and Jonah 4:3, 8** (1Kgs.P3.H-01). By the order of writing, 1 Kings is later and the link runs from it. By the order of events, Elijah is earlier. Handed on with the 1 Kings record's matter (H3).
+
+**D6. What Jer 20:14-18 discloses of Job 3.** Added in review 3 by d05, 2027-01-02.
+- (a) As section 7 states it with the Job record (Job.P3.reading.13): a prophet set apart from the womb speaks Job's lament, so the lament is one a faithful servant may speak in anguish, and not a renunciation of God.
+- (b) Jeremiah takes up Job's words for his own lament and says nothing of what Job's words meant or whether they were rightly spoken. The wording shows the taking up (Jer 20:14 «אָרוּר הַיּוֹם אֲשֶׁר יֻלַּדְתִּי בּוֹ» / Job 3:3 «יֹאבַד יוֹם אִוָּלֶד בּוֹ»; Jer 20:18 «לָמָּה זֶּה מֵרֶחֶם יָצָאתִי» / Job 3:11 «לָמָּה לֹּא מֵרֶחֶם אָמוּת מִבֶּטֶן יָצָאתִי»), but no word of Jer 20 judges the lament, and no word of YHWH answers Jeremiah's curse (20:14-18 ends the chapter). That Job's words were not a renunciation is what the book of Job itself says (Job 6:10 «כִּי־לֹא כִחַדְתִּי אִמְרֵי קָדוֹשׁ»; 42:7 «כִּי לֹא דִבַּרְתֶּם אֵלַי נְכוֹנָה כְּעַבְדִּי אִיּוֹב»), not a disclosure of Jeremiah. On this reading section 7 records the taking up in Jeremiah's words, and the judgement on the lament as Job's own testimony.
+- Support for keeping the two apart: the council's rule that where a later text uses the earlier words for its own subject and does not say what the earlier text meant, whether it discloses the meaning is recorded as a reading (decisions-review1-d01, rule 6). The text does not decide between (a) and (b).
 
 ## 10. Changes queued
 
