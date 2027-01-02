@@ -84,3 +84,41 @@ None. One point is recorded here and not entered, because the study has already 
 **Count for U0350:** corrections 1; readings added 1; register entries 1.
 
 ---
+
+## U0467. YHWH stirs the spirit and turns the heart
+
+**What was read.** The record (`concepts/U0467/record.md`, 41 passages in 21 books), `notes-s-U0467.md`, `handed-on.jsonl` (U0467.H1-H8), the entry (concept list 43.8, named again at 62.7.3), the merged records Hag.concept.7 and Ezra.concept.2, and the 37 queue lines of the study. In the original I read every counted passage, with its context: Gen 39:20-23; 43:11-14; Exod 3:21-22; 11:2-3; 12:35-36; 1 Sam 10:6-10, 26-27; 26:19; 2 Sam 24:1, 10; Ps 105:24-26; 106:40-46; Prov 21:1; Isa 13:17; 41:1-4, 25-26; 45:13; Joel 4:4-8; Jer 50:9; 51:1-2, 11; Dan 1:8-9; Ezek 23:22-23; 1 Kgs 8:46-50; 18:36-37; 1 Chr 5:25-26; 2 Chr 21:12-16; 30:6-12; 36:22; Hag 1:12-14; Ezra 1:1-5; 6:22; 7:27-28; 9:9; Neh 1:11; 2:8-12; 7:5; 2 Cor 8:16-17; Phil 2:12-13; Acts 7:9-10; 16:13-15, 31-32; Rev 17:12-17; with Luke 24:45. Of the set-aside passages I read Exod 14:5; Deut 2:30; Josh 11:20; 1 Kgs 11:14, 23; 1 Chr 21:1; Prov 16:7; Esth 2:9, 17; 5:2; 6:1; Exod 35:34; 36:2; 1 Kgs 8:58; Ps 119:36; Mal 3:24. In the CCAT text I read the Greek of Hag 1:14; 2 Chr 21:16; 36:22; 2 Esd 1:1; 7:27-28; 9:9; 12:12; 17:5; 3 Kgdms 18:37; 1 Kgdms 10:9; Ps 104:25; Jer 28:1, 11; Dan 1:9 (Old Greek); and in Swete, 2 Esd 6:22 and 1 Esd 7:15; 8:25. I read the SBLGNT apparatus of 2 Cor 8:16, Phil 2:13, Acts 7:10, 16:14 and Rev 17:17, and the link records the record names (Ezra.L.c3, r1, r12, r17; Jer.P3.L.027, 255; Hag.L.r2; Neh.L.new.1-2; 2Chr.36.22a>L3-L5; 2Chr.30.10a>P3.03; Isa.13.14a>L0; Acts.16.13a>L0; Joel.4.4a>L0).
+
+**General judgement.** A thorough study, carefully bounded. Its three tests (T1 the Hiphil of עור; T2 the heart turned, given into, touched or incited; T3 favour given before another) are stated in the text's own words, applied to each passage, with the mood of each (promise, prayer, supposition) said, and the boundaries with hardening, the new heart, the good hand and Esther's favour are drawn from the wording and handed on (H1, H3, H5, H6) rather than closed. It keeps the entry's four open matters open (H1-H4) and the book's open reading of 1 Kgs 18:37 (H8). It corrects the U0252 record's forecast of what this concept holds (Josh 11:20; 1 Kgs 11:14, 23) by its own tests, and hands that on (H4). It keeps later Scripture's use apart from the Old Testament passages. Its Greek readings are as the editions print them, including the Swete text of Ezra 6:22 without «κύριος» and with «καρδία» in the nominative, which it rightly brings to bear on the entry's exclusion. It signed Haggai once, with its basis stated, and added two sources to the library with their index rows. Every concept-link line says that it is subject to H7. I found nothing in the record that the text plainly shows to be wrong.
+
+### Plainly wrong
+
+None found.
+
+### Left open by the text
+
+1. **Acts 16:14, who is "the Lord" who opened Lydia's heart** (added as D7). The study counts the verse under T2 with "God as the one who acts". The verse says only «ὁ κύριος». On (a) the Lord is God: the same verse calls Lydia «σεβομένη τὸν θεόν». On (b) the Lord is the risen Jesus: in the same scene «κύριος» is Jesus (16:31 «Πίστευσον ἐπὶ τὸν κύριον ⸀Ἰησοῦν»; 16:32; 16:15 «πιστὴν τῷ κυρίῳ»), and the held link Acts.16.13a>L1 joins «διήνοιξεν» to Luke 24:45, where the risen Jesus opens the minds of the disciples. The text does not decide. On (b) the passage's place in a concept named for YHWH's act is part of the reach of the concept, H7.
+
+### Other findings (register)
+
+1. **rv2-d06-005.** Jer 51:1 «הִנְנִי מֵעִיר עַל־בָּבֶל ... רוּחַ מַשְׁחִית» is set aside on the reading "a destroying wind", which the record itself keeps open as D5, and the matter is not handed on. On the reading "spirit" the verse has T1 in its wording, in the chapter whose verse 11 the study counts in the same words.
+
+A point noted and not entered: section 7 lists Neh 1:11 → 1 Kgs 8:50 and Neh 1:11 → Gen 43:14 (Neh.L.new.1-2) as take-ups, while O9 says that the expression «נתן (לְ)רַחֲמִים לִפְנֵי» recurring in those places is "an expression, not a link". The two links are the Nehemiah analyst's, made in Pass 3 on their own wording (Gen 43:14 and Neh 1:11 share «לִפְנֵי הָאִישׁ» as well), and the study reports them from the link records as the points from the first review direct. The study's general sentence in O9 is its reason for proposing no link from Dan 1:9; it does not judge the Nehemiah links, and the review does not either.
+
+**Handed-on matters.** U0467.H1-H8 are sound. Each states the passages and the wording for every option. H1-H4 carry the entry's open matters (a)-(d) without closing them. H5 and H6 are real boundaries the text shows (turning against hardening; the resolve to a deed against devotional prayers for the heart). H7 is a true finding on the entry: the text moves wills to judgement as well as to favour, in books the entry does not name, and the study rightly hands it on and does not widen the entry. H8 rightly keeps the book's open reading of «אֲחֹרַנִּית». I found no further matter for the list.
+
+**Count for U0467:** corrections 0; readings added 1; register entries 1.
+
+---
+
+## Counts
+
+| Study | Corrections | Readings added | Register entries |
+|---|---|---|---|
+| U0874 | 2 | 0 | 3 (rv2-d06-001, -002, -003) |
+| U0639 | 1 | 1 | 0 |
+| U0350 | 1 | 1 | 1 (rv2-d06-004) |
+| U0467 | 0 | 1 | 1 (rv2-d06-005) |
+| Total | 4 | 3 | 5 |
+
+No correction required a change to any queued line, so no line of phase "review 2 of the concept studies" was appended to any queue. No queue line was changed or deleted. No register entry is marked "for the list": each matter of the list that these studies raise is already handed on in their `handed-on.jsonl`.
