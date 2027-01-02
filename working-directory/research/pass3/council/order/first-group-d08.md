@@ -252,3 +252,47 @@ Passages:
 - Luke 11:49-50, διὰ τοῦτο καὶ ἡ σοφία τοῦ θεοῦ εἶπεν· Ἀποστελῶ εἰς αὐτοὺς προφήτας καὶ ἀποστόλους, καὶ ἐξ αὐτῶν ἀποκτενοῦσιν καὶ διώξουσιν, ἵνα ἐκζητηθῇ τὸ αἷμα πάντων τῶν προφητῶν ... ἀπὸ τῆς γενεᾶς ταύτης, "for this reason also the wisdom of God said: I will send to them prophets and apostles, and some of them they will kill and persecute, so that the blood of all the prophets ... may be required of this generation".
 - Luke 20:13, in the parable: εἶπεν δὲ ὁ κύριος τοῦ ἀμπελῶνος· Τί ποιήσω; πέμψω τὸν υἱόν μου τὸν ἀγαπητόν, "and the lord of the vineyard said: What shall I do? I will send my beloved son".
 Reason: For selection, one passage of the entry quotes God's own word, as the wisdom of God, declaring that He sends the prophets and why the blood will be required (Luke 11:49-50), and the parable gives the owner's reason for sending his son. Against it, the concept is the people's rejection and killing of the prophets, told in Jesus', Stephen's and Paul's words (Luke 4:24; 13:34; Acts 7:51-52; 1 Thess 2:15), and the parable's words are the figure's, not God's.
+
+### U0572. "This generation" (ἡ γενεὰ αὕτη) under judgement
+
+Not selected.
+Reason: The passages are Jesus' words characterizing and judging his contemporaries (Luke 7:31; 11:29-32; Mark 8:12, 38; 13:30); the one word of God among them, the saying of the wisdom of God in Luke 11:49-50, is judged under U0571, and Deut 32:5, 20 is recorded only as an observation of shared words.
+
+### U0573. The sign given and the sign refused
+
+Not selected.
+Reason: The sign is given in the angel's and Simeon's words and refused in Jesus' words (Luke 2:12, 34; 11:29-30), and the Old Testament sign cited (Isa 7:14) is spoken by the prophet, not God's statement of Himself.
+
+### U0574. The authority of Jesus
+
+Undecided.
+Passages:
+- Mark 2:10, ἵνα δὲ εἰδῆτε ὅτι ἐξουσίαν ἔχει ὁ υἱὸς τοῦ ἀνθρώπου ἐπὶ τῆς γῆς ἀφιέναι ἁμαρτίας, "but that you may know that the Son of Man has authority on earth to forgive sins" (Luke 5:24; Matt 9:6).
+- Matt 28:18, Ἐδόθη μοι πᾶσα ἐξουσία ἐν οὐρανῷ καὶ ἐπὶ τῆς γῆς, "all authority in heaven and on earth has been given to me".
+Reason: For selection, Jesus declares in his own words who he is and what he has, the authority to forgive sins that the scribes hold to be God's alone (Mark 2:7), and Hebrews counts the Son's speaking as God's (Heb 1:2). Against it, the rest of the passages are the narrators' and the crowds' report of his authority and the question of the leaders (Mark 1:22, 27; 11:28), the Old Testament passage cited (Dan 7:14) is Daniel's vision, not God speaking, and the selection turns wholly on the question set out in the notes.
+
+### U0575. Following Jesus: denying oneself, taking up the cross, leaving all
+
+Not selected.
+Reason: The passages are Jesus' call and commands to follow him and the disciples' leaving all, not declarations of who God is or why He acts.
+
+### U0576. Hidden from them, and given to understand
+
+Undecided.
+Passages:
+- Matt 13:14-15, ἀναπληροῦται αὐτοῖς ἡ προφητεία Ἠσαΐου ἡ λέγουσα· Ἀκοῇ ἀκούσετε καὶ οὐ μὴ συνῆτε ... μήποτε ... ἐπιστρέψωσιν, καὶ ἰάσομαι αὐτούς, "the prophecy of Isaiah is filled up in them, which says: Hearing you will hear and not understand ... lest they ... turn, and I heal them" (and Luke 8:10), citing God's words to the prophet for the people, Isa 6:9-10: וַיֹּאמֶר לֵךְ וְאָמַרְתָּ לָעָם הַזֶּה שִׁמְעוּ שָׁמוֹעַ וְאַל־תָּבִינוּ ... הַשְׁמֵן לֵב־הָעָם הַזֶּה ... פֶּן־יִרְאֶה בְעֵינָיו ... וָשָׁב וְרָפָא לוֹ, "and he said: Go and say to this people, Hear indeed, but do not understand ... make fat the heart of this people ... lest it see with its eyes ... and turn and be healed".
+- Luke 10:21, ἀπέκρυψας ταῦτα ἀπὸ σοφῶν καὶ συνετῶν, καὶ ἀπεκάλυψας αὐτὰ νηπίοις· ναί, ὁ πατήρ, ὅτι οὕτως εὐδοκία ἐγένετο ἔμπροσθέν σου, "you hid these things from the wise and understanding and revealed them to infants; yes, Father, for so it was well-pleasing before you" (Matt 11:25-26).
+Reason: For selection, the concept's central passage quotes God's own words, given to be spoken to the people, which state what He does with their hearing and to what end (Isa 6:9-10), and Jesus' prayer names the Father's good pleasure as the reason for hiding and revealing. Against it, God's words in Isaiah are a commission about the people's hardening rather than a declaration of who He is, Jesus' prayer is addressed to God and not spoken by Him, and most passages narrate the disciples' not understanding and the opening of their eyes (Luke 9:45; 18:34; 24:16, 31, 45).
+
+### U0577. Israel first, and light to all the nations
+
+Selected.
+Passages:
+- Acts 13:47, οὕτως γὰρ ἐντέταλται ἡμῖν ὁ κύριος· Τέθεικά σε εἰς φῶς ἐθνῶν τοῦ εἶναί σε εἰς σωτηρίαν ἕως ἐσχάτου τῆς γῆς, "for so the Lord has commanded us: I have set you for a light of the nations, that you may be for salvation to the end of the earth" (with Luke 2:32, φῶς εἰς ἀποκάλυψιν ἐθνῶν), citing God's words to His servant, Isa 49:6: וַיֹּאמֶר נָקֵל מִהְיוֹתְךָ לִי עֶבֶד לְהָקִים אֶת־שִׁבְטֵי יַעֲקֹב ... וּנְתַתִּיךָ לְאוֹר גּוֹיִם לִהְיוֹת יְשׁוּעָתִי עַד־קְצֵה הָאָרֶץ, "and he said: It is too light a thing that you should be my servant to raise up the tribes of Jacob ... and I will give you as a light of the nations, that my salvation may be to the end of the earth".
+- Acts 3:25-26, λέγων πρὸς Ἀβραάμ· Καὶ ἐν τῷ σπέρματί σου ἐνευλογηθήσονται πᾶσαι αἱ πατριαὶ τῆς γῆς. ὑμῖν πρῶτον ἀναστήσας ὁ θεὸς τὸν παῖδα αὐτοῦ ἀπέστειλεν αὐτὸν εὐλογοῦντα ὑμᾶς, "saying to Abraham: And in your seed all the families of the earth shall be blessed. To you first God, having raised up his servant, sent him to bless you", citing God's word to Abraham, Gen 12:3: וְנִבְרְכוּ בְךָ כֹּל מִשְׁפְּחֹת הָאֲדָמָה, "and in you all the families of the ground shall be blessed".
+Reason: The concept is the order in which God's salvation goes, to Israel first and then to the nations, and that order and its reach are declared by God Himself, to His servant (Isa 49:6, "it is too light a thing ... my salvation to the end of the earth") and to Abraham (Gen 12:3), in the words that Acts cites as the Lord's command and the covenant's promise. The Gospels' accounts of Gentiles who meet Jesus belong to the concept in narrative.
+
+### U0578. Witness to Jesus
+
+Not selected.
+Reason: The witness is the testimony of those who saw Jesus, with the Spirit's and God's testimony described by the apostle (Luke 24:48; Acts 1:8; 1 John 5:9-11); God's declaration "you are my witnesses ... that I am he" (Isa 43:10-12) is recorded by the books as a comparison and not a link, and its content is who God is, not what the disciples saw of Jesus.
