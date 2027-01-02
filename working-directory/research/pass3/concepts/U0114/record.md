@@ -427,6 +427,7 @@ Each link was looked up in the matrix, the Pass 3 `links.jsonl` (in every record
 
 **Proposed here: one link.**
 - **Isa.56.3a → Exod.31.12b** (allusion). Isa 56:4 «אֲשֶׁר יִשְׁמְרוּ אֶת־שַׁבְּתוֹתַי ... וּמַחֲזִיקִים בִּבְרִיתִי» and 56:6 «כָּל־שֹׁמֵר שַׁבָּת מֵחַלְּלוֹ וּמַחֲזִיקִים בִּבְרִיתִי» take up Exod 31:13 «אַךְ אֶת־שַׁבְּתֹתַי תִּשְׁמֹרוּ», 31:14 «מְחַלְלֶיהָ» and 31:16 «בְּרִית עוֹלָם». In Exod 31:13-16, "my sabbaths" kept, their profaning and the covenant stand together, as they do in Isa 56:4-6.
+  - *Decided in review 3 by d11, 2027-01-02 (rv3-d04-006):* the link stands, on this basis. Keeping, the sabbath and profaning in one clause, «כָּל־שֹׁמֵר שַׁבָּת מֵחַלְּלוֹ» (Isa 56:6; so 56:2), stand in the earlier Scripture only at Exod 31:14 «וּשְׁמַרְתֶּם אֶת־הַשַּׁבָּת ... מְחַלְלֶיהָ מוֹת יוּמָת», where the covenant follows (31:16 «לְדֹרֹתָם בְּרִית עוֹלָם»). Those are words of the same earlier passage (decisions-review2-d08 rule 1), found at the two places alone (decisions-review1-d10 rule 1). "Keep my sabbaths" alone is stock (Lev 19:3, 30; 26:2) and is not the basis. Whether «בִּבְרִיתִי» is the sabbath covenant of 31:16 or the covenant at large is not decided, and the link does not rest on it.
 - Isaiah (740-681 BC) is later than Exodus by the reference.
 - The matrix and Pass 3 hold no link from Isa 56 to the Torah's sabbath.
 

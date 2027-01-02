@@ -36,6 +36,8 @@ The entry leaves two matters for the study.
 
 U0119.H07, the overlap of U0174 with U0119's second half, stays with the council. This study does not close it. The passages are linked to U0174 on their own words, as they were linked to U0119 on theirs.
 
+*Decided in review 3 by d11, 2027-01-02 (rv3-d04-004, for jim; the earlier wording is kept above):* the towns of Num 35 meet the Description in their own words: «עָרֵי מִקְלָט ... וְנָס שָׁמָּה רֹצֵחַ מַכֵּה־נֶפֶשׁ בִּשְׁגָגָה» (35:11), «עַד־עָמְדוֹ לִפְנֵי הָעֵדָה לַמִּשְׁפָּט» (35:12), «לִבְנֵי יִשְׂרָאֵל וְלַגֵּר וְלַתּוֹשָׁב בְּתוֹכָם» (35:15). The Description's words come from there, and Josh 20:2 cites that law. The "Near it" clause is read as naming U0119's distinction of intent in Num 35, which overlaps U0174 at Num 35:11, 15, 22-25 (with U0119.H07). But the clause, as the list words it, sets "the manslayer without intent of Num 35" outside, and only the project director changes the list. So P02-P06 stay counted, and their five lines are held by appended lines until jim decides (decisions-review2-d11 S5). Recommended to jim: word the clause to record the overlap with U0119 at Num 35:11, 15, 22-25, with the towns of Num 35:9-34 within U0174, and add Numbers to the Books (H01). Handed on as H05.
+
 ## 2. Tests
 
 A passage is counted where its own words meet each of these, or where it is a member of the one law that meets them (as the entry counts Josh 20:9 and the towns of 21:13-38):
@@ -58,6 +60,7 @@ The order follows the texts themselves, as in the U0119 record, section 3:
 **P01. Exod 21:13** (Exod.21.12a; outside the Books; concept link queued, standing under decisions-review2-d07 rule 5; H01)
 - «וַאֲשֶׁר לֹא צָדָה וְהָאֱלֹהִים אִנָּה לְיָדוֹ וְשַׂמְתִּי לְךָ מָקוֹם אֲשֶׁר יָנוּס שָׁמָּה».
 - T1: a place, appointed by YHWH. T2: «לֹא צָדָה». T3: the flight, set against 21:14, where the deliberate killer is taken even from the altar.
+- *Decided in review 3 by d11, 2027-01-02 (rv3-d04-005; the earlier wording is kept above):* **held at the boundary**, not counted and not set apart. T1's "place" goes beyond the Description's "towns", and whether the «מָקוֹם» is the towns or the altar of 21:14 is reading D04, open in the text (decisions-review2-d07 rule 3; decisions-review2-d08 rule 6(d)). The line Exod.21.12a is held by an appended line. The passage stays in the timeline as the promise at Sinai (section 9). D04 is handed on as H04.
 - Basis: described. YHWH appoints the place; the later texts have Israel appoint the towns.
 
 **P02. Num 35:1-8** (Num.35.1b; outside the Books; link queued; H01)
@@ -258,3 +261,5 @@ As in the U0119 record, section 10:
 - H03: Deut 4:41-43, held by U0012's record, and the entry's reference to Deut.concept.39.
 
 U0119.H07 stands as it was handed on.
+
+*Decided in review 3 by d11, 2027-01-02:* H04 (D04, Exod 21:13, rv3-d04-005) and H05 (the "Near it" clause and Num 35, for jim, rv3-d04-004) are added. The lines Exod.21.12a, Num.35.1b, Num.35.9a, Num.35.22a, Num.35.26a and Num.35.30a are held by appended lines.

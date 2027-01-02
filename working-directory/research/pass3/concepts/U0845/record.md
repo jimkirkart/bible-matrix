@@ -103,6 +103,7 @@ Held at the boundary, neither counted nor set apart, with no link: 7 passages (s
 - Span: «οἳ ὀφθέντες ἐν δόξῃ ἔλεγον τὴν ἔξοδον αὐτοῦ ἣν ἤμελλεν πληροῦν ἐν Ἰερουσαλήμ. ... διαγρηγορήσαντες δὲ εἶδον τὴν δόξαν αὐτοῦ» (SBLGNT).
 - T2: (i) the glory seen in the flesh and in the signs; (ii) the Son glorified in his death, rising and return to the Father.
 - The disciples saw his glory in the flesh, and the talk in glory was of «τὴν ἔξοδον αὐτοῦ» to be fulfilled in Jerusalem. The passage is within the account of the transfiguration (9:28-36), and it is counted for the words of 9:31-32. It is outside the entry's Books (H1). The parallel accounts (Mark 9:2-8; Matt 17:1-8) have no δόξα and are not counted.
+- *Decided in review 3 by d11, 2027-01-02 (rv3-d04-002):* the line stands. «εἶδον τὴν δόξαν αὐτοῦ» is the Description's first clause ("the glory of the Word was seen in the flesh") and the Includes' "the glory seen in the flesh" in the passage's own words, so the line outside the Books stands (decisions-review2-d07 rule 5). P02-P05 and P29 stand likewise: each names suffering or death and the glory after it, or the return in glory, in its own words.
 
 **P02. Luke 24:26** (Luke.24.25a; not held by the merged record: concept link queued)
 
@@ -139,6 +140,7 @@ Held at the boundary, neither counted nor set apart, with no link: 7 passages (s
 - Span: «Οὕτως καὶ ὁ Χριστὸς οὐχ ἑαυτὸν ἐδόξασεν γενηθῆναι ἀρχιερέα, ἀλλ’ ὁ λαλήσας πρὸς αὐτόν» (SBLGNT).
 - T2: (iii) the Father and the Son glorifying each other.
 - The Christ did not glorify himself; the one who said «Υἱός μου εἶ σύ» glorified him. These are the elements for which John 8:54 is counted («Ἐὰν ἐγὼ ⸀δοξάσω ἐμαυτόν ... ἔστιν ὁ πατήρ μου ὁ δοξάζων με»), so the test is applied alike (d04 R4). The glory is his high priesthood, and no death is named in the verse. This is outside the Books (H1).
+- *Decided in review 3 by d11, 2027-01-02 (rv3-d04-002; the earlier wording is kept above):* **held at the boundary**, not counted and not set apart. The glory here is the high priesthood, and the verse names no hour and no death, where the Description places the mutual glorification "in the hour ... through the Son's death". It belongs only on the Includes read apart from that clause, which is the reach H1 hands on (decisions-review2-d08 rule 6(c)-(d); d11 S5). The count also rests on reading D8, open in the text (decisions-review2-d07 rule 3). The line Heb.5.1b is held by an appended line. John 8:54, within John's account of the hour, is not touched.
 
 
 ### 2 Peter (51; AD 50-68, by tradition)
@@ -148,6 +150,7 @@ Held at the boundary, neither counted nor set apart, with no link: 7 passages (s
 - Span: «λαβὼν γὰρ παρὰ θεοῦ πατρὸς τιμὴν καὶ δόξαν» (SBLGNT).
 - T2: (i) the glory seen in the flesh and in the signs; (iii) the Father and the Son glorifying each other.
 - He received honour and glory from God the Father, and the apostles were «ἐπόπται ... τῆς ἐκείνου μεγαλειότητος» (1:16). The links 2Pet.1.16a>L0-L2 to the Synoptic accounts are held with 'direction not decided' (2Pet.P3.link.20-22). This study adds no link. This is outside the Books (H1).
+- *Decided in review 3 by d11, 2027-01-02 (rv3-d04-002; the earlier wording is kept above):* **held at the boundary**. The glory is received from the Father at the mountain (1:17-18), not in the hour or through the death. What the apostles saw is named «μεγαλειότητος» (1:16), not δόξα. So the passage belongs only on the Includes' "mutual glorification" read apart from the Description's bound, which is H1. The line 2Pet.1.16a is held by an appended line. Luke 9:31-32 stands on its own words (P01).
 
 
 ### John (60; AD 60-117, by tradition)
@@ -297,6 +300,7 @@ Held at the boundary, neither counted nor set apart, with no link: 7 passages (s
 - **John 15:8** (John.15.7a): «ἐν τούτῳ ἐδοξάσθη ὁ πατήρ μου ἵνα καρπὸν πολὺν φέρητε». The Father is glorified in the disciples' fruit. Whether this is (iii) or (v) is open. Handed on in H4.
 - **John 16:14** (John.16.12a): «ἐκεῖνος ἐμὲ δοξάσει». The Spirit glorifies the Son. The Description names the Father and the Son only. Handed on in H4.
 - **John 21:19** (John.21.18a): «ποίῳ θανάτῳ δοξάσει τὸν θεόν». Peter glorifies God by his death, in words that take up 12:33 (link John.21.18a>L0, retyped "formula"). The merged record names it in its "how the author takes it up", and does not hold it. Handed on in H4.
+- *Decided in review 3 by d11, 2027-01-02 (rv3-d04-003):* **Heb 3:3** (Heb.3.1b): «πλείονος γὰρ ⸂οὗτος δόξης⸃ παρὰ Μωϋσῆν ἠξίωται». Jesus is counted worthy of more glory than Moses, by God's act. It has the element for which Heb 5:5 was counted (glory given to the Son by God, not by himself), and, like Heb 5:5, no hour and no death. It goes with Heb 5:5 (d04 R4): held at the boundary with H1 and H5, no link queued.
 
 **Counted apart, through the contained U0846.** No second link is queued (decisions-review2-d11 S4; -d08 rule 7).
 - John 3:14 (John.3.13a), «οὕτως ὑψωθῆναι δεῖ τὸν υἱὸν τοῦ ἀνθρώπου».
@@ -315,6 +319,7 @@ None of these says δόξα or δοξάζω.
   - Luke 9:26; 21:27;
   - Col 3:4; Titus 2:13;
   - 2 Thess 1:10, 12, which is U0731's.
+  - *Decided in review 3 by d11, 2027-01-02 (rv3-d04-003):* 1 Pet 4:13 «ἐν τῇ ἀποκαλύψει τῆς δόξης αὐτοῦ» and 5:1 «τῆς μελλούσης ἀποκαλύπτεσθαι δόξης κοινωνός». They join Christ's sufferings to the glory to be revealed at his coming, and go with the passages of the coming under T3, with the bound handed on in H3: not counted, not set apart. 1 Pet 1:11, where the glories follow the sufferings with no word of the revelation, stays counted.
 - Glory as the Lord's title or attribute, with no glorifying, seeing or giving in the passage. It fails T2 on the study's reading, and is listed in H2:
   - 1 Cor 2:8 «τὸν κύριον τῆς δόξης ἐσταύρωσαν»;
   - Jas 2:1 «τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ τῆς δόξης»;
@@ -455,6 +460,7 @@ These are in `handed-on.jsonl`:
   - the believers' glory (2 Cor 3:18; Rom 8:17; Heb 2:10).
 - **H3.** U0731, the disputed containment (disagreement (b)), and the glory at the coming.
 - **H4.** The border in John: 15:8, 16:14 and 21:19 (held); and the border with U0196 (5:23; 8:49-54; 12:26), with the U0196 lines that rest on U0196.H4.
+- **H5.** *Decided in review 3 by d11, 2027-01-02 (rv3-d04-002, -003):* Heb 5:5 and 2 Pet 1:17 held with H1, and Heb 3:3 joined to them: whether the Description reaches the Son's glory given by the Father outside the hour and the death.
 
 ## 12. A waiting concept on which this reading bears
 

@@ -102,6 +102,9 @@ Each group below turns on a bound of the concept, or on a reading, that is open.
   - Rev 6:10-11 «Ἕως πότε, ὁ δεσπότης ὁ ἅγιος καὶ ἀληθινός, οὐ κρίνεις καὶ ἐκδικεῖς τὸ αἷμα ἡμῶν», answered «ἵνα ⸀ἀναπαύσονται ἔτι χρόνον ⸀μικρόν».
   In each, a righteous one or a prophet questions God's justice to him, and God answers. The entry's Description names "the people" and "words spoken against him". Its open disagreement records g06's doubt on exactly this difference. Whether the concept reaches the righteous questioner is open (item 5).
   - Habakkuk (9 analysts), Job (8) and the place of Revelation are not used to order anything here. Their order is **unverified** where mentioned.
+- *Decided in review 3 by d11, 2027-01-02 (rv3-d04-001; the earlier wording is kept above).* Two passages of the same kinds, not read by the study, are held here: not counted, not set aside, no link queued.
+  - **Isa 29:15-16 with 29:17-21 (Isa.29.15a, Isa.29.17a).** «וַיֹּאמְרוּ מִי רֹאֵנוּ וּמִי יוֹדְעֵנוּ» (29:15) is the people's saying that YHWH does not see, the charge for which Ezek 8:12 is counted under A (d04 R4). The answer in the same block is an argument («הַפְכְּכֶם אִם־כְּחֹמֶר הַיֹּצֵר יֵחָשֵׁב», 29:16), which the entry excludes. The end of the wrongdoers («כִּי־אָפֵס עָרִיץ ... וְנִכְרְתוּ כָּל־שֹׁקְדֵי אָוֶן», 29:20) stands in the next matrix passage, a promise opened by «הֲלוֹא־עוֹד מְעַט מִזְעָר» (29:17). Whether 29:20 is YHWH's answer to the saying of 29:15 (B) or the reversal that follows the whole woe is a reading the text leaves open (item 7; decisions-review2-d07 rule 3). Isaiah is also outside the Books (item 1).
+  - **Ezek 12:21-28 (Ezek.12.21a, Ezek.12.26a).** «יַאַרְכוּ הַיָּמִים וְאָבַד כָּל־חָזוֹן» (12:22) and «לְיָמִים רַבִּים וּלְעִתִּים רְחוֹקוֹת הוּא נִבָּא» (12:27), answered «לֹא־תִמָּשֵׁךְ עוֹד כָּל־דְּבָרַי» (12:28). It is a taunt at delay, of the kind of Isa 5:19, and goes with item 3 alike (item 8).
 
 ### Examined and not admitted
 
@@ -117,6 +120,7 @@ Each group below turns on a bound of the concept, or on a reading, that is open.
 - **Luke 18:7-8.** «ὁ δὲ θεὸς οὐ μὴ ποιήσῃ τὴν ἐκδίκησιν τῶν ἐκλεκτῶν αὐτοῦ». Jesus' question and answer; no charge is quoted. It fails A.
 - **Mal 3:6-12 (Mal.3.6b).** The call «וּבְחָנוּנִי נָא בָּזֹאת» (3:10) comes before the second charge. The charge takes up its word («גַּם בָּחֲנוּ אֱלֹהִים», held link Mal.3.13a>L0), but the block is not an answer to a charge. Not counted.
 - **Mal 1:2; 2:14; 3:7-8.** The question form «וַאֲמַרְתֶּם בַּמָּה» questions love, witness and return, not justice. Not counted.
+- *Decided in review 3 by d11, 2027-01-02 (rv3-d04-001):* **Ps 50:16-21.** «הֱיוֹת־אֶהְיֶה כָמוֹךָ» (50:21) is God's own statement, in his first person, of what the wicked thought of his silence. No words of the people are quoted, and test A asks for them. It fails A on every reading. Nothing rests on the psalm's place in the order, so it is not placed.
 
 ## 3. Words and expressions
 
