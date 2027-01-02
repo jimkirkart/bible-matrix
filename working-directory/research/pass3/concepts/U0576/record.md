@@ -102,6 +102,8 @@ Whether the concept reaches them is a widening of the Description, so it is hand
 
 **11. Luke 24:25-27 (Luke.24.25a). Named.** «Ὦ ἀνόητοι καὶ βραδεῖς τῇ καρδίᾳ τοῦ πιστεύειν ἐπὶ πᾶσιν οἷς ἐλάλησαν οἱ προφῆται» (SBLGNT). T1 and T2 in the passage's own words. They are slow of heart to believe the prophets, and the risen Jesus «διερμήνευσεν αὐτοῖς ἐν πάσαις ταῖς γραφαῖς τὰ περὶ ἑαυτοῦ» (24:27). Counted also in U0355. Not held by a merged record: a concept link is queued.
 
+   *Corrected in review 3 by d08, 2027-01-02.* The quotation of Luke 24:27 above leaves out the two SBLGNT marks that stand within the span. As the edition prints it, it reads «⸀διερμήνευσεν αὐτοῖς ἐν πάσαις ταῖς γραφαῖς τὰ περὶ ⸀ἑαυτοῦ» (SBLGNT). Reason: the assignment's point from the first review, "Quote the Greek New Testament with the SBLGNT's variation marks where they stand within the span", and decisions-review1-d10, rule 9. The earlier wording is kept above. The reason of the queue line on Luke.24.25a (luke/queue.jsonl, line 261) carries the same quotation, and a line correcting it is queued.
+
 **12. Luke 24:31-32 (Luke.24.28a). Named.** «αὐτῶν δὲ διηνοίχθησαν οἱ ὀφθαλμοὶ καὶ ἐπέγνωσαν αὐτόν» (SBLGNT). T2. At the breaking of the bread their eyes were opened and they knew him. «⸀ὡς διήνοιγεν ἡμῖν τὰς γραφάς» (24:32): the same verb is used of the Scriptures. Counted also in U0355. Held by Luke.P3.concept.41.
 
 **13. Luke 24:45 (Luke.24.44b). Named.** «τότε διήνοιξεν αὐτῶν τὸν νοῦν τοῦ συνιέναι τὰς γραφάς» (SBLGNT). T2, agent the risen Jesus. He opened their mind to understand the Scriptures: the verb συνίημι of 8:10 and 18:34, and διανοίγω of 24:31-32. Held by Luke.P3.concept.41.
