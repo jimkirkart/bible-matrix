@@ -55,3 +55,39 @@ I prayed that the Father's name be hallowed in this study and His will done in i
    - 2 Chronicles: 9:29; 10:15-19; 11:1-4; 13:4-8.
    - Prophets and Writings: Hos 2:2; 3:5; 8:4; 13:10-11; Isa 7:17; Ezek 37:15-24; Zech 11:14; Dan 2:21; 4:14, 28-29; 5:26-28; Esth 1:19.
    - New Testament: Matt 21:43; Luke 1:52; Acts 13:21-22.
+3. **Stages 3 to 6.** record.md sections 2 to 7.
+4. **Stage 7.** record.md section 8, and handed-on.jsonl.
+5. **Stage 8.** Queue lines in the books' queue.jsonl (record.md section 11).
+
+## Results
+
+- **Passages: 23**, listed in record.md section 2. By book:
+  - 1 Samuel: 4
+  - 2 Samuel: 3
+  - 1 Kings: 8
+  - 2 Kings: 1
+  - 1 Chronicles: 2
+  - 2 Chronicles: 4
+  - Acts: 1
+
+  The seven Saul passages are counted subject to H1. Observations (read, not counted) are in section 12; among them are the reversal passages (Hos 2:2; Isa 11:13; Ezek 37:15-24) and the foreign kingdoms of Daniel.
+- **Decisions taken and why** (record.md sections 1 and 8):
+  - The concept is the sentence form «קָרַע ... הַמַּמְלָכָה ... וּנְתָנָהּ לְ», its sign, its reason, its receiver and its fulfilment as YHWH's doing.
+  - Saul's case is counted, because the text states it in the same sentence and 1 Kings repeats it. The boundary is handed on (H1).
+  - The houses cut off after the tearing belong to U0417, and Jeroboam's sin belongs to U0400.
+  - Isa 7:17 is an observation, because it names the division without ascribing it to YHWH (the excludes of the merged record).
+- **Queued: 23 lines**, phase "concept study U0426":
+  - 2 new links: 1Kgs.11.11b → 1Sam.15.26a (callback, probable), and 1Kgs.11.26a → 1Kgs.11.11b (within the book, repetition, probable);
+  - 21 concept links: 1-samuel 5, 2-samuel 3, 1-kings 5, 2-kings 1, 1-chronicles 2, 2-chronicles 4, acts 1.
+  - No direction change, removal or correction was needed. The matrix links read hold as recorded, with the book analysts' Pass 3 corrections.
+- **Handed on**: U0426.H1 to H5 in handed-on.jsonl.
+- **Left open**: D1 to D4 in record.md section 8.
+- **Status on 2027-01-02**: complete.
+
+## Concept advised next
+
+U0417 (the sentence on a royal house) stands in the second group (order-of-studies.md, item 67, rank 1) and is waiting. 1 Kgs 14:7-16 joins the two concepts in one oracle: "I tore the kingdom from the house of David and gave it to you ... therefore I am bringing evil on the house of Jeroboam". The receivers of the torn kingdom, Jeroboam and then Baasha, fall under that sentence (15:29; 16:1-4). The reading just done of 1 Kgs 11-16 and of the Greek 12:24a-z bears directly on it.
+
+## Prayer at the close
+
+I gave thanks to the Father for the study of His word, asked that He forgive what I have read wrongly, correct it through the council, and use the work only for the hallowing of His name, in the name of Jesus.
