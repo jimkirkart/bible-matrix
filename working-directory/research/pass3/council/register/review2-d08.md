@@ -52,3 +52,24 @@ These entries were found by d08 in review 2 (2027-01-02). d08 does not decide th
   - **(b) Count only the passages that state the concept in its own words** (18:12-13, 18:18-22, 18:23-27, and perhaps 18:6-8), and hold the rest (18:4-5, 9-11, 14-17, 33-34) with 1 Kgs 22. Support: d01 rule 4 and the specification ("The link is made only where the passage itself shows the concept"). The king's death in 18:34 shows the test applied only by what 18:27 has already said.
   - **(c) Hold all of 2 Chr 18 with 1 Kgs 22**, except where Chronicles adds words of its own. Support: Chronicles adds nothing to the concept in ch. 18. Its own words bearing on the prophets stand elsewhere, for example 2 Chr 20:20, which the study sets apart in section 12.
 - **What would settle it:** a reading of 2 Chr 18 beside 1 Kgs 22, verse by verse, under d01 rule 4, with the concept-link lines adjusted to match.
+
+---
+
+## rv2-d08-003. Hos 7:15 counted; Hos 5:2, 7:12 and 10:10 held open with Lev 26
+
+- **Study:** U0089 (God's discipline), record section 2: passage 17 (Hos 7:15, counted under test A with a qualification), and the list "Passages the entry leaves open: the discipline of Lev 26 and the covenant strokes" (Hos 5:2; 7:12; 10:10, held under F2). A concept link is queued on Hos.7.13a.
+- **Passages:**
+  - Hos 7:15 «וַאֲנִי יִסַּרְתִּי חִזַּקְתִּי זְרוֹעֹתָם וְאֵלַי יְחַשְּׁבוּ־רָע» (Hos.7.13a);
+  - Hos 7:12 «אוֹרִידֵם אַיְסִרֵם כְּשֵׁמַע לַעֲדָתָם»;
+  - Hos 5:2 «וַאֲנִי מוּסָר לְכֻלָּם»;
+  - Hos 10:10 «בְּאַוָּתִי וְאֶסֳּרֵם».
+- **Matter:**
+  - All four use יסר or מוּסָר with YHWH as subject, of Ephraim, within a few chapters of one book.
+  - The study counts 7:15 as discipline whose good end is stated: it reads «יִסַּרְתִּי» with «חִזַּקְתִּי זְרוֹעֹתָם» as training and strengthening.
+  - It holds 7:12 (three verses earlier, in the same oracle, 7:8-16), together with 5:2 and 10:10, among the covenant strokes that the entry leaves open (F2).
+  - d04 R4 (review 1) asks that a study apply its test alike.
+- **Options:**
+  - **(a) As the study has it.** Support: 7:15 pairs «יִסַּרְתִּי» with strengthening of the arms, which is a good done to them, and the stroke is not named. In 7:12 the discipline is the net and bringing down, a stroke for going to Egypt and Assyria (7:11). In 10:10 it is the gathering of peoples against them.
+  - **(b) Count 7:12 with 7:15, or hold 7:15 with 7:12.** Support: one oracle, one speaker, one verb with one object (Ephraim). The good end that test A asks for is stated in neither verse. 7:15 ends «וְאֵלַי יְחַשְּׁבוּ־רָע», and 7:16 «יִפְּלוּ בַחֶרֶב». The study itself says of 7:15 that "those disciplined answer it with evil".
+  - **(c) Hold all four under F2 until the council answers U0089 item 2** (Lev 26 and the covenant strokes). Support: Hosea's discipline of Ephraim is the covenant people under strokes, the very matter of F2.
+- **What would settle it:** the council's answer to U0089 handed-on item 2, and the word study of יסר Piel in Hosea. The word study would read whether «יִסַּרְתִּי» in 7:15 is "I trained" (with «חִזַּקְתִּי») or "I disciplined", as in 7:12 and 10:10.

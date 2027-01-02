@@ -165,3 +165,82 @@ U0436.H1-H4 are sound. Each rests on wording the record quotes, and none is clos
 - H1 (scope) stands before the council. Meanwhile the study has queued concept links for the passages outside the entry's six books and marked each line "within option 1 of U0336.H1". This keeps the matter open and does not close it.
 
 **Count for U0336:** 6 corrections; 1 reading added; 2 register entries.
+
+---
+
+## U0089. God's discipline: "whom YHWH loves he reproves"
+
+**What I read.**
+- The study: record.md (33 passages, tests A and B, F1-F7), notes-s-U0089.md and handed-on.jsonl (items 1-4). Also its 39 queue lines of phase "concept study U0089", in 15 books.
+- The entry: concept-list.md 101.1.1.
+- In the original (plain.md):
+  - Job 5:17-18; 23:8-12; 33:14-30; 34:31-32; 36:8-15;
+  - Ps 6:1-3; 38:1-3; 39:1, 8-12; 89:1, 31-35; 94:1-14; 118:17-18; 119:67, 71, 75;
+  - Deut 4:36-37; 8:2-5, 16; 11:2-7;
+  - 2 Sam 7:14-15;
+  - Prov 3:11-12; 13:24; 19:18; 22:15; 23:13-14;
+  - Hos 5:2; 7:12-16; 10:10;
+  - Mic 7:8-9; Isa 26:16; 27:7-9; 38:15-17; Hab 1:12;
+  - Jer 10:23-25; 30:11-17; 31:18-20; 46:27-28; Lam 3:27-33; 1 Kgs 11:39;
+  - Heb 12:4-13; 1 Cor 11:29-32; 2 Cor 6:9; Titus 2:11-12; Rev 3:19.
+- The Greek:
+  - CCAT Rahlfs at Job 5:17; Ps 93:12; 117:18;
+  - the writings of section 10: Wis 3:5; 11:9-10; 12:22; 2 Macc 6:12, 16; Pss. Sol. 10:1-2; 13:9; Jdt 8:27; Sir 18:13-14.
+- Sources: BDB in the library (כָּאַב); the facts for Job, Habakkuk and Titus (signatures).
+
+**What holds.**
+- Every Hebrew quotation stands in plain.md as quoted. The pieces the script did not find are spans across a verse break or carry the study's own Ketiv/Qere mark, and each was read in place. The Qere is supplied from the OSHB notes, as review 1 asked.
+- Every Greek quotation of the Old Testament and of the writings of section 10 stands in the CCAT text.
+- The tests A and B are stated before the count, and the passages that meet them only in part are listed.
+- The entry's two open disagreements (the human fathers; Lev 26) are kept open with their passages, neither counted nor excluded, and are handed on.
+- Later disclosure (Heb 12; Rev 3:19; 1 Cor 11:32; 2 Cor 6:9) is kept apart from the first hearers.
+- The links the record calls held, removed or added match the Pass 3 records. Among them are Prov.P3.link.c4, Job.P3.link.r27, the removal of Rev.3.19a>L1, and 2Cor.6.3a>P3-L0.
+
+### Plainly wrong (corrected)
+
+1. **The proposed link Ps 94:12 → Job 5:17: "The direction follows the reference, which places Job before Psalms."**
+   - The reference gives Job 1446-1406 BC (tradition) and Psalms an open range from 1446 BC. The two overlap, and Ps 94 has no heading.
+   - Under d01 rule 3, d04 R6, d07 R2 and d10 rule 10, the direction is to be judged from the texts. Here the texts give no basis, so no directed link can be made.
+   - Corrected in the record: it is an observation until a reading settles the direction. I also note that by d07 R1 the shared wording is thin («אַשְׁרֵי» and the root).
+   - Queued on Ps.94.12a.
+2. **The proposed link Jer 10:24 → Ps 6:2: "Psalms is earlier than Jeremiah in the reference of facts."**
+   - The range of Psalms overlaps Jeremiah. The basis is the heading «מִזְמוֹר לְדָוִד» (Ps 6:1; 38:1).
+   - The link stands, with the basis corrected. Queued on Jer.10.22a.
+3. **The order of section 2: "each psalm stands where the book stands", before Deuteronomy.**
+   - Under d01 rule 3, Ps 6, 38 and 39 (לְדָוִד) stand with David. Ps 89 stands after 2 Samuel by its content (it takes up 2 Sam 7:14 and laments the covenant as renounced). Ps 94, 118 and 119 stand at the book's place, with direction unsettled.
+   - Corrected by a note in section 2. Nothing in the count depends on it.
+4. **Facts with fewer than ten signatures used without signature or mark.**
+   - The notes say Job, Habakkuk and Titus "are not signed, because the basis of each is tradition only". d04 R7 requires the places resting on them to be marked unverified.
+   - Marked in section 2: Job first in the order, the direction of Prov 3:11 → Job 5:17 as stated, Habakkuk and Titus. The Prov → Job link itself is the Proverbs analyst's (Prov.P3.link.c4), and it is not touched.
+5. **Passage 10, Ps 89:31-35, labelled "Named in other words (A)".**
+   - The passage has none of test A's terms; the verb is פקד. It meets test B (strokes bounded by «וְחַסְדִּי לֹא־אָפִיר מֵעִמּוֹ»).
+   - Corrected in the record. Queued on Ps.89.29a, correcting the basis.
+6. **Passage 8, the concept link on Ps.94.8a, resting on 94:10.**
+   - The record's own limits hold 94:10 outside the concept. The queued line gives only "the argument leading to 94:12", which is the setting and not a basis (d01 rule 4).
+   - The link is held while the reading added below is open. Queued on Ps.94.8a.
+7. **Sections 8 and 11: "the library holds only the Blue Letter Bible guide to BDB".**
+   - The openscriptures BrownDriverBriggs.xml is in the library (INDEX.md), and the first review's points say so.
+   - Its entry כָּאַב gives Hiph. "pain, mar", which is the entry the study asked for. It cites no passages, so whether the Greek «μαστιγοῖ» read «וּכְאָב» as that verb stays open.
+   - Corrected in the record. U0156 D7 says the same, but that study is not in my share. The council may read it with this correction.
+8. **The Greek New Testament "quoted without the variant markers of that print".**
+   - The first review's points and d10 rule 9 ask for the edition's marks. The record now lists the seven places in its quotations where the SBLGNT has a mark.
+   - Two queued spans leave a mark out, at 1 Cor 11:32 «⸀ὑπὸ» and Titus 2:11 «⸀θεοῦ». Lines correcting them are queued on 1Cor.11.27a and Titus.2.11a.
+
+### Left open by the text (readings added)
+
+1. **Ps 94:10 «הֲיֹסֵר גּוֹיִם הֲלֹא יוֹכִיחַ».**
+   - (a) An argument from his disciplining of the nations: the study's reading, outside the concept.
+   - (b) A warning to the senseless among the people. 94:8 turns to «בֹּעֲרִים בָּעָם», «יוֹכִיחַ» has no object stated, and 94:12 follows with the blessing on the one disciplined. On (b) the verse is within the concept.
+   - Added to section 8, with a pointer in section 1.
+
+### Other findings (register)
+
+- **rv2-d08-003.** Hos 7:15 is counted under test A, while Hos 7:12 (the same oracle, the same verb, the same object), 5:2 and 10:10 are held open with Lev 26 (F2). Is the test applied alike (d04 R4)?
+
+### Handed-on matters
+
+- Items 1-4 are sound.
+- Item 3 (Job 23:10, in the entry's Includes but not counted) is handled as d07 R4 asks. The study records its reading, does not withdraw the book record's link (its queue note on Job.23.8a asks for no change until the council decides), and hands the matter on.
+- Item 4 (Books, and Ps 94:12) rests on readings I checked. The study counts Ps 94:12 and queues its concept link before the council answers. The line says "the entry's 'near it' (handed-on item 4)", so the matter stays open.
+
+**Count for U0089:** 8 corrections; 1 reading added; 1 register entry.

@@ -5,6 +5,7 @@ Concept study of Pass 3, phase 4. Analyst: s-U0089. Date: 2027-01-02. Clone: stu
 Editions:
 - Hebrew and Aramaic: the Westminster Leningrad Codex with the Open Scriptures Hebrew Bible, as printed in each book's `pass3/prep/plain.md`. That print gives the Ketiv unpointed; every Ketiv quoted is marked with its Qere, taken from the OSHB notes in `working-directory/sources/texts/openscriptures-hebrew-bible/`.
 - Greek New Testament: the SBLGNT, as printed in the same files, quoted without the variant markers of that print.
+  - *Corrected in review 2 by d08, 2027-01-02.* Review 1 (the points given with the assignment, and d10 rule 9) asks that every Greek word be quoted as the edition prints it, with its marks. In the passages quoted here the SBLGNT prints «κρινόμενοι δὲ ⸀ὑπὸ κυρίου» (1 Cor 11:32), «τοῦ ⸀θεοῦ» (Titus 2:11), «τίς ⸀γὰρ υἱὸς» (Heb 12:7), «ἄρα νόθοι ⸂καὶ οὐχ υἱοί ἐστε⸃» (Heb 12:8), «οὐ ⸀πολὺ μᾶλλον» (Heb 12:9), «πᾶσα ⸀δὲ παιδεία» (Heb 12:11) and «⸀ζήλευε» (Rev 3:19). Read each quotation with these marks. Two queued spans leave a mark out (1Cor.11.27a, Titus.2.11a), and lines correcting them are appended.
 - Greek Old Testament: the CCAT morphological text of Rahlfs' edition in the source library, cited as "LXX" with its own chapter and verse where they differ. Swete's edition, from `working-directory/sources/texts/swete-pass2/`, is cited by name.
 
 Verse numbers are those of the matrix (the Masoretic numbering of the Psalm titles: Ps 6:2 is 6:1 in English Bibles). English renderings are the analyst's own, word for word.
@@ -59,6 +60,7 @@ The text shows these things.
 **Limits the text sets.**
 - **The book of Job does not make discipline the cause of Job's suffering.** The frame gives another cause (Job 1:8-12; 2:3, «וַתְּסִיתֵנִי בוֹ לְבַלְּעוֹ חִנָּם»). The words on discipline are spoken by Eliphaz (5:17-18) and Elihu (33:14-30; 36:8-15). YHWH says of the three friends: «כִּי לֹא דִבַּרְתֶּם אֵלַי נְכוֹנָה כְּעַבְדִּי אִיּוֹב» ("for you have not spoken of me what is right, as my servant Job has", 42:7). He does not name Elihu. The book therefore holds discipline as true of God, in the mouths of those who spoke it, but not as the explanation of Job's case (the Job record, Job.P3.concept.15). Eliphaz's saying is taken up without qualification in Prov 3:11 (link, section 7).
 - **Not the punishment of enemies.** The entry excludes it, and the text sets the two apart (Jer 30:11, 16; 46:28; Jer 10:25 against 10:24). Ps 94:10 «הֲיֹסֵר גּוֹיִם הֲלֹא יוֹכִיחַ» uses the verb of the nations, but as the argument from the lesser to the greater (the one who disciplines nations will not fail to punish); the blessing of 94:12 is for the one disciplined from the law.
+  - *Added in review 2 by d08, 2027-01-02.* Another reading of Ps 94:10 is set out in section 8.
 - **Not anger that destroys.** «וְאֶל־הֲמִיתוֹ אַל־תִּשָּׂא נַפְשֶׁךָ» (Prov 19:18); «אַל־בְּאַפְּךָ» (Ps 6:2; Jer 10:24).
 - **Not testing as such.** Passages that speak of testing or refining (בחן, צרף, נסה) are God's testing of the heart (U0106), unless the text joins them to discipline, as Deut 8:2-5 does. Job 23:10 names testing only (section 2; handed-on item 3).
 
@@ -71,6 +73,13 @@ The text shows these things.
 ## 2. The passages, in the order of writing
 
 Order by the reference of facts: Job, Psalms (the book is placed as one; each psalm stands where the book stands), Deuteronomy, 2 Samuel, Proverbs, Hosea, Micah, Isaiah, Habakkuk, Jeremiah, Lamentations, 1 Kings; Hebrews, 1 Corinthians, 2 Corinthians, Titus, Revelation.
+
+*Corrected in review 2 by d08, 2027-01-02.* This order does not follow rule 3 of the review 1 decisions (d01), under which a psalm is placed by its heading or content where the text gives ground. The reference gives Psalms an open range from 1446 BC, and that range overlaps every book here.
+- Ps 6, 38 and 39 are headed «לְדָוִד» (6:1; 38:1; 39:1), so they stand with David: after Deuteronomy, and with 2 Samuel.
+- Ps 89 is headed «לְאֵיתָן הָאֶזְרָחִי» (89:1). By its content it takes up 2 Sam 7:14 (Ps.89.29a>L1) and laments the covenant as renounced (89:39-46), so it stands after 2 Samuel.
+- Ps 94, 118 and 119 have no heading that places them. They stand at the book's place, and the direction between them and any overlapping book (Job among them) is unsettled.
+- Nothing in the counting changes. The direction of the link proposed from Ps 94:12 to Job 5:17 does change (section 12).
+- The facts for Job (8 signatures when this review was made), Habakkuk (9) and Titus (5) have fewer than ten signatures. The study used them and, by its notes, did not sign them. Under d04 R7 the places that rest on them are marked here as unverified: the place of Job first in this order, the direction of Prov 3:11 → Job 5:17 as the study states it, the place of Habakkuk, and the place of Titus.
 
 **The tests of what counts.** A passage is counted if its wording meets one of these tests.
 - **A (named).** God (YHWH, Eloah, Shaddai, the Lord, the Father) is said, by the passage or by a speaker in it, to discipline, reprove or correct one of his own or his people. The wording for this is יסר, מוּסָר, יכח Hiphil, תּוֹכַחַת, παιδεύω, παιδεία or ἐλέγχω. The wording must also state or show that the discipline is for the good of the one disciplined: correction, turning back, learning, life and not death, measure and not a full end, or love. A petition that the discipline be so, or a blessing on the one who receives it, meets the test.
@@ -102,12 +111,14 @@ God speaks in the dream: «אָז יִגְלֶה אֹזֶן אֲנָשִׁים �
 «הָסֵר מֵעָלַי נִגְעֶךָ ... בְּתוֹכָחוֹת עַל־עָוֺן יִסַּרְתָּ אִישׁ וַתֶּמֶס כָּעָשׁ חֲמוּדוֹ» ("remove your stroke from me ... with reproofs for iniquity you discipline a man, and you melt like a moth what he desires"). The hope is in 39:8-9. Counted with a qualification.
 
 ### Passage 8. Psalm 94:10-14 (Ps.94.8a; Ps.94.12a). Named (A).
+*Corrected in review 2 by d08, 2027-01-02.* Section 1 ("Limits the text sets") holds Ps 94:10 outside the concept: it is the argument from his disciplining of the nations. Yet the study queued a concept link on Ps.94.8a on the ground of 94:10 alone («הֲיֹסֵר גּוֹיִם הֲלֹא יוֹכִיחַ», "the argument leading to 94:12"). Under d01 rule 4 the setting of a passage is not a basis for a concept link. The link is held while the reading of 94:10 is open (section 8, the reading added in review 2), and a line saying so is appended. The link on Ps.94.12a stands.
 «אַשְׁרֵי הַגֶּבֶר אֲשֶׁר־תְּיַסְּרֶנּוּ יָּהּ וּמִתּוֹרָתְךָ תְלַמְּדֶנּוּ לְהַשְׁקִיט לוֹ מִימֵי רָע ... כִּי לֹא־יִטֹּשׁ יְהוָה עַמּוֹ» ("blessed is the man whom you discipline, Yah, and teach from your law, to give him rest from days of evil ... for YHWH will not forsake his people", 94:12-14). 94:10 «הֲיֹסֵר גּוֹיִם הֲלֹא יוֹכִיחַ» argues from his disciplining of the nations (section 1, limits). The entry places 94:12 "near it"; by the test it is within the concept. The blessing has the form of Job 5:17; a link is proposed (section 12).
 
 ### Passage 9. Psalm 118:17-18 (Ps.118.15a). Named (A).
 «לֹא אָמוּת כִּי־אֶחְיֶה וַאֲסַפֵּר מַעֲשֵׂי יָהּ יַסֹּר יִסְּרַנִּי יָּהּ וְלַמָּוֶת לֹא נְתָנָנִי» ("I shall not die but live ... Yah has disciplined me severely, but to death he has not given me"). Taken up in 2 Cor 6:9 (2Cor.6.3a>P3-L0, a Pass 3 addition).
 
 ### Passage 10. Psalm 89:31-35 (Ps.89.29a). Named in other words (A).
+*Corrected in review 2 by d08, 2027-01-02.* The label does not fit the tests of section 2. Test A requires one of the terms יסר, מוּסָר, יכח Hiphil, תּוֹכַחַת, παιδεύω, παιδεία or ἐλέγχω, and Ps 89:31-34 has none of them (the verb is פקד, with «בְשֵׁבֶט» and «וּבִנְגָעִים»). The passage meets test B: God sends the strokes on his own, and their character is bounded by the lovingkindness kept («וְחַסְדִּי לֹא־אָפִיר מֵעִמּוֹ»). Read "Described in other words (B)". The study's queued line gives "named (test A)", and a line correcting the basis is appended.
 «אִם־יַעַזְבוּ בָנָיו תּוֹרָתִי ... וּפָקַדְתִּי בְשֵׁבֶט פִּשְׁעָם וּבִנְגָעִים עֲוֺנָם וְחַסְדִּי לֹא־אָפִיר מֵעִמּוֹ וְלֹא־אֲשַׁקֵּר בֶּאֱמוּנָתִי» ("if his sons forsake my law ... I will visit their transgression with the rod and their iniquity with strokes; but my lovingkindness I will not break off from him", 89:31-34). It takes up 2 Sam 7:14 (Ps.89.29a>L1, holds). The verb is פקד, but the rod of the son, set against the lovingkindness kept, is the discipline of 2 Sam 7:14. The psalm goes on to lament as if the covenant were renounced: «נֵאַרְתָּה בְּרִית עַבְדֶּךָ» (89:40), «אַיֵּה חֲסָדֶיךָ הָרִאשֹׁנִים» (89:50) (section 4).
 
 ### Passage 11. Psalm 119:67, 71, 75 (Ps.119.65a; Ps.119.73a). Described in other words (B).
@@ -322,6 +333,7 @@ These are provisional judgements for the word studies. Two senses are left to th
   - Hebrews reads «παιδεύει» with Rahlfs and adds «μου» after «Υἱέ» (12:5-6; the Heb.12.4b>L0 Note).
   - Philo (Congr. 177, ed. Wendland) reads «ὃν γὰρ ἀγαπᾷ κύριος ἐλέγχει, μαστιγοῖ δὲ πάντα υἱὸν ὃν παραδέχεται», with Swete's verb.
   - The Greek «μαστιγοῖ» stands where MT has «וּכְאָב» ("and as a father"). Whether the Greek read the consonants as a form of the verb כאב ("to cause pain") is not shown by any source in the library: citation needed (a Hebrew lexicon entry for כאב Hiphil, as BDB or HALOT; the library holds only the Blue Letter Bible guide to BDB, which has no entries). This was recorded first in U0156 (D7). It bears here because the MT's father is the link to Deut 8:5, which the Greek lacks in 3:12 and Hebrews supplies from Deut 8:5 (12:7).
+    - *Corrected in review 2 by d08, 2027-01-02.* Brown-Driver-Briggs is in the library in full entry form (abridged), not only as the Blue Letter Bible guide: `raw.githubusercontent.com/openscriptures/HebrewLexicon/master/BrownDriverBriggs.xml`, listed in INDEX.md. Its entry כָּאַב vb. gives Qal "be in pain" and Hiph. "pain, mar", so the Hiphil the study asked about is attested in the lexicon. The library copy cites no passages for the stems and does not mention Prov 3:12. So it does not show whether the Greek read «וּכְאָב» as a form of that verb, and that question stays open (citation needed for the reading of Prov 3:12 only).
 - **2 Sam 7:14 and 1 Chr 17:13.** Samuel has «אֲשֶׁר בְּהַעֲוֺתוֹ וְהֹכַחְתִּיו בְּשֵׁבֶט אֲנָשִׁים וּבְנִגְעֵי בְּנֵי אָדָם»; Chronicles, in the same place, has «וְחַסְדִּי לֹא־אָסִיר מֵעִמּוֹ» without the clause of reproof. The two accounts are recorded, not harmonised. LXX 2 Sam 7:14: «καὶ ἐλέγξω αὐτὸν ἐν ῥάβδῳ ἀνδρῶν».
 - **Jer 30:10-11.** No text in the LXX, where Jer 37:9 is followed by 37:12. The words stand in both at Jer 46:27-28 (LXX 26:27-28, «καὶ παιδεύσω σε εἰς κρίμα»).
 - **Hab 1:12.** MT «וְצוּר לְהוֹכִיחַ יְסַדְתּוֹ» ("and, O Rock, you have established him to reprove"). LXX «καὶ ἔπλασέν με τοῦ ἐλέγχειν παιδείαν αὐτοῦ» ("and he formed me to reprove his discipline"). MT «לֹא נָמוּת»; LXX «καὶ οὐ μὴ ἀποθάνωμεν». Any claim about an earlier form of «לֹא נָמוּת» would need a source on the scribal corrections of the text (citation needed); none is made.
@@ -330,6 +342,10 @@ These are provisional judgements for the word studies. Two senses are left to th
 - **Hos 7:15.** LXX «κἀγὼ κατίσχυσα τοὺς βραχίονας αὐτῶν», without «יִסַּרְתִּי».
 - **Jer 10:24.** LXX «παίδευσον ἡμᾶς», plural, for MT «יַסְּרֵנִי».
 - **Isa 26:16.** LXX «ἐν θλίψει μικρᾷ ἡ παιδεία σου ἡμῖν» ("in small affliction your discipline was on us").
+- **Ps 94:10 «הֲיֹסֵר גּוֹיִם הֲלֹא יוֹכִיחַ».** *Added in review 2 by d08, 2027-01-02.*
+  - (a) The record's reading: an argument from his disciplining of the nations. The one who disciplines nations will surely reprove, so the verse lies at the limit and outside the concept. Support: «גּוֹיִם» is the object of יסר; and 94:2-7 is about the wicked who crush «עַמְּךָ».
+  - (b) A warning to the senseless among the people. Support: 94:8 turns to «בֹּעֲרִים בָּעָם וּכְסִילִים»; 94:10 asks whether he who disciplines the nations will not reprove them («הֲלֹא יוֹכִיחַ», with no object stated); and 94:12 at once blesses the man whom Yah disciplines. On (b), the reproof threatened is of fools within his people, and the verse is within the concept as the reproof that precedes the blessing of 94:12.
+  - The text leaves it open, since «יוֹכִיחַ» has no object. The concept link of Ps.94.8a waits on this reading.
 - **SBLGNT apparatus** (library):
   - Heb 12:7 γὰρ] + ἐστιν RP;
   - Heb 12:8 καὶ οὐχ υἱοί ἐστε] ἐστε καὶ οὐχ υἱοί RP;
@@ -389,6 +405,7 @@ All are read in the CCAT Greek in the source library, and Philo in First1KGreek.
 - The source library's INDEX.md, and the repository's working-directory/sources/, were checked before each claim of absence.
   - Swete is in the repository, and the SBLGNT apparatus and CCAT Rahlfs are in the library.
   - BDB is present only as the Blue Letter Bible guide, which has no lexicon entries; hence the "citation needed" in section 8.
+    - *Corrected in review 2 by d08, 2027-01-02.* Not so. The openscriptures BrownDriverBriggs.xml is in the library (INDEX.md), and section 8 is brought up to date from it.
 - Philo's De congressu was downloaded in full today and entered in INDEX.md. So were two files downloaded in error while locating it (De confusione linguarum and De migratione Abrahami, unread beyond their titles).
 - No modern translation is quoted. No source was refused or blocked.
 
@@ -403,7 +420,9 @@ Every link cited was looked up in the book's matrix, in its Pass 3 link records 
      - the root of מוּסָר (יסר) in both;
      - the LXX makes the likeness plain: Ps 93:12 «μακάριος ἄνθρωπος ὃν ἂν σὺ παιδεύσῃς κύριε» and Job 5:17 «μακάριος δὲ ἄνθρωπος ὃν ἤλεγξεν ὁ κύριος».
      I looked it up in the Psalms matrix (Ps.94.12a: L0 → 1 Sam 12:22 only), the Psalms links.jsonl and queue, and the Job queue: no such link is held, removed or queued. The direction follows the reference, which places Job before Psalms.
+     - *Corrected in review 2 by d08, 2027-01-02.* The direction does not follow from the reference. The reference gives Job 1446-1406 BC (tradition, fewer than ten signatures) and Psalms an open range from 1446 BC, so the two overlap. Under d01 rule 3, d04 R6, d07 R2 and d10 rule 10, the direction between overlapping books is judged from the texts and recorded with its basis. Ps 94 has no heading, and nothing in its content places it. No link is to be made that says one author takes up the other. The relation is recorded as an observation, with the wording at both ends as given above, until a reading settles the direction. The wording is also thin for a link by d07 R1: «אַשְׁרֵי» with a different noun, a different verb, and the root יסר in a verb at one end and a noun at the other. A line correcting the queued link is appended.
   2. Jer 10:24 «יַסְּרֵנִי יְהוָה אַךְ־בְּמִשְׁפָּט אַל־בְּאַפְּךָ» → Ps 6:2 «יְהוָה אַל־בְּאַפְּךָ תוֹכִיחֵנִי וְאַל־בַּחֲמָתְךָ תְיַסְּרֵנִי» (and Ps 38:2). Kind: allusion. Basis: a petition to YHWH, by name, to be disciplined (יסר, with the first person as object) «אַל־בְּאַפְּךָ»: three elements shared in one petition. I looked it up in the Jeremiah matrix (Jer.10.22a: L0 → Jer 9:10 only; incoming from Ps 79:5, Prov 16:9; 20:24, 1 Thess 4:5), the Jeremiah links.jsonl and queue (Jer.P3.L.216 adds Jer.10.22a>P3-L1, not to Ps 6), and the Psalms queue: no such link is held, removed or queued. The direction follows the reference, which places Psalms before Jeremiah.
+     - *Corrected in review 2 by d08, 2027-01-02.* "The reference ... places Psalms before Jeremiah" is not so: the range of Psalms overlaps Jeremiah. The basis for the direction is the heading of Ps 6, «מִזְמוֹר לְדָוִד» (6:1), and of Ps 38, «מִזְמוֹר לְדָוִד לְהַזְכִּיר» (38:1). These place the psalms with David, before Jeremiah (d01 rule 3). The proposed link stands with that basis, and a line restating the basis is appended.
 - **No other link is called missing.**
 
 ## 13. Changes queued and matters handed on
