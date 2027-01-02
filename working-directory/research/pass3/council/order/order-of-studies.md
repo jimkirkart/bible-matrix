@@ -132,8 +132,8 @@ Each of these was taken up by the analyst named, under the paragraph of the Pass
 - U0524. The people's binding pledge under oath to walk in God's law: assigned 2027-01-02, study-12; finished 2027-01-02, taken up by s-U0525, which stands beneath it and whose reading of Neh 9-10 and 13 holds its passages
 - U0020. The land that YHWH gives, sworn to the fathers, and its inheritance and possession: assigned 2027-01-02, study-02; finished 2027-01-02, taken up by s-U0014, whose reading of the land passages of Deut 1:8; 30:20; Num 14:23; 32:11; Josh 1:2-6; 21:43 bears directly on it
 - U0177. The oath sworn by the name of YHWH and the vow made to him bind those who make them: assigned 2027-01-02, study-12; finished 2027-01-02, taken up by s-U0524, whose handed-on matter on the oath sworn by YHWH's name bears directly on it
-- U0130. The inheritance (נַחֲלָה): the land allotted by lot before YHWH, held from the fathers, and seized: assigned 2027-01-02, study-02, taken up by s-U0022, the reading of the land promised to the fathers bears directly on the inheritance
-- U0336. True and false prophecy: prophets YHWH sent and prophets he did not send («לֹא־שָׁלַחְתִּי אֶת־הַנְּבִאִים וְהֵם רָצוּ»): assigned 2027-01-02, study-08, taken up by s-U0306, named by the analyst as bearing directly on the study just finished
+- U0130. The inheritance (נַחֲלָה): the land allotted by lot before YHWH, held from the fathers, and seized: assigned 2027-01-02, study-02, taken up by s-U0020, named by the analyst as bearing directly on the study just finished
+- U0336. True and false prophecy: prophets YHWH sent and prophets he did not send («לֹא־שָׁלַחְתִּי אֶת־הַנְּבִאִים וְהֵם רָצוּ»): assigned 2027-01-02, study-08, taken up by s-U0490, named by the analyst as bearing directly on the study just finished
 
 ## The second group
 
@@ -159,7 +159,7 @@ Selected by the standing council on 2 January 2027, in `second-group.md` beside 
 18. U0113. The Passover, its memorial and the teaching of the children: rank 1: waiting
 19. U0114. The sabbath: remembered and hallowed, a sign between YHWH and Israel, made for man, profaned or kept: rank 1: waiting
 20. U0115. The kinsman-redeemer, redemption and release in the jubilee: rank 1: assigned 2027-01-02, study-06, taken up by s-U0111
-21. U0116. Blessing and curse, life and death, set before Israel by YHWH's statutes, and the curse written in the law of Moses carried out: rank 1: assigned 2027-01-02, study-12, taken up by s-U0021
+21. U0116. Blessing and curse, life and death, set before Israel by YHWH's statutes, and the curse written in the law of Moses carried out: rank 1: assigned 2027-01-02, study-12, taken up by s-U0177
 22. U0128. A holy people, a kingdom of priests and a holy nation, God's treasured possession: rank 1: waiting
 23. U0129. YHWH will not forsake his people, for his great name's sake: rank 1: waiting
 24. U0133. The nations left to test Israel: rank 1: waiting
@@ -252,7 +252,7 @@ Selected by the standing council on 2 January 2027, in `second-group.md` beside 
 111. U0634. Judgment written of beforehand: rank 1: waiting
 112. U0635. The angels who sinned, kept for judgment: rank 1: waiting
 113. U0637. Darkness kept for ever: rank 1: waiting
-114. U0639. The defeat of the devil and the freeing from the fear of death: rank 1: assigned 2027-01-02, study-09, taken up by s-U0052
+114. U0639. The defeat of the devil and the freeing from the fear of death: rank 1: assigned 2027-01-02, study-09, taken up by s-U0628
 115. U0656. Snatching from the fire: rank 1: waiting
 116. U0657. Hatred of the garment spotted by the flesh: rank 1: waiting
 117. U0665. Curse and blessing (κατάρα, εὐλογία): rank 1: waiting
