@@ -235,3 +235,114 @@ Reason: The first statement names the drought YHWH called "upon the corn, and up
 Dependence: strong.
 On: U0309 (YHWH the giver of the land's produce, withheld and restored).
 Reason: The promise names the seed, the vine, the fig tree, the pomegranate and the olive (Hag 2:19) set against the blasting and mildew YHWH sent (2:17), the withholding and restoring of produce that is U0309's centre.
+
+### U0479. YHWH the giver of rain
+
+Dependence: strong.
+On: U0309 (YHWH the giver of the land's produce, withheld and restored).
+Reason: The entry is placed beneath U0309 by agreement, and its centre, rain asked of YHWH and not of the teraphim and withheld from those who do not come up (Zech 10:1-2; 14:17), is the gift of U0309 set against the false givers.
+
+### U0480. Truth, justice and mercy required
+
+Dependence: partial.
+On: U0824 (I will have mercy, and not sacrifice); U0039 (YHWH dwelling in the midst of his people), in part.
+Reason: The requirement is given in place of the fast that served the worshipper (Zech 7:5-10), the pattern of "mercy and not sacrifice", and Jerusalem is "the city of truth" because YHWH returns to dwell in her midst (8:3); but the commands of 7:9-10 and 8:16-17 are read in their own words.
+
+### U0481. Fasting turned to feasting
+
+Dependence: partial.
+On: U0316 (YHWH's zeal for his land and his jealousy for Zion); U0039 (YHWH dwelling in the midst of his people); U0413 (The covenant formula).
+Reason: The turning of the fasts (Zech 8:19) is the last of the words of Zech 8 that open with "I was jealous for Zion with great jealousy" (8:2), "I will dwell in the midst of Jerusalem" (8:3) and "they shall be my people, and I will be their God" (8:8), but the question "did ye at all fast unto me?" (7:5) and its answer can be read without them.
+
+### U0482. The king who comes
+
+Dependence: strong.
+On: U0096 (YHWH's anointed king of David's line: "his anointed", the son of David, the Christ); U0093 (YHWH reigns), in part.
+Reason: The king's rule "from sea even to sea" (Zech 9:10) is the rule of the royal Ps 72:8, which U0096 holds, and Matt 21:5 and John 12:15 read the entry's passage of the son of David entering Jerusalem; the entry's open placement is beneath U0096, and the king stands beside YHWH king over all the earth (Zech 14:9).
+
+### U0483. The pierced one, and the mourning over him
+
+Dependence: strong.
+On: U0846 (The Son of Man must suffer and be lifted up); U0920 ("Who is and who was and who is coming"; "Alpha and Omega").
+Reason: In YHWH's words the pierced one is joined to YHWH himself, «וְהִבִּיטוּ אֵלַי אֵת אֲשֶׁר־דָּקָרוּ» (Zech 12:10); John reads it of the one lifted up on the cross (John 19:37, with 3:14; 12:32-34), and Rev 1:7 is answered at once by "I am Alpha and Omega ... which is, and which was, and which is to come" (1:8).
+
+### U0485. The Lord's coming to his temple
+
+Dependence: strong.
+On: U0509 (The justice of God questioned and answered); U0512 (YHWH's unchangeableness).
+Reason: The coming is the answer to "Where is the God of judgment?" (Mal 2:17-3:5), which U0509 holds as its first answer, and the question "who may abide the day of his coming?" (3:2) is answered by "I am YHWH, I change not; therefore ye sons of Jacob are not consumed" (3:6).
+
+### U0486. Refining and purification
+
+Dependence: strong.
+On: U0509 (The justice of God questioned and answered); U0413 (The covenant formula); U0512 (YHWH's unchangeableness), in part.
+Reason: The refining of the sons of Levi is part of the coming that answers the complaint (Mal 3:2-4), and in Zechariah the refining of the third part ends "I will say, It is my people: and they shall say, YHWH is my God" (Zech 13:9), the formula of U0413.
+
+### U0487. The distinction between righteous and wicked
+
+Dependence: strong.
+On: U0509 (The justice of God questioned and answered); U0156 (YHWH the Father of his people ... spares as a father spares a son who serves him); U0060 (Distinction: God sets his people apart), in part.
+Reason: The entry is placed beneath U0509, whose second answer it is (Mal 3:13-21), and the distinction rests on "they shall be mine ... and I will spare them, as a man spareth his own son that serveth him" (3:17), which U0156 holds.
+
+### U0488. Serving God
+
+Dependence: strong.
+On: U0156 (YHWH the Father of his people); U0509 (The justice of God questioned and answered).
+Reason: Serving God is defined by "his own son that serveth him" (Mal 3:17), which U0156 holds, as the answer to the complaint "It is vain to serve God" (3:14) that U0509 holds.
+
+### U0489. Holiness and uncleanness, and how they pass
+
+Dependence: strong.
+On: U0064 (Holiness: the holiness of YHWH, the Holy One, and "Holy to YHWH").
+Reason: The question "shall it be holy?" (Hag 2:12) concerns holy flesh set apart to YHWH, and the entry is placed beneath U0064; the passing of holiness and uncleanness cannot be read without holiness as U0064 holds it.
+
+### U0490. The one sent by YHWH of hosts
+
+Dependence: strong.
+On: U0117 (The word of YHWH that does not fail); U0039 (YHWH dwelling in the midst of his people); U0413 (The covenant formula); U0458 (YHWH chooses Jerusalem again), in part.
+Reason: The refrain ties the knowing of the one sent to the fulfilment of the word (Zech 4:9; 6:15), and in 2:12-16 it stands between "I will dwell in the midst of thee", "many nations ... shall be my people" and "shall choose Jerusalem again"; the text leaves unclear who speaks (H-Zech-11), which changes the first group but not this dependence, since under either reading the refrain cannot be read without these concepts.
+
+### U0491. The turning about
+
+Dependence: none.
+Reason: The reversal is narrated in the passive with no agent named (Esth 9:1, 22), and no first-group concept is needed to read it.
+
+### U0492. The plan returned on the planner's head
+
+Dependence: none.
+Reason: Haman's plan returned on his head (Esth 5:14; 7:10; 9:25) is read from the narrative, and it is placed beneath U0011, which is not of the first group.
+
+### U0493. Mourning turned to joy
+
+Dependence: none.
+Reason: The mourning and the joy that answers it (Esth 4:1-3; 8:16-17; 9:22) are read from Esther, whose parallels where YHWH turns mourning (Jer 31:13) are observations only.
+
+### U0494. The decree of destruction against the Jews
+
+Dependence: none.
+Reason: The decree and its stages (Esth 3:6-15; 7:4; 8:3-13) are read from the narrative alone.
+
+### U0495. Relief and deliverance for the Jews
+
+Dependence: none.
+Reason: The deliverance "from another place" (Esth 4:14) is narrated without naming its source, and whether it speaks of God is handed on (H-Esth-01).
+
+### U0496. Rest from enemies
+
+Dependence: none.
+Reason: The rest from enemies (Esth 9:16-22) names no giver, and its possible join is to U0131, which is not of the first group.
+
+### U0497. The days of Purim remembered in every generation
+
+Dependence: none.
+Reason: The establishing of Purim (Esth 9:20-32) is read from the letters and the narrative alone.
+
+### U0498. The writing that cannot be revoked
+
+Dependence: none.
+Reason: The irrevocable law of Persia and Media (Esth 1:19; 8:8; 9:27) is read from Esther alone.
+
+### U0499. Mordecai of Kish and Haman the Agagite
+
+Dependence: none.
+Reason: The opposition of the line of Kish and the Agagite takes up 1 Sam 9 and 15 (Esth 2:5; 3:1), whose kingdom given to a better neighbour is U0426's and not a first-group concept.
