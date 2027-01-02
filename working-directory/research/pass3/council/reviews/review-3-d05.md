@@ -73,3 +73,32 @@ U0291.H1-H4 are sound. H1 (U0291 beneath U0290) states from the entry's own Incl
 Corrections: 2. Readings added: 1. Register entries: 2.
 
 ---
+## U0004. The seventh day: God's rest
+
+**What was read.** The record (sections 1-13), `notes-s-U0004.md`, `handed-on.jsonl` (U0004.H1-H4), the entry (concept-list.md 136.1.3, with the cross-reference 47.1 beneath U0105), and the 3 lines of the phase "concept study U0004" (exodus 2, hebrews 1; each a held line naming H1, and the Exodus lines H2). In the original: Gen 1:31-2:4; 5:29; Exod 16:23-30; 20:8-11; 23:12; 31:12-17; 34:21; 35:2; 39:32, 43; 40:33; Lev 23:3; Deut 5:12-15; Neh 9:14; Ezek 20:12; Isa 40:28; Heb 3:18-4:11; John 5:16-18; Mark 2:27; Matt 12:8. In Rahlfs: every Greek span (Gen 2:2-3; Exod 20:11; 23:12; 31:17). The SBLGNT marks at Heb 4:3 and John 5:17. In `links.jsonl`: Gen.2.1a>L0 (in the "holds" list), Exod.20.8b>P3-L0, Exod.31.12b>P3-L0 and Heb.4.1b>L0 (completed as an explicit citation). The branch apocrypha-pseudepigrapha: Jubilees 2:1-32 (`site/data/text/Jub.js`). The library index for the Samaritan Pentateuch and the Peshitta. The signatures of Genesis, Exodus, Hebrews, Deuteronomy and the canon fact (ten or more analysts each).
+
+The study is exact and restrained. It counts the one passage the entry includes, holds the three later tellings of God's rest at the boundary with lines that say plainly they wait on H1 (and H2), and counts Heb 4:4 for its own words, not for the unquoted Gen 2:3 (d08 rule 3). Its direction of the Exodus → Genesis links is rightly left unsettled, since the texts give no basis that places Exodus after the end of Genesis's range (d07 rule 6). Every span stands as quoted, with the SBLGNT marks where they fall. The Greek divergences (Gen 2:2 "the sixth day"; Exod 20:11; 31:17) are recorded and not harmonized, and Philo is read in the library's Greek and weighed as a lower tier.
+
+### Plainly wrong (corrected)
+
+1. **D1 and section 10: Jubilees called "not held" and "citation needed".** Jubilees is held by the project on the branch apocrypha-pseudepigrapha (English only), where the Pass 3 instructions direct it to be read. It bears on D1 directly: Jub 2:16 "And He finished all his work on the sixth day". Marked notes after D1 and after the line "Not held" give Jub 2:1, 2:16-21, 2:25 and 2:30-32, weighed as a translation and as an outside reading; the earlier wording is kept. The Samaritan Pentateuch and the Peshitta are not in the library index, and their "citation needed" stands. No queue line follows.
+
+Queue lines appended: 0.
+
+### Left open by the text (readings added)
+
+None. The open readings (the sixth or the seventh day in the Greek; the verbs of God's rest; the ground clauses of Exod 20:11 and 31:17; the placement beneath U0105) are recorded in D1-D5 and H1-H3.
+
+### Other findings (register)
+
+None.
+
+### Handed-on matters
+
+U0004.H1-H4 are sound. H1 (the Includes "Gen 2:1-3 only" and the Books) is the one matter on which the three held lines wait, and it states both options with the later passages' own words. H2 (the ground clause of the Sabbath command, with U0114) is a true boundary question, since the Excludes give the command to U0114 while the clause tells God's rest. H3 refers to U0105.H1 and adds the study's readings without closing it. H4 (the direction of five standing Exodus → Genesis links) is properly handed on: the reference gives both books 1446-1406 BC, and the study changes no link.
+
+### Count for U0004
+
+Corrections: 1. Readings added: 0. Register entries: 0.
+
+---
