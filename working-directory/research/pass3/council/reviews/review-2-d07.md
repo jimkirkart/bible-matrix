@@ -1,0 +1,103 @@
+# Review 2 of the concept studies: member d07
+
+Standing council of the Pass 3 concept council. Review 2 covers the 44 studies finished since review 1. This is member d07's share: U0117, U0116, U0064 and U0070. I took no part in writing any of them. Date: 2027-01-02. Assignment: `/home/user/tools/council/review2-d07.md`. Notes: `../notes/2027-01-02-d07-review-2.md`. Register entries: `../register/review2-d07.md`.
+
+Each study was tested against the text, the concept-study brief, the specification of meaning, the rules of the standing council decided in review 1 (the four files `../register/decisions-review1-*.md`), and the points from the first review that its assignment added (`/home/user/tools/studies/U0158.md`).
+
+The studies are set out in the order in which I reviewed them. Each study was committed on its own.
+
+Each section gives the unit and its name, what I read, and the findings under three headings:
+- **Plainly wrong (corrected):** what I changed in the record and why, and the queue lines this required.
+- **Left open by the text (reading added):** the divergent reading I added to the record.
+- **Other findings (dispute register):** the matters entered in the register for other members to decide.
+
+Each section then says whether the study's handed-on matters are sound, and ends with a count.
+
+Every note I put in a record begins "Corrected in review 2 by d07, 2027-01-02" or "Added in review 2 by d07, 2027-01-02". The earlier wording is kept above it. Every queue line I appended has the phase "review 2 of the concept studies". No queue line was changed or deleted.
+
+---
+
+## U0117. The word of YHWH that does not fail: spoken, and fulfilled as he spoke
+
+### What I read
+
+- The entry (concept-list.md 79.2). The record (226 passages), the notes and the handed-on file (H1 to H5) of the study. The 170 queue lines of phase "concept study U0117" in 32 books.
+- In Hebrew and Aramaic, every passage of section 2 that the study counts, with its context. I read at greater length:
+  - Gen 18:10-14; 21:1-2; Exod 4:21; 7:3-4, 13, 22; 8:11, 15; 9:12, 35;
+  - Num 11:18-23, 31; 14:26-35; 22:18-38; 23:5-26; 24:13; 26:63-65;
+  - Deut 1:10-11; 3:23-28; 7:6; 14:2; 18:20-22; 26:16-19; 31:1-6;
+  - Josh 21:43-45; 23:14-16; Judg 13:12-17;
+  - 1 Sam 2:30-34; 3:11-20; 15:11, 29, 35; 2 Sam 7:25-29;
+  - Isa 40:6-8; 44:26; 46:10-11; 48:3-5; 55:10-11;
+  - Jer 1:11-12; 27:22; 33:10-14; 39:15-18; 40:2-3; 44:26-29;
+  - every verse of Ezekiel with «דִּבַּרְתִּי» (5:13, 15, 17; 6:10; 13:7; 17:21, 24; 21:22, 37; 22:14; 23:34; 24:14; 26:5, 14; 28:10; 30:12; 34:24; 36:5-6, 36; 37:14; 38:17, 19; 39:5, 8), and 12:21-28; 24:24-27; 33:21-22, 33;
+  - Dan 4:28-30; 9:2, 11-13;
+  - 1 Kgs 8:15-26, 56; 13:1-5, 26, 32; 21:19, 29; 22:28, 38; 2 Kgs 9:26, 36; 10:10; 17:13, 23; 20:17; 22:16-20; 23:16, 29; 24:2, 13;
+  - 2 Chr 36:21-23; Ezra 1:1-11; 3:10-11; 5:1; 6:14; Neh 9:8; Zech 1:6.
+- In Greek: Luke 1:20, 37, 45, 55, 70; 2:29; 21:33; Rom 3:3-4; 9:6; 15:8; 2 Cor 1:20; Heb 6:17-18; 10:23, 37; 1 Pet 1:24-25; 2 Pet 3:9; Titus 1:2; Matt 5:18; 24:35; Mark 13:31; Rev 10:7; 17:17; 21:5; 22:6.
+- The Ketiv and Qere of Judg 13:17; 1 Kgs 8:26; 21:29; 2 Kgs 17:13; Jer 39:16; 40:3; Dan 9:12 in the OSHB variant notes (`sources/texts/openscriptures-hebrew-bible/`).
+- The links named in the record, in each book's `prep/matrix.md`, `pass3/links.jsonl` and `queue.jsonl`: among them Exod.7.10b, 7.22a, 8.8a, 8.12b, 9.8b, 9.33a; Deut.26.16b>L1 and Deut.31.1b>L0-L1; 1Sam.15.29a>L0; Ezek.22.13a>L0, Ezek.36.33a>L1, Ezek.37.11a>L0; Luke.1.51a>L0-L6 and Luke.21.32a>L0-L1. A script listed, for every counted passage, the links that `links.jsonl` marks removed; I compared each with the record.
+- The Ezekiel book record Ezek.concept.32 and the library index (`/mnt/attach/project-files/sources/INDEX.md`) for Tobit (Sinaiticus), Sirach and the Mari and Neo-Assyrian prophecies.
+
+A script located every quoted span of section 2 and of the queue lines in its verse. Every span stands in the text, except that several spans were cut short to avoid a ketiv (correction 1). The record keeps what the first hearers could understand apart from what later Scripture discloses: section 7 states each take-up in the later text's words, and the New Testament boundary (U0559, U0850) is handed on, not closed. The record brings no doctrine to the text. Its readings of the Apocrypha are marked as usage only.
+
+The new links Q-L1 to Q-L5 (Exodus) and Q-L6 (Deut 31:3 → 3:28) are sound. Each later verse says «כַּאֲשֶׁר דִּבֶּר יְהוָה», which points to YHWH's earlier word, and the words at the two ends are shared. Q-L6 joins other words than the existing Deut.31.1b>L0 (31:2 / 3:27). Q-L7 is discussed under correction 4.
+
+### Plainly wrong (corrected)
+
+1. **Spans cut short to avoid a ketiv, and ketiv not marked** (passages 59, 98, 115, 146, 172, 204; D1; section 9).
+   - The assignment requires every word to be quoted as the edition prints it, with Ketiv, Qere and any omission marked. The council's rule R5 (review 1) gives the written text with the Qere beside it.
+   - To avoid the ketiv, five spans stop before the word that carries the concept: Judg 13:17 «כִּי־יָבֹא» (without «דבריך»), Dan 9:12 «וַיָּקֶם אֶת־» (without «דבריו»), 1 Kgs 8:26 «יֵאָמֶן נָא» (without «דבריך»), and 2 Kgs 17:13 «... בְּיַד כָּל־» (without «נביאו»). Luke 1:37 stops at «παρὰ» and leaves out «πᾶν ῥῆμα», the words that section 3 cites.
+   - Jer 39:16 «מבי» and 1 Kgs 21:29 «לֹא־אבי» (D1) give the ketiv with no Qere.
+   - Changed: a note at each passage with the full span, the ketiv as printed and the Qere from the OSHB note, and a note in section 9.
+   - Queue: six lines correcting the spans of the study's concept-link lines: judges, Judg.13.15a; daniel, Dan.9.11b; jeremiah, Jer.39.15a; 1-kings, 1Kgs.8.25a; 2-kings, 2Kgs.17.13a; luke, Luke.1.34a.
+2. **Two Ezekiel passages that meet the study's own test, not counted** (section 3; after passage 137).
+   - The study counts the refrain «אֲנִי יְהוָה דִּבַּרְתִּי» "where «כִּי» makes it the ground of the outcome" or "where «וְיָדְעוּ» ties it to the knowledge that the event gives". It lists in O11 the places where the refrain only signs an oracle.
+   - Ezek 23:34 has «כִּי אֲנִי דִבַּרְתִּי נְאֻם אֲדֹנָי יְהוִה», the words counted at 26:5, 28:10 and 39:5.
+   - Ezek 6:10 has «וְיָדְעוּ כִּי־אֲנִי יְהוָה לֹא אֶל־חִנָּם דִּבַּרְתִּי לַעֲשׂוֹת לָהֶם הָרָעָה הַזֹּאת», "they will know that I YHWH did not speak in vain of doing this evil to them". It meets the test, and it states the concept in words of its own.
+   - Neither verse is counted or listed. A study applies its own test alike (points from the first review; council rule R4 of d04).
+   - Changed: passages 227 (Ezek 6:10) and 228 (Ezek 23:34) added after passage 137, and notes at the count and in section 3. The count becomes 228: 204 in the Old Testament and 24 in the New; Ezekiel 19.
+   - Queue: two concept links, ezekiel, Ezek.6.8a and Ezek.23.32a. No merged record holds either.
+3. **Link states misreported** (passages 67, 206, 209; sections 7 and 11).
+   - Passage 209 says Luke.21.32a>L1 (to Isa 40:8) "holds as completed". Section 7 says Luke 21:33 "takes up «μένει εἰς τὸν αἰῶνα»". But Luke 21:33 reads «οἱ δὲ λόγοι μου οὐ μὴ παρελεύσονται». The Luke analyst removed L1 in Pass 3 for that reason and kept it as an observation, because the Greek words differ (`luke/pass3/links.jsonl`).
+   - Passage 206 says Luke.1.51a>L0 to L6 hold. L1 was removed in Pass 3 as a duplicate of L2.
+   - Passage 67 describes 1Sam.15.29a>L0 as a repetition of «אִישׁ ... וְיִתְנֶחָם». Those words are not in 1 Sam 15:29, which has «לֹא אָדָם הוּא לְהִנָּחֵם». Section 7 gives the right words.
+   - Changed: notes at the three passages, in section 7 and in section 11 ("Tested"). No queue line is needed: the study queued nothing on these links, and its concept links do not depend on them.
+4. **A link called missing that was already queued** (passage 35; Q-L7).
+   - Q-L7 adds Deut.26.16b → Exod.19.3b. Concept study U0413 had already queued the same link, with the same words, in `deuteronomy/queue.jsonl`. The study did not look in the queue before calling the link missing, as the points from the first review require.
+   - Changed: notes at passage 35 and at Q-L7.
+   - Queue: one line on deuteronomy, Deut.26.16b, saying that the two lines ask for one link and pointing to reading D5.
+5. **A date from outside Scripture without a source** (section 10, Sirach 36:20-21).
+   - "A prayer of the second century BC" names no source.
+   - Changed: marked "citation needed". The statement of usage stands.
+
+### Left open by the text (reading added)
+
+1. **D5. The earlier word to which «כַּאֲשֶׁר דִּבֶּר־לָךְ» points in Deut 26:18** (record section 8).
+   - (a) Exod 19:5 «וִהְיִיתֶם לִי סְגֻלָּה מִכָּל־הָעַמִּים», YHWH's own word at Sinai. Deut 26:19 goes on «וְלִהְיֹתְךָ עַם־קָדֹשׁ», as Exod 19:6 goes on «וְגוֹי קָדוֹשׁ». This is the study's reading.
+   - (b) Deut 7:6 and 14:2, «בָּחַר יְהוָה ... לִהְיוֹת לוֹ לְעַם סְגֻלָּה». These have the words of 26:18 exactly. Deuteronomy presents Moses' words as YHWH's word spoken through him (1:3 «כְּכֹל אֲשֶׁר צִוָּה יְהוָה אֹתוֹ אֲלֵהֶם»).
+   - The study set (b) aside because 7:6 and 14:2 are "Moses' words". The book's own framing leaves that open. The queued link stands; the book analyst weighs both readings.
+
+### Other findings (dispute register)
+
+1. **rv2-d07-001.** The links of the Ezekiel formula «אֲנִי יְהוָה דִּבַּרְתִּי וְעָשִׂיתִי» (Ezek.22.13a>L0, Ezek.36.33a>L1, Ezek.37.11a>L0). The study queues them to be retyped "repetition". Under the council's rule on formulas (review 1), they may belong to the expression instead. The study applies that rule itself to «לֹא נָפַל דָּבָר» (O6).
+2. **rv2-d07-002 (for the list).** Ezra 1:2-11 and 3:10-11 are named in the entry's Includes. The study sets them aside without handing the matter on (O17 gives a reason for 3:10-11 only), and Jer 33:10-11 bears on 3:11.
+
+### The study's handed-on matters
+
+All five are sound, and each gives its options with the wording.
+- H1 (the relenting and the conditional word): the text holds both statements, and the study rightly leaves the matter open.
+- H2 (Huldah's «בְּשָׁלוֹם»): sound.
+- H3 (the placement beneath U0285): this is item 174, left open for the study, and the study rightly does not close it.
+- H4 (the books and boundaries): sound, and it already covers the forward-looking «כַּאֲשֶׁר דִּבֶּר» of Deuteronomy (option 2), which I do not repeat.
+- H5 (Lam.P3.H09): sound.
+
+D3 and the direction between 2 Chr 36 and Ezra 1 are rightly left with the matters already before the council.
+
+### Count
+
+- Corrections: 5.
+- Readings added: 1.
+- Register entries: 2.
+
+---

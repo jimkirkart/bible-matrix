@@ -66,6 +66,8 @@ The New Testament takes the concept up in the same terms. The angel's words "wil
 
 The nine merged records hold 65 of them. The entry names nine books; whether the concept reaches the other twenty-three is part of H4.
 
+> *Corrected in review 2 by d07, 2027-01-02.* Two Ezekiel passages are added (227, Ezek 6:10; 228, Ezek 23:34; see after passage 137), so the count is 228 passages: 204 in the Old Testament and 24 in the New, with Ezekiel 19. The merged records hold 65. The numbering of the earlier passages is kept.
+
 **Scope.** The count is limited to passages in which the text itself says, describes or shows that a word of YHWH, or of his messenger, does not fail or has come to pass. These are recorded as observations, not counted (section 12):
 - passages where the earlier word is only a command obeyed, which is U0139;
 - passages where a shared phrase is used only as phrasing;
@@ -151,6 +153,8 @@ The nine merged records hold 65 of them. The entry names nine books; whether the
 
 **35. Deut 26:18 (Deut.26.16b). Named.** «לִהְיוֹת לוֹ לְעַם סְגֻלָּה כַּאֲשֶׁר דִּבֶּר־לָךְ» (WLC (OSHB)). Israel's standing as treasured people, as he spoke (Exod 19:5). Not held by a merged record: a concept link is queued. Matrix: L1 was removed in Pass 3. The link to the word «סְגֻלָּה» of Exod 19:5 is missing: queued (Q-L7).
 
+> *Corrected in review 2 by d07, 2027-01-02.* The link Deut.26.16b → Exod.19.3b (26:18 «לִהְיוֹת לוֹ לְעַם סְגֻלָּה כַּאֲשֶׁר דִּבֶּר־לָךְ» / Exod 19:5 «וִהְיִיתֶם לִי סְגֻלָּה») was already queued by concept study U0413 (`deuteronomy/queue.jsonl`, the line of phase "concept study U0413" that adds it), before this study queued Q-L7. The two lines ask for one link. Reason: the record called the link missing without naming the line already in the queue (points from the first review: look up the book's `queue.jsonl` before queueing a link). A queue line says that the two lines are to be applied as one link. Which earlier word «כַּאֲשֶׁר דִּבֶּר־לָךְ» points to is open: see D5.
+
 **36. Deut 27:3 (Deut.27.1b). Named.** «אֶרֶץ זָבַת חָלָב וּדְבַשׁ כַּאֲשֶׁר דִּבֶּר יְהוָה אֱלֹהֵי־אֲבֹתֶיךָ לָךְ» (WLC (OSHB)). The land of milk and honey as spoken. Not held by a merged record: a concept link is queued. Matrix: L2 (to Hab) was removed in Pass 3, since Habakkuk is later; this study agrees.
 
 **37. Deut 29:12 (Deut.29.9b). Named.** «וְהוּא יִהְיֶה־לְּךָ לֵאלֹהִים כַּאֲשֶׁר דִּבֶּר־לָךְ» (WLC (OSHB)). The covenant relation as spoken and sworn. Not held by a merged record: a concept link is queued. Matrix: L0 (to Gen 17:7) holds.
@@ -203,6 +207,8 @@ The nine merged records hold 65 of them. The entry names nine books; whether the
 
 **59. Judg 13:17 (Judg.13.15a). Described.** «כִּי־יָבֹא» (WLC (OSHB)). Manoah asks the messenger's name, to honour him "when your word comes". Not held by a merged record: a concept link is queued. Matrix: the outgoing links were read and stand as Pass 3 left them; none bears directly on this concept, and none is missing.
 
+> *Corrected in review 2 by d07, 2027-01-02.* The span is «כִּי־יָבֹא דבריך (Qere דְבָרְךָ) וְכִבַּדְנוּךָ» (WLC (OSHB); ketiv as printed, Qere from the OSHB note). Reason: the span left out, without marking the omission, the word that carries the concept, because the edition prints it as a ketiv; the assignment requires every Hebrew and Greek word to be quoted as the edition prints it, with Ketiv and Qere and any omission marked (points from the first review), and the council's rule R5 (decisions-review1-d07.md) gives the written text with the Qere beside it. The earlier span is kept above. A queue line gives the corrected span.
+
 ### 1 Samuel (from 1050 BC, open): 9
 
 **60. 1 Sam 2:30 (1Sam.2.30a). Described.** «אָמוֹר אָמַרְתִּי בֵּיתְךָ וּבֵית אָבִיךָ יִתְהַלְּכוּ לְפָנַי עַד־עוֹלָם וְעַתָּה נְאֻם־יְהוָה חָלִילָה לִּי» (WLC (OSHB)). The word against the house of Eli, with the earlier word to the house withdrawn (see D1). Not held by a merged record: a concept link is queued. Matrix: L0 (to 2:29) holds.
@@ -220,6 +226,8 @@ The nine merged records hold 65 of them. The entry names nine books; whether the
 **66. 1 Sam 10:9 (1Sam.10.9a). Named.** «וַיָּבֹאוּ כָּל־הָאֹתוֹת הָאֵלֶּה בַּיּוֹם הַהוּא» (WLC (OSHB)). All the signs of 10:2-6 came that day. Not held by a merged record: a concept link is queued. Matrix: L0 (to 10:6) holds.
 
 **67. 1 Sam 15:29 (1Sam.15.29a). Described.** «וְגַם נֵצַח יִשְׂרָאֵל לֹא יְשַׁקֵּר וְלֹא יִנָּחֵם» (WLC (OSHB)). The Glory of Israel does not lie or relent (compare 15:11, 35; see D1). Not held by a merged record: a concept link is queued. Matrix: L0 (to Num 23:19, repetition of «אִישׁ ... וְיִתְנֶחָם») and L1 (to 15:11) hold.
+
+> *Corrected in review 2 by d07, 2027-01-02.* The words of L0 at the two ends are «כִּי לֹא אָדָם הוּא לְהִנָּחֵם» (1 Sam 15:29) and «לֹא אִישׁ אֵל וִיכַזֵּב וּבֶן־אָדָם וְיִתְנֶחָם» (Num 23:19), as section 7 gives them. Reason: «אִישׁ ... וְיִתְנֶחָם» does not stand in 1 Sam 15:29, which has «אָדָם» and the infinitive «לְהִנָּחֵם». No queue line is needed: the link and its kind are not changed.
 
 **68. 1 Sam 28:17 (1Sam.28.15a). Named.** «וַיַּעַשׂ יְהוָה לוֹ כַּאֲשֶׁר דִּבֶּר בְּיָדִי» (WLC (OSHB)). The kingdom torn from Saul as spoken through Samuel (15:28). Not held by a merged record: a concept link is queued. Matrix: L0 (to 15:28) and L1 hold.
 
@@ -293,6 +301,8 @@ The nine merged records hold 65 of them. The entry names nine books; whether the
 
 **98. Dan 9:12 (Dan.9.11b). Named.** «וַיָּקֶם אֶת־» (WLC (OSHB)). He established his words spoken against us (the curse of the torah of Moses, 9:11, 13). Not held by a merged record: a concept link is queued. Matrix: L0 (to Deut 29:19) and a6 (to Deut 29:26) hold.
 
+> *Corrected in review 2 by d07, 2027-01-02.* The span is «וַיָּקֶם אֶת־דבריו (Qere דְּבָרוֹ) אֲשֶׁר־דִּבֶּר עָלֵינוּ» (WLC (OSHB); ketiv as printed, Qere from the OSHB note). Reason: the span left out, without marking the omission, the word that carries the concept, because the edition prints it as a ketiv; the assignment requires every Hebrew and Greek word to be quoted as the edition prints it, with Ketiv and Qere and any omission marked (points from the first review), and the council's rule R5 (decisions-review1-d07.md) gives the written text with the Qere beside it. The earlier span is kept above. A queue line gives the corrected span.
+
 ### Jeremiah (from 605 BC, open): 22
 
 **99. Jer 1:9 (Jer.1.4b). Described.** «הִנֵּה נָתַתִּי דְבָרַי בְּפִיךָ» (WLC (OSHB)). The words put in the prophet's mouth. Held by Jer.P3.concept.08. Matrix: L0 (to Deut 18:18) and L1 hold.
@@ -328,6 +338,8 @@ The nine merged records hold 65 of them. The entry names nine books; whether the
 **114. Jer 36:32 (Jer.36.32a). Described.** «וְעוֹד נוֹסַף עֲלֵיהֶם דְּבָרִים רַבִּים כָּהֵמָּה» (WLC (OSHB)). The words written again, with many like them added. Held by Jer.P3.concept.08. Matrix: L0 (to 36:27) holds.
 
 **115. Jer 39:16 (Jer.39.15a). Described.** «הִנְנִי מבי אֶת־דְּבָרַי אֶל־הָעִיר הַזֹּאת לְרָעָה» (WLC (OSHB)). The words brought on the city, with Ebed-melech spared. Not held by a merged record: a concept link is queued. Matrix: L0 (to 21:8) holds.
+
+> *Corrected in review 2 by d07, 2027-01-02.* The ketiv «מבי» is marked: «הִנְנִי מבי (Qere מֵבִיא) אֶת־דְּבָרַי אֶל־הָעִיר הַזֹּאת לְרָעָה» (WLC (OSHB)). Reason: the quotation gave the ketiv without its Qere (council rule R5, decisions-review1-d07.md; points from the first review). A queue line gives the marked span.
 
 **116. Jer 40:3 (Jer.40.1a). Named.** «וַיָּבֵא וַיַּעַשׂ יְהוָה כַּאֲשֶׁר דִּבֵּר» (WLC (OSHB)). The Babylonian officer says YHWH brought it and did as he spoke. Not held by a merged record: a concept link is queued. Matrix: L0 (to 39:15) holds.
 
@@ -375,6 +387,14 @@ The nine merged records hold 65 of them. The entry names nine books; whether the
 
 **137. Ezek 39:8 (Ezek.39.8a). Described.** «הִנֵּה בָאָה וְנִהְיָתָה נְאֻם אֲדֹנָי יְהוִה הוּא הַיּוֹם אֲשֶׁר דִּבַּרְתִּי» (WLC (OSHB)). It comes and is done: the day of which I spoke. Not held by a merged record: a concept link is queued. Matrix: L0 (to 38:17) and L1 hold.
 
+**227. Ezek 6:10 (Ezek.6.8a). Described.** «וְיָדְעוּ כִּי־אֲנִי יְהוָה לֹא אֶל־חִנָּם דִּבַּרְתִּי לַעֲשׂוֹת לָהֶם הָרָעָה הַזֹּאת» (WLC (OSHB)). The escaped will know that YHWH did not speak in vain of doing this evil to them: the word spoken is shown not to have been empty by the evil done. Not held by a merged record: a concept link is queued. Matrix: no outgoing link; none is needed.
+
+> *Corrected in review 2 by d07, 2027-01-02.* Passage 227 is added. Reason: section 3 states the study's test for the Ezekiel refrain: it is counted "where «וְיָדְעוּ» ties it to the knowledge that the event gives". Ezek 6:10 meets that test, and states more than the refrain, «לֹא אֶל־חִנָּם דִּבַּרְתִּי», "not in vain have I spoken". It was neither counted nor listed in O11. A study applies its own test to every passage alike (points from the first review; council rule R4, decisions-review1-d04.md).
+
+**228. Ezek 23:34 (Ezek.23.32a). Described.** «כִּי אֲנִי דִבַּרְתִּי נְאֻם אֲדֹנָי יְהוִה» (WLC (OSHB)). Oholibah will drink the cup of her sister to the dregs, for YHWH has spoken. Not held by a merged record: a concept link is queued. Matrix: no outgoing link; none is needed.
+
+> *Corrected in review 2 by d07, 2027-01-02.* Passage 228 is added. Reason: the study counts the refrain "where «כִּי» makes it the ground of the outcome", and counts Ezek 26:5, 28:10 and 39:5 for the same words «כִּי אֲנִי דִבַּרְתִּי נְאֻם אֲדֹנָי יְהוִה». Ezek 23:34 has them in the same place after the sentence, and was neither counted nor listed in O11.
+
 ### Lamentations (from 586 BC, open): 1
 
 **138. Lam 2:17 (Lam.2.17a). Named.** «עָשָׂה יְהוָה אֲשֶׁר זָמָם בִּצַּע אֶמְרָתוֹ אֲשֶׁר צִוָּה מִימֵי־קֶדֶם» (WLC (OSHB)). YHWH has done what he purposed, carried out the word commanded from days of old. Not held by a merged record: a concept link is queued. Matrix: L0 stands with its direction unsettled; L1 (to Jer 51:12) was removed in Pass 3. The link to 2 Kgs 21:10-13 is the matter Lam.P3.H09 (H5).
@@ -396,6 +416,8 @@ The nine merged records hold 65 of them. The entry names nine books; whether the
 **145. 1 Kgs 8:24 (1Kgs.8.22a). Named.** «וַתְּדַבֵּר בְּפִיךָ וּבְיָדְךָ מִלֵּאתָ כַּיּוֹם הַזֶּה» (WLC (OSHB)). Spoken with the mouth, fulfilled with the hand. Not held by a merged record: a concept link is queued. Matrix: L0 to L2 hold; L3 was removed as a duplicate.
 
 **146. 1 Kgs 8:26 (1Kgs.8.25a). Described.** «יֵאָמֶן נָא» (WLC (OSHB)). Let your word be confirmed. Not held by a merged record: a concept link is queued. Matrix: L0 (to 2:4) holds.
+
+> *Corrected in review 2 by d07, 2027-01-02.* The span is «יֵאָמֶן נָא דבריך (Qere דְּבָרְךָ) אֲשֶׁר דִּבַּרְתָּ לְעַבְדְּךָ דָּוִד אָבִי» (WLC (OSHB); ketiv as printed, Qere from the OSHB note). Reason: the span left out, without marking the omission, the word that carries the concept, because the edition prints it as a ketiv; the assignment requires every Hebrew and Greek word to be quoted as the edition prints it, with Ketiv and Qere and any omission marked (points from the first review), and the council's rule R5 (decisions-review1-d07.md) gives the written text with the Qere beside it. The earlier span is kept above. A queue line gives the corrected span.
 
 **147. 1 Kgs 8:56 (1Kgs.8.54a). Described.** «לֹא־נָפַל דָּבָר אֶחָד מִכֹּל דְּבָרוֹ הַטּוֹב אֲשֶׁר דִּבֶּר בְּיַד מֹשֶׁה עַבְדּוֹ» (WLC (OSHB)). Not one word has fallen of all his good word through Moses (Josh 21:45; 23:14). Held by 1Kgs.P3.concept.01. Matrix: L0 and L1 (to Josh 21:45 and 23:14, repetition) hold.
 
@@ -450,6 +472,8 @@ The nine merged records hold 65 of them. The entry names nine books; whether the
 **171. 2 Kgs 15:12 (2Kgs.15.8a). Named.** «הוּא דְבַר־יְהוָה אֲשֶׁר דִּבֶּר אֶל־יֵהוּא» (WLC (OSHB)). The fourth generation of Jehu, as spoken (10:30). Held by 2Kgs.P3.concept.01. Matrix: L0 (to 10:30) holds.
 
 **172. 2 Kgs 17:13 (2Kgs.17.13a). Described.** «וַיָּעַד יְהוָה בְּיִשְׂרָאֵל וּבִיהוּדָה בְּיַד כָּל־» (WLC (OSHB)). The warnings through all the prophets, whose word 17:23 reports done. Not held by a merged record: a concept link is queued. Matrix: no outgoing link; none is needed. its fulfilment, 17:23, is in 2Kgs.17.21a.
+
+> *Corrected in review 2 by d07, 2027-01-02.* The span is «וַיָּעַד יְהוָה בְּיִשְׂרָאֵל וּבִיהוּדָה בְּיַד כָּל־נביאו (Qere נְבִיאֵי) כָל־חֹזֶה» (WLC (OSHB); ketiv as printed, Qere from the OSHB note). Reason: the span left out, without marking the omission, the word that carries the concept, because the edition prints it as a ketiv; the assignment requires every Hebrew and Greek word to be quoted as the edition prints it, with Ketiv and Qere and any omission marked (points from the first review), and the council's rule R5 (decisions-review1-d07.md) gives the written text with the Qere beside it. The earlier span is kept above. A queue line gives the corrected span.
 
 **173. 2 Kgs 17:23 (2Kgs.17.21a). Named.** «כַּאֲשֶׁר דִּבֶּר בְּיַד כָּל־עֲבָדָיו הַנְּבִיאִים» (WLC (OSHB)). Israel removed as spoken through all the prophets. Not held by a merged record: a concept link is queued. Matrix: L0 to L2 hold.
 
@@ -527,15 +551,21 @@ The nine merged records hold 65 of them. The entry names nine books; whether the
 
 **204. Luke 1:37 (Luke.1.34a). Described.** «ὅτι οὐκ ἀδυνατήσει παρὰ» (SBLGNT). No word will be impossible with God (Gen 18:14). Not held by a merged record: a concept link is queued. Matrix: L0 (to Gen 18:14) holds.
 
+> *Corrected in review 2 by d07, 2027-01-02.* The span is «ὅτι οὐκ ἀδυνατήσει παρὰ ⸂τοῦ θεοῦ⸃ πᾶν ῥῆμα» (SBLGNT, with the edition's marks of the variation unit). Reason: the span stopped at «παρὰ» and left out «πᾶν ῥῆμα», the words that carry the concept and that section 3 and section 7 cite; a span is quoted as the edition prints it (points from the first review; council rule 9, decisions-review1-d10.md). The earlier span is kept above. A queue line gives the corrected span.
+
 **205. Luke 1:45 (Luke.1.39b). Described.** «ὅτι ἔσται τελείωσις τοῖς λελαλημένοις αὐτῇ παρὰ κυρίου» (SBLGNT). Blessed is she who believed there would be fulfilment of what was spoken. Not held by a merged record: a concept link is queued. Matrix: L0 (to 1:20) holds.
 
 **206. Luke 1:55 (Luke.1.51a). Named.** «καθὼς ἐλάλησεν πρὸς τοὺς πατέρας ἡμῶν» (SBLGNT). Mercy to Israel as he spoke to the fathers. Not held by a merged record: a concept link is queued. Matrix: L0 to L6 hold as completed in Pass 3.
+
+> *Corrected in review 2 by d07, 2027-01-02.* Luke.1.51a>L1 (to Gen 17:7) was removed in Pass 3 (`luke/pass3/links.jsonl`: it duplicates L2, to Gen 13:15, whose wording is nearer) and kept as an observation. L0 and L2 to L6 hold. Reason: the record said "L0 to L6 hold"; the Pass 3 links record shows otherwise. No queue line is needed: the study queued nothing on this link.
 
 **207. Luke 1:70 (Luke.1.67a). Named.** «καθὼς ἐλάλησεν διὰ στόματος» (SBLGNT). Salvation as he spoke through the prophets, the oath to Abraham remembered (1:72-73). Not held by a merged record: a concept link is queued. Matrix: L0 to L5 hold as completed in Pass 3.
 
 **208. Luke 2:29 (Luke.2.29a). Named.** «κατὰ τὸ ῥῆμά σου ἐν εἰρήνῃ» (SBLGNT). Simeon dismissed according to the word of 2:26. Not held by a merged record: a concept link is queued. Matrix: L0 (to 2:26) holds.
 
 **209. Luke 21:33 (Luke.21.32a). Described.** «οἱ δὲ λόγοι μου οὐ μὴ παρελεύσονται» (SBLGNT). Jesus: my words will not pass away. Not held by a merged record: a concept link is queued. Matrix: L0 holds; L1 (to Isa 40:8) holds as completed.
+
+> *Corrected in review 2 by d07, 2027-01-02.* Luke.21.32a>L1 (to Isa 40:8) was removed in Pass 3 and kept as an observation ("The enduring word of God (Isa 40:8)"): "My words will not pass away" and "the word of our God remains for ever" share the thought, but the Greek words differ («λόγοι» / «ῥῆμα»; «παρέρχομαι» / «μένω»; `luke/pass3/links.jsonl`). L0 holds. Reason: the record said L1 "holds as completed"; the Pass 3 links record shows it removed. The concept link of this passage does not depend on L1 and stands.
 
 ### 1 Peter (AD 30-68): 1
 
@@ -601,6 +631,8 @@ The nine merged records hold 65 of them. The entry names nine books; whether the
 - **«מִלֵּא (אֶת־)דְּבַר יְהוָה»** / **«לְמַלֹּאות»** ("fill, fulfil"): 1 Kgs 2:27; 8:15, 24; 2 Chr 6:4, 15; 36:21; Dan 9:2. **«לִכְלוֹת»** ("to complete"): 2 Chr 36:22; Ezra 1:1. The Greek of the New Testament has «πληρωθήσονται» (Luke 1:20), «τελείωσις» (Luke 1:45) and «τελεσθήσονται» (Rev 17:17; «ἐτελέσθη», Rev 10:7).
 - **«דִּבַּרְתִּי וְעָשִׂיתִי»** ("I have spoken and I will do it"): Ezek 17:24; 22:14; 36:36; 37:14; with «בָּאָה» ("it comes") in 24:14. **«אֲדַבֵּר דָּבָר וְיֵעָשֶׂה»** ("I speak a word and it is done"): Ezek 12:25, 28. **«אַף־דִּבַּרְתִּי אַף־אֲבִיאֶנָּה»** ("I have spoken, I will also bring it"): Isa 46:11. **«גַּם־זָמַם יְהוָה גַּם־עָשָׂה»** ("YHWH both purposed and did"): Jer 51:12.
 - **«אֲנִי יְהוָה דִּבַּרְתִּי»** ("I YHWH have spoken"), the Ezekiel refrain. It is counted where «כִּי» makes it the ground of the outcome (21:37; 26:5, 14; 28:10; 39:5), or where «וְיָדְעוּ» ties it to the knowledge that the event gives (5:13; 17:21). Elsewhere it is an observation (O11).
+
+  > *Corrected in review 2 by d07, 2027-01-02.* By the same test Ezek 23:34 («כִּי אֲנִי דִבַּרְתִּי») and Ezek 6:10 («וְיָדְעוּ כִּי־אֲנִי יְהוָה לֹא אֶל־חִנָּם דִּבַּרְתִּי») are counted (passages 227 and 228).
 - **«בּוֹא יָבוֹא»** ("it will surely come"): 1 Sam 9:6; Hab 2:3. **«יָבֹא דְבָרֶיךָ»** ("let your word come"): Judg 13:12, 17. **«בְּבֹא דְּבַר הַנָּבִיא»** ("when the prophet's word comes"): Jer 28:9. **«עַד־עֵת בֹּא־דְבָרוֹ»** ("until the time his word came"): Ps 105:19. **«הִנֵּה בָאָה»** ("behold, it comes"): Ezek 33:33; 39:8.
 - **«יֵאָמֵן דְּבָרְךָ»** ("let your word be confirmed"): 1 Kgs 8:26; 1 Chr 17:23; 2 Chr 1:9; 6:17. **«דְּבָרֶיךָ יִהְיוּ אֱמֶת»** ("your words are truth"): 2 Sam 7:28. **«דְבַר־יְהוָה בְּפִיךָ אֱמֶת»** ("the word of YHWH in your mouth is truth"): 1 Kgs 17:24. **«רֹאשׁ־דְּבָרְךָ אֱמֶת»** ("the sum of your word is truth"): Ps 119:160.
 - **Negations of lying and of turning back**:
@@ -722,6 +754,8 @@ Each place links from the later text to the earlier, by the order of writing. Li
 - **Josh 21:45 → 1 Kgs 8:56.** «לֹא־נָפַל דָּבָר אֶחָד מִכֹּל דְּבָרוֹ הַטּוֹב» (1 Kgs 8:56) / «לֹא־נָפַל דָּבָר מִכֹּל הַדָּבָר הַטּוֹב» (Josh 21:45). This is 1Kgs.8.54a>L0 and L1, with Josh 23:14 as the second far end. It is the plainest take-up of the principle.
 - **Num 23:19 → 1 Sam 15:29.** «לֹא אָדָם הוּא לְהִנָּחֵם» (1 Sam 15:29) / «לֹא אִישׁ אֵל וִיכַזֵּב וּבֶן־אָדָם וְיִתְנֶחָם» (Num 23:19). This is 1Sam.15.29a>L0.
 - **Isa 40:8 → Isa 44:26; 55:10-11; Luke 21:33; 1 Pet 1:24-25.** 1 Peter quotes Isa 40:6-8 (1Pet.1.22a>L0), with «κυρίου» ("of the Lord") where the LXX has «τοῦ θεοῦ ἡμῶν» ("of our God"). Luke 21:33 takes up «μένει εἰς τὸν αἰῶνα» ("remains for ever") in Jesus' words about his own words (Luke.21.32a>L1, allusion).
+
+  > *Corrected in review 2 by d07, 2027-01-02.* Luke 21:33 reads «οἱ δὲ λόγοι μου οὐ μὴ παρελεύσονται»; it does not have «μένει εἰς τὸν αἰῶνα». The link Luke.21.32a>L1 was removed in Pass 3 for that reason and kept as an observation (`luke/pass3/links.jsonl`). Luke 21:33 beside Isa 40:8 is therefore an observation, not a take-up shown by the wording. Isa 44:26 and 55:10-11 and 1 Pet 1:24-25 stand.
 - **Gen 18:14 → Luke 1:37.** «οὐκ ἀδυνατήσει παρὰ τοῦ θεοῦ πᾶν ῥῆμα» / «הֲיִפָּלֵא מֵיְהוָה דָּבָר» ("is anything too hard for YHWH?"). This is Luke.1.34a>L0. The Greek «ῥῆμα» renders «דָּבָר», "word" or "thing".
 - **Hab 2:3 → Heb 10:37.** This is Heb.10.32b>L1, a quotation.
 - **Jer 25:11-12; 29:10 → Dan 9:2; 2 Chr 36:21-22; Ezra 1:1.** These are Dan.9.1a>L0 to L2, 2Chr.36.20a>L0 and L1, and Ezra.1.1b>L0 and L1. The direction between 2 Chronicles and Ezra is open (the entry's open matter; O14).
@@ -752,6 +786,8 @@ Each place links from the later text to the earlier, by the order of writing. Li
 - He states the rule for a nation that turns: «וְנִחַמְתִּי עַל־הָרָעָה אֲשֶׁר חָשַׁבְתִּי לַעֲשׂוֹת לוֹ» ("I will relent of the evil I thought to do to it", Jer 18:8), and likewise of the good (18:10).
 - He withdraws an earlier word: «אָמוֹר אָמַרְתִּי ... וְעַתָּה נְאֻם־יְהוָה חָלִילָה לִּי» ("I did say ... but now, declares YHWH, far be it from me", 1 Sam 2:30).
 - He defers the evil: «לֹא־אבי הָרָעָה בְּיָמָיו בִּימֵי בְנוֹ» ("I will not bring the evil in his days; in his son's days", 1 Kgs 21:29).
+
+  > *Corrected in review 2 by d07, 2027-01-02.* The ketiv is marked: «לֹא־אבי (Qere אָבִיא) הָרָעָה בְּיָמָיו» (council rule R5, decisions-review1-d07.md).
 - He adds years after "you shall die" (2 Kgs 20:1, 5-6).
 - He attaches a condition to the word to David: «לְמַעַן יָקִים יְהוָה אֶת־דְּבָרוֹ ... אִם־יִשְׁמְרוּ בָנֶיךָ» ("so that YHWH may establish his word ... if your sons keep", 1 Kgs 2:4; 8:25).
 - In other places he says that he will not relent (Jer 4:28; Ezek 24:14; Zech 8:14).
@@ -780,6 +816,12 @@ The wording does not decide between them. Handed on (H1).
 
 **D4. 1 Sam 2:30 and the "priest for ever".** The word to Eli's father's house, «יִתְהַלְּכוּ לְפָנַי עַד־עוֹלָם» ("they will walk before me for ever"), is withdrawn in the same verse. It is read with D1 and is not a separate hand-on.
 
+
+**D5. The earlier word to which «כַּאֲשֶׁר דִּבֶּר־לָךְ» points in Deut 26:18.** *Added in review 2 by d07, 2027-01-02.*
+- (a) YHWH's word at Sinai, «וִהְיִיתֶם לִי סְגֻלָּה מִכָּל־הָעַמִּים» (Exod 19:5): the only place before Deuteronomy where YHWH himself speaks the word «סְגֻלָּה» to Israel, and Deut 26:19 goes on «וְלִהְיֹתְךָ עַם־קָדֹשׁ», as Exod 19:6 goes on «וְגוֹי קָדוֹשׁ». This is the study's reading (Q-L7) and that of U0413.
+- (b) The word spoken to Israel in Deuteronomy itself: «בָּחַר יְהוָה ... לִהְיוֹת לוֹ לְעַם סְגֻלָּה» (Deut 7:6; 14:2). These have the words of 26:18 exactly («לִהְיוֹת לוֹ לְעַם סְגֻלָּה»), and Deuteronomy presents Moses' words as YHWH's word spoken through him (Deut 1:3 «כְּכֹל אֲשֶׁר צִוָּה יְהוָה אֹתוֹ אֲלֵהֶם»; 5:31; 18:18). On this reading «כַּאֲשֶׁר דִּבֶּר־לָךְ» points within the book, or to both places.
+- The text does not say which is meant. The queued link rests on (a); the book analyst of Deuteronomy weighs it with (b) in the re-reading.
+
 ---
 
 ## 9. Textual notes gathered
@@ -799,6 +841,8 @@ The wording does not decide between them. Handed on (H1).
   - «דבר»: Jer 40:3.
   - The spans quoted avoid them, or give them as printed.
 
+  > *Corrected in review 2 by d07, 2027-01-02.* Avoiding the ketiv left five spans without the word that carries the concept (passages 59, 98, 146, 172, and, for a variation unit, 204), and two quotations gave the ketiv without the Qere (passage 115; D1, 1 Kgs 21:29). Each is now given as printed with its Qere, from the OSHB variant notes (`sources/texts/openscriptures-hebrew-bible/`): Judg 13:17 דבריך (Qere דְבָרְךָ); 1 Kgs 8:26 דבריך (Qere דְּבָרְךָ); Dan 9:12 דבריו (Qere דְּבָרוֹ); Jer 39:16 מבי (Qere מֵבִיא); Jer 40:3 דבר (Qere הַדָּבָר); 2 Kgs 17:13 נביאו (Qere נְבִיאֵי); 1 Kgs 21:29 אבי (Qere אָבִיא).
+
 ---
 
 ## 10. Writings of the same cultures and periods (usage only; never Scripture)
@@ -806,6 +850,8 @@ The wording does not decide between them. Handed on (H1).
 - **1 Esdras 1:54-55 and 2:1 (Swete, branch apocrypha-pseudepigrapha).** «εἰς ἀναπλήρωσιν τοῦ ῥήματος τοῦ κυρίου ἐν στόματι Ἰερεμίου» ("for the fulfilling of the word of the Lord in the mouth of Jeremiah", 1:54), with the sabbaths of the land «εἰς συνπλήρωσιν ἐτῶν ἑβδομήκοντα» ("to the completion of seventy years", 1:55). Then «εἰς συντέλειαν ῥήματος Κυρίου ἐν στόματι Ἰερεμίου» ("for the completion of the word of the Lord in the mouth of Jeremiah", 2:1). 1 Esdras gives the end of 2 Chronicles and the beginning of Ezra as one continuous text. This is an outside witness to how the two were read together. It does not decide their order of writing (O14).
 - **Tobit 14:4-5 (Swete).** «πέπεισμαι ὅσα ἐλάλησεν Ἰωνᾶς ὁ προφήτης περὶ Νινευὴ ὅτι καταστραφήσεται» ("I am persuaded that all that Jonah the prophet spoke about Nineveh, that it will be overthrown", 14:4). The temple will be built «καθὼς ἐλάλησαν περὶ αὐτῆς οἱ προφῆται» ("as the prophets spoke of it", 14:5). The outside reading expects the prophetic word against Nineveh to come, although Jonah 3:10 records that God relented. This bears on D1 as usage only. Whether other witnesses of Tobit name another prophet here was not checked. Citation needed: the longer Greek text of Tobit (Codex Sinaiticus), which is not in the library.
 - **Sirach 36:20-21 (Swete).** «ἔγειρον προφητείας τὰς ἐπ᾽ ὀνόματί σου ... καὶ οἱ προφῆταί σου ἐμπιστευθήτωσαν» ("raise up the prophecies spoken in your name ... and let your prophets be found trustworthy"). This is a prayer of the second century BC that the prophetic word be fulfilled so that the prophets be proved true. It shows the same thought as Deut 18:22 and Jer 28:9.
+
+  > *Corrected in review 2 by d07, 2027-01-02.* "A prayer of the second century BC" is a date from outside Scripture with no source cited: citation needed (a source for the date of Ben Sira, such as the prologue of the Greek translator with a study of it; none is cited from the library). The statement of usage stands.
 - **Sirach 46:20 (Swete).** Of Samuel after his death: «προεφήτευσεν καὶ ὑπέδειξεν βασιλεῖ τὴν τελευτὴν αὐτοῦ» ("he prophesied and showed the king his end"). This is an outside reading of 1 Sam 28:17-19.
 - Nothing from the ancient Near East was read for this study. Citation needed: oracles reported as fulfilled outside Israel would come from the Mari prophetic letters or the Neo-Assyrian prophecies, neither of which is in the library.
 
@@ -815,6 +861,8 @@ The wording does not decide between them. Handed on (H1).
 
 **Tested.** The outgoing links of every counted passage were read with their Pass 3 records (section 2 gives each result). Most links hold as they stand or as Pass 3 corrected them. This study agrees with the Pass 3 removals it met: Hab.2.2a>L1-L3, Dan.9.1a>L3, 1Sam.9.6a>L1, Jer.51.11a>L1, Lam.2.17a>L1, Deut.6.1a>L0, Deut.27.1b>L2 and 2Cor.1.18b>L0-L1.
 
+> *Corrected in review 2 by d07, 2027-01-02.* Two removals of Pass 3 were not met: Luke.1.51a>L1 and Luke.21.32a>L1 (see passages 206 and 209).
+
 **New links queued** (each in the queue of the book of the later passage; certainty probable; edition WLC (OSHB)):
 - **Q-L1.** Exod.7.10b → Exod.7.3a: «וְלֹא שָׁמַע אֲלֵהֶם כַּאֲשֶׁר דִּבֶּר יְהוָה» (7:13) / «וְלֹא־יִשְׁמַע אֲלֵכֶם פַּרְעֹה» (7:4). Fulfilment.
 - **Q-L2.** Exod.8.8a → Exod.7.3a: «וְלֹא שָׁמַע אֲלֵהֶם כַּאֲשֶׁר דִּבֶּר יְהוָה» (8:11) / the same words of 7:4. Fulfilment.
@@ -823,6 +871,8 @@ The wording does not decide between them. Handed on (H1).
 - **Q-L5.** Exod.9.33a → Exod.4.21b: «וַיֶּחֱזַק לֵב פַּרְעֹה וְלֹא שִׁלַּח» (9:35) / «וַאֲנִי אֲחַזֵּק אֶת־לִבּוֹ וְלֹא יְשַׁלַּח אֶת־הָעָם» (4:21). Fulfilment.
 - **Q-L6.** Deut.31.1b → Deut.3.23b: «יְהוֹשֻׁעַ הוּא עֹבֵר לְפָנֶיךָ כַּאֲשֶׁר דִּבֶּר יְהוָה» (31:3) / «כִּי־הוּא יַעֲבֹר לִפְנֵי הָעָם הַזֶּה» (3:28). Back-reference.
 - **Q-L7.** Deut.26.16b → Exod.19.3b: «לִהְיוֹת לוֹ לְעַם סְגֻלָּה כַּאֲשֶׁר דִּבֶּר־לָךְ» (26:18) / «וִהְיִיתֶם לִי סְגֻלָּה» (Exod 19:5). Callback. The words «לִהְיוֹת לוֹ לְעַם סְגֻלָּה» stand also in Deut 7:6 and 14:2, but there they are Moses' words. «כַּאֲשֶׁר דִּבֶּר־לָךְ» points to YHWH's own speech, which is Exod 19:5.
+
+  > *Corrected in review 2 by d07, 2027-01-02.* The same link was already queued by concept study U0413; see the note at passage 35.
 
 **Corrections queued:**
 - **Q-C1.** Ezek.22.13a>L0 (to 17:24) has the kind "formula", which is forbidden. Retype it to "repetition". The shared words «אֲנִי יְהוָה דִּבַּרְתִּי וְעָשִׂיתִי» stay as the spans.
