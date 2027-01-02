@@ -241,3 +241,77 @@ All twelve are sound. Each gives the wording, two or three options and what woul
 - Register entries: 1.
 
 ---
+
+## U0070. Approach to the holy: the ordered approach to YHWH, its danger and its guard
+
+### What I read
+
+- Entry 4.3.2.2 of `concept-list.md`, with its Includes, Excludes, Books and two open matters.
+- The record in full: 84 passages (P001-P084), section 2a, and sections 3 to 13.
+- The notes of s-U0070 and the ten handed-on matters (H01-H10).
+- The 69 queue lines of phase "concept study U0070": 68 concept links, and one proposed link, Heb.10.19b → Lev 16:2.
+- Every entry's first span in its verses, and every Hebrew and Greek quotation against the whole Bible. The Ketiv and Qere against the OSHB notes.
+- The LXX readings (about twenty) in CCAT Rahlfs, with Nehemiah in 2 Esdras. The Onkelos and 1 Clement sources in the library.
+- The cited links in the matrix and in each book's `pass3/links.jsonl`.
+- The signatures of every book used, as they stood at the study's commit (07:17).
+
+What holds:
+- All spans stand.
+- Every Ketiv has its Qere, and they agree with OSHB.
+- All 69 queue spans are found.
+- The LXX quotations stand. Num 9:10 (D03) and Neh 6:11 are found in their files.
+- The proposed Hebrews link has exact words at both ends, points later to earlier, and was looked for first. Heb.10.19b has only Heb.P3.link.05 → Lev 16:4.
+- The facts statement is right: at 07:17 every book used had ten signatures except Malachi, which this analyst had signed as s-U0064.
+- The sources named as not held were not held at the time. The Mishnah Kelim 1 and Onkelos on Leviticus 10 were entered in INDEX.md at 07:32, after the study, by s-U0107. They are now available for the matters the study marked citation needed.
+
+### Plainly wrong (corrected)
+
+1. **The psalms placed at the book's place, before Leviticus** (P011-P013).
+   - Ps 15, 24 and 65 are headed «לְדָוִד», and each names the mountain, the holy place or the house. Rule 3 (d01) places them by that ground.
+   - Changed: a note under the heading. Numbers are kept, and no queue line is needed.
+2. **Leviticus links reported as standing or pending that Pass 3 removed** (P018, P024, P025, P027; section 7).
+   - The links are Lev.10.8a>L0 ("its removal is queued"; it is removed, r11), Lev.17.8a>L0 (r16), Lev.21.16a>L0 (r1), Lev.22.8a>L0 (r32), and Lev.10.1a>L2, which section 7 says "holds" (r10).
+   - The cause is the one found in U0064: the Leviticus records name the link in a `link` field. This is R8 (d04).
+   - Changed: notes naming where each relation is held at the later end: Deut.L.new.87, Lev.22.21a>L0, Ezek.L.new.1 and Num.26.57a>P3-L0. Lev 10:8 → 2 Chr 17 is held at neither end.
+   - No concept link depends on them, and no queue line is needed.
+
+### Left open by the text (reading added)
+
+1. **D10. Lev 10:3 «בִּקְרֹבַי אֶקָּדֵשׁ».**
+   - (a) YHWH shows himself holy by his act on those who come near wrongly. This follows 10:2 and the parallel «אֶכָּבֵד», and Ezek 28:22 uses the form the same way.
+   - (b) YHWH is to be treated as holy by those who come near. Lev 22:32 sets the niphal against profaning, and Num 20:12-13 sets «לְהַקְדִּישֵׁנִי» with «וַיִּקָּדֵשׁ בָּם».
+   - Both keep the verse in the concept. They bear differently on H01, the placement beneath U0064, which is the chief open matter of the entry.
+
+### Other findings (dispute register)
+
+1. **rv2-d07-005 (for the list).** The entry both includes 1 Chr 13 and excludes "the new cart, 1 Chr 13:7". The study reads the exclusion narrowly ("counted as the breach of the order") and does not hand it on. Two options are given.
+
+### The study's handed-on matters
+
+All ten are sound. Each gives its passages, two options with the wording, and what would settle it.
+- H04 (Ps 15 and 24 against the exclusion of "the holiness of persons as a moral calling") is sound. The exclusion's own clause, "except where the text joins them", supports the study's reading (a), and the matter is rightly left to the council.
+- H06 (2 Sam 6:2-11) rightly applies the entry's placement and does not count a passage that meets the tests.
+- H08 (the scope, 20 books where the Books field names 3) rightly goes to the list.
+- H01, the placement beneath U0064, is read by the analyst who made U0064, and H01 says so. It is sound, and D10 bears on it.
+
+### Count
+
+- Corrections: 2.
+- Readings added: 1.
+- Register entries: 1.
+
+---
+
+## Totals
+
+| Study | Corrections | Readings added | Register entries | Queue lines appended |
+|---|---|---|---|---|
+| U0117 | 6 | 1 | 2 | 9 |
+| U0116 | 2 | 1 | 1 | 0 |
+| U0064 | 4 | 1 | 1 | 0 |
+| U0070 | 2 | 1 | 1 | 0 |
+| All | 14 | 4 | 5 | 9 |
+
+Across the studies, the same two faults recur:
+- The psalms are placed at the book's place although their headings or content place them (U0116, U0064, U0070; rule 3 of review 1).
+- Links the Leviticus analyst removed in Pass 3 are reported as standing or pending (U0064, U0070; R8). Those removals are written as `Lev.P3.link.rN` with the link in a `link` field, so a reading keyed on the link id misses them. Studies not yet made should read that field.
