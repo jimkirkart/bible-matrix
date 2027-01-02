@@ -137,3 +137,139 @@ Member's judgement: strong.
 Review: confirmed.
 Rank: 1.
 Reason: The entry is placed beneath U0054 [decided: d12 question 12], and Joel 1:3 with Exod 10:2 is U0054's own passage.
+
+### U0384. The appointed time and the end
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The entry's own description, the word that "hastens to its end without fail" and history running "to an end God has set", is the idea of U0117 and U0252, and Hab 2:3 «כִּי עוֹד חָזוֹן לַמּוֹעֵד ... וְלֹא יְכַזֵּב» states the word that does not fail fixed to its time; but the entry has no placement and neither first-group entry cites Hab 2:2-3 or Daniel's refrain, so rank 2.
+
+### U0386. The cry of the righteous: how long and why
+
+Member's judgement: partial.
+Review: confirmed.
+Reason: Only the second complaint is made from U0064's passage (Hab 1:12-13); the first cry (1:2-4) and the psalms of the entry (Ps 13:2-3; 77:8-10) are read alone, and U0509 is the people's charge against YHWH in Malachi, not the trusting complaint of this concept.
+
+### U0387. YHWH in his holy temple: silence before him
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The central verse, «וַיהוָה בְּהֵיכַל קָדְשׁוֹ הַס מִפָּנָיו כָּל־הָאָרֶץ» (Hab 2:20), is one of U0064's own passages, and Zech 2:17 follows the dwelling of Zech 2:14-15, which U0039 holds.
+
+### U0389. The everlasting kingdom
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The kingdom is the one "the God of heaven sets up" (Dan 2:44) and at Dan 7:27 is called his own everlasting kingdom, which cannot be read without U0093, and it is given to the one like a son of man (Dan 7:13-14), whom U0828 takes up; but the relation to U0093 is "related" (d02 section 62), the placement beneath U0548 is disputed, and U0828 cites Dan 7:13 only as Jesus' answer at the trial.
+
+### U0390. God reveals mysteries
+
+Member's judgement: partial.
+Review: confirmed.
+Reason: The centre, «אִיתַי אֱלָהּ בִּשְׁמַיָּא גָּלֵא רָזִין» (Dan 2:28, with 2:19-23), is read without a first-group concept; Nebuchadnezzar's "God of gods" (2:47) is not among U0094's passages, and the council kept the concept apart from U0351 (d06 Q22).
+
+### U0394. Confession of sin, the people's and the fathers', with God declared righteous
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The verdict of its name, «לְךָ אֲדֹנָי הַצְּדָקָה» (Dan 9:7, 14) and "thou art just in all that is brought upon us" (Neh 9:33), is U0440's idea of YHWH righteous in the judgement, and Daniel asks mercy "for thine own sake" (Dan 9:19); but the relation to U0440 is disputed and the placements beneath U0519 and U0100 are to concepts outside the first group.
+
+### U0401. YHWH or Baal: "If YHWH is God, go after him"
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The entry is placed beneath U0125 [recorded: G05-009; U0125 Contains it, recorded: G05-064], whose entry holds the confession that the choice draws out (1 Kgs 18:39).
+
+### U0405. The enemy from the north: Babylon YHWH's servant, and the yoke that brings life
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The gift of the lands to «נְבוּכַדְנֶאצַּר מֶלֶךְ־בָּבֶל עַבְדִּי» rests on «אָנֹכִי עָשִׂיתִי אֶת־הָאָרֶץ ... וּנְתַתִּיהָ לַאֲשֶׁר יָשַׁר בְּעֵינָי» (Jer 27:5-6), and Jer 27:5 is cited in U0001 (and U0125) as its own passage.
+
+### U0406. Seventy years
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The entry is placed beneath U0117 [agreed], and the term ends when YHWH performs "my good word" (Jer 29:10), fulfilled as U0117 records (2 Chr 36:21-22; Ezra 1:1).
+
+### U0407. Release (deror) proclaimed and betrayed
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: YHWH's charge measures the broken release by «אָנֹכִי כָּרַתִּי בְרִית אֶת־אֲבוֹתֵיכֶם בְּיוֹם הוֹצִאִי אוֹתָם מֵאֶרֶץ מִצְרַיִם מִבֵּית עֲבָדִים» (Jer 34:13) and names the breaking «וַתְּחַלְּלוּ אֶת־שְׁמִי» (34:16), so the centre cannot be read without U0921, U0055 and U0053; the entry is placed beneath U0116 and U0254 only, and no first-group entry cites Jer 34.
+
+### U0408. The new and everlasting covenant
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The entry is placed beneath U0013 [agreed; U0013 Contains it, agreed], and Jer 31:32-33 is cited in U0921 and U0413 as their own.
+
+### U0409. The new heart and new spirit
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: Both gifts end in the covenant formula (Ezek 11:20; 36:28), which U0413 cites as its own, and Ezek 36:26 stands within the passage U0439 holds (Ezek 36:20-32), done "not for your sakes" (36:22, 32).
+
+### U0410. Shame and self-loathing in restoration
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The central passages, «בַּעֲשׂוֹתִי אִתְּכֶם לְמַעַן שְׁמִי» (Ezek 20:44) and "not for your sakes do I this" (36:32), are passages U0439 cites as its own, and the self-loathing follows only on what YHWH does for his name.
+
+### U0411. Cleansing and atonement; removal of iniquity and cleansing from sin
+
+Member's judgement: partial.
+Review: confirmed.
+Reason: The Ezekiel strand stands within U0439's and U0413's passages (Ezek 36:25 within 36:20-32; 37:23), but the entry sets the Zechariah strand, iniquity removed from the high priest and the land in one day and the fountain opened (Zech 3:4, 9; 13:1), equally at its centre, and that is read without a first-group concept.
+
+### U0412. Permanence pledged by the order of creation: Israel, David and the Levites
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The pledge is made by the fixed order of the heavens (Jer 31:35-36) and as «בְּרִיתִי הַיּוֹם ... בְּרִיתִי הַלָּיְלָה» (33:20-21, 25), and these verses are cited in U0013 as its own, YHWH binding himself by covenant; the placement beneath U0013 is disputed, so the rank rests on the passages.
+
+### U0415. The prophet as a sign (mofet)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The sign exists for its closing words, «וִידַעְתֶּם כִּי אֲנִי אֲדֹנָי יְהוִה» (Ezek 24:24), so its stated purpose cannot be read without U0054; but the entry is placed beneath U0336 only, and U0054 does not cite Ezek 12 or 24.
+
+### U0416. Plucking up and planting: the two works of YHWH
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The entry is placed beneath U0117 [recorded: G05-037; U0117 Contains it, recorded: G05-036], and Jer 1:12, "I watch over my word to perform it", which 31:28 takes up for building and planting, is U0117's own passage.
+
+### U0417. The sentence on a royal house
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The entry is placed beneath U0117 [recorded: G05-038], and the fulfilments "according to the word of YHWH" (1 Kgs 15:29; 16:12) are passages U0117 cites as its own.
+
+### U0420. Rejected for ever? YHWH's rejection of his people and its limit
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The answer that is the concept's centre, «כִּי לֹא יִזְנַח לְעוֹלָם אֲדֹנָי כִּי אִם־הוֹגָה וְרִחַם כְּרֹב חֲסָדָיו» (Lam 3:31-32), is cited in U0418 as its own passage (Lam 3:22-23, 32).
+
+### U0422. The land of Israel: desolated, restored and divided
+
+Member's judgement: strong.
+Review: partial.
+Reason: "My land" and the fire of jealousy (Ezek 36:5-6) and the defilement behind the desolation (36:17-18, as Lev 18:24-28 in U0111) rest on U0111 and U0316, but the centre, the mountains of Israel addressed and restored and the land divided by tribes with a share for the stranger (36:1-15, 33-36; 47:13-48:29), is read without them; U0316 cites no Ezekiel 36 passage, and the entry's only placement (U0274) is disputed.
