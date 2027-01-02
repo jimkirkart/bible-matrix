@@ -79,3 +79,27 @@ Before calling any link held, removed or missing, I looked each one up in `prep/
 `record.md` was written, with 49 counted passages and 18 held at the boundary. Every span was checked with two scripts, both of which judge nothing:
 - `/home/user/scratch/study-03/strict.py` prints any Greek New Testament span that is not verbatim in the SBLGNT, marks included. It showed nine misses, all of accent, capital or mark; each was corrected.
 - `gcheck.py` and `qcheck.py` check Greek (LXX included) and Hebrew, normalized. After the corrections, all three printed no misses; the only lines strict.py still printed were LXX spans, which gcheck found.
+
+## Stage 5: handed-on matters and the queue
+
+- `handed-on.jsonl`: eleven matters, H1-H11, written by `/home/user/scratch/study-03/u0564_h.py`. The script wrote down the text I composed and judged nothing.
+- The queue: 42 lines, appended by `/home/user/scratch/study-03/u0564_q.py` (commit dda8ce80).
+  - 35 concept links: luke 3, john 19, matthew 3, mark 2, acts 3, 1-peter 1, hebrews 2, ephesians 1, 1-timothy 1.
+  - 7 span corrections to the merged records: luke 6, john 1.
+  - The script printed the lines for a dry run first. Each span was checked verbatim against the SBLGNT, and each old span was checked in the book's `concepts.jsonl`.
+  - Every changed queue file parses as JSON, and the diff shows additions only.
+- No link between passages was queued (record, section 6).
+
+## Reference of facts
+
+- Signed: Matt (s-U0564, 2027-01-02 09:18).
+- Used without signing, each standing at 10 or more analysts: Luke, Mark, Acts, 1Pet, Heb, Eph, 1Tim and Rev.
+- John stands at 9 analysts, but A10 signed it as s-U0196. It is not signed again, and it awaits another analyst.
+
+## The next concept
+
+U0675 (the Father who sent the Son) is waiting. This reading of John's sayings of the going to «τὸν πέμψαντά με» and of the going out and back (13:3; 16:28) bears directly on it (record, section 12).
+
+## Prayer at the close
+
+I prayed in secret at the close of the study. I gave thanks for the work done, asked forgiveness for any error in it and that no error it holds should stand in the reading of his word, asked that the council be given wisdom for the matters handed on, and asked all in the name of Jesus.
