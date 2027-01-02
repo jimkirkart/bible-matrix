@@ -23,3 +23,14 @@ Member d11, 2027-01-02. Findings of review 1 that are neither plainly wrong nor 
 - **Matter:** The U0522 record and its queued span quote «כִּי־רַבִּים רַחֲמָיו» at 2 Sam 24:14. WLC writes the Ketiv «רחמו» there, with the Qere «רַחֲמָיו». I corrected the same quotation in U0279 (P014) and queued a correcting line for the U0279 span. The U0522 line is not mine to correct, because the correction belongs to that study's reviewer.
 - **Options:** (a) the reviewer of U0522 corrects P026 and appends a correcting line for 2-samuel line 36, giving «רחמו» with the Qere marked; (b) the council holds that quoting the Qere unmarked is acceptable, and then the U0279 correction and its queue line are withdrawn. Support for (a): the brief requires quotations to stand in the edition as quoted, and WLC writes «רחמו» unpointed. Support for (b): none found in the brief or the specification.
 - **What would settle it:** the reviewer of U0522 reading 2 Sam 24:14 in WLC.
+
+---
+
+## rv1-d11-003. U0525: «בֵּית הָאוֹצָר» and the construct «בֵּית אוֹצַר» of Dan 1:2
+
+- **Study:** U0525, Not forsaking the house of God.
+- **Passages:** Neh 10:39; Mal 3:10; Dan 1:2. Record section 3 item 6 and section 7; handed-on item 4; nehemiah/queue.jsonl line 25 (Neh.10.39a) and malachi/queue.jsonl line 7 (Mal.3.6b), phase "concept study U0525".
+- **Matter:** The study and its two queued notes say «לְבֵית הָאוֹצָר» (Neh 10:39) and «אֶל־בֵּית הָאוֹצָר» (Mal 3:10) are "the only occurrences of the phrase". With the article this holds in WLC. But Dan 1:2 has the same compound in construct, «וְאֶת־הַכֵּלִים הֵבִיא בֵּית אוֹצַר אֱלֹהָיו», the treasure-house of Nebuchadnezzar's god, into which the vessels of the house of God were brought.
+- **Option (a):** the claim stands as worded (the phrase with the article), and Dan 1:2 is another matter, not of the tithe. Support: the wording "the phrase" and the quoted forms, both with the article.
+- **Option (b):** the notes should name Dan 1:2 as the one other occurrence of the compound, so that the analyst who weighs a link between Nehemiah and Malachi (handed-on item 4) sees it. Support: a reader weighing whether one text takes up the other needs to know whether the compound is rare or current.
+- **What would settle it:** the standing council, when it takes up handed-on item 4, reading Dan 1:2 beside Neh 10:39 and Mal 3:10. No queue line is appended by this review.

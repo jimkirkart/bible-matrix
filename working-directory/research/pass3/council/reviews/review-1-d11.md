@@ -63,7 +63,7 @@ record.md: section 1, the Deut 7:21 take-up note, passage 64. Register entry rv1
 
 ## 3. U0279. YHWH's compassion (רחם) on his people: withdrawn, restored, and his grief
 
-**What I read.** The entry (concept list, beneath U0052, with its includes and excludes); record.md whole (62 counted passages, sections 1-13); the study's notes; handed-on.jsonl (8 items); the 54 queue lines with phase "concept study U0279". I checked the quotations against WLC, SBLGNT and the Rahlfs text in CCAT.
+**What I read.** The entry (concept list, U0279, with its includes and excludes); record.md whole (62 counted passages, sections 1-13); the study's notes; handed-on.jsonl (8 items); the 54 queue lines with phase "concept study U0279". I checked the quotations against WLC, SBLGNT and the Rahlfs text in CCAT.
 
 **General judgement.** A careful study that keeps the people's plea, YHWH's answer and the prophet's own grief apart. The Rahlfs quotations hold. Its claim that Ezek 39:25 is the only רחם of compassion in Ezekiel holds. The eight handed-on items are sound; item 3 (whether grief caused by the people's rebellion belongs to the concept) is a real open matter and is rightly handed on. I considered the basis "named" for Rom 9:25-26 (P061), where Paul's word is ἀγαπάω and not ἐλεέω; section 3 lists ἀγαπάω in Rom 9:25 among the words that take up Hosea's רחם, so the basis follows the study's own list and I leave it.
 
@@ -85,3 +85,42 @@ None.
 ### What I changed
 
 record.md: P003, P014, P042, the excluded Jer 4:19. Queue lines appended: psalms (Ps.78.40a), 2-samuel (2Sam.24.10b). Register entry rv1-d11-002.
+
+---
+
+## 4. U0525. Not forsaking the house of God
+
+**What I read.** The entry (concept list, U0525); record.md whole (11 counted passages, sections 1-13); the study's notes; handed-on.jsonl (5 items); the 25 queue lines with phase "concept study U0525". I checked the quotations against WLC and the Greek claims against CCAT, and searched WLC for every verse where a form of עזב stands with בית.
+
+**General judgement.** A small, careful study. Its quotations stand in the text. The LXX claim at 2 Chr 24:18 («καὶ ἐγκατέλιπον τὸν κύριον θεὸν τῶν πατέρων αὐτῶν») holds. The span of the 2Chr.24.12a link runs to 24:14 and is consistent with the passage. The outside source for Sirach's date (its prologue) stands in the library (CCAT, Sir Prolog). The five handed-on items are sound.
+
+### Plainly wrong (corrected)
+
+1. **A uniqueness claim repeated in four places: the house as the object of עזב only in Neh 10:40; 13:11; 2 Chr 24:18.** Passage 2 says 2 Chr 24:18 is, apart from Neh 10:40 and 13:11, "the only verse in Scripture where the house is the object of עזב"; section 3 item 1 says "these are the only occurrences with the house as object"; section 7 says "the only three verses"; section 8 reading 2 says Neh 10:40 and 13:11 would be "the only occurrences of the expression". Jer 12:7 «עָזַבְתִּי אֶת־בֵּיתִי» has the house as object, with YHWH as subject, and the record itself cites it in sections 1 and 2 as the converse. My search of WLC found no other verse. *Changed:* all four places now say "with the people as subject" and name Jer 12:7. No queued line carries the claim, so no queue line is required.
+
+### Left open by the text (readings added)
+
+None.
+
+### Other findings (register)
+
+1. **rv1-d11-003.** The two queued notes call «בֵּית הָאוֹצָר» at Neh 10:39 and Mal 3:10 "the only occurrences of the phrase". With the article that holds, but Dan 1:2 has the construct «בֵּית אוֹצַר אֱלֹהָיו». Whether the notes should name it is for the council when it takes up handed-on item 4.
+
+### What I changed
+
+record.md: passage 2 (2 Chr 24:18), section 3 item 1, section 7, section 8 reading 2. Register entry rv1-d11-003. No queue lines.
+
+---
+
+## Counts
+
+| Study | Corrections | Readings added | Register entries |
+|---|---|---|---|
+| U0014 | 3 | 1 | 0 |
+| U0039 | 2 | 0 | 1 (rv1-d11-001) |
+| U0279 | 4 | 0 | 1 (rv1-d11-002) |
+| U0525 | 1 | 0 | 1 (rv1-d11-003) |
+
+Queue lines appended with phase "review 1 of the concept studies": two (psalms, Ps.78.40a; 2-samuel, 2Sam.24.10b).
+
+The most serious finding: U0039 counts and links five passages (Isa 33:5; Heb 8:2-5; 9:11, 24; Matt 23:21; Rev 13:6) that fall under the entry's exclusion of YHWH's presence "in the heavens or the temple named apart from the people", and its own list of exclusions leaves that exclusion out (rv1-d11-001). Of the plain errors, the most serious is the U0525 uniqueness claim, repeated in four places, which the record's own citation of Jer 12:7 contradicts.
