@@ -17,9 +17,8 @@ Reason: The passages (Prov 3:27-30; 17:17; 18:24; 27:5-10) are the sage's instru
 
 ### U0268. The day of YHWH («יוֹם־יְהוָה»; «בַּיּוֹם הַהוּא»)
 
-Undecided.
-Passages: Mal 3:17 «וְהָיוּ לִי אָמַר יְהוָה צְבָאוֹת לַיּוֹם אֲשֶׁר אֲנִי עֹשֶׂה סְגֻלָּה וְחָמַלְתִּי עֲלֵיהֶם» "and they shall be mine, says YHWH of hosts, for the day that I am making, a treasured possession, and I will spare them"; Mal 3:21 «בַּיּוֹם אֲשֶׁר אֲנִי עֹשֶׂה אָמַר יְהוָה צְבָאוֹת» "on the day that I am making, says YHWH of hosts"; Ezek 7:3-4 «וְשִׁלַּחְתִּי אַפִּי בָּךְ וּשְׁפַטְתִּיךְ כִּדְרָכָיִךְ ... וִידַעְתֶּם כִּי־אֲנִי יְהוָה» "and I will send my anger on you and judge you according to your ways ... and you shall know that I am YHWH"; Zeph 1:8 «וְהָיָה בְּיוֹם זֶבַח יְהוָה וּפָקַדְתִּי עַל־הַשָּׂרִים» "and it shall be on the day of YHWH's sacrifice that I will visit upon the princes"; against these, Amos 5:18 «הוֹי הַמִּתְאַוִּים אֶת־יוֹם יְהוָה ... הוּא־חֹשֶׁךְ וְלֹא־אוֹר» "woe to those who long for the day of YHWH ... it is darkness and not light", Joel 1:15, Isa 13:6 and Zeph 1:7, 14-15, where the prophet speaks of YHWH in the third person.
-Reason: For selection, in Malachi, Ezekiel and Zephaniah YHWH Himself names the day as His own ("the day that I am making") and states its purpose (that they know that He is YHWH; that He spare those who are His); against it, most of the passages on which the concept rests, and its name (Amos 5:18; Joel 1:15; Isa 13:6; Zeph 1:7), are the prophets' words about the day, which announce what it will be rather than declare who He is.
+Not selected.
+Reason: The concept is the day itself, an event announced mostly in the prophets' words (Amos 5:18; Joel 1:15; Isa 13:6; Zeph 1:7, 14), and where YHWH names "the day that I am making" (Mal 3:17, 21) or states its purpose (Ezek 7:4) His words serve the announcement of the day and are not what the concept is about.
 
 ### U0269. The cup of YHWH's wrath: the drink of judgement («כּוֹס חֲמָתוֹ»; «וְשָׁתוּ וְלָעוּ»)
 
@@ -38,15 +37,13 @@ Reason: The concept is Edom's wrong against its brother (Obad 10-14), stated wit
 
 ### U0272. Prepare to meet thy God («הִכּוֹן לִקְרַאת־אֱלֹהֶיךָ יִשְׂרָאֵל»)
 
-Selected.
-Passages: Amos 4:12 «לָכֵן כֹּה אֶעֱשֶׂה־לְּךָ יִשְׂרָאֵל ... הִכּוֹן לִקְרַאת־אֱלֹהֶיךָ יִשְׂרָאֵל» "therefore thus I will do to you, Israel ... prepare to meet your God, Israel", YHWH's word spoken directly to Israel; Amos 4:13 «כִּי הִנֵּה יוֹצֵר הָרִים וּבֹרֵא רוּחַ וּמַגִּיד לְאָדָם מַה־שֵּׂחוֹ ... יְהוָה אֱלֹהֵי־צְבָאוֹת שְׁמוֹ» "for behold, he who forms the mountains and creates the wind and declares to man what his thought is ... YHWH God of hosts is his name".
-Reason: The summons is YHWH's direct word to Israel, and it is grounded («כִּי הִנֵּה») in the proclamation of His name as the Maker, "YHWH God of hosts is his name"; the concept is the meeting with the God so named.
+Not selected.
+Reason: The concept is the summons to Israel to prepare to meet its God (Amos 4:12), a command that the proclamation of His name in Amos 4:13 grounds, so that the declaration is not itself the concept.
 
 ### U0273. Zion holy, YHWH's holy mountain («עַל־הַר קָדְשִׁי»; «וְהָיְתָה יְרוּשָׁלִַם קֹדֶשׁ»)
 
-Selected.
-Passages: Joel 4:17 «וִידַעְתֶּם כִּי אֲנִי יְהוָה אֱלֹהֵיכֶם שֹׁכֵן בְּצִיּוֹן הַר־קָדְשִׁי וְהָיְתָה יְרוּשָׁלִַם קֹדֶשׁ» "and you shall know that I am YHWH your God, who dwells in Zion, my holy mountain, and Jerusalem shall be holy"; Obad 16 «כַּאֲשֶׁר שְׁתִיתֶם עַל־הַר קָדְשִׁי» "as you drank on my holy mountain", in YHWH's oracle.
-Reason: The verse on which the concept rests (Joel 4:17) is YHWH's own declaration of who He is, "I am YHWH your God, who dwells in Zion", and Zion's holiness is stated as following from that declaration.
+Not selected.
+Reason: The concept is Zion's holiness, which the entry says follows from YHWH's dwelling there, and His declaration "I am YHWH your God, who dwells in Zion" (Joel 4:17) grounds that holiness rather than being what the concept is about.
 
 ### U0274. Restoration: YHWH restores the fortunes of his people («וְשַׁבְתִּי אֶת־שְׁבוּת עַמִּי יִשְׂרָאֵל»)
 
@@ -55,15 +52,13 @@ Reason: The passages (Amos 9:14-15; Joel 4:1; Zeph 3:19-20; Jer 29:14; 30:17; 33
 
 ### U0275. Return to Egypt and the new exodus («מִצְרַיִם יָשׁוּבוּ»; «וְהֹלַכְתִּיהָ הַמִּדְבָּר»)
 
-Undecided.
-Passages: Hos 12:10 «וְאָנֹכִי יְהוָה אֱלֹהֶיךָ מֵאֶרֶץ מִצְרָיִם עֹד אוֹשִׁיבְךָ בָאֳהָלִים כִּימֵי מוֹעֵד» "and I am YHWH your God from the land of Egypt; I will yet make you dwell in tents as in the days of the appointed feast"; Hos 2:16 «לָכֵן הִנֵּה אָנֹכִי מְפַתֶּיהָ וְהֹלַכְתִּיהָ הַמִּדְבָּר וְדִבַּרְתִּי עַל לִבָּהּ» "therefore, behold, I will allure her and lead her into the wilderness and speak to her heart"; against these, Hos 8:13 «עַתָּה יִזְכֹּר עֲוֺנָם ... הֵמָּה מִצְרַיִם יָשׁוּבוּ» "now he will remember their iniquity ... they shall return to Egypt" and 9:3, where the prophet speaks of YHWH in the third person.
-Reason: For selection, the new exodus is grounded in YHWH's own declaration of Himself, "I am YHWH your God from the land of Egypt" (Hos 12:10); against it, the other half of the concept, the return to Egypt as the undoing of the exodus (Hos 8:13; 9:3; 11:5), is announced of Israel in the prophet's words and declares nothing of who He is.
+Not selected.
+Reason: The concept is the return to Egypt, announced of Israel in the prophet's words (Hos 8:13; 9:3; 11:5), and the new exodus, promised by YHWH (Hos 2:16), and the self-declaration of Hos 12:10 grounds the promise rather than being the concept.
 
 ### U0276. The wilderness of the beginning («כַּעֲנָבִים בַּמִּדְבָּר מָצָאתִי יִשְׂרָאֵל»)
 
-Undecided.
-Passages: Hos 9:10 «כַּעֲנָבִים בַּמִּדְבָּר מָצָאתִי יִשְׂרָאֵל» "like grapes in the wilderness I found Israel"; Hos 13:5 «אֲנִי יְדַעְתִּיךָ בַּמִּדְבָּר בְּאֶרֶץ תַּלְאֻבוֹת» "I knew you in the wilderness, in a land of drought", following 13:4 «וְאָנֹכִי יְהוָה אֱלֹהֶיךָ מֵאֶרֶץ מִצְרָיִם»; Hos 2:16-17 «וְדִבַּרְתִּי עַל לִבָּהּ ... וְעָנְתָה שָּׁמָּה כִּימֵי נְעוּרֶיהָ» "and I will speak to her heart ... and she shall answer there as in the days of her youth".
-Reason: For selection, every passage is YHWH's first-person word to His people about what He was to them at the beginning (He found, knew and will speak to her heart), which is a declaration of Himself in relation to them; against it, the concept is a time and place in Israel's history, and the words tell what He did then and will do, not who He is.
+Not selected.
+Reason: The concept is a time and place in Israel's history, and YHWH's words about it (Hos 9:10; 13:5; 2:16-17) tell what He did then and will do, with the self-declaration of Hos 13:4 grounding them rather than being the concept.
 
 ### U0277. Betrayal by those who share one's bread and peace («אַנְשֵׁי שְׁלֹמֶךָ לַחְמְךָ»)
 
@@ -95,15 +90,13 @@ Reason: The concept is the human act of seeking or forsaking YHWH, and its passa
 
 ### U0282. Returning to YHWH refused under his strokes and his correction («וְלֹא־שַׁבְתֶּם עָדַי נְאֻם־יְהוָה»)
 
-Selected.
-Passages: Amos 4:6 «וְגַם־אֲנִי נָתַתִּי לָכֶם נִקְיוֹן שִׁנַּיִם ... וְלֹא־שַׁבְתֶּם עָדַי נְאֻם־יְהוָה» "and I also gave you cleanness of teeth ... yet you did not return to me, declares YHWH" (the refrain of 4:6-11); Zeph 3:7 «אָמַרְתִּי אַךְ־תִּירְאִי אוֹתִי תִּקְחִי מוּסָר» "I said, Surely you will fear me, you will accept correction"; Hag 1:9 «וְנָפַחְתִּי בוֹ יַעַן מֶה נְאֻם יְהוָה צְבָאוֹת יַעַן בֵּיתִי אֲשֶׁר־הוּא חָרֵב» "and I blew on it. Because of what? declares YHWH of hosts. Because of my house, which lies desolate"; Hag 2:17 «הִכֵּיתִי אֶתְכֶם ... וְאֵין־אֶתְכֶם אֵלַי נְאֻם־יְהוָה» "I struck you ... yet you did not turn to me, declares YHWH".
-Reason: In every passage YHWH speaks in the first person directly to His people, naming His strokes as His own and stating why He sent them: that they return to Him, fear Him and accept correction (Zeph 3:7), and because of His desolate house (Hag 1:9).
+Not selected.
+Reason: The concept is the people's refusal to return under YHWH's strokes, and His words in it (Amos 4:6-11; Zeph 3:7; Hag 1:9; 2:17) name the strokes and their purpose as the ground of the charge, while the reason of Hag 1:9, the desolate house, lies in what the people neglected.
 
 ### U0284. No flight or escape from YHWH («לִבְרֹחַ תַּרְשִׁישָׁה מִלִּפְנֵי יְהוָה»; «לֹא־יָנוּס לָהֶם נָס»)
 
-Undecided.
-Passages: Amos 9:2-4 «אִם־יַחְתְּרוּ בִשְׁאוֹל מִשָּׁם יָדִי תִקָּחֵם וְאִם־יַעֲלוּ הַשָּׁמַיִם מִשָּׁם אוֹרִידֵם ... וְשַׂמְתִּי עֵינִי עֲלֵיהֶם לְרָעָה וְלֹא לְטוֹבָה» "if they dig into Sheol, from there my hand will take them, and if they go up to the heavens, from there I will bring them down ... and I will set my eye on them for evil and not for good"; against it, Jonah 1:3 «וַיָּקָם יוֹנָה לִבְרֹחַ תַּרְשִׁישָׁה מִלִּפְנֵי יְהוָה» "and Jonah rose to flee to Tarshish from the presence of YHWH", narrative.
-Reason: For selection, the Amos passage is YHWH's own first-person statement that no place, Sheol, heaven, Carmel or the sea, is beyond His hand, which declares what He is; against it, the words are a sentence of judgement on those who would flee, and the Jonah half of the concept is told by the narrator of a man's flight.
+Not selected.
+Reason: Amos 9:2-4 is a sentence on those who would flee, in which YHWH's reach grounds the sentence, and the Jonah half of the concept is the narrator's account of a man's flight (Jonah 1:3).
 
 ### U0285. The word of YHWH to and by his prophets, whom he raises and sends, and the hearing or refusing of it («וַיְהִי דְּבַר־יְהוָה אֶל־יוֹנָה»; «אֲדֹנָי יְהוִה דִּבֶּר מִי לֹא יִנָּבֵא»)
 
@@ -128,7 +121,7 @@ Reason: The confession «יְשׁוּעָתָה לַיהוָה» (Jonah 2:10) an
 ### U0289. The three days and nights in the fish: the sign of Jonah («שְׁלֹשָׁה יָמִים וּשְׁלֹשָׁה לֵילוֹת»)
 
 Not selected.
-Reason: Jonah 2:1 is narrative, and the sign of Matt 12:39-40 is Jesus' word about Jonah, not a statement of who God is or why He acts.
+Reason: Jonah 2:1 is narrative, and Jesus' word in Matt 12:39-40 names the sign given to an evil generation, which is the concept, without declaring who He is or why He or the Father acts.
 
 ### U0290. Anger at YHWH's mercy to others («וַיֵּרַע אֶל־יוֹנָה רָעָה גְדוֹלָה וַיִּחַר לוֹ»; «הַהֵיטֵב חָרָה לָךְ»)
 
@@ -152,9 +145,8 @@ Reason: The "perhaps" and "who knows" (Jonah 1:6; 3:9) are spoken by the Gentile
 
 ### U0294. A city's evil comes before YHWH, and its overthrow is announced («כִּי־עָלְתָה רָעָתָם לְפָנָי»; «וְנִינְוֵה נֶהְפָּכֶת»)
 
-Undecided.
-Passages: Jonah 1:2 «קוּם לֵךְ אֶל־נִינְוֵה הָעִיר הַגְּדוֹלָה וּקְרָא עָלֶיהָ כִּי־עָלְתָה רָעָתָם לְפָנָי» "arise, go to Nineveh, the great city, and cry against it, for their evil has come up before me"; against it, Jonah 3:4 «עוֹד אַרְבָּעִים יוֹם וְנִינְוֵה נֶהְפָּכֶת» "yet forty days and Nineveh is overthrown", the prophet's proclamation, and 3:10, the narrator.
-Reason: For selection, the concept's first passage is YHWH's own word giving why He sends the prophet and acts against the city («כִּי־עָלְתָה רָעָתָם לְפָנָי»); against it, the reason given is the city's evil, and the rest of the concept is the prophet's announcement and the narrator's account of its withdrawal.
+Not selected.
+Reason: The reason YHWH gives in Jonah 1:2, "their evil has come up before me", lies in what men have done, and the rest of the concept is the prophet's proclamation and the narrator's account (Jonah 3:4, 10).
 
 ### U0295. You only have I known: election that brings reckoning («רַק אֶתְכֶם יָדַעְתִּי מִכֹּל מִשְׁפְּחוֹת הָאֲדָמָה»)
 
@@ -169,9 +161,8 @@ Reason: The refrain (Amos 1:3; 2:4, 6) is YHWH's oracle, but what the concept ho
 
 ### U0297. YHWH, judge of all the nations («כֹּה אָמַר יְהוָה עַל־שְׁלֹשָׁה פִּשְׁעֵי ... וְשִׁלַּחְתִּי אֵשׁ»; «רִיב לַיהוָה בַּגּוֹיִם»)
 
-Selected.
-Passages: Amos 9:7 «הֲלוֹא אֶת־יִשְׂרָאֵל הֶעֱלֵיתִי מֵאֶרֶץ מִצְרַיִם וּפְלִשְׁתִּיִּים מִכַּפְתּוֹר וַאֲרָם מִקִּיר» "did I not bring up Israel from the land of Egypt, and the Philistines from Caphtor, and Aram from Kir?"; Jer 25:29, 31 «כִּי חֶרֶב אֲנִי קֹרֵא עַל־כָּל־יֹשְׁבֵי הָאָרֶץ נְאֻם יְהוָה צְבָאוֹת ... כִּי רִיב לַיהוָה בַּגּוֹיִם נִשְׁפָּט הוּא לְכָל־בָּשָׂר» "for I am calling a sword upon all the inhabitants of the earth, declares YHWH of hosts ... for YHWH has a case with the nations; he enters into judgement with all flesh"; Jer 12:14-16 «כֹּה אָמַר יְהוָה עַל־כָּל־שְׁכֵנַי הָרָעִים ... אָשׁוּב וְרִחַמְתִּים ... וְנִבְנוּ בְּתוֹךְ עַמִּי» "thus says YHWH concerning all my evil neighbours ... I will again have compassion on them ... and they shall be built up in the midst of my people"; Amos 1:3-4 «כֹּה אָמַר יְהוָה ... וְשִׁלַּחְתִּי אֵשׁ» "thus says YHWH ... and I will send fire".
-Reason: The concept is YHWH as judge of every people, and it rests on His own words declaring that He moved the nations in their migrations, calls the sword on all the earth's inhabitants and enters into judgement with all flesh: a declaration of who He is over the nations.
+Not selected.
+Reason: The centre of the concept is YHWH's sentences on the nations for their crimes (Amos 1:3-2:3; Jer 46-51), whose reasons lie in what the nations did, and His declarations of rule over them (Amos 9:7; Jer 25:31) ground those sentences rather than being the concept.
 
 ### U0298. YHWH sends among the nations and summons them to war against a nation («וְצִיר בַּגּוֹיִם שֻׁלָּח»)
 
@@ -226,9 +217,8 @@ Reason: Amos 2:4 is YHWH's oracle, but the concept is Judah's rejection of His i
 
 ### U0308. Knowing God («דַּעַת אֱלֹהִים»; citation forms «יָדַע אֶת־יְהוָה», «γινώσκειν τὸν θεόν», «ἐπίγνωσις»)
 
-Selected.
-Passages: Jer 9:23 «כִּי אִם־בְּזֹאת יִתְהַלֵּל הַמִּתְהַלֵּל הַשְׂכֵּל וְיָדֹעַ אוֹתִי כִּי אֲנִי יְהוָה עֹשֶׂה חֶסֶד מִשְׁפָּט וּצְדָקָה בָּאָרֶץ כִּי־בְאֵלֶּה חָפַצְתִּי נְאֻם־יְהוָה» "but in this let him who boasts boast, that he understands and knows me, that I am YHWH who does steadfast love, justice and righteousness on the earth, for in these I delight, declares YHWH"; Hos 6:6 «כִּי חֶסֶד חָפַצְתִּי וְלֹא־זָבַח וְדַעַת אֱלֹהִים מֵעֹלוֹת» "for I desire steadfast love and not sacrifice, and the knowledge of God more than burnt offerings"; Jer 31:34 «כִּי־כוּלָּם יֵדְעוּ אוֹתִי לְמִקְטַנָּם וְעַד־גְּדוֹלָם נְאֻם־יְהוָה כִּי אֶסְלַח לַעֲוֺנָם» "for they shall all know me, from the least of them to the greatest, declares YHWH, for I will forgive their iniquity"; Hos 2:22 «וְאֵרַשְׂתִּיךְ לִי בֶּאֱמוּנָה וְיָדַעַתְּ אֶת־יְהוָה» "and I will betroth you to me in faithfulness, and you shall know YHWH".
-Reason: The Old Testament passages on which the concept rests are YHWH's own words saying what it is to know Him, "that I am YHWH who does steadfast love, justice and righteousness", what He delights in, and why all shall know Him ("for I will forgive"); the New Testament passages (Gal 4:9; 2 Pet 1:2; Phil 3:8; 1 John 2:3) are the apostles' words and do not by themselves meet the test.
+Not selected.
+Reason: The concept is the human knowing of God and its lack, in the prophets' and apostles' words as well as YHWH's, and His declarations within it (Jer 9:23; 22:16; 31:34; Hos 6:6) state what is known of Him and ground the charge and the promise rather than being the concept itself.
 
 ### U0309. YHWH the giver of the land's produce, withheld and restored («כִּי אָנֹכִי נָתַתִּי לָהּ הַדָּגָן וְהַתִּירוֹשׁ וְהַיִּצְהָר»)
 
@@ -244,9 +234,8 @@ Reason: The concept rests on YHWH's own words that He is the one who tears and h
 
 ### U0312. Made alive and raised: the third day and the dry bones («בַּיּוֹם הַשְּׁלִישִׁי יְקִמֵנוּ»; «הֲתִחְיֶינָה הָעֲצָמוֹת הָאֵלֶּה»)
 
-Undecided.
-Passages: Ezek 37:13-14 «וִידַעְתֶּם כִּי־אֲנִי יְהוָה בְּפִתְחִי אֶת־קִבְרוֹתֵיכֶם ... וְנָתַתִּי רוּחִי בָכֶם וִחְיִיתֶם ... וִידַעְתֶּם כִּי־אֲנִי יְהוָה דִּבַּרְתִּי וְעָשִׂיתִי נְאֻם־יְהוָה» "and you shall know that I am YHWH, when I open your graves ... and I will put my spirit in you and you shall live ... and you shall know that I, YHWH, have spoken and have done it, declares YHWH" (with 37:6); against it, Hos 6:2 «יְחַיֵּנוּ מִיֹּמָיִם בַּיּוֹם הַשְּׁלִישִׁי יְקִמֵנוּ וְנִחְיֶה לְפָנָיו» "he will revive us after two days; on the third day he will raise us up, and we shall live before him", the people's words.
-Reason: For selection, the Ezekiel half is YHWH's word to the dead bones, whose stated purpose is that they know that He is YHWH who has spoken and done it; against it, the Hosea half, from which the concept takes its first name, is the people's confidence spoken of Him, and Ezekiel's vision is chiefly the announcement of an act.
+Not selected.
+Reason: The concept is the raising of the dead people, announced in Ezek 37 and hoped for in the people's words in Hos 6:2, and "you shall know that I am YHWH" (Ezek 37:6, 13-14) states the purpose of that act rather than being the concept.
 
 ### U0313. Forgetting YHWH after being filled («וַיִּשְׂבָּעוּ שָׂבְעוּ וַיָּרָם לִבָּם עַל־כֵּן שְׁכֵחוּנִי»)
 
@@ -272,9 +261,8 @@ Reason: In Zeph 3:8 YHWH Himself names His jealousy and states, with a double «
 
 ### U0318. The wrath of YHWH, before which no one can stand («לִפְנֵי זַעְמוֹ מִי יַעֲמוֹד»)
 
-Undecided.
-Passages: Nah 1:2-3 «אֵל קַנּוֹא וְנֹקֵם יְהוָה נֹקֵם יְהוָה וּבַעַל חֵמָה ... יְהוָה אֶרֶךְ אַפַּיִם וּגְדוֹל־כֹּחַ וְנַקֵּה לֹא יְנַקֶּה» "a jealous and avenging God is YHWH; YHWH avenges and is a master of wrath ... YHWH is slow to anger and great in power, and he will by no means acquit"; Nah 1:6 «לִפְנֵי זַעְמוֹ מִי יַעֲמוֹד וּמִי יָקוּם בַּחֲרוֹן אַפּוֹ» "before his indignation who can stand, and who can rise up in the heat of his anger?"
-Reason: For selection, Nah 1:2-3 proclaims who YHWH is in the words of the name proclaimed at Sinai (Exod 34:6-7, "slow to anger ... by no means acquit"), the proclamation of His name that the test names; against it, the speaker is the prophet, not YHWH, and the concept (His wrath that none can withstand, 1:6) is stated of Him in the third person.
+Not selected.
+Reason: Nah 1:2-3, 6 are the prophet's words about YHWH, which repeat the name proclaimed at Sinai (Exod 34:6-7) but are not presented by the text as YHWH's own.
 
 ### U0319. Wrath and mercy: in wrath remember mercy («בְּרֹגֶז רַחֵם תִּזְכּוֹר»)
 
@@ -284,7 +272,7 @@ Reason: Hab 3:2 is the prophet's prayer to YHWH, not YHWH's word.
 ### U0320. YHWH roaring from Zion, the refuge of his people («וַיהוָה מִצִּיּוֹן יִשְׁאָג ... וַיהוָה מַחֲסֶה לְעַמּוֹ»)
 
 Not selected.
-Reason: Joel 4:16 and 2:11 speak of YHWH in the third person, in the prophet's voice; His own declaration that follows (Joel 4:17) is held in U0273, which is selected (see the notes).
+Reason: Joel 4:16 and 2:11 speak of YHWH in the third person, in the prophet's voice, and the text does not present them as His own words.
 
 ### U0321. YHWH's coming as warrior, at which creation gives way («אֱלוֹהַ מִתֵּימָן יָבוֹא»; «וּבָא יְהוָה אֱלֹהַי כָּל־קְדֹשִׁים עִמָּךְ»)
 
@@ -308,9 +296,8 @@ Reason: The concept is the herald (Nah 2:1; Isa 52:7), and the message «מָל�
 
 ### U0325. YHWH as adversary: "Behold, I am against thee" («הִנְנִי אֵלַיִךְ נְאֻם יְהוָה צְבָאוֹת»)
 
-Selected.
-Passages: Nah 2:14 «הִנְנִי אֵלַיִךְ נְאֻם יְהוָה צְבָאוֹת וְהִבְעַרְתִּי בֶעָשָׁן רִכְבָּהּ» "behold, I am against you, declares YHWH of hosts, and I will burn her chariots in smoke"; Nah 3:5 «הִנְנִי אֵלַיִךְ נְאֻם יְהוָה צְבָאוֹת וְגִלֵּיתִי שׁוּלַיִךְ עַל־פָּנָיִךְ» "behold, I am against you, declares YHWH of hosts, and I will lift up your skirts over your face".
-Reason: The concept is YHWH's own first-person declaration of Himself toward the city, "behold, I am against you", by which He claims the judgement as His own; it is a declaration of Himself, though of His stance toward an enemy rather than of His name or character.
+Not selected.
+Reason: The formula "behold, I am against you, declares YHWH of hosts" (Nah 2:14; 3:5) opens a sentence on the city and declares His opposition to it, not His name, His character or a reason in Himself, so that the concept is a sentence announced in His words.
 
 ### U0326. No comforter for the fallen («מֵאַיִן אֲבַקֵּשׁ מְנַחֲמִים לָךְ»; «אֵין־לָהּ מְנַחֵם»)
 
@@ -334,9 +321,8 @@ Reason: Nah 3:18 is the prophet's taunt to the king of Assyria over his scattere
 
 ### U0330. YHWH's lawsuit against his people, turned to his pleading of their case («רִיב לַיהוָה עִם־עַמּוֹ»; «עַד אֲשֶׁר יָרִיב רִיבִי»)
 
-Selected.
-Passages: Mic 6:3-5 «עַמִּי מֶה־עָשִׂיתִי לְךָ וּמָה הֶלְאֵתִיךָ עֲנֵה בִּי כִּי הֶעֱלִתִיךָ מֵאֶרֶץ מִצְרַיִם וּמִבֵּית עֲבָדִים פְּדִיתִיךָ וָאֶשְׁלַח לְפָנֶיךָ אֶת־מֹשֶׁה אַהֲרֹן וּמִרְיָם עַמִּי זְכָר־נָא ... לְמַעַן דַּעַת צִדְקוֹת יְהוָה» "my people, what have I done to you, and how have I wearied you? Answer me. For I brought you up from the land of Egypt and redeemed you from the house of slaves, and I sent before you Moses, Aaron and Miriam. My people, remember ... that you may know the righteous acts of YHWH"; Mic 6:2 «כִּי רִיב לַיהוָה עִם־עַמּוֹ» "for YHWH has a case with his people"; with Mic 7:9 «עַד אֲשֶׁר יָרִיב רִיבִי וְעָשָׂה מִשְׁפָּטִי» "until he pleads my case and does my justice", Zion's own words.
-Reason: The heart of the concept is YHWH's own word spoken directly to His people, in which He declares what He has been to them (their redeemer from Egypt) and why He argues the case ("that you may know the righteous acts of YHWH"); the turn of Mic 7:9 is spoken by Zion, not by Him.
+Not selected.
+Reason: The concept is the legal case against His people, whose ground is their sin, and YHWH's recital of His saving acts (Mic 6:3-5) argues that case, while the turn to His pleading of their case is spoken by Zion (Mic 7:9).
 
 ### U0331. The humble and afflicted of YHWH («כָּל־עַנְוֵי הָאָרֶץ»; «עַם עָנִי וָדָל»)
 
@@ -350,15 +336,13 @@ Reason: The title «אֲדוֹן כָּל־הָאָרֶץ» (Mic 4:13) and the s
 
 ### U0333. The nations come to YHWH, join him and worship him («וְנָהֲרוּ אֵלָיו כָּל־הַגּוֹיִם»; «וְנִלְווּ גוֹיִם רַבִּים אֶל־יְהוָה»)
 
-Undecided.
-Passages: Isa 45:22 «פְּנוּ־אֵלַי וְהִוָּשְׁעוּ כָּל־אַפְסֵי־אָרֶץ כִּי אֲנִי־אֵל וְאֵין עוֹד» "turn to me and be saved, all the ends of the earth, for I am God and there is no other"; Isa 56:7 «כִּי בֵיתִי בֵּית־תְּפִלָּה יִקָּרֵא לְכָל־הָעַמִּים» "for my house shall be called a house of prayer for all the peoples"; Zeph 3:9 «כִּי־אָז אֶהְפֹּךְ אֶל־עַמִּים שָׂפָה בְרוּרָה לִקְרֹא כֻלָּם בְּשֵׁם יְהוָה» "for then I will turn to the peoples a pure lip, that all of them may call on the name of YHWH"; against these, Isa 2:2-4 «וְנָהֲרוּ אֵלָיו כָּל־הַגּוֹיִם» "and all the nations shall stream to it", the prophet's words.
-Reason: For selection, several of the concept's passages are YHWH's own declarations, among the plainest of who He is ("for I am God and there is no other") and why He acts (that all may call on His name); against it, the concept is the nations' coming, and the passage from which it takes its name (Isa 2:2) is the prophet's vision of them.
+Not selected.
+Reason: The concept is the nations' coming, seen in the prophet's words (Isa 2:2-4), and the self-declarations of Isa 45:22 and 56:7 ground the call and the promise to the nations rather than being the concept.
 
 ### U0334. YHWH's judgement of the nations for what they did to his people: their deed returned on their head («אָשִׁיב גְּמֻלְכֶם בְּרֹאשְׁכֶם»)
 
-Selected.
-Passages: Joel 4:2 «וְנִשְׁפַּטְתִּי עִמָּם שָׁם עַל־עַמִּי וְנַחֲלָתִי יִשְׂרָאֵל אֲשֶׁר פִּזְּרוּ בַגּוֹיִם וְאֶת־אַרְצִי חִלֵּקוּ» "and I will enter into judgement with them there on account of my people and my inheritance Israel, whom they scattered among the nations, and my land they divided"; Joel 4:4 «וְגַם מָה־אַתֶּם לִי צֹר וְצִידוֹן ... קַל מְהֵרָה אָשִׁיב גְּמֻלְכֶם בְּרֹאשְׁכֶם» "and also, what are you to me, Tyre and Sidon ...? swiftly and speedily I will return your deed on your head"; Ezek 35:15 «כְּשִׂמְחָתְךָ לְנַחֲלַת בֵּית־יִשְׂרָאֵל עַל אֲשֶׁר־שָׁמֵמָה כֵּן אֶעֱשֶׂה־לָּךְ ... וְיָדְעוּ כִּי־אֲנִי יְהוָה» "as you rejoiced over the inheritance of the house of Israel because it was desolate, so I will do to you ... and they shall know that I am YHWH".
-Reason: YHWH Himself states why He judges these nations, "on account of my people and my inheritance", claiming the people, the land and the wrong done to them as His own, and states the purpose, that they know that He is YHWH; the Lamentations passages (Lam 1:21-22; 3:64-66) are prayers and do not carry the selection.
+Not selected.
+Reason: The concept is the sentence returned on the nations for what they did to His people, whose reason lies in their deeds (Joel 4:2-8; Ezek 25; 35:15), and the Lamentations passages are prayers.
 
 ### U0335. The harvest and winepress of judgement («שִׁלְחוּ מַגָּל כִּי בָשַׁל קָצִיר»)
 
@@ -368,7 +352,7 @@ Reason: Joel 4:13 is a command to put in the sickle, picturing the judgement, wi
 ### U0336. True and false prophecy: prophets YHWH sent and prophets he did not send («לֹא־שָׁלַחְתִּי אֶת־הַנְּבִאִים וְהֵם רָצוּ»)
 
 Not selected.
-Reason: The concept is the prophets, true and false, and YHWH's words in it (Jer 23:21-22) say whom He sent and whom He did not, not who He is; the self-declaration of Jer 23:23-24 lies beyond the passages the entry cites (see the notes).
+Reason: The concept is the prophets, true and false, and YHWH's words in it (Jer 23:21-22), with His self-declaration of Jer 23:23-24, which the Jeremiah record cites, ground His judgement on the prophets He did not send rather than being the concept.
 
 ### U0339. The nation from afar of the covenant curse («מֵרָחוֹק יָבֹאוּ יָעֻפוּ כְּנֶשֶׁר»)
 
@@ -387,6 +371,5 @@ Reason: The passages are the prophets' prayers and confession (Mic 7:14, 18-20; 
 
 ### U0342. YHWH King of Israel, shepherd of the gathered flock («מֶלֶךְ יִשְׂרָאֵל יְהוָה בְּקִרְבֵּךְ»; «רְעֵה עַמְּךָ בְשִׁבְטֶךָ»)
 
-Undecided.
-Passages: Mic 4:6-7 «בַּיּוֹם הַהוּא נְאֻם־יְהוָה אֹסְפָה הַצֹּלֵעָה ... וּמָלַךְ יְהוָה עֲלֵיהֶם בְּהַר צִיּוֹן מֵעַתָּה וְעַד־עוֹלָם» "in that day, declares YHWH, I will gather the lame ... and YHWH will reign over them in Mount Zion from now and for ever"; Mic 2:12 «אָסֹף אֶאֱסֹף יַעֲקֹב כֻּלָּךְ קַבֵּץ אֲקַבֵּץ שְׁאֵרִית יִשְׂרָאֵל» "I will surely gather all of you, Jacob; I will surely assemble the remnant of Israel"; against these, Zeph 3:15 «מֶלֶךְ יִשְׂרָאֵל יְהוָה בְּקִרְבֵּךְ» "the King of Israel, YHWH, is in your midst", the prophet's call, and Mic 7:14 «רְעֵה עַמְּךָ בְשִׁבְטֶךָ» "shepherd your people with your staff", a prayer.
-Reason: For selection, in YHWH's own oracle (Mic 4:6-7) He declares that He gathers the flock and reigns over it in Zion for ever, which is a declaration of who He is to His people; against it, the names of the concept, King in your midst and shepherd, are given in the prophet's call and in prayer, and the oracle speaks of the reign as what He will do.
+Not selected.
+Reason: The titles of the concept, the King in Zion's midst and the shepherd, are given in the prophet's call and in a prayer (Zeph 3:15; Mic 7:14), and YHWH's own oracle (Mic 2:12; 4:6-7) promises the gathering and the reign, a promise announced in His words.
