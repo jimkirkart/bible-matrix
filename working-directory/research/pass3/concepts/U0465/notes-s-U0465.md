@@ -28,7 +28,7 @@ Analyst: s-U0465 (Claude Opus 5.5, session_01HfwHj4BumnbFN7CxF5Buta), clone stud
 - **Locating.** Scripts print text only.
   - Every verse of the 66 books was located with these phrases:
     - Hebrew, consonantal: כסא יהוה, כסא מלכות יהוה, ממלכת יהוה, מלכות יהוה, מלכותי (in YHWH's mouth), למלך ליהוה, ליהוה לנגיד, כסאך אלהים, כסאי, מלכנו;
-    - Greek, accentless: θρονου του θεου, θρονω αυτου, βασιλεια του θεου / του κυριου with χριστου.
+    - Greek: every verse of the New Testament with θρόνος, with «τοῦ χριστοῦ αὐτοῦ» or «Χριστοῦ καὶ θεοῦ», or with the handing over or appointing of the kingdom (record, Method 1).
   - The links of every book's prep/matrix.md, pass3/links.jsonl and queue.jsonl for the core pids were listed (src.py).
   - Each verse found was read in its verse. The counted and doubtful verses were read in their passages.
 - **Read in the edition.**
@@ -48,3 +48,25 @@ Analyst: s-U0465 (Claude Opus 5.5, session_01HfwHj4BumnbFN7CxF5Buta), clone stud
   - No Targum of Ps 45 is listed; the Targum of Psalms is listed at Ps 2, 68:19, 89 and 132 only.
   - Both are recorded as "citation needed".
 - **A correction to my U0025 record.** The U0025 record and notes say that no entry for Swete was found in INDEX.md. That is true of the library index, but Swete is held in the repository at working-directory/sources/texts/swete-pass2/, as the review now says. I do not change the U0025 record. This is recorded here and in the final report.
+
+## Stage 2: the reading and the record
+
+- **Scope.** The tests T1-T4 are written in record.md (Method 2), and each counted passage is assigned under one of them.
+  - Chronicles is the book that names the concept. 1 Kgs 2:15 shows it (T3). Revelation takes it up (T4), because it names the one seated on God's throne the root of David (Rev 5:5).
+  - The other New Testament texts on the throne of David or the kingdom of Christ are read and not counted. They are recorded as D07 and handed on (H07).
+- **Counts.** 18 counted passages (22 verses) in 4 books: 1 Kgs 1, 1 Chr 4, 2 Chr 6, Rev 7.
+  - By test: T1 6 verses, T2 4, T3 5, T4 7.
+  - 9 passages the entry includes but the tests do not count (2b, H05).
+  - 3 passages left open, where the reading decides (2c: Ps 45:7, Ps 89:19, Heb 1:8; H03, H04).
+  - 27 verses read and not counted (2d).
+- **The Greek of Chronicles.** Rahlfs and Swete differ from the Hebrew at 1 Chr 17:14 and 29:23. At 28:5, 2 Chr 9:8 and 13:8 both editions keep the kingdom or throne as the Lord's. 29:11 has no word for the kingdom. Swete has «βασιλέα» at 2 Chr 13:5. All of this is recorded as D01-D04 and H06, not weighed.
+- **Where my reading favours one answer, it is recorded and handed on, not closed.**
+  - U0025 and U0465 overlap and neither contains the other. This agrees with council D01-46 (H01).
+  - U0425 is related, not contained (H02).
+  - The nine passages in 2b belong to the related concepts (H05).
+  - The New Testament texts in D07 belong to U0548 and U0590 (H07).
+- **Span checks.** Every Hebrew span was matched to plain.md by script. The 1 Chr 29:11-12 span runs across two verses, so the script cannot match it whole; its three parts were taken from plain.md, verse by verse. Every New Testament span was matched to SBLGNT plain.md.
+  - The Greek Old Testament spans were checked by hand against CCAT Rahlfs and the Swete files. Two corrections: section 4 first said that Rahlfs and Swete print alike at 28:5 and 13:8, where Swete prints «Κυρίου»; and Heb 1:8 is quoted as SBLGNT prints it, «Ὁ θρόνος σου ὁ θεὸς».
+  - The Aramaic and the Psalms of Solomon were checked against their library files. No word mixes scripts.
+- **A correction made while drafting.** A first draft of section 4 said that no Psalms of Solomon was in the library. It is in CCAT (37.PsSol.mlxx); the U0025 notes also cite it. The draft was corrected before commit. The same check found the Targum of Psalms 89, which bears on Ps 89:19. It reads the lamed as belonging, which is reading (a), and it is recorded as a witness (H04).
+- **Written.** record.md and handed-on.jsonl (U0465.H01-H08, one JSON object per line).
