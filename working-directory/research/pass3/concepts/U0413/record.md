@@ -418,6 +418,8 @@ How it shows the concept: the quotation of Jer 31:33 in the Greek's wording, for
 
 How it shows the concept: the patriarchs died without receiving the promises and sought a better, heavenly country. Therefore God is not ashamed "to be called their God", and he has prepared a city for them. The matrix link to Exod 3:6, 15 (Heb.P3.link.09) holds.
 
+*Decided in review 1 by d04, 2027-01-02 (rv1-d10-002):* Heb 11:16 is not a passage of the concept. It is recorded with Exod 3:6, 15 and Matt 22:32 as related (section 12) (option (b)). The record's class 4 admits single halves "in the same wording", and the formula is built on הָיָה with לְ, or in the Greek «εἶναι / ἔσομαι ... (εἰς) θεόν». Heb 11:16 has neither: «θεὸς ἐπικαλεῖσθαι αὐτῶν» is to be "called" their God, the language of the name that Exod 3:15 gives («זֶה־שְּׁמִי לְעֹלָם»), which the record excludes as "a name of God, not the formula". The record's own section 3 says of Heb 11:16 "near, not the same". To count the later text and exclude the words it takes up would split one relation. So both go the same way. The other reading is recorded as divergent: that Hebrews, by «διό» and «ἡτοίμασεν γὰρ αὐτοῖς πόλιν», makes the name a statement of God's bond with the patriarchs, the content of Gen 17:7-8 (option (c)). If the council, deciding U0413.H2 or the word study of the title "the God of Abraham", admits a title that states the relation, Heb 11:16 and Exod 3:6, 15 come in together. The concept link queued on Heb.11.13a is corrected by an appended line (hebrews/queue.jsonl, phase "review 1 of the concept studies, decision by d04"). The link Heb.P3.link.09 is not affected.
+
 The nearness to the God-half of Gen 17:7-8 ("to be God to you and to your seed") is recorded as an observation only, because Hebrews' words are "to be called", which are those of the name in Exod 3:15. It is included here as a half-form because the relation "their God" to the patriarchs is the God-half's content.
 
 **54. 2 Cor 6:14-7:1 (2Cor.6.14b). Paired, quoted as God's word, with the father and son form.** Words (SBLGNT):
@@ -753,7 +755,7 @@ The exact lines are in each book's queue.jsonl. Their count is given in the note
 - **Ruth 1:16** «עַמֵּךְ עַמִּי וֵאלֹהַיִךְ אֱלֹהָי», a Moabite woman taking Naomi's people and God. The two terms stand together in the human voice. The text does not join it to the formula, though it shows a foreigner entering the bond that Zech 2:15 promises to the nations. Observation only, not a link.
 - **Ps 100:3** (D3) and **Ps 79:13** «וַאֲנַחְנוּ עַמְּךָ וְצֹאן מַרְעִיתֶךָ»: the people-half confessed, with the flock. Observation.
 - **Isa 63:8** «אַךְ־עַמִּי הֵמָּה ... וַיְהִי לָהֶם לְמוֹשִׁיעַ», the people-half with "he became to them a saviour", which is the formula's construction with another predicate. **Isa 64:8** «עַמְּךָ כֻלָּנוּ», the people's appeal. Observations.
-- **Exod 3:6, 15** and **Matt 22:32**, "the God of Abraham ...": a name of God, not the formula. Excluded; related to Heb 11:16.
+- **Exod 3:6, 15** and **Matt 22:32**, "the God of Abraham ...": a name of God, not the formula. Excluded; related to Heb 11:16. [Decided in review 1 by d04, 2027-01-02: Heb 11:16 joins these as related, not counted; see passage 53.]
 - **Rom 11:1-2**, with 1 Sam 12:22 and Ps 94:14 (see passage 22). Observation.
 - **Rev 18:4** «ἐξέλθατε ὁ λαός μου», from Jer 51:45, beside 2 Cor 6:17's "come out" (Isa 52:11). "My people" without the relation stated. Observation.
 - **Heb 4:9** «τῷ λαῷ τοῦ θεοῦ», and **Heb 3:7-11** quoting Ps 95:7b-11 but not 95:7a. Observation.
