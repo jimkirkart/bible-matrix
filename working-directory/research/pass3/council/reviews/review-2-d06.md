@@ -36,3 +36,27 @@ None found beyond what the record already keeps open (D1-D6). D1 in particular i
 **Count for U0874:** corrections 2; readings added 0; register entries 3.
 
 ---
+
+## U0639. The defeat of the devil and the freeing from the fear of death
+
+**What was read.** The record (`concepts/U0639/record.md`, 7 passages on 9 passage ids), `notes-s-U0639.md`, `handed-on.jsonl` (U0639.H1-H4), the entry (concept list 217.4.2, with the decision d09 section 55 and the joint-stage judgements), the entry of U0541 (217.4) where it names U0639, the merged record Heb.P3.C.031, and the 10 queue lines of the study in the queues of 1-john, hebrews, john, acts and revelation. In the original I read every counted passage: 1 John 3:4-10; Heb 2:10-18; John 12:27-34; 16:7-11; Acts 26:12-18; Rev 1:17-18; 2:8-11; 12:1-17. Of the set-aside passages I read Matt 12:28-29; Luke 10:17-19; 11:20-22; John 8:44; 14:30; Rom 16:20; Col 2:13-15; 1 John 2:13-14; 4:4; 5:18-19; Rev 20:1-3, 10; Heb 9:27; Jude 21. In the library I read the SBLGNT apparatus of Heb 2:14-15, 1 John 3:5-8 and 5:18, John 12:31-33 and 16:10-11, Acts 26:16-18 and Rev 12:12; the CCAT text of every occurrence of «καταργέω» (2 Esd 4:21, 23; 5:5; 6:8) and of Sir 9:13; and the link records of Rev.2.10a, Rev.12.10a, Rom.16.17a, John.12.31a, John.14.30a, John.16.8a and Acts.26.16a.
+
+**General judgement.** A careful study. It states its two tests (T1, T2) and applies them to every passage, counted or set aside, and it gives the test each set-aside passage fails. It keeps open what the text leaves open (D1-D7), and hands on what it cannot settle (H1-H4) rather than closing it, as review 1 required. Where its count rests on an open reading, the record and the queue line say so (John 12:31; 16:11 "on the reading that the ruler is the devil", D4 and H2; Rev 12:7-9 with D5). It reads the link records before judging links (Rev.2.10a>L0, Rom.16.17a>L0 removed), and it queues a line asking that the direction of 1John.3.7b>L0 be judged, because 1 John and John overlap in the reference. Its claim that «καταργέω» stands in the Greek Old Testament only in 2 Esdras is borne out by the CCAT text. Its textual notes agree with the apparatus. It makes no link between Heb 2:14 and 1 John 3:8 and records the likeness as an observation, which is right under the council's rules. The order of the passages follows the reference's positions, and the record says that no direction is drawn from it. It did not sign 1 John again, because it had signed it under another study name in the same run, and it reported the earlier repeated signatures of that run to the agent that assigns the work.
+
+### Plainly wrong
+
+1. **D1 (c): "Rev 1:18 gives the keys of death and Hades to the Son".** Passage: Rev 1:18 «καὶ ἔχω τὰς κλεῖς τοῦ θανάτου καὶ τοῦ ᾅδου». The verse has the Son say that he has the keys; it states no giving. **Changed:** D1 (c) now quotes the verse and says that it names no one who gave them, with a dated note that keeps the earlier wording. The reading (c) itself is unchanged, and no queue line carries the statement.
+
+### Left open by the text
+
+1. **1 John 5:18, who keeps whom** (added as D8). Section 12 sets the verse aside as the believers' overcoming or the keeping by one "whom the verse does not name". The SBLGNT reads «τηρεῖ αὐτόν» (WH, Treg, NA27), and NA28 and RP read «ἑαυτόν» (apparatus). On (a), «ὁ γεννηθείς», aorist beside the perfect «ὁ γεγεννημένος», is another who keeps the believer from the evil one; on (b) the believer keeps himself (compare 1 John 2:13-14; 4:4; Jude 21). The text does not decide. The record's judgement that the verse is not counted holds on either reading, since neither states the devil's defeat tied to the Son (T1) or names the Son as the one who frees (T2).
+
+### Other findings (register)
+
+None. One point is recorded here and not entered, because the study has already handed it on: T1 lists "the ruler of this world" among the names of the devil, which builds reading D4 (a) into the test. The study says so at P03 ("on the reading that he is"), marks the queue lines on John.12.31a and John.16.8a as resting on D4, and hands the matter on in H2 (option 2 leaves John 12:31; 16:11 in U0541 until the ruler's identity is decided). Nothing further is needed from the review.
+
+**Handed-on matters.** U0639.H1-H4 are sound. H1 rightly asks whether the concept is bounded by the Son's death (Heb 2:14) or by his coming (1 John 3:8), which decides whether the exorcisms of the ministry belong to it, and it gives the merged record's Excludes. H2 is a true finding on the entry: its Books names Hebrews only, though its Includes hold 1 John 3:8 by the council's decision. H3 names overlaps that no entry states (U0638 at Rev 12:11; U0915 at Rev 12:9; U0825 and U0698 at Acts 26:18). H4 (Col 2:15) rightly ties the matter to the disputed relation of U0541 and U0794. I found no further matter for the list.
+
+**Count for U0639:** corrections 1; readings added 1; register entries 0.
+
+---

@@ -138,7 +138,8 @@ Every reading here is left open in the record; where my reading leans, it is sai
 **D1. Heb 2:14 «τὸν τὸ κράτος ἔχοντα τοῦ θανάτου».** In what sense does the devil "have the power of death"?
 - (a) He wields death as his work: the devil "was a murderer from the beginning" (John 8:44 «ἐκεῖνος ἀνθρωποκτόνος ἦν ἀπ’ ἀρχῆς»); in same-period usage death entered the world "by the envy of the devil" (Wis 2:24, section 10).
 - (b) He holds men under death through sin and accusation: 1 John 3:8 «ἀπ’ ἀρχῆς ὁ διάβολος ἁμαρτάνει»; Rev 12:10 «ὁ κατηγορῶν αὐτοὺς ἐνώπιον τοῦ θεοῦ»; 1 Cor 15:56 «τὸ δὲ κέντρον τοῦ θανάτου ἡ ἁμαρτία» (Paul, of death, not naming the devil).
-- (c) He rules the realm of the dead. Rev 1:18 gives the keys of death and Hades to the Son, without naming the devil as the one who held them.
+- (c) He rules the realm of the dead. In Rev 1:18 the Son says that he has the keys of death and Hades («καὶ ἔχω τὰς κλεῖς τοῦ θανάτου καὶ τοῦ ᾅδου»); the verse names no one who gave them and does not name the devil as one who held them.
+  - *Corrected in review 2 by d06, 2027-01-02.* Earlier wording: "Rev 1:18 gives the keys of death and Hades to the Son, without naming the devil as the one who held them." Reason: Rev 1:18 has «ἔχω», "I have"; it states no giving. The reading (c) is otherwise unchanged. No queue line carries the statement.
 - Hebrews does not say which. Outside readings: citation needed (a commentary on Hebrews 2:14).
 
 **D2. Heb 2:15 «φόβῳ θανάτου ... ἔνοχοι ἦσαν δουλείας».**
@@ -164,6 +165,11 @@ Every reading here is left open in the record; where my reading leans, it is sai
 **D6. The defeat now and the devil's continuing work.** See the timeline. Readings: (a) the defeat at the cross is real and the devil's present work is limited and short ("little time", 12:12; "ten days", 2:10); (b) Heb 2:14 and John 12:31 state the purpose and the beginning, and the bringing to nothing is completed only at the end (Rev 20:10). The texts give both; left open.
 
 **D7. John 12:31 «ἐκβληθήσεται ἔξω»: cast out from where?** From his rule over the world (12:31 «τοῦ κόσμου τούτου»), or from heaven (as Rev 12:9; Luke 10:18). John does not say. Left open.
+
+**D8. 1 John 5:18 «ἀλλ’ ὁ γεννηθεὶς ἐκ τοῦ θεοῦ τηρεῖ ⸀αὐτόν, καὶ ὁ πονηρὸς οὐχ ἅπτεται αὐτοῦ»: who keeps whom.** *Added in review 2 by d06, 2027-01-02.* The passage is set aside in section 12 as the believers' overcoming or the keeping by one "whom the verse does not name". The text, with its apparatus, leaves two readings, and they bear on where the boundary of this concept lies (T2, the freeing from the devil's authority grounded in the Son).
+- (a) «ὁ γεννηθείς», the aorist, is another than «πᾶς ὁ γεγεννημένος», the perfect, of the same verse: the one begotten of God keeps the believer, and the evil one does not touch him. Support: the change of tense within the verse; the SBLGNT reading «αὐτόν» (WH, Treg, NA27); the same letter calls the Son «ὁ υἱὸς τοῦ θεοῦ» who was manifested to undo the devil's works (3:8). On this reading the verse is a keeping from the devil by one begotten of God, whom the verse does not name; whether it is a place of this concept would then turn on who that one is, which the verse does not say.
+- (b) «ὁ γεννηθείς» is the believer himself, who keeps himself, and the evil one does not touch him. Support: the reading «ἑαυτόν» of NA28 and RP (SBLGNT apparatus, 1 John 5:18); 1 John 2:13-14 and 4:4, where the believers have overcome the evil one; «τηρεῖν ἑαυτόν» as the believer's own act elsewhere in the letters (Jude 21 «ἑαυτοὺς ἐν ἀγάπῃ θεοῦ τηρήσατε»). On this reading the verse is the believers' overcoming (U0638), as section 12 already records.
+- The record's own judgement that the verse is not counted holds on either reading, since on neither does the verse itself state the devil's defeat tied to the Son's coming or death (T1), nor name the Son as the one who frees (T2). Left open.
 
 ---
 
