@@ -28,3 +28,21 @@
   - Luke.P3.concept.17. Its passages_in_book: Luke 9:22, 9:44, 12:50, 13:33, 17:25, 18:32, 18:33, 20:17, 22:15, 22:42, 24:7, 24:26, 24:46. It excludes the disciples' suffering (21:12-17) and the Galileans.
   - 1Pet.P3.concept.5. Its passages: 1Pet.1.10a (1:11), 1Pet.1.6a (1:6), 1Pet.4.12a (4:13), 1Pet.5.1a (5:1), 1Pet.5.8a (5:10). It excludes 2:20 and 4:15.
 - **Scratch.** /home/user/scratch/study-01/u560/.
+- **Located, then read.** A script listed 92 NT verses with a form of πάσχω, πάθημα, παθητός, συμπάσχω or προπάσχω (scratch u560/hits.txt; 33 are «πάσχα»). The announcements, the cup and the baptism, the fulfilment formulas in the passion, and the passages joining the death to glory or exaltation were gathered by reading. Each was read in its context and assigned by reading.
+  - Also read: Isa 52:13-53:12 (WLC, Rahlfs); Ps 22:19, 41:10, 69:5, 69:10, 35:19, 34:21, 2:2 (WLC; headings of Ps 22, 41, 69); Zech 11:13, 12:10, 13:7 (WLC; Rahlfs 13:7); Exod 12:46; Hos 6:2; Dan 9:26.
+- **Links checked** in matrix.md, pass3/links.jsonl and queue.jsonl for the passages whose quotations the record names. No queue line in any book names U0560 before this study.
+- **Related entries read:** U0561 (62.7.4), U0564 (223), U0804 (217.11), U0628 (137.4.6.4), U0845 (334), U0587 (138.1), and the U0846 record and hand-ons.
+
+## Stage 2: the record and the matters handed on (2027-01-02)
+
+- **Written.** record.md (assembled from scratch head.md, A.md generated from data.py, and tail.md) and handed-on.jsonl (U0560.H01-H08).
+- **Counts.**
+  - 73 passages are counted, 109 verses, in 12 books: T1 (foretold or necessary) 50 passages; T2 (the glory after) 18; T3 (the people's share) 12; some passages meet two tests.
+  - 17 are held by the merged records (Luke 12, 1 Peter 5). 56 need a concept link.
+  - 33 passages are held at the boundary: the Luke passion narrative (18), John's glorification and lifting up (10), and the share at the boundary (5).
+- **Own tests applied to every counted passage.** The spans were checked against plain.md by script (chk.py: 0 misses). The Greek quotations in the record were checked by gchk.py; the only misses are apparatus alternatives, Rahlfs and lemmas. The Hebrew was checked against WLC plain.md (0 misses).
+- **Decisions of method, with reasons.**
+  - The narrative of the passion is held, not counted (H02). The Includes names it, but the Luke record holds only 22:15 and 22:42 from it, and the Description says "had to" and "as the prophets foretold".
+  - T2 is bounded to glory words, or to the rising after a word of suffering (H07). The Name is sufferings and glory. Death with rising only lies with U0840 and U0377.
+  - Phil 2:5a and 2:9a are counted together as one sentence («διὸ»). Acts 8:32a and 8:34a are not, since the quotation and the naming of Jesus are in two passages of narrative.
+  - 1 Pet 3:18 (ἔπαθεν / ἀπέθανεν) is counted, since both readings meet T2.
