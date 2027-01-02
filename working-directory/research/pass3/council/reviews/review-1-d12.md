@@ -111,3 +111,55 @@ All five are sound and none is repeated. Item 1 (Deut 23:22-24 and Eccl 5:3-5 in
 The 82 lines agree with the record; every span of the 78 concept links stands in the verse named, and the proposed link Matt 5:33 → Deut 23:22 (LXX) joins «ἀποδώσεις ... τῷ κυρίῳ» to «κυρίῳ ... ἀποδοῦναι», shared words at both ends. No correction made a queued line wrong; nothing was appended for U0177.
 
 **Count for U0177:** corrections 3; readings added 1; register entries 2.
+
+---
+
+## U0345. The proud city that says "I am, and there is none besides me", harlot and sorceress that seduces the nations, brought down; the fall of Babylon
+
+**Entry:** 62.3.3.4 of `concept-list.md` (with the pointer at 115.5). **Study:** `research/pass3/concepts/U0345/` (record.md, notes-s-U0345.md, handed-on.jsonl with M1-M3); 45 queue lines, phase "concept study U0345", in ten books (34 concept links, 11 others).
+
+**What I read.** The entry with its open disagreements (d06 Q21; d12 Q16); the record, the notes and the three handed-on matters in full; all 45 queue lines (the 34 concept links tested by script that each span stands in the verse named, and read for their basis; the 11 others in full, against the verses they name). Every Hebrew, Aramaic and Greek New Testament quotation of the record was located in its verse. Printed and read in context: Rev 1:1-3; 17:8-10; 18:6-8; 22:6, 10; Isa 47:7-8; 2 Chr 36:20-22. LXX (CCAT): every Rahlfs quotation located, and Isa 21:9; 23:17; 47:5, 7, 8; Ezek 26:13, 17, 21; 27:31-33; Jer 28:44-49, 32:26 (Rahlfs numbering); Nah 3:5 printed and read. Outside sources against the library: Targum Jonathan on Isaiah 47 (the three Aramaic quotations stand); Eusebius, Church History 2.15 (NPNF, the library copy). The reference of facts for Nahum, Habakkuk, Isaiah, Zephaniah, Jeremiah, Lamentations, Daniel, Zechariah, 1 Peter, Revelation, Psalms and Genesis.
+
+The study is wide and careful. Its finding that the text itself joins the proud cities (Zeph 2:15 repeating Isa 47:8 for Nineveh; Revelation gathering Babylon's, Tyre's and Nineveh's words) rests on wording at both ends. Its removals (Isa 39:6; Jer 46:10) and its three new links (Jer 51:53 → Gen 11:4-6; Rev 18:21 → Ezek 26:21; Isa 47 ∥ Nah 3) are sound, and so are its two direction checks (Hab.2.12a>L1; Zeph.2.13a>L2) under the reference. Its claims about what Rahlfs lacks (Isa 21:9's doubling; the harlotry of Isa 23:17; Ezek 26:21's "sought and not found"; «מִי כְצוֹר» at Ezek 27:32; Jer 51:45-48; the Sheshach line of Jer 25:26) all stand in the CCAT text.
+
+### Plainly wrong (corrected)
+
+1. **Section 8, reading 3 (Rev 18:7).** The record said that «Κάθημαι βασίλισσα» "stands nearer the Hebrew's «אֵשֵׁב» and «גְּבֶרֶת»" and counted Rev 18:7 among the places where Revelation agrees with the Hebrew against the Greek. Rahlfs Isa 47:8 reads «ἡ καθημένη πεποιθυῖα ἡ λέγουσα ἐν τῇ καρδίᾳ αὐτῆς ... οὐ καθιῶ χήρα», with the Hebrew's sitting and widow and with Revelation's «ἐν τῇ καρδίᾳ αὐτῆς λέγει»; «βασίλισσα» is the word of neither. Corrected and marked; the other four cases (Isa 21:9; 23:17; Ezek 26:21; 27:32) stand. No queued line rests on the Rev 18:7 case. (The notes, "Findings", repeat it for "47:7-8"; notes are not corrected.)
+2. **Section 4, what the text leaves open.** The record said of the fall of Babylon the great that "the text does not say when it comes", quoting Rev 1:1 as «ἃ δεῖ γενέσθαι» without its «ἐν τάχει». The book's own words of time (1:1, 3; 22:6, 10) are now given, with the statement that the text gives no date and does not say in words how near, or which city. Corrected and marked. This bears directly on M1, which does not cite these verses.
+3. **Section 4, 2 Chr 36.** «עַד־מְלֹךְ מַלְכוּת פָּרָס» was cited as 36:21; it stands in 36:20. Corrected and marked.
+4. **Section 11, Eusebius.** The record said Eusebius reports the Rome statement "on the authority of Clement's Hypotyposes and Papias". In the library copy those two are named for the account of Mark's Gospel (2.15.1-2), and the statement that Peter wrote from Rome is introduced by "which they say", without naming who. Corrected and marked; handed-on M1 (option 1, support) carries the same wording and is not changed by this review.
+
+### Left open by the text (reading added)
+
+1. **Section 8, reading 6, added: the time of the fall by Revelation's words of time.** (a) Near to the first hearers (Rev 1:1, 3; 22:6, 10 «ἐν τάχει», «ὁ καιρὸς ἐγγύς»; 17:10 «ὁ εἷς ἔστιν»); (b) certainty and swiftness when it comes, not a time within the hearers' days (18:8, 10, 17, 19 «ἐν μιᾷ ἡμέρᾳ», «μιᾷ ὥρᾳ»; 17:8-11, the king and the beast still to come). Left with M1.
+
+### Other findings (dispute register)
+
+- **rv1-d12-008.** Dan 4:27 is counted (the king's boast over the city), while Isa 14:12-15 and Ezek 28:2 are set aside as the pride of persons; in Dan 4 the boaster and the one humbled are the king, and the city is not brought down. Bears on M3 (b).
+- **rv1-d12-009.** What Revelation discloses of the oracles against Babylon (Isa 13:19-20; 21:9; Jer 51:45, 63-64), whose first hearers knew the Chaldean city taken by the Medes, is not recorded as the brief's method 3 asks; whether there is a disclosure (the oracles not exhausted in the fall to the Medes) or only a taking up of words for the city named by a figure is itself disputed.
+
+### The study's handed-on matters
+
+- **M1** (the identity of Babylon the great; joined to U0305.M4 and g12.E57) is sound and fairly gives three options with the text's evidence for each. Two weaknesses, neither repeated as a new matter: its option 1 carries the Eusebius attribution corrected above, and it does not cite the book's words of time (Rev 1:1, 3; 17:10; 22:6, 10), which bear on options 2 and 3 (now in reading 6).
+- **M2** (Nahum and Isaiah 47, direction) is sound: the reference's ranges overlap (750-732 and 740-681), so the texts must judge, and the shared wording is slight.
+- **M3** (the entry as found: admission, Includes, Books) is sound and properly gives the council's d06 Q21 as the ground for the other option. The 34 queued concept links include passages outside the entry's Includes (Gen 11; Isa 23:1-9; Ezek 26-27; Dan 4-5; Hab 2:12; Zech 2; Ps 137), as method 2 of the brief directs; their standing follows the council's decision on M3, and Dan 4:27 is disputed in rv1-d12-008.
+
+### Queued changes
+
+Every span of the 34 concept links stands in the verse named; the counts by book agree with section 9 (Gen 2, Ps 1, Isa 7, Hab 1, Zeph 1, Jer 12, Ezek 6, Dan 3, Zech 1). The 11 other lines agree with the record and their quotations stand (the Rahlfs Ezek 27:32 of the Ezek.27.28b line in the CCAT text). No correction of this review makes a queued line wrong; nothing was appended for U0345.
+
+**Count for U0345:** corrections 4; readings added 1; register entries 2.
+
+---
+
+## Count per study
+
+| Study | Corrections | Readings added | Register entries |
+|---|---|---|---|
+| U0021 | 3 | 1 | 3 (rv1-d12-001 to 003) |
+| U0305 | 3 | 1 | 2 (rv1-d12-004, 005) |
+| U0177 | 3 | 1 | 2 (rv1-d12-006, 007) |
+| U0345 | 4 | 1 | 2 (rv1-d12-008, 009) |
+| **All** | **13** | **4** | **9** |
+
+Queue lines appended by this review: one (romans/queue.jsonl, Rom.7.1a, correcting the U0305 line that quoted Hos 3:3 as «γένηται»; Rahlfs reads «γένῃ»). No existing queue line was changed or removed.

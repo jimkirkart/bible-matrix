@@ -89,3 +89,28 @@ Each entry gives the study, the passages, the matter, each option with its suppo
   1. Keep Judg 8:19 in the concept. Support: the oath is sworn by YHWH and governs the act that follows (8:21); it shows the oath as the ground on which a man says what he will and will not do.
   2. Move Judg 8:19 to the oaths as a manner of speech, and remove it from the entry's Includes. Support: «לוּ» with the perfect marks a condition contrary to fact; nothing is promised or bound; the oath asserts why the kings must die, as «חַי־יְהוָה» asserts a fact in 1 Sam 20:3.
 - **What would settle it.** The council's reading of Judg 8:18-21 against the entry's exclusion; a change to the Includes goes to the project director.
+
+---
+
+## U0345. The proud city that says "I am, and there is none besides me", harlot and sorceress that seduces the nations, brought down; the fall of Babylon
+
+### rv1-d12-008. Dan 4:27: the king's boast counted, while Isa 14:12-15 and Ezek 28:2 are set aside as the pride of persons
+
+- **Study.** U0345 (record passage 53, Dan.4.25a; section 1, Includes tested; section 2, "Read and not counted"; handed-on M3 (b), which proposes adding Dan 4:27 to the Includes).
+- **Passages.** Dan 4:26-34; Isa 14:4, 12-15, 22-23; Ezek 28:2; with the entry's exclusion of "the pride of persons not set in a city".
+- **Matter.** The record counts Dan 4:27 «הֲלָא דָא־הִיא בָּבֶל רַבְּתָא דִּי־אֲנָה בֱנַיְתַהּ» because "its object is the city he built", and sets aside Isa 14:12-15 and Ezek 28:2 as the pride of persons (U0349, U0434). But in Dan 4 the one who boasts is the king, and the one brought down is the king (4:28-30, 34 «יָכִל לְהַשְׁפָּלָה»), not the city, which stands and is restored to him (4:33); while Isa 14:12-15 is spoken of «מֶלֶךְ בָּבֶל» (14:4) in the same taunt that cuts off Babylon's name (14:22).
+- **Options.**
+  1. Count Dan 4:27 and leave Isa 14:12-15 outside, as the record does. Support: in Dan 4:27 the boast is over the city and gives it the title that Revelation takes up («Βαβυλὼν ἡ μεγάλη», OG and Th 4:30; Rev 14:8); Isa 14:13-14 boasts of the king's own ascent above the stars, with no word of the city.
+  2. Set Dan 4:27 with the pride of persons (related, not counted), as Isa 14:12-15. Support: the speaker, the sin and the humbling are the king's (4:27-34; 5:20-22 recalls it as his heart lifted up); the city is not brought down in Dan 4; the entry excludes the pride of persons, and the study applies that exclusion to Isa 14 and Ezek 28.
+  3. Count both Dan 4:27 and Isa 14:12-15. Support: both are the pride of the king of Babylon set in one oracle or account with the city (Isa 14:4, 22-23; Dan 4:27); the city's pride and its king's are not separated by the text.
+- **What would settle it.** The council's reading of the entry's exclusion ("persons not set in a city") with Dan 4:27-34 and Isa 14:4-23, as part of its decision on M3 (b).
+
+### rv1-d12-009. What Revelation discloses of the oracles against Babylon is not recorded apart from the first hearers' understanding
+
+- **Study.** U0345 (sections 2, 4 and 7; passages 41, 43, 46, 57-71).
+- **Passages.** Isa 13:19-20; 21:9; 47:7-9; Jer 50:39-40; 51:26, 45, 62-64; Dan 5:28-31; Rev 14:8; 18:2, 4, 21.
+- **Matter.** The brief (method 3) asks, where a passage takes up an earlier one, what it discloses of it. The record lists Revelation's takings-up at both ends and notes that the text does not narrate the "never inhabited again" of Isa 13:20 and Jer 51:26, 62, but it does not state what, if anything, Rev 14:8; 18:2, 4, 21 disclose of the oracles whose first hearers knew the Babylon of the Chaldeans, taken by the Medes (Dan 5:28-31; Isa 13:17; Jer 51:11).
+- **Options.**
+  1. Revelation discloses that the oracles against Babylon were not exhausted by the fall to the Medes and Persians. Support: it takes up their words for a fall still to come (Rev 14:8; 18:2, 21 with Isa 21:9; Jer 51:63-64); the sinking «וְלֹא־תָקוּם» (Jer 51:64) and "not found again" (Rev 18:21) are given to the later city; the call to go out (Jer 51:45) is given again to God's people (Rev 18:4).
+  2. Revelation uses the oracles' words for the city it names by a figure («μυστήριον», Rev 17:5) without disclosing that the oracles themselves meant that city; their first meaning is the Chaldean city, and the record should say that Revelation takes up their words, not their reach.
+- **What would settle it.** Reading Rev 17:5-18 and 18:1-24 with Jer 51 and Isa 13; 47, against the brief's rule on recording what later Scripture discloses; the answer bears on M1.
