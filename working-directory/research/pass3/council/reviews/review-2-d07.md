@@ -168,3 +168,76 @@ All eight are sound: each states the matter with the words of the text, and give
 - Register entries: 1.
 
 ---
+
+## U0064. Holiness: the holiness of YHWH, the Holy One, and "Holy to YHWH"
+
+### What I read
+
+- Entry 28 of `concept-list.md`, with its Includes, Excludes, Books and open disagreements.
+- The record in full: 206 passages (P001-P206), section 2a, and sections 3 to 13.
+- The notes of s-U0064 and the twelve handed-on matters (H01-H12).
+- The 181 queue lines of phase "concept study U0064": 180 concept-link lines, among them one added span (1Sam.6.19b), and one proposed link, Matt.23.16b → Exod 29:37.
+- Every first span of an entry, in its verses. Every Hebrew and Greek quotation, against the whole Bible. The Ketiv with the OSHB notes.
+- The LXX readings (Exodus, Joshua, 1 Samuel, Psalms, Proverbs, Isaiah, Hosea, Habakkuk, Malachi, Deuteronomy, Leviticus, Sirach) in CCAT Rahlfs. The Targum of Isa 6:3 in the library.
+- Every link the record cites, in the matrix and in the Pass 3 `links.jsonl`, including the Leviticus records written as `Lev.P3.link.rN` with the link named in a `link` field.
+- The signatures in `facts/order-of-writing.json`.
+- INDEX.md, for each "not held".
+
+What holds:
+- The quotations stand in their verses. The two script hits were lists of verses, and were checked by reading.
+- All 181 queue spans are found.
+- The LXX, Targum and Sirach quotations stand.
+- The links of section 12 hold.
+- The proposed Matthew link gives exact words at both ends, points later to earlier, and was looked for in both queues first.
+- No fact is signed twice: Job and 2 Peter were signed by this analyst as s-U0280, and the rest as s-U0064.
+- The claims of sources not held are right: no tiqqune sopherim list, no Qumran text, no Mishnah.
+- First hearers and later disclosure are kept apart, except at 1 Pet 3:15 (below).
+
+### Plainly wrong (corrected)
+
+1. **The psalms placed at the book's place, before Leviticus** (section 2, Psalms).
+   - All thirteen psalm entries stand before Leviticus, although the links the record cites run from them to Numbers and to Samuel. Those links are Ps.106.16a>L1 → Num 16:7, Ps.99.6a>L1, L3 → 1 Samuel, and Ps.89.29a>L1 → 2 Sam 7:14.
+   - Rule 3 of d01 places a psalm by its heading or content where the text gives ground. The Psalms analyst already directs Ps 60 and Ps 78 after 2 Samuel (Ps.60.1a>N1; Ps.78.65a>N1).
+   - Changed: a note under the heading, giving each psalm's place and basis. Ps 71, 93 and 111 stay at the book's place, with the direction unsettled. Numbers are kept.
+   - No queue line is needed.
+2. **1 and 2 Thessalonians ordered by unverified facts** (section 2).
+   - The study did not verify either fact (6 and 3 signatures). Under R7 (d04), their places are marked unverified.
+   - No link rests on them, and no queue line is needed.
+3. **Links reported as standing or pending that Pass 3 removed** (P047, P048, P050, P051, P052, P056, P130; section 7).
+   - The removed links are Lev.21.16a>L0, Lev.22.8a>L0, Lev.22.14a>L1 (P130 says "held at the Leviticus end"), Lev.27.28a>L1 and L2, Lev.21.5a>L1 ("queued for removal") and 1Pet.1.13a>L2 (said to wait in a queue).
+   - Each was removed in the book's `pass3/links.jsonl`: Lev.P3.link.r1, r30, r32, r33, r77 and r78, and 1Pet.P3.link.r1. The Leviticus records name the link in a `link` field, which the study's print did not read. This is R8 (d04), and the point of U0158 on reading links.jsonl.
+   - Changed: notes at each place, naming where the relation is now held at the later end: Jer.2.1a>L0, Ezek.48.13a>L1, Ezek.L.new.1 and Lev.22.21a>L0. No concept link depends on them, so no queue line is needed.
+4. **Ketiv given without Qere** (P146, P147; section 8).
+   - Ezek 45:3 «חמש» (Qere «חֲמִשָּׁה») and Ezek 48:14 «יעבור» (Qere «יַעֲבִיר») are named without their Qere, and 45:3 is missing from the list in section 8. Both stand inside a marked omission.
+   - Changed: notes, under R5 (d07). No queue line is needed.
+
+### Left open by the text (reading added)
+
+1. **D12. 1 Pet 3:15 and Isa 8:13.**
+   - Section 7 states as disclosure that "the LORD to be sanctified is Christ".
+   - 1 Peter takes up Isa 8:12-13 with no formula, for its own hearers' fear, and changes «αὐτοῦ» to «αὐτῶν».
+   - (a) It discloses that the LORD of Isa 8:13 is Christ. 1 Pet 2:8 gives him the stone of Isa 8:14, which in Isaiah is YHWH.
+   - (b) It is a taking up for its own subject, and not a statement of what Isaiah meant.
+   - Rule 6 (d01): a record does not state as disclosure what the text leaves open. The link holds on either reading.
+
+### Other findings (dispute register)
+
+1. **rv2-d07-004.** The study queues second concept links to U0064 on six passages of the contained U0128 (Deut 7:6; 14:2, 21; 26:19; 28:9; 1 Pet 2:9), on its T2.
+   - Rule 5 of review 1 links a passage to the broader concept only where it shows what the broader adds.
+   - Deuteronomy's «עַם קָדוֹשׁ ... לַיהוָה» carries U0064's "holy to YHWH". 1 Pet 2:9 carries only U0128's titles.
+   - The register gives three options.
+
+### The study's handed-on matters
+
+All twelve are sound. Each gives the wording, two or three options and what would settle it, and none closes what the entry leaves open.
+- H06 rightly hands on the four merged-record passages that fail the tests. It also shows that the study treats them unevenly: 2 Sam 6:2-11 and Isa 33:14 are counted because the Includes name them, and 2 Sam 15:25-26 is not, though the Includes name it too. That is within H06 and is not repeated in the register.
+- H02 says openly that the analyst also made the U0280 study. It is sound, and it is rightly left to the council.
+- H12 (the Books field names eight books where the study counts 44) rightly goes to the list.
+
+### Count
+
+- Corrections: 4.
+- Readings added: 1.
+- Register entries: 1.
+
+---
