@@ -88,7 +88,7 @@ These four passages are placed by the list in U0921. The reading finds that each
 32. **Deut 4:31** «כִּי אֵל רַחוּם יְהוָה אֱלֹהֶיךָ לֹא יַרְפְּךָ וְלֹא יַשְׁחִיתֶךָ וְלֹא יִשְׁכַּח אֶת־בְּרִית אֲבֹתֶיךָ אֲשֶׁר נִשְׁבַּע לָהֶם». Names it: "the covenant of your fathers which he swore to them". In Deuteronomy the fathers to whom YHWH swore are Abraham, Isaac and Jacob, by name (1:8; 6:10; 9:5; 29:12; 30:20; 34:4), and the covenant of Horeb is never said to be sworn. The ground is YHWH's character («אֵל רַחוּם»). Moses speaks of the time after the exile that 4:27-30 foretells: the covenant with the fathers outlasts the breach of Horeb's covenant, as in Lev 26:42-45.
 33. **Deut 7:9** «הָאֵל הַנֶּאֱמָן שֹׁמֵר הַבְּרִית וְהַחֶסֶד לְאֹהֲבָיו וּלְשֹׁמְרֵי מצותו לְאֶלֶף דּוֹר». Names it; YHWH's title as the keeper of the covenant (U0519). In its context the covenant kept is the oath to the fathers: «וּמִשָּׁמְרוֹ אֶת־הַשְּׁבֻעָה אֲשֶׁר נִשְׁבַּע לַאֲבֹתֵיכֶם הוֹצִיא יְהוָה אֶתְכֶם» (7:8), and 7:12 names it.
 34. **Deut 7:12** «וְשָׁמַר יְהוָה אֱלֹהֶיךָ לְךָ אֶת־הַבְּרִית וְאֶת־הַחֶסֶד אֲשֶׁר נִשְׁבַּע לַאֲבֹתֶיךָ». Names it: the covenant and the ḥesed sworn to the fathers, which YHWH will keep for the generation that keeps the judgments.
-35. **Deut 8:18** «לְמַעַן הָקִים אֶת־בְּרִיתוֹ אֲשֶׁר־נִשְׁבַּע לַאֲבֹתֶיךָ כַּיּוֹם הַזֶּה». Names it; here הֵקִים means to uphold and carry out a covenant already sworn (as "this day" shows), a sense distinct from "establish" in Gen 17:7 (section 6).
+35. **Deut 8:18** «לְמַעַן הָקִים אֶת־בְּרִיתוֹ אֲשֶׁר־נִשְׁבַּע לַאֲבֹתֶיךָ כַּיּוֹם הַזֶּה». Names it; here הֵקִים means to uphold and carry out a covenant already sworn (as "this day" shows), a sense distinct from "establish" in Gen 17:7 (section 7).
 
 ### Isaiah (position 22). The book's forms, as the list's Includes names them
 
@@ -378,7 +378,7 @@ The title is first Deut 7:9 (group A), where the covenant kept is the oath to th
 
 Observations, not counted and not linked: the bow of Gen 9:13 in the visions of glory (Ezek 1:28 «כְּמַרְאֵה הַקֶּשֶׁת אֲשֶׁר יִהְיֶה בֶעָנָן»; Rev 4:3; 10:1 ἶρις) takes up the image, but neither text names the covenant; 2 Pet 3:5-7 sets the world once destroyed by water beside the world kept for fire, which agrees with the pledge "no more flood" without naming the covenant; Job 5:23 («כִּי עִם־אַבְנֵי הַשָּׂדֶה בְרִיתֶךָ וְחַיַּת הַשָּׂדֶה הָשְׁלְמָה־לָךְ») and Hos 2:20 share the picture of a covenant that brings peace with the creatures of the field, and the reference does not fix which is earlier (Job's place is by tradition).
 
-## 6a. Passages read and excluded
+## 6. Passages read and excluded
 
 | Passage | Wording | Reason |
 |---|---|---|
