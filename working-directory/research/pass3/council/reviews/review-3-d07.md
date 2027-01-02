@@ -335,3 +335,56 @@ I judged items 1 to 4 sound.
 ### Count
 
 U0487: corrections 1; readings added 0; register entries 1 (rv3-d07-012).
+
+## U0701. Eternal destruction from the face of the Lord
+
+Analyst A18 (s-U0701), clone study-04. Assigned at 09:31 with the points of review 2, and judged by the rules of both reviews.
+
+### What I read
+
+- The entry, concept list 283.
+- The record in full, the notes and the four items of `handed-on.jsonl`.
+- The four queue lines of the phase "concept study U0701": the concept link on Ps.9.4a, whose span the script found exact; notes on 2Thess.1.5b and 2Thess.2.5b; and the observation on Matt.25.31b.
+- In the original: 2 Thess 1:5-10 and 2:1-12, Ps 9 and the set-apart passages of the Old Testament (Ps 21; 34; 68; 73; 92; Job 20; Obad 10; Isa 2; 11; 66; Jer 4).
+- The Greek of the Old Testament in CCAT Rahlfs: Ps 9:4, 6; 67:3; 91:8; Isa 2:10; 11:4; Deut 7:1; 12:30; 31:3; Josh 23:5, 9; 2 Sam 7:9; PsSol 2:31; 12:6; 15:5, 12, 13; 4 Macc 10:15.
+- The links of section 12 in the 2 Thessalonians records.
+- The signatures of every fact in the study's order, counted once per analyst under the analysts file as it stood at 09:31.
+
+### Plainly wrong (corrected)
+
+1. **Section 2 and D1: the Greek of Deut 7:1.**
+   - The record quotes «ἐξολεθρεύσει τὰ ἔθνη ταῦτα ἀπὸ προσώπου σου» for Deut 7:1, 31:3 and Josh 23:5. It gives «ἐξολεθρεύσει ... ἀπὸ προσώπου σου» as the pattern of Deut 7:1, 12:30, 31:3, Josh 23:5, 9 and 2 Sam 7:9.
+   - The words stand only at Deut 31:3. Deut 7:1 reads «ἐξαρεῖ ἔθνη μεγάλα ἀπὸ προσώπου σου», with a verb of removing. The others vary in form.
+   - I corrected both places. D1 is not changed in substance.
+   - The queued note on 2Thess.1.5b names Deut 7:1 only as evidence for separation, without the verb, and it stands.
+2. **The order of writing: John.**
+   - The fact of John has nine distinct analysts. A18 has not signed it under any name, and the notes say that every other book used has ten or more.
+   - Under d04 R7 and rule 7 of review 2, the place is marked unverified. Only the order of the set-apart John 17:12 rests on it.
+
+### Left open by the text (reading added)
+
+None. D1 to D5 record the readings the study needs.
+
+### Other findings (dispute register)
+
+- **rv3-d07-013.** Ps 9:4-7 is linked. On reading D3 (a), its "for ever" is the lasting effect of a past overthrow, and the Description ("the end of those whom God judges is destruction that is eternal") may then be met only by reading the psalm through 2 Thess 1:9. If so, the count turns on D3, and under rule 3 the line would be held.
+
+### Under the rules of review 2
+
+The study applies them.
+- Rule 5: the link outside the Books is queued on the Description's four elements and handed on as H2.
+- Rule 3: every set-apart passage fails a test on every reading, as the record states for each. P5 is the one question (rv3-d07-013).
+- Rule 7: applied except for John (corrected).
+- The first hearers of Isaiah 2 are kept apart from what 2 Thess 1:9 discloses (section 7), and Ps 9 / 2 Thess 1:9 is rightly an observation.
+
+### The handed-on matters
+
+I judged H1 to H4 sound.
+- H1 carries the word study of D1 with its evidence on both sides, and D2, as 2Thess H-10 asks.
+- H3, the bound of the face, is a true question of the list, shown by Job 20:7, Ps 92:8, Obad 10 and Isa 66:24.
+- H4 keeps open disagreement (b) open.
+- D3 should be added to H2 if the council takes option 2 of rv3-d07-013.
+
+### Count
+
+U0701: corrections 2; readings added 0; register entries 1 (rv3-d07-013).

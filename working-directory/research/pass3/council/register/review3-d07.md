@@ -130,3 +130,21 @@ Standing council of the Pass 3 concept council. Member d07, 2027-01-02. Studies 
   1. *The council reads these passages with item 1,* and decides whether the Description is met outside Malachi.
   2. *The list records that the denial answered on the day is found only in Malachi among the passages read,* and the entry's Description stands. The passages above are recorded as examined, with the reason each fails.
 - **What would settle it:** a reading of Ps 73, Zeph 1:12-2:3 and Job 21 against tests A and B of the study, before item 1 is decided.
+
+### rv3-d07-013. U0701: Ps 9:4-7 linked on "for ever" said of a past overthrow, and the first hearers
+
+- **Study:** U0701 (A18), P5 (Ps.9.4a, concept link queued outside the Books); D3; H2.
+- **Matter:**
+  - The study counts Ps 9:4-7 because its words carry the Description's four elements.
+    - Those judged: «יָשַׁבְתָּ לְכִסֵּא שׁוֹפֵט צֶדֶק», 9:5.
+    - Perishing: «וְיֹאבְדוּ מִפָּנֶיךָ», 9:4; «אִבַּדְתָּ רָשָׁע», 9:6.
+    - For ever: «שְׁמָם מָחִיתָ לְעוֹלָם וָעֶד», 9:6; «לָנֶצַח», 9:7.
+  - The four stand in separate clauses. The perishing «מִפָּנֶיךָ» is of enemies who «בְּשׁוּב ... אָחוֹר» (9:4), and the "for ever" is of the name blotted out and the ruins. The verbs are perfects, told as done.
+  - The study records as D3 that the eternity may be that of the effect of a past overthrow. It says the count "stands on either reading".
+  - But the Description is "the end of those whom God judges is destruction that is eternal". On reading (a), what Ps 9 gives its first hearers is a victory whose effect lasts, not the end of the judged. On that reading, it is the words of 2 Thess 1:9 that make the psalm's "for ever" into an eternal destruction.
+  - So whether the passage counts may turn on D3. Under decisions-review2-d07 rule 3, the passage would then stand at the boundary and its line be held, with D3 handed on.
+  - The study keeps the first hearers apart in section 7 ("Observation only"). The question is only whether the count needs reading (b).
+- **Options:**
+  1. *The Description is met on reading (a):* a destruction whose effect is for ever, from the face of YHWH, is "destruction that is eternal". The line stands, and H2 goes to the list.
+  2. *The Description is met only on reading (b):* then the line on Ps.9.4a is held by an appended line naming D3, and D3 is added to the handed-on items.
+- **What would settle it:** a reading of the Description against Ps 9:4-7 taken as its first hearers heard it, with H2.
