@@ -117,3 +117,118 @@ Reason: The sufferer of Job and the Psalms can be read by himself, but the entry
 
 Dependence: none.
 Reason: Job's longing for an arbiter, witness and redeemer (Job 9:33; 16:19; 19:25) is read within Job, its identity handed on, and the entry relates it to no first-group concept.
+
+### U0084. The trial with God: "I would set my case before him"
+
+Dependence: none.
+Reason: Job's lawsuit with God and the LORD's answer (Job 9:2-3; 13:18; 23:4; 40:2, 8) are read within the book and need no first-group concept.
+
+### U0085. Comfort and the comforters
+
+Dependence: none.
+Reason: The comfort of the friends and of Job's kin (Job 2:11; 16:2; 21:34; 42:11) is a matter between men and takes up no first-group concept.
+
+### U0086. Speaking rightly of God
+
+Dependence: none.
+Reason: The LORD's verdict on the friends and on Job (Job 42:7-8, with 13:7-8 and 38:2) is read within Job and requires no first-group concept.
+
+### U0087. The righteous and the wicked, their two ways and their end: "the way of the wicked shall perish"
+
+Dependence: partial.
+On: U0509 The justice of God questioned and answered; U0217 The judgement of God, and of Christ, according to works; U0106 YHWH sees, searches, tests and weighs the heart
+Reason: The two ways and their end can be read at their centre in Ps 1 and Proverbs, but the unit contains U0509 by a disputed relation (the charge of Ps 73 and Job 21:7 answered in Mal 3), is recorded in tension with U0217 at Prov 11:31, and Ps 1:6 «כִּי־יוֹדֵעַ יְהוָה דֶּרֶךְ צַדִּיקִים» and Prov 24:12 stand with YHWH's knowing and weighing of men (U0106).
+
+### U0088. The righteousness of man before God: "Can mortal man be righteous before God?"
+
+Dependence: none.
+Reason: The question of Job 4:17; 9:2; 25:4 and the LORD's question of 40:8 are read within the dialogue of Job, and the entry names no first-group concept.
+
+### U0089. God's discipline: "whom YHWH loves he reproves"
+
+Dependence: strong.
+On: U0156 YHWH the Father of his people, who made, carried and disciplines his son; U0627 Sonship to God: children and heirs of God; U0064 Holiness
+Reason: The name and centre are the father's discipline of his son, «וּכְאָב אֶת־בֵּן יִרְצֶה» (Prov 3:12, with Deut 8:5, overlapping U0156), and Heb 12:5-11, the central New Testament passage, cannot be read without the hearers' sonship (12:7-8, the unit standing beneath U0627) and the sharing of his holiness (12:10).
+
+### U0090. Blessing given, taken and restored: "YHWH gave, and YHWH hath taken away"
+
+Dependence: none.
+Reason: The blessing, loss and restoration of Job (Job 1:21; 42:10-17) are read within the frame of the book and take up no first-group concept.
+
+### U0091. The afflicted and needy, whom YHWH hears and defends
+
+Dependence: partial.
+On: U0096 YHWH's anointed king of David's line; U0094 YHWH incomparable, above all gods, and judge of the gods; U0093 YHWH reigns
+Reason: YHWH's hearing and defence of the afflicted can be read at its centre, but the king who judges for them (Ps 72:2-4, 12-14) is the anointed of U0096, the charge of Ps 82:3-4 is laid on the gods whom YHWH judges (U0094), and Ps 146:7-10 sets his care of them in his reign for ever (U0093).
+
+### U0092. Provision for the poor: "if your brother grows poor"; the sojourner, the fatherless and the widow; "open your hand"
+
+Dependence: strong.
+On: U0055 Redemption: bringing out of Egypt, the house of slaves; U0094 YHWH incomparable, above all gods, and judge of the gods; U0111 The land is YHWH's
+Reason: The laws are grounded again and again in the redemption from Egypt, «וְזָכַרְתָּ כִּי עֶבֶד הָיִיתָ בְּאֶרֶץ מִצְרַיִם וַיִּפְדְּךָ יְהוָה אֱלֹהֶיךָ עַל־כֵּן אָנֹכִי מְצַוְּךָ» (Deut 15:15; 24:18, 22; Lev 25:38), which U0055 holds as the ground of mercy to the poor; the description opens with Deut 10:17-18, where the God of gods does justice for the fatherless and loves the sojourner, and the release of Lev 25 rests on the land being YHWH's (25:23).
+
+### U0095. The council of the sons of God, and the adversary
+
+Dependence: partial.
+On: U0094 YHWH incomparable, above all gods, and judge of the gods; U0093 YHWH reigns
+Reason: The assembly of Job 1-2 can be read within Job, but the unit is placed beneath U0094 and meets it at Ps 82:1 and 89:6-8, and the adversary's acting only by the LORD's leave stands with the throne of U0093 (1 Kgs 22:19-22 there).
+
+### U0097. A priest for ever after the order of Melchizedek
+
+Dependence: strong.
+On: U0027 God's oath; U0096 YHWH's anointed king of David's line; U0590 Christ seated at the right hand of God; U0565 The Son of God: the Father and the Son; U0606 Christ's giving of himself for us and for our sins
+Reason: The central verse is an oath, «נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם» (Ps 110:4), read by Hebrews as the priesthood made «μετὰ ὁρκωμοσίας» (Heb 7:20-21, U0027); the priest is the king at the right hand of Ps 110:1 and the unit stands beneath U0096; Hebrews names him the Son (5:5) seated at the right hand (8:1) who offered himself once (7:27).
+
+### U0098. The torah of YHWH given by the hand of Moses: written in the book, read and taught, meditated day and night, delighted in and done as it is written
+
+Dependence: strong.
+On: U0921 The covenant of YHWH with Israel made at Horeb; U0135 The ten words; U0535 One Lawgiver and Judge
+Reason: The torah is what YHWH commanded Moses at Horeb (Mal 3:22; Neh 9:13-14), the unit stands beneath U0921 and contains U0535, and James's whole law is the one spoken by one speaker, citing the ten words (Jas 2:10-11), so its description cannot be read without these.
+
+### U0099. Refuge and trust in YHWH: "blessed are all they that take refuge in him"; "trust in YHWH with all thine heart"
+
+Dependence: partial.
+On: U0036 YHWH with his people and his chosen servant: "I will be with you"; U0125 YHWH is one; U0550 Salvation from God, and God our Saviour
+Reason: Taking refuge in YHWH can be read at its centre in the Psalms and Proverbs, but the unit is placed beneath U0036 for Chronicles, Hos 13:4 «וּמוֹשִׁיעַ אַיִן בִּלְתִּי» is the confession of U0125, and 1 Tim 4:10 sets the hope on "the living God, who is the Saviour of all men" (U0550).
+
+### U0100. Confession of sin and YHWH's forgiveness: "I will confess my transgressions unto YHWH"
+
+Dependence: strong.
+On: U0052 The name proclaimed; U0418 YHWH's steadfast love (hesed) that does not end; U0439 For the sake of his name: the holy name; U0023 YHWH remembers his covenant
+Reason: The description grounds the forgiveness "on the ground of his steadfast love and compassion and for his name's sake" (Ps 25:11; 51:3; 79:9; 103:8-12; 130:4, 7), which are the words of the proclaimed name and of U0418 and U0439, the unit contains U0052 by one member's judgement, and Lev 26:40-42 answers the confession with YHWH's remembering of his covenant.
+
+### U0101. The new song
+
+Dependence: strong.
+On: U0093 YHWH reigns: the kingship, throne and rule of YHWH over all; U0001 God the Maker of heaven and earth
+Reason: The description calls the new song the answer to "his coming as king and judge", and its central passages are the kingship psalms, «אִמְרוּ בַגּוֹיִם יְהוָה מָלָךְ» (Ps 96:1, 10; 98:1, 6), and the sons of Zion rejoicing «בְמַלְכָּם» (Ps 149:1-2), which U0093 includes; Ps 33:3 answers the Maker's word (33:6).
+
+### U0102. Waiting and hoping for YHWH and for what he has spoken
+
+Dependence: strong.
+On: U0418 YHWH's steadfast love (hesed) that does not end; U0117 The word of YHWH that does not fail
+Reason: The description says the waiting is "recovered by remembering YHWH's steadfast love", which is Lam 3:21-23 «זֹאת אָשִׁיב אֶל־לִבִּי עַל־כֵּן אוֹחִיל חַסְדֵי יְהוָה כִּי לֹא־תָמְנוּ», a passage of U0418, with Ps 130:5-7, and the name's object "what he has spoken" is the word that will come and not delay (Hab 2:3), held in U0117.
+
+### U0104. The stone rejected by the builders, set by YHWH at the head of the corner
+
+Dependence: strong.
+On: U0846 The Son of Man must suffer and be lifted up; U0589 Christ as the LORD of Isaiah 8; U0712 The beloved Son, named by the Father
+Reason: In Mark the rejection is that of the Son of Man who must be rejected (Mark 8:31, joined by ἀποδοκιμάζω to 12:10) and closes the parable of the one beloved son (12:6), and 1 Pet 2:8 joins the stone to the stone of stumbling of Isa 8:14, the LORD of hosts, whom U0589 holds as Christ; the New Testament half of the entry cannot be read without these.
+
+### U0105. YHWH's rest, and hearing his voice today: the rest that remains for the people of God
+
+Dependence: strong.
+On: U0027 God's oath; U0039 YHWH dwelling in the midst of his people; U0680 God who speaks: in the prophets, in the Son, in Scripture today, from heaven; U0103 The shepherd and the flock
+Reason: The rest is refused by oath, «אֲשֶׁר־נִשְׁבַּעְתִּי בְאַפִּי אִם־יְבֹאוּן אֶל־מְנוּחָתִי» (Ps 95:11, U0027), Zion is the rest where YHWH dwells (Ps 132:14 «פֹּה־אֵשֵׁב»), the summons is to "his voice today" that Hebrews hears as the Holy Spirit speaking now (Heb 3:7, U0680), and Ps 95:7 names the hearers the people of his pasture (U0103).
+
+### U0107. Clean and unclean, holy and common, and distinguishing between them
+
+Dependence: strong.
+On: U0064 Holiness; U0039 YHWH dwelling in the midst of his people; U0060 Distinction: God sets his people apart; U0053 Profaning and sanctifying YHWH's holy name
+Reason: The description's reason for the law is that uncleanness "defiles YHWH's dwelling and brings death", «וְלֹא יָמֻתוּ בְּטֻמְאָתָם בְּטַמְּאָם אֶת־מִשְׁכָּנִי אֲשֶׁר בְּתוֹכָם» (Lev 15:31, U0039); the distinction of clean and unclean is grounded in YHWH's holiness and his separating Israel from the peoples (Lev 11:44-45; 20:25-26, U0064 and U0060), and Ezek 22:26 names its neglect a profaning of him (U0053).
+
+### U0108. Impurity of death and its cleansing
+
+Dependence: strong.
+On: U0039 YHWH dwelling in the midst of his people
+Reason: The ground of the law is the dwelling, «וְלֹא יְטַמְּאוּ אֶת־מַחֲנֵיהֶם אֲשֶׁר אֲנִי שֹׁכֵן בְּתוֹכָם» (Num 5:3) and «אֶת־מִשְׁכַּן יְהוָה טִמֵּא» (Num 19:13, 20), which is the requirement U0039 states, that the camp be kept from defilement.

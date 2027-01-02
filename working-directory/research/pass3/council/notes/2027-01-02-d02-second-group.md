@@ -11,3 +11,10 @@ Prayer at the start: I prayed for a true and honest reading of each entry and it
 - Judged each unit by asking whether its entry, its relations in the list or its central passages could be read without a first-group concept: strong where the centre cannot, partial where only some passages or relations depend, none where neither.
 
 ## Concepts on which the test was hard to apply
+
+- U0062: hesitated between strong and partial. The murmuring itself is readable alone; I judged strong because the name ("not for your righteousness") and the description (the land given in spite of rebellion) rest on Deut 9:5, which grounds the gift in the oath to the fathers.
+- U0080: the manna is given "that you may know that I am YHWH" (Exod 16:12), the knowledge formula of U0054; I judged partial because the provision can be read as provision without it, but a reader could judge it strong.
+- U0092 and U0072: both rest on Egypt. I judged U0092 strong because its laws cite the redemption itself as the reason of the command (Deut 15:15; 24:18, 22; Lev 25:38), and U0072 partial because Exod 22:20; 23:9 cite only the having been sojourners there.
+- U0095: its own passages are in Job and readable there; its dependence lies in its placement beneath U0094 and in the adversary's acting by the LORD's leave. Judged partial.
+- U0079, U0083, U0084, U0086, U0088, U0090: Job's own concepts, read within the book's frame. The LORD's speeches stand in several (Job 40:8; 41:3; 42:7), but they are not first-group concepts and none of these entries names one; judged none. U0083's redeemer might be read with U0366, but the entry leaves the identity open (H-Job-04) and names only U0115, so I did not count it.
+- U0108: the rite can be read alone, but the reason the text gives for it (Num 5:3; 19:13, 20) is the dwelling; judged strong.
