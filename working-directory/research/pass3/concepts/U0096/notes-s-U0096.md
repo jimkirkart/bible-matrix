@@ -32,3 +32,16 @@ The coordinator relayed, as background, that the owner of the work does not want
 - Ps 105:15 («אַל־תִּגְּעוּ בִמְשִׁיחָי») and Isa 45:1 (Cyrus «לִמְשִׁיחוֹ») are not of David's line and are recorded as considered and not included.
 - Isa 61:1 (the anointed herald) and Dan 9:25-26 (מָשִׁיחַ נָגִיד) are recorded as related or considered, not as passages of the concept, because their own wording does not name David's house or a king; the reasons and the divergent readings are in the record.
 - Every open matter of the entry (eighteen) is answered in section 12 of the record; where the answer rests on later Scripture and not on what the first hearers could see, the record says so.
+
+## Result
+
+- Record: `record.md`, 65 entries in the order of writing (62 passages of the concept, 3 background or related), with the later texts that take up earlier ones (section 5), relations (section 8), and the entry's eighteen open matters each answered from the wording (section 12).
+- Handed on to the standing council: HO-U0096-01 (Zech 6:13, one person or two: the study judges one more probable and asks for confirmation), HO-U0096-02 (Jer 22:30 and the lines of Matt 1 and Luke 3), HO-U0096-03 (Dan 9:25-26).
+- Queued: 11 lines in zechariah, luke, psalms, jeremiah, ezekiel and habakkuk, phase "concept study U0096".
+- Facts of writing: 26 books signed by s-U0096 after checking each testimony's quoted verses against the text (Amos 1:1, Hos 1:1, Zech 1:1 and 7:1, Hab 1:1 and 3:1, Ezek 1:2-3 and 29:17, Dan 7:1 and 10:1, Jer 1:1-3 and 52:31, 1 Chr 3:17-24, 2 Chr 36:22, Exod 24:4, Deut 31:9, 1 Chr 29:29, 1 Sam 10:25, Hag 1:1 and 2:10, Ezra 5:1, 2 Kgs 25:27-30, Lam 4:20, Mark 1:1, 2 Tim 1:1 and 4:6, 1 John 5:13, Rev 1:9, 11; the rest as read for study U0535 this day). Ps, Isa, Jer and the canon fact already held ten signatures and were not signed.
+- Library: the SBLGNT apparatus of Luke (already in the library) was read at Luke 2:11 (no entry). Nothing was fetched or added to the index.
+- Rebase conflicts in the queues of ezekiel, jeremiah and psalms were resolved by keeping every line of both sides; every line was checked to parse.
+
+## Prayer at the close
+
+At the close I prayed, giving thanks to God for His anointed King, the Son of David and David's Lord, asking Him to forgive whatever in this study fell short of His word or went beyond it, and to keep the council and those who read it in the truth, in the name of Jesus.
