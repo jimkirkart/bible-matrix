@@ -82,3 +82,25 @@ Entries found by d08 in review 1 (2027-01-02). d08 does not decide them. Other m
     - no phrase is shared;
     - "father" of YHWH with the people is said in several books (Jer 3:4, 19; 31:9; Mal 1:6; 2:10), so the noun alone does not point to Deut 32:6.
 - **What would settle it:** a decision by reading whether Isa 63:7-64:11 marks the Song as its source at this point, beyond the noun. The link family of the father and maker (Deut 32:6 with Isa 64:7 and Mal 2:10; the study also queues Mal.2.10a → Deut 32:6 to be weighed) is the place to decide the three together.
+
+---
+
+## rv1-d08-005. Prov 23:10-11 and Jer 50:34: the direction of a link between overlapping books
+
+- **Study:** U0020 (the land that YHWH gives), record section 9, item 2. Queued on Prov.23.10a. The Proverbs analyst removed the link in Pass 3 (Prov.P3.link.r6).
+- **Passages:**
+  - Prov 23:11 «כִּי־גֹאֲלָם חָזָק הוּא־יָרִיב אֶת־רִיבָם אִתָּךְ»;
+  - Jer 50:34 «גֹּאֲלָם חָזָק יְהוָה צְבָאוֹת שְׁמוֹ רִיב יָרִיב אֶת־רִיבָם».
+- **Matter:**
+  - The study gives the direction only from positions ("Proverbs (order 15) to the later Jeremiah (order 27)").
+  - The reference's ranges for Proverbs run to -686 with no end (-686..None), so they overlap Jeremiah (-605 on).
+  - The reference's order.rule says the direction between overlapping books is judged from the texts and recorded with its basis.
+  - This is the matter of rv1-d08-003 in one more case. Both readers agree the link runs Jer → Prov, but neither gives the textual basis.
+- **Options:**
+  - **(a) Jeremiah takes up Proverbs.** Support:
+    - Prov 23:10-11 stands in the section under the headings of Solomon (1:1; 10:1), before the heading of Hezekiah's men (25:1);
+    - Jer 50:34 adds «יְהוָה צְבָאוֹת שְׁמוֹ» to the shorter saying, and the addition names the redeemer.
+  - **(b) Direction not shown.** Support:
+    - 22:17 calls what follows «דִּבְרֵי חֲכָמִים», with no name, so the section's date is not given by its heading;
+    - the shared clause is short and could come from common speech.
+- **What would settle it:** a reading of whether Prov 22:17-24:22 is placed by the text within Solomon's collection, recorded with its basis as the reference's rule requires.

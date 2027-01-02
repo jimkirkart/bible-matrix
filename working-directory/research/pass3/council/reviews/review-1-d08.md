@@ -296,3 +296,85 @@ None needs the register.
 - D8 (1 Chr 29:10) bears on H1 if reading (b) is taken.
 
 **Count, U0156:** corrections 1; readings added 1; register entries 1.
+
+## U0020. The land that YHWH gives, sworn to the fathers, and its inheritance and possession
+
+Concept list entry 5.1.5. Study by s-U0020, 2027-01-02.
+
+### What I read
+
+- The record in full (sections 1-14), the notes, the four handed-on matters and the entry in the concept list.
+- The study's 290 queue lines. I read all 15 lines other than concept links. I sampled the concept links for Joshua against the merged record Josh.P3.concept.1: none of the ten held passages is queued again.
+- All Hebrew and Greek quotations, located in the plain texts. Every quotation of Scripture stands as quoted.
+- Rahlfs (CCAT) at Ps 36:11, Deut 2:5, Gen 17:8 and Deut 32:8, all as recorded.
+- Sirach 46:1, 8-9 and Jubilees 10:29-34 on the apocrypha branch (read only). Josephus, Antiquities 5.1.21-24, in the library's Whiston file.
+- The Pass 3 `links.jsonl` of Proverbs, Isaiah, Ezekiel, Joshua, 1 Kings, 1 Chronicles, Matthew and Hebrews, at every passage the study tested or queued.
+- For the boundary: Judg 6:3-6 and 11:1-2, and the merged record Judg.P3.CON20.
+- The word counts of section 4, re-located:
+  - «מוֹרָשָׁה» 9 verses;
+  - «בְּגוֹרָל» 17;
+  - «זָבַת חָלָב וּדְבַשׁ» 20;
+  - «אֲחֻזַּת עוֹלָם» 3;
+  - the land vomiting only in Leviticus;
+  - «אַדְמַת הַקֹּדֶשׁ» only at Zech 2:16.
+  All hold.
+
+### What holds
+
+- The quotations, the counts and the classes set aside all hold.
+- The boundary with U0130, U0132, U0111 and U0379 is drawn by the wording and stated.
+- The first hearers are kept apart from the New Testament's widening of the promise (Rom 4:13 «κόσμου»; Heb 11:16 «ἐπουρανίου»), which is recorded as the text gives it.
+- The two boundary removals (Judg.6.3a, Judg.11.1a) are sound by the entry's exclusions.
+- The two new Joshua 13 links are new and sound.
+- R1 rightly marks the Qumran reading "citation needed". The Sirach and Jubilees quotations stand as quoted, and Jubilees is marked as Charles' English.
+
+### Plainly wrong (corrected)
+
+1. **Section 9, items 1-10: relations "found missing or wrong" that the book analysts had already settled.**
+   - The study tested the Pass 2 matrix and did not read the books' Pass 3 `links.jsonl`.
+   - Each of items 1-10 had already been made there on 2026-12-28 or 2026-12-29: Prov.P3.link.a7 and r6; Isa.58.13a>P3-L1, L0 and L1; Ezek.11.14a>L0 and Ezek.47.21a>L0; 1Kgs.P3.L.108; 1Chr.28.8a>L0; Matt.5.3b>P3-L1; Josh.P3.link.a1.
+   - "No link from Matt.5.3b to Ps 37 was held or queued" is false.
+   - Corrected in the record. Nine queue lines (in proverbs ×2, isaiah, ezekiel ×2, 1-kings, 1-chronicles, matthew, joshua) correct the 11 duplicate U0020 lines. The readings agree, so nothing further is asked.
+2. **Section 9, held take-ups: "Deut.12.8 ← Heb.4.1b".**
+   - The Hebrews analyst removed Heb.4.1b>L5 in Pass 3.
+   - Corrected in the record. The study queued no line on it, so no queue line.
+3. **R7 and section 11: Josephus set against Num 26:54.**
+   - Josephus goes on to appoint "the dimensions ... according to the largeness of each tribe" (Ant. 5.1.22), which agrees with Num 26:54.
+   - He differs only from Josh 18:4. Corrected in the record.
+4. **Section 10 (and section 3's layout): Ps 25 and 37 placed at position 4.**
+   - The study states that it places Psalms by their own headings, and that these two bear David's name. It then sets them before Leviticus.
+   - Section 3 prints the Psalms rows under a second heading "F." before group C.
+   - Corrected in the record. Nothing else in the study depends on the placement.
+
+### Left open by the text (readings added)
+
+1. **R8, Matt 5:5 «κληρονομήσουσι τὴν γῆν»: the land or the earth.**
+   - The study renders the words "the land".
+   - Ps 37:9, 11, 29 support the land. Matt 5:13, 18, 35 use γῆ of the earth.
+   - Added with both supports. Queued on Matt.5.3b: carry the reading into HO-U0020-04 as open.
+
+### Other findings (register)
+
+- rv1-d08-005: Prov 23:10-11 / Jer 50:34. The link's direction is given by position only, between books the reference lets overlap. This is a further case of rv1-d08-003.
+
+### Handed-on matters
+
+- **HO-U0020-01 to 04 are sound.** Each states options with the text's support.
+  - HO-U0020-01 and 02 are placements the entry itself marks as disputed.
+  - HO-U0020-03 rightly joins Josh.P3.handed.8, not opening a second line.
+  - HO-U0020-04 rightly joins HO-U0014-01. Its use of Matt 5:5 as support for "the land itself" should carry R8.
+
+**Count, U0020:** corrections 4; readings added 1; register entries 1.
+
+## Totals
+
+| Study | Corrections | Readings added | Register entries |
+|---|---|---|---|
+| U0484 | 2 | 1 | 0 |
+| U0306 | 2 | 1 | 1 |
+| U0627 | 2 | 2 | 2 |
+| U0156 | 1 | 1 | 1 |
+| U0020 | 4 | 1 | 1 |
+| All | 11 | 6 | 5 |
+
+The most serious finding across the five: the studies test links against the Pass 2 matrix and not against the books' Pass 3 `links.jsonl`. In U0306 and U0156 this led to a wrong statement of a link's state. In U0020 it produced 11 duplicate relation lines. The council may wish to have every concept study read the Pass 3 `links.jsonl` before it queues a link change.
