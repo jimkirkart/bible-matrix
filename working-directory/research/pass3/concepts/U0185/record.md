@@ -225,7 +225,7 @@ What the first hearers could understand is kept apart in section 7.
 - **Exod 32:14 → Amos 7:3, 6.** Amos.7.1a allusion: "נחם יְהוָה עַל after a prophet's intercession".
 - **Exod 32:12 → Ps 90:13** (callback). **Exod 32:11-14 → Ps 106:23** (retold).
 - **Deut 32:36 → Ps 135:14** (Ps.135.13a, quotation), and → 2 Kgs 14:26 (in U0279). Heb 10:30 quotes Deut 32:36a (the judging, not the relenting).
-- **Joel 2:13-14 and Jonah 3:9; 4:2.** The matrix records them as repetitions. Scripture does not state the direction between the two books. The reference of facts places Jonah before Joel.
+- **Jonah 3:9; 4:2 → Joel 2:13-14.** The prep matrix records them as repetitions from the Jonah end (Jonah.3.5a>L0; Jonah.4.1a>L2). In Pass 3 the Jonah analyst removed both from that end for direction (Jonah.P3.L.007; Jonah.P3.L.012), and the Joel analyst added them from the Joel end: Joel.P3.link.a1 (Joel 2:13 → Jonah 4:2, a quotation of YHWH's character in Jonah's form, with the member «וְנִחָם עַל־הָרָעָה» found only in these two places) and Joel.P3.link.a2 (Joel 2:14 → Jonah 3:9, «מִי יוֹדֵעַ יָשׁוּב וְנִחָם»). Both rest on the reference of facts, which places Jonah before Joel. Scripture itself does not state the direction. (Corrected after hand-in by the same analyst, 2027-01-02, on the first review's point that the Pass 3 link records be read with the matrix.)
 - **Exod 32:11, 14 → Jer 26:19.** «וַיְחַל אֶת־פְּנֵי יְהוָה וַיִּנָּחֶם יְהוָה אֶל־הָרָעָה אֲשֶׁר־דִּבֶּר עֲלֵיהֶם» joins the two expressions of Exod 32:11 («וַיְחַל מֹשֶׁה אֶת־פְּנֵי יְהוָה») and 32:14 («וַיִּנָּחֶם יְהוָה עַל־הָרָעָה אֲשֶׁר דִּבֶּר»).
   - The matrix has no link. Its only link from Jer.26.17a is to Mic 3:12.
   - Each expression occurs elsewhere: «וַיְחַל ... אֶת־פְּנֵי» in 1 Kgs 13:6; 2 Kgs 13:4; Dan 9:13 and other places, and the relenting of "the evil he spoke" in Jonah 3:10. The two stand together only in Exod 32 and Jer 26:19.
@@ -273,7 +273,7 @@ What the first hearers could understand is kept apart in section 7.
 - CCAT Rahlfs (Exodus, Numbers, Deuteronomy, Judges A and B, 1-2 Samuel, 1 Chronicles, Psalms, Amos, Joel, Jonah, Jeremiah, Zechariah, Genesis).
 - The macula-hebrew and macula-greek lemma tables, used to locate words only.
 - Nothing was fetched from the web, and no request was refused.
-- No commentary or lexicon decided anything. The senses of נחם (BDB) are citation needed, not read.
+- No commentary or lexicon decided anything. BDB is in the library (INDEX.md: openscriptures BrownDriverBriggs.xml) but was not read for this study; the record states no lexical sense of נחם from it. (Corrected after hand-in by the same analyst, 2027-01-02, on the first review's point that the Pass 3 link records be read with the matrix.)
 
 ## 12. The matrix tested
 
@@ -281,13 +281,13 @@ These links hold:
 - Jonah.3.5a>L1 and Jonah.3.10a>L0 → Exod 32:12, 14 (allusions).
 - Amos.7.1a → Exod 32:14 (allusion). Ps.90.13a → Exod 32:12 (callback).
 - Ps.135.13a → Deut 32:36 (quotation): verbatim.
-- Joel 2:14 ~ Jonah 3:9 and Joel 2:13 ~ Jonah 4:2 (repetitions). No direction is claimed.
-- 1Chr.21.13a → 2 Sam 24:16 (parallel account).
+- Joel.P3.link.a1 (Joel 2:13 → Jonah 4:2) and Joel.P3.link.a2 (Joel 2:14 → Jonah 3:9), added in Pass 3 from the Joel end after the Jonah-end links were removed for direction (Jonah.P3.L.007, .012). The wording agrees at both ends (section 7). (Corrected after hand-in by the same analyst, 2027-01-02, on the first review's point that the Pass 3 link records be read with the matrix.)
+- 1Chr.21.13a>L0 and >L1 → 2 Sam 24:14, 15 (parallel accounts; listed as holding in the 1 Chronicles link records). (Corrected after hand-in by the same analyst, 2027-01-02, on the first review's point that the Pass 3 link records be read with the matrix.)
 - 2Sam.24.15b>P3.1 → Exod 32:14, a Pass 3 link named in 2Sam.concept.13 (not in the prep matrix). The wording agrees: «וַיִּנָּחֶם יְהוָה אֶל־הָרָעָה» / «וַיִּנָּחֶם יְהוָה עַל־הָרָעָה».
 - Heb 7:21 → Ps 110:4 (quotation, argued in the Hebrews matrix at Heb.7.20a): clause by clause.
 
 Other findings:
-- Jonah.3.10a>L2 → Jer 18:5, a repetition in the prep matrix, was judged an observation in Pass 3 (Jer.P3.L.225). The study agrees; nothing is queued.
+- Jonah.3.10a>L2 → Jer 18:5, a repetition in the prep matrix, was removed in Pass 3 from the Jonah end (Jonah.P3.L.009), and the proposal from the Jeremiah end was judged an observation (Jer.P3.L.225). The study agrees; nothing is queued. (Corrected after hand-in by the same analyst, 2027-01-02, on the first review's point that the Pass 3 link records be read with the matrix.)
 - Jer 26:19 → Exod 32:11-14 is absent. It is queued as a proposal (section 7).
 - Concept links: of the 24 entries, 7 are held by the merged records. The others are queued. Deut 32:36 is queued as a concept link of U0185, which d04 q21 named as a passage of the concept without dividing Deut.concept.31.
 
@@ -317,7 +317,7 @@ Matters handed to the standing council (`handed-on.jsonl`):
 
 Matters left open in this record, for the text does not decide them:
 - readings A to F of section 8;
-- the direction between Joel and Jonah;
+- the direction between Joel and Jonah, which the Pass 3 links take from the reference of facts (section 7);
 - the sense of Judg 10:16, which stays with Judg.P3.H01.
 
 ## Concept that may be taken up next
