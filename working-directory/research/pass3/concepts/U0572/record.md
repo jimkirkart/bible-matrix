@@ -214,6 +214,14 @@ A concept link is queued for every counted passage not held (section 11).
 
 **Count.** 32 passages: 11 in the Old Testament (Genesis 1, Psalms 3, Numbers 1, Deuteronomy 4, Jeremiah 2) and 21 in the New (Luke 6, Hebrews 1, Philippians 1, Matthew 8, Mark 4, Acts 1). 10 are held by the merged records, and 22 are not.
 
+**Held by the study's own lines.** The entry's Books are Luke and Mark. All 22 passages not held by a merged record lie outside those Books, and the study counts each of them on its own reading of the scope, which it hands on. Each concept link queued on them is therefore held by a further appended line until the council decides the matter that applies:
+- H5: the 11 Old Testament passages;
+- H4: Heb.3.7a and Phil.2.14a;
+- H1: the 8 Matthew passages, with Matt.24.32a also on H3;
+- H2: Acts.2.40a.
+
+If the council decides that the concept reaches a passage, its link is made; if not, it is not made. This follows review 2 (review-2-d04 on U0180 and U0571; decisions-review1-d07 R4; decisions-review1-d04 R5).
+
 **By test.** T1: 17; T2: 17; T3: 15; T4: 5 (a passage may meet more than one).
 
 **Held passages that fail the tests.** None.
@@ -377,6 +385,8 @@ Changes queued (phase "concept study U0572"): 25 lines in 9 books.
   - New Testament: Hebrews 1, Philippians 1, Matthew 8, Acts 1.
 - **2 completions** in deuteronomy/queue.jsonl: Deut.2.13b>L0 (to Deut.1.34a) and Deut.2.13b>L1 (to Num.14.26b, the passage of Num 14:33-35). Each keeps the matrix kind "back-reference", gives its spans, and has certainty "certain".
 - **1 added link** in deuteronomy/queue.jsonl: Deut.2.13b → Num.32.6b, kind back-reference, certainty probable.
+
+- **22 hold lines**, appended after review 2, one for each of the 22 concept links. Each holds its link until the council decides the handed-on matter that applies (section 2). The two completions and the added link on Deut.2.13b rest on the texts' wording and not on the open scope, so they are not held.
 
 No other line of any queue was changed.
 

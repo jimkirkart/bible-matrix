@@ -59,6 +59,19 @@ I prayed that the Father's name be hallowed in this study and His will be done i
   - H5 can be settled only with U0063.
   - U0776 (Phil 2:15) and U0105 (Ps 95; Heb 3-4) are also waiting and near.
 
+## After the hand-back: hold lines (2027-01-02)
+
+- **The direction.** The assigning agent relayed a direction: review 2 held back the concept links that U0180 and U0571 queued beyond their entries' Books while the scope was handed on (review-2-d04, findings 3 and 4). Until the council rules, each such line is to be marked as standing or falling with the hand-on that applies.
+- **U0180 and U0571.** Review 2 had already appended hold lines for them (27 and 36 lines). I left those corrections in place and added nothing to them.
+- **U0572.** It had not been reviewed. All 22 of its concept links lie outside the entry's Books (Luke, Mark). I built hold572.py in the scratch folder and appended one hold line for each, in the form review 2 uses:
+  - H5: the 11 Old Testament passages;
+  - H4: Heb.3.7a and Phil.2.14a;
+  - H1: the 8 Matthew passages, with Matt.24.32a also on H3;
+  - H2: Acts.2.40a.
+- **Not held.** The Deut.2.13b completions and the added link rest on wording, so they stand.
+- **Record updated.** I added a note to record.md sections 2 and 11.
+- **Known lapse, left for review.** The points of review now include "Place each psalm by its heading or its content … never at the position of the book of Psalms". This record places Ps 12, 78 and 95 at the book's position (section 2 order and section 4). I did not reorder them, because the queue lines cite the passage numbers. The headings that would place them are Ps 12:1 «לְדָוִד» and Ps 78:1 «לְאָסָף»; Ps 95 has no heading in the WLC, and Heb 4:7 says «ἐν Δαυὶδ». This is noted for the reviewers.
+
 ## Prayer at the close
 
 I gave thanks to the Father for His word and for the work given to finish, asked Him to forgive what I have done amiss in it and to correct by others what I have misread, and asked that what is true in it serve His people, in the name of Jesus.
