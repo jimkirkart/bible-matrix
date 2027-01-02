@@ -344,3 +344,115 @@ Reason: For selection: the passages are Jesus' own words to his disciples, which
 
 Not selected.
 Reason: The passages are Paul's account of his bonds and the gospel's advance (Phil 1:12-18; Phlm 9-13), not God's own statement.
+
+### U0791. Not now as a servant, but above a servant, a brother beloved (οὐκέτι ὡς δοῦλον ἀλλὰ ὑπὲρ δοῦλον, ἀδελφὸν ἀγαπητόν)
+
+Not selected.
+Reason: The passages are Paul's request about Onesimus (Phlm 16-17), not God's own statement.
+
+### U0792. All things (τὰ πάντα) in Christ: the firstborn of every creature, in whom all things are summed up
+
+Not selected.
+Reason: The passages are Paul's teaching on all things in Christ (Eph 1:10, 22-23; Col 1:15-20), words about Christ and not God's own declaration.
+
+### U0793. All the fullness (πᾶν τὸ πλήρωμα) dwelling in him bodily, and you filled in him
+
+Not selected.
+Reason: The passages are Paul's teaching on the fullness in Christ (Col 1:19; 2:9-10), not God's own statement.
+
+### U0794. The rulers and authorities (αἱ ἀρχαὶ καὶ αἱ ἐξουσίαι): created in Christ, under him, disarmed at the cross, and stood against
+
+Not selected.
+Reason: The passages are Paul's teaching on the powers (Eph 1:21; 6:12; Col 1:16; 2:15), not God's own statement.
+
+### U0795. The church, the body of Christ: ye are the body of Christ, and members in particular; he is the head of the body
+
+Not selected.
+Reason: The passages are Paul's teaching on the church as the body of Christ (1 Cor 12; Eph 4; Col 1-2), not God's own statement.
+
+### U0796. Live as citizens worthy of the gospel of Christ (ἀξίως τοῦ εὐαγγελίου τοῦ Χριστοῦ πολιτεύεσθε), for the state to which we belong is in the heavens (ἡμῶν γὰρ τὸ πολίτευμα ἐν οὐρανοῖς ὑπάρχει)
+
+Not selected.
+Reason: The passages are Paul's exhortation on the heavenly citizenship (Phil 1:27; 3:20), not God's own statement.
+
+### U0798. The unity of the Spirit: one body, one Spirit, one Lord, one God and Father of all; that they may be one
+
+Undecided.
+Passages:
+- John 10:16 (SBLGNT): «κἀκεῖνα δεῖ με ἀγαγεῖν, καὶ τῆς φωνῆς μου ἀκούσουσιν, καὶ γενήσονται μία ποίμνη, εἷς ποιμήν», "those also I must bring, and they will hear my voice, and they shall become one flock, one shepherd".
+- John 17:21 (SBLGNT): «ἵνα πάντες ἓν ὦσιν, καθὼς σύ, πάτερ, ἐν ἐμοὶ κἀγὼ ἐν σοί ... ἵνα ὁ κόσμος πιστεύῃ ὅτι σύ με ἀπέστειλας», "that they may all be one, as you, Father, are in me and I in you ... that the world may believe that you sent me".
+Reason: For selection: the John part of the unit is Jesus' own words declaring why he acts (he must bring the other sheep into one flock) and stating the oneness of Father and Son, words the text presents as God's (John 12:49). Against: John 17 is a prayer addressed to the Father, not words spoken to the people, and the centre of the unit as named, the unity of the Spirit kept by believers (Eph 4:3-6; Phil 1:27; 2:2), is the apostle's exhortation.
+
+### U0800. God the Father (ὁ θεὸς καὶ πατήρ): the Father of our Lord Jesus Christ, out of whom every fatherhood is named
+
+Not selected.
+Reason: The passages are Paul's naming of God the Father (Eph 1:2-3; 3:14-15; 4:6), and the Old Testament places the record names (Deut 32:6; Isa 63:16; Mal 2:10) are the words of Moses, of the prophet's prayer and of the prophet, not God's own declaration.
+
+### U0801. Thy Father which seeth in secret shall reward thee (ὁ πατήρ σου ὁ βλέπων ἐν τῷ κρυπτῷ ἀποδώσει σοι): the heavenly Father's care
+
+Selected.
+Passages:
+- Matt 6:6 (SBLGNT): «καὶ ὁ πατήρ σου ὁ βλέπων ἐν τῷ κρυπτῷ ἀποδώσει σοι», "and your Father who sees in secret will repay you"; Matt 6:32: «οἶδεν γὰρ ὁ πατὴρ ὑμῶν ὁ οὐράνιος ὅτι χρῄζετε τούτων ἁπάντων», "for your heavenly Father knows that you need all these things"; Matt 10:29: «καὶ ἓν ἐξ αὐτῶν οὐ πεσεῖται ἐπὶ τὴν γῆν ἄνευ τοῦ πατρὸς ὑμῶν», "and not one of them will fall to the earth without your Father": Jesus' words to the disciples and the crowds.
+- Jer 23:24 (WLC): «אִם־יִסָּתֵר אִישׁ בַּמִּסְתָּרִים וַאֲנִי לֹא־אֶרְאֶנּוּ נְאֻם־יְהוָה», "Can a man hide himself in hiding places and I not see him? declares YHWH" (named in Matt.P3.concept.27).
+Reason: The passages are Jesus' words spoken directly to the people, declaring who the Father is (the one who sees in secret and knows their need) and why He acts (He repays), in the sense of God's own declaration that no one hides from His sight (Jer 23:24); the selection reads Jesus' words as God's speaking to His people (Heb 1:1-2), as the notes record.
+
+### U0802. The whole armour of God (ἡ πανοπλία τοῦ θεοῦ)
+
+Not selected.
+Reason: The passage is Paul's command to put on God's armour (Eph 6:10-18), and Isa 11:5; 52:7; 59:17 are the prophet's words describing the LORD and the shoot of Jesse, not God's own declaration.
+
+### U0803. To the praise of his glory (εἰς ἔπαινον δόξης αὐτοῦ): the glory of God the Father as the end of all
+
+Undecided.
+Passages:
+- Eph 1:12 (SBLGNT): «εἰς τὸ εἶναι ἡμᾶς εἰς ἔπαινον δόξης αὐτοῦ», "that we should be to the praise of his glory" (with 1:6, 14).
+- Isa 43:7 (WLC): «כֹּל הַנִּקְרָא בִשְׁמִי וְלִכְבוֹדִי בְּרָאתִיו», "everyone called by my name, whom I created for my glory"; Isa 48:11 (WLC): «לְמַעֲנִי לְמַעֲנִי אֶעֱשֶׂה ... וּכְבוֹדִי לְאַחֵר לֹא־אֶתֵּן», "for my own sake, for my own sake I act ... and my glory I will not give to another" (named in Eph.P3.C033).
+Reason: For selection: the concept is exactly why God acts, His glory as the end of all His acts, and the Ephesians record names the places where God Himself declares that He created and acts for His glory (Isa 43:7, 21; 48:11). Against: the concept's own passages are Paul's refrains and doxologies, words about God and to God, and the Isaiah places are named only as other Scripture, with no link shown between their wording and Paul's.
+
+### U0804. Buried with him, raised with him, made alive with him, seated with him (συνετάφημεν ... συνηγέρθητε ... συνεζωοποίησεν ... συνεκάθισεν); if we died with him we shall live with him, if we endure we shall reign with him
+
+Not selected.
+Reason: The passages are the apostles' teaching on union with Christ in death and life (Rom 6; Eph 2; Col 2-3; 2 Tim 2:11-12), not God's own statement.
+
+### U0923. A kingdom and priests to God (βασιλεία, ἱερεῖς): the reign of the redeemed
+
+Selected.
+Passages:
+- Exod 19:5-6 (WLC): «וִהְיִיתֶם לִי סְגֻלָּה מִכָּל־הָעַמִּים כִּי־לִי כָּל־הָאָרֶץ וְאַתֶּם תִּהְיוּ־לִי מַמְלֶכֶת כֹּהֲנִים וְגוֹי קָדוֹשׁ אֵלֶּה הַדְּבָרִים אֲשֶׁר תְּדַבֵּר אֶל־בְּנֵי יִשְׂרָאֵל», "and you shall be to me a treasured possession among all the peoples, for all the earth is mine, and you shall be to me a kingdom of priests and a holy nation; these are the words you shall speak to the sons of Israel" (taken up in Rev 1:6; 5:10, d11, section 30).
+- Rev 3:21 (SBLGNT): «ὁ νικῶν δώσω αὐτῷ καθίσαι μετ’ ἐμοῦ ἐν τῷ θρόνῳ μου, ὡς κἀγὼ ἐνίκησα καὶ ἐκάθισα μετὰ τοῦ πατρός μου ἐν τῷ θρόνῳ αὐτοῦ», "the one who conquers, I will grant him to sit with me on my throne, as I also conquered and sat with my Father on his throne"; Rev 2:26, 28: «δώσω αὐτῷ ἐξουσίαν ἐπὶ τῶν ἐθνῶν ... ὡς κἀγὼ εἴληφα παρὰ τοῦ πατρός μου», "I will give him authority over the nations ... as I also have received from my Father".
+Reason: The title the concept takes up is God's own word to the people at Sinai, in which He states what He makes them and why ("for all the earth is mine"), and the reign it holds is promised in the risen Christ's own words to the churches, which state what He will give and on what ground; the doxology and songs of Rev 1:6 and 5:9-10 are not God's speech, and the open question of a placement beneath U0128 does not bear on the selection.
+
+### U0805. We are the circumcision (ἡμεῖς γάρ ἐσμεν ἡ περιτομή): a circumcision not made with hands (περιτομὴ ἀχειροποίητος)
+
+Not selected.
+Reason: The passages are Paul's words on the circumcision not made with hands (Phil 3:2-7; Col 2:11-13), with Deut 30:6 spoken by Moses, not God's own declaration.
+
+### U0806. Ye cannot serve God and mammon (οὐ δύνασθε θεῷ δουλεύειν καὶ μαμωνᾷ): greed that is idolatry; whose god is the belly
+
+Not selected.
+Reason: The passages are Jesus' saying that no one can serve God and wealth (Matt 6:24) and Paul's words on greed and the belly (Eph 5:5; Col 3:5; Phil 3:19), which speak of what man serves, not of who God is or why He acts.
+
+### U0807. He which hath begun a good work in you will perform it (ὁ ἐναρξάμενος ἐν ὑμῖν ἔργον ἀγαθὸν ἐπιτελέσει)
+
+Not selected.
+Reason: The passages are Paul's confidence that God will complete His work (Phil 1:6; 2:13), words about God and not God's own declaration.
+
+### U0808. I am strong for all things in the one who empowers me (πάντα ἰσχύω ἐν τῷ ἐνδυναμοῦντί με): learned contentment
+
+Not selected.
+Reason: The passages are Paul's account of his contentment (Phil 4:11-13, 19), not God's own statement.
+
+### U0809. Your fellowship in the gospel (ἡ κοινωνία ὑμῶν εἰς τὸ εὐαγγέλιον): partners and fellow workers
+
+Not selected.
+Reason: The passages are Paul's words on partnership in the gospel (Phil 1:5-7; 4:14-15; Phlm), not God's own statement.
+
+### U0810. Let this mind be in you, which was also in Christ Jesus (τοῦτο φρονεῖτε ἐν ὑμῖν ὃ καὶ ἐν Χριστῷ Ἰησοῦ)
+
+Not selected.
+Reason: The passages are Paul's exhortation on the mind of Christ (Phil 2:2-8), not God's own statement.
+
+### U0812. What things were gain to me, those I counted loss for Christ (ἅτινα ἦν μοι κέρδη, ταῦτα ἥγημαι διὰ τὸν Χριστὸν ζημίαν)
+
+Not selected.
+Reason: The passages are Paul's account of counting gain as loss (Phil 3:7-8), not God's own statement.
