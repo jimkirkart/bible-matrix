@@ -37,3 +37,30 @@ H-U0801-01 to 07 are sound. Each states a real question that the text does not s
 Corrections: 3. Readings added: 1. Register entries: 1.
 
 ---
+## U0052. The name proclaimed: merciful and gracious, slow to anger, abundant in lovingkindness and truth, forgiving, and by no means clearing the guilty
+
+**What was read.** The record (sections 1-13), `notes-s-U0052.md`, `handed-on.jsonl` (U0052.H1-H8), the entry (concept-list.md 21.1, with the open disagreements and the units placed beneath it), and the 51 lines of the phase "concept study U0052" in 19 books' queues. In the original, every counted passage P001-P046 in its context (Exod 20:4-6; 22:26; 32:9-35; 33:18-34:10, 14; Num 14:11-23; Deut 4:24-31; 5:8-10; 7:9-10; Ps 25:6-11; 51:3-4; 77:8-11; 78:36-39; 86:5, 15; 99:6-8; 103:6-18; 106:7, 43-46; 111:4; 112:4; 116:5-6; 145:8-9, 20; Jonah 1:1-3; 3:5-10; 4:1-11; Nah 1:2-8; Mic 7:7-20; Isa 30:18-19; 55:6-9; 63:7-15; Joel 2:12-19; 4:21; Dan 9:4-19; Jer 30:10-11; 32:16-19; 46:27-28; Lam 3:21-33; 2 Kgs 13:22-23; 2 Chr 30:6-9; Neh 9:16-33; Jas 5:7-11; Luke 1:46-55, 68-79; Rom 9:14-24), and the passages set aside in section 2a so far as needed to judge the boundary (1 Kgs 8:23, 50; Ps 62:13; 90:13; 130:3-4; Jer 49:12; John 1:14-18; 9:1-3; Rom 11:22). In Rahlfs: Exod 33:19; 34:6-7; Ps 98:8; Joel 4:21; Nah 1:3; Jer 26:28; 37:8-12 (where 30:10-11 is absent). Every place of רַחוּם and of אֶרֶךְ אַפַּיִם in the 66 books was located and read, and the absence of πολύσπλαγχνος from the CCAT text was confirmed. The link statuses the record names (Luke.1.51a>L0 completed; Luke.1.46a>L1 removed; Jer.30.10a>P3-L2 added; Joel.4.18b>L8 removed; John.1.14a>L0 reclassified) were read in the books' `links.jsonl`, and every passage id of the queued lines was found among the matrix headings.
+
+Of 212 quotations, every span stands in the text as quoted. The two not found by the script are the Qere «וּגְדָל־כֹּחַ» of Nah 1:3, where the text writes the Kethiv «וגדול־כֹּחַ» (as the record itself quotes it at P025), and an English gloss in guillemets (D06). The statements on the occurrences of רַחוּם (said of God everywhere but Ps 112:4; alone at Deut 4:31 and Ps 78:38) and of אֶרֶךְ אַפַּיִם hold by location. The record keeps the first hearers apart from later disclosure under "Later Scripture and links" in each passage. Every take-up (section 6) runs from the later text to the earlier in the reference of facts; K18 is rightly not queued, because the Psalms' range is open. Its one claim that needs a source outside Scripture (the reading of Jas 5:11 «τὸ τέλος κυρίου» as the Lord's death) is marked "citation needed" (D07). The queued lines record readings and links and change no existing decision.
+
+### Plainly wrong (corrected)
+
+1. **Section 5, T04.** The timeline of the form «שֹׁמֵר הַבְּרִית וְהַחֶסֶד» listed 1 Kgs 8:23 (561-538 BC) before Dan 9:4 (605-530 BC). In the reference of facts Daniel stands at position 26 and 1 Kings at 30. The record states that it orders by the reference, and its own dates show the error. The order was corrected, with the earlier order kept. No link or queued line depends on it.
+
+### Left open by the text (readings added)
+
+None. The record's divergent readings D01-D10 cover the places where this review found the text open (among them the sense of «וְנַקֵּה לֹא יְנַקֶּה», D09, and of Joel 4:21, D10).
+
+### Other findings (register)
+
+1. **rv1-d09-002.** Whether Luke 1:46-55 takes up the proclamation or only the oath to the fathers. By the study's own test it names one member (ἔλεος), and its tie runs through the oath clause of Mic 7:20 and through Ps 103:17, whose link was removed.
+
+### Handed-on matters
+
+U0052.H1-H8 are sound. H1 (Books field) is well founded: Neh 9:17, 31 are already in the entry's Includes though Nehemiah is not in its Books. H2-H6 carry the placements the entry itself left open, each with the wording for both sides. H7 carries out the council's direction of d01, D01-71 and hands on what it leaves. H8 rightly records the pass 3 reclassification of John.1.14a>L0 without overturning it. None is repeated in the register.
+
+### Count for U0052
+
+Corrections: 1. Readings added: 0. Register entries: 1.
+
+---

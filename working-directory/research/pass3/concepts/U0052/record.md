@@ -306,10 +306,12 @@ Dates are those of the reference of facts.
   By the order of writing, Jonah has the five-member form first and Joel takes it up (O02).
 - **T04. The Deuteronomic form "who keeps the covenant and the חֶסֶד"** (its passages without the name are held in U0519).
   - Deut 7:9 (1406 BC).
-  - 1 Kgs 8:23 (561-538 BC).
   - Dan 9:4 (605-530 BC).
+  - 1 Kgs 8:23 (561-538 BC).
   - 2 Chr 6:14 (from 538 BC).
   - Neh 1:5; 9:32 (from 433 BC).
+
+  [Corrected in review 1 by d09, 2027-01-02. Earlier order: Deut 7:9; 1 Kgs 8:23; Dan 9:4; 2 Chr 6:14; Neh 1:5; 9:32. Reason: the record orders its timelines by the reference of facts, where Daniel (position 26, 605-530 BC) stands before 1 Kings (position 30, 561-538 BC), as the record's own dates show. No link of the record depends on the order of Daniel and 1 Kings, and nothing is queued on it.]
 - **T05. Into the New Testament.**
   - Exod 33:19 goes to Rom 9:15 (AD 55-58).
   - Exod 34:6 goes to Jas 5:11 (AD 30-62, tradition).
