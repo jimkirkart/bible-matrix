@@ -38,11 +38,8 @@ Reason: The concept is God as the one speaker of the law and the one judge, and 
 
 ### U0536. Begotten of God: new birth, birth from above, and the children of God; the washing of regeneration and renewing of the Holy Spirit
 
-Undecided.
-Passages:
-- John 3:5, ἐὰν μή τις γεννηθῇ ἐξ ὕδατος καὶ πνεύματος, "unless one is born of water and Spirit", which the John record links to Ezek 36:25-27: וְזָרַקְתִּי עֲלֵיכֶם מַיִם טְהוֹרִים ... וְנָתַתִּי לָכֶם לֵב חָדָשׁ וְרוּחַ חֲדָשָׁה אֶתֵּן בְּקִרְבְּכֶם ... וְאֶת־רוּחִי אֶתֵּן בְּקִרְבְּכֶם, "and I will sprinkle on you clean water ... and I will give you a new heart, and a new spirit I will put within you ... and my Spirit I will put within you", spoken under Ezek 36:22, לֹא לְמַעַנְכֶם אֲנִי עֹשֶׂה בֵּית יִשְׂרָאֵל כִּי אִם־לְשֵׁם־קָדְשִׁי, "not for your sake am I acting, house of Israel, but for my holy name".
-- Titus 3:5-6, ἔσωσεν ἡμᾶς διὰ λουτροῦ παλιγγενεσίας καὶ ἀνακαινώσεως πνεύματος ἁγίου, οὗ ἐξέχεεν ἐφ’ ἡμᾶς πλουσίως, "he saved us through the washing of regeneration and renewing of the Holy Spirit, whom he poured out on us richly", which the Titus record ties to Joel 3:1: אֶשְׁפּוֹךְ אֶת־רוּחִי עַל־כָּל־בָּשָׂר, "I will pour out my Spirit on all flesh".
-Reason: For selection, the new birth of water and Spirit is God's own promise of what He will do and why (Ezek 36:22-27; Joel 3:1), which John 3:5 and Titus 3:5-6 take up. Against it, every passage of the concept itself is a statement by the apostles or by Jesus about those begotten of God (Jas 1:18; 1 Pet 1:3, 23; 1 John 2:29-5:18; John 1:12-13), and God's promise is joined to it at two verses only.
+Not selected.
+Reason: The concept is the new birth of those begotten of God, stated by Jesus, the evangelist and the apostles (John 1:12-13; 3:3-8; Jas 1:18; 1 Pet 1:3, 23; 1 John 2:29-5:18; Titus 3:5), and God's words joined to it (Ezek 36:22-27; Joel 3:1) are a promise that grounds it, not a declaration of who God is that the concept is about.
 
 ### U0925. A kind of firstfruits of his creatures
 
@@ -76,11 +73,8 @@ Reason: The passages speak of the devil and his works and of Jesus' victory over
 
 ### U0542. The coming of the Lord Jesus: his parousia, revelation and appearing, and the day of the Lord
 
-Undecided.
-Passages:
-- Rev 22:20, Λέγει ὁ μαρτυρῶν ταῦτα· Ναί· ἔρχομαι ταχύ, "he who testifies these things says: Yes, I am coming quickly"; Rev 16:15, Ἰδοὺ ἔρχομαι ὡς κλέπτης, "behold, I am coming as a thief".
-- Mal 3:19-20, cited by the 1 Corinthians and 2 Peter records for the day of the Lord: כִּי־הִנֵּה הַיּוֹם בָּא בֹּעֵר כַּתַּנּוּר ... אָמַר יְהוָה צְבָאוֹת ... וְזָרְחָה לָכֶם יִרְאֵי שְׁמִי שֶׁמֶשׁ צְדָקָה, "for behold, the day is coming, burning like an oven ... says YHWH of hosts ... and for you who fear my name the sun of righteousness shall rise".
-Reason: For selection, the coming is declared in the first person by the Lord Jesus himself (Rev 16:15; 22:20), and the day of the Lord is declared by YHWH (Mal 3:19-20). Against it, almost every passage of the concept is the apostles' teaching about the coming and the waiting for it, and whether the words of the risen Lord count as God's own statements is the question the notes set out for the council; God's word in Malachi is cited as background to the day, not as the words on which the concept rests.
+Not selected.
+Reason: The concept is the event of the Lord's coming and the waiting for it, taught by the apostles, and the Lord's own "I am coming" (Rev 16:15; 22:20) and YHWH's word of the day (Mal 3:19-20) announce that event as a promise, not a declaration of who God is or why He acts.
 
 ### U0543. The name called over them
 
@@ -94,11 +88,8 @@ Reason: The passages are the letters' address to God's people as the chosen in t
 
 ### U0545. Boasting: in the Lord, in the cross and in weakness, against boasting in the flesh
 
-Undecided.
-Passages:
-- 1 Cor 1:31, καθὼς γέγραπται· Ὁ καυχώμενος ἐν κυρίῳ καυχάσθω, "as it is written, Let him who boasts boast in the Lord" (and 2 Cor 10:17), which cites Jer 9:22-23: כֹּה אָמַר יְהוָה אַל־יִתְהַלֵּל חָכָם בְּחָכְמָתוֹ ... כִּי אִם־בְּזֹאת יִתְהַלֵּל הַמִּתְהַלֵּל הַשְׂכֵּל וְיָדֹעַ אוֹתִי כִּי אֲנִי יְהוָה עֹשֶׂה חֶסֶד מִשְׁפָּט וּצְדָקָה בָּאָרֶץ כִּי־בְאֵלֶּה חָפַצְתִּי נְאֻם־יְהוָה, "thus says YHWH: let not the wise boast in his wisdom ... but in this let him who boasts boast, in understanding and knowing me, that I am YHWH who does steadfast love, justice and righteousness in the earth, for in these I delight, declares YHWH".
-- 2 Cor 12:9, καὶ εἴρηκέν μοι· Ἀρκεῖ σοι ἡ χάρις μου· ἡ γὰρ δύναμις ἐν ἀσθενείᾳ τελεῖται, "and he has said to me: My grace is enough for you, for power is brought to its end in weakness".
-Reason: For selection, the boast that God allows is defined in God's own words, which declare who He is and what He delights in (Jer 9:22-23, cited as Scripture in 1 Cor 1:31), and the boast in weakness rests on the Lord's word to Paul (2 Cor 12:9). Against it, the concept is a human act, and most of its passages (James, Galatians, 1 Cor 4:7) are the apostles' teaching on human boasting, with God's self-declaration as the ground of the rule rather than its subject.
+Not selected.
+Reason: The concept is a human act, boasting, and God's declaration of Himself in Jer 9:22-23 (cited at 1 Cor 1:31; 2 Cor 10:17) and the Lord's word to Paul (2 Cor 12:9) ground the rule for it rather than being what the concept is about.
 
 ### U0546. The righteousness of God in James
 
@@ -112,11 +103,8 @@ Reason: The passages are the apostles' teaching on the inheritance and the heirs
 
 ### U0548. The kingdom of God, the kingdom of heaven, the kingdom of God and of Christ
 
-Undecided.
-Passages:
-- Mark 1:15, Πεπλήρωται ὁ καιρὸς καὶ ἤγγικεν ἡ βασιλεία τοῦ θεοῦ, "the time is fulfilled, and the kingdom of God has drawn near"; Luke 4:43, εὐαγγελίσασθαί με δεῖ τὴν βασιλείαν τοῦ θεοῦ, ὅτι ἐπὶ τοῦτο ἀπεστάλην, "I must proclaim the good news of the kingdom of God, because for this I was sent".
-- Luke 12:32, ὅτι εὐδόκησεν ὁ πατὴρ ὑμῶν δοῦναι ὑμῖν τὴν βασιλείαν, "because your Father was pleased to give you the kingdom".
-Reason: For selection, the concept is God's reign, and its central passages are Jesus' proclamation that God's reign has come and his statement of the Father's good pleasure in giving it, which Hebrews counts as God's own speaking (Heb 1:2, ἐλάλησεν ἡμῖν ἐν υἱῷ). Against it, no passage of the concept is God declaring Himself king in the first person: the Old Testament passages cited (Dan 2:44; 7:14, 27; Ps 145:13) are Daniel's and the psalmist's words, and the rest are the proclamation of John, Jesus and the apostles about the kingdom.
+Not selected.
+Reason: The concept is God's reign as proclaimed, entered, prayed for and inherited, in the words of John, Jesus and the apostles, and Jesus' words on why he was sent (Luke 4:43) and on the Father's good pleasure in giving the kingdom (Luke 12:32) ground that proclamation and promise at single verses rather than being the centre of its passages.
 
 ### U0549. Eating and drinking in the kingdom of God
 
@@ -152,11 +140,8 @@ Reason: The concept is God seeking the lost and bringing back the one who strays
 
 ### U0554. The forgiveness of sins (ἄφεσις ἁμαρτιῶν)
 
-Selected.
-Passages:
-- Heb 8:12; 10:15-17, μαρτυρεῖ δὲ ἡμῖν καὶ τὸ πνεῦμα τὸ ἅγιον ... λέγει κύριος ... καὶ τῶν ἁμαρτιῶν αὐτῶν καὶ τῶν ἀνομιῶν αὐτῶν οὐ μὴ μνησθήσομαι ἔτι, "and the Holy Spirit also bears witness to us ... says the Lord ... and their sins and their lawless deeds I will remember no more", citing Jer 31:33-34: וְהָיִיתִי לָהֶם לֵאלֹהִים וְהֵמָּה יִהְיוּ־לִי לְעָם ... כִּי אֶסְלַח לַעֲוֺנָם וּלְחַטָּאתָם לֹא אֶזְכָּר־עוֹד, "and I will be their God and they shall be my people ... for I will forgive their iniquity, and their sin I will remember no more".
-- Isa 43:25, cited by the Colossians record: אָנֹכִי אָנֹכִי הוּא מֹחֶה פְשָׁעֶיךָ לְמַעֲנִי וְחַטֹּאתֶיךָ לֹא אֶזְכֹּר, "I, I am he who blots out your transgressions for my own sake, and your sins I will not remember".
-Reason: The concept is God's releasing people from their sins, and its defining passage is God's own word of the new covenant, spoken to the people and cited in Hebrews as the Lord's word (Jer 31:34), with God's declaration of Himself as the one who blots out sins for His own sake (Isa 43:25). The preaching and practice of forgiveness in the Gospels and letters belong to the concept in human words.
+Not selected.
+Reason: The concept is the forgiveness God gives and that is preached and practised, and God's words joined to it are the promise of the new covenant (Jer 31:34 in Heb 8:12; 10:17) with Isa 43:25 cited only as an observation by the Colossians record, so that God's declaration grounds a promise and is not what the concept is about.
 
 ### U0556. God's visitation of his people
 
@@ -165,13 +150,8 @@ Reason: The visitation is declared by Zechariah, the crowd and Jesus (Luke 1:68,
 
 ### U0557. God's people by his mercy and promise, not by descent: Abraham's children and seed, and Israel's names given
 
-Selected.
-Passages:
-- 1 Pet 2:9-10, Ὑμεῖς δὲ γένος ἐκλεκτόν, βασίλειον ἱεράτευμα, ἔθνος ἅγιον, λαὸς εἰς περιποίησιν ... οἵ ποτε οὐ λαὸς νῦν δὲ λαὸς θεοῦ, οἱ οὐκ ἠλεημένοι νῦν δὲ ἐλεηθέντες, "but you are a chosen race, a royal priesthood, a holy nation, a people for possession ... who once were not a people but now are God's people, who had not received mercy but now have received mercy", in the names God gave, in words the 1 Peter record cites:
-- Exod 19:5-6, spoken by God for Moses to say to the people: וִהְיִיתֶם לִי סְגֻלָּה מִכָּל־הָעַמִּים ... וְאַתֶּם תִּהְיוּ־לִי מַמְלֶכֶת כֹּהֲנִים וְגוֹי קָדוֹשׁ אֵלֶּה הַדְּבָרִים אֲשֶׁר תְּדַבֵּר אֶל־בְּנֵי יִשְׂרָאֵל, "and you shall be to me a treasured possession out of all the peoples ... and you shall be to me a kingdom of priests and a holy nation; these are the words you shall speak to the sons of Israel".
-- Isa 43:20-21: לְהַשְׁקוֹת עַמִּי בְחִירִי עַם־זוּ יָצַרְתִּי לִי תְּהִלָּתִי יְסַפֵּרוּ, "to give drink to my people, my chosen, the people I formed for myself; they shall recount my praise".
-- Hos 2:25 (cited also in Rom 9:25-26): וְרִחַמְתִּי אֶת־לֹא רֻחָמָה וְאָמַרְתִּי לְלֹא־עַמִּי עַמִּי־אַתָּה וְהוּא יֹאמַר אֱלֹהָי, "and I will have mercy on No-Mercy, and I will say to Not-My-People, You are my people, and he shall say, My God".
-Reason: The concept is that God makes His people by His mercy and promise and gives them His names, and the names and the mercy are God's own words spoken to the people (Exod 19:5-6; Isa 43:20-21; Hos 2:25), which 1 Peter and Romans apply; the promise to Abraham's seed (Gal 3:16, 29) is likewise God's word to Abraham. The passages on descent from Abraham (Luke 3:8; 13:16; 19:9) are in John's and Jesus' words.
+Not selected.
+Reason: The concept is who God's people are, not by descent but by mercy and promise, and God's words joined to it (Exod 19:5-6; Isa 43:20-21; Hos 2:25; the promise to Abraham's seed) give the people their names and standing as a promise and an office, not a declaration of who God is or why He acts that the concept is about.
 
 ### U0559. The Scriptures of the prophets: spoken from God, written for those to whom the good news comes, and fulfilled in the Christ
 
@@ -180,11 +160,8 @@ Reason: The passages are statements about the Scriptures, that they were spoken 
 
 ### U0560. The sufferings of the Christ and the glory after them
 
-Undecided.
-Passages:
-- Luke 22:37, τοῦτο τὸ γεγραμμένον δεῖ τελεσθῆναι ἐν ἐμοί, τό· Καὶ μετὰ ἀνόμων ἐλογίσθη, "this which is written must be completed in me: And he was reckoned with the lawless", citing God's own words of His servant, Isa 53:12: לָכֵן אֲחַלֶּק־לוֹ בָרַבִּים ... תַּחַת אֲשֶׁר הֶעֱרָה לַמָּוֶת נַפְשׁוֹ וְאֶת־פֹּשְׁעִים נִמְנָה, "therefore I will allot him a portion with the many ... because he poured out his soul to death and was numbered with the transgressors".
-- 1 Pet 1:11, τὰ εἰς Χριστὸν παθήματα καὶ τὰς μετὰ ταῦτα δόξας, "the sufferings for Christ and the glories after them", beside Isa 52:13, הִנֵּה יַשְׂכִּיל עַבְדִּי יָרוּם וְנִשָּׂא וְגָבַהּ מְאֹד, "behold, my servant shall act wisely; he shall be high and lifted up and exalted greatly" (the record cites Isa 52:13-53:12).
-Reason: For selection, the pattern of the concept, suffering and then glory, is declared by God Himself of His servant, with the reason He exalts him (Isa 52:13; 53:11-12, לָכֵן ... תַּחַת אֲשֶׁר), and Jesus quotes those words of himself (Luke 22:37). Against it, the concept's passages are Jesus' foretellings of what must befall the Son of Man and the apostle's teaching (Luke 9:22; 18:31-33; 24:26; 1 Pet 4:13; 5:1), which state what happens to the Christ rather than who God is, and Isaiah is cited in them as Scripture fulfilled.
+Not selected.
+Reason: The concept is the course of the Christ's sufferings and the glory after them, foretold by Jesus and taught by the apostle as what must befall him (Luke 9:22; 18:31-33; 24:26; 1 Pet 1:11; 4:13), and God's words of His servant (Isa 52:13; 53:12) are a sentence on the servant that grounds it, not a declaration of who God is.
 
 ### U0561. Suffering for the name and for doing good, the testing of faith, and endurance
 
@@ -198,11 +175,8 @@ Reason: The concept is the example of the prophets' and Job's endurance (Jas 5:1
 
 ### U0564. The hour of Jesus: his departure to be fulfilled in Jerusalem, and his going to the Father
 
-Undecided.
-Passages:
-- John 12:27-28, ἀλλὰ διὰ τοῦτο ἦλθον εἰς τὴν ὥραν ταύτην. πάτερ, δόξασόν σου τὸ ὄνομα. ἦλθεν οὖν φωνὴ ἐκ τοῦ οὐρανοῦ· Καὶ ἐδόξασα καὶ πάλιν δοξάσω, "but for this I came to this hour. Father, glorify your name. Then a voice came from heaven: I have both glorified it and will glorify it again."
-- John 12:23, Ἐλήλυθεν ἡ ὥρα ἵνα δοξασθῇ ὁ υἱὸς τοῦ ἀνθρώπου, "the hour has come that the Son of Man should be glorified".
-Reason: For selection, the passage the John record cites at 12:27 is answered at once by the Father's own voice, spoken for the people's sake (12:30), which states that God glorifies His name in this hour, and Jesus states why he came to it. Against it, the concept is the appointed time of Jesus' departure, marked in Luke by narration of the journey (Luke 9:51; 13:22; 17:11; 19:28) and in John by the narrator's "not yet" (7:30) and Jesus' words; the voice is not itself among the cited verses, and Jesus' words about his own hour turn on the question set out in the notes.
+Not selected.
+Reason: The concept is the appointed time of Jesus' departure, told in the narration of the journey and the narrator's "not yet" (Luke 9:51; 13:22; John 7:30), and Jesus' word of why he came to the hour (John 12:27) stands at one verse, with the Father's voice (12:28) not among the cited passages.
 
 ### U0565. The Son of God: the Father and the Son
 
@@ -230,28 +204,18 @@ Reason: The passages are human praise given to God at His works, not God's state
 
 ### U0569. The temple: God's house and house of prayer, judged, and the temple not made with hands
 
-Selected.
-Passages:
-- Mark 11:17, Οὐ γέγραπται ὅτι Ὁ οἶκός μου οἶκος προσευχῆς κληθήσεται πᾶσιν τοῖς ἔθνεσιν; ὑμεῖς δὲ πεποιήκατε αὐτὸν σπήλαιον λῃστῶν, "is it not written: My house shall be called a house of prayer for all the nations? but you have made it a cave of robbers" (Luke 19:46; Matt 21:13), citing God's own words:
-- Isa 56:7: וַהֲבִיאוֹתִים אֶל־הַר קָדְשִׁי וְשִׂמַּחְתִּים בְּבֵית תְּפִלָּתִי ... כִּי בֵיתִי בֵּית־תְּפִלָּה יִקָּרֵא לְכָל־הָעַמִּים, "and I will bring them to my holy mountain and make them rejoice in my house of prayer ... for my house shall be called a house of prayer for all the peoples".
-- Jer 7:11, in the word God sent to all who enter the temple gates (7:2, שִׁמְעוּ דְבַר־יְהוָה כָּל־יְהוּדָה הַבָּאִים בַּשְּׁעָרִים הָאֵלֶּה, "hear the word of YHWH, all Judah who enter these gates"): הַמְעָרַת פָּרִצִים הָיָה הַבַּיִת הַזֶּה אֲשֶׁר־נִקְרָא־שְׁמִי עָלָיו בְּעֵינֵיכֶם גַּם אָנֹכִי הִנֵּה רָאִיתִי נְאֻם־יְהוָה, "has this house, over which my name is called, become a cave of robbers in your eyes? I too, behold, I have seen it, declares YHWH".
-Reason: The concept's defining words, God's house, house of prayer and cave of robbers, are God's own words spoken to the people about His house, declaring why He will gather the nations to it (Isa 56:7) and why He judges it (Jer 7:11), and Jesus sets them out as what is written. The narrative passages of the temple in Luke 1-2 and the sayings on the temple destroyed and raised belong to the concept in other words.
+Not selected.
+Reason: The concept is the temple, its cleansing, its judgement and the temple raised, and God's words about His house (Isa 56:7; Jer 7:11), which Jesus cites, are a promise and a sentence that ground his act, not a declaration of who God is that the concept is about.
 
 ### U0570. Jerusalem: the city that kills the prophets, its visitation and its desolation
 
-Undecided.
-Passages:
-- Luke 13:35, ἰδοὺ ἀφίεται ὑμῖν ὁ οἶκος ὑμῶν, "behold, your house is left to you", beside God's oath the record cites, Jer 22:5: בִּי נִשְׁבַּעְתִּי נְאֻם־יְהוָה כִּי־לְחָרְבָּה יִהְיֶה הַבַּיִת הַזֶּה, "by myself I have sworn, declares YHWH, that this house shall become a ruin".
-- Luke 19:43-44, παρεμβαλοῦσιν οἱ ἐχθροί σου χάρακά σοι ... ἀνθ’ ὧν οὐκ ἔγνως τὸν καιρὸν τῆς ἐπισκοπῆς σου, "your enemies will set up a rampart against you ... because you did not know the time of your visitation", beside Isa 29:3: וְחָנִיתִי כַדּוּר עָלָיִךְ וְצַרְתִּי עָלַיִךְ מֻצָּב, "and I will encamp against you all around, and besiege you with a siege-work".
-Reason: For selection, Jesus' words of judgement on the city give its reason and take up God's own first-person oracles and oath against Jerusalem (Jer 22:5; Isa 29:3). Against it, the passages are Jesus' lament and prophecy (Luke 13:34-35; 19:41-44; 21:20-24; 23:28-31), and whether his words count as God's own statements is the question set out in the notes; the Old Testament words are cited as comparisons, not quoted in the passages.
+Not selected.
+Reason: The concept is Jesus' lament and sentence on Jerusalem, whose reason lies in what the city has done (Luke 13:34; 19:44, ἀνθ’ ὧν οὐκ ἔγνως), and God's oath and oracle against it (Jer 22:5; Isa 29:3) are cited as comparisons to that sentence.
 
 ### U0571. The prophets sent and rejected, killed by their own people
 
-Undecided.
-Passages:
-- Luke 11:49-50, διὰ τοῦτο καὶ ἡ σοφία τοῦ θεοῦ εἶπεν· Ἀποστελῶ εἰς αὐτοὺς προφήτας καὶ ἀποστόλους, καὶ ἐξ αὐτῶν ἀποκτενοῦσιν καὶ διώξουσιν, ἵνα ἐκζητηθῇ τὸ αἷμα πάντων τῶν προφητῶν ... ἀπὸ τῆς γενεᾶς ταύτης, "for this reason also the wisdom of God said: I will send to them prophets and apostles, and some of them they will kill and persecute, so that the blood of all the prophets ... may be required of this generation".
-- Luke 20:13, in the parable: εἶπεν δὲ ὁ κύριος τοῦ ἀμπελῶνος· Τί ποιήσω; πέμψω τὸν υἱόν μου τὸν ἀγαπητόν, "and the lord of the vineyard said: What shall I do? I will send my beloved son".
-Reason: For selection, one passage of the entry quotes God's own word, as the wisdom of God, declaring that He sends the prophets and why the blood will be required (Luke 11:49-50), and the parable gives the owner's reason for sending his son. Against it, the concept is the people's rejection and killing of the prophets, told in Jesus', Stephen's and Paul's words (Luke 4:24; 13:34; Acts 7:51-52; 1 Thess 2:15), and the parable's words are the figure's, not God's.
+Not selected.
+Reason: The concept is the people's rejection and killing of the prophets, and the word of the wisdom of God (Luke 11:49-50) announces a sentence whose reason lies in what the people have done, which grounds the concept and is not a declaration of who God is.
 
 ### U0572. "This generation" (ἡ γενεὰ αὕτη) under judgement
 
@@ -265,11 +229,11 @@ Reason: The sign is given in the angel's and Simeon's words and refused in Jesus
 
 ### U0574. The authority of Jesus
 
-Undecided.
+Selected.
 Passages:
-- Mark 2:10, ἵνα δὲ εἰδῆτε ὅτι ἐξουσίαν ἔχει ὁ υἱὸς τοῦ ἀνθρώπου ἐπὶ τῆς γῆς ἀφιέναι ἁμαρτίας, "but that you may know that the Son of Man has authority on earth to forgive sins" (Luke 5:24; Matt 9:6).
-- Matt 28:18, Ἐδόθη μοι πᾶσα ἐξουσία ἐν οὐρανῷ καὶ ἐπὶ τῆς γῆς, "all authority in heaven and on earth has been given to me".
-Reason: For selection, Jesus declares in his own words who he is and what he has, the authority to forgive sins that the scribes hold to be God's alone (Mark 2:7), and Hebrews counts the Son's speaking as God's (Heb 1:2). Against it, the rest of the passages are the narrators' and the crowds' report of his authority and the question of the leaders (Mark 1:22, 27; 11:28), the Old Testament passage cited (Dan 7:14) is Daniel's vision, not God speaking, and the selection turns wholly on the question set out in the notes.
+- Mark 2:10, ἵνα δὲ εἰδῆτε ὅτι ἐξουσίαν ἔχει ὁ υἱὸς τοῦ ἀνθρώπου ἐπὶ τῆς γῆς ἀφιέναι ἁμαρτίας, "but that you may know that the Son of Man has authority on earth to forgive sins" (Luke 5:24; Matt 9:6), spoken against the scribes' thought that none forgives sins but God alone (Mark 2:7).
+- Matt 28:18, cited by the Matthew record: Ἐδόθη μοι πᾶσα ἐξουσία ἐν οὐρανῷ καὶ ἐπὶ τῆς γῆς, "all authority in heaven and on earth has been given to me".
+Reason: The concept is what Jesus is and has, his authority, and where it is declared rather than shown it is declared by Jesus himself, in words of who he is (Mark 2:10 par.; Matt 28:18), which the first reading counts among God's own statements; the narrators' reports and the leaders' question (Mark 1:22, 27; 11:28) are the same authority seen and questioned.
 
 ### U0575. Following Jesus: denying oneself, taking up the cross, leaving all
 
@@ -278,19 +242,17 @@ Reason: The passages are Jesus' call and commands to follow him and the disciple
 
 ### U0576. Hidden from them, and given to understand
 
-Undecided.
+Selected.
 Passages:
-- Matt 13:14-15, ἀναπληροῦται αὐτοῖς ἡ προφητεία Ἠσαΐου ἡ λέγουσα· Ἀκοῇ ἀκούσετε καὶ οὐ μὴ συνῆτε ... μήποτε ... ἐπιστρέψωσιν, καὶ ἰάσομαι αὐτούς, "the prophecy of Isaiah is filled up in them, which says: Hearing you will hear and not understand ... lest they ... turn, and I heal them" (and Luke 8:10), citing God's words to the prophet for the people, Isa 6:9-10: וַיֹּאמֶר לֵךְ וְאָמַרְתָּ לָעָם הַזֶּה שִׁמְעוּ שָׁמוֹעַ וְאַל־תָּבִינוּ ... הַשְׁמֵן לֵב־הָעָם הַזֶּה ... פֶּן־יִרְאֶה בְעֵינָיו ... וָשָׁב וְרָפָא לוֹ, "and he said: Go and say to this people, Hear indeed, but do not understand ... make fat the heart of this people ... lest it see with its eyes ... and turn and be healed".
-- Luke 10:21, ἀπέκρυψας ταῦτα ἀπὸ σοφῶν καὶ συνετῶν, καὶ ἀπεκάλυψας αὐτὰ νηπίοις· ναί, ὁ πατήρ, ὅτι οὕτως εὐδοκία ἐγένετο ἔμπροσθέν σου, "you hid these things from the wise and understanding and revealed them to infants; yes, Father, for so it was well-pleasing before you" (Matt 11:25-26).
-Reason: For selection, the concept's central passage quotes God's own words, given to be spoken to the people, which state what He does with their hearing and to what end (Isa 6:9-10), and Jesus' prayer names the Father's good pleasure as the reason for hiding and revealing. Against it, God's words in Isaiah are a commission about the people's hardening rather than a declaration of who He is, Jesus' prayer is addressed to God and not spoken by Him, and most passages narrate the disciples' not understanding and the opening of their eyes (Luke 9:45; 18:34; 24:16, 31, 45).
+- Luke 10:21-22, Ἐξομολογοῦμαί σοι, πάτερ κύριε τοῦ οὐρανοῦ καὶ τῆς γῆς, ὅτι ἀπέκρυψας ταῦτα ἀπὸ σοφῶν καὶ συνετῶν, καὶ ἀπεκάλυψας αὐτὰ νηπίοις· ναί, ὁ πατήρ, ὅτι οὕτως εὐδοκία ἐγένετο ἔμπροσθέν σου. πάντα μοι παρεδόθη ὑπὸ τοῦ πατρός μου, καὶ οὐδεὶς γινώσκει τίς ἐστιν ὁ υἱὸς εἰ μὴ ὁ πατήρ, καὶ τίς ἐστιν ὁ πατὴρ εἰ μὴ ὁ υἱὸς καὶ ᾧ ἐὰν βούληται ὁ υἱὸς ἀποκαλύψαι, "I praise you, Father, Lord of heaven and earth, that you hid these things from the wise and understanding and revealed them to infants; yes, Father, for so it was well-pleasing before you. All things were handed over to me by my Father, and no one knows who the Son is except the Father, and who the Father is except the Son and the one to whom the Son wills to reveal him" (Matt 11:25-27).
+- Luke 8:10, Ὑμῖν δέδοται γνῶναι τὰ μυστήρια τῆς βασιλείας τοῦ θεοῦ, τοῖς δὲ λοιποῖς ἐν παραβολαῖς, ἵνα βλέποντες μὴ βλέπωσιν καὶ ἀκούοντες μὴ συνιῶσιν, "to you it has been given to know the mysteries of the kingdom of God, but to the rest in parables, so that seeing they may not see and hearing they may not understand" (Matt 13:11-15, citing God's words to the prophet for the people, Isa 6:9-10: לֵךְ וְאָמַרְתָּ לָעָם הַזֶּה שִׁמְעוּ שָׁמוֹעַ וְאַל־תָּבִינוּ, "go and say to this people: hear indeed, but do not understand").
+- Matt 16:17, ὅτι σὰρξ καὶ αἷμα οὐκ ἀπεκάλυψέν σοι ἀλλ’ ὁ πατήρ μου ὁ ἐν τοῖς οὐρανοῖς, "for flesh and blood did not reveal this to you, but my Father who is in the heavens".
+Reason: The concept is God's hiding and revealing, and at the centre of its passages Jesus declares that the Father does it and why, by His own good pleasure (Luke 10:21; Matt 11:26), and who he is as the Son who alone knows and reveals the Father (Luke 10:22; Matt 11:27), words the first reading counts as God's; the disciples' not understanding (Luke 9:45; 18:34) is the same hiding told in narrative.
 
 ### U0577. Israel first, and light to all the nations
 
-Selected.
-Passages:
-- Acts 13:47, οὕτως γὰρ ἐντέταλται ἡμῖν ὁ κύριος· Τέθεικά σε εἰς φῶς ἐθνῶν τοῦ εἶναί σε εἰς σωτηρίαν ἕως ἐσχάτου τῆς γῆς, "for so the Lord has commanded us: I have set you for a light of the nations, that you may be for salvation to the end of the earth" (with Luke 2:32, φῶς εἰς ἀποκάλυψιν ἐθνῶν), citing God's words to His servant, Isa 49:6: וַיֹּאמֶר נָקֵל מִהְיוֹתְךָ לִי עֶבֶד לְהָקִים אֶת־שִׁבְטֵי יַעֲקֹב ... וּנְתַתִּיךָ לְאוֹר גּוֹיִם לִהְיוֹת יְשׁוּעָתִי עַד־קְצֵה הָאָרֶץ, "and he said: It is too light a thing that you should be my servant to raise up the tribes of Jacob ... and I will give you as a light of the nations, that my salvation may be to the end of the earth".
-- Acts 3:25-26, λέγων πρὸς Ἀβραάμ· Καὶ ἐν τῷ σπέρματί σου ἐνευλογηθήσονται πᾶσαι αἱ πατριαὶ τῆς γῆς. ὑμῖν πρῶτον ἀναστήσας ὁ θεὸς τὸν παῖδα αὐτοῦ ἀπέστειλεν αὐτὸν εὐλογοῦντα ὑμᾶς, "saying to Abraham: And in your seed all the families of the earth shall be blessed. To you first God, having raised up his servant, sent him to bless you", citing God's word to Abraham, Gen 12:3: וְנִבְרְכוּ בְךָ כֹּל מִשְׁפְּחֹת הָאֲדָמָה, "and in you all the families of the ground shall be blessed".
-Reason: The concept is the order in which God's salvation goes, to Israel first and then to the nations, and that order and its reach are declared by God Himself, to His servant (Isa 49:6, "it is too light a thing ... my salvation to the end of the earth") and to Abraham (Gen 12:3), in the words that Acts cites as the Lord's command and the covenant's promise. The Gospels' accounts of Gentiles who meet Jesus belong to the concept in narrative.
+Not selected.
+Reason: The concept is the course of God's salvation to Israel first and then to the nations, and God's words joined to it (Isa 49:6 in Acts 13:47; Gen 12:3 in Acts 3:25) announce an office to His servant and a promise to Abraham, which ground the concept and are not a declaration of who God is.
 
 ### U0578. Witness to Jesus
 
