@@ -60,7 +60,7 @@ After reading the assignment, and before reading the passages for this record, I
   - Deut 19:1-10 is linked because 19:10 names innocent blood and bloodguilt.
   - U0168's formula passages are linked where their words go beyond it.
   - U0011 and U0173 are disputed, so the list as it stands governs and the passages are linked by their own words.
-- **The Excludes' head formula (D01).** 1 Kgs 2:5-7 and 2:31-33 are held at the boundary and handed on (H02). The passages of the same kind that the entry names stay counted, with what rests on the reading stated.
+- **The Excludes' head formula (D01).** 1 Kgs 2:5-6 and 2:31-33 are held at the boundary and handed on (H02). The passages of the same kind that the entry names stay counted, with what rests on the reading stated.
 - **Ps 51:16 (D02)** and **Deut 19:16-21 (D05)** are held.
 - **The watchman passages** (Ezek 3; 33; Acts 18:6; 20:26) fail T1 on every reading and are set apart. No hold is needed (d07 rule 3, last sentence).
 - **Jer.P3.concept.32's passage ids without blood** (Jer 7:32-34; 32:33-35; 41:1-9) stay in the count as held. What rests on the record is said (H06).

@@ -80,12 +80,12 @@ They are set out by book, in the order of the edition. Section 9 gives the order
 
 ### Genesis (outside)
 
-**P01. Gen 4:10-16** (Gen.4.10a)
+**P01. Gen 4:10-12** (Gen.4.10a)
 - «קוֹל דְּמֵי אָחִיךָ צֹעֲקִים אֵלַי מִן־הָאֲדָמָה» (4:10); «וְעַתָּה אָרוּר אָתָּה מִן־הָאֲדָמָה אֲשֶׁר פָּצְתָה אֶת־פִּיהָ לָקַחַת אֶת־דְּמֵי אָחִיךָ מִיָּדֶךָ» (4:11).
 - T1: a brother's blood. T2: the blood cries to YHWH from the ground, and the curse on the shedder comes from that ground.
 - Basis: described.
 
-**P02. Gen 9:5-7** (Gen.9.5a)
+**P02. Gen 9:5-6** (Gen.9.5a)
 - «וְאַךְ אֶת־דִּמְכֶם לְנַפְשֹׁתֵיכֶם אֶדְרֹשׁ» (9:5); «שֹׁפֵךְ דַּם הָאָדָם בָּאָדָם דָּמוֹ יִשָּׁפֵךְ» (9:6).
 - T1 and T2: YHWH requires the blood, and the shedder's own blood is shed for it.
 - Basis: described. Num.P3.C.025 cites it. U0011 names 9:6 (see H04).
@@ -161,7 +161,7 @@ They are set out by book, in the order of the edition. Section 9 gives the order
 - T1 and T2: bloodguilt on the house, where a death could be prevented.
 - Basis: named («דָּמִים»). It is the one passage where the blood is not shed by a hand (O04).
 
-**P16. Deut 27:24-26** (Deut.27.24a)
+**P16. Deut 27:24-25** (Deut.27.24a)
 - «אָרוּר לֹקֵחַ שֹׁחַד לְהַכּוֹת נֶפֶשׁ דָּם נָקִי» (27:25); «אָרוּר מַכֵּה רֵעֵהוּ בַּסָּתֶר» (27:24).
 - LXX «ψυχὴν αἵματος ἀθῴου».
 - Basis: named.
@@ -173,7 +173,7 @@ They are set out by book, in the order of the edition. Section 9 gives the order
 
 ### Judges (outside)
 
-**P18. Judg 9:22-24** (Judg.9.22b)
+**P18. Judg 9:22-25** (Judg.9.22b)
 - «לָבוֹא חֲמַס שִׁבְעִים בְּנֵי־יְרֻבָּעַל וְדָמָם לָשׂוּם עַל־אֲבִימֶלֶךְ אֲחִיהֶם אֲשֶׁר הָרַג אוֹתָם וְעַל בַּעֲלֵי שְׁכֶם» (9:24).
 - T2: God lays the blood on the shedder and on those who strengthened his hands. This is not the head formula.
 - Basis: described. U0011 names it (H04).
@@ -209,7 +209,7 @@ They are set out by book, in the order of the edition. Section 9 gives the order
 - «אַף כִּי־אֲנָשִׁים רְשָׁעִים הָרְגוּ אֶת־אִישׁ־צַדִּיק בְּבֵיתוֹ עַל־מִשְׁכָּבוֹ וְעַתָּה הֲלוֹא אֲבַקֵּשׁ אֶת־דָּמוֹ מִיֶּדְכֶם וּבִעַרְתִּי אֶתְכֶם מִן־הָאָרֶץ» (4:11).
 - Basis: named.
 
-**P25. 2 Sam 16:5-8** (2Sam.16.5b)
+**P25. 2 Sam 16:5-14** (2Sam.16.5b)
 - «צֵא צֵא אִישׁ הַדָּמִים» (16:7); «הֵשִׁיב עָלֶיךָ יְהוָה כֹּל דְּמֵי בֵית־שָׁאוּל» (16:8).
 - Shimei's charge. The entry names it, and it is counted as the charge. The text does not make the charge true (O05). The returning formula is read under D01.
 - Basis: named.
@@ -241,7 +241,7 @@ They are set out by book, in the order of the edition. Section 9 gives the order
 - «אִם־לֹא אֶת־דְּמֵי נָבוֹת וְאֶת־דְּמֵי בָנָיו רָאִיתִי אֶמֶשׁ נְאֻם־יְהוָה וְשִׁלַּמְתִּי לְךָ בַּחֶלְקָה הַזֹּאת» (9:26).
 - Basis: named.
 
-**P31. 2 Kgs 21:16** (2Kgs.21.16a)
+**P31. 2 Kgs 21:16-18** (2Kgs.21.16a)
 - «וְגַם דָּם נָקִי שָׁפַךְ מְנַשֶּׁה הַרְבֵּה מְאֹד עַד אֲשֶׁר־מִלֵּא אֶת־יְרוּשָׁלִַם פֶּה לָפֶה».
 - Basis: named.
 
@@ -294,7 +294,7 @@ They are set out by book, in the order of the edition. Section 9 gives the order
 - «וְדָם נָקִי אַל־תִּשְׁפְּכוּ בַּמָּקוֹם הַזֶּה» (22:3).
 - Basis: named.
 
-**P42. Jer 22:13-19** (Jer.22.13a)
+**P42. Jer 22:13-17** (Jer.22.13a)
 - «וְעַל דַּם־הַנָּקִי לִשְׁפּוֹךְ» (22:17).
 - Basis: named.
 
@@ -501,11 +501,11 @@ They are set out by book, in the order of the edition. Section 9 gives the order
 
 ### 2 Chronicles (outside)
 
-**P87. 2 Chr 24:21-24** (2Chr.24.21a)
+**P87. 2 Chr 24:21-22** (2Chr.24.21a)
 - «וַיַּהֲרֹג אֶת־בְּנוֹ וּכְמוֹתוֹ אָמַר יֵרֶא יְהוָה וְיִדְרֹשׁ» (24:22).
 - Basis: described. Matt 23:35 and Luke 11:51 take it up (Matt.23.34a>L1, referent unsettled).
 
-**P88. 2 Chr 24:25-27** (2Chr.24.25a)
+**P88. 2 Chr 24:25-26** (2Chr.24.25a)
 - «הִתְקַשְּׁרוּ עָלָיו עֲבָדָיו בִּדְמֵי בְּנֵי יְהוֹיָדָע הַכֹּהֵן וַיַּהַרְגֻהוּ עַל־מִטָּתוֹ» (24:25).
 - Basis: described.
 
@@ -537,7 +537,7 @@ They are set out by book, in the order of the edition. Section 9 gives the order
 
 ### Acts (outside)
 
-**P94. Acts 5:27-32** (Acts.5.27a)
+**P94. Acts 5:27-28** (Acts.5.27a)
 - «καὶ βούλεσθε ἐπαγαγεῖν ἐφ’ ἡμᾶς τὸ αἷμα τοῦ ἀνθρώπου τούτου» (5:28).
 - T2: the blood laid on those who shed it, as in Jer 26:15 and Matt 27:25.
 - Basis: described.
@@ -573,9 +573,9 @@ They are set out by book, in the order of the edition. Section 9 gives the order
 They are U0174's P02-P16. The entry names Num 35:9-34 and Deut 4:41-43 in its Includes, but rule 1 governs where a passage's own words show only the narrower concept. This answers U0174.H03 (H08).
 
 **At the boundary, neither counted nor set apart; link held** (decisions-review2-d07 rule 3):
-- **B01. 1 Kgs 2:5-7** (1Kgs.2.5a). «וַיָּשֶׂם דְּמֵי־מִלְחָמָה בְּשָׁלֹם» (2:5). It turns on D01.
+- **B01. 1 Kgs 2:5-6** (1Kgs.2.5a). «וַיָּשֶׂם דְּמֵי־מִלְחָמָה בְּשָׁלֹם» (2:5). It turns on D01.
 - **B02. 1 Kgs 2:31-33** (1Kgs.2.31a). «וַהֲסִירֹתָ דְּמֵי חִנָּם אֲשֶׁר שָׁפַךְ יוֹאָב מֵעָלַי וּמֵעַל בֵּית אָבִי» (2:31); «וְהֵשִׁיב יְהוָה אֶת־דָּמוֹ עַל־רֹאשׁוֹ» (2:32). It turns on D01.
-- **B03. Ps 51:16** (Ps.51.16a). «הַצִּילֵנִי מִדָּמִים אֱלֹהִים». It turns on D02.
+- **B03. Ps 51:16-19** (Ps.51.16a). «הַצִּילֵנִי מִדָּמִים אֱלֹהִים». It turns on D02.
 - **B04. Deut 19:16-21** (Deut.19.16b). «נֶפֶשׁ בְּנֶפֶשׁ עַיִן בְּעַיִן» (19:21). This is the law's measure applied to the false witness, «כַּאֲשֶׁר זָמַם לַעֲשׂוֹת לְאָחִיו» (19:19), where no blood is shed and no injury is done. It turns on D05.
 
 ## 4. Later texts taking the concept up
@@ -781,7 +781,7 @@ Psalms and Proverbs are not dated here.
 - Reading (b): it removes the case of Joab and Shimei as G05-086 states it. That is 1 Kgs 2:31-33, G05-086's own citation in the entry's Open disagreements, and that case is U0011's.
 - Support for (a): the Description, and 2 Sam 3:28-29, which the entry itself names with «יָחֻלוּ עַל־רֹאשׁ יוֹאָב». This is the same case, opened in 2 Samuel.
 - Support for (b): the clause names G05-086, and U0011's Includes names "the guilt of blood shed without cause removed from David's house by the death of Joab and Shimei (1 Kgs 2:5-46)".
-- 1 Kgs 2:5-7 and 2:31-33 are held at the boundary (B01, B02).
+- 1 Kgs 2:5-6 and 2:31-33 are held at the boundary (B01, B02).
 - 2 Sam 1:16, 3:28-29 and 16:7-8 are named by the entry and stay counted. What rests on the reading is whether their head and returning formulas add to their count. They do not: each passage meets T1 and T2 in its other words, «אָנֹכִי מֹתַתִּי אֶת־מְשִׁיחַ יְהוָה», «נָקִי אָנֹכִי ... מִדְּמֵי אַבְנֵר», «אִישׁ הַדָּמִים».
 - Handed on (H02).
 
