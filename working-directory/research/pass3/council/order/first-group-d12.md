@@ -316,3 +316,84 @@ Reason: 2 Tim 2:16; 3:9, 13 are Paul's words on the course of error and its limi
 
 Not selected.
 Reason: 2 Tim 2:19 gives the seal «Ἔγνω κύριος τοὺς ὄντας αὐτοῦ» in the words of Num 16:5, where Moses speaks to Korah («בֹּקֶר וְיֹדַע יְהוָה אֶת־אֲשֶׁר־לוֹ», "in the morning YHWH will make known who are his"); the words are Moses' and Paul's about God, not God's own.
+
+### U0899. The crown (ὁ στέφανος) at that day
+
+Not selected.
+Reason: 2 Tim 2:5 and 4:7-8 are Paul's words about the crown the Lord will give; God does not speak in them.
+
+### U0900. I am now ready to be offered (ἤδη σπένδομαι), and the time of my departure (ἀνάλυσις) is at hand
+
+Not selected.
+Reason: 2 Tim 4:6 is Paul's word about his own death; God does not speak in it.
+
+### U0901. The power of God (δύναμις θεοῦ) and the Lord's strengthening
+
+Not selected.
+Reason: 2 Tim 1:7-8, 12; 2:1; 3:5; 4:17 are Paul's words about the power of God and the Lord's strengthening; God does not speak in them.
+
+### U0902. Lovers of their own selves ... more than lovers of God (φίλαυτοι ... μᾶλλον ἢ φιλόθεοι), and love for the Lord's appearing
+
+Not selected.
+Reason: 2 Tim 3:2, 4; 4:8, 10 are Paul's words about disordered love and love for the Lord's appearing; God does not speak in them.
+
+### U0903. All forsook me, but the Lord stood by me (πάντες με ἐγκατέλιπον ... ὁ δὲ κύριός μοι παρέστη)
+
+Not selected.
+Reason: 2 Tim 1:15-16 and 4:10-11, 16-17 are Paul's account of those who forsook him and of the Lord who stood by him; God does not speak in them.
+
+### U0904. The Lord's rescue (ῥύομαι)
+
+Not selected.
+Reason: 2 Tim 3:11 and 4:17-18 are Paul's confession of the Lord's rescue, past and to come; God does not speak in them.
+
+### U0909. Self-control (σώφρων and its kin: σωφρονέω, σωφρονίζω, σωφρόνως)
+
+Not selected.
+Reason: Titus 1:8; 2:2, 4-6, 12 are Paul's charges of self-control and his word that God's grace trains believers; God does not speak in them.
+
+### U0910. The elder (πρεσβύτερος), the overseer (ἐπίσκοπος) as God's steward (θεοῦ οἰκονόμος)
+
+Not selected.
+Reason: Titus 1:5-9 is Paul's instruction on appointing elders as God's stewards; God does not speak in it.
+
+### U0911. The kindness (χρηστότης) and love for man (φιλανθρωπία) of God our Saviour
+
+Not selected.
+Reason: Titus 2:11 and 3:4 («ἡ χρηστότης καὶ ἡ φιλανθρωπία ἐπεφάνη τοῦ σωτῆρος ἡμῶν θεοῦ») are Paul's statement of what God has shown of Himself, spoken by a man about God, not God's own declaration.
+
+### U0913. The Lamb (τὸ ἀρνίον) standing as slain, who conquers
+
+Not selected.
+Reason: Rev 5:6-10; 17:14; 22:1 are the seer's vision and the new song of the living creatures and elders to the Lamb («Ἄξιος εἶ ... ὅτι ἐσφάγης»); the words are praise spoken to him, not God's statement of Himself.
+
+### U0914. True and false worship (προσκυνέω): "Worship God" (τῷ θεῷ προσκύνησον)
+
+Not selected.
+Reason: The passages are the worship of heaven and earth as the seer describes it (Rev 4:10; 5:13-14; 9:20; 13:4) and the words of angels (14:7 «Φοβήθητε τὸν θεὸν ... καὶ προσκυνήσατε τῷ ποιήσαντι τὸν οὐρανὸν καὶ τὴν γῆν»; 19:10 «τῷ θεῷ προσκύνησον»), who speak of God and are not God speaking.
+
+### U0915. The dragon (ὁ δράκων), the beast and the false prophet, counterfeit of God and the Lamb
+
+Not selected.
+Reason: Rev 12:9; 13:2-3, 11; 17:8 are the seer's vision and the angel's explanation of the dragon and the beasts; God does not speak in them.
+
+### U0916. The seal of God (ἡ σφραγὶς τοῦ θεοῦ) and his name on the foreheads, against the mark (τὸ χάραγμα) of the beast
+
+Not selected.
+Reason: Rev 7:3 is an angel's command to seal God's servants, and 13:16-17; 14:1; 22:4 are the seer's description of the seal, the name and the mark; God does not speak in them.
+
+### U0918. The exodus as the pattern of judgement and deliverance: "the song of Moses" (ἡ ᾠδὴ Μωϋσέως)
+
+Not selected.
+Reason: The passages are the plagues as the seer describes them (Rev 8:7-12; 16:2-13), the song the conquerors sing to God (15:3-4 «Μεγάλα καὶ θαυμαστὰ τὰ ἔργα σου»), and the naming of the city (11:8); the song is praise to God, not His own word.
+
+### U0919. "The words of the prophecy of this book" (οἱ λόγοι τῆς προφητείας τοῦ βιβλίου τούτου) and "the testimony of Jesus" (ἡ μαρτυρία Ἰησοῦ)
+
+Not selected.
+Reason: The concept is the book as the words of prophecy, to be read and kept (Rev 1:1-3; 19:10; 22:10, 18-19), in the words of John, the angel and the one who testifies; the warning of 22:18-19 concerns the book and is not a declaration of who God is or why He acts, and the speaker there is Jesus (22:16, 20), which would raise the class question of U0835 only for words about the book.
+
+### U0920. "Who is and who was and who is coming" (ὁ ὢν καὶ ὁ ἦν καὶ ὁ ἐρχόμενος); "Alpha and Omega, the first and the last"
+
+Selected.
+Passages: Rev 1:8 «Ἐγώ εἰμι τὸ Ἄλφα καὶ τὸ Ὦ, λέγει κύριος, ὁ θεός, ὁ ὢν καὶ ὁ ἦν καὶ ὁ ἐρχόμενος, ὁ παντοκράτωρ» ("I am the Alpha and the Omega, says the Lord, God, the one who is and who was and who is coming, the Almighty"); Rev 21:5-6 «Καὶ εἶπεν ὁ καθήμενος ἐπὶ τῷ θρόνῳ· Ἰδοὺ καινὰ ποιῶ πάντα ... Γέγοναν. ἐγὼ τὸ Ἄλφα καὶ τὸ Ὦ, ἡ ἀρχὴ καὶ τὸ τέλος. ἐγὼ τῷ διψῶντι δώσω ἐκ τῆς πηγῆς τοῦ ὕδατος τῆς ζωῆς δωρεάν» ("and the one seated on the throne said: Behold, I make all things new ... They have come to pass. I am the Alpha and the Omega, the beginning and the end. I will give to the one who thirsts from the spring of the water of life freely"). The name takes up Exod 3:14 (LXX «ἐγώ εἰμι ὁ ὤν») and Isa 44:6 «אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן» ("I am first and I am last"), YHWH's own words; Christ says the same of himself at Rev 1:17 «ἐγώ εἰμι ὁ πρῶτος καὶ ὁ ἔσχατος» and 22:13.
+Reason: The Lord God speaks in the first person and declares His name and who He is (λέγει κύριος, ὁ θεός), and the one on the throne declares what He does and will give; these are God's declarations of Himself and the proclamation of His name. Christ's use of the titles (1:17; 22:13) is left to the class question of U0835 and does not bear the selection.
