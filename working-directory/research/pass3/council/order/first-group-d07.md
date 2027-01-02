@@ -219,3 +219,120 @@ Reason: The concept is YHWH's word spoken directly to the people, in which He de
 Selected.
 Passages: Hag 2:7-8 «וְהִרְעַשְׁתִּי אֶת־כָּל־הַגּוֹיִם וּבָאוּ חֶמְדַּת כָּל־הַגּוֹיִם ... לִי הַכֶּסֶף וְלִי הַזָּהָב נְאֻם יְהוָה צְבָאוֹת», "and I will shake all the nations, and the treasure of all the nations shall come ... mine is the silver and mine is the gold, declares YHWH of hosts".
 Reason: The concept is YHWH's own word, in which He declares that the silver and the gold are His as the ground of the nations' treasure coming to His house.
+
+### U0473. "Yet once more I will shake the heavens and the earth": the shaking and the kingdom that cannot be shaken
+
+Selected.
+Passages: Hag 2:6-7 «כִּי כֹה אָמַר יְהוָה צְבָאוֹת עוֹד אַחַת מְעַט הִיא וַאֲנִי מַרְעִישׁ אֶת־הַשָּׁמַיִם וְאֶת־הָאָרֶץ ... וְהִרְעַשְׁתִּי אֶת־כָּל־הַגּוֹיִם», "for thus says YHWH of hosts: once more, it is a little while, and I am shaking the heavens and the earth ... and I will shake all the nations"; Hag 2:21 «אֲנִי מַרְעִישׁ אֶת־הַשָּׁמַיִם וְאֶת־הָאָרֶץ», "I am shaking the heavens and the earth"; Heb 12:26 «νῦν δὲ ἐπήγγελται λέγων· Ἔτι ἅπαξ ἐγὼ σείσω οὐ μόνον τὴν γῆν ἀλλὰ καὶ τὸν οὐρανόν», "but now he has promised, saying: yet once more I will shake not only the earth but also the heaven".
+Reason: The concept is YHWH's own first-person word of what He will do and to what end (Hag 2:6-9, 21-23), and Hebrews takes it up as the promise God Himself spoke; the reading of "once more" in Heb 12:27 is the writer's.
+
+### U0474. The overthrow of the kingdoms of the nations
+
+Selected.
+Passages: Hag 2:22 «וְהָפַכְתִּי כִּסֵּא מַמְלָכוֹת וְהִשְׁמַדְתִּי חֹזֶק מַמְלְכוֹת הַגּוֹיִם וְהָפַכְתִּי מֶרְכָּבָה וְרֹכְבֶיהָ», "and I will overthrow the throne of kingdoms, and I will destroy the strength of the kingdoms of the nations, and I will overthrow the chariot and its riders".
+Reason: The concept is one word of YHWH in the first person declaring His own act, spoken with its purpose in the choosing of Zerubbabel that follows (Hag 2:21-23); it names the act more than its ground, which is why it stands near the line.
+
+### U0476. The accuser rebuked
+
+Selected.
+Passages: Zech 3:2 «וַיֹּאמֶר יְהוָה אֶל־הַשָּׂטָן יִגְעַר יְהוָה בְּךָ הַשָּׂטָן וְיִגְעַר יְהוָה בְּךָ הַבֹּחֵר בִּירוּשָׁלִָם הֲלוֹא זֶה אוּד מֻצָּל מֵאֵשׁ», "and YHWH said to the accuser: YHWH rebuke you, accuser; YHWH who chooses Jerusalem rebuke you; is not this a brand plucked from the fire?"; Zech 3:4 «רְאֵה הֶעֱבַרְתִּי מֵעָלֶיךָ עֲוֺנֶךָ», "see, I have caused your iniquity to pass from you".
+Reason: The concept rests on YHWH's own rebuke, which gives His choice of Jerusalem and His plucking of the priest from the fire as the ground of His act, and on the word that removes the guilt.
+
+### U0477. The work of the hands under curse and blessing
+
+Selected.
+Passages: Hag 1:11 «וָאֶקְרָא חֹרֶב עַל־הָאָרֶץ ... וְעַל כָּל־יְגִיעַ כַּפָּיִם», "and I called a drought on the land ... and on all the labour of the hands"; Hag 2:17 «הִכֵּיתִי אֶתְכֶם בַּשִּׁדָּפוֹן וּבַיֵּרָקוֹן וּבַבָּרָד אֵת כָּל־מַעֲשֵׂה יְדֵיכֶם וְאֵין־אֶתְכֶם אֵלַי נְאֻם־יְהוָה», "I struck you with blight and with mildew and with hail, all the work of your hands, yet you did not turn to me, declares YHWH"; Hag 2:19 «מִן־הַיּוֹם הַזֶּה אֲבָרֵךְ», "from this day I will bless".
+Reason: Every passage is YHWH's word to the people in which He says that the curse and the blessing on their labour are His own acts, and why.
+
+### U0478. Blessing from this day
+
+Selected.
+Passages: Hag 2:18-19 «שִׂימוּ־נָא לְבַבְכֶם מִן־הַיּוֹם הַזֶּה וָמָעְלָה ... מִן־הַיּוֹם הַזֶּה אֲבָרֵךְ», "set your heart, now, from this day onward ... from this day I will bless".
+Reason: The concept is YHWH's own promise spoken directly to the people, set by Him against the curse He says He sent (2:16-17).
+
+### U0479. YHWH the giver of rain
+
+Undecided.
+Passages: Zech 8:12 «כִּי־זֶרַע הַשָּׁלוֹם ... וְהַשָּׁמַיִם יִתְּנוּ טַלָּם וְהִנְחַלְתִּי אֶת־שְׁאֵרִית הָעָם הַזֶּה אֶת־כָּל־אֵלֶּה», "for the seed of peace ... and the heavens shall give their dew, and I will cause the remnant of this people to inherit all these things"; Zech 10:1 «שַׁאֲלוּ מֵיְהוָה מָטָר ... יְהוָה עֹשֶׂה חֲזִיזִים», "ask rain of YHWH ... YHWH makes the storm clouds".
+Reason: For selection, the dew given again is YHWH's own first-person word (8:12), and the whole of Zech 9-14 is headed as "the burden of the word of YHWH" (9:1); against it, the passage that names the concept (10:1-2) is an exhortation that speaks of YHWH in the third person, as does 14:17, so that the concept rests as much on the prophet's voice as on God's.
+
+### U0480. Truth, justice and mercy required
+
+Selected.
+Passages: Zech 7:9-10 «כֹּה אָמַר יְהוָה צְבָאוֹת לֵאמֹר מִשְׁפַּט אֱמֶת שְׁפֹטוּ וְחֶסֶד וְרַחֲמִים עֲשׂוּ אִישׁ אֶת־אָחִיו», "thus says YHWH of hosts: judge true judgement, and do steadfast love and compassion each to his brother"; Zech 8:17 «וּשְׁבֻעַת שֶׁקֶר אַל־תֶּאֱהָבוּ כִּי אֶת־כָּל־אֵלֶּה אֲשֶׁר שָׂנֵאתִי נְאֻם־יְהוָה», "and do not love a false oath, for all these are what I hate, declares YHWH".
+Reason: The requirement is YHWH's word spoken directly to the people, and He grounds it in a declaration of Himself: these are the things He hates.
+
+### U0481. Fasting turned to feasting
+
+Selected.
+Passages: Zech 7:5 «אֱמֹר אֶל־כָּל־עַם הָאָרֶץ ... הֲצוֹם צַמְתֻּנִי אָנִי», "say to all the people of the land ... did you fast to me, to me?"; Zech 8:19 «כֹּה־אָמַר יְהוָה צְבָאוֹת צוֹם הָרְבִיעִי ... יִהְיֶה לְבֵית־יְהוּדָה לְשָׂשׂוֹן וּלְשִׂמְחָה ... וְהָאֱמֶת וְהַשָּׁלוֹם אֱהָבוּ», "thus says YHWH of hosts: the fast of the fourth month ... shall be to the house of Judah for gladness and joy ... so love truth and peace".
+Reason: Both halves of the concept are YHWH's word spoken directly to the people, questioning for whom they fasted and declaring what He will turn the fasts into.
+
+### U0482. The king who comes
+
+Undecided.
+Passages: Zech 9:9-10 «הִנֵּה מַלְכֵּךְ יָבוֹא לָךְ צַדִּיק וְנוֹשָׁע הוּא ... וְהִכְרַתִּי־רֶכֶב מֵאֶפְרַיִם וְסוּס מִירוּשָׁלִַם», "behold, your king comes to you, righteous and saved is he ... and I will cut off the chariot from Ephraim and the horse from Jerusalem".
+Reason: For selection, the announcement is YHWH's own word to Zion, as His first person in 9:10 shows, with His own act of cutting off chariot and horse; against it, what the words declare is the king, his character and his rule, and not who YHWH is or why He acts.
+
+### U0483. The pierced one, and the mourning over him
+
+Selected.
+Passages: Zech 12:10 «וְשָׁפַכְתִּי עַל־בֵּית דָּוִיד וְעַל יוֹשֵׁב יְרוּשָׁלִַם רוּחַ חֵן וְתַחֲנוּנִים וְהִבִּיטוּ אֵלַי אֵת אֲשֶׁר־דָּקָרוּ וְסָפְדוּ עָלָיו», "and I will pour out on the house of David and on the inhabitant of Jerusalem a spirit of grace and of supplications, and they shall look to me, whom they have pierced, and they shall mourn over him".
+Reason: The concept is YHWH's own first-person word, in which He states His act of pouring out the spirit and joins the pierced one to Himself ("to me").
+
+### U0484. The blood of the covenant, and the prisoners of hope
+
+Selected.
+Passages: Zech 9:11-12 «גַּם־אַתְּ בְּדַם־בְּרִיתֵךְ שִׁלַּחְתִּי אֲסִירַיִךְ מִבּוֹר אֵין מַיִם בּוֹ שׁוּבוּ לְבִצָּרוֹן אֲסִירֵי הַתִּקְוָה גַּם־הַיּוֹם מַגִּיד מִשְׁנֶה אָשִׁיב לָךְ», "you also, by the blood of your covenant I have sent out your prisoners from the pit in which there is no water; return to the stronghold, prisoners of hope; even today I declare that I will return double to you".
+Reason: The concept is YHWH's word spoken directly to Zion, in which He gives the blood of her covenant as the ground of His releasing her prisoners.
+
+### U0485. The Lord's coming to his temple
+
+Selected.
+Passages: Mal 3:1 «הִנְנִי שֹׁלֵחַ מַלְאָכִי וּפִנָּה־דֶרֶךְ לְפָנָי וּפִתְאֹם יָבוֹא אֶל־הֵיכָלוֹ הָאָדוֹן אֲשֶׁר־אַתֶּם מְבַקְשִׁים ... אָמַר יְהוָה צְבָאוֹת», "behold, I am sending my messenger, and he will clear the way before me, and suddenly the Lord whom you seek will come to his temple ... says YHWH of hosts"; Mal 3:5 «וְקָרַבְתִּי אֲלֵיכֶם לַמִּשְׁפָּט וְהָיִיתִי עֵד מְמַהֵר ... וְלֹא יְרֵאוּנִי אָמַר יְהוָה צְבָאוֹת», "and I will draw near to you for judgement, and I will be a swift witness ... and they do not fear me, says YHWH of hosts".
+Reason: The concept is YHWH's own answer to the question "where is the God of judgement?" (2:17), in which He declares His coming and its end, judgement.
+
+### U0486. Refining and purification
+
+Selected.
+Passages: Mal 3:2-3 «כִּי־הוּא כְּאֵשׁ מְצָרֵף וּכְבֹרִית מְכַבְּסִים וְיָשַׁב מְצָרֵף וּמְטַהֵר כֶּסֶף וְטִהַר אֶת־בְּנֵי־לֵוִי», "for he is like a refiner's fire and like fullers' lye, and he will sit as a refiner and purifier of silver, and he will purify the sons of Levi"; Zech 13:9 «וּצְרַפְתִּים כִּצְרֹף אֶת־הַכֶּסֶף ... הוּא יִקְרָא בִשְׁמִי וַאֲנִי אֶעֱנֶה אֹתוֹ אָמַרְתִּי עַמִּי הוּא וְהוּא יֹאמַר יְהוָה אֱלֹהָי», "and I will refine them as silver is refined ... he will call on my name and I will answer him; I will say, It is my people, and he will say, YHWH is my God".
+Reason: The refining is stated within YHWH's word of His coming (Mal 3:1-5) and in His own first person in Zechariah, where its end is the covenant declaration "my people ... YHWH my God".
+
+### U0487. The distinction between righteous and wicked
+
+Selected.
+Passages: Mal 3:17-18 «וְחָמַלְתִּי עֲלֵיהֶם כַּאֲשֶׁר יַחְמֹל אִישׁ עַל־בְּנוֹ הָעֹבֵד אֹתוֹ וְשַׁבְתֶּם וּרְאִיתֶם בֵּין צַדִּיק לְרָשָׁע», "and I will spare them as a man spares his son who serves him, and you shall again see the difference between righteous and wicked"; Mal 3:21 «בַּיּוֹם אֲשֶׁר אֲנִי עֹשֶׂה אָמַר יְהוָה צְבָאוֹת», "on the day that I am making, says YHWH of hosts".
+Reason: The concept is YHWH's own answer to the people's complaint (3:13-15), declaring what He will do on His day and to what end.
+
+### U0488. Serving God
+
+Selected.
+Passages: Mal 3:13-14 «חָזְקוּ עָלַי דִּבְרֵיכֶם אָמַר יְהוָה ... אֲמַרְתֶּם שָׁוְא עֲבֹד אֱלֹהִים», "your words have been strong against me, says YHWH ... you have said, It is vain to serve God"; Mal 3:17 «וְהָיוּ לִי אָמַר יְהוָה צְבָאוֹת לַיּוֹם אֲשֶׁר אֲנִי עֹשֶׂה סְגֻלָּה וְחָמַלְתִּי עֲלֵיהֶם כַּאֲשֶׁר יַחְמֹל אִישׁ עַל־בְּנוֹ הָעֹבֵד אֹתוֹ», "and they shall be mine, says YHWH of hosts, on the day that I am making, a treasured possession, and I will spare them as a man spares his son who serves him".
+Reason: The people's complaint is quoted by YHWH Himself, and His answer declares those who serve Him His own and His sparing of them as a father's.
+
+### U0489. Holiness and uncleanness, and how they pass
+
+Undecided.
+Passages: Hag 2:11 «כֹּה אָמַר יְהוָה צְבָאוֹת שְׁאַל־נָא אֶת־הַכֹּהֲנִים תּוֹרָה», "thus says YHWH of hosts: ask now the priests for instruction"; Hag 2:14 «כֵּן הָעָם־הַזֶּה וְכֵן־הַגּוֹי הַזֶּה לְפָנַי נְאֻם־יְהוָה וְכֵן כָּל־מַעֲשֵׂה יְדֵיהֶם וַאֲשֶׁר יַקְרִיבוּ שָׁם טָמֵא הוּא», "so is this people and so is this nation before me, declares YHWH, and so is all the work of their hands, and what they offer there is unclean".
+Reason: For selection, the question is put at YHWH's command and the ruling is turned on the people in His own word, "before me", which says why their offerings are unclean to Him; against it, the two rulings on which the concept rests are the priests' answers (2:12-13), and the concept is the law of how holiness and uncleanness pass, not a declaration of who He is.
+
+### U0490. The one sent by YHWH of hosts
+
+Undecided.
+Passages: Zech 2:12-13 «כִּי כֹה אָמַר יְהוָה צְבָאוֹת אַחַר כָּבוֹד שְׁלָחַנִי אֶל־הַגּוֹיִם ... וִידַעְתֶּם כִּי־יְהוָה צְבָאוֹת שְׁלָחָנִי», "for thus says YHWH of hosts: after glory he has sent me to the nations ... and you shall know that YHWH of hosts has sent me"; Zech 4:9 «וְיָדַעְתָּ כִּי־יְהוָה צְבָאוֹת שְׁלָחַנִי אֲלֵיכֶם», "and you shall know that YHWH of hosts has sent me to you".
+Reason: For selection, the refrain stands inside YHWH's oracles and ties the knowledge of the one sent to the fulfilment of YHWH's word (2:13-15; 6:15); against it, the speaker of "has sent me" is one sent by YHWH of hosts and distinct from Him in the wording, whom the text does not identify, so that the words declare the sending of a messenger rather than God's own self-declaration.
+
+### U0491. The turning about
+
+Not selected.
+Reason: The reversal is narrated in the passive in Esther (Esth 9:1, 22), which names no speaker from God and no agent.
+
+### U0492. The plan returned on the planner's head
+
+Not selected.
+Reason: The passages are Esther's narrative and the king's letter as the narrator reports it (Esth 5:14; 7:10; 9:25), not God's word.
+
+### U0493. Mourning turned to joy
+
+Not selected.
+Reason: The passages are Esther's narrative of the Jews' mourning and joy (Esth 4:1-3, 16; 8:16-17; 9:17-22), not God's word.
