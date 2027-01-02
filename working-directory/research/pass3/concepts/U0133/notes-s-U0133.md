@@ -32,3 +32,17 @@ I prayed that God's name be hallowed in this work, and asked for wisdom to read 
 - **Facts.** Judg, Deut, Exod, Num, 2Chr, Ps: 10 signatures by distinct analysts. Josh: 10 signatures but 9 analysts (s-U0106 and s-U0801 are both A06); I signed it as s-U0021 and do not sign again. The reference of facts lets Joshua (-1406 to -1003) and Judges (from -1050) overlap, so every place that gives a direction between them is marked in the record.
 - **Scratch by-products:** /home/user/scratch/study-12/u0133_sids.txt, u0133_mx.txt. (An unquoted ">" in a shell call once made empty files named L0-L4 in the scratch folder; I deleted them. Nothing in the repository was touched.)
 
+## Stage 3: judging and writing
+
+- **Tests.** A (named: leaving / not driving out, with the purpose of testing, in the same passage), B (described in other words), C (later Scripture taking up an A or B passage, in wording that points to it). Applied to every passage read.
+- **Counted: 4 passages**, all in Judges and all held by Judg.P3.CON09: Judg 2:20-22 (Judg.2.20a, A), 2:23 (Judg.2.23a, counted with a qualification: it fails A as stated alone; recorded), 3:1-2 (Judg.3.1a, A), 3:3-4 (Judg.3.3a, A). No passage meets B or C; no later Scripture takes the concept up. So no concept link is queued.
+- **Examined and not admitted:** Judg 3:5-6; 2:1-3; 6:39; 7:4 (excluded by the entry); Josh 13:1-6; 23:12-13; Exod 23:29-30; Deut 7:22; Num 33:55; Ps 106:34-36 (placed by content, 106:47, not by the position of the book; its place is not used); 1 Kgs 9:20-21; 2 Chr 8:7-8; Neh 9:24; 2 Chr 32:31; Exod 16:4; 20:20; Deut 8:2, 16; 13:4 (U0158).
+- **Quotation checks:** every Hebrew quotation (split at " / " and "...") found in plain.md by qchk4.py; every Greek quotation found in the CCAT text by qlxx.py; every Aramaic quotation found in the Targum files. One Hebrew letter typed into a Greek word in a draft queue line was caught by a script check before appending and corrected.
+- **Facts:** no fact signed. Josh has 9 distinct analysts and I signed it as s-U0021, so the places resting on Joshua's order before Judges are marked unverified in the record (section 7) and handed on (item 5).
+- **Handed on:** 5 items (handed-on.jsonl).
+- **Queued:** 2 lines in judges/queue.jsonl (divergent readings at Judg.2.20a and Judg.3.1a). No link added, removed or corrected.
+- **Memory:** none used.
+
+## Prayer at the close
+
+I gave thanks to God for his word and for the work given, asked that what is wrong in it be corrected and what is right serve his truth, and that his people keep his way and obey his commands, in the name of Jesus.
