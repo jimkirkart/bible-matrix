@@ -115,3 +115,56 @@ H01-H05 are sound. H01 states rightly that the phrase with כבשׁ stands only 
 The 14 concept links answer the 14 counted passages that the merged record does not hold; each span stands in the edition. Q01 (a Pass 3 ruling on Deut.15.12b>L0 and L1, which have none in the Deuteronomy link record) is sound. Q02 (Jer 37:8 → 34:22, within the book) joins a run of shared words at both ends. Q03 (Jer 34:17, 20 → Deut 28:25-26) joins the two consecutive curses of Deut 28:25-26 in their words; the Jeremiah analyst holds the same for Jer 16:4 (Jer.P3.L.064), so the proposal is sound as a proposal, though each curse is also one of Jeremiah's own recurring formulas (d07 R1), which the analyst will weigh. Q05-Q08 (the Greek of Jer 41, the Ketiv and Qere of Jer 34:11 and Exod 21:8, the number of 2 Chr 28:8) each stand in the texts as quoted. Q04 is corrected above.
 
 **Count for U0407: corrections 2; readings added 0; register entries 2.**
+
+## U0170. The brother: the fellow Israelite, not to be oppressed or enslaved
+
+**What I read.** The entry (concept-list section 70, with its open disagreements and contained units U0153, U0171, U0172), and the entry of U0593, which names U0170 as related; `concepts/U0170/record.md`, `notes-s-U0170.md` and `handed-on.jsonl` (H01-H06) in full; the 52 queue lines of phase "concept study U0170" in 15 queue files. In Hebrew with context: every counted passage (P01-P50), and Gen 37:26-28; Ps 50:16-20; Neh 5:14-19; Mal 1:6; 3:6; Isa 51:2; Deut 32:6; Zech 8:17. Acts 3:22-23; 7:23-38 and 1 John 3:16-18 in the SBLGNT. The Pass 3 link records of every link the record names, among them 2Chr.19.8a>L0, Acts.3.22a>L0, Jer.P3.L.053, L.182, Lev.P3.link.r46, Ezek.11.14a>L0, Neh.5.12a>L0, Obad.1.10a>L6, L7, Amos.P3.link.a5, Deut.L.new.6, 48, 53, Mal.L.a4, Neh.L.new.9, Obad.P3.L.new05 and 1John.P3.link.c7. Decisions d09, section 39. The reference of facts for the fifteen books, with their signatures.
+
+Every Hebrew and Greek quotation stands in the edition as quoted, pointed as the edition points it; the Ketiv and Qere of Neh 5:7 and 5:9 are marked. The study's claim that "brother" with בשׂר stands in one verse only at Gen 37:27 and Neh 5:5 holds. The twelve Deuteronomy matrix links of Q03 have no Pass 3 record, as the study says; the links it calls removed are removed. The study signed Obadiah and Malachi, and names the books it had signed under earlier names; none is signed twice.
+
+### Plainly wrong (corrected)
+
+1. **P41 (2 Chr 28:12-13) counted under a test it does not meet in its own words.** The heads of Ephraim speak; the brothers are named by Oded and the narrator. Recorded as such, with the ground on which it stands (the account of 28:8-15). Its separate link goes to the register (rv2-d02-007).
+2. **P48 (Neh 5:9-11), the same.** «אַחַי» in 5:10 are Nehemiah's own, among the lenders, as the record itself says of 5:14. The passage is counted rightly as Nehemiah's rebuke continued after «אֶת־אֲחֵיכֶם» (5:8) (d07 R3); the ground is now recorded.
+3. **P49 (Neh 5:12-13), the same.** The nobles' answer and the oath name no brother. Recorded as such; its separate link goes to the register with P41 (rv2-d02-007).
+4. **Q01, a link queued on a reading the study keeps open** (Neh 5:5 → Gen 37:27, D08). Corrected to an observation until decided (d10 rule 3). A correcting line was appended to `nehemiah/queue.jsonl`. The study had not handed the reading on, so it is in the register (rv2-d02-008).
+5. **Q02, the same** (Zech 7:10 → Lev 19:17, D09). Zechariah's own 8:17 has the clause with «רֵעֵהוּ». A correcting line was appended to `zechariah/queue.jsonl`, and the matter is in the register (rv2-d02-009).
+6. **Deut 15:7 and 1 John 3:17 called a held link without the council's decision.** The standing council decided that the two are joined by an observation and "no link joins them" (d09, section 39; the entry of U0593). The record states the 1 John link record three times (P14, section 5, H05) and leans on it in H05 without naming that decision. Notes were added at each place. The conflict between the decision and the link record goes to the register (rv2-d02-010).
+
+### Left open by the text (readings added)
+
+1. **Mal 2:10, the one father.** Finding 2 reads «אָב אֶחָד» as God ("the one Father and Creator"). The other reading was added with its support: the father of the people, Jacob or Abraham («בְּרִית אֲבֹתֵינוּ» in the same verse; Isa 51:2; Mal 3:6). The count of P44 does not depend on it. This agrees with the reading of the same verse added to U0001 in this review.
+
+### Other findings (dispute register)
+
+- rv2-d02-007: 2 Chr 28:12-13 and Neh 5:12-13 counted and linked as passages of their own (with rv2-d02-006).
+- rv2-d02-008: Neh 5:5 and Gen 37:27, a link or an observation.
+- rv2-d02-009: Zech 7:10 and Lev 19:17, a link or an observation.
+- rv2-d02-010: Deut 15:7 and 1 John 3:17, the council's decision and the link record.
+- rv2-d02-011: Ps 50:20 set apart on one of two readings, not handed on.
+
+### The matters the study handed on
+
+H01-H06 are sound in what they state, and each keeps its options with support. H01 (Edom) rightly sets the entry's Includes of Deut 23:8 against its Excludes of the foreigner and does not close the matter. H02 and H03 (U0153 and U0171 beneath U0170) and H04 (U0172's Books) each rest on the text's own words, and H03 rightly notes that the levirate's brothers are blood kin, which the entry excludes. H06 (the range "Deut 15:2-12", which holds 15:4-6 without the brother, and the Books) is a matter for the list. H05 is sound as a question, but its first option leans in part on a relation the council has ruled an observation (correction 6), and U0593 belongs among the units of its second option. What the study did not hand on are three readings it kept open, D01, D08 and D09. They are now in the register (rv2-d02-008, -009, -011), as d10 rule 5 provides.
+
+### The other queue lines
+
+The 44 concept links answer the 44 counted passages that no merged record holds; each span stands in the edition. Two of them, on 2Chr.28.12a and Neh.5.12a, await rv2-d02-007. Q03 (a ruling on the twelve unruled Deuteronomy matrix links, two pointing to later texts and three duplicating Deut.L.new.47, 48 and 53) is sound. Q04-Q08 (the Greek of Ezek 18:18, Mic 7:2, Isa 66:5, Lev 25:14; the Ketiv and Qere of Neh 5:7, 9) each stand in the texts as quoted and choose no reading. Q01 and Q02 are corrected above.
+
+**Count for U0170: corrections 6; readings added 1; register entries 5.**
+
+---
+
+## Summary
+
+| Study | Corrections | Readings added | Register entries |
+|---|---|---|---|
+| U0185 | 5 | 1 | 2 (rv2-d02-001, -002) |
+| U0001 | 4 | 1 | 2 (rv2-d02-003, -004) |
+| U0407 | 2 | 0 | 2 (rv2-d02-005, -006) |
+| U0170 | 6 | 1 | 5 (rv2-d02-007 to -011) |
+| **All four** | **17** | **3** | **11** |
+
+Queue lines appended in this review, phase "review 2 of the concept studies": psalms 2, 1-timothy 1, 2-corinthians 1, jeremiah 1, nehemiah 1, zechariah 1.
+
+**The most serious finding.** In U0001 the study left three passages uncounted because the dates of their books had few signatures in the reference of facts. It also stated five Pass 3 links otherwise than the link records hold them. The first would have kept passages that bear on the concept out of the study on a ground the instructions do not give. The second is the lapse the first review named first. Of the same weight, and repeated in two studies (U0407 Q04; U0170 Q01, Q02), is the asking for links on readings that the study itself keeps open, against d10 rule 3. In U0170 the study also called a relation a held link without naming that the standing council had ruled it an observation (d09, section 39). That conflict between a council decision and a link record is now before the council (rv2-d02-010).

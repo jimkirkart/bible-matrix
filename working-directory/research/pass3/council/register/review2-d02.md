@@ -66,3 +66,53 @@ Each entry gives the study, the passages, the matter, each option with its suppo
   1. Keep the link. Support: the heads' refusal is the account's turning point between Oded's call (28:11) and the release (28:14), and gives the same ground, YHWH's anger and guilt (28:13 with 28:11); it calls for release in effect.
   2. Count it with 28:9-15 as the setting of the release, without a concept link of its own. Support: the specification links a concept only where the passage itself shows it; the heads speak of not receiving captives, not of freeing them; decisions-review1-d01, rule 4 (the context of a passage is not a basis).
 - **What would settle it.** The council's application of d01 rule 4 and d07 R3 to a speech within an account whose other speeches name the concept.
+
+### rv2-d02-007. U0170: 2 Chr 28:12-13 and Neh 5:12-13 counted and linked as passages of their own
+
+- **Study.** U0170, The brother: the fellow Israelite, not to be oppressed or enslaved. Record section 2, P41 and P49 (corrected in this review to say that they do not meet the test in their own words); the queue lines of phase "concept study U0170" on 2Chr.28.12a and Neh.5.12a.
+- **Passages.** 2 Chr 28:8, 11 («מֵאֲחֵיהֶם»; «הָשִׁיבוּ הַשִּׁבְיָה אֲשֶׁר שְׁבִיתֶם מֵאֲחֵיכֶם»); 28:13 (the heads of Ephraim: «לֹא־תָבִיאוּ אֶת־הַשִּׁבְיָה הֵנָּה»); 28:15 («אֵצֶל אֲחֵיהֶם»). Neh 5:8 («וְגַם־אַתֶּם תִּמְכְּרוּ אֶת־אֲחֵיכֶם»); 5:12 (the nobles: «נָשִׁיב וּמֵהֶם לֹא נְבַקֵּשׁ»); 5:13 («וַיַּעַשׂ הָעָם כַּדָּבָר הַזֶּה»).
+- **Matter.** The study's test asks that the text name a fellow Israelite "brother". Neither passage does. Each is another speaker's answer within an account whose other verses name the brothers, so d07 R3's rule for a verse within a speech does not reach it. The study queues a concept link on each, beside the links on 28:5a, 28:9a, 28:14a and on 5:1a, 5:6a, 5:9a. This is the same question as rv2-d02-006 (U0407, 2 Chr 28:12-13), and the two should be decided together.
+- **Options.**
+  1. Keep the links. Support: each passage turns the account toward the release of the ones named brothers (the refusal of the captives; the promise to restore), and d07 R3 admits a passage that "shows it in the account".
+  2. Count them with the accounts (2 Chr 28:8-15; Neh 5:1-13) without concept links of their own. Support: R3 asks that the passage's "own wording" name, describe or show the concept; decisions-review1-d01, rule 4 (context is not a basis); the study's own test.
+- **What would settle it.** The council's application of d07 R3 and d01 rule 4 to a speech within an account whose other speeches name the concept (with rv2-d02-006).
+
+### rv2-d02-008. U0170: Neh 5:5 and Gen 37:27, a link or an observation
+
+- **Study.** U0170. Record section 1, finding 7; section 5 (table); section 7, D08; section 9, Q01 (corrected in this review to an observation until decided). The study did not hand the matter on.
+- **Passages.** Neh 5:5 «וְעַתָּה כִּבְשַׂר אַחֵינוּ בְּשָׂרֵנוּ כִּבְנֵיהֶם בָּנֵינוּ»; 5:8 «וְגַם־אַתֶּם תִּמְכְּרוּ אֶת־אֲחֵיכֶם»; Gen 37:27 «לְכוּ וְנִמְכְּרֶנּוּ לַיִּשְׁמְעֵאלִים ... כִּי־אָחִינוּ בְשָׂרֵנוּ הוּא»; Gen 29:14 and 2 Sam 19:13 (the idiom of bone and flesh).
+- **Matter.** Whether Neh 5:5 takes up Gen 37:27. A search of the compact text confirms the study: "brother" with בשׂר in one verse stands only in Gen 37:27 and Neh 5:5, and מָכַר is in both settings. Against it: the words in Neh 5:5 are the people's complaint, not Nehemiah's; the sale in Neh 5:8 is the nobles' sale of their brothers, and in 5:5 the people bring their own children into bondage («כֹבְשִׁים אֶת־בָּנֵינוּ וְאֶת־בְּנֹתֵינוּ לַעֲבָדִים»), where Gen 37:27 is the sale of one brother by the others; kinship "flesh" is a common way of speech.
+- **Options.**
+  1. A link (allusion), Neh 5:5 → Gen 37:27. Support: the rare pairing of "our brother(s)" with "our flesh" at these two places alone, in a setting of sale (d10 rule 1: shared wording found at the two places alone, borne on the same matter); the study's reading favours this.
+  2. An observation. Support: the pairing of kin with flesh is idiomatic («עַצְמִי וּבְשָׂרִי», Gen 29:14; 2 Sam 19:13); nothing else in Neh 5 points to Joseph; d07 R1 (a shared referent or idiom is an observation).
+- **What would settle it.** The Nehemiah analyst's reading in the recursive re-reading, with the expression study of "flesh" as kinship.
+
+### rv2-d02-009. U0170: Zech 7:10 and Lev 19:17, a link or an observation
+
+- **Study.** U0170. Record section 2, P43; section 5 (table); section 7, D09; section 9, Q02 (corrected in this review to an observation until decided). The study did not hand the matter on.
+- **Passages.** Zech 7:10 «וְרָעַת אִישׁ אָחִיו אַל־תַּחְשְׁבוּ בִּלְבַבְכֶם»; 8:17 «וְאִישׁ אֶת־רָעַת רֵעֵהוּ אַל־תַּחְשְׁבוּ בִּלְבַבְכֶם»; Lev 19:17 «לֹא־תִשְׂנָא אֶת־אָחִיךָ בִּלְבָבֶךָ».
+- **Matter.** Whether Zech 7:10 takes up Lev 19:17. The shared words are "brother" and "in the heart", in different constructions (חשׁב רָעָה against שׂנא). Zechariah has the same clause with «רֵעֵהוּ» in 8:17, which shows the clause is his own (d07 R1: a pattern within one author's usage shows his usage).
+- **Options.**
+  1. A link (allusion). Support: the hidden hostility toward the brother, in a summary of the law's demands (7:9-10); the study's reading.
+  2. An observation. Support: Zech 8:17; the verbs differ; d10 rules 1 and 4; d07 R1.
+- **What would settle it.** The Zechariah analyst's reading in the recursive re-reading.
+
+### rv2-d02-010. U0170: Deut 15:7 and 1 John 3:17, the council's decision and the link record
+
+- **Study.** U0170. Record section 2, P14; section 5 (table); section 10, H05 (each now noted in this review).
+- **Passages.** Deut 15:7 «לֹא תְאַמֵּץ אֶת־לְבָבְךָ וְלֹא תִקְפֹּץ אֶת־יָדְךָ מֵאָחִיךָ הָאֶבְיוֹן»; 1 John 3:17 «θεωρῇ τὸν ἀδελφὸν αὐτοῦ χρείαν ἔχοντα καὶ κλείσῃ τὰ σπλάγχνα αὐτοῦ ἀπ’ αὐτοῦ».
+- **Matter.** The standing council decided that the likeness of the two "is recorded as an observation; 1 John does not cite Deuteronomy, and no link joins them" (decisions d09, section 39), and the entry of U0593 says so. The 1 John link record holds the relation as a completed allusion (1John.P3.link.c7, 1John.3.16a>L2). The study calls it "held" three times and rests part of H05 on it, without naming the council's decision. The record is now noted; the conflict between the decision and the link record is not the reviewer's to settle.
+- **Options.**
+  1. The council's decision stands: a line asks the 1 John analyst to record 1John.3.16a>L2 as an observation. Support: d09 section 39; the shared words are the brother in need and the shutting, with σπλάγχνα for לֵבָב/יָד.
+  2. The link record stands, and the council's sentence is revised. Support: the 1 John analyst's justification (the same act of shutting, «from your brother the needy»; the Greek ἀπὸ τοῦ ἀδελφοῦ ... ἐπιδεομένου).
+- **What would settle it.** A decision of the standing council on its own section 39 in the light of the link record.
+
+### rv2-d02-011. U0170: Ps 50:20 set apart on one of two readings, not handed on
+
+- **Study.** U0170. Record section 2 ("Read and set apart"); section 7, D01.
+- **Passages.** Ps 50:20 «תֵּשֵׁב בְּאָחִיךָ תְדַבֵּר בְּבֶן־אִמְּךָ תִּתֶּן־דֹּפִי»; 50:16 «וְלָרָשָׁע אָמַר אֱלֹהִים ... וַתִּשָּׂא בְרִיתִי עֲלֵי־פִיךָ».
+- **Matter.** The study records two readings of "your brother" (blood kin; the fellow member of the covenant people), sets the passage apart on the first, and does not hand the matter on. If the second holds, the verse meets test (c) (a rebuke of wrong done to a brother). The points of the first review and d10 rule 5 ask that a matter left open be handed on, and d04 R4 asks that passages with the same elements go the same way (compare Jer 9:3, counted on the reading of the fellow Israelite while kinship is "not excluded", D02).
+- **Options.**
+  1. Set apart. Support: the parallel «בְּבֶן־אִמְּךָ» names a mother's son.
+  2. Count, test (c). Support: the one rebuked is the covenant-breaker of 50:16, and "your mother's son" intensifies, as the study allows; Jer 9:3 and Mic 7:2-6 are counted with kin in the same setting.
+- **What would settle it.** The council's reading, with the word study of אָח; the Psalm's placement (heading «מִזְמוֹר לְאָסָף», 50:1) would then be needed for its order.
