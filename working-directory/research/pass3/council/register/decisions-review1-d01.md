@@ -84,3 +84,70 @@ Each rule is stated once, with its reason from the Pass 3 instructions, and appl
 - **Recommended decision (for jim).** Option 2, in part (rule 4). The fifth group of the Includes, "the disclosure of who the one Judge is", should be recorded as relations of U0535 to U0217, U0787 and U0739 and counted there. That group is Isa 42:1-4 with Matt 12:18-21; John 5:22-30; 8:15-16, 50; Acts 10:42; 17:31. Its bearing on divergent reading (c), the Judge of Jas 5:9, should be recorded there. Two passages the register names stay where the study has them. John 12:47-50 stays under the first test, because it joins the Father's commandment to the word that judges (12:48-49). Luke 6:37-42 stays under the second test with Matt 7:1-5, because the passive «καὶ οὐ μὴ κριθῆτε» leaves the judging of the one who judges to God, as the study reads Matt 7:1.
 - **Reason.** The entry names God alone as giver of the law and judge, "so that a man who judges his brother takes God's place" (Jas 4:11-12). None of the fifth group joins the law to the judging, or draws from the one Judge a limit on men's judging. They meet none of the study's four tests, and the record says of them "Overlaps U0217". What they say bears on who the Judge of Jas 5:9 is, which the record keeps open.
 - **Changed.** `concepts/U0535/record.md`: note at the Includes of section 1, marked for jim and not applied. No queue line: no queued line depends on these passages.
+
+---
+
+## Register review1-d12 (member d12; studies U0021, U0305, U0177, U0345)
+
+### rv1-d12-001. U0021: the concept link queued on Num.18.1a (Num 18:1-5)
+
+- **Decision.** Option 3 (rule 4). The link on Num 18:1-5 is withdrawn, and Num 18:1-5 is recorded as the context of passages 3-5. The link on Num.18.6a (18:6-7) stands.
+- **Reason.** Num 18:1-5 names the guilt and the charge of the sanctuary. It names no portion, no inheritance and no gift. The study's basis is "context", which is not one of the specification's bases. The text joins the gifts to the service in words of its own, «עֲבֹדַת מַתָּנָה» (18:7) and «חֵלֶף עֲבֹדָתָם» (18:21, 31), and those verses already carry links.
+- **Changed.** `concepts/U0021/record.md`: note at passage 3. Queue: `numbers/queue.jsonl`, one line on Num.18.1a.
+
+### rv1-d12-002. U0021: the proposed link Neh 12:47 → Num 18:26-28
+
+- **Decision.** Option 2 (rule 2). The relation is recorded as an observation, not a link.
+- **Reason.** The two ends share the parties (the Levites; the sons of Aaron and Aaron the priest) and the root קדש («מַקְדִּשִׁים» / «מִקְדְּשׁוֹ»). Neh 12:47 names neither the tithe nor the tithe of the tithe. The order of giving is perceived from the content, and the study's own line says "the wording shares only the persons". Nehemiah's taking up of Num 18:26 is held where its words stand, at Neh 10:39 «מַעֲשַׂר הַמַּעֲשֵׂר» (Neh.10.39a>L0).
+- **Changed.** `concepts/U0021/record.md`: note at section 7 (items 15 and 17). Queue: `nehemiah/queue.jsonl`, one line on Neh.12.44a.
+
+### rv1-d12-003. U0021: the proposed link 1 Cor 9:13 → Deut 18:1 and Num 18:8-10, and whether Paul speaks of Israel's altar
+
+- **Decision.** The link is decided: option 2 (rule 2), recorded as an observation. The referent of 9:13 is not closed (rule 1). Whether Paul speaks of Israel's altar or of temple service generally is recorded as a divergent reading and handed on with the study's item 1.
+- **Reason.** The words shared at both ends are the verb of eating. «θυσιαστήριον» stands in LXX Num 18:5, 7, but in no phrase that Paul repeats. Paul appeals to common knowledge («οὐκ οἴδατε»), as 9:7 appeals to the soldier and the shepherd, and he cites no text. Both readings of the referent have wording. For Israel's altar: 1 Cor 10:18 names Israel's altar, and 9:8-9 cites the law of Moses. For temple service generally: the setting of chapters 8-10 is food in idol temples, and «τὰ ἱερὰ» names no God. Which of the two holds decides whether the passage belongs to the concept.
+- **Changed.** `concepts/U0021/record.md`: notes at section 7 and at passage 30; divergent reading 12 added in section 8. `handed-on.jsonl`: item 7. Queue: `1-corinthians/queue.jsonl`, one line on 1Cor.9.12a (the link to be an observation; the concept link waits on item 7).
+
+### rv1-d12-004. U0305: passages of harlotry without the husband
+
+- **Decision.** Option 2, with option 3's double count (rule 5). The passages marked "Harlotry" that do not show the wife's side are linked to U0306 only. They are counted apart, as passages of the contained U0306 that reach U0305 through the containment. Four are kept in U0305 because their own words, or the passage the text sets them in, show the wife's side: Hos 4:12 («מִתַּחַת אֱלֹהֵיהֶם», the idiom of Num 5:19-20), Hos 6:7, 10 («בָּגְדוּ בִי», the wife's treachery, as the record reads Hos 5:7), and Jer 2:20-25 (in one oracle with the bride of 2:2 and the divorce of 3:1). Ezek 16:15-29 also stays, because it stands within the allegory that names the marriage. The New Testament μοιχαλίς passages stay as the record has them, with D10 open.
+- **Reason.** The record's section 5 says of these passages "where he is not, they are U0306 only". Its count and its queued links contradicted that. The specification links a passage only where it shows the concept itself. U0306 is a concept of its own, contained in U0305. A second link would double the placement, and the containment already carries the relation.
+- **Changed.** `concepts/U0305/record.md`: note at "Count" in section 2 (87 passages of U0305 in their own right; 26 of the contained U0306, listed). Queue: 23 lines withdrawing the U0305 link, each asking that U0306 hold the passage: 1-chronicles 1, 2-chronicles 2, deuteronomy 1, exodus 1, ezekiel 2, hosea 4, judges 3, leviticus 3, micah 1, numbers 3, psalms 2.
+
+### rv1-d12-005. U0305: passage 91 (Rev 21:2, 9-10), a disclosure stated as the text's where the record keeps it open
+
+- **Decision.** Option 2 (rules 1 and 6). The sentence is restated. As disclosure the record keeps only what the later wording takes up: the adorned bride of Isa 61:10 (Rev 21:2), the bride named "the holy city Jerusalem" (Rev 21:9-10), and Isa 54:1 cited of the Jerusalem above (Gal 4:27). The identification of the city as the wife of Isa 54:5 and 62:4-5, with the Lamb as her husband, stays reading D12 (a), in M2.
+- **Reason.** Revelation does not cite Isa 54:5 or 62:4-5. In Isa 61:10 the one adorned is the speaker, and the speaker is not named the city. The record's own D12 keeps the question open, and a record may not state as disclosure what its own readings leave open.
+- **Changed.** `concepts/U0305/record.md`: note at passage 91. No queue line: the concept links queued on Rev.21.1a and Rev.21.9a rest on "taken up" and are not affected.
+
+### rv1-d12-006. U0177: what Matt 5:33-37 and Jas 5:12 disclose of the law of oaths and vows
+
+- **Decision.** Applied in part (rules 6 and 1). The record now states apart what the first hearers of Lev 19:12, Num 30:3 and Deut 23:22-24 could understand, and what Matt 5:33-37, 23:16-22 and Jas 5:12 do with those texts, in their own words. Whether that is a disclosure of the law's meaning (option 1) or a new command beside it (option 2) is recorded as divergent reading 6 and handed on.
+- **Reason.** The brief requires the two to be kept apart, and the record lacked it. Matt 5:17 and 23:22 give ground for option 1. «ἐγὼ δὲ λέγω ὑμῖν» set against «ἐρρέθη», with «μὴ ὀμόσαι ὅλως», gives ground for option 2. The text does not decide.
+- **Changed.** `concepts/U0177/record.md`: note at section 1, item 5; divergent reading 6 added in section 8. `handed-on.jsonl`: item 6. No queue line.
+
+### rv1-d12-007. U0177: Gideon's oath (Judg 8:19), an oath that binds or a manner of speech (for the list)
+
+- **Recommended decision (for jim).** Option 2. Judg 8:19 should move to the oaths as a manner of speech and be removed from the Includes of entry 61.
+- **Reason.** «לוּ הַחֲיִתֶם אוֹתָם לֹא הָרַגְתִּי אֶתְכֶם» is a condition contrary to fact, failed before the oath is spoken. It binds Gideon to nothing he then does or leaves undone. It asserts why the kings must die. It has the form of 1 Sam 25:34 («חַי־יְהוָה ... כִּי לוּלֵי ...»), which the record sets among the oaths as a manner of speech. The entry's exclusion is to be applied alike.
+- **Changed.** `concepts/U0177/record.md`: note at passage 19, marked for jim and not applied. No queue line.
+
+### rv1-d12-008. U0345: Dan 4:27 counted while Isa 14:12-15 and Ezek 28:2 are set aside as the pride of persons
+
+- **Decision.** Option 2 (rule 4, and the entry's exclusion applied alike). Dan 4:27 is not counted. It is set with the pride of persons, related (U0349), as Isa 14:12-15 and Ezek 28:2 are. Its title «בָּבֶל רַבְּתָא», which Rev 14:8 takes up, stays recorded, and the link Rev.14.8a>L2 is not affected. Dan 5:24-6:1 stays counted. The proposal of M3 (b) to add Dan 4:27 to the Includes is recommended against, for jim.
+- **Reason.** In Dan 4:27-34 the boast is the king's («דִּי־אֲנָה בֱנַיְתַהּ ... בִּתְקַף חִסְנִי»), and so are the word of judgement («מַלְכוּתָה עֲדָת מִנָּךְ») and the humbling («יָכִל לְהַשְׁפָּלָה»). The city stands, and the kingdom is restored to him (4:33). The city is the object of the boast. It neither boasts nor falls. Option 3, counting both, would set aside the entry's exclusion, which the study applies rightly to Isa 14 and Ezek 28.
+- **Changed.** `concepts/U0345/record.md`: note at passage 53. Queue: `daniel/queue.jsonl`, one line on Dan.4.25a. The list is not changed.
+
+### rv1-d12-009. U0345: what Revelation discloses of the oracles against Babylon
+
+- **Decision.** Applied in part (rules 6 and 1). The record now states apart what the first hearers could understand (the Chaldean city, taken by the Medes) and what Revelation does, in its own words. Whether that discloses the reach of the oracles (option 1) or takes up their words for the city it names by a figure (option 2) is recorded as divergent reading 7 and handed on as U0345.M4, with M1.
+- **Reason.** The brief requires the first hearers' understanding and the later take-up to be kept apart. Revelation gives the oracles' words to a fall still to come (Rev 18:21 with Jer 51:63-64), which supports option 1. It also names its city «μυστήριον» (17:5) and does not say that the oracles meant it, which supports option 2. The text does not decide.
+- **Changed.** `concepts/U0345/record.md`: note at section 7; divergent reading 7 added in section 8. `handed-on.jsonl`: U0345.M4. No queue line.
+
+---
+
+## Summary
+
+- Entries decided: review1-d05, 7; review1-d09, 3; review1-d12, 9; in all 19.
+- For jim (recommended, not applied): rv1-d09-001 (U0801), rv1-d09-003 (U0535), rv1-d12-007 (U0177, Judg 8:19); and, within rv1-d12-008, the proposal of U0345.M3 (b) to add Dan 4:27 to the Includes.
+- Handed on to the standing council: HO-U0013-12 (Prov 2:17), HO-U0013-13 (Judg 2:1), U0021 item 7 (1 Cor 9:13), U0177 item 6 (Matt 5:33-37 and the law), U0345.M4 (Revelation and the oracles against Babylon).
+- Queue lines appended: 36 (nehemiah 2, leviticus 4, ezekiel 7, zechariah 1, luke 1, numbers 4, 1-corinthians 1, 1-chronicles 1, 2-chronicles 2, deuteronomy 1, exodus 1, hosea 4, judges 3, micah 1, psalms 2, daniel 1).
