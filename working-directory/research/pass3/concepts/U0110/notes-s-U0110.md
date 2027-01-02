@@ -23,7 +23,7 @@ The coordinator's message named the rule on a second concept link for a passage 
 
 ## Method
 
-- Every passage was read in its context in the edition (each book's `pass3/prep/plain.md`, WLC (OSHB) and SBLGNT). A locating script (scratch u110/loc.py) listed, from the macula-hebrew table in the library, every verse with the verb כרת in the niphal, hiphil or hophal (151 occurrences), and u110/prkrt.py printed each verse from the edition (krt-print.txt); every one was read. The Greek New Testament was searched by word for ἐξολεθρεύω and ἐκκόπτω. A second locating script (inline, recorded in the notes of the record's O05) listed the verses where the piel of חלל stands with «קֹדֶשׁ יְהוָה» (two verses). The scripts located words and printed text only; every judgement was made by reading.
+- Every passage was read in its context in the edition (each book's `pass3/prep/plain.md`, WLC (OSHB) and SBLGNT). A locating script (scratch u110/loc.py) listed, from the macula-hebrew table in the library, every verse with the verb כרת in the niphal, hiphil or hophal (151 occurrences), and u110/prkrt.py printed each verse from the edition (krt-print.txt); every one was read. The Greek New Testament was searched by word for ἐξολεθρεύω and ἐκκόπτω. A second locating script, run inline on the same table and not kept as a file, listed the verses where the piel of חלל stands with «קֹדֶשׁ יְהוָה» in one verse (two verses: Lev 19:8; Mal 2:11; record O05). The scripts located words and printed text only; every judgement was made by reading.
 - The matrix passage of each verse was found by u110/pid.py; the links of every passage read were dumped from the matrix, every book's pass3/links.jsonl and every queue (u110/links-dump.txt, 432 lines) and read before any link was judged.
 - The LXX (CCAT) was read at every counted place (scratch lxx.py); the SBLGNT apparatus for Acts 3:23 (library); Jubilees from the branch apocrypha-pseudepigrapha by `git show FETCH_HEAD:site/data/text/Jub.js`, after `git fetch origin apocrypha-pseudepigrapha` (English only); BDB for כָּרַת.
 - The library's INDEX.md was checked before the fetch. One file was downloaded in full from Sefaria (Mishnah Keritot 1, HTTP 200); its row was appended to INDEX.md and read again eleven seconds later; the time first written in the row (09:02) was wrong and was corrected to the true time (08:54) in the same row, and read again after eleven seconds. Its Hebrew is stated as copyright and its English is CC-BY-NC; neither is quoted. No request met a 403 or a security check. No file from the library was committed.
@@ -44,3 +44,26 @@ T1 (the removal), T2 (the ground) and T3 (YHWH the agent, not the community's ex
 
 - The date of Acts had nine distinct analysts (ten signatures, two by identifiers of one analyst). Its basis was verified from the text (Acts 1:1-2, the address to Theophilus and the former book; 16:10, the "we"; 28:30-31, the two years in Rome, ending «ἀκωλύτως») and signed as s-U0110 at 08:53 UTC (commit ae098cf0), after a pull and with a push at once. No identifier of this analyst had signed it.
 - Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Ezekiel have ten distinct analysts; Malachi has ten and is signed already by A11; order.canon_fact has ten. None of these was signed.
+
+## Counts
+
+- Passages counted: 29 (Genesis 1, Exodus 5, Leviticus 14, Numbers 4, Deuteronomy 1, Ezekiel 2, Malachi 1, Acts 1); 14 held by Lev.P3.concept.11.
+- Passages read and not counted: section 2a of the record, in seven groups (151 located uses of the verb read).
+- Readings left open: D01-D06. Observations: O01-O06.
+- Queue lines of U0110: 15 in 7 books (Exodus 5, Numbers 4, Ezekiel 2, Genesis 1, Deuteronomy 1, Malachi 1, Acts 1); 4 stand (Numbers, named in the Includes) and 11 are written as held with H02.
+- Correction of the earlier study: 15 hold lines on U0107 lines (Numbers 10, Ezekiel 3, 2 Kings 1, Matthew 1), with the dated correction in the U0107 record and a dated note in the U0108 record.
+- Matters handed on: H01-H06.
+- Facts signed: 1 (the date of Acts).
+- Library rows added: 1 (Sefaria Mishnah Keritot 1).
+- Refusals by a tool or a permission check: none. One push was rejected by the remote as a race with another push, and one pull met a conflict in ezekiel/queue.jsonl; every line of both sides was kept and the push was made after the rebase.
+
+## Stages
+
+0. Correction of the U0107 lines under the rules of review 2 (commit a527fdec); signature of Acts (ae098cf0).
+1. Record and notes begun (6a757ded).
+2. 15 concept links of U0110 queued (372ad359), built by scratch u110/genq110.py from the record's spans, each line checked as JSON and its passage found in the book's matrix.
+3. Six matters handed on (handed-on.jsonl, H01-H06), with these notes completed.
+
+## Prayer at the close
+
+I prayed at the close of the study with thanksgiving for the work given, asking that what is recorded here be true to God's word and serve its right reading, that its errors be found and corrected, and that the name of the Lord be hallowed, in the name of Jesus.
