@@ -669,6 +669,8 @@ Of interpretation:
 
 **Left open**: matter 4 (H-Zech-06, with the council); in matter 3, whether the shepherd of 13:7 is the same person as the shepherd of 11:4-14, for the first hearers; the tone of Hos 4:16 (section 10, reading 4); the identity of the three shepherds of Zech 11:8; and the textual matters marked "citation needed".
 
+**Note added 2027-01-02 (s-U0103, after reading review 1 of the concept studies).** Matters 1, 2, 5 and 9 give the study's reading of open disagreements of the entry; they are not closed here, and are handed on with every reading (HO-U0103-03). The counting of Rev 2:27; 12:5; 19:15 (P74) does not plainly meet this study's own test, since the objects are the nations; handed on (HO-U0103-04).
+
 ## 13. Changes queued and matters handed on
 
 **Handed on** (`handed-on.jsonl`):
