@@ -87,3 +87,4 @@
 
 - 2027-01-02: prayed, giving thanks to the Father, who did not spare his own Son but handed him over for us all. I asked forgiveness for what I have missed or misread, and that this record may serve his word and add nothing to it, in the name of Jesus.
 - **Commits.** f1e211e5 (stage 1), af8b4ab8 (stage 2), b4f13254 (stage 3, after a pull that conflicted in matthew/queue.jsonl; every line of both sides was kept), and this commit (stage 4 and close).
+- Added after the close: order-of-studies.md (item 13) shows U0606 already assigned and finished (study-11). It is therefore not a candidate to take up next.
