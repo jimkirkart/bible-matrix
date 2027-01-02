@@ -110,3 +110,30 @@ HO-U0027-01 to -08 are sound and are not repeated. -01 (later texts naming as sw
 The six items are sound and are not repeated. Item 1 (the cry "have mercy" not admitted) agrees with the reading of Matt 9:27 and 20:30-34 and with U0522, which holds the cries in Luke. Item 2 (the relation to U0198) applies D01-52 to the narrower concept fairly and gives both readings. Item 3 (Mic 6:6-8; Zech 7:4-10) turns on how narrowly d05 q4 defines the concept, as stated. Item 4 is sound; the same standard bears on rv1-d03-003. Item 5 rightly declines to build a containment on the shared root θέλ-. Item 6 is the Books and Original terms question, here with a concept whose first passage stands in a book the entry does not name.
 
 **Count for U0824:** corrections 2; readings added 1; register entries 1.
+
+## U0482. The king who comes
+
+**What I read.** The entry (concept-list.md 176, with the open matters on U0482 under U0096 and the open question of the Branch); the study's record (27 entries, 24 counted), notes, and the empty handed-on file, which the notes say was left empty on purpose; its six queue lines on Zech.9.9a; the matrix entry of Zech.9.9a. In the original with their context: Zech 2:14; 3:8; 6:11-13; 9:8-17; 12:7-13:1; 14:3-5, 9, 16; Gen 49:10-11; Judg 5:10; 10:4; 12:14; 1 Kgs 1:33, 38, 44; Ps 2:6; 72:1, 7-8, 20; Mic 4:8; 5:3-4, 9; Zeph 3:14-17; Isa 62:11; Jer 17:25; 22:4; 23:5; Matt 21:1-11; Mark 11:1-10; Luke 19:28-44; John 12:12-16; Rev 19:11-16. The Greek of Zech 9:9-10; Zeph 3:14, 16; Isa 62:11; Gen 49:10-11; Ps 32:16-17; 44:5; 117:25-26 in CCAT. The dates of Jeremiah, Zephaniah and Luke against facts/order-of-writing.json.
+
+**Checks.** Every Hebrew and Greek piece quoted stands in plain.md or CCAT; the 10 link ids exist; the dates agree with the reference of facts; each take-up runs from the later text to the earlier. Two attributions were wrong (below). The record keeps the first hearers apart from the later disclosure in sections 1 and 12, except that section 1 gives the hearers an understanding drawn from a link the record rates only possible (register rv1-d03-005). No outside source was used; BDB is marked "citation needed". In section 10 (c), "the Lamb" is not named in Rev 19:11-16 (the title "King of kings" is joined to the Lamb in 17:14); I did not change it, since the book names him so.
+
+### Plainly wrong (corrected)
+
+1. **Section 3, entry 1 (Gen 49:11).** "Zech 9:9 takes up «עִיר ... בֶּן־אֲתֹנוֹת»": Zech 9:9 reads «וְעַל־עַיִר בֶּן־אֲתֹנוֹת». Corrected, with the earlier wording kept. No queue line quotes it.
+2. **Section 3, entry 8 (Judges).** «רֹכְבִים עַל־שְׁלֹשִׁים עֲיָרִים» was given for both 10:4 and 12:14; 12:14 reads «רֹכְבִים עַל־שִׁבְעִים עֲיָרִם». Corrected. No queue line quotes it.
+
+### Left open by the text (readings added)
+
+1. **(e), whether the text makes the king of David's house.** The study answers yes and records no other reading. The verse names no line; where Zechariah names the house of David (12:7-13:1) it is a house among Judah's, needing cleansing, with no king. Added with both readings and their support; a pointer at section 12, matter 1; queued on Zech.9.9a.
+2. **(f), whether the king who comes and the Branch are one figure.** The study answers yes "as far as the wording carries it" while saying Zechariah does not say so. The Branch builds the temple and is priest on his throne (6:12-13); 9:9-10 names no Branch. Added with both readings; a pointer at section 12, matter 4; queued on Zech.9.9a.
+
+### Other findings (dispute register)
+
+1. **rv1-d03-004 (for the list).** The study settles the placement beneath U0096, and the three relations to U0096 left open in the entry, and says the placement is for the standing council, but hands nothing on.
+2. **rv1-d03-005.** Three new links queued at certainty "possible" on common words (to Mic 4:8, Ps 33:16-17 and Jer 22:4 with 17:25), and the first hearers' understanding drawn from the Jeremiah contrast. A line is queued on Zech.9.9a asking that the three wait for the council's decision.
+
+### The study's handed-on matters
+
+None were handed on. The notes say every open matter "was settled from the wording". That judgement is not sound for the placement (rv1-d03-004) and the identity of the Branch (reading (f)), which the entry and the council left open. The answer to H-Zech-14 (Isa 62:11, direction settled, kind allusion) is sound and queued; so is the retyping of Zech.9.9a>L1 to Ps 72:8 with its direction, whose ground (the psalm's heading and close) the record states.
+
+**Count for U0482:** corrections 2; readings added 2; register entries 2.

@@ -40,7 +40,7 @@ The order is that of `facts/order-of-writing.json` (sequence). Psalms (from 1446
 1. **Gen 49:10-11.** D.
    - Hebrew: «לֹא־יָסוּר שֵׁבֶט מִיהוּדָה ... עַד כִּי־יָבֹא שילה וְלוֹ יִקְּהַת עַמִּים» (49:10); «אֹסְרִי לַגֶּפֶן עירה וְלַשֹּׂרֵקָה בְּנִי אֲתֹנוֹ» (49:11).
    - Rahlfs: «ἕως ἂν ἔλθῃ ... καὶ αὐτὸς προσδοκία ἐθνῶν» (49:10); «δεσμεύων πρὸς ἄμπελον τὸν πῶλον αὐτοῦ καὶ τῇ ἕλικι τὸν πῶλον τῆς ὄνου αὐτοῦ» (49:11).
-   - Judah's ruler, "until he comes", to whom the peoples' obedience belongs, who binds his colt, the son of his she-ass. Zech 9:9 takes up «עִיר ... בֶּן־אֲתֹנוֹת».
+   - Judah's ruler, "until he comes", to whom the peoples' obedience belongs, who binds his colt, the son of his she-ass. Zech 9:9 takes up «עַיִר בֶּן־אֲתֹנוֹת» (*corrected in review 1 by d03, 2027-01-02*: the words stood as «עִיר ... בֶּן־אֲתֹנוֹת»; Zech 9:9 reads «וְעַל־עַיִר בֶּן־אֲתֹנוֹת», with the vowels of עַיִר and no words between, and «עִיר» with these vowels is the word for "city").
 2. **Ps 45:5.** D. «וַהֲדָרְךָ צְלַח רְכַב עַל־דְּבַר־אֱמֶת וְעַנְוָה־צֶדֶק». The king rides for truth and humility-righteousness. Rahlfs 44:5 reads «βασίλευε ἕνεκεν ἀληθείας καὶ πραΰτητος καὶ δικαιοσύνης». The king's riding is joined with humility and righteousness, the two words of Zech 9:9 (צַדִּיק, עָנִי), and Rahlfs has πραΰτης, the noun of Matthew's πραΰς. Recorded as D. No link is proposed: the roots differ (עֲנָוָה / עָנִי), and the rider of Ps 45 goes to war (45:6).
 3. **Ps 72:7-8.** D. «יִפְרַח־בְּיָמָיו צַדִּיק וְרֹב שָׁלוֹם» (72:7); «וְיֵרְדְּ מִיָּם עַד־יָם וּמִנָּהָר עַד־אַפְסֵי־אָרֶץ» (72:8). The king's son: the righteous, peace, and rule from sea to sea. Zech 9:10 repeats 72:8 word for word after «וּמָשְׁלוֹ».
 4. **Ps 20:8; 33:16-17.** D (the foil).
@@ -50,7 +50,7 @@ The order is that of `facts/order-of-writing.json` (sequence). Psalms (from 1446
 5. **Ps 24:7-10.** N (of YHWH). «וְיָבוֹא מֶלֶךְ הַכָּבוֹד ... יְהוָה גִּבּוֹר מִלְחָמָה». The king of glory who comes in at the gates is YHWH. Recorded for the setting in section 8: the coming king of Zechariah is set beside YHWH's own coming.
 6. **Ps 118:25-26.** N (the one who comes). «אָנָּא יְהוָה הוֹשִׁיעָה נָּא ... בָּרוּךְ הַבָּא בְּשֵׁם יְהוָה»; Rahlfs 117:25-26 «σῶσον δή ... εὐλογημένος ὁ ἐρχόμενος ἐν ὀνόματι κυρίου». The psalm names no king. The four Gospels cry this verse at the entry (section 5), and Luke and John add "the king" to it.
 7. **Deut 17:16.** D (the foil). «רַק לֹא־יַרְבֶּה־לּוֹ סוּסִים»: Israel's king shall not multiply horses.
-8. **Judg 5:10; 10:4; 12:14.** S. «רֹכְבֵי אֲתֹנוֹת צְחֹרוֹת יֹשְׁבֵי עַל־מִדִּין» (5:10); the judges' sons «רֹכְבִים עַל־שְׁלֹשִׁים עֲיָרִים» (10:4; 12:14). In Israel before the kings, the she-ass and the donkey's colt (עַיִר, the word of Zech 9:9) are the mounts of those who rule and judge.
+8. **Judg 5:10; 10:4; 12:14.** S. «רֹכְבֵי אֲתֹנוֹת צְחֹרוֹת יֹשְׁבֵי עַל־מִדִּין» (5:10); the judges' sons «רֹכְבִים עַל־שְׁלֹשִׁים עֲיָרִים» (10:4) and Abdon's sons and grandsons «רֹכְבִים עַל־שִׁבְעִים עֲיָרִם» (12:14) (*corrected in review 1 by d03, 2027-01-02*: the one wording of 10:4 was given for both verses; 12:14 has seventy, «שִׁבְעִים», and the spelling «עֲיָרִם»). In Israel before the kings, the she-ass and the donkey's colt (עַיִר, the word of Zech 9:9) are the mounts of those who rule and judge.
 9. **2 Sam 16:2.** S. «הַחֲמוֹרִים לְבֵית־הַמֶּלֶךְ לִרְכֹּב». Donkeys are the riding-beasts of David's household.
 10. **Hos 1:7.** D (the foil). «וְהוֹשַׁעְתִּים בַּיהוָה אֱלֹהֵיהֶם וְלֹא אוֹשִׁיעֵם בְּקֶשֶׁת וּבְחֶרֶב וּבְמִלְחָמָה בְּסוּסִים». YHWH saves Judah, and not by bow, war or horses: the three things Zech 9:10 cuts off (קֶשֶׁת מִלְחָמָה, סוּס).
 11. **Mic 4:8; 5:1-4, 9.** D.
@@ -188,13 +188,23 @@ In the order of writing:
 
 (d) **The peace of 9:10.** Rahlfs reads «καὶ πλῆθος καὶ εἰρήνη ἐξ ἐθνῶν», not "he shall speak peace to the nations". The Hebrew is followed.
 
+(e) **Whether the text makes the king of Zech 9:9 of David's house.** (Added in review 1 by d03, 2027-01-02.) Section 12, matter 1 answers yes from the wording. The verse names no line, and the other reading has support in the text.
+- Of David's house, as the study reads. Support: section 12, matter 1 (i) to (vi): «מַלְכֵּךְ» to daughter Zion (Ps 2:6); the clause of Ps 72:8, a psalm headed «לִשְׁלֹמֹה» (72:1) and closed with David's prayers (72:20); the colt of Judah's ruler (Gen 49:11); the pieces of Mic 4:8; 5:1-9; «צַדִּיק» with Jer 23:5; and, as later disclosure, Matt 21:9, 15 and Mark 11:10.
+- A king of Zion whose line the text does not state. Support: Zech 9:9-10 names no David, no son and no throne; what it shares with the Davidic texts is a clause of rule (Ps 72:8), a beast (Gen 49:11, where the ruler is of Judah, not of David) and common words (מֶלֶךְ, צַדִּיק, שָׁלוֹם); where Zechariah does name the house of David (12:7-8, 10, 12; 13:1) it is a house among the houses of Judah, whose glory is not to be magnified over Judah (12:7 «לְמַעַן לֹא־תִגְדַּל תִּפְאֶרֶת בֵּית־דָּוִיד ... עַל־יְהוּדָה»), which mourns by itself (12:12) and for which the fountain is opened for sin (13:1), and no king is named in it; the Zechariah record (g06.62) held that the text does not join its king to the house of David.
+The first reading rests on the wording shared with other books, the second on the silence of the verse and the book's own use of "the house of David". Whether Matthew's and Mark's naming (the later disclosure) decides the placement is for the standing council (register rv1-d03-004).
+
+(f) **Whether the king who comes and the Branch are one figure.** (Added in review 1 by d03, 2027-01-02.) Section 12, matter 4 answers "yes, as far as the wording carries it", and also says "Zechariah does not say in words that they are one". The text leaves it open.
+- One figure. Support: section 12, matter 4: «צַדִּיק» (9:9) with Jer 23:5 «צֶמַח צַדִּיק»; rule (6:13 «וּמָשַׁל» / 9:10 «וּמָשְׁלוֹ»); peace (6:13 «וַעֲצַת שָׁלוֹם» / 9:10 «וְדִבֶּר שָׁלוֹם»).
+- Not identified by the text. Support: the Branch is named only in 3:8 and 6:12, where he builds the temple of YHWH and sits as priest on his throne (6:12-13 «וְהוּא יִבְנֶה אֶת־הֵיכַל יְהוָה ... וְהָיָה כֹהֵן עַל־כִּסְאוֹ»), and the crown is set on Joshua's head (6:11); 9:9-10 names no Branch, no temple and no priest; the shared words are common ones; the approved entry and the council kept the question open, with who the Branch designates (Zerubbabel, Joshua, or one still to come) also open under U0096 (concept-list, U0096, the open question of the Branch; d03, question 3 and 4).
+The wording does not decide between them; the council has said the answer changes nothing in the list.
+
 ## 11. Outside sources and writings of the period
 
 None was needed to decide any reading; every decision rests on the wording in the editions named. No web source was fetched, and the library index was not changed. BDB for עָנִי is marked citation needed (section 6).
 
 ## 12. The entry's open matters, investigated
 
-1. **Is the king of Zech 9:9-10 of David's house? If so, U0482 goes beneath U0096.** Yes: U0482 goes beneath U0096. The support, read again in this study:
+1. **Is the king of Zech 9:9-10 of David's house? If so, U0482 goes beneath U0096.** Yes: U0482 goes beneath U0096. (Added in review 1 by d03, 2027-01-02: this answer is one of two readings; see section 10 (e).) The support, read again in this study:
    - (i) He is Zion's own king, «מַלְכֵּךְ» to daughter Zion and daughter Jerusalem. Zion is the seat of YHWH's anointed king (Ps 2:6 «מַלְכִּי עַל־צִיּוֹן»).
    - (ii) His rule is stated in the clause of Ps 72:8, word for word, the psalm of "the king's son" closed as "the prayers of David the son of Jesse" (72:20).
    - (iii) He rides the colt of Gen 49:11, the blessing of Judah's sceptre.
@@ -208,7 +218,7 @@ None was needed to decide any reading; every decision rests on the wording in th
    - *Direction, settled.* The reverse record Isa.62.10a>L3 has already been removed by the Isaiah analyst for direction. The link is held only at the later end (Zech.9.9a>L3), which is right by the reference of facts (Isaiah 740-681 BC).
    - *Kind, the study's judgement.* Allusion, probable. The two verses share the address «לְבַת־צִיּוֹן», «הִנֵּה ... בָּא», and the root ישׁע («יִשְׁעֵךְ» / «וְנוֹשָׁע»). Matthew quotes the two together (21:5), Isa 62:11 for the opening and Zech 9:9 for the rest, reading them as one word of "the prophet" (21:4).
    - H-Zech-14 can be closed (queued).
-4. **Are the king who comes and the Branch one figure?** Yes, as far as the wording carries it; the council has said the answer changes nothing in the list. Both are the king of David's line to come. Both are "righteous" in the words of Jer 23:5 («צֶמַח צַדִּיק וּמָלַךְ מֶלֶךְ» / «מַלְכֵּךְ ... צַדִּיק»). Both rule (6:13 «וּמָשַׁל» / 9:10 «וּמָשְׁלוֹ»). Both bring peace (6:13 «עֲצַת שָׁלוֹם» / 9:10 «וְדִבֶּר שָׁלוֹם»). Zechariah does not say in words that they are one. The same reading is in the U0096 record, section 12, matter 10, and was checked again here.
+4. **Are the king who comes and the Branch one figure?** Yes, as far as the wording carries it; (Added in review 1 by d03, 2027-01-02: this answer is one of two readings; see section 10 (f).) the council has said the answer changes nothing in the list. Both are the king of David's line to come. Both are "righteous" in the words of Jer 23:5 («צֶמַח צַדִּיק וּמָלַךְ מֶלֶךְ» / «מַלְכֵּךְ ... צַדִּיק»). Both rule (6:13 «וּמָשַׁל» / 9:10 «וּמָשְׁלוֹ»). Both bring peace (6:13 «עֲצַת שָׁלוֹם» / 9:10 «וְדִבֶּר שָׁלוֹם»). Zechariah does not say in words that they are one. The same reading is in the U0096 record, section 12, matter 10, and was checked again here.
 5. **With U0096, for g10 E36 (Son of David, king of Israel and shepherd):** U0482 is narrower than E36 and beneath it, as the placement of matter 1.
    - g10's doubt, that Matthew renders עָנִי by πραΰς and leaves out «צַדִּיק וְנוֹשָׁע», concerns the form of the quotation, not its object: Matt 21:4 says the entry happened so that the prophet's word was fulfilled.
 6. **With U0096, for g11.036 (the Christ, the King of Israel):** U0482 is narrower than g11.036 and beneath it.
