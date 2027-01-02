@@ -296,7 +296,7 @@ The reference makes Isaiah's dates end before Daniel's and Jeremiah's begin. It 
 | Acts 7:48-50 | Acts 7:41 (same speech) | «ἐν χειροποιήτοις ... ἡ χείρ μου ἐποίησεν» / «ἐν τοῖς ἔργοις τῶν χειρῶν αὐτῶν» | none: an added link is queued (repetition, probable) |
 | Rom 1:23 | Ps 106:20 | «ἤλλαξαν τὴν δόξαν» / the glory exchanged for the likeness of an ox | Rom.1.21a>L0, callback, holds |
 | Rev 14:7 | Exod 20:11 | «τῷ ποιήσαντι τὸν οὐρανὸν καὶ τὴν γῆν καὶ θάλασσαν» / as above | Rev.14.6a>L0, callback, holds |
-| Rev 14:7 | Ps 146:5-6 | the same / LXX 145:6 | Rev.14.6a>L1, allusion, holds |
+| Rev 14:7 | Ps 146:5-6 | the same / LXX 145:6 | none now: Rev.14.6a>L1 is removed in the Revelation link record ("the creation formula is common ... Ps 146 is not singled out"); the wording is recorded here as an observation only (corrected by s-U0874, as s-U0001, after checking links.jsonl) |
 
 Places that share wording but where I claim no taking up (observations, section 12): Acts 19:26 / 2 Kgs 19:18, Isa 37:19 and Jer 16:20 (LXX «οὗτοι οὔκ εἰσιν θεοί»); Acts 17:27 / Jer 23:23 (LXX «θεὸς ἐγγίζων ἐγώ εἰμι ... καὶ οὐχὶ θεὸς πόρρωθεν»); Acts 17:25 / Ps 50:9-13 (God needs no sacrifice; no shared words); Acts 17:29 / Isa 40:18 (the likening; Acts uses ὅμοιον, LXX ὡμοιώσατε); Acts 17:25 / Dan 5:23 (breath).
 
@@ -360,19 +360,19 @@ These are read for usage only. They are not Scripture, and they get no passage, 
 - Acts.14.16a>L0 (Jer 5:24, as corrected).
 - Acts.17.24a>L0-L2.
 - Acts.17.26a>L0 (Deut 32:8, as corrected; D4), L1 (Isa 55:6).
-- Isa.66.1a>L3 (Isa 66:1 to 1 Kgs 8:27, callback).
+- Isa.66.1a>L3 (Isa 66:1 to 1 Kgs 8:27) is removed in the Isaiah link record (direction, and different words). The first version of this record listed it as holding from the matrix alone; corrected by s-U0874, as s-U0001, after checking links.jsonl.
 - 1Kgs.8.27a>L0 (Deut 10:14); L1, its duplicate, is removed in the 1 Kings link record (1Kgs.P3.L.047).
 - 2Chr.6.18a>L0 (parallel account with 1 Kgs 8:27), L1 (2 Chr 2:5).
 - Ps.135.15a>L0 (Ps 115:4).
 - Dan.5.22a>L1 (Ps 115:4).
 - Rom.1.21a>L0 (Ps 106:20), L2 (Deut 4:15).
-- Rev.14.6a>L0 (Exod 20:11), L1 (Ps 146:5).
+- Rev.14.6a>L0 (Exod 20:11). (Rev.14.6a>L1 to Ps 146:5 is removed in the Revelation link record; the first version of this record listed it wrongly as holding, from the matrix alone.)
 - Rev.9.20a>L0, L1 (observation here).
 
 The matrix shows 1Kgs.8.27a>L0 and L1 with the same target (Deut.10.14). The 1 Kings link record already removes L1 as a duplicate (1Kgs.P3.L.047), so nothing is queued.
 
 **Links added (queued)**
-- Acts.7.48a → 1Kgs.8.27 (1Kgs.8.27a), allusion, probable. Acts 7:47-48 «Σολομῶν δὲ οἰκοδόμησεν αὐτῷ οἶκον. ἀλλ’ οὐχ ὁ ὕψιστος ἐν χειροποιήτοις κατοικεῖ» / 1 Kgs 8:27 «כִּי הַאֻמְנָם יֵשֵׁב אֱלֹהִים עַל־הָאָרֶץ ... אַף כִּי־הַבַּיִת הַזֶּה אֲשֶׁר בָּנִיתִי» (LXX «εἰ ἀληθῶς κατοικήσει ὁ θεὸς ... ὁ οἶκος οὗτος ὃν ᾠκοδόμησα»). Both passages follow Solomon's building of the house with a denial that God dwells in it. Isa 66:1 already links to 1 Kgs 8:27 (Isa.66.1a>L3), and Acts cites Isa 66:1. No link runs from Acts 7:47-48 to Solomon's words.
+- Acts.7.48a → 1Kgs.8.27 (1Kgs.8.27a), allusion, probable. Acts 7:47-48 «Σολομῶν δὲ οἰκοδόμησεν αὐτῷ οἶκον. ἀλλ’ οὐχ ὁ ὕψιστος ἐν χειροποιήτοις κατοικεῖ» / 1 Kgs 8:27 «כִּי הַאֻמְנָם יֵשֵׁב אֱלֹהִים עַל־הָאָרֶץ ... אַף כִּי־הַבַּיִת הַזֶּה אֲשֶׁר בָּנִיתִי» (LXX «εἰ ἀληθῶς κατοικήσει ὁ θεὸς ... ὁ οἶκος οὗτος ὃν ᾠκοδόμησα»). Both passages follow Solomon's building of the house with a denial that God dwells in it. Acts cites Isa 66:1, and no link runs from Acts 7:47-48 to Solomon's words. (The matrix link Isa.66.1a>L3 to 1 Kgs 8:27 is removed in the Isaiah link record, because the two share the thought in different words. The Acts link rests on the shared Greek words κατοικέω and οἰκοδομέω with οἶκος, not on that link.)
 - Acts.7.48a → Acts.7.39a, repetition, probable. Within Stephen's speech, «οὐχὶ ἡ χείρ μου ἐποίησεν ταῦτα πάντα» and «ἐν χειροποιήτοις» (7:48, 50) answer «εὐφραίνοντο ἐν τοῖς ἔργοις τῶν χειρῶν αὐτῶν» (7:41). The repetition is of the word "hands" and of ποιέω, in one speech. The link claims the repetition only, not reading 2 of D1.
 
 **Concept links queued** (the passage carries no link to U0874, and Acts.P3.concept.13 does not list it)
