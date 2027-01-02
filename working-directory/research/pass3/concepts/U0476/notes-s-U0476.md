@@ -24,4 +24,45 @@ I prayed that God's name be hallowed in this study of the accuser and YHWH's reb
 
 Used: Job (7 signatures, one mine as s-U0541), Zechariah (10), Jude (6, one mine as s-U0541), Revelation (10), Psalms (10), Amos (10), order.canon_fact (10); for observations 1 Chronicles, Isaiah, Romans (10 each). None needs a signature from me: each has ten, or I signed it under an earlier study name and do not sign it again.
 
-## Stage: reading done.
+## Stages and commits
+
+1. Reading: commit 83a2efa7 ("s-U0476: reading stage; notes begun").
+2. Locating, testing and the record: pushed as f5e14b12 ("s-U0476: concept study U0476 record (5 passages on 8 passage ids), sections 1-13").
+3. Handed-on and queue lines: 9dca4ae4 ("s-U0476: handed-on H1-H4; 10 queue lines in 5 books").
+4. These notes closed: the last commit of the study.
+
+Each commit was followed by `git pull --rebase origin pass3` and `git push origin pass3`; no pull conflicted.
+
+## Judgements, in brief
+
+- Tests: T1, the accuser named and answered by a rebuke from YHWH, or one called down from the Lord, or by being thrown down; T2, the accuser named accusing YHWH's servant before YHWH and answered by him, without a rebuke (marked as such).
+- Counted: 5 passages on 8 passage ids: Job 1:6-12 and 2:1-6 (T2), Zech 3:1-5 (T1, the centre, held by Zech.P3.concept.11), Jude 9 and Rev 12:10-12 (T1). Every counted passage meets the test under which it is counted; Job's two passages do not show the rebuke, which is recorded.
+- Not counted: Job 2:7; 1 Chr 21:1 (open); the human accusers of Ps 109, 38:21, 71:13; Job 42:7-8; Isa 50:8-9; 54:17; Rom 8:33-34; Luke 22:31-32; the rebukes of Satan and the spirits in the Gospels; 1 Pet 5:8; 1 Tim 5:14; Jude 23; Zech 3:6-10; Zech 1:17; 2:16; Amos 4:11 (record section 12).
+- Quotations: 140 spans in record.md, all found by checkquotes.py; queue spans (13) and handed-on spans (21) all found.
+- Found while reading: in my U0541 record (section 10), Jubilees is cited as "1:20" for the words "the spirit of Beliar ... to accuse them before Thee"; the verse on the branch is Jubilees 1:19. I did not change that record from this study; the correction is reported to the agent that assigns the work, for the review.
+
+## Queue lines by book (phase "concept study U0476")
+
+Concept links to U0476: job 5 (Job.1.6a, Job.1.9a, Job.1.12a, Job.2.1a, Job.2.4a), jude 1 (Jude.1.8b), revelation 1 (Rev.12.10a). Other changes: revelation 1 (Rev.12.10a>L1, two far ends in one link), zechariah 1 (Zech.P3.concept.11, other_scripture), 1-chronicles 1 (1Chr.read.10, the id Zech.3.1a). In all 10 lines in 5 books; the diff was append-only (10 insertions, 0 deletions) and every line is valid JSON. Scripts: /home/user/scratch/study-09/u476_queue.py, u476_ho.py, dc.py.
+
+## Matters handed on
+
+H1 the extent of the entry; H2 item 260 and the placement beneath U0095, with 1 Chr 21:1; H3 the overlap with U0541; H4 a possible wider concept, the accusation of God's servant answered by God.
+
+## Sources not held, marked citation needed
+
+An edition of the Assumption (Testament) of Moses and the early writers who name it (Jude 9); the interpreters who take the angel of YHWH as the speaker of Zech 3:2; the Greek of Philo and Josephus. Nothing was downloaded; no site refused a request.
+
+## Refusals
+
+None.
+
+## The concept recommended next
+
+U0458 (YHWH chooses Jerusalem again), second group, item 35, waiting. The rebuke of the accuser rests on «הַבֹּחֵר בִּירוּשָׁלִָם» (Zech 3:2), which takes up «וּבָחַר עוֹד בִּירוּשָׁלִָם» (Zech 1:17; 2:16); I have read those verses in context for this study, and the second group's reason names Zech 3:2 as a passage of U0458.
+
+## Prayer at the close
+
+I gave thanks to God for his word and his help in this study, asked him to forgive what I have done wrongly in it and to keep it from adding to or taking from his word, and prayed that it serve the hallowing of his name, in the name of Jesus.
+
+Status: finished 2027-01-02.
