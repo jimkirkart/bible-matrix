@@ -60,3 +60,27 @@ None. One point is recorded here and not entered, because the study has already 
 **Count for U0639:** corrections 1; readings added 1; register entries 0.
 
 ---
+
+## U0350. Plotting against YHWH
+
+**What was read.** The record (`concepts/U0350/record.md`, 24 passages in 11 books), `notes-s-U0350.md`, `handed-on.jsonl` (U0350.H1-H4), the entry (concept list 62.7.2, beneath 62.7 U0252), the merged record Nah.P3.concept.7, and the 25 queue lines of the study in the queues of numbers, psalms, proverbs, hosea, isaiah, daniel, 2-kings, 2-chronicles, acts and revelation. In the original I read every counted passage: Num 14:1-10, 26-35; 16:1-11, 28-33; 26:9-10; 27:3; Ps 2; 21:8-14; 83:2-19; 139:19-22; Prov 21:30-31; Hos 7:13-16; Nah 1:8-14; Isa 10:5-15; 14:24-27; 37:21-36; 2 Kgs 19:20-28; Dan 7:23-26; 8:9-12, 23-25; 2 Chr 13:4-16; Acts 4:23-31; 5:33-39; Rev 17:12-17; 19:11-21. Of the set-aside passages I read Ps 5:10-11; 31:14; 48:5; 64:3; Isa 7:5-7; 8:10; Jer 48:26; 50:17-34; 51:11; Dan 5:23; 10:13, 20-21; 11:36; 12:1; Mic 2:1-3; Deut 2:9, 24 (for «הִתְגָּרָה»). In the CCAT text I read Dan 8:25 in both Greek forms and Prov 21:30; in the SBLGNT apparatus, Acts 5:38-39 and Rev 17:13, 17; 19:19. I looked up the links the record names in the link records of acts, revelation, numbers, isaiah and daniel.
+
+**General judgement.** The study is sound and candid. It states two tests (T1, T2) and marks the two passages of the entry's own Includes that do not clearly meet them (Ps 21:12; Isa 10:7), counting them because the entry names them and handing each on (H1, H2), as review 1 requires of a study that may not close what the entry states. It records the text's own exception to the entry's exclusion (Num 16:11; 26:9: men gathered against men, called a gathering against YHWH) in the text's words. It keeps the first hearers of Ps 2 apart from what Acts 4:25-28 discloses, and it does not claim that Revelation fulfils Dan 7:25-26. It marks Ketiv and Qere (Num 16:11; Dan 7:25; 8:11) and keeps the SBLGNT marks. It places the psalms by heading, or by Acts 4:25, as the council's rule on psalms allows, and draws no link from the overlapping dates of Hosea and Nahum (O13). The link it queues within Numbers (27:3 → 16:11) rests on a shared phrase with the event named («הַנּוֹעָדִים עַל־יְהוָה», «בַּעֲדַת־קֹרַח»), and it puts the question of Rev 19:19 and Ps 2:2 to the Revelation reading with both readings rather than making the link. Every queue line outside Nahum says that it is subject to H4.
+
+### Plainly wrong
+
+1. **Acts.4.25a>L0 given the kind "quotation".** Passages: Acts 4:25-26 with Ps 2:1-2 (passage 20 and section 7). The record gave the link as "quotation" and said it holds "as corrected in Pass 3". The Acts link record gives the correction: "Retyped to 'explicit citation'". "Quotation" is the matrix's Pass 2 kind. **Changed:** both places now give "explicit citation", each with a dated note keeping the earlier wording. No queue line carries the kind.
+
+### Left open by the text
+
+1. **Dan 8:25, who is «שַׂר־שָׂרִים»** (added as D8, with a pointer at passage 16). The study counts the verse under T1 as a stand "against YHWH himself", reading the Prince of princes as the one whose daily offering was taken away (8:11). The text allows a second reading: Daniel uses «שַׂר» of heavenly princes (10:13, 20-21; 12:1 «מִיכָאֵל הַשַּׂר הַגָּדוֹל»), and 8:11 names him «שַׂר־הַצָּבָא», with the host of heaven in 8:10. On that reading the stand is against the chief of YHWH's host and his sanctuary. The Greek has no words for the clause (D4). Both readings are recorded with their support; the count is not changed.
+
+### Other findings (register)
+
+1. **rv2-d06-004.** Isa 37:28-29 and 2 Kgs 19:27-28 (Sennacherib's rage against YHWH) are counted under T1, while Jer 50:24 «כִּי בַיהוָה הִתְגָּרִית», with the verb of engaging in war (Deut 2:9, 24), and 50:29 are set aside as "strife, not a plan". The two are of one kind, a conquering power's war set by the text against YHWH, and the study's test should be applied alike.
+
+**Handed-on matters.** U0350.H1-H4 are sound. H1 (Ps 21:12) and H2 (Isa 10:7) give the wording for and against and rightly leave the entry's Includes to the council. H3 is a real question of the entry's name passage (Nah 1:9 «תְּחַשְּׁבוּן אֶל»), and the study marks "citation needed" where the library's BDB outline gives no references. H4 rightly brings the reach of the concept (ten books beyond Nahum, the Christ in T1, the overlaps with U0062 and U0349) to the council and does not widen the entry itself. The identity of the plotter of Nah 1:11 is rightly left with the council as Nah.P3.handed.7. I found no further matter for the list; rv2-d06-004 bears on H4 but is a question of the study's own test.
+
+**Count for U0350:** corrections 1; readings added 1; register entries 1.
+
+---
