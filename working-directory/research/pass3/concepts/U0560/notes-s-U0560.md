@@ -46,3 +46,9 @@
   - T2 is bounded to glory words, or to the rising after a word of suffering (H07). The Name is sufferings and glory. Death with rising only lies with U0840 and U0377.
   - Phil 2:5a and 2:9a are counted together as one sentence («διὸ»). Acts 8:32a and 8:34a are not, since the quotation and the naming of Jesus are in two passages of narrative.
   - 1 Pet 3:18 (ἔπαθεν / ἀπέθανεν) is counted, since both readings meet T2.
+
+## Stage 3: the queue (2027-01-02)
+
+- **Appended** 56 concept-link lines, phase "concept study U0560", one for each counted passage not held by Luke.P3.concept.17 or 1Pet.P3.concept.5 (checked by ref in the book's concepts.jsonl), in 12 books: Matthew 12, Acts 10, Mark 9, John 6, Romans 4, 2 Corinthians 3, Philippians 3, Hebrews 3, Luke 2, 1 Peter 2, 1 Corinthians 1, Revelation 1.
+- **Checks.** The spans were checked against plain.md before writing. No earlier line in these queues names the passage with U0560. git diff shows 56 lines added and none removed, and every queue file parses.
+- **Not queued.** No link for the 33 passages held at the boundary, or for the stone passages reached through U0104. No direction link, since the books overlap and the texts give none.
