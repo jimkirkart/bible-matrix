@@ -397,3 +397,78 @@ Member's judgement: strong.
 Review: confirmed.
 Rank: 1.
 Reason: Its centre, Christ's entry by his own blood, which cleanses the conscience (Heb 9:12-14), is in U0606's passages, and the blood of the covenant in the words of Exod 24:8 (Heb 9:18-22) is U0484's and U0606's; the entry's placement beneath U0606 is disputed and it contains U0606 [agreed], but the passages decide the rank.
+
+### U0609. Once for all, against repetition
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: U0606 contains it [recorded: g08.E19], and its passages (Heb 7:27; 9:12, 25-28; 10:10-14) are U0606's "once for all".
+
+### U0615. Shepherds who feed themselves
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The entry is placed beneath U0103 [agreed], and "shepherding themselves" (Jude 12) is read in the words of the shepherds of Israel who feed themselves (Ezek 34:2, 8).
+
+### U0622. The Spirit God has given to his people, dwelling in them, against the flesh
+
+Member's judgement: strong.
+Review: partial.
+Reason: The entry is placed beneath U0363 [agreed], the Spirit of YHWH, not of the first group, and its centre, God's gift of his Spirit dwelling in his people and setting them against the flesh (1 John 3:24; Gal 3:2-5; 5:16-25; 1 Thess 4:8; Rom 8:4-13), is read as U0363's; the Spirit of his Son sent (Gal 4:6), the Spirit of adoption (Rom 8:14-16) and God's dwelling in his temple (Eph 2:22) are strands that take up U0675, U0627 and U0583.
+
+### U0626. The confession of Jesus as the Christ, the Son of God, come in flesh, and its denial
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: What is confessed is that Jesus is the Son of God, and whoever confesses the Son has the Father also (1 John 2:23; 4:15), so the content of the confession is U0565; the council decided the two are related concepts (d08, "U0565, U0626 and U0675"), and the placement is beneath U0551.
+
+### U0633. Judgment left to the Lord
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: U0217 contains it [recorded: g08.E51], and the rebuke is left to the Lord who himself comes to execute judgement on all (Jude 9, 15), a passage of U0217.
+
+### U0634. Judgment written of beforehand
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: U0217 contains it [agreed], and what was written beforehand is the condemnation proved by God's past judgements and by Enoch's prophecy (Jude 4-7, 14-15), which U0217 names among its passages.
+
+### U0635. The angels who sinned, kept for judgment
+
+Member's judgement: partial.
+Review: strong.
+Rank: 1.
+Reason: U0217 contains it [recorded: g09 2], and its centre, angels kept "for the judgment of the great day" as the first of God's past judgements (Jude 6; 2 Pet 2:4), is what U0217 holds as "God's past judgements (the angels, the ancient world, Sodom) as the pattern by which he keeps the unrighteous for the day of judgement" (2 Pet 2:3-9), so the example cannot be read without that judgement.
+
+### U0637. Darkness kept for ever
+
+Member's judgement: partial.
+Review: strong.
+Rank: 1.
+Reason: U0217 contains it [recorded: g08.E51], and its words, «ὁ ζόφος τοῦ σκότους εἰς αἰῶνα τετήρηται» (Jude 13), are those of 2 Pet 2:17, which U0217 names among its passages; the gloom kept is the end of that judgement, not an image apart from it.
+
+### U0639. The defeat of the devil and the freeing from the fear of death
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: U0565 contains it [recorded: g08.E113], and the devil is brought to nought by the death of the Son who shared the flesh and blood of the children (Heb 2:14-15, continuing 2:10-13, U0628's passage).
+
+### U0641. Walking in the truth
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: What the walk is "in" is the truth of U0640 (2 John 4; 3 John 3-4), and the concept has no other content; its placement beneath U0640 is disputed.
+
+### U0642. Fellow workers for the truth
+
+Member's judgement: partial.
+Review: partial.
+Reason: The entry is placed beneath U0640 [recorded], but its centre is sharing in the work of those who go out by supporting them (3 John 5-8), the concept of U0643 and U0809, and whether τῇ ἀληθείᾳ means "with" or "for" the truth is undecided (3 John H-05).
