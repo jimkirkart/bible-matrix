@@ -282,7 +282,7 @@ Reason: YHWH's charge to Ezekiel (Ezek 3:16-21; 33:1-9) sets out the prophet's o
 ### U0398. Humbling oneself before YHWH, and his answer
 
 Undecided.
-Passages: 1 Kgs 21:29: «הֲרָאִיתָ כִּי־נִכְנַע אַחְאָב מִלְּפָנָי יַעַן כִּי־נִכְנַע מִפָּנַי לֹא־אָבִי הָרָעָה בְּיָמָיו» ("have you seen that Ahab has humbled himself before me? Because he has humbled himself before me, I will not bring the evil in his days"). 2 Kgs 22:19-20: «יַעַן רַךְ־לְבָבְךָ וַתִּכָּנַע מִפְּנֵי יְהוָה ... לָכֵן הִנְנִי אֹסִפְךָ עַל־אֲבֹתֶיךָ» ("because your heart was soft and you humbled yourself before YHWH ... therefore, behold, I will gather you to your fathers"). 2 Chr 7:14: «וְיִכָּנְעוּ עַמִּי אֲשֶׁר נִקְרָא־שְׁמִי עֲלֵיהֶם ... וַאֲנִי אֶשְׁמַע מִן־הַשָּׁמַיִם וְאֶסְלַח לְחַטָּאתָם וְאֶרְפָּא אֶת־אַרְצָם» ("and my people over whom my name is called humble themselves ... then I will hear from heaven and forgive their sin and heal their land"). 2 Chr 12:7: «נִכְנְעוּ לֹא אַשְׁחִיתֵם» ("they have humbled themselves; I will not destroy them").
+Passages: 1 Kgs 21:29: «הֲרָאִיתָ כִּי־נִכְנַע אַחְאָב מִלְּפָנָי יַעַן כִּי־נִכְנַע מִפָּנַי לֹא־אבי הָרָעָה בְּיָמָיו» ("have you seen that Ahab has humbled himself before me? Because he has humbled himself before me, I will not bring the evil in his days"). 2 Kgs 22:19-20: «יַעַן רַךְ־לְבָבְךָ וַתִּכָּנַע מִפְּנֵי יְהוָה ... לָכֵן הִנְנִי אֹסִפְךָ עַל־אֲבֹתֶיךָ» ("because your heart was soft and you humbled yourself before YHWH ... therefore, behold, I will gather you to your fathers"). 2 Chr 7:14: «וְיִכָּנְעוּ עַמִּי אֲשֶׁר נִקְרָא־שְׁמִי עֲלֵיהֶם ... וַאֲנִי אֶשְׁמַע מִן־הַשָּׁמַיִם וְאֶסְלַח לְחַטָּאתָם וְאֶרְפָּא אֶת־אַרְצָם» ("and my people over whom my name is called humble themselves ... then I will hear from heaven and forgive their sin and heal their land"). 2 Chr 12:7: «נִכְנְעוּ לֹא אַשְׁחִיתֵם» ("they have humbled themselves; I will not destroy them").
 Reason: For: the passages at the centre are YHWH's own words, and they state why He acts: because one humbles himself He defers the evil, hears, forgives and heals, and His people are those "over whom my name is called". Against: the concept is the human act of humbling, traced reign by reign in narrative (1 Kgs 21:27; 2 Chr 32:26; 33:12-13, 23; 36:12), and the reason YHWH gives lies in the human act, not in a declaration of who He is.
 
 ### U0399. Idols and abominations: the idols in the heart and the abominations of the nations
@@ -304,3 +304,115 @@ Reason: The passages are Elijah's challenge and the narrative of Carmel (1 Kgs 1
 
 Not selected.
 Reason: The passages are the narrator's formula and account of the high places (1 Kgs 3:2-3; 15:14; 22:44; 2 Kgs 14:4; 18:4, 22; 23:8, 13).
+
+### U0405. The enemy from the north: Babylon YHWH's servant, and the yoke that brings life
+
+Undecided.
+Passages: Jer 27:5-6: «אָנֹכִי עָשִׂיתִי אֶת־הָאָרֶץ אֶת־הָאָדָם וְאֶת־הַבְּהֵמָה ... בְּכֹחִי הַגָּדוֹל וּבִזְרוֹעִי הַנְּטוּיָה וּנְתַתִּיהָ לַאֲשֶׁר יָשַׁר בְּעֵינָי וְעַתָּה אָנֹכִי נָתַתִּי אֶת־כָּל־הָאֲרָצוֹת הָאֵלֶּה בְּיַד נְבוּכַדְנֶאצַּר מֶלֶךְ־בָּבֶל עַבְדִּי» ("I made the earth, man and beast ... by my great power and my outstretched arm, and I give it to whom it is right in my eyes; and now I have given all these lands into the hand of Nebuchadnezzar king of Babylon, my servant"). Jer 25:9: «הִנְנִי שֹׁלֵחַ וְלָקַחְתִּי אֶת־כָּל־מִשְׁפְּחוֹת צָפוֹן נְאֻם־יְהוָה וְאֶל־נְבוּכַדְרֶאצַּר מֶלֶךְ־בָּבֶל עַבְדִּי» ("behold, I am sending and will take all the clans of the north, declares YHWH, and Nebuchadrezzar king of Babylon, my servant"). Jer 21:8: «הִנְנִי נֹתֵן לִפְנֵיכֶם אֶת־דֶּרֶךְ הַחַיִּים וְאֶת־דֶּרֶךְ הַמָּוֶת» ("behold, I set before you the way of life and the way of death").
+Reason: For: the concept rests on YHWH's own words, and at Jer 27:5-6 He grounds the gift of dominion to Babylon in who He is, the maker of the earth who gives it to whom He wills. Against: the subject of the concept is the foreign instrument and the choice of surrender set before Judah (Jer 1:14; 6:22; 27:12; 38:2), not a declaration of who God is; the same question stands as for U0344.
+
+### U0406. Seventy years
+
+Not selected.
+Reason: YHWH's words (Jer 25:11-12; 29:10) fix the term of Babylon's rule and of the exile; they declare a time, not who He is or why He acts.
+
+### U0407. Release (deror) proclaimed and betrayed
+
+Not selected.
+Reason: The concept is the covenant of release and its breaking (Jer 34:8-22); YHWH's answering "release" to the sword is a sentence on the people, not a declaration of Himself.
+
+### U0408. The new and everlasting covenant
+
+Undecided.
+Passages: Jer 31:31-34: «הִנֵּה יָמִים בָּאִים נְאֻם־יְהוָה וְכָרַתִּי אֶת־בֵּית יִשְׂרָאֵל וְאֶת־בֵּית יְהוּדָה בְּרִית חֲדָשָׁה ... נָתַתִּי אֶת־תּוֹרָתִי בְּקִרְבָּם וְעַל־לִבָּם אֶכְתֲּבֶנָּה וְהָיִיתִי לָהֶם לֵאלֹהִים וְהֵמָּה יִהְיוּ־לִי לְעָם ... כִּי־כוּלָּם יֵדְעוּ אוֹתִי ... כִּי אֶסְלַח לַעֲוֺנָם וּלְחַטָּאתָם לֹא אֶזְכָּר־עוֹד» ("behold, days are coming, declares YHWH, and I will cut with the house of Israel and the house of Judah a new covenant ... I will put my law within them and on their heart I will write it, and I will be their God and they shall be my people ... for they shall all know me ... for I will forgive their iniquity and their sin I will remember no more"). Jer 32:40: «וְכָרַתִּי לָהֶם בְּרִית עוֹלָם אֲשֶׁר לֹא־אָשׁוּב מֵאַחֲרֵיהֶם לְהֵיטִיבִי אוֹתָם» ("and I will cut with them an everlasting covenant, that I will not turn back from them, to do them good"). Heb 8:8: «Ἰδοὺ ἡμέραι ἔρχονται, λέγει κύριος» ("behold, days are coming, says the Lord").
+Reason: For: the centre of the concept is YHWH's own declaration of the covenant He will make, which holds the covenant formula ("I will be their God") and gives His forgiveness as the ground of their knowing Him. Against: the concept is the covenant as such, and much of it is the apostolic exposition of the better covenant, its mediator, its blood and its ministry (Heb 7:22; 8:6, 13; 9:15; 12:24; 2 Cor 3:3-14), not God's declaration of who He is.
+
+### U0409. The new heart and new spirit
+
+Not selected.
+Reason: YHWH's first-person promise (Ezek 11:19; 36:26), with the call of 18:31, declares the heart He will give His people, not who He is or why He acts.
+
+### U0410. Shame and self-loathing in restoration
+
+Not selected.
+Reason: The concept is the people's remembering and self-loathing after restoration (Ezek 6:9; 16:61; 20:43; 36:31); YHWH's word «לֹא לְמַעַנְכֶם אֲנִי־עֹשֶׂה» ("not for your sake do I act", Ezek 36:32) stands beside it, but the concept is the people's shame, not His reason.
+
+### U0411. Cleansing and atonement; removal of iniquity and cleansing from sin
+
+Not selected.
+Reason: YHWH's first-person words of cleansing (Ezek 36:25; Zech 3:4, 9; 13:1-2) and the rites of Ezek 43; 45 declare what He does for His people and what the priests do, not who He is or why He acts.
+
+### U0412. Permanence pledged by the order of creation: Israel, David and the Levites
+
+Undecided.
+Passages: Jer 31:35-36: «כֹּה אָמַר יְהוָה נֹתֵן שֶׁמֶשׁ לְאוֹר יוֹמָם חֻקֹּת יָרֵחַ וְכוֹכָבִים לְאוֹר לָיְלָה רֹגַע הַיָּם וַיֶּהֱמוּ גַלָּיו יְהוָה צְבָאוֹת שְׁמוֹ אִם־יָמֻשׁוּ הַחֻקִּים הָאֵלֶּה מִלְּפָנַי ... גַּם זֶרַע יִשְׂרָאֵל יִשְׁבְּתוּ» ("thus says YHWH, who gives the sun for light by day, the statutes of moon and stars for light by night, who stirs the sea so that its waves roar, YHWH of hosts is His name: if these statutes depart from before me ... then also the seed of Israel shall cease"). Jer 33:20-21: «כֹּה אָמַר יְהוָה אִם־תָּפֵרוּ אֶת־בְּרִיתִי הַיּוֹם וְאֶת־בְּרִיתִי הַלָּיְלָה ... גַּם־בְּרִיתִי תֻפַר אֶת־דָּוִד עַבְדִּי» ("thus says YHWH: if you can break my covenant of the day and my covenant of the night ... then also my covenant with David my servant may be broken").
+Reason: For: the passages are wholly YHWH's own words, opening with the proclamation of His name as the one who orders sun, moon and sea, and they pledge His faithfulness by His own order of creation. Against: what the concept holds is the permanence of Israel, of David's throne and of the Levites, the objects of the pledge, not a declaration of who God is.
+
+### U0413. The covenant formula: "they shall be my people, and I will be their God"
+
+Selected.
+Passages: Ezek 36:28: «וִהְיִיתֶם לִי לְעָם וְאָנֹכִי אֶהְיֶה לָכֶם לֵאלֹהִים» ("and you shall be my people, and I will be your God"). Ezek 37:27-28: «וְהָיִיתִי לָהֶם לֵאלֹהִים וְהֵמָּה יִהְיוּ־לִי לְעָם וְיָדְעוּ הַגּוֹיִם כִּי אֲנִי יְהוָה מְקַדֵּשׁ אֶת־יִשְׂרָאֵל» ("and I will be their God and they shall be my people, and the nations shall know that I am YHWH who sanctifies Israel"). Zech 8:8: «וְהָיוּ־לִי לְעָם וַאֲנִי אֶהְיֶה לָהֶם לֵאלֹהִים בֶּאֱמֶת וּבִצְדָקָה» ("and they shall be my people, and I will be their God, in truth and in righteousness"). Zech 13:9: «אָמַרְתִּי עַמִּי הוּא וְהוּא יֹאמַר יְהוָה אֱלֹהָי» ("I will say, it is my people, and it will say, YHWH is my God"). Zech 10:6: «כִּי אֲנִי יְהוָה אֱלֹהֵיהֶם וְאֶעֱנֵם» ("for I am YHWH their God and I will answer them").
+Reason: The concept is a formula spoken by YHWH Himself in which He declares who He is to His people ("I will be their God"), joined in its passages to "I am YHWH"; it is God's own statement of Himself in relation to His people.
+
+### U0414. The prophet's suffering for the word, and his laments
+
+Not selected.
+Reason: The passages are the prophet's own complaints and the narrative of his sufferings (Jer 8:23; 11:19; 15:10, 16; 20:7-18; 38:6), not God's words.
+
+### U0415. The prophet as a sign (mofet)
+
+Not selected.
+Reason: YHWH's words make the prophet a sign (Ezek 12:6; 24:24), and the sign ends in the people knowing "that I am the Lord YHWH", but the concept is the prophet's sign-act, not God's declaration of Himself.
+
+### U0416. Plucking up and planting: the two works of YHWH
+
+Undecided.
+Passages: Jer 18:7-10: «רֶגַע אֲדַבֵּר עַל־גּוֹי וְעַל־מַמְלָכָה לִנְתוֹשׁ ... וְשָׁב הַגּוֹי הַהוּא מֵרָעָתוֹ ... וְנִחַמְתִּי עַל־הָרָעָה אֲשֶׁר חָשַׁבְתִּי לַעֲשׂוֹת לוֹ» ("at one moment I speak concerning a nation and a kingdom, to pluck up ... and that nation turns from its evil ... and I relent of the evil that I thought to do to it"). Jer 31:28: «כַּאֲשֶׁר שָׁקַדְתִּי עֲלֵיהֶם לִנְתוֹשׁ ... כֵּן אֶשְׁקֹד עֲלֵיהֶם לִבְנוֹת וְלִנְטוֹעַ נְאֻם־יְהוָה» ("as I watched over them to pluck up ... so I will watch over them to build and to plant, declares YHWH"). Jer 42:10: «וּבָנִיתִי אֶתְכֶם וְלֹא אֶהֱרֹס ... כִּי נִחַמְתִּי אֶל־הָרָעָה אֲשֶׁר עָשִׂיתִי לָכֶם» ("and I will build you and not tear down ... for I relent of the evil which I have done to you"). Jer 45:4: «הִנֵּה אֲשֶׁר־בָּנִיתִי אֲנִי הֹרֵס» ("behold, what I have built I am tearing down").
+Reason: For: the passages are YHWH's own words, and in Jer 18:7-10 He states the rule by which He acts toward nations and why He relents, a statement of why He acts. Against: the concept is first the prophet's charge over the nations (Jer 1:10) and the two works as announced events, and the reason stated lies in the nation's turning, not in a declaration of who God is; the same question stands as for U0398.
+
+### U0417. The sentence on a royal house
+
+Not selected.
+Reason: YHWH's sentences through the prophets (1 Kgs 14:10-11; 16:3-4; 21:21-24) and their narrated fulfilment declare the end of the houses of Jeroboam, Baasha and Ahab, not who He is.
+
+### U0418. YHWH's steadfast love (hesed) that does not end
+
+Selected.
+Passages: Jer 9:23: «כִּי אִם־בְּזֹאת יִתְהַלֵּל הַמִּתְהַלֵּל הַשְׂכֵּל וְיָדֹעַ אוֹתִי כִּי אֲנִי יְהוָה עֹשֶׂה חֶסֶד מִשְׁפָּט וּצְדָקָה בָּאָרֶץ כִּי־בְאֵלֶּה חָפַצְתִּי נְאֻם־יְהוָה» ("but in this let him who boasts boast, that he understands and knows me, that I am YHWH who does steadfast love, justice and righteousness in the earth, for in these I delight, declares YHWH"). Jer 31:3: «וְאַהֲבַת עוֹלָם אֲהַבְתִּיךְ עַל־כֵּן מְשַׁכְתִּיךְ חָסֶד» ("and with an everlasting love I have loved you; therefore I have drawn you with steadfast love"). Jer 16:5: «כִּי־אָסַפְתִּי אֶת־שְׁלוֹמִי מֵאֵת הָעָם־הַזֶּה נְאֻם־יְהוָה אֶת־הַחֶסֶד וְאֶת־הָרַחֲמִים» ("for I have taken away my peace from this people, declares YHWH, the steadfast love and the compassion").
+Reason: The concept is YHWH's own hesed, and its centre is His declaration of Himself, "I am YHWH who does steadfast love ... for in these I delight" (Jer 9:23), with His word of why He draws His people (31:3); Lamentations' confession (Lam 3:22-23, 32) and the people's praise (Jer 33:11) answer that declaration.
+
+### U0419. The anger of YHWH against his own people; YHWH's wrath and its limit
+
+Not selected.
+Reason: The concept is YHWH's wrath, but its passages are almost wholly the poet's lament, the Chronicler's narrative and the prophet's report (Lam 1:12; 2:1-6; 4:11; 5:22; 2 Chr 36:16; Zech 1:2; 7:12), with YHWH's own words only at Zech 1:15; 8:14; 10:3 and 2 Chr 12:7.
+
+### U0420. Rejected for ever? YHWH's rejection of his people and its limit
+
+Not selected.
+Reason: The passages are the poet's lament and confession (Lam 2:7; 3:17, 31-33, 45; 5:20, 22), not God's own words.
+
+### U0421. The punishment of Zion completed
+
+Not selected.
+Reason: The passages are the poet's words to Zion (Lam 4:11, 22), not God's statement.
+
+### U0422. The land of Israel: desolated, restored and divided
+
+Not selected.
+Reason: YHWH's words (Ezek 6:14; 36:34; 47:14) concern the land, its desolation, restoration and division, not who He is or why He acts.
+
+### U0423. YHWH's anointed and the fall of the kingdom
+
+Not selected.
+Reason: The passages are the poet's lament over the king and kingdom (Lam 2:2, 6, 9; 4:20; 5:16), not God's words.
+
+### U0424. The condition: "if your sons keep their way, to walk before me"
+
+Not selected.
+Reason: YHWH's conditional words to Solomon and Jeroboam (1 Kgs 3:14; 6:12; 9:4-9; 11:38), with David's and Solomon's citations (2:4; 8:25), set the condition of the king's obedience; they declare the terms on the throne, not who God is or the reason for an act of His.
+
+### U0425. "For the sake of David my servant", and the lamp in Jerusalem
+
+Selected.
+Passages: 2 Kgs 19:34: «וְגַנּוֹתִי אֶל־הָעִיר הַזֹּאת לְהוֹשִׁיעָהּ לְמַעֲנִי וּלְמַעַן דָּוִד עַבְדִּי» ("and I will defend this city to save it, for my own sake and for the sake of David my servant"; again 20:6). 1 Kgs 11:13: «רַק אֶת־כָּל־הַמַּמְלָכָה לֹא אֶקְרָע שֵׁבֶט אֶחָד אֶתֵּן לִבְנֶךָ לְמַעַן דָּוִד עַבְדִּי וּלְמַעַן יְרוּשָׁלִַם אֲשֶׁר בָּחָרְתִּי» ("only I will not tear away all the kingdom; one tribe I will give to your son, for the sake of David my servant and for the sake of Jerusalem which I have chosen"). 1 Kgs 11:36: «וְלִבְנוֹ אֶתֵּן שֵׁבֶט־אֶחָד לְמַעַן הֱיוֹת־נִיר לְדָוִיד־עַבְדִּי כָּל־הַיָּמִים לְפָנַי בִּירוּשָׁלִַם» ("and to his son I will give one tribe, so that there may be a lamp for David my servant always before me in Jerusalem").
+Reason: The concept is the reason YHWH Himself gives for His acts, "for my own sake and for the sake of David my servant" and "for the sake of Jerusalem which I have chosen", spoken in His own words (1 Kgs 11:12-13, 32-36; 2 Kgs 19:34; 20:6); the narrator's statements (1 Kgs 15:4; 2 Kgs 8:19) repeat that reason.
