@@ -19,3 +19,40 @@ Before beginning the study I prayed in secret that the Lord's name be hallowed a
 5. The Numbers handed-on items Num.P3.H.012 (the angel of YHWH in Num 22) and Num.P3.H.015 (the class "prophet" for Balaam), and the register entry r01-086 and r01-087 (Rahlfs Num 24:7).
 6. The council's selection notes for U0022 (first-group-d01.md; notes 2027-01-02-d01-select.md) and the second-group reasons that name U0022 (second-group-d01.md on U0006 and U0019; second-group-review-d07.md on U0019; second-group-d10.md on U0723).
 7. The order of studies (U0022 at place 16 of the first group, assigned 2027-01-02 to study-02).
+
+## Method as carried out
+
+- Locating. Two scripts, kept in /home/user/scratch/study-02/u0022/, only locate and print; every judgement was made by reading. locate_bc.py printed every verse where a word for blessing and a word for curse stand within three verses of each other (by the word-for-word gloss line, or the Greek stems εὐλογ-, καταρ-, ἀναθεμ-, καταθεμ-), and every verse naming Balaam or Balak: 155 verses. locate_pb.py printed the verses with the wording of the priestly blessing: 30 verses. v.py and lxx.py printed the Hebrew, Greek and Greek Old Testament texts.
+- Reading. I read Num 6:22-27 and Num 22-24 in full in Hebrew, with the Greek of the key verses. I then read every located verse in its context, and the passages found by reading (Gen 12:1-3; 13:14-17; 27:1-40; 28:1-4, 13-14; 49:8-12; Deut 10:8-9; 18:1-5; 21:5; 23:4-7; Josh 24:9-10; 2 Sam 6:18; 7:29; 16:5-13; 1 Kgs 2:8, 44-45; 1 Chr 17:27; 23:13; 2 Chr 30:27; Neh 13:1-3; Ps 4; 67; 80; 109; 118:26; 128-129; 134; Prov 26:2; Zech 8:13; Jer 31:23; Mal 1:6-2:4; Luke 24:50-51; Gal 3:8-17; Heb 12:16-17; 2 Pet 2:15-16; Jude 11; Rev 2:14).
+- The matrix was tested for every passage of the concept; record section 13 gives the findings.
+- Coverage check (script): each of the 185 located verses is named in the record, as counted, observed or excluded.
+- The apocrypha: the Greek books of the CCAT Rahlfs text were searched for verses with both a blessing and a curse word (Tobit 13:14; Sirach 3:9 found and read). I did not need the branch apocrypha-pseudepigrapha for this study, and nothing was read from it or written to it.
+
+## Decisions of scope
+
+- The account (Num 22-24) is counted from Balak's first request to Balaam's last answer (22:6 to 24:13), in the verses that carry the words of blessing, curse, or the word in Balaam's mouth. The oracle of the latter days (24:14-25) is left to U0019, as the council's note on U0019 says.
+- The priestly blessing and the texts that take it up are counted (group F), because the entry includes Num 6:22-27 and the list has no other place for them. Whether they belong here is handed on (HO-U0022-01).
+- The entry's open disagreement (U0014 or a broader concept) was settled by reading (record F1). Balaam's class label and the messenger of Num 22 are already before the council (Num.P3.H.012, Num.P3.H.015, r01-086); I did not hand them on again.
+
+## Reference of facts
+
+The facts this study uses are the dates of Genesis, Leviticus, Numbers, Deuteronomy, Joshua, Judges, 1-2 Samuel, 1 Kings, 1-2 Chronicles, Nehemiah, Psalms, Proverbs, Micah, Zechariah, Jeremiah, Daniel, Malachi, Luke, Galatians, Hebrews, 2 Peter, Jude and Revelation, with canon_fact. I signed these today, as s-U0013 or s-U0027, after verifying them. I did not sign them again as s-U0022, because the same agent signing the same facts under a third name would make the count of readers look larger than it is. I signed no other fact, and I corrected none.
+
+## Outside sources
+
+- Downloaded once, in full, into the library and indexed: Philo, De vita Mosis I-II, Greek (ed. Cohn), from the First1KGreek repository (raw.githubusercontent.com path in INDEX.md, CC BY-SA 4.0). I re-read the index line ten seconds after writing it. I read Mos. 1.263-299.
+- Read from the library: Josephus, Antiquities 4.6 (Whiston's English translation only, gutenberg 2848), weighed as a translation.
+- No refusal was met.
+- Not in the library, no claim made (citation needed): the Targum Onqelos on Num 23:20-23; the Samaritan Pentateuch and Qumran texts of Num 23; the Deir Alla plaster texts.
+
+## Work record
+
+- 03:33 record written (sections 1-19); quotations checked by script (/home/user/scratch/study-02/u0027/quotecheck.py) against the Hebrew and Greek texts of the 66 books, and three corrected (Prov 26:2 to its written form «לא»; Gal 3:13 to the genitive; an accent in Gal 3:14). Unverified claims removed before commit: the count of uses of קבב, and a description of the Deir Alla texts. Record committed and pushed (e89023ad).
+- 11 queue lines appended (numbers 5, deuteronomy 5, psalms 1), carrying the 9 changes of record section 13.
+- handed-on.jsonl written, 5 lines.
+- Related waiting concept: U0019 (kings from Abraham's body, the sceptre and the star), which the list places beneath U0022 and which stands in the same oracles (Num 24:7, 14, 17-19). My reading of Num 24 and of Gen 49:9-10 bears on it directly.
+- 03:33 study closed.
+
+## Prayer at the close
+
+At the close of the study I prayed in secret in thanksgiving that YHWH, who is not a man that he should lie or repent, blessed his people and turned the curse into a blessing because he loved them, and asked that whatever in this work is in error be corrected and that nothing in it be taken for his word that is not, in the name of Jesus.
