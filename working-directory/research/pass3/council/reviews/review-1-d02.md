@@ -37,3 +37,39 @@ H01 (earth or land), H02 (the remnant after the fire), H03 (the Books and scope 
 Q01 (Ezek 38:19 → Zeph 1:18) points from the later to the earlier and joins exact words at both ends; sound. Q05 (additions to Zeph.P3.concept.2) and Q06 (the Greek of Ezek 36:5, «ἐν πυρὶ θυμοῦ μου», located in Rahlfs) are sound. Q02 and Q03: see rv1-d02-001.
 
 **Count for U0317: corrections 2; readings added 0; register entries 2.**
+
+---
+
+## U0162. YHWH a jealous God, a consuming fire
+
+**What I read.** The entry (concept-list 67, with 248.1.1 beneath U0077) and the entries of U0316 and U0317 beneath it; `concepts/U0162/record.md`, `notes-s-U0162.md`, `handed-on.jsonl` in full; the eight queue lines of phase "concept study U0162" (Deuteronomy, 1 Kings, Ezekiel, Zephaniah, Hebrews). Every counted passage in Hebrew or Greek with its context, among them Exod 20:1-6; 24:15-18; 34:10-16; Num 25:1-13; Deut 4:9-24; 5:6-10; 6:13-15; 9:1-3; 29:17-27; 32:15-22; Josh 24:14-24; Ps 69:10; 78:56-72; 79:1-7; 119:139; Nah 1:1-8; Isa 9:5-6; 26:9-21; 33:14-16; 37:30-32; 42:8-13; 59:15-20; 63:15; Joel 2:18; Zeph 1:18; 3:8; Ezek 5:11-13; 8:3-5; 16:38-42; 23:22-25; 36:5-7; 38:18-20; 39:25; 1 Kgs 14:22-23; 19:9-18; 2 Kgs 10:16, 28-31; 19:31; Zech 1:14-16; 8:2-3; Heb 10:26-31; 12:18-29; 1 Cor 10:19-22; 2 Cor 11:2; Rom 10:19; 11:11-14; John 2:13-17; and Jas 4:4-5. Of those set apart, to judge the boundary: Isa 29:6; 30:27-30; Lam 2:3; Ezek 35:11; Song 8:6; Num 5:14. The Pass 3 links of Isaiah at Isa 37:32 (Isa.37.30a>L1); the reference of facts for every book used, with the signature lists.
+
+All Hebrew and Greek quotations were located in the edition; all stand as quoted except the bracketed word in 2 Kgs 19:31, corrected below. The first hearers are kept apart from later disclosure at Deut 32:21 / Rom 10-11 (D08; section 5) and Deut 4:24 / Heb 12:29. No claim rests on a source outside Scripture. The count (45 passages in 18 books) is right.
+
+### Plainly wrong (corrected)
+
+1. **The order of the Psalms** (section 2, the paragraph before the passages). The record says the psalms "are read after the Torah", and gives as its reason that Ps 78 tells the history "to Shiloh and David as past" and that Ps 79 is "at least as late as the fall of the city" (79:1). Its own reasons place Ps 78 after David (78:68-72) and Ps 79 after 587 BC, yet P11 and P12 stand between Deuteronomy and Joshua, before Nahum, Isaiah and Ezekiel. The brief requires the passages in the order of writing, and the reference leaves an open-ended book to the analyst's reading of the text. Corrected by a marked note that keeps the numbering (other records cite P11-P14) and states where P11 and P12 are to be read; the timeline (section 6) already has Ps 79 in the exile. No finding rests on the order and no queue line is required.
+2. **2 Kgs 19:31, the quotation** (P37; section 3). The record quotes «קִנְאַת יְהוָה [צְבָאוֹת] תַּעֲשֶׂה־זֹּאת» without saying what the bracket means; the written text of the edition has no «צְבָאוֹת» here (it is the marginal reading), while Isa 9:6 and 37:32 have it. Corrected with a marked note in P37 and section 3.
+3. **A link called "formula"** (P17; section 5, pair 8). The record cites the matrix link Isa 37:32 → Isa 9:6 as "formula". The Pass 3 instructions ("Links") allow no link of that type, and the Isaiah analyst has already retyped it in the Pass 3 links (Isa.37.30a>L1, "repetition of the guarantee"). Corrected with marked notes; no queue line is required, since the Pass 3 link already holds the right kind.
+
+### Left open by the text (readings added)
+
+1. **D10, Isa 30:27, 30 and 29:6.** The study counts the consuming fire where it is "YHWH himself or his glory", including the simile of Exod 24:17 («כְּאֵשׁ אֹכֶלֶת»), and sets Isa 29:6 and 30:27, 30 apart as "an image only". In Isa 30:27 the simile is of YHWH himself as he comes: «הִנֵּה שֵׁם־יְהוָה בָּא ... וּלְשׁוֹנוֹ כְּאֵשׁ אֹכָלֶת». The text leaves both readings open; the other reading is added to section 7 as D10 with its support.
+
+### Other findings (dispute register)
+
+None for this study. The boundary and the placement questions that the record raises are all handed on.
+
+### The matters the study handed on
+
+H01 (placement beneath U0077), H02 (man's zeal for YHWH), H03 (Jehu's zeal), H04 (Books and Includes) and H05 (Jas 4:5) are sound; each quotes the text correctly and states the options with their support. H03 is fairly stated: the text holds 2 Kgs 10:30, 10:31 and Hos 1:4 without harmonising them.
+
+### The queue lines
+
+Q02 (1 Kgs 14:22 → Deut 32:16, 21), Q03 (Ezek 8:3 → Deut 32:16, 21), Q04 (Ezek 36:5 → Zeph 3:8, 1:18) each point from the later text to the earlier and join exact words at both ends; Q06 and Q07 (the Greek checked in Rahlfs) and Q08 (additions to Deut.concept.23) are sound. Q01 (Deut 4:24 → Exod 24:17) and Q05 (Zeph 1:18 → Deut 32:21-22) ask for links already held in the Pass 3 links (Deut.L.new.13; Zeph.P3.link.a6); the U0317 study has already queued notes answering both and added a correction to section 9 of this record, which I checked and found right. No further line is needed.
+
+### A note on the reference of facts
+
+The notes say that the facts for Heb, 1 Cor, 2 Cor, Rom and John were "used for order only, not signed". The reference's rule is that an analyst who uses a fact with fewer than ten signatures verifies it and signs. By the times recorded in `facts/order-of-writing.json`, when s-U0162 signed other facts (03:27 UTC) Heb, 1 Cor, 2 Cor and John had fewer than ten signatures. Each has since reached ten independent signatures, so no fact the study used now stands unverified, and a signature cannot now be added in the analyst's name. I record the lapse here and make no entry in the register, since nothing remains to decide.
+
+**Count for U0162: corrections 3; readings added 1; register entries 0.**
