@@ -51,3 +51,7 @@ U0519 (God who keeps covenant and steadfast love, and remembers his covenant) co
 ## Prayer at the close
 
 I gave thanks to the Lord for His faithfulness in remembering His covenant, asked forgiveness for any error in this record and that nothing in it add to or alter His word, and asked in the name of Jesus that the work serve the understanding of what He has said.
+
+## Reference of facts
+
+Verified from their scriptural basis and signed in facts/order-of-writing.json (2027-01-02, 02:25 UTC): the dates of Genesis, Exodus, Leviticus, Deuteronomy, Psalms, 2 Kings, 1 Chronicles, Nehemiah, Jeremiah, Ezekiel and Luke, and order.canon_fact. No fact was found wrong. Commits: ef8ad1b (record), e45ee71 (signatures).
