@@ -170,6 +170,7 @@ What they decide for this record:
     - «מָתַי יַעֲבֹר הַחֹדֶשׁ וְנַשְׁבִּירָה שֶּׁבֶר וְהַשַּׁבָּת וְנִפְתְּחָה־בָּר» (8:5).
     - The sabbath holds back the market, and the traders wait for it to pass. Its own words show the day kept against trade, as in Neh 13, but they speak of the traders' heart and not of the command.
     - It is counted as weak. With new moon and sabbath joined, it is near B1.
+    - *Corrected in review 3 by d04, 2027-01-02:* the concept link on Amos.8.4b is **held** with H7, not applied. The passage stays in the count as the study placed it, marked weak. Reason: the study hands on (H7) whether Amos 8:5 is counted or goes with B1, and gives the second option support from the words ("the traders' heart, not ... the command"; new moon and sabbath joined as in B1). Its count therefore rests on a reading the study holds open, and B1, with which it may go, is held. Under decisions-review2-d07, rule 3 (no concept link while the reading it needs is open; like readings go alike) and d05 rule 3 (a passage waits with its like), the link is held until H7 is decided. A hold line is appended to `amos/queue.jsonl`.
 
 **Isaiah (740-681 BC).** Outside the Books.
 
@@ -216,7 +217,7 @@ What they decide for this record:
 34. **Neh.13.19a** (13:19-21). In the Includes. Not held. T3. «וַיִּסָּגְרוּ הַדְּלָתוֹת ... אֲשֶׁר לֹא יִפְתָּחוּם עַד אַחַר הַשַּׁבָּת» (13:19); «לֹא־בָאוּ בַּשַּׁבָּת» (13:21).
 35. **Neh.13.22a** (13:22). Held. T3. «לְקַדֵּשׁ אֶת־יוֹם הַשַּׁבָּת».
 
-**Luke (AD 30, open end)**
+**Luke (AD 30, open end)** *Corrected in review 3 by d04, 2027-01-02: the reference of facts gives Luke 30 to 64 (`testimony.from` 30, `to` 64), not an open end. Read "Luke (AD 30-64)". Nothing in the count rests on it.*
 
 36. **Luke.6.1b** (6:1-5). Held: Luke.P3.concept.48. T6.
     - «Τί ποιεῖτε ὃ οὐκ ⸀ἔξεστιν τοῖς σάββασιν;» (6:2);
@@ -429,6 +430,8 @@ Each link was looked up in the matrix, the Pass 3 `links.jsonl` (in every record
 - Isaiah (740-681 BC) is later than Exodus by the reference.
 - The matrix and Pass 3 hold no link from Isa 56 to the Torah's sabbath.
 
+*Corrected in review 3 by d04, 2027-01-02.* The links listed above between Leviticus and Exodus (Lev 19:30 → Exod 31:13; Lev 23:3 → Exod 31:15 and 35:2; Lev 25:2 → Exod 23:10) are reported under "from the later text to the earlier", but the reference of facts gives Exodus (1446-1406 BC) and Leviticus (1445-1406 BC) overlapping ranges, the record gives no basis from the texts for their direction, and the Leviticus records hold them (Lev.P3.links.hold; Lev.P3.link.a4) without one. The record itself says of Lev 19:3 and Exod 31:13 that "the texts give no direction". Under decisions-review2-d07, rule 6 (with d02 rule 2: "A study that reports a book analyst's held links does the same for each") and decisions-review1-d01, rule 3, the direction of each of these four links is recorded here as **unsettled** until a basis from the texts is stated. (Num 15:32-36 → Exod 31:14 is not affected: the Numbers record gives its basis, that Numbers refers to what was spoken at Sinai; Deut 5:12 → Exod 20:8 has the record's own basis, Deut 1:3.) Whether Lev 1:1 («מֵאֹהֶל מוֹעֵד», spoken from the tent that Exod 40 sets up) gives such a basis is left to the Leviticus links and the council. No queue line is needed: the links are the book analyst's, and this note corrects only the record's report of their direction.
+
 **Not proposed; observations, with the direction unsettled:**
 - **Lev 19:3 «וְאֶת־שַׁבְּתֹתַי תִּשְׁמֹרוּ» and Exod 31:13.** The two books have overlapping ranges, and the texts give no direction (d07 rule 6). A link exists from Lev 19:30 (added by the book analyst), and none from 19:3.
 - **Neh 9:14 «שַׁבַּת קָדְשְׁךָ»** shares «שַׁבַּת־קֹדֶשׁ» with Exod 16:23, but Nehemiah sets it at Sinai (9:13), after the manna. Which text it takes up is left open, and no link is proposed.
@@ -505,8 +508,9 @@ No line of any queue was changed.
 Given in full in `handed-on.jsonl`:
 - **H1.** The placement beneath U0112 (the entry's open disagreement) and B1: the sabbath as an appointed time of worship and offering. 18 passages held.
 - **H2.** The sabbath disputes of John 5, 7 and 9 (the entry's open point). 5 passages held, with this study's reading.
+  - *Corrected in review 3 by d04, 2027-01-02:* H2 in `handed-on.jsonl` quotes John 5:10 without the SBLGNT marks («Σάββατόν ἐστιν, καὶ οὐκ ἔξεστίν σοι ἆραι τὸν κράβαττον»). The edition prints «Σάββατόν ἐστιν, ⸀καὶ οὐκ ἔξεστίν σοι ἆραι τὸν ⸀κράβαττον», as section 2 (B2) gives it. Read H2 with the marks. The handed-on line is left as written.
 - **H3.** The widening of the Books to Leviticus, Numbers, Deuteronomy, Amos, Isaiah, 2 Chronicles and Matthew (for the project director).
 - **H4.** Passages held by merged records that the entry excludes: Exod.21.2a, Mark.1.21b, Mark.6.1b, Mark.15.42b, Mark.16.1b (for the list; for jim).
 - **H5.** The entry names Lev.P3.concept.15 for Lev 25:2-7 and 26:34-35, but that record is the jubilee's redemption and release, and it holds neither passage (for the list).
 - **H6.** The ground clauses of Exod 20:11 and 31:17. This refers to U0004.H2, is not closed, and gives this study's reading.
-- **H7.** The weak count of Amos 8:5, and its nearness to B1.
+- **H7.** The weak count of Amos 8:5, and its nearness to B1. *Corrected in review 3 by d04, 2027-01-02:* its link is held with H7 (see passage 19).

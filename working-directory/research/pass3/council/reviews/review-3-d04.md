@@ -101,3 +101,34 @@ A smaller point, not entered: P20 (John 12:41) is assigned to T2 (i), "the glory
 **Count for U0174:** corrections 1; readings added 1; register entries 2.
 
 ---
+
+## U0114. The sabbath: remembered and hallowed, a sign between YHWH and Israel, made for man, profaned or kept
+
+**Rules in force.** Written and closed 09:45 on 2027-01-02, after all decisions of review 2; the notes state that the rules of both reviews were applied, and the record names d02, d05, d07, d08 and d11. Judged by the rules of review 2. Taken up by A13 after U0004 (recorded in the notes).
+
+**What was read.** Entry 4.3.1 (named also at 50.1, 54.2, 199.1), with its open disagreements. Record (512 lines), notes, handed-on H1-H7. In the original: Exod 16:22-30; 20:8-11; 23:10-12; 31:12-17; 34:21; 35:1-3; Lev 1:1; 19:3, 30; 23:1-4, 38; 24:8; 25:1-8; 26:1-2, 34-35, 40-45; Num 15:32-36; 28:9-10; Deut 5:12-15; Amos 8:4-6; Hos 2:13; Isa 1:13; 56:1-8; 58:13-14; 66:23; Jer 17:19-27; Ezek 20:11-26; 22:6-12, 23-31; 23:36-49; 44:23-24; 46:1-12; 2 Chr 36:20-21; Neh 9:12-15; 10:32-34; 13:15-22; Luke 6:1-11; 13:10-17; 14:1-6; 23:55-56; Matt 12:1-14; Mark 2:23-3:6; John 5:9-18; 7:21-23; 9:14-16; Col 2:16-17. The CCAT Rahlfs text for every Greek Old Testament quotation (all found; three differ only in accent), and the First1KGreek text of Philo, De vita Mosis II, for the five quotations of section 10 (all found). The 44 queue lines of the phase. The Leviticus and Numbers link records named in section 7. The reference of facts for the eighteen books the study uses, and A13's signatures (Colossians signed as s-U0114; 2 Chronicles already signed by A13 as s-U0039).
+
+**General judgement.** A large, orderly study. Its tests are stated before counting and applied passage by passage; the sabbath as a date, the week and the other appointed times are set aside on the entry's own terms; B1 and B2 are held alike on the entry's open disagreements; the passages held by merged records that the entry excludes are kept and marked (d08 rule 6(a)) and handed on (H4); H5 finds a true fault in the entry's reference to Lev.P3.concept.15. Every Hebrew quotation stands in the edition (three are lemma forms in the statement of the tests), with Ketiv and Qere marked; the Greek of the record carries the SBLGNT marks. What later Scripture does with the sabbath (the Gospels) is set apart from what the first hearers heard. Its faults are of consistency.
+
+### Plainly wrong (corrected)
+
+1. **Amos 8:5, counted and linked while its count is handed on (passage 19; H7; queue line Amos.8.4b).** The study calls the count weak and hands on (H7) whether Amos 8:5 counts or goes with B1, with support from the words for the second option; B1 is held. The link was queued as standing. Under decisions-review2-d07, rule 3 and d05 rule 3, the link is held while the reading is open and waits with its like. **Changed:** notes at passage 19 and H7; a hold line appended to `amos/queue.jsonl`.
+2. **The direction of four held links between Leviticus and Exodus (section 7).** Lev 19:30 → Exod 31:13, Lev 23:3 → Exod 31:15 and 35:2, and Lev 25:2 → Exod 23:10 are reported "from the later text to the earlier" with no basis from the texts, though the two books overlap in the reference and the record itself says of Lev 19:3 and Exod 31:13 that "the texts give no direction". A study that reports a book analyst's held links gives a basis for each or records the direction as unsettled (decisions-review2-d07, rule 6; d02 rule 2; d01 rule 3). **Changed:** a note in section 7 recording the four directions as unsettled in this record. No queue line: the links are the book analyst's.
+3. **Luke's range (section 2).** "Luke (AD 30, open end)"; the reference gives 30 to 64. **Changed:** a note.
+4. **H2, John 5:10 without its SBLGNT marks.** The handed-on line quotes «Σάββατόν ἐστιν, καὶ οὐκ ἔξεστίν σοι ἆραι τὸν κράβαττον»; the edition prints «⸀καὶ» and «⸀κράβαττον», as the record's B2 does. **Changed:** a note in section 13; the handed-on line is left as written.
+
+### Left open by the text (readings added)
+
+None. The open readings the passages raise (the ground of the command, D2; the Greek of Exod 31:13 and Amos 8:5; the referent of John's disputes, H2) are already recorded.
+
+### Other findings (register)
+
+1. **rv3-d04-006.** The link proposed Isa 56:4, 6 → Exod 31:13-16 rests on "keep my sabbaths", a phrase that stands word for word in Lev 19:3, 30 and 26:2 too, with one root each for profaning and covenant. Link or observation.
+
+**Handed-on matters.** All seven are sound. H1 and H2 keep the entry's open disagreements with every option supported; H3 is the widening of the Books (for jim); H4 and H5 are true findings for the list; H6 refers to U0004.H2 without closing it; H7 is sound, and its link is now held with it.
+
+**Under the later rules.** Nothing further.
+
+**Count for U0114:** corrections 4; readings added 0; register entries 1.
+
+---

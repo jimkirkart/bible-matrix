@@ -69,3 +69,15 @@ Member d04 of the standing council, 2027-01-02. Review: `../reviews/review-3-d04
   2. *The line is held.* Support: T1's "place" goes beyond the Description's "towns" (d08 rule 6(d)); whether the place is the towns turns on an open reading (decisions-review2-d07, rule 3); the study's own timeline calls it "promised", so it may belong to the timeline rather than to the count (decisions-review1-d07, R3).
   3. *Counted as the promise in the timeline only, with no concept link.* Support: the record's section 9 ("Promised at Sinai").
 - **What would settle it.** The council's reading of D04 and of the reach of the Description.
+
+---
+
+### rv3-d04-006. U0114: the link proposed Isa 56:4, 6 → Exod 31:13-16, where "keep my sabbaths" stands in several Torah passages
+
+- **Study:** U0114, The sabbath (record section 7; queue line on Isa.56.3a, "Add a link Isa.56.3a → Exod.31.12b", kind "allusion").
+- **Passages:** Isa 56:2, 4, 6; Exod 31:13-16; Lev 19:3, 30; 26:2; Ezek 20:12-13, 20-21.
+- **Matter.** The study joins Isa 56:4, 6 to Exod 31:13-16 on three members: «יִשְׁמְרוּ אֶת־שַׁבְּתוֹתַי» / «אֶת־שַׁבְּתֹתַי תִּשְׁמֹרוּ»; «מֵחַלְּלוֹ» / «מְחַלְלֶיהָ»; «וּמַחֲזִיקִים בִּבְרִיתִי» / «בְּרִית עוֹלָם». The first is a phrase that stands word for word in Lev 19:3, 30 and 26:2 as well (the record itself lists it so in section 3); the second and third are one root each. Ezek 20 joins "my sabbaths", their profaning and the sign.
+- **Options.**
+  1. *A link, as proposed.* Support: the three members stand together only in Exod 31:13-16, where the sabbath is made "an everlasting covenant"; the later wording taken together points there (decisions-review2-d08, rule 1: other marks that are words of the same earlier passage).
+  2. *An observation.* Support: "keep my sabbaths" is a stock phrase of the Torah (Lev 19:3, 30; 26:2); «חלל» with the sabbath is common to Exodus, Ezekiel and Nehemiah; «בְּרִיתִי» and «בְּרִית עוֹלָם» differ in wording; Isaiah speaks of "my covenant" at large, not of the sabbath made a covenant (decisions-review1-d01, rule 2; d07 R1; d11 S1).
+- **What would settle it.** A reading of whether "holding fast my covenant" in Isa 56:4, 6 takes up the sabbath-covenant of Exod 31:16 or the covenant generally, with the link families' judgement of the kind.
