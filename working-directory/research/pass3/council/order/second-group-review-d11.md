@@ -131,3 +131,137 @@ Member's judgement: strong.
 Review: confirmed.
 Rank: 1.
 Reason: The entry is placed beneath U0093 [recorded: g06.30], and its centre is the kingdom and throne as YHWH's own (1 Chr 17:14; 28:5; 29:11, 23).
+
+### U0467. YHWH stirs the spirit and turns the heart
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The entry is placed beneath U0093 [recorded: g06.33] and U0252 [agreed], and its first passage gives the stirring of Cyrus's spirit as done "that the word of YHWH by the mouth of Jeremiah might be fulfilled" (Ezra 1:1).
+
+### U0469. God's righteousness in judgement, and his mercy beyond desert
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: Both halves of the name are first-group concepts: "you are righteous" after the exile sent for the fathers' sin (Ezra 9:15; 5:12) is the confession of U0440, and the punishment "below our iniquities" (9:13) is the hesed "for ever toward Israel" (3:11) of U0418; the placement is beneath U0419, not of the first group.
+
+### U0473. "Yet once more I will shake the heavens and the earth": the shaking and the kingdom that cannot be shaken
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: In Haggai the shaking follows directly on its ground, "the word that I covenanted with you when ye came out of Egypt" (Hag 2:5-6), which is the whole of U0471, and in Hebrews it is the voice of "him that speaketh from heaven" (Heb 12:25-26), U0680; the entry's placement, beneath U0548, is by one member.
+
+### U0476. The accuser rebuked
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The rebuke rests on «הַבֹּחֵר בִּירוּשָׁלִָם» (Zech 3:2), and U0458 names Zech 3:2 as "the choice on which YHWH's rebuke of the accuser rests", so the central passage is a passage of U0458.
+
+### U0477. The work of the hands under curse and blessing
+
+Member's judgement: strong.
+Review: partial.
+Reason: The entry is placed beneath U0282, and the council kept Haggai's curse and blessing apart (d07, question 30); only Hag 1:11 names the grain, new wine and oil of U0309, whose own passages are Hosea and Joel, while the labour of the hands under uncleanness and blow (2:14, 17) is read in Deuteronomy's phrase (Deut 28:12) without a first-group concept.
+
+### U0478. Blessing from this day
+
+Member's judgement: strong.
+Review: partial.
+Reason: The entry is placed beneath U0116 [recorded], not of the first group, and the promise "from this day I will bless" (Hag 2:19) is the blessing of the covenant curse reversed, read in Haggai's own dated word; the trees it names are a strand that meets U0309, not the centre.
+
+### U0479. YHWH the giver of rain
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: U0309 contains it [agreed], and rain asked of YHWH and not of the teraphim (Zech 10:1-2) is the gift of U0309 set against the false givers.
+
+### U0482. The king who comes
+
+Member's judgement: strong.
+Review: partial.
+Reason: The placement beneath U0096 is disputed, and the standing council keeps open whether the king of Zech 9:9 is of David's house, placing U0482 beneath U0096 only if he is (d03, question 4; d07, question 23); the king lowly on a donkey who speaks peace to the nations is read in Zechariah's words, and Matt 21:5 and John 12:15 are later readings of it.
+
+### U0483. The pierced one, and the mourning over him
+
+Member's judgement: strong.
+Review: partial.
+Reason: The centre is Zech 12:10-13:1, which names no first-group concept; U0846's passages are Mark 8:31; 9:31; 10:33-34 and John 3:14; 8:28; 12:32-34, not John 19:37, and Rev 1:8 (U0920) stands beside Rev 1:7 without being a passage of this entry.
+
+### U0485. The Lord's coming to his temple
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: U0509 names among its passages the first answer "by the coming (3:1-5)" to "Where is the God of judgment?" (Mal 2:17), and that answer is the whole of this concept.
+
+### U0486. Refining and purification
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The refining of the sons of Levi (Mal 3:2-4) stands within the coming of Mal 3:1-5 that U0509 holds as its first answer.
+
+### U0487. The distinction between righteous and wicked
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: U0509 contains it [recorded: g06.97], and the distinction of Mal 3:18 is the second answer to the complaint of 3:13-15.
+
+### U0488. Serving God
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: Its passages, the complaint "It is vain to serve God" (Mal 3:14) and "his own son that serveth him" (3:17-18), are passages of U0509 (3:13-21) and of U0156 (Mal 3:17).
+
+### U0489. Holiness and uncleanness, and how they pass
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The entry is placed beneath U0064 [recorded: g06.72], and the question "shall it be holy?" (Hag 2:12) concerns flesh made holy to YHWH, holiness as U0064 holds it.
+
+### U0506. Faithfulness to covenant and its betrayal (bāḡaḏ)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The verse that names the concept opens on its ground, "Have we not all one father? hath not one God created us?" (Mal 2:10), which U0156 names among its passages, and the betrayal is profaning "the holiness of YHWH which he loved" (2:11).
+
+### U0507. The covenant with Levi, the covenant of the priesthood, and its purity
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The covenant with Levi is defined by the fear of YHWH's name it required, "he feared me, and was afraid before my name" (Mal 2:5), against the priests made contemptible (2:9), and U0196 names Mal 2:5 and 2:9 among its passages.
+
+### U0510. The messenger sent before YHWH
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The messenger of Mal 3:1 is sent to prepare YHWH's own coming, which U0509 holds as its first answer (3:1-5), so the central passage stands within U0509's passages.
+
+### U0511. Elijah sent before the day of YHWH, who comes first and restores: the turning of hearts, and the forerunner's fate
+
+Member's judgement: strong.
+Review: partial.
+Reason: Malachi's centre, Elijah sent before the day to turn the hearts (Mal 3:23-24), lies after the answer of 3:13-21 that U0509 holds and stands beneath the messenger (U0510); Mark 9:12 is not among U0846's passages, and the forerunner's fate set beside the Son of Man's is one strand of the three in the name.
+
+### U0513. The book of remembrance
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The book written before YHWH (Mal 3:16-17) is part of the second answer to the complaint that serving God is vain, which U0509 holds (3:13-21).
+
+### U0518. God remembers: his word, his servant for good, the wicked against them
+
+Member's judgement: partial.
+Review: partial.
+Reason: Only Neh 1:8 asks God to remember the word in which YHWH remembers his covenant (U0023, whose containment here is disputed), and U0023 excludes God's remembering of persons, the larger part of this concept (Neh 5:19; 13:14, 22, 29, 31).
