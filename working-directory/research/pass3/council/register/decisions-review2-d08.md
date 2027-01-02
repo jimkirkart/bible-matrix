@@ -180,3 +180,80 @@ These rules agree with entries of the same kinds in the other nine registers of 
 - **Changed.** `concepts/U0571/record.md`: note at passage 56. Queue: `john/queue.jsonl` John.4.43a.
 
 **Register review2-d04:** 8 entries, all decided; none for jim.
+
+## Register review2-d12 (member d12; studies U0342, U0744, U0700)
+
+### rv2-d12-001. U0342: John 12:12-16 counted though it does not meet test (b)
+
+- **Decision.** Options 2 and 3 together (rule 3). P16 is not counted. It is recorded in section 5 as the place where the New Testament takes up Zeph 3:16 and the title. Its two concept links, on John.12.12a and John.12.14a, are withdrawn by appended lines. The text link John.12.14a>L1 is not touched.
+- **Reason.** The passage's own words give (a), the King of Israel («ὁ βασιλεὺς τοῦ Ἰσραήλ», 12:13; «ὁ βασιλεύς σου», 12:15), and nothing of (b): no flock, no shepherding and no gathering. It is not counted for what Zeph 3:15-16 says. The held link carries only «Μὴ φοβοῦ, θυγάτηρ Σιών», and the flock, which this concept adds to U0093, is in neither text. The study sets John 1:49 aside on the same ground (rule 5). Test (b) fails on both readings of (k), so no hold is needed.
+- **Changed.** `concepts/U0342/record.md`: note at P16. Queue: `john/queue.jsonl` John.12.12a and John.12.14a.
+
+### rv2-d12-002. U0342: Matt 25:31-34 counted and Rev 19:15-16 set aside
+
+- **Decision.** Option 2 (rules 5 and 6 (c)). Matt 25:31-34 stays counted and Rev 19:15-16 stays set aside. The concept link on Matt.25.31b is held. **For jim**: U0342's Books, with the study's counting in eight books beyond them.
+- **Reason.**
+  - In Matt 25 the King names a flock as his own within «πάντα τὰ ἔθνη». He sets «τὰ πρόβατα» at his right (25:33) and receives them as «οἱ εὐλογημένοι τοῦ πατρός μου» (25:34), so (a) and (b) stand in one unit.
+  - In Rev 19:15 «ποιμανεῖ αὐτοὺς ἐν ῥάβδῳ σιδηρᾷ» is said of the nations whom the sword strikes. No flock of his people is named, so (b) fails on either sense of ποιμαίνω (HO-U0103-04).
+  - The King of Matt 25 is the Son of Man, so the passage shows the concept only as later disclosure, which the record keeps apart.
+  - The entry's Books are Micah and Zephaniah. The study counts in eight other books and has not handed them on. Under rule 6 (c) that brings the Books before jim, and the link is held until then. The U0103 link on the same passage stands (rv2-d04-001, rule 7).
+- **Recommendation for jim.** That U0342's Books take in the books whose passages meet both tests, and that the New Testament passages be recorded as later disclosure, apart from the count of what the Old Testament's first hearers could understand.
+- **Changed.** `concepts/U0342/record.md`: notes at P14 and at Rev 19:15-16. Queue: `matthew/queue.jsonl` Matt.25.31b.
+
+### rv2-d12-003. U0342: the link candidate Zeph 3:15 → Mic 4:7
+
+- **Decision.** Option 1 (rule 1). The link stands as queued (allusion, probable). Its justification is to state that the pointing rests on Zeph 3:19-20.
+- **Reason.** The words of 3:15 alone («מֶלֶךְ ... יְהוָה», Zion) are common to sayings of YHWH's reign in Zion, and Isa 24:23 is as near to Mic 4:7 in them. By themselves they would give an observation. But the same unit of Zephaniah takes up Mic 4:6-7 in words found only in these two places. 3:19 «וְהוֹשַׁעְתִּי אֶת־הַצֹּלֵעָה וְהַנִּדָּחָה אֲקַבֵּץ וְשַׂמְתִּים» answers Mic 4:6-7 «אֹסְפָה הַצֹּלֵעָה וְהַנִּדָּחָה אֲקַבֵּצָה ... וְשַׂמְתִּי אֶת־הַצֹּלֵעָה» (Zeph.3.18a>L0). The reign in Zion is the one clause of Mic 4:6-7 that 3:19-20 does not repeat, and 3:15 states it. So the wording of the unit, taken together, points to one earlier passage. Obad 21 → Mic 4:6 has no such marks and stays removed.
+- **Changed.** `concepts/U0342/record.md`: notes at section 5, item 3, and at the Zeph.3.14a link. Queue: `zephaniah/queue.jsonl` Zeph.3.14a.
+
+### rv2-d12-004. Signatures in the reference of facts
+
+- **Decision.** None. This entry is for the secretary, as the assignment directs.
+- **Changed.** Nothing.
+
+### rv2-d12-005. U0744: Dan 4:24-26 counted on one reading, Mal 3:6-7 set aside for resting on one
+
+- **Decision.** Option 2 (rules 4 and 5). Dan 4:24-26 (P08) is placed as undetermined, and its two concept links are held until D8 is decided. D8 is handed on as U0744 H10. Mal 3:6-7 stays uncounted and undetermined on U0512's D2, as the study has it.
+- **Reason.** T1 requires that the one who is patient be God. In 4:24 the speaker is Daniel, and «הֵן תֶּהֱוֵא אַרְכָה לִשְׁלֵוְתָךְ» is his hope for the lengthening of the king's ease. The twelve months of 4:26 are God's patience only on reading (a). The study sets Mal 3:6-7 aside because its counting "would rest on one reading of an open question", and the same rule is applied to both. Theodotion's «μακρόθυμος» is the Greek's reading, recorded as support for (a).
+- **Changed.** `concepts/U0744/record.md`: notes at P08 and at Mal 3:6-7. `handed-on.jsonl`: H10. Queue: `daniel/queue.jsonl` Dan.4.24a and Dan.4.25a.
+
+### rv2-d12-006. U0744: Luke 13:1-9 and the tests T1 and T2
+
+- **Decision.** Held (rule 4). P18 is placed as undetermined, and its concept links on Luke.13.1b and Luke.13.6a are held. Whom the parable's figures stand for is added to the record as D13 and handed on as U0744 H11.
+- **Reason.** 13:3, 5 «ἐὰν μὴ μετανοῆτε πάντες ὁμοίως ἀπολεῖσθε» is a call to repent (E3) that names the perishing as the outcome. It names no patience, no sparing and no will against perishing. The year given and the sparing (E1, E2) are spoken in the parable by figures the text does not identify. The owner commands the cutting down and another asks for the year, so both cannot simply be God. T1 and T2 are met only on a reading of the figures, and the text leaves that open.
+- **Changed.** `concepts/U0744/record.md`: note at P18, and D13 in section 8. `handed-on.jsonl`: H11. Queue: `luke/queue.jsonl` Luke.13.1b and Luke.13.6a.
+
+### rv2-d12-007. U0744: Ps 90:3-4 counted through 2 Pet 3:8 (for the list)
+
+- **Decision.** **For jim**; option 2 recommended (rules 3 and 6 (a)). The council does not drop the passage. Its concept link on Ps.90.3a is not made until jim decides.
+- **Reason.** The study says rightly that the psalm, in its own words, sets God's eternity against man's brevity and "says nothing of patience". It counts the verse because the entry names it and because Peter takes it up. A passage is not counted on a later text's reading of it. 2 Pet 3:8-9 is counted, and Ps 90:4 is the passage it takes up (2Pet.3.8a>L0). The Includes name Ps 90:4, so the change belongs to jim. H6, on the sense of «שׁוּבוּ» in 90:3, does not alter this: on either sense the psalm holds at most one element of T2.
+- **Recommendation for jim.** That the entry record Ps 90:4 as the passage 2 Pet 3:8 takes up, and not as a passage of this concept in its own right.
+- **Changed.** `concepts/U0744/record.md`: note at P02. Queue: `psalms/queue.jsonl` Ps.90.3a.
+
+### rv2-d12-008. U0700: Amos 1:3-2:8 counted on one reading, Gen 18:21, Dan 9:24 and Ezek 21:30 set aside for resting on one
+
+- **Decision.** Option 2 (rules 4 and 5; d10 rule 11). P02 is placed as undetermined, and its eight concept links are held until D1 is decided with H2.
+- **Reason.** Test B requires that the wording state a fullness, measure or limit of sin. The graded saying «עַל־שְׁלֹשָׁה ... וְעַל־אַרְבָּעָה» meets it only on reading (a) of D1. Reading (b), many transgressions, has its own support in how the graded form is used in lists (Prov 30:15-31; Job 5:19). The study sets the other three passages aside because "the fullness rests on an open reading", and the same rule applies to Amos. The book analyst's reading (Amos.P3.expr.1) is recorded as the support of (a); it does not close D1.
+- **Changed.** `concepts/U0700/record.md`: note at P02. Queue: `amos/queue.jsonl` Amos.1.3a, 1.6a, 1.9a, 1.11a, 1.13a, 2.1a, 2.4a and 2.6a.
+
+### rv2-d12-009. U0700: Ezra 9:6-7 and test C
+
+- **Decision.** P05 as it stands (9:6-7) does not meet C (rule 5). Read as 9:6-14 it is placed as undetermined (rule 4). Its concept link is held, the reading is added as D13, and it is handed on as U0700 H9.
+- **Reason.** «גָדְלָה עַד לַשָּׁמָיִם» (9:6) is the present state of the confessing people. 9:7 joins the judgement already suffered to the iniquities as its cause. That is the ground on which the study sets Rom 1:29 aside. But the prayer goes on: «חָשַׂכְתָּ לְמַטָּה מֵעֲוֺנֵנוּ» (9:13), and a further breach would bring the anger «עַד־כַּלֵּה לְאֵין שְׁאֵרִית» (9:14). Whether this joins the measure of guilt to the time of the end the text leaves open. The observation with Rev 18:5 stands.
+- **Changed.** `concepts/U0700/record.md`: note at P05, and D13 in section 8. `handed-on.jsonl`: H9. Queue: `ezra/queue.jsonl` Ezra.9.6a.
+
+### rv2-d12-010. U0700: Rev 14:17-20 counted through Joel 4:13
+
+- **Decision.** Option 2 (rules 3 and 7). P08 is not counted, and its concept link on Rev.14.17a is withdrawn. Rev 14:17-20 stays recorded as the place where Revelation takes up Joel 4:13.
+- **Reason.** The passage names ripeness («ὅτι ἤκμασαν αἱ σταφυλαὶ αὐτῆς») and the winepress of wrath, but no sin and no measure of sin. The study says itself that it "does not meet B by itself". Joel 4:13 «כִּי רַבָּה רָעָתָם» is counted as P03. Option 3 does not apply while the list records no containment of U0335 in U0700. H3 stays with the council.
+- **Changed.** `concepts/U0700/record.md`: note at P08. Queue: `revelation/queue.jsonl` Rev.14.17a.
+
+**Register review2-d12:** 10 entries; 9 decided, 1 left to the secretary (rv2-d12-004); for jim: rv2-d12-002 (the Books) and rv2-d12-007.
+
+## Summary
+
+- review2-d03: 11 entries; 9 decided, 2 left to the secretary (rv2-d03-004, rv2-d03-011).
+- review2-d04: 8 entries, all decided.
+- review2-d12: 10 entries; 9 decided, 1 left to the secretary (rv2-d12-004).
+- For jim: rv2-d03-005, rv2-d03-009, rv2-d12-002 (U0342's Books) and rv2-d12-007.
+- Handed on: H-U0533-07; U0003.H7; U0015.H8, U0015.H9; HO-U0103-05, HO-U0103-06; U0571.H10; U0744 H10, H11; U0700 H9.
