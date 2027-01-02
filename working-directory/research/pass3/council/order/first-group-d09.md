@@ -106,3 +106,104 @@ Reason: «ὁ θεὸς ἀγάπη ἐστίν» (1 John 4:8, 16) and the sendi
 
 Not selected.
 Reason: The passages are commands and conditions spoken by Jesus and the apostle (John 14:15, 23; 1 John 2:3-5; 5:3) about keeping the word, and none declares who God is or why He acts.
+
+### U0600. Bearing one another's burdens: the law of Christ
+
+Not selected.
+Reason: The passages are Paul's exhortation to the Galatians (Gal 6:1-2, 6, 10), in which God does not speak.
+
+### U0601. The tests by which we know
+
+Not selected.
+Reason: The signs are given in the apostle's words (1 John 2:3, 5; 3:14, 19, 24; 4:13; 5:13), not in a statement of God.
+
+### U0602. Abiding
+
+Not selected.
+Reason: The passages are the commands and promises of Jesus and the apostle to abide (John 6:56; 8:31; 15:4, 9; 1 John 2:24; 2 John 9), which do not declare who God is or why He acts.
+
+### U0603. Sin: its confession, forgiveness and cleansing, slavery to sin and the sin that remains
+
+Not selected.
+Reason: That God is faithful and righteous to forgive (1 John 1:9) is the apostle's statement, and the words of Jesus cited (John 8:24, 34; 9:41) teach about sin rather than declare who God is or why He acts.
+
+### U0604. Sin unto death and sin not unto death
+
+Not selected.
+Reason: The one passage is the apostle's instruction about prayer for a sinning brother (1 John 5:16-17).
+
+### U0605. Cleansing of the conscience from sins
+
+Not selected.
+Reason: The cleansing is stated by the writer to the Hebrews (Heb 1:3; 9:14; 10:22), and God's promise "I will sprinkle clean water upon you" (Ezek 36:25) is not cited by the Hebrews record and stands, by the council's decision (d04 question 12), in U0411.
+
+### U0606. Christ's giving of himself for us and for our sins: the ransom, the blood of the covenant, redemption
+
+Undecided.
+Passages: Mark 10:45 (record Mark.P3.concept.ransom) and Matt 20:28 (Matt.P3.concept.23), «ὁ υἱὸς τοῦ ἀνθρώπου οὐκ ἦλθεν διακονηθῆναι ἀλλὰ διακονῆσαι καὶ δοῦναι τὴν ψυχὴν αὐτοῦ λύτρον ἀντὶ πολλῶν» ("the Son of Man did not come to be served but to serve, and to give his life a ransom in place of many"); Mark 14:24 (Mark.P3.concept.covenant) «Τοῦτό ἐστιν τὸ αἷμά μου τῆς διαθήκης τὸ ἐκχυννόμενον ὑπὲρ πολλῶν» ("this is my blood of the covenant, which is poured out for many"), and Matt 26:28 «... εἰς ἄφεσιν ἁμαρτιῶν» ("... for the forgiveness of sins").
+Reason: For selection, the concept rests on Jesus' own declaration of why he came and what his death is; against it, the speaker is Jesus, the Son of Man, and the test, which names God's own statements, does not itself say whether his words are counted as such, while every other passage (Gal 1:4; 2:20; Heb 9:12-14; Eph 5:2; Titus 2:14) is the apostles' statement about him.
+
+### U0607. The advocate with the Father and the atoning sacrifice
+
+Not selected.
+Reason: The passages are the apostle's statement about Jesus Christ the righteous (1 John 2:1-2; 4:10, 14), not a word of God.
+
+### U0608. Blood: of the sacrifices, of the covenant, and Christ's own blood
+
+Not selected.
+Reason: The passages are the argument of the writer to the Hebrews (Heb 9:12-14, 22; 10:4; 13:12, 20), and the words at the covenant (Heb 9:20, Exod 24:8) are Moses', not God's.
+
+### U0609. Once for all, against repetition
+
+Not selected.
+Reason: The passages are the writer's statement of Christ's single offering (Heb 7:27; 9:12, 26-28; 10:10-14), in which God does not speak.
+
+### U0610. The world
+
+Not selected.
+Reason: The world is described by the evangelist, the apostle and Jesus (John 1:10; 3:16; 15:19; 16:33; 1 John 2:15-17; 5:19); Jesus' words on the world are teaching and prayer about it, and no passage is God's statement of who He is or why He acts.
+
+### U0611. The last hour, the last days, and the opponents foretold for them
+
+Not selected.
+Reason: The foretelling is in the apostles' words (1 John 2:18; Jude 17-18; 2 Tim 3:1; 4:3), not in God's.
+
+### U0612. The ungodly who have slipped in: false prophets, false teachers and false apostles
+
+Not selected.
+Reason: The concept rests on Jude's and Peter's description of the ungodly (Jude 4, 15; 2 Pet 2:1), and God's word on the prophets He did not send (Jer 23:21 «לֹא־שָׁלַחְתִּי אֶת־הַנְּבִאִים וְהֵם רָצוּ») is named only for comparison by the council.
+
+### U0613. Grace turned to licence
+
+Not selected.
+Reason: The passage is Jude's charge against the ungodly (Jude 4, 8, 16), not a word of God.
+
+### U0614. Dreamers who defile the flesh, reject lordship and revile glorious ones
+
+Not selected.
+Reason: The passages are Jude's description of the dreamers (Jude 8, 10).
+
+### U0615. Shepherds who feed themselves
+
+Not selected.
+Reason: The concept is Jude's charge (Jude 12); God's oracle against the shepherds of Israel (Ezek 34:2, 10), from which the words come, is cited for the wording and stands with the failing shepherds of another unit, not as a passage of this concept.
+
+### U0616. Promise without fruit
+
+Not selected.
+Reason: The passages are Jude's images of the ungodly (Jude 12-13).
+
+### U0617. Grumbling
+
+Not selected.
+Reason: The concept is Jude's mark of the ungodly (Jude 16); God's complaint against the murmuring congregation (Num 14:27 «אֲשֶׁר הֵמָּה מַלִּינִים עָלָי») is named only as a comparison in the joint stage, where it was judged a distinct concept.
+
+### U0618. Partiality for gain
+
+Not selected.
+Reason: The passage is Jude's charge (Jude 16), and Deut 10:17, cited as an observation, is Moses' statement about God, not God's own.
+
+### U0619. Natural men without the Spirit
+
+Not selected.
+Reason: The passages are Jude's description of those who cause divisions (Jude 19, with 10).
