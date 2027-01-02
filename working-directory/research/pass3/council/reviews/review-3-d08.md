@@ -53,3 +53,45 @@ None. The open matters I found are already recorded in the divergent readings (D
 **Handed-on matters.** H1-H8 are sound, and each states its options with support and what would settle it. H3 and H1 are rightly marked for jim. H5 is the study's largest matter: it keeps fourteen passages out of the count on the Description's "what Jesus says", while the Includes' general wording would take them in. The study neither drops them nor widens the entry. H7 bears also on rv3-d08-001. I found no matter for the list that the study has not handed on.
 
 **Count for U0576:** corrections 1; readings added 0; register entries 1.
+
+---
+
+## U0110. Cutting off from the people
+
+Analyst s-U0110 (A11). Finished 2027-01-02, under the rules of reviews 1 and 2 (its notes, item 1, name the points of the second review in its assignment).
+
+**What I read.**
+- The study: record.md, notes-s-U0110.md, handed-on.jsonl (H01-H06), and its 15 queue lines of phase "concept study U0110" (exodus 5, numbers 4, ezekiel 2, genesis, deuteronomy, malachi, acts 1 each).
+- The entry: concept-list.md 52, with U0119 (57); the merged record Lev.P3.concept.11.
+- In the original (plain.md): Gen 17:9-14; Exod 12:14-20; 30:30-38; 31:12-17; Lev 7:18-27; 17:1-16; 18:24-30; 19:5-8; 20:1-21; 22:1-3; 23:26-32; Num 9:6-14; 15:22-36; 19:11-22; Deut 18:15-19; 29:15-20; Ezek 13:8-9; 14:1-11; 20:30-38; Mal 2:10-12; Acts 3:22-26; and the verses of section 2a, items 1-5, at their places.
+- The Greek Old Testament (CCAT): Gen 17:14; Lev 22:3; 23:29; Num 15:31; and every CCAT verse with «πᾶσα ψυχή ἥτις» and ἐξολεθρευθήσεται (Lev 23:29 alone), for the claim at P29.
+- The SBLGNT apparatus (library) at Acts 3:23.
+- The reference of facts: the signatures of Acts, against the analysts file.
+- Links: the Pass 3 records and queues of the links the record names (section 12), by spot-check of Ezek.14.6a>L0/L1, Acts.3.22a>L1/L2 and Num.9.13a>L0.
+
+**What holds.**
+- Every Hebrew quotation stands in plain.md as quoted, and every Rahlfs quotation stands in the CCAT text, apart from the elision mark below. The Ketiv of Ezek 14:4 «בה» is marked.
+- The tests T1-T3 are stated and applied to each of the 29 passages. The Excludes (execution by the community) are kept, and Exod 31:14 and Lev 20:2-5 are counted on the clause of cutting off alone (D02).
+- The 14 passages of Lev.P3.concept.11 are held; the four Numbers passages named in the Includes have links that stand (decisions-review2-d02, rule 7); the eleven passages beyond the Description's offences and the Books are queued as held with H02 (decisions-review2-d08, rule 6(c)). Every queued passage id exists in its book's matrix, and each span stands in its block.
+- The uses of the one formula in twenty-two places are joined through the entry, not by links (O01; decisions-review1-d10, rule 2). No new link is queued. Num.9.13a>L0 is reported with its Pass 3 correction and handed on (H03), not changed. Mal 2:11 with Lev 19:8 is an observation handed on (H06); the claim that the two are the only places where the verb of profaning stands with «קֹדֶשׁ יְהוָה» holds in the text.
+- The first hearers and the later texts are kept apart at Ezek 14:7-8 and Acts 3:23 (but see the reading added below).
+- Outside sources: Jubilees is weighed as a translation; the Mishnah is cited by reference, with its tier and copyright stated; a fuller lexicon, Philo and Josephus are marked "citation needed".
+- The signature of Acts: at the moment the study signed, the analysts of the fact were nine by identifiers of distinct analysts (s-U0535 and s-U0096 are one analyst); s-U0845 signed one minute before it. The signing was proper (decisions-review2-d07, rule 7).
+
+### Plainly wrong (corrected)
+
+1. **P19 (Lev 22:3): "LXX «ἐξολεθρευθήσεται ἡ ψυχὴ ἐκείνη ἀπ ἐμοῦ» (so the CCAT text, without the elision mark)".** The CCAT text has the mark (beta code A)P' E)MOU=). The quotation is to read «ἀπ’ ἐμοῦ», here, in section 3 and in D04.
+   - Corrected in the record, at P19.
+   - No queue line quotes it.
+
+### Left open by the text (readings added)
+
+1. **D07, what Acts 3:22-23 discloses of Deut 18:19.** Section 6 states as disclosure that "the requiring of Deut 18:19 is the cutting off of the law". Peter introduces the whole saying as Moses' («Μωϋσῆς ⸀μὲν εἶπεν ὅτι»), which supports that reading; but the words set in are those of another law (Lev 23:29), and Acts does not say that Deut 18:19 meant the cutting off. By decisions-review1-d01, rule 6, whether the later text discloses the meaning of the earlier is then a reading. Added as D07, with both readings and their support; the count of P29 rests on Acts 3:23's own words either way.
+
+### Other findings (register)
+
+- **rv3-d08-002.** Ezek 20:38 («וּבָרוֹתִי מִכֶּם הַמֹּרְדִים») and Ezek 13:9 (not in the council of my people, not written in the register of Israel) are not read at the boundary, though T1-T3, under which Deut 29:20 and Ezek 14:9 are counted on other verbs, reach them. Options: count (held with H02), set at the boundary with H04, or count 20:38 only.
+
+**Handed-on matters.** H01-H06 are sound. Each states its passages, options with support and what would settle it. H05 (the entry's Original terms give «וְהִכְרַתִּי» at Lev 23:30, where the edition reads «וְהַאֲבַדְתִּי») is a finding for the list and is right. H02 is the study's largest matter: eleven held links rest on it. The records of this file carry their number in the field "item", not "id"; that does not hinder them. I found no matter for the list that the study has not handed on.
+
+**Count for U0110:** corrections 1; readings added 1; register entries 1.
