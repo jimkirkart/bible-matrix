@@ -16,7 +16,10 @@ I prayed that the Father's name be hallowed in this study and His will done in i
 - Passages: 17 (all Old Testament); list in record.md section 2. Observations (read, not counted) in section 12.
 - Placement of Psalms: the reference gives the Psalms an open range from 1446 BC. Psalm 132 speaks of David's oath and YHWH's oath to David, so it is read after the account of David in 2 Samuel; its order against Isaiah and Kings is not decided by the reference or by the text, and no link is drawn between Ps 132:17 and Kings on that account.
 - Decisions taken and why: see record.md sections 1 and 8. The core is YHWH's acting "for the sake of David" (named); the lamp given to David; the narratives that show the lamp kept or the tribe left. 2 Sam 7:12-16 is the word that later passages point to, recorded in the timeline and relations, not counted as a passage of the concept, because it does not itself speak of acting for David's sake.
-- Queued and handed on: see the end of this file.
+- Queued: 24 lines, phase "concept study U0425": 1-kings 4 (1 new link 1Kgs.15.3a → 2Sam.7.12a; 1 synopsis correction 1Kgs.11.32a; 2 concept links), 2-kings 8 (1 new link 2Kgs.17.16a → 1Kgs.12.18a; 2 direction corrections 2Kgs.19.32a, 2Kgs.20.4a → Isaiah; 5 concept links), isaiah 3 (2 removals of wrongly directed links Isa.37.33a>L0, Isa.38.4a>L0; 1 concept link), psalms 3 (removal of Ps.132.10a>L0, typed 'formula' and misplaced; 2 concept links), luke 1 (target verse of Luke.1.67a>L4 corrected to Ps 132:17), 2-chronicles 5 (concept links). In all: 2 new links, 4 direction changes, 1 link removed, 1 target corrected, 1 synopsis corrected, 15 concept links.
+- Handed on: U0425.H1 to H10 in handed-on.jsonl. Left open: D1 to D6 in record.md section 8.
+- Noted, not queued: 2 Kgs 8:19 / Deut 10:10 (shared expression «לֹא אָבָה יְהוָה ... הַשְׁחִית», dependence not shown); Ps 132:17 / 1 Kgs 11:36 (order of the two not shown by the text); John 5:35 / Ps 132:17 LXX (one noun).
+- Status on 2027-01-02: complete.
 
 ## Record of what I did at each stage
 
@@ -25,3 +28,11 @@ I prayed that the Father's name be hallowed in this study and His will done in i
 3. Stages 3 to 6: record.md sections 2 to 7.
 4. Stage 7: record.md section 8 and handed-on.jsonl.
 5. Stage 8: queue lines in the books' queue.jsonl (record.md section 11).
+
+## Concept advised next
+
+U0424 (the condition: "if your sons keep their way, to walk before me") stands in the second group and is defined against this concept ("Excludes the lasting lamp ... which the book sets beside it"); the same speeches hold both (1 Kgs 11:36-38; 15:4-5; Ps 132:12, 17). U0426 (the kingdom torn from the king and given to his servant) is stated in the same sentences (1 Kgs 11:11-13, 29-39). The reading just done bears directly on both; U0424 most closely.
+
+## Prayer at the close
+
+I gave thanks to the Father for the study of His word, asked that He forgive what I have read wrongly, correct it through the council, and use the work only for the hallowing of His name, in the name of Jesus.
