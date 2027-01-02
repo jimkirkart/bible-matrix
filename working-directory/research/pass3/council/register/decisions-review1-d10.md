@@ -87,3 +87,58 @@ These rules agree with entries of the same kind in the other nine registers. Rul
 **Reason.** In Ezek 44:7 «חֵלֶב וָדָם» is the blood of the offerings brought while foreigners profaned the sanctuary, and «וַיָּפֵרוּ אֶת־בְּרִיתִי» is a separate clause: the covenant broken, not sealed. It therefore gives D12's second reading a place where the blood of Israel's offerings is named beside the covenant. It does not give a blood "of the covenant", and Zech 9:11 «בְּדַם־בְּרִיתֵךְ» joins the two nouns in construct, as Exod 24:8 «דַם־הַבְּרִית» does. What the blood of Zech 9:11 is remains a reading the text leaves open. I recorded the evidence on both sides and closed nothing.
 
 **What I changed.** U0921 record: notes at P093 and at D12. No queue line is needed.
+
+## Register review1-d07
+
+### rv1-d07-001. U0189: the rod of iron and the nations (Rev 2:27; 12:5; 19:15; Ps 2:9)
+
+**Decision.** Not closed; handed on as HO-U0189-01, joined to HO-U0103-04. The question turns on the sense of ποιμαίνω in Revelation: "shepherd", as the Greek of Ps 2:9 «ποιμανεῖς» has it, or "rule in judgement" or "break", answering the Masoretic «תְּרֹעֵם» beside «תְּנַפְּצֵם». The text leaves that open (reading (e), added by d07). Part of the entry is decided here. Until the word study decides the sense, Rev 12:5 and 19:15 are held as counted and marked open. Rev 2:27 is held with them on the question of sense, since its wording is the same as 19:15 (rule 11). The record's separate ground for setting 2:26-27 aside, that the authority is given to the one who overcomes «ὡς κἀγὼ εἴληφα παρὰ τοῦ πατρός μου», stands on either sense, because it is a difference of subject that the wording shows. So option 3 holds for 2:27 on that ground alone, and options 1 and 2 wait on the word study.
+
+**Reason.** The boundary of the concept ("a people that remains YHWH's own") decides nothing until the sense of the verb is known. If the verb is "shepherd", the nations are shepherded by the king. If it is "break", these passages are his rule in judgement over them. The sense is drawn only from every occurrence, in the word study. The study of U0103 handed on the same question from its side (HO-U0103-04), and the two are one matter.
+
+**What I changed.** U0189 record: notes at section 3, item 20, and at section 10 (e). U0189 `handed-on.jsonl`: HO-U0189-01. No queue line is needed: U0189 queued no line on Revelation, and the U0103 lines on Rev.2.26a, Rev.12.5a and Rev.19.14a already wait on HO-U0103-04.
+
+### rv1-d07-002. U0189: the entry's two placement disagreements (for the list) — **for jim**
+
+**Decision recommended to jim (not applied).** Option 1 for both disagreements, with the members' judgements kept as earlier views.
+- **U0189 beneath U0103.** It stays as placed, and open disagreement 1 is closed. U0103's own entry includes "the one shepherd YHWH raises over them" and excludes the shepherd "used of human rulers alone, except where YHWH shepherds through them". Every passage of U0189 is of the king YHWH sets over «עַמִּי» (2 Sam 5:2; 7:7-8). Ps 78:70-71 says «לִרְעוֹת בְּיַעֲקֹב עַמּוֹ», and Ezek 34:15, 23 sets «אֲנִי אֶרְעֶה צֹאנִי» before «וַהֲקִמֹתִי עֲלֵיהֶם רֹעֶה אֶחָד». g02's "related but distinct" is answered by that clause of U0103's entry.
+- **U0343 beneath U0189.** Open disagreement 2 is closed by placing U0343 beneath U0189, while it keeps its place beneath U0096. A concept may belong to more than one broader concept. Mic 5:1, 3 gives the ruler «מוֹשֵׁל בְּיִשְׂרָאֵל» the office «וְעָמַד וְרָעָה בְּעֹז יְהוָה», and Matt 2:6 itself writes 2 Sam 5:2 «ὅστις ποιμανεῖ τὸν λαόν μου τὸν Ἰσραήλ» into Mic 5:1. What g04's doubt names (goings out from of old; greatness to the ends of the earth) makes U0343 a particular form of the office, and so the narrower. It does not make it a different idea. Matt 2:6 is recorded as later Scripture's own joining (rule 6).
+
+**Reason.** The study's answers and its "the dispute can be closed" do not close the entry's open disagreements (rule 5). By reading, the study's answers are supported. The same placements reach the council from U0103's side (HO-U0103-03) and, for U0343, in rv1-d06-007. The council's decision of any one decides all, and this recommendation should be read with those entries.
+
+**What I changed.** U0189 record: notes before section 13 and at the close of section 13. The concept list was not changed.
+
+### rv1-d07-003. U0426: the queued link 1 Kgs 11:26 → 1 Kgs 11:11
+
+**Decision.** Option 2. The link is not made, and the relation is an observation. The concept link of 1Kgs.11.26a to U0426 (basis: shown in narrative) stands.
+
+**Reason.** The two ends share the noun עֶבֶד with Solomon as possessor. That is the ordinary designation of a royal official (1 Kgs 9:27 «עַבְדֵי שְׁלֹמֹה»; 10:8 «עֲבָדֶיךָ», said to Solomon), and it does not show that the narrator names Jeroboam by the word of the sentence. The identification is made in words by Ahijah: «וְנָתַתִּי לְךָ» (11:31), which is already linked to 11:11 (1Kgs.11.29a>L0). The narrative order between 11:11 and 11:26 is something the reader perceives (rule 1). The study declines links on one verb (2 Sam 12:8 with 1 Sam 15:28) and on one root (2 Chr 10:15 with 1 Chr 10:14), and one common noun cannot meet a standard that those do not. 2 Chr 13:6 «עֶבֶד שְׁלֹמֹה» shows that the Chronicler took up the designation of 1 Kgs 11:26 (2Chr.13.4a>L2). It does not show that 11:26 takes up 11:11.
+
+**What I changed.** U0426 record: notes at section 7, item 6, and at section 11, item 2. `1-kings/queue.jsonl`: one line on 1Kgs.11.26a.
+
+### rv1-d07-004. U0166: the Greek of Deut 32:43 against Rev 19:2 (Q01)
+
+**Decision.** Option 2. Q01 stands. A line is appended for the Revelation analyst giving the Greek of Deut 32:43 («ὅτι τὸ αἷμα τῶν υἱῶν αὐτοῦ ἐκδικᾶται») and of 4 Kgdms 9:7 («καὶ ἐκδικήσεις τὰ αἵματα τῶν δούλων μου ... ἐκ χειρὸς Ιεζαβελ»), both read in the CCAT Rahlfs text of the library. The line asks that whichever link is made record the wording Rev 19:2 agrees with.
+
+**Reason.** Rule 8. The line is not wrong in what it states, so nothing is corrected. But Rev 19:2 agrees with the Greek of 4 Kgdms 9:7 in δοῦλοι, in ἐκδικέω with the blood and in «ἐκ χειρός», against the Greek of Deut 32:43 («υἱῶν»). It agrees with the Hebrew of Deut 32:43 in "his servants" in the third person. The specification requires a link from the New Testament to record which wording it agrees with. The analyst who judges the link therefore needs the Greek, and the study had read it. Revelation does not always follow the Greek, so this does not decide against Deut 32:43.
+
+**What I changed.** U0166 record: notes at section 6, no. 12, and at Q01. `revelation/queue.jsonl`: one line on Rev.19.1a.
+
+### rv1-d07-005. U0166: an unbalanced variant mark in a queued span (Acts.7.57a)
+
+**Decision.** Option 2. A correcting line gives the span exactly as the project's text stands, «Κύριε, μὴ στήσῃς αὐτοῖς ⸂ταύτην τὴν ἁμαρτίαν⸃» (SBLGNT). The variation unit closes at the last word of the span, so the closing mark belongs in it. The earlier line is not changed.
+
+**Reason.** Rule 9. The span is quoted from the edition, and a span that keeps an opening mark and drops its closing one does not stand in the text as quoted. Queue lines in other books keep the marks where the unit lies within the span (for example Matt 23:23 «⸂τὸ ἔλεος⸃»), so this follows the matrix's practice. Other unbalanced spans in the queues are not in my registers and are not touched.
+
+**What I changed.** U0166 record: a note at P106. `acts/queue.jsonl`: one line on Acts.7.57a.
+
+## Count
+
+| Register | Entries decided | For jim | Handed on |
+|---|---|---|---|
+| review1-d03 | 5 | 1 (rv1-d03-004) | 1 (HO-U0027-09, from rv1-d03-001) |
+| review1-d04 | 3 | 0 | 0 |
+| review1-d07 | 5 | 1 (rv1-d07-002) | 1 (HO-U0189-01, from rv1-d07-001) |
+| All | 13 | 2 | 2 |
+
+Queue lines appended (phase "review 1 of the concept studies, decision by d10"): genesis 1, jeremiah 1, matthew 1, zechariah 1, haggai 1, 1-kings 1, revelation 1, acts 1. The reference of facts: one signature, on Haggai.

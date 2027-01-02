@@ -230,6 +230,9 @@ Psalms of the sons of Korah, Asaph and others:
   > **Corrected in review 1 by d07, 2027-01-02.** The paraphrase "Moses supposed God was giving salvation by his hand" misplaces the clause. In «ἐνόμιζεν δὲ συνιέναι τοὺς ἀδελφοὺς ὅτι ὁ θεὸς διὰ χειρὸς αὐτοῦ δίδωσιν σωτηρίαν αὐτοῖς, οἱ δὲ οὐ συνῆκαν» (Acts 7:25, SBLGNT) the ὅτι-clause is the object of συνιέναι: Moses supposed that *his brothers understood* that God was giving them salvation by his hand, "but they did not understand". The verse states what Moses supposed about their understanding and that they failed to understand; it does not state, in so many words, what Moses himself supposed about God. The passage is therefore better recorded as "a human act of vengeance for another, with Stephen saying that Moses supposed his brothers understood that God was giving them salvation by his hand, and that they did not". How Stephen's words bear on the act is left open by the text; see D18. The link queued on Acts.7.23a (span in 7:24, basis "named (human act; boundary U0166.H05)") is not made wrong by this correction and stands.
 - **P106. Acts 7:57-60** (Acts.7.57a). «Κύριε, μὴ στήσῃς αὐτοῖς ταύτην τὴν ἁμαρτίαν». Basis: shown, by counterpart. Stephen, stoned as Zechariah was stoned (2 Chr 24:21), does not say "may the Lord see and require" (24:22) but asks that the sin not be set against them. The contrast is perceived, not stated; observation O10.
 
+*Decided in review 1 by d10, 2027-01-02 (rv1-d07-005):* the queued concept-link line on Acts.7.57a gave the span «Κύριε, μὴ στήσῃς αὐτοῖς ⸂ταύτην τὴν ἁμαρτίαν», with the opening variation mark and without the closing one. The project's text reads «... ⸂ταύτην τὴν ἁμαρτίαν⸃». A correcting line giving the span with both marks is appended to acts/queue.jsonl. The words quoted above, without marks, are right.
+
+
 ### 2 Timothy (AD 62-68, tradition)
 
 - **P107. 2 Tim 4:14-16** (2Tim.4.14a). «Ἀλέξανδρος ὁ χαλκεὺς πολλά μοι κακὰ ἐνεδείξατο — ἀποδώσει αὐτῷ ὁ κύριος κατὰ τὰ ἔργα αὐτοῦ» (4:14); «μὴ αὐτοῖς λογισθείη» (4:16). Basis: named (ἀποδίδωμι with the Lord). Paul leaves the repaying of Alexander to the Lord, in the words of Ps 62:13 / Prov 24:12 (Greek «ἀποδώσει ... κατὰ τὰ ἔργα»), and two verses later asks that the desertion of the others not be counted against them. Also U0217.
@@ -328,6 +331,9 @@ Each with the wording at both ends. Links already held in the matrix are named; 
 10. **Rev 6:10 ← Ps 79:10.** Held (Rev.6.9a>L0).
 11. **Rev 19:2 ← 2 Kgs 9:7.** Queued by the 2 Kings analyst on Rev.19.1a; concurred.
 12. **Rev 19:2 ← Deut 32:43.** «ἐξεδίκησεν τὸ αἷμα τῶν δούλων αὐτοῦ» / «כִּי דַם־עֲבָדָיו יִקּוֹם». Queued (Q01), with the contrary view recorded.
+
+*Decided in review 1 by d10, 2027-01-02 (rv1-d07-004):* Q01 stands as the study queued it, but the Greek the study read bears on it and is added to the queue for the Revelation analyst (revelation/queue.jsonl, Rev.19.1a). Deut 32:43 in the Greek (CCAT Rahlfs) reads «ὅτι τὸ αἷμα τῶν υἱῶν αὐτοῦ ἐκδικᾶται», "sons", where the Hebrew has «עֲבָדָיו». 4 Kgdms 9:7 reads «καὶ ἐκδικήσεις τὰ αἵματα τῶν δούλων μου ... ἐκ χειρὸς Ιεζαβελ». So Rev 19:2 agrees with the Greek of 4 Kgdms 9:7 in δοῦλοι, ἐκδικέω and «ἐκ χειρός», and with the Hebrew of Deut 32:43 in "his servants" in the third person. This is evidence for the analyst's judgement, not a correction. Revelation does not always follow the Greek. The earlier wording is kept.
+
 13. **Rev 19:2 ← Rev 6:10** (within the book). Held (Rev.19.1a>L1).
 14. **Rev 18:6 ← Jer 50:29.** Held (Rev.18.6a>L1).
 15. **Rev 14:19-20 ← Isa 63:3.** Held (Rev.14.17a>P3-L1). Rev 19:13-15 is left to the Revelation re-reading.
@@ -411,6 +417,9 @@ Each with its kind and the passages that show it.
 ## 11. Changes queued (each appended to the book's queue.jsonl)
 
 - **Q01** revelation, Rev.19.1a: consider a link from Rev 19:2 to Deut 32:43 (Deut.32.43a), with the contrary view of the 2 Kings analyst.
+
+*Decided in review 1 by d10, 2027-01-02 (rv1-d07-004):* Q01 stands; the Greek of Deut 32:43 and 4 Kgdms 9:7 is added for the Revelation analyst (section 6, no. 12).
+
 - **Q02** psalms, Ps.79.8a: add a link from Ps 79:10 to Deut 32:43 (with 32:37).
 - **Q03** luke, Luke.11.47b: add the span 2 Chr 24:22 «יֵרֶא יְהוָה וְיִדְרֹשׁ» to the to-spans of Luke.11.47b>L1, matched by «ἐκζητηθῇ ... ἐκζητηθήσεται».
 - **Q04** luke, Luke.21.20b: record observation O05.

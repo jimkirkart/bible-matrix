@@ -329,6 +329,9 @@ Ezekiel and Hosea stand before Kings in the reference. So they do not take up th
 4. **1 Kgs 11:11 from 1 Sam 15:28.** «קָרֹעַ אֶקְרַע אֶת־הַמַּמְלָכָה מֵעָלֶיךָ וּנְתַתִּיהָ לְעַבְדֶּךָ» / «קָרַע יְהוָה אֶת־מַמְלְכוּת יִשְׂרָאֵל מֵעָלֶיךָ ... וּנְתָנָהּ לְרֵעֲךָ». The verb, the object, «מֵעָלֶיךָ» and the giving with a suffix referring to the kingdom are all shared. This sentence and 1 Sam 15:28 are the only two where the kingdom is torn «מֵעָלֶיךָ». The matrix has no link here; one is queued (section 11, item 1). What the later text discloses: 1 Kings presents Solomon's sentence in the words of Saul's, and 2 Sam 7:15 marks the difference.
 5. **1 Kgs 11:29-31 from 1 Sam 15:27-28** (1Kgs.11.29a>L1, callback). The torn garment and the word. The wording of 11:31 («הַמַּמְלָכָה מִיַּד ... וְנָתַתִּי») is nearest to 1 Sam 28:17 («הַמַּמְלָכָה מִיָּדֶךָ וַיִּתְּנָהּ»). 1 Sam 28:17 restates 15:28 and the existing link covers the relation, so no second link is proposed (observation).
 6. **1 Kgs 11:26 to 1 Kgs 11:11** (within the book). The narrator names "a servant of Solomon", the "servant" of the sentence. Queued (section 11, item 2).
+
+*Decided in review 1 by d10, 2027-01-02 (rv1-d07-003):* this within-book link is not made, and the relation is recorded as an observation. The two ends share the noun עֶבֶד with Solomon as its possessor («לְעַבְדֶּךָ» / «עֶבֶד לִשְׁלֹמֹה»). That is the ordinary designation of a royal official (compare «עַבְדֵי שְׁלֹמֹה», 1 Kgs 9:27; «אַשְׁרֵי עֲבָדֶיךָ», said to Solomon, 10:8), and it does not show that the narrator names Jeroboam by the word of the sentence. The identification of the servant of 11:11 with Jeroboam is made in words by Ahijah, «וְנָתַתִּי לְךָ» (11:31), and that is already linked to 11:11 (1Kgs.11.29a>L0). The narrative order perceived between 11:11 and 11:26 is an observation. This is the standard the study applies to 2 Sam 12:8 with 1 Sam 15:28 ("one verb") and to 2 Chr 10:15 with 1 Chr 10:14 ("one root"). The link of 1Kgs.11.26a to the concept (basis: shown in narrative) stands, because it needs no textual link. Queued on 1Kgs.11.26a (1-kings/queue.jsonl). The earlier wording is kept.
+
 7. **1 Kgs 12:15 from 11:29-31** (1Kgs.12.15a>L0, fulfilment). The word established.
 8. **1 Kgs 12:20 from 11:13** (1Kgs.12.18a>L1, fulfilment). Judah alone follows David's house.
 9. **1 Kgs 14:8 from 11:31** (1Kgs.14.7a>L0). The tearing recalled as done.
@@ -405,6 +408,9 @@ Every matrix link named in sections 2 and 7 was read at both ends. They hold as 
 
 1. **1 Kings, 1Kgs.11.11b.** Add a link from 1 Kgs 11:11 «קָרֹעַ אֶקְרַע אֶת־הַמַּמְלָכָה מֵעָלֶיךָ וּנְתַתִּיהָ לְעַבְדֶּךָ» to 1 Sam 15:28 «קָרַע יְהוָה אֶת־מַמְלְכוּת יִשְׂרָאֵל מֵעָלֶיךָ הַיּוֹם וּנְתָנָהּ לְרֵעֲךָ» (1Sam.15.26a). Kind proposed: callback; certainty probable. 1 Samuel (from 1050 BC) precedes 1 Kings (561-538 BC).
 2. **1 Kings, 1Kgs.11.26a.** Add a link within the book from 1 Kgs 11:26 «עֶבֶד לִשְׁלֹמֹה» to 1 Kgs 11:11 «וּנְתַתִּיהָ לְעַבְדֶּךָ» (1Kgs.11.11b). Kind proposed: repetition: the narrator names the servant of the sentence. Certainty probable.
+
+*Decided in review 1 by d10, 2027-01-02 (rv1-d07-003):* not made; recorded as an observation (section 7, item 6).
+
 3. **Concept links to U0426**, one line for each passage of section 2 not carried by the merged record 1Kgs.P3.concept.12, with the basis given there:
    - 1 Samuel: 1Sam.13.13a, 1Sam.15.22a, 1Sam.15.26a, 1Sam.16.1b, 1Sam.28.15a.
    - 2 Samuel: 2Sam.3.6a, 2Sam.7.14b, 2Sam.12.7a.

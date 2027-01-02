@@ -94,6 +94,9 @@ Order from `facts/order-of-writing.json`: Num, Ps, 1 Sam, 2 Sam, Mic, Isa, Nah, 
     - Both take up Num 27:17; Matt 9:36 also takes up 1 Kgs 22:17 (Matt.9.35a>L1, L2; Mark.6.30a>L0). The people are without their shepherd, and Jesus acts as the shepherd they lack.
 19. **Matt 26:31; Mark 14:27.** N. «Πατάξω τὸν ποιμένα, καὶ διασκορπισθήσονται τὰ πρόβατα τῆς ποίμνης», from Zech 13:7.
 20. **Rev 12:5; 19:15.** N.
+
+*Decided in review 1 by d10, 2027-01-02 (rv1-d07-001):* held open, with Rev 2:27 on the question of sense; handed on as HO-U0189-01 (section 10 (e)).
+
     - «ὃς μέλλει ποιμαίνειν πάντα τὰ ἔθνη ἐν ῥάβδῳ σιδηρᾷ» (12:5).
     - «καὶ αὐτὸς ποιμανεῖ αὐτοὺς ἐν ῥάβδῳ σιδηρᾷ» (19:15), of the one named «Βασιλεὺς βασιλέων» (19:16).
     - Both follow Rahlfs Ps 2:9 «ποιμανεῖς αὐτοὺς ἐν ῥάβδῳ σιδηρᾷ». The king's shepherding reaches the nations.
@@ -214,11 +217,14 @@ In the order of writing:
 - **Not exclusive.** Both readings can stand: the clause can recall 1 Sam 18 and also be worded after Num 27:17. The text does not decide how much weight the allusion bears.
 
 (e) **Added in review 1 by d07, 2027-01-02. The rod of iron: "shepherd" or "break" (Rev 12:5; 19:15; Ps 2:9).**
+
 - **The study's reading.** Revelation shows the king shepherding the nations, after Rahlfs Ps 2:9 «ποιμανεῖς αὐτοὺς ἐν ῥάβδῳ σιδηρᾷ» (section 3, item 20).
 - **The Hebrew.** The Masoretic text of Ps 2:9 reads «תְּרֹעֵם בְּשֵׁבֶט בַּרְזֶל כִּכְלִי יוֹצֵר תְּנַפְּצֵם». As pointed, the verb is from רעע, "you shall break them", which the second half repeats ("you shall dash them in pieces like a potter's vessel"). The Greek reads the same consonants as רעה, "shepherd". The record does not state this.
 - **Support for "shepherd" in Revelation.** Revelation uses ποιμαίνω, the verb of Matt 2:6 and of the Greek 2 Sam 5:2, and 7:17 uses it of the Lamb who shepherds his own (ποιμανεῖ αὐτούς).
 - **Support for "rule in judgement" or "break".** In Rev 19:15 the verb stands between «ἵνα ἐν αὐτῇ πατάξῃ τὰ ἔθνη» and «πατεῖ τὴν ληνὸν τοῦ οἴνου τοῦ θυμοῦ», and in Rev 2:27 it is followed by «ὡς τὰ σκεύη τὰ κεραμικὰ συντρίβεται». Its objects are the nations, not "my people". On this reading the verb carries the sense of the Hebrew of Ps 2:9, and these passages show the king's rule over the nations in judgement, not his shepherding of YHWH's people.
 - **Left open.** Which sense ποιμαίνω has in Revelation is for the word study of ποιμαίνω. Whether these passages belong to the concept is entered in the dispute register (rv1-d07-001).
+
+*Decided in review 1 by d10, 2027-01-02 (rv1-d07-001):* whether Rev 12:5 and 19:15 belong to the concept turns on the sense of ποιμαίνω in Revelation: whether it is "shepherd", as in the Greek of Ps 2:9 «ποιμανεῖς», or "rule in judgement" or "break", answering the Masoretic «תְּרֹעֵם» beside «תְּנַפְּצֵם». The text leaves that open (reading (e)). It is not closed here, and it is handed on as HO-U0189-01, joined to HO-U0103-04, for the word study of ποιμαίνω and of רעה / רעע at Ps 2:9. Until it is decided, the two passages are held as counted under the study's reading and marked open. Rev 2:27 is held with them on the question of sense, since its wording «ποιμανεῖ αὐτοὺς ἐν ῥάβδῳ σιδηρᾷ» is the same as 19:15. The study's separate ground for setting 2:26-27 aside, that the authority is given to the one who overcomes «ὡς κἀγὼ εἴληφα παρὰ τοῦ πατρός μου» (2:27-28), is a difference of subject that the wording shows, and it stands on either sense. The earlier wording is kept.
 
 ## 11. Outside sources and writings of the period
 
@@ -244,6 +250,12 @@ None was needed to decide any reading. Citations needed are marked in sections 6
    - YHWH gives a נָגִיד "over my people" (9:16) and, when he rejects Saul, seeks "a man after his own heart" (13:14).
    - That is U0187's matter, the king of Israel set under YHWH the king. U0189 is the shepherd's office within it.
 
+
+*Decided in review 1 by d10, 2027-01-02 (rv1-d07-002), for jim: recommended, not applied.* Matters 1 and 2 are the study's readings. They do not close the entry's open disagreements, which only the standing council decides, with the project director's approval for any change to the list. "The dispute can be closed" is the study's proposal only. The recommendation to jim:
+- **Matter 1.** Close open disagreement 1 of the entry: U0189 stays beneath U0103, as placed, with the judgements of g01 and g02 kept as earlier views. Reason: U0103's own entry includes "the one shepherd YHWH raises over them" and excludes "shepherd used of human rulers alone, except where YHWH shepherds through them". The passages of U0189 are all of the king YHWH sets over «עַמִּי» (2 Sam 5:2; 7:7-8; Ps 78:70-71 «לִרְעוֹת בְּיַעֲקֹב עַמּוֹ»), and Ezek 34:15, 23 sets «אֲנִי אֶרְעֶה צֹאנִי» before «וַהֲקִמֹתִי עֲלֵיהֶם רֹעֶה אֶחָד». g02's "related but distinct" is answered by that clause of U0103's entry.
+- **Matter 2.** Close open disagreement 2: place U0343 beneath U0189, keeping its place beneath U0096, since a concept may belong to more than one broader concept. Reason: Mic 5:1, 3 gives the ruler «מוֹשֵׁל בְּיִשְׂרָאֵל» the shepherding of «וְעָמַד וְרָעָה בְּעֹז יְהוָה», and Matt 2:6 itself joins the two texts, writing «ὅστις ποιμανεῖ τὸν λαόν μου τὸν Ἰσραήλ» (2 Sam 5:2) into Mic 5:1. What g04's doubt names («וּמוֹצָאֹתָיו מִקֶּדֶם», greatness to the ends of the earth) makes U0343 a particular form of the office, and so the narrower. It does not make it another idea. Matt 2:6 is later Scripture's own joining, and it is recorded as such.
+The same placements are handed on from U0103's side (HO-U0103-03), and for U0343 entered in rv1-d06-007. The council's decision on any one of them decides all.
+
 ## 13. Changes queued and matters handed on
 
 Queued (phase "concept study U0189"): 4 lines, in two books.
@@ -256,3 +268,6 @@ Queued (phase "concept study U0189"): 4 lines, in two books.
 The placements (U0189 beneath U0103 and U0187; U0343 beneath U0189) are for the standing council.
 
 Handed on: none. Every open matter was settled from the wording.
+
+*Decided in review 1 by d10, 2027-01-02:* the placements are recommended to jim in rv1-d07-002 (section 12). The question of the rod passages is handed on as HO-U0189-01. "Every open matter was settled from the wording" is the study's judgement, and it does not close the entry's open disagreements.
+
