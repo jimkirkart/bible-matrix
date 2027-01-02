@@ -100,6 +100,7 @@ Basis: N = named (shepherd, flock or shepherding words said of YHWH and his peop
 - **P03. Exod 15:13.** D. «נָחִיתָ בְחַסְדְּךָ עַם־זוּ גָּאָלְתָּ נֵהַלְתָּ בְעָזְּךָ אֶל־נְוֵה קָדְשֶׁךָ».
   - Leading (נחה, נהל) and bringing to a «נָוֶה» (an abode, elsewhere also a pasture, as in Jer 23:3; Ezek 34:14). The flock is not named.
   - The verse is recorded because Ps 77:21 takes up its verb «נָחִיתָ» and adds «כַצֹּאן» (link Ps.77.17a>L0, section 5).
+  - *(Decided in review 2 by d08, 2027-01-02, rv2-d04-002: P03 is placed as undetermined, and its concept link on Exod.15.12a is held. The study's stated ground, that Ps 77:21 takes the verb up and adds «כַצֹּאן», is a later text's reading and does not by itself make a passage of the concept (decisions-review2-d08, rule 3; d07 R3): Ps 77:21 is counted, and Exod 15:13 is recorded as the passage it takes up. Whether Exod 15:13 by its own words describes shepherding, by «נֵהַלְתָּ» (as Ps 23:2; Isa 40:11) and «נְוֵה» (pasture, as Jer 23:3; Ezek 34:14, or abode), turns on the sense of those words here, which the text leaves open; it is handed on to the word studies as HO-U0103-06 (rule 4; d10 rule 11). The earlier wording is kept.)*
 - **P04. Ps 23:1-6.** N. «יְהוָה רֹעִי לֹא אֶחְסָר».
   - The shepherd's work is named: «בִּנְאוֹת דֶּשֶׁא יַרְבִּיצֵנִי עַל־מֵי מְנֻחוֹת יְנַהֲלֵנִי ... יַנְחֵנִי בְמַעְגְּלֵי־צֶדֶק לְמַעַן שְׁמוֹ ... שִׁבְטְךָ וּמִשְׁעַנְתֶּךָ הֵמָּה יְנַחֲמֻנִי» (23:2-4).
   - The text states the reason, and it lies in God: «לְמַעַן שְׁמוֹ».
@@ -160,6 +161,7 @@ Basis: N = named (shepherd, flock or shepherding words said of YHWH and his peop
   - YHWH is «מְקַבֵּץ נִדְחֵי יִשְׂרָאֵל עוֹד אֲקַבֵּץ עָלָיו לְנִקְבָּצָיו» (56:8).
   - Against this stand Israel's watchmen, blind and mute dogs: «וְהֵמָּה רֹעִים לֹא יָדְעוּ הָבִין כֻּלָּם לְדַרְכָּם פָּנוּ אִישׁ לְבִצְעוֹ» (56:11). These are the shepherds who fail.
   - Rahlfs has «πονηροί» for «רֹעִים» (section 10).
+  - *(Decided in review 2 by d08, 2027-01-02, rv2-d04-002: P29 is counted for 56:9-11, the shepherds who fail (Isa.56.9a). Isa 56:8 «מְקַבֵּץ נִדְחֵי יִשְׂרָאֵל» has no flock or shepherd word; «נִדְחֵי יִשְׂרָאֵל» is the wording of Isa 11:12, which the study assigns with the gathering without the flock to U0159 (section 8). Applied alike, 56:8 goes to U0159 (decisions-review2-d08, rule 5). The concept link of U0103 on Isa.56.3a, which holds the oracle of 56:3-8, is withdrawn by an appended line. The setting of 56:8 beside the shepherds of 56:11 is kept as the study reads it, as an observation.)*
 - **P30. Isa 63:11-14.** N. «אַיֵּה הַמַּעֲלֵם מִיָּם אֵת רֹעֵי צֹאנוֹ ... מוֹלִיכָם בַּתְּהֹמוֹת ... כֵּן נִהַגְתָּ עַמְּךָ לַעֲשׂוֹת לְךָ שֵׁם תִּפְאָרֶת».
   - YHWH brought up "the shepherds of his flock" (Moses; Rahlfs singular, «τὸν ποιμένα τῶν προβάτων») and led his people «לַעֲשׂוֹת לוֹ שֵׁם עוֹלָם» (63:12).
   - The reason is in God.
@@ -176,6 +178,7 @@ Basis: N = named (shepherd, flock or shepherding words said of YHWH and his peop
   - Because the shepherds did not seek YHWH, the flock is scattered.
 - **P35. Jer 12:10.** N. «רֹעִים רַבִּים שִׁחֲתוּ כַרְמִי».
   - The text does not say whose shepherds these are. In Jer 6:3 shepherds with their flocks are the enemy who come against Zion. The passage is counted because it is YHWH's vineyard and portion that the shepherds destroy.
+  - *(Decided in review 2 by d08, 2027-01-02, rv2-d04-003: option 2. The study's test counts shepherds set over YHWH's people and sets aside foreign rulers called shepherds (Jer 6:3; 51:23; Nah 3:18), so the verse counts only on the first of the two readings of reading 21a (Israel's own rulers). On the second (the enemy, as the setting of 12:7 «בְּכַף אֹיְבֶיהָ», 12:9 and 12:12 «שֹׁדְדִים» allows) it goes with Jer 6:3. P35 is placed as undetermined, its concept link on Jer.12.7a held, and the reading handed on as HO-U0103-05 (decisions-review2-d08, rule 4). The earlier wording is kept.)*
 - **P36. Jer 13:17, 20.**
   - «כִּי נִשְׁבָּה עֵדֶר יְהוָה» (13:17): the flock of YHWH is taken captive. N.
   - «אַיֵּה הָעֵדֶר נִתַּן־לָךְ צֹאן תִּפְאַרְתֵּךְ» (13:20): said to the one to whom the flock was given. The ketiv «שאי ... וראי» is feminine singular (Jerusalem, as in 13:27); the qere is plural. It comes after the word to the king and the queen mother (13:18).
@@ -214,6 +217,7 @@ Basis: N = named (shepherd, flock or shepherding words said of YHWH and his peop
   - **The covenant of peace**, and «וְאַתֵּן צֹאנִי צֹאן מַרְעִיתִי אָדָם אַתֶּם אֲנִי אֱלֹהֵיכֶם» (34:25-31).
 - **P43. Ezek 36:37-38.** D. «אַרְבֶּה אֹתָם כַּצֹּאן אָדָם כְּצֹאן קָדָשִׁים ... מְלֵאוֹת צֹאן אָדָם».
   - YHWH multiplies his people as a flock of men.
+  - *(Decided in review 2 by d08, 2027-01-02, rv2-d04-001: P43 is not counted; Ezek 36:37-38 is recorded as an observation. The flock is the standard of a comparison of number: «אַרְבֶּה אֹתָם כַּצֹּאן אָדָם כְּצֹאן קָדָשִׁים כְּצֹאן יְרוּשָׁלִַם בְּמוֹעֲדֶיהָ», as many as the flocks of holy offerings at the feasts, and the cities «מְלֵאוֹת צֹאן אָדָם». No shepherd is named, and nothing of leading, feeding, gathering or judging the flock is said (decisions-review2-d08, rule 3; d04 R1). The echo of 34:31 «צֹאנִי צֹאן מַרְעִיתִי אָדָם אַתֶּם» in «צֹאן אָדָם» is kept with the observation, for the word study of the expression. The concept link on Ezek.36.37a is withdrawn by an appended line. The earlier wording is kept.)*
 - **P44. Ezek 37:21-24.** N.
   - «וְקִבַּצְתִּי אֹתָם מִסָּבִיב» (37:21).
   - «וּמֶלֶךְ אֶחָד יִהְיֶה לְכֻלָּם» (37:22).
@@ -269,6 +273,7 @@ Basis: N = named (shepherd, flock or shepherding words said of YHWH and his peop
   - «οὕτως οὐκ ἔστιν θέλημα ἔμπροσθεν τοῦ πατρὸς ὑμῶν ... ἵνα ἀπόληται ἓν τῶν μικρῶν τούτων» (18:14). The reason is in the Father's will.
 - **P62. Matt 25:31-33.** N. «καὶ ἀφορίσει αὐτοὺς ἀπ’ ἀλλήλων, ὥσπερ ὁ ποιμὴν ἀφορίζει τὰ πρόβατα ἀπὸ τῶν ἐρίφων».
   - The Son of Man, the king (25:34), judges as a shepherd, as YHWH judges «בֵּין־שֶׂה לָשֶׂה» in Ezek 34:17 (link Matt.25.31b>L5).
+  - *(Decided in review 2 by d08, 2027-01-02, rv2-d04-001: P62 stays counted. The shepherd is first the standard of a simile (25:32 «ὥσπερ ὁ ποιμὴν ἀφορίζει»), but the passage goes on to give its subject the shepherd's own act within his flock: «καὶ στήσει τὰ μὲν πρόβατα ἐκ δεξιῶν αὐτοῦ» (25:33), the sheep being those the king receives as «οἱ εὐλογημένοι τοῦ πατρός μου» (25:34). That is the judging «בֵּין־שֶׂה לָשֶׂה» of Ezek 34:17, which the held link Matt.25.31b>L5 joins (decisions-review2-d08, rule 3). U0342, which the list places beneath U0103, also counts the passage for the king; the judging between the sheep is what U0103 holds beyond U0342, so both links stand (rule 7). Whether the passage discloses that the king is the shepherd of Ezek 34 is reading 23, not closed here.)*
 - **P63. Matt 26:31-32, 56; 28:7.** N.
   - «γέγραπται γάρ· Πατάξω τὸν ποιμένα, καὶ διασκορπισθήσονται τὰ πρόβατα τῆς ποίμνης· μετὰ δὲ τὸ ἐγερθῆναί με προάξω ὑμᾶς εἰς τὴν Γαλιλαίαν» (26:31-32).
   - The striking is fulfilled that night: «τοῦτο δὲ ὅλον γέγονεν ἵνα πληρωθῶσιν αἱ γραφαὶ τῶν προφητῶν. τότε οἱ μαθηταὶ πάντες ἀφέντες αὐτὸν ἔφυγον» (26:56) [Corrected in review 2 by d04, 2027-01-02: the record printed «Τότε»; SBLGNT prints «τότε» in lower case. The queued concept link on Matt.26.55a carries the same span and is corrected by an appended line].
@@ -374,6 +379,7 @@ Each later place points to the earlier. "Holds" means an existing link in the ma
     - What John discloses: the one shepherd whom YHWH said he would raise, "my servant David", is Jesus, who brings other sheep into the one flock.
 22. **John 10:9 → Ezek 34:14.** «νομὴν εὑρήσει» / «ἐν νομῇ ἀγαθῇ βοσκήσω αὐτούς». Holds (John.10.7a>L0).
 23. **John 10:10 → Ezek 34:3.** John.10.7a>L1 is held as an allusion of the thief who slaughters. The note calls it an observation. Its words are «θύσῃ» / «σφάζετε», one idea in two different words. Recorded as it stands; not queued.
+    *(Decided in review 2 by d08, 2027-01-02, rv2-d04-004: the link is to be recorded as an observation, not as an allusion. The two ends share no word: John's «θύσῃ» and Rahlfs' «σφάζετε» are two verbs (the Hebrew «תִּזְבָּחוּ» is the verb the Greek usually renders by θύω, which is a fact of rendering and not a shared word), and the thief of John 10:10 is not a shepherd of the flock, while in Ezek 34:3 the slaughterers are the shepherds themselves. The discourse takes up Ezek 34 in words elsewhere (10:16 «εἷς ποιμήν» / 34:23), and those take-ups are joined by their own links; they do not make 10:10 a link (decisions-review2-d08, rule 1). A line is appended to john/queue.jsonl on John.10.7a.)*
 24. **Jude 12 → Ezek 34:2, 8.** «ἑαυτοὺς ποιμαίνοντες» / «רֹעִים אוֹתָם»; Rahlfs «βόσκουσιν ποιμένες ἑαυτούς». Holds (Jude.1.12a>L0).
 25. **1 Pet 2:25 → Isa 53:6; Ezek 34:16, 11.** Holds (1Pet.P3.link.a3, n5).
     - What Peter discloses: the straying flock of Isa 53:6, for whose iniquity YHWH struck his servant, has returned to the shepherd Ezekiel promised. The shepherd is the one who bore their sins (2:24).

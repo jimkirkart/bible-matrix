@@ -300,6 +300,7 @@ A concept link is queued for every counted passage not held (section 11).
 ### John
 
 56. **John.4.43a** (John 4:43-45). Not held. T3.
+    - *(Decided in review 2 by d08, 2027-01-02, rv2-d04-008: the count rests on the verse's own wording and stands. The link John.4.43a>L0 to Mark 6:4 is to be held as a parallel of the saying with «direction: none fixed», the overlap of John (AD 60-117) and Mark (AD 60, open end) stated. John reports the saying as Jesus' own testimony («αὐτὸς γὰρ Ἰησοῦς ἐμαρτύρησεν»), which gives no basis that John takes up Mark's account; the saying stands in Matt 13:57 and Luke 4:24 as well, in other words (decisions-review2-d08, rule 2). A line is appended to john/queue.jsonl.)*
     - «προφήτης ἐν τῇ ἰδίᾳ πατρίδι τιμὴν οὐκ ἔχει» (4:44). The link to Mark 6:4 is completed (repetition).
 
 ### Mark
@@ -339,6 +340,7 @@ A concept link is queued for every counted passage not held (section 11).
 66. **Acts.7.35a** (Acts 7:35-36). Held. T4.
     - «Τοῦτον τὸν Μωϋσῆν, ὃν ἠρνήσαντο εἰπόντες· Τίς σε κατέστησεν ἄρχοντα καὶ δικαστήν, τοῦτον ὁ θεὸς ⸀καὶ ἄρχοντα καὶ λυτρωτὴν ⸂ἀπέσταλκεν σὺν⸃ χειρὶ ἀγγέλου» (7:35).
 67. **Acts.7.39a** (Acts 7:39-43). Not held. T4.
+    - *(Decided in review 2 by d08, 2027-01-02, rv2-d04-007: Num 14:1-4 is counted under T4, as a passage Stephen tells: 7:39 «ἐστράφησαν ἐν ταῖς καρδίαις αὐτῶν εἰς Αἴγυπτον» is joined to Num 14:3-4 by the Pass 3 link Acts.7.39a>P3-L0, and «נִתְּנָה רֹאשׁ וְנָשׁוּבָה מִצְרָיְמָה» (14:4) is, in its own words, the people's refusal of the leader God sent, as Exod 2:14 is (passage 4). That Stephen tells it with the calf of Sinai (7:40-41) does not set it apart, since the study counts Gen 37 and Exod 2 on the same ground (decisions-review2-d08, rule 5). Its concept link on Num.14.1a is held with the other Old Testament links until H9 is decided (rule 6).)*
     - «ᾧ οὐκ ἠθέλησαν ὑπήκοοι γενέσθαι οἱ πατέρες ἡμῶν, ἀλλὰ ἀπώσαντο» (7:39). The Moses of 7:37-38 is refused a second time.
 68. **Acts.7.51a** (Acts 7:51-53). Held. T1, T3.
     - «ὑμεῖς ἀεὶ τῷ πνεύματι τῷ ἁγίῳ ἀντιπίπτετε, ὡς οἱ πατέρες ὑμῶν καὶ ὑμεῖς» (7:51);
@@ -595,6 +597,7 @@ No other line of any queue was changed.
 
 1. **Gen 37:18-24.** «לְכוּ וְנַהַרְגֵהוּ» (37:20). The Gospels' tenants say the same words of the son (the links from Matt 21:38 and Mark 12:7). Stephen does not tell it, so it is not counted under T4. It is the link by which the parable touches Joseph.
 2. **Num 14:10.** «וַיֹּאמְרוּ כָּל־הָעֵדָה לִרְגּוֹם אֹתָם בָּאֲבָנִים». Joshua and Caleb are not named sent or prophets. Not counted.
+   *(Decided in review 2 by d08, 2027-01-02, rv2-d04-007: whom «אֹתָם» means the text leaves open. (a) Joshua and Caleb, who spoke last (14:6-9); they were among the men whom Moses sent «עַל־פִּי יְהוָה» (13:2-3), but the text does not call them sent to the people or prophets, and T2 would not be met. (b) Moses and Aaron with them, who fell on their faces before the congregation (14:5) and against whom the murmuring was raised (14:2); then the threat of stoning answers Exod 17:4 «עוֹד מְעַט וּסְקָלֻנִי», counted under T2. The passage is placed as undetermined, and the reading is handed on as U0571.H10 (rule 4).)*
 3. **1 Sam 22:17.** The priests of YHWH killed at Saul's word. They are priests, not prophets. Not counted.
 4. **Hos 9:7-8.** «אֱוִיל הַנָּבִיא מְשֻׁגָּע אִישׁ הָרוּחַ … נָבִיא פַּח יָקוֹשׁ עַל־כָּל־דְּרָכָיו מַשְׂטֵמָה בְּבֵית אֱלֹהָיו». This may be the people's contempt and hostility toward the prophet, or the prophet's own folly (see U0336, D3 there). It is not counted.
 5. **2 Kgs 17:13-14; 2 Chr 24:19; Jer 7:25-26.** Sent and not heard: U0285.
