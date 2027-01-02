@@ -83,3 +83,35 @@ H1-H8 are sound. Each gives its passages, quotes them as the edition prints them
 The 93 concept links answer one line for each matrix passage of a counted passage that no merged record holds; all spans stand in the edition as quoted, and each names its test and basis. No link change was queued. The two links considered and not queued (Jonah 1:9 with Ps 95:5; Neh 9:6 with Exod 20:11) were rightly left, the first for want of a direction, the second because the formula stands in several places (d10 rule 2).
 
 **Count for U0001: corrections 4; readings added 1; register entries 2.**
+
+---
+
+## U0407. Release (deror) proclaimed and betrayed
+
+**What I read.** The entry (concept-list 4.3.3.10, with its two open disagreements and d06 Q12); `concepts/U0407/record.md`, `notes-s-U0407.md` and `handed-on.jsonl` (H01-H05) in full; the 22 queue lines of phase "concept study U0407" in the queues of Exodus, Leviticus, Deuteronomy, Isaiah, Jeremiah, 2 Chronicles and Luke. In Hebrew with context: Exod 21:1-11, 26-27; Lev 25:8-17, 35-55; Deut 15:1-18; 21:14; 23:16-17; 28:25-26, 68; Isa 58:1-12; 61:1-3; 42:7; 49:9; Jer 34:1-22; 37:5-11; 16:4; 2 Chr 28:5-15; Neh 5:1-13; Ezek 46:17; Isa 14:2; Esth 7:4. Luke 4:16-21 in the SBLGNT, with its apparatus in the library at 4:18. Rahlfs at Exod 21:2; Lev 25:10; Isa 58:6; 61:1; Jer 41:8-22 (the Greek numbering); 2 Chr 28:8. The library copy of BDB at עִבְרִי (D09). The Pass 3 link records for every link named: Jer.34.8a>L0, Jer.P3.L.182-186, Jer.P3.L.064, Lev.25.39a>L1, Lev.P3.link.r45, r50, Deut.L.new.40, Isa.58.6a>P3-L1 and the removals of Isa.58.6a>L0, L1, Isa.61.1a>P3-L1, Luke.4.16b>L0, L2, 2Chr.P3.obs.02.
+
+Every Hebrew and Greek quotation stands in the edition as quoted, pointed as the edition points it, and the Ketiv and Qere are marked as d07 R5 directs; the RP reading of Luke 4:18 stands in the apparatus as quoted. The claims from searches hold: כבשׁ with «לַעֲבָדִים» stands only in 2 Chr 28:10, Jer 34:11, 16 and Neh 5:5 (the pair «לַעֲבָדִים וְלִשְׁפָחוֹת» stands also without כבשׁ in Deut 28:68, Isa 14:2 and Esth 7:4, which do not bear on H01); לכד and שרף באש of one city stand in one verse only at Jer 34:22, 37:8 and 1 Kgs 9:16. BDB in the library gives עִבְרִי as "adj. et n.gent. Hebrew", as D09 says. The first hearers of Isaiah and Jeremiah are kept apart from Luke's "today this scripture has been fulfilled" (section 5), and the reading of D09 (b) that the library does not hold is marked "citation needed".
+
+### Plainly wrong (corrected)
+
+1. **Two passages counted under tests they do not meet in their own words** (P13, P15). The record states its tests and the points of the first review require that a passage counted without meeting them be recorded as such. Jer 34:21-22 (P13) is marked test (b), the proclaiming of release with קרא and דְּרוֹר, but has neither word; it is counted rightly as part of YHWH's oracle of 34:17-22 (d07 R3), and the study's queue line already gives its basis as "described". 2 Chr 28:12-13 (P15) is marked test (a), but has none of the words of release; it is part of the account of 28:9-15. Both are now recorded as not meeting the tests in their own words, with the ground on which they stand. No queue line is required for P13; whether P15 carries its own link is entered in the register (rv2-d02-006).
+2. **Q04, a link queued on a reading the study keeps open.** The line asks the Jeremiah analyst to add a link Jer 34:9 → Lev 25:39-46 "with the two readings", the second of which is that the words are a common idiom and show no take-up. The council's rule is that no link is made while the reading it needs is open; the relation is recorded as an observation beside the readings, and the reading handed on (d10 rules 3 and 4). A correcting line is appended to `jeremiah/queue.jsonl`, and a note is added at Q04. The question itself is entered in the register (rv2-d02-005), since the study did not hand it on.
+
+### Left open by the text (readings added)
+
+None. The open readings the text leaves (D01-D14) are already recorded, each with its support, and none is closed.
+
+### Other findings (dispute register)
+
+- rv2-d02-005: Jer 34:9 and Lev 25:39, 46, a link or an observation.
+- rv2-d02-006: 2 Chr 28:12-13 counted and linked as a passage of its own.
+
+### The matters the study handed on
+
+H01-H05 are sound. H01 states rightly that the phrase with כבשׁ stands only in 2 Chr 28:10 and Jer 34:11, 16, and leaves the book analyst's observation standing while it is open; it is the same kind of question as rv2-d02-005 and should be decided with it. H02 (the term of service) and H03 (the occasion of the covenant) keep every option, and H03 rightly marks a chronology of the sabbatical years "citation needed". H04 (the placement under U0254) reports the entry's open disagreement without closing it. H05 (scope) is a matter for the list, rightly handed on: the study's tests reach well beyond the unit as d06 Q12 stated it ("the covenant of release cut before YHWH, its breaking, and YHWH's answering release"), and it shares eight passages with U0115.
+
+### The other queue lines
+
+The 14 concept links answer the 14 counted passages that the merged record does not hold; each span stands in the edition. Q01 (a Pass 3 ruling on Deut.15.12b>L0 and L1, which have none in the Deuteronomy link record) is sound. Q02 (Jer 37:8 → 34:22, within the book) joins a run of shared words at both ends. Q03 (Jer 34:17, 20 → Deut 28:25-26) joins the two consecutive curses of Deut 28:25-26 in their words; the Jeremiah analyst holds the same for Jer 16:4 (Jer.P3.L.064), so the proposal is sound as a proposal, though each curse is also one of Jeremiah's own recurring formulas (d07 R1), which the analyst will weigh. Q05-Q08 (the Greek of Jer 41, the Ketiv and Qere of Jer 34:11 and Exod 21:8, the number of 2 Chr 28:8) each stand in the texts as quoted. Q04 is corrected above.
+
+**Count for U0407: corrections 2; readings added 0; register entries 2.**

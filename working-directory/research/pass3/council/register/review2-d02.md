@@ -46,3 +46,23 @@ Each entry gives the study, the passages, the matter, each option with its suppo
   1. Count Jas 3:9 under test 2 (described), with a concept link on Jas.3.9a. Support: «καθ’ ὁμοίωσιν θεοῦ» takes up Gen 1:26-27, the making of man; the duty it grounds is that of Gen 9:6, which the study counts.
   2. Hold it as an observation of U0001 and a passage of U0002 (the image and likeness of God in man). Support: the verse names the likeness, not the making, and God is not the subject of any verb; U0002 is the unit of the image (Gen 1:26-27; 5:1; 9:6).
 - **What would settle it.** A reading of Jas 3:9 with Gen 1:26 and 9:6 by the studies of U0001 and U0002; the place of James in the order, which stands unverified at nine signatures.
+
+### rv2-d02-005. U0407: Jer 34:9 and Lev 25:39, 46, a link or an observation
+
+- **Study.** U0407, Release (deror) proclaimed and betrayed. Record section 1, finding 1; section 5 (table); section 9, Q04 (corrected in this review to an observation until decided).
+- **Passages.** Jer 34:9 «לְשַׁלַּח אִישׁ אֶת־עַבְדּוֹ ... לְבִלְתִּי עֲבָד־בָּם בִּיהוּדִי אָחִיהוּ אִישׁ»; Lev 25:39 «לֹא־תַעֲבֹד בּוֹ עֲבֹדַת עָבֶד»; 25:46 «וּבְאַחֵיכֶם בְּנֵי־יִשְׂרָאֵל אִישׁ בְּאָחִיו לֹא־תִרְדֶּה בוֹ בְּפָרֶךְ»; Jer 34:8 «לִקְרֹא לָהֶם דְּרוֹר» (held, Jer.34.8a>L0 → Lev 25:10); Jer 34:14 (held, Jer.34.12a>L0 → Deut 15:12); Jer 25:14; 27:7; 30:8 (עבד with ב of the one made to serve).
+- **Matter.** Whether Jer 34:9 takes up the words of Lev 25:39-46 so that a link can be made. The shared words are עבד with ב of the person (Lev 25:39 «תַעֲבֹד בּוֹ»; 25:46 «בָּהֶם תַּעֲבֹדוּ»), and «אִישׁ» with «אָח». The construction of עבד with ב stands in Jeremiah also of the nations' making Israel serve (25:14; 27:7; 30:8), and the brother is already in Deut 15:12, which 34:14 quotes.
+- **Options.**
+  1. A link (allusion), Jer 34:9 → Lev 25:39-46. Support: the sentence that names the act with the jubilee's «לִקְרֹא ... דְּרוֹר» (34:8, held to Lev 25:10) states its purpose in the terms of the same chapter of Leviticus, the brother not to be held in a slave's service; the study's reading favours this.
+  2. An observation. Support: עבד with ב is Jeremiah's own construction in other places (d07 R1: rarity within one author's usage shows his usage, not a take-up); «אִישׁ ... אָחִיו» is common; the brother is supplied by Deut 15:12, already linked; d01 rule 2 and d10 rules 1 and 4.
+- **What would settle it.** The Jeremiah analyst's reading in the recursive re-reading, with the word study of עבד (Qal with ב) and the link family of the law of release.
+
+### rv2-d02-006. U0407: 2 Chr 28:12-13 counted and linked as a passage of its own
+
+- **Study.** U0407. Record section 2, P15 (corrected in this review to say that it does not meet test (a) in its own words); the queue line of phase "concept study U0407" on 2Chr.28.12a.
+- **Passages.** 2 Chr 28:9-11 (Oded: «וְהָשִׁיבוּ הַשִּׁבְיָה אֲשֶׁר שְׁבִיתֶם מֵאֲחֵיכֶם»); 28:12-13 (the heads of Ephraim: «לֹא־תָבִיאוּ אֶת־הַשִּׁבְיָה הֵנָּה כִּי לְאַשְׁמַת יְהוָה עָלֵינוּ»); 28:14-15 («וַיַּעֲזֹב הֶחָלוּץ אֶת־הַשִּׁבְיָה»).
+- **Matter.** The study's test (a) asks for the words of going out, sending free or release (and names «הָשִׁיבוּ הַשִּׁבְיָה» and «וַיַּעֲזֹב ... אֶת־הַשִּׁבְיָה»). 28:12-13 has none of them: the heads of Ephraim forbid the army to bring the captives in. The study counts it as a passage of its own and queues a concept link on 2Chr.28.12a, beside the links on 28:9a and 28:14a.
+- **Options.**
+  1. Keep the link. Support: the heads' refusal is the account's turning point between Oded's call (28:11) and the release (28:14), and gives the same ground, YHWH's anger and guilt (28:13 with 28:11); it calls for release in effect.
+  2. Count it with 28:9-15 as the setting of the release, without a concept link of its own. Support: the specification links a concept only where the passage itself shows it; the heads speak of not receiving captives, not of freeing them; decisions-review1-d01, rule 4 (the context of a passage is not a basis).
+- **What would settle it.** The council's application of d01 rule 4 and d07 R3 to a speech within an account whose other speeches name the concept.

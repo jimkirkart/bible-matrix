@@ -126,7 +126,7 @@ Seventeen passages are counted in seven books. Three are held by the merged reco
   - Held link Jer.34.17a>L0 → Gen 15:10, 17. Link to Deut 28:25-26 queued (Q03). The Greek differs at 41:17-19 (D06-D08).
 - **P13. Jer 34:21-22** (Jer.34.21a; not merged).
   - Text: «וְאֶת־צִדְקִיָּהוּ מֶלֶךְ־יְהוּדָה וְאֶת־שָׂרָיו אֶתֵּן בְּיַד אֹיְבֵיהֶם ... וּבְיַד חֵיל מֶלֶךְ בָּבֶל הָעֹלִים מֵעֲלֵיכֶם» (34:21); «הִנְנִי מְצַוֶּה נְאֻם־יְהוָה וַהֲשִׁבֹתִים אֶל־הָעִיר הַזֹּאת וְנִלְחֲמוּ עָלֶיהָ וּלְכָדוּהָ וּשְׂרָפֻהָ בָאֵשׁ» (34:22).
-  - YHWH's answering release carried to the king and the city (b). The answer's own word, «וַהֲשִׁבֹתִים», answers «וַתָּשִׁבוּ» (34:16).
+  - YHWH's answering release carried to the king and the city (b). [Corrected in review 2 by d02, 2027-01-02: 34:21-22 does not meet test (b) in its own words, for it has neither קרא nor דְּרוֹר; the queue line of this study rightly gives its basis as "described". It is counted because it stands within YHWH's one oracle of 34:17-22, whose first verse names the answering release ("a verse within a speech that names the concept shows it with that speech", decisions-review1-d07, R3). The record's own rule (section 1, the tests) required this to be said.] The answer's own word, «וַהֲשִׁבֹתִים», answers «וַתָּשִׁבוּ» (34:16).
   - The army's withdrawal and return are told in Jer 37:5-11 in the same words. No link is held; one is queued (Q02).
 
 ### 2 Chronicles
@@ -136,7 +136,7 @@ Seventeen passages are counted in seven books. Three are held by the merged reco
   - Called for (a), by a prophet. The captives are brothers.
 - **P15. 2 Chr 28:12-13** (2Chr.28.12a; not merged).
   - Text: «לֹא־תָבִיאוּ אֶת־הַשִּׁבְיָה הֵנָּה כִּי לְאַשְׁמַת יְהוָה עָלֵינוּ» (28:13).
-  - Called for (a), by the heads of Ephraim, who refuse to receive the captives.
+  - Called for (a), by the heads of Ephraim, who refuse to receive the captives. [Corrected in review 2 by d02, 2027-01-02: 28:12-13 does not meet test (a) in its own words. The test asks for the words of going out or sending free, or «הָשִׁיבוּ הַשִּׁבְיָה» or «וַיַּעֲזֹב ... אֶת־הַשִּׁבְיָה»; 28:13 has «לֹא־תָבִיאוּ אֶת־הַשִּׁבְיָה הֵנָּה», a refusal to receive the captives, said by other speakers than Oded. It is counted only as part of the account of 28:9-15, in which 28:11 and 28:14 meet the test. Whether it should carry a concept link of its own is entered in the dispute register (rv2-d02-006).]
 - **P16. 2 Chr 28:14-15** (2Chr.28.14a; not merged).
   - Text: «וַיַּעֲזֹב הֶחָלוּץ אֶת־הַשִּׁבְיָה וְאֶת־הַבִּזָּה לִפְנֵי הַשָּׂרִים וְכָל־הַקָּהָל» (28:14); «וַיְבִיאוּם יְרֵחוֹ עִיר־הַתְּמָרִים אֵצֶל אֲחֵיהֶם» (28:15).
   - Done (a). The captives are freed, clothed, fed, anointed and brought to their brothers. The freed are not sent away empty, as Deut 15:13-14 commands of the freed slave. That is an observation (section 8), since the words are not shared.
@@ -295,7 +295,7 @@ Link and record lines:
 - **Q01** deuteronomy, Deut.15.12b: give a Pass 3 ruling on the matrix links Deut.15.12b>L0 (→ Exod 21:2, the same relation as Deut.L.new.40) and Deut.15.12b>L1 (→ Exod 21:6, the awl and the ear), with spans.
 - **Q02** jeremiah, Jer.37.6a: add a link (repetition; the prophecy recalled) Jer 37:8 → Jer 34:22 (Jer.34.21a), with 37:5, 11 beside 34:21.
 - **Q03** jeremiah, Jer.34.17a: add a link (allusion; the curse of the law) Jer 34:17, 20 → Deut 28:25-26 (Deut.28.25a), as Jer.P3.L.064 holds for Jer 16:4.
-- **Q04** jeremiah, Jer.34.8a: add a link (allusion) Jer 34:9 → Lev 25:39-46 (Lev.25.39a), with the two readings: (a) an allusion to Lev 25:39, 46; (b) the common idiom, with the ground in Deut 15:12, which 34:14 quotes.
+- **Q04** jeremiah, Jer.34.8a: add a link (allusion) Jer 34:9 → Lev 25:39-46 (Lev.25.39a), with the two readings: (a) an allusion to Lev 25:39, 46; (b) the common idiom, with the ground in Deut 15:12, which 34:14 quotes. [Corrected in review 2 by d02, 2027-01-02: a line that asks for a link cannot rest on a reading that the study itself keeps open; the standing council's rule is that "where a link would rest on one reading ... the link is not made while the reading is open. The relation is recorded as an observation beside the divergent reading, and the reading is handed on" (decisions-review1-d10, rule 3; also rule 4). A line correcting Q04 is appended to `jeremiah/queue.jsonl`: the relation is to be recorded as an observation with both readings until the council decides. The question itself is entered in the dispute register (rv2-d02-005). The table row of section 5 ("missing; queued (Q04), two readings") is to be read the same way.]
 - **Q05** jeremiah, Jer.34.8a: record the Greek of Jer 41:8-22 (Rahlfs and Swete) at 41:10-11, 14, 16, 17, 18, 19 and 21 (D02, D04, D06-D08, D14).
 - **Q06** jeremiah, Jer.34.8a: record the ketiv and qere of 34:11 (D05). Those of 34:17 (D06) are asked for in Q03.
 - **Q07** exodus, Exod.21.7a: record the ketiv «לא» / qere «לוֹ» of 21:8, with the LXX (D10).
