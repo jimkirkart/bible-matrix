@@ -174,3 +174,44 @@ The remaining concept lines are sound in span and passage id; their standing und
 - d05 rule 5 (review 2): wording that the narrower entry gives as its own is the narrower's. U0489's Name is "how they pass"; the line on Hag.2.10b would be held. The lines of rv3-d02-004 whose words are U0444's Original terms (Ezek 23:38; Jer 7:30; 32:34) would be held.
 
 **Count for U0107: corrections 1; readings added 0; register entries 3.**
+
+---
+
+## U0409. The new heart and new spirit
+
+Analyst A16 (s-U0409), written 08:57-09:03, with the full list of points. Judged by the rules of review 2.
+
+### What I read
+
+- The entry (concept list 65.3, with the note at 4.6.2 and open disagreement 1), the entries of U0155 (above it, agreed), U0408, U0363 and U0467; the record in full (5 passages counted), the notes, `handed-on.jsonl` (H1-H6) and the 5 queue lines of phase "concept study U0409".
+- In the original: Jer 24:1-7; 31:33; 32:36-41; Ezek 11:17-21; 18:30-32; 36:24-32; 37:14; Deut 5:29; 10:16; 29:3; 30:1-6; Jer 4:4; 1 Sam 10:9; Ps 51:12; 2 Chr 30:12; Zech 7:12; Ezek 2:4; 3:7; 2 Cor 3:3, 6; John 3:5; Eph 4:23-24; Col 3:10; Titus 3:5; Rom 2:29; 7:6.
+- The Greek of Ezek 11:19; 18:31; 36:26 and Jer 39:39 (MT 32:39) in Rahlfs; the Targum of Ezek 11:19; 36:26-27 in the Sefaria files the analyst entered in the library; the links the record names (Ezek.18.30a>L0, Ezek.36.24a>L0-L2, Jer.P3.L.210, Jer.P3.L.212, 2Cor.3.1a>L1-L2, John.3.5a>L0, 2Chr.30.10a>P3.03) and the removal of Ps.51.12a>L0 in `psalms/pass3/links.jsonl`.
+- The later notes of the same analyst (U0410), which take this record as given and change nothing in it.
+
+Every quotation stands in the edition as quoted. The Targum words not found by script differ only in the order of the combining marks; read by eye, each stands in the file (Ezek 11:19 «לֵב דְחִיל וְרוּחַ דְחִילָא ... בְּמֵעֵיהוֹן»; 36:26; 36:27 «וְיַת רוּחַ קוּדְשִׁי אֶתֵּן בְּמֵיעֵיכוֹן»). Rahlfs reads «καρδίαν ἑτέραν» at Ezek 11:19 and «ὁδὸν ἑτέραν καὶ καρδίαν ἑτέραν» at Jer 39:39, and adds «εἰς ἐμέ» at Ezek 18:31, as the record says. Every queued span stands in plain.md and every passage id covers its verse. The links each join the words the record names at both ends. Jer.P3.L.212 joins «לְיִרְאָה אוֹתִי» (Jer 32:39) to «לְיִרְאָה אֹתִי» (Deut 5:29), the same word in full and defective spelling, and each end is quoted as it stands. Each link runs from the later book to the earlier (Deuteronomy before Jeremiah in the reference of facts). Where Jeremiah and Ezekiel overlap, the record gives no direction and leaves it with U0408.H10.
+
+### Plainly wrong (corrected)
+
+None.
+
+### Left open by the text (readings added)
+
+None. H5 (one heart or another heart) and the section 8 readings cover what the text leaves open, and the record keeps the Targum and the Greek apart from the Hebrew.
+
+### Other findings (dispute register)
+
+None. I tested in particular:
+- **The Jeremiah lines against the Books.** Jer 24:7 and 32:39 meet the Description in their own words, a heart given by YHWH to his people whom he brings back (24:6; 32:37), and the entry's Includes name them. Under review-2 rule 5 the lines stand, and H1 hands on the widening of the Books.
+- **The containment.** U0409 is contained in U0155, whose Includes also name Jer 24:7 and 32:39-40 and whose record Jer.P3.concept.06 holds them. The link queued here is to the narrower unit, so no second link to the broader is made.
+- **The boundary.** Of the passages set aside, Deut 30:6 (YHWH's own act after the return, but of circumcising the heart), 2 Chr 30:12 («לָתֵת לָהֶם לֵב אֶחָד», the words of the promise in Hezekiah's day), and Ps 51:12 (one man's prayer) are the nearest. Each is handed on with the bound (H3), not set aside without a reason.
+- **Later Scripture.** 2 Cor 3:3 has the words of the heart of flesh and stone but does not say a heart is given or made new; it is not counted, and H6 hands it on. That keeps what Ezekiel's hearers could understand apart from what Paul discloses.
+
+### The matters the study handed on
+
+H1-H6 are sound. H4 records that the entry and its merged record disagree at Ezek 36:26-27 (the entry excludes YHWH's spirit; the merged record calls the gift "not separable" from it). The record keeps the two apart and does not harmonize them, and that is right.
+
+### The other queue lines
+
+The five concept lines are sound.
+
+**Count for U0409: corrections 0; readings added 0; register entries 0.**
