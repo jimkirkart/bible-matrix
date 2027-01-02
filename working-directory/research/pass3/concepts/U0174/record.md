@@ -174,7 +174,7 @@ No new link between passages is queued.
 - No town and no lack of intent are named, so T1 and T2 fail. It is recorded as near (O02).
 
 **Towns named without refuge:**
-- 1 Chr 6:56, 62 (Golan, Bezer; parallel to Josh 21:27, 36).
+- 1 Chr 6:56, 62 (Golan, Bezer; parallel to Josh 21:27, 36). *Corrected in review 3 by d04, 2027-01-02: Bezer stands at 1 Chr 6:63 («מִמַּטֵּה רְאוּבֵן אֶת־בֶּצֶר בַּמִּדְבָּר»), not 6:62, which names Rimmono and Tabor of Zebulun. Read "1 Chr 6:56, 63". Reason: the compact text at 6:62-63.*
 - Josh 21:36 (Bezer).
 - These do not have the phrase.
 
@@ -229,6 +229,8 @@ As in the U0119 record, section 10:
   - Reading (b): it names Hebron as the refuge, as Josh 21:13 does with the singular «עִיר מִקְלַט הָרֹצֵחַ».
   - The count does not rest on the reading, since Hebron is a town of refuge on both. Not handed on.
 - **D03. The high priest's death as the term.** The text states it and gives no reason. The readings of it (atoning, or an era ended) are outside readings and are not held in the library: citation needed (Babylonian Talmud, Makkot 11a-b; Mishnah Makkot 2).
+
+- **D04. Exod 21:13, the «מָקוֹם».** *Added in review 3 by d04, 2027-01-02.* The record reads the place YHWH appoints as the refuge that the later laws give as towns (P01). The text admits another reading: the place is the sanctuary or altar, since the next verse sets the deliberate killer's refuge at the altar («מֵעִם מִזְבְּחִי תִּקָּחֶנּוּ לָמוּת», 21:14), and 1 Kgs 1:50-53; 2:28-34 show the altar sought so. Support for the record's reading: Num 35:11 «וְנָס שָׁמָּה» takes up «אֲשֶׁר יָנוּס שָׁמָּה» (Num.35.9a>L0, held), and the towns are the place the later law names for the same killer. Support for the other: Exod 21:13 names one «מָקוֹם», not towns, and no avenger or congregation; the contrast of 21:13 and 21:14 is drawn within one place of refuge, the altar. On either reading Exod 21:13 gives refuge to the killer without intent; what rests on the reading is whether it shows the towns that the Description names (see register rv3-d04-005).
 
 ## 11. Observations (no link)
 

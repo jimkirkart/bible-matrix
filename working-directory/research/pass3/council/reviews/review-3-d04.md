@@ -72,3 +72,32 @@ A smaller point, not entered: P20 (John 12:41) is assigned to T2 (i), "the glory
 **Count for U0845:** corrections 1; readings added 1; register entries 2.
 
 ---
+
+## U0174. Refuge for the one who kills without intent
+
+**Rules in force.** Written and closed 09:37 on 2027-01-02, after all decisions of review 2; the notes state that the rules of both reviews were read, and the record cites decisions-review2-d07. Judged by the rules of review 2. Taken up by A11 after U0119 (recorded in the notes).
+
+**What was read.** Entry 5.1.5.1.1 (and 100.1.4), with U0012 and U0021. Record (258 lines), notes, handed-on H01-H03, and U0119.H07. In the original: Exod 21:12-14; Num 35:1-34; Deut 4:41-43; 19:1-13; Josh 20:1-9; 21:9-40; 1 Chr 6:39-66; 1 Kgs 1:50-53; 2:28-34; 2 Sam 14:6-11; Heb 6:18. The CCAT Rahlfs text for every Greek quotation (all found). The 14 queue lines of the phase. The links of section 4 in the Pass 3 records of Numbers, Joshua, 1 Chronicles and 1 Kings; Deuteronomy's `links.jsonl` has no record for Deut.4.41a>L0 or Deut.19.1b>L0-L1, as the record says.
+
+**General judgement.** A short, exact study. Every Hebrew and Greek quotation stands in the edition as quoted, and the Ketiv of 2 Sam 14:11 and Josh 21:27 is given as the edition writes it. The murderer's passages are set aside by the entry's Excludes in the text's own words; the altar asylum of 1 Kings is rightly kept apart; the LXX's lack of Josh 20:4-6 is recorded without a judgement of which text is earlier. The study queues links for passages held only by a record merged in U0012 (d02 rule 7) and hands on the containment question (H03). Its doubtful points are two matters of the entry's bounds that it did not see as such.
+
+### Plainly wrong (corrected)
+
+1. **1 Chr 6:62, Bezer (section 5).** Bezer stands at 1 Chr 6:63; 6:62 names Rimmono and Tabor. **Changed:** a note after the line. No queue line carries it.
+
+### Left open by the text (readings added)
+
+1. **Exod 21:13, the «מָקוֹם» (section 10, D04).** The place YHWH appoints may be the refuge the later law gives as towns (Num 35:11 takes up «אֲשֶׁר יָנוּס שָׁמָּה»), or the sanctuary and altar, against which 21:14 sets the deliberate killer («מֵעִם מִזְבְּחִי תִּקָּחֶנּוּ לָמוּת»). Added, with the support for each.
+
+### Other findings (register)
+
+1. **rv3-d04-004 (for the list).** The entry names "the manslayer without intent of Num 35 (U0119)" as near the concept (the field's "near it but outside it"), and the study counts five passages of Num 35 as standing, handing on only the Books. Options: the towns of Num 35 are within and the clause names U0119's distinction; Num 35 is outside and the lines are held; both, with U0119.H07.
+2. **rv3-d04-005.** Exod 21:13 is counted by T1's "a place", where the Description has towns that Israel appoints, and on a reading the text leaves open (D04).
+
+**Handed-on matters.** H01 (the Books), H02 (the placement beneath U0021, with the study's reading kept as a reading) and H03 (Deut 4:41-43 between U0174 and U0012's merged record) are sound and supported from the wording. H01 does not raise the "Near it" clause; rv3-d04-004 stands as its handing-on.
+
+**Under the later rules.** Nothing further.
+
+**Count for U0174:** corrections 1; readings added 1; register entries 2.
+
+---

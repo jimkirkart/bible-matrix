@@ -43,3 +43,29 @@ Member d04 of the standing council, 2027-01-02. Review: `../reviews/review-3-d04
   2. *Heb 3:3 not counted.* Support: the glory is a comparison with Moses (the builder and the house), not a glorifying in the hour or at the death; it fails T2 on the study's reading.
   3. *1 Pet 4:13; 5:1 not counted under T3 (the glory at the coming, H3).* Support: «ἐν τῇ ἀποκαλύψει τῆς δόξης αὐτοῦ»; «τῆς μελλούσης ἀποκαλύπτεσθαι δόξης». Or *held with H3*, since they join the sufferings to the glory as 1:11 does.
 - **What would settle it.** The study's reading of these passages under its tests T1-T3, recorded; for Heb 3:3 the decision of rv3-d04-002 on Heb 5:5, with which it goes.
+
+---
+
+### rv3-d04-004. U0174 (for the list): Num 35 counted, while the entry names "the manslayer without intent of Num 35 (U0119)" as near the concept
+
+- **Study:** U0174, Refuge for the one who kills without intent (record P02-P06; handed-on H01; queue lines Num.35.1b, Num.35.9a, Num.35.22a, Num.35.26a, Num.35.30a).
+- **Passages:** Num 35:1-32; Josh 20:2; the entry's field "Includes and excludes".
+- **Matter.** The entry's Includes name Josh 20-21 and Deut 4:41-43; 19:1-13, and then: "Near it: the manslayer without intent of Num 35 (U0119, The high hand: sin in error and sin in defiance)". The council's brief defines this field as what the concept covers "and what lies near it but outside it". The study counts five passages of Num 35 and queues their links as standing, handing on only the Books (H01); it does not read the "Near it" clause as touching its count, and does not hand it on. U0119.H07 hands on the overlap of the two concepts, but not whether U0174 reaches Num 35. Under decisions-review1-d04 R5 and d10 rule 5, this entry stands as the handing-on.
+- **Options.**
+  1. *Num 35's towns are within U0174; the "Near it" clause names U0119's distinction of intent in Num 35, not the towns.* Support: the Description's own words come from Num 35 («עַד־עָמְדוֹ לִפְנֵי הָעֵדָה לַמִּשְׁפָּט», 35:12; «לִבְנֵי יִשְׂרָאֵל וְלַגֵּר וְלַתּוֹשָׁב בְּתוֹכָם», 35:15); Josh 20:2 cites it («אֲשֶׁר־דִּבַּרְתִּי אֲלֵיכֶם בְּיַד־מֹשֶׁה», Josh.P3.link.a15, explicit citation); the merged record names Num 35:9-34 as the law Joshua carries out. The lines stand (decisions-review2-d07, rule 5).
+  2. *Num 35 lies near U0174 and outside it, as the entry states; the five lines are held until the council decides and the project director approves any change to the entry.* Support: the entry's wording; the Includes name Deuteronomy's law and not Numbers'; d08 rule 6(d) and d07 R4 (a study does not widen the Includes or drop what the entry sets near it); d11 S5 (a line whose belonging turns on what the concept includes is held).
+  3. *Both: the towns of Num 35 within U0174, and the distinction of intent in Num 35 also within U0119, overlapping (decided with U0119.H07).*
+- **What would settle it.** The council's reading of the entry's "Near it" clause, taken with U0119.H07, and the project director's approval of any change to the entry.
+
+---
+
+### rv3-d04-005. U0174: Exod 21:13 counted for "a place", where the Description has towns that Israel appoints
+
+- **Study:** U0174 (record P01, test T1; queue line Exod.21.12a; reading D04, added in review 3).
+- **Passages:** Exod 21:13-14; Num 35:11.
+- **Matter.** The Description reads "Israel appoints towns of refuge ... until he stands before the congregation". T1 counts "a place or town ... appointed for the killer to flee to". Exod 21:13 «וְשַׂמְתִּי לְךָ מָקוֹם אֲשֶׁר יָנוּס שָׁמָּה» has YHWH appoint one place, with no town, avenger or congregation; whether the place is the towns or the altar of 21:14 is a reading the text leaves open (D04). The study queues the link as standing outside the Books, naming H01 (the Books) only.
+- **Options.**
+  1. *The line stands.* Support: the Name is "Refuge for the one who kills without intent", which Exod 21:13 shows in its own words («וַאֲשֶׁר לֹא צָדָה ... אֲשֶׁר יָנוּס שָׁמָּה»); Num 35:11 takes up its words (Num.35.9a>L0).
+  2. *The line is held.* Support: T1's "place" goes beyond the Description's "towns" (d08 rule 6(d)); whether the place is the towns turns on an open reading (decisions-review2-d07, rule 3); the study's own timeline calls it "promised", so it may belong to the timeline rather than to the count (decisions-review1-d07, R3).
+  3. *Counted as the promise in the timeline only, with no concept link.* Support: the record's section 9 ("Promised at Sinai").
+- **What would settle it.** The council's reading of D04 and of the reach of the Description.
