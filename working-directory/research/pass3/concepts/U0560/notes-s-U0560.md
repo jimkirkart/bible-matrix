@@ -52,3 +52,17 @@
 - **Appended** 56 concept-link lines, phase "concept study U0560", one for each counted passage not held by Luke.P3.concept.17 or 1Pet.P3.concept.5 (checked by ref in the book's concepts.jsonl), in 12 books: Matthew 12, Acts 10, Mark 9, John 6, Romans 4, 2 Corinthians 3, Philippians 3, Hebrews 3, Luke 2, 1 Peter 2, 1 Corinthians 1, Revelation 1.
 - **Checks.** The spans were checked against plain.md before writing. No earlier line in these queues names the passage with U0560. git diff shows 56 lines added and none removed, and every queue file parses.
 - **Not queued.** No link for the 33 passages held at the boundary, or for the stone passages reached through U0104. No direction link, since the books overlap and the texts give none.
+
+## Stage 4: facts (2027-01-02)
+
+- The books used have 10 or more analysts' signatures in facts/order-of-writing.json (counted per analyst, decisions-review2-d07 rule 7): Matthew 11, Mark 11, Luke 10, John 10, Acts 11, Romans 10, 1 Corinthians 10, 2 Corinthians 10, Philippians 10, Hebrews 11, 1 Peter 10, Revelation 12; of the earlier texts recorded, Isaiah 10, Psalms 10, Zechariah 11, Hosea 11, Exodus 10, Numbers 10, Daniel 10. No fact needed a signature, and none was written.
+
+## Close (2027-01-02)
+
+- **A closely related waiting concept.** U0864 (The death of the Son on the cross; order-of-studies item 223, rank 2, waiting). One member places it beneath U0560 (entry (e)), and the narrative of the passion that this study holds (H02) is its ground. Also near: U0840 (item 221) and U0587 (item 191), for H07 and the pattern of 1 Pet 2:21-25.
+- **Refusals.** None.
+- **Commits.** fc7ac40e (notes begun), 5a78f77e (record and hand-ons), eff9421e (queue), and this close.
+
+## Prayer at the close
+
+- 2027-01-02: prayed, giving thanks to the Father for the Christ, who suffered and entered his glory as the prophets foretold, and for the hope that those who share his sufferings will share his glory. I asked forgiveness for any error in this study, and that what is true in it serve his people, in the name of Jesus.
