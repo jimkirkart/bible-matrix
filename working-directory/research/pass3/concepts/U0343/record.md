@@ -20,7 +20,7 @@ Concept study of Pass 3, phase 4. Analyst: s-U0343. Date: 2027-01-02. Clone: stu
 - *His rule.* He stands and shepherds in the strength of YHWH, in the majesty of the name of YHWH his God. They dwell secure, for now he is great to the ends of the earth (5:3). This one is peace: when Assyria comes, he delivers (5:4-5).
 - *YHWH and the ruler.* YHWH himself is king over the gathered flock (4:6-8), and the ruler shepherds in YHWH's strength, not his own.
 - *David in the wording.* Micah does not name David, but every word of the origin is David's:
-  - the town of Ephrath and Bethlehem, where Jesse the Ephrathite kept his sheep (1 Sam 17:12, 15);
+  - the town of Ephrath and Bethlehem, where David, the son of Jesse the Ephrathite, kept his father's sheep (1 Sam 17:12, 15) [Corrected in review 1 by d06, 2027-01-02: the record said "where Jesse the Ephrathite kept his sheep"; the text says that David went «לִרְעוֹת אֶת־צֹאן אָבִיו בֵּית־לָחֶם» (17:15), and 16:11 that David was the one «רֹעֶה בַּצֹּאן»];
   - the ruler "for me", as YHWH said "I have seen among his sons a king for me" (1 Sam 16:1);
   - the commission to shepherd YHWH's people and be their ruler (2 Sam 5:2; 7:8; Ps 78:70-71);
   - "a man ruler in Israel" promised to David's house (2 Chr 7:18).
@@ -99,7 +99,7 @@ Order from `facts/order-of-writing.json`: Gen, Ps, 1 Sam, 2 Sam, Ruth, Mic (750-
     - «γεννηθέντος ἐν Βηθλέεμ τῆς Ἰουδαίας» (2:1); «ὁ τεχθεὶς βασιλεὺς τῶν Ἰουδαίων» (2:2); «ποῦ ὁ χριστὸς γεννᾶται» (2:4).
     - «οὕτως γὰρ γέγραπται διὰ τοῦ προφήτου» (2:5); the quotation (2:6).
     - The answer is given by the chief priests and scribes before the child is found. The reading of Mic 5:1 as the birthplace of the Christ is theirs, and Matthew writes it as Scripture.
-19. **John 7:40-43.** N. «οὐχ ἡ γραφὴ εἶπεν ὅτι ἐκ τοῦ σπέρματος Δαυίδ, καὶ ἀπὸ Βηθλέεμ τῆς κώμης ὅπου ἦν Δαυίδ, ἔρχεται ὁ χριστός;» (7:42). John does not quote Micah's words (John.7.40a, "back reference"). The crowd does not know that Jesus was born there; John's reader knows.
+19. **John 7:40-43.** N. «οὐχ ἡ γραφὴ εἶπεν ὅτι ἐκ τοῦ σπέρματος Δαυίδ, καὶ ἀπὸ Βηθλέεμ τῆς κώμης ὅπου ἦν Δαυίδ, ἔρχεται ὁ χριστός;» (7:42). John does not quote Micah's words (John.7.40a, "back reference"). The crowd does not know that Jesus was born there (7:41 «Μὴ γὰρ ἐκ τῆς Γαλιλαίας ὁ χριστὸς ἔρχεται;»). John himself never says where Jesus was born; whether his reader is meant to know, and so to read the crowd's words as irony, is left open by John's text (section 10 (f)) [Corrected in review 1 by d06, 2027-01-02: the record said "John's reader knows", which John's text does not state; the knowledge would come from Matthew and Luke, not from John].
 20. **Rev 12:1-5.** D (considered for H-Mic-04). The woman «ὠδίνουσα καὶ βασανιζομένη τεκεῖν» (12:2) bears «υἱόν, ἄρσεν, ὃς μέλλει ποιμαίνειν πάντα τὰ ἔθνη» (12:5).
 
 Number of passages: 20 entries. 18 are counted as passages of the concept or of the texts it takes up and shows. Rev 12:1-5 and Zech 9:7 are recorded for a matter and not counted.
@@ -174,6 +174,10 @@ In the order of writing:
 (c) **Mic 5:3 Rahlfs «καὶ στήσεται καὶ ὄψεται καὶ ποιμανεῖ τὸ ποίμνιον αὐτοῦ»** adds «καὶ ὄψεται» and «τὸ ποίμνιον αὐτοῦ». The Hebrew is followed.
 
 (d) **Mic 5:1 «מִקֶּדֶם מִימֵי עוֹלָם»** (section 12, matter 4).
+
+(e) **Mic 2:13, a human king going before the people with YHWH at their head.** Added in review 1 by d06, 2027-01-02. Section 12, matter 3 says that this reading "is kept as divergent" but does not give it; it is given here with its support. The clause «וַיַּעֲבֹר מַלְכָּם לִפְנֵיהֶם וַיהוָה בְּרֹאשָׁם» may name two, joined by "and": their king passing before them, and YHWH at their head. Support: going out "before them" is what the people asked of a king (1 Sam 8:20 «וּשְׁפָטָנוּ מַלְכֵּנוּ וְיָצָא לְפָנֵינוּ») and what Moses asked of the one who would lead the congregation (Num 27:17 «אֲשֶׁר־יֵצֵא לִפְנֵיהֶם ... וְלֹא תִהְיֶה עֲדַת יְהוָה כַּצֹּאן אֲשֶׁר אֵין־לָהֶם רֹעֶה»), in the same image of the flock as Mic 2:12. Rahlfs «καὶ ἐξῆλθεν ὁ βασιλεὺς αὐτῶν πρὸ προσώπου αὐτῶν ὁ δὲ κύριος ἡγήσεται αὐτῶν» sets the Lord beside the king with «δὲ». Micah's own pattern in 5:1-3 is a human ruler who shepherds «בְּעֹז יְהוָה», under YHWH who reigns (4:7). On this reading 2:13 would stand in U0343 as the entry allowed ("possible"). Against: the record's grounds, namely the parallel pair, the gatherer of 2:12 «אָסֹף אֶאֱסֹף» who is YHWH, and 4:7 «וּמָלַךְ יְהוָה עֲלֵיהֶם». Left open, and the queued line at Mic.2.12a keeps the human-king reading as divergent.
+
+(f) **John 7:42, whether John's reader is meant to know of Bethlehem.** Added in review 1 by d06, 2027-01-02. (1) John writes the crowd's objection as irony: the reader knows what the crowd does not. Support: John marks words spoken beyond the speaker's knowledge (11:51 «τοῦτο δὲ ἀφ’ ἑαυτοῦ οὐκ εἶπεν ... ἐπροφήτευσεν»), and the crowd's "is the Christ to come from Galilee?" (7:41) and the rulers' «ἐραύνησον καὶ ἴδε» (7:52) are both set against what Scripture says (7:42). (2) John leaves the earthly question unanswered and answers "whence" by the Father: «ἀπ’ ἐμαυτοῦ οὐκ ἐλήλυθα, ἀλλ’ ἔστιν ἀληθινὸς ὁ πέμψας με» (7:28), «παρ’ αὐτοῦ εἰμι» (7:29), «οἶδα πόθεν ἦλθον» (8:14). John names Jesus only as «τὸν ἀπὸ Ναζαρέτ» (1:45) and never names Bethlehem as his birthplace. On (2) John 7:42 shows what the crowd expected from Scripture, and it does not show that John's reader knew where Jesus was born. Left open. Either way John 7:42 bears on the concept as evidence that Mic 5:1 was read of the Christ's origin.
 
 ## 11. Outside sources and writings of the period
 

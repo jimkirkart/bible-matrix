@@ -64,3 +64,18 @@ Entries of review 1 (2027-01-02) by d06 that are neither a plain correction nor 
 - **Study:** U0022 (`record.md`, sections 2, 4 and 16, D3; `handed-on.jsonl`, HO-U0022-04).
 - **Matter:** (1) Section 2 says the entry includes Num 6:22-27 and that "the reading keeps all of these". Group B counts Num 6:23-27 only, and 6:22 («וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹר») is neither counted nor listed as excluded in section 10. Leaving out the speech formula is sound, but the record should say so. (2) D3 says that the Greek «ἐν Ιακωβ» "does not decide it". HO-U0022-04 lists "the Greek «ἐν Ιακωβ»" as support for the option "in Jacob". The Greek preposition is as open as the Hebrew, so the handed-on line should not count it for one side.
 - **What would settle it:** The study's author, or the word study that takes up HO-U0022-04, amends the wording. Neither changes a count of the concept or a queued line.
+
+## rv1-d06-007. U0343: the placement beneath U0189 and H-Mic-02 said to be closable, not handed on (for the list)
+
+- **Study:** U0343, the ruler from Bethlehem Ephrathah who shepherds in the strength of YHWH (`research/pass3/concepts/U0343/record.md`, section 12, matters 2 and 3; section 13).
+- **Passages:** Mic 5:1-3 with 2 Sam 5:2 and Matt 2:6 (U0189); Mic 2:12-13 with 4:7 (H-Mic-02).
+- **Matter:** Matter 2 finds that U0343 belongs beneath U0189, which the list marks disputed (concept-list 46.3.1, Belongs to, g04.27.1 with g02.E090), and says "the dispute can be closed as 'recorded'". Section 13 names this placement "for the standing council", but `handed-on.jsonl` holds only HO-U0343-01, so it reaches the council by no handed-on line. Matter 3 and the queued line at Mic.2.12a say that H-Mic-02 "may be closed", though the record keeps the other reading. Review 1 has now given that reading with its support (record, section 10 (e)), and has queued a line to keep H-Mic-02 open. Closing a disputed placement or a book's handed-on matter is for the council. The same pattern is in rv1-d06-003 and rv1-d06-004.
+- **Options:** (a) U0343 beneath U0189, as the study reads it: the ruler is "for me", his office is «מוֹשֵׁל בְּיִשְׂרָאֵל» and his act is «וְרָעָה», the commission of 2 Sam 5:2, and Matt 2:6 writes 2 Sam 5:2 into the quotation. (b) Related, not beneath, as g02.E090 judged: U0189 is David and the king's office, while U0343 is a promised ruler. For H-Mic-02: the king of 2:13 is YHWH (the study), or a human king with YHWH at the head (reading (e)).
+- **What would settle it:** A decision of the standing council by reading Mic 2:12-13; 5:1-3 and 2 Sam 5:2. Any change to the list then goes to the project director.
+
+## rv1-d06-008. U0343: a link from John 7:42 to 1 Sam 17:12 stated in the record but not in the matrix or the queue
+
+- **Study:** U0343 (`record.md`, section 5, item 2).
+- **Passages:** John 7:42 «ἀπὸ Βηθλέεμ τῆς κώμης ὅπου ἦν Δαυίδ»; 1 Sam 17:12 «מִבֵּית לֶחֶם יְהוּדָה»; 1 Sam 16:1 «אֶל־יִשַׁי בֵּית־הַלַּחְמִי».
+- **Matter:** Item 2 gives John 7:42 → Mic 5:1 "with 2 Sam 7:12 and 1 Sam 17:12" as a back-reference, with spans at both ends. The matrix at John.7.40a has L0 → Mic 5:1, L1 → 2 Sam 7:12 and L2 → 1 Sam 16:1, and no link to 1 Sam 17:12. No queue line adds one or replaces L2, and the record does not mention L2. Either the record means the link that is there (1 Sam 16:1, Jesse the Bethlehemite), or it proposes a new one and should have queued it.
+- **What would settle it:** The John re-reading, or the study's author, either queues the link to 1 Sam 17:12 or corrects item 2 to name L2.

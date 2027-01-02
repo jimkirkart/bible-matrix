@@ -112,3 +112,30 @@ Findings fall under three headings: **plainly wrong** (corrected in the record, 
 **Handed-on matters.** HO-U0022-01 (the priestly blessing) is sound. It is a true finding about the list, with both options and their support, and it rightly notes that none of the twenty verses speaks of a curse. HO-U0022-02 (Num 23:20) is sound, and it marks its outside evidence "citation needed". HO-U0022-03 and -05 are sound. HO-U0022-04 is sound in substance, except for the point in rv1-d06-006. The settled matters D4 (Josh 24:9 with Judg 11:25) and D6 (recorded) are rightly settled by the texts quoted. D5 rests Josephus on a general citation (Ant. 4.6.2-6). The library's English (4.6.3) has God "displeased at [the] second trial", which bears the record's summary out. The queue lines Q1-Q9 are sound in their passage ids, their spans and their direction, apart from the note corrected above.
 
 **Count for U0022:** corrections 3; readings added 1; register entries 3.
+
+---
+
+## U0343. The ruler from Bethlehem Ephrathah who shepherds in the strength of YHWH
+
+**What was read.** The record (`concepts/U0343/record.md`: 20 entries, 18 counted), `notes-s-U0343.md`, `handed-on.jsonl` (HO-U0343-01), the entry (concept-list 46.3.1, named at 46.1.1, with its five open disagreements and the council's decision d06 Q19), and the 6 queue lines of the study (micah 4, jeremiah 1, matthew 1). In the original I read Mic 2:12-13; 4:6-5:5; 7:14, 20; 1 Sam 2:10; 8:20; 16:1, 11-13; 17:12-15, 34-35; 2 Sam 5:2; 7:8, 12; Num 27:17; Ruth 1:2; 4:11, 17; Jer 30:21; 2 Chr 7:18 with 1 Kgs 9:5; Zech 9:7; Matt 2:1-8; Luke 2:4-15; John 1:45-46; 7:26-29, 40-43, 52; 8:14; 11:51. In the CCAT Rahlfs text I read Mic 2:13; 4:14; 5:1, 3-4 and 2 Sam 5:2. Every quotation of the record is located in the compact texts or in the CCAT text. I checked the passage ids of the six queued lines and the links the record names (Mic.4.6a>L0, Mic.4.14a>L1, Mic.5.3a>P3.8 in the Micah links record, 2Chr.7.17a>L2, Matt.2.3a>L0-L1, John.7.40a>L0-L4) against the matrix, and the dates of section 7 against the reference of facts.
+
+**General judgement.** This is a careful and honest study. Its strength is the one the council asked of it (d06 Q19). It keeps what Micah's first hearers could see, a ruler of David's origin by the wording, apart from what Matthew discloses: who he is, and the reversal of the town's smallness. It makes plain that the placement beneath U0096 rests on the first of these. It does not harmonise Micah's «צָעִיר» with Matthew's «οὐδαμῶς ἐλαχίστη». It hands on the sense of Mic 5:1b without deciding it, and marks the Targum "citation needed". Its proposed links point from later to earlier, and it judges their direction from the texts. My findings are of three kinds. One sentence says what the text does not. One says what John does not. The study twice says it keeps a reading open without giving that reading, or says a matter may be closed that is not the study's to close.
+
+### Plainly wrong
+
+1. **"Where Jesse the Ephrathite kept his sheep"** (section 1). 1 Sam 17:15 says that David went «לִרְעוֹת אֶת־צֹאן אָבִיו בֵּית־לָחֶם», and 16:11 that David was the one «רֹעֶה בַּצֹּאן». **Changed** to "where David, the son of Jesse the Ephrathite, kept his father's sheep", with a dated note. No queue line carries it.
+2. **"John's reader knows"** (section 3, item 19). John never says where Jesus was born. He names Jesus «τὸν ἀπὸ Ναζαρέτ» (1:45), so the knowledge the record gives John's reader comes from Matthew and Luke, not from John. **Changed**: the crowd's ignorance stands (7:41), and the question whether John's reader is meant to know is now a divergent reading (f). No queue line rests on the sentence.
+
+### Left open by the text
+
+1. **Mic 2:13, a human king with YHWH at the head** (added as (e)). The record says this reading "is kept as divergent", but it did not give it, and it was not in section 10. It is given with its support: 1 Sam 8:20 «וְיָצָא לְפָנֵינוּ»; Num 27:17 «אֲשֶׁר־יֵצֵא לִפְנֵיהֶם», in the same image of the flock; the «δὲ» of Rahlfs; Micah's own pattern in 5:1-3. The study's grounds are set out against it. Because the queued line at Mic.2.12a says "H-Mic-02 may be closed", **a line is appended** to `source/bible/micah/queue.jsonl` (phase "review 1 of the concept studies") to carry both readings and leave H-Mic-02 open. The study's line is not touched.
+2. **John 7:42, irony or an open question** (added as (f)). (1) The reader knows what the crowd does not, as in John 11:51. (2) John answers "whence" only by the Father (7:28-29; 8:14) and leaves Bethlehem unnamed.
+
+### Other findings (register)
+
+1. **rv1-d06-007 (for the list).** The study finds U0343 beneath U0189 and says the dispute "can be closed". It also says H-Mic-02 "may be closed". Neither matter is in `handed-on.jsonl`, though section 13 names the first "for the standing council".
+2. **rv1-d06-008.** Section 5, item 2 gives a back-reference John 7:42 → 1 Sam 17:12. The matrix at John.7.40a links to 1 Sam 16:1 instead (L2), and no queue line adds the link to 17:12 or mentions L2.
+
+**Handed-on matters.** HO-U0343-01 (the sense of Mic 5:1b) is sound. It gives both options with the wording for each. It says plainly that no later text takes up the clause and that Matthew leaves it out. It names what would settle the matter, which is the rule for the first hearers and later disclosure. Its fields differ from the other studies' lines ("analyst" for "by", no "concept", "what_would_settle_it"), which the register's reader should allow for. Matter 5 (the woman in labour) is rightly recorded as the study's reading and not handed on again, since it belongs to the concept of Zion in labour. The six queued lines have correct passage ids and spans, and their links point from later to earlier. The certainty raised at Mic.5.3a>P3.8 rests on the office and the verb together, with Matt 2:6 joining the two texts, and that is sound.
+
+**Count for U0343:** corrections 2; readings added 2; register entries 2.
