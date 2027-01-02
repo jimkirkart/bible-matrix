@@ -45,6 +45,8 @@ Also read where they bear on it: the finished studies of U0013 (the parent), U00
 
 The counted passages lie in 22 books: Psalms, 1 Samuel, 2 Samuel, Amos, Hosea, Isaiah, Jeremiah, Ezekiel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Zechariah, Luke, Hebrews, 2 Corinthians, Romans, John, Mark, Acts, 2 Timothy, Revelation. The entry's Books field names five (H12).
 
+[Corrected in review 2 by d09, 2027-01-02. The counts become: T1 named 54 verses, T2 described 52, T3 shown 23, T4 taken up 22; all counted passages **100** (**151** verses); held by the merged records 36; not held by any merged record 64; in 21 books (2 Corinthians drops; Revelation has 2 counted passages). The table above is kept as the earlier statement. Reasons: (1) 2 Cor 6:18 (2Cor.6.14b) and Rev 21:7 (Rev.21.5a) show only the father-son word of 2 Sam 7:14, widened to others than David's seed, and that word is held by the contained concept U0157 [agreed], whose study counts both (U0157 record P15, P22). By the standing council's rule (decisions-review1-d01.md, rule 5), a passage that shows only the narrower concept is linked to the narrower, reaches the broader through the containment, is counted in the broader apart, and is not given a second concept link. The two are now recorded in section 2a as passages of U0157, counted apart. (2) Isa 55:4 names no covenant, oath, word or promise, so it does not meet T1 as the Method states it; it meets T2 (David given as leader and commander to the peoples). See review-2-d09.md.]
+
 The matters left open are in section 10 and section 2b. The matters handed to the standing council are in `handed-on.jsonl` (U0025.H01-H13, section 12). The changes queued are in section 11.
 
 ## 1. The concept as the text shows it
@@ -123,7 +125,7 @@ The New Testament takes up the promise as fulfilled in Jesus.
 - The Son: Hebrews applies 2 Sam 7:14 to the Son (1:5).
 - The root: Revelation names Jesus «ἡ ῥίζα Δαυίδ» (5:5) and «ἡ ῥίζα καὶ τὸ γένος Δαυίδ» (22:16).
 
-The father-son word of 2 Sam 7:14 is also widened to God's people. It appears as «καὶ ἔσομαι ὑμῖν εἰς πατέρα, καὶ ὑμεῖς ἔσεσθέ μοι εἰς υἱοὺς καὶ θυγατέρας» (2 Cor 6:18) and «ἔσομαι αὐτῷ θεὸς καὶ αὐτὸς ἔσται μοι υἱός» (Rev 21:7). These are counted as taken up (T4), with the widening noted (U0157).
+The father-son word of 2 Sam 7:14 is also widened to God's people. It appears as «καὶ ἔσομαι ὑμῖν εἰς πατέρα, καὶ ὑμεῖς ἔσεσθέ μοι εἰς υἱοὺς καὶ θυγατέρας» (2 Cor 6:18) and «ἔσομαι αὐτῷ θεὸς καὶ αὐτὸς ἔσται μοι υἱός» (Rev 21:7). These are counted as taken up (T4), with the widening noted (U0157). [Corrected in review 2 by d09, 2027-01-02: these two are passages of U0157, counted here apart and not linked to U0025 (council rule, decisions-review1-d01.md, rule 5); see section 2a and the note under Counts.]
 
 ### A limit
 
@@ -201,7 +203,7 @@ Each verse with its Pass 2 passage, the test it meets, and its basis. T1 named; 
 - **Isa 11:10** (Isa.11.10a). T2 described. «שֹׁרֶשׁ יִשַׁי אֲשֶׁר עֹמֵד לְנֵס עַמִּים».
 - **Isa 16:5** (Isa.16.1a). T4 taken up. «וְהוּכַן בַּחֶסֶד כִּסֵּא וְיָשַׁב עָלָיו בֶּאֱמֶת בְּאֹהֶל דָּוִד»: the throne established in ḥesed (the wording of 2 Sam 7:13, 15-16).
 - **Isa 55:3** (Isa.55.1a). T1 named. «וְאֶכְרְתָה לָכֶם בְּרִית עוֹלָם חַסְדֵי דָוִד הַנֶּאֱמָנִים» (LXX «τὰ ὅσια Δαυιδ τὰ πιστά»; Acts 13:34).
-- **Isa 55:4** (Isa.55.1a). T1 named. «הֵן עֵד לְאוּמִּים נְתַתִּיו נָגִיד וּמְצַוֵּה לְאֻמִּים».
+- **Isa 55:4** (Isa.55.1a). T1 named. «הֵן עֵד לְאוּמִּים נְתַתִּיו נָגִיד וּמְצַוֵּה לְאֻמִּים». [Corrected in review 2 by d09, 2027-01-02: T2 described, not T1 named. Reason: the verse names no covenant, oath, word or promise (the test T1 of the Method); it states what YHWH made David, a witness, leader and commander to the peoples, which is T2. The passage stays counted, by 55:3 (T1).]
 
 #### Jeremiah (from 605 BC, range open)
 
@@ -321,7 +323,7 @@ Each verse with its Pass 2 passage, the test it meets, and its basis. T1 named; 
 
 #### 2 Corinthians (AD 55-57)
 
-- **2Cor 6:18** (2Cor.6.14b). T4 taken up. «καὶ ἔσομαι ὑμῖν εἰς πατέρα, καὶ ὑμεῖς ἔσεσθέ μοι εἰς υἱοὺς καὶ θυγατέρας»: 2 Sam 7:14 widened to the church (Pass 2 link 2Cor.6.14b>L4; U0157).
+- **2Cor 6:18** (2Cor.6.14b). T4 taken up. «καὶ ἔσομαι ὑμῖν εἰς πατέρα, καὶ ὑμεῖς ἔσεσθέ μοι εἰς υἱοὺς καὶ θυγατέρας»: 2 Sam 7:14 widened to the church (Pass 2 link 2Cor.6.14b>L4; U0157). [Corrected in review 2 by d09, 2027-01-02: a passage of the contained concept U0157, counted here apart and not linked to U0025. Reason: the verse shows only the father-son word, widened to "you", with no seed, house or throne of David; by the council's rule (decisions-review1-d01.md, rule 5) it is linked to U0157 only, whose study counts it (P15) and hands on its place (U0157 H3). The queued concept link is withdrawn by an appended line (2-corinthians/queue.jsonl, phase "review 2 of the concept studies").]
 
 #### Romans (AD 55-58)
 
@@ -340,7 +342,7 @@ Each verse with its Pass 2 passage, the test it meets, and its basis. T1 named; 
 #### Acts (AD 62-64)
 
 - **Acts 2:30** (Acts.2.29a). T1 named. «ὅρκῳ ὤμοσεν αὐτῷ ὁ θεὸς ἐκ καρποῦ τῆς ὀσφύος ⸀αὐτοῦ καθίσαι ἐπὶ ⸂τὸν θρόνον⸃ αὐτοῦ» (Ps 131:11 LXX; RP adds «τὸ κατὰ σάρκα ἀναστήσειν τὸν χριστόν»).
-- **Acts 13:23** (Acts.13.23a). T1 named. «τούτου ὁ θεὸς ἀπὸ τοῦ σπέρματος κατ’ ἐπαγγελίαν ἤγαγεν τῷ Ἰσραὴλ ⸂σωτῆρα Ἰησοῦν» (RP «σωτηρίαν»).
+- **Acts 13:23** (Acts.13.23a). T1 named. «τούτου ὁ θεὸς ἀπὸ τοῦ σπέρματος κατ’ ἐπαγγελίαν ἤγαγεν τῷ Ἰσραὴλ ⸂σωτῆρα Ἰησοῦν» (RP «σωτηρίαν»). [Corrected in review 2 by d09, 2027-01-02: the span is «τούτου ὁ θεὸς ἀπὸ τοῦ σπέρματος κατ’ ἐπαγγελίαν ἤγαγεν τῷ Ἰσραὴλ ⸂σωτῆρα Ἰησοῦν⸃», with the closing mark of the variation unit. Reason: the edition in plain.md (Acts 13:23) prints «⸂σωτῆρα Ἰησοῦν⸃»; the span opened the unit and left out its close. By the council's rule (decisions-review1-d10.md, rule 9) a span is quoted exactly as the edition stands, and where a variation unit closes at the last word of the span its closing mark is kept. The record's Editions line says the marks are left out of quotations, but section 2a keeps them (Luke 1:69; Mark 11:10; Acts 2:30; 13:23); where they are kept they are kept whole. Both queued lines on Acts.13.23a are corrected by an appended line.]
 - **Acts 13:34** (Acts.13.34a). T4 taken up. «Δώσω ὑμῖν τὰ ὅσια Δαυὶδ τὰ πιστά» (Isa 55:3 LXX).
 - **Acts 15:16** (Acts.15.15a). T4 taken up. «ἀνοικοδομήσω τὴν σκηνὴν Δαυὶδ τὴν πεπτωκυῖαν» (Amos 9:11; U0234).
 
@@ -351,7 +353,7 @@ Each verse with its Pass 2 passage, the test it meets, and its basis. T1 named; 
 #### Revelation (AD 81-96)
 
 - **Rev 5:5** (Rev.5.5a). T4 taken up. «ἡ ῥίζα Δαυίδ» (Isa 11:10).
-- **Rev 21:7** (Rev.21.5a). T4 taken up. «καὶ ἔσομαι αὐτῷ θεὸς καὶ αὐτὸς ἔσται μοι υἱός»: 2 Sam 7:14 widened to the one who overcomes (Pass 2 link Rev.21.5a>L0; U0157).
+- **Rev 21:7** (Rev.21.5a). T4 taken up. «καὶ ἔσομαι αὐτῷ θεὸς καὶ αὐτὸς ἔσται μοι υἱός»: 2 Sam 7:14 widened to the one who overcomes (Pass 2 link Rev.21.5a>L0; U0157). [Corrected in review 2 by d09, 2027-01-02: a passage of the contained concept U0157, counted here apart and not linked to U0025. Reason: as 2 Cor 6:18; the verse shows only the father-son word, given to «ὁ νικῶν», with no seed, house or throne of David; U0157 counts it (P22). The queued concept link is withdrawn by an appended line (revelation/queue.jsonl).]
 - **Rev 22:16** (Rev.22.16a). T4 taken up. «ἐγώ εἰμι ἡ ῥίζα καὶ τὸ γένος Δαυίδ».
 
 ### 2b. Left open: included by the entry or its merged records, not counted by the tests (9 passages, 9 verses; handed on)
@@ -480,7 +482,7 @@ Each verse with its Pass 2 passage, the test it meets, and its basis. T1 named; 
 
 - **בַּיִת** in «בַיִת יַעֲשֶׂה־לְּךָ» (2 Sam 7:11), «וּבַיִת יִבְנֶה־לְּךָ» (1 Chr 17:10), «בַּיִת נֶאֱמָן» (1 Sam 25:28; 1 Kgs 11:38), «וְנֶאְמַן בֵּיתְךָ» (2 Sam 7:16), «בֵּית עַבְדְּךָ» (7:19, 25-29): the house as a line. Set against the house that the seed builds «לִשְׁמִי» (7:13).
 - **זֶרַע** with **הֵקִים**: «וַהֲקִימֹתִי אֶת־זַרְעֲךָ אַחֲרֶיךָ» (2 Sam 7:12; 1 Chr 17:11); «עַד־עוֹלָם אָכִין זַרְעֶךָ» (Ps 89:5); «זַרְעוֹ לְעוֹלָם יִהְיֶה» (89:37); «לְדָוִד וּלְזַרְעוֹ עַד־עוֹלָם» (2 Sam 22:51; Ps 18:51); «זֶרַע דָּוִד עַבְדִּי» (Jer 33:22, 26); «מִפְּרִי בִטְנְךָ» (Ps 132:11). The verb הֵקִים returns in «וַהֲקִמֹתִי לְדָוִד צֶמַח» (Jer 23:5), «אֲשֶׁר אָקִים לָהֶם» (Jer 30:9), «וַהֲקִמֹתִי עֲלֵיהֶם רֹעֶה אֶחָד» (Ezek 34:23), «אָקִים אֶת־סֻכַּת דָּוִיד» (Amos 9:11), and of the word: «לְמַעַן יָקִים יְהוָה אֶת־דְּבָרוֹ» (1 Kgs 2:4), «וַיָּקֶם יְהוָה אֶת־דְּבָרוֹ» (8:20), «וַהֲקִמֹתִי אֶת־הַדָּבָר הַטּוֹב» (Jer 33:14).
-- **כִּסֵּא** with **כּוֹנֵן / הֵכִין / נָכוֹן**: «וְכֹנַנְתִּי אֶת־כִּסֵּא מַמְלַכְתּוֹ עַד־עוֹלָם» (2 Sam 7:13); «כִּסְאֲךָ יִהְיֶה נָכוֹן עַד־עוֹלָם» (7:16); «וְכִסֵּא דָוִד יִהְיֶה נָכוֹן לִפְנֵי יְהוָה עַד־עוֹלָם» (1 Kgs 2:45); «וַתִּכֹּן מַלְכֻתוֹ מְאֹד» (2:12); «לְהָכִין אֹתָהּ» (Isa 9:6); «וְהוּכַן בַּחֶסֶד כִּסֵּא» (Isa 16:5). The expression «כִּסֵּא דָוִד» is used of the reigning king as a title (Jer 13:13; 22:2; 29:16) and in the promise (Isa 9:6; Jer 17:25; 22:4, 30; 36:30; 1 Kgs 2:12, 24, 45).
+- **כִּסֵּא** with **כּוֹנֵן / הֵכִין / נָכוֹן**: «וְכֹנַנְתִּי אֶת־כִּסֵּא מַמְלַכְתּוֹ עַד־עוֹלָם» (2 Sam 7:13); «כִּסְאֲךָ יִהְיֶה נָכוֹן עַד־עוֹלָם» (7:16); «וְכִסֵּא דָוִד יִהְיֶה נָכוֹן לִפְנֵי יְהוָה עַד־עוֹלָם» (1 Kgs 2:45); «וַתִּכֹּן מַלְכֻתוֹ מְאֹד» (2:12); «לְהָכִין אֹתָהּ» (Isa 9:6); «וְהוּכַן בַּחֶסֶד כִּסֵּא» (Isa 16:5). The expression «כִּסֵּא דָוִד» is used of the reigning king as a title (Jer 13:13; 22:2; 29:16) and in the promise (Isa 9:6; Jer 17:25; 22:4, 30; 36:30; 1 Kgs 2:12, 24, 45). [Corrected in review 2 by d09, 2027-01-02: Jer 22:4 does not have the expression «כִּסֵּא דָוִד»; it has «יֹשְׁבִים לְדָוִד עַל־כִּסְאוֹ», the form of Jer 13:13 «הַיֹּשְׁבִים לְדָוִד עַל־כִּסְאוֹ». Reason: the wording of Jer 22:4 in plain.md. The two forms are to be recorded apart for the word study of the expression.]
 - **לֹא־יִכָּרֵת לְךָ אִישׁ** with the throne: 1 Kgs 2:4; 8:25; 9:5; 2 Chr 6:16; 7:18 («אִישׁ מוֹשֵׁל בְּיִשְׂרָאֵל»); Jer 33:17.
 - **בְּרִית** of David: «בְרִית עוֹלָם» (2 Sam 23:5; Isa 55:3); «כָּרַתִּי בְרִית לִבְחִירִי» (Ps 89:4); «וּבְרִיתִי נֶאֱמֶנֶת לוֹ» (89:29); «לֹא־אֲחַלֵּל בְּרִיתִי» (89:35); «נֵאַרְתָּה בְּרִית עַבְדֶּךָ» (89:40); «בְּרִיתִי וְעֵדֹתִי» (132:12); «כַּאֲשֶׁר כָּרַתִּי לְדָוִיד» (2 Chr 7:18); «בְּרִית מֶלַח» (13:5); «הַבְּרִית אֲשֶׁר כָּרַת לְדָוִיד» (21:7); «בְּרִיתִי ... אֶת־דָּוִד עַבְדִּי» (Jer 33:21).
 - **נִשְׁבַּע** of the promise: 2 Sam 3:9; Ps 89:4, 36, 50; 132:11.
@@ -559,6 +561,8 @@ Dates are those of the reference of facts (order-of-writing.json). The first lin
 | 2 Timothy | AD 62-68 | 1 |
 | Revelation | AD 81-96 | 3 |
 
+[Corrected in review 2 by d09, 2027-01-02: 2 Corinthians has no counted passage of its own (2 Cor 6:18 is a passage of U0157, counted apart), and Revelation has 2 (Rev 5:5; 22:16). See the note under Counts.]
+
 The Psalms' range is open, so the place of Ps 89 and 132 against 2 Samuel is not fixed by the facts. Ps 89:39-52 itself tells of the fall of the throne, so it was written after an event that 2 Samuel does not tell.
 
 ## 6. Where a later text takes the concept up from an earlier one
@@ -635,6 +639,7 @@ The Psalms' range is open, so the place of Ps 89 and 132 against 2 Samuel is not
 - **D13. 1 Kgs 13:2 «הִנֵּה־בֵן נוֹלָד לְבֵית־דָּוִד יֹאשִׁיָּהוּ שְׁמוֹ».** (a) A word of YHWH that the house will go on to Josiah, and so the promise shown. (b) A word of judgment on the altar, which assumes the house. Read, not counted.
 - **D14. Ps 122:5 «כִּסְאוֹת לְבֵית דָּוִיד».** (a) The house of David's thrones of judgment in Jerusalem, a sign of the promise kept. (b) Simply the court of the king's house. Read, not counted.
 - **D15. Zech 12:7-13:1, the house of David in the last day** (12:7, 8, 10, 12; 13:1). (a) The house as the promise's heir, kept and cleansed. (b) The house as a present body of the people, without the promise's wording. Read, not counted.
+- **D16. 2 Sam 12:10 «לֹא־תָסוּר חֶרֶב מִבֵּיתְךָ עַד־עוֹלָם»: taken up from the promise, or a word of judgment only.** (Added in review 2 by d09, 2027-01-02.) (a) The study's reading (T4): the judgment on David's house is spoken in the words of the promise, «לֹא־יָסוּר» and «עַד־עוֹלָם» with «בֵּיתְךָ» (7:15-16), turned against the house while the promise stands. Support: the verb סור with «מִן» stands in 7:15 («וְחַסְדִּי לֹא־יָסוּר מִמֶּנּוּ») and 12:10; «בֵּיתְךָ ... עַד־עוֹלָם» stands in 7:16 and 12:10; the same prophet speaks both (7:4; 12:1); the Pass 2 link 2Sam.12.10a>L0 (callback to 7:15) was held in the Pass 3 reading (2Sam.L.holds); and the entry includes "the testing of the promise by the sword in the house (12:10)". (b) A word of judgment on David for Uriah that does not take up the promise. Support: the shared words are common ones (סור, בַּיִת, עַד־עוֹלָם); the subject of 7:15 is YHWH's ḥesed departing from the seed («מִמֶּנּוּ»), and the subject of 12:10 is the sword not departing from the house; 12:10 gives its own reason, «עֵקֶב כִּי בְזִתָנִי», and 12:11-12 goes on to evil raised against David from his own house, with no word of the seed, the throne or the covenant. On (b) the verse shows the house under judgment and belongs to the account, not to the concept, and its place would rest on the entry's inclusion alone. The text does not decide between them; the passage's count depends on it, since 12:10 is the only verse counted in 2Sam.12.10a.
 
 ## 9. Observations (perceived from the text; not links)
 
@@ -666,6 +671,9 @@ The Psalms' range is open, so the place of Ps 89 and 132 against 2 Samuel is not
 ## 11. Changes queued (each appended to the book's queue.jsonl, phase "concept study U0025")
 
 71 lines in 22 books.
+
+[Corrected in review 2 by d09, 2027-01-02: the concept links queued on 2Cor.6.14b and Rev.21.5a are withdrawn by appended lines (phase "review 2 of the concept studies"), and the two passages reach U0025 through U0157; 64 concept links stand. The span of the two lines on Acts.13.23a is corrected by an appended line to keep the closing mark «⸃». The counts of this section are kept as the earlier statement.]
+
 - **66 concept links.** One for each counted passage that no merged record of U0025 holds, checked in the book's concepts.jsonl, prep/matrix.md, pass3/links.jsonl and queue.jsonl. By book: Psalms 2 (Ps.89.20a, 89.39a); 1 Samuel 1; 2 Samuel 4 (2Sam.3.6a, 7.18a, 7.25a, 12.10a); Amos 1; Hosea 1; Isaiah 5; Jeremiah 10; Ezekiel 2; 1 Kings 13; 2 Kings 1; 1 Chronicles 1 (1Chr.29.22a); 2 Chronicles 6; Zechariah 2; Luke 2; Hebrews 1; 2 Corinthians 1; Romans 2; John 2; Mark 1; Acts 4; 2 Timothy 1; Revelation 3. Each line gives the verses, one span exactly as plain.md prints it, and the test by which the passage is counted.
 - **1 missing link.** Acts.13.23a → 2 Sam 7:12 (2Sam.7.12a), allusion (section 6).
 - **4 readings.** D01 on 2Sam.7.8b (7:11) and 2Sam.7.14b (7:16); D02 on 2Sam.7.18a (7:19); D07 on Ps.89.2a (89:4).
