@@ -119,6 +119,8 @@ Basis: *named* (the words of the concept are in the text); *described* (the text
 
 ### Psalms (Scripture, 1446 BC to an open end)
 
+*Corrected in review 2 by d11, 2027-01-02.* The three psalms were set here, before Numbers, by the start of the book's range. That is wrong for two of them. The standing council's rule (decisions-review1-d01.md, rule 3) places a psalm by its heading or content where the text gives ground, and the reference of facts itself places the Davidic psalms by their titles. Ps 110 is headed «לְדָוִד מִזְמוֹר» (110:1). Ps 89 speaks of David as already anointed and of his crown already cast down: «מָצָאתִי דָּוִד עַבְדִּי בְּשֶׁמֶן קָדְשִׁי מְשַׁחְתִּיו» (89:21), «חִלַּלְתָּ לָאָרֶץ נִזְרוֹ» (89:40). Both therefore stand after 1 Samuel (P005), in the time of David or after it, and not before Numbers. Ps 102 has no heading that dates it (102:1). It stays at the book's place, and its content is a reading left open (D10). The passage numbers P001-P003 are kept as they were. No link of this study depends on this order: every take-up with a psalm runs from the New Testament (order.canon_fact), and the Mal 3:6 / Ps 89:35 relation is an observation without a direction. The earlier wording of this heading is kept above.
+
 - **P001. Ps 89:34-36 (Ps.89.29a).** «וְחַסְדִּי לֹא־אָפִיר מֵעִמּוֹ וְלֹא־אֲשַׁקֵּר בֶּאֱמוּנָתִי לֹא־אֲחַלֵּל בְּרִיתִי וּמוֹצָא שְׂפָתַי לֹא אֲשַׁנֶּה» ("but my steadfast love I will not break off from him, and I will not be false to my faithfulness; I will not profane my covenant, and what went out from my lips I will not alter"). Rahlfs 88:35: «οὐδὲ μὴ βεβηλώσω τὴν διαθήκην μου καὶ τὰ ἐκπορευόμενα διὰ τῶν χειλέων μου οὐ μὴ ἀθετήσω».
   - *Named* (שׁנה, the verb of Mal 3:6, Piel here). Tests 1, 2 and 3(b) are met: it is said of the covenant with David and his seed.
   - The verse follows the case of sons who forsake his law (89:31-33). Their sin is punished with the rod, but the covenant is not altered. Mal 3:6-7 has the same order: sons who turn aside, a YHWH who has not changed.
@@ -142,6 +144,7 @@ Basis: *named* (the words of the concept are in the text); *described* (the text
   - Shared with U0117, which counts it for the word that is done (its passage 20).
   - Mal.concept.15 names it only as an observation: a concept link is queued.
   - Pass 3 links: the matrix has none outgoing that bear on this. 1 Sam 15:29 takes it up (P005).
+  - *Corrected in review 2 by d11, 2027-01-02.* The concept link queued here (numbers/queue.jsonl, phase "concept study U0512") gives the span «וּבֶן־אָדָם וְיִתְנֶחָם» alone. The basis it states is a negated נחם, but the negation is «לֹא» at the head of the verse, outside that span; the span by itself reads "and a son of man, and he relents". The span must carry the negation: «לֹא אִישׁ אֵל וִיכַזֵּב וּבֶן־אָדָם וְיִתְנֶחָם» (as U0197 queues it at the same verse), with «וּבֵרֵךְ וְלֹא אֲשִׁיבֶנָּה» (23:20) beside it. A correcting line is appended to numbers/queue.jsonl (phase "review 2 of the concept studies").
 
 ### 1 Samuel (Scripture, 1050 BC to an open end)
 
@@ -182,6 +185,7 @@ Basis: *named* (the words of the concept are in the text); *described* (the text
   - *Described.* Met in the same way as P008 (3(b) fully; 1 and 2 only by comparison).
   - The Greek has no counterpart to MT 33:14-26 (D8).
   - Not held by Mal.concept.15: concept links are queued at both passages.
+  - *Corrected in review 2 by d11, 2027-01-02.* The two spans queued (jeremiah/queue.jsonl) are the apodoses alone: «גַּם־בְּרִיתִי תֻפַר אֶת־דָּוִד עַבְדִּי» ("then my covenant with David may be broken", 33:21) and «גַּם־זֶרַע יַעֲקוֹב וְדָוִד עַבְדִּי אֶמְאַס» ("then I will reject the seed of Jacob and of David", 33:26). The basis stated is "described, by comparison", and the comparison is in the protases, which the spans leave out, so that the spans by themselves say the reverse of the concept. Each span must be broken to carry its protasis: 33:20 «אִם־תָּפֵרוּ אֶת־בְּרִיתִי הַיּוֹם וְאֶת־בְּרִיתִי הַלָּיְלָה» with 33:21 «גַּם־בְּרִיתִי תֻפַר אֶת־דָּוִד עַבְדִּי»; and 33:25 «אִם־לֹא בְרִיתִי יוֹמָם וָלָיְלָה חֻקּוֹת שָׁמַיִם וָאָרֶץ לֹא־שָׂמְתִּי» with 33:26 «גַּם־זֶרַע יַעֲקוֹב וְדָוִד עַבְדִּי אֶמְאַס». The span queued at Jer 31:35-37 (P008) carries its protasis and stands. Correcting lines are appended to jeremiah/queue.jsonl (phase "review 2 of the concept studies").
   - Pass 3 links: Jer.33.19a>L0 → Jer 31:36 and Jer.33.23a>L0 → Jer 31:37 (repetition) hold (Jer.P3.L.holds). These are take-ups within Jeremiah (section 8).
 
 ### Malachi (tradition, 458-430 BC)
@@ -278,6 +282,7 @@ Basis: *named* (the words of the concept are in the text); *described* (the text
 - **Isaiah** (740-681 BC): "to old age I am he" to the house of Jacob (46:4); the steadfast love that does not depart (54:10).
 - **Jeremiah** (from 605 BC): the seed of Israel as lasting as the ordinances of day and night (31:35-37), repeated for David's covenant and Jacob's seed (33:20-26).
 - **Malachi** (458-430 BC): "I, YHWH, have not changed", at the hinge of the book, with the sons of Jacob who have turned aside and the call to return (3:6-7).
+- *Corrected in review 2 by d11, 2027-01-02.* The first line of this timeline, which puts Ps 89 and Ps 110 before Numbers, is wrong (see the correction at the head of the Psalms in section 3). Read in order: Numbers; 1 Samuel; then Ps 110 (headed «לְדָוִד») and Ps 89 (David anointed and his crown cast down, 89:21, 40), in David's time or after it; Ps 102, undated by its heading, stays at the book's place (D10); then Isaiah and the rest as above. The earlier line is kept.
 - **James** (AD 30-62): no variation with the Father of lights (1:17).
 - **Hebrews** (AD 49-68): the psalm of the one who is "the same" addressed to the Son (1:10-12); the unchangeable counsel and oath (6:17-18); the oath "he will not relent" (7:21); Jesus Christ the same (13:8).
 - **Romans** (AD 55-58): the gifts and calling without regret, of Israel beloved for the fathers (11:28-29).
@@ -292,6 +297,7 @@ Basis: *named* (the words of the concept are in the text); *described* (the text
   - Its D1 and H1 record the same tension as D1 here.
   - The two concepts are related. Which holds these passages is handed on (H-U0512-03).
 - **U0185, YHWH relents of the evil** (finished). It holds the not-relenting of sentences (Jer 4:28; Ezek 24:14; Zech 8:14-15; Hos 11:8-9), and records Num 23:19, 1 Sam 15:29, Ps 110:4 and Rom 11:29 as "the concept's boundary and tension". In tension (D1).
+  - *Corrected in review 2 by d11, 2027-01-02.* Hos 11:8-9 is not among U0185's passages of relenting withheld. U0185 counts it (its P014) as a relenting "with no occasion outside YHWH himself" (its section 1): «לֹא אֶעֱשֶׂה חֲרוֹן אַפִּי ... כִּי אֵל אָנֹכִי וְלֹא־אִישׁ». Its passages of relenting withheld are Jer 4:28; 15:6; 20:16; Ezek 24:14; Zech 8:14 (U0185 section 1, item 2). The earlier wording is kept above.
 - **U0197, YHWH's regret, and his not relenting** (1 Sam 15:11, 29, 35), in progress (s-U0197, study-03). It shares 1 Sam 15:29, and D1 is its matter. Nothing in its record was read as finished; the overlap is handed on with D1.
 - **U0418, steadfast love that does not end**, and **U0519, God who keeps covenant** (finished). They share Isa 54:10 and Ps 89; U0519 also shares Rom 11:28-29. They are related: the love and the covenant are what does not change.
 - **U0533, the Father of lights** (finished). It shares Jas 1:17 (H-U0533-03, confirmed here).
@@ -323,6 +329,7 @@ Every one is a link already held in Pass 3; this study adds none.
 | Jer 33:20-21, 25-26 | Jer 31:35-37 | Jer.33.19a>L0; Jer.33.23a>L0, repetition, hold (Jer.P3.L.holds) | the covenant as fixed as day and night, for the seed |
 | Heb 1:10-12 | Ps 102:26-28 | Heb.1.5b>L6, completed, explicit citation | «σὺ δὲ ὁ αὐτὸς εἶ», addressed to the Son |
 | Heb 6:17-18 | Ps 110:4 | Heb.6.13b>L2, allusion, holds | the oath that is not revoked |
+| *Corrected in review 2 by d11, 2027-01-02* | | | The row above is wrong in its later end. Heb.6.13b>L2 joins Heb 6:20 «κατὰ τὴν τάξιν Μελχισέδεκ ἀρχιερεὺς γενόμενος εἰς τὸν αἰῶνα» to Ps 110:4 (hebrews `prep/matrix.md`, held in Heb `links.jsonl` "holds"); its words are the order of Melchizedek and "for ever", not the oath that is not revoked, and Heb 6:17-18 has no word of Ps 110:4. The held link that joins the words of the unrevoked oath within Hebrews is Heb.7.20a>L1, repetition: Heb 7:21 «Ὤμοσεν κύριος, καὶ οὐ μεταμεληθήσεται» → Heb 6:13 «ὤμοσεν καθ’ ἑαυτοῦ» and 6:17 «ἐμεσίτευσεν ὅρκῳ». Read the row as: Heb 6:20 → Ps 110:4 (Heb.6.13b>L2), the priest for ever; and Heb 7:21 → Heb 6:13, 17 (Heb.7.20a>L1), God's oath that is not revoked. No queue line rests on the earlier row. |
 | Heb 7:21 | Ps 110:4 | Heb.7.20a>L0, completed, explicit citation | «Ὤμοσεν κύριος, καὶ οὐ μεταμεληθήσεται» |
 | Heb 13:8 | Heb 1:12 | Heb.13.7a>L0, repetition, holds | «ὁ αὐτός» |
 
@@ -391,6 +398,10 @@ Observations (no link), queued as notes:
   - Both readings keep the verse within test 2. Only (a) brings it within test 1. Handed on (H-U0512-04).
 - **D8. Jer 33:14-26 is absent from the Greek** (Rahlfs Jer 40:13 is followed by 41:1). P009 rests on the Hebrew alone. Recorded, not explained.
 - **D9. Heb 7:21, RP.** After «εἰς τὸν αἰῶνα», RP adds «κατὰ τὴν τάξιν Μελχισέδεκ», as Rahlfs Ps 109:4 has it. WH, Treg and NA28 lack it. This does not touch the words of the concept.
+- **D10. The time of Ps 102.** *Added in review 2 by d11, 2027-01-02.* The psalm's heading «תְּפִלָּה לְעָנִי כִי־יַעֲטֹף» (102:1) gives no time.
+  - (a) It stands at the book's place, undated. Support: the heading; the Lamentations analyst reads it so ("the psalm is not dated by its heading or contents", Lam.5.19a>L0, lamentations `links.jsonl`).
+  - (b) Its content sets it in a time of Zion's ruin, awaiting its rebuilding. Support: «אַתָּה תָקוּם תְּרַחֵם צִיּוֹן כִּי־עֵת לְחֶנְנָהּ» (102:14); «כִּי־רָצוּ עֲבָדֶיךָ אֶת־אֲבָנֶיהָ וְאֶת־עֲפָרָהּ יְחֹנֵנוּ» (102:15), his servants holding dear the stones and dust of Zion; «כִּי־בָנָה יְהוָה צִיּוֹן» (102:17).
+  - No link of this study depends on it; it bears on the timeline (section 5) and on the direction of Lam.5.19a>L0. Left open.
 
 ---
 
