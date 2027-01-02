@@ -228,3 +228,115 @@ Reason: The church betrothed to one husband with «θεοῦ ζήλῳ» (2 Cor 
 
 Dependence: none.
 Reason: Walking and warring according to the flesh, set against God's grace and power (2 Cor 1:12, 17; 10:2-4), is read from its own passages; the power of God in 10:4 is not there the power made complete in weakness of U0748.
+
+### U0771. The righteousness of God (δικαιοσύνη θεοῦ) revealed in the gospel
+
+Dependence: strong.
+On: U0606 (Christ's giving of himself for us and for our sins); U0366 (YHWH the Redeemer); U0509 (The justice of God questioned and answered); U0550 (Salvation from God)
+Reason: The central passage, Rom 3:21-26, shows God's righteousness «διὰ τῆς ἀπολυτρώσεως τῆς ἐν Χριστῷ Ἰησοῦ· ὃν προέθετο ὁ θεὸς ἱλαστήριον ... ἐν τῷ αὐτοῦ αἵματι», «εἰς τὸ εἶναι αὐτὸν δίκαιον», which cannot be read without the redemption and blood of U0606 and U0366 and without God's justice questioned and answered (Rom 3:5-6, 25-26; U0509); Rom 1:16 overlaps U0550.
+
+### U0772. All under sin (πάντες ὑφ’ ἁμαρτίαν): sin that reigns in death, and man dead in trespasses and sins
+
+Dependence: partial.
+On: U0777 (Israel: God's word has not failed); U0522 (The mercy of God, received, awaited and shown); U0058 (The hardening of the heart)
+Reason: The centre, all under sin and dead in trespasses (Rom 3:9, 23; 5:12; Eph 2:1-3), reads by itself, but the entry includes «συνέκλεισεν γὰρ ὁ θεὸς τοὺς πάντας εἰς ἀπείθειαν ἵνα τοὺς πάντας ἐλεήσῃ» (Rom 11:32), the close of U0777 and a word of God's mercy, and the hardened heart of the Gentiles (Eph 4:18).
+
+### U0774. Be filled by the Spirit (πληροῦσθε ἐν πνεύματι): the worship of the church
+
+Dependence: none.
+Reason: The worship of the church filled by the Spirit (Eph 5:18-20) is read from its own passage and from U0622 and U0818, beneath which it stands, none of them in the first group.
+
+### U0776. Children of God unblemished (ἄμωμα) in the midst of a generation crooked and perverted (τέκνα θεοῦ ἄμωμα μέσον γενεᾶς σκολιᾶς καὶ διεστραμμένης)
+
+Dependence: strong.
+On: U0156 (YHWH the Father of his people, who made, carried and disciplines his son); U0627 (Sonship to God: children and heirs of God)
+Reason: The central words «τέκνα θεοῦ ἄμωμα μέσον γενεᾶς σκολιᾶς καὶ διεστραμμένης» (Phil 2:15) reverse Deut 32:5, «לֹא בָּנָיו מוּמָם דּוֹר עִקֵּשׁ וּפְתַלְתֹּל», the sons who are "not his children" of the Father who made them (32:6), which is U0156's passage; the reversal cannot be read without it, and the believers as children of God touch U0627.
+
+### U0778. A shadow of things to come, but the body is Christ's (σκιὰ τῶν μελλόντων, τὸ δὲ σῶμα τοῦ Χριστοῦ)
+
+Dependence: none.
+Reason: The shadow of things to come and the body that is Christ's (Col 2:16-17) is read from its passage and from U0663 and U0683, beneath which it stands, not of the first group.
+
+### U0779. Receive one another (προσλαμβάνεσθε ἀλλήλους), as Christ also received you
+
+Dependence: partial.
+On: U0217 (The judgement of God, and of Christ, according to works)
+Reason: Receiving one another as Christ received us reads from its own passages and from U0795, in which it is grounded, but the bar on judging the brother in Rom 14 rests on «πάντες γὰρ παραστησόμεθα τῷ βήματι τοῦ θεοῦ» (14:10-12), the judgement of U0217.
+
+### U0780. Receive him as me (προσλαβοῦ αὐτὸν ὡς ἐμέ): the one sent received as the sender
+
+Dependence: none.
+Reason: Paul's asking that Onesimus be received as himself (Phlm 12, 17) is read from Philemon alone; the record claims no link to Matt 10:40 or John 13:20.
+
+### U0781. For love's sake I rather appeal (διὰ τὴν ἀγάπην μᾶλλον παρακαλῶ)
+
+Dependence: none.
+Reason: Paul's appeal for love's sake instead of command (Phlm 8-10) is read from Philemon alone, beneath U0705, not of the first group.
+
+### U0782. Not as by compulsion but of free will (μὴ ὡς κατὰ ἀνάγκην ... ἀλλὰ κατὰ ἑκούσιον)
+
+Dependence: none.
+Reason: The good done of free will and not by compulsion (Phlm 14) is read from Philemon alone.
+
+### U0783. The hearts of the saints refreshed (τὰ σπλάγχνα τῶν ἁγίων ἀναπέπαυται)
+
+Dependence: none.
+Reason: The refreshing of the saints' hearts by one believer's love (Phlm 7, 20) is read from Philemon alone.
+
+### U0784. There is no power but of God (οὐ γὰρ ἔστιν ἐξουσία εἰ μὴ ὑπὸ θεοῦ)
+
+Dependence: strong.
+On: U0093 (YHWH reigns: the kingship, throne and rule of YHWH over all); U0166 (Vengeance belongs to YHWH)
+Reason: The centre, «οὐ γὰρ ἔστιν ἐξουσία εἰ μὴ ὑπὸ θεοῦ, αἱ δὲ οὖσαι ὑπὸ θεοῦ τεταγμέναι εἰσίν» and the ruler as «θεοῦ διάκονος» (Rom 13:1, 4), is God's rule over the powers of the earth, who gives and sets up kingdoms and uses kings as his instruments, which U0093 states, and cannot be read without it; the ruler as «ἔκδικος εἰς ὀργήν» (13:4) follows «ἐμοὶ ἐκδίκησις» (12:19), U0166.
+
+### U0786. Out of Egypt have I called my son (Ἐξ Αἰγύπτου ἐκάλεσα τὸν υἱόν μου): Jesus as Israel
+
+Dependence: strong.
+On: U0156 (YHWH the Father of his people); U0055 (Redemption: bringing out of Egypt, the house of slaves); U0565 (The Son of God: the Father and the Son); U0125 (YHWH is one)
+Reason: The unit stands on «Ἐξ Αἰγύπτου ἐκάλεσα τὸν υἱόν μου» (Matt 2:15, Hos 11:1), YHWH's word of the son called out of Egypt, which is U0156's and U0055's, and it is recorded beneath U0565; the three answers from Deut 6-8, among them «κύριον τὸν θεόν σου προσκυνήσεις καὶ αὐτῷ μόνῳ λατρεύσεις» (Matt 4:10), answer the tests "if you are the Son of God" and take up U0125.
+
+### U0787. My servant (ὁ παῖς μου), who took our weaknesses and will proclaim justice to the nations
+
+Dependence: strong.
+On: U0712 (The beloved Son, named by the Father); U0565 (The Son of God: the Father and the Son); U0036 (YHWH with his people and his chosen servant)
+Reason: The central citation, «Ἰδοὺ ὁ παῖς μου ὃν ᾑρέτισα, ὁ ἀγαπητός μου εἰς ὃν εὐδόκησεν ἡ ψυχή μου· θήσω τὸ πνεῦμά μου ἐπ’ αὐτόν» (Matt 12:18), is God speaking of his chosen servant in the words of the voice at the baptism, which the entry includes, and cannot be read without the beloved Son named by the Father; a proposed join (U0868) would also place it beneath U0590.
+
+### U0788. The Son of Man is handed over (ὁ υἱὸς τοῦ ἀνθρώπου παραδίδοται); handing over (παραδίδωμι)
+
+Dependence: strong.
+On: U0828 (The Son of Man); U0846 (The Son of Man must suffer and be lifted up); U0606 (Christ's giving of himself for us and for our sins)
+Reason: The unit is recorded beneath U0828, whose description names the Son of Man "handed over", its announcements in Mark 9:31 and 10:33 are those that U0846 was widened to hold (the question left open for the director), and it lies near Christ who «παρέδωκεν ἑαυτόν» (U0606); the central «ὁ υἱὸς τοῦ ἀνθρώπου παραδίδοται» cannot be read without those concepts.
+
+### U0790. My bonds in Christ (οἱ δεσμοί μου ἐν Χριστῷ): imprisonment for Christ and the gospel, and the gospel's advance through it
+
+Dependence: none.
+Reason: Paul's bonds for Christ and the gospel's advance through them (Phil 1:12-18; Phlm) are read from their own passages and from U0661 and U0809, not of the first group.
+
+### U0791. Not now as a servant, but above a servant, a brother beloved (οὐκέτι ὡς δοῦλον ἀλλὰ ὑπὲρ δοῦλον, ἀδελφὸν ἀγαπητόν)
+
+Dependence: none.
+Reason: The slave received as a brother beloved (Phlm 16) is read from Philemon alone and from units outside the first group.
+
+### U0792. All things (τὰ πάντα) in Christ: the firstborn of every creature, in whom all things are summed up
+
+Dependence: strong.
+On: U0815 (The invisible God seen and made known in the Son); U0590 (Christ seated at the right hand of God, exalted above every power); U0001 (God the Maker of heaven and earth); U0565 (The Son of God)
+Reason: The central passage, Col 1:15-20, begins «ὅς ἐστιν εἰκὼν τοῦ θεοῦ τοῦ ἀοράτου, πρωτότοκος πάσης κτίσεως, ὅτι ἐν αὐτῷ ἐκτίσθη τὰ πάντα», the centre of U0815 and the making of all things of U0001, of "the Son of his love" (1:13); the unit's Contains names U0590, and Eph 1:22-23 «πάντα ὑπέταξεν ὑπὸ τοὺς πόδας αὐτοῦ, καὶ αὐτὸν ἔδωκεν κεφαλὴν ὑπὲρ πάντα» continues U0590's Eph 1:20-22.
+
+### U0793. All the fullness (πᾶν τὸ πλήρωμα) dwelling in him bodily, and you filled in him
+
+Dependence: strong.
+On: U0815 (The invisible God seen and made known in the Son); U0851 (I and the Father are one); U0039 (YHWH dwelling in the midst of his people)
+Reason: The centre, «ἐν αὐτῷ κατοικεῖ πᾶν τὸ πλήρωμα τῆς θεότητος σωματικῶς» (Col 2:9, with 1:19 in the same hymn as 1:15), is God present and known in the Son, which U0815 holds, and cannot be read without it; God dwelling (κατοικέω) and the Father in the Son touch U0039 and U0851.
+
+### U0794. The rulers and authorities (αἱ ἀρχαὶ καὶ αἱ ἐξουσίαι): created in Christ, under him, disarmed at the cross, and stood against
+
+Dependence: strong.
+On: U0590 (Christ seated at the right hand of God, exalted above every power); U0815 (The invisible God seen and made known in the Son); U0606 (Christ's giving of himself for us and for our sins)
+Reason: The rulers and authorities are defined by their place toward Christ: created in him (Col 1:16, the passage of U0815), under him «ὑπεράνω πάσης ἀρχῆς καὶ ἐξουσίας» (Eph 1:21, U0590's passage), and disarmed at the cross (Col 2:14-15), so that the centre cannot be read without those concepts.
+
+### U0795. The church, the body of Christ: ye are the body of Christ, and members in particular; he is the head of the body
+
+Dependence: partial.
+On: U0590 (Christ seated at the right hand of God, exalted above every power); U0583 (The temple of God and the spiritual house); U0837 (The bread: the bread of life that is his flesh, his body); U0606 (Christ's giving of himself for us and for our sins)
+Reason: The body with many members (1 Cor 12:12-27) is read by itself, but the head of the body in Eph 1:22-23, «αὐτὸν ἔδωκεν κεφαλὴν ὑπὲρ πάντα τῇ ἐκκλησίᾳ, ἥτις ἐστὶν τὸ σῶμα αὐτοῦ», is the close of U0590's passage, the body merges with the temple at Eph 2:21 (U0583), and the one bread and the cup of 1 Cor 10:16-17 touch U0837 and U0606.
