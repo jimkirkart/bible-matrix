@@ -29,3 +29,27 @@
   - Also read: U0865 (48.7, recorded beneath this unit), U0846 (330.4, recorded beneath), U0560 (62.7.6).
 - **Merged record.** Mark.P3.concept.death-of-jesus. Its verses are Mark 15:13, 15, 20, 24, 25, 27, 29, 30, 32, 33, 34, 37, 38, 39, 44, 45, 46, in the passages Mark.15.6b, 15.16a, 15.21b, 15.29a, 15.33b, 15.42b. Also read Mark.P3.H-16 (Ps 22 at 15:34).
 - **Scratch.** /home/user/scratch/study-01/u864/.
+- **Located, then read.**
+  - A script listed 110 NT verses with a form of σταυρός or σταυρόω, ξύλον, ἐκπνέω, or θάπτω and its kin (scratch u864/hits.txt).
+  - The four accounts were read whole: Mark 15; Matt 27:11-66; Luke 23; John 19; with Mark 16:6, Matt 28:5 and Luke 24:20.
+  - Each passage was assigned by reading.
+  - Also read: Ps 22:1-2, 8-9, 19, 23; Ps 31:1, 6; Ps 69:22 (WLC; Rahlfs 21; 30:6; 68:22); Deut 21:22-23 (WLC; Rahlfs 21:23); Amos 8:9 (WLC; Rahlfs); Isa 53:9, 12; Heb 2:12.
+- **Links checked** in matrix.md for the counted passages' quotations and allusions. No queue line in any book names U0864 before this study.
+
+## Stage 2: the record and the matters handed on (2027-01-02)
+
+- **Written.** record.md (from scratch head.md, A.md generated from data.py, and tail.md) and handed-on.jsonl (U0864.H01-H06).
+- **Counts.**
+  - 60 passages are counted, 98 verses, in 14 books: T1 (told in the accounts) 38, T2 (stated as done) 22.
+  - 6 are held by the merged record (Mark). 54 need a concept link.
+  - 6 are held at the boundary (the cross as message, offence or boast; H02).
+- **Own tests applied to every counted passage.**
+  - The spans were checked against plain.md (chk.py: 0 misses).
+  - gchk.py found misses only for apparatus alternatives and Rahlfs.
+  - The Hebrew was checked against WLC (0 misses).
+- **Decisions of method, with reasons.**
+  - The containments are recorded, so passages showing only U0846's or U0865's ground get no link.
+  - The counted John 19 passages hold U0865's ground beside the crucifixion, the death or the burial, and are counted for those words.
+  - T1 follows the Mark record's start at the demand and the sentence. The mockery before the sentence and the onlookers alone are not counted (H03).
+  - T2 needs the cross, the tree, or the burial (H05).
+  - Luke 23:34 is counted for the garments, not for the marked saying (D03).
