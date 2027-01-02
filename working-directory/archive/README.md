@@ -26,3 +26,11 @@ The four documents are Markdown exports, which omit comments. Only the Pass 2 in
 | Records of the work: `audit/`, `lists/`, `matrix/`, `pass2-reports/`, `snapshots/`, `backups/`, `sources/`, `status/` | [MANIFEST.md](../MANIFEST.md) gives the new path and checksum of every file. Retired files are in this folder; the records that the current work still consults, such as each book's earlier notes, are in `source/`, `sources/`, `research/` and `facts/` |
 | The earlier website: `holy-bible-matrix/` and its two zip files | `earlier-website/holy-bible-matrix.bundle`, with every commit |
 | The first copy of the present website: `holy-bible-matrix-site/` and its zip file | Commit `46dfe5f`, the first commit of this repository |
+
+## The Pass 3 concept list before the standing council's decisions, 2 January 2027
+
+| Files | Original location | Copy |
+|---|---|---|
+| The list of concepts as the project director approved it on 29 December 2026, its outline, and the twelve writers' entry files | `research/pass3/council/concept-list.md`, `concept-list-outline.md` and `list/w01-entries.md` to `w12-entries.md`, at commit a5ba8735 | `pass3-concept-list-before-one-or-two/` |
+
+The entries are kept here in full because the standing council's decisions on whether records speak of one concept or of two, approved on 2 January 2027, join 74 concepts into others and withdraw two.
