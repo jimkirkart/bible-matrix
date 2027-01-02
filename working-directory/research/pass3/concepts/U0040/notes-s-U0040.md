@@ -22,4 +22,46 @@ I prayed that God's name be hallowed in this study of the place he chose for his
 
 ## Stages and commits
 
-1. Reading: this commit ("s-U0040: reading stage; notes begun").
+1. Reading: commit d775c4f6 ("s-U0040: reading stage; notes begun").
+2. Locating and judging: scripts in /home/user/scratch/study-09 (u040_loc.py with the patterns of u040_pats.txt; u040_span.py prints the exact words of a typed phrase; u040_check.py locates every typed span; u040_sec2.py prints the section 2 tables from the rows typed in u040_data.py). 782 Old Testament and 281 New Testament verses located and read in context; a second New Testament pass for ναῷ, τοῦ οἴκου σου, τὸν οἶκον τοῦ πατρός μου, ἐν τῷ τόπῳ τούτῳ, χειροποίητος.
+3. Record: commit 761c5880 ("s-U0040: concept study U0040 record ..."), with the facts of Ecclesiastes and Obadiah signed.
+4. Queue and handed-on: commit c536fde7 ("s-U0040: queue (255 concept links, 1 link change), handed-on H1-H13"). The diff was checked append-only (256 lines added, none deleted) and every line of every queue.jsonl and of handed-on.jsonl parses as JSON.
+5. Notes closed: this commit.
+
+## Judgements to resume from
+
+- Tests T1 (named) and T2 (shown), and what is not counted, as in record section 1. Passages showing only a contained concept, or a concept whose placement beneath U0040 is open, are counted apart with no link (d01 rule 5); a passage that also shows U0040's own content (the choice, the name, Zion, the city, the one place) is linked "beside" the other concept.
+- In the Old Testament the house passages are linked because the entry's includes name them (Kings, Chronicles, Jeremiah 7, the Psalms). In the New Testament the temple passages that show only God's house are counted apart under U0569, whose placement is disputed (H2); John 4:20 is linked, because the one place is U0040's own.
+- U0273 is read by its limit (Obadiah, Joel; holiness lost and restored); other "holy mountain" passages are linked to U0040 (H10).
+- U0525 (one member): Neh 10:33-40 and 13:10-14 counted apart (H3).
+- Earlier passages whose bearing on the place only a later text states (Shiloh, Moriah, the threshing floor, Exod 15:17) are not counted (d07 R3), as the coordinator directed after the second review of U0541.
+- Judgements changed during the reading, before the record was written: Isa 1:21-26; 40:9; 41:27; 51:17-23; 54:1-17; 61:3; 37:21-32; Jer 30:17-18; Ps 137:5-6 not counted (Zion addressed as the people, or nothing said of the place as YHWH's); Isa 57:13; 65:11; Zeph 3:11 linked (U0273 limited to Obadiah and Joel); Mic 4:6-8 apart (U0369 names 4:7); Joel 2:1 apart (U0273 names it); Ps 69:10 linked (Psalms house passage under the entry's includes); Jer 34:15 added (the house called by the name).
+
+## Counts
+
+357 passages: 255 with a concept link queued, 100 held by the merged records, 2 counted apart under U0525; further passages counted apart under contained concepts are listed in record section 2, part B. Queue: 256 lines in 26 books (255 concept links; 1 link added, Jer.26.7a → Jer.26.1b). Handed on: U0040.H1-H13. Divergent readings: D1-D12.
+
+## Facts
+
+Used: the entries of every book in the record header. Each had ten or more signatures except Ecclesiastes (6) and Obadiah (3), which I had not signed under an earlier name. I verified both:
+- Ecclesiastes: the testimony's words stand in the text, Eccl 1:1 «דִּבְרֵי קֹהֶלֶת בֶּן־דָּוִד מֶלֶךְ בִּירוּשָׁלִָם», 1:12 «אֲנִי קֹהֶלֶת הָיִיתִי מֶלֶךְ עַל־יִשְׂרָאֵל בִּירוּשָׁלִָם», 12:9-10; the author implied, not named, as the entry's "unclear" says.
+- Obadiah: Scripture names the prophet only (Obad 1); the tradition is in the library's Seder Olam Rabbah 20 (Sefaria, Warsaw 1904): «חזון עבדיה וגו' (עבדיה א א), אימתי היתה מלחמה זו, בימי אמציה», as the entry states.
+Signed both as s-U0040, 2027-01-02 08:40. Psalms, 2 Samuel, 1 Kings, 1 Chronicles, Malachi, Romans, Matthew, John and Acts carry an earlier signature of mine; all others used have ten or more.
+
+## Sources
+
+All from the repository and the library: the books' plain.md, matrix.md, links.jsonl and queue.jsonl; the OSHB XML for the Qere forms; the CCAT LXX; the apocrypha-pseudepigrapha branch (read with git show, never written); Seder Olam Rabbah 20 in the library. Nothing was downloaded; no source was refused.
+
+## Refusals
+
+None. No tool or permission check refused an action.
+
+## The next concept
+
+Closely related and waiting: U0273 (Zion holy, YHWH's holy mountain), whose limit H10 turns on, and U0432 ("Hear in heaven and forgive": prayer toward this place), whose passages were read here in full (1 Kgs 8:31-53; 2 Chr 6:22-39; Isa 37:14-20; Jonah 2; Dan 6:11) and counted apart. U0273 bears most directly: the study read every "holy mountain" passage in both testaments and linked those outside Obadiah and Joel on the reading of U0273's limit.
+
+## Prayer at the close
+
+I gave thanks to God for the reading of the place he chose for his name, asked him to forgive what I have misread or missed, and prayed that nothing in this record alter or add to his word, and that what is handed on be judged rightly by those who take it up.
+
+Status: finished 2027-01-02.
