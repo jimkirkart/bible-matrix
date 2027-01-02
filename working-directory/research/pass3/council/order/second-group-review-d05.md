@@ -365,3 +365,155 @@ Reason: The death is told as the death of the Son, ending in the centurion's con
 Member's judgement: strong.
 Review: partial.
 Reason: The council decided that it and U0606 stay separate concepts (d09 section 45), and U0055 holds the bringing out of Egypt (Exod 6:6; 20:2; Deut 5:6; 15:15) but not the Passover ordinance of Exod 12 that this unit reads; its placements are beneath U0864 and U0065, not of the first group, and Christ's death as the Passover (1 Cor 5:6-8; John 1:29; 19:14, 36) is read with Exod 12 alone.
+
+### U0867. The bridegroom (ὁ νυμφίος) taken away
+
+Member's judgement: partial.
+Review: partial.
+Reason: The entry has no relation and names no Old Testament passage; the bridegroom figure lies near YHWH the husband of his people (U0305), but Mark does not take up its words, and the saying (Mark 2:19-20) is read from itself.
+
+### U0868. Jesus the servant (ὁ παῖς) of God
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: It is placed directly beneath U0590 [recorded: g11.087], and the servant is glorified by "the God of Abraham, of Isaac and of Jacob" (Acts 3:13) and anointed as the Anointed of Ps 2 (4:25-27), which U0096 holds.
+
+### U0869. The name of Jesus (τὸ ὄνομα Ἰησοῦ Χριστοῦ)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: Its central passages, calling on the name to be saved (Acts 2:21) and "there is salvation in no other" name (4:12), are passages that U0550 holds; U0051 does not hold Joel 3:5, so the ground is U0550 rather than the name of YHWH.
+
+### U0870. Remembering and understanding after the glorification (ἐμνήσθησαν)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: It is placed directly beneath U0576 [decided: d10 question 5], and its understanding comes "when Jesus was glorified" (John 12:16).
+
+### U0875. Men taken for gods, and the glory that belongs to God alone
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: It is placed directly beneath U0874 [recorded: g11.098], and at Lystra the refusal of worship turns to "the living God, who made the heaven and the earth" (Acts 14:15), the words of U0874.
+
+### U0876. Answer from the creation: instruction grounded in what God made
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: It is placed directly beneath U0874 [recorded: g11.099], and every answer it gathers rests on what God made and gives (1 Tim 2:13-14; 4:3-5; 6:13, 17); the entry's open question (a) asks whether it is a concept of argument beside the Creator, but either way its passages are not read without him.
+
+### U0883. The law is good, if a man use it lawfully (καλὸς ὁ νόμος ἐάν τις αὐτῷ νομίμως χρῆται)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The law laid down for the lawless is set out in a list that the entry includes as running in the order of the commandments (1 Tim 1:9-10), and the council found that 1 Timothy follows the Decalogue there (d12 question 32), so the law of this unit is not read without the ten words (U0135); its placements are beneath U0882 and, disputed, U0663, neither of the first group.
+
+### U0886. The only God, King of the ages (ὁ βασιλεὺς τῶν αἰώνων, μόνος θεός)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The council decided that it overlaps U0093 at the titles of kingship (1 Tim 1:17a; 6:15), which U0093's entry holds by naming this unit's record, and U0125 at «μόνῳ θεῷ» and «μόνος δυνάστης» (d02 sections 64, 66); its central passages are the words of U0093.
+
+### U0887. Good works (ἔργα ἀγαθά, καλὰ ἔργα): ready to every good work
+
+Member's judgement: partial.
+Review: partial.
+Reason: It has no placement; Titus 2:14, a verse U0606 holds, grounds the good works in Titus, but the members themselves note that 1 Timothy does not so ground them, and the works asked in 1 Tim 2:10; 5:10, 25; 6:18 and 2 Tim 2:21; 3:17 are read without a first-group concept.
+
+### U0889. The living God (θεὸς ζῶν)
+
+Member's judgement: strong.
+Review: partial.
+Reason: Of its two passages, 1 Tim 4:10 is held by U0550 for the Saviour of all men, but U0583 does not hold 1 Tim 3:15, and the title "the living God" that is the concept is read from both verses without a first-group concept; the entry itself leaves Acts 14:15 and Mark 12:27 open.
+
+### U0895. Confessing Christ and not denying him; his answering confession or denial (ὁμολογέω, ἀρνέομαι)
+
+Member's judgement: partial.
+Review: partial.
+Reason: It has no placement, and the records it rests on are merged elsewhere (U0896, U0804, U0638, U0561); Christ's confession "before my Father" (Rev 3:5) and his denial (2 Tim 2:12) touch U0565 and U0217, but the reciprocal saying and the human side, not denying the name (Rev 2:13; 3:8), are read without them.
+
+### U0897. They will advance further into ungodliness (ἐπὶ πλεῖον γὰρ προκόψουσιν ἀσεβείας), but they will not advance further
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: It is placed directly beneath U0640 [recorded: g12 E20], and its men "resist the truth" (2 Tim 3:8) and go on "deceiving and being deceived" (3:13).
+
+### U0898. "The Lord knoweth them that are his" (ἔγνω κύριος τοὺς ὄντας αὐτοῦ), and "let every one that nameth the name of the Lord depart from unrighteousness"
+
+Member's judgement: strong.
+Review: partial.
+Reason: It has no relation to the first group; U0064 does not hold Num 16:5, from which the first saying of the seal is taken, and U0051 does not hold the naming of the Lord's name in 2 Tim 2:19, so both sayings reach first-group concepts only by the member's reading; the entry names U0862 and U0916 as near it, neither of the first group.
+
+### U0899. The crown (ὁ στέφανος) at that day
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The crown is given by "the Lord, the righteous judge, at that day" (2 Tim 4:8), a verse U0217 holds in its original terms («ὁ δίκαιος κριτής»); its central passage is in the words of that concept.
+
+### U0901. The power of God (δύναμις θεοῦ) and the Lord's strengthening
+
+Member's judgement: partial.
+Review: partial.
+Reason: It has no placement; 2 Tim 1:8-9 joins the power to God who saved and called (U0550, U0584), but U0036 does not hold 2 Tim 4:17, and the power by which Timothy suffers and Paul is strengthened is read from the letter.
+
+### U0903. All forsook me, but the Lord stood by me (πάντες με ἐγκατέλιπον ... ὁ δὲ κύριός μοι παρέστη)
+
+Member's judgement: partial.
+Review: partial.
+Reason: The Lord who stood by his servant (2 Tim 4:17) is near the idea of U0036, but U0036 does not hold the passage, which the book analyst reads with Ps 22; the desertions and the faithful (1:15-16; 4:10-11, 16) are read without it.
+
+### U0909. Self-control (σώφρων and its kin: σωφρονέω, σωφρονίζω, σωφρόνως)
+
+Member's judgement: partial.
+Review: partial.
+Reason: Its placement is beneath U0736 (one member), not of the first group; the grace that brings salvation trains believers in it (Titus 2:11-12, held by U0550), but the self-control asked of each group (1:8; 2:2-6) is read without a first-group concept.
+
+### U0911. The kindness (χρηστότης) and love for man (φιλανθρωπία) of God our Saviour
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: Its central passages are the appearing of the grace of God that brings salvation (Titus 2:11, held by U0550) and of the kindness of God our Saviour, who "according to his mercy saved us" (3:4-5, the mercy U0522 holds at Titus 3:5); the concept is not read apart from those passages.
+
+### U0913. The Lamb (τὸ ἀρνίον) standing as slain, who conquers
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The Lamb is worthy because he was slain and by his blood bought a people for God (Rev 5:9), which is Christ's self-giving as ransom (U0606), and he stands in the midst of the throne (5:6; 22:1) whose reign U0093 holds at Rev 4:2 and 22:1; U0606 is in its Contains field as [disputed] and the entry has no placement, so it is rank 2.
+
+### U0914. True and false worship (προσκυνέω): "Worship God" (τῷ θεῷ προσκύνησον)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The true worship is heaven's worship of him who sits on the throne, the one "who was and is and is coming" and who created all things (Rev 4:8-11), the throne U0093 holds at Rev 4:2 and the three-tense name of U0920; U0920 holds that name at Rev 1:4, 8, not 4:8, and the entry has no relation, so it is rank 2.
+
+### U0915. The dragon (ὁ δράκων), the beast and the false prophet, counterfeit of God and the Lamb
+
+Member's judgement: strong.
+Review: partial.
+Reason: The dragon is "the Devil and Satan" (Rev 12:9), the concept of U0541, not of the first group, with which every member judged it related; U0005 holds the sea powers of Job and excludes an identification with the serpent of Genesis, so only the parody «ἦν καὶ οὐκ ἔστιν» (17:8) of U0920's name reaches the first group, and the counterfeit structure of dragon and beasts is read without it.
+
+### U0916. The seal of God (ἡ σφραγὶς τοῦ θεοῦ) and his name on the foreheads, against the mark (τὸ χάραγμα) of the beast
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The seal is the name of the Lamb and of his Father on the foreheads (Rev 14:1; 22:4), the name called over the people God claims, which U0051 holds (Deut 28:10), set against the beast's name; U0051 does not hold the Revelation passages and the entry has no relation, so it is rank 2.
+
+### U0918. The exodus as the pattern of judgement and deliverance: "the song of Moses" (ἡ ᾠδὴ Μωϋσέως)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: Its passages read the plagues of Egypt and "the song of Moses" (Rev 15:3), and U0094 holds those plagues (Exod 7:11-12; 8-9; 12:12) and the song's «מִי־כָמֹכָה בָּאֵלִם יְהוָה» (Exod 15:11) as its name, with Ps 86:8 beside the verse Rev 15:4 takes up; its central passages are the words of U0094, and the bringing out of Egypt is U0055's.
