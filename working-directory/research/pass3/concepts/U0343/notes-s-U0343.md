@@ -47,3 +47,21 @@ Before the work I prayed that God's name be hallowed in this study of the Ruler 
   - the Davidic king at large (U0096).
 - Mic 2:13 is excluded from the concept, as the entry allowed ("possible"). The king there is YHWH (record section 12, matter 3).
 - Luke 2:4-15 is taken in as S: Jesus is born in Bethlehem, "the city of David", and shepherds go there. Luke does not quote Micah. The link is of place and of the text's own naming of David's city, not of Micah's wording, and the record says so.
+
+## Result
+
+- Record: `record.md`, 20 entries in the order of writing. 18 are counted; Rev 12:1-5 and Zech 9:7 are recorded for a matter only.
+- Open matters answered from the text (section 12):
+  - what Micah's hearers could see, kept apart from Matthew's disclosure;
+  - U0343 beneath U0189;
+  - the king of Mic 2:13 is YHWH (H-Mic-02 can be closed);
+  - the sense of Mic 5:1b: ancient origin for the first hearers, with the further sense handed on;
+  - the woman of 5:2 is daughter Zion by the wording.
+- Handed on to the standing council: HO-U0343-01 (Mic 5:1b beyond the ancient origin).
+- Queued: 6 lines, in micah (4), jeremiah (1) and matthew (1), phase "concept study U0343".
+- Facts of writing signed by s-U0343: 2Sam, Ruth, Mic, Amos, Hab, Prov. I checked Ruth 4:7, 17, 22, Prov 1:1, 10:1, 25:1, 30:1, 31:1 and Mic 1:1 with Jer 26:18 against the text today; the others were checked earlier today. Every other book used already held ten signatures.
+- Library: nothing was fetched, and the Targum was not read (citation needed, record section 11).
+
+## Prayer at the close
+
+At the close I prayed, giving thanks to God for the Ruler He brought out of Bethlehem to shepherd His people in His strength, who is our peace, asking forgiveness for whatever in this study fell short of His word or went beyond it, in the name of Jesus.
