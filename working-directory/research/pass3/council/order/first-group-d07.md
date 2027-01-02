@@ -443,4 +443,70 @@ Reason: The concept is YHWH's declaration of Himself, "I am YHWH, I have not cha
 
 Undecided.
 Passages: Mal 3:16 «וַיַּקְשֵׁב יְהוָה וַיִּשְׁמָע וַיִּכָּתֵב סֵפֶר זִכָּרוֹן לְפָנָיו לְיִרְאֵי יְהוָה וּלְחֹשְׁבֵי שְׁמוֹ», "and YHWH gave heed and heard, and a book of remembrance was written before him for those who fear YHWH and who esteem his name"; Mal 3:17 «וְהָיוּ לִי אָמַר יְהוָה צְבָאוֹת לַיּוֹם אֲשֶׁר אֲנִי עֹשֶׂה סְגֻלָּה», "and they shall be mine, says YHWH of hosts, on the day that I am making, a treasured possession".
-Reason: For selection, the record is at once given its end in YHWH's own word, "they shall be mine" (3:17); against it, the passage that names the concept (3:16) is the narrator's, the one narrative verse of the book, and it tells what YHWH did rather than being His own statement.
+Reason: For selection, the record is at once given its end in YHWH's own word, "they shall be mine" (3:17); against it, the passage that names the concept (3:16) is the narrator's and tells what YHWH did rather than being His own statement.
+
+### U0514. The law of God as the wisdom of God
+
+Not selected.
+Reason: The passages are the narrator's and the Persian king's letter (Ezra 7:10, 14, 25-26), not God's word.
+
+### U0516. Opposition to the work, and its overturning
+
+Not selected.
+Reason: The passages are the narrative, letters and decrees of Ezra 3-6 (Ezra 3:3; 4:1-24; 5:3-6:13), not God's word.
+
+### U0517. Servants of God, and slaves of kings in the land
+
+Not selected.
+Reason: The passages are the prayers of Ezra, Nehemiah and the Levites and Nehemiah's words (Ezra 9:7-12; Neh 1:10; 2:20; 5:5; 9:35-37), not God's word.
+
+### U0518. God remembers: his word, his servant for good, the wicked against them
+
+Not selected.
+Reason: The passages are Nehemiah's prayers that God remember and his charge to the people (Neh 1:8; 4:8; 5:19; 6:14; 13:14, 22, 29, 31), in which God's word to Moses is recalled by Nehemiah and not spoken by God.
+
+### U0519. God who keeps covenant and steadfast love, and remembers his covenant
+
+Not selected.
+Reason: The passages are Nehemiah's prayers and the songs of Zechariah and Mary (Neh 1:5; 9:8, 32; Luke 1:54-55, 72-73), human confession of God's name and faithfulness, and the words they take up (Deut 7:9, 21; 10:17) are Moses' and are not in this unit's records.
+
+### U0520. Prayer to God who hears and gives
+
+Not selected.
+Reason: The passages are the prayers of God's people and the teaching of Jesus, James, John and Paul about prayer (Neh 1:6, 11; Jas 1:5-6; 5:13-18; Luke 11:1-13; 18:1-8; 1 John 5:14-16; Mark 11:24-25; Acts 1:14; 1 Tim 2:1, 8), not God's own statements.
+
+### U0521. The prayer of faith
+
+Not selected.
+Reason: The passage is James' instruction (Jas 5:14-16), not God's word.
+
+### U0522. The mercy of God, received, awaited and shown
+
+Undecided.
+Passages: Neh 9:17 «וְאַתָּה אֱלוֹהַּ סְלִיחוֹת חַנּוּן וְרַחוּם אֶרֶךְ־אַפַּיִם וְרַב־חֶסֶד וְלֹא עֲזַבְתָּם», "but you are a God of forgivenesses, gracious and merciful, slow to anger and abounding in steadfast love, and you did not forsake them"; Luke 6:36 «γίνεσθε οἰκτίρμονες καθὼς ὁ πατὴρ ὑμῶν οἰκτίρμων ἐστίν», "be merciful, as your Father is merciful".
+Reason: For selection, the concept's centre is the name God proclaimed of Himself at Sinai (Exod 34:6), which Neh 9:17, 31 and Jas 5:11 repeat in its own words, and Jesus' word declares the Father merciful; against it, every passage of this unit is human confession, song, prayer or greeting, or the teaching of Jesus, and the proclamation itself stands in U0052, not here, so the unit holds no passage in which God Himself speaks.
+
+### U0524. The people's binding pledge under oath to walk in God's law
+
+Not selected.
+Reason: The passages are the narrative and the written pledge of the people (Ezra 10:3-5; Neh 5:12-13; 10:1, 30-40; 13:25), not God's word.
+
+### U0525. Not forsaking the house of God
+
+Not selected.
+Reason: The passages are the people's pledge and the narrative of its keeping and breach (Neh 10:33, 40; 12:44-47; 13:10-13), not God's word.
+
+### U0526. Complete and lacking nothing
+
+Not selected.
+Reason: The passages are James' teaching (Jas 1:4, 17, 25; 2:22; 3:2), not God's word.
+
+### U0527. The double-souled man
+
+Not selected.
+Reason: The passages are James' teaching (Jas 1:5-8; 2:4; 3:8-17; 4:8; 5:12), not God's word.
+
+### U0528. The poor to whom the kingdom is given
+
+Not selected.
+Reason: The passages are James' teaching and, in Luke, Jesus' reading of Isaiah, his beatitude, parables and narrative (Jas 2:2-6; 5:4-6; Luke 4:18; 6:20; 7:22; 14:13, 21; 16:20-25), which speak of God's choice and kingdom but hold no word spoken by God Himself.
