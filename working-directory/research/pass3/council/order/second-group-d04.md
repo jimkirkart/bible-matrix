@@ -349,3 +349,70 @@ Reason: The Jonah text does not say that YHWH directed the lot, and the only pas
 Dependence: partial.
 On: U0096 YHWH's anointed king of David's line; U0054 Knowing YHWH by his acts, U0125 YHWH is one and U0418 YHWH's steadfast love (at Jer 9:23); U0039 YHWH dwelling in the midst of his people (at Zeph 3:5).
 Reason: The king of David's line who judges in righteousness (Isa 9:6; Jer 23:5) is held in U0096, and YHWH's own justice, which the council decided belongs to the concept, rests on Jer 9:23 and Zeph 3:5, passages of those first-group concepts; but the centre, justice and righteousness required of the people and their rulers (Amos 5:7, 24; Mic 6:8; Prov 11:1; Jer 22:3), is read without them. The entry excludes U0440 and U0166.
+
+### U0255. YHWH the Maker and Redeemer of the poor
+
+Dependence: partial.
+On: U0001 God the Maker of heaven and earth; U0366 YHWH the Redeemer.
+Reason: The two titles by which Proverbs names YHWH's standing with the poor, "his Maker" (Prov 14:31; 22:2) and "their Redeemer" (23:11), are the ideas of U0001 and U0366; but the centre, YHWH's identifying himself with the poor so that oppressing them insults him, is a form Proverbs develops and is read within Proverbs, beneath U0091, U0254 and U0437.
+
+### U0256. Justice in the gate
+
+Dependence: none.
+Reason: The court at the gate (Amos 5:10-15, with Exod 23:6) is read within Amos, beneath U0254, which is not of the first group.
+
+### U0257. Rejoicing and derision over another's fall
+
+Dependence: none.
+Reason: The gloating of Edom and of the passers-by (Obad 12-13; Lam 1-3; Prov 17:5; 24:17-18) is read within those books, and its relations are to U0011, U0334 and U0379, none of the first group.
+
+### U0258. Visitation of iniquity
+
+Dependence: strong.
+On: U0295 You only have I known: election that brings reckoning; U0440 Judgement according to sin and ways.
+Reason: Its defining passage, "You only have I known ... therefore I will visit upon you all your iniquities" (Amos 3:2), is the name passage of U0295, whose centre is that the election is the reason of the visitation, so the "therefore" of the visitation cannot be read without U0295; one member places it beneath U0440.
+
+### U0259. Sowing and reaping before God
+
+Dependence: partial.
+On: U0217 The judgement of God, and of Christ, according to works; U0580 Eternal life.
+Reason: The Galatians half, God not mocked, corruption or eternal life reaped from the Spirit (Gal 6:7-8), stands beneath U0217 and in U0580; the Hosea half, wind and whirlwind and the call to sow righteousness (Hos 8:7; 10:12-13), is read without them.
+
+### U0260. The household: father, mother and son
+
+Dependence: none.
+Reason: The wise and foolish son and his parents (Prov 10:1; 15:20; 20:20; 28:24; 30:17) are read within Proverbs.
+
+### U0261. The parents' teaching bound on the heart
+
+Dependence: none.
+Reason: The parents' teaching bound and written on the heart (Prov 1:8; 3:1-3; 6:20-22; 7:3, in the words of Deut 6:6-9) is read within Proverbs and Deuteronomy, and it contains U0089, which is not of the first group.
+
+### U0262. The heart and correction
+
+Dependence: none.
+Reason: The hearing of reproof (Prov 9:8; 12:15; 15:31; 19:20; 29:1) is read within Proverbs, beneath U0089.
+
+### U0263. The wife from YHWH and the woman of strength
+
+Dependence: none.
+Reason: The wife as YHWH's gift and the woman of strength (Prov 18:22; 19:14; 31:10-31) are read within Proverbs, and its relations are to U0245 and U0260.
+
+### U0264. The insatiable, and appetite
+
+Dependence: none.
+Reason: Desire that is never satisfied (Prov 27:20; 30:15-16; 23:2) is read within Proverbs, beside U0230.
+
+## The concepts left undecided by the first selection
+
+### U0037. The messenger of YHWH, and the seeing of God
+
+Dependence: strong.
+On: U0036 YHWH with his people and his chosen servant: "I will be with you"; U0027 God's oath: "By myself have I sworn"; U0921 The covenant of YHWH with Israel made at Horeb.
+Reason: The messenger speaks in God's first person in the central passages, and what he says is first-group matter: the oath "By myself have I sworn" (Gen 22:16, in U0027), "I will never break my covenant with you" (Judg 2:1, in U0921), and the entry stands beneath U0036, whose messenger sent before the people (Exod 23:20-23) it names as near it; who the messenger is cannot be read apart from those words.
+
+### U0490. The one sent by YHWH of hosts
+
+Dependence: strong.
+On: U0039 YHWH dwelling in the midst of his people; U0413 The covenant formula.
+Reason: The refrain "you shall know that YHWH of hosts hath sent me" is tied in Zech 2:12-15 to "I will dwell in your midst" and to the nations who "shall be my people" (2:14-15), passages of U0039 and U0413, so the vindication of the one sent in its central passage cannot be read without them; in 4:9 and 6:15 the refrain stands with the building of the house.
