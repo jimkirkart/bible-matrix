@@ -42,3 +42,24 @@ Entered by d03, 2027-01-02, from review 2 of the concept studies (research/pass3
   1. Leave both signatures and count them as they stand. Support: each study verified the fact afresh by reading, and the reference's rule counts signatures by identifier.
   2. Count the two signatures of one clone as one verification, and record beside the fact that s-U0106 and s-U0533 are one analyst, so that the next analyst who uses Lam verifies and signs it. Support: the point of the first review; a signature counts an independent verification.
 - **What would settle it:** a ruling of the council (or of the agent that assigns the work, which knows which clone ran which study) on how signatures by one analyst under two study names are counted, applied to every fact where this occurs; Jas was signed by s-U0533 only of that clone.
+
+## rv2-d03-005. U0252: Prov 27:1 counted on the later text's reading of it
+
+- **Study:** U0252 (YHWH's counsel that stands, and the plans of men), record section 2, passage 37; section 1 (the tests T1-T3, and the four passages that fail them, H4).
+- **Passages:** Prov 27:1 «אַל־תִּתְהַלֵּל בְּיוֹם מָחָר כִּי לֹא־תֵדַע מַה־יֵּלֶד יוֹם»; Jas 4:13-15 «ἀντὶ τοῦ λέγειν ὑμᾶς· Ἐὰν ὁ κύριος ⸀θελήσῃ»; the link Jas.4.13a>L0 (Jas 4:13-16 → Prov 27:1, held, Jas.P3.link.c9).
+- **Matter:** The record marks Prov 27:1 as meeting T2 ("It sets the plans ... of men under God's") but says in the same place that "the verse does not name YHWH, and it is counted because Jas 4:13-15 ... reads it under «Ἐὰν ὁ κύριος θελήσῃ»". The proverb forbids the boast of tomorrow because man does not know what a day brings; it names neither YHWH nor his counsel. The council's rule d07 R3 reads: "A passage whose bearing on the concept is stated only by a later text is not linked on that ground alone. The later text is counted, and the earlier passage is recorded as what the later text discloses, apart from what its first hearers could understand." The study lists four passages that are counted although they fail its tests (H4), but not this one. The entry's Includes names Prov 27:1, and Prov.P3.concept.10 holds it, so the study may not simply drop it (R4 of d07; rule 5 of d10).
+- **Options:**
+  1. Keep it as counted under T2. Support: within Proverbs the not-knowing of tomorrow stands beside «מֵיהוָה מִצְעֲדֵי־גָבֶר וְאָדָם מַה־יָּבִין דַּרְכּוֹ» (20:24) and «וַעֲצַת יְהוָה הִיא תָקוּם» (19:21), so that the book itself supplies the counsel the verse leaves unnamed; the entry includes it.
+  2. Record it as what Jas 4:13-15 discloses, apart from what the first hearers could understand, and add it to H4 with the four passages that fail the tests. Support: the study's own words; d07 R3.
+- **What would settle it:** a reading of Prov 27:1 in its book: whether Proverbs joins the not-knowing of tomorrow to YHWH's counsel in words (20:24; 16:9; 19:21), which would let the verse meet T2 without James; and the council's decision of U0252.H4.
+
+## rv2-d03-006. U0252: ὁρίζω of a person appointed counted, προορίζω of persons set aside
+
+- **Study:** U0252, record passages 131 (Acts 10:42) and 135 (Acts 17:31), counted under T1 "(recorded apart)"; observation O15 (Rom 8:29-30; Eph 1:5), not counted; section 3, the words ὁρίζω / προορίζω.
+- **Passages:** Acts 10:42 «οὗτός ἐστιν ὁ ὡρισμένος ὑπὸ τοῦ θεοῦ κριτὴς ζώντων καὶ νεκρῶν»; Acts 17:31 «ἐν ἀνδρὶ ᾧ ὥρισεν»; Rom 8:29-30 «οὓς προέγνω, καὶ προώρισεν»; Eph 1:5 «προορίσας ἡμᾶς εἰς υἱοθεσίαν»; against Acts 2:23 «τῇ ὡρισμένῃ βουλῇ» and 4:28 «ἡ βουλὴ προώρισεν γενέσθαι», which are counted.
+- **Matter:** O15 sets aside Rom 8:29-30 and Eph 1:5 because they are "the predestining of persons, not counsel over the plans of men; another concept". Acts 10:42 and 17:31 are counted under T1 for ὁρίζω, though they too speak of a person appointed by God (the judge) and set no counsel over the plans of men. T1 as stated ("It names or describes God's counsel, plan or purpose (... ὁρίζω ...) as standing, done, or not to be turned back") would admit both pairs or neither. The council's rule d04 R4: "A study applies its own test alike."
+- **Options:**
+  1. Count all four. Support: T1 names ὁρίζω; each states what God has determined; Acts 17:31 is joined to 17:26 «ὁρίσας προστεταγμένους καιρούς», which is counted.
+  2. Set aside all four, as the appointing or predestining of persons. Support: O15's own ground; none of the four sets God's counsel over the plans of men; the concept's centre (Prov 19:21; Isa 46:10) is the counsel over human plans.
+  3. Keep the count as it stands and record the difference. Support: Acts 10:42 and 17:31 belong to the Christ's course that Luke and Acts disclose, which the entry records apart; Rom 8:29-30 and Eph 1:5 concern the believers, and belong to U0584.
+- **What would settle it:** the council's statement of where the "recorded apart" disclosure of Luke-Acts ends, read with U0560 and U0584.
