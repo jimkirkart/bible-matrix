@@ -38,3 +38,27 @@ HO-U0060-01 to -06 are sound. HO-01 states the placement of U0061 with all three
 
 **Count for U0060:** corrections 3; readings added 1; register entries 1.
 
+## U0846. The Son of Man must suffer and be lifted up
+
+**What I read.** The entry (concept-list.md 330.4, with 334.2 and 342.2 where it is named, and the decision d12 question 28 recorded in it); the study's record (12 passages counted, 16 verses, in Mark, Matthew and John; 16 passages held at the boundary; 22 read and not counted), notes, six handed-on matters (U0846.H01-H06), and its 13 queue lines (mark 6, matthew 3, john 4). In the original with their context: Mark 8:27-33; 9:9-13, 30-32; 10:32-34, 45; 14:21, 41, 64-65; 15:1, 15-20, 24, 37; 16:6; Matt 12:40; 16:13-28; 17:9-13, 22-23; 20:17-19, 28; 26:2, 24, 45; 27:63-64; 28:6; Luke 9:22, 44; 17:24-25; 18:31-34; 22:22, 48; 24:6-7, 26, 44-46; John 2:22; 3:13-15; 5:21; 6:53, 62; 8:28; 12:16, 20-36, 50; 13:31-32; 18:31-32; 19:16-18; 20:9; 21:18-19; Acts 2:33; 3:18; 5:31; 17:3; Phil 2:8-9; Heb 2:6-9; Num 21:8-9; Ps 22:7; 118:22; Isa 52:13; 53:3, 12. The Greek of Num 21:9, Ps 21:7, 117:22, Isa 52:13, 53:3, 53:12 in CCAT; the SBLGNT apparatus (library) for Mark 8:31; 9:12, 31; 10:33-34; John 3:15; 8:28; 12:32, 34; Luke 22:22. The John, Mark and Matthew link records at every link the record names. The signatures of the facts used, counted by analyst.
+
+**Checks.** Every Greek New Testament and Hebrew span stands in plain.md as quoted, with the SBLGNT marks (164 of 181 found as-is; the other 17 are Rahlfs or RP readings, each of which stands in CCAT or the apparatus as quoted). Every link the record names exists with the kind it gives, including John.3.13a>L0, completed in Pass 3 as "explicit comparison", and John.12.31a>P3-L1, added in Pass 3; John.21.18a>L1 to 18:32 was retyped "repetition" in Pass 3 and stands. No link joins John 18:32 to 12:33, so the added link is sound: the two share a run of words («σημαίνων ποίῳ θανάτῳ ἤμελλεν ἀποθνῄσκειν») within one book, and the kind "repetition" agrees with the Pass 3 retyping of 21:19 → 12:33 and 18:32. The record gives no direction between the Gospels (decisions-review2-d08 rule 2). It applies d02 rule 7 to Mark's announcements, whose record is merged in U0828, and queues their links. It holds Luke's announcements and the handing-over sayings, which the list raises for the project director, at the boundary without links (d07 rule 3 of review 2). It counts the Matthew passages outside the Books on their own words and hands on the Books (H03), with the option of holding them. Each psalm is placed by its heading or, for Ps 118, left within the book's range, and no link rests on either. The facts were counted by analyst; at the time of the study Matthew and John stood at nine analysts, and A09 had signed both, so it rightly signed neither (Matthew has since reached ten with s-U0564; John stands at nine).
+
+### Plainly wrong (corrected)
+
+None.
+
+### Left open by the text (readings added)
+
+1. **D02 (c), John 3:14.** Section 1 says "The only ground the text gives is Scripture: Mark 9:12 ... and in John 3:14 the comparison with Moses". The comparison «καθὼς ... οὕτως» can be read as stating the likeness of the lifting up, with the purpose following in 3:15, without naming Scripture as the ground of «δεῖ» (John uses the same frame of likeness at 5:21 and 12:50, and 3:14 has no «γέγραπται»). Added beside reading (a). No link or count rests on it, so no queue line.
+
+### Other findings (dispute register)
+
+1. **rv3-d03-002.** Matt 16:21 is set aside because the title is not in its own words and "the verse stands in no speech that names the Son of Man" (d05 rule 2). The scene that it opens names the title at 16:13 and 16:27-28, and Matthew's own later announcements with the title (17:12, 22-23; 20:18-19) are held in Pass 3 as repetitions of 16:21 (Matt.17.10a>L3, Matt.17.22a>L0, Matt.20.17a>L0). Whether a narrator's report in indirect speech within a scene that names the title meets the study's T1 ("the title stands in the saying or in the speech that the saying belongs to") is a question of the test, not of the sense of a word, and the study compares it with John 18:32, which it counts as a narrator's gloss under T2.
+
+### The study's handed-on matters
+
+U0846.H01 to H06 are sound and none is repeated here. H01 and H02 state the two questions the list raises for the project director, with the wording for each option and the lines that would follow. H03 hands on the Books and offers the holding of the Matthew lines as the second option, which is what the later rule would require if the council treats Matthew with Luke; as the list stands, the lines stand (decisions-review2-d08 rule 6 (b)). H04 (the ransom), H05 (the grain) and H06 (Heb 2:9, with U0828.H03) are questions of bound and of referent that the text leaves open, and the passages are held.
+
+**Count for U0846:** corrections 0; readings added 1; register entries 1.
+

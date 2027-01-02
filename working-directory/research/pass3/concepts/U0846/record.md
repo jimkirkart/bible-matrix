@@ -400,6 +400,7 @@ Handed on as H06, with U0828.H03. Hebrews is dated AD 49-68.
   - (b) What the opposition of the leaders will bring about. The agents named in 8:31.
   - The announcements themselves state no ground.
   - Recorded.
+  - Added in review 3 by d03, 2027-01-02: (c) in John 3:14 the comparison «καθὼς Μωϋσῆς ὕψωσεν τὸν ὄφιν ἐν τῇ ἐρήμῳ, οὕτως» states the likeness of the lifting up (as Moses lifted the serpent, so the Son of Man), and the purpose follows in 3:15 («ἵνα πᾶς ὁ πιστεύων ... ἔχῃ ζωὴν αἰώνιον»); it does not of itself name Scripture as the ground of «δεῖ». Support: John uses «καθὼς ... οὕτως» and «ὥσπερ ... οὕτως» for likeness of manner (12:50 «καθὼς εἴρηκέν μοι ὁ πατήρ, οὕτως λαλῶ»; 5:21), and 3:14 has no «γέγραπται». On this reading the sentence of section 1, "The only ground the text gives is Scripture: ... and in John 3:14 the comparison with Moses", holds for Mark 9:12 and not for John 3:14, whose ground is left unstated, or is the purpose of 3:15. Reading (a) is kept beside it: the comparison points to what was done and written of Moses (Num 21:8-9), and the same δεῖ in Mark 9:12 rests on «γέγραπται». No link or count rests on either reading.
 - **D03. Which Scripture Mark 9:12 means by «πῶς γέγραπται ... ἵνα πολλὰ πάθῃ καὶ ⸀ἐξουδενηθῇ».**
   - (a) Ps 22:7 (Rahlfs 21:7 «ἐξουδένημα λαοῦ»), by the root.
   - (b) Isa 53:3, by the sense «נִבְזֶה». The Greek of Rahlfs has «ἠτιμάσθη», not the root.
