@@ -232,3 +232,35 @@ Reason: The new names of Abraham and Sarah are given within the covenant of Gen 
 
 Dependence: none.
 Reason: The tree, the command, the serpent's promise and God's word that man has become like one of us (Gen 2:9, 17; 3:3-7, 22) are read without a first-group concept.
+
+### U0056. Israel, YHWH's servants whom he brought out of Egypt
+
+Dependence: strong.
+On: U0055 Redemption: bringing out of Egypt, the house of slaves.
+Reason: The concept is that Israel are YHWH's servants "because he brought them out", and its own passages give that ground in YHWH's words (Lev 25:42, 55 «כִּי־לִי בְנֵי־יִשְׂרָאֵל עֲבָדִים ... אֲשֶׁר־הוֹצֵאתִי אוֹתָם מֵאֶרֶץ מִצְרָיִם אֲנִי יְהוָה אֱלֹהֵיכֶם»; 26:13), so it cannot be read without U0055, to which it belongs (disputed) and with which it shares Lev 11:45; 19:36; 22:33; 23:43; 25:38; 26:45.
+
+### U0057. The firstborn belong to YHWH: substitution and redemption
+
+Dependence: strong.
+On: U0055 Redemption: bringing out of Egypt, the house of slaves; U0156 YHWH the Father of his people, who made, carried and disciplines his son.
+Reason: The claim on the firstborn rests on YHWH's word «בְּנִי בְכֹרִי יִשְׂרָאֵל» (Exod 4:22, which U0156 takes up through Hos 11:1) and on the night he struck Egypt's firstborn when he brought Israel out (Exod 13:14-16, the ground of the rite held in U0055); neither the claim nor its redemption can be read without them.
+
+### U0059. Signs and wonders done by God through the one he sends
+
+Dependence: strong.
+On: U0058 The hardening of the heart; U0054 Knowing YHWH by his acts: "you shall know that I am YHWH".
+Reason: In Exodus the signs are multiplied by YHWH's hardening and for the knowledge of his name: «כִּי־אֲנִי הִכְבַּדְתִּי אֶת־לִבּוֹ ... לְמַעַן שִׁתִי אֹתֹתַי ... וִידַעְתֶּם כִּי־אֲנִי יְהוָה» (Exod 10:1-2; with 7:3; 11:9-10), passages of U0058 and U0054; the signs of John and Acts are read with those of Moses under the same words, but the Exodus centre cannot be read without the two first-group concepts.
+
+### U0061. Separation from the nations and their practices
+
+Dependence: strong.
+On: U0060 Distinction: God sets his people apart; U0064 Holiness: the holiness of YHWH, the Holy One, and "Holy to YHWH".
+Reason: The entry's central passage grounds the separation in YHWH's own act and holiness: «אֲנִי יְהוָה אֱלֹהֵיכֶם אֲשֶׁר־הִבְדַּלְתִּי אֶתְכֶם מִן־הָעַמִּים ... כִּי קָדוֹשׁ אֲנִי יְהוָה וָאַבְדִּל אֶתְכֶם» (Lev 20:24, 26), and it belongs to U0060 and U0064 (both disputed); the people's separating themselves in Ezra and Nehemiah follows from that.
+
+### U0490. The one sent by YHWH of hosts
+
+Not a unit of w01; judged here because the brief names it with U0037.
+
+Dependence: strong.
+On: U0117 The word of YHWH that does not fail: spoken, and fulfilled as he spoke; U0054 Knowing YHWH by his acts: "you shall know that I am YHWH"; U0039 YHWH dwelling in the midst of his people: "that I may dwell among them".
+Reason: The concept is that the one sent "will be known as sent when YHWH's word is fulfilled", in the refrain «וִידַעְתֶּם כִּי־יְהוָה צְבָאוֹת שְׁלָחָנִי» (Zech 2:13, 15; 4:9; 6:15), the recognition-formula of U0054 joined to the fulfilled word of U0117; and the word whose fulfilment shows him sent is YHWH's coming to dwell «וְשָׁכַנְתִּי בְתוֹכֵךְ» (2:14-15, a passage of U0039).
