@@ -90,11 +90,8 @@ Reason: The passages are Peter's reminders to the believers (2 Pet 1:12-15; 3:1-
 
 ### U0742. The way (ἡ ὁδός): the way of the Lord, the way of truth and of righteousness, and the Way
 
-Undecided.
-Passages:
-- Mark 1:2 (SBLGNT): «Ἰδοὺ ἀποστέλλω τὸν ἄγγελόν μου πρὸ προσώπου σου, ὃς κατασκευάσει τὴν ὁδόν σου», "Behold, I send my messenger before your face, who will prepare your way".
-- Mal 3:1 (WLC): «הִנְנִי שֹׁלֵחַ מַלְאָכִי וּפִנָּה־דֶרֶךְ לְפָנָי ... אָמַר יְהוָה צְבָאוֹת», "Behold, I am sending my messenger, and he will clear a way before me ... says YHWH of hosts"; Exod 23:20 (WLC): «הִנֵּה אָנֹכִי שֹׁלֵחַ מַלְאָךְ לְפָנֶיךָ לִשְׁמָרְךָ בַּדָּרֶךְ», "Behold, I send a messenger before you to keep you on the way" (links held by Mark.P3.concept.way).
-Reason: For selection: the concept opens with God's own first-person words that He sends His messenger to prepare His way (Mal 3:1; Exod 23:20, spoken to the people through Moses). Against: those words announce a sending rather than declare who God is or why He acts, and the centre of the concept, the way walked by Jesus and the name and life of the community in Acts and 2 Peter, is carried by the narrators and the apostles.
+Not selected.
+Reason: God's own words at the head of the concept (Mal 3:1; Exod 23:20, taken up in Mark 1:2) announce the sending of a messenger to prepare the way, which grounds the concept of the way walked by Jesus and by the community (narrators and apostles), and do not declare who God is or why He acts (reading 3).
 
 ### U0743. By the word of God (τῷ τοῦ θεοῦ λόγῳ) the heavens and the earth were formed, and by the same word (τῷ αὐτῷ λόγῳ) they are "kept in store, reserved unto fire"
 
@@ -111,18 +108,15 @@ Reason: The centre of the concept, that the Lord does not will the perishing of 
 
 ### U0745. New heavens and a new earth (καινοὶ οὐρανοὶ καὶ γῆ καινή); "Behold, I make all things new" (ἰδοὺ καινὰ ποιῶ πάντα)
 
-Selected.
-Passages:
-- Isa 65:17 (WLC): «כִּי־הִנְנִי בוֹרֵא שָׁמַיִם חֲדָשִׁים וָאָרֶץ חֲדָשָׁה», "For behold, I am creating new heavens and a new earth": God's own declaration (explicit citation in 2 Pet 3:13).
-- Rev 21:5-6 (SBLGNT): «Καὶ εἶπεν ὁ καθήμενος ἐπὶ τῷ θρόνῳ· Ἰδοὺ καινὰ ποιῶ πάντα ... ἐγὼ τὸ Ἄλφα καὶ τὸ Ὦ, ἡ ἀρχὴ καὶ τὸ τέλος», "And the one seated on the throne said, Behold, I make all things new ... I am the Alpha and the Omega, the beginning and the end".
-Reason: The concept is named in words that God Himself speaks from the throne, joined at once to His declaration of who He is (Rev 21:5-6), and its 2 Peter part is God's promise in His own first-person words (Isa 65:17; 66:22).
+Not selected.
+Reason: The concept is the new heavens and new earth, a promise announced in God's own words (Isa 65:17; Rev 21:5), which state what He will make and not who He is or why He acts; His declaration "I am the Alpha and the Omega" (Rev 21:6) stands beside the promise and grounds it, but is not what the concept is about (reading 3).
 
 ### U0748. Power is brought to completion in weakness (ἡ γὰρ δύναμις ἐν ἀσθενείᾳ τελεῖται)
 
 Selected.
 Passages:
 - 2 Cor 12:8-9 (SBLGNT): «τρὶς τὸν κύριον παρεκάλεσα ... καὶ εἴρηκέν μοι· Ἀρκεῖ σοι ἡ χάρις μου· ἡ γὰρ δύναμις ἐν ἀσθενείᾳ τελεῖται», "three times I called on the Lord ... and he has said to me, My grace is enough for you, for power is brought to completion in weakness".
-Reason: The name and centre of the concept are the Lord's own answer to Paul, which the 2 Corinthians record calls the centre of the letter's boast (2Cor.CO3), and in which He states how and why He acts, His power completed in weakness; that the word is spoken by the Lord Christ to one man is recorded in the notes as a point the council may weigh.
+Reason: The name and centre of the concept are the Lord's own answer to Paul, which the 2 Corinthians record calls the centre of the letter's boast (2Cor.CO3), and in which He states how and why He acts, His power completed in weakness, a reason that lies in God Himself; the words of the risen Lord are counted among God's own statements (reading 1).
 
 ### U0749. Building up (οἰκοδομή): "let all things be done unto edifying" (πάντα πρὸς οἰκοδομὴν γινέσθω)
 
@@ -151,19 +145,13 @@ Reason: The passages are Paul's argument on Adam and Christ (Rom 5:12-21; 1 Cor 
 
 ### U0755. The last enemy to be brought to nothing is death (ἔσχατος ἐχθρὸς καταργεῖται ὁ θάνατος)
 
-Undecided.
-Passages:
-- Hos 13:14 (WLC): «מִיַּד שְׁאוֹל אֶפְדֵּם מִמָּוֶת אֶגְאָלֵם אֱהִי דְבָרֶיךָ מָוֶת אֱהִי קָטָבְךָ שְׁאוֹל», "From the hand of Sheol I will ransom them, from death I will redeem them; where are your plagues, O death? where is your sting, O Sheol?": God speaking in the first person.
-- 1 Cor 15:54-55 (SBLGNT): «τότε γενήσεται ὁ λόγος ὁ γεγραμμένος· Κατεπόθη ὁ θάνατος εἰς νῖκος. ποῦ σου, θάνατε, τὸ νῖκος; ποῦ σου, θάνατε, τὸ κέντρον;», "then shall come to pass the word that is written, Death is swallowed up in victory. Where, O death, is your victory? Where, O death, is your sting?"; Isa 25:8 (WLC): «בִּלַּע הַמָּוֶת לָנֶצַח ... כִּי יְהוָה דִּבֵּר», "he has swallowed up death for ever ... for YHWH has spoken".
-Reason: For selection: the last enemy's end is stated in 1 Cor 15:54-55 in words God Himself speaks in Hos 13:14 and that Isa 25:8 says YHWH has spoken. Against: the concept is built on Paul's verb καταργέω over many objects, and whether it holds one concept is open (d11, section 23); Isa 25:8 is the prophet's word about God, and Hos 13:14 stands beside «נֹחַם יִסָּתֵר מֵעֵינָי», "compassion is hidden from my eyes", so that it may be read as a threat and not as God's declaration of His purpose, which the concept study must weigh.
+Not selected.
+Reason: The concept is the bringing to nothing of death, Paul's teaching (1 Cor 15:24-28, 54-56) in which God's words of Hos 13:14 and the word of Isa 25:8 that YHWH has spoken are taken up as a promise of what He will do, not as His declaration of who He is or why He acts (reading 3).
 
 ### U0756. The Lord's supper (κυριακὸν δεῖπνον): the sharing in the blood and body of Christ, and the new covenant in his blood
 
-Selected.
-Passages:
-- 1 Cor 11:23-25 (SBLGNT): «Ἐγὼ γὰρ παρέλαβον ἀπὸ τοῦ κυρίου ... Τοῦτό μού ἐστιν τὸ σῶμα τὸ ὑπὲρ ὑμῶν ... Τοῦτο τὸ ποτήριον ἡ καινὴ διαθήκη ἐστὶν ἐν τῷ ἐμῷ αἵματι», "For I received from the Lord ... This is my body which is for you ... This cup is the new covenant in my blood": the Lord's own words to his disciples.
-- Jer 31:31, 33 (WLC): «הִנֵּה יָמִים בָּאִים נְאֻם־יְהוָה וְכָרַתִּי ... בְּרִית חֲדָשָׁה ... וְהָיִיתִי לָהֶם לֵאלֹהִים וְהֵמָּה יִהְיוּ־לִי לְעָם», "Behold, days are coming, declares YHWH, when I will cut ... a new covenant ... and I will be their God and they shall be my people" (link held by 1Cor.P3.CON18).
-Reason: The centre of the concept is the words the Lord spoke at the supper, received from him and handed on, in which he states why he gives his body and blood ("for you", "the new covenant in my blood"), and they take up God's own declaration of the new covenant (Jer 31:31-33); the selection rests on reading the Lord Jesus' words as God's speaking to His people (Heb 1:1-2; John 12:49), which the notes record.
+Not selected.
+Reason: The concept is the Lord's supper, a rite instituted in the Lord's own words at the supper with God's promise of the new covenant (Jer 31:31-33); those words ground the rite and its sharing (1 Cor 10:16-17; 11:17-34), and the concept is not itself a declaration of who God is or why He acts (reading 3).
 
 ### U0757. "All things are lawful unto me" (Πάντα μοι ἔξεστιν), and the right (ἐξουσία) given up for others; conscience
 
@@ -187,10 +175,8 @@ Reason: The passages are Paul's words on the passing age (1 Cor 7:29-31; 10:11),
 
 ### U0761. They twain shall be one flesh (ἔσονται οἱ δύο εἰς σάρκα μίαν): what God hath joined together (ὃ ὁ θεὸς συνέζευξεν)
 
-Undecided.
-Passages:
-- Mark 10:6, 9 (SBLGNT): «ἀπὸ δὲ ἀρχῆς κτίσεως ἄρσεν καὶ θῆλυ ἐποίησεν αὐτούς ... ὃ οὖν ὁ θεὸς συνέζευξεν ἄνθρωπος μὴ χωριζέτω», "but from the beginning of creation he made them male and female ... what therefore God has joined together, let man not separate": Jesus' words to the Pharisees.
-Reason: For selection: the words of Jesus, which the text presents as God speaking to His people (Heb 1:1-2), declare what God did from the beginning and that it is God who joins the two. Against: the words are a ruling on divorce, a command on man's conduct that names God's act only as its ground, and the rest of the concept (1 Cor 6:16; 7) is Paul's instruction, with Gen 2:24, which is not spoken by God in Genesis.
+Not selected.
+Reason: Jesus' words name God's act at creation and His joining of the two only as the ground of a ruling on divorce (Mark 10:6-9), and the rest of the concept is Paul's instruction with Gen 2:24, which Genesis does not give as God's speech (readings 3 and 4).
 
 ### U0762. Always bearing about in the body the dying of Jesus, that the life also of Jesus might be made manifest (τὴν νέκρωσιν τοῦ Ἰησοῦ ... ἵνα καὶ ἡ ζωὴ τοῦ Ἰησοῦ ... φανερωθῇ); God who raises the dead
 
@@ -209,11 +195,8 @@ Reason: The passages are Paul's teaching on beholding the Lord's glory (2 Cor 3:
 
 ### U0765. Reconciliation (καταλλαγή): God reconciling the world to himself in Christ; reconciled to God through the death of his Son, having made peace through the blood of his cross
 
-Undecided.
-Passages:
-- 2 Cor 6:2 (SBLGNT): «λέγει γάρ· Καιρῷ δεκτῷ ἐπήκουσά σου καὶ ἐν ἡμέρᾳ σωτηρίας ἐβοήθησά σοι», "For he says, In an acceptable time I heard you, and in a day of salvation I helped you", from Isa 49:8 (WLC): «כֹּה אָמַר יְהוָה בְּעֵת רָצוֹן עֲנִיתִיךָ וּבְיוֹם יְשׁוּעָה עֲזַרְתִּיךָ», "Thus says YHWH: in a time of favour I have answered you, in a day of salvation I have helped you".
-- 2 Cor 5:20 (SBLGNT): «ὡς τοῦ θεοῦ παρακαλοῦντος δι’ ἡμῶν· δεόμεθα ὑπὲρ Χριστοῦ, καταλλάγητε τῷ θεῷ», "as though God were appealing through us: we beg on behalf of Christ, be reconciled to God".
-Reason: For selection: the 2 Corinthians passage sets the reconciliation in God's own word of Isa 49:8, which He speaks in the first person, and says that God Himself appeals to the people through the apostles. Against: the appeal is made through ambassadors, not spoken by God directly; Isa 49:8 is addressed to the servant and gives the time of salvation, not the reconciliation itself; and the rest of the concept (Rom 5; Eph 2; Col 1) is the apostles' teaching about God's act.
+Not selected.
+Reason: The concept is God's act of reconciliation as the apostles teach it (2 Cor 5:18-21; Rom 5:10-11; Eph 2:16; Col 1:20-22), words about God; God's word of Isa 49:8 (2 Cor 6:2) is addressed to the servant and grounds the appeal of the ambassadors, and is not what the concept is about (readings 3 and 4).
 
 ### U0766. He hath made him to be sin for us, who knew no sin; that we might be made the righteousness of God in him (τὸν μὴ γνόντα ἁμαρτίαν ὑπὲρ ἡμῶν ἁμαρτίαν ἐποίησεν, ἵνα ἡμεῖς γενώμεθα δικαιοσύνη θεοῦ ἐν αὐτῷ)
 
@@ -232,11 +215,8 @@ Reason: The passages are Paul's words on commendation (2 Cor 3:1-3; 10:12-18), n
 
 ### U0769. The church joined to Christ as to one husband and presented to him holy
 
-Undecided.
-Passages:
-- 2 Cor 11:2 (SBLGNT): «ζηλῶ γὰρ ὑμᾶς θεοῦ ζήλῳ, ἡρμοσάμην γὰρ ὑμᾶς ἑνὶ ἀνδρὶ παρθένον ἁγνὴν παραστῆσαι τῷ Χριστῷ», "For I am jealous for you with God's jealousy, for I betrothed you to one husband, to present you as a pure virgin to Christ".
-- Exod 20:5 (WLC): «כִּי אָנֹכִי יְהוָה אֱלֹהֶיךָ אֵל קַנָּא», "for I, YHWH your God, am a jealous God"; Isa 54:5 (WLC): «כִּי בֹעֲלַיִךְ עֹשַׂיִךְ יְהוָה צְבָאוֹת שְׁמוֹ», "for your husband is your Maker, YHWH of hosts is his name"; Hos 2:21 (WLC): «וְאֵרַשְׂתִּיךְ לִי לְעוֹלָם», "and I will betroth you to me for ever" (observations in 2Cor.CO22 and Eph.P3.C024).
-Reason: For selection: the 2 Corinthians record rests, as the entry says, on God's own declarations that He is a jealous God (Exod 20:5, spoken to the people at Sinai), that His name is YHWH of hosts who is His people's husband (Isa 54:5), and that He will betroth her to Himself (Hos 2:21-22). Against: those places are recorded as observations, not links, and the standing council passed them to the concept study to be tested (d12, question 19); the concept's own passages (2 Cor 11:2-3; Eph 5:22-33) are Paul's words.
+Not selected.
+Reason: The concept is the church betrothed to Christ, in Paul's words (2 Cor 11:2-3; Eph 5:22-33); God's declarations that He is a jealous God and His people's husband (Exod 20:5; Isa 54:5; Hos 2:21-22), named in the records as observations, ground that image but are not what the concept is about (reading 3).
 
 ### U0770. According to the flesh (κατὰ σάρκα), set against the power of God: "walking in the flesh we do not war according to the flesh"
 
@@ -268,9 +248,10 @@ Reason: The passages are Paul's exhortation (Phil 1:10; 2:15-16), with Deut 32:5
 Selected.
 Passages:
 - Rom 11:4 (SBLGNT): «ἀλλὰ τί λέγει αὐτῷ ὁ χρηματισμός; Κατέλιπον ἐμαυτῷ ἑπτακισχιλίους ἄνδρας», "But what does the divine answer say to him? I have kept for myself seven thousand men", from 1 Kgs 19:18 (WLC): «וְהִשְׁאַרְתִּי בְיִשְׂרָאֵל שִׁבְעַת אֲלָפִים», "and I will leave in Israel seven thousand".
-- Rom 11:26-27 (SBLGNT): «Ἥξει ἐκ Σιὼν ὁ ῥυόμενος ... καὶ αὕτη αὐτοῖς ἡ παρ’ ἐμοῦ διαθήκη, ὅταν ἀφέλωμαι τὰς ἁμαρτίας αὐτῶν», "The deliverer will come from Zion ... and this is my covenant with them, when I take away their sins", from Isa 59:20-21 (WLC): «וַאֲנִי זֹאת בְּרִיתִי אוֹתָם אָמַר יְהוָה», "and as for me, this is my covenant with them, says YHWH".
-- Rom 9:9 (SBLGNT): «ἐπαγγελίας γὰρ ὁ λόγος οὗτος· Κατὰ τὸν καιρὸν τοῦτον ἐλεύσομαι καὶ ἔσται τῇ Σάρρᾳ υἱός», "for this is the word of promise: at this time I will come, and Sarah shall have a son".
-Reason: The two parts on which Paul's answer rests, the remnant and the salvation of all Israel, are each given in God's own first-person words (1 Kgs 19:18; Isa 59:20-21), and the question itself is whether God's own word has failed (Rom 9:6, 9); those words state what God does with His people and why.
+- Rom 9:12-13 (SBLGNT): «οὐκ ἐξ ἔργων ἀλλ’ ἐκ τοῦ καλοῦντος, ἐρρέθη αὐτῇ ὅτι Ὁ μείζων δουλεύσει τῷ ἐλάσσονι· καθὼς γέγραπται· Τὸν Ἰακὼβ ἠγάπησα», "not from works but from him who calls, it was said to her, The elder will serve the younger; as it is written, Jacob I loved", from Mal 1:2 (WLC): «אָהַבְתִּי אֶתְכֶם אָמַר יְהוָה ... וָאֹהַב אֶת־יַעֲקֹב», "I have loved you, says YHWH ... and I loved Jacob".
+- Rom 10:21 (SBLGNT): «πρὸς δὲ τὸν Ἰσραὴλ λέγει· Ὅλην τὴν ἡμέραν ἐξεπέτασα τὰς χεῖράς μου πρὸς λαὸν ἀπειθοῦντα», "but to Israel he says, All the day I stretched out my hands to a disobedient people" (Isa 65:2).
+- Rom 11:26-27 (SBLGNT): «καὶ αὕτη αὐτοῖς ἡ παρ’ ἐμοῦ διαθήκη, ὅταν ἀφέλωμαι τὰς ἁμαρτίας αὐτῶν», "and this is my covenant with them, when I take away their sins", from Isa 59:21 (WLC): «וַאֲנִי זֹאת בְּרִיתִי אוֹתָם אָמַר יְהוָה», "and as for me, this is my covenant with them, says YHWH".
+Reason: The concept is whether God's own word has failed (Rom 9:6), that is, God's faithfulness in His dealings with His people, and at each step Paul answers in God's own first-person words, which give the reasons of His acts in Himself: His calling and not works, His love of Jacob, the remnant He keeps for Himself, His outstretched hands and His covenant (readings 2, 3 and 4).
 
 ### U0778. A shadow of things to come, but the body is Christ's (σκιὰ τῶν μελλόντων, τὸ δὲ σῶμα τοῦ Χριστοῦ)
 
@@ -318,27 +299,18 @@ Reason: The concept is a name that declares who God is with His people, given in
 
 ### U0786. Out of Egypt have I called my son (Ἐξ Αἰγύπτου ἐκάλεσα τὸν υἱόν μου): Jesus as Israel
 
-Selected.
-Passages:
-- Matt 2:15 (SBLGNT): «ἵνα πληρωθῇ τὸ ῥηθὲν ὑπὸ κυρίου διὰ τοῦ προφήτου λέγοντος· Ἐξ Αἰγύπτου ἐκάλεσα τὸν υἱόν μου», "that what was spoken by the Lord through the prophet might be fulfilled, saying, Out of Egypt I called my son".
-- Hos 11:1 (WLC): «כִּי נַעַר יִשְׂרָאֵל וָאֹהֲבֵהוּ וּמִמִּצְרַיִם קָרָאתִי לִבְנִי», "When Israel was a child I loved him, and out of Egypt I called my son".
-Reason: The name of the concept is God's own word, which Matthew calls spoken by the Lord, and in Hosea it states why He acted: He loved Israel and called His son out of Egypt; the temptation answers from Deut 6-8 are Moses' words and are not the ground of the selection.
+Not selected.
+Reason: The concept is the correspondence the evangelist draws between Jesus and Israel (Matt 2:15; 4:1-10), in which God's word of Hos 11:1 is cited as the first of the fulfilments and the temptation answers are Moses' words, so that God's declaration grounds the concept but is not what it is about (reading 3).
 
 ### U0787. My servant (ὁ παῖς μου), who took our weaknesses and will proclaim justice to the nations
 
-Selected.
-Passages:
-- Matt 12:18 (SBLGNT): «Ἰδοὺ ὁ παῖς μου ὃν ᾑρέτισα, ὁ ἀγαπητός μου εἰς ὃν εὐδόκησεν ἡ ψυχή μου· θήσω τὸ πνεῦμά μου ἐπ’ αὐτόν, καὶ κρίσιν τοῖς ἔθνεσιν ἀπαγγελεῖ», "Behold my servant whom I chose, my beloved in whom my soul is well pleased; I will put my Spirit upon him, and he will proclaim justice to the nations".
-- Isa 42:1 (WLC): «הֵן עַבְדִּי אֶתְמָךְ־בּוֹ בְּחִירִי רָצְתָה נַפְשִׁי נָתַתִּי רוּחִי עָלָיו מִשְׁפָּט לַגּוֹיִם יוֹצִיא», "Behold my servant, whom I uphold, my chosen, in whom my soul delights; I have put my Spirit upon him; he will bring forth justice to the nations".
-Reason: The concept is named and chiefly stated in God's own declaration of His servant, in which He says whom He has chosen, what He does for him and why (Isa 42:1-4, cited in Matt 12:18-21, with the words of the voice at the baptism); Matt 8:17 cites Isa 53:4, which is not God's speech, and is not the ground of the selection.
+Not selected.
+Reason: The concept is the servant and his work as Matthew identifies him in Jesus (Matt 8:17; 12:18-21); God's words of Isa 42:1-4 and of the baptism voice declare whom He has chosen and set His Spirit on, an office announced in God's words, and Isa 53:4 is not God's speech, so the concept is not a declaration of who God is or why He acts (reading 3).
 
 ### U0788. The Son of Man is handed over (ὁ υἱὸς τοῦ ἀνθρώπου παραδίδοται); handing over (παραδίδωμι)
 
-Undecided.
-Passages:
-- Matt 26:24 (SBLGNT): «ὁ μὲν υἱὸς τοῦ ἀνθρώπου ὑπάγει καθὼς γέγραπται περὶ αὐτοῦ, οὐαὶ δὲ τῷ ἀνθρώπῳ ἐκείνῳ δι’ οὗ ὁ υἱὸς τοῦ ἀνθρώπου παραδίδοται», "the Son of Man goes as it is written of him, but woe to that man through whom the Son of Man is handed over".
-- Mark 9:31 (SBLGNT): «Ὁ υἱὸς τοῦ ἀνθρώπου παραδίδοται εἰς χεῖρας ἀνθρώπων, καὶ ἀποκτενοῦσιν αὐτόν», "The Son of Man is handed over into the hands of men, and they will kill him".
-Reason: For selection: the passages are Jesus' own words to his disciples, which the text presents as God speaking to His people (Heb 1:1-2), and "as it is written of him" sets the handing over within God's purpose. Against: the words announce what men will do to the Son of Man rather than declare who God is or why He acts, and whether God is the agent of the passive is handed on (Mark.P3.H-09), so that the reason of God's acting is not stated in them.
+Not selected.
+Reason: Jesus' words announce what men will do to the Son of Man (Mark 9:31; Matt 26:24), and do not state who God is or why He acts; whether God is the agent of the passive is handed on (Mark.P3.H-09).
 
 ### U0790. My bonds in Christ (οἱ δεσμοί μου ἐν Χριστῷ): imprisonment for Christ and the gospel, and the gospel's advance through it
 
@@ -377,11 +349,8 @@ Reason: The passages are Paul's exhortation on the heavenly citizenship (Phil 1:
 
 ### U0798. The unity of the Spirit: one body, one Spirit, one Lord, one God and Father of all; that they may be one
 
-Undecided.
-Passages:
-- John 10:16 (SBLGNT): «κἀκεῖνα δεῖ με ἀγαγεῖν, καὶ τῆς φωνῆς μου ἀκούσουσιν, καὶ γενήσονται μία ποίμνη, εἷς ποιμήν», "those also I must bring, and they will hear my voice, and they shall become one flock, one shepherd".
-- John 17:21 (SBLGNT): «ἵνα πάντες ἓν ὦσιν, καθὼς σύ, πάτερ, ἐν ἐμοὶ κἀγὼ ἐν σοί ... ἵνα ὁ κόσμος πιστεύῃ ὅτι σύ με ἀπέστειλας», "that they may all be one, as you, Father, are in me and I in you ... that the world may believe that you sent me".
-Reason: For selection: the John part of the unit is Jesus' own words declaring why he acts (he must bring the other sheep into one flock) and stating the oneness of Father and Son, words the text presents as God's (John 12:49). Against: John 17 is a prayer addressed to the Father, not words spoken to the people, and the centre of the unit as named, the unity of the Spirit kept by believers (Eph 4:3-6; Phil 1:27; 2:2), is the apostle's exhortation.
+Not selected.
+Reason: The centre of the concept is the apostle's exhortation to keep the unity of the Spirit (Eph 4:1-6; Phil 1:27; 2:2), words of a man to the church; Jesus' words of John 10:16 and his prayer of John 17:21 bear on it only at its edge (reading 3).
 
 ### U0800. God the Father (ὁ θεὸς καὶ πατήρ): the Father of our Lord Jesus Christ, out of whom every fatherhood is named
 
@@ -394,7 +363,7 @@ Selected.
 Passages:
 - Matt 6:6 (SBLGNT): «καὶ ὁ πατήρ σου ὁ βλέπων ἐν τῷ κρυπτῷ ἀποδώσει σοι», "and your Father who sees in secret will repay you"; Matt 6:32: «οἶδεν γὰρ ὁ πατὴρ ὑμῶν ὁ οὐράνιος ὅτι χρῄζετε τούτων ἁπάντων», "for your heavenly Father knows that you need all these things"; Matt 10:29: «καὶ ἓν ἐξ αὐτῶν οὐ πεσεῖται ἐπὶ τὴν γῆν ἄνευ τοῦ πατρὸς ὑμῶν», "and not one of them will fall to the earth without your Father": Jesus' words to the disciples and the crowds.
 - Jer 23:24 (WLC): «אִם־יִסָּתֵר אִישׁ בַּמִּסְתָּרִים וַאֲנִי לֹא־אֶרְאֶנּוּ נְאֻם־יְהוָה», "Can a man hide himself in hiding places and I not see him? declares YHWH" (named in Matt.P3.concept.27).
-Reason: The passages are Jesus' words spoken directly to the people, declaring who the Father is (the one who sees in secret and knows their need) and why He acts (He repays), in the sense of God's own declaration that no one hides from His sight (Jer 23:24); the selection reads Jesus' words as God's speaking to His people (Heb 1:1-2), as the notes record.
+Reason: The passages are Jesus' words spoken directly to the people, declaring who the Father is (the one who sees in secret and knows their need) and why He acts (He repays), in the sense of God's own declaration that no one hides from His sight (Jer 23:24); Jesus' words are counted among God's own statements (reading 1), and the Father's care they declare is what the concept itself is about (reading 3).
 
 ### U0802. The whole armour of God (ἡ πανοπλία τοῦ θεοῦ)
 
@@ -403,11 +372,12 @@ Reason: The passage is Paul's command to put on God's armour (Eph 6:10-18), and 
 
 ### U0803. To the praise of his glory (εἰς ἔπαινον δόξης αὐτοῦ): the glory of God the Father as the end of all
 
-Undecided.
+Selected.
 Passages:
-- Eph 1:12 (SBLGNT): «εἰς τὸ εἶναι ἡμᾶς εἰς ἔπαινον δόξης αὐτοῦ», "that we should be to the praise of his glory" (with 1:6, 14).
-- Isa 43:7 (WLC): «כֹּל הַנִּקְרָא בִשְׁמִי וְלִכְבוֹדִי בְּרָאתִיו», "everyone called by my name, whom I created for my glory"; Isa 48:11 (WLC): «לְמַעֲנִי לְמַעֲנִי אֶעֱשֶׂה ... וּכְבוֹדִי לְאַחֵר לֹא־אֶתֵּן», "for my own sake, for my own sake I act ... and my glory I will not give to another" (named in Eph.P3.C033).
-Reason: For selection: the concept is exactly why God acts, His glory as the end of all His acts, and the Ephesians record names the places where God Himself declares that He created and acts for His glory (Isa 43:7, 21; 48:11). Against: the concept's own passages are Paul's refrains and doxologies, words about God and to God, and the Isaiah places are named only as other Scripture, with no link shown between their wording and Paul's.
+- Isa 43:7 (WLC): «כֹּל הַנִּקְרָא בִשְׁמִי וְלִכְבוֹדִי בְּרָאתִיו יְצַרְתִּיו אַף־עֲשִׂיתִיו», "everyone called by my name, and for my glory I created him, I formed him, yes, I made him"; Isa 43:21 (WLC): «עַם־זוּ יָצַרְתִּי לִי תְּהִלָּתִי יְסַפֵּרוּ», "this people I formed for myself; they shall recount my praise".
+- Isa 48:9, 11 (WLC): «לְמַעַן שְׁמִי אַאֲרִיךְ אַפִּי ... לְמַעֲנִי לְמַעֲנִי אֶעֱשֶׂה ... וּכְבוֹדִי לְאַחֵר לֹא־אֶתֵּן», "for the sake of my name I defer my anger ... for my own sake, for my own sake I act ... and my glory I will not give to another" (Isa 43:7, 21; 48:11 cited by Eph.P3.C033).
+- Eph 1:12 (SBLGNT): «εἰς τὸ εἶναι ἡμᾶς εἰς ἔπαινον δόξης αὐτοῦ», "that we should be to the praise of his glory" (with 1:6, 14; Phil 1:11; 2:11).
+Reason: The concept is exactly the reason that lies in God Himself for all His acts, His glory, and the passages its Ephesians record cites are God's own declarations that He created His people for His glory and acts for His own sake and His name's sake (Isa 43:7, 21; 48:9-11); Paul's refrains and doxologies are words about God and do not bear the selection (readings 2, 3 and 5).
 
 ### U0804. Buried with him, raised with him, made alive with him, seated with him (συνετάφημεν ... συνηγέρθητε ... συνεζωοποίησεν ... συνεκάθισεν); if we died with him we shall live with him, if we endure we shall reign with him
 
@@ -416,11 +386,8 @@ Reason: The passages are the apostles' teaching on union with Christ in death an
 
 ### U0923. A kingdom and priests to God (βασιλεία, ἱερεῖς): the reign of the redeemed
 
-Selected.
-Passages:
-- Exod 19:5-6 (WLC): «וִהְיִיתֶם לִי סְגֻלָּה מִכָּל־הָעַמִּים כִּי־לִי כָּל־הָאָרֶץ וְאַתֶּם תִּהְיוּ־לִי מַמְלֶכֶת כֹּהֲנִים וְגוֹי קָדוֹשׁ אֵלֶּה הַדְּבָרִים אֲשֶׁר תְּדַבֵּר אֶל־בְּנֵי יִשְׂרָאֵל», "and you shall be to me a treasured possession among all the peoples, for all the earth is mine, and you shall be to me a kingdom of priests and a holy nation; these are the words you shall speak to the sons of Israel" (taken up in Rev 1:6; 5:10, d11, section 30).
-- Rev 3:21 (SBLGNT): «ὁ νικῶν δώσω αὐτῷ καθίσαι μετ’ ἐμοῦ ἐν τῷ θρόνῳ μου, ὡς κἀγὼ ἐνίκησα καὶ ἐκάθισα μετὰ τοῦ πατρός μου ἐν τῷ θρόνῳ αὐτοῦ», "the one who conquers, I will grant him to sit with me on my throne, as I also conquered and sat with my Father on his throne"; Rev 2:26, 28: «δώσω αὐτῷ ἐξουσίαν ἐπὶ τῶν ἐθνῶν ... ὡς κἀγὼ εἴληφα παρὰ τοῦ πατρός μου», "I will give him authority over the nations ... as I also have received from my Father".
-Reason: The title the concept takes up is God's own word to the people at Sinai, in which He states what He makes them and why ("for all the earth is mine"), and the reign it holds is promised in the risen Christ's own words to the churches, which state what He will give and on what ground; the doxology and songs of Rev 1:6 and 5:9-10 are not God's speech, and the open question of a placement beneath U0128 does not bear on the selection.
+Not selected.
+Reason: God's word at Sinai (Exod 19:5-6) announces an office, a kingdom of priests, and the risen Christ's words to the churches (Rev 2:26-28; 3:21) promise the reign; the concept is that office and reign, which those words ground, and the doxology and songs of Rev 1:6 and 5:9-10 are not God's speech (readings 3 and 4).
 
 ### U0805. We are the circumcision (ἡμεῖς γάρ ἐσμεν ἡ περιτομή): a circumcision not made with hands (περιτομὴ ἀχειροποίητος)
 
@@ -459,11 +426,8 @@ Reason: The passages are Paul's account of counting gain as loss (Phil 3:7-8), n
 
 ### U0813. Whose names are in the book of life (ὧν τὰ ὀνόματα ἐν βίβλῳ ζωῆς)
 
-Selected.
-Passages:
-- Exod 32:33 (WLC): «וַיֹּאמֶר יְהוָה אֶל־מֹשֶׁה מִי אֲשֶׁר חָטָא־לִי אֶמְחֶנּוּ מִסִּפְרִי», "And YHWH said to Moses, Whoever has sinned against me, him I will blot out of my book".
-- Rev 3:5 (SBLGNT): «καὶ οὐ μὴ ἐξαλείψω τὸ ὄνομα αὐτοῦ ἐκ τῆς βίβλου τῆς ζωῆς, καὶ ὁμολογήσω τὸ ὄνομα αὐτοῦ ἐνώπιον τοῦ πατρός μου», "and I will not blot his name out of the book of life, and I will confess his name before my Father".
-Reason: Exod 32:33 and Rev 3:5, named as passages of the concept (d11, section 34), are God's own word to Moses and the risen Christ's word to the church, each stating on what ground He keeps or blots a name from His book; Phil 4:3 itself is Paul's word and states the idea only once.
+Not selected.
+Reason: God's word to Moses (Exod 32:33) and the risen Christ's word to the church (Rev 3:5) are a sentence and a promise concerning the book of life, which ground the concept but do not declare who God is or why He acts, and Phil 4:3 is Paul's word (readings 3 and 4).
 
 ### U0814. The enemies of the cross of Christ (οἱ ἐχθροὶ τοῦ σταυροῦ τοῦ Χριστοῦ)
 
