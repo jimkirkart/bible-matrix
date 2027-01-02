@@ -65,8 +65,58 @@ Not counted by themselves (observations, with hand-ons where the matter is open)
 - a claim of descent with no act of God named (John 8:33, 37; Rom 11:1; 2 Cor 11:22);
 - the levirate law in the word שֵׁם (Deut 25:5-7; Ruth 4:10).
 
-## Progress
+**Stage 3, the record and the queue.**
+- Written: `record.md`, with 13 sections and 74 passages.
+  - By test:
+    - test 1: 62 (3 of them blessings over the chosen line);
+    - tests 1 and 2 together: 4;
+    - test 2: 2;
+    - test 3: 5;
+    - test 4: 1.
+  - By place:
+    - 29 in Genesis, all held by Gen.P3.C.008;
+    - 3 in Galatians;
+    - 42 in 18 other books.
+- Queue: 45 concept links, one on every counted passage that no merged record holds (the 42 outside, and Gal 3:16, 19, 29, since Gal.P3.K014 is merged in U0557). No link addition.
+- Checks:
+  - Every span was checked against plain.md and every pid range against matrix.md: 0 misses.
+  - The quotations in the record (266) and the hand-ons (53) were checked against plain.md and the printed Rahlfs, Swete, Apocrypha, Targum, OSHB and apparatus lines (scratch file lxxq015.txt): 0 unmatched.
+- The pull before pushing conflicted in ten queue files (1-2 Chr, Acts, Exod, Ezek, Isa, Jer, Neh, Ps, Rev). I kept every line from both sides. I checked that no upstream line was lost and that every line parses. 45 U0015 lines stand after the rebase.
+- No existing queue line was changed.
 
-- Stage 1 done (signatures Ruth, Gal). Notes begun.
-- Stage 2: reading done; the list of counted passages is in /home/user/scratch/study-07/p015.py.
-- Stages 3 and 4 (record, queue, hand-ons) follow.
+**Stage 4, the hand-ons.** `handed-on.jsonl` holds U0015.H1 to H7 (record section 13).
+
+## Decisions taken in the study, and why
+
+- **Gen 7:3 and 19:32, 34.** The merged record holds them, but they fail my tests (not the line; no act of God; not set against the chosen seed). I did not count them, queued no change to the record, and handed the matter on (H4). I did not close it.
+- **Gen 16:10.** The entry's Includes names it, so I counted it (test 1, God multiplies). Its own exclusion of lines not chosen bears on it, so I handed it on (H4).
+- **Gen 48:11.** Counted on the reading that God's showing Jacob the seed is his giving it. The reading is recorded in H4.
+- **Outside Genesis and Galatians.** I counted every passage that meets the tests, queued a link on each, and made each stand or fall with H1. U0014 and U0020 already queued links on many of the same verses; I changed none of their lines.
+- **Galatians.** D01-09 names Gal.P3.K014 "also" in this unit but keeps it in U0557. I read the review's rule (a concept link for every counted passage that no merged record holds) as applying, queued the three links, and handed the question on (H3).
+- **David's seed.** Left to U0025, with Jer 33:26 counted because it names the seed of Abraham, Isaac and Jacob (H5).
+- **Deut 30:6, Isa 45:25 and Heb 2:16.** Not counted, because their verbs are not among those of test 1 as stated before counting. They are recorded as observations and named in H1.
+- **Rev 12:17.** Counted by test 2, as the woman's seed set against the serpent of old (12:9), the relation Gen 3:15 states. The link Rev.12.17a>L0 → Gen 3:15 holds. Whether it takes up 3:15 as one seed or many is H2.
+- **Links.** I queued none. Every take-up of the promise is linked and holds, except:
+  - Josh 24:3: no link, and no wording shared beyond the word;
+  - Isa 41:8: no earlier text to link;
+  - Gen 4:25 → 3:15, left to H2;
+  - Rom 16:20 → Gen 3:15, removed by the Romans reading, which I accept.
+  - A queue line of U0014 asks to close the mark of Luke.1.51a>L1, which Luke's record has removed; I noted this in section 7 and changed nothing.
+- **Sources.**
+  - I downloaded Onkelos Gen 3 and Pseudo-Jonathan Gen 3 (Sefaria), Irenaeus Against Heresies 3.23 and 5.21, and Justin Dialogue 89-108 (New Advent), and entered them in INDEX.md. I read each INDEX entry again after ten seconds.
+  - The Onkelos English (Metsudah, CC-BY-NC) is modern and not quoted.
+  - There is no Qumran edition in the library, and the Göttingen Genesis is not held: both are marked "citation needed".
+  - I read no Josephus or Philo for this unit.
+  - The library index was rewritten in sorted order when I added the two Sefaria rows. The sort key was the address, as the index's own rule states. I added the three New Advent rows by insertion only.
+- **No tool or permission check refused any action.**
+
+## Related waiting concepts
+
+- **U0412** (Permanence pledged by the order of creation: Israel, David and the Levites), waiting, is the nearest. My passages 52 and 53 are its core: Jer 31:35-37 («גַּם זֶרַע יִשְׂרָאֵל יִשְׁבְּתוּ מִהְיוֹת גּוֹי») and Jer 33:23-26, with 33:20-22. I read them closely with their Ketiv and Qere and their absence from Rahlfs (Jer 40:14-26, and Rahlfs' «τὸ γένος Ισραηλ» at 38:35-37).
+- **U0547** (the inheritance and the heirs according to promise) meets this study at Gal 3:29 «κατ’ ἐπαγγελίαν κληρονόμοι» and Rom 4:13.
+- **U0777** (Israel: God's word has not failed) meets it at Rom 9:6-9 and 9:29 (Isa 1:9, «σπέρμα» for «שָׂרִיד»).
+- **U0016 and U0557** are not in the order of studies; they meet this study at H6 and H3.
+
+## Prayer at the close
+
+I prayed in secret, giving thanks to the Father for his faithfulness to the seed he promised, and asked that what is rightly read here serve his church, that what is wrongly read be corrected, and that his name be hallowed, in the name of Jesus.
