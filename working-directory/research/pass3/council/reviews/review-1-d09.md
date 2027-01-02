@@ -64,3 +64,32 @@ U0052.H1-H8 are sound. H1 (Books field) is well founded: Neh 9:17, 31 are alread
 Corrections: 1. Readings added: 0. Register entries: 1.
 
 ---
+## U0535. One Lawgiver and Judge (εἷς ἐστιν νομοθέτης καὶ κριτής)
+
+**What was read.** The record (sections 1-13), `notes-s-U0535.md`, `handed-on.jsonl` (HO-U0535-01 to 04), the entry (concept-list.md 4.3.2.5) and the 8 lines of the phase "concept study U0535" in the queues of James, Leviticus, Psalms, Isaiah and Romans. In the original, all 36 passages in context (Exod 20:1-22; Deut 1:15-17; 5:4-22; 32:35-43; Ps 50; 75; 94; 1 Sam 2:6-10; Mic 4:1-3; Isa 2:2-4; 10:1; 33:13-24; 37:35-36; 42:1-4; 45:21-23; 51:4-5; 2 Chr 19:5-7; Neh 9:13-14; Jas 2:1-13; 4:1-17; 5:1-12; Luke 6:36-42; 12:4-5; Gal 3:19-21; Heb 10:28-31; 12:18-29; 1 Cor 4:1-5; Rom 2:1-16; 14:1-13; Matt 7:1-5; 10:28; 12:17-21; John 5:21-30; 8:15-16, 50; 12:47-50; Acts 10:42; 17:30-31), and the passages set aside in section 9 (Gen 18:25; Judg 11:27; 1 Sam 24:13, 16; 2 Kgs 5:7; Ps 101:5; Exod 18:15-16; Lev 19:15-18; Ps 119:102-104). In Rahlfs: Deut 5:17-18; 32:39; Ps 9:21; 49:6, 20; 118:104; Isa 33:22; 42:4; and every place of νομοθέτης, νομοθετέω and καταλαλέω in the CCAT files (the lemma columns). The SBLGNT apparatus of Jas 4:12 and Rom 14:4, 10 (library copies). The James links the record names.
+
+Of 156 quotations, every span stands in the text as quoted, except the Qere form «מְלָשְׁנִי» of Ps 101:5, where the text writes the Kethiv «מלושני» (the record does not say that it quotes the Qere; not a fault of sense), and the bracketed form «εἷς ἐστιν (ὁ) νομοθέτης», which states the variant. The variants of Jas 4:12 and Rom 14:4, 10 are as the apparatus gives them. Rahlfs Deut 5:17-18 has «οὐ μοιχεύσεις» before «οὐ φονεύσεις», as the record says. νομοθέτης stands in the Greek Old Testament only at Ps 9:21, and καταλαλέω with ἀδελφός only at Ps 49:20, as the record says. The record keeps what the first hearers could understand apart from later disclosure in each passage (for example Isa 42:1-4, "they could not know who the servant is from this passage"). Its claims from outside Scripture (Josephus, Philo, BDB, the date of 4 Maccabees) are sourced from the library or marked "citation needed". Its proposed links (Jas 4:11-12 → Ps 50:20, 6; Jas 4:12 → Lev 19:15) point from the later text to the earlier and name words at both ends, and are marked possible and handed on. Its queued lines are sound, but for the one corrected below.
+
+### Plainly wrong (corrected)
+
+1. **Section 3, the order of writing.** The record says its passages follow "the reference's sequence", and it sets Deuteronomy (position 7) before the Psalms (position 4). A note of correction gives the order; the numbering is kept because the queue, the handed-on matters and the sections cite it. No link depends on it.
+2. **Section 6, νομοθετέω.** The list of places in the Greek Old Testament omitted Rahlfs Ps 118:104 «ὅτι σὺ ἐνομοθέτησάς μοι», a clause with no counterpart in the Hebrew of Ps 119:104. Without it the record's statement that the verb "renders the Hiphil of ירה" reads as true of every place. Added, with the earlier wording kept. The queued line on Jas.4.11a that qualifies the note of Jas.P3.link.a3 lists 118:104 among the places where the Greek renders ירה or מוֹרֶה. One line was appended to `james/queue.jsonl` correcting that.
+3. **Passage 31, Matt 12:21 and Isa 42:4.** The record said that Matthew's line "agrees with Rahlfs Isa 42:4 «ἐπὶ τῷ ὀνόματι αὐτοῦ ἔθνη ἐλπιοῦσιν»". Matthew reads «καὶ τῷ ὀνόματι αὐτοῦ ἔθνη ἐλπιοῦσιν», without «ἐπί». The note now states that the two agree in the noun and differ by «ἐπί». Nothing is queued on Matthew by this study, and nothing needed to be queued.
+
+### Left open by the text (readings added)
+
+1. **(f) Which law is spoken against and judged in Jas 4:11.** Passage 19 reads it as the law of love of the neighbour (2:8). The text also allows the whole law of its one speaker (2:10-11 with 4:12) and the command against going about as a slanderer (Lev 19:16, beside 19:15). Added, with the support for each.
+
+### Other findings (register)
+
+1. **rv1-d09-003** (for the list). Whether the passages that disclose who the Judge is (Isa 42:1-4 with Matt 12:18-21; John 5:22-30; 8:15-16, 50; 12:47-50; Acts 10:42; 17:30-31), and Luke 6:37-42, belong to U0535. They meet none of the study's own four tests, and they are the centre of U0217 and U0787.
+
+### Handed-on matters
+
+HO-U0535-01 to 04 are sound. HO-U0535-01 rightly reopens the removed link Jas.4.11a>L3, because the James analyst compared Jas 4:11 with the Hebrew of Lev 19:16, and the Greek of Lev 19:15 («κρινεῖς τὸν πλησίον σου») has words of Jas 4:12. HO-U0535-02 rests on a collocation that is unique in the Greek Old Testament. HO-U0535-03 rightly leaves the direction to the council, because James, Romans and Matthew overlap in the reference. HO-U0535-04 carries the entry's own open placement. None is repeated in the register.
+
+### Count for U0535
+
+Corrections: 3. Readings added: 1. Register entries: 1.
+
+---
