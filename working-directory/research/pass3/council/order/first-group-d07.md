@@ -336,3 +336,111 @@ Reason: The passages are Esther's narrative and the king's letter as the narrato
 
 Not selected.
 Reason: The passages are Esther's narrative of the Jews' mourning and joy (Esth 4:1-3, 16; 8:16-17; 9:17-22), not God's word.
+
+### U0494. The decree of destruction against the Jews
+
+Not selected.
+Reason: The passages are Esther's narrative of Haman's plan and decree and of Esther's plea (Esth 3:6-15; 7:4; 8:3-13), not God's word.
+
+### U0495. Relief and deliverance for the Jews
+
+Not selected.
+Reason: The passages are Mordecai's words, Esther's plea and the narrative (Esth 4:14; 7:3-4; 8:11; 9:16), which leave the source of deliverance unnamed and hold no word of God.
+
+### U0496. Rest from enemies
+
+Not selected.
+Reason: The rest is narrated in Esther (Esth 9:16-18, 22), which names no giver and holds no word of God.
+
+### U0497. The days of Purim remembered in every generation
+
+Not selected.
+Reason: The passages are the narrative and the letters of Mordecai and Esther (Esth 9:20-32), not God's word.
+
+### U0498. The writing that cannot be revoked
+
+Not selected.
+Reason: The passages are the words of the king's counsellors, of the king and of the narrator about the law of Persia and Media (Esth 1:19; 8:8; 9:27-28), not God's word.
+
+### U0499. Mordecai of Kish and Haman the Agagite
+
+Not selected.
+Reason: The passages are Esther's genealogies and narrative (Esth 1:19; 2:5; 3:1; 9:10, 15-16), not God's word.
+
+### U0500. Those who joined themselves to the Jews
+
+Not selected.
+Reason: The two passages are Esther's narrative (Esth 8:17; 9:27), not God's word.
+
+### U0501. Favour at a foreign court
+
+Not selected.
+Reason: The passages are Esther's narrative of favour won at the court (Esth 2:9, 15, 17; 5:2; 8:2), with no giver named and no word of God.
+
+### U0502. Honour and greatness given by the king
+
+Not selected.
+Reason: The passages are Esther's narrative of the king's honour (Esth 1:4; 3:1; 6:3-11; 10:2-3), not God's word.
+
+### U0503. Keeping silent and speaking at such a time
+
+Not selected.
+Reason: The passages are Mordecai's and Esther's words (Esth 4:14; 7:4), not God's word.
+
+### U0504. Esther's people and kindred
+
+Not selected.
+Reason: The passages are Esther's narrative and her plea (Esth 2:10, 20; 4:8; 7:3-4; 8:6), not God's word.
+
+### U0505. The record written before the king
+
+Not selected.
+Reason: The passages are Esther's narrative of the royal chronicles (Esth 2:23; 6:1-2; 10:2), not God's word.
+
+### U0506. Faithfulness to covenant and its betrayal (bāḡaḏ)
+
+Undecided.
+Passages: Mal 2:10 «הֲלוֹא אָב אֶחָד לְכֻלָּנוּ הֲלוֹא אֵל אֶחָד בְּרָאָנוּ מַדּוּעַ נִבְגַּד אִישׁ בְּאָחִיו לְחַלֵּל בְּרִית אֲבֹתֵינוּ», "have we not all one father? Has not one God created us? Why do we deal treacherously each against his brother, profaning the covenant of our fathers?"; Mal 2:16 «כִּי־שָׂנֵא שַׁלַּח אָמַר יְהוָה אֱלֹהֵי יִשְׂרָאֵל ... אָמַר יְהוָה צְבָאוֹת וְנִשְׁמַרְתֶּם בְּרוּחֲכֶם וְלֹא תִבְגֹּדוּ», "for he hates sending away, says YHWH the God of Israel ... says YHWH of hosts; so guard yourselves in your spirit and do not deal treacherously".
+Reason: For selection, the passage closes twice under "says YHWH", and the charge and the command not to betray are YHWH's word to the people, with a statement of what He hates (2:16); against it, the disputation of 2:10-15 is spoken in the prophet's voice ("our fathers", "us") and speaks of YHWH in the third person, and the hard text of 2:15-16 leaves the subject of "hates" open.
+
+### U0507. The covenant with Levi, the covenant of the priesthood, and its purity
+
+Selected.
+Passages: Mal 2:4-5 «וִידַעְתֶּם כִּי שִׁלַּחְתִּי אֲלֵיכֶם אֵת הַמִּצְוָה הַזֹּאת לִהְיוֹת בְּרִיתִי אֶת־לֵוִי אָמַר יְהוָה צְבָאוֹת בְּרִיתִי הָיְתָה אִתּוֹ הַחַיִּים וְהַשָּׁלוֹם», "and you shall know that I have sent this command to you, that my covenant with Levi may be, says YHWH of hosts; my covenant was with him, of life and of peace"; Mal 2:8-9 «שִׁחַתֶּם בְּרִית הַלֵּוִי אָמַר יְהוָה צְבָאוֹת וְגַם־אֲנִי נָתַתִּי אֶתְכֶם נִבְזִים וּשְׁפָלִים ... כְּפִי אֲשֶׁר אֵינְכֶם שֹׁמְרִים אֶת־דְּרָכַי», "you have corrupted the covenant of Levi, says YHWH of hosts, and I too have made you despised and low ... because you do not keep my ways".
+Reason: The concept is named and defined by YHWH's own word, which declares His covenant with Levi, states the purpose of His command and gives the priests' corruption as the ground of His act; the Nehemiah half (Neh 7:64; 12:30; 13:28-30) is narrative and prayer and does not by itself meet the test.
+
+### U0508. Marriage as covenant, with YHWH as witness
+
+Undecided.
+Passages: Mal 2:14 «עַל כִּי־יְהוָה הֵעִיד בֵּינְךָ וּבֵין אֵשֶׁת נְעוּרֶיךָ אֲשֶׁר אַתָּה בָּגַדְתָּה בָּהּ וְהִיא חֲבֶרְתְּךָ וְאֵשֶׁת בְּרִיתֶךָ», "because YHWH has been witness between you and the wife of your youth, against whom you have dealt treacherously, though she is your companion and the wife of your covenant"; Mal 2:16 «כִּי־שָׂנֵא שַׁלַּח אָמַר יְהוָה אֱלֹהֵי יִשְׂרָאֵל», "for he hates sending away, says YHWH the God of Israel".
+Reason: For selection, the charge is framed as YHWH's word (2:16 "says YHWH") and states why He no longer regards the offering (2:13-14); against it, 2:13-15 speaks of YHWH in the third person, in the prophet's disputation, and the words declare the marriage bond and its betrayal more than who YHWH is.
+
+### U0509. The justice of God questioned and answered
+
+Selected.
+Passages: Mal 2:17-3:1 «אַיֵּה אֱלֹהֵי הַמִּשְׁפָּט הִנְנִי שֹׁלֵחַ מַלְאָכִי ... אָמַר יְהוָה צְבָאוֹת», "where is the God of judgement? Behold, I am sending my messenger ... says YHWH of hosts"; Mal 3:5 «וְקָרַבְתִּי אֲלֵיכֶם לַמִּשְׁפָּט», "and I will draw near to you for judgement"; Mal 3:19 «כִּי־הִנֵּה הַיּוֹם בָּא בֹּעֵר כַּתַּנּוּר ... אָמַר יְהוָה צְבָאוֹת», "for behold, the day is coming, burning like an oven ... says YHWH of hosts".
+Reason: The complaint is answered twice in YHWH's own word, in which He declares that He is coming to judge and what His day will do.
+
+### U0510. The messenger sent before YHWH
+
+Selected.
+Passages: Mal 3:1 «הִנְנִי שֹׁלֵחַ מַלְאָכִי וּפִנָּה־דֶרֶךְ לְפָנָי», "behold, I am sending my messenger, and he will clear the way before me"; Mal 3:23 «הִנֵּה אָנֹכִי שֹׁלֵחַ לָכֶם אֵת אֵלִיָּה הַנָּבִיא לִפְנֵי בּוֹא יוֹם יְהוָה», "behold, I am sending to you Elijah the prophet before the coming of the day of YHWH".
+Reason: The concept is YHWH's own first-person word declaring that He sends the messenger before His own coming; Mal 2:7 names the priest as messenger in YHWH's word as well.
+
+### U0511. Elijah sent before the day of YHWH, who comes first and restores: the turning of hearts, and the forerunner's fate
+
+Selected.
+Passages: Mal 3:23-24 «הִנֵּה אָנֹכִי שֹׁלֵחַ לָכֶם אֵת אֵלִיָּה הַנָּבִיא לִפְנֵי בּוֹא יוֹם יְהוָה הַגָּדוֹל וְהַנּוֹרָא וְהֵשִׁיב לֵב־אָבוֹת עַל־בָּנִים ... פֶּן־אָבוֹא וְהִכֵּיתִי אֶת־הָאָרֶץ חֵרֶם», "behold, I am sending to you Elijah the prophet before the coming of the great and fearful day of YHWH, and he will turn the heart of fathers to sons ... lest I come and strike the land with the ban".
+Reason: The Malachi half is YHWH's own word, which declares the sending and states its purpose, that He need not strike the land; the Mark half (Mark 1:2-8; 9:11-13) is narrative and Jesus' answer about Elijah, and the selection does not rest on it.
+
+### U0512. YHWH's unchangeableness
+
+Selected.
+Passages: Mal 3:6-7 «כִּי אֲנִי יְהוָה לֹא שָׁנִיתִי וְאַתֶּם בְּנֵי־יַעֲקֹב לֹא כְלִיתֶם ... שׁוּבוּ אֵלַי וְאָשׁוּבָה אֲלֵיכֶם אָמַר יְהוָה צְבָאוֹת», "for I am YHWH, I have not changed, and you, sons of Jacob, have not come to an end ... return to me and I will return to you, says YHWH of hosts".
+Reason: The concept is YHWH's declaration of Himself, "I am YHWH, I have not changed", given as the ground of Jacob's not being consumed.
+
+### U0513. The book of remembrance
+
+Undecided.
+Passages: Mal 3:16 «וַיַּקְשֵׁב יְהוָה וַיִּשְׁמָע וַיִּכָּתֵב סֵפֶר זִכָּרוֹן לְפָנָיו לְיִרְאֵי יְהוָה וּלְחֹשְׁבֵי שְׁמוֹ», "and YHWH gave heed and heard, and a book of remembrance was written before him for those who fear YHWH and who esteem his name"; Mal 3:17 «וְהָיוּ לִי אָמַר יְהוָה צְבָאוֹת לַיּוֹם אֲשֶׁר אֲנִי עֹשֶׂה סְגֻלָּה», "and they shall be mine, says YHWH of hosts, on the day that I am making, a treasured possession".
+Reason: For selection, the record is at once given its end in YHWH's own word, "they shall be mine" (3:17); against it, the passage that names the concept (3:16) is the narrator's, the one narrative verse of the book, and it tells what YHWH did rather than being His own statement.
