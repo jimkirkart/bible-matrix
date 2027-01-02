@@ -66,3 +66,85 @@ None needs the register.
 - **H-U0484-03 is sound as a matter**, but its statement about Swete is wrong (correction 2).
 
 **Count, U0484:** corrections 2; readings added 1; register entries 0.
+
+---
+
+## U0306. Harlotry as unfaithfulness to YHWH
+
+**What I read.**
+- The study: record.md, notes-s-U0306.md, handed-on.jsonl (U0306.M1-M3), and the 69 queue lines of phase "concept study U0306" in 20 books. I read all 12 of the (b) lines in full and the 57 concept-link lines in their form.
+- The entry: concept-list.md, 4.6.4.1.1, with the pointers at the parent U0356.
+- In the original (plain.md):
+  - Exod 34:14-16;
+  - Lev 17:7, 19:29 and 20:5-6;
+  - Num 5:19, 14:33, 15:39 and 25:1-3;
+  - Deut 23:19 and 31:16;
+  - Judg 2:17, 8:27 and 8:33;
+  - Ps 73:27 and 106:35-41;
+  - Hos 1:2, 2:4-19, 3:1-3, 4:10-18, 5:3-4, 6:10, 8:9-10 and 9:1;
+  - Mic 1:5-7 and 5:12;
+  - Isa 1:21, 23:15-18 and 57:3-8;
+  - Jer 2:20-25, 3:1-13, 4:30, 9:1 and 13:27;
+  - Ezek 6:9, 16:15-41, 20:30, 23 and 43:7-9;
+  - 2 Kgs 9:22; 1 Chr 5:25; 2 Chr 21:11-13;
+  - Jas 4:4; 1 Cor 6:18, 10:6-14; Matt 12:39; Mark 8:38; John 8:41; Rev 2:14 and 2:20-22.
+- In Rahlfs (CCAT), every Greek Old Testament quotation of the record:
+  - Exod 34:15-16;
+  - Num 15:39 and 25:1;
+  - Deut 23:18-19 and 31:16;
+  - 4 Kgdms 9:22;
+  - Hos 1:2, 2:6, 3:1, 4:12, 5:4, 8:9 and 9:1;
+  - Mic 1:7;
+  - Isa 23:17-18;
+  - Ezek 6:9 and 16:38;
+  - Wis 14:12; Sir 46:11.
+- The links: the Pass 3 `links.jsonl` of Isaiah, Revelation, Numbers, Micah, Judges, Hosea and 1 Corinthians, for every matrix link the record cites.
+
+**What holds.**
+- Every Hebrew and Greek New Testament quotation stands in the edition as quoted. I located each one, then read it in its verse.
+- Every Rahlfs quotation stands as quoted.
+- The count of 62 passage identifiers adds up by book, and the boundary of the concept is drawn by reading. Literal harlotry is set aside passage by passage, and the undecided cases (Jer 9:1, Hos 7:4, John 8:41) are left uncounted and open.
+- The claims of uniqueness hold:
+  - heart, eyes and «זָנָה אַחֲרֵי» only in Num 15:39 and Ezek 6:9 (Ezek 23:27 and Jer 3:2 have eyes and harlotry without the heart);
+  - "the land" as subject of «זָנָה» only in Lev 19:29 and Hos 1:2.
+- The first hearers and the later disclosure are kept apart, for example at Exod 34:15 and 1 Cor 10:6.
+- The outside readings (Targum) and the writings of the period are named, placed, linked and weighed as usage only.
+- The claims from outside sources are cited, or marked "citation needed" (BDB on תנה; the date of the Testaments).
+- The queued links point from the later text to the earlier: Ezek→Num, Judg→Deut, 1 Cor→Num.
+- One point of precision, which needs no change: section 7, no. 11 says "Rahlfs keeps the pairing in both places". Rahlfs Num 15:39 has «ὀπίσω τῶν διανοιῶν ὑμῶν» ("thoughts"), where Ezek 6:9 has «τῇ καρδίᾳ». So the pairing of inner and outer organ is kept, but not in the same word. The cross-language record should note this.
+
+### Plainly wrong (corrected)
+
+1. **Section 7, nos. 3 and 10, and section 2 (Rev 17): links cited as standing that the book analysts removed in Pass 3.**
+   - The study tested the Pass 2 matrix and did not read the Pass 3 `links.jsonl`, where:
+     - Isa.23.15a>L0 (Isa 23:18 → Deut 23:19) is removed and kept as an observation;
+     - Isa.57.3a>L1 (Isa 57 → Jer 2:20) is removed for its direction, the very fault the study found;
+     - Rev.17.1a>L2 (Rev 17:1 → Nah 3:4) is removed.
+   - Corrected in the record: each is marked as removed, with its source.
+   - Queued: isaiah Isa.57.3a, a line saying the check queued by the study has already been made.
+   - The study's own judgement that Isa 23:18 → Deut 23:19 holds disagrees with the Isaiah analyst. It is entered in the register (rv1-d08-001).
+   - U0306.M1 cites Rev.17.1a>L2 in its matter. The council should read it with this correction: Revelation's take-up of Nah 3:4 is now recorded at Rev 18, not at 17:1.
+2. **Section 4, timeline: Mic 5:12 listed among the promises that "YHWH will make the harlotry cease".**
+   - By the study's own reading (section 1; D1), which I confirm from the verse («וְהִכְרַתִּי פְסִילֶיךָ ... וְלֹא־תִשְׁתַּחֲוֶה עוֹד לְמַעֲשֵׂה יָדֶיךָ», with no word of the figure), Mic 5:12 is not a passage of this concept.
+   - Corrected in the record: it is related only, through Mic 1:7. No queue change is needed, because the study queued no concept link on Mic 5:12.
+
+### Left open by the text (readings added)
+
+1. **D10, 1 Cor 10:8 «μηδὲ πορνεύωμεν».**
+   - The study counts the verse as a take-up and gives it no divergent reading, while it gives one for the like case of Rev 2:20-22 (D6).
+   - The verse can be read as literal fornication, set beside idolatry as a second warning. Support:
+     - the two «μηδέ» clauses of 10:7-8;
+     - «φεύγετε τὴν πορνείαν» (6:18) beside «φεύγετε ἀπὸ τῆς εἰδωλολατρίας» (10:14).
+   - Added with both readings. Queued on 1Cor.10.6a.
+
+### Other findings (register)
+
+- rv1-d08-001: Isa 23:18 → Deut 23:19, link or observation.
+
+### Handed-on matters
+
+- **U0306.M1:** sound. One of its supports cites a removed link (see correction 1).
+- **U0306.M2:** sound. The passages it lists show the harlotry words used of alliances (Ezek 16:26), of injustice (Isa 1:21), of the soul (Lev 20:6), and of the heart and eyes (Num 15:39). Those uses are outside the entry's Description.
+- **U0306.M3:** sound. Its support from «מִתַּחַת» with Num 5:19 («תַּחַת אִישֵׁךְ») stands in the text.
+
+**Count, U0306:** corrections 2; readings added 1; register entries 1.

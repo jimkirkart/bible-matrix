@@ -172,7 +172,7 @@ Jeremiah read and left undecided: Jer 9:1 «כִּי כֻלָּם מְנָאֲפ
 New Testament read and not counted:
 - John 8:41 «Ἡμεῖς ἐκ πορνείας οὐ γεγεννήμεθα· ἕνα πατέρα ἔχομεν τὸν θεόν». Undecided (D7): (a) the hearers deny being "children of harlotry" in the sense of Hos 2:6 (Rahlfs «τέκνα πορνείας»), that is, idolaters, since they answer "we have one Father, God"; (b) a literal retort about birth. It is recorded as an observation and not counted.
 - Rev 9:20-21: the nations do not repent of their idols «οὔτε ἐκ τῆς πορνείας αὐτῶν». The harlotry stands beside idol worship, but it is that of the nations, and the text does not show whether it is literal. Related.
-- Rev 14:8; 17:1-19:3, the great harlot. Whether she is the unfaithful people depends on her identity, handed on in U0305 (U0305.M4). She is not counted here. Rev 17:2 takes up Isa 23:17 (matrix Rev.17.1a>L1) and Rev 17:1 takes up Nah 3:4 (Rev.17.1a>L2). Both of those are the harlotry of foreign cities, which bears on M1.
+- Rev 14:8; 17:1-19:3, the great harlot. Whether she is the unfaithful people depends on her identity, handed on in U0305 (U0305.M4). She is not counted here. Rev 17:2 takes up Isa 23:17 (matrix Rev.17.1a>L1) and Rev 17:1 takes up Nah 3:4 (Rev.17.1a>L2). *Corrected in review 1 by d08, 2027-01-02:* the Revelation book analyst removed Rev.17.1a>L2 in Pass 3 (`revelation/pass3/links.jsonl`). Only «πόρνη» is shared at 17:1, and the analyst judged that the relation bears on 18:23. The Nah 3:4 relation is therefore not a link from Rev 17:1. Rev.17.1a>L1 (Isa 23) stands. Both of those are the harlotry of foreign cities, which bears on M1.
 
 **Count.** 62 passage identifiers are counted as passages of the concept: 55 in the Old Testament (Exod 1, Ps 2, Lev 3, Num 3, Deut 1, Judg 3, Hos 11, Mic 1, Isa 2, Jer 7, Ezek 17, 2 Kgs 1, 1 Chr 1, 2 Chr 2) and 7 in the New Testament (Jas 1, 1 Cor 1, Matt 2, Mark 1, Rev 2). Read and not counted:
 - literal harlotry and adultery (the list in section 1);
@@ -239,7 +239,7 @@ Outside readings (tier 5):
   - «וְהִשְׁבַּתִּי זִמָּתֵךְ מִמֵּךְ וְאֶת־זְנוּתֵךְ» (23:27);
   - «וְהִשְׁבַּתִּי זִמָּה מִן־הָאָרֶץ» (23:48);
   - the names of the Baals removed from her mouth (Hos 2:19);
-  - "you shall bow no more to the work of your hands" (Mic 5:12);
+  - "you shall bow no more to the work of your hands" (Mic 5:12); *Corrected in review 1 by d08, 2027-01-02:* by this study's own reading (section 1; D1), Mic 5:12 holds no word of the figure and is not a passage of this concept. It belongs here only as related, through Mic 1:7, at the meeting with U0356. It is not a promise that "the harlotry" will cease, in this concept's terms.
   - the house of Israel "shall no more defile my holy name ... by their harlotry" (Ezek 43:7), with the call "now let them put far away their harlotry, and I will dwell in their midst for ever" (43:9).
   
   The remnant in exile shall remember YHWH, who was broken by their harlotrous heart (Ezek 6:9).
@@ -272,6 +272,7 @@ Links in the matrix, tested and found to hold by their wording:
 1. Num 25:1-2 → Exod 34:15 (Num.25.1a>L0): the harlotry and the call to their gods' sacrifices.
 2. Mic 1:7 «אֶתְנַן זוֹנָה» → Deut 23:19 «אֶתְנַן זוֹנָה» (Mic.1.2b>L1).
 3. Isa 23:18 → Deut 23:19 (Isa.23.15a>L0), of Tyre (outside the concept; bears on M1).
+   - *Corrected in review 1 by d08, 2027-01-02.* This link no longer stands in the matrix. The Isaiah book analyst removed it in Pass 3 and kept it as an observation: `isaiah/pass3/links.jsonl`, Isa.23.15a>L0, action "removed", 2026-12-29. The reason given there is that Tyre's hire becoming holy to YHWH does not take up the law. This study counted it among the links "tested and found to hold" and did not record the removal. Read: "an observation in the matrix since Pass 3; this study finds that the wording holds («וְאֶתְנַנָּהּ קֹדֶשׁ לַיהוָה», Isa 23:18, against «אֶתְנַן זוֹנָה ... כִּי תוֹעֲבַת יְהוָה», Deut 23:19)". The disagreement between the two readings is entered in the register, rv1-d08-001.
 4. Hos 9:10 and Ps 106:28 → Num 25:3 (back-references in the matrix), of Peor, without the harlotry word.
 5. 1 Cor 10:8 → Num 25:9 (1Cor.10.6a>L1), the fall of the twenty-three thousand.
 6. Rev 2:14 → Num 31:16 and Num 25:1 (Rev.2.14a>L0, >L1).
@@ -279,6 +280,7 @@ Links in the matrix, tested and found to hold by their wording:
 8. Hos 5:4 → Hos 4:12 «רוּחַ זְנוּנִים» (Hos.5.3a>L0).
 9. Judg 8:27 → Judg 2:17 «זָנוּ אַחֲרֵי» (Judg.8.27a>L1).
 10. Isa 57:5 "under every green tree" ↔ Jer 2:20 «וְתַחַת כָּל־עֵץ רַעֲנָן אַתְּ צֹעָה זֹנָה» (Isa.57.3a>L1). The wording holds, but the link points from Isaiah to Jeremiah. The reference places Isaiah (740-681 BC) before Jeremiah (605 BC on), and links point from the later text to the earlier. So the link runs against the order the reference gives, and a change is queued for the analysts of the two books (section 9).
+    - *Corrected in review 1 by d08, 2027-01-02.* The Isaiah book analyst had already removed this link in Pass 3 for that very reason: `isaiah/pass3/links.jsonl`, Isa.57.3a>L1, action "removed", 2026-12-29 ("Direction (Jeremiah is later), and «under every green tree» is a stock phrase"). It is therefore not a link that holds, and the check queued on Isa.57.3a (section 9, no. 12) has already been done. A line saying so is queued (phase "review 1 of the concept studies").
 
 Found by this study without a link in the matrix (queued, section 9):
 11. Ezek 6:9 «לִבָּם הַזּוֹנֶה אֲשֶׁר־סָר מֵעָלַי וְאֵת עֵינֵיהֶם הַזֹּנוֹת אַחֲרֵי גִּלּוּלֵיהֶם» → Num 15:39 «אַחֲרֵי לְבַבְכֶם וְאַחֲרֵי עֵינֵיכֶם אֲשֶׁר־אַתֶּם זֹנִים אַחֲרֵיהֶם». Heart, eyes and «זָנָה אַחֲרֵי» occur together in these two places only. What the law warned of (going after the heart and eyes) is what the exiles' heart and eyes did. Rahlfs keeps the pairing in both places.
@@ -303,6 +305,11 @@ Observations (not links):
 - **D7. John 8:41.** See section 2. Left open.
 - **D8. Hos 4:13-14.** Whether the daughters' harlotry is cultic (with the «קְדֵשׁוֹת» of 4:14) or harlotry that the fathers' worship has caused. The text gives the cause («עַל־כֵּן», 4:13), and the Targum adds that they are daughters of the nations (outside reading). Left open; both readings keep the passage in the concept.
 - **D9. Hos 4:10 «הִזְנוּ».** Hiphil used intransitively ("they play the harlot") or causative ("they cause to play the harlot"). Left to the word study.
+- **D10. 1 Cor 10:8 «μηδὲ πορνεύωμεν».** *Added in review 1 by d08, 2027-01-02.* Section 2 (no. 42) counts the verse as a take-up of the concept. Two readings are open:
+  - **(a) Fornication joined to idol worship, as at Peor.** Support: "as some of them" points to Num 25:1-3, where the harlotry led into the sacrifices; «φεύγετε ἀπὸ τῆς εἰδωλολατρίας» follows (10:14).
+  - **(b) Literal fornication, set beside idolatry as a second sin.** Support: 10:7 and 10:8 are two warnings in a list, each with its own «μηδέ» («μηδὲ εἰδωλολάτραι γίνεσθε ... μηδὲ πορνεύωμεν»). The letter has just used «πορνεία» literally (5:1; 6:13-18), and «φεύγετε τὴν πορνείαν» (6:18) stands beside «φεύγετε ἀπὸ τῆς εἰδωλολατρίας» (10:14) as two commands.
+
+  On (b) the verse still takes up the Peor account (Num 25:1), which the study counts as shown in an account. But in Paul's warning the fornication would then be the literal sin that the entry excludes, and not the figure. The text does not decide. The same question is left open for Rev 2:20-22 (D6).
 
 ## 9. Changes queued on passages
 
