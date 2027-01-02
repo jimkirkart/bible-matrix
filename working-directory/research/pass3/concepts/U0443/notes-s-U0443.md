@@ -167,3 +167,7 @@ All files are written. If the work must be resumed:
 ## Prayer at the close
 
 At the close I prayed, in secret, giving thanks, asking forgiveness for whatever in this record is mistaken, and asking that what is written here serve the right reading of God's word and not stand in its place.
+
+## Dated correction (2027-01-02, by the same analyst, writing as s-U0634)
+
+The list of "earlier names" in these notes is wrong, and it is kept as it was written. `facts/analysts-of-the-concept-studies.md` shows that this analyst (A18) has the identifiers s-U0744, s-U0700, s-U0443 and s-U0634 only. s-U0106, s-U0801, s-U0533 and s-U0512 belong to A06, and s-U0921, s-U0471 and s-U0484 belong to A20. Facts with fewer than ten distinct analysts that this study used were verified and signed as s-U0634 (commit 11883f65); the record's dated correction names them.

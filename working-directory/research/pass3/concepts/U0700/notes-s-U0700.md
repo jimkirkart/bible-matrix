@@ -137,3 +137,7 @@ All deliverables are written. If work resumes, read record.md section 13 and thi
 ## Prayer at the close
 
 I prayed at the close, in the name of Jesus, giving thanks that the Judge of all the earth does right, asking forgiveness for what is wrong in this work and that it be corrected through those who review it, and that his people be kept from the wrath to come.
+
+## Dated correction (2027-01-02, by the same analyst, writing as s-U0634)
+
+The list of "earlier names" in these notes is wrong, and it is kept as it was written. `facts/analysts-of-the-concept-studies.md` shows that this analyst (A18) has the identifiers s-U0744, s-U0700, s-U0443 and s-U0634 only. s-U0106, s-U0801, s-U0533 and s-U0512 belong to A06, and s-U0921, s-U0471 and s-U0484 belong to A20. Facts with fewer than ten distinct analysts that this study used were verified and signed as s-U0634 (commit 11883f65); the record's dated correction names them.

@@ -286,3 +286,7 @@ For every counted passage, the matrix (`prep/matrix.md`), the book's `pass3/link
 
 - U0443 (Sodom set forth as the measure and example of sin and of overthrow), waiting at rank 1 of the second group. Its entry names Sodom as "the measure" by which others' sin is weighed (Lam 4:6; Ezek 16:46-56; Jer 23:14; 49:18; 50:40). This study has read Gen 18:20-21 (D7) and the Amorites as a standard (1 Kgs 21:26; 2 Kgs 21:11) in the same way. The study's reading bears directly on it.
 - U0296 and U0335 are in the third group. They are named in H2 and H3.
+
+## Dated correction (2027-01-02, by the same analyst, writing as s-U0634)
+
+The sentence above in section 2, "1 Thessalonians has five. This analyst signed it as s-U0106, so it is not signed again under this study's name", is wrong, and it is kept as it was written. `facts/analysts-of-the-concept-studies.md` shows that s-U0106 belongs to another analyst (A06). This analyst's identifiers are s-U0744, s-U0700, s-U0443 and s-U0634 (A18). Counted by analyst, as that file directs, Amos, Matthew and Revelation also had fewer than ten distinct analysts (9, 8 and 8), although each had ten signatures. The facts of 1 Thessalonians, Amos, Matthew and Revelation were verified and signed as s-U0634 on 2027-01-02 at 08:08 UTC (commit 11883f65). Genesis, Joel, Daniel and Ezra have ten distinct analysts. Nothing else in the record depends on this.
