@@ -162,7 +162,7 @@ Corrections: 0. Readings added: 0. Register entries: 1.
 ---
 ## U0635. The angels who sinned, kept for judgment
 
-**What was read.** The record (sections 1-13, with its dated note on decisions-review2-d07), `notes-s-U0635.md`, `handed-on.jsonl` (H1-H7), the entry (concept-list.md 217.4.1.9.4, beneath U0634), and the 10 lines of the phase "concept study U0635" (jude, 2-peter, 1-peter, isaiah, genesis, matthew, revelation 2, 1-corinthians; none a concept link, since both counted passages are held by the merged records). In the original: Jude 5-13; 2 Pet 2:1-17; 1 Pet 3:18-22; Gen 6:1-4; Job 4:18; 15:15; Ps 82:1-7; Isa 14:4, 12-15; 24:19-23; Dan 10:13, 20; Ezek 28:12-16; Luke 8:31; 10:18; Matt 8:29; 25:41; 1 Cor 6:3; Rev 9:1-2, 11, 14-15; 12:7-9; 20:1-3. In Rahlfs: every Greek span (Isa 24:21-22; Job 4:18; 40:20; 41:24; Prov 30:16; Gen 6:2), and Swete's Gen 6:2, 4 (Swete prints «οἱ ἄγγελοι τοῦ» at 6:2 and «οἱ υἱοὶ τοῦ θεοῦ» at 6:4, as the record says). The outside texts at their library paths: Philo, Quod Deus 1 (First1KGreek: «οἱ ἄγγελοι τοῦ θεοῦ» for Gen 6:4 stands as quoted); Onkelos Gen 6:2 «בְנֵי רַבְרְבַיָּא» (Sefaria); 1 Enoch 10:12; 12:4 in Charles 1912 (the Greek stands in the OCR); Jubilees 5:1, 6, 10; 10:5-11 on the branch. The Ketiv of Job 15:15. The signatures of the facts used: Jude has eight analysts, one of them this study's analyst (A18) under s-U0443, so it is not signed again; Job was signed by this study (nine analysts); the rest have ten or more.
+**What was read.** The record (sections 1-13, with its dated note on decisions-review2-d07), `notes-s-U0635.md`, `handed-on.jsonl` (H1-H7), the entry (concept-list.md 217.4.1.9.4, beneath U0634), and the 9 lines of the phase "concept study U0635" (jude, 2-peter, 1-peter, isaiah, genesis, matthew, revelation 2, 1-corinthians; none a concept link, since both counted passages are held by the merged records). In the original: Jude 5-13; 2 Pet 2:1-17; 1 Pet 3:18-22; Gen 6:1-4; Job 4:18; 15:15; Ps 82:1-7; Isa 14:4, 12-15; 24:19-23; Dan 10:13, 20; Ezek 28:12-16; Luke 8:31; 10:18; Matt 8:29; 25:41; 1 Cor 6:3; Rev 9:1-2, 11, 14-15; 12:7-9; 20:1-3. In Rahlfs: every Greek span (Isa 24:21-22; Job 4:18; 40:20; 41:24; Prov 30:16; Gen 6:2), and Swete's Gen 6:2, 4 (Swete prints «οἱ ἄγγελοι τοῦ» at 6:2 and «οἱ υἱοὶ τοῦ θεοῦ» at 6:4, as the record says). The outside texts at their library paths: Philo, Quod Deus 1 (First1KGreek: «οἱ ἄγγελοι τοῦ θεοῦ» for Gen 6:4 stands as quoted); Onkelos Gen 6:2 «בְנֵי רַבְרְבַיָּא» (Sefaria); 1 Enoch 10:12; 12:4 in Charles 1912 (the Greek stands in the OCR); Jubilees 5:1, 6, 10; 10:5-11 on the branch. The Ketiv of Job 15:15. The signatures of the facts used: Jude has eight analysts, one of them this study's analyst (A18) under s-U0443, so it is not signed again; Job was signed by this study (nine analysts); the rest have ten or more.
 
 The study is exact and cautious. It counts only the two passages that meet its three tests in their own words, both held by the merged records, and queues no concept link; every other passage is set apart with the test it fails or held with its open reading. It keeps the entry's exclusion of Gen 6:1-4 while recording the readings of the period with their sources and tiers, marks where a source is in translation or is an OCR text, and does not let Charles's modern note decide anything. It rightly finds no direction between Jude and 2 Peter. Its dated note tests the record against the rules decided while it was being pushed.
 
@@ -187,3 +187,46 @@ H1-H7 are sound. H1 (which sin; Gen 6) carries the entry's open disagreement and
 Corrections: 0. Readings added: 0. Register entries: 1.
 
 ---
+## U0159. Scattering among the nations and gathering home: exile, return and the new exodus
+
+**What was read.** The record (sections 1-14), `notes-s-U0159.md`, `handed-on.jsonl` (HO-U0159-01 to -15), the entry (concept-list.md 201.2, beneath U0519; the stub at 4.3.3.3), the entry of U0301 (4.3.3.6) for the containment, and the 62 lines of the phase "concept study U0159" in 17 books (60 concept links, 2 cross-language lines). The study was finished after the decisions of review 2, so it is judged by those rules as well as review 1's. In the original: every quoted span of the 83 entries, with their matrix blocks; the passages at the boundary (Ezra 1:1-11; 2:1; Neh 7:6; Jer 40:2-3, 11-12; 43:5; 2 Chr 30:6-9; 1 Kgs 8:46; 14:15; Mic 2:12; Isa 43:5-6; 54:7; Zeph 3:10; Hos 11:5; Zech 2:10-11). In Rahlfs: every Greek span of the record and of HO-U0159-03 to -09 (Zech 2:10; Deut 28:25; 30:4; 32:26; Ps 43:12; 146:2; Isa 49:6; 56:8; Jer 15:4; 24:9; Hos 11:5; Zeph 3:10), all as quoted. The OSHB XML for each Ketiv and Qere the record gives (Jer 24:9; 29:14, 18; Isa 49:5, 6; Lam 4:16; Ezek 12:14; Neh 1:9): all as the record gives them. Every span of the 60 link lines stands in its verses in plain.md, and the 29 lines outside the entry's Books, and only those, name HO-U0159-02. The counts of section 1 (83; 21 held; 2 reached through U0301; 60 queued; 33 named, 50 described) agree with the table. The positions of section 10 agree with the reference; every book used had ten or more distinct analysts at the study's commit (f6ba733b), counted by analyst (decisions-review2-d07 rule 7). The zechariah and deuteronomy folders hold no record of the two Greek readings but the queued lines, as the record says.
+
+The study is thorough and careful. Its tests are stated before the count and the counts follow them; it holds every passage that turns on the open U0275 question, the open word of Deut 32:26, the Servant's task and the New Testament applications, and hands each on with its readings. It joins HO-U0274-03 without closing it. It keeps the Greek readings apart from the Hebrew and changes no count by them, and it marks "citation needed" where a lexicon or a Targum would be the source.
+
+### Plainly wrong (corrected)
+
+1. **Section 3, the ground for giving Deut 29:27 and Jer 16:13 no link.** The record says they "name a land, not the nations". The study's own A1 counts a scattering "into a land not theirs", and names «הִשְׁלִיךְ» and «הֵטִיל», the verbs of these two verses, and the study counts and links Lev 26:41-44 (Q07) on «בְּאֶרֶץ אֹיְבֵיהֶם». The stated ground is not the test. The true ground, stated in a marked note: their own words show only the casting out of the land that U0301 names, and nothing the entry names beyond it (decisions-review2-d07 rules 1 and 4; d11 S4). The counts and links are unchanged, so no queue line is needed.
+
+### Left open by the text (readings added)
+
+None. Section 8 records the readings the text leaves open.
+
+### Other findings (register)
+
+1. **rv3-d05-007.** The bound with U0301 is not applied alike: Deut 29:27 and Jer 16:13 get no link, 1 Kgs 8:46-50 is held, but 1 Kgs 14:15 (named in U0301's Includes) and Lev 26:41-44 (a land, not the nations) are linked. Three options, with what would settle it.
+2. **rv3-d05-008.** The return narrated: Ezra 2:1 is counted though its words name no act of YHWH, the ground on which Jer 40:11-12 and 43:5 are held; Ezra 1:3-5, 11 narrate the going up of the exile from Babylon by YHWH's stirring and are left as an observation.
+
+Tested and found to stand: Hos 8:8 and 9:17 are counted without resting on the U0275 question (wanderers and a vessel among the nations, with the cause in the verse). 2 Chr 30:9 names the captors and the land returned to, with the turning, so it is not like Mic 2:12 or Isa 54:7, which name no place. Isa 43:5-6 is counted without a scattering in the passage, as the study's reading of the Excludes (HO-U0159-15) allows. Zeph 3:19-20, in a block held by U0274's merged record, takes its own link, since its words add the gathering (decisions-review2-d07 rule 1). The links of section 9 point from the later text to the earlier; no new link between passages is queued on a likeness of subject.
+
+### Handed-on matters
+
+HO-U0159-01 to -15 are sound. HO-U0159-01 reports 18 of the 21 passages of HO-U0274-03 as counted and 3 held, and does not close it. HO-U0159-02 (the Books) is a change to the list, rightly for the project director (decisions-review2-d07 rule 5). HO-U0159-03 gives the evidence for U0275 without deciding it. HO-U0159-04 to -14 each hold a passage on a reading the text leaves open, with its support (decisions-review2-d07 rule 3). HO-U0159-06 and HO-U0159-10 are sound, but do not name passages that turn on the same reading (Lev 26:41-44, 1 Kgs 14:15; Ezra 1 and 2:1): those are entered as rv3-d05-007 and -008. HO-U0159-15 (the turning as a condition) is a true question of the Description and the Excludes.
+
+### Count for U0159
+
+Corrections: 1. Readings added: 0. Register entries: 2.
+
+---
+
+## Counts for the share
+
+| Study | Corrections | Readings added | Register entries |
+|---|---|---|---|
+| U0458 | 1 | 0 | 2 |
+| U0291 | 2 | 1 | 2 |
+| U0004 | 1 | 0 | 0 |
+| U0128 | 3 | 0 | 0 |
+| U0430 | 0 | 0 | 1 |
+| U0635 | 0 | 0 | 1 |
+| U0159 | 1 | 0 | 2 |
+| **All** | **8** | **1** | **8** |
