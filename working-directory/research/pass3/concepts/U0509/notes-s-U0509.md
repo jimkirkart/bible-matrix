@@ -10,3 +10,18 @@ U0509 was assigned to me from the order of studies after U0133. In my U0133 repo
 
 I prayed that God's name be hallowed in this work, and asked for wisdom to read, as the text gives it, how his people questioned his justice and how he answered, without adding to his word or taking from it, for the guidance of his Spirit and for forgiveness of my errors, in the name of Jesus, with thanks.
 
+## Stage 1: what was read first
+
+- **Entry:** 194 (full) and 38.5 (named beneath U0087, disputed); U0487 (38.4, contained, merged record Mal.concept.14, refs Mal 3:15, 18, 19, 21); U0217 (related, d06 Q6); U0510 (the messenger, for Mal 3:1). Open disagreement: placement beneath U0087 (g06.97 with g01-088), with g06's doubt that in Malachi the charge is spoken by the people against YHWH, not by a righteous sufferer.
+- **Merged record Mal.concept.9:** passages Mal 2:17; 3:5; 3:13, 14, 15; 3:18 (sections Mal.2.17a, Mal.3.5a, Mal.3.13a, Mal.3.17a); elsewhere: Isa 5:20, Job 21:15, Ps 73:13, Zeph 1:12 (observations), Isa 30:18 (Mal.L.a10).
+- **Malachi book records:** handed-on Mal.ho.6 (are the God-fearers of 3:16 the speakers of 3:14-15? left open by the book analyst); readings Mal.rd.9, 13, 14; matrix claims of Mal.2.17a, 3.13a, 3.16a.
+
+## Stage 2: locating and reading
+
+- **Read in Hebrew/Greek (plain.md):** Mal 1:2; 2:17-3:21; Zeph 1:12-13; Ezek 8:12, 17-18; 9:9-10; 18:25-30; 33:17-20; Jer 5:12-14; 12:1-3, 14; 17:15-18; Isa 5:18-20, 24; 30:18; 40:27-28; Hab 1:2-4, 12-13; 2:1-4; Job 9:22-24; 21:7, 14-15; 22:13; 24:1, 12; 38:1-2; 40:8-12; Ps 10:11, 13; 73:11, 17-18; 94:7-9; Gen 18:25; Eccl 8:11; Amos 9:10; Mic 3:11; Rom 3:5-6; 9:14; Luke 18:7-8; 2 Pet 3:3-10; Rev 6:10-11; Mark 1:2; Matt 11:10; Luke 7:27.
+- **Ketiv/Qere:** none in Mal 2:17-3:21, Zeph 1:12, Ezek 8:12; 9:9; 18:25, 29; 33:17; Jer 5:12; Isa 5:19. Ezek 18:28 Ketiv «וישוב», Qere «וַיָּשָׁב»; Job 24:1 Ketiv «וידעו», Qere «וְיֹדְעָיו» (not quoted in the record).
+- **Greek OT:** CCAT Rahlfs Mal 2:17; 3:1, 5, 13-16, 18; Zeph 1:12; Ezek 8:12; 9:9. Swete (47.Malachias.txt) Mal 2:17; 3:15, 16 agrees with Rahlfs (OCR faults «Τhῦτα», «τν» at 3:16).
+- **Targum Jonathan on Malachi 2 and 3:** not in the library; downloaded in full once from Sefaria (HTTP 200), entered in INDEX.md, read again after about ten seconds (2 entries found). Aramaic public domain; English not quoted.
+- **Links** (matrix, pass3/links.jsonl, queue.jsonl; scratch u0509_sids.txt, u0509_mx.txt): Mal.3.5a>L0 → Mal 2:17 (completed, Mal.L.c15); Mal.3.13a>L0 → Mal 3:10 (completed, Mal.L.c19); Mal.3.17a>L1 → Mal 3:14 and Mal.3.19a>L0 → Mal 3:15 (hold, Mal.L.holds); Mal.2.17a>L0 → Isa 43:24 (completed, Mal.L.c8); Mal.2.17a → Isa 30:18 (added, Mal.L.a10); Ezek.9.8a>L0 → Ezek 8:12 (completed); Ezek.33.17a>L0, >L1 → Ezek 18:25, 30 (matrix). 2Pet.3.3a>L1 → Jer 17:15 was **removed** in Pass 3 (2Pet.P3.link.37, in a "link" field; lstat.py missed it). No queue line names U0509.
+- **Facts:** Mal, Zeph, Ezek, Isa, Jer, Ps, Gen, Amos: 10 or more distinct analysts. Hab 9, 2Pet 9, Job 8, Luke 9, Mic 9: fewer than 10; none signed by me; nothing in the count is ordered by them (they are held or set aside), and the places that mention their order are marked unverified. Jer's range is open at the end ("to": none), so Jer and Mal overlap; no direction is given between them.
+
