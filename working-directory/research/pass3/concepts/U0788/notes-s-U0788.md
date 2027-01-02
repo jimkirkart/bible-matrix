@@ -64,3 +64,26 @@
   - The link spans were checked against plain.md, verse by verse.
   - The Rahlfs words in the reading lines (Isa 53:6) were checked by hand with lxxa.py.
 - **Record.** The count in section 11 was corrected to 7 books before commit.
+
+## Stage 4: facts (2027-01-02)
+
+- **Method.** Signatures in order-of-writing.json were counted one per analyst, with analysts-of-the-concept-studies.md (A09 now lists s-U0846 and s-U0788).
+- **Counts.**
+  - Of the 18 books whose dates the record uses, 15 have 10 or more analysts.
+  - Matt and John have 9, and Mic has 8. A09 has already signed each under an earlier study name.
+  - Ps has 10.
+- **Result.** No fact was signed. Matt, John and Mic still need a signature from an analyst who has not signed them.
+
+## Related waiting concepts
+
+- **U0560, "The sufferings of the Christ and the glory after them"** (item 99, waiting). This is the closest.
+  - One member places U0788 beneath it (H04).
+  - Its Description names the handing over in Luke (9:44; 18:32; 24:7), all read and counted here.
+  - The U0846 study held Luke's announcements for it (U0846.H01).
+- **U0606, "Christ who gave himself up"** (the entry's "lies near"). Its place in the order of studies is not checked here. Gal 2:20, Eph 5:2, 25 and Rom 8:32 were read here.
+- **U0864, "The death of the Son on the cross"** (item 223) is also related.
+
+## Close
+
+- 2027-01-02: prayed, giving thanks to the Father, who did not spare his own Son but handed him over for us all. I asked forgiveness for what I have missed or misread, and that this record may serve his word and add nothing to it, in the name of Jesus.
+- **Commits.** f1e211e5 (stage 1), af8b4ab8 (stage 2), b4f13254 (stage 3, after a pull that conflicted in matthew/queue.jsonl; every line of both sides was kept), and this commit (stage 4 and close).
