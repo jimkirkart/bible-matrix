@@ -1,0 +1,56 @@
+# Dispute register: review 2 of the concept studies, member d04
+
+Findings of d04's review (`research/pass3/council/reviews/review-2-d04.md`) that are neither plainly wrong nor a reading left open by the text. d04 does not decide them; other members of the standing council do. Entries marked "for the list" concern the approved list and go to the project director if a change follows. Date of entry: 2027-01-02.
+
+The rules of the standing council cited are those stated at the head of the decision files of review 1 (`decisions-review1-d01.md`, `-d04.md`, `-d07.md`, `-d10.md`).
+
+---
+
+## rv2-d04-001
+
+- **Study:** U0103 (The shepherd and the flock: YHWH the shepherd of his people, the shepherds who fail, and the one shepherd he gives).
+- **Passages:** Ezek 36:37-38 «אַרְבֶּה אֹתָם כַּצֹּאן אָדָם כְּצֹאן קָדָשִׁים כְּצֹאן יְרוּשָׁלִַם בְּמוֹעֲדֶיהָ ... מְלֵאוֹת צֹאן אָדָם» (record P43; queue Ezek.36.37a); Matt 25:32-33 «ὥσπερ ὁ ποιμὴν ἀφορίζει τὰ πρόβατα ἀπὸ τῶν ἐρίφων, καὶ στήσει τὰ μὲν πρόβατα ἐκ δεξιῶν αὐτοῦ» (record P62; queue Matt.25.31b).
+- **Matter:** Both passages are counted, and concept links queued, where the flock or the shepherd is the standard of a comparison. In Ezek 36:37-38 the people are to be as many as the flocks of holy offerings brought to Jerusalem at her feasts; no shepherd is named and the figure is one of number. In Matt 25:32 the Son of Man separates «πάντα τὰ ἔθνη» as a shepherd separates sheep from goats. Whether a comparison of this kind shows the concept (YHWH's people as his flock, and its shepherds), or is an observation under the council's rule that a word or figure that is "only the standard of a comparison said of something else" does not make a concept link (decisions-review1-d04, R1; applied in rv1-d01-003).
+- **Options:**
+  1. *Both counted, as the study has them.* Support: Ezek 36:37-38 stands in the same book as Ezek 34, where the people are «צֹאנִי צֹאן מַרְעִיתִי אָדָם אַתֶּם» (34:31), and «צֹאן אָדָם» takes up that «אָדָם»; Matt 25:32 goes on to call those on the right «τὰ πρόβατα» (25:33) and sets the king (25:34) doing the judging «בֵּין־שֶׂה לָשֶׂה» that YHWH the shepherd does within his flock (Ezek 34:17; link Matt.25.31b>L5 holds).
+  2. *Ezek 36:37-38 an observation, Matt 25:32-33 counted.* Support: Ezekiel's simile is of number, with the flocks of the festival offerings as its standard, and nothing of leading, feeding or gathering is said; Matthew's shepherd is a simile too, but the sheep of 25:33 are then the subjects of the judgement and the link to Ezek 34:17 gives the passage the concept's own act.
+  3. *Both observations.* Support: R1 of decisions-review1-d04 and rv1-d01-003 (messenger comparisons not linked); in Matt 25:32 those judged are «πάντα τὰ ἔθνη», not the flock of YHWH, and the shepherd is named only in «ὥσπερ»; the study's own test (notes: "places where his people are his flock") is not plainly met by either.
+- **What would settle it:** the council's reading of the two passages under R1; if option 2 or 3 is taken, lines appended to `ezekiel/queue.jsonl` (Ezek.36.37a) and `matthew/queue.jsonl` (Matt.25.31b) recording an observation in place of the concept link.
+
+---
+
+## rv2-d04-002
+
+- **Study:** U0103.
+- **Passages:** Exod 15:13 «נָחִיתָ בְחַסְדְּךָ עַם־זוּ גָּאָלְתָּ נֵהַלְתָּ בְעָזְּךָ אֶל־נְוֵה קָדְשֶׁךָ» (record P03; queue Exod.15.12a), with Ps 77:21 «נָחִיתָ כַצֹּאן עַמֶּךָ בְּיַד־מֹשֶׁה וְאַהֲרֹן»; Isa 56:8 «מְקַבֵּץ נִדְחֵי יִשְׂרָאֵל עוֹד אֲקַבֵּץ עָלָיו לְנִקְבָּצָיו» (counted within P29; concept link queued on Isa.56.3a with basis "described").
+- **Matter:** Two passages are linked to the concept though no shepherd or flock word stands in them. (a) The study says of Exod 15:13 "The flock is not named" and that "the verse is recorded because Ps 77:21 takes up its verb «נָחִיתָ» and adds «כַצֹּאן»"; its queue line gives the basis "the leading that Ps 77:21 takes up with «כַצֹּאן»". The council's rule is that "a passage whose bearing on the concept is stated only by a later text is not linked on that ground alone. The later text is counted, and the earlier passage is recorded as what the later text discloses" (decisions-review1-d07, R3). (b) The study sets the gathering without the flock in U0159 (section 8: "the gathering concept also holds the same idea without the flock (Deut 30:3; Isa 11:12)"), but links Isa 56:8, a gathering without the flock, in a passage (Isa.56.3a) apart from the shepherds of 56:11 (Isa.56.9a).
+- **Options:**
+  1. *Both linked, as the study has them.* Support: נהל and נָוֶה are shepherd's words in the concept's own passages (Ps 23:2 «יְנַהֲלֵנִי»; Isa 40:11 «יְנַהֵל»; Jer 23:3 and Ezek 34:14 «נָוֶה»), so Exod 15:13 describes the shepherding in other words by itself; Isa 56:8 names YHWH «מְקַבֵּץ נִדְחֵי יִשְׂרָאֵל», and «נִדָּח» is the driven-away sheep of Ezek 34:4, 16, while 56:9-11 sets the failing shepherds against the gatherer in the same oracle.
+  2. *Exod 15:13 held as what Ps 77:21 takes up; Isa 56:8 linked.* Support: R3 of decisions-review1-d07 for Exodus (the study itself gives the later text as the ground); Isa 56:8 and 56:11 stand in one oracle, and the study's own reading joins them.
+  3. *Neither linked; Exod 15:13 held with Ps 77:21, and Isa 56:8 left to U0159.* Support: R3 for Exodus; for Isaiah, the study's own line that the gathering without the flock is U0159's (rule R4 of decisions-review1-d04: "a study applies its own test alike"), and the queued link is on Isa.56.3a, the oracle on the foreigner and the eunuch (56:3-8), not on the passage of the shepherds.
+- **What would settle it:** the council's application of R3 (decisions-review1-d07) and R4 (decisions-review1-d04) to the two places; if either link is withdrawn, lines appended to `exodus/queue.jsonl` (Exod.15.12a) and `isaiah/queue.jsonl` (Isa.56.3a).
+
+---
+
+## rv2-d04-003
+
+- **Study:** U0103.
+- **Passages:** Jer 12:10 «רֹעִים רַבִּים שִׁחֲתוּ כַרְמִי בֹּסְסוּ אֶת־חֶלְקָתִי» (record P35; queue Jer.12.7a); Jer 6:3 «אֵלֶיהָ יָבֹאוּ רֹעִים וְעֶדְרֵיהֶם» and Jer 51:23 (record section 9, set aside as "foreign rulers or armies as shepherds").
+- **Matter:** The study counts Jer 12:10 on the ground that "it is YHWH's vineyard and portion that the shepherds destroy", while saying that the text does not name the shepherds and that in Jer 6:3 shepherds with their flocks are the enemy. It sets Jer 6:3 aside because the shepherds are foreign. The identity of the shepherds of 12:10 is left open by the text, and the two readings are now in section 10 (reading 21a, added in this review). What is to be decided is whether the verse counts on either reading, or only if the shepherds are Israel's rulers.
+- **Options:**
+  1. *Counted on either reading.* Support: the concept includes the flock harmed and the land of YHWH's people laid waste under shepherds; the vineyard and portion are YHWH's, and the verse names «רֹעִים».
+  2. *Counted only if the shepherds are Israel's rulers; held as undetermined until then.* Support: the study's own test counts shepherds set over YHWH's people and excludes foreign rulers called shepherds (Jer 6:3; 51:23; Nah 3:18); R4 of decisions-review1-d04 ("where two passages have the elements for which a study counts one of them, it counts both or sets both aside").
+  3. *Set aside with Jer 6:3.* Support: the setting (12:7 «בְּכַף אֹיְבֶיהָ»; 12:9; 12:12 «שֹׁדְדִים») makes the enemy the nearer reading, and the figure is of the vineyard, not of a flock.
+- **What would settle it:** the council's reading of Jer 12:7-13 with 6:3; if option 2 or 3, a line appended to `jeremiah/queue.jsonl` (Jer.12.7a) holding or withdrawing the concept link.
+
+---
+
+## rv2-d04-004
+
+- **Study:** U0103.
+- **Passages:** John 10:10 «ὁ κλέπτης οὐκ ἔρχεται εἰ μὴ ἵνα κλέψῃ καὶ θύσῃ καὶ ἀπολέσῃ»; Rahlfs Ezek 34:3 «καὶ τὸ παχὺ σφάζετε» (link John.10.7a>L1 in `john/pass3/links.jsonl`, kind allusion, agreement "sense"; record section 5, item 23).
+- **Matter:** The study reads the link and finds that its words are «θύσῃ» / «σφάζετε», "one idea in two different words", notes that the link's own note calls it an observation, and then records it "as it stands; not queued". By the council's rules a relation with no shared words is an observation (decisions-review1-d01, rule 2; -d04, R2; -d07, R1), and a record that judges a relation one way and leaves it standing another must be brought to one judgement (decisions-review1-d04, R3).
+- **Options:**
+  1. *The link stands (allusion).* Support: the thief who kills is set against the good shepherd within a discourse that takes up Ezek 34 in words elsewhere (John 10:9 «νομὴν εὑρήσει» / Ezek 34:14 «ἐν νομῇ ἀγαθῇ»; 10:16 «εἷς ποιμήν» / 34:23), so the setting points to Ezekiel.
+  2. *An observation, with the wording at both ends.* Support: no word is shared; the thief of John 10 is not a shepherd of the flock, while Ezekiel's slaughterers are the shepherds themselves; the study's own reading.
+- **What would settle it:** the council's application of rule 2 / R2 / R1 to the link, or the link family analysts' reading; if option 2, a line appended to `john/queue.jsonl` (John.10.7a) recording the observation.

@@ -58,6 +58,8 @@ Passage numbers (P01 ...) are the numbers of section 3; the queue lines cite the
   - The hearers of Zechariah heard of a shepherd whom the flock valued at thirty silver. They heard of a worthless shepherd, and of YHWH's own shepherd, his fellow, struck so that the flock is scattered and refined.
   - None of these texts names the one shepherd beyond "my servant David" and "a ruler from Bethlehem" (Ezek 34:23; Mic 5:1-3). Zechariah does not name the shepherd struck in 13:7.
 - **The later disclosure.** The New Testament names Jesus as the shepherd:
+
+  [Corrected in review 2 by d04, 2027-01-02: the list below states as disclosure both the places where the later text says that the earlier words are fulfilled or written of this (Matt 2:5-6 «οὕτως γὰρ γέγραπται»; Mark 14:27 and Matt 26:31 «γέγραπται»; Matt 27:9 «τότε ἐπληρώθη»; Matt 26:56 and Mark 14:49 «ἵνα πληρωθῶσιν αἱ γραφαί») and the places where it takes up the earlier words for its own subject without saying that the earlier text meant this (Mark 6:34 and Matt 9:36 with Num 27:17; John 10:16 with Ezek 34:23; 37:24; Heb 13:20 with Isa 63:11; 1 Pet 2:25 with Isa 53:6 and Ezek 34:16; with section 5, items 1, 15, 16 and 27). By rule 6 of decisions-review1-d01 only the first kind is recorded as disclosure. For the second kind the record states what the later text does with the words, in its own words: Mark and Matthew say that Jesus had compassion on a crowd who were «ὡς πρόβατα μὴ ἔχοντα ποιμένα»; John has Jesus say «γενήσονται μία ποίμνη, εἷς ποιμήν»; Hebrews calls Jesus «τὸν ποιμένα τῶν προβάτων τὸν μέγαν» whom God «ὁ ἀναγαγὼν ἐκ νεκρῶν»; Peter says the readers «ἐπεστράφητε νῦν ἐπὶ τὸν ποιμένα». Whether these take-ups also disclose what the earlier passages meant is a reading, added to section 10 (reading 23). Each sentence below and in section 5 that begins "What ... discloses" for a take-up of the second kind is to be read as a statement of the taking up, not of disclosure.]
   - as the ruler who shepherds «τὸν λαόν μου τὸν Ἰσραήλ» (Matt 2:6);
   - the one who meets the shepherdless crowd of Num 27:17 (Mark 6:34; Matt 9:36);
   - the one shepherd of Ezek 34:23 and 37:24 (John 10:16);
@@ -67,7 +69,7 @@ Passage numbers (P01 ...) are the numbers of section 3; the queue lines cite the
   - the shepherd and overseer to whom the straying sheep of Isa 53:6 return (1 Pet 2:25, with Ezek 34:16).
 
   John and Revelation also join the shepherd and the lamb in one person (John 1:29; 10:11; Rev 7:17).
-- **What is not stated.** The Old Testament texts do not say that YHWH the shepherd and the one shepherd he raises are one person. Ezek 34 keeps them apart in its words: «אֲנִי אֶרְעֶה צֹאנִי» (34:15), then «וְהוּא יִרְעֶה אֹתָם» of David (34:23), and «וַאֲנִי יְהוָה אֶהְיֶה לָהֶם לֵאלֹהִים וְעַבְדִּי דָוִד נָשִׂיא בְתוֹכָם» (34:24). In John, Jesus says both "I am the good shepherd" and "I and the Father are one" (10:11, 30), and the sheep are in his hand and in the Father's (10:28-29). John does not quote Ezek 34:15 there. The nearness of the two sayings is recorded as an observation (section 9), not as a disclosure stated by the text.
+- **What is not stated.** The Old Testament texts do not say that YHWH the shepherd and the one shepherd he raises are one person. Ezek 34 keeps them apart in its words: «אֲנִי אֶרְעֶה צֹאנִי» (34:15), then «הוּא יִרְעֶה אֹתָם» of David (34:23) [Corrected in review 2 by d04, 2027-01-02: the record quoted «וְהוּא יִרְעֶה אֹתָם»; Ezek 34:23 reads «עַבְדִּי דָוִיד הוּא יִרְעֶה אֹתָם», without the conjunction, which stands only in the next clause «וְהוּא־יִהְיֶה לָהֶן לְרֹעֶה». The point is unchanged.], and «וַאֲנִי יְהוָה אֶהְיֶה לָהֶם לֵאלֹהִים וְעַבְדִּי דָוִד נָשִׂיא בְתוֹכָם» (34:24). In John, Jesus says both "I am the good shepherd" and "I and the Father are one" (10:11, 30), and the sheep are in his hand and in the Father's (10:28-29). John does not quote Ezek 34:15 there. The nearness of the two sayings is recorded as an observation (section 9), not as a disclosure stated by the text.
 
 ## 2. The text of the name
 
@@ -79,6 +81,8 @@ Passage numbers (P01 ...) are the numbers of section 3; the queue lines cite the
 ## 3. Passages, in the order of writing
 
 Order from `facts/order-of-writing.json`: Gen, Exod, Ps, Num, 1-2 Sam, Hos, Mic, Isa, Zeph, Jer, Ezek, 1 Kgs, 1-2 Chr, Zech; Luke, 1 Pet, Jude, Heb, Eph, Matt, John, Mark, Acts, Rev.
+
+[Corrected in review 2 by d04, 2027-01-02: the psalms are listed at the book's place in the reference. The reference gives Psalms an open range that overlaps every later book, and a psalm is placed by its heading or content where the text gives ground (rule 3 of decisions-review1-d01). By that rule Ps 74 and 79, which speak of the sanctuary burned and Jerusalem laid in ruins (74:3-8; 79:1), stand after the fall of Jerusalem, beside Jeremiah and Ezekiel; Ps 23 and 28 are headed «לְדָוִד»; Ps 77, 78, 79 and 80 are headed «לְאָסָף»; Ps 95, 100 and 119 have no heading that places them (Heb 4:7 gives Ps 95 «ἐν Δαυὶδ»). The order of the list below is kept as the study wrote it. No count depends on it; the directions that do depend on it are stated with their basis at section 5, items 1 and 2.]
 
 Basis: N = named (shepherd, flock or shepherding words said of YHWH and his people, or of those set over them); D = described in other words (leading, gathering, pasture, the lost and straying sheep); S = shown in an account. Where a narrower concept holds a passage, it is named; the passage is counted here because it shows this concept too.
 
@@ -188,7 +192,7 @@ Basis: N = named (shepherd, flock or shepherding words said of YHWH and his peop
 - **P40. Jer 31:10.** N. «מְזָרֵה יִשְׂרָאֵל יְקַבְּצֶנּוּ וּשְׁמָרוֹ כְּרֹעֶה עֶדְרוֹ».
   - The one who scattered is the one who gathers.
 - **P41. Jer 50:6-7, 17-19.** N.
-  - «צֹאן אֹבְדוֹת הָיוּ [ketiv היה] עַמִּי רֹעֵיהֶם הִתְעוּם» (50:6).
+  - «צֹאן אֹבְדוֹת היה (qere הָיוּ) עַמִּי רֹעֵיהֶם הִתְעוּם» (50:6). [Corrected in review 2 by d04, 2027-01-02: the record printed the qere «הָיוּ» in the text and the ketiv in brackets («צֹאן אֹבְדוֹת הָיוּ [ketiv היה] עַמִּי»). The edition writes the ketiv «היה»; a quotation gives the written text and marks the qere beside it (the rule of the standing council, decisions-review1-d07, R5, and the points from the first review). Section 5, item 14, quoted the verse with the qere and no mark at all, and the queued link line on Matt.10.5a repeats the reversed form; both are corrected, the queue by an appended line.]
   - «נְוֵה־צֶדֶק ... יְהוָה» (50:7): YHWH himself is "the pasture of righteousness" of their fathers.
   - «שֶׂה פְזוּרָה יִשְׂרָאֵל» (50:17).
   - «וְשֹׁבַבְתִּי אֶת־יִשְׂרָאֵל אֶל־נָוֵהוּ וְרָעָה הַכַּרְמֶל וְהַבָּשָׁן ... וְהַגִּלְעָד» (50:19).
@@ -267,7 +271,7 @@ Basis: N = named (shepherd, flock or shepherding words said of YHWH and his peop
   - The Son of Man, the king (25:34), judges as a shepherd, as YHWH judges «בֵּין־שֶׂה לָשֶׂה» in Ezek 34:17 (link Matt.25.31b>L5).
 - **P63. Matt 26:31-32, 56; 28:7.** N.
   - «γέγραπται γάρ· Πατάξω τὸν ποιμένα, καὶ διασκορπισθήσονται τὰ πρόβατα τῆς ποίμνης· μετὰ δὲ τὸ ἐγερθῆναί με προάξω ὑμᾶς εἰς τὴν Γαλιλαίαν» (26:31-32).
-  - The striking is fulfilled that night: «τοῦτο δὲ ὅλον γέγονεν ἵνα πληρωθῶσιν αἱ γραφαὶ τῶν προφητῶν. Τότε οἱ μαθηταὶ πάντες ἀφέντες αὐτὸν ἔφυγον» (26:56).
+  - The striking is fulfilled that night: «τοῦτο δὲ ὅλον γέγονεν ἵνα πληρωθῶσιν αἱ γραφαὶ τῶν προφητῶν. τότε οἱ μαθηταὶ πάντες ἀφέντες αὐτὸν ἔφυγον» (26:56) [Corrected in review 2 by d04, 2027-01-02: the record printed «Τότε»; SBLGNT prints «τότε» in lower case. The queued concept link on Matt.26.55a carries the same span and is corrected by an appended line].
   - The going before is announced: «προάγει ὑμᾶς εἰς τὴν Γαλιλαίαν» (28:7).
 - **P64. John 10:1-18.** N.
   - The shepherd enters by the door.
@@ -326,6 +330,7 @@ Each later place points to the earlier. "Holds" means an existing link in the ma
    - The psalm takes up the exodus verb and adds "like a flock". What Exodus said of leading, the psalm discloses as shepherding.
 2. **Ps 80:2 → Gen 49:24 (with 48:15).** «רֹעֵה יִשְׂרָאֵל ... נֹהֵג כַּצֹּאן יוֹסֵף» / «מִשָּׁם רֹעֶה אֶבֶן יִשְׂרָאֵל» in Joseph's blessing, and «הָאֱלֹהִים הָרֹעֶה אֹתִי» in Jacob's blessing of Ephraim and Manasseh (Gen 48:15). Both passages name Joseph's sons (Ps 80:3).
    - No link exists. Queued as a candidate (allusion, possible). The shared words are «רֹעֶה» with «יִשְׂרָאֵל» in a Joseph setting; the construction differs.
+   - [Corrected in review 2 by d04, 2027-01-02: the queued line gives as the basis of direction "Psalms is the later text (reference of facts)". The reference does not give it: Psalms (from 1446 BC, open end) overlaps Genesis (1446-1406 BC), and the reference's rule is that the direction between overlapping books is judged from the texts and recorded with its basis (facts/order-of-writing.json, order.rule; rule 3 of decisions-review1-d01). The text gives a basis here: the heading «לַמְנַצֵּחַ אֶל־שֹׁשַׁנִּים עֵדוּת לְאָסָף מִזְמוֹר» (80:1) names Asaph, whom the text places in David's day (1 Chr 16:5, 7; 2 Chr 29:30), and the psalm tells the vine brought out of Egypt and planted as past (80:9-12). So Ps 80 is later than Genesis on the text's own ground. The same holds for item 1: Ps 77 is headed «לְאָסָף» (77:1) and tells the going out as past (77:16-21). A line is appended to the Psalms queue restating the basis of the candidate.]
 3. **Ps 78:71 → 2 Sam 5:2; 7:8.** The queue line already in the Psalms queue (recorded in U0189) is not repeated.
 4. **1 Kgs 22:17 → Num 27:17.** «כַּצֹּאן אֲשֶׁר אֵין־לָהֶם רֹעֶה». Queued by U0189; not repeated.
 5. **Zeph 3:19 → Mic 4:6.** «הַצֹּלֵעָה וְהַנִּדָּחָה אֲקַבֵּץ». This is the U0342 strand; left to that study.
@@ -345,7 +350,7 @@ Each later place points to the earlier. "Holds" means an existing link in the ma
     - What the repetition means is the open matter of section 12, matter 3. The link records the words only.
 13. **Matt 9:36 / Mark 6:34 → Num 27:17; 1 Kgs 22:17.** «ὡσεὶ πρόβατα μὴ ἔχοντα ποιμένα» / «כַּצֹּאן אֲשֶׁר אֵין־לָהֶם רֹעֶה» (Rahlfs «ὡσεὶ πρόβατα οἷς οὐκ ἔστιν ποιμήν»). Holds (Matt.9.35a>L1, L2; Mark.6.30a>L0).
     - What the Gospels disclose: the shepherd Moses asked YHWH to appoint for his congregation stands before the crowd and does what a shepherd does, teaching and feeding (Mark 6:34-44). Joshua, whose name is Jesus' name, was the first answer to that prayer (Num 27:18). The text does not draw the name together; that is recorded as an observation, not a disclosure.
-14. **Matt 10:6; 15:24 → Jer 50:6.** «τὰ πρόβατα τὰ ἀπολωλότα οἴκου Ἰσραήλ» / «צֹאן אֹבְדוֹת הָיוּ עַמִּי רֹעֵיהֶם הִתְעוּם» (Rahlfs Jer 27:6 «πρόβατα ἀπολωλότα ἐγενήθη ὁ λαός μου»).
+14. **Matt 10:6; 15:24 → Jer 50:6.** «τὰ πρόβατα τὰ ἀπολωλότα οἴκου Ἰσραήλ» / «צֹאן אֹבְדוֹת היה (qere הָיוּ) עַמִּי רֹעֵיהֶם הִתְעוּם» [Corrected in review 2 by d04, 2027-01-02: the record quoted «צֹאן אֹבְדוֹת הָיוּ עַמִּי», the qere with no mark; see P41] (Rahlfs Jer 27:6 «πρόβατα ἀπολωλότα ἐγενήθη ὁ λαός μου»).
     - No link exists. Queued on Matt.10.5a as a candidate (allusion, probable).
     - "Lost sheep" is said of the whole people only here in the Old Testament; Ezek 34:4, 16 has the lost one (singular) of the flock.
     - Matt 15:24 repeats 10:6 (Matt.15.21b>L0).
@@ -567,7 +572,7 @@ What the text presents as spoken at one time and fulfilled at another:
 Textual:
 1. **Gen 48:15.** MT «הָרֹעֶה אֹתִי» ("who shepherded me"); Rahlfs «ὁ τρέφων με» ("who feeds me"). The sense is near; the Greek does not keep the shepherd's figure.
 2. **Gen 49:24.** MT «מִשָּׁם רֹעֶה אֶבֶן יִשְׂרָאֵל»; Rahlfs «ἐκεῖθεν ὁ κατισχύσας ισραηλ». The Greek has no shepherd. The Hebrew syntax of «מִשָּׁם» ("from there", or by repointing «מִשֵּׁם», "by the name of") is uncertain. Citation needed: the ancient versions (Targum Onqelos, Peshitta) would show how it was read.
-3. **Ps 100:3.** Ketiv «וְלֹא אֲנַחְנוּ», "and not we ourselves"; qere «וְלוֹ אֲנַחְנוּ», "and we are his". Rahlfs (99:3) follows the ketiv («καὶ οὐχ ἡμεῖς»). Either way "his people and the flock of his pasture" follows.
+3. **Ps 100:3.** Ketiv «ולא אֲנַחְנוּ» (read «וְלֹא»), "and not we ourselves" [Corrected in review 2 by d04, 2027-01-02: the record printed the ketiv pointed, «וְלֹא»; the edition writes it unpointed, «ולא»]; qere «וְלוֹ אֲנַחְנוּ», "and we are his". Rahlfs (99:3) follows the ketiv («καὶ οὐχ ἡμεῖς»). Either way "his people and the flock of his pasture" follows.
 4. **Hos 4:16.** The Hebrew has no mark of a question. Three readings:
    - a statement of threat: YHWH will pasture them like a lamb in the open, exposed (after the stubborn heifer);
    - a question: "can YHWH now pasture them like a lamb in a broad place?";
@@ -579,7 +584,7 @@ Textual:
 7. **Isa 56:11.** MT «וְהֵמָּה רֹעִים»; Rahlfs «καί εἰσιν πονηροί». The Greek reads רָעִים, "evil".
 8. **Isa 63:11.** MT «אֵת רֹעֵי צֹאנוֹ» (plural: Moses and Aaron, or Moses and the leaders); Rahlfs «τὸν ποιμένα τῶν προβάτων» (singular: Moses). The Greek also has «ἐκ τῆς γῆς» for «מִיָּם». Heb 13:20 agrees with the Greek in the singular (section 5, item 26). Citation needed: whether Hebrew manuscripts read the singular רֹעֵה; the apparatus of BHS would give it.
 9. **Jer 17:16.** MT «לֹא־אַצְתִּי מֵרֹעֶה אַחֲרֶיךָ» ("I have not hastened from being a shepherd after you"); Rahlfs «οὐκ ἐκοπίασα κατακολουθῶν ὀπίσω σου». Whether the prophet calls himself a shepherd is open; not counted.
-10. **Jer 50:6.** Ketiv «היה» and «הרים שובבים» ("backsliding mountains"); qere «הָיוּ» and «שׁוֹבְבוּם» ("they turned them away on the mountains").
+10. **Jer 50:6.** Ketiv «היה» and «הָרִים שובבים» ("backsliding mountains"); qere «הָיוּ» and «שׁוֹבְבוּם» ("they turned them away on the mountains"). [Corrected in review 2 by d04, 2027-01-02: the record printed «הרים שובבים» unpointed as if both words were ketiv; the edition points «הָרִים», and only «שובבים» is written without its vowels.]
 11. **Ezek 34:16.** MT «וְאֶת־הַשְּׁמֵנָה וְאֶת־הַחֲזָקָה אַשְׁמִיד», "the fat and the strong I will destroy"; Rahlfs «καὶ τὸ ἰσχυρὸν φυλάξω», "the strong I will guard". The Greek reads אֶשְׁמֹר. The MT fits 34:17-22, the judgement of the fat sheep that push the weak; the Greek fits the care of 34:16a.
 12. **Ezek 34:25.** MT «וְכָרַתִּי לָהֶם בְּרִית שָׁלוֹם»; Rahlfs «καὶ διαθήσομαι τῷ δαυιδ διαθήκην εἰρήνης». The Greek names David as the one with whom the covenant of peace is made.
 13. **Ezek 34:24; 37:22.** MT «נָשִׂיא» and «מֶלֶךְ אֶחָד»; Rahlfs «ἄρχων» in both places.
@@ -601,8 +606,16 @@ Textual:
 
 Of interpretation:
 20. **Zech 13:7, who the shepherd is.** Section 12, matter 3.
+21a. **Jer 12:10, whose shepherds destroy YHWH's vineyard.** [Added in review 2 by d04, 2027-01-02.] The record (P35) counts the verse and says that the text does not name the shepherds. Two readings have support in the text.
+    - *Israel's own rulers*, the shepherds who fail, as in Jer 10:21; 23:1-2. Support: the vineyard and portion are YHWH's («כַרְמִי ... חֶלְקָתִי», 12:10), as the flock is his in 23:1; «כִּי אֵין אִישׁ שָׂם עַל־לֵב» (12:11) is a charge on the land's own people.
+    - *The enemy who come against the land*, rulers or armies called shepherds, as in Jer 6:3 «אֵלֶיהָ יָבֹאוּ רֹעִים וְעֶדְרֵיהֶם» (which the record sets aside, section 9). Support: the setting is YHWH giving his beloved «בְּכַף אֹיְבֶיהָ» (12:7), the beasts of the field called to devour (12:9), and «עַל־כָּל־שְׁפָיִם בַּמִּדְבָּר בָּאוּ שֹׁדְדִים» (12:12); the shepherds trample the portion and make it a desolation, the work of an invader.
+    - The text does not decide. Whether the verse is then counted is entered in the dispute register (rv2-d04-003).
 21. **Zech 11:8, the three shepherds cut off in one month.** The text does not name them. Citation needed: an identification would come from the commentaries, and none is made here.
 22. **Ezek 34:23-24, "my servant David".** Either David raised, or a king of David's line called by his name. The text says «אֵת עַבְדִּי דָוִיד ... וְעַבְדִּי דָוִד נָשִׂיא בְתוֹכָם», and 37:25 «וְדָוִד עַבְדִּי נָשִׂיא לָהֶם לְעוֹלָם». Recorded in U0096, where it belongs. John 10:16 names Jesus as the one shepherd.
+23. **Whether the unmarked take-ups disclose the meaning of the earlier passages.** [Added in review 2 by d04, 2027-01-02.] John 10:16 (Ezek 34:23; 37:22-24), Heb 13:20 (Isa 63:11), 1 Pet 2:25 (Isa 53:6; Ezek 34:16), Luke 19:10 (Ezek 34:16), Matt 25:32 (Ezek 34:17), Rev 7:17 (Isa 49:10), Mark 6:34 and Matt 9:36 (Num 27:17), and Ps 77:21 (Exod 15:13).
+    - *They disclose it.* Support: the later texts take up runs of the earlier words on the same matter and name the one who does what the earlier text promised or described: «μία ποίμνη, εἷς ποιμήν» with «καὶ ἄλλα πρόβατα ἔχω» answers «רֹעֶה אֶחָד» and «גּוֹי אֶחָד ... וּמֶלֶךְ אֶחָד» (Ezek 37:22-24); 1 Pet 2:22-25 takes up Isa 53:9, 4-5 and 6 one after another and applies the servant's words to Christ; Luke 19:10 gives as the purpose of the Son of Man's coming the seeking that YHWH said he would do («אֶת־הָאֹבֶדֶת אֲבַקֵּשׁ», Ezek 34:16).
+    - *They take up the words for a subject of their own, and do not say what the earlier passage meant.* Support: none of these places marks a citation or says that the earlier words are fulfilled, as Matt 2:5; 26:31, 56; 27:9 and Mark 14:27, 49 do in the same concept; Heb 13:20 sets the words beside «ἐκ νεκρῶν», which Isaiah does not have; Matt 25:32 says «ὥσπερ ὁ ποιμήν», a comparison. Rule 6 of decisions-review1-d01 records such a relation as a taking up, with the question of disclosure left as a reading.
+    - The text does not decide between them for each place; the record keeps both.
 
 ## 11. Outside sources
 
