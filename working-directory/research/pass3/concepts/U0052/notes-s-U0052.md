@@ -28,3 +28,9 @@
 - The Greek Old Testament forms of the key verses were read in the CCAT Rahlfs text: Exod 33:19; 34:6-7; Num 14:18; Ps 85:5, 15; 98:8; 102:8; 110:4; 111:4; 114:5; 144:8; Joel 2:13; Jonah 4:2; Nah 1:3; Mic 7:18; 2 Chr 30:9; Jer 26:28; 37 (no 30:10-11 there); 39:18.
 - The link statuses of every counted passage were read in each book's links.jsonl (by the passage id, and by grep for ids the matrix does not list).
 - Result of this stage: 49 passages in 19 books (Exod, Ps, Num, Deut, Jonah, Nah, Mic, Isa, Joel, Dan, Jer, Lam, 1 Kgs, 2 Kgs, 2 Chr, Neh, Jas, Luke, Rom). Of the 27 in the books of the seven merged records, 20 are held by those records; 29 passages are not held.
+
+## Stage 2: the record and the matters handed on
+
+- Before writing the record the clone was brought up to date, and the queues were searched for lines naming U0052. One line was found, from the study of U0519 (God who keeps covenant and steadfast love, finished): it links Exod 34:7 to U0519, overlapping U0052. The record of U0519 was read. It holds the Deuteronomic form «שֹׁמֵר הַבְּרִית וְהַחֶסֶד». So the three passages that have the form alone (1 Kgs 8:23; 2 Chr 6:14; Neh 1:5), which had been counted at stage 1, were moved to the boundary and left to U0519. Deut 7:9-10, Dan 9:4 and Neh 9:32 stay counted, because there the form is joined to the repaying, to the compassion and pardons, or to the quotation of the name. The count is now 46 passages in 18 books (1 Kings dropped), 20 of them held by the merged records and 26 not held.
+- record.md was written, with sections 1-13. The passages of section 2 were rendered from the passage files by a script that only formats; every sentence was written by reading.
+- handed-on.jsonl was written, with eight matters (U0052.H1-H8).
