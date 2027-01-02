@@ -205,7 +205,8 @@ Their own words show God's rest on the seventh day, which is U0004. Whether U000
 ## 3. Words and expressions
 
 - **Rest and resting place:**
-  - «מְנוּחָה» (Deut 12:9; Ps 95:11 «מְנוּחָתִי»; 132:8 «לִמְנוּחָתֶךָ»; 132:14 «מְנוּחָתִי»; 1 Chr 28:2 «בֵּית מְנוּחָה»; Isa 66:1 «מְקוֹם מְנוּחָתִי»);
+  - «מְנוּחָה» (Deut 12:9; Ps 95:11 «מְנוּחָתִי»; 132:8 «לִמְנוּחָתֶךָ»; 132:14 «מְנוּחָתִי»; 1 Chr 28:2 «בֵּית מְנוּחָה»; Isa 66:1 «מָקוֹם מְנוּחָתִי»);
+    - Corrected in review 3 by d01, 2027-01-02: Isa 66:1 reads «וְאֵי־זֶה מָקוֹם מְנוּחָתִי», with «מָקוֹם» in the absolute, as section 2 quotes it. Earlier wording: «מְקוֹם מְנוּחָתִי». Reason: a quotation is given as the edition prints it. The same form stands in U0105.H3, which is not changed. This note serves for it. No queue line is affected (the span of Isa.66.1a is quoted rightly).
   - «נוּחַ» (2 Chr 6:41 «לְנוּחֶךָ»);
   - «הֵנִיחַ לְ־» (B1);
   - LXX «κατάπαυσις» (Deut 12:9; Ps 94:11; 131:14; Isa 66:1) and «ἀνάπαυσις» (Ps 131:8);
@@ -280,7 +281,8 @@ Each link was looked up in the matrix, the Pass 3 `links.jsonl` (in every record
 ## 8. Divergent readings
 
 - **D1. The heading of Ps 95.** The WLC has none; LXX 94:1 reads «αἶνος ᾠδῆς τῷ Δαυιδ».
-- **D2. Ps 95:8-9.** The Hebrew names the places «כִּמְרִיבָה כְּיוֹם מַסָּה». LXX 94:8 renders them as nouns, «ὡς ἐν τῷ παραπικρασμῷ κατὰ τὴν ἡμέραν τοῦ πειρασμοῦ». LXX 94:9 reads «ἐδοκίμασαν» where Heb 3:9 reads «ἐν δοκιμασίᾳ» (RP «ἐδοκίμασάν με»).
+- **D2. Ps 95:8-9.** The Hebrew names the places «כִּמְרִיבָה כְּיוֹם מַסָּה». LXX 94:8 renders them as nouns, «ὡς ἐν τῷ παραπικρασμῷ κατὰ τὴν ἡμέραν τοῦ πειρασμοῦ». LXX 94:9 reads «ἐδοκίμασαν» where Heb 3:9 reads «ἐν δοκιμασίᾳ» (RP «ἐδοκιμασάν με»).
+  - Corrected in review 3 by d01, 2027-01-02: the RP reading is quoted as the SBLGNT apparatus in the library prints it («• ἐν δοκιμασίᾳ WH Treg NA28 ] ἐδοκιμασάν με RP», Hebrews 3:9), as section 2 already gives it. Earlier wording: «ἐδοκίμασάν με». No queue line is affected.
 - **D3. Ps 132:8 and 14 in the Greek.** 131:8 reads «ἀνάπαυσιν»; 131:14 reads «κατάπαυσίς». One Hebrew word is rendered by two Greek words.
 - **D4. Isa 66:1 against Ps 132:14.** "This is my resting place for ever" (Ps) against "what place is my resting place?" (Isa). Recorded, not harmonized.
 - **D5. 2 Chr 6:41 against Ps 132:8-9.**
@@ -291,6 +293,11 @@ Each link was looked up in the matrix, the Pass 3 `links.jsonl` (in every record
 - **D6. Heb 3:9-10 against LXX Ps 94:9-10.** Hebrews sets «τεσσεράκοντα ἔτη» with the seeing of the works and adds «διὸ» before «προσώχθισα». In 3:17 it joins the forty years to the anger («τίσιν δὲ προσώχθισεν τεσσεράκοντα ἔτη»). «ταύτῃ» is read for LXX «ἐκείνῃ» (RP «ἐκείνῃ»).
 - **D7. Heb 4:8 against Josh 21:44.** «εἰ γὰρ αὐτοὺς Ἰησοῦς κατέπαυσεν» against LXX Josh 21:44 «καὶ κατέπαυσεν αὐτοὺς κύριος κυκλόθεν» (Hebrew «וַיָּנַח יְהוָה לָהֶם»). In Joshua the subject is the LORD; in Hebrews it is Joshua; and Joshua says the rest was given while Hebrews says it was not this rest. Recorded, not harmonized (H2).
 - **D8. Heb 4:4 against LXX Gen 2:2.** Hebrews reads «Καὶ κατέπαυσεν ὁ θεὸς ἐν τῇ ἡμέρᾳ τῇ ἑβδόμῃ ἀπὸ πάντων τῶν ἔργων αὐτοῦ»; LXX reads «καὶ κατέπαυσεν τῇ ἡμέρᾳ τῇ ἑβδόμῃ ἀπὸ πάντων τῶν ἔργων αὐτοῦ ὧν ἐποίησεν». Hebrews adds «ὁ θεὸς» and «ἐν» and leaves out «ὧν ἐποίησεν». The Hebrew of Gen 2:2 has «וַיִּשְׁבֹּת», not the root of «מְנוּחָה». The join of the two passages by one word stands in the Greek.
+
+- **D9. The placement of Ps 95 and «ἐν Δαυίδ» (Heb 4:7).** Added in review 3 by d01, 2027-01-02. The record places Ps 95 in David's time on the Greek heading, and adds Heb 4:7 «ἐν Δαυὶδ λέγων μετὰ τοσοῦτον χρόνον» in support.
+  - (a) «ἐν Δαυίδ» names David as the one through whom God spoke. The Greek heading «αἶνος ᾠδῆς τῷ Δαυιδ» agrees.
+  - (b) «ἐν Δαυίδ» names the book, the psalms called David's, as «ἐν Ἠλίᾳ» names the passage in Rom 11:2. Heb 4:7 then dates the psalm only as «μετὰ τοσοῦτον χρόνον» after Joshua (4:8), and the placement rests on the Greek heading alone, against the Hebrew's silence (D1).
+  - On either reading the psalm stands after Joshua and before Hebrews, and no link in section 7 rests on the difference.
 
 ---
 
@@ -305,6 +312,8 @@ No counted verse has a ketiv in the edition.
 None was read for this concept, so nothing is claimed. The citations would come from Philo's writings on the sabbath and God's rest, and from rabbinic writings on the sabbath and the rest to come (an edition of the Mishnah); none of these is in the library's index, so each is "citation needed".
 
 *Note of 2027-01-02, by the same analyst (A13), made in the study of U0004:* the statement above is wrong for Philo. His Legum Allegoriae I-III (Greek, ed. Cohn, First1KGreek) was already in the library index, entered by s-U0027. It comments on Gen 2:1-3 and God's rest (Leg. 1.2-6, 16-18) and is read in the U0004 record, section 10. The text above is left as written.
+
+- Corrected in review 3 by d01, 2027-01-02. The analyst's note above reports a fault in this section. As the review directs, I tested it as a finding, and it holds. INDEX.md lists Philo, Legum Allegoriae I-III (`sources/raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0018/tlg002/tlg0018.tlg002.1st1K-grc1.xml`), downloaded 2027-01-02 02:46, before this study. So "none of these is in the library's index" is not true of Philo. The "citation needed" stands for the rabbinic writings on the rest to come: the index holds tractates of the Mishnah from Sefaria, but none on the sabbath or on God's rest. Philo's reading of Gen 2:2-3 (God's rest, «κατέπαυσεν» and not «ἐπαύσατο», Leg. 1.5-6) is read and recorded in the U0004 record, section 10. It bears here only on B2 and H1, through Heb 4:4, and this record claims nothing from it. The earlier wording is kept above.
 
 ---
 

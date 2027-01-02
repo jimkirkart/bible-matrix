@@ -131,3 +131,39 @@ None. I weighed one likeness and found it sound. Jer 33:12-13 is counted, though
 HO-U0274-01 to -11 are sound. Each gives the passages, each option with its support, and what would settle it. HO-01 joins the earlier handings-on without repeating their decision. HO-02 hands on the Books, and every line outside them names it. HO-03 carries the entry's open disagreements on the gathering. HO-04 to -06 are open readings held without links. HO-07 to -09 are bounds, held. HO-10 gives evidence on the entry's open items without closing them. HO-11 is for the word study.
 
 **Count for U0274:** corrections 2; readings added 2; register entries 0.
+
+---
+
+## U0105. YHWH's rest, and hearing his voice today: the rest that remains for the people of God
+
+**What I read.**
+- The entry (concept list 47, with 47.1-2) and its open disagreement on U0004.
+- `concepts/U0105/record.md` (13 passages counted; B1, 22 held; B2, 3 held; sections 1-13), `notes-s-U0105.md` and `handed-on.jsonl` (H1-H5), in full.
+- The 31 queue lines of phase "concept study U0105" in 13 books: 6 concept links, 22 held lines on H2 and 3 held lines on H1.
+- In Hebrew, with context: Ps 95; 132; Deut 12:8-11; Isa 66:1-2; 1 Chr 28:2-3; 2 Chr 6:40-42; every B1 verse at its place (Exod 33:14; Num 10:33-36; Deut 3:20; 25:19; Josh 1:13-15; 21:43-45; 22:4; 23:1; 2 Sam 7:1, 11; 1 Kgs 5:18; 8:56; 1 Chr 22:9, 18; 23:25; 2 Chr 14:5-6; 15:15; 20:30; Isa 14:3; 28:12; 63:14; Mic 2:10); Gen 2:2-3; Exod 20:11; 31:17.
+- In Greek: Heb 3:7-4:11; Acts 7:48-50; Matt 11:28-29; Rev 14:13; Rom 11:2. In Rahlfs: Ps 94:1, 8-11; 131:8, 14; Deut 12:9; Isa 66:1; Josh 21:44; Gen 2:2.
+- The SBLGNT apparatus in the library for Heb 3:9, 10; 4:3, 7 and Acts 7:49. Each reading the record gives stands there.
+- The OSHB XML of Ps 95, 132, Deut 12, Isa 66, 1 Chr 28 and 2 Chr 6. No counted verse has a Ketiv, as section 9 says.
+- INDEX.md, for the analyst's later note on Philo.
+
+Every queued span, linked or held, lies within its passage. The held lines name the handed-on matter on which they wait, and the six lines that stand meet the test in their own words. Five of them are outside the Books and name H3 (R2-d07 rules 3 and 5). Heb 3:12-15 is counted for the summons with the hardening, which the contained U0681 does not hold alone, so it is not a second link for "today" (R2-d07 rule 1). God's seventh-day rest (B2) is held and not counted on Hebrews' reading of it (R2-d08 rule 3). The first hearers' rest (the land, the resting place in Zion) is kept apart from Hebrews' disclosure. Every direction in section 7 is stated with its basis, and the one without a basis (Isa 66:1 → Ps 132:14) is recorded as unsettled and handed on (H5). No counted passage rests on an outside reading.
+
+### Plainly wrong (corrected)
+
+1. **Section 3: Isa 66:1 misquoted.** The record had «מְקוֹם מְנוּחָתִי». The edition reads «וְאֵי־זֶה מָקוֹם מְנוּחָתִי», with «מָקוֹם» in the absolute, and section 2 quotes it rightly. Corrected and marked. The same form stands in H3 of `handed-on.jsonl`. As in review 2, I noted it in the record and left the handed-on line as written. No queue span is affected.
+2. **D2: the RP reading at Heb 3:9.** The record had «ἐδοκίμασάν με». The apparatus in the library prints «ἐδοκιμασάν με RP», as section 2 of the record already gives it. Corrected and marked.
+3. **Section 10: Philo said not to be in the library.** The record said that Philo's writings on God's rest are not in the library's index. The analyst's own later note, made in the U0004 study, says that this is wrong. I tested the note as a finding. INDEX.md lists Philo, Legum Allegoriae I-III (First1KGreek), downloaded at 02:46 that day, before this study. So the note holds. I marked the correction, with the earlier wording and the note kept. The "citation needed" stands for the rabbinic writings. The record claims nothing from Philo, whose reading of Gen 2:2 is in the U0004 record (section 10). No queue line is affected.
+
+### Left open by the text (readings added)
+
+1. **D9. «ἐν Δαυίδ» in Heb 4:7 and the placement of Ps 95.** The record places the psalm on the Greek heading and cites Heb 4:7 in support. «ἐν Δαυίδ» may name the man through whom God spoke. Or it may name the book, as «ἐν Ἠλίᾳ» names a passage in Rom 11:2, and then Heb 4:7 dates the psalm only "so long after" Joshua. Both readings are recorded. No link rests on the difference.
+
+### Other findings (dispute register)
+
+None.
+
+### Handed-on matters
+
+H1-H5 are sound. H1 carries the entry's open disagreement on U0004. H2 is a real bound: the Includes give the first hearers' rest "with Deut 12:9", and Hebrews says Joshua did not give it (4:8) where Josh 21:44 says YHWH gave rest. H3 hands on the Books. H4 joins U0063.H5 and does not repeat it. H5 leaves the direction unsettled where the books overlap. One handed-on line (H3) carries the misquotation corrected above. The correction in the record serves for it.
+
+**Count for U0105:** corrections 3; readings added 1; register entries 0.
