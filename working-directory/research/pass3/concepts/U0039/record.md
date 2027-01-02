@@ -62,6 +62,7 @@ Where two books overlap in the reference, I judge the order from the texts and g
 - The furnishings as means of approach (U0074, U0081).
 - YHWH's presence "with" a servant or a people on the way, where no dwelling in their midst is named. That is U0036, with the placement question at H1.
 - The name put in the house (U0040), where the text speaks of the name and not of YHWH's dwelling. The boundary is at Deut 12:5 (D4).
+- *Decided in review 1 by d07, 2027-01-02 (rv1-d11-001):* the entry's exclusion of "YHWH's presence in the heavens or the temple named apart from the people" stands, and belongs in this list; a record does not drop an exclusion of the entry (council rule R4, `council/register/decisions-review1-d07.md`). Read against it: Isa 33:5 (passage 56) is kept, because it joins the dwelling on high to Zion in one clause, the relation the entry includes at 1 Kgs 8:27-30; Heb 8:2-5 (passage 88) is kept as the later disclosure of the pattern of Exod 25:9, 40, which the entry includes; Heb 9:11, 24 and Matt 23:21 (passages 88 and 93) are excluded; Rev 13:6 (passage 100) is handed on (D17; H6). The record's inclusions in item 8 above ('God's dwelling in the temple while it stood (Matt 23:21)'; 'the heavenly tent (Heb 8:2, 5)') are to be read with this decision; the earlier wording is kept.
 
 **How the entry stands against the text.** The entry's core holds: the dwelling has its own verb (שָׁכַן), its own place (the sanctuary, the camp, the land, Zion), its own conditions of purity, and its own promise "for ever". Three findings go beyond the entry.
 - The text itself names the purpose of the exodus as the dwelling (Exod 29:46), and it joins the dwelling to the covenant formula in six places of Scripture: Exod 29:45; Lev 26:11-12; Ezek 37:27; Zech 2:15; 2 Cor 6:16; Rev 21:3. Jub 1.16 joins them too, as usage only. (Corrected in review 1 by d11, 2027-01-02: the record counted Jubilees among seven places of "the text"; Jubilees is not Scripture, and section 5 rightly gives six.) See the relation to U0413 in section 5.
@@ -382,6 +383,7 @@ What this bears on:
 **56. Isa 33:5 (Isa.33.2a). Described.** «נִשְׂגָּב יְהוָה כִּי שֹׁכֵן מָרוֹם מִלֵּא צִיּוֹן מִשְׁפָּט וּצְדָקָה».
 - YHWH "dwells on high". From there he fills Zion with justice.
 - The dwelling on high and the filling of Zion stand together. Compare 33:20-22, Jerusalem a tent that will not be moved, and "there YHWH is majestic for us".
+- *Decided in review 1 by d07, 2027-01-02 (rv1-d11-001):* kept. The clause joins the dwelling on high to Zion («כִּי שֹׁכֵן מָרוֹם מִלֵּא צִיּוֹן מִשְׁפָּט וּצְדָקָה»): heaven his dwelling, and his people's city the place of his acts, as the entry includes at 1 Kgs 8:27-30. The queued span «כִּי שֹׁכֵן מָרוֹם» names the height alone, which the entry excludes, so it is widened to the whole clause; a line is appended to the queue of Isaiah.
 
 **57. Isa 57:15 (Isa.57.14a). Named.** «כִּי כֹה אָמַר רָם וְנִשָּׂא שֹׁכֵן עַד וְקָדוֹשׁ שְׁמוֹ מָרוֹם וְקָדוֹשׁ אֶשְׁכּוֹן וְאֶת־דַּכָּא וּשְׁפַל־רוּחַ».
 - The one who "inhabits eternity" says: "I dwell in the high and holy place, and with the crushed and lowly in spirit."
@@ -539,6 +541,7 @@ What this bears on:
 - The true tent was pitched by the Lord. The earthly one served as copy and shadow, after the pattern shown on the mountain (Exod 25:40, explicit citation). Christ entered "through the greater and more perfect tent not made with hands" (9:11), into heaven itself (9:24).
 - Later disclosure of Exod 25:9, 40: the pattern was of a heavenly reality.
 - Usage: Wis 9:8 «μίμημα σκηνῆς ἁγίας ἣν προητοίμασας ἀπ’ ἀρχῆς» ("a copy of the holy tent which you prepared from the beginning", section 10).
+- *Decided in review 1 by d07, 2027-01-02 (rv1-d11-001):* Heb 8:2-5 is kept, as the later disclosure of the pattern of Exod 25:9, 40, which the entry includes: 8:5 cites Exod 25:40 and discloses that the dwelling made in the people's midst was made after a heavenly reality. The basis is restated so, and the span widened to 8:5 (a line is appended to the queue of Hebrews). Heb 9:11, 24 is excluded: it names the tent not made with hands and heaven itself, into which Christ entered «νῦν ἐμφανισθῆναι τῷ προσώπῳ τοῦ θεοῦ ὑπὲρ ἡμῶν», the heavenly sanctuary named apart from a dwelling among a people (the entry's exclusion). The concept link on Heb.9.11b is withdrawn by a line appended to the queue of Hebrews.
 
 ### 1 Corinthians (AD 53-55)
 
@@ -568,6 +571,7 @@ What this bears on:
 **93. Matt 23:21 (Matt.23.16b). Named.** «καὶ ὁ ὀμόσας ἐν τῷ ναῷ ὀμνύει ἐν αὐτῷ καὶ ἐν τῷ κατοικοῦντι αὐτόν».
 - Jesus: whoever swears by the sanctuary swears by it "and by the one who dwells in it".
 - While the house stands, Jesus states that God dwells in it. Then the house is left desolate (23:38). That is U0569.
+- *Decided in review 1 by d07, 2027-01-02 (rv1-d11-001):* excluded. 'The one who dwells in it' names the temple as God's dwelling, in a saying on oaths, with no people named: the entry's exclusion of 'the temple named apart from the people'. The verse is held by U0569, which has its own queued link (matthew queue). The concept link on Matt.23.16b is withdrawn by a line appended to the queue of Matthew.
 
 ### John (AD 60-117)
 
@@ -605,6 +609,7 @@ What this bears on:
 **100. Rev 13:6 (Rev.13.5a). Described.** «βλασφημῆσαι τὸ ὄνομα αὐτοῦ καὶ τὴν σκηνὴν αὐτοῦ, τοὺς ἐν τῷ οὐρανῷ σκηνοῦντας».
 - The beast blasphemes God's name and "his tent", namely "those who tent in heaven".
 - The tent is identified with those who dwell there. Compare U0583's people-as-dwelling.
+- *Decided in review 1 by d07, 2027-01-02 (rv1-d11-001):* not closed. Whether the apposition «τὴν σκηνὴν αὐτοῦ, τοὺς ἐν τῷ οὐρανῷ σκηνοῦντας» names God's tent as the company who dwell with him, or his heavenly dwelling with its heavenly inhabitants, turns on what the verse means, and the text admits both. The readings are added as D17 (section 8) and handed on (H6). The concept link on Rev.13.5a is held until the council decides; a line is appended to the queue of Revelation.
 
 **101. Rev 21:3 (Rev.21.3a). Named.** «Ἰδοὺ ἡ σκηνὴ τοῦ θεοῦ μετὰ τῶν ἀνθρώπων, καὶ σκηνώσει μετ’ αὐτῶν, καὶ αὐτοὶ λαοὶ αὐτοῦ ἔσονται, καὶ αὐτὸς ὁ θεὸς μετ’ αὐτῶν ἔσται».
 - In the new heaven and earth, "the tent of God is with men, and he will tent with them", with the covenant formula in the plural «λαοί», and "God himself will be with them".
@@ -847,6 +852,11 @@ The LXX «καὶ γὰρ ἀπειθοῦντες τοῦ κατασκηνῶσ
 
 The New Testament gives (a) and (b). It does not say that either excludes the other, and it does not speak of Ezek 40-48's house. Left open.
 
+**D17. Rev 13:6, «τὴν σκηνὴν αὐτοῦ, τοὺς ἐν τῷ οὐρανῷ σκηνοῦντας».** (Added in review 1 by d07, 2027-01-02, from rv1-d11-001.)
+- (a) God's tent is the company who dwell with him in heaven, so that the verse names his dwelling with a people. Support: the apposition without «καί» (SBLGNT) makes «τοὺς ... σκηνοῦντας» the tent itself; in 7:15 those who came out of the great tribulation serve «ἐν τῷ ναῷ αὐτοῦ» and «ὁ καθήμενος ἐπὶ τοῦ θρόνου σκηνώσει ἐπ’ αὐτούς»; 21:3 names the tent of God with men; the beast makes war on the saints in the next verse (13:7).
+- (b) God's tent is his heavenly dwelling, and 'those who tent in heaven' are its heavenly inhabitants, named apart from the people on earth. Support: 12:12 «εὐφραίνεσθε, οἱ οὐρανοὶ καὶ οἱ ἐν αὐτοῖς σκηνοῦντες» sets those in heaven against the earth and the sea; 13:6 speaks of blasphemy against what is above, as 13:8 speaks of 'those who dwell on the earth'; the entry excludes YHWH's presence in the heavens named apart from the people.
+Left open; handed on (H6).
+
 ---
 
 ## 9. Textual notes gathered
@@ -970,3 +980,4 @@ These are written in full in `handed-on.jsonl`:
 - **H3.** The placement of U0273 beneath U0039.
 - **H4.** Num 16:3 stands in both the Includes and the Excludes of the entry.
 - **H5.** The overlap of this unit with U0833 and U0569 at John 1:14 and 2:19-21 (with Col 1:19; 2:9 as observations): whether God's dwelling in the Son is a place of this concept, as later disclosure, or only of those units.
+- **H6.** (Handed on in review 1 by d07, 2027-01-02, from rv1-d11-001.) Whether Rev 13:6 names God's dwelling with a people (D17 (a)) or his heavenly dwelling apart from the people (D17 (b)); the concept link queued on Rev.13.5a waits on it.
