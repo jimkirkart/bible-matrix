@@ -98,7 +98,54 @@ In the New Testament, a passage meets test 2 where it describes the Spirit's wri
 - the covenants of the fathers named in the New Testament (Luke 1:72; Acts 3:25; Rom 9:4; Eph 2:12; Gal 3:15-17);
 - the two covenants of Gal 4:24.
 
-## Progress
+## Stages 2 to 4
 
-- Stage 1 done (the facts and the tests).
-- Stage 2 (reading and locating) under way.
+**Stage 2: reading and locating.**
+- I read every passage that the entry and its records cite, and the near passages, in the Hebrew and Greek with their contexts.
+- I read the Greek Old Testament (Rahlfs and Swete), the SBLGNT apparatus, the Apocrypha branch (Baruch 2:30-35; Sirach 17:12; 44:18; 45:7; Jubilees 1:22-23, held in English only), and the Ketiv and Qere of the OSHB.
+- Links were looked up in the matrix, in every form that links.jsonl uses, and in the queues. The helper is /home/user/scratch/study-07/lk2.py, which prints every links.jsonl record that mentions a passage id in any field.
+- The counted passages are in /home/user/scratch/study-07/p408.py: 31 passages, spans checked with the SBLGNT marks kept (q408.py), 0 misses.
+
+**Stage 3: the record.** `record.md` was checked by chk408.py, which keeps the marks: 231 quotations, 0 misses.
+
+**Stage 4.**
+- 11 concept links were appended (isaiah 4, ezekiel 2, and one each in luke, 1-corinthians, romans, matthew and mark).
+- 10 hand-ons were written to `handed-on.jsonl` (59 quotations, 0 misses).
+- The push went through without conflict.
+
+## Decisions taken in the study, and why
+
+- **Hos 2:20 is not counted.** It names "a covenant" cut in that day, with none of the marks of test 1. I applied the test as stated, did not widen it, and handed it on in H1. Ezek 34:25 takes up Hos 2:20.
+- **Isa 54:10; 55:3; 59:21 and 61:8 are counted by test 1b.** They lie outside the entry's books (H1). Isa 55:3 also reads as David's covenant opened to all (D4); I keep both readings open.
+- **Matt 26:28 and Mark 14:24 are counted by test 1c**, the covenant in Jesus' own blood, with the reading left open (H2). The SBLGNT lacks καινῆς.
+- **Luke 22:19-20 is counted and its concept link queued.** The Luke record is not merged in U0408 but named only. The link stands or falls with Luke.P3.H-11 (H3).
+- **Heb 9:1-10 and 9:15-22 are counted by test 1d.** Each passage sets the first covenant against the new or against the time that ends it. d06 Q45 puts the first covenant in itself in U0921 (H4).
+- **Ezek 11:17-20 and 36:24-28 are counted by test 2 and queued.** 2 Cor 3:3 takes them up beside the new covenant. The placement of U0409 is disputed (H6).
+- **No link is queued.**
+  - The direction of Ezek.11.17b>L1 and Ezek.36.24a>L2 (Ezekiel and Jeremiah overlap) is handed on (H10). The texts' own dates (Ezek 8:1; Jer 32:1) favour Jer 32 as the later word, but the date of writing is open, so I do not close it.
+  - Heb 13:20 and Rom 11:27 have no source that their wording shows (H7).
+- **Open disagreement 2 of the entry** (the Levites; Jer 33:14-26 not in the Greek) is already handed on at U0412.H2 and H3, so I did not hand it on again.
+- **Jer 31:32** (בָּעַלְתִּי / ἠμέλησα) is already handed on at H-U0921-09 and U0305.M5.
+- **Readings favoured and left open.**
+  - On H2 the parallel accounts favour reading (a), the new covenant.
+  - On H10 the texts' dates favour (b).
+  - In both I record every reading and close none.
+- **Facts.** Only Hebrews was signed (see stage 1). 2 Corinthians has 9 analysts, of whom A16 is one; I did not sign it again.
+
+## Lapses noticed in my study of U0412 (not corrected here)
+
+Reading this assignment's review points, I see two places where my U0412 record falls short of them. I leave both to the reviewers, since council members are reviewing finished studies in the same branch:
+- **The psalm's place.** U0412's record places Ps 89 at the position of the book of Psalms (4), although it draws no direction from it. The review point asks that each psalm be placed by its heading or content. Ps 89:1 is headed «מַשְׂכִּיל לְאֵיתָן הָאֶזְרָחִי», and its content laments the throne cast down (89:39-46).
+- **The SBLGNT marks.** U0412 quotes Matt 24:35 without the SBLGNT mark that stands within the span (the edition prints «ὁ οὐρανὸς καὶ ἡ γῆ ⸀παρελεύσεται»), and its header says that the marks are left out.
+
+## Related waiting concepts
+
+- **U0409, the new heart and new spirit (waiting, rank 1, place 63), is the closest.** Its passages are the ones I have just read: Ezek 11:19-20; 36:26-27, with Ezek 18:31 and 2 Cor 3:3. Its placement beneath U0408 is disputed (entry item 11). My counting of Ezek 11 and 36 here (H6), and the Greek «καρδίαν ἑτέραν» for «לֵב אֶחָד» at Ezek 11:19 and Jer 32:39, bear directly on its study.
+- U0756 (the Lord's supper; rank 2) is waiting. It shares 1 Cor 11:25 (H2, H3).
+- U0668 (the two covenants; rank 2) is waiting. It shares Gal 4:24 (H9).
+- U0554 (forgiveness of sins), U0410 (shame in restoration) and U0608 (blood) are waiting and are contained in this unit.
+- U0411 (cleansing), U0763 and U0764 do not appear as waiting in the order as I read it.
+
+## Prayer at the close
+
+I prayed in secret at the close, giving thanks for the promise of the covenant that writes his law on the heart and remembers sins no more, and asking that what I have recorded be true to his word and be corrected where it is not.
