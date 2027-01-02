@@ -160,3 +160,30 @@ U0430.H1-H4 are sound. H1 (rivers and springs of the city or the house with no g
 Corrections: 0. Readings added: 0. Register entries: 1.
 
 ---
+## U0635. The angels who sinned, kept for judgment
+
+**What was read.** The record (sections 1-13, with its dated note on decisions-review2-d07), `notes-s-U0635.md`, `handed-on.jsonl` (H1-H7), the entry (concept-list.md 217.4.1.9.4, beneath U0634), and the 10 lines of the phase "concept study U0635" (jude, 2-peter, 1-peter, isaiah, genesis, matthew, revelation 2, 1-corinthians; none a concept link, since both counted passages are held by the merged records). In the original: Jude 5-13; 2 Pet 2:1-17; 1 Pet 3:18-22; Gen 6:1-4; Job 4:18; 15:15; Ps 82:1-7; Isa 14:4, 12-15; 24:19-23; Dan 10:13, 20; Ezek 28:12-16; Luke 8:31; 10:18; Matt 8:29; 25:41; 1 Cor 6:3; Rev 9:1-2, 11, 14-15; 12:7-9; 20:1-3. In Rahlfs: every Greek span (Isa 24:21-22; Job 4:18; 40:20; 41:24; Prov 30:16; Gen 6:2), and Swete's Gen 6:2, 4 (Swete prints «οἱ ἄγγελοι τοῦ» at 6:2 and «οἱ υἱοὶ τοῦ θεοῦ» at 6:4, as the record says). The outside texts at their library paths: Philo, Quod Deus 1 (First1KGreek: «οἱ ἄγγελοι τοῦ θεοῦ» for Gen 6:4 stands as quoted); Onkelos Gen 6:2 «בְנֵי רַבְרְבַיָּא» (Sefaria); 1 Enoch 10:12; 12:4 in Charles 1912 (the Greek stands in the OCR); Jubilees 5:1, 6, 10; 10:5-11 on the branch. The Ketiv of Job 15:15. The signatures of the facts used: Jude has eight analysts, one of them this study's analyst (A18) under s-U0443, so it is not signed again; Job was signed by this study (nine analysts); the rest have ten or more.
+
+The study is exact and cautious. It counts only the two passages that meet its three tests in their own words, both held by the merged records, and queues no concept link; every other passage is set apart with the test it fails or held with its open reading. It keeps the entry's exclusion of Gen 6:1-4 while recording the readings of the period with their sources and tiers, marks where a source is in translation or is an OCR text, and does not let Charles's modern note decide anything. It rightly finds no direction between Jude and 2 Peter. Its dated note tests the record against the rules decided while it was being pushed.
+
+### Plainly wrong (corrected)
+
+None.
+
+### Left open by the text (readings added)
+
+None. D1-D10 record the readings the text leaves open.
+
+### Other findings (register)
+
+1. **rv3-d05-006.** Isa 24:21-22 is held at the boundary on the open reading of «צְבָא הַמָּרוֹם», though the study's own T2 ("custody or keeping now") and the Description's past judgement fail on every reading: the verbs of 24:21-22 are future. Held, set apart by the true ground, or recorded in the timeline (decisions-review2-d07 rules 3-4).
+
+### Handed-on matters
+
+H1-H7 are sound. H1 (which sin; Gen 6) carries the entry's open disagreement and the exclusion forward without closing them. H2 (1 Pet 3:19-20) joins H-1Pet-05 and states why the passage does not fail on every reading. H3 stands as a matter for the list whatever rv3-d05-006 decides. H4 (the devil's angels and the bound angels) and the queued observations are rightly kept as observations. H5 (the Books) asks nothing now. H6 (the Description's "first": first in 2 Peter, second in Jude) is a true finding that the entry does not hold in every word as the list states it, and is properly for the list. H7 carries H-2Pet-01.
+
+### Count for U0635
+
+Corrections: 0. Readings added: 0. Register entries: 1.
+
+---
