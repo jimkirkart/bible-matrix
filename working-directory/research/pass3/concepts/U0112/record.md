@@ -152,7 +152,7 @@ None. Every passage that Lev.P3.concept.14 holds meets the Description in its ow
 
 ### Held at the boundary on U0112.H6: the test met, but only part of the Description shown (not counted; decisions-review3-d12 rule 3)
 
-Each meets the study's test, but the Description names the appointed times and sabbaths as proclaimed, kept and hallowed, and these name them only under judgment or only as occasions of offering and worship. A held line is queued for each; the widening is handed on as H6.
+Each meets the study's test, but the Description names the appointed times and sabbaths as proclaimed, kept and hallowed, and these name them only under judgment or only as occasions of offering and worship. A held line is queued for each; the widening is handed on as H6. For the offering lists, decisions-review3-d09 rule 2 bears on the matter: the Includes (Lev 23) join the times to their offerings (23:37 «לְהַקְרִיב אִשֶּׁה לַיהוָה»), which the Description does not name; whether that makes the Description's clauses descriptive rather than a bound for these passages is left to the council (H6). For the passages under judgment the Includes have no such joining.
 
 - **H6-1. Num.10.9b** (Num 10:9-10; Numbers). Num 10:10 «וּבְמוֹעֲדֵיכֶם וּבְרָאשֵׁי חָדְשֵׁיכֶם וּתְקַעְתֶּם בַּחֲצֹצְרֹת» (WLC). Test T1. Shows: the appointed times or sabbaths named only as the occasions of offering or worship.
 - **H6-2. Num.15.1a** (Num 15:1-16; Numbers). Num 15:3 «אוֹ בְּמֹעֲדֵיכֶם לַעֲשׂוֹת רֵיחַ נִיחֹחַ לַיהוָה» (WLC). Test T1. Shows: the appointed times or sabbaths named only as the occasions of offering or worship.
