@@ -6,14 +6,14 @@ This file is kept by the agent that assigns the work of the pass, as the Pass 3 
 
 Selected by the standing council on 2 January 2027, in the files `first-group-d01.md` to `first-group-d12.md` beside this one, each with the passages on which the selection rests. The concepts are taken in the order of the approved list.
 
-1. U0166. Vengeance belongs to YHWH: his judging and repaying: waiting
-2. U0013. The covenant (בְּרִית): YHWH binds himself by covenant: waiting
-3. U0023. YHWH remembers his covenant: waiting
-4. U0921. The covenant of YHWH with Israel made at Horeb: kept by him, transgressed by Israel, renewed: waiting
-5. U0535. One Lawgiver and Judge: waiting
-6. U0135. The ten words: waiting
-7. U0305. The covenant as marriage: YHWH the husband of his people, and her harlotry («אִישִׁי»; «וְאֵרַשְׂתִּיךְ לִי לְעוֹלָם»): waiting
-8. U0413. The covenant formula: "they shall be my people, and I will be their God": waiting
+1. U0166. Vengeance belongs to YHWH: his judging and repaying: assigned 2027-01-02, study-01
+2. U0013. The covenant (בְּרִית): YHWH binds himself by covenant: assigned 2027-01-02, study-02
+3. U0023. YHWH remembers his covenant: assigned 2027-01-02, study-03
+4. U0921. The covenant of YHWH with Israel made at Horeb: kept by him, transgressed by Israel, renewed: assigned 2027-01-02, study-04
+5. U0535. One Lawgiver and Judge: assigned 2027-01-02, study-05
+6. U0135. The ten words: assigned 2027-01-02, study-06
+7. U0305. The covenant as marriage: YHWH the husband of his people, and her harlotry («אִישִׁי»; «וְאֵרַשְׂתִּיךְ לִי לְעוֹלָם»): assigned 2027-01-02, study-07
+8. U0413. The covenant formula: "they shall be my people, and I will be their God": assigned 2027-01-02, study-08
 9. U0471. The covenant word of the exodus: waiting
 10. U0096. YHWH's anointed king of David's line: "his anointed", the son of David, the Christ: waiting
 11. U0157. YHWH father to David's son: waiting
