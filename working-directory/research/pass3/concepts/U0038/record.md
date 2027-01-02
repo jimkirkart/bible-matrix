@@ -316,7 +316,7 @@ These show that the glory seen on Sinai, filling the tent and the house, and see
 - `acts/queue.jsonl`: Acts.7.54a (7:55).
 - `revelation/queue.jsonl`: Rev.15.5a (15:8), Rev.21.9a (21:11), Rev.21.22a (21:23).
 
-28 lines in 11 books. The links outside the entry's Books stand as queued (d08 rule 6 (b)); the Books are handed on (H9). No line is queued for the passages the merged records hold, for the four passages of the Includes that fail in their own words (P26-P28, P37), or for any passage of part C.
+28 lines in 10 books. The links outside the entry's Books stand as queued (d08 rule 6 (b)); the Books are handed on (H9). No line is queued for the passages the merged records hold, for the four passages of the Includes that fail in their own words (P26-P28, P37), or for any passage of part C.
 
 ---
 
