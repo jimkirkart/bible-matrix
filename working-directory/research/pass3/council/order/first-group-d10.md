@@ -210,3 +210,109 @@ Reason: For: the Revelation record makes the city the dwelling of God with His p
 
 Not selected.
 Reason: The passages are the author's exhortation to the hearers (Heb 3:6, 14; 4:14; 6:11, 18; 10:23, 35), in which God does not speak.
+
+### U0690. The reproach of Christ, borne without the camp (ὁ ὀνειδισμὸς τοῦ Χριστοῦ)
+
+Not selected.
+Reason: The passages are the author's account of Jesus' suffering, of Moses' choice and of the hearers' reproach, with his charge to go out to Him (Heb 10:33; 11:26; 12:2; 13:12-13), in which God does not speak.
+
+### U0691. Acceptable service of God: the sacrifices that please him
+
+Not selected.
+Reason: The passages are the words of the author of Hebrews and of Paul about the service that pleases God (Heb 9:14; 12:28; 13:15-16, 21; Rom 12:1; 15:16; Phil 2:17; 4:18); the words of Ps 50:14 in Heb 13:15 are taken up without being quoted as God's.
+
+### U0692. The angels as servants, below the Son (οἱ ἄγγελοι)
+
+Undecided.
+Passages: Heb 1:5, «Τίνι γὰρ εἶπέν ποτε τῶν ἀγγέλων· Υἱός μου εἶ σύ, ἐγὼ σήμερον γεγέννηκά σε, καὶ πάλιν· Ἐγὼ ἔσομαι αὐτῷ εἰς πατέρα, καὶ αὐτὸς ἔσται μοι εἰς υἱόν;», "for to which of the angels did he ever say, You are my Son, I today have begotten you, and again, I will be to him for a Father, and he will be to me for a Son?"; Heb 1:6, «λέγει· Καὶ προσκυνησάτωσαν αὐτῷ πάντες ἄγγελοι θεοῦ», "he says, And let all the angels of God worship him"; Heb 1:7, «καὶ πρὸς μὲν τοὺς ἀγγέλους λέγει· Ὁ ποιῶν τοὺς ἀγγέλους αὐτοῦ πνεύματα, καὶ τοὺς λειτουργοὺς αὐτοῦ πυρὸς φλόγα», "and of the angels he says, Who makes his angels winds, and his ministers a flame of fire"; Heb 1:13, «πρὸς τίνα δὲ τῶν ἀγγέλων εἴρηκέν ποτε· Κάθου ἐκ δεξιῶν μου», "and to which of the angels has he ever said, Sit at my right hand".
+Reason: For: the passages that carry the concept (Heb 1:5-14) are, in Hebrews' own framing, God's own words (εἶπεν, λέγει, εἴρηκεν), in which He declares His relation to the Son ("I will be to him for a Father") and His own making of the angels, so that the rank of the angels is set by what God says. Against: the words are spoken to the Son and about the angels, not to the people, the concept is the angels' place as servants, which the author draws (1:4, 14; 2:2, 5, 16; 12:22), and the same words of God are already the passages of the concept of God who speaks (U0680) and of the Son's sonship, concepts of their own.
+
+### U0693. The better things that God gives in the Son (κρείττων)
+
+Not selected.
+Reason: The concept is the author's comparison "better" (Heb 1:4; 6:9; 7:19, 22; 8:6; 9:23; 10:34; 11:16, 35, 40; 12:24); the words of God that stand beside some of these places (His oath in 7:21, His covenant in 8:8-12) are not among this concept's passages and belong to other concepts.
+
+### U0694. Holy and blameless before God: kept and presented without blame at the Lord's coming
+
+Not selected.
+Reason: The passages are the doxology of Jude, the prayers of the apostles and Paul's statements of God's purpose (Jude 24; 1 Thess 3:13; 5:23-24; 2 Pet 3:14; Eph 1:4; 5:27; Col 1:22), men's words about God, not His own.
+
+### U0695. Christ the firstfruits (ἀπαρχή) of them that are asleep
+
+Not selected.
+Reason: The passages are Paul's statement of the order of the resurrection (1 Cor 15:20, 23), in which God does not speak.
+
+### U0696. The tent and the building from God: the mortal swallowed up of life
+
+Not selected.
+Reason: The passages are Paul's statement of the believers' hope (2 Cor 4:14-5:8), in which God does not speak.
+
+### U0697. Gathered to the Lord, and with him for ever
+
+Not selected.
+Reason: The passages are Paul's teaching (1 Thess 4:14, 17; 5:10; 2 Thess 2:1); though Paul says he speaks «ἐν λόγῳ κυρίου», "by a word of the Lord" (1 Thess 4:15), he gives no words of the Lord in the first person, and what he states is the gathering, not who God is or why He acts.
+
+### U0698. Sons of light: once darkness, now light in the Lord
+
+Not selected.
+Reason: The passages are Paul's statements and charge (1 Thess 5:4-8; Eph 5:8-14), and the call quoted in Eph 5:14 («διὸ λέγει· Ἔγειρε, ὁ καθεύδων», "therefore it says, Awake, sleeper") has no named speaker and declares neither who God is nor why He acts.
+
+### U0699. Watchfulness (γρηγορέω) for the coming of the Lord
+
+Undecided.
+Passages: Matt 24:42, 44 (Jesus to the disciples), «γρηγορεῖτε οὖν, ὅτι οὐκ οἴδατε ποίᾳ ἡμέρᾳ ὁ κύριος ὑμῶν ἔρχεται ... διὰ τοῦτο καὶ ὑμεῖς γίνεσθε ἕτοιμοι, ὅτι ᾗ οὐ δοκεῖτε ὥρᾳ ὁ υἱὸς τοῦ ἀνθρώπου ἔρχεται», "watch therefore, for you do not know on what day your Lord is coming ... for this reason you also be ready, for at an hour you do not think the Son of Man is coming"; Matt 25:13; Mark 13:33-37; 14:34-38.
+Reason: For: the Gospel passages are Jesus' own words spoken directly to his disciples, which, if the words of the Son count as God's own statements (see U0675), fall within "the words He speaks directly to the people". Against: whether the Son's words count is not settled; the words are a command to watch, whose only statement of Himself is that He comes at an hour not known, not who He is or why He acts; and the rest of the concept is Paul's exhortation (1 Thess 5:6, 8).
+
+### U0700. The measure of sins filled before judgement
+
+Undecided.
+Passages: Gen 15:16 (the LORD to Abram, 15:13 וַיֹּאמֶר לְאַבְרָם), «וְדוֹר רְבִיעִי יָשׁוּבוּ הֵנָּה כִּי לֹא־שָׁלֵם עֲוֺן הָאֱמֹרִי עַד־הֵנָּה», "and the fourth generation shall return here, for the iniquity of the Amorite is not complete until now", which the 1 Thessalonians record names as the text taken up in 1 Thess 2:16, «εἰς τὸ ἀναπληρῶσαι αὐτῶν τὰς ἁμαρτίας πάντοτε. ἔφθασεν δὲ ἐπ’ αὐτοὺς ἡ ὀργὴ», "so as to fill up their sins always; but the wrath has come upon them".
+Reason: For: the concept, as its entry states it, is a reason for God's acting (His judgement on a people waits until their sins are full), and its first statement in Scripture is God's own word to Abram giving the reason for the delay of the return («כִּי», "for"). Against: the concept's own passage in its book is Paul's (1 Thess 2:16), which takes up Gen 15:16 without quoting it as God's word, and Matt 23:32, named with it, is a charge, not a statement of why God acts.
+
+### U0701. Eternal destruction from the face of the Lord
+
+Not selected.
+Reason: The passages are Paul's words (2 Thess 1:9; 2:3, 8, 10), and the refrain of Isa 2:10, 19, 21 that he takes up is the prophet's words, not the Lord's in the first person.
+
+### U0703. Faith, love and hope
+
+Not selected.
+Reason: The passages are Paul's thanksgivings and charges (1 Thess 1:3; 5:8; Col 1:4-5; Phlm 5-6), in which God does not speak.
+
+### U0705. Love (ἀγάπη)
+
+Undecided.
+Passages: John 3:16, «Οὕτως γὰρ ἠγάπησεν ὁ θεὸς τὸν κόσμον ὥστε τὸν υἱὸν τὸν μονογενῆ ἔδωκεν», "for God so loved the world that he gave the only Son"; John 15:9 (Jesus to the disciples), «καθὼς ἠγάπησέν με ὁ πατήρ, κἀγὼ ὑμᾶς ἠγάπησα», "as the Father loved me, I also loved you"; John 16:27, «αὐτὸς γὰρ ὁ πατὴρ φιλεῖ ὑμᾶς», "for the Father himself loves you"; John 17:24, 26.
+Reason: For: the John passages state why God gave His Son (because He loved the world) and the Father's love for the Son and for the disciples, in words that, except perhaps 3:16, are Jesus' own, spoken directly to his disciples; if the words of the Son count as God's own statements (see U0675), they declare who God is and why He acts. Against: whether the Son's words count is not settled; at John 3:16 it is not clear from the text whether Jesus or the evangelist speaks; and the greater part of the concept is Paul's teaching and charge about love (Rom 5:5-8; 13:8-10; 1 Cor 13; 2 Thess 1:3; Phlm 5-9).
+
+### U0707. The Spirit who reveals God; the spiritual and the natural (ψυχικός) man
+
+Not selected.
+Reason: The passages are Paul's teaching about the Spirit (1 Cor 2:10-16; 3:1; 12:3; 15:44-46), and the Scripture quoted in 2:9 and 2:16 is the prophet's words, not God's in the first person.
+
+### U0708. The gifts given to each for the building up of the one body: the gifts of the one Spirit, and the gifts of the ascended Christ
+
+Not selected.
+Reason: The passages are Paul's teaching on the gifts (1 Cor 12-14; Eph 4:7-12), and the psalm quoted in Eph 4:8 is the psalmist's words about God, not God's own.
+
+### U0709. The Spirit given as pledge (ἀρραβών) and seal
+
+Not selected.
+Reason: The passages are Paul's statements of what God has done (2 Cor 1:21-22; 5:5), a man's words about God.
+
+### U0710. Obedience to the gospel and to the apostles' word
+
+Not selected.
+Reason: The passages are the apostles' charges (2 Thess 1:8; 3:4, 6, 12, 14; 1 Thess 4:2), in which God does not speak.
+
+### U0711. The apostles' eyewitness testimony and the commandment of the Lord through them
+
+Undecided.
+Passages: 2 Pet 1:17-18, «φωνῆς ἐνεχθείσης αὐτῷ τοιᾶσδε ὑπὸ τῆς μεγαλοπρεποῦς δόξης· Ὁ υἱός μου ὁ ἀγαπητός μου οὗτός ἐστιν, εἰς ὃν ἐγὼ εὐδόκησα— καὶ ταύτην τὴν φωνὴν ἡμεῖς ἠκούσαμεν ἐξ οὐρανοῦ ἐνεχθεῖσαν», "a voice of this kind having been borne to him by the Majestic Glory: This is my Son, my beloved, in whom I have been well pleased; and this voice we heard borne from heaven".
+Reason: For: the testimony is built on the Father's own declaration from heaven, which the apostles heard and which the record names as its content. Against: the concept is the apostles' testimony and the commandment handed on through them (2 Pet 1:16; 2:21; 3:2), which are men's words, and the Father's declaration is itself the concept U0712, which this concept contains.
+
+### U0712. The beloved Son, named by the Father
+
+Selected.
+Passages: 2 Pet 1:17-18, «λαβὼν γὰρ παρὰ θεοῦ πατρὸς τιμὴν καὶ δόξαν φωνῆς ἐνεχθείσης αὐτῷ τοιᾶσδε ὑπὸ τῆς μεγαλοπρεποῦς δόξης· Ὁ υἱός μου ὁ ἀγαπητός μου οὗτός ἐστιν, εἰς ὃν ἐγὼ εὐδόκησα— καὶ ταύτην τὴν φωνὴν ἡμεῖς ἠκούσαμεν ἐξ οὐρανοῦ ἐνεχθεῖσαν σὺν αὐτῷ ὄντες ἐν τῷ ἁγίῳ ὄρει», "for having received from God the Father honour and glory, a voice of this kind having been borne to him by the Majestic Glory: This is my Son, my beloved, in whom I have been well pleased; and this voice we heard borne from heaven, being with him on the holy mountain".
+Reason: The concept is God the Father's own declaration, spoken from heaven in the first person («μου», «ἐγώ») and heard by the apostles, naming the Son His beloved and declaring Himself His Father and His delight in Him; it is a declaration of God spoken directly to men.
