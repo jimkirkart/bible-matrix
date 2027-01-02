@@ -18,3 +18,14 @@ Prayer at the start: I prayed for a true and honest reading of each entry and it
 - U0095: its own passages are in Job and readable there; its dependence lies in its placement beneath U0094 and in the adversary's acting by the LORD's leave. Judged partial.
 - U0079, U0083, U0084, U0086, U0088, U0090: Job's own concepts, read within the book's frame. The LORD's speeches stand in several (Job 40:8; 41:3; 42:7), but they are not first-group concepts and none of these entries names one; judged none. U0083's redeemer might be read with U0366, but the entry leaves the identity open (H-Job-04) and names only U0115, so I did not count it.
 - U0108: the rite can be read alone, but the reason the text gives for it (Num 5:3; 19:13, 20) is the dwelling; judged strong.
+- U0037 and U0490: judged by dependence alone, as the assignment directs. Both are strong whoever the speaker is: the messenger's words in Gen 22:16; 31:13; Judg 2:1 are the oath, the self-naming and the covenant, and the refrain of Zech 2:13, 15 stands inside the dwelling and covenant-formula promise of 2:14-15. The identity of the speaker, which left them undecided, remains for the concept studies (Gen.P3.H.003, Judg.P3.H10; H-Zech-11).
+- U0109: Lev 17:11 is YHWH's own giving of the blood on the altar, but it is not a first-group concept and the entry names none; judged none.
+- U0112 against U0114: the calendar of Lev 23 is readable as a calendar (partial), while the sabbath's own entry is built on the ten words, creation, the sign of Exod 31:13 and Mark 2:28 (strong).
+
+## Result
+
+48 units judged: strong 24 (U0062, U0063, U0065, U0069, U0070, U0071, U0077, U0081, U0089, U0092, U0097, U0098, U0100, U0101, U0102, U0104, U0105, U0107, U0108, U0113, U0114, U0115, U0037, U0490); partial 16 (U0067, U0068, U0072, U0073, U0074, U0075, U0076, U0078, U0080, U0082, U0087, U0091, U0095, U0099, U0110, U0112); none 8 (U0079, U0083, U0084, U0085, U0086, U0088, U0090, U0109).
+
+Nothing was refused by a tool or a permission check. No file was changed but this notes file and `order/second-group-d02.md`.
+
+Prayer at the close: I prayed in thanksgiving for the work given, and that where I have judged wrongly the council and the studies would be led by the text to correct it.

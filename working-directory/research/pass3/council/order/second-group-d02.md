@@ -232,3 +232,50 @@ Reason: The description's reason for the law is that uncleanness "defiles YHWH's
 Dependence: strong.
 On: U0039 YHWH dwelling in the midst of his people
 Reason: The ground of the law is the dwelling, «וְלֹא יְטַמְּאוּ אֶת־מַחֲנֵיהֶם אֲשֶׁר אֲנִי שֹׁכֵן בְּתוֹכָם» (Num 5:3) and «אֶת־מִשְׁכַּן יְהוָה טִמֵּא» (Num 19:13, 20), which is the requirement U0039 states, that the camp be kept from defilement.
+
+### U0109. The life is in the blood; blood is not eaten
+
+Dependence: none.
+Reason: The law of the blood and its ground, «כִּי נֶפֶשׁ הַבָּשָׂר בַּדָּם הִוא וַאֲנִי נְתַתִּיו לָכֶם עַל־הַמִּזְבֵּחַ» (Lev 17:11), are read within Leviticus, and the entry relates it only to U0074, which is not of the first group.
+
+### U0110. Cutting off from the people
+
+Dependence: partial.
+On: U0053 Profaning and sanctifying YHWH's holy name; U0064 Holiness
+Reason: The penalty can be read at its centre, but some of its cases are cut off because they profane what is YHWH's: Molech «לְמַעַן טַמֵּא אֶת־מִקְדָּשִׁי וּלְחַלֵּל אֶת־שֵׁם קָדְשִׁי» (Lev 20:3, a case U0053 holds) and the holy things eaten in uncleanness (Lev 7:20-21; 22:3).
+
+### U0112. The appointed times of YHWH and his sabbaths
+
+Dependence: partial.
+On: U0064 Holiness; U0055 Redemption: bringing out of Egypt, the house of slaves; U0054 Knowing YHWH by his acts
+Reason: The calendar can be read at its centre, but the times are "holy convocations" and "my appointed times" (Lev 23:2), and the booths are kept «לְמַעַן יֵדְעוּ דֹרֹתֵיכֶם ... בְּהוֹצִיאִי אוֹתָם מֵאֶרֶץ מִצְרָיִם» (Lev 23:43).
+
+### U0113. The Passover, its memorial and the teaching of the children
+
+Dependence: strong.
+On: U0055 Redemption: bringing out of Egypt, the house of slaves; U0094 YHWH incomparable, above all gods, and judge of the gods; U0060 Distinction: God sets his people apart
+Reason: The Passover is the night of the bringing out, and its memorial is the telling «בְּחֹזֶק יָד הוֹצִיאָנוּ יְהוָה מִמִּצְרַיִם מִבֵּית עֲבָדִים» (Exod 13:14; with 13:3), the words of U0055; the passing over is the night on which YHWH executes judgement «וּבְכָל־אֱלֹהֵי מִצְרַיִם» (Exod 12:12, a passage of U0094) and distinguishes the houses under the blood (12:13, with U0060).
+
+### U0114. The sabbath: remembered and hallowed, a sign between YHWH and Israel, made for man, profaned or kept
+
+Dependence: strong.
+On: U0135 The ten words; U0001 God the Maker of heaven and earth; U0921 The covenant of YHWH with Israel made at Horeb; U0064 Holiness; U0054 Knowing YHWH by his acts; U0828 The Son of Man
+Reason: The sabbath is the fourth word, grounded in creation (Exod 20:8-11 «כִּי שֵׁשֶׁת־יָמִים עָשָׂה יְהוָה»), the sign «לָדַעַת כִּי אֲנִי יְהוָה מְקַדִּשְׁכֶם» (Exod 31:13) and an everlasting covenant, the unit standing beneath U0921, and in Mark its centre is «κύριός ἐστιν ὁ υἱὸς τοῦ ἀνθρώπου καὶ τοῦ σαββάτου» (Mark 2:28).
+
+### U0115. The kinsman-redeemer, redemption and release in the jubilee
+
+Dependence: strong.
+On: U0111 The land is YHWH's; U0055 Redemption: bringing out of Egypt, the house of slaves; U0366 YHWH the Redeemer
+Reason: The redemption of land in the jubilee follows directly from «כִּי־לִי הָאָרֶץ כִּי־גֵרִים וְתוֹשָׁבִים אַתֶּם עִמָּדִי» (Lev 25:23-24, U0111), and the release of persons from «כִּי־לִי בְנֵי־יִשְׂרָאֵל עֲבָדִים ... אֲשֶׁר־הוֹצֵאתִי אוֹתָם מֵאֶרֶץ מִצְרָיִם» (Lev 25:55, U0055); the entry also relates the office to YHWH named as Redeemer (U0366).
+
+### U0037. The messenger of YHWH, and the seeing of God
+
+Dependence: strong.
+On: U0036 YHWH with his people and his chosen servant: "I will be with you"; U0027 God's oath; U0013 The covenant (בְּרִית): YHWH binds himself by covenant; U0051 The name of YHWH; U0106 YHWH sees, searches, tests and weighs the heart
+Reason: The messenger speaks in God's first person the words of first-group concepts, the oath «בִּי נִשְׁבַּעְתִּי נְאֻם־יְהוָה» (Gen 22:16), «אָנֹכִי הָאֵל בֵּית־אֵל» (Gen 31:13), «לֹא־אָפֵר בְּרִיתִי אִתְּכֶם לְעוֹלָם» (Judg 2:1), the wonderful name (Judg 13:18) and «אַתָּה אֵל רֳאִי» (Gen 16:13), and the unit stands beneath U0036; its centre, that the messenger is named as God, cannot be read without what those words declare. (Judged here by the test of dependence only; whether its passages are God's own statements was left undecided by the first selection.)
+
+### U0490. The one sent by YHWH of hosts
+
+Dependence: strong.
+On: U0413 The covenant formula: "they shall be my people, and I will be their God"; U0039 YHWH dwelling in the midst of his people; U0054 Knowing YHWH by his acts; U0117 The word of YHWH that does not fail
+Reason: The refrain «וִידַעְתֶּם כִּי־יְהוָה צְבָאוֹת שְׁלָחָנִי» is a form of the knowledge formula of U0054 and ties the vindication of the one sent to the fulfilment of the word (U0117); in Zech 2:14-15, its central passage, it is joined to «וְשָׁכַנְתִּי בְתוֹכֵךְ» (U0039) and «וְהָיוּ לִי לְעָם», a passage of U0413, so that it cannot be read without them.
