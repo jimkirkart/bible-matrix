@@ -110,6 +110,8 @@ Each relation below is an observation: one shared root with its preposition, and
 - Jer 32:41 and Zeph 3:17 share «שׂוּשׂ עַל».
 - Jer 32:41 and Deut 30:9 share «שׂוּשׂ עַל» with «לְטוֹב / לְהֵטִיב». This relation is held through Deut 28:63 (section 9).
 
+*Decided in review 3 by d12, 2027-01-02 (rv3-d08-004):* **Neh 8:10 (Neh.8.9a, 8:9-12)** «כִּי־קָדוֹשׁ הַיּוֹם לַאֲדֹנֵינוּ וְאַל־תֵּעָצֵבוּ כִּי־חֶדְוַת יְהוָה הִיא מָעֻזְּכֶם» was not read. It is held at the boundary, neither counted nor set apart, with no concept link, because whether it meets tests A and B turns on a reading the text leaves open (decisions-review2-d07, rule 3): whether «חֶדְוַת יְהוָה» is YHWH's own joy or the people's joy in YHWH, or the joy he gives (section 8, D-N1). On the first reading A is met, but B (the joy over or in his people) is not said in so many words: the joy is their strength, not his joy over them. C is met on any reading: the people are gathered in Jerusalem after the return and the finishing of the wall (Neh 6:15; 7:72-8:1). The noun חֶדְוָה is not among test A's words. It is a noun of joy and goes to the word study with them (section 4). Handed on: HO-U0382-09. Nehemiah is outside the Books, so if the passage is counted it also goes with HO-U0382-02. No queue line. Decision: `research/pass3/council/register/decisions-review3-d12.md`.
+
 The following passages are held, neither counted nor set apart.
 
 **The delight and favour words (HO-U0382-03).** In each, YHWH delights in, favours or accepts his people in a setting of restoration (C), or the passage is a prayer for that. Whether such words show this concept's joy is the bound handed on.
@@ -192,6 +194,11 @@ Tier 1 against tier 1, and tier 5 beside them. Each is recorded, not harmonised.
   - Rahlfs Jer 40:9: «καὶ ἔσται εἰς εὐφροσύνην καὶ εἰς αἴνεσιν καὶ εἰς μεγαλειότητα παντὶ τῷ λαῷ τῆς γῆς». It has neither «לִּי» nor «שֵׁם».
   - The Targum: «וִיהוֹן קֳדָמַי לְשׁוּם דְחֶדְוָא».
   - Both bear on the reading handed on in HO-U0382-05.
+
+- **Neh 8:10** (*Added in review 3 by d12, 2027-01-02*; D-N1, HO-U0382-09). «כִּי־חֶדְוַת יְהוָה הִיא מָעֻזְּכֶם».
+  - (a) YHWH's own joy, a genitive of the subject: his joy is the people's strength. Support: the construct with the Name; 1 Chr 16:27 «עֹז וְחֶדְוָה בִּמְקֹמוֹ», where joy and strength belong to YHWH's place (the parallel Ps 96:6 has «עֹז וְתִפְאֶרֶת בְּמִקְדָּשׁוֹ»); the day is holy «לַאֲדֹנֵינוּ» in the same verse.
+  - (b) The people's joy in YHWH, or the joy YHWH gives them. Support: the command is to the people not to grieve, and to eat, drink and send portions; 8:12 tells their own «שִׂמְחָה גְדוֹלָה כִּי הֵבִינוּ בַּדְּבָרִים»; the entry excludes the people's joy and joy that YHWH causes (section 7, class 1).
+  - The Greek (Rahlfs, CCAT, 2 Esdr 18:10) reads «ὅτι ἐστὶν ἰσχὺς ὑμῶν» and has no word for «חֶדְוַת יְהוָה». The noun חֶדְוָה stands elsewhere only at 1 Chr 16:27, and in the Aramaic of Ezra 6:16 «בְּחֶדְוָה», the people's joy at the dedication.
 
 ## 9. Relations and take-ups
 

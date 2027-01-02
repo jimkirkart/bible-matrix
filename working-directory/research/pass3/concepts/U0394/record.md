@@ -97,6 +97,8 @@ A passage outside a confession before God fails, even where it names the fathers
 | P12 | Dan.9.22a | Dan 9:22-23 | «בִּתְחִלַּת תַּחֲנוּנֶיךָ יָצָא דָבָר» | e | answered: at the beginning of your supplications a word went out | counted; held by Dan.P3.concept.11 |
 | P13 | Dan.10.12b | Dan 10:12-14 | «נִשְׁמְעוּ דְבָרֶיךָ» | - | answered: your words were heard from the first day you set your heart to understand and to humble yourself; the prayer of 10:2-3, 12 names no confession | held by Dan.P3.concept.11; fails the tests in its own words; kept and marked (H06) |
 
+*Decided in review 3 by d12, 2027-01-02 (rv3-d08-007):* P11, Dan 9:20 (Dan.9.20a), is the narrative told after the prayer, not a block of it («וְעוֹד אֲנִי מְדַבֵּר וּמִתְפַּלֵּל וּמִתְוַדֶּה חַטָּאתִי וְחַטַּאת עַמִּי יִשְׂרָאֵל»), and it names Daniel's sin and the people's, not the fathers'. Test (a)'s rule of blocks reaches the blocks of a prayer that joins the two; the narrative around the prayer is not within the speech (decisions-review1-d07, R3; decisions-review2-d05, rule 2). The ground of P11 is test (e) alone: the confession told as made. The count does not change. A line restating the basis of the study's Dan.9.20a line is appended to daniel/queue.jsonl (phase "review 3 of the concept studies, decision by d12"). Decision: `research/pass3/council/register/decisions-review3-d12.md`.
+
 ### Jeremiah
 
 | No. | Passage | Verse | Span (WLC (OSHB)) | Test | What the text does | Standing |
@@ -164,6 +166,8 @@ A passage outside a confession before God fails, even where it names the fathers
 | P44 | Neh.9.36a | Neh 9:36-37 | «אֲשֶׁר־נָתַתָּה עָלֵינוּ בְּחַטֹּאותֵינוּ» | a | confessed, in the same prayer: the kings you set over us for our sins; counted with the prayer | counted with the speech (9:5-37); no line of its own |
 | P45 | Neh.13.15a | Neh 13:15-18 | «הֲלוֹא כֹה עָשׂוּ אֲבֹתֵיכֶם וַיָּבֵא אֱלֹהֵינוּ עָלֵינוּ אֵת כָּל־הָרָעָה הַזֹּאת» | a | rebuked (Nehemiah to the nobles): did not your fathers do so, and our God brought all this evil on us; spoken to men, not in prayer before God | held by Neh.concept.11; fails the tests in its own words; kept and marked (H06) |
 
+*Decided in review 3 by d12, 2027-01-02 (rv3-d08-007):* P37, Neh 1:6 (Neh.1.5a), meets test (e) in its own words («וּמִתְוַדֶּה עַל־חַטֹּאות בְּנֵי־יִשְׂרָאֵל»), and that ground holds on every reading. Whether it meets test (a) turns on «וַאֲנִי וּבֵית־אָבִי חָטָאנוּ», a reading the text leaves open (section 7, D04): the prayer of Neh 1:5-11 names no fathers' sin apart from this expression. The ground stated is (e), with (a) resting on D04. The passage is held by Neh.concept.11, so no count changes and no line is queued. Handed on: U0394.H10. Decision: `research/pass3/council/register/decisions-review3-d12.md`.
+
 ## 3. Words and expressions that express the concept (provisional, for the word studies)
 
 - **The verb of confession, הִתְוַדָּה:**
@@ -178,6 +182,8 @@ A passage outside a confession before God fails, even where it names the fathers
   - «אֶת־עֲוֺנָם וְאֶת־עֲוֺן אֲבֹתָם» (Lev 26:40); «עַל־חַטֹּאתֵיהֶם וַעֲוֺנוֹת אֲבֹתֵיהֶם» (Neh 9:2);
   - «בַחֲטָאֵינוּ וּבַעֲוֺנוֹת אֲבֹתֵינוּ» (Dan 9:16); «אֲנַחְנוּ וַאֲבוֹתֵינוּ» (Jer 3:25); «עֲוֺן אֲבוֹתֵינוּ» (Jer 14:20);
   - «מִימֵי אֲבֹתֵינוּ» (Ezra 9:7); «וַאֲנִי וּבֵית־אָבִי חָטָאנוּ» (Neh 1:6).
+
+    - *Decided in review 3 by d12, 2027-01-02 (rv3-d08-007):* Neh 1:6 stands in this list only on reading (b) of D04 (section 7), «בֵּית־אָבִי» as the fathers' line; on reading (a) it names the living household with the speaker, not the fathers.
 - **The verdict:**
   - «לְךָ אֲדֹנָי הַצְּדָקָה» (Dan 9:7); «כִּי־צַדִּיק יְהוָה אֱלֹהֵינוּ עַל־כָּל־מַעֲשָׂיו» (9:14);
   - «צַדִּיק אַתָּה» (Ezra 9:15); «כִּי צַדִּיק אָתָּה» (Neh 9:8); «וְאַתָּה צַדִּיק ... כִּי־אֱמֶת עָשִׂיתָ» (9:33);
@@ -279,6 +285,11 @@ No matter below is closed by this study. Each is handed on (section 10).
   - Neh 13:15-18 (P45): the fathers' sin named to the nobles, not in prayer.
   - The span for Ezra 10:3 in Ezra.concept.14 «נִכְרָת־בְּרִית לֵאלֹהֵינוּ»: the pledge, U0524. Its block, Ezra.10.2a, is counted for 10:2.
 - **Direction between Daniel and 1 Kings, and between Psalm 106 and 1 Kings** (H07). It is not fixed by the texts and is recorded as such. No link is changed.
+
+- **D04. Neh 1:6 «וַאֲנִי וּבֵית־אָבִי חָטָאנוּ»** (P37; *added in review 3 by d12, 2027-01-02*, from rv3-d08-007; H10).
+  - (a) The speaker's living household, the kin with whom he now stands. Then the verse names the people's and the household's sin, not the fathers', and test (a) is not met. Support: «בֵּית־אָב» as a present household or clan (2 Sam 24:17 «תְּהִי נָא יָדְךָ בִּי וּבְבֵית אָבִי»; Ezra 2:59 «בֵּית־אֲבוֹתָם», the family a man belongs to); the verb is «חָטָאנוּ», said with «אֲנִי» of the present confession.
+  - (b) The father's line, reaching back to those before. Then the fathers' sin is joined to «חָטָאנוּ», and test (a) is met. Support: 1 Kgs 18:18 «כִּי אִם־אַתָּה וּבֵית אָבִיךָ בַּעֲזָבְכֶם אֶת־מִצְוֺת יְהוָה», where the father's house includes the dead Omri; Neh 1:7 confesses the breach of what was «צִוִּיתָ אֶת־מֹשֶׁה».
+  - The count stands on test (e) under either reading.
 
 ## 8. Observations (perceived, not demonstrated by the wording; not passages of the concept)
 

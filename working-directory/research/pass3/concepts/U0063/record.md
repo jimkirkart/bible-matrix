@@ -57,6 +57,8 @@ In Jude a people once saved out of Egypt is afterwards destroyed for unbelief: �
 - **T4. The warning.** A later text draws that generation's destruction as a warning to those who come after.
 - **T5. Unbelief as the ground.** Unbelief or disobedience («לֹא הֶאֱמִינוּ», «ἀπιστία», «οἱ μὴ πιστεύσαντες», «ἀπείθεια») is named as the ground of the sentence. This counts where the passage itself joins the two, or where a standing link joins it to the sentence.
 
+  *Decided in review 3 by d12, 2027-01-02 (rv3-d08-003):* The second limb of T5 ("or where a standing link joins it to the sentence") is not a basis for counting under the rules of the council. A passage is counted for its own wording, and a later text's link shows what the later text does with it (decisions-review1-d07, R3). T5 counts where the passage itself, or the speech it stands in, joins the unbelief to the sentence. The only passage counted on the second limb, Num 14:11-12, is treated at passage 1.
+
 **What does not count:**
 - the whole people (the entry's exclude);
 - the exclusion of Moses and Aaron for Meribah (Num 20:12, 24; 27:14; Deut 1:37; 3:26; 4:21; 32:51), which is a sentence on a different ground;
@@ -77,6 +79,8 @@ In Jude a people once saved out of Egypt is afterwards destroyed for unbelief: �
    - «אַכֶּנּוּ בַדֶּבֶר וְאוֹרִשֶׁנּוּ».
    - LXX «ἕως τίνος οὐ πιστεύουσίν μοι … καὶ ἀπολῶ αὐτούς».
    - The unbelief, and a destruction threatened and then pardoned (14:20). Jude 5 takes it up (Jude.P3.link.c1, completed, far span Num 14:11-12). It is counted by T5 through that link. The sentence itself comes in 14:21-35.
+
+   - *Decided in review 3 by d12, 2027-01-02 (rv3-d08-003):* Option 2. In its own words Num 14:11-12 names the unbelief («וְעַד־אָנָה לֹא־יַאֲמִינוּ בִי בְּכֹל הָאֹתוֹת») and a destruction of the whole people threatened by pestilence, with Moses made a greater nation («אַכֶּנּוּ בַדֶּבֶר וְאוֹרִשֶׁנּוּ וְאֶעֱשֶׂה אֹתְךָ לְגוֹי־גָּדוֹל»). The entry excludes the whole people, and YHWH pardons (14:20). The oath, the forty years and the death in the wilderness stand in 14:21-35, a second word of YHWH after Moses' intercession (14:13-19), so 14:11-12 is not a verse within the speech that names the concept (decisions-review1-d07, R3). The record's ground, the later link from Jude 5, is not a basis for a concept link: a passage is counted for its own wording, and the later text is recorded as taking it up (d07 R3; decisions-review2-d08, rule 3). The passage is counted with the account of Num 14 and reached through its linked passages (Num.14.20a, held; Num.14.26b, queued). It is recorded as the text Jude 5 takes up (Jude.P3.link.c1); what Jude does with it is kept apart from what the first hearers could understand (section 1, "Later disclosure"). It gets no concept link of its own, and a line withdrawing the study's line on Num.14.11a is appended to numbers/queue.jsonl (phase "review 3 of the concept studies, decision by d12"). The counts of section 2 fall by one passage id, and T5 counts 7. Decision: `research/pass3/council/register/decisions-review3-d12.md`.
 2. **Num.14.20a** (Num 14:20-23). Held. T1.
    - «וְאוּלָם חַי־אָנִי» (14:21);
    - «אִם־יִרְאוּ אֶת־הָאָרֶץ אֲשֶׁר נִשְׁבַּעְתִּי לַאֲבֹתָם וְכָל־מְנַאֲצַי לֹא יִרְאוּהָ» (14:23).
