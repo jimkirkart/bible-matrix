@@ -273,3 +273,167 @@ Reason: The answer that is the concept's centre, «כִּי לֹא יִזְנַ�
 Member's judgement: strong.
 Review: partial.
 Reason: "My land" and the fire of jealousy (Ezek 36:5-6) and the defilement behind the desolation (36:17-18, as Lev 18:24-28 in U0111) rest on U0111 and U0316, but the centre, the mountains of Israel addressed and restored and the land divided by tribes with a share for the stranger (36:1-15, 33-36; 47:13-48:29), is read without them; U0316 cites no Ezekiel 36 passage, and the entry's only placement (U0274) is disputed.
+
+### U0423. YHWH's anointed and the fall of the kingdom
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The centre is the capture of «מְשִׁיחַ יְהוָה» (Lam 4:20), the title, the protection and the king of U0096, which cannot be read without it; the entry has no placement, and U0096 cites neither Lamentations nor Ps 89:39-46.
+
+### U0424. The condition: "if your sons keep their way, to walk before me"
+
+Member's judgement: strong.
+Review: partial.
+Reason: The condition is stated and read within the covenant with David, beneath which the entry is placed [agreed] and which is not in the first group (1 Kgs 2:4; 8:25; 9:4-9); the lamp of U0425 is what the entry excludes, and the two meet only at 1 Kgs 11:36-38, so that passage depends on a first-group concept but the centre does not.
+
+## second-group-d08.md
+
+### U0531. Greatness as service: receiving the kingdom as a child, the least as the greatest, the first last
+
+Member's judgement: partial.
+Review: confirmed.
+Reason: The rule of rank among the disciples (Luke 9:46-48; 22:24-26; Mark 9:35; 10:42-44) is read without a first-group concept; only its ground at Mark 10:45 is a passage of U0828 and U0606, and the entry's placements (U0193, U0548, U0575) are outside the first group.
+
+### U0536. Begotten of God: new birth, birth from above, and the children of God; the washing of regeneration and renewing of the Holy Spirit
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The entry is placed beneath U0627 [decided: d08; d09 section 53] and beneath U0550 [recorded: g12.E38], and both first-group entries Contain it; Titus 3:4-7 is U0550's own passage.
+
+### U0925. A kind of firstfruits of his creatures
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The one central verse, «βουληθεὶς ἀπεκύησεν ἡμᾶς λόγῳ ἀληθείας, εἰς τὸ εἶναι ἡμᾶς ἀπαρχήν» (Jas 1:18), has for its subject «τοῦ πατρὸς τῶν φώτων» of 1:17 and names the begetting as his good gift, so it is not read without U0533; but U0533 cites Jas 1:17 and not 1:18, and the entry has no placement.
+
+### U0537. Friendship with the world
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The address «μοιχαλίδες» (Jas 4:4), which makes friendship with the world adultery, and the joining of Hos 3:1, cannot be read without U0305, and the jealous longing of 4:5 stands beside U0162; the entry is placed beneath U0610 [agreed] only, which is not in the first group.
+
+### U0542. The coming of the Lord Jesus: his parousia, revelation and appearing, and the day of the Lord
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The entry's own description names the one who comes as "the Son of Man", and his coming with the clouds in glory (Mark 13:26; 14:62, with Dan 7:13) is stated in U0828's description and among its passages; the placement beneath U0828 is disputed, so the rank rests on those passages.
+
+### U0543. The name called over them
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The entry is placed beneath U0051 [agreed; U0051 Contains it, agreed].
+
+### U0544. The chosen in the dispersion: God's people as sojourners among the nations
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The address on which the unit rests, «ἐκλεκτοῖς παρεπιδήμοις διασπορᾶς ... κατὰ πρόγνωσιν θεοῦ πατρός» (1 Pet 1:1-2), is cited in U0584 as its own passage; the placement beneath U0584 is disputed and the sojourning strand (1 Pet 2:11) is read alone, so the rank rests on the address.
+
+### U0545. Boasting: in the Lord, in the cross and in weakness, against boasting in the flesh
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: Boasting in the Lord rests on the citation «ὁ καυχώμενος ἐν κυρίῳ καυχάσθω» (1 Cor 1:31; 2 Cor 10:17) of Jer 9:22-23, YHWH's declaration that U0054 cites as its own, and boasting in weakness on the Lord's word of 2 Cor 12:9, U0748's; U0252 is recorded beneath this concept (Jas 4:13-16).
+
+### U0547. The inheritance (κληρονομία) and the heirs according to promise
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The entry is placed beneath U0627 [recorded: g08.E46; U0627 Contains it, recorded: g08.E42], and its heirs are U0627's heirs (Gal 4:7; 3:29).
+
+### U0548. The kingdom of God, the kingdom of heaven, the kingdom of God and of Christ
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The entry's description opens "God's reign as king" and closes with the kingdom of the world become the Lord's and his Christ's (Rev 11:15), the close of U0093's own description, so it cannot be read without U0093; but the placement beneath U0093 is disputed, and its centre, the kingdom proclaimed near by Jesus (Mark 1:15; Luke 11:20), is not a first-group passage.
+
+### U0551. Faith (πίστις), believing (πιστεύω), and unbelief
+
+Member's judgement: partial.
+Review: confirmed.
+Reason: Faith as trust in God and in Jesus, shown in works and enduring (Jas 2:14-26; Heb 11:1, 6; Gal 3), is read without a first-group concept; the saving of faith in Luke and believing in the Son in John rest on U0550, U0565 and U0580. The entry is placed beneath U0550 [recorded: g07.E60], a relation the member named; I hold that it states where Luke's "your faith has saved you" belongs and does not make the centre unreadable without U0550.
+
+### U0554. The forgiveness of sins (ἄφεσις ἁμαρτιῶν)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The entry is placed beneath U0550 [recorded: g07.E63; U0550 Contains it, recorded: g07.E59], and its central passages through the blood of Jesus (Eph 1:7; Matt 26:28) are those of U0606, which it Contains (disputed).
+
+### U0556. God's visitation of his people
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The visitation that opens and closes Zechariah's song is stated in first-group passages: «ἐπεσκέψατο καὶ ἐποίησεν λύτρωσιν τῷ λαῷ αὐτοῦ» (Luke 1:68), cited in U0366, and «διὰ σπλάγχνα ἐλέους θεοῦ ἡμῶν, ἐν οἷς ἐπισκέψεται ἡμᾶς ἀνατολὴ ἐξ ὕψους» (1:78), cited in U0522.
+
+### U0557. God's people by his mercy and promise, not by descent: Abraham's children and seed, and Israel's names given
+
+Member's judgement: strong.
+Review: partial.
+Reason: The centre, sonship to Abraham by faith and promise and not by descent (Luke 3:8; 19:9; Gal 3:7, 16, 29; Rom 4:11-16), is read with the promise to the fathers (U0014) and faith (U0551), neither in the first group, and both placements (U0014, U0584) are disputed; only Rom 9:6-8, which opens with U0777's verse, and the mercy of 1 Pet 2:10 rest on first-group concepts.
+
+### U0559. The Scriptures of the prophets: spoken from God, written for those to whom the good news comes, and fulfilled in the Christ
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: Its central words, "all things must be fulfilled which were written ... concerning me" (Luke 24:44, with 24:26), are passages U0252 cites as its own, and the Scriptures spoken from God by men borne by the Spirit (2 Pet 1:21) are God's speaking in the prophets of U0680; the placements beneath U0252 and U0680 are disputed, so the rank rests on the passages.
+
+### U0560. The sufferings of the Christ and the glory after them
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The entry is placed beneath U0252 [recorded: g07.E70; U0252 Contains it, recorded: g07.E68], and its central passages (Luke 9:22; 24:26) are U0252's and the Luke parallels of U0846.
+
+### U0561. Suffering for the name and for doing good, the testing of faith, and endurance
+
+Member's judgement: partial.
+Review: confirmed.
+Reason: The testing of faith and endurance (Jas 1:2-4, 12; Heb 10:32-36) is read without a first-group concept; the calling to suffer because Christ suffered (1 Pet 2:21) and the appointment to afflictions (1 Thess 3:3) rest on U0584, U0606 and U0252. The entry is placed beneath U0252 [recorded: g11.089] for that appointment; it does not make the centre unreadable without U0252.
+
+### U0562. The endurance of the prophets and Job
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The example ends in its point, «τὸ τέλος κυρίου εἴδετε, ὅτι πολύσπλαγχνός ἐστιν ὁ κύριος καὶ οἰκτίρμων» (Jas 5:11), the words of Exod 34:6 (U0052), and Jas 5:11 is cited in U0533 and U0522 as their own; the entry excludes endurance without the Lord's end.
+
+### U0564. The hour of Jesus: his departure to be fulfilled in Jerusalem, and his going to the Father
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The hour is defined in John's words «ἐλήλυθεν ἡ ὥρα ἵνα δοξασθῇ ὁ υἱὸς τοῦ ἀνθρώπου» (John 12:23) and «ἵνα μεταβῇ ἐκ τοῦ κόσμου τούτου πρὸς τὸν πατέρα» (13:1), and John 12:23 is cited in U0845 as its own; the journey in Luke goes where what is written of the Son of Man is accomplished (Luke 18:31-33, U0846).
+
+### U0566. "Today" (σήμερον) of salvation and fulfilment
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: Its central passages, «ἐτέχθη ὑμῖν σήμερον σωτήρ» (Luke 2:11) and «σήμερον σωτηρία τῷ οἴκῳ τούτῳ ἐγένετο» (19:9), are cited in U0550 as its own.
+
+### U0569. The temple: God's house and house of prayer, judged, and the temple not made with hands
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The strand of its name "the temple not made with hands", with the temple of his body and one greater than the temple (Mark 14:58; John 2:19-21; Matt 12:6), is in passages U0583 and U0874 cite as their own, and the Father's house (John 2:16) rests on the Father and the Son; but the judgement on the Jerusalem temple can be read alone, and the only placement (U0040) is disputed, so rank 2.
+
+### U0577. Israel first, and light to all the nations
+
+Member's judgement: strong.
+Review: partial.
+Reason: U0371's own entry sets the servant's light to the nations in Acts (13:47; 26:23), recorded under this concept, "near it but outside it", and Luke 2:30-32 is not among U0550's passages; the centre, the order Israel first and the faith of Gentiles who meet Jesus (Matt 10:5-6; 15:24-28; Mark 7:27; Acts 3:26; 13:46), is read without a first-group concept.
