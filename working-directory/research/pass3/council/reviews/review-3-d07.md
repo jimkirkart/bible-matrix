@@ -179,3 +179,60 @@ U0055.H01 to H14 are sound. Each gives its passages, every option with its suppo
 
 U0055: corrections 3; readings added 0; register entries 4 (rv3-d07-005, -006, -007, and -003 shared with U0340).
 
+
+## U0040. Zion and the place YHWH chose for his name: the city and the house of YHWH
+
+Analyst A08 (s-U0040), clone study-09. Assigned at 08:06 with only the points of review 1, committed at 08:46. It was written under the rules of review 1 and is judged by them. What the later rules would change is stated apart.
+
+### What I read
+
+- The entry, concept list 42.
+- The record in full (357 rows in part A, the table of part B, sections 3 to 13), the notes and the 13 lines of `handed-on.jsonl`.
+- The 256 queue lines of the phase "concept study U0040" across the books' `queue.jsonl`.
+- A script located the wording of each queued concept link in its verses: 255 lines, every span found exact. The 255 passages of the lines are the 255 rows marked "concept link queued", with none missing and none extra. Of the 357 rows, 100 are held and 2 counted apart. The book counts of section 11 add to 255.
+- I read in the original the passages of the rows for Deuteronomy, Psalms, Daniel, Ezekiel, Lamentations, Joel, Zephaniah, Malachi and the New Testament. I also read the boundary passages Ps 11:4; 28:2; Jonah 2:5, 8; Ps 93; Ps 138:1-3; Lam 2:8; 4:11-12; Jer 26:6, 9, and the quotations of sections 6, 7 and 9.
+- The Greek of the Old Testament in CCAT Rahlfs: Ps 47:3, Isa 28:16, 56:7 and 59:20. The writings of section 10 on the `apocrypha-pseudepigrapha` branch: Sirach, Tobit, 1-3 Maccabees and Jubilees.
+- Each link of section 7 in its book's `pass3/links.jsonl`: every one is held, completed, corrected or removed as the record says. Joel.P3.link.a7 gives its direction by the reference, whose ranges for Amos and Joel do not overlap. Dan.P3.link.a7 gives its direction by Dan 9:2, which names Jeremiah's word as written; that is a basis from the text.
+- The signatures of the facts the study orders by. At 08:46, under the rules then in force, every book used had ten signatures or more, once Ecclesiastes and Obadiah were signed by the study.
+
+### Plainly wrong (corrected)
+
+1. **Section 3, the Greek.** The record gives «ὁ οἶκός μου οἶκος προσευχῆς» and «ἐν Σιών» as the Greek of Isa 56:7 LXX and Isa 28:16 LXX. Neither stands there as quoted.
+   - Rahlfs reads «ὁ γὰρ οἶκός μου οἶκος προσευχῆς» at Isa 56:7.
+   - At Isa 28:16 Rahlfs reads «ἰδοὺ ἐγὼ ἐμβαλῶ εἰς τὰ θεμέλια Σιων λίθον». The «ἐν Σιὼν» of Rom 9:33 and 1 Pet 2:6 agrees with the Hebrew «בְּצִיּוֹן», not with the LXX.
+   - Luke 19:46 carries a variation mark, «⸀προσευχῆς».
+   - I corrected this in the record. No link or line rests on it.
+2. **Section 10, Sir 49:6.** The record quotes «ἐνεπύρισαν». Swete's text on the branch reads the singular «ἐνεπύρισεν», which I corrected. The U0458 record quotes it rightly.
+
+### Left open by the text (reading added)
+
+1. **D13, Ps 138:2** «אֶשְׁתַּחֲוֶה אֶל־הֵיכַל קָדְשְׁךָ»: the earthly house or the heavenly temple. These are the words of Jonah 2:5, which the study holds open under D4, and the psalm names no house, Zion or city.
+2. **D14, Ps 93:5** «לְבֵיתְךָ»: the earthly house, or the heavenly house of the king enthroned «מֵאָז» and «בַּמָּרוֹם».
+
+Both passages carry queued concept links. While the readings stand open, the study's own rule (d10 rule 3) would leave them uncounted. The lines are left for the council (rv3-d07-009).
+
+### Other findings (dispute register)
+
+- **rv3-d07-008.** Ps 2 is placed by Acts 4:25, and Ps 132 by 2 Chr 6:41-42: by a later text, not by heading or content. No direction rests on either place.
+- **rv3-d07-009.** Ps 138:2 and 93:5 are counted although the study holds the same kind of reading open in D4 (d10 rule 3; d04 R4).
+- **rv3-d07-010.** Lam 2:8-9 and 4:11-12 are counted under T2 on the city's wall and foundations. T2's words name the house, and the wall in its rebuilding is excluded (d04 R4).
+
+### Under the later rules
+
+- **Rule 3 (decisions-review2-d07).** The passages of D1-D12, which the record lists as "not counted", would stand at the boundary, neither counted nor set apart. No line changes, since none was queued on them. Ps.138.1a and Ps.93.5a would be held, if D13 and D14 stand (added to rv3-d07-004).
+- **Rule 7 (signatures counted once per analyst).**
+  - At 08:46 the facts of 1 Kings (8 analysts), 2 Samuel (9), 1 Peter (9) and Micah (9) were below ten. The facts of John were at ten only by the analysts file before its correction of 08:48.
+  - Today 1 Kings, 2 Samuel and 1 Peter are at ten. John and Micah are at nine.
+  - The study orders its John rows by that fact. It places Micah only in part B and in the timeline.
+  - Under the later rule, an analyst who uses those two facts verifies and signs them, or the places are marked unverified. No link direction in the study rests on either.
+- **Rule 5 (the Books field does not bound the concept).** U0040.H1 would not be needed as a list finding to justify the passages outside the Books. It does no harm as a report to the list.
+
+### The handed-on matters
+
+I judged H1 to H13 sound.
+- Each names a matter the record itself leaves open, with its passages and what would settle it. None repeats a decided matter: D01-60 to D01-63 and d05 question 9 are applied, not handed on.
+- H7 should take in D13 and D14 if the council holds them open (rv3-d07-009).
+
+### Count
+
+U0040: corrections 2; readings added 2 (D13, D14); register entries 3 (rv3-d07-008, -009, -010), and an addition to -004.

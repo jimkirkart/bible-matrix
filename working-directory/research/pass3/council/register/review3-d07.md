@@ -36,7 +36,7 @@ Standing council of the Pass 3 concept council. Member d07, 2027-01-02. Studies 
 
 ### rv3-d07-004. Lines queued under the rules of review 1 that the rules of review 2 would hold
 
-- **Studies:** U0389, U0340, U0055, U0040, U0355 (assigned before the rules of review 2 were decided). The lines concerned are named in each study's section of the review, under "Under the later rules". In U0340 they are Deut.26.16b and Ezek.16.8a (HO-U0340-03), Jer.33.6a (HO-U0340-04) and Isa.62.6a (the reading added in review 3).
+- **Studies:** U0389, U0340, U0055, U0040, U0355 (assigned before the rules of review 2 were decided). The lines concerned are named in each study's section of the review, under "Under the later rules". In U0340 they are Deut.26.16b and Ezek.16.8a (HO-U0340-03), Jer.33.6a (HO-U0340-04) and Isa.62.6a (the reading added in review 3). In U0040 they are Ps.138.1a and Ps.93.5a (the readings D13 and D14 added in review 3, rv3-d07-009).
 - **Matter:** Under the rules of review 1 these concept-link lines stand as queued: they are lines within the entry's reach that wait for the project director (decisions-review1-d01, rv1-d09-001). Under the rules of review 2, agreed by three or more members (decisions-review2-d07, rules 3 and 5; decisions-review2-d08, rule 6 (c)), a concept link whose count rests on a reading still open, or on a widening of the entry that is handed on, is held, naming the matter. My assignment directs that each study be judged by the rules in force when it was written and that the change the later rules would make be recorded apart, so I appended no hold line.
 - **Options:**
   1. *Leave the lines as queued.* The re-reading begins only when every other phase is done (phase 7). By then the council will have decided the handed-on matters, and each line will be applied or withdrawn with its decision.
@@ -73,4 +73,31 @@ Standing council of the Pass 3 concept council. Member d07, 2027-01-02. Studies 
   1. *Placed in David's day as wholes.* 1 Chr 16 gives the opening and the close of each psalm as sung that day (Ps 105:1-15; Ps 106:1, 47-48). A psalm is quoted by its beginning and end, so the whole stood then, and the direction Isa 63:13 → Ps 106:9 follows.
   2. *Only the verses that 1 Chr 16 gives are placed.* The rest of each psalm has no basis of date in the text, and the direction of links to those verses is recorded as unsettled, as the Isaiah record has it (decisions-review1-d01, rule 3; d07 R2). Ps 106:47 «וְקַבְּצֵנוּ מִן־הַגּוֹיִם», which the study discusses, stands in both, so it gives no ground either way.
 - **What would settle it:** a decision of the council on how far 1 Chr 16 places Ps 105 and 106, together with H13 (the same question for Ps.106.6a>L0). The study's record and the Isaiah record are then brought to one judgement (decisions-review1-d04, R3).
+
+### rv3-d07-008. U0040: Ps 2 placed by Acts 4:25 and Ps 132 by 2 Chr 6:41-42
+
+- **Study:** U0040 (A08), record header, "Psalms"; rows P47 (Ps.2.4a, held) and P51-P53 (Ps.132.1a, Ps.132.6a queued; Ps.132.13a held).
+- **Matter:** The rule of Pass 3 places each psalm "by its heading or content". The study places Ps 2, which has no heading, in David's time "by Acts 4:25, which gives its words to David", and Ps 132 with the dedication "because 2 Chr 6:41-42 gives its words (132:8-10) to Solomon". Both are placements by a later text, not by the psalm's own heading or content. Acts 4:25 is a New Testament disclosure, and the timeline (section 4, item 3) then sets "Zion the holy mountain, where YHWH's king is set (Ps 2:6)" in David's time on that basis. No link direction in the study rests on either place: the links that touch the two psalms run from 2 Chr 6:41-42 and Acts 7:46, later on any placement, and no concept link depends on the order. So nothing in the record is plainly wrong, but the ground the study gives is not the ground the rule names.
+- **Options:**
+  1. *Accept a later text's attribution as a basis for a psalm's place,* stated as such. Then the placement stands, marked as resting on the later text.
+  2. *Place the two by heading or content only.* Ps 2 has no heading and its content gives no time, so it would go to the group whose time is open. Ps 132 could be placed by its content, 132:1-10 on David and the ark, as no earlier than David. Then the record's note and its timeline item 3 are reworded.
+- **What would settle it:** a decision on whether a later text's statement of authorship counts as the "heading or content" of a psalm, for all studies alike. Compare rv3-d07-007 (U0055, Ps 105-106 placed by 1 Chr 16), which is the same question.
+
+### rv3-d07-009. U0040: Ps 138:2 and Ps 93:5 counted on «הֵיכַל» and «בַּיִת» that the study holds open elsewhere
+
+- **Study:** U0040 (A08), rows P46 (Ps.138.1a, T2) and P339 (Ps.93.5a, T1), each with a queued concept link; section 8, D4; readings D13 and D14, added in review 3.
+- **Matter:** The study holds open, under D4, whether «הֵיכָל» names the earthly or the heavenly temple in Ps 11:4; 18:7; 29:9; Mic 1:2; Hab 2:20 and Jonah 2:5, 8 «אֶל־הֵיכַל קָדְשֶׁךָ», and leaves them uncounted under d10 rule 3. It counts Ps 138:2 «אֶשְׁתַּחֲוֶה אֶל־הֵיכַל קָדְשְׁךָ», which has the words of Jonah 2:5, in a psalm that names no house, Zion or city, and Ps 93:5 «לְבֵיתְךָ», in a psalm of the throne «מֵאָז» and the king «בַּמָּרוֹם». In Ps 5:8 the same words stand beside «אָבוֹא בֵיתֶךָ», which fixes the earthly house, and Ps 5:8 is rightly counted. In Ps 138 and 93 nothing in the text fixes it. The readings are added to the record as D13 and D14. The count then rests on a reading the record keeps open, which d10 rule 3 and d04 R4 (a test applied alike) do not allow. I have not withdrawn the lines, because whether the readings are truly open is a judgement of reading, not a plain error.
+- **Options:**
+  1. *The readings are open.* Append lines withdrawing the concept links on Ps.138.1a and Ps.93.5a, under the rules of review 1. Under the rules of review 2 (rule 3), hold them at the boundary with D4 instead, and hand the readings on with U0040.H7.
+  2. *The readings are not open.* Ps 138:2 is read with Ps 5:8, as bowing toward the earthly house, and Ps 93:5 as the house that befits YHWH's holiness. Then D13 and D14 are marked as considered and closed, and the lines stand. D4's Jonah 2:5 should then be reconsidered, since the words are the same.
+- **What would settle it:** a reading by the council of the two psalms against D4, applied alike to Jonah 2:5.
+
+### rv3-d07-010. U0040: Lam 2:8-9 and 4:11-12 counted under T2 on the city's wall and foundations
+
+- **Study:** U0040 (A08), rows P158 (Lam.2.8a) and P160 (Lam.4.11a), each with a queued concept link; tests T2 (section 1); section 12, "the city's rebuilding as such, excluded by the entry".
+- **Matter:** T2 as written lists what is shown of the house: its "defiling, forsaking, plunder as judgement, burning and the lament over it". P158 rests on Lam 2:8 «חָשַׁב יְהוָה לְהַשְׁחִית חוֹמַת בַּת־צִיּוֹן» and P160 on Lam 4:11 «וַיַּצֶּת־אֵשׁ בְּצִיּוֹן וַתֹּאכַל יְסוֹדֹתֶיהָ» with 4:12, the foe in the gates of Jerusalem. Both are the city's wall and foundations, and neither names the house or calls the place YHWH's. Meanwhile the study sets aside the city's wall in its rebuilding (Neh 2:20; 3:2-32; 12:27-43; Zech 2:5-8) as "the city's rebuilding as such". By D01-60 the city belongs to the concept, and the entry excludes only the rebuilding, so the count is not plainly wrong. But the test is applied differently to the wall destroyed and the wall rebuilt (d04 R4).
+- **Options:**
+  1. *The city's ruin by YHWH's act shows the concept* (D01-60; Lam 4:12 echoing the belief that no foe would enter Jerusalem). Then T2 should be restated to name the city as well as the house, and the lines stand.
+  2. *The city's wall and foundations as such do not,* like its rebuilding. Then append lines withdrawing the links on Lam.2.8a and Lam.4.11a, and add them to section 12.
+- **What would settle it:** a decision on whether the entry's exclusion of "the city's rebuilding as such" extends to the city's ruin as such.
 
