@@ -61,3 +61,29 @@ These rules agree with entries of the same kind in the other nine registers. Rul
 **Reason.** Only Jer 17:25; 22:4 and Zech 9:9-10 join a king who comes (בוא) into Jerusalem riding (רכב), with chariot (רֶכֶב) and horse (סוּס). The foils, which the study rightly does not link (Ps 20:8; Hos 1:7; Isa 31:1), have horses and chariots but no king coming in riding. The cluster therefore shows what Zechariah does: it announces a king whose entry is not that of the kings promised on David's throne (rule 1). The words shared with Mic 4:8 (בוא, the address to daughter Zion and Jerusalem, a word of משׁל) and with Ps 33:16-17 (מֶלֶךְ, נוֹשָׁע, סוּס over two verses) are common ones, and "possible" does not make a link of them (rule 4). *Direction* (rule 10): Jeremiah's open end overlaps Zechariah, so the direction is judged from the texts. Jer 22:1-4 and 17:19-25 are addressed to a reigning king "who sits on the throne of David", before the exile (Jer 1:3). Zech 9:9-10 announces a king to come when none reigns, in a book that names "the former prophets" (Zech 1:4; 7:7, 12). The same passages show that the first hearers could hear the contrast.
 
 **What I changed.** U0482 record: notes at section 1 (first hearers), section 5 (items 6-8) and section 13. `zechariah/queue.jsonl`: one line on Zech.9.9a.
+
+## Register review1-d04
+
+### rv1-d04-001. U0471: Hag 2:5 and 2 Kgs 17:38, link or observation
+
+**Decision.** Option 1, a link (allusion), with certainty possible rather than the probable the study queued. The justification rests on the clause and the covenant of the going out, not on the commands about fear. Direction Haggai → 2 Kings. The reference of facts settles it: 2 Kings is dated 561-538 BC and Haggai 520 BC, and they do not overlap. I verified the date of Haggai from the text and signed it, because it had fewer than ten signatures.
+
+**Reason.** The clause «אֲשֶׁר־כָּרַתִּי אִתְּכֶם» stands in these two places only. I located every «כָּרַתִּי את-» with a suffix and read each. The nearest others are Exod 34:27 «כָּרַתִּי אִתְּךָ» and Deut 31:16 «אֲשֶׁר כָּרַתִּי אִתּוֹ», which differ. At both ends YHWH names, to a later generation addressed as "you", the covenant of the bringing up from Egypt (2 Kgs 17:36; Hag 2:5 «בְּצֵאתְכֶם מִמִּצְרַיִם»). That is wording found at the two places alone, borne on the same matter (rule 1), and it shows what Haggai does: he names to the builders, in the words of the charge "do not forget", the covenant Israel did not hear (2 Kgs 17:40). Option 2's point is sound in part. The fear differs: "do not fear other gods" is a charge, and "do not fear" in Haggai is comfort. So the fear cannot carry the justification, and the certainty is lowered. But that difference does not undo what the clause shows. The argument that the clause is simply YHWH's plain way of speaking fails on the count: he says it to "you" nowhere else.
+
+**What I changed.** U0471 record: notes at P16 and at section 10, item 4. `haggai/queue.jsonl`: one line on Hag.2.1b. Reference of facts: signature on Haggai (commit c1f152ce).
+
+### rv1-d04-002. U0921: the variant at Matt 26:28 and Mark 14:24
+
+**Decision.** Option 1. The citation is supplied from the library's SBLGNT apparatus, and the claim is restated as the apparatus gives it. At Matt 26:28, Tregelles and the Robinson-Pierpont text add «καινῆς» (RP also has «τὸ» after «μου»), and WH and NA28 read as the SBLGNT. At Mark 14:24, only RP reads «τὸ τῆς καινῆς», and Tregelles «τὸ τῆς». So the variants differ between the two verses, and the apparatus names editions, not witnesses. The record's earlier wording is kept beside the note, with its date.
+
+**Reason.** Rule 7. "Citation needed" marks a place where no source is available. Once the source is in the library, it is read from the library copy, and the claim is stated as the source states it. Because the earlier state is kept, the record remains a true account of what the study could source when it was written. The same may be done in other studies written on 2027-01-02 before 02:46, when those records are next opened. I changed no other record.
+
+**What I changed.** U0921 record: notes at P124, P126 and at the paragraph on outside sources. No queue line is needed, since no passage or queued line carries the claim.
+
+### rv1-d04-003. U0921: "blood" with "covenant" and Ezek 44:7
+
+**Decision.** Both options, which do not exclude each other. The claim at P093 and in D12 is made exact as a claim about the joined expression: "the blood of the covenant", in construct, stands only at Exod 24:8 and Zech 9:11. Ezek 44:7 is recorded in D12 as the one place where sacrificial blood and the covenant stand in one verse, and it is weighed there. D12 itself stays open.
+
+**Reason.** In Ezek 44:7 «חֵלֶב וָדָם» is the blood of the offerings brought while foreigners profaned the sanctuary, and «וַיָּפֵרוּ אֶת־בְּרִיתִי» is a separate clause: the covenant broken, not sealed. It therefore gives D12's second reading a place where the blood of Israel's offerings is named beside the covenant. It does not give a blood "of the covenant", and Zech 9:11 «בְּדַם־בְּרִיתֵךְ» joins the two nouns in construct, as Exod 24:8 «דַם־הַבְּרִית» does. What the blood of Zech 9:11 is remains a reading the text leaves open. I recorded the evidence on both sides and closed nothing.
+
+**What I changed.** U0921 record: notes at P093 and at D12. No queue line is needed.
