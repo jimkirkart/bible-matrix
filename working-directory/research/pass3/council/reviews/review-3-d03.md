@@ -116,3 +116,33 @@ H01-H08 are sound. H01 is answered in principle by the containment rule of revie
 
 **Count for U0108:** corrections 1; readings added 0; register entries 1.
 
+
+## U0410. Shame and self-loathing in restoration
+
+**What I read.** The entry (concept list 4.6.3, beneath U0408; Books Ezekiel) and the merged record Ezek.concept.34; the study's record (3 passages counted, 4 held), notes, five handed-on matters (H1-H5), and its 4 queue lines (ezekiel/queue.jsonl lines 429-432: three concept links and one link addition). In the original with their context: Ezek 6:8-10; 16:52-63; 17:20; 20:39-44; 36:22-32; 39:23-29; 43:4-11; Lev 26:39-42; Jer 31:16-20; Ezra 9:6-7; Dan 9:7; Zeph 3:11; Rom 6:20-22. The Greek of Ezek 6:9; 16:54; 20:43; 36:31; 39:26; 43:10-11 and Jer 38:19 (Rahlfs numbering) in CCAT, and of Ezek 6:9, 36:31 and 39:26 in the library's Swete text; Targum Jonathan on Ezek 6:9, 16:54, 16:63, 20:43, 36:31 and 39:26 in the library's Sefaria files. The link records Ezek.36.31a>L0, Ezek.36.31a>L1, Ezek.16.59b>L1, Ezek.39.25a>L0 and Ezra.L.a7, and the Leviticus removals Lev.26.40a>L2-L5.
+
+**Checks.** Every Hebrew span stands in plain.md as quoted. Every Greek and Aramaic quotation stands in its source as quoted, including Swete's misprints «ἀμώμοκα» and «πρόσοπα» at 6:9 and «πρόσαωπον» at 36:31 (which the record notes as slips and does not correct), and Swete's «βδελύγμασιν αὐτῶν» at 36:31 where Rahlfs has «ὑμῶν». The record says «נָקֹט בִּפְנֵי» occurs only at Ezek 6:9, 20:43 and 36:31. That is so: the root occurs elsewhere only at Job 10:1 («נָקְטָה נַפְשִׁי») and, as the hollow verb, at Ps 95:10, and neither has «בִּפְנֵי». The link records exist with the kinds the record gives them. The four facts used (Ezekiel, Leviticus, Jeremiah, Romans) each had ten or more analysts, and the study signed nothing.
+
+**The queued link addition (Ezek.39.25a → Lev.26.40a, allusion).** It is sound. The four words «מַעֲלָם אֲשֶׁר מָעֲלוּ־בִי» stand only at Lev 26:40 and Ezek 39:26. Ezek 39:23 has only «אֲשֶׁר מָעֲלוּ־בִי», Ezek 17:20 has the singular «מַעֲלוֹ אֲשֶׁר מָעַל־בִּי», and Dan 9:7 has «מָעֲלוּ־בָךְ». Leviticus is earlier than Ezekiel by the facts, and the ranges do not overlap. No Pass 3 link runs from Ezek.39.25a to Leviticus. The Leviticus links to Ezekiel were removed only because they pointed the wrong way (Lev.P3.link.r71). The link does not need the open reading of «וְנָשׂוּ» (H3), since the shared words come after that verb, so decisions-review2-d07 rule 3 does not hold it.
+
+### Plainly wrong (corrected)
+
+None.
+
+### Left open by the text (readings added)
+
+1. **Ezek 43:10-11, test 1(b).** The record holds the passage because "the restored house is not yet given". I added the other reading under Held D. The glory has already entered and filled the house (43:4-5), YHWH speaks from it (43:6), and he names it the place where he will dwell among Israel for ever (43:7, 9). Only after this is the house declared «וְיִכָּלְמוּ מֵעֲוֺנוֹתֵיהֶם» (43:10). On this reading the passage meets the bound of H1 option (a) as written, with no widening. The passage stays held, and the reading is to be weighed with H1.
+
+### Other findings (dispute register)
+
+None.
+
+### Under the later rules
+
+The study was assigned after the review-2 rules were decided and is judged by them. It meets them. No link rests on a widening. The held passages have no link. The Books field is not treated as the bound: Rom 6:21 is set aside for the Description's terms (no gathering, land or covenant) and handed on (H5), not for its book. Direction is given only where the ranges do not overlap: none is given between Jeremiah and Ezekiel, and Ezra.L.a7 is only recorded.
+
+### The study's handed-on matters
+
+H1-H5 are sound. H1 rightly puts the conflict between the entry's Name (which cites Ezek 6:9) and its Description ("after, not before") to the council, with both options supported. My added reading of 43:10-11 bears on H1 but is not a new matter. H2 and H3 rest on the open readings that U0443.H4 and HO-U0381-05 already carry, and add evidence without deciding them. H4 fairly records the conflict in wording with U0381 (Zeph 3:11; Isa 54:4). H5 is rightly handed on and not counted.
+
+**Count for U0410:** corrections 0; readings added 1; register entries 0.
