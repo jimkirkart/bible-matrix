@@ -45,3 +45,16 @@ After reading the assignment, and before reading the passages for this record, I
 - Counted: 16 (P01-P16). Not counted: as in record section 5. Readings left open: D01-D03. Observations: O01-O03.
 - Stage 1: record and notes.
 - Stage 2, queue: 14 concept links appended (u119/genq174.py copies the spans from the record): exodus 1, numbers 5, deuteronomy 2, joshua 4, 1-chronicles 2. The files were validated as JSON. No other line was changed.
+- Stage 3, handed on: H01 (the Books, for jim), H02 (the placement beneath U0021), H03 (Deut 4:41-43 and U0012's records under rule 1). Quotations were checked and the JSON validated.
+
+## 6. Refusals
+
+None.
+
+## 7. Closely related waiting concept
+
+U0012 (Innocent blood, and life for life) is waiting in the third group. It contains U0174 and holds Deut.concept.39 and Num.P3.C.025, and H03 is for it. The reading of Num 35 and Deut 19 done in U0119 and U0174 bears directly on its law of the murderer and the land.
+
+## 8. Prayer at the close
+
+When the record, the queue and the handed-on matters were written and checked, I prayed in secret. I gave thanks to God for the refuge his law gives to the one who kills without intent, asked forgiveness for any error in the work, and asked that nothing in it bring error into his word, in the name of Jesus, with thanksgiving.
