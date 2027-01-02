@@ -354,3 +354,93 @@ Reason: It is agreed beneath U0013, is defined against the covenant of the exodu
 Dependence: strong.
 On: U0413 The covenant formula; U0439 For the sake of his name.
 Reason: Both passages that give the new heart end with its purpose, "that they may walk in my statutes ... and they shall be my people, and I will be their God" (Ezek 11:19-20; 36:26-28), and the gift of Ezek 36 is done "not for your sakes ... but for mine holy name's sake" (36:22, 32).
+
+### U0410. Shame and self-loathing in restoration
+
+Dependence: strong.
+On: U0439 For the sake of his name; U0023 YHWH remembers his covenant; U0054 Knowing YHWH by his acts.
+Reason: The self-loathing follows only because YHWH acts first and not for their deeds: "I will remember my covenant with thee ... that thou mayest remember, and be confounded" (Ezek 16:60-63), "ye shall know that I am YHWH, when I have wrought with you for my name's sake, not according to your wicked ways" (20:43-44), and "not for your sakes do I this" (36:31-32).
+
+### U0411. Cleansing and atonement; removal of iniquity and cleansing from sin
+
+Dependence: partial.
+On: U0439 For the sake of his name; U0413 The covenant formula.
+Reason: In Ezekiel the cleansing is done for the holy name (Ezek 36:22-25) and ends "so shall they be my people, and I will be their God" (37:23), and the fountain of Zech 13:1 leads to the formula of 13:9; the removal of iniquity from the high priest and the land (Zech 3:4, 9) and the fountain itself can be read without them.
+
+### U0412. Permanence pledged by the order of creation: Israel, David and the Levites
+
+Dependence: strong.
+On: U0001 God the Maker of heaven and earth; U0013 The covenant (בְּרִית); U0096 YHWH's anointed king of David's line.
+Reason: The pledge is spoken by "YHWH, which giveth the sun for a light by day, and the ordinances of the moon and of the stars" (Jer 31:35), is made as "my covenant of the day, and my covenant of the night" (33:20, 25), and binds David's throne and seed (33:17, 21, 26), so it cannot be read without the Maker, the covenant and the king of David's line.
+
+### U0414. The prophet's suffering for the word, and his laments
+
+Dependence: partial.
+On: U0036 YHWH with his people and his chosen servant; U0106 YHWH sees, searches, tests and weighs the heart.
+Reason: The laments turn on "YHWH is with me as a mighty terrible one" and "O YHWH of hosts, that triest the righteous, and seest the reins and the heart" (Jer 20:11-12; 11:20), the promise given at the call (1:8, 19); the sufferings and the fire in the bones (20:1-9; 38:6) can be read without them.
+
+### U0415. The prophet as a sign (mofet)
+
+Dependence: strong.
+On: U0054 Knowing YHWH by his acts.
+Reason: The sign exists for the formula that closes it: "and when this cometh, ye shall know that I am the Lord YHWH" (Ezek 24:24, 27; 12:15-16), so the concept's purpose, stated in its description, cannot be read without U0054.
+
+### U0416. Plucking up and planting: the two works of YHWH
+
+Dependence: strong.
+On: U0117 The word of YHWH that does not fail.
+Reason: The entry is recorded beneath U0117: the charge of Jer 1:10 is followed by "I will hasten (שֹׁקֵד) my word to perform it" (1:12, which U0117 includes), and the promise to build and plant is in the same verb, "as I have watched over them, to pluck up ... so will I watch over them, to build" (31:28).
+
+### U0417. The sentence on a royal house
+
+Dependence: strong.
+On: U0117 The word of YHWH that does not fail.
+Reason: The entry is recorded beneath U0117, and the concept is the one sentence "carried out according to the word of YHWH" (1 Kgs 15:29; 16:12), fulfilments that U0117 names among its own passages.
+
+### U0419. The anger of YHWH against his own people; YHWH's wrath and its limit
+
+Dependence: partial.
+On: U0279 YHWH's compassion (רחם) on his people; U0316 YHWH's zeal for his land and his jealousy for Zion.
+Reason: Its limit is set by the compassion of 2 Chr 36:15, "because he had compassion on his people", and in Zechariah the great wrath against the nations is joined to "I am jealous for Jerusalem and for Zion" (Zech 1:14-15), kept apart in U0316; the wrath poured out on Zion (Lam 2:1-8; 4:11) can be read without them.
+
+### U0420. Rejected for ever? YHWH's rejection of his people and its limit
+
+Dependence: strong.
+On: U0418 YHWH's steadfast love (hesed) that does not end; U0279 YHWH's compassion (רחם) on his people.
+Reason: The answer to the question, which is the centre of the concept, is "For the Lord will not cast off for ever: but though he cause grief, yet will he have compassion according to the multitude of his mercies" (Lam 3:31-32), the ḥesed that U0418 holds (with 3:22) and the compassion of U0279.
+
+### U0421. The punishment of Zion completed
+
+Dependence: partial.
+On: U0166 Vengeance belongs to YHWH: his judging and repaying.
+Reason: The end of Zion's punishment is set against "he will visit thine iniquity, O daughter of Edom; he will discover thy sins" (Lam 4:22), YHWH's repaying of the enemy; the completion of Zion's punishment itself can be read without it.
+
+### U0422. The land of Israel: desolated, restored and divided
+
+Dependence: strong.
+On: U0111 The land is YHWH's; U0316 YHWH's zeal for his land and his jealousy for Zion.
+Reason: The land is desolated because it was defiled (Ezek 36:17-18, as Lev 18:24-28), and its restoration is spoken "in the fire of my jealousy" against the nations that "have appointed my land into their possession" (36:5-6), so its central passages cannot be read without the land that is YHWH's and his jealousy for it.
+
+### U0423. YHWH's anointed and the fall of the kingdom
+
+Dependence: strong.
+On: U0096 YHWH's anointed king of David's line.
+Reason: The concept is the capture of «מְשִׁיחַ יְהוָה» (Lam 4:20), the title and the protection under which the people said they would live, which is the idea of U0096, with Ps 89:39-46 named among its places; the entry excludes only the promise of a David to come.
+
+### U0424. The condition: "if your sons keep their way, to walk before me"
+
+Dependence: strong.
+On: U0425 "For the sake of David my servant", and the lamp in Jerusalem; U0096 YHWH's anointed king of David's line.
+Reason: The entry is defined against the lasting lamp "which the book sets beside it" (1 Kgs 11:36-38, where the condition offered to Jeroboam and the lamp kept for David stand in one speech), and the condition is set on the throne of David's house, so it cannot be read without those concepts.
+
+### U0037. The messenger of YHWH, and the seeing of God
+
+Dependence: strong.
+On: U0036 YHWH with his people and his chosen servant; U0027 God's oath: "By myself have I sworn"; U0921 The covenant of YHWH with Israel made at Horeb; U0051 The name of YHWH.
+Reason: The entry is recorded beneath U0036, and the messenger speaks in God's first person in passages that are first-group concepts: "By myself have I sworn" (Gen 22:15-16), "I made you go up out of Egypt ... I will never break my covenant with you" (Judg 2:1), and the wonderful name (Judg 13:18); whoever the speaker is, the concept cannot be read without them, so it is judged here by dependence and not by who speaks.
+
+### U0490. The one sent by YHWH of hosts
+
+Dependence: strong.
+On: U0039 YHWH dwelling in the midst of his people; U0054 Knowing YHWH by his acts.
+Reason: The refrain «וִידַעְתֶּם כִּי־יְהוָה צְבָאוֹת שְׁלָחָנִי» (Zech 2:13, 15; 4:9; 6:15) is the formula of knowing by what YHWH does, and in 2:14-15 the sending stands in the word "I will dwell in the midst of thee", so the central passage cannot be read without those concepts.
