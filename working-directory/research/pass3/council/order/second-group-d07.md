@@ -117,3 +117,121 @@ Reason: The whole heart is defined in the entry as what YHWH searches for and st
 
 Dependence: none.
 Reason: All Israel is read from the genealogies, the assembly and the returned community (1 Chr 9:1; 2 Chr 11:16; Ezra 6:17), and no first-group concept is needed to read them.
+
+### U0454. Strength that turns to pride
+
+Dependence: none.
+Reason: The turn of the reigns from help to a lifted heart (2 Chr 12:1; 26:15-16; 32:25-26) is read from the Chronicler's verdicts, and its placement is beneath pride brought low (U0214), which is not of the first group.
+
+### U0455. The good hand of God upon those who seek him, and the work done by God
+
+Dependence: partial.
+On: U0036 (YHWH with his people and his chosen servant: "I will be with you"); U0252 (YHWH's counsel that stands, and the plans of men).
+Reason: The prospering of the work and its being "done by our God" (Neh 2:20; 6:16) is the presence that gives success in the work, and "God had brought their counsel to nought" (Neh 4:9) is U0252's frustrating of human counsel; the rule of the hand on those who seek and the anger on those who forsake (Ezra 8:22) is read without them.
+
+### U0456. YHWH's choice
+
+Dependence: strong.
+On: U0157 (YHWH father to David's son); U0127 (YHWH's love and choice of his people, not for its merit); U0458 (YHWH chooses Jerusalem again); U0093 (YHWH reigns), in part.
+Reason: The central passage is "he hath chosen Solomon my son to sit upon the throne of the kingdom of YHWH ... for I have chosen him to be my son, and I will be his father" (1 Chr 28:5-6), which is U0157 and the throne of U0093, and the entry contains U0127 (the sons of Jacob "his chosen ones", 16:13) and U0458.
+
+### U0457. Yahweh's chosen servant and signet
+
+Dependence: strong.
+On: U0096 (YHWH's anointed king of David's line).
+Reason: Hag 2:23 sets Zerubbabel as the signet in words that reverse the signet torn from Coniah (Jer 22:24), which U0096 holds among the charges on David's house, and the entry's one open relation is to "my servant the Branch" of Zech 3:8; 6:12-13, joined into U0096.
+
+### U0459. Praise and thanksgiving to YHWH
+
+Dependence: strong.
+On: U0418 (YHWH's steadfast love (hesed) that does not end); U0023 (YHWH remembers his covenant); U0093 (YHWH reigns); U0094 (YHWH incomparable, above all gods).
+Reason: The refrain that names the ground of the praise, "for his mercy endureth for ever" (1 Chr 16:34, 41), is the hesed of U0418 (Jer 33:11 in the same words), and the song at the coming of the ark is built on "he hath remembered his covenant for ever" (16:15), "YHWH reigneth" (16:31) and "all the gods of the people are idols" (16:25-26).
+
+### U0460. Rejoicing before YHWH: the joy YHWH gives his people in his worship and at his acts
+
+Dependence: partial.
+On: U0550 (Salvation from God, and God our Saviour); U0553 (The lost sought and found); U0576 (Hidden from them, and given to understand).
+Reason: Luke's strand rests on first-group concepts: the great joy is "for unto you is born ... a Saviour" (Luke 2:10-11), the joy in heaven is over the lost found (15:7, 10, 32), and Jesus rejoices that the Father hid these things and revealed them (10:21); the commanded rejoicing before YHWH and the joy God gave at the restorations (Deut 12:12; Ezra 6:22; Neh 12:43) are read without them.
+
+### U0461. Yahweh's house before his people's own houses
+
+Dependence: partial.
+On: U0309 (YHWH the giver of the land's produce, withheld and restored).
+Reason: The reversal of concern is given as the cause (yaʿan) of the drought YHWH called on "the corn, and upon the new wine, and upon the oil" (Hag 1:9-11), the withholding of U0309, but the order of concern itself (1:4, 9) is read without it.
+
+### U0462. The glory of the house
+
+Dependence: partial.
+On: U0039 (YHWH dwelling in the midst of his people); U0036 (YHWH with his people: "I will be with you"); U0471 (The covenant word of the exodus).
+Reason: The promise of glory follows as its ground "I am with you ... according to the word that I covenanted with you ... my spirit remaineth among you" (Hag 2:4-5), and the filling with glory recalls the glory that filled the first house (1 Kgs 8:11), held in U0039; whether kāḇôḏ is splendour or presence is open (Hag.ho.4), so the centre can be read without those concepts.
+
+### U0463. Continuity with the first house
+
+Dependence: partial.
+On: U0117 (The word of YHWH that does not fail); U0418 (YHWH's steadfast love that does not end), in part.
+Reason: The return of the vessels and the rebuilding are told as the word fulfilled (Ezra 1:1-11; 6:14, which U0117 holds), and the song at the founding is the refrain "for his mercy endureth for ever" (3:11); the continuity of house, altar, vessels and order is read without them.
+
+### U0464. Sojourners before God
+
+Dependence: strong.
+On: U0111 (The land is YHWH's).
+Reason: David's confession «כִּי־גֵרִים אֲנַחְנוּ לְפָנֶיךָ וְתוֹשָׁבִים» (1 Chr 29:15) takes up YHWH's own word «כִּי־לִי הָאָרֶץ כִּי־גֵרִים וְתוֹשָׁבִים אַתֶּם עִמָּדִי» (Lev 25:23), held in U0111, and its ground, "all is from you" (29:14), is the same ownership.
+
+### U0465. The kingdom of YHWH and his throne, in the hand of David's sons
+
+Dependence: strong.
+On: U0093 (YHWH reigns); U0157 (YHWH father to David's son); U0425 ("For the sake of David my servant", and the lamp in Jerusalem); U0096 (YHWH's anointed king of David's line), in part.
+Reason: The entry is placed beneath U0093 and contains U0425; its centre, "I will settle him in mine house and in my kingdom" (1 Chr 17:14), follows "I will be his father, and he shall be my son" (17:13), and the lamp kept for David's house (2 Chr 21:7) is U0425's lamp.
+
+### U0467. YHWH stirs the spirit and turns the heart
+
+Dependence: strong.
+On: U0252 (YHWH's counsel that stands, and the plans of men); U0093 (YHWH reigns); U0117 (The word of YHWH that does not fail).
+Reason: The entry is placed beneath U0093 and U0252 (agreed), and its first passage states the stirring of Cyrus's spirit as done "that the word of YHWH by the mouth of Jeremiah might be fulfilled" (Ezra 1:1).
+
+### U0469. God's righteousness in judgement, and his mercy beyond desert
+
+Dependence: strong.
+On: U0440 (Judgement according to sin and ways: YHWH righteous in it); U0418 (YHWH's steadfast love that does not end); U0522 (The mercy of God, received, awaited and shown).
+Reason: The confession "thou art righteous" after the exile sent for the fathers' sin (Ezra 9:15; 5:12) is the confession of U0440 (Lam 1:18), and the mercy that punished "less than our iniquities deserve" (9:13) is the steadfast love "for ever toward Israel" (3:11) and the mercy that does not make an end (Neh 9:31).
+
+### U0470. Consider your ways (set your heart)
+
+Dependence: partial.
+On: U0309 (YHWH the giver of the land's produce, withheld and restored).
+Reason: What the people are called to weigh is the withholding and then the return of the land's yield (Hag 1:5-11; 2:15-19), which U0309 holds, but the call itself is read without it.
+
+### U0472. The wealth of the nations brought to Yahweh's house
+
+Dependence: none.
+Reason: The coming of the nations' treasure and its ground, "the silver is mine, and the gold is mine" (Hag 2:7-8), are read from Haggai's own word, and no first-group concept holds that ground.
+
+### U0473. "Yet once more I will shake the heavens and the earth": the shaking and the kingdom that cannot be shaken
+
+Dependence: strong.
+On: U0680 (God who speaks: in the prophets, in the Son, in Scripture today, from heaven); U0471 (The covenant word of the exodus); U0162 (YHWH a jealous God, a consuming fire).
+Reason: Hebrews cites the shaking as the word of "him that speaketh from heaven, whose voice then shook the earth" (Heb 12:25-26), which the Hebrews record joins to U0680, and closes it with "for our God is a consuming fire" (12:29); in Haggai "once more" looks back to the word covenanted at the exodus (Hag 2:5-6).
+
+### U0474. The overthrow of the kingdoms of the nations
+
+Dependence: partial.
+On: U0093 (YHWH reigns: ... the kingdoms of the nations, which he gives and takes).
+Reason: The overthrow of "the throne of kingdoms" (Hag 2:22) is one act of YHWH's rule over the kingdoms, but the concept is placed beneath the shaking (U0473) and is read in its own words and the image of Pharaoh's chariots.
+
+### U0476. The accuser rebuked
+
+Dependence: strong.
+On: U0458 (YHWH chooses Jerusalem again).
+Reason: The rebuke is grounded in the choice: «יִגְעַר יְהוָה בְּךָ הַשָּׂטָן וְיִגְעַר יְהוָה בְּךָ הַבֹּחֵר בִּירוּשָׁלִָם» (Zech 3:2), so the centre of the scene cannot be read without U0458.
+
+### U0477. The work of the hands under curse and blessing
+
+Dependence: strong.
+On: U0309 (YHWH the giver of the land's produce, withheld and restored).
+Reason: The first statement names the drought YHWH called "upon the corn, and upon the new wine, and upon the oil ... and upon all the labour of the hands" (Hag 1:11), the triad of Hos 2:10 that U0309 holds, and the close, "from this day will I bless" (2:19), is its restoration.
+
+### U0478. Blessing from this day
+
+Dependence: strong.
+On: U0309 (YHWH the giver of the land's produce, withheld and restored).
+Reason: The promise names the seed, the vine, the fig tree, the pomegranate and the olive (Hag 2:19) set against the blasting and mildew YHWH sent (2:17), the withholding and restoring of produce that is U0309's centre.
