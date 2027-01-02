@@ -114,3 +114,48 @@ H1 to H7 are sound. H1 (one prophet or an office), H2 (the testing as a concept 
 The 34 lines are sound in passages, spans and wording, and the added link Jer 14:14 → Deut 18:20 points from the later text to the earlier and joins the words that carry it («בִּשְׁמִי ... לֹא צִוִּיתִים» / «בִּשְׁמִי אֵת אֲשֶׁר לֹא־צִוִּיתִיו»). The completion of Deut.18.20b>L0 and the two notes on links that point into their own passages are proposals for the book analyst, as the record says. The 27 concept links named in correction 3 are held by appended lines, and the basis of the line on Rev.13.13a is corrected.
 
 **Count for U0180:** corrections 3; readings added 0; register entries 1.
+
+---
+
+## U0571. The prophets sent and rejected, killed by their own people
+
+**What was read.** Entry 79.6 (concept-list.md, line 5767), with 79.6.1 to 79.6.3 and the open disagreements (a) to (i). Record (622 lines), notes, handed-on.jsonl (H1 to H9). The 69 counted passages in the original, and those considered and not counted (section 12). Every Hebrew and New Testament quotation against the editions, and every apparatus entry the record gives against the SBLGNT apparatus in the library (Luke 6:23; 7:16, 39; 11:49; 1 Thess 2:15; Rom 11:3; Matt 13:57; 14:10; 21:46; 23:37, 38; Mark 9:13; Acts 3:13; 4:11; 7:52): all agree. Every Greek Old Testament quotation against CCAT Rahlfs (all exact). Josephus (Ant. 10.3.1; War 4.5.4 with Whiston's note) and Russell's Parousia in the library, for the words quoted. The links named in section 7 in the matrix and the Pass 3 link records of Nehemiah, 2 Kings, Luke, 1 Thessalonians, Romans, Matthew, John, Mark, Acts and Hebrews. The 50 queue lines of the phase in 14 books, with every span tested against the edition. The signatures of the reference of facts (s-U0571 signed James once; no book carries two signatures of this analyst's names), and the reference for the order of the 19 books.
+
+**General judgement.** A large and careful study. The tests are set down before counting and applied openly; held passages that fail them (Luke 1:76; 7:16) are named, not hidden, and the weak passages are listed. The first hearers of Kings, Chronicles, Nehemiah and Jeremiah are kept apart from the application to Jesus, which is left to the texts that make it. Outside writings are used for usage and testimony only, the additions of Josephus to 2 Kgs 21:16 are marked as his, and what was not read is marked "citation needed". The faults are small in the text (one accent, one capital, one count) and one of method, the same as in U0280 and U0180: concept links queued on 36 passages outside the entry's Books while the scope is handed on.
+
+### Plainly wrong (corrected)
+
+1. **Passage 36, Luke 7:39 «ἐγίνωσκεν ἄν».** The edition prints «ἐγίνωσκεν ἂν τίς». Corrected to the edition's form; no queue line carries it.
+2. **Section 5, Acts 7:51 «σκληροτράχηλοι».** The edition prints «Σκληροτράχηλοι», the first word of the sentence (as «τότε» was corrected in U0103). Corrected.
+3. **Section 2, Count, "Matthew 11".** Passages 44 to 55 are twelve, and only with 12 do the books sum to 39 (section 11's nine unheld Matthew passages agree). Corrected.
+4. **Concept links queued beyond the entry (section 2; 36 queue lines).** The entry's Books are Luke, 1 Thessalonians, Matthew and Acts. The study hands on the scope (H9), as it should, but queued concept links on the 30 Old Testament passages and on Rom.11.1a, John.4.43a, Mark.6.1b, Mark.6.17b, Mark.9.11a and Mark.12.1b as though it were decided. Corrected as in U0280 and U0180 (decisions-review1-d07, R4; -d04, R5; rv1-d02-003): a note in section 2 and one line appended for each of the 36, holding it until H9 is decided (Neh.9.26a also on H1, Mark.12.1b on H2). The 12 concept links within the Books, and the two added links from Acts 7:9 to Gen 37:11 and 45:4, stand.
+
+### Left open by the text (readings added)
+
+1. **D10, who sells Joseph in Gen 37:28.** The record states that the Midianite traders are the sellers (passage 2; D4). The verbs of 37:28 have no named subject: the Midianites (37:36) or the brothers (37:27; 45:4-5) may be meant. Added as D10, with the support of each reading and a pointer at passage 2. No count changes, since T4 is met by Gen 45:4 on either reading.
+
+### Other findings (register)
+
+1. **rv2-d04-007.** Num 14:1-4, which Acts 7:39 takes up by a link added in Pass 3, is not counted under T4 though the study counts the other Old Testament passages Stephen tells; and Num 14:10 is set aside while Exod 17:4 is counted under T2 (decisions-review1-d04, R4).
+2. **rv2-d04-008.** The link John.4.43a>L0 → Mark 6:4, which the study reports as standing, joins two books whose ranges overlap, with the sequence placing John first; its direction is not shown from the texts. No count rests on it.
+
+### The handed-on matters
+
+H1 to H9 are sound and none is repeated in the register. H1 (Neh 9:26), H2 (Mark's tenants), H4 (Matt 27:25 and the exclude), H5 (1 Thess 2:14-16), H6 (Zechariah) and H9 (containments of U0104 and U0180) carry open items of the entry with the study's reading and its support. H3 (held passages that fail the tests, and the entry's includes that the tests do not admit) is a matter for the list and rightly not closed: the study neither drops the held passages nor counts them. H7 (Revelation) and H8 (the sent of the church, Stephen's death) rightly hand on the scope rather than count the passages. H6's use of Josephus is sound: the study records the Zacharias of War 4.5.4 and Whiston's note without using them to decide.
+
+### The queue lines
+
+The 50 lines are sound in passages, spans and wording: every span stands in the edition as written. The two added links from Acts.7.9a point from Acts to Genesis and join the words that carry them («ζηλώσαντες τὸν Ἰωσὴφ» / «וַיְקַנְאוּ־בוֹ אֶחָיו»; «ἀπέδοντο εἰς Αἴγυπτον» / «אֲשֶׁר־מְכַרְתֶּם אֹתִי מִצְרָיְמָה»). The 36 concept links named in correction 4 are held by appended lines.
+
+**Count for U0571:** corrections 4; readings added 1; register entries 2.
+
+---
+
+## Totals
+
+- U0103: corrections 5; readings added 2; register entries 4.
+- U0280: corrections 7; readings added 0; register entries 1.
+- U0180: corrections 3; readings added 0; register entries 1.
+- U0571: corrections 4; readings added 1; register entries 2.
+
+The most serious finding of the review is the same in three of the four studies (U0280, U0180, U0571): concept links queued on passages outside the approved entry's Books or Includes, 71 in all, while the study itself hands on the scope. The studies read rightly and hand on rightly, but the queue closes what the record leaves open. Each link is held by an appended line until the council decides the handed-on matter; none is withdrawn. The council may wish to say once, for the studies still to come, that a concept link beyond the entry is queued only as held.

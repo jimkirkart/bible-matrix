@@ -80,3 +80,28 @@ The rules of the standing council cited are those stated at the head of the deci
   2. *Both counted.* Support: T1 asks for the wording to be shown, not for a link, and «דְבָרַי ... בְּפִי-» with the Greek «ἔδωκα» is the wording of 18:18; R4.
   3. *Neither counted under T1; Jer 1:9 recorded as a take-up of the expression.* Support: the study's own observation 2 finds the expression common (Num 22:38; 23:5, 16; Isa 59:21; Jer 1:9), which weakens the ground for reading Jer 1:9 as a take-up of the promise rather than of the expression; Jer 1:9 names no prophet like Moses.
 - **What would settle it:** the council's reading of T1 against the two passages, with H1 and H5 (the concept link on Jer.1.4b is held by review 2 until H5 is decided). If option 2, a concept link on Isa 59:21 is queued in `isaiah/queue.jsonl` when H5 is decided for the wider scope; if option 3, a line appended to `jeremiah/queue.jsonl` (Jer.1.4b) withdraws the link.
+
+---
+
+## rv2-d04-007
+
+- **Study:** U0571 (The prophets sent and rejected, killed by their own people).
+- **Passages:** Num 14:1-4 «וַיִּלֹּנוּ עַל־מֹשֶׁה וְעַל־אַהֲרֹן ... וַיֹּאמְרוּ אִישׁ אֶל־אָחִיו נִתְּנָה רֹאשׁ וְנָשׁוּבָה מִצְרָיְמָה» (14:2, 4; passage Num.14.1a), which Acts 7:39 «ἀλλὰ ἀπώσαντο καὶ ἐστράφησαν ἐν ταῖς καρδίαις αὐτῶν εἰς Αἴγυπτον» takes up by the link Acts.7.39a>P3-L0 (added in Pass 3, to Num 14:3-4, LXX «ἀποστραφῆναι εἰς Αἴγυπτον ... ἀποστρέψωμεν εἰς Αἴγυπτον»; record section 7); Num 14:10 «וַיֹּאמְרוּ כָּל־הָעֵדָה לִרְגּוֹם אֹתָם בָּאֲבָנִים» (section 12, observation 2, not counted); Exod 17:4 «עוֹד מְעַט וּסְקָלֻנִי» (passage 5, counted under T2; queue Exod.17.4a).
+- **Matter:** T4 counts "Joseph and Moses as Stephen tells them (Acts 7:9-39), and the Old Testament passages Stephen tells". The study counts Gen 37:11, 37:28, 45:4 and Exod 2:14 under T4 on the strength of Stephen's words and the links (standing or queued) from Acts 7:9, 27 and 35, and counts Acts 7:39 itself, but it does not count Num 14:1-4, though the one link the record names from Acts 7:39 goes there. It considers Num 14:10 only, and sets it aside because Joshua and Caleb "are not named sent or prophets"; yet in Num 14:10 the object «אֹתָם» follows 14:5-9, where Moses and Aaron fall on their faces and Joshua and Caleb speak, and the text does not say whom the congregation would stone. Exod 17:4, where Moses says the people are about to stone him, is counted under T2. Whether the study applies T4 and T2 alike (decisions-review1-d04, R4).
+- **Options:**
+  1. *As the study has it: Num 14 not counted.* Support: Acts 7:39 speaks of the refusal at Sinai (7:38, 40-41, the calf), and the link to Num 14:3-4 is an allusion by the shared "turning to Egypt", so Stephen does not tell Num 14 as he tells Gen 37 and Exod 2; Num 14:10 names no sent one as the object.
+  2. *Num 14:1-4 counted under T4; Num 14:10 as the study has it.* Support: T4 admits the passages Stephen tells, the link stands in Pass 3, and «נִתְּנָה רֹאשׁ וְנָשׁוּבָה מִצְרָיְמָה» is the refusal of Moses as leader that Acts 7:39 «ἀπώσαντο» names; R4.
+  3. *Num 14:1-4 under T4 and Num 14:10 under T2.* Support: as option 2, and the threat of stoning in 14:10 is made against those who stood with Moses before the people, as in Exod 17:4; the text leaves the object open.
+- **What would settle it:** the council's reading of Acts 7:39 with Num 14 against T4, and of Num 14:10. If option 2 or 3, concept links on Num.14.1a (and Num.14.5a) are queued in `numbers/queue.jsonl`, held with the others outside the Books until H9 is decided.
+
+---
+
+## rv2-d04-008
+
+- **Study:** U0571; the John record.
+- **Passages:** John 4:44 «αὐτὸς γὰρ Ἰησοῦς ἐμαρτύρησεν ὅτι προφήτης ἐν τῇ ἰδίᾳ πατρίδι τιμὴν οὐκ ἔχει»; Mark 6:4 «Οὐκ ἔστιν προφήτης ἄτιμος εἰ μὴ ἐν τῇ πατρίδι αὐτοῦ» (link John.4.43a>L0, "repetition", completed in `john/pass3/links.jsonl`; record passage 56 and section 7).
+- **Matter:** The reference of facts gives John 60-117 and Mark 60 with an open end; the ranges overlap, and the sequence places John (60) before Mark (61). Between overlapping books the direction of a link is to be judged from the texts (decisions-review1-d01, rule 3). The John record completes the link from John to Mark without a statement of direction, and the study reports it as standing. The study's count of John 4:44 rests on its own wording (T3), not on the link, so no count changes; but the link's direction is not shown.
+- **Options:**
+  1. *The link stands, John → Mark.* Support: John 4:44 reports the saying as Jesus' own testimony («αὐτὸς γὰρ Ἰησοῦς ἐμαρτύρησεν»), which presupposes a saying known to the readers; the saying is told in Mark's scene at Nazareth.
+  2. *Recorded as a parallel of the saying, with no direction.* Support: the overlap of the ranges; the wording differs («τιμὴν οὐκ ἔχει» / «ἄτιμος»; «ἐν τῇ ἰδίᾳ πατρίδι» / «ἐν τῇ πατρίδι αὐτοῦ»); the saying stands also in Matt 13:57 and Luke 4:24, so a common saying may lie behind all four.
+- **What would settle it:** the John analyst's statement of the direction from the texts, or the council's; if option 2, a line appended to `john/queue.jsonl` (John.4.43a) recording the relation as an observation.

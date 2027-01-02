@@ -95,7 +95,7 @@ A concept link is queued for every counted passage not held (section 11).
    - Acts 7:9 «ζηλώσαντες τὸν Ἰωσὴφ». No link joins Acts 7:9 to this verse, so one is queued (section 7).
 2. **Gen.37.28a** (Gen 37:28). Not held. T4.
    - «וַיִּמְכְּרוּ אֶת־יוֹסֵף לַיִּשְׁמְעֵאלִים … וַיָּבִיאוּ אֶת־יוֹסֵף מִצְרָיְמָה»; LXX «ἀπέδοντο τὸν Ιωσηφ … εἰς Αἴγυπτον».
-   - The sellers here are the Midianite traders, with the brothers' plan in 37:26-27. Gen 45:4 says «אֲשֶׁר־מְכַרְתֶּם אֹתִי».
+   - The sellers here are the Midianite traders, with the brothers' plan in 37:26-27. Gen 45:4 says «אֲשֶׁר־מְכַרְתֶּם אֹתִי». [Added in review 2 by d04, 2027-01-02: the text leaves open who draws Joseph up and sells him in 37:28; see D10.]
 3. **Gen.45.4a** (Gen 45:4-8). Not held. T4.
    - «אֲנִי יוֹסֵף אֲחִיכֶם אֲשֶׁר־מְכַרְתֶּם אֹתִי מִצְרָיְמָה» (45:4);
    - «כִּי לְמִחְיָה שְׁלָחַנִי אֱלֹהִים לִפְנֵיכֶם» (45:5).
@@ -218,7 +218,7 @@ A concept link is queued for every counted passage not held (section 11).
 35. **Luke.7.11b** (Luke 7:11-17). Held. **Fails the tests.**
     - «Προφήτης μέγας ⸀ἠγέρθη ἐν ἡμῖν» (7:16; ἠγέρθη WH Treg NA28 ] ἐγήγερται RP). A recognition, with no rejection (H3).
 36. **Luke.7.36b** (Luke 7:36-50). Held. T3, weakly.
-    - «Οὗτος εἰ ⸀ἦν προφήτης, ἐγίνωσκεν ἄν» (7:39; ἦν Treg NA28 RP ] + ὁ WH). The Pharisee refuses him the name of prophet. There is no hand against him.
+    - «Οὗτος εἰ ⸀ἦν προφήτης, ἐγίνωσκεν ἂν» (7:39; ἦν Treg NA28 RP ] + ὁ WH) [Corrected in review 2 by d04, 2027-01-02: the record quoted «ἐγίνωσκεν ἄν»; the edition prints «ἐγίνωσκεν ἂν τίς», with the grave, and a quotation gives the form the edition prints]. The Pharisee refuses him the name of prophet. There is no hand against him.
 37. **Luke.11.47b** (Luke 11:47-51). Held. T1, T5.
     - «οἱ δὲ πατέρες ὑμῶν ἀπέκτειναν αὐτούς» (11:47);
     - «Ἀποστελῶ εἰς αὐτοὺς προφήτας καὶ ἀποστόλους, καὶ ἐξ αὐτῶν ἀποκτενοῦσιν καὶ ⸀διώξουσιν» (11:49; διώξουσιν WH NA28 ] ἐκδιώξουσιν Treg RP);
@@ -350,8 +350,10 @@ A concept link is queued for every counted passage not held (section 11).
 
 **Count.** 69 passages.
 - 30 in the Old Testament: Genesis 3, Exodus 2, Amos 2, Jeremiah 11, 1 Kings 6, 2 Kings 1, 2 Chronicles 4, Nehemiah 1.
-- 39 in the New: Luke 11, 1 Thessalonians 1, Romans 1, Matthew 11, John 1, Mark 4, Acts 9.
+- 39 in the New: Luke 11, 1 Thessalonians 1, Romans 1, Matthew 12, John 1, Mark 4, Acts 9. [Corrected in review 2 by d04, 2027-01-02: the record read "Matthew 11". Passages 44 to 55 are twelve Matthew passages (3 held, 9 not held, as section 11 has it), and only with 12 do the books sum to 39.]
 - 21 are held by the merged records and 48 are not.
+
+[Corrected in review 2 by d04, 2027-01-02: the entry's Books field names Luke, 1 Thessalonians, Matthew and Acts. Of the 48 passages not held, 12 lie in those books (Luke.4.28a; nine in Matthew; Acts.7.26a and Acts.7.39a). The other 36 (the 30 in the Old Testament, Rom.11.1a, John.4.43a and the four in Mark) are counted on the study's reading of the scope, which it rightly hands on (H9, with H1 for Neh.9.26a and H2 for Mark.12.1b). A study does not close what the entry leaves out: it records its reading and hands the matter on (decisions-review1-d07, R4; decisions-review1-d04, R5), and a concept link that rests on a handed-on matter is held until the council decides (rv1-d02-003). The 36 concept links queued for those passages are therefore held until H9 is decided, by lines appended to the queues of genesis, exodus, amos, jeremiah, 1-kings, 2-kings, 2-chronicles, nehemiah, romans, john and mark. The readings of the 36 passages stand in this record as the study's reading. The two added links from Acts.7.9a, which join Acts 7:9 to the Genesis verses it tells, do not rest on the scope and are not held.]
 
 **By test.**
 - T1: 20.
@@ -465,7 +467,7 @@ Neither has a word of rejection (H3).
 - **U0572** (contained, agreed). "This generation" on which the blood comes: Luke 11:50-51; Matt 23:36. Its time is Matt H-03 and is not decided here.
 - **U0180** (contained, disputed). Acts 7:35-39 sets the refused Moses beside the promise (7:37), and 7:52 joins the prophets killed. See U0180.H6 and H9 here.
 - **U0104** (contained, disputed). The stone despised: Acts 4:11; Luke 20:17; Matt 21:42; Mark 12:10-11. The parable of the tenants ends with Ps 118:22 in all three Gospels (H9).
-- **U0355** (contained, recorded). The hardening behind the refusal (Acts 7:51 «σκληροτράχηλοι»; Acts 28:25-27).
+- **U0355** (contained, recorded). The hardening behind the refusal (Acts 7:51 «Σκληροτράχηλοι»; Acts 28:25-27) [Corrected in review 2 by d04, 2027-01-02: the record quoted «σκληροτράχηλοι»; the edition prints the word with a capital, as the first of Stephen's sentence].
 - **U0562** (the endurance of the prophets). It meets this unit at Luke 6:22-23 and Matt 5:11-12. James takes the prophets as a pattern of endurance (Jas 5:10), which is U0562's and is not counted here.
 - **U0336** (true and false prophecy). Jeremiah's persecutors are led by priests and prophets (Jer 26:8, 11). Luke 6:26 sets the false prophets, whom the fathers praised, against the true, whom they persecuted.
 - **U0363 / Neh 9** (open (c)). Neh 9:26 states the pattern in the confession of the history (H1).
@@ -540,6 +542,10 @@ The Acts record itself names "Gen 37.11, 28 (cited in substance 7.9)". The passa
   - The text does not say how far "our children" reaches. Recorded, not harmonized (H4).
 - **D8. Moses refused.** Exod 2:14 has one man («וַיֹּאמֶר»). Acts 7:35 has «ὃν ἠρνήσαντο» in the plural: Stephen makes the one man's refusal that of the people.
 - **D9. Luke 11:49 «διώξουσιν»** (WH NA28) against «ἐκδιώξουσιν» (Treg RP). The longer form is 1 Thess 2:15's verb «ἐκδιωξάντων».
+- **D10. Who sells Joseph in Gen 37:28.** [Added in review 2 by d04, 2027-01-02.] The record reads the Midianite traders as the sellers (passage 2; D4). The text leaves it open. In «וַיַּעַבְרוּ אֲנָשִׁים מִדְיָנִים סֹחֲרִים וַיִּמְשְׁכוּ וַיַּעֲלוּ אֶת־יוֹסֵף מִן־הַבּוֹר וַיִּמְכְּרוּ אֶת־יוֹסֵף לַיִּשְׁמְעֵאלִים» (37:28; LXX «καὶ ἐξείλκυσαν καὶ ἀνεβίβασαν τὸν Ιωσηφ ἐκ τοῦ λάκκου καὶ ἀπέδοντο τὸν Ιωσηφ τοῖς Ισμαηλίταις») the verbs have no subject named, and two readings stand:
+  - (a) The Midianites draw him up and sell him to the Ishmaelites. Support: they are the last subject named in the verse; «וְהַמְּדָנִים מָכְרוּ אֹתוֹ אֶל־מִצְרָיִם» (37:36); Reuben finds the pit empty (37:29).
+  - (b) The brothers draw him up and sell him, as they had agreed, and the Midianites are those passing by. Support: «לְכוּ וְנִמְכְּרֶנּוּ לַיִּשְׁמְעֵאלִים ... וַיִּשְׁמְעוּ אֶחָיו» (37:27), where the buyers named are the Ishmaelites of 37:28; Joseph's «אֲשֶׁר־מְכַרְתֶּם אֹתִי» and «כִּי־מְכַרְתֶּם אֹתִי הֵנָּה» (45:4-5).
+  - On reading (b), Acts 7:9 «ἀπέδοντο» agrees with 37:28 as well as with 45:4; on reading (a), with 45:4 only. T4 is met on either reading, since Gen 45:4 lays the sale on the brothers. No count or link changes.
 
 ---
 
