@@ -105,3 +105,36 @@ H1-H6 and H8-H10 are sound: each quotes the text correctly and states the option
 The two new links, the synopsis correction on 1Kgs.11.32a (the reason of 11:33 belongs to the tearing, not the tribe left; the Hebrew plural «עֲזָבוּנִי» supports the proposed wording) and the fifteen concept links are sound as lines, subject to rv1-d02-003 for 2Kgs.11.1a, 2Kgs.23.26a and 2Kgs.24.2a.
 
 **Count for U0425: corrections 3; readings added 0; register entries 1.**
+
+---
+
+## U0135. The ten words
+
+**What I read.** The entry (concept-list 4.3.4) and its broader entry U0921; `concepts/U0135/record.md`, `notes-s-U0135.md`, `handed-on.jsonl` in full; the 17 queue lines of phase "concept study U0135" (Deuteronomy, Exodus, Judges, Hebrews, 2 Corinthians, Romans, Ephesians, Matthew, 1 Timothy). In Hebrew with context: Exod 19:9-25; 20:1-22; 24:1-18; 25:16-22; 31:18-32:20; 34:1-35; 40:20; Deut 4:9-40; 5:1-6:1; 9:7-10:11; 18:15-18; 31:24-26; Ps 50:7-20; 81:9-12; Judg 6:7-10; Hos 4:1-2; 13:4; Jer 7:9-10; 1 Kgs 8:9, 21; 2 Kgs 17:34-38; 2 Chr 5:10; 6:11; Neh 9:13-14; and, of those set apart, Job 24:13-15; Mal 3:5; Zech 5:3-4; Lev 19:3-4, 11-12. In Greek: every New Testament passage counted (P37-P52), and Rahlfs for Exod 20:12-17; 31:18; 34:28; Deut 4:11-13; 5:16-25; 18:16. The Targum Onqelos line the record quotes. The Pass 3 links of every book in which the study queued a change. The reference of facts for the books used, with the signature lists.
+
+All quotations were located in the edition or in the library copies (several run over three verses, which the locating script does not join; each was read in the verses). The orders of the words in the Greek (LXX Exodus: adultery, theft, murder; LXX Deuteronomy: adultery, murder, theft) were read again in Rahlfs and are rightly stated for James, Luke, Romans, Matthew and Mark. The record keeps the first hearers apart from the later disclosure of the New Testament throughout, and marks every outside reading as such, with "citation needed" where the source is not in the library (Wellhausen, Mekhilta, Augustine, Philo unread after the site refused it).
+
+### Plainly wrong (corrected)
+
+1. **Five cross-references to passage numbers** (P02, P04, P08, P13, P20). The record points to P25 for Deut 10:4 (P24), P20 for Deut 5:23-31 (P21), P49 for 2 Cor 3:3 (P41), P50 for 2 Cor 3:7 (P42), and P53, which does not exist, for Heb 12:19 (P40). Corrected in place with marked notes.
+2. **Hos 4:2, the claim of rarity** (P29). The record says that «רצח, גנב, נאף» "occur together elsewhere only in the ten words and in Jer 7:9". Job 24:14-15 has the three («רוֹצֵחַ ... כַגַּנָּב ... וְעֵין נֹאֵף»), as the record itself notes in section 8. Corrected: in one verse only Hos 4:2 and Jer 7:9; in a run of three verses Exod 20:13-15 and Deut 5:17-19; Job 24 without reference to the words. The finding on Hos 4:2 does not rest on the rarity and stands.
+3. **Eph 6:2-3 and the Greek of Deut 5:16** (P46; the queue line on Eph.6.1a). The record and its queue line say that LXX Deut 5:16 "ends at «ἐπὶ τῆς γῆς»" and that Ephesians agrees with it there. Rahlfs Deut 5:16 continues «ἧς κύριος ὁ θεός σου δίδωσίν σοι»; Ephesians stops where neither Greek text stops, and agrees with Deuteronomy only in lacking «τῆς ἀγαθῆς». Corrected in P46, and a line correcting the queued note is appended to `ephesians/queue.jsonl`.
+4. **Queued changes already made in Pass 3** (P28; section 9). The study tested the matrix and its Pass 2 notes ("unverified", "compared from memory", "now empty"), not the Pass 3 links. Already held in Pass 3: Deut 4:13 → Exod 34:28 (Deut.L.new.12), Deut 9:10 → Exod 31:18 (Deut.L.new.30), Judg 6:8-10 → Exod 20:2 (Judg.6.7b>P3-L1), 2Cor.3.1a>L0 completed, Rom.13.8a>L0 completed with the LXX Deuteronomy order, Matt.5.21a>L0, 5.27a>L0, 19.16b>L0 and L1 corrected with LXX spans, Eph.6.1a>L0 corrected (Eph.P3.LK042). Corrected in the record with marked notes; lines answering or narrowing the study's lines are appended to the queues of Deuteronomy (Deut.4.9b, Deut.9.9a), Judges (Judg.6.7b), 2 Corinthians (2Cor.3.1a), Romans (Rom.13.8a), Matthew (Matt.5.21a, Matt.19.16b) and Ephesians (Eph.6.1a, with correction 3). What remains live of the study's lines is kept in each: Deut 4:13 → Exod 31:18; Rom 13:9 → Deut 5:21; the note on the order in Matt 19:18. The study's other links (Deut 5:22 → Exod 20:1 and 31:18; Deut 10:4 → Exod 34:28; 10:5 → Exod 40:20; Heb 12:19 → Deut 5:25, 18:16; 2 Cor 3:7 → Exod 32:16) were checked against the Pass 3 links and are not held there; they stand.
+
+### Left open by the text (readings added)
+
+None. The seventeen open matters (D01-D17) are fairly stated with their support.
+
+### Other findings (dispute register)
+
+- rv1-d02-004: 1 Tim 1:9-10. The 1 Timothy analyst has retyped the matrix link as "follows the order of" (Pass 3); the study, not having seen that record, queued it to be an observation. The two records disagree, and the Links rule must decide.
+
+### The matters the study handed on
+
+H01-H03 and H05-H14 are sound and fairly stated. H01 ("for the list": the entry names Deuteronomy alone, while the text names the ten words in Exodus and recalls them in Kings, Chronicles and the New Testament) is well founded. H02 (the overlaps with U0077, U0163, U0114, U0068) is well founded; the text presents the words as one set spoken together (Deut 5:22) and each word also taken up on its own. H03 rightly joins Exod.P3.H16.
+
+### A note on the reference of facts
+
+The notes say the study used and signed the facts of Exodus, Deuteronomy, 1 Kings, Hosea, Jeremiah and the canon fact. The record's section 2 also orders its passages by the reference for Psalms, Judges, 2 Kings, 2 Chronicles, Nehemiah and the New Testament books (it numbers P37-P52 by the reference's table). By the signature times in `facts/order-of-writing.json`, at 02:27 UTC these had between one and six signatures each, and the study neither verified nor signed them. Several still have fewer than ten (Judg, Neh, Jas, Eph, Mark and others now stand between 4 and 10). The lapse is recorded here; no fact is found wrong, and the order the study used follows the reference's table as it stands. I enter no register entry, since the rule is plain and there is nothing to decide; the agent that assigns the work may wish to note it for the analyst of study-06.
+
+**Count for U0135: corrections 4; readings added 0; register entries 1.**
