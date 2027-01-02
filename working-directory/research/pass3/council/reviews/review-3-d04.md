@@ -178,7 +178,7 @@ None. The matters that the reading raises (the reach beyond Jeremiah and Ps 89, 
   - Hebrew and Greek NT against the compact text (NT with SBLGNT marks);
   - the Greek OT against CCAT Rahlfs (Deut 29:19; 31:21; Isa 30:8; Jer 25:13; Lam 2:17; Zech 1:6; Ps 149:9; Dan 9:11, 13 in both Greek texts).
 - In the original: 2 Pet 3:1-7; Jude 5, 11, 13.
-- The reference of facts for the 28 books used, counted by analyst as each stood before commits 11883f65 and 85f47bf6.
+- The reference of facts for the 28 books used, as each stood before commits 11883f65 and 85f47bf6, counted by analyst by the list of analysts as it stood then (21c14c84).
 
 **General judgement.** A wide and careful study. Its three tests are stated and applied to each of 51 passages. It states a qualification wherever a test is met only in part (1 John 2:18; Jude 11; 2 Cor 13:2; Matt 24; Mark 13).
 - It keeps Isa 65:6 out because counting it would rest on an open reading (D7). It counts Ps 149:9, whose referent is open but whose count does not rest on it.
@@ -189,11 +189,7 @@ None. The matters that the reading raises (the reach beyond Jeremiah and Ps 89, 
 ### Plainly wrong (corrected)
 
 1. **Dan 9:11, 13 in the Greek (P09).** The record quotes "Rahlfs", but the wording quoted is the Theodotion text, and the proper name is printed in lower case. The Old Greek differs at 9:13 («κατὰ τὰ γεγραμμένα ἐν διαθήκῃ Μωσῆ»). **Changed:** a note under P09 naming both texts, under decisions-review1-d10 rule 9. No queue line carries it.
-2. **The count of signatures (notes).** Counted by analyst, as the study says it counted:
-   - 2 Chronicles, Luke and Acts held ten signatures by nine analysts, not ten analysts, and were left unsigned.
-   - Amos, Hosea and Zechariah already held ten by ten analysts when s-U0634 signed them (08:08 and 08:18).
-
-   **Changed:** a note in the notes. The reference of facts was not touched; the matter is in rv3-d04-008.
+*Withdrawn.* A second correction was first entered here, on the count of signatures in the notes. It rested on a wrong reading of the list of analysts by d04's script, and it is withdrawn (see the notes, and rv3-d04-008). Counted by the list as it stood at 08:06, the study signed exactly the facts that stood below ten analysts and that it used.
 
 ### Left open by the text (readings added)
 
@@ -202,7 +198,7 @@ None. The readings the text leaves open (D1-D13) are recorded, with support from
 ### Other findings (register)
 
 - **rv3-d04-007.** 2Pet.3.3a and 2Pet.3.5a are left standing. The own words of 3:5-7 do not say "written or spoken beforehand", and Jude 13, which is like it, is not counted for that reason.
-- **rv3-d04-008.** The signatures given and not given in the reference of facts.
+- **rv3-d04-008.** Withdrawn (a wrong count by d04; see the register).
 
 **Handed-on matters.** H1-H8 are sound. Each states the matter and the study's position, and none closes a matter of the list:
 - H1 rightly carries the scope, with Jude 8-13 and U0637.
@@ -213,8 +209,9 @@ None. The readings the text leaves open (D1-D13) are recorded, with support from
 - The dated correction already holds Jude 11 (S4) and the 47 links outside Jude (decisions-review2-d07 rule 5).
 - Section 7 records the Jude-2 Peter direction as unsettled, with its basis (decisions-review2-d07 rule 6).
 - Ps 149 is not placed, there being no heading or datable content.
-- Nothing further would change, except the matter of rv3-d04-007 and the unverified measure of the three facts at nine analysts (d04 R7).
+- *The list of analysts corrected at 08:48.* Under it, 2 Chronicles, Luke and Acts stand at nine analysts, and what the study places by them is unverified in that measure (d04 R7).
+- Nothing further would change, except the matter of rv3-d04-007.
 
-**Count for U0634:** corrections 2; readings added 0; register entries 2.
+**Count for U0634:** corrections 1; readings added 0; register entries 1 (rv3-d04-007; rv3-d04-008 withdrawn).
 
 ---

@@ -97,15 +97,6 @@ Member d04 of the standing council, 2027-01-02. Review: `../reviews/review-3-d04
 
 ---
 
-### rv3-d04-008. U0634: the signatures given and not given in the reference of facts (2 Chronicles, Luke, Acts; Amos, Hosea, Zechariah)
+### rv3-d04-008. Withdrawn
 
-- **Study:** U0634 (notes, "Signatures in the reference of facts", with the correction of review 3; commits 11883f65 at 08:09 and 85f47bf6 at 08:17, signed as s-U0634).
-- **Passages:** the facts of 2 Chronicles, Luke, Acts, Amos, Hosea and Zechariah in `facts/order-of-writing.json`; pass-3-instructions.md ("fewer than 10 signatures"); decisions-review2-d07 ("a count is read by analyst"; the U0533 finding at "Also found"; d04 R7).
-- **Matter.** Counted by analyst from the file's state before each commit:
-  - 2 Chronicles, Luke and Acts each held ten signatures by nine analysts (s-U0535 and s-U0096 are both A15). The notes list them as "ten distinct analysts" and leave them unsigned. Under decisions-review2-d07 the places that rest on them are unverified in that measure (d04 R7). The study's timeline places 2 Kgs 22 / 2 Chr 34, 2 Chr 36:21, Luke 21:22 and Acts 13:40; 20:29-31 by the reference, and no link direction in the study rests on them.
-  - Amos and Hosea (08:08) and Zechariah (08:18) already held ten signatures by ten analysts (Zechariah counting g06), so the signatures of s-U0634 were an eleventh. The commit messages say "fewer than 10 distinct analysts".
-- **Options.**
-  1. *Nothing more is done.* An eleventh signature does no harm: the rule sets a lower bound on verification, not a limit on signatures. The three facts at nine analysts are verified by the next analyst who uses them.
-  2. *A18 verifies and signs 2 Chronicles, Luke and Acts in its next study that uses them, and the surplus signatures on Amos, Hosea and Zechariah are left.* Support: the instructions put the duty on "an analyst who uses a fact", and signatures are records of verification, not to be taken away.
-  3. *The surplus signatures are removed.* Support: they were given on a count the commit messages state wrongly. Against: no rule provides for removing a signature, and the instructions keep challenge records permanently.
-- **What would settle it.** A ruling of the council or the project director on whether a signature given beyond ten is kept, and whether a reviewer records or supplies a missing verification. (No fact was signed or changed in review 3.)
+This number was first given to a matter on the signatures of U0634 (2 Chronicles, Luke and Acts; Amos, Hosea and Zechariah). It rested on a wrong reading of the list of analysts by d04's counting script: the row of A15 names s-U0535 and s-U0096 only to say that they belong elsewhere. Counted by the list as it stood at each signing, the study's counts are right. The effect of the later correction of the list (08:48) is covered by decisions-review2-d07 and d04 R7 and needs no entry. The number is not reused.
