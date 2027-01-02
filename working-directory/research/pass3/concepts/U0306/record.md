@@ -71,6 +71,8 @@ This is therefore a concept as the specification defines it: the text names it, 
 
 Observation: Deut 23:19 «לֹא־תָבִיא אֶתְנַן זוֹנָה ... בֵּית יְהוָה אֱלֹהֶיךָ ... כִּי תוֹעֲבַת יְהוָה» (Deut.23.18a) is literal: the harlot's hire may not pay a vow in the house of YHWH. It is the wording that Mic 1:7 takes up (Mic.1.2b>L1) and that Isa 23:18 reverses for Tyre (Isa.23.15a>L0). It is not itself the concept.
 
+*Decided in review 1 by d07, 2027-01-02 (rv1-d08-001):* Isa 23:18 is an observation, not a link, as the Isaiah analyst holds it (isaiah/pass3/links.jsonl, Isa.23.15a>L0, removed and kept as an observation). The only word shared is «אֶתְנַן»; in Isa 23:15-17 the harlot's hire is Isaiah's own figure for Tyre's trade with the kingdoms («סַחְרָהּ וְאֶתְנַנָּהּ»), and none of the words that would point to the law («בֵּית יְהוָה», «נֶדֶר», «תּוֹעֵבָה») stands in Isa 23:15-18. «קֹדֶשׁ לַיהוָה» is a statement of its own, not «תּוֹעֲבַת יְהוָה» turned round; the reversal is a contrast the reader draws (council rule R1, `council/register/decisions-review1-d07.md`). The words 'that Isa 23:18 reverses for Tyre' above are kept as the study wrote them.
+
 ### Judges (1050 BC, open end)
 
 11. **Judg.2.16a** (Judg 2:17). Named: "to their judges also they did not listen, for they played the harlot after other gods and bowed down to them" «כִּי זָנוּ אַחֲרֵי אֱלֹהִים אֲחֵרִים וַיִּשְׁתַּחֲווּ לָהֶם». This is the foretelling of Deut 31:16 stated as done (section 7; queued).
@@ -273,6 +275,7 @@ Links in the matrix, tested and found to hold by their wording:
 2. Mic 1:7 «אֶתְנַן זוֹנָה» → Deut 23:19 «אֶתְנַן זוֹנָה» (Mic.1.2b>L1).
 3. Isa 23:18 → Deut 23:19 (Isa.23.15a>L0), of Tyre (outside the concept; bears on M1).
    - *Corrected in review 1 by d08, 2027-01-02.* This link no longer stands in the matrix. The Isaiah book analyst removed it in Pass 3 and kept it as an observation: `isaiah/pass3/links.jsonl`, Isa.23.15a>L0, action "removed", 2026-12-29. The reason given there is that Tyre's hire becoming holy to YHWH does not take up the law. This study counted it among the links "tested and found to hold" and did not record the removal. Read: "an observation in the matrix since Pass 3; this study finds that the wording holds («וְאֶתְנַנָּהּ קֹדֶשׁ לַיהוָה», Isa 23:18, against «אֶתְנַן זוֹנָה ... כִּי תוֹעֲבַת יְהוָה», Deut 23:19)". The disagreement between the two readings is entered in the register, rv1-d08-001.
+   - *Decided in review 1 by d07, 2027-01-02 (rv1-d08-001):* an observation, as the Isaiah analyst judged (see the note under Deuteronomy in section 2). No queue line is needed: the Pass 3 state already is an observation.
 4. Hos 9:10 and Ps 106:28 → Num 25:3 (back-references in the matrix), of Peor, without the harlotry word.
 5. 1 Cor 10:8 → Num 25:9 (1Cor.10.6a>L1), the fall of the twenty-three thousand.
 6. Rev 2:14 → Num 31:16 and Num 25:1 (Rev.2.14a>L0, >L1).
