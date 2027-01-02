@@ -1,6 +1,6 @@
 Share of member d10: the concepts whose entries are in `working-directory/research/pass3/council/list/w10-entries.md` (units U0644 to U0724; the withdrawn units U0645, U0655, U0659, U0662, U0685, U0689, U0702, U0704 and U0706 are skipped).
 
-How the test was applied (d10, 2027-01-02). A concept is selected where the passages that carry it, in its entry and its book records, are words that the text gives as God's own (spoken by God, by the Lord, by the Holy Spirit, or by the voice from the Majestic Glory), and those words declare who He is or why He acts, or are spoken by Him directly to the people. A concept whose passages are the words of men about God is not selected, however much they say of Him; so also a concept whose passages only allude to words of God, or quote words of God that are a command or an instruction and declare neither who He is nor why He acts. A concept is undecided where words of God quoted in its passages bear a real part of it but the concept itself is stated by a man, and where the judgement turns on whether the words of Jesus count as God's own statements (see U0675). Greek is the SBLGNT and Hebrew the WLC as the compact text of each book gives them; the renderings are my own and literal.
+How the test was applied (d10, second selection, 2027-01-02). This file replaces the first selection. The test is that of "The order of the concept studies (part of phase 4)" as it now stands, with the readings given to all members: the words of Jesus in which He declares who He is, or why He or the Father acts, are counted among God's own statements; "why He acts" means the reasons that lie in God Himself (His name, His character, His oath, His purpose), not a reason that lies only in what men have done; a concept is selected only where God's declaration of who He is or why He acts is what the concept itself is about, at the centre of its passages, and not where such a declaration only grounds another matter (a command, a promise, a sentence or an office); words are God's where the text gives them as His, whether spoken directly, through a prophet who says so, in the proclamation of His name, or quoted by a later author who names them as His, and words a man speaks about God are not; and the passages that count are those the entry and its book records cite, with the earlier passages a record cites as taken up. Greek is the SBLGNT and Hebrew the WLC as the compact text of each book gives them; the renderings are my own and literal.
 
 ### U0644. Grace and peace (and mercy) from God the Father and from the Lord Jesus Christ
 
@@ -44,9 +44,8 @@ Reason: The passage (3 John 10) describes Diotrephes' casting out of the brother
 
 ### U0653. Brothers: the believers as one family of God
 
-Undecided.
-Passages: Matt 12:50 (Jesus to the crowd, of his disciples), «ὅστις γὰρ ἂν ποιήσῃ τὸ θέλημα τοῦ πατρός μου τοῦ ἐν οὐρανοῖς, αὐτός μου ἀδελφὸς καὶ ἀδελφὴ καὶ μήτηρ ἐστίν», "for whoever does the will of my Father who is in the heavens, he is my brother and sister and mother"; Mark 3:35, «ὃς γὰρ ἂν ποιήσῃ τὸ θέλημα τοῦ θεοῦ, οὗτος ἀδελφός μου καὶ ἀδελφὴ καὶ μήτηρ ἐστίν», "for whoever does the will of God, this one is my brother and sister and mother".
-Reason: For: the Gospel passages of the entry are Jesus' own declaration to the people of who his kin are, and if the words of the Son count as God's own statements (see U0675), they are a declaration of Himself spoken directly to the people. Against: the rest of the concept is the apostles' address to the churches (3 John; 1 Thess; Phlm; 1 Tim), the Gospel words declare who belongs to Jesus rather than who God is or why He acts, and whether the Son's words count under the test is not settled.
+Not selected.
+Reason: Jesus' words in Matt 12:50 and Mark 3:35 declare who are his kin (those who do the Father's will), not who God is or why He acts, and the rest of the concept is the apostles' naming of believers as brothers (3 John; 1 Thess; Phlm; 1 Tim), so no declaration of God stands at its centre.
 
 ### U0654. Keeping and being kept (τηρέω)
 
@@ -65,9 +64,8 @@ Reason: The passage (Jude 23) is Jude's charge to the readers, in which God does
 
 ### U0658. Falling away: departure from the living God and from the faith, after knowing the way
 
-Undecided.
-Passages: Heb 3:7-11, introduced «καθὼς λέγει τὸ πνεῦμα τὸ ἅγιον», "as the Holy Spirit says", «διὸ προσώχθισα τῇ γενεᾷ ταύτῃ καὶ εἶπον· Ἀεὶ πλανῶνται τῇ καρδίᾳ ... ὡς ὤμοσα ἐν τῇ ὀργῇ μου· Εἰ εἰσελεύσονται εἰς τὴν κατάπαυσίν μου», "therefore I was angered with this generation and said, Always they go astray in the heart ... as I swore in my anger, They shall not enter into my rest", which 3:12 expounds as «ἐν τῷ ἀποστῆναι ἀπὸ θεοῦ ζῶντος», "in falling away from the living God"; Heb 10:30, «οἴδαμεν γὰρ τὸν εἰπόντα· Ἐμοὶ ἐκδίκησις, ἐγὼ ἀνταποδώσω», "for we know the one who said, Vengeance is mine, I will repay"; Heb 10:38, «ὁ δὲ δίκαιός μου ἐκ πίστεως ζήσεται, καὶ ἐὰν ὑποστείληται, οὐκ εὐδοκεῖ ἡ ψυχή μου ἐν αὐτῷ», "but my righteous one shall live by faith, and if he shrinks back, my soul is not pleased in him", which 10:39 answers.
-Reason: For: the warnings of Hebrews that carry this concept are built on words the book gives as God's own speech to the people, and those words say why He acts against those who turn away (their straying heart, His oath in anger, His vengeance, His displeasure). Against: the concept itself is a human act, stated by the author of Hebrews, by 2 Peter and by Paul (Heb 3:12; 6:4-6; 2 Pet 2:20-22; 1 Tim 1:19; 4:1), and God's oath is a concept of its own that this entry contains (U0063), so the words of God may belong to that concept rather than to this one.
+Not selected.
+Reason: The concept is a human act, falling away, stated by the author of Hebrews, by 2 Peter and by Paul (Heb 3:12; 6:4-6; 2 Pet 2:20-22; 1 Tim 1:19; 4:1); the words Hebrews gives as God's (Heb 3:7-11; 10:30, 38) ground its warnings, and the reason they give for His anger lies in what the fathers did, while His oath is a concept of its own (U0063).
 
 ### U0660. Revelation as God's act of disclosure (ἀποκάλυψις)
 
@@ -91,15 +89,13 @@ Reason: The passages are Paul's argument (Gal 2:16; 3:2, 5, 10), in which God do
 
 ### U0665. Curse and blessing (κατάρα, εὐλογία)
 
-Undecided.
-Passages: Gal 3:8, «προϊδοῦσα δὲ ἡ γραφὴ ὅτι ἐκ πίστεως δικαιοῖ τὰ ἔθνη ὁ θεὸς προευηγγελίσατο τῷ Ἀβραὰμ ὅτι Ἐνευλογηθήσονται ἐν σοὶ πάντα τὰ ἔθνη», "and the Scripture, foreseeing that God justifies the nations by faith, announced the gospel beforehand to Abraham: All the nations shall be blessed in you", quoting God's word to Abram, Gen 12:3, «וַאֲבָרֲכָה מְבָרְכֶיךָ וּמְקַלֶּלְךָ אָאֹר וְנִבְרְכוּ בְךָ כֹּל מִשְׁפְּחֹת הָאֲדָמָה», "and I will bless those who bless you, and the one who despises you I will curse, and in you all the clans of the ground shall be blessed".
-Reason: For: the blessing of this concept is the blessing that God Himself declared to Abram, and Gal 3:8 reads that word as God's announcement of why He acts (to justify the nations by faith), and the curse and blessing of Gen 12:3 are spoken by God in the first person. Against: the concept is stated by Paul (Gal 1:8-9; 3:9-14), the curse of the law is quoted from words of the law that God does not speak in the first person (Deut 27:26; 21:23), and the Scripture quoted serves an argument that is Paul's.
+Not selected.
+Reason: God's word to Abram (Gen 12:3, quoted in Gal 3:8) is a promise that grounds Paul's argument about curse and blessing (Gal 1:8-9; 3:9-14), and the curse of the law is quoted from words that God does not speak in the first person (Deut 27:26; 21:23), so the concept is not itself God's declaration.
 
 ### U0666. The cross of Christ: Christ crucified preached, a stumbling block and folly, God's power and wisdom, in which alone one boasts, and the believer crucified with him
 
-Undecided.
-Passages: 1 Cor 1:19, grounding 1:18, «γέγραπται γάρ· Ἀπολῶ τὴν σοφίαν τῶν σοφῶν, καὶ τὴν σύνεσιν τῶν συνετῶν ἀθετήσω», "for it is written: I will destroy the wisdom of the wise, and the understanding of the understanding I will set aside", quoting the Lord's word in Isa 29:13-14, «וַיֹּאמֶר אֲדֹנָי יַעַן כִּי נִגַּשׁ הָעָם הַזֶּה בְּפִיו ... לָכֵן הִנְנִי יוֹסִף לְהַפְלִיא אֶת־הָעָם־הַזֶּה ... וְאָבְדָה חָכְמַת חֲכָמָיו», "and the Lord said, Because this people has drawn near with its mouth ... therefore behold, I will again do wonders with this people ... and the wisdom of its wise shall perish".
-Reason: For: Paul grounds the preaching of the cross as God's power on a word the Lord speaks in the first person, with its own "because" and "therefore" of why He acts, and the entry contains the concept YHWH destroys the wisdom of the wise (U0226). Against: the concept itself, the cross preached, boasted in and shared by the believer, is stated by Paul throughout (Gal 2:19-20; 3:1; 6:14; 1 Cor 1:17-2:8), the Lord's word is quoted once in support, and it belongs first to the contained concept U0226, which is judged on its own entry.
+Not selected.
+Reason: The cross preached, boasted in and shared is stated by Paul throughout (Gal 2:19-20; 3:1; 6:14; 1 Cor 1:17-2:8); the Lord's word of Isa 29:14, quoted at 1 Cor 1:19, grounds it once and belongs to the contained concept U0226, judged on its own entry.
 
 ### U0667. In Christ: union with Christ, the sphere of God's act and of the believer's life
 
@@ -133,9 +129,8 @@ Reason: The oneness of Jew and Gentile is stated by Paul (Gal 3:28; Rom 3:22, 29
 
 ### U0673. The impartiality of God (πρόσωπον οὐ λαμβάνει): no distinction, Gentile hearts cleansed by faith
 
-Undecided.
-Passages: Acts 10:15, the voice to Peter, «καὶ φωνὴ πάλιν ἐκ δευτέρου πρὸς αὐτόν· Ἃ ὁ θεὸς ἐκαθάρισεν σὺ μὴ κοίνου», "and a voice again a second time to him: What God has cleansed, do not you call common", which Peter reads of persons in 10:28, «κἀμοὶ ὁ θεὸς ἔδειξεν μηδένα κοινὸν ἢ ἀκάθαρτον λέγειν ἄνθρωπον», "and to me God has shown that I should call no man common or unclean".
-Reason: For: the Acts record rests the concept on the voice from heaven, which Peter answers as the Lord (10:14 κύριε) and which declares God's own act of cleansing as the reason for Peter's conduct. Against: the voice speaks of the food in the vision and of God in the third person, and the impartiality itself is stated by men, by Peter (10:34-35; 15:9, 11) and by Paul (Gal 2:6), whose wording takes up Moses' words of Deut 10:17, not a word spoken by God.
+Not selected.
+Reason: The voice of Acts 10:15 gives a command about the food of the vision and speaks of God in the third person, and the impartiality itself is stated by Peter (10:34-35; 15:9, 11) and by Paul (Gal 2:6), whose wording takes up Moses' words about God (Deut 10:17), so no word the text gives as God's declares it.
 
 ### U0674. The periods of God's dealing: before faith, under the law, the fullness of time
 
@@ -144,9 +139,9 @@ Reason: The passages are Paul's account of the times of the promise, the law and
 
 ### U0675. The Father who sent the Son (and the Spirit of his Son)
 
-Undecided.
+Selected.
 Passages: John 6:38 (Jesus to the crowd at Capernaum), «ὅτι καταβέβηκα ἀπὸ τοῦ οὐρανοῦ οὐχ ἵνα ποιῶ τὸ θέλημα τὸ ἐμὸν ἀλλὰ τὸ θέλημα τοῦ πέμψαντός με», "for I have come down from heaven not that I may do my own will but the will of the one who sent me"; John 12:49-50, «ὅτι ἐγὼ ἐξ ἐμαυτοῦ οὐκ ἐλάλησα, ἀλλ’ ὁ πέμψας με πατὴρ αὐτός μοι ἐντολὴν δέδωκεν τί εἴπω καὶ τί λαλήσω ... ἃ οὖν ἐγὼ λαλῶ, καθὼς εἴρηκέν μοι ὁ πατήρ, οὕτως λαλῶ», "for I did not speak from myself, but the Father who sent me, he has given me a commandment, what I should say and what I should speak ... what I speak, then, as the Father has told me, so I speak"; also John 4:34; 5:19; 20:21.
-Reason: For: the John passages are the Son's own declaration of who he is and why he acts (he came down from heaven to do the will of the one who sent him), spoken to the people, and the text itself says that what he speaks the Father has told him to speak (John 12:49-50), as Hebrews says that God "has spoken to us in a Son" (Heb 1:2, ἐλάλησεν ἡμῖν ἐν υἱῷ). Against: the Galatians passages are Paul's statements about God's sending (Gal 1:1, 4, 16; 4:4-6), the Son speaks of the Father in the third person, and whether the words of Jesus count as "God's own statements" under the test is a question the test does not itself answer and that the council must settle once for every share, not concept by concept.
+Reason: The concept is the Father's sending of the Son, and in the John passages the Son himself declares who he is (the one sent, come down from heaven) and why he and the Father act (to do the will of the one who sent him); these are words of Jesus of the kind the test now counts among God's own statements, and the sending is what the concept is about.
 
 ### U0676. Persecution of those born according to the Spirit (διώκω)
 
@@ -176,9 +171,8 @@ Reason: The concept is God's own speaking to the people, and its passages are, i
 
 ### U0681. "Today": the time in which God's voice is heard (σήμερον)
 
-Selected.
-Passages: Heb 3:7-11, «Διό, καθὼς λέγει τὸ πνεῦμα τὸ ἅγιον· Σήμερον ἐὰν τῆς φωνῆς αὐτοῦ ἀκούσητε, μὴ σκληρύνητε τὰς καρδίας ὑμῶν ... οὗ ἐπείρασαν οἱ πατέρες ὑμῶν ἐν δοκιμασίᾳ καὶ εἶδον τὰ ἔργα μου ... διὸ προσώχθισα τῇ γενεᾷ ταύτῃ ... ὡς ὤμοσα ἐν τῇ ὀργῇ μου», "therefore, as the Holy Spirit says: Today, if you hear his voice, do not harden your hearts ... where your fathers tested [me] by proving and saw my works ... therefore I was angered with this generation ... as I swore in my anger"; Heb 4:7, «πάλιν τινὰ ὁρίζει ἡμέραν, Σήμερον, ἐν Δαυὶδ λέγων μετὰ τοσοῦτον χρόνον», "again he appoints a certain day, Today, saying in David after so long a time".
-Reason: The "today" is named in words that Hebrews gives as the Holy Spirit's own speech to the hearers, in which God speaks of His works, His anger, His oath and His rest and says why He acted against the fathers (they always went astray and did not know His ways); and 4:7 makes God the one who appoints the day. The concept is carried by those words.
+Not selected.
+Reason: The concept is the present day of hearing and opportunity; the words of Ps 95 that Hebrews gives as the Holy Spirit's (Heb 3:7-11) are a summons not to harden the heart, whose reason lies in what the fathers did, and God's appointing of the day (4:7) is the author's statement about Him, so no declaration of who God is or why He acts stands at the centre of the concept.
 
 ### U0682. Perfection: being brought by God to the appointed end (τελειόω)
 
@@ -202,9 +196,8 @@ Reason: The passages are the author's statements (Heb 2:5; 6:5; 9:11; 10:1; 13:1
 
 ### U0687. The city God has prepared: the heavenly and new Jerusalem
 
-Undecided.
-Passages: Rev 21:3, «καὶ ἤκουσα φωνῆς μεγάλης ἐκ τοῦ θρόνου λεγούσης· Ἰδοὺ ἡ σκηνὴ τοῦ θεοῦ μετὰ τῶν ἀνθρώπων, καὶ σκηνώσει μετ’ αὐτῶν, καὶ αὐτοὶ λαοὶ αὐτοῦ ἔσονται, καὶ αὐτὸς ὁ θεὸς μετ’ αὐτῶν ἔσται», "and I heard a great voice from the throne saying, Behold, the tent of God is with men, and he will tent with them, and they will be his peoples, and God himself will be with them".
-Reason: For: the Revelation record makes the city the dwelling of God with His peoples, and Rev 21:3 proclaims from the throne who God will be to them and why the city comes down (that He may dwell with them), in the words of His own promise (Lev 26:11-12; Ezek 37:27, named under Open disagreements). Against: the voice from the throne is not named as God's (He who sits on the throne first speaks at 21:5, which this entry does not cite), it speaks of God in the third person, and the Hebrews passages, which are the greater part of the concept, are the author's words (Heb 11:10, 16; 12:22; 13:14).
+Not selected.
+Reason: The concept is the city, stated by the author of Hebrews (11:10, 16; 12:22; 13:14) and seen by John (Rev 21:2); the voice from the throne at Rev 21:3, whether or not it is God's, announces God's dwelling with men as a promise that belongs to the city's description, not as the matter of the concept.
 
 ### U0688. Holding fast the confession and the hope to the end (κατέχειν)
 
@@ -223,9 +216,8 @@ Reason: The passages are the words of the author of Hebrews and of Paul about th
 
 ### U0692. The angels as servants, below the Son (οἱ ἄγγελοι)
 
-Undecided.
-Passages: Heb 1:5, «Τίνι γὰρ εἶπέν ποτε τῶν ἀγγέλων· Υἱός μου εἶ σύ, ἐγὼ σήμερον γεγέννηκά σε, καὶ πάλιν· Ἐγὼ ἔσομαι αὐτῷ εἰς πατέρα, καὶ αὐτὸς ἔσται μοι εἰς υἱόν;», "for to which of the angels did he ever say, You are my Son, I today have begotten you, and again, I will be to him for a Father, and he will be to me for a Son?"; Heb 1:6, «λέγει· Καὶ προσκυνησάτωσαν αὐτῷ πάντες ἄγγελοι θεοῦ», "he says, And let all the angels of God worship him"; Heb 1:7, «καὶ πρὸς μὲν τοὺς ἀγγέλους λέγει· Ὁ ποιῶν τοὺς ἀγγέλους αὐτοῦ πνεύματα, καὶ τοὺς λειτουργοὺς αὐτοῦ πυρὸς φλόγα», "and of the angels he says, Who makes his angels winds, and his ministers a flame of fire"; Heb 1:13, «πρὸς τίνα δὲ τῶν ἀγγέλων εἴρηκέν ποτε· Κάθου ἐκ δεξιῶν μου», "and to which of the angels has he ever said, Sit at my right hand".
-Reason: For: the passages that carry the concept (Heb 1:5-14) are, in Hebrews' own framing, God's own words (εἶπεν, λέγει, εἴρηκεν), in which He declares His relation to the Son ("I will be to him for a Father") and His own making of the angels, so that the rank of the angels is set by what God says. Against: the words are spoken to the Son and about the angels, not to the people, the concept is the angels' place as servants, which the author draws (1:4, 14; 2:2, 5, 16; 12:22), and the same words of God are already the passages of the concept of God who speaks (U0680) and of the Son's sonship, concepts of their own.
+Not selected.
+Reason: The words Hebrews gives as God's (Heb 1:5-13) declare the Son's sonship and throne and God's making of His angels, and they ground the concept, which is the angels' place as servants, drawn by the author (1:4, 14; 2:2, 5, 16; 12:22).
 
 ### U0693. The better things that God gives in the Son (κρείττων)
 
@@ -250,7 +242,7 @@ Reason: The passages are Paul's statement of the believers' hope (2 Cor 4:14-5:8
 ### U0697. Gathered to the Lord, and with him for ever
 
 Not selected.
-Reason: The passages are Paul's teaching (1 Thess 4:14, 17; 5:10; 2 Thess 2:1); though Paul says he speaks «ἐν λόγῳ κυρίου», "by a word of the Lord" (1 Thess 4:15), he gives no words of the Lord in the first person, and what he states is the gathering, not who God is or why He acts.
+Reason: What Paul gives «ἐν λόγῳ κυρίου», "by a word of the Lord" (1 Thess 4:15-17), announces the Lord's coming and the gathering of the believers, a promise and not a declaration of who God is or why He acts, and the other passages are Paul's teaching (1 Thess 5:10; 2 Thess 2:1).
 
 ### U0698. Sons of light: once darkness, now light in the Lord
 
@@ -259,15 +251,13 @@ Reason: The passages are Paul's statements and charge (1 Thess 5:4-8; Eph 5:8-14
 
 ### U0699. Watchfulness (γρηγορέω) for the coming of the Lord
 
-Undecided.
-Passages: Matt 24:42, 44 (Jesus to the disciples), «γρηγορεῖτε οὖν, ὅτι οὐκ οἴδατε ποίᾳ ἡμέρᾳ ὁ κύριος ὑμῶν ἔρχεται ... διὰ τοῦτο καὶ ὑμεῖς γίνεσθε ἕτοιμοι, ὅτι ᾗ οὐ δοκεῖτε ὥρᾳ ὁ υἱὸς τοῦ ἀνθρώπου ἔρχεται», "watch therefore, for you do not know on what day your Lord is coming ... for this reason you also be ready, for at an hour you do not think the Son of Man is coming"; Matt 25:13; Mark 13:33-37; 14:34-38.
-Reason: For: the Gospel passages are Jesus' own words spoken directly to his disciples, which, if the words of the Son count as God's own statements (see U0675), fall within "the words He speaks directly to the people". Against: whether the Son's words count is not settled; the words are a command to watch, whose only statement of Himself is that He comes at an hour not known, not who He is or why He acts; and the rest of the concept is Paul's exhortation (1 Thess 5:6, 8).
+Not selected.
+Reason: Jesus' words (Matt 24:42-44; 25:13; Mark 13:33-37; 14:34-38) are a command to watch, whose reason is that men do not know the hour, and the rest of the concept is Paul's exhortation (1 Thess 5:6, 8), so it is not a declaration of who God is or why He acts.
 
 ### U0700. The measure of sins filled before judgement
 
-Undecided.
-Passages: Gen 15:16 (the LORD to Abram, 15:13 וַיֹּאמֶר לְאַבְרָם), «וְדוֹר רְבִיעִי יָשׁוּבוּ הֵנָּה כִּי לֹא־שָׁלֵם עֲוֺן הָאֱמֹרִי עַד־הֵנָּה», "and the fourth generation shall return here, for the iniquity of the Amorite is not complete until now", which the 1 Thessalonians record names as the text taken up in 1 Thess 2:16, «εἰς τὸ ἀναπληρῶσαι αὐτῶν τὰς ἁμαρτίας πάντοτε. ἔφθασεν δὲ ἐπ’ αὐτοὺς ἡ ὀργὴ», "so as to fill up their sins always; but the wrath has come upon them".
-Reason: For: the concept, as its entry states it, is a reason for God's acting (His judgement on a people waits until their sins are full), and its first statement in Scripture is God's own word to Abram giving the reason for the delay of the return («כִּי», "for"). Against: the concept's own passage in its book is Paul's (1 Thess 2:16), which takes up Gen 15:16 without quoting it as God's word, and Matt 23:32, named with it, is a charge, not a statement of why God acts.
+Not selected.
+Reason: God's word to Abram (Gen 15:16, taken up at 1 Thess 2:16) gives the delay of judgement a reason that lies in what the Amorite has done, the measure of his iniquity, not a reason in God Himself, and the concept's own passages are Paul's and a charge of Jesus (1 Thess 2:16; Matt 23:32).
 
 ### U0701. Eternal destruction from the face of the Lord
 
@@ -281,9 +271,8 @@ Reason: The passages are Paul's thanksgivings and charges (1 Thess 1:3; 5:8; Col
 
 ### U0705. Love (ἀγάπη)
 
-Undecided.
-Passages: John 3:16, «Οὕτως γὰρ ἠγάπησεν ὁ θεὸς τὸν κόσμον ὥστε τὸν υἱὸν τὸν μονογενῆ ἔδωκεν», "for God so loved the world that he gave the only Son"; John 15:9 (Jesus to the disciples), «καθὼς ἠγάπησέν με ὁ πατήρ, κἀγὼ ὑμᾶς ἠγάπησα», "as the Father loved me, I also loved you"; John 16:27, «αὐτὸς γὰρ ὁ πατὴρ φιλεῖ ὑμᾶς», "for the Father himself loves you"; John 17:24, 26.
-Reason: For: the John passages state why God gave His Son (because He loved the world) and the Father's love for the Son and for the disciples, in words that, except perhaps 3:16, are Jesus' own, spoken directly to his disciples; if the words of the Son count as God's own statements (see U0675), they declare who God is and why He acts. Against: whether the Son's words count is not settled; at John 3:16 it is not clear from the text whether Jesus or the evangelist speaks; and the greater part of the concept is Paul's teaching and charge about love (Rom 5:5-8; 13:8-10; 1 Cor 13; 2 Thess 1:3; Phlm 5-9).
+Not selected.
+Reason: The concept is love in its whole range, most of it Paul's teaching and charge and the new commandment (Rom 5:5-8; 13:8-10; 1 Cor 13; John 13:34); Jesus' declarations of the Father's love (John 15:9; 16:27; 17:24-26) are one part of it that grounds the command to love, and God's love for His people as a concept of its own is the contained U0598.
 
 ### U0707. The Spirit who reveals God; the spiritual and the natural (ψυχικός) man
 
@@ -307,9 +296,8 @@ Reason: The passages are the apostles' charges (2 Thess 1:8; 3:4, 6, 12, 14; 1 T
 
 ### U0711. The apostles' eyewitness testimony and the commandment of the Lord through them
 
-Undecided.
-Passages: 2 Pet 1:17-18, «φωνῆς ἐνεχθείσης αὐτῷ τοιᾶσδε ὑπὸ τῆς μεγαλοπρεποῦς δόξης· Ὁ υἱός μου ὁ ἀγαπητός μου οὗτός ἐστιν, εἰς ὃν ἐγὼ εὐδόκησα— καὶ ταύτην τὴν φωνὴν ἡμεῖς ἠκούσαμεν ἐξ οὐρανοῦ ἐνεχθεῖσαν», "a voice of this kind having been borne to him by the Majestic Glory: This is my Son, my beloved, in whom I have been well pleased; and this voice we heard borne from heaven".
-Reason: For: the testimony is built on the Father's own declaration from heaven, which the apostles heard and which the record names as its content. Against: the concept is the apostles' testimony and the commandment handed on through them (2 Pet 1:16; 2:21; 3:2), which are men's words, and the Father's declaration is itself the concept U0712, which this concept contains.
+Not selected.
+Reason: The concept is the apostles' testimony and the commandment handed on through them (2 Pet 1:16; 2:21; 3:2), men's words; the Father's declaration from heaven that it reports (1:17-18) is the concept U0712, selected on its own entry.
 
 ### U0712. The beloved Son, named by the Father
 
@@ -320,7 +308,7 @@ Reason: The concept is God the Father's own declaration, spoken from heaven in t
 ### U0713. The faithfulness of God (πιστὸς ὁ θεός)
 
 Not selected.
-Reason: The passages state who God is («πιστὸς ὁ θεός», "God is faithful"; «ἀρνήσασθαι γὰρ ἑαυτὸν οὐ δύναται», "for he cannot deny himself") but in the words of Paul (1 Thess 5:24; 1 Cor 1:9; 10:13; 2 Cor 1:18-20; 2 Tim 2:13), not in God's own.
+Reason: The passages that state God's faithfulness are Paul's words about Him (1 Thess 5:24; 1 Cor 1:9; 10:13; 2 Cor 1:18-20; 2 Tim 2:13), and the words of God named with them are promises (2 Cor 6:16-18) or an earlier word the 2 Timothy record joins by link only (Num 23:19), so no declaration the text gives as God's stands at the centre of the concept.
 
 ### U0714. Counted worthy of the kingdom of God and of the calling
 
@@ -330,7 +318,7 @@ Reason: The passages are Paul's statements and prayers (2 Thess 1:5, 11; 1 Thess
 ### U0715. God's comfort (παράκλησις) in affliction
 
 Not selected.
-Reason: The passages are Paul's blessing and account of God's comfort (2 Cor 1:3-7; 7:4-13), and the words of Isaiah they recall (Isa 49:13; 40:1; 51:12) are taken up by allusion only or named as observations, not quoted as God's.
+Reason: The passages are Paul's blessing and account of God's comfort (2 Cor 1:3-7; 7:4-13); the text taken up at 7:6, Isa 49:13, is the prophet's call to praise because YHWH has comforted His people, words about God, and the LORD's own "I am he who comforts you" (Isa 51:12) is named by the record as not taken up.
 
 ### U0716. Imitation: of God, of Christ, of the apostles, and of the good seen in others
 
@@ -360,7 +348,7 @@ Reason: The passages are Paul's charge to the church (2 Thess 3:6, 14-15), in wh
 ### U0721. Testing and approval (δοκιμάζω, δόκιμος)
 
 Not selected.
-Reason: The passages are Paul's words about God's testing and the church's (1 Thess 2:4-5; 5:21; 2 Cor 2:9; 10:18; 13:3-7); the Lord's own words of Jer 17:10 and 11:20, which the record names, are not quoted or taken up in them.
+Reason: The passages are Paul's words about God's testing and the church's (1 Thess 2:4-5; 5:21; 2 Cor 2:9; 10:18; 13:3-7); the record names the LORD's own word of Jer 17:10 only as other Scripture, not as taken up, and God's testing of hearts as a concept of its own is U0106.
 
 ### U0722. Denying the only Master and Lord, the Master that bought them
 
@@ -379,4 +367,4 @@ Reason: The passages are Paul's statements (2 Cor 2:11; 3:14; 4:4; 10:5; 11:3), 
 
 ## Count
 
-Of the 72 concepts of this share: 3 selected (U0680, U0681, U0712); 12 undecided (U0653, U0658, U0665, U0666, U0673, U0675, U0687, U0692, U0699, U0700, U0705, U0711); 57 not selected.
+Of the 72 concepts of this share: 3 selected (U0675, U0680, U0712); 0 undecided; 69 not selected.
