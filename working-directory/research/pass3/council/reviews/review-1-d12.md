@@ -76,3 +76,38 @@ All five are sound and none is repeated. M1 (U0305 and U0921: one covenant under
 The 117 lines agree with the record; every span of the 103 concept links stands in the verse named. One queued line was made wrong in one detail by correction 2 and is corrected by an appended line (`romans/queue.jsonl`, Rom.7.1a). The concept links on harlotry-only passages are the matter of rv1-d12-004.
 
 **Count for U0305:** corrections 3; readings added 1; register entries 2.
+
+---
+
+## U0177. The oath sworn by the name of YHWH and the vow made to him bind those who make them
+
+**Entry:** 61 of `concept-list.md`. **Study:** `research/pass3/concepts/U0177/` (record.md, notes-s-U0177.md, handed-on.jsonl with five items); 82 queue lines, phase "concept study U0177", in 23 books. The study was taken up by its analyst after U0524, as the Pass 3 instructions allow, and the notes say why.
+
+**What I read.** The entry with its decisions (d03 questions 19, 48, 49; d04 question 38); the record, notes and handed-on matters in full; all 82 queue lines (the 78 concept links tested by script that each span stands in the verse named, and read for their basis; the four others in full). Printed and read in context: Eccl 8:2-3; Judg 8:18-21; 11:26; 1 Kgs 6:1; and the matrix record of Jas.5.12a>L0 (james/pass3/links.jsonl, Jas.P3.link.h5). Every other Hebrew and Greek New Testament quotation of the record was located in its verse and read as quoted. LXX and Apocrypha (CCAT): every quotation of the record located, and Eccl 8:2-3 printed and read. Outside sources against the library: Josephus, Antiquities 5.1.16, 5.7.10, 4.4.4 (the three quotations stand); Targum Jonathan on Judges 11 (both Aramaic quotations stand); Mishnah Nedarim 9:1, 9:4 (Hebrew and the English of the library file, read to check the attribution only); the reference of facts, `order.rule`, and the entries of James, Matthew, Hebrews, Psalms, Proverbs and Ecclesiastes.
+
+The study is careful and full. Its order of passages follows the reference (Psalms fourth). It keeps YHWH's own oaths outside, as decided, and tests the entry's description against the text rather than assuming it, which produced its handed-on items 2 and 3. Its outside readings (the Targum and Josephus on Jephthah) are marked as judging where Judges does not. Philo and the Damascus Document are marked "citation needed".
+
+### Plainly wrong (corrected)
+
+1. **Section 1, item 4.** The record said "Saul broke the oath sworn to Gibeon a generation after Joshua". The text's own reckoning contradicts it: Judg 11:26 counts three hundred years from Israel's settling east of the Jordan to Jephthah, and 1 Kgs 6:1 four hundred and eighty years from the exodus to Solomon's fourth year. Corrected, marked with the reason; the "generation later" of passage 28 (the famine in David's days after Saul) is right and is kept. Nothing queued.
+2. **Passage 36 (Jas 5:12).** The record said "James is earlier than Matthew in the reference (AD 30-62 against AD 60-68), so the direction is set by the reference". The two ranges overlap (AD 60-62), and the reference's rule says that where books overlap the direction is judged from the texts; the James analyst holds the link with its direction undecided (Jas.P3.link.h5; H-Jas-05). Corrected, marked. Nothing queued by U0177 depends on it.
+3. **Section 10, Mishnah Nedarim 9.** The record gave the opening of a vow by the honour of father and mother as the sages' practice. In the library copy (9:1) it is Rabbi Eliezer's view; the sages forbid it in general and concede it where the vow concerns the parents themselves. Corrected, marked; the bearing on Mark 7:11-13 is unchanged. (The analyst's notes, stage 5, carry the same slip; notes are not corrected.)
+
+### Left open by the text (reading added)
+
+1. **Section 8, reading 4 (Eccl 8:2), added.** Who swore «שְׁבוּעַת אֱלֹהִים», and to whom, is not stated. (a) The subject's oath sworn by God to the king (the record's reading, supported by the construct with the divine name in Exod 22:10; 2 Sam 21:7; 1 Kgs 2:43). (b) An oath not the subject's own (made before God on the king's side, or God's own oath concerning the king), which would place the verse outside the rule that the word binds its maker. The admission of Eccl 8:2 rests on (a).
+
+### Other findings (dispute register)
+
+- **rv1-d12-006.** The record does not state what Matt 5:33-37 and Jas 5:12 disclose of Lev 19:12, Num 30:3 and Deut 23:22-24, apart from what their first hearers could understand, as the brief asks; whether there is a disclosure to record (or a new command beside the law) is itself disputed.
+- **rv1-d12-007 (for the list).** Gideon's oath (Judg 8:19) is a counterfactual that binds nothing; the entry includes it, but its own exclusion of "oaths as a manner of speech where nothing is bound" may cover it.
+
+### The study's handed-on matters
+
+All five are sound and none is repeated. Item 1 (Deut 23:22-24 and Eccl 5:3-5 into the concept; the Books) rests on the wording and the matrix's own links (Deut.23.22a>L0, Eccl.5.3a>L0), and fairly reports the only reason given for keeping them out. Item 2 (limits on "even when ... rash") is well supported (Num 30:6; Lev 5:4; 1 Sam 14:45; 25:33; Mark 7:13) and keeps the contrary evidence (Judg 11:35; Ps 15:4; Eccl 5:5). Item 3 (descendants) fairly keeps open the two accounts the text does not resolve. Item 4 (the assertory oath) is a real question of scope. Item 5 (relations with U0027, U0524, U0051) is sound and answers U0524's handed-on item 4 without deciding the list.
+
+### Queued changes
+
+The 82 lines agree with the record; every span of the 78 concept links stands in the verse named, and the proposed link Matt 5:33 → Deut 23:22 (LXX) joins «ἀποδώσεις ... τῷ κυρίῳ» to «κυρίῳ ... ἀποδοῦναι», shared words at both ends. No correction made a queued line wrong; nothing was appended for U0177.
+
+**Count for U0177:** corrections 3; readings added 1; register entries 2.

@@ -65,3 +65,27 @@ Each entry gives the study, the passages, the matter, each option with its suppo
   1. Keep the sentence as a disclosure. Support: Rev 21:9-10 names the bride "the holy city Jerusalem"; Rev 21:2 takes up Isa 61:10; Gal 4:26-27 cites Isa 54:1 of "the Jerusalem above".
   2. Restate the sentence as reading D12 (a), and record as disclosure only what the wording takes up: the adorned bride of Isa 61:10 (Rev 21:2) and the barren one of Isa 54:1 (Gal 4:27). Support: the brief records as disclosure what later Scripture says of a passage; Revelation does not cite Isa 54:5 or 62:4-5, and in Isa 61:10 the one adorned is the speaker, not named the city.
 - **What would settle it.** The council's decision of M2 (the relation of the New Testament passages to U0305), read with Rev 21:2, 9-10 and Isa 61:10; 62:1-5.
+
+---
+
+## U0177. The oath sworn by the name of YHWH and the vow made to him bind those who make them
+
+### rv1-d12-006. What Matt 5:33-37 and Jas 5:12 disclose of the law of oaths and vows is not recorded apart from the first hearers' understanding
+
+- **Study.** U0177 (`research/pass3/concepts/U0177/record.md`, section 1 item 5; passages 9, 13, 14, 36, 38; section 7 items 6-7).
+- **Passages.** Lev 19:12; Num 30:3; Deut 23:22-24; Ps 50:14; Matt 5:33-37; 23:16-22; Jas 5:12.
+- **Matter.** The brief (method 3; "How Scripture is read") asks, where a passage takes up an earlier one, what it discloses of that passage, recorded apart from what the first hearers could understand. The record names the links (Matt 5:33 → Lev 19:12, Num 30:3, Ps 50:14; proposed → Deut 23:22) and says that "the New Testament keeps the rule and goes beyond it", but it does not state for Lev 19:12, Num 30:3 or Deut 23:22-24 what their first hearers could understand and what Matt 5:33-37 discloses of them. Whether there is a disclosure to record is itself disputed.
+- **Options.**
+  1. Record a disclosure. Support: Matt 5:33 cites the law in the words of the vow law («ἀποδώσεις δὲ τῷ κυρίῳ τοὺς ὅρκους σου»), and 5:34-37 with 23:16-22 states what every oath is («ὀμνύει ἐν τῷ θρόνῳ τοῦ θεοῦ καὶ ἐν τῷ καθημένῳ ἐπάνω αὐτοῦ», 23:22): the first hearers of Lev 19:12 and Num 30:3 could understand that an oath by YHWH binds; Jesus discloses that the binding of every oath rests on God, whatever is named, and that the law aims at a word that binds without an oath (5:37; with Deut 23:23; Eccl 5:4, which the record already cites).
+  2. Record no disclosure of the earlier passages. Support: «ἐγὼ δὲ λέγω ὑμῖν» (5:34) sets Jesus' command beside what "was said" (5:33), and the text does not say that the law meant what he now commands; the first hearers' rule stands as the record states it, and the New Testament passages are recorded as a new command, not as the meaning of the old.
+- **What would settle it.** Reading Matt 5:17-20, 33-37 and 23:16-22 with Num 30:3 and Deut 23:22-24, against the brief's rule on recording what later Scripture discloses.
+
+### rv1-d12-007. Gideon's oath (Judg 8:19): an oath that binds, or an oath as a manner of speech (for the list)
+
+- **Study.** U0177 (record passage 19; section 1, "What the text excludes"). Entry 61 (U0177), Includes ("Gideon's oath of vengeance (Judg 8:19)").
+- **Passages.** Judg 8:18-21; with 1 Sam 20:3; 25:34; 1 Kgs 18:10 (the record's oaths as a manner of speech).
+- **Matter.** «חַי־יְהוָה לוּ הַחֲיִתֶם אוֹתָם לֹא הָרַגְתִּי אֶתְכֶם» (Judg 8:19) is a counterfactual: "if you had kept them alive, I would not kill you". The condition is past and failed before the oath is spoken; the oath binds Gideon to nothing he then does or leaves undone. The entry excludes "oaths as a manner of speech where nothing is bound", and the record applies that exclusion to «חַי־יְהוָה» asserting a fact (1 Sam 20:3; 25:34; 1 Kgs 18:10), but admits Judg 8:19 because the entry includes it.
+- **Options.**
+  1. Keep Judg 8:19 in the concept. Support: the oath is sworn by YHWH and governs the act that follows (8:21); it shows the oath as the ground on which a man says what he will and will not do.
+  2. Move Judg 8:19 to the oaths as a manner of speech, and remove it from the entry's Includes. Support: «לוּ» with the perfect marks a condition contrary to fact; nothing is promised or bound; the oath asserts why the kings must die, as «חַי־יְהוָה» asserts a fact in 1 Sam 20:3.
+- **What would settle it.** The council's reading of Judg 8:18-21 against the entry's exclusion; a change to the Includes goes to the project director.
