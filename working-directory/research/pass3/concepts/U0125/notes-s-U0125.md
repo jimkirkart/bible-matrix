@@ -151,3 +151,58 @@ Idols or images alone, with no god named, are not counted.
 - **A later text counted for unquoted earlier words.**
 
 **Held, under the review rules.** A passage whose count rests on a reading not settled is held. The list is completed in the record.
+
+*Correction made at stage 4:* three Greek forms quoted in the tests above were put in the forms the editions print: «μόνῳ θεῷ», «τὸν μόνον ἀληθινὸν θεὸν» and «οὐκ εἰσὶν θεοὶ». The tests themselves were not changed.
+
+## Stages 2 to 4
+
+- **Reading.**
+  - Every passage was read in the WLC. Ketiv and Qere were read in the OSHB XML at every quoted verse (`kq.py`). Isa 44:24, Jer 5:7, Deut 7:9 and Neh 9:6 have them, and none is inside the words on which a count rests.
+  - I read Rahlfs at thirty-one key verses and the SBLGNT with its apparatus at every marked word quoted.
+  - I read the Targums already held at Deut 4:35, 39; 32:12, 39; 2 Kgs 19:15, 18-19; Isa 47:8, 10; Joel 2:27 and Mal 2:10.
+  - I read the OSHB Brown-Driver-Briggs at «רָזָה».
+- **Library.** Before saying a source was not held, I checked `INDEX.md` and `working-directory/sources/`. Nothing was downloaded for this study, and no request was made or refused. Not held, and marked "citation needed" where used:
+  - a critical commentary on Deuteronomy (the syntax of Deut 6:4);
+  - Mishnah Berakhot;
+  - the Nash papyrus.
+- **Searches.** Scripts located words only («לבדו», «אין עוד», «זולתי», «מבלעדי», «לא אלהים», «אלילים», «אחד», «μόνος», «εἷς»). Every passage found was read and judged by me.
+- **Matrix.** I looked up every counted and held passage in the matrix, in links.jsonl in every form and in the queues (`lk2.py`). No line named U0125. Every taking-up link the passages need is already present, including Isa.43.8a>P3-L1 to Deut 32:39 and Isa.44.24a>P3-L1 to Job 9:8. So no link addition is queued. The links resting only on a stock phrase are recorded as observations (rv3-d06-002): Jude 25 with 1 Tim 1:17; Mal 2:10 with Deut 6:4; Acts 19:26 with Deut 4:28.
+- **Counted:** 85 passages. 18 are held by the unit's merged records by id; 67 are linked.
+- **Held:** 1 passage on a reading, Rom 16:25-27 (H8). 13 passages are held by merged records and fail the tests as written; they are recorded and handed on (H3, H4).
+- **Queued:** 67 concept links on 67 passages, in 26 book queues. Three stand or fall with U0077's placement (H6).
+- **Hand-ons:** U0125.H1-H9.
+- **Checks:**
+  - queue spans against plain.md, and block ranges against matrix.md: 0 misses;
+  - record quotations: 271 checked, 0 unmatched, against plain.md and the Greek, Aramaic, apparatus and lexicon lines read for this study (`lxxq125.txt`);
+  - hand-on quotations: 80 checked, 0 unmatched;
+  - queue-line quotations: 101 checked, 0 unmatched;
+  - notes quotations: 20 checked, 0 unmatched.
+- **By-products** in `/home/user/scratch/study-07/`: p125.py, q125.py, ho125.py, chk125.py, mk125.py, lxxq125.txt, and the record parts rec125-head.md, sec2-125.md and rec125-tail.md.
+
+## Decisions taken in the study, and why
+
+1. **The tests were applied as written** (rv3-d01-004), and that cost four passages the Includes name:
+   - Deut 3:24, 1 Kgs 8:23 and 2 Chr 6:14 name a god in the comparison («מִי־אֵל», «אֱלֹהִים»), which T3 does not count;
+   - Zeph 2:11 «רָזָה» makes the gods lean, but does not say they perish or are no gods, which T2 asks.
+
+   They were weighed, not counted, and handed on in H1 as evidence for U0094.H1, which I do not close. The stage-1 sentence saying these passages "are weighed by T3 on their own words" is fulfilled in that sense: weighed, and found to fall outside T3.
+2. **Passages held by merged records that fail the tests** are recorded and handed on, not counted (H3, H4). They are Isa 2:12-18, eight Jeremiah blocks, Mark 10:23-27 and 14:32-42, Jas 2:8-13 and Jas 4:11-12. Jas 4:12 matches the Description's "the one law and judge" but not the tests as written. I did not widen a test after counting to take it in.
+3. **Records that give references only.** Four merged records (Deut.concept.1, 1Kgs.P3.concept.09, 2Kgs.P3.concept.02, Gal.P3.K027) name verses without a passage id. As in U0410, accepted by d03, a link is queued for each counted passage of theirs.
+4. **Disputed containments.** The list governs (rule 1 of review 2). Passages that U0077's records hold are linked by their own words. The three lines whose words are what U0077 itself holds ("not God") stand or fall with its placement (H6). 1 Cor 8:6 stands on «εἷς θεὸς», this unit's own words.
+5. **Recorded containments.** No passage is linked only for what U0401, U0054, U0178 or U0181 hold. 1 Kgs 18:37, 39, 2 Kgs 5:15 and Isa 45:14 are linked because their own words say that YHWH alone is God, which is what this unit adds.
+6. **Thirty-nine passages outside the Books.** Each stands on its own words (d11 S5). The widening of the Books is handed on (H2).
+7. **Held on a reading.** Rom 16:25-27 is not in the SBLGNT text (H8). No other count rests on a variant or an open reading. 1 Cor 8:6 is counted rather than 8:4, whose speaker is open (1Cor.P3.H18). Gal 3:20 is counted on its words, not on its argument (Gal.P3.H003).
+8. **Retellings are counted on their own words:** 1 Chr 16:26; 17:20, 26; 2 Chr 6:30; 2 Sam 22:32 beside Ps 18:32; Luke 5:21; 18:19; Matt 24:36.
+9. **The held list and the count agree.** The record's held passages are the same as those listed in these notes: 18 held and counted, 13 held and failing, 1 held on a reading (rv3-d06-001).
+
+## Related waiting concepts
+
+- **U0077 (Other gods and idols), rank 1, waiting.** It is the nearest. Its placement beneath this unit is disputed. Three of this study's lines (Hos 8:6; Jer 2:11; Gal 4:8) stand or fall with it (H6), and its bound with this unit is H7.
+- **U0886 (The only God, King of the ages), rank 1, waiting.** It overlaps at 1 Tim 1:17 and 6:15-16, and «μόνῳ θεῷ» in Jude 25 is its form as well (H5).
+- **U0054 (knowing YHWH by his acts), item 43, waiting.** It holds the recognition formula. "To know that YHWH is God" is here (section 5 of the record).
+- **U0429 (Life and death in YHWH's hand), item 44, waiting.** Its placement beneath this unit is disputed (H6).
+- U0094 and U0001 are finished.
+
+## Prayer at the close
+
+I prayed in secret at the close. I gave thanks to the LORD our God, the LORD who is one, beside whom there is no other. I asked that what I have left open be rightly judged by those to whom it is handed, and that all the peoples of the earth may know that YHWH is God and there is no other.
