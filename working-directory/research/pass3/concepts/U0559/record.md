@@ -80,6 +80,8 @@ On what Scripture is (T2):
 
 **Containment.** Seven concepts are recorded beneath this one. A passage that shows only one of them reaches U0559 through the containment. Every passage counted here shows, in its own words, the statement of Scripture or of its fulfilment that U0559 adds. So each gets its own link (decisions-review2-d07, rule 1). Matt 2:15 shows the son out of Egypt, which is U0786's, and also the formula «ἵνα πληρωθῇ τὸ ῥηθὲν», which is this unit's. The passages of U0870 that do not speak of Scripture (John 2:22; 13:7; 14:26) are not linked here.
 
+- Corrected in review 3 by d01, 2027-01-02: John 2:22 does speak of Scripture: «ἐπίστευσαν τῇ γραφῇ καὶ τῷ λόγῳ ⸀ὃν εἶπεν ὁ Ἰησοῦς». The true ground, by this study's tests (decisions-review2-d07, rule 4), is different. The verse says that the disciples believed the Scripture after the rising, but it does not say that the Scripture spoke of him or was fulfilled (F1-F4), nor what Scripture is (S1-S3). John 20:9, which is counted, says «τὴν γραφὴν ὅτι δεῖ αὐτὸν ἐκ νεκρῶν ἀναστῆναι». Earlier wording kept above. John 13:7 and 14:26 do not speak of Scripture, as the record says. The entry's Includes name "the disciples' remembering them after the resurrection" for this unit. Whether that clause gives John 2:22 a link here, beyond the containment of U0870, is entered in the register of review 3 (rv3-d01-010). No queue line is affected.
+
 ## 2. Every passage that shows the concept
 
 128 passages are counted, in canonical order by book. 46 are held by a merged record; for the other 82 a concept link is queued. 5 of the held passages are marked X (they fail the test or rest on an open reading) and stay counted for review (decisions-review2-d08, rule 6(a)). Each passage is counted for its own words only.
@@ -159,6 +161,7 @@ On what Scripture is (T2):
 62. **John 19:28 (John.19.28a).** «ἵνα τελειωθῇ ἡ γραφὴ» (SBLGNT). F1 (fulfilment word). τελειόω, with «⸂ἤδη πάντα⸃ τετέλεσται». The Scripture is not named (D2). Not held by a merged record: a concept link is queued.
 63. **John 19:36-37 (John.19.36a).** «ἐγένετο γὰρ ταῦτα ἵνα ἡ γραφὴ πληρωθῇ» (SBLGNT). F1 (fulfilment word). Exod 12:46 or Ps 34:21, and Zech 12:10 (19:37 «ἑτέρα γραφὴ λέγει»). Held by the merged record.
 64. **John 20:9 (John.20.8a).** «τὴν γραφὴν ὅτι δεῖ αὐτὸν ἐκ νεκρῶν ἀναστῆναι» (SBLGNT). F1 (fulfilment word). δεῖ joined to the Scripture. This shows what U0559 adds beyond U0870, so it is linked here. Which Scripture is open (U0870.H7). Not held by a merged record: a concept link is queued.
+    - Corrected in review 3 by d01, 2027-01-02: John 20:9 has no fulfilment word. F1 names πληρόω, ἀναπληρόω, ἐκπληρόω, πίμπλημι, τελέω and τελειόω, and the verse has «δεῖ». It meets F4: the Scripture is said to speak of him («τὴν γραφὴν ὅτι δεῖ αὐτὸν ἐκ νεκρῶν ἀναστῆναι»). Earlier wording kept above: "F1 (fulfilment word)". The count is unchanged. The queued line on John.20.8a gives its basis as F1, and a line correcting the basis is appended to `john/queue.jsonl` (phase "review 3 of the concept studies"). The span and the link stand.
 
 ### Acts
 
@@ -412,6 +415,10 @@ On what Scripture is (T2):
 - **D6. Luke 1:1 πεπληροφορημένων**: "fulfilled", or "fully established". H5.
 - **D7. 2 Tim 3:16**: θεόπνευστος as predicate ("every Scripture is God-breathed") or attributive ("every God-breathed Scripture is also profitable"). It is handed on in the book's record (2Tim.P3.H04), and the count holds on both.
 - **D8. 2 Pet 1:20 ἰδίας ἐπιλύσεως**: the prophet's own interpretation, or the reader's (H-2Pet-03). The count holds on both.
+- **D9. Heb 9:8 «τοῦτο δηλοῦντος τοῦ πνεύματος τοῦ ἁγίου»** (passage 116). Added in review 3 by d01, 2027-01-02. The passage is counted by S1 alone ("Scripture is said to be spoken by God or the Holy Spirit through the prophet or writer"). What the Spirit signifies is «μήπω πεφανερῶσθαι τὴν τῶν ἁγίων ὁδὸν». The text does not say through what he signifies it.
+  - (a) Through the Scripture that ordains the tent and the yearly entry (9:1-7, with Exod 26 and Lev 16). The Spirit speaks in what is written, as Hebrews says elsewhere in these words: «καθὼς λέγει τὸ πνεῦμα τὸ ἅγιον» (3:7); «μαρτυρεῖ δὲ ἡμῖν καὶ τὸ πνεῦμα τὸ ἅγιον» (10:15). On this reading S1 is met.
+  - (b) Through the ordinance itself, the arrangement and its practice. Support: «τοῦτο» points back to the arrangement and the entering told in the present (9:6-7 «εἰσίασιν»), and 9:9 calls the tent «παραβολὴ εἰς τὸν καιρὸν τὸν ἐνεστηκότα». No word of writing or speaking stands in 9:6-10. On this reading S1 is not met in the verse's own words.
+  - The count rests on reading (a). Whether it is therefore held is entered in the register of review 3 (rv3-d01-012).
 
 ## 9. Textual notes gathered
 

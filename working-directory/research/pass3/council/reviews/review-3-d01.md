@@ -247,3 +247,56 @@ The quotations stand in the edition, with the SBLGNT marks. Every queued span li
 H1-H9 are sound. Each gives the passages with their wording, the options with support, and what would settle them. H1 and H5 are rightly marked for jim. H8 records the U0870 side of U0576.H6 without closing it. B7 (John 16:25) therefore has no line for either concept. That is not the held line that R2-d07 rule 3 speaks of, but the passage is neither counted nor set apart, and it is handed on. Which concept a held line would name is the matter itself. H9 covers Luke 24:25-27, 32 and 44-45 but not 24:6-8, which is rv3-d01-008. The analyst's report, in these notes, of a missing mark in its U0576 record (Luke 24:27) is for the reviewer of U0576. I checked it against the edition, and the edition does print «⸀διερμήνευσεν ... ⸀ἑαυτοῦ».
 
 **Count for U0870:** corrections 1; readings added 1; register entries 2.
+
+---
+
+## U0559. The Scriptures of the prophets: spoken from God, written for those to whom the good news comes, and fulfilled in the Christ
+
+**What I read.**
+- The entry (concept list 222, with (a)-(i)) and the names of its contained units (U0096, U0560, U0785-U0788, U0870) and of U0777.
+- `concepts/U0559/record.md` (128 passages, B1-B23, M1, O1-O10), `notes-s-U0559.md` and `handed-on.jsonl` (H1-H17), in full.
+- The 105 queue lines of phase "concept study U0559" (82 concept links and 23 held) in 24 queues. I matched them against the record: each counted passage not held by a merged record has its line, and no line is without its passage.
+- The nine merged records, with their passage lists: 46 passages, which agree with the record's "held".
+- In Greek, at the words quoted and with context: every counted passage in Matthew, Mark, Luke, John, Romans, 1-2 Corinthians, Galatians, Hebrews, 1-2 Peter, 2 Timothy and Revelation, and in Acts where the record quotes it; the boundary passages B1-B11; and the set-apart places of O1 in Romans 9-11, 1 Corinthians and 2 Peter, with Rom 9:24-29 and 2 Pet 2:22. Rom 16:25-27 and Mark 15:28 in the SBLGNT apparatus, where the record quotes them. In Hebrew: B12-B23, with the OSHB XML for Ketiv (none).
+- The Sirach prologue and 2 Esdras 14:22 in the branch; Josephus, Jewish War 6.5.4, in the library's Whiston (the quotation stands as given); and the index for Against Apion (not held, as the record says).
+
+The quotations stand in the edition, with the SBLGNT marks. Every queued span lies within its passage. The study applies the rules of reviews 1 and 2. It keeps the merged passages that fail its test counted and marked (Mark 8:31; 13:7, 10; Luke 1:1; 1 Cor 4:6). It holds the boundary passages with lines that name their matter. It hands on the Books and the passages named by the entry that fail the test. It draws no direction between overlapping books except where the texts give one (Rom 15:26 after 1 Cor 16:1-3; Acts 1:1). The psalms are placed by heading or content, and Ps 102 is placed after Zion's ruin, as its content requires.
+
+### Plainly wrong (corrected)
+
+1. **John 20:9 (passage 64): counted by a test it does not meet.** The record gave "F1 (fulfilment word)". John 20:9 has «δεῖ» and no word of F1's list (πληρόω, ἀναπληρόω, ἐκπληρόω, πίμπλημι, τελέω, τελειόω). It meets F4: «τὴν γραφὴν ὅτι δεῖ αὐτὸν ἐκ νεκρῶν ἀναστῆναι». Corrected and marked. The count is unchanged. The queued line on John.20.8a gives "meets the test by F1" as its reason, so I appended a line to `john/queue.jsonl` correcting the basis. The span and the link stand.
+2. **Section 1, containment: John 2:22 said not to speak of Scripture.** It does: «ἐπίστευσαν τῇ γραφῇ καὶ τῷ λόγῳ». The true ground by the study's tests (R2-d07 rule 4) is that the verse does not say what the Scripture says of him, nor that it is fulfilled. I stated that ground and kept the earlier wording. Whether the Includes' clause gives 2:22 a link here is rv3-d01-010. No queue line is affected.
+
+### Left open by the text (readings added)
+
+1. **D9. Heb 9:8 «τοῦτο δηλοῦντος τοῦ πνεύματος τοῦ ἁγίου»** (passage 116). The passage is counted by S1 alone. The Spirit may signify through the Scripture that ordains the tent and the yearly entry (as in 3:7; 10:15), or through the ordinance and its practice, which 9:6-7 tells in the present and 9:9 calls a «παραβολὴ». No word of writing or speaking stands in 9:6-10. I recorded both readings. The count rests on the first (rv3-d01-012).
+
+### Other findings (dispute register)
+
+- **rv3-d01-009 (for the list).** The Includes take in "the explicit citations of both letters" (2 Peter and 1 Corinthians). The study sets the 1 Corinthians citations apart as citations in argument (O1) and does not name 2 Pet 2:22. It hands on the like clauses for 1 Peter (H11) and Luke 23:46 (H13), but not this one.
+- **rv3-d01-010.** John 2:22 and the Includes' "the disciples' remembering them after the resurrection": whether the verse is linked here or reaches U0559 only through U0870.
+- **rv3-d01-011.** F2 is applied unevenly in Romans 9-11. Rom 9:25-26 is not weighed, though 1 Pet 2:10, with the same Hosea text, is counted. Rom 11:26 is set apart, though 1 Cor 15:54 is counted. Rom 11:8 is set apart, though Rom 10:16 is counted.
+- **rv3-d01-012.** Heb 9:8 is counted on reading (a) of D9. The question is whether its line is held (R2-d07 rule 3).
+
+### Handed-on matters
+
+H1-H17 are sound. Each gives the passages with their wording, the options with support, and what would settle them. None is closed in the record. H1, H4 and H13 are rightly marked for jim. H4 and H5 keep the marked merged passages counted, as d08 rule 6(a) directs. H12 rightly holds the Old Testament witness at the bound and names U0363 and U0680. H15 and H16 carry the entry's open placements and (g). H17 joins the handed-on matters of the 1 and 2 Peter records and does not repeat them. What is not handed on is entered as rv3-d01-009. The analyst's notes leave the Luke 24:27 quotation in its U0576 record to the next council review, which is U0576's reviewer's matter. I confirmed, in my review of U0870 above, that the edition prints the marks.
+
+**Count for U0559:** corrections 2; readings added 1; register entries 4.
+
+---
+
+## Count
+
+| Study | Corrections | Readings added | Register entries |
+|---|---|---|---|
+| U0196 | 3 | 1 | 3 (rv3-d01-001 to -003) |
+| U0675 | 1 | 0 | 0 |
+| U0274 | 2 | 2 | 0 |
+| U0105 | 3 | 1 | 0 |
+| U0408 | 5 | 1 | 3 (rv3-d01-004 to -006) |
+| U0870 | 1 | 1 | 2 (rv3-d01-007, -008) |
+| U0559 | 2 | 1 | 4 (rv3-d01-009 to -012) |
+| All | 17 | 7 | 12 |
+
+Queue lines appended in this review (phase "review 3 of the concept studies"): revelation 1 (Rev.14.6a, U0196) and john 1 (John.20.8a, U0559). Each corrects the basis of an earlier line. No existing queue line was changed or deleted.

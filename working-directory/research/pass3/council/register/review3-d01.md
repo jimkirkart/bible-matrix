@@ -78,3 +78,43 @@ Rules are cited as in the decision files: "d01 rule n", "d04 Rn", "d07 Rn", "d10
 - **Option 1 (the count stands):** "nearest places" names the places outside John nearest to John's form. Luke 24:6-8 meets T1 and T2 in its own words, with the concept's own verb «ἐμνήσθησαν τῶν ῥημάτων αὐτοῦ». The Books do not bound the concept (R2-d07 rule 5), and H1 brings Luke to the project director.
 - **Option 2 (Luke 24:8 belongs to U0576's Luke form, near U0870):** the decision names 24:8 with 18:34 and 24:45 as the Luke side on which the placement rests, and it calls John's form "of its own". So 24:8 is U0576's and is related to U0870. Its line on U0870 is then held or withdrawn, and the passage is treated alike with 24:44-45 (d04 R4). Because the U0576 study held Luke 24:8 back to U0870, the passage would then carry no link to either concept until the U0576 record is brought up to date.
 - **What would settle it:** the council's reading of its own words in d10 question 5, and then one treatment of Luke 24:8 and 24:45 in U0870 and in U0576.
+
+## rv3-d01-009. U0559: the Includes' "explicit citations of both letters" (2 Peter and 1 Corinthians) set apart without being handed on (for the list)
+
+- **Study:** U0559 (record section 1, "Not counted"; section 12, O1; handed-on H1-H17). The study was written under the rules of review 2.
+- **Passages:** 1 Cor 1:19, 31; 2:9; 3:19-20; 9:9; 10:7; 14:21; 15:45 (all in O1); 2 Pet 2:22 «⸀συμβέβηκεν αὐτοῖς τὸ τῆς ἀληθοῦς παροιμίας», which the record does not name. Compare Jas 2:23 (B5, held on H9: Scripture fulfilled, but not in the Christ) and Luke 23:46 (M1, handed on as H13).
+- **Matter:** The entry's Includes read: "in 2 Peter and 1 Corinthians, the prophetic word as a lamp until the day ... and what was written as written for the church at the end of the ages (1 Cor 4:6; 9:8-10; 10:1-11), with the explicit citations of both letters". The Excludes leave out "the bare use of Scripture in argument (Mark 10:6-8; 12:26)". The study's tests set the citations of 1 Corinthians apart as "citations in argument, exhortation or dispute" (O1), and it does not name 2 Pet 2:22. It hands on the Includes' clause on 1 Peter (H11) and the passage of Luke that the Includes name but its test fails (H13). It does not hand on this clause. Under d07 R4 and d10 rule 5 a study does not drop what the entry includes, and a study that does so without handing it on is treated as having brought it to the council through the review.
+- **Option 1 (the Includes govern):** the citations of both letters are in the concept as the list states it. They are counted, or held at the bound as B8-B11 are for 1 Peter. 2 Pet 2:22 goes with Jas 2:23, as Scripture said to have come true of others.
+- **Option 2 (the Excludes and the study's tests govern):** the citations are "the bare use of Scripture in argument", which the Excludes leave out, and the Includes' clause is to be narrowed. That is a change to the list, **for jim**, and the passages stay observations until it is made.
+- **What would settle it:** a reading of the Includes' clause against the Excludes, and a recommendation to the project director. It should be decided with H11 and H13, so that the three clauses the Includes name for particular books are treated alike.
+
+## rv3-d01-010. U0559: John 2:22 and the Includes' "the disciples' remembering them after the resurrection"
+
+- **Study:** U0559 (record section 1, "Containment", corrected in review 3; section 5). U0870 record, passage 1.
+- **Passages:** John 2:22 «ἐμνήσθησαν οἱ μαθηταὶ αὐτοῦ ὅτι τοῦτο ἔλεγεν, καὶ ἐπίστευσαν τῇ γραφῇ καὶ τῷ λόγῳ ⸀ὃν εἶπεν ὁ Ἰησοῦς»; compare John 20:9 (counted here by F4) and 12:16 (counted here by F2).
+- **Matter:** The Includes of U0559 name, in Mark and John, "the disciples' remembering them [the Scriptures] after the resurrection". The study does not link John 2:22 here. It lets it reach this unit through the contained U0870, on the ground (now corrected) that the verse does not speak of Scripture. Under R2-d07 rule 1 a contained concept's passage gets a second link only where its own words show what the broader adds.
+- **Option 1 (linked here too):** the verse names «τῇ γραφῇ», believed after the rising. The Includes name this very act for U0559, and 20:9, of the same disciples and the same time, is counted. What the broader adds, Scripture believed of him after the event, is in the verse's own words.
+- **Option 2 (through U0870 only):** the verse does not say what the Scripture says, nor that it is of him or fulfilled. So it shows the remembering, which is U0870's, and not what U0559 adds. The Includes' clause is met for this unit by 12:16 and 20:9, which state the content.
+- **What would settle it:** a reading of the Includes' clause with R2-d07 rule 1, and of U0870.H7 (which Scripture). On option 1 a concept link on John.2.21a is queued.
+
+## rv3-d01-011. U0559: test F2 applied alike in Romans 9-11
+
+- **Study:** U0559 (record section 1, F2 and "Not counted"; passages 91-93; section 12, O1).
+- **Passages:**
+  - Rom 9:24-26 «οὓς καὶ ἐκάλεσεν ἡμᾶς ... ἐξ ἐθνῶν» with «ὡς καὶ ἐν τῷ Ὡσηὲ λέγει· Καλέσω τὸν οὐ λαόν μου λαόν μου», not named in the record. Against it, 1 Pet 2:9-10 (Hos 2:25 of the hearers "now"), which is counted by S2 and F3.
+  - Rom 11:26 «καθὼς γέγραπται· Ἥξει ἐκ Σιὼν ὁ ⸀ῥυόμενος», set apart (O1) as "not of the Christ's coming in the words of the verse". Against it, 1 Cor 15:54 «τότε γενήσεται ὁ λόγος ὁ γεγραμμένος», counted by F2 as "the last things", with no Christ named in that verse either.
+  - Rom 11:8 «⸀καθὼς γέγραπται· Ἔδωκεν αὐτοῖς ὁ θεὸς πνεῦμα κατανύξεως ... ἕως τῆς σήμερον ἡμέρας», set apart (O1). Against it, Rom 10:16 (Isa 53:1, the unbelief of the gospel), counted by F2.
+- **Matter:** F2 counts what is said to happen "as it is written ... in the Christ or in the events of his coming: ... the gospel's going to the nations, the last things". The study draws the line by the words of the verse (section 12, O1, last sentence), but the three pairs fall on different sides of it, though they are alike in what the verse itself names.
+- **Option 1 (count all three, as their pairs are counted):** Rom 9:25-26 is the gospel's going to the nations, said "as" Hosea says. Rom 11:26 is the last things, with the coming of the Deliverer. Rom 11:8 is the hardening in the time of the gospel («ἕως τῆς σήμερον ἡμέρας»), as Rom 10:16 is its unbelief.
+- **Option 2 (set the pairs apart alike):** 1 Cor 15:54 and Rom 10:16 go with Rom 11:26 and 11:8, as Scripture applied to the church's hope and to Israel. 1 Pet 2:10 stays counted by S2, which Rom 9:25-26 does not claim.
+- **Option 3 (the line as the study draws it, with its ground stated for each):** the council states, for each pair, the words by which one meets F2 and the other does not (R2-d07 rule 4).
+- **What would settle it:** a reading of F2 applied to the six passages alike (d04 R4). Where a passage turns on whether «ὁ ⸀ῥυόμενος» is the Christ, it stands at the boundary (R2-d07 rule 3).
+
+## rv3-d01-012. U0559: Heb 9:8, counted by S1 on one reading
+
+- **Study:** U0559 (record passage 116, with D9 added in review 3; queue line on Heb.9.1b).
+- **Passages:** Heb 9:6-10, with 3:7 and 10:15.
+- **Matter:** The passage is counted by S1 alone. «τοῦτο δηλοῦντος τοῦ πνεύματος τοῦ ἁγίου» meets S1 only if the Spirit signifies through what is written of the tent (reading (a) of D9), and not through the ordinance and its practice (reading (b)). Under R2-d07 rule 3, where a count turns on a reading the text leaves open, the passage stands at the boundary and its concept link is held.
+- **Option 1 (the line stands):** reading (a) is the only one that Hebrews' own usage supports (3:7; 10:15), so the reading is not truly open.
+- **Option 2 (held):** the reading is open, and a hold line is appended on Heb.9.1b naming D9, as the study holds B1-B11.
+- **What would settle it:** the council's judgement whether D9 is open. On option 2, one hold line.
