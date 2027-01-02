@@ -233,3 +233,117 @@ Reason: The entry states that its record is named also in U0093 for the titles o
 Dependence: partial.
 On: U0606 Christ's giving of himself for us and for our sins; U0550 Salvation from God.
 Reason: In Titus the ground of good works is Christ who «ἔδωκεν ἑαυτὸν ... ἵνα ... καθαρίσῃ ἑαυτῷ λαὸν περιούσιον, ζηλωτὴν καλῶν ἔργων» (Titus 2:14, U0606), and the entry excludes works as the ground of salvation (3:5, U0550); the good works asked in 1 Timothy and 2 Timothy are read without them.
+
+### U0888. Quietness (ἡσυχία)
+
+Dependence: none.
+Reason: The three uses (1 Tim 2:2, 11-12) are read from the words of the chapter, and the quiet life is the aim of the prayer, not a statement of a first-group concept.
+
+### U0889. The living God (θεὸς ζῶν)
+
+Dependence: strong.
+On: U0550 Salvation from God, and God our Saviour; U0583 The temple of God and the spiritual house.
+Reason: Of the unit's two passages, one names the living God «ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων, μάλιστα πιστῶν» (1 Tim 4:10, U0550), and the other the church as «οἴκῳ θεοῦ ... ἐκκλησία θεοῦ ζῶντος» (3:15), God's house in his people (U0583).
+
+### U0891. The gift of God, which is in thee (τὸ χάρισμα τοῦ θεοῦ, ὅ ἐστιν ἐν σοί), given with the laying on of hands; prophecy, and the Holy Spirit dwelling in us
+
+Dependence: none.
+Reason: The gift in Timothy and the Spirit God gave (1 Tim 1:18; 4:14; 2 Tim 1:6-7, 14) are read from their passages and from U0622 and U0708, which are not in the first group.
+
+### U0892. The faith received in the household and from teachers
+
+Dependence: partial.
+On: U0550 Salvation from God.
+Reason: The sacred writings Timothy knew from infancy are named as able «σε σοφίσαι εἰς σωτηρίαν διὰ πίστεως τῆς ἐν Χριστῷ Ἰησοῦ» (2 Tim 3:15, U0550); the centre, the faith handed down from Lois and Eunice and from teachers (1:5; 3:14), is read without it.
+
+### U0893. Refusing foolish disputes and empty talk, and warning, rebuking and refusing those who teach falsely or divide
+
+Dependence: partial.
+On: U0640 The truth, and the lie.
+Reason: The aim of correction is that God may give the opponents repentance «εἰς ἐπίγνωσιν ἀληθείας» (2 Tim 2:25), and those rebuked turn from the truth (Titus 1:14), the words of U0640; the charge to refuse disputes and warn the divisive is read without it.
+
+### U0894. For the sake of shameful gain (αἰσχροῦ κέρδους χάριν)
+
+Dependence: none.
+Reason: The two uses (Titus 1:7, 11) are read from their own words, and the unit's placements (U0882, U0612) are not in the first group.
+
+### U0895. Confessing Christ and not denying him; his answering confession or denial (ὁμολογέω, ἀρνέομαι)
+
+Dependence: partial.
+On: U0565 The Son of God: the Father and the Son; U0217 The judgement of God, and of Christ, according to works.
+Reason: Christ's answering confession is made «ἐνώπιον τοῦ πατρός μου» (Rev 3:5; Matt 10:32-33), the Son before the Father (U0565), and it is his judgement of those who confess or deny (2 Tim 2:12, U0217); the human side, not denying the name under pressure (Rev 2:13; 3:8), is read without them.
+
+### U0896. Not ashamed (Μὴ οὖν ἐπαισχυνθῇς, 2 Tim 1:8) of the gospel, of the testimony of the Lord and of his prisoner
+
+Dependence: partial.
+On: U0584 The calling of God; U0550 Salvation from God.
+Reason: The charge not to be ashamed runs on in one sentence into «κατὰ δύναμιν θεοῦ, τοῦ σώσαντος ἡμᾶς καὶ καλέσαντος κλήσει ἁγίᾳ ... κατὰ ἰδίαν πρόθεσιν καὶ χάριν» (2 Tim 1:8-9, U0584 and U0550); the centre, not disowning the testimony and the prisoner (1:8, 12, 16; 2:15), is read without them.
+
+### U0897. They will advance further into ungodliness (ἐπὶ πλεῖον γὰρ προκόψουσιν ἀσεβείας), but they will not advance further
+
+Dependence: strong.
+On: U0640 The truth, and the lie.
+Reason: The entry places the unit beneath U0640, and its passages are in that concept's words: men who «ἀνθίστανται τῇ ἀληθείᾳ» (2 Tim 3:8) and advance to the worse «πλανῶντες καὶ πλανώμενοι» (3:13).
+
+### U0898. "The Lord knoweth them that are his" (ἔγνω κύριος τοὺς ὄντας αὐτοῦ), and "let every one that nameth the name of the Lord depart from unrighteousness"
+
+Dependence: strong.
+On: U0064 Holiness: the holiness of YHWH, the Holy One, and "Holy to YHWH"; U0051 The name of YHWH.
+Reason: Both sayings of the seal (2 Tim 2:19) depend on first-group concepts: the first takes up Num 16:5, where YHWH makes known who is his and who is holy and brings him near, the setting apart of U0064, and the second is the naming of «τὸ ὄνομα κυρίου» (U0051).
+
+### U0899. The crown (ὁ στέφανος) at that day
+
+Dependence: strong.
+On: U0217 The judgement of God, and of Christ, according to works.
+Reason: The central passage is the crown «ὃν ἀποδώσει μοι ὁ κύριος ἐν ἐκείνῃ τῇ ἡμέρᾳ, ὁ δίκαιος κριτής» (2 Tim 4:8), given by the judge on the day of U0217.
+
+### U0900. I am now ready to be offered (ἤδη σπένδομαι), and the time of my departure (ἀνάλυσις) is at hand
+
+Dependence: none.
+Reason: Paul's words on his coming death (2 Tim 4:6), with Num 28:7 and Phil 1:23; 2:17, are read without a first-group concept.
+
+### U0901. The power of God (δύναμις θεοῦ) and the Lord's strengthening
+
+Dependence: partial.
+On: U0584 The calling of God; U0550 Salvation from God; U0036 YHWH with his people and his chosen servant.
+Reason: The power of God is named in the sentence of «τοῦ σώσαντος ἡμᾶς καὶ καλέσαντος» (2 Tim 1:8-9, U0584 and U0550), and the Lord who stood by Paul and strengthened him (4:17) is the presence of U0036; the centre, the power by which the servant suffers and is strengthened, is read from the letter's own words.
+
+### U0902. Lovers of their own selves ... more than lovers of God (φίλαυτοι ... μᾶλλον ἢ φιλόθεοι), and love for the Lord's appearing
+
+Dependence: none.
+Reason: The direction of men's love (2 Tim 3:2, 4; 4:8, 10) is read from the passages, and the appearing it names lies in U0542, not in the first group.
+
+### U0903. All forsook me, but the Lord stood by me (πάντες με ἐγκατέλιπον ... ὁ δὲ κύριός μοι παρέστη)
+
+Dependence: partial.
+On: U0036 YHWH with his people and his chosen servant: "I will be with you".
+Reason: The Lord who stood by his servant when all forsook him (2 Tim 4:17) is the idea of U0036; the desertions and those who stayed (1:15-16; 4:10-11, 16) are read without it.
+
+### U0904. The Lord's rescue (ῥύομαι)
+
+Dependence: partial.
+On: U0550 Salvation from God.
+Reason: The coming rescue is «σώσει εἰς τὴν βασιλείαν αὐτοῦ τὴν ἐπουράνιον» (2 Tim 4:18), salvation at its end (U0550); the past rescues (3:11; 4:17) are read with Ps 34 and 22 alone.
+
+### U0909. Self-control (σώφρων and its kin: σωφρονέω, σωφρονίζω, σωφρόνως)
+
+Dependence: partial.
+On: U0550 Salvation from God; U0606 Christ's giving of himself for us and for our sins.
+Reason: The ground of the instructions is «Ἐπεφάνη γὰρ ἡ χάρις τοῦ θεοῦ σωτήριος ... παιδεύουσα ἡμᾶς ... σωφρόνως ... ζήσωμεν» (Titus 2:11-12), with Christ's giving of himself (2:14), the ideas of U0550 and U0606; the self-control asked of each group (1:8; 2:2-6) is read without them.
+
+### U0910. The elder (πρεσβύτερος), the overseer (ἐπίσκοπος) as God's steward (θεοῦ οἰκονόμος)
+
+Dependence: none.
+Reason: The appointment and qualifications of elders (Titus 1:5-9), with 1 Tim 3:1-7, are read from their own words.
+
+### U0911. The kindness (χρηστότης) and love for man (φιλανθρωπία) of God our Saviour
+
+Dependence: strong.
+On: U0550 Salvation from God, and God our Saviour; U0522 The mercy of God; U0580 Eternal life.
+Reason: The kindness of «τοῦ σωτῆρος ἡμῶν θεοῦ» appeared when «κατὰ τὸ αὐτοῦ ἔλεος ἔσωσεν ἡμᾶς», so that we become heirs «κατ’ ἐλπίδα ζωῆς αἰωνίου» (Titus 3:4-7), the ideas of U0550, U0522 and U0580; with the grace «σωτήριος» of 2:11.
+
+### U0913. The Lamb (τὸ ἀρνίον) standing as slain, who conquers
+
+Dependence: strong.
+On: U0606 Christ's giving of himself for us and for our sins; U0093 YHWH reigns; U0590 Christ seated at the right hand of God.
+Reason: The entry contains U0606 (disputed), and the Lamb is worthy because «ἐσφάγης καὶ ἠγόρασας τῷ θεῷ ἐν τῷ αἵματί σου» (Rev 5:9); he stands in the midst of the throne and shares it (5:6; 22:1), the throne of God's reign (U0093) at which Christ is exalted (U0590).
