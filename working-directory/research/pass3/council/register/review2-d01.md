@@ -28,3 +28,28 @@ Each entry gives the study, the passages, the matter, each option with its suppo
   1. Count the passage, as the study does, with its basis marked "reading open". Support: «הַמּוֹכֵר», «הַמִּמְכָּר» and «לֹא יָשׁוּב» are the nouns and verb of Lev 25:25-28. Ezekiel, a priest, uses the laws of Leviticus elsewhere. The buyer and the seller of 7:12 are the two parties of Lev 25:14-16.
   2. Do not count it while D09 is open. Record it among the passages read and set apart, with both readings. Support: no word of the jubilee stands in the verse, and «וְעוֹד בַּחַיִּים חַיָּתָם» with «כִּי חָרוֹן אֶל־כָּל־הֲמוֹנָהּ» (7:12) gives reading (b) its own ground in the context. The council's rules: "a record does not close what the text leaves open" (decisions-review1-d01, rule 1), and "a passage is linked to a concept ... only where it shows the concept itself" (rule 4). The Greek reads otherwise again.
 - **What would settle it.** A reading of Ezek 7:10-13 by the council, with Lev 25:13-16, 25-28, to decide whether the wording shows the jubilee's return or only the common sense of selling and returning. Also a ruling on whether a passage may be counted on a reading that the record itself keeps open.
+
+---
+
+### rv2-d01-003. U0093: Jer 8:19 counted on an open reading, while Num 23:21 and Deut 33:5 are set apart on the same kind of ground
+
+- **Study.** U0093, YHWH reigns. Record P52; section 9 (the passages read and not counted); section 10 (b) and (c). The concept link is queued on Jer.8.18b (phase "concept study U0093"), basis "named (the king as YHWH by the parallel; the other reading kept, record 10 (c))".
+- **Passages.** Jer 8:19 «הַיהוָה אֵין בְּצִיּוֹן אִם־מַלְכָּהּ אֵין בָּהּ»; Num 23:21 «יְהוָה אֱלֹהָיו עִמּוֹ וּתְרוּעַת מֶלֶךְ בּוֹ»; Deut 33:5 «וַיְהִי בִישֻׁרוּן מֶלֶךְ».
+- **Matter.** In all three verses, whether "king" (מֶלֶךְ) is YHWH or a human king is not settled by the wording, and the record says so of each. For Num 23:21 the record itself names the parallel («יְהוָה אֱלֹהָיו עִמּוֹ») as support for YHWH, just as «הַיהוָה אֵין בְּצִיּוֹן» is the support at Jer 8:19. Yet Num 23:21 and Deut 33:5 are "not counted" and handed on (HO-U0093-08), while Jer 8:19 is counted "as YHWH by the parallel, with the other reading kept", linked to the concept, and not handed on. The council's d04 rule R4 (a study applies its own test alike to like cases) and d01 rule 1 bear on it. The difference the study may intend, that the Greek of Num 23:21 and Deut 33:5 reads «ἀρχόντων» and «ἄρχων» while the Greek of Jer 8:19 gives no such turn, is not stated in the record.
+- **Options.**
+  1. Count all three, each with both readings recorded. Support: in each the parallel or the context favours YHWH, and the record keeps the other reading beside it. At Jer 8:19 YHWH's own answer follows at once, «מַדּוּעַ הִכְעִסוּנִי בִּפְסִלֵיהֶם ...», which turns the people's question to YHWH's presence.
+  2. Set all three apart while the reading is open, withdraw the concept link on Jer.8.18b, and hand Jer 8:19 on with HO-U0093-08. Support: d01 rule 1 and d10 rule 3 (no link while the reading it needs is open). The chapter opens with the bones of Judah's kings, «מַלְכֵי־יְהוּדָה וְאֶת־עַצְמוֹת־שָׂרָיו» (8:1), so a human king is also in view in the context.
+  3. Keep the present line, with the record stating the ground that tells Jer 8:19 apart from the other two. Support: only if such a ground is found in the wording.
+- **What would settle it.** The council's reading of the three verses together, and a statement of whether a study may count a passage on the reading it prefers when it records the other reading as open.
+
+---
+
+### rv2-d01-004. U0093: the Books field of the entry leaves out sixteen books in which the study counts passages (for the list)
+
+- **Study.** U0093. Concept list 43, field 7 (Books); record, section 2 (P01-P106).
+- **Passages.** The counted passages in Exodus (Exod 15:18), Deuteronomy, Judges (Judg 8:23), 1 Samuel (1 Sam 8:7; 12:12), 2 Samuel, 2 Kings (2 Kgs 19:15), Isaiah (Isa 6:1; 37:16; 40:22-23; 44:6 and others, 10 passages), Jeremiah (7 passages, among them Jer 8:19; 10:7, 10; 27:5-6), Micah (Mic 4:7), Zephaniah (Zeph 3:15), Job, Ezra, Matthew, Acts, 1 Corinthians (1 Cor 15:24-28) and Hebrews.
+- **Matter.** The entry's Books field names Psalms, Obadiah, Daniel, Ezekiel, Lamentations, 1 Kings, 1-2 Chronicles, Zechariah, Malachi, 1 Timothy and Revelation: the books of its merged records. The study counts passages in sixteen more. The study does not hand this on, and the field is the list's, not the study's.
+- **Options.**
+  1. Bring the field into line with the counted passages of the study once the council has accepted them. Support: the field tells a reader where the concept stands.
+  2. Keep the field as the books of the merged records, and say so in the list's head. Support: the study's counting is still under review (for example rv2-d01-003 and HO-U0093-01..08).
+- **What would settle it.** A ruling by the council, for the list as a whole, on what the Books field records. The same matter arises for U0548 (rv2-d01-006).

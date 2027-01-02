@@ -14,6 +14,7 @@ No modern copyrighted translation is quoted.
 ## 1. The entry and what the study reads
 
 The entry (concept-list 43) names the concept "YHWH reigns": «יְהוָה מָלָךְ» (Ps 93:1; 96:10; 97:1; 99:1), «וְהָיְתָה לַיהוָה הַמְּלוּכָה» (Obad 21), «דִּי־שַׁלִּיט עליא (K) בְּמַלְכוּת אנושא (K)» (Dan 4:14), «וְאַתָּה מוֹשֵׁל בַּכֹּל» (1 Chr 29:12), «וְהָיָה יְהוָה לְמֶלֶךְ עַל־כָּל־הָאָרֶץ» (Zech 14:9) and «ὁ καθήμενος ἐπὶ τοῦ θρόνου» (Rev 4:2).
+  - *Corrected in review 2 by d01, 2027-01-02:* the last quotation is the entry's and does not stand at Rev 4:2, which reads «ἐπὶ τὸν θρόνον καθήμενος» (P99). The words «ὁ καθήμενος ἐπὶ ⸂τοῦ θρόνου⸃» stand at Rev 7:15. The same applies to «ὁ καθήμενος ἐπὶ τοῦ θρόνου» (Rev, passim) in section 4, which the edition prints in several cases (τοῦ θρόνου, τῷ θρόνῳ, τὸν θρόνον).
 
 - **Place.** The entry stands at the top of the list. Its belonging to U0125 is disputed.
 - **Contains.** Nine concepts: U0094, U0005, U0152, U0465, U0467, U0252 (disputed), U0342 (disputed), U0344 (one member) and U0548 (disputed).
@@ -179,11 +180,12 @@ The dates follow the reference of facts. Several books' ranges overlap, and the 
 - **P101. Rev 11:15-17 (Rev.11.15a; Rev.11.16a). N.** «Ἐγένετο ἡ βασιλεία τοῦ κόσμου τοῦ κυρίου ἡμῶν καὶ τοῦ χριστοῦ αὐτοῦ, καὶ βασιλεύσει εἰς τοὺς αἰῶνας τῶν αἰώνων ... ὅτι εἴληφας τὴν δύναμίν σου τὴν μεγάλην καὶ ἐβασίλευσας». It takes up Rahlfs Ps 98:1 «ὁ κύριος ἐβασίλευσεν ὀργιζέσθωσαν λαοί» with Ps 2:1 (Rev.11.16a>L1, corrected, held), and Dan 7:27 (Rev.11.15a>L1, low certainty).
 - **P102. Rev 12:10 (Rev.12.10a). N.** «Ἄρτι ἐγένετο ... ἡ βασιλεία τοῦ θεοῦ ἡμῶν καὶ ἡ ἐξουσία τοῦ χριστοῦ αὐτοῦ».
 - **P103. Rev 15:3 (Rev.15.2a). N (c).** «κύριε, ὁ θεός, ὁ παντοκράτωρ ... ὁ βασιλεὺς τῶν ⸀αἰώνων». The variant ἐθνῶν is section 10 (h). It takes up Jer 10:7 (Rev.15.2a>L2, corrected).
-- **P104. Rev 19:4-6 (Rev.19.6a). N (b).** «τῷ θεῷ τῷ καθημένῳ ἐπὶ ⸂τῷ θρόνῳ⸃ ... Ἁλληλουϊά, ὅτι ἐβασίλευσεν κύριος, ὁ ⸀θεός, ὁ παντοκράτωρ». It takes up Ps 97:1 (Rev.19.6a>L0, held), in Rahlfs' wording «ὁ κύριος ἐβασίλευσεν» (Ps 96:1; 92:1; 98:1).
+- **P104. Rev 19:4-6 (Rev.19.4a; Rev.19.6a). N (b).** «τῷ θεῷ τῷ καθημένῳ ἐπὶ ⸂τῷ θρόνῳ⸃ ... Ἁλληλουϊά, ὅτι ἐβασίλευσεν κύριος, ὁ ⸀θεός, ὁ παντοκράτωρ». It takes up Ps 97:1 (Rev.19.6a>L0, held), in Rahlfs' wording «ὁ κύριος ἐβασίλευσεν» (Ps 96:1; 92:1; 98:1).
+  - *Corrected in review 2 by d01, 2027-01-02.* The passage spans 19:4-5 (Rev.19.4a) and 19:6-8 (Rev.19.6a). The heading named only Rev.19.6a, and the queued line for Rev.19.6a quoted words from 19:4, which lie outside that passage. Two lines are appended to `revelation/queue.jsonl` (phase "review 2 of the concept studies"): one limits the Rev.19.6a span to 19:6, and one adds the concept link for Rev.19.4a with the words of 19:4.
 - **P105. Rev 20:11; 21:5 (Rev.20.11a; Rev.21.5a). N (b).** «θρόνον μέγαν λευκὸν καὶ τὸν καθήμενον ⸂ἐπ’ αὐτοῦ⸃»; «καὶ εἶπεν ὁ καθήμενος ἐπὶ τῷ θρόνῳ· Ἰδοὺ ⸂καινὰ ποιῶ πάντα⸃».
 - **P106. Rev 22:1, 3 (Rev.22.1a; Rev.22.3a). N (b).** «ἐκ τοῦ θρόνου τοῦ θεοῦ καὶ τοῦ ἀρνίου»; «ὁ θρόνος τοῦ θεοῦ καὶ τοῦ ἀρνίου ἐν αὐτῇ ἔσται». This is later disclosure: one throne of God and of the Lamb.
 
-**Count: 106 passages** (P01-P106). They carry 142 passage ids: 37 are held by the merged records and 105 are queued as concept links (section 13).
+**Count: 106 passages** (P01-P106). They carry 143 passage ids: 37 are held by the merged records and 106 are queued as concept links (section 13). [Corrected in review 2 by d01, 2027-01-02: it was 142 and 105. Rev.19.4a had been left out of P104; see there.]
 
 ## 4. Words and expressions (provisional, for the word studies)
 
@@ -200,7 +202,7 @@ The dates follow the reference of facts. Several books' ranges overlap, and the 
   - Aramaic «מֶלֶךְ שְׁמַיָּא» (Dan 4:34) and «מָרֵא מַלְכִין» (Dan 2:47).
 - **Kingship nouns:** «הַמְּלוּכָה» (Ps 22:29; Obad 21); «מַלְכוּתוֹ», «מַלְכוּתְךָ» (Ps 103:19; 145:11-13); «הַמַּמְלָכָה» (1 Chr 29:11); «מַמְלֶכֶת יְהוָה» (2 Chr 13:8); «מַלְכוּתִי» (1 Chr 17:14); «כִּסֵּא מַלְכוּת יְהוָה» (1 Chr 28:5); Aramaic «מַלְכוּתֵהּ מַלְכוּת עָלַם», «שָׁלְטָנֵהּ» (Dan 3:33; 4:31; 6:27; 7:27).
 - **Throne:** «כִּסְאוֹ», «כִּסְאֲךָ», «כִּסְאִי» (Ps 9:8; 11:4; 89:15; 93:2; 97:2; 103:19; Isa 66:1; Lam 5:19; Ezek 43:7; 1 Kgs 22:19); «כִּסֵּא כָבוֹד» (Jer 14:21; 17:12); «כִּסֵּא יְהוָה» (Jer 3:17; 1 Chr 29:23); «דְּמוּת כִּסֵּא» (Ezek 1:26; 10:1); Aramaic «כָּרְסְיֵהּ» (Dan 7:9); Greek θρόνος (section 3).
-- **Enthroned:** «יֹשֵׁב הַכְּרֻבִים» (1 Sam 4:4; 2 Sam 6:2; 2 Kgs 19:15; Isa 37:16; Ps 80:2; 99:1); «יוֹשֵׁב בַּשָּׁמַיִם» (Ps 2:4); «לְעוֹלָם יֵשֵׁב», «תֵּשֵׁב» (Ps 9:8; 29:10; 102:13; Lam 5:19); «הַמַּגְבִּיהִי לָשָׁבֶת» (Ps 113:5); «יֹשֵׁב עַל־חוּג הָאָרֶץ» (Isa 40:22); «ὁ καθήμενος ἐπὶ τοῦ θρόνου» (Rev, passim).
+- **Enthroned:** «יֹשֵׁב הַכְּרֻבִים» (1 Sam 4:4; 2 Sam 6:2; 2 Kgs 19:15; Isa 37:16; Ps 80:2; 99:1); «יוֹשֵׁב בַּשָּׁמַיִם» (Ps 2:4); «לְעוֹלָם יֵשֵׁב», «תֵּשֵׁב» (Ps 9:8; 29:10; 102:13; Lam 5:19); «הַמַּגְבִּיהִי לָשָׁבֶת» (Ps 113:5); «הַיֹּשֵׁב עַל־חוּג הָאָרֶץ» (Isa 40:22) [corrected in review 2 by d01, 2027-01-02: the quotation lacked the article ה, which the edition prints, and which P44 has]; «ὁ καθήμενος ἐπὶ τοῦ θρόνου» (Rev, passim).
 - **Rule, משל:** «יְהוָה יִמְשֹׁל בָּכֶם» (Judg 8:23); «וּמֹשֵׁל בַּגּוֹיִם» (Ps 22:29); «מֹשֵׁל בְּיַעֲקֹב לְאַפְסֵי הָאָרֶץ» (Ps 59:14); «מֹשֵׁל בִּגְבוּרָתוֹ» (Ps 66:7); «מוֹשֵׁל בְּגֵאוּת הַיָּם» (Ps 89:10); «וּמַלְכוּתוֹ בַּכֹּל מָשָׁלָה» (Ps 103:19); «מוֹשֵׁל בַּכֹּל» (1 Chr 29:12); «מוֹשֵׁל בְּכֹל מַמְלְכוֹת הַגּוֹיִם» (2 Chr 20:6).
 - **Giving and removing kingdoms:** «נָתַן בְּיָדוֹ» (Dan 1:2; 2 Chr 36:17); «מְהַעְדֵּה מַלְכִין וּמְהָקֵים מַלְכִין» (Dan 2:21); «וּלְמַן־דִּי יִצְבֵּא יִתְּנִנַּהּ» (Dan 4:14, 22, 29); «לַאֲשֶׁר יָשַׁר בְּעֵינָי» (Jer 27:5); «כָּל־מַמְלְכוֹת הָאָרֶץ נָתַן לִי» (2 Chr 36:23; Ezra 1:2).
 - **Titles of rule over all:** «אֲדוֹן כָּל־הָאָרֶץ» (Zech 4:14; 6:5); «עֶלְיוֹן עַל־כָּל־הָאָרֶץ» (Ps 97:9); παντοκράτωρ (Rev 1:8; 4:8; 11:17; 15:3; 19:6); «βασιλεὺς τῶν αἰώνων» (1 Tim 1:17; Rev 15:3); «βασιλεὺς τῶν βασιλευόντων» (1 Tim 6:15).
@@ -315,7 +317,7 @@ For each disputed placement, the readings are set out in section 12 and handed o
 - **(j) Ps 66:7 «אַל־ירימו (K)».** Ketiv ירימו (hiphil, "let them not exalt"); the qere, in the margin, is יָרוּמוּ ("let them not be exalted"). No sense of the rule turns on it.
 - **(k) Dan 4:14; 5:18, 21; 7:10.** Ketiv forms as printed: «עליא», «אנושא», «עליה», «אנתה», «שוי», «אלפים», «רבון». No sense turns on them.
 - **(l) Rev 19:6 «ὁ ⸀θεός».** The apparatus has «θεός Holmes WHmarg] + ἡμῶν WH Treg NA28 RP». No sense turns on it.
-- **(m) 1 Tim 1:17 «⸀μόνῳ θεῷ».** The apparatus has «+ σοφῷ RP», "the only wise God". It bears on the title's sense in U0886.
+- **(m) 1 Tim 1:17 «⸀μόνῳ θεῷ».** The apparatus has «+ σοφῷ RP», "the only wise God". [Corrected in review 2 by d01, 2027-01-02: the apparatus file prints «+ σοφῶ RP», without iota subscript; the record had normalised it.] It bears on the title's sense in U0886.
 
 ## 11. Outside sources
 
@@ -378,7 +380,7 @@ None is closed here. Where my reading favours one answer, every reading is given
 - HO-U0093-08: Deut 32:8, with Num 23:21 and Deut 33:5.
 
 **Queued** (phase "concept study U0093"):
-- **Concept links to U0093.** One line for each counted passage id not held by a merged record of U0093 (105 lines), each naming its P number.
+- **Concept links to U0093.** One line for each counted passage id not held by a merged record of U0093 (105 lines; a 106th, for Rev.19.4a, is added in review 2 by d01, 2027-01-02), each naming its P number.
   - *Note, 2027-01-02 (s-U0548, formerly s-U0093):* the earlier wording is kept. For the books whose merged records hold references only (Ezek.concept.46, 1Kgs.P3.concept.27, 1Chr.concept.16, 2Chr.P3.concept.14, Mal.concept.3, Rev.P3.CON01), the queued reason "not held by any merged record" means that no merged record holds the passage id; those records do cite some of the references.
 - **Divergent readings**, recorded on their passages:
   - Deut 32:8 (Deut.32.7a); Num 23:21 (Num.23.18b); Deut 33:5 (Deut.33.2a); Exod 17:16 (Exod.17.15a);

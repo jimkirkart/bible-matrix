@@ -110,3 +110,42 @@ H01-H05 are sound. Each states its passages in words correctly quoted, and gives
 - H03 (Prov 23:10-11) rightly leaves the referent of «גֹּאֲלָם» open, against U0255.
 
 **Count for U0115: corrections 2; readings added 0; register entries 1.**
+
+## U0093. YHWH reigns: the kingship, throne and rule of YHWH over all
+
+**What I read.**
+- The entry (concept list 43, and 62.4).
+- `concepts/U0093/record.md` (106 passages, sections 1-13), the notes and `handed-on.jsonl` (HO-U0093-01..08), in full.
+- The queue lines of phase "concept study U0093" in every book they stand in, with their spans against the passage ranges of the matrices.
+- In Hebrew and Aramaic: each quoted passage at the verses the record cites. I checked every quotation against the edition by script and read the verse wherever the check did not find it. I read the context more widely where a finding turned on it: Jer 8:18-9:2 and 10:1-16, Num 23:18-24, Deut 33:2-5, Isa 40:21-23 and Isa 6:1-5.
+- In Greek: Rev 4:2-11, 7:15, 19:4-8 and each other New Testament passage at the verses cited; the SBLGNT apparatus at each place the record cites it; and the Rahlfs readings it cites (Num 23:21; Deut 33:5; Pss 92, 96, 98 Rahlfs).
+
+Most quotations stand in the edition. The ketiv forms are marked (K), as the Editions section says. The exceptions are corrected below. The queued spans lie within their passages, except for the one at Rev.19.6a (correction 1). The tests (a)-(c) of section 1 are stated before the passages and named at each one.
+
+### Plainly wrong (corrected)
+
+1. **P104, Rev 19:4-6: a span outside its passage, and a passage id left out.**
+   - The queued concept link on Rev.19.6a has the span «τῷ θεῷ τῷ καθημένῳ ἐπὶ ⸂τῷ θρόνῳ⸃ ... Ἁλληλουϊά, ὅτι ἐβασίλευσεν κύριος, ὁ ⸀θεός, ὁ παντοκράτωρ». Rev.19.6a runs 19:6-8, but the first words stand at 19:4, in Rev.19.4a (19:4-5).
+   - Corrected by two lines appended to `revelation/queue.jsonl`. The first limits the Rev.19.6a span to «ὅτι ἐβασίλευσεν κύριος, ὁ ⸀θεός, ὁ παντοκράτωρ». The second links Rev.19.4a at «τῷ θεῷ τῷ καθημένῳ ἐπὶ ⸂τῷ θρόνῳ⸃», basis "named" (test (b), the throne).
+   - The record is marked at P104, in the count (143 ids, 106 queued) and in section 13.
+2. **Section 4, Isa 40:22.** The quotation «יֹשֵׁב עַל־חוּג הָאָרֶץ» lacked the article, which the edition prints: «הַיֹּשֵׁב». P44 quotes it rightly. Corrected from the edition and marked.
+3. **Section 10 (m), 1 Tim 1:17.** The record quotes the apparatus as «+ σοφῷ RP». The file prints «+ σοφῶ RP», without the iota subscript. Corrected to the file's form and marked. The sense is unchanged.
+4. **Section 1, the entry's quotation given as Rev 4:2.** «ὁ καθήμενος ἐπὶ τοῦ θρόνου» does not stand at Rev 4:2, which reads «ἐπὶ τὸν θρόνον καθήμενος» (so P99). The words stand at Rev 7:15, with the marks «ὁ καθήμενος ἐπὶ ⸂τοῦ θρόνου⸃». The slip is the entry's, and the record repeated it. A note was added beneath the line, and the earlier wording is kept. The entry's Name field has the same citation. That belongs to the list and is noted here for it, not corrected.
+
+### Left open by the text (readings added)
+
+None. The open readings are stated with both sides in section 10 (a)-(m).
+
+### Other findings (dispute register)
+
+- **rv2-d01-003.** Jer 8:19 is counted and linked on the reading "her king" = YHWH, which section 10 (c) keeps open. Num 23:21 and Deut 33:5 stand on the same kind of ground, yet they are set apart and handed on (d04 R4; d01 rule 1; d10 rule 3).
+- **rv2-d01-004 (for the list).** The entry's Books field names twelve books. The study counts passages in sixteen more.
+
+### The matters the study handed on
+
+HO-U0093-01..08 are sound. Each names its passages by id, quotes the wording correctly, and states both options with their support.
+- HO-U0093-02 (the kingdom of God and of Christ, 1 Cor 15:24-28; Rev 11:15; 12:10) is the same matter as the disputed placement of U0548. It should be decided together with U0548's HO matters.
+- HO-U0093-07 (the sense of «יְהוָה מָלָךְ», "has become king" or "reigns") rightly includes Rev 19:6 «ἐβασίλευσεν». After correction 1 its passage id Rev.19.6a still stands.
+- HO-U0093-08 should be read together with rv2-d01-003.
+
+**Count for U0093: corrections 4; readings added 0; register entries 2.**
