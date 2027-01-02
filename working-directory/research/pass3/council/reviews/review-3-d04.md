@@ -1,0 +1,43 @@
+# Review 3 of the concept studies: member d04
+
+Member: d04 of the standing council. Clone: council-g04, branch pass3. Date: 2027-01-02.
+Assignment: `/home/user/tools/council/review3-d04.md`. Studies reviewed: U0509, U0845, U0174, U0114, U0412, U0634, U0065. d04 took no part in writing any of them. Notes: `research/pass3/council/notes/2027-01-02-d04-review-3.md`. Register: `research/pass3/council/register/review3-d04.md`.
+
+Read first, in full: the Pass 3 instructions (phase 4, "How Scripture is read", "Review of the concept studies (part of phase 4)", "Links"); `BRIEF-concept-study.md`; `specification-of-meaning.md`; `BRIEF-concept-council.md` ("The standing council", "How you work"); the rules at the head of the four decision files of review 1 and the five of review 2, with `decisions-review2-d07.md`, which states the rules of review 2 that three or more members agreed; the section "Points from the first review of the concept studies" in `/home/user/tools/studies/U0488.md`; and `facts/analysts-of-the-concept-studies.md`. The reviews of reviews 1 and 2 were read for their kinds of finding, and d04's own review 2 for the form.
+
+**Rules in force.** The decisions of review 2 were committed between 08:20 and 09:04 on 2027-01-02 (d07's statement of the agreed rules at 09:00-09:04). Each study was judged by the rules in force when it was written, as its commit times and its notes show, and what the later rules would change is recorded apart, "under the later rules".
+
+Method, for every study: the entry in `concept-list.md` was read; then the record, the notes and `handed-on.jsonl`; then the passages the record counts were read in the compact text (WLC/OSHB, SBLGNT), with the Greek Old Testament in the CCAT Rahlfs text where the record cites it, and enough of the passages it sets aside to judge its boundary. Scripts in `/home/user/scratch/council-g04/` printed verses, located every «...» quotation of each record in the compact text (Greek New Testament quotations with their SBLGNT marks) and in the CCAT Rahlfs text, counted signatures of the reference of facts by analyst, and appended the queue lines written here; they judged nothing. The queue lines of each study were read in each book's `queue.jsonl`, and the links the record names were looked up in the books' `pass3/links.jsonl` and `prep/matrix.md`.
+
+Every correction in a record is marked "Corrected in review 3 by d04, 2027-01-02" and keeps the earlier wording; every reading added is marked "Added in review 3 by d04, 2027-01-02". Queue lines appended carry the phase "review 3 of the concept studies"; no existing line was changed or deleted.
+
+---
+
+## U0509. The justice of God questioned and answered
+
+**Rules in force.** Begun 08:52, closed 08:59 on 2027-01-02. The notes state that the analyst (A02) read the rules of review 2 of d02, d05, d08 and d11 before counting, and the record cites them; it is judged by them.
+
+**What was read.** Entry 194 (and 38.5, named beneath U0087, disputed), with U0487 (38.4, contained). Record (211 lines), notes, handed-on.jsonl (items 1-6). In the original: Mal 2:17-3:21 in full; Zeph 1:12-13; Ezek 8:7-18; 9:9-10; Ezek 18:25-30; 33:17-20; Isa 5:18-24; Jer 5:12-14; 12:1-4, 14; Hab 1:2-4, 12-13; 2:1-4; Job 21:7, 14-15; 40:8-12; Ps 73:11-18; 10:11, 13; 94:7-9; Isa 40:27; Rom 3:5-6; 2 Pet 3:3-10; Rev 6:10-11; and, at the boundary, Isa 29:15-20; Ps 50:16-21; Ezek 12:21-28. The CCAT Rahlfs text for every Greek Old Testament quotation (all found). The four queue lines of the phase, the Malachi links Mal.L.c8, Mal.L.a10, Mal.L.c15, Mal.L.c19 and the holds, the blocks Zeph.1.12a, Ezek.8.7a, Ezek.9.8a, Mal.3.1a in the matrices. The reference of facts for Zephaniah, Ezekiel, Malachi (10 analysts each) and Habakkuk, Job, 2 Peter, Luke, Micah.
+
+**General judgement.** A careful and well-bounded study. Every Hebrew, Greek and Aramaic quotation stands in the edition as quoted (the one script failure is a fragment split at a " / "), the Greek New Testament is quoted with its marks, and the Greek Old Testament agrees with Rahlfs. It keeps the first hearers' understanding apart from the Gospels' application of Mal 3:1 and records that application as disclosure of the coming, not of the charge (rule d01-6). It holds Mal 3:16 with Mal.ho.6 rather than closing it, counts 3:19-21 through the contained U0487 without a second link, and hands on six matters that are each sound and not duplicated. Its fault is one of consistency between its count and its handing-on.
+
+### Plainly wrong (corrected)
+
+1. **Zeph 1:12; Ezek 8:12; Ezek 9:9-10: concept links queued outside the Books while the study holds open whether they meet the Description (section 2, passages 1-3; queue lines Zeph.1.12a, Ezek.8.7a, Ezek.9.8a).** The queue lines say the passages "meet the entry's Description in its own words", and name item 1 only as the widening of the Books. But item 1 itself names as what would settle it "a council judgement whether words said in the heart, or quoted to the prophet, are 'words spoken against him' in the Description", and its second option (observations only) has support from the wording (Zeph 1:12 «הָאֹמְרִים בִּלְבָבָם»). Test A also reaches beyond the Description's words: "spoken or said in the heart", and "not seeing or not acting against evil" beside the Description's "indifference to evil or favour to evildoers, in words spoken against him". Under the rules in force (decisions-review2-d07, rule 5; d08 rule 6(c)-(d); d11 S5), and the study's own assignment ("Hold the link, naming the handed-on matter, if it rests on widening the entry or on a bound of the concept that is still open"), such a link is held. **Changed:** a note in section 2 under **Count** and in section 13; three hold lines appended (`zephaniah/queue.jsonl` Zeph.1.12a; `ezekiel/queue.jsonl` Ezek.8.7a, Ezek.9.8a). The passages stay in the count.
+2. **Isa 5:19, the form of the taunt (section 2, held group 2).** The record says the words of Isa 5:19 and 2 Pet 3:4 mock the delay "in the form of Mal 2:17 «אַיֵּה»". Isa 5:19 has no interrogative («יְמַהֵר יָחִישָׁה מַעֲשֵׂהוּ לְמַעַן נִרְאֶה»); only 2 Pet 3:4 «Ποῦ» has it. **Changed:** a note after the sentence. No queue line carries it.
+
+### Left open by the text (readings added)
+
+1. **Ezek 8:12; 9:9; Zeph 1:12, what the people's words do (section 8).** The record reads them as a charge against YHWH. The text also admits that they are the speakers' own assurance, given by «כִּי» as the ground of their deeds and so the reason for the judgement, not a dispute with him as in Malachi («הוֹגַעְתֶּם יְהוָה בְּדִבְרֵיכֶם»; «וַאֲמַרְתֶּם בַּמָּה»). Added, with the support for each reading; it bears on item 1.
+
+### Other findings (register)
+
+1. **rv3-d04-001.** Isa 29:15-20, Ps 50:16-21 and Ezek 12:21-28 are of the kinds the study counts (Ezek 8:12, "who sees us") or holds (the taunt at delay, item 3), and were not read at the boundary.
+
+**Handed-on matters.** All six are sound: item 1 (the Books and the reach of the Description), items 2, 3 and 5 (bounds of the Description, each with options supported from the wording), item 4 (the sense of «לֹא־הוּא», rightly sent to the word study), item 6 (with Mal.ho.6). None repeats a matter of the list already open, and item 5 rightly ties the righteous questioner to the entry's open disagreement beneath U0087.
+
+**Under the later rules.** Nothing further: the study was written under the rules of review 2.
+
+**Count for U0509:** corrections 2; readings added 1; register entries 1.
+
+---
