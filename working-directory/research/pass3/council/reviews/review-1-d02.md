@@ -73,3 +73,35 @@ Q02 (1 Kgs 14:22 → Deut 32:16, 21), Q03 (Ezek 8:3 → Deut 32:16, 21), Q04 (Ez
 The notes say that the facts for Heb, 1 Cor, 2 Cor, Rom and John were "used for order only, not signed". The reference's rule is that an analyst who uses a fact with fewer than ten signatures verifies it and signs. By the times recorded in `facts/order-of-writing.json`, when s-U0162 signed other facts (03:27 UTC) Heb, 1 Cor, 2 Cor and John had fewer than ten signatures. Each has since reached ten independent signatures, so no fact the study used now stands unverified, and a signature cannot now be added in the analyst's name. I record the lapse here and make no entry in the register, since nothing remains to decide.
 
 **Count for U0162: corrections 3; readings added 1; register entries 0.**
+
+---
+
+## U0425. "For the sake of David my servant", and the lamp in Jerusalem
+
+**What I read.** The entry (concept-list 167, with its placements at 4.4.6 and 43.7.2) and the sections of U0025 and U0465 that name it; `concepts/U0425/record.md`, `notes-s-U0425.md`, `handed-on.jsonl` in full; the 24 queue lines of phase "concept study U0425" (1 Kings, 2 Kings, Isaiah, Psalms, Luke, 2 Chronicles). In Hebrew, with context: 1 Kgs 11:1-43; 12:15-24; 15:1-8; 2 Kgs 8:16-24; 11:1-12; 17:18-21; 19:29-37; 20:1-6; 23:26-27; 24:2-4; 25:27-30; Isa 37:30-37; 38:4-6; Ps 132 whole; 2 Chr 6:40-42; 21:4-7, 16-17; 22:10-12; 23:3; 2 Sam 7:12-16; and, among those set apart, 2 Kgs 13:23; Gen 26:24; Isa 65:8; 2 Sam 21:17; Isa 55:3; Neh 13:14; 1 Kgs 2:16-20; Isa 31:5. The Greek of Rahlfs for 1 Kgs 11:12-40; 15:4-5; 2 Kgs 8:19; 19:34; 20:6; Isa 37:35; 38:6. The Targum lines the record quotes, in the library copies (Targum Jonathan on 1 Kgs 11, 15; 2 Kgs 8, 19; Targum of Psalms 132). The Pass 3 links of 1 Kings, 2 Kings, Isaiah, Psalms and Luke at every link the study tests or queues.
+
+The Hebrew, Greek and Aramaic quotations were located in the edition and the library; all stand as quoted except one spelling, corrected below. The rarity claims («שֵׁבֶט יְהוּדָה לְבַדּוֹ» only 1 Kgs 12:20 and 2 Kgs 17:18; «חַסְדֵי דָוִד» only 2 Chr 6:42 and Isa 55:3; the hiphil of קום with seed or son and "after" only 2 Sam 7:12, 1 Chr 17:11, 1 Kgs 15:4) were located again and hold. The record keeps the first hearers apart from the later disclosure of Chronicles throughout, marks outside readings (Targum, Josephus, Sirach) as such with their sources, and marks as "citation needed" the two claims it could not source (Hanson; a text-critical commentary). The placement of Ps 132 before Isaiah is argued from the text with its caution, as the reference requires for an open-ended book.
+
+### Plainly wrong (corrected)
+
+1. **1 Kgs 11:36, a quotation** (passage 5). «לְמַעַן הֱיוֹת־נִיר לְדָוִד» for the edition's «לְדָוִיד־עַבְדִּי». Corrected with a marked note.
+2. **The Greek of 1 Kgs 11:34** (passage 5; section 9; D2). The record says the Greek of 11:32-36 "differs in three places" and lists for 11:34 only «ἀντιτασσόμενος ἀντιτάξομαι αὐτῷ». Rahlfs also has nothing for «אֲשֶׁר שָׁמַר מִצְוֺתַי וְחֻקֹּתָי»: 11:34 ends «ὃν ἐξελεξάμην αὐτόν». This clause is the support the record gives at 11:34 for reading (b) of D2 (David's own conduct as the ground). Corrected in passage 5, section 9 and D2 with marked notes; the Greek of 15:5 keeps the support for (b) there, and that is recorded too. No queue line is required.
+3. **Four queued link changes already made in Pass 3** (section 7, item 9; section 11, items 4-7, and the sentence that opens section 11). The study tested the matrix only. In the Pass 3 links: Isa.37.33a>L0 and Isa.38.4a>L0 were removed by the Isaiah analyst for the same reason of direction, and 2Kgs.19.32a>P3-L1 and 2Kgs.20.4a>P3-L1 were added by the 2 Kings analyst pointing to Isaiah; Ps.132.10a>L0 was removed by the Psalms analyst as a misplaced duplicate; Luke.1.67a>L4 was completed with its far-end span at Ps 131:17 LXX. The record is corrected with marked notes, and six lines are appended (phase "review 1 of the concept studies"): on Isa.37.33a, Isa.38.4a, Ps.132.10a and Luke.1.67a, answering the study's lines as done; on 2Kgs.19.32a and 2Kgs.20.4a, restating the study's lines as what remains of them, the widening of the spans of the existing Pass 3 links to 2 Kgs 19:32-34 / Isa 37:33-35 and 2 Kgs 20:5-6 / Isa 38:5-6, with the note that Isa 38:6 lacks «לְמַעֲנִי וּלְמַעַן דָּוִד עַבְדִּי». The study's two new links (1 Kgs 15:4 → 2 Sam 7:12; 2 Kgs 17:18 → 1 Kgs 12:20) were checked against the Pass 3 links and are not held there; they stand.
+
+### Left open by the text (readings added)
+
+None beyond the support added to D2 in correction 2. The open matters D1-D6 are fairly stated.
+
+### Other findings (dispute register)
+
+- rv1-d02-003: passages counted and queued as concept links where the passage itself does not name or state David's sake (2 Kgs 11:1-3, counted "in the light of 2 Chr 23:3"; 2 Kgs 23:26-27; 24:3-4; 1 Kgs 11:39).
+
+### The matters the study handed on
+
+H1-H6 and H8-H10 are sound: each quotes the text correctly and states the options with their support. H2 ("does not hold as the list states it": Books and Includes) is well founded on Isa 37:35, Ps 132:10, 17 and 2 Chr 6:42; 21:7. H7 (a broader concept missing from the list: acting toward descendants for a servant-forefather's sake, Gen 26:24; 2 Kgs 13:23; Isa 65:8) is soundly handed on as a question, but its support is thin by the specification's own test, since the study itself records that "the text does not itself join these to David's sake"; the council should weigh it with that in view.
+
+### The other queue lines
+
+The two new links, the synopsis correction on 1Kgs.11.32a (the reason of 11:33 belongs to the tearing, not the tribe left; the Hebrew plural «עֲזָבוּנִי» supports the proposed wording) and the fifteen concept links are sound as lines, subject to rv1-d02-003 for 2Kgs.11.1a, 2Kgs.23.26a and 2Kgs.24.2a.
+
+**Count for U0425: corrections 3; readings added 0; register entries 1.**
