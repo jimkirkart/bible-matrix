@@ -108,6 +108,10 @@ The rest of the 106 verses that the first locator found and the 358 that the sec
 - **Isa 62:3**: Rahlfs «καὶ ἔσῃ στέφανος κάλλους ἐν χειρὶ κυρίου». **Isa 62:7**: Rahlfs «καὶ ποιήσῃ Ιερουσαλημ ἀγαυρίαμα ἐπὶ τῆς γῆς» ("a boast"). Both agree with the sense of the MT.
 - **Deut 26:19**: Rahlfs «ὡς ἐποίησέν σε ὀνομαστὸν καὶ καύχημα καὶ δόξαστόν». The Greek makes Israel the one named, the boast and the glorified, where the Hebrew «לִתְהִלָּה וּלְשֵׁם וּלְתִפְאָרֶת» leaves the nouns without a stated owner.
 - **Ketiv/Qere**: Isa 62:3 «וצנוף» (Ketiv) stands outside the span quoted. No counted span contains a Ketiv.
+- **Isa 62:7 «תְּהִלָּה בָּאָרֶץ»** (*Added in review 3 by d07, 2027-01-02*). The record counts the verse under test C by «בָּאָרֶץ», read as "in the earth", the audience of the renown. The text leaves another reading open: "in the land", the land of Jerusalem's own people.
+  - **"In the earth", among the nations.** The nations and all kings see Zion's righteousness and glory in 62:2. YHWH makes himself heard «אֶל־קְצֵה הָאָרֶץ» and a standard is raised «עַל־הָעַמִּים» in 62:10-11. Rahlfs has «ἀγαυρίαμα ἐπὶ τῆς γῆς», which can be read either way. On this reading the verse meets C as the record says.
+  - **"In the land".** The verse says «בָּאָרֶץ», not «בְּכָל־הָאָרֶץ» (Zeph 3:19) or «לְכֹל גּוֹיֵי הָאָרֶץ» (Jer 33:9), the wordings of the formula that name the nations. Its matrix passage (Isa.62.6a, 62:6-9) names no nation as the audience of the renown; the «אֹיְבַיִךְ» and «בְנֵי־נֵכָר» of 62:8 are those who will no longer eat her grain. The verses that name the nations (62:2, 10-11) stand in other matrix passages. On this reading the verse has no nation "in the verse or in its matrix passage" and fails C, as the record sets aside Jer 13:11 and Ezek 39:13 («כָּל־עַם הָאָרֶץ») for the same lack.
+  - Whether the count of Q04 stands on the first reading is entered in the register (rv3-d07-002).
 
 ## 9. Relations and take-ups
 

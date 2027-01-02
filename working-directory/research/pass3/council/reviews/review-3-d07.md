@@ -70,3 +70,51 @@ HO-U0389-01 to -05 are sound. Each states the passages, the options with their s
 
 U0389: corrections 3; readings added 0; register entries 0.
 
+---
+
+## U0340. Israel made a name and praise among the peoples
+
+Analyst A01 (s-U0340), clone study-02. Written under the rules of review 1.
+
+### What I read
+
+- The entry (concept-list.md, 4.3.3.8) and its open disagreement; the merged record Zeph.P3.concept.17.
+- The record (8 passages), the notes, HO-U0340-01 to -06, and the seven queue lines of phase "concept study U0340" (Deuteronomy, Isaiah 3, Jeremiah, Ezekiel 2).
+- In Hebrew, every counted passage with its matrix passage: Deut 26:16-19; Isa 60:4-9; 62:1-12; Zeph 3:14-20; Jer 33:6-9; Ezek 16:8-15; 34:25-31. At the boundary: Jer 13:1-11; Gen 11:4; 12:2-3; Deut 4:6; 28:1, 10; Isa 4:2; 43:21; 46:13; 49:3; 55:3-5; 60:15, 18, 21; 61:3, 9, 11; Ezek 39:11-16; Ps 148:11-14. The Qere of Isa 62:3 in the OSHB note («וּצְנִיף»).
+- In the CCAT Rahlfs text: Deut 26:19; Zeph 3:19-20; Jer 13:11; Jer 40:9 (MT 33:9); Isa 60:9; 62:7; Ezek 34:29. Every Greek form in section 8 stands in the file.
+- The links of section 9 in the matrix, `links.jsonl` and `queue.jsonl` of Zephaniah, Jeremiah and Isaiah: Zeph.P3.link.a18, Zeph.3.18a>L1, Jer.13.1b>L0 (Jer.P3.L.059), Jer.33.6a>L1 (in the holds list), Isa.62.1a>L7 (removed). Each is as the record states it.
+- The signatures of Deut, Isa, Zeph, Jer and Ezek: each stands at ten analysts, as the notes say.
+
+Every span of the seven lines stands in its verse. But each of them, in whole or in part, is written in a different Unicode order of the vowel and accent marks from the edition's text (see "Other findings", rv3-d07-003). The record keeps the first hearers apart from later Scripture. No New Testament passage is counted, and no fulfilment is supplied (section 10). Its claims from outside Scripture are the Septuagint, the OSHB morphology and the Targum, each named, with "citation needed" where no source is held (Ezek 34:29). The tests A, B and C are stated plainly. The study applies them to every passage, with the two exceptions below.
+
+### Plainly wrong (corrected)
+
+None.
+
+### Left open by the text (reading added)
+
+1. **Isa 62:7 «תְּהִלָּה בָּאָרֶץ»** (Q04; section 8). The record counts the verse under test C by reading «בָּאָרֶץ» as "in the earth", without saying so. "In the land" is also open. The verse lacks «כָּל», and its matrix passage (62:6-9) names no nation as the audience; the nations stand in 62:2 and 62:10-11, in other matrix passages. Rahlfs «ἐπὶ τῆς γῆς» can be read either way. Added to section 8, with the support for each reading. Whether the count stands is entered in the register (rv3-d07-002).
+
+### Other findings (dispute register)
+
+1. **rv3-d07-001. Isa 62:2-3 (Q03) under test B.** «עֲטֶרֶת תִּפְאֶרֶת בְּיַד־יְהוָה» uses a formula word in a construct ("a crown of beauty") with «וְהָיִיתְ», and no verb of YHWH's setting. The study sets aside Isa 60:15, where YHWH sets her «לִגְאוֹן», because the word is not of the formula. The test may not be applied alike (d04 R4).
+2. **rv3-d07-002. Isa 62:7 (Q04) under test C**, with the reading added above.
+3. **rv3-d07-003. Spans in another Unicode order of marks** (with U0055). In each of the seven queue lines, the span (or one part of it) is canonically equal to the edition's text but differ from it in the order of their combining marks. For example, in Isa 62:7 the span has hireq (U+05B4) where the edition has the shin dot (U+05C2) first. A script matching the span to the edition fails on them. The council is asked whether this is a fault of the span.
+
+### Under the later rules
+
+- **Lines that would be held.** Decisions-review2-d07 rule 3 and rule 5 (with decisions-review2-d08 rule 6 (c)) hold a concept link whose count rests on an open reading, or on a widening of the Description that is handed on.
+  - Deut.26.16b and Ezek.16.8a rest on HO-U0340-03, the widening of "his restored people" to the renown set at the covenant and the renown given and lost.
+  - Jer.33.6a rests on HO-U0340-04, whether Jer 33:9 is U0051's only, since «לִּי» may make the renown YHWH's, the case of class 2.
+  - Isa.62.6a rests on the reading added above.
+  - Under the later rules these four lines would carry a hold naming the matter. The lines were sound under the rules in force, so I appended no hold line. Whether such lines are to be held now is asked in rv3-d07-004.
+- **Books.** The study counts passages in Deuteronomy, Isaiah, Jeremiah and Ezekiel, outside the entry's Books (Zephaniah), and does not hand the Books on. Under rule 5 of decisions-review2-d07 the lines stand where the passage meets the Description, and the widening of the Books is brought to the council through this review, **for jim**. Those that meet the Description are Isa 60:9; 62:2-3, 7; Jer 33:9; Ezek 34:29.
+
+### The handed-on matters
+
+HO-U0340-01 to -06 are sound: each gives its passages, options with support and what would settle it. HO-U0340-02 rightly hands on the scope of tests B and C rather than closing it. HO-U0340-04 states the overlap with U0051 well, though its first option ("both readings hold at once") is the study's own reading and the count of Jer 33:9 rests on it. HO-U0340-06 keeps Isa 55:5, 61:11 and Ps 148:14 at the boundary, as the points of the first review require.
+
+### Count
+
+U0340: corrections 0; readings added 1; register entries 3 (rv3-d07-001, -002, -003; -003 is shared with U0055).
+
