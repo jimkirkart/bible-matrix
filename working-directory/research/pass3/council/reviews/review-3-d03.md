@@ -62,3 +62,27 @@ U0846.H01 to H06 are sound and none is repeated here. H01 and H02 state the two 
 
 **Count for U0846:** corrections 0; readings added 1; register entries 1.
 
+## U0119. The high hand: sin in error and sin in defiance
+
+**What I read.** The entry (concept-list.md section 57) and the merged record Num.P3.C.015 (its passage ids and `other_scripture`); the study's record (13 passages counted in Exodus, Numbers, Deuteronomy and Joshua; 10 held at the boundary; the passages read and not counted), notes, nine handed-on matters (H01-H09), and its 21 queue lines (11 concept links, 10 held lines) in 11 books. In the original with their context: Exod 14:8; 21:12-14; Lev 4:1-2, 13, 22, 27; 5:14-19; 22:14; 24:13-16; Num 14:40-44; 15:22-36; 33:3; 35:9-34; Deut 1:43; 4:41-43; 17:8-13; 18:18-22; 19:1-13; 32:27; Josh 20:1-9; 2 Sam 12:9-14; 1 Kgs 2:28-34; Ps 19:13-14; 86:14; 119:21, 51, 69, 78, 85, 122; Eccl 5:3-5; Ezek 45:20; Luke 12:47-48; 23:34; John 9:41; Acts 3:17-23; 17:30-31; 1 Tim 1:12-16; Heb 5:2; 6:4-6; 9:7; 10:26-31. The Greek of Lev 4:2, 13; 5:18; 22:14; Num 15:24-31; 35:11, 15, 23; Deut 4:42; 17:12; 18:20, 22; 19:4; JoshB 20:3-9 (with the absence of 20:4-6); Qoh 5:5; Ps 18:14 Rahlfs; and the period writings of O10 (2 Macc 14:3; PsSol 3:8; Tob 3:3; Sir 23:2-3; 1 Macc 13:39), in CCAT; Targum Onkelos on Num 15:30 (library); the SBLGNT apparatus for Luke 23:34. The Pass 3 link records of Numbers, Deuteronomy, Joshua, 1 Kings and Hebrews at every link the record names. The signatures of the facts used, counted by analyst.
+
+**Checks.** Every Hebrew and Greek New Testament span of the record stands in plain.md as quoted, with the Ketiv of 2 Sam 12:9 «בעינו» written and its Qere marked (d07 R5); every Greek Old Testament and period-writing quotation stands in CCAT as quoted, and the Aramaic in the library's Onkelos. The statement that the entry misdescribes the merged record is true (Num.P3.C.015 lists «Lev 4:2» and «Lev 5:15-18»), and it is handed on (H02), not corrected in the list. Every link the record names exists; the Pass 3 states it gives agree with the records (Num.15.32a>L1 corrected to "application of a law"; Josh.P3.link.a15 added as explicit citation; Josh.20.1b>L0-L2 completed; Deut.4.41a>L0 and Deut.19.1b>L0-L1 with no Pass 3 record, as it says). Direction between the overlapping books of the law and Joshua is given on bases from the texts (Exod 21:13 a promise, Num 35:10 a command for the crossing, Deut 4:41 Moses' act, Josh 20:2 «בְּיַד־מֹשֶׁה»), as decisions-review1-d07 R2 allows. The outside readings (Onkelos, Mishnah Keritot) are held in the library, tested against the wording and kept as outside readings; what the library lacks (Makkot; the Qumran rules) is marked "citation needed" with no claim. Its tests are applied alike: passages that mark one kind only go with H02, set apart where the entry places them and held where it does not; passages in the Includes that fail in their own words (Num 15:32-36) are held, not dropped (decisions-review2-d08 rule 6 (a)); passages outside the Books that meet the Description in their own words are linked and the Books handed on (d07 rule 5 of review 2). The one fact below ten analysts without an A11 signature (1 Kings, at nine) was verified and signed once; Ecclesiastes, at six, had already been signed by A11 as s-U0107 and was rightly not signed again.
+
+### Plainly wrong (corrected)
+
+None.
+
+### Left open by the text (readings added)
+
+None. The record's seven divergent readings cover what I found open.
+
+### Other findings (dispute register)
+
+None.
+
+### The study's handed-on matters
+
+H01-H09 are sound and none is repeated here. H02 rightly joins the bound of one-kind passages to the entry's misstatement about Lev 4-5, and gives three options with their support. H03 to H06 each state a reading the text leaves open, with the wording for each. H07 (the overlap with U0174) is sound: the two Descriptions share the second half, and the list records no containment. H08 (2 Sam 12:9 and Num 15:31) rightly offers the link as an option only and queues nothing; a reader should note that Ps 119:21 «גָּעַרְתָּ זֵדִים אֲרוּרִים הַשֹּׁגִים מִמִּצְוֺתֶיךָ», which the record lists among the uses of שׁגה that do not set two kinds apart, joins the arrogant and the verb of erring in one verse; this bears on H09 (the sense of the two kinds) and on the word study of שׁגה, and is not a finding against the study.
+
+**Count for U0119:** corrections 0; readings added 0; register entries 0.
+
