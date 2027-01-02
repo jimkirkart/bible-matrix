@@ -57,7 +57,7 @@ Each entry gives the passage, the words of the oath, and what is sworn. Within e
 | Deut 6:10 | «אֶל־הָאָרֶץ אֲשֶׁר נִשְׁבַּע לַאֲבֹתֶיךָ לְאַבְרָהָם לְיִצְחָק וּלְיַעֲקֹב» | The land with cities not built by them. |
 | Deut 6:18 | «אֶת־הָאָרֶץ הַטֹּבָה אֲשֶׁר־נִשְׁבַּע יְהוָה לַאֲבֹתֶיךָ» | The good land, possessed by doing what is right. |
 | Deut 6:23 | «לָתֶת לָנוּ אֶת־הָאָרֶץ אֲשֶׁר נִשְׁבַּע לַאֲבֹתֵינוּ» | The exodus was for bringing them into the sworn land. |
-| Deut 7:8 | «וּמִשָּׁמְרוֹ אֶת־הַשְּׁבֻעָה אֲשֶׁר נִשְׁבַּע לַאֲבֹתֵיכֶם הוֹצִיא יְהוָה אֶתְכֶם» | The oath as the ground of the exodus, beside YHWH's love: he brought them out because he keeps the oath. |
+| Deut 7:8 | «וּמִשָּׁמְרוּ אֶת־הַשְּׁבֻעָה אֲשֶׁר נִשְׁבַּע לַאֲבֹתֵיכֶם הוֹצִיא יְהוָה אֶתְכֶם» | The oath as the ground of the exodus, beside YHWH's love: he brought them out because he keeps the oath. |
 | Deut 7:12 | «אֶת־הַבְּרִית וְאֶת־הַחֶסֶד אֲשֶׁר נִשְׁבַּע לַאֲבֹתֶיךָ» | Covenant and kindness sworn; kept "because you hear these judgments". |
 | Deut 7:13 | «עַל הָאֲדָמָה אֲשֶׁר־נִשְׁבַּע לַאֲבֹתֶיךָ לָתֶת לָךְ» | Blessing of the womb and the ground, on the sworn land. |
 | Deut 8:1 | «וּבָאתֶם וִירִשְׁתֶּם אֶת־הָאָרֶץ אֲשֶׁר־נִשְׁבַּע יְהוָה לַאֲבֹתֵיכֶם» | Possession of the sworn land, with keeping the command. |
@@ -105,7 +105,7 @@ Each entry gives the passage, the words of the oath, and what is sworn. Within e
 | Ps 95:11 (position 4) | «אֲשֶׁר־נִשְׁבַּעְתִּי בְאַפִּי אִם־יְבֹאוּן אֶל־מְנוּחָתִי» | "I swore in my anger", of the generation of Massah and Meribah (95:8-10). The psalm's place in the order is the open-ended collection; its account is of Num 14. |
 | Num 14:21 | «וְאוּלָם חַי־אָנִי וְיִמָּלֵא כְבוֹד־יְהוָה אֶת־כָּל־הָאָרֶץ» | The oath formula, first in Scripture, given as the pardon is granted (14:20): the pardon and the oath of exclusion stand together. |
 | Num 14:23 | see A1 | |
-| Num 14:28 | «חַי־אָנִי נְאֻם־יְהוָה אִם־לֹא כַּאֲשֶׁר דִּבַּרְתֶּם בְּאָזְנַי כֵּן אֶעֱשֶׂה לָכֶם» | Their own words made their sentence. |
+| Num 14:28 | «חַי־אָנִי נְאֻם־יְהוָה אִם־לֹא כַּאֲשֶׁר דִּבַּרְתֶּם בְּאָזְנָי כֵּן אֶעֱשֶׂה לָכֶם» | Their own words made their sentence. |
 | Num 14:30 | «אֶל־הָאָרֶץ אֲשֶׁר נָשָׂאתִי אֶת־יָדִי לְשַׁכֵּן אֶתְכֶם בָּהּ» | The land sworn by the lifted hand, from which they are shut out, except Caleb and Joshua. |
 | Num 32:10 | «וַיִּחַר־אַף יְהוָה בַּיּוֹם הַהוּא וַיִּשָּׁבַע לֵאמֹר» | Moses recalls the oath to warn Reuben and Gad. |
 | Num 32:11 | see A1 | |
@@ -223,7 +223,7 @@ What the text shows by these oaths: an oath sworn by God's name binds beyond the
 | Heb 6:15 | «καὶ οὕτως μακροθυμήσας ἐπέτυχεν τῆς ἐπαγγελίας» | Abraham, having waited, obtained what was sworn. |
 | Heb 6:18 | «ἵνα διὰ δύο πραγμάτων ἀμεταθέτων, ἐν οἷς ἀδύνατον ψεύσασθαι θεόν» | The two unchangeable things: the promise and the oath. |
 | Heb 7:22 | «κατὰ τοσοῦτο κρείττονος διαθήκης γέγονεν ἔγγυος Ἰησοῦς» | Because he was made priest with the oath, Jesus is surety of a better covenant. |
-| Phil 2:10, 11 | «ἵνα ἐν τῷ ὀνόματι Ἰησοῦ πᾶν γόνυ κάμψῃ ... καὶ πᾶσα γλῶσσα ἐξομολογήσηται ὅτι κύριος Ἰησοῦς Χριστός» | The content of the oath of Isa 45:23 in the Greek words, said of the name given to Jesus, "to the glory of God the Father". No oath word; the words are those of the sworn verse. |
+| Phil 2:10, 11 | «ἵνα ἐν τῷ ὀνόματι Ἰησοῦ πᾶν γόνυ κάμψῃ ... καὶ πᾶσα γλῶσσα ἐξομολογήσηται ὅτι κύριος Ἰησοῦς Χριστὸς» | The content of the oath of Isa 45:23 in the Greek words, said of the name given to Jesus, "to the glory of God the Father". No oath word; the words are those of the sworn verse. |
 
 ## 6. Passages read and excluded
 
@@ -286,7 +286,7 @@ Not in the library, no claim made: the Targums on Gen 22:16 and Amos 8:7 (citati
 
 **D3. Amos 8:7, "by the pride of Jacob" (open).** «בִּגְאוֹן יַעֲקֹב» is either YHWH himself as Jacob's glory (as 1 Sam 15:29 «נֵצַח יִשְׂרָאֵל»; compare Ps 47:5 «גְּאוֹן יַעֲקֹב אֲשֶׁר־אָהֵב», the inheritance he loves), or Jacob's pride that YHWH abhors (Amos 6:8 «מְתָאֵב אָנֹכִי אֶת־גְּאוֹן יַעֲקֹב»), sworn by in irony as the thing as fixed as he himself. Greek «καθ’ ὑπερηφανίας Ιακωβ» takes the second. The text does not decide.
 
-**D4. The sworn curse of the covenant: God's oath or the people's? (open; handed on, HO-U0027-04).** Deut 29:11 «וּבְאָלָתוֹ אֲשֶׁר יְהוָה אֱלֹהֶיךָ כֹּרֵת עִמְּךָ הַיּוֹם» and 29:13 «אָנֹכִי כֹּרֵת אֶת־הַבְּרִית הַזֹּאת וְאֶת־הָאָלָה הַזֹּאת»; 29:18-20 and 30:7 (the curses); Dan 9:11 «וַתִּתַּךְ עָלֵינוּ הָאָלָה וְהַשְּׁבֻעָה אֲשֶׁר כְּתוּבָה בְּתוֹרַת מֹשֶׁה». Reading one: the sworn curse is the people's self-imprecation on entering the covenant (Neh 10:30 «בָּאִים בְּאָלָה וּבִשְׁבוּעָה»), which YHWH enforces; not God's oath. Reading two: YHWH's own sworn sanction, "his oath" which he cuts; Judg 2:15 says of the evils of the days of the judges «כַּאֲשֶׁר נִשְׁבַּע יְהוָה לָהֶם». The seven verses are left undetermined and not counted.
+**D4. The sworn curse of the covenant: God's oath or the people's? (open; handed on, HO-U0027-04).** Deut 29:11 «וּבְאָלָתוֹ אֲשֶׁר יְהוָה אֱלֹהֶיךָ כֹּרֵת עִמְּךָ הַיּוֹם» and 29:13 «אָנֹכִי כֹּרֵת אֶת־הַבְּרִית הַזֹּאת וְאֶת־הָאָלָה הַזֹּאת»; 29:18-20 and 30:7 (the curses); Dan 9:11 «וַתִּתַּךְ עָלֵינוּ הָאָלָה וְהַשְּׁבֻעָה אֲשֶׁר כְּתוּבָה בְּתוֹרַת מֹשֶׁה». Reading one: the sworn curse is the people's self-imprecation on entering the covenant (Neh 10:30 «וּבָאִים בְּאָלָה וּבִשְׁבוּעָה»), which YHWH enforces; not God's oath. Reading two: YHWH's own sworn sanction, "his oath" which he cuts; Judg 2:15 says of the evils of the days of the judges «כַּאֲשֶׁר נִשְׁבַּע יְהוָה לָהֶם». The seven verses are left undetermined and not counted.
 
 **D5. The oath formula without an oath word (open).** Isa 5:9 «בְּאָזְנָי יְהוָה צְבָאוֹת אִם־לֹא בָּתִּים רַבִּים לְשַׁמָּה יִהְיוּ» and Isa 22:14 «וְנִגְלָה בְאָזְנָי יְהוָה צְבָאוֹת אִם־יְכֻפַּר הֶעָוֺן הַזֶּה לָכֶם עַד־תְּמֻתוּן» have the form of God's oath (compare 1 Sam 3:14 «נִשְׁבַּעְתִּי ... אִם־יִתְכַּפֵּר עֲוֺן»), but no oath word, and the Greek renders neither as an oath. Jer 49:20 and 50:45 («אִם־לֹא יִסְחָבוּם») stand in "the counsel of YHWH" and may be oath or emphasis. Jer 15:11 «אָמַר יְהוָה אִם־לֹא שרותך לְטוֹב» is obscure in the Hebrew and read differently in the Greek. Left undetermined and not counted. Num 14:35, Ezek 36:5 and 38:19, where the context is an oath and the Greek has the oath particle, are counted in group C.
 
@@ -325,7 +325,7 @@ Not in the library, no claim made: the Targums on Gen 22:16 and Amos 8:7 (citati
 | Q9 | Ezek.47.13a (ezekiel) | broken target | repair L0 → Ezek 20:42 (Ezek.20.39b) |
 | Q10 | Ezek.36.5a (ezekiel) | broken target | repair L0 → Ezek 35:10 (Ezek.35.10a) |
 | Q11 | Ezek.44.10a (ezekiel) | broken target | repair L0 → Num 18:3-4 (Num.18.1a) |
-| Q12 | Ps.89.2a (psalms) | 89:4-5 «נִשְׁבַּעְתִּי לְדָוִד ... עַד־עוֹלָם אָכִין זַרְעֶךָ וּבָנִיתִי ... כִּסְאֲךָ» takes up 2 Sam 7:12-13 «וַהֲקִימֹתִי אֶת־זַרְעֲךָ ... וְכֹנַנְתִּי אֶת־כִּסֵּא מַמְלַכְתּוֹ עַד־עוֹלָם»; no link | add → 2 Sam 7:12-13 (2Sam.7.12a), allusion; direction judged from the text, since the two overlap: Ps 89:20 recounts the word spoken "in a vision" (2 Sam 7:17 «כְּכֹל הַחִזָּיוֹן הַזֶּה») |
+| Q12 | Ps.89.2a (psalms) | 89:4-5 «נִשְׁבַּעְתִּי לְדָוִד ... עַד־עוֹלָם אָכִין זַרְעֶךָ וּבָנִיתִי ... כִּסְאֲךָ» takes up 2 Sam 7:12-13 «וַהֲקִימֹתִי אֶת־זַרְעֲךָ ... וְכֹנַנְתִּי אֶת־כִּסֵּא מַמְלַכְתּוֹ עַד־עוֹלָם»; no link | add → 2 Sam 7:12-13 (2Sam.7.12a), allusion; direction judged from the text, since the two overlap: Ps 89:20 recounts the word spoken "in a vision" (2 Sam 7:17 «וּכְכֹל הַחִזָּיוֹן הַזֶּה») |
 | Q13 | Rom.14.10a (romans) | L0 → Isa 45:23 holds; the note should record that «Ζῶ ἐγώ, λέγει κύριος» renders the «בִּי נִשְׁבַּעְתִּי» of 45:23 by the oath formula (Greek Isa 49:18; Num 14:28) | add to the note of L0 |
 
 Links tested and kept: Exod.32.11b>L0 → Gen 22:16 (quotation); Mic.7.18a>L2 → Gen 22:16; Isa.45.20a>L3 → Gen 22:15-16; Deut.32.40a>L0, L1 (oath formula, lifted hand); Neh.9.12a>L5 → Exod 6:8; Heb.3.7a, Heb.4.1b → Ps 95; Heb.6.13b>L0 → Gen 22:16-17; Heb.7.20a>L0 → Ps 110:4; Acts.2.29a>L0 → Ps 132:11; Luke.1.67a → Gen 22:16; 26:3; Ps.132.11a → Ps 89:4; 1Chr.16.14a and Ps.105.7a → Gen 26:3; 2Sam.3.6a; 1Sam.3.11a → 1 Sam 2:30.
@@ -337,6 +337,7 @@ Observations, not links: Ps 110:4 «וְלֹא יִנָּחֵם» with Num 23:19
 - Contains (as the list has it, supported): U0014 (the promise to the fathers, sworn), U0063 (the oath and the death of the wilderness generation).
 - Related, what is sworn: U0025 (David), U0097 (the priest after Melchizedek), U0305 (Ezek 16:8, the oath of marriage), U0015 and U0017 (seed, blessing of the nations, Gen 22:17-18).
 - Related: U0013 (covenant and oath joined, Deut 4:31; 7:12; 8:18; Ps 89:4; 105:8-10; Luke 1:72-73; Heb 7:20-22); U0023 (remembering the covenant and the oath, Exod 32:13; Luke 1:72-73); U0177 (men's oaths by God); U0116 (the sworn curse, D4); U0313 (Amos 8:7 "I will never forget"); U0216, U0229 (the objects of Amos's oaths); U0051 (the name sworn by, Jer 44:26).
+- Related, what the oath shows of God: U0197 (YHWH's regret, and his not relenting: Ps 110:4 «נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם» and Heb 7:21 share its words with 1 Sam 15:29 «לֹא יְשַׁקֵּר וְלֹא יִנָּחֵם»); U0512 (YHWH's unchangeableness: Heb 6:17-18, «τὸ ἀμετάθετον τῆς βουλῆς αὐτοῦ»); U0185 (YHWH relents of the evil: Exod 32:13-14, where the oath pleaded is followed by «וַיִּנָּחֶם יְהוָה עַל־הָרָעָה»); U0519 (God who keeps covenant and steadfast love: Deut 7:8-9, 12; Mic 7:20). These are recorded as relations; no concept is missing from the list for them.
 
 ## 14. The plainest passages
 

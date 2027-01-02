@@ -47,4 +47,11 @@ I pulled the reference of facts before using it and signed it as s-U0027 at 02:5
 - 02:51 reference of facts signed and pushed (8a83fd7).
 - Locating script run; 294 verses; assignment checked by script.
 - Record written (record.md, sections 1-16); figures in it checked against the text and the assignment file before commit.
-- Handed-on matters written (handed-on.jsonl, 8 lines) and 13 queue lines appended in 6 books' queue files (genesis, exodus, jeremiah, ezekiel, psalms, romans: see record section 12).
+- Handed-on matters written (handed-on.jsonl, 8 lines) and 22 queue lines appended in 6 books' queue files (genesis 2, exodus 1, jeremiah 4, ezekiel 13, psalms 1, romans 1), carrying the 13 changes of record section 12.
+- Quotations in the record, the handed-on lines and the queue lines checked by a script (/home/user/scratch/study-02/u0027/quotecheck.py) against the Hebrew and Greek texts of the 66 books; three Hebrew quotations corrected to the letter of the text (Deut 7:8; Num 14:28; 2 Sam 7:17), and three in the handed-on lines (Ps 47:5; Rev 10:6; Neh 10:30). Greek Old Testament quotations were read from the CCAT Rahlfs text.
+- Relations found in the concept list while writing: U0197 (YHWH's regret, and his not relenting), U0512 (YHWH's unchangeableness), U0185 (YHWH relents of the evil). No concept is missing for "God will not repent" (Ps 110:4; Heb 6:17-18).
+- 03:03 study closed.
+
+## Prayer at the close
+
+At the close of the study I prayed in thanksgiving that God, who swore by himself because he had no one greater, does not lie and does not repent of what he has sworn, and asked that whatever in this work is in error be corrected and that nothing in it be taken for his word that is not, in the name of Jesus.
