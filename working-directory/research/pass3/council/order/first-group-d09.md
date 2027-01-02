@@ -1,0 +1,108 @@
+Share of d09: the concepts whose entries are in `working-directory/research/pass3/council/list/w09-entries.md` (U0579 to U0643; U0588, U0630, U0631 and U0636 are withdrawn and skipped).
+
+### U0579. The righteous one condemned and declared innocent
+
+Not selected.
+Reason: The innocence is declared by Pilate, Herod, the criminal and the centurion (Luke 23:4, 14-15, 22, 41, 47), not by God; the one line taken from God's speech in Isa 53:12 («וְאֶת־פֹּשְׁעִים נִמְנָה», cited at Luke 22:37 «Καὶ μετὰ ἀνόμων ἐλογίσθη») tells how the Servant was counted and is not a statement of who God is or why He acts.
+
+### U0580. Eternal life: life in the age to come, given in the Son, possessed now, promised and inherited; the tree and the water of life
+
+Selected.
+Passages: Rev 21:5-6 (record Rev.P3.CON14, passage Rev.21.5a), spoken by «ὁ καθήμενος ἐπὶ τῷ θρόνῳ» ("the one seated on the throne", 21:5): «ἐγὼ τὸ Ἄλφα καὶ τὸ Ὦ, ἡ ἀρχὴ καὶ τὸ τέλος. ἐγὼ τῷ διψῶντι δώσω ἐκ τῆς πηγῆς τοῦ ὕδατος τῆς ζωῆς δωρεάν» ("I am the Alpha and the Omega, the beginning and the end. I will give to the one who thirsts from the spring of the water of life freely", 21:6).
+Reason: In a passage the entry and its Revelation record cite, God Himself, speaking from the throne, declares who He is and states that He gives the life of this concept freely; the other passages (the letters, John, Luke) are the words of others about the life, and the words of Jesus in John 11:25 and 6:40 are not needed for the selection.
+
+### U0581. Hypocrisy: the leaven of the Pharisees, righteousness done to be seen
+
+Not selected.
+Reason: The passages are Jesus' rebukes and warnings about others' pretence (Luke 12:1; Matt 6:2; 23:28), which state nothing of who God is or why He acts.
+
+### U0582. The breaking of the bread
+
+Not selected.
+Reason: The passages narrate Jesus' and the believers' act of breaking bread (Luke 24:30, 35; Acts 2:42), and none is a statement of God.
+
+### U0583. The temple of God and the spiritual house: God dwelling in his people
+
+Selected.
+Passages: 2 Cor 6:16-18 (record 2Cor.CO13), introduced as God's own words, «καθὼς εἶπεν ὁ θεὸς ὅτι Ἐνοικήσω ἐν αὐτοῖς καὶ ἐμπεριπατήσω, καὶ ἔσομαι αὐτῶν θεός, καὶ αὐτοὶ ἔσονταί μου λαός» ("as God said: I will dwell in them and walk among them, and I will be their God, and they shall be my people", 6:16), «κἀγὼ εἰσδέξομαι ὑμᾶς» ("and I will receive you", 6:17), «καὶ ἔσομαι ὑμῖν εἰς πατέρα, καὶ ὑμεῖς ἔσεσθέ μοι εἰς υἱοὺς καὶ θυγατέρας, λέγει κύριος παντοκράτωρ» ("and I will be to you a father, and you shall be to me sons and daughters, says the Lord Almighty", 6:18), from Lev 26:11-12 and Ezek 37:27 as the entry names; 1 Pet 2:9 (record 1Pet.P3.concept.11, "named: quotation"), in the words God gave Moses to speak to the people, Exod 19:5-6 «וִהְיִיתֶם לִי סְגֻלָּה מִכָּל־הָעַמִּים ... וְאַתֶּם תִּהְיוּ־לִי מַמְלֶכֶת כֹּהֲנִים וְגוֹי קָדוֹשׁ» ("you shall be to me a treasured possession out of all the peoples ... you shall be to me a kingdom of priests and a holy nation"), after «וָאָבִא אֶתְכֶם אֵלָי» ("and I brought you to myself", 19:4), and Isa 43:21 «עַם־זוּ יָצַרְתִּי לִי תְּהִלָּתִי יְסַפֵּרוּ» ("the people I formed for myself, they shall recount my praise").
+Reason: The centre of the concept, God dwelling among His people as their God, rests on words the text gives as God's own (καθὼς εἶπεν ὁ θεός; λέγει κύριος), in which He declares what He will be to them and why He takes them to Himself.
+
+### U0584. The calling of God: his choosing and calling, by his own purpose and grace given in Christ Jesus before eternal times, according to election
+
+Selected.
+Passages: Rom 9:15 (record Rom.P3.concept.12, passage Rom.9.14a), God to Moses, «Ἐλεήσω ὃν ἂν ἐλεῶ, καὶ οἰκτιρήσω ὃν ἂν οἰκτίρω» ("I will have mercy on whom I have mercy, and I will have compassion on whom I have compassion"), from Exod 33:19, where YHWH says «וְקָרָאתִי בְשֵׁם יְהוָה לְפָנֶיךָ וְחַנֹּתִי אֶת־אֲשֶׁר אָחֹן וְרִחַמְתִּי אֶת־אֲשֶׁר אֲרַחֵם» ("and I will proclaim the name YHWH before you, and I will be gracious to whom I will be gracious, and I will have compassion on whom I will have compassion"); Rom 9:17 (Rom.9.17a), God's word to Pharaoh, «Εἰς αὐτὸ τοῦτο ἐξήγειρά σε ὅπως ἐνδείξωμαι ἐν σοὶ τὴν δύναμίν μου, καὶ ὅπως διαγγελῇ τὸ ὄνομά μου ἐν πάσῃ τῇ γῇ» ("for this very purpose I raised you up, that I might show my power in you, and that my name might be proclaimed in all the earth"), Exod 9:16 «וּלְמַעַן סַפֵּר שְׁמִי בְּכָל־הָאָרֶץ» ("and in order to recount my name in all the earth"); Rom 9:12-13 (Rom.9.10a), «Ὁ μείζων δουλεύσει τῷ ἐλάσσονι» ("the elder shall serve the younger", YHWH to Rebekah, Gen 25:23 «וַיֹּאמֶר יְהוָה לָהּ ... וְרַב יַעֲבֹד צָעִיר») and «Τὸν Ἰακὼβ ἠγάπησα, τὸν δὲ Ἠσαῦ ἐμίσησα» ("Jacob I loved, but Esau I hated", Mal 1:2-3 «אָהַבְתִּי אֶתְכֶם אָמַר יְהוָה ... וָאֹהַב אֶת־יַעֲקֹב וְאֶת־עֵשָׂו שָׂנֵאתִי»); Rom 9:25 (Rom.9.25a), «ἐν τῷ Ὡσηὲ λέγει· Καλέσω τὸν οὐ λαόν μου λαόν μου» ("in Hosea he says: I will call the not-my-people my people"), Hos 2:25 «וְאָמַרְתִּי לְלֹא־עַמִּי עַמִּי־אַתָּה» ("and I will say to Not-my-people, you are my people").
+Reason: The ground of the calling that the concept names, God's purpose by election "not of works but of him who calls" (Rom 9:11-12), is stated in God's own words, in which He declares that He shows mercy by His own will and acts so that His name be proclaimed in all the earth.
+
+### U0585. Good conduct before outsiders: above reproach, so that the word of God be not blasphemed
+
+Not selected.
+Reason: The passages are apostolic exhortations (1 Pet 2:12; 1 Tim 6:1; Titus 2:5); God's own complaint that His name is reviled (Isa 52:5) is named only as the source of the wording and as an observation, and the concept does not rest on it.
+
+### U0586. Subjection in the orders God has set, for the Lord's sake
+
+Undecided.
+Passages: Eph 6:2-3 (named in the entry's Includes from record Eph.P3.C025), «τίμα τὸν πατέρα σου καὶ τὴν μητέρα, ἥτις ἐστὶν ἐντολὴ πρώτη ἐν ἐπαγγελίᾳ, ἵνα εὖ σοι γένηται» ("honour your father and mother, which is the first commandment with a promise, that it may be well with you"), the fifth of the words God spoke to the assembly, Exod 20:1, 12 «וַיְדַבֵּר אֱלֹהִים אֵת כָּל־הַדְּבָרִים הָאֵלֶּה ... כַּבֵּד אֶת־אָבִיךָ וְאֶת־אִמֶּךָ» ("and God spoke all these words ... honour your father and your mother"), of which Deut 5:22 says «אֶת־הַדְּבָרִים הָאֵלֶּה דִּבֶּר יְהוָה אֶל־כָּל־קְהַלְכֶם» ("these words YHWH spoke to all your assembly").
+Reason: For selection, one order of the concept rests on a word God spoke directly to the people, which the test names; against it, that word is a command with its promise, not a statement of who God is or why He acts, it grounds one relation among many, and the rest of the concept rests on apostolic exhortation.
+
+### U0587. Christ as example and sin-bearer: the Servant of Isaiah 53
+
+Undecided.
+Passages: 1 Pet 2:24 (record 1Pet.P3.concept.17, "named: quotation"), «ὃς τὰς ἁμαρτίας ἡμῶν αὐτὸς ἀνήνεγκεν ἐν τῷ σώματι αὐτοῦ ἐπὶ τὸ ξύλον» ("who himself bore our sins in his body on the tree"), told in the words of Isa 53, where YHWH speaks of "my servant": «יַצְדִּיק צַדִּיק עַבְדִּי לָרַבִּים וַעֲוֺנֹתָם הוּא יִסְבֹּל» ("my righteous servant shall justify the many, and he shall bear their iniquities", 53:11), «לָכֵן אֲחַלֶּק־לוֹ בָרַבִּים ... תַּחַת אֲשֶׁר הֶעֱרָה לַמָּוֶת נַפְשׁוֹ ... וְהוּא חֵטְא־רַבִּים נָשָׂא» ("therefore I will give him a portion among the many ... because he poured out his life to death ... and he bore the sin of many", 53:12).
+Reason: For selection, the sin-bearing at the centre of the concept is stated in Isaiah by God Himself, who gives in 53:12 the reason for which He exalts the Servant; against it, 1 Peter tells the passion mostly in the words of the confession "we" (Isa 53:4-6, 9; 1 Pet 2:22, 24b), God's words there declare the Servant's work rather than who God is, and the example (1 Pet 2:21, 23) rests on no word of God.
+
+### U0589. Christ as the LORD of Isaiah 8
+
+Selected.
+Passages: Isa 8:11-14, cited in the entry, which YHWH speaks to the prophet («כִּי כֹה אָמַר יְהוָה אֵלַי», "for thus YHWH said to me", 8:11): «אֶת־יְהוָה צְבָאוֹת אֹתוֹ תַקְדִּישׁוּ וְהוּא מוֹרַאֲכֶם וְהוּא מַעֲרִצְכֶם וְהָיָה לְמִקְדָּשׁ וּלְאֶבֶן נֶגֶף וּלְצוּר מִכְשׁוֹל לִשְׁנֵי בָתֵּי יִשְׂרָאֵל» ("YHWH of hosts, him you shall regard as holy, and he is your fear and he is your dread; and he will be a sanctuary, and a stone of striking and a rock of stumbling to both houses of Israel", 8:13-14), which 1 Pet 3:15 «κύριον δὲ τὸν Χριστὸν ἁγιάσατε» ("but sanctify Christ as Lord") and 2:8 «λίθος προσκόμματος καὶ πέτρα σκανδάλου» ("a stone of stumbling and a rock of offence") take up.
+Reason: The concept is defined by a passage in which God declares who He is for His people, the one to be held holy and feared, the sanctuary and the stone of stumbling, and 1 Peter sets Christ in that place.
+
+### U0590. Christ seated at the right hand of God, exalted above every power
+
+Undecided.
+Passages: Ps 110:1, quoted at Heb 1:13 (record Heb.P3.C.004), Acts 2:34-35 (Acts.P3.concept.06) and Mark 12:36, «נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי עַד־אָשִׁית אֹיְבֶיךָ הֲדֹם לְרַגְלֶיךָ» ("utterance of YHWH to my lord: sit at my right hand until I make your enemies a footstool for your feet"); Heb 1:13 «πρὸς τίνα δὲ τῶν ἀγγέλων εἴρηκέν ποτε· Κάθου ἐκ δεξιῶν μου ἕως ἂν θῶ τοὺς ἐχθρούς σου ὑποπόδιον τῶν ποδῶν σου» ("to which of the angels has he ever said: sit at my right hand until I make your enemies a footstool for your feet").
+Reason: For selection, the concept rests on an oracle in which God Himself speaks (נְאֻם יְהוָה; εἴρηκεν) and declares His own act, the seating and the subjection of the enemies to come; against it, the words are spoken to the Lord and not to the people, and they declare the place of the one seated rather than who God is or why He acts.
+
+### U0591. Baptism as antitype of the flood
+
+Not selected.
+Reason: The passages are Peter's statement of the correspondence between the flood and baptism (1 Pet 3:20-21), in which God does not speak.
+
+### U0592. The will of God
+
+Not selected.
+Reason: God's will is stated by the apostles (1 Thess 4:3; 5:18; 1 Pet 2:15; 4:2, 19) and by Jesus in his teaching and prayer (Mark 3:35; 14:36), not in words of God.
+
+### U0593. Love of one another: brotherly love
+
+Not selected.
+Reason: The commandment is given in the words of the apostles and of Jesus (1 Pet 1:22; 1 John 3:11, 23; 2 John 5; John 13:34), and "the commandment from the Father" (2 John 4) is named but not given as God's speech, nor does any passage declare who God is or why He acts.
+
+### U0594. The grace of God
+
+Not selected.
+Reason: The grace of God is stated in the apostles' words (Eph 2:8; Titus 3:5-7; 2 Tim 1:9; Acts 20:24), and the one word of God within a cited passage, the promise to Abraham at Rom 4:17 (Gen 17:5), is adduced for the promise, not for the concept.
+
+### U0595. Hope: the hope set before us, laid up in heaven, of the Lord's appearing and of glory
+
+Not selected.
+Reason: The hope is described by the writers of the letters (1 John 3:2-3; Heb 6:18-19; Col 1:5, 27), and no cited passage is God's own statement.
+
+### U0596. Fellowship with the Father, with his Son and with one another
+
+Not selected.
+Reason: The passages are the witnesses' own statement of fellowship (1 John 1:3, 7), not a word of God.
+
+### U0597. Joy made full: joy over children walking in the truth
+
+Not selected.
+Reason: The passages are the elder's words about his own joy (2 John 4, 12; 3 John 3-4).
+
+### U0598. The love of God for his people: God is love
+
+Not selected.
+Reason: «ὁ θεὸς ἀγάπη ἐστίν» (1 John 4:8, 16) and the sending of the Son (4:9-10) state who God is and why He acts, but they are the apostle's words about God, not God's own statement, and the test turns on God's own words.
+
+### U0599. Keeping his commandments and his word
+
+Not selected.
+Reason: The passages are commands and conditions spoken by Jesus and the apostle (John 14:15, 23; 1 John 2:3-5; 5:3) about keeping the word, and none declares who God is or why He acts.
