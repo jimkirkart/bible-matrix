@@ -119,3 +119,119 @@ Reason: Several of its passages rest on first-group concepts: the Spirit on the 
 Dependence: strong.
 On: U0590 Christ seated at the right hand of God, exalted above every power.
 Reason: Acts declares the outpouring as the act of the exalted Jesus: "being by the right hand of God exalted, and having received of the Father the promise of the Holy Spirit, he hath shed forth this" (Acts 2:33-36), so the central New Testament passage cannot be read without Christ seated at God's right hand; Joel's promise (Joel 3:1-2) can be read alone.
+
+### U0365. The servant of YHWH
+
+Dependence: strong.
+On: U0371 Light and darkness; U0013 The covenant (בְּרִית): YHWH binds himself by covenant; U0712 The beloved Son, named by the Father; U0606 Christ's giving of himself for us and for our sins.
+Reason: The servant's commission, "a covenant of the people, a light of the nations" (Isa 42:6; 49:6, 8), is held in U0371 and U0013; the words of Isa 42:1 are the Father's naming of the Son (Matt 3:17; 12:18; 2 Pet 1:17 with Isa 42:1); and the servant who bears the sin of many (Isa 53:10-12) is taken up in the ransom for many (Mark 10:45), so the central passages cannot be read without those concepts.
+
+### U0367. The arm of YHWH
+
+Dependence: strong.
+On: U0366 YHWH the Redeemer; U0005 The sea, Leviathan and the powers God masters; U0055 Redemption: bringing out of Egypt, the house of slaves; U0103 The shepherd and the flock.
+Reason: The central passages join the arm to YHWH's redeeming, "YHWH hath made bare his holy arm ... he hath redeemed Jerusalem" (Isa 52:9-10), to the cutting of Rahab and the drying of the sea (51:9-10), to the arm that led Moses through the deep (63:12), and to the shepherd who gathers the lambs in his arm (40:10-11).
+
+### U0368. The comfort of Zion
+
+Dependence: strong.
+On: U0366 YHWH the Redeemer; U0279 YHWH's compassion (רחם) on his people.
+Reason: Isaiah sets the comfort in parallel with redemption and compassion in the same verses: "YHWH hath comforted his people, he hath redeemed Jerusalem" (52:9) and "YHWH hath comforted his people, and will have mercy (ירחם) upon his afflicted" (49:13), with the mother's compassion that follows (49:15; 66:13).
+
+### U0369. The mountain of YHWH's house, ploughed and exalted
+
+Dependence: partial.
+On: U0093 YHWH reigns.
+Reason: The exalted mountain is the place where "YHWH shall reign over them in Mount Zion from henceforth, even for ever" (Mic 4:7); the turn from the ploughed hill to the mountain established (3:12; 4:1-2) can be read without it.
+
+### U0370. Zion in labour: exile as birth-pangs that end in redemption and birth
+
+Dependence: partial.
+On: U0366 YHWH the Redeemer; U0096 YHWH's anointed king of David's line.
+Reason: Zion's labour ends "there shall YHWH redeem thee" (Mic 4:10), and the time until "she which travaileth hath brought forth" (5:2) is joined to the ruler from Bethlehem (5:1, 3); the image of labour itself can be read without them.
+
+### U0372. YHWH's army that does his word
+
+Dependence: none.
+Reason: The locust host sent and led by YHWH's voice on his day and then removed (Joel 1:4-6; 2:2-11, 20, 25) is read within the day of YHWH, which is not a first-group concept.
+
+### U0373. Signs in heaven and on earth before the day
+
+Dependence: none.
+Reason: The wonders of blood, fire and darkened lights (Joel 2:10; 3:3-4; 4:15) belong to the day of YHWH and are read from it, not from a first-group concept.
+
+### U0374. Judgment as the undoing of creation
+
+Dependence: strong.
+On: U0353 Creation and new creation; U0001 God the Maker of heaven and earth, of the sea and the dry land.
+Reason: The concept is the removal, in reverse order, of the man, beast, birds of the heaven and fish of the sea that God made (Zeph 1:2-3 with Gen 1 and 6:7), so it cannot be read without God's creation of them.
+
+### U0375. Wealth cannot deliver on the day of YHWH
+
+Dependence: partial.
+On: U0317 YHWH's jealousy as fire that consumes the earth.
+Reason: The verse of its name goes on "but the whole land shall be devoured by the fire of his jealousy" (Zeph 1:18), which is U0317; the failure of silver and gold on the day of wrath can be read without it.
+
+### U0376. The vineyard of YHWH
+
+Dependence: none.
+Reason: The song and its reversal (Isa 3:14; 5:1-7; 27:2-6; 65:8) state by themselves what YHWH planted, expected and will keep; the true vine (U0848) takes up the image later, but this concept does not need it to be read.
+
+### U0377. The resurrection of the dead: death swallowed up, and Jesus raised
+
+Dependence: partial.
+On: U0429 Life and death in YHWH's hand; U0580 Eternal life; U0846 The Son of Man must suffer and be lifted up; U0627 Sonship to God.
+Reason: Parts of its passages rest on first-group concepts: God who kills and makes alive and raises the dead son (1 Kgs 17; 2 Kgs 4; 5:7), the raising on the last day within the eternal life of John (6:39-54), the Son of Man who must suffer and rise (Mark 8:31), and the redemption of the body with the sons (Rom 8:23); the centre, God's raising of the dead and of Jesus (Isa 25:8; Dan 12:2; 1 Cor 15), can be read without them.
+
+### U0378. The offering in YHWH's house, cut off and restored
+
+Dependence: partial.
+On: U0052 The name proclaimed: merciful and gracious, slow to anger.
+Reason: The hope that YHWH may leave a blessing, "a meat offering and a drink offering" (Joel 2:14), rests on the call of 2:13, "for he is gracious and merciful, slow to anger", which U0052 holds; the offering cut off and lamented (1:9, 13, 16) can be read without it.
+
+### U0379. YHWH's people and inheritance: pleaded before him and before the nations, their reproach and its return
+
+Dependence: strong.
+On: U0316 YHWH's zeal for his land and his jealousy for Zion; U0439 For the sake of his name: the holy name.
+Reason: The central plea «וְאַל־תִּתֵּן נַחֲלָתְךָ לְחֶרְפָּה ... אַיֵּה אֱלֹהֵיהֶם» (Joel 2:17) is answered by "Then will YHWH be jealous for his land, and pity his people" (2:18), which U0316 includes, and the plea, like Moses' (Exod 32:12; Deut 9:28), is that the reproach falls on YHWH's own name before the nations.
+
+### U0380. YHWH restores the majesty of Jacob
+
+Dependence: none.
+Reason: Nah 2:3 states YHWH's bringing back of Jacob's majesty as the reason for the assault on Nineveh, and it is read within the restoration of his people, which is not a first-group concept.
+
+### U0381. Shame and reproach removed
+
+Dependence: strong.
+On: U0039 YHWH dwelling in the midst of his people; U0054 Knowing YHWH by his acts; U0125 YHWH is one.
+Reason: The verse of its name reads "And ye shall know that I am in the midst of Israel, and that I am YHWH your God, and none else: and my people shall never be ashamed" (Joel 2:27), so the promise cannot be read without YHWH in the midst, the knowing by his acts and his being alone God; in Zephaniah too the shame is removed because "YHWH thy God in the midst of thee is mighty" (3:11, 15-17).
+
+### U0382. YHWH rejoicing over his restored people
+
+Dependence: strong.
+On: U0039 YHWH dwelling in the midst of his people; U0127 YHWH's love and choice of his people, not for its merit.
+Reason: Zeph 3:17 reads "YHWH thy God in the midst of thee is mighty; he will save, he will rejoice over thee with joy, he will rest in his love", a verse that U0039 includes, and the joy is joined to his love in the same words.
+
+### U0383. Telling YHWH's acts to the generations
+
+Dependence: strong.
+On: U0054 Knowing YHWH by his acts: "you shall know that I am YHWH".
+Reason: The entry is placed beneath U0054 (d12 question 12): the telling of Joel 1:3 takes up Exod 10:2, "that thou mayest tell ... that ye may know how that I am YHWH", and the entry excludes telling that lacks the purpose of knowing him.
+
+### U0384. The appointed time and the end
+
+Dependence: strong.
+On: U0117 The word of YHWH that does not fail; U0252 YHWH's counsel that stands, and the plans of men.
+Reason: Hab 2:3, "the vision is yet for an appointed time ... and not lie; though it tarry, wait for it; because it will surely come", is the word that does not fail fixed to its time, and Daniel's refrain of the end that is determined and "shall be done" (Dan 11:36; 9:26-27) is YHWH's purpose standing over the course of kingdoms; the concept has no centre apart from those.
+
+### U0385. The earth filled with the knowledge of YHWH's glory
+
+Dependence: partial.
+On: U0027 God's oath: "By myself have I sworn"; U0096 YHWH's anointed king of David's line; U0064 Holiness.
+Reason: Its linked passages rest on first-group concepts: Num 14:21, where YHWH swears "as truly as I live, all the earth shall be filled with the glory of YHWH", Isa 11:9 within the shoot of Jesse, and Isa 6:3 the seraphim's "Holy"; Hab 2:14 itself can be read without them.
+
+### U0386. The cry of the righteous: how long and why
+
+Dependence: partial.
+On: U0064 Holiness; U0509 The justice of God questioned and answered.
+Reason: The second complaint is made from YHWH's holiness, "O YHWH my God, mine Holy One ... thou art of purer eyes than to behold evil" (Hab 1:12-13, which U0064 includes), and the whole complaint is God's justice questioned and waited on for an answer, the idea that U0509 records from Malachi; the first cry (1:2-4) can be read by itself.
