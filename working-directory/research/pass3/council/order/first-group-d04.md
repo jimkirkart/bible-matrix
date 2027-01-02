@@ -312,3 +312,96 @@ Reason: The wedding and the bride are spoken of by the Song's voices (Song 3:6-1
 
 Not selected.
 Reason: The images of the garden, spring and vineyard are spoken by the man and the woman (Song 1:6; 4:12-16; 8:10-12).
+
+### U0246. Desire (תְּשׁוּקָה) between man and woman
+
+Not selected.
+Reason: Song 7:11; 2:3; 5:16 are the woman's words of desire.
+
+### U0247. The strange woman and adultery
+
+Not selected.
+Reason: The passages are the father's teaching in Proverbs (Prov 2:16-19; 5; 6:20-35; 7; 9:13-18).
+
+### U0249. The ways of YHWH: the righteous walk in them, the transgressors stumble
+
+Not selected.
+Reason: Hos 14:10 («כִּי־יְשָׁרִים דַּרְכֵי יְהוָה») is the closing word of the book in the writer's voice, speaking of YHWH in the third person and calling the reader to be wise, not YHWH's own statement.
+
+### U0250. Speech and its power
+
+Not selected.
+Reason: The passages are the sayings of Proverbs and the counsel of James about the tongue (Prov 10:11-21; 18:21; Jas 1:19, 26; 3:1-12).
+
+### U0251. Man made upright, and no one righteous
+
+Not selected.
+Reason: Eccl 7:20, 29; 8:11; 9:3 are Qohelet's findings about man.
+
+### U0252. YHWH's counsel that stands, and the plans of men
+
+Selected.
+Passages: Isa 46:9-10 «כִּי אָנֹכִי אֵל וְאֵין עוֹד אֱלֹהִים וְאֶפֶס כָּמוֹנִי מַגִּיד מֵרֵאשִׁית אַחֲרִית ... אֹמֵר עֲצָתִי תָקוּם וְכָל־חֶפְצִי אֶעֱשֶׂה», "for I am God, and there is no other; God, and there is none like me, declaring the end from the beginning ... saying, My counsel shall stand, and I will do all my pleasure"; Isa 46:11 «אִישׁ עֲצָתִי ... יָצַרְתִּי אַף־אֶעֱשֶׂנָּה», "the man of my counsel ... I have purposed, I will also do it"; Isa 14:24, 26 «נִשְׁבַּע יְהוָה צְבָאוֹת לֵאמֹר אִם־לֹא כַּאֲשֶׁר דִּמִּיתִי כֵּן הָיָתָה וְכַאֲשֶׁר יָעַצְתִּי הִיא תָקוּם ... זֹאת הָעֵצָה הַיְּעוּצָה עַל־כָּל־הָאָרֶץ», "YHWH of hosts has sworn, saying: Surely as I have thought, so it shall be, and as I have purposed, it shall stand ... this is the counsel purposed over all the earth"; 1 Kgs 12:24, spoken to the people, «כֹּה אָמַר יְהוָה לֹא־תַעֲלוּ ... כִּי מֵאִתִּי נִהְיָה הַדָּבָר הַזֶּה», "Thus says YHWH: you shall not go up ... for this thing is from me".
+Reason: YHWH Himself declares that He is God and none like Him, that His counsel stands, and that the turning of events is from Him; the Proverbs sayings, the Samuel narrative, the Lamentations confession, James and Luke-Acts state the same in the words of men and do not alter that the concept is carried by God's own statements.
+
+### U0253. The lot that falls on the one at fault
+
+Not selected.
+Reason: Jonah 1:7, 12 is narration and Jonah's confession, and the text does not say that YHWH directed the lot.
+
+### U0254. Justice and righteousness
+
+Selected.
+Passages: Jer 9:23 «כִּי אֲנִי יְהוָה עֹשֶׂה חֶסֶד מִשְׁפָּט וּצְדָקָה בָּאָרֶץ כִּי־בְאֵלֶּה חָפַצְתִּי נְאֻם־יְהוָה», "that I am YHWH who does loyal kindness, justice and righteousness in the earth, for in these I delight, the utterance of YHWH"; Jer 22:16 «דָּן דִּין־עָנִי וְאֶבְיוֹן אָז טוֹב הֲלוֹא־הִיא הַדַּעַת אֹתִי נְאֻם־יְהוָה», "he judged the cause of the poor and needy; then it was well; is not this to know me? the utterance of YHWH"; Isa 56:1 «כֹּה אָמַר יְהוָה שִׁמְרוּ מִשְׁפָּט וַעֲשׂוּ צְדָקָה כִּי־קְרוֹבָה יְשׁוּעָתִי לָבוֹא וְצִדְקָתִי לְהִגָּלוֹת», "Thus says YHWH: Keep justice and do righteousness, for my salvation is near to come and my righteousness to be revealed"; Amos 5:21, 24 «שָׂנֵאתִי מָאַסְתִּי חַגֵּיכֶם ... וְיִגַּל כַּמַּיִם מִשְׁפָּט וּצְדָקָה», "I hate, I despise your feasts ... but let justice roll down as waters, and righteousness"; Ezek 45:9 «כֹּה־אָמַר אֲדֹנָי יְהוִה ... וּמִשְׁפָּט וּצְדָקָה עֲשׂוּ», "Thus says the Lord YHWH ... do justice and righteousness".
+Reason: YHWH Himself declares that He does and delights in justice and righteousness, that doing them is to know Him, and commands them to His people in His own voice; the Proverbs sayings and the narrative of 1 Kings state the same in the words of men and do not alter that the concept is carried by God's own statements.
+
+### U0255. YHWH the Maker and Redeemer of the poor
+
+Not selected.
+Reason: That YHWH is the Maker and Redeemer of the poor is said in the sayings of Proverbs about Him in the third person (Prov 14:31; 17:5; 22:2, 22-23; 23:10-11), not in His own words.
+
+### U0256. Justice in the gate
+
+Not selected.
+Reason: The charge and the command of the concept are the prophet's (Amos 5:10, 15, «שִׂנְאוּ־רָע ... וְהַצִּיגוּ בַשַּׁעַר מִשְׁפָּט אוּלַי יֶחֱנַן יְהוָה»), and YHWH's «כִּי יָדַעְתִּי רַבִּים פִּשְׁעֵיכֶם» (5:12) names the people's sins in the gate, not who He is.
+
+### U0257. Rejoicing and derision over another's fall
+
+Not selected.
+Reason: The concept is a wrong of men, forbidden to Edom in the oracle (Obad 12-13), forbidden in the sayings of Proverbs (24:17) and suffered in the laments of Jerusalem (Lam 1:7, 21; 2:15-17), and none of these words declares who God is or why He acts.
+
+### U0258. Visitation of iniquity
+
+Selected.
+Passages: Amos 3:1-2, spoken to the people, «שִׁמְעוּ אֶת־הַדָּבָר הַזֶּה אֲשֶׁר דִּבֶּר יְהוָה עֲלֵיכֶם בְּנֵי יִשְׂרָאֵל ... רַק אֶתְכֶם יָדַעְתִּי מִכֹּל מִשְׁפְּחוֹת הָאֲדָמָה עַל־כֵּן אֶפְקֹד עֲלֵיכֶם אֵת כָּל־עֲוֺנֹתֵיכֶם», "Hear this word that YHWH has spoken against you, sons of Israel ... You only have I known of all the families of the earth; therefore I will visit upon you all your iniquities"; Amos 3:14 «כִּי בְּיוֹם פָּקְדִי פִשְׁעֵי־יִשְׂרָאֵל עָלָיו וּפָקַדְתִּי עַל־מִזְבְּחוֹת בֵּית־אֵל», "for in the day that I visit the transgressions of Israel upon him, I will visit upon the altars of Bethel"; Hos 4:9 «וּפָקַדְתִּי עָלָיו דְּרָכָיו וּמַעֲלָלָיו אָשִׁיב לוֹ», "and I will visit upon him his ways, and his deeds I will return to him".
+Reason: The concept rests wholly on YHWH's own words to His people, in which He states what He will do and why («עַל־כֵּן», "therefore", grounded in His having known them).
+
+### U0259. Sowing and reaping before God
+
+Not selected.
+Reason: The image of sowing and reaping states the outcome of men's deeds, in Hosea's oracle and exhortation (Hos 8:7; 10:12-13) and Paul's letter (Gal 6:7-9), and does not declare who God is or why He acts.
+
+### U0260. The household: father, mother and son
+
+Not selected.
+Reason: The passages are sayings of Proverbs (Prov 10:1; 15:20; 20:20; 28:24; 30:17).
+
+### U0261. The parents' teaching bound on the heart
+
+Not selected.
+Reason: The passages are the father's teaching in Proverbs (Prov 1:8; 3:1-3; 4:4; 6:20-22; 7:3).
+
+### U0262. The heart and correction
+
+Not selected.
+Reason: The passages are sayings of Proverbs (Prov 9:8; 12:15; 15:31; 19:20; 29:1).
+
+### U0263. The wife from YHWH and the woman of strength
+
+Not selected.
+Reason: The passages are the sayings of Proverbs and the acrostic of the woman of strength (Prov 18:22; 19:14; 31:10-31).
+
+### U0264. The insatiable, and appetite
+
+Not selected.
+Reason: The passages are sayings of Proverbs and Agur's words (Prov 23:2; 27:20; 30:8, 15-16).
