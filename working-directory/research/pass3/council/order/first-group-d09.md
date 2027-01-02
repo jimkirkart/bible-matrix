@@ -8,8 +8,8 @@ Reason: The innocence is declared by Pilate, Herod, the criminal and the centuri
 ### U0580. Eternal life: life in the age to come, given in the Son, possessed now, promised and inherited; the tree and the water of life
 
 Selected.
-Passages: Rev 21:5-6 (record Rev.P3.CON14, passage Rev.21.5a), spoken by «ὁ καθήμενος ἐπὶ τῷ θρόνῳ» ("the one seated on the throne", 21:5): «ἐγὼ τὸ Ἄλφα καὶ τὸ Ὦ, ἡ ἀρχὴ καὶ τὸ τέλος. ἐγὼ τῷ διψῶντι δώσω ἐκ τῆς πηγῆς τοῦ ὕδατος τῆς ζωῆς δωρεάν» ("I am the Alpha and the Omega, the beginning and the end. I will give to the one who thirsts from the spring of the water of life freely", 21:6).
-Reason: In a passage the entry and its Revelation record cite, God Himself, speaking from the throne, declares who He is and states that He gives the life of this concept freely; the other passages (the letters, John, Luke) are the words of others about the life, and the words of Jesus in John 11:25 and 6:40 are not needed for the selection.
+Passages: John 11:25-26 (record John.P3.concept.06, passage John.11.25a), «Ἐγώ εἰμι ἡ ἀνάστασις καὶ ἡ ζωή· ὁ πιστεύων εἰς ἐμὲ κἂν ἀποθάνῃ ζήσεται, καὶ πᾶς ὁ ζῶν καὶ πιστεύων εἰς ἐμὲ οὐ μὴ ἀποθάνῃ εἰς τὸν αἰῶνα» ("I am the resurrection and the life; the one who believes in me, even if he dies, shall live, and everyone who lives and believes in me shall never die"); John 6:40 (same record, passage John.6.39a), «τοῦτο γάρ ἐστιν τὸ θέλημα τοῦ πατρός μου, ἵνα πᾶς ὁ θεωρῶν τὸν υἱὸν καὶ πιστεύων εἰς αὐτὸν ἔχῃ ζωὴν αἰώνιον, καὶ ἀναστήσω αὐτὸν ἐγὼ τῇ ἐσχάτῃ ἡμέρᾳ» ("for this is the will of my Father, that everyone who looks on the Son and believes in him should have eternal life, and I will raise him up on the last day"); Rev 21:5-6 (record Rev.P3.CON14, passage Rev.21.5a), spoken by «ὁ καθήμενος ἐπὶ τῷ θρόνῳ» ("the one seated on the throne"): «ἐγὼ τὸ Ἄλφα καὶ τὸ Ὦ, ἡ ἀρχὴ καὶ τὸ τέλος. ἐγὼ τῷ διψῶντι δώσω ἐκ τῆς πηγῆς τοῦ ὕδατος τῆς ζωῆς δωρεάν» ("I am the Alpha and the Omega, the beginning and the end. I will give to the one who thirsts from the spring of the water of life freely").
+Reason: The life "given in the Son" that the concept is about is declared by Jesus Himself as who He is ("I am the resurrection and the life") and, in John 6:40, as the will of the Father, a reason that lies in God; Rev 21:6, where God names Himself and gives the water of life, stands with them.
 
 ### U0581. Hypocrisy: the leaven of the Pharisees, righteousness done to be seen
 
@@ -40,15 +40,13 @@ Reason: The passages are apostolic exhortations (1 Pet 2:12; 1 Tim 6:1; Titus 2:
 
 ### U0586. Subjection in the orders God has set, for the Lord's sake
 
-Undecided.
-Passages: Eph 6:2-3 (named in the entry's Includes from record Eph.P3.C025), «τίμα τὸν πατέρα σου καὶ τὴν μητέρα, ἥτις ἐστὶν ἐντολὴ πρώτη ἐν ἐπαγγελίᾳ, ἵνα εὖ σοι γένηται» ("honour your father and mother, which is the first commandment with a promise, that it may be well with you"), the fifth of the words God spoke to the assembly, Exod 20:1, 12 «וַיְדַבֵּר אֱלֹהִים אֵת כָּל־הַדְּבָרִים הָאֵלֶּה ... כַּבֵּד אֶת־אָבִיךָ וְאֶת־אִמֶּךָ» ("and God spoke all these words ... honour your father and your mother"), of which Deut 5:22 says «אֶת־הַדְּבָרִים הָאֵלֶּה דִּבֶּר יְהוָה אֶל־כָּל־קְהַלְכֶם» ("these words YHWH spoke to all your assembly").
-Reason: For selection, one order of the concept rests on a word God spoke directly to the people, which the test names; against it, that word is a command with its promise, not a statement of who God is or why He acts, it grounds one relation among many, and the rest of the concept rests on apostolic exhortation.
+Not selected.
+Reason: The one word of God in the passages, the fifth commandment with its promise (Eph 6:2-3, from Exod 20:12), is a command that grounds one relation of the concept, not a declaration of who God is or why He acts, and the concept rests otherwise on apostolic exhortation.
 
 ### U0587. Christ as example and sin-bearer: the Servant of Isaiah 53
 
-Undecided.
-Passages: 1 Pet 2:24 (record 1Pet.P3.concept.17, "named: quotation"), «ὃς τὰς ἁμαρτίας ἡμῶν αὐτὸς ἀνήνεγκεν ἐν τῷ σώματι αὐτοῦ ἐπὶ τὸ ξύλον» ("who himself bore our sins in his body on the tree"), told in the words of Isa 53, where YHWH speaks of "my servant": «יַצְדִּיק צַדִּיק עַבְדִּי לָרַבִּים וַעֲוֺנֹתָם הוּא יִסְבֹּל» ("my righteous servant shall justify the many, and he shall bear their iniquities", 53:11), «לָכֵן אֲחַלֶּק־לוֹ בָרַבִּים ... תַּחַת אֲשֶׁר הֶעֱרָה לַמָּוֶת נַפְשׁוֹ ... וְהוּא חֵטְא־רַבִּים נָשָׂא» ("therefore I will give him a portion among the many ... because he poured out his life to death ... and he bore the sin of many", 53:12).
-Reason: For selection, the sin-bearing at the centre of the concept is stated in Isaiah by God Himself, who gives in 53:12 the reason for which He exalts the Servant; against it, 1 Peter tells the passion mostly in the words of the confession "we" (Isa 53:4-6, 9; 1 Pet 2:22, 24b), God's words there declare the Servant's work rather than who God is, and the example (1 Pet 2:21, 23) rests on no word of God.
+Not selected.
+Reason: The words of God in Isa 53:11-12 that 1 Peter takes up declare the Servant's work and give a reason that lies in what the Servant did («תַּחַת אֲשֶׁר הֶעֱרָה לַמָּוֶת נַפְשׁוֹ», "because he poured out his life to death"), not who God is or a reason in God Himself, and the example and the confession (1 Pet 2:21-24) are Peter's words.
 
 ### U0589. Christ as the LORD of Isaiah 8
 
@@ -58,9 +56,9 @@ Reason: The concept is defined by a passage in which God declares who He is for 
 
 ### U0590. Christ seated at the right hand of God, exalted above every power
 
-Undecided.
-Passages: Ps 110:1, quoted at Heb 1:13 (record Heb.P3.C.004), Acts 2:34-35 (Acts.P3.concept.06) and Mark 12:36, «נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי עַד־אָשִׁית אֹיְבֶיךָ הֲדֹם לְרַגְלֶיךָ» ("utterance of YHWH to my lord: sit at my right hand until I make your enemies a footstool for your feet"); Heb 1:13 «πρὸς τίνα δὲ τῶν ἀγγέλων εἴρηκέν ποτε· Κάθου ἐκ δεξιῶν μου ἕως ἂν θῶ τοὺς ἐχθρούς σου ὑποπόδιον τῶν ποδῶν σου» ("to which of the angels has he ever said: sit at my right hand until I make your enemies a footstool for your feet").
-Reason: For selection, the concept rests on an oracle in which God Himself speaks (נְאֻם יְהוָה; εἴρηκεν) and declares His own act, the seating and the subjection of the enemies to come; against it, the words are spoken to the Lord and not to the people, and they declare the place of the one seated rather than who God is or why He acts.
+Selected.
+Passages: Mark 14:61-62 (record Mark.P3.concept.right-hand, passage Mark.14.55b), to the high priest's question «Σὺ εἶ ὁ χριστὸς ὁ υἱὸς τοῦ εὐλογητοῦ;» ("are you the Christ, the Son of the Blessed?"), Jesus answers «Ἐγώ εἰμι, καὶ ὄψεσθε τὸν υἱὸν τοῦ ἀνθρώπου ἐκ δεξιῶν καθήμενον τῆς δυνάμεως καὶ ἐρχόμενον μετὰ τῶν νεφελῶν τοῦ οὐρανοῦ» ("I am; and you will see the Son of Man seated at the right hand of the Power and coming with the clouds of heaven"); Matt 26:64 (record Matt.P3.concept.06), «ἀπ’ ἄρτι ὄψεσθε τὸν υἱὸν τοῦ ἀνθρώπου καθήμενον ἐκ δεξιῶν τῆς δυνάμεως» ("from now on you will see the Son of Man seated at the right hand of the Power"); with Ps 110:1, quoted at Mark 12:36, Heb 1:13 and Acts 2:34-35, «נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי» ("utterance of YHWH to my lord: sit at my right hand").
+Reason: The seating at the right hand is the content of Jesus' own declaration of who He is, given under oath before the council, so the declaration is the concept itself; the oracle of Ps 110:1 alone would be an office announced in God's words and would not select it.
 
 ### U0591. Baptism as antitype of the flood
 
@@ -139,9 +137,9 @@ Reason: The cleansing is stated by the writer to the Hebrews (Heb 1:3; 9:14; 10:
 
 ### U0606. Christ's giving of himself for us and for our sins: the ransom, the blood of the covenant, redemption
 
-Undecided.
-Passages: Mark 10:45 (record Mark.P3.concept.ransom) and Matt 20:28 (Matt.P3.concept.23), «ὁ υἱὸς τοῦ ἀνθρώπου οὐκ ἦλθεν διακονηθῆναι ἀλλὰ διακονῆσαι καὶ δοῦναι τὴν ψυχὴν αὐτοῦ λύτρον ἀντὶ πολλῶν» ("the Son of Man did not come to be served but to serve, and to give his life a ransom in place of many"); Mark 14:24 (Mark.P3.concept.covenant) «Τοῦτό ἐστιν τὸ αἷμά μου τῆς διαθήκης τὸ ἐκχυννόμενον ὑπὲρ πολλῶν» ("this is my blood of the covenant, which is poured out for many"), and Matt 26:28 «... εἰς ἄφεσιν ἁμαρτιῶν» ("... for the forgiveness of sins").
-Reason: For selection, the concept rests on Jesus' own declaration of why he came and what his death is; against it, the speaker is Jesus, the Son of Man, and the test, which names God's own statements, does not itself say whether his words are counted as such, while every other passage (Gal 1:4; 2:20; Heb 9:12-14; Eph 5:2; Titus 2:14) is the apostles' statement about him.
+Selected.
+Passages: Mark 10:45 (record Mark.P3.concept.ransom, passage Mark.10.41a) and Matt 20:28 (Matt.P3.concept.23), «ὁ υἱὸς τοῦ ἀνθρώπου οὐκ ἦλθεν διακονηθῆναι ἀλλὰ διακονῆσαι καὶ δοῦναι τὴν ψυχὴν αὐτοῦ λύτρον ἀντὶ πολλῶν» ("the Son of Man did not come to be served but to serve, and to give his life a ransom in place of many"); Mark 14:24 (Mark.P3.concept.covenant, passage Mark.14.22a), «Τοῦτό ἐστιν τὸ αἷμά μου τῆς διαθήκης τὸ ἐκχυννόμενον ὑπὲρ πολλῶν» ("this is my blood of the covenant, which is poured out for many"), and Matt 26:28, «... τὸ περὶ πολλῶν ἐκχυννόμενον εἰς ἄφεσιν ἁμαρτιῶν» ("... poured out for many for the forgiveness of sins").
+Reason: The giving of Himself that the concept is about is declared by Jesus in His own words as the purpose for which He came and the meaning of His death, a reason that lies in His own purpose; the letters' passages (Gal 1:4; 2:20; Titus 2:14) state the same in the apostles' words.
 
 ### U0607. The advocate with the Father and the atoning sacrifice
 
@@ -251,9 +249,9 @@ Reason: The concept is sonship by God's act, not by nature, and in a passage its
 
 ### U0628. The sons whom the Son brings to glory: his brothers and the house of God
 
-Undecided.
-Passages: Heb 2:11-13 (record Heb.P3.C.025, wording at 2:11 and 2:13), «οὐκ ἐπαισχύνεται ἀδελφοὺς αὐτοὺς καλεῖν, λέγων· Ἀπαγγελῶ τὸ ὄνομά σου τοῖς ἀδελφοῖς μου, ἐν μέσῳ ἐκκλησίας ὑμνήσω σε· καὶ πάλιν· Ἐγὼ ἔσομαι πεποιθὼς ἐπ’ αὐτῷ· καὶ πάλιν· Ἰδοὺ ἐγὼ καὶ τὰ παιδία ἅ μοι ἔδωκεν ὁ θεός» ("he is not ashamed to call them brothers, saying: I will proclaim your name to my brothers, in the midst of the assembly I will sing your praise; and again: I will put my trust in him; and again: behold, I and the children whom God has given me"), from Ps 22:23 and Isa 8:17-18.
-Reason: For selection, the concept rests on the Son's own declaration of who his brothers are, in which he proclaims God's name, in a letter that says God has spoken in the Son (Heb 1:2) and addresses the Son as God (1:8); against it, the speaker is the Son, speaking to God and about God in the words of the psalmist and of Isaiah, and the test, which names God's own statements, does not itself say whether such words are counted as God's.
+Selected.
+Passages: Heb 2:11-13 (record Heb.P3.C.025, wording at 2:11 and 2:13), «οὐκ ἐπαισχύνεται ἀδελφοὺς αὐτοὺς καλεῖν, λέγων· Ἀπαγγελῶ τὸ ὄνομά σου τοῖς ἀδελφοῖς μου, ἐν μέσῳ ἐκκλησίας ὑμνήσω σε· καὶ πάλιν· Ἐγὼ ἔσομαι πεποιθὼς ἐπ’ αὐτῷ· καὶ πάλιν· Ἰδοὺ ἐγὼ καὶ τὰ παιδία ἅ μοι ἔδωκεν ὁ θεός» ("he is not ashamed to call them brothers, saying: I will proclaim your name to my brothers, in the midst of the assembly I will sing your praise; and again: I will put my trust in him; and again: behold, I and the children whom God has given me"), from Ps 22:23 and Isa 8:17-18, which the writer gives as the Son's own words (λέγων).
+Reason: The concept is the Son's calling of the sons His brothers, and it rests on the Son's own declaration, given by the writer as His, of who He is with them, the one who proclaims God's name to His brothers and to whom God has given the children, which names also the Father's act.
 
 ### U0629. Origin and belonging: being of God, of the truth, of the world, of the devil
 
@@ -287,9 +285,8 @@ Reason: The passages are Jude's images of the ungodly's end (Jude 13, with 6).
 
 ### U0638. Overcoming and conquering
 
-Selected.
-Passages: Rev 21:7 (record Rev.P3.CON03, passage Rev.21.5a, wording "Rev 21.7"), spoken by «ὁ καθήμενος ἐπὶ τῷ θρόνῳ» (21:5), who has just said «ἐγὼ τὸ Ἄλφα καὶ τὸ Ὦ, ἡ ἀρχὴ καὶ τὸ τέλος» (21:6): «ὁ νικῶν κληρονομήσει ταῦτα, καὶ ἔσομαι αὐτῷ θεὸς καὶ αὐτὸς ἔσται μοι υἱός» ("the one who conquers shall inherit these things, and I will be his God and he shall be my son").
-Reason: In a passage the entry and its Revelation record cite, God Himself, speaking from the throne, declares who He is and what He will be to the one who conquers; the 1 John passages are the apostle's, and the promises of the seven messages (Rev 2:7; 3:21) are not needed for the selection.
+Not selected.
+Reason: God's words from the throne (Rev 21:7, «ἔσομαι αὐτῷ θεὸς καὶ αὐτὸς ἔσται μοι υἱός», "I will be his God and he shall be my son") and Christ's in Rev 3:21 are promises to the one who conquers, which ground the conquering but are not what the concept is about, and the overcoming itself is stated in the words of John and of the heavenly voice (1 John 2:13-14; 5:4-5; Rev 12:11).
 
 ### U0639. The defeat of the devil and the freeing from the fear of death
 
@@ -298,9 +295,9 @@ Reason: The purpose of the Son's death is stated by the writer to the Hebrews an
 
 ### U0640. The truth, and the lie
 
-Undecided.
-Passages: John 14:6 (record John.P3.concept.24), «Ἐγώ εἰμι ἡ ὁδὸς καὶ ἡ ἀλήθεια καὶ ἡ ζωή· οὐδεὶς ἔρχεται πρὸς τὸν πατέρα εἰ μὴ δι’ ἐμοῦ» ("I am the way and the truth and the life; no one comes to the Father except through me"); John 18:37 (same record), «ἐγὼ εἰς τοῦτο γεγέννημαι καὶ εἰς τοῦτο ἐλήλυθα εἰς τὸν κόσμον, ἵνα μαρτυρήσω τῇ ἀληθείᾳ» ("for this I have been born and for this I have come into the world, that I may bear witness to the truth").
-Reason: For selection, the concept rests in part on Jesus' own declaration that he is the truth and of why he came; against it, the speaker is Jesus, and the test, which names God's own statements, does not itself say whether his words are counted as such, while the other passages, including «ὁ ἀψευδὴς θεός» ("God who does not lie", Titus 1:2), are the apostles' words about God.
+Selected.
+Passages: John 14:6 (record John.P3.concept.24, passage John.14.5a), «Ἐγώ εἰμι ἡ ὁδὸς καὶ ἡ ἀλήθεια καὶ ἡ ζωή· οὐδεὶς ἔρχεται πρὸς τὸν πατέρα εἰ μὴ δι’ ἐμοῦ» ("I am the way and the truth and the life; no one comes to the Father except through me"); John 18:37 (passage John.18.36a), «ἐγὼ εἰς τοῦτο γεγέννημαι καὶ εἰς τοῦτο ἐλήλυθα εἰς τὸν κόσμον ἵνα μαρτυρήσω τῇ ἀληθείᾳ» ("for this I have been born and for this I have come into the world, that I may bear witness to the truth"); John 17:17 (passage John.17.17a), to the Father, «ὁ λόγος ὁ σὸς ἀλήθειά ἐστιν» ("your word is truth").
+Reason: The truth that the concept is about is declared by Jesus as who He is, as the purpose for which He came, and as what the Father's word is, in passages the John record cites; the letters' passages are the apostles' words.
 
 ### U0641. Walking in the truth
 
