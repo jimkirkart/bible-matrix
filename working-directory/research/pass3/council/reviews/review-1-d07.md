@@ -156,7 +156,7 @@ Corrections 0; readings added 1; register entries 0.
 
 ### How the study stands
 
-- **Quotations.** Every Hebrew, Greek and Aramaic-free quotation I checked stands in the text as given. I did not check the Targum quotations against the library copies.
+- **Quotations.** Every Hebrew and Greek quotation I checked stands in the text as given. I did not check the Targum quotations against the library copies.
 - **Variants.** The Greek variants are reported accurately: Saul seizing Samuel's robe at 15:27; «δύο σκῆπτρα» at 3 Kgdms 11:32; 11:39 absent; «ὅτι πλὴν Ισραηλ» at 17:21.
 - **The order of the books.** The record keeps to the reference. It notes that Hosea and Ezekiel stand before Kings, so they speak of the event and do not take up the Kings account as text. That is exactly the care the instructions ask for.
 - **Outside readings.** Josephus and Sirach are recorded as outside readings, with their tier, and the Greek of Josephus is marked "citation needed".
@@ -192,5 +192,73 @@ All five are sound and properly framed.
 ### Count for U0426
 
 Corrections 1; readings added 0; register entries 1.
+
+---
+
+## U0157. YHWH father to David's son
+
+### What I read
+
+- **The study.** The entry (concept-list.md 4.4.3, with 66.1 and 222.1.3). The record, the notes and the six handed-on matters (U0157.H1-H6). The 45 queue lines of phase "concept study U0157" in twelve books, with the fourteen that are not concept links read in full.
+- **In Hebrew:**
+  - 2 Sam 7:14-16;
+  - Ps 2:9, 12; 89:27-28, 31-34;
+  - 1 Chr 22:10; 28:6;
+  - with 1 Sam 15:28 and 16:14 for P01.
+- **In Rahlfs:**
+  - 2 Kgdms 7:8, 14, 16;
+  - 1 Chr 17:13; 28:6;
+  - Ps 2:7, 9; 88:21, 28, 34, 38.
+- **In Swete** (library, `sources/texts/swete-pass2/`): 2 Kgdms 7:14 and 1 Chr 17:13.
+- **In Greek:** Heb 1:5; 2 Cor 6:18; Acts 13:33; Rev 1:5; 2:27; 21:7.
+- **The matrix at Heb.1.5b**, with its Pass 3 link record.
+
+### How the study stands
+
+- **Quotations.** The record is thorough, and every quotation I checked stands as quoted.
+- **Bases.** It keeps apart the passages that name the relation, declare it ("my son are you"), describe it, show it in narrative, or widen it, and it gives each its basis.
+- **First hearers and later disclosure.** It keeps the two apart at each passage. For Hebrews it says plainly that Hebrews "gives no sign that the words were first spoken of Solomon; it reads them of the Son". It does not read that disclosure back into 2 Samuel.
+- **The order of the books.** Where Psalms and Samuel overlap in the reference, it judges the order from the texts. Ps 89 is later than the oracle, because it rehearses it as past. The order of Ps 2 and the oracle is left open (H5). That is as the instructions require.
+- **The rod in Ps 2:9.** It reads the Hebrew «תְּרֹעֵם» correctly as "break" and notes that the rod runs the other way from 2 Sam 7:14.
+- **Outside readings.** The Targum's "as a father" is recorded as an outside reading and tested against the Hebrew.
+
+### Plainly wrong (corrected)
+
+1. **Swete, and the Note of Heb.1.5b>L1** (record P13; section 11; the queue line on Heb.1.5b).
+   - **What the study says.** The record says that the Note "Swete 2 Sam 7.14 lacks αὐτός" "does not hold for Rahlfs", and that Swete "is not in the library". Its queued line asks to "correct the Note".
+   - **What the library shows.** Swete is in the library (`working-directory/sources/texts/swete-pass2/`). Its 2 Kgdms 7:14 reads «ἐγὼ ἔσομαι αὐτῷ εἰς πατέρα καὶ ἔσται μοι εἰς υἱόν», without αὐτός. Its 1 Chr 17:13 reads «καὶ αὐτὸς ἔσται». So the Note is right for the edition it names.
+   - **Why the queued line is wrong.** It would replace a true statement with a statement about another edition.
+   - **What I did.** I marked the correction in the record at P13 and in section 11. I appended a line to `hebrews/queue.jsonl` (phase "review 1 of the concept studies"): the Note stays, the Rahlfs reading is added beside it, and both editions are recorded.
+   - **What follows.** The record's statement that "the wording does not decide between them" holds for Rahlfs only. In Swete, Heb 1:5 agrees with 1 Chr 17:13.
+   - **The same fault elsewhere.** Member d08 found the same fault, Swete said to be absent from the library, in U0484.
+
+### Left open by the text (reading added)
+
+1. **2 Sam 7:15, what was removed from Saul** (record D11).
+   - The record says that what was removed from Saul was "the kingdom and YHWH's spirit".
+   - The verse names only YHWH's «חֶסֶד» as removed, and Saul as the one removed.
+   - The identification with the kingdom and the spirit is drawn from 1 Samuel, and the text does not make it. So it is a reading, and I recorded the other reading beside it.
+
+### Other findings (dispute register)
+
+None.
+
+### Other remarks, not findings
+
+- **H4, option (c).** It is an outside reading that the record marks "citation needed" and "not supported by the wording" (the root נגע in 2 Sam 7:14 and Isa 53:4, 8). It is properly marked. The council may judge that an option without a source or support in the wording need not be kept among the options.
+
+### Handed-on matters
+
+All six are sound.
+- **H1.** The entry does not hold as the list states it: 2 Sam 7:14-15 only, against 1 Chr 17:13; 22:10; 28:6; Ps 89; Heb 1:5; 2 Cor 6:18; Rev 21:7. It is well supported, and the study gives the boundary options (Ps 2:7; 1 Kgs 11; the baptism voice).
+- **H2.** The placement beneath U0096.
+- **H3.** The overlap with U0627 and U0413.
+- **H4.** The matter 2Sam.ho.9.
+- **H5.** The direction of Ps.2.7a>L0, between books that overlap in the reference.
+- **H6.** Readings the text leaves open.
+
+### Count for U0157
+
+Corrections 1; readings added 1; register entries 0.
 
 ---

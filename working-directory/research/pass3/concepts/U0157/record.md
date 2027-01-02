@@ -220,6 +220,12 @@ What it discloses: the son of 2 Sam 7:14 and the son of Ps 2:7 are one, and he i
 
 The matrix links Heb.1.5b>L0 (→ Ps 2:7), L1 (→ 2 Sam 7:14) and L2 (→ 1 Chr 17:13) hold as quotations. The Note of L1, "Swete 2 Sam 7.14 lacks αὐτός", does not hold for Rahlfs, which reads «καὶ αὐτὸς ἔσται μοι εἰς υἱόν» in 2 Kgdms 7:14. I could not check Swete, which is not in the library. A change is queued. The SBLGNT apparatus records no variation in Heb 1:5.
 
+> **Corrected in review 1 by d07, 2027-01-02.** Swete is in the library: `working-directory/sources/texts/swete-pass2/`, files 12.Regnorum_II.txt and 15.Paralipomenon_I.txt. Swete 2 Kgdms 7:14 reads «ἐγὼ ἔσομαι αὐτῷ εἰς πατέρα καὶ ἔσται μοι εἰς υἱόν», without αὐτός. Swete 1 Chr 17:13 reads «ἐγὼ ἔσομαι αὐτῷ εἰς πατέρα καὶ αὐτὸς ἔσται μοι εἰς υἱόν». So the Note of Heb.1.5b>L1 is right for Swete and should stand.
+> - **The two editions differ.** In Rahlfs, Heb 1:5 agrees word for word with both 2 Kgdms 7:14 and 1 Chr 17:13. In Swete it agrees word for word with 1 Chr 17:13 only. So the Greek wording decides between the two only if Swete's text of 2 Kingdoms is followed, and the record keeps both editions.
+> - **What this changes.** The sentence above ("does not hold ... I could not check Swete, which is not in the library") is wrong. So is the item "Heb.1.5b>L1: correct the Note" in section 11, and so are the notes where they say "Not available: ... Swete". P13's statement that "the wording does not decide between them" holds for Rahlfs only.
+> - **The queue.** The queued line on Heb.1.5b would replace a true Note. A correcting line is appended to `hebrews/queue.jsonl` (phase "review 1 of the concept studies"): keep the Note, and add the Rahlfs reading beside it.
+> - **Reason.** The library holds the edition, and it reads as the Note says.
+
 **P14. Heb 5:5-6 (Heb.5.1b). Declared (quoted).** Words (SBLGNT), 5:5: «Οὕτως καὶ ὁ Χριστὸς οὐχ ἑαυτὸν ἐδόξασεν γενηθῆναι ἀρχιερέα, ἀλλ’ ὁ λαλήσας πρὸς αὐτόν· Υἱός μου εἶ σύ, ἐγὼ σήμερον γεγέννηκά σε» ("so also the Christ did not glorify himself to become high priest, but he who spoke to him: you are my son, I today have begotten you").
 
 How it shows the concept: Hebrews quotes Ps 2:7 again, and sets it beside Ps 110:4 (5:6). The one who said "my son" is the one who appoints the Christ high priest. The title ὁ Χριστός is the Greek of Ps 2:2 «מְשִׁיחוֹ» (LXX τοῦ χριστοῦ αὐτοῦ). The text itself joins the sonship of Ps 2:7 to the priesthood of Ps 110:4; the relation to U0097 is recorded in section 5. Hebrews adds: «καίπερ ὢν υἱός, ἔμαθεν ἀφ’ ὧν ἔπαθεν τὴν ὑπακοήν» ("though being a son, he learned obedience from what he suffered", 5:8). That is not the correction of 2 Sam 7:14b: the text names no wrongdoing of the Son (4:15 «χωρὶς ἁμαρτίας»). It is recorded for H4.
@@ -439,6 +445,15 @@ Handed on within H1.
 
 **D10. The source of 2 Cor 6:18.** 2 Sam 7:14 in the Greek (the form «ἔσομαι ... εἰς πατέρα ... ἔσται μοι εἰς υἱόν»), with "daughters" from elsewhere (Isa 43:6 is named by the matrix and not shown), and the closing «λέγει κύριος παντοκράτωρ» agreeing with 2 Kgdms 7:8 but common in the Greek prophets. Whether Paul quotes 2 Sam 7:14 or gathers several texts into one saying is not stated by him; he calls them "these promises" (7:1).
 
+
+**D11. Added in review 1 by d07, 2027-01-02. What was removed from Saul (2 Sam 7:15).**
+- **The study's reading (P01).** "What was removed from Saul (the kingdom and YHWH's spirit, 1 Sam 15:28; 16:14) will not be removed from this son."
+- **What the text says.** The verse names only one thing as removed: «וְחַסְדִּי לֹא־יָסוּר מִמֶּנּוּ כַּאֲשֶׁר הֲסִרֹתִי מֵעִם שָׁאוּל אֲשֶׁר הֲסִרֹתִי מִלְּפָנֶיךָ». What YHWH removed from Saul is "my kindness" (the object understood with the first הֲסִרֹתִי), and Saul himself is the one "whom I removed from before you" (the second).
+- **Reading (a), the study's.** The kindness removed from Saul is given its content by what 1 Samuel says was taken from him. The kingdom was torn from him (קרע, 1 Sam 15:28), and the spirit departed from him (סור, 16:14, the verb of 2 Sam 7:15, and the link 2Sam.7.14b>L0).
+- **Reading (b).** The verse speaks of YHWH's חֶסֶד as such and of Saul's own removal, and it does not equate the kindness with the kingdom or the spirit. On this reading the kindness kept for the son is stated beside the kingdom and throne made sure "for ever" (7:13, 16) but is not identical with them. This is also how Ps 89:29, 34 speaks, where «חַסְדִּי» and «בְּרִיתִי» stand side by side.
+- **Support for (b).** The wording names חֶסֶד, not מַמְלָכָה or רוּחַ. 1 Sam 15:28 uses קרע, not סור. 1 Chr 17:13 keeps the kindness and does not name Saul at all.
+- **Support for (a).** The comparison «כַּאֲשֶׁר» requires that something was removed from Saul. What the text narrates as removed from him is the kingdom and the spirit.
+- **Left open.** The text does not say. The word study of חֶסֶד in 2 Sam 7:15 and Ps 89 bears on it.
 ---
 
 ## 9. Textual notes gathered
@@ -474,7 +489,7 @@ Changes queued (phase "concept study U0157"), each in the book's `queue.jsonl`:
 - Ps.89.29a>L1: state both spans (the rod and blows of 89:33 with 7:14, and the kindness of 89:34 with 7:15) in Note and Argument.
 - 1Chr.22.9a>L2: give the wording of 1 Chr 22:10 at the later end.
 - 1Chr.28.6a>L1, L2: give the wording of 1 Chr 28:6 at the later end, and record that 28:6 is David's report of God's word with בָּחַר.
-- Heb.1.5b>L1: correct the Note: Rahlfs 2 Kgdms 7:14 has αὐτός.
+- Heb.1.5b>L1: correct the Note: Rahlfs 2 Kgdms 7:14 has αὐτός. **Corrected in review 1 by d07, 2027-01-02:** the Note is right for Swete (library, `sources/texts/swete-pass2/12.Regnorum_II.txt`, 2 Kgdms 7:14 without αὐτός), and the change is to add the Rahlfs reading beside it, not to correct it (see P13).
 - 2Cor.6.14b>L4: add Note and Argument with the wording at both ends.
 - Luke.3.21a>L0; Acts.13.16b>L3; Acts.13.30a>L0; Rev.2.26a>L0: close "unverified" against Rahlfs.
 - Rev.2.18a>L1: second judgement: the allusion to Ps 2:7 holds by the frame of the letter.
