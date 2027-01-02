@@ -53,3 +53,24 @@ CCAT Greek: Sir 7:29-31 («τοὺς λειτουργοὺς αὐτοῦ μὴ 
 ## Stage 6: outside sources
 
 BDB (Open Scriptures XML in the library), the outline of עָזַב, read after the reading: its Niphal is glossed "be forsaken, of house of God". No commentary was read.
+
+## Stage 7: record, matters handed on, changes queued, facts
+
+- The record (record.md) is written in the form of the U0021 and U0023 records. It has 11 admitted passages and 1 held open (Heb 10:21-25). Before committing, every Hebrew quotation in the record, the handed-on file and the queue lines was located in the plain texts by /home/user/scratch/study-12/qchk2.py, which locates and judges nothing. The Greek quotations were printed again from CCAT and the SBLGNT plain texts and compared. Corrections made at that check: Heb 3:6 reads «ὃς» in the SBLGNT, not «οὗ»; the capital of «Ἄρα» in Matt 17:26. Mal.concept.17 was found to be merged into U0116, and the relation was corrected.
+- handed-on.jsonl: five matters for the standing council.
+- Queue: 25 lines appended in four books (2 Chronicles 10, Malachi 2, Nehemiah 12, Hebrews 1): 21 concept links, 1 textual note (2 Chr 24:18, LXX), and 3 notes (the storehouse phrase in Neh 10:39 and Mal 3:10; Heb 10:21-25). The pull had no conflict.
+- Facts: signed Ezra in facts/order-of-writing.json at 03:29 UTC, after checking its basis (Ezra 7:7-8; 10:17).
+  - Deut and 2Chr already had ten signatures and were not signed.
+  - Nehemiah and Hebrews were verified and signed earlier today by this same agent as s-U0021. They are not signed again under a second identifier, so that one verification is not counted twice.
+  - Malachi (458-430 BC) rests on tradition that the library does not hold (the Targum, as reported). I could not verify it independently and did not sign it. The text itself (Mal 1:10; 3:1, 10, the house standing) fits a date after the house was rebuilt, but that does not fix the range.
+  - Haggai was used only for a passage examined and not admitted, and was not signed.
+  - No fact was found wrong.
+- No tool or permission check refused an action. No source was downloaded.
+
+## Concept that may be taken up next
+
+U0524 (The people's binding pledge under oath to walk in God's law) is the entry beneath which U0525 stands. Its Includes are "the terms of Neh 10:31-40 ... and their breaches in 13:4-31", with Ezra 10:3-5. This study read Neh 9:1-10:40 and 13:1-31 in full, with the structure record Neh.str.6 (pledge and breach, point for point). No study file or record for U0524 exists yet.
+
+## Prayer at the close
+
+I prayed in thanksgiving for the study finished, asking forgiveness for any error in it, that the Lord would correct by his word whatever is wrong in the record, and that the work would serve the faithful reading of Scripture, in the name of Jesus.
