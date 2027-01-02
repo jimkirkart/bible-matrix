@@ -12,9 +12,8 @@ Reason: 2 Sam 23:1-2 is David's own oracle about where his words come from, and 
 
 ### U0185. YHWH relents of the evil (נחם על הרעה)
 
-Selected.
-Passages: Amos 7:3 «נִחַם יְהוָה עַל־זֹאת לֹא תִהְיֶה אָמַר יְהוָה», "YHWH relented concerning this: 'It shall not be,' said YHWH" (again 7:6, «גַּם־הִיא לֹא תִהְיֶה אָמַר אֲדֹנָי יְהוִה», "this also shall not be, said the Lord YHWH"); Jer 18:8 (the rule named in the entry) «וְשָׁב הַגּוֹי הַהוּא מֵרָעָתוֹ אֲשֶׁר דִּבַּרְתִּי עָלָיו וְנִחַמְתִּי עַל־הָרָעָה אֲשֶׁר חָשַׁבְתִּי לַעֲשׂוֹת לוֹ», "and that nation turns from its evil, of which I spoke against it, and I relent of the evil that I thought to do to it"; Jonah 4:2, the proclamation of the name (Exod 34:6) as Jonah confesses it, «כִּי אַתָּה אֵל־חַנּוּן וְרַחוּם אֶרֶךְ אַפַּיִם וְרַב־חֶסֶד וְנִחָם עַל־הָרָעָה», "for you are a God gracious and compassionate, long of anger and great in loyal kindness, and relenting of the evil"; 2 Sam 24:16 (1 Chr 21:15), YHWH's own word when He relents, «רַב עַתָּה הֶרֶף יָדֶךָ», "Enough; now stay your hand".
-Reason: In Amos and Jeremiah YHWH Himself says that He relents and on what ground, and Jonah gives the relenting as a member of the name YHWH proclaimed; the narratives of Judges, 2 Samuel and 1 Chronicles tell the same act in the narrator's voice and do not alter that the concept is carried by God's own statements.
+Not selected.
+Reason: The concept's passages tell YHWH's relenting in the narrator's and the prophet's voice (Judg 2:18; 2 Sam 24:16; Jonah 3:10; Amos 7:3, 6) and give its ground in men's words (2 Sam 24:14 David's «כִּי־רַבִּים רַחֲמָו»; Jonah 4:2, Jonah's confession of the name), and YHWH's own words in them withdraw a sentence («לֹא תִהְיֶה», Amos 7:3, 6; «רַב עַתָּה הֶרֶף יָדֶךָ», 2 Sam 24:16) or state a rule whose occasion is the nation's turning (Jer 18:8), so no declaration by God of who He is or of a reason in Himself stands at its centre.
 
 ### U0187. YHWH the king of Israel, and the king the people asked for
 
@@ -29,9 +28,8 @@ Reason: Its passages are the law of the king given through Moses (Deut 17:14-20)
 
 ### U0189. The king as shepherd and leader of YHWH's people
 
-Undecided.
-Passages: 2 Sam 7:8 «כֹּה אָמַר יְהוָה צְבָאוֹת אֲנִי לְקַחְתִּיךָ מִן־הַנָּוֶה מֵאַחַר הַצֹּאן לִהְיוֹת נָגִיד עַל־עַמִּי עַל־יִשְׂרָאֵל», "Thus says YHWH of hosts: I took you from the pasture, from following the flock, to be leader over my people, over Israel"; 2 Sam 7:7 «אֲשֶׁר צִוִּיתִי לִרְעוֹת אֶת־עַמִּי», "whom I commanded to shepherd my people"; 2 Sam 5:2, YHWH's word as the tribes recall it, «אַתָּה תִרְעֶה אֶת־עַמִּי אֶת־יִשְׂרָאֵל», "you shall shepherd my people Israel"; 1 Sam 9:16 (by link) «כִּי רָאִיתִי אֶת־עַמִּי», "for I have seen my people".
-Reason: For: the concept rests on YHWH's own words in the first person, in which He says that He took David and why, and calls Israel "my people". Against: what those words declare is the office given to the man, to shepherd and lead, and 2 Sam 24:17 is David's plea, so the words may speak of the king's task more than of who YHWH is.
+Not selected.
+Reason: YHWH's first-person words (2 Sam 7:7-8; 5:2) announce an office given to David, to shepherd and lead His people, which by the settled reading grounds another matter and is not a declaration of who He is or why He acts.
 
 ### U0190. The justice and righteousness of the king
 
@@ -51,7 +49,7 @@ Reason: The words of the angel of YHWH to Samson's mother (Judg 13:3-7) set out 
 ### U0193. YHWH brings low and raises up: he that shall humble himself shall be exalted
 
 Not selected.
-Reason: Its passages are the songs of Hannah, David and Mary (1 Sam 2:1-10; 2 Sam 22:28; Luke 1:51-53), Jesus' saying of the rule in the passive (Luke 14:11; 18:14), and the letters of James and Paul, all of which speak of God's act and none of which is God declaring Himself.
+Reason: Its passages are the songs of Hannah, David and Mary (1 Sam 2:1-10; 2 Sam 22:28; Luke 1:51-53) and the letters of James and Paul, and Jesus' saying (Luke 14:11; 18:14; Matt 23:12), which counts under the first reading, states in the passive a rule for men whose occasion is their own humbling or exalting, not who God is or a reason in Himself.
 
 ### U0194. YHWH chooses the least
 
@@ -71,15 +69,13 @@ Reason: Both books give the concept in YHWH's own voice: He names Himself father
 
 ### U0197. YHWH's regret, and his not relenting
 
-Selected.
-Passages: 1 Sam 15:10-11 «וַיְהִי דְּבַר־יְהוָה אֶל־שְׁמוּאֵל לֵאמֹר נִחַמְתִּי כִּי־הִמְלַכְתִּי אֶת־שָׁאוּל לְמֶלֶךְ כִּי־שָׁב מֵאַחֲרַי וְאֶת־דְּבָרַי לֹא הֵקִים», "And the word of YHWH came to Samuel, saying: I regret that I made Saul king, for he has turned back from following me and has not carried out my words"; with Samuel's word of who God is, 15:29 «וְגַם נֵצַח יִשְׂרָאֵל לֹא יְשַׁקֵּר וְלֹא יִנָּחֵם כִּי לֹא אָדָם הוּא לְהִנָּחֵם», "and also the Glory of Israel will not lie nor relent, for he is not a man, that he should relent".
-Reason: The concept rests on YHWH's own statement of His regret and of its cause, set by the text beside the prophet's declaration of what God is; 15:35 is the narrator's.
+Not selected.
+Reason: YHWH's own words (1 Sam 15:11, «נִחַמְתִּי כִּי־הִמְלַכְתִּי אֶת־שָׁאוּל ... כִּי־שָׁב מֵאַחֲרַי») give as the reason of His regret only what Saul did, and the declaration of what God is (15:29) is Samuel's word about Him, not presented as God's.
 
 ### U0198. Ḥesed (חסד): loyal kindness within a bond
 
-Undecided.
-Passages: Hos 6:6 «כִּי חֶסֶד חָפַצְתִּי וְלֹא־זָבַח», "for I desire loyal kindness and not sacrifice"; Hos 2:21 «וְאֵרַשְׂתִּיךְ לִי בְּצֶדֶק וּבְמִשְׁפָּט וּבְחֶסֶד וּבְרַחֲמִים», "and I will betroth you to me in righteousness and in justice and in loyal kindness and in compassion"; Hos 4:1 «שִׁמְעוּ דְבַר־יְהוָה ... כִּי אֵין־אֱמֶת וְאֵין־חֶסֶד», "Hear the word of YHWH ... for there is no faithfulness and no loyal kindness"; 2 Sam 7:15 «וְחַסְדִּי לֹא־יָסוּר מִמֶּנּוּ», "but my loyal kindness shall not depart from him"; Mic 7:18, the prophet's confession in the words of the name, «כִּי־חָפֵץ חֶסֶד הוּא», "for he delights in loyal kindness".
-Reason: For: in Hosea and 2 Samuel YHWH Himself declares what He desires and that His ḥesed will not depart, and Micah confesses it in the words of the proclaimed name. Against: the concept holds man's ḥesed as fully as God's, and two of its four records (Ruth; 2 Sam 2:5-6; 9:1-7; 10:2) rest on the words and deeds of men, such as Naomi's «יַעַשׂ יְהוָה עִמָּכֶם חֶסֶד» (Ruth 1:8) and David's «וְאֶעֱשֶׂה עִמּוֹ חֶסֶד» (2 Sam 9:1).
+Not selected.
+Reason: The concept is loyal kindness within a bond, of men as of God, and YHWH's own words in it require ḥesed of His people (Hos 6:6; 4:1) or promise His ḥesed to David's son and to Israel (2 Sam 7:15; Hos 2:21), while the confession of His delight in ḥesed (Mic 7:18) and the Ruth and 2 Samuel passages are the words of men.
 
 ### U0200. Building the house: a man's line continued
 
@@ -88,9 +84,8 @@ Reason: Ruth 4:11-12 is the blessing spoken by the people and the elders at the 
 
 ### U0201. The sure house
 
-Undecided.
-Passages: 1 Sam 2:35 «וַהֲקִימֹתִי לִי כֹּהֵן נֶאֱמָן כַּאֲשֶׁר בִּלְבָבִי וּבְנַפְשִׁי יַעֲשֶׂה וּבָנִיתִי לוֹ בַּיִת נֶאֱמָן», "and I will raise up for myself a faithful priest, who shall do according to what is in my heart and in my soul, and I will build him a sure house"; 2 Sam 7:16 «וְנֶאְמַן בֵּיתְךָ וּמַמְלַכְתְּךָ עַד־עוֹלָם לְפָנֶיךָ», "and your house and your kingdom shall be made sure for ever before you".
-Reason: For: two of its three passages are YHWH's own promise in the first person, and 1 Sam 2:35 gives why He acts, that the priest will do what is in His heart. Against: what the promise declares is a house given to a man, not who YHWH is, and the third passage (1 Sam 25:28, «כִּי עָשֹׂה־יַעֲשֶׂה יְהוָה לַאדֹנִי בַּיִת נֶאֱמָן») is Abigail's.
+Not selected.
+Reason: YHWH's first-person words (1 Sam 2:35; 2 Sam 7:16) announce a promise of a sure house to a man, which grounds another matter, and 1 Sam 25:28 is Abigail's.
 
 ### U0202. The line of Perez to David
 
@@ -154,9 +149,8 @@ Reason: The one event is Qohelet's observation of death (Eccl 2:14-16; 3:19-20; 
 
 ### U0214. Pride brought low and humility given grace: YHWH alone exalted
 
-Selected.
-Passages: Obad 3-4 «זְדוֹן לִבְּךָ הִשִּׁיאֶךָ ... מִשָּׁם אוֹרִידְךָ נְאֻם־יְהוָה», "the presumption of your heart has deceived you ... from there I will bring you down, the utterance of YHWH" (again Jer 49:16); Isa 57:15 «כִּי כֹה אָמַר רָם וְנִשָּׂא שֹׁכֵן עַד וְקָדוֹשׁ שְׁמוֹ מָרוֹם וְקָדוֹשׁ אֶשְׁכּוֹן וְאֶת־דַּכָּא וּשְׁפַל־רוּחַ», "for thus says the high and lifted up One, who dwells for ever, and Holy is his name: in the high and holy place I dwell, and with the crushed and lowly of spirit"; Jer 13:9 «כֹּה אָמַר יְהוָה כָּכָה אַשְׁחִית אֶת־גְּאוֹן יְהוּדָה», "Thus says YHWH: so will I ruin the pride of Judah"; Zeph 2:8-10 «שָׁמַעְתִּי חֶרְפַּת מוֹאָב ... חַי־אָנִי נְאֻם יְהוָה צְבָאוֹת ... זֹאת לָהֶם תַּחַת גְּאוֹנָם», "I have heard the reproach of Moab ... as I live, the utterance of YHWH of hosts ... this shall they have for their pride"; Isa 2:11, the prophet's oracle, «וְנִשְׂגַּב יְהוָה לְבַדּוֹ בַּיּוֹם הַהוּא», "and YHWH alone shall be exalted in that day".
-Reason: In Obadiah, Jeremiah, Zephaniah and Isaiah YHWH Himself declares that He brings down the proud and why, and names Himself the High and Holy One who dwells with the lowly; the Proverbs, Daniel, James and 1 Peter records state the same in the words of men and do not alter that the concept is carried by God's own statements.
+Not selected.
+Reason: The concept is the pride of men and its fall: YHWH's own words in it are sentences on the proud whose reason is their pride (Obad 3-4; Jer 13:9; 49:16; Zeph 2:8-10), the rest is the sayings and confessions of men (Proverbs, Dan 4:34, Jas 4:6, 1 Pet 5:5), and the self-declaration of Isa 57:15 stands at its edge, not at its centre.
 
 ### U0215. Wise in his own eyes (חָכָם בְּעֵינָיו)
 
@@ -170,9 +164,9 @@ Reason: The concept is carried by the prophet's woe describing the leaders (Amos
 
 ### U0217. The judgement of God, and of Christ, according to works
 
-Undecided.
-Passages: Rev 22:12-13 «Ἰδοὺ ἔρχομαι ταχύ, καὶ ὁ μισθός μου μετ’ ἐμοῦ, ἀποδοῦναι ἑκάστῳ ὡς τὸ ἔργον ἐστὶν αὐτοῦ. ἐγὼ τὸ Ἄλφα καὶ τὸ Ὦ», "Behold, I am coming quickly, and my reward is with me, to give to each as his work is. I am the Alpha and the Omega"; John 5:22, 27, Jesus' words, «οὐδὲ γὰρ ὁ πατὴρ κρίνει οὐδένα, ἀλλὰ τὴν κρίσιν πᾶσαν δέδωκεν τῷ υἱῷ ... καὶ ἐξουσίαν ἔδωκεν αὐτῷ κρίσιν ποιεῖν», "for the Father judges no one, but has given all judgement to the Son ... and he gave him authority to do judgement"; Matt 25:31-34, the Son of Man's account of his own judging, «τότε ἐρεῖ ὁ βασιλεὺς», "then the King will say"; Heb 10:30, God's word quoted, «Ἐμοὶ ἐκδίκησις, ἐγὼ ἀνταποδώσω ... Κρινεῖ κύριος τὸν λαὸν αὐτοῦ», "Vengeance is mine, I will repay ... The Lord will judge his people".
-Reason: For: the words in Revelation, John and Matthew are the judge's own declaration of who he is and why he acts, and Hebrews cites God's own word. Against: almost all the concept's twenty records are the words of Qohelet (Eccl 3:17; 12:14, «כִּי אֶת־כָּל־מַעֲשֶׂה הָאֱלֹהִים יָבִא בְמִשְׁפָּט») and of the apostles (Rom 2:6; Acts 17:31), and whether the words of Jesus of himself are to be counted as God's own statements under this test is a question the test does not settle and that I do not settle by theology.
+Selected.
+Passages: John 5:22-23, Jesus' words, «οὐδὲ γὰρ ὁ πατὴρ κρίνει οὐδένα, ἀλλὰ τὴν κρίσιν πᾶσαν δέδωκεν τῷ υἱῷ, ἵνα πάντες τιμῶσι τὸν υἱὸν καθὼς τιμῶσι τὸν πατέρα», "for neither does the Father judge anyone, but He has given all judgement to the Son, so that all may honour the Son as they honour the Father"; John 5:27, 30 «καὶ ἐξουσίαν ἔδωκεν αὐτῷ κρίσιν ποιεῖν, ὅτι υἱὸς ἀνθρώπου ἐστίν ... καθὼς ἀκούω κρίνω, καὶ ἡ κρίσις ἡ ἐμὴ δικαία ἐστίν», "and He gave Him authority to do judgement, because He is the Son of Man ... as I hear, I judge, and my judgement is just"; Rev 22:12-13 «Ἰδοὺ ἔρχομαι ταχύ, καὶ ὁ μισθός μου μετ’ ἐμοῦ, ἀποδοῦναι ἑκάστῳ ὡς τὸ ἔργον ἐστὶν αὐτοῦ. ἐγὼ τὸ Ἄλφα καὶ τὸ Ὦ», "Behold, I am coming quickly, and my reward is with me, to give to each as his work is. I am the Alpha and the Omega"; Matt 16:27 «καὶ τότε ἀποδώσει ἑκάστῳ κατὰ τὴν πρᾶξιν αὐτοῦ», "and then He will repay each according to his deed" (Jesus of the Son of Man), with Matt 25:31-46; Heb 10:30, God's word named as His, «οἴδαμεν γὰρ τὸν εἰπόντα· Ἐμοὶ ἐκδίκησις, ἐγὼ ἀνταποδώσω· καὶ πάλιν· Κρινεῖ κύριος τὸν λαὸν αὐτοῦ», "for we know Him who said: Vengeance is mine, I will repay; and again: The Lord will judge His people" (again Rom 12:19, «λέγει κύριος»); Rom 14:11 «Ζῶ ἐγώ, λέγει κύριος, ὅτι ἐμοὶ κάμψει πᾶν γόνυ», "As I live, says the Lord, to me every knee shall bow".
+Reason: By the first reading the words of Jesus count, and in them the Judge declares who He is, the Son to whom the Father gave all judgement, and why the Father so acts («ἵνα πάντες τιμῶσι τὸν υἱὸν»), and the apostles quote God's own words as His; God's judging according to works is what the concept is about, not a sentence on one party, so these declarations stand at its centre, though the Ecclesiastes and many epistle passages are men's words about the same judgement.
 
 ### U0218. The work of God that man cannot find out
 
@@ -216,9 +210,8 @@ Reason: The passages are the teacher's sayings and Wisdom's own speech about the
 
 ### U0226. YHWH destroys the wisdom of the wise
 
-Undecided.
-Passages: Obad 8 «הֲלוֹא בַּיּוֹם הַהוּא נְאֻם־יְהוָה וְהַאֲבַדְתִּי חֲכָמִים מֵאֱדוֹם וּתְבוּנָה מֵהַר עֵשָׂו», "Shall it not be in that day, the utterance of YHWH, that I will destroy the wise out of Edom and understanding out of the mount of Esau?"; Jer 49:7 «כֹּה אָמַר יְהוָה צְבָאוֹת הַאֵין עוֹד חָכְמָה בְּתֵימָן», "Thus says YHWH of hosts: Is there no more wisdom in Teman?".
-Reason: For: every passage of the concept is YHWH's own word in the first person, declaring His own act. Against: the words declare what He will do to Edom's wise men and give no statement of who He is or of why He acts (Obad 7, the allies' deceit, is told of men), so they may be a declaration of judgement rather than of Himself.
+Not selected.
+Reason: YHWH's words (Obad 8; Jer 49:7) announce a sentence on the wise of Edom, which by the settled reading is not a declaration of who He is or why He acts.
 
 ### U0227. Dust and spirit
 
@@ -232,9 +225,8 @@ Reason: «כִּי הָאֱלֹהִים בַּשָּׁמַיִם וְאַתָּ�
 
 ### U0229. Oppression of the poor, and all the oppressions that are done under the sun
 
-Undecided.
-Passages: Amos 2:6-7 «כֹּה אָמַר יְהוָה עַל־שְׁלֹשָׁה פִּשְׁעֵי יִשְׂרָאֵל וְעַל־אַרְבָּעָה לֹא אֲשִׁיבֶנּוּ עַל־מִכְרָם בַּכֶּסֶף צַדִּיק ... לְמַעַן חַלֵּל אֶת־שֵׁם קָדְשִׁי», "Thus says YHWH: for three transgressions of Israel, and for four, I will not turn it back, because they sold the righteous for silver ... so as to profane my holy name"; Amos 8:7 «נִשְׁבַּע יְהוָה בִּגְאוֹן יַעֲקֹב אִם־אֶשְׁכַּח לָנֶצַח כָּל־מַעֲשֵׂיהֶם», "YHWH has sworn by the pride of Jacob: I will never forget any of their deeds"; Amos 4:2 «נִשְׁבַּע אֲדֹנָי יְהוִה בְּקָדְשׁוֹ», "the Lord YHWH has sworn by his holiness".
-Reason: For: in Amos YHWH Himself, speaking to the people, names the oppression of the poor as the reason He will not turn back His judgement, and swears by His holiness. Against: what these words declare is the people's wrong, not who YHWH is; the Ecclesiastes record, half of the concept, is Qohelet's observation (Eccl 4:1, «וָאֶרְאֶה אֶת־כָּל־הָעֲשֻׁקִים», "and I saw all the oppressions"); and 4:1 and 8:4-6 of Amos are the prophet's charge.
+Not selected.
+Reason: YHWH's words in Amos (2:6-7; 8:7) name the people's oppression of the poor as the reason of His judgement, a reason that lies in what men have done, and the Ecclesiastes half of the concept is Qohelet's observation (Eccl 4:1).
 
 ### U0230. Wealth and its limits
 
@@ -258,15 +250,13 @@ Reason: The passages are the counsel of Qohelet and the sayings of Proverbs abou
 
 ### U0234. Raising the fallen booth of David
 
-Undecided.
-Passages: Amos 9:11-12 «בַּיּוֹם הַהוּא אָקִים אֶת־סֻכַּת דָּוִיד הַנֹּפֶלֶת וְגָדַרְתִּי אֶת־פִּרְצֵיהֶן וַהֲרִסֹתָיו אָקִים וּבְנִיתִיהָ כִּימֵי עוֹלָם ... נְאֻם־יְהוָה עֹשֶׂה זֹּאת», "In that day I will raise up the booth of David that is fallen, and wall up its breaches, and raise up its ruins, and build it as in the days of old ... the utterance of YHWH who does this".
-Reason: For: the concept rests on YHWH's own first-person promise, signed with His name as the doer, and 9:12 gives its purpose («לְמַעַן»). Against: what the promise declares is the house of David raised, not who YHWH is, and its answer to 5:2 («אֵין מְקִימָהּ», "there is none to raise her") is the prophet's lament; the concept may be a promise that depends on the first group rather than one of its declarations.
+Not selected.
+Reason: YHWH's first-person words (Amos 9:11-12) announce a promise, the fallen booth of David raised, which by the settled reading grounds another matter and is not a declaration of who He is or why He acts.
 
 ### U0235. The nations called by YHWH's name
 
-Selected.
-Passages: Amos 9:12 «וְכָל־הַגּוֹיִם אֲשֶׁר־נִקְרָא שְׁמִי עֲלֵיהֶם נְאֻם־יְהוָה עֹשֶׂה זֹּאת», "and all the nations over whom my name is called, the utterance of YHWH who does this".
-Reason: The concept's one passage is YHWH's own word about His name, declaring in the first person the nations over whom it is called as His own; the judgement is hard, as its only wording stands within the promise of U0234, and is recorded in the notes.
+Not selected.
+Reason: Its one passage (Amos 9:12, «אֲשֶׁר־נִקְרָא שְׁמִי עֲלֵיהֶם») names the nations as YHWH's own within the promise of the booth of David raised to possess them, so the words speak of the nations' standing inside a promise rather than declaring who YHWH is or why He acts.
 
 ### U0236. Love (אַהֲבָה) between a man and a woman
 
@@ -351,9 +341,8 @@ Reason: Jonah 1:7, 12 is narration and Jonah's confession, and the text does not
 
 ### U0254. Justice and righteousness
 
-Selected.
-Passages: Jer 9:23 «כִּי אֲנִי יְהוָה עֹשֶׂה חֶסֶד מִשְׁפָּט וּצְדָקָה בָּאָרֶץ כִּי־בְאֵלֶּה חָפַצְתִּי נְאֻם־יְהוָה», "that I am YHWH who does loyal kindness, justice and righteousness in the earth, for in these I delight, the utterance of YHWH"; Jer 22:16 «דָּן דִּין־עָנִי וְאֶבְיוֹן אָז טוֹב הֲלוֹא־הִיא הַדַּעַת אֹתִי נְאֻם־יְהוָה», "he judged the cause of the poor and needy; then it was well; is not this to know me? the utterance of YHWH"; Isa 56:1 «כֹּה אָמַר יְהוָה שִׁמְרוּ מִשְׁפָּט וַעֲשׂוּ צְדָקָה כִּי־קְרוֹבָה יְשׁוּעָתִי לָבוֹא וְצִדְקָתִי לְהִגָּלוֹת», "Thus says YHWH: Keep justice and do righteousness, for my salvation is near to come and my righteousness to be revealed"; Amos 5:21, 24 «שָׂנֵאתִי מָאַסְתִּי חַגֵּיכֶם ... וְיִגַּל כַּמַּיִם מִשְׁפָּט וּצְדָקָה», "I hate, I despise your feasts ... but let justice roll down as waters, and righteousness"; Ezek 45:9 «כֹּה־אָמַר אֲדֹנָי יְהוִה ... וּמִשְׁפָּט וּצְדָקָה עֲשׂוּ», "Thus says the Lord YHWH ... do justice and righteousness".
-Reason: YHWH Himself declares that He does and delights in justice and righteousness, that doing them is to know Him, and commands them to His people in His own voice; the Proverbs sayings and the narrative of 1 Kings state the same in the words of men and do not alter that the concept is carried by God's own statements.
+Not selected.
+Reason: The concept's centre is justice and righteousness required of the people, their kings and judges (the Proverbs sayings; Amos 5:24; Isa 56:1; Mic 6:8; Jer 22:3; Ezek 45:9), commands in YHWH's words grounded in His own, and His declaration that He does and delights in them (Jer 9:23) grounds that requirement rather than being what the concept is about.
 
 ### U0255. YHWH the Maker and Redeemer of the poor
 
@@ -372,9 +361,8 @@ Reason: The concept is a wrong of men, forbidden to Edom in the oracle (Obad 12-
 
 ### U0258. Visitation of iniquity
 
-Selected.
-Passages: Amos 3:1-2, spoken to the people, «שִׁמְעוּ אֶת־הַדָּבָר הַזֶּה אֲשֶׁר דִּבֶּר יְהוָה עֲלֵיכֶם בְּנֵי יִשְׂרָאֵל ... רַק אֶתְכֶם יָדַעְתִּי מִכֹּל מִשְׁפְּחוֹת הָאֲדָמָה עַל־כֵּן אֶפְקֹד עֲלֵיכֶם אֵת כָּל־עֲוֺנֹתֵיכֶם», "Hear this word that YHWH has spoken against you, sons of Israel ... You only have I known of all the families of the earth; therefore I will visit upon you all your iniquities"; Amos 3:14 «כִּי בְּיוֹם פָּקְדִי פִשְׁעֵי־יִשְׂרָאֵל עָלָיו וּפָקַדְתִּי עַל־מִזְבְּחוֹת בֵּית־אֵל», "for in the day that I visit the transgressions of Israel upon him, I will visit upon the altars of Bethel"; Hos 4:9 «וּפָקַדְתִּי עָלָיו דְּרָכָיו וּמַעֲלָלָיו אָשִׁיב לוֹ», "and I will visit upon him his ways, and his deeds I will return to him".
-Reason: The concept rests wholly on YHWH's own words to His people, in which He states what He will do and why («עַל־כֵּן», "therefore", grounded in His having known them).
+Not selected.
+Reason: YHWH's words (Amos 3:2, 14; Hos 4:9) announce a sentence, the visiting of Israel's iniquities upon it, whose matter is what men have done, and by the settled reading such a sentence is not a declaration of who He is or why He acts.
 
 ### U0259. Sowing and reaping before God
 
