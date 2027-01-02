@@ -161,6 +161,8 @@ The matrix passage id is given in brackets. Where a later text takes the passage
 18. **Exod 8:18 (Exod.8.16b). Named.** «לְמַעַן תֵּדַע כִּי אֲנִי יְהוָה בְּקֶרֶב הָאָרֶץ». Pharaoh is to know, by the separating of Goshen, that YHWH is "in the midst of the land". This is the presence shown to the enemy (U0054; U0060).
 19. **Exod 10:10 (Exod.10.8b). Named, in mockery.** «יְהִי כֵן יְהוָה עִמָּכֶם כַּאֲשֶׁר אֲשַׁלַּח אֶתְכֶם». Pharaoh uses the blessing formula as a taunt (D6).
 20. **Exod 13:21-22 (Exod.13.20a). Described.** «וַיהוָה הֹלֵךְ לִפְנֵיהֶם יוֹמָם בְּעַמּוּד עָנָן ... לֹא־יָמִישׁ עַמּוּד הֶעָנָן». YHWH goes before them, day and night, without withdrawing. Later: Num 14:14; Deut 1:33; Neh 9:12, 19; Ps 99:7; Isa 52:12 (Isa.52.11a>L2, callback, holds).
+
+    - *Decided in review 1 by d01, 2027-01-02 (rv1-d05-003):* of the later texts named here, Neh 9:19 is counted as a passage of its own (section 12, note of review 1); Num 14:14, Deut 1:33 and Isa 52:12 are counted as the record has them; Neh 9:12 and Ps 99:7 are held with this passage.
 21. **Exod 14:19-20, 24 (Exod.14.19a; Exod.14.23a). Described.** «וַיִּסַּע מַלְאַךְ הָאֱלֹהִים הַהֹלֵךְ לִפְנֵי מַחֲנֵה יִשְׂרָאֵל וַיֵּלֶךְ מֵאַחֲרֵיהֶם». The messenger and the pillar go behind them, between Israel and Egypt. From the pillar YHWH looks down on Egypt's camp (14:24).
 22. **Exod 17:7 (Exod.17.7a). Named, as the people's question.** «עַל נַסֹּתָם אֶת־יְהוָה לֵאמֹר הֲיֵשׁ יְהוָה בְּקִרְבֵּנוּ אִם־אָיִן».
     - The testing is to ask whether YHWH is in their midst, on the way, when there is no water.
@@ -792,6 +794,8 @@ All are read from the library's CCAT Rahlfs.
 - **Rom 8:31** «εἰ ὁ θεὸς ὑπὲρ ἡμῶν»: the preposition is ὑπέρ ("for us"), compare Ps 118:6. Near, not counted.
 - **2 Kgs 6:16** «כִּי רַבִּים אֲשֶׁר אִתָּנוּ מֵאֲשֶׁר אוֹתָם»: the hosts with Elisha, not YHWH in the formula. The link from 2 Chr 32:7 to it holds.
 - **Neh 9:12, 19; Ps 99:7**: the pillar remembered. These are described take-ups of Exod 13:21, read and not counted separately.
+
+  *Decided in review 1 by d01, 2027-01-02 (rv1-d05-003):* a retelling of the wilderness presence is counted as a passage of its own where it states the presence in the concept's own words, or in words it adds to the account it retells; a retelling that only repeats the event is read and held with its source. This is the test by which the study already counts Isa 63:9-14 («הַשָּׂם בְּקִרְבּוֹ», words the account does not have) and Deut 1:30-33. By it, **Neh 9:19 is counted** (basis: described): «לֹא עֲזַבְתָּם בַּמִּדְבָּר אֶת־עַמּוּד הֶעָנָן לֹא־סָר מֵעֲלֵיהֶם» adds to Exod 13:22 («לֹא־יָמִישׁ») the concept's own "not forsaking" (Deut 31:6, 8; Josh 1:5), joined to the pillar that "did not depart". Neh 9:12 is read with 9:19, of which it is the first statement, and is not counted separately. Ps 78:14 («וַיַּנְחֵם בֶּעָנָן יוֹמָם»), Ps 105:39 («פָּרַשׂ עָנָן לְמָסָךְ») and Ps 99:7 («בְּעַמּוּד עָנָן יְדַבֵּר אֲלֵיהֶם», the speaking from the pillar) repeat the event without a word of the presence "with" or of not forsaking, and stay held with Exod 13:21-22. The count of section 2 becomes 142 (120 in the Old Testament); a concept link is queued on Neh.9.19a. The earlier wording is kept.
 - **Gen 24:7, 40**: the messenger sent "before you" on Abraham's servant's way. This is U0037.
 - **1 Sam 14:45** «כִּי־עִם־אֱלֹהִים עָשָׂה הַיּוֹם הַזֶּה»: Jonathan "worked with God". The human with God. Near.
 - **Ps 46:8 with Isa 8:10** («עִמָּנוּ» with YHWH of hosts and with «אֵל»): the idiom is shared. Perceived. No link.

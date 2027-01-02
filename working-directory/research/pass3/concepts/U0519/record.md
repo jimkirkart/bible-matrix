@@ -47,6 +47,8 @@ What the text excludes, by its own wording:
 
 The order is that of the reference of facts. Psalms are placed by their superscriptions or content, with the basis stated. [Corrected in review 1 by d05, 2027-01-02: two places do not follow the reference of facts. Daniel (position 26, from 605 BC) stands before Jeremiah (position 27, from 605 BC, range open), so passage 13 belongs before passage 12; and Romans (position 54, AD 55-58) stands before Acts (position 62, AD 62-64), so passages 24-25 belong before passages 22-23. The numbers are kept so that the references to them hold; the order of writing is as stated here]
 
+*Decided in review 1 by d01, 2027-01-02 (rv1-d05-006):* the placing of each psalm by its heading or content, with the basis stated, is the rule of the standing council for the Psalms within the order of writing (the reference dates the book with an open range, and its rule requires that the direction between overlapping books be judged from the texts and recorded with its basis). The link queued from Ps 89:29 to Deut 7:9 stands on the basis the record gives (Ps 89:39-46).
+
 ### Passage 1. Exodus 20:6, with Deuteronomy 5:10 (Exod.20.4b; Deut.5.7a). Describes it in other words.
 
 «וְעֹשֶׂה חֶסֶד לַאֲלָפִים לְאֹהֲבַי וּלְשֹׁמְרֵי מִצְוֺתָי», "and doing steadfast love to thousands, to those who love me and keep my commandments".
