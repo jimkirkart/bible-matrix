@@ -311,3 +311,8 @@ Reason: The passages are the elder's words (2 John 4, 6; 3 John 3-4), and the co
 
 Not selected.
 Reason: The one passage is the elder's exhortation (3 John 8).
+
+### U0643. Receiving those who go out, and partnership in their work
+
+Not selected.
+Reason: The passages are the elder's instructions on receiving travellers (2 John 10-11; 3 John 5-10), not a word of God.
