@@ -2,9 +2,8 @@ Share of member d07: every concept whose entry is in `working-directory/research
 
 ### U0426. The kingdom torn from the king and given to his servant
 
-Selected.
-Passages: 1 Kgs 11:11 «יַעַן אֲשֶׁר הָיְתָה־זֹּאת עִמָּךְ וְלֹא שָׁמַרְתָּ בְּרִיתִי וְחֻקֹּתַי אֲשֶׁר צִוִּיתִי עָלֶיךָ קָרֹעַ אֶקְרַע אֶת־הַמַּמְלָכָה מֵעָלֶיךָ», "because this has been with you and you have not kept my covenant and my statutes which I commanded you, I will surely tear the kingdom from you" (YHWH to Solomon); 1 Kgs 11:31, 33 «כֹה אָמַר יְהוָה אֱלֹהֵי יִשְׂרָאֵל הִנְנִי קֹרֵעַ אֶת־הַמַּמְלָכָה מִיַּד שְׁלֹמֹה ... יַעַן אֲשֶׁר עֲזָבוּנִי», "thus says YHWH the God of Israel: behold, I am tearing the kingdom from the hand of Solomon ... because they have forsaken me"; 1 Kgs 12:24 «כֹּה אָמַר יְהוָה ... כִּי מֵאִתִּי נִהְיָה הַדָּבָר הַזֶּה», "thus says YHWH ... for from me this thing has come about"; 1 Kgs 14:7-8 «כֹּה־אָמַר יְהוָה אֱלֹהֵי יִשְׂרָאֵל ... וָאֶקְרַע אֶת־הַמַּמְלָכָה מִבֵּית דָּוִד וָאֶתְּנֶהָ לָךְ», "thus says YHWH the God of Israel ... and I tore the kingdom from the house of David and gave it to you".
-Reason: Nearly every passage of the concept is YHWH's own word to Solomon, to Jeroboam and to the people, in which He says that the tearing is His act and gives its ground, the forsaken covenant; only 1 Kgs 12:15 is the narrator's.
+Not selected.
+Reason: The concept is a sentence announced in YHWH's words, the tearing of the kingdom, and the ground He gives for it is Solomon's and the people's forsaking of His covenant (1 Kgs 11:11, 33), a reason that lies in what men have done, so that His declaration grounds the sentence and is not the concept itself (readings 2 and 3).
 
 ### U0427. David the measure of the kings: "as David his father"
 
@@ -13,8 +12,9 @@ Reason: The concept rests on the narrator's verdict formula on the kings (1 Kgs 
 
 ### U0429. Life and death in YHWH's hand: he sustains his servant and gives life
 
-Not selected.
-Reason: The concept is named by the king of Israel's words (2 Kgs 5:7 «הַאֱלֹהִים אָנִי לְהָמִית וּלְהַחֲיוֹת») and rests on narrated feedings and raisings; YHWH's own words in it (1 Kgs 17:4, 14; 2 Kgs 1:16; 20:5-6) are particular commands and promises to one man, and the self-declaration that stands behind it (Deut 32:39) is in U0125, not in this unit's records.
+Selected.
+Passages: Deut 32:39 «רְאוּ עַתָּה כִּי אֲנִי אֲנִי הוּא וְאֵין אֱלֹהִים עִמָּדִי אֲנִי אָמִית וַאֲחַיֶּה מָחַצְתִּי וַאֲנִי אֶרְפָּא וְאֵין מִיָּדִי מַצִּיל», "see now that I, I am He, and there is no god with me; I kill and I make alive; I have wounded and I heal, and there is none who delivers from my hand" (YHWH's own words within the Song, cited by the 2 Kings record as taken up at 2 Kgs 5:7); 2 Kgs 20:5 «הִנְנִי רֹפֶא לָךְ», "behold, I am healing you" (YHWH through Isaiah).
+Reason: The concept is the principle that YHWH alone kills and makes alive, and the 2 Kings record cites as its source God's own declaration of Himself in Deut 32:39, which is what the concept is about; the king's words in 2 Kgs 5:7 repeat it as a man's and do not count by themselves (readings 4 and 5), and the narratives show it.
 
 ### U0430. Living waters going out from YHWH's house and from Jerusalem
 
@@ -33,21 +33,18 @@ Reason: The concept rests on Solomon's prayer (1 Kgs 8:30-53); YHWH's answer «�
 
 ### U0434. Man and not God: exalting oneself above every god and declaring oneself God
 
-Selected.
-Passages: Ezek 28:2 «כֹּה־אָמַר אֲדֹנָי יְהֹוִה יַעַן גָּבַהּ לִבְּךָ וַתֹּאמֶר אֵל אָנִי ... וְאַתָּה אָדָם וְלֹא־אֵל», "thus says the Lord YHWH: because your heart is lifted up and you have said, I am a god ... yet you are man and not God"; Ezek 28:6-7 «יַעַן תִּתְּךָ אֶת־לְבָבְךָ כְּלֵב אֱלֹהִים לָכֵן הִנְנִי מֵבִיא עָלֶיךָ זָרִים», "because you have set your heart as the heart of God, therefore behold, I am bringing strangers upon you"; Ezek 28:10 «כִּי אֲנִי דִבַּרְתִּי נְאֻם אֲדֹנָי יְהוִה», "for I have spoken, declares the Lord YHWH"; Ezek 29:9 «וְיָדְעוּ כִּי־אֲנִי יְהוָה יַעַן אָמַר יְאֹר לִי וַאֲנִי עָשִׂיתִי», "and they shall know that I am YHWH, because he said, The Nile is mine and I made it"; Ezek 31:10 «לָכֵן כֹּה אָמַר אֲדֹנָי יְהוִה יַעַן אֲשֶׁר גָּבַהְתָּ בְּקוֹמָה», "therefore thus says the Lord YHWH: because you were lifted up in height".
-Reason: The Ezekiel passages, which hold most of the concept, are YHWH's own oracles, in which He sets Himself as God against the man who claims to be a god and states that claim as the ground of His act and the knowledge of Himself as its end; 2 Thess 2:4 is Paul's and is not the ground of the selection.
+Not selected.
+Reason: The concept is the ruler's claim to be a god and YHWH's sentence on it; His words «וְאַתָּה אָדָם וְלֹא־אֵל» (Ezek 28:2) and "they shall know that I am YHWH" (29:9) ground that sentence, whose stated cause is the ruler's pride, a reason that lies in what men have done (readings 2 and 3).
 
 ### U0435. The pit and the lower land
 
-Selected.
-Passages: Ezek 26:19-20 «כִּי כֹה אָמַר אֲדֹנָי יְהוִה ... וְהוֹרַדְתִּיךְ אֶת־יוֹרְדֵי בוֹר ... וְהוֹשַׁבְתִּיךְ בְּאֶרֶץ תַּחְתִּיּוֹת», "for thus says the Lord YHWH ... and I will bring you down with those who go down to the pit ... and I will make you dwell in the lower land"; Ezek 31:14 «לְמַעַן אֲשֶׁר לֹא־יִגְבְּהוּ בְקוֹמָתָם כָּל־עֲצֵי־מַיִם ... כִּי־כֻלָּם נִתְּנוּ לַמָּוֶת אֶל־אֶרֶץ תַּחְתִּית», "so that none of the trees by the waters may be lifted up in their height ... for all of them are given to death, to the lower land"; Ezek 31:16 «בְּהוֹרִדִי אֹתוֹ שְׁאוֹלָה אֶת־יוֹרְדֵי בוֹר», "when I brought him down to Sheol with those who go down to the pit"; Ezek 32:32 «כִּי־נָתַתִּי אֶת־חִתִּיתוֹ בְּאֶרֶץ חַיִּים ... נְאֻם אֲדֹנָי יְהוִה», "for I have put his terror in the land of the living ... declares the Lord YHWH".
-Reason: All the passages are YHWH's own oracles, in which He says that He brings the proud nations down to the pit and states the purpose, that no tree lift itself up; the long lament of Ezek 32:18-31 describes the dead, but it is spoken as His word and closes with His own "I have put".
+Not selected.
+Reason: The concept is the pit and the lower land to which YHWH says He brings the proud nations down (Ezek 26:19-20; 31:14-18; 32:18-32), a sentence announced in His words, and the purpose He gives grounds that sentence rather than being the concept (reading 3).
 
 ### U0436. Gog, the last enemy
 
-Selected.
-Passages: Ezek 38:16 «וַהֲבִאוֹתִיךָ עַל־אַרְצִי לְמַעַן דַּעַת הַגּוֹיִם אֹתִי בְּהִקָּדְשִׁי בְךָ לְעֵינֵיהֶם גּוֹג», "and I will bring you against my land, so that the nations may know me, when I am sanctified through you before their eyes, O Gog"; Ezek 38:23 «וְהִתְגַּדִּלְתִּי וְהִתְקַדִּשְׁתִּי וְנוֹדַעְתִּי לְעֵינֵי גּוֹיִם רַבִּים וְיָדְעוּ כִּי־אֲנִי יְהוָה», "and I will magnify myself and sanctify myself and make myself known before the eyes of many nations, and they shall know that I am YHWH"; Ezek 39:7 «וְאֶת־שֵׁם קָדְשִׁי אוֹדִיעַ בְּתוֹךְ עַמִּי יִשְׂרָאֵל ... וְיָדְעוּ הַגּוֹיִם כִּי־אֲנִי יְהוָה קָדוֹשׁ בְּיִשְׂרָאֵל», "and my holy name I will make known in the midst of my people Israel ... and the nations shall know that I am YHWH, the Holy One in Israel".
-Reason: The concept is YHWH's own word, which states as the purpose of bringing Gog and defeating him that He be sanctified and His holy name be known.
+Not selected.
+Reason: The concept is Gog and his overthrow, a sentence announced in YHWH's words; His purpose that He be sanctified and known (Ezek 38:16, 23; 39:7) grounds it, and that purpose as the concept itself is U0439 (reading 3).
 
 ### U0437. YHWH the advocate and redeemer of the wronged
 
@@ -56,9 +53,8 @@ Reason: The passages are the sufferer's prayer and confession in Lamentations (L
 
 ### U0438. Wisdom given by God to judge: "a hearing heart"
 
-Undecided.
-Passages: 1 Kgs 3:11-12 «וַיֹּאמֶר אֱלֹהִים אֵלָיו יַעַן אֲשֶׁר שָׁאַלְתָּ אֶת־הַדָּבָר הַזֶּה ... הִנֵּה עָשִׂיתִי כִּדְבָרֶיךָ הִנֵּה נָתַתִּי לְךָ לֵב חָכָם וְנָבוֹן», "and God said to him: because you have asked this thing ... behold, I have done according to your words; behold, I have given you a wise and discerning heart".
-Reason: For selection, the gift on which the concept rests is stated in God's own word, with its ground (3:11-14); against it, the concept's other passages are Solomon's request (3:9), the narrated judgement (3:16-28) and the narrator's and the queen's statements of his wisdom (5:9, 26; 10:6-9, 23-24), so that God's word is one part of the concept and not its whole.
+Not selected.
+Reason: The concept is the gift of wisdom to Solomon, which God's word announces with a ground in Solomon's request (1 Kgs 3:11-12), while the rest is Solomon's prayer and the narrated wisdom, so that no declaration of who God is or why He acts stands at its centre (readings 2 and 3).
 
 ### U0439. For the sake of his name: the holy name
 
@@ -74,32 +70,28 @@ Reason: The Ezekiel half of the concept is YHWH's own word, stating the measure 
 
 ### U0441. Each one's own way: the soul who sins shall die
 
-Selected.
-Passages: Ezek 18:4 «הֵן כָּל־הַנְּפָשׁוֹת לִי הֵנָּה כְּנֶפֶשׁ הָאָב וּכְנֶפֶשׁ הַבֵּן לִי־הֵנָּה הַנֶּפֶשׁ הַחֹטֵאת הִיא תָמוּת», "behold, all souls are mine; as the soul of the father, so the soul of the son is mine: the soul that sins, it shall die"; Ezek 14:14 «הֵמָּה בְצִדְקָתָם יְנַצְּלוּ נַפְשָׁם נְאֻם אֲדֹנָי יְהוִה», "they by their righteousness would deliver their own souls, declares the Lord YHWH".
-Reason: The concept is YHWH's own answer to the proverb, in which He declares that all souls are His and states the rule by which He judges each.
+Not selected.
+Reason: The concept is the rule by which each soul is judged by its own way (Ezek 18:4, 20; 14:14), a sentence whose cause lies in each man's deeds; YHWH's «כָּל־הַנְּפָשׁוֹת לִי הֵנָּה» grounds the rule, and His declaration that His way is right is the centre of U0440 (readings 2 and 3).
 
 ### U0442. The fathers' iniquity borne by the sons
 
 Not selected.
-Reason: The passage is the people's confession in Lamentations (Lam 5:7, 16), not God's word.
+Reason: The passages are the people's confession in Lamentations (Lam 5:7, 16), and YHWH's words of Exod 20:5 that stand behind them state a cause that lies in the fathers' sin, grounding a sentence rather than being the concept (readings 2, 3 and 5).
 
 ### U0443. Sodom set forth as the measure and example of sin and of overthrow
 
-Undecided.
-Passages: Ezek 16:48, 50 «חַי־אָנִי נְאֻם אֲדֹנָי יְהוִה אִם־עָשְׂתָה סְדֹם אֲחוֹתֵךְ ... כַּאֲשֶׁר עָשִׂית אַתְּ ... וָאָסִיר אֶתְהֶן כַּאֲשֶׁר רָאִיתִי», "as I live, declares the Lord YHWH, Sodom your sister has not done as you have done ... and I removed them when I saw it"; Jer 23:14 «הָיוּ־לִי כֻלָּם כִּסְדֹם», "they have all become to me like Sodom"; Jer 49:18 «כְּמַהְפֵּכַת סְדֹם וַעֲמֹרָה וּשְׁכֵנֶיהָ אָמַר יְהוָה», "as the overthrow of Sodom and Gomorrah and its neighbours, says YHWH".
-Reason: For selection, much of what the entry includes is YHWH's own word weighing Jerusalem's sin by Sodom and stating why He removed Sodom (Ezek 16:46-56; Jer 23:14; 49:18; 50:40); against it, the two records merged in the unit rest on the poet's words (Lam 4:6) and on Jude's (Jude 7), and the concept is a measure used of sin and ruin rather than a declaration of who God is.
+Not selected.
+Reason: The concept is Sodom used as the measure of sin and of overthrow, in YHWH's oracles (Ezek 16:46-56; Jer 23:14; 49:18) and in the poet's and Jude's words (Lam 4:6; Jude 7), so that His words give a sentence and its measure and not a declaration of who He is or why He acts (reading 3).
 
 ### U0444. The defiled sanctuary and land
 
-Selected.
-Passages: Ezek 5:11 «חַי־אָנִי נְאֻם אֲדֹנָי יְהוִה אִם־לֹא יַעַן אֶת־מִקְדָּשִׁי טִמֵּאת ... וְגַם־אֲנִי אֶגְרַע», "as I live, declares the Lord YHWH, surely because you have defiled my sanctuary ... I too will withdraw"; Ezek 36:17-18 «וַיְטַמְּאוּ אוֹתָהּ בְּדַרְכָּם ... וָאֶשְׁפֹּךְ חֲמָתִי עֲלֵיהֶם עַל־הַדָּם», "and they defiled it by their way ... and I poured out my fury upon them for the blood"; Ezek 43:7 «אֶת־מְקוֹם כִּסְאִי ... אֲשֶׁר אֶשְׁכָּן־שָׁם בְּתוֹךְ בְּנֵי־יִשְׂרָאֵל לְעוֹלָם וְלֹא יְטַמְּאוּ עוֹד בֵּית־יִשְׂרָאֵל שֵׁם קָדְשִׁי», "the place of my throne ... where I will dwell in the midst of the sons of Israel for ever, and the house of Israel shall no more defile my holy name".
-Reason: The concept is YHWH's own word, in which the defiling of His sanctuary and land is the ground He states for His withdrawal and His fury, and His dwelling for ever the ground of the promise that His name be defiled no more.
+Not selected.
+Reason: The defiling of sanctuary and land is the ground YHWH gives for His withdrawal and His fury (Ezek 5:11; 36:17-18), a reason that lies in what men have done, and His dwelling for ever (43:7) grounds a promise; the concept is the defiling, not the declaration (readings 2 and 3).
 
 ### U0445. The law of the house
 
-Undecided.
-Passages: Ezek 43:7-9 «אֶת־מְקוֹם כִּסְאִי ... וְשָׁכַנְתִּי בְתוֹכָם לְעוֹלָם», "the place of my throne ... and I will dwell in their midst for ever"; Ezek 43:12 «זֹאת תּוֹרַת הַבָּיִת», "this is the law of the house"; Ezek 44:5-7 «וַיֹּאמֶר אֵלַי יְהֹוָה ... כֹּה אָמַר אֲדֹנָי יְהוִה רַב־לָכֶם מִכָּל־תּוֹעֲבוֹתֵיכֶם ... לְחַלְּלוֹ אֶת־בֵּיתִי», "and YHWH said to me ... thus says the Lord YHWH: enough of all your abominations ... to profane my house".
-Reason: For selection, the law of the house is given as YHWH's own word, spoken from the house and grounded in His dwelling there for ever (43:6-9; 44:5-9); against it, the body of the concept (43:13-46:24) is measures and ordinances for altar, priests and offerings, which state what is to be done and not who He is or why He acts.
+Not selected.
+Reason: The law of the house is given in YHWH's word, but its body is ordinances for altar, priests and offerings (Ezek 43:13-46:24), and His dwelling there for ever (43:7-9) only grounds them (reading 3).
 
 ### U0446. Eden, the garden of God
 
@@ -138,21 +130,19 @@ Reason: The passages are the narrator's and Ezra's and Nehemiah's own statements
 
 ### U0456. YHWH's choice
 
-Undecided.
-Passages: 1 Chr 17:7 «כֹּה אָמַר יְהוָה צְבָאוֹת אֲנִי לְקַחְתִּיךָ מִן־הַנָּוֶה מִן־אַחֲרֵי הַצֹּאן לִהְיוֹת נָגִיד עַל עַמִּי יִשְׂרָאֵל», "thus says YHWH of hosts: I took you from the pasture, from following the sheep, to be ruler over my people Israel"; 1 Chr 28:6 «וַיֹּאמֶר לִי שְׁלֹמֹה בִנְךָ הוּא־יִבְנֶה בֵיתִי ... כִּי־בָחַרְתִּי בוֹ לִי לְבֵן וַאֲנִי אֶהְיֶה־לּוֹ לְאָב», "and he said to me: Solomon your son, he shall build my house ... for I have chosen him to be my son, and I will be a father to him".
-Reason: For selection, the choice is stated in God's own first person in the two passages above, the second as the ground of Solomon's building; against it, most of the concept's passages are David's speech and the Chronicler's narrative (1 Chr 5:2; 15:2; 16:13; 28:4-5, 10; 29:1), and 28:6 is God's word only as David reports it.
+Not selected.
+Reason: The concept is YHWH's choice of Judah, David, Solomon and the Levites for their service, stated chiefly in David's speech, a psalm and the Chronicler's narrative (1 Chr 5:2; 15:2; 16:13; 28:4-5, 10; 29:1), and God's own words (17:7; 28:6, which David gives as His and so count by reading 4) announce an office, so that the declaration is not at the centre of the concept's passages (reading 3).
 
 ### U0457. Yahweh's chosen servant and signet
 
-Selected.
-Passages: Hag 2:23 «בַּיּוֹם הַהוּא נְאֻם־יְהוָה צְבָאוֹת אֶקָּחֲךָ זְרֻבָּבֶל בֶּן־שְׁאַלְתִּיאֵל עַבְדִּי נְאֻם־יְהוָה וְשַׂמְתִּיךָ כַּחוֹתָם כִּי־בְךָ בָחַרְתִּי נְאֻם יְהוָה צְבָאוֹת», "on that day, declares YHWH of hosts, I will take you, Zerubbabel son of Shealtiel, my servant, declares YHWH, and I will set you as a signet, for I have chosen you, declares YHWH of hosts".
-Reason: The concept is one word of YHWH, in which He declares what He will do and gives His choice as its ground.
+Not selected.
+Reason: YHWH's «כִּי־בְךָ בָחַרְתִּי» (Hag 2:23) grounds the office He announces for Zerubbabel, the signet, which is what the concept is about (reading 3).
 
 ### U0458. YHWH chooses Jerusalem again
 
 Selected.
-Passages: Zech 1:16-17 «לָכֵן כֹּה־אָמַר יְהוָה שַׁבְתִּי לִירוּשָׁלִַם בְּרַחֲמִים ... כֹּה אָמַר יְהוָה צְבָאוֹת ... וְנִחַם יְהוָה עוֹד אֶת־צִיּוֹן וּבָחַר עוֹד בִּירוּשָׁלִָם», "therefore thus says YHWH: I have returned to Jerusalem with compassion ... thus says YHWH of hosts ... and YHWH will again comfort Zion and will again choose Jerusalem"; Zech 3:2 «וַיֹּאמֶר יְהוָה אֶל־הַשָּׂטָן יִגְעַר יְהוָה בְּךָ הַשָּׂטָן וְיִגְעַר יְהוָה בְּךָ הַבֹּחֵר בִּירוּשָׁלִָם», "and YHWH said to the accuser: YHWH rebuke you, accuser; YHWH who chooses Jerusalem rebuke you".
-Reason: The renewed choice is stated in YHWH's own oracles and in His own rebuke of the accuser, where it is the ground of His act; Zech 2:16 stands within the oracle of 2:10-17.
+Passages: Zech 1:14 «כֹּה אָמַר יְהוָה צְבָאוֹת קִנֵּאתִי לִירוּשָׁלִַם וּלְצִיּוֹן קִנְאָה גְדוֹלָה», "thus says YHWH of hosts: I am jealous for Jerusalem and for Zion with great jealousy"; Zech 1:16-17 «לָכֵן כֹּה־אָמַר יְהוָה שַׁבְתִּי לִירוּשָׁלִַם בְּרַחֲמִים ... וּבָחַר עוֹד בִּירוּשָׁלִָם», "therefore thus says YHWH: I have returned to Jerusalem with compassion ... and He will again choose Jerusalem"; Zech 3:2 «יִגְעַר יְהוָה בְּךָ הַבֹּחֵר בִּירוּשָׁלִָם», "YHWH who chooses Jerusalem rebuke you".
+Reason: The concept is the renewed choice itself, declared in YHWH's own oracles and grounded in reasons that lie in Him, His jealousy and His compassion (1:14, 16), not in what Jerusalem has done; His choice is also named as His own title in His rebuke of the accuser.
 
 ### U0459. Praise and thanksgiving to YHWH
 
@@ -166,15 +156,13 @@ Reason: The command to rejoice is Moses' speech in Deuteronomy and the joy is na
 
 ### U0461. Yahweh's house before his people's own houses
 
-Selected.
-Passages: Hag 1:4 «הַעֵת לָכֶם אַתֶּם לָשֶׁבֶת בְּבָתֵּיכֶם סְפוּנִים וְהַבַּיִת הַזֶּה חָרֵב», "is it a time for you yourselves to dwell in your panelled houses, while this house lies waste?"; Hag 1:9 «יַעַן מֶה נְאֻם יְהוָה צְבָאוֹת יַעַן בֵּיתִי אֲשֶׁר־הוּא חָרֵב וְאַתֶּם רָצִים אִישׁ לְבֵיתוֹ», "because of what? declares YHWH of hosts. Because of my house that lies waste, while you run each to his own house".
-Reason: The concept is YHWH's word spoken directly to the people, in which He gives the neglect of His house as the ground of His withholding.
+Not selected.
+Reason: The ground YHWH gives for the drought is the people's neglect of His house (Hag 1:4, 9), a reason that lies in what men have done, and the concept is the rebuke and its charge (readings 2 and 3).
 
 ### U0462. The glory of the house
 
-Selected.
-Passages: Hag 1:8 «וּבְנוּ הַבָּיִת וְאֶרְצֶה־בּוֹ וְאֶכָּבְדָה אָמַר יְהוָה», "and build the house, and I will take pleasure in it and I will be glorified, says YHWH"; Hag 2:7 «וּמִלֵּאתִי אֶת־הַבַּיִת הַזֶּה כָּבוֹד אָמַר יְהוָה צְבָאוֹת», "and I will fill this house with glory, says YHWH of hosts"; Hag 2:9 «גָּדוֹל יִהְיֶה כְּבוֹד הַבַּיִת הַזֶּה הָאַחֲרוֹן מִן־הָרִאשׁוֹן אָמַר יְהוָה צְבָאוֹת וּבַמָּקוֹם הַזֶּה אֶתֵּן שָׁלוֹם», "greater shall be the latter glory of this house than the former, says YHWH of hosts, and in this place I will give peace".
-Reason: The concept is YHWH's own word to the people, in which He states the purpose of the building, that He be glorified, and declares what He will do in the house.
+Not selected.
+Reason: The concept is the glory of the house, a promise announced in YHWH's words (Hag 2:7, 9); His purpose «וְאֶכָּבְדָה» (1:8) grounds the command to build, and the promise is not a declaration of who He is (reading 3).
 
 ### U0463. Continuity with the first house
 
@@ -188,9 +176,8 @@ Reason: The passage is David's prayer for the assembly (1 Chr 29:14-16), not God
 
 ### U0465. The kingdom of YHWH and his throne, in the hand of David's sons
 
-Undecided.
-Passages: 1 Chr 17:14 «וְהַעֲמַדְתִּיהוּ בְּבֵיתִי וּבְמַלְכוּתִי עַד־הָעוֹלָם», "and I will set him in my house and in my kingdom for ever" (YHWH's word through Nathan); 1 Chr 28:5 «לָשֶׁבֶת עַל־כִּסֵּא מַלְכוּת יְהוָה עַל־יִשְׂרָאֵל», "to sit on the throne of the kingdom of YHWH over Israel" (David).
-Reason: For selection, the concept turns on God's own change of "your kingdom" to "my kingdom" (1 Chr 17:14), a declaration that the kingdom is His; against it, every other passage of the concept is the speech of David, of Abijah and of the queen of Sheba, or the Chronicler's narrative (1 Chr 28:5; 29:11, 23; 2 Chr 9:8; 13:8; 21:7).
+Not selected.
+Reason: Apart from YHWH's «וּבְמַלְכוּתִי» in a promise to David's son (1 Chr 17:14), every passage is the speech of David, Abijah and the queen of Sheba or the Chronicler's narrative (1 Chr 28:5; 29:11, 23; 2 Chr 9:8; 13:8), so that no declaration of God stands at the centre of the concept (reading 3).
 
 ### U0467. YHWH stirs the spirit and turns the heart
 
@@ -204,123 +191,106 @@ Reason: The passages are the song, the elders' answer and Ezra's prayer (Ezra 3:
 
 ### U0470. Consider your ways (set your heart)
 
-Selected.
-Passages: Hag 1:5 «וְעַתָּה כֹּה אָמַר יְהוָה צְבָאוֹת שִׂימוּ לְבַבְכֶם עַל־דַּרְכֵיכֶם», "and now thus says YHWH of hosts: set your heart on your ways"; Hag 2:17-18 «הִכֵּיתִי אֶתְכֶם ... וְאֵין־אֶתְכֶם אֵלַי נְאֻם־יְהוָה שִׂימוּ־נָא לְבַבְכֶם מִן־הַיּוֹם הַזֶּה וָמָעְלָה», "I struck you ... yet you did not turn to me, declares YHWH. Set your heart, now, from this day onward".
-Reason: The concept is YHWH's word spoken directly to the people, in which He calls them to weigh their ways and tells them that the drought and the blows were His acts and why.
+Not selected.
+Reason: The concept is a command, "set your heart on your ways" (Hag 1:5, 7; 2:15, 18), with the blows He sent as its ground and the people's not turning as the cause (readings 2 and 3).
 
 ### U0471. The covenant word of the exodus
 
 Selected.
-Passages: Hag 2:4-5 «וַעֲשׂוּ כִּי־אֲנִי אִתְּכֶם נְאֻם יְהוָה צְבָאוֹת אֶת־הַדָּבָר אֲשֶׁר־כָּרַתִּי אִתְּכֶם בְּצֵאתְכֶם מִמִּצְרַיִם וְרוּחִי עֹמֶדֶת בְּתוֹכְכֶם אַל־תִּירָאוּ», "and work, for I am with you, declares YHWH of hosts, the word that I cut with you when you came out of Egypt, and my spirit stands in your midst: do not fear".
-Reason: The concept is YHWH's word spoken directly to the people, in which He declares His presence and His covenant word as the ground of their not fearing.
+Passages: Hag 2:4-5 «כִּי־אֲנִי אִתְּכֶם נְאֻם יְהוָה צְבָאוֹת אֶת־הַדָּבָר אֲשֶׁר־כָּרַתִּי אִתְּכֶם בְּצֵאתְכֶם מִמִּצְרַיִם וְרוּחִי עֹמֶדֶת בְּתוֹכְכֶם», "for I am with you, declares YHWH of hosts, the word that I cut with you when you came out of Egypt, and my spirit stands in your midst"; Exod 34:27 «כִּי עַל־פִּי הַדְּבָרִים הָאֵלֶּה כָּרַתִּי אִתְּךָ בְּרִית וְאֶת־יִשְׂרָאֵל», "for according to these words I have cut a covenant with you and with Israel" (YHWH to Moses, cited by the Haggai record as taken up).
+Reason: The concept is the covenant word itself, which YHWH declares as His own, with His presence and His spirit, and which He gives as the ground of "do not fear"; the ground lies in Him, His covenant, and is what the concept is about (readings 2, 3 and 5).
 
 ### U0472. The wealth of the nations brought to Yahweh's house
 
-Selected.
-Passages: Hag 2:7-8 «וְהִרְעַשְׁתִּי אֶת־כָּל־הַגּוֹיִם וּבָאוּ חֶמְדַּת כָּל־הַגּוֹיִם ... לִי הַכֶּסֶף וְלִי הַזָּהָב נְאֻם יְהוָה צְבָאוֹת», "and I will shake all the nations, and the treasure of all the nations shall come ... mine is the silver and mine is the gold, declares YHWH of hosts".
-Reason: The concept is YHWH's own word, in which He declares that the silver and the gold are His as the ground of the nations' treasure coming to His house.
+Not selected.
+Reason: The concept is the nations' treasure coming to the house, a promise announced in YHWH's words, which His «לִי הַכֶּסֶף וְלִי הַזָּהָב» (Hag 2:8) grounds (reading 3).
 
 ### U0473. "Yet once more I will shake the heavens and the earth": the shaking and the kingdom that cannot be shaken
 
-Selected.
-Passages: Hag 2:6-7 «כִּי כֹה אָמַר יְהוָה צְבָאוֹת עוֹד אַחַת מְעַט הִיא וַאֲנִי מַרְעִישׁ אֶת־הַשָּׁמַיִם וְאֶת־הָאָרֶץ ... וְהִרְעַשְׁתִּי אֶת־כָּל־הַגּוֹיִם», "for thus says YHWH of hosts: once more, it is a little while, and I am shaking the heavens and the earth ... and I will shake all the nations"; Hag 2:21 «אֲנִי מַרְעִישׁ אֶת־הַשָּׁמַיִם וְאֶת־הָאָרֶץ», "I am shaking the heavens and the earth"; Heb 12:26 «νῦν δὲ ἐπήγγελται λέγων· Ἔτι ἅπαξ ἐγὼ σείσω οὐ μόνον τὴν γῆν ἀλλὰ καὶ τὸν οὐρανόν», "but now he has promised, saying: yet once more I will shake not only the earth but also the heaven".
-Reason: The concept is YHWH's own first-person word of what He will do and to what end (Hag 2:6-9, 21-23), and Hebrews takes it up as the promise God Himself spoke; the reading of "once more" in Heb 12:27 is the writer's.
+Not selected.
+Reason: The concept is the shaking of heaven and earth and the kingdom that cannot be shaken, a promise of YHWH's act (Hag 2:6-7, 21; Heb 12:26-28) and not a declaration of who He is or why He acts (reading 3).
 
 ### U0474. The overthrow of the kingdoms of the nations
 
-Selected.
-Passages: Hag 2:22 «וְהָפַכְתִּי כִּסֵּא מַמְלָכוֹת וְהִשְׁמַדְתִּי חֹזֶק מַמְלְכוֹת הַגּוֹיִם וְהָפַכְתִּי מֶרְכָּבָה וְרֹכְבֶיהָ», "and I will overthrow the throne of kingdoms, and I will destroy the strength of the kingdoms of the nations, and I will overthrow the chariot and its riders".
-Reason: The concept is one word of YHWH in the first person declaring His own act, spoken with its purpose in the choosing of Zerubbabel that follows (Hag 2:21-23); it names the act more than its ground, which is why it stands near the line.
+Not selected.
+Reason: The concept is YHWH's announced overthrow of the kingdoms (Hag 2:22), a sentence in His words that states the act and not its ground in Him (reading 3).
 
 ### U0476. The accuser rebuked
 
-Selected.
-Passages: Zech 3:2 «וַיֹּאמֶר יְהוָה אֶל־הַשָּׂטָן יִגְעַר יְהוָה בְּךָ הַשָּׂטָן וְיִגְעַר יְהוָה בְּךָ הַבֹּחֵר בִּירוּשָׁלִָם הֲלוֹא זֶה אוּד מֻצָּל מֵאֵשׁ», "and YHWH said to the accuser: YHWH rebuke you, accuser; YHWH who chooses Jerusalem rebuke you; is not this a brand plucked from the fire?"; Zech 3:4 «רְאֵה הֶעֱבַרְתִּי מֵעָלֶיךָ עֲוֺנֶךָ», "see, I have caused your iniquity to pass from you".
-Reason: The concept rests on YHWH's own rebuke, which gives His choice of Jerusalem and His plucking of the priest from the fire as the ground of His act, and on the word that removes the guilt.
+Not selected.
+Reason: The concept is the rebuke of the accuser and the removal of the priest's guilt (Zech 3:1-5); YHWH's choice of Jerusalem grounds the rebuke, and that choice as the concept itself is U0458 (reading 3).
 
 ### U0477. The work of the hands under curse and blessing
 
-Selected.
-Passages: Hag 1:11 «וָאֶקְרָא חֹרֶב עַל־הָאָרֶץ ... וְעַל כָּל־יְגִיעַ כַּפָּיִם», "and I called a drought on the land ... and on all the labour of the hands"; Hag 2:17 «הִכֵּיתִי אֶתְכֶם בַּשִּׁדָּפוֹן וּבַיֵּרָקוֹן וּבַבָּרָד אֵת כָּל־מַעֲשֵׂה יְדֵיכֶם וְאֵין־אֶתְכֶם אֵלַי נְאֻם־יְהוָה», "I struck you with blight and with mildew and with hail, all the work of your hands, yet you did not turn to me, declares YHWH"; Hag 2:19 «מִן־הַיּוֹם הַזֶּה אֲבָרֵךְ», "from this day I will bless".
-Reason: Every passage is YHWH's word to the people in which He says that the curse and the blessing on their labour are His own acts, and why.
+Not selected.
+Reason: The curse and the blessing on the labour of the hands are acts YHWH announces as His (Hag 1:11; 2:17, 19), grounded in the people's neglect and their not turning, a reason that lies in what men have done (readings 2 and 3).
 
 ### U0478. Blessing from this day
 
-Selected.
-Passages: Hag 2:18-19 «שִׂימוּ־נָא לְבַבְכֶם מִן־הַיּוֹם הַזֶּה וָמָעְלָה ... מִן־הַיּוֹם הַזֶּה אֲבָרֵךְ», "set your heart, now, from this day onward ... from this day I will bless".
-Reason: The concept is YHWH's own promise spoken directly to the people, set by Him against the curse He says He sent (2:16-17).
+Not selected.
+Reason: The concept is a promise, "from this day I will bless" (Hag 2:19), announced in YHWH's words, and not a declaration of who He is or why He acts (reading 3).
 
 ### U0479. YHWH the giver of rain
 
-Undecided.
-Passages: Zech 8:12 «כִּי־זֶרַע הַשָּׁלוֹם ... וְהַשָּׁמַיִם יִתְּנוּ טַלָּם וְהִנְחַלְתִּי אֶת־שְׁאֵרִית הָעָם הַזֶּה אֶת־כָּל־אֵלֶּה», "for the seed of peace ... and the heavens shall give their dew, and I will cause the remnant of this people to inherit all these things"; Zech 10:1 «שַׁאֲלוּ מֵיְהוָה מָטָר ... יְהוָה עֹשֶׂה חֲזִיזִים», "ask rain of YHWH ... YHWH makes the storm clouds".
-Reason: For selection, the dew given again is YHWH's own first-person word (8:12), and the whole of Zech 9-14 is headed as "the burden of the word of YHWH" (9:1); against it, the passage that names the concept (10:1-2) is an exhortation that speaks of YHWH in the third person, as does 14:17, so that the concept rests as much on the prophet's voice as on God's.
+Not selected.
+Reason: YHWH's first person in the concept is a promise (Zech 8:12) and a sentence (14:17), and the words that name Him the giver of rain close an exhortation to ask Him for it (10:1), so that the declaration grounds a command (reading 3).
 
 ### U0480. Truth, justice and mercy required
 
-Selected.
-Passages: Zech 7:9-10 «כֹּה אָמַר יְהוָה צְבָאוֹת לֵאמֹר מִשְׁפַּט אֱמֶת שְׁפֹטוּ וְחֶסֶד וְרַחֲמִים עֲשׂוּ אִישׁ אֶת־אָחִיו», "thus says YHWH of hosts: judge true judgement, and do steadfast love and compassion each to his brother"; Zech 8:17 «וּשְׁבֻעַת שֶׁקֶר אַל־תֶּאֱהָבוּ כִּי אֶת־כָּל־אֵלֶּה אֲשֶׁר שָׂנֵאתִי נְאֻם־יְהוָה», "and do not love a false oath, for all these are what I hate, declares YHWH".
-Reason: The requirement is YHWH's word spoken directly to the people, and He grounds it in a declaration of Himself: these are the things He hates.
+Not selected.
+Reason: The concept is the requirement of true judgement and mercy (Zech 7:9-10; 8:16-17), a command closed by YHWH's «אֲשֶׁר שָׂנֵאתִי», which grounds it, as reading 3 names.
 
 ### U0481. Fasting turned to feasting
 
-Selected.
-Passages: Zech 7:5 «אֱמֹר אֶל־כָּל־עַם הָאָרֶץ ... הֲצוֹם צַמְתֻּנִי אָנִי», "say to all the people of the land ... did you fast to me, to me?"; Zech 8:19 «כֹּה־אָמַר יְהוָה צְבָאוֹת צוֹם הָרְבִיעִי ... יִהְיֶה לְבֵית־יְהוּדָה לְשָׂשׂוֹן וּלְשִׂמְחָה ... וְהָאֱמֶת וְהַשָּׁלוֹם אֱהָבוּ», "thus says YHWH of hosts: the fast of the fourth month ... shall be to the house of Judah for gladness and joy ... so love truth and peace".
-Reason: Both halves of the concept are YHWH's word spoken directly to the people, questioning for whom they fasted and declaring what He will turn the fasts into.
+Not selected.
+Reason: The concept is YHWH's question about the fasts and His promise to turn them to feasts (Zech 7:5; 8:19), a promise in His words and not a declaration of who He is or why He acts (reading 3).
 
 ### U0482. The king who comes
 
-Undecided.
-Passages: Zech 9:9-10 «הִנֵּה מַלְכֵּךְ יָבוֹא לָךְ צַדִּיק וְנוֹשָׁע הוּא ... וְהִכְרַתִּי־רֶכֶב מֵאֶפְרַיִם וְסוּס מִירוּשָׁלִַם», "behold, your king comes to you, righteous and saved is he ... and I will cut off the chariot from Ephraim and the horse from Jerusalem".
-Reason: For selection, the announcement is YHWH's own word to Zion, as His first person in 9:10 shows, with His own act of cutting off chariot and horse; against it, what the words declare is the king, his character and his rule, and not who YHWH is or why He acts.
+Not selected.
+Reason: YHWH's word to Zion (Zech 9:9-10) announces the king, his character and his rule, and not who YHWH is or why He acts (reading 3).
 
 ### U0483. The pierced one, and the mourning over him
 
-Selected.
-Passages: Zech 12:10 «וְשָׁפַכְתִּי עַל־בֵּית דָּוִיד וְעַל יוֹשֵׁב יְרוּשָׁלִַם רוּחַ חֵן וְתַחֲנוּנִים וְהִבִּיטוּ אֵלַי אֵת אֲשֶׁר־דָּקָרוּ וְסָפְדוּ עָלָיו», "and I will pour out on the house of David and on the inhabitant of Jerusalem a spirit of grace and of supplications, and they shall look to me, whom they have pierced, and they shall mourn over him".
-Reason: The concept is YHWH's own first-person word, in which He states His act of pouring out the spirit and joins the pierced one to Himself ("to me").
+Not selected.
+Reason: The concept is the pouring out of the spirit and the mourning over the pierced one, a promise announced in YHWH's first person (Zech 12:10-14), so that its centre is what He will do and what the people will do, not a declaration of why He acts (reading 3).
 
 ### U0484. The blood of the covenant, and the prisoners of hope
 
 Selected.
-Passages: Zech 9:11-12 «גַּם־אַתְּ בְּדַם־בְּרִיתֵךְ שִׁלַּחְתִּי אֲסִירַיִךְ מִבּוֹר אֵין מַיִם בּוֹ שׁוּבוּ לְבִצָּרוֹן אֲסִירֵי הַתִּקְוָה גַּם־הַיּוֹם מַגִּיד מִשְׁנֶה אָשִׁיב לָךְ», "you also, by the blood of your covenant I have sent out your prisoners from the pit in which there is no water; return to the stronghold, prisoners of hope; even today I declare that I will return double to you".
-Reason: The concept is YHWH's word spoken directly to Zion, in which He gives the blood of her covenant as the ground of His releasing her prisoners.
+Passages: Zech 9:11-12 «גַּם־אַתְּ בְּדַם־בְּרִיתֵךְ שִׁלַּחְתִּי אֲסִירַיִךְ מִבּוֹר אֵין מַיִם בּוֹ שׁוּבוּ לְבִצָּרוֹן אֲסִירֵי הַתִּקְוָה», "you also, by the blood of your covenant I have sent out your prisoners from the pit in which there is no water; return to the stronghold, prisoners of hope".
+Reason: The concept is named and defined by the ground YHWH Himself gives for the release, the blood of Zion's covenant, a reason that lies in His covenant and not in what the prisoners have done, so that His declaration of why He acts is what the concept is about (readings 2 and 3).
 
 ### U0485. The Lord's coming to his temple
 
-Selected.
-Passages: Mal 3:1 «הִנְנִי שֹׁלֵחַ מַלְאָכִי וּפִנָּה־דֶרֶךְ לְפָנָי וּפִתְאֹם יָבוֹא אֶל־הֵיכָלוֹ הָאָדוֹן אֲשֶׁר־אַתֶּם מְבַקְשִׁים ... אָמַר יְהוָה צְבָאוֹת», "behold, I am sending my messenger, and he will clear the way before me, and suddenly the Lord whom you seek will come to his temple ... says YHWH of hosts"; Mal 3:5 «וְקָרַבְתִּי אֲלֵיכֶם לַמִּשְׁפָּט וְהָיִיתִי עֵד מְמַהֵר ... וְלֹא יְרֵאוּנִי אָמַר יְהוָה צְבָאוֹת», "and I will draw near to you for judgement, and I will be a swift witness ... and they do not fear me, says YHWH of hosts".
-Reason: The concept is YHWH's own answer to the question "where is the God of judgement?" (2:17), in which He declares His coming and its end, judgement.
+Not selected.
+Reason: The concept is the coming of the Lord to His temple, an act announced in YHWH's word (Mal 3:1, 5); its centre is the coming, and YHWH's justice questioned and declared is the centre of U0509 (reading 3).
 
 ### U0486. Refining and purification
 
-Selected.
-Passages: Mal 3:2-3 «כִּי־הוּא כְּאֵשׁ מְצָרֵף וּכְבֹרִית מְכַבְּסִים וְיָשַׁב מְצָרֵף וּמְטַהֵר כֶּסֶף וְטִהַר אֶת־בְּנֵי־לֵוִי», "for he is like a refiner's fire and like fullers' lye, and he will sit as a refiner and purifier of silver, and he will purify the sons of Levi"; Zech 13:9 «וּצְרַפְתִּים כִּצְרֹף אֶת־הַכֶּסֶף ... הוּא יִקְרָא בִשְׁמִי וַאֲנִי אֶעֱנֶה אֹתוֹ אָמַרְתִּי עַמִּי הוּא וְהוּא יֹאמַר יְהוָה אֱלֹהָי», "and I will refine them as silver is refined ... he will call on my name and I will answer him; I will say, It is my people, and he will say, YHWH is my God".
-Reason: The refining is stated within YHWH's word of His coming (Mal 3:1-5) and in His own first person in Zechariah, where its end is the covenant declaration "my people ... YHWH my God".
+Not selected.
+Reason: The refining of the sons of Levi and of the remnant is an act announced in YHWH's words (Mal 3:2-3; Zech 13:9), a promise and not a declaration of who He is or why He acts (reading 3).
 
 ### U0487. The distinction between righteous and wicked
 
-Selected.
-Passages: Mal 3:17-18 «וְחָמַלְתִּי עֲלֵיהֶם כַּאֲשֶׁר יַחְמֹל אִישׁ עַל־בְּנוֹ הָעֹבֵד אֹתוֹ וְשַׁבְתֶּם וּרְאִיתֶם בֵּין צַדִּיק לְרָשָׁע», "and I will spare them as a man spares his son who serves him, and you shall again see the difference between righteous and wicked"; Mal 3:21 «בַּיּוֹם אֲשֶׁר אֲנִי עֹשֶׂה אָמַר יְהוָה צְבָאוֹת», "on the day that I am making, says YHWH of hosts".
-Reason: The concept is YHWH's own answer to the people's complaint (3:13-15), declaring what He will do on His day and to what end.
+Not selected.
+Reason: The distinction between righteous and wicked is what YHWH promises to make plain on His day (Mal 3:17-18, 21), a promise in His words and not a declaration of who He is or why He acts (reading 3).
 
 ### U0488. Serving God
 
-Selected.
-Passages: Mal 3:13-14 «חָזְקוּ עָלַי דִּבְרֵיכֶם אָמַר יְהוָה ... אֲמַרְתֶּם שָׁוְא עֲבֹד אֱלֹהִים», "your words have been strong against me, says YHWH ... you have said, It is vain to serve God"; Mal 3:17 «וְהָיוּ לִי אָמַר יְהוָה צְבָאוֹת לַיּוֹם אֲשֶׁר אֲנִי עֹשֶׂה סְגֻלָּה וְחָמַלְתִּי עֲלֵיהֶם כַּאֲשֶׁר יַחְמֹל אִישׁ עַל־בְּנוֹ הָעֹבֵד אֹתוֹ», "and they shall be mine, says YHWH of hosts, on the day that I am making, a treasured possession, and I will spare them as a man spares his son who serves him".
-Reason: The people's complaint is quoted by YHWH Himself, and His answer declares those who serve Him His own and His sparing of them as a father's.
+Not selected.
+Reason: The concept is the service of God and the people's complaint that it is vain (Mal 3:14, 18), with YHWH's promise to spare those who serve Him (3:17), so that His words give a promise and not the concept itself (reading 3).
 
 ### U0489. Holiness and uncleanness, and how they pass
 
-Undecided.
-Passages: Hag 2:11 «כֹּה אָמַר יְהוָה צְבָאוֹת שְׁאַל־נָא אֶת־הַכֹּהֲנִים תּוֹרָה», "thus says YHWH of hosts: ask now the priests for instruction"; Hag 2:14 «כֵּן הָעָם־הַזֶּה וְכֵן־הַגּוֹי הַזֶּה לְפָנַי נְאֻם־יְהוָה וְכֵן כָּל־מַעֲשֵׂה יְדֵיהֶם וַאֲשֶׁר יַקְרִיבוּ שָׁם טָמֵא הוּא», "so is this people and so is this nation before me, declares YHWH, and so is all the work of their hands, and what they offer there is unclean".
-Reason: For selection, the question is put at YHWH's command and the ruling is turned on the people in His own word, "before me", which says why their offerings are unclean to Him; against it, the two rulings on which the concept rests are the priests' answers (2:12-13), and the concept is the law of how holiness and uncleanness pass, not a declaration of who He is.
+Not selected.
+Reason: The concept is the law of how holiness and uncleanness pass, given in the priests' rulings (Hag 2:12-13), and YHWH's word turns it on the people as a sentence whose cause lies in them (2:14) (readings 2 and 3).
 
 ### U0490. The one sent by YHWH of hosts
 
 Undecided.
-Passages: Zech 2:12-13 «כִּי כֹה אָמַר יְהוָה צְבָאוֹת אַחַר כָּבוֹד שְׁלָחַנִי אֶל־הַגּוֹיִם ... וִידַעְתֶּם כִּי־יְהוָה צְבָאוֹת שְׁלָחָנִי», "for thus says YHWH of hosts: after glory he has sent me to the nations ... and you shall know that YHWH of hosts has sent me"; Zech 4:9 «וְיָדַעְתָּ כִּי־יְהוָה צְבָאוֹת שְׁלָחַנִי אֲלֵיכֶם», "and you shall know that YHWH of hosts has sent me to you".
-Reason: For selection, the refrain stands inside YHWH's oracles and ties the knowledge of the one sent to the fulfilment of YHWH's word (2:13-15; 6:15); against it, the speaker of "has sent me" is one sent by YHWH of hosts and distinct from Him in the wording, whom the text does not identify, so that the words declare the sending of a messenger rather than God's own self-declaration.
+Passages: Zech 2:12-15 «כִּי כֹה אָמַר יְהוָה צְבָאוֹת אַחַר כָּבוֹד שְׁלָחַנִי ... כִּי הִנְנִי־בָא וְשָׁכַנְתִּי בְתוֹכֵךְ נְאֻם־יְהוָה ... וְיָדַעַתְּ כִּי־יְהוָה צְבָאוֹת שְׁלָחַנִי אֵלָיִךְ», "for thus says YHWH of hosts: after glory He has sent me ... for behold, I am coming and I will dwell in your midst, declares YHWH ... and you shall know that YHWH of hosts has sent me to you"; Zech 4:9 «וְיָדַעְתָּ כִּי־יְהוָה צְבָאוֹת שְׁלָחַנִי אֲלֵיכֶם», "and you shall know that YHWH of hosts has sent me to you".
+Reason: The text leaves unclear who speaks the words "YHWH of hosts has sent me", the prophet or one sent who speaks also as YHWH ("I will dwell in your midst", 2:14-15), and the judgement turns on that.
 
 ### U0491. The turning about
 
@@ -399,21 +369,18 @@ Reason: The passages are Esther's narrative of the royal chronicles (Esth 2:23; 
 
 ### U0506. Faithfulness to covenant and its betrayal (bāḡaḏ)
 
-Undecided.
-Passages: Mal 2:10 «הֲלוֹא אָב אֶחָד לְכֻלָּנוּ הֲלוֹא אֵל אֶחָד בְּרָאָנוּ מַדּוּעַ נִבְגַּד אִישׁ בְּאָחִיו לְחַלֵּל בְּרִית אֲבֹתֵינוּ», "have we not all one father? Has not one God created us? Why do we deal treacherously each against his brother, profaning the covenant of our fathers?"; Mal 2:16 «כִּי־שָׂנֵא שַׁלַּח אָמַר יְהוָה אֱלֹהֵי יִשְׂרָאֵל ... אָמַר יְהוָה צְבָאוֹת וְנִשְׁמַרְתֶּם בְּרוּחֲכֶם וְלֹא תִבְגֹּדוּ», "for he hates sending away, says YHWH the God of Israel ... says YHWH of hosts; so guard yourselves in your spirit and do not deal treacherously".
-Reason: For selection, the passage closes twice under "says YHWH", and the charge and the command not to betray are YHWH's word to the people, with a statement of what He hates (2:16); against it, the disputation of 2:10-15 is spoken in the prophet's voice ("our fathers", "us") and speaks of YHWH in the third person, and the hard text of 2:15-16 leaves the subject of "hates" open.
+Not selected.
+Reason: The disputation of Mal 2:10-15 is spoken in the prophet's voice ("our fathers", "us"), and YHWH's word in 2:16 is a command not to betray, closed by what He hates, a declaration that grounds the command (readings 3 and 4).
 
 ### U0507. The covenant with Levi, the covenant of the priesthood, and its purity
 
-Selected.
-Passages: Mal 2:4-5 «וִידַעְתֶּם כִּי שִׁלַּחְתִּי אֲלֵיכֶם אֵת הַמִּצְוָה הַזֹּאת לִהְיוֹת בְּרִיתִי אֶת־לֵוִי אָמַר יְהוָה צְבָאוֹת בְּרִיתִי הָיְתָה אִתּוֹ הַחַיִּים וְהַשָּׁלוֹם», "and you shall know that I have sent this command to you, that my covenant with Levi may be, says YHWH of hosts; my covenant was with him, of life and of peace"; Mal 2:8-9 «שִׁחַתֶּם בְּרִית הַלֵּוִי אָמַר יְהוָה צְבָאוֹת וְגַם־אֲנִי נָתַתִּי אֶתְכֶם נִבְזִים וּשְׁפָלִים ... כְּפִי אֲשֶׁר אֵינְכֶם שֹׁמְרִים אֶת־דְּרָכַי», "you have corrupted the covenant of Levi, says YHWH of hosts, and I too have made you despised and low ... because you do not keep my ways".
-Reason: The concept is named and defined by YHWH's own word, which declares His covenant with Levi, states the purpose of His command and gives the priests' corruption as the ground of His act; the Nehemiah half (Neh 7:64; 12:30; 13:28-30) is narrative and prayer and does not by itself meet the test.
+Not selected.
+Reason: The covenant with Levi is an office that YHWH declares in His words, with its purpose and with the priests' corruption as the ground of His act (Mal 2:4-9), so that the declaration grounds an office and a sentence and is not the concept itself (readings 2 and 3).
 
 ### U0508. Marriage as covenant, with YHWH as witness
 
-Undecided.
-Passages: Mal 2:14 «עַל כִּי־יְהוָה הֵעִיד בֵּינְךָ וּבֵין אֵשֶׁת נְעוּרֶיךָ אֲשֶׁר אַתָּה בָּגַדְתָּה בָּהּ וְהִיא חֲבֶרְתְּךָ וְאֵשֶׁת בְּרִיתֶךָ», "because YHWH has been witness between you and the wife of your youth, against whom you have dealt treacherously, though she is your companion and the wife of your covenant"; Mal 2:16 «כִּי־שָׂנֵא שַׁלַּח אָמַר יְהוָה אֱלֹהֵי יִשְׂרָאֵל», "for he hates sending away, says YHWH the God of Israel".
-Reason: For selection, the charge is framed as YHWH's word (2:16 "says YHWH") and states why He no longer regards the offering (2:13-14); against it, 2:13-15 speaks of YHWH in the third person, in the prophet's disputation, and the words declare the marriage bond and its betrayal more than who YHWH is.
+Not selected.
+Reason: The concept is the marriage bond and its betrayal, spoken in the prophet's disputation of YHWH in the third person (Mal 2:13-15), with YHWH's word in 2:16 closing a command (readings 3 and 4).
 
 ### U0509. The justice of God questioned and answered
 
@@ -423,15 +390,13 @@ Reason: The complaint is answered twice in YHWH's own word, in which He declares
 
 ### U0510. The messenger sent before YHWH
 
-Selected.
-Passages: Mal 3:1 «הִנְנִי שֹׁלֵחַ מַלְאָכִי וּפִנָּה־דֶרֶךְ לְפָנָי», "behold, I am sending my messenger, and he will clear the way before me"; Mal 3:23 «הִנֵּה אָנֹכִי שֹׁלֵחַ לָכֶם אֵת אֵלִיָּה הַנָּבִיא לִפְנֵי בּוֹא יוֹם יְהוָה», "behold, I am sending to you Elijah the prophet before the coming of the day of YHWH".
-Reason: The concept is YHWH's own first-person word declaring that He sends the messenger before His own coming; Mal 2:7 names the priest as messenger in YHWH's word as well.
+Not selected.
+Reason: The concept is the messenger whom YHWH says He sends before Him (Mal 3:1; 3:23; 2:7), an office announced in His words (reading 3).
 
 ### U0511. Elijah sent before the day of YHWH, who comes first and restores: the turning of hearts, and the forerunner's fate
 
-Selected.
-Passages: Mal 3:23-24 «הִנֵּה אָנֹכִי שֹׁלֵחַ לָכֶם אֵת אֵלִיָּה הַנָּבִיא לִפְנֵי בּוֹא יוֹם יְהוָה הַגָּדוֹל וְהַנּוֹרָא וְהֵשִׁיב לֵב־אָבוֹת עַל־בָּנִים ... פֶּן־אָבוֹא וְהִכֵּיתִי אֶת־הָאָרֶץ חֵרֶם», "behold, I am sending to you Elijah the prophet before the coming of the great and fearful day of YHWH, and he will turn the heart of fathers to sons ... lest I come and strike the land with the ban".
-Reason: The Malachi half is YHWH's own word, which declares the sending and states its purpose, that He need not strike the land; the Mark half (Mark 1:2-8; 9:11-13) is narrative and Jesus' answer about Elijah, and the selection does not rest on it.
+Not selected.
+Reason: The sending of Elijah is an office announced in YHWH's word, with its purpose (Mal 3:23-24), and Jesus' words about Elijah (Mark 9:11-13) declare neither who He is nor why He or the Father acts (readings 1 and 3).
 
 ### U0512. YHWH's unchangeableness
 
@@ -441,9 +406,8 @@ Reason: The concept is YHWH's declaration of Himself, "I am YHWH, I have not cha
 
 ### U0513. The book of remembrance
 
-Undecided.
-Passages: Mal 3:16 «וַיַּקְשֵׁב יְהוָה וַיִּשְׁמָע וַיִּכָּתֵב סֵפֶר זִכָּרוֹן לְפָנָיו לְיִרְאֵי יְהוָה וּלְחֹשְׁבֵי שְׁמוֹ», "and YHWH gave heed and heard, and a book of remembrance was written before him for those who fear YHWH and who esteem his name"; Mal 3:17 «וְהָיוּ לִי אָמַר יְהוָה צְבָאוֹת לַיּוֹם אֲשֶׁר אֲנִי עֹשֶׂה סְגֻלָּה», "and they shall be mine, says YHWH of hosts, on the day that I am making, a treasured possession".
-Reason: For selection, the record is at once given its end in YHWH's own word, "they shall be mine" (3:17); against it, the passage that names the concept (3:16) is the narrator's and tells what YHWH did rather than being His own statement.
+Not selected.
+Reason: The book of remembrance is the narrator's statement of what YHWH did (Mal 3:16), and His word that follows (3:17) is a promise (readings 3 and 4).
 
 ### U0514. The law of God as the wisdom of God
 
@@ -468,12 +432,12 @@ Reason: The passages are Nehemiah's prayers that God remember and his charge to 
 ### U0519. God who keeps covenant and steadfast love, and remembers his covenant
 
 Not selected.
-Reason: The passages are Nehemiah's prayers and the songs of Zechariah and Mary (Neh 1:5; 9:8, 32; Luke 1:54-55, 72-73), human confession of God's name and faithfulness, and the words they take up (Deut 7:9, 21; 10:17) are Moses' and are not in this unit's records.
+Reason: The concept's passages are Nehemiah's prayers, Moses' words of Deut 7:9 that the record cites, and the songs of Luke 1, men's words about God that repeat His titles but that the text does not present as His (reading 4).
 
 ### U0520. Prayer to God who hears and gives
 
 Not selected.
-Reason: The passages are the prayers of God's people and the teaching of Jesus, James, John and Paul about prayer (Neh 1:6, 11; Jas 1:5-6; 5:13-18; Luke 11:1-13; 18:1-8; 1 John 5:14-16; Mark 11:24-25; Acts 1:14; 1 Tim 2:1, 8), not God's own statements.
+Reason: The passages are the prayers of God's people and the teaching of James, John and Paul about prayer (Neh 1:6, 11; Jas 1:5-6; 5:13-18; 1 John 5:14-16; Acts 1:14; 1 Tim 2:1, 8), and Jesus' word that the Father gives the Holy Spirit to those who ask (Luke 11:13) grounds His command to ask, so that the concept is the practice of prayer and not a declaration of who God is or why He acts (readings 1 and 3).
 
 ### U0521. The prayer of faith
 
@@ -482,9 +446,9 @@ Reason: The passage is James' instruction (Jas 5:14-16), not God's word.
 
 ### U0522. The mercy of God, received, awaited and shown
 
-Undecided.
-Passages: Neh 9:17 «וְאַתָּה אֱלוֹהַּ סְלִיחוֹת חַנּוּן וְרַחוּם אֶרֶךְ־אַפַּיִם וְרַב־חֶסֶד וְלֹא עֲזַבְתָּם», "but you are a God of forgivenesses, gracious and merciful, slow to anger and abounding in steadfast love, and you did not forsake them"; Luke 6:36 «γίνεσθε οἰκτίρμονες καθὼς ὁ πατὴρ ὑμῶν οἰκτίρμων ἐστίν», "be merciful, as your Father is merciful".
-Reason: For selection, the concept's centre is the name God proclaimed of Himself at Sinai (Exod 34:6), which Neh 9:17, 31 and Jas 5:11 repeat in its own words, and Jesus' word declares the Father merciful; against it, every passage of this unit is human confession, song, prayer or greeting, or the teaching of Jesus, and the proclamation itself stands in U0052, not here, so the unit holds no passage in which God Himself speaks.
+Selected.
+Passages: Exod 34:6 «וַיִּקְרָא יְהוָה יְהוָה אֵל רַחוּם וְחַנּוּן אֶרֶךְ אַפַּיִם וְרַב־חֶסֶד וֶאֱמֶת», "and YHWH proclaimed: YHWH, YHWH, a God merciful and gracious, slow to anger and abounding in steadfast love and truth" (the proclamation of the name, which the Nehemiah record cites as taken up at Neh 9:17, 31); Luke 6:35-36 «ὅτι αὐτὸς χρηστός ἐστιν ἐπὶ τοὺς ἀχαρίστους καὶ πονηρούς. γίνεσθε οἰκτίρμονες καθὼς ὁ πατὴρ ὑμῶν οἰκτίρμων ἐστίν», "for He is kind to the ungrateful and evil; be merciful, as your Father is merciful" (Jesus).
+Reason: The concept is the mercy of God as His name, "gracious and merciful", and the record cites as its source YHWH's proclamation of His own name (Exod 34:6), which is what the concept is about; Neh 9:17, 31 repeat it as men's confession and do not count by themselves, and Jesus' word declares the Father's mercy as His own character (readings 1, 4 and 5).
 
 ### U0524. The people's binding pledge under oath to walk in God's law
 
@@ -509,4 +473,4 @@ Reason: The passages are James' teaching (Jas 1:5-8; 2:4; 3:8-17; 4:8; 5:12), no
 ### U0528. The poor to whom the kingdom is given
 
 Not selected.
-Reason: The passages are James' teaching and, in Luke, Jesus' reading of Isaiah, his beatitude, parables and narrative (Jas 2:2-6; 5:4-6; Luke 4:18; 6:20; 7:22; 14:13, 21; 16:20-25), which speak of God's choice and kingdom but hold no word spoken by God Himself.
+Reason: The concept is the poor to whom the kingdom is promised, in James' teaching and in Jesus' beatitude and parables (Jas 2:5; Luke 6:20; 14:13, 21; 16:20-25), and Jesus' word that He is anointed to preach to the poor (Luke 4:18-21; 7:22) declares His sending, an office, and grounds the promise rather than being the concept (readings 1 and 3).
