@@ -41,6 +41,7 @@ Concept study record, Pass 3. Analyst s-U0828 (analyst A09), 2027-01-02. Clone s
 2. **The tests of what counts.**
    - **T1, named.** Jesus speaks of "the Son of Man" (ὁ υἱὸς τοῦ ἀνθρώπου, or υἱὸς ἀνθρώπου without the article, John 5:27), in his own words or in his words as another reports them (Luke 24:7; John 12:34).
    - **T2, taken up.** An Old Testament text whose wording the sayings of the Son of Man take up for the figure itself: Dan 7:13-14 («כְּבַר אֱנָשׁ», «עִם־עֲנָנֵי שְׁמַיָּא», «וְלֵהּ יְהִיב שָׁלְטָן»). What its first hearers could understand is recorded apart from what the later text discloses.
+   - *Corrected in review 3 by d02, 2027-01-02.* T2 is withdrawn as a ground for counting. Dan 7:13-14 is counted here only because the sayings of the Son of Man take up its words; its bearing on the concept is stated only by the later texts. Under the rule in force when this record was written, "a passage whose bearing on the concept is stated only by a later text is not linked on that ground alone. The later text is counted, and the earlier passage is recorded as what the later text discloses", and where its own bearing is open the readings are recorded and the matter handed on (decisions-review1-d07, R3). Its own bearing is open in this record (individual or collective, H04; H-Dan-08; D01), and the entry's Description is "Jesus' own designation of himself", which Dan 7:13 is not in its own words. The record itself leaves Rev 1:13 and 14:14, which have Daniel's wording, open and not counted. Dan 7:13-14 is therefore recorded as the earlier text that the sayings take up (as section 6 records Gen 28:12, Num 21:9 and Prov 30:4), not counted; the counts become 71 passages and 78 verses, and 45 concept links. A line withdrawing the concept line on Dan.7.13a is appended to the Daniel queue. What the first hearers could understand, as written in section 2a, stands as the record of the earlier text.
    - **Not counted.**
      - The general "son of man" or "sons of men" for a human being (Num 23:19; Job; Ps 8:5; 144:3; 146:3; Isa 51:12; 56:2; Jer 49-51; Mark 3:28; Eph 3:5). This is usage for the word studies.
      - God's address to Ezekiel and to Daniel (Ezek 2:1 and 92 other verses; Dan 8:17). This is usage: a form of address.
@@ -65,6 +66,8 @@ Concept study record, Pass 3. Analyst s-U0828 (analyst A09), 2027-01-02. Clone s
 | Of the counted passages, not held by a merged record (a concept link queued for each) | 46 | |
 | Left open, not counted (2b) | 4 | 4 |
 | Read, not counted (2c) | 25 | 25 |
+
+*Corrected in review 3 by d02, 2027-01-02.* The table above is kept as written. With Dan 7:13-14 no longer counted (Tests, T2, corrected), the counted passages are 71 (78 verses), all T1, in four books; those not held by a merged record are 45, each with a concept link queued; the line on Dan.7.13a is withdrawn.
 
 - **Held by a merged record (26).**
   - Mark: all 13 passages.
@@ -164,6 +167,8 @@ The text itself joins the sayings in these groups, often with the same words:
 ### 2a. Counted (72 passages, 80 verses)
 
 #### Daniel (605-530 BC)
+
+*Corrected in review 3 by d02, 2027-01-02.* The two verses below are not counted (Tests, T2, corrected; decisions-review1-d07, R3). They are kept here as written, as the record of the earlier text that the sayings take up and of what its first hearers could understand; no concept link.
 
 - **Dan 7:13** (Dan.7.13a). T2 taken up. «וַאֲרוּ עִם־עֲנָנֵי שְׁמַיָּא כְּבַר אֱנָשׁ אָתֵה הֲוָה וְעַד־עַתִּיק יוֹמַיָּא מְטָה וּקְדָמוֹהִי הַקְרְבוּהִי»: after the four beasts, one like a son of man comes with the clouds of heaven to the Ancient of Days and is brought before him. «כְּבַר אֱנָשׁ» is a comparison, as the beasts were like a lion, a bear and a leopard (7:4-6; Dan.P3.sense.15). Old Greek «ἐπὶ τῶν νεφελῶν τοῦ οὐρανοῦ ὡς υἱὸς ἀνθρώπου ἤρχετο καὶ ὡς παλαιὸς ἡμερῶν παρῆν»; Theodotion «μετὰ τῶν νεφελῶν τοῦ οὐρανοῦ ὡς υἱὸς ἀνθρώπου ἐρχόμενος ἦν καὶ ἕως τοῦ παλαιοῦ τῶν ἡμερῶν ἔφθασεν». First hearers: a figure in human likeness, coming with the clouds as the Lord comes (Ps 104:3; Isa 19:1), who receives what the holy ones later receive (7:18, 27); individual or collective is left open (H-Dan-08; D01). Taken up: the Son of Man sayings of the clouds (Matt 24:30; 26:64; Mark 13:26; 14:62; Luke 21:27) and of authority given (John 5:27; Matt 28:18 in U0590).
 - **Dan 7:14** (Dan.7.13a). T2 taken up. «וְלֵהּ יְהִיב שָׁלְטָן וִיקָר וּמַלְכוּ וְכֹל עַמְמַיָּא אֻמַיָּא וְלִשָּׁנַיָּא לֵהּ יִפְלְחוּן»: dominion, glory and a kingdom are given to him, which all peoples serve and which does not pass away. Old Greek «καὶ ἐδόθη αὐτῷ ἐξουσία»; Theodotion «καὶ αὐτῷ ἐδόθη ἡ ἀρχὴ καὶ ἡ τιμὴ καὶ ἡ βασιλεία». Taken up in John 5:27 «ἐξουσίαν ἔδωκεν ⸀αὐτῷ κρίσιν ποιεῖν, ὅτι υἱὸς ἀνθρώπου ἐστίν» (John.5.25a>L1).

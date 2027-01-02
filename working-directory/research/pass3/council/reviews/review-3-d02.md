@@ -48,3 +48,48 @@ The 22 concept lines and Q-L1 are sound under the rules of review 1: each names 
 - Review-2 rule 3: with the reading D4 open, the line on Exod.13.14a would be held.
 
 **Count for U0058: corrections 1; readings added 1; register entries 1.**
+
+---
+
+## U0828. The Son of Man
+
+Analyst A09 (s-U0828), written 08:13-08:28. The assignment had the middle list of points, without the exceptions of the second review. Judged by the rules of review 1.
+
+### What I read
+
+- The entry (concept list 330) and the entries of the units it contains (U0542, U0846, U0217, U0788); the record in full (72 passages counted, 4 left open, 25 read and not counted), the notes, `handed-on.jsonl` (H01-H10), and the 50 queue lines of phase "concept study U0828" (46 concept links, 1 link, 3 readings).
+- In the original, every counted passage in the four Gospels, Dan 7:9-14, 18, 27 (Aramaic), and of those set aside Acts 7:56, Heb 2:6, Rev 1:7, 13; 14:14, Matt 16:21, Mark 3:28, Ps 8:5, Ezek 2:1 and Dan 8:17.
+- The Greek of Dan 7:13-14 in Rahlfs (Old Greek) and the Theodotion text as the record quotes it from Swete; the SBLGNT apparatus at each place where the record cites it.
+- The later records of the same analyst that bear on this one: U0846, U0788 and U0560.
+
+Every quotation of the Hebrew, Aramaic and SBLGNT stands in the edition as quoted; the words not found by script are the Old Greek, Theodotion and RP readings, which I checked by hand. Every queued span stands in plain.md and every passage id covers its verse. The links the record names from the sayings to Dan 7:13 (Matt.26.62a>L0, Mark.13.24a>L2, Mark.14.55b>L1, Luke.21.25a>L0, John.5.25a>L1) stand in the matrix, each from the later text to the earlier.
+
+### Plainly wrong (corrected)
+
+1. **Dan 7:13-14 counted, and linked, because the Gospels take it up.** The record's T2 counts "an Old Testament text whose wording the sayings of the Son of Man take up", and a concept line is queued on Dan.7.13a on the basis "the earlier text that the Gospels take up". The rule in force: "a passage whose bearing on the concept is stated only by a later text is not linked on that ground alone. The later text is counted, and the earlier passage is recorded as what the later text discloses"; where its own bearing is open the readings are recorded and handed on (d07 R3). The record itself holds the passage's own bearing open (individual or the holy ones, H04; H-Dan-08), and the entry's Description is "Jesus' own designation of himself". The record is also uneven with its own test: Rev 1:13 and 14:14, in Daniel's wording, are left open and not counted. **Changed:** dated notes at T2, at the counts and at the Daniel heading of section 2a, keeping the earlier wording and the record of what the first hearers could understand; the counts become 71 passages, 78 verses and 45 concept links. **Queued:** one line in `daniel/queue.jsonl` withdrawing the U0828 line on Dan.7.13a; the links from the sayings to Dan 7:13 are untouched. H09 (the Books field) loses its Daniel option, since no Daniel passage is counted now; its Luke option stands.
+
+### Left open by the text (readings added)
+
+None. The readings the record gives (D01-D06) cover what the text leaves open.
+
+### Other findings (dispute register)
+
+1. **rv3-d02-002.** Second concept links to U0828 on sayings that show only what a contained entry names (U0846, U0788, U0217): about eighteen lines, among them Luke 9:44; 22:22, 48; Matt 17:22; 26:2, 24, 45; John 3:14; 8:28. The later U0846 record's appeal to d05 rule 5 for these double links reads that rule the wrong way round; this is recorded in the entry.
+
+### The matters the study handed on
+
+H01-H10 are sound. H04 (Dan 7:13, individual or collective) is the ground on which the correction above rests and is rightly left open. H09 (Books) stands for Luke. H02 and H03 (Acts 7:56; Rev 1:13; 14:14) are rightly left open by the entry's exclusion.
+
+### The other queue lines
+
+- The 45 remaining concept lines are sound in their spans and passage ids; their standing under d01 rule 5 is rv3-d02-002.
+- The link line (Luke.17.22a → Luke.9.18b, the same clause «πολλὰ παθεῖν καὶ ἀποδοκιμασθῆναι» in Luke's own two announcements) joins the same words at both ends and runs from the later verse to the earlier. It is sound under the rules of review 1.
+- The three reading lines are sound.
+- John 12:34 is counted as the crowd's report of his own saying (12:32); that agrees with the entry, which excludes the crowd's question but not the saying it reports.
+
+### Under the later rules
+
+- Review-2 rule 1 with d05 rule 5: the lines of rv3-d02-002 whose words are the contained entry's own Name wording would be held.
+- d02 and d05 (review 2) on an author's recurring clause: the link Luke.17.22a → Luke.9.18b would be doubtful, being Luke's own formula repeated rather than a taking up; it would be recorded as an observation.
+
+**Count for U0828: corrections 1; readings added 0; register entries 1.**
