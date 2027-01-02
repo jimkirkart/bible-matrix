@@ -138,3 +138,56 @@ H01-H03 and H05-H14 are sound and fairly stated. H01 ("for the list": the entry 
 The notes say the study used and signed the facts of Exodus, Deuteronomy, 1 Kings, Hosea, Jeremiah and the canon fact. The record's section 2 also orders its passages by the reference for Psalms, Judges, 2 Kings, 2 Chronicles, Nehemiah and the New Testament books (it numbers P37-P52 by the reference's table). By the signature times in `facts/order-of-writing.json`, at 02:27 UTC these had between one and six signatures each, and the study neither verified nor signed them. Several still have fewer than ten (Judg, Neh, Jas, Eph, Mark and others now stand between 4 and 10). The lapse is recorded here; no fact is found wrong, and the order the study used follows the reference's table as it stands. I enter no register entry, since the rule is plain and there is nothing to decide; the agent that assigns the work may wish to note it for the analyst of study-06.
 
 **Count for U0135: corrections 4; readings added 0; register entries 1.**
+
+## U0217. The judgement of God, and of Christ, according to works
+
+**What I read.** The entry (concept-list 224.1.1, with its placement at 330.1), including the twenty items of Open disagreements; `concepts/U0217/record.md` (sections 1 and 2a-13 in full; section 2 passage by passage, P001-P207, the wording and the later-Scripture and status lines of each); `notes-s-U0217.md` and `handed-on.jsonl` in full; the 151 queue lines of phase "concept study U0217" (the 12 lines that are not concept links read in full, and the concept-link lines checked for their spans). In the edition, with context: every quotation the locating script did not find (Job 19:29; 1 Sam 2:3; Ps 7:12; 51:6; Isa 3:11; 50:8-9; Jer 17:10; 32:19; Jas 4:12; Rom 3:4; 14:10; John 5:29; 2 Thess 1:7-8; Mark 16:8-20; 1 Thess 2:16; 2 Pet 3:10; Ezek 24:14; Heb 12:23), and of the passages set apart, Exod 20:5; Amos 3:2; Isa 13:11; 26:21; Zeph 1:12. In Rahlfs (CCAT): Ps 7:12; 50:6; 61:13; Prov 24:12; Qoh 12:14; Gen 18:25; Job 21:30; 34:11; Isa 33:22; 66:15; Jer 11:20; Ezek 24:14; Dan 7:22 (Old Greek and Theodotion). The Pass 3 links of Romans, Matthew, 1 Peter, 2 Thessalonians, Revelation, Hebrews, Acts, John, Mark, Galatians, Luke and 2 Timothy for every link the record names (38 link identifiers checked: all exist with the action the record gives); the Ecclesiastes Pass 3 reading Eccl.P3.reading.8 and the lines of the Ecclesiastes analyst in `romans/pass3/queue.jsonl` and `2-corinthians/pass3/queue.jsonl`. The reference of facts for the books used, with the signature lists.
+
+Unlike U0162, U0425 and U0135 reviewed above, this study tested its take-ups against the Pass 3 links, not the matrix only: every link it names as held, completed, added, corrected or removed stands so in Pass 3. Its order of passages follows the reference's sequence. It keeps what the first hearers could understand apart from the later disclosure (T01 on Ecclesiastes, following d04 question 30; P010, P059, P063, P070 each state what the Old Testament says and what later Scripture discloses), marks every outside reading (Job 19:29, 1 Enoch 1:9, the SBLGNT apparatus) as "citation needed", and gives divergent readings fairly (D01-D27).
+
+### Plainly wrong (corrected)
+
+1. **Jas 4:12** (P062; O03). Quoted «εἷς ἐστιν ὁ νομοθέτης καὶ κριτής»; SBLGNT has no article before νομοθέτης, as the record's own P100 quotes it. Corrected in both places with marked notes.
+2. **Hebrew quotations in section 4** (the list of expressions). Ps 7:12 «שֹׁפֵט» for the edition's «שׁוֹפֵט» (as P011 has it); Isa 3:11 «וּגְמוּל» for «כִּי־גְמוּל» (as P056); «לָתֵת לְאִישׁ כִּדְרָכָיו כִּפְרִי מַעֲלָלָיו» given for Jer 17:10 and 32:19, a wording neither verse has (17:10 «וְלָתֵת ... כדרכו כִּפְרִי», ketiv; 32:19 «כִּדְרָכָיו וְכִפְרִי»). Corrected.
+3. **Isa 50:9** (P157). «מִי־יַרְשִׁיעֵנִי» for the edition's «מִי־הוּא יַרְשִׁיעֵנִי». Corrected.
+4. **D07, Ps 51:6 and Rom 3:4.** The reading quotes «וְתִזְכֶּה» (the edition and P019 have «תִּזְכֶּה», without the conjunction) and says "LXX and Rom 3:4 «καὶ νικήσεις»". Rahlfs Ps 50:6 has the subjunctive «νικήσῃς»; only Rom 3:4 has the future (with a variant marked). P019 states this rightly; D07 contradicts it. Corrected. The divergent reading itself (middle or passive κρίνεσθαι) stands.
+5. **Greek forms in section 4 and D01.** Rom 14:10 quoted as «τὸ βῆμα τοῦ θεοῦ», a nominative the text does not have (it reads «τῷ βήματι τοῦ θεοῦ», as P160); John 5:29 «... οἱ τὰ φαῦλα πράξαντες» drops the «δὲ» of SBLGNT (as P184 has it). Corrected.
+6. **T07, 2 Thess 1:8.** Quoted «ἐν πυρὶ φλογός»; SBLGNT reads «ἐν φλογὶ πυρός», which are the very words of Isa 66:15 Greek, and Pass 3 has completed the link 2Thess.1.5b>L0 to Isa 66:15 on them. The record's wording hid the agreement on which the take-up rests. Corrected, with the link named.
+
+None of these quotations stands in a queue line (the concept-link spans are the P-entry quotations, all of which were located), so no queue line is needed.
+
+### Left open by the text (readings added)
+
+None. The twenty-seven readings are fairly stated with their support. (For D03, Job 21:30, the Greek «εἰς ἡμέραν ὀργῆς αὐτοῦ ἀπαχθήσονται» bears on the second sense; the study cites O04 for it. I add nothing, since the reading already stands.)
+
+### Other findings (dispute register)
+
+- rv1-d02-005: the boundary of "visiting" iniquity. 2a sets Amos 3:2 aside as "in the terms of visiting, not of judging by works", and in the same list says Isa 13:11 is counted because it names the visiting of iniquity; Isa 26:21 and Zeph 1:12 are counted on the same words. One rule is needed.
+- rv1-d02-006: P038, 1 Sam 2:10. "The first hearers had no king" holds for the hearers within the account, not for the book's first hearers, and Ps 2 and 110 are called "later Scripture" though the record's own order places Psalms before 1 Samuel and no judgement of direction is stated.
+
+### The queued changes
+
+Q02-Q11 are sound. Q01 (the note that Rom 2:6 has a mixed form) is already recorded in substance for Rom.2.6a>L1 in Pass 3 (romans-analyst: "Rahlfs Prov 24:12 has the relative ὃς ἀποδίδωσιν, nearer Paul ... with future tense"); what the line adds is the note on L0, which holds only in the bulk "hold" record. It is not wrong, and I leave it. Q03 and Q04 answer lines of the Ecclesiastes analyst that stand in `romans/pass3/queue.jsonl` and `2-corinthians/pass3/queue.jsonl`, while the replies are appended to the book queues `romans/queue.jsonl` and `2-corinthians/queue.jsonl`; each reply names what it answers, so the analyst will find it, and the 2 Corinthians analyst has in any case already recorded the relation as an observation only (2-corinthians/pass2/work/outbound-notes.jsonl). Q05 (1 Pet 2:23 → Jer 11:20 Greek) is put as a matter to weigh, with the case against; Rahlfs Jer 11:20 reads as quoted. The 139 concept-link lines carry the P-entry spans, each located in the edition.
+
+### The matters the study handed on
+
+H1-H6 are sound. H1 is well founded (97 of the 207 passages are in the Old Testament, and Luke, Galatians, Philippians, 1 Timothy and 2 John are missing from Books); on its second part, the entry's "the judgement of the king" comes from the Ecclesiastes record (the human king of Eccl 8:2-5), so the question may be settled quickly. H2, H4 and H5 rest on passages the record gives. H3 is the question d06 Q5 left open and is fairly put on both sides. H6 gathers evidence for two matters already handed on by the book analysts (H-1Pet-11, H-Jude-03) and does not duplicate them.
+
+### A note on the reference of facts
+
+The study signed 28 facts and left unsigned those already signed by s-U0166 and ten it did not verify (Job, Obad, Joel, Mal, Jas, 1John, 2John, Jude, Heb, John), giving the reason that their tradition rests on sources not read or not in the library. Of these, Job (3 signatures), Obad (2), Joel (7), Mal (6), Jas (6), 1John (5), 2John (2) and Jude (4) still have fewer than ten. The study states the gap and its reason openly. As for the earlier studies, the matter is the one already in the council's register (the unsigned facts), and I make no new entry.
+
+**Count for U0217: corrections 6; readings added 0; register entries 2.**
+
+## Summary of review 1 by d02
+
+| Study | Corrections | Readings added | Register entries |
+|---|---|---|---|
+| U0317 | 2 | 0 | 2 (rv1-d02-001, 002) |
+| U0162 | 3 | 1 | 0 |
+| U0425 | 3 | 0 | 1 (rv1-d02-003) |
+| U0135 | 4 | 0 | 1 (rv1-d02-004) |
+| U0217 | 6 | 0 | 2 (rv1-d02-005, 006) |
+| **Total** | **18** | **1** | **6** |
+
+**The most serious finding.** Three of the five studies (U0162 and U0135, and U0425) tested their take-ups against the matrix (`prep/matrix.md`) and its Pass 2 notes, not against the Pass 3 links, so that many of their queued changes ask for what Pass 3 had already done (four in U0425, eight of seventeen in U0135, and the formula retyping in U0162). Each such line is answered in its queue with what remains live, so that nothing the studies found is lost; but the agent that assigns the studies may wish to direct every study to read `pass3/links.jsonl` before it queues a link change. The gravest single error against the Links rule is in U0317: the link between Ps 79:5-6 and Zeph 3:8-9 was queued with its direction "unsettled", though Zephaniah is dated 640-609 BC and the record itself places Ps 79 after 587 BC, so that the rule fixes it; it was corrected to Ps 79:5-6 → Zeph 3:8-9, with a line in the Psalms queue. U0217, the last reviewed, did test against Pass 3, and its faults are quotations misquoted outside the counted spans.
