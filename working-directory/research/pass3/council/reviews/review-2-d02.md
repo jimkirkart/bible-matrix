@@ -40,3 +40,46 @@ All six are sound. Each rests on wording the record quotes correctly and states 
 The 21 concept links answer the 17 passage entries not held by the merged records (P001-P006, P013-P022, P024), one line on each matrix passage that itself shows the relenting, its refusal or the plea in the concept's words; the passages of threat only (Exod.32.7b; Num.14.11a) and of the plea for pardon (Num.14.13a, 14.17a) are rightly left without a line. Each span was located and stands in the edition. The line on Ps.106.19a is corrected above. The proposal of a link Jer 26:19 → Exod 32:11-14 points from the later text to the earlier and joins exact words at both ends: «וַיְחַל אֶת־פְּנֵי יְהוָה» / «וַיְחַל מֹשֶׁה אֶת־פְּנֵי יְהוָה» and «וַיִּנָּחֶם יְהוָה אֶל־הָרָעָה אֲשֶׁר־דִּבֶּר» / «וַיִּנָּחֶם יְהוָה עַל־הָרָעָה אֲשֶׁר דִּבֶּר». The two expressions stand together only there, which meets the council's rule for a link (d01 rule 2; d10 rule 1); it is rightly left to the Jeremiah analyst to judge. The links the record calls held were found so in the Pass 3 records.
 
 **Count for U0185: corrections 5; readings added 1; register entries 2.**
+
+---
+
+## U0001. God the Maker of heaven and earth, of the sea and the dry land
+
+**What I read.** The entry (concept-list 136.1, with 294 for U0743); `concepts/U0001/record.md`, `notes-s-U0001.md` and `handed-on.jsonl` (H1-H8) in full; the 93 queue lines of phase "concept study U0001" in 27 books' queues (every span located in the edition). In the original with their context: Gen 1:1-2:9, 2:18-22; 5:1-2; 6:6-7; 9:6; 14:19-22; 24:3; Exod 4:11; 20:11; 31:17; Job 9:5-10; 10:8-12; 12:7-10; 26:5-14; 28:20-27; 31:15; 33:4; 34:13-15; 35:10; 37:14-20; 38-39; 40:15-19; the psalms counted (8; 19; 24; 33; 65; 74; 89; 90; 94; 95; 96; 102; 104; 115; 119:73, 90-91; 121; 124; 134; 135; 136; 139; 146; 148); Deut 4:32; 1 Sam 2:8; Eccl 3:11; 7:29; 11:5; 12:1-7; Prov 3:19-20; 8:22-31; 14:31; 16:4; 17:5; 20:12; 22:2; Jonah 1-2; 4:6-8; Amos 4:12-13; 5:8-9; 9:5-6; Isa 17:7; 37:16; 40:12-31; 42:5; 44:24; 45:7-18; 48:13; 51:13-16; 66:1-2; Jer 5:22-24; 10:12-16; 14:22; 27:5; 31:35-37; 32:17; 33:2, 25-26; 51:15-19; 2 Kgs 19:15-16; 1 Chr 16:26; 2 Chr 2:11; Zech 12:1; Neh 9:6; and every New Testament passage counted. Of those set aside: Deut 10:14; 32:6; Ps 93:1; 95:6; 100:3; Isa 41:20; 43:1, 7; Jer 4:23; 5:24; Mal 2:10-11; 1 Tim 4:1-5; Jas 3:9-10; Rom 4:17; Prov 30:4; Mark 4:35-41. Rahlfs at the places of section 8. The Pass 3 link records for every link in section 7 (Psalms, Proverbs, Ecclesiastes, Job, Isaiah, Jeremiah, 2 Kings, Exodus, Nehemiah, Zechariah, 2 Peter, 2 Corinthians, Matthew, Mark, Acts, Revelation, Hebrews). The library copy of BDB, for H7. The reference of facts for the books placed.
+
+Every Hebrew and Greek quotation stands in the edition as quoted, pointed as the edition points it; the Ketiv forms are marked; the three Greek forms not found in the SBLGNT are the Robinson-Pierpont readings of section 9, quoted as such. The tests are stated before the count and applied as stated, with the passages that fail them recorded and handed on rather than dropped (rule 1 of d01). The New Testament's taking up of the Maker is kept apart from the Old Testament's first hearers; the passages that make the Son the agent are counted and handed on (H4), not read back into the Old Testament.
+
+### Plainly wrong (corrected)
+
+1. **Section 7, five rows that state the Pass 3 link records otherwise than they stand.** The record says each link "was looked up in the matrix, in the book's `pass3/links.jsonl` and in its `queue.jsonl`" (the first point of the first review), but:
+   - Ps.104.5a>L0 is held by the Psalms analyst as "callback; direction unsettled", between Ps 104:9 and Jer 5:22; the row set Ps 104:5 as the later text.
+   - Prov.3.19a>L0 (Prov 3:19 and Job 38:4) is an observation, not a link (Prov.P3.obs.3).
+   - Prov.8.22b>L3 is an observation (Prov.P3.obs.6), not one of the completed allusions.
+   - Eccl.12.1b>L4 (to Ps 104:29) was removed (Eccl.P3.link.r24).
+   - Job.9.5a>L2, called "the Job side" of Isa 44:24 → Job 9:8, was removed (Job.P3.link.r31).
+   Corrected by a note beneath the table, which is kept. No queue line is required.
+2. **Three passages set aside for the signature count of their books** (section 12; the notes, stage 1). The study left Mal 2:10, 1 Tim 4:3-4 and Jas 3:9 uncounted "because their books' facts have fewer than ten signatures". The instructions direct the analyst who uses such a fact to verify and sign it, and the council's rule gives the other course of marking the places as unverified (d04 R7); neither allows a passage that bears on the concept to go unread (brief, method 2). The ground is withdrawn and each passage judged by the record's own tests:
+   - 1 Tim 4:3 «βρωμάτων ἃ ὁ θεὸς ἔκτισεν» meets test 1 as Eph 3:9 and Rom 1:25 do. Counted as passage 123; the count in section 1 is noted as 123. A concept link is queued on 1Tim.4.1b (`1-timothy/queue.jsonl`), standing with H3. 1 Timothy now has ten signatures.
+   - Mal 2:10: see the reading added below.
+   - Jas 3:9: register (rv2-d02-004).
+3. **H7, the claim about BDB.** Option (b) of H7 says that BDB "in the library ... gives both senses" of קנה. The library copy is the abridged Open Scriptures BDB; for the verb it gives "get, acquire (all poet.); elsewhere buy", with no sense "create" and no verse. The claim is not supported by the library; a note in section 13 says so and marks the full BDB entry "citation needed" (d10 rule 7). The handed-on line itself is not changed.
+4. **Two queue lines that do not name the hand-on they rest on.** The record says that each line to which a hand-on applies names it. The lines on Ps.90.1a (Ps 90:2, «וַתְּחוֹלֵל») and 2Cor.4.1b (2 Cor 4:6) rest on readings that H8 keeps open, and do not name H8. A correcting line is appended to `psalms/queue.jsonl` and `2-corinthians/queue.jsonl`; a note is added in section 11.
+
+### Left open by the text (readings added)
+
+1. **Mal 2:10** (section 8). «הֲלוֹא אֵל אֶחָד בְּרָאָנוּ» may be God's creating of man (test 1, with Job 31:15, which the record counts) or his forming of Israel as a people, which the entry excludes (the "us" profane «בְּרִית אֲבֹתֵינוּ»; Judah and Israel named in 2:11; YHWH as "father" of his people in 1:6; the verb of Isa 43:1 «בֹּרַאֲךָ יַעֲקֹב»). Both readings were added with their support; no concept link is queued while the reading is open. Malachi's place is marked "order unverified" (nine signatures).
+
+### Other findings (dispute register)
+
+- rv2-d02-003: the Psalms are not placed by heading or content (d01 rule 3), and section 7 sets links among psalms and from psalms to Genesis and Exodus in "Later" and "Earlier" without a basis.
+- rv2-d02-004: whether Jas 3:9 meets test 2, as Gen 9:6 meets test 1.
+
+### The matters the study handed on
+
+H1-H8 are sound. Each gives its passages, quotes them as the edition prints them, and states its options fairly, and the study closed none of them: it did not count the held passages that fail its tests (H1, H2) and queued no removal, as rule 1 of d01 requires. H3 (the extent beyond the entry's books) rightly ties 53 queued links, now 54, to one decision. H4 keeps the "alone" of the entry apart from the passages that make the Son the agent. H7 is sound in substance; its statement about BDB is corrected above. H8 is sound; the two queue lines that rest on it are corrected above.
+
+### The other queue lines
+
+The 93 concept links answer one line for each matrix passage of a counted passage that no merged record holds; all spans stand in the edition as quoted, and each names its test and basis. No link change was queued. The two links considered and not queued (Jonah 1:9 with Ps 95:5; Neh 9:6 with Exod 20:11) were rightly left, the first for want of a direction, the second because the formula stands in several places (d10 rule 2).
+
+**Count for U0001: corrections 4; readings added 1; register entries 2.**

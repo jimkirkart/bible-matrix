@@ -110,7 +110,7 @@ Within a book I keep the order of the text. The Psalms are not dated one by one 
 - Jer 33:2;
 - the calming of the storm (Mark 4:35-41 and parallels, which the entry names).
 
-**Count:** 122 passages.
+**Count:** 122 passages. [Corrected in review 2 by d02, 2027-01-02: 123 passages, with 1 Tim 4:3-4 (passage 123, section 12), which the study had set aside for the signature count of its book; 102 named; 54 in other books; 94 concept links queued, the last in review 2.]
 - 69 are in the books the entry names. 34 of them are held by a merged record in every pid quoted.
 - 53 are in other books (U0001.H3).
 - 93 concept links are queued (section 11).
@@ -450,6 +450,14 @@ Each link below was looked up in the matrix, in the book's `pass3/links.jsonl` a
 | Rev 10:6 | Exod 20:11 | the formula | Rev.10.5a>L1, callback, holds |
 | Rev 14:7 | Exod 20:11 | the formula | Rev.14.6a>L0, holds; L1 (Ps 146) removed in the Revelation link record |
 
+**Corrected in review 2 by d02, 2027-01-02** (the table above is kept as written). Reason: five rows state the Pass 3 link records otherwise than they stand (`pass3/links.jsonl` of Psalms, Proverbs, Ecclesiastes and Job, read in this review):
+- Row "Ps 104:5 | Jer 5:22". Ps.104.5a>L0 was corrected by the Psalms analyst to the kind "callback; direction unsettled", with the spans Ps 104:9 «גְּבוּל־שַׂמְתָּ בַּל־יַעֲבֹרוּן» and Jer 5:22 «אֲשֶׁר־שַׂמְתִּי חוֹל גְּבוּל לַיָּם חָק־עוֹלָם וְלֹא יַעַבְרֶנְהוּ». The record does not show which text is the later: the psalm has no heading and the Psalms overlap Jeremiah. The row is read "Ps 104:9 and Jer 5:22, direction unsettled", not as a taking up by the psalm.
+- Row "Prov 3:19 | Job 38:4". Prov.3.19a>L0 is not a link: the Proverbs analyst judged it an observation (Prov.P3.obs.3: "יסד with אֶרֶץ is the common wording of creation ... Not demonstrated"). The row records an observation, not a place where a later text takes the concept up. The Jeremiah part of the row (Jer.P3.L.215, Jer 10:12 → Prov 3:19) stands.
+- Row "Prov 8:22-31". Prov.8.22b>L3 (to Job 28) was also judged an observation (Prov.P3.obs.6), not completed as an allusion; the allusions are L0, L1, L2 and L4 (Prov.P3.link.c25-c28).
+- Row "Eccl 12:7". Eccl.12.1b>L4 (to Ps 104:29) was removed by the Ecclesiastes analyst (Eccl.P3.link.r24: "Ps 104 has no heading ... the direction is not shown"), and is kept as an observation. The links that stand are L1 (Gen 3:19, c10) and L3 (Job 34:14-15, c11).
+- Row "Isa 44:24 | Job 9:8". Job.9.5a>L2 is not a Job side of the link: the Job analyst removed it for direction (Job.P3.link.r31), and the relation stands at the Isaiah end alone, Isa.44.24a>P3-L1.
+No queue line is required: each correction only brings the record to the Pass 3 link records.
+
 ## 8. Divergent readings
 
 - **Gen 14:19, 22.** MT «קֹנֵה שָׁמַיִם וָאָרֶץ»; Rahlfs «ὃς ἔκτισεν τὸν οὐρανὸν καὶ τὴν γῆν». The Greek reads "who created". The Hebrew participle allows "possessor". Recorded, not harmonized (U0001.H7).
@@ -460,6 +468,10 @@ Each link below was looked up in the matrix, in the book's `pass3/links.jsonl` a
 - **Prov 8:22.** MT «יְהוָה קָנָנִי»; Rahlfs «κύριος ἔκτισέν με». See U0001.H7, where this verse bears on קנה.
 - **Jonah 1:9.** MT «עִבְרִי אָנֹכִי»; Rahlfs «δοῦλος κυρίου ἐγώ εἰμι». The making clause is the same: «ὃς ἐποίησεν τὴν θάλασσαν καὶ τὴν ξηράν».
 - **Gen 24:3.** Rahlfs reads «κύριον τὸν θεὸν τοῦ οὐρανοῦ καὶ τὸν θεὸν τῆς γῆς», as the MT, with no making.
+- **Mal 2:10** (added in review 2 by d02, 2027-01-02; Malachi's place in the order unverified, nine signatures). «הֲלוֹא אָב אֶחָד לְכֻלָּנוּ הֲלוֹא אֵל אֶחָד בְּרָאָנוּ מַדּוּעַ נִבְגַּד אִישׁ בְּאָחִיו לְחַלֵּל בְּרִית אֲבֹתֵינוּ».
+  - Read as God's creating of man: God is the subject of בָּרָא with "us" as object, which test 1 admits («אֲשֶׁר־בָּרָאתִי», Gen 6:7; «בָּרָא אֱלֹהִים אָדָם», Deut 4:32); "one father ... one God" grounds the duty of each to his brother in the one Maker of both, as Job 31:15 «הֲלֹא־בַבֶּטֶן עֹשֵׂנִי עָשָׂהוּ», which the record counts.
+  - Read as God's forming of Israel as a people, which the entry excludes: the "us" are those who profane «בְּרִית אֲבֹתֵינוּ» and the next verse names them «יְהוּדָה ... יִשְׂרָאֵל» (2:11); "father" is YHWH's title toward his people in the same book («וְאִם־אָב אָנִי», 1:6); the verb is that of «בֹּרַאֲךָ יַעֲקֹב» (Isa 43:1), the class of Isa 43:7 that the record sets aside.
+  - The text does not decide. No concept link is queued while the reading is open.
 
 No Qumran text was read. The library holds no Dead Sea Scrolls edition, so I make no claim about the Qumran witnesses of these passages: citation needed, from a DJD edition of the relevant scrolls (for example Genesis, Psalms and Jeremiah).
 
@@ -523,7 +535,7 @@ None of these variants removes or adds the making.
 | mark | 2 |
 | deuteronomy, 1-samuel, 2-kings, 1-chronicles, 2-chronicles, zechariah, nehemiah, 1-peter, 2-peter, 2-corinthians, ephesians, colossians, matthew, acts | 1 each |
 
-Each line gives the passage, the reference, the span as the edition prints it, the test and the basis. Where a hand-on applies, the line says it stands or falls with that hand-on (H3, H4, H5, H6). Every span was checked against plain.md and every pid range against matrix.md, with 0 misses. No existing line was changed.
+Each line gives the passage, the reference, the span as the edition prints it, the test and the basis. Where a hand-on applies, the line says it stands or falls with that hand-on (H3, H4, H5, H6). [Corrected in review 2 by d02, 2027-01-02: two lines rest on readings this record keeps open in H8 and did not name it: Ps.90.1a (Ps 90:2, «וַתְּחוֹלֵל») and 2Cor.4.1b (2 Cor 4:6). A correcting line for each is appended to `psalms/queue.jsonl` and `2-corinthians/queue.jsonl`, saying that the link stands or falls with H8.] Every span was checked against plain.md and every pid range against matrix.md, with 0 misses. No existing line was changed.
 
 **Link changes considered and not queued**
 - **Jonah 1:9 and Ps 95:5.** Both have ים, עשה and יבשה / יבשת. No link is in the matrix. I did not queue one, because the psalm's date is open in the reference, so the direction is not established.
@@ -554,10 +566,12 @@ Each line gives the passage, the reference, the span as the edition prints it, t
 - **The world stands firm under the King, with no making:** Ps 93:1 «אַף־תִּכּוֹן תֵּבֵל בַּל־תִּמּוֹט».
 - **God's works in general:** Eccl 3:14 «כָּל־אֲשֶׁר יַעֲשֶׂה הָאֱלֹהִים הוּא יִהְיֶה לְעוֹלָם».
 - **One being's creation, in a lament over a king** (not counted for the unit): Ezek 28:13, 15 «מִיּוֹם הִבָּרְאָךְ».
-- **Books below ten signatures, not signed by me**, cited as observations only:
+- **Books below ten signatures, not signed by me**, cited as observations only: [Corrected in review 2 by d02, 2027-01-02. Reason: the instructions ("Reference of facts") direct an analyst who uses a fact with fewer than ten signatures to verify and sign it, and the standing council's rule gives the other course, to mark the places that rest on it as unverified (decisions-review1-d04, R7). Neither allows a passage that bears on the concept to be left uncounted because its book's date has few signatures: the brief directs that every passage be found and read (method 2). The ground is withdrawn, and the three passages are judged by the record's own tests: 1 Tim 4:3-4 is counted (passage 123, below); Mal 2:10 is added to section 8 as a reading the text leaves open; whether Jas 3:9 meets test 2 is entered in the dispute register (rv2-d02-004). 1 Timothy now has ten signatures; the places of Malachi and James (nine each) are marked "order unverified" until an analyst who uses them signs.]
   - Mal 2:10 «הֲלוֹא אֵל אֶחָד בְּרָאָנוּ»;
   - Jas 3:9 «τοὺς καθ’ ὁμοίωσιν θεοῦ γεγονότας»;
   - 1 Tim 4:4 «πᾶν κτίσμα θεοῦ καλόν» (U0876 is near).
+
+**Passage 123, added in review 2 by d02, 2027-01-02** (the correction above). **1 Tim 4:3-4** (named; 1 Timothy, AD 62-68). 4:3 «ἀπέχεσθαι βρωμάτων ἃ ὁ θεὸς ἔκτισεν εἰς μετάλημψιν μετὰ εὐχαριστίας»; 4:4 «ὅτι πᾶν κτίσμα θεοῦ καλόν» (SBLGNT). Those who forbid foods which God created to be received with thanksgiving; for every creature of God is good. God is the subject of κτίζω and the creatures are its object, as test 1 requires; the record counts Eph 3:9 «τῷ τὰ πάντα κτίσαντι» and Rom 1:25 «τὸν κτίσαντα» by the same test. [concept link queued in review 2: 1Tim.4.1b] Hand-on: U0001.H3. The count of section 1 becomes 123 passages (102 named), 54 outside the entry's books.
 - **Rev 3:14** «ἡ ἀρχὴ τῆς κτίσεως τοῦ θεοῦ»: a title of Christ. Whether it means source or first is not settled by the verse.
 - **Rom 4:17 and Prov 30:4:** read two ways (U0001.H8).
 - **The calming of the storm** (Mark 4:35-41; Matt 8:23-27; Luke 8:22-25), the failing held passages, and Jer 33:2: U0001.H1 and H2.
@@ -572,5 +586,5 @@ Each line gives the passage, the reference, the span as the edition prints it, t
 - **U0001.H4.** The Son as the one through whom all was made, against "God, YHWH, alone".
 - **U0001.H5.** The making of the individual person, and the Maker of the poor (U0255).
 - **U0001.H6.** Belonging between U0001 and U0743 (g09:43).
-- **U0001.H7.** קֹנֵה in Gen 14:19, 22: maker or possessor.
+- **U0001.H7.** קֹנֵה in Gen 14:19, 22: maker or possessor. [Corrected in review 2 by d02, 2027-01-02: the option (b) of H7 in `handed-on.jsonl` says that BDB "in the library ... gives both senses". The library copy (`sources/raw.githubusercontent.com/openscriptures/HebrewLexicon/master/BrownDriverBriggs.xml`, the abridged Open Scriptures BDB) gives for the verb קָנָה only "get, acquire (all poet.); elsewhere buy", with the Niphal "be bought" and the Hiphil, and cites no verse; it does not give a sense "create" and does not place Gen 14:19. The claim is therefore not supported by the library; the full BDB entry is not held: citation needed (BDB, the entry קָנָה in the unabridged printed edition). The rest of H7 is unchanged.]
 - **U0001.H8.** Single readings: 2 Cor 4:6; Rom 4:17; Prov 30:4; Ps 90:2.
