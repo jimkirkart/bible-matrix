@@ -67,11 +67,11 @@ A passage outside a confession before God fails, even where it names the fathers
 ## 2. Passages, in the order of writing
 
 45 passages are listed, in 9 books, by the order of writing of the reference of facts, with the Psalms placed by content.
-- **38 are counted:**
+- **39 are counted:**
   - 12 with a concept line;
-  - 11 held by the merged records;
+  - 12 held by the merged records;
   - 15 counted with their prayer or speech.
-- **4 are undetermined:** Dan 6:11 and Ezra 10:10-11 (D01), Ps 79:8-10 (D02) and Lam 5:15-18 (D03).
+- **3 are undetermined:** Dan 6:11 (D01), Ps 79:8-10 (D02) and Lam 5:15-18 (D03).
 - **3 are held by the merged records but fail the tests in their own words**, and are kept and marked: Dan 2:17-19; 10:12-14; Neh 13:15-18.
 
 ### Leviticus
@@ -148,7 +148,7 @@ A passage outside a confession before God fails, even where it names the fathers
 | P33 | Ezra.9.15a | Ezra 9:15 | «צַדִּיק אַתָּה ... הִנְנוּ לְפָנֶיךָ בְּאַשְׁמָתֵינוּ» | b | confessed: you are righteous; here we are before you in our guilt; asks nothing; overlaps U0469 (d08) | counted; concept line queued (section 9); overlaps U0469 (H08) |
 | P34 | Ezra.10.1a | Ezra 10:1 | «וּכְהִתְפַּלֵּל עֶזְרָא וּכְהִתְוַדֹּתוֹ» | e | narrated: as Ezra prayed and confessed, weeping, the assembly gathered and wept | counted; held by Ezra.concept.14 |
 | P35 | Ezra.10.2a | Ezra 10:2-4 | «אֲנַחְנוּ מָעַלְנוּ בֵאלֹהֵינוּ» | e, a | answered (Shecaniah): we have broken faith with our God; the people take up the confession; the record's span for 10:3 «נִכְרָת־בְּרִית לֵאלֹהֵינוּ» is U0524's and fails here (H06) | counted; held by Ezra.concept.14 |
-| P36 | Ezra.10.10a | Ezra 10:10-11 | «תְּנוּ תוֹדָה לַיהוָה אֱלֹהֵי־אֲבֹתֵיכֶם וַעֲשׂוּ רְצוֹנוֹ» | e | commanded: give «תּוֹדָה» to YHWH the God of your fathers and do his will; whether «תּוֹדָה» is confession or praise is open (D01) | held by Ezra.concept.14; undetermined on an open reading (D01); no change queued |
+| P36 | Ezra.10.10a | Ezra 10:10-11 | «תְּנוּ תוֹדָה לַיהוָה אֱלֹהֵי־אֲבֹתֵיכֶם וַעֲשׂוּ רְצוֹנוֹ» | e | commanded, after «אַתֶּם מְעַלְתֶּם» (10:10): give «תּוֹדָה» to YHWH the God of your fathers and do his will; the Ezra record gives the sense as confession (Ezra.ws.17, with Josh 7:19); LXX «δότε αἴνεσιν» reads praise (D01) | counted; held by Ezra.concept.14 |
 
 ### Nehemiah
 
@@ -168,7 +168,7 @@ A passage outside a confession before God fails, even where it names the fathers
 
 - **The verb of confession, הִתְוַדָּה:**
   - «וְהִתְוַדּוּ» (Lev 26:40); «וָאֶתְוַדֶּה» (Dan 9:4); «וּמִתְוַדֶּה» (Dan 9:20; Neh 1:6); «וּכְהִתְוַדֹּתוֹ» (Ezra 10:1); «וַיִּתְוַדּוּ» (Neh 9:2).
-  - The Aramaic «מוֹדֵא» (Dan 6:11) and the noun «תּוֹדָה» (Ezra 10:11) are from the same root. Their sense is open (D01).
+  - The Aramaic «מוֹדֵא» (Dan 6:11) and the noun «תּוֹדָה» (Ezra 10:11) are from the same root. The Ezra record gives «תּוֹדָה» the sense of confession (Ezra.ws.17), against the Greek «δότε αἴνεσιν». The sense of «מוֹדֵא» is open (D01).
 - **The three verbs:**
   - «חָטָאנוּ וְהֶעֱוִינוּ רָשָׁעְנוּ» (1 Kgs 8:47); «חָטָאנוּ הֶעֱוִינוּ וְרָשָׁעְנוּ» (2 Chr 6:37);
   - «חָטָאנוּ עִם־אֲבוֹתֵינוּ הֶעֱוִינוּ הִרְשָׁעְנוּ» (Ps 106:6);
@@ -263,7 +263,9 @@ No matter below is closed by this study. Each is handed on (section 10).
     - LXX (Rahlfs) «δότε αἴνεσιν» at Ezra 10:11;
     - Dan 6:11, which stands with «בָּרֵךְ» and «מְצַלֵּא» and names no sin; the Old Greek «ἐδεῖτο» has no confession;
     - the Aramaic haphel, which elsewhere is thanks (Dan 2:23 «מְהוֹדֵא»).
-  - The count of both turns on the sense. Dan 6:11 gets no line, and Ezra 10:11 stays held with its count undetermined (d08 rule 4).
+  - The two contexts differ, so they do not go alike.
+    - At Ezra 10:11 the charge of maʿal stands in the same speech («אַתֶּם מְעַלְתֶּם», 10:10), and the Ezra record gives the sense as confession (Ezra.ws.17; Ezra.exp.32). The passage stays counted, held by Ezra.concept.14. The Greek divergence is recorded and handed on, not closed.
+    - At Dan 6:11 no sin stands in the context, and no Daniel record gives the sense. The count turns on it, so the passage gets no line (d07 rule 3).
 - **D02. Ps 79:8 «אַל־תִּזְכָּר־לָנוּ עֲוֺנֹת רִאשֹׁנִים»** (P19).
   - (a) "The iniquities of the former ones", that is, of the fathers: counted by test (a), with «חַטֹּאתֵינוּ» (79:9). Support: the plural adjective used of persons, as «הַנְּבִיאִים הָרִאשֹׁנִים» (Zech 1:4).
   - (b) "Former iniquities", the people's own past sins: not counted by test (a). Support: LXX (Rahlfs, Ps 78:8) «ἀνομιῶν ἀρχαίων».
@@ -295,13 +297,13 @@ No matter below is closed by this study. Each is handed on (section 10).
 - **12 concept lines**, one for each passage with status "line" in section 2:
   - leviticus 1; daniel 4; jeremiah 2; lamentations 1; psalms 1; 1-kings 1; 2-chronicles 1; ezra 1.
   - The lines outside Daniel, Ezra and Nehemiah name H09 (decisions-review2-d07, rule 5).
-- **1 reading line:** ezra, Ezra.10.10a, for «תּוֹדָה» in Ezra 10:11 (D01). No Ezra record gives its sense.
+- **1 reading line:** ezra, Ezra.10.10a, to record beside Ezra.ws.17 the divergent Greek «δότε αἴνεσιν» (D01).
 - **1 reading line:** daniel, Dan.6.11a, for «מוֹדֵא» in Dan 6:11 (D01).
 - **1 reading line:** psalms, Ps.79.8a, for «עֲוֺנֹת רִאשֹׁנִים» (D02).
 - **No new links, and no removals.**
-  - The 11 held passages are already held.
+  - The 12 held passages are already held.
   - The 15 speech passages share their prayer's lines.
-  - The 4 undetermined passages are held (d07 rule 3).
+  - The 3 undetermined passages are held (d07 rule 3).
   - The 3 failing passages are marked (d05 rule 5).
 
 ## 10. Matters handed to the standing council
