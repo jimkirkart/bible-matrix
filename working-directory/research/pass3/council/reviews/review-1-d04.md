@@ -133,3 +133,60 @@ Items 1 to 9 are sound. Each states passages and options with the wording. Item 
 The 20 lines are sound. The new links each join exact words at both ends and point from the later text to the earlier, or, where the reference of facts leaves the order of the Psalms open, leave the direction to the Psalms re-reading (Ps 111:5 with 105:8). The link Ps 105:8 to Deut 7:9 rests on «לְאֶלֶף דּוֹר» with the covenant, which occurs only there and in 1 Chr 16:15 (checked), and the study gives the psalm's narrated conquest as its ground for the direction. No line is made wrong by the corrections.
 
 **Count for U0023:** corrections 2; readings added 0; register entries 0.
+
+---
+
+## U0921. The covenant of YHWH with Israel made at Horeb: kept by him, transgressed by Israel, renewed
+
+**What was read.** Entry 4.3 (concept-list.md, line 355), with the entry of U0013 (section 4, lines 328-330) for the division. Record (sections 1 to 13), the notes of s-U0921, and handed-on.jsonl (H-U0921-01 to 09). The counted passages in the original, book by book in the record's order: Exodus (3:12; 6:7; 19:3-8; 20:1-6; 23:32-33; 24:3-12; 31:12-18; 32:15-19; 34:1-29), the Psalms of the record (25:10; 44:18-21; 50:5-18; 78:5-10, 36-38; 103:17-18; 106:43-46; 111:9), Leviticus (2:13; 24:8; 26:9-15, 25, 40-46), Deuteronomy (4:9-31; 5:2-5; 7:2-12; 9:7-17; 10:1-8; 17:2-5; 26:16-27:26; 28:69-29:27; 31:9-26; 33:9), Joshua (7:11, 15; 8:30-35; 23:16; 24:14-27), Judges (2:1-3, 10-22; 6:8-10; 20:27), Amos 2:4, Hosea (1:9-2:1; 2:16-25; 4:1-6; 6:7; 8:1-2; 12:10; 13:4-6), Daniel (9:4-14; 11:28-32), Jeremiah (3:16; 7:22-24; 11:1-11; 14:19-21; 22:8-9; 31:31-32; 34:8-22), Ezekiel (16:8, 59-63; 20:10-12, 35-38; 44:6-7), Kings (1 Kgs 8:9, 21, 23, 50-53; 11:9-11; 19:10, 14; 2 Kgs 11:17; 13:23; 17:7-41; 18:12; 22:11-13; 23:1-3, 21), Chronicles (2 Chr 5:10; 6:11, 14; 15:9-15; 23:16; 29:10; 34:29-33), Hag 2:4-5, Zech 9:11, Mal 2:10-11; 3:22, Ezra 10:3, Nehemiah (1:5-9; 9:13-18, 32-34; 10:1, 30), and the New Testament passages (Gal 3:10, 17-19; 4:24-25; Heb 8:6-13; 9:1-4, 15-22; 10:28-29; 12:18-21; 1 Cor 10:6-7; 2 Cor 3:3-16; Rom 9:4, 25-26; 1 Pet 2:9-10; Acts 7:38-41, 53; Matt 26:28; Mark 14:24). Of those set aside, to judge the boundary: Judg 2:14; 5:4-5; 8:33; 9:16; Josh 9:15-20; 1 Sam 20:8; Ps 74:20; 111:5; 132:12; Prov 2:17; Isa 24:5; 56:4-6; Zech 11:10; Dan 9:27; 11:22; Eph 2:12; and a reading of the hits of a search for every verse where דָּם and בְּרִית stand together. Every «...» quotation of the record (398) was located in the compact text or in CCAT, and each failure was read against the verse. The Greek in CCAT Rahlfs at every place the record quotes it (Exod 19:6, 20; 24:7-8; 34:28; Deut 9:10; Jer 38:32; Hag 2:5; 1 Macc 1:15, 63; 2:20, 27, 50; Sir 24:23; 45:5). The SBLGNT apparatus at Rom 9:4, Matt 26:28 and Mark 14:24. The 23 queue lines of the phase in 11 books.
+
+**General judgement.** A large study, well bounded. It takes as its object the covenant the text names by its place, its day or its partners. It does not draw in the covenant sworn to the fathers, but records each place where the text joins the two (Deut 7:12; 29:12; Lev 26:42-45; Jer 11:5; Judg 2:1) as a relation with the wording. Where the text does not show which covenant is meant (Ps 74:20; 111:5; 132:12; Prov 2:17; Dan 9:27), it sets the passage aside as undecided and says so, instead of counting it in. The ark designations are counted as one group, not 44 passages, which keeps the count honest. The study keeps the first hearers' understanding apart from what the New Testament discloses: each New Testament passage is marked as a take-up or a disclosure, and none is read back into Exodus or Jeremiah. The conflict of MT and Greek at Jer 31:32 is recorded and not harmonised (D4, H-U0921-09). The Greek quotations, the 1 Maccabees and Sirach usage and the Rahlfs differences at Exod 24:8 / Heb 9:20 are all as quoted in CCAT. The faults found are of quotation: eight quotations that do not match the text, one of them the span of a queued link. There is also one outside claim that was neither sourced nor marked.
+
+### Plainly wrong (corrected)
+
+1. **P028 (Lev 26:46).** «בְּהַר סִינָי» corrected to «בְּהַר סִינַי», as the text reads.
+2. **P038e (Deut 33:9).** The record quoted «בָּנָו», a pointed form that is neither the text's Ketiv «בנו» nor the Qere «בָּנָיו». Corrected to the Ketiv, with the Qere noted.
+3. **P058 and P076 (Hos 2:17, quoted twice).** «וּכְיוֹם» corrected to «וִּכְיוֹם», as the project's text reads (the form with the dagesh in the vav is the text's and is quoted as it stands).
+4. **P076 (Ezek 16:59).** The record quoted the first word as «וְעָשִׂית», a pointing the text does not give, which reads "you will do". The text has the unpointed Ketiv «ועשית» with the Qere «וְעָשִׂיתִי», "I will do". Corrected, with the Ketiv and Qere noted. No judgement of the record rests on the form.
+5. **P082 (2 Kgs 18:12).** «עֶבֶד־יְהוָה» corrected to «עֶבֶד יְהוָה» (no maqqef in the text).
+6. **Section 8, Judg.P3.CON01 (Judg 9:16).** «אֱמֶת וְתָמִים» corrected to «בֶּאֱמֶת וּבְתָמִים». The judgement that the passage concerns men toward men is unchanged.
+7. **Section 12, item 7, and its queue line (Jer.31.31b).** The span of the link Jer 31:32 → Deut 29:24 read «הַבְּרִית אֲשֶׁר כָּרַתִּי אֶת־אֲבוֹתָם ...». The text reads «לֹא כַבְּרִית אֲשֶׁר כָּרַתִּי ...», as the record itself quotes it at P073 and in section 6. A link must join the exact words at both ends. The record is corrected, and a correcting line is appended to `source/bible/jeremiah/queue.jsonl` (phase "review 1 of the concept studies"). The line states the Jeremiah end and leaves the Deuteronomy end and the note on the Greek as queued. The queued line itself is not changed.
+8. **Section 9, D14 (Rom 9:4).** "Some witnesses read the singular" was an outside claim with no source and without "citation needed". The SBLGNT apparatus has been in the library since 2026-12-28, and it has no entry at Rom 9:4. Corrected to "citation needed", with that fact stated.
+
+Each correction is marked "Corrected in review 1 by d04, 2027-01-02" and keeps the earlier wording. Apart from item 7, no queue line or handed-on matter rests on the corrected wording.
+
+### Left open by the text (readings added)
+
+None. The open points are all recorded with their support: who wrote the second tablets; "our fathers" in Deut 5:3; the end of the covenant; Jer 31:32 in MT and Greek; which covenant in Ps 106:45, Dan 11, Ezek 16, Zech 9:11, Mal 2:10 and Rom 9:4; the renewals; the ordinances called covenant. Rom 9:4 is open by the text and is recorded as undecided (D14).
+
+### Other findings (register)
+
+- **rv1-d04-002.** Matt 26:28 and Mark 14:24: the "citation needed" for the variant «τῆς (καινῆς) διαθήκης» can now be given from the SBLGNT apparatus, which entered the library after the study was written. The apparatus names editions (Treg, RP), not witnesses, and the two verses have different variants. Whether a review should bring the citation up to date is for the council.
+- **rv1-d04-003.** Zech 9:11 (P093, D12): "'blood' with 'covenant' occurs elsewhere only at Exod 24:8" is true of the joined expression. It is not true of the two words together, because Ezek 44:7 («חֵלֶב וָדָם וַיָּפֵרוּ אֶת־בְּרִיתִי»), a passage the record counts (P078), sets the blood of the offerings beside the breach of this covenant. That bears on D12's second reading.
+
+### The handed-on matters
+
+H-U0921-01 to 09 are sound. Each gives passages and options with the wording and says what would settle it. None is repeated in the register. Notes on three of them:
+- H-U0921-02 rightly answers D01-03 from Jer 31:32 and Heb 8:7, 13.
+- H-U0921-03 is a true contradiction within the entry: its Contains field and its exclusion of U0114 cannot both stand.
+- H-U0921-08, option 2, cites Judg 2:17, 19, 20 and 22 as Judges using «אֲבוֹתָם» of the Horeb generation. This overstates the support. Only 2:20 («אֲשֶׁר צִוִּיתִי אֶת־אֲבוֹתָם») is plainly the Horeb generation. In 2:17 and 2:22 the fathers are those who walked in YHWH's way, after the death of Joshua's generation (2:10); in 2:19 they are the generations before each judge's death. The verses do support the wider point of option 2, that «אָבוֹת» can name earlier generations rather than the patriarchs. So the matter stands as handed on, and the council should read the support with this in mind.
+
+### The queue lines
+
+The 23 lines are sound except the span corrected above. The links join exact words at both ends (each span was located in the text), and they point from the later book to the earlier by the reference of facts. Where the reference leaves the order open, as with Ps 106:46 and 1 Kgs 8:50, the direction is left to the re-reading. The "record that" lines rest on the record's own judgements (Josh 9:15; Judg 2:14, 5:4, 9:16; Deut 4:31, 7:12; Dan 11). Two of those lines wait on decisions: Josh 9:15 on H-U0921-04, and Deut 4:31 and 7:12 on H-U0921-01. They say so. The corrections above make no other line wrong.
+
+**Count for U0921:** corrections 8; readings added 0; register entries 2.
+
+---
+
+## Summary of the review
+
+| Study | Corrections | Readings added | Register entries | Queue lines appended |
+|---|---|---|---|---|
+| U0471 | 5 | 1 | 1 (rv1-d04-001) | 1 (haggai) |
+| U0628 | 1 | 0 | 0 | 0 |
+| U0583 | 1 | 1 | 0 | 0 |
+| U0023 | 2 | 0 | 0 | 0 |
+| U0921 | 8 | 0 | 2 (rv1-d04-002, 003) | 1 (jeremiah) |
+
+The most serious finding is the queued link on Jer.31.31b (U0921, correction 7). Its Jeremiah span does not occur in the text: it has «הַבְּרִית» where the text reads «לֹא כַבְּרִית». Had the span been applied as queued, the matrix would have carried a link whose words are not the text's. The correcting line is appended beside it.
