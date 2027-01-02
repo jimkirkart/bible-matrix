@@ -49,6 +49,7 @@ Excludes:
 - **P01. Gen 37:22-24.** «וַיַּשְׁלִכוּ אֹתוֹ הַבֹּרָה וְהַבּוֹר רֵק אֵין בּוֹ מָיִם». Taken up (image).
   - Joseph is cast into the empty pit in which there is no water. Reuben meant to rescue him "to return him to his father" («לַהֲשִׁיבוֹ», 37:22).
   - Zechariah's «מִבּוֹר אֵין מַיִם בּוֹ» has the words of 37:24 in the same order («בּוֹר ... אֵין בּוֹ מָיִם» / «בּוֹר אֵין מַיִם בּוֹ»). The link is Zech.9.11b>L3, made a link in Zech.P3.link.c76.
+  - *Corrected in review 1 by d08, 2027-01-02.* The words are the same, but the order is not: Gen 37:24 has «אֵין בּוֹ מָיִם» ("there is not in it water") and Zech 9:11 has «אֵין מַיִם בּוֹ» ("there is not water in it"). The two forms quoted in the bullet above show this. Read: "has the words of 37:24 («בּוֹר», «אֵין», «בּוֹ», «מַיִם»), with «בּוֹ» and «מַיִם» in the other order". The link stands on the shared words and is not affected.
   - Later in Genesis the same word «בּוֹר» is Joseph's prison: «כִּי־שָׂמוּ אֹתִי בַּבּוֹר» (40:15); «וַיִּשְׁלַח פַּרְעֹה ... וַיְרִיצֻהוּ מִן־הַבּוֹר» (41:14). So the prisoner in the pit who is "sent for" and brought out is in Genesis itself. Ps 105:20 tells the release with «שָׁלַח מֶלֶךְ וַיַּתִּירֵהוּ», "the king sent and released him". These are observations: Zechariah's «שִׁלַּחְתִּי» is a different form and sense, "I sent out", not "sent for".
 
 ### Exodus (1446-1406 BC)
@@ -72,6 +73,7 @@ Excludes:
   - What Hebrews discloses: the God of peace brought up from the dead the great shepherd, the Lord Jesus, "in the blood of an eternal covenant". The release from the pit by covenant blood that Zechariah promised to Zion's prisoners is spoken of as God's raising of Jesus.
   - The matrix records this link as an observation (Heb.13.20a>L1), because the phrase is also that of Exod 24:8. The reading finds that the form is Zechariah's and not Exodus's, and the context of release is Zechariah's too. A change is queued (section 10).
   - The Hebrews matrix note cites Swete at Zech 9:11 with «διαθήκης σου». Rahlfs has no «σου». Swete is not in the library; citation needed.
+  - *Corrected in review 1 by d08, 2027-01-02.* Swete is in the library: `working-directory/sources/texts/swete-pass2/46.Zacharias.txt`. It reads at 9:11 «καὶ σὺ ἐν αἵματι διαθήκης σου ἐξαπέστειλας δεσμίους σου ἐκ λάκκου οὐκ ἔχοντος ὕδωρ», so the Hebrews note gives Swete correctly. At 9:12 it reads «καθήσεσθε ἐν ὀχυρώμασιν», plural, where Rahlfs has «ἐν ὀχυρώματι». The words "Swete is not in the library; citation needed" are withdrawn. The two editions of the Greek differ on «σου», and both readings are now read, not cited at second hand.
 
 **Count: 4 passages**:
 - one names the concept (P03);
@@ -154,7 +156,15 @@ This is a conflict of witnesses of the first tier. It is recorded, not harmonise
 
 **D4. "Your covenant" in the Greek.** Rahlfs has no possessive. Swete (as cited in the Hebrews matrix) has «σου». Swete is not in the library: citation needed.
 
+*Corrected in review 1 by d08, 2027-01-02.* Swete is in the library (`working-directory/sources/texts/swete-pass2/46.Zacharias.txt`) and has «ἐν αἵματι διαθήκης σου» at 9:11, as the Hebrews matrix says. The "citation needed" is withdrawn. D4 stands as a difference between two printed editions of the Greek, both read. Which manuscripts each edition follows is not in the library, and that part is still "citation needed".
+
 **D5. Heb 13:20: Zechariah or Exodus.** The matrix holds the link as an observation. The reading supports an allusion to Zechariah on two grounds: the anarthrous form with ἐν, and the bringing up "out of". The phrase is also close to Exod 24:8. Handed on with the queued change: H-U0484-04.
+
+**D6. The verb of Zech 10:6, «וְהוֹשְׁבוֹתִים».** *Added in review 1 by d08, 2027-01-02.* P03 renders it "return" them, as if it were the Hiphil of שׁוּב. The written form is neither the regular Hiphil of שׁוּב, which Zech 10:10 has («וַהֲשִׁיבוֹתִים»), nor the regular Hiphil of יָשַׁב ("I will make them dwell"). It can be read either way:
+- **(a) "I will bring them back"** (שׁוּב). Support: 10:10 «וַהֲשִׁיבוֹתִים» in the same passage; the call «שׁוּבוּ» in 9:12.
+- **(b) "I will make them dwell"** (יָשַׁב). Support: the ō vowel of the first syllable (הוֹ-), which is that of the Hiphil of יָשַׁב; the clause that follows, «וְהָיוּ כַּאֲשֶׁר לֹא־זְנַחְתִּים», "they will be as though I had not cast them off", which speaks of their settled state.
+
+The text does not decide between them. Either way the passage speaks of the restoration of the scattered houses. P03's point stands on 10:8-10 («אֲקַבְּצֵם», «וַהֲשִׁיבוֹתִים») without 10:6. The same holds for H-U0484-01, which cites 10:6. The Greek (Rahlfs Zech 10:6) reads «καὶ κατοικιῶ αὐτούς», "and I will settle them". This is a witness for (b) and does not decide the Hebrew.
 
 ---
 
@@ -177,6 +187,7 @@ This is a conflict of witnesses of the first tier. It is recorded, not harmonise
 - The CCAT Rahlfs text, read at Zech 9:11-12 and Exod 24:8. It is tier 1 as a witness and tier 5 for its renderings.
 - No lexicon, commentary or scholar was used.
 - Swete (cited in the Hebrews matrix): not in the library, unread; citation needed.
+  - *Corrected in review 1 by d08, 2027-01-02.* Swete is in the library, `working-directory/sources/texts/swete-pass2/46.Zacharias.txt`. It was read in review 1 at Zech 9:11-12 (see P04 and D4).
 - Textual treatments of the Greek of 9:12: none in the library; citation needed.
 
 ---
