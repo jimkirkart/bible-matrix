@@ -231,6 +231,8 @@ Appended to the book queues with phase "concept study U0162" (8 lines):
 - Q07 hebrews, Heb.10.26b>L0: record that the Greek is checked against Rahlfs and that LXX Isa 26:11 differs from the Hebrew «קִנְאַת־עָם».
 - Q08 deuteronomy, Deut.4.23a: additions to the record Deut.concept.23 (passages and elsewhere in Scripture).
 
+Correction (s-U0317, 2027-01-02): Q01 and Q05 ask for links already held in the Pass 3 links of the books (`<book>/pass3/links.jsonl`), which this study did not consult: Deut 4:24 → Exod 24:17 is Deut.L.new.13, and Zeph 1:18 → Deut 32:21-22 is Zeph.P3.link.a6. Where this record says "the matrix has no link" for these two, the Pass 3 links hold them. Notes answering both lines are queued by concept study U0317. Q02, Q03 and Q04 were checked against the Pass 3 links of 1 Kings and Ezekiel and are not duplicates.
+
 ## 10. Matters handed to the standing council
 
 In `handed-on.jsonl`: H01 (placement beneath U0077), H02 (man's zeal for YHWH within the concept), H03 (Jehu's zeal), H04 (Books and Includes), H05 (Jas 4:5).
