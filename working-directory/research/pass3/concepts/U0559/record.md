@@ -81,6 +81,7 @@ On what Scripture is (T2):
 **Containment.** Seven concepts are recorded beneath this one. A passage that shows only one of them reaches U0559 through the containment. Every passage counted here shows, in its own words, the statement of Scripture or of its fulfilment that U0559 adds. So each gets its own link (decisions-review2-d07, rule 1). Matt 2:15 shows the son out of Egypt, which is U0786's, and also the formula «ἵνα πληρωθῇ τὸ ῥηθὲν», which is this unit's. The passages of U0870 that do not speak of Scripture (John 2:22; 13:7; 14:26) are not linked here.
 
 - Corrected in review 3 by d01, 2027-01-02: John 2:22 does speak of Scripture: «ἐπίστευσαν τῇ γραφῇ καὶ τῷ λόγῳ ⸀ὃν εἶπεν ὁ Ἰησοῦς». The true ground, by this study's tests (decisions-review2-d07, rule 4), is different. The verse says that the disciples believed the Scripture after the rising, but it does not say that the Scripture spoke of him or was fulfilled (F1-F4), nor what Scripture is (S1-S3). John 20:9, which is counted, says «τὴν γραφὴν ὅτι δεῖ αὐτὸν ἐκ νεκρῶν ἀναστῆναι». Earlier wording kept above. John 13:7 and 14:26 do not speak of Scripture, as the record says. The entry's Includes name "the disciples' remembering them after the resurrection" for this unit. Whether that clause gives John 2:22 a link here, beyond the containment of U0870, is entered in the register of review 3 (rv3-d01-010). No queue line is affected.
+- Decided in review 3 by d09, 2027-01-02 (rv3-d01-010, `council/register/decisions-review3-d09.md`): John 2:22 reaches this unit through U0870 only, and no concept link for U0559 is queued on John.2.21a. U0870's own Description names John 2:22 and holds "what was written" ("they remembered what he said and what was written and believed"), so the disciples' remembering the Scriptures after the resurrection is the narrower concept's own matter (decisions-review2-d07 rule 1; d05 rule 5: a wording the narrower entry gives as its own is the narrower's). What this unit adds, a statement of what Scripture is or that what it says of the Christ is fulfilled, is not in the verse's words. The Includes' clause is met for this unit by John 12:16 and 20:9, which are counted. The earlier wording is kept above.
 
 ## 2. Every passage that shows the concept
 
@@ -232,6 +233,7 @@ On what Scripture is (T2):
 114. **Heb 4:7 (Heb.4.1b).** «ἐν Δαυὶδ λέγων μετὰ τοσοῦτον χρόνον, καθὼς ⸀προείρηται» (SBLGNT). S1 (spoken by God or the Spirit); S2 (written for later hearers). Not held by a merged record: a concept link is queued.
 115. **Heb 8:8-13 (Heb.8.7b).** «ἐν τῷ λέγειν Καινὴν πεπαλαίωκεν τὴν πρώτην» (SBLGNT). F3 (identified as what Scripture spoke of). Jer 31:31-34, read of the covenant Jesus mediates (8:6). Not held by a merged record: a concept link is queued.
 116. **Heb 9:8 (Heb.9.1b).** «τοῦτο δηλοῦντος τοῦ πνεύματος τοῦ ἁγίου» (SBLGNT). S1 (spoken by God or the Spirit). The Spirit shows by the order of the tent. Not held by a merged record: a concept link is queued.
+   - Decided in review 3 by d09, 2027-01-02 (rv3-d01-012): the count rests on reading (a) of D9, which the text leaves open. The passage stands at the boundary, neither counted nor set apart, and a hold line is appended on Heb.9.1b, naming U0559.H19 (decisions-review2-d07 rule 3). The earlier wording is kept.
 117. **Heb 10:5-7 (Heb.10.1b).** «ἐν κεφαλίδι βιβλίου γέγραπται περὶ ἐμοῦ» (SBLGNT). F3 (identified as what Scripture spoke of). Ps 40:7-9 spoken by Christ coming into the world. Not held by a merged record: a concept link is queued.
 118. **Heb 10:15 (Heb.10.11b).** «μαρτυρεῖ δὲ ἡμῖν καὶ τὸ πνεῦμα τὸ ἅγιον» (SBLGNT). S1 (spoken by God or the Spirit); S2 (written for later hearers). Jer 31:33-34. Not held by a merged record: a concept link is queued.
 
@@ -306,6 +308,10 @@ On what Scripture is (T2):
 **B22. Ezra 1:1 (Ezra.1.1b).** «לִכְלוֹת דְּבַר־יְהוָה מִפִּי יִרְמְיָה» (WLC (OSHB)). The fulfilment of the prophet's word in Cyrus. At the boundary, on an open bound of the concept (U0559.H12). A held concept link is queued.
 
 **B23. 1 Kgs 2:27 (1Kgs.2.26a).** «לְמַלֵּא אֶת־דְּבַר יְהוָה אֲשֶׁר דִּבֶּר עַל־בֵּית עֵלִי בְּשִׁלֹה» (WLC (OSHB)). The fulfilment of YHWH's word on Eli's house. At the boundary, on an open bound of the concept (U0559.H12). A held concept link is queued.
+
+**B24. The explicit citations of 1 Corinthians set apart in O1** (1 Cor 1:19, 1Cor.1.18b; 1:31, 1Cor.1.26b; 2:9, 1Cor.2.9a; 3:19-20, 1Cor.3.18a; 14:21, 1Cor.14.20b; 15:45, 1Cor.15.45a). Added in review 3 by d09, 2027-01-02 (rv3-d01-009). The Includes name "the explicit citations of both letters" (2 Peter and 1 Corinthians), and the Excludes leave out "the bare use of Scripture in argument". These citations are used in argument or exhortation with no word of what Scripture is or of fulfilment, so they fail F1-F4 and S1-S3 in their own words. Named by the Includes, they are not dropped. They stand at the boundary, not counted, and a held line is queued on each block until the council decides U0559.H18 and the project director approves any change to the list (decisions-review2-d08 rule 6(a)). 1 Cor 9:9 (1Cor.9.8a) and 10:7 (1Cor.10.6a) stand in blocks already counted for 9:10 and 10:6, and nothing changes for them.
+
+**B25. 2 Pet 2:22 (2Pet.2.20a).** «⸀συμβέβηκεν αὐτοῖς τὸ τῆς ἀληθοῦς παροιμίας» (SBLGNT). Added in review 3 by d09, 2027-01-02 (rv3-d01-009). An explicit citation of the letter (Prov 26:11 with a second saying), which the Includes' clause names as a class. It says that the proverb has come true of the false teachers, not in the Christ, and it names a proverb, not Scripture. It goes with Jas 2:23 (B5, H9) and with B24 (H18). A held line is queued.
 
 **Named by the entry and failing the test.**
 
@@ -419,6 +425,7 @@ On what Scripture is (T2):
   - (a) Through the Scripture that ordains the tent and the yearly entry (9:1-7, with Exod 26 and Lev 16). The Spirit speaks in what is written, as Hebrews says elsewhere in these words: «καθὼς λέγει τὸ πνεῦμα τὸ ἅγιον» (3:7); «μαρτυρεῖ δὲ ἡμῖν καὶ τὸ πνεῦμα τὸ ἅγιον» (10:15). On this reading S1 is met.
   - (b) Through the ordinance itself, the arrangement and its practice. Support: «τοῦτο» points back to the arrangement and the entering told in the present (9:6-7 «εἰσίασιν»), and 9:9 calls the tent «παραβολὴ εἰς τὸν καιρὸν τὸν ἐνεστηκότα». No word of writing or speaking stands in 9:6-10. On this reading S1 is not met in the verse's own words.
   - The count rests on reading (a). Whether it is therefore held is entered in the register of review 3 (rv3-d01-012).
+  - Decided in review 3 by d09, 2027-01-02 (rv3-d01-012): the reading is open. Hebrews' usage elsewhere (3:7; 10:15) weighs for (a), but there the verbs are of saying and witness and a citation follows; here «δηλοῦντος» has as its object what «τοῦτο» points back to, the arrangement and the entering (9:6-7), and 9:9 calls the tent «παραβολή». The passage is held (passage 116), and the reading is handed on as U0559.H19.
 
 ## 9. Textual notes gathered
 
@@ -473,6 +480,7 @@ No variant changes whether a passage counts.
   - 1 Cor 1:19, 31; 2:9; 3:19; 9:9; 10:7; 14:21; 15:45.
   - 2 Cor 4:13; 8:15; 9:9. Gal 3:10, 13; 4:22, 27, 30. 1 Tim 5:18. Jas 2:8; 4:5. 1 Pet 1:16.
   Rom 11:8 and 11:26 apply Scripture to Israel now and at the end. They are not of the Christ's coming in the words of the verse, so they go with U0777. The line between this group and F2 is stated in section 1.
+  - Decided in review 3 by d09, 2027-01-02 (rv3-d01-011): F2 is applied by the words of each verse, and the test is not widened (decisions-review2-d07 rule 4). Rom 9:24-26 (Rom.9.25a) is counted by F2: «οὓς καὶ ἐκάλεσεν ἡμᾶς ... ἐξ ἐθνῶν» with «ὡς καὶ ἐν τῷ Ὡσηὲ λέγει» says the calling of the Gentiles happened as Hosea says, the gospel's going to the nations (as 1 Pet 2:10, counted); a concept link is queued on Rom.9.25a, where «ὡς ... λέγει» stands. Rom 11:26-27 (Rom.11.25a) is counted by F2: «πᾶς Ἰσραὴλ σωθήσεται· καθὼς γέγραπται» says that a thing to come happens as it is written, the last things, as 1 Cor 15:54 (counted), and F2 does not ask that the Christ be named there; the count does not turn on whether «ὁ ⸀ῥυόμενος» is the Christ, which stays open. A concept link is queued on Rom.11.25a. Rom 11:8 stays here: its own words name a hardening of «οἱ λοιποί» (11:7) and neither the gospel, nor the Christ, nor his coming, while Rom 10:16, counted, says «οὐ πάντες ὑπήκουσαν τῷ εὐαγγελίῳ· Ἠσαΐας γὰρ λέγει». The earlier wording is kept above.
 - **O2. The fulfilment of Jesus' own word** (Excludes; U0850): John 18:9, 32.
 - **O3. πληρόω of other things:** Matt 3:15 (all righteousness); Luke 9:31 (his exodus); 22:16; Gal 5:14 and Rom 8:4 (the law fulfilled in love and in us); Gal 4:4 (the fullness of time). None is of Scripture's fulfilment in the words of the verse.
 - **O4. Typology without a word of Scripture:** Matt 12:39-40 (Jonah); John 3:14 (the serpent, with δεῖ); Heb 3:2-5 (Moses); 2 Cor 3:13-16 (the veil when Moses is read). The last is near U0576.
@@ -503,3 +511,5 @@ All are in handed-on.jsonl. None is closed in this record.
 - **U0559.H15.** The placement beneath U0252 and U0680 ((a), (h), (i)).
 - **U0559.H16.** The bound of "Scripture": Paul's letters among the Scriptures (2 Pet 3:16; H-2Pet-07), and Revelation's words of prophecy ((g); U0919).
 - **U0559.H17.** 2 Pet 3:1-2 and 1 Pet 1:10-12 (H-1Pet-13), and 2 Pet 1:20 (H-2Pet-03).
+- **U0559.H18 (for jim).** The Includes' "explicit citations of both letters" against the Excludes' "bare use of Scripture in argument" (B24, B25). Added in review 3 by d09, 2027-01-02 (rv3-d01-009).
+- **U0559.H19.** Heb 9:8: through what the Spirit signifies (D9). Added in review 3 by d09, 2027-01-02 (rv3-d01-012).

@@ -72,6 +72,8 @@ Every counted passage was checked against the three tests. Section 2 shows which
 - P06, 1 Sam 4:21-22: T1 is met by the noun, and T2 by the narrative's fulfilment of 2:30-34;
 - P48, Rom 2:23-24: T2 is met by the charge with its ground, and no answering act is stated.
 
+Decided in review 3 by d09, 2027-01-02 (rv3-d01-002, for jim): the Description's clause "in what is offered him and in how his priests serve and speak in his name" is not a bound of the concept. The entry's own Includes go beyond it (1 Sam 6:5, the Philistines; 15:30, Saul, as contrast; Mal 3:16, 20, those who fear his name), and the council's decision recorded in the entry (d04 question 26) defines the concept by the pair כבד / בזה and its reciprocity. So a passage that meets the Name and the rest of the Description in its own words is within the entry as the list states it, and its line stands outside the Books (decisions-review3-d09, rule 2; decisions-review2-d07 rule 5). The widening of the Books to the eighteen books of this count (John on H4), and a wording of the Description that does not read as bounded by offering and priesthood, are recommended to the project director. The lines whose place the study itself hands on (H3, H4) are held (rv3-d01-003).
+
 ## 2. The passages, in the order of writing
 
 The order is that of the reference of facts (`facts/order-of-writing.json`). Within a book, the passages are in the book's order.
@@ -277,6 +279,7 @@ There are **58 counted passages**:
 - T1: כבד pual and piel, with the sabbath as object, «יוֹם קָדְשִׁי», called «קְדוֹשׁ יְהוָה מְכֻבָּד».
 - T2: (a) «אָז תִּתְעַנַּג עַל־יְהוָה וְהִרְכַּבְתִּיךָ עַל־בָּמֳותֵי אָרֶץ» (58:14).
 - The object is YHWH's holy day, not YHWH himself. T1 admits his holy things (as Ezek 22:8). This is a border passage with U0114 (the sabbath), and it is handed on within H3.
+- Decided in review 3 by d09, 2027-01-02 (rv3-d01-003): the concept link on Isa.58.13a is held until the council decides U0196.H3, whose option 3 gives the passage to U0114 only. A hold line is appended in `isaiah/queue.jsonl` (decisions-review3-d09, rule 1).
 
 
 ### Daniel (26; 605-530 BC)
@@ -466,6 +469,7 @@ There are **58 counted passages**:
 - T1: ἀτιμάζω: those who did not glorify God are given over to be dishonoured; they worshipped the creature «παρὰ τὸν κτίσαντα» (1:25).
 - T2: (a) YHWH's answering act, «παρέδωκεν αὐτοὺς ὁ θεὸς», with «Διὸ».
 - The reciprocity of 1 Sam 2:30 in Paul's words: God not glorified (1:21), and they dishonoured (1:24). This is a reading of the study. No link is asked for (section 5).
+- Decided in review 3 by d09, 2027-01-02 (rv3-d01-001, `council/register/decisions-review3-d09.md`): the passage stays counted and its concept link stands. The true ground is this. The Name's second half, «וּבֹזַי יֵקָלּוּ», with the Description's "makes despised those who despise him" and the Includes' "the despisers made despised (2:9 answering 1:6)", puts the answer in kind within the concept, and in that answer the object is the one answered, as in Mal 2:9. Rom 1:24 states the answer in the concept's own words: «⸀Διὸ» ties the giving over to «οὐχ ὡς θεὸν ἐδόξασαν» (1:21) and «ἤλλαξαν τὴν δόξαν» (1:23), and the answer is «τοῦ ἀτιμάζεσθαι», the family of 1 Sam 2:30 LXX «ἀτιμωθήσεται» (d07 R3; decisions-review2-d05 rule 2). So the passage does not rest on T1's list of objects; it meets the entry by the Name's answer. Whether «ἀτιμάζεσθαι» is passive or middle does not change the count. The sentence above, "This is a reading of the study", concerns the link between passages to 1 Sam 2:30 (H1), which stays open. The earlier wording is kept.
 
 **P48. Rom 2:23-24** (Rom.2.17b; not held by a merged record of U0196: concept link queued)
 
@@ -479,12 +483,16 @@ There are **58 counted passages**:
 
 **P49. John 5:23** (John.5.21a; not held by a merged record of U0196: concept link queued)
 
+- Decided in review 3 by d09, 2027-01-02 (rv3-d01-003): this passage's concept link is held until the council decides U0196.H4 (whether the Johannine passages belong here or to U0845). A hold line is appended in `john/queue.jsonl`.
+
 - Span: «ἵνα πάντες τιμῶσι τὸν υἱὸν καθὼς τιμῶσι τὸν πατέρα. ὁ μὴ τιμῶν τὸν υἱὸν οὐ τιμᾷ τὸν πατέρα τὸν πέμψαντα αὐτόν.» (SBLGNT).
 - T1: τιμάω, with the Father and the Son as object.
 - T2: (b) the ground: «τὴν κρίσιν πᾶσαν δέδωκεν τῷ υἱῷ» (5:22) and the sending.
 - The honour owed to YHWH is owed to the Son as to the Father (H4).
 
 **P50. John 5:44** (John.5.41a; not held by a merged record of U0196: concept link queued)
+
+- Decided in review 3 by d09, 2027-01-02 (rv3-d01-003): this passage's concept link is held until the council decides U0196.H4 (whether the Johannine passages belong here or to U0845). A hold line is appended in `john/queue.jsonl`.
 
 - Span: «δόξαν παρ’ ἀλλήλων λαμβάνοντες, καὶ τὴν δόξαν τὴν παρὰ τοῦ μόνου θεοῦ οὐ ζητεῖτε» (SBLGNT).
 - T1: glory from men, set against the glory from the only God (T3: counted as contrast).
@@ -493,6 +501,8 @@ There are **58 counted passages**:
 
 **P51. John 8:49-50** (John.8.48x; not held by a merged record of U0196: concept link queued)
 
+- Decided in review 3 by d09, 2027-01-02 (rv3-d01-003): this passage's concept link is held until the council decides U0196.H4 (whether the Johannine passages belong here or to U0845). A hold line is appended in `john/queue.jsonl`.
+
 - Span: «ἀλλὰ τιμῶ τὸν πατέρα μου, καὶ ὑμεῖς ἀτιμάζετέ με. ἐγὼ δὲ οὐ ζητῶ τὴν δόξαν μου· ἔστιν ὁ ζητῶν καὶ κρίνων.» (SBLGNT).
 - T1: τιμάω / ἀτιμάζω: the Son honours the Father and is dishonoured.
 - T2: (a) «ἔστιν ὁ ζητῶν καὶ κρίνων»: the Father seeks the Son's glory and judges.
@@ -500,11 +510,15 @@ There are **58 counted passages**:
 
 **P52. John 8:54** (John.8.52x; not held by a merged record of U0196: concept link queued)
 
+- Decided in review 3 by d09, 2027-01-02 (rv3-d01-003): this passage's concept link is held until the council decides U0196.H4 (whether the Johannine passages belong here or to U0845). A hold line is appended in `john/queue.jsonl`.
+
 - Span: «ἔστιν ὁ πατήρ μου ὁ δοξάζων με» (SBLGNT).
 - T1: δοξάζω: the Father glorifies the Son who does not glorify himself («Ἐὰν ἐγὼ ⸀δοξάσω ἐμαυτόν, ἡ δόξα μου οὐδέν ἐστιν»).
 - T2: (a) the Father's act.
 
 **P53. John 12:26** (John.12.25a; not held by a merged record of U0196: concept link queued)
+
+- Decided in review 3 by d09, 2027-01-02 (rv3-d01-003): this passage's concept link is held until the council decides U0196.H4 (whether the Johannine passages belong here or to U0845). A hold line is appended in `john/queue.jsonl`.
 
 - Span: «⸀ἐάν τις ἐμοὶ διακονῇ τιμήσει αὐτὸν ὁ πατήρ.» (SBLGNT).
 - T1: τιμάω: the Father honours the one who serves the Son.
@@ -512,6 +526,8 @@ There are **58 counted passages**:
 - The merged record 1Sam.concept.10 names John 12:26 under 'elsewhere'. No link is recorded and none is asked for (H1).
 
 **P54. John 12:43** (John.12.42a; not held by a merged record of U0196: concept link queued)
+
+- Decided in review 3 by d09, 2027-01-02 (rv3-d01-003): this passage's concept link is held until the council decides U0196.H4 (whether the Johannine passages belong here or to U0845). A hold line is appended in `john/queue.jsonl`.
 
 - Span: «ἠγάπησαν γὰρ τὴν δόξαν τῶν ἀνθρώπων μᾶλλον ἤπερ τὴν δόξαν τοῦ θεοῦ.» (SBLGNT).
 - T1: glory of men preferred to the glory of God (T3: counted as contrast).
@@ -537,6 +553,7 @@ There are **58 counted passages**:
 - T1: δόξα and τιμή owed («Ἄξιος εἶ ... λαβεῖν»), given by the living creatures and elders (4:9-10).
 - T2: (b) the ground: «ὅτι σὺ ἔκτισας ⸀τὰ πάντα».
 - The passage is counted because it states why the honour is owed. A bare ascription, such as 1 Tim 1:17, is not counted (T3).
+- Decided in review 3 by d09, 2027-01-02 (rv3-d01-003): the concept link on Rev.4.8b is held until the council decides U0196.H3, which asks whether ascriptions with a ground are counted here or all fall to U0857. A hold line is appended in `revelation/queue.jsonl` (decisions-review3-d09, rule 1).
 
 **P57. Rev 14:7** (Rev.14.6a; not held by a merged record of U0196: concept link queued)
 
@@ -799,6 +816,7 @@ These are in `handed-on.jsonl`:
   - Ps 91:15;
   - Josh 7:19 with John 9:24.
 - **H4. The Son.** Whether the honour owed to the Father and given by him in John 5:23; 8:49-54; 12:26 belongs to this concept or to U0845.
+  - Decided in review 3 by d09, 2027-01-02 (rv3-d01-003): under decisions-review3-d09 rule 1, the rules of review 2 govern the lines of this study, which was written under the rules of review 1. A concept link that rests on a handed-on matter is held, naming it (decisions-review2-d07 rules 3 and 5; d08 rule 6(c)). Hold lines are appended on Isa.58.13a and Rev.4.8b (H3), and on the six Johannine passages P49-P54 (John.5.21a, John.5.41a, John.8.48x, John.8.52x, John.12.25a, John.12.42a), all of which H4 names. The line on Lev.10.3a stands, because Lev 10:3 is counted on every option of H3.
 
 ## 12. A waiting concept on which this reading bears
 
