@@ -57,3 +57,22 @@ Before beginning the study I prayed in secret that the Lord's name be hallowed a
 
 - 03:52 begun; 03:55-04:00 read Genesis; 04:00-04:10 the rest of the Old Testament and the New Testament; matrix testing; sources 04:01-04:05; Eph fact signed 04:05.
 - 04:10-04:35 record.md written (sections 1-19). Quotations checked with quotecheck.py (scratch, u0027): five errors found and corrected (Deut 7:8 «וּמִשָּׁמְרוּ»; Deut 10:22 «מִצְרָיְמָהּ»; Luke 13:16 «Ἀβραὰμ»; Gen 17:7 begins «זַרְעֲךָ» in the phrase quoted; Luke 1:73 «Ἀβραὰμ»). The 30 quotations it still reports are from Rahlfs, Philo, Sirach and the other Greek books, and Onkelos. I checked each of these by eye against the source file.
+
+## Corrections to the notes above (appended, the lines above left as written)
+
+- Facts: the sentence "the git log of facts/order-of-writing.json shows only signature appends since then" is not exact. The log also shows commit 820fc5ab (03:23), which changed other content in the file. I compared, by script, the entries of Josh, Judg, Neh and Gal as they stand now with the entries at my signing commits (8a83fd7e, fd695ceb, fedd4eac). They are unchanged except for the signatures added. So my earlier verification still applies to the facts as they stand, and I did not sign them again.
+- Times: the work record line "04:10-04:35 record.md written" gives the wrong closing time. The record was committed at 04:18 UTC (commit 9367322e), as git shows. The times below come from the system clock.
+
+## Queue and handed-on matters (04:18-04:30)
+
+- Read the brief's "What you hand in" again, and looked at how the concept studies U0051 and U0036 queue their findings. Step 8 of the method asks for every change the findings require on a passage. A passage that this study counts but that no merged record of U0014 names needs a link to the concept, so I queued one. held.py (scratch, u0014) lists the matrix blocks of each record entry and checks whether the merged records name them. It found 73 entries not held. I gave each its passage, its span (the record's quotation) and its basis ("named", "described" or "shown in an account"), by reading the entry again. Entries that cover several blocks (Ps 105:6-11; Rom 4:13-22; Rom 9:4-9; Acts 7:2-8; Gal 3:19-22) are linked at each block that holds the promise's wording. Ps 105:6 and Rom 4:22 have none of their own and are not linked. Gal 3:19 «ἄχρις οὗ ἔλθῃ τὸ σπέρμα ᾧ ἐπήγγελται» was added after I re-read the Galatians blocks: the merged record names Gal 3:21-22, but not 3:19. That makes 80 link lines.
+- 30 relation lines: the relations marked "queued" in record section 15. quotecheck.py found every Hebrew and SBLGNT quotation in the text. It reports the Rahlfs quotations as not found, as expected; I checked each against the CCAT betacode (Gen 12:3; 15:5; 15:13; 17:5; 17:7; 17:8; 21:12; 22:16; 26:3; Exod 1:7; Mic 7:20). Every passage ID in the lines was checked against the matrix headers.
+- Appended 110 lines to 23 book queues, after git pull. The diff adds 110 lines and removes none. Every line of every queue parses as JSON.
+- Record: added "Changes queued by this study" at the end of section 15. Section 18: HO-U0014-01 now states the finding.
+- handed-on.jsonl: HO-U0014-01 (the boundary on the land as the final object; the text does not hold it as the list states it) and HO-U0014-02 (the placement of U0547 and U0557).
+- I read the Rahlfs text of Gen 17:8 «καὶ τῷ σπέρματί σου μετὰ σέ». It has καί, which the note on Gal.3.15b>L1 says Swete lacks. I queued nothing on it: the note speaks of Swete, and I do not hold Swete's text to check it.
+
+## Close
+
+- Concept nearest this one still waiting in the order of studies: U0020 (the land sworn to the fathers, its inheritance and possession). Its Includes list names Deut 1:8; 30:20; Num 14:23; 32:11; Josh 1:2-6; 21:43. The land passages of groups C to F, V2 and HO-U0014-01 bear on it directly. U0015 (the seed) is next nearest (groups G and H; V3).
+- I prayed at the close of the study: I gave thanks, and asked that nothing in this record bring error into God's word, in the name of Jesus.

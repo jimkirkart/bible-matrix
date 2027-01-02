@@ -404,6 +404,97 @@ Relations found by reading but not shown by wording, recorded as observations on
 - Heb 11:16 «οὐκ ἐπαισχύνεται αὐτοὺς ὁ θεὸς θεὸς ἐπικαλεῖσθαι αὐτῶν» and Exod 3:6, 15: the name "their God"; the wording "God of Abraham" does not stand in Heb 11:16.
 - Luke 1:73-74 «ἐκ χειρὸς ἐχθρῶν ῥυσθέντας» and Gen 22:17 «וְיִרַשׁ זַרְעֲךָ אֵת שַׁעַר אֹיְבָיו»: enemies in both; the wording differs.
 
+### Changes queued by this study
+
+The relations marked "queued" in the tables above are 30 lines appended to the queues of Genesis, Exodus, Numbers, Deuteronomy, Joshua, Isaiah, Ezekiel, Galatians, Romans, Ephesians, Luke, Acts and Hebrews.
+
+Also appended are 80 lines that link a passage to this concept. A passage is linked where this study counts it and no merged record of U0014 names it (Gen.P3.C.009, Exod.P3.CON03, Deut.concept.4, 1Chr.concept.17, Gal.P3.K013, Heb.P3.C.007). Each line gives the span quoted in sections 3 to 10 and the basis. "Named" means the wording names the promise, the oath or the covenant with the fathers, or speaks the promise itself. "Described" means it states the promise in other words, such as the measure of the seed or the love for the fathers and the choice of their seed. "Shown in an account" means an account shows God acting as the God of the fathers. Where the verses of one entry fall in several matrix passages, each passage that holds the promise's wording is linked. Rom 4:22 (Rom.4.22a) lies inside H19 but has no wording of the promise of its own, and is not linked.
+
+| Entry | Passage | At | Basis |
+|---|---|---|---|
+| A9 | Gen.21.12a | Gen 21:12 | named |
+| C4 | Exod.4.1b | Exod 4:5 | shown in an account |
+| C10 | Lev.26.40a | Lev 26:42-45 | named |
+| C11 | Num.11.10b | Num 11:12 | named |
+| C12 | Num.14.13a | Num 14:16 | named |
+| C13 | Num.14.20a | Num 14:23 | named |
+| C14 | Num.32.6b | Num 32:11 | named |
+| D2 | Deut.1.9b | Deut 1:10-11 | described |
+| D3 | Deut.1.34a | Deut 1:35 | named |
+| D4 | Deut.4.29a | Deut 4:31 | named |
+| D5 | Deut.4.37a | Deut 4:37 | described |
+| D6 | Deut.6.10a | Deut 6:10 | named |
+| D7 | Deut.6.16a | Deut 6:18 | named |
+| D8 | Deut.6.20b | Deut 6:23 | named |
+| D10 | Deut.7.12a | Deut 7:12-13 | named |
+| D11 | Deut.8.1a | Deut 8:1 | named |
+| D12 | Deut.8.11b | Deut 8:18 | named |
+| D14 | Deut.9.25a | Deut 9:27 | described |
+| D15 | Deut.10.10a | Deut 10:11 | named |
+| D16 | Deut.10.14b | Deut 10:15 | described |
+| D17 | Deut.10.20a | Deut 10:22 | described |
+| D18 | Deut.11.8a | Deut 11:9 | named |
+| D19 | Deut.11.18a | Deut 11:21 | named |
+| D20 | Deut.13.13b | Deut 13:18 | named |
+| D21 | Deut.19.1b | Deut 19:8 | named |
+| D22 | Deut.26.1b | Deut 26:3 | named |
+| D23 | Deut.26.12b | Deut 26:15 | named |
+| D24 | Deut.28.7a | Deut 28:11 | named |
+| D25 | Deut.28.62a | Deut 28:62 | described |
+| D27 | Deut.30.15b | Deut 30:20 | named |
+| D28 | Deut.31.7a | Deut 31:7 | named |
+| D29 | Deut.31.19b | Deut 31:20-21 | named |
+| D30 | Deut.31.23a | Deut 31:23 | named |
+| E1 | Josh.1.6b | Josh 1:6 | named |
+| E2 | Josh.5.2b | Josh 5:6 | named |
+| E3 | Josh.21.43a | Josh 21:43-45 | named |
+| E4 | Josh.24.2b | Josh 24:2-4 | shown in an account |
+| E5 | Judg.2.1b | Judg 2:1 | named |
+| E6 | 2Kgs.13.22a | 2 Kgs 13:23 | named |
+| F1 | Ps.105.7a | Ps 105:8-11 | named |
+| F2 | Ps.105.42a | Ps 105:42-44 | named |
+| F3 | Mic.7.18a | Mic 7:20 | named |
+| F4 | Isa.51.1a | Isa 51:2 | described |
+| F5 | Jer.11.1a | Jer 11:5 | named |
+| F6 | Jer.32.16b | Jer 32:22 | named |
+| F7 | Ezek.20.39b | Ezek 20:42 | named |
+| F8 | Ezek.33.23a | Ezek 33:24 | described |
+| F9 | Ezek.47.13a | Ezek 47:14 | named |
+| F12 | 2Chr.20.5a | 2 Chr 20:7 | described |
+| F13 | Neh.9.7a | Neh 9:7-8 | named |
+| F14 | Neh.9.22a | Neh 9:23 | named |
+| G1 | 1Kgs.4.20a | 1 Kgs 4:20 | described |
+| G2 | 2Chr.1.7b | 2 Chr 1:9 | described |
+| G3 | Hos.2.1a | Hos 2:1 | described |
+| G4 | Isa.10.20a | Isa 10:22 | described |
+| G5 | Isa.48.17a | Isa 48:19 | described |
+| G6 | Jer.33.19a | Jer 33:22 | described |
+| H1 | Luke.1.51a | Luke 1:54-55 | named |
+| H2 | Luke.1.67a | Luke 1:72-73 | named |
+| H3 | Gal.3.6a | Gal 3:6-9 | named |
+| H6 | Gal.3.19a | Gal 3:19 | named |
+| H19 | Rom.4.13a | Rom 4:13-14 | named |
+| H19 | Rom.4.16a | Rom 4:16-17 | named |
+| H19 | Rom.4.18a | Rom 4:18-21 | named |
+| H20 | Rom.9.4a | Rom 9:4-5 | named |
+| H20 | Rom.9.6a | Rom 9:7-9 | named |
+| H21 | Rom.9.27a | Rom 9:27 | described |
+| H22 | Rom.15.7b | Rom 15:8-9 | named |
+| H23 | Eph.2.11a | Eph 2:12 | named |
+| H24 | Eph.3.1b | Eph 3:6 | named |
+| H25 | Acts.3.12b | Acts 3:13 | shown in an account |
+| H26 | Acts.3.24a | Acts 3:25-26 | named |
+| H27 | Acts.7.2a | Acts 7:3 | named |
+| H27 | Acts.7.4a | Acts 7:5 | named |
+| H27 | Acts.7.6a | Acts 7:6-7 | named |
+| H27 | Acts.7.8a | Acts 7:8 | named |
+| H28 | Acts.7.17a | Acts 7:17 | named |
+| H29 | Acts.7.30a | Acts 7:32 | shown in an account |
+| H30 | Acts.13.30a | Acts 13:32-33 | named |
+| H31 | Acts.26.6a | Acts 26:6-7 | named |
+
+Total queued by this study: 110 lines (30 relations, 80 links to the concept).
+
 ## 16. Timeline in the order of writing
 
 Positions are those of the reference of facts. Psalms has an open end, and Ps 105 is not dated by it. Books that overlap are placed as the reference places them.
@@ -459,7 +550,7 @@ Joined to matters already handed on:
 
 Handed on to the standing council (handed-on.jsonl):
 
-- **HO-U0014-01.** The entry's boundary on the land as the final object (g08.E95 excludes it; g01-014 and the Old Testament entries do not). See V2.
+- **HO-U0014-01.** The entry's boundary on the land as the final object (g08.E95 excludes it; g01-014 and the Old Testament entries do not). The reading finds that the text does not hold the boundary as the list states it. Hebrews does not deny that the land was given (Josh 21:43-45). It says that the fathers did not receive the promises and that a rest and a country remain (Heb 4:8-9; 11:13-16). See V2.
 - **HO-U0014-02.** The placement of U0547 and U0557 beneath U0014, which the list gives as disputed. The reading finds the wording of both in the passages of this concept.
 
 ## 19. Related concepts
