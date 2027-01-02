@@ -30,7 +30,7 @@ Clone /home/user/analysts/study-11, branch pass3. Assignment: /home/user/tools/s
 
 ## Stages 6-8: handed in
 
-- Record and handed-on matters U0436.H1-H4 committed 1a44ec8d. Queue: 31 lines in 4 books (ezekiel 23, revelation 6, numbers 1, amos 1): 12 links to the concept, 1 missing link (Rev 20:8 to Ezek 38:2), 11 divergent-reading lines (D01-D07), 7 observation lines (O01-O05); committed c7a36da5, only additions. The D03 and D04 lines stand on Num.24.3b and Amos.7.1a, passages not counted, because the reading concerns their Greek text.
+- Record and handed-on matters U0436.H1-H4 committed 1a44ec8d. Queue: 31 lines in 4 books (ezekiel 23, revelation 6, numbers 1, amos 1): 12 links to the concept, 1 missing link (Rev 20:8 to Ezek 38:2), 10 divergent-reading lines (D01-D07), 8 observation lines (O01-O05); committed c7a36da5, only additions. The D03 and D04 lines stand on Num.24.3b and Amos.7.1a, passages not counted, because the reading concerns their Greek text.
 - Facts: books used checked after a pull. Haggai (cited in K10) had four signatures, none by this reader; its testimony verified against Hag 1:1, 15; 2:1, 10, 20 and Ezra 4:24; 5:1 and signed as s-U0436 (ef99d706). Joel, Amos and Zephaniah, used in the record, were signed by this reader as s-U0051 and not signed again; the rest have ten.
 - Related waiting concepts: U0405 (the enemy from the north, item 60) and U0755 (the last enemy is death, item 206) are waiting. Neither is so close that this reading bears directly on it: U0405 touches only the boundary (Jer 6:22; 50:41), and U0755 only the name of the unit (H2).
 
