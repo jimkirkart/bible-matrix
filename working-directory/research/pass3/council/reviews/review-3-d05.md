@@ -102,3 +102,34 @@ U0004.H1-H4 are sound. H1 (the Includes "Gen 2:1-3 only" and the Books) is the o
 Corrections: 1. Readings added: 0. Register entries: 0.
 
 ---
+## U0128. A holy people, a kingdom of priests and a holy nation, God's treasured possession
+
+**What was read.** The record (sections 1-13), `notes-s-U0128.md`, `handed-on.jsonl` (HO-U0128-01 to -06), the entry (concept-list.md 28.1, with U0862, U0065, U0413 and U0923 where they touch it), and the 8 lines of the phase "concept study U0128" (exodus, deuteronomy, psalms, isaiah 2, daniel, acts, 1-peter; every span located in its verse, every block checked against matrix.md). In the original, each counted passage with its context (Exod 19:3-6; 22:30; Deut 7:6-8; 14:1-2, 21; 23:10-15; 26:16-19; 28:9; Ps 135:1-4, 21; Isa 62:10-12; 63:15-19; Dan 12:5-7; Mal 3:16-18; 1 Pet 2:9-10; Titus 1:1-4; 2:11-14; 3:14; Acts 20:28; Rev 1:4-6; 5:8-10), and of those held or set apart Deut 4:20; 9:26, 29; 10:15; 32:9; 33:3; 1 Kgs 8:53; Ps 33:12; Isa 4:3; 6:13; 19:25; 43:21; 61:6; Jer 2:3; 10:16; Dan 7:18-27; 8:24; Ezra 9:2; Num 16:3; Exod 6:7; Ezek 37:23; Zech 8:8; Eph 1:14; Acts 15:14; Rev 20:6. In Rahlfs: every Greek span (Exod 19:5-6; 23:22; Deut 7:6; 14:2; 26:18; Ps 134:4; Isa 43:21; Ezek 37:23; Mal 3:17). The SBLGNT marks at Acts 20:28 and Rev 1:6; 5:10. The signatures of the eleven facts used (Titus, signed by the study, now seven analysts; every other fact ten or more).
+
+The study is thorough and its tests are drawn from the entry's own words. It sorts with care the passages it counts, those it marks (named but failing the tests in their own words, d08 rule 6 (a)), those it holds at the boundary with the matter handed on, and those that reach it through the contained U0862 without a second link. Every Hebrew and Greek span stands as quoted, the variation marks are kept, and the variants are shown not to bear on the count. Rahlfs is used only for the Greek wording of links and of the titles, and the plus of Exod 23:22 is kept as a divergence, not counted.
+
+### Plainly wrong (corrected)
+
+1. **C01, C16, C17 and HO-U0128-06: no concept link on the passages the entry names for records merged elsewhere.** The study counts Exod 19:5-6 and Rev 1:6; 5:10 but queued no link, holding that the named records (Exod.P3.CON28, merged in U0081; Rev.P3.CON05, merged in U0923) hold them, and it says the rules it read do not state the matter. The council's rule states it: "Where the entry names a record merged elsewhere for certain passages, a study that counts them queues a concept link for each" (decisions-review2-d02 rule 7), and the assignment's point is to queue a link for every counted passage "that no merged record already holds". The study applied that ground itself to 1 Pet 2:9, whose named record is merged in U0065 (C13). Three concept links appended (Exod.19.3b; Rev.1.4a and Rev.5.8a for the title only), and the record's notes at C01, C16-C17 and the totals mark it.
+2. **Section 3, the place of Psalm 135.** The content (135:2, 21) places the psalm after the house was built in Jerusalem, and no more; it does not place it "before the prophets", and the house may be the first or the second. Marked: the psalm's place in the table and the timeline is not a place in the order of writing, and no direction is given to any later book (d01 rule 3; review-2 d05 rule 4). Nothing rests on it.
+3. **Section 7, Isa 63:18.** "In the lament that adversaries trampled it": the adversaries trample the sanctuary («צָרֵינוּ בּוֹסְסוּ מִקְדָּשֶׁךָ»), not the holy people, which is named as having held the land a little while. Marked; the count on «עַם־קָדְשֶׁךָ» stands.
+
+Queue lines appended: 3 (exodus 1, revelation 2).
+
+### Left open by the text (readings added)
+
+None. The open readings (the referent of the plural "holy ones"; the holy seed and the Excludes; Jer 2:3 under the form used for things; Eph 1:14; whether the reign of Revelation is the title worked out) are each held at the boundary with a handed-on matter.
+
+### Other findings (register)
+
+None.
+
+### Handed-on matters
+
+HO-U0128-01 to -05 are sound. HO-01 (the Books, for jim) rests on passages whose own words have the title. HO-02 (other words for possession) and HO-03 (the plural "holy ones", Jer 2:3, the holy seed, Isa 4:3) state the questions of wording and referent on which the held passages wait, and treat like wording alike. HO-04 (U0923, and the priestly title without the possession) gives the entry's open disagreement the study's readings without closing it. HO-05 is for notice only, and rightly links Exod 22:30 to both overlapping concepts (d08 rule 7). HO-06 is answered by decisions-review2-d02 rule 7 (correction 1) and needs no further decision.
+
+### Count for U0128
+
+Corrections: 3. Readings added: 0. Register entries: 0.
+
+---

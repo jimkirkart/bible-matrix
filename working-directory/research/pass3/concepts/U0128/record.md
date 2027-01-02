@@ -82,7 +82,7 @@ The order follows facts/order-of-writing.json:
 
 No direction is given between books whose ranges overlap.
 
-Psalm 135 has no heading. It is placed by its content, which speaks of those «שֶׁעֹמְדִים בְּבֵית יְהוָה בְּחַצְרוֹת בֵּית אֱלֹהֵינוּ» (135:2). That puts it after the house was built. The text gives no nearer date, so the psalm is set after Deuteronomy and before the prophets without a direction to them.
+Psalm 135 has no heading. It is placed by its content, which speaks of those «שֶׁעֹמְדִים בְּבֵית יְהוָה בְּחַצְרוֹת בֵּית אֱלֹהֵינוּ» (135:2). That puts it after the house was built. The text gives no nearer date, so the psalm is set after Deuteronomy and before the prophets without a direction to them. [Corrected in review 3 by d05, 2027-01-02, the wording kept: the content gives a lower bound only. «בְּבֵית יְהוָה בְּחַצְרוֹת בֵּית אֱלֹהֵינוּ» (135:2) and «שֹׁכֵן יְרוּשָׁלִָם» (135:21) place the psalm after the house was built in Jerusalem; they do not place it before Isaiah, Daniel or Malachi, and the house they name may be the first or the second. So the psalm's place in this table and in section 7 is not a place in the order of writing: it is set after Deuteronomy, with no direction to any later book counted here (the council's rule that a psalm is placed by its heading or content, with the basis stated: decisions-review1-d01 rule 3; decisions-review2-d05 rule 4). No count or queue line rests on the place.]
 
 Basis: N = named by the Includes; D = meets the Description in its own words. State: H = held by a merged record of U0128; HN = held by a record the entry names for this span (merged elsewhere); Q = link queued.
 
@@ -117,11 +117,13 @@ Totals:
 | Held by the records the entry names for the span | 3 |
 | Links queued | 8 |
 
+[Corrected in review 3 by d05, 2027-01-02, the table kept: 11 links are now queued, 8 by the study and 3 in review 3 (C01, C16, C17); no passage is held only by a record the entry names for the span. See the notes at C01 and C16-C17.]
+
 Notes on the counted passages:
 
 - **C01.** This is the first statement. The possession and the two titles stand in one speech. They are joined to the condition «אִם־שָׁמוֹעַ תִּשְׁמְעוּ בְּקֹלִי וּשְׁמַרְתֶּם אֶת־בְּרִיתִי» and to the ground «כִּי־לִי כָּל־הָאָרֶץ».
   - Rahlfs: «ἔσεσθέ μοι λαὸς περιούσιος ἀπὸ πάντων τῶν ἐθνῶν» and «ὑμεῖς δὲ ἔσεσθέ μοι βασίλειον ἱεράτευμα καὶ ἔθνος ἅγιον».
-  - The passage is held by Exod.P3.CON28, the record the entry names for this span. That record is merged in U0081. Whether a named record counts as holding the passage for this concept, or whether a U0128 link must still be made, is handed on (HO-U0128-06). No line is queued.
+  - The passage is held by Exod.P3.CON28, the record the entry names for this span. That record is merged in U0081. Whether a named record counts as holding the passage for this concept, or whether a U0128 link must still be made, is handed on (HO-U0128-06). No line is queued. [Corrected in review 3 by d05, 2027-01-02, the wording kept: the council has ruled on records named for set spans: "Where the entry names a record merged elsewhere for certain passages, a study that counts them queues a concept link for each" (decisions-review2-d02 rule 7), and the point of the first review in this study's assignment is to queue a concept link for every counted passage "that no merged record already holds"; Exod.P3.CON28 is merged in U0081, not in U0128. The study queues a U0128 link on 1Pet.2.9a, whose named record g07.E98 is also merged elsewhere (C13), on the same ground. A concept link is therefore appended in this review to `exodus/queue.jsonl` on Exod.19.3b (phase "review 3 of the concept studies"), span Exod 19:5-6 «וִהְיִיתֶם לִי סְגֻלָּה מִכָּל־הָעַמִּים ... וְאַתֶּם תִּהְיוּ־לִי מַמְלֶכֶת כֹּהֲנִים וְגוֹי קָדוֹשׁ». State: Q (queued in review 3).]
   - The U0064 record left Exod 19:5-6 under its own merged record (rv2-d07-004) and queued no removal.
 - **C02.** «אַנְשֵׁי־קֹדֶשׁ» with «לִי» is the holy people "to me". It is kept in food, as Deut 14:21 keeps it (link Deut.14.21a>L1 → Exod 22:30, repetition).
   - By rv2-d07-004 (U0064 record), the form «עַם קָדוֹשׁ ... לַיהוָה» is U0128's own.
@@ -156,7 +158,7 @@ Notes on the counted passages:
   - Outside the Books (HO-U0128-01).
 - **C16, C17.** The Includes names these for the title only. The reign that Rev 5:10 adds («⸀βασιλεύουσιν ἐπὶ τῆς γῆς») is not counted.
   - At Rev 5:10 the apparatus reads "βασιλείαν WH Treg NA28 ] βασιλεῖς RP" and "βασιλεύουσιν WH Treg ] βασιλεύσουσιν NA28 RP". The title stands in every reading: a kingdom and priests, or kings and priests.
-  - Both passages are held by Rev.P3.CON05 (HO-U0128-06).
+  - Both passages are held by Rev.P3.CON05 (HO-U0128-06). [Corrected in review 3 by d05, 2027-01-02, the wording kept: on the ground stated at C01 (decisions-review2-d02 rule 7; Rev.P3.CON05 is merged in U0923), a concept link for the title only is appended to `revelation/queue.jsonl` on Rev.1.4a (Rev 1:6 «καὶ ἐποίησεν ἡμᾶς βασιλείαν, ἱερεῖς τῷ θεῷ καὶ πατρὶ αὐτοῦ») and on Rev.5.8a (Rev 5:10 «καὶ ἐποίησας αὐτοὺς τῷ θεῷ ἡμῶν ⸀βασιλείαν καὶ ἱερεῖς»), each saying that the reign on the earth is not part of this concept. State: Q (queued in review 3).]
 
 ### Marked (named by the Includes or held by a merged record; the passage's own words meet no test; no link, d08 rule 6(a))
 
@@ -262,7 +264,7 @@ Observations (no link):
   - The title grounds laws of mourning and food (14:1-2, 21).
   - What the first hearers could understand: the whole people brought out of Egypt bears it, on the condition of obedience.
 - **Psalm 135** (after the house was built; no nearer date). Jacob is chosen for himself as his treasure, in the praise of those who stand in the house.
-- **Isaiah** (−740 to −681). The holy people is named as the redeemed of YHWH in the promise (62:12) and in the lament that adversaries trampled it (63:18).
+- **Isaiah** (−740 to −681). The holy people is named as the redeemed of YHWH in the promise (62:12) and in the lament that adversaries trampled it (63:18). [Corrected in review 3 by d05, 2027-01-02, the wording kept: in 63:18 the adversaries trample the sanctuary, not the people: «לַמִּצְעָר יָרְשׁוּ עַם־קָדְשֶׁךָ צָרֵינוּ בּוֹסְסוּ מִקְדָּשֶׁךָ» ("for a little while your holy people possessed; our adversaries have trampled your sanctuary"). The holy people is named in the lament as the people that held the land only a little while. The count (C10) stands on «עַם־קָדְשֶׁךָ».]
 - **Daniel** (−605 to −530). «עַם־קֹדֶשׁ» is the people whose power is shattered before the end (12:7).
 - **Malachi** (−458 to −430). YHWH's claim «וְהָיוּ לִי ... סְגֻלָּה» is given on the day he makes. It is given to those who fear him, written in the book of remembrance, as a distinction between the righteous and the wicked (3:16-18).
   - This is the form Malachi's first hearers were given. The title is borne by the God-fearers within the nation, not by the nation without distinction (Mal.concept.18 Excludes).
