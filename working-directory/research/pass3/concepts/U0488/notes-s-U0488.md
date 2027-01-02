@@ -19,3 +19,14 @@ I prayed that God's name be hallowed in this work, and asked for wisdom to read,
 - **Ketiv/Qere:** none in the spans quoted.
 - **Facts:** Mal 10 analysts; Luke 9, Job 8, Exod 10 (Luke and Job only in passages not counted; their order is not used).
 
+## Stage 3: judging and writing
+
+- **Tests:** A (serving God named with keeping his charge, the son who serves, the verdict of futility, or the sparing on his day), B (the same in other words), C (taken up).
+- **Counted: 2 passages**, both held by Mal.concept.23: Mal 3:14 (in Mal.3.13a) and Mal 3:17-18 (Mal.3.17a). No concept link to queue.
+- **Held:** Luke 15:29-31 (item 1). **Not admitted:** Exod 4:22-23 (U0056); Job 21:14-15 (item 1); Job 1:9 (U0079); Ps 73:13; Mal 1:6; Deut 11:1.
+- **Quotation checks:** Hebrew (qchk4.py), Greek OT (qlxx.py), Greek NT with marks, Aramaic against the Targum file: all found.
+- **Queued:** none. **Handed on:** 2 items. **Facts:** none signed. **Memory:** none used.
+
+## Prayer at the close
+
+I gave thanks to God that he spares those who serve him as a father spares his son, asked that the errors of this work be corrected and what is right serve his truth, in the name of Jesus.
