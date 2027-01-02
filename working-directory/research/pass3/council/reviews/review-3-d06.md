@@ -359,3 +359,22 @@ Weighed and not entered:
 I found no further matter for the list.
 
 **Count for U0273:** corrections 1; readings added 1; register entries 1.
+
+---
+
+## Totals
+
+| Study | Corrections | Readings added | Register entries |
+|---|---|---|---|
+| U0094 | 0 | 1 | 2 (rv3-d06-001, -002) |
+| U0572 | 3 | 0 | 1 (rv3-d06-003) |
+| U0038 | 2 | 1 | 0 |
+| U0133 | 0 | 0 | 0 |
+| U0443 | 1 | 1 | 1 (rv3-d06-004) |
+| U0637 | 1 | 0 | 1 (rv3-d06-005) |
+| U0273 | 1 | 1 | 1 (rv3-d06-006) |
+| **All** | **8** | **4** | **6** |
+
+One queue line was appended, in `deuteronomy/queue.jsonl` (Deut.2.13b, phase "review 3 of the concept studies"). No existing queue line was changed or deleted. No register entry is marked "for the list".
+
+The most serious finding is in U0572. The record said "No link" for Ps 12:8 while a concept link stood queued on it, resting on a reading the record keeps open. Two links between Numbers and Deuteronomy, which overlap in the reference, were queued without a basis of direction. Both were corrected under the rules in force (d01 rule 1; d07 R2). Of the register entries, rv3-d06-002 (U0094: four links reported as standing on one name or a stock formula) and rv3-d06-006 (U0273: Jer 31:40 counted with its link unheld, on a test wider than the Description) bear most on the queue.
