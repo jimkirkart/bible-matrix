@@ -347,3 +347,47 @@ Reason: The kindness of «τοῦ σωτῆρος ἡμῶν θεοῦ» appeare
 Dependence: strong.
 On: U0606 Christ's giving of himself for us and for our sins; U0093 YHWH reigns; U0590 Christ seated at the right hand of God.
 Reason: The entry contains U0606 (disputed), and the Lamb is worthy because «ἐσφάγης καὶ ἠγόρασας τῷ θεῷ ἐν τῷ αἵματί σου» (Rev 5:9); he stands in the midst of the throne and shares it (5:6; 22:1), the throne of God's reign (U0093) at which Christ is exalted (U0590).
+
+### U0914. True and false worship (προσκυνέω): "Worship God" (τῷ θεῷ προσκύνησον)
+
+Dependence: strong.
+On: U0064 Holiness; U0920 "Who is and who was and who is coming"; U0001 God the Maker of heaven and earth; U0093 YHWH reigns.
+Reason: The true worship of the unit is heaven's worship of him who sits on the throne, «Ἅγιος ἅγιος ἅγιος κύριος ὁ θεὸς ὁ παντοκράτωρ, ὁ ἦν καὶ ὁ ὢν καὶ ὁ ἐρχόμενος» and «σὺ ἔκτισας τὰ πάντα» (Rev 4:8-11), so that the worship owed to God cannot be read without these concepts.
+
+### U0915. The dragon (ὁ δράκων), the beast and the false prophet, counterfeit of God and the Lamb
+
+Dependence: strong.
+On: U0920 "Who is and who was and who is coming"; U0005 The sea, Leviathan and the powers God masters.
+Reason: The beast is a counterfeit of God in the words «ἦν καὶ οὐκ ἔστιν καὶ παρέσται» (Rev 17:8) against «ὁ ὢν καὶ ὁ ἦν καὶ ὁ ἐρχόμενος» (U0920), and the dragon, «ὁ ὄφις ὁ ἀρχαῖος», and the beast from the sea (12:9; 13:1-2) are the serpent and the sea powers of U0005.
+
+### U0916. The seal of God (ἡ σφραγὶς τοῦ θεοῦ) and his name on the foreheads, against the mark (τὸ χάραγμα) of the beast
+
+Dependence: strong.
+On: U0051 The name of YHWH; U0060 Distinction: God sets his people apart.
+Reason: The seal is the name: «ἔχουσαι τὸ ὄνομα αὐτοῦ καὶ τὸ ὄνομα τοῦ πατρὸς αὐτοῦ γεγραμμένον ἐπὶ τῶν μετώπων» (Rev 14:1; 22:4, U0051), and the servants are sealed before the harm (7:3, with Ezek 9:4) as God sets his people apart in the plagues (U0060).
+
+### U0918. The exodus as the pattern of judgement and deliverance: "the song of Moses" (ἡ ᾠδὴ Μωϋσέως)
+
+Dependence: strong.
+On: U0055 Redemption: bringing out of Egypt; U0094 YHWH incomparable; U0093 YHWH reigns; U0051 The name of YHWH; U0064 Holiness.
+Reason: The unit reads the plagues and the song by the sea of the bringing out of Egypt (U0055), and the song of Moses and the Lamb is «ὁ βασιλεὺς τῶν αἰώνων· τίς οὐ μὴ φοβηθῇ, κύριε, καὶ δοξάσει τὸ ὄνομά σου, ὅτι μόνος ὅσιος;» (Rev 15:3-4), the incomparable, reigning and holy God and his name.
+
+### U0919. "The words of the prophecy of this book" (οἱ λόγοι τῆς προφητείας τοῦ βιβλίου τούτου) and "the testimony of Jesus" (ἡ μαρτυρία Ἰησοῦ)
+
+Dependence: partial.
+On: U0680 God who speaks.
+Reason: The book is the revelation «ἣν ἔδωκεν αὐτῷ ὁ θεός» given through Christ and his angel (Rev 1:1-2), God speaking in the Son and the prophets (U0680); the charges not to seal, add or take away (22:10, 18-19) are read without it.
+
+## The concepts left undecided by the first selection
+
+### U0037. The messenger of YHWH, and the seeing of God
+
+Dependence: strong.
+On: U0036 YHWH with his people and his chosen servant: "I will be with you"; U0027 God's oath: "By myself have I sworn"; U0013 The covenant (בְּרִית): YHWH binds himself by covenant; U0055 Redemption: bringing out of Egypt.
+Reason: The entry places the unit beneath U0036, and in its central passages the messenger speaks first-group words in God's first person: «יְהוָה עִמְּךָ ... כִּי אֶהְיֶה עִמָּךְ» (Judg 6:12, 16, U0036), «בִּי נִשְׁבַּעְתִּי נְאֻם־יְהוָה» (Gen 22:16, U0027), and «אַעֲלֶה אֶתְכֶם מִמִּצְרַיִם ... לֹא־אָפֵר בְּרִיתִי אִתְּכֶם לְעוֹלָם» (Judg 2:1, U0055 and U0013).
+
+### U0490. The one sent by YHWH of hosts
+
+Dependence: strong.
+On: U0039 YHWH dwelling in the midst of his people; U0413 The covenant formula; U0458 YHWH chooses Jerusalem again; U0054 Knowing YHWH by his acts.
+Reason: The refrain «וִידַעְתֶּם כִּי־יְהוָה צְבָאוֹת שְׁלָחָנִי» is the knowing formula of U0054 said of the one sent, and in Zech 2:14-16 it stands with «וְשָׁכַנְתִּי בְתוֹכֵךְ» (U0039), «וְהָיוּ לִי לְעָם» (U0413) and «וּבָחַר עוֹד בִּירוּשָׁלִָם» (U0458), so that who is sent and to what end cannot be read without them.
