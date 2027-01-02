@@ -17,14 +17,14 @@ Counts (verses of the 66 books, Masoretic and SBLGNT numbering; the lists are in
 | Group | Verses |
 |---|---|
 | A. YHWH's covenant shown as the broad concept itself (Noah and all flesh; the fathers; the joining passages; Isaiah's forms; "his covenant" not narrowed; the day and the night), with the New Testament passages that take these up | 88 |
-| B. YHWH's covenant in a narrower form that has its own concept: U0921 (Horeb and its renewals, with the ark and tablets of the covenant), U0025, U0026 and U0507, U0408, U0519, U0114, U0524, and six whose covenant the text leaves undetermined | 186 |
+| B. YHWH's covenant in a narrower form that has its own concept: U0921 (Horeb and its renewals, with the ark and tablets of the covenant), U0025, U0026 and U0507, U0408, U0519, U0114, U0524, and five whose covenant the text leaves undetermined or the study settled by reading (section 10) | 185 |
 | C. Passages that describe or show the concept without the word, or take it up without it | 24 |
-| All passages of the concept (A + B + C) | 298 |
-| Passages read and excluded (47 covenants between men, treaties and figurative uses; 5 false hits of the locating script), each with its reason | 52 |
+| All passages of the concept (A + B + C) | 297 |
+| Passages read and excluded (48 covenants between men, treaties and figurative uses; 5 false hits of the locating script), each with its reason | 52 |
 
 Every one of the 302 verses that the locating script found (272 Hebrew, 30 Greek) is assigned above to exactly one of A, B or the excluded list; a script checked only that no verse was left unassigned or assigned twice. Of group A, 64 verses carry the word; the other 24 (Gen 15:17; Luke 1:73; and the 22 listed at nos. 67-88) are verses within the same passages.
 
-Matters left open in the text, and the divergent readings, are in section 10; the matters handed to the standing council are in `handed-on.jsonl` (14 lines), and the changes queued are in the books' `queue.jsonl` files (section 12).
+Matters left open in the text, and the divergent readings, are in section 10; the matters handed to the standing council are in `handed-on.jsonl` (11 lines), and the changes queued are in the books' `queue.jsonl` files (section 12).
 
 ## 2. What the concept includes and excludes, as the reading found it
 
@@ -336,7 +336,9 @@ The title is first Deut 7:9 (group A), where the covenant kept is the oath to th
 | 2 Chr 29:10 | «עַתָּה עִם־לְבָבִי לִכְרוֹת בְּרִית לַיהוָה אֱלֹהֵי יִשְׂרָאֵל» |
 | Ezra 10:3 | «וְעַתָּה נִכְרָת־בְּרִית לֵאלֹהֵינוּ» |
 
-### B8. Passages whose covenant the text leaves undetermined (each in section 10)
+### B8. Passages whose covenant is not named in the verse (each in section 10)
+
+Section 10 settles Zech 9:11 (D12) and Mal 2:10 (D13) as the covenant of Horeb (U0921), and Prov 2:17 (D9) as the marriage covenant with YHWH as witness (U0508), which is therefore moved to the excluded list (section 6); Dan 9:27, 11:22 (D11) and Mal 3:1 (D14) remain open.
 
 | Passage | Wording | Options |
 |---|---|---|
@@ -412,5 +414,250 @@ Observations, not counted and not linked: the bow of Gen 9:13 in the visions of 
 | 2 Chr 16:3 | as 1 Kgs 15:19 | |
 | 2 Chr 23:1, 23:3 | «עִמּוֹ בַבְּרִית»; «וַיִּכְרֹת כָּל־הַקָּהָל בְּרִית בְּבֵית הָאֱלֹהִים עִם־הַמֶּלֶךְ» | the captains; the assembly with the king, grounded in «כַּאֲשֶׁר דִּבֶּר יְהוָה עַל־בְּנֵי דָוִיד» (the David covenant is the reason, not the party) |
 | Mal 2:14 | «וְהִיא חֲבֶרְתְּךָ וְאֵשֶׁת בְּרִיתֶךָ» | marriage, YHWH as witness (U0508) |
+| Prov 2:17 | «וְאֶת־בְּרִית אֱלֹהֶיהָ שָׁכֵחָה» | marriage covenant made before her God (U0508); first listed in B8, moved here by the reading of D9 |
 | Exod 1:15, 1:19, 2:7 | «הָעִבְרִיֹּת» | false hits of the locating script ("the Hebrew women") |
 | Jer 2:22; Mal 3:2 | «בֹּרִית» | false hits ("lye") |
+
+## 7. Words and expressions
+
+### 7.1 בְּרִית in the Hebrew text
+
+The word occurs in 272 verses of the Hebrew text (located by script; every verse read). Its senses, as the passages themselves show them:
+
+1. **YHWH's covenant, in which he is the party who binds himself** (groups A and B): "my covenant" (בְּרִיתִי, first in Gen 6:18), "his covenant" (בְּרִיתוֹ, first in Exod 2:24), "the covenant of YHWH" (Num 10:33 and the ark). By metonymy the word is used for what belongs to the covenant: the tablets (Deut 9:9, 11, 15, «לוּחֹת הַבְּרִית»; 1 Kgs 8:21, "the ark wherein is the covenant of YHWH"); circumcision (Gen 17:10, «זֹאת בְּרִיתִי ... הִמּוֹל לָכֶם כָּל־זָכָר», with 17:11, where it is "the sign of the covenant"); the servant given "as a covenant" (Isa 42:6; 49:8); day and night (Jer 33:20, 25).
+2. **A covenant between men** (excluded, section 6): treaties, pacts of friendship, marriage (Mal 2:14 «אֵשֶׁת בְּרִיתֶךָ»), the king's covenant with the people (2 Sam 5:3).
+3. **Figurative uses**: a covenant with the eyes (Job 31:1), with the stones of the field (Job 5:23), with death (Isa 28:15, 18).
+
+BDB (the lexicon in the library) divides the word the same way, into covenants between men (treaty, constitution between king and subjects, pledge, friendship, marriage) and covenants between God and man ("alliance of friendship", "covenant as divine constitution or ordinance, with signs or pledges"). The reading agrees with that division and adds one thing the lexicon does not separate: the passages in which YHWH calls a covenant between men "my covenant" because it was sworn by his name (section 11, F4).
+
+### 7.2 The verbs of which YHWH is the subject
+
+| Verb | What it says of the covenant | First passage in the order of writing | Other passages |
+|---|---|---|---|
+| הֵקִים | "establish", bring into being a covenant spoken of before | Gen 6:18 (promised), 9:9, 11, 17 (done) | Gen 17:7, 19, 21; Exod 6:4; Ezek 16:60, 62 |
+| הֵקִים | "uphold, carry out" a covenant already sworn | Deut 8:18 «לְמַעַן הָקִים אֶת־בְּרִיתוֹ אֲשֶׁר־נִשְׁבַּע לַאֲבֹתֶיךָ כַּיּוֹם הַזֶּה» | Gen 26:3 (the oath: «וַהֲקִמֹתִי אֶת־הַשְּׁבֻעָה»); Lev 26:9 |
+| כָּרַת | "cut" a covenant | Gen 15:18 «בַּיּוֹם הַהוּא כָּרַת יְהוָה אֶת־אַבְרָם בְּרִית» | Isa 55:3; 61:8; Hos 2:20; Jer 31:31; 32:40; Ezek 34:25; 37:26; Zech 11:10; Neh 9:8 |
+| נָתַן | "give" the covenant, or give someone as a covenant | Gen 9:12 (the sign); 17:2 «וְאֶתְּנָה בְרִיתִי בֵּינִי וּבֵינֶךָ» | Num 25:12; Isa 42:6; 49:8 |
+| שִׂים | "set" a covenant | 2 Sam 23:5 «כִּי בְרִית עוֹלָם שָׂם לִי» | |
+| צִוָּה | "command" a covenant | Ps 111:9 «צִוָּה־לְעוֹלָם בְּרִיתוֹ»; Ps 105:8 (with דָּבָר) | Josh 7:11; 23:16; Judg 2:20 (Horeb) |
+| הֶעֱמִיד | "make stand" as a statute | Ps 105:10 «וַיַּעֲמִידֶהָ לְיַעֲקֹב לְחֹק» | 1 Chr 16:17 |
+| זָכַר | "remember" (U0023) | Gen 9:15-16 | Exod 2:24; 6:5; Lev 26:42, 45; Ps 105:8; 106:45; 111:5; Ezek 16:60; 1 Chr 16:15; Luke 1:72 |
+| שָׁמַר | "keep" covenant and kindness (U0519) | Deut 7:9, 12 | 1 Kgs 8:23; Neh 1:5; 9:32; Dan 9:4 |
+| לֹא הֵפֵר / לֹא שָׁכַח / לֹא חִלֵּל | "not break", "not forget", "not profane" | Lev 26:44 «לְהָפֵר בְּרִיתִי אִתָּם»; Deut 4:31 «וְלֹא יִשְׁכַּח אֶת־בְּרִית אֲבֹתֶיךָ» | Judg 2:1; Ps 89:35 |
+| הֵפֵר | "break" (YHWH's own act) | Zech 11:10 | compare Jer 14:21, where the people pray «אַל־תָּפֵר בְּרִיתְךָ אִתָּנוּ» |
+| נֵאֵר | "spurn" | Ps 89:40 «נֵאַרְתָּה בְּרִית עַבְדֶּךָ» | |
+| הִבִּיט לַבְּרִית | "look to the covenant" | Ps 74:20 | |
+| פָּנָה ... לְמַעַן בְּרִיתוֹ | "turn to them because of his covenant" | 2 Kgs 13:23 | |
+| הוֹדִיעַ | "make known" his covenant | Ps 25:14 «וּבְרִיתוֹ לְהוֹדִיעָם» | |
+
+The verbs of the other party: שָׁמַר and נָצַר (keep: Gen 17:9-10; Exod 19:5; Ps 25:10), הֶחֱזִיק (hold fast: Isa 56:4, 6), הֵפֵר (break: Gen 17:14; Lev 26:15; Isa 24:5; Jer 11:10; 31:32), עָבַר (transgress: Deut 17:2; Josh 7:11; Hos 6:7; 8:1), עָזַב (forsake: Deut 29:24; Jer 22:9), שָׁכַח (forget: Deut 4:23), שִׁקֵּר (deal falsely: Ps 44:18), נֶאֱמַן (be faithful: Ps 78:37), מָאַס (reject: 2 Kgs 17:15), חִלֵּל (profane: Ps 55:21, of a man; Mal 2:10), שִׁחֵת (corrupt: Mal 2:8), הִרְשִׁיעַ (act wickedly against: Dan 11:32).
+
+What the verbs show: the covenant is YHWH's to establish, give, set, command, remember, keep and not break; man keeps it or breaks it. Breaking is said of man in every passage but one, Zech 11:10 (section 10, D8). Against breaking stands YHWH's pledge that he will not break it (Lev 26:44; Judg 2:1; Ps 89:35) and the prayer that he not break it (Jer 14:21).
+
+### 7.3 Expressions
+
+- **בְּרִית עוֹלָם** "an everlasting covenant": first of Noah and all flesh (Gen 9:16); of Abraham (Gen 17:7, 13, 19; Ps 105:10; 1 Chr 16:17); of the Sabbath (Exod 31:16); the showbread (Lev 24:8); Phinehas's priesthood (Num 25:13, «בְּרִית כְּהֻנַּת עוֹלָם»); David (2 Sam 23:5); broken by the inhabitants of the earth (Isa 24:5); cut with those who come (Isa 55:3; 61:8); the future covenant (Jer 32:40; 50:5; Ezek 16:60; 37:26). Greek: διαθήκη αἰώνιος (Gen 9:16 LXX; Heb 13:20). The expression is used of several covenants; it names a property, not one covenant.
+- **אוֹת הַבְּרִית / אוֹת בְּרִית** "the sign of the covenant": the bow (Gen 9:12, 13, 17), circumcision (Gen 17:11); the Sabbath is called a sign (Exod 31:13, 17; Ezek 20:12, 20) and a covenant (Exod 31:16). Greek σημεῖον διαθήκης (Gen 9:12 LXX); Rom 4:11 «σημεῖον ἔλαβεν περιτομῆς, σφραγῖδα τῆς δικαιοσύνης τῆς πίστεως». See section 11 on a possible missing concept.
+- **בְּרִית שָׁלוֹם** "a covenant of peace": Phinehas (Num 25:12, «אֶת־בְּרִיתִי שָׁלוֹם»); Isa 54:10 («וּבְרִית שְׁלוֹמִי לֹא תָמוּט»); Ezek 34:25; 37:26. Sir 45:24 «διαθήκη εἰρήνης» (Phinehas).
+- **בְּרִית מֶלַח** "a covenant of salt": Lev 2:13; Num 18:19; 2 Chr 13:5 (David).
+- **בְּרִית אָבוֹת / בְּרִית אֲבֹתֶיךָ**: Deut 4:31; 7:12 ("the covenant and the kindness which he swore to your fathers"); 8:18. But Deut 29:24 («בְּרִית יְהוָה אֱלֹהֵי אֲבֹתָם אֲשֶׁר כָּרַת עִמָּם בְּהוֹצִיאוֹ אֹתָם מֵאֶרֶץ מִצְרָיִם») and 1 Kgs 8:21 use "fathers" of the generation of the exodus, and Judg 2:20 («בְּרִיתִי אֲשֶׁר צִוִּיתִי אֶת־אֲבוֹתָם») of Horeb. "Fathers" therefore does not by itself decide which covenant is meant; the context must (Deut 4:31 is read with 4:37 and 7:8; section 11, F1).
+- **בְּרִית רִאשֹׁנִים** "the covenant of the first ones": Lev 26:45 «וְזָכַרְתִּי לָהֶם בְּרִית רִאשֹׁנִים אֲשֶׁר הוֹצֵאתִי־אֹתָם מֵאֶרֶץ מִצְרַיִם», after 26:42 «וְזָכַרְתִּי אֶת־בְּרִיתִי יַעֲקוֹב וְאַף אֶת־בְּרִיתִי יִצְחָק וְאַף אֶת־בְּרִיתִי אַבְרָהָם». The chapter names both covenants in two verses.
+- **בְּרִית חֲדָשָׁה** "a new covenant": Jer 31:31 only (U0408); Greek καινὴ διαθήκη (Jer 38:31 LXX; Luke 22:20; 1 Cor 11:25; 2 Cor 3:6; Heb 8:8), νέα (Heb 12:24).
+- **בְּרִית קֹדֶשׁ** "the holy covenant": Dan 11:28, 30; Greek διαθήκη ἁγία (Luke 1:72 «μνησθῆναι διαθήκης ἁγίας αὐτοῦ»; 1 Macc 1:15, 63).
+- **שֹׁמֵר הַבְּרִית וְהַחֶסֶד** "who keeps the covenant and the kindness" (U0519): Deut 7:9, 12; 1 Kgs 8:23; Neh 1:5; 9:32; Dan 9:4; 2 Chr 6:14.
+- **דַּם־הַבְּרִית** "the blood of the covenant": Exod 24:8; Zech 9:11 («בְּדַם־בְּרִיתֵךְ»); Greek τὸ αἷμα τῆς διαθήκης (Exod 24:8 LXX; Matt 26:28; Mark 14:24; Heb 9:20; 10:29); ἐν αἵματι διαθήκης (Zech 9:11 LXX; Heb 13:20).
+- **סֵפֶר הַבְּרִית, לֻחוֹת הַבְּרִית, אֲרוֹן הַבְּרִית, דִּבְרֵי הַבְּרִית, אָלוֹת הַבְּרִית**: the book, tablets, ark, words and curses of the covenant (Horeb and Moab; U0921, U0114, U0116).
+- **נְקַם נְקַם־בְּרִית** "the vengeance of the covenant": Lev 26:25.
+- **מָסֹרֶת הַבְּרִית** "the bond of the covenant": Ezek 20:37.
+- **מַלְאַךְ הַבְּרִית** "the messenger of the covenant": Mal 3:1 (section 10, D14).
+- **לִבְרִית עָם** "as a covenant of the people": Isa 42:6; 49:8 (section 10, D3).
+- **בְּרִיתִי הַיּוֹם וּבְרִיתִי הַלָּיְלָה / בְּרִיתִי יוֹמָם וָלָיְלָה**: Jer 33:20, 25.
+- **בְּרִית אֶת־מָוֶת** "a covenant with death": Isa 28:15, 18, the false covenant of the rulers, set against the stone laid in Zion (28:16).
+
+Words near to the covenant and kept apart from it by the text:
+- **שְׁבוּעָה, נִשְׁבַּע** "oath, swear" (U0027): "his covenant ... and his oath to Isaac" (Ps 105:8-9; 1 Chr 16:15-16); "to remember his holy covenant, the oath which he swore" (Luke 1:72-73); "the covenant which he swore to your fathers" (Deut 4:31; 7:12; 8:18). The oath is how YHWH binds himself to the covenant; the text does not make the two one word.
+- **אָלָה** "curse, sworn curse": with the covenant in Deut 29:11, 13, 20; Ezek 16:59; 17:13-19. Isa 24:5-6 («הֵפֵרוּ בְּרִית עוֹלָם עַל־כֵּן אָלָה אָכְלָה אֶרֶץ»).
+- **חֶסֶד**: beside the covenant in Deut 7:9, 12; Isa 54:10 («וְחַסְדִּי מֵאִתֵּךְ לֹא־יָמוּשׁ וּבְרִית שְׁלוֹמִי לֹא תָמוּט»); 55:3; Ps 89:29, 34-35; 106:45.
+- **חֹק** "statute": Ps 105:10 «וַיַּעֲמִידֶהָ לְיַעֲקֹב לְחֹק לְיִשְׂרָאֵל בְּרִית עוֹלָם», in parallel; Jer 33:25 («חֻקּוֹת שָׁמַיִם וָאָרֶץ»), in parallel with the covenant of day and night.
+- **דָּבָר** "word": Ps 105:8 «זָכַר לְעוֹלָם בְּרִיתוֹ דָּבָר צִוָּה לְאֶלֶף דּוֹר», in parallel; 105:42 «כִּי־זָכַר אֶת־דְּבַר קָדְשׁוֹ אֶת־אַבְרָהָם עַבְדּוֹ».
+- **The formula "I will be your God"** (U0413) first stands inside the covenant speech: Gen 17:7 «לִהְיוֹת לְךָ לֵאלֹהִים וּלְזַרְעֲךָ אַחֲרֶיךָ», 17:8; Exod 6:7.
+
+### 7.4 διαθήκη in Greek
+
+In the Septuagint διαθήκη renders בְּרִית almost everywhere (335 verses located in the Septuagint; the word is also used in the books outside the Hebrew canon, section 8). Other renderings found: συνωμόται "confederates" for בַּעֲלֵי בְרִית (Gen 14:13); συνθήκη "agreement" for the parallel word חֹזֶה in Isa 28:15 (where the first member, «בְּרִית אֶת־מָוֶת», is διαθήκη), and for מַסֵּכָה in Isa 30:1. The Greek of the Septuagint adds or changes in four places that bear on the concept:
+- Isa 42:6 «ἔδωκά σε εἰς διαθήκην γένους, εἰς φῶς ἐθνῶν» ("covenant of a race"); Isa 49:8 «ἔδωκά σε εἰς διαθήκην ἐθνῶν» ("covenant of nations"), where the Hebrew has עָם; Isa 49:6 has a plus, «ἰδοὺ τέθεικά σε εἰς διαθήκην γένους, εἰς φῶς ἐθνῶν», which Acts 13:47 does not have (Acts quotes «τέθεικά σε εἰς φῶς ἐθνῶν»). The Greek thus already reads עָם in 49:8 of the nations (section 10, D3).
+- Hos 6:7 «αὐτοὶ δέ εἰσιν ὡς ἄνθρωπος παραβαίνων διαθήκην» reads כְּאָדָם as "like a man" (section 10, D5).
+- Prov 2:17 «καὶ διαθήκην θείαν ἐπιλελησμένη», "a divine covenant" (section 10, D9).
+- Job 5:23 has no διαθήκη.
+
+In the New Testament the word occurs in 30 verses (located; all read). Abbott-Smith gives the classical sense "disposition, testament, will" and the Septuagint sense "covenant", noting that in the Septuagint it almost always renders בְּרִית; it places Gal 3:15 and Heb 9:16-17 under the classical sense and notes that the latter is disputed. The reading of this study: in every New Testament occurrence but those three, the word is plainly the covenant of the Old Testament (by quotation, as in Acts 3:25 and Rom 11:27; by name, as in Luke 1:72, Acts 7:8, Rom 9:4, Eph 2:12; or by contrast with the first covenant, in Hebrews and 2 Cor 3). In the three, the writer argues from the human instrument to God's covenant (section 10, D10).
+
+Verbs with διαθήκη: διατίθεμαι (Luke 22:29 of the kingdom; Acts 3:25; Heb 8:10; 10:16, the verb of the Septuagint for כָּרַת), ἵστημι (the Septuagint's verb for הֵקִים with διαθήκη, as in Gen 6:18 and 17:7; in the period, Sir 44:20 and 45:24), μιμνῄσκομαι (Luke 1:72), (προ)κυρόω and ἀκυρόω (Gal 3:15, 17), ἀθετέω and ἐπιδιατάσσομαι (Gal 3:15), ἐντέλλομαι (Heb 9:20, quoting Exod 24:8), συντελέω (Heb 8:8), ἐμμένω (Heb 8:9, of Israel). Expressions: αἱ διαθῆκαι (Rom 9:4), αἱ διαθῆκαι τῆς ἐπαγγελίας (Eph 2:12), διαθήκη περιτομῆς (Acts 7:8), ἡ παρ' ἐμοῦ διαθήκη (Rom 11:27), υἱοὶ τῆς διαθήκης (Acts 3:25), κρείττων διαθήκη (Heb 7:22; 8:6), ἡ πρώτη (Heb 9:15), παλαιὰ διαθήκη (2 Cor 3:14), κιβωτὸς τῆς διαθήκης (Heb 9:4; Rev 11:19), αἱ πλάκες τῆς διαθήκης (Heb 9:4), μεσίτης (Heb 8:6; 9:15; 12:24; Gal 3:19-20), ἔγγυος (Heb 7:22).
+
+## 8. The writings of the period and outside sources
+
+The Greek texts of the books outside the Hebrew canon were read in the edition the project holds (apocrypha branch, read-only). They are tier 5 (Jewish reception) and illuminate the usage of the word in the period; they decide nothing.
+
+- **Sirach 44:18** «διαθῆκαι αἰῶνος ἐτέθησαν πρὸς αὐτόν, ἵνα μὴ ἐξαλειφθῇ κατακλυσμῷ πᾶσα σάρξ»: Noah, with "covenants of eternity" in the plural and the reason of Gen 9:11. **44:20** «ἐν σαρκὶ αὐτοῦ ἔστησεν διαθήκην»: Abraham, the covenant in his flesh (Gen 17:13). **44:22-23**: it was established for Isaac "for Abraham his father's sake", and «διαθήκην κατέπαυσεν ἐπὶ κεφαλὴν Ιακωβ». Sirach reads the covenant of Noah and the covenant of Abraham as two covenants, and the covenant of Abraham as passing to Isaac and Jacob, as Ps 105:9-10 does.
+- **Sirach 45:24-25** «ἐστάθη αὐτῷ διαθήκη εἰρήνης» (Phinehas) and «καὶ διαθήκη τῷ Δαυιδ»: the covenants of priesthood and kingship side by side, as Jer 33:20-21 sets them.
+- **1 Maccabees 2:50** «ζηλώσατε τῷ νόμῳ καὶ δότε τὰς ψυχὰς ὑμῶν ὑπὲρ διαθήκης πατέρων ἡμῶν»: "the covenant of our fathers" is here the law. **4:10** «καὶ μνησθήσεται διαθήκης πατέρων»: the covenant God remembers, as in Lev 26:42 and Exod 2:24. The same phrase serves both; this confirms the observation on "fathers" in section 7.3.
+- **2 Maccabees 1:2** «καὶ μνησθείη τῆς διαθήκης αὐτοῦ τῆς πρὸς Αβρααμ καὶ Ισαακ καὶ Ιακωβ»: the prayer of Exod 2:24 in the words of Exodus. **8:15** «διὰ τὰς πρὸς τοὺς πατέρας αὐτῶν διαθήκας»: the plural, "the covenants with their fathers", the nearest parallel to Rom 9:4 and Eph 2:12.
+- **Wisdom 18:22** «ὅρκους πατέρων καὶ διαθήκας ὑπομνήσας»: Aaron in the wilderness "reminding" God of "the oaths and covenants of the fathers"; oath and covenant side by side, as in Ps 105:8-9 and Luke 1:72-73.
+- **Psalms of Solomon 9:10** «ἐν διαθήκῃ διέθου τοῖς πατράσιν ἡμῶν περὶ ἡμῶν»: the covenant made with the fathers concerning their descendants.
+- Sir 17:12 («διαθήκην αἰῶνος ἔστησεν μετ' αὐτῶν») stands in a passage on the creation of man (17:1-14) and has been read by some as a covenant with mankind at creation; its own context (17:11-13, the law of life, the glory seen, the voice heard) is Sinai. It is an outside reading and gives no support to D1.
+- Odes 9:72 is Luke 1:72 in a later Christian compilation and was disregarded.
+
+Outside sources not in the library (no claim made from them):
+- Ancient Near Eastern treaty rites of cutting an animal as a self-curse of the parties (the Sefire treaty, the treaty of Ashur-nirari V with Mati'ilu), often adduced for Gen 15:9-17 and Jer 34:18: citation needed (from the published texts of those treaties; not in the library and not fetched).
+- Josephus on Gen 15 (Antiquities 1.183-185): citation needed (from the Greek text of the Antiquities).
+- The reading of 1QIsaᵃ at Isa 33:8 («עדים», "witnesses", for «עָרִים»): citation needed (from the published edition of the scroll). The finding F3 stands on the Masoretic text alone.
+
+## 9. Timeline: what the text records as promised, done, and still to come
+
+Each entry gives the passage where the thing is said and whether the text records it as done.
+
+**The covenant with Noah and all flesh.** Promised: Gen 6:18. Made: Gen 9:9-17, "an everlasting covenant between God and every living soul of all flesh" (9:16), with the bow as its sign. Its content, that the waters will not again become a flood to destroy all flesh (9:11, 15), is kept "while the earth remains" (8:22, the pledge spoken just before). Later the prophet calls it sworn: «אֲשֶׁר נִשְׁבַּעְתִּי מֵעֲבֹר מֵי־נֹחַ עוֹד עַל־הָאָרֶץ» (Isa 54:9), and makes it the pledge of the covenant of peace with Zion (54:10). The text records no end to it. Open: whether Isa 24:5 speaks of its breach (D2).
+
+**The covenant with Abraham, Isaac and Jacob.**
+- Cut: Gen 15:18, with the land "from the river of Egypt to the great river, the river Euphrates"; the rite of 15:9-17, in which only the torch passes between the pieces.
+- Established: Gen 17:2-21, "to be God to you and to your seed after you" (17:7), the land of Canaan "for an everlasting possession" (17:8), the sign of circumcision (17:11), and the covenant established with Isaac, "whom Sarah shall bear to you at this set time next year" (17:21). Done: Gen 21:2 «לַמּוֹעֵד אֲשֶׁר־דִּבֶּר אֹתוֹ אֱלֹהִים».
+- Remembered in Egypt: Exod 2:24; 6:4-5, with the land of the sojourning promised (6:4, 8).
+- Upheld: Deut 8:18 ("as at this day").
+- The land given: Josh 21:43-45, "not a word failed of all the good word which YHWH had spoken"; Neh 9:8 «וַתָּקֶם אֶת־דְּבָרֶיךָ כִּי צַדִּיק אָתָּה», said of the covenant to give the land (9:7-8). The borders of Gen 15:18 are named of Solomon's dominion in 1 Kgs 5:1 ("from the river ... to the border of Egypt"); the text does not there call it the fulfilment of Gen 15, and it is recorded as an observation only.
+- Remembered after exile: promised in Lev 26:42, 44-45; done in part: 2 Kgs 13:23 «וַיִּפֶן אֲלֵיהֶם לְמַעַן בְּרִיתוֹ אֶת־אַבְרָהָם יִצְחָק וְיַעֲקֹב וְלֹא אָבָה הַשְׁחִיתָם ... עַד־עָתָּה»; Ps 105:8-11, 42-45; Ps 106:45.
+- Remembered in the coming of the Christ: Luke 1:72-73, spoken at the birth of John, the Lord's forerunner, of the salvation raised up "in the house of David" (1:69): "to remember his holy covenant, the oath which he swore to Abraham our father". Acts 3:25-26: "you are the sons of the covenant which God made with your fathers, saying to Abraham, And in your seed shall all the families of the earth be blessed. To you first God, having raised up his servant, sent him to bless you." The text records this as done in Jesus.
+- The seed and the inheritance: Gal 3:16-17, 29: "to Abraham were the promises spoken, and to his seed ... who is Christ"; the law, 430 years after, does not annul "a covenant confirmed before by God"; "if you are Christ's, then you are Abraham's seed, heirs according to promise". Rom 4:11, 16-17: Abraham the father of all who believe, circumcised and uncircumcised.
+- Still to come, in the text's own words: Rom 11:26-29, "And so all Israel shall be saved ... and this is my covenant to them, when I take away their sins ... the gifts and the calling of God are without repentance." Paul speaks of it as future (σωθήσεται). Heb 11:9-16: Abraham lived in the land of promise "as in a strange land" and looked for "a better country, that is, a heavenly"; recorded as an observation on the land.
+
+**The covenant with David** (U0025, here only as it bears on the broad concept): 2 Sam 23:5 "an everlasting covenant"; extended to all who come in Isa 55:3; the "sure mercies of David" given in the raising of Jesus (Acts 13:34). The study of U0025 will record the rest.
+
+**The servant given as a covenant**: Isa 42:6; 49:8. 49:8 is quoted in 2 Cor 6:2 («καιρῷ δεκτῷ ἐπήκουσά σου ... ἰδοὺ νῦν καιρὸς εὐπρόσδεκτος»): Paul says the day of that promise is now. Luke 2:32 «φῶς εἰς ἀποκάλυψιν ἐθνῶν» takes up the "light of the nations" of 42:6 and 49:6, said of the child Jesus.
+
+**The covenant of the Spirit and the words** (Isa 59:21), quoted with 59:20 in Rom 11:26-27 of the salvation of Israel still to come.
+
+**The everlasting covenant**: Heb 13:20, "the God of peace, who brought again from the dead our Lord Jesus, the great shepherd of the sheep, in the blood of the everlasting covenant" (with Zech 9:11 and Isa 63:11). The text records it as done in the resurrection.
+
+**The covenant with the day and the night**: Jer 33:20, 25, the pledge that the covenants with David and the Levites will not be broken while day and night continue.
+
+## 10. Divergent readings, and what the reading settled
+
+Each matter was investigated in the text before anything was left open. "Settled" means the text itself decides it; "open" means the text allows more than one reading, and the readings are recorded side by side; "handed on" means the matter bears on the placement of passages or concepts and is in `handed-on.jsonl`.
+
+**D1. Gen 6:18, a covenant before the flood (settled).** The reading that «וַהֲקִמֹתִי אֶת־בְּרִיתִי» confirms a covenant already made at creation has no support in the text: the word does not occur before 6:18, and the same verb with "my covenant" is used in 9:9, 11, 17 of the covenant then made. Sir 17:12, sometimes adduced, speaks in its own context of Sinai (section 8). The covenant of 6:18 is the covenant of 9:9-17.
+
+**D2. Isa 24:5, which everlasting covenant (open; handed on, HO-U0013-09).** For the covenant with Noah and all flesh: the breakers are "the inhabitants of the earth", not Israel (24:1, 5-6); בְּרִית עוֹלָם with the earth is the expression of Gen 9:16; "the windows from on high are opened" (24:18) are the words of the flood (Gen 7:11); and the charge of 26:21, «וְגִלְּתָה הָאָרֶץ אֶת־דָּמֶיהָ וְלֹא־תְכַסֶּה עוֹד עַל־הֲרוּגֶיהָ», answers the one statute given with that covenant, the requiring of man's blood (Gen 9:5-6). For the covenant of the law: the plural תּוֹרֹת and the word חֹק; the sworn curse אָלָה (24:6) of Deut 29:11, 19-20; the pairing "as with the people, so with the priest" (24:2). The text does not name the covenant. The study's reading: the universal address and 26:21 make Noah the nearer reference, but the law's words are also there, and the matter is not decided by the text alone. The matrix link Isa.24.4a>L0 → Gen 9:16 stands with a note of the divergence (section 12).
+
+**D3. Isa 42:6 and 49:8, "a covenant of the people" (partly settled; open in part).** The servant: in 49:5-6 the servant is formed "to bring Jacob back to him" and "to raise up the tribes of Jacob", and so is distinct from the people he restores, though 49:3 calls him "Israel". The New Testament names him: Matt 12:18-21 quotes 42:1-4 of Jesus; Luke 2:32 takes up "a light of the nations" of the child Jesus; Acts 13:47 applies 49:6 to the mission of Paul and Barnabas, who carry that light. עָם in 49:8: "to raise up the land, to cause to inherit the desolate heritages" shows Israel. עָם in 42:6: it stands beside "a light of the nations", and 42:5 has just used «לָעָם עָלֶיהָ» of mankind on the earth; Israel or mankind is open. The Septuagint reads both of the nations (διαθήκην γένους, διαθήκην ἐθνῶν; section 7.4). The placement in group A does not depend on it.
+
+**D4. Isa 55:3, "the sure mercies of David" (settled).** Objective (the kindnesses YHWH promised to David) or subjective (David's own faithful deeds). The text decides for the objective: 2 Sam 7:15 «וְחַסְדִּי לֹא־יָסוּר מִמֶּנּוּ»; Ps 89:50 «אַיֵּה חֲסָדֶיךָ הָרִאשֹׁנִים אֲדֹנָי נִשְׁבַּעְתָּ לְדָוִד»; and Acts 13:34-37 reads them as given in the raising of Jesus, who "saw no corruption", while David "saw corruption". 2 Chr 6:42 «זָכְרָה לְחַסְדֵי דָּוִיד עַבְדֶּךָ» can be read either way and does not overturn this.
+
+**D5. Hos 6:7, כְּאָדָם (open).** "Like Adam", "like men", or "at Adam" (the town of Josh 3:16, «בָאָדָם הָעִיר»). The word שָׁם "there" and the place names that follow (Gilead 6:8, Shechem 6:9) favour a place; Job 31:33 «אִם־כִּסִּיתִי כְאָדָם פְּשָׁעָי» has the same ambiguity; the Septuagint has ὡς ἄνθρωπος. No text of Scripture names a covenant with Adam. The covenant transgressed is "my covenant" with "my law" (Hos 8:1), the covenant of Israel; so the passage is placed in U0921 whichever reading of כְּאָדָם is taken.
+
+**D6. Jer 33:20, 25, the covenant with day and night (settled as an observation).** No moment of making is named; Gen 8:22 is the nearest pledge in words («וְיוֹם וָלַיְלָה לֹא יִשְׁבֹּתוּ»), and Jer 31:35-36 calls the same order "statutes". Jeremiah does not cite Genesis; the relation is recorded as an observation, not a link of source (section 12).
+
+**D7. Judg 2:1, which covenant YHWH will never break (settled).** The speech joins the land sworn to the fathers and the command not to cut a covenant with the inhabitants (2:2), which is the command of the covenant of Exod 34:10-12. In the same chapter YHWH says «עָבְרוּ ... אֶת־בְּרִיתִי אֲשֶׁר צִוִּיתִי אֶת־אֲבוֹתָם» (2:20) of the covenant of Horeb. The pledge "I will not break" takes up Lev 26:44, where the covenant not broken is named in 26:42 and 26:45 as both the covenant with the fathers and "the covenant of the first ones". The covenant of Judg 2:1 is the covenant with Israel (U0921), spoken in the words of the pledge of Lev 26:44.
+
+**D8. Zech 11:10, "my covenant which I cut with all the peoples" (open; handed on, HO-U0013-10).** The speaker is the shepherd, who acts at YHWH's command (11:4) and whose act "was the word of YHWH" (11:11); YHWH then calls the shepherd's wage "the price at which I was valued by them" (11:13), taken up of Jesus in Matt 27:9-10. In Zechariah עַמִּים are the nations elsewhere (12:2-3; cf. 14:2 with גּוֹיִם). Reading one: YHWH's covenant restraining the nations from the flock is annulled, so that the flock is given into the hand of others (11:6). Reading two: "peoples" are the tribes of Israel, and the second staff, broken in 11:14, is the brotherhood of Judah and Israel. The text does not decide. On either reading the breaking is YHWH's act of judgment on a flock that rejected its shepherd, and not his unfaithfulness; the passage is the one place where the breaking of "my covenant" is the act of the speaker.
+
+**D9. Prov 2:17, "the covenant of her God" (settled).** The parallel is "the companion of her youth", her husband; Mal 2:14 says of marriage «יְהוָה הֵעִיד בֵּינְךָ וּבֵין אֵשֶׁת נְעוּרֶיךָ ... וְאֵשֶׁת בְּרִיתֶךָ», with YHWH as witness. The covenant is the marriage covenant made before her God; YHWH is its witness, not the party who binds himself. It therefore belongs to U0508, outside this concept, on the boundary recorded in F4; it is moved from B8 to the excluded list.
+
+**D10. Gal 3:15 and Heb 9:16-17, will or covenant (open).** Gal 3:15 argues «κατὰ ἄνθρωπον» from a ratified human διαθήκη to the covenant "confirmed before by God" (3:17); the argument holds on either sense. Heb 9:16-17 «διαθήκη γὰρ ἐπὶ νεκροῖς βεβαία» fits a will best in its words, while 9:15 and 9:18-20 speak of the covenant and its blood. The readings are recorded side by side; the placement does not depend on them.
+
+**D11. Dan 9:27 and 11:22 (open; handed on, HO-U0013-11).** 9:27 «וְהִגְבִּיר בְּרִית לָרַבִּים שָׁבוּעַ אֶחָד»: the subject is either the anointed one "cut off" (9:26) or "the prince who is to come", whose people destroy the city and the sanctuary (9:26). The nearest antecedent is the prince; "the many" is the word of Isa 53:11-12 (לָרַבִּים, בָרַבִּים); Matt 24:15 reads the desolation of the same verse as still to come in Jesus' day. If the subject is the anointed one, the covenant is YHWH's; if the prince, it is a covenant of men. 11:22 «וְגַם נְגִיד בְּרִית»: "a prince of the covenant" broken by the contemptible king, either an ally bound to him by treaty or a leader of the holy covenant (11:28, 30). The text leaves both open.
+
+**D12. Zech 9:11, "the blood of your covenant" (settled).** The only other "blood of the covenant" in the Hebrew text is Exod 24:8 «הִנֵּה דַם־הַבְּרִית אֲשֶׁר כָּרַת יְהוָה עִמָּכֶם»; the covenant is the covenant of Horeb, Zion's covenant (U0921, U0484). Heb 13:20 takes up the words of the Greek (ἐν αἵματι διαθήκης) for "the blood of the everlasting covenant" in which Jesus was brought again from the dead.
+
+**D13. Mal 2:10, "the covenant of our fathers" (settled).** The profaning is the treachery of 2:11 and 2:14-16: marriage with "the daughter of a foreign god", and the faithlessness to the wife of one's youth. The command broken is the law of Horeb (Exod 34:15-16; Deut 7:3); "the one father" is God, as in Mal 1:6 («וְאִם־אָב אָנִי»), in parallel with "one God created us". As in Judg 2:20 and 1 Macc 2:50 (section 8), "the covenant of the fathers" is the covenant of Israel; it is placed in U0921.
+
+**D14. Mal 3:1, "the messenger of the covenant" (open).** He is the Lord who comes to his temple (in parallel, "whom you seek ... whom you delight in"), for whom "my messenger" prepares the way; the Gospels apply "my messenger" to John and the way to Jesus (Mark 1:2; Matt 11:10; Luke 7:27). Which covenant: the context is the covenant of Levi (2:4-8), whose sons the coming one will purify (3:3). Whether "the covenant" is Levi's, Israel's, or the new covenant is not decided by the text.
+
+## 11. Findings
+
+**F1. Deut 4:31; 7:9; 7:12; 8:18 belong to this concept (handed on, HO-U0013-01).** The list places them in U0921. Each names the covenant "sworn to your fathers" (4:31; 7:12; 8:18), or, in 7:9, the God who keeps covenant, with the oath to the fathers as its ground (7:8). Deut 4:31 is read with 4:37 («וְתַחַת כִּי אָהַב אֶת־אֲבֹתֶיךָ וַיִּבְחַר בְּזַרְעוֹ אַחֲרָיו»). These are the covenant with the fathers. The reading proposes they be listed in U0013 (and may remain in U0921 only if the council judges that Deuteronomy there joins the two).
+
+**F2. Isa 56:4, 6 belong to both U0013 and U0921 (handed on, HO-U0013-02).** The covenant held is joined to the Sabbath, which is a covenant of Israel (Exod 31:16); it is now held by eunuchs and foreigners. The list places it in U0013 alone.
+
+**F3. Isa 33:8 is a covenant between men (handed on, HO-U0013-03).** «הֵפֵר בְּרִית מָאַס עָרִים» is said of the destroyer of 33:1; it is a treaty broken by an enemy, and YHWH is not a party. The list's Includes does not hold for it.
+
+**F4. The boundary of "my covenant" for a covenant of men (handed on, HO-U0013-04).** In Ezek 17:19 YHWH calls Zedekiah's treaty with Nebuchadnezzar, sworn by YHWH's name, «אָלָתִי ... וּבְרִיתִי». In Jer 34:15, 18 the covenant of release was cut "before me in the house called by my name" and YHWH calls it «בְּרִתִי». In 1 Sam 20:8 Jonathan's covenant with David is "a covenant of YHWH". In these YHWH is the guarantor and avenger of a covenant between men, not the one who binds himself to its promises. The study excludes them from the count and records the boundary; the council may judge whether the entry should say so.
+
+**F5. Open questions of the entry, answered by reading (handed on as one matter, HO-U0013-05).** The text supports placing beneath U0013: U0014 (the land to Abraham's seed: Gen 15:18; Ps 105:9-11), U0023 (YHWH remembers his covenant: the same verb of the covenant with Noah, Gen 9:15-16, with the fathers, Exod 2:24, and with the first ones, Lev 26:45), U0025 (David: 2 Sam 23:5 «בְּרִית עוֹלָם»), U0026 (Phinehas: Num 25:12-13 «אֶת־בְּרִיתִי שָׁלוֹם ... בְּרִית כְּהֻנַּת עוֹלָם»), U0412 (the fixed order as pledge: Jer 33:20, 25), U0519 (keeping covenant and kindness: Deut 7:9, 12). U0408 (the new covenant) is beneath U0013 as one of YHWH's covenants; the text does not support the reverse, since Jer 31:32 sets it against the covenant of Horeb, not against the covenant with the fathers.
+
+**F6. The covenant with Levi, U0507 (handed on, HO-U0013-06).** Mal 2:4-5 «לִהְיוֹת בְּרִיתִי אֶת־לֵוִי ... בְּרִיתִי הָיְתָה אִתּוֹ הַחַיִּים וְהַשָּׁלוֹם» is YHWH's covenant in his own first person; Jer 33:21 joins it with David's; Neh 13:29 «בְּרִית הַכְּהֻנָּה וְהַלְוִיִּם». The concept list does not place U0507 beneath U0013, although it places U0026 there. The reading proposes it.
+
+**F7. The formula "I will be your God", U0413 (handed on, HO-U0013-07).** The formula first stands inside the covenant speech of Gen 17:7-8 and again in Exod 6:7, right after YHWH's remembering of the covenant with the fathers (6:4-5). It therefore relates directly to U0013, not only through U0921 or U0408.
+
+**F8. Possibly missing concepts (handed on, HO-U0013-08).** (a) The covenant with Noah and all flesh: Gen 6:18; 9:8-17; Isa 54:9-10 (and Isa 24:5 if D2 is read so) has no concept of its own in the list; it is only inside the broad concept. (b) "The sign of the covenant": the bow (Gen 9:12-17), circumcision (Gen 17:11; Rom 4:11), the Sabbath (Exod 31:13-17; Ezek 20:12, 20). The text names these three signs with one construction («אוֹת ... בֵּינִי וּבֵינֵיכֶם»), and the reading found no concept that gathers them.
+
+**Relations found, needing no change.** U0116 (curse) relates to the broad concept through U0921 (Deut 29:20) and through Isa 24:6 only. U0484 (Zech 9:11) and U0506 (the blood of the covenant) relate through Exod 24:8 (D12). U0668 relates through U0014 and U0408. U0027 (God's oath) is the nearest concept: the oath is how YHWH binds himself in the covenant with the fathers (Gen 22:16; 26:3; Deut 7:8, 12; Ps 105:9; Luke 1:73) and with Noah (Isa 54:9); the two are distinct in the text and always stand together.
+
+## 12. The matrix tested, and the changes queued
+
+Every matrix link of the passages in group A was read with both passages. Findings, with the change queued in the book's `queue.jsonl` (phase "concept study U0013"):
+
+| # | Passage (book queue) | Finding | Change queued |
+|---|---|---|---|
+| Q1 | Isa.54.9a>L1 (isaiah) | Num 25:10-13 shares "covenant of peace" but is a different covenant (Phinehas) | retype "repetition" → observation (shared expression) |
+| Q2 | Isa.54.9a>L2, L3 (isaiah) | point forward to Ezek 34:25 and 37:26 (Ezekiel is later) | remove; the reverse links exist (from Ezek.34.25b and Ezek.37.26a) |
+| Q3 | Isa.24.4a>L0 (isaiah) | → Gen 9:16 holds | keep; add a note of divergence D2 (law of Israel) |
+| Q4 | Isa.55.1a>L1 (isaiah) | → Isa 24:4: the same expression used of another covenant | retype "callback" → observation |
+| Q5 | Isa.55.1a (isaiah) | Isa 55:3 takes up 2 Sam 23:5 and 2 Sam 7:15-16 | add two links; direction judged from the text (Isaiah names David and "the sure mercies" promised him; 2 Samuel records the promise), since 2 Samuel's open end overlaps Isaiah |
+| Q6 | Jer.33.19a (jeremiah) | 33:22 takes up the promise of the seed as the sand and stars | add → Gen 22:17 (Gen.22.15a) and → Hos 2:1 (Hos.2.1a), with the words «לֹא־יִסָּפֵר ... וְלֹא יִמַּד חוֹל הַיָּם» |
+| Q7 | Jer.33.19a, Jer.33.23a (jeremiah) | day and night as pledge | add observation → Gen 8:22 (Gen.8.21a) (D6) |
+| Q8 | Jer.34.17a>L0 (jeremiah) | target "None (Gen.15.9a)" broken | set targets Gen 15:10 (Gen.15.9a) and Gen 15:17 (Gen.15.17a), kind "the same rite", with «וַיְבַתֵּר אֹתָם בַּתָּוֶךְ» / «אֲשֶׁר עָבַר בֵּין הַגְּזָרִים הָאֵלֶּה» / «הָעֵגֶל אֲשֶׁר כָּרְתוּ לִשְׁנַיִם וַיַּעַבְרוּ בֵּין בְּתָרָיו» |
+| Q9 | Jer.50.4a>L0 (jeremiah) | target "None (Jer.32.39a)" broken | set target Jer 32:40 («בְּרִית עוֹלָם») |
+| Q10 | Ezek.34.25b>L0, L1 (ezekiel) | targets "None (Lev.26.3a)", "None (Lev.26.9a)" broken | set Lev 26:4-6 and Lev 26:13 as the notes already state |
+| Q11 | Ezek.34.25b>L2 (ezekiel) | target verse Hos 2:18; the words quoted are in Hos 2:20 | correct verse to Hos 2:20 (passage Hos.2.18a unchanged) |
+| Q12 | Ezek.16.59b>L0, L1 (ezekiel) | targets "None" broken | set Gen 17:7 (Gen.17.3a) and Lev 26:42 (Lev.26.40a) as the notes state |
+| Q13 | Lev.26.40a>L2, L3, L4, L5 (leviticus) | point forward (Isaiah, Ezekiel, Judges, Lamentations are later) | remove; reverse links exist for L2, L3, L5; for L4 see Q14 |
+| Q14 | Judg.2.1b (judges) | the reverse of Lev.26.40a>L4 is missing | add → Lev 26:44 (Lev.26.40a), «לְהָפֵר בְּרִיתִי אִתָּם» / «לֹא־אָפֵר בְּרִיתִי אִתְּכֶם לְעוֹלָם» |
+| Q15 | Exod.2.23a (exodus) | remembering "his covenant with Abraham, Isaac and Jacob" has no outgoing link | add → Gen 17:7, 21 (Gen.17.3a and Gen.17.19a) |
+| Q16 | Exod.6.4a (exodus) | "I established my covenant with them to give them the land of Canaan, the land of their sojournings" | add → Gen 17:7-8 (Gen.17.3a), Gen 17:8 «אֵת אֶרֶץ מְגֻרֶיךָ אֵת כָּל־אֶרֶץ כְּנַעַן» / Exod 6:4 «אֶת־אֶרֶץ כְּנָעַן אֵת אֶרֶץ מְגֻרֵיהֶם» |
+| Q17 | Exod.31.12b>L2 (exodus) | → Gen 9:12 typed "formula"; the shared construction of the sign | retype → repetition (the construction «אוֹת ... בֵּינִי וּבֵין») |
+| Q18 | Gen.9.8a (genesis) | 9:9 fulfils 6:18 with the same verb; no link | add → Gen 6:18 (Gen.6.18a) |
+| Q19 | Ps.105.7a (psalms) | 105:10-11 "to Jacob for a statute ... to you I will give the land of Canaan" | add → Gen 35:12 (Gen.35.11a) |
+| Q20 | Luke.1.67a (luke) | 1:72-73 remembers the covenant and the oath together, as Ps 105:8-9 | add → Ps 105:8-9 (Ps.105.7a), Rahlfs 104:8-9 |
+| Q21 | Luke.2.29a (luke) | 2:32 "light of the nations" stands also in Isa 42:6 | add second target Isa 42:6 (Isa.42.5a) |
+
+Links verified and kept: Rom.11.25a>L3 → Isa 59:21; Acts.3.24a>L0 → Gen 22:18; Gal.3.15b>L1 → Gen 17:8; Heb.13.20a>L1 → Zech 9:11 (ἐν αἵματι διαθήκης occurs once in the Septuagint, at Zech 9:11); Lev.26.40a>L0 → Exod 2:24. Rom 4:11 (σημεῖον ... περιτομῆς) was read with Gen 17:11 and its link verified.
+
+## 13. Relations to other concepts
+
+- Contains (the reading supports): U0921 (Horeb), U0014, U0023, U0025, U0026, U0408, U0412, U0519; proposed: U0507 (F6).
+- Related: U0027 (oath, nearest), U0413 (formula, F7), U0305, U0114 (Sabbath), U0116 (curse), U0484 and U0506 (blood of the covenant), U0508, U0510, U0524, U0668; the servant given as a covenant bears on the concepts of the servant (Isa 42; 49).
+
+## 14. The plainest passages
+
+Gen 9:9-17; Gen 15:17-18; Gen 17:1-21; Exod 2:24; 6:4-5; Lev 26:42-45; Ps 105:8-10; Isa 54:9-10; Jer 33:20-26; Luke 1:72-73; Acts 3:25; Gal 3:15-17; Rom 9:4; Eph 2:12.
+
+## 15. Later take-ups (both passages read)
+
+| Later passage | Earlier passage | What is taken up |
+|---|---|---|
+| Exod 2:24; 6:4-5 | Gen 17:7-8, 21 | the covenant with the fathers remembered; the land of sojourning |
+| Lev 26:42, 45 | Exod 2:24; Gen 17 | remembering both covenants |
+| Deut 8:18 | Gen 26:3 | upholding what was sworn |
+| Judg 2:1 | Lev 26:44 | "I will not break my covenant" |
+| 2 Kgs 13:23 | Exod 2:24 | "his covenant with Abraham, Isaac and Jacob" |
+| Isa 54:9-10 | Gen 9:11-16 | the waters of Noah; sworn |
+| Isa 55:3 | 2 Sam 23:5; 7:15-16 | everlasting covenant; mercies of David |
+| Jer 33:22 | Gen 22:17; Hos 2:1 | seed beyond counting |
+| Jer 34:18 | Gen 15:10, 17 | passing between the pieces |
+| Ezek 16:60 | Gen 17:7; Lev 26:42 | remembered, established, everlasting |
+| Ps 105:8-11 | Gen 15:18; 17:7-8; 26:3; 35:12 | covenant, oath, statute, land |
+| 1 Chr 16:15-17 | Ps 105:8-10 | the same words |
+| Neh 9:8 | Gen 15:18-21 | the covenant to give the land, kept |
+| Luke 1:72-73 | Gen 22:16; Ps 105:8-9 | covenant and oath remembered |
+| Luke 2:32 | Isa 42:6; 49:6 | light of the nations |
+| Acts 3:25 | Gen 22:18; 12:3 | sons of the covenant; blessing of the families |
+| Acts 7:8 | Gen 17:10-13 | the covenant of circumcision |
+| Acts 13:34 | Isa 55:3 | the sure mercies of David |
+| 2 Cor 6:2 | Isa 49:8 | the day of salvation is now |
+| Gal 3:16-17 | Gen 17:7-8; 13:15; Exod 12:40 | the seed; 430 years |
+| Rom 4:11 | Gen 17:11 | the sign of circumcision |
+| Rom 11:27 | Isa 59:21; 27:9 | "this is my covenant with them" |
+| Heb 13:20 | Zech 9:11; Isa 63:11 | blood of the everlasting covenant; the shepherd brought up |
+
+## 16. Matters handed on
+
+Eleven matters are in `handed-on.jsonl`: HO-U0013-01 to -04 (F1 to F4), -05 (F5), -06 (F6), -07 (F7), -08 (F8), -09 (D2), -10 (D8), -11 (D11). Four of them join matters already handed on by the study of U0921 (HO-U0013-01 with H-U0921-01; -02 with H-U0921-03; -04 with H-U0921-04; -07 with H-U0921-06), and -05 joins the U0023 study's matter on its placement beneath U0013; each line names what it joins. Left open in the record without handing on, because no placement depends on them: D3 (in part), D5 (כְּאָדָם only), D10, D14. The notes of the analyst, with the work record, are in `notes-s-U0013.md`.
