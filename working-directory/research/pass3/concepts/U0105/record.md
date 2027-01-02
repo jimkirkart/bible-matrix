@@ -304,6 +304,8 @@ No counted verse has a ketiv in the edition.
 
 None was read for this concept, so nothing is claimed. The citations would come from Philo's writings on the sabbath and God's rest, and from rabbinic writings on the sabbath and the rest to come (an edition of the Mishnah); none of these is in the library's index, so each is "citation needed".
 
+*Note of 2027-01-02, by the same analyst (A13), made in the study of U0004:* the statement above is wrong for Philo. His Legum Allegoriae I-III (Greek, ed. Cohn, First1KGreek) was already in the library index, entered by s-U0027. It comments on Gen 2:1-3 and God's rest (Leg. 1.2-6, 16-18) and is read in the U0004 record, section 10. The text above is left as written.
+
 ---
 
 ## 11. Matrix tested and changes queued
