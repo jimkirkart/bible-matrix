@@ -432,11 +432,11 @@ Changes queued (each in the book's queue.jsonl, phase "concept study U0021"):
 4. Nehemiah, Neh.12.44a: add the link Neh 12:47 → Num 18:26-28 (Num.18.25a).
 5. 1 Corinthians, 1Cor.9.12a: add the link 1 Cor 9:13 → Deut 18:1 (Deut.18.1b) and Num 18:8-10 (Num.18.8a), with its doubt.
 6. Nehemiah, Neh.11.19a and Neh.11.3a: record that the Greek lacks 11:20 and that 11:20 calls the holdings of the priests and Levites נַחֲלָה (held open in this study).
-7. Concept links to U0021, with their basis, on every admitted passage that the entry does not name: Lev.6.7a; Lev.25.32a; Deut.10.8a; Deut.12.8a; Deut.12.17a; Deut.14.22b; Deut.14.28a; Deut.18.1b; Deut.18.6a; Deut.26.12b; Josh.14.1a; Josh.21.4a; Josh.21.41a; 1Sam.2.13a; 1Sam.2.27b; 1Sam.2.35a; Ezek.44.28a; Ezek.45.1a; Ezek.48.8a; Ezek.48.13a; 1Chr.6.39a; 1Chr.6.46a; 1Chr.13.1a; 2Chr.11.13a; 2Chr.31.2a; 2Chr.31.14a; Neh.10.36a; Neh.10.39a; Neh.12.44a; Neh.13.4a; Neh.13.10a; Heb.7.1b; 1Cor.9.12a. The entry's own passages (Num 18; 26:62; 35:1-8; Josh 13:14, 33; 18:7; 21:2) carry the concept through the merged records.
+7. Concept links to U0021, with their basis and span, on every admitted passage that the entry does not name (38 lines): Lev.6.7a; Lev.25.32a; Num.18.1a; Num.18.6a; Deut.10.8a; Deut.12.8a; Deut.12.17a; Deut.14.22b; Deut.14.28a; Deut.18.1b; Deut.18.6a; Deut.26.12b; Josh.14.1a; Josh.21.4a; Josh.21.41a; 1Sam.2.13a; 1Sam.2.17a; 1Sam.2.27b; 1Sam.2.35a; Ezek.44.28a; Ezek.45.1a; Ezek.48.8a; Ezek.48.11a; Ezek.48.13a; 1Chr.6.39a; 1Chr.6.46a; 1Chr.13.1a; 2Chr.11.13a; 2Chr.31.2a; 2Chr.31.5a; 2Chr.31.14a; Neh.10.36a; Neh.10.39a; Neh.12.44a; Neh.13.4a; Neh.13.10a; Heb.7.1b; 1Cor.9.12a. The entry's own passages (Num 18:8-32; 26:62; 35:1-8; Josh 13:14, 33; 18:7; 21:2) carry the concept through the merged records.
 
 ## 13. Changes queued and matters handed on
 
-Queued: 40 changes in 9 books (listed in section 12; each line is in `working-directory/source/bible/<book>/queue.jsonl`).
+Queued: 46 changes in 11 books (Leviticus 2, Numbers 2, Deuteronomy 8, Joshua 6, 1 Samuel 4, Ezekiel 5, 1 Chronicles 3, 2 Chronicles 5, Nehemiah 8, Hebrews 1, 1 Corinthians 2), listed in section 12; each line is in `working-directory/source/bible/<book>/queue.jsonl`: 38 concept links, 4 proposed links, 4 textual or word notes.
 
 Handed to the standing council (`handed-on.jsonl` beside this record):
 1. The Includes and Books of the entry are incomplete (passages found in eleven books).
@@ -445,3 +445,5 @@ Handed to the standing council (`handed-on.jsonl` beside this record):
 4. The placement beneath U0081: supported for the priests only.
 5. The referent of עֲוֺנָם in Num 18:23, with the evidence of Ezek 44:10, 12 (continuing Num.P3.H.004).
 6. Neh 11:20 and Ezek 45:5: whether the later texts change the Levites' lack of inheritance.
+
+Left open in this record and not handed on (section 8): the suffix of «וְנַחֲלָתוֹ» in Deut 18:1 (reading 3); the Greek of Josh 13:14 and 13:33 (reading 2); the relation of the tithe laws of Numbers and Deuteronomy (reading 6); the subject of «וְהָיְתָה לָהֶם לְנַחֲלָה» in Ezek 44:28 (reading 7); the priests' fields (reading 10); the scope of the change of law in Heb 7:12 (reading 11); the moment of «בָּעֵת הַהִוא» in Deut 10:8 (section 4, entry 2).
