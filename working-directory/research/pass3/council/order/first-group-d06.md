@@ -7,9 +7,8 @@ Reason: Apart from the «לִי» ("for me") of Mic 5:1, the passages speak of t
 
 ### U0344. The rod of YHWH's anger: the nation he sends against his people and then judges
 
-Undecided.
-Passages: Isa 10:5-6, 12 (YHWH speaking): «הוֹי אַשּׁוּר שֵׁבֶט אַפִּי וּמַטֶּה־הוּא בְיָדָם זַעְמִי» ("Woe, Assyria, rod of my anger; and the staff in their hand is my indignation"); «אֶפְקֹד עַל־פְּרִי־גֹדֶל לְבַב מֶלֶךְ־אַשּׁוּר» ("I will visit upon the fruit of the greatness of heart of the king of Assyria"). Isa 14:25: «לִשְׁבֹּר אַשּׁוּר בְּאַרְצִי» ("to break Assyria in my land"). Hab 1:6: «כִּי־הִנְנִי מֵקִים אֶת־הַכַּשְׂדִּים» ("for behold, I am raising up the Chaldeans"). Nah 1:12: «כֹּה אָמַר יְהוָה ... וְעִנִּתִךְ לֹא אֲעַנֵּךְ עוֹד» ("thus says YHWH ... I afflicted you; I will afflict you no more").
-Reason: For: at the centre of the concept YHWH Himself says why He sends the nation (His anger and indignation against His people) and why He then judges it (the pride of its heart), which is a statement of why He acts. Against: the subject of the concept is the nation used as instrument, and much of its evidence is the prophet's or narrator's account of what befalls Assyria (Isa 7:17-20; 8:7; 30:31; 31:8; 37:36) and Habakkuk's prayer (Hab 1:12), not God's declaration of Himself.
+Not selected.
+Reason: The concept is the nation used as YHWH's instrument and then judged; His words "rod of my anger" (Isa 10:5) and His sentence on the king's pride (10:12) ground the sentence on that nation, and the reasons they give lie in what Israel and Assyria have done, so the declaration is not what the concept is about.
 
 ### U0345. The proud city that says "I am, and there is none besides me", harlot and sorceress that seduces the nations, brought down; the fall of Babylon
 
@@ -44,9 +43,8 @@ Reason: The concept is YHWH's own argument that He alone is God because He foret
 
 ### U0352. The word of YHWH, the word of God: the gospel
 
-Undecided.
-Passages: Isa 55:11: «כֵּן יִהְיֶה דְבָרִי אֲשֶׁר יֵצֵא מִפִּי לֹא־יָשׁוּב אֵלַי רֵיקָם כִּי אִם־עָשָׂה אֶת־אֲשֶׁר חָפַצְתִּי» ("so shall my word be that goes out from my mouth; it shall not return to me empty, but it shall do what I desired"). Isa 45:23: «בִּי נִשְׁבַּעְתִּי יָצָא מִפִּי צְדָקָה דָּבָר וְלֹא יָשׁוּב» ("by myself I have sworn; a word has gone out from my mouth in righteousness and shall not return"). Isa 40:8: «וּדְבַר־אֱלֹהֵינוּ יָקוּם לְעוֹלָם» ("and the word of our God shall stand for ever").
-Reason: For: the concept is God's own speaking, and in Isa 45:23 and 55:10-11 YHWH Himself declares that His word goes out from His mouth and accomplishes His purpose. Against: most of its passages speak about the word in the third person (Isa 2:3; 9:7; 40:8) or are the apostles' account of the gospel they preach and how it is received (1 Thess 2:13; Gal 1:6-12; Col 1:5-6; Jas 1:18-25; 1 Pet 1:23-25), which is not God's declaration of who He is.
+Not selected.
+Reason: The concept is the word spoken, preached and received, at the centre of its passages in the prophets' and apostles' words about the word (Isa 2:3; 40:8; 1 Thess 2:13; Gal 1:6-12; 1 Pet 1:23-25); YHWH's own sayings about His word (Isa 45:23; 55:11) are one part of it and not what it is about.
 
 ### U0924. Those who tremble at YHWH's word
 
@@ -76,9 +74,8 @@ Reason: YHWH's first-person "I will cut off" (Mic 5:9-13; Zech 13:2) announces w
 
 ### U0357. The stone in Zion
 
-Undecided.
-Passages: Isa 8:13-14 (YHWH's word to the prophet, 8:11): «אֶת־יְהוָה צְבָאוֹת אֹתוֹ תַקְדִּישׁוּ ... וְהָיָה לְמִקְדָּשׁ וּלְאֶבֶן נֶגֶף וּלְצוּר מִכְשׁוֹל לִשְׁנֵי בָתֵּי יִשְׂרָאֵל» ("YHWH of hosts, Him you shall sanctify ... and He shall be for a sanctuary and for a stone of striking and a rock of stumbling to both houses of Israel"). Isa 28:16: «לָכֵן כֹּה אָמַר אֲדֹנָי יְהוִה הִנְנִי יִסַּד בְּצִיּוֹן אָבֶן ... הַמַּאֲמִין לֹא יָחִישׁ» ("therefore thus says the Lord YHWH: behold, I am laying in Zion a stone ... he who believes will not hasten").
-Reason: For: both passages are YHWH's own speech, and in Isa 8:14 He declares what He Himself will be to both houses of Israel. Against: the concept is the stone, an image of what YHWH lays and of how men stumble over it; Isa 28:16 declares His act, not who He is.
+Not selected.
+Reason: The concept is the stone that YHWH lays in Zion and the stumbling over it; Isa 28:16 is YHWH's announcement of an act, and Isa 8:14 grounds the warning to the two houses, so God's declaration of Himself is not what the concept is about.
 
 ### U0358. The righteous lives by his faithfulness
 
@@ -107,9 +104,8 @@ Reason: The one passage is the prophet's own resolve to watch for YHWH's word (H
 
 ### U0363. The Spirit of YHWH, the Holy Spirit
 
-Undecided.
-Passages: Ezek 37:14: «וְנָתַתִּי רוּחִי בָכֶם וִחְיִיתֶם ... וִידַעְתֶּם כִּי־אֲנִי יְהוָה דִּבַּרְתִּי וְעָשִׂיתִי נְאֻם־יְהוָה» ("and I will put my Spirit in you and you shall live ... and you shall know that I am YHWH; I have spoken and I will do it, declares YHWH"). Ezek 36:27: «וְאֶת־רוּחִי אֶתֵּן בְּקִרְבְּכֶם» ("and my Spirit I will put within you"). Isa 59:21: «וַאֲנִי זֹאת בְּרִיתִי אוֹתָם אָמַר יְהוָה רוּחִי אֲשֶׁר עָלֶיךָ וּדְבָרַי אֲשֶׁר־שַׂמְתִּי בְּפִיךָ» ("and as for me, this is my covenant with them, says YHWH: my Spirit which is upon you and my words which I have put in your mouth"). Zech 4:6: «לֹא בְחַיִל וְלֹא בְכֹחַ כִּי אִם־בְּרוּחִי אָמַר יְהוָה צְבָאוֹת» ("not by might and not by power, but by my Spirit, says YHWH of hosts"). Isa 42:1: «נָתַתִּי רוּחִי עָלָיו» ("I have put my Spirit upon him").
-Reason: For: the concept is God's own Spirit, and at its centre YHWH speaks of "my Spirit", giving it, working by it, and joining its gift to the knowledge "that I am YHWH" (Ezek 37:14). Against: a large part of its passages narrate or describe the Spirit's working, in the prophet's or narrator's words (Ezek 3:12-14; 11:1, 24; Isa 11:2; 63:10-14; Neh 9:20, 30; Luke 1-4; John; Mark), so the concept as a whole does not rest on God's declarations of Himself.
+Not selected.
+Reason: The concept is the Spirit of YHWH and His working, narrated and described in most of its passages by prophet, narrator and evangelist (Ezek 3:12-14; 11:1, 24; Isa 11:2; 63:10-14; Neh 9:20, 30; Luke 1-4); YHWH's words "my Spirit" (Ezek 36:27; 37:14; Zech 4:6) are chiefly promises of His gift, judged as U0364 is.
 
 ### U0364. The outpouring of YHWH's Spirit on all flesh: the promise of the Father
 
@@ -134,9 +130,8 @@ Reason: Apart from Isa 63:5 («וַתּוֹשַׁע לִי זְרֹעִי», "an
 
 ### U0368. The comfort of Zion
 
-Selected.
-Passages: Isa 51:12: «אָנֹכִי אָנֹכִי הוּא מְנַחֶמְכֶם מִי־אַתְּ וַתִּירְאִי מֵאֱנוֹשׁ יָמוּת» ("I, I am He who comforts you; who are you that you fear man who dies?"). Isa 40:1: «נַחֲמוּ נַחֲמוּ עַמִּי יֹאמַר אֱלֹהֵיכֶם» ("comfort, comfort my people, says your God"). Isa 66:13: «כְּאִישׁ אֲשֶׁר אִמּוֹ תְּנַחֲמֶנּוּ כֵּן אָנֹכִי אֲנַחֶמְכֶם» ("as a man whom his mother comforts, so I will comfort you"). Isa 57:18: «דְּרָכָיו רָאִיתִי וְאֶרְפָּאֵהוּ ... וַאֲשַׁלֵּם נִחֻמִים לוֹ» ("his ways I have seen, and I will heal him ... and I will repay comforts to him").
-Reason: The concept holds YHWH Himself as the comforter, and its centre is His own declaration of Himself in the form "I, I am He who comforts you" (Isa 51:12), with His direct word to the people (40:1; 66:13).
+Not selected.
+Reason: The concept is the comfort given to Zion after judgement, spoken of mostly by the prophet, the people and the anointed speaker (Isa 12:1; 49:13; 51:3; 52:9; 61:2) and promised in YHWH's words (40:1; 57:18; 66:13); His declaration "I, I am He who comforts you" (51:12) grounds that comfort but is not the whole of what the concept is about.
 
 ### U0369. The mountain of YHWH's house, ploughed and exalted
 
@@ -150,9 +145,9 @@ Reason: The passages are the prophet's address to daughter Zion about her anguis
 
 ### U0371. Light and darkness
 
-Undecided.
-Passages: Isa 45:7: «יוֹצֵר אוֹר וּבוֹרֵא חֹשֶׁךְ עֹשֶׂה שָׁלוֹם וּבוֹרֵא רָע אֲנִי יְהוָה עֹשֶׂה כָל־אֵלֶּה» ("forming light and creating darkness, making peace and creating calamity: I am YHWH, who does all these"). John 8:12: «Ἐγώ εἰμι τὸ φῶς τοῦ κόσμου· ὁ ἀκολουθῶν ἐμοὶ οὐ μὴ περιπατήσῃ ἐν τῇ σκοτίᾳ» ("I am the light of the world; he who follows me shall not walk in the darkness"). John 12:46: «ἐγὼ φῶς εἰς τὸν κόσμον ἐλήλυθα, ἵνα πᾶς ὁ πιστεύων εἰς ἐμὲ ἐν τῇ σκοτίᾳ μὴ μείνῃ» ("I have come as light into the world, so that everyone who believes in me may not remain in the darkness"). 1 John 1:5: «αὕτη ἡ ἀγγελία ἣν ἀκηκόαμεν ἀπ’ αὐτοῦ ... ὅτι ὁ θεὸς φῶς ἐστιν» ("this is the message which we have heard from Him ... that God is light").
-Reason: For: the concept holds YHWH's self-declaration as the one who forms light and darkness, Jesus' own declaration "I am the light of the world" with the purpose of His coming, and the message heard from Him that God is light. Against: most of its passages are about walking in light or darkness and the human condition (Isa 2:5; 5:20; 9:1; 50:10; 59:9; 1 John 2:8-11; John 3:19-21), in the words of prophet and apostle; and whether Jesus' words count as God's own statements under this test is a question the council has not settled.
+Selected.
+Passages: Isa 45:7: «יוֹצֵר אוֹר וּבוֹרֵא חֹשֶׁךְ עֹשֶׂה שָׁלוֹם וּבוֹרֵא רָע אֲנִי יְהוָה עֹשֶׂה כָל־אֵלֶּה» ("forming light and creating darkness, making peace and creating calamity: I am YHWH, who does all these"). John 8:12: «Ἐγώ εἰμι τὸ φῶς τοῦ κόσμου· ὁ ἀκολουθῶν ἐμοὶ οὐ μὴ περιπατήσῃ ἐν τῇ σκοτίᾳ» ("I am the light of the world; he who follows me shall not walk in the darkness"). John 9:5: «φῶς εἰμι τοῦ κόσμου» ("I am the light of the world"). John 12:46: «ἐγὼ φῶς εἰς τὸν κόσμον ἐλήλυθα, ἵνα πᾶς ὁ πιστεύων εἰς ἐμὲ ἐν τῇ σκοτίᾳ μὴ μείνῃ» ("I have come as light into the world, so that everyone who believes in me may not remain in the darkness"). 1 John 1:5: «αὕτη ἡ ἀγγελία ἣν ἀκηκόαμεν ἀπ’ αὐτοῦ ... ὅτι ὁ θεὸς φῶς ἐστιν» ("this is the message which we have heard from Him ... that God is light").
+Reason: The concept is the light of God, and at its centre are Jesus' own declarations "I am the light of the world" with the purpose of His coming (John 8:12; 9:5; 12:46), the message heard from Him that God is light (1 John 1:5) and YHWH's declaration that He forms light and darkness (Isa 45:7); walking in the light is what those declarations call for.
 
 ### U0372. YHWH's army that does his word
 
@@ -281,9 +276,8 @@ Reason: YHWH's charge to Ezekiel (Ezek 3:16-21; 33:1-9) sets out the prophet's o
 
 ### U0398. Humbling oneself before YHWH, and his answer
 
-Undecided.
-Passages: 1 Kgs 21:29: «הֲרָאִיתָ כִּי־נִכְנַע אַחְאָב מִלְּפָנָי יַעַן כִּי־נִכְנַע מִפָּנַי לֹא־אבי הָרָעָה בְּיָמָיו» ("have you seen that Ahab has humbled himself before me? Because he has humbled himself before me, I will not bring the evil in his days"). 2 Kgs 22:19-20: «יַעַן רַךְ־לְבָבְךָ וַתִּכָּנַע מִפְּנֵי יְהוָה ... לָכֵן הִנְנִי אֹסִפְךָ עַל־אֲבֹתֶיךָ» ("because your heart was soft and you humbled yourself before YHWH ... therefore, behold, I will gather you to your fathers"). 2 Chr 7:14: «וְיִכָּנְעוּ עַמִּי אֲשֶׁר נִקְרָא־שְׁמִי עֲלֵיהֶם ... וַאֲנִי אֶשְׁמַע מִן־הַשָּׁמַיִם וְאֶסְלַח לְחַטָּאתָם וְאֶרְפָּא אֶת־אַרְצָם» ("and my people over whom my name is called humble themselves ... then I will hear from heaven and forgive their sin and heal their land"). 2 Chr 12:7: «נִכְנְעוּ לֹא אַשְׁחִיתֵם» ("they have humbled themselves; I will not destroy them").
-Reason: For: the passages at the centre are YHWH's own words, and they state why He acts: because one humbles himself He defers the evil, hears, forgives and heals, and His people are those "over whom my name is called". Against: the concept is the human act of humbling, traced reign by reign in narrative (1 Kgs 21:27; 2 Chr 32:26; 33:12-13, 23; 36:12), and the reason YHWH gives lies in the human act, not in a declaration of who He is.
+Not selected.
+Reason: YHWH's own words give His reason for deferring evil, hearing and forgiving (1 Kgs 21:29; 2 Kgs 22:19-20; 2 Chr 7:14; 12:7), but that reason lies in the human act of humbling, which is what the concept is about.
 
 ### U0399. Idols and abominations: the idols in the heart and the abominations of the nations
 
@@ -307,9 +301,8 @@ Reason: The passages are the narrator's formula and account of the high places (
 
 ### U0405. The enemy from the north: Babylon YHWH's servant, and the yoke that brings life
 
-Undecided.
-Passages: Jer 27:5-6: «אָנֹכִי עָשִׂיתִי אֶת־הָאָרֶץ אֶת־הָאָדָם וְאֶת־הַבְּהֵמָה ... בְּכֹחִי הַגָּדוֹל וּבִזְרוֹעִי הַנְּטוּיָה וּנְתַתִּיהָ לַאֲשֶׁר יָשַׁר בְּעֵינָי וְעַתָּה אָנֹכִי נָתַתִּי אֶת־כָּל־הָאֲרָצוֹת הָאֵלֶּה בְּיַד נְבוּכַדְנֶאצַּר מֶלֶךְ־בָּבֶל עַבְדִּי» ("I made the earth, man and beast ... by my great power and my outstretched arm, and I give it to whom it is right in my eyes; and now I have given all these lands into the hand of Nebuchadnezzar king of Babylon, my servant"). Jer 25:9: «הִנְנִי שֹׁלֵחַ וְלָקַחְתִּי אֶת־כָּל־מִשְׁפְּחוֹת צָפוֹן נְאֻם־יְהוָה וְאֶל־נְבוּכַדְרֶאצַּר מֶלֶךְ־בָּבֶל עַבְדִּי» ("behold, I am sending and will take all the clans of the north, declares YHWH, and Nebuchadrezzar king of Babylon, my servant"). Jer 21:8: «הִנְנִי נֹתֵן לִפְנֵיכֶם אֶת־דֶּרֶךְ הַחַיִּים וְאֶת־דֶּרֶךְ הַמָּוֶת» ("behold, I set before you the way of life and the way of death").
-Reason: For: the concept rests on YHWH's own words, and at Jer 27:5-6 He grounds the gift of dominion to Babylon in who He is, the maker of the earth who gives it to whom He wills. Against: the subject of the concept is the foreign instrument and the choice of surrender set before Judah (Jer 1:14; 6:22; 27:12; 38:2), not a declaration of who God is; the same question stands as for U0344.
+Not selected.
+Reason: The concept is the foreign instrument and the choice of surrender set before Judah (Jer 1:14; 6:22; 21:8; 27:12; 38:2); YHWH's declaration of Himself as the maker of the earth who gives it to whom He wills (Jer 27:5-6) grounds the gift of dominion to Babylon, as in U0344, and is not what the concept is about.
 
 ### U0406. Seventy years
 
@@ -323,9 +316,8 @@ Reason: The concept is the covenant of release and its breaking (Jer 34:8-22); Y
 
 ### U0408. The new and everlasting covenant
 
-Undecided.
-Passages: Jer 31:31-34: «הִנֵּה יָמִים בָּאִים נְאֻם־יְהוָה וְכָרַתִּי אֶת־בֵּית יִשְׂרָאֵל וְאֶת־בֵּית יְהוּדָה בְּרִית חֲדָשָׁה ... נָתַתִּי אֶת־תּוֹרָתִי בְּקִרְבָּם וְעַל־לִבָּם אֶכְתֲּבֶנָּה וְהָיִיתִי לָהֶם לֵאלֹהִים וְהֵמָּה יִהְיוּ־לִי לְעָם ... כִּי־כוּלָּם יֵדְעוּ אוֹתִי ... כִּי אֶסְלַח לַעֲוֺנָם וּלְחַטָּאתָם לֹא אֶזְכָּר־עוֹד» ("behold, days are coming, declares YHWH, and I will cut with the house of Israel and the house of Judah a new covenant ... I will put my law within them and on their heart I will write it, and I will be their God and they shall be my people ... for they shall all know me ... for I will forgive their iniquity and their sin I will remember no more"). Jer 32:40: «וְכָרַתִּי לָהֶם בְּרִית עוֹלָם אֲשֶׁר לֹא־אָשׁוּב מֵאַחֲרֵיהֶם לְהֵיטִיבִי אוֹתָם» ("and I will cut with them an everlasting covenant, that I will not turn back from them, to do them good"). Heb 8:8: «Ἰδοὺ ἡμέραι ἔρχονται, λέγει κύριος» ("behold, days are coming, says the Lord").
-Reason: For: the centre of the concept is YHWH's own declaration of the covenant He will make, which holds the covenant formula ("I will be their God") and gives His forgiveness as the ground of their knowing Him. Against: the concept is the covenant as such, and much of it is the apostolic exposition of the better covenant, its mediator, its blood and its ministry (Heb 7:22; 8:6, 13; 9:15; 12:24; 2 Cor 3:3-14), not God's declaration of who He is.
+Not selected.
+Reason: The concept is the covenant that YHWH promises (Jer 31:31-34; 32:40) and its apostolic exposition (Heb 7-10; 2 Cor 3), a promise announced in God's words; the covenant formula within it is the concept of U0413.
 
 ### U0409. The new heart and new spirit
 
@@ -344,9 +336,8 @@ Reason: YHWH's first-person words of cleansing (Ezek 36:25; Zech 3:4, 9; 13:1-2)
 
 ### U0412. Permanence pledged by the order of creation: Israel, David and the Levites
 
-Undecided.
-Passages: Jer 31:35-36: «כֹּה אָמַר יְהוָה נֹתֵן שֶׁמֶשׁ לְאוֹר יוֹמָם חֻקֹּת יָרֵחַ וְכוֹכָבִים לְאוֹר לָיְלָה רֹגַע הַיָּם וַיֶּהֱמוּ גַלָּיו יְהוָה צְבָאוֹת שְׁמוֹ אִם־יָמֻשׁוּ הַחֻקִּים הָאֵלֶּה מִלְּפָנַי ... גַּם זֶרַע יִשְׂרָאֵל יִשְׁבְּתוּ» ("thus says YHWH, who gives the sun for light by day, the statutes of moon and stars for light by night, who stirs the sea so that its waves roar, YHWH of hosts is His name: if these statutes depart from before me ... then also the seed of Israel shall cease"). Jer 33:20-21: «כֹּה אָמַר יְהוָה אִם־תָּפֵרוּ אֶת־בְּרִיתִי הַיּוֹם וְאֶת־בְּרִיתִי הַלָּיְלָה ... גַּם־בְּרִיתִי תֻפַר אֶת־דָּוִד עַבְדִּי» ("thus says YHWH: if you can break my covenant of the day and my covenant of the night ... then also my covenant with David my servant may be broken").
-Reason: For: the passages are wholly YHWH's own words, opening with the proclamation of His name as the one who orders sun, moon and sea, and they pledge His faithfulness by His own order of creation. Against: what the concept holds is the permanence of Israel, of David's throne and of the Levites, the objects of the pledge, not a declaration of who God is.
+Not selected.
+Reason: The passages are wholly YHWH's words and open with the proclamation of His name (Jer 31:35), but that proclamation grounds a pledge, and the concept is what is pledged: the permanence of Israel, of David's throne and of the Levites.
 
 ### U0413. The covenant formula: "they shall be my people, and I will be their God"
 
@@ -366,9 +357,8 @@ Reason: YHWH's words make the prophet a sign (Ezek 12:6; 24:24), and the sign en
 
 ### U0416. Plucking up and planting: the two works of YHWH
 
-Undecided.
-Passages: Jer 18:7-10: «רֶגַע אֲדַבֵּר עַל־גּוֹי וְעַל־מַמְלָכָה לִנְתוֹשׁ ... וְשָׁב הַגּוֹי הַהוּא מֵרָעָתוֹ ... וְנִחַמְתִּי עַל־הָרָעָה אֲשֶׁר חָשַׁבְתִּי לַעֲשׂוֹת לוֹ» ("at one moment I speak concerning a nation and a kingdom, to pluck up ... and that nation turns from its evil ... and I relent of the evil that I thought to do to it"). Jer 31:28: «כַּאֲשֶׁר שָׁקַדְתִּי עֲלֵיהֶם לִנְתוֹשׁ ... כֵּן אֶשְׁקֹד עֲלֵיהֶם לִבְנוֹת וְלִנְטוֹעַ נְאֻם־יְהוָה» ("as I watched over them to pluck up ... so I will watch over them to build and to plant, declares YHWH"). Jer 42:10: «וּבָנִיתִי אֶתְכֶם וְלֹא אֶהֱרֹס ... כִּי נִחַמְתִּי אֶל־הָרָעָה אֲשֶׁר עָשִׂיתִי לָכֶם» ("and I will build you and not tear down ... for I relent of the evil which I have done to you"). Jer 45:4: «הִנֵּה אֲשֶׁר־בָּנִיתִי אֲנִי הֹרֵס» ("behold, what I have built I am tearing down").
-Reason: For: the passages are YHWH's own words, and in Jer 18:7-10 He states the rule by which He acts toward nations and why He relents, a statement of why He acts. Against: the concept is first the prophet's charge over the nations (Jer 1:10) and the two works as announced events, and the reason stated lies in the nation's turning, not in a declaration of who God is; the same question stands as for U0398.
+Not selected.
+Reason: The concept is the prophet's charge and YHWH's two works of plucking up and planting as announced events (Jer 1:10; 31:28; 42:10; 45:4); the rule by which He relents (Jer 18:7-10) gives a reason that lies in the nation's turning.
 
 ### U0417. The sentence on a royal house
 
