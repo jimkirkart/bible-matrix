@@ -2,15 +2,13 @@ Share of d02: every concept whose entry is in `research/pass3/council/list/w02-e
 
 ### U0062. Murmuring, testing and rebellion: "a stiff-necked people", "not for your righteousness"
 
-Undecided.
-Passages: Num 14:11 «עַד־אָנָה יְנַאֲצֻנִי הָעָם הַזֶּה וְעַד־אָנָה לֹא־יַאֲמִינוּ בִי בְּכֹל הָאֹתוֹת אֲשֶׁר עָשִׂיתִי בְּקִרְבּוֹ» ("How long will this people despise me, and how long will they not believe in me, with all the signs that I have done in its midst?"); Num 14:22-23 «וַיְנַסּוּ אֹתִי זֶה עֶשֶׂר פְּעָמִים וְלֹא שָׁמְעוּ בְּקוֹלִי אִם־יִרְאוּ אֶת־הָאָרֶץ» ("and they have tested me these ten times and have not listened to my voice: they shall not see the land"); Num 14:27 «עַד־מָתַי לָעֵדָה הָרָעָה הַזֹּאת אֲשֶׁר הֵמָּה מַלִּינִים עָלָי» ("How long for this evil congregation, that they murmur against me?"); Ps 81:11-13 «אָנֹכִי יְהוָה אֱלֹהֶיךָ הַמַּעַלְךָ מֵאֶרֶץ מִצְרָיִם ... וְלֹא־שָׁמַע עַמִּי לְקוֹלִי ... וָאֲשַׁלְּחֵהוּ בִּשְׁרִירוּת לִבָּם» ("I am YHWH your God, who brought you up from the land of Egypt ... but my people did not listen to my voice ... so I sent them off in the stubbornness of their heart"); Ps 95:9-11 «אֲשֶׁר נִסּוּנִי אֲבוֹתֵיכֶם ... אֲשֶׁר־נִשְׁבַּעְתִּי בְאַפִּי» ("where your fathers tested me ... so that I swore in my anger"); Deut 9:13 «רָאִיתִי אֶת־הָעָם הַזֶּה וְהִנֵּה עַם־קְשֵׁה־עֹרֶף הוּא» ("I have seen this people, and behold, it is a stiff-necked people"). Against: Deut 9:5-6 «לֹא בְצִדְקָתְךָ ... וּלְמַעַן הָקִים אֶת־הַדָּבָר אֲשֶׁר נִשְׁבַּע יְהוָה» ("not for your righteousness ... and in order to establish the word that YHWH swore") gives the reason for YHWH's acting in Moses' mouth, not in God's own.
-Reason: For selection, much of the concept is told in God's own voice, and there He states why He acts (Ps 81:11-13 names Himself and gives the people up because they did not listen; Num 14:22-23 gives the reason for the oath). Against it, the concept's matter is the people's murmuring, testing and rebellion, and God's words here speak chiefly of what the people did, while the plainest statement of why He gives the land, "not for your righteousness", is Moses' word.
+Not selected.
+Reason: The concept is the people's murmuring, testing and rebellion, and God's words in it (Num 14:11, 22-23, 27; Ps 81:12-13; 95:9-10; Deut 9:13) speak of what the people did and give reasons that lie in their deeds, while the one reason lying in God Himself, the oath to the fathers (Deut 9:5), is Moses' word.
 
 ### U0063. The oath, the forty years and the death of the unbelieving generation
 
-Selected.
-Passages: Num 14:21 «וְאוּלָם חַי־אָנִי וְיִמָּלֵא כְבוֹד־יְהוָה אֶת־כָּל־הָאָרֶץ» ("but truly, as I live, and the glory of YHWH shall fill all the earth"); Num 14:22-23 «כִּי כָל־הָאֲנָשִׁים הָרֹאִים אֶת־כְּבֹדִי וְאֶת־אֹתֹתַי ... וְלֹא שָׁמְעוּ בְּקוֹלִי אִם־יִרְאוּ אֶת־הָאָרֶץ אֲשֶׁר נִשְׁבַּעְתִּי לַאֲבֹתָם» ("for all the men who have seen my glory and my signs ... and have not listened to my voice shall not see the land that I swore to their fathers"); Num 14:28 «אֱמֹר אֲלֵהֶם חַי־אָנִי נְאֻם־יְהוָה אִם־לֹא כַּאֲשֶׁר דִּבַּרְתֶּם בְּאָזְנָי כֵּן אֶעֱשֶׂה לָכֶם» ("Say to them: As I live, declares YHWH, as you have spoken in my ears, so I will do to you"); Num 14:34-35 «וִידַעְתֶּם אֶת־תְּנוּאָתִי אֲנִי יְהוָה דִּבַּרְתִּי» ("and you shall know my opposition; I, YHWH, have spoken").
-Reason: The concept is YHWH's own oath, sworn by His own life and given to Moses and Aaron to be spoken to the people, in which He names Himself ("I, YHWH, have spoken"), joins the oath to His glory filling the earth, and states the reason for what He does (they saw His glory and signs and did not listen to His voice).
+Not selected.
+Reason: The oath of Num 14:21-35 is a sentence announced in God's own words, sworn by His life, and its stated reason lies in what the generation did (they saw His glory and signs and did not listen to His voice), so that the concept is the sentence and its carrying out, not God's declaration of who He is or of a reason in Himself.
 
 ### U0064. Holiness: the holiness of YHWH, the Holy One, and "Holy to YHWH"
 
@@ -20,9 +18,8 @@ Reason: The concept is YHWH's own holiness, and among its passages He declares i
 
 ### U0065. "Ye shall be holy; for I am holy": the holiness of God's people
 
-Selected.
-Passages: Lev 19:2 «דַּבֵּר אֶל־כָּל־עֲדַת בְּנֵי־יִשְׂרָאֵל וְאָמַרְתָּ אֲלֵהֶם קְדֹשִׁים תִּהְיוּ כִּי קָדוֹשׁ אֲנִי יְהוָה אֱלֹהֵיכֶם» ("Speak to all the congregation of the sons of Israel and say to them: You shall be holy, for I, YHWH your God, am holy"); Lev 11:44-45 «כִּי אֲנִי יְהוָה אֱלֹהֵיכֶם ... כִּי אֲנִי יְהוָה הַמַּעֲלֶה אֶתְכֶם מֵאֶרֶץ מִצְרַיִם לִהְיֹת לָכֶם לֵאלֹהִים וִהְיִיתֶם קְדֹשִׁים כִּי קָדוֹשׁ אָנִי» ("for I am YHWH your God ... for I am YHWH who brings you up from the land of Egypt to be your God; and you shall be holy, for I am holy"); Lev 20:26 «כִּי קָדוֹשׁ אֲנִי יְהוָה וָאַבְדִּל אֶתְכֶם מִן־הָעַמִּים לִהְיוֹת לִי» ("for I, YHWH, am holy, and I have set you apart from the peoples to be mine"); Lev 20:8 and 22:32 «אֲנִי יְהוָה מְקַדִּשְׁכֶם» ("I am YHWH who makes you holy"); Lev 10:3 «הוּא אֲשֶׁר־דִּבֶּר יְהוָה לֵאמֹר בִּקְרֹבַי אֶקָּדֵשׁ» ("this is what YHWH spoke: among those near me I will be made holy"); 1 Pet 1:16 «γέγραπται· Ἅγιοι ἔσεσθε, ὅτι ἐγὼ ἅγιος» ("it is written: You shall be holy, for I am holy").
-Reason: The concept rests on God's own declaration, given to be spoken to the whole congregation, that He is holy, that He brought them out to be their God and set them apart to be His, and that He is the one who makes them holy; the people's holiness is stated as the consequence of who He declares Himself to be.
+Not selected.
+Reason: The concept is the people's holiness commanded and worked in their conduct (so the council's decision D01-12), and God's declarations "for I am holy" and "I am YHWH who makes you holy" (Lev 11:44-45; 19:2; 20:8, 26; 22:32) ground that command, while YHWH's own holiness is the concept of U0064.
 
 ### U0067. "Thou shalt love thy neighbour as thyself"
 
@@ -41,15 +38,13 @@ Reason: The passages are ordinances on grades of holy portions and who may eat t
 
 ### U0070. Approach to the holy: the ordered approach to YHWH, its danger and its guard
 
-Undecided.
-Passages: Lev 10:3 «הוּא אֲשֶׁר־דִּבֶּר יְהוָה לֵאמֹר בִּקְרֹבַי אֶקָּדֵשׁ וְעַל־פְּנֵי כָל־הָעָם אֶכָּבֵד» ("This is what YHWH spoke, saying: Among those near me I will be made holy, and before all the people I will be glorified"), said by Moses over Nadab and Abihu, who offered fire "that he had not commanded them" (10:1-2).
-Reason: For selection, the concept's name and its first account rest on YHWH's own word, which states why the fire went out from before Him: He will be treated as holy by those who come near and glorified before the people. Against it, the concept's matter is the ordered approach of priests and Levites and its guard, told in ordinance and narrative (Num 1:51; 18:1-7; 1 Chr 13; 15), and YHWH's word in Lev 10:3 is quoted by Moses and stands as the ground of that order rather than being the concept itself.
+Not selected.
+Reason: YHWH's word at Lev 10:3, which Moses gives as spoken by YHWH and so counts as His, grounds the ordered approach of priests and Levites and its guard, and that order, set out in ordinance and narrative, is what the concept is about.
 
 ### U0071. Moses, servant of YHWH and mediator: "I stood between YHWH and you"
 
-Undecided.
-Passages: Num 12:6-8 «שִׁמְעוּ־נָא דְבָרָי אִם־יִהְיֶה נְבִיאֲכֶם יְהוָה בַּמַּרְאָה אֵלָיו אֶתְוַדָּע בַּחֲלוֹם אֲדַבֶּר־בּוֹ לֹא־כֵן עַבְדִּי מֹשֶׁה בְּכָל־בֵּיתִי נֶאֱמָן הוּא פֶּה אֶל־פֶּה אֲדַבֶּר־בּוֹ וּמַרְאֶה וְלֹא בְחִידֹת וּתְמֻנַת יְהוָה יַבִּיט» ("Hear my words: if there is a prophet of YHWH among you, in a vision I make myself known to him, in a dream I speak with him. Not so my servant Moses: in all my house he is faithful. Mouth to mouth I speak with him, and in sight and not in riddles, and the form of YHWH he beholds"). Against: Deut 5:5 «אָנֹכִי עֹמֵד בֵּין־יְהוָה וּבֵינֵיכֶם» ("I was standing between YHWH and you") is Moses' own word.
-Reason: For selection, the concept's name rests on God's own words spoken directly to Aaron and Miriam, in which He states how He makes Himself known and speaks, and names Moses His servant. Against it, the subject of those words and of the whole concept is Moses and his office as mediator, not who God is, and the rest of its passages are narrative and Moses' own speech.
+Not selected.
+Reason: God's words at Num 12:6-8 announce the office of Moses His servant, and the concept is that office and Moses' mediation, not God's declaration of who He is.
 
 ### U0072. The sojourner
 
@@ -78,9 +73,8 @@ Reason: The merged record holds the guilty person's and the priest's bearing of 
 
 ### U0077. Other gods and idols: "thou shalt have no other gods before me"; forsaking YHWH for vanities; the true God and the idols
 
-Selected.
-Passages: Exod 20:1-3, 5 «וַיְדַבֵּר אֱלֹהִים אֵת כָּל־הַדְּבָרִים הָאֵלֶּה ... אָנֹכִי יְהוָה אֱלֹהֶיךָ אֲשֶׁר הוֹצֵאתִיךָ מֵאֶרֶץ מִצְרַיִם מִבֵּית עֲבָדִים לֹא יִהְיֶה־לְךָ אֱלֹהִים אֲחֵרִים עַל־פָּנָי ... כִּי אָנֹכִי יְהוָה אֱלֹהֶיךָ אֵל קַנָּא» ("And God spoke all these words ... I am YHWH your God, who brought you out of the land of Egypt, out of the house of slaves. You shall have no other gods before my face ... for I, YHWH your God, am a jealous God"), spoken to the people from heaven (Exod 20:22 «אַתֶּם רְאִיתֶם כִּי מִן־הַשָּׁמַיִם דִּבַּרְתִּי עִמָּכֶם», "you have seen that from heaven I spoke with you"); Exod 34:14 «כִּי יְהוָה קַנָּא שְׁמוֹ אֵל קַנָּא הוּא» ("for YHWH, Jealous is his name; a jealous God is he"); Judg 10:11-14 «וַיֹּאמֶר יְהוָה אֶל־בְּנֵי יִשְׂרָאֵל ... וָאוֹשִׁיעָה אֶתְכֶם מִיָּדָם וְאַתֶּם עֲזַבְתֶּם אוֹתִי וַתַּעַבְדוּ אֱלֹהִים אֲחֵרִים לָכֵן לֹא־אוֹסִיף לְהוֹשִׁיעַ אֶתְכֶם» ("And YHWH said to the sons of Israel ... and I saved you from their hand; but you have forsaken me and served other gods; therefore I will not save you again"); Jer 2:5, 13 «כֹּה אָמַר יְהוָה מַה־מָּצְאוּ אֲבוֹתֵיכֶם בִּי עָוֶל ... אֹתִי עָזְבוּ מְקוֹר מַיִם חַיִּים» ("Thus says YHWH: What wrong did your fathers find in me ... me they have forsaken, the spring of living water"); Zeph 1:4 «וְהִכְרַתִּי מִן־הַמָּקוֹם הַזֶּה אֶת־שְׁאָר הַבַּעַל» ("and I will cut off from this place the remnant of Baal").
-Reason: The concept's first passage is God's own declaration of Himself, spoken directly to the people from heaven, with His name, His act of deliverance and His jealousy as the reason of the command, and God's own words elsewhere in the concept declare what He is to His people (the spring of living water, their saviour) and why He acts against their other gods.
+Not selected.
+Reason: The concept is the service of other gods and the turning from them, in the three forms its entry names, and God's declaration of Himself at Exod 20:2-5 and His words at Judg 10:11-14 and Jer 2:5, 13 ground the command or give the sentence for the people's forsaking, while the declaration that YHWH alone is God is held in U0125.
 
 ### U0078. The fear of God, the fear of YHWH
 
@@ -89,15 +83,13 @@ Reason: The concept is the human response of reverent fear, taught in wisdom, la
 
 ### U0079. Serving God for nothing: "Doth Job fear God for nought?"
 
-Undecided.
-Passages: Job 2:3 «וַתְּסִיתֵנִי בוֹ לְבַלְּעוֹ חִנָּם» ("and you incited me against him, to swallow him for nothing"), YHWH's words to the adversary; Job 41:3 «מִי הִקְדִּימַנִי וַאֲשַׁלֵּם תַּחַת כָּל־הַשָּׁמַיִם לִי־הוּא» ("Who has come before me, that I should repay? Under all the heavens, it is mine"), YHWH's words from the storm.
-Reason: For selection, the concept's answer comes in God's own words: He owns what He did to Job as done "for nothing", and He declares that no one has first given to Him and that all under heaven is His, a statement of who He is. Against it, the concept's matter is whether Job serves God for gain, raised by the adversary (1:9) and argued by the friends and Elihu (22:2-3; 35:7), and God's words are two among its passages, spoken to the adversary and to Job rather than to the people.
+Not selected.
+Reason: The concept is whether Job serves God for gain, raised by the adversary and argued by the friends and Elihu, and God's declaration that all under heaven is His (Job 41:3) answers that question without being what the concept is about.
 
 ### U0080. YHWH's provision in the wilderness: "I will rain bread from heaven for you"
 
-Selected.
-Passages: Exod 15:26 «כָּל־הַמַּחֲלָה אֲשֶׁר־שַׂמְתִּי בְמִצְרַיִם לֹא־אָשִׂים עָלֶיךָ כִּי אֲנִי יְהוָה רֹפְאֶךָ» ("every sickness that I put on Egypt I will not put on you, for I am YHWH who heals you"); Exod 16:4 «הִנְנִי מַמְטִיר לָכֶם לֶחֶם מִן־הַשָּׁמָיִם ... לְמַעַן אֲנַסֶּנּוּ הֲיֵלֵךְ בְּתוֹרָתִי אִם־לֹא» ("Behold, I am raining bread from heaven for you ... so that I may test them, whether they will walk in my law or not"); Exod 16:12 «שָׁמַעְתִּי אֶת־תְּלוּנֹּת בְּנֵי יִשְׂרָאֵל דַּבֵּר אֲלֵהֶם לֵאמֹר ... וִידַעְתֶּם כִּי אֲנִי יְהוָה אֱלֹהֵיכֶם» ("I have heard the murmurings of the sons of Israel; speak to them, saying ... and you shall know that I am YHWH your God").
-Reason: The concept is God's own act of provision, and in its passages He names Himself ("I am YHWH who heals you") and, in words to be spoken to the people, states why He gives the bread (to test them, and that they may know that He is YHWH their God).
+Not selected.
+Reason: The concept is the provision of water, manna and quail, told in the narrative of Exod 15-17 and Num 11, 20-21, and God's words in it announce the provision as a promise and close the command at Marah with "I am YHWH who heals you" (Exod 15:26; 16:4, 12), so that His declaration grounds the provision without being the concept itself.
 
 ### U0081. The priesthood: Aaron's perpetual priesthood
 
@@ -126,9 +118,8 @@ Reason: The passages are the friends' consolation, Job's answer to it and his ki
 
 ### U0086. Speaking rightly of God
 
-Undecided.
-Passages: Job 42:7-8 «חָרָה אַפִּי בְךָ וּבִשְׁנֵי רֵעֶיךָ כִּי לֹא דִבַּרְתֶּם אֵלַי נְכוֹנָה כְּעַבְדִּי אִיּוֹב ... כִּי אִם־פָּנָיו אֶשָּׂא לְבִלְתִּי עֲשׂוֹת עִמָּכֶם נְבָלָה» ("My anger burns against you and your two friends, for you have not spoken of me what is right, as my servant Job has ... for his face I will lift up, so as not to deal with you according to folly"); Job 38:2 «מִי זֶה מַחְשִׁיךְ עֵצָה בְמִלִּין בְּלִי־דָעָת» ("Who is this who darkens counsel by words without knowledge?").
-Reason: For selection, the concept's name and its verdict are God's own words, spoken directly to Eliphaz, in which He states why His anger burns and why He will spare the friends (He will accept Job's prayer). Against it, what those words judge is the speech of men about God, and they declare what is right to say of Him rather than who He is; the concept's other passages are Job's charges and confession (13:4-12; 42:3).
+Not selected.
+Reason: God's words at Job 42:7-8 give a sentence on the friends whose reason lies in what they said of Him, and the concept is the speech of men about God, not His declaration of who He is.
 
 ### U0087. The righteous and the wicked, their two ways and their end: "the way of the wicked shall perish"
 
@@ -179,15 +170,14 @@ Reason: The concept is the heavenly assembly and the adversary's place in it, to
 
 ### U0096. YHWH's anointed king of David's line: "his anointed", the son of David, the Christ
 
-Undecided.
-Passages: Ps 2:6-7 «וַאֲנִי נָסַכְתִּי מַלְכִּי עַל־צִיּוֹן הַר־קָדְשִׁי ... יְהוָה אָמַר אֵלַי בְּנִי אַתָּה אֲנִי הַיּוֹם יְלִדְתִּיךָ» ("But I have set my king on Zion, my holy mountain ... YHWH said to me: You are my son; I today have begotten you"); Ps 89:35-36 «לֹא־אֲחַלֵּל בְּרִיתִי וּמוֹצָא שְׂפָתַי לֹא אֲשַׁנֶּה אַחַת נִשְׁבַּעְתִּי בְקָדְשִׁי אִם־לְדָוִד אֲכַזֵּב» ("I will not profane my covenant, and what has gone out of my lips I will not change; once I have sworn by my holiness: I will not lie to David"); Jer 23:5 «הִנֵּה יָמִים בָּאִים נְאֻם־יְהוָה וַהֲקִמֹתִי לְדָוִד צֶמַח צַדִּיק» ("Behold, days are coming, declares YHWH, when I will raise up for David a righteous Branch"); Mark 1:11 «καὶ φωνὴ ἐγένετο ἐκ τῶν οὐρανῶν· Σὺ εἶ ὁ υἱός μου ὁ ἀγαπητός, ἐν σοὶ εὐδόκησα» ("and a voice came out of the heavens: You are my beloved Son; in you I am well pleased").
-Reason: For selection, the concept is declared in God's own words, from the decree of Ps 2 to the voice from heaven, and in them He names Himself the king's Father ("my son") and states His own faithfulness, sworn by His holiness, as the reason the line will stand. Against it, the subject of those words and of the concept is the anointed king, not who God is, and the concept's passages are largely the king's psalms, the prophets' promises and the Gospels' narrative of Jesus.
+Selected.
+Passages: Ps 2:6-7 «וַאֲנִי נָסַכְתִּי מַלְכִּי עַל־צִיּוֹן הַר־קָדְשִׁי ... יְהוָה אָמַר אֵלַי בְּנִי אַתָּה אֲנִי הַיּוֹם יְלִדְתִּיךָ» ("But I have set my king on Zion, my holy mountain ... YHWH said to me: You are my son; I today have begotten you"); Ps 89:35-36 «לֹא־אֲחַלֵּל בְּרִיתִי וּמוֹצָא שְׂפָתַי לֹא אֲשַׁנֶּה אַחַת נִשְׁבַּעְתִּי בְקָדְשִׁי אִם־לְדָוִד אֲכַזֵּב» ("I will not profane my covenant, and what has gone out of my lips I will not change; once I have sworn by my holiness: I will not lie to David"); Mark 1:11 «καὶ φωνὴ ἐγένετο ἐκ τῶν οὐρανῶν· Σὺ εἶ ὁ υἱός μου ὁ ἀγαπητός, ἐν σοὶ εὐδόκησα» ("and a voice came out of the heavens: You are my beloved Son; in you I am well pleased"); Mark 14:61-62 «Σὺ εἶ ὁ χριστὸς ὁ υἱὸς τοῦ εὐλογητοῦ; ὁ δὲ Ἰησοῦς εἶπεν· Ἐγώ εἰμι» ("Are you the Christ, the Son of the Blessed? And Jesus said: I am").
+Reason: The concept is who the anointed is, and at its centre that is declared in God's own words, in the decree "you are my son" and the voice from heaven, with His oath sworn by His holiness as the reason the line stands, and in Jesus' own "I am" before the high priest, which the first reading counts among God's statements.
 
 ### U0097. A priest for ever after the order of Melchizedek
 
-Undecided.
-Passages: Ps 110:4 «נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּה־כֹהֵן לְעוֹלָם עַל־דִּבְרָתִי מַלְכִּי־צֶדֶק» ("YHWH has sworn and will not relent: You are a priest for ever after the manner of Melchizedek"); Heb 7:21 «διὰ τοῦ λέγοντος πρὸς αὐτόν· Ὤμοσεν κύριος, καὶ οὐ μεταμεληθήσεται» ("through the one who says to him: The Lord has sworn and will not change his mind").
-Reason: For selection, the concept rests on God's own oath, spoken to the king, in which He binds Himself not to relent. Against it, the oath's subject is the priest and his order, and the concept's matter, expounded in Hebrews, is the priesthood of Jesus, not who God is or why He acts.
+Not selected.
+Reason: God's oath at Ps 110:4, quoted at Heb 7:21, announces an office, and the concept is the priest and his order, expounded in Hebrews, not God's declaration of who He is.
 
 ### U0098. The torah of YHWH given by the hand of Moses: written in the book, read and taught, meditated day and night, delighted in and done as it is written
 
@@ -217,8 +207,8 @@ Reason: The concept is the posture of the one who waits, in prayer, prophecy and
 ### U0103. The shepherd and the flock: YHWH the shepherd of his people, the shepherds who fail, and the one shepherd he gives
 
 Selected.
-Passages: Ezek 34:10-11 «כֹּה־אָמַר אֲדֹנָי יְהוִה הִנְנִי אֶל־הָרֹעִים וְדָרַשְׁתִּי אֶת־צֹאנִי מִיָּדָם ... כִּי כֹּה אָמַר אֲדֹנָי יְהוִה הִנְנִי־אָנִי וְדָרַשְׁתִּי אֶת־צֹאנִי וּבִקַּרְתִּים» ("Thus says the Lord YHWH: Behold, I am against the shepherds, and I will require my flock from their hand ... For thus says the Lord YHWH: Behold, I, I myself, will seek my flock and search them out"); Ezek 34:15-16 «אֲנִי אֶרְעֶה צֹאנִי וַאֲנִי אַרְבִּיצֵם נְאֻם אֲדֹנָי יְהוִה אֶת־הָאֹבֶדֶת אֲבַקֵּשׁ וְאֶת־הַנִּדַּחַת אָשִׁיב» ("I myself will shepherd my flock, and I myself will make them lie down, declares the Lord YHWH; the lost I will seek, and the strayed I will bring back"); Ezek 34:23 «וַהֲקִמֹתִי עֲלֵיהֶם רֹעֶה אֶחָד» ("and I will raise up over them one shepherd"). The Johannine «Ἐγώ εἰμι ὁ ποιμὴν ὁ καλός» (John 10:11) is Jesus' own word; the selection does not rest on it.
-Reason: The concept is YHWH as the shepherd of His people, and in its passages He declares it Himself: He names Himself the one who seeks, gathers, feeds and binds up His flock, states why He acts against the shepherds (they fed themselves and not the flock, 34:10), and says that He Himself will raise up the one shepherd.
+Passages: Ezek 34:10-11 «כֹּה־אָמַר אֲדֹנָי יְהוִה הִנְנִי אֶל־הָרֹעִים וְדָרַשְׁתִּי אֶת־צֹאנִי מִיָּדָם ... כִּי כֹּה אָמַר אֲדֹנָי יְהוִה הִנְנִי־אָנִי וְדָרַשְׁתִּי אֶת־צֹאנִי וּבִקַּרְתִּים» ("Thus says the Lord YHWH: Behold, I am against the shepherds, and I will require my flock from their hand ... For thus says the Lord YHWH: Behold, I, I myself, will seek my flock and search them out"); Ezek 34:15-16 «אֲנִי אֶרְעֶה צֹאנִי וַאֲנִי אַרְבִּיצֵם נְאֻם אֲדֹנָי יְהוִה אֶת־הָאֹבֶדֶת אֲבַקֵּשׁ וְאֶת־הַנִּדַּחַת אָשִׁיב» ("I myself will shepherd my flock, and I myself will make them lie down, declares the Lord YHWH; the lost I will seek, and the strayed I will bring back"); Ezek 34:23 «וַהֲקִמֹתִי עֲלֵיהֶם רֹעֶה אֶחָד» ("and I will raise up over them one shepherd"); John 10:11, 14 «Ἐγώ εἰμι ὁ ποιμὴν ὁ καλός· ὁ ποιμὴν ὁ καλὸς τὴν ψυχὴν αὐτοῦ τίθησιν ὑπὲρ τῶν προβάτων ... ἐγώ εἰμι ὁ ποιμὴν ὁ καλός, καὶ γινώσκω τὰ ἐμά» ("I am the good shepherd; the good shepherd lays down his life for the sheep ... I am the good shepherd, and I know my own").
+Reason: The concept is YHWH as the shepherd of His people, and He declares it Himself, naming Himself the one who seeks, gathers and feeds His flock and saying that He will raise up the one shepherd, and Jesus declares Himself the good shepherd, words counted among God's statements by the first reading.
 
 ### U0104. The stone rejected by the builders, set by YHWH at the head of the corner
 
@@ -227,9 +217,8 @@ Reason: The concept is the rejected stone set at the head of the corner, spoken 
 
 ### U0105. YHWH's rest, and hearing his voice today: the rest that remains for the people of God
 
-Selected.
-Passages: Ps 95:8-11 «אַל־תַּקְשׁוּ לְבַבְכֶם כִּמְרִיבָה ... אֲשֶׁר נִסּוּנִי אֲבוֹתֵיכֶם בְּחָנוּנִי גַּם־רָאוּ פָעֳלִי אַרְבָּעִים שָׁנָה אָקוּט בְּדוֹר וָאֹמַר עַם תֹּעֵי לֵבָב הֵם וְהֵם לֹא־יָדְעוּ דְרָכָי אֲשֶׁר־נִשְׁבַּעְתִּי בְאַפִּי אִם־יְבֹאוּן אֶל־מְנוּחָתִי» ("Do not harden your heart as at Meribah ... when your fathers tested me, tried me, though they had seen my work. Forty years I loathed that generation, and I said: They are a people who go astray in heart, and they have not known my ways; so that I swore in my anger: they shall not enter my rest"); Heb 4:3 «καθὼς εἴρηκεν· Ὡς ὤμοσα ἐν τῇ ὀργῇ μου, Εἰ εἰσελεύσονται εἰς τὴν κατάπαυσίν μου» ("as he has said: As I swore in my anger, they shall not enter my rest").
-Reason: The concept's centre is God's own speech, addressed to the people "today", in which He names the rest as His ("my rest"), tells what He saw and said of the fathers, and gives the reason of His oath (they went astray in heart and did not know His ways); Hebrews quotes it as what God "has said".
+Not selected.
+Reason: Ps 95:7-11 is given by Hebrews as the Holy Spirit's words (Heb 3:7) and God speaks in it, but its words are a summons and a sworn sentence whose reason lies in what the fathers did («עַם תֹּעֵי לֵבָב הֵם», "a people who go astray in heart", 95:10), and the concept is the entering of the rest, not God's declaration of who He is.
 
 ### U0106. YHWH sees, searches, tests and weighs the heart
 
@@ -254,9 +243,8 @@ Reason: The concept is the prohibition of blood and its ground; God's words "I h
 
 ### U0110. Cutting off from the people
 
-Undecided.
-Passages: Lev 17:10 «וְנָתַתִּי פָנַי בַּנֶּפֶשׁ הָאֹכֶלֶת אֶת־הַדָּם וְהִכְרַתִּי אֹתָהּ מִקֶּרֶב עַמָּהּ» ("and I will set my face against the person who eats the blood, and I will cut him off from among his people"); Lev 20:3 «וַאֲנִי אֶתֵּן אֶת־פָּנַי בָּאִישׁ הַהוּא וְהִכְרַתִּי אֹתוֹ מִקֶּרֶב עַמּוֹ כִּי מִזַּרְעוֹ נָתַן לַמֹּלֶךְ לְמַעַן טַמֵּא אֶת־מִקְדָּשִׁי וּלְחַלֵּל אֶת־שֵׁם קָדְשִׁי» ("and I myself will set my face against that man and cut him off from among his people, because he has given of his seed to Molech, so as to defile my sanctuary and to profane my holy name").
-Reason: For selection, the concept's name holds God's own "I will cut him off", and at Lev 20:3 He states why He acts: the offence defiles His sanctuary and profanes His holy name. Against it, the concept is a penalty of the law, most often stated in the passive formula «וְנִכְרְתָה הַנֶּפֶשׁ הַהִוא» ("that person shall be cut off") attached to particular offences, and its matter is the penalty rather than a declaration of who God is.
+Not selected.
+Reason: The concept is a penalty of the law, a sentence announced in God's words or in the passive formula, and its stated reasons (Lev 17:10; 20:3) lie in what the offender did, even where that offence profanes His name.
 
 ### U0111. The land is YHWH's
 
@@ -271,15 +259,13 @@ Reason: The passages are the calendar of the appointed times and the command to 
 
 ### U0113. The Passover, its memorial and the teaching of the children
 
-Undecided.
-Passages: Exod 12:11-13 «פֶּסַח הוּא לַיהוָה וְעָבַרְתִּי בְאֶרֶץ־מִצְרַיִם בַּלַּיְלָה הַזֶּה ... וּבְכָל־אֱלֹהֵי מִצְרַיִם אֶעֱשֶׂה שְׁפָטִים אֲנִי יְהוָה וְהָיָה הַדָּם לָכֶם לְאֹת ... וְרָאִיתִי אֶת־הַדָּם וּפָסַחְתִּי עֲלֵכֶם» ("it is YHWH's Passover. And I will pass through the land of Egypt this night ... and on all the gods of Egypt I will execute judgements: I am YHWH. And the blood shall be a sign for you ... and I will see the blood and pass over you"); Exod 12:14 «וְהָיָה הַיּוֹם הַזֶּה לָכֶם לְזִכָּרוֹן» ("and this day shall be for you a memorial").
-Reason: For selection, the concept's name and first passage are God's own words, given to be spoken to all the congregation (12:3), in which He names Himself and states what He will do that night and why the blood is a sign. Against it, the concept's matter is the rite, its memorial and the teaching of the children, set out in ordinance and in Moses' instruction (12:21-27; 13:3-16), and God's self-declaration there belongs to His judgement on Egypt, which the rite remembers.
+Not selected.
+Reason: The concept is the rite, its memorial and the teaching of the children, and God's self-declaration at Exod 12:12 belongs to His judgement on Egypt, which is held in U0094 and which the rite remembers.
 
 ### U0114. The sabbath: remembered and hallowed, a sign between YHWH and Israel, made for man, profaned or kept
 
-Selected.
-Passages: Exod 20:8-11 «זָכוֹר אֶת־יוֹם הַשַּׁבָּת לְקַדְּשׁוֹ ... כִּי שֵׁשֶׁת־יָמִים עָשָׂה יְהוָה אֶת־הַשָּׁמַיִם וְאֶת־הָאָרֶץ ... וַיָּנַח בַּיּוֹם הַשְּׁבִיעִי עַל־כֵּן בֵּרַךְ יְהוָה אֶת־יוֹם הַשַּׁבָּת וַיְקַדְּשֵׁהוּ» ("Remember the sabbath day, to keep it holy ... for in six days YHWH made the heavens and the earth ... and rested on the seventh day; therefore YHWH blessed the sabbath day and made it holy"), among the words spoken to the people from heaven (Exod 20:1, 22); Exod 31:13, 17 «כִּי אוֹת הִוא בֵּינִי וּבֵינֵיכֶם לְדֹרֹתֵיכֶם לָדַעַת כִּי אֲנִי יְהוָה מְקַדִּשְׁכֶם ... כִּי־שֵׁשֶׁת יָמִים עָשָׂה יְהוָה ... וּבַיּוֹם הַשְּׁבִיעִי שָׁבַת וַיִּנָּפַשׁ» ("for it is a sign between me and you throughout your generations, that you may know that I am YHWH who makes you holy ... for in six days YHWH made ... and on the seventh day he rested and was refreshed"); Ezek 20:12 «וְגַם אֶת־שַׁבְּתוֹתַי נָתַתִּי לָהֶם לִהְיוֹת לְאוֹת בֵּינִי וּבֵינֵיהֶם לָדַעַת כִּי אֲנִי יְהוָה מְקַדְּשָׁם» ("and also my sabbaths I gave them, to be a sign between me and them, that they might know that I am YHWH who makes them holy").
-Reason: The sabbath is given in God's own words, spoken directly to the people from heaven, with His own act of creation and rest as its ground, and He declares it the sign between Himself and Israel whose purpose is that they know that He is YHWH who makes them holy; the later passages (Jeremiah, Nehemiah, the Gospels) apply a day whose meaning God Himself has declared.
+Not selected.
+Reason: The concept is the sabbath commanded, kept and profaned, and God's words of His creation rest and of the sign "that you may know that I am YHWH who makes you holy" (Exod 20:11; 31:13, 17; Ezek 20:12), like Jesus' word that the Son of Man is lord of the sabbath (Mark 2:28), ground the day without being what the concept is about.
 
 ### U0115. The kinsman-redeemer, redemption and release in the jubilee
 
