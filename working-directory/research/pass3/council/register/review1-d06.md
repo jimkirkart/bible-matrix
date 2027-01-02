@@ -24,3 +24,21 @@ Entries of review 1 (2027-01-02) by d06 that are neither a plain correction nor 
   2. *They belong to the strand of the charge.* Support: 21:30 ends the scene of the charge of 21:28, and the shutting of the doors against Paul is told at once («εὐθέως»). 24:18 is Paul's answer to the charge of 24:6 that he profaned the temple («ἡγνισμένον», purified). 26:21 names the seizure "in the temple" as the outcome of his preaching to the nations (26:20). If so, the record's exclusions of Luke 4:9 and Matt 27:5 should be re-read by the same measure, since the pinnacle (Matt 4:5-6, taken up at 27:40) and the blood-money kept out of the treasury (27:6) also stand in a strand.
 - **What would settle it:** A reading, by members other than d06, of the six verses against the study's stated test, best taken together with the decision on H5.
 
+## rv1-d06-003. U0096: placements in the list judged in the record but not handed on (for the list)
+
+- **Study:** U0096, YHWH's anointed king of David's line (`research/pass3/concepts/U0096/record.md`, section 12; section 13).
+- **Passages:** Zech 9:9-10 with Ps 72:8 (U0482); Ps 110:1 with Matt 22:41-45 and Acts 2:30-36 (U0590); Ps 2:7 and Ps 89:21, 27 (U0157); Amos 9:11 (U0234); 1 Sam 2:10; 16:1 and 1 Chr 17:14 (U0187); Hab 3:13 with Ps 28:8-9 (U0322); Hag 2:23 with Jer 22:24 (U0457); Gen 49:10 (U0019); 2 Sam 7:12-16 with Ps 2:2-7 (U0025).
+- **Matter:** Section 12 of the record answers nine questions that the list keeps disputed about where units stand:
+  - U0482 goes beneath U0096;
+  - U0590 goes beneath U0096 and also keeps its place at 224.1;
+  - U0157 belongs to U0096 as well as to U0025;
+  - U0234 goes beneath U0187, not beneath U0096 or U0268;
+  - U0096 goes beneath U0187, and "the dispute can be closed as 'recorded'";
+  - U0322 and U0457 go beneath U0096;
+  - U0019 is related to U0096, not beneath it;
+  - U0096 and U0025 overlap, with neither beneath the other.
+
+  Section 13 says that these placements "are for the standing council, in section 12". None of them is in the study's `handed-on.jsonl`, which holds only HO-U0096-01 to -03. Each is a finding that the concept does not hold as the list states it, or that it relates to another unit otherwise than the list records. The brief directs the study to hand such findings to the standing council. The record also says of matters 14 and 17 that the dispute "can be closed", which is for the council to decide, not the study. So that the findings reach the council's register, they are entered here. The study's readings are not judged in this entry; for U0482, review 1 has added the other reading to the record as divergent reading (j).
+- **Options:** For each of the nine placements there are two options. One is the study's reading, with the wording that section 12 gives for it. The other is the list's present record, with the judgements of the members set out in the entry's open disagreements (concept-list 222.1, item 9). For U0482 the second option is set out in divergent reading (j), added in review 1: Zech 9:9-10 names no David, no throne and no house of David.
+- **What would settle it:** A decision by the standing council on each placement, by reading the passages named. Each change to the list then goes to the project director for approval.
+

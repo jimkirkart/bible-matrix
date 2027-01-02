@@ -56,3 +56,31 @@ Findings fall under three headings: **plainly wrong** (corrected in the record, 
 
 **Count for U0569:** corrections 1; readings added 1; register entries 1.
 
+---
+
+## U0096. YHWH's anointed king of David's line: "his anointed", the son of David, the Christ
+
+**What was read.** The record (`concepts/U0096/record.md`, 65 entries: 62 passages of the concept, 3 background or related), `notes-s-U0096.md`, `handed-on.jsonl` (HO-U0096-01 to -03), the entry (concept-list 222.1, with its open disagreements), and the 11 queue lines of the study. In the original I read the passages of section 3 where the record's judgements rest: Ps 2; 45:7-8; 72; 89; 110; 132; Gen 49:10-11; 2 Sam 7:12-16; Isa 7:14-16 with 8:3-4, 8, 18 and 9:5-6; Jer 22:24-30; 23:5-6; Ezek 34:23-24; 37:22-25; 44:3; 45:8-9, 22; 46:16-18; Hag 2:23; Zech 3:8; 4:9; 6:11-13; 9:9-10; and the New Testament passages of sections 3 and 5. Of the set-aside passages, I read Ps 105:15; Isa 45:1; Lev 4:3; Dan 9:25-26 and Isa 61:1. I located every quotation of the record in the compact texts or in the CCAT Rahlfs text, and read by hand the places where a quotation differed.
+
+**General judgement.** The study is broad and careful on the wording. It keeps the first hearers' understanding apart from later disclosure (section 1; matter 3, with John 12:16; matter 12). It draws its links from the later text to the earlier and gives both spans. For the direction of Ps 89 and 2 Sam 7 it gives the text's own testimony (Ps 89:20). It marks "citation needed" where a lexicon or the Psalms of Solomon would be needed, and draws nothing from outside Scripture. Its boundary (Saul as background; Cyrus, the patriarchs and the anointed priest excluded) holds on the passages read. There is one weakness of method. The entry handed the study a number of questions that it keeps open, and the study answers most of them with a single reading (section 12). It gives the other reading in some places (Ps 45:7; Ps 110:5; Hab 3:13) and not in others (the Branch; the lowly king; the prince of Ezek 44-46). The brief asks that every divergent reading be shown with its support, so the missing readings are added below. The study also records its findings on placements in the list without handing them on. They are entered in the register.
+
+### Plainly wrong
+
+1. **Ps 45:8 misquoted.** Entry 6 gives «מֵחֲבֵרֶךָ»; the edition reads «מֵחֲבֵרֶיךָ». **Changed** in the record, with a dated note. No queue line carries the word.
+2. **Gen 49:11 quoted in a pointing the edition does not have.** Section 5 (item 21, the link Zech 9:9 → Gen 49:11) and section 12 (matter 3) give «עִירֹה». The edition prints the ketiv «עירה» unpointed, and the record itself quotes it so at entry 1. A link joins the edition's exact words. **Changed** in both places, with a dated note. The link is not among the queued lines, so no queue line is affected.
+3. **Acts 2:36 quoted with a word left out.** Section 12 (matter 4) gives «κύριον καὶ χριστόν». The edition reads «κύριον αὐτὸν καὶ χριστὸν», and the record quotes it correctly at entry 63 and matter 17. **Changed**, with a dated note. No queue line carries this span; the Luke.2.8a line quotes it correctly.
+
+### Left open by the text
+
+1. **Who the Branch of Zechariah is** (added as divergent reading (i)). The record answers "a king still to come, neither Zerubbabel nor Joshua". The entry held the referent open, and the text supports other readings. (b) Zerubbabel: the Branch "shall build the temple of YHWH" (Zech 6:12-13), and Zerubbabel's hands "have founded this house, and his hands shall finish it" (4:9). He is of David's line, and Haggai calls him «עַבְדִּי» (Hag 2:23), the word of Zech 3:8. (c) Joshua: the crown is set on his head and the words are spoken to him (6:11-12). The case against each option is recorded with it.
+2. **Whether the lowly king of Zech 9:9-10 is of David's house** (added as (j)). The record answers "yes". (b) Zechariah's words name no David, no throne and no house. The clause shared with Ps 72:8 shows that the rule has the same extent, not that the king has the same descent. John 12:16 says that even the disciples understood only after the glorification.
+3. **The prince of Ezek 44-46** (added as (k)). The record answers "the Davidic prince, David's heir". (b) He is a civil head of the restored order who is not identified with "my servant David". The same chapters speak of "my princes" in the plural (45:8-9). His inheritance passes to his sons (46:16, 18), whereas 37:25 names one "David my servant their prince for ever". He offers for himself (45:22). The Ezekiel record left the matter undecided (Ezek.ho.14).
+
+### Other findings (register)
+
+1. **rv1-d06-003 (for the list).** Section 12 of the record makes nine findings on where units stand in the list: U0482, U0590, U0157, U0234, U0187, U0322, U0457, U0019 and U0025. None of them is in `handed-on.jsonl`. It also says of two disputes that they "can be closed". These findings are entered so that the council decides them.
+
+**Handed-on matters.** HO-U0096-01 (Zech 6:13, one person or two) is sound and gives both options with their support. It asks for confirmation of the study's judgement rather than leaving the matter open, and the council should read it as an open matter. HO-U0096-02 (Jer 22:30 and the genealogies) is sound. Its third option joins texts that do not name each other, and it says so. HO-U0096-03 (Dan 9:25-26) is sound, and it honestly says that the study did not undertake Dan 9:24-27. I found no queue line that my corrections or added readings make wrong. The lines at Zech.6.9b, Zech.9.9a and Ezek.44.1a add "the concept study's reading" to records that already hold the matter open. Readings (i)-(k) are the other side of those readings, and the re-reading should carry them with the study's.
+
+**Count for U0096:** corrections 3; readings added 3; register entries 1.
+
