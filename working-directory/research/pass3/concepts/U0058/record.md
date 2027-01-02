@@ -88,6 +88,8 @@ The Exodus record keeps the three verbs as one expression (Exod.P3.E35) and leav
 
 I applied the test to every counted passage. All 40 meet it. Four meet it in the "described" form (Exod 13:15; Job 9:4; Zech 7:12; Acts 19:9), and the rest in the "named" form. None fails it.
 
+*Decided in review 3 by d12, 2027-01-02 (rv3-d02-001):* Option 1. Two passages meet T1 in its "described" form as the record states it and were not read. (1) **Isa 48:4** (Isa.48.1a, 48:1-5) «מִדַּעְתִּי כִּי קָשֶׁה אָתָּה»: the adjective of hardness said of the person, in a will set against YHWH's word (48:5, lest they say «עָצְבִּי עָשָׂם»). The two clauses that follow, «וְגִיד בַּרְזֶל עָרְפֶּךָ וּמִצְחֲךָ נְחוּשָׁה», put the neck and the forehead in a figure; the neck is the figure the entry excludes and is recorded with O6, as 2 Chr 36:13's neck is, and the count rests on «קָשֶׁה אָתָּה». (2) **Jer 5:3** (Jer.5.1b, 5:1-9) «חִזְּקוּ פְנֵיהֶם מִסֶּלַע מֵאֲנוּ לָשׁוּב»: the verb of hardening of Exod 4:21 and Ezek 3:7-8 (חזק) without heart or spirit, with a figure of stone, set against turning. The bound of the "described" form, applied alike (decisions-review1-d04, R4; decisions-review2-d07, rule 4): the verb or adjective of hardness said of the person, his spirit or his face, in a will set against YHWH, counts; the stiff neck («קְשֵׁה־עֹרֶף», and the neck in a figure) stays excluded, as the entry states. The count becomes 42 passages, 6 in the described form. Both lie outside Pharaoh and outside the Books, so their belonging rests on the widening handed on in H2, and their concept lines are queued held with H2 (decisions-review2-d08, rule 6(c); decisions-review2-d11, S5). Queue: isaiah and jeremiah, phase "review 3 of the concept studies, decision by d12". Decision: `research/pass3/council/register/decisions-review3-d12.md`.
+
 **The end of the hardened heart, in the text.** The text joins the hardening to its outcome:
 - the sea (Exod 14:17, 28); destruction in war (Deut 2:30; Josh 11:20); the fall (Prov 28:14); wrath (Zech 7:12; Rom 2:5); being brought down until the king knows that God rules (Dan 5:20-21);
 - the rest not entered (Heb 3:18-19);
@@ -371,6 +373,8 @@ Each counted passage was looked up in its book's matrix (prep/matrix.md), the bo
 - **O4.** The heart made strong in courage: Ps 27:14 «חֲזַק וְיַאֲמֵץ לִבֶּךָ»; Ps 31:25; Isa 35:4 «אִמְרוּ לְנִמְהֲרֵי־לֵב חִזְקוּ». The same verbs, in the opposite sense.
 - **O5.** Deut 15:7 «לֹא תְאַמֵּץ אֶת־לְבָבְךָ וְלֹא תִקְפֹּץ אֶת־יָדְךָ מֵאָחִיךָ הָאֶבְיוֹן»: the heart hardened against a poor brother. The object is a man, though the command is YHWH's. It is kept out by the test, and stated here.
 - **O6.** The stiff neck, which the entry excludes:
+
+  - *Added in review 3 by d12, 2027-01-02 (rv3-d02-001):* Isa 48:4 «וְגִיד בַּרְזֶל עָרְפֶּךָ וּמִצְחֲךָ נְחוּשָׁה», the neck and the forehead in a figure, beside «קָשֶׁה אָתָּה», which is counted (section 1).
   - Exod 32:9 «עַם־קְשֵׁה־עֹרֶף»; Deut 10:16 «וְעָרְפְּכֶם לֹא תַקְשׁוּ עוֹד»;
   - 2 Kgs 17:14 «וַיַּקְשׁוּ אֶת־עָרְפָּם»; Jer 7:26; Neh 9:16, 29; Prov 29:1 «מַקְשֶׁה־עֹרֶף»;
   - Acts 7:51 «Σκληροτράχηλοι καὶ ἀπερίτμητοι ⸀καρδίαις».

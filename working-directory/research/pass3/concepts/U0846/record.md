@@ -379,6 +379,8 @@ Handed on as H06, with U0828.H03. Hebrews is dated AD 49-68.
 - **U0828 The Son of Man** (it belongs to). Every counted passage names the title, or is the gloss of a saying that the speech names with it.
   - U0828's record counts the same Gospel passages for the title. The U0828 queue lines link Mark, Matthew and John passages to U0828, among them Matt.17.10a, Matt.17.22a, Matt.26.1a, John.8.28a and John.12.34a.
   - Those passages name the title in their own words, which is what U0828 holds beyond this narrower unit (d05 rule 5), so the two links do not duplicate one another.
+
+  - *Decided in review 3 by d12, 2027-01-02 (rv3-d02-002):* This reads decisions-review2-d05, rule 5 the wrong way round. The rule gives a wording that the narrower entry has as its own (its Name, Original terms or Includes) to the narrower, even where it also matches the broader's name; U0846's Name has the title («δεῖ τὸν υἱὸν τοῦ ἀνθρώπου πολλὰ παθεῖν»). These passages reach U0828 through the containment, and the U0828 lines on Matt.17.10a, John.8.28a and John.12.34a are withdrawn (Matt.17.22a and Matt.26.1a go with U0788). See the U0828 record, section 7.
 - **U0845 Glory and glorification** (it belongs to). Meets this unit in John 12:23-33 and 13:31-32 and Isa 52:13 («ὑψωθήσεται καὶ δοξασθήσεται»). The glorification sayings are U0845's; John 12:23-24 is held (H05).
 - **U0864 The death of the Son on the cross** (it belongs to). The death announced without the title (Matt 16:21) belongs there and not here.
 - **U0560 The sufferings of the Christ and the glory after them.** Holds Luke's announcements and the "Christ must suffer" sayings (Luke 24:26, 46; Acts 3:18; 17:3). The Luke announcements are H01.
