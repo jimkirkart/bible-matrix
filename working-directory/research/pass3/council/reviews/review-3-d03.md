@@ -180,3 +180,55 @@ H1-H11 are sound.
 - H5 is the nearest to a count. John 7:6 is in the entry's Original terms, and T2 names καιρός. But the reading of 7:8-10 (the public going up to the feast) is genuinely open, so holding the passage is right.
 
 **Count for U0564:** corrections 0; readings added 0; register entries 2.
+
+## U0061. Separation from the nations and their practices
+
+**What I read.** I read the entry (concept list 48.1, beneath U0065; Books Leviticus, Ezra, Nehemiah) and the merged records Lev.P3.concept.17, Ezra.concept.12 and Neh.concept.20. I read the study's record (49 passages counted, 7 marked, 15 held at the boundary), its notes, its five handed-on matters (HO-U0061-01 to -05), its 36 queue lines, and the addendum HO-U0060-06 that it added to U0060. I read U0061 together with U0060, which I reviewed first. In the original with their context I read: Exod 23:23-33; 33:12-16; 34:11-16; Lev 18:1-5, 21-30; 19:31; 20:1-6, 22-26; 26:45; Num 23:9; 25:1-2; Deut 7:1-6; 12:29-31; 18:9-14; 20:16-18; 23:4-9; Josh 23:6-13; Judg 2:1-3, 12; 3:5-6; 1 Kgs 3:1; 8:53; 11:1-2; 14:24; 2 Kgs 16:3; 17:7-17, 33; 21:2, 9; 2 Chr 28:3; 33:2, 9; 36:14; Isa 2:6; 52:11; 56:3; Jer 10:2-3; Ezek 5:6-7; 11:12; 20:32; 23:30; Esth 3:8; Mal 2:11; Ezra 4:3; 6:21; 9:1-14; 10:2-19, 44; Neh 1:8; 2:20; 9:2; 10:29-31; 13:1-3, 23-30; Ps 106:34-36. The New Testament passages held under HO-U0061-04. In CCAT, Lev 20:24, 26; Num 23:9; Isa 52:11; and the Esther colophon (10:3l). The matrix and links records of every link named in section 5.
+
+**Checks.** Every Hebrew and Greek span stands in plain.md as quoted (202 quotations). The Ketiv forms are printed as the edition has them. The three Rahlfs quotations stand in CCAT. The links named in section 5 exist with the kinds given, except for the one wording corrected below. Direction is given on the texts' own bases («בְּיַד עֲבָדֶיךָ הַנְּבִיאִים»; «וְנִמְצָא כָּתוּב»; «וָאֹמַר»), and it is left unsettled between Ezra, Nehemiah and Malachi and between Kings and Chronicles, where the ranges touch (decisions-review2-d07 rule 6). The disputed containment beneath U0060 is treated by the list as it stands, with God's act counted in both (d07 rule 1). The facts were counted by analyst. Esther stood at two when it was used, and the study verified it (Esth 3:7; 9:20; 10:2; the colophon) and signed. 1 Kings and 2 Chronicles stood at nine, but A05 had already signed both, so nothing was owed. Both now stand at ten. Every other fact used had ten.
+
+### Plainly wrong (corrected)
+
+1. **C46, Neh 13:23-25 (Neh.13.23a), counted and linked under test (c).** The study's test (c) requires the span to "give the text's own ground", from a list of five, within one passage id. Neh 13:23-25 gives none of them. It names the children's speech, the contending, the curses and the oath «בֵּאלֹהִים». The ground stands only in Neh.13.26a (C47, already held). The study sets aside Gen 24:3, 28:1 and 1 Kgs 3:1 because "no ground is given in the span", and it counts Ezra 10:16-17 and 10:44 with the account for the same reason. So the test was not applied alike (decisions-review2-d07 rule 4). I corrected the record: the passage is counted with the account of 13:23-27, and the figures are now 48 counted and 35 queued. I appended one line to nehemiah/queue.jsonl, phase "review 3 of the concept studies", that withdraws the queued link. The earlier line is not changed.
+2. **Section 5, the kind of 2Kgs.17.7a>P3-L1.** The record quotes it as "charges Israel with the act the law forbids", but the links file reads "forbade". Corrected by a note. No queue line carries it.
+
+Both corrections are marked in the record "Corrected in review 3 by d03, 2027-01-02", with their reasons, and keep the earlier wording.
+
+### Left open by the text (readings added)
+
+None. The open readings (Num 23:9 «לְבָדָד»; Isa 52:11 with 2 Cor 6:17 and Rev 18:4; Esth 3:8; Isa 2:6 «מִקֶּדֶם», «יַשְׂפִּיקוּ»; the placement of Ps 106) are already recorded with their support.
+
+### Other findings (dispute register)
+
+1. **rv3-d03-006.** Test (c) is applied to passages whose ground is not on the study's list of grounds. C41 (Ezra 10:18-19) is counted and linked on the guilt offering, while 10:16-17 and 10:44 in the same account are not. C44 (Neh 10:31) is counted on the Law of 10:30, which is in another verse. C23 (Ezek 23:30) is counted under test (b) with no practice named as the nations', only their idols (compare Judg 2:12, set aside). Whether the list is closed is for the council. It is to be decided alike with the C46 correction.
+2. **rv3-d03-007.** Section 5 omits the held link 1Kgs.8.52a>L0 (1 Kgs 8:53 → Lev 20:26, retyped as a citation with Lev 20:24 in 1Kgs.P3.L.052), although both ends are counted. This is an omission only, and no count turns on it.
+
+### Under the later rules
+
+The study was assigned after the rules of review 2 and applies them expressly (notes, "How the rules of the second review are applied"). The Books are handed on (HO-U0061-02), and the links outside them stand as queued where the passage meets the Description (d07 rule 5). The New Testament passages, which would count only on a widening of the Description, are held with no link (d08 rule 6 (c)). The passages named by the Includes but failing in their own words are marked and get no new link (d08 rule 6 (a)). The open readings are held (d07 rule 3). The one departure I found from d07 rule 4 is corrected at C46. The like cases are in rv3-d03-006.
+
+### The study's handed-on matters
+
+HO-U0061-01 to -05 are sound.
+- HO-01 matches HO-U0060-01 from the other side and gives three options with support.
+- HO-02 rightly offers the alternative of holding the breach reports. It is for jim.
+- HO-03 rightly brings the Includes passages that fail in their own words to the project director.
+- HO-04 states both readings of whether the concept reaches the church, and its holds follow d08 rule 6 (c).
+- HO-05 records the three open readings with evidence on both sides.
+
+HO-U0060-06, added by this analyst to U0060, is also sound. It hands on U0060's Books as d07 rule 5 requires, and it is consistent with rv3-d03-001 (the sea passages in U0060 that widen the Description, which is a separate question from the Books).
+
+**Count for U0061:** corrections 2; readings added 0; register entries 2.
+
+## Counts for all seven studies
+
+| Study | Analyst | Rules applied | Corrections | Readings added | Register entries | Queue lines appended |
+|---|---|---|---|---|---|---|
+| U0060 | A05 | review 1 (later rules apart) | 3 | 1 | 1 (rv3-d03-001) | 0 |
+| U0846 | A09 | review 2 | 0 | 1 | 1 (rv3-d03-002) | 0 |
+| U0119 | A11 | review 2 | 0 | 0 | 0 | 0 |
+| U0108 | A11 | review 1 (later rules apart) | 1 | 0 | 1 (rv3-d03-003) | 0 |
+| U0410 | A16 | review 2 | 0 | 1 | 0 | 0 |
+| U0564 | A10 | review 2 | 0 | 0 | 2 (rv3-d03-004, -005) | 0 |
+| U0061 | A05 | review 2 | 2 | 0 | 2 (rv3-d03-006, -007) | 1 (nehemiah) |
+| **Total** | | | **6** | **3** | **7** | **1** |

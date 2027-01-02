@@ -57,6 +57,7 @@ Basis: N (named) for test (a); D (described) for tests (b) and (c). The span mus
 - 13 are held by a merged record of U0061; 36 are queued (section 13).
 - 7 further passages stay in the record at their place, marked, because the Includes name them or a merged record holds them but their own words do not meet the tests.
 - 15 passages are held at the boundary, with no link: 3 in the Old Testament (Num 23:9; Isa 52:11; Esth 3:8) and 12 in the New Testament.
+- *Corrected in review 3 by d03, 2027-01-02.* The figures above were 49 counted and 36 queued. With C46 moved to the account (see C46), they are 48 counted, 13 held by a merged record and 35 queued.
 
 Each entry gives the passage id, the verses, the test(s), the basis and the status.
 
@@ -173,6 +174,7 @@ Nehemiah (position 39):
 - **C46. Neh.13.23a, Neh 13:25.** Test (c), D; queued.
   - «אִם־תִּתְּנוּ בְנֹתֵיכֶם לִבְנֵיהֶם וְאִם־תִּשְׂאוּ מִבְּנֹתֵיהֶם לִבְנֵיכֶם», with Nehemiah's contending and curses as the condemnation.
   - The Ketiv «אשדודיות עמוניות» in 13:23 lies outside the span.
+  - *Corrected in review 3 by d03, 2027-01-02.* The passage does not meet test (c) in its own words, so it is counted with the account and gets no link of its own. The queued link is withdrawn by an appended line in nehemiah/queue.jsonl. The earlier wording, "Test (c), D; queued", is kept above. Reason: test (c) requires the span to "give the text's own ground", and section 2 lists the grounds (their gods or worship, their abominations, the snare, Israel's holiness, unfaithfulness). Neh.13.23a (13:23-25) gives none of them. 13:24 gives the children's speech, and 13:25 gives the contending, the curses and the oath «בֵּאלֹהִים». The ground stands only in the next passage, Neh.13.26a (C47: «הֶחֱטִיאוּ הַנָּשִׁים הַנָּכְרִיּוֹת», «לִמְעֹל בֵּאלֹהֵינוּ»), and "the span must lie within one passage id" (section 2). The study sets aside Gen 24:3, 28:1 and 1 Kgs 3:1 because "no ground is given in the span" (section 9 D), and it counts Ezra 10:16-17 and 10:44 with the account for the same reason (section 3). Neh 13:23-25 stands with them (decisions-review2-d07 rule 4). The passage is counted with the account of Neh 13:23-27, as Neh 13:28-29 is (notes). The record's count becomes 48 passages counted, 35 of them queued.
 - **C47. Neh.13.26a, Neh 13:26-27.** Test (c), D; held. «גַּם־אוֹתוֹ הֶחֱטִיאוּ הַנָּשִׁים הַנָּכְרִיּוֹת» and «לִמְעֹל בֵּאלֹהֵינוּ לְהֹשִׁיב נָשִׁים נָכְרִיּוֹת».
 - **C48. Neh.13.30a, Neh 13:30.** Test (a), N; held. «וְטִהַרְתִּים מִכָּל־נֵכָר».
 
@@ -226,6 +228,7 @@ All are held links (matrix or `links.jsonl`). Directions are given only where th
 - **Judg 3:6 and Neh 10:31 take up Deut 7:3 and Exod 34:16** (callback and allusion).
 - **Josh 23:12-13 repeats Deut 7:3, Exod 23:33 and Num 33:55** (Josh.23.12a>L0, L1, L2).
 - **2 Kgs 17:8 takes up Lev 20:23** (2Kgs.17.7a>P3-L1 added: "charges Israel with the act the law forbids"). Wording: «וַיֵּלְכוּ בְּחֻקּוֹת הַגּוֹיִם» / «וְלֹא תֵלְכוּ בְּחֻקֹּת הַגּוֹי».
+  - *Corrected in review 3 by d03, 2027-01-02.* The kind of 2Kgs.17.7a>P3-L1 in 2-kings/pass3/links.jsonl reads "charges Israel with the act the law forbade". The quotation above has "forbids" and is kept as it was written. Reason: a record's kind is quoted as the links file gives it.
 - **2 Kgs 16:3 takes up Deut 18:9** (2Kgs.16.3a>L0, allusion). Wording: «כְּתֹעֲבוֹת הַגּוֹיִם» / «כְּתוֹעֲבֹת הַגּוֹיִם».
 - **Ps 106:34 takes up Deut 7:2, 16** (Ps.106.34a>L0, L1). Ps 106 is open at its end and overlaps Deuteronomy in the reference only at its start. The psalm tells the failure to destroy the peoples as past (106:34), which is the basis of the direction.
 - **Overlapping pairs, direction unsettled.**
