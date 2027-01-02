@@ -62,3 +62,5 @@ I took up U0020 after U0014, in the same clone. The coordinator assigned it to m
 ## Summary
 
 254 entries; the words stand in 317 matrix passages, 42 held by the merged records and 275 queued as links. 13 relation lines and 2 boundary lines queued. 4 matters handed on (two placements, two joins). Nearest waiting concept: U0130.
+
+- The study was committed as 186e0175 (record, notes, handed-on, 290 queue lines) after the facts commit 0028db30, and pushed to pass3.
