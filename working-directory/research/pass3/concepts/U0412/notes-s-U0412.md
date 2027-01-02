@@ -65,8 +65,35 @@ Not counted by themselves (observations, with hand-ons where the matter is open)
 - the heavens contrasted as perishing, without a pledge to Israel, David or the Levites (Ps 102:26-29; Isa 51:6; Matt 5:18; 24:35);
 - the pledge formula without creation (Jer 35:19; 1 Kgs 2:4; Num 25:13).
 
-## Progress
+## Stages 2 to 4, and the close
 
-- Stage 1 done; the index check done; notes begun.
-- Stage 2: reading done. The counted passages are in /home/user/scratch/study-07/p412.py.
-- Stages 3 and 4 (record, queue, hand-ons) follow.
+- Stage 1 done (no book's place needed signing). The library index check is done (see above).
+- Stage 2: reading done. The counted passages and spans are in /home/user/scratch/study-07/p412.py (outside the repository): 8 passages, 0 span misses.
+- Stage 3: the record was written in `record.md`, and its quotations were checked against plain.md and the printed Rahlfs, Swete and Apocrypha lines (lxxq412.txt, chk412.py): 130 quotations, 0 misses.
+- Stage 4: 4 concept links were appended (psalms 2, isaiah 2; q412.py), and 7 hand-ons were written to `handed-on.jsonl` (47 quotations, 0 misses). On pull, psalms/queue.jsonl conflicted twice; every line from both sides was kept, and every line parses.
+
+## Decisions taken in the study, and why
+
+- **Ps 89:29-38 is counted and queued.** The entry names Ps 89:30, 37-38 among its places, but no merged record holds it for U0412. By the review's rule, a concept link is queued for every counted passage that no merged record holds. U0025's entry also includes these verses; that is a shared holding, not a reason to leave the link out.
+- **Ps 89:2-5, Isa 54:9-10 and Isa 66:22 are counted by the tests and handed on (H1).** They fall outside the entry's Books field, so the extent is the council's to decide.
+- **No link is queued between Jer 33 and Ps 89.** The books overlap in the order of writing, and the measures differ; I hand this on in H5. The Jeremiah record's "allusion" to Ps 89:37-38 is a connection in prose, not a link.
+- **Jer 33:17-18 is counted by test 1 with 33:20-21.** The merged record holds it under its own passage id.
+- **The condition of Ps 89:31-34 is not made a test.** It is recorded as bearing on H4.
+- **Observations are not counted:**
+  - prayers in the same measure (Ps 72; Ps 102);
+  - the order of creation stated alone (Gen 8:22; Ps 119:89-91; 148:6; Jer 5:22);
+  - the formula without creation (Jer 35:19; 1 Kgs 2:4).
+- **Readings favoured and left open.**
+  - On H7, the reading "Jacob and David" has the nearest support (33:26). All three readings are recorded and none is closed.
+  - On H3, I rest on the Hebrew, as the base text, without a claim on the editions.
+- **No fact was signed.** Psalms, Isaiah and Jeremiah already have ten signatures. Malachi, with 8, is used only as an observation, with no date drawn from it.
+
+## Related waiting concepts
+
+- **U0408** (the new and everlasting covenant) is waiting, with no record. It is the closest: Jer 31:35-37 directly follows 31:31-34, and the merged record Jer.P3.concept.25 names it as "follows and guards: the new covenant". A study of U0408 would read the same verses and would have to say how the pledge of 31:35-37 bears on the new covenant.
+- **U0777** (Israel: God's word has not failed) is waiting. Rom 11:1-2 «μὴ ἀπώσατο ὁ θεὸς τὸν λαὸν αὐτοῦ» answers the question that Jer 31:37 and 33:24-26 answer. No link between them is in the matrix or the queues, and I queued none (not read to a judgment).
+- U0418, U0424, U0425, U0512, U0013 and U0025 already have records.
+
+## Prayer at the close
+
+I prayed in secret at the close, giving thanks that the God who fixed day and night has bound his word to them, and asking that what I have recorded be true to the text and be corrected where it is not.
