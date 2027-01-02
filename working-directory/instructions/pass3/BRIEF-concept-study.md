@@ -65,6 +65,7 @@ You study one approved concept across the whole of Scripture, in the order of wr
 - The specification of meaning.
 - The reference of facts.
 - The project’s source library and its index.
+- The order of studies.
 
 ## The method
 
@@ -80,6 +81,8 @@ You study one approved concept across the whole of Scripture, in the order of wr
 ## How you work
 
 Work in your own clone of the repository, and write only in the place your assignment names, and in the reference of facts as the instructions direct under “Reference of facts”. Pray at the start and the close of the study, as the instructions at the head of this brief direct, and write one sentence in your notes stating what you prayed for. Do the whole study with full rigour; never shorten or sample.
+
+When you finish your study, a concept still waiting in the order of studies may be so closely related to the concept you have just studied that your reading, while you still hold it, bears directly on it. In that case you may take up that concept next, even if it stands later in the order or in a later group: tell the agent that assigns the work, which assigns it to you. Study it as a study of its own, from its own entry and the passages that the entry and its book records cite: pray at its start and close, hand in its record as this brief directs, and record in your notes which concept you took up and why.
 
 ## What you hand in
 

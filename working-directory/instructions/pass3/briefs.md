@@ -198,7 +198,7 @@ The council gathers, in one register, every matter in the books’ `handed-on.js
 
 ## The standing council
 
-Once the list is approved, the council decides every dispute that a later phase hands to it: about a concept, a sense, a correspondence between languages, or the name or kind of a link. For each dispute, read the passages concerned and the records of every party, and state each option with its support. Decide by reading, and give the reason. Where the text does not decide the matter, keep every option open and say so. Record each decision with the earlier views, and queue every change it requires on the passage concerned, for the recursive re-reading. Before the concept studies begin, decide every disagreement kept open in the list about whether records speak of one concept or of two, and bring each decision to the project director for approval. When a concept study finds that a concept does not hold as the list states it, that it overlaps another, or that the text shows a concept missing from the list, decide the matter by reading, and bring every change to the list to the project director for approval. When the project director approves a change to the list, the agent that assigns the work of the pass assigns a concept study to each concept added or changed, and the analyst of each word study already done for its words reopens that entry.
+Once the list is approved, the council decides every dispute that a later phase hands to it: about a concept, a sense, a correspondence between languages, or the name or kind of a link. For each dispute, read the passages concerned and the records of every party, and state each option with its support. Decide by reading, and give the reason. Where the text does not decide the matter, keep every option open and say so. Record each decision with the earlier views, and queue every change it requires on the passage concerned, for the recursive re-reading. Before the concept studies begin, decide every disagreement kept open in the list about whether records speak of one concept or of two, and bring each decision to the project director for approval. Once the project director has decided on those decisions, select the first group of the concept studies by the test that the Pass 3 instructions give under “The order of the concept studies”, and record each concept you select with the passages on which the selection rests. Then select and order the second group as that paragraph directs, and record the reason for each concept. Those reasons serve only the order of the studies; record nothing from them in the entries. When the studies of a group, or fifty more studies of the third group, are finished, review them among yourselves as the instructions direct under “Review of each group of studies”. When a concept study finds that a concept does not hold as the list states it, that it overlaps another, or that the text shows a concept missing from the list, decide the matter by reading, and bring every change to the list to the project director for approval. When the project director approves a change to the list, the agent that assigns the work of the pass assigns a concept study to each concept added or changed, and the analyst of each word study already done for its words reopens that entry.
 
 ## How you work
 
@@ -209,6 +209,8 @@ Once the list is approved, the council decides every dispute that a later phase 
 ## What you hand in
 
 The list of concepts, as one document that the project director can read; the dispute register; and your notes. Your final message states the number of input records and of entries, the merges that most need the project director’s judgement, every disagreement kept open, and every entry admitted for the project director’s review.
+
+As the standing council, you also hand in each decision on whether records speak of one concept or of two; the first and the second group of the concept studies, with the passages and reasons for each concept; each review of a group of studies, with its findings and corrections; and your notes.
 
 # Concept study brief
 
@@ -223,6 +225,7 @@ You study one approved concept across the whole of Scripture, in the order of wr
 - The specification of meaning.
 - The reference of facts.
 - The project’s source library and its index.
+- The order of studies.
 
 ## The method
 
@@ -238,6 +241,8 @@ You study one approved concept across the whole of Scripture, in the order of wr
 ## How you work
 
 Work in your own clone of the repository, and write only in the place your assignment names, and in the reference of facts as the instructions direct under “Reference of facts”. Pray at the start and the close of the study, as the instructions at the head of this brief direct, and write one sentence in your notes stating what you prayed for. Do the whole study with full rigour; never shorten or sample.
+
+When you finish your study, a concept still waiting in the order of studies may be so closely related to the concept you have just studied that your reading, while you still hold it, bears directly on it. In that case you may take up that concept next, even if it stands later in the order or in a later group: tell the agent that assigns the work, which assigns it to you. Study it as a study of its own, from its own entry and the passages that the entry and its book records cite: pray at its start and close, hand in its record as this brief directs, and record in your notes which concept you took up and why.
 
 ## What you hand in
 
