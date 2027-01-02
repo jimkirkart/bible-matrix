@@ -233,3 +233,80 @@ Reason: Jude 20-21 is read as one of three participles of the command to keep on
 Dependence: strong.
 On: U0565 (The Son of God: the Father and the Son); U0580 (Eternal life).
 Reason: What is confessed is that Jesus is the Son of God, and whoever confesses the Son has the Father also (1 John 2:23; 4:15; 5:5), so the entry, which names U0565 as related, cannot be read without it; having the Son is having life (5:11-13).
+
+### U0629. Origin and belonging: being of God, of the truth, of the world, of the devil
+
+Dependence: partial.
+On: U0640 (The truth, and the lie).
+Reason: Being "of the truth" (1 John 2:21; 3:19) is one of the origins the entry names and is read through U0640; being of God or of the devil, shown by what one does, is read in the letter.
+
+### U0632. Boldness before him
+
+Dependence: partial.
+On: U0217 (The judgement of God, and of Christ, according to works).
+Reason: One of the four places is boldness in the day of judgement (1 John 4:17), which is read through U0217; boldness at his coming and in asking (2:28; 3:21; 5:14) is read without it.
+
+### U0633. Judgment left to the Lord
+
+Dependence: strong.
+On: U0217 (The judgement of God, and of Christ, according to works); U0166 (Vengeance belongs to YHWH: his judging and repaying).
+Reason: The concept is the rebuke left to the Lord, "who himself executes judgment on all" (Jude 9, 15); the list places it beneath U0217, and the entry names Heb 10:30 ("Vengeance is mine"), U0166's word, as related.
+
+### U0634. Judgment written of beforehand
+
+Dependence: strong.
+On: U0217 (The judgement of God, and of Christ, according to works).
+Reason: The condemnation written of long ago is proved by God's past judgements and by Enoch's word of the Lord coming to judge (Jude 4-7, 14-15), and the list places the unit beneath U0217 by agreement of both members.
+
+### U0635. The angels who sinned, kept for judgment
+
+Dependence: partial.
+On: U0217 (The judgement of God, and of Christ, according to works); U0590 (Christ seated at the right hand of God, exalted above every power).
+Reason: The angels are kept for the judgement of the great day (Jude 6; 2 Pet 2:4), and the list places them beneath U0217; whether they are the spirits in prison of 1 Pet 3:19-20, held in U0590, is an observation for the study; the example itself is read as Jude and 2 Peter tell it.
+
+### U0637. Darkness kept for ever
+
+Dependence: partial.
+On: U0217 (The judgement of God, and of Christ, according to works).
+Reason: The gloom kept for the ungodly is the end of God's judgement, and the list records the unit beneath U0217; the image of the wandering stars and the gloom (Jude 13, 6) is read in the letter.
+
+### U0638. Overcoming and conquering
+
+Dependence: partial.
+On: U0590 (Christ seated at the right hand of God, exalted above every power); U0580 (Eternal life).
+Reason: The conqueror's reward is modelled on Christ's conquering and sitting down with his Father on his throne (Rev 3:21), and the promised reward is the life of U0580, into which the tree and water of life are joined (Rev 2:7; 21:6-7); overcoming the evil one and the world by faith (1 John 2:13-14; 5:4-5) is read without them.
+
+### U0639. The defeat of the devil and the freeing from the fear of death
+
+Dependence: strong.
+On: U0628 (The sons whom the Son brings to glory: his brothers and the house of God); U0565 (The Son of God: the Father and the Son).
+Reason: Heb 2:14-15 begins "since then the children share in flesh and blood", continuing the children and brothers of 2:10-13, which is U0628's passage, and the list places the unit beneath U0565 (with 1 John 3:8, "the Son of God was manifested").
+
+### U0641. Walking in the truth
+
+Dependence: strong.
+On: U0640 (The truth, and the lie).
+Reason: The concept is conduct ordered by the truth (2 John 4; 3 John 3-4), and the list records it beneath U0640; what the walk is "in" cannot be read apart from that concept; the relation to U0371 (1 John 1:6-7) is also recorded.
+
+### U0642. Fellow workers for the truth
+
+Dependence: partial.
+On: U0640 (The truth, and the lie).
+Reason: The list records it beneath U0640, and the work shared is "for the truth" (3 John 8); its centre, sharing in the work of those sent by supporting them, is read through U0643 and U0809, which are not of the first group.
+
+### U0643. Receiving those who go out, and partnership in their work
+
+Dependence: none.
+Reason: The rule that the host shares in the work of the one received (2 John 10-11; 3 John 5-10) is read in the two letters, and its relations are not of the first group.
+
+### U0037. The messenger of YHWH, and the seeing of God
+
+Dependence: strong.
+On: U0036 (YHWH with his people and his chosen servant: "I will be with you"); U0027 (God's oath: "By myself have I sworn"); U0013 (The covenant: YHWH binds himself by covenant).
+Reason: The list places it beneath U0036, and its central passages are the messenger's words in God's first person, which are first-group words: "By myself have I sworn, says YHWH" (Gen 22:16), "I am the God of Bethel" (31:13) and "I will never break my covenant with you" (Judg 2:1); whoever is judged to speak, these passages cannot be read without those concepts.
+
+### U0490. The one sent by YHWH of hosts
+
+Dependence: strong.
+On: U0039 (YHWH dwelling in the midst of his people); U0413 (The covenant formula); U0458 (YHWH chooses Jerusalem again); U0054 (Knowing YHWH by his acts: "you shall know that I am YHWH").
+Reason: Its refrain, «וִידַעְתֶּם כִּי־יְהוָה צְבָאוֹת שְׁלָחָנִי», "and you shall know that YHWH of hosts has sent me" (Zech 2:13, 15; 4:9; 6:15), has the form of U0054's refrain, and Zech 2:14-16 joins the sending to «וְשָׁכַנְתִּי בְתוֹכֵךְ», "and I will dwell in your midst", «וְהָיוּ לִי לְעָם», "and they shall be to me a people", and «וּבָחַר עוֹד בִּירוּשָׁלִָם», "and he will choose Jerusalem again", the passages of U0039, U0413 and U0458.
