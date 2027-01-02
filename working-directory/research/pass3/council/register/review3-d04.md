@@ -100,3 +100,28 @@ Member d04 of the standing council, 2027-01-02. Review: `../reviews/review-3-d04
 ### rv3-d04-008. Withdrawn
 
 This number was first given to a matter on the signatures of U0634 (2 Chronicles, Luke and Acts; Amos, Hosea and Zechariah). It rested on a wrong reading of the list of analysts by d04's counting script: the row of A15 names s-U0535 and s-U0096 only to say that they belong elsewhere. Counted by the list as it stood at each signing, the study's counts are right. The effect of the later correction of the list (08:48) is covered by decisions-review2-d07 and d04 R7 and needs no entry. The number is not reused.
+
+---
+
+### rv3-d04-009. U0065: 2 Tim 2:21 linked, where the man cleanses himself and the entry excludes "self-sanctification apart from YHWH's act"
+
+- **Study:** U0065 (record C43, R04; queue line on 2Tim.2.20a, phase "concept study U0065").
+- **Passages:** 2 Tim 2:20-21; the entry's Excludes ("holiness as a human achievement apart from God's sanctifying"; "self-sanctification apart from YHWH's act").
+- **Matter.** The verse reads «ἐὰν οὖν τις ἐκκαθάρῃ ἑαυτὸν ἀπὸ τούτων, ἔσται σκεῦος εἰς τιμήν, ἡγιασμένον, ⸀εὔχρηστον τῷ δεσπότῃ». The cleansing is the man's own act, and «ἡγιασμένον» is passive with no agent named. The study counts the passage under test (a) and queues a link as standing. It weighed the Excludes and judged that the verse "joins the cleansing to being made fit for the master, so it is not read as apart from him". The words name no act of God.
+- **Options.**
+  1. *The link stands.* Support: test (a) does not need God's act in the same verse, only the call to holiness as a standing conduct; «εὔχρηστον τῷ δεσπότῃ» sets the vessel toward its master; the Excludes is aimed at holiness "apart from" God's act, which the verse does not assert.
+  2. *The link is held until the reach of the Excludes is decided.* Support: the only act stated is the man's «ἐκκαθάρῃ ἑαυτὸν», and the passive «ἡγιασμένον» follows from it in the sentence. Whether that is "self-sanctification apart from YHWH's act" is a question of the entry's bound, and a link resting on an open bound is held (decisions-review2-d07 rule 5, with d08 6(c)-(d)).
+- **What would settle it.** The council's reading of the Excludes: whether it removes passages where the people's own act is the only act stated, or only passages that set holiness against God's act.
+
+---
+
+### rv3-d04-010. U0065: "the sanctified" as a name (Acts 20:32; 26:18) counted for God's act, while "the holy ones" wait as titles
+
+- **Study:** U0065 (record section 2, the note after the tests; C40, C41; B02; queue lines on Acts.20.32a and Acts.26.16a).
+- **Passages:** Acts 20:32 «ἐν τοῖς ἡγιασμένοις πᾶσιν»; Acts 26:18 «ἐν τοῖς ἡγιασμένοις πίστει τῇ εἰς ἐμέ»; 1 Cor 1:2 «⸂ἡγιασμένοις ἐν Χριστῷ Ἰησοῦ»; Jude 3 «τοῖς ἁγίοις»; Rom 1:7 «κλητοῖς ἁγίοις».
+- **Matter.** The study holds the titles "holy ones", "saints" and "holy people", where no call and no act of God stands in their own words (B02; by D01-12 the possession is U0128's). It counts the substantive perfect passive participle «οἱ ἡγιασμένοι» under test (b), as God's act with the agent unnamed, alike with 1 Cor 1:2, which the Includes names. The U0064 record lists Acts 20:32 among "the people called holy ones ... without the relation to YHWH stated". In Acts 20:32 the participle names the company in which the inheritance is given. In Acts 26:18 it stands with «πίστει τῇ εἰς ἐμέ».
+- **Options.**
+  1. *Both links stand.* Support: test (b) names the passive of ἁγιάζω with the agent unnamed; the verb, unlike the adjective, states an act done to them; 1 Cor 1:2 is named in the Includes in the same form.
+  2. *Acts 20:32 waits with the titles; Acts 26:18 stands.* Support: in 20:32 the participle serves as a name of the people («ἐν τοῖς ... πᾶσιν»), as «τοῖς ἁγίοις» does; in 26:18 the means is stated («πίστει»), which makes the act plain. Like passages go alike (decisions-review2-d07 rule 3; d04 R4).
+  3. *Both wait with the titles (HO-U0065-02).* Support: the line between U0128's possession and U0065's act is the open matter the study itself hands on; both passages sit on it.
+- **What would settle it.** The decision on HO-U0065-02 (the line between U0128 and U0065), stated so as to say whether a passive participle used as a name of the people is a title or an act.

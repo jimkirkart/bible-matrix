@@ -215,3 +215,84 @@ None. The readings the text leaves open (D1-D13) are recorded, with support from
 **Count for U0634:** corrections 1; readings added 0; register entries 1 (rv3-d04-007; rv3-d04-008 withdrawn).
 
 ---
+
+## U0065. "Ye shall be holy; for I am holy": the holiness of God's people
+
+**Rules in force.** Record, notes, handed-on matters and 11 queue lines were committed at 09:26 on 2027-01-02 (aabcda61), after the decisions of review 2. The notes say the analyst (A05) read them, and the record applies d02, d05 rules 3 and 5, d07 rule 7 and d08 rules 6 and 7. It is judged by the rules of review 2, with decisions-review2-d07 governing where they differ.
+
+**What was read.**
+- Entry 48, with its note at 28.4, including:
+  - the Includes, the Excludes and "near it and outside it";
+  - D01-11 and D01-12;
+  - the thirteen open matters.
+- Record (273 lines), notes, and handed-on HO-U0065-01 to 09.
+- In the original:
+  - Exod 19:5-6; 22:30;
+  - Deut 28:9;
+  - 1 Cor 5:13;
+  - Acts 20:32; 26:18;
+  - 1 Tim 2:9-15;
+  - 2 Tim 2:20-21;
+  - Jude 3, 20.
+- Every span of the table of 43 counted passages, checked by script against the cited verses.
+- Every «» quotation, checked in the compact text (NT with marks, including a mark standing just before a quotation's first word).
+- The Rahlfs quotations of Lev 11:44-45; 19:2; 20:7, 26; Isa 8:13; Ezek 37:28, checked in CCAT.
+- The 11 queue lines of the phase.
+- The Exodus matrix at Exod.22.30a.
+- The reference of facts for the 14 books used, with the list of analysts as it stood at 09:07.
+
+**General judgement.** An exact and well-ordered study. Its three tests are stated and applied with care:
+- the line of test (a) against consecration for one day (E01);
+- God's act against Moses' act (E04);
+- the entry's exclusions, tested alike and recorded without moving the entry (E05).
+
+It waits every passage whose count rests on an open matter (B01-B11). Every Hebrew span and every Rahlfs quotation stands as quoted. The facts were counted and signed rightly, and the ranges and the absence of direction between overlapping books are stated. Its one inconsistency is at Exod 22:30.
+
+### Plainly wrong (corrected)
+
+1. **Exod 22:30 linked, while Exod 19:6 and the titles joined to a call wait (C01; queue line on Exod.22.30a).**
+   - «וְאַנְשֵׁי־קֹדֶשׁ תִּהְיוּן לִי» has the form of Exod 19:6 «וְאַתֶּם תִּהְיוּ־לִי ... וְגוֹי קָדוֹשׁ», and the matrix links it back to 19:6 as a callback.
+   - The record holds 19:6 because «תִּהְיוּ־לִי» "does not decide" between title and charge. It holds with 19:6 the titles that join a call in their own words (Deut 28:9 and others), under d05 rule 3.
+   - Exod 22:30 is the same case, and it was linked as standing.
+   
+   **Changed:** a note at C01 and in section 13; a hold line in `exodus/queue.jsonl` (d05 rule 3; decisions-review2-d07 rule 3; d04 R4).
+2. **Greek quoted without its marks (M08-M10, section 12.6, note on C43).** 1 Cor 5:13 is «⸀ἐξάρατε ...», and 2 Tim 2:21 is «⸀εὔχρηστον τῷ δεσπότῃ». The record says it keeps the marks, and decisions-review1-d10 rule 9 asks for them. **Changed:** a note at M08-M10. The handed-on line is left unchanged, and no queue line carries the words.
+
+### Left open by the text (readings added)
+
+1. **1 Tim 2:15, the subject of «μείνωσιν» (R10).** Either the women (from "the woman" of 2:14 and the women of 2:9-10) or the children implied in «τεκνογονίας». The count at C42 stands in either reading.
+
+### Other findings (register)
+
+- **rv3-d04-009.** 2 Tim 2:21 is linked as standing. The only act stated is the man's own cleansing, and the entry excludes "self-sanctification apart from YHWH's act".
+- **rv3-d04-010.** The substantive «οἱ ἡγιασμένοι» (Acts 20:32; 26:18) is counted as God's act, while "the holy ones" wait as titles.
+
+**Handed-on matters.** HO-U0065-01 to 09 are sound. Each gives the passages, the options with their support from the wording, the study's reading or "open", and what would settle it. None closes a matter of the list.
+- HO-U0065-02 should now be read as holding Exod 22:30 as well (corrected above).
+- HO-U0065-07 quotes 1 Cor 5:13 without its mark (noted in the record).
+
+**Under the later rules.** The study was written under them; nothing further would change.
+
+**Count for U0065:** corrections 2; readings added 1; register entries 2.
+
+---
+
+## Totals
+
+| Study | Corrections | Readings added | Register entries |
+|---|---|---|---|
+| U0509 | 2 | 1 | 1 (rv3-d04-001) |
+| U0845 | 1 | 1 | 2 (rv3-d04-002, -003) |
+| U0174 | 1 | 1 | 2 (rv3-d04-004 for the list, -005) |
+| U0114 | 4 | 0 | 1 (rv3-d04-006) |
+| U0412 | 3 | 1 | 0 |
+| U0634 | 1 | 0 | 1 (rv3-d04-007; -008 withdrawn) |
+| U0065 | 2 | 1 | 2 (rv3-d04-009, -010) |
+| **All** | **14** | **5** | **9** |
+
+**The most serious finding.** In three studies, concept links were queued as standing where the study's own handed-on matter or hold left open the reading or bound they rest on:
+- U0509: Zeph 1:12; Ezek 8:12; 9:9, with item 1.
+- U0114: Amos 8:5, with H7.
+- U0065: Exod 22:30, beside the held Exod 19:6.
+
+These were corrected to holds under decisions-review2-d07 rule 3 and d05 rule 3. The same pattern, where the case is not plain, is in the register (rv3-d04-002 for U0845, rv3-d04-007 for U0634, rv3-d04-009 and -010 for U0065).
