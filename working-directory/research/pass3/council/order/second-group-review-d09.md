@@ -263,3 +263,138 @@ Member's judgement: strong.
 Review: confirmed.
 Rank: 1.
 Reason: It stands directly beneath U0353 [agreed], and its central passage is the word of the one on the throne, «Ἰδοὺ καινὰ ποιῶ πάντα ... ἐγὼ τὸ Ἄλφα καὶ τὸ Ὦ» (Rev 21:5-6), the self-naming of U0920.
+
+### U0753. Ye are bought with a price (ἠγοράσθητε γὰρ τιμῆς)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The concept is the purchase itself (1 Cor 6:20; 7:23, with ἀπολύτρωσις in 1:30 and 2 Pet 2:1), whose price these verses do not name; it cannot be read without the ransom and redemption of U0606 and the price that U0366 names from 1 Pet 1:18-19, but its placement is beneath U0752, not of the first group.
+
+### U0755. The last enemy to be brought to nothing is death (ἔσχατος ἐχθρὸς καταργεῖται ὁ θάνατος)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: Its name verse, 1 Cor 15:26, stands inside the reign «ἄχρι οὗ θῇ πάντας τοὺς ἐχθροὺς ὑπὸ τοὺς πόδας αὐτοῦ» (15:25-27, Ps 110:1; 8:7), the enemies made his footstool that U0590 describes; the entry has no placement and U0590 does not list 1 Cor 15, so rank 2.
+
+### U0756. The Lord's supper (κυριακὸν δεῖπνον): the sharing in the blood and body of Christ, and the new covenant in his blood
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The supper stands on the word over the cup, «ἡ καινὴ διαθήκη ἐστὶν ἐν τῷ ἐμῷ αἵματι» (1 Cor 11:25), at which the council recorded its overlap with U0606's blood of the covenant "given in the cup" (d07, question 6), and on the proclaiming of the Lord's death (11:26); the entry has no placement, so rank 2.
+
+### U0758. The mystery (μυστήριον) hidden from the ages and now made known
+
+Member's judgement: strong.
+Review: partial.
+Reason: The entry has no placement above it, and its relations to U0584 and U0576 are recorded as relations (d09, sections 9-10; d08), with U0849 left open; the mystery hidden and now made known is read from its own passages (1 Cor 2:7; Eph 3:3-10; Col 1:26-27), and Rom 11:25 (U0777) and 1 Tim 3:16 are two of its many contents.
+
+### U0759. "Ye are Christ's; and Christ is God's" (ὑμεῖς δὲ Χριστοῦ, Χριστὸς δὲ θεοῦ); "that God may be all in all" (ἵνα ᾖ ὁ θεὸς πάντα ἐν πᾶσιν)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The ordered belonging ends in the Son's subjection «τῷ ὑποτάξαντι αὐτῷ τὰ πάντα, ἵνα ᾖ ὁ θεὸς πάντα ἐν πᾶσιν» (1 Cor 15:28), after the putting of all things under his feet (Ps 110:1; 8:7), and «Χριστὸς δὲ θεοῦ» (3:23) and «κεφαλὴ δὲ τοῦ Χριστοῦ ὁ θεός» (11:3) cannot be read without the Father and the Son of U0565; the entry has no placement, so rank 2.
+
+### U0762. Always bearing about in the body the dying of Jesus, that the life also of Jesus might be made manifest (τὴν νέκρωσιν τοῦ Ἰησοῦ ... ἵνα καὶ ἡ ζωὴ τοῦ Ἰησοῦ ... φανερωθῇ); God who raises the dead
+
+Member's judgement: strong.
+Review: partial.
+Reason: The entry excludes Christ's death for all (U0606) as "its ground but a different idea", and its centre, the dying and the life of Jesus carried in the apostles' bodies (2 Cor 4:10-11), is read from its own passages; 2 Cor 4:7 and 13:4, which U0748 holds, frame it, and U0429 does not hold 2 Cor 1:9.
+
+### U0763. The Lord is that Spirit (ὁ δὲ κύριος τὸ πνεῦμά ἐστιν); where the Spirit of the Lord is, there is liberty
+
+Member's judgement: partial.
+Review: partial.
+Reason: The centre, «ὁ δὲ κύριος τὸ πνεῦμά ἐστιν» (2 Cor 3:17), is read within U0408, beneath which it stands, and the entry refuses any definition beyond the text's two phrases; the identity of "the Lord" of 3:16 (Exod 34:34) touches U0739 only as an open question.
+
+### U0764. Beholding with unveiled face the glory of the Lord, we are being changed into the same image (ἀνακεκαλυμμένῳ προσώπῳ τὴν δόξαν κυρίου κατοπτριζόμενοι τὴν αὐτὴν εἰκόνα μεταμορφούμεθα)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The concept is built on the contrast with the ministry "engraved in letters on stones" and the glory on Moses' face at the renewal of the covenant (2 Cor 3:7-13; Exod 34:29-35), which cannot be read without the ten words (U0135) and the Horeb covenant (U0921), and it ends in Christ «εἰκὼν τοῦ θεοῦ» (4:4-6), the idea of U0815; its placement is beneath U0408, so rank 2.
+
+### U0765. Reconciliation (καταλλαγή): God reconciling the world to himself in Christ; reconciled to God through the death of his Son, having made peace through the blood of his cross
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The name itself gives the means, "through the death of his Son ... through the blood of his cross" (Rom 5:10; Col 1:20), which is U0606's giving of himself; the council kept the two as separate, related concepts (d09, section 45), which is a relation and not a placement, and the placements are beneath U0672 and U0792, so rank 2.
+
+### U0766. He hath made him to be sin for us, who knew no sin; that we might be made the righteousness of God in him (τὸν μὴ γνόντα ἁμαρτίαν ὑπὲρ ἡμῶν ἁμαρτίαν ἐποίησεν, ἵνα ἡμεῖς γενώμεθα δικαιοσύνη θεοῦ ἐν αὐτῷ)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The one verse, «τὸν μὴ γνόντα ἁμαρτίαν ὑπὲρ ἡμῶν ἁμαρτίαν ἐποίησεν» (2 Cor 5:21), is Christ given on our behalf, the idea of U0606 at 2 Cor 5:14-15, 21, and cannot be read without it; it stands beneath U0765, so rank 2.
+
+### U0769. The church joined to Christ as to one husband and presented to him holy
+
+Member's judgement: strong.
+Review: partial.
+Reason: U0305 itself records that the New Testament's bride (Eph 5:25-32) "is not linked from Hosea in the matrix and is not added", and this entry's frame is Gen 2:24 and its placement beneath U0758; Christ's giving of himself for the church (Eph 5:25, U0606) grounds the presenting, and «θεοῦ ζήλῳ» (2 Cor 11:2) touches U0162, but the union as of wife to one husband is read from the two letters.
+
+### U0771. The righteousness of God (δικαιοσύνη θεοῦ) revealed in the gospel
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The description states God's righteousness "shown now in Christ's death", and its central passage, Rom 3:21-26 («διὰ τῆς ἀπολυτρώσεως τῆς ἐν Χριστῷ Ἰησοῦ ... ἐν τῷ αὐτοῦ αἵματι»), cannot be read without the redemption in his blood that U0606 and U0366 state; neither holds Rom 3, and the placement beneath U0738 is one member's, so rank 2.
+
+### U0776. Children of God unblemished (ἄμωμα) in the midst of a generation crooked and perverted (τέκνα θεοῦ ἄμωμα μέσον γενεᾶς σκολιᾶς καὶ διεστραμμένης)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The entry's Includes names first "the reversal of Deut 32:5", and Deut 32:5-6, the children who are not his of the Father who made them, is a passage of U0156, so the entry cannot be read without it; it is decided beneath U0694 (d09, section 7), so rank 2.
+
+### U0784. There is no power but of God (οὐ γὰρ ἔστιν ἐξουσία εἰ μὴ ὑπὸ θεοῦ)
+
+Member's judgement: strong.
+Review: partial.
+Reason: The concept is decided beneath U0586, subjection in the orders God has set (d09, section 29), and its centre is the believers' subjection for conscience' sake (Rom 13:1-7); the appointment of the authorities by God states U0093's idea, but Rom 13 takes up none of U0093's passages and its «ἔκδικος» (13:4) is read after 12:19 as a strand.
+
+### U0786. Out of Egypt have I called my son (Ἐξ Αἰγύπτου ἐκάλεσα τὸν υἱόν μου): Jesus as Israel
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: It stands directly beneath U0565 [recorded: g10:E37], and its name, «Ἐξ Αἰγύπτου ἐκάλεσα τὸν υἱόν μου» (Matt 2:15), is Hos 11:1, which U0156 holds in its name field.
+
+### U0787. My servant (ὁ παῖς μου), who took our weaknesses and will proclaim justice to the nations
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The central citation (Matt 12:18, Isa 42:1) is God's word of his chosen servant, carried in the words of the baptism voice, «ὁ ἀγαπητός μου εἰς ὃν εὐδόκησεν ἡ ψυχή μου», which the entry includes and U0712 names with Isa 42:1; its placements are beneath U0559 and U0365 (disputed), so rank 2.
+
+### U0788. The Son of Man is handed over (ὁ υἱὸς τοῦ ἀνθρώπου παραδίδοται); handing over (παραδίδωμι)
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: It stands directly beneath U0828 [recorded: g10:E39], whose name includes the Son of Man "handed over", and «ὁ υἱὸς τοῦ ἀνθρώπου παραδίδοται» is that concept's saying.
+
+### U0792. All things (τὰ πάντα) in Christ: the firstborn of every creature, in whom all things are summed up
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: Its central passage opens «ὅς ἐστιν εἰκὼν τοῦ θεοῦ τοῦ ἀοράτου, πρωτότοκος πάσης κτίσεως, ὅτι ἐν αὐτῷ ἐκτίσθη τὰ πάντα» (Col 1:15-16), the name verse of U0815 and the grounding in creation that U0815 includes. (U0590 stands beneath this concept, Contains, so that relation does not count for it.)
+
+### U0793. All the fullness (πᾶν τὸ πλήρωμα) dwelling in him bodily, and you filled in him
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The centre, «ἐν αὐτῷ κατοικεῖ πᾶν τὸ πλήρωμα τῆς θεότητος σωματικῶς» (Col 2:9, with 1:19 in the hymn that opens at 1:15), is the idea of U0815, that all that God is is seen and present in the Son; U0815 does not hold Col 2:9, and the placement is beneath U0792, so rank 2.
+
+### U0794. The rulers and authorities (αἱ ἀρχαὶ καὶ αἱ ἐξουσίαι): created in Christ, under him, disarmed at the cross, and stood against
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The powers are defined in the name by their place toward Christ, created in him (Col 1:16, which U0815 includes), under him «ὑπεράνω πάσης ἀρχῆς καὶ ἐξουσίας» (Eph 1:21, within U0590's Eph 1:20-22) and disarmed at the cross (Col 2:15); the placement is beneath U0792, so rank 2.
