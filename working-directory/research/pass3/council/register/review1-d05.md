@@ -36,3 +36,23 @@ Review: `../reviews/review-1-d05.md`. Date: 2027-01-02.
   1. *Leave them uncounted (the study).* Support: they retell Exod 13:21-22 without adding to it; the brief counts passages that show the concept, and a retelling may be held with its source.
   2. *Count them as described, with a concept link queued on Neh 9:12 and 9:19.* Support: «לֹא עֲזַבְתָּם» with «לֹא־סָר» is the concept's own pair of not leaving and not withdrawing (Exod 13:22 «לֹא־יָמִישׁ»); the study counts Isa 63:9-14, which takes up the same events in the same way.
 - **What would settle it.** A decision of the standing council on how retellings of the wilderness presence are counted, applied alike to Neh 9, Ps 78:14, Ps 105:39 and Ps 99:7.
+
+### rv1-d05-004. U0053: three verses of spurning or profaning not read at the boundary
+
+- **Study.** U0053, Profaning and sanctifying YHWH's holy name (`research/pass3/concepts/U0053/record.md`, section 2a).
+- **Passages.** Ezek 22:16 «וְנִחַלְתְּ בָּךְ לְעֵינֵי גוֹיִם וְיָדַעַתְּ כִּי־אֲנִי יְהוָה» (Greek «καὶ κατακληρονομήσω ἐν σοὶ κατ’ ὀφθαλμοὺς τῶν ἐθνῶν»); Isa 1:4 «נִאֲצוּ אֶת־קְדוֹשׁ יִשְׂרָאֵל»; 2 Sam 12:14 «נִאֵץ נִאַצְתָּ אֶת־אֹיְבֵי יְהוָה».
+- **Matter.** Section 2a lists what was read and not counted, but none of these three stands there or in the notes. Ezek 22:16 has the niphal of חלל "before the eyes of the nations" and "you shall know that I am YHWH", the frame of Ezek 20:9, 41; 36:23, though the one profaned is the city (as the Hebrew is pointed), and the Greek reads another verb. Isa 1:4 and 2 Sam 12:14 have נאץ, the verb the study counts with the name at Ps 74:10, 18 and Isa 52:5, with YHWH or "the Holy One of Israel" as object and without the name, the class the study sets aside at Num 14:11, 23 and Deut 31:20.
+- **Options.**
+  1. *Set all three at the boundary in section 2a, with their reasons.* Support: the object is not the name (the city in Ezek 22:16; YHWH himself in Isa 1:4; 2 Sam 12:14, where the text has "the enemies of YHWH"); the study's own rule for reviling without the name.
+  2. *Count Isa 1:4 with P019-P020.* Support: "the Holy One of Israel" stands for the name in Isa 29:23 «יַקְדִּישׁוּ שְׁמִי וְהִקְדִּישׁוּ אֶת־קְדוֹשׁ יַעֲקֹב», where sanctifying the name and sanctifying the Holy One are one act.
+- **What would settle it.** A reading of the three verses by the standing council against the study's rule in section 1 ("The bounds of the concept"); the word study of נאץ may bear on option 2.
+
+### rv1-d05-005. U0053: the wording of observation O01
+
+- **Study.** U0053 (`record.md`, section 9, O01; section 8, D03; queued as O01 on Lev.22.31a, Ezek.20.39b, Ezek.28.25a, Ezek.36.22a, Ezek.39.25a).
+- **Passages.** Lev 22:32 «וְנִקְדַּשְׁתִּי בְּתוֹךְ בְּנֵי יִשְׂרָאֵל»; Ezek 20:41 «וְנִקְדַּשְׁתִּי בָכֶם»; 28:25 «וְנִקְדַּשְׁתִּי בָם»; 36:23 «בְּהִקָּדְשִׁי בָכֶם»; 39:27 «וְנִקְדַּשְׁתִּי בָם».
+- **Matter.** O01 says the four Ezekiel verses "share the niphal first person with בְּ of the people, and 'my holy name'". Ezek 36:23 has the niphal infinitive with the first-person suffix, not the finite «וְנִקְדַּשְׁתִּי»; and 28:25 has no "my holy name" (the phrase stands in 20:39, 36:20-22 and 39:25, near the others). The observation holds in substance; its wording claims more than two of its verses show, and the same wording is queued on five passages.
+- **Options.**
+  1. *Leave the wording.* Support: the infinitive is the same stem and person; the phrase stands in the setting of three of the four.
+  2. *Narrow the wording when the queue is answered:* "Ezek 20:41; 28:25; 39:27 have «וְנִקְדַּשְׁתִּי» with בְּ of the people, and 36:23 the infinitive «בְּהִקָּדְשִׁי בָכֶם»; 'my holy name' stands in the setting of 20:41, 36:23 and 39:27." Support: the words of the verses.
+- **What would settle it.** The analyst who answers the queued O01 lines, reading the five verses.

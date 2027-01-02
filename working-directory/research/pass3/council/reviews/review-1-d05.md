@@ -78,3 +78,41 @@ U0036.H1 to H3 are sound. H1 (the placement of U0039) does what the entry asked:
 Corrections: 7. Readings added: 1. Register entries: 1.
 
 ---
+
+## U0053. Profaning and sanctifying YHWH's holy name
+
+**What was read.** The record (sections 1-13), `notes-s-U0053.md`, `handed-on.jsonl` (U0053.H1 to H4), the entry (concept-list.md section 21.2), and the 68 lines of the phase "concept study U0053" in 17 books' queues (37 concept links, the rest readings and observations; every span of the 37 was located in the verses it names). In the original, each of the 49 passages with its context; the Greek of Rahlfs for every Greek Old Testament span of section 4 and section 2a (Judith 9:8, 2 Macc 8:4 and Psalms of Solomon 8:22 included) and for Isa 48:11 and Ezek 22:16; the SBLGNT apparatus of 1 Peter at 3:15. Each link the record names was looked up in the books' `pass3/links.jsonl` and `prep/matrix.md`. The three writings outside Scripture were read at their library paths: Philo, De vita Mosis 2.203-208 (the text of Lev 24:15-16 and the judgement that naming is worse than cursing), Cyprian, On the Lord's Prayer 12, and Mishnah Sanhedrin 7:5 («הַמְגַדֵּף — אֵינוֹ חַיָּב עַד שֶׁיְּפָרֵשׁ אֶת הַשֵּׁם»). Each says what the record says it says.
+
+The study is careful. Its bound is drawn in the text's own terms (the name, or YHWH himself, as object) and kept: sabbaths, sanctuary and holy things are counted only where the text joins them to the name, and the charges against Jesus are held at the boundary as men's charges. Every Hebrew and Greek span stands as quoted. It keeps apart what Leviticus and Numbers show (Israel sanctifying YHWH by keeping his word) and what Ezekiel later discloses (YHWH sanctifying his own name before the nations), and does not read the one into the other (D03). Outside writings are cited with tier and path and said to illuminate, not decide. The count (49: 41 OT, 8 NT, 17 books; 12 held by the merged records, 37 queued) is right.
+
+### Plainly wrong (corrected)
+
+1. **P001, Ps 74:7.** The record gives "Isa.64.7a repetition" as a link. The Isaiah analyst removed Isa.64.7a>L5 → Ps 74:7 in this pass (a shared event, not shared words). Marked.
+2. **P021, P025 and K06, Isa 48 and Ezek 20.** The record gives Isa.48.6a>L3 (to Ezek 20:8, parallel) as holding. It was removed for direction (Isaiah is the earlier text); the Ezekiel analyst added the relation at the later end, Ezek.L.new.17 (Ezek 20:9 → Isa 48:9, 11). Marked at the three places.
+3. **P039, P041 and K09, Mal 1 and Lev 22.** The record gives Lev.22.21a>L1 and >L3 (callbacks to Mal 1:6 and 1:12) as holding. The Leviticus analyst removed both for direction (Lev.P3.link.r34, r36); the Malachi analyst added the relations at the later end as Mal.L.a5 (Mal 1:8 → Lev 22:20, 22) and Mal.L.a6 (Mal 1:13 → Lev 22:25), whose words stand in 1:8 and 1:13, not in the study's spans of 1:6-7 and 1:12. Marked at the three places.
+4. **K10, Lev 24 and 1 Kgs 21.** The record gives Lev.24.13a>L1 (callback to 1 Kgs 21) as holding. The Leviticus analyst removed it for direction (Lev.P3.link.r43) and queued it on 1Kgs.21.8a, where it is not yet made. Marked.
+5. **D06 and section 13, the SBLGNT apparatus.** The record says the apparatus is not in the library (citation needed). The apparatus of 1 Peter is in the library (added 2027-01-02, perhaps after the study was written); at 3:15 it reads "Χριστὸν WH Treg NA28 ] θεὸν RP". Marked in D06 and twice in section 13.
+
+The cause of 1-4 is the one found in U0013 and U0036: the links were tested against the matrix, and the removals and re-pointings of `pass3/links.jsonl` were not read. None of the study's queued lines asks for a link change, so no queued line is made wrong by it.
+
+Queue lines appended: 2 (isaiah 1, 1-peter 1).
+
+### Left open by the text (readings added)
+
+1. **D06, a further reading, 1 Pet 3:15.** With θεὸν (RP), the words of Isa 8:13 are given of God, as Isaiah gave them; the application to Christ rests on the text SBLGNT prints. Added under D06, with the apparatus and LXX Isa 8:13 as support; queued on 1Pet.3.13a.
+2. **D11, Isa 48:11 «כִּי אֵיךְ יֵחָל».** The record supplies "the name" as subject. The verb has none: the name (48:9; the Greek «τὸ ἐμὸν ὄνομα βεβηλοῦται») or YHWH himself or his glory («לְמַעֲנִי לְמַעֲנִי»; «וּכְבוֹדִי» in the same verse), as D10 at Mal 1:12. Added; queued on Isa.48.6a.
+
+### Other findings (register)
+
+1. **rv1-d05-004.** Ezek 22:16, Isa 1:4 and 2 Sam 12:14 are not among the passages read at the boundary.
+2. **rv1-d05-005.** The wording of O01 claims more than Ezek 28:25 and 36:23 show.
+
+### Handed-on matters
+
+U0053.H1 to H4 are sound. H1 (the Books field) is borne out: the passages stand in the seventeen books the record names. H2 rightly finds overlap, not containment, with U0196 and U0439, and gives passages held by each and not the other (1 Sam 2:30; Ps 23:3; 25:11). H3 rightly limits U0436 to Ezek 38:16, 23; 39:7, 27. H4 answers the entry's question on Num 20:12 from the text: the object of «לְהַקְדִּישֵׁנִי» is YHWH.
+
+### Count for U0053
+
+Corrections: 5. Readings added: 2. Register entries: 2.
+
+---
