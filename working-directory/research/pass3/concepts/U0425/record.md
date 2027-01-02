@@ -112,6 +112,8 @@ Jeroboam could understand that his ten tribes were YHWH's gift, and that YHWH hi
 
 How it shows the concept: the affliction of David's seed has a reason in what was done (לְמַעַן זֹאת, "because of this") and a limit, "not all the days". The words «כָּל־הַיָּמִים» ("all the days") stand three verses earlier for the lamp (11:36). The lamp is for all the days. The affliction is not for all the days. The text sets these side by side in one speech. It does not say when the affliction ends. The verse does not name David's sake, but it is the third limit in the same word and speaks of David's seed, so it is counted as described.
 
+*Decided in review 1 by d07, 2027-01-02 (rv1-d02-003):* counted, as above. The verse stands in the one word of YHWH by Ahijah (11:31-39) that names David's sake three times and sets the lamp 'all the days' (11:36), and it limits the same affliction of the same seed. A verse that belongs to the speech naming the concept shows the concept with that speech (council rule R3). The Greek lacks the verse (rv1-d10-004).
+
 The Targum (Jonathan) renders it word for word: «וְאַעֲנֵי יַת זַרְעָא דְדָוִד בְּדִיל דָא בְּרַם לָא כָל יוֹמַיָא».
 
 **7. 1 Kgs 12:15-24 (1Kgs.12.15a, 1Kgs.12.18a, 1Kgs.12.21b). Shown in narrative: the one tribe left.** Words (WLC):
@@ -151,6 +153,8 @@ The expression «וְלֹא־אָבָה יְהוָה לְהַשְׁחִית» ("
 
 How it shows the concept: three chapters after 8:19, the narrative tells that all the royal seed was destroyed except one child hidden in YHWH's house for six years, and then made king. Kings does not name David's sake here. The 2 Kings analyst records that the book "shows" the concept here (2Kgs.P3.concept.05, how the author takes it up). Chronicles names the ground in Jehoiada's words (passage 17). The passage is counted as shown in narrative, in the light of 2 Chr 23:3, and the disclosure is kept apart: for the first hearers of Kings, the story stands after the narrator's word of 8:19, and the connection is theirs to see; it is Chronicles that states it.
 
+*Decided in review 1 by d07, 2027-01-02 (rv1-d02-003):* not closed. Whether the narrative of Kings itself shows the lamp of 8:19 kept, or whether only Chronicles discloses it, turns on what 2 Kgs 11:1-3 means in its book, and the text admits both readings. They are added as D7 (section 8) and handed on (U0425.H11). By the council's rule R3, a passage whose bearing on a concept is stated only by a later text is not linked to the concept on that ground alone: the later text (2 Chr 23:3, passage 17) is counted, and the earlier passage is recorded as what it discloses. So the concept link queued on 2Kgs.11.1a stands only if the council reads Kings itself as showing the concept (D7 (a)); a line holding it until then is appended to the queue of 2 Kings.
+
 **11. 2 Kgs 17:18, 21 (2Kgs.17.16a, 2Kgs.17.21a). Described: the one tribe still left at Israel's fall.** Words (WLC):
 - 17:18: «וַיְסִרֵם מֵעַל פָּנָיו לֹא נִשְׁאַר רַק שֵׁבֶט יְהוּדָה לְבַדּוֹ» ("and he removed them from before his face; none was left but the tribe of Judah alone").
 - 17:21: «כִּי־קָרַע יִשְׂרָאֵל מֵעַל בֵּית דָּוִד» ("for he tore Israel from upon the house of David").
@@ -172,6 +176,8 @@ How it shows the concept: Hezekiah asked YHWH to remember his own walk (20:3). Y
 - 24:3-4: «אַךְ עַל־פִּי יְהוָה הָיְתָה בִּיהוּדָה לְהָסִיר מֵעַל פָּנָיו בְּחַטֹּאת מְנַשֶּׁה ... וְלֹא־אָבָה יְהוָה לִסְלֹחַ» ("surely at the mouth of YHWH it came upon Judah, to remove them from before his face, for the sins of Manasseh ... and YHWH was not willing to pardon").
 
 How it shows the concept: the city that was twice a reason for sparing ("for the sake of Jerusalem which I have chosen", 1 Kgs 11:13, 32; "in Jerusalem, the city which I have chosen for myself to put my name there", 11:36) is now the object of rejection, in the same words: «הָעִיר ... אֲשֶׁר בָּחַרְתִּי», «שְׁמִי שָׁם». The matrix carries the chain of wording: 2Kgs.23.26a>L3 → 2 Kgs 21:7, and 2Kgs.21.7a → 1 Kgs 11:32; with 2Kgs.23.26a>L1 → 1 Kgs 8:29. These hold. After "YHWH was not willing to destroy Judah" (8:19) comes "YHWH was not willing to pardon" (24:4). David's sake is not named in 23:26-24:20. The text does not say that the lamp is put out, and it does not say that it remains (section 4; D5).
+
+*Decided in review 1 by d07, 2027-01-02 (rv1-d02-003):* 2 Kgs 23:26-27 is kept as a passage of the concept, with its basis stated thus: the second reason of the concept, the city 'which I have chosen' (1 Kgs 11:13, 32, 36), is reversed in its own words («הָעִיר הַזֹּאת אֲשֶׁר־בָּחַרְתִּי», «שְׁמִי שָׁם»); David's sake is not named. Its wording takes up the concept's words, so the reader can see why it is linked (council rule R3). 2 Kgs 24:3-4 is not linked to the concept: it names neither David's sake nor the chosen city, and «וְלֹא־אָבָה יְהוָה לִסְלֹחַ» is, as passage 9 of this record says, the wording of Deut 29:19 («לֹא־יֹאבֶה יְהוָה סְלֹחַ לוֹ»); the frame «וְלֹא־אָבָה יְהוָה» with an infinitive that it shares with 8:19 is a common construction (Deut 10:10; 2 Kgs 13:23). It stays in the timeline (section 4, step 6) and in D5, as evidence. Lines restating the link on 2Kgs.23.26a and withdrawing the link on 2Kgs.24.2a are appended to the queue of 2 Kings. What 23:27 means for the lamp stays open (H6).
 
 ### 2 Chronicles (from 538 BC)
 
@@ -348,6 +354,11 @@ Kings makes no comment. Left open; it is also 2 Kings' handed-on H-09. Handed on
 - (b) Related but distinct. Support: נֵר against נִיר; in the psalm the lamp is promised glory beside the horn and crown, in Kings it is the reason judgement is held back.
 I include Ps 132:17 under (a), with the difference stated. Handed on (H5).
 
+**D7. 2 Kgs 11:1-3 in Kings.** (Added in review 1 by d07, 2027-01-02, from rv1-d02-003.)
+- (a) Kings itself shows the lamp kept. Support: the account stands three chapters after 8:19 «לָתֵת לוֹ נִיר לְבָנָיו כָּל־הַיָּמִים»; Athaliah destroys «כָּל־זֶרַע הַמַּמְלָכָה» (11:1), and one «בֶּן־הַמֶּלֶךְ» is hidden six years in the house of YHWH and not put to death (11:2-3), then made king and anointed (11:12); the 2 Kings analyst reads the book as showing the concept here (2Kgs.P3.concept.05, how the author takes it up).
+- (b) Kings tells the rescue without naming the lamp or David's sake, and only Chronicles states the ground. Support: the narrator names David's sake where he means it (8:19; 19:34; 20:6), and not here; the words of 11:1-3 («זֶרַע הַמַּמְלָכָה», «בְּנֵי־הַמֶּלֶךְ») are not those of 8:19 («נִיר לְבָנָיו»); 2 Chr 23:3 «כַּאֲשֶׁר דִּבֶּר יְהוָה עַל־בְּנֵי דָוִיד» is the first text that joins the event to the word.
+Left open; handed on (U0425.H11).
+
 ---
 
 ## 9. Textual notes gathered
@@ -432,3 +443,4 @@ These are in `handed-on.jsonl` beside this record, one per line:
 - **U0425.H8.** Overlap with U0148 at 2 Kgs 19:34-35, and the relation to U0439 ("for my own sake").
 - **U0425.H9.** The "one tribe" (D4).
 - **U0425.H10.** Whether the concept is taken up in the New Testament (Luke 1:69; Acts 13:34; John 5:35; Rev 21:23; 22:16).
+- **U0425.H11.** (Handed on in review 1 by d07, 2027-01-02, from rv1-d02-003.) Whether 2 Kgs 11:1-3 shows the concept in Kings itself, or only in the light of 2 Chr 23:3 (D7); the concept link queued on 2Kgs.11.1a waits on it.

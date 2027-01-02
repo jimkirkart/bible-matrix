@@ -335,6 +335,7 @@ Each with its support from the text. "Handed on" marks a matter entered in `hand
 - Matt 5:33 «Οὐκ ἐπιορκήσεις»: the wording of Lev 19:12 and Num 30:3, not of the third word.
 - Matt 15:19 «φόνοι, μοιχεῖαι, πορνεῖαι, κλοπαί, ψευδομαρτυρίαι»: the order of the second part of the words, in the chapter that quotes the fifth (15:4); the text does not point to them.
 - 1 Tim 1:9-10: "killers of fathers and mothers, murderers, the sexually immoral, kidnappers, liars, perjurers": a perceived order answering to the fifth to ninth words; the wording is not shared. The matrix holds this as a "structural" link (1Tim.1.8a>L1); by the rule of the matrix it is an observation (queued).
+  - *Decided in review 1 by d07, 2027-01-02 (rv1-d02-004):* an observation, as this record has it; the Pass 3 link 1Tim.1.8a>L1 ('follows the order of') is to be recorded as an observation in the re-reading, with its justification and its note on the order kept. No word of the ten words, in the Hebrew or in the Greek, stands in 1 Tim 1:9-10 as a word taken up: each Greek term names an offender, several of them offenders under laws outside the ten words (Exod 21:15-16; Lev 18:22; 20:13), the span given at the Old Testament end is five fragments from five verses, and the order agrees with the Hebrew and with neither Greek order. An order perceived in the content, with no words shared at both ends, is a relation the wording does not demonstrate (council rule R1). A line stating the decision is appended to `1-timothy/queue.jsonl`.
 - Luke 23:56 «τὸ μὲν σάββατον ἡσύχασαν κατὰ τὴν ἐντολήν»: the fourth word kept; belongs to U0114.
 - Matt 22:36-40; Mark 12:28-31: "the first commandment" is Deut 6:5, not one of the ten words.
 - Rom 2:15 «τὸ ἔργον τοῦ νόμου γραπτὸν ἐν ταῖς καρδίαις αὐτῶν»; Heb 8:10: the law written on hearts, without the tablets.
@@ -354,6 +355,7 @@ On `source/bible/<book>/queue.jsonl` (phase "concept study U0135"): [Corrected i
 - ephesians: Q-Eph-1 (Eph.6.1a>L0: the note on Deut 5:16 Greek is corrected from Rahlfs).
 - matthew: Q-Matt-1 (Matt.5.21a>L0, Matt.5.27a>L0: verified); Q-Matt-2 (Matt.19.16b>L0, L1: verified, with the forms).
 - 1-timothy: Q-1Tim-1 (1Tim.1.8a>L1: to be recorded as an observation).
+  - *Decided in review 1 by d07, 2027-01-02:* the line stands; the 1 Timothy analyst's Pass 3 link is to be recorded as an observation (section 8; rv1-d02-004).
 
 ## 10. Matters handed to the standing council
 

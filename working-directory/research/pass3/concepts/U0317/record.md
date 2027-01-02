@@ -74,6 +74,7 @@ Zeph 1:18 and 3:8 (P07, P10), with Deut 32:21-22 (P03) behind them.
 ### Read and set apart
 
 - Ezek 7:19, which repeats Zeph 1:18a word for word («כַּסְפָּם וּזְהָבָם לֹא־יוּכַל לְהַצִּילָם בְּיוֹם עֶבְרַת יְהוָה»), but not the fire of jealousy; it belongs to U0375 (wealth cannot deliver), and the link is already held (Ezek.L.new.6).
+- *Decided in review 1 by d07, 2027-01-02 (rv1-d02-002):* Ezek 23:25 «וְנָתַתִּי קִנְאָתִי בָּךְ וְעָשׂוּ אוֹתָךְ בְּחֵמָה ... וְאַחֲרִיתֵךְ בַּחֶרֶב תִּפּוֹל ... וְאַחֲרִיתֵךְ תֵּאָכֵל בָּאֵשׁ» is read and set apart. YHWH sets his jealousy on Oholibah, and the nations he brings against her do the deeds (23:22-25, «וְעָשׂוּ אוֹתָךְ»). The fire that eats what remains of her stands beside the sword that fells it: it is the fire of the city's sack, the means of the judgement, and not the fire of his jealousy eating the earth or the land. The entry excludes 'fire as a literal means only'. The verse differs in this from Ps 79:5, where the jealousy itself burns like fire, and from Deut 29:19-22, where the jealousy smokes and all the land is a burning. It is held in U0162 (its P30). Ezek 16:38-42 is of the same kind («וְשָׂרְפוּ בָתַּיִךְ בָּאֵשׁ», 16:41). This does not wait on H03: the reason is the entry's exclusion, which H03 does not touch.
 - Fire of wrath without jealousy: Ezek 21:36-37; 22:31 («בְּאֵשׁ עֶבְרָתִי»); Isa 66:15-16; Mal 3:19; Lam 4:11; 2 Pet 3:7, 10-12 (the earth kept for fire on the day). These belong to U0318 or U0268.
 - Jealousy for the land and for Zion without fire against the earth: Joel 2:18; Zech 1:14-15; 8:2 (U0316).
 - Song 8:6, the jealousy of love as flames of fire (human; excluded).
@@ -85,6 +86,7 @@ Zeph 1:18 and 3:8 (P07, P10), with Deut 32:21-22 (P03) behind them.
 
 - **«אֵשׁ קִנְאָה»** with a suffix: Zeph 1:18 «וּבְאֵשׁ קִנְאָתוֹ»; 3:8 «בְּאֵשׁ קִנְאָתִי»; Ezek 36:5 «בְּאֵשׁ קִנְאָתִי»; as a simile Ps 79:5 «תִּבְעַר כְּמוֹ־אֵשׁ קִנְאָתֶךָ». Inverted: Ezek 38:19 «וּבְקִנְאָתִי בְאֵשׁ־עֶבְרָתִי».
 - **«אכל» of the fire, with «אֶרֶץ» or the enemies as object**: Deut 32:22 «וַתֹּאכַל אֶרֶץ וִיבֻלָהּ»; Zeph 1:18; 3:8 «תֵּאָכֵל כָּל־הָאָרֶץ» (Niphal); Isa 26:11 «אֵשׁ צָרֶיךָ תֹאכְלֵם»; with YHWH as subject of the noun phrase Deut 4:24 «אֵשׁ אֹכְלָה».
+  - *Decided in review 1 by d07, 2027-01-02 (rv1-d02-002):* the Niphal «תֵּאָכֵל» with «בָּאֵשׁ» stands also in Ezek 23:25, of the fire of the city's sack (set apart, section 2); recorded here for the word study of «אכל».
 - **«כָּל־הָאָרֶץ» / «כָּל־יֹשְׁבֵי הָאָרֶץ»**: Zeph 1:18 (twice); 3:8; compare Nah 1:5 «תֵבֵל וְכָל־יֹשְׁבֵי בָהּ»; Isa 26:21 «יֹשֵׁב־הָאָרֶץ». Its sense in Zephaniah is recorded in Zeph.P3.sense.21.
 - **«עֶבְרָה» with the jealousy**: Zeph 1:18 «בְּיוֹם עֶבְרַת יְהוָה וּבְאֵשׁ קִנְאָתוֹ»; Ezek 38:19.
 - **«כָּלָה»** "full end": Zeph 1:18.
@@ -107,10 +109,12 @@ Zeph 1:18 and 3:8 (P07, P10), with Deut 32:21-22 (P03) behind them.
 2. **Zeph 1:5 ← Deut 4:19.** The bowing to the host of heaven. Held (Zeph.P3.link.a2). Deut 4:24, the consuming fire and jealous God, follows four verses later in the same warning.
 3. **Zeph 3:8 ← Zeph 1:18.** The refrain repeated. Held (Zeph.3.8a>L0).
 4. **Zeph 1:18 ← Nah 1:2-6.** The jealous God; the earth and all its inhabitants; wrath like fire. Not linked (queued, Q02). Kind: repetition; dependence is not shown by the wording.
+   - *Decided in review 1 by d07, 2027-01-02 (rv1-d02-001):* an observation, not a link. The words the two passages share are the root קנא in different forms («אֵל קַנּוֹא» / «קִנְאָתוֹ»), «אֵשׁ» (in Nahum a simile of the wrath, «חֲמָתוֹ נִתְּכָה כָאֵשׁ», not the fire of jealousy), «הָאָרֶץ» and «כָּל־יֹשְׁבֵי», spread over three verses of Nahum; in Nahum the earth heaves before him, and it is not eaten. No phrase is shared, and nothing in Zeph 1:14-18 points to Nahum; the record itself says that dependence is not shown. By the Links rule and the rule of 'The matrix' in the Pass 3 instructions, a relation that the wording does not demonstrate is recorded as an observation, never as a link (council rule R1, `council/register/decisions-review1-d07.md`). Q02 is corrected by a line appended to the queue of Zephaniah. The wording above is kept.
 5. **Ezek 38:19-20 ← Zeph 1:18; 1:3.** «קִנְאָה» with «אֵשׁ עֶבְרָה», and the creatures «עַל־פְּנֵי הָאֲדָמָה». Not linked (queued, Q01).
 6. **Ezek 36:5 ← Zeph 3:8; 1:18.** «בְּאֵשׁ קִנְאָתִי». Already queued by U0162.
 7. **Ps 79:5-6 and Zeph 3:8-9.** Four shared pieces (section 2, P14). Not linked; direction unsettled (queued, Q04). [Corrected in review 1 by d02, 2027-01-02: Ps 79:5-6 ← Zeph 3:8-9; the psalm is the later text by its own words (79:1), and the two books do not overlap in the reference of facts (see P14).]
 8. **2 Kgs 23:4-5, 13 ← Zeph 1:4-5.** Not a take-up of the concept but of its occasion: the cults Zephaniah names in Josiah's days (Zeph 1:1) are the ones the account of Josiah's reform removes: «הַכְּמָרִים» (the word stands only in 2 Kgs 23:5, Hos 10:5 and Zeph 1:4), «לַבַּעַל ... וּלְכֹל צְבָא הַשָּׁמָיִם» (2 Kgs 23:5), and Milcom (23:13; «מַלְכָּם», Zeph 1:5, is read as Milcom or "their king", Zeph.P3.sense.3). Not linked (queued, Q03).
+   - *Decided in review 1 by d07, 2027-01-02 (rv1-d02-001):* an observation, not a link. The narrator of Kings tells the removal of the same cults that Zephaniah names, in the words for those cults («הַכְּמָרִים», Baal, the host of heaven); the word «כְּמָרִים» is rare because the thing it names is rare. Kings does not take up Zephaniah's words, and it does not say that the reform fulfils his word, although in the same chapter it says so where it means it (2 Kgs 23:16 «כִּדְבַר יְהוָה אֲשֶׁר קָרָא אִישׁ הָאֱלֹהִים»). The relation is one of referent and occasion, as this record itself says, and it is recorded as an observation with the wording at both ends (council rule R1). Q03 is corrected by a line appended to the queue of 2 Kings. The wording above is kept.
 9. **Heb 10:27 ← Isa 26:11 (LXX).** Held (Heb.10.26b>L0).
 10. **Heb 12:29 ← Deut 4:24.** Held (Heb.12.28a>L0 and the note queued by U0162).
 
@@ -151,7 +155,9 @@ Appended to the book queues with phase "concept study U0317" (8 lines):
 
 - Q01 ezekiel, Ezek.38.18a: add a link to Zeph 1:18 (Zeph.1.14b), kind repetition: «וּבְקִנְאָתִי בְאֵשׁ־עֶבְרָתִי» / «בְּיוֹם עֶבְרַת יְהוָה וּבְאֵשׁ קִנְאָתוֹ», naming Zeph 1:3 (Zeph.1.2a) for the creatures in the note.
 - Q02 zephaniah, Zeph.1.14b: add a link to Nah 1:2, 5-6 (Nah.1.2b), kind repetition.
+  - *Decided in review 1 by d07, 2027-01-02:* to be recorded as an observation, not a link (section 5, pair 4; rv1-d02-001); a correcting line is appended to `zephaniah/queue.jsonl`.
 - Q03 2-kings, 2Kgs.23.4a: add a link to Zeph 1:4-5 (Zeph.1.4a), kind: the same cults named («הַכְּמָרִים», Baal, the host of heaven), naming 2 Kgs 23:13 (Milcom) in the note.
+  - *Decided in review 1 by d07, 2027-01-02:* to be recorded as an observation, not a link (section 5, pair 8; rv1-d02-001); a correcting line is appended to `2-kings/queue.jsonl`.
 - Q04 psalms, Ps.79.5a: add a link with Zeph 3:8-9 (Zeph.3.8a), kind repetition, direction unsettled. [Corrected in review 1 by d02, 2027-01-02: the direction is Ps 79:5-6 → Zeph 3:8-9 (see P14); a line correcting Q04 is appended to the queue of Psalms.]
 - Q05 zephaniah, Zeph.3.8a: additions to the record Zeph.P3.concept.2 (elsewhere in Scripture; passages bearing on the extent).
 - Q06 ezekiel, Ezek.36.5a: record the Greek reading «ἐν πυρὶ θυμοῦ μου» for «בְּאֵשׁ קִנְאָתִי».
