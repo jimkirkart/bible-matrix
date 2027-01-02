@@ -110,3 +110,112 @@ Reason: Eden is the setting of the lament over Tyre's king and of the figure of 
 
 Not selected.
 Reason: The passages are the poet's confession and teaching in Lamentations (Lam 1:14; 3:27-30), not God's word.
+
+### U0450. The heavenly host and opened eyes
+
+Not selected.
+Reason: The passages are narrative and the words of Elisha and of others (2 Kgs 2:11-12; 6:15-17; 7:6; 13:14), not God's word.
+
+### U0451. The whole and willing heart
+
+Not selected.
+Reason: The passages are the Chronicler's narrative and verdicts, David's charge and prayer (1 Chr 28:9; 29:17-19) and the seer Hanani's rebuke in his own words (2 Chr 16:9), not God's own statements.
+
+### U0452. All Israel
+
+Not selected.
+Reason: The passages are genealogy and narrative of the people gathered (1 Chr 9:1-3; 11:1-4; 2 Chr 11:16; 30:1-12; Ezra 6:17), not God's word.
+
+### U0454. Strength that turns to pride
+
+Not selected.
+Reason: The passages are the Chronicler's narrative of kings whose hearts were lifted up (2 Chr 12:1; 25:17-19; 26:15-16; 32:25-26), not God's word.
+
+### U0455. The good hand of God upon those who seek him, and the work done by God
+
+Not selected.
+Reason: The passages are the narrator's and Ezra's and Nehemiah's own statements of God's hand upon them (Ezra 7:6, 9, 28; 8:18, 22, 31; Neh 2:8, 18; 6:16), not God's word.
+
+### U0456. YHWH's choice
+
+Undecided.
+Passages: 1 Chr 17:7 «כֹּה אָמַר יְהוָה צְבָאוֹת אֲנִי לְקַחְתִּיךָ מִן־הַנָּוֶה מִן־אַחֲרֵי הַצֹּאן לִהְיוֹת נָגִיד עַל עַמִּי יִשְׂרָאֵל», "thus says YHWH of hosts: I took you from the pasture, from following the sheep, to be ruler over my people Israel"; 1 Chr 28:6 «וַיֹּאמֶר לִי שְׁלֹמֹה בִנְךָ הוּא־יִבְנֶה בֵיתִי ... כִּי־בָחַרְתִּי בוֹ לִי לְבֵן וַאֲנִי אֶהְיֶה־לּוֹ לְאָב», "and he said to me: Solomon your son, he shall build my house ... for I have chosen him to be my son, and I will be a father to him".
+Reason: For selection, the choice is stated in God's own first person in the two passages above, the second as the ground of Solomon's building; against it, most of the concept's passages are David's speech and the Chronicler's narrative (1 Chr 5:2; 15:2; 16:13; 28:4-5, 10; 29:1), and 28:6 is God's word only as David reports it.
+
+### U0457. Yahweh's chosen servant and signet
+
+Selected.
+Passages: Hag 2:23 «בַּיּוֹם הַהוּא נְאֻם־יְהוָה צְבָאוֹת אֶקָּחֲךָ זְרֻבָּבֶל בֶּן־שְׁאַלְתִּיאֵל עַבְדִּי נְאֻם־יְהוָה וְשַׂמְתִּיךָ כַּחוֹתָם כִּי־בְךָ בָחַרְתִּי נְאֻם יְהוָה צְבָאוֹת», "on that day, declares YHWH of hosts, I will take you, Zerubbabel son of Shealtiel, my servant, declares YHWH, and I will set you as a signet, for I have chosen you, declares YHWH of hosts".
+Reason: The concept is one word of YHWH, in which He declares what He will do and gives His choice as its ground.
+
+### U0458. YHWH chooses Jerusalem again
+
+Selected.
+Passages: Zech 1:16-17 «לָכֵן כֹּה־אָמַר יְהוָה שַׁבְתִּי לִירוּשָׁלִַם בְּרַחֲמִים ... כֹּה אָמַר יְהוָה צְבָאוֹת ... וְנִחַם יְהוָה עוֹד אֶת־צִיּוֹן וּבָחַר עוֹד בִּירוּשָׁלִָם», "therefore thus says YHWH: I have returned to Jerusalem with compassion ... thus says YHWH of hosts ... and YHWH will again comfort Zion and will again choose Jerusalem"; Zech 3:2 «וַיֹּאמֶר יְהוָה אֶל־הַשָּׂטָן יִגְעַר יְהוָה בְּךָ הַשָּׂטָן וְיִגְעַר יְהוָה בְּךָ הַבֹּחֵר בִּירוּשָׁלִָם», "and YHWH said to the accuser: YHWH rebuke you, accuser; YHWH who chooses Jerusalem rebuke you".
+Reason: The renewed choice is stated in YHWH's own oracles and in His own rebuke of the accuser, where it is the ground of His act; Zech 2:16 stands within the oracle of 2:10-17.
+
+### U0459. Praise and thanksgiving to YHWH
+
+Not selected.
+Reason: The passages are the praise, song and blessing of David, the Levites and the people, and the Chronicler's account of their order (1 Chr 16:4-36; 25:1-7; 29:10-20), not God's word.
+
+### U0460. Rejoicing before YHWH: the joy YHWH gives his people in his worship and at his acts
+
+Not selected.
+Reason: The command to rejoice is Moses' speech in Deuteronomy and the joy is narrated in Chronicles, Ezra, Nehemiah and Luke (Deut 12:12; 16:15; 2 Chr 20:27; Ezra 6:22; Neh 8:10-12; 12:43; Luke 2:10), so that no passage of the concept is God's own declaration.
+
+### U0461. Yahweh's house before his people's own houses
+
+Selected.
+Passages: Hag 1:4 «הַעֵת לָכֶם אַתֶּם לָשֶׁבֶת בְּבָתֵּיכֶם סְפוּנִים וְהַבַּיִת הַזֶּה חָרֵב», "is it a time for you yourselves to dwell in your panelled houses, while this house lies waste?"; Hag 1:9 «יַעַן מֶה נְאֻם יְהוָה צְבָאוֹת יַעַן בֵּיתִי אֲשֶׁר־הוּא חָרֵב וְאַתֶּם רָצִים אִישׁ לְבֵיתוֹ», "because of what? declares YHWH of hosts. Because of my house that lies waste, while you run each to his own house".
+Reason: The concept is YHWH's word spoken directly to the people, in which He gives the neglect of His house as the ground of His withholding.
+
+### U0462. The glory of the house
+
+Selected.
+Passages: Hag 1:8 «וּבְנוּ הַבָּיִת וְאֶרְצֶה־בּוֹ וְאֶכָּבְדָה אָמַר יְהוָה», "and build the house, and I will take pleasure in it and I will be glorified, says YHWH"; Hag 2:7 «וּמִלֵּאתִי אֶת־הַבַּיִת הַזֶּה כָּבוֹד אָמַר יְהוָה צְבָאוֹת», "and I will fill this house with glory, says YHWH of hosts"; Hag 2:9 «גָּדוֹל יִהְיֶה כְּבוֹד הַבַּיִת הַזֶּה הָאַחֲרוֹן מִן־הָרִאשׁוֹן אָמַר יְהוָה צְבָאוֹת וּבַמָּקוֹם הַזֶּה אֶתֵּן שָׁלוֹם», "greater shall be the latter glory of this house than the former, says YHWH of hosts, and in this place I will give peace".
+Reason: The concept is YHWH's own word to the people, in which He states the purpose of the building, that He be glorified, and declares what He will do in the house.
+
+### U0463. Continuity with the first house
+
+Not selected.
+Reason: The passages are the narrative of Ezra and the elders' answer to the governor (Ezra 1:7-11; 3:3, 10-12; 5:11; 6:5), not God's word.
+
+### U0464. Sojourners before God
+
+Not selected.
+Reason: The passage is David's prayer for the assembly (1 Chr 29:14-16), not God's word.
+
+### U0465. The kingdom of YHWH and his throne, in the hand of David's sons
+
+Undecided.
+Passages: 1 Chr 17:14 «וְהַעֲמַדְתִּיהוּ בְּבֵיתִי וּבְמַלְכוּתִי עַד־הָעוֹלָם», "and I will set him in my house and in my kingdom for ever" (YHWH's word through Nathan); 1 Chr 28:5 «לָשֶׁבֶת עַל־כִּסֵּא מַלְכוּת יְהוָה עַל־יִשְׂרָאֵל», "to sit on the throne of the kingdom of YHWH over Israel" (David).
+Reason: For selection, the concept turns on God's own change of "your kingdom" to "my kingdom" (1 Chr 17:14), a declaration that the kingdom is His; against it, every other passage of the concept is the speech of David, of Abijah and of the queen of Sheba, or the Chronicler's narrative (1 Chr 28:5; 29:11, 23; 2 Chr 9:8; 13:8; 21:7).
+
+### U0467. YHWH stirs the spirit and turns the heart
+
+Not selected.
+Reason: Every passage is the narrator's or Ezra's statement that YHWH stirred the spirit or turned the heart (Hag 1:14; Ezra 1:1, 5; 6:22; 7:27), not God's own word.
+
+### U0469. God's righteousness in judgement, and his mercy beyond desert
+
+Not selected.
+Reason: The passages are the song, the elders' answer and Ezra's prayer (Ezra 3:11; 5:12; 9:7-15), human confession of God and not His own word.
+
+### U0470. Consider your ways (set your heart)
+
+Selected.
+Passages: Hag 1:5 «וְעַתָּה כֹּה אָמַר יְהוָה צְבָאוֹת שִׂימוּ לְבַבְכֶם עַל־דַּרְכֵיכֶם», "and now thus says YHWH of hosts: set your heart on your ways"; Hag 2:17-18 «הִכֵּיתִי אֶתְכֶם ... וְאֵין־אֶתְכֶם אֵלַי נְאֻם־יְהוָה שִׂימוּ־נָא לְבַבְכֶם מִן־הַיּוֹם הַזֶּה וָמָעְלָה», "I struck you ... yet you did not turn to me, declares YHWH. Set your heart, now, from this day onward".
+Reason: The concept is YHWH's word spoken directly to the people, in which He calls them to weigh their ways and tells them that the drought and the blows were His acts and why.
+
+### U0471. The covenant word of the exodus
+
+Selected.
+Passages: Hag 2:4-5 «וַעֲשׂוּ כִּי־אֲנִי אִתְּכֶם נְאֻם יְהוָה צְבָאוֹת אֶת־הַדָּבָר אֲשֶׁר־כָּרַתִּי אִתְּכֶם בְּצֵאתְכֶם מִמִּצְרַיִם וְרוּחִי עֹמֶדֶת בְּתוֹכְכֶם אַל־תִּירָאוּ», "and work, for I am with you, declares YHWH of hosts, the word that I cut with you when you came out of Egypt, and my spirit stands in your midst: do not fear".
+Reason: The concept is YHWH's word spoken directly to the people, in which He declares His presence and His covenant word as the ground of their not fearing.
+
+### U0472. The wealth of the nations brought to Yahweh's house
+
+Selected.
+Passages: Hag 2:7-8 «וְהִרְעַשְׁתִּי אֶת־כָּל־הַגּוֹיִם וּבָאוּ חֶמְדַּת כָּל־הַגּוֹיִם ... לִי הַכֶּסֶף וְלִי הַזָּהָב נְאֻם יְהוָה צְבָאוֹת», "and I will shake all the nations, and the treasure of all the nations shall come ... mine is the silver and mine is the gold, declares YHWH of hosts".
+Reason: The concept is YHWH's own word, in which He declares that the silver and the gold are His as the ground of the nations' treasure coming to His house.
