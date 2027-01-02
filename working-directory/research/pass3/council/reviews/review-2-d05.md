@@ -100,6 +100,8 @@ The study is large and careful. Its tests are stated, each counted passage carri
 5. **Matt 10:1 «αὐτά».** SBLGNT reads «ἐκβάλλειν αὐτὰ καὶ θεραπεύειν». The span of P060 and its two queued lines end «αὐτά». Corrected in P060, and lines were queued on Matt.10.1a and Matt.10.5a.
 6. **D2, the "citation needed" for Jude 9, brought up to date (d10 rule 7).** The library now holds R. H. Charles, *The Assumption of Moses* (1897), entered 2026-12-25. Charles states that of the original Assumption "not a single line has survived in the Latin Fragment". He gives the patristic testimonies that name it as the source of Jude 9 (pp. 105-108): Clement, *Adumbrationes in Ep. Judae*, "Hic confirmat Assumptionem Moysi"; Origen, *De principiis* iii.2.1, "in Adscensione Mosis, cujus libelli meminit in epistola sua apostolus Judas". These are added beside the earlier wording, which is kept. They support reading (a) as usage and decide nothing between (a) and (b).
 
+7. **1 Enoch 99:7 (section 10).** The record cites "19:1 and 99:7, sacrifice 'to demons as gods'". On the branch those words stand at 19:1 only. 99:7 reads "those who worship impure spirits and demons". Marked beside the wording, which is kept (found while reviewing U0476, whose 1 Enoch citations were read on the branch).
+
 Queue lines appended: 40 (genesis 3; job 6; zechariah 1; matthew 6; 1-corinthians 2; acts 5; ephesians 1; luke 5; mark 1; revelation 10).
 
 ### Left open by the text (readings added)
@@ -124,6 +126,44 @@ None is repeated in the register.
 
 ### Count for U0541
 
-Corrections: 6. Readings added: 1. Register entries: 2.
+Corrections: 7. Readings added: 1. Register entries: 2.
+
+---
+
+## U0476. The accuser rebuked
+
+**What was read.** The record (sections 1-13), `notes-s-U0476.md`, `handed-on.jsonl` (U0476.H1 to H4), the entry (concept-list.md 174, with its cross-reference at 43.1.1.1 and U0095's entry at 43.1.1, whose open disagreement states item 260), d02 section 33, and the 10 lines of the phase "concept study U0476" in 5 books' queues. In the original, with their contexts: Job 1:6-2:7; 42:7-8; Zech 1:7, 17; 2:16; 3:1-10; Amos 4:11; Ps 109:4-6, 29-31; 38:21; Jude 8-10, 23; Rev 12:7-12; and the verses of section 3 item 3 on «גער». In Rahlfs: Job 1:6, 9, 12; 2:3-6; Zech 3:1-2; Amos 4:11. On the apocrypha branch (`git show FETCH_HEAD`, nothing written): 1 Enoch 40:6-7 and Jubilees 17:16; 18:9, 12; 48:15, 18, which stand as cited. In `links.jsonl` and the matrices: Zech.P3.link.c18-c20; Job.P3.link.r22; Jude.P3.link.a1; Jude.1.22b>L0 with Jude.P3.obs.5 and obs.13 (whose "why not a link" names Jude.1.22b>L0, as the study says); Rev.12.10a>L1 in full; Rom.8.31a>L1 in the hold list; 1Chr.read.10 (which does name "Zech.3.1a", so the study's line is right). Each queued span was found in the block it is queued on.
+
+The study is small and exact. It keeps the centre (Zech 3:1-5) in its own words, sets the rebuke's ground in Zechariah's own earlier «וּבָחַר עוֹד בִּירוּשָׁלִָם» (1:17; 2:16) and in Amos 4:11, and records what Jude and Revelation disclose apart from the vision. It marks the two Job passages as lacking the rebuke. Its queue lines give each block a span that stands in that block. It found and queued two real faults in other records (the two far ends of Rev.12.10a>L1, and the wrong id in 1Chr.read.10). It reported its own Jubilees slip in U0541 for review; that slip was corrected in U0541 before this review.
+
+### Plainly wrong (corrected)
+
+1. **D4 and section 10: the Assumption of Moses "not held in the library or on the apocrypha branch".** Charles's edition (1897) had been in the library since 2026-12-25. It gives the Latin fragment and, on pp. 105-108, the early writers who name the lost Assumption as the source of Jude 9 (Clement, *Adumbrationes*; Origen, *De principiis* iii.2.1). The citation was brought up to date by d10 rule 7, beside the earlier wording. The added text records that Origen reports Michael's charge that the devil inspired the serpent, not an accusation by the devil, so it does not decide the study's open question whether the devil accused there. The same correction was made in U0541 (D2).
+2. **Section 3 item 3, «גער».** The list of "the verb with YHWH's rebuke" includes six places where the word is the noun «גְּעָרָה» (Ps 76:7; 80:17; 104:7; Isa 50:2; 51:20; 66:15). Marked, with the two lists set apart for the word study. The finding, that Zech 3:2 is the only place with the accuser as object, is unchanged.
+3. **The span of Rev.12.10a without the edition's marks.** SBLGNT prints «ὁ ⸀κατήγωρ» and «⸀αὐτοὺς»; the record's Editions line leaves the marks out, contrary to d10 rule 9. A note was added after the Editions line, and a correcting line was queued on Rev.12.10a, covering also the same words in the study's line on Rev.12.10a>L1.
+
+Queue lines appended: 1 (revelation).
+
+### Left open by the text (readings added)
+
+None. The study's six readings (D1-D6) state what the text leaves open, with support on each side. I found no further matter in these passages that the text leaves open and the record does not state.
+
+### Other findings (register)
+
+1. **rv2-d05-007.** Job 1-2 are queued as links of U0476 under T2, which by its own terms counts the court without the rebuke, while item 260 and the study's own H1 (with the option "Job staying in U0095") and H2 are open. Because the entry's Includes name "the same court in Job 1", I did not treat this as plainly wrong. But the U0541 links on the same Job ids were held in this review on the parallel ground, and the two studies' Job links should be treated alike.
+2. **rv2-d05-008.** Rev.12.10a>L1 (→ Job 1:6) is called "holding by reading" in this study and in U0541, though its own record says "the words differ". Whether it meets d10 rule 1 is for the council. The study queued a line only on the link's second far end.
+
+### Handed-on matters
+
+H1 to H4 are sound. Each gives both or all options with wording and support and what would settle it, and none closes its matter.
+- H1 and H2 carry the question on which rv2-d05-007 turns; the register entry adds only the state of the queued links.
+- H3 (the overlap with U0541) is rightly raised from both sides. It matches U0541.H2 without repeating it, and its second option keeps Zech 3 to what its hearers could understand.
+- H4 (a possible wider concept of the accused answered by God) is a fair matter for the list. It rightly counts none of its passages here.
+
+None is repeated in the register.
+
+### Count for U0476
+
+Corrections: 3. Readings added: 0. Register entries: 2.
 
 ---
