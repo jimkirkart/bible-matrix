@@ -70,3 +70,18 @@ Analyst: s-U0465 (Claude Opus 5.5, session_01HfwHj4BumnbFN7CxF5Buta), clone stud
   - The Aramaic and the Psalms of Solomon were checked against their library files. No word mixes scripts.
 - **A correction made while drafting.** A first draft of section 4 said that no Psalms of Solomon was in the library. It is in CCAT (37.PsSol.mlxx); the U0025 notes also cite it. The draft was corrected before commit. The same check found the Targum of Psalms 89, which bears on Ps 89:19. It reads the lamed as belonging, which is reading (a), and it is recorded as a witness (H04).
 - **Written.** record.md and handed-on.jsonl (U0465.H01-H08, one JSON object per line).
+
+## Stage 3: the queue
+
+- **Checks before writing.** I pulled first. No queue.jsonl held a line for U0465. Each of the nine counted passages not held by 1Chr.concept.4 or 2Chr.P3.concept.07 was checked in the book's concepts.jsonl, pass3/links.jsonl, prep/matrix.md and queue.jsonl.
+- **13 lines appended, in 6 books.**
+  - 9 concept links: 1Kgs.2.13a; 2Chr.13.10a; Rev.3.20a, Rev.5.6a, Rev.7.13a, Rev.11.15a, Rev.12.10a, Rev.22.1a, Rev.22.3a. Each carries its span, matched to plain.md, and its test.
+  - 4 readings:
+    - 1Chr.29.10a (D03, the Greek of 29:11);
+    - 2Chr.13.4a (D04, Swete «βασιλέα»);
+    - Ps.89.16a (the two readings of 89:19, with the Targum and Rahlfs);
+    - Heb.1.5b (D06, WH «αὐτοῦ»; the apparatus was read again in the library file before the line was written).
+- **Not queued.**
+  - 1 Chr 17:14 and 29:23: 1Chr.handon.8 holds them.
+  - Ps 45:7: Ps.P3.RD08 and Ps.P3.H09 hold it.
+- **After writing.** Every file parses and ends with a newline, and the diff adds lines only.
