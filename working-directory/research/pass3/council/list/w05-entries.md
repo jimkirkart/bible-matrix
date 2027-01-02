@@ -527,6 +527,7 @@ Withdrawn: joined into U0178 by the standing council's decision (d10, question 8
    - Within the g05 entry: Elijah says "I, even I only, am left" (1 Kgs 19:10, 14, in the words of the KJV) beside Obadiah's hundred prophets (18:4) and YHWH's seven thousand (19:18); the 1 Kings record holds the three together, and the text does not harmonise them; no record hands this on.
    - Within the g06 entry: the holy seed (Ezra 9:2, in g06.71, U0064) lies near it, and the Ezra record relates the two.
    - With U0303 (g03-escaped, an escaped remnant on Mount Zion), for g06.45. g03 judges its own entry narrower: g06.45 names the escaped (pᵉlêṭâ) with the remnant, and Obad 17 is one form of it. g06: not judged. This relation was judged by that member only. (The agreed relation of U0303 beneath this unit rests on the pairs of g03-escaped with g04.19 and with G05-017.) Decided by the standing council (d05, question 38): one concept of the remnant, with U0303 narrower beneath this unit, as agreed, because the text joins שְׁאֵרִית and פְּלֵיטָה in the same sentences, on the same mountain (Joel 3:5 with Obad 17).
+
 ### U0303. An escaped remnant on Mount Zion («וּבְהַר צִיּוֹן תִּהְיֶה פְלֵיטָה»)
 
 1. **Name**: An escaped remnant on Mount Zion («וּבְהַר צִיּוֹן תִּהְיֶה פְלֵיטָה», Obad 17).
