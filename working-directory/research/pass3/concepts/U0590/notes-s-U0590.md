@@ -34,3 +34,16 @@ Analyst: s-U0590 (Claude Opus 5.5, session_01HfwHj4BumnbFN7CxF5Buta), clone stud
 - **Targum of Psalms 68:19** (Sefaria, library INDEX line 252) was read. INDEX.md and working-directory/sources/ hold no Targum of Ps 110, Ps 8 or Daniel: citation needed.
 - **1 Enoch** (the apocrypha-pseudepigrapha branch, through git show only) was read at 45:3, 51:3, 55:4, 61:8, 62:2-5 and 69:27-29. It is an English translation only.
 - **Links.** Every candidate link was checked in prep/matrix.md, pass3/links.jsonl and queue.jsonl of the book (script src.py), before any was called held or missing.
+
+## Stage 2: the record and the matters handed on (2027-01-02)
+
+- **Written.** record.md and handed-on.jsonl (U0590.H01-H14).
+- **Counts.** 43 passages counted, 63 verses, in 14 books. 2 passages are included by the entry but not counted (Acts 10:36; Eph 2:6). 23 passages were read and not counted.
+- **Tests.** Every counted passage meets at least one of T1-T4. No counted passage fails them.
+  - 1 Pet 3:19-20 is counted within 1Pet.3.18a by the frame «πορευθεὶς» and by council decision d09 section 34. The referent of the spirits is left open (D04, H03).
+  - Mark 16:19 and Luke 24:51 are counted, with the standing of their text stated (D08, H14).
+- **Span checks.**
+  - The Hebrew and Aramaic spans were matched by script to plain.md. The conjunctive dagesh of «מְּעַט» at Ps 8:6 is kept as printed. The Targum spans were checked by hand.
+  - The NT Greek spans were matched to plain.md (script gchk.py in the scratch folder). Where the edition prints marks of variation, they were put back (for example 1 Pet 3:22 «ἐν ⸀δεξιᾷ»; Acts 2:36 «⸂αὐτὸν καὶ χριστὸν⸃»).
+  - The Greek OT spans were checked by hand against Rahlfs (CCAT) and Swete.
+- **Swete.** Read, and it differs from Rahlfs at Ps 67:19 and at Theodotion Dan 7:13 (record, Editions; D03; D05).
