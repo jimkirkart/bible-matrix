@@ -244,3 +244,70 @@ U0436.H1-H4 are sound. Each rests on wording the record quotes, and none is clos
 - Item 4 (Books, and Ps 94:12) rests on readings I checked. The study counts Ps 94:12 and queues its concept link before the council answers. The line says "the entry's 'near it' (handed-on item 4)", so the matter stays open.
 
 **Count for U0089:** 8 corrections; 1 reading added; 1 register entry.
+
+## U0158. The wilderness: testing, humbling and provision
+
+**What I read.**
+- The study: record.md (14 passages, tests A, B and C, the open group, F1-F7), notes-s-U0158.md and handed-on.jsonl (items 1-5). Also its 16 queue lines of phase "concept study U0158", in 7 books.
+- The entry: concept-list.md section 32, with 32.1 (U0080) and the entry of U0062 where it names U0158.
+- In the original (plain.md):
+  - Exod 15:22-26; 16:4-5, 27-28, 35; 17:7; 20:20; 28:30;
+  - Deut 2:7; 6:16; 8:1-18; 13:2-6; 29:1-5; 33:8-10;
+  - Num 20:12, 24; 1 Chr 16:5, 7; Ps 81:1-12; Neh 9:19-21;
+  - Matt 4:1-7; Luke 4:1-4, 9-12; Mark 1:13; 1 Cor 10:1-13; Acts 13:18; Rev 12:6, 14; Jas 1:13-14.
+- The Greek:
+  - CCAT Rahlfs at Exod 15:25; 16:4; 20:20; Deut 1:31; 2:7; 8:2-4, 15-16; 13:4; 33:8; Ps 80:8; 2 Esd 19:21;
+  - the writings of section 10: Wis 11:4, 9-10; 16:20, 26; Jdt 8:25, 27; Philo, De congressu 171-173 (First1KGreek, in the library);
+  - Swete at Exod 15:25; Deut 8:2; 33:8.
+- Sources: the SBLGNT apparatus at Matt 4:4; Luke 4:1, 2, 4; Mark 1:13; 1 Cor 10:3, 4, 9, 11; Rev 12:6, 14; macula-hebrew for the Qere at Deut 8:2 and 33:9; the facts and signatures for every book in the order, and James.
+- The links: every link the record cites, in the matrix, the Pass 3 link records and the queues of Deuteronomy, Exodus, Psalms, Nehemiah, Amos, Hosea, 2 Chronicles, Matthew, Luke, 1 Corinthians, Acts and Revelation.
+
+**What holds.**
+- Every Hebrew quotation stands in plain.md as quoted. The pieces the script did not find are spans across a verse break or carry the study's Ketiv/Qere mark, and each was read in place. The two Ketivs in the passages (Deut 8:2 מצותו, 33:9 בנו) are the only unpointed forms in the verses quoted, and macula gives the Qere as the record marks them.
+- Every Greek quotation of the Old Testament and of the writings of section 10 stands in the CCAT text, and the Philo quotations stand in De congressu 171-173. The claims about Swete hold: it lacks "forty years" at Deut 8:2, reads «ἐπείρασαν» at 33:8, and has the OCR faults «ἕλιξεν» and «ὤθετο» at Exod 15:25.
+- The apparatus entries of section 8 are as the SBLGNT apparatus gives them.
+- Every book in the order has 10 signatures. James has 9 and is cited only as the text's limit, not in the order, so no place rests on it (d04 R7).
+- The link states match the Pass 3 records. Among them: the removals Deut.29.1b>L3 and Deut.32.10a>L2; Amos.P3.link.k1 (corrected, allusion); Matt.4.3a>L0 and Matt.4.5a>L1 (corrected); Luke.4.1a>L0, Luke.4.3a>L0 and Luke.4.9b>L1 (completed); 2Chr.32.31a>L0 (hold). Deut.6.16a>L0 is the exception (correction 3).
+- Every counted passage that Deut.concept.20 does not hold has a concept-link line. The entry's Includes are all counted or placed: Deut 6:16 is counted as the entry names it, and its act is left to U0062.
+- The entry's exclusion (testing as tempting to evil) is applied openly: Matt 4 and Luke 4 are counted with the qualification and handed on (item 2), and Mark 1:13 is held as an observation.
+- Later disclosure (Matt 4; Luke 4; 1 Cor 10) is kept apart from what the first hearers understood.
+
+### Plainly wrong (corrected)
+
+1. **The Greek New Testament "quoted without the variant markers of that print".**
+   - The first review's points and d10 rule 9 ask for the edition's marks, and this was corrected the same way in U0089 (d04 R4). The record now lists the places in its quotations where the SBLGNT has a mark: Matt 4:3, 4; Luke 4:1, 4; 1 Cor 10:3, 4, 9, 11; Rev 12:6, 14; Mark 1:13.
+2. **Four queued spans without their marks.**
+   - Matt.4.3a (⸀ὁ, ⸀ἐπὶ), Luke.4.1a (⸂ἐν τῇ ἐρήμῳ⸃), Luke.4.3a (⸀ὁ ⸀ἄνθρωπος) and 1Cor.10.1a (⸂πνευματικὸν βρῶμα⸃) do not stand in the text as quoted.
+   - Corrected in the record (section 13). Lines restating the spans are queued on Matt.4.3a, Luke.4.1a, Luke.4.3a and 1Cor.10.1a.
+3. **Sections 2 and 7: "the matrix's Deut.6.16a>L0 was merged into" Deut.L.new.21.**
+   - No Pass 3 record says so. The Deuteronomy records hold Deut.L.new.21 as "added", with no word of the matrix link. Deut.6.16a>L0 is in no Pass 3 record and in no queue line.
+   - Corrected in the record (section 7, with a pointer at passage 6). The state of the matrix link is entered in the register (rv2-d08-005).
+4. **The order of section 2: "Psalms (placed as one book, fourth)", before Deuteronomy.**
+   - Under d01 rule 3, a psalm is placed by its heading or content. Ps 81 is headed «לְאָסָף» (81:1), and Asaph is the head of David's singers (1 Chr 16:5, 7). By its content it looks back on the going out from Egypt (81:6). So it stands after Deuteronomy and before Nehemiah.
+   - Corrected by a note in section 2. Nothing in the count or the links depends on it.
+5. **Luke 4:12 and Matt 4:7 counted under test C.**
+   - Test C, as the record states it, is the taking up of "a passage that meets A or B". The passage these verses quote, Deut 6:16, meets neither; it is counted only because the entry names the prohibition (passage 6). The record lists qualifications for passages 12 and 14, but it gives only the devil as tester, not this.
+   - This is the point of the first review: "Apply your own stated tests ... and record any passage you count that does not meet them." It was applied the same way to Zech 10:2 in U0336 (d04 R4).
+   - Corrected in the record's list "Counted with a qualification". The basis is restated by lines queued on Luke.4.9b and Matt.4.5a, and the links themselves stand.
+
+### Left open by the text (readings added)
+
+1. **Deut 33:8 «לְאִישׁ חֲסִידֶךָ»: who is "your faithful man", and so who was tested?**
+   - (a) Levi, the tribe, spoken of as one man. This is the record's reading. Support: «וּלְלֵוִי אָמַר»; 33:9 moves from the singular «הָאֹמֵר» to the plural «שָׁמְרוּ»; 33:10 gives the tribe's office.
+   - (b) The priest who bears the Thummim and Urim, Aaron. Support: «עַל־לֵב אַהֲרֹן» (Exod 28:30). Against it: at Meribah Aaron is named as rebelling (Num 20:24).
+   - On either reading the one tested is of Levi, so the qualification of passage 10 stands.
+   - Added to section 8, with a pointer at passage 10.
+
+### Other findings (register)
+
+- **rv2-d08-004.** 1 Cor 10:1-13 (passage 13) is counted under test C. The span queued at 10:3 is the food only, which the record itself gives to the contained U0080 (d01 rule 5). The span queued at 10:11, 13 shares no wording with Deut 8, as the record's own observation says. Handed-on item 5 says that each of its passages meets A, B or C.
+- **rv2-d08-005.** Deut.6.16a>L0 has no Pass 3 record, and Deut.L.new.21 joins the same two passages. Is the matrix link superseded, or is it a duplicate, or are they two kinds of relation? This is a matter for the Deuteronomy records, and I queued nothing on it.
+
+### Handed-on matters
+
+- Items 1-4 are sound. Each gives its passages, its options with the text's words, and what would settle it. None is closed in the record.
+- Item 3 (the subject of Exod 15:25b) says the wording favours YHWH, but it keeps both readings. The open question is read rightly: «וַיִּצְעַק» and «וַיַּשְׁלֵךְ» have Moses as subject, in the same verse.
+- Item 5 is sound as a matter for the list, except for one claim in its first option: that 1 Cor 10:1-13 meets test C (rv2-d08-004). Its Matthew and Luke passages are already made subject to item 2.
+- Nothing the study should have handed on was missing, except the two register entries above.
+
+**Count for U0158:** 5 corrections; 1 reading added; 2 register entries.

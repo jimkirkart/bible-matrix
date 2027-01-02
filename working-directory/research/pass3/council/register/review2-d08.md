@@ -73,3 +73,42 @@ These entries were found by d08 in review 2 (2027-01-02). d08 does not decide th
   - **(b) Count 7:12 with 7:15, or hold 7:15 with 7:12.** Support: one oracle, one speaker, one verb with one object (Ephraim). The good end that test A asks for is stated in neither verse. 7:15 ends «וְאֵלַי יְחַשְּׁבוּ־רָע», and 7:16 «יִפְּלוּ בַחֶרֶב». The study itself says of 7:15 that "those disciplined answer it with evil".
   - **(c) Hold all four under F2 until the council answers U0089 item 2** (Lev 26 and the covenant strokes). Support: Hosea's discipline of Ephraim is the covenant people under strokes, the very matter of F2.
 - **What would settle it:** the council's answer to U0089 handed-on item 2, and the word study of יסר Piel in Hosea. The word study would read whether «יִסַּרְתִּי» in 7:15 is "I trained" (with «חִזַּקְתִּי») or "I disciplined", as in 7:12 and 10:10.
+
+---
+
+## rv2-d08-004. 1 Cor 10:1-13 counted under test C
+
+- **Study:** U0158 (The wilderness: testing, humbling and provision), record section 2, passage 13 (1 Cor 10:1-13, "later Scripture taking up the wilderness (C)", counted with a qualification). Concept links are queued on 1Cor.10.1a (at 10:3-4) and 1Cor.10.11a (at 10:11, 13). Handed-on item 5, option 1, says that each passage named there, 1 Cor 10:1-13 among them, "meets test A, B or C of the record".
+- **Passages:**
+  - 1 Cor 10:3 «καὶ πάντες τὸ αὐτὸ ⸂πνευματικὸν βρῶμα⸃ ἔφαγον» (1Cor.10.1a>L5 → Exod 16:4, holds);
+  - 1 Cor 10:4 «ἔπινον γὰρ ἐκ πνευματικῆς ἀκολουθούσης πέτρας» (L2, L3 → Exod 17:6; Num 20:11, hold);
+  - 1 Cor 10:11 «ταῦτα ⸀δὲ ⸂τυπικῶς συνέβαινεν⸃ ἐκείνοις, ἐγράφη δὲ πρὸς νουθεσίαν ἡμῶν»;
+  - 1 Cor 10:13 «πιστὸς δὲ ὁ θεός, ὃς οὐκ ἐάσει ὑμᾶς πειρασθῆναι ὑπὲρ ὃ δύνασθε»;
+  - against them, Exod 16:4 «לְמַעַן אֲנַסֶּנּוּ הֲיֵלֵךְ בְּתוֹרָתִי אִם־לֹא» and Deut 8:2, 16.
+- **Matter:**
+  - Test C (record section 2) asks that later Scripture take up, "by its wording", a passage that meets A or B.
+  - The span queued on 1Cor.10.1a is the food only. Its held link points to Exod 16:4 through the bread, not through «אֲנַסֶּנּוּ»; the record itself says of passage 2 that "the bread itself is U0080's", and it sends single acts of provision without the test named to U0080, which the entry contains. d01 rule 5 (review 1) links a passage of a contained concept to the broader one only where it shows what the broader adds.
+  - The span queued on 1Cor.10.11a shares no words with Deut 8:2, 16: the record says so itself in section 7 ("1 Cor 10:13 ~ Deut 8:2, 16 ... no words are shared") and records it as an observation. The testing named in 10:13 is the church's, which section 5 places with U0561 and U0721.
+  - The study records the qualification ("the take-up is of the wilderness as a whole"), but not that the passage falls short of test C as stated.
+- **Options:**
+  - **(a) As the study has it.** Support: 10:1-11 sets the wilderness as a whole (the cloud, the sea, the food, the rock, the judgements) before the church as «τύποι ἡμῶν» (10:6) written «πρὸς νουθεσίαν ἡμῶν» (10:11), and 10:13 names God's keeping in testing, which is the concept's matter; the passage is read as one.
+  - **(b) Link 1Cor.10.1a to U0080 only, and hold 1Cor.10.11a as an observation of U0158.** Support: d01 rules 4 and 5; the record's own test C and its own observation at 10:13.
+  - **(c) Keep 1Cor.10.11a under U0158 as later disclosure of the wilderness testing (d01 rule 6), and move 1Cor.10.1a to U0080.** Support: 10:11 says of the wilderness events, in its own words, that they were written for the church's instruction, and 10:13 follows at once on them; 10:3-4 names only food and drink.
+- **What would settle it:** a reading of 1 Cor 10:1-13 under d01 rules 4-6, with the concept-link lines of 1Cor.10.1a and 1Cor.10.11a adjusted to match, and handed-on item 5 restated accordingly.
+
+---
+
+## rv2-d08-005. Deut.6.16a>L0 has no Pass 3 record; Deut.L.new.21 joins the same passages
+
+- **Study:** U0158, record sections 2 (passage 6), 7 and the notes ("This link is Deut.L.new.21, added in Pass 3 with the matrix's L0 merged into it"). Corrected in the record in review 2; this entry is the state of the book's links.
+- **Passages:** Deut 6:16 «לֹא תְנַסּוּ אֶת־יְהוָה אֱלֹהֵיכֶם כַּאֲשֶׁר נִסִּיתֶם בַּמַּסָּה» → Exod 17:7 «וְעַל נַסֹּתָם אֶת־יְהוָה».
+- **Matter:**
+  - The Deuteronomy matrix has Deut.6.16a>L0 → Exod.17.7 (back-reference).
+  - The Deuteronomy link records (`source/bible/deuteronomy/pass3/links.jsonl`) add Deut.L.new.21 (deuteronomy-analyst, 2026-12-29), Deut 6:16 → Exod 17:7, kind "the event recalled", with no mention of the matrix link.
+  - Deut.6.16a>L0 is in no Pass 3 record: not in the list of links that hold, not removed, not corrected, and in no queue line.
+  - So the matrix link's state in Pass 3 is not recorded, and, if it stands, the two links join the same passages. This is the same kind of matter as the duplicate link found in U0436 (Rev.20.7a>P3-L1, queued again as Q13).
+- **Options:**
+  - **(a) The matrix link is superseded by Deut.L.new.21.** A line in the Deuteronomy records should say so, keeping the earlier state.
+  - **(b) The matrix link holds as it stands, and Deut.L.new.21 is withdrawn as a duplicate.**
+  - **(c) Both stand, as two kinds of relation** (back-reference; the event recalled). The record should state why the two are distinct.
+- **What would settle it:** the Deuteronomy analyst's or the standing council's record of the matrix link's state in Pass 3. I queued nothing on it, because the choice between (a), (b) and (c) is not mine to make.

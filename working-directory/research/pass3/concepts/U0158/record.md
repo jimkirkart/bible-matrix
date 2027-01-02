@@ -5,6 +5,7 @@ Concept study of Pass 3, phase 4. Analyst: s-U0158. Date: 2027-01-02. Clone: stu
 **Editions.**
 - Hebrew: WLC with the Open Scriptures Hebrew Bible, as printed in each book's `pass3/prep/plain.md`. That text prints the Ketiv unpointed; each Ketiv quoted is marked with its Qere from the OSHB notes.
 - Greek New Testament: SBLGNT, as printed in the same files, quoted without the variant markers of that print.
+  - *Corrected in review 2 by d08, 2027-01-02.* Review 1 (the points given with the assignment, and d10 rule 9) asks that every Greek word be quoted as the edition prints it, with its marks. In the passages quoted here the SBLGNT prints «ζήσεται ⸀ὁ ἄνθρωπος, ἀλλ’ ⸀ἐπὶ παντὶ ῥήματι» (Matt 4:4), «⸂ὁ πειράζων εἶπεν αὐτῷ⸃» (Matt 4:3), «Ἰησοῦς δὲ ⸂πλήρης πνεύματος ἁγίου⸃ ... ⸂ἐν τῇ ἐρήμῳ⸃» (Luke 4:1), «ζήσεται ⸀ὁ ⸀ἄνθρωπος» (Luke 4:4), «τὸ αὐτὸ ⸂πνευματικὸν βρῶμα⸃ ἔφαγον», «τὸ αὐτὸ ⸂πνευματικὸν ἔπιον πόμα⸃» and «ἡ ⸂πέτρα δὲ⸃ ἦν ὁ Χριστός» (1 Cor 10:3-4), «τὸν ⸀Χριστόν» (1 Cor 10:9), «ταῦτα ⸀δὲ ⸂τυπικῶς συνέβαινεν⸃ ἐκείνοις» (1 Cor 10:11), «ἡτοιμασμένον ⸀ἀπὸ τοῦ θεοῦ, ἵνα ἐκεῖ ⸀τρέφωσιν αὐτὴν» (Rev 12:6), «⸀αἱ δύο πτέρυγες» and «⸂ὅπου τρέφεται⸃» (Rev 12:14), and «καὶ ⸀ἦν ἐν τῇ ἐρήμῳ ⸂τεσσεράκοντα ἡμέρας⸃ πειραζόμενος» (Mark 1:13). Read each quotation with these marks. Four queued spans leave marks out (Matt.4.3a, Luke.4.1a, Luke.4.3a, 1Cor.10.1a), and lines restating them are appended (section 13).
 - Greek Old Testament: the CCAT text of Rahlfs' edition in the source library, cited as "LXX" with its own numbering where it differs.
 - Swete, in `working-directory/sources/texts/swete-pass2/`, is named where it bears on a reading.
 
@@ -79,6 +80,7 @@ The text shows the following.
 Order by the reference of facts:
 - Old Testament: Exodus, Psalms (placed as one book, fourth), Deuteronomy, Nehemiah.
 - New Testament: Luke, 1 Corinthians, Matthew.
+- *Corrected in review 2 by d08, 2027-01-02.* Psalms is not to be placed as one book. Under rule 3 of the review 1 decisions (d01), a psalm is placed by its heading or content where the text gives ground: the reference gives Psalms an open range from 1446 BC, which overlaps every book here. Ps 81 is headed «לַמְנַצֵּחַ עַל־הַגִּתִּית לְאָסָף» (81:1), and Asaph is the head of David's singers («אָסָף הָרֹאשׁ», 1 Chr 16:5; «בְּיַד־אָסָף וְאֶחָיו», 16:7). By its content it looks back on the going out from Egypt («בְּצֵאתוֹ עַל־אֶרֶץ מִצְרָיִם», 81:6) and on Meribah. So passage 4 stands after Deuteronomy and before Nehemiah, not before Deuteronomy. No link or reading of this record turns on its place; the links Ps.81.7a>L0, L2, L3 point to Exodus, which is earlier on either ground.
 
 **The tests of what counts.** A passage is counted if its wording meets one of these tests.
 - **A (named).** God (YHWH, Elohim) is said, by the passage or by a speaker in it, to test (נסה, בחן; πειράζω, ἐκπειράζω, δοκιμάζω of God in the LXX) or to humble (ענה Piel) his people, or one of them, in the wilderness. Or the passage states YHWH's purpose in the wilderness way: to know the heart, to see whether they keep his commandments, to make known, or to do them good. Deut 13:4 is counted under this test with a qualification (below), because the entry includes it and its wording is the wording of Deut 8:2.
@@ -122,6 +124,7 @@ Taken up in Neh 9:21 (Neh.9.19a>L1, holds).
 «לֹא תְנַסּוּ אֶת־יְהוָה אֱלֹהֵיכֶם כַּאֲשֶׁר נִסִּיתֶם בַּמַּסָּה» ("you shall not test YHWH your God, as you tested him at Massah").
 
 The act of testing YHWH that the verse forbids is U0062 (Deut 6:16 → Exod 17:7: Deut.L.new.21, added in Pass 3). Taken up in Matt 4:7 and Luke 4:12 (passages 14 and 12). Counted with a qualification.
+*Corrected in review 2 by d08, 2027-01-02.* On the matrix link Deut.6.16a>L0, see section 7.
 
 ### Passage 7. Deuteronomy 8:1-18 (Deut.8.2b; Deut.8.11b). Named (A) and the whole time (B). Held by Deut.concept.20 (8:2, 16).
 The purpose of the forty years is stated in 8:2-3 (section 1). The rest of the passage adds:
@@ -157,6 +160,7 @@ The «הַמַּסּוֹת הַגְּדֹלֹת» of 29:2 are the trials done in
 The one addressed is YHWH («תֻּמֶּיךָ», "your Thummim"). The one tested is Levi, "your faithful man", and the grounds follow: «כִּי שָׁמְרוּ אִמְרָתֶךָ וּבְרִיתְךָ יִנְצֹרוּ» (33:9). The LXX reads the verb as the people's act: «ὃν ἐπείρασαν αὐτὸν ἐν πείρᾳ» (section 8).
 
 Counted with a qualification: the one tested is Levi, not the people.
+*Added in review 2 by d08, 2027-01-02.* Who "your faithful man" is, the tribe or its priest, is set out in section 8.
 
 ### Passage 11. Nehemiah 9:19-21 (Neh.9.19a). The whole time (B) and later Scripture taking it up (C).
 «וְאַתָּה בְּרַחֲמֶיךָ הָרַבִּים לֹא עֲזַבְתָּם בַּמִּדְבָּר ... וְרוּחֲךָ הַטּוֹבָה נָתַתָּ לְהַשְׂכִּילָם וּמַנְךָ לֹא־מָנַעְתָּ מִפִּיהֶם וּמַיִם נָתַתָּה לָהֶם לִצְמָאָם וְאַרְבָּעִים שָׁנָה כִּלְכַּלְתָּם בַּמִּדְבָּר לֹא חָסֵרוּ שַׂלְמֹתֵיהֶם לֹא בָלוּ וְרַגְלֵיהֶם לֹא בָצֵקוּ» ("and you in your great compassion did not forsake them in the wilderness ... and your good Spirit you gave to instruct them ... and forty years you sustained them in the wilderness; they lacked nothing; their garments did not wear out and their feet did not swell", 9:19-21)
@@ -191,6 +195,7 @@ He answers: «Οὐκ ἐπ’ ἄρτῳ μόνῳ ζήσεται ὁ ἄνθρ
 - **Passage 8 (Deut 13:4).** The test is in the land and by a false prophet's sign, not in the wilderness. It meets test A in its wording («מְנַסֶּה ... לָדַעַת הֲיִשְׁכֶם»), and the entry includes it.
 - **Passage 10 (Deut 33:8).** The one tested is Levi, "your faithful man". The Greek makes the people the testers.
 - **Passages 12 and 14 (Luke 4; Matt 4).** The tester named is the devil, so the testing is the kind the entry excludes ("testing as tempting to evil"). The leading is the Spirit's. They are counted because their wording takes up Deut 8:2-3 and 6:16 (test C) and the matrix holds the links. Whether they belong to this concept is handed on (item 2).
+  - *Corrected in review 2 by d08, 2027-01-02.* Luke 4:12 and Matt 4:7 (the sections Luke.4.9b and Matt.4.5a) do not meet test C as section 2 states it. Test C is the taking up of "a passage that meets A or B", and the passage they quote, Deut 6:16 «לֹא תְנַסּוּ אֶת־יְהוָה אֱלֹהֵיכֶם», meets neither: it is counted only because the entry's Description and Includes name the prohibition (passage 6). So these two sections are counted through the prohibition that the entry names, not under test C, and the queued lines' basis "test C" is corrected by lines appended to the Luke and Matthew queues. Luke 4:1-4 and Matt 4:1-4 take up Deut 8:2-3, which meets A and B, and meet test C as stated; the qualification for the devil as tester (handed-on item 2) stands for all four sections.
 - **Passage 13 (1 Cor 10:1-13).** The take-up is of the wilderness as a whole (the cloud, the sea, the food, the rock). The testing named in 10:13 is of the church. The testing in 10:9 is Israel's of Christ (U0062).
 
 ### Passages held by the contained concepts, listed and not counted here
@@ -307,6 +312,7 @@ These are provisional judgements for the word studies. One is left to them: the 
 - Exod 16:4 → Exod 15:25 (Exod.16.4a>L0, holds): נסה at both.
 - Ps 81:8 → Exod 17:7 (Ps.81.7a>L0, holds): the place-name מְרִיבָה.
 - Deut 6:16 → Exod 17:7 (Deut.L.new.21, added in Pass 3, kind "the event recalled"; the matrix's Deut.6.16a>L0 was merged into it).
+  - *Corrected in review 2 by d08, 2027-01-02.* No Pass 3 record says that Deut.6.16a>L0 was merged into Deut.L.new.21. The Deuteronomy link records hold Deut.L.new.21 as "added" (deuteronomy-analyst, 2026-12-29), with no word of the matrix link, and they do not name Deut.6.16a>L0 at all: it is neither in the list of links that hold nor removed nor corrected, and no queue line names it. The matrix link (Deut.6.16a>L0 → Exod.17.7, back-reference) and the added link join the same two passages. Read: "Deut 6:16 → Exod 17:7 is held as Deut.L.new.21 (added in Pass 3); the matrix's Deut.6.16a>L0, to the same verse, has no Pass 3 record." The state of the matrix link is entered in register review2-d08 (rv2-d08-005).
 - Neh 9:21 → Deut 8:4; 2:7; 29:4 (Neh.9.19a>L0, L1, L4, hold).
 - Amos 2:10 → Deut 29:4 (Amos.P3.link.k1, corrected to allusion): «וָאוֹלֵךְ אֶתְכֶם בַּמִּדְבָּר אַרְבָּעִים שָׁנָה» (open group).
 - Hos 13:6 → Deut 8:14 (Hos.13.4a>L2, holds): the forgetting (U0313).
@@ -334,6 +340,10 @@ These are provisional judgements for the word studies. One is left to them: the 
   - Luke 4:4 has only the first clause in SBLGNT, WH and NA28. Treg and RP add «ἀλλʼ ἐπὶ παντὶ ῥήματι θεοῦ».
 - **Deut 2:7.** The MT has «יָדַע לֶכְתְּךָ», "he knew your walking". The LXX has «διάγνωθι πῶς διῆλθες τὴν ἔρημον τὴν μεγάλην καὶ τὴν φοβερὰν ἐκείνην», "consider how you went through that great and fearful wilderness". The LXX makes the verb an imperative to Israel and adds "and fearful", as in Deut 8:15. For «לֹא חָסַרְתָּ דָּבָר» it has «οὐκ ἐπεδεήθης ῥήματος».
 - **Deut 33:8.** The MT has «אֲשֶׁר נִסִּיתוֹ בְּמַסָּה תְּרִיבֵהוּ עַל־מֵי מְרִיבָה», "whom you [YHWH] tested at Massah, with whom you strove". The LXX has «ὃν ἐπείρασαν αὐτὸν ἐν πείρᾳ ἐλοιδόρησαν αὐτὸν ἐπὶ ὕδατος ἀντιλογίας», "whom they tested with testing; they reviled him at the water of contradiction". In the MT YHWH is the tester. In the LXX it is the people, and the place-names are translated. Swete's print agrees with Rahlfs in «ἐπείρασαν». Both are recorded. The MT is read as the text of the edition (section 9, F3).
+- **Deut 33:8, «לְאִישׁ חֲסִידֶךָ».** *Added in review 2 by d08, 2027-01-02.* The text does not say who "your faithful man" is, and so who was tested.
+  - (a) Levi, the tribe, spoken of as one man. Support: the blessing is headed «וּלְלֵוִי אָמַר» (33:8); 33:9 begins in the singular («הָאֹמֵר לְאָבִיו וּלְאִמּוֹ לֹא רְאִיתִיו») and goes on in the plural («כִּי שָׁמְרוּ אִמְרָתֶךָ וּבְרִיתְךָ יִנְצֹרוּ»), and 33:10 gives the tribe's office («יוֹרוּ מִשְׁפָּטֶיךָ לְיַעֲקֹב»). This is the record's reading.
+  - (b) The priest of Levi who bears the Thummim and Urim, Aaron. Support: the Urim and Thummim are given «עַל־לֵב אַהֲרֹן» (Exod 28:30), and «תֻּמֶּיךָ וְאוּרֶיךָ לְאִישׁ חֲסִידֶךָ» sets them with one man. Against it: at «מֵי מְרִיבָה» Aaron is named with Moses as rebelling («עַל אֲשֶׁר־מְרִיתֶם אֶת־פִּי לְמֵי מְרִיבָה», Num 20:24), which sits ill with «חֲסִידֶךָ».
+  - On either reading the one tested is of Levi and not the people as a whole, so the qualification of passage 10 stands. The matter is recorded, not closed.
 - **Ps 81:8.** MT «אֶבְחָנְךָ»; LXX 80:8 «ἐδοκίμασά σε ἐπὶ ὕδατος ἀντιλογίας». The sense is the same, and the place-name is translated.
 - **Exod 15:25.** MT «שָׁם שָׂם לוֹ חֹק וּמִשְׁפָּט וְשָׁם נִסָּהוּ»; LXX «ἐκεῖ ἔθετο αὐτῷ δικαιώματα καὶ κρίσεις καὶ ἐκεῖ ἐπείρασεν αὐτὸν». The subject is unnamed in both (section 9, F1).
 - **Neh 9:21.** The MT has «לֹא חָסֵרוּ שַׂלְמֹתֵיהֶם לֹא בָלוּ». Its clauses can be divided as "they lacked nothing; their garments did not wear out", following Deut 2:7 and 8:4. They can also be read as "their garments did not fail, did not wear out". The LXX 2 Esd 19:21 has «οὐχ ὑστέρησαν ἱμάτια αὐτῶν οὐκ ἐπαλαιώθησαν». It reads the garments as the subject of both verbs, and it renders «כִּלְכַּלְתָּם» as «διέθρεψας».
@@ -425,6 +435,7 @@ Every link cited was looked up in the book's matrix, in its Pass 3 link records 
 
 **Queued** (append-only, phase "concept study U0158"): 16 lines in 7 books' queues (Exodus 4, Psalms 1, Deuteronomy 2, Nehemiah 1, Luke 3, 1 Corinthians 2, Matthew 3). The script `queue_u0158.py`, kept in the scratch folder, checked every section id and span against the matrix and the text before appending.
 - **Concept links to U0158** for every section of a counted passage that no merged record holds. Deut.concept.20 holds Deut.2.1b, Deut.6.16a, Deut.8.2b, Deut.8.11b and Deut.13.2b.
+  - *Corrected in review 2 by d08, 2027-01-02.* Four queued Greek spans leave out the SBLGNT marks (d10 rule 9). The spans as the edition prints them are: Matt.4.3a «Οὐκ ἐπ’ ἄρτῳ μόνῳ ζήσεται ⸀ὁ ἄνθρωπος, ἀλλ’ ⸀ἐπὶ παντὶ ῥήματι ἐκπορευομένῳ διὰ στόματος θεοῦ»; Luke.4.1a «ἤγετο ἐν τῷ πνεύματι ⸂ἐν τῇ ἐρήμῳ⸃ ἡμέρας τεσσεράκοντα πειραζόμενος ὑπὸ τοῦ διαβόλου»; Luke.4.3a «Οὐκ ἐπ’ ἄρτῳ μόνῳ ζήσεται ⸀ὁ ⸀ἄνθρωπος»; 1Cor.10.1a «καὶ πάντες τὸ αὐτὸ ⸂πνευματικὸν βρῶμα⸃ ἔφαγον». Lines restating them are appended to the queues of Matthew, Luke and 1 Corinthians, with the lines correcting the basis of Luke.4.9b and Matt.4.5a (section 2, "Counted with a qualification").
 
 **Handed on** (handed-on.jsonl):
 1. The leading and keeping in the wilderness: the open group (F6).
