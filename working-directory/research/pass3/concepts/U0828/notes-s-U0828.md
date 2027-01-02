@@ -75,3 +75,17 @@ Assignment: /home/user/tools/studies/U0828.md, read in full, including its secti
     - The marks of variation were put back where they stand within a span, including a mark standing just before a span's first word (Luke 22:22 «⸂ὅτι»; Matt 16:13 «⸀Τίνα»; Mark 14:21 «⸀ὅτι»; John 3:15 «⸂ἐν αὐτῷ⸃»; Matt 25:32 «⸀συναχθήσονται»).
     - The spans that the checker does not find in plain.md are Rahlfs, the apparatus, or lists of forms. Each was checked by hand.
 - **Russell, The Parousia** (library, INDEX line 22), read at lines 2325-2345, 4805-4830 and 7337-7372 for D02.
+
+## Stage 3: the queue (2027-01-02)
+
+- **Lines appended.** 50 lines in 5 books (daniel 1, luke 23, matthew 19, john 6, mark 1), phase "concept study U0828", analyst s-U0828. Append only; the diff has no removed line, and every file parses.
+  - **46 concept links**, one for each counted passage that no merged record holds. Each gives the span as printed (with its marks), the edition and the test.
+    - Before writing, I checked each span against the book's plain.md by a locating script.
+    - For Luke 22:22 and Matt 16:13 the span begins with a mark of variation, which the locator leaves off; both spans stand verbatim in plain.md.
+  - **1 link**, Luke.17.22a → Luke.9.18b (17:25 repeats 9:22), within one book. The passage of 9:22 is Luke.9.18b.
+  - **3 readings**: John.9.35a (D06), Matt.24.29a (D09), Mark.10.41a (D10, added to Mark.P3.H-06 and the removed link Mark.10.41a>L2).
+- **Spans checked.** The Greek of the reading lines was checked against plain.md. The Rahlfs span of Isa 53:12 was checked in CCAT through lxxa.py.
+- **Not queued.**
+  - No concept link for the four passages left open.
+  - No link between the Gospels, since they overlap and the texts give no direction.
+  - No link resting on an open reading.
