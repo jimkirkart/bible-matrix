@@ -78,6 +78,7 @@ A concept link is queued for every counted passage not held (section 11).
    - «סָבִיב רְשָׁעִים יִתְהַלָּכוּן» (12:9).
    - LXX 11:8 «ἀπὸ τῆς γενεᾶς ταύτης», the Gospels' very phrase.
    - Whether «הַדּוֹר זוּ» is the people of that time or a kind of men (the wicked) is not settled by the verse (D4). No link.
+   - **Corrected in review 3 by d06, 2027-01-02.** The words "No link" do not agree with the queue: a concept link on Ps.12.7a was queued in phase "concept study U0572" (psalms/queue.jsonl, span «תִּצְּרֶנּוּ מִן־הַדּוֹר זוּ לְעוֹלָם», "T1, weakly") and is held by the later hold line until the council decides U0572.H5, whose third option is this reading. The count also rests on D4, which the record keeps open, and the rule of the standing council in force when the study was written is that a record does not count a passage on one reading of what the text leaves open: it "places the passage as undetermined" (decisions-review1-d01, rule 1; d10 rules 3 and 11). **Changed:** the passage stands at the boundary, undetermined, neither counted nor set apart, until D4 is decided (with H5). Its queued link stays held by the existing hold line, which already waits on H5; no further queue line is needed. The earlier wording is kept above.
 3. **Ps.78.5a** (Ps 78:5-8). Not held. T2.
    - «וְלֹא יִהְיוּ כַּאֲבוֹתָם דּוֹר סוֹרֵר וּמֹרֶה דּוֹר לֹא־הֵכִין לִבּוֹ וְלֹא־נֶאֶמְנָה אֶת־אֵל רוּחוֹ» (78:8).
    - LXX 77:8 «γενεὰ σκολιὰ καὶ παραπικραίνουσα».
@@ -214,6 +215,8 @@ A concept link is queued for every counted passage not held (section 11).
 
 **Count.** 32 passages: 11 in the Old Testament (Genesis 1, Psalms 3, Numbers 1, Deuteronomy 4, Jeremiah 2) and 21 in the New (Luke 6, Hebrews 1, Philippians 1, Matthew 8, Mark 4, Acts 1). 10 are held by the merged records, and 22 are not.
 
+*Corrected in review 3 by d06, 2027-01-02:* with Ps 12:8 placed as undetermined (passage 2, D4), the count is 31 passages counted and 1 at the boundary: 10 in the Old Testament counted (Genesis 1, Psalms 2, Numbers 1, Deuteronomy 4, Jeremiah 2) with Ps 12:8 undetermined, and 21 in the New. 10 counted passages are held by the merged records; 21 are not, and Ps.12.7a's queued link is held. The earlier wording is kept above.
+
 **Held by the study's own lines.** The entry's Books are Luke and Mark. All 22 passages not held by a merged record lie outside those Books, and the study counts each of them on its own reading of the scope, which it hands on. Each concept link queued on them is therefore held by a further appended line until the council decides the matter that applies:
 - H5: the 11 Old Testament passages;
 - H4: Heb.3.7a and Phil.2.14a;
@@ -261,6 +264,8 @@ If the council decides that the concept reaches a passage, its link is made; if 
 
 1. **Genesis.** The generation of the flood (7:1).
 2. **Psalms.** A generation from which the poor are kept (12:8); the fathers' rebellious generation, which the children are not to be like (78:8); forty years grieved with that generation (95:10-11).
+
+   *Corrected in review 3 by d06, 2027-01-02.* This list is headed "order of writing", but it sets the three psalms at the position of the book of Psalms, before Numbers and Deuteronomy. The rule of the standing council in force when the study was written is that "a psalm is placed by its heading or content" (decisions-review1-d01, rule 3), and the study's own notes record the lapse. The headings and content place all three after the books of Moses: Ps 12:1 «מִזְמוֹר לְדָוִד» (David); Ps 78:1 «מַשְׂכִּיל לְאָסָף», and its content runs to David chosen to shepherd Israel (78:70-72 «וַיִּבְחַר בְּדָוִד עַבְדּוֹ»); Ps 95 has no heading in the WLC, and its content tells the forty years of the wilderness as past (95:8-11), so it stands no earlier than the end of the range of Numbers and Deuteronomy. (The Greek heading of Ps 94 (MT 95) «Αἶνος ᾠδῆς τῷ Δαυιδ», and Heb 4:7 «ἐν Δαυὶδ λέγων», place it in David; Hebrews is later Scripture and is recorded as such.) **Changed:** in the order of writing, item 2 is to be read after item 4 (Deuteronomy): Genesis; Numbers; Deuteronomy; the Psalms (12 and 78 in David's day, 95 after the wilderness); Jeremiah. The passage numbers of section 2, which the queue lines cite, are left as they are. No queue line rests on this order, and none is appended. The earlier wording is kept above.
 3. **Numbers.** The generation that did evil, consumed in forty years (32:13).
 4. **Deuteronomy.**
    - "This evil generation" shall not see the land (1:35).
@@ -334,6 +339,8 @@ Each link was looked up in the matrix, the book's Pass 3 `links.jsonl` and its `
   - L1: Deut 2:16 «תַּמּוּ כָּל־אַנְשֵׁי הַמִּלְחָמָה לָמוּת» / Num 14:35 «יִתַּמּוּ וְשָׁם יָמֻתוּ»; Num 14:33 «עַד־תֹּם פִּגְרֵיכֶם».
 
 **Missing, and queued:** Deut 2:14 «עַד־תֹּם כָּל־הַדּוֹר» → Num 32:13 «עַד־תֹּם כָּל־הַדּוֹר». The words are identical, and both speak of the sentence on the wilderness generation.
+
+*Corrected in review 3 by d06, 2027-01-02.* The reference of facts gives Numbers 1445-1406 BC and Deuteronomy 1406 BC, so the two books overlap, and the rule in force when the study was written is that a link between overlapping books is directed only on a basis that the texts give, "and that basis is recorded with the link" (decisions-review1-d07 R2; d01 rule 3; d04 R6). The completion of Deut.2.13b>L1 (→ Num 14:33-35) and the added link Deut.2.13b → Num.32.6b were queued without a basis of direction. The texts give one: Deut 1:3 dates Moses' speeches «בְּאַרְבָּעִים שָׁנָה בְּעַשְׁתֵּי־עָשָׂר חֹדֶשׁ», and Deut 3:12-20 tells as past the giving of the land beyond the Jordan to Reuben and Gad that Num 32 narrates, while Num 14:26-35 is the sentence spoken at Kadesh, which Deut 1:34-40 and 2:14-16 retell. **Changed:** this basis is recorded here, and a line is appended to deuteronomy/queue.jsonl (phase "review 3 of the concept studies") giving it for the two queued lines. The links themselves are unchanged. The earlier wording is kept above.
 
 **Considered and not queued:**
 - Mark 9:19 / Matt 17:17 / Luke 9:41 «ἄπιστος» → Deut 32:20 «οὐκ ἔστιν πίστις». It shares a root, not a word, and the Mark record keeps it as an observation.
