@@ -121,6 +121,7 @@ The dates follow the reference of facts. Several books' ranges overlap, and the 
 **Jeremiah, Ezekiel, Lamentations**
 - **P51. Jer 3:17 (Jer.3.14b). N (b).** «יִקְרְאוּ לִירוּשָׁלִַם כִּסֵּא יְהוָה וְנִקְוּוּ אֵלֶיהָ כָל־הַגּוֹיִם».
 - **P52. Jer 8:19 (Jer.8.18b). N.** «הַיהוָה אֵין בְּצִיּוֹן אִם־מַלְכָּהּ אֵין בָּהּ». The people ask this. Whether "her king" is YHWH or the human king is section 10 (c).
+  - *Decided in review 2 by d07, 2027-01-02 (rv2-d01-003):* the earlier wording is kept. P52 stands at the boundary, neither counted nor set apart, while 10 (c) is open, as Num 23:21 and Deut 33:5 stand (section 9), and its concept link is held (line of d07 in `jeremiah/queue.jsonl`). Handed on as HO-U0093-09, with HO-U0093-08. Counts elsewhere in this record that include P52 are to be read with it held.
 - **P53. Jer 10:7, 10 (Jer.10.1b). N.** «מִי לֹא יִרָאֲךָ מֶלֶךְ הַגּוֹיִם ... וּמֶלֶךְ עוֹלָם מִקִּצְפּוֹ תִּרְעַשׁ הָאָרֶץ». Rahlfs lacks 10:6-8 and 10:10 (section 10 (d)).
 - **P54. Jer 14:21 (Jer.14.19a). N (b).** «אַל־תְּנַבֵּל כִּסֵּא כְבוֹדֶךָ».
 - **P55. Jer 17:12 (Jer.17.12a). N (b).** «כִּסֵּא כָבוֹד מָרוֹם מֵרִאשׁוֹן מְקוֹם מִקְדָּשֵׁנוּ».
@@ -302,6 +303,7 @@ For each disputed placement, the readings are set out in section 12 and handed o
   - Both readings are recorded. Handed on (HO-U0093-08).
 - **(b) Num 23:21 and Deut 33:5: is "king" YHWH?** See section 9. Both readings are given with their support (the parallel and context, against Rahlfs «ἀρχόντων» and «ἄρχων»). Handed on with (a) in HO-U0093-08, since the entry names them as "near".
 - **(c) Jer 8:19 «אִם־מַלְכָּהּ אֵין בָּהּ».** The parallel «הַיהוָה אֵין בְּצִיּוֹן» supports YHWH as Zion's king. A human king in Zion is also possible. Counted as YHWH by the parallel, with the other reading kept.
+  - *Decided in review 2 by d07, 2027-01-02 (rv2-d01-003):* not closed. Added to the support of each reading: for YHWH, his answer in the same verse, «מַדּוּעַ הִכְעִסוּנִי בִּפְסִלֵיהֶם בְּהַבְלֵי נֵכָר», which turns the people's question to his own presence, and Jeremiah's naming of YHWH as king in 10:7, 10; for a human king, the chapter's opening «עַצְמוֹת מַלְכֵי־יְהוּדָה» (8:1). The Greek gives no ground that tells Jer 8:19 apart from Num 23:21 and Deut 33:5: the record states none, and in all three the parallel or the context is the support for YHWH while the wording admits the other referent. So the three are treated alike: each stands at the boundary, neither counted nor set apart, with its readings recorded (decisions-review1-d04, R4; decisions-review2-d02 rule 5, d05 rule 7, d08 rule 4, d11 S2). Handed on as HO-U0093-09.
 - **(d) Jer 10:6-8, 10.** Rahlfs lacks 10:6-8 and 10:10 (it prints 10:9 between 10:4 and 10:5), so the Greek has neither «מֶלֶךְ הַגּוֹיִם» nor «מֶלֶךְ עוֹלָם». Citation needed for the Hebrew witness to the shorter text (4QJer^b, DJD XV).
   - Rev 15:3-4 follows the Hebrew's "who would not fear you", according to the link record.
 - **(e) «יְהוָה מָלָךְ» (Ps 93:1; 96:10; 97:1; 99:1).** The form is a perfect. It may mean "YHWH reigns" (stative) or "YHWH has become king" (inceptive).
@@ -378,6 +380,7 @@ None is closed here. Where my reading favours one answer, every reading is given
 - HO-U0093-06: the book matters named together.
 - HO-U0093-07: the sense of «יְהוָה מָלָךְ».
 - HO-U0093-08: Deut 32:8, with Num 23:21 and Deut 33:5.
+- *Decided in review 2 by d07, 2027-01-02:* HO-U0093-09 (Jer 8:19, with HO-U0093-08) is added by the decision on rv2-d01-003. On rv2-d01-004 (for the list): the entry's Books field records the books of the merged records and does not bound the concept, so the study's concept links in the sixteen further books stand as queued where the passage meets the entry's Description, Includes and Excludes; the widening of the field is recommended to the project director (**for jim**), in `council/register/decisions-review2-d07.md`. The study did not hand the field on, and the register entry stands as its handing-on.
 
 **Queued** (phase "concept study U0093"):
 - **Concept links to U0093.** One line for each counted passage id not held by a merged record of U0093 (105 lines; a 106th, for Rev.19.4a, is added in review 2 by d01, 2027-01-02), each naming its P number.

@@ -220,6 +220,7 @@ Thirty-six passages are counted in eight books. The test each passage meets is g
   - Described (b). Returning to what was sold is what the jubilee gives: «וְהָיָה מִמְכָּרוֹ ... עַד שְׁנַת הַיּוֹבֵל וְיָצָא בַּיֹּבֵל וְשָׁב לַאֲחֻזָּתוֹ» (Lev 25:28). In the day of wrath there will be no such return.
   - The reading is open (section 7, D09). No link is held, and one is queued (Q01). *Corrected in review 2 by d01, 2027-01-02: Q01 is withdrawn, and the relation is an observation (section 9).*
   - LXX differs: «ὁ κτώμενος πρὸς τὸν πωλοῦντα οὐκέτι μὴ ἐπιστρέψῃ» ("the buyer shall no more return to the seller").
+  - *Decided in review 2 by d07, 2027-01-02 (rv2-d01-002):* the earlier wording is kept. P32 stands at the boundary, neither counted nor set apart, while D09 is open, and its concept link is held (line of d07 in `ezekiel/queue.jsonl`). The count of the passage rests on reading (a) alone, and the text admits (b): the verse names neither the jubilee nor redemption nor release. Handed on as U0115.H06.
 - **P33. Ezek 11:14-16** (Ezek.11.14a; not merged).
   - Text: «בֶּן־אָדָם אַחֶיךָ אַחֶיךָ אַנְשֵׁי גְאֻלָּתֶךָ וְכָל־בֵּית יִשְׂרָאֵל כֻּלֹּה אֲשֶׁר אָמְרוּ לָהֶם יֹשְׁבֵי יְרוּשָׁלִַם רַחֲקוּ מֵעַל יְהוָה לָנוּ הִיא נִתְּנָה הָאָרֶץ לְמוֹרָשָׁה» (11:15).
   - Named (a). The exiles are Ezekiel's brothers, "the men of your redemption": the kin with whom he stands in the right of redemption. The Jerusalemites claim the exiles' land as their own.
@@ -420,6 +421,7 @@ Links point from the later text to the earlier. Each was checked in the matrix, 
   - (b) The seller will not live to recover his sale, because all perish alike. Support: «וְעוֹד בַּחַיִּים חַיָּתָם» and «כִּי חָרוֹן אֶל־כָּל־הֲמוֹנָהּ» (7:12), without a word of the jubilee.
   - LXX «ὁ κτώμενος πρὸς τὸν πωλοῦντα οὐκέτι μὴ ἐπιστρέψῃ» differs from both. The link is queued with both readings (Q01).
   - *Corrected in review 2 by d01, 2027-01-02:* the link is withdrawn while the reading is open, and the relation to Lev 25:27-28 stands as an observation with the wording above (section 9, Q01). Whether the passage is counted on reading (a) is entered in the dispute register (rv2-d01-002).
+  - *Decided in review 2 by d07, 2027-01-02 (rv2-d01-002):* not closed. Both readings stand with their support; the passage is placed as undetermined (P32), its concept link is held, and the reading is handed on (U0115.H06). A passage is not counted on a reading that the record itself keeps open (decisions-review2-d02 rule 5, d05 rule 7, d08 rule 4, d11 S2). One point of support is added to (b)'s wording: «וְעוֹד בַּחַיִּים חַיָּתָם» may also be read "even while they are yet alive", that is, the return is denied to the living seller, which agrees with (a) and (b) alike and does not decide between them.
 - **D10. Ezek 11:15 «אַנְשֵׁי גְאֻלָּתֶךָ».**
   - MT: "the men of your redemption", the kin who share Ezekiel's right of redemption.
   - LXX (Rahlfs): «οἱ ἄνδρες τῆς αἰχμαλωσίας σου», "the men of your captivity".
