@@ -137,3 +137,16 @@ The six items are sound and are not repeated. Item 1 (the cry "have mercy" not a
 None were handed on. The notes say every open matter "was settled from the wording". That judgement is not sound for the placement (rv1-d03-004) and the identity of the Branch (reading (f)), which the entry and the council left open. The answer to H-Zech-14 (Isa 62:11, direction settled, kind allusion) is sound and queued; so is the retyping of Zech.9.9a>L1 to Ps 72:8 with its direction, whose ground (the psalm's heading and close) the record states.
 
 **Count for U0482:** corrections 2; readings added 2; register entries 2.
+
+## Totals
+
+| Study | Corrections | Readings added | Register entries |
+|---|---|---|---|
+| U0051 | 0 | 2 | 0 |
+| U0522 | 4 | 2 | 0 |
+| U0027 | 0 | 1 | 2 |
+| U0824 | 2 | 1 | 1 |
+| U0482 | 2 | 2 | 2 |
+| All | 8 | 8 | 5 |
+
+The most serious finding: U0482 settles, and hands nothing on, matters the entry and the council left open (the king's line and his placement beneath U0096, and his identity with the Branch), although its own record says the placement is for the council (rv1-d03-004; readings (e) and (f)). Across the studies the recurring matter is links made or confirmed on one shared word or on common words (rv1-d03-001, -002, -003, -005), for which the council has no common rule.
