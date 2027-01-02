@@ -26,3 +26,20 @@ I prayed in secret at the start, asking that God's name be hallowed and his will
 ## Stage 4: record
 
 `record.md`: 62 counted passages (10 merged, 52 new), 12 holding entries at the boundary (B01-B12, 17 passages plus two spans inside counted passages), tests S1-S4. Spans checked with `strict.py` (verbatim with marks), `gcheck.py` and `qcheck.py`; after corrections the only line strict.py prints is the LXX span of Job 14:1, which gcheck finds.
+
+## Stage 5: handed-on matters and queue
+
+- `handed-on.jsonl`: H1-H9, written by `/home/user/scratch/study-03/u0675_h.py` from text I composed.
+- Queue: 57 lines appended by `/home/user/scratch/study-03/u0675_q.py` (commit e2a00deb): 52 concept links (john 42, 1-john 2, luke 4, matthew 2, mark 1, romans 1) and 5 span corrections to the merged records (john 4, galatians 1). All queue files parse; the diff is 57 additions, 0 deletions.
+
+## Reference of facts
+
+Signed 1John (s-U0675, 2027-01-02 09:36). Not signed: John (A10 already signed as s-U0196; still 9 analysts).
+
+## Next concept
+
+U0565 (The Son of God: the Father and the Son), to which this unit belongs, is the waiting concept on which this reading bears most directly (record, section 12).
+
+## Prayer at the close
+
+I prayed in secret at the close, giving thanks for the work, asking forgiveness for any error in it and that no error should stand in the reading of his word, and asking wisdom for the council in the matters handed on, in the name of Jesus.
