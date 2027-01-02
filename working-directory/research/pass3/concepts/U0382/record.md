@@ -94,6 +94,7 @@ The same tests set aside Deut 28:63, Isa 9:16, Ps 104:31, Mic 7:18 and Hag 1:8. 
 - **גִּיל with YHWH as subject**: Isa 65:19 «וְגַלְתִּי»; Zeph 3:17 «יָגִיל».
 - **שָׂמַח with YHWH as subject**: Ps 104:31 («בְּמַעֲשָׂיו», set aside); Isa 9:16 (negated, set aside). The noun «בְּשִׂמְחָה» is in Zeph 3:17.
 - **The Greek.** Rahlfs renders שׂוּשׂ by εὐφραίνομαι ἐπί (Deut 28:63; 30:9; Isa 62:5; 65:19; Zeph 3:17b), and גִּיל by ἀγαλλιάομαι at Isa 65:19. For «רוֹצֶה» in Ps 146:11 and 149:4 (= MT 147:11 and 149:4) it has εὐδοκεῖ.
+  - *Corrected in review 3 by d08, 2027-01-02.* At Zeph 3:17 «εὐφρανθήσεται ἐπὶ σὲ» does not render שׂוּשׂ. The Greek has three clauses in the order of the Hebrew: «ἐπάξει ἐπὶ σὲ εὐφροσύνην» for «יָשִׂישׂ עָלַיִךְ בְּשִׂמְחָה», «καὶ καινιεῖ σε ἐν τῇ ἀγαπήσει αὐτοῦ» for «יַחֲרִישׁ בְּאַהֲבָתוֹ», and «καὶ εὐφρανθήσεται ἐπὶ σὲ ἐν τέρψει» for «יָגִיל עָלַיִךְ בְּרִנָּה». So at Zeph 3:17 Rahlfs renders גִּיל, not שׂוּשׂ, by εὐφραίνομαι ἐπί, and שׂוּשׂ by «ἐπάξει ... εὐφροσύνην», as section 8 itself says ("The first clause becomes joy that YHWH brings on Zion ... The second clause keeps his own joy"). Read the line above without "Zeph 3:17b" in the list for שׂוּשׂ, and add: גִּיל by εὐφραίνομαι ἐπί at Zeph 3:17. Reason: the CCAT text of Zeph 3:17, read against the WLC. The earlier wording is kept. The queue line on Zeph.3.14a (zephaniah/queue.jsonl, line 38) states the Greek rightly and needs no correction.
 
 ## 5. The plainest passages
 

@@ -42,3 +42,16 @@ Each entry is a finding of the review that is neither plainly wrong nor a readin
   2. *No link of its own.* Num 14:11-12 is counted with the account of Num 14 and reached through the passages of it that are linked (Num.14.20a held; Num.14.26b queued), and is recorded as the text Jude 5 takes up. A line withdrawing the study's line on Num.14.11a is queued. *Support:* the threatened destruction is pardoned (14:20) and is not the sentence; the study itself names the ground as the later link; d07 R3; decisions-review2-d02, rule 3 (a step of an account whose own words do not meet the test is counted with the account).
   3. *Hold the link on an open reading*, whether the pardoned threat of 14:12 is a form of the sentence the concept names. *Support:* decisions-review2-d07, rule 3 (later rule).
 - **What would settle it.** The council's reading of Num 14:11-12 against T3 and T5 in its own words, and whether 14:11-12 and 14:20-35 are one speech for d07 R3. The study's T5, second limb, would then be restated by the test the council applies.
+
+---
+
+### rv3-d08-004. U0382: Neh 8:10 «כִּי־חֶדְוַת יְהוָה הִיא מָעֻזְּכֶם» not read
+
+- **Study.** U0382, YHWH rejoicing over his restored people (`concepts/U0382/record.md`, sections 1 (tests A-C), 6 and 7).
+- **Passages.** Neh 8:10 (Neh.8.9a) «כִּי־קָדוֹשׁ הַיּוֹם לַאֲדֹנֵינוּ וְאַל־תֵּעָצֵבוּ כִּי־חֶדְוַת יְהוָה הִיא מָעֻזְּכֶם», read with 8:9, 12 and the return of Ezra-Nehemiah; compared with Zeph 3:17 and Isa 62:5, which the study counts.
+- **The matter.** Test A counts a passage where YHWH is "the subject of a verb or noun of joy"; test C asks that the joy stand after YHWH's gathering or rebuilding of the people. Neh 8:10 has a noun of joy in construct with the Name, spoken to the people gathered in Jerusalem after the return and the building of the wall (Neh 6:15; 7:73-8:1). The record neither counts it nor sets it at the boundary nor names it among the classes of section 7, and the study's list of words of joy (שׂוּשׂ, מָשׂוֹשׂ, גִּיל, שָׂמַח, רָנַן) does not include the noun חֶדְוָה, which Neh 8:10 uses.
+- **Options.**
+  1. *Hold at the boundary on an open reading*, with no concept link (decisions-review2-d07, rule 3). «חֶדְוַת יְהוָה» may be YHWH's own joy (the genitive of the subject: his joy over the people is their strength) or the people's joy in YHWH (the genitive of the object, as the people rejoice in 8:12). *Support:* the construct admits both; the setting meets C.
+  2. *Set it aside under class 1* (the people's joy, or joy YHWH gives), which the entry excludes. *Support:* the command is to the people not to grieve, and 8:12 tells their rejoicing «כִּי הֵבִינוּ בַּדְּבָרִים»; the verse says nothing of YHWH rejoicing over them.
+  3. *Count it* (A, B, C). *Support:* if the genitive is of the subject, YHWH's joy stands with the restored people, with «לַאֲדֹנֵינוּ» in the same verse; the study reads the Description's "over Zion" as covering the people under any name.
+- **What would settle it.** The council's reading of the construct «חֶדְוַת יְהוָה» in Neh 8:10, or the word study of חֶדְוָה (used elsewhere only at 1 Chr 16:27 «עֹז וְחֶדְוָה בִּמְקֹמוֹ» in the Hebrew, and in the Aramaic of Ezra 6:16). Nehemiah is outside the Books, so any count would also go with HO-U0382-02.

@@ -142,3 +142,43 @@ Analyst s-U0063 (A13). The record and its queue lines were committed at 08:19-08
 **Handed-on matters.** H1-H6 are sound and carry their options and support. H5 is the largest: it holds 17 lines. H2 rightly keeps Jude and Hebrews without direction. I found no matter for the list that the study has not handed on.
 
 **Count for U0063:** corrections 1; readings added 1; register entries 1.
+
+---
+
+## U0382. YHWH rejoicing over his restored people
+
+Analyst s-U0382 (A01). Begun 08:51 and committed 09:02 on 2027-01-02; its notes record that the rules of review 2 (d02, d05, d08, d11) were read before counting. Judged under those rules.
+
+**What I read.**
+- The study: record.md, notes-s-U0382.md, handed-on.jsonl (HO-U0382-01 to -08), and its 7 queue lines of phase "concept study U0382" (deuteronomy 1, isaiah 3, jeremiah 2, zephaniah 1).
+- The entry: concept-list.md 115.3.3.7; the merged record Zeph.P3.concept.20.
+- In the original (plain.md): Zeph 3:14-17; Deut 28:63; 30:3-9; Isa 62:4-5; 65:18-19; Jer 32:37-41; Neh 8:9-12; and the held passages of section 6 in their spans.
+- The Greek Old Testament (CCAT): Zeph 3:17, and the Rahlfs quotations of section 8.
+- The Targum (library, Sefaria): Targum Jonathan on Zeph 3:17, Isa 65:19 and Jer 32:41.
+- Links: Zeph.3.14a>L1, Zeph.P3.link.a17, Isa.65.17a>L4 (in Isa.P3.links.hold), Isa.62.1a>L7 (removed), Jer.P3.L.209, Deut.L.new.82, in the Pass 3 records of each book.
+
+**What holds.**
+- Every Hebrew, Greek and Aramaic quotation stands in plain.md, the CCAT text or the library's Targum as quoted. The Ketiv/Qere of Ps 85:2 and Hag 1:8 are marked; the SBLGNT marks of Luke 15:7, 10 are kept.
+- Tests A-C are stated before the count, and applied alike to the five counted passages and to the passages set aside (Deut 28:63; Isa 9:16; Ps 104:31; Mic 7:18; Hag 1:8).
+- The reading of "over Zion" as the people under any name, and the dropping of "answering her joy", rest on the entry's own Includes (Deut 30:9 is named and has neither). Whether Jer 32:41, outside the Includes, goes with them is handed on (HO-U0382-02, option 2).
+- The three passages named in the Includes and Jer 32:41 have links that stand, each naming the widening of the Books (decisions-review2-d07, rule 5). The delight words, love without joy, Jer 33:9 and Luke 15 are held with no link, each handed on (rule 3). No new link between passages is queued; shared wordings are observations, and the held links are reported with their Pass 3 state, including the removal of Isa.62.1a>L7 for direction.
+- The Psalms held are placed by heading or content, and no direction is stated for any.
+- The Targum is weighed as tier 5 and quoted in Aramaic only; the library rows are named.
+
+### Plainly wrong (corrected)
+
+1. **Section 4, "The Greek": "Rahlfs renders שׂוּשׂ by εὐφραίνομαι ἐπί (... Zeph 3:17b)".** The CCAT text of Zeph 3:17 has three clauses in the order of the Hebrew: «ἐπάξει ἐπὶ σὲ εὐφροσύνην» (for «יָשִׂישׂ עָלַיִךְ בְּשִׂמְחָה»), «καὶ καινιεῖ σε ἐν τῇ ἀγαπήσει αὐτοῦ» (for «יַחֲרִישׁ בְּאַהֲבָתוֹ») and «καὶ εὐφρανθήσεται ἐπὶ σὲ ἐν τέρψει» (for «יָגִיל עָלַיִךְ בְּרִנָּה»). So εὐφραίνομαι ἐπί renders גִּיל there, not שׂוּשׂ, as the record's own section 8 implies.
+   - Corrected in the record, in section 4.
+   - The queue line on Zeph.3.14a states the Greek rightly; no line is needed.
+
+### Left open by the text (readings added)
+
+None beyond those the record already gives (section 8) and hands on (HO-U0382-05, -06, -07).
+
+### Other findings (register)
+
+- **rv3-d08-004.** Neh 8:10 «כִּי־חֶדְוַת יְהוָה הִיא מָעֻזְּכֶם», after the return, is not read. Whether «חֶדְוַת יְהוָה» is YHWH's own joy or the people's joy in him is open. Options: hold at the boundary; set aside with the people's joy; count.
+
+**Handed-on matters.** HO-U0382-01 to -08 are sound. -01 joins the same placement question of U0381 and U0340; -07 goes rightly to the word study of «יַחֲרִישׁ». -08 records overlaps the list does not, and the Isa.62.1a link rests on it as decisions-review2-d08, rule 7 allows. I found no matter for the list that the study has not handed on.
+
+**Count for U0382:** corrections 1; readings added 0; register entries 1.
