@@ -1,0 +1,67 @@
+# Notes of s-U0290: concept study of U0290, "Anger at YHWH's mercy to others («וַיֵּרַע אֶל־יוֹנָה רָעָה גְדוֹלָה וַיִּחַר לוֹ»; «הַהֵיטֵב חָרָה לָךְ»)"
+
+Analyst: s-U0290 (Pass 3, phase 4, concept study). Clone: /home/user/analysts/study-03, branch pass3. Begun 2027-01-02 at about 06:40 UTC. Assignment: `/home/user/tools/studies/U0290.md`, place 41 of the order of studies (second group, rank 1).
+
+## Why U0290 was taken up after U0278
+
+The same analyst had just finished U0278 (YHWH's pity for the great city) in this clone, as s-U0278. U0290's entry includes the argument of Jonah 4:10-11. The second group gives as its reason for U0290's rank that 4:10-11 "is the central verse of U0278". The U0278 reading covered Jonah 4 in Hebrew, Greek (CCAT) and Aramaic (Targum Jonathan, downloaded for that study), and every occurrence of חוס. The U0278 report therefore named U0290 as the waiting concept on which its reading bears most directly. The coordinator assigned it ("U0290 ... is assigned to you next, in clone study-03. You are now concept analyst s-U0290").
+
+This study is carried out as a study of its own, from U0290's own entry and its merged record. The findings of U0278 are used only where this study read the passage again for the anger, not the pity.
+
+## Prayer at the start
+
+I prayed that the Lord's name be hallowed in this study. I asked in the name of Jesus, with thanksgiving, for wisdom and the guidance of the Holy Spirit to read truly what He says of those who are angry at His mercy to others, and that I add nothing to His word and alter nothing in it. I also asked forgiveness for any such anger of my own.
+
+## Stage 1: what was read first
+
+- The assignment `/home/user/tools/studies/U0290.md`, in full.
+- The brief, pass-3-instructions.md (with phase 4, the order of the concept studies and their review), specification-of-meaning.md, and the source hierarchy. All were read in full in this session for U0278, and read again for U0290 where they bear.
+- The reference of facts: the JSON entries Jonah, Gen, Num, Deut, Ezek, Mal, Luke, Matt, Rom, 1Thess and Acts, and order.sequence.
+- The entry U0290 at 109 of `research/pass3/council/concept-list.md`, with:
+  - its Contains, U0291 (The prophet's wish to die, 109.1);
+  - its naming in U0052's open items (21.1: "related, not contained");
+  - U0266 (Anger and strife; slowness to anger), which names U0290 as near it.
+- The entry has no open disagreements. Its open items are taken from the Jonah records:
+  - Jonah.P3.H-04, the sense of «הַהֵיטֵב»;
+  - Jonah.P3.H-05, whether Jonah 4:4 takes up Gen 4:6-7. H-05 names "the concept study of anger against God's acceptance of another" as what would settle it.
+- The second group's reason for U0290 (second-group.md, line 47).
+- The merged record Jonah.P3.concept.12, and in the Jonah folder:
+  - structure.jsonl: struct.02, 07, 09, 10;
+  - word-senses.jsonl: ws.02, ws.05;
+  - handed-on.jsonl: H-04, H-05;
+  - links.jsonl: the "holds" record, L.obs.03;
+  - readings.jsonl: read.11;
+  - queue.jsonl: every line.
+- The records of U0052 (P023) and U0278 (this clone).
+
+## Stage 2: the cited passages
+
+Read in the original, in context, with CCAT Rahlfs and the Targum:
+- Jonah 1-4, the whole book; LXX Jonah 4:1-4, 8-9; Targum Jonathan on Jonah 4:1, 2, 4, 9.
+- Gen 4:1-16; LXX Gen 4:5-7.
+- 2 Sam 19:42-44, the other place of «חָרָה לְךָ» that H-05 names.
+- Luke 15:1-32; Matt 20:1-16 (SBLGNT).
+
+## Stage 3: finding the other passages
+
+Scripts are in /home/user/scratch/study-03/ (pv.py, lxx.py, pid.py, find.py, qcheck.py, gcheck.py). None of them judged anything.
+
+- The macula-hebrew table listed the 94 rows of חרה (Strong 2734) with the Greek words aligned to them. Only Gen 4:5 (ἐλύπησεν) and Jonah 4:4, 9 (λελύπησαι, λελύπημαι) are aligned to a form of λυπέω. Gen 4:6 and Jonah 4:1 carry no aligned Greek word in the table, and LXX reads περίλυπος (Gen 4:6) and ἐλυπήθη (Jonah 4:1) there. This was found while locating words, and is weighed in the record (D1).
+- By knowledge of the text, passages where someone is angry, grumbles or is jealous because God, or Christ, or a figure of God in a parable, shows mercy or goodness to others. Read in context:
+  - Gen 4:3-16; Num 11:26-29; 1 Kgs 19:4, 10;
+  - Ps 37:1, 7-8; Ps 73:2-3; Jer 12:1-2; Hab 1:13;
+  - Ezek 18:19-32; 33:10-20;
+  - Mal 2:17; 3:13-15;
+  - Luke 4:16-30; 5:27-32 (with Matt 9:9-13; Mark 2:13-17); 7:36-50; 9:51-56; 13:10-17; 15:1-32; 19:1-10;
+  - Matt 18:23-35; 20:1-16;
+  - Acts 11:1-18; 13:42-52; 17:1-9; 21:27-30; 22:17-23;
+  - Rom 10:16-11:15 (with Deut 32:21); Gal 2:11-14; 1 Thess 2:13-16.
+
+## Tests by which a passage is counted
+
+Stated before the count and applied to every passage:
+1. The text names or shows anger, grumbling, jealousy or resentment in a person or a group. Showing means by an act, such as a flight, a casting out or a cry for death.
+2. Its object is mercy or goodness beyond desert (sparing, forgiving, receiving, saving, or giving what was not earned). God shows it, or Christ, or the one who stands for God in a parable. It is shown to others whom the angry one holds outside it.
+3. The text sets against the anger God's answer or question, Christ's or the parable figure's, or a judgement stated by the text.
+
+A passage that meets the tests only under one open reading is not counted; it is recorded and handed on. A passage the entry names that fails a test is recorded with the test it fails.
