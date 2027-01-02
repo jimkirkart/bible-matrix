@@ -1,0 +1,47 @@
+# Review 2 of the concept studies: member d12
+
+Standing council of the Pass 3 concept council. Review 2 of the concept studies, held when one hundred studies were finished; it covers the 44 studies finished since review 1 (Pass 3 instructions, "Review of the concept studies (part of phase 4)"). Member d12's share: U0342, U0744, U0700. d12 took no part in writing any of them. Date: 2027-01-02. Clone: council-g12, branch pass3. Assignment: `/home/user/tools/council/review2-d12.md`.
+
+Each study was tested against the text, the concept-study brief, the specification of meaning, the rules stated at the head of the four decision files of review 1 (`../register/decisions-review1-d01.md`, `-d04.md`, `-d07.md`, `-d10.md`), and the points from the first review given to the studies (`/home/user/tools/studies/U0158.md`, the same points in each study's assignment). Scripts in `/home/user/scratch/council-g12/` located and printed text: `qchk.py` located every «» quotation of a record in the Hebrew and Greek of the 66 books (`plain.md`); `lxxchk.py` and `pv.py` located and printed the CCAT Rahlfs text; `spanchk2.py` checked that the span of every queued concept link stands in the verses it names; `v.sh` printed verses. They judged nothing. Every finding below was made by reading the passages in context.
+
+Findings are given under the three headings of the assignment: plainly wrong (corrected); left open by the text (reading added); other findings (entered in the dispute register, `../register/review2-d12.md`). The soundness of each study's handed-on matters is recorded at the end of its section. Each note put in a record begins "Corrected in review 2 by d12, 2027-01-02" or "Added in review 2 by d12 (2027-01-02)" and keeps the earlier wording. Each queue line appended carries the phase "review 2 of the concept studies".
+
+---
+
+## U0342. YHWH King of Israel, shepherd of the gathered flock
+
+**Entry:** 46.3 of `research/pass3/council/concept-list.md` (named also at 43.6). **Study:** `research/pass3/concepts/U0342/` (record.md, notes-s-U0342.md, handed-on.jsonl with HO-U0342-01 to -03); 29 queue lines, phase "concept study U0342", in 11 books.
+
+**What I read.** The entry (46.3, with 43.6 and the entries of U0103 and U0343 beside it); the record, notes and handed-on matters in full; all 29 queue lines (the 9 that are not concept links in full; the 20 concept links each checked by script that its span stands in its verses, and read for its basis). In Hebrew, printed from `plain.md` and read in context: Exod 15:13-18; Ps 74:1-14; 80:1-4, 13-17; 95:1-7; Mic 2:12-13; 4:6-9; 7:14-15; Isa 24:23; 40:9-11; 52:7-12; 63:11-19; Zeph 3:14-20; Jer 3:14-17; Ezek 20:32-38; Zech 9:9; Obad 21. In Greek: Matt 25:31-34; Luke 12:31-32; John 1:49; 12:12-16; Heb 4:7; Rev 7:9, 15-17; 19:15-16. Rahlfs (CCAT), printed and read: Mic 2:13; 4:7; Zeph 3:15-16; Isa 40:9; 52:12; Jer 3:14; Ezek 20:37; every other Rahlfs quotation of the record was located. The link records named by the study were looked up in each book's `pass3/links.jsonl` and `prep/matrix.md`: Zeph.3.14a>L0-L3, Zeph.3.18a>L0, John.12.14a>L0-L1, John.12.12a>L4, Mic.4.6a>L0, Ezek.20.32b>L2-L3, Matt.25.31b>L5, Ps.77.17a>L0, Obad.1.19a>L3. The dates and signatures of the books used were read in `facts/order-of-writing.json`.
+
+Every Hebrew and Greek quotation of the record stands in the text as quoted (in section 4, «ὁ βασιλεύς ... ὥσπερ ὁ ποιμήν» gives the final acute where SBLGNT, mid-sentence, prints the grave; no sense turns on it). Every Rahlfs quotation stands in CCAT. The study keeps the first hearers' understanding apart from later disclosure at each passage that later Scripture takes up. It brings no doctrine to the text. Its one outside source, BDB, is in the library and is cited for senses only, and its textual claims without a source are marked "citation needed". Its links point from the later text to the earlier, and it looked each up in the matrix, the links record and the queue, as the first review asked. It closes none of the entry's open matters: each is handed on with every reading.
+
+### Plainly wrong (corrected)
+
+1. **Section 3, the order, and P03: Ps 74.** The record placed Ps 74 with the earliest Psalms because it "is headed לְאָסָף". Its content places it: «שִׁלְחוּ בָאֵשׁ מִקְדָּשֶׁךָ» (74:7), with «הַר־צִיּוֹן זֶה שָׁכַנְתָּ בּוֹ» (74:2) and «שָׂרְפוּ כָל־מוֹעֲדֵי־אֵל בָּאָרֶץ» (74:8), speaks of the sanctuary on Zion already burned. The council's rule is that a psalm is placed by its heading or content where the text gives ground (d01 rule 3), and rv1-d05-006 placed Ps 74 by these verses. Notes added at the order and at P03, keeping the earlier wording. Ps 80 has no such ground and stays at the book's place. No link or queued line depends on the place of P03 or P04; nothing queued.
+2. **Section 3, "Later disclosure, kept apart": John 12.** The record said that John discloses "Jesus is the King of Israel of Zeph 3:15" and that "the King in Zion's midst would come riding a donkey's colt". John cites «Μὴ φοβοῦ, θυγάτηρ Σιών· ἰδοὺ ὁ βασιλεύς σου ἔρχεται, καθήμενος ἐπὶ πῶλον ὄνου» (12:15). The king on the colt is Zechariah's (Zech 9:9, John.12.14a>L0, explicit citation), whom the record itself does not identify as YHWH (section 9). Only «Μὴ φοβοῦ ... Σιών» is joined to Zephaniah (Zeph 3:16, John.12.14a>L1, allusion), and the John analyst names Isa 40:9 as another candidate. John does not cite Zeph 3:15. The disclosure was restated in John's words (the crowd's title; the king who comes to the daughter of Zion as it is written; «ταῦτα ἦν ἐπ’ αὐτῷ γεγραμμένα», 12:16), and the question of Zeph 3:15 was added as reading (k) (below). Reason: the brief records what later Scripture discloses as the later text says it, and the council's rule is that a record does not state as disclosure what the text leaves open (d01 rule 6). The concept links queued on John.12.12a and John.12.14a rest on the passage's counting, which is entered in the register (rv2-d12-001); this correction makes no queued line wrong, and nothing is queued.
+
+### Left open by the text (reading added)
+
+1. **Section 10, reading (k): John 12:13-16 and Zeph 3:15.** (1) John discloses that Jesus is the King of Israel, YHWH in Zion's midst, of Zeph 3:15: the crowd's title is the title of Rahlfs Zeph 3:15, the citation opens with Zephaniah's words in place of Zechariah's «גִּילִי מְאֹד», and 12:16 says the things written were of him. (2) John joins a word of comfort to Zion to the king of Zech 9:9 and does not say that the King of Zeph 3:15 is the one who comes: the king on the colt is Zechariah's, «Μὴ φοβοῦ» may answer Isa 40:9 as well (Rahlfs Zeph 3:16 has «θάρσει σιων»), the title is already Nathanael's (John 1:49), and Zeph 3:15 is not cited.
+
+### Other findings (dispute register)
+
+- **rv2-d12-001.** P16 (John 12:12-16) is counted though it has no shepherding, against the study's own test (b) and its setting aside of John 1:49; d01 rule 4 and d04 R4.
+- **rv2-d12-002.** Matt 25:31-34 is counted and Rev 19:15-16 set aside, though in both the King acts toward the nations with the shepherd's word used of judging (d04 R4).
+- **rv2-d12-003.** The link candidate Zeph 3:15 → Mic 4:7 rests on the root מלך, the name and Zion; Isa 24:23 is nearer to Mic 4:7 in wording, and the Obadiah analyst removed Obad 21 → Mic 4:6 on the same ground. Link or observation, under rules of d01, d07 and d10 that differ in wording.
+- **rv2-d12-004 (for the reference of facts).** The analyst's notes report that it signed the Micah fact under four study names and other facts more than once. The signature lists show the same for this analyst and for the U0744/U0700 analyst across some 25 facts, most standing at ten.
+
+Tested and not entered: P12 (Jer 3:14-17) meets (b) through the shepherds YHWH gives (3:15) and the bringing to Zion one by one (3:14), and (a) by «כִּסֵּא יְהוָה» (3:17). P10 (Isa 63:11-19) meets (a) only as the rule whose loss is lamented (63:19), and the record says so. P15 (Luke 12:32) meets (b) by «τὸ μικρὸν ποίμνιον» addressed under «ὁ πατὴρ ὑμῶν», and (a) by the kingdom given; the relation to Mic 4:8 is kept as an observation. The order of Isaiah and Micah within their overlap is stated and no link rests on it.
+
+### The study's handed-on matters
+
+All three are sound and none is repeated in the register. HO-U0342-01 (H-Mic-02, who is «מַלְכָּם» in Mic 2:13) gives both readings with their wording and does not close the matter, though the study's reading inclines to YHWH. HO-U0342-02 (beneath U0093, or related) fairly gives both sides, and its answer to g04's doubt from Ezek 20:37 rests on a held link (Ezek.20.32b>L3). HO-U0342-03 (the Zephaniah record's numbering) is a question of how a book record is to be read, and the study rightly leaves it to the council.
+
+### Queued changes
+
+The 29 queue lines were read against the record. The spans of the 20 concept links stand in their verses; the concept links name their bases; the six lines of readings and the line on H-Mic-02 leave their matters open. The line on Zeph.3.14a proposing the link to Mic 4:7 is entered in the register (rv2-d12-003); the concept links on John.12.12a, John.12.14a and Matt.25.31b are entered in the register (rv2-d12-001, -002). The corrections made no queued line wrong, and no line was appended for U0342.
+
+**Count for U0342:** corrections 2; readings added 1; register entries 4 (rv2-d12-001 to -004).
+
+---

@@ -1,0 +1,52 @@
+# Dispute register: review 2 of the concept studies, member d12
+
+Standing council of the Pass 3 concept council, review 2 of the concept studies (Pass 3 instructions, "Review of the concept studies (part of phase 4)"). Member d12 reviewed U0342, U0744 and U0700 and took no part in writing any of them. Review: `../reviews/review-2-d12.md`. Notes: `../notes/2027-01-02-d12-review-2.md`.
+
+Each entry gives the study, the passages, the matter, each option with its support, and what would settle it. The reviewer decides none of them; by the instructions they are decided by members other than d12. Entries marked "for the list" concern whether the concept holds as the list states it, overlaps another, or whether a concept is missing from the list. Entries marked "for the reference of facts" concern the signatures of `facts/order-of-writing.json`. Matters the studies have already handed on in their `handed-on.jsonl` are not repeated here. The rules cited are those stated at the head of the four decision files of review 1 (`decisions-review1-d01.md`, `-d04.md`, `-d07.md`, `-d10.md`).
+
+---
+
+## U0342. YHWH King of Israel, shepherd of the gathered flock
+
+### rv2-d12-001. John 12:12-16 counted though it does not meet the study's test (b)
+
+- **Study.** U0342 (`research/pass3/concepts/U0342/record.md`, section 2 and P16; section 10 (k), added in review 2). Queue lines in `john/queue.jsonl` on John.12.12a and John.12.14a, phase "concept study U0342".
+- **Passages.** John 12:12-16; John 1:49; Zeph 3:14-16; Zech 9:9; Isa 40:9.
+- **Matter.** The study counts a passage when the wording gives both (a) YHWH's kingship and (b) his shepherding of his people "in one saying or one connected unit", and it sets in section 9 every passage "with only one of the two". John 12:12-16 has (a) («βασιλεὺς τοῦ Ἰσραήλ», 12:13; «ὁ βασιλεύς σου», 12:15) and no flock, no shepherding and no gathering. The study counts it "as the New Testament's taking up of Zeph 3:15-16, the title of this concept" and says so openly. The standing council's rules are that a passage is linked to a concept, and counted, only where it shows the concept itself (d01 rule 4; d04 R1), and that a study applies its own test alike (d04 R4). The same study sets aside John 1:49, which has the same title without the flock.
+- **Options.**
+  1. Keep P16 counted and the two concept links. Support: the passage takes up the wording of the concept's name (Zeph 3:15-16 by the held allusion John.12.14a>L1), and the later text is where the concept is taken up; the study states the exception.
+  2. Set P16 with the passages read and not counted, recorded as the place where the New Testament takes up Zeph 3:16 and the title, and correct the two queued lines by appended lines. Support: the study's own test and section 9 (John 1:49 set aside on the same ground); d01 rule 4; the link John.12.14a>L1 joins only «Μὴ φοβοῦ, θυγάτηρ Σιών» to Zeph 3:16, and the flock, which is what this concept adds to U0093, is in neither John 12 nor Zeph 3:16.
+  3. Keep the passage as a relation of the concept (the taking up of its name) in section 5, without a concept link.
+- **What would settle it.** Reading John 12:12-16 against the study's test (b) and d01 rule 4, with reading (k) of section 10 (whether John says that the King of Zeph 3:15 is the one who comes).
+
+### rv2-d12-002. Matt 25:31-34 counted and Rev 19:15-16 set aside on the same ground
+
+- **Study.** U0342 (record P14; section 9, the last bullet). Queue line in `matthew/queue.jsonl` on Matt.25.31b.
+- **Passages.** Matt 25:31-34; Rev 19:15-16; Ezek 34:17; Rev 7:9, 17.
+- **Matter.** Test (b) is YHWH's "shepherding of his people". The study sets Rev 19:15-16 aside because «ποιμανεῖ αὐτοὺς ἐν ῥάβδῳ σιδηρᾷ» is said "over the nations, not his flock". It counts Matt 25:31-34, where «συναχθήσονται ἔμπροσθεν αὐτοῦ πάντα τὰ ἔθνη» and the King separates them «ὥσπερ ὁ ποιμὴν ἀφορίζει τὰ πρόβατα ἀπὸ τῶν ἐρίφων». In both the King is named («ὁ βασιλεύς», Matt 25:34; «Βασιλεὺς βασιλέων», Rev 19:16), the objects are the nations, and the shepherd's word is used of a judging. d04 R4: a study applies its own test alike.
+- **Options.**
+  1. Both counted. Support: in each the King acts toward the nations with the shepherd's act or word; Matt 25:32 and Rev 19:15 stand in the same kind of scene of the King's judging at his coming.
+  2. Matt 25 counted, Rev 19 not, as the study has them. Support: in Matt 25 the sheep are distinguished and received as the King's own («Δεῦτε, οἱ εὐλογημένοι τοῦ πατρός μου», 25:34), so a flock is named within the nations; in Rev 19:15 «ποιμανεῖ» is joined to the sword that strikes (πατάξῃ) and to the winepress, and no flock is named.
+  3. Neither counted. Support: in both the shepherd's word is used of judging the nations, not of shepherding his people, and test (b) names his people.
+- **What would settle it.** Reading Matt 25:31-34 and Rev 19:15-16 against test (b), with the council's decision on HO-U0103-04 (the sense of ποιμαίνω in Revelation).
+
+### rv2-d12-003. The link candidate Zeph 3:15 → Mic 4:7: link or observation
+
+- **Study.** U0342 (record section 5, item 3; section 13). Queue line in `zephaniah/queue.jsonl` on Zeph.3.14a ("Link candidate for the link families (allusion, probable)").
+- **Passages.** Zeph 3:14-15, 19; Mic 4:6-8; Isa 24:23; Isa 52:7; Ps 146:10; Obad 21.
+- **Matter.** The ends are «מֶלֶךְ יִשְׂרָאֵל יְהוָה בְּקִרְבֵּךְ» (Zeph 3:15) and «וּמָלַךְ יְהוָה עֲלֵיהֶם בְּהַר צִיּוֹן» (Mic 4:7). The words shared are the root מלך (a noun in one, a verb in the other), the name YHWH, and Zion (Zeph 3:14 «בַּת־צִיּוֹן»; Mic 4:8 «בַּת־צִיּוֹן»). YHWH's reign in Zion is said in other books in words as near as these: Isa 24:23 «כִּי־מָלַךְ יְהוָה צְבָאוֹת בְּהַר צִיּוֹן», nearer to Mic 4:7 than Zeph 3:15 is; Isa 52:7 «אֹמֵר לְצִיּוֹן מָלַךְ אֱלֹהָיִךְ»; Ps 146:10. The Obadiah analyst removed the link Obad.1.19a>L3 (Obad 21 → Mic 4:6) because it "shares only the root מלך and Zion". The council's rules differ in their wording on what else may show a take-up: d07 R1 allows one shared word where other marks in the later passage point to the same earlier passage (more of its words nearby); d10 rule 1 requires wording found at the two places alone or nearly so; d01 rule 2 requires a run of shared words, a wording found only there, or a mark of citation.
+- **Options.**
+  1. A link (allusion, probable), as queued. Support: the same unit of Zephaniah repeats Mic 4:6 word for word at 3:19 (Zeph.3.18a>L0, held), and «וְשַׂמְתִּים» (3:19) answers «וְשַׂמְתִּי» (Mic 4:7); the nearby words point to Mic 4 (d07 R1).
+  2. An observation, with the wording at both ends. Support: the words of 3:15 itself are the root, the name and Zion, common to several passages of YHWH's reign in Zion; the take-up of Mic 4:6-7 in that unit is already held where the words are shared (Zeph.3.18a>L0); the Obadiah decision on the same ground (d01 rule 2; d10 rule 1).
+  3. The link, with the certainty "possible".
+- **What would settle it.** Reading Zeph 3:14-20 with Mic 4:6-8 and Isa 24:23 against the council's rule on a link made from one shared word with nearby marks, the rules of d01, d07 and d10 being brought to one statement.
+
+### rv2-d12-004. Signatures in the reference of facts given by one analyst under several study names (for the reference of facts)
+
+- **Study.** U0342 (notes, "Decisions", Facts), and the same matter in U0744 and U0700 (their notes, Facts). The reference `facts/order-of-writing.json`.
+- **Passages.** None; the facts of the books named below.
+- **Matter.** The U0342 analyst (clone study-05) reports in its notes that in earlier studies it signed the Micah fact under four study names (s-U0535, s-U0096, s-U0482, s-U0343), and Matthew, John, Luke and Revelation more than once. The U0744 and U0700 analyst (clone study-04) names its earlier study names (s-U0921, s-U0471, s-U0106, s-U0484, s-U0512, s-U0533, s-U0801) and checked them before signing in these two studies. The first review's points given to these studies say that "signatures in the reference of facts count independent verifications". Reading the signature lists against the study names each analyst gives for itself, these facts hold two or more signatures by one analyst: by study-05, 1 Samuel, 2 Samuel (3), 1 Kings, 2 Chronicles, Hosea, Amos, Micah (4), Habakkuk, Zechariah, Matthew (3), Mark, Luke, John (3), Acts, Romans, Hebrews (3) and Revelation; by study-04, Joshua (3), Judges, Nehemiah, Proverbs, Ecclesiastes, Lamentations, Amos and 1 Corinthians. Most of these facts show ten signatures, so a later analyst who uses them will not verify them, though fewer than ten analysts have. The U0342 analyst did not change the lines and reported the matter in its final message; it is not in any `handed-on.jsonl`.
+- **Options.**
+  1. Count each analyst once: mark the repeated signatures in the reference as not further verifications (in a record beside them, the lines being kept), so that the facts below ten independent verifications are verified and signed by analysts who have not yet signed them.
+  2. Count the signatures as they stand: each study name is an analyst's identifier, and the rule of the reference names "the analyst's identifier".
+- **What would settle it.** The council's reading of "an analyst who uses a fact with fewer than 10 signatures verifies it independently" (Pass 3 instructions, "Reference of facts") with the first review's point, and, if option 1 is taken, a record in the reference made as the instructions direct for it.
