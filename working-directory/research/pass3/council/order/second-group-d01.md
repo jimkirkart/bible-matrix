@@ -118,3 +118,117 @@ Reason: The one passage turns on YHWH's jealousy: Phinehas turned back the wrath
 Dependence: partial.
 On: U0027 God's oath: "By myself have I sworn"; U0106 YHWH sees, searches, tests and weighs the heart.
 Reason: Abraham's obedience is named as the reason of the oath (Gen 22:16-18, U0027), and the testing of Gen 22:1, 12 is shared with U0106; the centre, Abram's believing reckoned as righteousness (Gen 15:6), is read without them.
+
+### U0029. Walking with God and before God
+
+Dependence: partial.
+On: U0013 The covenant (בְּרִית): YHWH binds himself by covenant; U0103 The shepherd and the flock: YHWH the shepherd of his people, the shepherds who fail, and the one shepherd he gives.
+Reason: The charge «הִתְהַלֵּךְ לְפָנַי וֶהְיֵה תָמִים» (Gen 17:1) opens the covenant of Gen 17:2 (U0013), and Jacob names the God before whom his fathers walked as «הָאֱלֹהִים הָרֹעֶה אֹתִי» (Gen 48:15, the idea of U0103); Enoch's and Noah's walking with God (Gen 5:22, 24; 6:9) is read on its own.
+
+### U0030. Integrity
+
+Dependence: none.
+Reason: Job's integrity, praised, challenged and sworn (Job 1:1, 8; 2:3, 9; 27:5; 31:6), is read in the book's own words; Job 31:6 asks God to weigh him, near U0106, but does not need it to be read.
+
+### U0031. Calling on the name of YHWH
+
+Dependence: strong.
+On: U0051 The name of YHWH.
+Reason: The concept is worship and trust "directed to him by his name" (Gen 4:26; 12:8; 21:33 «וַיִּקְרָא־שָׁם בְּשֵׁם יְהוָה אֵל עוֹלָם»; Joel 3:5; Zeph 3:9), so its object is the name that U0051 holds as given and declared; U0051 names men's calling as its own counterpart, and the one cannot be read without the other.
+
+### U0032. Sacrifice and the substitute
+
+Dependence: partial.
+On: U0013 The covenant (בְּרִית): YHWH binds himself by covenant.
+Reason: The animals divided in Gen 15:9-10 are the rite of the covenant of 15:18 (U0013); Abel's and Noah's offerings and the ram in Isaac's place are read without a first-group concept.
+
+### U0033. Not sacrifice but what YHWH desires: YHWH ranks thanksgiving, obedience, justice and loyalty above offerings
+
+Dependence: partial.
+On: U0824 I will have mercy, and not sacrifice (Ἔλεος θέλω καὶ οὐ θυσίαν).
+Reason: The entry shares Hos 6:6 with U0824, which stands beneath it by decision (d05, question 4); but the dependence runs mostly the other way, and YHWH's ranking of thanksgiving, justice and loyalty above offerings (Ps 50; 51; Amos 5:21-24; Mic 6:6-8) is read in its own passages.
+
+### U0034. The acceptable offering: acceptance before YHWH and the soothing aroma, and their withdrawal
+
+Dependence: strong.
+On: U0196 The honour owed to YHWH and his name: those who honour him he honours; U0921 The covenant of YHWH with Israel made at Horeb: kept by him, transgressed by Israel, renewed; U0023 YHWH remembers his covenant.
+Reason: The description states that YHWH refuses the offering "when the covenant is broken and the offerer does not honour him": the withdrawal in Lev 26:31 «וְלֹא אָרִיחַ בְּרֵיחַ נִיחֹחֲכֶם» stands in the covenant's sanctions, answered by the covenant remembered (26:41-45, U0921, U0023), and the refusal in Malachi turns on the honour of the name (Mal 1:6-14), the passages of U0196, to which the entry belongs.
+
+### U0035. Without blemish
+
+Dependence: partial.
+On: U0064 Holiness: the holiness of YHWH, the Holy One, and "Holy to YHWH"; U0053 Profaning and sanctifying YHWH's holy name.
+Reason: The bar on the blemished priest and offering is grounded in YHWH's sanctifying and his holy name (Lev 21:23 «וְלֹא יְחַלֵּל אֶת־מִקְדָּשַׁי כִּי אֲנִי יְהוָה מְקַדְּשָׁם»; 22:32); the rule of wholeness itself (Lev 1:3; 22:17-25) is read without them.
+
+### U0037. The messenger of YHWH, and the seeing of God
+
+Dependence: strong.
+On: U0036 YHWH with his people and his chosen servant: "I will be with you"; U0027 God's oath: "By myself have I sworn"; U0055 Redemption: bringing out of Egypt, the house of slaves; U0921 The covenant of YHWH with Israel made at Horeb: kept by him, transgressed by Israel, renewed; U0051 The name of YHWH.
+Reason: The entry belongs to U0036, and the messenger's identity is read from the first-person words he speaks, which are first-group declarations: the oath «בִּי נִשְׁבַּעְתִּי נְאֻם־יְהוָה» (Gen 22:16, in U0027), the exodus and covenant «אַעֲלֶה אֶתְכֶם מִמִּצְרַיִם ... לֹא־אָפֵר בְּרִיתִי אִתְּכֶם לְעוֹלָם» (Judg 2:1), the presence «יְהוָה עִמְּךָ ... כִּי אֶהְיֶה עִמָּךְ» (Judg 6:12, 16) and the withheld name (Judg 13:18).
+
+### U0038. The glory of YHWH: seen, filling his dwelling, departing and returning
+
+Dependence: strong.
+On: U0039 YHWH dwelling in the midst of his people: "that I may dwell among them"; U0036 YHWH with his people and his chosen servant: "I will be with you"; U0051 The name of YHWH.
+Reason: The glory fills the dwelling (Exod 29:43; 40:34-35) and returns to the house where YHWH will dwell for ever (Ezek 43:1-7), both passages of U0039, to which the entry belongs with U0036; at Exod 33:18-23 the glory asked for is answered by the name proclaimed (33:19, in U0051).
+
+### U0040. Zion and the place YHWH chose for his name: the city and the house of YHWH
+
+Dependence: strong.
+On: U0051 The name of YHWH; U0039 YHWH dwelling in the midst of his people: "that I may dwell among them"; U0458 YHWH chooses Jerusalem again.
+Reason: The concept is defined as the place chosen "to put his name there and to dwell" (Deut 12:5-11, held in U0051 as the name's dwelling; 1 Kgs 8; Neh 1:9), so it cannot be read without U0051 and U0039, to which it belongs (disputed); its restoration strand is the choice again of U0458 (agreed beneath it).
+
+### U0041. The face of God: hidden, sought and seen
+
+Dependence: partial.
+On: U0036 YHWH with his people and his chosen servant: "I will be with you".
+Reason: The entry belongs to U0036 and reads the face as God's presence and favour; but the face hidden, sought and hoped to be seen (Job 13:24; 42:5; Ps 27:8; 80:4) is read in its own laments and prayers.
+
+### U0042. The younger chosen before the elder
+
+Dependence: partial.
+On: U0013 The covenant (בְּרִית): YHWH binds himself by covenant; U0127 YHWH's love and choice of his people, not for its merit.
+Reason: Isaac is chosen over Ishmael as the one with whom the covenant is established (Gen 17:19-21, within U0013), and the oracle of Gen 25:23 is the ground U0127 takes up from Mal 1:2-5; the fathers' blessings that set the younger first (Gen 27; 48:13-20; 49) are read on their own.
+
+### U0043. The firstborn and the birthright
+
+Dependence: none.
+Reason: The birthright sold, claimed, kept and set aside (Gen 25:31-34; 27:36; 43:33; 49:3-4) is read in the narrative without a first-group concept.
+
+### U0044. The cry of the afflicted to YHWH, and his seeing, hearing and answer
+
+Dependence: strong.
+On: U0023 YHWH remembers his covenant; U0052 The name proclaimed: merciful and gracious, slow to anger, abundant in lovingkindness and truth, forgiving, and by no means clearing the guilty; U0279 YHWH's compassion (רחם) on his people: withdrawn, restored, and his grief.
+Reason: The event in which the entry says cry and hearing are one, Exod 2:23-25, ends «וַיִּזְכֹּר אֱלֹהִים אֶת־בְּרִיתוֹ», and Gen 9:15-16 and Exod 6:5 are U0023's own passages; the hearing of the poor is grounded in «כִּי־חַנּוּן אָנִי» (Exod 22:26, the proclaimed attribute of U0052); the entry belongs to U0279 (disputed).
+
+### U0045. Intercession: one who stands before God for others
+
+Dependence: partial.
+On: U0052 The name proclaimed: merciful and gracious, slow to anger, abundant in lovingkindness and truth, forgiving, and by no means clearing the guilty; U0162 YHWH a jealous God, a consuming fire.
+Reason: Moses' plea at Kadesh is made in the words of the proclaimed name (Num 14:17-19), and Phinehas turns back YHWH's jealousy (Num 25:11); Abraham's, Samuel's, Job's and Jeremiah's intercession and its forbidding are read without them.
+
+### U0046. Deception and recognition
+
+Dependence: none.
+Reason: The deceptions and recognitions of Genesis are read in the narratives without a first-group concept.
+
+### U0047. Brothers: murder, hatred and reconciliation
+
+Dependence: none.
+Reason: The relations of the brothers from Cain to Joseph are read in the narrative; Gen 25:23 and 50:20 touch God's choice and purpose but the concept's centre does not rest on them.
+
+### U0048. God's purpose through men's evil: life preserved
+
+Dependence: none.
+Reason: Joseph's words (Gen 45:5-8; 50:19-21) and the seed kept alive through the flood are read in Genesis' own words; the idea stands near U0252, but the list does not relate them and the passages do not need it.
+
+### U0049. The name sought by men and the name given by God
+
+Dependence: partial.
+On: U0013 The covenant (בְּרִית): YHWH binds himself by covenant.
+Reason: The new names of Abraham and Sarah are given within the covenant of Gen 17:4-5, 15 (U0013); the name men seek by building (Gen 11:4) and the name made great (12:2) are read on their own.
+
+### U0050. The knowledge of good and evil
+
+Dependence: none.
+Reason: The tree, the command, the serpent's promise and God's word that man has become like one of us (Gen 2:9, 17; 3:3-7, 22) are read without a first-group concept.
