@@ -107,3 +107,105 @@ Reason: The passages (Judg 2:3; 8:27) speak of the gods and the ephod that trap 
 Selected.
 Passages: Deut 5:4 «פָּנִים בְּפָנִים דִּבֶּר יְהוָה עִמָּכֶם בָּהָר מִתּוֹךְ הָאֵשׁ» ("face to face YHWH spoke with you at the mountain from the midst of the fire"); Deut 5:22 «אֶת־הַדְּבָרִים הָאֵלֶּה דִּבֶּר יְהוָה אֶל־כָּל־קְהַלְכֶם» ("these words YHWH spoke to all your assembly"); Deut 5:6 «אָנֹכִי יְהוָה אֱלֹהֶיךָ אֲשֶׁר הוֹצֵאתִיךָ מֵאֶרֶץ מִצְרַיִם מִבֵּית עֲבָדִים» ("I am YHWH your God who brought you out of the land of Egypt, out of the house of slaves"); Deut 5:9-10 «כִּי אָנֹכִי יְהוָה אֱלֹהֶיךָ אֵל קַנָּא ... וְעֹשֶׂה חֶסֶד לַאֲלָפִים לְאֹהֲבַי» ("for I, YHWH your God, am a jealous God ... and who shows kindness to thousands of those who love me"); Deut 4:12-13 «וַיְדַבֵּר יְהוָה אֲלֵיכֶם מִתּוֹךְ הָאֵשׁ ... וַיַּגֵּד לָכֶם אֶת־בְּרִיתוֹ ... עֲשֶׂרֶת הַדְּבָרִים» ("and YHWH spoke to you from the midst of the fire ... and declared to you his covenant ... the ten words").
 Reason: The ten words are the words YHWH spoke directly to the whole people, and they open with and are grounded in his declaration of himself (5:6, 9-10).
+
+### U0136. Witnesses against Israel to the covenant
+
+Not selected.
+Reason: The witnesses are set up chiefly in Moses' and Joshua's words (Deut 4:26; 30:19; Josh 24:22, 27), and YHWH's word at Deut 31:19 appoints the Song as a witness against Israel without declaring who he is or why he acts.
+
+### U0137. Breach of faith (maʿal) toward YHWH, and the guilt it brings on the whole people
+
+Not selected.
+Reason: The passages chiefly tell and confess Israel's breach of faith (Joshua, Chronicles, Ezra 9-10), and YHWH's words in Ezekiel (14:13; 39:23) name that breach as the cause of his judgement, which declares the people's sin rather than who he is.
+
+### U0138. The covenant and kindness between Jonathan and David
+
+Not selected.
+Reason: The passages are the covenant made between two men and their words to each other (1 Sam 18:3; 20:8-42; 23:18), not God's speech.
+
+### U0139. Hearing the word of YHWH and doing it, and rebellion against his mouth
+
+Not selected.
+Reason: The concept is the hearing and doing that YHWH requires of his people, set out in Moses', the prophets' and Jesus' words, and YHWH's own words in it (Jer 7:23; Ezek 2:5-7) declare what the people must do or have refused, not who he is or why he acts.
+
+### U0141. The hidden things and the revealed
+
+Not selected.
+Reason: Deut 29:28 and 30:11-14 are Moses' words about what belongs to YHWH and to Israel, not God's statement of himself.
+
+### U0142. To listen is better than sacrifice
+
+Not selected.
+Reason: The passages are Samuel's words to Saul (1 Sam 12:14-15; 13:13; 15:19-24; 28:18), which state what YHWH desires and why Saul is rejected, the ground lying in Saul's conduct, and are not God's own speech.
+
+### U0143. Amalek: its deed remembered, its memory blotted out, and the ban on it
+
+Not selected.
+Reason: The concept is Israel's charge to remember and blot out Amalek (Deut 25:17-19) and Saul's partial obedience; YHWH's word at 1 Sam 15:2 is a command grounded in Amalek's deed, not a declaration of who he is.
+
+### U0144. Accursed of God, hanged on a tree
+
+Not selected.
+Reason: Deut 21:22-23 is a law on burial of the hanged, not God's statement of who he is or why he acts.
+
+### U0145. Remember, do not forget
+
+Not selected.
+Reason: The passages are Moses' charge to Israel to remember YHWH's deeds and not forget him, which declares Israel's duty, not God's declaration of himself.
+
+### U0146. Memorial and the children's question
+
+Not selected.
+Reason: The memorials are set up and explained by Joshua and the people (Josh 4; 22; 24:26), not by God's own declaration.
+
+### U0147. The crossing of the Jordan as the sea repeated
+
+Not selected.
+Reason: The passages are the narrative of the crossing and Joshua's explanation of it (Josh 3-5), not God's statement of who he is or why he acts.
+
+### U0148. YHWH fights for his people and saves them from the hand of their enemies: the battle is YHWH's
+
+Undecided.
+Passages: 2 Kgs 19:34 «וְגַנּוֹתִי אֶל־הָעִיר הַזֹּאת לְהוֹשִׁיעָהּ לְמַעֲנִי וּלְמַעַן דָּוִד עַבְדִּי» ("and I will defend this city, to save it, for my own sake and for the sake of David my servant"); 2 Chr 20:15 «כֹּה־אָמַר יְהוָה לָכֶם אַתֶּם אַל־תִּירְאוּ ... כִּי לֹא לָכֶם הַמִּלְחָמָה כִּי לֵאלֹהִים» ("thus says YHWH to you: do not fear ... for the battle is not yours but God's"); against these, Deut 20:4 «כִּי יְהוָה אֱלֹהֵיכֶם הַהֹלֵךְ עִמָּכֶם לְהִלָּחֵם לָכֶם» ("for YHWH your God is the one who goes with you to fight for you") and most of the concept are Moses', Joshua's, David's and the narrators' words.
+Reason: For selection, YHWH's own word declares that he saves "for my own sake" and that the battle is his, a statement of why he acts; against it, the concept rests mostly on men's words and on the accounts of the battles, and God's own declarations are few within it.
+
+### U0149. The charge to be strong and courageous, and not to fear
+
+Not selected.
+Reason: The concept is the charge laid on Joshua, the people, Solomon and the builders; though YHWH grounds it in his presence (Josh 1:9; Hag 2:4-5 «כִּי־אֲנִי אִתְּכֶם»), the words declare what the men are to do.
+
+### U0150. YHWH gives, or sells, into the hand
+
+Not selected.
+Reason: The passages are YHWH's oracles of victory ("I have given ... into your hand", Josh 6:2; 8:1) and the narrator's formula of his selling Israel, which declare outcomes of battle, not who he is or why he acts.
+
+### U0151. The hand of a woman
+
+Not selected.
+Reason: The passages are the narratives of Jael, the woman of Thebez and Samson's betrayal, not God's speech.
+
+### U0152. Saviours whom YHWH raises and gives his people
+
+Not selected.
+Reason: The concept is the narrator's account of the saviours YHWH raised (Judg 2:16-18; 3:9, 15); YHWH's words at Judg 7:2 and 10:13 give reasons for particular acts, but the concept does not rest on them.
+
+### U0153. The release in the seventh year
+
+Not selected.
+Reason: Deut 15:1-3, 9 and 31:10 are laws of debt release and of the reading of the Torah, not God's statement of who he is or why he acts.
+
+### U0154. The harvest left for the poor, the stranger and the widow
+
+Not selected.
+Reason: The passages are the harvest laws (Lev 19:9-10; 23:22; Deut 24:19-21) and Ruth's gleaning, which declare Israel's duty to the poor; the "I am YHWH" that closes Lev 19:10 and 23:22 seals the law but the concept does not rest on it.
+
+### U0155. The heart before God: circumcised or stubborn, whole or far from him; out of the heart come evil thoughts
+
+Not selected.
+Reason: The concept is the human heart as the seat of turning to or from God, set out chiefly in Moses', the prophets', the narrators' and Jesus' words; YHWH's self-declaration at Jer 17:10 «אֲנִי יְהוָה חֹקֵר לֵב» ("I YHWH search the heart") stands within it but the concept does not rest on it.
+
+### U0156. YHWH the Father of his people, who made, carried and disciplines his son
+
+Selected.
+Passages: Exod 4:22, taken up in Hos 11:1, «כֹּה אָמַר יְהוָה בְּנִי בְכֹרִי יִשְׂרָאֵל» ("thus says YHWH: Israel is my son, my firstborn"); Hos 11:1 «וּמִמִּצְרַיִם קָרָאתִי לִבְנִי» ("and out of Egypt I called my son"); Hos 11:3 «וְאָנֹכִי תִרְגַּלְתִּי לְאֶפְרַיִם ... וְלֹא יָדְעוּ כִּי רְפָאתִים» ("and I, I taught Ephraim to walk ... and they did not know that I had healed them"); Mal 1:6 «וְאִם־אָב אָנִי אַיֵּה כְבוֹדִי ... אָמַר יְהוָה צְבָאוֹת» ("and if I am a father, where is my honour? ... says YHWH of hosts"); with Deut 32:6 «הֲלוֹא־הוּא אָבִיךָ קָּנֶךָ» ("is he not your father who acquired you?"), in the Song that YHWH gives Moses to teach (31:19).
+Reason: In Hosea and Malachi YHWH himself declares that he is Israel's father and tells what he did as father, a declaration of who he is to his people and of why he acts toward them.
