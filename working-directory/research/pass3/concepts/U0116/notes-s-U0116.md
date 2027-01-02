@@ -44,3 +44,38 @@ Sources outside Scripture: INDEX.md checked first (Swete, the SBLGNT apparatus, 
 The record states four tests (section 2). Each counted passage is checked against them; those that meet a test only in part are listed in section 2 under "Counted with a qualification". Passages examined and not admitted are listed there with the reason.
 
 Facts: the order of writing is used for every book. Signed: Galatians (7 signatures before mine; verified against Gal 1:1-2, 1:18, 2:1, 4:13; commit 47783ca7). Not signed: Malachi (its basis is tradition only); Ezra (signed already as s-U0525); the rest at 10 or signed under my other ids. Haggai (6) and Joel (7) are not used for any counted passage.
+
+## Stage 4: the record (commit 838bc236)
+
+record.md written with sections 1-13: 62 passages in the order of writing, the tests A-D, eight passages counted with a qualification, and the passages examined and not admitted, each with its reason. Every Hebrew and Greek quotation was checked against plain.md by a script (qchk4.py in the scratch folder; it reads the Ketiv where the record marks it and strips the SBLGNT markers). Every LXX reading was checked in the CCAT files (lxx.py), and every Josephus phrase in the tag-stripped text. The checks found and fixed:
+- Deut 28:63, where an omission lacked its "...";
+- 2 Chr 29:8 ירושלם, where the vowel is as printed (וִירוּשָׁלִָם);
+- one Josephus quotation, whose two phrases came from different sentences and which now quotes one sentence ("he wrote these blessings and curses upon the altar, on each side of it");
+- the Ezra 9 link, which is Ezra.L.c7, c8 → Deut 7:3; 23:7, not Deut 11:8.
+The Mishnah is now given in my own words and not quoted. Every link cited that was not already checked in stage 2 was looked up with lstat.py (e.g. Ezek.36.16a>L0, Ezek.39.21a>L0, the Jer.P3.L numbers, Deut.L.new.82).
+
+## Stage 5: matters handed on (commit 8d50562b)
+
+handed-on.jsonl holds eight items, each with every reading and its support, none closed:
+1. the sworn curse, which answers HO-U0027-04 in part;
+2. Lev 26 and U0089;
+3. the placement beneath U0921;
+4. U0301 and 2 Kgs 17;
+5. Zeph 3:6-7 and U0282;
+6. Isa 24:5-6;
+7. Ezek 18; 33 and U0161;
+8. the entry's Books and Includes.
+Mal 2:2 is not handed on again; it stays with HO-U0022-05. U0159 is recorded as still disputed and not handed on again. The items were numbered 1-8 in the record to match.
+
+## Stage 6: queues (commit 89bd68e2)
+
+queue_u0116.py (scratch folder) appended 137 lines in 23 books:
+- 136 concept links, one for each section of a counted passage that no merged record holds;
+- one proposed link, Zech 1:6 → Deut 28:15.
+Before appending, the script checked that every section id exists in its matrix, that every span lies within that section's verses, and that no U0116 line for the section was already queued. The only earlier mention of U0116 in a queue is s-U0921's note on Judg 2:14; it was left unchanged. The pull after the commit conflicted in 14 queue files, all from appends by s-U0252. Every line from both sides was kept, and history was not rewritten.
+
+Closely related concept still waiting: U0089 (God's discipline, rank 1, waiting in order-of-studies). Handed-on item 2 can be settled only from that concept's side.
+
+## Prayer at the close
+
+I prayed in thanks for the reading of these passages, and that the matters left open would be weighed rightly by those who take them up, without my own inclination set above the text.
