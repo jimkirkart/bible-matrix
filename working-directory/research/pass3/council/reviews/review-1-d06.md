@@ -32,3 +32,27 @@ Findings fall under three headings: **plainly wrong** (corrected in the record, 
 
 **Count for U0106:** corrections 1; readings added 1; register entries 1.
 
+---
+
+## U0569. The temple: God's house and house of prayer, judged, and the temple not made with hands
+
+**What was read.** The record (`concepts/U0569/record.md`, 43 passages: 6 in the Old Testament, taken up by the Gospels, and 37 in the New), `notes-s-U0569.md`, `handed-on.jsonl` (U0569.H1 to H6), the entry (concept-list section 228, with its open disagreements (a)-(f)), and the 42 queue lines of the study. In the original I read every passage of section 2, among them Ps 69:10; Isa 56:6-8; Dan 9:26-27, 11:31 and 12:11 (in Hebrew, and in both Greek forms for Daniel); Jer 7:1-15; all the Gospel and Acts passages; and Mark 11:12-25 in full, for the fig-tree frame. Among the passages it sets aside (section 12), I read Luke 4:9; Matt 4:5; Matt 27:3-6; Acts 3:2; John 10:23; 11:48; Zech 14:21 (Hebrew and Rahlfs); Mal 3:1; and 1 Sam 21:7 (Hebrew and Rahlfs). I located every quotation of the record in the compact texts or in the CCAT Rahlfs text, and read the places it could not find by hand. I checked each queued passage id against its verse range in the matrix; every verse falls in its passage.
+
+**General judgement.** The study is careful. It reads the text closely and notes where the text is silent: Luke 1:21-22 is not "the blessing withheld", Matthew's two witnesses are not called false (26:60), and Stephen does not say that the house will be destroyed (passage 41). It keeps the first hearers' understanding of each Old Testament passage apart from the Gospels' use of it. It holds every matter of meaning open where the text does not decide: the neuter μεῖζον, "your house", the curtain, "another not made with hands". It uses Josephus (in Whiston's English) as usage only, marks it tier 3, and marks "citation needed" for the Niese numbering and for Herod's chronology. It fixes no direction between Gospels whose dates overlap. Its Greek Old Testament quotations agree with the library text. The Daniel forms are rightly kept apart: Th and OG 9:27 «ἐπὶ τὸ ἱερὸν βδέλυγμα τῶν ἐρημώσεων», OG 12:11 with the articles.
+
+### Plainly wrong
+
+1. **Zech 14:21 and John 2:16: "John shares no Greek word with it".** Passage 26. The Rahlfs text of Zech 14:21 reads «καὶ οὐκ ἔσται Χαναναῖος οὐκέτι ἐν τῷ οἴκῳ κυρίου παντοκράτορος». John 2:16 reads «μὴ ποιεῖτε τὸν οἶκον τοῦ πατρός μου οἶκον ἐμπορίου». The word «οἶκος» is shared, so the statement is false as the text shows. **Changed:** the sentence now says that John shares only the common word «οἶκος», not the word of trade. A dated note keeps the earlier wording. The judgement that John.2.13a>L3 is an observation still stands on the corrected reason, so no queue line is affected and none is appended.
+
+### Left open by the text
+
+1. **The fig tree and the temple in Mark 11** (added as D10). The record keeps the fig-tree frame as the Mark record's reading of the structure, and says the text does not state its meaning for the temple. Two readings stand on the text. In (a), the fig tree with leaves and no fruit (11:13-14, 20-21), set on either side of the clearing, shows the temple judged; the support is the order of the narrative. In (b), the one lesson that Jesus draws from the withered tree is faith, prayer and forgiveness in prayer (11:22-25), not the temple. Added to section 8 with the support for each. The text does not join the tree to the house.
+
+### Other findings (register)
+
+1. **rv1-d06-002.** Acts 21:30, 24:18 and 26:21 name the temple only as the place where Paul is dragged out, found or seized. The record's own rule is that a setting with nothing said of the house is an observation, and under it the study excluded Luke 4:9, Matt 27:5, Acts 3:2 and John 10:23. It nonetheless counts these three verses and queues concept links on them. This is narrower than H5, which asks whether Acts belongs to the unit at all.
+
+**Handed-on matters.** U0569.H1 to H6 are sound and well supported. Each gives the wording for every option, and none could be settled within the study. H5 (Acts) and H6 (the neuter μεῖζον) are real findings on the entry. H3 rightly puts the border with U0570 to the council instead of deciding it. H2 answers Luke.P3.H-15 without choosing among the four readings. The notes also list the matters already with the council that were not handed on again: Mark.P3.H-02, U0039.H5 and U0583.H4. I checked that the study does not repeat them. I found no further matter for the list.
+
+**Count for U0569:** corrections 1; readings added 1; register entries 1.
+
