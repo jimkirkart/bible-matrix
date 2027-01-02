@@ -25,16 +25,16 @@ Selected by the standing council on 2 January 2027, in the files `first-group-d0
 17. U0824. I will have mercy, and not sacrifice (Ἔλεος θέλω καὶ οὐ θυσίαν): assigned 2027-01-02, study-03; finished 2027-01-02
 18. U0036. YHWH with his people and his chosen servant: "I will be with you": assigned 2027-01-02, study-08; finished 2027-01-02
 19. U0039. YHWH dwelling in the midst of his people: "that I may dwell among them": assigned 2027-01-02, study-08; finished 2027-01-02
-20. U0106. YHWH sees, searches, tests and weighs the heart: assigned 2027-01-02, study-04
-21. U0583. The temple of God and the spiritual house: God dwelling in his people: assigned 2027-01-02, study-07
-22. U0051. The name of YHWH: assigned 2027-01-02, study-11
-23. U0052. The name proclaimed: merciful and gracious, slow to anger, abundant in lovingkindness and truth, forgiving, and by no means clearing the guilty: assigned 2027-01-02, study-01
-24. U0418. YHWH's steadfast love (hesed) that does not end: waiting
-25. U0279. YHWH's compassion (רחם) on his people: withdrawn, restored, and his grief: waiting
+20. U0106. YHWH sees, searches, tests and weighs the heart: assigned 2027-01-02, study-04; finished 2027-01-02
+21. U0583. The temple of God and the spiritual house: God dwelling in his people: assigned 2027-01-02, study-07; finished 2027-01-02
+22. U0051. The name of YHWH: assigned 2027-01-02, study-11; finished 2027-01-02
+23. U0052. The name proclaimed: merciful and gracious, slow to anger, abundant in lovingkindness and truth, forgiving, and by no means clearing the guilty: assigned 2027-01-02, study-01; finished 2027-01-02
+24. U0418. YHWH's steadfast love (hesed) that does not end: assigned 2027-01-02, study-01
+25. U0279. YHWH's compassion (רחם) on his people: withdrawn, restored, and his grief: assigned 2027-01-02, study-03
 26. U0280. God and not man, the Holy One in your midst («כִּי אֵל אָנֹכִי וְלֹא־אִישׁ בְּקִרְבְּךָ קָדוֹשׁ»): waiting
 27. U0278. YHWH's pity for the great city, its persons and its cattle («וַאֲנִי לֹא אָחוּס עַל־נִינְוֵה הָעִיר הַגְּדוֹלָה»): waiting
 28. U0744. The Lord is patient (μακροθυμεῖ), not willing that any perish but that all come to repentance: waiting
-29. U0053. Profaning and sanctifying YHWH's holy name: waiting
+29. U0053. Profaning and sanctifying YHWH's holy name: assigned 2027-01-02, study-11
 30. U0196. The honour owed to YHWH and his name: those who honour him he honours: waiting
 31. U0058. The hardening of the heart: waiting
 32. U0060. Distinction: God sets his people apart: waiting
@@ -54,8 +54,8 @@ Selected by the standing council on 2 January 2027, in the files `first-group-d0
 46. U0295. You only have I known: election that brings reckoning («רַק אֶתְכֶם יָדַעְתִּי מִכֹּל מִשְׁפְּחוֹת הָאֲדָמָה»): waiting
 47. U0156. YHWH the Father of his people, who made, carried and disciplines his son: assigned 2027-01-02, study-09; finished 2027-01-02
 48. U0162. YHWH a jealous God, a consuming fire: assigned 2027-01-02, study-06; finished 2027-01-02
-49. U0316. YHWH's zeal for his land and his jealousy for Zion («וַיְקַנֵּא יְהוָה לְאַרְצוֹ»; «קִנֵּאתִי לְצִיּוֹן קִנְאָה גְדוֹלָה»): waiting
-50. U0317. YHWH's jealousy as fire that consumes the earth («בְּאֵשׁ קִנְאָתוֹ תֵּאָכֵל כָּל־הָאָרֶץ»): assigned 2027-01-02, study-06
+49. U0316. YHWH's zeal for his land and his jealousy for Zion («וַיְקַנֵּא יְהוָה לְאַרְצוֹ»; «קִנֵּאתִי לְצִיּוֹן קִנְאָה גְדוֹלָה»): assigned 2027-01-02, study-06, taken up by s-U0317
+50. U0317. YHWH's jealousy as fire that consumes the earth («בְּאֵשׁ קִנְאָתוֹ תֵּאָכֵל כָּל־הָאָרֶץ»): assigned 2027-01-02, study-06; finished 2027-01-02
 51. U0117. The word of YHWH that does not fail: spoken, and fulfilled as he spoke: waiting
 52. U0187. YHWH the king of Israel, and the king the people asked for: waiting
 53. U0310. YHWH strikes and heals («כִּי הוּא טָרָף וְיִרְפָּאֵנוּ»; «נָגֹף וְרָפוֹא»): waiting
@@ -65,8 +65,8 @@ Selected by the standing council on 2 January 2027, in the files `first-group-d0
 57. U0001. God the Maker of heaven and earth, of the sea and the dry land: waiting
 58. U0580. Eternal life: life in the age to come, given in the Son, possessed now, promised and inherited; the tree and the water of life: waiting
 59. U0837. The bread (ὁ ἄρτος): the loaves Jesus gives, and the bread of life that is his flesh, his body: waiting
-60. U0627. Sonship to God: children and heirs of God: assigned 2027-01-02, study-09
-61. U0628. The sons whom the Son brings to glory: his brothers and the house of God: waiting
+60. U0627. Sonship to God: children and heirs of God: assigned 2027-01-02, study-09; finished 2027-01-02
+61. U0628. The sons whom the Son brings to glory: his brothers and the house of God: assigned 2027-01-02, study-09
 62. U0366. YHWH the Redeemer: redemption awaited and accomplished: waiting
 63. U0055. Redemption: bringing out of Egypt, the house of slaves: waiting
 64. U0371. Light and darkness: waiting
@@ -74,7 +74,7 @@ Selected by the standing council on 2 January 2027, in the files `first-group-d0
 66. U0440. Judgement according to sin and ways: YHWH righteous in it: waiting
 67. U0484. The blood of the covenant, and the prisoners of hope: assigned 2027-01-02, study-04; finished 2027-01-02
 68. U0512. YHWH's unchangeableness: waiting
-69. U0522. The mercy of God, received, awaited and shown: assigned 2027-01-02, study-03
+69. U0522. The mercy of God, received, awaited and shown: assigned 2027-01-02, study-03; finished 2027-01-02
 70. U0533. The Father of lights and his good gifts: waiting
 71. U0553. The lost sought and found; the wanderer turned back: waiting
 72. U0576. Hidden from them, and given to understand: waiting
@@ -96,7 +96,7 @@ Selected by the standing council on 2 January 2027, in the files `first-group-d0
 88. U0680. God who speaks: in the prophets, in the Son, in Scripture today, from heaven: waiting
 89. U0748. Power is brought to completion in weakness (ἡ γὰρ δύναμις ἐν ἀσθενείᾳ τελεῖται): waiting
 90. U0777. Israel: God's word has not failed (οὐχ οἷον δὲ ὅτι ἐκπέπτωκεν ὁ λόγος τοῦ θεοῦ): remnant, hardening and salvation: waiting
-91. U0801. Thy Father which seeth in secret shall reward thee (ὁ πατήρ σου ὁ βλέπων ἐν τῷ κρυπτῷ ἀποδώσει σοι): the heavenly Father's care: waiting
+91. U0801. Thy Father which seeth in secret shall reward thee (ὁ πατήρ σου ὁ βλέπων ἐν τῷ κρυπτῷ ἀποδώσει σοι): the heavenly Father's care: assigned 2027-01-02, study-04, taken up by s-U0106
 92. U0803. To the praise of his glory (εἰς ἔπαινον δόξης αὐτοῦ): the glory of God the Father as the end of all: waiting
 93. U0309. YHWH the giver of the land's produce, withheld and restored («כִּי אָנֹכִי נָתַתִּי לָהּ הַדָּגָן וְהַתִּירוֹשׁ וְהַיִּצְהָר»): waiting
 94. U0828. The Son of Man (ὁ υἱὸς τοῦ ἀνθρώπου): waiting
@@ -128,8 +128,10 @@ Each of these was taken up by the analyst named, under the paragraph of the Pass
 - U0609. Once for all, against repetition: assigned 2027-01-02, study-11; finished 2027-01-02, taken up by s-U0606, which contains it and whose passages (Heb 7:27; 9:12, 25-28; 10:10-14) were read in that study
 - U0525. Not forsaking the house of God: assigned 2027-01-02, study-12; finished 2027-01-02, taken up by s-U0021, which read its passages (Neh 10:36-40; 12:44-47; 13:10-13)
 
-- U0426. The kingdom torn from the king and given to his servant: assigned 2027-01-02, study-10, taken up by s-U0424, since 1 Kgs 11:11 states the tearing as the consequence of the broken condition, and 1 Kgs 11:29-39 holds both
-- U0524. The people's binding pledge under oath to walk in God's law: assigned 2027-01-02, study-12, taken up by s-U0525, which stands beneath it and whose reading of Neh 9-10 and 13 holds its passages
+- U0426. The kingdom torn from the king and given to his servant: assigned 2027-01-02, study-10; finished 2027-01-02, taken up by s-U0424, since 1 Kgs 11:11 states the tearing as the consequence of the broken condition, and 1 Kgs 11:29-39 holds both
+- U0524. The people's binding pledge under oath to walk in God's law: assigned 2027-01-02, study-12; finished 2027-01-02, taken up by s-U0525, which stands beneath it and whose reading of Neh 9-10 and 13 holds its passages
+- U0020. The land that YHWH gives, sworn to the fathers, and its inheritance and possession: assigned 2027-01-02, study-02, taken up by s-U0014, whose reading of the land passages of Deut 1:8; 30:20; Num 14:23; 32:11; Josh 1:2-6; 21:43 bears directly on it
+- U0177. The oath sworn by the name of YHWH and the vow made to him bind those who make them: assigned 2027-01-02, study-12, taken up by s-U0524, whose handed-on matter on the oath sworn by YHWH's name bears directly on it
 
 ## The second group
 
@@ -137,9 +139,9 @@ Selected by the standing council on 2 January 2027, in `second-group.md` beside 
 
 1. U0002. The image and likeness of God in man: rank 1: waiting
 2. U0004. The seventh day: God's rest: rank 1: waiting
-3. U0014. The promise to the fathers: land, seed and blessing, given by covenant and sworn by oath: rank 1: assigned 2027-01-02, study-02, taken up by s-U0022
+3. U0014. The promise to the fathers: land, seed and blessing, given by covenant and sworn by oath: rank 1: assigned 2027-01-02, study-02; finished 2027-01-02, taken up by s-U0022
 4. U0025. The covenant with David: YHWH's promise of a seed, a house and a throne for ever: rank 1: waiting
-5. U0037. The messenger of YHWH, and the seeing of God: rank 1: assigned 2027-01-02, study-08, taken up by s-U0036
+5. U0037. The messenger of YHWH, and the seeing of God: rank 1: assigned 2027-01-02, study-08; finished 2027-01-02, taken up by s-U0036
 6. U0038. The glory of YHWH: seen, filling his dwelling, departing and returning: rank 1: waiting
 7. U0040. Zion and the place YHWH chose for his name: the city and the house of YHWH: rank 1: waiting
 8. U0063. The oath, the forty years and the death of the unbelieving generation: rank 1: waiting
@@ -168,7 +170,7 @@ Selected by the standing council on 2 January 2027, in `second-group.md` beside 
 31. U0178. Those of the nations who hear of YHWH and turn to him: they fear him, believe him and come, and are spared or given a place among his people: rank 1: waiting
 32. U0184. The Spirit of YHWH speaking by the anointed: rank 1: waiting
 33. U0185. YHWH relents of the evil (נחם על הרעה): rank 1: waiting
-34. U0189. The king as shepherd and leader of YHWH's people: rank 1: waiting
+34. U0189. The king as shepherd and leader of YHWH's people: rank 1: assigned 2027-01-02, study-05, taken up by s-U0343
 35. U0197. YHWH's regret, and his not relenting: rank 1: waiting
 36. U0198. Ḥesed (חסד): loyal kindness within a bond: rank 1: waiting
 37. U0225. Creation and wisdom in the order of the world: rank 1: waiting
@@ -182,7 +184,7 @@ Selected by the standing council on 2 January 2027, in `second-group.md` beside 
 45. U0329. Sheep scattered on the mountains with no one to gather them («נָפֹשׁוּ עַמְּךָ עַל־הֶהָרִים וְאֵין מְקַבֵּץ»): rank 1: waiting
 46. U0341. YHWH's deeds of old as the measure of what he will do («מִימֵי קֶדֶם»; «פָּעָלְךָ בְּקֶרֶב שָׁנִים חַיֵּיהוּ»): rank 1: waiting
 47. U0342. YHWH King of Israel, shepherd of the gathered flock («מֶלֶךְ יִשְׂרָאֵל יְהוָה בְּקִרְבֵּךְ»; «רְעֵה עַמְּךָ בְשִׁבְטֶךָ»): rank 1: waiting
-48. U0343. The ruler from Bethlehem Ephrathah who shepherds in the strength of YHWH: rank 1: assigned 2027-01-02, study-05, taken up by s-U0482
+48. U0343. The ruler from Bethlehem Ephrathah who shepherds in the strength of YHWH: rank 1: assigned 2027-01-02, study-05; finished 2027-01-02, taken up by s-U0482
 49. U0350. Plotting against YHWH: rank 1: waiting
 50. U0352. The word of YHWH, the word of God: the gospel: rank 1: waiting
 51. U0354. The order of creation: man made to rule: rank 1: waiting
@@ -201,7 +203,7 @@ Selected by the standing council on 2 January 2027, in `second-group.md` beside 
 64. U0410. Shame and self-loathing in restoration: rank 1: waiting
 65. U0412. Permanence pledged by the order of creation: Israel, David and the Levites: rank 1: waiting
 66. U0416. Plucking up and planting: the two works of YHWH: rank 1: waiting
-67. U0417. The sentence on a royal house: rank 1: waiting
+67. U0417. The sentence on a royal house: rank 1: assigned 2027-01-02, study-10, taken up by s-U0426
 68. U0420. Rejected for ever? YHWH's rejection of his people and its limit: rank 1: waiting
 69. U0430. Living waters going out from YHWH's house and from Jerusalem: rank 1: waiting
 70. U0436. Gog, the last enemy: rank 1: waiting
@@ -218,7 +220,7 @@ Selected by the standing council on 2 January 2027, in `second-group.md` beside 
 81. U0487. The distinction between righteous and wicked: rank 1: waiting
 82. U0488. Serving God: rank 1: waiting
 83. U0489. Holiness and uncleanness, and how they pass: rank 1: waiting
-84. U0490. The one sent by YHWH of hosts: rank 1: waiting
+84. U0490. The one sent by YHWH of hosts: rank 1: assigned 2027-01-02, study-08, taken up by s-U0037
 85. U0506. Faithfulness to covenant and its betrayal (bāḡaḏ): rank 1: waiting
 86. U0507. The covenant with Levi, the covenant of the priesthood, and its purity: rank 1: waiting
 87. U0510. The messenger sent before YHWH: rank 1: waiting
@@ -324,7 +326,7 @@ Selected by the standing council on 2 January 2027, in `second-group.md` beside 
 187. U0925. A kind of firstfruits of his creatures: rank 2: waiting
 188. U0537. Friendship with the world: rank 2: waiting
 189. U0548. The kingdom of God, the kingdom of heaven, the kingdom of God and of Christ: rank 2: waiting
-190. U0569. The temple: God's house and house of prayer, judged, and the temple not made with hands: rank 2: waiting
+190. U0569. The temple: God's house and house of prayer, judged, and the temple not made with hands: rank 2: assigned 2027-01-02, study-07, taken up by s-U0583
 191. U0587. Christ as example and sin-bearer: the Servant of Isaiah 53: rank 2: waiting
 192. U0596. Fellowship with the Father, with his Son and with one another: rank 2: waiting
 193. U0626. The confession of Jesus as the Christ, the Son of God, come in flesh, and its denial: rank 2: waiting
