@@ -60,8 +60,9 @@ Reason: The passages are narratives, proverbs and sentences on particular offend
 
 ### U0012. Innocent blood, and life for life: the shedder of blood answers with his own
 
-Not selected.
-Reason: The concept rests on the laws of bloodshed and the narratives and oracles of blood shed; the self-declaration that grounds the law (Num 35:34 «כִּי אֲנִי יְהוָה שֹׁכֵן בְּתוֹךְ בְּנֵי יִשְׂרָאֵל») is a ground that belongs to YHWH's dwelling (U0039), not the matter of this concept (a hard case: see the notes).
+Undecided.
+Passages: Num 35:33-34, closing the law of the killer: «וְלָאָרֶץ לֹא־יְכֻפַּר לַדָּם אֲשֶׁר שֻׁפַּךְ־בָּהּ כִּי־אִם בְּדַם שֹׁפְכוֹ וְלֹא תְטַמֵּא אֶת־הָאָרֶץ ... אֲשֶׁר אֲנִי שֹׁכֵן בְּתוֹכָהּ כִּי אֲנִי יְהוָה שֹׁכֵן בְּתוֹךְ בְּנֵי יִשְׂרָאֵל» ("and for the land no atonement is made for the blood shed in it except by the blood of him who shed it; and you shall not defile the land ... in the midst of which I dwell, for I, YHWH, dwell in the midst of the sons of Israel").
+Reason: For selection, YHWH grounds the law of blood in his own words in who he is to the land and the people, the one who dwells in their midst. Against, that ground is one closing clause, and the rest of the concept is the provisions of the law and the narratives and oracles of blood shed, which state the guilt and its penalty and do not declare who YHWH is; the ground itself is the matter of U0039.
 
 ### U0013. The covenant (בְּרִית): YHWH binds himself by covenant
 
@@ -181,9 +182,9 @@ Reason: The concept is what YHWH desires, and its centre is his own first-person
 
 ### U0034. The acceptable offering: acceptance before YHWH and the soothing aroma, and their withdrawal
 
-Undecided.
+Selected.
 Passages: Mal 1:6: «וְאִם־אָב אָנִי אַיֵּה כְבוֹדִי וְאִם־אֲדוֹנִים אָנִי אַיֵּה מוֹרָאִי אָמַר יְהוָה צְבָאוֹת» ("and if I am a father, where is my honour? and if I am a master, where is my fear? says YHWH of hosts"); Mal 1:10: «אֵין־לִי חֵפֶץ בָּכֶם ... וּמִנְחָה לֹא־אֶרְצֶה מִיֶּדְכֶם» ("I have no pleasure in you ... and an offering I will not accept from your hand"); Mal 1:14: «כִּי מֶלֶךְ גָּדוֹל אָנִי אָמַר יְהוָה צְבָאוֹת וּשְׁמִי נוֹרָא בַגּוֹיִם» ("for I am a great king, says YHWH of hosts, and my name is feared among the nations").
-Reason: For selection, in Malachi YHWH argues his refusal of the offering from who he is, father, master and great king whose name is feared, in his own words. Against, the larger part of the concept is the Levitical law of the acceptable offering (Lev 1-23), which prescribes the rite and states its acceptance, and does not declare who YHWH is.
+Reason: The refusal and acceptance of the offering are argued in Malachi from who YHWH is, father, master and great king whose name is feared, in his own words; the Levitical law of the acceptable offering (Lev 1-23) stands beside that argument and is not itself a declaration of who he is.
 
 ### U0035. Without blemish
 
@@ -220,3 +221,119 @@ Selected.
 Passages: 1 Kgs 9:3: «וַיֹּאמֶר יְהוָה אֵלָיו ... הִקְדַּשְׁתִּי אֶת־הַבַּיִת הַזֶּה אֲשֶׁר בָּנִתָה לָשׂוּם־שְׁמִי שָׁם עַד־עוֹלָם וְהָיוּ עֵינַי וְלִבִּי שָׁם כָּל־הַיָּמִים» ("and YHWH said to him ... I have hallowed this house which you built, to put my name there for ever, and my eyes and my heart shall be there all the days"), with 2 Chr 7:16 in the same words; Ps 132:14, YHWH's word within the psalm: «זֹאת־מְנוּחָתִי עֲדֵי־עַד פֹּה־אֵשֵׁב כִּי אִוִּתִיהָ» ("this is my rest for ever; here I will sit, for I have desired it").
 Reason: The place is defined by YHWH's purpose to put his name there, and that purpose is stated in his own words, with his eyes and heart and his desire as its ground; the songs of Zion, the laws of the one altar and the narratives of the house stand beside those words (a hard case: see the notes).
 
+### U0041. The face of God: hidden, sought and seen
+
+Not selected.
+Reason: The passages are the laments, prayers and hopes of Job and the psalmists for God's face, not God's own words.
+
+### U0042. The younger chosen before the elder
+
+Not selected.
+Reason: YHWH's one word in the concept (Gen 25:23 «וְרַב יַעֲבֹד צָעִיר») foretells the sons' order, and the rest is narrative and the fathers' blessings; none declares who God is.
+
+### U0043. The firstborn and the birthright
+
+Not selected.
+Reason: The passages are narrative and the words of Esau, Laban and Jacob about the birthright among brothers, not God's words.
+
+### U0044. The cry of the afflicted to YHWH, and his seeing, hearing and answer
+
+Selected.
+Passages: Exod 3:7-8: «רָאֹה רָאִיתִי אֶת־עֳנִי עַמִּי אֲשֶׁר בְּמִצְרָיִם וְאֶת־צַעֲקָתָם שָׁמַעְתִּי ... כִּי יָדַעְתִּי אֶת־מַכְאֹבָיו וָאֵרֵד לְהַצִּילוֹ» ("I have surely seen the affliction of my people who are in Egypt, and I have heard their cry ... for I know its sorrows, and I have come down to deliver it"); Exod 22:22, 26: «כִּי אִם־צָעֹק יִצְעַק אֵלַי שָׁמֹעַ אֶשְׁמַע צַעֲקָתוֹ ... וְהָיָה כִּי־יִצְעַק אֵלַי וְשָׁמַעְתִּי כִּי־חַנּוּן אָנִי» ("for if he cries at all to me, I will surely hear his cry ... and when he cries to me, I will hear, for I am gracious"); Judg 10:11-13, YHWH's answer to the cry: «וַתִּצְעֲקוּ אֵלַי וָאוֹשִׁיעָה אֶתְכֶם מִיָּדָם וְאַתֶּם עֲזַבְתֶּם אוֹתִי ... לָכֵן לֹא־אוֹסִיף לְהוֹשִׁיעַ אֶתְכֶם» ("and you cried to me and I saved you from their hand; and you have forsaken me ... therefore I will save you no more").
+Reason: YHWH's hearing of the cry is stated in his own words, and he gives its reason in himself, "for I am gracious" and "for I know its sorrows"; the cries and laments of men stand beside those words.
+
+### U0045. Intercession: one who stands before God for others
+
+Not selected.
+Reason: The concept is the one who pleads for others, and God's words in it (Gen 18:26-32; Num 14:20; Jer 15:1) answer or refuse the plea, declaring his will toward the people rather than who he is; the name pleaded by Moses (Num 14:17-18) is U0052.
+
+### U0046. Deception and recognition
+
+Not selected.
+Reason: The passages are the narratives of deceit and recognition among men in Genesis, not God's words.
+
+### U0047. Brothers: murder, hatred and reconciliation
+
+Not selected.
+Reason: The passages are the narratives and speeches of brothers, with God's question to Cain (Gen 4:9-12), which is a sentence on the murder, not a declaration of himself.
+
+### U0048. God's purpose through men's evil: life preserved
+
+Not selected.
+Reason: The purpose of God is stated by Joseph (Gen 45:5-8; 50:20) and by the narrator, not in God's own words.
+
+### U0049. The name sought by men and the name given by God
+
+Not selected.
+Reason: The concept is the name of men, sought or given, and God's words in it (Gen 12:2; 17:5, 15; 35:10) give names to Abram, Sarah and Jacob rather than declare his own.
+
+### U0050. The knowledge of good and evil
+
+Not selected.
+Reason: The passages are the command about the tree, the serpent's promise and God's word that man has become «כְּאַחַד מִמֶּנּוּ» (Gen 3:22), which speaks of what man has become and does not declare who God is.
+
+### U0051. The name of YHWH
+
+Selected.
+Passages: Exod 3:14-15: «אֶהְיֶה אֲשֶׁר אֶהְיֶה ... כֹּה תֹאמַר לִבְנֵי יִשְׂרָאֵל ... יְהוָה אֱלֹהֵי אֲבֹתֵיכֶם ... זֶה־שְּׁמִי לְעֹלָם וְזֶה זִכְרִי לְדֹר דֹּר» ("I will be who I will be ... thus you shall say to the sons of Israel ... YHWH, the God of your fathers ... this is my name for ever, and this my memorial from generation to generation"); Exod 6:2-3: «אֲנִי יְהוָה ... וּשְׁמִי יְהוָה לֹא נוֹדַעְתִּי לָהֶם» ("I am YHWH ... but by my name YHWH I was not made known to them"); Exod 9:16: «בַּעֲבוּר הַרְאֹתְךָ אֶת־כֹּחִי וּלְמַעַן סַפֵּר שְׁמִי בְּכָל־הָאָרֶץ» ("to show you my power, and so that my name be told in all the earth"); Amos 2:7: «לְמַעַן חַלֵּל אֶת־שֵׁם קָדְשִׁי» ("so as to profane my holy name"); Amos 4:13 «יְהוָה אֱלֹהֵי־צְבָאוֹת שְׁמוֹ» ("YHWH God of hosts is his name").
+Reason: The concept is God's giving and proclaiming of his own name, in his own words, and his acting so that his name be told in all the earth.
+
+### U0052. The name proclaimed: merciful and gracious, slow to anger, abundant in lovingkindness and truth, forgiving, and by no means clearing the guilty
+
+Selected.
+Passages: Exod 34:5-7: «וַיִּקְרָא בְשֵׁם יְהוָה וַיַּעֲבֹר יְהוָה עַל־פָּנָיו וַיִּקְרָא יְהוָה יְהוָה אֵל רַחוּם וְחַנּוּן אֶרֶךְ אַפַּיִם וְרַב־חֶסֶד וֶאֱמֶת נֹצֵר חֶסֶד לָאֲלָפִים נֹשֵׂא עָוֺן וָפֶשַׁע וְחַטָּאָה וְנַקֵּה לֹא יְנַקֶּה» ("and he proclaimed the name YHWH; and YHWH passed before his face and proclaimed: YHWH, YHWH, a God merciful and gracious, slow to anger and abundant in lovingkindness and truth, keeping lovingkindness for thousands, bearing iniquity and transgression and sin, and clearing he will not clear"); Exod 33:19: «וְקָרָאתִי בְשֵׁם יְהוָה לְפָנֶיךָ וְחַנֹּתִי אֶת־אֲשֶׁר אָחֹן וְרִחַמְתִּי אֶת־אֲשֶׁר אֲרַחֵם» ("and I will proclaim the name YHWH before you, and I will be gracious to whom I will be gracious, and I will have compassion on whom I will have compassion").
+Reason: The concept is the proclamation of YHWH's name by YHWH himself, the declaration of his character on which every later quotation of it (Num 14:18; Joel 2:13; Jonah 4:2; Nah 1:3; the Psalms) rests.
+
+### U0053. Profaning and sanctifying YHWH's holy name
+
+Selected.
+Passages: Lev 22:32-33: «וְלֹא תְחַלְּלוּ אֶת־שֵׁם קָדְשִׁי וְנִקְדַּשְׁתִּי בְּתוֹךְ בְּנֵי יִשְׂרָאֵל אֲנִי יְהוָה מְקַדִּשְׁכֶם הַמּוֹצִיא אֶתְכֶם מֵאֶרֶץ מִצְרַיִם לִהְיוֹת לָכֶם לֵאלֹהִים אֲנִי יְהוָה» ("and you shall not profane my holy name, and I will be hallowed in the midst of the sons of Israel: I am YHWH who hallows you, who brought you out of the land of Egypt to be God to you: I am YHWH"); Ezek 36:22-23: «לֹא לְמַעַנְכֶם אֲנִי עֹשֶׂה בֵּית יִשְׂרָאֵל כִּי אִם־לְשֵׁם־קָדְשִׁי ... וְקִדַּשְׁתִּי אֶת־שְׁמִי הַגָּדוֹל ... וְיָדְעוּ הַגּוֹיִם כִּי־אֲנִי יְהוָה» ("not for your sake do I act, house of Israel, but for my holy name ... and I will hallow my great name ... and the nations shall know that I am YHWH").
+Reason: YHWH speaks of his own holy name and declares it the reason of his acts, "not for your sake ... but for my holy name".
+
+### U0054. Knowing YHWH by his acts: "you shall know that I am YHWH"
+
+Selected.
+Passages: Exod 6:7: «וִידַעְתֶּם כִּי אֲנִי יְהוָה אֱלֹהֵיכֶם הַמּוֹצִיא אֶתְכֶם מִתַּחַת סִבְלוֹת מִצְרָיִם» ("and you shall know that I am YHWH your God, who brings you out from under the burdens of Egypt"); Exod 7:5: «וְיָדְעוּ מִצְרַיִם כִּי־אֲנִי יְהוָה בִּנְטֹתִי אֶת־יָדִי עַל־מִצְרָיִם» ("and Egypt shall know that I am YHWH, when I stretch out my hand over Egypt"); Ezek 6:7: «וְנָפַל חָלָל בְּתוֹכְכֶם וִידַעְתֶּם כִּי־אֲנִי יְהוָה» ("and the slain shall fall in your midst, and you shall know that I am YHWH").
+Reason: The formula is YHWH's own declaration of who he is, set as the purpose of what he does: he acts so that Israel, Egypt and the nations know that he is YHWH.
+
+### U0055. Redemption: bringing out of Egypt, the house of slaves
+
+Selected.
+Passages: Exod 20:2, spoken to the people: «אָנֹכִי יְהוָה אֱלֹהֶיךָ אֲשֶׁר הוֹצֵאתִיךָ מֵאֶרֶץ מִצְרַיִם מִבֵּית עֲבָדִים» ("I am YHWH your God, who brought you out of the land of Egypt, out of the house of slaves"); Exod 6:6: «אֲנִי יְהוָה וְהוֹצֵאתִי אֶתְכֶם מִתַּחַת סִבְלֹת מִצְרַיִם ... וְגָאַלְתִּי אֶתְכֶם בִּזְרוֹעַ נְטוּיָה» ("I am YHWH, and I will bring you out from under the burdens of Egypt ... and I will redeem you with an outstretched arm").
+Reason: The bringing out is declared by YHWH himself as his name and identity, "I am YHWH your God who brought you out", in the words he spoke to the people, and it is the ground he gives for his commandments.
+
+### U0056. Israel, YHWH's servants whom he brought out of Egypt
+
+Selected.
+Passages: Lev 25:42, 55: «כִּי־עֲבָדַי הֵם אֲשֶׁר־הוֹצֵאתִי אֹתָם מֵאֶרֶץ מִצְרָיִם ... כִּי־לִי בְנֵי־יִשְׂרָאֵל עֲבָדִים ... אֲנִי יְהוָה אֱלֹהֵיכֶם» ("for they are my servants, whom I brought out of the land of Egypt ... for to me the sons of Israel are servants ... I am YHWH your God"); Lev 26:13: «אֲנִי יְהוָה אֱלֹהֵיכֶם אֲשֶׁר הוֹצֵאתִי אֶתְכֶם ... מִהְיֹת לָהֶם עֲבָדִים וָאֶשְׁבֹּר מֹטֹת עֻלְּכֶם» ("I am YHWH your God, who brought you out ... from being their slaves, and I broke the bars of your yoke"); Exod 7:16: «שַׁלַּח אֶת־עַמִּי וְיַעַבְדֻנִי» ("let my people go, that they may serve me").
+Reason: YHWH declares in his own words what Israel is to him and grounds it in his name and his act: they are his servants because he is YHWH their God who brought them out.
+
+### U0057. The firstborn belong to YHWH: substitution and redemption
+
+Selected.
+Passages: Exod 4:22-23: «כֹּה אָמַר יְהוָה בְּנִי בְכֹרִי יִשְׂרָאֵל ... שַׁלַּח אֶת־בְּנִי וְיַעַבְדֵנִי» ("thus says YHWH: my son, my firstborn, is Israel ... let my son go, that he may serve me"); Num 3:13: «כִּי לִי כָּל־בְּכוֹר בְּיוֹם הַכֹּתִי כָל־בְּכוֹר בְּאֶרֶץ מִצְרַיִם הִקְדַּשְׁתִּי לִי כָל־בְּכוֹר בְּיִשְׂרָאֵל ... לִי יִהְיוּ אֲנִי יְהוָה» ("for every firstborn is mine; on the day I struck every firstborn in the land of Egypt I hallowed to myself every firstborn in Israel ... mine they shall be: I am YHWH").
+Reason: YHWH declares in his own words Israel his firstborn son and every firstborn his, and gives his act in Egypt and his name as the ground of the claim.
+
+### U0058. The hardening of the heart
+
+Selected.
+Passages: Exod 7:3, 5: «וַאֲנִי אַקְשֶׁה אֶת־לֵב פַּרְעֹה וְהִרְבֵּיתִי אֶת־אֹתֹתַי ... וְיָדְעוּ מִצְרַיִם כִּי־אֲנִי יְהוָה» ("and I will harden Pharaoh's heart and multiply my signs ... and Egypt shall know that I am YHWH"); Exod 10:1-2: «כִּי־אֲנִי הִכְבַּדְתִּי אֶת־לִבּוֹ ... לְמַעַן שִׁתִי אֹתֹתַי אֵלֶּה בְּקִרְבּוֹ ... וִידַעְתֶּם כִּי־אֲנִי יְהוָה» ("for I have made his heart heavy ... that I may set these my signs in his midst ... and you shall know that I am YHWH"); Exod 14:4 «וְאִכָּבְדָה בְּפַרְעֹה ... וְיָדְעוּ מִצְרַיִם כִּי־אֲנִי יְהוָה» ("and I will get glory over Pharaoh ... and Egypt shall know that I am YHWH").
+Reason: YHWH states in his own words that he hardens the heart and why: that his signs be multiplied and that Egypt and Israel know that he is YHWH; the narrative of Pharaoh's heart follows those words "as YHWH had said".
+
+### U0059. Signs and wonders done by God through the one he sends
+
+Selected.
+Passages: Exod 4:5: «לְמַעַן יַאֲמִינוּ כִּי־נִרְאָה אֵלֶיךָ יְהוָה אֱלֹהֵי אֲבֹתָם אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב» ("that they may believe that YHWH, the God of their fathers, the God of Abraham, the God of Isaac and the God of Jacob, has appeared to you"); Exod 10:2: «וְאֶת־אֹתֹתַי אֲשֶׁר־שַׂמְתִּי בָם וִידַעְתֶּם כִּי־אֲנִי יְהוָה» ("and my signs which I set among them, and you shall know that I am YHWH"); Num 14:11: «וְעַד־אָנָה לֹא־יַאֲמִינוּ בִי בְּכֹל הָאֹתוֹת אֲשֶׁר עָשִׂיתִי בְּקִרְבּוֹ» ("and how long will they not believe in me, for all the signs that I have done in their midst?").
+Reason: In Exodus YHWH gives the signs in his own words with their purpose, that the people believe that he, the God of the fathers, has appeared, and that they know he is YHWH; the signs of Jesus and the apostles in John and Acts, told by the narrator and the apostles, stand beside those words (a hard case: see the notes).
+
+### U0060. Distinction: God sets his people apart
+
+Selected.
+Passages: Exod 8:18-19: «וְהִפְלֵיתִי בַיּוֹם הַהוּא אֶת־אֶרֶץ גֹּשֶׁן אֲשֶׁר עַמִּי עֹמֵד עָלֶיהָ ... לְמַעַן תֵּדַע כִּי אֲנִי יְהוָה בְּקֶרֶב הָאָרֶץ וְשַׂמְתִּי פְדֻת בֵּין עַמִּי וּבֵין עַמֶּךָ» ("and I will set apart in that day the land of Goshen, where my people stand ... that you may know that I am YHWH in the midst of the land; and I will put a division between my people and your people"); Exod 11:4, 7, YHWH's word through Moses: «לְמַעַן תֵּדְעוּן אֲשֶׁר יַפְלֶה יְהוָה בֵּין מִצְרַיִם וּבֵין יִשְׂרָאֵל» ("that you may know that YHWH makes a distinction between Egypt and Israel").
+Reason: YHWH states in his own words that he sets his people apart and why, that Pharaoh know that he is YHWH in the midst of the land.
+
+### U0061. Separation from the nations and their practices
+
+Selected.
+Passages: Lev 20:24, 26: «אֲנִי יְהוָה אֱלֹהֵיכֶם אֲשֶׁר־הִבְדַּלְתִּי אֶתְכֶם מִן־הָעַמִּים ... וִהְיִיתֶם לִי קְדֹשִׁים כִּי קָדוֹשׁ אֲנִי יְהוָה וָאַבְדִּל אֶתְכֶם מִן־הָעַמִּים לִהְיוֹת לִי» ("I am YHWH your God, who have separated you from the peoples ... and you shall be holy to me, for I, YHWH, am holy, and I have separated you from the peoples to be mine"); Lev 18:2-3: «אֲנִי יְהוָה אֱלֹהֵיכֶם כְּמַעֲשֵׂה אֶרֶץ־מִצְרַיִם ... לֹא תַעֲשׂוּ» ("I am YHWH your God; as the doing of the land of Egypt ... you shall not do").
+Reason: In Leviticus the separation is YHWH's own act, declared in his words with its ground in who he is, "for I, YHWH, am holy", and its purpose, "to be mine"; the people's separating themselves in Ezra and Nehemiah is told by the narrator and the leaders and stands beside those words (a hard case: see the notes).
