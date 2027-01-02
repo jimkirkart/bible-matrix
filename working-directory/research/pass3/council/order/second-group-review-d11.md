@@ -265,3 +265,135 @@ Reason: The book written before YHWH (Mal 3:16-17) is part of the second answer 
 Member's judgement: partial.
 Review: partial.
 Reason: Only Neh 1:8 asks God to remember the word in which YHWH remembers his covenant (U0023, whose containment here is disputed), and U0023 excludes God's remembering of persons, the larger part of this concept (Neh 5:19; 13:14, 22, 29, 31).
+
+### U0519. God who keeps covenant and steadfast love, and remembers his covenant
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: Nehemiah's naming of God, «שֹׁמֵר הַבְּרִית וָחֶסֶד» (Neh 1:5; 9:32), is Deut 7:9, which U0921 names among its passages, and the entry contains U0023 [agreed]; the concept was already taken up by the study of U0023 (order-of-studies.md).
+
+### U0520. Prayer to God who hears and gives
+
+Member's judgement: partial.
+Review: partial.
+Reason: It overlaps U0533 at Jas 1:5 and Luke 11:9-13 and recalls 1 Kgs 8 at Neh 9:27, but the prayer of the whole range of its passages (Neh 1-9; Luke; Acts; 1 Tim 2) is read without a first-group concept, and the concepts it contains are not of the first group.
+
+### U0524. The people's binding pledge under oath to walk in God's law
+
+Member's judgement: strong.
+Review: partial.
+Reason: The entry excludes God's covenant itself, because Nehemiah keeps בְּרִית for God's covenant (Neh 9:8, 32), and its placement beneath U0921 is disputed (g01 judged the pledge and YHWH's covenant related but distinct); the pledge and its terms (Neh 10:30-40; Ezra 10:3-5) are read in their own words.
+
+### U0525. Not forsaking the house of God
+
+Member's judgement: strong.
+Review: partial.
+Reason: The entry is placed beneath U0524 [recorded], not of the first group, and its centre is the people's provision for the house and its breach (Neh 10:40; 13:11); the Levites' portions (13:10) touch U0021, but the pledge is read in its own terms.
+
+### U0526. Complete and lacking nothing
+
+Member's judgement: partial.
+Review: partial.
+Reason: The perfect gift from the Father of lights (Jas 1:17), U0533's centre, is one of its includes, but the centre, the wholeness that is the end of testing (1:4), shown in faith completed by works and in the unstumbling tongue (2:22; 3:2), is read without it.
+
+### U0527. The double-souled man
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The name-passage (Jas 1:5-8) defines the double-souled man against "God, that giveth to all men liberally (ἁπλῶς)", and U0533's description names Jas 1:5, "who gives to all simply".
+
+### U0528. The poor to whom the kingdom is given
+
+Member's judgement: strong.
+Review: partial.
+Reason: The entry is placed beneath U0193 [recorded], not of the first group; Luke 4:18 is among U0096's passages, but it names who brings the good news, not who the poor are, and Jas 2:5 is not among U0584's passages; the poor dishonoured, oppressed, invited and comforted (Jas 2:2-6; 5:4-6; Luke 14:13, 21; 16:20-25) are read in the texts' own terms.
+
+## second-group-d09.md
+
+### U0582. The breaking of the bread
+
+Member's judgement: partial.
+Review: partial.
+Reason: Whether the unit belongs beneath U0837 is kept open for the concept study (d12, question 37; d06, question Q17), and the recognition at Emmaus and the breaking of bread in Acts, which Acts does not join to Jesus' body, are read without it.
+
+### U0587. Christ as example and sin-bearer: the Servant of Isaiah 53
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: The sin-bearing at its centre (1 Pet 2:24; 3:18) is where the council decided it overlaps U0606 (d07, question 4), so the centre cannot be read without U0606; the two are two concepts, and its placement beneath U0365 is disputed.
+
+### U0591. Baptism as antitype of the flood
+
+Member's judgement: strong.
+Review: partial.
+Reason: The entry states that the unit is not placed beneath U0590, and its centre, baptism corresponding to the eight souls brought through water, the appeal of a good conscience "through the resurrection of Jesus Christ" (1 Pet 3:20-21), is read without the session at the right hand, which closes the sentence in 3:22.
+
+### U0594. The grace of God
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: U0550 contains it [recorded: g11.053], and the entry defines grace as the favour by which God calls and saves, not from works (2 Tim 1:9; Titus 3:5-7; Eph 2:5-9), the saving of U0550.
+
+### U0596. Fellowship with the Father, with his Son and with one another
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 2.
+Reason: Its two verses name the fellowship as "with the Father, and with his Son Jesus Christ" (1 John 1:3) and make walking in the light its condition (1:5-7), so it cannot be read without U0565 and U0371; it is placed beneath no concept.
+
+### U0598. The love of God for his people: God is love
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: God's love is defined by his sending his Son as ἱλασμός (1 John 4:10), which the council places in U0675 as the place where the two overlap (d10, question 31), and which U0606 names among its passages.
+
+### U0601. The tests by which we know
+
+Member's judgement: partial.
+Review: partial.
+Reason: What the signs make known, eternal life and being of the truth (1 John 3:14, 19; 5:13), is first-group matter, but the signs themselves, "hereby we know", are the letter's own and its centre.
+
+### U0602. Abiding
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: Its central passage, the branches abiding in the vine (John 15:4-10), is the passage of U0848, which the entry contains [recorded], and the Father's abiding in the Son (14:10) and the abiding of the one who eats his flesh (6:56) are passages of U0851 and U0837.
+
+### U0603. Sin: its confession, forgiveness and cleansing, slavery to sin and the sin that remains
+
+Member's judgement: strong.
+Review: partial.
+Reason: The entry belongs to no first-group concept and its centre is sin in the letter's and the Gospel's terms: the denial of sin, confession and God's forgiveness (1 John 1:8-10), sin as lawlessness, the begotten who does not sin (3:4-9; 5:18); the cleansing by the blood (1:7), the Son who takes away and frees (3:5; John 8:34-36) and "that I am" (8:24) are strands of it.
+
+### U0604. Sin unto death and sin not unto death
+
+Member's judgement: partial.
+Review: partial.
+Reason: Only the promise "he shall give him life" (1 John 5:16) follows the life given in the Son (5:11-13); the distinction of the two sins and the limit on prayer are read without it.
+
+### U0605. Cleansing of the conscience from sins
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: The cleansing by the blood of Christ who offered himself (Heb 9:14) is named among the stated purposes of the self-offering in U0606's own passages (Heb 9:12-14).
+
+### U0607. The advocate with the Father and the atoning sacrifice
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: U0606 contains it [recorded: g08.E19], and its passages (1 John 2:1-2; 4:10) are among U0606's own.
+
+### U0608. Blood: of the sacrifices, of the covenant, and Christ's own blood
+
+Member's judgement: strong.
+Review: confirmed.
+Rank: 1.
+Reason: Its centre, Christ's entry by his own blood, which cleanses the conscience (Heb 9:12-14), is in U0606's passages, and the blood of the covenant in the words of Exod 24:8 (Heb 9:18-22) is U0484's and U0606's; the entry's placement beneath U0606 is disputed and it contains U0606 [agreed], but the passages decide the rank.
