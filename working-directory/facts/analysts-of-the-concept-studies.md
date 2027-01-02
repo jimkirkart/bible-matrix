@@ -1,0 +1,28 @@
+# Analysts of the concept studies
+
+An analyst who finishes a concept study may take up a related concept as a study of its own (Pass 3 instructions, "The order of the concept studies"). Such an analyst signs under a new identifier, s-<unit>, for each study. Several identifiers can therefore belong to one analyst. A signature in the reference of facts (`order-of-writing.json`) counts one verification for each analyst, not for each identifier: where two identifiers of one analyst below have signed the same fact, they count as one signature.
+
+The list below gives each analyst and, in the order studied, the identifiers under which it worked. It is compiled from each study's notes, which record the study taken up before it, and it is extended by the agent that assigns the work each time a study is assigned.
+
+| Analyst | Identifiers, in the order studied |
+|---|---|
+| A01 | s-U0013, s-U0027, s-U0022, s-U0014, s-U0020, s-U0130, s-U0379, s-U0381 |
+| A02 | s-U0021, s-U0525, s-U0524, s-U0177, s-U0116, s-U0089, s-U0158 |
+| A03 | s-U0023, s-U0519 |
+| A04 | s-U0051, s-U0053, s-U0436 |
+| A05 | s-U0096, s-U0482, s-U0343, s-U0189, s-U0103, s-U0342, s-U0093, s-U0548, s-U0389 |
+| A06 | s-U0106, s-U0801, s-U0533, s-U0512 |
+| A07 | s-U0135, s-U0163, s-U0162, s-U0317, s-U0316, s-U0111, s-U0115, s-U0407, s-U0170 |
+| A08 | s-U0157, s-U0156, s-U0627, s-U0628, s-U0639, s-U0541, s-U0476, s-U0458 |
+| A09 | s-U0166, s-U0217, s-U0318, s-U0052, s-U0418, s-U0198, s-U0025, s-U0465, s-U0590 |
+| A10 | s-U0278, s-U0290, s-U0291 |
+| A11 | s-U0280, s-U0064, s-U0070, s-U0107 |
+| A12 | s-U0305, s-U0306, s-U0345 |
+| A13 | s-U0413, s-U0039, s-U0036, s-U0037, s-U0490, s-U0336, s-U0180, s-U0571, s-U0572 |
+| A14 | s-U0425, s-U0424, s-U0426, s-U0417, s-U0117, s-U0252, s-U0350, s-U0467, s-U0058 |
+| A15 | s-U0535 |
+| A16 | s-U0583, s-U0569, s-U0874, s-U0001, s-U0003, s-U0015, s-U0412 |
+| A17 | s-U0606, s-U0609 |
+| A18 | s-U0744, s-U0700, s-U0443 |
+| A19 | s-U0824, s-U0522, s-U0279, s-U0185, s-U0197 |
+| A20 | s-U0921, s-U0471, s-U0484 |
