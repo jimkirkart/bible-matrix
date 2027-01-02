@@ -42,3 +42,33 @@ H-U0471-01 to 05 are sound. Each states the passages and gives options with supp
 The five lines on Hag.2.1b are sound in their passages and reasons, except that line 4 queues "Add a link" where the record calls the relation an observation in one place and a candidate in another (rv1-d04-001). No line is made wrong by the corrections.
 
 **Count for U0471:** corrections 5; readings added 1; register entries 1.
+
+---
+
+## U0628. The sons whom the Son brings to glory: his brothers and the house of God
+
+**What was read.** Entry 137.4.6.4 (concept-list.md, line 8841), and the entry of U0653 (line 11316) against which the study tests the entry's note. Record, notes, handed-on.jsonl (U0628.H1 to H4). All 16 counted passages in the original: Ps 22:23-25; Num 12:6-8; Isa 8:16-18 (with 7:3; 8:3); Luke 8:19-21; Heb 2:9-18; 3:1-6; 10:19-25; 12:5-9, 22-24; Rom 8:17-18, 28-30; Matt 12:46-50; 28:7-10; John 20:17-18; Mark 3:31-35. Of the passages set aside: Heb 1:5-6; 5:7-9; 11:16; 12:2; Matt 27:46; Luke 10:20; John 17:24. The Greek Old Testament and same-period Greek in CCAT Rahlfs: Ps 21:23; Num 12:7; 13:2-3; 14:4; Isa 8:16-18; Exod 4:22; 6:14; 1 Chr 5:24; 17:13-14; Ps 88:28; Jer 38:9; Judg 11:6 (B text); Ps. Sol. 13:9; 18:4; Sir 36:11; Wis 18:13. The SBLGNT apparatus in the library for every textual note the record gives (Heb 2:9, 14; 3:2, 6; 12:7-8, 23; Mark 3:32-35). The matrix and links named: Heb.5.1b>L6, Rom.8.28a>P3.19, and the others of section 11 as far as they bear on the counted passages. The 19 queue lines of the phase in 9 books.
+
+**General judgement.** A sound and careful study. The first hearers' sense of Ps 22:23, Num 12:7 and Isa 8:17-18 is kept apart from what Hebrews discloses of them, and the first hearers are credited with nothing they could not know. Every textual note agrees with the apparatus in the library. Every quotation of the New Testament and of the Hebrew stands in the text (those the script did not find differ only by the acute accent a quotation takes at its end, or are Septuagint, which was read in CCAT and found as quoted, with the one exception below). The outside readings that would need a commentary are marked "citation needed". The grammar of Heb 2:10 (D6) is set out fairly, and the difference between the entry's name and its Description is rightly handed on, not settled. The judgement that Rom.8.28a>P3.19 (→ Ps 88:28) is an observation is sound: the ends share the one word πρωτότοκος, and the psalm's firstborn is first among kings, not among brothers.
+
+### Plainly wrong (corrected)
+
+1. **Section 10, ἀρχηγός.** The record gave «ἀρχηγοὶ οἴκων πατριῶν» for Exod 6:14 and 1 Chr 5:24; CCAT Rahlfs 1 Chr 5:24 reads «ἀρχηγοὶ οἴκου πατριῶν». Corrected, with the earlier wording kept. The usage drawn from it is unchanged, and H4 cites Exod 6:14 only, so no queued line or handed-on matter is affected.
+
+### Left open by the text (readings added)
+
+None. The open points of the text (D1 to D6) are all recorded with their support.
+
+### Other findings (register)
+
+None.
+
+### The handed-on matters
+
+H1 to H4 are sound. H1 (Rom 8 and the Gospel sayings lie outside the entry's one book) and H2 (the entry's note that U0653 names "brothers among themselves, not brothers of the Son" does not hold for Matt 12:46-50; 28:10; Mark 3:31-35, which U0653's own Description holds) were checked against U0653's entry and hold. H3 (overlap with U0583 at Heb 3:1-6; 10:21) was checked against the U0583 record, which d04 also reviewed (below), and holds. H4 is a true difference between the entry's name and Description. None is repeated in the register.
+
+### The queue lines
+
+The 19 lines are sound in passage, span and basis. One point is noted, not entered: the study queues concept links to U0628 on the Gospel passages (Matt.12.46a, Matt.28.8a, Mark.3.31a, Luke.8.19a, John.20.17a) and widens Heb.P3.C.025's elsewhere_in_scripture with them, while H1 and H2 leave open whether they belong to U0628, to U0653, or to both. That is what the brief directs (queue every change the findings require; hand on what cannot be settled), but the re-reading should apply those lines after the council's decision on H1 and H2, and correct them if it goes otherwise.
+
+**Count for U0628:** corrections 1; readings added 0; register entries 0.
