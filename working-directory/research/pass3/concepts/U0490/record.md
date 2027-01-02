@@ -300,7 +300,7 @@ Each link points from the later text to the earlier.
 **Queued** (section 11):
 1. **Zech 2:13 → Num 16:28.** «וִידַעְתֶּם כִּי־יְהוָה צְבָאוֹת שְׁלָחָנִי» / «בְּזֹאת תֵּדְעוּן כִּי־יְהוָה שְׁלָחַנִי». These are the only two places before Zechariah's refrain where a speaker says his hearers will know that YHWH sent him, each with the deed named first. Allusion, probable.
 2. **Ezra 6:14-15 → Zech 4:9.** «וּמַצְלְחִין בִּנְבוּאַת ... וּזְכַרְיָה ... וְשֵׁיצִיא בַּיְתָה דְנָה» / «יְדֵי זְרֻבָּבֶל יִסְּדוּ הַבַּיִת הַזֶּה וְיָדָיו תְּבַצַּעְנָה». The finishing of the house under Zechariah's prophesying, as his word said. Fulfilment, probable.
-3. **Zech 6:15 → Hag 1:12.** «אִם־שָׁמוֹעַ תִּשְׁמְעוּן בְּקוֹל יְהוָה אֱלֹהֵיכֶם» / «וַיִּשְׁמַע ... בְּקוֹל יְהוָה אֱלֹהֵיהֶם ... כַּאֲשֶׁר שְׁלָחוֹ יְהוָה». Hearing the voice of YHWH your God, in the words of the one he sent, about the same building. Allusion, possible.
+3. **Zech 6:15 → Hag 1:12.** «אִם־שָׁמוֹעַ תִּשְׁמְעוּן בְּקוֹל יְהוָה אֱלֹהֵיכֶם» / «וַיִּשְׁמַע ... בְּקוֹל יְהוָה אֱלֹהֵיהֶם ... כַּאֲשֶׁר שְׁלָחוֹ יְהוָה». Hearing the voice of YHWH your God, in the words of the one he sent, about the same building. Allusion, possible. *Corrected in review 1 by d01, 2027-01-02: Haggai (−520/−520) and Zechariah (−520/−518) overlap in the order of writing, and the rule of that reference requires the direction of a link between them to be judged from the texts and recorded with its basis; none was given. The basis from the texts: Hag 1:12 stands between Hag 1:1 «בִּשְׁנַת שְׁתַּיִם לְדָרְיָוֶשׁ הַמֶּלֶךְ בַּחֹדֶשׁ הַשִּׁשִּׁי» and 1:15 «בְּיוֹם עֶשְׂרִים וְאַרְבָּעָה לַחֹדֶשׁ בַּשִּׁשִּׁי בִּשְׁנַת שְׁתַּיִם לְדָרְיָוֶשׁ», the sixth month of the second year; Zech 6:9-15 follows the night visions dated «לְעַשְׁתֵּי־עָשָׂר חֹדֶשׁ ... בִּשְׁנַת שְׁתַּיִם לְדָרְיָוֶשׁ» (Zech 1:7) and stands before 7:1 «בִּשְׁנַת אַרְבַּע לְדָרְיָוֶשׁ». Zech 6:15 is therefore the later text and the direction Zech 6:15 → Hag 1:12 holds. Queued as a supplement to the line on Zech.6.9b.*
 4. **John 5:36 → Num 16:28.** «τὰ ἔργα ἃ ποιῶ ... ὅτι ὁ πατήρ με ἀπέσταλκεν» / LXX «ὅτι κύριος ἀπέστειλέν με ποιῆσαι πάντα τὰ ἔργα ταῦτα ὅτι οὐκ ἀπ’ ἐμαυτοῦ». The works as the witness that he was sent, and (5:30 in the same discourse) «οὐ δύναμαι ἐγὼ ποιεῖν ἀπ’ ἐμαυτοῦ οὐδέν». Allusion, possible.
 
 Perceived and not shown by wording, so recorded as observations (section 12), not links:
@@ -354,6 +354,13 @@ Perceived and not shown by wording, so recorded as observations (section 12), no
 - The wording of Deut 28:1 («וְהָיָה אִם־שָׁמוֹעַ תִּשְׁמַע בְּקוֹל יְהוָה אֱלֹהֶיךָ») completes the sentence with a blessing. The matrix links the two (Zech.6.9b>L3).
 - Not decided.
 
+**D6. «אַחַר כָּבוֹד» in Zech 2:12.** *Added in review 1 by d01 (2027-01-02).*
+- Reading (a): temporal, "after glory": the sending comes after the glory that YHWH says he will be in Jerusalem's midst, 2:9 «וּלְכָבוֹד אֶהְיֶה בְתוֹכָהּ». The glory is then YHWH's own, named three verses before.
+- Reading (b): of aim, "for glory": «אַחַר» as with verbs of going after a thing or person (Hos 11:10 «אַחֲרֵי יְהוָה יֵלְכוּ»), the one sent going after glory against the nations that plundered them (2:12-13).
+- The LXX «ὀπίσω δόξης ἀπέσταλκέν με» (CCAT Rahlfs, Zech 2:12) renders word for word and does not decide.
+- It bears on D1: on (a) the glory of 2:9 is in the city before the one sent goes out; on (b) the glory is the end of the sending.
+- Not decided. Outside readings: citation needed (a lexicon of Hebrew; BDB is in the library and was not read for this).
+
 ---
 
 ## 9. Textual notes gathered
@@ -399,7 +406,7 @@ Three of these, Isa.48.12a>L1, John.8.28a>L1 and John.13.18a>L1, show the kind "
 **Changes queued** (one line each in the book's queue.jsonl, phase "concept study U0490"):
 1. zechariah, Zech.2.10a: add a link to Num.16.28a (Zech 2:13 «וִידַעְתֶּם כִּי־יְהוָה צְבָאוֹת שְׁלָחָנִי» / Num 16:28 «בְּזֹאת תֵּדְעוּן כִּי־יְהוָה שְׁלָחַנִי»). Allusion, probable.
 2. ezra, Ezra.6.13a: add a link to Zech.4.8a (Ezra 6:14-15 «וּמַצְלְחִין בִּנְבוּאַת חַגַּי נביאה וּזְכַרְיָה ... וְשֵׁיצִיא בַּיְתָה דְנָה» / Zech 4:9 «יְדֵי זְרֻבָּבֶל יִסְּדוּ הַבַּיִת הַזֶּה וְיָדָיו תְּבַצַּעְנָה»). Fulfilment, probable.
-3. zechariah, Zech.6.9b: add a link to Hag.1.12b (Zech 6:15 «אִם־שָׁמוֹעַ תִּשְׁמְעוּן בְּקוֹל יְהוָה אֱלֹהֵיכֶם» / Hag 1:12 «בְּקוֹל יְהוָה אֱלֹהֵיהֶם ... כַּאֲשֶׁר שְׁלָחוֹ יְהוָה אֱלֹהֵיהֶם»). Allusion, possible.
+3. zechariah, Zech.6.9b: add a link to Hag.1.12b (Zech 6:15 «אִם־שָׁמוֹעַ תִּשְׁמְעוּן בְּקוֹל יְהוָה אֱלֹהֵיכֶם» / Hag 1:12 «בְּקוֹל יְהוָה אֱלֹהֵיהֶם ... כַּאֲשֶׁר שְׁלָחוֹ יְהוָה אֱלֹהֵיהֶם»). Allusion, possible. *Corrected in review 1 by d01, 2027-01-02: the basis of the direction between the overlapping books is now stated in section 7, item 3, and queued.*
 4. john, John.5.36a: add a link to Num.16.28a (John 5:36 «αὐτὰ τὰ ἔργα ἃ ποιῶ, μαρτυρεῖ περὶ ἐμοῦ ὅτι ὁ πατήρ με ἀπέσταλκεν» / LXX Num 16:28 «ὅτι κύριος ἀπέστειλέν με ποιῆσαι πάντα τὰ ἔργα ταῦτα ὅτι οὐκ ἀπ’ ἐμαυτοῦ»). Allusion, possible.
 5. **Concept links to U0490**, one line per passage, for each passage that is not carried by the merged record and does not wait on H2. There are 28 lines, 17 Old Testament and 11 New Testament:
    - Exod 3:12; 3:13-15; 4:5; 4:30-31;
