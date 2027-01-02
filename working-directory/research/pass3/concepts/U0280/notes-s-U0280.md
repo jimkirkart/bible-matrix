@@ -74,6 +74,14 @@ Job (4 signatures) and 2 Peter (6) were verified and signed: Job from Bava Batra
 1. Reading and locating (this note, the signatures).
 2. The record, the queue lines and the handed-on matters.
 
+## What was handed in
+
+- record.md: 12 passage entries in 11 books, one held by the merged record (Hos 11:9).
+- 13 lines queued: 11 concept links of U0280 (job, psalms, numbers, 1-samuel, 2-samuel, isaiah, jeremiah 2, 1-chronicles, 2-peter, romans), and on hosea a proposed link Hos 11:9 → Deut 6:15 and a proposed completion of the justification of Hos.11.8a>L1.
+- handed-on.jsonl: five matters (H1 U0064; H2 scope and Books; H3 placement and overlaps with U0197, U0512, U0117; H4 Hos 11:9 and Deut 6:15; H5 the tension of נחם).
+- Every Hebrew quotation in the record and the queue was checked against the WLC of plain.md by a script that compares wording only, and rewritten with the edition's own code points (the first draft had the points in canonical order, which differs in bytes from the WLC's order). Greek quotations were checked against the SBLGNT of plain.md and the CCAT Rahlfs; the Targum quotations against the Sefaria files. The scripts are u280/fixquotes.py and u280/check.py in the scratch folder.
+- A concept that this reading bears on: U0064 (waiting), in part. U0197 and U0512 bear most directly but are assigned.
+
 ## Prayer at the close
 
-(Written at the close; see the end of this file.)
+I prayed at the close of the study, giving thanks for the word read and asking that anything wrongly recorded be corrected and that the work serve the understanding of God's word, in the name of Jesus.
