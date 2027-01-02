@@ -347,3 +347,67 @@ Reason: The entry is recorded beneath U0584, and its passages count God's people
 Dependence: partial.
 On: U0522, The mercy of God; U0279, YHWH's compassion (רחם) on his people.
 Reason: The God of all comfort is named also "the Father of mercies" (2 Cor 1:3), and 2 Cor 7:6 takes up Isa 49:13, where YHWH's comfort is joined to his compassion on his afflicted; the centre, comfort in the apostles' affliction overflowing through Christ to others (1:4-5), is read without those concepts.
+
+### U0716. Imitation: of God, of Christ, of the apostles, and of the good seen in others
+
+Dependence: partial.
+On: U0606, Christ's giving of himself; U0627, Sonship to God: children and heirs of God.
+Reason: Imitation of God is commanded "as beloved children" and walking in love "as Christ loved us and gave himself for us" (Eph 5:1-2, held by U0606); the centre, taking the conduct seen in another as one's pattern (3 John 11; 1 Cor 11:1; Phil 3:17), is read without them.
+
+### U0717. Pleasing God, not men
+
+Dependence: partial.
+On: U0106, YHWH sees, searches, tests and weighs the heart.
+Reason: The apostles speak to please "God who tests our hearts" (1 Thess 2:4), which is the idea of U0106 and the ground of the aim; the aim itself (2:4; 4:1) is read without it.
+
+### U0718. Walking worthily: of God, of the calling and of the Lord
+
+Dependence: strong.
+On: U0584, The calling of God.
+Reason: The measure of the walk is God who calls: "worthily of God who calls you into his own kingdom and glory" (1 Thess 2:12, a place U0584 holds) and "worthily of the calling with which you were called" (Eph 4:1), so the entry cannot be read without the calling.
+
+### U0719. Walking in order: working with one's own hands and eating one's own bread
+
+Dependence: none.
+Reason: The rule of quiet work (1 Thess 4:11-12; 2 Thess 3:6-13) is read without any first-group concept.
+
+### U0720. Withdrawal from a brother who walks in disorder, and admonition of him as a brother
+
+Dependence: none.
+Reason: The withdrawal and admonition (2 Thess 3:6, 14-15; 1 Cor 5:9-11) are related to U0065 and U0168, neither of the first group, and are read without a first-group concept.
+
+### U0721. Testing and approval (δοκιμάζω, δόκιμος)
+
+Dependence: strong.
+On: U0106, YHWH sees, searches, tests and weighs the heart.
+Reason: The entry stands in a disputed relation with U0106 in both directions, and its central passage, «θεῷ τῷ δοκιμάζοντι τὰς καρδίας ἡμῶν» (1 Thess 2:4), is held in U0106 as YHWH testing the heart (Ps 7:10; Prov 17:3), so the entry cannot be read without it.
+
+### U0722. Denying the only Master and Lord, the Master that bought them
+
+Dependence: partial.
+On: U0606, Christ's giving of himself (the ransom, redemption).
+Reason: 2 Peter grounds the Master's claim in his having bought them (2 Pet 2:1), the purchase that the entry records through U0753 and that belongs with Christ's ransom; the centre, the denial shown in conduct (Jude 4, 8), is read beneath U0626 and U0612 without it.
+
+### U0723. The way of Balaam
+
+Dependence: partial.
+On: U0022, The blessing of YHWH that no curse can reverse.
+Reason: The entry's links to Num 22 and Deut 23:5 reach the story in which Balaam was hired to curse and God turned it to blessing, held by U0022; the way of Balaam as greed for the wage (2 Pet 2:15-16) is read without it, and Balaam's blessings are excluded.
+
+### U0724. The mind (νόημα) hardened, blinded and corrupted, or brought into captivity to the obedience of Christ
+
+Dependence: partial.
+On: U0921, The covenant of YHWH with Israel made at Horeb; U0058, The hardening of the heart.
+Reason: Israel's minds were hardened "at the reading of the old covenant" (2 Cor 3:14), the covenant of Horeb, and the hardening is the subject of U0058 (the overlap the entry records is with U0355, not of the first group); the contest for the mind with Satan (2:11; 4:4; 10:5; 11:3) is read without them.
+
+### U0037. The messenger of YHWH, and the seeing of God
+
+Dependence: strong.
+On: U0036, YHWH with his people and his chosen servant: "I will be with you"; U0027, God's oath; U0921, The covenant of YHWH with Israel made at Horeb; U0051, The name of YHWH.
+Reason: The entry is recorded beneath U0036, and the messenger speaks in God's first person the very statements of first-group concepts: "By myself have I sworn" (Gen 22:16, the passage of U0027), "I brought you up from Egypt ... I will never break my covenant with you" (Judg 2:1), and the wonderful name (Judg 13:18); who speaks in these passages cannot be judged without those concepts.
+
+### U0490. The one sent by YHWH of hosts
+
+Dependence: strong.
+On: U0039, YHWH dwelling in the midst of his people; U0413, The covenant formula; U0458, YHWH chooses Jerusalem again.
+Reason: The refrain "you shall know that YHWH of hosts has sent me" (Zech 2:13, 15) stands inside the oracle "I will dwell in your midst ... many nations shall join themselves to YHWH and shall be my people ... and he shall yet choose Jerusalem" (Zech 2:14-16), whose words U0039, U0413 and U0458 hold, so the one sent is known only by the fulfilment of those words.
