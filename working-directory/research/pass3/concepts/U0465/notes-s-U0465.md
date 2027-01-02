@@ -85,3 +85,28 @@ Analyst: s-U0465 (Claude Opus 5.5, session_01HfwHj4BumnbFN7CxF5Buta), clone stud
   - 1 Chr 17:14 and 29:23: 1Chr.handon.8 holds them.
   - Ps 45:7: Ps.P3.RD08 and Ps.P3.H09 hold it.
 - **After writing.** Every file parses and ends with a newline, and the diff adds lines only.
+
+## Stage 4: the reference of facts
+
+- I pulled, then counted the signatures in facts/order-of-writing.json for every book whose date the record uses: 1 Sam, 2 Sam, 1 Kgs, 1 Chr, 2 Chr, Judg, Ps, Isa, Jer, Ezek, Obad, Matt, Luke, Acts, 1 Cor, Eph, Heb and Rev.
+  - Every one has 10 signatures except Obadiah, which has 2. I signed Obadiah earlier as s-U0318.
+  - order.canon_fact has 10 signatures.
+- So no fact is left for me to verify and sign. Under the review's rule, a fact already signed under an earlier study name is not signed again. No signature was added, and the facts file is unchanged.
+
+## Related concepts still waiting
+
+- **U0590** (Christ seated at the right hand of God; item 76, waiting). H07 hands it Ps 110:1, Acts 2:30-36, Heb 1:3 and 12:2, and the distinction between the right hand and the throne, which this study does not count.
+- **U0548** (the kingdom of God and of Christ; item 189, rank 2, waiting). It shares Rev 11:15 and 12:10, which are counted here. H07 hands it Luke 22:29, 1 Cor 15:24 and Eph 5:5.
+- **U0093** (YHWH reigns; the parent) is assigned and taken up by s-U0342. 1 Chr 16:31; 29:11-12; 2 Chr 20:6 and 36:23 bear on it.
+- **U0187** (YHWH the king of Israel, and the king the people asked for; item 52, waiting). Judg 8:23, 1 Sam 8:7 and 12:12 are read here as the contrary case.
+
+## Prayer at the close
+
+- 2027-01-02: prayed, giving thanks that the kingdom is the LORD's and that the throne he gave to David's son is his own, confessing that what I have written is open to correction by his word, asking that every error in it be found and set right and that it serve the truth and not my judgement, in the name of Jesus.
+
+## Commits
+
+- 1a59db3a: stage 1 (notes of what was read).
+- 74e25e78: stage 2 (record.md, handed-on.jsonl H01-H08).
+- 44d29d72: stage 3 (13 queue lines in 6 books).
+- The close: stage 4, the related concepts and the closing prayer (this commit).
