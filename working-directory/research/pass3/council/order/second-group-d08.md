@@ -117,3 +117,135 @@ Reason: The meal of the kingdom (Luke 13:29; 14:15-24) can be read with U0548, w
 Dependence: partial.
 On: U0550 (Salvation from God); U0565 (The Son of God); U0580 (Eternal life)
 Reason: Faith as trust in God and in Jesus, seen in works and enduring (Jas 2:14-26; Heb 11:1, 6), can be read on its own; its saving (Luke 7:50; 8:48; 17:19; 18:42, σέσωκέν σε) is read with U0550, beneath which it is placed, and John's believing in the Son for eternal life (John 3:16-18; 20:31) with U0565 and U0580.
+
+### U0552. Justified: declared righteous by God; righteousness reckoned
+
+Dependence: partial.
+On: U0106 (YHWH sees, searches, tests and weighs the heart)
+Reason: God's verdict on the one who believes (Gen 15:6 in Jas 2:23; Gal 2:16; 3:6-11; Rom 3:28; 4:5) is read with U0551 and U0771, neither in the first group; only "you justify yourselves before men, but God knows your hearts" (Luke 16:15), among the entry's passages, is read with U0106.
+
+### U0554. The forgiveness of sins (ἄφεσις ἁμαρτιῶν)
+
+Dependence: strong.
+On: U0606 (Christ's giving of himself for us and for our sins); U0574 (The authority of Jesus); U0828 (The Son of Man); U0550 (Salvation from God)
+Reason: The entry states forgiveness as given "through the blood of Jesus", and its central passages, redemption through his blood, the forgiveness of sins (Eph 1:7; Col 1:14), and the blood of the covenant poured out for the forgiveness of sins (Matt 26:28), are U0606's, which the entry contains (disputed); the Son of Man's authority on earth to forgive (Mark 2:5-10; Luke 5:20-24) is U0574 and U0828; knowledge of salvation by the forgiveness of sins (Luke 1:77) places it beneath U0550.
+
+### U0556. God's visitation of his people
+
+Dependence: strong.
+On: U0366 (YHWH the Redeemer: redemption awaited and accomplished); U0522 (The mercy of God, received, awaited and shown)
+Reason: The visitation is defined in its central passage by what God does in it, «ἐπεσκέψατο καὶ ἐποίησεν λύτρωσιν τῷ λαῷ αὐτοῦ» (Luke 1:68), which U0366 cites, and «διὰ σπλάγχνα ἐλέους θεοῦ ἡμῶν, ἐν οἷς ἐπισκέψεται ἡμᾶς ἀνατολὴ ἐξ ὕψους» (1:78), which U0522 cites; neither can be read without those concepts.
+
+### U0557. God's people by his mercy and promise, not by descent: Abraham's children and seed, and Israel's names given
+
+Dependence: strong.
+On: U0777 (Israel: God's word has not failed: remnant, hardening and salvation); U0584 (The calling of God); U0522 (The mercy of God)
+Reason: "The children of the promise are counted for the seed" (Rom 9:8) is the argument that opens with «οὐχ οἷον δὲ ὅτι ἐκπέπτωκεν ὁ λόγος τοῦ θεοῦ» (Rom 9:6-13), U0777; the names given, "a chosen race ... now the people of God, who had not obtained mercy, but now have obtained mercy" (1 Pet 2:9-10), are read with U0584 and U0522; the entry is placed beneath U0584 (disputed).
+
+### U0559. The Scriptures of the prophets: spoken from God, written for those to whom the good news comes, and fulfilled in the Christ
+
+Dependence: strong.
+On: U0680 (God who speaks: in the prophets, in the Son, in Scripture today, from heaven); U0252 (YHWH's counsel that stands, and the plans of men); U0117 (The word of YHWH that does not fail); U0096 (YHWH's anointed king of David's line)
+Reason: The Scriptures as God's word spoken through the prophets (2 Pet 1:19-21; 2 Tim 3:16) is the concept of U0680, beneath which the entry is placed and which one member judged the same idea; what "must be" fulfilled of the Christ (Luke 24:26, 44; Matt 26:54) is U0252's and U0117's, and the Christ of whom it is written is U0096, which the entry contains.
+
+### U0560. The sufferings of the Christ and the glory after them
+
+Dependence: strong.
+On: U0846 (The Son of Man must suffer and be lifted up); U0252 (YHWH's counsel that stands); U0828 (The Son of Man)
+Reason: The central passages, «δεῖ τὸν υἱὸν τοῦ ἀνθρώπου πολλὰ παθεῖν» (Luke 9:22; 17:25) and "ought not the Christ to have suffered these things and to enter into his glory?" (24:26), are the Luke parallels of U0846 and are passages U0252 cites for God's counsel concerning the Christ, beneath which the entry is placed.
+
+### U0561. Suffering for the name and for doing good, the testing of faith, and endurance
+
+Dependence: partial.
+On: U0584 (The calling of God); U0252 (YHWH's counsel that stands); U0606 (Christ's giving of himself for us)
+Reason: The testing of faith and endurance (Jas 1:2-4, 12; Heb 10:32-36) can be read on their own; the strand joined from U0563, suffering for doing good as calling, "for to this you were called, because Christ also suffered for you" (1 Pet 2:21; 3:18), is read with U0584, which names that calling, and U0606, and the appointment to affliction (1 Thess 3:3) with U0252, beneath which it is recorded.
+
+### U0562. The endurance of the prophets and Job
+
+Dependence: strong.
+On: U0052 (The name proclaimed: merciful and gracious, slow to anger ...); U0522 (The mercy of God)
+Reason: The example of endurance ends in its point, «τὸ τέλος κυρίου εἴδετε, ὅτι πολύσπλαγχνός ἐστιν ὁ κύριος καὶ οἰκτίρμων» (Jas 5:11), which the description states and which is James's taking up of the name proclaimed (Exod 34:6) and of U0522; the passage cannot be read without them.
+
+### U0564. The hour of Jesus: his departure to be fulfilled in Jerusalem, and his going to the Father
+
+Dependence: strong.
+On: U0845 (Glory and glorification: the Son glorified in his death and return to the Father); U0846 (The Son of Man must suffer and be lifted up); U0828 (The Son of Man)
+Reason: The hour in John is the hour "that the Son of Man should be glorified" and the hour "that he should depart out of this world unto the Father" (John 12:23; 13:1; 17:1), the passages and the idea of U0845; Luke's going up to Jerusalem is the going where "all things that are written by the prophets concerning the Son of Man shall be accomplished" (Luke 18:31-33), read with U0846 and U0828.
+
+### U0566. "Today" (σήμερον) of salvation and fulfilment
+
+Dependence: strong.
+On: U0550 (Salvation from God); U0553 (The lost sought and found; the wanderer turned back)
+Reason: The "today" of the entry is the day the promised salvation arrives, and its central passages, «ἐτέχθη ὑμῖν σήμερον σωτήρ» (Luke 2:11) and «Σήμερον σωτηρία τῷ οἴκῳ τούτῳ ἐγένετο» (19:9), are U0550's own, the second followed by the Son of Man come to seek and save the lost (19:10, U0553).
+
+### U0567. Peace (εἰρήνη) from God and the Lord of peace
+
+Dependence: partial.
+On: U0522 (The mercy of God); U0550 (Salvation from God)
+Reason: Peace as God's gift and the greeting and blessing of the letters (1 Thess 1:1; 5:23; 2 Thess 3:16) can be read without a first-group concept; Zechariah's peace comes through the tender mercy of the dawn from on high (Luke 1:78-79, U0522), and "your faith has saved you, go in peace" (7:50; 8:48) is read with U0550.
+
+### U0568. Glorifying God at his works
+
+Dependence: partial.
+On: U0803 (To the praise of his glory: the glory of God the Father as the end of all)
+Reason: The glory given to God by those who see his acts in Luke (2:20; 5:25-26; 17:15-18; 23:47) can be read on its own; 1 Peter's "that in all things God may be glorified through Jesus Christ, to whom belong the glory and the dominion for ever" (4:11; 5:11) states the glory of God as the end of all, which is U0803.
+
+### U0569. The temple: God's house and house of prayer, judged, and the temple not made with hands
+
+Dependence: strong.
+On: U0039 (YHWH dwelling in the midst of his people: "that I may dwell among them"); U0565 (The Son of God: the Father and the Son); U0874 (The Creator who does not dwell in houses made with hands); U0583 (The temple of God and the spiritual house)
+Reason: The entry's centre, the temple as God's house and the Father's house (Mark 11:17; John 2:16; Luke 2:49), cannot be read without YHWH's dwelling in his house (U0039) and the Son's claim on his Father's house (U0565); the temple not made with hands and the temple of his body (Mark 14:58; John 2:19-21) are read with U0874 and U0583. The judgement on the temple alone could be read without them (see the notes).
+
+### U0570. Jerusalem: the city that kills the prophets, its visitation and its desolation
+
+Dependence: partial.
+On: U0166 (Vengeance belongs to YHWH: his judging and repaying); U0440 (Judgement according to sin and ways: YHWH righteous in it)
+Reason: The lament and the desolation foretold (Luke 13:34-35; 19:41-44; 23:28-31) can be read on their own; "these are the days of vengeance, that all things which are written may be fulfilled" (21:22) is read with U0166, and the judgement on the city for killing the prophets with U0440.
+
+### U0571. The prophets sent and rejected, killed by their own people
+
+Dependence: partial.
+On: U0565 (The Son of God: the Father and the Son)
+Reason: The pattern of the prophets sent and killed (Luke 11:47-51; 13:33-34; Acts 7:51-52; 1 Thess 2:15) is read with U0285, which is not in the first group; the parable in which the owner sends last "my beloved son" and he is killed (Luke 20:13-15; Matt 21:37-39) is read with U0565, which cites Luke 20:13.
+
+### U0572. "This generation" (ἡ γενεὰ αὕτη) under judgement
+
+Dependence: partial.
+On: U0846 (The Son of Man must suffer and be lifted up); U0828 (The Son of Man)
+Reason: The generation that will not respond and seeks a sign (Luke 7:31-35; 11:29-32; Mark 8:12) can be read on its own; "first he must suffer many things and be rejected of this generation" (Luke 17:25) is U0846's, and the Son of Man ashamed of this adulterous generation when he comes in the glory of his Father (Mark 8:38) is U0828's.
+
+### U0573. The sign given and the sign refused
+
+Dependence: partial.
+On: U0828 (The Son of Man); U0550 (Salvation from God)
+Reason: The sign refused and the signs of the times (Luke 11:16, 29; 21:7-25) can be read on their own; "as Jonah became a sign to the Ninevites, so shall also the Son of Man be to this generation" (11:30) is read with U0828, and the sign to the shepherds is the sign of the Saviour born today (2:11-12), U0550's passage.
+
+### U0575. Following Jesus: denying oneself, taking up the cross, leaving all
+
+Dependence: partial.
+On: U0846 (The Son of Man must suffer and be lifted up); U0580 (Eternal life)
+Reason: The call to follow and to leave all (Luke 5:11, 28; 9:57-62; Mark 1:17-20) can be read on its own; the call to take up the cross follows directly on "the Son of Man must suffer" (Luke 9:22-23; Mark 8:31-34), U0846, and the reward of those who leave all, "in the age to come eternal life" (Mark 10:29-30; Luke 18:29-30), is U0580.
+
+### U0577. Israel first, and light to all the nations
+
+Dependence: strong.
+On: U0550 (Salvation from God); U0371 (Light and darkness)
+Reason: The entry's centre is God's salvation reaching Israel and the nations, and its first passage, «εἶδον οἱ ὀφθαλμοί μου τὸ σωτήριόν σου ... φῶς εἰς ἀποκάλυψιν ἐθνῶν» (Luke 2:30-32), is U0550's salvation and the servant's light to the nations of U0371 (Isa 49:6), which Acts 13:47 cites as the Lord's command; neither can be read without those concepts.
+
+### U0578. Witness to Jesus
+
+Dependence: partial.
+On: U0565 (The Son of God); U0580 (Eternal life); U0675 (The Father who sent the Son)
+Reason: The eyewitnesses' testimony (Luke 1:2; 24:48; Acts 1:8, 21-22) can be read on its own; God's witness in 1 John, "that he has borne witness concerning his Son ... that God gave us eternal life, and this life is in his Son" (1 John 5:9-11), the life manifested (1:2) and "the Father sent the Son as Saviour of the world" (4:14) are read with U0565, U0580 and U0675.
+
+### U0037. The messenger of YHWH, and the seeing of God
+
+Dependence: strong.
+On: U0027 (God's oath: "By myself have I sworn"); U0036 (YHWH with his people and his chosen servant: "I will be with you"); U0921 (The covenant of YHWH with Israel made at Horeb: kept by him, transgressed by Israel, renewed); U0051 (The name of YHWH)
+Reason: The central passages are the messenger's words in God's first person, and they are the first-group concepts' own: «בִּי נִשְׁבַּעְתִּי נְאֻם־יְהוָה» (Gen 22:16, U0027), «יְהוָה עִמְּךָ» and «כִּי אֶהְיֶה עִמָּךְ» (Judg 6:12, 16, U0036, beneath which the entry is placed), «אַעֲלֶה אֶתְכֶם מִמִּצְרַיִם ... לֹא־אָפֵר בְּרִיתִי אִתְּכֶם לְעוֹלָם» (Judg 2:1, U0921), and the wonderful name (Judg 13:18, U0051).
+
+### U0490. The one sent by YHWH of hosts
+
+Dependence: strong.
+On: U0039 (YHWH dwelling in the midst of his people); U0413 (The covenant formula: "they shall be my people, and I will be their God"); U0458 (YHWH chooses Jerusalem again)
+Reason: The refrain «וְיָדַעַתְּ כִּי־יְהוָה צְבָאוֹת שְׁלָחַנִי אֵלָיִךְ» (Zech 2:15) stands inside YHWH's words «הִנְנִי־בָא וְשָׁכַנְתִּי בְתוֹכֵךְ» (2:14, U0039), «וְהָיוּ לִי לְעָם» (2:15, U0413) and «וּבָחַר עוֹד בִּירוּשָׁלִָם» (2:16, U0458), so that the one sent cannot be read without them; in 4:9 and 6:15 the refrain is the fulfilment of YHWH's word about his house.

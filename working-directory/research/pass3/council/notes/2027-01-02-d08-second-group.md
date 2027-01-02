@@ -25,3 +25,11 @@ I prayed that God's name be hallowed in this work, that I judge by reading and n
 - U0551 (faith) and U0561 (suffering): many passages touch first-group concepts, but the centre is man's trust and man's endurance, which can be read on their own; so partial.
 - U0531 (greatness as service): the ground the description names, Mark 10:45, is a first-group passage (U0828, U0606), but the rule itself is read without it; partial.
 - U0037 and U0490: the first selection left them undecided on who speaks; the dependence test does not depend on that. Both strong: U0037's passages are the messenger's first-person words that take up God's oath (Gen 22:16, U0027), his presence (Judg 6:12, 16, U0036, beneath which U0037 is placed) and his covenant at the exodus (Judg 2:1, U0921), with the name (Judg 13:18, U0051). U0490's refrain in Zech 2:13-15 stands inside YHWH's dwelling in Zion's midst (U0039), the covenant formula (2:15, U0413) and his choosing Jerusalem again (2:16, U0458).
+
+## Result
+
+42 concepts judged: 21 strong (U0536, U0925, U0537, U0542, U0543, U0544, U0545, U0547, U0548, U0554, U0556, U0557, U0559, U0560, U0562, U0564, U0566, U0569, U0577, U0037, U0490), 19 partial, 2 none (U0539, U0546). U0037 and U0490 are placed last in the file, after the units of w08, since their entries are in w01 and w07.
+
+## Prayer at the close
+
+I prayed in thanksgiving for the work given, that God's name be hallowed and his will done in the studies that follow, for forgiveness of whatever I judged wrongly, and for deliverance from error in the council's selection.
