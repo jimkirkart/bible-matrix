@@ -25,3 +25,29 @@ Before the work I prayed in secret that God's name be hallowed in this study of 
 - The eight merged records: Ps.P3.CON22, Num.P3.C.020, Jer.P3.concept.18, Ezek.concept.22, Zech.P3.concept.21, 1Pet.P3.concept.18, John.P3.concept.20, Mark.P3.concept.shepherd.
 - The handed-on matters H-Zech-06, H-Zech-08 and H-1Pet-03.
 - The order of studies as it stands (U0103 item 40, assigned; U0329, U0342, U0615, U0847, U0553 and U0187 waiting).
+
+## Method as carried out
+
+- The passages were gathered from the entry, the eight merged records, the records of the contained concepts, and word searches of the Hebrew (רעה, צאן, עדר, מרעית, נוה, פוץ, נדח, קבץ) and the Greek (ποιμήν, ποιμαίνω, ποίμνη, ποίμνιον, πρόβατον, ἀρχιποίμην), each hit read in its context. Scripts only located words and printed text; every judgement was made by reading.
+- The passages were read in the order of writing (reference of facts), each given its basis (named, described, shown), and the first hearers were kept apart from later disclosure (record sections 3 and 11).
+- Every existing link bearing on the concept was read at both ends in the edition (WLC (OSHB), SBLGNT with its apparatus, Rahlfs); each divergence was checked in the library's editions or marked "citation needed".
+
+## Decisions
+
+- **Boundaries.** Counted: places where YHWH, a king or leader, or the Messiah shepherds, fails to shepherd, or gives a shepherd, and places where his people are his flock. Not counted: shepherd imagery of foreign kings alone (Nah 3:18), the hunted gazelle and unherded sheep of Isa 13:14, and literal herding (record section 9).
+- **Facts.** I signed 1Pet and Jude after reading again the verses and the library sources named in the record. I did not sign Nahum again, since I signed it earlier this session as s-U0189; one reader should not sign the same fact twice under two ids.
+- **Concept links.** Unlike U0189, this study queued a concept-link line for every counted passage not held by a merged record of U0103 (58 lines), including the Davidic passages.
+- **Links already present.** Jer 50:19 → Mic 7:14 was already added by the Jeremiah analyst (Jer.P3.L.234); its queue line was dropped before writing. The Ezekiel links (Ezek.34.1a>L0, 34.23a>L0) were completed in `ezekiel/pass3/links.jsonl`; my first reading that their targets were broken was wrong, and was corrected before anything was queued.
+- **H-Zech-08.** The wording does not make the shepherd of 13:7 the worthless shepherd of 11:15-17 («רֹעִי ... גֶּבֶר עֲמִיתִי» against «רֹעִי הָאֱלִיל»); whether he is the shepherd of 11:4-14 stays open for the first hearers. Handed on (HO-U0103-02). Later disclosure (Matt 26:31; Mark 14:27) is kept apart.
+
+## Result
+
+- 74 passages counted (P01-P74), 22 divergent readings recorded, 12 open matters answered in section 12.
+- Queued: 74 lines in 21 book queues (58 concept links, 6 link lines, 10 readings). Commit 650c455e.
+- Handed on: HO-U0103-01 (U0847 overlaps, not contained), HO-U0103-02 (H-Zech-08).
+- Facts signed: 1Pet and Jude (commit ca16d25d).
+- Nothing was fetched into the library; no tool or permission check refused an action.
+
+## Prayer at the close
+
+At the close I prayed in secret, giving thanks to God for the Shepherd who lays down his life for the sheep, asking that nothing wrongly recorded here stand, and committing the work to Him in the name of Jesus.
