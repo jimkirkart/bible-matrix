@@ -40,3 +40,16 @@ Entries marked **for the list** concern whether the concept holds as the list st
   - Ezra 3:10-11 names no word spoken and no fulfilment; the song is the psalm refrain found in many places (1 Chr 16:34; 2 Chr 5:13; 7:3; Ps 106:1; 107:1; 118:1; 136).
   - Ezra 1:2-11 is the decree and the return told, and the words that name the fulfilment stand only in 1:1.
 - **What would settle it.** The council's reading of Ezra 1-3 with Jer 27:22 and 33:10-11: whether the narrator presents the vessels and the song as the word through Jeremiah coming to pass. A change to the entry's Includes goes to the project director.
+
+### rv2-d07-003. U0116: test B applied unevenly to "what YHWH spoke" through the prophets (2 Kgs 17:7-23)
+
+- **Study.** U0116 (record section 2, tests; passage 41; passage 46; passage 31; "Examined and not admitted", 2 Kgs 17:7-23; F7; section 13, item 4).
+- **Passages.** 2 Kgs 17:7-23; 2 Kgs 24:2-4; Jer 40:2-3; Zech 1:2-6.
+- **Matter.** Test B admits an evil sent by YHWH on his people, grounded in their not keeping his law or covenant, when it is named "as what the law wrote, or what YHWH spoke or swore". The study excludes 2 Kgs 17:7-23 because "It names the prophets' word, not the law's curse". Yet 2 Kgs 17:7-23 has what test B asks for:
+  - the ground: «וַיִּמְאֲסוּ אֶת־חֻקָּיו וְאֶת־בְּרִיתוֹ» (17:15);
+  - the warning, given in the terms of the law: «וְשִׁמְרוּ מִצְוֺתַי חֻקּוֹתַי כְּכָל־הַתּוֹרָה אֲשֶׁר צִוִּיתִי אֶת־אֲבֹתֵיכֶם» (17:13);
+  - the evil named as what YHWH spoke: «כַּאֲשֶׁר דִּבֶּר בְּיַד כָּל־עֲבָדָיו הַנְּבִיאִים» (17:23).
+  The study counts passages that name the evil as the word spoken through the prophets: 2 Kgs 24:2 «כִּדְבַר יְהוָה אֲשֶׁר דִּבֶּר בְּיַד עֲבָדָיו הַנְּבִיאִים» (passage 41, there admitted on the held link of 24:4 to Deut 29:19); Jer 40:2-3 «וַיַּעַשׂ יְהוָה כַּאֲשֶׁר דִּבֵּר כִּי־חֲטָאתֶם לַיהוָה וְלֹא־שְׁמַעְתֶּם בְּקוֹלוֹ» (passage 31); and Zech 1:6 «דְּבָרַי וְחֻקַּי אֲשֶׁר צִוִּיתִי אֶת־עֲבָדַי הַנְּבִיאִים» (passage 46). A study applies its own test alike (decisions-review1-d04.md, R4). The study hands on the relation of U0116 to U0301 at 2 Kgs 17 (section 13, item 4, F7), but it does not hand on that the exclusion departs from test B as written. That is the point of this entry; it is to be read with item 4.
+- **Option 1: count 2 Kgs 17:7-23 under test B.** The test as written is met by the wording; the relation to U0301 (F7) stays open as the study leaves it.
+- **Option 2: narrow test B to the law's own word.** Restate B so that "what YHWH spoke" means the word of the law (the curse written or sworn), not a prophet's word. Then review the count of 2 Kgs 24:2-4 (which stands also on its link to Deut 29:19), Jer 40:2-3 and Zech 1:2-6 under the narrowed test.
+- **What would settle it.** The council's decision on test B, with F7. It is applied by the concept analyst in the re-reading.

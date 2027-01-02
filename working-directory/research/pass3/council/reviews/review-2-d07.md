@@ -70,6 +70,10 @@ The new links Q-L1 to Q-L5 (Exodus) and Q-L6 (Deut 31:3 → 3:28) are sound. Eac
 5. **A date from outside Scripture without a source** (section 10, Sirach 36:20-21).
    - "A prayer of the second century BC" names no source.
    - Changed: marked "citation needed". The statement of usage stands.
+6. **A source called not held that is held** (section 10, Tobit 14:4-5).
+   - The study says the longer Greek text of Tobit (Codex Sinaiticus) "is not in the library" and marks it citation needed. It is held: Rahlfs' Sinaiticus text, CCAT lxxmorph `23.TobitS.mlxx` (INDEX.md, line 41). The points of the first review require INDEX.md and the sources to be checked first.
+   - At 14:4 that text names Nahum, not Jonah: «...επι Νινευη α ελαλησεν Ναουμ...». So the study's bearing on D1 (the word against Nineveh expected although God relented) rests on the shorter text alone. The longer text goes on to state the concept itself: «...παντα απαντησει και ου μη ελαττονωθη εκ παντων των ρηματων».
+   - Changed: a note at the Tobit bullet. No queue line is needed, because it concerns usage outside Scripture only.
 
 ### Left open by the text (reading added)
 
@@ -96,8 +100,71 @@ D3 and the direction between 2 Chr 36 and Ezra 1 are rightly left with the matte
 
 ### Count
 
-- Corrections: 5.
+- Corrections: 6.
 - Readings added: 1.
 - Register entries: 2.
+
+---
+
+## U0116. Blessing and curse, life and death, set before Israel by YHWH's statutes, and the curse written in the law of Moses carried out
+
+### What I read
+
+- The entry 4.3.3 in `concept-list.md`, with the items that joined U0338 and U0404 into it (item 48).
+- The record in full: 62 passages, the tests A to D, sections 3 to 13.
+- The notes of s-U0116 and the eight handed-on matters.
+- The 137 queue lines of phase "concept study U0116": 136 concept links, and one link (Zech 1:6 → Deut 28:15).
+- Every quoted passage in the compact text. The Ketiv with the OSHB Qere notes. The LXX readings of section 8 in the CCAT lxxmorph files (Rahlfs).
+- For the links the record cites, the matrix and the Pass 3 `links.jsonl` of each book. The merged records (`pass3/concepts.jsonl`) for the passages not queued.
+- `facts/order-of-writing.json` for the order, and INDEX.md and `working-directory/sources/` for every claim that a source is not held.
+- The Revelation word-senses and concepts for Rev 22:3.
+
+What holds:
+- Every quotation stands in its verse (one false hit of the script, checked by reading).
+- Every Ketiv is marked with its Qere.
+- All 136 concept-link spans are found.
+- The cited links are in the states the record gives.
+- The proposed link Zech 1:6 → Deut 28:15 is sound. «הִשִּׂיגוּ» is the verb of Deut 28:15, 45, and the link points later to earlier with exact words at both ends.
+- The claims of sources not held are right: there is no treaty text, no Qumran Deuteronomy and no Samaritan Pentateuch in the library.
+- First hearers and later disclosure are kept apart throughout.
+
+### Plainly wrong (corrected)
+
+1. **Psalm 81 placed at the book's place** (section 2, the order).
+   - The study put Psalm 81 fourth, before Leviticus, "where the book is placed".
+   - The council's rule 3 (d01) and R2 (d07) place a psalm by its heading or content where the text gives ground. Psalm 81 is headed «לְאָסָף» and recalls the exodus and Meribah.
+   - The Psalms analyst's own direction of Ps.81.12a>L0, which the record uses, reads "Deuteronomy (1406 BC) is earlier than Ps 81 (headed for Asaph)". The study's order contradicts the link it relies on.
+   - Changed: a note after the order. Passage 1 is read after Deuteronomy, and its number is kept. Psalm 119 stays at the book's place, with its direction unsettled; it has no link.
+   - No queue line is needed.
+2. **An order resting on a fact neither verified nor marked** (section 2, Malachi).
+   - The study ordered passages 51-53 by Malachi's date. It did not sign that fact ("its basis is tradition only"), which had fewer than ten signatures.
+   - R7 (d04) requires the study to verify and sign the fact, or to mark the places resting on it as unverified.
+   - Changed: the place of Malachi in the order is marked unverified. No link depends on it, because the Malachi links point to Deuteronomy.
+   - No queue line is needed.
+
+### Left open by the text (reading added)
+
+1. **Rev 22:3 «καὶ πᾶν κατάθεμα οὐκ ἔσται ἔτι»** (record section 8).
+   - (a) The ban of Zech 14:11 on Jerusalem ended. This is the study's reading, on the held callback Rev.22.3a>L0.
+   - (b) Every accursed thing ends in the new creation. This rests on «πᾶν», which Zech 14:11 does not have, and on the tree of life in 22:1-2, the words of Gen 2-3.
+   - On reading (b) the curse of Rev 22:3 is wider than the law's, as the study judged of Heb 6:7-8. The Revelation analyst's word-sense Rev.P3.WS16 reads it so in part, and Rev.P3.CON13 holds it under "the end of the curse".
+   - The readings are not exclusive. The queued concept link stands.
+
+### Other findings (dispute register)
+
+1. **rv2-d07-003.** Test B admits an evil named as "what YHWH spoke". The study excludes 2 Kgs 17:7-23 because it names "the prophets' word". Yet 17:13, 15 and 23 meet the test by its wording, and the study counts 2 Kgs 24:2-4, Jer 40:2-3 and Zech 1:2-6, which name the word spoken through the prophets. This is to be read with handed-on item 4.
+
+### The study's handed-on matters
+
+All eight are sound: each states the matter with the words of the text, and gives options and what would settle them.
+- Item 3 (the placement beneath U0921) and item 5 (U0282 at Zeph 3:6-7) are left open by the entry, and the study rightly leaves them open.
+- Item 8 (the entry's Books and Includes incomplete) rightly goes to the list.
+- Item 4 (U0301 and 2 Kgs 17) is sound as far as it goes. It does not name the point of rv2-d07-003, that the exclusion departs from test B, so that point is in the register and not repeated here.
+
+### Count
+
+- Corrections: 2.
+- Readings added: 1.
+- Register entries: 1.
 
 ---
