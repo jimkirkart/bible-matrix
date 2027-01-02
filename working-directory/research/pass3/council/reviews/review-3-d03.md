@@ -146,3 +146,37 @@ The study was assigned after the review-2 rules were decided and is judged by th
 H1-H5 are sound. H1 rightly puts the conflict between the entry's Name (which cites Ezek 6:9) and its Description ("after, not before") to the council, with both options supported. My added reading of 43:10-11 bears on H1 but is not a new matter. H2 and H3 rest on the open readings that U0443.H4 and HO-U0381-05 already carry, and add evidence without deciding them. H4 fairly records the conflict in wording with U0381 (Zeph 3:11; Isa 54:4). H5 is rightly handed on and not counted.
 
 **Count for U0410:** corrections 0; readings added 1; register entries 0.
+
+## U0564. The hour of Jesus: his departure to be fulfilled in Jerusalem, and his going to the Father
+
+**What I read.** I read the entry (concept list 223; Books Luke, John; open disagreement (b)) and the merged records Luke.P3.concept.18 and John.P3.concept.11. I read the study's record (49 passages counted, 18 held at the boundary), its notes and its eleven handed-on matters (H1-H11). I read its 42 queue lines: 35 concept links in nine books and 7 span corrections to the merged records (luke 9, john 20, acts 3, matthew 3, hebrews 2, mark 2, 1-peter, ephesians and 1-timothy 1 each). I read these passages in the SBLGNT with their context: Luke 9:22-53; 12:50; 13:22-35; 17:11; 18:31-34; 19:11, 28; 22:14-22, 53; 23:46; 24:51; John 2:4; 3:13; 4:21-23; 5:25-28; 6:62; 7:6-10, 30-36; 8:14-22; 9:4-5; 11:9-10; 12:23-36; 13:1-3, 33-36; 14:2-6, 12, 18-19, 28; 16:2-32; 17:1, 11, 13; 19:27; 20:17; Matt 16:13-21; 17:22; 19:1; 20:17-18; 26:18, 24, 45; Mark 10:32-33; 14:21, 35, 41; 16:19; Acts 1:1-11, 22; Eph 4:8-10; Heb 4:14; 9:24; 1 Pet 3:22; 1 Tim 3:16; Rev 12:5. In CCAT I read the Greek Old Testament and Apocrypha that section 8 quotes. I read the link records of every link the record names.
+
+**Checks.** Every Greek New Testament span stands with its SBLGNT marks. The one apparent miss, John 9:4-5, is a span that runs over the verse division without an omission. Every Greek Old Testament and Apocrypha quotation stands in CCAT as quoted: Wis 3:2; 7:6; Sir 38:23; 48:9; 49:14; PsSol 4:14, 18; 4 Kgdms 2:9, 11; 1 Macc 2:58; Ezek 6:2; Ezek 21:7 (Rahlfs numbering, given as LXX with the Hebrew of MT 21:2); Jer 21:10; Isa 50:7; Ps 30:6. The claim that ἀνάλημψις occurs only at Luke 9:51 in the New Testament holds. The links named in section 6 exist with the kinds and states given, including the removals Luke.9.51b>L1 and L4. The 42 queue lines are those of section 10. The span corrections are right: the merged record prints «ἔξοδον αὐτοῦ, ἣν» and drops the marks at 9:51 and 13:22. Direction is given only at Acts 1:1-2, on the text's own naming of the first account, and none is given among the Gospels or the letters (decisions-review2-d07 rule 6). The facts were counted by analyst. John stood at nine when it was used and still does, but A10 had already signed it as s-U0196 and could not sign again, so nothing is owed. Matthew was signed by the study after verifying it. The four letters outside the notes' table had ten analysts before the study's first commit (09:27).
+
+### Plainly wrong (corrected)
+
+None.
+
+### Left open by the text (readings added)
+
+None. The record's divergent readings D01-D12 state what I found open, each with its support.
+
+### Other findings (dispute register)
+
+1. **rv3-d03-004 (for the list).** The second limb of T3 counts five John sayings whose own words do not name where he goes: 8:14, 8:21-22, 13:33, 13:36 and 14:19. John 14:19 names no going at all. Luke 13:35, with the same kind of words («οὐ μὴ ἴδητέ με»), is set aside as naming no going. The Description bounds the concept by "his passing to the Father". Whether the five meet it in their own words is a narrower question than H2, and the test is not applied alike to 14:19 and Luke 13:35.
+2. **rv3-d03-005.** Matt 16:21 is counted under T1 (b). The study's test requires the going to be named "while he is on the way", but at 16:21 Jesus is at Caesarea Philippi (16:13), and Matthew's going from Galilee begins at 19:1. This is to be decided with rv3-d03-002 (U0846, the same verse set aside), so that the verse is placed alike in both studies.
+
+### Under the later rules
+
+The study was assigned after the review-2 rules were decided and is judged by them. The passages outside the Books are handed on (H1) and meet the Description in their own words. Under decisions-review2-d07 rule 5 their links stand as queued, with the Books for jim. H2 records that the Includes does not name the going sayings, the ascension outside Luke-Acts, or the Synoptic «ὑπάγει καθὼς γέγραπται». The study counts these groups on the Name and Description, not on a widening, so decisions-review2-d08 rule 6 (c) does not hold their links, except as rv3-d03-004 asks for the five sayings of the second limb. No link rests on an open reading: every passage whose count depends on a reading is held at the boundary with no link (B01-B18).
+
+### The study's handed-on matters
+
+H1-H11 are sound.
+- H1 and H2 rightly go for jim.
+- H3 records both readings of the entry's open disagreement (b) with their support, and the study states the reading it favours. The entry said that the item "is then closed either way". The study left it to the council and did not close it, which is within the rules: it states the reading and does not decide it.
+- H4-H10 each turn on a reading the text leaves open, with the wording on both sides.
+- H11 records the overlaps, with no containment.
+- H5 is the nearest to a count. John 7:6 is in the entry's Original terms, and T2 names καιρός. But the reading of 7:8-10 (the public going up to the feast) is genuinely open, so holding the passage is right.
+
+**Count for U0564:** corrections 0; readings added 0; register entries 2.
