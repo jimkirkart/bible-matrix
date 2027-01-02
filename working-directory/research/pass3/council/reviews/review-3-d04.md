@@ -41,3 +41,34 @@ Every correction in a record is marked "Corrected in review 3 by d04, 2027-01-02
 **Count for U0509:** corrections 2; readings added 1; register entries 1.
 
 ---
+
+## U0845. Glory and glorification (δόξα, δοξάζω): the Son glorified in his death and return to the Father
+
+**Rules in force.** Begun about 08:40, closed 08:59 on 2027-01-02, after the decisions of d02, d05, d08 and d11 (08:20-08:32); the notes state that those rules were read before counting. Judged by the rules of review 2. Taken up by A10 after U0196 (recorded in the notes, as the instructions require).
+
+**What was read.** Entry 334, with U0846 and U0731. Record (463 lines), notes, handed-on H1-H4. In the original: John 1:1-18; 2:11; 5:23, 41-44; 7:16-18, 37-39; 8:49-54; 9:24; 11:4, 40; 12:16, 23-28, 32-43; 13:31-32; 14:13; 15:8; 16:14; 17:1-26; 21:19; Luke 9:28-36; 24:25-27; 1 Pet 1:10-21; 4:13; 5:1; Heb 2:9; 3:3; 5:4-5; 2 Pet 1:16-17; 1 Tim 3:16; Acts 3:13-15; Phil 2:8-11; Rom 6:4; Rev 5:12; Isa 6:1-3; 52:13 (Hebrew and Rahlfs); Isa 49:3; Exod 33:18. Every occurrence of δόξα and δοξάζω in John was checked against the record's count (all 42 are counted, held, set apart through U0846 or excluded by the entry). The 23 queue lines of the phase; the John links the record names (John.1.14a>L0, 2.11a>L0, 11.38a>L0, 12.23a>L2, 12.37a>P3-L2, 12.42a>L1, 13.31a>L0, 17.1a>L0, 21.18a>L0) in `john/pass3/links.jsonl`, with their spans set against the edition. The reference of facts for John, Luke, Acts, 1 Peter, Hebrews, 2 Peter, 1 Timothy, Philippians, and the study's signatures.
+
+**General judgement.** A thorough and disciplined study. Every Greek New Testament quotation stands in the SBLGNT with its marks; the Hebrew and the Rahlfs quotations stand as quoted. It counts each passage within an account for its own words (Luke 9:31-32), links Luke 24:26 in its own right for what the broader adds beyond U0846, counts the lifting-up sayings through the containment, holds every passage whose place turns on an open reading, and keeps John's statement of what Isaiah saw as disclosure with its referent open (D2). It verified and signed the six facts it used with fewer than ten analysts, and did not re-sign John. It stated, rightly, that the U0196 lines on six John passages rest on U0196.H4 and queued nothing on U0196's behalf.
+
+### Plainly wrong (corrected)
+
+1. **John 11:40, the span of John.11.38a>L0 (P16; section 5).** The record cites the link as holding; its from-span omits the SBLGNT mark, «... ἐὰν πιστεύσῃς ὄψῃ ...» where the edition prints «⸀ὄψῃ». The study queued the correction of the same kind for John.12.37a>P3-L2 only. **Changed:** a note in section 5; a correction line appended to `john/queue.jsonl` on John.11.38a.
+
+### Left open by the text (readings added)
+
+1. **Heb 5:5, the sense of «ἐδόξασεν» (section 9, D8).** «Οὕτως καὶ ὁ Χριστὸς οὐχ ἑαυτὸν ἐδόξασεν» takes up 5:4 «οὐχ ἑαυτῷ τις λαμβάνει τὴν τιμήν»; the verb may mean conferring the honour of the office, near U0857, which the entry names as outside the concept, rather than the glorification of the Son. The record itself says "no death is named in the verse". Added, with the support for each reading.
+
+### Other findings (register)
+
+1. **rv3-d04-002.** The eight links outside John are queued as standing, while H1's own second option is to hold them and its "settle" is whether the Description as written reaches them; three (Heb 5:5, 2 Pet 1:17, Luke 9:31-32) name no death. Options: all stand; hold the three; hold the eight.
+2. **rv3-d04-003.** Heb 3:3 (glory given to the Son, of the kind for which Heb 5:5 is counted) and 1 Pet 4:13; 5:1 (the sufferings and glory of Christ, in the words of 1 Pet 1:11) are not recorded at the boundary.
+
+A smaller point, not entered: P20 (John 12:41) is assigned to T2 (i), "the glory seen in the flesh and in the signs", but the words say that Isaiah saw his glory; the passage is held by the merged record and its count does not change.
+
+**Handed-on matters.** H1-H4 are sound and each gives options supported from the wording. H2 rightly keeps the entry's disagreement (a) open with U0868; H3 keeps the disputed containment of U0731 and notes, fairly, that John 17:24 blurs the mark of time; H4 rightly joins the border with U0196.H4.
+
+**Under the later rules.** Nothing further.
+
+**Count for U0845:** corrections 1; readings added 1; register entries 2.
+
+---

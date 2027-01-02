@@ -363,6 +363,7 @@ None of these says δόξα or δοξάζω.
 - The internal links of John named in section 2 hold in the Pass 3 links record: John.2.11a>L0, 11.38a>L0, 12.23a>L2, 12.42a>L1, 13.31a>L0, 17.1a>L0.
 - The removed and reclassified links met were John.1.14a>L0 (reclassified as an observation) and Luke.9.28b>L3 and L7 (removed). None is relied on.
 - One correction is queued: the span of John.12.37a>P3-L2 omits the SBLGNT mark «⸀» before «ὅτι» in John 12:41 (decisions-review1-d10 rule 9).
+- *Corrected in review 3 by d04, 2027-01-02:* the span of John.11.38a>L0 (→ John 11:4), which this record cites as holding (P16), also omits an SBLGNT mark: its from-span reads «Οὐκ εἶπόν σοι ὅτι ἐὰν πιστεύσῃς ὄψῃ τὴν δόξαν τοῦ θεοῦ», where the edition prints «⸀ὄψῃ» (John 11:40). The study queued a correction of the same kind for John.12.37a>P3-L2 and not for this one. A correction line is appended to `john/queue.jsonl` on John.11.38a (phase "review 3 of the concept studies"). Reason: a span is quoted exactly as the edition stands, marks included (the points from the reviews; decisions-review1-d10 rule 9).
 - Observations, not links:
   - John 17:24 «πρὸ καταβολῆς κόσμου» and 1 Pet 1:20 «πρὸ καταβολῆς κόσμου». This is a stock phrase, and it is of the lamb foreknown.
   - Isa 6:1 «רָם וְנִשָּׂא» and Isa 52:13 «יָרוּם וְנִשָּׂא». John 12:38-41 quotes Isa 53:1 and 6:10 together, and the study records the shared pair only.
@@ -403,6 +404,7 @@ Outside John, the glory follows the sufferings (Luke 24:26; 1 Pet 1:11) and the 
 - **D4.** John 17:24. The phrase «⸀ὃ δέδωκάς μοι» (neuter) is a variation unit. So is «⸀δέδωκάς» for the glory.
 - **D5.** Heb 2:9. «⸀χωρὶς θεοῦ» is a variation unit (the other reading is in the SBLGNT apparatus). It is outside the span, and the count does not rest on it.
 - **D6.** 1 Tim 3:16. «⸀Ὃς» is a variation unit within the span (the other reading is in the SBLGNT apparatus). The count does not rest on it.
+- **D8. Heb 5:5, the sense of «ἐδόξασεν».** *Added in review 3 by d04, 2027-01-02.* The record counts Heb 5:5 as the Father glorifying the Son (T2 (iii)). The text admits another reading: «οὐχ ἑαυτὸν ἐδόξασεν γενηθῆναι ἀρχιερέα» takes up 5:4 «καὶ οὐχ ἑαυτῷ τις λαμβάνει τὴν τιμήν, ἀλλὰ καλούμενος ὑπὸ τοῦ θεοῦ», so that δοξάζω there means to confer the honour of the office (τιμή), which lies near U0857 (Honour), named by the entry as outside this concept. Support for the record's reading: the subject is the Father («ὁ λαλήσας πρὸς αὐτόν· Υἱός μου εἶ σύ»), as in John 8:54 «ἔστιν ὁ πατήρ μου ὁ δοξάζων με». Support for the other: the verse names no death, rising or return, and its «Οὕτως καὶ» ties it to the honour of 5:4. The record itself notes "The glory is his high priesthood, and no death is named in the verse" (P06). The count of P06 rests on this reading (see register rv3-d04-002).
 - **D7.** Whether the glory in the Son is bounded by the hour (the Description) or runs through his whole manifestation (1:14; 2:11). The entry includes both, and so does this record. It is noted and not handed on.
 
 ## 10. Changes queued
