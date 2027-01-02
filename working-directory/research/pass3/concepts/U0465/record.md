@@ -103,6 +103,7 @@ U0465 is the idea that the kingdom and throne of David's sons are YHWH's own. Th
 #### 1 Kings (561-538 BC)
 
 - **1Kgs 2:15** (1Kgs.2.13a). T3 shown. Adonijah: «כִּי־לִי הָיְתָה הַמְּלוּכָה ... וַתִּסֹּב הַמְּלוּכָה וַתְּהִי לְאָחִי כִּי מֵיְהוָה הָיְתָה לּוֹ»: the kingship claimed by right of the elder, and owned to be Solomon's from YHWH. Held by 1Kgs.P3.concept.25 (U0252); U0426 records it as an observation.
+  - *Decided in review 2 by d11, 2027-01-02 (register rv2-d09-004).* Not counted; recorded as an observation of this concept and held in U0252 (1Kgs.P3.concept.25) and U0426. T3 asks that the text show YHWH disposing of the kingdom "as his own"; the verse has the verb סבב with the kingship and the ground "from YHWH", as 1 Chr 10:14 and 2 Chr 10:15 have, which the study sets aside because they do not call the kingdom his (d04 R4). Whose testimony the words are is open (D09). The concept link on 1Kgs.2.13a is not to be made (line appended to 1-kings).
 
 #### 1 Chronicles (from 538 BC, range open)
 
@@ -133,6 +134,7 @@ U0465 is the idea that the kingdom and throne of David's sons are YHWH's own. Th
 - **Rev 12:10** (Rev.12.10a). T4 taken up. «ἡ βασιλεία τοῦ θεοῦ ἡμῶν καὶ ἡ ἐξουσία τοῦ χριστοῦ αὐτοῦ» (U0548).
 - **Rev 22:1** (Rev.22.1a). T4 taken up. «ἐκ τοῦ θρόνου τοῦ θεοῦ καὶ τοῦ ἀρνίου»: one throne, God's and the Lamb's.
 - **Rev 22:3** (Rev.22.3a). T4 taken up. «καὶ ὁ θρόνος τοῦ θεοῦ καὶ τοῦ ἀρνίου ἐν αὐτῇ ἔσται».
+  - *Decided in review 2 by d11, 2027-01-02 (register rv2-d09-005; for jim as to the entry).* Of the seven Revelation passages, only Rev 5:5-6 is counted: there one scene names «ἡ ῥίζα Δαυίδ» (5:5) and sets the Lamb «ἐν μέσῳ τοῦ θρόνου» (5:6), so the account itself joins God's throne and David's root, which is what this concept adds to U0093 and U0548. Its link on Rev.5.6a stands, conditional on H08. Rev 3:21, 7:17, 11:15, 12:10, 22:1 and 22:3 name God's throne or kingdom with the Lamb or Christ and not David, in their own wording and in the account each stands in; T4's "the one whom the same book names David's son or root" reads the identity in from another chapter, which is the context, not the passage (d01 rule 4; rule S4 of the decisions of review 2 by d11). They stay in U0548 and U0093 (whose Includes name Rev 11:15, 17; 22:1, 3) and are kept here, with O3, as what Revelation discloses beside Chronicles' words. Their concept links are not to be made (lines appended to revelation). With the note at 1 Kgs 2:15 the count becomes 11 passages (Revelation 1); the entry's reach into Revelation is recommended to jim in the decisions file.
 
 ### 2b. Included by the entry, not counted by the tests (H05)
 
@@ -321,6 +323,7 @@ Dates are those of the reference of facts.
   Handed on (H01), with U0025.H03.
 - **U0425 (for David's sake; the lamp).** The entry places U0425 beneath U0465 [one member]. This reading does not count the lamp (2 Chr 21:7) as U0465. The two are related: the lamp is how the house is kept while the kingdom remains YHWH's. Handed on (H02).
 - **U0426 (the kingdom torn and given).** 1 Chr 10:14; 12:24; 2 Chr 10:15; 11:4; 2 Sam 3:10 are held there. They show the kingdom at YHWH's disposal but do not call it his. 1 Kgs 2:15, the kingship "from YHWH", is counted here and is an observation in U0426.
+  - *Decided in review 2 by d11, 2027-01-02 (register rv2-d09-004).* 1 Kgs 2:15 goes with these: it is not counted here, and it is an observation of this concept.
 - **U0252 (YHWH's counsel that stands).** 1 Kgs 2:15 is held there (1Kgs.P3.concept.25) and counted here.
 - **U0096 (the anointed king).** "My king" (Ps 2:6) and "his anointed" are titles held there. Ps 45:7 and Heb 1:8 are read in both (H03).
 - **U0157 (YHWH father to David's son).** 1 Chr 17:13-14 and 28:6: the son whom YHWH fathers is set in YHWH's house and kingdom.

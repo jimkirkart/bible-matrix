@@ -25,6 +25,7 @@ Also read where they bear on it: the finished studies of U0013 (the parent), U00
    - **T3, shown.** An account shows the seed, throne or house continuing, kept or lost, AND presents it as YHWH's doing or word, or joins it to the promise by the promise's wording.
    - **T4, taken up.** A later text takes up the promise by its wording (seed of David, the throne of David for ever, "I will be to him a father", the Branch raised for David, the faithful ḥasdê David, the root of Jesse).
    Not counted: superscriptions; burials "in the city of David"; events of David's life; "as David his father" alone (U0427); "for David's sake" in the defence of the city alone (U0425); the lamp alone where no word or covenant is named (U0425; the entry excludes the lamp); the tearing of the kingdom alone (U0426); David's own choice and anointing where no seed, house or throne after him is in view (U0426, U0096); "son of David" as a title of descent where the promise is not named (U0096); Jonathan's covenant (U0138).
+  - *Decided in review 2 by d11, 2027-01-02 (register rv2-d09-002).* The exclusion "David's own choice and anointing where no seed, house or throne after him is in view" is read at the unit of the speech or account (d07 R3; d04 R4): Ps 89:20-21, 1 Sam 25:30 and 2 Chr 6:6 keep their labels, and 1 Kgs 8:16 is counted with 2 Chr 6:6; 1 Sam 16:13 and 2 Sam 5:12, in accounts of David's own anointing and establishment with no seed, house or throne after him in view, stay set aside.
 3. **The tests applied to every passage.** Each passage the entry or its merged records name was tested like any other. Where the entry includes a passage that the tests do not count, it is placed in section 2b (left open) and handed on; it is not closed here (1 Kgs 1:13, 17, 30; 1 Chr 3:1-24; 1 Chr 17:20-22; Hag 2:23). Where the entry excludes something that a counted verse contains (the lamp, in 2 Kgs 8:19 with 2 Chr 21:7 and Ps 132:17), the verse is counted by the test it meets and the conflict is handed on (H07).
 4. **Counting.** A passage is a Pass 2 passage (the ▶ markers in pass3/prep/text.md). Each verse read is assigned once; a passage with verses in two places is counted once among the counted passages.
 5. **Spans.** Every Hebrew and Greek span of the New Testament and the Hebrew Bible was matched by a script to plain.md and replaced by the edition's form. The Greek of the Septuagint, the Targums and the apparatus were checked by hand against the library files.
@@ -46,6 +47,8 @@ Also read where they bear on it: the finished studies of U0013 (the parent), U00
 The counted passages lie in 22 books: Psalms, 1 Samuel, 2 Samuel, Amos, Hosea, Isaiah, Jeremiah, Ezekiel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Zechariah, Luke, Hebrews, 2 Corinthians, Romans, John, Mark, Acts, 2 Timothy, Revelation. The entry's Books field names five (H12).
 
 [Corrected in review 2 by d09, 2027-01-02. The counts become: T1 named 54 verses, T2 described 52, T3 shown 23, T4 taken up 22; all counted passages **100** (**151** verses); held by the merged records 36; not held by any merged record 64; in 21 books (2 Corinthians drops; Revelation has 2 counted passages). The table above is kept as the earlier statement. Reasons: (1) 2 Cor 6:18 (2Cor.6.14b) and Rev 21:7 (Rev.21.5a) show only the father-son word of 2 Sam 7:14, widened to others than David's seed, and that word is held by the contained concept U0157 [agreed], whose study counts both (U0157 record P15, P22). By the standing council's rule (decisions-review1-d01.md, rule 5), a passage that shows only the narrower concept is linked to the narrower, reaches the broader through the containment, is counted in the broader apart, and is not given a second concept link. The two are now recorded in section 2a as passages of U0157, counted apart. (2) Isa 55:4 names no covenant, oath, word or promise, so it does not meet T1 as the Method states it; it meets T2 (David given as leader and commander to the peoples). See review-2-d09.md.]
+
+*Decided in review 2 by d11, 2027-01-02 (registers rv2-d09-001, -002, -003).* The counts become: T1 named 53 verses, T2 described 53, T3 shown 23, T4 taken up 21; all counted passages 98 (150 verses); not held by any merged record 62; in 20 books (1 Kings 21 passages; Hebrews drops). 1 Kgs 11:38 is set at the boundary, Heb 1:5 is counted apart through U0157, and 1 Kgs 8:16 is added within a passage already counted. The figures above are kept as written.
 
 The matters left open are in section 10 and section 2b. The matters handed to the standing council are in `handed-on.jsonl` (U0025.H01-H13, section 12). The changes queued are in section 11.
 
@@ -241,6 +244,7 @@ Each verse with its Pass 2 passage, the test it meets, and its basis. T1 named; 
 - **1Kgs 5:19** (1Kgs.5.16b). T1 named. «כַּאֲשֶׁר דִּבֶּר יְהוָה אֶל־דָּוִד אָבִי לֵאמֹר בִּנְךָ אֲשֶׁר אֶתֵּן תַּחְתֶּיךָ עַל־כִּסְאֶךָ הוּא־יִבְנֶה הַבַּיִת לִשְׁמִי».
 - **1Kgs 5:21** (1Kgs.5.21a). T3 shown. Hiram: «בָּרוּךְ יְהוָה הַיּוֹם אֲשֶׁר נָתַן לְדָוִד בֵּן חָכָם»: the son as YHWH's gift.
 - **1Kgs 8:15** (1Kgs.8.14a). T1 named. «אֲשֶׁר דִּבֶּר בְּפִיו אֵת דָּוִד אָבִי וּבְיָדוֹ מִלֵּא».
+  - *Decided in review 2 by d11, 2027-01-02 (register rv2-d09-002).* Add **1Kgs 8:16** (1Kgs.8.14a). T2 described. «וָאֶבְחַר בְּדָוִד לִהְיוֹת עַל־עַמִּי יִשְׂרָאֵל», with 2 Chr 6:6, in the same speech, whose next verses give the son who builds (8:19) and the word kept (8:20). The Method's exclusion of David's own choice is read at the unit of the speech (rule S8 of the decisions of review 2 by d11).
 - **1Kgs 8:19** (1Kgs.8.17a). T2 described. «כִּי אִם־בִּנְךָ הַיֹּצֵא מֵחֲלָצֶיךָ הוּא־יִבְנֶה הַבַּיִת לִשְׁמִי».
 - **1Kgs 8:20** (1Kgs.8.20a). T1 named. «וַיָּקֶם יְהוָה אֶת־דְּבָרוֹ אֲשֶׁר דִּבֵּר וָאָקֻם תַּחַת דָּוִד אָבִי וָאֵשֵׁב עַל־כִּסֵּא יִשְׂרָאֵל כַּאֲשֶׁר דִּבֶּר יְהוָה».
 - **1Kgs 8:24** (1Kgs.8.22a). T1 named. «אֲשֶׁר שָׁמַרְתָּ לְעַבְדְּךָ דָּוִד אָבִי אֵת אֲשֶׁר־דִּבַּרְתָּ לוֹ».
@@ -254,6 +258,7 @@ Each verse with its Pass 2 passage, the test it meets, and its basis. T1 named; 
 - **1Kgs 11:32** (1Kgs.11.32a). T3 shown. «וְהַשֵּׁבֶט הָאֶחָד יִהְיֶה־לּוֹ לְמַעַן עַבְדִּי דָוִד».
 - **1Kgs 11:34** (1Kgs.11.34a). T3 shown. «כִּי נָשִׂיא אֲשִׁתֶנּוּ כֹּל יְמֵי חַיָּיו לְמַעַן דָּוִד עַבְדִּי».
 - **1Kgs 11:38** (1Kgs.11.37a). T1 named. «וּבָנִיתִי לְךָ בַיִת־נֶאֱמָן כַּאֲשֶׁר בָּנִיתִי לְדָוִד»: YHWH names the sure house he built for David.
+  - *Decided in review 2 by d11, 2027-01-02 (register rv2-d09-001).* Not counted; set at the boundary. The promise of the verse is to Jeroboam, under the condition «וְהָיָה אִם־תִּשְׁמַע», and «כַּאֲשֶׁר בָּנִיתִי לְדָוִד» is the standard of a comparison said of his house (d04 R1). The merged record 1Kgs.P3.concept.02 excludes it: "the promise to Jeroboam (11.38), which is modelled on it but is a different promise". It is kept as an observation of the expression «בַּיִת נֶאֱמָן» for U0201 (H02). David's seed in the same speech is named in 11:39 and 11:34-36, which are not touched. The concept link on 1Kgs.11.37a is not to be made (line appended to 1-kings).
 - **1Kgs 11:39** (1Kgs.11.39a). T3 shown. «וַאעַנֶּה אֶת־זֶרַע דָּוִד לְמַעַן זֹאת אַךְ לֹא כָל־הַיָּמִים»: the seed afflicted, not for ever (the form «וַאעַנֶּה» as printed).
 
 #### 2 Kings (561-538 BC)
@@ -320,6 +325,7 @@ Each verse with its Pass 2 passage, the test it meets, and its basis. T1 named; 
 #### Hebrews (AD 49-68)
 
 - **Heb 1:5** (Heb.1.5b). T4 taken up. «Ἐγὼ ἔσομαι αὐτῷ εἰς πατέρα, καὶ αὐτὸς ἔσται μοι εἰς υἱόν» (2 Sam 7:14; 1 Chr 17:13).
+  - *Decided in review 2 by d11, 2027-01-02 (register rv2-d09-003).* Held in U0157, whose study counts it (U0157 P13), and counted here apart, through the containment, as 2 Cor 6:18 and Rev 21:7 are (d01 rule 5; rule S4 of the decisions of review 2 by d11). The verse quotes only the father-son word and names no seed, house, throne or kingdom of David; that the word is given to David's son is U0157's own content, and the throne of 1:8 is from Ps 45:7. The U0025 concept link on Heb.1.5b is withdrawn and the U0157 link stays (line appended to hebrews).
 
 #### 2 Corinthians (AD 55-57)
 

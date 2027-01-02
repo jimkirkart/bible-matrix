@@ -70,6 +70,8 @@ The counted passages lie in 14 books. Old Testament: Psalms, Daniel. New Testame
 
 *Corrected in review 2 by d09, 2027-01-02.* Ps 8:7 and Ps 68:19 are no longer counted (section 2a). The counts become: counted 41 passages, 61 verses; T1 24, T2 22, T3 12, T4 3 (Ps 110:1; Dan 7:13-14); held by a merged record 19; not held 22. The counted passages still lie in 14 books, since Psalms keeps Ps 110:1. *Reason:* each was counted by T4 alone, because later texts take it up, and its own wording shows neither the seat nor the one seated. Standing council rule R3 (register/decisions-review1-d07.md): a passage whose bearing on the concept is stated only by a later text is not linked on that ground alone; the later text is counted and the earlier passage is recorded as what it discloses. The earlier figures in the table are kept as the study wrote them.
 
+*Decided in review 2 by d11, 2027-01-02 (register rv2-d09-006).* Dan 7:13-14 is held, not counted, while D15 is open. The counts become: counted 40 passages, 59 verses; T4 1 (Ps 110:1); not held by a merged record 21, the link on Dan.7.13a held; 13 books while Daniel is held. The figures above are kept as written.
+
 ## 1. The concept as the text shows it
 
 ### The word to David's Lord
@@ -129,7 +131,9 @@ The text says both that all things have been subjected (Eph 1:22, aorist; 1 Pet 
 #### Daniel (605-530 BC)
 
 - **Dan 7:13** (Dan.7.13a). T4 taken up. «וַאֲרוּ עִם־עֲנָנֵי שְׁמַיָּא כְּבַר אֱנָשׁ אָתֵה הֲוָה וְעַד־עַתִּיק יוֹמַיָּא מְטָה וּקְדָמוֹהִי הַקְרְבוּהִי»: one like a son of man comes with the clouds to the Ancient of Days and is brought before him. Taken up with Ps 110:1 in Matt 26:64; Mark 14:62 (and Luke 22:69 without the clouds).
+  - *Decided in review 2 by d11, 2027-01-02 (register rv2-d09-006).* Held, not counted, with Dan 7:14, while D15 is open. The verses name no seat and no right hand, and the joining of the clouds to the right hand is the Gospels' (Matt 26:64; Mark 14:62), as Ps 8:7 and Ps 68:19 are joined to the concept only by later texts (d07 R3). On reading (a) of D15 their own wording gives dominion over every people before the Ancient of Days, which bears on the entry's "exalted above every power"; on (b) the one who receives it is the holy ones (7:18, 27). The link on Dan.7.13a is held (line appended to daniel), the verses are recorded as what Matt 26:64, Mark 14:62 and Matt 28:18 disclose, and the matter is handed on as U0590.H15 (rules S2 and S3 of the decisions of review 2 by d11).
 - **Dan 7:14** (Dan.7.13a). T4 taken up. «וְלֵהּ יְהִיב שָׁלְטָן וִיקָר וּמַלְכוּ וְכֹל עַמְמַיָּא אֻמַיָּא וְלִשָּׁנַיָּא לֵהּ יִפְלְחוּן»: dominion, honour and kingdom given to him, and all peoples serve him; Old Greek «καὶ ἐδόθη αὐτῷ ἐξουσία», taken up in Matt 28:18 «Ἐδόθη μοι πᾶσα ἐξουσία» (standing council, d09 section 33).
+  - *Decided in review 2 by d11, 2027-01-02 (register rv2-d09-006).* Held with Dan 7:13; see the note there.
 
 #### Luke (AD 30-64)
 
