@@ -32,3 +32,22 @@
   - Also read: Isa 53:6, 12 (WLC, Rahlfs); Ps 41:10 (WLC; Rahlfs 40:10); Mic 7:6; Zech 13:7; Gen 22:12; Dan 7:25 (Aramaic; OG, Theodotion); Josh 6:2 (WLC; Rahlfs, B text) for the usage "give into the hand".
 - **Links checked** in matrix.md, pass3/links.jsonl (with the holds lists) and queue.jsonl.
 - **Scratch.** /home/user/scratch/study-01/u788/.
+
+## Stage 2: the record and the matters handed on (2027-01-02)
+
+- **Written.** record.md (assembled from scratch head.md, A.md generated from data.py, and tail.md) and handed-on.jsonl (U0788.H01-H05).
+- **Counts.**
+  - 61 passages are counted, 79 verses, in 8 books: T1 (Jesus) 48; T2 (John) 2; T3 (the disciples) 11.
+  - The merged records hold 15 (Mark 11, Matthew 4).
+  - 1 passage is held at the boundary (John 19:30).
+  - Read and not counted: 40 NT verses and 9 OT entries.
+- **Decisions of placement.**
+  - Judas' passages are counted, since both merged records include them and the exclusion is read as a way of reading (record section 10).
+  - Acts 27:1 is set apart, as a transfer of custody, not a handing over into the power of persecutors.
+  - 1 Pet 2:23 is set apart on every reading.
+  - Gal 2:20 and Eph 5:2, 25 are in U0606, as the entry places them.
+- **Tests.** Applied to every passage. Every counted passage meets its test in its own words.
+- **Span checks.**
+  - NT Greek: spans of 2a checked against plain.md by data.py/chk.py (0 misses). The whole record was checked with gchk.py, with marks put back. The spans not found are the apparatus, Rahlfs, or lists, each checked by hand.
+  - Hebrew: fix_text, no misses.
+- **Psalms.** Ps 41 is placed by its heading «מִזְמוֹר לְדָוִד».
