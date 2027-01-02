@@ -78,3 +78,42 @@ A passage shows the concept when its own words give one of these:
 - a later text counted for unquoted earlier words.
 
 **Held, under the review rules:** a passage whose count rests on a reading not settled (Ps 58:2; Deut 32:8, 43; 2 Sam 7:23; Jer 49:1, 3; John 10:34-36; Heb 1:6).
+
+## Stages 2 to 4
+
+- **Reading.** Every passage was read in the WLC, with Ketiv and Qere from the OSHB XML at every quoted verse (`kq.py`): Jer 48:7 (two), Dan 3:29, 1 Sam 5:6 and 6:5 have them. I read Rahlfs at every counted and held verse, Swete at thirteen key verses, the SBLGNT with its apparatus at John 10:34; Gal 4:8; 2 Thess 2:4 and Heb 1:6, and the Targums at Exod 12:12; 15:11; 18:11; Deut 4:7; 10:17; 32:8, 43; 2 Sam 7:23; Ps 82:1, 6-7.
+- **Library.** Before fetching, I checked `INDEX.md` and `working-directory/sources/`. Onkelos on Deut 4, 10 and 32 and Targum Jonathan on 2 Samuel 7 were already held, and the OSHB Brown-Driver-Briggs is in `working-directory/sources/`. I downloaded Onkelos on Exodus 12, 15 and 18 and the Targum of Psalms on Ps 82 from the Sefaria API in full (each answered 200), entered them in `INDEX.md`, and read the rows again eleven seconds later; they are there. No request was refused. Not held, and marked "citation needed" where used: DJD XIV (4QDeut^j), HALOT, a critical commentary on Samuel, an edition of the Ugaritic texts.
+- **Searches.** Scripts located words only: «מכל האלהים», «גדול יהוה», «מי כמכה», «אין כמוך», «מי אל», «אלהי מצרים», the names of the gods (Bel, Nebo, Dagon, Chemosh, Amon, Merodach), «אלילים». Every passage found was read and judged by me.
+- **Matrix.** I looked up every counted and held passage, and the observations with links, in the matrix, in links.jsonl in every form, and in the queues (`lk2.py`). No line named U0094. Two links I had not expected stand: Num.33.3a>P3-L0 → Exod 12:12, and 1Kgs.8.22a>L1 → Deut 4:39.
+- **Counted:** 41 passages (15 held by the merged records; 26 linked).
+- **Held:** 6 passages (Ps 58:2; Deut 32:8-9; 32:43; 2 Sam 7:22-23; John 10:34-36; Heb 1:6).
+- **Queued:** 27 concept links on 26 passages, in 13 book queues; 1 link addition (Ps.135.5a → Exod.18.10b).
+- **Hand-ons:** U0094.H1-H8.
+- **Checks:**
+  - queue spans against plain.md, and block ranges against matrix.md: 0 misses;
+  - record quotations: 261 checked, 0 unmatched (against plain.md and the Greek, Aramaic and lexicon lines read for this study, kept in `lxxq094.txt`);
+  - hand-on quotations: 84 checked, 0 unmatched;
+  - link-addition line: 7 checked, 0 unmatched.
+- **By-products** in `/home/user/scratch/study-07/`: p094.py, q094.py, lk094.py, ho094.py, chk094.py, lxxq094.txt.
+
+## Decisions taken in the study, and why
+
+1. **The tests ask for the gods in the passage's own words.** The entry's first open disagreement is whether this unit is one concept with U0125. So that no link rests on it, I counted only passages that name the gods in a comparison, a rank, a judgement or a call to worship, and left the passages that say only "none beside him" to U0125 (H1). Passages that U0125 also holds (Deut 3:24; 1 Kgs 8:23; Jer 10:11; Zeph 2:11) are linked here because their own words meet these tests; under either option the links stand.
+2. **Twenty-five passages outside the Books.** Each meets the Description in its own words, so the link stands (d11 S5) and the widening is handed on (H2).
+3. **Four passages the Includes name were not counted** (Exod 7:10-12; 8:12-15; 9:8-12; 20:3). The merged record holds them, so no link is asked for; their words name no god, or they are U0077's Name (H3). I did not close this.
+4. **Held on readings.** Ps 58:2, Deut 32:8 and 32:43 with Heb 1:6, and John 10:34-36 rest on readings open in the book records or on vowels not in the text (H5, H6, H8). 2 Sam 7:22-23 rests on «וֵאלֹהָיו», which the Greek and the Chronicler's retelling lack and whose referent is not stated. No record opens it, but I judged that the reading is not plain and handed it on (H7) rather than counting it.
+5. **Jer 49:3 counted, Jer 51:44 counted.** Jer 49:3 follows the Jeremiah record's reading of «מַלְכָּם» as Milcom (Jer.P3.ref.10), which is recorded, not open; the pointing is recorded as a conflict. At Jer 51:44 and Isa 21:9 Rahlfs lacks the god's name, but the Hebrew is the higher tier, so the count stands and the conflict is recorded.
+6. **One link addition.** Ps 135:5 repeats Jethro's sentence (Exod 18:11), with «יָדַעְתִּי». The books overlap, so the direction rests on the psalm's own content (135:10-12).
+7. **Not linked.** Jer 43:12-13 and 46:25 share only the name «אֱלֹהֵי מִצְרַיִם» with Exod 12:12; Ps 95-97 are not placed; Dan 2:47 shares one member with Deut 10:17. All are recorded as observations.
+8. **Containment.** No counted passage shows only U0095 (the council). Ps 29:1; 82:1 and 89:6-9 show this concept's own idea, and the merged record already holds them.
+
+## Related waiting concepts
+
+- **U0125 (YHWH is one), item 42 of the first group, waiting.** It is the nearest. The entry's first open disagreement is whether this unit is one concept with it, and U0094.H1 gathers the evidence: the Greek of Exod 8:6, Onkelos at Exod 15:11 and 18:11, and 1 Kgs 8:23 in the words of Deut 4:39. Its Includes hold passages I counted here (Deut 3:24; 1 Kgs 8:23; Jer 10:1-16; Zeph 2:11), and the passages I left out as "none beside him" (Isa 44:6-8; 46:9; 2 Sam 7:22; Deut 4:35, 39) are its own.
+- **U0054 (knowing YHWH by his acts), item 43, waiting.** It is related at Exod 8:6; 9:14; 18:11 and Ps 135:5, but it is less close.
+- **U0077 (other gods and idols), rank 1, waiting.** It is related at Exod 20:3 (H3) and at the bound on images (H4).
+- U0095 is not in the order of studies. U0093 is finished.
+
+## Prayer at the close
+
+I prayed in secret at the close, giving thanks to the God of gods and Lord of lords, whom none among the gods is like, and asking that what I have left open be rightly judged and that his name be known in all the earth.
