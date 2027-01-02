@@ -181,6 +181,8 @@ Then: «ταῦτα δὲ τυπικῶς συνέβαινεν ἐκείνοις
 
 The provision of the wilderness and the testing of those provided for are set before the church. The testing of Christ in 10:9, «μηδὲ ἐκπειράζωμεν τὸν Χριστόν», is U0062. Counted with a qualification.
 
+*Decided in review 2 by d11, 2027-01-02 (register rv2-d08-004).* Not counted under test C, and neither concept link to U0158 is to be made. 10:3-4 names the food and drink only: that is the provision held in the contained U0080, and the passage reaches U0158 through it (d01 rule 5; rule S4 of the decisions of review 2 by d11); a line asks that 1Cor.10.1a be linked to U0080 if no merged record of U0080 holds it. 10:11, 13 say what the wilderness events were for the church and name the church's testing; they take up no words of a passage that meets A or B (the record's own observation at section 7: no words are shared with Deut 8:2, 16), and the testing of 10:9 is Israel's testing of Christ (U0062). 1 Cor 10:1-13 stays in this record as later Scripture setting the wilderness as a whole before the church (10:6, 11), recorded as what the later text does with it (d01 rule 6). Lines appended to 1-corinthians. The count becomes 13 passages.
+
 ### Passage 14. Matthew 4:1-4, 7 (Matt.4.1a; Matt.4.3a; Matt.4.5a). Later Scripture taking up Deut 8:2-3 and 6:16 (C).
 «Τότε ὁ Ἰησοῦς ἀνήχθη εἰς τὴν ἔρημον ὑπὸ τοῦ πνεύματος, πειρασθῆναι ὑπὸ τοῦ διαβόλου. καὶ νηστεύσας ἡμέρας τεσσεράκοντα καὶ νύκτας τεσσεράκοντα ὕστερον ἐπείνασεν» (4:1-2)
 
@@ -313,6 +315,7 @@ These are provisional judgements for the word studies. One is left to them: the 
 - Ps 81:8 → Exod 17:7 (Ps.81.7a>L0, holds): the place-name מְרִיבָה.
 - Deut 6:16 → Exod 17:7 (Deut.L.new.21, added in Pass 3, kind "the event recalled"; the matrix's Deut.6.16a>L0 was merged into it).
   - *Corrected in review 2 by d08, 2027-01-02.* No Pass 3 record says that Deut.6.16a>L0 was merged into Deut.L.new.21. The Deuteronomy link records hold Deut.L.new.21 as "added" (deuteronomy-analyst, 2026-12-29), with no word of the matrix link, and they do not name Deut.6.16a>L0 at all: it is neither in the list of links that hold nor removed nor corrected, and no queue line names it. The matrix link (Deut.6.16a>L0 → Exod.17.7, back-reference) and the added link join the same two passages. Read: "Deut 6:16 → Exod 17:7 is held as Deut.L.new.21 (added in Pass 3); the matrix's Deut.6.16a>L0, to the same verse, has no Pass 3 record." The state of the matrix link is entered in register review2-d08 (rv2-d08-005).
+  - *Decided in review 2 by d11, 2027-01-02 (register rv2-d08-005).* Deut.6.16a>L0 is superseded by Deut.L.new.21: the two join the same verses in one relation, the recalling of Massah, and the matrix link has no spans ("Merge."), which a link must have. A line asks the Deuteronomy analyst to record this in the Deuteronomy Pass 3 links, keeping the earlier state (rule S9 of the decisions of review 2 by d11).
 - Neh 9:21 → Deut 8:4; 2:7; 29:4 (Neh.9.19a>L0, L1, L4, hold).
 - Amos 2:10 → Deut 29:4 (Amos.P3.link.k1, corrected to allusion): «וָאוֹלֵךְ אֶתְכֶם בַּמִּדְבָּר אַרְבָּעִים שָׁנָה» (open group).
 - Hos 13:6 → Deut 8:14 (Hos.13.4a>L2, holds): the forgetting (U0313).
@@ -384,6 +387,8 @@ The LXX of Deut 33:8 makes the people Levi's testers. The text does not say how 
 **F4. God's testing and tempting to evil (the Excludes).** The Hebrew נסה and the Greek πειράζω serve both for God's testing (Exod 16:4; Deut 8:2; 13:4 and their LXX) and for enticement to evil (Jas 1:13-14; Matt 4:1). James denies the second of God. The first is stated of God by the law. The study records both uses, and the setting of each, in section 1. The distinction is the entry's own Excludes, and the study follows it; nothing is handed on.
 
 **F5. The entry's Books and Includes are incomplete.** The concept is shown by its own wording in Psalms (81:8), Nehemiah (9:19-21), Luke (4:1-4, 12), 1 Corinthians (10:1-13) and Matthew (4:1-4, 7), besides Exodus and Deuteronomy. Deut 33:8 and Ps 81:8, where YHWH is the tester at Massah and Meribah, are not in the Includes. Handed on (item 5).
+
+*Decided in review 2 by d11, 2027-01-02 (register rv2-d08-004).* Handed-on item 5 is to be read without 1 Cor 10:1-13 among the passages that meet test A, B or C; 1 Corinthians is not a book of this concept on that passage.
 
 **F6. The leading through the wilderness (the open group).** See section 2. The list has no concept of YHWH's leading and keeping of his people in the wilderness, and U0158's Description begins with it. There are three readings.
 - (a) The leading belongs here: Deut 8:2, 15 and 29:4 make the leading the frame of the test and the provision.

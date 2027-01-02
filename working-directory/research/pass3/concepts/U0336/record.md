@@ -366,6 +366,8 @@ Each passage below carries the test it meets. Section 2 ends with the passages h
 89. **2Chr.18.33a** (2 Chr 18:33-34). T3.
     - «וַיָּמָת לְעֵת בּוֹא הַשָּׁמֶשׁ» (18:34).
 
+*Decided in review 2 by d11, 2027-01-02 (register rv2-d08-002).* 2 Chr 18 is read block by block under d01 rule 4 (rule S6 of the decisions of review 2 by d11). Passages 83 (18:6-8), 85 (18:12-13), 86 (18:14-17), 87 (18:18-22) and 88 (18:23-27) are counted in their own right: each meets its test by its own words («הַאֵין פֹּה נָבִיא לַיהוָה עוֹד», 18:6; «וִיהִי־נָא דְבָרְךָ כְּאַחַד מֵהֶם», 18:12, with Chronicles' «אֱלֹהַי», 18:13; «רַק־אֱמֶת בְּשֵׁם יְהוָה», 18:15; «רוּחַ שֶׁקֶר», 18:21-22; the test of 18:27). Passages 82 (18:4-5) and 84 (18:9-11) only tell what the four hundred said and did, which the retelling has from 1 Kgs 22:6, 10-12 word for word; they are named false only by 18:21-22, and are held with 1 Kgs 22. Passage 89 (18:33-34) only tells the king's death; it belongs to the timeline, as the coming of the word of 18:16, 27 (d07 R3). Their concept links are not to be made (lines appended to 2-chronicles). The five that stand remain within option 1 of U0336.H1, as their lines say. The count becomes 111 passages.
+
 ### Zechariah
 
 90. **Zech.10.1a** (Zech 10:2). T1.
@@ -616,6 +618,7 @@ Each link points from the later text to the earlier. Each was looked up in the m
 
 **Queued** (section 11):
 1. **Neh 6:12 → Jer 28:15.** «וְהִנֵּה לֹא־אֱלֹהִים שְׁלָחוֹ» / «לֹא־שְׁלָחֲךָ יְהוָה». The council found that Nehemiah marks the false prophet «with the words by which Jeremiah names the false prophet» (d07, question 8). The Nehemiah record says the link is held at Neh.6.14a>L0, but that link goes to Neh 5:19 (matrix; Neh.L.holds), and no link from Neh 6:12 to Jeremiah stands in the matrix, the links records or the queue. Allusion, probable.
+  - *Decided in review 2 by d11, 2027-01-02 (register rv2-d08-001).* Not a link: an observation, held at the level of the expression (שׁלח with לֹא and a divine subject) for its word study. Neh 6:12 shares with Jer 28:15 only the negated verb with a divine subject, in another person and with «אֱלֹהִים»; the denial stands in ten places of Jeremiah and Ezekiel, and nothing else in Neh 6:10-14 points to Jer 28. The council's d07 question 8 settled one concept, not a textual link. The link Jer 43:2 → Jer 28:15 (no. 2) stands. Rule S1 of the decisions of review 2 by d11; line appended to nehemiah.
 2. **Jer 43:2 → Jer 28:15.** «לֹא שְׁלָחֲךָ יְהוָה אֱלֹהֵינוּ» / «לֹא־שְׁלָחֲךָ יְהוָה». The words Jeremiah spoke to Hananiah are turned against him. Callback (within the book), probable.
 
 ---
@@ -760,6 +763,7 @@ No writing outside the library was consulted. Josephus on the false prophets of 
 
 **Changes queued** (one line each in the book's queue.jsonl, phase "concept study U0336"):
 1. nehemiah, Neh.6.12a: add a link to Jer.28.15b (Neh 6:12 «וְהִנֵּה לֹא־אֱלֹהִים שְׁלָחוֹ» / Jer 28:15 «לֹא־שְׁלָחֲךָ יְהוָה»). Allusion, probable.
+  - *Decided in review 2 by d11, 2027-01-02 (register rv2-d08-001).* This link is not to be made; see section 7, Queued, no. 1. Line appended to nehemiah.
 2. jeremiah, Jer.43.1a: add a link to Jer.28.15b (Jer 43:2 «שֶׁקֶר אַתָּה מְדַבֵּר לֹא שְׁלָחֲךָ יְהוָה אֱלֹהֵינוּ» / Jer 28:15 «לֹא־שְׁלָחֲךָ יְהוָה וְאַתָּה הִבְטַחְתָּ אֶת־הָעָם הַזֶּה עַל־שָׁקֶר»). Callback (within the book), probable.
 3. **Concept links to U0336**, one line for each of the 69 passages counted in section 2 that no merged record holds: 50 Old Testament and 19 New Testament.
    - Num 22:18; 22:38; 24:13.
