@@ -47,3 +47,12 @@ Analyst: s-U0590 (Claude Opus 5.5, session_01HfwHj4BumnbFN7CxF5Buta), clone stud
   - The NT Greek spans were matched to plain.md (script gchk.py in the scratch folder). Where the edition prints marks of variation, they were put back (for example 1 Pet 3:22 «ἐν ⸀δεξιᾷ»; Acts 2:36 «⸂αὐτὸν καὶ χριστὸν⸃»).
   - The Greek OT spans were checked by hand against Rahlfs (CCAT) and Swete.
 - **Swete.** Read, and it differs from Rahlfs at Ps 67:19 and at Theodotion Dan 7:13 (record, Editions; D03; D05).
+
+## Stage 3: the queue (2027-01-02)
+
+- **Checked before writing.** Before writing, I pulled and checked the queues for lines of this study; there were none. The only lines with U0590 in them are my U0198 correction lines.
+- **Appended.** 30 lines in 12 books, all append-only.
+  - 24 concept links, one for every counted passage that no merged record holds.
+  - 1 link: Heb.8.1b → Heb 7:26.
+  - 5 reading lines: Acts.2.32a, Acts.7.54a, Eph.4.7a, Heb.2.5b and Luke.24.50a.
+- **Checked after writing.** The diff adds lines and removes none. Every changed file parses line by line. The spans were matched to plain.md by script before writing (mkq.py).
