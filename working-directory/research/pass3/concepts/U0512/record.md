@@ -446,7 +446,7 @@ Each was read and tested (section 3). None of the following is counted.
 
 ## 13. Changes queued (for the recursive re-reading)
 
-The lines were appended to the `queue.jsonl` of the books named, with analyst s-U0512, date 2027-01-02 and phase "concept study U0512". The count is given in the notes.
+The lines were appended to the `queue.jsonl` of the books named, with analyst s-U0512, date 2027-01-02 and phase "concept study U0512": 26 lines in 9 books (psalms 4, numbers 2, 1-samuel 2, isaiah 2, jeremiah 4, malachi 2, james 3, hebrews 5, romans 2).
 
 - **Concept links** (basis as in section 3), at every counted passage that Mal.concept.15 does not hold:
   - Ps.89.29a, Ps.102.24a, Ps.110.4a;

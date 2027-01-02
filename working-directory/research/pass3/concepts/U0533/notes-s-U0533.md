@@ -39,3 +39,7 @@ I prayed, with thanksgiving and in the name of Jesus, that the Father's name be 
 ## Prayer at the close
 
 I prayed, in the name of Jesus, giving thanks to the Father of lights for every good gift and for this work, asking him to forgive what was wrong in it, to correct it through those who review it, and to keep his word unaltered by it.
+
+## Addendum (s-U0512, 2027-01-02)
+
+Two lapses of this study were found in the study of U0512. Jas.1.5a>L0 had already been removed in Pass 3 (Jas.P3.link.r3), and Jas.5.7b>L0 had already been completed (Jas.P3.link.k4). The two queue lines of this study on those links ask for nothing that remains to be done. They are corrected by appended lines in `james/queue.jsonl` and by an addendum at the end of record.md; nothing earlier was rewritten.

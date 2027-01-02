@@ -42,3 +42,29 @@ I prayed, in the name of Jesus and with thanksgiving, that the Father's name be 
    These agree with the stated basis. The years are the record's reckoning, as it says.
    James (6) was not signed: this analyst already signed it as s-U0533 today, and a second signature by the same analyst under another study name would not be a further verification.
 5. Record, handed-on matters (ho512.py, run once) and queue lines (q512.py, run once after every passage id was checked against the matrix headings).
+6. Checks made before committing (scripts in /home/user/scratch/study-04/, which only locate and compare):
+   - Every «» quote in the record, in handed-on.jsonl and in the queue lines was compared with the editions: qchk.py checks the WLC and SBLGNT of `plain.md`, and bchk.py checks the letters of the CCAT Rahlfs text.
+   - The quotes not found verbatim are the Rahlfs spans that cross a verse (checked verse by verse), the Targum, the apparatus, and Greek dictionary forms, which are marked as such.
+   - The Hebrew had been typed with its vowel and dot marks in a different code-point order from the edition's. heb_fix.py replaced each word, mechanically, with the edition's own form where the two are canonically equal.
+   - LSJ in the library was found to hold διαρτάω, ἀπειλέω, ἀμετάθετος and ἀμεταμέλητος. A first draft of D5 had said the opposite; it was corrected before the first commit of the record.
+
+## Results
+
+- 16 passages recorded as included, in 9 books: 10 in 6 Old Testament books, 6 in 3 New Testament books. 11 are named and 5 described. Four are counted while meeting a test only in part, and each is named as such in the record: P005, P008, P009, P015.
+- 9 divergent readings and open matters (D1-D9), all left open.
+- 5 matters handed to the standing council (H-U0512-01 to 05).
+- 26 changes queued in 9 books. They comprise:
+  - 16 concept links;
+  - 8 notes and observations;
+  - 2 corrections of this analyst's own U0533 lines at Jas.1.5a and Jas.5.7b.
+  The diff showed insertions only.
+- Addenda were appended to U0533/record.md and U0533/notes-s-U0533.md. Nothing earlier was rewritten.
+- Facts: Malachi signed (7 signatures). James not signed again (already signed as s-U0533).
+- Library: the SBLGNT apparatus of 2 Timothy was downloaded once and entered in INDEX.md. Nothing from the library was committed.
+- No refusal by a tool or permission check.
+- Memory: none was used.
+- The closely related concept still open is U0197 ("YHWH's regret, and his not relenting", 1 Sam 15:11, 29, 35). It is assigned to study-03 and is being studied by s-U0197 now. D1 and H-U0512-01 are its matter, and the 1 Samuel record's open matter 1Sam.ho.9 waits on it. U0280 (Hos 11:9) is in progress in study-11. This study knows of no waiting concept that bears more closely.
+
+## Prayer at the close
+
+I prayed, in the name of Jesus, giving thanks to YHWH who does not change and whose gifts and calling are without regret, asking him to forgive what was wrong in this work and in the lapse found in the last one, to correct it through those who review it, and to keep his people, as he has kept the sons of Jacob.

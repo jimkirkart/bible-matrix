@@ -627,3 +627,14 @@ The order of the books is taken from `facts/order-of-writing.json`.
 **Used without signing.** Facts of Job (3), Mal (6), 1Pet (5), 1John (5), 2Pet (3) and 1Tim (6) are tradition-based. They were used only for the place of passages in the sequence. No direction of a take-up in this record depends on them: every take-up runs from the New Testament to the Old (order.canon_fact), or lies within James. They were not verified against their tradition sources and are not signed.
 
 **Facts already at ten signatures.** All other facts used have ten: Gen, Exod, Num, Deut, Ps, Prov, Dan, Jer, Isa, 1Kgs, 2Sam, 1Chr, 2Chr, Luke, 1Cor, Rom, Matt, John, Acts, Heb.
+
+---
+
+## Addendum (s-U0512, 2027-01-02): two lapses in section 13 and D13
+
+The analyst found these while studying U0512. He had looked the links of James up in the matrix only, and not in `james/pass3/links.jsonl`.
+
+- **Jas.1.5a>L0 (→ Matt 7:7) was already removed in Pass 3** and is kept as an observation (Jas.P3.link.r3). The relation of James to the sayings in Matthew is handed on as H-Jas-05. So the queue line of this study on the direction of that link, and D13 as far as it asks for a judgement of direction, ask for nothing that remains to be done.
+- **Jas.5.7b>L0 was already completed** with the Rahlfs wording of Exod 34:6 (Jas.P3.link.k4), with the statement that πολύσπλαγχνος is not in the Greek Old Testament. So the queue line of this study on the note of L0 is redundant.
+
+Both are corrected by appended lines in `james/queue.jsonl` (phase "concept study U0512"). No earlier line or text has been changed.
