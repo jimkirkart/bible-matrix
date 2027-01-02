@@ -44,3 +44,4 @@ After reading the assignment, and before reading the passages for this record, I
 
 - Counted: 16 (P01-P16). Not counted: as in record section 5. Readings left open: D01-D03. Observations: O01-O03.
 - Stage 1: record and notes.
+- Stage 2, queue: 14 concept links appended (u119/genq174.py copies the spans from the record): exodus 1, numbers 5, deuteronomy 2, joshua 4, 1-chronicles 2. The files were validated as JSON. No other line was changed.
