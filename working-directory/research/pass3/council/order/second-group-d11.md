@@ -453,3 +453,26 @@ Reason: Paul's fatherhood of the one he brought to faith (Phlm 10, 19) is read f
 
 Dependence: none.
 Reason: Paul's pledge to pay what Onesimus owes (Phlm 18-19) is read from Philemon alone, and the entry refuses to make it an image of Christ's act.
+
+### U0821. Once ... but now: the former life before Christ and the change God has made, remembered as the ground of conduct; for we too were once ...
+
+Dependence: partial.
+On: U0550 (Salvation from God, and God our Saviour, with Christ Jesus our Saviour); U0522 (The mercy of God, received, awaited and shown)
+Reason: The contrast of once and now is read in its own passages, but its ground in Titus 3:4-5, «ὅτε δὲ ἡ χρηστότης καὶ ἡ φιλανθρωπία ἐπεφάνη τοῦ σωτῆρος ἡμῶν θεοῦ ... κατὰ τὸ αὐτοῦ ἔλεος ἔσωσεν ἡμᾶς», is a passage of U0550 and a word of God's mercy.
+
+### U0822. In time past to thee unprofitable, but now profitable to thee and to me (τόν ποτέ σοι ἄχρηστον νυνὶ δὲ σοὶ καὶ ἐμοὶ εὔχρηστον)
+
+Dependence: none.
+Reason: Onesimus once useless and now useful (Phlm 11, 13) is read from Philemon alone and from U0821, not of the first group.
+
+### U0037. The messenger of YHWH, and the seeing of God
+
+Dependence: strong.
+On: U0036 (YHWH with his people and his chosen servant: "I will be with you"); U0027 (God's oath: "By myself have I sworn"); U0013 (The covenant: YHWH binds himself by covenant); U0366 (YHWH the Redeemer); U0051 (The name of YHWH)
+Reason: The unit is recorded beneath U0036, and its central passages are the messenger's words in God's first person: «בִּי נִשְׁבַּעְתִּי נְאֻם־יְהוָה» (Gen 22:16), the centre of U0027, «וָאֹמַר לֹא־אָפֵר בְּרִיתִי אִתְּכֶם לְעוֹלָם» (Judg 2:1), the covenant of U0013, «הַמַּלְאָךְ הַגֹּאֵל אֹתִי» (Gen 48:16) beside the God who shepherds, and the name that is «פֶלִאי» (Judg 13:18); who the messenger is cannot be read apart from those concepts.
+
+### U0490. The one sent by YHWH of hosts
+
+Dependence: strong.
+On: U0039 (YHWH dwelling in the midst of his people: "that I may dwell among them"); U0413 (The covenant formula); U0458 (YHWH chooses Jerusalem again); U0117 (The word of YHWH that does not fail); U0054 (Knowing YHWH by his acts: "you shall know that I am YHWH")
+Reason: The one sent is known in the words that surround the refrain: «כִּי הִנְנִי־בָא וְשָׁכַנְתִּי בְתוֹכֵךְ נְאֻם־יְהוָה» and «וְהָיוּ לִי לְעָם» (Zech 2:14-15), followed by «וּבָחַר עוֹד בִּירוּשָׁלִָם» (2:16), which are U0039, U0413 and U0458; the refrain «וִידַעְתֶּם כִּי־יְהוָה צְבָאוֹת שְׁלָחָנִי» (2:13, 15; 4:9; 6:15) ties his vindication to the fulfilment of YHWH's word (U0117) in the form of the knowing of U0054.
