@@ -100,3 +100,31 @@ None. Two smaller points are recorded here without an entry. (1) Sections 2 and 
 **Handed-on matters.** U0038.H1-H9 are sound. Each states the passages, the options with their wording, and what would settle it. H2 joins the niphal passages to U0196.H3, so that the two studies' findings on the same border go to the council together. H3 keeps the Hebrew of Exod 34:29 apart from what the Greek and 2 Cor 3:7 read. H7 rightly asks whether the glory of the Son is within this unit or a concept of its own, and holds alike the passages that name the glory of God seen in Christ (John 11:40; 2 Cor 4:6; Titus 2:13). H8 rightly does not undo the entry's exclusion of 1 Kgs 8:11 and asks whether it is consistent with 2 Chr 5:14, which no exclusion names. H9 hands on the Books. I found no further matter for the list.
 
 **Count for U0038:** corrections 2; readings added 1; register entries 0.
+
+---
+
+## U0133. The nations left to test Israel
+
+**Rules in force:** review 1 (assigned 08:06, finished 08:18, before the decision files of review 2 were committed). The assignment carries the points of review 1 in full.
+
+**What was read.** The record (`concepts/U0133/record.md`, 4 passages), `notes-s-U0133.md`, `handed-on.jsonl` (items 1-5), the entry (concept list 32.2), the merged record Judg.P3.CON09 (`judges/pass3/concepts.jsonl`), and the study's two queue lines in `judges/queue.jsonl`. In the original I read Judg 2:1-3, 6-10, 20-23; 3:1-7; 10:13; Josh 13:1-6; 23:1-16; Exod 16:4; 23:29-30; Deut 7:22; 8:2; 13:4; Num 33:55; Ps 106:34-36; 2 Chr 32:31. In the CCAT text I read Judg 2:21-23; 3:1-2 in both Greek texts (B and A); every Greek reading the record quotes stands there as quoted. I looked up Judg.2.20a>L0-L1, Judg.2.20a>P3-L1, Judg.3.3a>L0, Judg.3.3a>P3-L1 and Judg.10.11b>L0 in the matrix and `judges/pass3/links.jsonl`, and the Joshua and Judges facts in the reference.
+
+**General judgement.** A short study, exact and careful. It finds the concept in one place only (Judg 2:20-3:4) and says so; it reads every neighbouring passage where the nations remain (Josh 13; 23; Judg 2:1-3; Exod 23:29-30; Deut 7:22; Num 33:55; Ps 106:34-36) and gives for each why it is not the test. It states three tests and applies them, and it marks openly the one counted passage that fails test A in its own words (Judg 2:23), which the merged record holds; that is what the point "record any passage you count that does not meet them" asks, and under the later rules the verse would be "counted with the account" and reached through its linked neighbours (decisions-review2-d02 rule 3; d05 rule 2), with the same result. It does not count Judg 3:5-6 although the merged record reads it as the test's outcome, and hands that on (item 4), which the merged record's passages list bears out (it does not hold Judg.3.5a). Its Greek and Targum readings are recorded and not weighed, with "citation needed" for a critical apparatus of Judges. It treats the links between Joshua and Judges, which overlap in the reference, as observations with the textual basis stated and hands their direction on (item 5), and it marks as unverified the places that rest on the Joshua fact, which has ten signatures from nine analysts and which its analyst (A02) had already signed as s-U0021 (decisions-review1-d04 R7). It places Ps 106 by its content and says that nothing rests on its place. Every Hebrew quotation stands in the compact text; the Targum quotations are from the library's Targum Jonathan. The two queue lines record readings and name item 3; they close nothing.
+
+### Plainly wrong
+
+None found.
+
+### Left open by the text
+
+None found beyond what the record keeps open (section 8; items 1-5).
+
+### Other findings (register)
+
+None. I weighed one matter and found no ground for an entry: the record says that the test formula of Judg 2:22 is "also in Exod 16:4" and that a formula is joined through the expression (d10 rule 2), yet reports the held links Judg.2.20a>P3-L1 and Judg.3.3a>P3-L1 to Deut 8:2 as standing on the wording. Read against both texts, Deut 8:2 has with Judg 2:22 not only «לְמַעַן», «נסה» and «הֲ ... אִם־לֹא» but also «שמר», «דֶּרֶךְ» and «הלך» (8:2 «אֶת־כָּל־הַדֶּרֶךְ אֲשֶׁר הֹלִיכֲךָ ... הֲתִשְׁמֹר»), and with Judg 3:4 «לְנַסּוֹת ... לָדַעַת» and «מִצְוֺת» (8:2 «לָדַעַת ... מצותו»). Exod 16:4 lacks «שמר», «דֶּרֶךְ», «לָדַעַת» and the commands, and Deut 13:4 lacks «שמר» and «אִם־לֹא». The wording points to Deut 8:2 alone, as the study says, and the links meet the rule (d01 rule 2; d07 R1).
+
+**Under the later rules.** Nothing changes. Judg 2:23 is kept at its place and marked (decisions-review2-d08 rule 6 (a); d05 rule 5). The rule on events told as past (decisions-review2-d07 rule 6) does not give a direction between Joshua and Judges, because the events Judges tells as past do not place it after the end of Joshua's range (1003 BC); item 5 stands. The rule on signatures (d07 rule 7) confirms that the Joshua fact, below ten analysts, waits for an analyst who has not signed it.
+
+**Handed-on matters.** Items 1-5 are sound. Each gives the passages, the options with their wording, and what would settle it. Item 2 rightly sends the force of «רַק» in Judg 3:2 to the word study (d10 rule 11) and does not correct the matrix claim until then. Item 3 keeps MT, the two Greek texts and the Targum apart. Item 5 asks the council whether the order of events told is a basis of direction, which is a matter the council's rules leave to it. I found no matter for the list.
+
+**Count for U0133:** corrections 0; readings added 0; register entries 0.
