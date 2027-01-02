@@ -44,3 +44,25 @@ Before the work I prayed that God's name be hallowed in this study of the King w
   - the king's anointing, line and throne, which are U0096.
 - Rev 19:11-16, the rider on the white horse who judges and makes war in righteousness, is recorded as considered and not included. It is the same king in the later disclosure, but the entry's concept is his lowly coming, and the entry excludes "a king who conquers by chariot and horse". The difference is recorded in section 10 and not smoothed over.
 - The Mount of Olives. The Gospels set out from it (Matt 21:1; Mark 11:1; Luke 19:29, 37), and Zech 14:4 sets YHWH's feet on it. The place name is shared, but no wording of Zech 14:4 is taken up, so no link is proposed. This is recorded as an observation only.
+
+## Result
+
+- Record: `record.md`, 27 entries in the order of writing. 24 are passages of the concept or of the texts it takes up and shows, counting the foil passages in whose words the exclusion is drawn. 3 are considered and not counted (Heb 10:37, Rev 19:11-16, Mal 3:1).
+- The entry's open matters are answered in section 12:
+  - U0482 belongs beneath U0096, because the king of Zech 9:9-10 is of David's house. This is read again from the wording and agrees with the U0096 study.
+  - A contrast with Jer 17:25 and 22:4, not named by the entry, was found and is recorded.
+  - H-Zech-14: the direction is already settled at the Isaiah end; the kind is judged allusion, probable, and the item can be closed.
+  - The king who comes and the Branch are one figure, as far as the wording carries it.
+  - On the three group judgements, U0482 is narrower than U0096 and beneath it.
+- Handed on: none. `handed-on.jsonl` is left empty on purpose.
+- Queued: 6 lines in zechariah, phase "concept study U0482".
+- Facts of writing: signed by s-U0482 for 2Sam, Hos, Mic, Zeph, 1Kgs, Zech, Mal, Heb, Matt, John, Mark and Rev.
+  - Zeph 1:1 and 2:13, and Mal 1:1, 1:8 and 3:22-23 were checked against the text today. The others were checked earlier today for studies U0535 and U0096.
+  - Gen, Ps, Deut, Isa, Jer and Luke already held ten signatures.
+  - Judges was not signed. Its testimony's note on the suspended nun of Judg 18:30 could not be checked in the plain text of this clone, so I did not sign what I could not verify.
+- Library: the SBLGNT apparatus of Matthew (already in the library) was read at Matt 21:5. Nothing was fetched.
+- A rebase conflict in zechariah/queue.jsonl was resolved by keeping every line of both sides. Every line parses.
+
+## Prayer at the close
+
+At the close I prayed, giving thanks to God for the King who came to Zion lowly and riding on a donkey, and who speaks peace to the nations, asking forgiveness for whatever in this study fell short of His word, and asking that those who read it may know the time of their visitation, in the name of Jesus.
