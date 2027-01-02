@@ -140,6 +140,19 @@ Each group is in the order of writing; psalms whose time is open stand at the en
 
 Part C holds 52 passage ids: 24 in C1, 16 in C2, 7 more in C3 (Zeph 3:11, which stands in C1, is named there too) and 5 in C4. Obad 16, whose reading is open, is counted in Part A (P2).
 
+*Corrected in review 3 by d06, 2027-01-02.* The head of Part C says "Each group is in the order of writing". Two groups do not keep it.
+- C4 stands in the order of the handed-on items (H5, H6, H7): Zechariah (35), Revelation (66), Ezekiel (28), Daniel (26), Ps 78.
+- In C3 the cross-reference row for Zeph 3:11 (Zephaniah, 25) stands after Ezekiel (28).
+
+**Changed:** read C4 in this order:
+- Ps 78:52-55 (after the house was built, by 78:69; its upper bound open);
+- Dan 11:44-45;
+- Ezek 7:20-22;
+- Zech 14:20-21;
+- Rev 11:1-2.
+
+Read C3 with Zeph 3:11 first. No count, link, direction or queue line rests on the order, so none is appended. The earlier order is kept above.
+
 ---
 
 ## 3. Words and expressions
@@ -210,6 +223,16 @@ Jer 31:40 has no matrix link bearing on this concept from its side; the matrix h
 - **D5. Ezek 7:22 «צְפוּנִי».** The sanctuary, the city, or the land, profaned by the «פָּרִיצִים» and the «זָרִים» of 7:21. Held (H7).
 - **D6. Dan 11:45 and Ps 78:54.** The place named «לְהַר־צְבִי־קֹדֶשׁ» and «הַר־זֶה»: Zion, or the land or its hill country. Held (H7).
 - **D7. The strangers and the foreigners joined to YHWH.** Joel 4:17 and Isa 52:1 keep strangers and the uncircumcised out of Jerusalem; Isa 56:6-7 brings «וּבְנֵי הַנֵּכָר הַנִּלְוִים עַל־יְהוָה» to «הַר קָדְשִׁי», and Isa 66:20 brings brothers from all nations there. The texts state both; the study records the tension and does not resolve it. It bears on H1 and H3.
+
+- **D8. Jer 31:40 «קֹדֶשׁ לַיהוָה לֹא־יִנָּתֵשׁ וְלֹא־יֵהָרֵס עוֹד לְעוֹלָם»: of what the holiness is said.** *Added in review 3 by d06, 2027-01-02.* The text leaves it open.
+  - (a) The city of 31:38 in its whole new extent, the valley and the fields taken within it. For this:
+    - the measuring line goes out from the city (31:39);
+    - «לֹא־יִנָּתֵשׁ וְלֹא־יֵהָרֵס» answers the plucking up and overthrowing of the city and people (31:28 «לִנְתוֹשׁ וְלִנְתוֹץ וְלַהֲרֹס»; 1:10).
+  - (b) The places named in 31:40, the valley of the corpses and the ashes and the fields to the Kidron, once unclean, now holy to YHWH. For this:
+    - the verbs are masculine, and agree with «וְכָל־הָעֵמֶק», not with the feminine «הָעִיר» of 31:38 («וְנִבְנְתָה»);
+    - the sentence begins with the list of those places.
+  - Rahlfs (Jer 38:40) has «ἁγίασμα τῷ κυρίῳ καὶ οὐκέτι οὐ μὴ ἐκλίπῃ καὶ οὐ μὴ καθαιρεθῇ ἕως τοῦ αἰῶνος», with singular verbs and without the valley of corpses and ashes. It does not decide the matter.
+  - On (a), P9 says that the city rebuilt is holy. On (b), it says that the unclean places around the city are made holy, and it states Jerusalem's own holiness only by extension. P9's count and the concept link queued on Jer.31.38a rest on this reading, and on the bound in register entry rv3-d06-006. Nothing is queued by this reading itself.
 
 ---
 

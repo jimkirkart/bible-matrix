@@ -67,3 +67,30 @@ Entries of review 3 (2027-01-02) by d06 that are neither a plain correction nor 
   2. *Held with H1 as well as on D4 and D5.* Support: the bound is undecided, as H-a says, and like readings go alike (d07 rule 3). On this option section 1's sentence is to be read as the question of H1, not as a settled bound. H2 names H1, and its matter is decided only after H1.
   3. *As the record stands.* Support: the readings of Job are open in their own right, and a hold costs nothing.
 - **What would settle it:** The council's decision on U0637.H1 (whether "for ever" and the angels' gloom bound the concept), and then a reading of Job 15:20-30 and 20:26 against the bound as decided, by members other than d06. The decision confirms or releases the held lines on Job.20.24a, Job.15.20a and Job.15.27a by appended lines.
+
+## rv3-d06-006. U0273: Jer 31:40 counted, with its link unheld, outside the Books, on a test wider than the Description
+
+- **Study:** U0273, Zion holy, YHWH's holy mountain (`research/pass3/concepts/U0273/record.md`, section 1, T2; section 2, P9 and C1, Jer 31:23; section 11; `handed-on.jsonl` H1, H8).
+- **Passages:**
+  - Jer 31:38-40 (Jer.31.38a), «וְנִבְנְתָה הָעִיר לַיהוָה» (31:38) and «וְכָל־הָעֵמֶק הַפְּגָרִים וְהַדֶּשֶׁן ... קֹדֶשׁ לַיהוָה לֹא־יִנָּתֵשׁ וְלֹא־יֵהָרֵס עוֹד לְעוֹלָם» (31:40). A concept link is queued on it and not held.
+  - Compared:
+    - Jer 31:23 «יְבָרֶכְךָ יְהוָה נְוֵה־צֶדֶק הַר הַקֹּדֶשׁ», held in C1;
+    - Zech 8:3 (P10), with «שַׁבְתִּי אֶל־צִיּוֹן וְשָׁכַנְתִּי»;
+    - Joel 4:17 (P7), the Description's own verse.
+- **Matter:** The Description is "Mount Zion as YHWH's own holy mountain where he dwells, profaned when strangers entered its gates and made holy on the day of YHWH, so that strangers pass through Jerusalem no more". The limit the council decided is "holiness lost to the nations and restored on YHWH's day, resting on YHWH's choice and dwelling" (d05, question 9).
+  Jer 31:38-40 names neither Zion nor the mountain, no dwelling, and no strangers. The study's T2 admits it "whether or not the exclusion of strangers is stated". On the reading added as D8 (b), the holiness is said of the valley and fields, not of the city.
+  The rule in force is that a link outside the Books stands "where the passage meets the entry's Description, Includes and Excludes as the list states them" (decisions-review2-d07, rule 5). "Where the passage belongs only on a widening of the Description ... or on a bound of the concept" handed on, the line is held with that matter (d08 rule 6). The council does not widen a test (d07 rule 4), and a count that turns on an open reading stands at the boundary (d07 rule 3).
+  The study holds at the boundary (C1, H1) passages of restoration with «הַר קָדְשִׁי» that name no loss to strangers (Isa 27:13; Ezek 20:40; Jer 31:23). It counts Jer 31:40, which has less of the Description than they do.
+- **Options:**
+  1. *Counted, the link standing.* Support:
+     - the city is rebuilt "for YHWH" in the days announced, and made holy;
+     - «לֹא ... עוֹד לְעוֹלָם» answers its overthrow by the nations (31:28; 1:10), which is the loss;
+     - D8 (a).
+     On this option T2 should say that the loss may be shown by the restoring alone, and the passages of C1 with the same marks (Isa 27:13; Ezek 20:40) are to be read again by that measure.
+  2. *Held at the boundary with H1, and with D8.* Support:
+     - the wording lacks Zion, the dwelling and the strangers;
+     - the like passages held in C1;
+     - d07 rules 3 and 5, and d08 rule 6.
+     On this option a line in the jeremiah queue holds the concept link on Jer.31.38a until H1 and D8 are decided. The count becomes 9 counted, with 53 passage ids held, and H8 names Jeremiah only on the decision.
+  3. *Left to U0064.* Support: «קֹדֶשׁ לַיהוָה» is U0064's "Holy to YHWH", and the U0064 study counts the verse as holiness derived from YHWH. On this option the passage is set apart here, as U0064's, and the link is withdrawn by an appended line.
+- **What would settle it:** A reading of Jer 31:38-40 with 31:23 and Zech 8:3, against the Description and the limit of d05 question 9, by members other than d06, together with the council's decision on U0273.H1. The decision then confirms, holds or withdraws the queued line on Jer.31.38a by an appended line.

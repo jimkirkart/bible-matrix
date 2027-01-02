@@ -293,3 +293,69 @@ None found beyond what the record keeps open (D1-D6).
 I found no matter for the list.
 
 **Count for U0637:** corrections 1; readings added 0; register entries 1.
+
+---
+
+## U0273. Zion holy, YHWH's holy mountain
+
+**Rules in force:** review 1 and review 2. The study was written after the decision files of review 2 were committed. It cites the rules of d02, d05, d08 and d11 of review 2, and their agreed forms in d07 give the same result in every place I tested.
+
+**What was read.** The record (`concepts/U0273/record.md`: 10 passages counted, 52 passage ids held at the boundary in four groups, and the set-aside passages of section 12), `notes-s-U0273.md`, `handed-on.jsonl` (H1-H10), the entry (concept list 42.7, with 20.3 and 28.8), and the study's 3 queue lines (isaiah, jeremiah, zechariah). Every span stands in its passage.
+
+In the original I read:
+- Obad 10-21;
+- Joel 2:1; 3:5; 4:15-21;
+- Isa 52:1-2; 56:6-7; 64:9;
+- Jer 1:10; 31:23, 28, 38-40;
+- Zech 8:1-3; 14:20-21;
+- Lam 1:10; 4:12;
+- Ezek 44:7-9;
+- Ps 2:6; 74:2-7; 78:54, 69; 79:1;
+- Dan 9:16, 24;
+- Rev 11:2; 21:27.
+
+In the CCAT text I read Obad 17; Joel 4:17; Isa 52:1; Jer 38:38, 40 (MT 31:38, 40); 1 Macc 1:37-38; 2:7; 3:45; 4:60; 3 Macc 2:18; Ps. Sol. 2:2; 17:22, 30; Wis 9:8. On the branch I read Tob 13:9, Sir 36:18; 49:6, 1 Macc 2:7 (Swete) and 2 Macc 3:1.
+
+Every Hebrew, New Testament and Greek quotation stands as quoted. The Qere forms of section 9 are from the OSHB files and stand outside every span, as the record says.
+
+**General judgement.** A thorough and disciplined study.
+- Its tests are drawn from the entry and the council's limit (d05 question 9).
+- Its large held list is ordered in four groups, each with the bound or reading it turns on, and each group is handed on. No concept link is queued on any held passage.
+- Obad 16, held by the merged record, stays in the count with its reading marked open. This is the rule for passages the entry names or a merged record holds (decisions-review2-d02 rule 5; d08 rule 6 (a)).
+- Obad 21 and Joel 4:20, named by the entry, are counted with their prophecies and recommended for jim (H9), not dropped.
+- Its directions rest on the reference: Obadiah before Joel with no overlap, and Joel 3:5's «כַּאֲשֶׁר אָמַר יְהוָה». The overlap of Isaiah and Joel is left unsettled.
+- The outside writings are for usage only.
+- The counts add up: 24 + 16 + 7 + 5 = 52 held.
+
+### Plainly wrong
+
+1. **The order of Part C** (corrected in the record). The head of Part C says "Each group is in the order of writing".
+   - C4 stands in the order of the handed-on items: Zechariah, Revelation, Ezekiel, Daniel, Ps 78.
+   - In C3 the Zeph 3:11 row stands after Ezekiel.
+   **Changed:** the order is given beneath the count of Part C. Nothing rests on it, so no queue line is appended.
+
+### Left open by the text
+
+1. **Jer 31:40 «קֹדֶשׁ לַיהוָה לֹא־יִנָּתֵשׁ וְלֹא־יֵהָרֵס»** (added as D8). The holiness may be said of the rebuilt city in its new extent: the line goes out from the city (31:39), and the verbs answer 31:28 and 1:10. Or it may be said of the valley and fields, once unclean: the verbs are masculine, with «הָעֵמֶק», against the feminine «הָעִיר» (31:38 «וְנִבְנְתָה»). Rahlfs has singular verbs and no valley of corpses. P9's count rests on the reading.
+
+### Other findings (register)
+
+1. **rv3-d06-006**, Jer 31:40 counted, with its link unheld, outside the Books. The passage names no Zion, mountain, dwelling or strangers. The study's T2 admits it "whether or not the exclusion of strangers is stated", which is wider than the Description and the limit of d05 question 9. On D8 (b) the holiness is of the valley, not the city. Meanwhile passages of restoration with «הַר קָדְשִׁי» (Isa 27:13; Ezek 20:40; Jer 31:23) are held with H1. The options are: counted, with T2 restated and the like passages read again; held with H1 and D8; or left to U0064.
+
+Weighed and not entered:
+- Isa 52:1 (P5) is addressed as «עִיר הַקֹּדֶשׁ», as Jer 31:23 is addressed as «הַר הַקֹּדֶשׁ». But Isa 52:1 states the holiness with the uncircumcised no longer entering, which is the second branch of T2 and the Description's own mark. So the two are not alike, and the difference is the test's.
+- Zech 8:3 (P10) has the dwelling, Zion and the mountain called holy, and it meets the Description in its own words.
+- The psalms paragraph places Ps 2 "by Acts 4:25". That is later Scripture, not the psalm's heading or content (decisions-review1-d01 rule 3). The content (the king set on Zion) gives the same lower bound, and no count or direction rests on it.
+
+**Under the rules of review 1 alone:** nothing changes. Their d01 rule 1 and d10 rules 3 and 11 stand behind the same holds.
+
+**Handed-on matters.** H1-H10 are sound. Each states its passages, options and what would settle it.
+- H1 rightly joins U0040.H10 and U0064.H12 rather than deciding the bound.
+- H4 joins Obad.P3.H02.
+- H5 carries the list's open disagreement with U0064.
+- H9 is rightly for jim.
+- H8 (Books, for jim) should be read with rv3-d06-006. Jeremiah belongs in the widening only if P9 stands.
+
+I found no further matter for the list.
+
+**Count for U0273:** corrections 1; readings added 1; register entries 1.
