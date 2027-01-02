@@ -42,10 +42,18 @@ CCAT Greek: Sir 45:20-22 (a retelling of Num 18:20, an outside reading); Sir 7:3
 
 BDB (Open Scriptures XML in the library): the outlines of חֵלֶק, נַחֲלָה and מִגְרָשׁ, read after the reading, as a comparison only. The XML's tagged references do not include the verses of this study. No commentary was read.
 
+## Stage 7: record, matters handed on, changes queued, facts
+
+- The record (record.md) was written in the form of the U0023 record. Before committing, every Hebrew quotation of the record and of the queue lines was located in the plain texts by a script (/home/user/scratch/study-12/qchk2.py, which locates and judges nothing), and the Greek, Targum, Sirach, Jubilees and Josephus quotations were printed again from their sources and compared. Corrections made at that check: the Greek of Num 18:23 (κληρονομίαν) and 18:31 (μισθὸς οὗτος); the targets of Num.18.8a>L0 (Lev 6:11), 2Chr.31.5a>L0 (Deut 18:3), Ezek.44.10a>L0/L1 (Num.18.1a; Num.18.21a), Ezek.44.28a>L0-L3, 1Cor.9.12a>L0 (Luke.10.3a), Num.26.57a>L3 (Num 2:32); the forms of Josh 18:7 «כְהֻנַּת», Deut 32:9 «יְהֹוָה», 2 Sam 20:1 and 1 Kgs 12:16 (two different wordings), Neh 13:29 «וּבְרִית», Ezek 44:14 «שֹׁמְרֵי מִשְׁמֶרֶת הַבָּיִת».
+- handed-on.jsonl: six matters for the standing council.
+- Queue: 46 lines appended in eleven books (38 concept links, 4 proposed links, 4 textual or word notes). The pull before the push conflicted in nine queue.jsonl files; every line from both sides was kept.
+- Facts: signed in facts/order-of-writing.json at 03:09 UTC for Lev, Num, Josh, 1Sam, Lam, 1Chr, Neh, Heb, 1Cor. Deut, Ps, Ezek and 2Chr already had ten signatures and were not signed. No fact used was found wrong.
+- No tool or permission check refused an action. The library files added (six Sefaria Targum chapters) were not committed.
+
 ## Concept that may be taken up next
 
-U0525 (Not forsaking the house of God; Neh 10:40; 12:44-47; 13:10-13), waiting: its passages are the pledge and the breach of the gifts to priests and Levites that this study read in full (passages 26-28), and its second-group reason names U0021. U0069 (Holy and most holy things, and who may eat them; Lev 6-7, 10, 22, 27), waiting, is the next nearest: Lev 6:9-11 and Num 18:8-19 were read here.
+U0525 (Not forsaking the house of God; Neh 10:40; 12:44-47; 13:10-13), not yet assigned (no study file and no record exist): its passages are the pledge and the breach of the gifts to priests and Levites that this study read in full (passages 26-28), and its second-group reason names U0021 as strong dependence (research/pass3/council/order/second-group-d07.md). U0507 (the covenant with Levi) depends on U0021 in part by the same file. U0069 (Holy and most holy things, and who may eat them; Lev 6-7, 10, 22, 27), not yet assigned, is the next nearest: Lev 6:9-11 and Num 18:8-19 were read here.
 
 ## Prayer at the close
 
-(Written at the close: see below.)
+I prayed in thanksgiving for the study finished, asking forgiveness for any error in it, that the Lord would correct by his word whatever is wrong in the record, and that the work would serve the faithful reading of Scripture, in the name of Jesus.
