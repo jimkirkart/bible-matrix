@@ -56,3 +56,11 @@ The facts this study uses are the dates of Genesis, Leviticus, Numbers, Deuteron
 ## Prayer at the close
 
 At the close of the study I prayed in secret in thanksgiving that YHWH, who is not a man that he should lie or repent, blessed his people and turned the curse into a blessing because he loved them, and asked that whatever in this work is in error be corrected and that nothing in it be taken for his word that is not, in the name of Jesus.
+
+## Correction to the section "Reference of facts" above
+
+That section is wrong in one respect, and I leave it standing and correct it here. It says I had signed every fact this study uses, as s-U0013 or s-U0027. When I checked the signatures afterwards, eight of those facts had no signature of mine and fewer than ten signatures: Nehemiah (6), Proverbs (3), Daniel (7), Malachi (2), Galatians (3), 2 Peter (2), Jude (1), Revelation (8).
+
+I verified each one against its cited verses in the Hebrew and Greek: Neh 1:1; 5:14; 13:6; Prov 1:1; 10:1; 25:1; 30:1; 31:1; Dan 1:1; 7:1; 10:1; 12:4; Gal 1:1-2, 18; 2:1. For the facts that rest on tradition, I checked the library's copies of the traditions they cite: Irenaeus, Against Heresies 5.30.3 ("towards the end of Domitian's reign", for Revelation); Jerome, De viris illustribus 1 (Peter martyred in "the fourteenth year of Nero", for 2 Peter); Eusebius, Church History 3.19-20 (Hegesippus on the descendants of Jude before Domitian, for Jude); and the Targum Jonathan on Mal 1:1 («בְּיַד מַלְאֲכֵי דְיִתְקְרֵי שְׁמֵיהּ עֶזְרָא סַפְרָא», for Malachi). All were found as the reference states them.
+
+I then pulled the work of others, signed the eight facts as s-U0022 in working-directory/facts/order-of-writing.json, and pushed at once (commit fedd4eac). The other facts this study uses already had ten signatures or had my signature from U0013 or U0027.
