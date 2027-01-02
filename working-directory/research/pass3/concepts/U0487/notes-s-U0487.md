@@ -10,3 +10,22 @@ I took up U0487 after U0509 (The justice of God questioned and answered), which 
 
 I prayed that God's name be hallowed in this work, and asked for wisdom to read, as the text gives it, how he will show the difference between the righteous and the wicked, without adding to his word or taking from it, for the guidance of his Spirit and for forgiveness of my errors, in the name of Jesus, with thanks.
 
+## Stage 1-2: reading and locating
+
+- **Entry** 38.4 (with 121.3.3.16 and 194.1); U0488 (38.4.1, contained; Mal.concept.23); U0087 (38, broader, agreed) with its open disagreements on U0487 (g01-088; g04.59); merged record Mal.concept.14 (Mal 3:15, 18, 19, 21; elsewhere Ps 1:6, Ezek 18, Gen 18:25 as observations).
+- **Read:** Mal 2:17; 3:13-24 (Hebrew; LXX 3:17-24; Targum 3:17-21); Ps 1:5-6; Dan 12:2-3, 10; Ezek 7:10; 9:4-6; 21:8-9 (MT and LXX); 34:17-22; Isa 3:10-11; 65:13-14; Gen 18:23-25; Exod 11:7; Eccl 9:2; Matt 3:12; 13:40-43, 49-50; 25:31-34, 46.
+- **Ketiv/Qere:** Ezek 9:4 «אלו»/«אֵלָיו»; 9:5 «על»/«אַל», «עיניכם»/«עֵינְכֶם» (outside the spans quoted). None elsewhere in the spans.
+- **Links** (matrix, links.jsonl, queue; scratch u0487_sids.txt, u0487_mx.txt): Mal.3.19a>L0, >L1, Mal.3.17a>L1 hold (Mal.L.holds); Mal.L.a17 (Mal 3:19 → Obad 17-18, added); Matt.13.36b>L0 → Dan 12:3 and Matt.25.31b>L11 → Dan 12:2 hold; no link from any later book to Mal 3:15-21; 2Pet.P3.obs.1, obs.9 are observations on Mal 3:19-20; Esth.2.21a>L0 → Mal 3:16 removed (kept as observation).
+- **Facts:** Mal, Dan, Matt, Ezek, Isa, Gen, Ps have 10 analysts; Eccl 6 and Obad 4 (marked unverified where mentioned); none signed.
+
+## Stage 3: judging and writing
+
+- **Tests:** A (the distinction shown on his day, both parties named), B (the people's denial whose words return in the judgement), C (taken up).
+- **Counted: 3 passages**, all held by Mal.concept.14: Mal 3:13-15 (B), 3:17-18 (A), 3:19-21 (A). No concept link to queue.
+- **Held:** Mal 2:17 (item 2). **Not admitted (Description not met; widening handed on, item 1):** Dan 12:2-3, 10; Matt 13:40-43, 49-50; 25:31-46; Matt 3:12; Ezek 9:4-6; Isa 65:13-15; Ps 1:5-6; Isa 3:10-11; Gen 18:23-25; Exod 11:7; Mal 3:16. **Tension recorded:** Ezek 21:8-9; Eccl 9:2 (item 3).
+- **Quotation checks:** Hebrew (qchk4.py), Greek OT (qlxx.py), Greek NT with marks, Aramaic against the Targum file: all found. Two spans first written «הַיּוֹם אֲשֶׁר אֲנִי עֹשֶׂה» were corrected to the text's «לַיּוֹם» (3:17) and «בַּיּוֹם» (3:21). One speculative note on the Greek translator's reading was removed from handed-on item 4 as a claim without a source.
+- **Queued:** none. **Handed on:** 4 items. **Memory:** none used.
+
+## Prayer at the close
+
+I gave thanks to God that he will show the difference between the one who serves him and the one who does not, asked that the errors of this work be corrected and what is right serve his truth, in the name of Jesus.
