@@ -45,3 +45,37 @@ I prayed that the Father's name be hallowed in this study and His will done in i
    - 2 Chronicles: 21:12-19; 22:7-10.
    - Prophets: Amos 7:9-11; Hos 1:4-5; Mic 6:16; Jer 22:18-19, 30; 36:30-31.
    - For observation: 1 Sam 2:27-36; 3:11-14; 25:22, 34; Deut 32:36; 1 Kgs 2:27.
+3. **Stages 3 to 6.** record.md sections 2 to 7. I checked the Greek of the key verses (3 Kgdms 12:24m; 16:3-4, 11; 20:19-29 = MT 21; 22:38; 4 Kgdms 9:8-10; 10:30; Hos 1:4; Amos 7:9), Sirach 48:6-8, and Josephus, Ant. 8.15.4, 8.15.6 and 9.6.3 (Whiston, library copy).
+4. **Stage 7.** record.md section 8, and handed-on.jsonl.
+5. **Stage 8.** Queue lines in the books' queue.jsonl (record.md section 11).
+
+## Results
+
+- **Passages: 23**, listed in record.md section 2. By book:
+  - Amos: 2
+  - Hosea: 1
+  - 1 Kings: 11
+  - 2 Kings: 8
+  - 2 Chronicles: 1
+
+  The passages outside 1 Kings are counted subject to H3. Observations (read, not counted) are in section 12; among them are David's oath against Nabal's house (1 Sam 25:22, 34), Eli's house, and the sentences on Judah's kings (2 Chr 21:12-19; Jer 22:30; 36:30).
+- **Decisions taken and why** (record.md sections 1 and 8):
+  - The concept is the sentence spoken by a prophet on the dynasty of a king of Israel, in its fixed form (the evil brought, every male cut off, the house burned away, the comparison with the house judged before, the unburied dead), with its execution "according to the word of YHWH", its deferral (1 Kgs 21:29) and its limit (2 Kgs 10:30; 15:12).
+  - Amos 7:9 and Hos 1:4 are counted, because they state a sentence from YHWH on a royal house of Israel. No link is drawn from them to Kings, which is later.
+  - 2 Kgs 21:13 is counted, because it names the house of Ahab as the measure of judgement. Its relation to 2 Kgs 10 is an observation only, since only a name is shared.
+  - The sin that grounds the sentence is left to U0400, and the form of fulfilment to U0117.
+- **Queued: 23 lines**, phase "concept study U0417":
+  - 1 new link: 2Kgs.10.28a → 2Kgs.9.4b (within the book, back-reference, probable);
+  - 22 concept links: amos 2, hosea 1, 1-kings 9, 2-kings 9, 2-chronicles 1.
+  - No direction change, removal or correction was needed. The matrix links read hold as recorded, with the book analysts' Pass 3 corrections.
+- **Handed on**: U0417.H1 to H3 in handed-on.jsonl.
+- **Left open**: D1 to D4 in record.md section 8 (D4, Amos 7:9 and the end of Jehu's house, is not handed on).
+- **Status on 2027-01-02**: complete.
+
+## Concept advised next
+
+U0117 (the word of YHWH that does not fail: spoken, and fulfilled as he spoke) stands in the first group (order-of-studies.md, item 51) and is waiting. U0417 belongs to it (G05-038), and its second-group reason is strong dependence on it. Every execution of the sentence is stated in U0117's words: «כִּדְבַר יְהוָה אֲשֶׁר דִּבֶּר» (1 Kgs 14:18; 15:29; 16:12; 22:38; 2 Kgs 9:26; 10:17) and «לֹא יִפֹּל מִדְּבַר יְהוָה אַרְצָה» (2 Kgs 10:10). H2 (how the fulfilment of 1 Kgs 21:19 is read) bears directly on it. The reading just done of 1 Kgs 14-22 and 2 Kgs 9-10 covers a large part of its passages.
+
+## Prayer at the close
+
+I gave thanks to the Father for the study of His word, asked that He forgive what I have read wrongly, correct it through the council, and use the work only for the hallowing of His name, in the name of Jesus.
