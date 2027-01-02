@@ -387,7 +387,7 @@ Changes queued (phase "concept study U0627"), each in the book's `queue.jsonl`:
 - Gal.P3.K016, Rom.P3.concept.10, Eph.P3.C002: widen elsewhere_in_scripture to the passages of this record outside each book (Gal.P3.K016 names Exod 4:22, Hos 11:1, Mark 14:36, Rom 8:14-17, John 1:12; none names 2 Cor 6:18, Phil 2:15, Rev 21:7, Luke 6:35 or 20:36).
 - Matt.5.3b: the concept link for Matt 5:9 is queued with the note that the entry places it "near but outside" (H2).
 
-In all: 36 lines in 14 books (see the notes for the count by book).
+In all: 37 lines in 12 books: 29 concept links, 4 added links to be weighed, 1 closing of "unverified", 3 widenings of merged records (see the notes for the count by book).
 
 ---
 
