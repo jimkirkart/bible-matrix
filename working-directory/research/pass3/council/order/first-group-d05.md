@@ -321,3 +321,72 @@ Reason: The passages (Nah 3:7; Lam 1:2, 9, 17, 21) describe the desolation of th
 
 Not selected.
 Reason: The concept is the nations' seeing and rejoicing (Nah 3:5, 7, 19), the effect of the judgement, not a statement of who YHWH is or why He acts.
+
+### U0328. The full end that YHWH makes, once for all («כָּלָה הוּא עֹשֶׂה לֹא־תָקוּם פַּעֲמַיִם צָרָה»)
+
+Not selected.
+Reason: Nah 1:8-9 states in the prophet's voice what YHWH will do to His enemies, an end made once for all, without a word of God's own about who He is or why.
+
+### U0329. Sheep scattered on the mountains with no one to gather them («נָפֹשׁוּ עַמְּךָ עַל־הֶהָרִים וְאֵין מְקַבֵּץ»)
+
+Not selected.
+Reason: Nah 3:18 is the prophet's taunt to the king of Assyria over his scattered people.
+
+### U0330. YHWH's lawsuit against his people, turned to his pleading of their case («רִיב לַיהוָה עִם־עַמּוֹ»; «עַד אֲשֶׁר יָרִיב רִיבִי»)
+
+Selected.
+Passages: Mic 6:3-5 «עַמִּי מֶה־עָשִׂיתִי לְךָ וּמָה הֶלְאֵתִיךָ עֲנֵה בִּי כִּי הֶעֱלִתִיךָ מֵאֶרֶץ מִצְרַיִם וּמִבֵּית עֲבָדִים פְּדִיתִיךָ וָאֶשְׁלַח לְפָנֶיךָ אֶת־מֹשֶׁה אַהֲרֹן וּמִרְיָם עַמִּי זְכָר־נָא ... לְמַעַן דַּעַת צִדְקוֹת יְהוָה» "my people, what have I done to you, and how have I wearied you? Answer me. For I brought you up from the land of Egypt and redeemed you from the house of slaves, and I sent before you Moses, Aaron and Miriam. My people, remember ... that you may know the righteous acts of YHWH"; Mic 6:2 «כִּי רִיב לַיהוָה עִם־עַמּוֹ» "for YHWH has a case with his people"; with Mic 7:9 «עַד אֲשֶׁר יָרִיב רִיבִי וְעָשָׂה מִשְׁפָּטִי» "until he pleads my case and does my justice", Zion's own words.
+Reason: The heart of the concept is YHWH's own word spoken directly to His people, in which He declares what He has been to them (their redeemer from Egypt) and why He argues the case ("that you may know the righteous acts of YHWH"); the turn of Mic 7:9 is spoken by Zion, not by Him.
+
+### U0331. The humble and afflicted of YHWH («כָּל־עַנְוֵי הָאָרֶץ»; «עַם עָנִי וָדָל»)
+
+Not selected.
+Reason: The concept is a people, the humble whom YHWH leaves (Zeph 2:3; 3:12), and neither the prophet's call nor YHWH's promise declares who He is or why He acts.
+
+### U0332. The nations before YHWH, the Lord of the whole earth («שִׁמְעוּ עַמִּים כֻּלָּם»; «לַאֲדוֹן כָּל־הָאָרֶץ»)
+
+Not selected.
+Reason: The title «אֲדוֹן כָּל־הָאָרֶץ» (Mic 4:13) and the summons of Mic 1:2 are the prophet's words, not YHWH's own (see the notes).
+
+### U0333. The nations come to YHWH, join him and worship him («וְנָהֲרוּ אֵלָיו כָּל־הַגּוֹיִם»; «וְנִלְווּ גוֹיִם רַבִּים אֶל־יְהוָה»)
+
+Undecided.
+Passages: Isa 45:22 «פְּנוּ־אֵלַי וְהִוָּשְׁעוּ כָּל־אַפְסֵי־אָרֶץ כִּי אֲנִי־אֵל וְאֵין עוֹד» "turn to me and be saved, all the ends of the earth, for I am God and there is no other"; Isa 56:7 «כִּי בֵיתִי בֵּית־תְּפִלָּה יִקָּרֵא לְכָל־הָעַמִּים» "for my house shall be called a house of prayer for all the peoples"; Zeph 3:9 «כִּי־אָז אֶהְפֹּךְ אֶל־עַמִּים שָׂפָה בְרוּרָה לִקְרֹא כֻלָּם בְּשֵׁם יְהוָה» "for then I will turn to the peoples a pure lip, that all of them may call on the name of YHWH"; against these, Isa 2:2-4 «וְנָהֲרוּ אֵלָיו כָּל־הַגּוֹיִם» "and all the nations shall stream to it", the prophet's words.
+Reason: For selection, several of the concept's passages are YHWH's own declarations, among the plainest of who He is ("for I am God and there is no other") and why He acts (that all may call on His name); against it, the concept is the nations' coming, and the passage from which it takes its name (Isa 2:2) is the prophet's vision of them.
+
+### U0334. YHWH's judgement of the nations for what they did to his people: their deed returned on their head («אָשִׁיב גְּמֻלְכֶם בְּרֹאשְׁכֶם»)
+
+Selected.
+Passages: Joel 4:2 «וְנִשְׁפַּטְתִּי עִמָּם שָׁם עַל־עַמִּי וְנַחֲלָתִי יִשְׂרָאֵל אֲשֶׁר פִּזְּרוּ בַגּוֹיִם וְאֶת־אַרְצִי חִלֵּקוּ» "and I will enter into judgement with them there on account of my people and my inheritance Israel, whom they scattered among the nations, and my land they divided"; Joel 4:4 «וְגַם מָה־אַתֶּם לִי צֹר וְצִידוֹן ... קַל מְהֵרָה אָשִׁיב גְּמֻלְכֶם בְּרֹאשְׁכֶם» "and also, what are you to me, Tyre and Sidon ...? swiftly and speedily I will return your deed on your head"; Ezek 35:15 «כְּשִׂמְחָתְךָ לְנַחֲלַת בֵּית־יִשְׂרָאֵל עַל אֲשֶׁר־שָׁמֵמָה כֵּן אֶעֱשֶׂה־לָּךְ ... וְיָדְעוּ כִּי־אֲנִי יְהוָה» "as you rejoiced over the inheritance of the house of Israel because it was desolate, so I will do to you ... and they shall know that I am YHWH".
+Reason: YHWH Himself states why He judges these nations, "on account of my people and my inheritance", claiming the people, the land and the wrong done to them as His own, and states the purpose, that they know that He is YHWH; the Lamentations passages (Lam 1:21-22; 3:64-66) are prayers and do not carry the selection.
+
+### U0335. The harvest and winepress of judgement («שִׁלְחוּ מַגָּל כִּי בָשַׁל קָצִיר»)
+
+Not selected.
+Reason: Joel 4:13 is a command to put in the sickle, picturing the judgement, with no statement of who YHWH is or why He acts beyond the ripeness of the nations' evil.
+
+### U0336. True and false prophecy: prophets YHWH sent and prophets he did not send («לֹא־שָׁלַחְתִּי אֶת־הַנְּבִאִים וְהֵם רָצוּ»)
+
+Not selected.
+Reason: The concept is the prophets, true and false, and YHWH's words in it (Jer 23:21-22) say whom He sent and whom He did not, not who He is; the self-declaration of Jer 23:23-24 lies beyond the passages the entry cites (see the notes).
+
+### U0339. The nation from afar of the covenant curse («מֵרָחוֹק יָבֹאוּ יָעֻפוּ כְּנֶשֶׁר»)
+
+Not selected.
+Reason: Hab 1:6-8 is YHWH's announcement that He raises up the Chaldeans, and the concept is that nation and its swiftness, not a statement of who He is or why He acts.
+
+### U0340. Israel made a name and praise among the peoples («כִּי־אֶתֵּן אֶתְכֶם לְשֵׁם וְלִתְהִלָּה בְּכֹל עַמֵּי הָאָרֶץ»)
+
+Not selected.
+Reason: Zeph 3:19-20 is YHWH's promise of what He will make His people among the nations; its «כִּי» gives the purpose of the gathering, but the concept is Israel's renown and not who He is (see the notes).
+
+### U0341. YHWH's deeds of old as the measure of what he will do («מִימֵי קֶדֶם»; «פָּעָלְךָ בְּקֶרֶב שָׁנִים חַיֵּיהוּ»)
+
+Not selected.
+Reason: The passages are the prophets' prayers and confession (Mic 7:14, 18-20; Hab 3:2), with one short word of answer (Mic 7:15), and are not God's own statements of who He is.
+
+### U0342. YHWH King of Israel, shepherd of the gathered flock («מֶלֶךְ יִשְׂרָאֵל יְהוָה בְּקִרְבֵּךְ»; «רְעֵה עַמְּךָ בְשִׁבְטֶךָ»)
+
+Undecided.
+Passages: Mic 4:6-7 «בַּיּוֹם הַהוּא נְאֻם־יְהוָה אֹסְפָה הַצֹּלֵעָה ... וּמָלַךְ יְהוָה עֲלֵיהֶם בְּהַר צִיּוֹן מֵעַתָּה וְעַד־עוֹלָם» "in that day, declares YHWH, I will gather the lame ... and YHWH will reign over them in Mount Zion from now and for ever"; Mic 2:12 «אָסֹף אֶאֱסֹף יַעֲקֹב כֻּלָּךְ קַבֵּץ אֲקַבֵּץ שְׁאֵרִית יִשְׂרָאֵל» "I will surely gather all of you, Jacob; I will surely assemble the remnant of Israel"; against these, Zeph 3:15 «מֶלֶךְ יִשְׂרָאֵל יְהוָה בְּקִרְבֵּךְ» "the King of Israel, YHWH, is in your midst", the prophet's call, and Mic 7:14 «רְעֵה עַמְּךָ בְשִׁבְטֶךָ» "shepherd your people with your staff", a prayer.
+Reason: For selection, in YHWH's own oracle (Mic 4:6-7) He declares that He gathers the flock and reigns over it in Zion for ever, which is a declaration of who He is to His people; against it, the names of the concept, King in your midst and shepherd, are given in the prophet's call and in prayer, and the oracle speaks of the reign as what He will do.
