@@ -479,7 +479,7 @@ Changes queued (phase "concept study U0156"), each in the book's `queue.jsonl`:
 - Added links to be weighed (each with both spans): Isa.1.4a → Deut 32:5 (Deut.32.5a), allusion («בָּנִים מַשְׁחִיתִים» / «שִׁחֵת לוֹ ... בָּנָיו», with the summons of heaven and earth already linked at Isa.1.2a>P3-L1); Jer.31.18a → Deut 8:5 (Deut.8.2b), allusion or observation («יִסַּרְתַּנִי וָאִוָּסֵר» with «הֲבֵן יַקִּיר לִי אֶפְרַיִם» / «כַּאֲשֶׁר יְיַסֵּר אִישׁ אֶת־בְּנוֹ»); Mal.2.10a → Deut 32:6 (Deut.32.5a), allusion or observation («הֲלוֹא אָב אֶחָד ... הֲלוֹא אֵל אֶחָד בְּרָאָנוּ» / «הֲלוֹא־הוּא אָבִיךָ ... הוּא עָשְׂךָ»; the merged record Mal.concept.5 names a link Mal.L.a4 to Deut 32:6 which the matrix does not hold at Mal.2.10a); Jer.3.19a → Jer 3:4 (Jer.3.1a), repetition («אָבִי תקראו־לִי» / «קראתי לִי אָבִי»); Jer.3.21b → Jer 3:14 (Jer.3.14b), repetition («שׁוּבוּ בָּנִים שׁוֹבָבִים», word for word).
 - Deut.concept.19 and Hos.P3.concept.6: widen elsewhere_in_scripture to the passages of this record in Isaiah, Jeremiah and the Psalms (Deut.concept.19), and record that Hos 11:10 and 13:13 do not say whose sons are meant (Hos.P3.concept.6; H2).
 
-In all: 52 lines in 13 books (exodus 1, deuteronomy 6, psalms 2, hosea 3, isaiah 9, jeremiah 8, malachi 3, hebrews 2, 2-corinthians 1, romans 3, philippians 1, matthew 1, john 2).
+In all: 52 lines in 14 books (exodus 1, deuteronomy 8, psalms 2, proverbs 1, hosea 4, isaiah 12, jeremiah 10, malachi 4, hebrews 2, 2-corinthians 1, romans 3, philippians 1, matthew 1, john 2): 39 concept links and 13 other changes.
 
 ---
 

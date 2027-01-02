@@ -19,3 +19,27 @@ I prayed that the name of the Father be hallowed in this study of his fatherhood
 - Library: added to INDEX.md (each re-read about ten seconds after writing): Sefaria Targum_Jonathan_on_Hosea.11, Targum_Jonathan_on_Isaiah.63, Targum_Jonathan_on_Jeremiah.31, Targum_Jonathan_on_Jeremiah.3, Targum_Jonathan_on_Malachi.1, Pirkei_Avot.3.14; New Advent 01288.htm, 01289.htm (Justin, Dialogue 109-124 and 125-142; 01289 was fetched first by mistake for chapter 123 and is kept and indexed), 0103303.htm (Irenaeus 3.3). No request was refused.
 - Facts: signed Prov, Hos, Mal, Matt, John, Rom, 2Cor, Phil, Heb (2027-01-02, s-U0156), each verified against its quoted texts (Prov 1:1; 10:1; 25:1; Hos 1:1; Mal 1:1, 8 and the Targum of Mal 1:1, which names the messenger Ezra the scribe; Matt 9:9 and Irenaeus 3.1.1; John 21:24, Irenaeus 3.1.1 and 3.3.4; Rom 1:1; 15:25-26; 16:22 and Acts 20:2-3; 2 Cor 1:1; 2:12-13; 7:5-6 and Acts 20:1-2; Phil 1:1, 7, 13; Heb 2:3; 13:23 and Eusebius 6.14). Commit f570d99, pushed at once. Exod, Deut, Ps, Isa, Jer and order.canon_fact already had ten signatures.
 - Stage: reading done; record to be written next.
+
+## Method and stages
+
+1. Reading (done): entry, merged records, matrices, texts in Hebrew, Greek and Aramaic, same-period writings, facts. Commits f570d99 (facts), 59e79cb (notes).
+2. Record (done): `record.md`, thirteen sections. Passages: 31 (P01-P24 Old Testament, P25-P31 New Testament) on 39 matrix passage ids. Commit b670c62e.
+3. Handed on and queued (done): `handed-on.jsonl` H1-H5; 52 queue lines in 14 books (exodus 1, deuteronomy 8, psalms 2, proverbs 1, hosea 4, isaiah 12, jeremiah 10, malachi 4, hebrews 2, 2-corinthians 1, romans 3, philippians 1, matthew 1, john 2): 39 concept links and 13 other changes (corrections at Heb.12.4b>L2 and John.8.41x>L0; Rom.9.25a>L1 closed; wording for Deut.32.19a>L1, Prov.3.11a>L1, Isa.63.15a>L4; five links to be weighed; Deut.concept.19 and Hos.P3.concept.6). Every queue file was parsed as JSON after appending; the diff is append-only (52 lines added, 0 removed).
+4. Quotation check: a scratch script (checkquotes.py) located every «» span of the record, the queue lines and the handed-on matters in the editions held (plain.md, CCAT Rahlfs, the Sefaria copies). All were found except one apparatus reading (John 8:41 «οὐκ ἐγεννήθημεν», from the SBLGNT apparatus). It corrected my first text of the Deut 32:43 LXX note (angels and sons are exchanged between Deuteronomy and Odes) and of Jubilees' verse numbers.
+
+## Matters
+
+- Left open in the record (divergent readings, not chosen): D1 (Deut 32:5), D2 (Mal 2:10), D3 (Hos 11:4b), D4 (relation or likeness in the Targums), D5 (Matthew's reading of Hos 11:1), D6 (Deut 32:18, verbs of birth), D7 (Prov 3:12b and Heb 12:6): seven.
+- Handed to the standing council: H1-H5 (H3 carries D2; H4 carries D5).
+- Citations needed (named in the record): 4QDeut(j) and 4QDeut(q) (DJD XIV); 1QIsa(a) at Isa 63:16 and 64:7; the Philippians apparatus; commentaries for the second reading of Mal 2:10, the revocalisation of Hos 11:4, and Prov 3:12b; Philo and Josephus (not read).
+- Refusals: none. No tool or permission check refused an action.
+
+## Next concept
+
+Closely related and, as far as the order of studies shows to me, waiting: U0089 (God's discipline, "whom YHWH loves he reproves"), which overlaps this concept at Deut 8:5 and Heb 12:5-11 (H5) and whose study would read Prov 3:11-12 and Heb 12 with the same texts; then U0627 (sonship of believers), which receives the New Testament take-ups (H4); and the firstborn-claim concept of second-group-d01, which depends on U0055 and U0156. I recommend U0089 next.
+
+## Prayer at the close
+
+I prayed with thanksgiving to the Father for the study of his fatherhood of his people, that what is true in it be kept and what is mistaken be corrected by those who review it, that his name be hallowed and his will be done, in the name of Jesus.
+
+Status on 2027-01-02: complete. Record, handed-on matters, queued changes and these notes are written; committed and pushed to pass3.
