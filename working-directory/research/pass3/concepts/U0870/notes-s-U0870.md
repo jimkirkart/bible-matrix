@@ -53,3 +53,22 @@ I took up U0870 after finishing U0576 (Hidden from them, and given to understand
 - 2 Esdras 14:22, 40; Sir 39:6-7; Wis 9:17. They come from the branch, by git show, and are used for usage only.
 - 1QpHab is not in the library (INDEX.md was searched for Qumran, pesher, Habakkuk and the Dead Sea Scrolls, with no entry). It is marked citation needed. Nothing was downloaded.
 - The commentaries on John 2:17, 2:22 and 20:9 are marked citation needed.
+
+## Stage 4: matrix and queue
+
+- 11 lines were queued in 3 queues (John 6, Luke 4, Acts 1):
+  - 5 concept links: John.14.28a, John.16.1a, John.16.12a, Luke.24.1b and Acts.11.15a. The Luke and Acts links are subject to H1;
+  - 6 held concept links for B1-B6, on H2, H3, H4 and H9.
+- No link between passages was queued. The links that already hold (record section 7) were looked up in the matrix, in links.jsonl and in the queue.
+- git diff shows additions only (0 deletions), and every line reads as JSON.
+- handed-on.jsonl: H1-H9. H8 records the U0870 side of U0576.H6 and does not close it.
+- There were no refusals by a tool or by a permission check.
+
+## Next
+
+- U0559 (The Scriptures of the prophets: spoken from God, written for those to whom the good news comes, and fulfilled in the Christ) is waiting, and U0870 belongs to it (recorded). My reading of what the disciples remembered of what was written bears directly on it: John 2:17; 12:16; 2:22 and 20:9 (H7), and Luke 24:25-27, 44-45 (H9). So I advise U0559 next.
+- U0850 is not in the order of studies. Its entry names John 13:19; 14:29; 16:4 for its own study (H3).
+
+## Close
+
+- At the close I prayed in thanks for the promise that the Spirit would remind of all that was said, and that where I have only held and handed on, others would be given to understand.
