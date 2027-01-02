@@ -203,3 +203,104 @@ Reason: The one passage is the prophet's statement of what YHWH does for Jacob (
 
 Not selected.
 Reason: The concept is the people's shame and its removal; YHWH's words promising it (Joel 2:19, 26-27; Zeph 3:11, 19) include His self-declaration in Joel 2:27, but what the concept holds is the people's condition, not who He is.
+
+### U0382. YHWH rejoicing over his restored people
+
+Not selected.
+Reason: Zeph 3:17 speaks of YHWH's joy in the prophet's words, in the third person («יְהוָה אֱלֹהַיִךְ בְּקִרְבֵּךְ ... יָשִׂישׂ עָלַיִךְ», "YHWH your God is in your midst ... He will rejoice over you"), not as God's own declaration.
+
+### U0383. Telling YHWH's acts to the generations
+
+Not selected.
+Reason: The passages are the prophet's call to recount what has come on the land (Joel 1:2-3; 2:2; 4:20), not God's statement of Himself.
+
+### U0384. The appointed time and the end
+
+Not selected.
+Reason: YHWH's word in Hab 2:2-3 and the angel's words in Daniel (8:17, 19; 11:27, 35-36; 12:13) concern the vision and its fixed time, not who God is or why He acts.
+
+### U0385. The earth filled with the knowledge of YHWH's glory
+
+Not selected.
+Reason: Hab 2:14 and 3:3 speak of YHWH's glory in the third person, within the taunt and the prophet's prayer, not as God's own declaration.
+
+### U0386. The cry of the righteous: how long and why
+
+Not selected.
+Reason: The passages are the prophet's complaint to YHWH (Hab 1:2-3, 13; 2:1), not God's words.
+
+### U0387. YHWH in his holy temple: silence before him
+
+Not selected.
+Reason: Hab 2:20 is a call to silence spoken about YHWH in the third person, not God's statement of Himself.
+
+### U0389. The everlasting kingdom
+
+Not selected.
+Reason: The passages are Daniel's interpretation, the kings' confessions and the vision (Dan 2:44; 3:33; 4:31; 6:27; 7:14, 18, 27), not God's own declaration.
+
+### U0390. God reveals mysteries
+
+Not selected.
+Reason: The passages are narrative and the confessions of Daniel and the king, and the messengers' words (Dan 1:17; 2:19, 28, 47; 9:22; 10:14), not God's own statement.
+
+### U0391. Faithfulness under foreign rule
+
+Not selected.
+Reason: The concept is the conduct of God's servants, in narrative and in their own and the king's words (Dan 1:8; 3:18, 28; 6:11; 11:32).
+
+### U0392. The sanctuary desolated and put right
+
+Not selected.
+Reason: The passages are narrative, vision, interpretation and Daniel's prayer about the sanctuary (Dan 1:2; 5:23; 8:11-14; 9:17; 11:31; 12:11), not God's declaration.
+
+### U0393. The heavenly princes
+
+Not selected.
+Reason: The passages are the messenger's account of the heavenly princes (Dan 4:14; 10:13, 20-21; 12:1), not God's statement of Himself.
+
+### U0394. Confession of sin, the people's and the fathers', with God declared righteous
+
+Not selected.
+Reason: The concept is human confession; its passages are the prayers of Daniel, Ezra, Nehemiah and the assembly (Dan 9:4-19; Ezra 9:6-15; Neh 1:6; 9:2, 33), which declare God righteous but are not His own words.
+
+### U0395. The wise
+
+Not selected.
+Reason: The passages describe the wise in narrative and vision (Dan 1:4; 11:33-35; 12:3, 10), not God's statement of Himself.
+
+### U0396. The book of God's record
+
+Not selected.
+Reason: The passages are vision and the messenger's words about the books (Dan 7:10; 10:21; 12:1), not God's own declaration.
+
+### U0397. The watchman and the blood required
+
+Not selected.
+Reason: YHWH's charge to Ezekiel (Ezek 3:16-21; 33:1-9) sets out the prophet's office and accountability; it is not a declaration of who God is or why He acts.
+
+### U0398. Humbling oneself before YHWH, and his answer
+
+Undecided.
+Passages: 1 Kgs 21:29: «הֲרָאִיתָ כִּי־נִכְנַע אַחְאָב מִלְּפָנָי יַעַן כִּי־נִכְנַע מִפָּנַי לֹא־אָבִי הָרָעָה בְּיָמָיו» ("have you seen that Ahab has humbled himself before me? Because he has humbled himself before me, I will not bring the evil in his days"). 2 Kgs 22:19-20: «יַעַן רַךְ־לְבָבְךָ וַתִּכָּנַע מִפְּנֵי יְהוָה ... לָכֵן הִנְנִי אֹסִפְךָ עַל־אֲבֹתֶיךָ» ("because your heart was soft and you humbled yourself before YHWH ... therefore, behold, I will gather you to your fathers"). 2 Chr 7:14: «וְיִכָּנְעוּ עַמִּי אֲשֶׁר נִקְרָא־שְׁמִי עֲלֵיהֶם ... וַאֲנִי אֶשְׁמַע מִן־הַשָּׁמַיִם וְאֶסְלַח לְחַטָּאתָם וְאֶרְפָּא אֶת־אַרְצָם» ("and my people over whom my name is called humble themselves ... then I will hear from heaven and forgive their sin and heal their land"). 2 Chr 12:7: «נִכְנְעוּ לֹא אַשְׁחִיתֵם» ("they have humbled themselves; I will not destroy them").
+Reason: For: the passages at the centre are YHWH's own words, and they state why He acts: because one humbles himself He defers the evil, hears, forgives and heals, and His people are those "over whom my name is called". Against: the concept is the human act of humbling, traced reign by reign in narrative (1 Kgs 21:27; 2 Chr 32:26; 33:12-13, 23; 36:12), and the reason YHWH gives lies in the human act, not in a declaration of who He is.
+
+### U0399. Idols and abominations: the idols in the heart and the abominations of the nations
+
+Not selected.
+Reason: YHWH's words to the prophet (Ezek 8:6; 14:3; 20:7) and the narrator's formula (2 Kgs 16:3; 17:8; 21:2) describe the people's idols and abominations; the concept is their sin, not God's declaration of Himself.
+
+### U0400. The sin of Jeroboam, "which he sinned and which he made Israel sin"
+
+Not selected.
+Reason: The passages are the narrator's account and formula of judgement (1 Kgs 12:26-33; 15:30; 2 Kgs 10:29; 17:21-23), with the prophetic sentence of 1 Kgs 16:2 about the king, not God's declaration of who He is.
+
+### U0401. YHWH or Baal: "If YHWH is God, go after him"
+
+Not selected.
+Reason: The passages are Elijah's challenge and the narrative of Carmel (1 Kgs 17:1; 18:18-38; 16:31; 22:54), not God's own words.
+
+### U0402. The high places: worship outside the place YHWH chose
+
+Not selected.
+Reason: The passages are the narrator's formula and account of the high places (1 Kgs 3:2-3; 15:14; 22:44; 2 Kgs 14:4; 18:4, 22; 23:8, 13).
